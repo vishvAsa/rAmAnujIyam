@@ -1,7 +1,6 @@
 +++
 title = "०१ मुडिच्चोडियाय् उनदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१३ - ०१</summary>
 
 मुडिच्चोदि यायुऩतु मुगच्चोदि मलन्ददुवो,  
@@ -33,7 +32,7 @@ Tell me, O Thirumāl:
 सर्वेश्वरने, निन्न मुखद तेजस्सु किरीटद तेजस्सागि अरळितो, निन्न तिरुवडिगळ तेजस्सु नीनु निन्तिरुव तावरॆयागि अरळिदॆयो, निन्न सुन्दरवाद चिन्नद \(चिन्नदन्तॆ शोभिसुव\) सॊण्टद तेजस्सु स्वभावतः तेजस्सिनिन्द कूडिद \(हळदिबण्णद\) उडुगॆयॊडनॆ अनेक आभरणगळु कलॆतुकॊण्डवो, निजवागि हेळु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लक्ष्मी-मुग्ध ! मुखस्य धाम किमु ते फुल्लं किरीटात्मना ?
 धामाथो नु पदस्य पीठ-कमलं जातं विकासोज्ज्वलम् ? ।
@@ -43,7 +42,10 @@ Tell me, O Thirumāl:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ज्योतिस्ते मुखमण्डलस्य किमिदं मौलीन्द्रतेजोमयम् ? पादाब्जस्य रुचिः किमेतदभवत्पद्मासनं ते हरे । रम्या से कटिकान्तिरेव किमियं वस्त्रादिभूषात्मिका ?' श्रीश ! त्वं मम संशयान् परिहर ! त्वं बाच्यवाणीपतिः ||
+[[ज्योति मुखमण्णलस्य|ज्योतिस् ते मुख-मण्डलस्य]] किम् इदं [[मौन तेजोमयं|मौलीन्द्र-तेजो-मयम्]] ?  
+[[पादास्य|पादाब्जस्य]] रुचिः किम् एतद् अभवत् पद्मासनं ते हरे ? ।  
+रम्या ते [[कटकाव|कटि-कान्तिर् एव]] किम् इयं वस्त्रादि-भूषात्मिका ?  
+श्रीश ! त्वं मम [[संशर्या|संशयान्]] परिहर ! त्वं [[वाच्यवाणीपतिः|वाच्य-वाणी-पतिः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -208,13 +210,96 @@ But the reflection of the glow on your waist radiant.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ उनदु - निन्न, मुकचोदि – मुखद तेजस्सु, मुडि- किरीटदॆ, शोदियार्य - तेजस्सागि, मलर्‌दुवो - मेलक्कॆ ऎद्दितो?, अडिचोदि-पादगळ तेजस्सु, नी नि - नीनु निन्तिरुव तामरैयाय्-पद्मासनवागि, अलर्‌क्षदुवो(कॆळगॆ), विस्तरिसितो?, पैर्मॊ-विस्तीर्णवाद सारवुळ्ळ, र्नि-निन्न, कडिट्टोदि-कटप्रदे शद तेजस्सु, पडिदि-स्वाभाविकवाद तेजस्सुळ्ळ, आडैयॊडुम्- वस्त्रगळॊडनॆ, पलकलनार्य - अनेक दिव्याभरणगळू आगि, कलवदु वॊ-कॆळगू मेलू सेरिदॆयो? तिरुमाले श्रीयःपतिये !, कट्टुरै -(इदन्नु) संशयविल्लदन्तॆ (कृपॆयॊडनॆ) निर्णयिसि हेळु.
+**प्र॥** उनदु - निन्न, मुकचोदि – मुखद तेजस्सु, मुडि - [[किरीटदॆ|किरीटद]], शोदियार्य - तेजस्सागि, मलर्‌दुवो - मेलक्कॆ ऎद्दितो?, अडिचोदि - पादगळ तेजस्सु, नी नि - नीनु निन्तिरुव तामरैयाय् - पद्मासनवागि, अलर्‌क्षदुवो (कॆळगॆ), विस्तरिसितो?, पैर्मॊ - विस्तीर्णवाद सारवुळ्ळ, र्नि - निन्न, कडिट्टोदि - [[कटप्रदे शद|कटि-प्रदेशद]] तेजस्सु, पडिदि - स्वाभाविकवाद तेजस्सुळ्ळ, आडैयॊडुम् - वस्त्रगळॊडनॆ, पलकलनार्य - अनेक दिव्याभरणगळू आगि, कलवदु वॊ - कॆळगू मेलू सेरिदॆयो? तिरुमाले - [[श्रीयःपतिये|श्रियः-पतिये]]!, कट्टुरै - (इदन्नु) संशयविल्लदन्तॆ (कृपॆयॊडनॆ) निर्णयिसि हेळु.
 
-ता॥ (सुन्दरबाहुमूर्तिय दिव्यावयवकान्तिगू दिव्याभरण कागू अनुरूप्यवन्नु वर्णिसुत्तारॆ.. निन्न मुखद कायु निन्न किरीटद कानियागि मेलक्कॆ ऎद्दिदॆयो ? निन्न पादगळ कायु निन्न पद्मासनवागि विस्तरिसिदॆयो ? निन्न कटप्रदेशद कानियु वस्त्राभरणगळागि परिणमिसिदॆयो ? ऎलै श्रीधरने ! नम्म ई संशय गळन्नु निवारणमाडि नीने निर्णयिसि हेळु-(ऎन्दु तम्म विस्मय वन्नु सूचिसिरुत्तारॆ.
+**ता॥** (सुन्दर-बाहु-मूर्तिय [[दिव्यावयवकान्तिगू|दिव्यावयव-कान्तिगू]] [[दिव्याभरण कागू|दिव्याभरणक्कागू]] [[अनुरूप्यवन्नु|आनुरूप्यवन्नु]] वर्णिसुत्तारॆ.) निन्न मुखद [[कायु|कान्तियु]] निन्न किरीटद [[कानियागि|कान्तियागि]] मेलक्कॆ ऎद्दिदॆयो ? निन्न पादगळ [[कायु|कान्तियु]] निन्न पद्मासनवागि विस्तरिसिदॆयो ? निन्न [[कटप्रदेशद|कटि-प्रदेशद]] [[कानियु|कान्तियु]] वस्त्राभरणगळागि परिणमिसिदॆयो ? ऎलै श्रीधरने ! नम्म ई [[संशय गळन्नु|संशयगळन्नु]] निवारणमाडि नीने निर्णयिसि हेळु (ऎन्दु तम्म [[विस्मय वन्नु|विस्मयवन्नु]] सूचिसिरुत्तारॆ.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The above poser of the Āḻvār is the result of his observation of the Lord’s bewitching chaim, in His iconic manifestation as Aḻakar, in conjunction with the jewels adorning Him, so well matched that the Āḻvār sees the crown as but an upward expansion of the effulgence on the Lord’s face. At the other end, the lotus seat on which the Lord’s feet are poised seems to be but a reflection of the effulgence on the Lord’s feet. Perhaps, there are no Jewels as such and the jewels that are seen are but a manifestation of the brilliant complexion of the Lord’s body and the flowing silken robe is, likewise, the reflection of the lustre around the Lord’s waist. In short, it is the Lord’s native charm and brilliance that pervade all round and give the beholder the impression that the Lord is bedecked with numerous Jewels and donning the silken robes. Even the ‘Nityās’, the ever-free angels in heaven, share this stunning experience with the Āḻvār who thus moves in good company. Indeed it is not too much to say that the Lord Himself is not aware of the precise extent of His charm and prowess.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – AzhwAr becomes delighted thinking about the perfect match between the divine limbs and the divine ornaments.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram – based on the perfect match between the divine ornaments and divine limbs of lord SrIman nArAyaNan, AzhwAr gets doubts that could not be comprehended by him and hence he asks emperumAn himself to clarify that doubt.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unadhu – your  
+mugam – divine face’s  
+chOdhi – radiance  
+mudi – in the divine crown  
+chOdhi – radiance  
+malarndhadhuvO – did it rise upwards?  
+adi – the divine feet’s  
+chOdhi – radiance  
+nI ninRa – where you stand  
+thAmaraiyAy – the lotus seat  
+alarndhadhuvO – did it spread downwards?  
+pai – well spread  
+pon – having beauty  
+nin – your  
+kadi – waist’s  
+chOdhi – radiance  
+padi – natural  
+chOdhi – having radiance  
+Adaiyodum – with the divine clothes  
+pal – many  
+kalanAy – being divine ornaments  
+kalandhadhuvO – did it spread upwards and downwards?  
+thirumAlE – since you are the lord of SrI mahAlakshmi
+
+as said in SrIvishNu purANam 1.8.18 “arthO vishNuriyam vANi” (SrI vishNu is the meaning and SrI mahAlakshmi is the word), as you are the one who is the controller of words and meanings,  
+katturai – mercifully explain this to remove my doubts
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Did the radiance of your divine face rise upwards to become the radiance in your divine crown? Did the radiance of your divine feet spread downwards to become the radiance in the lotus flower where you stand? Did the radiance of your well spread beautiful waist spread downwards and upwards with the naturally radiant cloth and the divine ornaments you wear? Since you are the lord of SrI mahAlakshmi, as said in SrIvishNu purANam 1.8.18 “arthO vishNuriyam vANi” (SrI vishNu is the meaning and SrI mahAlakshmi is the word), as you are the one who is the controller of words and meanings, mercifully explain this to remove my doubts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO* – Did your divine face’s radiance extend up to the divine crown and become splendorous? Or it can also be explained as – did your divine crown’s radiance extend down to the divine face and become splendorous? For a SEshabhUtha (servant), the first thing that will be seen is emperumAn’s SEshithvam (that which highlights the supremacy – i.e., his unique and divine crown); the beauty of the crown that highlights his supremacy leads AzhwAr to his divine feet.
+- *adichchOdhi* – Did the radiance of the divine feet spread over the lotus seat of your highness and become splendorous? Or did the lotus on which you are standing spread to your radiant divine feet and become splendorous \[like a lotus flower would be fresh when in contact with water, your lotus feet are looking fresh due to the contact with the lotus seat\]?
+- *nI ninRa* – emperumAn who is called EkarUpa (unchanging), stood with great attachment like someone performing penance standing in water. Since this is the ultimate goal, there is nothing beyond \[below\]. So, the radiance of the divine feet rises up \[leading AzhwAr to other aspects in emperumAn’s divine form\]; like a wooden block in an ocean that is pushed from one tide to another, the beauty of different aspects of emperumAn pushes AzhwAr and AzhwAr enjoys them.
+- *padichchOdhi* – \[padi – thirumEni – divine form\] Did the beauty of the divine form spread into the many divine ornaments or did the beauty of the many ornaments spread into the divine form? Did the radiance of the divine clothes spread into the divine waist or did the radiance of the divine waist spread into the divine clothes?
+- *nin paim pon kadichchOdhi padichchOdhi Adaiyodum pal kalanAyk koNdu kalandhadhuvO* – Did the radiance of your beautiful gold-like waist spread into the naturally radiant divine clothes and other divine ornaments? Just as we cannot differentiate when water gets mixed with water, it is impossible to differentiate between the radiance/beauty of these various aspects. Alternatively, padi is also explained as “inherent quality” \[i.e., all of these aspects are natural for emperumAn\].
+- *thirumAlE* – This divine togetherness of SrI mahAlakshmi and SrIman nArAyaNan is also another beautiful aspect. Both SrI mahAlakshmi who says as in thiruvAimozhi 6.10.10 “*agalagillEn*” (will never separate from him) and naturally all-knowing yourself should analyse these and give clarification to me. AzhwAr who started enjoying bhagavAn recently \[i.e., new to bhagavath vishayam\] would say as in thiruvAimozhi 1.1.6 “*enRum Oriyalvinar ena ninaivu ariyavar*” (emperumAn cannot be understood as having such and such qualities). Those who enjoy him eternally (his divine consorts) would say as in periya thirumozhi 8.1.9 “*paNdivaraik kaNdaRivadhu evvUril yAm*” (where did we see him before?). emperumAn himself who is naturally omniscient as explained in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*” (he himself does not fully know his glories). Thus, these doubts remain for AzhwAr who started experiencing bhagavAn recently, as they do for those who eternally experience emperumAn and AzjwAr himself – without any difference. AzhwAr is thinking that just like he is having these doubts, they would also be having such doubts.
+- *katturaiyE* – please explain.
+</details>
 </details>
 </details>

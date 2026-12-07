@@ -1,7 +1,6 @@
 +++
 title = "०६ नोक्कम् पक्कमॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९२ - ०६</summary>
 
 नोक्कुम् पक्कमॆल् लाम्ग रुम्बॊडु  
@@ -18,7 +17,7 @@ title = "०६ नोक्कम् पक्कमॆल्लाम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृश्यमानेषु [[पाश्र्वेषु|पार्श्वेषु]] सर्वेषु सेक्षुनीवाराभिवृद्धि-युक्त-रक्त-तामरस, समृद्धिमच्-छीतल-ताम्रपर्ण्या [[तरतट|उत्तर-तटे]] उत्कृष्टं तुलैविल्लिमङ्गलम् । पश्यति चेत् तां दिशं विहायान्यन् न पश्यति सर्वदा प्रतिदिनम्, मुखस्थं वाचकम् अपि मणिवर्णस्य नामैवेयम् मातरः ! ॥ ६ ॥
 </details>
@@ -40,7 +39,7 @@ and her mouth says only the names of the diamond-colored god:”
 तायन्दिरे, इवळु नोडुववळादरॆ, ऎल्लॆल्लू \(नोडुव कडॆयल्लॆल्ला\) कब्बूकॆम्बत्तवू ऎत्तरक्कॆ बॆळॆदु निन्तिरुव, कॆन्दावरॆ समृद्धियागिरुव, तम्पागि हितकरवाद, ताम्रपर्णिनदिय उत्तरद दडदल्लिरुव सुन्दरवाद तॊल्लैविल्लिमङ्गळ क्षेत्रवन्ने नोडुवळु. बेरॆ ऎत्त कडॆयू नोडळु. इवळु कळॆयुव दिनवॆल्लवू बायल्लि उच्चरिसुव मातू सह नीलमणिवण्नन नामगळे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रक्ताब्जर्द्धि-[[युक्|युग्]] ईक्ष्यमाण-निखिलोपान्तेक्षु-नीवारवत्
 \* शीत-श्री-तुलविल्लिमङ्गल-पुरं श्री-[[ताम्रपर्ण्य|ताम्रपर्ण्य्]]-[[त्तरम्|उत्तरम्]] ।
@@ -107,13 +106,13 @@ At all times, spelling out only the names of the gem-hued Lord.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 दौर्बल्येन प्रथमं न पश्येत् पश्यति चेद् अन्यद् एकं स्थलं न पश्येद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 दृश्यमानेषु पार्श्वेषु सर्वेषु — यत्र यत्र दृष्टिः प्रसरति तत्र सर्वत्र । "[['श्रीता- पर्थ्याः|श्रीताम्रपर्ण्याः]], दृश्यमानेषु पार्श्वेषु सर्वेषु" इत्य् अपि गायन्ति केचिद् [^5_6_2] । सेक्ष्व् इत्य् आदि — इक्षुः, तेन सह अहमुहमिकया वर्धमानो नीवारः, तयोेर् उभयोर् अपि छाया-प्रदं रक्त-तामरसम् । एतेषाम् समृद्धिमद् इत्य् अर्थः, उक्तं सर्वं शतशाखं वर्धेतेति भावः । शीतल-ताम्रपर्णीत्य् आदि — श्रम-हरायाः श्रीताम्रपर्ण्या उत्तरे तटे वर्तन-रूपेणैश्वर्येण युक्तं तुलैविल्लिमङ्गलम् । पश्यति चेत् — प्रथमं द्रष्टुं शक्ता न भवति, कथञ्चित् पश्यति चेत् तां दिशं विहाय [[मुखमुमन्नमय्य|मुखम् उन्नमय्य]] न पश्यति । सर्वदा प्रतिदिनम् — व्यतिक्रान्तेषु दिवसेषु सर्वेषु । मुखस्थं वाचकम् अपि — वाचा उच्यमानं वाचकम् अपि । मणिवर्णस्य नाम एव विग्रह-सौन्दर्यस्य वाचकम् एव वदति । गुण-विषयं वा, विभूति-विषयं वा न वदति, स्वयं विग्रह-सौन्दर्येण जितेति यथा ज्ञायेत तथा वदति । अस्याः स्थितिः क्व ? अस्माकं स्थितिः क्व ? युष्माकं स्वरूप-ज्ञानम्, अस्याः रूप-ज्ञानम् ॥ ६ ॥ (रा॰ सु॰ १६.२५)
 
@@ -122,7 +121,7 @@ At all times, spelling out only the names of the gem-hued Lord.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह बाला दुर्बलतावश, पहले देखने में असमर्थ है, फिर उस दिशा को छोड़कर अन्यत्र देखती ही नहीं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,92 @@ At all times, spelling out only the names of the gem-hued Lord.
 प्र नोक्कुम् पक्क मॆल्लाम् – नोडुव दिक्कुगळल्लॆल्ला, करुमैडु-कब्बिनॊडनॆ, शॆन्नॆ लोब्बु - कॆम्पुबत्तवु बॆळॆदिरुव, शा मरै वाक्कु-कॆन्दावरॆयु समृद्धवागिरुव, तण्- शीतलवाद, पॊरुनल्‌ वडकलै-ताम्रपर्णिनदिय उत्तरतीरदल्लिरुव, वण्-उदार समत्पन्नवाद, तॊलैविल्लिमलम्-श्रीवरधमलपुरवन्नु, नोक्कु मेल्- नोडुव पक्षदल्लि, अत्ति अल्लाल् - आ दिक्कन्नु बिट्टु, मनोक्किल - बेरॆ ऒन्दन्नू नोडुवुदिल्ल. वैकल्-सर्व काल दल्ल, नाळ् तॊट्टुम् - प्रतिदिनवू इवळ्- इवळु, वाय् ळ्- बायि नल्लि हेळुव, वाशकमुम् - मातुगळू, अमा‌-जननि यरे, मणिवण्ण-नीलमणिवर्णनाद स्वामिय, नाममे-नामगळे,
 
 ता॥ सर्व दिक्कुगळल्लू कब्बु मत्तु कॆम्पुबत्त बॆळॆदिरुव क्षेत्र गळिन्द भरितवागि, कॆन्दावरॆ पुष्पगळुळ्ळ, ताम्रपर्णिनदिय उत्तर तीरदल्लिरुव वरधमङ्गलपुरवन्नु नोडुव पक्षदल्लि इवळु अदन्नु बिट्टु बेरॆ ऒन्दन्नू नोडुवुदिल्ल यावागलू इवळ बायिन्द हॊरडुव मातुगळॆल्ला नीलमणिवर्णनाद स्वामिय नामगळे आगिवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki‘s friend says “Even in this bewildered state, parAnguSa nAyaki will not look at anything else after seeing thiruththolaivillimangalam”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s friend says “Not seeing anything else after seeing thiruththolaivillimangalam, whatever parAnguSa nAyaki speaks, they end up being the comprehensively beautiful emperumAn‘s divine names”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nOkkum pakkam ellAm – wherever seen  
+karumbodu – with sugarcane  
+sennel – paddy crop  
+Ongu – tall (enough to give shade to the crops)  
+sem thAmarai – reddish lotus flower  
+vAykkum – to be abundant  
+thaN – cool  
+porunal vadakarai – in the northern banks of the divine porunal (thAmirabharaNi) river  
+vaN – not having any shortcoming in urban wealth  
+tholaivillimangalam – thiruththolaivillimangalam
+
+(one who was not seeing due to her detachment)  
+nOkkumEl – if parAnguSa nAyaki sees  
+a – that  
+thisai – direction  
+allAl – other than  
+maRu nOkkilaL – will not see anything else;
+
+(not just seeing)  
+vaigal – always  
+nAL thoRum – everyday  
+ivaL – she  
+vAy – in her speech  
+koL – having  
+vAsagamum – words  
+annaimIr – Oh mothers (who made her like this)!  
+maNi – like a blue gem which is handy and can be enjoyed as desired  
+vaNNan – having physical beauty  
+nAmamE – divine names which reveal his simplicity, beauty etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruththolaivillimangalam is on the northern banks of the cool, divine porunal (thAmirabharaNi) river, having abundance of sugarcane, paddy crop and reddish lotus flower, wherever seen, and is not having any shortcoming in urban wealth; if parAnguSa nAyaki sees in that direction, she will not see anything other than that; oh mothers! she is always, everyday having in her speech, the words relating to the divine names which reveal the simplicity, beauty etc of emperumAn who is having physical beauty which resembles a blue gem which is handy and can be enjoyed as desired.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nOkkum pakkam ellAm* – Wherever seen. Some sing as “*thirupporunal nOkkum pakkam ellAm*” (wherever seen in the divine porunal river) too.
+- *karumbu* … – Sugarcane, the paddy crops which grow along with them and the reddish lotus flowers which provide shade to those two.
+- *vAykkum* – Implies abundance as well as the fertility of the land where whatever is sowed, brings out plenty of output.
+- *thaN porunal …* – thiruththolaivillimangalam which is having great wealth of being on the northern banks of the invigorating divine porunal river.
+- *nOkkumEl* – First she is too weak to see; but once she saw with great effort, she is not taking her eyes off that direction.
+- *vaigal nAL thoRum* – Every day which passes by.
+- *vAyk koL vAsagamum* – Words which come out of her mouth.
+- *maNivaNNan nAmamE* – She uttered the words which reveal his physical beauty only. Instead of speaking about his qualities or his wealth, she speaks to imply that she was captivated by his physical beauty. What is her state? What is our state? Your svarUpa gyAnam \[understanding about his true nature, that we should wait for him and not cross any limits\] is as good as her rUpa gyAnam \[attachment towards his physical beauty which makes her cross all limits\].
+</details>
 </details>
 </details>

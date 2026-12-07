@@ -1,7 +1,6 @@
 +++
 title = "१० उडलाऴिप्पिऱप्पुवीडु उयिर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३३ - १०</summary>
 
 उडलाडिप् पिऱप्पुवी टुयिर्मुदला मुऱ्ऱुमाय्,  
@@ -35,7 +34,7 @@ we will not leave him until we join with him:’”
 गम्भीरवू विधेयवू आद मनस्से, देहसम्बन्धवागि पुनरावर्तिगॊळ्ळुव हुट्टन्नू, अदरिन्द बिडुगडॆयन्नू पडॆयतक्क आत्मने मॊदलाद ऎल्लवू आगिरुववनू, आळवाद नीरिन कडलन्नु सृष्टिसिदवनू, अदरल्लिये पवडिसि निद्रिसुववनू आद कॊल्लतक्क चक्रायुधवुळ्ळ स्वामियन्नु कण्डरॆ \(कण्डाग\), ई नन्न स्थितियन्नु अवनिगॆ तिळिसु. पापिगळाद नावु अवनॊडनॆ ऒन्दागुववरॆगू बिडबेड.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[देहश्वकं|देहश् चक्रं]] भव इति भवन् मुक्तिर् आत्मादिर् अन्यत्
 सर्वं चाब्धेर् महद् उदकम् आहृत्य तस्मिन् शयानम् ।
@@ -45,7 +44,10 @@ we will not leave him until we join with him:’”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-भो भो ! मानस! मे गभीर! बहुधा संसारचक्रस्य वै मोक्षस्यात्मगणस्य भोग्यकरणावल्याश्च निर्वाहकम् । तं क्षीरार्णवशायिनं यदि हरिं पश्येस्स्वयं चक्रिणं त्वं ब्रह्मद्य दशां मम प्रियसमागत्यै च मां मा त्यज ॥
+[[छे !|भो]] भो ! मानस ! मे गभीर ! बहुधा संसार-चक्रस्य वै  
+मोक्षस्यात्म-गणस्य भोग्य-करणावळ्याश् च निर्वाहकम् ।  
+तं क्षीरार्णव-[[कायिनं|शायिनं]] यदि हरिं [[पश्यं|पश्येस् स्वयं]] चक्रिणं  
+त्वं [[ब्रहृद्य दकां|ब्रूह्य् अद्य दशां]] मम [[प्रियासमागच !|प्रिय-समागत्यै च]] मां मा त्यज ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -156,7 +158,7 @@ Our sad plight; leave Him not till unto Him we get restored.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:10. The Parāṅkuśa Nāyakī sends her heart to the Lord Śrīman Nārāyaṇa**
 
@@ -255,13 +257,111 @@ It is of the some Śrīvaiṣṇava scholars’ opinion that, the Parāṅkuśa 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र ॥ आ - अगाधवाद, मदनॆ - ननगॆ वश्यवाद मनस्से उडल-शरीरदल्लि, आ - चक्राकारवाद, सिप्पु - जन्म नीडु - मोक्षवू, उयिर' - (इवुगळन्नु अनुभविसुव) जीवात्मनू, मुद लाय्-मॊदलादुवुगळिगॆल्ला निर्वाहकनागि, मुमा - सकल वस्तुगळू अगि, आ नीर-अगाधवाद जलदल्लि, कडल्-क्षीरसमुद्रदल्लि, तोख-प्रकाशिसि, अदनु-अदरॊळु, कण्‌ळरुम-शयनिसिकॊण्डि रुव, अडल'-विरोधिध्वंसकरवाद, आ चक्रवन्नु धरिसिरुव, अमान्य- स्वामियन्नु, कण्डाल्-कण्डाग, इदु ई नन्न दशॆयन्नु, कॊल्ल-अव निगॆ हेळि, निनैयो पापिनियाद नानु, ऒद्दु आम्' अळवु-अवनॊ डनॆ ऒन्दागि सेरुववरिगू, विडल्-बिडदॆ नन्नन्नु धरिसिकॊण्डिरु,
+**प्र॥** आ-अगाधवाद, मदनॆ-ननगॆ वश्यवाद मनस्से, उडल-शरीरदल्लि, आ-चक्राकारवाद, सिप्पु-जन्म, नीडु-मोक्षवू, उयिर-(इवुगळन्नु अनुभविसुव) जीवात्मनू, मुदलाय्-मॊदलादुवुगळिगॆल्ला निर्वाहकनागि, मुमा-सकल-वस्तुगळू आगि, आ नीर-अगाधवाद जलदल्लि, कडल्-क्षीर-समुद्रदल्लि, तोख-प्रकाशिसि, अदनु-अदरॊळु, कण्‌ळरुम-शयनिसिकॊण्डिरुव, अडल-विरोधि-ध्वंसकरवाद, आ-चक्रवन्नु धरिसिरुव, अमान्य-स्वामियन्नु, कण्डाल्-कण्डाग, इदु-ई नन्न दशॆयन्नु, कॊल्ल-अवनिगॆ हेळि, निनैयो-पापिनियाद नानु, ऒद्दु आम् अळवु-अवनॊडनॆ ऒन्दागि सेरुववरिगू, विडल्-बिडदॆ नन्नन्नु धरिसिकॊण्डिरु.
 
-ता। ऎलै नन्न अगाधवाद मनस्सॆ! जन्ममोक्षगळू इवुगळन्ननु भएसुव आत्मवर्गगळू मत्तु भोग्यभोगोपकरणगळू इवुगळिगॆल्ला ताने निर्वाहकनागि रार्णवशायियागि चक्रपाणियागिरुव नम्म स्वामियन्नु कण्डाग ई नन्न मुर्दकॆयन्नु नीनु तिळिसि ननगॆ अवनॊ डनॆ सङ्गमवुण्टागुववरिगू नीनु नन्नन्नु बिडदॆ धरिसिकॊण्डिरु.
+**ता।** ऎलै नन्न अगाधवाद मनस्से ! जन्म-मोक्षगळू इवुगळन्ननुभविसुव आत्म-वर्गगळू मत्तु [[भोग्यभोगोपकरणगळू|भोग्य-भोगोपकरणगळू]] इवुगळिगॆल्ला ताने निर्वाहकनागि [[रार्णवशायियागि|क्षीरार्णव-शायियागि]] चक्र-पाणियागिरुव नम्म स्वामियन्नु कण्डाग ई नन्न [[मुर्दकॆयन्नु|दुर्दशॆयन्नु]] नीनु तिळिसि ननगॆ अवनॊडनॆ सङ्गमवुण्टागुववरिगू नीनु नन्नन्नु बिडदॆ धरिसिकॊण्डिरु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When the details of service unto the Lord were spelt out by the Āḻvār in the preceding stanza, his mind, bent upon such service, was about to slip out of the body. It is held by some that the Āḻvār requested his mind not to get parted till stability with the Lord was attained. Being, however, a decad where the Āḻvār sends errands, it would be more appropriate to say that he sent his mind also on such an errand, briefing it not to leave the Lord till He eventually deigns to get restored to the Āḻvār.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उटलाऴिप् पिऱप्पुवीटु उयिर्मुतला मुऱ्ऱुमाय्  
+कटलाऴि नीर्तोऱ्ऱि अतऩुळ्ळे कण्वळरुम्  
+अटलाऴि अम्माऩैक् कण्टक्काल् इतुचॊल्लि  
+विटल् आऴि मटनॆञ्चे! विऩैयोम् ऒऩ्ऱामळवे.  
+
+uDal Azhip piRappu vIDu uyir mudalA muRRumAi kaDal Azhi nIr tORRi adanuLLE kaN vaLarum aDal Azhi ammAnaik kaNDakkAl idu Solli viDal Azhi maDa ne'njE! vinaiyOm onRAm aLavE.
+
+Azhi maDa ne'njE! uDal Azhip piRappu, vIDu uyir mudalA muRRumAi, Azhi nIrk kaDal tORRi, adanuLLE kaN vaLarum aDal Azhi ammAnaik kaNDakkAl, idu Solli, [[P124]] vinaiyOm onrAm aLavu viDal (viDEl) - Oh my deep mind who is ever subservient to Him! At least you don't give up on me as He has done, until I who am loaded with the heavy burden of prior karma-s, am united with Him who is the Cause for the cycles of our infinite births and deaths, is in the form of all our diverse objects of enjoyment as well as the means to enjoy them, and is reclining in the deep Milky ocean in His yoga nidrA with His powerful discus ever-ready to protect His devotees.
+
+svAmi DeSikan describes the aspect of kshamA that is reflected in this pASuram through the words "sva-rakshA avahita-tamatayA". avahita - gavanam uLLa - One who is intent on; avahita taman - One who is the best among those who is always intent on protecting all that is His, which includes all the cetana-s and acetana-s in al the worlds (avahitan, avahita taran, avahita taman - the best). AzhvAr's words that refer to this attribute of BhagavAn are "kaDal Azhi nIr tORRi, adanuLLE kaN vaLarum aDal Azhi ammAn". SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as: "tirup pARk kaDalilE loka rakshaNattilE avahitanAik koNDu kaN vaLarndu aruLugaiyAlum". One is repeatedly reminded of AzhvAr's pASuram "kAkkum iyalvinan kaNNa perumAn (tiruvAimozhi 2.2.9). SrI PBA explains svAmi DeSikan's words here as "tannuDaiyavargaLin rakshaNattilE migavum jAgarUkan" - One who is ever watchful in the protection of His property - which is the universe of all that exists, has existed, and will ever exist.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – Looking at her mind which is restless on contemplating the servitude towards emperumAn which was discussed in previous pAsuram, parAngusa nAyagi requests her mind “you sustain me until emperumAn is informed about our state and fulfils our desire”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, she affirms her desires through her mind which goes out of its own volition to kshIrAbdhinAthan (emperumAn in milk-ocean which is in the material realm) who is close-by in comparison to paramapadhanAthan (emperumAn in parampadham which is in the spiritual realm).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – Some say that “leaving aside other messengers, parAngusa nAyagi is sending her own mind as messenger”. In such case “vidal” means “hold on to emperumAn“. Instead, another explanation is given – In the previous pAsuram, after inherent servitude towards him is identified in “*vaikkavE vagukkinRu*“, just like a calf that would run towards its mother’s udder, parAngusa nAyagi‘s mind restlessly starts moving towards emperumAn giving up on the body; at that time, parAngusa nAyagi says “don’t leave me until our desire is fulfilled”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – deep  
+mada nenjE – Oh (my) humble mind!  
+udal – in body  
+Azhi – in the form of a chakram (disc/cyclic)  
+piRappu – the material realm which is the abode of birth after birth  
+vIdu – mOksham (liberation) which is being relieved from previously explained cycle of birth  
+uyir – AthmA which is the enjoyer of bhOgam (in material realm) and mOksham (in spiritual realm)  
+mudhalAy – being the controller of AthmA etc  
+muRRumAy – being the prakAri (substratum) for the protection of everything  
+Azhi nIr – deep water  
+kadal – in the kshIrArNavam (milk ocean)  
+thORRi – being visible  
+adhanuLLE – inside that  
+kaN vaLarum – lying down  
+adal – being war-ready (towards the enemies of the devotees)  
+Azhi – chakkaraththAzhwAr’s  
+ammAnai – master  
+kaNdakkAl – on seeing him  
+idhu – (present) suffering  
+solli – informing (him)  
+vinaiyOm – us who are having sins (that is the cause for this separation)  
+onRAmaLavu – until I become united (with him)  
+vidal – don’t leave
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my deep mind! When you see the master (emperumAn) of the war-ready chakkaraththAzhwAr, who is lying down in the milk ocean, who is the controller of AthmAs who take birth in this cycle of samsAram to be free from the cycle, and who has become the different forms etc., tell him about my present suffering due to my sins and don’t leave him until I become united with him.
+
+From this, it is understood that gataka (AchArya) is very intimate/confidential (like one’s own mind) to the sishya.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *udal Azhip piRappu vIdu –* AthmA acquiring different bodies through repeated births – to attain the purushArththams (goals) such as mOksham etc. Cyclic births – the beginning and end is unknown. Azhi is also explained as ocean – very deep and countless births. vIdu – mOksham (liberation). It is said like this since the goal of creation (by emperumAn) is to facilitate the jIvAthmAs towards mOksham.
+- *vIduyir* – another explanation starting with *vIdu*. *vIdu* (house) – sarIram. AtmAs residing in the bodies.
+- *Ay* – become. As explained in thaiththirya upanishath “*bahu syAm*” (let me become many) – it is the transformation of emperumAn‘s own body \[chith and achith – from sUkshma (subtle) state to sthUla (gross) state\].
+- *kadal Azhi nIr thORRi* – creating the single huge deep ocean (water body) and lying down there to perform creation etc.
+- *adal Azhi ammAnai* – To protect the ones who are created by him from their predators, he is lying down alert with his hands holding on to the chakram.
+- *kaNdakkAl* – on seeing him – You will be fortunate to attain the goal (of seeing him) before I do.
+- *idhu solli* – Tell him “*vaikkavE vagukkiNru*” (created to serve you). Ask him “Is it not the goal of creation/birth to perform kainkaryam to you?” as mentioned in srI vishNu dharmam “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself and other materials, AthmA previously got connected to the amazing body with hands and legs).
+- *Azhi mada nenjE* – knowledgeable, humble mind. It is also explained as ignorant mind.
+- *vinaiyOm onRAm aLavum vidal* – While the whole purpose of creation is to reach him and perform kainkaryam to him, I am being separated due to my sins; you have to hold on to him until I reach him.
+</details>
 </details>
 </details>

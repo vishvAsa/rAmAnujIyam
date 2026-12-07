@@ -1,7 +1,6 @@
 +++
 title = "०६ नन्राय्ञानङ्कडन्दुपोय् नल्लिन्दिरियमॆल्लामीर्त्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४५ - ०६</summary>
 
 नन्राय्ञानङ्कडन्दुपोय् नल्लिन्दिरियमॆल्लामीर्त्तु  
@@ -14,7 +13,7 @@ title = "०६ नन्राय्ञानङ्कडन्दुपोय�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सम्यग्-ज्ञानम् अतीत्य गत्वा समीचीनेन्द्रियाणि सर्वाणि जित्वा, एकी-भूय स्थितां दुस्तरां महतीं प्रकृतिं नाश-रहितां तां ज्ञात्वा ज्ञात्वा । गत्वा तत्र सुख-दुःखानि छित्त्वोत्पाट्य वासनायां विनाशितायाम्, तद्-अहर् एव तदानीम् एव मोक्षस् तद् एव मोक्षो मोक्षो भवेत् ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ Being in that state is truly moksha, liberation.
 “योगदिन्दले आत्मस्वरूपवन्नु काणबेकु, अरियबेकु” ऎन्दु आऴ्वाररु हिन्दॆ हेळि दरु. इदक्कॆकारण, आ आत्मस्वरूपवन्नु काणुमदु बहळप्रयासवाद कॆलस. एकॆन्दरॆ, आत्मवा दुदु प्रकृतियॊडनॆ सेरिकॊण्डिद्दु, स्वामिय अनुग्रहदिन्दलल्लदे आ प्रकृतियिन्द आत्मवन्नु बिडिस लागदु. अवन स्वरूपवन्नु नम्मिन्द बिडिसुमदे आ प्रकृतियु अवन अनुभवक्कॆ विरोधियागिये प्रकृति इरुमदु. आ प्रकृतियु नीडुवसुखम अल्पकालद्दागिद्दु कॊनॆयल्लि दुःखदिन्द कूडिद्दे आगिदॆ. हीगॆ ई प्रकृति तत्ववन्नु तिळिदु अदरल्लि सेरिदरॆ संसारबन्धगळल्लू अदर आकर्षणॆयल्लू सिक्किहाकिक्कॊळ्ळदे इन्द्रियगळन्नु जयिसि, अदरिन्दुण्टाद सुखदुःखगळिन्दलू विचलितनागदे इद्द आ क्षणदल्ले आत्मानुभवमण्टागि कॊनॆगॆ, मोक्षमण्टागुमदु” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एकी-भूतं बृहद् दुस्तरम् अनवधि तत् प्राकृतं वस्तु [[संयक्|सम्यक्]]
 ज्ञात्वा ज्ञात्वा प्रतीदं मति-शुचिर् इह बल्य्-अक्ष-वर्गं च जित्वा ।
@@ -83,13 +82,13 @@ There and there lies the realisation of the soul from bondage freed.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 योगशास्त्रोक्तप्रकारेणेन्द्रिय-जयादि-रूपेण योगेन प्रकृति-विनिर्मुक्तात्म-स्वरूपं दुःखेन साक्षात् कर्तुं शक्यत इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 सम्यग्-ज्ञानम् अतीत्य गत्वा - व्यावृत्ति-रूप-सामीचीन्यवत्, इन्द्रिय-ज्ञानस्य अविषयो भवतीति तद् अनुभाषते । सम्यक् इत्य् एतद् विहाय, शब्दादि-विषयान् अतिक्रम्य गत्वेत्य् अर्थो वा । "ज्ञायत इति ज्ञानम्" इति प्रक्रियया - "ज्ञानम्" इति "ज्ञानम्" इत्य् उच्यते । ज्ञान-विषयीभूता विषयाः, ज्ञान-शब्देनोच्यन्ते । समीचीनेन्द्रियाणि सर्वाणि जित्वा विषयाणाम् अतिक्रान्तत्वे ऽपि, तेषां स्थानं प्रापयितुं समर्थानीन्द्रियाण्य् अपि विजित्य । एकी-भूय स्थिताम् - अनादि-कालं चेतनेन संसृष्टतया स्थिताम्, "मम माया दुरत्यया" (गी॰ ७.१४) इत्य् उक्त-प्रकारेण केनापि तर्तुम् अशक्यां, महद्-अहङ्काराद्य्-अवस्थाभि-विस्तारवतीं भोग-मोक्षयोः सम्पादन-योग्यां, प्रवाह-रूपेण स्वरूपेण च नित्याम् अचित्तत्वम्; प्रकृतिः कार्य-रूपा कारण-रूपा च भवतीति सम्यग् ज्ञात्वा । तत्र - सम्यक् - गत्वा स्व-विषये भोग्यता-बुद्धिं कुर्वन्त्यां तत्रानवरुद्धेन, आत्म-स्वरूप-पर्यन्तं गत्वा । सुख-[[P321]]दुःखानीत्यादि - तस्यास् त्याज्यता-बुद्ध्या त्यागे ऽपि, सुख-दुःख-हेतूनां पुण्य-पाप-रूप-कर्मणां सत्त्वे पुनर् अप्य् आनीय योजयेयुः किल; तान्य् अपि दूरी-कृत्य । तेषां त्यागे ऽपि रुचि-वासनानां सत्त्वे पुनश् च गर्भयेत् । वासनायां विनाशितायाम् - रुचि-वासनयोर् निवृत्तौ । तद्-अहर् एव तदानीम् एव - तस्मिन् काले तस्मिन् मुहूर्त एव । मोक्षः - प्रकृति-प्राकृत-भानं निवर्तेत । प्रकृतिर् इव अहङ्कार-सौकुमार्य-वन्तो न सन्ति । स्व-विषये त्याज्य-बुद्धिं कृतवतां स्वयमपि मुखं न पश्येत् । तदेव मोक्षः -- "त्यक्ते सङ्ग एव प्राप्तो [[मोक्षमात्मे|मोक्षम् आत्मे]]" (गी॰ ७.१४) इति प्राकृतेषु भान-निवृत्तौ आत्म-प्राप्ति-लक्षणो मोक्षो भवेत् ।  
 तद्-अर्थं कर्तव्यं नास्ति । मोक्षो भवेत् — तस्य प्रकारतया ऽऽत्म-वस्त्व्-अनुसन्धाय तन्-मार्गेण इदं प्राप्यतया किल् अयम् अनुसन्दधाति । तावत्-पर्यन्तम् अगत्वा, अत्र सामीचीन्यम् अवलोक्य [[अवलोक्यात्रंवावरुद्धपादानाम्|अवलोक्यात्रैवावरुद्ध-पादानाम्]] अप्य् अलं भवतीत्य् आह । स्वस्योद्देश्यस्यैक-देशस्य पुरुषार्थ-चरमावधित्वेन स्वीकारात् किल प्राग् अयम् अमुं परिहसन्न् अतिष्ठत् ॥ ६ ॥
@@ -97,7 +96,7 @@ There and there lies the realisation of the soul from bondage freed.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — योगशास्त्र में बताई गयी रीति से इन्द्रियों पर विजय इत्यादि रूप योगसाधना द्वारा प्रकृति-सम्बन्ध से विनिर्मुक्त आत्मस्वरूप का, बड़े ही आयास से साक्षात्कार किया जा सकता है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -161,5 +160,96 @@ There and there lies the realisation of the soul from bondage freed.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār sets out here the enormous effort needed for the perception of one’s soul, dissociated from its material moorings, through the Yogic practices, aimed at the conquest of the senses etc. The practicant has to discern, first of all, the soul as a separate entity, apart from the inert natter with which it is intricately wound up, like oil in seeds, fire in wood etc. The next step will be to get oneself weaned away from the sensual pleasures, the Prakṛti or matter-oriented desires, which are little better than one aspiring for a rich harvest in a vast desert area, a huge waste land, non-cultivable and, therefore, lying fallow. Even after giving up the inert matter as unavailing, the acts giving rise to the fruits, know as ‘Puṇya’ and ‘Papa’ will get one stuck up in worldly life. Therefore, these should also be given up with no chance of their revival, by striking at the roots and cutting out the age-long propensities and the odours driven underground. The soul, thus released from bondage, could, unless the practicant was short-sighted, merely looking upon such emancipation as the final goal, be steeped in the eternal service of the Lord without let or hindrance, the destined goal. The other alternative will be to get lost in self-enjoyment, the disembodied soul enjoying itself, without turning its attention on the service of the Lord. Of course, this alternative which the Āḻvār has elsewhere, in this hymnal, referred to as a great disaster, is indeed farthest from his mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “In yOga SAsthram, overcoming the senses etc are highlighted as a means for realising AthmA; through that, with great difficulty, one can realise the AthmA which is free from matter”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nanRu Ay – having purity (of being free from attachment towards materialistic objects)  
+gyAnam – knowledge (which relates to such matters)  
+kadandhu – escaping  
+pOy – moving away (far from them)  
+nal – having goodness (of engaging him with such worldly knowledge \[and eventually leading to spiritual matters\])  
+indhiriyam – senses  
+ellAm – all  
+Irththu – eliminate  
+onRAyk kidandha – being together with chEthana (to be unable to distinguish from each other as said in “*thilathailavath dhAruvahnivath*” \[like oil present inside sesame seed and fire present inside firewood\])  
+arum – unfathomable  
+peru – being unlimited (as said in “*ananthasya na thasyAntha: sankyAnam vApi vidhyathE*“)  
+ulappil pAzh – being countless  
+pAzh adhanai – prakruthi thathvam (primordial matter)
+
+(as being completely outside to AthmA)  
+uNarndhu uNarndhu – knowing well repeatedly (through SravaNam (hearing), mananam (meditation) etc)  
+senRu – going  
+angu – in that AthmA related matters  
+inbath thunbangaL – joy and sorrow (which are resulting from previous virtues and vices)  
+seRRuk kaLaindhu – eliminating along with the cause  
+pasai – attachment (in those matters such as vAsanA (impressions), ruchi (taste))  
+aRRAl – when eliminated  
+anRE – on that day  
+appOdhE – at that moment  
+vIdu – will be freed (from all defects of this samsAram);  
+adhuvE – that is  
+vIdu – AthmAnubhava mOksham (liberation of enjoying the self);  
+vIdAmE – AthmA being prakAra to bhagavAn and being distinguished, it is reasonable to say that this self enjoyment is also part of the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If those who are pure, escape worldly knowledge and move away, eliminating all of the good senses \[attachment to sense organs\], knowing well repeatedly about the unfathomable, unlimited, variegated \[countless\] prarkuthi (primordial matter) which is being together with chEthana, go in to those AthmA related matters and eliminate joy and sorrow, along with their cause, and eliminate the attachment towards them, on that day, at that moment itself they will be freed; that is AthmAnubhava mOksham; AthmA being prakAra to bhagavAn and being distinguished, it is reasonable to say that this self enjoyment is also part of the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nanRAy gyAnam kadandhu pOy* – Having distinguished goodness \[nanRAy\]; since it \[AthmA\] is beyond the comprehensions of the senses, it is repeated here. \[Another explanation\] \[Here, gyAnam is treated as worldly pleasures such as Sabdha etc which are understood by gyAnam\] While the pure AthmA is present, escaping the worldly pleasures. As per “*gyAyatha ithi gyAnam*“, here the worldly pleasures are said as gyAnam; whatever is perceived by gyAnam, is indicated by the word gyAnam here.
+- *nal indiriyam ellAm Irththu* – Even if one escapes the pleasures, the senses which have the ability to reach out to those pleasures, are present; eliminating those senses too.
+- *onRAyk kidandha …* – achith thathvam (prakruthi, the primordial matter) which remains present along with the chEthana, which is difficult to crossover by anyone as said in SrI bhagavath gIthA 7-13 “*mama mAyA dhurathyayA*” (it is difficult to crossover my primordial matter), having expansive nature in its mahath (the great element), ahankAram (ego) forms, which facilitates enjoyment and liberation, and which is eternal both in pravAharUpam (continuous existence) and svarUpam (true nature); knowing well that prakruthi remains both in causal and effectual state.
+- *Angu nanRAy senRu* – Instead of focussing on such prakruthi which will cause the attitude of enjoyment, reaching up to the true nature of self.
+- *inbath thunbam …* – Even if one gives it up considering it to be given up, if the puNya and pApa which cause joy and sorrow remain, that will again lead to the same routine; giving them up.
+
+Even if these are given up, if ruchi and vAsanA remain, they will again come up.
+
+- *pasai aRRAl* – if ruchi and vAsanA too are given up.
+- *anRE appOdhE* – On that same day, at that same moment.
+- *vIdu* – The connection with matter and matter related aspects will be eliminated. There is none like prakruthi in shyness and tenderness. It does not care for those who give it up.
+- *adhuvE vIdu* – As said in thiruvAimozhi 1.2.5 “*aRRadhu paRRenil uRRadhu vIduyir*” (When attachments towards aspects outside bhagavath vishayam are given up, AthmA is fit to attain (kaivalya) mOksham), once attachment towards worldly pleasures are eliminated, one will attain Athma prApthi mOksham (liberation of self enjoyment). There is nothing more to be done.
+- *vIdAmE* – AzhwAr thinks AthmA to be a prakAram of emperumAn and in that manner considers it to be the goal. Even for those who see this self enjoyment and remain at this level without reaching up to bhagavAn, it remains as an option! – says AzhwAr. Previously AzhwAr laughed at this \[in thiruvAimozhi 4.1, as an inferior goal\] since it was considered as the ultimate goal \[by others\], though it is only a small aspect of AzhwAr’s goal \[of eternal enjoyment of emperumAn\].
+</details>
 </details>
 </details>

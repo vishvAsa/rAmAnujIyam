@@ -1,7 +1,6 @@
 +++
 title = "११ अवावरच्चूळ् अरियैययनैयरनैयलऱ्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८९२ - ११</summary>
 
 अवावरच्चूळ् अरियैययनैयरनैयलऱ्ऱि  
@@ -39,7 +38,7 @@ SUBHAM - Nammāzhvare saraṇam.
 प्रकृति मण्डलदल्लिरुव ब्रह्म रुद्र मुन्ताद ऎल्लरिगू आत्मवागियू आश्रितर आसॆयु तीरुवन्तॆ अवरॊडनॆसेरुव स्वभावउळ्ळवनू असङ्ख्यातवाद कल्याणगुणगळिगॆ वास्तस्थानवागि रुववनू, अप्राकृतवाद दिव्यमङ्गळ शरीरमळ्ळवनू, दिव्याभरणगळन्नू, दिव्यायुधगळन्नू धरिसि तन्नसुत्त महिषियरु, परिजनरु, नित्यसूरिगळू इरुव वैकुण्ठक्कॆ स्वामियादवनन्नु, ऎड बिडदे कूगिकरॆदु तन्नआसॆ ऎल्लवू तीरुवन्तॆ, ऎल्लाविधवाद अडॆतडॆगळूहोगि, मोक्षवॆम्ब सायुज्यवन्नु हॊन्दिद कुरुहूरिन शठगोपनु अन्त्यादिऎम्ब रूपदल्लि रचिसिद साविरपद्यगळ स्वामियन्नु अनुभविसि प्रीतिउक्कि हरिदाग, अवर बायिन्द हॊम्मिदम. स्वामियन्नु सेरिदाग तीरिद अवर आसॆयिन्द ई हत्तुपद्यगळन्नु अर्थदॊन्दिगॆ अरितवरु नित्यसूरिगळिगिन्तलू हॆच्चिन हिरिमॆयन्नु हॊन्दिदवरागुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकाः)
 ब्रह्मेशान्तः-प्रवेशाज् जलनिधि-सुतया सन्निरोद्धव्य-भावाद्
@@ -310,7 +309,7 @@ Of Ayaṉ and Araṉ, called out by him with remarkable ardour.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - शिष्टांशः (हिन्दी)</summary>
+<details><summary>मधुसूदनाचार्यः - शिष्टांशः (हिन्दी) (यान्त्रिक-पाठः)</summary>
 
 [ प्रस्तुत भगवद्विषय ग्रन्थ में प्रमाण के रूप में उधृत किये गये दिव्य प्रबन्ध
 सूक्तियों, एवं उन आल्वारों के भी पूरे नाम निम्नाङ्कित रूप में हैं ]
@@ -994,5 +993,208 @@ In his inimitable diction, Aḻakiya Maṇavāḷa Perumāḷ Nāyaṉār descri
 (10-9): The Lord should have felt embarrassed by the rather inconvenient question put to Him by the Āḻvār, in the preceding decad. He, therefore, tried skilfully to tide over this unenviable situation, by bringing within the Āḻvār’s mental comprehension the entire panorama of his ascent to Heaven. The clouds and the oceans roared like an orchestra, heralding the Āḻvār’s ascent to Heaven and the inhabitants of all the seven islands, bestowed on him their choicest offerings. The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras, Gandharvas and Garuḍas in the upper regions, hailing the Āḻvār’s ascent to Heaven, were made to fall on his ears; the chanks and bugles sounded all over, beautiful damsels with spear-shaped eyes sang in chorus the Āḻvār’s glory. The Maruth Gaṇas and Aṣṭa vasus kept chanting the laudatory hymns continually. The upward journey to Heaven through the exhilarating route, known as Arcirādi Gati, the propitiation of the Āḻvār by the Angels, *enroute*, the Āḻvār’s entry into Heaven and the grand ovation accorded to him by the denizens on the yonder side, his access to the gem-set hall, where Lord Mahāviṣṇu holds His ceremonial Durbar, duly conducted by the guides nominated for the purpose, and attainment of the Lord’s feet, all these were experienced mentally by the Āḻvār and voiced forth by him, *in the penultimate decad*, in an impersonal manner. He just depicts how, as a class, the devotees of the Supreme Lord, Śrīmān Nārāyaṇa are on their ascent to Heaven through this exalted route, exclusively ear-marked for them, greeted all along the route and received with special honours by the denizens of the upper regions, showering praises on the new-comers, so on and so forth.
 
 (10-10): It was indeed a rude jolt to the Āḻvār, who was shocked into a sense of stark reality, when he opened his eyes and found that all that exhilarating experience, expatiated on, by him in the preceding decad, was a mere mental comprehension and nothing more. Eaten up by the cruel pangs of frustration at that he is still lingering in the unenviable mesh of ‘prakṛti’ (matter), the Āḻvār voices forth his deep yearning with the utmost effort, like the full-throated call for relief from one engulfed by wild fire. Weighed down by a gnawing sense of guilt, the merciful Lord of remarkable tenderness of heart, felt even more depressed than the Āḻvār himself. And so, the Lord and His Divine Consort rushed down, mounted on Garuḍa, flying at supersonic speed. The Lord cut out the Āḻvār’s material contacts, *in toto*, and led him to the transcendental abode (Śrī vaikuṇṭam). There, in the high Heaven, the ultimate destination of the yearning soul, the Āḻvār entered the august gathering of the great devotees of Lord Vaikuṇṭanātha and mingled freely with them, the joyous intercourse with the holy band in that exalted land, pined for by him since long, thus becoming an accomplished fact. According to the Āḻvār’s own admission in the penultimate song of *this concluding decad*, the Lord’s love for him outgrew his own and made it dwindle down to naught. The Āḻvār’s love progressed, by stages, as one can perceive, going through the entire gamut of this grand hymnal and currently, it has attained its full stature (Parama Bhakti), outstripping all else, assuming supra-cosmic proportions, even to the extent of enveloping the Lord Himself. The Lord, however, forestalled the Āḻvār, enveloped his ‘avā’ (deep love) and thereby held him, in His sweet embrace. In the concluding stanza of this decad, which is also the grand finale of this great hymnal, the Āḻvār gives vent to his sense of completion and fulfilment, saying that he has reached the ultimate destination, all the impediments having been eradicated, root and branch. Thus ends the ‘Avāvilantāti’, a special species of prosody, charged with ‘Bhakti’, in which the closing word of each song is the opening word of the next one.
+</details>
+
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (उपसंहारः)</summary>
+
+इत्थं सेव्यं सुभोग्यं शुभसुभगतनुं सर्वभोग्यप्रकृष्टं  
+श्रेयस्तद्धेतुभूतं प्रपदनसुलभं स्वाश्रितानिष्टजिष्णुम् ।  
+भक्तच्छन्दानुरक्तं निरुपधिसुहृदं सत्पदव्यां सहायं  
+श्रीशं प्राह स्वसिद्धेः स्वयमिह करणं स्वप्रबन्धे शठारिः ॥ 125
+
+आद्ये स्वीयप्रबन्धे शठजिदभिदधे संसृतेर्दुस्सहत्वं  
+द्वैतीयीके स्वरूपाद्यखिलमथ हरेरन्वभूत्स्पष्टदृष्टम् ।  
+तार्तीयीके स्वकीयां भगवदनुभवे स्फोरयामास तीव्राम्  
+आशां तुर्ये यथेष्टं भगवदनुभवादाप मुक्तिं शठारिः ॥ 126
+
+श्रीमान्सीमातिलङ्घि स्थिरतरकरुणः सर्ववित्सर्वशक्तिः  
+स्वामी सर्वस्य जन्तोस्स्वचरणयुगळस्वीकृतास्माकभारः ।  
+किं नः कृत्यं स्वहेतोः किमिह न सुलभं का विपत्तिर्भवित्री  
+कस्यान्यस्याधमर्णा वयमिति विदुषामाह तुङ्गत्वमन्ते ॥ 127
+
+शास्त्रे देहातिरिक्तात्मनि तदधिपतौ तत्प्रसादाद्युपाये  
+तस्मान्निश्श्रेयसाप्तौ तदपचरणतोऽनन्ततापाभिभूते ।  
+तद्भक्तानां प्रभावे तदुपचेतनतः स्वान्तकालुष्यशान्तौ  
+सारं वेद्यं स्ववेदे सकलमकथयत्सानुकम्पः शठारिः ॥ 128
+
+इत्थं सत्सम्प्रदायक्रमसमधिगताशेषवर्णार्हवेद-  
+श्रद्धाशुद्धाशयानामघटयदनघं कौतुकं वेङ्कटेशः ।  
+सम्यक्त्वे तस्य साक्षाच्छठरिपुरथ वा सर्वसाक्षी स साक्षी  
+सावद्यत्वेऽपि सोढुं प्रभवति भजतामप्रकम्प्यानुकम्पः ॥ 129
+
+शोकः श्लोकत्वमभ्यागत इति नयतः शुद्धबोधार्णवोद्यत्-  
+नानाकल्लोलनाथानुभवरसपरीवाहतः श्राव्यवेदात् ।  
+वेदान्ताचार्यकश्रीबहुमतबहुविद्वेङ्कटेशोद्धृतेयं  
+रम्या तात्पर्यरत्नावलिरनघगुणा रञ्जनी रङ्गभर्तुः ॥ 130
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – emperumAn who is opposite to all defects, abode of all auspicious qualities, identified by gyAnam and Anandham, having the best of qualities, wearing innumerable divine ornaments, having all weapons, the divine lord of lakshmi, bhUmi dhEvi and nILA dhEvi, having the divine feet which are always served by anantha, vainathEya et al who are fearing unnecessarily for him, residing in SrIvaikuNtam, lord of all, antharAthmA (in-dwelling soul) of brahmA and rudhra who are his properties, having the nature to unite with those who crave to see him and eliminate their cravings – AzhwAr cried out for such emperumAn and attained him and became free from sorrow and free from all hurdles; among the thousand pAsurams which came into existence due to AzhwAr’s forceful devotion, this decad is born in the form of anthAdhi (ending word in one pAsuram relating to beginning word of next pAsuram) due to AzhwAr‘s paramabhakthi which makes him unsustainable in separation from emperumAn; such AzhwAr says “those who are well-versed in this decad, being born in this samsAra, are at par with ayarvaRum amarargaL (nithyasUris)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avA – deep affection (of devotees)  
+aRa – to be satisfied  
+sUzh – due to engaging in endless union  
+ariyai – having the nature to destroy (the sorrow of separation)  
+ayanai – being antharAthmA (for hiraNyagarbha (brahmA), as per the understanding in “*kAryam jaimini:*” \[identify the root cause for the result\], as expounded by pUrva pakshi (one with opposing view) and to be attained by mukthAthmAs)  
+aranai – being the ultimate goal and antharAthmA of rudhra who is the goal for followers of pASupatha school of thought  
+alaRRi – crying out (due to the urge in attaining him)
+
+(due to attaining the goal)  
+avA aRRu vIdu peRRa kurugUrch chatakOpan – nammAzhwAr of AzhwArthriunagari whose desire was fulfilled and who got liberated  
+sonna avAvil andhAdhigaLAl ivai Ayiramum – these thousand pAsurams which are mercifully spoken in anthAdhi form  
+mudindha – ended (in the form of great parabhakthi (stage of full visualisation))  
+avAvil – in the desire  
+andhAdhi – anthAdhi poems  
+ippaththu – this decad too  
+aRindhAr – those who meditated  \[some portion missing here in the original text\]  
+piRandhAr uyarndhE – born great \[some portion missing here in the original text\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr of AzhwArthirunagari cried out with deep affection and became satisfied by the endless union of hari who is having the nature to destroy, antharAthmA for brahmA and the ultimate goal and antharAthmA of rudhra who is the goal for followers of pASupatha school of thought; his desire was fulfilled and he got liberated; he mercifully spoke these thousand pAsurams in anthAdhi form; those who meditated upon this decad of anthAdhi poems, in the state of having his desire fulfilled, among those thousand pAsurams, are born great. “*avAvaRach chUzh ari*” is also explained as “one who fulfills the \[devotees’\] desire which captivates him by surrounding \[the devotee\] with his qualities, and accepts \[the devotee\]”.
+
+\[A beautiful summary by vAdhi kEsari azhagiya maNavALa jIyar in the end\]
+
+In this manner, AzhwAr mercifully explains the mahA vAkyam (the great prophecy) of the prabandham – “*Sriya:pathiyAna nArAyaNanukku prakAra bhUthanAna chEthananukku upAyathvEna pravruththanAykkoNdu anishta nivruththiyaiyum ishta prApthiyaiyum paNNum*” (For the chEthana (sentient being) who is a prakAra bhUtha (attribute) of nArAyaNa who is Sriya:pathi, emperumAn will remain the means and will perform anishta nivruththi (elimination of unfavourable aspects) and ishta prApthi (fulfilment of favourable aspects) along with the principle inside this mahA vAkyam, that is artha panchakam (five principles) such as brahmam which is to be attained etc) and completes the prabandham showing everything to be bhagavAn’s prakAram (form).
+
+In this, in the first and second centums, bhagavAn’s SEshithvam (lordship) along with rakshakathva (saviourship) and bhOgyathva (enjoyability) are explained; in the third and fourth centums, SEshathva (servitude) in the form of being enjoyed by him only and being dear to him only are explained; following these four aspects, as the exclusive nature of this lordship and servitude is explained, praNavam, where the first letter explains the lordship, the third letter explains the abode of servitude \[that is, AthmA\], ukAra which highlights exclusivity and which explains the service which connects the lord and the servitor, is explained.
+
+In the fifth centum, upAya svarUpam (true nature of means) is explained; in the sixth centum, the upAya varaNam (pursuit of the means) is explained; in the seventh centum, virOdhi svarUpam (true nature of hurdles) is explained; in the eighth centum, the method to eliminate the hurdles is explained; ISvara is known both by the word and its meanings of *nama:*; as ISvara’s upAya bhAvam (being the means), the nature of SaraNAgathi, the nature of hurdles in the form AthmA and AthmIyam (belongings of AthmA) in the form of ahankAra (considering body to be self) and mamakAra (considering bhagavAn’s belongings to be one’s own) and the elimination of hurdles are explained, the word *nama:* is explained.
+
+In the ninth and tenth centums, the meanings of the last word (nArAyaNAya) are explained since these two centums explain bhagavAn’s sarvavidha bandhuthva (being all types of relationships), and attainment of the result where bhagavAn has kainkarya prathisambandhithva (being the recipient of service).
+
+The meaning of mUla manthram (ashtAkshara manthram) which is the essence of all SAsthram, which was briefly explained in the first pAsuram, is explained elaborately in the rest of this prabandham.
+
+Further, first explaining emperumAn’s Sriya:pathithva (being the lord of SrI mahAlakshmi), nArAyaNathva (being nArAyaNa the abode of all and the antharyAmi of all), explaining the many auspicious qualities of nArAyaNa such as Seela (simplicity), saulabhya (easy approachability) etc and gyAna (knowledge) etc, explaining \[(some portion missing in original text) surrender at the divine feet\] by the verb, and due to explaining the attainment of bhagavath kainkaryam which is the purushArtham (goal) after being freed from hurdles, the nature of SaraNAgathi (dhvaya mahA manthram) which has two sentences, are also explained in detail.
+
+Further, by explaining that this pursuit of the means will be supported by abandonment of all other efforts, explaining that emperumAn remains as the distinguished means, explaining the elimination of all hurdles as a result of pursuit of the means, explaining the attainment of the goal, charama SlOkam is also explained.
+
+Thus, as this prabandham reveals in detail, rahasya thrayam (the three secrets) which are to be known by the servitor of bhagavAn, who has no expectation other than kainkaryam and has no means other than bhagavAn, this prabandham should be recited and meditated upon every day by the best among the noble devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avA aRach chUzh ariyai* – AzhwAr is calling sarvESvaran who is the benefactor of all desires, with the name hari (which means one who takes away) without any other adjective, since he came and united to eliminate \[fulfil\] AzhwAr’s deep affection.
+- *ayanai aranai* – One who is the antharAthmA for brahmA and rudhra who are part of his wealth. avA aRach chUzh means – uniting to eliminate the craving of those devotees who crave to see him. By saying “ayanai, aranai” in the context of sAmAnAdhikaraNyam (multiple aspects/forms having one common substraum), AzhwAr decimates the doubt of lordship on brahmA and rudhra. Since their nature, existence, activities and inaction are at the disposal of ISvara, their true nature is pArathanthriyam (total dependence) only; their control \[over materialistic aspects in this world\] were granted by bhagavAn based on their karma. There is another way to explain this to those who cannot understand this principle of sAmAnAdhikaraNyam. That is – “ayanai – aranai – avA aRRu – ariyai alaRRi – vIdu peRRA” (abandoning the desire for brahmA and rudhra, crying out for hari and got liberated), or “ayanai aranai – avA aRach chUzh ariyai alaRRi, avA aRRu vIdu peRRa” (Crying out to hari who fulfils the desire of brahmA and rudhra by surrounding them, got liberated after having his desire fulfilled).
+- *alaRRi avA aRRu vIdu peRRu* – Mercifully spoken by AzhwAr, cried out for him, attained him, had all the hurdles eliminated and became free from sorrow.
+- *avAvil andhAdhigaLAl ivai ayiramum* – The thousand pAsurams resulted from AzhwAr’s forceful devotion. AzhwAr’s SrI maithrEya bhagavAn is his avA (desire/affection) \[maithrEya rishi raised questions to parASara rishi which resulted in SrIvishNu purANam\]. The thousand pAsurams which were conducted by the teacher, avA. There have been hundred thousand poets after the time of AzhwAr; to consider their poems as good as the sound of the ocean and to ignore those poems and to pursue AzhwAr’s pAsurams is due to these pAsurams being an outcome of AzhwAr’s overwhelming devotion.
+- *mudindha avAvil andhAdhi ippaththu* – This decad is the result of AzhwAr’s paramabhakthi which makes him unsustainable \[in separation from bhagavAn\]. If ISvaran does not help AzhwAr at this stage, his consciousness will be of no use. Up to the previous decad of thiruvAimozhi 10.9 “sUzh visumbaNi mugil”, the pAsurams were conducted by AzhwAr’s parabhakth \[clear knowledge about bhagavAn\]; sUzh visumbaNi mugil decad was conducted by AzhwAr’s paragyAnam \[visualisation of bhagavAn\]; this final decad was conducted by AzhwAr’s paramabhakthi \[unsustainable in separation\]. For those who are having both bhagavAn’s grace and their own effort, at the end of the final body, these parabhakthi, paragyAnam and paramabhakthi will occur; since AzhwAr was divinely blessed with “*mayarvaRa madhinalam*” (unblemished knowledge and devotion) \[thiruvAimozhi 1.1.1\], AzhwAr experienced these in his lifetime itself. AzhwAr’s parabhakthi etc were acquired by sarvESvaran’s mercy which stood in place of bhakthi acquired through karma and gyAna.
+- *aRindhAr piRandhAr uyarndhE* – Those who are well versed in this decad, are at par with nithyasUris, even while being born in this samsAra.
+- *piRandhE uyarndhAr* – The birth of such persons is the same as the incarnation of sarvESvaran.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+
+With this, the English translation to most beautiful thiruvAimozhi of the most exalted nammAzhwAr, comes to an end.
+
+My heart-felt gratitude to SrIman nArAyaNan, AzhwArs and AchAryas for using me as an instrument in this enormous task.
+
+This translation effort would not have been possible without the knowledge acquired from gOmatam SrI u vE sampathkumArAchAryar’s bhagavath vishaya kAlakshEpam. It is also important to recollect vELukkudi SrI u vE krishNan swamy’s kAlakshEpam (CDs) which were very helpful in times of need for clarity.
+
+Special gratitude to puththUr SrI u vE krishNaswAmy iyengAr’s publications with arumpadha urai (notes) which were very helpful during translation. The value of arumpadham is mostly underrated – but they greatly help in understanding complex aspects in the vyAkyAnams.
+
+prapanna vidhvAn SrImAn purushOththama nAidu’s eettin thamizhAkkam (thamizh translation of eedu) played a significant role in this translation effort. All the pramANams are well gathered and explained in thamizh, which makes it easier to translate them in to English.
+
+SrI vAlmeeki rAmAyaNam translation site (<http://www.valmikiramayan.net/>) and our own bhagavath gIthA site () were of significant use.
+
+Finally, I am very thankful to SrI T N krishNan swamy for his proof-reading which eliminated several typos and grammatical errors and his constant support in improving the translations.
+
+Also, I am greatly elated that, by bhagavath sankalpam, this translation effort completed on panguni bharaNi, on the monthly thirunakshathram of asmadhAchAryan, SrImath paramahamsEthyAdhi pattarpirAn vAnamAmalai rAmAnuja jIyar, exactly one month before his annual thirunakshathram, chithrai bharaNi. Without his blessings, this would not have been possible.
+
+Praying to emperumAn, AzhwArs and AchAryas for more such kainkaryams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. Highlighting the way he attained bhagavAn, AzhwAr explains the result of this thiruvAimozhi as the greatness of the birth those who are knowledgeable in this decad.
+
+*avAvaRachchUzh ariyai ayanai aranai alaRRi*  
+*avAvaRRu vIdu peRRa kurugUrch chatakOpan sonna  
+avAvil andhAdhigaLAl ivai Ayiramum mudindha  
+avAvil andhAdhi ippaththaRindhAr piRandhAr uyarndhE*
+
+nammAzhwAr of AzhwArthirunagari cried out with deep affection and became satisfied by the endless union of hari who is having the nature to destroy, antharAthmA for brahmA and the ultimate goal and antharAthmA of rudhra who is the goal for followers of pASupatha school of thought; his desire was fulfilled and he got liberated; he mercifully spoke these thousand pAsurams in anthAdhi form; those who meditated upon this decad of anthAdhi poems, in the state of having his desire fulfilled, among those thousand pAsurams, are born great. “*avAvaRach chUzh ari*” is also explained as “one who fulfills the \[devotees’\] desire which captivates him by surrounding \[the devotee\] with his qualities, and accepts \[the devotee\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। तऩक्कुप् पलऩ् किडैत्त विदत्तै वॆळियिट्टु इत्तिरुवाय्मॊऴिक्कुप् पलमाग, इदिल् ञाऩम् उडैयवर्गळुडैय पिऱवियिऩ् उयर्त्तियै अरुळिच्चॆय्गिऱार्।
+
+*अवावऱच्चूऴ् अरियै अयऩै अरऩै अलऱ्ऱि*  
+*अवावऱ्ऱु वीडु पॆऱ्ऱ कुरुगूर्च् चडगोबऩ् सॊऩ्ऩ*  
+*अवाविल् अन्दादिगळाल् इवै आयिरमुम् मुडिन्द*  
+*अवाविल् अन्दादि इप्पत्तऱिन्दार् पिऱन्दार् उयर्न्दे*
+
+अडियार्गळुडैय आसै तीरुम्बडि ऎल्लैयिल्लाद सम्च्लेषत्तैप् पण्णुगैयाले तुक्कत्तैप् पोक्कुम् अरियाय्, प्रह्मावुक्कु अन्दरात्मावाय्, अप्पडिये रुत्रऩुक्कुम् अन्दरात्मावाऩ परमप्राप्यबूदऩैक् कूप्पिट्टु तऩ् आसै तीरप्पॆऱ्ऱु मोक्षत्तैप् पॆऱ्ऱ तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द सिऱन्द अन्दादिप् पासुरङ्गळाग अमैन्द इवैयायिरमुम् परबक्तिरूबमाग मुडिन्द आसैयिले अन्दादिगळाऩ इप्पत्तैयुम् अऩुसन्दित्तवर्गळ् इव्वुलगिल् पिऱन्दे मेऩ्मैयै अडैन्दवर्गळ् आवार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हन्नॊंदनॆय पासुरम्-  
+भगवंतनन्नु पडॆद मार्गवन्नु आळ्वाररु मुख्यवागिसि, ज्ञानवंतरागि जन्मवन्नॆत्तिरुव ऎल्लरिगू तिरुवाय्मॊऴिय श्रेष्ठत्ववन्नु कारणवागिरिसिकॊंडु आळ्वाररु विवरिसिद्दारॆ.  
+***अवावऱच्चूऴ् अरियै अयनै अरनै अलऱ्ऱि,  
+अवावऱ्ऱु वीडुपॆऱ्ऱ कुरुगूर् च्चडगोपन् शॊन्न,  
+अवाविल् अन्दादिगळाल् इवै आयिरमुम् , मुडिन्द  
+अवाविल् अन्दादि इप्पत्तऱिन्दार् पिऱन्दार् उयर्न्दे ॥***  
+आळ्वार् तिरुनगरिय नम्माळ्वाररु हरियन्नु अत्यंत आळवाद प्रीतियिंद कूगि करॆदरु मत्तु अवन कॊनॆयिल्लद समागमदिंद अतीव तृप्ति हॊंदिदरु. ब्रह्मन अंतरात्मवन्नु मत्तु पाशुपत शालॆय गुरियन्नु हॊंदिरुव रुद्रर हिंबालकर परमगुरि मत्तु अंतरात्मवन्नु नाशमाडिद गुणवुळ्ळवरु. आळ्वारर आसॆयु पूर्णवायितु मत्तु अवरु स्वतंत्ररादरु, (मोक्ष हॊंदिदरु) , अवरु ई साविर पासुरगळन्नु अंतादि पद्यगळ रूपदल्लि हाडिद्दारॆ. यारु ई अंतादि पद्यगळन्नु ई पदिगॆयल्लि, साविर पासुरगळ जॊतॆयल्लि अर्थपूर्णवागि ध्यानिसुत्तारो, अवर आसॆगळु संपूर्णवागुत्तदॆ मत्तु अवरु हुट्टिनिंदले श्रेष्ठरॆनिसिकॊळ्ळुत्तारॆ. “अवावऱ चूऴ् अरि” ऎंदरॆ “यारु तम्म कल्याण गुणगळिंद सुत्तुवरॆयल्पट्ट तम्म भक्तर आसॆगळन्नु पूरैसि, आ भक्तरन्नु स्वीकरिसुवरो , “ ऎंदू विवरणॆ नीडलागिदॆ.  
+  
+**तिरुवाय्मॊऴि संपूर्णम्  
+नम्माळ्वार् तिरुवडिगळे शरणम्**
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु- **भगवानुडिनि तानु साधिंचिन विधानान्नि नॊक्कि चूपिस्तू, आळ्वारु ई तिरुवाय्मॊळि गॊप्पतनान्नि, ई पदिगमु यॊक्क परिज्ञानं उन्नवारि पुट्टुक यॊक्क गॊप्पतनान्नि विवरिस्तुन्नारु.
+
+अवावऱच्चूळ् अरियै अयनै अरनै अलऱ्ऱि  
+अवावऱ्ऱु वीडु पॆऱ्ऱ कुरुगूर्‌ च्चडगोबन्‌ शॊन्न  
+अवाविल्‌ अंदादिगळाल्‌ इवैयायिरमुं  मुडिंद  
+अवाविल्‌ अंदादि इप्पत्तऱिंदार्‌ पिऱंदार्‌ उयर्ंदे
+
+आळ्वार्तिरुनगरिकि चॆंदिन नम्माळ्वार्लु तन अगाध प्रेम, भक्तुलनु आर्तितो अंदिंचि, ब्रह्म रुद्रुल अंतरात्म अयिन आ हरितो शाश्वत ऐक्यतनु पॊंदारु; वारि कोरिक नॆरवेरि मुक्ति पॊंदारु; वारु कृपतो ई वॆय्यि पाशुरमुलनु अंदादि रूपंलो पाडारु; आ वॆय्यि पाशुरमुललो, तन कोरिक नॆरवेरबडालनि ई  पदिगान्नि ध्यानं चेसिन वारु, गॊप्प जन्म पॊंदिनवारौतारु. “अवावऱच्चूळ् अरि” – “तन गुणालतो तन भक्तुलनु वशमु चेसुकॊनि वारिनि स्वीकरिंचि, वाळ्ळ कोरिकनु नॆरवेर्चुवाडु” अनि विवरिंचबडिंदि.
+</details>
 </details>
 </details>

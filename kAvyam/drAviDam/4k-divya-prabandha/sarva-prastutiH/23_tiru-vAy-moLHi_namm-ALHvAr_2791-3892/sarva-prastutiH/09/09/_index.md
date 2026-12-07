@@ -1,10 +1,9 @@
 +++
 title = "+०९ मल्लिगैकमळ्तॆन्रलीरुमालो\\!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 शठ-रिपुर् इति नौका-मार्ग-मध्ये ऽवसन्नो
 व्रज-कुल-वृषभस्यासङ्गतो गोपिकानाम् ।
@@ -12,7 +11,7 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 विरह इह तु सन्ध्या-काल एवाऽऽप्य रौति ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - मन्दाक्रान्ता
 </details>
@@ -37,7 +36,7 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "नगरे स्थितौ श्वशुरस्य श्वश्र्वाश् च संकोचेन स्वामिना सह यथेच्छं विनियोगः कर्तुं न शक्यते" इति काननैकान्ते ऽनुभवाय मनोरथं कृत्वा गतां स्वामिनीम् "कान्तार-मध्ये विजने विसृष्टा बालेव कन्या विललाप सीता" (रा॰ सुं॰ २८.२) इत्य् उक्त-[[प्रकाररेणाक्रोशयद्यथा|प्रकारेणाक्रोशयद् यथा]]; तथा तत्-तिरुनावायि प्रविश्यानुभवितुं मनोरथं कृतवतो ऽस्य बाधक-वर्गाद् भयेनाक्रोश-योग्यता निष्पन्ना[^9_0_2]। पेत्ति[^9_0_3], एकस्मिन् दिने [[नम्बितिरुवरङ्गनारायणदास रित्युच्यमान|नम्बितिरुवरङ्गनारायणदासर् इत्य् उच्यमान]] एको मत्-समीपे[^9_0_4] [[तिरुवाय मोलिं|तिरुवाय्मोलिं]] श्रुत्वा तत्र[^9_0_5] गतः, "अद्य पिल्लै-समीपे[^9_0_4] विनोदः[^9_0_6] को वा?" इत्य् अपृच्छत्। तद्-अनन्तरम्, "निवर्तकस्य पापाभिधानां (स॰ ह१५) [[शान्तिमकुर्मे|शान्तिम् अकुर्म]]" इत्य् अवदत्, "श्वो [[मल्किापरिमलित|मल्लिका-परिमलित]]-दक्षिणानिलः सन्ध्या-विग्रहश् च[^9_0_8] किम्?" इत्य् अवदद् इति श्रुतम्।
 
@@ -59,7 +58,7 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 जिस प्रकार 'नगर में रहते सास और ससुर के संकोच से पति के साथ इच्छानुसार कोई व्यवहार नहीं कर सकते, वन में जायेंगे तो स्वतन्त्रता रहेगी' इस अभिप्राय से एकान्त में अनुभव करने के लिए श्रीजनकनन्दिनी भगवान् के साथ वन में गई; परन्तु वहाँ पर विरोधिवर्ग ने आकर 'निर्जन वन में छोड़ी गई बालिका के समान श्रीसीताजी विलाप करने लगीं' इस कथन के अनुसार उन्हें रोने के लिये विवश कर दिया; उसी प्रकार तिरुनावाय दिव्यक्षेत्र में पहुँचकर परिपूर्ण अनुभव करने का मनोरथ रखने वाले आल्वार को भी यहाँ पर विरोधिवर्ग से भयभीत होकर रोने-चिल्लाने की अवस्था प्राप्त हुई है । पूर्व दशक में आल्वार ने प्राप्यवस्तु की प्राप्ति के विविध प्रकारों का मनोरथ किया; मनोरथ करते ही उस वस्तु के न मिलने से, व्रज में गाय चराने के लिए भगवान् कृष्ण के चले जाने पर दिन भर उनका वियोग प्राप्त करने वाली गोपियों ने सन्ध्याकाल में जिस दुःख का अनुभव किया था, उसी दुःख का अनुभव यहाँ पर आल्वार अकेले ही कर रहे हैं । ब्राह्मणों का सन्ध्यावन्दनादि नित्य कर्म के समान, गोपजाति का गोचारण नित्यकर्म होने से उसी के अनुरूप भगवान् श्यामसुन्दर भी प्रतिदिन, सखाओं के साथ गायों को चराने के लिये वन में जाते थे । इधर गोपियों को भगवान् के विरह में दिन भर का एक-एक क्षण युग-युग के समान प्रतीत होता था। सन्ध्याकाल में जब गो- गोपों के साथ गोपाल घर लौटते तब गोपियाँ कन्हैया के मुखारविन्द का दर्शनकर दिन भर की विरह व्यथा को विराम देती थी । बीच-बीच में आंखों के पलक गिरने से दर्शन में विघ्न पड़ता तो पलक निर्माता विधाता को कोसती हुई मूर्ख बताती । इसी क्रम में किसी दिन सबको सम्हालते हुए गोपालकृष्ण सबके पीछे आते और आगे आने वाली हजारों गायों से शीघ्र दर्शन न मिलता तो दिन भर का विरह सहन करने वाली गोपियों को उन कतिपय क्षणों को बर्दाश्त करने में असह्य हो जाता; वे दर्शन के विलम्ब से व्यथित होकर विलाप प्रलाप करने लग जातीं । उस समय सर्वत्र व्याप्त मल्लिका प्रभृति पुष्पों की सुगन्ध, पक्षियों का कलरव, मलय वायु, चन्द्र की चन्द्रिका इत्यादि उद्दीपक पदार्थ भी उपस्थित होकर विरह दुःख को अत्यधिक बढ़ा देते हैं । इन्हीं सबका अनुभव करते हुए इस दशक में आल्वार, गोपीभाव में आकर नाना प्रकार से प्रलाप करने लगते हैं ।
 
@@ -75,5 +74,60 @@ It is evening when the cool southerly breeze wafts the sweet fragrance of the Ja
 Nampi Tiruvaraṅka Nārāyaṇa Tācar, a disciple of Nampiḷḷai attended the latter‘s discourses of Tiruvāymoḻi. One day, Tācar happened to meet Peṟṟi, a disciple of Nañcīyar, the preceptor of Nampiḻḷai. Asked about the particular decad. currently discoursed upon delightfully by Nampiḷḷai, Tācar told Peṟṟi, “Today, the learned lecturer completed the decad commencing with the words ‘Arukkum viṉai’ (9-8); tomorrow we shall listen to the discourse on the next decad, known as the evening brawl.”
 
 When Emperumāṉār (Śrī Rāmānuja) was studying this decad under Tirumālai Āṇṭāṉ, the latter said, Āḷavantār used to say that the Āḻvār suffered as much as all the cowherdesses of Virundāvan did suffer in one night, due to Lord Kṛṣṇa’s desertion of them”, “No”, interrupted Emperumāṉār, “Sire, please say that he suffered all those pangs in the space of an evening, as a whole night is too long a period to keep him alive despite the pangs of separation from the Lord”. Indeed, a moment’s absence from God is an age of pangs to the love-lorn Saints; time seems stretched into an eternity and, during such moments, the very objects which cater to one’s pleasures seem to be the instruments of torture, wantonly designed to aggravate their sufferings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad, AzhwAr who was engaged in the desire towards the goal, observed that though archAvathAram of emperumAn which is easily enjoyable is present in close proximity, ISvara who is the enjoyable entity was not in his reach, highlighted the following aspects of the enjoyable ISvara, due to his impatience in dealing with the delay in enjoying emperumAn:
+
+1.  his pleasing nature 2.  his ways of protection 3.  his having pleasant limbs 4.  his having vehicle matching his form 5.  his easy approachability for his devotees 6.  his unbounded simplicity 7.  his having most generous forms 8.  his great union 9.  his intent glances etc 10. his having amazing forms which is the reason for his separation being unbearable
+
+Meditating upon these, due to the sorrow of not being able to enjoy such enjoyable emperumAn as desired, and due to breaking down as a result of seeing entities which remind him of emperumAn and his fondness, [AzhwAr](https://srivaishnavagranthamstamil.wordpress.com/2019/08/14/anthimopaya-nishtai-18/) calls out being unable to bear the separation even for a fraction of a moment. He sings it in the mood of gOpikAs who were seeing the sunset and were unable to bear the delay in krishNa’s arrival in the evening time after tending the cows.*  *
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+sIthAp pirAtti who thought that she could enjoy with perumAL (SrI rAma) in privacy in the forest thinking “If we remain in the capital city \[ayOdhyA\], we will not be able freely interact with perumAL due to the presence of in-laws”, was made to call out saying as in SrI rAmAyaNam sundhara kANdam 28.2 “*kAnthAra madhyE vijanE visrushtA bAlEva kanyA vilalApa sIthA*” (That sIthA cried like a young girl who was left alone in an uninhabited forest). Similarly, AzhwAr who desired to enter and enjoy in thirunAvAy ended up calling out in fear of the enemies.
+
+Once peRRi (an AchArya) asked nambi thiruvaranga nArAyaNa dhAsar who was returning after hearing thiruvAimozhi from me \[nampiLLai\] and reaching there \[peRRi’s residence\] “What is new with nampiLLai today?” nambi thiruvaranga nArAyaNa dhAsar said “We completed hearing nampiLLai’s lecture on aRukkum vinai \[previous\] decad”. peRRi said “So, you will be enjoying malligai kamazh thenRal (this decad) and mAlaip pUsal (romantic fights in the evening time)”
+
+ALavandhAr would mercifully explain “AzhwAr desired the attainment of emperumAn in the previous decad; since he did not see that he was getting the result he was desiring for, he himself is undergoing the pain of all of the residents of thiruvAyppAdi (gOkulam) in separation of krishNa in one night”. \[As this was explained by thirumAlai ANdAn\] emperumAnAr mercifully heard this and said “Since AzhwAr is already very weakened due to the suffering, he cannot withstand such sorrow now; hence AzhwAr is going through suffering \[of gOpikAs\] in one evening time”.
+
+What is it that AzhwAr did in this decad? Since AzhwAr did not leave the samsAra (material realm) which is the hurdle after one acquires knowledge, and since he has desire to reach paramapadham which is the ultimate destination, he was made to suffer at the hands of the hurdles. Even though AzhwAr prayed in thiruviruththam 1 “*poynninRa gyAnam*” when he acquired knowledge and prayed “Mercifully remove my connection with this samsAra which is the hurdle”, emperumAn did not fulfil that desire of AzhwAr thinking “we should get him to sing a few prabandhams”; this decad is explaining how his distaste for such hurdle has developed and become firm now.
+
+How do AzhwAr‘s actions correlate to vEdhantha methods? \[After acquiring knowledge about bhagavAn surviving in this material realm will be most unbearable\] It is explaining the principle which is explained in chAndhOgya upanishath “*thasya thAvadhEva chiram*“. “*thasya thAvadhEva chiram yAvanna vimOkshyE athasampathsyE*” (After acquiring desire to be liberated, I am waiting for a very long time) \[bhagavAn sees it as a short period, AzhwAr sees it as a very long period\].
+
+Subsequently, in thiruvAimozhi 3.8 “mudiyAnE”, AzhwAr explained the weakness attained by his senses; here – AzhwAr is explaining how along with the senses, he, who is the abode of those senses, is becoming destroyed. Azhwar is explaining how his gyAnEndhriyams (senses of knowledge) and karmEndhriyams (senses of action) are all getting destroyed together. For the cowhered girls in thiruvAyppAdi, one evening felt like the fourteen years \[of separation\] in rAmAvathAram. Since the separation there is with emperumAn who is abundant with auspicious qualities, even those feeling of fourteen years will pass; but since AzhwAr is immersed in emperumAn’s nIrmai (simplicity, his mischief), even one day will feel like many eons. \[Will the mischief bind anyone?\] The qualities do not bind one independently, but because of their presence on emperumAn. As in krishNAvathAram, emperumAn himself is very simple and his mischief is greatly relishable, it is difficult to handle the separation. The sensual pleasures which are considered as enjoyable by the worldly people are considered by AzhwAr as hurdles; such AzhwAr is suffering here without attaining emperumAn just as SrI bhIshma who is like a male tiger, was pierced by arjuna’s arrows and was suffering there after being knocked down.
+
+This decad speaks about the sufferings of the residents of thiruvAyppAdi when krishNa would set out to tend the cows, until he returns. That is, just as sandhyAvandhanam (daily rituals) for brAhmaNas, for the cowherds, tending cows is a routine as per their jAthi (varNa); hence it cannot be avoided. In this manner, as krishNa would go behind the cows, the cowherd firls of thiruvAyppAdi would wait and eagerly look forward to the sunset time, when he returns. When he goes to tend the cows, if they spend the day time in anguish in one way, during the sunset time, if the first batch of cows returns and he is not seen with those cows, the cowherd girls cannot bear that sorrow. That is, he would not be present in the first batch and will be in the last batch, to see the anxiety of the cowherd girls. The sunset time when he arrives, has arrived; the cows which accompany him have also arrived; as his arrival is not seen, at that time, the fragrance of jasmine, favourable aspects such as beautiful kurinji tune, southerly breeze, moon, sound of the ocean, curlew and music from flute started causing pain. Even the music from flute will remind his qualities and cause pain. Previously many rAkshasis (demoniac ladies) such as EkAkshi (one eyed), EkakarNi (one eared) et al spoke harsh words to sIthAp pirAtti first and then thought of further tormenting her together; similarly these harmful entities individually and together torment the cowherd girls and called out krishNa; here AzhwAr himself is calling out with the collective tone of all of those cowherd girls.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

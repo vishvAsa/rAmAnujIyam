@@ -1,7 +1,6 @@
 +++
 title = "०५ कॊडियार्माड क्कोळूरगत्तुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८९ - ०५</summary>
 
 कॊडियार्माड क्कोळूरगत्तुं पुळिङ्गुडियुम्  
@@ -14,7 +13,7 @@ title = "०५ कॊडियार्माड क्कोळूरगत्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[ध्वजपूर्ण हर्म्य|ध्वजपूर्ण-हर्म्ये]] [[कोलूस्थले|कोळूस्थले]] [[पुलिंगुडिस्थले|पुलिङ्गुडिस्थले]], परिवर्तनं [[विनंव-मेव|विनैवम् एव]] त्वं निद्रां प्राप्य नन्दसीतीदम् । [[दासां|दासानां]] [[निर्वाततवतः|निवारितवतः]] श्रमो वा ऽन्यथैतत् भूमिं दीर्घीभूयाक्रान्तवतः श्रमो वा वद ॥ ५ ॥
 </details>
@@ -34,7 +33,7 @@ and measured the earth and the sky? Tell us.
 ईग आऴ्वाररु भगवन्तनिगॆ आयासवागिदॆयॆन्दु भाविसि दुःखपडुत्तिद्दारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 केतूच्च-वप्र-पिशुनोक्ति-पुरे च चिञ्चा-
 कुड्यां च यत् स्थिरम् उपैषि सुखं स-निद्रः ।
@@ -93,20 +92,20 @@ Which it is, may You unto me disclose.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 प्रलयार्णवे एकाकी शेते इति भीतस्य भयनिवृत्तये, स्नेहिभिर् युक्ते, निर्भये तिरुकुलूर्-तिरुप्पुलिगुडि-प्रभृतिषु स्थलेषु शयन-प्रकारं प्रादर्शयत् स चास्य भय-हेतुर् जातः ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[ध्वज पूर्ण हर्म्य कोलूस्थले|ध्वज-पूर्ण-हर्म्य-कोलूर्-स्थले]] - [[ध्वजाधिक प्रासादविशिष्टे|ध्वजाधिक-प्रासाद-विशिष्टे]] [[तिरुक्कोलू दिव्यदेशे|तिरुक्कोलूर्-दिव्य-देशे ।]] [[शत्रवश्शयन- स्थलं|शत्रवश् शयन-स्थलं]] [[ज्ञात्वाऽभिचरेयुस्तथा|ज्ञात्वा ऽभिचरेयुस् तथा]] [[ध्वजलतां|ध्वज-लतां]] [[बध्वा|बद्ध्वा]] शयनं कर्तव्यं किम् ? [[लताया|लतायाः]] [[भयविषय|भय-विषये]] [[एतत्सदृशो|एतत्-सदृशो]] नास्ति । [[कंसभयेन|कंस-भयेन]] यथा ऽज्ञातो ऽवर्धथाः तथा कुतो न [[तिष्ठे|तिष्ठेः ?]] एतद्-भयं नास्ति किल [[पूर्वगाथायाम्|पूर्व-गाथायाम्]], [[अनुकूल प्रतिकूलविभागमन्तरा|अनुकूल-प्रतिकूल-विभागम् अन्तरा]] संहृतत्वात् । [[पुलिंगुडिस्थले|तिरुप्पुळिङ्गुडि-स्थले]] - [[इदमप्येको|इदम् अप्य् एको]] [[भयहेतुः|भय-हेतुः ।]] [[नानास्थलेषु|नाना-स्थलेषु]] [[शयनकरणं|शयन-करणं]] श्रमाधिक्येनेति तिष्ठति । परिवर्तनं विना - [[सव्यदक्षिणपरिवर्तनं|सव्य-दक्षिण-परिवर्तनं]] विनेत्य्-अर्थः; [[परिवर्तनशब्देन|परिवर्तन-शब्देन]] तन्द्रोच्यते तन्द्रां विनेत्य्-अर्थः । अयम् अर्थः - अस्मद्-अर्थम् अयं [[शेत|शेते]] इति ज्ञात्वा 'स्नेहं [[कर्तुमेकमपि|कर्तुम् एकम् अपि]] न लब्धवान्' इति [[शिथिलीभावं|शिथिली-भावं]] [[विनेति|विनेति ।]] [[एवमेव|एवम् एव]] — [[एवंप्रकारेणैव|एवम्-प्रकारेणैव]] । '[[शयितस्यैकं|शयितस्यैकं]] शयनम् १' इत्य् एव वक्तुं योग्यं, [[शब्दमेकं|शब्दम् एकं]] प्रयुज्य वक्तुम् अशक्यम् इति भावः । त्वं निद्रां प्राप्य नन्दसीतीदम् - अविकारी त्वम् एक-प्रकारेण निद्रां प्राप्य तेन प्रीतो [[भवसीत्यत्र|भवसीत्य् अत्र]] हेतुः कः ? अस्य मुखे प्रसन्नता वर्तते, [[तन्निदानं|तन्-निदानं]] पूर्व [[कस्यचिच्छ्रमस्य|कस्यचिच्-छ्रमस्य]] सद्-भाव एव स्याद् इति तिष्ठति; श्रान्तानां पुनः [[पुनर्निद्राकरणेन|पुनर् निद्रा-करणेन]] मुखे प्रसादस्य दर्शनात् । दासानां दुःखं निवर्तितवतः श्रमो वा - [[श्रीचरणयोः|श्री-चरणयोः]] [[शरणागतानामि- न्द्रादीनामर्थे|शरणागतानाम् इन्द्रादीनाम् अर्थे]] रावणादीन् विनाश्य, तेषां दुःखस्य [[निवर्तनात्तत्प्रयुक्तश्रमो|निवर्तनात् तत्-प्रयुक्त-श्रमो]] वा । अन्यथा -- आहोस्वित् । [[एतद्भूमीमित्यादि|एतद्-भूमिम् इत्य्-आदि]] - - तदानीम् एवोत्पन्नस्य तदानीम् एव विवृद्धस्य सुकुमाराभ्यां [[श्रीचरणाभ्यां|श्री-चरणाभ्यां]] [[काननोच्चस्थलानामपि|काननोच्च-स्थलाणाम् अपि]] मितत्वात् [[श्रीचरणयोः|श्री-चरणयोः]] पीडया वा । वद - - भुजयोः पीडया वा ? चरणयोः पीडया वा ? भुजयोः पीडा [[चेद्भुजौ|चेद् भुजौ]] संवहेयम्, चरणयोः पीडा [[चेच्चरणौ|चेच् चरणौ]] [[संवहेयमिति|संवहेयम् इति]] [[तद्वदेत्याह|तद् वदेत्य् आह ।]] [[स्वरसादेन२|स्व-रसादेन२]] ज्ञातुं [[शक्यमिति|शक्यम् इति]] पृच्छति । [[अभिमत- स्थलेष्वपि|अभिमत-स्थलेष्व् अपि]] कृत्वा [[पारयितुमशक्यं|पारयितुम् अशक्यं]] नास्ति, [[वक्तुमनिच्छंस्तिष्ठतीति|वक्तुम् अनिच्छन् तिष्ठतीति]] तिष्ठति ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'भगवान् प्रलयार्णव में अकेले सोते हैं इस विचार से भयभीत आल्वार के भय को मिटाने के लिये, प्रभु ने प्रेमियों से युक्त और भयशून्य तिरुक्कोलूर - तिरुप्पुलिंगुडि प्रभृति स्थलों में शयन करते हुए अपने रूप को दिखाया, परन्तु वह भी आल्वार के लिये भय का ही कारण बना; यह भय, प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -169,5 +168,99 @@ Which it is, may You unto me disclose.
 \(iii\) The Lord, in His perfect Iconic Form, is seen reposing in the aforementioned pilgrim centres, since long, all for the sake of redeeming His straying Subjects over here. It is indeed noteworthy, rather praiseworthy that He has not changed His posture even once, by turning right or left and yet, for all this immense hardship undergone by Him, none seems to appreciate it. If the Lord has not got up in sheer disgust and gone back to the Celestium, it is because of His fond hope that, some day, some devotees might turn up and appreciate His great gesture.;
 
 \(iv\) The Lord appears to be relaxing after all the labours undertaken by Him on behalf of Indra, spanning, on the very day of His emergence as Vāmana, all the worlds, high and low, setting His tender feet on hill and dale. The Āḻvār enquires of the Lord whether He would not permit him to massage His shoulders or the feet, whichever needed relief from pain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, as emperumAn mercifully shows his merciful resting posture in thirukkOLUr and thiruppuLingudi to remove AzhwAr’s fears, AzhwAr asks him out of fear “instead of engaging in activities, why are you being pleased in mercifully resting like this?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Are you resting in thirukkOLUr and thiruppuLingudi without any distress, due to the fatigue from destroying the enemies and the activity in the incarnation of thrivkirama?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(even to be known by the enemies)  
+kodi – flags  
+Ar – abundantly present  
+mAdam – having mansions  
+kOLUr – thirukkOLUr  
+agaththu – inside
+
+(to doubt that he is resting in many abodes due to the overwhelming fatigue)  
+puLingudiyum – in thiruppuLingudi  
+madiyAdhu – to not leave  
+innE – in this (composed) manner  
+thuyil mEvi – due to mercifully resting  
+nI – you  
+magizhndhadhudhAn – being pleased in this manner
+
+(destroying rAvaNa et al who are enemies of your devotees)  
+adiyAr – devotees  
+allal – sorrow  
+thavirththa – eliminated  
+asaivO – due to the fatigue?  
+anREl – otherwise  
+i – this  
+padithAn – earth  
+nINdu – growing that day  
+thAviya – measured and accepted  
+asaivO – fatigue?  
+anREl – if it is not due to that  
+i – this  
+padidhAn – earth  
+nINdu – growing one day  
+thAviya – measured  
+asaivO – fatigue?
+
+(through your distinguished voice, for me to know the reason for your fatigue and from where you got it)  
+paNiyAy – mercifully tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are pleased to be mercifully resting in this composed manner in thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi, to not leave from there;  are you resting here due to the fatigue of eliminating the sorrows of your devotees or due to the fatigue of growing that day to measure and accept this world? Mercifully tell me. AzhwAr‘s aim is to hold on to the divine feet which measured the world and the shoulders which won over the enemies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodi Ar mAdak kOLUr agaththum* – In thirukkOLUr which is having mansions with flags atop; should you rest here with the flags atop which will let your enemies know your presence and attack you? No one fears for kodi (flag) like AzhwAr \[kodi also means woman in thamizh – as AzhwAr is detached from worldly matters, this is highlighted in chAdu (double meaning)\]. Should you not remain as in the case where your presence was kept secret due to fear for kamsa? In the previous pAsuram, this fear is not there, since both favourable and unfavourable were in annihilated state there \[here, they are abundantly available\].
+- *puLingudiyum* – This is also a reason for AzhwAr’s fear. AzhwAr thinks that emperumAn is resting in many places due to his overwhelming fatigue.
+- *madiyAdhu* – AzhwAr is saying that emperumAn is resting uncomfortably; alternatively, madi – laziness; indicating he is resting without laziness. That is, though knowing well that he is there for us, he does not give up thinking “there is no one approaching me and caring for me”.
+- *innE* – In this manner. Other than saying as in thirumAlai 23 “*kidandhadhOr kidakkai*” (unparalleled resting posture), there are no words to describe him.
+- *nI thuyil mEvi magizhndhadhu thAn* – Why have you who are *avikAri* (immutable), mercifully rested and become pleased? AzhwAr thinks that emperumAn is having a relaxed face and the reason for that is he was fatigued before and those who are fatigued will look relaxed as they get sufficient sleep.
+- *adiyAr allal thavirththa asaivO* – Is it the fatigue of destroying rAvaNa et al for the sake of indhra et al who surrendered at you divine feet, and eliminating their sorrows?
+- *anREl* – otherwise.
+- *ippadi …* – Did your tender divine feet become tired due to measuring the uneven world after growing up quickly on the same day of birth \[as vAmana\]?
+- *paNiyAyE* – Did your divine feet or shoulders become tired? Mercifully tell me; kindly grant me the opportunity to massage your shoulders or the divine feet whichever are tired. AzhwAr is asking emperumAn to speak so that he can find out the fatigue from the pitch of his tone. AzhwAr is thinking – even in dhivyadhESams, nothing is impossible for him; it is just that he has vowed not to speak, he is remaining silent.
+</details>
 </details>
 </details>

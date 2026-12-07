@@ -1,7 +1,6 @@
 +++
 title = "०७ तनिमाप्पुगळेयॆञ्ञान्रुम् निर्कुम्बडियाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६८ - ०७</summary>
 
 तनिमाप्पुगळेयॆञ्ञान्रुम् निर्कुम्बडियाय् तान् तोन्रि  
@@ -14,7 +13,7 @@ title = "०७ तनिमाप्पुगळेयॆञ्ञान्र�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अद्वितीय-महा-कीर्तिर् एव सर्वदा यथा तिष्ठेत् तथा स्वयम् आविर्भूय मुनि-महा-ब्रह्मादि-बीजं भूत्वा लोकांस् त्रीन् अंकुरितान् कृतवतः । अद्वितीय-महादेवस्य किसलय-चरणयोर् अधः प्रवेशम् अन्तरा तद्-दासानाम्, [[अंति|अति]]-महा-संश्लेषानन्द एव प्रतिदिनं सिद्धयत्व् अस्माकम् ॥ ७ ॥
 </details>
@@ -34,7 +33,7 @@ the devotees who sing and praise the ancient god.
 तन्न विशिष्टवाद कल्याणगुणगळन्नु वेदगळु ऎन्दॆन्दू यावागलू, शाश्वतवागि कॊण्डा डुत्तिरुवन्तॆ, प्रकृतियॊन्दिगॆ, सेरि, निद्दॆ माडुत्तिरुवन्तह चेतनरन्नु ऎब्बिसि, अवरु केळदॆये करुणॆयिन्द मूरुलोकगळन्नू सृष्टिसि, आ चेतनरन्नु आ मूरुलोकगळल्लि मॊळॆयुवन्तॆ माडि द, आ लोकगळू ताने असदृशवागि आगुवॆनॆन्दु सङ्कल्पिसिद परदेवतॆयाद स्वामियु, चिगुरि नन्तॆ कॆम्पागियू, मृदुवागियू, तम्पागि, सुगन्धयुक्तवू, सुन्दरवू आद पदकमलगळ कॆळ गॆ होगि, वैकुण्ठदल्लि स्वामिगॆ कैङ्कर्य माडुमदु ननगॆ बेड, इल्लिरुव भागवतर सेवॆगॆ अदु विरोध, आदरॆ अवन कल्याणगुणगळिगॆ, मारुहोगि अवनिगॆ वशपट्टु, अवनिगॆ सेवॆ माडुमदर ल्लिये रुचियुळ्ळ भागवतर सङ्गदल्लिये ननगॆ अधिक प्रीतियु. आ सङ्गम यावागलू ननगॆ दॊरत्तले इरबेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रादुर्भूय स्वयं सु-स्थिरम् अतुल-महा-कीर्ति-सिद्ध्यै भवन् सन्
 ध्यातृ ब्रह्मादि-बीजं परम् उपजनने कर्तुर् अस्यास् त्रि-लोक्याः ।
@@ -82,13 +81,13 @@ That shall, true to vedic dictum, endure the test of time!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 स्वयं पुरुषार्थत्वेनागच्छन् भगवद्-अनुभवो ऽपि मम नापेक्षितः; भागवतैस् सह, मिलितेनानुभूयमानो भगवद्-अनुभव एव काल-तत्त्व-स्थिति-पर्यन्तं मम भूयाद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 अद्वितीय-महेत्यादि - उपमानरहिता, श्लाघ्या कीर्तिर् एव काल-तत्त्व-पर्यन्तं यथा तिष्ठेत् तथा । स्वयम् आविर्भूय - अव्यक्तशरीरः स्वयम् एव । मुनि-महा-ब्रह्मादि-बीजं भूत्वा - [[आविभूय|आविर्भूय]] - अर्थिनाम् अभावे ऽपि पूर्णः सन् वर्तमानः, स्वयं स्वफलतया 'बहु स्याम्' इत्य् आविर्भूय । मुनि-महा-ब्रह्मादि-बीजं भूत्वा - संकल्पयत्-परब्रह्म-रूप-परम-कारणं भूत्वा । मुनि-शब्देन [^10_7_1] त्याग्य् उच्यते । देशान्तर्गतां प्रजां यथा माता स्मरेत्, तथा 'इदम्[^10_7_2] कथं जातम्' इति श्री-हृदयेन स्मृत्वा परब्रह्म-भूतः स्वयम् एव त्रिविध-कारणं भूत्वा । लोकांस् त्रीन् अंकुरितान् कृतवतः - कार्य-वर्गः सर्वो ऽपि स्वस्मिन् यथाङ्कुरितः स्यात् तथा कृतवान् बहु-भवन-सङ्कल्पावस्थितिर् इयम् । [[अदिती येत्यादि|अद्वितीयेत्यादि]] - असदृश-परदेवतस्य, किसलयवत् स्थितयोः श्री-चरणयोर् अधः प्रवेशम् । इदम्
 
@@ -102,7 +101,7 @@ That shall, true to vedic dictum, endure the test of time!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पुरुषार्थरूप में स्वयम् उपस्थित भगवान् का अनुभव भी अकेले मुझे नहीं चाहिए; अपितु भागवतों के साथ मिलकर ही ' अनन्तकाल तक वह अनुभव मुझे मिलता रहे - यह अभिलाषा, प्रस्तुत गाथा से व्यक्त की जा रही है ।
 
@@ -179,5 +178,139 @@ That shall, true to vedic dictum, endure the test of time!
 \(i\) Here is a case of the Āḻvār wanting to reach the farthest limit of God-enjoyment, culminating in rapturous rapport with His devotees (these virtually taking the place of God) and abiding in it, for all time.
 
 \(ii\) The Lord’s peerless glory referred to here, is His extraordinary grace in thinking of resuscitation of the Universe, lying dormant in a subtle state, without distinction of name and form and putting it back on its feet,. Himself being the triple cause (material, operative and instrumental) for such an evolution. The chief merit of this creation is the opportunity it provides unto the creatures to exhibit their gratitude unto their Creator, the great Benefactor, by seeking His lotus feet, as their sole refuge. In the present context, the Āḻvār’s ultimate goal, however, extends up to the devout who thus seek refuge at the Lord’s lovely feet and it is the incessant communion with these Vaiṣṇavas (Lord’s ardent devotees) that the Āḻvār avidly longs for.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “I don’t need the bhagavath anubhavam (enjoying bhagavAn) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thani – distinguished  
+mA – great  
+pugazhE – his qualities which highlight his kAraNathva (being the cause)  
+engyAnRum – always  
+niRkumpadiyA – to firmly remain (as highlighted popularly in vEdhAntham)
+
+(during the time of creation, without any expectation)  
+thAn – himself  
+thOnRi – incarnating with the intent to engage in creation (as said in “*prArthurAsIththamOnutha:*“)  
+muni – to meditate upon creation (as said in the vow “*bahusyAm*“)  
+mAp piramam – being explained by the term “para brahmam”  
+mudhal – primary  
+viththAy – material cause  
+ulaga mUnRum – the three worlds  
+muLaippiththa – created  
+thani mAth theyvam – the distinguished supreme lord’s  
+thaLir – very tender  
+adik kIzh – under the divine feet  
+pugudhal anRi – instead of attaining  
+avan adiyAr – for the bhAgavathas who were enslaved by his such qualities  
+nani – very  
+mA – best  
+kalavi inbamE – the joy of being united with them  
+nangatku – for us  
+nALum – always  
+vAykka – should occur.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva, remains firmly always, meditating upon creation, being explained by the term “para brahmam”, created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thani mA …* – To have the incomparable, best qualities remain forever.
+- *thAn* – one who has primordial matter as his body.
+- *thAn thOnRi* – Being complete while there is no one who could pray to him to engage in creation, for his own satisfaction, appeared saying as in thaitithirIya upanishath “*bahu syAm*” (let me become many).
+- *muni mAp pirama mudhal viththAy* – Being the parabrahma, the ultimate cause, which vows. muni – desireless. As a mother would worry for her son who has gone to a distant country, parabrahma himself being the three causes (upAdhAna kAraNa (material cause), nimiththa kAraNa (ancillary cause) and sahAkAri kAraNa (instrumental cause)) worrying for the jIvAthmAs who are in subdued state.
+- *ulaga mUnRum muLaippiththa* – He made sure that all the resulting entities blossom from him; this is how his sankalpam of creating many universes was.
+- *thani …* – Entering under the divine feet of the unparalelled supreme lord; this is the objective of creation. For a chEthana (sentient being), it is apt to surrender unto the divine feet of the benefactor.
+- *anRi* – leaving that aside.
+- *avan adiyAr …* – To eternally have the greatly distinguished union with such SrIvaishNavas who have offered themselves to him seeing such benefactorship.
+- *nangatkE* – For us who desire for this and think “this is the ultimate goal”, this should occur forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says “I don’t need the bhagavath anubhavam (enjoying bhagavAn) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
+
+*thani mAp pugazhE engyAnRum niRkumpadiyAyth thAn thOnRi*  
+*muni mAp pirama mudhal viththAy ulagamUnRum muLaippiththa*  
+*thanimAth theyvath thaLir adik kIzhp pugudhal anRi avan adiyAr*  
+*nani mAk kalavi inbamE nALum vAykka nangatkE*
+
+emperumAn, incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva \[being the cause\], remain firmly always, meditating upon creation, being explained by the term “para brahmam”; he created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎल्ला उलगुक्कुम् कारणऩाऩ सर्वेच्वरऩ् तिरुवडिगळै अडैवदैविड अवऩुक्कु अडियार्गळाऩ पागवदर्गळुडैय सेर्त्तिये नमक्कु ऎऩ्ऱुम् वेण्डुम् ऎऩ्गिऱार्।
+
+*तऩि माप् पुगऴे ऎञ्ञाऩ्ऱुम् निऱ्कुम्बडियात्ताऩ् तोऩ्ऱि*  
+*मुऩि माप् पिरम मुदल् वित्ताय् उलगमूऩ्ऱुम् मुळैप्पित्त*  
+*तऩिमात् तॆय्वत् तळिर् अडिक् कीऴ्प् पुगुदल् अऩ्ऱि अवऩ् अडियार्*  
+*नऩि माक् कलवि इऩ्बमे नाळुम् वाय्क्क नङ्गट्के*
+
+तऩित्तुवमाय् मिगवुम् उयर्न्ददाऩ पुगऴै ऎल्लाक्कालमुम् निऱ्कुम्बडित् ताऩे स्रुष्टियिल् ईडुबट्टु, स्रुष्टियैप् पऱ्ऱिच् चिन्दिप्पदाय्, प्रह्मम् ऎऩ्ऱ वार्त्तैयाल् सॊल्लप्पडुम्, प्रदाऩमाय् उळ्ळ उबादाऩ कारणमाऩ मूऩ्ऱु उलगङ्गळैयुम् पडैत्त, तऩित्तुवम् वाय्न्द परदेवदैयिऩ् सुगुमारमाऩ तिरुवडिगळिऩ्गीऴे सेरुवदैविड अवऩ् अडियार्गळिऩ् मिगवुम् सिऱन्ददाऩ सेर्त्तियिऩ् इऩ्बमे नमक्कु ऎप्पॊऴुदुम् वाय्क्क वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ , “ननगॆ स्वातंत्र्य गुरियाद भगवत् अनुभवद आसॆ इल्ल. आदरॆ, ननगॆ भागवतर आनंदक्कागि भागवतर जॊतॆगॆ कूडि भगवत् अनुभवम् पडॆयुवुदरल्लि अतियाद संतोषविदॆ”  
+**तनि मा पुगऴे ऎञ्जान्‍ऱुम् निऱ्कुम् पडिया त्तान् तोन्‍ऱि  
+मुनि माप्पिरम मुदल् वित्ताय् उलगमून्‍ऱुम् मुळैपित्त,  
+तनिमात्तॆय् वत्तळिर् अडिक्कीळ् पुगुदल् अन्‍ऱि अवन् अडियार्,  
+ननिमा क्कलवि इन्बमे नाळुम् वाय्‍क्क नङ्गट्के ॥**  
+  
+ऎंपॆरुमानरु तम्म विशिष्टवाद गुणवाद कारणत्ववन्नु (अवरे ऎल्लदक्कू कारणकर्त) स्थापिसलु सृष्टियन्नु आरंभिसिदरु मत्तु तम्म सृष्टिय मेलॆ यावागलू स्थिरवागि तॊडगिसिकॊंडु ‘पर ब्रह्मम्’ ऎंदु करॆयल्पडुवरु. अवरु मूल लौकिक कारणक्कागि मूरु लोकगळन्नु सृष्टिसिदरु. अंतह विशिष्टवाद श्रेष्ठ स्वामिय बहु मृदुवाद दिव्य पादगळ अडियन्नु तलुपुवुदर बदलागि , अंतह भगवंतनु तन्न श्रेष्ठ गुणगळिंद गुलामरागि माडिद भागवतर जॊतॆगॆ कूडि अवनन्नु स्मरिसुवुदु नमगॆ सूक्तवादुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** “स्वतंत्र लक्ष्यंगा परिगणिंचबडे भगवत् अनुभवमु नाकु अवसरं लेदु; कानी भागवतुलतो कलिसि वारि संतृप्ति कॊरकै भगवत् अनुभवंलो मुनिगालनुकुंटुन्नानु”. अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+तनिमा प्पुगळे ऎज्ञान्ऱुं निऱ्कुंपडियाय् त्तान्‌ तोन्ऱि  
+मुनि मा प्पिरम मुदल्वित्ताय् उलगं मून्ऱुं मुळैप्पित्त  
+तनि मा त्तॆय्व त्तळिर्‌ अडिक्कीळ्‌ पुगुदलन्ऱि अवन्‌ अडियार्‌  
+ननिमा क्कलवि इन्बमे नाळुं वाय् क्क नंगट्के
+
+“पर ब्रह्म” अने शब्दमुलो विवरिंचिनट्लुगा, भगवानुडु सृष्टि गुरिंचि ध्यानिस्तू तन सर्व कारणत्व गुणान्नि चूपिस्तू सृष्टिंचालने  उद्देश्यंतो अवतरिस्तारु, अतडु प्राधमिक सृष्टिलो भागमुगा मुल्लोकालनु सृष्टिंचाडु; अटुवंटि अत्युन्नत भगवानुडि अति लेत दिव्य पादाल क्रिंद स्थानान्नि पॊंदेकंटे, अतडि गूणालनि कीर्तिस्तू अतडि दासुलुगा उन्न अत्युत्तम भागवतुल संबंधमु नित्यमु कलगालि.
+</details>
 </details>
 </details>

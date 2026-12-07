@@ -1,7 +1,6 @@
 +++
 title = "१० कळिप्पुम् कवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३२ - १०</summary>
 
 कळिप्पुम्गवर्वुमऱ्ऱुप् पिऱप्पुप्पिणिमूप्पिऱप्पऱ्ऱु,  
@@ -36,7 +35,7 @@ When will the day come when I join his devotees?
 अल्पसन्तोषवन्नू, आशॆय हिडितवन्नू तॊडॆदुहाकिद, हुट्टुविकॆयन्नू, दुःखवन्नू \(सङ्कटवन्नू\), मुप्पन्नू, मरणवन्नू नाशपडिसिद, ज्ञानप्रभॆयिन्द कूडिद ज्योतिस्वरूपनॊडनॆ कूडिकॊळ्ळुवुदु ऎन्दिगॆ लभिसुवुदो? हनिसुत्तिरुव आकाशवन्नू ई भूमियन्नू प्रज्वलिसुत्तिरुव चक्रायुधवन्नू शङ्खवन्नू धरिसि रक्षिसुत्तिरुव आश्चर्यकारकनाद सर्वेश्वरन भक्तर \(पादसेवकर\) कूटगळन्नू कूडिकॊळ्ळुवुदु ऎन्दिगो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अल्पस्याप्तिज-मोदतो विरहितः शोकात् तथा ऽप्राप्तितः
 जन्म-व्याधि-जरा-मृतीर् अपनयन् ज्योतिर्मय-स्वात्मना ।
@@ -224,5 +223,106 @@ The Āḻvār replied:
 > body should go and the scene shifted to the uncontaminated High
 > Heavens where I could enjoy the holy company of the ‘Nityas’
 > (ever-free angels) and the ‘Muktas’ (the released souls)”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कळिप्पुम् कवर्वुमऱ्ऱुप् पिऱप्पुप्पिणि मूप्पिऱप्पऱ्ऱु  
+ऒळिक्कॊण्ट चोतियमाय् उटऩ्कूटुवतॆऩ्ऱु कॊलो  
+तुळिक्किऩ्ऱ वाऩिन्निलम् चुटराऴि चङ्केन्ति  
+अळिक्किऩ्ऱ मायप्पिराऩ् अटियार्कळ् कुऴाङ्कळैये.  
+
+kaLippum kavarvum aRRu piRappup piNi mUppu iRappu aRRu oLik koNDa codiyamAi uDan kUDuvadu enRu kolO!
+
+tuLikkinRa vAn in-nilam cuDar Azhi sa'ngu Endi aLikkinRa mAyap pirAn aDiyArgaL kuzhA'ngaLaiyE.
+
+kaLippum kavarvum aRRu, piRappup piNi mUppu iRappu aRRu, oLi koNDa codiyamAi, cuDar Azhi sa'ngu Endi, tuLikkinRa vAn in-nilam aLikkinRa mAyap pirAn aDiyArgaL kuzhA'ngaLai enRu kUDuvadu kol? – When will I be relieved of all the materialistic pleasures, the thoughts about them when I don't have these pleasures, and the never-ending cycles of birth, disease, aging and death, and when will I attain the self-effulgent body and be united with the nitya sUri-s who are eternally serving empirAn who bears the divine cakra and the conch in His hands, and who performs the great wonder of protecting everything including those above the skies (in shrI VaikuNTham) and on this earth?
+
+[[P48]] SvAmi deshikan summarizes the gist of this pAsuram with the words 'sabhyaiH sAdhyaiH sametam' (sabhya - belonging to an assembly, faithful; sAdhya - a particular class of celestial beings) - BhagavAn who is always in the company of the nitya sUri-s and mukta-s who are enjoying the eternal kainkaryam to Him (oLik koNDa cOdiyamAi uDan kUDuvadu enRu kolO!). AzhvAr is expressing his longing for that company of nitya sUri-s and mukta-s along with BhagavAn in this pAsuram - company from which there is no return back to the cycle of birth, aging, suffering and death.
+
+It may be recalled that in the very first pAsuram of this tiruvAimozhi, AzhvAr said that he had all the enjoyment he could desire, without anything left to be desired (kalandu ozhindOm). Now, in the current pAsuram which is the penultimate pAsuram of this tiruvAimozhi, he is saying that he is longing for the day when he can be united with the nitya sUri-s and enjoy the eternal kainkaryam to Him in shrI VaikuNTham. Thus, he is saying that he has something still left to be desired. One may get the impression that the messages of the two pAsuram-s are not totally consistent with each other. That is not the case. In the first pAsuram, AzhvAr refers to his full enjoyment of BhagavAn in this impermanent world, in which there is always a possibility of returning back to samsAra after the current birth ends. AzhvAr wishes the anubhavam expressed in the first pAsuram to continue uninterrupted forever in the future, and this is only possible when he joins the niyta sUri-s in shrI VaikuNTham, with no more return to this world of repeated births and deaths, and that is the thought expressed in the current pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – AzhwAr searches for good company to share the divine experience of bhagavAn‘s qualities thinking “When will I have my worldly difficulties removed and enter the assembly of nithyaSuris (in paramapadham)?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – After saying “*kaLiththEnE*” (enjoyed), AzhwAr says “instead of again being with samsAris (worldly people), when will I enter the assembly of nithyasUris who are leaders for such blissful experience?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaLippum – joy (in worldly gains)  
+kavarvum – craving (in the lack of such gains)  
+aRRu – without  
+piRappup piNi mUppu iRappu aRRu – without janma (birth), vyAdhi (disease), jarA (old age), maraNa (death) which are the cause for such gains and lack of them  
+oLik koNda – that which shines the flame (of knowledge etc)  
+sOdhiyamAy – having beautiful effulgent form  
+thuLikkinRa – raining  
+vAn – sky  
+innilam – earth (which sustains by that rain)
+
+to eliminate from such hardships,  
+sudar – greatly radiant  
+Azhi – chakra (disc)  
+sangu – Sanka (conch)  
+Endhi – holding  
+aLikkinRa – mercifully protecting  
+mAyappirAn – the great benefactor’s  
+adiyArgaL – nithyasUris who are engaged with eternal servitude  
+kuzhAngaLai – assemblies  
+udan – with agreement (to mix as water with water)  
+kUduvadhu – joining  
+enRu kolO? – When
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When will I have my worldly joy (on worldly gains) and craving (for such gains when in lack of such gains) and the root cause of those (joy/sorrow) viz. birth, disease, old age and death eliminated? When will I acquire an effulgent form which makes the flame of knowledge shine and become part of the assemblies of nithyasUris with full agreement (with their principles)? These nithyasUris are engaged with eternal servitude and are the devotees of emperumAn who is the great benefactor, who with his greatly radiant disc and conch, protects the sky which gives rain and the earth which sustains itself by that rain.
+
+It is implied that for those who have all their hurdles removed and have realised their true nature, bhagavAn‘s devotees (nithyasUris) are the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaLippum* – joy derived out of enjoying matters other than that which is related to bhagavAn
+- *kavarvum* – the sorrow derived out of craving for such matters when they are not attained
+- *aRRu* – eliminating
+- *piRappup piNi mUppu iRappu aRRu* – birth which is the cause for such joy/sorrow; disease which naturally follows birth at each stage of life; old age which occurs when one is thinking “at least we can survive with this disease” and finally the death; eliminating all of these
+- *oLikkoNda sOdhiyamAy* – having infinitely radiant body/form which is fully made of pure goodness unlike the body here which is mixed in sathvam (goodness), rajas (passion) and thamas (ignorance)
+- *udan kUduvadhu enRu kolO* – When will I join (that assembly)? Even after knowing that the assembly of bhAgavathas (devotees) is our goal, here one may hesitate to join the assembly due to ahankAram, mamakAram. But nithyasUris (who have pure forms) are not like that – they always enjoy in groups. When will I jostle in the crowd of such nithyasUris?
+- *thuLikkinRa …* – By nature, sky pours down rain; earth flourishes by that; the spectacular emperumAn who protects these with his divine weapons, just like he protected in the seashore (During SrI rAmAyaNa battle, the monkey army went around the camp of SrI rAma and protected him. When in the night they slept due to fatigue, SrI rAma went around all of them with his bow and arrow and protected them mercifully. So whether awake or sleeping, it is emperumAn who is protecting all).
+- *sudar Azhi sangu Endhi aLikkinRa mAyap pirAn* – In paramapadham, his weapons look like ornaments (since there is no use for weapons there); but here in this material realm, they act like weapons.
+- *adiyArgaL kuzhAngaLaiyE* – For such devotee who are won over by such protector, those who are the goal like he himself is, those leaders in (enjoying) bhagavAn‘s qualities, those who are company for *bhOdhayantha:parasparam* (bhagavath gIthA 10.9). In the assembly of such devotees. Like a very hungry person saying “When will I get food?”, AzhwAr is saying with great desire “When will I join those assemblies?”
+</details>
 </details>
 </details>

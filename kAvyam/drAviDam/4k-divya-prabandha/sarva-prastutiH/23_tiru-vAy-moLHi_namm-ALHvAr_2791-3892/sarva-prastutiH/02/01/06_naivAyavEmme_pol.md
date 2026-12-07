@@ -1,7 +1,6 @@
 +++
 title = "०६ नैवायवॆम्मे पोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०६ - ०६</summary>
 
 नैवाय ऎम्मेबोल् नाण्मदिये नीयिन्नाळ्,  
@@ -34,7 +33,7 @@ who carries a discus and rests on five-headed Adisesha?”
 नम्म हागॆ, सङ्कटक्कॊळगाद पूर्णचन्द्रने, नीनु इदुवरॆगॆ करिय आकाशद इरुळन्नु तॊलगिसिदॆ ऎन्दु भ्रमॆगॊण्डु \(हॆम्मॆपट्टु\) क्षीणीसुत्तिरुवॆ. आद्दरिन्द, ऐदु हॆडॆगळ सर्पद हासुगॆय मेलॆ इरुव चक्रायुधधारियाद भगवन्तन सत्यवाद मातुगळन्नु केळि निन्न देहद प्रकाशवन्नु तोर्पडिसुत्तिरुवॆयल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शैथिल्यं त्वं वयम् इव गतस् तन् नवेन्दो ऽञ्जनाभं
 ख-स्थं विध्वंसयसि न तमस् त्व् अद्य मालिन्य-युक्तः ।
@@ -44,7 +43,10 @@ who carries a discus and rests on five-headed Adisesha?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-हे चन्द्र ! किं क्षयवशोऽसि कलावशेष- स्त्वं मादृशोऽद्य गगने न तमोऽपहारी । किं त्वं द्विजिह्नशयनस्य सुचक्रिणस्तत् सत्यं वचो बत ! निशम्य कलाविहीनः ॥
+हे [[चन्न !|चन्द्र !]] किं क्षय-वशो ऽसि कलावशेषः  
+[[सं|त्वं]] [[मादृशो७|मादृशो ऽद्य]] गगने न तमो ऽपहारी ।  
+किं त्वं [[द्विजि|द्विजिह्व]]-शयनस्य सुचक्रिणस् तत्  
+सत्यं वचो बत ! निशम्य कला-विहीनः ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -212,12 +214,11 @@ Reclining on the serpent with its five hoods.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र नैवु आय - कैथिल्यवे स्वभाववागि उळ्ळ, ऎम्मॆपोल - नम्महागॆये नामदियॆ-(दिनगळु अतीतवागि कलामात्रवाद चन्द्रने नि-तेजोरूपियाद नीनु इन्नु - ई कालदल्लि, मै- काडिगॆयन्तिरुव, र्वा-आकाशदल्लिरुव, इरुळ्-कत्तलॆयन्नु, आक शराय्-नाशपडिसुवुदिल्ल, माानु निस्तेजनागि, तम्मुदि क्षीण नागुत्तिद्दीयॆ, आल्-आदुदरिन्द ऐनाय्-बहुमुखगळुळ्ळ (आ नालिगॆ 
-द्वितीय शतक. 
-123 
-युळ्ळ), अरव मेल्-शेषनॆम्ब शयनदमेलॆ, आ-चक्रधरनाद, पॆरुमानार् - स्वामिय, मॆय्-सत्यवाद (भावदल्लि-बरी सुळ्ळाद), वाशकम-मातन्नु केट्टु-केळि, र्उमॆय्-निन्न शरीरदल्लि, नी तेजस्वित्ववन्नु, तोणाये होगलाडिसिकॊण्डॆयो?
+[[P123]]
 
-ता॥ ऎलै चने !, नीनू नन्न हागॆये शैथिल्यवन्नु हॊन्दि कलामात्रनागिद्दीये, आकाशदल्लिरुव अन्धकारवन्नु नीनु नाशपडिस लारॆ, निजस्कनागि क्षीणनागुत्तिद्दीयॆ, इदन्नॆल्ला नोडिदरॆ सुळ्ळु प्रतिज्ञॆगळन्नु माडिद आ शेषशायियाद चक्रपाणिय मातन्नु सत्य वॆन्दु नम्बि नन्न हागॆये नीनू निन्न तेजस्सन्नॆल्ला नाशपडिसिकॊण्डिरु वन्तिदॆ-ऎन्दु भाववु.
+प्र॥ नैवु आय - [[कैथिल्यवे|शैथिल्यवे]] स्वभाववागि उळ्ळ, ऎम्मॆपोल - नम्महागॆये, [[नामदियॆ|नाळ्मदियॆ]] - (दिनगळु अतीतवागि कला-मात्रवाद चन्द्रने), नि - तेजो-रूपियाद नीनु, इन्नु - ई कालदल्लि, मै - काडिगॆयन्तिरुव, र्वा - आकाशदल्लिरुव, इरुळ् - कत्तलॆयन्नु, आक [[शराय्|अराय्]] - नाशपडिसुवुदिल्ल, [[माानु|नीनु]] निस्तेजनागि, तम्मुदि - क्षीणनागुत्तिद्दीयॆ, आल् - आदुदरिन्द, ऐनाय् - बहु-मुखगळुळ्ळ (आ नालिगॆयुळ्ळ), अरव मेल् - शेषनॆम्ब शयनदमेलॆ, आ - चक्रधरनाद, पॆरुमानार् - स्वामिय, मॆय् - सत्यवाद (भावदल्लि - बरी सुळ्ळाद), वाशकम - मातन्नु, केट्टु - केळि, र्उमॆय् - निन्न शरीरदल्लि, नी - तेजस्वित्ववन्नु, तोणाये - होगलाडिसिकॊण्डॆयो?
+
+ता॥ ऎलै [[चने !,|चन्द्रने !]] नीनू नन्न हागॆये शैथिल्यवन्नु हॊन्दि कला-मात्रनागिद्दीये, आकाशदल्लिरुव अन्धकारवन्नु नीनु नाशपडिसलारॆ, [[निजस्कनागि|निस्तेजस्कनागि]] क्षीणनागुत्तिद्दीयॆ, इदन्नॆल्ला नोडिदरॆ सुळ्ळु-प्रतिज्ञॆगळन्नु माडिद आ शेष-शायियाद चक्रपाणिय मातन्नु सत्यवॆन्दु नम्बि नन्न हागॆये नीनू निन्न तेजस्सन्नॆल्ला नाशपडिसिकॊण्डिरुवन्तिदॆ-ऎन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -225,5 +226,125 @@ Reclining on the serpent with its five hoods.
 \(i\) The Moon waxes and wanes because of its different phases, but Parāṅkuśa Nāyakī attributes the waning of the Moon and the resultant diminution of its brightness to a mental malady, on a par with her own.
 
 \(ii\) In her present state of mental depression, the Nāyakī is so sore with the Lord that she says that the Lord’s utterances should not be taken at their face value. No doubt, Śrī Rāma averred that his tongue shall never lie. Unfortunately, however, the Āḻvār reproaches the Lord as being double-tongued like the serpent on which He reclines. The serpent has a double-forked tongue in each of its hoods and here is a serpent with five hoods. And then, it was with His discus that the Lord covered the Sun and converted day into the illusory night; thus, the discus was a pawn in the game, an accomplice of the Lord for carrying out the strategy. If, as Śrī Rāma, the Lord scrupulously adhered to truth, as Śrī Kṛṣṇa, He would not mind swerving from it, if thereby He could do a good turn to His devotees. It could not, therefore, be said that the Lord was guilty of falsehood, merely sticking to the letter with academic zeal, without going into the spiritbehind His actions. The Lord is beneficial to His is devotees both ways, by adhering to the truth, as Śri Rāma did, and swerving from it, as Śrī Kṛṣṇa did. Nunipiḷḷai observed: “We seek shelter alike in Rāma’s truthfulness and Kṛṣṇa’s diplomacy (seeming falsehoods).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नैवाय ऎम्मेपोल् नाण्मतिये नी इन्नाळ्  
+मैवाऩ् इरुळकऱ्ऱाय् माऴान्तु तेम्पुतियाल्  
+[[P15]] ऐवायरवणैमेल् आऴिप्पॆरुमाऩार्  
+मॆय्वाचकम् केट्टुऩ् मॆय्नीर्मै तोऱ्ऱाये.  
+
+naivAya emmE pOl nAN madiyE! nI in-nAL mai vAn iruL agaRRAi mAzhAndu tEmbudiyAl ai-vAi aravaNai mEl Azhip perumAnAr mei vAcagam kETTu un mei nIrmai tORRAyE.
+
+nAN madiyE! nI in-nAL mai-vAn iruL agaRRAi; mAzhAndu tEmbudiyAl naivAya emmE pOl ai-vAi aravaNai mEl Azhip perumAnAr mei vAcagam kETTu un mei nIrmai tORRAyE – Oh moon who used to be full the other day! Today you don't have the power to remove the pitch-black darkness around, because you, just like us, have waned away by trusting the words of the One who reclines of the five-faced serpent AdiSeshan, and you have lost your attribute of being able to remove the darkness in the night.
+
+svAmi deshikan presents the gist of this pAsuram with words 'kArshya dainyAdi kR^ittvAt' - Separation from BhagavAn leads to emaciation and a sorrowful state (kArshyam - thinness, emaciation; dainyam - poor and pitiable condition, dejection, grief, sorrow) - mai vAn iruL agaRRAi mAzhAndu tEmbudiyAl (just like the waning moon that is losing its power to remove the darkness in the night, and looks pitiable).
+
+There is a shlokam in shrImad BhAgavatam that conveys the same message as the current pAsuram -
+
+त्वं यक्ष्मणा बलवताऽसि गृहीत इन्दो  
+क्षीणस्तमो न निजदीधितिभिः क्षिणोषि।  
+कच्चिन्मुकुन्दगदितानि यथा वयं त्वं  
+विस्मृत्य भोः स्थगितगीरुपलक्ष्यसे नः॥  
+
+tvaM yakShmaNA balavatA'si gR^ihIta indo
+
+kShINas-tamo na nija dIdhitibhiH kShiNoShi ।  
+
+kaccin mukunda gaditAni yathA vayaM tvaM
+
+vismR^itya bhoH sthagita gIr-upalakShyase naH ॥ --- bhAga 10.90.18  
+Meaning:  
+
+My dear moon, having contracted a severe case of some consumptive disease, you have become so emaciated that you are unable to dispel the darkness with your rays. Or is it that you appear [[P16]] dumbstruck because, like us, you cannot remember the encouraging promises mukunda once made to you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, on seeing the crescent moon (which is in its minimal size), parAnkusa nAyaki says “did you also believe in the false promises of emperumAn and suffer like me?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – Crescent moon (in its minimal size) appeared next to the cloud; parAnkusa nAyaki says to him “it appears that you have become weak”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naivu – becoming weak only  
+Aya – having it as nature  
+emmE pOl – like us  
+nAL – crescent shaped (1/16th of the size of full moon)  
+madhiyE – oh chandra!  
+nI – you (who are radiant)  
+innAL – on this day (right now)  
+mai – like very dark color paste  
+vAn – in the sky  
+iruL – darkness  
+agaRRAy – unable to eradicate it;  
+mAzhAndhu – losing the shine  
+thEmbudhi – you have waned  
+Al – thus  
+aivAy – having many faces and two tongues (to lie)  
+aravaNai mEl – on the serpent bed  
+Azhi – one how has the divine sudharSana chakram  
+perumnAnAr – having great glories (who teaches them to lie)  
+mey – big lie  
+vAsagam – words  
+kEttu – after hearing  
+un – your  
+mey – in the form  
+nIrmai – the ability to uplift  
+thORRAyE – have you lost?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh crescent shaped moon! You have also naturally become weak like us. You (who are shining) are not removing the darkness in the sky now, which looks very black in color; you have also lost your shine. Thus, did you also lose the shine in your form on hearing (believing) the false promises of emperumAn who is resting on the serpent bed having the sudharSana chakram in his hand?
+
+“*nAL madhi*” also means new moon. “*mai vAn iruL*” also means black big darkness. This indicates that those who shine with great qualities lose their shine when emperumAn delays his arrival and not fulfilling his commitment towards them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *naivAya emmE pOl* – having weakness like us; embodiment of weakness. srI rAmAyaNam sundhara kANdam 15.22 “*sabankAm analankArAm vipadhmAmiva padhminIm \| …*” which describes sIthA pirAtti’s form is quoted here. sabankAm – raised from the earth – dusty; analankArAm – having no decoration – since she is in separation, she did not clean and decorate herself; vipadhmAmiva padhminIm – a pond which is without the lotus flower – she looks in so much sorrow that even if srI rAma arrives, her sorrow will not be removed. srI rAmAyaNam sundhara kANdam 15.26 “*avyakthalEkAmiva chandhralEkAm pAmsupradhigdhAmiva hEmalEkAm \| kshathaprarUdAmiva bANalEkAm vAyuprabhagnAmiva mEgalEkAm* \|\|” (sIthA pirAtti looks like a moon without the shine, pure gold with a dust cover, a wound which is covered with a layer of skin on top and group of clouds devastated by a great wind) is also quoted here.
+- *nAL madhiyE* – Oh full moon! Oh moon that was full before (now waned)! Just as it is said in “*nAtpU*” young/fresh flower, here it also means young moon (not full in size).
+- *nI* – you who are pleasant for our sight.
+- innAL – now
+- *mai vAn iruL agaRRAy* – explained as, you, who are without any defect, are not removing the darkness in the sky; also explained as, you are not removing such black dense darkness. Just as a weak enemy would be crushed by a strong person, the darkness is crushing you who are weak now.
+- *mAzhAndhu thEmbuthiyAl* – you have waned now and lost your shine.
+- *aivAy …* – Did you get caught in his big lies? As said in nAchchiyAr thirumozhi 10.3 “*tham pAmbu pOl nAvum iraNduLavAyiRRu*” (like his serpent \[bed\], he too has two tongues \[which means he does not speak the same way all the time\]) – if he has one mouth to lie, his servants have 5 mouths to lie. He learns to lie from his bed.
+- *Azhip perumAnAr* – Even the serpent (Adhi sEsha) looks a little better in comparison to sudharSana chakram. When krishNa wanted to turn day into night, it was the sudharSana chakram which made it happen. When these servants of emperuAn are glorified for helping, no wonder they are chastised when the desires are not fulfilled.
+- *perumAnAr* –  He is such a great master in telling lies that all these servants of his learn the art of telling lies from him.
+- *Azhip perumAnAr* *mey vAsagam* – When it is said as “*mey vAsagam*” (truthful words), why it is explained as “poy” (lie)? “*mey vAsagam*” is used to distinguish the commoners’ lies from emperumAn’s lies \[viparItha lakshaNA – satirically using the opposite word\]. He said “*Ethath vratham mama*” (this is my vow) in srI rAmAyaNam and you believed his words. Since those words are not fulfilled yet, she says that “it is a lie”. His truthful words in srI rAmAvathAram and his lies in krishNAvathAram are the refuge for the devotees \[In 4th pAsuram, his lies are explained\].
+- *un meyn nIrmai thORRAyE* – you lost your beauty! You, who mercifully help remove darkness of the world, have lost your shine yourself.
+</details>
 </details>
 </details>

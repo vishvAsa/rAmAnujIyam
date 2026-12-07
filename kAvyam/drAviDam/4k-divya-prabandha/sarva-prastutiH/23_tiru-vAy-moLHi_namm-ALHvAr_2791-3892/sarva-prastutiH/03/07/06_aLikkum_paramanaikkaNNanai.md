@@ -1,7 +1,6 @@
 +++
 title = "०६ अळिक्कुम् परमनैक्कण्णनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८४ - ०६</summary>
 
 अळिक्कुम् परमऩै कण्णऩै  
@@ -40,7 +39,7 @@ and protect us in this birth and in all our future births:
 कृपॆयन्नु तोरुव परमपुरुषनन्नु, अत्याकर्षकनन्नु \(श्रीकृष्णावतारियन्नु\), चक्तायुधधारियाद प्रभुवन्नु, जेनुऒसरुत्तिरुव परिमळपूर्णवाद हारवन्नु धरिसिद परिशुभ्रवाद रत्नद बण्णदवनन्नु, नम्म स्वामियन्नु, तेजस्सिनिन्द तुम्बिद ज्योतिस्वरूपियन्नु, अन्तरङ्गदल्लि नॆलॆगॊळिसिकॊण्डिरुववरु बेसरगॊळ्ळदन्तॆ \(नम्म\) ऒडॆतन माडुत्ता नम्मन्नु जन्मजन्मगळल्लू रक्षिसतक्कवरे कण्डिरा. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृष्णः परमः पालक उच्-चक्र-धरेशो
 नाथो मणि-वर्णो मधु-गन्धाढ्य-तुलस्या ।
@@ -237,5 +236,83 @@ With fragrance full, shedding honey in plenty.
 \(ii\) *The (beneficent) discus*: The Lord would not only give of Himself to His devotees but also give them His extraordinary weapons as He did in the case of King Ambarīṣa. The Lord’s alert discus served as the King’s bodyguard and went in hot pursuit of sage Durvāsa.
 
 \(iii\) No doubt, the Āḻvār courted, in the opening song of this decad, future births, if he could thereby serve the Lord’s devotees without break but now, the protection extended by them unto him, referred to in this song, would be by way of safeguarding him against the pitfalls leading to rebirth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – AzhwAr says “Those who enjoy in heart, all the previously mentioned qualities such as saundharyam (beauty) etc. collectively, are my protectors always”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Those who enjoy the radiant emperumAn who lets the ananyaprayOjanars (devotees who are exclusively focussed on kainkaryam) enjoy his divine bodily beauty are my protectors”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aLikkum paramanai – (while helping others) there is none greater than him in giving (himself)  
+kaNNanai – being subservient (to be at the disposal of his devotees)  
+Azhip pirAn thannai – the beautiful combination of his divine hand and the sudharSana chakra (disc)  
+thuLikkum naRum kaNNi – the beauty of the fragrant garland with flowing honey  
+thU maNi – like a flawless precious stone  
+vaNNam – form  
+pirAn thannai – bestowing (manifesting)  
+emmAn thannai – being the master who enslaved me  
+oLik koNda – acquiring shine (as a result of that)  
+sOdhiyai – one who is having splendour  
+uLLaththu – through the heart  
+koLLumavar kaNdIr – those who enjoy  
+emmai – us  
+salippu inRi – firmly (ensuring that we don’t seek ulterior benefits)  
+ANdu – engaging us in their service  
+sanmam – in this birth  
+sanmAntharam – in the subsequent births  
+kAppar – they will protect
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn (while helping others) has none greater than him in giving (himself) and is subservient (to be at the disposal of his devotees); he became my master by manifesting the beautiful combination of his divine hand and the sudharSana chakra (disc), his form which resembles a flawless precious stone and as a result of that acquired shining splendour. Those who enjoy him through their heart will protect us firmly (ensuring that we don’t seek ulterior benefits) both in this birth and in the subsequent births.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aLikkum paramanai* – When it comes to protecting these AthmAs, there is none matching his ability to do so. Alternatively, when it comes to bestowing, there is none matching his ability to do so. aLikkai – rakshikkai (protecting) and kodukkai (bestowing).
+- kaNNanai – He gives himself. AzhwAr himself said in thiruvAimozhi 2.7.11 “*enakkE thannaith thandha kaRpagam*” (emperumAn is the kalpaka tree which gave itself to me).
+- *Azhip pirAn thannai* – As said in jithanthE sthOthram 5 “*… nAyudhAni …*” (Your everything (nature, form, ornaments etc) is for your devotees), emperumAn considers his weapons as well as himself existing for his devotees only as said in the same SlOkam “*bhakthAnAm*” (for his devotees only). Here, AzhwAr is thinking about thiruvAimozhi 3.7.2 “*ALum paramanai*” pAsuram.
+- *thuLikkum* … – His garland is present to trap those who have not been captured by his beautiful weapons \[kaNNi means both garland and trap\].
+- *thuLikkum naRum kaNNi* – One who is adorning thiruththuzhAy (thuLasi) garland which acquired freshness due to coming in contact with his divine body, which is having flowing honey and beautiful fragrance; Here, AzhwAr is thinking about thiruvAimozhi 3.7.3 “*naRum thuzhAyp pOdhanai*” (one who is adorning fragrant thuLasi garland).
+- *thUmaNi vaNNan emmAn thannai* – One who showed his divine form which resembles a blue gem which is free of any impurity and enslaved me; as said in thiruvAimozhi 1.10.10 “*maNiyai vAnavar kaNNanai*” , like he enslaved nithyasUris, he also enslaved AzhwAr \[by showing his beautiful form\]. It is said in mudhal thiruvanthAdhi 85 “*padi kaNdaRidhiyE*” (Have you seen his divine form and known about him). Here, AzhwAr thinks about thiruvAimozhi 3.7.2 “*thOLum Or nAngudaith thUmaNi vaNNan*” (emperumAn who has pure gem like form with four shoulders).
+- *oLik koNda sOdhiyai* – One who has infinitely radiant form. Here, AzhwAr thinks about thiruvAimozhi 3.7.1 “*payilum sudaroLi*” (emperumAn with abundant radiance).
+- *uLLaththuk koLLumavar kaNdIr* – Those who meditate upon emperumAn‘s auspicious qualities, become emotional and unable to speak out due to the overwhelming emotions.
+- *salippu inRi ANdu emmai* – When one takes refuge of bhagavAn, one may still move away from bhagavAn by being attracted to great wealth of brahmA et al. Only when one becomes a servitor of a thadhIya (bhAgavatha/devotee), one will remain firm. Even if they moved away from bhagavAn, they will be as said in kaNNinuN chiRuth thAmbu 3 “*thirithanthAgilum dhEva pirAnudaik kariya kOlath thiruvuruk kANban*” (Even if I slipped (giving up) nammAzhwAr, I will see the divine blackish form of emperumAn who is the master of nithyasUris). As said in periya thirumozhi 1.1.3 “*therivaimAr uruvamE maruvi*” (being attached with the forms of women), bhAgavathas ensure that we are focussed on madhurakavi AzhwAr‘s stature of being focussed on one form (nammAzhwAr) instead of thirumangai AzhwAr‘s stature of being engaged in many different forms of emperumAn \[Here, uru is explained as form\]. Also, explained as – emperumAn will have to teach this many times, but AzhwAr (bhAgavathas) will make us understand in one time \[Here, uru is explained as repetition\].
+- *sanma sanmAntharam kApparE* – They will protect us from not taking subsequent births. In previous pAsurams, out of attachment towards SrIvaishNavas, he favoured more births; in this birth, he is explaining their action \[in stopping our worldly births\].
+</details>
 </details>
 </details>

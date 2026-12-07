@@ -1,7 +1,6 @@
 +++
 title = "०९ आवारार् तुणैयॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४१ - ०९</summary>
 
 आवा रार्दुणैयॆऩ्ऱलैनीर्क्कड लुळऴुन्दुम्  
@@ -14,7 +13,7 @@ title = "०९ आवारार् तुणैयॆन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भवेयुः के सहाया इति [[तरङ्गितजलसमुद्रे|तरङ्गित-जल-समुद्रे]] मज्जन्ती, नौरिव [[जन्मसमुद्रे|जन्म-समुद्रे]] स्थित्वा मयि कम्पमाने । [[देवालङ्कारेण|देवालङ्कारेण]] [[श्रीचक्रशंखाभ्याम्,|श्री-चक्र-शङ्खाभ्याम्,]] [[हाहेति|हाहेति]] कृपां कृत्वा दासेन [[सहापि|सहापि]] [[सङ्गतोऽभूत्|सङ्गतो ऽभूत्]] ॥ [[६|९]] ॥
 </details>
@@ -35,7 +34,7 @@ and became one with me:
 ’ऒदगि बरुववरु यारु’ ऎन्दु अलॆगळु तुम्बिद कडलल्लि मुळुगुव हडगिन हागॆ, हुट्टॆम्ब कडलल्लिरुत्ता नानु नडुनडुगुत्तिरलु, दिव्यवाद रूपसौन्दर्यदिन्दलू, श्रीचक्रायुध, शङ्खगळॊडनॆयु अय्यो अय्यो ऎन्दु कृपॆमाडि ई पादसेवकनॊडनॆ ऒदगि बन्दनल्ल\! \(जॊतॆयादनल्ल\!\) 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 महोर्मिमति को भवेत् शरणम् इत्य् [[अघो|अधो]] मज्जनं
 गतेव पृथु-नौर् भवे जल-निधौ स-कम्पे मयि ।
@@ -103,14 +102,14 @@ The Āḻvār gratefully acknowledges the supreme grace of the Lord in dispellin
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[बहुनोक्तेन|बहुना उक्तेन]] किम् ?
 मया [[संसारेऽनुभूतानां|संसारे ऽनुभूतानां]] क्लेशानां सर्वेषां निवृत्तये, [[स्वकृपयाप्राकृतरूपेणागत्य|स्व-कृपयाप्राकृत-रूपेणागत्य]] सङ्गत इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 भवेयुः के सहाया इति - सहाया भवेयुः क इति । [[तरंगित जलेत्यादि-|तरङ्गित-जलेत्यादि-]] क्षुभिते समुद्रे मज्जन्ती [[नौरिवेत्यत्र|नौर् इवेत्य् अत्र]] - [[नौका-|नौका-]][[मात्रविवक्षणे,|मात्र-विवक्षणे,]] भवेयुः के सहाया इति - [[तीरस्थानां|तीर-स्थानां]] वाक्यम् । अस्य - [[दुःखेऽनुभूयमानेऽपि|दुःखे ऽनुभूयमाने ऽपि]] ज्ञानाभावे तात्पर्यम् । यद्वा, '[[मंचाः|मञ्चाः]] [[मंचाः क्रोशन्ती 'त्यत्रेव|क्रोशन्तीत्यत्रेव]]' तत्रत्यपुरुषा विवक्षणीयाः । कंपनम् -- [[सकंपगमनम्|स-कम्प-गमनम्]] । एतत्कम्पावस्थायां स किम् अकरोत् ? इति चेत्, [[देवोत्यादि|देवेत्यादि]] - [[अप्रा-|अप्रा-]][[कृतदिव्य संस्थानेन,|कृत-दिव्य-संस्थानेन,]] [[तद्रूपानुरूपदिव्यायुधाभ्यां|तद्-रूपानुरूप-दिव्यायुधाभ्यां]] [[सहागत्य,|सहागत्य,]] [[हंत हंतेति|हन्त हन्तेति]] मयि कृपां कृत्वा, मया सङ्गतः । [[श्रीयामुनाचार्योक्त|श्री-यामुनाचार्योक्त]] इति [[श्रीमालाकारोक्तोऽर्थः|श्री-मालाकारोक्तो ऽर्थः]] - '[[श्रीचक्रशंखाभ्यां|श्री-चक्र-शङ्खाभ्याम्]] दासेन [[सहापि|सहापि]] [[संगतोऽभूदिति|संगतो ऽभूद् इति]] । हस्तगताभ्यां सूरिभ्यां यथा सङ्गतस्तथा मया सङ्गतः' इति । तं [[भाष्य-|भाष्य-]][[कारः|कारः]] श्रुत्वा, '[[एवमर्थ|एवम् अर्थ]] उचितः - '[[तैक्ष्ण्यपूर्णचक्रश्वेतशंखौ]] धृत्वा [[आगच्छे' (स॰ ६.१.१) ति|[[आगच्छे|आगच्छेः]]' (स॰ ६.१.१) इत्य्]]' इति किलायम् अभिलषितवान्, [[अभिलषितप्रकारेण|अभिलषित-प्रकारेण]] दिव्यायुधाभ्यां [[सहागत्य|सहागत्य]] सङ्गतः इत्याहेत्यवोचत् । अयं च पुष्प-समयाधिकृता इव एतददर्शने हस्तोपरि नश्येत् तादृशः कश्चन[^1_9_2] । कृपां कृत्वा दासेन [[सहापि|सहापि]] [[संगतोऽभूत्|संगतो ऽभूत्]] - केशवीयाम् आरभ्य, [[लोभेन[^1_9_3]|लोभेन[^1_9_3]]] कृपाम् -- विधिशब्देन [[वदन्न-|वदन्]][[यम्,|अयम्,]] अस्यां गाथायां 'कृपाम्' इति प्रकाशयति । दासेन [[सहापि|सहापि]] [[सङ्गतः--स्वरूपानुरूपं|सङ्गतः - स्वरूपानुरूपं]] [[शेषी सन्नेवागत्य|शेषी सन्न एवागत्य संगतः]] ॥ ९ ॥
 
@@ -122,7 +121,7 @@ The Āḻvār gratefully acknowledges the supreme grace of the Lord in dispellin
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विशेष क्या कहूं? मेरे द्वारा संसार में अनुभूत समस्त दुःखों की निवृत्ति के लिये, निर्हेतुक कृपा करके श्रीप्रभु, दिव्यरूप से पधार कर मेरे साथ मिल गये हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,86 @@ The Āḻvār gratefully acknowledges the supreme grace of the Lord in dispellin
 प्र तुणै-सहायभूतरागि, आवार्-आगुवरु, आर्-यारु ? ऎनु-ऎन्दु हेळि, अलैनीर्-अलॆगळॊडनॆ कूडि इरुव नीरुळ्ळ, कड लुळ् , समुद्र दॊळगॆ, अन्नु म्-मुळुगि होगुत्तिरुव, नावाय् पोल्-हडगिनोपादियल्लि, सिविविक्क डलुळ्-संसारसमद्र मध्यदल्लि, निनु-निन्तु, र्ना-(दडक्कॆ सेरलु अशक्तनाद) नानु, तुळ-नडुगु तिरलु, (अष्टरॊळगॆ तेव आर्-दिव्यसौन्दरादिगळिन्द परिपूर्णवाद, कोलडुम्-दिव्य रूपदॊडनॆ, तिरुच्चक्करम् शब्द नॊडुम्-चक्र शङ्खगळॊडनॆ कूडि, आ आ ऎनु-ऐयो! ऐयो! ऎन्दु, अरुळिकॆय्दु - कृपॆमाडि, अडियेनॊडु दासनाद नन्नॊडनॆ, आर्ना-कूडिदनु.
 
 ता॥ ननगॆ सहायभूतरागि यारु आगुवरॆन्दु मॊरॆयिडु तिरुव समुद्रद नीरिनॊळगॆ मुळुगुत्तिरुव हडगिनन्तॆ संसारामृुधि मग्ननाद नानु दडक्कॆ सेरलु अशक्तनागि मॊरॆयिडुत्त नडुगुत्तिरलु, दिव्य सौन्दय्यादि विशिष्टवाद रूपदॊडनॆ शङ्खचक्रधारियागि बन्दु “अय्यो'-ऎन्दु नन्नल्लि कृपॆमाडि, दासभूतनाद नन्नॊडनॆ संश्ले षिसिदनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “emperumAn, out of his infinite mercy, came with his divine form and united with me, to remove all my sufferings in this samsAram (material realm)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn, who is related to me in all these ways, came with his distinguished form and united with me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thuNai – saviour  
+AvAr – be  
+Ar – who will  
+enRu – saying  
+alai – currents  
+nIr – having water  
+kadal uL – in the ocean  
+azhundhum – drowning  
+nAvAy pOl – like a boat  
+piRavik kadal uL – in the middle of samsAra sAgaram (ocean of nescience)  
+ninRu – standing  
+nAn – I (who cannot reach the shore)  
+thuLanga – shiver
+
+(in that terrible state)  
+thEvu – with divine beauty etc  
+Ar – being complete  
+kOlaththodum – with the form  
+thiruchchakkaram sanginodum – with the divine weapons which add lustre to that form  
+A A enRu – considering “alas! (feeling sympathetic)” \[for my pitiable state\]  
+aruL seydhu – bestowing his mercy  
+adiyEnodum – with me who is his belonging  
+AnAn – united.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying “Who will be my saviour?”, I am shivering while standing in the middle of samsAra sAgaram, like a drowning boat in the ocean having water currents. (At that time) emperumAn came with his complete divine beautiful form and with the divine weapons which add lustre to that form, feeling sympathetic and bestowing his mercy, united with me who is his belonging. AzhwAr revealed whatever he mentioned as “*vidhi*” previously to be “*aruL*” (mercy) explicitly now. thEvu \[dhivu in samskrutham\] – beauty; divine, spiritual.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AvAr Ar thuNai enRu* – Who will be the saviour?
+- *alai nIr* … – Like a boat drowning in an agitated ocean, I was shivering in this ocean of nescience. Here, if the term “*nAvAy*” is just taken to mean the boat, “*AvAr Ar thuNai*” should be considered as the words of those who are looking at the boat from the shore. Alternatively, it could be seen as “*manjA: krOSanthi*” (the cot is making noise – i.e., the persons on the cot are making noise), where the individuals on the boat are saying “who will be our saviour?”. For, first explanation, where the focus is on the boat, nadungugai indicates “swaying while coming along in the ocean”.
+
+When asked “What did emperumAn do seeing my shivering?”, AzhwAr says,
+
+- *dhEvAr …* – (dhEvu \[dhivu in samskrutham\] – beauty; divine, spiritual) With great compassion towards me, coming along with his divine paraphernalia \[the spiritual realm\], and his divine weapons, bestowing his mercy upon me and united with me. As heard from ALavandhAr, thirumAlai ANdAn explained this to emperumAnAr (*thiruchchakkaram sanginodum – adiyEnodumAnAn – enRu*), “emperumAn united with me as he is united with the AzhwArs (chakkaraththAzhwAr and sangAzhwAr) in his hands”. Hearing that, emperumAnAr mercifully said “\[Instead\] It can be explained like this. AzhwAr desired to see emperumAn along with his disc and conch as in thiruvAimozhi 6.9.1 ‘*kUrArAzhi veNsengEndhi – vArAy*‘ (Please come to me, holding the sharp disc and pure white conch), and thus, emperumAn appeared with his divine weapons to fulfil AzhwAr’s desire”. AzhwAr is like those servitors of kings who would kill themselves when the king is not pampered with flowers pertaining to the seasons/times. When he does not see the divine weapons of emperumAn on his hands, he would at once cease to exist.
+- *aruL seydhu adiyEnodum AnAn* – Starting from thiruvAimozhi 2.7 decad “*kEsavan thamar*” \[specifically in thiruvAimozhi 2.7.6 “*madhusUdhanai anRi … vidhi sUzhndhadhAl*“\], out of misery, AzhwAr indicated bhagavAn‘s mercy using the word “*vidhi*“, but now \[out of magnanimity\], he reveals it explicitly as “*aruL*” \[which is a direct translation for krupA\].
+- *adiyEnodum AnAn* – Matching his nature and my nature, he came as the lord and master, and united with me.
+</details>
 </details>
 </details>

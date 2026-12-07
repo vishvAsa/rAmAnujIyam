@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन्दै तन्दै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३६ - ०२</summary>
 
 ऎन्दै तन्दै तन्दै तन्दैक्कुम्  
@@ -32,7 +31,7 @@ stays in Thiruvenkaṭam where beautiful flowers bloom:
 देवतॆगळू, आ देवतॆगळ ऒडॆयनू ऒट्टिगॆ बन्दु, अर्पिसुव हूगळिन्द आनन्दिसुव तिरुवॆङ्कटगिरिय कॊनॆयिल्लद कीर्तियुळ्ळ कार्मुगिल सौन्दर्यद स्वामिये ननगू नन्न तन्दॆगू अवर तन्दॆगू अवर तन्दॆगू, अवर तन्दॆगू मत्तु अवर पुर्वीकरिगू ऒडॆयनु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वामी नश् च तु [[योस्ति|यो ऽस्ति]] तस्य च तथा तत्-स्वामि-तत्-स्वामिनां
 पूर्वो यः किल नित्य-सूरि-पतिना नित्यैर् युतैस् सूरिभिः ।
@@ -42,7 +41,10 @@ stays in Thiruvenkaṭam where beautiful flowers bloom:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मूलं पितुर्मम पितुश्च पितामहस्य श्रीशः प्रभुर्लसति नीलपयोदमूर्तिः । कल्याणसद्गुणगणाम्बुनिधिस्समस्तै- देवैस्स सूरितिलकैः कृतपुष्पवृष्टिः ॥
+[[मुलं|मूलं]] पितुर् मम [[पितु|पितुश् च]] पितामहस्य  
+श्रीशः प्रभुर् लसति [[वेट लनाथः|वेङ्कटाचल-नाथः]] ।  
+[[कल्याण गुणगॆकम्युनिधि -म-|कल्याण-सद्-गुण-गणम्बुनिधिस् समस्तैर्]]  
+देवैस् स सूरि-[[तिलतैः कृत पुष्टि|तिलकैः कृत-पुष्प-वृष्टिः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -180,8 +182,9 @@ Attended by the celestials from heaven and their chieftain.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ नम्म कुलपरम्परगॆल्ला साधनाद जगत्तारणवस्तुवाद श्रीभगवनु श्रीये कद्रियल्लि नासमाडुत्त निरवधिक कल्याण गुणविशिष्टनागि नीलमेघमनागि दिव्यसानरवुळ्ळवनागि प्रकाशि सुत्त, नित्यसूरिगळॆल्लरिन्दलू इल्लियॆ पक्षगळिन्द अर्चिसल्पडुवुद रिन्द परमपदक्कॆ नावु होगबेकाददिल्ल; नावॆल्लरू इल्लिये कैङ्क रवमाडि कृतार्थरागोण ऎन्दु ऎल्लरिगू उपदेशिसुत्तारॆ. 
-तृतीय दशक.
+**[[प्र)|प्र॥]]** ऎतस्कृ तन्नॆ तन्नॆ तक्कु मु - नम्म [[उत्पत्ति परम्परॆयल्लि|उत्पत्ति-परम्परॆयल्लि]] प्रथमनादवनु, वानर - नित्य-सूरिगळु, वानव‌ कोनॊडुव - अवरल्लि मुख्यराद [[एष्यनरॊडनॆ|??]] सेरि, शिन्नु प्रम किम् - चॆल्लिद पुष्पगळु (तन्न स्पर्शदिन्द) विकासवं हॊन्दुवन्तॆ इरुव, तिरुवे हत्तु - श्री-वेङ्कटाद्रियल्लि वासमाडुवुदरिन्द, अन्न मिल् - निरवधिकवाद, पुक - गुणोत्कर्षवुळ्ळ, कार् ऎल् - श्यामळवाद विग्रहद [[सन्नरवुळ्ळ|सौन्दर्यवुळ्ळ]], अण्ण - सर्व-स्वामियु.
+
+**ता॥** नम्म [[कुलपरम्परगॆल्ला|कुल-परम्परॆगॆल्ला]] [[साधनाद|नाथाद]] [[जगत्तारणवस्तुवाद|जगत्-कारण-वस्तुवाद]] [[श्रीभगवनु|श्री-भगवन्तनु]] [[श्रीये कद्रियल्लि नासमाडुत्त|श्री-वेङ्कटाद्रियल्लि वासमाडुत्त]] निरवधिक-कल्याण-गुण-विशिष्टनागि [[नीलमेघमनागि|नील-मेघ-श्यामनागि]] [[दिव्यसानरवुळ्ळवनागि|दिव्य-सौन्दर्यवुळ्ळवनागि]] प्रकाशिसुत्त, नित्य-सूरिगळॆल्लरिन्दलू इल्लियॆ [[पक्षगळिन्द|पुष्प-वृष्टिगळिन्द]] अर्चिसल्पडुवुदरिन्द परम-पदक्कॆ नावु होगबेकाददिल्ल; नावॆल्लरू इल्लिये [[कैङ्क रवमाडि|कैङ्कर्यवमाडि]] कृतार्थरागोण ऎन्दु ऎल्लरिगू उपदेशिसुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -191,5 +194,135 @@ Attended by the celestials from heaven and their chieftain.
 \(ii\) *Limitless glory*
 
 The glory of the Lord, comprehended iṇ Heaven by ṭhe denizens of the Eternal Land, would seem to be circumscribed, in as much as the ‘Nityās’ (ever-free angels) and Mukṭās’ (released souls) inhabiting that region, endowed with the transcendent forms are well equipped to partake of all that bliss, emanating from the Lord. On the other hand, in this abode of ours, the Lord is revealing Himself in His Arcā (iconic) form to all and sundry, including wild beasts. His glory in this hallowed land is limitless indeed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – When asked “Is going to paramapadham and serving emperumAn there not the ultimate goal for all?”, AzhwAr replies “thiruvEnkatamudaiyAn has endless beauty, simplicity etc and is desired even by nithyasUris due to this, made me his confidential servitor. This being the case, I want to perform all services to him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the distinguished qualities and forms of such master who is greater than all.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+endhai thandhai thandhai thandhai thandhaikkum mundhai – one who is having the primary relationship with us in our ancestral chain  
+vAnavar – nithyasUris  
+vAnavar kOnodum – along with (their leader) sEnai mudhaliyAr (vishvaksEnar)  
+sindhu – spread out  
+pU – flowers  
+magizhum – blossom (due to the connection with the hill)  
+thiruvEnkataththu – due to residing in thirumalA  
+andham – antha – end  
+il – not having  
+pugazh – having qualities  
+kAr – dark  
+ezhil – having beautiful form  
+aNNal – sarvAdhika (greater than all)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the primary relative in our ancestral chain; he is worshipped by the nithyasUris along with (their leader) sEnai mudhaliyAr (vishvaksEnar) by spreading flowers that blossom (due to the connection with the hill); due to sarvAdhika (greater than all) residing in thirumalA, he has endless auspicious qualities and dark beautiful form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *endhai …* – Just like while establishing svasvarUpam (nature of self), AzhwAr says as in thiruvAimozhi 3.7.10 “*adiyAr adiyAr tham adiyAr adiyAr thamakku adiyAr adiyOngaL*” (servant of servant of servant of …. of bhagavAn), he started from bhagavAn and ended with himself, while establishing parasvarUpam (bhagavAn’s nature) he starts from himself and goes all the way up to him. It is explained in SvEthASvathara upanishath “*thamISwarANAm paramam mahESvaram*” (supreme lord of all lords).
+- *vAnavar* … – vAnavar – nithyasUris, vAnavarkOn – SrI sEnApathi AzhwAn (vishwaksEnar). Along with him, they bring spiritual flowers and wonder “bhagavAn who is unreachable even for us, now is manifesting himself for this forest, monkeys etc – How simple he is?” and become weak \[due to overwhelming emotions\] meditating upon such qualities, would spread the flowers in a disorderly manner \[sindhu – drop\]. Just like AthmAs who become liberated and reach paramapadham would become overwhelmed by bhagavAn’s supremacy there, nithyasUris who come here become overwhelmed by his simplicity. His supremacy is to be enjoyed in that (spiritual) realm; his simplicity is to be enjoyed in this (material) realm.
+- *sindhu pU magizhum* – Due to the divine nature of thiruvEnkatam hill, the flower would look more blossomed after falling into the ground than while they were in the branch \[usually, flowers remain fresh when they are in the tree/plant\].
+- *andhamil pugazh* – Looks like in SrIvaikuNtam there is an end to bhagavAn‘s qualities. Since he himself is having a spiritual form, and is prepared for those who approach him with suitable \[spiritual\] senses, perhaps his glories are limited; but here since he manifests himself for the sake of yALi (a huge lion-headed animal with a trunk like elephant), lion, precious stones, pearls, flower bearing trees etc., there is no end to his glories. Thus, it is as said in SrIvishNu purANam 6.5.84 “*samasthakalyANaguNAthmakO’sau*” (bhagavAn is the one who naturally has all auspicious qualities).
+- *kAr ezhil* – dark physical beauty – His beauty is such that, even if devoid of any good qualities, we cannot leave him.
+- *aNNal* – Even if there is no beauty, the relationship is binding. AzhwAr says “nithyasUris along with vishwaksEnar worship the resident of thiruvEnkatam who is the dark, beautiful bhagavAn with unlimited glories – he is the primary personality in my clan; So, I should perform all kainkaryams to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr mercifully explains the distinguished qualities and forms of such master who is greater than all.
+
+*endhai thandhai thandhai thandhai thandhaikkum*  
+*mundhai vAnavar vAnavar kOnodum*  
+*sindhupU magizhum thiruvEngadaththu*  
+*andhamil pugazhk kAr ezhil aNNalE*
+
+emperumAn is the primary relative in our ancestral chain; he is worshipped by the nithyasUris along with (their leader) sEnai mudhaliyAr (vishvaksEnar) by spreading flowers that blossom (due to the connection with the hill); due to sarvAdhika (greater than all) residing in thirumalA, he has endless auspicious qualities and dark beautiful form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दूसरा पासुरं : आऴ्वार् इस प्रकार स्वामियों में सर्वश्रेष्ठ/सर्वोत्तम स्वामी (भगवान श्रीमन्नारायण) के गुण एवं दिव्य स्वरूप के वैभवों का विवरण करतें हैं।  
+
+*एंदै तंदै तंदै तंदै तंदैक्कुम *  
+*मुंदै वानवर वानवर कोनोडु*म्**  
+*सिन्दुपू मगिळुम तिरुवेंगडत्तु *  
+*अंदमिल पुगळ कार एळिल अण्णल *
+
+परंपरा में हमारे प्रमुख बंधू एम्पेरुमान (भगवान श्रीमन्नारायण) हैं। परमपद वासियों के नेता सेनै मुदलियार के संग सभी नित्यसूरियों के पूजनीय हैं। इनके द्वारा पूजा मे बरसाएं हुए फूल भी तिरुमला दिव्य गिरी के सम्बन्ध से खिल उठतें हैं। श्यामवर्ण मे असीमित वैभवशाली भगवान तिरुमला मे विराजमान हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। इप्पडिप्पट्ट ऎल्लोरैयुम् विड उयर्न्द तलैवऩिऩ् कुणङ्गळ्, तिरुमेऩि आगियवऱ्ऱिऩ् पॆरुमैयै अरुळिच्चॆय्गिऱार्।
+
+*ऎन्दै तन्दै तन्दै तन्दै तन्दैक्कुम्*  
+*मुन्दै वाऩवर् वाऩवर् कोऩॊडुम्*  
+*सिन्दुबू मगिऴुम् तिरुवेङ्गडत्तु*  
+*अन्दमिल् पुगऴ्क् कार् ऎऴिल् अण्णले*
+
+नमदु परम्बरबरैयिल् मुदल्वऩागत् तिगऴुम् ऎम्बॆरुमाऩ्, परमबदत्तिले वसिप्पवर्गळ् तङ्गळ् तलैवराऩ सेऩै मुदलियारुडऩ्, निलत्तिल् तूविऩ पुष्पङ्गळ् मलरुम्बडियाऩ तिरुमलैयिल् वाऴ्वदाले, मुडिविल्लाद पुगऴै उडैयवऩाय् कऱुत्त वडिवऴगैयुडैय तलैवऩाग विळङ्गुगिऱाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पपासुरम् २-  
+आऴ्वाररु अति करुणॆयिंद ऎल्लरिगू नायकनाद श्रीनिवासर विशिष्टवाद गुणगळन्नू, विविध रूपगळन्नू तिळिसिकॊडुत्तारॆ.
+
+ऎन्दै तन्दै तन्दै तन्दै तन्दैक्कुम्  
+मुन्दै , वानवर् वानवर् कोनॊडुम्  
+सिन्दु पू मगिऴुम् तिरुवेंगडत्तु  
+अन्दमिल् पुगऴ् कार् ऎऴिल् अण्णले॥
+
+ऎंपॆरुमानरु नम्म पूर्वजर सरपळियल्लि मॊदलनॆय पूर्वज. अवरु नित्यसूरिगळॊंदिगॆ अवर नायकनाद सेनै मुदलियार् – विष्वक्सेनरिंद पूजिसल्पडुत्तारॆ. अवरिगागि बॆट्टदल्लि हूगळु अरळि, हरडुत्तवॆ. अवरु तिरुमलदल्लि ‘सर्वाधिक’वागिद्दारॆ. (ऎल्लरिगिंत हॆच्चु) . अवरु कॊनॆयिल्लद शुभ गुणगळु मत्तु मंगळकरवाद सुंदर कप्पु तिरुमेनियन्नु हॊंदिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  अत्युन्नतुडु अयिन ई स्वामि यॊक्क विशिष्ट गुणालनु मरियु रूपालनु आळ्वारु दयतो विवरिस्तुन्नारु.
+
+ऎंदै तंदै तंदै तंदै तंदैक्कुं  
+मुंदै वानवर् वानवर्‌ कोनॊडुं  
+शिंदु पू मगिळुं तिरुवेंगडत्तु  
+अंदमिल्‌ पुगळ् कारॆळिल्‌ अण्णले
+
+मन पूर्वीकुल अविछिन्नमैन परंपरलो ऎंबॆरुमान् प्रथमुडु; पुष्पमंडमु अनि पिलुवबडे तिरुमललो विकसिंचिन आ पुष्पालतो विश्वक्सेनुनितो पाटु अतडिनि नित्यसूरुलंदरू नित्यमू सेविस्तारु; अंतुलेनि कल्याण गुणालतो नल्लनि अतिसुंदर स्वरूपमुतो तिरुमललो निवासुडै उन्नाडु आ सर्वाधिकारुडु.
+</details>
 </details>
 </details>

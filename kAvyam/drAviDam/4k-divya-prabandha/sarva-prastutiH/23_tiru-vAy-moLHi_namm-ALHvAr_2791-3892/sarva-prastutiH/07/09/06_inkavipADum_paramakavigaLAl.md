@@ -1,7 +1,6 @@
 +++
 title = "०६ इन्कविपाडुम् परमकविगळाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४६ - ०६</summary>
 
 इन्कविपाडुम् परमकविगळाल्  
@@ -14,7 +13,7 @@ title = "०६ इन्कविपाडुम् परमकविगळा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भोग्यं काव्यं गातृन् परम-कवीन्, स्व-काव्यं स्वम् अगापयित्वा । सु-सम्यग् आगत्य मत्-सहायो भूत्वा मया स्वम्, प्रबल-काव्यं गायति मम वैकुण्ठ-नाथ एव ॥ ६ ॥
 </details>
@@ -32,7 +31,7 @@ singing beautiful poems on himself through me.
 न्नु नानु हेगॆ मरॆयलि? ऎन्नुत्तारॆ आऴ्वाररु. आश्चर्यकरवाद विषयगळन्नॊळगॊण्ड, विद्वत्पूर्ण कवितॆगळन्नु रचिसिद कविगळु नम्म नाडिनल्लि ऎष्टो जनरिद्दारॆ. युगयुगगळिन्दलू, व्यास, वाल्मीकि, पराशररू, मॊदल मूवरु आऴ्वारुगळू स्वामिय विषयदल्लि अनेक काव्यगळन्नू, प्रबन्धगळन्नू रचिसिद्दारॆ. अवॆल्लवू स्वामिगॆ भोग्यवागियू, प्रियवागियूइवॆ. हीगॆरुवाग, तन्न बगॆगिन स्तोत्रगळन्नु, हाडुगळ न्नू रचिसि, हाडिसलु अवनु ज्ञानिगळाद कविगळन्नु अवलम्बिसदे याव कविता सामर्थ्यवू इल्लदनन्नल्लि बन्दुनिन्तु, तनगॆ बेकादन्तॆ, तन्न कुरिताद हाडुगळन्नु नन्निन्द रचिसि, हाडिसि कॊण्डिद्दानॆ. अवने हाडिरुमदरिन्दलो एनो, आ हाडुगळु अष्टु सुन्दरवागिवॆ. “वैकुण्ठदल्लिरुव अवनु अदु तनगॆ प्रीतिपात्रवाद स्थान, हागू अल्लिरुमदु तनगॆ ऎष्टु हॆम्मॆयो, हागे ई कवितॆगळन्नु नन्निन्द हाडिसिरुमदू तनगॆ ऒन्दु अभिमानद विषय ऎन्दू अनु ऎणिसिरुवन्तिदॆ. अदन्नु नन्न बळियू हेळिकॊण्डिद्दानॆ. नन्नन्नु अवनु तन्न उपकरणवन्नागि माडिकॊण्डिरुमदु, नन्निन्द अवनु ई कवितॆगळन्नु बरॆसुत्तिरुमदू ननगू हॆम्मॆय विषयवे अदे नन्नभाग्य. इन्था स्वामियन्नु नानु हेगॆ, एकॆ मरॆयलि?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्व-भोग्य-कृति-कृन्-महा-कविभिर् आत्म-योग्याः परं
 स्व-लक्ष्यक-कृतीस् सतीः स्वयम् अकारयित्वाऽद्य हि ।
@@ -80,13 +79,13 @@ Press (the first three Āḻvārs), the sweet-singing poets supreme, into servic
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 व्यास-पराशर-वाल्मीकि-प्रमुखान् कवीन् काव्यम् अगापयित्वा माम् उपकरणत्वेन स्वीकृत्य काव्यं गायति किलेति प्रीतो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 भोग्यं काव्यं गातृन् परम-कवीन् - - स्वस्य कानिचित् काव्य-गानान्य् अपेक्षितानि चेत्, तदषु श्री-भगवद्-वेद-व्यास- श्री-भगवत्-पराशर - श्री-भगवद्-वाल्मीकिषु सत्सु, अन्येषाम् अप्य् अपेक्षा ऽस्ति चेत् सुन्दर-द्राविड-गायकत्वेनोक्तेषु प्रथम-सूरिषु सत्सु, मां काव्यम् अगापयद् इत्य् अयम् अप्य् एकः स्वभावः किलेत्य् आह । प्रथम-सूरिष्व् एकम् 'एकं काव्यं वदेत्य् अवोचत् । प्रवहद् इत्य् आदि (द्वितीयतिरु अं॰ ७५) = नदी-प्रवाहवत्-प्रवहन् मद-जलवान् हस्ती ।
 [[P170]]
@@ -95,7 +94,7 @@ Press (the first three Āḻvārs), the sweet-singing poets supreme, into servic
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अहो ! श्रीवेदव्यास, पराशर, वाल्मीकि प्रभृति श्रेष्ठ कवियों से इस काव्य का गान न कराकर, मुझे उपकरण बनाकर ( मेरे माध्यम से ) सर्वेश्वर इसका गान करा रहे हैं - यह विचार कर आल्वार इस गाथा में हर्षित हा रहे हैं ।
 
@@ -154,5 +153,92 @@ Press (the first three Āḻvārs), the sweet-singing poets supreme, into servic
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There have indeed been many sweet-singing poets combining poetic skill and piety, like Vyāsa, Parāśara and Vālmīki, the great Sanskrit poets and the first three Āḻvārs and ‘Tirumaḷicai Āḻvār’ who have many sweet, soul-stirring hymns in Tamil to their credit. The Lord could have got the ‘Tiruvāymoḻi’ also sung by these super-eminent poets and yet He deigned to shed His special grace on Nammāḻvār who came long after, and got these songs of His choice mouthed by him. The Lord revealed unto the Āḻvār His grandeur as the Lord of Heavens so that the latter could sing His glory. It was only when He heard His praise sung by the Āḻvār, He could feel His position as the Heavenly Lord, stable. Actually, the Heaven is the eternal land of unquestionable stability, well beyond the mischief of the deluge, when all the other worlds enter the Lord’s stomach for sheer survival. And yet, the Lord is inclined to treat His transcendent glory in Heaven, on a par with the fame attained by Him through the Āḻvār’s laudation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr becomes blissful thinking “Instead of getting the likes of parASara, vyAsa, vAlmeeki to sing about you, you are using me as a tool to sing perfect poems!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+in – infinitely sweet  
+kavi – poems  
+pAdum – those who sing  
+parama kavigaLAl – by the great poets such as parASara, pArASara (vyAsa), vAlmeeki et al who have none greater, mudhalAzhwArgaL (et al)  
+than – matching him  
+kavi – poem  
+thAn – him (being the instigator)  
+thannai – himself who has infinite greatness  
+pAduviyAdhu – instead of making them sing ever  
+inRu – today  
+nangu – with intent  
+vandhu – came
+
+(that poem)  
+ennudan – with me  
+Akki – made  
+en – for me  
+vaigundha nAdhanE – manifesting his greatness of being SrIvaikuNtanAtha (lord of SrIvaikuNtam)  
+ennAl – through me  
+thannai – him who has such greatness
+
+(to match such greatness)  
+van – perfectly  
+kavi pAdum – will sing poems.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of making great poets such as parASara, pArASara (vyAsa), vAlmeeki et al who sing great, infinitely sweet poems to sing poems which match him, about himself who has infinite greatness, today, with intent, he has come to me, manifesting his greatness of being SrIvaikuNtanAtha and will perfectly sing poems on him who has such greatness, through me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in kavi pAdum parama kavigaLAl* – AzhwAr says “Now, if he wanted to have some one praise him through poems, he could have engaged SrI vEdha vyAsa bhagavAn, SrI parASara bhagavAn, SrI vAlmeeki bhagavAn et al, and if he wanted more such poets, mudhalAzhwArgaL who are glorified as “*sendhamizh pAduvAr*” (pure thamizh poets) are also present; leaving them all aside, he engaged me in this task. What an amazing quality is this!” When one \[bhUthaththAzhwAr\] among the first three AzhwArs was asked to sing a poem, he beautifully sang iraNdAm thiruvandhAdhi 75 “*perugu madha vEzham”* pAsuram. It is explained in detail here:
+  - *perugum* … – The male elephant which is letting out (exulting) fluid which is flowing like flood waters.
+  - *mAppidikku mun ninRu* – Its \[the female elephant’s\] greatness is such that it can enslave such majestic male elephant which comes at it.
+  - *mun ninRu* – The male elephant stood in front of the female elephant being ready to complete any task saying “What shall I do for you?”
+  - *iru kaN iLa mUngil vAngi* – Pulling the young bamboo shoot with two nodes; though it runs around with pride in the forest, due to the great attachment towards the female elephant, it pulled the bamboo shoot carefully
+  - *arugirundha thEn kalandhu* – Just as all raw materials will be kept ready for thirumanjanam (sacred bathing of the lord), dipping the bamboo shoot in the honey which is readily available in the mountain caves. AzhwAr is mercifully saying “*kalandhu*” as if mixing two fluid substances.
+  - *nIttum* – As the male elephant is willingly offering it to the female elephant, the female element stands as if saying “you give it to the one who likes to receive it from you”.
+  - *vAn kalandhu …* – Just as the bamboo shoot and honey are mixed, cloud and emperumAn‘s divine body complexion are mixed. By the great poets (such as mudhalAzhwArgaL) who can sing such beautiful poems.
+- *than kavi thAn thannaip pAduviyAdhu* – The poem is his. He is the poet. And he is the one who reveals it. Not having them \[such poets\] to reveal his glories with his own words, being the one who reveals it.
+- *inRu nangu vandhu* – Saying “Arriving here today to uplift me”. Alternatively, it is read as “*nangu uvandhu*” (being well pleased); that is considering it as a pleasure to sing this poem.
+- *en udan Akki* – Having me as an inseparable tool.
+- *van kavi pAdum* – Having rich words, as said in thiruvAimozhi 4.5.2 “*moyya sollAl*” (made with words which are collected together), instead of being lax (untied).
+- *en vaigundha nAdhanE* – emperumAn thought “as we have the eternal unshakeable paramapadham as the residence, I should make AzhwAr sing thousand pAsurams which remain eternal like vEdham without perishing ever”. He thought that the greatness acquired by being the object of these poems is at par with having paramapadham as residence.
+</details>
 </details>
 </details>

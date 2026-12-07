@@ -2,6 +2,112 @@
 title = "०० तरुच्चन्द प्पॊऴिल्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - तनियन् (en)</summary>
+
+There are two thaniyans, composed by thirukkachchi nambi (ALavandhAr’s sishyar and emperumAnAr’s first mentor), for thiruchchandha viruththam. piLLai lOkam jIyar has mercifully written the vyAkyAnams for these two thaniyans.
+
+**avathArikai (Introduction)**
+
+In this thaniyan, thirukkachchi nambi mentions about the greatness of thirumazhisai, the place of birth of thirumazhisai AzhwAr, who mercifully composed thiruchchandha viruththam, so that the people of this world would say “What a great place is this wealthy abode, thirumazhisai, the divine abode where thirumazhisai AzhwAr incarnated!” and would engage with it fully.
+
+*tharuchchandhap pozhil thazhuvu thAraNiyin thuyar thIrath*  
+*thiruchchandha viruththam sey thirumazhisaip pirAn varum Ur*  
+*karuchchandhum kAr agilum kamazh kOngu maNa nARum*  
+*thiruchchandhaththudan maruvu thirumazhisai vaLam padhiyE*
+
+**Word-by-Word Meanings**
+
+*tharu* – kaRpaga vruksha (wish-fulfilling tree)  
+*chandham* – sandalwood tree (available in abundance)  
+*pozhil* – by gardens  
+*thazhuvu* – surrounded  
+*thAraNiyin* – for the people of this world  
+*thuyar thIra* – sorrow to be eliminated  
+*thiruchchandha viruththam sey* – one who mercifully composed the dhivya prabandham (divine composition) named thiruchchandha viruththam  
+*thirumazhisai paran varum Ur* – the divine abode where thirumazhisaip pirAn mercifully incarnated  
+*karu chandhum* – the eminent sandalwood trees  
+*kAr agilum* – the dark eagle-wood trees  
+*kamazh kOngum* – fragrant trees of a type of cotton (silk cotton)  
+*maNam nARum* – emitting lot of fragrance                                                                                                                      
+*thiru* – periya pirAttiyAr (SrI mahAlakshmi)  
+*sandhaththudan* – with desire  
+*maruvu* – residing desirously  
+*thirumazhisai vaLam padhiyE* – the divine town with lot of wealth, called as thirumazhisai.
+
+**Simple Translation**
+
+The divine town with lot of wealth, called as thirumazhisai, is the abode where thirumazhisaip pirAn mercifully incarnated. It is surrounded by abundant gardens having kaRpaga trees and sandalwood trees. It is the divine abode where periya pirAttiyAr, emitting lot of fragrance, resides desirously. It has eminent sandalwood trees, the dark eagle-wood trees and the fragrant silk cotton trees. thirumazhisaip pirAn mercifully composed the dhivya prabandham named thiruchchandha viruththam so that the sorrows of the people of the world would be eliminated.
+
+**vyAkyAnam
+
+tharuchchandhap pozhil thazhuvu** – the word *tharu* refers to kaRpaga vruksham (desire-fulfilling tree) and the word *chandhu* refers to sandalwood trees. Just as it has been mentioned in periya thirumozhi 4-5 “*sandhap pU malarch chOlai*” (having gardens with sandalwood trees and flowers) and in periyAzhwAr thirumozhi 1-9-9 “*kaRpagak kAvu karudhiya kAdhalikku*” (for the beloved (sathyabhAmA) who desired the garden of kaRpaga trees), the world is full of kaRpaga gardens and sandalwood groves. People who live in this world are having sorrows which have to be eliminated. Their sorrows are:
+
+- the great sorrow of losing out on bhagavath vishayam (matters relating to emperumAn) by engaging with matters which are called as *prAkrutha* *bhOgyams* (materials in this world which are enjoyed), *bhOgOpakaraNams* (implements which are required to enjoy the previously stated *bhOgyams*) and *bhOgasthAnams* (places or locations where these *bhOgyams* are enjoyed) \[for example, if one enjoys sleeping on a cot under the shade of a mango tree, the act of sleeping is *bhOgyam,* the cot, used for sleeping, is the *bhOgOpakaraNam* and the place, under the mango tree, where the cot is placed is *bhOgasthAnam*\].
+- Apart from the above, the obstacle of wandering as a servitor to those people who are disbelievers in vEdhams or who wrongly interpret vEdhams, and who worship deities \[other than SrIman nArAyaNan\], as mentioned by this AzhwAr in his nAnmugan thiruvandhAdhi 6 “*aRiyAr samaNar ayarththAr bavuththar siRiyAr sivappattAr*” (jainas who do not know the truth (that SrIman nArAyaNan is the supreme entity), baudhdhas who are confused and the lowly Saivaites)
+
+**thuyar thIrath thiruchchandha viruththam sey** – it is only in order to remove the sorrows of these people and to bring them to the good path (of SrIman nArAyaNan) that AzhwAr mercifully composed the divine composition of thiruchchandha viruththam. In this prabandham, did he not urge the people to attain SrIman nArAyaNan, as said mercifully in the 67^(th) pAsuram “*puNdarIka pAdha puNyakIrththi num sevi maduththu uNdu num uRuvinaith thuyaruL nIngi uymminO*” (hear through your ears, the pious greatness of emperumAn who has lotus-like divine feet, enjoy that and get rid of the sins accumulated since time immemorial so that you would get uplifted from this materialistic realm) and in the 68^(th) pAsuram “*nanmAlai vAzhththi vAzhminO*” (praise the supreme entity and uplift yourselves) as well as to give up attachment towards other deities by showing them their lack of knowledge and lack of ability as brought out in the 69^(th) pAsuram “*kANilum*” (even if you look at them (they will have grotesque forms)), 70^(th) pAsuram “*kundhamOdu*” (having inadequate weapons such as spear etc), 71^(st) pAsuram “*vaNdulAvu*” (beetles swarming on the hair (of ushai, who is the daughter of demon bANAsuran, who was supported by deities such as rudhra, agni et al) and 72^(nd) pAsuram “*pOdhil mangai*” (only SrIdhEvi and bhUdhEvi are permanent; others such as brahmA, rudhra et al are not permanent), instructing the samsAris well and correcting them?
+
+**thiruchchandha viruththam** – dhivya prabandham consisting of beautiful *chandham* (musical and rhythmic flow of verses) and *viruththam* (a kind of verse in thamizh literature). *kaliththuRai, viruththam, veNbA* are different classifications of poems in thamizh literature.
+
+Through the rest of the thaniyan, thirukkachchi nambi brings out the greatness of the place where this AzhwAr, who had mercifully composed such a great prabandham, had incarnated. The second and fourth lines of the pAsuram should be rearranged as *thirumazhisaip pirAn varumUr thirumazhisai vaLam padhiyE* in order to get the proper flow of meaning.
+
+**karuchchandhum kAragilum kamazh** – sandalwood and eagle-wood trees, which were obtained from the places where they are grown, spread their fragrance in this divine abode
+
+**kOngu maNa nARum** – this divine abode also has the fragrance from the flowers of silk cotton tree. *kOngu*, apart from silk cotton tree, could also refer to fragrance; *maNam* also refers to fragrance. Hence it could be construed that this divine abode is full of fragrance.
+
+**thiruchchandhaththudan maruvu thirumazhisai** – since the abode is full of fragrance from various types, *SrI:* who is periya pirAttiyAr and who sits on a lotus flower whose fragrance never changes and who is the embodiment of all the fragrances, resides desirously in this divine abode, thirumazhisai. Isn’t she referred to in thiruvAimozhi 4-5-11 as “*vEri mARAdha pUmEl iruppAL*” (pirAtti who resides permanently on a lotus flower whose fragrance always stays)?
+
+**vaLam padhiyE** – In this leelA vibhUthi (materialistic realm created for emperumAn’s pastime), such a divine abode exists! The term *vaLam* refers to beauty and all types of wealth. The implied meaning is that because of AzhwAr, this divine abode is desired by everyone.
+
+We will take up the second thaniyan, next.
+
+---
+
+**avathArikai (Introduction)**
+
+This pAsuram narrates the greatness of thirumazhisai which is also called as *mahIsAram*.
+
+*ulagum mazhisaiyum uLLuNarndhu thammil*  
+*pulavar pugazhkkOlAl thUkka – ulagu thannai*  
+*vaiththeduththa pakkaththum mAnIr mazhisaiyE*  
+*vaiththeduththa pakkam validhu*
+
+**Word-by-Word Meanings**
+
+*pulavar* – sages who are experts in vEdhams (sacred texts, describing about the supreme entity)  
+*ulagum* – all the world, except thirumazhisai  
+*mazhisaiyum* – and thirumazhisai  
+*thammil uNarndhu* – (separately) analysing in their hearts  
+*pugazh kOlAl thUkka* – when weighed with the help of balance which measures greatness  
+*ulagu thannai vaiththu eduththa pakkaththum* – more than the pan (of the balance) on which rest of the world had been placed  
+*mA nIr mazhisai vaiththu eduththa pakkamE validhu* – the pan on which thirumazhisai, which has distinguished water resources, was kept, was found to be stronger.
+
+**Simple Translation**
+
+Sages, who are experts in vEdhams, were asked to determine as to which of these two was greater – thirumazhisai or the rest of the worlds. They analysed this in their hearts and weighed these two with the help of a balance which measures greatness. They found that the pan on which thirumazhisai, which had rich resources of water bodies, had been kept, was stronger than the pan on which rest of the world had been placed.
+
+**vyAkyAnam
+
+ulagum mazhisaiyum** – rest of the world and distinguished thirumazhisai
+
+**uLLuNarndhu** – analysing the greatness of the various parts of these two, in their hearts
+
+**thammil pulavar** – sages such as bhArgavar, who are experts in vEdhams. The word *pulam* was denoted as vEdham in the first paripAdal (a kind of stanza with sections of various metres, in ancient thamizh literature). Thus, the word *pulavar* would refer to those who are experts in vEdhams. \`While the word *pulavar* would also refer to poets, in line with the usage “*kavi*: *krAntha dharSi*”, this word would refer to sages who had seen *vEdha manthrams* (the incantations in vEdhams) which are beyond the five senses.
+
+**pugazhkkOlAl thUkka** – weighing thirumazhisai and the rest of the world on a balance which determines greatness. Alternatively, it could be construed as – analysing the greatness of these two, in the balance of their hearts.
+
+**ulagu thannai vaiththu eduththa pakkaththum** – more than the pan on which rest of the world had been placed.
+
+**mA nIr mazhisaiyE vaiththu eduththa pakkam validhu** – the pan on which thirumazhisai, with its rich water resources, was kept, was found to be stronger, thus confirming that thirumazhisai was greater than rest of the world.
+
+It is said that this thaniyan refers to an event mentioned in the *sthalapurANam* (narrative of the abode) of thirumazhisai. Many great sages such as bhArgavar, vasishtar et al went to brahmA, and asked him “Which is the best place on earth for us to carry out our penance?” brahmA, with the help of viSvakarmA, the celestial sculptor, created a balance on which he kept thirumazhisai on one pan and the rest of earth on the other pan. The pan containing thirumazhisai was found to be greater, showing that the essence of earth is thirumazhisai, which is also called as *mahIsAra kshEthram.* In this context, the word *pulavar* (seen in the thaniyan) refers to brahmA, who learnt the four types of vEdhams from emperumAn and instructed those to others, through his four faces. During the time of pArvathi’s wedding \[with Sivan\], all the sages and celestial entities had gathered in himAlayas (where the wedding was held), leading to that part becoming heavier, tilting the earth towards it. Sivan asked sage agasthya to proceed towards the southern part to balance it out. This incident is mentioned in the purANam. From the vyAkyAnam it is seen that there is another narrative, with sage dhurvAsar, in a similar incident like this. The vyAkyAnam refers to another incident – In thirumazhisai kshEthra mahAthmIyam (the greatness of the abode of thirumazhisai), it is said “*dhAthrA thulithA lagu mahI*” (when mahIsAra (thirumazhisai) kshEthram (abode) and the rest of the world were weighed by brahmA on a balance, the rest of the world had a lower weight than thirumazhisai. In thirumazhisai sthala purANam another verse is quoted: “*chinthayEth sa jagannAtham vishNum jishNum sanAthanam*” (let one meditate on that jagannAthan (lord of all the worlds, emperumAn) who is pervading everyone and everything, who is victorious and who is ancient). Since jagannAthan stays in that place and since all the sages keep him in their hearts, the pan on which thirumazhisai was kept, was found to be stronger.
+
+**mAnIr mazhisai** – divine place which has pious water and divine soil. Did not poets too say, of this abode, “*mazha nAdu kaNdIr marundhu*” (thirumazhisai is the medicine for all ills)! Thus, with all these, it has been said in the narratives of this divine abode that it is appropriate for the divine incarnation of this AzhwAr, who is also known as *bhakthisArar* (essence of devotion), just as this AzhwAr had said in the 100^(th) pAsuram of this prabandham “*paththiyAna pAsanam*” (cultivation of the crop of devotion). It has been mentioned in SrI bhAgavatham “*thulAyAma lavEnApi na svargam nApunarbhavam* l *bhagavath sangi sangasya marthyAnAm kimudhASisha*: ll” (svargam and mOksham cannot equal a drop of the joining together of emperumAn and his devotees. When such is the case, will we consider the wealth of people as anything?) \[No, we will not\]. Hasn’t the greatness of emperumAn and his followers too been glorified in purANams!
+
+End of thaniyan vyAkyAnam
+
+Next, we will take up the avathArikai (Introduction) for this prabandham.
+</details>
 
 ## ०१ तरुच्चन्द प्पॊऴिल्
 

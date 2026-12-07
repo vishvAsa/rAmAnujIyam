@@ -1,7 +1,6 @@
 +++
 title = "०८ नाविनुळ् निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८६ - ०८</summary>
 
 नाविऩुळ्निऩ्ऱुमलरुम् ञाऩक्कलैगळुक्कॆल्लाम्,  
@@ -34,7 +33,7 @@ is always before my eyes:
 नालगॆयिन्द अरळुव ज्ञानसाधनॆगॆ तक्क कलॆगळिगॆल्ल जीववू देहवू ताने आगिरुववनू, नाशमाडुववनू सृष्टिमाडुववनू ताने आगिरुववनू, सुन्दरवू सहजवू आद नाल्कु दॊड्ड \(दीर्घवाद\) तोळुगळुळ्ळवनू, युद्धद आयुधगळाद चक्रायुधवन्नू शङ्खवन्नू धरिसिरुववनू, कन्नैदिलॆयन्तॆ सुन्दरवाद देहवुळ्ळवनू, कमलदन्तॆ कण्णुगळुळ्ळवनू, नन्न कण्णिनल्लि इद्दानल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जिह्वाम् आस्थाय सम्यग् विकसद्-अखिल-विज्ञान-विस्तारि-विद्या-
 शब्दार्थाकार-देहासु-[[वद्|??]]-उदय-विनाशाधिकारी स्वयं सः ।
@@ -44,8 +43,10 @@ is always before my eyes:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नाविमुले निद्रुमलरुम्  
-विद्यास्वप्यखिलासु चात्मतनुरूपोऽयं स्वयं वज्जनि- ध्वंसादेरपि कारणं च कुसुमावल्या चतुर्बाहुभृत् । वैरिध्वंसकचक्रशङ्खमृदसौ नीलोत्पलश्यामलः पद्माक्षोऽद्य चकास्ति चोज्ज्वलतमो मन्नेत्रयुग्मे हरिः ॥
+[[विद्या स्वस्य खिलासु|विद्यास्व् अप्य् अखिलासु]] चात्म-तनु-रूपो ऽयं स्वयं [[चोद्भव|चोद्भव-]]  
+ध्वंसादेर् अपि कारणं च [[कुसुमावळ्या|कुसुमावल्या]] [[चतुर्बाहुधृत्|चतुर्-बाहु-भृत्]] ।  
+[[वैरिध्वंसकचक्रशब्धद नीलोत्पलक्कामलः|वैरि-ध्वंसक-चक्र-शङ्ख-भृद् असौ नीलोत्पल-श्यामलः]]  
+[[पद्माक्ष७द्य|पद्माक्षो ऽद्य]] चकास्ति [[चोलत|चोज्ज्वल-तमो]] [[मन्नेत्रयुगे|मन्-नेत्र-युग्मे]] हरिः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -161,7 +162,7 @@ The lotus-eyed of bewitching charm has my eyes entered.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:8. The Lord Śrīman Nārāyaṇa is the wisdom, arts and manifested forms**
 
@@ -253,11 +254,9 @@ In this stanza, Nammāḻvār says, ‘the Lord Śrīman Nārāyaṇa is realiza
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ नाएनु निन्नु-नालगॆयॊळगॆ निन्तु, मलरुम्-विकासवन्नु हॊन्दुव, नक्क कळुक्कॆल्ला-ज्ञानवन्नुण्टुमाडुव विद्यॆगळ गॆल्ला, अवियु-आत्मस्थानीयवाद अर्थवू, आक्ट्ुम्-शरीर स्थानीयवाद शब्दवू, ताने ताने आगि, अळिडु रक्षिसोणवॆम्ब काव्यदॊडनॆ, अर्व ताने-संहरिसोणवॆम्ब काव्यवुळ्ळवनू ताने आगि, पूइयल्-पुष्पमालॆगळॊडनॆ यावागलू कूडिरुव, नाट् नाल्कु, तडम्तोर्ळ-महाभुजगळुळ्ळवनू, पॊरुपडै-शत्रुनाशक वाद आयुधगळाद, अ-चक्रवन्नू, शब्दु-शङ्खवन्नू, एनु म्-100 
-प्रथम शतक, 
-धरिसिरुव, कावि-नीलोत्पलदन्तॆ, नमेनि-रमणीयवाद शरीर वुळ्ळवनू, कमलक्कर्ण्ण - कमलदन्तॆ कण्णुगळुळ्ळवनू - (आद भग वनु), ऎ कण्णिनुळाने (इन्तह सौरदॊडनॆ- नन्न कण्णिसॊळगॆ इदानॆ.
+प्र॥ [[नाएनु|नाविनुळ्]] निन्नु-[[नालगॆयॊळगॆ|नालिगॆयॊळगॆ]] निन्तु, मलरुम्-विकासवन्नु हॊन्दुव, नक्क कळुक्कॆल्ला-ज्ञानवन्नुण्टुमाडुव विद्यॆगळगॆल्ला, अवियु-आत्मस्थानीयवाद अर्थवू, आक्ट्ुम्-शरीरस्थानीयवाद शब्दवू, ताने ताने आगि, अळिडु रक्षिसोणवॆम्ब [[काव्यदॊडनॆ|कार्यदॊडनॆ]], अर्व ताने-संहरिसोणवॆम्ब [[काव्यवुळ्ळवनू|कार्यवुळ्ळवनू]] ताने आगि, पूइयल्-पुष्पमालॆगळॊडनॆ यावागलू कूडिरुव, नाट् नाल्कु, तडम्तोर्ळ-महाभुजगळुळ्ळवनू, पॊरुपडै-[[शत्रुनाशक वाद|शत्रुनाशकवाद]] आयुधगळाद, अ-चक्रवन्नू, शब्दु-शङ्खवन्नू, एनुम्- [[P100]] धरिसिरुव, कावि-नीलोत्पलदन्तॆ, नमेनि-रमणीयवाद शरीरवुळ्ळवनू, कमलक्कर्ण्ण - कमलदन्तॆ कण्णुगळुळ्ळवनू - (आद भगवन्तनु), ऎ कण्णिनुळाने (इन्तह [[सौरदॊडनॆ-|सौन्दर्यदॊडनॆ)]] नन्न [[कण्णिसॊळगॆ|कण्णिनॊळगॆ]] [[इदानॆ.|इद्दानॆ.]]
 
-ता॥ (सकलविद्यावेद्यनाद सर्वेश्वरनु तन्न दिव्य रूपवन्नु ईग ननगॆ चक्षुर्गोचरवागुवन्तॆ माडिदानॆन्दु हेळुत्तारॆ.) सकल विद्यॆगळिगू आश्रयभूतनागि ताने शब्दार्थस्वरूपियागियू, सृष्टि संहारादिगळिगॆ कारणभूतनागियू, चतुर्भुजनागियू, तब्बचक्र धारियागियू, नीलोत्पलश्यामलनागियू, पद्माक्षनागियू प्रका शिसुत्तिरुव सर्वॆश्वरने ईग नन्न कण्णिनॊळगॆ इदानॆ.
+ता॥ (सकलविद्यावेद्यनाद सर्वेश्वरनु तन्न दिव्य रूपवन्नु ईग ननगॆ चक्षुर्गोचरवागुवन्तॆ माडिदानॆन्दु हेळुत्तारॆ.) सकल विद्यॆगळिगू आश्रयभूतनागि ताने शब्दार्थस्वरूपियागियू, सृष्टि संहारादिगळिगॆ कारणभूतनागियू, चतुर्भुजनागियू, [[तब्बचक्र धारियागियू|शङ्खचक्रधारियागियू]], नीलोत्पलश्यामलनागियू, पद्माक्षनागियू प्रकाशिसुत्तिरुव सर्वॆश्वरने ईग नन्न कण्णिनॊळगॆ [[इदानॆ.|इद्दानॆ.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -265,5 +264,97 @@ In this stanza, Nammāḻvār says, ‘the Lord Śrīman Nārāyaṇa is realiza
 \(i\) Certain branches of knowledge become extinct due to lack of propagation, due again to lack of interest or adequate intelligence to grasp them and various other causes; the Lord allows them to die out and gets them resuscitated, as and when He deems it necessary.
 
 \(ii\) Cf. IV-2 and 3 of Bhagavad Gītā where Lord Kṛṣṇa says that the Karma Yoga, explained by Him long back to Vivaswat, by him to Manu, and by Manu to Ikṣvāku, was lost through long lapse of time and the same Yoga was again being taught by the Lord to Arjuna (at the appropriate time).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाविऩुळ् निऩ्ऱु मलरुम् ञाऩक् कलैकळुक्कॆल्लाम्  
+आवियुम् आक्कैयुम् ताऩे अऴिप्पोटु अळिप्पवऩ् ताऩे  
+पूवियल् नाल्तटन्तोळऩ् पॊरुपटै आऴि चङ्केन्तुम्  
+कावि नऩ् मेऩिक् कमलक्कण्णऩ् ऎऩ्कण्णिऩुळाऩे.  
+
+nAvinUL ninRu malarum j~nAnak kalaigaLukkellAm Aviyum Akkaiyum tAnE aLippODu azhippavan tAnE pUviyal nal taDam tOLan poru paDai Azhi Sa'ngEndum kAvi nan mEni kamalak kaNNan en kaNNil uLAnE.
+
+[[P228]] "en kaNNil uLAnE - He has now occupied my eyes - the same emperumAn who is the body and soul (words as well as their meanings) of all the arts that originate in the tongue, is both the origin and destruction of all of these, is soft like the gentle flowers, has the four broad shoulders that bear the conch and the discus, has the beautiful dark-complexioned tirumEni, and has the beautiful lotus-like reddish eyes, is now seated inside my eyes." svAmi DeSikan describes AzhvAr's samSlesha anubhavam - experience of union with BhagavAn, with the words 'cakshur-madhye nivishTam' - He who is seated in the center of the eye (nivishTa - seated, encamped). SrI UV notes that BhagavAn is seated inside AzhvAr's delicate eyes with a soft tirumEni, with all His weapons etc. SrI UV stresses that the meaning here is NOT that BhagavAn is SEEN by AzhvAr with his eyes - He is physically seated in AzhvAr's eyes - another level of physical union with His devotee, and this He does because there is nothing that He cannot do. ARAyirappaDi vyAkhyAnam is "en kaNNukkuLLE pugundu aruLinAn" - He blessed me by entering my eyes. SAkshAt svAmi says in his word-for-word meaning for this pASuram - 'ennuDaiya cakshussukkuLLE pugundAn' - "He entered into my eyes; cakshurvishayamAnAn ennavumAm". Thus, both interpretations are given: 'He entered my eyes', and 'He became the object of my eyes'.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “emperumAn who establishes the relationship for the words and their meanings for all types of knowledge, who handles the sustenance and annihilation of the same, entered into my eyes”. It is also explained as AzhwAr saying “emperumAn became visible to my eyes”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn entered into my eyes with a most beautiful form”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “Once my tongue consumed the experience, he became visible to my eyes”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “sarvEsvaran, who is the object of all knowledge, manifested his form that is visible through pramANams (SAsthram) to my eyes”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAvinuL ninRu – from the tongue  
+malarum – permeate/spread  
+gyAnam – tools for knowledge  
+kalaigaLukku ellAm – for all those abodes (pramANams/SAsthram/scriptures)  
+Aviyum – essential meaning which is the soul  
+Akkaiyum – the word which is the body  
+thAnE – having them under his disposal  
+azhippOdu aLippavan thAnE – having their creation and annihilation at his full disposal  
+pUviyal – fresh like a flower  
+nAl thadam thOLan – one who is having four wide shoulders  
+poru – to destroy the enemies of devotees  
+padai – weapons  
+Azhi – sudharsana chakram – disc  
+sangu – pAnchajanyam – conch  
+Endhum – holding them  
+kAvi – a dark-coloured flower  
+nal – good-looking  
+mEni – divine bodily complexion  
+kamalam – lotus like  
+kaNNan – having the eyes  
+en kaNNin uLLAn – (with this beauty) entered my eyes
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn has the tools for knowledge, which spread everywhere from the words and meanings that emanate from the tongue, at his full disposal. He also has their creation and annihilation at his full disposal.  Such emperumAn who is having four wide and fresh shoulders, who is having the sudharasana chakram and pAnchajanyam in his hands to destroy the enemies of his devotees, who is having the divine bodily complexion of kAvi flower and who is having lotus-like eyes, entered into my eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAvinuL …* – For all the vidhyA sthAnams (abodes of knowledge – SAsthram) which are the tools which reveal knowledge that shines/emanates from the tip of the tongue.
+- *Aviyum Akkaiyum thAnE* – Avi (soul) – meaning; Akkai (body) – word. It is bhagavAn who establishes “Let this word will reveal this meaning”. Thus, he is the full controller of the relationship between the words and their meanings.
+- *azhippOdu aLippavan thAnE* – When the real meanings of words diminish due to the lack of faith in the people with ignorant intellect, writing/recording mistakes \[when someone writes down something, he/she may make a mistake\] and pAtabhEdhams (differences in recordings – a word/phrase may be recorded/recited in different ways due to different ways of understanding the same), he destroys such words. He then creates those words (with the proper meanings) again when he desires so. Alternatively, some explain this as generally talking about creation, annihilation of the universe.
+- *pUviyal* … – Shoulders which have the tender quality of flowers or which are decorated with flowers. And, shoulders which are well expanded like kalpaka tharu (kalpaka tree, a celestial tree) and four in numbers.
+- *poru padai* – weapons which are used in wars. After having the shoulders expanded, they are decorated with the weapons.
+- *kAvi nal mEni* – After having eliminated the hurdles, one can enjoy the beautiful form of emperumAn.
+- *nal mEni* – Since kAvi flower is not a direct comparison for mEni (form), nal (good/beautiful) is also added as an adjective.
+- *kamalak kaNNan en kaNNin uLAnE* – If emperumAn stays away from AzhwAr‘s eyes, he will be named “*kaN vattak kaLLan*” (like a friend who does not help in need tries to stay away from sight). The eyes are like a swirl in a great flood.
+- *en kaNNin uLAnE* – emperumAn became visible to **me** who was seeing (enjoying) worldly pleasures.
+</details>
 </details>
 </details>

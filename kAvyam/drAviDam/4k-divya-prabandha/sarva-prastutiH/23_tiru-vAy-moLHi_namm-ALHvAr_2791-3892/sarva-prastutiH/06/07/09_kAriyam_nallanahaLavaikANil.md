@@ -1,7 +1,6 @@
 +++
 title = "०९ कारियम् नल्लनहळवैकाणिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१७ - ०९</summary>
 
 कारियम् नल्लऩ कळवै काणिलॆऩ्  
@@ -18,7 +17,7 @@ title = "०९ कारियम् नल्लनहळवैकाणिल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कार्याणि[^7_9_1_2] समीचीनानि तानि पश्यति [[चेन्मम|चेन् मम]] कृष्णायैव, [[इत्या- द्र सती|इत्य् आर्द्रा सती]] [[तिष्ठेदेतत्सर्व|तिष्ठेद् एतत् सर्वं]] तिष्ठतु इतः परं गत्वा ।  
 ग्रामे [[नानाऽपवादानु- क्त्वा|नानाऽपवादान् उक्त्वा]] घोषति [[तिरुवोलूरमेव|तिरुक्कोलूरम् एव]], अनुरूपाभरणा गता वा [[मामीषदपि|माम् ईषद् अपि]] न स्मरति ॥ ९ ॥
@@ -42,7 +41,7 @@ The village is filled with gossip about her:”
 ऒळ्ळॆय विषय वस्तुगळन्नु कण्डरॆ, नन्न आकर्षकनिगॆ \(कृष्णनिगॆ\) ऎन्दु करगिद मनदवळागि इरुववळु, इदॆल्ला बिद्दिरलागि, इन्नु होगि, केरियजन हलवारु निन्दनॆगळन्नु शुद्धवागि घोषिसुत्तिरलागि, आभरणगळन्नु तक्क हागॆ धरिसिदवळागि, तिरुक्कोळूरिगे नडॆदळु, नम्मन्नु स्वल्पवू स्मरिसिकॊळ्ळळल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्टेष्व् अर्थेषु रम्येष्व् इयम् अधिकतरं तेषु तेष्व् आर्द्र-[[हन्|हृन्]] मे
 कृष्णस्यैवेति चास्ते तृणम् इव निखिलं चात्र सन्त्यज्य गत्वा ।
@@ -109,13 +108,13 @@ Whereas the worldlings would want all good things for themselves and their sons 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[तस्मिन्नत्यन्तप्रवणेयम्|तस्मिन्न् अत्यन्त-प्रवणेयम्]], [[ग्रामस्थैरुच्यमानमपवादं|ग्रामस्थैर् उच्यमानम् अपवादं]] पाथेयं कृत्वा तिरुक्कोलूरम् एव [[गतेत्याह|गतेत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 कार्याणि समीचीनानि तानि पश्यति चेत् — प्रथमं न पश्यति; पदार्थेषु समीचीनान् पश्यति चेत्, स्वात्मानं मदर्थं कल्पितवते [[कृष्णायेति|कृष्णायेति]] वक्तुम् उद्युक्ता, [[तत्प्रस्तावन|तत्-प्रस्तावने]] मनसि द्रवीभूते, पश्चात् [[पश्चात्तत्राप्यशक्ता|तत्राप्य् अशक्ता]] तिष्ठेत् । "दृष्ट्वा फलं वा पुष्पं वे (रा॰सु॰ ३६.४५) त्य्" [[तेनोच्यमानं|तेनोच्यमानं]] [[सर्वमियं|सर्वम् इयं]] वदति । समीचीनं पश्यति चेत् "तस्येति" या स्थितिस् तद्-उपरि परं किंचिद् अन्विष्य गता किल । एतदर्थं [[तिरुक्कोलूर्यागत्य|तिरुक्कोलूर्या आगत्य]], [[स्वमेतदर्थं|स्वम् एतद्-अर्थं]] कृत्वा तिष्ठति । एतत् सर्वं [[P572]] तिष्ठतु —
 
@@ -148,7 +147,7 @@ Whereas the worldlings would want all good things for themselves and their sons 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् में अत्यन्त अनुरक्त यह कुमारी, ग्रामीणों के निन्दावचनों को ही मार्ग का भोजन मानकर, तिरुक्कोलूर चली गई है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -202,5 +201,90 @@ Whereas the worldlings would want all good things for themselves and their sons 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 प्र॥ नल्लनक कारम् अवै-चॆन्नागि रचिसल्पट्टिरुव आया वस्तुगळन्नु, काणि-कण्डरॆ, ऎ कण्ण नुक्कु नन्न श्रीकृष्णनिगॆ, ऎनु- ऎन्दु, ईरियाय्-आद्र्रस्वभाववुळ्ळवळागि, इरुप्पाळ् इरुववळु, नेर् इ-श्लाम्यवाद आभरणवुळ्ळवळागि, इदु ऎल्ला किडक्क (अवनिगोस्कर ऎन्दु तानु सङ्कल्पिसिद) इदु ऎल्ला इरुत्तिरलु, इनि पोम् (इदन्नॆल्ला) बिट्टु होगि, शेरि-बीदियल्लिरुववरु, पत्र - अनेकविधवाद निन्दॆगळन्नु, तूवि (तू उय्)-सुरिदु (वर्षिसि), इदैप्प - घोषिसुत्तिरलु, तिरुकॊळक्कॆ – तिरुक्कोळूरिगे नडव्हाळ् होगिबिट्टळु. ऎम्मॆ-नम्मन्नु, ऒनु निनैल स्वल्पवू (याव प्रकारदल्लि स्मरिसुवुदे इल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki‘s mother says “My daughter who is greatly attached to emperumAn, is considering the accusations thrown at her by the residents of the town as her companion and is going to thirukkOLUr”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “My daughter who considers anything good she sees to be existing for krishNa, who is easily accessible to her, is ignoring the accusations of the residents of the town, and is going to thirukkOLUr”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nallanagaL – good  
+kAriyam – that which is known \[having form, name\]  
+avai – objects  
+kANil – when seen  
+en – one who is obedient to me  
+kaNNanukku – for krishNa  
+enRu – saying that  
+IriyAy – kind-hearted  
+iruppAL – one who is  
+nEr – thin  
+izhai – she who is wearing ornaments  
+idhu – this material realm which is created for that  
+ellAm – all  
+kidakka – while they exist  
+ini – now  
+pOy – leaving me  
+sEri – the residents of the town  
+pal – in many ways  
+pazhi – accusations  
+thUuy – saying  
+iraippa – shouting loudly  
+thirukkOLUrkkE – certainly to thirukkOLUr  
+nadandhAL – walked;  
+emmai – me  
+onRum – in any manner  
+ninaiththilaL – did not think about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My kind-hearted daughter, who is wearing thin ornaments, when seeing good objects which are known,thinks that they exist for krishNa; while all this material realm which is created for that is existing, she is now leaving me; the residents of the town are shouting loudly and accusing her, and she certainly walked to thirukkOLUr; she did not think about me in any manner. Implies that she neither thought her mother as a co-resident nor as one who lived with her as her mother.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAriyam nallanagaL avai kANil* – She does not see anything to start with; but if she sees something good in objects, she will say that this is for krishNa who presented himself to me, and become melted and will remain like that. She says similar to whatever SrI rAma said in SrI rAmAyaNam sundhara kANdam 36.45 “*dhrushtvA palam vA pushpam vA*” (Whenever he sees fruits and flowers, he calls out for you – said hanuman to sIthA). She is seeking out something greater than just thinking that everything good she sees is for krishNa! His simplicity is the manner he descended to thirukkOLUr for her and remained there.
+- *idhellAm kidakka* – \[First explanation – giving up all these play tools\] As said in SrI rAmAyaNam sundhara kANdam 16.19 “*sarvAn bhOgAn parithyaya*” (giving up all enjoyments). \[Second explanation – giving up all the bhagavath anubhavam here\] As said in thiruvaimozhi 6.7.1 “*uNNum sORu parugu nIr thinnum veRRiai ellAm kaNNan*“, thiruvAimozhi 6.7.2 “*Urum nAdum ulagamum thannaip pOl avanudaiya pErum thArgaLumE pidhaRRak kaRpuvAn idaRi*“, thiruvAimozhi 6.7.3 “*pUvai paingiLigaL pandhu thUdhai pUmputtilgaL yAvaiyum thirumAl thirunAmangaLE kUviyezhum*“. Giving up these unlimited wealth \[kainkaryaSrI\] here which exist for krishNa only.
+- *inip pOy* – emperumAn will feel indebted to one who simply becomes fully faithful to him. For such emperumAn, she went to offer something and has her worries eliminated. He remains as said in yajur vEdham “*thE bhUyishtAm*” (We are reciting “nama:” which is too much to handle for you). Doesn’t it befit her to remain here if we look at his nature?
+- *sEri pal pazhi thUuyiraippa* – As she got companion \[accusations of the townspeople\], she left there. Not just one or two! Also, each one says different accusations.
+- *pal pazhi thUuyiraippa* – First she made herself exist for him; that was not sufficient; she left for going there; she did not consider her mother; she did not consider the accusations of the townspeople; emperumAn should have come to her seeing any of these – but he has not done anything. As said in thirukkuRaL 1141 “*alarezhil Aruyir niRkum*” (the accusations of townspeople will sustain her life).
+- *nErizhai nadandhAL* – Her mother is also desiring to follow her daughter’s beautiful ornaments.
+- *nadandhAL* – Though she is talking about her own daughter, once she took a few steps towards thirukkOLUr, her acts should be expressed only in a polite language \[she could have said “*pOnAL*“, but is using more respectful term\]. How respectfully she is treating her own daughter! Though own children or disciples, those who are immersed in bhagavath vishayam should be treated respectfully. Once nanjIyar greatly praised his disciple nampiLLai in an assembly and said “don’t think that I am praising my own disciple”! He mercifully continued to say – even previously there were those who said as in periya thirumozhi 8.2.9 “*kaNapuram kai thozhum piLLaiyaip piLLai enRu eNNap peRuvarE*” (a child who worships thirukkaNNapuram sourirAjap perumAL, even if it is one’s own child, it should be revered instead of being treated like a small child). ammuNi AzhwAn \[an AchArya\] would often offer obeisances to his disciple; when asked “what are you doing?”, he replied “we need to analyse the actions of other SrIvaishNavas to know about them! but I praise my Sishyas having known their vaishNava qualities very well”.
+- *emmai onRum ninaiththilaLE* – Even if she did not take me along as a companion, should she not have at the least thought about me?
+- *onRum ninaiththilaLE* – Should she not consider me as one amongst those who receive her there, or those who accompany her? The mother remains “Her thoughts about me are what I need”. The care of those who are close to emperumAn is that which is desirable/necessary.
+</details>
 </details>
 </details>

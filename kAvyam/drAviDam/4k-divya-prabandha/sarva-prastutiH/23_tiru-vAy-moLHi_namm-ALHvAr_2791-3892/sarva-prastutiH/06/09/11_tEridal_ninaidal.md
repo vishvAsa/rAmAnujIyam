@@ -1,7 +1,6 @@
 +++
 title = "११ तॆरिदल् निनैदल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४१ - ११</summary>
 
 तॆरिदल् निऩैदल् ऎण्णल् आगात् तिरुमालुक्कु,  
@@ -14,7 +13,7 @@ title = "११ तॆरिदल् निनैदल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > ज्ञानेन स्मरणेन चिन्तनेनापरिच्छेद्यस्य श्रियः पत्युः,  
 > असाधारण-दास-दास-दासेन शठकोपेन ।  
@@ -37,7 +36,7 @@ they will become his devotees:
 शास्त्रज्ञानदिन्दलू मनस्सिनिन्दलू स्मरणॆयिन्दलू चिन्तिसलागद लक्ष्मीवल्लभनिगॆ अतिश्रेष्ठराद \(अनन्यार्ह शेषभूतराद\) भक्तर भक्तर भक्तनाद शठगोपनु \(नम्माळ्वाररु\) लोकिगरिगॆ तिळियुवन्तॆ हेळिद ऒन्दु साविरदल्लि ई हत्तु पाशुरगळु अत्यन्त श्रेष्ठराद भक्तरन्नागिसुवुदु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* श्रुत्वा मत्वा विचिन्त्याऽपि वशयितुम् अशक्यस्य मामोह-भाजो-
 ऽनन्यार्हद्-दास-दास-प्रवण-शठ-जिता तत्त्व-विज्ञान-मत्यै ।
@@ -116,13 +115,13 @@ Of the Lord Supreme, Who did all the worlds gulp down.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकाभ्यासवन्तः सर्वेश्वरस्यान्तरङ्ग-किङ्करा भवेयुः - इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 ज्ञानेनेत्य् आदि - श्रवण-मनन-निदिध्यासनैः परिच्छेत्तुम् अशक्यस्य "नायमात्मा प्रवचनेन" (मुं॰ ३.२.३) इत्य् आदि = केवल-श्रवणादीनाम् अविषयो भवति ।
 
@@ -136,7 +135,7 @@ Of the Lord Supreme, Who did all the worlds gulp down.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आलोकनेऽपि विषयस्य भृशं विभग्नो रूपे हरेस्सकललोकमये निराशः । अप्राकृते वपुषि लोलमनास्तमुच्चैराकारयत् प्रलपितैर्नवमे शठारिः ॥ ५६ ॥
@@ -150,7 +149,7 @@ Of the Lord Supreme, Who did all the worlds gulp down.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, भगवान् के अन्तरंग सेवक बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -220,5 +219,80 @@ Of the Lord Supreme, Who did all the worlds gulp down.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is, no doubt, to be realised through learning, contem plation and meditation but all these, by themselves, will be of no avail, unless accompanied by deep love for Him. The Āḻvār plunges himself down to the bottom-most depth of service, like unto the extremely thirsty diving into the deep pocket of water in the river bed. This is the only way by which he could ward off the postures of the worldlings on the one hand, and the intensity of his longing for communion with the Lord, on the other. In this very vein, the Āḻvār spells out the benefit accruing from the recital of the songs in this decad, namely, getting absorbed in the intimate service of the Supreme Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learned this decad will become confidential servitors for emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the result as “This decad will make those who are connected to it to be unflinching servitors to the one who is the protector of all”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theridhal – having clarity (through hearing)  
+ninaidhal – thinking (firmly through contemplation)  
+eNNal – even if fixed in mind (through repeated meditation)  
+AgA – without any limit  
+thirumAlukku – for emperumAn who is the consort of SrI mahAlakshmi  
+uriya thoNdar – for those who became exclusive servitors  
+thoNdar – for those who are servitors  
+thoNdan – servitor  
+satakOpan – nammAzhwAr
+
+(distinguished nature of bhagavAn and  that of other aspects)  
+theriya – in detail  
+sonna – mercifully spoke  
+Or AyiraththuL ippaththum – this decad among the thousand pAsurams
+
+(those who practice it)  
+ulagam uNdARku – one who protected everything  
+uriya thoNdar – exclusive servitor  
+Akkum – will make.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if fixed in mind after having clarity and thinking upon, emperumAn who is the consort of SrI mahAlakshmi, is beyond limits; nammAzhwAr who is the servitor for those servitors of the exclusive servitors of such emperumAn, mercifully spoke in detail in this decad among the thousand pAsurams; one who practices this decad will be made an exclusive servitor of emperumAn who protected everything.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *theridhal* … – For SrIman nArAyaNa who cannot be restricted within any limits by SravaNa (hearing), manana (contemplation) and nidhidhyAsithavya (repeated meditation). As said in katOpanishath 1.2.23 “*nAyamAthmA pravachanEna labhya:*” (This paramAthmA cannot be attained by mere hearing, meditation etc without devotion) – he is beyond conception for mere hearing etc; otherwise (when hearing etc were performed with love) these will lead to experience.
+- *thirumAlukku* – The reason for this (his inconceivable nature) is his being the consort of SrI mahAlakshmi; this is the identity of being the supreme lord.
+- *thirumAlukku uriya thoNdar thoNdar thoNdar satakOpan* – AzhwAr who is an exclusive servitor of sarvESvara who is the consort of SrI mahAlakshmi. Due to the cruelty of having contemplated upon the nature of this material realm and due to the overwhelming emotions of having immersed in bhagavath vishayam, just as a very thirsty person will plunge into a pond, AzhwAr is engaging in the ultimate stage of servitude (i.e. being the servitor of emperumAn‘s servitors). This is the nature of AzhwAr’s aham budhdhi (thinking about self). When one is a dhEhAthmAbhimAni (considering body as soul), one would have his/her aham budhdhi on the body; when one knows that there is something different from the body, one would have his/her aham budhdhi on AthmA; when one contemplates oneself to be a servitor of bhagavAn, one would stop at the layer of prakAra (forms/attributes) of emperumAn, and would leave after accepting wealth etc; when one considers “SEshathvam” (servitude) is the goal, one should consider oneself to be a servitor of emperumAn’s servitors. After thiruvAimozhi 3.7 “*payilum sudaroLi*“, AzhwAr’s aham budhdhi stretches upto being a servitor of servitors of emperumAn. Only if one reaches this stage, he is in ananyArha SEshathvam (exclusive servitude).
+- *theriyach chonna …* – This decad which explains the greatness of bhagavAn and the defect of this material realm in detail.
+- *uriya thoNdarAkkum ulagam uNdArkkE* – This decad will make one become an exclusive servitor of sarvESvara who is the protector of all.
+- *uriya thoNdarAkkum* – True servitors are those who will not discard bhagavath vishayam even if it turns bad and this material realm turns good.
+</details>
 </details>
 </details>

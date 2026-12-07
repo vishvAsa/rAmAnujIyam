@@ -1,7 +1,6 @@
 +++
 title = "०४ शूदुनान् अरियावगै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५६ - ०४</summary>
 
 शूदुनान् अरियावगै शुळऱ्ऱिओरैवरैक्काट्टि उन्नडि  
@@ -14,7 +13,7 @@ title = "०४ शूदुनान् अरियावगै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उचितम् अहम् यथा न जानीयां तथा भ्रमयित्वा ऽद्वितीयान् पञ्च प्रदर्श्य त्वच्-चरण, कुसुमस्य मया प्राप्त्यभाव-प्रकारं कृत्वा गतवान् असि । यावन्ति यावतश् चाशेषयित्वा त्वद्-उदरे [[ऽन्तर्भाव्येकस्मिन्|ऽन्तर्भाव्यैकस्मिन्]] वट-दीर्घ-दले, शयान ! बालक ! पापिनो मम पाप-परिहारौषध ॥ ४ ॥
 </details>
@@ -34,7 +33,7 @@ and you are the remedy that can relieve me of my karma.
 यल्ला.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कांश् चित् पञ्च हि [[दर्शयन्|दर्शयन्न्]] अविदित-त्वद्-वञ्चनं भ्रामयन्
 मां कृत्वा तव पाद-पद्म-भजनाद् दूरे ऽसि यातः किल ।
@@ -88,13 +87,13 @@ From Your lotus feet, invisible and far off that You are.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 त्वम् एव अस्यात्मनो निरतिशय-पुरुषार्थ इति यथाहं न जानीयां तथा शब्दादि-विषयान् प्रदर्श्य मां भ्रमयित्वा गतवान् असीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 उचितम् इत्यादि - "अस्यात्मनो विषय-प्रावण्यं नाश-हेतुः, [[भगवदनुभव|भगवद्-अनुभव]] उज्जीवनम्" इति, अहम् उचितं न जानीयां तथा । [[अदितीयान्|अद्वितीयान्]] पञ्च प्रदर्श्य भ्रमयित्वा — यथा ऽहम् उचितं न जानीयां तथा [[शब्दादिविषयात्|शब्दादि-विषयान्]] प्रदर्श्य, भ्रमयित्वा - उन्मत्त-फलं भक्षयित्वा । त्वच्-चरण-कुसुमस्य मया प्राप्त्यभाव-प्रकारं कृत्वा – केशं विशोध्य तिष्ठन्तं छविमत्-पुष्पम् अधारयन्तः[^13_1] प्रतिबध्नन्त इव । गतवानसि -- [[सहस्थित|सह-स्थितौ]] चेद् एतत् सर्वम् अनुभवितुं शक्नोमि भोः । "सह-स्थितौ कृपा स्यात्" इति दूरं गच्छन्त इव । त्वयोच्यमानं सर्व मया कर्तुम् अशक्यम् इत्य् उक्तः; ओम्, त्वं दुश्शकं कर्तुं न शक्नोषि किलेत्य् आह । यावन्ति यावतश् च' इत्यारभ्य चेतनाचेतनेषु सर्वेषु एकस्यापि च्युतिर् न स्यात् तथा सर्वास् त्वद्-उदरे निधाय, भवति विकासम् अप्राप्ते एकस्मिन् वट-किसलये, तव रक्षकम् अपेक्षमाणाम् एकाम् अवस्थाम् प्राप्य शयितैको न भवसि किम् ? दुश्शकं कर्तुं शक्नोषीत्य् अत्र का प्राचीन-कथा वक्तव्या किम् ? । पापिनो मम पाप-परिहारौषध-
 
@@ -106,7 +105,7 @@ From Your lotus feet, invisible and far off that You are.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे प्रभो ! ' आप ही इस आत्मा के लिये परमपुरुषार्थ हैं' इस रहस्य को मैं जिस प्रकार न जान सकूँ उस प्रकार शब्दादि विषयों को दिखाकर मुझे भ्रमित करके स्वयं दूर चले गये; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -181,5 +180,99 @@ The Āḻvār bitterly complains that:
 \(ii\) The Lord has bewildered the Āḻvār who was looking upon His feet as the Sole Refuge, by bringing him once again under the cruel spell of the five senses and
 
 \(iii\) The Lord has kept aloof from him, lest He should have to shed His grace on him, in case He stood beside him; as a matter of fact, he would have put up with any amount of torture by the senses, if only the Lord could be visualised by him, all the time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “You are bewildering me by manifesting the sensual pleasures through Sabdha (sound) etc to make me not know that you are the infinite goal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who are able to accomplish impossible tasks, are bewildering my mind with the senses and are ensuring that I don’t reach your enjoyable divine feet”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAdhum – all achEthanas (insentient entities)  
+yAvarum – all chEthanas (sentient beings)
+
+(without any expectation)  
+inRi – without leaving anything behind  
+nin – your  
+agampAl – inside your divine stomach  
+odukki – placing them in a corner  
+Or – a (one which cannot be traced to a location where it sprouted from)  
+Alin – banyan tree’s  
+nIL – stretched out (due to having blossomed)  
+ilai – the leaf  
+mIdhu – on top of  
+sEr – reclining (without realising that he is in the dangerous deluge)  
+kuzhavi – having childishness  
+vinaiyEn – my, who is embodiment of sin  
+vinai – sin  
+thIr – eliminating  
+marundhE – oh one who is the medicine!  
+Or – having distinguished strength  
+aivarai – the five senses  
+kAtti – showing  
+nAn – I (who am having the qualification for the ultimate goal)  
+sUdhu – apt goal  
+aRiyAvagai – to not know  
+suzhaRRi – to bewilder in the worldly pleasures  
+un – your (you, the companion in dangerous times)  
+adip pOdhu – infinitely enjoyable divine foot which is like a lotus  
+nAn – I (who has no other refuge)  
+aNugA vagai – to not reach  
+seydhu – do  
+pOdhi kaNdAy – moved away from my vision
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is placing all achEthanas and chEthanas in his divine stomach in a corner, without leaving anything behind and is reclining on top of a banyan tree’s leaf, with childishness; oh such emperumAn who is the medicine for eliminating the sin of me, who is an embodiment of sin! You are showing me the five senses which have distinguished strength, to not know the apt goal and to bewilder me in the worldly pleasures; you ensured that I do not reach your infinitely enjoyable divine foot and have moved away from my vision.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUdhu* …. – apt goal. That is “For this AthmA, attachment towards worldly pleasures will lead to destruction and experiencing bhagavAn will uplift”. To ensure that I do not realise this.
+- *Or aivaraik kAtti – suzhaRRi* – Manifesting the worldly pleasures derived from Sabdha (sound) etc, and bewildering me; like consuming bewilderment-inducing food item.
+- *un adip pOdhu nAn aNugA vagai seydhu* – Ensuring that I don’t reach your divine feet, which are like fresh flowers. Like someone who stops a person, who washed his/her hair to decorate with flowers, from wearing those flowers.
+- *pOdhi kaNdAy* – If you remain in close proximity, I will not suffer like this! Like those who move away thinking “if we remained here, we cannot avoid showing compassion”.
+
+emperumAn says “It is difficult for me to do whatever you are saying”; AzhwAr responds “Yes, \[as if\] you have never accomplished any difficult task”.
+
+- *yAdhum yAvarum …* – Placing all chEthanas and achEthanas in your stomach, reclining on a closed \[non-blossomed\] banyan tree leaf, you assumed a form and rested there, as if you need a protector. Did you not do that?
+
+Do we need to highlight a historical incident to prove that you can do the impossible tasks? \[We have one example in myself\]
+
+- *vinaiyEn vinai thIr marundhE* – Oh one who is the medicine to cure the sin of me who is an embodiment of sin! Have you not eliminated my attachment towards the worldly pleasures through Sabdha etc, and made me suffer \[in separation like this\]!
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० कोलङ्गॊळ् शुवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९७ - १०</summary>
 
 कोलङ्गॊळ् सुवर्क्कमुम् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "१० कोलङ्गॊळ् शुवर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सौन्दर्य-शालि-स्वर्गो ऽप्य् अहम् एवेति वदति, सौन्दर्य-शून्य-नरको ऽप्य् अहम् एवेति वदति, सौन्दर्योज्ज्वल-मोक्षो ऽप्य् अहम् एवेति वदति, सौन्दर्य-शालि-चेतनाः अप्य् अहम् एवेति वदति । [[सौन्दर्यशात्येककारणमप्यहमेवेति|सौन्दर्य-शाल्य् एक-कारणम् अप्य् अहम् एवेति]] वदति, सौन्दर्य-शालि-मेघवर्णः आविष्टः स्यान् ननु, सौन्दर्य-शालि-लोक-स्थानां किं वदामि मम सौन्दर्य-शालि-माला-धम्मिल्लायाः ॥ १० ॥
 </details>
@@ -43,7 +42,7 @@ and come and gossip?
 “सौन्दर्यदिन्द तुम्बिद स्वर्गवू नाने” ऎन्नुत्ताळॆ. “सौन्दर्यविल्लद नरकवू नाने” ऎन्नुत्ताळॆ. ’सौन्दर्यदिन्द बॆळगुव मोक्षपदवू नाने’ ऎन्नुत्ताळॆ. ’अलङ्कृतराद जीवगळु नाने’ ऎन्नुत्ताळॆ. ’सौन्दर्यदिन्द तुम्बिद ऎल्लक्कू आदियादवनु नाने” ऎन्नुत्ताळॆ, परमसुन्दरनाद मुगिल् वण्नने बन्दु आवाहनॆगॊण्डिद्दानो हेगो? सौन्दर्यदिन्द बॆळगुव हॆण्णाद, तलॆगूदलन्नुळ्ळ नन्न मगळन्नु कुरितु अलङ्कृतराद लोकिगरिगॆ नानु एनु हेळलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ब्रूते ऽति-मनोज्ञस् स्वर्गो ऽहम् इतीयं
 ब्रूते निरयश् चारम्यो ऽहम् इतीयम् ।
@@ -114,13 +113,13 @@ About my daughter whose locks are with lovely garland bedecked?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स्वर्ग-प्रभृतयः पदार्थाः सर्वे मद्-अधीना इति वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 सौन्दर्य-शालीत्यादि - सुख-रूप-स्वर्गः । अस्थिरत्वात् [[मुखे|सुखे]] [[दर्शनीयतामवल- ब्योच्यते|दर्शनीयताम् अवलम्ब्योच्यते]] (गी॰ १६१६) । "नरक-सदृशत्वे ऽपि [[मुखे|सुखे]]" (पेरियति॰ मो॰ ४.७.७) किञ्चिद्-रक्त-मृदा लिप्तम् इवेति वदेत्[^6_10_3] । सौन्दर्य-शून्य - आपात-प्रतीतौ तथा-विधम् अपि किञ्चिन् नास्ति स नरको ऽपि मद्-अधीन इति वदति । मोक्षो ऽपि - अपुनरावृत्ति-लक्षणो मोक्षो ऽपि मद्-अधीन इति वदति । "समुद्र-भूमिं सृष्टवान्" इति - सृष्टिम् आरभ्य, मोक्षो ऽप्य् अहम् एवेति - मोक्ष-पर्यन्तं स्व-कार्यम् इति वदति । सौन्दर्य-शालि-चेतनाः अपि - नाटके भूमिकां [[बध्वा|बद्ध्वा]] नृत्यन्त इव देवत्वेन मनुष्यत्वेन ; एवं नाना-शरीर-परिग्रहं कुर्वाणा आत्मान इत्य् अर्थः ; ज्ञानानन्द-लक्षणाः आत्मान इति वा । सौन्दर्य-शाल्य् एक-कारणम् - एतेषां सर्वेषां कारणं [[मूलप्रकृतिरुच्यते|मूल-प्रकृतिर् उच्यते]] सङ्कल्प-रूप-ज्ञानं वा । विचित्र-कार्यकारिणी प्रकृतिर्वा, तादृशं सङ्कल्प-रूपं ज्ञानं वा, प्रकारो यस्य तथा-विधः, समस्त-कल्याण-गुणात्मकः सर्वेश्वर इति वा । [[सौन्दर्यशानिमेघवर्णः|सौन्दर्य-शालि-मेघवर्णः]] - मेघस्य श्री-विग्रह-साम्य-कथनावसरे, अलङ्कारं कृत्वा वक्तव्यम् आसीत् । विद्युत्स्तनितचापानि कृत्वा ऽऽविर्भवति चेत् तदोपमा वक्तव्या । सौन्दर्य-शालि-लोक-स्थानाम् - [["श्रोतव्य' मित्यु- द्योगवतीनां|श्रोतव्यम्" इत्य् उद्योगवतीनां]] लोक-स्थानाम् । अथवा, केश-नखे आहत्य, देहं चालङ्कृत्य तिष्ठन्तीनां युष्माकम् अहं किं वदामि ? । सौन्दर्येत्यादि - सुन्दरी माला [[धम्मिल्लच|धम्मिल्लश् च]] यस्यास् तस्या मम सुतायाः उत्पन्नाः अवस्थाः । अस्याः मालां धम्मिल्लं[^6_10_4] च [[पश्यद्भिरनुभाव्यं|पश्यद्भिर् अनुभाव्यं]] स्वयम् अनुभूय अनुकृत्योच्यमानम् अहम् इदं किं वदामि ? ॥ १० ॥
 
@@ -130,7 +129,7 @@ About my daughter whose locks are with lovely garland bedecked?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी पुत्री, 'स्वर्गप्रभृति लोक भी मेरे अधीन हैं' ऐसा कहती है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + मेरी पुत्री कहती है कि- सुखस्वरूप स्वर्ग, सुखरहित दुखमय नरक, अपरिच्छिन्न सुखमय मोक्ष, नाना प्रकार शरीर धारण करने वाले या ज्ञानानन्दमय चेतन, विचित्र सृष्टि करने वाली मूल- प्रकृति- ये सब मेरे अधीन हैं । सौन्दर्ययुक्त मेघसदृश भगवान् क्या इस में आविष्ट हो गये हैं ? सौन्द- र्यशाली इस भूलोक के वासियों के प्रति, सौन्दर्ययुक्त माला से विभूपित केशपाश वाली मेरी पुत्री के विषय में मैं क्या बताऊँ ? ॥ १० ॥
@@ -179,5 +178,102 @@ About my daughter whose locks are with lovely garland bedecked?
 प्र कलम् कॊळ्-भोग्यतॆयुळ्ळ, शुवर्क्कमुम्-स्वर्गवू याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ, कोलम् इल्-वैलक्षण्यविल्लद, नरकमुम्-नरकवू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ ; कोलम् तिक-निरतिशयानन्दरूप वैलक्षण्यदिन्द प्रकाशिसुव, मोक्कमुम् मोक्षवू, याने ऎन्नुम् - नाने ऎन्नुत्ताळॆ; कोलम् कॊळ्-ई पुरुषार्धगळन्नु अपेक्षिसुव, उयिर् कळु - प्राणिगळू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ, कोलम् कॊळ् - इवुगळन्नॆल्ला तन्न सङ्कल्पदिन्द निर्वहिसुव, तनिमुदल्-अद्वितीयवाद कारणवस्तुवू, याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ, कोलम् कॊळ्-दिव्यरूपधर नाद, मुकिल्‌वर्ण्ण-मेघद वर्णवुळ्ळ स्वामियु, एकॊलो ! - आवेशिसि इरबहुदो, कोलम् कॊळ् - अत्यन कुतूहलवुळ्ळ, उलककु-ई लोकवासिगळाद निमगॆ, कोलम् तिक-सौर भरितवाद, कोदै-मालॆयुळ्ळ, ऎ कॊलुक्कु केळपाशवुळ्ळ ई नन्न मगळिगॆ, ऎण्णॆ शूल्लुर्क्-एनु उण्टागिदॆयॆन्दु हेळलि ?
 
 ता॥ भोगस्थानवाद स्वर्गवू, क्षेशास्पदवाद नरकवू, अनन्य सुखास्पदवाद मोक्षवू नाने ऎन्दू, सकल जीववर्गगळू नाने ऎन्दू ऎल्लक्कू मूलकारणवु नाने ऎन्दू ई नन्न मगळु हेळु ताळॆ. नीलमेघश्यामनाद स्वामियु इवळन्नु आवेशिसिदन्तॆ तोरुत्तदॆ. ई सुकेशिय विषयदल्लि नानु निमगॆ एनु हेळबल्लॆनु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki‘s mother says “My daughter said that all entities such as svargam (heaven) etc are all at her disposal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “My daughter said that all results such as svargam (heaven), naraka (hell) etc are at her disposal”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOlam – enjoyability (in being attractive)  
+koL – having  
+suvarggamum – svargam (heaven)  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – having special features  
+il – not  
+naragamum – narakam (hell, which has great sorrow)  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – due to distinguished form (of unlimited bliss)  
+thigazh – shining  
+mOkkamum – mOksham \[paramapadham, the spiritual realm\]  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – these results  
+koL – putting efforts to attain  
+uyirgaLum – creatures  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – controlling all of these through his mind  
+koL – having  
+thani – not expecting help from anyone else  
+mudhal – the supreme causal entity  
+yAnE – I am  
+ennum – she said;  
+kOlam – fresh form, shining lightning and multi-coloured rainbow  
+koL – having  
+mugil – cloud like  
+vaNNan – one who is having a form  
+ERak kolO – is this how he entered her?  
+kOlam koL – being fixed on “we will not leave until we hear”  
+ulagaththIrkku – for you all  
+kOlam – beauty  
+thigazh – shining  
+kOdhai – having garland  
+en kUndhalukku – for my daughter who is having locks of hair  
+en – in what manner it was  
+sollugEn – how can I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “enjoyable svargam is at my disposal”; she said “narakam which is not having special features is at my disposal”; she said “mOksham which is shining due to its distinguished form is at my disposal”; she said “all creatures which are putting efforts to attain these aforementioned results are at my disposal”; she said “I am the supreme causal entity who does not expect any help from anyone to control all of these through my mind”; Is this how emperumAn who is having form resembling a cloud which is having a fresh form, shining lightning and multi-coloured rainbow, entered her? How can I say to you all who are being fixed on “we will not leave until we hear”, the manner it \[this experience\] was for my daughter who is having beautiful shining locks of hair with garland?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOlam koL …* – svarga which is an abode of pleasure. Since it is impermanent \[as being part of the material realm\], the pleasure factor explained here is based on the superficial attractive nature of it. nanjIyar mercifully explained “See, though svargam is similar to narakam, the entrance will be nicely decorated”.
+- *kOlam il* … – She is saying narakam which does not have anything which makes us believe that it is joyful unlike svargam which misleads us to make us believe about \[fake\] joy \[i.e., narakam has pure sorrow without even a trace of joy\], is at her disposal.
+- *mOkkamum* … – She said “mOksham \[paramapadham\], from where there is no return, is also at my disposal”. She said “all of these aspects starting with srushti (creation) as said in the 1st pAsuram “*kadal gyAlam seydhEn*” upto mOksham (liberation), are all my own actions”.
+- *kOlam koL uyirgaLum* … – Like those who arrange stage-plays, assuming the forms of dhEva (celestial being), manushya (human); the jIvAthmAs who assume these variegated forms \[they are all at my disposal\]; alternative explanation – jIvAthmAs who are identified by their gyAnam (knowledge) and Anandham (bliss).
+- *kOlam koL thani mudhal …* – Identifying the mUla prakruthi (primordial matter) which is the cause for everything mentioned here, or identifying the sankalpa rUpa gyAnam (knowledge in the form of his will) \[of bhagavAn\]. That is, sarvESvaran who is filled with all auspicious qualities, and having prakruthi which is the cause for variegated effects and sankalpa rUpa gyAnam, as his prakAram (attributes, forms).
+- *kOlam koL mugil vaNNan …* – When citing the cloud as an example for emperumAn‘s divine form, the cloud should first be decorated \[to try and match his beauty\]. Cloud can be compared to his divine form only when it shining with lightning, roaring with thunder and is having a rainbow.
+- *kOlam koL ulagaththIrkku* … – For you all, who are fixated in hearing about my daughter. Alternative explanation – you all \[materialistic people\] who have groomed your hair and nails, and have your bodies decorated. What can I say to you all?
+- *kOlam …* – The emotions which occurred in my daughter who is having beautiful hair and garland. What can I say about my daughter who torments those who saw her beautiful hair and garland, herself being tormented here?
+</details>
 </details>
 </details>

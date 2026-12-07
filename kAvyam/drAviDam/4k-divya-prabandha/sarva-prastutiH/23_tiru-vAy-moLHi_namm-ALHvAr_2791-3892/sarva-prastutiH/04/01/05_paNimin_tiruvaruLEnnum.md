@@ -1,7 +1,6 @@
 +++
 title = "०५ पणिमिन् तिरुवरुळॆन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२७ - ०५</summary>
 
 पणिमिऩ् तिरुवरुळ् ऎऩ्ऩुम्अञ्जीदप् पैम्बूम्बळ्ळि,  
@@ -35,7 +34,7 @@ That is the only way to escape the troubles of this world:
 ’विधिसि, भाग्यद कृपॆयन्नु’ ऎन्नुत्ता, सुन्दरवू हितकरवू विशालवू आद हूविन हासुगॆयल्लि, अलङ्करिसिद मृदुवाद तलॆगूदलुळ्ळवर प्रीतिय कूडिकॆयम्ब अमृतवन्नुण्डवरु, मुम्भागदल्लि बट्टॆयन्नु इळियबिद्दिरलु, हलवारु स्त्रीयरु \(सुन्दरियरु\) परिहास्यमाडुत्तिरलु, नडॆदुहोगुत्तारॆ. नीलरत्नद हॊळपुळ्ळ देहकान्तिय नम्म गोवळन हॆसरन्नु हेळुत्ता उज्जीवनगॊळ्ळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हृद्ये तल्पे [[ततहिमस्मे|??]] श्री-कृपां वक्ष्यथेति
 [[प्रोक्तया प्रालङ्कृत|??]]-मृदु-कचानन्द-भोगामृता ये ।
@@ -210,5 +209,178 @@ Going about begging, by many a woman ridiculed.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Even the glamour of sensual pleasures wears cut soon; with energy dissipated and wealth gone, the participants cut a sorry figure, becoming the objects of ridicule by those very persons who once adored them. The material, wealth and the sensual pleasures derived therefrom, therefore, deserve to be eschewed alike. On the other hand, one should eke out one’s existence, singing the Sweet names of the Lord of innumerable auspicious traits.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr says “Like wealth, the pleasure of union with women also has the defects such as temporary etc”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction. So, recite the divine names of sarvESvara and be uplifted.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+am – beautiful  
+sIdham – cool  
+pai – huge  
+pU paLLi – in flower bed  
+thiruvaruL – divine grace  
+paNimin – to bestow  
+ennum – having attachment  
+aNi – with decorations  
+mel – very tender  
+kuzhalAr – those who have hairs  
+inbak kalavi amudhu – the nectar of blissful union  
+uNdAr – those who enjoyed  
+thuNi – cloth
+
+(not reaching up to the back side)  
+munbu – in front  
+nAla – hanging  
+pal – many  
+Ezhaiyar – those damsels who were desirous previously  
+thAm – themselves  
+izhippa – speak insulting words  
+selvar – will go (back there due to their desire);
+
+Thus,  
+maNi – like a blue gem  
+minnu – having radiance  
+mEni – having divine form  
+nam – one who lets us (devotees) enjoy him  
+mAyavan – amazing lord  
+pEr – divine names  
+solli – reciting  
+vAzhmin – live happily
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those \[kings, wealthy folks\] who enjoyed the nectar of blissful union of damsels who have tender hairs with decorations, lying in a beautiful cool huge flower bed to receive the divine grace, subsequently with their cloth hanging in the front side, will themselves go back to those damsels who were desirous previously, in spite of those girls speaking insulting words towards them; thus, you live happily by reciting the divine names of the amazing lord who is having a blue-gem like radiant divine form and who lets (us devotees) enjoy him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+Previous Acharyas would explain this as “*paNimin thiruvaruL ennum – am sIdhap paim pUm paLLi aNi men kuzhalAr*” – where the damsels look for the grace of the wealthy folks; bhattar, explains it differently by reading “*paNimin thiruvaruL ennum*” with “*inbak kalavi amudhuNdAr*” in the context of those who enjoyed such union looking for the grace of those damsels. When those kings were ruling, they will make their kingdom at the disposal of those damsels, and,
+
+- *paNimin thiruvaruL ennum* – will say “Would you kindly reveal what is in your divine heart?” \[towards those damsels\]. There are many who are waiting to serve those kings outside; real romance is – those great kings waiting for the mercy of those damsels.
+- *am sIdhap paim pUm paLLi* – On the beautiful cool huge bed spread with flowers.
+
+When he places her on such bed and says “*thiruvaruL paNimin*” (reveal your divine orders), what would such damsels do?
+
+- *aNi men kuzhalAr* – Being indifferent towards their praises, they will adjust their decorations, hair etc.
+- *inbak kalavi amudhuNdAr* – Those who relished such nectarean union followed by such indifference \[love-fights\] towards them; alternatively – those who relished such nectarean indifference \[love-fights\]. They are \[superficially\] enacting SrImahAlakshmi’s romantic dealings \[with SrIman nArAyaNan\] which was explained in thiruvAimozhi 3.10.8 “*alli malar magaL bOga mayakku*” (the romantic acts of SrI mahAlakshmi who resides in the lotus flower).
+
+\[After those kings lose their wealth/youth\] Subsequently some one else will snatch those damsels and start enjoying them; still, he will go and beg from them to sustain himself.
+
+- *thuNi munbu nAla* – As said in SrI rAmAyaNam ayOdhyA kANdam 32.32 “*SAtIm AchchAdhya dhuSchadhAm*” (that brAmaNa, based on his wife’s advice, wore a cloth which was not sufficient to tie up to the back side and went to SrI rAma‘s place), his cloth would stop-short to tie all the way to the back side \[falling from richness to such poverty\].
+- *pal Ezhaiyar thAm izhippa* – they are many; previously they would say that they cannot live without him; but now, to please the one who pampers them, they would insult him about his lack of qualification to enjoy them and his misery.
+- *selvar* – They will go to those damsels thinking ignorantly “it is only due to our close relationship with her which makes her speak rightfully with us like this”. They would think that the damsel is doing this similar to what she was doing previously during love-fights. This is explained in “… *thrushNaikA nirupadhravA*”  (An old man loses hairs, teeth, vision etc; but his desire never diminishes).
+
+This being the case, try to hold on to the divine form which is explained as in jithanthE sthOthram 5 “*bhakthAnAm*” (Your grace’s divine nature, divine auspicious form, divine weapons etc … are not for your sake; yet you appear with the divine auspicious forms for your devotees).
+
+- *maNi* … – Divine form which has radiance like blue gem and is more attractive than such gem. \[nampiLLai goes on to explain\] SrI rAmAyaNam yudhdha kANdam 1.13 “*Esha sarvasvabhUthasthu …*” (this embrace given to hanuman (by SrI rAma) is equivalent to giving all of himself).
+  - *Esha:* – When one enjoys some thing, they would give it to others. SrIvishNu purANam 6.5.84 “*ichchA gruhIthAbhimathOru dhEha:*” (the forms such as SrI rAma, krishNa which were willingly and joyfully accepted by bhagavAn). Since this says “*ichchA gruhItham*” (accepted willingly), it implies that there is no binding of karma; “*abhimatham*” indicates that they are enjoyable for bhagavAn himself.
+  - *sarvasvabhUtha:* – If he gave anything else other than his own divine body, there will always be dissatisfaction of not having that! by giving his own body \[in embrace to hanuman\], everything is given; the divine body is the abode of all auspicious aspects. The difference between giving his divine body and others is clearly visible – “*parishvankO hanumatha:*” (embraced hanuman) – for the one who desires for nectar, one cannot feed grass. hanuman desired for SrI rAma only as said in SrI rAmAyaNam uththara kANdam 40.16 “*snEhO mE parama:*” (for me, great devotion towards you is only needed) and so he should be given that only.
+  - *mayA kAlam imam prApya dhaththa:* – SrI rAma was dissatisfied that “hanuman will not expect/accept anything;  How will I give some thing to him?” and when an opportunity arose he bestowed himself \[in embrace\] which hanuman cannot refuse.
+  - *thasya mahAthmana:* – For hanuman who saved two bodies (lives), giving one body \[in embrace\] is no match. When sIthAp pirAtti was preparing to commit suicide \[in aSOka vanam\], hanuman saved her \[by singing the glories of SrI rAma and subsequently explaining her about his mission\]; \[By bringing the good news about sIthAp pirAtti’s location\] He also saved SrI rAma who was suffering in separation from sIthAp pirAtti as said in SrI rAmAyaNam yudhdha kANdam 5.9 “*avagAhyArNavam svapsyE …*” (Oh lakshmaNa! let me dive deep into the ocean without you and sleep there, so I can cool down the scorching love \[of separation\]). Thus hanuman gave two bodies for SrI rAma \[saved two of them\]. Since he helped in many forms/ways, SrI rAma too bestowed him in this \[one\] way.
+- *nam mAyavan* – Can the greatness of his attitude towards his devotees, be understood?
+
+What should we do to get his mercy?
+
+- *pEr solli* – One should just do this \[recite his names\]; it will lead to the great result of upliftment. A name which leads to upliftment! The enjoyable nature of his divine names is as explained in thirumAlai 2 “*achchuvai peRinum vENdEn*” (I will not want paramapadham too).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “Like wealth, the pleasure of union with women also has the defects such as being temporary etc”.
+
+*paNimin thiruvaruL ennum am sIdhap paim pUm paLLi*  
+*aNi men kuzhalAr inbak kalavi amudhuNdAr*  
+*thuNi munbu nAlap pal Ezhaiyar thAmizhippach chelvar*  
+*maNi minnu mEni nam mAyavan pEr solli vAzhminO*
+
+Those \[kings, wealthy folks\] who enjoyed the nectar of blissful union of damsels who have tender tresses with decorations, lying in a beautiful cool huge flower bed to receive the divine grace, subsequently with their cloth hanging in the front side, will themselves go back to those damsels who were desirous previously, in spite of those girls speaking insulting words towards them; thus, you live happily by reciting the divine names of the amazing lord who is having a blue-gem like radiant divine form and who lets (us devotees) enjoy him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**पाँचवे पाशुरम** में आऴ्वार् कहते हैं कि “धन-वैभव की तरह, स्त्रियों के साथ मिलने वाले सुख (सांसारिक सुख) में भी अनेक कमियाँ और दोष हैं, जैसे कि वे क्षणभंगुर (अस्थायी) हैं”।
+
+**पाँचवाँ पाशुरम –**
+
+*पणिमिन् तिरुवरुळ् ऎन्नुम् अम् सीदप् पैम् पूम् पळ्ळि  
+अणि मॆन् कुऴलार् इन्बक् कलवि अमुदुण्डार्  
+तुणि मुन्बु नालप् पल् एऴैयर् तामिऴिप्पच् चॆल्वर्  
+मणि मिन्नु मेनि नम् मायवन् पेर् चॊल्लि वाऴ्मिनो।*
+
+वे \[राजा और धनी लोग\] जो कभी सुंदर, ठंडी और फूलों की बड़ी शय्या पर लेटकर, सुंदर और सजे हुए केशों वाली स्त्रियों के साथ आनंदमयी मिलन के रस (अमृत) का भोग करते थे, वही लोग बाद में अपनी फटी-पुरानी धोती (कपड़े) को आगे लटकाए हुए, उन्हीं स्त्रियों के पास वापस गिड़गिड़ाते हुए जाएँगे जो पहले उन्हें चाहती थीं, भले ही वे स्त्रियाँ अब उनका घोर अपमान और तिरस्कार क्यों न करें। इसलिए, आप, नील रत्न के समान चमकते हुए दिव्य स्वरूप वाले और अपने भक्तों को परम आनंद देने वाले उस अद्भुत भगवान (कृष्ण) के दिव्य नामों का संकीर्तन (जाप) करके अपना जीवन धन्य और सुखी बनाएँ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। विरुप्पत्तुक्कुरित्ताऩ् पॆण्गळुम् अवर्गळुडऩ् कूडुवदुम् निलैयऱ्ऱदागैयाले अऴगिय उरुवत्तैयुडैयवऩाऩ सर्वेच्वरऩ् तिरुनामत्तैच् चॊल्लि वाऴप् पारुङ्गळ् ऎऩ्गिऱार्।
+
+*पणिमिऩ् तिरुवरुळ् ऎऩ्ऩुम् अम् सीदप् पैम् पूम् पळ्ळि*  
+*अणि मॆऩ् कुऴलार् इऩ्बक् कलवि अमुदुण्डार्*  
+*तुणि मुऩ्बु नालप् पल् एऴैयर् तामिऴिप्पच् चॆल्वर्*  
+*मणि मिऩ्ऩु मेऩि नम् मायवऩ् पेर् सॊल्लि वाऴ्मिऩो*
+
+अऴगियदाय् कुळिर्न्ददाय् परन्द पूप्पडुक्कैयिले, तिरुवरुळैप् पण्णियरुळवेणुम् ऎऩ्ऩुम् आसैयैयुडैय, अऴगाग अलङ्गरिक्कप्पट्ट मिगवुम् मॆऩ्मैयाऩ कून्दलैयुडैयवर्गळिऩ् इऩ्बमाऩ कलवि ऎऩ्ऩुम् अमुदत्तै अऩुबवित्तवर्गळ्, ताङ्गळ् अणिन्दिरुक्कुम् वस्त्रमाऩदु पिऩ्बक्कम् वरै ऎट्टामल् इरुप्पदाल् मुऩ्ऩे तॊङ्गुम्बडि इरुक्क, मुऩ्बु ईडुबट्टिरुन्द पल वगैप्पट्ट स्त्रीगळ् ताङ्गळे पऴित्तालुम्गूड, अवर्गळै नोक्कि नडप्पार्गळ्। आदलाल् नीलरत्ऩम्बोले ऒळिबडैत्त तिरुमेऩियैयुडैयवऩाय्, नमक्कु तऩ् अऩुबवत्तैक् कॊडुक्कुम् आच्चर्यबूदऩिऩ् तिरुनामङ्गळैच् चॊल्लि आऩन्दमाग वाऴुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+५.पासुरम्- ई पासुरदल्लि आऴ्वार्, ऐश्वर्यवु हेगॆ शाश्वतवल्लवो, हागॆये, स्त्रीयरॊंदिगॆ कूडि अनुभविसुव सुखवु कूड तात्कालिक ऎंदु हेळुत्तारॆ.
+
+पणिमिन् तिरुवरुळ् ऎन्नुम् अम् सीद पैम् पूम् पळ्ळि  
+अणि मॆन् कुऴलार् इन्बक् कलवि अमुदुण्डार्  
+तुणि मुन्बु नालप् पल् एऴयर् तामिऴिप्पच् चॆल्वर्  
+मणि मिन्नु मेनि नम् मायवन् पेर् सॊल्लि वाऴ्मिनो॥
+
+देहद मुंदिन भागदल्लि मात्रवे नेताडुव वस्त्रवन्नु धरिसिकॊंडु, दैविक अनुग्रहवन्नु पडॆयलु सुंदरवाद, बृहत्ताद, तंपाद हूविन हासिगॆय मेलॆ मलगिरुव ,उद्दवाद अलंकरिसिद केश हॊंदिरुव युवतियरॊंदिगॆ आनंददिंद कूडि सुखवन्नु अनुभविसिदवरन्नु (राजरु मत्तु श्रीमंतरु) आ युवतियरु ऒंदु कालदल्लि अपेक्षिसि, नंतर अवमान पडिसिदरु कूड, आ राजरु मत्तु श्रीमंतरु पुनः अदे युवतियर बळि होगुत्तारॆ.  
+आदुदरिंद, नीलि रत्नदंतॆ प्रकाशवाद दैविक रूपवन्नु हॊंदिरुव, भक्तरु तन्नन्नु आनंददिंद अनुभविसलु अनुमति नीडुव, अद्भुत नायकनाद आ भगवंतन दैविक नामगळन्नु पठिसुत्ता, संतोषदिंद बाळिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  “ऐश्वर्यमु लागे  स्त्री संयोगमु कूडा लोपालतो कूडिनदि, तात्कालिकमैनदि” अनि आळ्वारु चॆबुतुन्नारु.
+
+पणिमिन् तिरुवरुळ्‌ ऎन्नुं अंजीद प्पैं पूम्पळ्ळि  
+आणि मॆन् कुळलार् इन्ब क्कलवि अमुदुण्डार्  
+तुणि मुन्बुनाल प्पल् एळैयर्‌ तामिळिप्प शॆल्वर्‌  
+मणि मिन्नु मेनि नं मायवन् पेर्‌ शॊल्लि वाळ्मिनो
+
+सुखान्नि पॊंदटानिकि, सुन्नितमैन चल्लनि पूल मंचं मीद अलंकरिंचुकॊनि पडुकुनि उन्न सुंदरीमणुलनु आनंदिंचिन राजुलु मरियु धनवंतुलु, आ सुंदरीमणुलु तम पट्ल अवमानकरमैन माटलु माट्लाडुतुन्नप्पटिकी, आ युवति वद्दकि तिरिगि वॆळतारु; अंदुवल्ल, तननु आस्वादिंचमनि तम भक्तुलकु अनुमतिंचे नीलमणि वंटि तेजमु गल दिव्य स्वरूपमुन्न प्रभुवु यॊक्क दिव्य नामालनु पठिंचडं द्वारा मीरु संतोषंगा जीविस्तारु.
+</details>
 </details>
 </details>

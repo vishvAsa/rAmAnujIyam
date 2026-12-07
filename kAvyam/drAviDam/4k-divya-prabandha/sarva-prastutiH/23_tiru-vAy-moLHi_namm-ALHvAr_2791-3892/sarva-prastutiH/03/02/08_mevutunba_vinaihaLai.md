@@ -1,7 +1,6 @@
 +++
 title = "०८ मेवुतुन्ब विनैहळै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३१ - ०८</summary>
 
 मेवु तुऩ्प विऩैगळै विडुत्तुमिलेऩ्,  
@@ -33,7 +32,7 @@ I will come there and call you:
 अण्टिकॊण्डिरुव दुःखगळन्नू कर्मगळन्नू बिट्टू इल्ल. ऎडॆबिडदन्तॆ निन्न तिरुवडिगळन्नु नमस्करिसलू इल्ल. ऎल्लॆल्लियू व्यापिसिरुव स्वभावसिद्धवाद श्रेष्ठगुणगळन्नुळ्ळ अत्याकर्षकने, नन्न परञ्ज्योतिये, कूगि करॆयुत्तिद्देनॆ. निन्नन्नु नोडुवुदक्कागि, सेरुवुदक्कागि ऎल्लि बन्दु कूगलि\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आविश्यामित-दुःखदाघ-निवहं त्यक्तुं समर्थो न वा
 नैवाथाविरतं त्वद्-अङ्घ्रि-[[विनति|विनतिं]] कर्तुं समर्थो ऽस्म्य् अहम् ।
@@ -43,7 +42,10 @@ I will come there and call you:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नानादुःखकराघराशिसरणिध्वंसाय यत्त्रो न मे ! त्वत्पादाम्बुजसन्नतिश्च सततं नैवास्ति मे श्रीपते । सौशील्यादिनिघे ! ममापि च विभो ! श्रीकृष्ण ! तेजोनिधे ! पश्येयं तव दिव्यरूपमिति च क्रन्दामि ! कुत्राश्रये ॥
+नाना-दुःख-[[कराघराशिसरविध्वंसाय|कराघ-राशि-सरणि-ध्वंसाय]] [[यत्न|यत्नो]] न मे  
+[[त्वत्पादाजसन्नतिश्च|त्वत्-पादाम्बुज-सन्नतिश् च]] सततं [[वा मे|नैवास्ति मे]] श्री-पते ।  
+सौशील्यादि-निधे ! ममापि च विभो ! श्री-कृष्ण ! तेजो-निधे !  
+[[पश्‌यं|पश्येयं]] तव दिव्य-रूपम् इति च [[क्रस्वामि!|क्रन्दामि !]] कुत्राश्रये ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -179,10 +181,11 @@ But you, where and how can I attain?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मेवु तुन्नम्-सन्तत दुःखजनकवाद, एनैकट्टॆ-पापगळन्नु, विडुत्तु मॆर्ले (नानु) नाशपडिसलू इल्ल ; ओवुदल् इन्द्रि- अविच्छिन्न वागि, र्उ-निन्न, कल्पादगळन्नु, वणर्लॆ-नमस्करिसलू इल्ल. पावु-सर्वत्रवितवागि, तॊल्-अनादियागि स्वाभाविकवा गिरुव, शीर्-कल्याणगुणगळुळ्ळ, कण्णा-श्रीकृष्णने, ऎण्णॆ-नन्न, परं शुडरे-निरवधिकतेजोरूपने, कार्णा-(निन्नन्नु) काणबेकॆन्दु, कूवुर्न्-कूगुत्तिदेनॆ. ऎष्टु ऎय्‌दॆ ऎल्लि आश्रयिसलु, कूवुर्व- 
-कूगुवॆनु ?
+**प्र॥** मेवु तुन्नम् - सन्तत-दुःख-जनकवाद, एनैकट्टॆ - पापगळन्नु, विडुत्तु मॆर्ले - (नानु) नाशपडिसलू इल्ल ; ओवुदल् इन्द्रि - अविच्छिन्नवागि, र्उ - निन्न, कल् - पादगळन्नु, वणर्लॆ - नमस्करिसलू इल्ल. पावु - [[सर्वत्रवितवागि|सर्वत्र विततवागि]], तॊल् - अनादियागि स्वाभाविकवागिरुव, शीर् - कल्याण-गुणगळुळ्ळ, कण्णा - श्री-कृष्णने, ऎण्णॆ - नन्न, परं शुडरे - निरवधिक-तेजो-रूपने, कार्णा - (निन्नन्नु) काणबेकॆन्दु, कूवुर्न् - [[कूगुत्तिदेनॆ|कूगुत्तिद्देनॆ]]. ऎष्टु ऎय्‌दॆ - ऎल्लि आश्रयिसलु, कूवुर्व - कूगुवॆनु ?
 
-ता॥ (साधनानुष्ठानविल्लदॆ इरुव नानु ऎल्लिगॆ बन्दु निन्नन्नु आश्रयिसलु कूगुवॆनॆन्दु हेळुत्तारॆ. सन्नतदुःखजनकवाद नन्न पापगळन्नु, नानु साधनानुष्ठानदिन्द नाशपडिसलू इल्ल ; अविच्छिन्न वागि निन्न पादगळन्नु नमस्करिसलू इल्ल. आदरू, निरवधिक कल्याण गुणाकरनाद श्रीकृष्णने ! परज्योतिरूपनाद निन्नन्नु काण बेकॆन्दु वृधा कूगुत्तिदेनॆ. इन्तह नानु निन्नन्नु ऎल्लि आश्रयिस बल्लॆनॆन्दु भाववु.
+[[P251]]
+
+**ता॥** (साधनानुष्ठानविल्लदॆ इरुव नानु ऎल्लिगॆ बन्दु निन्नन्नु आश्रयिसलु कूगुवॆनॆन्दु हेळुत्तारॆ.) [[सन्नतदुःखजनकवाद|सन्तत-दुःख-जनकवाद]] नन्न पापगळन्नु नानु साधनानुष्ठानदिन्द नाशपडिसलू इल्ल ; अविच्छिन्नवागि निन्न पादगळन्नु नमस्करिसलू इल्ल. आदरू, निरवधिक-कल्याण-गुणाकरनाद श्री-कृष्णने ! पर-ज्योति-रूपनाद निन्नन्नु काणबेकॆन्दु [[वृधा|वृथा]] [[कूगुत्तिदेनॆ|कूगुत्तिद्देनॆ]]. इन्तह नानु निन्नन्नु ऎल्लि आश्रयिसबल्लॆनॆन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -194,5 +197,80 @@ But you, where and how can I attain?
 > out, as if I have the necessary qualification to meet you. But you are
 > everywhere, and in me too; you make me pounce upon your auspicious
 > traits so natural to you that they attract even a sinner like me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – AzhwAr says “Though I have no means to attain you, I am crying out for you to see you; How am I going to have my desire fulfilled?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr meditating upon emperumAn‘s divine qualities, forms and radiance which are a result of his saulabhyam (simplicity of being born as krishNa) says “How can I, who has nothing in me, call out for you to see you?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr is saying “How can I, who has no qualification matching the result to be attained, call out and attain the goal, like those who are engaged in certain means/process to attain a result would call out if their results are delayed?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEvu thunbam – having inseparable sorrows  
+vinaigaLai – sins  
+viduththum ilEn – did not give up (by engaging in thapa (penance), gyAna (knowledge), sama (good qualities) etc)  
+Ovudhal inRi – constantly  
+un – your (the apt you)  
+kazhal – divine feet  
+vaNangiRRilEn – did not worship (as said in thiruvAimozhi 1.3.5 “*vaNakkudaith thavaneRi”*)  
+pAvu – pervaded (everywhere)  
+thol – natural  
+sIr – having qualities (for protection \[of his devotees\])  
+kaNNA – being krishNa  
+en – for me whose desires are triggered by  
+param sudarE – oh one who is having infinitely radiant form!  
+kANbAn – to see  
+kUvuginREn – crying out (like those who engaged in various processes and called out for you since you did not appear even after such efforts)  
+engu – where  
+eydha – to reach  
+kUvuvan – will I call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I did not give up  (by engaging in thapa (penance), gyAna (knowledge), sama (good qualities) etc) sins that cause inseparable sorrows; I did not constantly worship (as said in thiruvAimozhi 1.3.5 “*vaNakkudaith thavaneRi”*) your (the apt you) divine feet; Oh one who is having infinitely radiant form which triggers my desires, by being krishNa with natural qualities (for protection \[of his devotees\]) that have pervaded (everywhere)!  I am crying out (like those who engaged in various processes and called out for you since you did not appear even after such efforts) to see you; where will I call to reach you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEvu* – Sins that cause inseparable sorrows for the AthmA as said in SrIranga gadhyam “*thilathailavath dhAruvahnivath*” (like oil inside sesame seed and fire inside firewood). I did not eliminate such sins by engaging in ordained activities as said in thaiththiriya upanishath “*dharmENA pApamapanudhathi*” (by engaging in righteous acts, he eliminates the sins).
+- *Ovudhal inRi un kazhal vaNangiRRilEn* – I did not look out for the means to visualize you by engaging in constant meditation as said in bruhadhAraNya upanishath 4.5 “*nidhidhyAsithvya:*” (to be meditated upon). embAr would explain this as “***OvudhalinRi** mEvu thunba vinaigaLai viduththumilEn*” (I did not constantly try to give up sinful activities) and “***OvudhalinRi** un kazhal vaNangiRRilEn*” (I did not constantly try to worship your divine feet). Like a newly wed girl would not even have time for food (she will be constantly pursued by her husband), I lived by feeding my sense organs well and never looked after my well-being.
+- *pAvu thol sIrk kaNNA* – This being the case, once I meditated upon you, I am unable to leave you. Oh krishNa who is popular for your natural auspicious qualities even in opposing groups as said in SrI rAmAyaNam sundhara kANdam 21.20 “*vidhitha:*” (SrI rAma is well known as one who is well situated in dharma (specifically SaraNAgathi dharmam) …)!
+- *en param sudarE* – Oh one who revealed your greatness in all aspects!
+- *kaNNA en param sudarE* – Also explained as – Oh one who made yourself available as very humble krishNa and let me fully enjoy your beauty! It is said in thiruvAimozhi 6.3.7 “*param chudar udambAy*” (having radiant form).
+- *kUvuginREn kANbAn* – Those who engage in specific means \[like karma yOga, gyAna yOga, bhakthi yOga etc\] and still not attain, will call out for you when their goal is not attained. Similarly I am calling you \[without engaging in any such means\].
+- *engu eydhak kUvuvanE* – Would a mosquito’s call be heard in brahmA’s assembly? How I am going to make you come by my crying out?
+</details>
 </details>
 </details>

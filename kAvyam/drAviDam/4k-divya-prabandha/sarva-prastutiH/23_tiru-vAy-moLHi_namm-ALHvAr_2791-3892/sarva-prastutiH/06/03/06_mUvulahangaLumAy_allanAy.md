@@ -1,7 +1,6 @@
 +++
 title = "०६ मूवुलहङ्गळुमाय् अल्लनाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७० - ०६</summary>
 
 मूवुलगङ् गळुमाय्  
@@ -18,7 +17,7 @@ title = "०६ मूवुलहङ्गळुमाय् अल्लना
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 त्रयो लोका भूत्वा तद्-व्यतिरिक्तो [[भत्वा|भूत्वा]] [[प्रीतिभत्वा|प्रीतिर् भूत्वा]] [[भत्वा|भूत्वा]], पुष्पे वर्धमानाङ्गना भूत्वा ऽलक्ष्मीर् भूत्वा [[कीर्तिमत्वाऽपवादो|कीर्तिर् भूत्वा ऽपवादो]] [[भ त्वा|भूत्वा]] ।  
 [[देवरादरेण|देवैर् आदरेण]] सेव्यमानं तिरुविण्णगरम् आश्रित उपकारकः, पापिष्ठस्य मम मनसि नित्यं वसत् परं ज्योतिः ॥ ६ ॥
@@ -39,7 +38,7 @@ and who abides in this sinner’s mind:
 मूरुलोकगळागि, अवु यावुवू अल्लदवनागि, आशॆ-द्वेषगळागि, महालक्ष्मियू, मूदेवियू आगि, कीर्ति-अपकीर्तिगळागि, देवतॆगळु आशॆयिन्द पूजिसुव तिरुविण्णहर् क्षेत्रदल्लि नॆलसिरुव स्वामियु पापियाद नन्न मनदल्लि नॆलसिरुव परञ्ज्योतिस्वरूपिये.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्रैलोक्यं चापि भूत्वा \*\* परम-पदम् अपि प्रीतिर् अप्रीति-रूपः
 लक्ष्मीर् भूत्वाप्य् [[अलक्ष्मी :|अलक्ष्मीर्]] विमल इह भवन् कीर्ति-रूपो ऽप्य् अकीर्तिः ।
@@ -108,7 +107,7 @@ Fame and opprobrium, stays in Tiruviṇṇakar, the Celestials’ resort favouri
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 'अहं न भवामी'[^46_1] इत्य् उक्तावपि स्व-गुण-चेष्टितानि प्रदर्श्याशक्य-प्रतिषेधं मिलित्वा तेनोज्ज्वलस् तिष्ठति तिरुविष्णगरे स्थितः सर्वेश्वर इति आह ।
 
@@ -116,7 +115,7 @@ Fame and opprobrium, stays in Tiruviṇṇakar, the Celestials’ resort favouri
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 यो लोका भूत्वा - त्रैलोक्य-निर्वाहको भूत्वा । कृतकम् अकृतकं कृतकाकृतकम् इति । तद्-व्यतिरिक्तो भूत्वा तद्-भिन्नानाम् उपरितन-लोकानामपि निर्वाहको भूत्वा । एताम् उक्त्वा तद्-व्यतिरिक्त इत्य् अभिधानात् एतद्-विलक्षणासाधारण-नित्यविभूतिमत्त्वम् उच्यते । प्रीतिर् भूत्वा कोपो भूत्वा - अनुग्रह-निग्रहौ भूत्वा । पुष्पे वर्धमानाङ्गना भूत्वा ऽलक्ष्मी-[[भूस्वा|भूत्वा]]-श्रीर्-अश्रीश् च भूत्वा । कीर्तिर् भूत्वा ऽपवादो भूत्वा - श्री-कटाक्षविषयाणाम् आगच्छन्ती कीर्तिः, अश्री-कटाक्षविषयाणाम् आगच्छन्न् अपवादः । देवैर् इत्यादि - इन्द्रादयो ऽत्रत्यानां हविषः स्वीकारसमये योजनत्रयाद् उपर्येव स्थित्वा परिवृतमुखाः सन्तो गृहीत्वा छर्दिं कृत्वा गच्छेयुः तादृशानां गन्धम् असहमाना नित्यसूरयः, तिरुविष्णगरस्य भूमौ स्थितत्वाद् अत्रागत्यादरेण वर्तेरन् । तादृशे तिरुविष्णगरे नित्य-वासं कुर्वन्न् उपकारकः । पापिष्ठस्य मम मनसि - विद्युन्-मध्यानां मुग्ध-योषिति - तस्मिन्न् आग्रहं कुर्वति स्वस्य पश्चाद्गमनम् अनुसन्धाय "पापिष्ठस्य मम" इत्य् आह । नित्यसूरिष्व् आगत्य स्वविषये - इत्य् आदरं कुर्वत्सु तद् अनादृत्य स्वयं मत्-पार्श्वम् आगत्यादरं कुर्वाणे ह्य् अहम् "न भवामि" इत्य् अवदम् । मनसि नित्यं वसत् - इदानीं नित्यसूरिषु तस्यां स्थितौ च सत्स्व् एव भो मम मनसि प्रविश्य नित्य-वासं करोति । परं-ज्योतिः - [[स्वस्थ|स्वस्य]] बहिर्-वास-स्थानेषु विद्यमानेषु मम[^3_6_1_1]
 
@@ -128,7 +127,7 @@ Fame and opprobrium, stays in Tiruviṇṇakar, the Celestials’ resort favouri
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीसूरि द्वारा मिलने के लिए निषेध करने पर भी, सर्वेश्वर ने अपने गुण और चेष्टाओं को प्रदर्शित कर उन्हें मिलने के लिये विवश किया; इस संश्लेष से अधिक उज्ज्वल होकर वे प्रभु, अब तिरुविण्णगर में विराजमान हैं; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,85 @@ Fame and opprobrium, stays in Tiruviṇṇakar, the Celestials’ resort favouri
 प्रति मूवुलक ळुमाय् - त्रैलोक्यवू आगि, अल्लनाय् ततिरिक्तवाद नित्यविभूतियुळ्ळवनागियू, उकप्पा मुनि वाम्- प्रीति द्वेषगळागियू, पूविल् वा मकळा- पद्मवासिनि याद लक्ष्मि आगि, तवैयाय - (दारिद्राभिमानिनियाद) जेष्ठा देवियू आगि, पुकाय्-स्तोत्र (कीर्ति प्रशंसॆ) आगियू पणयाम्-निन्दॆयागियू इरुव, तेव‌मेवित्तॊम्-दिव्य सूरि गळु प्रीतियिन्द सेविसुत्तिरुव, तिरुविण्णकर् - श्री दिव्य पुरियल्लि, शेर्' प्ल-सेरि वासमाडुव, पिरा-सर्वेश्वरनु, पाविर्ये-पापिनि याद नन्न, मन - मनस्सिनल्लि, उकिन - नित्यवासमाडुव परंशुडरे परज्योतिर्मयने !
 
 ता॥ त्रैलोक्यवू (लीलाविभूतियू) नित्य विभूतियू, प्रीति द्वेषगळू, लक्ष्मीदेवियू जेष्ठा देवियू, स्तुतिनिन्दॆगळू ताने आगि निन्तु, दिव्यसूरिसेवितवाद श्रीदिव्य पुरियल्लि वासमाडुव सर्वॆश्वरने अल्लवॆ पापिनियाद नन्न मनस्सिनल्लि नित्यवासमाडुव परज्योतिर्मयनु !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “Look! Though I rejected him, it was the benefactor who is in thiruviNNagar, who united with me by manifesting his qualities and activities to make me never forget him, and became radiant feeling satisfied”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “sarvESvaran who is having fantastic and inferior entities as his wealth/forms, is having the radiance acquired through humility towards his devotees”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mU ulagangaLum Ay – being \[having as form\] the three layered world (this samsAram, material realm, which is having inferior attributes such as being created, being bound by karma and having the three qualities viz sathva (goodness), rajas (passion) and thamas (ignorance))  
+allan Ay – being with nithya vibhUthi (spiritual realm) which is opposite of the aforementioned samsAram  
+ugappu Ay munivu Ay – being such liking and hatred of such fantastic and inferior entities respectively  
+pUvil vAzh magaLAy – being the desirable lakshmi \[SrI dhEvi\]  
+thavvai Ay – being the undesirable jyEshtA (elder sister of lakshmi \[who is popularly known as mUdhEvi\])
+
+(the effects of such deities)  
+pugazh Ay – being the fame  
+pazhi Ay – having blame as his form too
+
+(to enjoy the qualities manifested by emperumAn who is having these wealth)  
+dhEvar – nithyasUris (eternal residents of paramapadham)  
+mEvi – fitting well  
+thozhum – praying  
+thiruviNNagar – in thiruviNNagar  
+sErndha – descended  
+pirAn – sarvESvaran  
+pAviyEn – I who am having sins which make me turn away from him even when he pursues me rigorously, my  
+manaththE – in the heart  
+uRaiginRa – residing eternally  
+param sudar – having great radiance due to that
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is being the three layered world and with the nithya vibhUthi which is opposite of the aforementioned samsAram, is being such liking and hatred of such fantastic and inferior entities respectively, being the desirable lakshmi \[SrI dhEvi\]  and the undesirable jyEshtA, being the fame and having blame as his form too; such sarvESvaran who is prayed by nithyasUris who descended in thiruviNNagar, fitting well, is having great radiance due to residing eternally in my heart, who am having sins which make me turn away from him even when he pursues me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mU ulagangaLum Ay* – Being the controller for the three worlds. \[Three worlds are \] Also explained as kruthaka \[The bottom seven layers – athala to pAthAla and the three middle layers – bhUr lOka, bhuva lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift up to higher layers at that time\].
+- *allan Ay* – Being the controller for all other worlds. Since it specifically explains these worlds \[of material realm\] and negates it, this implies emperumAn‘s ownership of nithya vibhUthi \[spiritual realm\].
+- *ugappAy munivAy* – His mercy and reprimand.
+- *pUvil magaLAyth thavvaiyAy* – SrI \[SrI mahalakshmi, the deity for fortune\] and aSrI \[her elder sister who is the deity for misfortune\].
+- *pugazhAyp pazhiyAy* – The fame acquired by those who are blessed by SrI. The blame acquired by those who are blessed by aSrI.
+- *dhEvar …* – dhEvathAs such as indhra, while accepting the sacrificial offerings, would stand three yOjanam (1 yOjana is approximately 9 miles) above the ground, turning their face away from the earth, and vomiting \[due to their dislike for the earth\]; but nithyasUris, who can’t tolerate even the smell of such dhEvathAs, reside firmly \[happily\] in thiruviNNagar, since it is present in this earth. The benefactor who is residing in such thiruviNNagar.
+- *pAviyEn manaththE* – AzhwAr, thinking about how emperumAn rigorously pursued him in thiruvAimozhi 6.2 “*minnidai madavAr*“, and how he pulled back, is blaming himself as “*pAviyEn*” (sinner/unfortunate). While nithyasUris pursue emperumAn, he pushed them aside and instead pursued me – it was in such situation, I rejected him.
+- *manaththE uRaiginRa* – Now, leaving those nithyasUris and their presence in such divine assembly, he arrived in my heart and is staying there permanently.
+- *param sudarE* – While there are many abodes for him, instead of thinking of his arrival in my heart as a favour for me, he thinks it is a fortune for himself and hence is shining radiantly. This is the newly acquired beauty in his form after initially worrying in thiruvAimozhi 6.2 “*minnidai madavAr*” that “what if AzhwAr slips from me!”, subsequently attaining AzhwAr and is appearing as said in thiruvAimozhi 6.2.10 “*ninRilangu mudiyinAy*” (wearing divine crown which is shining firmly).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ नीणिलत्तोडु वान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८३ - ०८</summary>
 
 नीणिलत् तॊडुवाऩ् वियप्प निऱैबॆरुम्  
@@ -18,7 +17,7 @@ title = "०८ नीणिलत्तोडु वान्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विशाल-पृथिव्या सहाकाशे विस्मयमाने पूर्ण-महा-युद्धानि कृत्वा, बाणस्य सहस्र-भुजानां लवनं चैतत्-प्रभृतीन्य् अन्यानि बहूनि । ब्रह्मचारी भूत्वा भूमिं गृहीतवतो मायिनो मत्-पितुस् तस्य माया एव, साक्षात्-कुर्वन् मनोवान् अस्मि ममेतः परं को वा क्षोभो ऽस्ति ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ and there is no distress in my mind anymore:
 विस्तारवाद भूमियू मेलणलोकगळू आश्चर्यपडुवन्तॆ, पूर्णवाद महायुद्धगळन्नु नडॆसिद्दन्नू, बाणासुरन साविर तोळुगळन्नु तुण्डरिसिद्दन्नू, इन्थवन्नु ऒळगॊण्ड अनेक आश्चर्यगळन्नू, ब्रह्मचारियागि भूमियन्नु तन्नदागि माडिकॊण्ड आश्चर्यकारिय आश्चर्याद्भुत लीलॆगळन्ने कण्णारकण्डु आनन्दिसुव मनस्सुळ्ळवनागिद्देनॆ. इन्नु ननगॆ याव क्लेशगळु इवॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पूर्णान् कृत्वा महाजीन् वियति विपुलया विस्मिते बाण-बाहा-
 साहस्र-च्छेदनादीन्य् अपर-बहु-विधान्य् ईदृशान्य् अद्भुतानि ।
@@ -99,13 +98,13 @@ Bāṇāsura was a descendent of Mahā Bali from whom Lord Vāmana Mūrti manage
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 बाण-विजय-प्रभृतीनि कृष्ण-चेष्टितान्येव अनुसंदधन् मनो यस्य तस्य मम कश्चन क्षोभो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 विशाल-पृथिव्या सह आकाशे विस्मयमाने — भूमि-स्थेषु स्वर्ग-स्थेषु सर्वेषु अविशेषेण विस्मयमानेषु । दृष्टेषु [[सर्वेष्वाश्चर्यं|सर्वेष्व् आश्चर्यम्]] जानत्सु मनुष्येषु, तत्र सर्वत्र अविकृतेषु स्वान् एव अतीव अधिकतया अनुसन्दधत्सु देवेषु च विस्मयम् गतेषु । प्रणन्तृषु प्रणम्येषु च अविशेषेण । "विस्मयमानेषु" इति वक्ष्यमाणत्वात्, "मञ्चाः क्रोशन्ति" इतिवत् प्रयोगः । पूर्ण-महायुद्धानि कृत्वा — अन्यूनानि महायुद्धानि कृत्वा । ईश्वराभिमानिभिः अपि प्रभग्नः [[प्रधा व्येत|प्रधाव्येत]] यतस् तादृशम् युद्धम् कृत्वा । बाणस्य सहस्र-भुजानाम् लवनम् — अप्राप्त-विषयानुवर्तनोद्युक्तानाम् भुजानाम् लवनम् । "अयम् कर-बाधाम् असहमानो दृष्टानाम् सर्वेषाम् पादयोः प्रणम्य सञ्चरति" इति तम् करम् दूरीचकार । बाणेत्यादि — "कर-विभ्रष्टो गत्वा रुद्रम् आश्रितवान् अयम् कर-बाधाम् असहमानः" इति तम् बल-गोचरम् अकरोत् । बाणेत्यादि — "बाणेन देवतान्तर-भजन-करणाय किल तस्य एवम् हस्त-च्युति-क्लेश आगतः" इति लौकिकानम् हस्त-गतम् यथा स्यात् तथा अकरोत् । "ईश्वराय" इति किल देह-सम्पत्तिः दत्ता । ईश्वरेण करागमन-प्रयोजनम् अकुर्वताम् करोपरि दण्डनम् प्राप्तम् किल । सर्वेश्वरः स्वम् आश्रयितुम् करम् अकरोत् अस्य प्रथमम् । "तत्र गौरवम् अकरोत् न अयम्, अतीव कराधिको जातः" इत्य् अदण्डयत् । देवतान्तरम् आश्रितवति हस्ते फलम् अवाप । भगवद्-समाश्रयण-करणाय कर-मूल-शून्यम् न अकरोत् किल । एतत्-प्रभृतीनि अन्यानि बहूनि — तद्-अर्थम् ऊर्जित-स्थितिम् कृतवतो ऽपि [[पृष्ट|पृष्ठ]]-दर्शकान् अकरोत् । "कृष्ण कृष्ण महाबाहो !" (वि॰ पु॰ ५.३३.४१) इति पश्चात् किल स इमम् यथावस्थितम् ज्ञातवान् । ब्रह्मचारी भूत्वा भूमिम् गृहीतवतो मायिनः — लाभे [[जीवेन्नोचेन्नेति|जीवेत् नो चेत् न इति]] वक्तुम् योग्यम्, याच्ञा-किण-शालिनम् विग्रहम् स्वीकृत्य । अयम् तद्-अवतारात् पादम् न आकर्षति; अबाधित-सौन्दर्येण, तारतम्यम् विना सर्वेषाम् स्पर्शनात्, आश्रित-विषये पक्षपातेन, क्रियमाणातिमानुष-चेष्टितैश् च कृष्णावतार-तुल्यत्वाच् छ्रीवामनावतारम् अनुभवति । भूमिम् गृहीतवतो मायिनो मत्-पितुः — [[श्रीलोकाधि- क्रमणमित्येकं|श्रीलोकातिक्रमणम् इत्य् एकम्]] व्याज-मात्रम् मितवान् स्वम् इति तिष्ठति । पितुस् तस्य माया एव साक्षात्-कुर्वन् मनोवान् अस्मि । "किरीटिनि" (स॰ ३.८) करणवान् यतो ऽयम् सूरिर् अतः, मन एव स्मरणे शक्तम्
 
@@ -114,7 +113,7 @@ Bāṇāsura was a descendent of Mahā Bali from whom Lord Vāmana Mūrti manage
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — बाणासुर पर विजय प्रभृति, श्रीकृष्णचन्द्र की अद्भुत चेष्टाओं के अनुसन्धान में निमग्न मन वाले मुझे किसी प्रकार का क्षोभ नहीं हैं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -168,5 +167,92 @@ Bāṇāsura was a descendent of Mahā Bali from whom Lord Vāmana Mūrti manage
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ ई भूलोकवू ऊर्ध्वलोकवू विस्मयपडुवन्तॆ देवता नरगळिन्द कूडिद महायुद्धदल्लि बाणासुरन सहस्रबाहुच्छेदवं माडिदुदू, इदे मॊदलाद अनेक काव्यगळं माडिद वामन ब्रह्मचारियु भूमियन्नु अळॆद मायाचेष्टितनाद नन्न स्वामियु, इवन मायॆगळन्नॆल्ला साक्षात्करिसुव मनस्सुळ्ळवनागिद्देनॆ. हीगिरु वल्लि ननगॆ याव दोषविरुवुदु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “For me who is having the heart which constantly thinks about krishNa’s activities starting with his victory over bANa, is there any bewilderment?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn fulfilled his desire even by accepting alms ; For me who is having the heart which constantly thinks about  the activities of such krishNa starting with his victory over bANa, is there any bewilderment?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIL – expansive  
+nilaththodu – earth  
+vAn – sky  
+viyappa – to the amazement  
+niRai – with many strong associates (while bANa himself was the real enemy, even those who came to support him such as rudhra, subrahmaNya et al)  
+perum pOrgaL – great battles  
+seydhu – performing  
+vANan – bANa’s  
+Ayiram thOL – the thousand shoulders (which were craving for battle)  
+thuNiththadhum – the way he severed  
+utpada – including  
+maRRum – other  
+pala – many  
+mANiyAy – as a brahmachAri (celibate boy, as a person seeking alms)  
+nilam – earth  
+koNda – accepted  
+mAyan – mischievous  
+en – manifesting such mischief to me  
+appan than – the benefactor, krishNa’s  
+mAyangaL – amazing activities  
+kANum – to see in front of me and enjoy the same  
+nenju – heart  
+udaiyEn – having;  
+ini – now  
+enakku – for me  
+enna kalakkam – what bewilderment  
+uNdu – present?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To the amazement of the expansive earth and sky, performing great battles with bANa and his many strong associates, krishNa severed the thousand shoulders of bANa; as a brahachAri, he accepted the earth through a mischievous way and manifested that mischief to me; I am having the heart to see in front of me and enjoy these and many other amazing activities of krishNa, the benefactor; now, for me what bewilderment is present? Only for those who don’t have an obedient mind, there would be bewilderment such as svarakshaNE svAnvayam (protecting oneself through self efforts), anyarakshyathvam (being protected by others) etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIL nilaththodu vAn viyappa* – To the amazement of the residents of earth and heaven. To the amazement of both humans who get amazed easily and celestial beings who remain unchanged for anything due to considering themselves to be great. It appears similar to “*manjAkrOSanthi*” \[a statement which says that the cot is making noise implying the persons on the cot are making noise\], as “*viyappa*” (amazed) is present subsequently \[earth and sky on their own cannot be amazed due to lacking gyAnam, but the residents of earth and sky have knowledge to be amazed\].
+- *niRai perum pOrgaL seydhu* – Engaging in a great battle without any shortcoming. That is waging a war which made even rudhra et al who consider themselves to be supreme to run away after losing the battle.
+- *vANan Ayiram thOL thiNiththadhum* – The way he eliminated the thousand shoulders of bANa which were engaged in unnecessary activities \[of worshipping other dhEvathAs\]. emperumAn eliminated his hands thinking “due to the craving of his hands, he went and worshipped everyone”.
+- *vANan …* – emperumAn made those hands to be prey for his chakra/army thinking “He wanted to worship someone and hence ended up worshipping rudhra to lose his hands”.
+- *vANan …* – To make the people of this world engage in apt worship for their hands, he made bANa lose his hands as he was worshipping other dhEvathAs. This dhEham (body) was given to the AthmA (soul) to engage it in the service of bhagavAn as said in  SrIvishNu dharmam “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself and other materials, AthmA previously got connected to the amazing body with hands and legs). It is natural for ISvara to punish those who do not use their hands in an apt way. sarvESvara gave the hands to bANa (AthmA) only for surrendering unto him. He then punished thinking “he has not fulfilled it; he tried to overcome me”. For taking shelter of other dhEvathA, he got punished immediately. bANa did not take shelter of emperumAn not due to lack of ability (hands) but out of pride.
+- *utpada maRRum pala* – krishNa drove away event those who stood in support of bANa. Only after rudhra said as in SrIvishNu purANam 5.33.41 “*krishNa krishNa mahAbAhO*” (krishNa! krishNa! Oh mighty armed!), bANa knew krishNa’s true greatness.
+- *mANiyAy nilam koNda mAyan* – Assuming a form which is most apt for accepting alms, where he will survive if he got alms and will meet his end if he did not. AzhwAr is not usually attracted to SrI vAmanAvathAram \[i.e., any avathAram other than krishNAvathAram\]; but seeing the similarity between vAmana and krishNa in their unmatched beauty, mingling with everyone without any restriction, partiality towards his devotees and the great deeds done by him \[for his devotees\], AzhwAr is enjoying SrI vAmana.
+- *nilam koNda mAyan en appan* – AzhwAr thinks that emperumAn measured the three worlds only to capture AzhwAr himself.
+- *appan than mAyangaLai kANum nenjudaiyEn* – nanjIyar used to say – piLLAn explains “since AzhwAr is known to have his heart and senses independently desire for emperumAn as said in thiruvAimozhi 3.8 ‘*mudiyAnE*‘, his heart will independently think and see”. Another explanation – as said in “*katkaN*” (external eye) and “*utkaN*” (internal eye), heart/mind is also said as “internal eye” – this could also imply that.
+- *enakku ini enna kalakkam uNdE* – Do I have the bewilderment of “I have not got to see emperumAn“? Another explanation – I don’t have the bewilderment of considering dhEvathAntharams (other dhEvathas) as saviours, the bewilderment of doubting emperumAn’s saviourship and the bewilderment of “I can protect myself”.
+</details>
 </details>
 </details>

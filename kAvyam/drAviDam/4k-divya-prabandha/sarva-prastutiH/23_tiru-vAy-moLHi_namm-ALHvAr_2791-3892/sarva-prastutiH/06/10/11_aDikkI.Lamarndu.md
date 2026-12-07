@@ -1,7 +1,6 @@
 +++
 title = "११ अडिक्कीऴमर्न्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५२ - ११</summary>
 
 अडिक्की ऴमर्न्दु पुगुन्दडियीर्।  
@@ -19,7 +18,7 @@ title = "११ अडिक्कीऴमर्न्दु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चरणयोर् अधो [[ऽन्तभूयाश्रित्य|ऽन्तर्भूयाश्रित्य]] दासा वर्धन्ताम् इति दयां [[दद तम्|ददतं]] प्रकारेण सदृश-रहितं स्वामिनं केदारवत्-कुरुकापुरी-शठकोपेन । निनाशयिषुणा प्रणीते [[सहस्र|सहस्रे]] श्री-[[वेंकट|वेंकटे]] एतद्-दशकम्, आश्रितानाश्रिता वैलक्षण्यं प्राप्य स्थित्वा महत्य् आकाशे तिष्ठेयुः । ॥ ११ ॥
 </details>
@@ -40,7 +39,7 @@ and reach and abide in moksha in the wide sky:
 भक्तरे, तिरुवडिगळ बळियल्लि सेरि, शरणुहॊक्कु, उज्जीवनगॊळ्ळिरि ऎन्दु हेळि कृपॆमाडुव, होलिकॆये इल्लद हिरिमॆय परमपुरुषनन्नु नीर्नॆलॆगळ तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) इहजीवनवन्नु मुगिसुवुदक्कागि हेळिद ऒन्दु साविरदल्लि तिरुवॆङ्कटगिरियन्नु कुरित ई हत्तन्नु दृढवागि हिडिदवरु, शरणुहॊक्कवरागि, पराकाशदल्लि \(परमपददल्लि\) स्थिरवागि नॆलसिरुववरे आगुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* श्री-पितामह-पादानां मातृकायाम् "श्रिया वीक्षित-" इत्य् एव लिखितम् अस्ति ।
 परन्तु "श्रियाऽध्यासित" इति पाठो युक्तस् स्याद् इति भाति ।
@@ -136,13 +135,13 @@ Will in High Heaven for ever remain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः, परम-पदे प्रविश्य, दास्ये [[ऽभिषिक्ता|ऽभिषिक्ताः]] दास्यं कुर्युर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 चरणयोर् [[अध|अधः]] इत्यादि — युष्माकम् उद्देश्यम् अपश्यत किल, एताव् आश्रित्य [[वृद्धि|वृद्धिं]] प्राप्य कृत-कृत्या गच्छतेति । दयां ददतं प्रकारेण सदृश-रहितं स्वामिनम् — आश्रित-विषये कृपा-[[प्रेदत्व|प्रदत्व]]-स्वभावेन सदृश-शून्यं सर्वेश्वरम् । "मा शुचः" इत्य् उक्तवान् कृष्णो ऽपि सदृशो न भवेद् अस्य प्रकारस्य । केदारवत्-कुरुकापुरी-शठकोपेन — समीचीन-जलद-प्रदेशवत्या कुरुकापुर्या निर्वाहकेण शठकोपेन । निनाशयिषुणा प्रणीते — "बहु त्वं [[प्रदश्यं|प्रदर्श्य]] नाशयसि किम्" (स॰ ६.६.६) इत्य् उक्त-संसार-विरोधस्य नाशने ऽभिप्रायेणोत्साहपूर्वकम् अभिहिते [[सहस्र|सहस्रे]] एतद्-दशकं श्री-पर्वतम् उद्दिश्योक्तम् । "रत्नहारी च पार्थिवः" (रा॰ बा॰ ५३.६) इत्य् उक्त-प्रकारेण ।
 
@@ -150,7 +149,7 @@ Will in High Heaven for ever remain.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 * इति श्री सहस्रगीतिव्याख्याने षट्त्रिंशत्सहस्रात्मके श्रीकृष्णपादैर्मणिप्रवालविरचिते श्रीगोवर्धन- श्रीरङ्गदेशिकसूरिभिः संस्कृतानुवादिते भगवद्विषये षष्ठशतकं समाप्तम् *
 
@@ -762,7 +761,7 @@ Will in High Heaven for ever remain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले महानुभाव, परमपद में प्रवेश कर, दास्यभाव में अभिषिक्त होकर नित्यकैंकर्य करेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -899,5 +898,139 @@ It is said that, in His reclining posture, Lord Raṅganātha is touching the cr
 (6-9): His errands, as in the eighth decad, not having evoked the desired response, the Āḻvār raises, *in the ninth decad*, his own clarion call of deep yearning, reaching the very heaven, with robust faith in the fruition of his full-throated call for deliverance;
 
 (6-10): In the ninth decad, the Āḻvār voiced forth, in deep anguish, his inordinate longing for communion with the Lord, so as to be audible to Him, right in the high Heaven. And yet, there has been no response from the Lord, reducing the Āḻvār to a state of extreme mental distress and physical debility. Heis, however, quick to realise that the Lord stays, in His worshippable Form, in holy Tiruvēṅkaṭam (Andhra Pradesh), the common meeting ground of ‘Nitya Sūrīs’ (ever-free angels in Heaven), the ‘Samsārīs’ (worldlings) on Earth, birds and beasts. *In the first nine songs of the concluding centum of this decad*, the Āḻvār dwells upon the glory and grandeur of the Lord, the great Saviour and, *in the tenth*, he seeks refuge at the feet of the Lord, through the good offices of Lakṣmī, the Divine Mother, inseparably poised on His winsome chest, voicing forth his sole dependence on Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “All those who learn this decad will reach paramapadham, be crowned for servitude and will get to engage in service”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adiyIr – Oh servitors!  
+adik kIzh – under my divine feet  
+amarndhu – being ananya sAdhanar (not pursuing any means other than emperumAn) and ananya prayOjanar (not desiring for anything other than kainkaryam)  
+pugundhu – enter  
+vAzhmin – eternally enjoy!  
+enRu enRu – saying so
+
+(both in the means and goal)  
+aruL – his mercy  
+kodukkum – bestowing  
+padi – the manner in which  
+kEzh – match  
+illA – not having  
+perumAnai – towards emperumAn who is greater than all  
+pazhanam – having invigorating water bodies  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+mudippAn – to fulfil all his desires  
+sonna – mercifully spoke  
+Ayiraththu – among the thousand pAsurams  
+thiruvEngadaththukku – focussed on thirumalA  
+ivai – these  
+paththum – ten pAsurams  
+pidiththAr – those who hold on to the pAsurams  
+pidiththAr – those who hold on to the meanings of the pAsurams (all of them)  
+periya – having infinite greatness  
+vAnuL – paramapadham which is indicated by the term “parmavyOma” (great sky)  
+vIRRirundhu – being present in a distinguished manner (to highlight their connection with this decad)  
+nilAvuvar – live there with eternal enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is greater than all is bestowing his mercy in a matchless manner saying “Oh servitors! Enter under my divine feet and eternally enjoy being ananya sAdhanar and ananya prayOjanar”; nammAzhwAr, the leader of AzhwArthirunagari which is having invigorating water bodies, mercifully spoke about such emperumAn to fulfil all his desires in these ten pAsurams among the thousand pAsurams; those who hold on to these pAsurams and their meanings, will be present in the infinitely great paramapadham which is indicated by the term “parmavyOma”, in a distinguished manner and live there with eternal enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adik kIzh …* –  Saying “Isn’t this what you desire for? Hold on to this, be fully immersed and remain as one who accomplished everything that needs to be done”.
+- *aruL kodukkum padik kEzh illAp perumAnai* – sarvESvara who has no match in bestowing his mercy towards his devotees. Even krishNa who said in SrI bhagavath gIthA 18.66 “*mA Sucha:*” (do not worry) is not a match for thiruvEngadamudaiyAn’s mercy.
+- *pazhanak kurugUrch chatakOpan* – nammAzhwAr, the leader of AzhwArthirunagari which has fine water bodies.
+- *mudippAn …* – This decad for thirumalA among the thousand pAsurams which were mercifully spoken with great enthusiasm in his divine heart to eliminate the hurdles of this samsAram (material) which were explained in thiruvAimozhi 6.9.9 “*pala nItti kattip paduppAyO*” (are you planning to finish me by revealing varieties of pleasures?). As said in “*rathnahArIcha pArthiva:*” (one who owns the most precious gemstone is the king).
+- *pidiththAr pidiththAr* – Those who hold on to the ones who hold on to emperumAn; those who surrendered to the devotees of emperumAn.
+- *vIRRirundhu* – Attaining the throne is not the same for both (jIvAthmA and paramAthmA) as said in chAndhOgya upanishath 7.25 “*sasvarAt bhavathi*” (mukthAthmA becomes independent). The liberated soul acquires bliss by being the servitor of emperumAn who has everyone other than himself as his servitors. The AthmA who becomes blissful by the mercy of emperumAn as said in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic).
+- *periya vAnuL nilAvuvarE* – They will get to reside in paramapadham which is known as “*mahAgam*” (great) and “*paramAkASam*” (supreme sky). This is not the heavenly sky which is inhabited by indhra et al \[part of the materialistic realm\]. They will enter the abode where one need not perform surrender to attain the goal and one simply will enjoy there eternally. His surrender is sufficient for all of us; we need not surrender separately; just by reciting this pAsuram, one can attain the goal. Just as a cow will provide milk on seeing a made-up calf in place of the real calf, ISvara will be delighted seeing those who learn this decad, thinking about AzhwAr. SrI vIbhIshaNAzhwAn’s surrender was sufficient for the four soldiers who accompanied him \[when he went to SrI rAma to surrender\]. All that is needed is to make emperumAn believe that we belong to such AzhwAr \[AzhwArs, AchAryas\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “All those who learn this decad will reach paramapadham, be crowned for servitude and will get to engage in service”.
+
+*adik kIzh amarndhu pugundhu adiyIr! vAzhmin enRenRaruL kodukkum*  
+*padikkEzh illAp perumAnaip pazhanak kurugUrch chatakOpan*  
+*mudippAn sonna Ayiraththuth thiruvEngadaththukkivai paththum*  
+*pidiththAr pidiththAr vIRRirundhu periya vAnuL nilAvuvarE*
+
+emperumAn, who is greater than all, is bestowing his mercy in a matchless manner saying “Oh servitors! Enter under my divine feet and eternally enjoy being ananya sAdhanar and ananya prayOjanar”; nammAzhwAr, the leader of AzhwArthirunagari which is having invigorating water bodies, mercifully spoke about such emperumAn to fulfil all his desires in these ten pAsurams among the thousand pAsurams; those who hold on to these pAsurams and their meanings, will be present in the infinitely great paramapadham which is indicated by the term “parmavyOma”, in a distinguished manner and live there with eternal enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴियैप् पऱ्ऱियवर्गळ् परमबदत्तिले पॆरुमैयुडऩ् निरन्दरमाग विळङुवार्गळ् ऎऩ्ऱु पलऩै अरुळिच्चॆय्गिऱार्।
+
+*अडिक् कीऴ् अमर्न्दु पुगुन्दु अडियीर्! वाऴ्मिऩ् ऎऩ्ऱॆऩ्ऱरुळ् कॊडुक्कुम्*  
+*पडिक्केऴ् इल्लाप् पॆरुमाऩैप् पऴऩक् कुरुगूर्च् चडगोबऩ्*  
+*मुडिप्पाऩ् सॊऩ्ऩ आयिरत्तुत् तिरुवेङ्गडत्तुक्किवै पत्तुम्*  
+*पिडित्तार् पिडित्तार् वीऱ्ऱिरुन्दु पॆरिय वाऩुळ् निलावुवरे*
+
+“अडियार्गळे! नम्मुडैय तिरुवडिगळिऩ् कीऴे स्तिरमागप् पुगुन्दु निरन्दरमाऩ अऩुबवत्तैप् पण्णुङ्गळ्!” ऎऩ्ऱॆऩ्ऱु तऩ् क्रुबैयैक् कॊडुक्कुम् निलैक्कु ऒप्पिल्लाद सर्वेच्वरऩैक् कुऱित्तु, कुळिर्च्चियाऩ नीर्निलङ्गळैयुडैय तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् तम्मुडैय कार्यङ्गळै मुडित्तुक्कॊळ्वदऱ्काग अरुळिच्चॆय्द आयिरम् पासुरङ्गळिलुम् वैत्तुक्कॊण्डु तिरुमलैक्कु ऎऩ्ऱु एऱ्पट्ट इन्दप् पत्तुप् पासुरङ्गळै अर्त्तत्तुडऩ् पिडित्तुक्कॊण्डवर्गळ् मिगवुम् पॆरुमै वाय्न्द परमबदत्तिल् पॆरुमैयुडऩ् वीऱ्ऱिरुन्दु निरन्दर अऩुबवत्तुडऩ् वाऴ्वार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हन्नॊंदनॆय पासुरम्-  
+यारु यारु ई हत्तु पासुरगळुळ्ळ पदिगॆयन्नु कलितु हाडुत्तारो, अवरिगॆ परमपद प्राप्तियागुवुदु मत्तु कैंकर्‍यदल्लि अवरु व्यस्तरागुत्तारॆ.  
+***अडिक्कीऴ् अमर्न्दु पुगुन्दु अडियीर् वाऴ्‍मिन् ऎन्‍ऱॆन्‍ऱु अरुळ्‍कॊडुक्कुम्,  
+पडि क्केऴ् इल्ला प्पॆरुमानै प्पऴनक्कुरुगूर् च्चडगोपन्,  
+मुडिप्पान् शॊन्न आयिरत्तु त्तिरुवेङ्गडत्तुक्किवैपत्तुम्,  
+पिडित्तार् पिडित्तार् वीट्रिरुन्दु पॆरिय वानुळ् निलावुवरे ॥***  
+ऎंपॆरुमानरु ऎल्लरिगिंतलू श्रेष्ठरादवरु ऎल्लर मेलॆ तम्म करुणॆयन्नु हरिसुत्तारॆ मत्तु हेळुत्तारॆ. “ओह्! नन्न सेवकरे, नन्न दिव्य पादगळल्लि प्रवेश माडि मत्तु अनन्य साधनरागि , अनन्य प्रयोजनरागि अनंतवागि आनंद हॊंदिरि.” उत्तेजकवाद नीरिन प्रदेशवन्नु हॊंदिरुव आळ्वार् तिरुनगरिय नायकरागिरुव नम्माळ्वाररु करुणॆयिंद ऎंपॆरुमानर बग्गॆ तम्म आसॆयन्नु पूरैसिकॊळ्ळलु ई हत्तु पासुरगळन्नु, साविर पासुरगळॊडनॆ हेळिद्दारॆ. यारु ई पासुरगळन्नु अवुगळ अर्थगळॊंदिगॆ हिडिदिट्टुकॊळ्ळुत्तारो, अवरु अत्यंत श्रेष्ठवाद परमपदवॆंब परमव्योमदल्लि निरंतरवागि विशिष्ट रूपदल्लिरुत्तारॆ मत्तु शाश्वतवाद आनंदवन्नु हॊंदुत्तारॆ.  
+**नम्माळ्वार् तिरुवडिगळे शरणम्**
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु- **“ई पदिगान्नि नेर्चुकॊनि पठिंचिन वारंदरू परमपदानिकि चेरुकॊनि, कैंकर्यमुतो पट्टाभिषेकितुलै नित्य सेवलो पाल्गॊंटारु” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+अडिक्कीळ्‌ अमर् न्दु पुगुंदु अडियीर्‌ ! वाळ्मिन्‌ ऎन्ऱॆन्ऱरुळ्‌ कॊडुक्कुं  
+पडिक्केळ्‌ इल्ला प्पॆरुमानै  प्पळन क्कुरुगूर्‌ च्चडगोपन्‌  
+मुडिप्पान्‌ शॊन्न आयिरत्तु तिरुवेंगडत्तुक्किवै पत्तुं  
+पिडित्तार्‌ पिडित्तार्‌ वीऱ्ऱिरुंदु पॆरिय वानुळ्‌ निलावुवरे
+
+सर्वोन्नतुडैन भगवानुडु  साटिलेनि रीतिलो, “भक्तुलारा! ना दिव्य चरणाल क्रिंद चेरंडि, अनन्यसादनुलु मरियु अनन्य प्रयोजनुलै नित्यानंदान्नि पॊंदंडि” अनि ऎंतो कृपनु अनुग्रहिस्तुन्नारु; सुसंपन्नमैन नीटि वनरुलतो अलराडे आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वर्लु, तानु पाडिन वॆय्यि पाशुरमुललो,  तन कोरिकलन्निटिनी नॆरवेर्चमनि कोरुतू आ तिरुमलवासुडि गुरिंचि ई पदि पासुरमुललो पाडारु; ई पाशुरमुलनु वाटि अर्धालतो सहा अनुसंधानमु चेसिनवारु, “परमव्योम” अने पदान्नि सूचिस्तू अनंतमैन परमपदमुनु पॊंदि परमानंदान्नि अनुभविस्तारु अनि चॆप्पबडिंदि.
+</details>
 </details>
 </details>

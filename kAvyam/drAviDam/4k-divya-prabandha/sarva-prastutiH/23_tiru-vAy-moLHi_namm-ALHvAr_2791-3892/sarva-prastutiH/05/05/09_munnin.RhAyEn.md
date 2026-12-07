@@ -1,7 +1,6 @@
 +++
 title = "०९ मुन्निन्ऱायॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८५ - ०९</summary>
 
 मुऩ्ऩिऩ् ऱायॆऩ्ऱु तोऴिमार्गळुम्  
@@ -18,7 +17,7 @@ title = "०९ मुन्निन्ऱायॆन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पुरतस् तिष्ठसीति सख्यो मातरश् च कुप्यथ, स्थिर-गेह-श्री-कुरङ्गनगर-[[पर्णस्य|पूर्णस्य]] मया दर्शनानन्तरम् । मस्तक-दीर्घ-किरीटाद्यैर् अनवधिकैर् आभरणैर् युक्तः, इक्षु-क्षीरम् अमृतं भूत्वा ऽऽगत्य मम मनो न त्यजत्य् एवम् ॥ ९ ॥
 </details>
@@ -39,7 +38,7 @@ milk and nectar and doesn’t leave:”
 \(ऎल्लरिगू अड्डवागि\) मुन्दॆ होगि निन्तुकॊळ्ळुत्ती ऎन्दु नन्न गॆळतियरू, तायन्दिरू मुनिदिरि. शाश्वतवाद महडि मनॆगळ तिरुक्कूरुङ्गुडिय परमपुरुषनन्नु नानु कण्ड बळिक, अवन तलॆय मेलण ऎत्तरवाद किरीटवे मुन्ताद ऎणिकॆ इल्लदष्टु सिद्धवागि तॊट्तिरुव \(अलङ्कृतवागिरुव\) आभरणगळॊडनॆ, कब्बिनहालु अमृतवागि बन्दुनन्न मनस्सन्नु नाशपडिसुवुदिल्लवल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सख्यश् चापि पुरस् स्थितेति जननी-लोकाश् च मां कुप्यथ
 स्वस्थागार-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -103,13 +102,13 @@ The mates and the elders would want the Nāyakī to keep indoors, consistent wit
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 पूर्णः, भोग्यताभिः सर्वाभिः सह मम हृदये प्रविश्य न त्यजतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 "पुरतस् तिष्ठसि" इति — सखीनाम् पुरतो ऽपि स्थिता न दृष्टेवेयम् । "या न शक्या पुरा द्रष्टुं भूतैराकाशगैरपि" (रा॰ अ॰ ३३८) इति तिष्ठन्ती किल इयम् । अस्या [[धाष्ट|धार्ष्ट्यम्]][^05_05_9_2] दृष्ट्वा, स्नेहवत्यः, अस्नेहवत्यश् च अविशेषेण क्रोधम् कर्तुम् प्रारभन्त । स्थिर-गेह — "वासुदेव-गृहं त्वेकं न प्लावयति सागरः" (वि॰ पु॰ ५.३८) इत्य् उक्त-प्रकारेण, प्रलयादिष्व् अपि न नश्येद् इति जानाति । मया दर्शनानन्तरम् — पश्चात्-पादम् अनिक्षिपन्त्या मया । अतीवापगत-लज्जया मया । मस्तकेत्यादि — शिरोभूत-किरीट-प्रभृत्य् [[प्रभृत्य संख्येयाभरणैर्युकः|असङ्ख्येयाभरणैर् युक्तः]] शिरसि विद्यमानाधिराज्य-सूचक-श्रीकिरीट-प्रभृति-सङ्ख्या-शून्य-दिव्याभरणवान् । युक्तः — इत्य् अनेन [[सोघटयमुच्यते|सौघट्यम् उच्यते]] । [[s:|सः]] क्षीरम् अमृतम् भूत्वा — सर्व-रसोपलक्षणम् । आगत्येत्यादि — आगत्य मम मनसो न निर्गच्छति । अग्रतः स्थापितवते न क्रुध्यथ; [[असूमहि, अपावदामही|"असूयामहि, अपवदामहे"]][^05_05_9_4] इति, "पुरतस् तिष्ठसि" इति मयि क्रोध-करणे एताः समर्थाः । मम विस्मरणम् मृग्यम्, अलभमाना तिष्ठामि ॥ ९ ॥
 
@@ -119,7 +118,7 @@ The mates and the elders would want the Nāyakī to keep indoors, consistent wit
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीनम्बिनारायण, सब प्रकार की भोग्यता के साथ मेरे हृदय में प्रवेश कर उसे छोड़ नहीं रहे हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -170,5 +169,152 @@ The mates and the elders would want the Nāyakī to keep indoors, consistent wit
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ नीनु मुन्दॆ बन्दु निन्तॆ”-ऎन्दु सजनरू जननियरू नन्न मेलॆ कोपमाडुत्तीरि तिरुक्कुब्बुडिय नम्बियन्नु नानु कण्डमेलॆ, दिव्य किरीयाद्याभरणालङ्कृतनाद अवने ननगॆ सक्करॆय हालू अमृतवू सेरिदन्तॆ भोग्यतमनागि बन्दु नन्न मनस्सिनल्लि स्थिरवागि निन्तुबिट्टनु (इदन्नु बिट्टु होगुवुदे इल्ल)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki says “nambi has entered my heart with all his beauty and never leaves there even for a moment so that I don’t forget him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(you were raised \[in a very caring way\] without being seen by sun, to be seen by mortals)
+
+mun – in front  
+ninRAy – stood  
+enRu – saying that  
+thOzhimArgaLum – the friends (who suffer along)  
+annaiyarum – mothers (who seek out the well-being)  
+munidhir – were angry \[on me\];  
+mannum – firmly rooted  
+mAdam – having mansions  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
+nAn – I (who am setting out to go without caring for my femininity)  
+kaNda pin – after seeing  
+senni – on the head  
+nIL – tall (which indicates supremacy over everyone)  
+mudi – divine crown  
+AdhiyAy – etc  
+ulappil – countless  
+aNi – wore  
+kalaththan – has ornaments  
+kannal – sugar  
+pAl – milk  
+amudhu – like nectar  
+Agi – being infinitely enjoyable  
+vandhu – came  
+en – my  
+nenjam – heart  
+kazhiyAn – is not leaving
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Friends and mothers are angry at me saying that I am standing in front; after seeing nambi of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mun ninRAy enRu* – It seems that parAnguSa nAyaki has not even stood in front of her friends. She is like sIthAp pirAtti as said in SrI rAmAyaNam ayOdhyA kANdam 33.8 “*yAnaSakyApurAdhrashtum bUthairAkASakairapi*” (That sIthA who could not be seen by the great elements too). Seeing her boldness \[in pursuing emperumAn by coming out\], irrespective of those who like her \[friends\] or who censure her \[mothers\], start censuring her.
+- *mannu mAdam* – As said in SrIvishNu purANam 5.38.9 “*vAsudhEvagruham thvEkam  na plAvayathi sAgara:*” (krishNa’s palace cannot be destroyed even by the ocean), she is saying that these mansions will remain in tact even during praLayam (deluge).
+- *nAn kaNda pin* – I who will not withdraw. I who am free of any shyness.
+- *senni* … – Starting with the crown on the top of his head, one who is having countless ornaments. One who is having countless divine ornaments starting with the divine crown on his head which reveals his supremacy.
+- *aNi kalan* – the divinely beautiful combination of ornaments.
+- *kannal pAl amudhu Agi* – This implies all types of tastes.
+- *vandhu* … – After arriving in my heart, he is not leaving. They cannot censure the one who brought me out in to the fore front \[emperumAn\]; they are only capable of censuring me saying “*mun ninRAy*” (you stood in front). I too desire to forget him, but am unable to do so \[you can suggest a way to forget him\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. parAnguSa nAyaki says “nambi has entered my heart with all his beauty and never leaves from there even for a moment so that I don’t forget him”.
+
+*mun ninRAy enRu thOzhimArgaLum annaiyarum munidhir*  
+*mannu mAdath thirukkuRungudi nambiyai nAn kaNda pin*  
+*senni nIL mudi AdhiyAya ulappil aNigalaththan*  
+*kannal pAl amudhAgi vandhu en nenjam kazhiyAnE*
+
+Friends and mothers are angry at me saying that I am standing in front; after seeing nambi of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नवम पासुरम में, पराङ्कुश नायिका कहती है कि — ‘हमारे परम दयालु प्रभु ‘नम्बि’ अपने संपूर्ण, असीम और अनुपम सौंदर्य के साथ मेरे हृदय के भीतर प्रविष्ट हो चुके हैं। वे वहाँ इस प्रकार स्थापित हो गए हैं कि अब वे पल भर के लिए भी मेरे अंतस से दूर नहीं जाते, ताकि मैं चाहकर भी कभी उन्हें भूल न सकूँ।’
+
+**नवम पासुरम**
+*मुन् निन्ऱाय् ऎन्ऱु तोऴिमार्गळुम् अन्नैयरुम् मुनिदिर्  
+मन्नु माडत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+सॆन्नि नीळ् मुडि आदियाय उलप्पिल् अणिगलत्तन्  
+कन्नल् पाल् अमुदागि वन्दु ऎन् नॆन्जम् कऴियाने*
+
+हे मेरी सखियों और मेरी स्नेहमयी माताओं! आप सब मुझ पर कुपित होकर यह उलाहना दे रही हैं कि ‘तू इस प्रकार सुध-बुध खोकर जड़वत हमारे सामने क्यों खड़ी है?’ जब से मैंने चिरस्थायी, सुदृढ़ एवं गगनचुंबी प्रासादों (महलों) से सुशोभित उस पावन धाम ‘तिरुक्कुऱुङ्गुडि’ के पूर्ण पुरुष प्रभु ‘नम्बि’ की दिव्य छवि का रसपान किया है, तब से मेरा हृदय उन्हीं का धाम बन गया है। वे अपने मस्तक पर सर्वोच्च सत्ता को दर्शाता हुआ वह उत्तुंग (ऊँचा) स्वर्ण-मुकुट धारण किए और अपने अंगों पर अनगिनत, दिव्य आभूषणों से सुसज्जित होकर मेरे सम्मुख प्रकट हुए। वे मेरे लिए मिश्री (शर्करा), दुग्ध (दूध) और साक्षात पीयूष (अमृत) के समान त्रिविध मधुरता से परिपूर्ण होकर, परम आस्वादनीय बनकर मेरे हृदय के भीतर प्रविष्ट हो गए हैं। अब वे यहाँ से क्षण भर के लिए भी विमुख (दूर) नहीं होते।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। नम्बि कणक्कऱ्ऱ अऴगुगळुडऩ् कूडियिरुन्दु ऎल्लैयिल्लाद इऩिमैयैयुडैयवऩागक् कॊण्डु ऎऩ् नॆञ्जै विट्टुप् पोगामल् इरुक्किऱार् ऎऩ्गिऱाळ्।
+
+*मुऩ् निऩ्ऱाय् ऎऩ्ऱु तोऴिमार्गळुम् अऩ्ऩैयरुम् मुऩिदिर्*  
+*मऩ्ऩु माडत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*सॆऩ्ऩि नीळ् मुडि आदियाय उलप्पिल् अणिगलत्तऩ्*  
+*कऩ्ऩल् पाल् अमुदागि वन्दु ऎऩ् नॆञ्जम् कऴियाऩे*
+
+ऎल्लोरुम् काणुम्बडि मुऩ्ऩे वन्दु निऩ्ऱाय् ऎऩ्ऱु तोऴिगळुम् ताय्मारुम् कोबिक्किऱीर्गळ्। पॊरुन्दि इरुक्कुम् माडङ्गळैयुडैय तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् कण्डबिऩ्बु, तलैयिल् अवऩ् मेऩ्मैयैक् काट्टुम् ओङ्गिय किरीडम् मुदलाऩ कणक्कऱ्ऱ अणियप्पट्ट आबरणङ्गळैयुडैयवऩ् सर्क्करै, पाल्, अमिर्दम् आगियवैबोले मिगवुम् इऩिमैयाऩवऩाग वन्दु ऎऩ् नॆञ्जैविट्टुप् पोगामल् इरुक्किऱाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 9:**  
+परांकुश नायकियु हेळुत्ताळॆ, “ नंबियु अवर सौंदर्‍यदॊंदिगॆ नन्न हृदयदॊळगॆ प्रवेशिसिद्दारॆ. मत्तु नानु अवरन्नु मरॆतु बिडुत्तेनॆंदु अवरु अल्लिंद ऒंदु क्षणवू होगुवुदिल्ल.”  
+  
+***मुन्निन्ऱायॆन्‍ऱु तोऴिमार्गळुम् अन्नैयरुम् मुनिदिर्  
+मन्नु माड त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+शॆन्नि नीळ् मुडि आदियाय उलप्पिल् अणि कलत्तन्  
+कन्नल् पाल् अमुदागि वन्दु ऎन्नॆञ्जम् कऴियाने॥***  
+  
+नन्न स्नेहितॆयरु मत्तु तायंदिरु नानु हॊरगॆ कायुत्ता निंतिद्देनॆंदु कोपगॊंडिद्दारॆ. तिरुक्कुरुंगुडिय नंबियन्नु नोडिद मेलॆ , तम्म आधिपत्यवन्नु स्थापिसुव ऎत्तरवाद किरीटवन्नु तलॆय मेलॆ धरिसि, अनेक लॆक्कविल्लदष्टु आभरणगळन्नु धरिसि, सक्करॆ, हालु मत्तु अमृतद रीतियल्लि अपरिमितवागि आनंदिसल्पडुववरु नन्न हृदयदॊळगॆ प्रवेशिसिद्दारॆ मत्तु अल्लिंद हॊर होगलु निराकरिसुत्तिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  “नंबि तन सौंदर्यमंतटितो सहा ना हृदयंलोकि प्रवेशिंचाडु. अतडिनि नेनु मरुवकूडदनि ना हृदयान्नि वदिलि ऒक्क क्षणं कूडा ऎक्कडिकि वॆळ्ळनंटुन्नाडु.” अनि परांगुश नायकि तॆलुपुतुंदि.
+
+मुन् निन्ऱाय्‌ ऎन्ऱु तोळि मार्गळुं अन्नैयरुं मुनिदिर्  
+मन्नु माड त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+शॆन्नि नीळ्‌ मुडि आदियाय उलप्पिलणि कलत्तन्  
+कन्नल्‌ पाल्‌ अमुदागि वंदु ऎन् नॆंजं कळियाने (9)
+
+ऎत्तैन दिव्य किरीटान्नि शिरस्सुन धरिंचि ऎत्तैन सुस्थिर  भवनालुन्न तिरुक्कुरुंगुडि नंबिनि दर्शिंचिन तरुवात, तीयनि तेनॆला, पालला अनंत रुचि कलिगि उन्नावाडु लॆक्कलेनन्नि आभरणालतो ना हृदयंलोकि प्रवेशिंचगा, नेनु मुंदु निलबडि उन्नाननि ना स्नेहितुलु मरियु तल्लुलु नापै कोपंगा उन्नारु.
+</details>
 </details>
 </details>

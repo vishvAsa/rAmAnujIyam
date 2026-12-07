@@ -1,7 +1,6 @@
 +++
 title = "०९ इरङ्गिनाडोऱुम् वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९५ - ०९</summary>
 
 इरङ्गि नाळ्दॊऱुम् वाय्वॆ रीइ यिवळ्  
@@ -18,7 +17,7 @@ title = "०९ इरङ्गिनाडोऱुम् वाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 व्याकुलीभूय प्रतिदिनं प्रलप्येयम् नयन-जलेषु प्रवहत्सु, तरवो ऽपि यथा कृपां कुर्युस् तथा मणि-वर्ण ! हा इत्य् आक्रन्दति । तुरङ्ग-मुख-विद्वारकस्य नित्य-वास-स्थानं तुलैविल्लिमङ्गलम् इत्य् उक्त्वा स्व-करौ निबध्य प्रणमति तद्-ग्राम-श्री-नामाभ्यासाद् अनन्तरम् ॥ ६॥
 </details>
@@ -41,7 +40,7 @@ who split open the mouth of the Asuran that came as a horse:’”
 तायन्दिरे, इवळु सदाकालवू व्यथॆपडुत्ता, हलुबुत्ता, कण्णीरु सुरिसुत्ता व्याकुलपडुवुदन्नु कण्डु मरगळु सह व्यथॆपडुव बगॆयल्लि ’ओ मणिवण्णा’ ऎन्दु कूगुत्तवॆ, अय्यो\! कुदुरॆय बायन्नु सीळिदवनु नॆलसिरुव तॊलैविल्लि मङ्गळ क्षेत्रद हॆसरन्नु कलित बळिक, आ हॆसरन्नु हेळि अदर हिन्दॆये तन्न कैगळन्नु जोडिसि नमस्करिसुत्ताळॆ, कण्डिरा. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यं विद्रुत-हृत् [[स्त्रवत्सु|स्रवत्सु]] च विलप्याऽस्रेषु दृष्ट्योर् इयं
 कारुण्यं दधती नगेष्व् अपि "मणि-श्रीके !"ति चाऽक्रन्दति ।
@@ -106,7 +105,7 @@ Having been initiated into this pilgrim centre, the Nāyakī keeps on reciting t
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अस्या मनो-वाक्-कायाः प्रथमम् आरम्य तस्मिन् प्रवणा इत्य् आह ।
 
@@ -114,7 +113,7 @@ Having been initiated into this pilgrim centre, the Nāyakī keeps on reciting t
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 व्याकुलीभूय - विनष्ट-चित्ता । [[पलप्य|प्रलप्य]] - निर्मूला भवति वाणी । 'विचित्य वाचा ब्रुवती तमेवे (तै॰ आ॰ ५) तिवत्' (रा॰ सु॰ ३२.११) मनः-सहकारो नास्ति । प्रति-दिनम् - अज्ञान-निवृत्तिमत्या[^5_9_1_2] आनन्दं यदा प्राप्ता तद् एव अज्ञानं गृह-प्रवेशम् अकरोद् भोः ! भक्ति-रूपापन्नं ज्ञानं किलालभत । इयं नयन-जलेषु प्रवहत्सु - नयनयोः प्रलापो ऽयम् । प्रति-दिनं प्रलप्येत्य् एतत् - असत्ये स्थितं ज्ञानम् आरभ्यैतत्-पर्यन्तम् (तिरुचन्द वि॰ ६४) आक्रोशन्त्या आक्रन्दनं किल । तरवो ऽपि यथा कृपां कुर्युस् तथा - चेतनाचेतन-विभागम् अन्तरा यथा [[व्याकुलीवेयुस्तथा|व्याकुलीभवेयुस् तथा]] भो इयम् आक्रन्दति । गोविन्दाचार्यम् 'तरवो ऽपि यथा कृपां कुर्युस् तथा ऽऽक्रन्दनं सम्भवेत्, किम्' इत्य् अपृच्छत्, 'अस्योत्पत्ति-दिन[^5_9_3]म् आरभ्य कति कति भाव-शुद्धि-शून्यानां मुखे प्रविवेश न ज्ञायते; एवं सति यम-नियमादि-क्रमेण परिपाक-करणे ऽपि शर्कराश्म-वत्, आर्द्रता-शून्यानि मनांस्य् अप्य् अद्य व्याकुली-भवन्तीति दृष्टे सम-काले तरवो ऽपि व्याकुली-भवेयुरित्य् अत्र वक्तव्यं किम् ? इत्य् अवोचत्' 'वृक्षेभ्यो मधु-धाराः स्रवन्ति पुष्पाणि पतन्ति वर्धमानाः शाखा नम्री-भवन्ती' (पेरियति॰ मो॰ ३.६०३) इति, अवतारे श्री-वेणु-नादेन जातं सर्वम् एतद् आर्त-नादेन भवेत्; 'अपि वृक्षाः परिम्लानाः' (रा॰ अ॰ ५६.४) इति, राम-विश्लेषे ऽनुभूतं सर्वम् अस्या वाण्या ऽनुभवन्ति । भगवद्-गुणेभ्यो ऽपि गुण-निष्ठानां वचांसि यथा व्याकुलयेयुः । मणि-वर्ण हा ! इत्य् आक्रन्दति · इमाम् एव यूयं निवर्तयितुम् इच्छथ ? विग्रह-सौन्दर्यम् उक्त्वा किलाक्रन्दति । तुरङ्गेत्यादि -- प्राग् उपकृतवत इदानीम् उपकर्तुम् आगतस्य वास-स्थानं देशः । केश्यास्यम् अनायासेन विदारितवतो वर्तन-स्थानम् । तुलैविल्लिमङ्गलम् इत्य् उक्त्वा स्व-करौ निबध्य प्रणमति -- स्व-ग्रामस्य नामन्य् अभिधीयमाने [[सर्वेऽञ्जल|सर्वे ऽञ्जलिं]] कुर्युस् तथा जातेयम् भोः ! तस्य ग्रामम् उक्त्वा प्रणमति । एतं करं पश्यन्तः प्रणमेयुरिव, एवं किल वर्तते । स्वयम् एव प्रणमतीति स्त्रीत्वस्य अनुरूपं न भवति किल । इदं च कदा प्रभृति ? इति चेत्, तद्-ग्राम-श्री-नामाभ्यासाद् अनन्तरम् - अस्याः शब्द-शिक्षानन्तरम् । श्री-नगर्यां विद्यमानः शब्द-शिक्षा 'श्री-तुले विल्लिमङ्गलम्' इत्य् एव क्रियते । अस्या वाणी-शिक्षा, श्री-नामाभिधानम् इति द्वयं नास्ति । श्रीरङ्ग-स्थाः 'श्रीरङ्गम्' इति, 'स्वामी'ति च यथा ऽभ्यस्यन्ति । सख्याः, स्व-वाचा 'श्री-तुलं विल्लिमङ्गलम्' इत्य् उक्तौ तयोक्तस्येव माधुर्योत्पादाभावाभावात् तद्-ग्रामेत्याह भोः । किम् उच्यते ? पूर्वम् अवदत् किल ? इति चेत्, तस्य तथा-भावाभावात् किल - तद्-ग्रामेत्य् अवदत् ॥ ६॥
 
@@ -124,7 +123,7 @@ Having been initiated into this pilgrim centre, the Nāyakī keeps on reciting t
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस बाला के मन, वचन और शरीर, आरम्भ से ही उस ग्राम के प्रति ही अनुरक्त हैं । यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -189,5 +188,93 @@ Having been initiated into this pilgrim centre, the Nāyakī keeps on reciting t
 मरगळू कूड, इरु ववक्कॆ - मोहवश्यवागुवन्तॆ, मणिवण्ण ओ-मणिवर्णने ! ऎनु ऎन्दु, कूवु-कूगुत्तिदाळॆ. तुरम वाम् - (केशियॆम्ब) कुदुरॆय बायन्नु, पिळर्ना - सीळिदवनु (श्रीकृष्णनु), उ - नित्यवासमाडुव, तॊलॆ विल्लिमलम्-श्री वरधमङ्गलपुर, ऎन्नु-ऎन्दु, अद्दूर् तिरुनाम – आ ऊरिन नामधेयवन्नु, कन्दॆये - कलितुकॊण्डवॊडनॆयॆ, र्त करळ् - तन्न कैगळन्नु, कूप्पि-अञ्जलि माडि, तॊम् सेविसु दाळॆ.
 
 ता॥ इवळु प्रतिदिनवू मनःक्षॆभदिन्द कनवरिसुत्त, कण्णु नीरु तुम्बि भाषॆयागि, मरगळू कूड मोहवश्यवागुवन्तॆ, “ऎलै मणिवर्णने ! ” ऎन्दु कूगुत्तिदाळॆ. केशवक्रदारकनाद श्रीकृष्णन नित्यवासस्थलवाद वरधमङ्गलपुर-ऎम्ब आ ऊरिन हॆसरन्नु इवळु कलितुकॊण्ड ऒडनॆये तन्न कैगळन्नु जोडिसि सदा अ०जलिमाडि सेविसुत्तिदाळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki‘s friend says “parAnguSa nAyaki’s mind, action and speech have become greatly attached to emperumAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s friend says “She is calling out his divine name which reveals his beauty etc, identifying thiruththolaivillimangalam, the divine abode of the remover of hurdles, and is performing anjali \[joined palms\]”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – parAnguSa nAyaki  
+nALthoRum – everyday  
+irangi – with melted heart  
+vAyvereei – (emotionally) blabbering  
+kaNNa nIrgaL – tears  
+alamara – flow and make her tired  
+marangaLum – even the trees (which are insentient)  
+irangum vagai – to pity  
+maNi – beautiful like a blue gem  
+vaNNavO – saying “Oh one who is having form!”  
+kUvum – calls out;
+
+(not only that)  
+thurangam – kESi who came in the form of a horse  
+vAy – mouth  
+piLandhAn – krishNa who tore  
+uRai – residing  
+tholaivillimangalam – thiruththolaivillimangalam  
+enRu – as  
+avvUrth thirunAmam – the divine name of that abode  
+kaRRadhan pinnai – after learning
+
+(towards that town)  
+than karangaL – her hands  
+kUppi – joins palms  
+thozhum – worships
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Everyday, parAnguSa nAyaki is blabbering with melted heart and tears flow and make her tired; even the trees pity her when she calls out saying “Oh one who is having a beautiful blue gem like form!”; after learning the divine name of that abode as thiruththolaivillimangalam where krishNa who tore the mouth of kESi who came in the form of a horse is residing, she joins her palms and worships it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *irangi* – With a melted heart.
+- *vAy vereei* – The speech was incoherent. Unlike as said in SrI rAmAyaNam sundhara kANdam 32.11 “*vichinthya vAchA bruvathI thamEva*” (perceiving with the intellect and speaking with the mouth), she is speaking without mind’s help.
+- *nALthoRum* – \[always\] It appears that when she was blessed with unblemished knowledge and devotion as mentioned in thiruvAimozhi 1.1.1, she also acquired this bewilderment.
+- *ivaL kaNNa nIrgaL alamara* – The way her eye is also longing to see him. By “*nALthoRum vAyvereei*” (blabbering forever) implies the calling out started from thiruviruththam 1 “*poynninRa gyAlamum*” until here.
+- *marangaLum irangum vagai* – Seeing her calling, irrespective of being sentient or insentient, everyone will show pity upon her and grieve for her. When embAr was asked “can trees feel the grief too?”, he mercifully replied “We don’t know how many impure persons have recited these verses from the day that these were divinely spoken; that being the case, the stone like hearts which cannot be reformed even through yama, niyama etc \[ashtAnga yOgam\], are now melting; seeing this, it is easy to believe that the trees which existed back then during parAnguSa nAyaki’s time, grieved for her”. Whatever emotions the trees went through during krishNAvathAram as said in periyAzhwAr thirumozhi 3.6.4 “*marangaL ninRu madhudhAraigaL pAyum malargaL vIzhum vaLar kombugaL thAzhum*” (Honey will flow from the trees, the flowers will fall down and the well grown branches will lower themselves), they went through the same on hearing the grief-stricken calling of her. As said in SrI rAmAyaNam ayOdhyA kANdam 59.10 “*apivrukshA: parimlAnA:*” (Even the trees withered), whatever grief the trees went through in separation of SrI rAma, they went through the same grief on hearing her words. The words of those who are engrossed in bhagavAn’s qualities are even more powerful than the qualities themselves, to melt others.
+- *maNi vaNNan enRu kUvumAl* – Are you trying to pull her back! She is calling out identifying his qualities \[being too attached to them\]!
+- *thurangam …* – The abode where emperumAn who previously helped \[the cowherd clan\] has descended to help \[her\]. The abode where emperumAn who effortlessly tore the mouth of kESi, dwells.
+- *tholaivillimangalam enRu than karangaL kUppith thozhum* – She is born to be worshipped by performing an anjali everytime anyone hears the name of her town, AzhwArthirunagari; such parAnguSa nAyaki is now worshipping emperumAn with an anjali saying his abode; it appears that she is thinking “one who sees my hands will automatically worship me”. \[Is it wrong for her to worship like this?\] It is not apt for her being a woman to perform anjali like this \[visibly\].
+
+When asked “since when is she worshipping like this?”, she says
+
+- *avvUrth thirunAmam kaRRadhan pinnaiyE* – After she learned to speak, everyone in AzhwArthirunagari is learning “thiruththolaivillimangalam” only. Her learning words and reciting divine names are not two different activities. Just as those who are in kOyil (SrIrangam) learn the words “kOyil”, “perumAL” etc. parAnguSa nAyaki’s friend is saying “avvUr” (that town) \[instead of thiruththolaivillimangalam\] since she does not feel it to be as sweet as how parAnguSa nAyaki says the same. What! Didn’t she say previously? Yes – she did, and since it did not feel the same, this time she says “avvUr”.
+</details>
 </details>
 </details>

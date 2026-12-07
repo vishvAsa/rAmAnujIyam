@@ -1,7 +1,6 @@
 +++
 title = "०९ इदुवोपॊरुत्तम्? मिन्नाळिप्पडैयाय्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१५ - ०९</summary>
 
 इदुवोपॊरुत्तम्? मिन्नाळिप्पडैयाय्\! एरुमिरुञ्जिरैप्पुळ्  
@@ -14,7 +13,7 @@ title = "०९ इदुवोपॊरुत्तम्? मिन्ना�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अयम् एव किं पक्ष-पातो द्योतमान-चक्रायुधारोहणार्ह-महा-पक्ष-पक्षिणम्, तम् एव ध्वजतयोद्धृतवन्न् इत्य् एवम् रुद्ध-कण्ठो रोदिमि चेत् । कथं वा विचारयेद् एतन्-महा-पृथिवी-भारं निवर्तयितुं *, मधु-स्यन्द्य् उद्यानोत्तर-मथुरायां जातो [[मायो|मायी]] ॥ [[६|९]] ॥
 </details>
@@ -35,7 +34,7 @@ You came to this earth to take away the suffering of its people.
 हिन्दिन पद्यगळल्लि आऴ्वाररु स्वामियन्नु मोडगळिगॆ होलिसिदरष्टे\! ईग अवरिगॆ आ मोडगळन्नु नोडुत्तिद्दन्तॆ हॊसहॊस विषयगळु तोचुत्तिवॆ. मोडगळिगू ऒन्दु आयुधविदॆयन्तॆ हॊळॆहॊळॆयुव मिञ्चे आ आयुध अन्तॆये आ मिञ्चिन समनाद आयुधवे स्वामिय कैयल्लिरुव सुदर्शनचक्र ऎन्नुत्तारॆ आऴ्वररु. आकाशदल्लि मोडगळन्नु नोडुत्तिरुवागले अल्लि हाराडुत्तिद्द ऒन्दु गरुडपक्षियन्नु नोडिद रेनो\! अवरिगॆ कूडले स्वामिय वाहन नॆनपागुत्तदॆ. (वाहनवाद विशालरॆक्कॆयुळ्ळ गरुडनन्नु) निन्न ध्वजदल्लू इरिसिकोडवने\! निन्नन्नु नम्बिदवर रक्षणॆगॆ आ गरुडनमेलॆ कुळितल्लवे नीनुवेगवागि धाविसुमदु? ईग नन्नन्नु नोडलेकॆ बारदिरुवॆ? ऎन्नुत्तारॆ इदु निनगॆ तक्क दाद स्वभाववॊ? नानिष्टुअत्तरू, नन्नमनस्सिन भारवन्नु नीगलु निनेकॆबरुत्तिल्ल हे स्वामि\! जेनु हीरुव दुम्बिगळु इरुव अल्लि हिन्दॆ उत्तरदेशद मधुरॆयल्लि नीनु अवतरिसिद्दे निन्नन्नु आश्रयिसि दवरन्नु उद्धरिसलु\! सुदाम, अक्रूर, नन्द, यशोदगोपियरु त्रिवक्रॆ मुन्तादवरन्नु अनुग्रहिसलु\! ईग ननगागि एकॆ नीनुबरुत्तिल्ल? ऒन्दुवेळॆ बरबारदॆन्दे निश्चयिसिरुवॆया? ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीलस् ते कथम् एष विद्युद्-अनुकृच्-छक्रायुधारूढ-सत्-
 पक्षिन् ! तल्-लसद्-उद्धृत-ध्वज-वरे[[त्यश्वासवद्|त्याश्वासवद्]]-रोदने ।
@@ -86,13 +85,13 @@ In Uttaramaturai (Mathurā), abounding in orchards fine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अन्तिम-दशायां स्वर्गं गता एते तिष्ठन्तु, [[श्रीसुदर्शनपूरिप्रभृतिभिनित्यैः|श्री-सुदर्शन-सूरि-प्रभृतिभिर् नित्यैः]] सहैकरस्येनावस्थितिर् इयम् एव किम् ? इति स्वगततया विचारयति । स्थितिम् एव निमित्ती-कृत्य रक्षितुम् आगतस्य कृष्णस्य, दर्शनम् एव यस्य मृग्यं जातं तस्य मे किं कुर्याद् इति विचारयन्तीति वा ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 अयम् एव किं पक्षपातः - एवम्-आक्रोश-करणे ऽपि आगमनादर्शनाद् उद्भ्रान्तदृष्टिः, 'पुनश्चायम् एव किं पक्षपातः' इत्य्-आह । द्योतमान-चक्रायुध-मेघे विद्युद् इव स्थितम्, आश्रित-विरोधि-निरसन-शीलं श्रीसुदर्शनम् आयुधं यस्य तादृशः । तच्-छ्रीसुदर्शनम् आदाय मम प्रतिबन्धकस्योपरि व्यापार-करणम् अनुचितं किम् ? । आरोहणेत्य्-आदि - आरोहण-योग्यो महा-पक्षवान् यः पक्षी तम् एव ध्वजतयोद्धृतवान् ।[^283_1] आश्रितैः सर्वम् अपि दास्यं स्वीकर्ता किल त्वम् । इत्य्-एवं रुद्ध-कण्ठो रोदिमि चेत् - एतच्-छब्द-विच्छेदम् अन्तरा सहिक्कं पौनःपुन्येनाव्यक्त-शब्दो रोदिमि चेत् ।
 
@@ -104,7 +103,7 @@ In Uttaramaturai (Mathurā), abounding in orchards fine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — त्रिलोकी में विद्यमान जनों की रक्षा को निमित्त बनाकर आने वाले भगवान् कृष्ण के दर्शन की ही अपेक्षा रखने वाले मेरे विषय में वे क्या करेंगे ? यह विचार, श्रीसूरि इस गाथा से व्यक्त कर रहे हैं ।
 
@@ -170,5 +169,91 @@ In Uttaramaturai (Mathurā), abounding in orchards fine.
 The Āḻvār is now revolving within his mind, what the Lord of wondrous deeds and auspicious traits, who, during His incarnation as Kṛṣṇa, took birth at Mathurā (in Uttara Pradesh) might be intending to do with him. Let alone what He did for the Pāṇḍavas, as against the Kauravas, how indeed does He mingle with Garuḍa, who (as Āḷavantār puts it, in Śloka 41 of his Stotra Ratna) is said to fulfil several rolas, as servant, friend, vehicle (carrier), seat, banner, canopy and fan! Does the Lord really take all this service from Garuḍa or does He keep him also at a distance, as is the case with the Āḻvār? If the Lord so wills, He could come down to the Āḻvār, mounted on Garuḍa. Perhaps, even Garuḍa is not pressed into service, by the Lord, these days! And then, the discus could have jolly well been commissioned by the Lord, to cut out all those impediments, which operate as a bar to the Āḻvār’s union with Him and yet, if He has not done so, that only means. His relationship with the discus is no better than that which subsists between Him and the Āḻvār.
 
 The Āḻvār is now left a-guessing what precisely the Lord’s intentions might be, with regard to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “krishNa who has amazing qualities, mercifully descended to SrI mathurA to eliminate the sufferings of everyone fully; what is such krishNa mercifully thinking to do for me who is suffering after desiring to see him?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“min – having radiance as ornament  
+Azhi – thiruvAzhi (divine chakra)  
+padaiyAy – Oh one who is having as weapon!  
+ERum – as vehicle  
+iru – huge  
+siRai – having wings  
+puL adhuvE – periya thiruvadi (garudAzhwAr) himself  
+kodi A – as flag  
+uyarththAnE – one who hoisted!  
+idhuvO – is this  
+poruththam – befitting (even with them)?”  
+enRu enRu – saying repeatedly in this manner  
+Engi – sobbing  
+azhudhakkAl – while crying  
+i – this  
+mA gyAlam – the vast earth’s  
+poRai – burden  
+thIppAn – to eliminate  
+madhu – honey  
+vAr – flowing  
+sOlai – having garden  
+uththara madhurai – in vadamadhurai (SrI mathurA of the north)  
+piRandha – descended manifesting his sarvESvarathva (supremacy)  
+mAyan – amazing personality
+
+(is he thinking to arrive here to stop my tears? is he thinking I will just keep crying?)  
+edhuvEyAga – in what way  
+karudhum – is he mercifully thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As I am saying repeatedly “Oh one who is having divine chakra which has radiance as its ornament, as a weapon! Oh one who hoisted periya thiruvadi, who is your vehicle with huge wings, as your flag! Is this befitting?” and while sobbing and crying, emperumAn, the amazing personality, descended into SrI mathurA which is having garden with flowing honey, to eliminate the burden of the vast earth. In what way is emperumAn mercifully thinking?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idhuvO poruththam* – AzhwAr seeing that emperumAn has still not showed up even after calling out in this manner, rolls his eyes and again says “*idhuvO poruththam*” (is this befitting your nature?)
+- *min Azhip padaiyAy* – Oh one who is having the divine chakra which destroys the enemies of the devotees and which resembles lightning in a cloud! Could you not eliminate my hurdles using that divine chakra?
+- *ERum …* – Oh one who hoisted on his own vehicle, the garuda bird which has rising wings as his flag! Is he not the one who engages his devotees in all types of services?
+- *enRu enRu Engi azhudhakkAl* – if I keep sobbing and crying throughout this pAsuram
+- *edhuvEyAgak karudhum kol* -Is he thinking to present himself for this crying out? Or is he thinking that I will keep crying out? Alternative explanation – How is his divine heart feeling hurt for this crying out?
+- *immA gyAlam poRai thIrppAn* – To eliminate the burden of this vast earth.
+- *madhu vAr sOlai* – Having garden which has flowing honey.
+- *uththara madhurai* – Oh one who took birth amidst the enemies such as kamsa et al in SrI mathurA of the north! Oh one who remained in the womb and took birth as said in SrI rAmAyaNam bAla kANdam 18.10 “*thathaScha dhvAdhaSE mAsE*” (subsequently, on the twelfth month of chaithra, SrI rAma took birth) instead of AvirbhAvam (appearing spontaneously)! AzhwAr is saying – emperumAn has the nature of descending as one amongst the humans to eliminate the enemies of his devotees having *bhUbhAra nirasanam* (eliminating the burden of the earth) as the reason. What is such emperumAn thinking for my crying out?
+</details>
 </details>
 </details>

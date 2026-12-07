@@ -1,7 +1,6 @@
 +++
 title = "०२ वेण्डिच्चॆन्रॊन्रुपॆरुगिर्पारिल् ऎन्नुडैत्तोळियर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७५ - ०२</summary>
 
 वेण्डिच्चॆन्रॊन्रुपॆरुगिर्पारिल् ऎन्नुडैत्तोळियर् नुङ्गळ्केलुम्  
@@ -14,7 +13,7 @@ title = "०२ वेण्डिच्चॆन्रॊन्रुपॆर�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आशास्य गत्वैकं लभमानासु मदीय-सखीनां युष्माकम् अपि, इदानीम् एतत्-कथन-प्रकारं हन्त न पश्यामि दुःखिताहम् । दर्शन-योग्यतामरस-नयनं चोरं दिविषन्-नायकम् अस्मत्-स्वामिनं पश्यामि चेत्, [[समूहीभूताञ्शं खान्|समूही-भूताञ् शङ्खान्]] [[पूतिं|पूर्तिं]] च जिघृक्षुः कति-कालम् आर्ता भवामि ॥ २ ॥
 </details>
@@ -36,7 +35,7 @@ How long can I suffer like this?”
 आऴ्वाररु इन्नू नायकी भावदल्लिये इद्दु, सखियरॊडनॆ तन्न विरहवन्नु तोडिकॊळ्ळु त्तारॆ. “नोडुत्तले इरबेकॆन्नुवष्टु चलुवनाद तावरॆयन्था कण्णुळ्ळ नन्नस्वामियु ऎल्लर कण्णुगळ न्नू तन्नॆडॆगे इरुवन्तॆआकर्षिसि अपहरिसिरुवनु. अवनबळि होगि अवनिन्द तमगॆ बेकादुदन्नॆल्ल पडॆयबल्लन्तहवरिगॆ नीवॆल्ल नायकियन्तिरुविरि. नन्नसखियरे\! निम्मॊडनॆ बहुकालदिन्द हेळि कॊळ्ळबेकाद व्यथॆयॊन्दन्नु हेळलागदे दुःखपडुत्तिद्देनॆ. अदन्नु हेळुव रीतियू ननगॆ काण दागिदॆ. नन्नस्वामिये नित्यसूरिगळ नायकनु. अवनन्नु कण्डॊडनॆ स्त्री सहजवाद लज्जॆयू नन्नन्नु बिट्टुहोयितु. अवन विरहदिन्द सॊरगिदमेलॆ नन्न कैयल्लिद्द बळॆयू ऎल्लिबित्तो अथवा अवनिरुवल्लिगे हॊरटुहोयितो एनो? अमगळन्नू स्त्री सहजवाद स्वभाववन्नू मत्तॆ पडॆ यलु नानु ऎष्टुकालदिन्द कायुत्तिद्देनॆ. सखियरे\! अय्यो\! निमगिदन्नु हेगॆहेळलि? ऎन्दु आऴ्वाररु गोळिडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गत्वापेक्ष्यैक-लब्धि-क्षम-जन-रहिता ! मे वयस्यास् तु वो ऽपि
 प्रेक्षे नाद्येदम् उक्तेस् सरणिम् अहह ! हा ! तीव्र-शोकाहम् ईक्षे ।
@@ -90,13 +89,13 @@ My bangles and modesty and for this I am since long trying hard.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "एवम् अप्य् अन्तरङ्गाणाम् अस्माकं दुःखे वक्तुम् अयोग्यम् अस्ति किम् ?" "वदेत्य्" उक्ता, दुःखानुभव-प्रयुक्तम् आधिक्येन युष्माकं वक्तव्यं शब्दं न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P225]]
 आशास्य गत्वैकं लभमानासु - मम पार्श्वे आगत्यैकम् अपेक्ष्य लभमानासु मुख्य-सम्बन्धवतीनां सखीनां युष्माकम् अपि । मदीय-सखीनाम् - प्राण-सखीनाम् । गत्वेत्य् अस्य - आगत्येत्य् अर्थः । यद्वा, पद-भङ्गं कृत्वा, "आशास्य गत्वैकम् अलभमानासु" - इति तस्माद् एकम् अपेक्ष्य गतास्व् एकम् अपेक्षितं लब्धवत्यो न सन्ति ; "सकल-फल-प्रदो हि विष्णुः" (वि॰ पु॰ ५.१८.३०), "अपेक्षितं सर्वं देयात्" इति स्थल-मुक्ति-मात्रम् एवेत्य् एको द्रविडो निरूढवान् । इदानीम् - पूर्वं सर्वदोक्तवत्य् अपीदानीं वक्तव्यम् एकं न पश्यामि । एतत् - सर्वेष्व् अपि [[शब्द प्रयोज्य|शब्दं प्रयुज्य]] वदन्त्य् अपि एतद्-अभिधानस्य शब्दं न पश्यामि । कथन-प्रकारम् - मनसि विषम् इव व्याप्नोति शब्दं प्रयुज्य वक्तव्यं नास्ति । हन्त न पश्यामि - मम वर्तमानां दशां युष्माकम् उक्त्वा सङ्कोच्य धारणार्थम्, पृच्छन्तीभ्यो युष्मभ्यं ममावश्यकत्वेऽपि शब्दं न पश्यामि । "प्रलापैर् एव धार्यते"[^2_2_2] । दुःखिताहम् - मम दुःखायासतीनां[^2_2_3] "वद, वदे"ति मां व्याकुलयन्तीनां युष्माकम् अनुपयुक्ता, दुःखम् अनुभवन्त्य् अहम् । दर्शन-योग्यतामरस-नयनम् - द्रष्टुं योग्याभ्यां नयनाभ्यां युक्तम् । सदा दर्शन-योग्ये नयने । विकास-कान्ति-शैत्य-गन्धैः पङ्कज-सदृशे भवतः । चोरम् - दृष्ट्या स्वस्य [[धूत्यक्षमतामाविष्कृत्य,|धूत्यक्षमताम् आविष्कृत्य,]] ममात्मात्मीयान्य् अपहृतवन्तम् । दिविषन्-नायकम् अस्मत्-स्वामिनम् - नित्यसूरीन् इव माम् अनन्यार्हं कृतवन्तम् । एकया [[विभूत्याग्नुभावितं|विभूत्यानुभावितं]] किल भो ! माम् एकाम् अन्व् अभावयत् । पश्यामि चेत् — दर्शनं प्राप्नुयां चेत् । समूही-भूताञ् शङ्खान् - एको दक्षिणावर्तो यत्र तिष्ठेत् तत्र सहस्रं शङ्खाः[^2_2_4] आगच्छेयुः । दक्षिणावर्त-सुदर्शनवान् वेङ्कट-वेदी किल । पूर्तिं च - सङ्कोचं च । जिघृक्षुः — स्वीकारार्थम् । स्वस्य पार्श्वे यद्यद् न तिष्ठति तत् सर्वं तत्र प्रविशेद् इति तिष्ठेत् । अस्या हस्त-मूलं तत्र[^2_2_5] किल । अयम् तव निश्चयश् चेत् कालेऽतिक्रान्ते त्वम् एव निर्वार्तिष्यसे । अस्माकं वार्तया निवृत्तेत्य् एतद् अनुचितं किम् ? श्रान्ता सती [[निर्वातष्यसे|निर्वर्तिष्यसे]] । कति-कालम् आर्ता भवामि - एतद्-अभिधानेन भ्रमे उत्पादिते शृणुयां किम् ? एतद्-आशया सह कियान् कालो व्यतीत आर्ता वर्ते ॥ २ ॥
@@ -109,7 +108,7 @@ My bangles and modesty and for this I am since long trying hard.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हम अन्तरङ्गजनों के प्रति भी, दुःख में बताने के अयोग्य कुछ बात हैं क्या ? इस प्रकार सखियों के पूछने पर नायिका कहती है कि - दुःखानुभव से उत्पन्न थकान की अधिकता के कारण मैं बताने में असमर्थ हूँ; यह विषय, इस गाथा में वर्णन किया जा रहा है ।
 
@@ -182,5 +181,116 @@ ed
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Ever since the Lord withdrew Himself from the Nāyakī’s vision, she has been without her bangles which slid down her wrists, and the innate sense of modesty, characteristic of women under restraint. It is only when she gets the vision back again, she can hope to get back her lost possessions. It is a pity, she is still in a state of longing, with fulfilment nowhere in sight.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki‘s friends ask her “Is your suffering not to be shared even with us who are very close to you?” and she responds “I don’t know how to tell you due to my excessive sorrow”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “How long have I been suffering to get back the bangles etc which were taken away by him who is having enjoyable form? I don’t know how to tell this even to you”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+senRu – going (towards him)  
+onRu – something  
+vENdi – prayed  
+peRugiRpAril – those who want to get  
+ennudai – those who are greater than I  
+thOzhiyar – friends  
+nungatkElum – for you too  
+INdu – here  
+idhu – the reason for this exhausted state  
+idarAttiyEn – filled with sorrow  
+nAn – I
+
+(while I should tell you and feel relieved)  
+uraikkum padiyai – way to tell  
+andhO – alas!  
+kANginRilEn – I am not seeing;
+
+(the sorrow is)  
+kAN – to see (always)  
+thagu – fitting  
+thAmarai – like a lotus (having expansive form, freshness, coolness, fragrance)  
+kaNNan – having eyes  
+kaLvan – being mischievous (who captured me fully by showing his obedience through his glance)
+
+(with this beauty in his eyes)  
+viNNavar – all of the nithyasUris (eternal residents of paramapadham)  
+kOn – one who torments
+
+(similarly)  
+nangaL – me too  
+kOnai – one who engaged  
+kaNdAl – while seeing  
+INdiya – (from me) went there  
+sangum – my striped bangles  
+niRaivum – my complete femininity  
+koLvAn – to retrieve  
+eththanai – how long  
+kAlam – time  
+iLaikkinREn – becoming weak and anguishing
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Alas! I am filled with sorrow here and am not seeing the way to tell the reason for my exhausted state to you too who are my friends who are greater than I am in going to emperumAn and praying to get \[what you need\]; he is having lotus like eyes which are fit to be seen, is mischievous, torments all of the nithyasUris and who engaged me too; I am becoming weak and anguished thinking about “how long will it take to retrieve my striped bangles and complete femininity which went to him?” when I see him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vENdich chenRu onRu peRugiRpAril …* – Even to you, my friends who are primary among those who pray and receive from me.
+- *ennudaith thOzhiyar* – best friends. senRu indicates vandhu (arriving at my location).
+
+Alternatively, splitting the word \[as “*perugiRpAr il*“\]
+
+- *vENdich chenRu onRu peRugiRpAril –* There is no one who went and got anything by praying to emperumAn; mAngalya sthavam “*sakala pala pradhOhi vishNu:*” (Isn’t vishNu the one who grants all wishes), a thamizh scholar said “That ‘he will give everything’ is only for words sake \[and not truth\]”*  *
+- *INdu* – Now. Though I have shared with you previously, now I am not seeing what to tell you.
+- *idhu* – Though I am able to speak about everything else, I am unable to speak about “this” (sorrow).
+- *uraikkum padiyai* – It is spread in the heart like how poison spreads everywhere; yet I am unable to express it in words.
+- *andhO kANginRilEn* – More than you, I desire to share my emotions to you to relieve myself, yet, I am unable to find the words. uththara rAmAyaNam “*pralAbhairEva dhAryathE*” (sustaining by sharing the grief).
+- *idarAttiyEn nAn* – I who am suffering. Neither for my sorrow nor for you who insist “tell us, tell us”, \[for\] I who am suffering.
+- *kAN thagu thAmaraik kaNNan* – One who has the eyes which are fit to be seen. The eyes which are fit to be seen always; due to its \[lotus’\] expansive nature, freshness, coolness and fragrance, they are comparable to a lotus.
+- *kaLvan* – Manifesting his unbearability \[without me\], he who captured myself and my belongings.
+- *viNNavar kOn nangaL kOnai* – One who enslaved me similar to nithyasUris.  He tormented me the way he tormented the whole spiritual realm.
+- *kaNdAl* – If we get to see him.
+- *INdiya sangum* – The well-rounded bangles. Among thousand conches, one valamburi (curled towards right side) conch will reach there \[emperumAn‘s hand\]. periya thirumozhi “*valamburi Azhiyan vEngada vEdhiyan*” (SrI vEnkatESa, who is present in thiruvEngadam, who is known from vEdhams and who has conch curled towards right).
+- *niRaivum* – obedience too.
+- *koLvAn* – To have. parAnguSa nAyaki thinks emperumAn is the refuge for anything which does not stay with her. Her wealth is in him only.
+
+When asked “Is this how brave you are? Would you not give up and retract yourself after a while?” she says
+
+- *eththanai kAlam iLaikkinREnE* – Will I be convinced by your words? How long can I remain with this desire and become weak?
+</details>
 </details>
 </details>

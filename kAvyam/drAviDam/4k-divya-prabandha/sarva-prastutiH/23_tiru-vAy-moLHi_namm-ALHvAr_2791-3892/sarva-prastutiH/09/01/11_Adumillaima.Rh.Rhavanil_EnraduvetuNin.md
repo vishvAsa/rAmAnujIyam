@@ -1,7 +1,6 @@
 +++
 title = "११ आदुमिल्लैमऱ्ऱवनिल् ऎन्रदुवेतुणिन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८३ - ११</summary>
 
 आदुमिल्लैमऱ्ऱवनिल् ऎन्रदुवेतुणिन्दु  
@@ -14,7 +13,7 @@ title = "११ आदुमिल्लैमऱ्ऱवनिल् ऎन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किमपि नास्त्य् अन्यत् तस्माद् इति तद् एव निश्चित्य, मालाश्रित-भुजं कृष्णं कुरुकापुरी-शठकोपेनोक्ते। दोष-रहितोज्ज्वल-द्राविडानाम् एतस्मिन् [[सहस्र|सहस्रे]] एतद्-दशकम् अभ्यसितुं शक्ता उपकारका अस्माभिर् दासवन्तः प्राग् एव ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will be like our esteemed ancestors.
 कृष्णनन्नुळिदु बेरॆ यामदूइल्ल, चेतनरू, अवरिगॆ सेरिद ऎल्लवू अवनिगे दासरु किङ्क ररु ऎन्दु अरितु, तीर्मान माडि हूविन मालॆगळन्नु धरिसिद तोळुगळुळ्ळ कृष्णनन्नु कुरितु, कुरुहूरिनल्लिरुव शटगोपनु हाडिद, ऒन्दूतप्पिल्लद अर्थगर्भितवाद अनेक ऒळ्ळॆय विषयगळ न्नॊळगॊण्ड, ई हत्तुपद्यगळन्नु अर्थानुसन्धानदॊन्दिगॆ हाडि, स्तोत्रमाडबल्लवरु, इमगळन्नु हाडुमदक्कॆ तक्कुदाद शरीरवन्नु हॊन्दिद कालक्कॆ मुञ्चिनिन्दलू नम्मन्नु किङ्करन्नागि, दासर न्नागि माडिकॊण्डु, नम्मन्नु स्वीकरिसिदवरु. आद्दरिन्द नावॆल्लरू अवरिगॆ दासरु, अवर दास्यक्कॆ ऒळपट्टवरे, शेषभूतरे ऎम्बुदु ई हत्तुपद्यगळ फलश्रुति. कृष्णने दैववॆन्दु नम्बिदवरु. अवन भक्तरिगू दासरे ऎम्बुदेसत्य.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 आपद्-बन्धुत्व-कीर्त्या दृढ-मति-जननाद् दैत्य-नाशाय भूमौ
@@ -99,19 +98,19 @@ Are unto him and others of his ilk Masters, since long back.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, "अध्येष्यते च य इमम्" (गी॰ १८.७०) इत्य् आरभ्य यथा तेनोक्तं तथा, एतद्-दशकम् अभ्यस्यन्तो मम प्रियकरा इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 किमपि नास्त्य् अन्यत् तस्माद् इति तद् एव निश्चित्य — तं विनाऽन्यौ प्राप्य-प्रापकौ न स्त इत्य् अध्यवस्य। अस्यैवम् इमं व्यवसायम् अदात् कः? इति चेत्, अन्यो ऽस्ति किम्? तस्य भुजा भुज-माला च किल। मालेत्यादि — तस्य सौन्दर्यम् इमम् एवम् अध्यवसायवन्तम् अकरोत्। दोष-रहित — कथान्तर-प्रस्ताव-राहित्यम् इत्य् अर्थः। उज्ज्वल-द्राविडानाम् — अन्त-स्थितस्यार्थस्य कार्त्स्न्येन प्रकाशन-सामर्थ्यम्। निर्दोषाणां बहुगुणानाम् इति वा। अभ्यसितुं शक्ता उपकारकाः — एतद्-दशकाभ्यासे समर्था उपकारकाः। संसारस्य निहीनत्वम्, ईश्वरस्य प्राप्य-प्रापक-भावश् च किलास्मिन् दशके प्रतिपाद्येते; एतद्-अभ्यासे सति, दुष्टं [[मार्ग|मार्गं]] परिहृत्य समीचीन-मार्गेण गन्तुं प्रारभेरन्। एतद्-उपरि अस्योपकारो नास्ति किलैतैः कर्तव्यः। अस्माभिर् दासवन्तः प्राग् एव — एकस्मिन् जन्मन्य् एतद्-अभ्यासानुगुणाधिकारवन्तो भवेयुश् चेत्, तेऽस्माकं प्राग् एव नाथ-भूताः। "अध्येष्यते च" इत्य् उक्त-प्रकारेण [[एततद|एतद्-]]अधिकारानुगुण-योग्यता-वज्-जन्मारभ्य अस्माकं नाथाः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आद्ये चकार नवमे शतके
@@ -127,7 +126,7 @@ Are unto him and others of his ilk Masters, since long back.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, 'हम दोनों के धर्मयुक्त इस सम्बाद का जो अभ्यास करेगा' यहाँ से आरम्भ करके भगवद्गीता में भगवान् ने जैसा कहा, वैसे ही इस दशक के अभ्यास करने वाले भी मेरे प्रीति के विषय बनेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -209,5 +208,86 @@ Are unto him and others of his ilk Masters, since long back.
 \(ii\) It is the Āḻvār’s firm faith in the Supreme Lord, as the ‘Means’ and the ‘End’, that manifested itself as this d cad, where he declares that Lord Kṛṣṇa is all. This robust faith in Him was, in turn, induced by the Lord’s exquisite Form, His sinewy shoulders sporting the lovely tuḷaci garland.
 
 \(iii\) The impeccability of this hymnal has already been stressed upon, in several places. Unlike Rāmāyaṇa and Mahābhārata, which introduce several extraneous matters as well, Tiruvāymoḻi dwells exclusively on the Supreme Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who practice this decad are dear to me” as emperumAn said in SrI bhagavath gIthA 18.70 starting with “*adhyEshyathE cha ya imam*” (One who recites the SAsthram which was a conversation about the means for liberation between the two of us, has worshipped me with the gyAna yagya; this is my opinion).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanil – other than him  
+maRRu – any other  
+Adhum – an entity who is prApya (goal) or prApaka (means)  
+illai – not there;  
+enRadhuvE – only this  
+thuNindhu – faithfully  
+thAdhusEr – decorated with garland  
+thOL – having divine shoulders and being perfectly enjoyable due to that  
+kaNNanai – krishNa who is obedient towards his devotees  
+kurugUrch chatakOpan – AzhwAr  
+sonna – mercifully spoken  
+thIdhu – defect in poem or its meanings  
+ilAdha – not having  
+oN – having many good qualities  
+thamizhgaL – in dhrAmida (thamizh)  
+ivai AyiraththuL – among the thousand pAsurams  
+ip paththum – this decad  
+Odha valla – able to recite  
+pirAkkaL – benefactors  
+paNdE – starting with the time of accepting body to recite these pAsurams  
+nammai – for us  
+AL udaiyArgaL – lords.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With faith in “There is no other entity who is prApya (goal) or prApaka (means) other than emperumAn“, AzhwAr mercifully spoke this decad among the thosand thamizh pAsurams which are not having any defect in poem or its meanings and are having many good qualities, on krishNa whose divine shoulders are decorated with garland and are perfectly enjoyable due to that and who is obedient towards his devotees; those benefactors who are able to recite this decad are the lords for us starting with the time of accepting body to recite these pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Adhum illai maRRu avanil enRu adhuvE thuNindhu* – Being faithful that there is no prApyam and prApakam other than emperumAn.
+
+When asked “Who gave such faith to AzhwAr?”, AzhwAr says “Could that be anything other than his divine shoulders and the garland which decorates them?”
+
+- *thAdhu sEr …* – It is his beauty which made AzhwAr become firmly faithful.
+- *thIdhu ilAdha …* – Being without any discussion other than the actual subject matter.
+- *oN thamizhgaL* – The poems which fully reveal the underlying meanings. Also expalined as being without any fault and with many good qualities.
+- *Odha valla pirAkkaL* – Those benefactors who can recite/practice this decad. The inferior nature of this samsAram and ISvara being prApya and prApaka are explained in this decad; by meditating upon these, one will give up bad path and start pursuing the good path. They cannot do any greater favour than this for AzhwAr.
+- *nammai AL udaiyArgaL paNdE* – Even if they become qualified to recite this in a particular birth, they will be our lord from previous times. \[Alternative explanation\] As said in SrI bhagavath gIthA 18.70 “*adhyEshyathE*” (recites), from the time one becomes qualified to recite this decad, he will be my lord.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ शूळल्गळ् शिन्दिन्तिक्किल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०१ - ०५</summary>
 
 शूळल्गळ् शिन्दिन्तिक्किल् मायन्कळलन्रिच्चूळ्वरो?  
@@ -14,7 +13,7 @@ title = "०५ शूळल्गळ् शिन्दिन्तिक्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उपायेषु चिन्त्यमानेषु मायिनश् चरणौ विना [[विनाऽश्रयेयः|ऽश्रयेयुः]] किम् ?, अगाधे महाजले मग्नां भूमिम् । अधः पतनं यथा न स्यात् तथा स्वस्मिन्न् एक-दंष्ट्राग्रे स्वयं दधत्, वराह-श्री-रूपवत्तया भवनं श्रुत्वा विचार्य च ॥ ५ ॥
 </details>
@@ -34,7 +33,7 @@ will he worship any god but the feet of the ankleted Māyan?
 ईग मत्तॆ वराहावतारवन्ने आऴ्वाररु नॆनॆयुत्तारॆ, अदॊन्दु अद्भुतवाद अवतारवे सरि. “हिरण्याक्षन उपटळदिन्द भूदेवि समुद्रदाळदल्लि मुळुगि, हुदुगि होगिद्दाळॆ, दु-ख पडुत्तिद्दाळॆ, तन्न अवस्थॆयन्नु कण्डु, स्वामियु हन्दिय रूपवन्नु ताळि, स्वल्पवू तडमाडदे, तन्न कोरॆहल्लिनिन्द अवळन्नु आ जलकाशिय आळदिन्द मेलॆत्तिद अवळिगॆ कॊञ्चवू नोवागदन्तॆ जाग्रतॆवहिसि, ऎरडू कोरॆ दाडॆगळ नडुवॆ इरिसिकॊण्ड. ई वृत्तान्तवन्नु केळि अरितु, अनुभविसुव ज्ञानी भक्तरु ताम ई संसारदिन्द बिडुगडॆ हॊन्दि भगवन्तनन्नु सेरुव बगॆयन्नु चिन्तिसुत्तिरुवाग, “वराहस्वामिय अडिदावरॆगळन्नु बिट्टु बेरेनन्नादरू चिन्तिसुवरे? खण्डित इल्ल.” ऎन्नुत्तारॆ आऴ्वाररु. संसार बन्ध विमोचनॆगॆ वराहरूपनाद स्वामिय पादगळल्लि शरणुहॊन्दुमदॊन्दे दारि ऎन्दु आऴ्वारर दृड विश्वास. वराह चरमश्लोकवू अदन्ने हेळुत्तदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लाघ्योपाय-विचिन्तने ऽद्भुत-गुणस्याङ्घ्रिं विना यान्ति किं ?
 श्रुत्वाऽगाध-महा-जले वसुमतीं मग्नां विलम्बं विना ।
@@ -85,20 +84,20 @@ As the Great Boar, on His tooth unique, well in tact?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 जगत्-सृष्टि-करणम् एकम् आधिक्यं किम् ? सृष्टं जगत् प्रलयाक्रान्तं महा-वराहो भूत्वोद्धृत्य रक्षितवतो महा-गुणाद् इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 उपायेषु चिन्त्यमानेषु — स्वयं स्वेन सह सम्बन्धं (रा॰ अ॰ ४०.५) [[विनोज्जीवनस्यो चितोपाये|विनोज्जीवनस्योचितोपाये]] विचार्यमाणे । स्वस्वाभिमतसिद्धये उपायेषु विचार्यमाणेषु । मायिनश् चरणौ [[विनाss- श्रयेयुः|विनाऽऽश्रयेयुः]] किम् — रक्ष्यवर्गस्य रक्षण उपस्थिते स्वयं स्वमनादृत्य रक्षत आश्चर्यभूतस्य चरणौ विनाऽऽश्रयेयुः किम्? । अगाधे महाजले मग्नां भूमिम् — अगाधे महत्यधिके जले मग्नां भूमिम् इति वा, महति जले — [[अगावे|अगाधे]] — मग्नां भूमिम् इति वा । मग्नां भूमिम् — अण्डभित्तौ प्रविश्य लग्नां भूमिम् । अधःपतनं यथा न स्यात् तथा — नाशो यथा न [[स्थानथा|स्यात् तथा]] । विद्यमाने द्रवीभूते गते सति, अथ सत्तापि न नश्यत्व् इति विचार्य । स्वस्मिन्न् एकदंष्ट्राग्रे स्वयं दधत् — महापृथिवीं स्वदंष्ट्रायां नीलमणिम् इव दधत् । [[स्वदंष्ट्र कदेशे|स्वदंष्ट्रैकदेशे]] दधत् । उदाराश् चत्वारिंशज्जनानाम् अन्नं दातुं विचार्य शतजनपर्याप्तम् अन्नं यथा पाचयेयुः, तथा रक्ष्यप्रमाणाद् अधिकं भोः! स्वीकृतदंष्ट्रामहत्त्वम् । मुखान्तरेण रक्षणं न कृतं तन्मुखेनोद्धृत्य रक्षणं कृतं किल । स्वयं दधत् — द्रवीभूय गताया भूमेर् अर्थनया [[नं|न]] खलु कृतम् । वराह-[[प्रीरूपवत्तया|रूपवत्तया]] भवनम् — नाशाय स्वीकृतो विग्रहो नीराजनयोग्यः स्थितः । आश्रितरक्षणार्थम् आगत्य स्वमनादृत्य स्थितः, सा स्थितिर् एवातिशयाधायिका भोः! जाता; 'मानशून्यवराहभवनं तेजः' (ब्र॰ सू॰ १.१.१-२) इत्युक्तप्रकारेण । मलिनदेहे जलसम्बन्धरहितम् = सर्वत्र विद्यमानं मालिन्यम् आगत्य [[यत्रकीभवति|यत्रैकीभवति]] तादृशं विग्रहं स्वीकृतवान् । मानशून्यवराहभवनम् = ईश्वरत्वं नानुवर्तते । सजातीया आगत्याप्रायावलोक्य स्वजातीयत्व-विश्वासं यथा कुर्युस् तथाऽन्तर्व्यवधानं विनाऽ[[P103]]तिष्ठेत् । मायामृगम् आघ्राय दृष्ट्वा "राक्षसगन्धो ऽस्ती" ति गताः किल मृगाः । वराहभवन-तेजस्वद्-देवः = अस्य विग्रहस्य अस्वीकारे दुर्लभैस् तेजोभिः सर्वैर् विहीनः स्यात् । नित्यसूरीणां सभायां स्थितस्य तत्रस्थितेश् चाधः करणाद् आगतम् आधिक्यम् । श्रुत्वा विचार्य च — श्रवणमनने कृत्वापि — उपायेषु चिन्त्यमानेषु मायिनश् चरणौ विनाऽऽश्रयेयुः किम्? स्वयं जगत्कारणत्वादिषु गुणेष्व् एकस्यापि च्युतिर् यथा न स्यात् तथा सङ्कल्पेन जगद् असृजद् इति यत् तद् एकम् आधिक्यं किम्? प्रलयाक्रान्तां भूमि, स्वस्य रूपं विहायान्त्यद् रूपं [[स्त्रीकृत्योद्धृतवत|स्वीकृत्योद्धृतवत]] उपकाराद् अस्मात् ।। ५ ।।
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — जगत् सृष्टि करने की अपेक्षा, उत्पन्न इस जगत् को महावराह रूपसे उद्धार कर रक्षा करना महान् गुण है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -160,5 +159,90 @@ As the Great Boar, on His tooth unique, well in tact?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Once we get to know the Lord’s grace galore and ponder over it, the manner in which He created the worlds and later, preserved them from being swept off by the deep waters of the Deluge, does it not behove us to look upon Him as our Sole Refuge? When He forked the Earth out, effortlessly on His long tusk, bent and protruding, it looked like a blue gem, at one end of the tooth. It was indeed the Lord’s extra-ordinary grace that induced Him to assume a Form out of all proportion to the actual needs, like unto a generous host out to feed a bare forty persons, cooking for a hundred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr is meditating upon the great quality of emperumAn who assumed the form of an animal \[boar\] as per the need and saved the earth instead of abandoning it thinking “let me create a new universe like this”,  when the universe, created by him, was consumed by deluge.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the incident of SrI varAha, who is the friend-in-need, who transformed himself to save the earth, beyond recreating the universe after deluge.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+peru – boundless  
+punal than uL – in the ocean \[water\] of deluge  
+Azha – deep at the shell of the universe  
+azhundhiya – submerged  
+gyAlaththai – earth  
+thAzhap padAmal – not to lose its form, due to the delay in time  
+than pAl – a small area in his divine form  
+Or kOttidai – on the tusk
+
+(without my request, out of his own divine desire)  
+koNda – (dug it out and) kept  
+kEzhal – SrI varAha as said in “*kOla varAham*” (beautiful boar)  
+thiru – beautiful  
+uru – form  
+AyiRRu – one who is having  
+kEttum – even after hearing through vEdham, ithihAsa, purANa etc  
+uNarndhum – even after meditating upon  
+sUzhalgaL –  noble paths which will be the means for salvation  
+sindhikkil – when thinking to analyse  
+mAyan – the one with the varAha form, who performs amazing acts (as said in thiruviruththam 99 “*gyAnap pirAnai allAl illai nAn kaNda nalladhuvE*“, helping during the danger of deluge and also the one who uplifts us from the ocean of samsAra)  
+kazhal – divine feet  
+anRi – other than  
+sUzhvarO – will consider as refuge?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn appeared in the beautiful form of SrI varAha as said in “*kOla varAham*“, dug out the earth, not to lose its form due to the delay in time, which went deep down to the shell of the universe, being submerged in the boundless ocean of deluge, with his tusk which is a small area in his divine form and kept it there. Even after hearing about this through vEdham, ithihAsa, purANa etc and even after mediating upon the noble paths which will be the means for salvation, when thinking to analyse, will one consider as refuge anything other than the divine feet of the one with the varAha form, who performs amazing acts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzhalgaL sindhikkil* – When thinking about the means to eliminate self-dependence and to be uplifted. \[Alternative explanation\] When thinking about the means to fulfil one’s desires.
+
+(There are many upAyams (means), but for an adiyAn (servitor), the scope is limited to adi \[his thiruvadigaL – divine feet\])
+
+- *mAyan kazhal anRich chUzhvarO* – When all the entities to be protected are together \[in a helpless state\], emperumAn will ignore about caring for himself and will focus on protecting others. Will they seek as refuge anything other than such emperumAn’s divine feet?
+- *Azhap perum punal than uL azhundhiya gyAlaththai* – Saying “earth being submerged in deep ocean”, “deeply submerged in the vast ocean”.
+- *azhundhiya gyAlaththai* – The earth which went and got stuck to the wall of the universe.
+- *thAzhap padAmal* – not to hit the ocean bed; not to lose its form. After having submerged inside and losing some portions, not desiring to lose the existence itself.
+- *than pAl oru kOttidaith thAn koNda* – One who kept the expansive universe on his tusk like a blue gem; placing the earth in a small area on his tusk. Just as a generous person will cook for hundred persons while desiring to feed only forty persons, the tusk is so great that it is much larger than what is to be protected; instead of protecting through someone else, emperumAn protected the earth himself.
+- *thAn koNda* – It was not done by him as a result of a prayer from the earth which was losing its portions \[done by him on his own desire\].
+- *kEzhal thiru uru AyiRRu* – The form emperumAn assumed to cause disrepute to himself, became so beautiful that one has to ward-off evil eyes. As emperumAn cares less for his appearance for the protection of his devotees, that itself gives him more radiance; as said in nAchchiyAr thirumozhi 11.8 “*mAnam ilAp panRiyAm thEsu*” (radiance due to his assuming the form of a humble pig). “*mAsudambil nIr vArA*” (muddy water dripping from his dirty form) – assuming a form, where all the dirt is on his body. “*mAnam ilAp panRiyAm”* – his supremacy is not even visible slightly. emperumAn is having such internal emotions that when other pigs get closer to him, and smell him, they become convinced that “this is one among our herd”. When mArIcha assumed the form of the mystical deer, other deer which smelt it, ran away sensing the demoniac smell. “*panRiyAm thEsudaiya dhEvar*” – Had he not assumed this form, he would have lost all the hard earned radiance/fame. The greatness of lowering himself which is greater than presenting himself for the nithyasUris in paramapadham.
+- *kEttum uNarndhumE* – Will those who analyse the means, by hearing and meditating, surrender unto anything other than the divine feet of mAyan (amazing emperumAn)? In comparison to giving up his own divine form and assuming a lowly form, to save the earth which was consumed by deluge, is the act of creating the universe with his divine vow, without minimising any of his qualities such as being the cause of the universe etc, a match?
+</details>
 </details>
 </details>

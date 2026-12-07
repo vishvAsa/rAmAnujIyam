@@ -1,7 +1,6 @@
 +++
 title = "+सर्व-प्रस्तुतिः"
 +++
-
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
 
 Known source gaps (omitted, not errors): 5 phala verses absent from Garani source (DP 2812, 2937, 2940, 2961, 3047); Hart missing for 3534/35, 3598, 3758 (+8 in 01–06 range); UV-synonym missing for DP_3302; ~298 verses (mostly Nirmala Sharma's 07–10 portion) have translation-only commentary, so no distinct विस्तारः block — all text preserved in गद्यानुवादः. One 7-2 dashaka intro kept as file-top preamble (as in 01/01).
@@ -9,7 +8,18 @@ Known source gaps (omitted, not errors): 5 phala verses absent from Garani sourc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रस्तावना)</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (प्रस्तावना) (यान्त्रिक-पाठः)</summary>
+
+श्रीमद्-वेङ्कट-शेषार्य-महा-देशिक-विरचिता ॥  
+सङ्गति-मणि-माला ॥  
+
+श्रीमच्-छठारेश् चरम-प्रबन्ध--  
+गाथा-सहस्रे दशकं **प्रतीष्टा** ।  
+**सु-सङ्गतत्वावह**-चित्र-पद्य-  
+[[शताभिरंया|शताभि-रम्या]] मणि-मालिकेयम् ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रस्तावना) (यान्त्रिक-पाठः)</summary>
 
 ॥ श्रीमते लक्ष्मी-हय-वदन-पर-ब्रह्मणे नमः ॥  
 ॥ श्रीमते वकुल-भूषण-महा-गुरवे नमः ॥  
@@ -62,220 +72,488 @@ Known source gaps (omitted, not errors): 5 phala verses absent from Garani sourc
 ( इति प्रस्तावना )
 </details>
 
-<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-सारः</summary>
-
-सेवा-योग्योऽतिभोग्यः शुभ-सु-भग-तनुः, सर्व-भोग्यातिशायी  
-श्रेयस्--तद्-धेतु-दाता प्रपदन-सुलभो ऽनिष्ट-विध्वंस-शीलः ।  
-भक्त-च्छन्दानुवर्ती निरुपधिक-सुहृत्, सत्-पदव्यां सहायः  
-श्रीमान् सर्वोचितायाम् उपनिषदि **मिषत्य्** एष गाथा-शतैर् नः ॥ 1
-
-आद्ये पश्यन्न् उपायं, प्रभुम् इह परम-प्राप्य-भूतं द्वितीये,  
-कल्याणोदार-मूर्तेर् द्वितयम् इदम् इति **प्रेक्षमाणस्** तृतीये ।  
-ऐश्वर्यादेश् चतुर्थे, विष-मधु-तुलया+++(=??)+++ ऽनन्य-भोग्यत्वम् **इच्छन्**  
-षड्भिः स्वां पञ्चमाद्यैर् अनितर-गतिताम् **आचचक्षे** मुनीन्द्रः ॥ 2
-
-परं निर्वैषम्यं सुलभम् अपराध-प्रसहनं  
-सुशीलं स्व्-आराधं स-रस-भजनं स्व्-आर्जवगुणम् ।  
-सुसात्म्य-स्वानन्द-प्रदम् अन्-अघ-विश्राणन-परं  
-मुकुन्दं **निध्यायन्** मुनिर् अधिजगावाद्यशतके ॥ (1) 3
-
-द्विकाभ्यां द्व्यष्टाङ्घ्रिर्दुरधिगमनीतिस्थपुटिता  
-यदन्त्या मीमांसा श्रुतिशिखरतत्त्वं व्यवृणुत ।  
-तदादौ गाथाभिर् मुनिरधिकविंशाभिरिह नः  
-कृती सारग्राहं व्यतरदिह सङ्गृह्य कृपया ॥ 4
-
-परत्वाद्यैरित्थं परिचरणसक्तो गुणगणैः  
-प्रभुं सेवायोग्यं प्रथमशतके वीक्ष्य वरदम् ।  
-तमेव स्वात्यर्थप्रियमथ च भोक्तुं व्यवसितो  
-वरेण्यत्वं तस्य प्रथमवरणीयं प्रथयति ॥ 5
-
-द्वितीयेऽतिक्लेशक्षणविरहमुत्तुङ्गललितं  
-मिलत्सर्वास्वादं व्यसनशमनं स्वाप्तिमुदितम् ।  
-स्ववैमुख्यत्रस्तं स्वजनसुहृदं मुक्तिरसदं  
-स्वकैङ्कर्योद्देश्यं सुभगसविधस्थं निरदिशत् ॥ (2) 6
-
-उपायत्वैकान्तं प्रथममिह सेव्यत्वमुदितं  
-ततश्च प्राप्यत्वौपयिकमतिभोग्यत्वमवदत् ।  
-द्वयं तत्स्वासाधारणतनुविशिष्टस्य गणयन्  
-तृतीये विश्वेशं शुभसुभगरूपं कथयति ॥ 7
-
-अनीदृक्सौन्दर्यं तनुविहितसर्गादिसुभगं  
-स्वसेवार्थाकारं प्रगुणवपुषं मोहनतनुम् ।  
-अपश्यल्लभ्यार्चाविभवमतिदास्यावहतनुं  
-सदादृश्यं स्तुत्याकृतिमघविरुद्धाकृतिमिह ॥ (3) 8
-
-श्रियः कान्तोऽनन्तः शुभतनुवुशिष्टः फलमसौ  
-फलावाप्तेर्हेतुः स्वयमिति च निर्धार्य शतकैः ।  
-इदानीं बुद्धिस्थक्रमत इह युक्त्या मुनिवरः  
-फलत्वं तस्यैव द्रढयति तदन्येषु विमुखः ॥ 9
-
-स्थिरैश्वर्यं तुर्ये सहजबहुभोग्यं निरविशन्  
-मिथः श्लिष्टं क्लेशावहसहिततुल्यं निजजनम् ।  
-कृतार्थीकुर्वन्तं प्रणयिभिषजं सद्बहुगुणं  
-स्वहेयस्वोपेक्ष्यं स्वमतफलमुच्चैः स्ववगतम् ॥ (4) 10
-
-उपायत्वं यत्तत् प्रथमशतकेऽभाव्यत विभोर्  
-अनन्योपायस्तद् द्रढयति परं पञ्चममुखैः ।  
-निरीहस्तत्रादौ निरवधिक निर्हेतुकदया-  
-सरित्स्रोतःपद्मं शरणयति नाथस्य चरणम् ॥ 11
-
-दयानिघ्नं भक्तैरघविमथनं प्रेमजनकं  
-जगद्रक्षादीक्षं स्मृतिजुषम् अहम्भावविषयम् ।  
-शरण्यं दीनानां स्वरसकृत दास्याभ्युपगमं  
-प्रचख्यौ तं प्राप्तं प्रशकनकृतं पञ्चमशते ॥ (5) 12
-
-अनाद्यन्तानन्दस्वरसकरुणाकन्दजनितः  
-प्रणेतुर्व्यापारः प्रपदनविपाकार्ह उदितः ।  
-तमाचार्योपज्ञं चिरविरहितस्वात्मघटन-  
-स्फुरच्छक्तिं षष्ठे मुनिरशरणो याति शरणम् ॥ 13
-
-गुरुद्वारोपेयं स्वयमभिगतं वैरिघटकं  
-चरित्रैः कर्षन्तं परविघटनं स्वान्वितहरम् ।  
-निदानं धृत्यादेर् घटकवशभूतिद्वयमगाद्  
-अनर्हद्वैघट्यं त्वविकलशरण्यस्थितिमिह ॥ (6) 14
-
-तदेवं षष्ठान्ते विहितसविशेषप्रपदनः  
-फलालाभात् खिन्नस्त्वरितहृदयः सप्तमशते ।  
-अनिष्टोपन्यासप्रभृतिभिरनिष्टप्रशमने  
-स्वतःसिध्यच्छीलं प्रभुमभिमुखं सम्मुखयति ॥ 15
-
-सहन् शाठ्याशङ्काम् उपशमितगर्हः प्रकटयन्  
-स्वगोप्तृत्वं गुप्तिक्रमम् अखिलजन्तुप्रणयिताम् ।  
-श्रिताक्रन्दच्छेत्ता स्मरणविशदश् चित्रविभवः  
-स्तुतौ युञ्जन् स्तोतृव्यसनजिद् अदर्शि प्रभुरिह ॥ (7) 16
-
-अथानिष्टान् पुंसां स्वयमुपजिहीर्षन्नपि विभुस्  
-तदिच्छां बाह्येषु प्रशमयितुकामः क्रमवशात् ।  
-निजेच्छासंसिद्धत्रिविधचिदचिद्वस्तुविततिः  
-श्रितेच्छावैचित्रीवश इति वदत्यष्टमशते ॥ 17
-
-दिदृक्षायां दृश्यः प्रभुरगणि निस्सङ्गसुलभः  
-स्वविश्लेषैकान्तः श्रितविहितपौष्कल्यविभवः ।  
-अपेक्षासापेक्षः स्ववितरणसज्जः हृदि रतः  
-स्वदास्यं तन्निष्ठां तदवधिमपीह प्रकटयन् ॥ (8) 18
-
-अभीष्टं विश्वस्मिन् विषमफलकाङ्क्षिण्यविषमं  
-प्रयच्छन्तं दृष्ट्वा परमपुरुषार्थैकरसिकः ।  
-निरस्धान्यापेक्षो निखिलजगदीशस्य नवमे  
-निदानं सिद्धीनां निरुपधि सुहृत्त्वं गणयति ॥ 19
-
-अभाव्येको बन्धुश् चिरकृतदयः शीलजलधिः  
-स्वसम्बन्धाद् गोप्ता स्वगुणगरिमस्मारणपरः ।  
-अशक्यो विस्मर्तुं घटकमुखविस्रम्भविषयः  
-सुमज्जानिः सिद्ध्युन्मुखसमय इच्छन्नवसरम् ॥ (9) 20
-
-उदन्तैरित्येवं निरुपधिकसौहार्दपिशुनैर्  
-उदन्यामुद्वेलामुपजनितवन्तं निजपदे ।  
-त्रिवर्गातिक्रान्तस्थिरनगरघण्टापथगतेः  
-सहायीकुर्वाणश् चरमशतके विन्दति मुनिः ॥ 21
-
-गतिं व्यध्वक्लेशच्छिदमपदशङ्कास्पदरसं  
-भजद्भिः सुप्रापं विविधभजनप्रक्रियमिह ।  
-फले तीव्रोद्योगं स्वविषयकृतात्यादरमगाद्  
-यदृच्छातुष्टं सत्सरणिमपुनर्जन्मसयुजम् ॥ (10) 22
-
-परं प्राप्यं पश्यन्परिचरणहेतुं विगणयन्  
-परिष्कुर्वन्नाज्ञामनितरशरण्यः शरणयन् ।  
-अनिष्टप्रध्वंसप्रभृतिषु निदानं च कथयन्  
-मुहुर्देवं लक्ष्म्यासहितमिह भेजे मुनिवरः ॥ 23
-
-पुरा शोकः श्लोकोऽभवदिति नयादित्युपनिषन्  
-मुनेः पुण्यश्लोकादजनि परभक्तैः परिणतिः ।  
-व्यपोह्य स्वं भावं परिचरणसन्तानकलिकाम्  
-अपीक्षद्योगी यस्तमनुमतनुकारुण्यविवशः ॥ 24
-
-सतामित्थं सारं द्रमिडनिगमस्यान्वकथयद्  
-बहूनां विद्यानां बहुमतिपदं वेङ्कटपतिः ।  
-दिशासौधश्रेणी दृढघटितजैत्रध्वजपटी  
-परामर्शभ्रश्यत्प्रतिमतनिराबाधनिगमः ॥ 25
-
-मनुव्यासप्राचेतसपरिषदर्हा क्वचिदियं  
-सुधासिक्ता सूक्तिः स्वयमुदयमन्विच्छति जने ।  
-निरिन्ध्युः के विन्द्याचलविकटसन्ध्यानटजटा-  
-परिभ्रान्ता पङ्गोरुपरि यदि गङ्गा निपतति ॥ 26
-</details>
-
 <details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (अवतारिका)</summary>
+
+<details><summary>Krishnamachari - Introduction (en) (यान्त्रिक-पाठः)</summary>
+
+*By N.Krishnamachari (`sadagopan.org`, AV104, English).*
+
+[[P1]] श्रीः  
+श्रीमते निगमान्तमहादेशिकाय नमः  
+श्रीमते श्रीरङ्गरामानुज महादेशिक पादुकाभ्यां नमः  
+श्रीवेदान्तचार्यैः अनुगृहीतः  
+
+svAmi DeSikan’s YƒZ
+
+## Introduction
+
+The topic of the series that is starting with the current submission is "dramiDopanishad tAtparya ratnAvaLi". This is a work by svAmi DeSikan, and reflects on the guNa-s of BhagavAn that are described by NammAzhvAr in his tiruvAimozhi.
+
+The current series will be primarily based on the following sources: 1. SrI Ve'nkaTeSAcArya's vyAkhyAnam in MaNi pravAlam, published by SrIra'ngam SrImad ANDavan ASramam 2. the vyAkhyAnam for tAtparya ratnAvaLi by SrI uttamUr vIrarAghavAcArya svAmi (hereafter denoted in short as SrI UV)
+
+3. the ARAyirap paDi vyAkhyAnam by Tiruk kurugaip pirAn PiLLAn, published by SrIra'ngam SrImad ANDvan ASramam, SrIr'angam 4. the irupattu nAlayirapaDi vyAkhyAnam by SAkshAt svAmi with its SabdArtham [[P2]] 5. SrImad TirukkuDandai ANDavan's simplified vyAkhyAnam for TiruvAimozhi titled bhagavad vishaya sAram 6. SrI P. B. ANNa'ngarAcArya svAmi's vyAkhyAnam for TiruvAimozhi and for the first three pattu-s of tAtparya ratnAvaLi 7. the hand-written manuscript by SrI RAmAnujAcArya - a simple vyAkhyAnam in Tamizh, kindly provided by SrI Anbil SrInivasan of Delhi 8. the English poetic translation for tAtparya ratnAvaLi by SrI R. Rangachari, published by SrI Vedanta DeSika Research Society, 1974.
+
+Because of the infinite Blessings of asmad AcAryan, I am sure that this writeup in English describing svAmi DeSikan's SrI sUkti in the form of tAtparya ratnAvaLi will successfully describe emperumAn's guNa-s as described in tiruvAimozhi, and as identified by svAmi DeSikan for each pASuram, for each tiruvAimozhi, and for each pattu (group of 100 pASuram-s). Infinite blessings of asmadAcAryan (SrImad ANDavan of SrIr'angam having Sethu snAnam at Sethukkarai) [[P3]] tAtparya ratnAvaLi is a work in samskRt, composed in the form of Sloka-s by svAmi DeSikan. svAmi DeSikan points out that his composition lists the thousand guNa-s of BhagavAn as reflected in the thousand pASuram-s of AzhvAr in his tiruvAimozhi, and also explains the importance of each of these guNa-s for cetana-s like us.
+
+SrI UV points out that the original palm-leaf manuscript of svAmi DeSikan's work is not available any more for this grantham, and only a moth-eaten copy is available. The earliest vyAkhyAnam for tAtparya ratnAvaLi is by SrI ra'nga RAmAnuja muni, also known as 'upanishad bhAshya kArar'. His work on tAtparya ratNavaLI was not a stand-alone and full-fledged vyAkhyAnam for this grantham; instead, he has interspersed his vyAkhyAnam for this grantham in his work on tiruvAimozhi in samskRt (onpadinAyirappaDi). An AcArya by name SrISaila Ve'nkaTeSAcArya svAmi has provided a vyAkhyAnam for tAtparya ratnAvaLi in maNipravALam. One of the parakAla maTham svAmi-s has written a 'padineNNAyirappaDi' vyAkhyAnam for tiruvAimozhi based on SrI Ra'nga RAmAnuja muni's work mentioned earlier, and thus has attempted a vyAkhyAnam for tAtparya ratnAvaLi as part of his vyAkhyAnam for tiruvAimozhi.
+
+Based on a critical review of all the above works, SrI UV concludes that it is unfortunately evident that even before the 16th century work by SrI Ra'ngaRAmAnuja muni, the full text of svAmi DeSikan's work had been lost to us because of damage by moths etc.; SrI UV is able to make this deduction based the following: 1. While SrI Ra'ngaRAmAnuja muni has included the Sloka-s from tAtparya ratnAvaLi in his work, he has not mapped the tAtparya ratnAvaLi Sloka-s with NammAzhvAr's pASuram-s in a consistent manner for all the Sloka-s. This indicates that he had difficulty in making such a mapping, which in turn suggests that the version that was available to him in the 16th century had already undergone some changes compared to the original work of svAmi DeSikan. A possible explanation for this situation [[P4]] might be that the original manuscript had been corrupted by moths, and some scholars must have substituted their own words for the damaged parts, and in the process, they might have introduced errors. 2. SrISaila Ve'nkaTeSAcArya svAmi has indicated some difficulty in filling in the missing guNa-s in the manuscript that he had access to, which is the same version that was available to SrI RangaRAmAnuja muni. SrI UV has made an attempt to fill in the missing guNa-s in the currently available copy of the original palm-leaf manuscript, and thereby has attempted a correction of possible errors in the manuscript that was available to him. The result is what he gives us in his work titled 'sAra ratna prabhAvaLi', which is the title he has given for his vyAkhyAnam for svAmi DeSikan's 'dramiDopanishad tAtparya ratnAvaLi'.
+
+All the above history has led some to question the authorship of the original work itself. Based on SrI UV's vyAkhyAnam and the other available limited resources that I am able to access, I am unable to figure out the extent of the loss in the original manuscript. It is the domain of research scholars to figure out how much of the original text has been lost, based on the currently available version of the original palm-leaf manuscript. However, SrI UV categorically points out that there is no need to question the original authorship, and that the grantham is definitely a composition of svAmi DeSikan. SrImad TirukkuDandai ANDavan has included the Sloka-s from tAtparya ratnAvaLi along with SrI Ve'nkaTeSAcArya's vyAkhyAnam in his bhagavad vishayam vyAkhyAnam. Both SrI Ve'nkaTeSAcArya and SrI uttamUr svAmi have given more elaborate commentaries for the ten taniyan Sloka-s of tAtparya ratnAvaLi than for the later Sloka-s. A similar word-for-word meaning is included by SrI P. B. aNNa'ngarAcArya svAmi in his tiruvAimozhi vyAkhyA namas well for the first three pattu-s. A couple of nAlAyira divya prabandham books have the Sloka-s of tAtparya ratnAvaLi, and one of them has a simple mapping between the guNa-s in tAtparya ratnAvaLi with the corresponding guNa in the pASuram-s of tiruvAimozhi. [[P5]] Just for the sake of completeness, it should be pointed that this work of SrI UV is probably his last one before he attained parama padam. SrI UV has noted in his Introduction that he could not personally review the contents of his work because of failing health, and that there are likely to be errors because of this. In the vyAkhyAnam itself, the level of detail included for the different Sloka-s differs in detail (for example, some Sloka-s in the Introductory section include word for word meanings, while others are just summaries for the Sloka-s). We will see in Slokam 4 of the avatArikA (Introduction) of svAmi DeSikan to his tAtparya ratnAvaLi, that he profusely praises the Tamizh language, and gives various reasons for its greatness. And yet he has taken the effort to write a summary of the Tamizh tiruvAimozhi in the samskRt language in the form of tAtparya ratnAvaLi. This leads one to wonder about the reason for this work. One writer notes that the reason might be found in the relative status accorded to the two languages at the time of svAmi DeSikan. samskRt was the common language used for communicating religious and philosophical ideas at that time. This was even more true at the time of Bhagavad RAmAnuja, partly explaining why he had used samskRt as the sole language to communicate his ideas and philosophy, especially to his advaitic opponents. The samskRt language had established itself as the language of the royal courts throughout the country. svAmi DeSikan wanted to share the divine joy given to us by NammAzhvar, with the community of devoted scholars, especially nonvaishNavaite scholars, who did not understand Tamizh. This could also explain why he extracted the essence of tiruvAimozhi into a condensed form (one Slokam for each decad, with one phrase in the Slokam for each pASuram of tiruvAimozhi giving the key guNa that is enjoyed in that pASuram), and presented it in the form of tAtparya ratnAvaLi.
+
+As much as svAmi DeSikan chose the samskRt language to communicate the message of NammAzhvAr's tiruvAimozhi to the devoted that were non-Tamizh knowing people, he probably also had as his target those who did not accept Tamizh as a valid language for praising the Lord. SvAmi DeSikan's vociferous [[P6]] defense of the appropriateness of the Tamizh language for praising the Lord, as expressed in Slokam 4 of the avatArikA that we will study soon, confirms that this latter view was prevalent at his time. He uses the language that they considered 'appropriate' - samskRt, and praises the devotional outpouring of NammAzhvAr in the Tamizh language as the dramiDopanishad - the upanishad in the Tamizh language, and gives it the status of vedAnta. He has also referred to tiruvAimozhi as 'samhitA', and as 'dramiDa nigama', in different places. In fact, svAmi DeSikan has expressly stated that he has found that AzhvArs' SrI sUkti-s (divine outpourings) have helped him clarify many points of doubt in the vedic texts.
+
+In addition to tAtparya ratnAvaLi, svAmi DeSikan has composed another companion work called dramiDopanishad sAram. As the name conveys, this is a further level of extraction (sAram) of the bhagavad-guNa-s (attributes of BhagavAn) conveyed in tiruvAimozhi, perhaps for the benefit of those who may not find the time to go through and enjoy the guNa-s extracted from each pASuram and conveyed through tAtparya ratnAvaLi. While tAtparya ratnAvaLi consists of 130 Sloka-s, the dramiDopanishad sAra consists of only 26 Sloka-s. In this work, svAmi DeSikan only describes the guNa conveyed by each 'pattu' (the group of approximately 100 pASuram-s). For each group of 100 pASuram-s, he has allocated two Sloka-s. The first one describes the guNa sung in the given pattu (group of 100), and the second Sloka gives the connectivity between this pattu and the previous one. We will get into the details of the organization of the Sloka-s when we deal with the dramiDopanishad sAra, after completing the tAtparya ratnAvaLi. SrI azhagiya maNavALa jIyar has also composed a work in samskRt, titled dramiDopanishad sa'ngati, consisting of one Slokam for each tiruvAimozhi (each decad). However, this gives only the sequence of the theme in each tiruvAimozhi, and does not identify the key guNa of emperumAn that is praised in each pASuram.
+
+With this Introduction, and with my AcArya's ever-present blessings, I [[P7]] commence this write-up describing the guNAnubhavam of BhagavAn as revealed to us by svAmi DeSikan that he has extracted for us from NammAzhvAr's divine outpourings in the form of tiruvAimozhi.
+
+In the next segment, we will start looking at the ten Sloka-s that are given to us by svAmi DeSikan as the introduction to his tAtparya ratnAvaLi, and that describe the greatness of tiruvAimozhi in ten simple Sloka-s. In the following write-up, the words 'daSakam', 'Satakam', etc., are used repeatedly. Though an attempt has been to give the English equivalents repeatedly as far as possible, a summary of some of these terms is given below for easy reference.
+
+1. Satakam – group of 100 pASuram-s; there are 10 Satakam-s in the tiruvAimozhi grantham.
+
+2. pattu – the Tamizh word that is used for 'Satakam'. The term 'pattu' (meaning ten) is used for 'Satakam', because there are ten tiruvAimozhi-s in each Satakam.
+
+3. daSakam – group of 10 pASuram-s. There are 100 such groupings, ten for each Satakam. Each of them is called a tiruvAimozhi; for instance, tiruvAimozhi 1.1 refers to the first daSakam or tiruvAimozhi of the 'mudal pattu', or first Satakam, tiruvAimozhi 1.2 refers to the 2nd tiruvAimozhi of the 'mudal pattu' or first Satakam, etc.
+
+4. tiruvAimozhi – refers to the grantham as a whole, and also refers to the grouping of ten TiruvAimozhis.
+
+[[P8]] Tiruppullani desikan and hayagrivan 8
+
+[[P10]] taniyan  
+श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी।  
+वेदान्ताचार्यवर्यो मे सन्निधत्तां सदाहृदि॥  
+SrImAn ve'nkaTa nAthArya: kavitArkikakesarI ।  
+vedAntAcAryavaryO me sannidhattAm sadAhrudi ॥  
+
+[[P11]] avatArikA
+</details>
 
 सारः सारस्वतानां, शठ-रिपु-भणितिः, शान्ति-शुद्धान्त-सीमा+++(5)+++,  
 मायाम् आ-यामिनीभिः स्व-गुण-विततिभिः **बन्धयन्तीं +++(→मायां)+++ धयन्ती** ।  
 पारं पारम्परीतो+++(←परम्परा)+++ भव-जल-धि-**भवन्-मज्जनानां** जनानां  
 प्रत्यक् **प्रत्यक्षयेन्** नः प्रतिनियत-रमा-सन्निधानं निधानम् ॥ 1
 
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+SvAmi DeSikan starts his work with an 'avatArikA' (an Introduction that serves as a high-level summary) consisting of the first ten Sloka-s of tAtparya ratnAvaLi. The first of these ten Sloka-s is:
+
+सारः सारस्वतानां शठरिपुफणितिः शान्तिशुद्धान्तसीमा  
+मायामायामिनीभिः स्वगुणविततिभिः बन्धयन्तीं धयन्ती।  
+पारं पारम्परीतो भवजलधिभवन्मज्जनानां जनानां  
+प्रत्यक् प्रत्यक्षयेन्नः प्रतिनयतरमासन्निधानं निधानम्॥  
+
+sAraH sArasvatAnAm SaTha ripu phaNitiH SAnti SuddhAnta sImA
+
+mAyAm AyAminIbhiH sva-guNa vitatibhiH bandhayantIm dhayantI ।  
+
+pAram pAramparIto bhava jaladhi bhavan majjanAnAm janAnAm
+
+pratyak pratyakshayen'naH pratiniyata ramA sannidhAnam nidhAnam ॥  
+
+svAmi DeSikan points out at the outset that BhagavAn is always and inseparably associated with SrI or LakshmI, and it is this duality that we worship. It is this 'emperumAn with PirATTi' who is revealed to us by AzhvAr as One Who is the antaryAmI and Controller of all, and Who is the treasure that will relieve us from the bondage of samsAra once and for all. tiruvAimozhi will remove us from our involvement and desire in vishaya sukha-s (interest in things that are purely sense-gratifying), and will reveal to us the great treasure that is SrIman nArAyaNan.
+
+[[P12]] It is this Duality that we worship swamy desikan doing mangalasasanam to janakavalli sameta karunakara perumal of madurantakam 12 [[P13]] sArasvatAnAm sAraH SaTha ripu phaNitiH - NammAzhvAr's words (in the form of tiruvAimozhi) are the best among all the works that have been composed (by all authors in all languages over all time). It is the 'sAratamam SAstram' - the best summarization or condensation of all the SAstra-s. SAnti SuddhAnta sImA - NammAzhvAr's tiruvAimozhi is the safe abode of peace in its utmost limit. The SAnti rasam is contained to its utmost limit within tiruvAimozhi.
+
+AyAminIbhiH sva-guNa vitatibhiH bandhayantIm mAyAm dhayantI - It helps us to be relieved from the never-ceasing and ever-present association with the tri-guNa-s (sattva, rajas and tamas) that extend far and wide in space and time; it leads us to a state of distaste in things that are purely materialistic. Those who have grasped the essence of tiruvAimozhi will never again be bound by the influence of the tri-guNa-s.
+
+pAramparItaH bhava jaladhi bhavan majjanAnAm janAnAm pAram - It is the other side of the shore for those who are deeply and repeatedly drowning in the ocean of samsAra. In other words, by following the teachings of tiruvAimozhi, the jIva-s overcome the cycle of repeated birth and death by attaining His Feet, and will forever be involved in nitya kaimkaryam (eternal service) to Him in SrI vaikunTham after their soul leaves the body at the end of this life.
+
+pratyak, prati niyata ramA sannidhAnam nidhAnam naH pratyakshayet- It reveals the treasure to us in the form of BhagavAn who is inseparably associated with PirATTi, and who is the antaryAmI of all (and thus who is the Supporter, Protector and Controller of all). By implication, this means that those who do not resort to Him with devotion, as repeatedly guided by AzhvAr through his SrI sUkti-s, will not be able to cross the ocean of samsAra in this birth.
+
+The greatness of tiruvAimozhi is that it delves exclusively in Bhagavad anubhavam, and is completely antagonistic to any involvement in vishaya sukham [[P14]] (seeking pleasures for the gratification of our senses). It is the realization that we are His Sesha-s that is an essential step for us to reach Him. If we do not realize that He is our SeshI (Lord and Master) and we are His Sesha-s (eternal servants), then we will not realize the nidhi - treasure - that is in the form of the Duality that is emperumAn eternally associated with SrI. It is significant that svAmi DeSikan makes reference to the sva-guNa-s (sattva, rajas and tamas) that naturally keep diverting the mind towards the senses that are always directed outwards, seeking external pleasures, and then points out that NammAzhvAr's tiruvAimozhi reveals to us the antaryAmI BhagavAn - pratyak (instead of referring to BhagavAn in His other forms such as the para, vyUha, etc.). The greatness of tiruvAimozhi is that it takes the mind away from going outwardly towards the external sense-objects, and turns it inwardly to see emperumAn, who resides in our heart. SrI UV refers us to the kaThopanishad mantra:
+
+पराञ्चि खानि व्यतृणत् स्वयम्भू-  
+स्तस्मात् पराङ् पश्यति नान्तरात्मन्।  
+कश्चिद्धीरः प्रत्यगात्मानमैक्ष-  
+दावृत्तचक्षुरमृतत्वमिच्छन्॥  
+
+parA'nci khAni vyatRNat svayambhUH
+
+tasmAt parA'n paSyati nAntarAtman ।  
+
+kaScit-dhIrah pratyag-AtmAnam aikshat
+
+AvRtta cakshur-amRtatvam icchan ॥  
+
+"The self-born (Supreme Lord) condemned the senses to revel in outer objects. [[P15]] Therefore, they see outward objects and not the inner self. A rare intelligent man, desiring immortality, sees the inward self, with his eyes turned inward". This ability to see and realize that our antaryAmI is none other than the Supreme Lord will help us realize that He is our SeshI (Master), and we are forever His Sesha-s (servants). BhagavAn should be realized as our antaryAmI, our Controller and Master, and we should realize that we are eternal servants to tiru mAl (emperumAn inseparably associated with SrI). tiruvAimozhi gives us this realization. AzhvAr's declarations - “uDal miSai uyir enak karandu engum paranduLan” (1.1.7), “enadu Avi Aviyum nee” (2.3.4) etc., reveal this truth to us.
+</details>
+
 प्रज्ञाऽऽख्ये मन्थ-शैले प्रथित-गुण-रुचिं **नेत्रयन्** सम्प्रदायं  
 तत्-तल्-लब्धि-प्रसक्तैर् अनुपधि+++(=अवञ्चक)+++-विबुधैर् **अर्थितो** वेङ्कटेशः ।  
 तल्पं कल्पान्त-यूनः+++(5)+++, शठ-जिद्-उपनिषद्-दुग्ध-सिन्धुं **विमथ्नन्**  
 **ग्रथ्नाति** स्वादु-गाथा-लहरि--दश-शती-निर्गतं रत्न-जातम् ॥ 2
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P16]] प्रज्ञाख्ये मन्थशैले प्रथितगुणरुचिं नेत्रयन् सम्प्रदायं  
+तत्तल्लब्धिप्रसक्तैरनुपधिविबुधैरर्थितो वेङ्कटेशः।  
+तल्पं कल्पान्तयूनः शठजिदुपनिषत् दुग्ध सिन्धुं विमथ्नन्  
+ग्रथ्नाति स्वादुगाथालहरि दश शती निर्गतं रत्नजातम्॥  
+
+paraj~nAkhye mantha Saile prathita guNa rucim netrayan sampradAyam
+
+tat-tal-labdhi-prasaktaiH anupadhi vibhudahiH arthito Ve'nkaTeSaH ।  
+
+talpam kalpAnta yUnaH SaThajit Upanishad dugdha sindhum vimathnan
+
+grathnAti svAdu gAthAlahari daSa-SatI nirgatam ratna jAtam ॥  
+
+Having thus declared the greatness of NammAzhvAr’s tiruvAimozhi as one that uplifts us from the cycle of birth and death, svAmi DeSikan proceeds to outline his next step. Given that all works about BhagavAn deal with the enjoyment of His guNa-s, and given that a simple study of AzhvAr's pAsuram-s should reveal these guNa-s, svAmi DeSikan tells us what he plans to achieve through this work of his, in this second Slokam.
+
+The rationale for undertaking this work is given in this Slokam. There have been vyAkhyAna-s for tiruvAimozhi prior to svAmi DeSikan, and specific guNas have been identified for the pattu-s, for the tiruvAimozhi, and even for specific pASuram-s. tirukkurugaip-pirAn piLLAn has identified guNa-s associated with each tiruvAimozhi in his ARAyira-paDi vyAkhyAnam.
+
+PeriyavAccAn piLLai has identified guNa-s sung in each tiruvAimozhi for the first pattu. The IDu vyAkhyAnam describes the guNa-s sung by the different [[P17]] pattu-s in different places. However, there is no consistency between these different sources. Thus, the need was felt by the elders at the time of svAmi DeSikan for an analysis of the guNa-s of BhagavAn that are specifically sung in each aspect of tiruvAimozhi. It is to fulfill this need that svAmi DeSikan undertook this effort.
+
+Ve'nkaTeSah - (The author) tUppul Ve'nkaTa nAthan tat-tal-labdhi prasaktaih anupadhi vibudhaih arthitah - having been requested by scholars who were greatly desirous of knowing the principal guNa of BhagavAn that is sung by the AzhvAr in each pattu, in each tiruvAimozhi, and in each pASuram praj~nAkhye - using the ocean of knowledge received from his illustrious AcArya-s manthaSaile - as the churning rod that is huge like a mountain prathita guNa rucim sampradAyam netrayan - using the sacred tradition imparted by the AcArya-s in specifically enjoying the kalyANa guNa-s of emperumAn as the rope to churn this mountain of knowledge SaThajit upanishad dugdha sindhum vimathnan - churning the Milky-ocean in the form of AzhvAr's tiruvAimozhi that is an upanishad (vedAntic work) svAdu gAdhA lahari daSa SatI nirgatam ratna jAtam - and using the most enjoyable thousand precious stones that came out through the thousand waves that rose in the form of the thousand pASuram-s of AzhvAr grathnAti - has strung them together (in the form of this composition. Thus, this work becomes a ratnAvaLi).
+
+The term 'guNa-ruci' in the Slokam means 'the desire to know and enjoy the specific guNa that is primarily brought out in each pASuram, in each tiruvAimozhi, and in each pattu'. 'sampradAyam netrayan' can be understood as [[P18]] 'using strictly traditional methods of analysis'. 'tat-tal-labdhI prasaktaih' refers to the situation that the guNAnubhavam (enjoyment of BhagavAn's guNa-s) is scattered in a few grantha-s, and is incomplete and inconsistent, and hence has led to the desire to know and enjoy the complete set of guNa-s of BhagavAn that are sung in tiruvAimozhi. This is explained further in the next paragraph.
+
+It is well-known that BhagavAn acceded to the request of the deva-s for amRtam, and using the mandara mountain as the churning rod and vAsuki as the churning rope, He churned the Milk Ocean that serves as the support for His bed, and got the amRtam (nectar) for the deva-s. Similarly, svAmi DeSikan accedes to the request of the learned elders of his time, uses the mountain of knowledge that has been acquired by him from his AcArya-s as the churning rod, uses the strict methods of analysis based on sampradAyam (tradition) passed on to him by his AcArya-s as his churning rope, churns the milk ocean called tiruvAimozhi that serves as the support for Him like a comfortable bed for all time, and draws out the 1000 gems (ratna-s) from the thousand pASuram-s which are the nectar coming out of this ocean. BhagavAn gives the nectar He got to all the deva-s; svAmi DeSikan gives this ratnAvaLi to all the devotees.
+
+The deep regard that svAmi DeSikan had for tiruvAimozhi grantham is revealed by his use of the term 'SaThajit upanishad dugdha sindhu' to refer to tiruvAimozhi - AzhvAr's work as an upanishad by itself (the dramiDopanishad), that gives the summary of all the veda-s.
+
+One cannot but help notice the deep devotion that svAmi DeSikan has for his AcArya-s. This is an important part of our sampradAyam. SvAmi DeSikan credits his AcArya-s for the knowledge he possesses, and he credits his AcArya-s for the analytical principles and approach that he is going to follow in digging out the gems from AzhvAr's pASuram-s. AcArya bhakti is the key requirement for all of us in attaining emperumAn.
+
+[[P19]] There are a few who are confused as to who the Supreme Deity is according to NammAzhvAr. This is partly based on an incorrect understanding of the meaning of AzhvAr's words such as 'muniyE! nAn muganE! mukkaNNappA!', 'ariyai ayanai aranai alaRRi' etc. Though the question that is raised by some may seem strange to some of us, AzhvAr himself points out that there is lot of confusion on who the Supreme Deity is in the minds of people, and repeatedly points out that SrIman NArAyaNa is the only One who can be the Supreme Deity, and no one else. svAmi DeSikan points out in his very first Slokam that AzhvAr's tiruvAimozhi reveals to us the wealth that is 'emperumAn who is inseparably associated with SrI' - ramA sannidhAnam nidhAnam'. In this second Slokam, he is pointing out that tiruvAimozhi is the milk ocean in which the never-aging SrIman NArAyaNa who is a youth even at the time of pralaya, reclines for all time - SaThajit Upanishad dugdha sindhu: kalpAnta yUnah talpam.
+</details>
 
 पाञ्चाली-गात्र-शोभा--हृत-हृदय-वधू-वर्ग--पुम्-भाव-नीत्या  
 पत्यौ पद्मा-सहाये **प्रणयिनि भजतः** प्रेयसी-पार-तन्त्र्यम् ।  
 भक्तिः शृङ्गार-वृत्त्या **परिणमति** मुनेर् भाव-बन्ध-प्रथिम्ना,  
 योगात् प्राग्-उत्तरावस्थितिर् इह विरहो, देशिकास् तत्र दूताः ॥ 3 +++(4)+++
 
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P20]] पाञ्चालीगात्र शोभाहृत हृदय वधूवर्गपुम्भावनीत्या  
+पत्यौ पद्मासहाये प्रणयिनि भजतः प्रेयसी पारतन्त्र्यम्।  
+भक्तिः श्रृङ्गारवृत्त्या परिणमति मुनेर्भावबन्धप्रथिम्ना  
+योगात् प्रागुत्तरावस्थितिरिह विरहो देशिकास्तत्र दूताः॥  
+
+pA'ncAlI gAtra SobhA-hRta hRdaya vadhUvarga pum bhAvanItyA
+
+patyau padmA sahAye praNayini bhajatah preyasI pAratantRyam ।  
+
+bhaktih SR'ngAra vRttyA pariNamati muneh bhAva bandha prathimnA
+
+yogAt prAg uttarAvasthitir-iha viraho deSikAs-tatra dUtAh ॥  
+
+One of the very first things that svAmi DeSikan emphasizes is the nAyikA bhAvam that is assumed by NammAzhvAr in giving expression to his intense devotion and love towards emperumAn. His inability to bear the separation from BhagavAn leads to his outpourings through SR'ngAra bhAvam. In the case of NammAzhvAr, he assumes the role of parA'nkuSa nAyaki, and expresses the agony of separation from emperumAn through many of his pASuram-s. This is the topic of this Slokam by svAmi DeSikan.
+
+The natural question can arise in people's minds as to how NammAzhvAr, who is the personification of bhakti nishThA, can be distracted by thoughts such as assuming the role of a female deeply in love with BhagavAn, feeling the pangs of separation, and indulging in activities such as sending the birds etc., as messengers. To understand these, one has to have a feel for how a bhakti yogi's mind acts, what the bhakti yogi goes through as part of his/her [[P21]] meditation, and what the bhakti yogi's sole goal in life is. This is what svAmi DeSikan explains to us in this Slokam, and thus explains AzhvAr's nAyikA bhAvam.
+
+Draupadi was not an ordinary mortal. She was born out of the homa kuNDam. As such, she excelled in beauty that made her female friends feel intensely attracted to her beauty, to the point that they wished they could assume the forms of males so that they could enjoy her beauty. SvAmi DeSikan gives this analogy to describe the assumption of nAyikA bhAvam by the AzhvAr-s - they feel intensely attracted to emperumAn to the point that they want to enjoy Him by assuming the role of His nAyaki-s or consorts. BhagavAn's tirumEni is so beautiful that the AzhvAr-s are overwhelmed by it, to the point of their feeling like embracing Him tightly. One upanyAsaka praises this unique aspect of the devotional outpourings in the SrI vaishNava sampradAyam, where the nAyikA bhAvam gives the intimacy to AzhvAr-s where they can take liberty with Him to embrace Him, to chide Him, to fight with Him, etc., and thus enjoy Him in many different ways. Let us look at a slightly more detailed meaning of the Sloka.
+
+pA'ncAlI gAtra SobhA-hRta hRdaya vadhU varga pum-bhAvanItyA - Just as the close friends of pA'ncAlI who saw her beauty as they were taking bath together, were attracted to her so much that they started assuming the role of males in their minds patyA, praNayini padmA-sahAye preyasI pAratantRyam bhajatah muneh - SrI parA'nkuSa muni, whose devotion and dedication to emperumAn who is the Lord of all and the loving Consort of PadmA (MahAlakshmi) developed into the level where he prayed for complete subservience to Him bhAva bandha prathimnA - and since his attachment to BhagavAn grew to such an extent that bhaktih SR'ngAra vRttyA pariNamati - his natural love to emperumAn in the form of his natural devotion (bhakti) started manifesting itself in the form of [[P22]] love towards him that resembled the love that His Consort would have towards Him (SR'ngAra bhAvam - intense attraction).
+
+yogAt prAg uttarAvasthitir-iha viraho deSikAs-tatra dUtAh - In AzhvAr's pASuram-s, we see that sometimes he feels close to emperumAn, and feels happy, and at other times, he feels the intense separation from Him, and starts sending messengers in different forms to BhagavAn, to inform Him of his longing for union with Him. What does all this mean? In the fourth line of this Slokam, svAmi DeSikan explains that for one in bhakti yoga, the times when the bhakta is immersed in deep and concentrated meditation of Him, this is the time of association with Him (samSlesham), and the intervening states when this concentration is broken, it is a feeling of intense separation from Him (viSlesham). They undergo the experience of intimate and full enjoyment of Him during their periods of intense meditation, and when they are not in meditation, they long for that same union with Him physically, and when that does not materialize, it manifests itself in the form of their intense feeling of separation, which turns into expressing themselves in their nAyikA bhAvam. Since the AcArya-s show the path that will result in the continued state of meditation on Him for prolonged intervals without interruption, they are called 'messengers' or dUta-s in our tradition. This is what svAmi DeSikan points out in the fourth line - yogAt prAg uttara avasthih iha virahah; deSikAs-tatra dutAh.
+
+Thus, in a nutshell, svAmi DeSikan explains the concept of nAyikA bhAvam that is so common and widely prevalent in our AzhvArs' compositions, the cause of samSleshham (union with Him) and viSlesham (separation from Him) that AzhvArs exhibit repeatedly, and the role of the AcArya-s in our tradition, all in the four short lines of this Slokam.
+</details>
+
 भाषा गीतिः **प्रशस्ता** - भगवति वचनात्, +++(प्रवासादौ)+++ राजवच् चोपचारात्,  
 सा चागस्त्य-**प्रसूता**, त्व् इह **परिजगृहे** भूमिका-भेद-योग्या ।  
 यत् तत् **कृत्यं** श्रुतीनां मुनि-गण-**विहितैः** सेतिहासैः पुराणैस्  
 तत्रासौ सत्त्व-सीम्नः शठ-मथन-मुनेः संहिता सार्व-भौमी ॥ 4 +++(4)+++
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P23]] भाषागीतिः प्रशस्ता भगवति वचनात् राजवच्चोपचारात्  
+सा चागस्त्यप्रसूतात्विति परिजगृहे भूमिकाभेदयोग्या।  
+यत्तत्कृत्यं श्रुतीनां मुनिगणविहितैः सेतिहासैः पुराणैः  
+तत्रासौ सत्त्वसीम्नः शठमथन मुनेः संहिता सार्वभौमी॥  
+
+bhAshA gItiH praSastA bhgavati vacanAt rAjavac-copacArAt
+
+sA cAgastya-prasUtAtviti parijagRhe bhUmikAbheda yogyA ।  
+
+yat-tat-kRtyam SrutInAm munigaNa-vihitaiH setihAsaiH purANaiH
+
+tatrAsau tattva-sImnaH SaTha mathana muneH samhitA sArva-bhaumI ॥  
+
+It was pointed in the Introduction that in svAmi DeSikan's time, samskRt was the accepted language for philosophical discussions, devotional writings etc., and was accepted through the north and the south as the language of the King's courts etc. Languages other than samskRt were considered acceptable for use only by women, SUdra-s, etc., for use in singing His glory. After all, the brAhmaNa-s had the Sruti, smRti-s, itihAsa-s etc., available to them (in samskRt), and some people argued that there was no justification to resort to works such as tiruvAimozhi in Tamizh. This feeling was prevalent to the point that any work in Tamizh was not considered appropriate for devotional writings, chanting etc. Even though svAmi DeSikan chose the samskRt language for the current work just to reach out to people who did not understand or speak Tamil, and to bring out the nectar contained in tiruvAimozhi to the non-samskRt knowing devotional scholars, he also speaks out against those who held the Tamizh language in an inferior position. This is the subject of this Slokam. [[P24]] SvAmi DeSikan notes that any language is appropriate for singing the praise of the Lord. There is an injunction against using languages other than the deva bhAshA (samskRt) by BrAhmaNa-s, but this applies only to vedic ceremonies; it is sanctioned that any language can be used in singing Hari kIrti. This is declared in matsya purANam:
+
+हरि कीर्तिं विनैव अन्यत् ब्राह्मणेन नरोत्तम।  
+भाषा गानं न गातव्यं तस्मात् पापं त्वया कृतम्॥  
+hari kIrtim vinaiva anyat brAhmaNena narottama ।  
+bhAshA gAnam na gAtavyam tasmAt pApam tvayA kRtam ॥  
+
+These are the words of yama to a king who had driven out a BrAhmaNa from his kingdom because the latter had sung the Glory of the Lord in a language other than samskRt. Yama says that the king had sinned, because it is perfectly acceptable to sing the praise of the Lord in any language, and the restriction on the BrAhmaNa-s is using other languages only comes in when it is for purposes other than for singing the praise of the Lord. SrI BhAshyakArar also has said: "yAj~ne karmaNi niyamaH, anyatra a'niyamaH" - the restriction that samskRt alone should be used is applicable only for the vedic sacrificial rituals, not otherwise.
+
+There is also a rule that BhagavAn should be offered all upacAram-s (honors, worship, entertainment) befitting the great kings, He being the King of all kings. Kings are offered honors in any language in which the servants and the citizens can communicate their praise of the kings. By this rule also, it is perfectly allowed to entertain or sing the praise of the Lord in any language. Having thus established that the praise of the Lord can be done in any language, svAmi DeSikan next sets out to establish the special superiority of the Tamizh language. The Tamizh language originated from the great sage [[P25]] agastya, who was a BrAhmaNa himself, in addition to being a highly reputed sage. He would not have initiated this language if it were not sanctioned by the vedic pramANa-s to use this language in the praise of the Lord. The Tamizh language also has its greatness at the same level as the itihAsa-s, purANa-s, and the upanishads, since the compositions of the AzhvArs in this language serves the same purpose that the itihAsa-s, purANa-s and the veda-s perform, namely, clarifying the message of the upanishads. In this respect, it is not in any way inferior or subordinate to these other sources that support the messages of the veda-s; the work of NammAzhvAr in Tamizh does not claim to stand independently of the veda-s, but instead, of all the works in Tamizh, NammAzhvAr's tiruvAimozhi is superior to even the itihAasa-s and the purANa-s since it very clearly explains the message of the veda-s in a way that can be easily understood and enjoyed.
+
+Thus, svAmi DeSikan puts forth a great case for Tamizh being a very worthy language for praising the Lord, and refutes the incorrect view held in his time by some that the Brahmin community whose duty it was to devote their time to the study and practice of the veda-s, should not be devoting time to the study of tiruvAimozhi.
+
+bhagavati vacanAt, bhAshA gItiH praSastA - Any language, not just samskRt, is appropriate for praising the Lord. Any form of music is appropriate as well. This is supported by declarations in the Sruti and smRti-s. Just like sAma veda, music in praise of BhagavAn is declared to be a path for moksham. rAjavat ca upacArAt - It is well-known that the servants of a king will, and can, only praise their king in the language that they know. emperumAn is the king of all kings (rAjAdirAjan), and thus deserves to be praised in whichever form His servants (which includes everyone) are able to praise Him. agastya prasUtAt - Of all these 'other' languages, the dramiDa bhAshA - the Tamizh language, is unique in that it was originated by the great agastya muni, who was well-versed in veda-s and SAstra-s. Obviously, he won't originate a [[P26]] language unless it fulfilled the requirement of being fit for singing the praise of the Lord.
+
+bhUmikA bheda yogyA parijagRhe - Based on this, the AcArya-s have determined and accepted that the Tamizh language is fit for use by those belonging to all the different varNa-s, including the BrAhmaNa-s. muni gaNa vihitaiH SrutInAm sa itihAsaiH purANaiH yat-tat kRtyam - Whatever service has been rendered to the Sruti-s by all the itihAsa-s and purANa-s composed by the different sages (in other words, these works are considered upa-brahmaNa-s or those that explain the message of the veda-s) SaTha mathana muneH sattva sImnaH samhitA tatra asau sArva bhaumI - 'NammAzhvAr's work - tiruvAimozhi, reflects the ultimate limit of that service; it is the limit of the sAttva guNa, and is thus seated on the throne compared to all the itihAsa-s and purANa-s (the best of all in explaining the message of the veda-s).
+</details>
 
 आदौ शारीरकार्थ-क्रमम् इह विशदं विंशतिर् **वक्ति** साऽग्रा  
 **सङ्क्षेपो**ऽसौ, विभागं **प्रथयति** च ऋचां चारु-पाठोपपन्नम् ।  
 सम्यग् गीतानुबद्धं सकलम् **अनुगतं** साम-शाखा-सहस्रं  
 **संलक्ष्यं** साभिधेयैर् यजुर् अपि दशकैर्, **भात्य्** अथर्वा रसैश् च ॥ 5
 
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P27]] आदौ शारीराकार्थक्रममिह विशदं विंशतिर्वक्ति साग्रा  
+संक्षेपोऽसौ विभागं प्रथयति च ऋचां चारुपाठोपपन्नम्।  
+सम्यक् गीतानुबद्धं सकलमनुगतं सामशाखासहस्रं  
+संलक्ष्यं साभिधेयैर्यजुरपि शतकैर्भात्यथर्वा रसैश्च॥  
+
+Adau SarIrakArtha kramamiha viSadam vimSatir-vakti sAgrA
+
+samkshepo'sau vibhAgam prathayati ca RcAm cAru pAThopapannam ।  
+
+samyak gItAnubaddham sakalam anugatam sAma SAkhA sahasram
+
+samlakshyam sAbhidheyair-yajurapi Satakaih bhAti-atharvA rasaiSca ॥  
+
+The basic concept involved in understanding this Slokam is that it its accepted tradition by elders to draw certain conclusions based on the number of Sloka-s in a grantham. For instance, we know that the gAyatrI mantra has 24 aksharas. We also know that SrImad rAmAyaNam consists of 24,000 Sloka-s. Based on the relationship between the numbers 24 and 24,000, our pUrvAcArya-s declare that SrImad rAmAyaNam is gAyatrI vyAkhyAnam.
+
+In the current Slokam, svAmi DeSikan points out that NammAzhvAr's tiruvAimozhi contains the essence of the SarIraka mImAmsA (the brahma sUtra-s), the Rg veda, the sAma veda, the yajur veda, and the atharva veda. It shows the message of vedAnta in the form of SarIraka mImAmsA through 21 pASuram-s from the first three tiruvAimozhi-s, in the same sequence in which Sage BAdarAyaNa (Veda vyAsa) presents the message of the vedAnta to us through the 16 pAda-s of brahma sUtra (SarIrakArtha kramamiha viSadam [[P28]] vimSatir-vakti sAgrA).
+
+These same 21 pASuram-s reveal to us the message of the esteemed Rg veda with its 21 SAkhA-s (cAru pAThopapannam RcAm).
+
+The sAma veda consists of 1000 SakhA-s. Counting ten pASuram-s (not counting the last - phala Sruti pASuram), from each of the 100 tiruvAimozhi-s in NammAzhvAr-s SrI sUkti the total of 1000 pASuram-s (one hundred times ten) are considered to reveal to us the message of the melodious sAma veda (gItAnubaddham sAma SAkhA sahasram).
+
+The phala Sruti pASuram-s total 100, since there are 100 tiruvAimozhi-s (or 'groups of ten pASuram-s'). The 'kESavan tamar' tiruvAimozhi has thirteen pASurams; excluding the ten pASuram-s that have been counted as explaining the sAma veda, and the last pASuram (phala Sruti) that has been accounted for along with the other phala Sruti pASuram-s, there are two pASuram-s left (pAsurams 11 and 12); these two together are considered as one (pASuram 11 starts with padmanAbhan and ends with dAmodaran, and pASuram 12 elaborates on 'dAmodaran' further, and so can be considered as an extension of the previous pASuram). Adding this to the 100 phala Sruti pASuram-s, we have a total of 101 pASuram-s; these 101 are considered a gist of the yajurveda with 101 SAkha-s (samlakshyam sAbhidheyaih yajurapi Satakaih) The atharva veda has nine SAkhA-s, and the nine pASurams of the third tiruvAimozhi starting pASuram 1.3.2 (recall that the first pASuram of the 3rd tiruvAimozhi was grouped with the pASuram-s that give the gist of the Rg veda earlier), are considered to summarize the atharva veda (athatvArasaiSca bhAti).
+
+Further support regarding the SarIraka mImAmsA; upanishad BhAshyakArar has explained that the first 21 pASuram-s of tiruvAimozhi summarize the SarIraka mImAmsA (the brahma sUtra-s). svAmi DeSikan also points out the above in his dramiDopanishad sAra, in the 4th [[P29]] Slokam:
+
+द्विकाभ्यां द्वि अष्टाङ्घ्रिर्दुरधिगमनीतिस्फुठिता  
+यदन्त्या मीमांसा श्रुतिशिखरतत्त्वं व्यवृणुत।  
+तदादौ गाताभिर्मुनिरधिकविंशाभिरिह नः  
+कृती सारग्राहं व्यतरदिह संगृह्य कृपया॥  
+
+dvikAbhyAm dvi ashTA'nghriH dur-adhigama nIti sphuTitA
+
+yadantyA mImAmsA Sruti Sikhara tattvam vyavRNuta ।  
+
+tadAdau gAtAbhih munih adkika vimSAbhih iha nah
+
+kRtI sAra grAham vyataradati iha sa'ngRhya kRpayA ॥  
+
+uttara mImAmsA consists of four chapters, each with four pAda-s, or a total of 16 pAda-s for the four chapters. (dvi asTa a'nghrih - 16 parts). adhika vimSAbhih gAtAbhih - by songs exceeding twenty; this is interpreted as referring to the number 21.
+
+SrI UV makes the correlation between the 16 pAda-s brahma sUtra and the 21 pASuram-s of tiruvAimozhi, in his vyAkhyAnam for tiruvAimozhi, particularly establishing that the order in which the 16 pAda-s of brahma sUtra explain the Supreme Brahman, is the exact same order (SarIrakArtha kramam) in which the 21 pASuram-s of tiruvAimozhi concisely summarize the Supreme Brahman. We won't go through the detailed mapping in this write-up, but give the first three or four as examples to illustrate the point.
+
+1st pASuram - uyarvaRa - conveys the meaning of the brhama Sabdam that is the topic of the first sUtra - athAto brahma jij~nAsA.
+
+[[P30]] He is the one Who is sung by all vEdAs-thiruppullani perumal on vedarupi garudan 30 [[P31]] 2nd pASuram - manan agam malar aRa - The fact that Brahman is different from the cetana-s and acetana-s - satyam j~nAnam anantam brahma. 1st pAda of Brahma sUtra establishes that Brahman is the sRshTi kAraNam, the Creator of all - this is also the subject of the first two pASuram-s, 1.1.1 and 1.1.2.
+
+pASuram-s 3 and 4 - convey that all the cetana-s and a-cetana-s form part of His Body, and He is the AtmA of all - the sense of the 2nd pAda of Brahma sUtra pASuram-s 5 and 6 - convey that He is a svatantran, and is not subject to any other being's control - conveys the same meaning as pAda 3 of Brahma sUtra
+
+## pASuram 7 - paDar poruL muzhuvadumAi - His niravadhika mahimA is sung; He
+
+is the upAdAna kAraNa and the AtmA of all; SuDar migu SurutiyuL uLan - He is the One who is sung by all the veda-s; - pAda 4 of Brahma sUtra, etc. Additional comments about the Rg veda: SvAmi DeSikan has used the phrase 'cAru pATha upapannam RcAm' to describe the correlation between tiruvAimozhi and the Rg veda.
+
+'cAru' means 'beautiful'. 'upapannam' means 'endowed with'. The common meaning that we all know for the word 'pATham' in the current context is a reference to the 'svara' - melody, sweetness (as in ghana pATham, krama pATham etc.). So, one interpretation for the phrase could be 'the Rg veda with its associated beautiful melodious svara-s'. This immediately raises the question - are the other veda-s not endowed with 'cAru-pATha-s'- SrI UV raises this question, and gives quotes such as 'yajureva Sirah' - declaring the special beauty of svara-s etc. for the yajur veda. SrI UV gives an interpretation that overcomes this objection - the word 'pATham' means the number 21 in 'gaNana rIti'. Thus, the phrase 'cAru pATha upapannam RcAm' is interpreted as 'the esteemed Rg veda consisting of 21 SAkhA-s'. The [[P32]] interpretation in terms of the number of SAkhA-s is also consistent with the other statements that are based on the number of SAkhA-s.
+
+Additional comments relating to the yajur veda: SrI UV's interpretation given above counted all the phala Sruti pASuram-s in establishing the basis in tiruvAimozhi for the 101 SAkhA-s of yajur veda. There is another view, that counts the 100 tiruvAmozhi-s as counting towards the 101 SAkhA-s of yajur veda. SrI UV analyzes the support for both the interpretations, and seems to prefer the count using the phala Sruti pASurams. His arguments are simple to understand, but they are not being included here in order to avoid too much detail.
+
+Additional comments relating to the atharva veda: SrI Ve'nkaTeSAcArya's vyAkhyAnam refers to 'eight SAkhA-s' for the atharva veda (ashTa SAkhamAna atharvaNa vedam), and SrI UV refers to 'nine SAkhA-s'. It is considered by some that the atharva veda reflects all the nava rasa-s (the nine rasa-s: SR'ngAra - love; hAsya - comedy; karuNA - pity; raudra - fury; vIryam - heroism; bhayankaram - fear; bIbhatsam - disgust; adbhutam - wonder; SAntam - peace). In the very first Slokam of tAtparya ratnAvaLi, svAmi DeSikan had indicated that tiruvAimozhi is the ultimate limit of SAnti rasa (SAnti SuddhAnta sImA). The other eight rasa-s are contained in tiruvAimozhi as accessories to the SAnti rasa. SrI Ve'nkaTeSAcArya comments that the gist of the atharva with its eight SAkhA-s is thus reflected in tiruvAimozhi. SrI UV prefers to continue the interpretation in terms of the number of SAkhA-s, rather than in terms of the 'rasa-s'.
+
+As can be seen, there are several ways of explaining which specific pASuram-s are to be included in order to explain svAmi DeSikan's thoughts reflected in the current Slokam. The point to take for us from this pASuram is that it is svAmi DeSikan's considered opinion that NammAzhvAr's tiruvAimozhi contains the gist of all the four veda-s, as well as the SarIraka mImAmsA that [[P33]] summarizes the message of the upanishad-s. This is one more greatness of tiruvAimozhi.
+
+Note that in the previous Slokam (Slokam 4), svAmi DeSikan pointed out that tiruvAimozhi is an upabrahmaNam like the itihAsa-s, purANa-s, etc. - tiruvAimozhi being the best among those that explain the message of the upanishad-s. In the current Slokam, he points out that tiruvAimozhi is in all ways equal to all the veda-s and the upanishad-s.
+</details>
+
 प्राच्ये सेवानुगुण्यात् प्रभुम् इह शतके **ऽमंस्त** मुक्तेर् उपायं,  
 मुक्त-प्राप्यं द्वितीये मुनिर् **अनुबुबुधे** भोग्यता-विस्तरेण ।  
 प्राप्यत्वोपाय-भावौ शुभ-सुभग-तनोर् इत्य् **अवादीत्** तृतीये  
 ऽनन्य-प्राप्यश् चतुर्थे **समभवद्** इतरैर् अप्य् अनन्याद्य्-उपायः+++(=??-)+++ ॥ 6
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P34]] प्राच्ये सेवानुगुण्यात् प्रभुमिह शतकेऽमंस्त मुक्तेरुपायं  
+मुक्तप्राप्यं द्वितीये मुनिरनुबुबुधे भोग्यताविस्तरेण।  
+प्राप्यत्वोपायभावौ शुभसुभगतनोरित्यवादीत् तृतीये  
+अनन्यप्राप्यश्चतुर्थे समभवदितरैरप्यनन्याद्युपायः॥  
+
+prAcye sevAnuguNyAt prabhumiha Satake'mamsta mukter-upAyam
+
+mukta prApyam dvitIye munir-anububudhe bhogyatA vistareNa ।  
+
+prApyatva upAya bhAvau Subha subhaga tanor-ityavAdIt tRtIye
+
+ananya prApyaS-caturthe samabhavat itarair-ap-yananyAd-yupAyaH ॥  
+
+In this Slokam, svAmi DeSikan proceeds to give the gist of the message communicated by NammAzhvAr through each of the ten 'pattu'-s or Sataka-s - the group of 100 pASuram-s.
+
+munih prAcye Satake prabhum sevA AnuguNyAt mukteh upAyam amamstah - In the fist Satakam (hundred pASuram-s), NammAzhvAr tells us that BhagavAn is the means for moksham because He is One who is fit to be worshiped. The key words here are 'sevAnuguNyAt' and 'prabhum'. 'sevAnuguNyAt' - BhagavAn is full of infinite kalyANa guNa-s including the key guNa-s of sauSIlyam, saulabhyam, vAtsalyam, etc., that are very essential for the jIva-s to approach Him to seek liberation. Only such a One with these kalyANa guNa-s can be the upAyam or means for salvation. His infinite kalyANa guNa-s are of immense help to the devotees, and so He is the surest means of liberation. 'prabhu' - 'Lord, Master, One who possesses power'. BhagavAn is the Lord and Master of [[P35]] all without exception. There is no one equal to Him or above Him in any aspect. It is His Lordship that comes into play in His svAtantRyam or absolute independence to do whatever He wishes, including forgiving all the sins of the devotees who unconditionally surrender to Him, and bestowing salvation on the qualifying devotees. Thus, both His kalyANa guNa-s and his prabhuttvam come into play in His being the upAyam.
+
+dvitIye, bhogyatA vistareNa mukta prApyam anububudhe - In the second Satakam, NammAzhvAr explains in detail that BhagavAn is fit to be enjoyed, and He is one who is enjoyed by those who have attained moksham or salvation. Thus, He is the Ultimate goal to be attained, because He is the Supreme Bliss, and performing eternal kai'nkaryam to Him is the bliss that the nitya-s and mukta-s are enjoying in SrIvaikunTham - prApyattvam.
+
+tRtIye prApyatva upAya bhAvau Subha subhaga tanoh iti avAdIt - In the third Satakam, AzhvAr points out that the upAyattvam (the fitness to be the upAyam for moksham), and the prApayattvam (One who is fit to be sought and attained) that are mentioned above, are attributes that can be fitting only to the One who has the auspicious tirumEni that can remove the sins of all, and that can involve the devotees in the non-satiating enjoyment of His tirumEni, and immerse them in eternal kai'nkaryam to Him. divya ma'ngala vigraha viSishTan. Note that the viSisTAdvaita sampradAyam clearly declares that BhagavAn is endowed with an auspicious tirumEni that captivates the bhakta and that can remove all the sins of the jIva-s by the very sight of His tirumEni, and that permanently engages the mind of a sincere devotee in the desire to render nitya kai'nkaryam to Him - divya ma'ngala vigraha viSishTan. caturthe ananya prApyaH - In the fourth centum, AzhvAr declares that he has chosen emperumAn with the infinite kalyANa guNa-s and with the auspicious tirumEni as his only goal; nothing else whatsoever interests him, including any aiSvaryam, kaivalyam, etc. This is the mark of a true devotee. In other words, none but this Lord is worthy of being sought, worshipped, etc. (No other goal except Him). - ananya prApyattvam.
+
+[[P36]] itaraih ananyAd-yupAyah samabhavat - In the remaining Sataka-s, AzhvAr reinforces that there is no other means for liberation and no other purpose in life than meditating on the kalyANa guNa-s of emperumAn. These remaining Sataka-s elaborate on the guNa-s of BhagavAn that were sung in the first Satakam in support of His being the upAyam, in greater detail. (No other means except Him). - ananya upAyattvam.
+
+Thus, tiruvAimozhi reveals to us that BhagavAn is both the means to attain Him, and the end to be attained also.
+</details>
 
 "देवः श्रीमान् स्व-सिद्धेः करणम्" इति **वदन्न्** एकम् अर्थं सहस्रे  
 सेव्यत्वादीन् दशार्थान् पृथग् इह शतकैर् **वक्ति** तत्-स्थापनार्थान् ।  
 ऐकैकश्यात् परत्वादिषु दशक-गुणेष्व् **आयतन्ते** तथा ते  
 तत्-तद्-गाथा-गुणानाम् **अनुविदधति** तत्-पङ्क्तयः पङ्क्ति+++(=10)+++-सङ्ख्याः ॥ 7
 
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P37]] देवः श्रीमान् स्वसिद्धेः करणमिति वदन्नेकमर्थें सहस्रे  
+सेव्यत्वादीन् दशार्थान् पृथगिह शतकैर्वक्ति तत्स्थापनार्थान्।  
+ऐकैकश्यात् परत्वादिषु दशकगुणेष्वायतन्ते तथा ते  
+तत्तद्गाथागुणानामनुविदधति तत्पङ्क्तयः पङ्क्तिसंख्याः॥  
+
+deva: SrImAn sva-siddheh karaNamiti vadan ekam artham sahasre
+
+sevyatvAdIn daSArthAn pRthagiha Satakair vakti tat sthApanArthAn ।  
+
+aikaikaSyAt paratvAdishu daSaka guNeshvAyatante tathA te
+
+tat-tad gAthAguNAnAm anuvidadhati tat-pa'nktayah pa'nkti sa'nkhyAh ॥  
+
+In this Slokam, svAmi DeSikan elaborates further on the organization of the grantham (in terms pASuram-s building into tens, and these building into the Satakam-s or hundred pASuram-s, and the whole grantham consisting of the 1000 pASuram-s) in describing emperumAn's guNa-s.
+
+The message that BhagavAn who is inseparably associated with SrI (devah SrImAn) is both the means and the goal to be attained - the principal guNa of emperumAn extolled by the grantham, could have been expressed through just one pASuram by AzhvAr. Why did he choose to sing this one message (ekam artham) through a thousand pASuram-s? It is because of AzhvAr's intense desire in enjoying the guNa-s of BhagavAn that he chose to sing them through a thousand pASuram-s instead. The superb tattvam that BhagavAn who is inseparably associated with Lakshmi is both the ultimate goal and the means to attain Him, is extensively elaborated by AzhvAr through the thousand [[P38]] pASuram-s - 'sva-prAptiyilE svayameva upAyam Avan'. We already saw in the previous Slokam of svAmi DeSikan, that AzhvAr keys in on one principal guNa of BhagavAn in each Satakam (group of 100 songs). In other words, AzhvAr proceeds to identify ten guNa-s such as sevyattvam (the quality that makes Him uniquely fit to be worshipped) that facilitate His being the upAyam and upeyam, at the Satakam (hundreds) level. He then elaborates on each of the guNa-s such as sevyattvam through ten guNa-s such as parattvam (Supremacy, Lordship over everything and every one) at the daSakam (ten-s) level. Thus, at this stage, the ten guNa-s have been expanded into 100 guNa-s and explained by them. Then, the guNa sung in each ten is further elaborated by the ten pASuram-s of the daSakam, and thus we have 1000 guNa-s of BhagavAn sung in the grantham, explaining and elaborating on the one supreme truth that BhagavAn is both the means and the end to be attained.
+
+One can think of AzhvAr's organized approach to singing BhagavAn's guNa-s in the form of a 'tree structure', as we call it in computer language. One could imagine this tree formation growing upwards, starting at the 'thousand' level at the root, with ten 'branches' growing from the main trunk and representing the ten Sataka-s or the hundreds level, ten further branches from each of the Sataka levels branching into ten daSaka-s or ten-s level, and on to the level of the thousand pASuram-s as the leaves.
+
+devah SrImAn sva-siddheh karaNam iti vadan ekam artham sahasre - Through the thousand pASuram-s, AzhvAr declares the one truth that BhagavAn inseparably associated with SrI or LakshmI serves as the sole means to attain Him who is also the One Supreme goal to be attained.
+
+tat sthApanArthAn sevyatvAdIn daSArthAn pRthak iha Satakaih vakti - To establish the above, AzhvAr proceeds to enumerate the ten guNa-s such as sevyattvam (the quality of being fit to be worshipped) at the Satakam level (grouping of hundred songs)
+
+aikaikaSyAt paratvAdishu daSaka guNeshu tathA te Ayatante - Each of the [[P39]] above ten guNa-s are then further elaborated by the ten daSaka-s or ten-s (also tiruvAimozhi-s) associated with the given Satakam.
+
+tat-tad gAthAguNanAm anuvidadhati tat-pa'nktayah pa'nkti sa'nkhyAh - The guNa-s sung in the ten daSaka-s of the first Satakam are a different set of guNa-s than the ones sung in the second Satakam, and so on. They follow each other in a ''sequence', as it were, and each set evolves from the previous ones (tad pa'nktayah pa'nkti sa'nkhyAh anuvudadhati).
+
+It never gives me a feeling of repetition when writing on the topic of bhagavad guNa-s. SrI R. Rangachari has translated the tAtparya ratnAvaLi Sloka-s into English in the form of English poems. I am including his translation for the current Slokam below: The Lord, Consort of SrI, is attainment's supreme end for all, and He Himself is the means therefor" - This, the burden of the song, in all the thousand hymns!
+
+To establish this, the Sage doth dwell, in turn, in his centuries - On each of the ten noble qualities of the Lord - "Worthy to be cherished" and so forth; Lo, these gracious attributes derive from the other Supreme qualities, Expounded in the Decads, Centuries, and the whole thousand hymns! Ah, what expanding numbers, parallel!
+
+Additional thoughts: SrI UV delves into the basis behind the tradition of enjoying tiruvAimozhi, consisting of over a thousand pASuram-s, through groups of 100 pASuram-s (Sataka-s), each of them through ten groups of ten (daSaka-s), etc. One could [[P40]] take the position that AzhvAr just sang the guNa-s of emperumAn randomly as they came to his mind, and there is no need to assign one main guNam as being sung by the whole grantham, and then subdividing it into many subunits elaborating on guNa-s that stand to support the guNa at the higher level, etc., in an organized way.
+
+Grouping of pASuram-s into 10 ten's (daSaka-s) is obvious, since AzhvAr himself has included a concluding phala Sruti pASuram at the end of each of the daSaka-s. But one can legitimately question the organization of the 1000 pASuram-s into ten Sataka-s. What is the basis for saying that these ten emphasize ten guNa-s, that these ten guNa-s together support a mahA guNam at the grantham level, and on the other side, that each pASuram stresses one guNa, that the ten guNa-s of the ten pASuram-s of a given daSakam stand in support of the one guNa that is the subject matter of this daSakam, etc., etc., - which is the subject matter of the current Slokam by svAmi DeSikan. Is this all just creative thinking by svAmi DeSikan? - These questions are rhetorically raised by SrI UV in his avatArikai for tiruvAimozhi.
+
+SrI UV presents the following in support of the structured organization of tiruvAimozhi as stated in the current Sloka. He points out that na'njIyar and others have established that tiruvAimozhi has a main subject matter at the grantham level, just as there are other specific and unique subject matters for the three other aurLic-ceyals of NammAzhvAr.
+
+AzhvAr concludes each tiruvAimozhi consisting of ten pASuram-s with a unique pASuram containing a specific phala Sruti; this not only supports the grouping of the whole grantham into 100 tiruvAimozhi-s, but also that each tiruvAimozhi addresses a specific subject, this being a specific guNam of emperumAn in each dAsakam (group of ten pASuram-s). Tiruk kurugaip pirAn piLLAn has commented at the conclusion of the first tiruvAimozhi, that ‘this tiruvAimozhi is devoted to revealing emperumAn who is 'ubhaya vibhUti viSishTan’, thus indicating that the first tiruvAimozhi is devoted to describing the guNa of parattvam of emperumAn. For the third tiruvAimozhi, he has used the words [[P41]] "ASrita sulabhataiyai aruLic ceyyat toDa'ngi", and thus has indicated that saulabhyam is the subject of this tiruvAimozhi. These clearly support the organization of the grantham at the dAsakam level, and also the concept of the assignment of different guNa-s as the topic of the different daSakam-s. AzhvAr himself has used the words "pattu nURRuL ip-pattu avan SEr tirukkOLUrkkE" at the end of tiruvAimozhi 6.7 ('uNNum SORu' tiruvAimozhi), thus explicitly stating that he considers the grantham as consisting of ten Sataka-s (ten hundreds). SrI periya vAccAn piLLai also has indicated in his vyAkhyAnam at the conclusion of the first Satakam, that the first Sataka consisting of ten daSaka-s has expounded ten guNa-s establishing that bhagavAn is One who has the Divine Feet that once and for all removes the sorrow of samsAra, and asking his mind to resort to those Divine Feet of His: "tuyar aRu SuDar aDi tozhudu ezhu en mananE". The IDu vyAkhyAnam also gives the same interpretation. These support the tradition of viewing the organization of the whole grantham into ten Satakam-s or groups of hundred songs. Thus, both the summary at the grantham level, and the expounding of guNa-s at the Satakam and daSakam levels are supported. The aspect that is noteworthy is that svAmi DeSikan points out in his tAtparya ratnAvaLi that the guNAnubhavam extends to the level of the individual pASuram-s. Support for this is found in AzhvAr's SrI sUkti itself - AzhvAr uses the words 'SIr toDai Ayirattu" in pAsuram 1.2.11 (the concluding pASuram of tiruvAimozhi 1.2), and this is given the meaning "bhagavad guNa sandharbha rupamAna sahasrattilum" - the thousand pASurams that are strung together in singing the guNa-s of BhagavAn (sandharbham - stringing together). Thus, AzhvAr himself has declared that each of the pASuram-s sings the guNa of BhagavAn, and they are garlanded together to form one chain.
+
+It is possible to derive multiple guNa-s from any one pASuram when one goes through the pASuram word by word. However, svAmi DeSikan is examining each pASuram in the context of the 'string' of guNa-s (sandharbam referred to above), and identifies the guNam that is most relevant in the context and [[P42]] presents it in tAtparya ratnAvaLi. (We will see further elaboration of this in Slokam 9).
+</details>
+
 सेव्यत्वाद् भोग्य-भावात् शुभतनु-विभवात् सर्व-भोग्याधिकत्वात्  
 श्रेयस्--तद्-धेतु-दानात् श्रित-विवशतया स्वाश्रितानिष्ट-हृत्त्वात् ।  
 भक्त-च्छन्दानुवृत्तेर् निरुपधिक-सुहृद्-भावतः सत्-पदव्यां  
 साहाय्याच् च स्व-सिद्धेः स्वयम् इह **करणं** श्रीधरः **प्रत्यपादि** ॥ 8
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P43]] सेव्यत्वात् भोग्यभावात् शुभतनुविभवात् सर्वभोग्याधिकत्वात्  
+श्रेयस्तद्धेतुदानात् श्रितविवशतया स्वाश्रितानिष्टहृत्वात्।  
+भक्तच्छन्दानुवृत्तेः निरुपधिकसुहृद्भावतः सत्पदव्यां  
+साहाय्याच्च स्वसिद्धेः स्वयमिह करणं श्रीधरः प्रत्यपादि॥  
+
+sevyatvAt bhogya bhAvAt Subha-tanu vibhavAt sarva-bhogyAdhikatvAt
+
+Sreyas-tad hetu dhAnAt Srita vivaSatayA svASritAnishTa hRtvAt ।  
+
+bhaktac-chandAnuvRtteh nirupadhika suhRd-bhAvatah sat-padavyAm
+
+sAhAyyAc-ca sva-siddheh svayamiha karaNam SrIdharah pratyapAdi ॥  
+
+In this Slokam, svAmi DeSikan gives the ten guNa-s that are to be enjoyed at the Satakam level, which stand to establish the one guNa identified and enjoyed at the grantham level. This was the subject of Slokam 6 at a different level of detail. We will discuss the relation between Slokam 6 and Slokam 8 after looking at the meaning of the current Slokam.
+
+The subject matter of the ten Sataka-s as given in this Slokam, is listed sequentially below: sevyatvAt - BhagavAn is worthy of being worshipped - guNa of sevyatvam bhogya bhAvAt -He is fit to be enjoyed - guNa of bhogyatvam Subha tanu vibhavAt - He has an auspicious tirumEni that can erase all sins of those who meditate on It - guNa of SubhASraya divya vigrahaSAlitvam [[P44]] sarva bhogyAdhikatvAt - He is the Ultimate Bliss above all objects that can be enjoyed - guNa of sarva bhogyAdhikatvam SreyaH tad-hetu dAnAt - He bestows the best among all the purushArtha-s or things that are sought by the devotees - namely moksham, as well as the means to attain it - guNa of purushArtha tad-upAya hetutvam Srita vivaSatayA - Easily accessible to those who have surrendered to Him - guNa of prapadana sulabhatvam or prapatti sulabhatvam sva ASrita anishTa hRtvAt - Remover of all the sorrows of those who have taken refuge in Him - guNa of ASrita anishTa nivartakatvam bhaktac-chandAnuvRtteh - He is subject to the wishes of His devotees - guNa of ASrita chandAnuvartitvam nirupadhika suhRd-bhAvah - Being a bandhu (relative, well-wisher) to everyone by nature, without any reason or expectation - guNa of nirupAdhika suhRtvam sat-padavyAm sAhAyyAc-ca - Helping and guiding on the right path - guNa of sat-padavI sahAyatvam. SrImad TirukkuDandai ANDavan explains that the 'right path' here refers to the arcirAdi mArgam through which the jIva who has attained liberation (mukta jIvan) is led to SrI vaikunTham. (SrI P. B. aNNa'ngrAcArya svAmi (hereafter referred as SrI PBA) words are: tAL aDaintOr tan'gaTkut tAnE vazhit tuNaiyAm avan emperumAn).
+
+SrIdharah sva-siddheh svayamiva karaNam - (Because He is endowed with all the above guNa-s), The Lord of SrI is Himself the means to attain Him pratyapAdi - This, SrI NammAzhvAr establishes unambiguously. SrI PBA comments that the statement in the last pAda of the current Slokam - sva-siddeh svayamiha karaNam SrIdharah pratyapAdi - is the theme that is established in the thousand pASuram-s of the grantham; this is also stated in the first pAda of the previous Slokam - deva: SrImAn sva-siddheh karaNamiti [[P45]] vadan ekam artham sahasre.
+
+Possible relation between Sloka-s 6 and 8: To understand the possible relation between Sloka-s 6 and 8, it is first necessary to understand the importance of the first 3 Sataka-s in the context of the whole grantham. It is held by pUrvAcArya-s that the first 3 Sataka-s contain the essence of the whole grantham, at a higher level. (Additionally, it is also considered that the first 3 tiruvAimozhi-s or daSaka-s also contains the essence of the grantham in them, and in fact, the first three pAda-s or lines of the 1st pASuram also state the essence of the grantham (upAyatvam, upeyatvam, and divya ma'ngaLa vigrahatvam).
+
+As if to signify this point, AzhvAr declares the Ultimate benefit - the moksha phalan, at the conclusion of the third Satakam itself -
+
+..................................................................................,अवऩ्  
+नाटुम् नकरमुम् नऩ्कुटऩ् काण नलऩिटैयूर्ति पण्णि  
+वीटुम् पॆऱुत्तित् तऩ् मूमुवुलकुक्कुम् तरुमॊरु नायकमे.  
+
+............................................................................................. avan nADum nagaramum na'nguDan kANa nalaniDai Urdi paNNi vIDum peRuttit tan mUvulagukkum tarum oru nAyagamE (3.10.11) Keeping this point in mind, we will now look at the possible relation between Sloka-s 6 and 8 of tAtparya ratnAvaLi, and see how there is no redundancy, but an organization built in here. It was noted earlier that Slokam 6 dealt with the same topic as the current Slokam does, but at a different level. The guNa-s identified in Slokam 6 were: upAyatvam, mukta prApyatvam, and Subha subhaga tanutvam for the first three Sataka-s. The guNa identified for the fourth Satakam was ananya-prApayatvam, which is a further extended description of the guNa of prApyatvam identified in the second Satakam. Then for the [[P46]] remaining Sataka-s, the guNa identified in Slokam 6 is ananya-upAyatvam, which is related to the guNa identified for the first Satakam. Thus, one can notice that three principal guNa-s are identified in Slokam 6 in the first three Sataka-s, signifying that the first three Sataka-s contain the essence of the whole tiruvAimozhi. The current Slokam then extends and expands the three principal guNa-s identified in Slokam 6 into ten guNa-s for the ten Sataka-s. (In a tree-structure, Slokam 4 expands on the guNa described in Satakam 2, and Slokas 5 to 10 expand and support the guNa expressed in Satakam 1. Additional thoughts: There are differences in the way that different vyAkhyAna kartA-s interpret the ten Sataka-s as explaining the main theme of tiruvAimozhi. The IDu vyAkhyAnam gives the subject matter of the ten Sataka-s as: 1. bhagavat kainkaryam alone is the ultimate goal.
+
+2. Removal of the obstacles to attaining this goal.
+
+3. Bhagavad kainkaryam extends all the way to kainkaryam to bhAgavatas 4. The obstacles to kainkaryam are aiSvaryam, kaivalyam etc. 5. BhagavAn alone is the One who can remove these obstacles to attaining Him. 6. Surrendering to Him for the removal of these obstacles. 7. Feeling sorry that even after surrendering to Him, there is no union with Him, and one has to suffer in samsAra.
+
+8. Getting rid of all attachment to this samsAra 9. Enjoying the Grace of NArAyaNa who willingly comes forward to protect the jIva-s 10. BhagavAn fulfilling the desire of AzhvAr.
+
+[[P47]] VAdi kesari has given yet another interpretation, and gives the following as the subjects covered by the ten Sataka-s: rakshakatvam, bhogyatvam, jIva as one who should enjoy paramAtman alone, this alone will give true joy to the soul, emperumAn as the upAyam, His being chosen as the upAyam, the obstacles to this, removal of these obstacles, the resulting benefits, and attaining these benefits.
+
+Both the above interpretations deal with the Satakam level; these works do not aim at identifying a central theme for the grantham as a whole, or identification of guNa-s at the daSakam level or at the level of the individual pASuram-s. In addition to giving us the central theme for the grantham as a whole, and the guNa-s extolled by Azhvar at the Satakam level, svAmi DeSikan identifies and presents the guNa-s at the daSakam level and at the pASuram level as well, and also gives a natural connectivity between all these towards one central theme for the whole grantham. This is the unique contribution of tAtparya ratnAvali.
+</details>
 
 **ब्रूते** गाथा-सहस्रं मुर-मथन-गुण-स्तोम-गर्भं मुनीन्द्रः  
 प्रत्येकं चात्र गाथाः **प्रथित**-विभु-गुणाः +++(इति)+++ स्पष्टम् **अध्यक्षयामः** ।  
 तत्रासङ्कीर्ण-तत्-तद्-दशक-गुण-शत-स्थापनौचित्य-युक्तान्  
 ऐदम्पर्यावरुद्धान् अगणित-गुणितान् तद्-गुणान् **उद्गृणीमः** ॥ 9
 
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P48]] ब्रूते गाथासहस्रं मुरमथनगुणस्थोमगर्भं मुनीन्द्रः  
+प्रत्येकं चात्र गाथाः प्रथितविभुगुणाः स्पष्टमध्यक्षयामः।  
+तत्रासङ्कीर्णतत्तद्दशकगुणशतस्थापनौचित्ययुक्तान्  
+ऐदंपर्यावरुद्धानगणितगुणितान् तद्गुणान् उद्गृणीमः॥  
+
+brUte gAthA sahasram mura mathana guNa sthoma garbham munIndrah
+
+pratyekam cAtra gAthAh prathita vibhu guNAh spashTam adhyakshayAmah ।  
+
+tatrAsa'nkIrNa tat tad-daSaka guNa Sata sthApanaucitya yuktAn
+
+aidamparyAvaruddhAn agaNita guNitAn tad-guNAn udgRNImah ॥  
+
+In the previous Slokam, svAmi DeSikan gave us the ten guNa-s that he has identified as the subject of the ten Sataka-s (groups of 100 pASuram-s). He declares in the current Slokam that in the rest of his work, tAtparya ratnAvaLi, he will proceed to describe the 100 guNa-s such as paratvam, that are established in the 100 daSaka-s (groups of 10 pASuram-s), and the thousand guNa-s that are described in the 1000 pASuram-s of tiruvAimozhi (note that the thousand pASuram-s referred to here are those excluding the 100 phala Sruti pASuram-s). He also notes that the 100 guNa-s are distinct and non-repetitive. However, when it comes to the thousand guNa-s at the pASuram level, he points out that he chooses the guNa that is most relevant in the guNa at the daSakam (ten) level taking the context into consideration; while this may lead to repetition of some guNa-s at the pASuram level, he points out that the context is what is significant in choosing the guNam that is significant for the pASuram.
+
+[[P49]] munIndrah - AzhvAr who is the leader among all the sages brUte - has sung gAthA sahasram - the thousand pASuram-s mura mathana guNa sthoma garbham - such that they have buried in them the kalyANa guNa-s of emperumAn.
+
+pratyekam ca atra gathAh prathita vibhu guNAh spashTam adhyakshayAmah -We also clearly see these pASuram-s explicitly singing the praise of Bhagavad guNa-s.
+
+agaNita guNitAn - These guNa-s are countless asa'nkIrNa tat-tad daSaka guNa sthApnaucitya yuktAn - These guNa-s (will be selected such that they) will be non-repetitive, and will be chosen such that they explain the guNa-s such as parattvam that are selected at the daSakam (10) level or the tiruvAimozhi level aidamparyAvaruddhAn - They also will be chosen such that they stand out naturally for any given pASuram tad-guNAn udgRNImah - We will present these kalyANa guNa-s in the succeeding Sloka-s.
+
+(The meaning given above for the phrase 'agaNita guNitAn' - countless, represents the interpretation of SrI PBA. SrI UV interprets the phrase as "guNitAn - repeated, agaNitam - should not be considered relevant"; in other words, even though the same guNa may repeat itself in more than one pASuram, attention should be paid to the context in which a guNa is selected for a given pASuram, and not to the mere fact that the guNa is repeated. In other words, if the same guNa establishes or supports the guNa of paratvam in one tiruvAimozhi and saulabhyam or sauSIlyam in another, then it should not be considered as redundancy. Thus, some guNa-s may be repeated since they [[P50]] establish or support a different guNa at the higher level. So also, if there are many guNa-s in one pASuram, the principal guNa that stands out in the context should be the one chosen, and the others should be understood as supporting this guNa that is relevant to the context).
+
+With this interpretation, note that there is a subtle point made in the Slokam - that at the daSakam (group of 10 pASuram-s) level, the 100 guNa-s are asa'nkIrNa or 'not mixed up', in other words there is no punarukti at this level. It is only when it comes to the pASuram level that there is likely to be repetition, and svAmi DeSikan points out that this is not an issue, for the reasons explained above.
+
+aidamparyam - refers to the process of selecting the one particular guNam that a given pASuram stresses, taken in context for the given daSakam (grouping of ten pASuram-s).
+
+Thus, svAmi DeSikan elaborates further on the approach that he is taking to identify the guNa-s for each daSakam (group of 10 pASuram-s) and each pASuram, using the great ocean of knowledge that he has gained from his AcArya-s, and using the analytical skills that he has been gifted with by His AcAryas' blessings, etc., as he has described earlier in Slokam 2.
+</details>
+
 इच्छा-सारथ्य-सत्यापित-गुण--कमला-कान्त--गीतान्त-सिध्यच्-  
 छुद्धान्ताचार-शुद्धैर् इयम् अन्-अघ-गुण-ग्रन्थि-**बन्धानुबद्धा** ।  
 तत् तादृक्--ताम्र-पर्णी--तट-गत--शठ-जिद्--दृष्ट-सर्वीय-शाखा-  
 गाथा-तात्पर्य-रत्नावलिर् अ-खिल-भयोत्तारणी **धारणीया** ॥ 10
 
-इत्थं सेव्यं सुभोग्यं शुभसुभगतनुं सर्वभोग्यप्रकृष्टं  
-श्रेयस्तद्धेतुभूतं प्रपदनसुलभं स्वाश्रितानिष्टजिष्णुम् ।  
-भक्तच्छन्दानुरक्तं निरुपधिसुहृदं सत्पदव्यां सहायं  
-श्रीशं प्राह स्वसिद्धेः स्वयमिह करणं स्वप्रबन्धे शठारिः ॥ 125
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
 
-आद्ये स्वीयप्रबन्धे शठजिदभिदधे संसृतेर्दुस्सहत्वं  
-द्वैतीयीके स्वरूपाद्यखिलमथ हरेरन्वभूत्स्पष्टदृष्टम् ।  
-तार्तीयीके स्वकीयां भगवदनुभवे स्फोरयामास तीव्राम्  
-आशां तुर्ये यथेष्टं भगवदनुभवादाप मुक्तिं शठारिः ॥ 126
+[[P51]] इच्छासारथ्यसत्यापितगुणकमलाकान्तगीतान्तसिध्य-  
+च्छुद्धान्ताचारशुद्धैरियमनघगुणग्रन्थिबन्धानुबद्धा।  
+तत्तादृक्ताम्रपर्णीतटगतशठजिद्दृष्टसर्वीयशाखा-  
+गाथातात्पर्यरत्नावळिरखिलभयोत्तारिणी धारणीया॥  
 
-श्रीमान्सीमातिलङ्घि स्थिरतरकरुणः सर्ववित्सर्वशक्तिः  
-स्वामी सर्वस्य जन्तोस्स्वचरणयुगळस्वीकृतास्माकभारः ।  
-किं नः कृत्यं स्वहेतोः किमिह न सुलभं का विपत्तिर्भवित्री  
-कस्यान्यस्याधमर्णा वयमिति विदुषामाह तुङ्गत्वमन्ते ॥ 127
+icchA sArathya satyApita guNa kamalA kAnta gItAnta sidhyat
 
-शास्त्रे देहातिरिक्तात्मनि तदधिपतौ तत्प्रसादाद्युपाये  
-तस्मान्निश्श्रेयसाप्तौ तदपचरणतोऽनन्ततापाभिभूते ।  
-तद्भक्तानां प्रभावे तदुपचेतनतः स्वान्तकालुष्यशान्तौ  
-सारं वेद्यं स्ववेदे सकलमकथयत्सानुकम्पः शठारिः ॥ 128
+SuddhAntAcAra Suddhaih iyam anagha guNa granthi bandhAnubaddhA ।  
 
-इत्थं सत्सम्प्रदायक्रमसमधिगताशेषवर्णार्हवेद-  
-श्रद्धाशुद्धाशयानामघटयदनघं कौतुकं वेङ्कटेशः ।  
-सम्यक्त्वे तस्य साक्षाच्छठरिपुरथ वा सर्वसाक्षी स साक्षी  
-सावद्यत्वेऽपि सोढुं प्रभवति भजतामप्रकम्प्यानुकम्पः ॥ 129
+tattAdRk tAmraparNI taTa gata SaThajit dRshTa sarvIya SakhA
 
-शोकः श्लोकत्वमभ्यागत इति नयतः शुद्धबोधार्णवोद्यत्-  
-नानाकल्लोलनाथानुभवरसपरीवाहतः श्राव्यवेदात् ।  
-वेदान्ताचार्यकश्रीबहुमतबहुविद्वेङ्कटेशोद्धृतेयं  
-रम्या तात्पर्यरत्नावलिरनघगुणा रञ्जनी रङ्गभर्तुः ॥ 130
+gAthA tAtparya ratnAvaLir-akhila bhayottAriNI dhAraNIyA ॥  
+
+This is the 10th Slokam in sequence in tAtparya ratnAvaLi, and is also the formal conclusion of svAmi DeSikan's avatArikA (Introduction) consisting of the first 10 Slokam-s of tAtparya ratnAvaLi. In the current Slokam, svAmi DeSikan gives the phala Sruti for tAtparya ratnAvaLi. He summarizes the greatness of NammAzhvAr, his tiruvAimozhi, and the greatness of emperumAn who is sung in tiruvAimozhi. He also points out the greatness of those who will benefit from the knowledge of tiruvAimozhi as captured and described in tAtparya ratnAvaLi, and the benefit that they will attain by having in their hearts the message communicated in this work.
+
+iyam anagha guNa granthi bandhAnubaddA gAthA tAtparya ratnAvaLih - This poetic composition titled tAtparya ratnAvaLi that has been strung together into a garland made of auspicious Bhagavad kalyANa guNa-s (just as a garland of ratna-s is strung together using a string) [[P52]] tattAdRk tAmraparNI taTa gata SaThajit dRshTa sarvIya SakhA tAtparya ratnAvaLih - consisting of the string of ratna-s (precious gems) extracted from the drAviDa veda SakhA-s that are composed by SrI SaThakopa muni who took his incarnation on the sacred banks of the tAmraparaNI river, and that are fit to be chanted by one and all without distinction of varNa-s etc. SuddhAntAcArya siddhaih dhAraNIyA - is fit to be supported and meditated on by those devotees that have become purified by conducting themselves according to icchA sArathya satyApita guNa kamala kAnta gItAnta sidhyAt - the teachings of the carama Slokam at the conclusion of SrImad bhagavad gItA by Sriyah-pati (kamala kAnta - the Consort of LakshmI) who vividly manifested His kalyANa guNa-s such as His sauSIlyam, His ASrita pAratantRyam (being subservient to His devotee) etc,, by voluntarily becoming the Charioteer for arjuna by His own Free Will. akhila bhayottAriNI - for the removal of all fears arising from the ocean of samsAra.
+
+tAtparya ratnAvaLi is a poetic composition that consists of the ratna-s extracted from tiruvAimozhi, sung by NammAzhvAr who took his incarnation on the banks of the sacred river tAmraparNI, and sung in the form of the drAviDa veda that can be chanted by any one without distinction of any kind; each of these ratna-s is an exposition of the blemishless kalyANa guNa-s of the Consort of LakshmI. The tAtparya ratnAvaLi is fit to be enjoyed and cherished in the hearts of the devotees who have understood and benefited from the teaching of Lord KRshNa, who demonstrated His kalyANa guNa-s such as His ASrita pAratantRyam, sauSIlyam etc., by His becoming a Charioteer to arjuna of His own Free Will. The teaching referred to is captured in the form of the carama Slokam of SrImad Bhagavad gItA (sarva dharmAn parityajya mAm ekam SaraNam vraja).
+
+sarvIya SakhA - One of the principal greatnesses of tiruvAimozhi is that it is common to (fit to be sung by) all varNa-s without any distinction, unlike the [[P53]] veda-s in samskRt; it reveals the same truth that is sung in the veda-s, but in an easily understandable form. This one SAkhA alone - sarvIya sAkhA, is sufficient to convey all the deep meanings contained in all the veda-s in samskRt and all the other veda-s in Tamizh (the prabandham-s of other AzhvAr-s etc.). tAtparya ratnAvaLi captures the essence of tiruvAimozhi, and presents it to those who are not knowledgeable in the drAviDa bAshA or the Tamizh language. gItAnta sidhyat SuddhAntAcAra Suddhaih - Those who have become pure by realizing the truth as taught in the carama Sloka at the conclusion of the bhagavad gItA, and by conducting themselves (AcAra) in this path. svAmi DeSikan declares that these are the people who will treasure the tAtparya ratnAvaLi in their hearts. Who are these people, and what is this path that is being referred to- SrI Ve'nkaTeSAcArya describes these devotees as "ananya upAyatva, ananya-prayoja'ngaLAlE pariSuddharAna paramaikAntikaL" - those who are single-minded in their devotion to Him and who realize that He is the only upAyam or means for salvation and do not seek any other means to attain Him, and those who deem Him as the only goal to be attained. SrI UV describes this path as "antahpura AcAram" - the conduct appropriate to the Consorts towards a husband - not seeking anyone's protection except their husband, not depending on anyone else for anything whatsoever, etc., - the result of the knowledge that the jIva is eternally subservient to the Lord, and to no one else (ananya Seshatva j~nAnam). This is the realization that is necessary for us to totally and unconditionally surrender to Him (prapatti or SaraNAgati). Those who have been purified by this realization, and have been cleansed of all other incorrect knowledge, are the ones who are fit to cherish tAtparya ratnAvaLi in their hearts.
+
+SrI Ve'nkaTeSAcArya gives an example of the conduct of a paramaikAntin who conducts himself as per the teachings of the carama Sloka. These are people who are purified by realizing the ananya upAyatvam (not resorting to anyone other than emperumAn as the means for liberation), and ananya prayojanatvam (not having anyone other than Him as the goal to be realized). He gives the [[P54]] example of sItA PirATTi, who declared "tat tasya sadRSam bhavet" (sundara. 37.62), and refused to be rescued from rAvaNa by HanumAn when he offered to carry her on his shoulders, insisting that she will only look for Him to rescue her; she also single-mindedly saw Lord RAma alone in everything she saw - ekastha hRdayA nUnam rAmam eva anupaSyati (sundara. 16-25). A paramaikAntin is one who has this depth of ananya upAyatvam, and utter dependence and meditation on Him as the sole goal to be attained. SrI UV comments that those who enjoy the Sloka-s of tAtparya ratnAvaLi, and dwell on the meanings of the words that represent bhagavad guNa-s, especially keeping in mind the connectivity between a given guNa with the one that precedes and the one that follows it, will get great clarity on the message of tiruvAimozhi, and also realize the greatness of tiruvAimozhi over other grantha-s.
+</details>
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Introduction (en)</summary>
@@ -596,5 +874,258 @@ Again, but for His Grace descending on us, while still inside our mother’s wom
 \(v\) It is with the advent of this Bhakti cult that God-love has become the pivot of religion. Unlike the scholastic or speculative theology, as it is called, which, at best, teaches us to know God and produces learned men, doctors and theologians writing commentaries, mystical theology teaches us to love God (wisdom, matured into love of God), producing ardent lovers of the Almighty devoted to His loving service, the fullest blooming of the lotus heart of man, thirsting for spiritual communion with God.
 
 > S. SATYAMURTHI AYYANGAR.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+<details><summary>तोताद्रि-सारथिः - भूमिका (en)</summary>
+
+Among the 4000 dhivya prabandham, this is the fourth 1000 pAsurams. This contains a collection of pAsurams sung by nammAzhwAr.
+
+SrIman nArAyaNan – paramapadham
+
+nammAzhwAr – AzhwArthirunagari
+
+nammAzhwAr himself highlights the greatness of SrIman nArAyaNan, nammAzhwAr himself and thiruvAimozhi in thiruvAimozhi 3.9.11:
+
+*ERkum perumpugazh vAnavar Isan kaNNan thanakku*  
+*ERkum perumpugazh vaNkurukUrch chatakOpan sol*  
+*ERkum perumpugazh AyiraththuL ivaiyumOr paththu*  
+*ERkum perumpugazh sollavallArkku illai sanmamE*
+
+The supreme lord kaNNan is the lord of nithyasUris and mukthAthmAs and is the most qualified to be glorified. nammAzhwAr (me) is the most qualified poet to to glorify such great SrIman nArAyaNan. This thiruvAimozhi is the most fitting prabandham to highlight the glories of emperumAn and nammAzhwAr. There is no re-birth in this samsAram for the ones who sing these 10 pAsurams of such thiruvAimozhi.
+
+In the beginning of thiruvAimozhi itself, nammAzhwAr declares that emperumAn blessed him with divine blemishless knowledge and devotion out of his own mercy. Subsequently, he establishes that emperumAn preached his own glories through the words of nammAzhwAr. Not only that, the most important 5 principles which are known as arththa panchakam are fully explained in this dhivya prabandham. This is explained beautifully in the “*mikka iRai nilaiyum*” thaniyan. This is why thiruvAimozhi is greatly glorified by all vaidhikas as the epitome of all literature/scriptures. piLLai lOkAchAryar compiled his most important work of [SrIvachana bhUshaNam](http://ponnadi.blogspot.in/p/aippasi-thula-masa-anubhavam.html) based on the principles explained in thiruvAimozhi. In AchArya hrudhayam, azhagiya maNavALa perumAL nAyanAr compares thiruvAimozhi with vEdham, vEdhAntham, ithihAsams, purANams, etc., and in the end declares that thiruvAimozhi is much greater than everything else. Similarly, he compares [thiruvAimozhi and bhagavAth gIthA](https://onedrive.live.com/fullscreen?cid=32ecdec5e2737323&id=documents&resid=32ECDEC5E2737323%21109&filename=githA_thiruvAimozhi-by-nAyanAr.pptx&authkey=!AG4TAHgkL2yVZqg&wx=p&wv=s&wc=officeapps.live.com&wy=y&wdModeSwitchTime=1415264251935) in detail and establishes categorically that thiruvAimozhi is much greater than gIthA as well. Thus, thiruvAimozhi is the most celebrated and comprehensive literature that is to be found in glorification of SrIman nArAyaNan, his names, forms, auspicious qualities, etc.
+
+bhagavath vishayam generally means any subject matter relating to SrIman nArAyaNan. But, in our sath sampradhAyam, bhagavath vishayam specifically means thiruvAimozhi and its meanings. SrIman nArAyaNan, out of his causeless mercy, blessed nammAzhwAr (and other AzhwArs) with divine blemishless knowledge and devotion. nammAzhwAr, after being blessed by emperumAn, explained the essence of 4 vEdhams through 4 dhivya prabhandhams.
+
+- thiruviruththam – rig vEdha sAram
+- thiruvAsiriyam – yajur vEdha sAram
+- periya thiruvandhAdhi – atharvaNa vEdha sAram
+- thiruvAimozhi – sAma vEdha sAram
+
+thirumangai AzhwAr presented the essence of vEdha angams (supplementary parts) through his six dhivya prabhandhams. Other AzhwArs presented the essence upa angams (additional supplementary) through their dhivya prabhandhams. emperumAnAr compiled SrIbhAshyam with the help of thiruvAimozhi to explain vEdhAntham precisely. Also, emperumAnAr ordered his dear sishya thirukkurugaippirAn piLLAn to write the first vyAkyAnam for thiruvAimozhi thereby starting the tradition of writing detailed commentary for thiruvAimozhi.
+
+emperumAnAr – SrIperumbUthUr
+
+The essence of sAsthram is arththa panchakam, i.e., to understand the nature of the five aspects – paramAthmA (God), jIvAthmA (Soul), upAyam (means), upEyam (goal) and [virOdhi (hurdle)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpams. This arththa panchakam is clearly explained in rahasya thrayam, i.e., thirumanthram, dhvayam and charama slOkam. dhivya prabhandhams in general and thiruvAimozhi specifically explains the arththa panchakam in a detailed manner. thiruvAimozhi also discusses the divine auspicious qualities of bhagavAn in great detail. This is why, our pUrvAchAryas spent their time fully engaged in discussing dhivya prabhandham and its meanings.
+
+thiruvAimozhi has 5 different vyAkyAnams (commentaries).
+
+- 6000 padi by thirukkurugaippirAn piLLAn
+- 9000 padi by nanjIyar
+- 24000 padi by periyavAchchAn piLLai
+- Idu (eedu) 36000 padi of nampiLLai documented by vadakku thiruvIdhip piLLai
+- 12000 padi (word-by-word meaning) by vAdhi kEsari azhagiya maNavALa jIyar
+
+padi is a type of measurement – usually one padi means 32 aksharams (letters).
+
+There are also several arumpadha viLakkams (detailed analysis of vyAkyAnams) which are available.
+
+nampiLLai – thiruvallikkENi
+
+Of these nampiLLai‘s Idu mahA vyAkyAnam is the most comprehensive and detailed vyAkyAnam for thiruvAimozhi. nampiLLai being an expert in both samskrutham and thamizh literature, presents the views of our pUrvAchAryas in relation to sruthi, smruthi, ithihAsams/purANams, etc., in the most relishable and authoritative way.  
+Out of bhagavAn’s divine will, nampiLLai instructs Idu mahA vyAkyAnam to be kept confidential and highlights that in the future, emperumAn himself will reveal the same to everyone through the most apt AchArya. The history of Idu being transmitted from nampiLLai to mAmunigaL can be viewed at.
+
+mAmunigaL‘s Idu kAlakshEpa gOshti in front of SrIranganAthan
+
+maNavALa mAmunigaL learns the Idu mahA vyAkyAnam (and all other vyAkyAnams) through thiruvAimozhi piLLai and becomes fully attached to them. Though he was a great scholar in ubhaya vEdhAntham (samskrutham and thamizh vEdhAntham) – he fully spent his energy in rejuvenating dhivya prabandham and the various vyAkyAnams. He becomes such an expert in Idu mahA vyAkyAnam that he was famously known as “eettup perukkar” (the one who explains the divine meanings of Idu vyAkyAnam in the most detailed and precise manner). SrI ranganAthan, desirous of hearing the Idu vyAkyAnam through mAmunigaL, orders mAmunigaL to lecture the divine meanings of thiruvAimozhi with its vyAkyAnams for a whole year, right in front of his main sanctum in periya kOyil (SrIrangam). mAmunigaL accepts the orders of emperumAn and delivers his lectures with great enthusiasm. He lectures the Idu vyAkyAnam mainly and explains the principles in relation to sruthi, smruthi, ithihAsams/purANams, pAnchArAthram, other vyAkyAnams of thiruvAimozhi and other dhivya prabhandhams etc. On the most auspicious Ani thirumUlam day, he performs sARRumuRai (completion) of his kAlakshEpam. periya perumAL himself appears as a small boy and submits “SrISailESa dhayApAthram” thaniyan (a verse of glorification) to mAmunigaL and accepts him as his own AchArya. From then onwards, the glories of bhagavath vishaya (Idu) kAlakshEpam become well established and the same have been carried out by our sath sampradhAya AchAryas regularly.
+
+Thus, we have seen the glories of thiruvAimozhi, Idu mahA vyAkyAnam and mAmunigaL. emperumAn has great love for all 3 of them and thus he himself heard the thiruvAimozhi vyAkyAnam through mAmunigaL in periya kOyil (SrIrangam).
+
+It is also common practice to explain thiruppallANdu and kaNNinuN chiRuth thAmbu vyAkyAnams before explaining thiruvAimozhi.
+
+- mAmunigaL highlights in upadhEsa raththina mAlai that “*vEdhaththukku Om ennumathu pOl*” – just like praNavam (OmkAra) is the essence of vEdham and is thus recited at the beginning of any vEdha pArAyaNam, thiruppallANdu highlights the identity of jIvAthmA and paramAthmA. So, thriuppallANdu is explained first to understand the sambandha gyAnam (knowledge about the relationship between jIvAthmA and paramAthmA).
+- mAmunigaL highlights in upadhEsa raththina mAlai that “*vAyththa thirumanthiraththin maththimamAm padham pOl*” – just like the “nama:” which explains the upAyam and is in the middle of thirumanthram, kaNNinuN chiRuth thAmbu explains the upAya gyAnam (knowledge about the means to reach emperumAn) and is explained next.
+- nArAyaNAya sabdham in thirumanthram explains the auspicious qualities of bhagavAn and kainkaryam. thiruvAimozhi is filled with narration of bhagavAn‘s auspicious qualities – every paththu (centum) is focussed on a particular quality of emperumAn, every padhigam (decad) is focussed on a particular quality of emperumAn and even every pAsuram is focussed on a particular quality of emperumAn. So, thiruvAimozhi explains the upEya gyAnam (knowledge about the ultimate goal – performing eternal kainkaryam after being overwhelmed with the auspicious qualities of bhagavAn). Thus thiruvAimozhi is explained in the end.
+
+Thus, one needs to study thiruppallANdu, kaNNinuN chiRuth thAmbu and thiruvAimozhi to get a full understanding of the important principles of our sath sampradhAyam.
+
+**vyAkyAnam for thaniyans** has been provided by piLLai lOkam jIyar.
+
+piLLai lOkam jIyar
+
+Many recent-time vidhwAns such as kAnchIpuram SrI u. vE prathivAdhi bhayankaram aNNangarAchAryar swamy have given wonderful and simple explanations for thiruvAimozhi pAsurams based on pUrvAchAryas‘ vyAkyAnams. SrImAn purushOththama nAidu swamy has also given very simple/elegant thamizh translation for eedu vyAkyAnam. With the help of all of these and the mercy of emperumAn, AzhwArs, AchAryas and [asmadhAchAryan](http://ponnadi.blogspot.in/p/acharyan.html), we will see the English translation for this wonderful dhivya prabandham. In our translation, we will see the word-by-word meaning from vAdhi kEsari azhagiya maNavALa jIyar‘s 12000 padi commentary and highlights from other vyAkyAnams wherever applicable/possible.
+
+- கோயில் திருவாய்மொழி – எளிய விளக்கவுரை
+- कोयिल तिरुवाईमोळी – सरल व्याख्या
+- ಕೋಯಿಲ್ ತಿರುವಾಯ್‌ಮೊೞಿ – ಸರಳ ವಿವರಣೆ
+- కోయిల్ తిరువాయ్మొళి – సరళ వ్యాఖ్యానము
+- kOyil thiruvAimozhi – Simple explanation
+- Introduction (e-book – <http://1drv.ms/1LBCXEZ>)
+  - bhagavath vishayam thaniyans (Invocation for studying thiruvAimozhi vyAkyAnams)
+  - [thiruvAimozhi thaniyans (Invocation)]( "thiruvAimozhi – thaniyans (Invocation)")
+  - avathArikai (Introduction)
+    - [Part 1]( "thiruvAimozhi – avathArikai (Introduction) – 1") – nanjIyar, periyavAchchAn piLLai and vAdhi kEsari azhagiya maNavALa jIyar’s introductions
+    - [Part 2]( "thiruvAimozhi – avathArikai (Introduction) – 2") – nampiLLai’s introductions
+- 1st centum
+- 2nd centum
+- 3rd centum
+- 4th centum
+- 5th centum
+- 6th centum
+- 7th centum
+- 8th centum
+- 9th centum
+- 10th centum
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका १ (नञ्जीयर्, पेरियाच्चाऩ् पिळ्ळै, वादिकेसरि) (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from **nanjIyar‘s introduction**
+
+In this world, without knowing the true nature of chith (soul), achith (matter) and Iswara (bhagavAn), without engaging in any of the proper means to achieve the ultimate goal, being engrossed in sensual pleasures, jIvAthmAs are fully drowned in this ocean of samsAram (material world) which is difficult to bear and cross-over. It is said in srI bhAgavatham 11.2.29 *“dhurlabhO mAnushO dhEhO dhEhinAm kshaNabangura: thathrApi dhurlabham manyE vaikuNtapriya dharSanam*” (It is very rare to acquire a human body which itself is temporary. Even rarer is to be blessed by the vision of one who is dear to srIvaikuNtanAthan). The human form is the best form to pursue the ultimate goal of liberation. Even if one desires for liberation, it may be limited to just being freed from samsAram as it is rarer to find one with the desire for ultimate form of liberation which is eternal kainkaryam to bhagavAn in srIvaikuNtam. Considering, this it can be easily understood that the desire to perform eternal kainkaryam to bhAgavathas (devotees) can be the rarest.
+
+In such samsAram, as a great fortune and boon for the samsAris (bound souls), nammAzhwAr appears in AzhwArthirunagari.
+
+- He acquired full/pristine knowledge by bhagavath prasAdham (mercy of bhagavAn).
+- He is glorified as the top-most of gyAnis – those who are most dear to him \[emperumAn\] as proclaimed by himself in gIthA 7.18 “*gyAni thu Athma Eva mE matham*” (that gyAni is my soul – this is my philosophy).
+- He is attached to emperumAn right from his birth and holds emperumAn as the one who sustains him (unlike samsAris who sustain themselves with food, water, etc).
+- He cannot bear even a moment considering anything other than bhagavAn as the goal. Like arjuna, dhaSaratha et al, he wants to pursue bhagavAn eternally and will still not be satisfied with his uncontrollable desire towards bhagavAn.
+- His glories are such that even srI mahAlakshmi and other dear consorts of srIman nArAyaNa, srI lakshmaNa, srI bharatha, srI gOpikAs et al, cannot be considered equivalent to him. Just like srI prahlAdhAzhwAn is considered as the best example of sAdhus (devotees), nammAzhwAr‘s each aspect can be considered as an example of many great personalities’ qualities.
+- While being completely overwhelmed by bhagavAn‘s auspicious qualities, considering himself as bhagavAn‘s servant, being situated at the top-most platform of exclusive devotion to bhagavAn, being in a mood of servitude and serving bhagavAn in all possible ways, his presence itself dispelling the ignorance (that exists in the form of ahankAram (considering AthmA as body) and mamakAram (considering oneself as the proprietor of oneself))  of everyone to purify them fully to make them eligible for eternal kainkaryam to bhagavAn in paramapadham, out of his overflowing emotions, he sang thiruviruththam, thiruvAsiriyam, periya thiruvanthAdhi and thiruvAimozhi dhivya prabandhams which clear all doubts which may arise from studying vEdham, vEdhAntham, ithihAsam, purANam etc.
+
+If this is the outcome of nammAzhwAr‘s overflowing emotion – how do these have proper count of pAsurams, proper grammatical structure etc? Just like by brahmA’s mercy/boon, the curse which was recited by vAlmIki out of sorrow (in seeing the male dove being hunted down by a hunter) turned into a slOka and eventually led to the reciting of srI rAmAyaNa, this prabandham (and other dhivya prabandhams) too came out to be perfect by the grace of bhagavAn.
+
+A series of questions are raised (if raised by persons who are not familiar with these principles) and answered by nanjIyar here:
+
+- In which category, would these dhivya prabandhams belong to? These dhivya prabandhams fall under the category of the main literature that focusses on purushArththam (ultimate goal).
+- How did these prabandhams come into existence?  Being engrossed in bhagavath anubhavam (divine experience with bhagavAn) which leads to great bliss that facilitated the arrival of these prabandhams.
+- What is the source for these prabandhams? How do we know the source? As learnt from the tune, the words in the prabandham itself etc., we can understand that the divine vision blessed by bhagavAn‘s mercy is the source for these prabandhams.
+- How would we know that these are pramANam (authentic source)? Since these prabandhams are pursued by great scholars of vEdhAntham and since these prabandhams reveal the essential principles to relieve oneself from samsAram, we can understand that these are authentic sources of information.
+- Who is the propagator for this? srIman nArAyaNa who is the divine consort of srI mahAlakshmi and who is the goal for everyone is the propagator of these prabandhams.
+- Who can learn these prabandhams? The ones who have detachment in worldly pleasures and who want to somehow serve bhagavAn in all ways are the persons qualified to learn these prabandhams.
+- Who is the enjoyer of these prabandhams? mumukshus (ones who seek liberation), mukthAthmAs (liberated souls), nithyasUris (eternally free souls) and srIman nArAyaNan are the enjoyers for these prabandhams.
+- What is the purpose of these prabandhams? To elaborate the nature of kainkaryam to bhagavAn which is most blissful.
+
+Again a series of objections are raised (by ignorant persons) to minimize the greatness of dhivya prabandhams and these are explained clearly by nanjIyar.
+
+- They are in nishidhdha (forbidden) language, so they should be discarded. Not necessarily – Though samskritham is considered as dhEva bhAshA (divine language) and other languages are considered inferior to samskritham, any devotional literature on hari (srIman nArAyaNa) is to be glorified irrespective of the language they are written in. This is explained by yamadharmarAja in mAthsya purANam. If the language is the only criterion to accept a literature, then one should accept extraneous literature which are written in samskritham, but which are contrary to vEdham as well. Since that is not meaningful, language alone cannot be used to determine the validity of the literature.
+- These are pursued by women, sUdhras et al, so they should be discarded. Not necessarily – It is by the great mercy of nammAzhwAr that even women, sUdhras et al can pursue these literature which reveal the essence of vEdham/sAsthram – this is actually a good reason to accept these greatly.
+- These are compiled by a sUdhra who doesn’t have the qualification to preach in the kaliyugam, so they should be discarded. Not necessarily – Since nammAzhwAr is most fortunate to be most dear to emperumAn himself who pursued nammAzhwAr for several births, who is the abode of bhagavAn‘s eternal mercy, who is expert in thathvam (truth), hitham (means) and purushArththam (goal), who is also an expert in preaching the same, who is even greater than vidhura, sabhari et al who are most dear to emperumAn, these prabandhams are to be pursued.
+- These are seen only in one place (thamizh dhEsam) not in many places, so they should be discarded. Not necessarily – Even thamizh is spoken in many places which are filled with great saints and even great scholars of samskritham crave to be born in those regions where thamizh is spoken to learn and recite dhivya prabandhams. Hence these prabandhams are to be pursued.
+- These are pursued by avaidhikas (ones who do not accept vEdham as pramANam), so they should be discarded. Not necessarily – these are so great that even avaidhikas are inspired and become transformed into vaidhikas, thus they should be glorified.
+- These speak about kAmam (love/lust) which is contradictory to sruthi and smruthi – so they should be discarded. Not necessarily – the kAmam spoken here is the same as bhakthi, upAsana, etc., that is spoken in vEdhAntham. So, these should be pursued.
+- These discard goals such as aiswaryam (worldly pleasures), kaivalyam (self-enjoyment) which are elaborated in sruthi and smruthi, so they should be discarded. Since aiswaryam and kaivalyam have the defects of being temporary and insignificant respectively, they can be discarded. So, these prabandhams should be pursued.
+- Further, due to these being revealed by bhagavAn‘s greatness,  revealing his nature clearly, being the trigger for one’s devotion, being the ones which nurture such devotion, giving endless pleasure just by hearing them, always quoting vEdhAntham for the principles explained in there, fully explaining brahmam (srIman nArAyaNa) as the ultimate cause of everything and explaining the principle of “*brahmagyAn mOksham*” (knowledge about brahmam leads to mOksham), the great scholars pursued these dhivya prabandhams as the most important ones among the literature which talk about purushArththam (goal).
+
+nammAzhwAr being fully knowledgable about bhagavAn, why does he feel separation from bhagavAn and sorrow from such separation? It is because, nammAzhwAr enjoys each auspicious quality of bhagavAn which leads to detachment from material pleasures and will further engage nammAzhwAr in bhagavAn’s qualities.  But since he would not be able to fully enjoy bhagavAn due to still being present in this material world, he feels great sorrow. For great devotees of bhagavAn who always engage their mind in bhagavath vishayam, even other materialistic persons/aspects may seem like suffering from separation from emperumAn. They would even feel sorry for others considering that they also are suffering in separation from emperumAn. Thus, nammAzhwAr goes through joy (when thinking about emperumAn‘s qualities) and sorrow (when thinking about presence in this material world) repeatedly.
+
+While it is generally said that one sustains, nourishes and enjoys with food, water etc., how is it that nammAzhwAr considers all of that to be emperumAn? Just as it is said in srI rAmAyaNam that all the inhabitants of ayOdhya consider srI rAma’s auspicious qualities as everything for them, the same can be said for AzhwAr as well. For such AzhwAr, samslEsham (union) means prathyaksha samAnAkAra gyAnasAkshAthkAram (the emotional experience which feels like real physical experience). vislEsham (separation) means AzhwAr trying to experience the same in physical form and being unable to do so, feeling great agony due to that. bhagavAn let this disruption in AzhwAr‘s experience happen to give him some time to digest the previous experience and to nurture the devotion of AzhwAr to the fullest extent. Due to this constant union and separation, AzhwAr reveals different aspects (mainly artha panchakam). Some pAsurams speak about bhagavAn‘s nature; some about jIvAthmA‘s nature; some about the upAyam (means); some about the palam (goal); some about the [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) (hurdles). The main goal is to know about the palam (goal) – the other four aspects are spoken to explain about the goal in detail.
+
+Firstly, in thiruviruththam, AzhwAr prays to bhagavAn to mercifully sever the existence in this material world (and to uplift him to the spiritual world). Then, in thiruvAsiriyam, he becomes blissful experiencing bhagavAn who is enjoyed by the ones who are relieved from this samsAram. In periya thiruvanthAdhi, having developed great devotion, he sustains himself by speaking/meditating on him. In thiruvAimozhi, AzhwAr speaks about bhagavAn who is fully qualified to be glorified by AzhwAr‘s devotion, who is seated on a divine throne in srIvaikuNtam with a divine form, divine ornaments, divine weapons, divine consorts etc., being served by the divine souls, who, out of his compassion, descends as vibhava avathArams (incarnations) to uplift jIvAthmAs and seeing that it is not sufficient to help them, he further descends as archAvathArams where everyone can approach him, develop their devotion, serve him and be uplifted. nammAzhwAr also understands and speaks about how emperumAn compassionately reveals himself, how emperumAn mercifully severs AzhwAr‘s worldly connection (without any effort from AzhwAr) and finally brings him to paramapadham as well. Further explanations will follow in each pAsuram, padhigam, etc.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+prathamAchArya (first AchArya) nammAzhwAr being unconditionally blessed by srIman nArAyaNa to uplift everyone out of his great compassion, revealed 4 prabandhams in thamizh language which bring out the essence of all of sAsthram and develop unlimited devotion towards bhagavAn who is filled with unlimited auspicious qualities for everyone (without any specific qualification). Among these, in thiruviruththam, AzhwAr prays/desires for the severance of worldly connection. In thiruvAsiriyam, he enjoys the auspicious qualities of emperumAn which are desired by the ones who are freed from samsAram. In periya thiruvanthAdhi, the devotion which was developed by such auspicious qualities was spoken. In thiruvAimozhi, he becomes fully satisfied and grateful by fully experiencing bhagavAn.
+
+In this thiruvAimozhi, the principles of elders that emphasis on srIman nArAyaNan who is the divine husband of srI mahAlakshmi, will himself be the means for jIvAthmAs in removing the hurdles which stop them from achieving him and will also himself bestow the ultimate goal of blissful kainkaryam in paramapadham. This prabandham fully explains the artha panchakam – five essential principles of paramAthma svarUpam (God), jIvAthma svarUpam (soul), upAya svarUpam (means), upEya svarUpam (goal) and [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpam (hurdles).
+
+In this, first 4 centums explain the paramAthma svarUpam and jIvAthma svarUpam, last 4 centums explain the [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpam and pala svarUpam and 5th and 6th centums explain the upAya svarUpam.
+
+In this, the first 2 centums speak about bhagavAn/paramAthmA. The 3rd and 4th centums speak about  the jIvAthmA. The 5th and 6th centums speak about saraNAgathi – total surrender. The 7th and 8th centums speak about the hurdles. And finally, the last 2 centums speak about the attainment of ultimate goal.
+
+**periyavAchchAn piLLai‘s introduction**
+
+This avathArikai follows very closely nanjIyar‘s vyAkyanam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका २ (नम्पिळ्ळै) (en)</summary>
+
+nammAzhwAr at the lotus feet of namperumAL
+
+nampiLLai
+
+**Highlights from **nampiLLai‘s introduction(s)**
+
+nampiLLai blesses us with 3 different introductions for thiruvAimozhi vyAkyAnam looking at it from 3 different angles. Since all 3 of them start with “*sriya:pathiyAy*” (being the husband of srI mahAlakshmi), they are known as mudhal (first) sriya:pathi, iraNdAm (second) sriya:pathi and mUnRAm (third) sriya:pathi. We will see the gist of each one of them now.
+
+**mudhal sriya:pathi – first introduction**
+
+Note: This is the first and most elaborate introduction explaining various aspects of nammAzhwAr and thiruvAimozhi.
+
+bhagavAn who is the divine consort of srI mahAlakshmi, who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to nammAzhwAr who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge. By his unconditional grace, such jIvAthmA (who was immersed in worldly pleasures) became nammAzhwAr who proclaimed that he took shelter of bhagavAn‘s lotus feet, realized the true nature of the essential principles and became blissful. As explained in srIvishNu purANam 5.6.28 “*brundhAvanam bhagavathA krushNEnAklishtakarmaNA\| subhEna manasA dhyAtham gavAm vrudhdhimabhIpsathA* \|\|” (The all capable krishNa vowed effortlessly that the thorny fields were to be transformed to fertile green fields for the cows for their gazing), bhagavAn transformed a bound jIvAthmA to become nammAzhwAr effortlessly to be fully realized in all the essential truths just like how he transformed the thorny forest of vrindhAvanam to a beautiful fertile field.
+
+nampiLLai then elaborates on how thathvams (truths) are explained in 17 philosophies – lOkAyadhika (chArvAka), Arhatha (jaina), the four schools of thought in baudhdha named vaibhAshika, sauthrAnthika, yOgAchara and mAdhyamika, naiyAyika (nyAya), vaisEshika, pAsupatha (Agama), sAnkhya (kapila), yOga (pathanjali), bhAtta, prabhAkara, mAyAvAdhi, bhAskara, yAdhavaprakAsa and EkAyana (one who accepts nArAyaNa’s supremacy without giving due importance to srI mahAlakshmi).
+
+nampiLLai then explains in detail as to how thathvams are understood in our philosophy. Our philosophy is based on [thathva thrayam](http://ponnadi.blogspot.com/p/thathva-thrayam.html) – the three thathvams viz chith (sentients), achith (insentients) and Iswara (God). These can be explained as one (single brahmam with multitude of attributes) when considered as prakAra (form/attribute) and prakAri (substance/object), i.e., Iswara as the prakAri (substance/object) and chith/achith as prakAra (form/attribute). Looking at the nature of the 3 different entities (chith, achith and Iswara), they can be considered as 3 separate entities.
+
+Then, chith, achith and Iswara are explained in detail. achith is explained as the abode of three guNas (qualities namely sathvam/goodness, rajas/passion and thamas/ignorance), eternal, always changing, etc. Iswara is explained as the one who can bestow both worldly pleasures or spiritual upliftment based on the desire of jIvAthmA. chEthana (jIvAthmA) is explained as eternal, miniscule, one who is made of gyAnam (dharmi gyAnam – consciousness) as well as one who has gyAnam (dharmabhUtha gyAnam – knowledge), unchanging and subservient to Iswara. For a jIvAthmA who realizes the true nature of oneself whether it is the desire for kaivalya mOksham (enjoying oneself) or being immersed in bhagavadh guNams (auspicious qualities of bhagavAn), he needs to accept bhagavAn as the upAyam (means) to achieve such goal. In any case, the focus of true knowledge is bhagavAn only. Any other knowledge is as good as ignorance. It is explained in srIvishNu purANam 1.19.41 “*thath karma yanna bandhAya sA vidhyA yA vimukthayE \| AyAsAyAparam karma vidhyAnyA silpanaipuNam*” (That action which does not lead to binding in this samsAram is good action. That knowledge which leads to liberation is true knowledge. Any action done for worldly pleasures is stressful. That knowledge which leads to any other goal than liberation is useless).
+
+To understand the nature of chith, achith and Iswara fully is very difficult. The best amongst such realized persons is nammAzhwAr. There is no one comparable to him amongst samsAris and nithyasUris. His glories are not known to himself, samsAris and bhagavAn himself. Since these glories were acquired by him through bhagavAn‘s mercy instead of his own efforts, he himself would not know his glories fully. Since there is no one like him who is present in this world, samsAris (materialistic persons) would not understand his glories. Since bhagavAn could not bless and transform any one like nammAzhwAr, he also would not understand AzhwAr‘s glories fully. He is beyond the limitation of both nithya vibhUthi (paramapadham) and leelA vibhuthi (material world). Unlike nithyasUris who are present in paramapadham which is conducive for being immersed in bhagavath vishayam, he is able to experience the same bliss in this material world which in itself is a huge impediment for bhagavath vishayam.
+
+As seen in other vyAkyAnams, it is rare to get human form, its rarer to have desire to serve bhagavAn and its rarest to have the desire to serve bhAgavathas. Thus, it is a great fortune for the jIvAthmAs to have AzhwAr being born in this world (for their upliftment). His birth is as good as bhagavAn‘s incarnation. Sun removes the external/physical darkness. bhagavAn removes the ignorance (which is internal darkness). AzhwAr ensures that whatever blessings he had received from emperumAn are shared with others as well. Just like brahmA blessed vAlmIki to have pure vision of srI rAma’s history, bhagavAn blessed AzhwAr to have pristine knowledge about the essential principles. As bhagavAn himself declares that the gyAnis are most dear to him in gIthA 7.18, he \[nammAzhwAr\] is the top-most of such gyAnis. Just like srI lakshmaNa who had great attachment for srI rAma from the time of birth itself, AzhwAr too was born with great attachment for bhagavAn . He is not attached to any goal, other than bhagavath kainkaryam, such as aiswaryam (material wealth), kaivalyam (self enjoyment) etc. Just like srI lakshmaNa said in srI rAmAyaNam ayOdhyA kANtam 31.25 “*aham sarvam karishyAmi*” (I will do all kainkaryams for you), AzhwAr too says in thiruvAimozhi 3.3.1 “*ozhivil kAlamellAm … vazhuvilA adimai seyyavENdum*” and sustains himself by serving bhagavAn always.
+
+Questions/objections raised and answers explained in nanjIyar‘s [avathArikai]( "thiruvAimozhi – avathArikai (Introduction) – 1") are also explained in detail here by nampiLLai. Similarly AzhwAr‘s samslEsham (union) and vislEsham (separation) are also explained here in detail. The purpose/objective of thiruviruththam, thiruvAsiriyam, periya thiruvanthAdhi and thiruvAimozhi are also explained elaborately.
+
+In the first padhigam (decad), emperumAn‘s auspicious qualities are enjoyed by AzhwAr. In subsequent padhigams, AzhwAr enjoys those qualities in greater detail.
+
+[thathva thrayam](http://ponnadi.blogspot.com/p/thathva-thrayam.html) – Iswara, achith, chith are again explained in detail by nampiLLai. Here nampiLLai explains that Iswara is none other srIman nArAyaNa. Also, the special nature of “nArAyaNa” name is explained here. Even though nArAyaNa, vAsudhEva and vishNu names establish bhagavAn‘s vyApakathvam (omnipresence – all-pervading nature), the word/name “nArAyaNa” explains bhagavAn‘s auspicious nature and qualities in a precise way. AzhwAr too, having understood the importance of that, affectionately uses that name to indicate srIman nArAyaNa‘s glories in the beginning, middle and end (everywhere) of thiruvAimozhi. Also, kainkaryam to the divine couple – srI mahAlakshmi and srIman nArAyaNa as the ultimate goal is well established by nammAzhwAr through his pAsurams. Subsequently the nature of jIvAthmA, upAyam (means), upEyam (goal) and [virOdhi (hurdles)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) are explained in detail. Followed by these, artha panchakam is also explained in detail.
+
+nampiLLai establishes how to conduct oneself in samsAram with vairAgyam (detachment). One cannot go to the forest and live in seclusion – even in the forest, Adhi bharatha became attached to a deer. One cannot perform penance in water – even in such situation, saubari became attached to family life seeing the community of fish. So, detachment does not mean staying in seclusion or doing difficult penances. But as said in thiruvAimozhi 1.2.3 “*nIr numadhu enRivai vEr mudhal mAyththu*“, one should give up ahankAram and mamakAram completely. One has to give up dhEhAthmAbimAnam (ahankAram) – considering oneself as the body and mamathA budhdhi (mamakAram) – considering the bodily relatives/properties as one’s own. Wherever one is located, one can develop such attitude in one’s own place of residence and pursue bhagavAn – this can be seen in the lives of king janaka and srI kulasEkarAzhwAr. Thus budhdhi thyAgam (detachment in mind/intelligence) is the most important aspect.
+
+To remove such hurdles, bhakthi yOga (that can be pursued by brAhmaNa, kshathriya and vaisya) and prapaththi (that can be pursued by the ones who declare that they have nothing in their hands) are identified as upAyam in vEdhAntham. nammAzhwAr establishes that his opinion is to accept prapaththi only as the upAyam (In arumpadham, prapaththi is equated to bhagavAn himself as stated in “*nyAsa ithi brahma*” – saraNAgathi means accepting bhagavAn as upAyam). Many pAsurams such as thiruvAimozhi 5.7.1 “*nORRa nOnbilEn*“, 5.7.10 “*ARenakku ninpAdhamE saraNAgath thanthozhindhAy*” etc., are cited to establish nammAzhwAr‘s views. Even while performing upadhEsam to others, he always instructs everyone to pursue the lotus feet of bhagavAn only as upAyam. He also explains that one has no engagement in karma, gyAna, bhakthi yOgams due to their nature (due to the involvement of self-effort) and establishes that he did not have any self-effort and emperumAn blessed him out of his unconditional mercy. He also establishes that anyone (even the ones filled with vices) can surrender to bhagavAn – emphasising that prapaththi is sarvAdhikAram (open for all).
+
+Though the adhikAri (who is devoid of anything in his side) is there and the upAyam (bhagavAn) is present, unless the upAya svIkAram (adhikAri pursuing bhagavAn) is there, the goal is not attained. Such upAya svIkAram is demonstrated by nammAzhwAr in his many pAsurams. He also establishes that “it is emperumAn who facilitates such upAya svIkAram” in many pAsurams. He establishes that one should have great attachment towards pursuing bhagavAn. He also explains to others that it is very easy to pursue bhagavAn. He also establishes that, this saraNAgathi (bhagavAn) is an independent upAyam that can ensure that the goal is achieved. For the ones who are attached to pursuing bhagavAn, they can pass their time in this world by engaging in the nectarean pAsurams of thiruvAimozhi and its meanings.
+
+For the ones who have thus pursued bhagavAn and spend their time in reciting/meditating thiruvAimozhi, AzhwAr establishes that initially one achieves victory/control over senses and ultimately achieves eternal kainkaryam. For an upAsaka (bhakthi yOga follower) such sense control is essential (and is acquired by one’s own effort). For a prapanna, such control is bestowed by bhagavAn. He also establishes that the source of such person’s bhakthi is also by the causeless mercy of bhagavAn. He also establishes that such bhakthi is nourished by bhagavAn himself. Finally, it is bhagavAn himself who eradicated AzhwAr‘s relationship in this material world and bestowed him the ultimate bliss in parampadham.
+
+Thus thiruvAimozhi presents these important five principles only. That is,
+
+- srIman nArAyaNa is the supreme God
+- jIvAthmA‘s true nature is to truly exist for bhagavAn‘s pleasure only
+- ultimate goal is to serve bhagavAn being induced by the loving devotion that was an outcome of experiencing bhagavAn‘s auspicious qualities
+- hurdles are ahankAram and mamakAram
+- the means to be freed from such ahankAram/mamakAram and attaining of ultimate goal of kainkaryam is the Lotus feet of the most easily approachable supreme bhagavAn only. And control of senses to ultimate attaining of kainkaryam in parampadham is done by bhagavAn himself.
+
+As explained by periya vangippuraththu nambi, the whole of thiruvAimozhi can be explained through hArItha samhithA slOkams “*prApyasya brahmaNO ruPam prApthuscha prathyakAthmana: \| prApthyupAyam palam prApthEs thathA prApthivirOdhi cha \|\| vadhanthi sakalA vEdhAs sEthihAsa purANakA: \| munayascha mahAthmAnO vEdha vEdhArththavEdhina:* \|\|” (vEdham along with vEdhAntham, ithihAsam, purANam, etc, establish the five essential principles – brahmam (bhagavAn), jIvAthmA (soul), upAyam (means), palam (goal) and [virOdhi (hurdles)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html).  The same is emphasised by great saints and sages who are well versed in the principles of vEdham).
+
+**iraNdAm sriya:pathi –  second introduction**
+
+Note: In this, thiruvAimozhi is explained as an elaboration of dhvaya mahA manthram. Also, the main essence of each centum is explained by nampiLLai.
+
+bhagavAn who is the divine consort of srI mahAlakshmi, who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to nammAzhwAr who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge.
+
+nammAzhwAr explains the meaning of dhvaya mahA manthram through thiruvAimozhi. In this, the first 3 centums (1 to 3) explain the second part of dhvayam. The second 3 centums (4 to 6) explain the first part of dhvayam. The next 3 centums (7 to 9) explain the auspicious qualities of bhagavAn, his \[jIvAthmA’s\] detachment towards his own AthmA and body, etc, and finally his eternal relationship with bhagavAn. In the last centum (10th) attainment of ultimate goal is explained.
+
+The main aspect that is revealed by nammAzhwAr in each centum is explained briefly by nampiLLai:
+
+- In the first centum, AzhwAr determines that eternal service to bhagavAn is the purushArththam (ultimate goal), sruthi (vEdham) is the most authentic source of such knowledge and that bhagavAn is none other than srIman nArAyaNa.
+- In the second centum, AzhwAr reveals his desire to be in paramapadham. Seeing that bhagavAn willingly accepts him and bestows him parampadham. AzhwAr says he does not want to force emperumAn to bestow him paramapadham and highlights that emperumAn‘s pleasure is his only goal.
+- In the third centum, bhagavAn sees the great desire in AzhwAr for kainkaryam and he engages AzhwAr in kainkaryam at thirumalai (thiruppathi). AzhwAr too craves for such kainkaryam and also extends it up to kainkaryam to bhAgavathas and performs vAchika kainkaryam (kainkaryam through his speech/words).
+- In the fourth centum, AzhwAr explains to others that the means to such kainkaryam is the lotus feet of bhagavAn and hurdle for ultimate kainkaryam to bhagavAn is the attachment towards aiswaryam (worldly pleasures) and kaivalyam (self-enjoyment). He also meditates on the same in his pAsurams.
+- In the fifth centum, AzhwAr clearly establishes that bhagavAn himself facilitates his lotus feet to be the means for removing the hurdles and bestowing the ultimate goal.
+- In the sixth centum, AzhwAr pursues such upAyam with the help of AchAryas and the recommendation of periya pirAtti (srI mahAlakshmi).
+- In the seventh centum, even after accepting bhagavAn as upAyam his desire of reaching parampadham for eternal kainkaryam is not fulfilled. Whatever interactions he experiences emotionally do not transform into physical/real experience. So, he cries out in separation.
+- In the eighth centum, understanding that the emotional experience cannot tranform into physical experience due to being present in samsAram, being in great agony, he thinks that he may still have some attachment towards self enjoyment or worldly pleasures and clearly declares that he does not have any attachment towards them.
+- In the ninth centum, bhagavAn clarifies to AzhwAr that there is no need for doubting AzhwAr‘s attachment towards bhagavath vishayam and tells him “I am nArAyaNa, capable of everything, I will fulfil all your desires”. Hearing that, AzhwAr greatly enjoys and glorifies bhagavAn‘s auspicious qualities such as sausIlyam etc.
+- In the tenth centum, AzhwAr explains how bhagavAn descends as thirumOgUr perumAL, shows him the archirAdhi gathi (the path which leads to paramapadham) and ensures that AzhwAr himself says “You fulfilled all my desires”.
+
+**mUnRAm sriya:pathi – third introduction**
+
+Note: In this, nammAzhwAr is compared to srI bharathAzhwAn who was fully subservient to srI rAma and who existed only for the pleasure of srI rAma.
+
+bhagavAn who is the divine consort of srI mahAlakshmi, who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to nammAzhwAr who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge.
+
+When he has unaware of the principles of chith, achith and Iswara, bhagavAn himself shows him that achith is to be given up, chith is the one to be pursued and Iswara is the top-most one to be pursued. Understanding that, AzhwAr realizes that this body is the hurdle for endless bliss in paramapadham and in thiruviruththam prays to bhagavAn to eradicate the hurdles that stop him from attaining that divine experience. bhagavAn then shows him all his greatness, simplicity (towards his devotees), divine beauty, etc., so that AzhwAr can enjoy them here in this world itself and AzhwAr enjoys that in thiruvAisiriyam. In periya thiruvanthAdhi, the overflowing love towards such bhagavAn is revealed. In thiruvAimozhi, AzhwAr explains that just like one who removes the indigestion, creates hunger and then feeds food, bhagavAn created the ruchi (desire) and that ruchi matured into parabhakthi, paragyAnam and parama bhakthi stages, removed his connection with this material world and finally attaining the ultimate goal in paramapadham.
+
+When srI bharathAzhwAn returned from his uncle’s place to ayOdhyA to serve srI rAma, kaikEyi called him “rAjan” (Oh! king) and put him in great agony (he always considered srI rAma as the king and himself as his servitor. He understood something was terribly wrong when called as king by his mother). nammAzhwAr‘s state was like this in thiruviruththam.
+
+After hearing that srI rAma was in chithrakUtam, srI bharathAzhwAn took along his mothers, the ministers, residents of ayOdhyA et al, hoping that seeing the tears in the eyes of every one srI rAma will return to ayOdhyA. Enroute, he is thinking that surely srI rAma would return with him when he bows down in front of srI rAma and pleads for his return. Thus he sustained himself by these positive thoughts. nammAzhwAr‘s state was like this in thiruvAsiriyam.
+
+srI bharathAzhwAn stayed in nandhigrAmam (the place outside ayOdhyA) for 14 years nurturing his desire to serve srI rAma. nammAzhwAr‘s state was like this in periya thiruvanthAdhi.
+
+Finally, when srI rAma returned to ayOdhyA, accepted the throne and ruled the kingdom, srI bharathAzhwAn served him in fitting manner. nammAzhwAr‘s state was like this in thiruvAimozhi.
+
+thiruvAimozhi‘s sangraham (shortened form) is first padhigam (decad). First decad’s sangraham is the first 3 pAsurams. First 3 pAsurams’s sangraham is the first pAsuram. First pAsuram’s sangraham is the first line in that pAsuram. This is similar to saying that the whole vEdham’s sangraham is thirumanthram. thirumanthram’s sangraham is praNavam. praNavam’s sangraham is akAram (the first letter of praNavam).
+
+mahAbhAratham and srI rAmAyaNam also have been compiled in this fashion of sangraha (shortened form) – visthara (elaborate form) method.
+
+Thus ends the 3 glorious introductions for thiruvAimozhi by nampiLLai.
+</details>
 </details>
 </details>

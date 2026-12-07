@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎळिवरु मियल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१४ - ०२</summary>
 
 ऎळिवरु मियल्विऩऩ् निलैवरम् पिलबल पिऱप्पाय्,  
@@ -34,7 +33,7 @@ and is outside and inside of everything:
 सौलभ्यवन्ने स्वभाववागि उळ्ळवनू, नॆलॆयू मितियू इल्लदवनू, हलवारु हुट्टुगळन्नु पडॆदवनू, बॆळगुव समस्त कल्याणगुणगळुळ्ळवनू, मॊदलु इल्लदवनू, कॊनॆ \(नाश\) इल्लदवनू, बिडुगडॆये \(मोक्षवे\) आगिरुववनू, तिळिवळिकॆयन्नुण्टुमाडुव स्थितियल्लि यावागलू इरुववनू, समस्तक्कू ऒडॆयनादवनू, अनुग्रहिसुवन्थ \(तुम्बिकॊडुवन्थ\) कृपॆयिन्द कूडिदवनू, अन्तरङ्गदल्लिरुववनू, बहिरङ्गदल्लिरुववनू आदवनन्नु आश्रयिसु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सौलभ्यैक-स्वभावः जनन-नियतता-कार्य-भेद-व्यवस्था-
 शून्यो [[मोनादि|मीनादि]]-नानाकृतिर् अखिल-लसत्-सद्-गुणो जन्म-शून्यः ।
@@ -44,7 +43,10 @@ and is outside and inside of everything:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नानाजन्मसु च स्वयं किल विशन्नैयत्यहीनोऽस्थिरः कल्याणाम्बुधिरप्यनादिनिधनः प्रत्यक्षतेजोनिधिः । मोक्षज्ञानफलप्रदश्च सततं साकल्यतश्वेश्वरो लोकानामुपकारकोऽस्ति दयया स्वीयोऽपि बाह्योऽस्स्यसौ ॥
+नाना-जन्मसु च स्वयं किल [[विशयत्यहीनो७स्थिरः|विशन् नैयत्य-हीनो ऽस्थिरः]]  
+कल्याणाम्बुधिर् [[अनादिनिधनः|अप्य् अनादि-निधनः]] प्रत्यक्ष-तेजो-निधिः ।  
+मोक्ष-ज्ञान-फल-[[प्रद सततं|प्रदश् च सततं]] [[साकल्य तक्षेश्वरो|साकल्यतश् चेश्वरो]]  
+लोकानाम् उपकारको ऽस्ति दयया स्वीयो ऽपि [[बाह्य७सौ|बाह्यो ऽप्य् असौ]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -203,7 +205,7 @@ The Lord is the very personification of simplicity, which helps all His numerous
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:2. The systematic exposition of Lord Śrīman Nārāyaṇa’s saulabhyaguṇa**
 
@@ -327,11 +329,117 @@ If asked, ‘how the Lord’s qualities exist?’, the Āḻvār resolves it as,
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! निम्म ऒन्दुस्थितियू, वरवु-ऒन्दु नियतियू, इल इल्लदॆ, फल-अनेक प्रकारवाद, पि- प्पाम्-अवतारगळुळ्ळवनागि, मुदलिल्ल- आदियिल्लद, केडिल-अन्नविल्लद, मुनलम् (पूर्णाननादि) कल्याण गुणगळॆल्ला, ऒळवरु- प्रकाशिसुवन्तॆ, ऎळिवरुम्‌ इयर्न सौल भवन्नॆ स्वभाववागियुळ्ळव; नीडाम्-मोक्षवॆम्ब, तॆळितरु- विशदज्ञानवन्नुण्टुमाडुव, अदुनिन्नु आस्पतियन्नु, मुवदुम्- पूर्णवागि, ऒविर्लसन्नतवागियुळ्ळ, इर्यो-स्वामियू, (आद 
-26 
-प्रथम शतक, 
-भगवनु); अळिवरु- उपकारकवाद, अरुळिनोडु- कृपॆयॊडनॆ, अमैन्नु-कूडिदवनागि, कत्तर्न (आश्रितरिगॆ) अन्यरङ्गदल्लिरुववनु; (पुतर्न इतररिगॆ) बाह्यनु.
+(२) ऎळिवरुमियल्लिन निवरल, पलपिप्पाय,  
+ऒळिवरु मुनलम् मुदलिल केडिल, वीडाम,  
+तॆळिदरु निमैयविर्ल मुुवदुमि  
+अळिवरु मरुळिनोडकत्तर्न प्रतन नमैन् ॥
 
-ता॥ (सर्वेश्वरन सौलभ्यवन्नु स्मरिसि तावे चिरकाल नोपाविष्ट रागिद्द शठारिमुनिवररु पुनः प्रबुद्धरागि इल्लि परोपदेशव माडु तारॆ. सर्वेश्वरनु तन्न सौलभ्यदिन्द नानाप्रकारवाद अवतारगळन्नु माडुवाग ऒन्दुविधवाद स्थितिय नियतियू इल्लदवनागिद्दाग्यू आद्यन्तविल्लद परिपूर्ण कल्याणगुणगळुळ्ळवनागि दिव्यतॆयोनिधि यागि, यावागलू मोक्षानफलप्रदनागि एकादस्थितियुळ्ळव नागियू चॆन्नागि प्रकाशिसुत्तिद्दानॆ मत्तु सकल लोकोपकारक वाद तन्न कृपागुणदिन्द आश्रितरिगॆ अरङ्गप्रियनागियू, असाश्रित रिगॆ बाह्यनागि (दुर्लभनागियू इरुत्तानॆ.
+**ता॥** (सर्वेश्वरन सौलभ्यवन्नु स्मरिसि तावे चिर-काल [[नोपाविष्ट रागिद्द|मोहाविष्टरागिद्द]] शठारि-मुनिवररु पुनः प्रबुद्धरागि इल्लि परोपदेशव [[माडु तारॆ|माडुत्तारॆ]].) सर्वेश्वरनु तन्न सौलभ्यदिन्द नाना-प्रकारवाद अवतारगळन्नु माडुवाग ऒन्दु विधवाद स्थितिय नियतियू इल्लदवनागिद्दाग्यू आद्यन्तविल्लद परिपूर्ण-कल्याण-गुणगळुळ्ळवनागि [[दिव्यतॆयोनिधि यागि|दिव्य-तेजो-निधियागि]], यावागलू [[मोक्षानफलप्रदनागि|मोक्ष-ज्ञान-फल-प्रदनागि]] एकादश-स्थितियुळ्ळवनागियू चॆन्नागि प्रकाशिसुत्तिद्दानॆ. मत्तु सकल-लोकोपकारकवाद तन्न कृपा-गुणदिन्द आश्रितरिगॆ [[अरङ्गप्रियनागियू|अन्तरङ्ग-प्रियनागियू]], असाश्रितरिगॆ बाह्यनागियू (दुर्लभनागियू) इरुत्तानॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎळिवरुम् इयल्विऩऩ् निलैवरम् पिलपल पिऱप्पाय्  
+ऒळिवरु मुऴुनलम् मुतलिल केटिल वीटाम्  
+[[P95]] तॆळितरुम् निलैमैयतु ऒऴिविलऩ् मुऴुवतुम् इऱैयोऩ्  
+अळिवरुम् अरुळिऩोटु अकत्तऩऩ् पुऱत्तऩऩ् अमैन्ते.  
+
+eLivarum iyalvinan nilai varambu ila pala piRappAi oLi varum mazhu nalam mudal ila kEDu ila vIDAm teLi taru nilaimaiyadu ozhivilan muzhuvadum iRaiyOn aLivarum aruLinODu agattanan purattanan amarndE.
+
+"iRaiyOn eLivarum iyalvinan; nilai varambu ila pala piRappAi oLi varum mudal ila kEDu ila, muzhu nalam vIDAm teLi tarum adu nilaimai muzhuvadum ozhivilan, aLi varum aruLinODu amaindu agattanan purattanan" - BhagavAn is One who has saulabhyam as a natural guNam; This is evidenced by His taking different incarnations in different forms, while being in no way constrained by the limitations of any of these forms; on the other hand, He is of Infinite effulgence in these incarnations, endowed with Infinite Bliss, and bestows the ability for His devotees to enjoy Him fully (SrI vaikuNTham), and at the same time He is inaccessible to those who are not devoted to Him. svAmi DeSikan captures the primary guNa to be enjoyed in this pASuram through the phrase: "adhikatara guNa ananta divya avatArAt" - He is anantasulabhan as revealed by His taking many divine births, in many forms, with all His kalyANa guNa-s, and thus being easily accessible to everyone who desires to attain Him.
+
+pUrvAcArayas' anubhavam is that when NammAzhvAr sang His sulabhatvam in the previous pASuram by being tied to the mortar, AzhvAr lost consciousness because of His deep meditation in this extreme simplicity of emperumAn, and when he recovered after six months, he continued with his anubhavam of BhagavAn's sulabhatvam once again in pASuram 1.3.2, and now he sings about how BhagavAn makes Himself easily available to those who desire to attain Him through His divine incarnations.
+
+[[P96]] sulabhatvam is BhagavAn's nature - eLivarum iyalvinan. There is no constraint to the varNa in which He will take His incarnation; there is no constraint to the acts that He will perform during His incarnations; He will take His incarnations in human forms, or as fish, tortoise, or anything else that He chooses, but He will not be subject to any limitations of any kind in any of His incarnations - nilai varambu ila pala piRappu. The veda declares this as - ajAyamAno bahudhA vijAyate. In particular, He will bestow moksham to those who deserve it during these incarnations as well - as exemplified by His giving moksham to the maruda trees. He will show His viSva rUpam, and at the same time He will bend down and be a charioteer for His devotee. But His guNa of moksha pradatvam will never be away from Him - vIDu Am teLi tarum adu nilaimai muzhuvadum ozhivilan. Thus, BhagavAn is agattanan - antara'ngam or One Who is intimate to those who are devoted, and at the same time, purattanan - inaccessible to the others.
+
+SrI UV notes that His divine incarnations are of more benefit for the devotees than even His form in SrI vaikuNTham, in the sense that more of His kalyANa guNa-s are revealed for us to enjoy during His incarnations in our midst. This is the significance of the word adhika-tara in svAmi DeSikan's description of emperumAn's guNa for this pASuram - adhika-tara guNa ananta divya avatArAt.
+
+svAmi DeSikan sings the avatAra rahasyam (the six rahasya-s about BhagavAn's incarnations) of BhagavAn in Slokam 17 of his SaraNagati dIpikA. The explanation for this Slokam can be easily found in the bhakti list archives and www.sundarasimham.org (E-Book No.57) and other sources.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+nammAzhwAr started speaking about bhagavAn‘s simplicity in his avathArams, but after meditating on his unlimited simplicity of being bound in the mortar and trembling out of fear, AzhwAr who is beyond the control of prakruthi (matter/body), became controlled by prakruthi (fainted and became unconsicous) and then after regaining consciousness started elaborating bhagavAn‘s simplicity.
+
+**Highlights from nanjIyar‘s introduction**
+
+After enjoying emperumAn‘s saulabhyam (simplicity), AzhwAr starts instructing about his saulabhyam in a detailed manner.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subseqently, AzhwAr instructs about the speciality of emperumAn‘s avathArams.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Becoming bewildered after experiencing emperumAn‘s saulabhyam, AzhwAr faints and stays unconscious for 6 months. Subsequently, he becomes conscious again and starts instructing about his saulabhyam in detail.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+It is well-known that hailing “eththiRam” (how is this possible?) AzhwAr fainted and remained unconscious for 6 months. When he was lying unconscious madhurakavi AzhwAr and his associates carefully took care of him just like srI guhap perumAL (guhan) watched sIthA pirAtti and srI rAma sleeping during their visit to his place. It looked similar to birds thronging a well-ripened fruit-bearing tree.
+
+When sIthA pirAtti and srI rAma were traveling, they rested at guha’s place and guha watched them carefully. When bharathAzhwAn came looking for them, guha showed him the place where they rested. bharatha became unconscious thinking about them (having had to rest with very minimal comforts contrary to the princely life they were used to) and later regained consciousness. Similarly, AzhwAr too lost his consciousness thinking about emperumAn‘s saulabhyam.
+
+As a great fortune for the sAthvikas (good persons – fully devoted to emperumAn) of AzhwArthirungari, as said in thiruviruththam 100 “*nallAr navil kurugUr*” (AzhwArthirungari which is the abode of good persons), he regained conscious. When he asked where he stopped before losing consciousness, madhurakavi AzhwAr and others carefully told him, “You said ‘*eththiRam*‘ and fainted” instead of reminding about “*paththudai adiyavarkku eLiyavan*” which may cause him to faint again.
+
+In the first pAsuram, he experienced emperumAn though he wanted to instruct others. In this pAsuram, he starts instructing others.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nilai – a position (without discriminating based on birth, activities etc)  
+varambu – boundary  
+ila – not having  
+pala – many different types of  
+piRappAy – one who is with (such) births  
+mudhalila kEdila muzhunalam – full auspicious attributes which are without beginning and ending  
+oLivarum – radiant  
+eLivarum iyalvinan – having natural simplicity  
+vIdAm – (even being like this) mOksham  
+theLi tharum – that which gives clarity  
+adhu – that  
+nilaimai – position  
+muzhuvadhum – completely  
+ozhivilanAna – ever-existing  
+iRaiyOn – swAmy (master)  
+aLivarum – naturally helpful  
+aruLinOdu – with mercy  
+amaindhu – present  
+agaththanan – residing within the devotees  
+puRaththanan – staying away from the others
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn appears in different types of life without any boundary with his full auspicious qualities which are without both a beginning and and end. Despite being supreme, he is naturally simple and is radiant because of that and though he is simple, he is still capable of liberating any one which leads to pristine knowledge about everything. Such ever-existing emperumAn who is our master who is naturally helpful, is mercifully present within his devotees and stays away for the others. From this, it can be understood that his qualities shine radiantly in his incarnations (even more than in paramapadham).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Being simple means assuming different forms of life without discriminating between them (being born in human, animal, plant etc forms) and their activities. Even while being born in such forms, he carries along all his eternal auspicious qualities and abilities such as giving mOksham to others etc. Being born like this, he presents himself to his devotees and for the others he is unapproachable.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *eLivarum iyalvinan* – Having simplicity as a natural quality. He is not simple towards his friends alone – even towards others he manifests his simplicity. Everyone is simple at times. For him its always present – it is svarUpam (natural) for him.
+- *nilai varambila* – pUrvAchAryas explained this as “there is no condition on the type of birth and type of activities”. But bhattar explained it as “there is no condition in any type of birth – but whatever may be the birth, he is not limited”. Even while being a charioteer for arjuna (which is considered very humble), he manifested viswarUpam. Similarly, he was going to rudhran at kailAsam seeking offspring but on his way he gives mOksham to gaNtA karNan. He lifted gOvardhana hill, being a seven year old boy. Thus there is no boundary for him even in humble situations – the only aim for him is to protect his devotees and he will do it in any situation.
+- *pala piRappAy* – Many many births. He himself (who is absolutely knowledgable) says in gIthA 4.5 “*bahUni*” (many). vEdham which says truth as it is, says in purusha sUktham “*bahudhA vijAyathE*” (many births). AzhwArs who are blessed by bhagavAn with flawless knowledge say “*pala piRappu*” (many births). He likes to present himself in such forms (instead of showing his supremacy) and does not feel guilty about it.
+- *oLivaru muzhunalam* – Unlike jIvAthmA who acquires a body due to karmA which leads to hiding of his knowledge etc., bhagavAn‘s birth means “The humbler his form, the more radiant his auspicious qualities” (since he takes them on willingly to help others). In yajur vEdham its seen “…*sa u srEyAn bhavathi jAyamAna:*” (…that bhagavAn takes birth. After taking birth, he acquires great radiance). Here “u” is explained as “Eva” (only) which means, he becomes great only by descending into this samsAram with various forms.
+- *mudhalila kEdila* – These qualities are eternal – they do not appear and disappear.
+- *vIdAm*… – mOksha pradhathvam (granting of mOksham) is separately explained because the whole purpose of his births is to uplift others. *theLi tharu* – that which gives absolute knowledge – when the jIvAthmA reaches paramapadham, he gets full knowledge. This samsAram is such that, it is even capable of confusing bhagavAn himself (In arumpadham, it is highlighted that, this is explained to show the difference between samsAram and paramapadham – not to say that bhagavAn can be confused in this material world).
+- *iRaiyOn* – Only bhagavAn has the quality of mOksha pradhathvam (granting of liberation). Even in avathArams, that quality is preserved by him.
+- *aLivarum aruLinOdu* – compassion as necessary; unconditional compassion.
+- *agaththanan* – For his devotees (pANdavas for example), he will present himself as a humble messenger who ties the envelope of message \[on a palm leaf\] around his neck and goes to the destination.
+- *puRaththanan* – For others (kauravas for example), even in such state of being so humble, they cannot approach/accept him.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ वळवेऴुलहिन् मुदलाय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३५ - ०१</summary>
 
 वळवे ऴुलगिऩ् मुदलाय्  
@@ -41,7 +40,7 @@ I think of you and suffer and suffer:
 सुन्दरसमृद्धवाद एळु लोकगळिगू मेल्पट्टवराद नित्यसूरिगळ ऒडॆयनन्नु, अतिक्रूरवाद पापगळन्नु माडिद नानु, ’कळ्ळतनवन्नु प्रकटिसुवन्तॆ बॆण्नॆयन्नु बाचि तिन्द कळ्ळने’ ऎन्नुत्तेनॆ. आमेलॆ \(बिरियुव\) मल्लिगॆयन्नु सूचिसुवन्तॆ मुगुळ्नगॆयुळ्ळ नप्पिन्नैदेविगोस्कर श्रेष्ठरू बलिष्ठरू आद गोवळर ऒडॆयनागि यौवनद एळुगूळिगळन्नू हिडिदु अडगिसिद नन्न स्वामिये ऎन्दु नॊन्दु चिन्तिसि ऎन्नुत्तेनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्मृत्वा [[सधिक|??]]-सप्त-लोक-करणं [[सुरोश्वरं|सुरेश्वरं]] [[दुनिरा-|दुर्निरा-]]
 [[साघो|साधो]] ऽहं स्फुट-मोष-मुष्ट-नवनीतादेति [[सोदन्|सीदन्]] शठ ! ।
@@ -51,7 +50,10 @@ I think of you and suffer and suffer:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मूलं सप्तजगत्ततेश्च मनसा सूरीन्द्रनाथं स्मरन् देहेऽहं शिथिलेन्द्रियश्च वचसा पापी वदाम्येव हि । धूर्त त्वं नवनीतचोर इति च स्मेराननां तां प्रियां नीलां प्राप्तुमहो वृषानपि विभो सप्तावधी श्वेत्यपि ॥
+मूलं सप्त-जगत्-ततेश् च मनसा [[सरीननाथं|सूरीन्द्र-नाथं]] स्मरन्  
+देहे ऽहं शिथिलेन्द्रियश् च वचसा पापी [[वदाद्योव|वदाम्य् एव]] हि ।  
+धूर्त त्वं नवनीत-चोर इति च [[सैराननां|स्मेराननां]] तां प्रियां  
+नीळां [[प्राप्पु महो ! वृषानपि विभो ! सावधीश्चत्यपि|प्राप्तुम् अहो ! वृषान् अपि विभो ! सप्तावधीश् चेत्य् अपि]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -184,7 +186,7 @@ Of bewitching smile, and (pretend to) thaw down in ecstasy?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:1. Nammāḻvār scorned the Lord Śrīman Nārāyaṇa**
 
@@ -340,16 +342,148 @@ To this verse, it shall be commented as follows. Nammāḻvār felt sorry and de
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र- वळम्-श्लाम्यवाद, एलर्गि - सप्तलोकगळिगू, मुद लाय कारणभूतनाद, नानोर् - नित्यसूरिगळिगॆ, इय्य-स्वामि याद भगवानन्नु, अरुविनैर्य-अत्यन् पापियाद नानु, निनैन्नु मनस्सिनिन्द भाविसि, नैन्नु - शरीरशैथिल्यवन्नु हॊन्दि, कळवु ए - चौरवु मेलक्कॆ प्रकाशिसुवन्तॆ, वॆण्णॆ- बॆण्णॆयन्नु, तॊडुवुण्ण मरसिकॊण्डु भक्षिसिद, का-वञ्चकने ! ऎन्न-ऎन्दु करॆयुवॆनु; पियु-अदू अल्लदॆ, तळवु-मॊट्टॆ मॊग्गिनन्तॆ, एप्रकाशिसुव 
-750 
-प्रथम शतक, 
-मुवल' - (दन्तपगळिन्द मन्दहासवन्नु तोरिसुत्तिरुव, पिक्कु-नप्पि ऎम्ब नीळादेविगॆ, आय्-भव्यनागि, वल्-प्रबल राद, आनाय‌-गोपरिगॆ, तवनाय-श्रेष्ठनागि, (निन्तु), इळम् यौवनदिन्द मदिसिरुव, ए एम्-एळु वृषभगळन्नू, तुविय- मर्दनमाडिद, ऎन्याय-नन्न स्वामिये!, ऎर्न्-ऎन्दु करॆयुवॆनु.
+(१) वळवेलर्कि मुदलाय वानोरिय्कॆ,  
+यरुविनैर्य कळवे वॆण्णॆय तॊडुवुण्ण कट्टा वॆर्स्ट,  
+पियु तळवेमुलंवल् पिकाय ऎल्लानाय‌,  
+तलैवनाय इळवेट्‌न विय वायस्ट निनैन्नु नै ॥
 
-ता॥ (नित्यसूरीननाद भगवनन्नु मनोवाक्कायगळिन्द नानु दूषिसिदॆनॆन्दु इल्लि हेळुत्तारॆ) सप्तलोकगळिगू कारणभूत नाद नित्यसूरीश्वरनन्नु अत्यन्त पापियाद नानु मनस्सिनिन्द ध्यान माडि शरीरदल्लि शैथिल्यवन्नु पडॆदु वाक्सिनिन्द ई प्रकार दूषिसुवॆनु. “निन्न चौरवु प्रकाशिसुवन्तॆ मरसिकॊण्डु बॆण्णॆयन्नु भक्षिसिद वञ्च कने ! मत्तु प्रकाशवाद मन्दहासवुळ्ळ (नप्पि ऎम्ब) नीळादेवि यन्नु हॊन्दुवुदक्कोस्कर गोपकुल श्रेष्ठनागि निन्तु यौवनदिन्द मदिसि इद्द सप्त वृषभगळन्नू मर्दन माडिद नन्न स्वामिये!- ऎ०दू करॆयुवॆनु,
+**ता॥** ([[नित्यसूरीननाद|नित्य-सूरीन्द्रनाद]] [[भगवनन्नु|भगवन्तन्नु]] मनोवाक्कायगळिन्द नानु दूषिसिदॆनॆन्दु इल्लि हेळुत्तारॆ.) सप्त-लोकगळिगू कारण-भूतनाद नित्य-सूरीश्वरनन्नु अत्यन्त-पापियाद नानु मनस्सिनिन्द ध्यानमाडि शरीरदल्लि शैथिल्यवन्नु पडॆदु वाक्सिनिन्द ई प्रकार दूषिसुवॆनु: "निन्न चौरवु प्रकाशिसुवन्तॆ मरसिकॊण्डु बॆण्णॆयन्नु भक्षिसिद वञ्चकने ! मत्तु प्रकाशवाद मन्द-हासवुळ्ळ (नप्पिन्नै ऎम्ब) नीळा-देवियन्नु हॊन्दुवुदक्कोस्कर गोप-कुल-श्रेष्ठनागि निन्तु यौवनदिन्द मदिसि इद्द सप्त वृषभगळन्नू मर्दनमाडिद नन्न स्वामिये !" ऎन्दु करॆयुवॆनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, in his present mood of self-denouncing humility, feels that he has defiled and desecrated the Supreme Lord by word, when he recounted His mysterious deeds and addressed Him as ‘My Sire’, by thought, when he meditated on Him, and by deed, when he melted down, in ecstasy, as it were, a mockery of devotion.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वळवेऴ् उलकिऩ् मुतलाय वाऩोर् इऱैयै अरुविऩैयेऩ्  
+कळवेऴ् वॆण्णॆय् तॊटुवुण्ट कळ्वा ऎऩ्पऩ्, पिऩ्ऩैयुम्  
+तळवेऴ् मुऱुवल् पिऩ्ऩैक्काय् वल्लाऩ् आयर् तलैवऩाय्  
+इळवेऱेऴुम् तऴुविय ऎन्ताय् ऎऩ्पऩ् निऩैन्तुनैन्ते.  
+
+vaLa Ezh ulagin mudalAya vAnOr iRaiyai aru vinaiyEn kaLavEzh veNNai toDu uNDa kaLvA enban, pinnaiyum taLavEzh muRuval pinnaikkAi vallAn Ayar talaivanAi iLa Ezh ERum tazhuviya endAi enban ninaindu naindE.
+
+vaLam Ezh ulagin mudalAya vAnOr iRaiyai, aruvinaiyEn kaLavEzh veNNai toDu uNDa kaLvA enban; pinnaiyum ninaindu naindu, taLavEzh muruval pinnaikkAi vallAn Ayar talaivanAi iLa Ezhu ERum tazhuviya endAi enban – BhagavAn is the Lord of all the seven worlds, as well as the Lord of all the beings in nitya vibhUti; but I, full of all sins, call Him a cheat who stole butter in AyarpADi. Then again I think of His greatness, and realize that He is my Lord who took birth among the cowherds, and as the Leader of the cowherds, destroyed the seven mighty young bulls through His valor for the sake of the sweet smiling nappinnai.
+
+svAmi DeSikan presents the guNam enjoyed by AzhvAr in this pASuram through the words "kshudra AhvAna AbhimukhyAt"; kshudra means 'lowly'; AhvAna means 'being called'; Abhimukhyam means 'favorable disposition'. The [[P149]] phrase means that He brings Himself down to the level where many call Him lowly names such as "kaLvA" - a butter thief, 'Ayar taliavan' – chief of a bunch of (illiterate) cowherds, etc.; yet He treats them as His friends, interacts with them at their level, and blesses them. This is because of His extreme sauSIlyam.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "akhila jagad eka kAraNa bhUtanAi, ayarvaRum amarargaL adhipatiyAnavanai, veNNai kaLavu koNDu amudu Seyda kRtrimanE enRu kshudramAna pErAlE Solla, adu koNDu abhimukhan AgaiyAlum" – When this Lord of all worlds and Lord of all the gods and nitya sUri-s gets called by lowly names such as "the mischievous one who stole butter", He still is favorably disposed to them. This behavior is clearly indicative of His sauSIlyam.
+
+Other well-known instances of His sauSIlyam are His letting Himself be tied to the mortar by YaSodA with a rope, and then feigning fear and crying after He got tied just to satisfy her; His introducing guhan to PirATTi as His friend, and introducing PirATTi to guhan as 'your friend'. svAmi DeSikan gives a few other instances in his dayA Satakam Slokam 65:
+
+निषादानां नेता कपि कुल पतिः काऽपि शबरी  
+कुचेलः कुब्जा सा व्रजयुवतयो माल्यकृदिति।  
+अमीषां निम्नत्वं वृषगिरि पतेरुन्नतिमपि  
+प्रभूतैः स्रोतोभिः प्रसभमनुकम्पे समयसि॥  
+
+nishAdAnAm netA kapi-kulatapatih kA'pi SabarI
+
+kucelah kubjA sA vraja-yuvatayah mAlya-kRt iti ।  
+
+[[P150]] amIshAm nimnatvam vRsha-giri-pateh unnatimapi
+
+prabhUtaih srotobhih prasabham anukampe samayasi ॥  
+
+---dayA Satakam, 65 Instances mentioned in the above Slokam are: His closeness to guhan – the chief of hunters, sugrIvan – the leader of monkeys, SabarI – a huntress, the hunch-backed woman, the utterly poor Kucelar who did not even have decent cloths to wear, the gopi-s who were too ignorant to be even capable of distinguishing their right hand from their left hand, the poor mAlAkArar who lived by making flower garlands, etc. svAmi DeSikan points out that the greatness (unnati) of emperumAn on the one hand, and the lowliness (nimnatvam) of the likes of us, are just made equal (samayasi) by dayA devi's anukampA (dayA). That is His sauSIlyam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – AzhwAr is grieving saying “I, who am most abominable, have dishonoured the most distinct emperumAn with my mind, words and deeds”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram – AzhwAr says he dishonoured sarvEsvaran (who sustains/cures everyone) through his three karaNams (instruments – mind, words and deeds) like mixing of poison in nectar.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – AzhwAr says he dishonoured that emperumAn who is enjoyed by nithyasUris with his mind, words and deeds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaLam – big/spacious (great)  
+Ezhulagin – for the seven worlds  
+mudhalAya – etc (and other areas of the material realm)  
+vAnOr – residents of paramapadham (spiritual realm) – nithyasUris and mukthAthmAs  
+iRaiyai – that supreme lord who is the master of both spiritual and material realm  
+aruvinaiyEn – I who have inexhaustible sins  
+ninaindhu – having meditated upon (with my mind)  
+naindhu – (body becoming) depleted  
+kaLavEzh – being interested in stealing  
+veNNey – butter  
+thodu uNda – eating secretly  
+kaLvA! – Oh thief!  
+enban – will say (the words of mother yasOdhA)  
+pinnaiyum – further  
+thaLavu – (mullai) jasmine  
+Ezh – looking like  
+muRuval – having gentle smile  
+pinnaikku – for nappinnai (neeLA dhEvi who is one of the primary consorts of srIman nArAyaNan appeared as sathyA/nappinnai, as the daughter of kumba (nagnajith))  
+Ay – keeping you at her disposal  
+val  – famous  
+AnAyar – of the gOpas (cowherd persons)  
+thalaivanAy – coming as the leader  
+iLam – youthfully arrogant  
+ERu – bulls  
+Ezhum – seven of them  
+thazhuviya – embraced and killed them (wanting to engage with nappinnai after winning over the bulls)  
+endhAy – Oh my master!  
+enban – I will say (the words of those who are dear to you)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I, having inexhaustible sins, meditated upon the supreme lord of both material and spiritual reams, became depleted and said “Oh thief! You are stealing butter with great interest and eating it secretly” as said by mother yasOdhA. Further, as said by those who are dear to you (nappinnai), I said “Oh my master! To marry nappinnai,  being at her disposal, you came as the leader of the cowherd clan, embraced the seven youthful bulls and killed them”.
+
+Some explain that “*Ezhulagin mudhalAya vAnOr*” gives the meaning that nithyasUris are the cause of material creation as explained in asthra bhUshaNa adhyAyam in SrI vishNu purANam (section where each part/weapon/ornament of bhagavAn is explained as the cause/abode of various aspects in the creation). Also, “*vinai*” (pApam – sin) here is explained as AzhwAr‘s bhakthi (devotion) which induces him towards glorifying bhagavAn which in turn causes dishonour to bhagavAn (according to AzhwAr‘s humble positioning of himself).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+Why is love/devotion towards bhagavAn, which is explained as the “ultimate goal”, highlighted by AzhwAr as pApam (sin)? pApam (sin) is that which causes sorrow. AzhwAr thinks “my glorification of emperumAn does not suit emperumAn’s greatness and thus will dishonour him”.  Such dishonour of emperumAn will bring sorrow to AzhwAr – and thus he considers his devotion towards emperumAn as a sin.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+ninainthu – mAnasa (by mind); nainthu – kAyika (by actions); enban – vAchika (by words);
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaLa Ezh ulagu mudhalAya* – vaLam (greatness) is explained as an attribute of the *Ezh ulagu* (material realm), *vAnOr* (nithyasUris) and *iRai* (bhagavAn). Also, by highlighting *Ezh ulagu* (material realm) and vAnOr (residents of spiritual realm) – bhagavAn‘s ubhaya vibhUthi nAthathvam (being the controller of both material and spiritual realm) is established. While explaining this as nithyasUris being the cause of creation, a doubt arises if they are involved in creation (as only bhagavAn is said as the singular cause of everything) and this doubt is explained using srI. In srIvishNu purANam asthra bhUshaNa adhyAyam (the section where bhagavAn’s weapons, ornaments etc., are explained in detail). Here it is explained that “bhagavAn bears the collection of jIvAthmAs on his kausthuba jewel” and “bhagavAn bears the insentient matter on his srIvathsa mole”.
+- *vAnOr iRaiyai* – Since nithyasUris are dhEsikas (ones who know the truth) they know well that bhagavAn is their swAmy (master). AzhwAr wanted to say “*vAnOr iRaiyaik kaLvA enban*” (I will call master of nithyasUris as thief), but before completing the sentence, he started thinking about himself and said “*aruvinaiyEn*” (most sinful me). Just like a virtuous person would set fire to his house due to moods of passion/ignorance and later when good sense prevails will atone for that, AzhwAr too thinks he called emperumAn kaLvA (thief) out of love and then realises he did a mistake and worries for that.
+- *aruvinaiyEn* – AzhwAr is calling himself most sinful – here, the love which induced him to call emperumAn as “kaLvA” is the sin. Since it is said “*anishtAvaham pApam*” (that which produces unfavourable result is sin), AzhwAr’s love is highlighted by him as sin, since it brings disrepute to emperumAn (according to AzhwAr’s thinking out of humility).
+- *kaLavEzh veNNey thoduvuNda kaLvA enban* – kaLavEzh – One who enjoys stealing, one who steals so that others know about it. With this, AzhwAr is saying that he is repeating the words of mother yasOdhA.
+- *thaLavEzh* … – I also spoke the words of (his dear consort) nappinnai to whom emperumAn revealed even more than what was revealed to mother yasOdhA.
+- *thaLavEzh muRuval* – jasmine buds are no comparison to the beauty of nappinnai’s teeth (her teeth are so much more beautiful) – yet just like when one sees a wild cow, he gets reminded about the domestic cow, nappinnai’s teeth are compared to jasmine buds.
+- *pinnaikku Ay* – Being flattened by nappinnai’s smile, krishNa came under her control fully.
+- *vallANAyar thalaivanAy* – two explanations:
+  - valla (great/strong) is explained as an attribute of Ayar – As said in mahAbhAratham dhrONa parvam 183.24 “*krishNAsrayA: krishNabalA: krishNAnAthAscha pANdavA:*” (pANdavas – surrendered to krishNa, krishNa is their strength, krishNa is their master) pANdavas were walking around with great self-belief and confidence due to their dependence on krishNa and were thus winning over everyone easily – similarly the cowherd clan was great/strong due to their dependence on krishNa.
+  - vallAN is explained as an attribute of “thalaivan of AnAyar” (krishNa – leader of cowherd clan) – He would not even take bath properly (as it is common for cowherd clan). Even if some cowherds take bath on certain festive occasions, krishNa would not bathe even on such days (proving his cowherd nature even more than others). Only such grooms will find good brides in cowherd clan. sundhara bAhu sthavam 7 “… *kulEna sadhrusi …*” (krishNa being born in kshathriya kula and being raised in vaisya kula, married rukmiNi and nappinnai matching the respective clan he was associated with) and srI rAmAyaNam sundhara kANdam 16.5 “*thulya seela vayO vruththAm…*” (sIthA pirAtti is equally great in nature, age, actions etc with respect to srI rAma) are to be remembered.
+- *iLa ERu* *Ezhum thazhuvi* – He embraced the seven deadly bulls by combining their necks together. The word “*thazhuvi*” (embrace) is used since, after killing the bulls, he embraced nappinnai pirAtti.
+- *endhAy enban* – I repeated those words said by nappinnai pirAtti after she was won over by krishNa by defeating the seven bulls.
+- *ninaindhu* – I even caused disrepute to him by mind.
+- *naindhE* – by becoming emaciated, which others came to know about, I caused disrepute through body/actions as well.
+- AzhwAr is feeling sorry for saying “*ayarvaRum amarargaL adhipadhi*” (which matches “*vaLavEzhulagin mudhalAya vAnOr iRaiyai*“), “*eththiRam“* (which relates to “*kaLavEzh veNNey thoduvuNda kaLvA*“) and sending messenger assuming the form of his consort in thiruvAimozhi 1.4 (which relates to “*iLavEREzhum thazhuviya enthAy*“).
+</details>
 </details>
 </details>

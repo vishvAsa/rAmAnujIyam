@@ -1,7 +1,6 @@
 +++
 title = "०६ मेयान् वेङ्गडम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३२ - ०६</summary>
 
 मेयान् वेङ्गडम्, कायामलर्वण्णन्  
@@ -31,7 +30,7 @@ the god who stays in the Thiruvenkaṭam hills.
 अगसॆ हूविन बण्णमळ्ळ शरीरदवनू, लक्ष्मीदेविगॆ नायकनू, पूतनिय मॊलॆगळिन्द विषदहालिनॊडनॆ अवळ प्राणगळन्नू हीरिद बायन्नुळ्ळ कृष्णनु वेङ्गडम् ऎम्ब तिरुमलॆयल्लि प्रीतियिन्द नॆलॆसिद्दानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आदृत्य वेङ्कटे तिष्ठत्य्
 अतसी-सुम-सच्-छविः ।
@@ -140,5 +139,76 @@ Who in (Mount) Vēṅkaṭam stays on.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār had asked the men around, to seek out the Supreme Lord and worship Him daily with flowers and sing His glorious names. And now, he tells them that the Lord is not that cold, icy abstract thing, formless and invisible, as some would say, but is easily accessible, atop Mount Tiruvēṅkaṭam, exhibiting His resplendent Form of exquisite charm. As already elucidated by the Āḻvār in X-4-4, the Lord takes up position in pilgrim centres like Mount Tiruvēṅkaṭam, only to step on to the heart-region of His devotees. The Lord enthrals the votaries through His (worshippable) Iconic Form of extraordinary charm. As Nampiḷḷai puts it, *even a tiny twig will come under the magic spell of this charm and cannot resist the urge to serve Him*, an urge, deep and irresistible and a mere twig though, it just cannot exist without serving Him. What is even more attractive is the wholesome conjunction of the Lord with the Divine Mother, as Mādhava, bearing Māhalakṣmī on His winsome chest, a highly profitable combination from the point of view of emancipation of the errant supplicants, with countless transgressions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. When asked “We can do as you say only if we can see such approachable emperumAn; shall we not first see him to approach him?” AzhwAr says “emperumAn is mercifully standing in thirumalA for us, who are of later times \[of incarnations\]; go and approach him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(To be enjoyed by the devotees)  
+kAyA malar – dark, like kAyAm pU \[a purple coloured flower\]  
+vaNNan – having form
+
+(worldly matter, which is the hurdle in enjoying him)  
+pEyAr – pUthanA’s  
+mulai – bosom (filled with poison)  
+uNda – will eliminate our attachment here, as he fully sucked to extract her life  
+vAyAn – one who has a nectarean mouth  
+mAdhavan – as said in “*svAmi pushkariNi thIrE ramayA sahmOdhathE*“, with alarmElmangaith thAyAr \[SrI mahAlakshmi\]  
+vEngadam mEyAn – is eternally residing in thirumalA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having dark form like that of kAyAm pU (a purple coloured flower), will eliminate our attachment here, as he fully sucked pUthanA’s bosom to extract her life; he has a nectarean mouth; he is eternally residing in thirumalA with alarmElmangaith thAyAr as said in “*svAmi pushkariNi thIrE ramayA sahmOdhathE*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEyAn vEngadam* – *vEngdam mEyAn* – To accept your surrender, he is eternally residing in thirumalA.
+
+When asked “Would one worship him as soon as one sees him?” AzhwAr says,
+
+- *kAyA malar vaNNan* – One who has such a beautiful form that even a wooden log will stand up and dance, without stopping, on seeing him.
+
+When asked “What will the hurdles do?” AzhwAr says,
+
+- *pEyAr mulai uNda vAyAn* – They will meet the same fate as pUthanA did.
+- *mAdhavanE* – One \[SrI mahAlakshmi\] who will make him accept us without seeing our previous actions, is present with him.
+</details>
 </details>
 </details>

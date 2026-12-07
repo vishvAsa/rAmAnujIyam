@@ -1,7 +1,6 @@
 +++
 title = "०७ काळ्करैयेत्तुम् अदनुळ्कण्णा‚ऎन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३४ - ०७</summary>
 
 काळ्करैयेत्तुम् अदनुळ्कण्णा‚ऎन्नुम्  
@@ -14,7 +13,7 @@ title = "०७ काळ्करैयेत्तुम् अदनुळ्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > काटकरं स्तौति तद्-अन्तः कृष्णेति वदति,  
 > प्रेम-व्याधौ वर्धमाने स्मृत्वा द्रवीभूय नश्यति ।  
@@ -37,7 +36,7 @@ I want to spend that time praising Thirukāṭkarai.
 स्वामिगॆ भोग्यवाद नन्नआत्मम अवनिरुव तिरुक्काट्करै दिव्यदेशवन्नु स्तोत्र माडु मदु. अवनन्नु अन्दरॆ आ ऊरिनल्लिरुववन्नु कृष्णा ऎन्दु करॆयुव आसॆयिन्द उण्टागुव दुःखम हॆच्चुत्ता अवनन्नु नॆनॆदु शिथिलवागि, करगुमदु. हीगॆ दुःखपट्ट नन्नन्नु नोडि अवनू क्लेशपट्टु नन्नन्नु दासनागि ऒप्पिकॊळ्ळुवन्तॆ बन्दु, अवनु हिन्दॆ माडिद लीलाव्यापारगळन्नु निजवेनो ऎम्बन्तॆ कण्णॆदुरु तोरिद अवनिगॆ नन्नन्नु अनुभविसिद तृप्तियू पूर्णवागि दॊरकलिल्ल. यावाग नोडिदरू, हेगॆल्ला नोडिदरू, इन्नू अवनु तृप्तियन्नु हॊन्दिल्लवॆन्दे तोरुत्तिदॆ. “नाम हेगॆ अवनन्नु कण्डष्टू अनुभविसिदष्टू तृप्ति हॊन्ददॆ, इन्नू अवन अनुभव बेक न्नुत्तेवॆयो, हागे अवनिगू, तन्नभक्तर, सङ्ग, अनुभव दॊरकिदष्टू इन्नू बेकन्तॆ.” ऎन्नुमदु आऴ्वाररु भाव.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्तौति [[श्रीतानिल|स्फीतानिल]]-तट-पुरं तत्-स्थ-कृष्णेति वक्ति
 स्मृत्वोत्कण्ठा-रुग्-उपचयम् [[उद्राव्य|उद्द्राव्य]] शैथिल्यम् एति ।
@@ -86,20 +85,20 @@ Recounting His ravishing love during our erstwhile union.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 दास्यं स्वीकुर्वन्त इव प्रविश्य, मम प्राणं साक्षाद् भुक्त्वा, पुनर् अप्य् अभुञ्जान इव तिष्ठेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 काट्करैः स्तौति - तस्माद् अपि तद्-वासस्थानं ग्रामं स्तौति । तद्-अन्तः कृष्णेति वदति - परत्वापेक्षया तद्-ग्रामे प्रवेशानन्तरं संजातम् आधिक्यम् । "मत्-कृष्ण" इत्य् उक्त्वा, काटकरैः स्तौति; तं ग्रामं स्तुत्वा तं स्तौति; उभाभ्यां [[बहिनं|बहिर् न]] [[गच्छे|गच्छेत्]] । प्रेम-व्याधौ वर्धमाने स्मृत्वा - अभिनिवेशो यथा [[बर्धेत|वर्धेत]] तथा ऽनुसन्धाय । द्रवीभूय नश्यति - शिथिलः सन्, एकावयवि-प्रतिपत्तिर् यथा कर्तुं न शक्येत तथा नश्यति । दास्य-परिग्रहीतृ-वन् मदात्मानं [[भुदतवता|भुक्तवता]] मायिना - दास्यस्य स्वीकर्तेव प्रविश्य मां केवल-स्थलं कृतवता ऽऽश्चर्य-भूतेन । पूर्वं "श्री-कृपां" इत्य् आच्छाद्योक्तं प्रकाशयति । संश्लेष-समये ऽधः स्थित्वा चाकचक्यं यथा स्यात् तथा कृतो यो विनियोगस् तद्-रूपम् आश्चर्यम् । मम पूर्ण-प्राणो भुक्ततां प्राप्य भुक्तावशिष्टतां प्राप्तः - ममात्मानं निश्शेषं भुक्तवान् अपि, सापेक्षः सन् गतः, अतो ऽत्र शिरसीतः परमपि किंचिद् अवशिष्टम् इत्य् आह; इदानीं स्थित्वा क्लेश-करणस्य दर्शनात् किंचिद् अवशिष्टं स्याद् इति तिष्ठति । एकेन सर्वज्ञेन, अविद्यमाने कुत्रचिद् एतावद् व्यामोह-करणम् अनुचितम् इति तिष्ठति ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी सेवा स्वीकार करने वाले के समान प्रवेश कर सर्वेश्वर ने मेरी आत्मा का परिपूर्ण अनुभव किया, तो भी वे अतृप्त जैसे बने हुए हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -156,5 +155,80 @@ Recounting His ravishing love during our erstwhile union.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Consumed by God-love, the Āḻvār feels that he has been fully consumed by God. Still, he keeps pining for Him and the pilgrim centre where He stands enshrined and this shows that a little bit of his partly eaten-up soul is still lingering. Wonder-struck and overwhelmed indeed is the Āḻvār, that the Omniscient Lord should dote on a frail being, like him, in this manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “emperumAn entered me as if accepting my service, consumed my soul fully and still remained hungry”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AtkoLvAn oththu – entering in as if accepting my service  
+en uyir – my AthmA (soul)  
+uNda – consumed inside him  
+mAyanAl – by the amazing personality  
+kOL uNdE – even after being consumed  
+kOL – enjoyment  
+kuRaipattadhu – said to be remainder  
+en Ar uyir – my soul  
+kAtkarai – thirukkAtkarai (where he is residing)  
+Eththum – will praise;  
+adhanuL – standing in there  
+kaNNA ennum – will call him who is obedient, as “kaNNA”;
+
+(not stopping with that)  
+vEtkai nOy – desire to enjoy  
+kUra – to increase  
+ninaindhu – thought (about his interactions)  
+karaindhu – becoming broken  
+ugum – will melt to become fluid;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the amazing personality, entered me as if accepting my service and consumed my AthmA and kept me inside; even after doing that, my AthmA which appears to have some enjoyment remaining in it, will praise thirukkAtkarai; it will stand in there and call him who is obedient, as “kaNNA”; it will think about increasing the desire to enjoy, become broken and will melt to become fluid.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAtkarai Eththum* – AzhwAr will praise emperumAn‘s abode even more than praising emperumAn himself.
+- *adhanuL kaNNA ennum* – The greatness acquired after entering this town, which is greater than his parathvam (supremacy). As he says “en kaNNA”, he will praise kAtkarai; as he praises the town, he will then praise emperumAn; he does not go anywhere beyond him and his town.
+- *vEtkai nOy kura ninaindhu* – Meditating to increase the desire to enjoy.
+- *karaindhugum* – Will become broken, and melt to make others think that there is no form.
+- *AtkoLvAn oththu en uyir uNda mAyanAl* – By the amazing personality who entered me as if accepting my service and flattened me; AzhwAr is explicitly revealing what he concealed previously saying “*thiruvaruL*” (divine mercy). The amazing aspect is – when emperumAn was together with Azhwar, he remained humble and interacted blissfully with AzhwAr.
+- *en Ar uyir kOL uNdE – kOL kuRaipattadhu* – Even after consuming my AthmA fully (there was some remainder in me); AzhwAr is thinking that there is still some enjoyment left in self, since emperumAn is still pursuing AzhwAr; since AzhwAr remains in anguish still, he thinks that there is still something left in self. AzhwAr is thinking that a sarvagya (omniscient) \[lord\] will not show so much love in something which does not exist.
+</details>
 </details>
 </details>

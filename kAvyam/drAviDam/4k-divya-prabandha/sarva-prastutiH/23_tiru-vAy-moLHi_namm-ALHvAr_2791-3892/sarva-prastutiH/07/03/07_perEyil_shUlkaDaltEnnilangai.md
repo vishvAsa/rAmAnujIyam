@@ -1,7 +1,6 @@
 +++
 title = "०७ पेरॆयिल् शूल्कडल्तॆन्निलङ्गै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८१ - ०७</summary>
 
 पेरॆयिल् शूल्कडल्तॆन्निलङ्गै च्चॆऱ्ऱ पिरान्वन्दुवीऱ्ऱिरुन्द  
@@ -14,7 +13,7 @@ title = "०७ पेरॆयिल् शूल्कडल्तॆन्न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 महा-प्राकारां परिवृतां समुद्रेण दक्षिण-लङ्कां संहृतवान् उपकारक आगत्य वैलक्षण्येनोपविष्टो यत्र, पेरै-स्थले एव प्रविश्य मन्-मनो विचित्य प्रत्यागच्छत् कुत्रापि द्रष्टुं न शक्नोमि । केनेतः परम् अत्र युक्ता भवामः सखि ! मन्-मनस आह्वानाय शक्तिमन्तो ऽपि न सन्ति, कम् इतः परम् अवलम्ब्य किं साधनो ऽयम् मन्-मनसा दृष्टम् एवापश्यम् ॥७॥
 </details>
@@ -37,7 +36,7 @@ My heart thinks whatever it knows is the right thing.”
 आऴ्वाररु पराङ्कुशनायकियागि तन्न तायिगॆ केळुत्तारॆ. “निनगॆ आ स्वामियॆडॆयल्लि अपरिमित प्रेम इरुमदन्नु ऒप्पुत्तेनॆ. आदरॆ, नीनु अवनिरुव तिरुप्पेरैगॆ होगुमदु सरिय ल्ल.” ऎन्नुत्तीया अम्म, अवनु बरुववरॆगू इल्लेइरु ऎन्दू हेळुत्तीयेनो. ऎत्तरवाद प्राका रद गोडॆगळिन्द सुत्तुवरियल्पट्टु, नाल्कूकडॆ समुद्रविरुव लङ्कॆयन्नु नाशमाडि, ऎल्लरिगू उपकार माडिदवनु नन्न प्रियकर. अवनिरुव ऊरेतिरुप्पेरै. आ तिरुप्पेरैगे होगि, अवनन्नु हुडुकि, करॆदुकॊण्डु बा ऎन्दु, नन्न मनस्सन्नु कळिसिदॆ. आदरॆ, अदु मरळि बरबहुदु ऎन्दु ननगॆ तोरुत्तिल्ल. सखी\! इन्नु मुन्दॆ, नन्न मनस्सु तन्न जागदल्लिइल्ल, इन्दु ननगिन्नारु जॊतॆ?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ध्वस्तोच्चैस्-साल-रत्नाकर-वृति-मद्-अवाचीन-लङ्कास्मद्-ईशः
 प्राप्य प्राप्ताश्रये मे हृद् अनुविशद् इहान्विष्य बेरा-पुरे ऽथ ।
@@ -93,13 +92,13 @@ Do unto me a good turn and my mind I shall follow hence.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 "अहं चानुगमिष्यामि लक्ष्मणेन गतां गतिम्" (रा॰ उ॰ १०१.३) इत्य् उक्तवान् स्वामीवेयं स्वामिन्यपि मम [[मनोधृते रुपायमवलोक्य|मनोधृतेर् उपायम् अवलोक्य]] तिरुप्पेरै-स्थले प्रविवेश यथा तथा ऽहम् अपि तत्र गत्या प्रविशामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[मित्याह|म् इति आह]] ।
 महाप्राकारम् इत्यादि - प्रागुक्त-महत्त्वानाम् अपगमनानन्तरं मया कर्तुं विचारितम् इदम् -
@@ -112,7 +111,7 @@ Do unto me a good turn and my mind I shall follow hence.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मैं लक्ष्मण के गये हुए रास्ते से ही जाऊँगा' ऐसा निश्चय करने वाले भगवान् राम की तरह यह नायिका भी, 'मेरा मन, धैर्य का उपाय देखकर जिस प्रकार तिरुप्पेरै दिव्यदेश पहुँच गया है उसी प्रकार मैं भी वहाँ पहुँचूंगी' इस आशय को प्रस्तुत गाथा से प्रगट कर रही है ।
 
@@ -197,5 +196,119 @@ Do unto me a good turn and my mind I shall follow hence.
 > That flashes in the injured sight”.
 
 Śrī Āḷavandār (Saint Yāmunācārya), the great preceptor, was greatly piqued by this unreasonable accusation of the Mother and he said: “Surely, it isn’t my radiant Mother’s light that hurts but Rāma’s sore eye that is hurt. The mote is indeed in Rāma’s eye; Sītā is absolutely pure, bright like the pure flame that appears tainted owing to dark suspicion obscuring Rāma’s heart”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, after perumAL (SrI rAma) bids farewell to iLaiya perumAL (lakshmaNa), as said in SrI rAmAyaNam uththara kANdam “*lakshmaNEna gathAm gathim*” (I will follow the path taken by lakshmaNa), perumAL set out to follow lakshmaNa. Similarly, parAnguSa nAyaki too says to her friend “Just as my heart reached thenthiruppEreyil to sustain itself, I too will reach there”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently,  parAnguSa nAyaki says “I am not seeing my heart returning from the abode where the one who destroyed lankA which was the great hurdle for the result, resides; now, I will also go there”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pEr – big  
+eyil – by the fort  
+sUzh – being surrounded  
+kadal – having the ocean (as a moat surrounding the fort)  
+then – well organized  
+ilangai – lankA  
+seRRa – one who destroyed  
+pirAn – benefactor  
+vandhu – arrived (to rest)  
+vIRu irundha – mercifully seated manifesting that valour  
+pEreyiRkE – to thenthiruppEreyil  
+pukku – went and reached  
+en – my  
+nenjam – heart  
+nAdi – seeking him  
+pErththu – return  
+engum – anywhere  
+vara – to come  
+kANamAttEn – I am not seeing;  
+ini – now  
+thOzhI – oh friend (who shares my grief)!  
+ingu – in this state
+
+(as company, the mothers who control and the townspeople who blame)  
+Arai – whom  
+udaiyam – are we having?
+
+(pOna – went)  
+en – my  
+nenjam – heart  
+kUva – to bring back  
+vallArum – capable ones  
+illai – not present;  
+ini – now (after the heart is not helping, and you have given up)  
+Arai – whom  
+koNdu – with  
+en – what benefit  
+sAdhikkinRadhu – can accomplish?
+
+(thus)  
+en – my  
+nenjam – heart  
+kaNdadhuvE – whatever seen  
+kaNdEn – I have also seen.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not seeing my heart returning to come here, after it went and reached thenthiruppEreyil seeking emperumAn, the benefactor, where he has arrived and mercifully seated manifesting his valour with which he destroyed lankA which was surrounded by big fort and the ocean and was well organised; now, oh my friend! whom are having in this state, as company? there is no one capable who is present here to bring back my heart; now, what benefit can be accomplished with whom? I have also seen what my heart had seen \[i.e. going to thenthriuppEreyil is the only way\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pEreyil …* – She is saying “as my state has crossed the limits of tolerance, this is what I am planning to do now”. pEr eyil – big fort.
+- *sUzh kadal* – The ocean is a protective layer surrounding the fort. The benefactor who trashed such town which frightened everyone.
+- *vandhu vIRRirundha* – To compensate the avoidance then, he has arrived in close proximity to embrace me. As said in SrI rAmAyaNam yudhdha kANdam 117.36 “*vimala SaSAnka nibhAnanA*” (pure, moon like, cool) – even while perumAL (SrI rAma) was very angry and cannot be seen, sIthAp pirAtti remained with a pure moon like, coolness in her face. SrI rAmAyaNam yudhdha kANdam 118.17 “*dhIpOnEthrA dhUrasyEva prathikUlAsimE dhrudam*” (SrI rAma says – certainly, you appear to be unfavourable for me as a lamp for the one with an eye-disease); ALavandhAr mercifully explained this as “the defect is in the eyes and not in the lamp”.
+- *seRRa pirAn vandhu vIRRirundha* – He has arrived here after becoming tired while eliminating the enemies; as said in SrI rAmAyaNam AraNya kANdam 30.40  “*bharthAram parishasvajE*“ (embraced her husband), he should be cooled down.
+- *pEreyiRkE …* – I am not seeing my heart returning after entering thenthiruppEreyil seeking him. Even thiruvadi (hanuman) who entered lankA where one can never return from, returned; but I am not seeing my heart returning from this nearby town! When the heart itself has not returned, we need not say explicitly that he will not come \[it is implied\]. Her eyes become dizzy due to looking out for the arrival of her heart for a long time.
+- *mAttEn* – I should not perish here itself without seeing him, instead of sustaining myself by seeing him.
+
+Her friend asked “Should you not wait for your beloved lord until he comes, by singing sorrowful songs?”, she says,
+
+- *Arai ini ingudaiyam thOzhI* – Who is here to accompany me, when my heart itself is lost?
+- *thOzhI* – If you asked “Am I different from your heart?”, you are my friend \[you would fall for him before me\].
+
+Her friend asked “Am I not here?”, she says,
+
+- *en nenjam kUva vallArum illai* – You should be present to bring my heart back; you who created the attachment in my heart for him, should be the one who brings it back to me; but your state is such that you cannot be even take a step forward; and the others don’t have the urge to bring my heart back to me; so, who will bring my heart back?
+- *Arai inik koNdu en sAdhikkinRadhu* – With whom shall I accomplish? What can be accomplished? When the heart and he arrive here, should I not be present? Here, the situation is very bad \[I have almost perished\].
+
+When asked “So, what are you trying to do now?”, she says,
+
+- *en nenjam kaNdadhuvE kaNdEnE* – I am also trying to follow the path which was taken by my heart. As said in SrI rAmAyaNam uththara kANdam “*adhyaivAham gamishyAmi lakshmaNEna gathAm gathim*” (I am going to follow lakshmaNa’s path immediately), I am seeking to follow the path taken by my heart.
+</details>
 </details>
 </details>

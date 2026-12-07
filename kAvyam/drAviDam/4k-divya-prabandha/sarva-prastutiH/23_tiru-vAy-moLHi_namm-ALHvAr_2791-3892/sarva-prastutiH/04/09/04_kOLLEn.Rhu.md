@@ -1,7 +1,6 @@
 +++
 title = "०४ कॊळ्ळॆन्ऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१४ - ०४</summary>
 
 कॊळ्ळॆऩ्ऱु किळर्न्दॆऴुन्द  
@@ -18,7 +17,7 @@ title = "०४ कॊळ्ळॆन्ऱु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[स्वीकुवित्यभिवृद्धाऽऽगता|स्वीकुर्व् इत्य् अभिवृद्धाऽऽगता]] महती सम्पद् अग्निर् भवति, [[स्वीकु- विति|स्वीकुर्व् इति]] तम आच्छादयत्य् अयम् को वा लोक-स्वभावः । उदार ! मणि-वर्ण ! त्वच्चरणयोर् उपगमनाय, औदार्यं कृत्वा दासं त्वत्-कृपयाऽऽकर्ष ॥ ४ ॥
 </details>
@@ -39,7 +38,7 @@ and worship your ankleted feet:
 को ऎन्दु चिम्मि ऎद्दु बन्द अपारनिधियु बॆङ्कियागि स्वीकरिसॆन्दु अज्ञान मूडुव इवु एनु लोकद स्वभाववॆम्बुदु? परम उदारिये, नीलमणिवण्णने, निन्न तिरुवडिगळिगे बरुवन्थवरन्नु औदार्यवन्नु तोरि ई दासनन्नु निन्न कृपॆयिन्द \(नीडि\) बरमाडिको.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 1. "[[ह्याने|ह्वाने]] ते स-विधे [[त्वयस्व|त्वरस्व]] सदृशोपायेन [[मो|मां]] [[लक्षयद्|लक्षयन्]]" इति पाठान्तरम् ।
 2. 'सत्-कुलजाभिमानं' इति पाठान्तरम् ।
@@ -145,13 +144,13 @@ The whole lot like the fire well ablaze!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 चेतनानाम्, ऐश्वर्यादरे विनाश-हेतुत्वस्य दृश्यमानत्वे ऽपि, पुनरपि तादृशैश्वर्यादरैकस्वभावत्वरूपस्यास्य को वा हेतुः ? अहम् इदम् अवलोक्य न सहे, मां [[प्रथम- मेतेषां|प्रथमम् एतेषां]] मध्याद् आकर्षयेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्वीकुर्व् इतीत्यादि - अस्मिन्न् अयाचमाने ऽपि "स्वीकुरु [[स्वीकुवि|स्वीकुर्व्]]" इति जलम् आदायोद्गच्छद्-घट इव वृद्धिं प्राप्यागच्छन्ती निरवधिक-सम्पत् । अग्निर् भवति - निश्शेषं नश्यति; स्व-स्व-विनाश-हेतुर् भवतीति वा । ऐश्वर्यस्य विनाश-हेतुत्वं कथम् ? "अयं जीवती"ति श्रुत्वाऽसहमाना अन्य इमं नाशयन्ति । एवम् ऐश्वर्यस्य विनाश-हेतुत्वे दृश्यमाने ऽपि, अन्येष्व् इमम् "स्वीकुरु [[स्वीकुवि|स्वीकुर्व्]]" इति प्रेरयत्सु, तमो-ऽभिभूतस् सन् दुराशया, पूर्वं विनाश-हेतु-भूतं तत् स्वीकुर्यात् । [[स्वीकुविति|स्वीकुर्व् इति]] प्रेरयति मनसीति वा । पुनश् च तत् स्वीकुर्वन्ति, तमोगुणाभिभूताः किल । यद्-वा, "इदं विनाश-हेतुर्" इति ज्ञाने सत्यपि, स्वस्य हृदयं तमोगुणाभिभूतम्, [[तत्स्वीकुर्तिति|तत् स्वीकुर्व् इति]] प्रेर्येमं स्वीकारयति - अस्य बलम् ।
 
@@ -165,7 +164,7 @@ The whole lot like the fire well ablaze!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — चेतनों का, ऐश्वर्य में आदर करना विनाश का कारण है - यह प्रत्यक्ष देखते
 हुए भी उस के प्रति आदर भाव रखने का हेतु क्या है ? प्रभो ! मैं, अब इसे देखने में असमर्थ हूं; अतः इन के मध्य से मुझे शीघ्र अलग करने की कृपा कीजिये; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
@@ -225,5 +224,83 @@ The whole lot like the fire well ablaze!
 \(i\) Material wealth is a virtual man-killer, being open to the hazards of theft, arson and even murder, not to speak of the rank jealousy it kindles in the have-nots, friends and the relations and the disastrous results that follow. In short, the so-called earthly riches literally burn down the wielders, like fire which burns out whatever it gets hold of. The worldlings are fully aware of the potential harm of the riches and yet, truly characteristic of the ‘tamas’, darkness that envelops their minds, they do not profit by this knowledge but madly run after the mundane wealth and perish. Persistence in mistakes without profiting by the experience of their own and others is a fundamental characteristic of ‘tamas’ which dominates these unwary people, who would tumble, during nights, into the very pits which they had clearly seen by day.
 
 \(ii\) It is indeed His unbounded generosity, that the Lord presents His exquisite Form of Sapphire hue!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram, AzhwAr thinking about abundance of wealth being the cause for disaster, and the craziness of the people of this world desiring for that, says “you should accept me in your lotus feet where there is no scope for meditating upon such sufferings”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You should manifest your magnanimity and accept me just as you manifested your beautiful form so that I don’t have to see the worldly activities of people being attached to this wealth which is temporary”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koL enRu – saying “pursue me, pursue me”  
+kiLarndhu ezhundha – rising and visible in an appealing manner  
+peru selvam – great wealth  
+neruppAga – while being like fire (due to leading to destruction etc and to be defeated by enemies)
+
+(due to previous impressions and desire)  
+koL enRu – (again) saying “pursue” (this)  
+thamam mUdum – to be consumed by the darkness of ignorance  
+ivai – these  
+enna ulagiyaRkai – How sad are \[these\] worldly incidents?  
+vaLLalE – having unsurpassed magnanimity  
+maNi vaNNA – Oh one who is having divine form which resembles blue gem!  
+una kazhaRkE – at your divine feet  
+varum parisu – to reach  
+vaLLal seydhu – show your magnanimity for this  
+adiyEnai – me (who exist exclusively for you)  
+unadhu aruLAl – by your grace  
+vAngAy – mercifully accept me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Great wealth which is rising and visible in an appealing manner, saying “pursue me, pursue me”, while being like fire and people get consumed by the darkness of ignorance of such wealth saying “pursue \[me\]” – How sad are these worldly incidents? Oh one who is having divine form which resembles blue gem, who is having unsurpassed magnanimity! Show your magnanimity to have me reach your divine feet and mercifully accept me by your grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koL enRu* … – Though one does not desire for the unsurpassed wealth, it will rise like a pot/container which is used in farming to fetch water.
+  - *neruppAga* – to destroy without any trace; also explained as – that which causes destruction of the self. Why is it that wealth leads to destruction? Hearing that “one is living a wealthy life”, others would like to finish him out of jealousy.  Though wealth leads to destruction, since others force him to pursue wealth, being covered with ignorance, out of greed, one will pursue wealth which was deemed to cause destruction previously. Again one pursues wealth due to being covered with ignorance.  Alternative explanation – here the mind is explained as the instigator to pursue wealth; another explanation – the strength of the wealth is such that, though one knows that it leads to destruction, the heart, being covered with ignorance, will instigate him to pursue the wealth. mahAbhAratham Salya parvam “*hathE bhIshmathE dhrONE hathE karNE mahArathE ASAbalavathI rAjan SalyOjyEshyathi pANdavAn*” (Even after the death of great warriors like bhIshma, dhrONa and karNa, dhuryOdhana, out of greed, thought, he can defeat pANdavas using the help of Salya).
+- *ivai enna ulagiyaRkai* – How sad are these worldly incidents!
+- *vaLLalE* – Oh the magnanimous one who impressed upon my heart that the worldly wealth would lead to destruction!
+- *maNivaNNA* – You magnanimously gave the abode (your divine form) which resembles a priceless gem. sAdhanAnushtAnam (practicing of other means) will not lead to extra benefits \[such as getting instructions from AchArya etc. Only emperumAn‘s magnanimity will bestow those\]. Alternative explanation – censuring the desire for worldly wealth, emperumAn, relaxed his shawl (outer covering), revealed his divine beauty \[to AzhwAr\].
+- *una kazhal* … – Is it sufficient to bestow knowledge? Don’t you also bestow the ultimate goal? Is it sufficient to bestow “*mayarvaRa madhinalam*” (bestowing faultless knowledge, devotion)?  Should you also not make me “*thuyaraRu sudaradi thozhudhezha*” (bow down at the radiant feet which removes the sufferings, and rise)? When you create hunger, should you also not feed me sufficiently?
+- *vaLLal seydhu* – Showing your magnanimity to reach your divine feet. Pursuing the AthmA (AzhwAr) thinking “let him get this ultimate goal”.
+- *adiyEnai* – Me who is praying to retain your own belonging \[at your divine feet\].
+- *undharuLAl* – As you blessed me to acquire faultless knowledge and devotion, you should also bless me to attain the benefit.
+- *vAngAyE* – AzhwAr says “*vAngAy*” considering himself to be a insentient entity \[which cannot do anything on its own\]. This is because – even if one acquires up to paramabhakthi, looking at the greatness of the benefit, it appears that everything was acquired by emperumAn‘s mercy only.
+</details>
 </details>
 </details>

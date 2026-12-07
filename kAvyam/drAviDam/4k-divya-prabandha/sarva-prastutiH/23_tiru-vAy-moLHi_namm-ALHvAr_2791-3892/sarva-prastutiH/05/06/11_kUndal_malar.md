@@ -1,7 +1,6 @@
 +++
 title = "११ कून्दल् मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९८ - ११</summary>
 
 कून्दल्मलर् मङ्गैक्कुम् मण्मडन् दैक्कुम्  
@@ -18,7 +17,7 @@ title = "११ कून्दल् मलर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[धम्मिल्लवत्कुसुमांगनाया|धम्मिल्लवत्-कुसुमाङ्गनायाः]] भूम्य्-अङ्गनायाः अभिजात-गोप-किसलयायाश् च वल्लभम् उपगतेन [[पांडघसुन्दर|पाण्ड्य-सुन्दर-]]देशेन स्थिर-कुरुकापुरी-शठको[[पेनान्तरंग|पेनान्तरङ्ग]]-कैङ्कर्यम् तथा कृते । विचारिते द्रविड-माला-सहस्रे एतद् एकम् दशकम् अध्येतुम् शक्ताः लोके, श्लाघनीय-महा-सम्पदो भूत्वा श्रीवल्लभ-दासानाम् [[पूजाय|पूजायै]] तपः कृतवन्तः ॥ ११ ॥
 </details>
@@ -41,7 +40,7 @@ and have the fortune of worshiping his feet:
 निडिदाद तुम्बिद कूदलन्नुळ्ळ कमलदल्लि हुट्टिद देविगू, भूदेविगू, गोवळर कुलदल्लि हुट्टिद मगळिगू पतियादवनन्नु, प्रसिद्धवाद विशालवाद वऴुदिनाडिनवनू, शाश्वतवादतिरुक्कूरु शठगोपनु \(नम्माळ्वाररु\) \(वाचा\) कैङ्कर्यवन्नु नडॆसि, कृपॆमाडि आरिसिकॊण्ड तमिळुपाशुर मालॆयाद ऒन्दु साविर पाशुरगळल्लि, ई हत्तन्नू बल्लवरु लोकदल्लि उत्तमरागि ऐश्वर्यवन्तरागि, सर्वेश्वरन भक्तरन्नु पूजिसलु सुकृतशालिगळे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सत्-कुन्तल-पद्मा-देव्याः क्षिति-देव्याः
 सद्-वंशज-नीला-[[वेव्याश्च|देव्याश् च]] [[पतितम्|पतिं तम्]] ।
@@ -125,13 +124,13 @@ Unto Tirumāl’s votaries, for their due propitiation.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, [[एतद्दकाभ्यासशक्ताः|एतद्-दशकाभ्यास-शक्ताः]] श्री-वैष्णवानां दास्यं कर्तुं भाग्यवन्तो भवेयुरित्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 धम्मिल्लवत्-कुसुमाङ्गनायाः सर्वेश्वरस्यैश्वर्यस्य हेतु-भूता महालक्ष्मीः । "विष्णोः श्रीः"[^6_11_1] इत्य् उक्त-प्रकारेण, सर्वेश्वरस्य सम्पन्-महालक्ष्मीः । तस्याः उत्पत्ति-स्थलं श्री-भूमि-देवी । तत्-फल-रूपा श्री-नीला-देवी । "श्रिया सार्धं जगत्पतिः"[^6_11_2] । [[बल्लभम्|वल्लभम्]] - एतासां पतिम् । अनेन - एकस्मिन् अवतारे न, [[कितूभयविभूतिनाथरूपपूर्णविषयेऽनुकरोतीति|किन्तूभय-विभूति-नाथ-रूप-पूर्ण-विषये ऽनुकरोतीति]] ज्ञायते । उपगतेन - अनुकारेणोपगमनं स्मर्यते । अन्तरङ्ग-कैङ्कर्यतया कृते - सूरिणा तच्-चरणयोः अन्तरङ्ग-वृत्तित्वेन कृतम् इदम् । वाचिकं कैङ्कर्यं कृतम् । अनुकारो दास्यं भवेत् कथम् ? इति चेत्, तथा भवने को विरोधः ? स्वीकर्त्र्-अभिप्रायेण । तस्य प्रीतिः किल दास्येनापि पुरुषार्थः । "अस्मद्-विश्लेषे ऽनुकारेण धृतिर् यथा स्यात् तथा संसारे एवं विद्यते किले"ति तस्य हृदयम् अतीव प्रीतं भवेत्, कैङ्कर्ये पर्यवस्येत् । विचारिते द्रविड-माला-सहस्रे - विचार-पूर्वकम् उक्ते [[द्रविडसंदर्भ सहस्र|द्रविड-सन्दर्भ-सहस्रे]] एतद्-दशकस्य अभ्यासे समर्थाः । लोके श्लाघनीय-महासम्पदो भूत्वा -- अस्मिन् लोके सर्वैः श्लाघनीय-वैष्णव-श्रिया युक्ता भूत्वा । अथवा, "त्वाम् एव अपेक्ष्य महासम्पदम् उपेक्षमाणम् एव अपेक्ष्यमाणा सम्पदः"[^6_11_3] इत्य् उक्त-प्रकारेण लोके पीत्वोद्गच्छद्-घटवत्[^6_11_4] निरवधिक-सम्पदः सन्तः श्री-वल्लभ-दासानां पूजायै तपः कृतवन्तः -- [[श्रीमत्पुत्रानाराधितुं|श्रीमत्-पुत्रान् आराधितुं]] भाग्यवन्तो भवेयुः । श्रियः पत्युर् दासानामाराधनं नाम - एवं यथा ऽयम् अनुकारेण श्री-वैष्णवानां प्रियकरो जातः, तथैतदध्येतारो ऽपि श्री-वैष्णवानां प्रियकरीं वृत्तिं कुर्युर् इति । अयम् अर्थः - अनेनानुकृतानाम् एतासां गाथानाम् अभिधानम् । "दासानाममृत-भोजनार्थं वाङ्माला अवदम्" (स॰ ६.४.६, वि॰ पु॰ १.८.१७) इत्य् उक्तं किल ॥ ११ ॥
 
@@ -147,7 +146,7 @@ Unto Tirumāl’s votaries, for their due propitiation.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गति:
 शोकञ्च तं परिजिहीर्षु रिवाखिलानां सर्गादिकर्तुरनुकाररसेन शौरेः । तस्य प्रवृत्तिरखिलाचरिता मयेति तद्भावभावितमना मुनिराह षष्ठे ॥ ४६ ॥
@@ -161,7 +160,7 @@ Unto Tirumāl’s votaries, for their due propitiation.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थजन, श्रीवैष्णवों के कैंकर्य का सौभाग्य प्राप्त करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -237,5 +236,99 @@ Unto Tirumāl’s votaries, for their due propitiation.
 ई आरनॆयदशकदल्लि- श्री शरारिमुनिवररु नायि, कावस्थॆयं पडॆदु सर्वॆश्वरनिन्द आविष्टॆयाद आ नायकियु ताने सर्वॆश्वरन कारगळन्नॆल्ला माडिदुदागि भाविसि, जगतृष्टि-स्थिति-लयादिगळन्नू अवतारगळल्लि अवनु माडिद अतिमानष कृत्यगळन्नू ताने माडिदु दागि हेळुत्ताळॆन्दु इवर तायियु लोकद जनरिगॆ हेळुवन्तॆ वर्णिसि इरुत्तारॆ. 
 578 
 पञ्चम शतक
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end pAsuram, AzhwAr says “Those who are well versed in this decad, will serve SrIvaishNavas”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains being honoured by the whole world and being specifically born to serve bhAgavathas, as the result of those who learn this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUndhal – having distinguished hair (as said in thiruvAimozhi 10.10.2 “*vAsam sey pUm kuzhalAL*“)  
+malar – being infinitely enjoyable due to having been born in the lotus flower  
+mangaikkum – for lakshmi (who is ever youthful)  
+maN madandhaikkum – for SrI bhUmip pirAtti (who is as distinguished in her beauty etc as SrI mahAlakshmi)  
+kulam – having high family heritage  
+Ayar – for cowherd clan  
+kozhundhukkum – for nappinnaip pirAtti (who is like a crown jewel)  
+kELvan thannai – towards sarvESvaran who is very dear  
+vAyndha – due to overwhelming emotions, having attained the mood of bhagavAn  
+vazhudhi vaLa nAdan – leader of vazhudhi vaLa nAdu (region covering AzhwArthirunagari)  
+mannu – firmly placed  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+kuRREval – as confidential service  
+seydhu – performed  
+Ayndha – spoken after analysis  
+thamizh mAlai – garland in thamizh  
+AyiraththuL – among the thousand pAsurams  
+ivaiyum oru paththum – this distinguished decad which is hailed as “what a decad is this!”  
+vallAr – those who can meditate upon (with the same emotions)  
+ulagil – in this world  
+Endhu – to be held high  
+perum selvaththarAy – having the great wealth of SrIvaishNavaSrI  
+thirumAl – for sarvESvaran who is Sriya:pathi (lord of SrI mahAlakshmi)  
+adiyArgaLai – bhAgavathas who are servitors  
+pUsikka – to worship  
+nORRArgaL – fortunate to do.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is part of vazhudhi vaLa nAdu (a region covering AzhwArthirunagari), due to overwhelming emotions, having attained the mood of bhagavAn, spoke after analysis, this distinguished decad.  This is hailed as “what a decad is this!” among the thousand pAsurams , which is on sarvESvaran who is very dear to lakshmi who is infinitely enjoyable having been born in lotus flower and who is having distinguished hair, to SrI bhUmip pirAtti and to nappinnai pirAtti who is the crown jewel of the cowherd clan which has high family heritage. Those who can meditate upon this decad, will be held high in this world, having the great wealth of SrIvaishNavaSrI and be fortunate to worship bhAgavathas who are servitors of sarvESvaran who is Sriya:pathi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUndhal malar mangaikkum …* – periya pirAttiyAr who is the reason for sarvESvaran‘s wealth. periya pirAttiyAr who is the wealth of sarvESvaran as said in SrIvishNu purANam 1.8.17 “one who is the wealth of vishNu”. SrI bhUmip pirAtti who is the land on which such wealth grows \[since she is considered as mother earth, here she is celebrated in this manner\]. nappinnaip pirAtti (SrI nILA dhEvi) who is the resulting enjoyment of such wealth. “*SriyA sArdham jagath pathi:*” (bhagavAn, the lord of the universe, is graciously seated in SrIvaikuNtam along with lakshmI \[includes bhUmi dhEvi and nILA dhEvi\]).
+- *kELvan thannai* – bhagavAn who is the lord of these divine consorts. From this, we can understand that AzhwAr is not just enacting a particular avathAram (incarnation) of emperumAn, but is enacting the complete lord of ubhaya vibhUthi (spiritual and material realm).
+- *vAyndha* – vAykkai – attaining. Implying about attainment of this aspect of enacting emperumAn.
+- *kuRREval seydhu* – Recital of these pAsurams are the confidential service of AzhwAr at the divine feet of emperumAn. Service rendered in the form of speech. How can this enacting be considered as a service? If the lord who accepts it, considers it as service, what is inappropriate in considering so? His pleasure is the goal of our service. emperumAn will feel greatly joyful thinking “In this samsAram (material realm), there is some one who enacts my pastimes and sustains himself during separation from me”, and hence that will be considered as service to him.
+- *Ayndha thamizh mAlai …* – Those who can practice this decad among the thousand pAsurams in the form of a garland, which were spoken after analysis.
+- *ulagil Endhu perum selvaththarAy* – Having SrIvaishNavaSrI (wealth of kainkaryam) and be celebrated in this world itself by the people of this world. Alternative explanation – like a pot which keeps rising up from the well while fetching water, having infinite wealth in this world as said in perumAL thirumozhi 5.9 “*ninnaiyEthAn vENdi nIL selvam thAn vENdAdhAn thannaiyE thAn vENdum selvam*” (the wealth which willingly reaches the one who desires no other wealth than emperumAn).
+- *thirumAl adiyArgaLaip pUsikka nORRArgaLE* – They will get to worship \[serve\] the divine children of SrImahAlakshmi and SrIman nArAyaNan. Worshipping the devotees of Sriya:pathi means – just as AzhwAr became dear to SrIvaishNavas by his enacting of emperumAn, those who learn this decad will also engage in activities that please SrIvaishNavas. That is – reciting these pAsurams. AzhwAr himself said in thiruvAimozhi 9.4.9 “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I recited these garlands of words, to have the devotees drink them as nectar).
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

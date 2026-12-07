@@ -1,7 +1,6 @@
 +++
 title = "०८ वरिवळैयाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०७ - ०८</summary>
 
 वरिवळैयाल् कुऱैविल्लाप्  
@@ -18,7 +17,7 @@ title = "०८ वरिवळैयाल् कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 रेखावत्-शङ्खेनान्यून-महाध्वनिनास्वाधीनान् ज्वलद्-अग्निं प्रवेशयितुं ध्मात्वा महापृथिव्यां प्राग्-दुःखं [[निर्वाततवता|निवर्तितवता]] । दुर्ज्ञेयः शिवेन ब्रह्मणामराधिपतिना प्रणम्य स्तूयमान-व्याप्त-कीर्तिनानादृतया मेखलया न्यूना न भवामः ॥ ८ ॥
 </details>
@@ -41,7 +40,7 @@ what is the use of my wearing it?”
 हिन्दॆ, सुन्दरवाद शङ्खदिन्द, कॊरतॆयिल्लद भयङ्करवाद घोषदिन्द, शत्रुगळ नडुवॆ प्रज्वलिसुव अग्नियु प्रवेशिसुवन्तॆ, \(आ शङ्कवन्नु\) ऊदि, विशालवाद भूमिय कष्टगळन्नु नीगिसिदवनन्नु तिळिविगॆ असाध्यनाद शिवनू ब्रह्मनू इन्द्रनू नमस्करिसि स्तुतिसुव, विस्तारवाद हॊगळिकॆयुळ्ळवनन्नु आशिसद ऒड्याणदिन्द कॊरतॆ इल्लदवरागिद्देवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 न्यूनतास्त-[[महारेवण|महा-रवेण]] सु-रेख-शङ्खम् अरीन् पुरा ऽऽ-
 [[हमाय|??]] भीति-समुज्ज्वलानल-वेशनाय महा-क्षितेः ।
@@ -139,13 +138,13 @@ Adored by Civaṉ, Piramaṉ, Amararkōṉ and other Celestials.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 जगद्-उपकारकः स्वस्यासाधारण-भूतां माम् उपेक्षते चेन् मम मेखलया [[कि|किं]] प्रयोजनम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 रेखावत्-शङ्खेन - श्री-पाञ्चजन्येन । [[अन्यूनमहावनिना|अन्यून-महाध्वनिना]] - शत्रूणां दुस्सहेन महता ध्वनिना । "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्" (गी॰ १.१९) इत्य् उक्त-प्रकारेण । "जगत्-सपाताल-वियद्-दिगीश्वरं प्रकम्पयामास" (वि॰ पु॰ ५.२२.२८) इत्य् उक्त-प्रकारेण | रेखावत्-शङ्खेन महा-ध्वनिना - "हस्तेन रामेण" इतिवत् । अस्वाधीनान् - अस्वाधीनाः - शत्रवः, तान् । [[ज्वलदग्निप्रतेशयितुं मात्वा|ज्वलद्-अग्निं प्रवेशयितुं ध्मात्वा]] - ज्वलन्न् अग्निर् यथा तेषां हृदयं प्रविशेत् तथा ध्मात्वा । भयाग्निर् यथा दहेत् तथा कृत्वा । आश्रित-विरोधि-निरसनार्थं ध्मातवान् एतच्-छङ्खम् आदाय खलु । महापृथिव्यां प्राग्-दुःखं निवर्तितवता - वैशाल्यवत्यां भूमौ प्राग् एव विद्यमानं दुःखं [[निर्वार्तितवता|निवर्तितवता]] । प्रथमत आरभ्य दुःख-निवर्तकः सन् वर्तमानः स इदानीम् इमां दुःखानुभवाय त्यजति चेत्, मम मदीय-भूषणेन कार्यं किम् ? श्री-पाञ्चजन्य-घोषश् चायम् अनुकूलानां श्रोतव्यत्वेनाशाविषयः, प्रतिकूलानां नाश-हेतुश् च भवति किल ; "देवानां ववृधे तेजः प्रसादश् चैव योगिनाम्" (भारते द्रोणप॰) । "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ॥" (गी॰ १.१९) इत्यादिवत् । श्री-भट्टनाथ-सूरि-कुमार्या अपि विशेषेणोज्जीवनं खल्व् अयम् । "सुन्दर-मुखेन ध्मातस्य शङ्खस्य ध्वनिः, [[शाङ्ग|शार्ङ्ग]]-धनुर्-ज्या-घोषश् चोपागच्छेत् कदेति" (नाच्या॰ हाई) श्री-जनक-राज-कुमार्याः श्री-रुक्मिणी-देव्याश् च विद्यमानस्याभिनिवेशस्य स्वस्या एकस्याः सत्त्वात्, ताभ्याम् उभाभ्यां प्राप्तं फलम् अहम् एकैवैकदैव प्राप्नुयाम् इत्य् आह । "अमुम् अर्थं [[भट्टायें- णोक्तमहं|भट्टार्येण उक्तम् अहं]] [[श्रुतवा' निति|श्रुतवान्" इति]] पिल्लम् वदेत् । शिशुपाले स्वयंवर-प्रवृत्ते सति तदा रुक्मिणी-देवी "[[इदानों|इदानीं]] कृष्ण आगत्य मुखं न प्रदर्शयति चेद् अहं न जीवामि" इति यदा व्याकुलीबभूव, तदा बहिरुद्याने श्री-पाञ्चजन्यम् अधमत्, तद्-ध्वनिः कर्णं प्राप ; रावणेन माया-शिरसि प्रदर्शिते तदा
 
@@ -167,7 +166,7 @@ Adored by Civaṉ, Piramaṉ, Amararkōṉ and other Celestials.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — जगत् के उपकारी प्रभु, अपनी अनन्य भक्ता मेरी उपेक्षा करेंगे तो मुझे इस पीताम्बर से क्या काम है ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -229,5 +228,87 @@ Adored by Civaṉ, Piramaṉ, Amararkōṉ and other Celestials.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When Lord Kṛṣṇa blew ‘Pāñcajanya His conch, on the battlefield, it instantly unnerved all His enemies. On the other hand, it warmed up the ardent devotees. Rukmiṇi was in such a forlorn state, after her betrothal to Śiśupāla, that she was on the very verge of collapse and it was the heartening sound from Śrī Kṛṣṇa’s conch, from an ambush nearby, that revived her. When the severed head of an illusory Rāma was exhibited before Sītā, in Aśoka Vana, it was the sound from Śrī Rāma’s bow-string on the battlefield that disillusioned her and put her at ease. Parāśara Bhaṭṭar would say that Parāṅkuśa Nāyakī naturally pined for similar relief as she was also one like Sītā and Rukmiṇi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram, parAnkuSa nAyaki says “There is no use of my girdle (a waist string worn by women) which is not liked by emperumAn who is praised by dhEvathAs such as brahmA, rudhra et al, for eliminating all the troubles of the world by finishing the unfavourable \[demoniac\] persons”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki says “What is the use of my girdle which is not liked by emperumAn who is having infinite greatness and who finished the hundred enemies, dhuryOdhana and his brothers, to reduce the burden on earth”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. parAnkuSa nAyaki says “What is the use of my girdle which is not liked by emperumAn who favours the whole world but disregards me who exclusively exists for him?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vari – having lines (on its face)  
+vaLaiyAl – made by SrI pAnchajanyam (conch)  
+kuRaivillAp peru muzhakkAl – great battle-cry  
+adangArai – enemies who did not surrender  
+eri – rising  
+azhalam – the fire of fear  
+puga – to enter inside  
+Udhi – blew  
+mun – in the olden days  
+iru nilam – the great earth’s  
+thuyar – the burden of suffering  
+thavirththa – eliminated
+
+(due to this favour)  
+therivariya – having incomprehensible importance (of bewilderment as they consider themselves to be equal to emperumAn himself)  
+sivan – rudhra  
+biraman – bramhA  
+amarar kOn – indhra, the leader of dhEvas  
+paNindhu Eththum – to praise him out of great gratitude  
+viri pugazhAn – one who is having vast fame  
+kavarAdha – not liked  
+mEgalaiyAl – kAnchIguNa (girdle, waist string)  
+kuRaivilam – what is the use?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn eliminated the burden of suffering of the great earth in the olden days by the great battle-cry made by blowing the SrI pAnchajanyam which is having lines, to make the fire of fear enter inside the enemies who did not surrender. What is the use of my girdle which is not liked by such emperumAn  who is having vast fame and is praised by rudhra, brahmA, indhra who is the leader of dhEvas et al who are having incomprehensible importance, out of great gratitude? mEgalai indicates both waist string which holds the garment, and the garment itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vari vaLaiyAl* – vaLai means conch. By SrI pAnchajanyam (which has lines on its face (upper part)).
+- *kuRaivillAp peru muzhakkAl* – By great battle-cry which is beyond the abilities of the enemies. As said in SrI bhagavath gIthA 1.19 “*sa ghOshO dhArtharAshtrANAm*” (The sound of the conches blown together that filled the sky and the entire earth, broke the hearts of the sons of dhrutharAshtra) and mahAbhAratham dhrONa parvam “*jagath sa pAthAla viyadhdhigISvaram prakampayAmAsa*” (The sound of that pAnchajanyam shook the hearts of the protectors of pAthAla \[nether world\], sky and all directions).
+- *varivaLaiyAl … peru muzhakkAl* – Similar to “*hasthEna rAmENa” (*By hand, by SrI rAma).
+- *adangArai* – those enemies who did not surrender.
+- *eri azhalam puga Udhi* – Blowing \[the conch\] in such a manner that, blazing fire entered their hearts. Made the fire of fear burn them. He blew the conch to eliminate the enemies of his devotees \[second explanation – He blew the conch to eliminate the enemies of devotees, to please parAnkuSa nAyaki\].
+- *irunila mun thuyar thavirththa* – In the vast earth, one who eliminated the previously existing suffering. If the one who previously was eliminating sufferings of others, lets me suffer now, what is the use of my belongings? The sound of SrI pAnchajanyam is dear for the favourable ones, and is the cause for the annihilation of the unfavourable ones, as explained in SrIvishNu purANam 5.23.26 “*dhEvAnAm vavrudhEthEja: prasAdhaSchaiva yOginAm*” (The dhEvas’ strength increased and the yOgis’ minds became clearer) and SrI bhagavath gIthA 1.19 “*sa ghOshO dhArtharAshtrANAm*” (The sound of the conches blown together that filled the sky and the entire earth, broke the hearts of the sons of dhrutharAshtra). This is specifically life saving for the divine daughter of periyAzhwAr \[i.e., ANdAL\]. nAchchiyAr thirumozhi 9.9 “*pUkkoL …*” – as ANdAL has the desire of the divine daughter of SrI jankarAja \[sIthA\] and rukimNip pirAtti, put together, she says, “I should get what was achieved by both of them”; nampiLLai says “I have heard this principle, mercifully explained by bhattar“. When SiSupAla set out to marry rukmiNi during her svayamvaram, she became perplexed thinking “if krishNa does not appear now, I cannot live anymore” – at that time krishNa blew his pAnchajanya \[conch\] from the garden outside and she survived; when rAvaNa showed the mAyASiras (fake head) of SrI rAma, sIthAp pirAtti became perplexed and at that time SrI rAma’s victorious blowing of the conch was heard by her and she survived too; since ANdAL has the anguish of both of them, she desires for both to happen for her too.
+- *therivariya* … – emperumAn having vast glories for being surrendered by dhEvathAs who give up their arrogance, fall at his feet and sing his praises; previously, these same dhEvathAs consider themselves not understandable by others, who don’t place their feet on this earth \[considering it to be dirty\] and were prideful. Just due to the presence of a group of mosquitoes, even a small portion of the milk ocean will not be fully occupied; similarly, even by their praises, his glories to be praised will remain at large and his glories which were praised remain a small portion \[that is how vast his glories are\].
+- *kavarAdha …* – What is the use of such mEgalai which is not liked by him and worn by me just out of self-desire? What is the use of the garment which does not have shrinkage \[by putting it into use\]? if emperumAn who appears as rakshaka \[protector\] and becomes famous due to that, remains “I don’t want the fame of protecting you, and it is ok to be condemned for not protecting you”, should I care for my garments where such act only leads to a shame for me?
+- *vari vaLaiyAl* – \[First two lines are explained again\] SrI pAnchajanyam, who stays at the tip of emperumAn’s mouth, burned down enemies. When the enemies set out to attack him, he stays at the tip of emperumAn‘s mouth and makes such noise that the enemies will be roasted fully. When the residents (divine consorts) of emperumAn’s private quarters complain to emperumAn “SrI pAnchajanyam is stealing our food \[your nectar of lips\]”, he would say “\[what can I do?\] he is always attached to my mouth”. He is with sound and radiance, he will just blow away the enemies. Though the other AzhwArs \[weapons are also nithyasUris who are fully engrossed in emperumAn, so they are called AzhwArs\] are sharper, and are known as thadiyar (heavy – mace etc), kazhundhar (bent – bow), but no one else is known as “*sushi*” (knowledgeable, having holes). Since they \[enemies\] are as said in thirumAlai 27 “*marangaL pOl valiya nenjyu*” (hardened heart like a tree), they are burned by blowing fire into them. What is the use of my mEgalai which is not like by such emperumAn who protected his devotees?
+</details>
 </details>
 </details>

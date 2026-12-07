@@ -1,7 +1,6 @@
 +++
 title = "०९ उरैक्कवल्लेनल्लेन् उन्नुलप्पिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५३ - ०९</summary>
 
 उरैक्क वल्लेऩ् अल्लेऩुऩ्  
@@ -18,7 +17,7 @@ title = "०९ उरैक्कवल्लेनल्लेन् उन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वक्तुं समर्थो नास्मि त्वन्-निरवधिक-कीर्ति-प्रवाहस्य, पार-प्रदेशं कदा प्राप्नुयाम् अहं प्रेम-व्यामोहम् आरूढः । दोष-शून्य-परात्परानृत-शून्य-परं ज्योतिः, उद्घुष्य समीचीनेषूपरितन-पुरुषेषु स्तुवत्स्व् अहम् अप्य् अस्तौषम् ॥ [[६|९]] ॥
 </details>
@@ -37,7 +36,7 @@ All good devotees praise you loudly and I praise you with them::
 साटियिल्लद परात्मरने, सत्यपूर्णवाद परञ्ज्योति स्वरूपिये, निन्न कॊनॆये इल्लद कीर्तिसागरद दडदल्लि नानु ऎन्दिगॆ सेरबल्लॆ? आशॆयॆम्ब पिशाचियन्नु एरिद्देनॆ \(हुच्चन्नु अण्टिसिकॊण्डिद्देनॆ\). श्रेष्ठराद उत्तम जनरु स्तुतिसुव हागॆ नानूसह निन्नन्नु स्तुतिसुत्तेनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वक्तुं नाथ ! न शक्नुयां निरुपम-त्वत्-कीर्ति-नद्यास् तटे
 गच्छेयं नु [[कदाऽहम्|कदाहम्]] अस्म्य् अधिगतः प्रेम्णाति-मोहं पुनः ।
@@ -130,20 +129,20 @@ Who your glory chant in tones that reverberate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अनुभूतस्याभिधाने किं प्रतिबन्धकम् इत्य् आकाङ्क्षायाम्, तव प्रणयित्व-प्रकर्षो मम वाचो गोचरो न भवेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 वक्तुं समर्थो नास्मि त्वत्-प्रणयित्व-गुणम् अनुभूयाधो ऽधो निमज्जामि, न तूक्त्वा पारयितुं प्रभवामि । सर्वस्य वक्तुम् अशक्यत्वे ऽपि वक्तुं शक्यम् अंशं वदेति चेद् आह । "त्वद्" इत्य् आदि - तवावधि-शून्य-प्रणयित्व-प्रयुक्त-कीर्ति-सागरस्य तीरं मया प्राप्तुं शक्यते किम् ? । एवं यस्य तीर-समीप-गमनम् अपि दुश्शकं तं विषयम् अभिधातुं किमर्थम् उद्योगं करोषि । "प्रेम-व्यामोहम् आरूढः" - मत्-प्रेम्णा अधिक-क्षोभवान् अभूवम् । उन्मत्तं "त्वम् एवं किमर्थं करोषि ?" इत्य् उच्यते किम् ? अस्मिन् विषये त्वं किमर्थं भ्राम्यसि ? भ्रमताम् अपि किञ्चिद् अवलम्बनं नापेक्षितं किम् ? इत्यतः, नित्य-सूरीन् उन्मादं प्राप्य स्तुवतो ऽपश्यम्, तस्माद् एवम् अकरवम् इत्य् आह । नित्य-सूरीणाम् अस्य तस्य च अविशिष्टः किल् अयम् विषयः । सर्वज्ञस्य सर्वशक्तः स्वस्य च [[P46]] ज्ञातुम् उद्योग-करणे ऽपि "स्वेनापि स्वभावो ज्ञातुम् अशक्यः" (स॰ ८.४.६) खलु, स्वं ज्ञातुम् उद्युक्तानां वेदानां दशां खलु स्वयमपि प्राप्नुयात् । "दोष-शून्य-परात्परानृत-शून्य-परञ्ज्योतिः" - त्वं सर्वस्मात् पर इत्य् अत्र यथा मिथ्या नास्ति, तथा मया संश्लेषेण विग्रहे [[संजातरुचिमा|सञ्जातरुचिमान्]] इत्य्-त्रापि नास्ति मिथ्या । यद्वा, निरवधिक-प्रणयित्व-गुण-सद्भावे यथा बाधो नास्ति, तथा मत्-संश्लेषे ऽपि तत्-प्रयुक्त-कान्तिस् तद्-विग्रहे भासते । "[[उद्दृष्येत्यादि|उद्घुष्येत्य् आदि]]" - परम-भक्ति-युक्तः, अभि-वर्धमान-समुद्रवद् [[उद्युष्य|उद्घुष्य]] नित्य-सूरिभिः स्तोत्र-करणात् तद् अवलोक्य अहम् अप्य् अस्तौषम्, न त्व् अहं शक्तः सन्न् अस्तौषम् इत्य् आह ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अनुभूत विषय को बताने में आप को कहते हैं - भगवन् ! आप का यह प्रणयित्व गुण, मेरी प्रतिपादित किया जा रहा है।
 क्या आपत्ति है ? इस प्रश्न पर श्रीसूरि वाणी से परे है; यह विषय, इस गाथा से
@@ -201,5 +200,97 @@ Who your glory chant in tones that reverberate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is well aware of his incompetence to sing the praise of the Lord of limitless glory; for the matter of that, the Celestials (Nitya Sūrīs) also fall far short, in this regard, their eminence notwithstanding. Even the Lord does not know the full extent of His glory. That being the case, the Āḻvār praises the Lord, in a state of ecstatic imbalance, lured by the roaring sound of chanting by the Celestials. After His mingling with the Āḻvār, well and truly, the Lord’s sovereignty is also complete and His splendour real.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “Your intense love \[towards me\] is beyond my words”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Can I complete speaking about your nature of supremacy and supreme radiance?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. When asked “Why can’t you speak about what you have perceived/understood?”, AzhwAr replies “Your intense love \[towards me\] is beyond my words”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uraikka vallEn allEn – not capable (to sing your loving attitude towards your devotees);
+
+(why so?)  
+ulappu il – endless  
+un – your  
+kIrththi – overwhelming love  
+veLLaththin – ocean’s  
+karaikkaN – shore  
+nAn – I  
+enRu – when  
+selvan – will reach?
+
+(before I set out to speak)  
+kAdhal – out of love  
+maiyalERinEn – became bewildered;  
+puraippu ilAdha – without any falsehood  
+param paranE – having supremacy over all
+
+(while uniting with me)  
+poy ilAdha – without any falsehood  
+param sudarE – oh one who is having infinite radiance!  
+nalla – having distinguished knowledge  
+mEl – having supremacy over all  
+makkaL – nithyasUris  
+iraiththu – making noise (like rising tides in the ocean)  
+Eththa – praising saying “*hA’hU hA’hU*”  
+yAnum – I too  
+EththinEn – praised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not capable (to sing your loving attitude towards your devotees); when will I reach the shore of the ocean which is your endless love? Out of love I became bewildered; Oh one who is having infinite radiance due to having supremacy without falsehood, over all, and not having any falsehood (while uniting with me)! Just as nithyasUris who are having distinguished knowledge and supremacy over all, are making noise and praising you saying “*hA’hU hA’hU*“, I too praised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uraikka vallEn allEn* – I can only drown in enjoying your praNayithva (loving attitude), but cannot conclude speaking about it.
+
+When asked “You may not be able to speak fully. But can you not explain a little bit?”, AzhwAr replies
+
+- *un* … – Can I even enter the shore of the ocean of greatness which came about due to your endless love?
+
+When asked “If you cannot even enter the shore, why do you set out to talk about it?”, AzhwAr replies
+
+- *kAdhal maiyal ERinEn* – I became bewildered due to my love \[towards you\]. Would any one ask a mad person “Why are you behaving like this?”?
+
+When asked “Why did you get mad in this matter? Don’t you have some support?”, AzhwAr replies “I saw the nithyasUris madly praising him; I too followed them”. This matter \[greatness of bhagavAn\] is no different when it comes to nithyasUris, or AzhwAr or bhagavAn himself. Even if emperumAn who is sarvagya (omniscient) and sarvaSaktha (omnipotent) tries to understand himself, he cannot understand that. He will meet with the same fate as vEdhams which set out to comprehend his qualities and failed \[thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend emperumAn‘s quality of bliss)\].
+
+- *puraippu ilAdha param paranE poy ilAdha param sudarE* – Oh one who does not have any falsehood in the radiance acquired due to uniting with me just as there is no falsehood in your being the supreme lord of all! Alternative explanation – Just as there is no falsehood in your perfect love, Oh one who reveals the radiance acquired by uniting with me without any falsehood!
+- *iraiththu* … – AzhwAr says “Did I praise him considering myself capable \[of praising him\]? \[No\] As I saw the nithyasUris who have parama bhakthi praise emperumAn like an ocean with rising tides, I too praised him”.
+</details>
 </details>
 </details>

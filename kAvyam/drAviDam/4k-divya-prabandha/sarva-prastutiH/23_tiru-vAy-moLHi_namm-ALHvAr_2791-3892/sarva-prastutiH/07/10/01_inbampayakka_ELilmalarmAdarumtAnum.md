@@ -1,7 +1,6 @@
 +++
 title = "०१ इन्बम्पयक्क ऎळिल्मलर्मादरुम्तानुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५२ - ०१</summary>
 
 इन्बम्पयक्क ऎळिल्मलर्मादरुम्तानुम् इव्वेळुलगै  
@@ -14,7 +13,7 @@ title = "०१ इन्बम्पयक्क ऎळिल्मलर्म
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आनन्दोत्पादाय सुन्दर-कुसुमाङ्गनया सह स्वयं च एतत्-सप्त-लोक्याः, आनन्दोत्पादनायानन्देन सह वैलक्षण्येनोपविश्य परिपालयतो ऽस्मद्-उपकारकस्य । स्नेहं प्राप्य सम्यङ् नित्य-वास-स्थान-भूते सुन्दरोद्यान-परिवृते तिरुवारन्विलै-देशे, स्नेहं कृत्वा सम्यक्-प्रदक्षिणं कृत्वा हस्ताभ्यां [[प्रणन्तु|प्रणन्तुं]] दिवसा अपि सिद्धेयुः किम् ॥ १ ॥
 </details>
@@ -32,7 +31,7 @@ ruling this world while both give happiness to all?
 हिन्दिन हत्तु पद्यगळल्लि आऴ्वाररु, “ई पद्यगळु सुन्दरवागि हॊरहॊम्मलु स्वामिये तन्नल्लि अन्तर्यामियागि निन्तु बरॆसिद्दे कारण.” ऎन्दु नम्ररागि हेळिद्दारॆ. मुन्दिन ईहत्तु पद्यगळल्लि आऴ्वाररु मलयाळ अन्दरॆकेरळ नाडिनल्लिरुव तिरुवाऱन् विळै अन्दरॆ नदीमातृका ऎन्दू करॆयल्पडुव ग्रामदल्लिरुव स्वामिय पादारविन्दद बळि इद्दु तम्म जीवनवन्नु कळॆय बयसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अन्योन्यानन्द-सिद्ध्यै रुचिर-कमलया सार्धम् आनन्द-वृद्ध्या
 एतान् सप्तापि लोकान् स्वयम् अधिक-मुदा रक्षतः स्वामिनो नः ।
@@ -86,13 +85,13 @@ And now stays there in the gay company of Lakṣmī, the lotus-born?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 तिरुवारन्विलै दिव्य-देशे गत्वा प्रविश्य हृष्टो भूत्वा दास्य-करणस्य कालो भवेत् किम् इति मनोरथयति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 आनन्दोत्पादाय - "आनन्दमयः" (तै॰ आ॰ ५) इत्य् उक्तस्य वस्तुनः नित्य-दुःखिनः संसारि-चेतनस्य स्वेन सह संश्लेषेण यथा ऽऽनन्दो भवति, तथा श्रीमहालक्ष्म्या सह संश्लेषेण तस्याप्य् आनन्दो भवेत् । [[स्वामिनर 'मित्युक्त|स्वामिनम्' इत्य् उक्त]]-प्रकारेण श्रीमहालक्ष्मी-संश्लेषेणोन्मादं प्राप्य तिष्ठेत् । "रामः" (रा॰ बी॰ ७७.२५) = [[श्रीपरशुराम सूरिगर्व|श्रीपरशुराम-सूरि-गर्वं]] निरस्य पत्तने आगत्य प्रविश्य चक्रवर्तिनो [[महर्षी चानुवृत्त्य|महर्षींश् चानुवृत्त्य]] धर्मोत्तरं [[वर्तितवात्|वर्तितवान्]] । तु = पितृ-शुश्रूषणादीनि कृत्वा पश्चात् स्वामिन्या सह रस-धारायाम् अवगाहनान्तरम्, "एतत्-पूर्वं सर्वं वात्स्यायनम्[^10_1_4] अभ्यस्य काम-तन्त्रम् एव प्राचारयत् किम्" इति वक्तुं योग्यः विलक्षणः जातः । पूर्वं वर्तमान-दिनेषु "अयम् एतत्-पूर्वम् काम-रसस्य नूतन-भोजनं न जानाति किम्" इति वक्तुं योग्य-स्थितो ऽयम्, इदा-
 
@@ -107,7 +106,7 @@ And now stays there in the gay company of Lakṣmī, the lotus-born?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>भावार्थ - तिरुवारन्विलै दिव्यदेश में पहुँच कर प्रसन्नतापूर्वक कैङ्कर्य करने का अवसर मिलेगा क्या ? इस प्रकार का मनोरथ, आल्वार इस गाथा से कर रहे हैं ।
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>भावार्थ - तिरुवारन्विलै दिव्यदेश में पहुँच कर प्रसन्नतापूर्वक कैङ्कर्य करने का अवसर मिलेगा क्या ? इस प्रकार का मनोरथ, आल्वार इस गाथा से कर रहे हैं ।
 
 + आनन्द उत्पन्न करने के लिये सुन्दर कमल से [[अवत्तीर्ण|अवतीर्ण]] लक्ष्मीजी के साथ अत्याश्चर्य रूप में सानन्द विराजमान होकर सातों लोकों को आनन्द प्रदान करते हुए उनका परिपालन करने वाले मेरे उपकारक भगवान् का स्नेह पूर्वक नित्य - निवास करने का स्थान रूप, सुन्दर उद्यानों से परिवेष्टित, तिरुवारन् विलै नामक दिव्यदेश में जाकर प्रेमपूर्वक, यथोचित प्रदक्षिणादि करके हाथों से प्रणाम करने के शुभ दिन भी क्या प्राप्त होंगे ? ॥ १ ॥
 
@@ -179,5 +178,95 @@ A
 \(ii\) Happy indeed is the blissful union of the Divine Couple and happy indeed are the subjects who behold this holy conjunction; on seeing the happiness of the subjects, the pleasure of the Divine couple gets enhanced like unto the mother happily watching the babe sucking milk from her breast.
 
 \(iii\) When Śrī Rāma took leave of Queen Kauśalyā while setting out on exile, the venerable mother wished that that very day could also be the day of His return from exile, if at all he had to go. Likewise the Āḻvār pines for quick consummation of his desire to reach this holy centre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr yearns thinking “this is the apt time to enter thiruvARanviLai and serve emperumAn blissfully”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Will this be the apt time for me to enjoy and serve the perfect lord who is mercifully residing in thiruvARanviLai along with lakshmi”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ezhil – having qualities such as saundharyam (beauty)  
+malar mAdharum – lakshmi who is enjoyable due to lotus being her residence  
+thAnum – him (who is distinguished to be pursued by such enjoyable persons)  
+inbam – (mutually) blissful act  
+payakka – to cause  
+inidhudan – in a joyful state  
+vIRRirundhu – present (manifesting his supremacy)  
+ivvEzhulagai – the worlds which are seven categories (four types of achEthanas namely vyaktha (manifested matter), avyaktha (unmanifested matter), kAla (time) and sudhdha sathva (matter made of pure goodness) and three types chEthanas namely nithya (eternally free), muktha (liberated), badhdha (bound) souls)  
+inbam payakka – to cause great bliss  
+ALginRa – accepting service  
+engaL pirAn – the great benefactor who accepted our service too, through the faculty of speech  
+anbuRRu – desiring (that this is a peaceful abode to accept our service)  
+amarndhu – fitting well (even better than in paramapadham, kshIrAbdhi etc)  
+uRaiginRa – residing (forever)  
+aNi – beautiful  
+pozhil – garden  
+sUzh – surrounded  
+thiruvARanviLai – thiruvARanviLai  
+anbuRRu – desiring (that this is a nearby abode to serve him)  
+amarndhu – fitting well (instead of leaving away, searching for other benefits)  
+valam seydhu – performing activities (which match our nature)
+
+(being joyful)  
+kai thozhum – enjoying with joined palms  
+nALgaLum – days  
+Agum kol – will they occur?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+lakshmi who is enjoyable due to lotus being her residence, and who is having qualities such as saundharyam and emperumAn himself, are seated in a joyful state to cause blissful acts; such great benefactor who accepted the service of the worlds which are in seven categories to cause bliss and our service too, is desirously residing in thiruvARanviLai fitting well, which is surrounded by beautiful garden; will those days of performing activities for him and enjoying him with joined palms occur for us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inbam payakka* – Just as emperumAn who is explained in vEdham “*Anandhamaya:*” (totally blissful), will acquire new bliss when he unites with samsAri chEthana (bound soul) who is filled with sorrow, acquires bliss when he unites with pirAtti \[who is equally enjoyable as himself\]; he will be bewildered due to the union with pirAtti as said in thiruvAimozhi 3.10.8 “*alli malar magaL bOga mayakkukkaLAgiyum  niRkum ammAn*” (standing with blissful form due to union with SrI mahAlakshmi, the best among women, who is infinitely enjoyable due to having lotus flower as her abode). \[SrI rAmAyaNam bAla kANdam 77.26 is explained here to highlight that there is great bliss when perumAL and pirAtti unite. The same is explained briefly in thiruvAimozhi 2.3 pravESam too\] *rAma:* – SrI rAma, who rid SrI paraSurAmAzhwAn of his pride, arrived at the capital city SrI ayOdhyA, remained obedient towards chakravarthi dhaSaratha and the great sages, and conducted himself most righteously. *thu* – After serving his parents etc, when he started romancing pirAtti, he was totally different to be thought f as “Has he previously learned vAthsyAyanam (a text on the art of love) and engaged in the art of love!” Previously when we was engaged in righteous activities, he conducted himself to be thought of as “Has he ever experienced the art of love?” but now he makes one think “Has he ever learnt to conduct himself righteously?” *sIthAyA sArdham* – pirAtti, not being boron to a lady, was a great match for emperumAn in paramapadham in not having any shortcoming in the freshness after uniting with him; still, even when emperumAn transforms himself by incarnating as a human, he remained primary in enjoyment even pushing her to the background; what is the reason for that? It is due to his being a prince who is focussed on just enjoyment. *vijahAra* – It is just eagerness, and he has not even started the enjoyment; it took time to setup the scene; there was not enough time to even start. *bahUnruthUn* –  Though he enjoyed for twelve years as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samAdhvAdhaSa thathrAham*“, he is using it to identify using the word “*ruthu*” to imply how he enjoyed each season with the apt flowers etc; he is implying how he enjoyed with apt materials for winter and summer seasons. *manasvI* – When it comes to romance, her eagerness in comparison to his eagerness in his heart is like placing a horse in front of an elephant \[though elephant can chase the horse, it can never reach it\]. *thathgatha:* – Unlike an entity unites with another entity of the same kind, he united with pirAtti as jAthi (species) and guNas (qualities) remain together with an entity; both said as seen in SrI rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I always remain united with SrI rAma) and SrI rAmAyaNam yudhdha kANdam 122.19 “*ananyAhi mayA sIthA*” (Does sIthA not remain united with me always?). “*thasyAnithyam hrudhi samarpitha:*” – As sIthA knew SrI rAma’s nature before he engaged with her, she thought “this great person, standing humbly in front of me, is the greatest! What a quality!” and since he is always thinking about her, and as she too is having her heart attached to him only, he remained in a manner that she offers herself to him fully. By “*thathgatha:”*, how he placed himself at her disposal, is explained. By “*nithyam hrudhi samarpitha:*“, how she placed herself at his disposal, is explained. In this manner, they were mutually enjoying each other every moment, as if a person who never enjoyed bliss before finds bliss.*  *
+- *ezhil malar mAdharum* – sIthAp pirAtti has become as mentioned in SrI rAmAyaNam sundhara kANdam 16.5 “*raghavOrhathi vaidhEhim*” (SrI rAma suits sIthA pirAtti in all aspects),
+- *thAnum* – emperumAn too has become as mentioned in SrI rAmAyaNam AraNya kANdam 34.18 “*yasya sIthA bhavEth bhAryA*” (to whom, sIthA would become wife) and SrI rAmAyaNam AraNya kANdam 37.18 “*yasya sA janakAthmajA*” (janaka’s daughter sIthA, who is the wife of).
+- *ivvEzhulagai inbam payakka* – As said in samkshEpa rAmAyaNam 1.89 “*rAmas sIthAm anuprApya rAjyam punar avApthavAn \| prahrushtamudhithO lOka:*” (After redeeming sIthA, SrI rAma also got back his kingdom; the world became joyful), when the mother and father remain together and care for the children, the children will have no worries. Thus, as there is joy in their union, and as the world becomes joyful seeing their togetherness, they \[emperumAn and pirAtti\] became \[more\] joyful seeing that, just as a mother will become joyful seeing her child drink her milk.
+- *inidhudan vIRRirundhu ALginRa* – emperumAn who brings great joy to the world by his presence, feels great joy as if he has found something valuable, resides joyfully thinking “we have now got a divine abode which is suitable for us to hear thiruvAimozhi”.
+- *engaL pirAn* – \[reason for “*engaL*” – plural\] After \[singing\] thiruvAimozhi 2.7 “*kESavan thamar*” padhigam, he was no longer a loner \[as he considered to be in association of many devotees\]. The benefactor who engaged me in singing thiruvAimozhi.
+- *anbuRRu* – Manifesting his liking towards the dhivyadhESam thinking “we will get a divine abode to hear thiruvAimozhi”
+- *amarndhu* – desiring it so much that he did not expect anything other than residing there
+- *uRaiginRa* – Unlike avathArams (incarnations) where he leaves for paramapadham (in a short duration), residing eternally.
+- *aNi pozhil sUzh thiruvARanviLai* – thiruvARanviLai which appears similar to the apt abode (of paramapadham), having the vastness to let him and his associates from paramapadham to reside and hear, and which is surrounded by beautiful garden. Whatever abode is desirable for emperumAn will be desirable for his followers too as said in SrI rAmAyaNam ayOdhyA kANdam 17.15 “*thEnathEtham anuvrathA:*” (hence everyone was devoted to SrI rAma).
+- *anbuRRu* – As emperumAn felt “we found a suitable place to hear thiruvAimozhi”, AzhwAr too became greatly attached to this dhivyadhESam thinking “we found a suitable place to make him hear thiruvAimozhi”.
+- *amarndhu* – Without seeking any other benefit than being in that abode.
+- *valam seydhu* – Performing circumambulation etc.
+- *kai thozhu nALgaLum Agum kolO* – SrI kausalyA said in SrI rAmAyaNam ayOdhyA kANdam 24.37 “*apIdhAnIm sakAlssyAth*” (It will be good, if the day of your return from the forest is today itself); just as seen there “if he cannot avoid his trip to the forest, let the day of his return be today”, AzhwAr is saying “would this day of yearning become the day of enjoyment?”
+</details>
 </details>
 </details>

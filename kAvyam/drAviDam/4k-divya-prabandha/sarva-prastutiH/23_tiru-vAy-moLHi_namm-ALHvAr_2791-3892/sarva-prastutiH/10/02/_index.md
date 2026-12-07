@@ -1,10 +1,9 @@
 +++
 title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 क्लेशान् अपोह्य पथि नैज-भुवस् स्व-भक्तान्
 देवो नयेद् इति वदन् शठ-वैरि-सूरिः ।
@@ -12,7 +11,7 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 श्री-मोहनाख्य-पुरतो भवति प्रहृष्टः ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् — उत्कृति-विशेषः — प्रहर्षिणी-युग-रूपः
 </details>
@@ -65,5 +64,55 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 In this decad, the Āḻvār lauds the glory of the Lord, in His worshippable form at Tiruvaṉantapuram (in Kerala State). As we go on, we will find the Āḻvār calling successively at the holy centres of Tiruvāṭṭāṟu, Tirumāliruñcōlai, Tiruppēr and adoring the Lord enshrined in those places. A similar treatment is noticeable in the case of Tirumaṅkai Āḻvār also. He is found calling on the Lords of many holy places, all of them in a single decad of the tenth Centum (X-l) of his grand apocalypse (Periya Tirumoḻi). When asked by Nañcīyar to elucidate this visiting spree on the part of that Āḻvār, Bhaṭṭārya brought home the import, in a very telling manner. He said: “Don’t you know, Son, when a girl is given in marriage, there comes a time when she has to leave her parental roof for that of her husband and that it is but natural that she then goes about visiting her relations and friends at this end, to take leave of them. So does the Āḻvār, as the time for departing to Heaven draws near; on the eve of his departure from this abode, he takes leave of the Lord in His worshippable form, at the various shrines over here, who did, as a matter of fact, instil and enrich his love for God in Heaven.”
 
 Having been assured of his ascent to Heaven at the end of the current span of life, (9-10-5), Saint Nammāḻvār quite well knew that the day of his ascent was near at hand. And that is why he has actively embarked on a programme of leave-taking.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the second decad, as AzhwAr surrendered unto kALamEgam emperumAn to have him as companion for the \[final\] journey, emperumAn sets out to take him to the ultimate destination of paramapadham thinking in his divine heart “Let me reveal paramapadham being the ultimate destination and my being the recipient of service, in this world itself and increase AzhwAr’s joy and \[finally\] take him along”, shows his ultimately enjoyable, merciful reclining posture in thiruvananthapuram and AzhwAr becomes pleased with that and highlights the following aspects about emperumAn:
+
+1.  his nature of being united with his devotees 2.  his amazing presence there 3.  his protection for all universes 4.  his endless motherly love 5.  his unconditioned lordship 6.  his being the controller of all dhEvathAs 7.  his being engaged in creation etc of all universes 8.  his being the ultimate destination 9.  his being the recipient of our kainkaryam 10. the glories of those who worship him
+
+Meditating upon these, he determines that thiruvananthapuram where such sarvESvaran resides, is the apt goal, and along with favourable people, sets out to sing the enjoyable divine names to have all the sorrows eliminated and to perform many different kainkaryams.*  *
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+nanjIyar asked bhattar “What is the reason for thirumangai AzhwAr mercifully singing many thiruppathis \[dhivyadhESams\] in periya thirumozhi 10.1 ‘*oru nal suRRam*‘ decad?” bhattar mercifully replied “When newly married girls leave their parents’ house and go to their husbands’ houses, they will go and enquire all their relatives. Similarly, as ultimate destination gets closer, thirumangai AzhwAr is reaching out to every \[possible\] dhivyadhESam”. nammAzhwAr too, is enjoying thiruppuLingudi, thirukkAtkarai, thirumUzhikkaLam, thirunAvAy, thirukkaNNapuram, thirumOgUr and thiruvananthapuram. In the previous decad – AzhwAr considered kALmEgam emperumAn as the companion for the \[final\] journey, to have the hurdles enroute eliminated; here AzhwAr is firmly considering thirvananthapuram as the destination thinking “do I have to go all the way to paramapadham, when thiruvananthapuram is available as the destination?” This dhivyadhESam is having a very fragrant garden and fertile field as decoration; it is most enjoyable that even emperuAn is desirously residing here; there is no worldly suffering here due to his presence; it is the abode where the service which can be performed to emperumAn after shedding this body and reaching paramapadham, can be done here when one acquires the taste for it; further as said in 6th pAsuram in this decad “*amarar kOn archchikkinRu angagap paNi seyvar viNNOr*“, even nithyasUris come and serve him here, and as AzhwAr desired in thiruvAimozhi 2.3.10 “*adiyAr kuzhAngaL udan kUduvadhu enRukolO”* (when will I unite with the groups of devotees in paramapadham?) he can unite with them here, and even while going to paramapadham, he can go along with them since it is said in periya thirumozhi 7.4.4 “*periyOrai oru kAlum pirigilEn*” (I cannot separate from the great devotees).
+
+emperumAn’s states in dhivyadhESams which are dear to him are:
+
+- first, he will create the ruchi (taste) in bhagavath vishayam (matters relating to bhagavAn),
+- subsequently, he will be complete in being the means as once such taste is acquired since his ultimate saulabhyam (easy approachability) is manifested there as said in SrI bhagavath gIthA 4.11 “*yE yathA mAm prapadhyanthE thAms thathaiva bhajAmyaham*” (I reach those who surrender unto me, In whichever way they desire me, in the same way in which they desired) and
+- finally, while carrying the AthmA to the ultimate destination of paramapadham, he who is the chief of the AdhivAhika \[an entity who leads an AthmA in final journey to paramapadham\] group, will himself lead the AthmA, eliminating the hurdles enroute as said in uththara mImAmsA 4.2 “*hArdhAnugruhItha:*” (blessed by the indwelling paramAthmA).
+- Furthermore, even while being in this samsAram, where hurdles exist, at some point, one can perform the same service that is performed in paramapadham.
+
+Hence, AzhwAr firmly determines “As thiruvananthapuram is the one which causes the taste to appear, being the means for those who have acquired the taste, being that which increases the knowledge and devotion, and to accept the service even while hurdles remain, this thiruvananthapuram is the ultimate destination”, instructs all those who are related to him to go and gather together. Would this not be applicable for the other dhivyadhESams? Isn’t it said in thiruvAimozhi 7.10.9 “*yAvarum vandhu vaNangum pozhil thiruvARanviLai adhanai* *mEvi valanjeydhu kai thozhak kUdungol? ennum en sindhanaiyE*” (will it occur for me to reach the abode of thiruvARanviLai which is reached and worshipped by residents of all places and which is having garden, and to worship with joined palms by engaging in favourable acts?) Yes – every aspect is applicable in every dhivyadhESam, yet based on the experience in each dhivyadhESam, AzhwAr will recite the pAsurams matching those experiences.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

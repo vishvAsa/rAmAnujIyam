@@ -1,7 +1,6 @@
 +++
 title = "१० उदविक्कैम्मारु ऎन्नुयिरन्न"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५० - १०</summary>
 
 उदविक्कैम्मारु ऎन्नुयिरन्न उऱ्ऱॆन्निल्  
@@ -14,7 +13,7 @@ title = "१० उदविक्कैम्मारु ऎन्नुयि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उपकारस्य प्रत्युपकारो मम प्राण इत्य् उक्तौ सम्यग्-विचारे कृते, सो ऽन्यद् अपि तद्दशायां तदीयम् एव मया स्वम् । मृदु-मधुर-काव्यं गीतवतः पितुः, यः कश्चिद् अपि नास्ति कर्तुं योग्यो ऽत्र तत्र च ॥ १० ॥
 </details>
@@ -35,7 +34,7 @@ for the things that he has done for me.
 माडुमदु एनू इल्ल. मत्तॆमत्तॆ, “अवने नन्नल्लि कुळितु, तन्न कुरिताद कवितॆगळन्नु हाडिसिद उपकारक्कॆ नानु एनुताने प्रत्युपकारवन्नु माडबल्लॆ?” ऎन्नुत्तारॆ आऴ्वाररु. स्वल्पयोचिसि नोडिदाग, “नन्न आत्मवे नन्नदल्ल, अदुअवनदे आगिरुवाग, अदन्नु अवनिगॆ नानु समर्पिसुवॆ ऎन्नुमदु ऎन्था न्याय? मूरु लोकगळिगू ऒडॆयनाद नन्नस्वामिगॆ इल्लू, ई लोकदल्लू अल्लू, वैकुण्ठदल्लू प्रत्युपकार माडुमदु एनू इल्ल.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत-प्रति-कृतं ममासव इति स्थिरालोचने
 तद्-अन्यद् अपि तत्र तद्-वश-गम् एव तत् स्वं मया ।
@@ -92,13 +91,13 @@ But then even that is but His own.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 उपकारस्मृतेः कालो नालम् इति त्वं किमर्थं संजात-व्रणो भवसि ? त्वदीयम् एकं वस्तु तस्मै प्रत्युपकारत्वेन दत्त्वा जीवनं लब्ध्वा वर्तितुं न शक्नोषि किम् ? इत्य् उक्तः, तथैव कर्तुम् उचितं स्यात् किल, ईश्वरवत् यद्य् अहम् अपि मदीयत्वेनैकं वस्तु लब्धवांश् चेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 उपकारस्येत्य् आदि - उपकारस्य प्रत्युपकारो मम प्राण इत्य् उक्तौ — नित्यं ज्ञानानन्द-
 [[P176]]
@@ -107,7 +106,7 @@ But then even that is but His own.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ' उपकार का स्मरण करने के लिये पर्याप्त समय नहीं है' यह सोचकर आप क्यों विषाद कर रहे हैं, अपनी कोई एक वस्तु को प्रत्युपकार रूप में देकर जीवन का लाभ नहीं प्राप्त कर सकते ? ऐसा पूछने पर, आल्वार कहते हैं कि - यह तब सम्भव होता यदि मैं ईश्वर की तरह 'यह मेरी वस्तु है' ऐसा कहने का हकदार होता; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -169,5 +168,94 @@ But then even that is but His own.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There’s no question of repaying the Lord’s extraordinary kindness; even otherwise, there is nothing the Āḻvār could call his own, which unto the Lord be could offer. Even the soul is not his but belongs to Him as His vassal from time immemorial. At least, in this land of dark nescience, people with their erronerous notions of ‘I’ and ‘Mine’ might commit the mistake of offering something to the Lord as their own and realise their mistake later on with the dawn of true knowledge regarding their essential nature. Surely, there is hardly any scope for the commission of a similar mistake in the yonder heaven populated by the ‘Nityās’ and ‘Muktās’, duly enlightened.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr is feeling anguished for not being able to carry out a favour in return for emperumAn‘s great favour of engaging AzhwAr in singing thiruvAimozhi.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. When asked “Instead of grieving that you don’t have enough time to show your gratitude to him, can you not give something, which you own, in return, and sustain yourself?” AzhwAr says “I could do that, if I also have some belongings like ISvaran is having; but I don’t have any such belongings”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+udhavi – for the favour of engaging me in singing thiruvAimozhi  
+kaimmARu – favour in return  
+en uyir – my soul  
+enna – as
+
+(that)  
+uRRu – aptly  
+eNNil – if we tried to determine  
+Angu – in that state of favouring in return  
+adhuvum – that soul  
+maRRu – further  
+avan thannadhu – as it is exclusively subservient to him  
+ennAl – through me  
+thannai – him  
+padhaviya – soft  
+in – sweet  
+kavi – poem  
+pAdiya – sang  
+appanukku – for the benefactor  
+ingum – in this \[material\] realm  
+angum – in that spiritual realm  
+seyvadhu – can be done  
+edhuvum – anything even infinitesimal
+
+(favour in return)  
+onRum illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For emperumAn‘s favour of engaging me in singing thiruvAimozhi, if we aptly tried to determine \[offering\] my soul as the favour in return, in that state of favouring in return, since that soul is exclusively subservient to him, what infinitesimal act can be done in this material realm and that spiritual realm for the great benefactor who made me sing soft, sweet poem on him? Implies, after acquiring knowledge, for the AthmA which is always subservient to bhagavAn, irrespective of whether in the state of being mumukshu (one who is desiring of liberation) or a muktha (one who is liberated), there is no eligibility for offering itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *udhavi* – udhavi – favour; kaimmARu – favour in return for that.
+- *en uyirenna* – AthmA which is eternal, has gyAna (knowledge) and Anandha (bliss) as identity, and is praiseworthy; can it be offered? Had emperumAn not blessed unblemished knowledge and devotion to start with, we can do that; first he gave knowledge; this act of seeking to do a favour in return on thinking about his favour, is similar to *Athma samarpaNam* (offering oneself) during bewildered state. While being bewildered, one should offer oneself; but on acquiring clarity, one cannot remain saying “I have offered myself to him”; considering “I have offered my belonging, i.e. myself to him” is lower than the *AthmApahAram* (illegal claiming of self as independent instead of considering self to be dependent on bhagavAn) which was being done since time immemorial. If that was done, the previous state of stealing of bhagavAn’s belonging continues; also, it is false to say that one has acquired real knowledge. To avoid sarva mukthi prasangArtham (to eliminate the question of everyone getting liberated) one has to offer the soul; but when one acquires clarity in the heart/mind, one will accept bhagavAn’s belonging \[AthmA\] to be his. ALavandhAr too said in sthOthra rathnam SlOkams 52 and 53 “… *mayA samarpitha: , … athavA kinnu samarpayAmi thE*” (I have offered myself … (After knowing that everything is yours) what can I offer to you?) AzhwAr too said in thiruvAimozhi 2.3.4 “*enadhAvi thandhozhindhEn*” (I submitted my self unto him) and “*enadhAvi yAr yAn Ar*” (neither the actions of the AthmA nor the doership of the AthmA that is submitting are under my control). As one acquires true knowledge and gets closer to the goal, one will observe both aspects. Hence, this explains the AthmA’s exclusive/deep subservience which highlights that it is inapt for the AthmA to offer itself and then show gratitude \[since AthmA is always owned by bhagavAn\].
+- *uRReNNil* – If one look at this superficially, one can offer oneself; but when a little bit of knowledge is acquired in the heart, and when the true nature of the self is analysed, one cannot offer oneself.
+- *adhuvum* – AthmA too.
+- *maRRu* – others, i.e. the belongings of the AthmA.
+- *Angu avan thannadhu* – It is emperumAn‘s, when one needs to sustain oneself by doing something in return.
+- *ennAl …* – By me who is not supposed to even show gratitude, and he who is a great benefactor.
+- *padhaviya in kavi pAdiya appanukku* – The benefactor who sang this poem to cause new glories for himself, who is the object of the poem.
+- *edhuvum onRum illai seyvadhu* – There is nothing to be done.
+
+When asked “When one is here in this material realm, he cannot do anything due to limited knowledge \[and ability\]; but is there any restriction in doing something in return after being liberated and acquiring full knowledge \[and ability\]” AzhwAr says,
+
+- *ingum angE* – at least here in material realm, due to dhEhAthmAbhimAnam \[identifying body with the soul\], as one roams around thinking “I, mine”, one may think “there is something to be done”; but there, in spiritual realm, after having eliminated all such limitations \[with fully expanded knowledge\], it is not necessary to explain that one need not do anything \[it is obvious that one will have clear understanding of that\]; as said in chAndhOgya upanishath 8-12-2 “*svEnarUpENa abhinishpadhyathE*” (realises his basic nature) – where one acquires true knowledge about self, hurdles will naturally be removed.
+</details>
 </details>
 </details>

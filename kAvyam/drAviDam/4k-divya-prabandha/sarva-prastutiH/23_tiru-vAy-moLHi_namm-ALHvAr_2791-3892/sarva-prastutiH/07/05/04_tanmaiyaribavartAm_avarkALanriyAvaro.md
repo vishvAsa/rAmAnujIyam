@@ -1,7 +1,6 @@
 +++
 title = "०४ तन्मैयरिबवर्ताम् अवर्काळन्रियावरो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०० - ०४</summary>
 
 तन्मैयरिबवर्ताम् अवर्काळन्रियावरो?  
@@ -14,7 +13,7 @@ title = "०४ तन्मैयरिबवर्ताम् अवर्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वभावं जानन्तस् तं दासा विना भवेयुः किम्, बहुविध-विपुल-पदार्थेष्व् एकस्य अप्य् अभावेन शून्ये दीर्घकाले । सामीचीन्यवज् जलं सृष्ट्वा [[चतुमुखं|चतुर्मुखं]] सृष्ट्वा स्वान्तः, प्राचीन-तिरोभावकत्वे प्रकाशकत्वे सामर्थ्यानि विचित्यापि ॥ ४ ॥
 </details>
@@ -34,7 +33,7 @@ the ancient world when the eon began.
 ऒन्दु कालदल्लि विस्तारवाद भूमियल्लि देव, मानव, प्राणि, पशु, पक्षि, कीट, मर, गिड, बळ्ळि ऎम्ब विविधचेतनरन्नू अचेतनरन्नू ऒन्दू इल्लदन्तॆ (ऒन्दन्नू बिडदन्तॆ) तन्नॊळगॆ सेरि सिकॊण्डु, हागे बहुशून्यवाद समयवू ऒन्दित्तु. नन्तर, ऎल्लदक्कू कारणवाद जलराशियन्नु मॊदलुसृष्टिसि, तन्न नाभीकमलवन्नू अदरिन्दले चतुर्मुख ब्रह्मनन्नू सृष्टिसिद. आ जीवराशि गळिगॆ पूर्वजन्मदवासनॆ, नॆनपु इनितू इल्लदन्तॆ, तन्नल्ले अडिगि होगिद्द आ ऎल्ल जीवराशिगळन्नू मत्तॆ सृष्टिमाडि तोरिसिद व्यापारवू ऒन्दु आश्चर्यकर लीलॆ. अदन्ने कुरितु चिन्तिसि, अवन महिमॆयन्नु तिळिय बयसुववरु आ स्वामियन्नल्लदे बेरॆ यारिगॆ दासरागुवरु?” ऎन्नुत्तारॆ. आऴ्वाररु समस्तचराचर वस्तुगळन्नू तन्नॊळगे सेरिसिकॊण्डु बहुकाल तानॊब्बने इद्दु आनं दिसुत्ता, मत्तॊम्मॆ “अय्यो\! ई जीविगळिगॆ उद्धारक्कागि अवकाशविल्लदन्तॆ माडिबिट्टॆनल्ला\!” ऎन्दु परितपिसि, आ जीविगळन्नु मत्तॆ तन्नहॊट्टॆयिन्द हॊरतॆगॆदु, जगत्सृष्टि माडिदपरि बहु आश्चर्यकर लीलॆ.” अदन्ने आऴ्वाररु कॊण्डाडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 किं तस्मात् स्वयम् अन्य-दास्यम् अयते ज्ञात-स्व-भावो जनः
 नाना-व्याप्त-चराचराखिल-लय-स्थाने महानेहसि ।
@@ -87,21 +86,21 @@ When one thing could not from another be told, in His stomach caught?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[P70]]
 शिशुपालस्य स्वं दत्तवान् इत्य् एतद् एकम् आधिक्यं किम् ? प्रलये मग्नं जगद् उत्पादितवान् इत्य् एतस्मात् महा-गुणाद् इत्याह । शिशुपालान् न्यूना न सन्ति किल संसारिषु ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्वभाचं जानन्तः -- तत्त्वस्थिति जानन्तः । एतदुक्तं भवति - एतदुत्पत्तिस्तदर्था दृष्टा किलेति तिष्ठन्तः; 'सृष्टस्त्वं वनवासाये (श्रीरङ्गरा॰ उ॰ श॰ ६४) तितिवत् । जगत्कारणं वस्त्वेवोपास्यमिति जानन्तः कारणं तु ध्येयः किल, 'अथातो ब्रह्मजिज्ञासा' (पेरिया॰ ति॰ मो॰ ४.३.५) इत्युक्त्वा 'जन्माद्यस्य यतः (पेरिया॰ ति॰ मो॰ ४.३.५) ' इत्युक्त किलेति । तं दासा विना भवेयुः किम् - करणकलेबराणि प्रायच्छत्स्वस्य दास्य- करणाय किल । बहुविधविपुलपदार्थेष्वेकस्याप्यभावेन शून्ये दीर्घकाले - देवादिभेदेन बहुविधेषु कर्मानुगुणं विस्तृतेषु पदार्थेष्वेकस्याप्यभावकाले । देवतिर्यगादिरूपेणोत्पत्तियोग्येषु वस्तुष्वेकस्याप्यभावात् सर्वशून्ये दीर्घे काले । ईश्वरो जगत्संहृत्य दीर्घकालं सर्वशून्यं कृत्वा स्थापयेत् । कर्षकः क्षारनिवृत्त्यर्थं जलं पूरयित्वा केदारं यथा स्थापयेत्, तथाऽस्य दुर्वासनां निवर्तयितुं सृष्टिकालतुल्यकालं संहृत्य तिष्ठेत् । नेत्रकण्डूतिनिवृत्तये यथैकं तृण- मपि न स्यात्तथा सदवस्थापत्तिकाले । सामीचीन्यवज्जलं सृष्ट्वा - नाशार्थ व्यापितं जलमिव न भवति । 'अप एव ससर्जादा' (तिरुचं॰ वि॰ १११) वित्युक्तप्रकारेण प्रथमं जलसृष्टिं कृत्वा । एत- स्पर्यन्तमचित्सहकारेण कार्य कृत्वा, 'अनयोरुभयोरस्मद्बुध्यधीनत्वादितः परमचित्सहकारेण कार्य कुर्मः' इति विचार्य चतुर्मुखमपि सृष्ट्वा । 'यस्यात्मा शरीरं४' 'यस्य पृथिवीशरीरमि५' त्युभयमप्यस्योपयुक्त परतन्त्रं किल तिष्ठति । 'यो ब्रह्माणं विदधाति पूर्वम्६' । सामी- चीन्यवज्जलं सृष्ट्वा चतुर्मुखं सृष्ट्वेति - 'एकां सालभंजिकां कृत्वे 'तिवत् । स्वान्तः- स्वसंकल्प सहस्रं कदेशे । प्राचीनेत्यादि - प्राचीनं, 'सदेवे७ 'त्युक्तप्रकारेण - स्ववाचकशब्देऽन्त- र्भावरूपं यत्तिरोधानं तत्करणे, पश्चात् 'बहुस्या' मित्युक्तप्रकारेणैतेषां य आविर्भावस्तत्कारणे चोपायांश्चितित्वा तत्त्वस्थिति जानन्तस्तं विना केषांचिद्दासा भवेयुः किम् ? विरोधिनः शिशुपालस्य स्वचरणौ दत्तवानित्येतदेकमाधिक्यं किम् ? विरोधिन उत्पाद्य स्वं क्रूरोक्ती: वादयतः स्वभावादित्याह । बहुविधविपुलपदार्थेषु - स्वान्तः प्राचीनतिरोभावकत्वे - एक- स्याप्यभावेन शून्ये दीर्घकाले सामीचीन्यवज्जलं सृष्ट्वा चतुर्मुखं सृष्ट्वा - प्रकाशकत्वे सामर्थ्यानि विचित्य-स्वभावं जानन्तस्तं विना दासा भवेयुः किमित्यन्वयः ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — शिशुपाल के उद्धार से भी बढ़कर, प्रलय में निमग्न जगत् को उत्पन्न करना, महान् गुण है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -163,5 +162,95 @@ When one thing could not from another be told, in His stomach caught?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 We can’t but belong to the Supreme, Lord, our Sole Master, the first cause of all things, who created the worlds of differences, with their assortments as Devas, humans, birds and beasts, plants and things, still and mobile. It was indeed His grace galore that made Him sustain in His stomach all the worlds with their varied contents, without their being swept off, during the Great deluge (Mahāpralaya), a state of virtual non-existence or nothingness, pending the restoration of the old order of things in due course when He put them back in position. Is there any need then to specifically state that we can’t but belong to Him, our creator?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr is meditating upon emperumAn‘s great quality of recreating the universe after it was in a subdued state with the \[collective\] offenses \[of everyone\] during deluge, which makes his quality of accepting SiSupAla, who already existed, with his transgressions, look inferior.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully meditates upon his greatness of recreating the universe which became subdued.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. There are many samsAris who are equal to SiSupAla.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+panmai – having variations such as dhEva (celestial beings) etc  
+padar – expansive in the form of puNya (virtues) and pApa (vices)  
+poruL – entities  
+Adhum – any  
+il – not present  
+pAzh – remained as SUnya (void)  
+nedum kAlaththu – for a long period stretching thousand chathur yugas  
+nanmai – having goodness (of being together with other bhUthas \[creations\] and being the cause for subsequent creation)  
+punal – causal water  
+paNNi – created (as said in “*apa Eva sa sarjAthau*“)
+
+(as per “*thadhaNdamabhavatdhdhaimam – thasminjagyE svayam brahmA*“, in the oval shaped universe which was created in that water)  
+nAnmuganai – brahmA  
+paNNi – created
+
+(after this samashti srushti (initial creation))  
+thonmai – to erase the previous inclinations  
+than uLLE – in a small portion of his svarUpam (true nature)  
+mayakkiya – (as said in “*EkIbhavathi*“) all the entities which were in a subdued state inside him  
+thORRiya – (through creation, to become manifold) created  
+sUzhalgaL – ways/efforts (such as merciful glance, creation, pervading, giving name and form etc)  
+sindhiththu – meditated (through vEdhAntha)  
+thanmai – his nature (distinguished identity, of being the cause)  
+aRibavar – those who know  
+thAm – their
+
+(in line with the glory of knowledge of truth)  
+avaRku – for krishNa, who is the cause of universe (as said in “*krishNa Eva hi lOkAnAm uthpaththi:*“)  
+anRi – other than
+
+(for anyone else)  
+AL AvarO – will they become servitor?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When none of the entities which are expansive in the form of puNya and pApa, having variations such as dhEva etc is present and everything remained void for a long period stretching thousand chathur yugas, emperumAn created water which is having goodness, and then brahmA and subsequently created all the entities which were in a subdued state inside him in a small portion of his svarUpam, having erased the previous inclinations; having meditated upon the ways/efforts of his nature, will they \[materialistic people\] become a servitor of anyone other than krishNa, who is the cause of universe?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thanmai aRibavar thAm* – Those who know the nature of truth. That is, those who understand that this creation is for his purpose; similar to SrI rAmAyaNam ayOdhyA kANdam 40-5 “*srushtathvam vanavAsAya*” (you were sired by me only to follow SrI rAma to the forest). Those who know that the cause of the universe is the one to be meditated upon; it is said in chAndhOgya upanishath “*kAraNam thu dhyEya:*” (meditate upon the origin/cause); in brahma sUthram too, after saying in 1.1.1 “*athAthO brahma jigyAsA*” (then, one enquires into brahmam), the rishi said in 1.1.2 “*janmAdhi asya yatha:*” (that which is the cause for creation etc).
+- *avaRku AL anRi AvarO* – He gave the senses and body, only to use them in his service.
+- *panmaip padar poruL Adhum il pAzh nedum kAlaththu* – being manifold, differentiated by being dhEva etc \[dhEva, manushya, thiryak, sthAvara\], having entities which are expansive due to their karma; during the time when such variations don’t exist for a very long time. ISvaran will annihilate the universe and keep it void for a long time just to hear the sound of voidness. Just as a farmer will store water on a field for a long time, to eliminate the saltiness in the cultivable land, emperumAn will keep them \[various sentient and insentient entities\] in their subtle forms to eliminate the evil inclinations, for the same duration that was spent in manifested \[created\] state \[While brahmA’s day is engaged in creation, his nights are quiet, with no such activity\]. In that time, when there is not even a small piece of matter, as far as one can see, and everything is in the state of “sath” (existence only).
+- *nanmaip punal paNNi* – This is not like the water during deluge. As said in manu smruthi “*apa Eva sasarjAthau*“ (first, he created water). Until then, he directly engages with achith \[this state of samashti srushti, where emperumAn performs adhvAraka srushti, direct creation; subsequently he creates sadhvAraka srushti, variegated creation, through others\] and thinks “now that these two work according to my will, let me engage chith too in creation”, and creates brahmA \[i.e. selects the most pious AthmA and gives him the post of brahmA\]. Both chith and achith are subservient to emperumAn as said in “*yasya AthmA SarIram*” (All AthmAs are my bodies), “*yasya pruthivI SarIram*” (this material nature is my body) and so on. Like those who say “he has made a doll” \[effortless accomplishment\], as said in SvEthAsvathara upanishath “*yO brahmANam vithadhAdhi pUrvam*” (one who created brahmA first), “*nanmaip punal paNNi, nAnmuganaip paNNi*“.
+- *than uLLE* – In a tiny fraction of his divine will.
+- *thonmai …* – Back then, how he encompassed everything to be implied by the term “*sadhEva*” (sath only) and subsequently, engaged in creation as said in thaiththirIya upanishath “*bahu syAm*” (let me become many) and the ways through which he manifested. Will those who know his true nature, become servitor of anyone other than krishNa? thanmai – uNmai (truth). punal (water) is representative of other elements. thORRiya – created.
+
+Previous pAsuram stated that he gave his divine feet to his enemy SiSupAla – is this great? Or is his greatness of having simplicity \[magnanimity\] to create the enemies and let them trouble himself, great?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ उरुगुमाल्नॆञ्जम् उयिरिन्परमन्रि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२८ - ०१</summary>
 
 उरुगुमाल्नॆञ्जम् उयिरिन्परमन्रि  
@@ -14,7 +13,7 @@ title = "०१ उरुगुमाल्नॆञ्जम् उयिरि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > "द्रवति हृदयं हा ! आत्मनो दुर्भरः सन्  
 > प्रवहत्य् अभिनिवेशश् च हा ! किं कुर्यां भक्तो ऽहम् ।  
@@ -37,7 +36,7 @@ I am your servant, what should I do?
 वैकुण्ठ ऎम्बुदु ऎल्लो दूरदल्लिदॆ. ऎल्लोऎष्णु दूरवो यारिगॆगॊत्तु? आद्दरिन्द ई कलियुगदल्लि भगवन्तने अर्चामूर्तिगळ रूपदल्लि अनेक दिव्यदेशगळल्लि नॆलॆसि नमगॆ इल्ले, ई भूलोकदल्ले वैकुण्ठदल्लि इरुवन्तॆ दर्शनवीयुत्तिद्दानॆ. अन्तह ऒन्दुक्षेत्रवे केरळदल्लिरुव तिरुक्काट्करै. आ दिव्यक्षेत्रदल्लि कन्नैदिलॆयपुष्पम बीदिबीदिगळल्लू परिमळबीरुत्तिवॆ. अल्लि ऊर सुत्तलू कॊळगळल्लि आपुष्पगळु अरळिवॆ, अल्लिस्वामियु विराजमाननागिद्दानॆ. अवन सौन्दर्य वन्नू, कल्याणगुणगळन्नू, अवनॊडनॆ नानु सेरिद ऒन्दॊन्दु क्षणवू नन्न मनवन्नु करगिसुत्तिदॆ. अवनन्नु मरॆयोणवॆन्दरॆ, अवन विषयदल्लिरुव नन्नप्रीतियु नन्निन्द तडॆयलारदष्टु उक्कि हरि युत्तिदॆ. अय्यो\! अवन गुणगळन्नु अनुभविसुव नन्नचपलवन्नु हेगॆ नियन्त्रिसलि?” ऎन्दु आऴ्वाररु दुःखपडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वीथ्यां वीथ्यां कुवल-सुरभौ श्री-मरुत्-तीर-पुर्याम्
 आदृत्यास्मान् स्मृतिषु वसतो ह्य् अद्भुतस्याद्भुतानाम् ।
@@ -89,13 +88,13 @@ As I do His wondrous traits contemplate, my heart thaws down
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्काट्करै-दिव्यदेशे स्वामिन आश्चर्याणां विनियोगानां प्रतिचितनं मम मनः शिथिलं भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 द्रवति हृदयम् - अनुभवस्य प्रथमोपकरणं मनः शिथिलं भवति । अनुभवस्य अनुभवेन निर्वृत्ति-भावस्य[^6_1_2] च हृदयम् अपेक्षितं किल । बाहुतरणे प्रवृत्तस्य कूल-समीपे प्लवो यथा भिन्नो भवति तथा परिकर-भूत-हृदयं शिथिलं [[भवतिर्|भवति]][^6_1_2_2] । "आश्रित्य वर्धस्व" इति वक्तुं, "त्वम् अहं च एवं तिष्ठाव" इति (रा॰ अ॰ २.६.२) वक्तुं च हृदयम् अपेक्षितम् । प्रति-शिरः सत्तावत् कृत्वा संश्लेषं कर्तुं न जानाति । संश्लेषस्य शिरो-द्वयम् अप्य् अपेक्षितं किलेति न तिष्ठेत् । आत्मनो दुर्भरः सन् प्रवहत्य् अभिनिवेशश् च - आत्मना [[भर्तु|भर्तुं]] न शक्यते यथा तथा ऽभिनिवेशः प्रवहति । भोः, अणु-परिमाणैतद्-वस्तु-परिमाणको न भवति, नदी-[[प्रबाहवदुपर्युपरि|प्रवाहवद् उपर्युपरि]] प्रवहति । "हा" - इति विषादातिशय-सूचकम् । "हृदयम् - द्रवति हा अभिनिवेशश् च - प्रवहति हे" इति, स्वेन नियन्तुम् अशक्यस्य [[बिषादस्य|विषादस्य]] भानार्थम् आह । किं कुर्याम् - मनसो द्रवीभावाभावाय सेतुं बध्नामि वा ? अभिनिवेशस्य प्रवाहाभावाय निरोधं कुर्यां वा ? एतन्-निदानानि तस्य गुणान् दूरी-कुर्यां वा ? | भक्तो ऽहम् - तन्-निदानं मम चापल्यातिशयं त्यजामि वा ? । चापल्यम्, [[अभू- रिति|अभूमिरिति]] हस्ताकर्षणं न सम्मन्यते; वैलक्षण्यं विस्मरणेन धृतिं न सम्मन्यते ।
 
@@ -113,7 +112,7 @@ As I do His wondrous traits contemplate, my heart thaws down
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुकाट्करै नामक दिव्यदेश में विराजमान सर्वेश्वर की आश्चर्य चेष्टाओं का स्मरण करते हुए मेरा मन अतिशय शिथिल हो रहा है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,83 @@ As I do His wondrous traits contemplate, my heart thaws down
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār wants to know how to stem the on-rush of his Godlove and the resultant melting down of his heart, so as to remain steady and stable and enjoy the Lord at Tirukkāṭkarai. But this is next to impossible because he is overwhelmed by the Deity’s extra-ordinary love and condescension. The heart is the principal functionary for enjoyment and if it gives way, no enjoyment would be possible, like unto the predicament of a man, launched into a river in spate, whose rubber raft starts leaking, right at the commencement. How can the poor little thing, the Āḻvār’s soul, smaller than a spec, contain his God-love, full and flooding? The streets of the pilgrim centre are full of fragrance all over, without distinction of main roads and by-roads and lanes and if this is the case with the exterior, what to say of the interior, the Sanctum where the Deity, the very embodiment of fragrance, ‘Sarva gandaḥ’ as the scriptures put it, stays!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “My heart breaks greatly every time I think about the amazing interaction of emperumAn in thirukkAtkarai”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theru ellAm – in every street  
+kAvi kamazh – having the fragrance of sengazhunIr (red lily)  
+thirukkAtkarai – in thirukkAtkarai  
+maruviya – residing firmly  
+mAyan than – amazing lord’s  
+mAyam – very amazing qualities such as saundharya (beauty), Seela (simplicity) etc  
+ninaidhoRum – every time I think about  
+nenjam – my heart (which is the first tool for enjoyment)  
+urugum – became fluid after breaking down;
+
+(due to the greatly enjoyable experience)  
+uyirin param anRi – to be unbearable for the AthmA (self)  
+vEtkai – affection  
+perugum – is growing greatly;  
+thoNdanEn – I who am very desirous  
+en seygEn – what shall I do? (Shall I change the breaking of the heart, shall I control my affection, shall I avoid the qualities etc which are enjoyable or shall I avoid the desire towards him?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Every time I think about the very amazing qualities such as saundharya, Seela etc of the amazing lord who is residing firmly in thirukkAtkarai which is having the fragrance of sengazhunIr in every street, my heart breaks down and becomes fluid; the affection has grown greatly to be unbearable for the AthmA; what shall I, who am very desirous, do? The “*Al*” sound (at the end of urugumAl and perugumAl) indicates the amazement.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *urugumAl nenjam* – The heart which is the first tool for enjoyment is breaking down. One needs the heart to enjoy and to become satisfied with such enjoyment. Just as a \[supporting\] boat capsizes on entry into the river for a person who sets out to swim, the heart which is the entry point for enjoyment, breaks down. The heart is required for AzhwAr to say as in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise) and in thiruvAimozhi 1.10.6 “*nIyum nAnum innEr niRkil*” (when both of us stand in this manner without rejecting his favour). He \[emperumAn\] does not understand that he should create the partner for union! He is not thinking that two persons are required for a union!
+- *uyirin param anRip perugumAl vEtkaiyum* – The affection grew so much that the AthmA could not bear it. Oh dear! The affection is not limited to the atomic size of this AthmA, but it keeps growing like a flood.
+- *Al* – Indicates the greatness of the anguish. AzhwAr is saying “*nenjam urugumAl, vEtkaiyum perugumAl*” to highlight the uncontrollable anguish.
+- *en seygEn* – Should I stop the heart from breaking? Should I stop the affection from growing? Or shall I avoid his qualities which are the cause for these?
+- *thoNdanEn* – Shall I eliminate my desire which is the cause for such breaking of the heart and increasing of affection? The desire is not letting me withdraw saying that he is beyond us, and his greatness is not letting me forget him and survive.
+- *theru ellAm kAvi kamazh* – AzhwAr is highlighting the reason for his heart break and increase in affection.
+- *theru ellAm* – Not limiting to main streets, the fragrance of red lily is present everywhere in smaller lanes as well as main streets. \[Alternative explanation\] Since the ponds are present in every part of the town, both inside and outside are equally very fragrant. The fragrance of red lily in the streets and “*sarvagandha:*” (root of all fragrance) is inside.
+- *thirukkAtkarai maruviya* – With this, the greatness over parathvam (his presence in paramapadhdma) and avathAram (incarnations) is explained. parathvam is too far away; \[vibhava\] avathAram is limited by time \[but archAvathAram is eternal\].
+- *mAyan* – One who can drive others crazy with his beauty, simplicity etc.
+- *mAyam* – His interaction while being together. He interacted with AzhwAr as a needy person will interact with a generous, rich person.
+- *ninaidhoRE* – While thinking about the town, while thinking about the beauty and while thinking about his simplicity of behaving as if he does not have an abode and beauty.
+- *ninaidhoRum* – How long did he think? How long he avoided thinking? emperumAn is capable of giving enjoyment to millions of contradictory entities; AzhwAr is capable of enjoying a single quality of emperumAn forever, immersing fully every moment in that quality as if it is fresh every time; he says in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudham*” (every moment, emperumAn is like infinitely relishable nectar).
+</details>
 </details>
 </details>

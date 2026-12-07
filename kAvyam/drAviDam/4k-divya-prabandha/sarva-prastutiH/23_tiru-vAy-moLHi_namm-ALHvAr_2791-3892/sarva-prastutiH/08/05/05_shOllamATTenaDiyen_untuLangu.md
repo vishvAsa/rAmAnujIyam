@@ -1,7 +1,6 @@
 +++
 title = "०५ शॊल्लमाट्टेनडियेन् उन्तुळङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६११ - ०५</summary>
 
 शॊल्लमाट्टेनडियेन् उन्तुळङ्गु शोदित्तिरुप्पादम्  
@@ -14,7 +13,7 @@ title = "०५ शॊल्लमाट्टेनडियेन् उन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वक्तुं न शक्नोमि दासो ऽहं त्वद्-उज्ज्वल-तेजश्-श्री-पादौ, निस्सीम-श्रियो बाल-सूर्यो द्वाव् इव मम मनसि तिष्ठतः । दुःखम् इत्य् उक्तस्य तमसः प्राप्तेरुपायः कः सागरावृत, महा-पृथिवीं कृत्स्नां भुक्तवन्-महा-जल-मेघ-वर्ण ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ Tell us why, or tell us how to remove the sufferings of life.
 म? समुद्रदिन्द सुत्तुवरियल्पट्ट भूमि ऎल्लवन्नु व्यापिसिद प्रळय जलवन्नु ऎल्लवन्नू कुडिद मोडदन्तॆ बण्णमळ्ळवने\! अपारसौन्दर्यमळ्ळ निन्नऎरडु पदकमलगळू ऎरडु बालसूर्य नन्तॆ नन्न मनस्सिनल्लि प्रकाशमानवागि हॊळॆयुत्तिवॆ . अहो अद्भुत\! नन्नन्नु इष्टु बाधिसुत्तिरुव निन्न दिव्यशरीरद सौन्दर्यम नन्नन्नु बहळ दुःखपडिसुत्तिदॆ . अदन्नु मरॆयुमदक्कॆ अज्ञानवॆम्ब कत्तलॆयु सहकारि ऎन्दे ननगॆतोरुत्तदॆ. आदरॆ लोकद जनरु अज्ञानवन्नु कॆट्टदॆन्दु भाविसुत्तारॆ. आदरॆ ननगॆ निन्न दिव्यरूपवन्नु मरॆयलु मङ्कु अथवा अज्ञानवे बेकु अदन्नु पडॆयलु एनु उपायवॆन्दु नीने हेळबेकु ऎन्नुत्तारॆ . इदॊन्दु विपरीतवाद प्रार्थनॆ ऎनिसुत्तदॆयल्लवे? सदा निन्नन्नु नॆनॆयबेकु, निन्न रूप वन्नु नोडुत्तिरबेकु ऎन्नुव प्रार्थनॆगॆ व्यतिरिक्तवागि निन्न रूपवन्नु मरॆयुवन्थ अज्ञानवन्नु कॊडु ऎन्दु केळुमदु अवर प्रीतिय अतिशयदिन्दले.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासो वक्तुम् अशक्त एव चरणौ ते दिव्य-तेजो-मयौ
 निस्-सीम-स्व-गुणौ द्वि-बाल-मिहिरौ चित्ते मम स्तो यथा ।
@@ -84,13 +83,13 @@ Say then, how I can the affliction dark, of forgetfulness, attain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 तव सौन्दर्यं मम हृदये स्मृति-विषयः सद्-बाधते, अस्य विस्मृतेर् एक उपायो वक्तव्य इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 वक्तुं न शक्नोमि - मम हृदये स्थितेन क्रियमाणाया बाधायाः शब्दो न प्रयोक्तुं शक्यते । दासो ऽहम् — सम्बन्धेन त्यक्तुं न शक्नोमि । त्वद्-उज्ज्वलेत्य्-आदि - तत्किम् ? इति चेद् आह । विद्योतमान-कान्ति-विशिष्टौ तव श्री-चरणौ । निस्सीमेत्य्-आदि - अपरिमित-सौन्दर्य-विशिष्टौ बालादित्यौ द्वाव् इव मम हृदये स्थित्वा बाधेते । बालादित्याव् इत्य् उच्येते- नेत्रेणास्वादनार्हत्वात्, बाधायाः प्रारम्भ-मात्रं जातम् इति भानाच् च । बाल-सूर्यो – मम बाधने बाधने[^5_5_1] प्रतिक्षणं बाल्यम् अधिकं भवति । मम मनसि तिष्ठतः - वक्तुं न शक्नोमि । दुःखम् इत्य्-आदि - ' त्वाम् अप्रदर्श्य क्लेशयितुमवलोकयसि चेत्, लौकिकैर् हेयतयाऽभिधीयमान-
 
@@ -102,7 +101,7 @@ Say then, how I can the affliction dark, of forgetfulness, attain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे नाथ ! आपका सौन्दर्य, मेरे हृदय में स्मरण का विषय होकर पीड़ा पहुँचा रहा है, अतः उसे भूलने का कोई उपाय बताइये; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -176,5 +175,95 @@ According to Parāśara Bhaṭṭar, the Āḻvār prays unto the Lord:
 > suggest how I can acquire it”.
 
 Ācārya Ammaṅki Ammāl would say: “With Your dazzling feet illumining my mind all the time, there is no room whatever for nescience, the distressing darkness; if such darkness could, however, be induced in me, I can safely align myself with the worldlings and run after food and raiment like them, forgetting You altogether.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Your beauty remains in my heart constantly reminding me \[about it\] and tormenting me; you should tell me a way to forget it”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – by ocean  
+sUzh – surrounded  
+malllal – big  
+gyAlam – universe  
+muzhudhu – fully  
+uNda – placing in stomach (so that it is not consumed by the deluge)  
+mA – filled  
+nIr – having water  
+koNdal – like a dark cloud  
+vaNNanE – oh one who is having the form!  
+adiyEn – I who am enslaved (by your help when needed)
+
+(for your shining in my heart)  
+solla mAttEn – I cannot express in words;  
+un – your  
+thuLangu – shining  
+sOdhi – having radiance  
+thiruppAdham – divine feet  
+ellai il – boundless  
+sIr – having beauty  
+iLa nAyiRu – youthful suns (which are seen early in the morning)  
+iraNdu pOl – like two of them  
+en – my  
+uLLa A – remained inside me;
+
+shining in this manner (and not to suffer due to not attaining and enjoying the same),  
+allal – as sorrow  
+ennum – to be said  
+iruL – darkness (of forgetfulness)  
+sErdhaRku – to attain  
+upAyam – means  
+ennE – what? (you should tell)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having a form which is like a dark cloud filled with water, who fully placed the big universe surrounded by ocean, in your stomach! I who am enslaved by you cannot express in words \[the reason why you are shining in me\]; your divine feet having shining radiance remained in me like two youthful suns having boundless beauty; what means is there to attain the darkness to be said as sorrow? While the divine feet are shining, since AzhwAr does not get to enjoy them physically, he prefers forgetting them. Since, the previous pAsurams and the subsequent pAsurams in this decad reveal his sorrow, this pAsuram should also be seen in this context only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *solla mAttEn* – I cannot express in words the manner in which you remain in my heart and torment me.
+- *adiyEn* – Due to our relationship \[you being the master and I being the servitor\] I cannot avoid you.
+- *un thuLangu …* – What is that \[I cannot avoid\]? Your divine feet with shining radiance.
+- *ellai …* – They are tormenting me by remaining in my heart like two youthful suns with boundless beauty. Here they are said to be youthful suns, since they can be seen without straining the eyes, and they are in the starting stage of their tormenting.
+- *iLa nAyiRu* – As they torment me, their youthfulness keep increasing.
+- *(en uLLavA solla mAttEn* – I cannot express in words, how they do it)
+- *allal …* – bhattar would mercifully explain “When you hide yourself and make it difficult for me to see you, worldly people will ignorantly say ‘he is inferior’; how can I get such ignorance?”, since AzhwAr would want to forget emperumAn and survive. ammAL would explain it as “While the divine feet are shining in my heart, is there any means to acquire ignorance which leads to sorrow?” If there is such an option, I can also be engaged in worldly matters like the worldly people.
+- *Azhi …* – Oh great benefactor who placed the great universe surrounded by the ocean, in your stomach and protected it from the deluge! AzhwAr is saying “emperumAn is having a form which resembles a cloud which absorbed a huge singular ocean”.
+</details>
 </details>
 </details>

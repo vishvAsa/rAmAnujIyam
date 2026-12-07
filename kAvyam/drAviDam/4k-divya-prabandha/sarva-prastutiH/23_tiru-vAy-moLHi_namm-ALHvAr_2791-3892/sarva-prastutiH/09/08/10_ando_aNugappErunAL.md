@@ -1,7 +1,6 @@
 +++
 title = "१० अन्दो\\! अणुगप्पॆरुनाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५९ - १०</summary>
 
 अन्दो\! अणुगप्पॆरुनाळ् ऎन्रुऎप्पोदुम्  
@@ -14,7 +13,7 @@ title = "१० अन्दो\\! अणुगप्पॆरुनाळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 हन्तोपगमन-प्राप्ति-कालः कदेति सर्वदा, चित्ते क्षुभितः श्रियः पते ! इत्य् आह्वयामि । गुच्छ-पूर्ण-[[कुसुमोद्यानंः|कुसुमोद्यानैः]] परिवृते तिरुनावायि, आगत्यैव नित्यं वसन् महा-मणि-वर्ण ॥ १० ॥
 </details>
@@ -32,7 +31,7 @@ and stay in Thirunāvāy where the groves bloom with bunches of flowers.
 परमपददिन्द इळिदु बन्दु, हूविन गॊञ्चलुगळिन्द तुम्बितुळुकुव हूदोटगळिन्द तिरुनावाय् क्षेत्रदल्लि वासवागिरुव नम्म नीलमणिवर्णनाद स्वामिये\! नीनु हीगॆ इल्लिबन्दु वासमाडुत्तिरुमदु ननसागिये ऎन्दु नानु बल्लॆनादरू, निन्नन्नु बन्दुसेरुव कालम ऎन्दिगॆ बरुमदो ऎन्दु कलकिद मनदिन्द लक्ष्मीपतिये\! ऎन्दु आगाग निन्नन्नु करॆयुवॆनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हन्ताप्ति-कालस् तु कदेत्य् [[अजत्रं|अजस्रं]]
 क्षुब्धो [[ये|ह्वये]] श्री-दयितेति चित्ते ।
@@ -82,20 +81,20 @@ Oh, Tirumāl, all the time, alas! will I join you at all?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 तव दर्शनम् अलब्ध्वा विनष्ट-मना आकुश्यामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 हन्तोपगमन-प्राप्ति-कालः कदेति - वक्तुम् आरब्धं समापयितुम् अशक्ति-प्रयोजकया बल-हान्या, हन्तेत्य् आह । 'उपगमन-प्राप्ति-कालः को वा' इति वक्तुं किल अनुसन्धानम् । सर्वदा - एकदा वक्तुम् उद्यम्य [[शैशिल्यं|शैथिल्यं]] प्राप्तश् चेत् न त्यजेत् सर्व-कालं च । चित्ते क्षुभितः - क्षुभित-हृदयः, माता-पित्रोर् नामोक्त्वाऽर्ता प्रजा यथाऽऽनुश्येत् तथा श्रियः पते ! इत्य् आह्वयामि । गुच्छ-पूर्णेत्य्-आदि - गुच्छाधिक-पुष्पवद्भिर् उद्यानैः परिवृते तिरुनावायि । नित्य-वसन्तैर् उद्यानैर् युक्तत्वाद् - निरतिशय-भोग्यो देश इति भावः । आगत्यैव नित्यं वसन्न् इत्यादि - एकस्मिन् देश-विशेषे गत्वा द्रष्टुं योग्येन विग्रहेण सह आश्रितार्थम् आगत्य नित्य-वासं कुर्वन् । तद्-विग्रहस्य [[ममा प्रदर्शन|मम अप्रदर्शन]]-समये तव आगमनम् असत्-समम् इति भावः ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में आल्वार कह रहे हैं कि - प्रभो ! आपका दर्शन न पाकर विह्वल मन से मैं आपको पुकार रहा हूँ ।
 
@@ -154,5 +153,73 @@ Oh, Tirumāl, all the time, alas! will I join you at all?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is a love-intoxicated mind that gets agitated and, therefore, lacks clarity; it persists in calling Him repeatedly, even when there is no response from the other end, like unto the children, in their great ardour, calling their parents even when they are not near at hand. This is accentuated by the fact that the Lord has condescended to come and stay nearby, in Tirunāvāy, in all His heavenly splendour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “Even if I don’t attain you after desiring for you, I will be bewildered and call out ‘thirumAlE!’ “.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kondhu Ar – filled with bunches  
+malarch chOlaigaL – gardens having flowers  
+sUzh – surrounded  
+thirunAvAy – in thirunAvAy  
+vandhE – (abandoning paramapadham etc) having arrived and standing here  
+uRaiginRa – one who is eternally residing  
+em mA maNivaNNA – Oh one who is having a divine form which resembles perfectly enjoyable blue gem!  
+andhO – alas!  
+aNugap peRu nAL enRu – asking “When will I reach you?”  
+eppOdhum – always  
+sindhai kalangi – with a bewildered heart  
+thirumAl enRu – saying “Oh SrImAn!”  
+azhaippan – I am calling out.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having a divine form which resembles perfectly enjoyable blue gem, who has arrived and is eternally residing in thirunAvAy which is surrounded with gardens filled with bunches of flowers! Alas! Always asking “When will I reach you?”, I am calling out with a bewildered heart saying “Oh SrImAn!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andhO aNugap peRu nAL enRu eppOdhum* – Due to lack of strength in completing the sentence which he started, AzhwAr is saying andhO (alas). He thought of saying “aNugap peRu nAL yavaikol”.
+- *eppOdhum* – Instead of giving up after trying to say it once and becoming weakened, he keeps saying it always.
+- *sindhai kalangi …* – having his heart bewildered; just as an anguished son will call out the names of his mother and father, I will call out “*thirumAl*” (beloved lord of SrI mahAlakshmi).
+- *kondhu Ar …* – In thirunAvAy which is surrounded by gardens filled with bunches of flowers. Since the abode has gardens in permanent spring season, it can be said as perfectly enjoyable.
+- *vandhE uRaiginRa* – Oh one who is eternally residing here for the sake of your devotees with the form that can be seen in paramapadham! Implies “Until you show that form to me, your arrival is as good as false”.
+</details>
 </details>
 </details>

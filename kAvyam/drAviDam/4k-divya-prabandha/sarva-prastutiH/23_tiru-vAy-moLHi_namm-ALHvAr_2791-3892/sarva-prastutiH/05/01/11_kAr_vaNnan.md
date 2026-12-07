@@ -1,7 +1,6 @@
 +++
 title = "११ कार् वण्नन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४३ - ११</summary>
 
 कार्वण्णऩ् कण्णबिराऩ् कमलत्तडङ् गण्णऩ्तऩ्ऩै,  
@@ -14,7 +13,7 @@ title = "११ कार् वण्नन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मेघ-वर्ण कृष्णम् उपकारकं कमल-विशाल-नयनम् कर्षण-समृद्ध-सुन्दर-केदार कुरुकापुरी-शठकोपोक्ते । श्रीमद्-वर्ण-सुन्दर-द्राविडानाम् [[एतत्सहस्र|एतत्-सहस्रे]] एतद्-दशकम्, पान-प्रकारेणाभ्यस्यन्तश् चरणयोर् अधः प्रविशेयुर् वर्धमानाः ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will shine and reach the feet of the lord:
 कार्मुगिल बण्णदवनू, श्रीकृष्णावतारियू \(अत्याकर्षकनू\), सर्वेश्वरनू आद, कमलदन्तॆ विशालवाद कण्णुळ्ळवनन्नु कुरितु, नेगिलुगळ विस्तारवाद सॊबगिन गद्दॆगळ तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हेळिद श्रेष्ठवाद गुणवुळ्ळ सुन्दरवाद तमिळिनवाद ई साविर पाशुरगळल्लि ई हत्तन्नु सूक्ष्मवाद रीतियल्लि ओदुववरु, भगवन्तन तिरुवडिगळ बळि समृद्धियाद जीवनदिन्दले प्रवेशिसुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पयोद-रुचि-कृष्णम् [[अत्युपकृति|अत्युपकृतिं]] महाब्जेक्षणं
 [[वृषद्धरुचिशालि|??]] भू-सु-कुरुका-शठारीरिते ।
@@ -117,13 +116,13 @@ Those that recite these ten songs with intense love, as if they are drinking nec
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकाभ्यास-समर्थाः, निरवधिक-श्रीवैष्णव-श्रीमन्तस् तच्-चरणयोर् अधस्तात् प्रवेशं लभेरन्न् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 मेघ-वर्णम् — [[कालमेघवच्छुमहरविग्रहवन्तम् ।|काल-मेघवच् छ्रम-हर-विग्रहवन्तम् ।]] कृष्णम् उपकारकम् — कृष्ण-रूपेणावतीर्य तद्-रूपं म्-अनुभावयन्तम् । कमल-विशाल-नयनम् - उत्फुल्ल-पुण्डरीक-तटाक-सदृश-शीतल-कान्तिमच्-[[श्रोनेत्रम्|श्रीनेत्रम्]] । [[सर्व|सर्वं]] नेत्रम् । [["वर्णवच्चतुर्दोर्घ भुज' (स॰ ५.१६) मिति|"वर्णवच् चतुर्-दीर्घ-भुजम्" (स॰ ५.१६) इति]] यं विग्रहं प्राक् स्वस्य प्रदर्श्य समाधानम् अकरोत् - स उक्तः । अस्य देह-सम्बन्धानुसन्धान-[[जभ- यदशायाम्|ज-भय-दशायाम्]], श्रम-हर-विग्रहं प्रदर्श्य स्वात्मानं कृत्स्नं दत्त्वा श्री-नेत्राभ्यां सुशीतलम् अवलोक्य तिष्ठतः स्थितिर् इयम् । कर्षण-समृद्ध-सुन्दर-केदार - कर्षण-समृद्धिमत्-सुन्दर-केदार-युक्त-श्रीनगरी । अत्र सुन्दर-शब्देनाधिक्यम् उच्यते । श्रीमद्-वर्ण-सुन्दर-द्राविडानाम् -
 
@@ -134,7 +133,7 @@ Those that recite these ten songs with intense love, as if they are drinking nec
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आद्ये मुनिस्स शतकस्य तु पञ्चमस्य श्रेयस्स्वकीय हितबोधनमीक्षमाणः । एतद्विरोधि बहुलस्य ममात्र हेतुश्शौरे: कृपैव महतीति शशंश भूयः ॥ ४१ ॥
@@ -148,7 +147,7 @@ Those that recite these ten songs with intense love, as if they are drinking nec
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थ प्रेमीजन, इस लोक में दीर्घकाल तक भगवत्कैंकर्य करते हुए, अन्त में भगवच्चरणारविन्द की छाया में प्रवेश करेंगे; यह विषय, वर्णन किया जा रहा है ।
 
@@ -235,5 +234,100 @@ A
 504 
 
 पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are experts in this decad, will have infinite SrIvaishNavaSrI (wealth of kainkaryam) and attain emperumAn‘s divine feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Those who are experts in this decad, will have well established wealth in svarUpa (true nature), rUpa (form) and guNa (qualities), and attain krishNa’s divine feet”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – appearing as krishNa  
+pirAn – great benefactor
+
+(one who favours his devotees)  
+kAr – invigorating like a dark cloud  
+vaNNan – having form  
+kamalam – like a lotus flower  
+thadam – wide  
+kaNNan thannai – one who is having eyes  
+Er – ploughs  
+vaLam – having abundance  
+oN – best  
+kazhani – having fields  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+sIr – poetic measurement  
+vaNNam – having chandhas (meter)  
+oN – good, due to revealing the meanings clearly  
+thamizhgaL – in dhrAvida (thamizh) language  
+ivai – these  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+Ar vaNNaththAl – like those who drink nectar  
+uraippAr – who can recite  
+polindhu – having flourishing nature, form and qualities  
+adik kIzh – the divine feet of krishNa  
+puguvAr – will attain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr , the leader of AzhwArthirunagari, which is having abundance of ploughs and best fields, mercifully spoke about emperumAn, the great benefactor, appearing as krishNa, who is having invigorating form like that of a dark cloud, who is having lotus flower like wide eyes, in this decad among the thousand pAsurams which are having poetic measurement and meter and are in good dhrAvida (thamizh) language, due to revealing the meanings clearly; those who can recite this decad like drinking nectar, will have flourishing nature, form and qualities, and will attain the divine feet of krishNa. It can also be said as – one who recites this with desire, will reach the divine feet of krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAr vaNNan* – One who is having a form like a dark cloud which is invigorating.
+- *kaNNa pirAn* – Appearing as krishNa, and who allowed me enjoy that form.
+- *kamalath thadam kaNNan thannai* – Having divine eyes which are cool and fresh like a pond with well blossomed lotus flowers. It appears that emperumAn‘s eyes fill his whole form. AzhwAr is explaining the form which was shown to console him previously as in thiruvAimozhi 5.1.6 “*niRamudai nAl thadam thOL*“. When AzhwAr became fearful thinking about his own bodily connection, emperumAn glanced with his cool eyes, manifesting his invigorating form and presenting himself fully to AzhwAr – explaining such state.
+- *Er vaLa oN kazhani* – thirunagari which has abundance of ploughs and beautiful fields. vaLam indicates abundance and beauty. Here it is focussing on abundance.
+- *sIr vaNNa oN thamizhgaL* – Beautiful thamizh with best structure. Another explanation – beautiful thamizh with the aspects of poems such as structure and meter. sIr is one aspect of the poem. vaNNam – sound/meter.
+- *Ar vaNNaththAl* – Complete. Another explanation – Ardhal means drinking, as said in “*thoNdarkkamudhuNNa*” (to be drunk as nectar by devotees), those who drink these pAsurams; that is, those who recite it with great desire.
+- *polindhE adik kIzh puguvAr* – Unlike reciting just with confidence of reaching the goal and without the real taste; instead, like emperumAnAr, living for 100 years with SrIvaishNavaSri. Subsequently will enter the divine feet of emperumAn like taking shelter at mother’s comfort.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

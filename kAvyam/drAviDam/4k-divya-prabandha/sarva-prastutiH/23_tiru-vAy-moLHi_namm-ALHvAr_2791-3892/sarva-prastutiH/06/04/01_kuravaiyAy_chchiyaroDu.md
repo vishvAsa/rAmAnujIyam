@@ -1,7 +1,6 @@
 +++
 title = "०१ कुरवैयाय् च्चियरोडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७६ - ०१</summary>
 
 कुरवै याय्च्चिय रोडु कोत्तदुम्  
@@ -18,7 +17,7 @@ title = "०१ कुरवैयाय् च्चियरोडु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 रासे गोपीभिः सह हस्त-संयोजनं [[पर्व तस्यैकस्य|पर्वतस्यैकस्य]] धारणम्, बलवन्-नीरे ह्रदे नाग-निग्रहश् चैतत्-प्रभृतीन्य् अन्यानि बहूनि। [[उरगशयनस्योपकार कस्य|उरग-शयनस्योपकारकस्य]] तस्य माया-कर्माण्य् एव प्रलप्य, रात्रिं समीचीनं दिवसं च न विरमामि का न्यूनता मम ॥ १ ॥
 </details>
@@ -39,7 +38,7 @@ What bad things can happen to me from now on?
 गॊल्लतियरॊडनॆ रासक्रीडॆयाडिद्दन्नू, बॆट्टवॊन्दन्नु ऎत्ति हिडिदिद्दन्नू, विषद नीरिन मडुविन सर्पवन्नु तॊन्दरॆगॆ ईडुमाडिद्दन्नू, इन्थवुगळन्नॊळगॊण्ड इन्नू हलवु लीलाचेष्टितगळन्नू, सर्पदमेलॆ पवडिसिरुव सर्वेश्वरन अद्भुतलीलॆगळन्ने स्मरिसुत्ता \(ऒदरुत्ता\) ऒळ्ळॆय हगलन्नू रात्रियन्नू कळॆयदॆ बिट्टिरुवुदिल्ल. नमगॆ इन्नु याव कॊरतॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रास-क्रीडासु गोपी-जन-कर-कलनं चैक-शैलोद्धृतिस् सा
 दुर्धर्षाम्भो-[[हदान्तः|ह्रदान्तः]] फणि-दमनम् अपीत्य् एवम्-आदीन् अनेकान् ।
@@ -111,13 +110,13 @@ The Lord, who was reposing on His serpent-bed in the Milky-ocean, gave up His be
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 अहोरात्रं कृष्ण-गुणानां प्रीति-पूर्वकम् अनुभवं प्राप्तस्य ममेतः परं कापि न्यूनता नास्तीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 रासे गोपीभिः सह हस्त-संयोजनं - जन्म-प्रकार इतिवत् प्रक्रम्यैकावतार-पुरस्सरम् अनवतीर्य, अत्रावतरति किम्? इति चेत्, विद्युन्-मध्यानां मुग्ध-योषिति विद्यमानं स्वस्य प्रणय-रोषं निवर्त्य कृतं स्वस्य मेलनम्, श्री-रासे ऽङ्गनाभिर् मिलित्वा तासाम् अनुभावयितृत्वम् इव स्थितम्, अतस् तत्-पुरस्सरं वदति। स्वयम् अनुसन्दधाति चेद् एकः क्रमः स्यात्, स यथा ऽन्वभावयत् तथा वदति; अतो रास-क्रीडायां योषितां संश्लेषम् एवेमं प्रथमं प्रादर्शयत्। पञ्च-लक्ष-गृहेषु विद्यमानाभिर् वनिताभिः सर्वाभिः संश्लेषेण या प्रीतिर् जाता, सा ऽनेनैकेन सहसंश्लेषेणाभवत्। स्वस्य वर्तनाभावेन गोप-वधूटीनां मालायां स्वम् अप्रधानीकृत्य कृतं निबन्धनम्[^4_1_1_2] । "रास-क्रीडायां संश्लेष-सौन्दर्यम्" इत्य् अभिलषित-प्रकारेणानुभवति। नारीणां मालायां मध्ये मध्ये स्वं ग्रथित्वा यदा ऽतिष्ठत्, तदा "विजातीय एकः संप्रविष्टः" इति यथा न ज्ञायेत तथैकनीरवत् संगतः। अङ्गना अङ्गनाश् किल हस्तं संयोज्य क्रीडेयुः। श्री-रासे तं विना ऽङ्गनानां वर्तनं न सम्भवति तथा भोः! विद्युन्-मध्यानां मुग्ध-योषिति [[सूरि|सूरिं]] विना ऽस्य वर्तना-शक्तिर् ववृधे। [[पतिस्यैकस्य|पर्वतस्यैकस्य]] धारणम् - स्वर्ग इति कथ्यमाना एका भोग-भूमिः, तत्राप्सरोभिः सदसि स्थित्वा पुण्य-फलानुभवं कृत्वा सुख-प्रधानः सन् वर्तमान इन्द्र इति कचिद् वर्तते किल; तम् अनुभवं भूमाव् एकवयोभिर् अङ्गनाभिः सह स्वैरम् अनुभवतः स्थितिम् अवलोक्य, तद्-असहनेनासूयां कृत्वा स्थितः, "अस्माकं निवेदितम् अन्नम् [[अभुंक्ते|अभुङ्क्ते]]" इत्य् एक-व्याजे सति शिला-वर्षम् अवर्षयत् तदानीं हस्ते लब्धम् एकं पर्वतम् आदाय धरन् सन् स्थितः। कश्चिद् अत्रैकस्मिन् दिने नासिकां पीडयेच् चेत्, "अस्माकं भोगो विभक्तो भवेद्" इति भयेन ताः काश्चन प्रेष्य क्षोभयेत् किल सः। "एवम् अनुभवति सर्वेश्वरः" इति न जानाति, यतो ऽयं स्वं मनुष्य-जातीयं कृत्वा स्थितः। तदानीम् अश्म-वर्षेण गवां गोपानाम् आगताम् आपदं यथा न्यवर्तयत् तथा किलास्य च विद्युन्-मध्यानां मुग्ध-योषिति - आगताम् आपदम्। धारणं च परार्थत्वात् तद्-हस्तस्यैकाभरणम् इवाभवत् तथा प्रयासो नाभूत्। पुष्प-धारण-वत् स्थितम्। सप्तमे वयसि सप्त दिनान्य् एक-प्रकारेण दधानो ऽतिष्ठत्। पर्वतस्यैकस्य धारणम् - "एवं सप्तमे वयसि सप्त दिनानि धारणेन किं कुर्मो वयम्" इति कस्यापि मनसि खेदो यथा न स्यात् तथा [[सगोत्र :|सगोत्रः]][^4_1_2] स्थित्वा किलाइयम् इदं रक्षितवान्। बलवन्-नीरे - तल-दर्शनायोग्यागाधता-प्रयुक्त-बलवन्-नीरं यस्येति वा; कालिय-विषेण कस्याप्य् [[उपसतु|उपसर्तुम्]] अयोग्यत्व-रूप-बलवद् इति वार्थः। प्राचीन-जलत्वाद् बलवज्जल इत्य् अर्थो वा। नाग-निग्रहः - नागापाकरणम्। नागं निगृह्याक्रम्य भो वनिताभिः सह जल-क्रीडाम् अकरोत्। एतत्-प्रभृतीन्य् अन्यानि बहूनि - एतत्-प्रभृतीनां चेष्टितानाम् एका संख्या नास्ति। जन्म-प्रकारे (स॰ ५:१०) - बल-हान्या वक्तुं नाशकत्। अत्र - प्रीतेर् [[उ- नमस्तकत्वाद्वक्तुं|उन्नमस्तकत्वाद् वक्तुं]] न शक्नुयात्। अन्यान्य् अप्य् एवम् गोप-सीमन्तिनीनां संश्लेषस्य विरोधिनां जल-तृणानां निरसनान्य् अनेकानि। उरग-शयनस्योपकारकस्य - लौकिकानां निद्रा तमो-गुणाभिभूता स्वार्था च भवेत्, अस्य निद्रा ऽन्येषां रक्षणार्था भवेत्। निद्राण-वद् योगं कृतवान् स्वामी किल। निद्राति चेत् तत् पर-रक्षणस्य निदानं भवेत्, प्रबुद्धस् तिष्ठति चेत् तथैव, कीदृशो ऽयम् उपकारः?। उरग-शयनस्योपकारकस्य - प्राग् एकेनोरगेण विद्यमानो मेलनाभाव उक्तः, अत्रैकेनोरगेण विद्यमानं मेलनम् उच्यते। तत्र भोगस्य पदयोर् अधःकरणम् उक्तम्, अत्र भोग-प्रावण्यम् उच्यते। प्रतिकूलं कालियं प्राधावयत्, अनुकूलं शयनीयतयाङ्गीचकार। अयं ह्य् अनन्त-मुखः सन्न् अनुकूलो भवति, सो ऽप्य् अनन्त-सुखं[^4_1_1_3] दास्यं स्वीकरोति। सहस्र-विस्तृत-शिरा अनन्तः किल। उरग-शयनस्योपकारकस्य - अवताराणां कन्दं श्री-क्षीर-सागरः तस्मात् तद् उच्यते; यद्वा, [[नागशयनस्पोपर्यस्मदुपकारकस्य|नाग-शयनस्योपर्य् अस्मद्-उपकारकस्य]] चरणाव् एव शरणम् (स॰ ५.१०.११) इत्य् उक्तं प्रत्यभिजानाति। तस्य माया-कर्माण्य् एव प्रलप्य - तस्याश्चर्य-चेष्टितान्य् एव सुस्पष्टं स्तुत्वा। [[रात्रि|रात्रिं]] समीचीन-दिवसं च न विरमामि - भगवद्-अनुभवानुपयुक्तता-दशायां किल तेजः-संबलितं नक्तं दिवसम् इति स्यात्; अनुभव-योग्य-कालत्वात् - समीचीनां रात्रिं समीचीनं दिवसं चेत्य् आह। विश्लेष-समये [[किलाग्नि|किलाग्निं]] द्रावयित्वा निर्मित इव भवेत्। का न्यूनता मम - "न कालस् तत्र वै प्रभुः" (भार॰ मो॰ ध॰ २५.६) इत्य् उक्त-प्रकारेण दिवा-रात्र-विभाग-शून्यं कंचिद् देश-विशेषम् अन्विष्यानुभवितुं पाथेय-संग्रह-प्रयोजक-न्यूनतावांस् तिष्ठामि किम्? एकाकारानुभवः किल तत्र, "विजहार बहूनृतून्" (रा॰ बा॰ ७७.२५) इत्य् उक्त-प्रकारेण, [[तत्त-|तत्तत्-]]कालेषु विद्यमानानुभव-विशेषान् भुक्तवतो मम काचिन् न्यूनता ऽस्ति किम्? परत्वानुभवः किल तत्र, शील-गुणानुभवो ऽत्र किल ॥ १ ॥
 
@@ -128,7 +127,7 @@ The Lord, who was reposing on His serpent-bed in the Milky-ocean, gave up His be
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दिन-रात भगवान् कृष्ण के गुणों का प्रीतिपूर्वक अनुभव करने वाले मुझ को अब किसी प्रकार की कमी नहीं है; यह विषय प्रथम गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +191,99 @@ The Lord, who was reposing on His serpent-bed in the Milky-ocean, gave up His be
 प्र॥ आ ज्जियरोडु गोपिगळॊडनॆ, कुरवै- रासक्रीडॆयल्लि, कोत्तदुम्-तन्नन्नु (गोपिगळ मध्यॆ मध्यॆ) सेरिसि कै पोणिसि दुदू, ऒनु- ऒन्दु, कुन- पर्वतवन्नु, एनियदुम्- (मळॆयन्नु तडॆयुवुदक्कॆ ७ दिनगळवरॆगॆ) ऎत्ति निन्तिद्दुदू उरवु उक्कि बरुव, नीर्-जलवुळ्ळ, पॊय् कै - मडुविनल्लि, नागम्-काळियनॆम्ब सर्प वन्नु, काय् दुम्-निग्रहिसि मर्दन माडिद प्रकारवू, उळ्ळड- मॊदलाद, मम् पल - इन्नू अनेक विधवाद आरविल्‌पळ्ळि- शेषशयनवन्नु बिट्टु बन्द पिरार्त उपकारकनाद कृष्णन, मायविनै कट्टॆये – आश्चर चेष्टितगळन्नॆ, अलसि बायिन्द हेळि हेळि, र्न-अनुकूलवाद, इरवु कुम् - रात्रियू हगलू, तविर्‌किलम् - बिडदॆ अनुसन्मानमाडुत्तिदेवॆ. ऎनक्कु - ननगॆ, ऎन्न कुवु-याव कॊरतॆयुण्टु ?40
 
 ता॥ गोपिगळॊडनॆ मध्यॆ मध्यॆ तन्नन्नु रासक्रीडॆयल्लि सेरिसि कैपोणिसिदुदू, पर्वतवन्नु ऎत्ति हिडिदुकॊण्डिद्दु दू, मडुविनल्लिद्द (काळिय) सर्पवन्नु मर्दनमाडिदुदू- मॊदलाद अनेकविधवाद शेषशयनन मायाचेष्टितगळन्नु हेळि हेळि रात्रियू हगलू बिडदॆ अनुसन्मानमाडुत्तिरुव नमगॆ याव कॊरतॆयू इल्लवॆन्दु भाववु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Induced by love, night and day (continuously), I got to enjoy the activities of krishNa; do I have any shortcoming?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Being induced by love, we continuously spoke and enjoyed the activities of krishNa who has ananthaSAyithvam (the quality of resting on serpent bed) which is the root cause for all incarnations; do we have any shortcoming?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AychchiyarOdu – with the cowherd girls  
+kuravai – in thirkkuravai (rAsa krIdA in vrindhAvanam)  
+kOththadhum – uniting (holding hands with all girls by inserting himself in between each of them, in the shape of a garland strung with different flowers)
+
+(to stop the rain which came to interrupt his enjoyment with the cowherd girls)  
+onRu – a  
+kunRam – hill  
+Endhiyadhum – lifted it up and stood there holding it up for seven days effortlessly  
+uravu – matured  
+nIr – having water  
+poygai – in the pond  
+nAgam – kALiya serpent  
+kAyndhadhum – the way he angrily tamed  
+uLpada – like those  
+maRRum – other  
+pala – many \[such acts\]
+
+(as said in “*nAgaparyankam uthsrujya*“, to incarnate)  
+aravil paLLi – the serpent bed on which he was resting  
+pirAn than – krishNa, the benefactor who left it behind, his  
+mAyam – amazing  
+vinaigaLaiyE – activities  
+alaRRi – reciting out of overwhelming love  
+nan – having goodness to facilitate us to think about his qualities  
+iravum – night  
+pagalum – day  
+thavirgilam – not stopping;  
+namakku – for us  
+enna – what  
+kuRai – shortcoming  
+uNdu – present?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa united with the cowherd girls in thirukkuravai; he lifted up a hill and stood there holding it up for seven days effortlessly; he angrily tamed the kALiya serpent in the pond having matured water; we are reciting these and many such acts of krishNa, the benefactor who left behind the serpent bed on which he was resting, without stopping through night and day which are having the goodness to facilitate us to think about his qualities; what shortcoming is present in us \[who have such experience\]? Implies that there is no shortcoming of limited experience and experience which is stopped.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kuravai AychchiyarOdu kOththadhum* – Why is AzhwAr directly enjoying this activity of emperumAn, instead of starting with his birth in “*piRandhavARum*“? Since emperumAn’s act of eliminating AzhwAr’s romantic anger in “minnidai madavAr” and uniting with him subsequently resembles emperumAn’s act of giving joy to the cowherd girls by performing rAsa krIdA with them, AzhwAr is starting with this particular act of emperumAn here. Only when AzhwAr enjoys them with his own effort, he can go in sequence! When emperumAn himself makes AzhwAr experience according to his will, AzhwAr’s experience would only be random \[as in here\]; emperumAn manifested his union with the cowherd girls in rAsa krIdA first. The joy emperumAn acquired by uniting with the cowherd girls from 5 lakh families in vrindhAvanam, is acquired just by his uniting with this one AzhwAr. Due to his great desire to be with each of the cowherd girls, he made himself secondary in the array of cowherd girls and held their hands. He is enjoying now as he previously desired in thiruvAimozhi 5.10.2 “*kuravai piNaindha kuzhagum*“. He mingled with them as one amongst them while staying in between the cowherd girls. Usually, girls will hold with each other while playing. Just as the girls could not sustain without krishNa in rAsa krIdA, in “minnidai madavAr”, he could not sustain without AzhwAr. kOkkai – stringing together. kuravaik kUththu (rAsa krIdA) is a dance which is done, holding hands together \[forming a circular array\].
+- *kunRam onRu Endhiyadhum* – There is an abode named svargam (heaven) which is focussed on enjoyment; and there exists a person named indhra who is reaping the fruits of his puNya (virtuous deeds) by enjoying with apsaras girls (celestial dancers) ; seeing that krishNa is having the same enjoyment with the cowherd girls without any constraints in earth, he becomes jealous and citing “krishNa stopped my feast” as a reason, sent hailstorm; at that time, emperumAn lifted a hill which was within his hands’ reach and stood with it. indhra is of the nature that if he sees someone in earth holding their nose (doing anushtAnams, yOga), he will fear for the safety of his throne and will try to disturb him as much as possible by sending these dancer girls. He does not realise that the one who enjoys in this manner is sarvESavaran (supreme lord) himself; that is because emperumAn presented himself as a cowherd boy, one amongst the cowherd clan. emperumAn eliminating the danger for the cows and cowherds during that hailstorm is much smaller compared to eliminating the danger for AzhwAr in “*minnidai madavAr*” \[i.e., AzhwAr shunning emperumAn\].
+- *Endhiyadhum* – Since this was done to help others, the hill appears like an ornament for his hand and does not trouble him at all. It appears as if emperumAn is holding a flower in his hand. How amazing that a seven year old boy held up the hill for seven consecutive days!
+- *kunRam onRu Endhiyadhum* – He remained as a sagOthri \[close family member with paternal link\] so that one need not worry “How are we going to pay him back for holding the hill up for seven days when he is only seven years old?”.
+- *uravu nIr* – The water having pride due to the depth of the river for which the bottom cannot be easily seen; or, due to the poison from kALiya, the water is so strong and unapproachable by anyone; or, since it is an ancient river, the water is strong due to its age.  uravu also means poison.
+- *nAgam kAyndhadhum* – Driving the kALiya serpent away. It is after this deed of overcoming kALiya that he engaged in water-sports with the cowherd girls.
+- *uLpada maRRum pala* – There is no count for such activities of emperumAn. In “*piRandhavARum*“, he \[AzhwAr\] could not speak about all activities due to his weakened state; here he is unable to speak due to overwhelming bliss. There were many such hurdles to unite with the cowherd girls, which were eliminated by emperumAn.
+- *aravil paLLip pirAn* – The sleep of worldly people is for selfish purpose and due to their thamO guNam (lethargy, ignorance etc); emperumAn’s sleep \[yOga nidhrA\] is for the protection of others. He is known as in thiruvAimozhi 5.4.11 “*uRanguvAn pOl yOgu seydha perumAn*” (emperumAn who pretends to be sleeping but really meditating). When he sleeps, it is for the protection of others; when he is awake too, it is for the same purpose. How amazing is his benefactorship!
+- *aravil paLLip pirAn* – Previously his mismatch with a serpent was explained; here his union with a serpent is explained. There, his discarding of the bhOga (serpent/enjoyment) is explained; here his attachment towards bhOga is explained. He drove away kALiya who was inimical; he has as his bed, AdhiSEsha who is friendly. AdhiSEsha performs services in many different ways and emperumAn too accepts his services in many ways. AdhiSEsha is known as in periyAzhwAr thirumozhi 4.3.10 “*Ayiram paindhalaiya ananthan*” (the thousand hooded anantha).
+- *aravil paLLip pirAn* – Since thiruppARkadal (kshIrAbdhi – milk ocean) is the root for all incarnations, AzhwAr is explaining it here; alternatively – AzhwAr is re-emphasising what he said previously in thiruvAimozhi 5.10.11 “*nAgaNai misai nampirAn saraNE saraN*” (the lotus feet of our lord who is resting on AdhiSEsha, is our refuge).
+- *than mAya vinaigaLaiyE alaRRi* – Praising his amazing activities in the form of sthOthrams.
+- *iravu nan pagalum thavirgilam* – When \[day and night are\] not favourable for bhagavath anubhavam, they are felt as said in thiruvAimozhi 2.1.4 “*sudar koL irAp pagal*” (night and day which are identified by the radiance (heat) of moon and sun); since these nights and days are favourable for bhagavath anubhavam, AzhwAr is prefixing them with “*nal*” (good). In separation, they feel like molten fire being poured on.
+- *enna kuRaivu enakkE* – Am I having the shortcoming of having to prepare food \[to consume during the journey\] to go seek for paramapadham where day and night have no effect as said in SrIvishNu purANam “*na kAlas thathravai prabhu:*“? In paramapadham, only singular experience \[enjoying his supremacy\] is present; but here, as said SrI rAmAyaNam bAla kANdam 77.26 “ … *vijahAra bahUn ruthUn*” (SrI rAma enjoyed with sIthAp pirAtti in different seasons without any restraint), I enjoyed emperumAn matching every season; in such case, do I have any shortcoming? There in paramapadham, only parathva anubhavam (experience of his supremacy) exists; his Seela guNa anubhavam (simplicity and other qualities) is only available here.
+</details>
 </details>
 </details>

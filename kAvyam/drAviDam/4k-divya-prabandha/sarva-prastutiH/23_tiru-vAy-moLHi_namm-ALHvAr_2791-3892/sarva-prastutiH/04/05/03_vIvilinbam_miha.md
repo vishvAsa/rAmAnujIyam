@@ -1,7 +1,6 @@
 +++
 title = "०३ वीविलिन्बम् मिह"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६९ - ०३</summary>
 
 वीवि लिऩ्प मिगऎल्लै निगऴ्न्दनम् अच्चुदऩ्,  
@@ -14,7 +13,7 @@ title = "०३ वीविलिन्बम् मिह"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनवधिकानन्द-[[परमावधी|परमावधौ]] स्थितम् अस्मद्-अच्युतम्, अनवधिक-श्रियं कुसुम-नयनं दिविषन्-निर्वाहकम् । अनवधिक-काले स्वर-मालाभिः स्तुत्वा संश्लेषं प्राप्तः, अनवधिकानन्द-परमावधौ स्थितो ऽहम् आश्रित्यैव ॥ ३ ॥
 </details>
@@ -34,7 +33,7 @@ and received endless joy worshiping him:
 कॊनॆयिल्लद अतिशयवाद आनन्दद ऎल्लॆयल्लिरुववनन्नु, नम्म नाशरहितनन्नु \(अच्युतनॆम्ब नामवुळ्ळवनन्नु\), अनन्तवाद कल्याणगुणगळुळ्ळवनन्नु, तावरॆयन्तॆ विशालवू आकर्षकवू आद कण्णुगळुळ्ळवनन्नु, परमपदवासिगळ ऒडॆयनन्नु कॊनॆयिल्लद कालवॆल्लवू हाडिन हारगळिन्द स्तुतिसि, भगवन्तनिगॆ हत्तिरवादॆ, कॊनॆयिल्लद अतिशयवाद आनन्दद ऎल्लॆयल्लिरुववनिगिन्तलू हॆच्चागिये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यानन्द-महावधौ स्थिति-जुषं मत्-स्वामिनं चाच्युतं
 [[नित्योत्यद्|नित्योद्यद्]]-गुण-भूतिकं [[कमलजिनेनं|??]] च सूरीश्वरम् ।
@@ -133,13 +132,13 @@ By incessant praise thro’ hymns mellifluous.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 समस्त-कल्याण-गुणात्मकम् उभय-विभूति-युक्तं सर्वेश्वरं प्राप्य कवि-गानात्, तद्-आनन्दं कवलीकुर्वन्न् आनन्दो यस्य तादृशो जातो ऽहम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 मानम् । [[P77]]
 
@@ -150,7 +149,7 @@ By incessant praise thro’ hymns mellifluous.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — समस्त कल्याणगुणों के आश्रय उभय विभूतियुक्त सर्वेश्वर को प्राप्त कर, मैं काव्य- गान से असीम आनन्द वाला हो गया हूं; यह भाव, प्रस्तुत गाथा से प्रतिपादित किया जारहा है ।
 
@@ -209,5 +208,101 @@ By incessant praise thro’ hymns mellifluous.
 \(i\) The bliss that the Āḻvār experiences, as a result of singing Tiruvāymoḻi', is not merely unlimited but also supreme. Unlike the Veda Puruṣa, who attempted the impossible in trying to gauge the extent of the Lord’s bliss and had to acknowledge defeat, the Āḻvār has, right from the beginning, been declaring that the Lord is an inexhaustible fountain of bliss. And now, he finds that the bliss derived by him by singing the Lord’s praise through his scintillating hymns is also endless and supreme, there being nothing higher than this.
 
 \(ii\) The tefl-tale lotus eyes of the Lord proclaim His Sovereignty over all the worlds. It is not as if there is none to enjoy the Lord’s charming eyes, like unto moon-shine wasted over the depopulated jungle, as we are likely to conclude, seeing the men over here turning their faces against Him; the whole lot of Celestials, the denizens in the yonder heaven, stand rivetted to these eyes, enthralled by their magic spell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram, AzhwAr says “The bliss I acquired by singing thiruvAimozhi and performing services \[through speech\], is greater than the bliss of sarvESvara which is explained in \[thaiththirIya upanishath\] Anandhavalli”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I became completely blissful after worshipping and attaining emperumAn who has qualitiies such as Anandha etc, due to his supremacy and Sriya:pathithva (being the lord of SrI mahAlakshmi)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vIvu il inbam – continuous bliss  
+miga ellai nigazhndha – (as said in Anandhavalli, being beyond comprehension of mind and speech) being in the ultimate state  
+nam achchudhan – one who is of aprachyutha svabhAva (nature of never deviating) who gives enjoyment to persons like me
+
+(the cause for such Anandha)  
+vIvu il – endless  
+sIran – having distinguished qualities such as yuvathva (youth) etc and wealth  
+malark kaNNan – being lotus-eyed (which reveals this greatness)
+
+(with the beauty of such eyes)  
+viNNOr – worshipped by the residents of paramapadham  
+perumAn thannai – the leader  
+vIvu il – without any break  
+kAlam – time  
+isai – in the form of songs  
+mAlaigaL – collection \[of words\]  
+Eththi – praised  
+mEvap peRREn – attained  
+mEvi – having attained (the one who is filled with bliss as said in thaiththirIya upanishath “*labdhvAnandhI bhavathi*“)
+
+(as said in thaiththirIya upanishath “*SrOthriyasya chAkAmahathasya*“, matching his)  
+vIvu il – endless  
+inbam – bliss  
+miga ellai – continuous \[joyful\] aspects  
+nigazhndhana – occurred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is in the ultimate continuous blissful state who gives enjoyment to persons like me; is having endless distinguished qualities such as yuvathva (youth) etc and wealth; is lotus-eyed and is the leader of the residents of paramapadham;  I attained by praising him continuously with collection of words in the form of songs;  having attained \[him\], continuous \[joyful\] endless aspects occurred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vIvu il inbam* – *vIvu il* – Without any break; *inbam* – bliss.
+
+How far will this extend?
+
+- *miga ellai nigazhndha* – At the ultimate state, where “there is nothing beyond this”.
+- *nam* – well known in Anandhavalli.
+- *achchudhan* – Do we need to explain this using another pramANam (authentic text)? The divine name itself explains that there is no break \[achyutha here indicates imperishable, permanent bliss\].
+- *vIvu il sIran* – Having the nithya vibhUthi (spiritual realm) which is the cause for such bliss. Also explained as having eternal \[auspicious\] qualities. His qualities and wealth lead to bliss.
+- *malark kaNNan* – His divine eyes will highlight that he has natural bliss.
+- *viNNOr perumAn thannai* – One who has a whole realm which is captivated by his beautiful eyes and says “*jitham*” (victory). thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai maganai*” (Lotus-eyed lord, the leader who is worshipped by nithyasUris).
+- *vIvu il kAlam* … – When one sets out to enjoy insignificant worldly aspects, since they have faults such as alpathva (being insignificant), asthirathva (temporary) etc., the enjoyment will also not last long; here, with respect to bhagavAn, since he is huge (without limit), the time of enjoyment is also forever. One would say as in thiruvAimozhi 3.3.1 “*ozhivil kAlamellAm*” (forever without any break).
+- *isai mAlaigaL* – AzhwAr is serving emperumAn through words. Like it is said in “*karumugai mAlai*” (flower garland), this garland is made of music.
+- *Eththi mEvap peRREn* – Praised and attained him.
+
+What is the result of attaining him?
+
+- *vIvu il inbam miga ellai nigazhndhanan* – I attained eternal unsurpassed bliss.
+
+You explained his bliss and your bliss to be at par; that being so, what is special about you? AzhwAr says “there is a small difference”.
+
+- *mEviyE* – His bliss is natural; but my bliss a result of worshipping / attaining him; there is no cause for his bliss \[it’s natural\]; but mine has a cause \[he is the cause\]. I have the greatness as said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (bhagavAn only gives pleasure to jIvAthmA); for him it is “*thAn thOnRi*” (causeless).
+</details>
 </details>
 </details>

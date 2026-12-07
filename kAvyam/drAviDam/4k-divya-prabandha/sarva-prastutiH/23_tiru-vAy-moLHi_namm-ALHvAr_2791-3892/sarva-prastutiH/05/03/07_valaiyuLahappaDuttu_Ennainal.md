@@ -1,7 +1,6 @@
 +++
 title = "०७ वलैयुळहप्पडुत्तु ऎन्नैनल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६१ - ०७</summary>
 
 वलैयुळ् अगप्पट्टुत् तॆऩ्ऩैनऩ्  
@@ -18,7 +17,7 @@ title = "०७ वलैयुळहप्पडुत्तु ऎन्नै
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वागुरायां पातयित्वा मां [[समीचीनमन|समीचीनं मन]] आहूय स्वीकृत्य, तरंगित-समुद्रे शयानं स्वामिनं चक्रिणम् उपकारकम्। वस्त्र-शालि-विपुल-जघने! [[सख्यस्मन्नयनदृष्ट्वा|सखि! अस्मद्-नयन-दृष्ट्वा]], शिरसा प्रणामो ऽपि भविता किं योषितां पुरतः? ॥ ७ ॥
 </details>
@@ -39,7 +38,7 @@ even if I did so in front of my lovely friends:”
 नन्नन्नु बलॆयल्लि सिक्किसिकॊण्डु, नन्न ऒळ्ळॆय मनस्सन्नु कूगि करॆदुकॊण्डु, अलॆगळु तुम्बिद कडलल्लि पवडिसिरुव स्वामियन्नु, चक्रायुधद स्वामियन्नु, आभरणदिन्द अलङ्कृतवाद अगलवाद नितम्बगळुळ्ळ गॆळति, नम्म कण्णुगळिन्दले नोडुवन्तॆयू, तलॆबागि नमस्करिसुवन्तॆयू, हॆङ्गसर मुन्दॆये आगुवुदो काणॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विधाय निज-वागुरा-निपतितां च मां मे मनो
 विकृष्य [[सदान्निधौ|??]] शयितम् ईश्वरं चक्रिणम् ।
@@ -98,13 +97,13 @@ And bow unto Him, well in front of these (rebuking) ladies?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्य गुण-हानिं वदन्तीनां नारीणां मुख-बन्धनं यथा स्यात् तथा वयं तम् आगतं दृष्ट्वा, तद्-उपकारम् अनुसन्धाय शिरसा नन्तुं शक्नुम इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 वागुरायाम् पातयित्वा मामित्यादि — माम्, अबहिर्भावम् [[स्मितवोक्षणादि- ष्ववरुद्धच|स्मित-वीक्षणादिष्व् अवरुद्ध्य]] । समीचीनम् मन इत्यादि — स्व-प्रसङ्गे, "हृदय ! कार्यम् कुरु अस्माभिस् त्वम् मिलित्वा" इति — अहम् यथा पश्चाद् भवामि तथा मत्तो ऽपि पुरोगामि मनः स्व-निकटम् आहूय स्वीकृत्य । तरङ्गित-समुद्रे शयानम् स्वामिनम् — "श्रीमद्-द्वारकायाम् स्थितौ योषिताम् गोष्ठीम् कृतवतः स्थानम्" इति प्राप्तिम् वदन्ती "आगच्छ" इति [[वंदन्त्यागच्छे' दिति|दुष्प्रापे स्थाने]] पुनः प्रविवेश । तरङ्गित-समुद्रे — अबला-जनानाम् अपेक्षा यथा न स्यात् तथा क्षुभिते समुद्रे । तरङ्गित-समुद्रे शयानम् स्वामिनम् — महा-धने कर-गते[^05_03_7_2] समुद्रे सञ्चरितुम् आरभते । चक्रिणम् उपकारकम् — "प्रवेष्टुम् अशक्य-स्थले प्रविवेश" इति न त्यक्तुम् शक्यम् सुदर्शन-हस्त-सौन्दर्यम् । समुद्र-सञ्चारेण वा प्राप्तव्यतया स्थितम्[^05_03_7_3] । वस्त्रेत्यादि — श्लाघ्यांशुक-परिवेष्टित-विपुल-नितम्ब-प्रदेशवति ! सखि ! तव देहवद् अनुकूलया तव वार्तया न वर्तितव्यम् ?; यद्वा तस्या अङ्के शयाना वदतीति । "[[सख्यो !|सख्यः !]] माम् प्रति इतः परम् युष्माकम् आशा नास्ति" इत्य् अवदत् प्राक्; "सखि अस्मन्-नयने दृष्टे" इति सम्बोधयति अत्र, तत्र मिथः सङ्गतिः कथम् ? मातृभिः उच्यमानाम् वार्ताम् एता अपि वदन्ति इति, "माम् प्रति इतः परम् युष्माकम् आशा नास्ति" इत्य् अवोचत्; एवम् एव तिष्ठतीति विहाय, "निर्वृत्त-मत्-सखी" इति वक्तुम् योग्याम् मनः-सम्मेलनेन एक-रसाम् प्राण-सखीम् अवलोक्य वार्ताम् वदति । [[अस्मन्नयनैह ष्ट्वा|अस्मन्-नयने दृष्ट्वा]] — इदानीम् अनया हिताभिधाने ऽपि दर्शन-समये [[चतुभि- नयनैर्दर्शनं|चतुर्भिः नयनैर् दर्शनम्]][^05_03_7_4] कार्यम्; न तु द्वाभ्याम् नयनाभ्याम् अवलोकनम् अपेक्षेत । शिरसेत्यादि — "विश्लेषावसरे स्व-स्त्रीत्वानुरूपम्[^05_03_7_5] स स्वयम् एव आगच्छेद्" इति तद्-आगमनम् प्रतीक्षमाणा न अतिष्ठत्, "सो ऽप्य् आगमने विलम्बम् अकरोत्" [[मकरो' दित्यपवादं|इत्य् अपवादम्]] वदन्तीनाम् एतासाम् अग्रतः स आगतश् चेत्, तद्-उपकारस्य प्रत्युपकारतया शिरसा प्रणामम् कर्तुम् शक्नुमः किम् इत्य् आह । इदम् दशकम् कूरेशे [[राजेन्द्रशोले|राजेन्द्रचोले]] [[P263]] ग्रामे सन्ध्या-सदसि व्याकुर्वति, [[आमरुविनिरै मेय्तान्नम्बियार|आमरुविनिरै-मेय्तान्-नम्बियार्]] नामा शत-वर्ष-वयाः कश्चन [[कंप- मान|कम्पमानः]] उत्थाय स्थित्वा, ‘[[कूरेश !|कूरेश!]][^263_6] नायक्याः शिरसा प्रणामो ऽनुरूपः किम्’ इत्य् अपृच्छत्, “अनुरूपः, शिष्टाचारस्य सत्त्वात्; श्री-जनक-राज-कुमारी तथा तथान्वतिष्ठत्, ‘शिरसा चाभिवादय’ (रा॰ सु॰ ३८.५६) इति। ‘कर्मणैव हि संसिद्धिमास्थिता जनकादयः’ (गी॰ ३.२०) इति जनक-कुलोत्पन्नानाम् उपरि नास्ति किलाचार-विषये। कौसल्या इत्यादि[^263_4] = लोके स्त्रियो ऽत्र स्थितिकाले अस्माकं रक्षकः पश्चान् नरक-प्रवेशं परिहर्तुम् एकः पुत्रो भूयाद् इति व्रतम् अनुष्ठाय सुवते; अत्र न तथा अस्मद्-श्वश्रूः स्व-मनसि विद्यमानेन वैपुल्येन; ‘लोकस्य रक्षणे समर्थः पुत्र एको भूया’द् इति व्रतम् अनुष्ठायासूत; तद्-अभिसन्धिः कथम् अन्यथा स्यात्? तस्मिन् लोके ऽन्तर्भूता न भवामि किम् अहम्? अथ, लोके स्त्रियो भर्तृणां सामर्थ्य-[[काल आहयन्ते|काले आह्वयन्ते]], [[असामर्थ्यकाल|असामर्थ्यकाले]] उपेक्षन्त इति लोक-रीतिः; भवती सर्वास्व् अवस्थासु तम् आद्रियताम् इति सा[^263_3] मां प्रत्युक्त्वा प्रेषितवती; मय्यपि तथैव कुर्वन्त्याम्, प्रवाहे प्रवाहोत्पत्ति-स्थानस्याधो यथा शुष्यति, तथेदं स मम रक्षणम् उपेक्षत इति तद्-अभिसन्धि-सङ्कोचार्थं किम् इत्य् अवदम् इति वद। तं ममार्थे सुखं पृच्छ - अस्मद्-रक्षणाय अस्माभिः प्रार्थनया लब्धव्यं किमपि नास्ति किल, तस्य अपि तद्धृदये सत्त्वात्; अथ क्रम-प्राप्त्य्-असहन-प्रयुक्तः खल््व् इदानीं क्लेशः। स्वस्मिन् सति अस्माकं रक्षणम् अनिवार्यम्; एवं च सति, तस्य सत्ताया आशासनम् एव अस्माभिः कार्यम्, तस्य किंचिन्-न्यूनता नास्ति हीत्य् अहम् अपृच्छम् इति वद। शिरसा चाभिवादय = लोक-वैलक्षण्येन, स्वयं विशेषेणास्मत्-पाणिं जग्राहेति तत्-प्रयुक्त-विशेषस्य अस्मास्व् अदर्शने ऽपि, लोकवत् फल-प्राप्तेः को वा विरोधः? एवं सति लौकिकैः प्राप्तव्यस्य लिप्सायाम्, [[तेस्तद्विषये|तैस् तद्-विषये]] क्रियमाणम् अपि कर्तव्यं[^263_5] खलु; तथा सति, वयम् अस्मच्-छिरसा त्वच्-चरणयोः प्रणामम् अकुर्म इति त्वं मद्-अर्थं तच्-चरणयोः पते” इत्य् अवोचत् ६। ‘इदं च प्रणय-रोषेणोद्रिक्तेनोक्तम्, उतापेक्षा-ज्ञापनायोक्तम्’ इत्य् उक्तः, ‘प्रथमं, मारुत्यागमन-समये प्रणय-रोष-ज-वैमनस्य-प्रकाशनार्थोक्तानां वार्तानां शान्तये स सुशीतलां वार्ताम् अवदत्, अनन्तरं हृदये एकः प्रसादो ऽजनि प्राप्त्य्-भावेनासन्तोषे च सति वार्तेयम् उक्ता’ इत्य् अवोचत् ॥ ७ ॥
 
@@ -120,7 +119,7 @@ And bow unto Him, well in front of these (rebuking) ladies?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर को गुणहीन बताने वाली नारियों का मुखमुद्रण करते हुए उपस्थित प्रियतम का दर्शन कर, हम उनके उपकारों का स्मरण करते हुए शिर से प्रणाम कर सकेंगे ? यह सम्भावना, इस गाथा से व्यक्त की जा रही ।
 
@@ -186,5 +185,96 @@ And bow unto Him, well in front of these (rebuking) ladies?
 \(ii\) When Kūrathaḻvāṉ discoursed on this song in a place called Rājēntracōḻaṉ, a centenarian got up, shaking from head to foot and reverently queried whether it would be appropriate for the Nāyakī to bow unto her lover. The illustrious discourser quoted Sītā’s conduct in this regard as the precedent. She told Hanumān when he took leave of her in Aśokavana at Laṅkā; “Pray, tell Śrī Rāma, corn to protect the entire world, that I prostrate unto Him”. Sundara Kāṇḍa XXXVIII 53.
 
 The Sandals got separated from Rāma and went north. Sītā was separated from Him, later on, and she went south. Whereas the sandals, installed on the throne ruled over a whole Kingdom, Sītā was a miserable captive in Laṅkā, tormented and tortured by the seven hundred and odd Rākṣasīs. Sītā must have pondered within herself and realised that this disparity was due to the contact of the Sandals with Śrī Rāma’s feet and the absence of such contact, in her case. Therefore it is that she now tells Hanumān, the Ācārya, that she prostrates at the feet of her Lord, albeit from that distance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki says “I will ensure that he comes to me to shut the mouths of those who find faults in him, and I will bow my head to him for his favour of coming to me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki tells her confidential friend “How can we see and worship sarvESvaran who is reclining in the milky ocean to give refuge, in front of these people of the town?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+valaiyuL – by his attractive qualities and activities  
+agappaduththu – capturing  
+nal – having goodness (more than me, towards him)  
+nenjam – heart  
+kUvik koNdu – who invited it, cutting off the other ties
+
+(to develop attachment towards him in my heart, like being inside waves)  
+alai – wavy  
+kadal – in the ocean  
+paLLi – one who is resting in seclusion  
+emmAnai – my lord who manifested such reclining posture and made me his servitor  
+Azhi – having divine disc (which protects that beauty)  
+pirAn thannai – one who is a great benefactor  
+kalai – decorated by beautiful garments  
+koL – having  
+agal – vast  
+alkul – having waist area  
+thOzhi – Oh friend!  
+nam – our  
+kaNgaLAl – with eyes  
+kaNdu – see  
+thaiyalAr – women who blame us  
+munbE – in front of them
+
+(highlighting our gratitude for his arrival)  
+thalaiyil – by our head  
+vaNangavum – to bow  
+Am kolO – can we?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friend who is having vast waist area which is decorated by beautiful garments! In front of those women who blame us, can we see and bow our head to emperumAn who invited my good heart cutting off its other ties, capturing me by his attractive qualities and activities, who is resting in seclusion in the wavy ocean, who is my lord who manifested such reclining posture and made me his servitor, who is a great benefactor having divine disc?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valaiyuL agappaduththu* … – Capturing me in an inescapable manner with his smile, glance etc.
+- *nal nenjam* … – parAnguSa nAyaki is of the nature that she will make her heart which is more eager than her to reach emperumAn, to work with her as said in periya thiruvanthAdhi 1 “*nenjE iyaRRuvAy emmOdu nI kUdi*” (Oh heart! work with me here).
+- *alai kadal paLLi ammAnai* – emperumAn again entered the unreachable \[milky ocean\] thinking “If I remain in SrImath dhvArakA, every one will come there claiming their right saying ‘this assembly is specifically to help women'”.
+- *alai kadal* – The turbulent ocean which cannot be measured by women.
+- *alai kadal paLLi ammAnai* – As he attained great treasure \[her heart\], he went on an oceanic trip.
+- *Azhip pirAn thannai* – The divine combination of his hand and the chakra (disc) is so beautiful that we cannot withdraw from him thinking “alright, he reached an unreachable place now”. He is such that we will be tempted to even cross the ocean to attain him.
+- *kalai* … – Oh friend who is having vast waist area which is decorated with beautiful clothes! Should your words not reflect your beautiful form? Alternatively, it can be considered that parAnguSa nAyaki is resting on her friend’s lap and speaking this.
+
+Previously she said “*thOzhimIr ennai ini umakkAsai illai*” (Oh friends! I don’t have to obey you anymore”; here, she is saying “*thOzhi nam kaNgaLAl kaNdu*” (Oh friend! both of us see …) – how do these two statements match? Since the friends spoke like the mother, she said “*ennai ini umakkAsai illai*“; but now she is speaking to her best friend who is like-minded instead of those other friends.
+
+- *nam kaNgaLAl kaNdu* – Though she (friend) is giving good advise now, while seeing they both see together through four eyes. Or she need not see using just her both eyes \[i.e., normal vision and peripheral vision\].
+- *thalaiyil* … – The people of the town were blaming “when in separation, she did not remain waiting for him matching her femininity, and he too delayed his arrival”; in front of such people, should he come and should I bow my head with gratitude for such favour? When kUraththAzhwAn was explaining this pAsuram in a scholarly assembly in the evening in a village named “*rAjEndhra chOzhan*“, a very elderly SrIvaishNava named Amaruvi nirai mEyththAn nambiyAr who was more than hundred years old, stood up with shivers and asked “AzhwAn, can a thalaimagaL (uththama nAyaki – most perfect woman \[like the empress\]) bow her head down?” and AzhwAn replied “Yes it is acceptable. We have SishtAchAram (practice of elders); sIthA, the divine daughter of SrI janakarAja, did that saying in SrI rAmAyaNam sundhara kANdam 38.56 ‘*SirasAchAbhivAdhaya*‘ (bowing down in salutation)”. For ordained practices, there is none better than the descendants of janaka as said in SrI bhagavath gIthA 3.20 “*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*” (Have janaka et al not attained the result of self-realization through karma yOga only?). \[SrI rAmAyaNam sundhara kANdam 38.56 is explained in detail. sIthA speaks this SlOkam to hanuman during their meeting in aSoka vanam\] *kausalyE …* – In this world, women usually pray and beget a son thinking “He will protect us here in this world and will also ensure that we don’t enter hellish regions \[it is said that, sons, by performing their pithru kAryams (rituals for ancestors) properly, save their parents from reaching hell\]”; but our mother in law, kausalyA, due to her broad-minded nature, prayed for a son who will protect the world; should her thoughts fail? Am I not part of that same world? Now, she advised to me “generally women support their husbands when they are good/smart and disregard them during other times; you have to support him at all times/situations”. While I was following her instructions, as crops will get destroyed under the originating place of a great flood, he forgot to protect me. Please tell SrI rAma that I asked “if this is because of his heart caring less for me?”. “*tham mamArthE sukham pruchcha”* – We don’t have to pray and achieve his protection for him, since even that is based on his heart’s desire, and we are only praying like this due to being unable to wait for the due course of his action. As long as he is present, we will be protected; that being the case, you tell him “we can only pray for his true existence and there is no shortcoming in him”. “*SirasAcha abhivAdhaya*” – sIthA mercifully told hanuman “As he has not given us special consideration of marrying us unlike being treated like ordinary citizens, we should at least get what he gives to ordinary citizens. And if we only get what they get, we too should do what they do towards him \[simply being respectful towards him\]; this being the case, you fall at his divine feet on behalf of us saying that we bowed with our head at his divine feet”. When asked “Are these words spoken out of praNaya rOsham (love fight) or spoken out of desire?”, AzhwAn mercifully explained “Previously, when she saw thiruvadi (hanuman) arriving, she spoke angrily, but he spoke pleasingly to change her anger, and becoming merciful, she spoke out of non-attainment of her desire due to not having prApthi (aptness of time)”.
+</details>
 </details>
 </details>

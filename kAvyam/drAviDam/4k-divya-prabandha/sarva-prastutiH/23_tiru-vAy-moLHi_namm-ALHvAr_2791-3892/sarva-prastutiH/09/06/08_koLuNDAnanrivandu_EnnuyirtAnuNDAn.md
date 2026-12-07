@@ -1,7 +1,6 @@
 +++
 title = "०८ कोळुण्डानन्रिवन्दु ऎन्नुयिर्तानुण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३५ - ०८</summary>
 
 कोळुण्डानन्रिवन्दु ऎन्नुयिर्तानुण्डान्  
@@ -14,7 +13,7 @@ title = "०८ कोळुण्डानन्रिवन्दु ऎन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > स्वीकारं भुक्तवान् इत्य् एतद् विनाऽऽगत्य मम प्राणं स्वयं भुक्तवान्,  
 > प्रतिदिनम् आगत्य मां [[कात्स्न्र्त्स्न्येन|कात्स्न्येन]] स्वयं भुक्तवान् ।  
@@ -36,7 +35,7 @@ where beautiful dark clouds float in the sky.
 नन्नन्नु ऒम्मॆयू अनुभविसिये इल्लवेनो, हॊसदागि नन्नन्नु काणुत्तिद्दानेनो ऎम्बं तॆ, स्वामियु नन्नबळि बन्दु नन्न श्रेष्ठवाद आत्मनन्नु अत्यन्त प्रीतियिन्द अनुभविसिदनु. ऒन्दु दिवस मात्रवल्ल\! प्रतिदिनवू ऒन्दॊन्दु बारियू हॊसदागि अनुभविसुवन्तॆये आसॆयिन्दले नन्नन्नु स्वामिअनुभविसिदनु. नन्नस्वरूपवन्नू गुणगळन्नू शरीरवन्नू अनुभविसुवाग अमगळल्लि यावव्यत्यासवन्नू अवनुकाणलिल्ल. अदु नन्नभाग्य, नीरुतुम्बिद मोडदबण्णद दिव्यरूप दॊन्दिगॆ तिरुक्काट्करैयल्लि नॆलॆसिरुव नन्नस्वामिगॆ, दास्यवन्नु माडलिल्लवो नानु ऒप्पिकॊण्डुदु\! हीगिरुवागलू नन्न आत्मवन्नु अवनु हीगॆ कष्टपडिसुत्तिद्दानॆ\! निन्न आत्मवू ईगागले अवनदे आगिदॆयल्ला\! ऎन्दु आऴ्वाररु मत्तॆ पराङ्कुशनायकियागि हलुबुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[एत्वा|एत्या]]त्मानं स्वयम् अननुभूतात्म-वद् भुक्तवान् मे
 नित्यं चैत्याखिलम् अपि स मां भुक्तवान् [[स्वप्रसिदध्यै|स्व-प्रसिद्ध्यै]] ।
@@ -87,13 +86,13 @@ Afflict thus my soul, simply because I am His vassal?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 प्रतिदिनं माम् अनुभवन्न् अप्य् अलभ्यं लब्धवान् इव भुङ्क्ते तस्य गुणो मर्षण-योग्यो न भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 स्वीकारं भुक्तवान् इत्य् एतद् विनाऽऽगत्य मम प्राणं स्वयं भुक्तवान् - अस्य नाना-प्रकारं वदन्ति - मम पार्श्वे एकम् उपकारम् अप्राप्य निर्हेतुकं मद्-आत्म-वस्त्व् अन्वभवत् एतत्-पूर्वम् एतादृशम् एकं वस्तु लब्धम् अजानन् मय्य् अभिनिविष्टो जात इति वा; मया स्वयं स्वीकारम् अप्राप्तो ऽपि, स्वयं मां स्वीकृतवान् इति वा । प्रतिदिनम् आगत्य - एकस्मिन्दिने भुक्त्वा, "अथैतद् अस्माभिर् भुक्तं किले"ति करम् आकृष्यातिष्ठत् किम् ? । प्रतिदिनं प्रतिदिनम् आगत्य । तस्य तत्तत्कालेषु मदीयातृप्तामृतम् एतादृशम् । मां [[कात्स्न्र्त्स्न्येन|कात्स्न्येन]] स्वयं भुक्तवान् - अणुपरिमाणम् इदम् आत्म-वस्तु विभुः स्वयं कवलीकृत्य् अन्वभवद् इत्य् एतत् स्वस्योत्कर्षो यथा स्यात् तथा गौरवं करोति । "क्षुद्र-मत्-पूर्ण-प्राण" इति स्वम् अवलोक्यावदत्; तस्य अनुभवम् अवलम्ब्य वदतीदम् । नील-जल-मेघ-सुन्दर-[[काट्करैमत्पितुः|काट्करैर् मत्-पितुः]] - नीलं जलम् आदायोत्थितो यो मेघस् तत्-सदृश-विग्रहवतः, स च मेघः स्वेन वर्षण-स्थले तिष्ठेच् चेद् यथा स्यात् तथा तिरुक्काट्करै-देश आगत्य सन्निधिं कृतवतो निरुपाधिक-बन्धोः । विग्रह-सौन्दर्य तत्, ग्रामः स, स्वस्य का वा न्यूनता ऽस्तीत्य् एवं व्याकुलीभवति ? । दास्यं न [[भवत्य जुभ तम्|भवत्य् अनुभूतम्]] - दास्यं खलु प्रविष्टम् । रावणादिवत् प्रति-शरसन्धानम् अकरवं किम् ? । मत्-पूर्ण-प्राणेनानुभूतम् — एकेनात्म-वस्तुना ऽनुभाव्यं किमिदम् ? प्रतिपक्षिणां, शरीर-नाशो वा संजातस्य क्षतस्यौषध-प्रयोगेण शमनं वा स्यात्, एतावद् एव किल; अत्र पूर्ण-प्राणः किल दुःखं प्राप्तवान्; गुणकृतं दुःखं स्वरूप-गतं सत् परिहार-रहितं भवेत् किल ॥ ८ ॥
 
@@ -102,7 +101,7 @@ Afflict thus my soul, simply because I am His vassal?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — परमात्मा प्रतिदिन मेरा अनुभव करते हुए भी किसी अलभ्य वस्तु के लाभ के समान, आज अनुभव कर रहे हैं, उनका यह गुण सहन करने योग्य नहीं है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -175,5 +174,80 @@ Afflict thus my soul, simply because I am His vassal?
 \(ii\) It might be questioned how the all-pervading Lord is said to have feasted on the Āḻvār’s soul, smaller than a spec. What the Āḻvār emphasises here is the exuberance of the Lord’s love unto the Āḻvār, which makes even his tiny little soul loom large in His eyes. It was just a frugal fare that Vidura provided for Lord Kṛṣṇa and Yet, He ate it with such great relish that it looked like a number of courses, as indicated by the plural phraseology, ‘Vidurānnādhi’, in the text.
 
 \(iii\) What precisely does the Āḻvār refer to, when he says that his soul is afflicted? It is sheer God-enjoyment, the rapturous contemplation of His auspicious attributes, transporting the Āḻvār to the realm of ecstasy, where one can hardly remain steady and stable. It is indeed a unique experience, very different from that of the ungodly, pitted against the Lord and smitten by His unrelenting arrows; the former is the region of the mind while the latter is purely physical.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “I am unable to bear his great quality of consuming me as if it is a rare accomplishment, though he is enjoying me everyday”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOL uNdAn anRi vandhu – coming unconditionally instead of being pursued (by me)  
+en uyir – my AthmA (soul)  
+thAn – he  
+uNdAn – eagerly consumed;
+
+(not only that)  
+nALu nAL vandhu – arriving fresh everyday  
+ennai – me (soul, qualities and body) (with great affection)  
+muRRavum thAn uNdAn – consumed me without any remainder;  
+kALa – black coloured  
+nIr – risen after extracting water  
+mEgam – like a dark cloud  
+then kAtkarai – residing in thirukkAtkarai  
+en appaRku – for my lord  
+Atpattadhau anRE – did I not become a servitor?  
+en Ar uyir pattadhE – my AthmA became a servitor!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn came unconditionally instead of being pursued by me and eagerly consumed my soul. He is arriving fresh everyday and consuming me without any remainder. Did I not become a servitor for my lord who is residing in thirukkAtkarai, who is like a black coloured dark cloud which has risen after extracting water? My AthmA became a servitor!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOL uNdAn anRi vandhu en uyir thAn uNdAn* – Many merciful explanations are given for this.
+  - Instead of accepting any favour from me, he enjoyed my AthmA unconditionally.
+  - He eagerly enjoyed me as if he has never got any such enjoyable entity.
+  - While I have not attained him, he attained me.
+- *nALu nAL vandhu* – Did he retract saying “have we not enjoyed him already?” after consuming me for one day? \[No\] He arrived everyday and enjoyed AzhwAr. This is the way emperumAn thinks about AzhwAr, just as AzhwAr had said of emperumAn in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn is like infinitely relishable nectar).
+- *ennai muRRavum thAn uNdAn* – emperumAn who is vibhu (omnipresent) fully enjoyed AzhwAr (AthmA) who is miniscule, and he considered it to be his fortune/greatness and praised AzhwAr. AzhwAr said in thiruvAimozhi 9.6.4 “*siRiya en Ar uyir*” looking at himself; he is now saying this way, looking at emperumAn‘s experience.
+- *kALa nIr mEgath thenkAtkarai ennappaRku* – For emperumAn, the unconditional relative who is having dark, water-filled cloud like form, and who is residing in thirukkAtkarai as if such cloud rained there. This is his physical beauty; his residence; still why is he hankering so much as if he is lacking in something!
+- *AL anRE pattadhu* – Did I not become his servitor? Did I fight with him like rAvaNa et al?
+- *en Ar uyir pattadhE* – This is the struggle of an AthmA! Those who opposed will lose their body or apply medicine to the wounds caused by him; but here AthmA itself has been harmed; there is no remedy for the harm caused by his qualities which affected the AthmA itself.
+</details>
 </details>
 </details>

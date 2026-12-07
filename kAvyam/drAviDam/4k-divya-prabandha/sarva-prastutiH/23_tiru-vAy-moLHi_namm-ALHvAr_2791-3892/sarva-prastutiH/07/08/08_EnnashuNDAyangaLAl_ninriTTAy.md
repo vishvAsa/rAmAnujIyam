@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नशुण्डायङ्गळाल् निन्रिट्टाय्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३७ - ०८</summary>
 
 ऎन्नशुण्डायङ्गळाल् निन्रिट्टाय्? ऎन्नैयाळुं कण्णा\!  
@@ -14,7 +13,7 @@ title = "०८ ऎन्नशुण्डायङ्गळाल् निन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > काभिर् लीलाभिः केन स्थितवान् असि [[मत्कृष्ण|मद्-कृष्ण]], [[अमुकस्वभाव- वानिति|अमुक-स्वभाववान् इति]] त्वं यावद्भिर् ज्ञातुम् अशक्यः । अनादयस् त्रयो लोकाश् च भूत्वा तान् सृष्ट्वा [[पुनश्चान्तभूत्वा|पुनश् चान्तर्भूत्वा]] [[बहित्वा|बहिर् भूत्वा]] [[स्थितवन्नेते|स्थितवद् एते]] के वा व्यापाराः ॥ ८ ॥
 </details>
@@ -34,7 +33,7 @@ What is this nature of yours?
 भगवन्तन व्याप्तियन्नु यारू अरियलाररु. अवन लीलॆगळन्नू यारू अरियलाररु. इदन्ने ई पाशुरदल्लि आऴ्वाररु हेळुत्तारॆ. “नन्नन्नु दासनन्नागि स्वीकरिसिद कृष्णा\! नीनु माडुव आश्चर्य कृत्यगळॆल्ला निन्न सन्तोष क्कागिये माडुवलीलॆगळु ऎन्दुभाविसुत्तेनॆ. आदरू निन्नस्वाभाव इन्थद्दे ऎन्दु यारू तिळि यलाररु. अदन्नु हीगे ऎन्दु निखरवागि वर्णिसलाररु. ऒन्दॊन्दु लीलॆयन्नु माडुवागलू, नीनु ऒन्दॊन्दु विधवागि इरुत्तिद्दीयॆ. “हिन्दॆ, ऒन्दु कालदल्लि अनेक लोकगळन्नु सृष्टिसि, अमगळल्लॆल्ला व्यापिसि, अमगळल्लिरुव ऎल्ला जन्तुगळिगू अन्तर्यामियागि, अमगळ ऒळगॆ निन्तिद्दीयॆ. हागे आलोकगळ हॊरगू निन्तिद्दीयॆ. इवॆल्ल स्वाभाविकवाद नडवळिकॆगळे स्वामि\! निन्नन्नु अरियुववरारु?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 किं लीलाभिः स्थितिम् अयसि भोः ! कृष्ण ! मद्-रक्षणाय
 कीदृग् वा किं-विध इति महा-ज्ञानिनाम् अप्य् अवेद्य ! ।
@@ -81,20 +80,20 @@ And You also pervade them all, in and out, oh, what a power!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 सकलं जगत् सृष्ट्वा ऽन्तर्-बहिश् च व्याप्येवम् निर्वाहं कृत्वा दुर्ज्ञेयस् तिष्ठसि किम् इदम् आश्चर्यम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 काभिर् इत्यादि -- काभिर् लीलाभिर् युक्तः स्थितो ऽसि मद्-दास्य-स्वीकर्तृ कृष्ण । अमुकेत्यादि — एतादृक्-स्वभाववान् इति, सर्व-कारण-भूतं त्वां सर्व-प्रकारेणातिशयित-ज्ञानैर् अपि ज्ञातुम् अशक्यस् तिष्ठसि ! "ब्रह्मापि न वेत्य् अल्पं प्रयत्नतः" (स॰ ३१) इत्य् उक्त-प्रकारेण । अनादयस् त्रयो लोकाश् च भूत्वा प्रवाहरूपेणानादीनां त्रयाणां लोकानां निर्वाहको भूत्वा (गी॰ २.६२.६३) । त्रिविधचेतनाना- मिति वा, त्रिलोक्या इति वा । तान् सृष्ट्वा - विभूतिपक्षे, तानुत्पाद्येत्यर्थः;चेतनपक्षे, तेषां ज्ञानविकासं कृत्वेत्यर्थः । पुनश्चान्तभत्वा बहित्वा - अन्तर्बहिश्च व्याप्य स्थितवन् । एते के वा व्यापारा:- तवैते लीला भवन्ति, अस्माकमाश्चर्यरूपा भवन्ति ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे प्रभो ! आप समस्त जगत् की रचना कर उसके भीतर और बाहर व्याप्त हाकर सब का निर्वाह करते हुए स्वयं दुर्ज्ञेय होकर रहते हैं, यह कैसा आश्चर्य है ? यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -157,5 +156,86 @@ And You also pervade them all, in and out, oh, what a power!
 \(i\) The Lord’s sports are many and inscrutable. Even the wisest and the most exalted can hardly plumb the depths of His mysteries, His disposition and dispensation.
 
 \(ii\) The Vedas proclaim that the Lord’s immanence is full and complete, in and out, even inside the minutest object of sub-atomic size, which, of course, baffles intellectual comprehension.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “How amazing that emperumAn creates all the universes, pervades inside and outside and controls everything, and yet he is difficult to comprehend!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enna suNdAyangaLAl – with what selfish, sportive activities  
+enganE – in what manner  
+ninRittAy – you remain  
+en kaNNA – oh krishNa who is obedient towards me!  
+innadhuOr – this  
+thanmaiyai – having particular nature  
+enRu – as  
+unnai – you who are inconceivable  
+yAvarkkum – even for the most intelligent persons  
+thERRa – to determine  
+ariyai – and difficult to know;  
+munniya – being without a beginning and continuously flowing  
+mU ulagum – three types of worlds such as kruthaka, akruthaka and kruthAkruthaka  
+avaiyAy – being antharyAmi for them  
+avaRRai – those  
+padaiththu – create  
+pinnum – further  
+uL – pervading inside as antharyAmi  
+puRam – pervading outside as the support  
+Ay – you are having;  
+ivai – these  
+enna – what  
+iyaRkaigaL – nature of acts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who is obedient towards me!  With what kind of selfish, sportive activities you remain! You are inconceivable to determine saying “you are of this particular nature” even for the most intelligent persons, and are difficult to know. Being the antharyAmi of the three types of worlds such as kruthaka, akruthaka and kruthAkruthaka, which are without a beginning and continuously flowing, you created them, and further pervaded them inside as antharyAmi and outside as the support; of what nature are these acts?
+
+Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla and the three middle layers – bhUr lOka, bhuva lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers of the universe – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift to higher layers at that time\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enna …* – Oh krishNa who has enslaved me! What \[amazing\] activities are you having!
+- *innadhOr …* – You remain as the cause for everything, and cannot be estimated to be of particular nature, even by the most intelligent persons; as said in “*brahmApi na vEththi alpam prayathnatha:*” (Even brahmA  does not know a little bit about sarvESvaran even after trying hard).
+- *munniya mU ulagum avaiyAy* – Being the controller for the three worlds which are continuously existing since time immemorial \[and being ancient due to that\].  The term ‘three worlds’ would refer to three types of chEthanas \[badhdha (bound), muktha (liberated), nithya (eternally free)\] or three types of worlds \[kruthaka, akruthaka and kruthAkruthaka\].
+- *avaRRaip padaiththu* – When it is in the context of wealth \[worlds\], it means creating them; when it is in the context of chEthanas, it means bestowing them knowledge.
+- *pinnum uLLAy puRaththAy* – Oh one who pervades as said in nArAyaNa sUktham “*anthar bahiScha*” (pervading inside and outside).
+- *ivai enna iyaRkaigaLE* – You have them as your sport, and for us they remain amazing.
+</details>
 </details>
 </details>

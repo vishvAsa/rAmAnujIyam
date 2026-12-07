@@ -1,7 +1,6 @@
 +++
 title = "०२ आळ्चियुम्तूऱ्ऱियुम्निन्रु अन्नैमीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२० - ०२</summary>
 
 आळ्चियुम्तूऱ्ऱियुम्निन्रु अन्नैमीर्\! ऎन्नैनीर्नलिन्दु ऎन्?  
@@ -14,7 +13,7 @@ title = "०२ आळ्चियुम्तूऱ्ऱियुम्नि�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > नर्तयित्वा घोषयित्वापि स्थित्वा मातरो मम युष्माभिर् बाधनेन किम्,  
 > समीप उन्नता कल्पकस्य [[वल्लो|वल्ली]] किं पल्लवो वा न जानामि।  
@@ -38,7 +37,7 @@ or a tall Karpaga creeper or a tender shoot.”
 आऴ्वारर कण्णमुन्दॆ, कृष्णन मुखवे सुत्तलू, ऎल्लॆल्लू काणुत्तिवॆ. हिन्दिन पद्यदल्लि अवन आकर्षक कण्णुगळन्नु वर्णिसिदरु. ई पद्यदल्लि अवन सुन्दर मूगन्नु वर्णिसुत्तारॆ. “ऎरडुकण्गळू ऎरडुसमुद्रगळन्तॆ. अमगळ अलॆगळिन्द ऎत्तरवागि बॆळॆदुदो ऎम्बन्तॆ यू, घ्राणशक्तिये (वासनॆयन्नु मूसुवशक्तिये) ई रूपवन्नॆत्तिरुमदो ऎम्बन्तिरुव मूगु स्वामियदु. अदु ऎष्टु सुन्दरवागिदॆ ऎन्दरॆ, ऎरडु समुद्रगळ मध्यॆ बॆळॆद कल्पवृक्षद बळ्ळियो अथवा चिगुरो ऎम्बन्तॆ, ननगॆ भासवागुत्तिदॆयल्ल\! नानरियॆ. अदो आगताने कडॆद बॆण्णॆयन्नु तिन्नुवाग, आ नासिकवू अष्टिष्टु बॆण्णॆयन्नु तिन्दिदॆयल्लवे? आ मूगिन सौन्दर्य नन्न मनदल्लि आळवागि बेरूरिद्दु, दीपद ज्वालॆयन्तॆ प्रज्वलिसुत्तिदॆ. हीगिरुवाग नन्नन्नु अल्लल्लि सुत्तिसि, बळलिसु मदरिन्द निमगेनु प्रयोजन?”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सञ्चाल्या[[पोद्य|??]] यूयं प्रथयत सु-चिरं मां फलं मातरः किं ?
 नेत्रारात् कल्प-वल्ली किम् अयि तद्-उदितः पल्लवो वा न जाने ।
@@ -92,13 +91,13 @@ Butter by stealth, blazing like a steady flame bright, in my heart.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "उभयोर् मध्ये मयि तिष्ठति प्रथमम् एते कथं गते इति, तावद् एव किं मन्नासिका-बलम्" इत्य् श्री-नासिका-सौन्दर्यं बाधते इति तद्-वाधा-प्रकार उच्यते।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 नर्तयित्वा घोषयित्वापि - नर्तनं नाम - स्त्रयमपवादमुक्त्वा व्याकुलीकरणम् । घोषणं नाम - अन्येऽपि यथा जानीयुस्तथाऽपवादकथनम् । 'भयमुत्पाद्य निवर्तनं सम्भवेत्कि' मित्ये- कदा व्याकुलीकरणं किल प्राप्तम्; नात्र तथा क्रियते । स्थित्वा - पूर्वं कृतेनैकस्य प्रयो- जनस्यादर्शनेप्यनुज्झित्य स्थित्वा । मातरो मम युष्माभिर्बाधनेन किम्-हिते प्रवर्त- मानैः पित्रादिभिरिव, मम प्रिये वर्तमानाभिर्युष्माभिर्मम विषये बाधनेन किम् ? मत्प्रीतिमेव फलत्वेनानुसन्धाय स्थातुं योग्या यूयं बाधध्वे किम् । बाधनेन किम् - तत्प्र- त्यक्षसमानाकारो मानसः[^7_2_1] परिहर्तुं शक्यत इति वा ? अहं निवर्तयितुं शक्येति वा ? किंचित्प्रयोजनशून्येऽपि प्रवर्तेरन् किम् ? तस्य नासिकाबलमपि दृष्ट्वा यूयं किं कर्तुं व्याप्नुथ ? अस्माभिरुच्यमानस्य हितवचनस्य प्रयोजनाभावे, कस्य करणेत प्रयोजनं स्यात् ? इति चेदाह । समीपे उन्नतेत्यादि - समर्थाश्चेदेतं संशयं छित्त्वा ददत । समीपे- नेत्रसमीपे । एकस्य सागरस्य समीपे तत्सागरस्रोतसैव धारकेण वर्धमानैका लतेव, श्रीनयन- समीपे श्रीनासिका वर्तते । उन्नन्ताः – 'उन्नसम्' (स्तो॰ २०.३२) इत्युक्तप्रकारेण । कल्पकस्य वल्ली किं पल्लवो वा - औन्नत्यदैर्ध्याभ्याम् - वल्लीति वक्तुं योग्या, श्रद्धा३ऽविरतेः पल्लव इति वक्तुं योग्या भवति । न जानामीत्युच्यते- 'अमुक' इति निश्चयस्य दुष्करत्वात्, सर्वथा साम्येन । समूहितमित्यादि - अस्माभिरिदं ज्ञातुं शक्यते किम् ? अत्रान्तः प्रविश्यानुभवन्ती त्वं पुनर्वदेत्यवदन् । समूहितमित्यादि - अनुकूलस्पर्श व द्रव्येण विना धर्तुमशक्तो नवनीतचौर्याय प्रविश्य चौर्ये गृहीतः, पश्चात् तदसत्कर्तुं तेन मुखं लिपेत्किल; तन्नवनीतगन्धः प्रत्यक्षसमा- नाकारो मानसे भासतेऽस्याः । तदानीन्तनगव्यगन्ध उपलब्धो भवति प्रत्यक्षसमानाकारमा- नसयाथार्थ्यम् | त्वया चक्षुर्विषयतयाऽभिधीयमानमिदमस्माकं न भासते ननु । मम प्राण- स्यान्तः - मम हृदयस्यान्तः । उत्थापित – वर्तिकाया दग्धांशं दूरीकृत्योत्थापितेत्यर्थः । बलवद्दीपप्रभा सती - ज्वलद्दीपप्रभावती सती तिष्ठति । विरहेणानश्वरदीपः । “आरोपितो
 
@@ -111,7 +110,7 @@ Butter by stealth, blazing like a steady flame bright, in my heart.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दोनों के मध्य में मेरे रहते हुए ये नेत्रयुगल कैसे आगे बढ़ गये ? यह विचार कर नासिका का सौन्दर्य, मुझे बाधा पहुँचा रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -171,5 +170,100 @@ Butter by stealth, blazing like a steady flame bright, in my heart.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Now it is the Lord’s charming nose, in between the pair of lotus-eyes, that torments the Nāyakī. At first sight, it looks like a ‘Kaṟpaka’ creeper or leaf adjoining the Lord’s eyes. It is only on a closer examination, it turns out to be the Lord’s nose. The nose instantly reminds the Āḻvār of Kṛṣṇa, as a child, having eaten the stored-up butter stealthily and exposed Himself by smearing the nose with the stolen butter, a tell-tale. The Nāyakī relates that incident as if she has perceived it with her eyes; actually, even the characteristic smell of butter she appreciates now in her mental vision. The elders, therefore, asked the Nāyakī to point out to them the Lord’s nose with which she was so much obsessed, but she said it was shining forth in her heart (mind’s eye) like a flame, steady and bright, as if to torment her with a vengeance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki speaks about how emperumAn‘s beautiful, divine nose is tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “The nose of krishNa who became butter thief due to his desire for the belongings of devotees, is shining in my heart”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In second pAsuram, as her friends are of the same age, knowing her suffering, they avoided scolding her; mothers, beyond scolding, set out to discuss about it in public as well; parAnguSa nAyaki says “the beauty of his nose, being close to the divine eyes, is tormenting me”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. The way the divine nose torments her is explained as “While I \[the nose\] am positioned in between the two eyes, why are they rushing? Is this what is our \[nose’s\] strength?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – mothers (who are focussed on pleasing me)  
+nIr – you  
+Attiyum – (advising and) not letting me remain where I am  
+thURRiyum – (outside) accusing me  
+ninRu – remain (firm)  
+ennai – me  
+nalindhu – due to tormenting  
+en – what is the benefit?
+
+(your torment is not fructifying because)  
+mAttu – in close proximity  
+uyar – tall  
+kaRpagaththin – kalpa (celestial variety) tree’s  
+valliyO – creeper  
+kozhundhO – shoot  
+aRiyEn – I don’t know;  
+Ittiya – (churned and) gathered  
+veNNey – butter  
+uNdAn – one who mercifully ate (by stealing)  
+thiru mUkku – divine nose  
+enadhu – my  
+Avi uLLE – in the heart  
+mAttiya – raised  
+vAliyadhu – being big  
+val – firm  
+viLakkin sudarAy niRkum – shining like the flame of a lamp.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! You are not letting me remain where I am and you remain firm in accusing me. What is the benefit in doing so? I don’t know if it is tall kalpa tree’s creeper or shoot, in close proximity – the divine nose of the one who mercifully ate the gathered butter is shining like a raised, big, firm flame of a lamp in my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Attiyum thURRiyum* – Attugai means scolding with accusations. thURRugai means accusing in public. It is natural to try and withdraw someone by scaring him/her once; unlike that,
+- *ninRu* – continuously doing the same thing even when there is no success in previous attempts
+- *annaimIr ennai nIr nalindhu en* – Why are you who are focussed on pleasing me, now tormenting me like fathers who are focussed on advising me? How can you, who only look at my pleasure, torment me?
+- *nalindhen* – Are you trying to stop that visualisation or are you trying to withdraw me? Would you engage in something which has no benefit? What are you trying to do even after knowing the strength of his nose?
+
+When asked “If there is no benefit for our advice, what will be beneficial?”, she responds
+
+- *mAttu uyar …* – If you are capable, please eliminate this doubt of mine. mAdu – near by, i.e. near one’s eyes. The way the divine eyes and the nose are positioned, it appears like a creeper which grows near an ocean, having the ocean spring as the sustenance.
+- *uyar* – As said in sthOthra rathnam 32 “*unnasam*” (great).
+- *kaRpagaththin valliyO kozhundhO* – Looking at its length, it can be termed as a creeper. Due to the consistent shape, it can be termed as a shoot. She is saying “*aRiyEn*“, since it is difficult to determine what exactly is it; and due to total equivalence \[to both\].
+- *Ittiya …* – When asked “would we know? You who enjoy it deeply, tell us”
+- *Ittiya …* – emperumAn, being unable to sustain without the object that was in contact with the favourable ones, engaged in stealing the butter and got caught, and to negate his stealing, he would apply the remaining butter on his face; for her, while visualising, she even smells the fragrance of butter. The visualisation was so realistic, the smell of the butter was experienced.
+
+When said “whatever you are seeing, we are not seeing the same”, she responds,
+
+- *enadhu Avi uLLE* – this is inside my heart.
+- *mAttiya* – Implies radiant, lit.
+- *val viLakkin sudarAy* – The lamp which would not be put off by viraha (suffering in separation). They would mercifully explain saying “A thamizh scholar used to say ‘*ERRiya peru viLakku*‘ (huge lamp which was lit)”
+- *niRkum vAliyadhE* – Will remain firm and torment. dhIpa (lamp) is generally kshaNika (transient) and prAdhESika (limited); unlike that, this is permanent and omnipresent; this is word uttered after considering the extent of torment.
+</details>
 </details>
 </details>

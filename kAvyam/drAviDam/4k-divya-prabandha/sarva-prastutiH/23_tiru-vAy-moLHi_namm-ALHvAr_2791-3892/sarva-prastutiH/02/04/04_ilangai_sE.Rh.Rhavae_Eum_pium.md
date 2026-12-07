@@ -1,7 +1,6 @@
 +++
 title = "०४ इलङ्गै सॆऱ्\u200cऱवऩे ऎऩ्ऩुम् पिऩ्ऩुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३७ - ०४</summary>
 
 इलङ्गै सॆऱ्‌ऱवऩे ऎऩ्ऩुम् पिऩ्ऩुम्  
@@ -29,7 +28,7 @@ and her sighs are like burning fire.
 She folds her hands and worships you.”  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लङ्का-मर्दन ! हेति वक्ति च पुनः [[सत्वाढ्य|सत्त्वाढ्य]]-पक्षि-ध्वजे-
 त्य् एवं वक्ति च मानसे ऽति-शिथिला सोष्णं [[श्वसन्तो|श्वसन्ती]] [[मुहः|मुहुः]] ।
@@ -202,5 +201,104 @@ Tears well up her eyes and badly upset, And stunned she stands, with joined palm
 > is worshipping You. I just don’t know what to do”.
 
 \(ii\) It is worth noting that, whatever be the mood and mode of speech of the Āḻvār, be he calm or agitated, his basic stance as the Lord’s sole servitor (Śeṣatva) remains quite *in tact*; in other words, his essential nature (svarūpa) does not undergo any modification. That is how reference is made to the Parāṅkuṣa Nāyakī’s worshipping posture even in such an extremely critical state of mental cogitation (see, in this connection, aphorism 119 of ‘Ācārya Hṛdayam’).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इलङ्कै चॆऱ्ऱवऩे ऎऩ्ऩुम्, पिऩ्ऩुम्  
+वलङ्कॊळ्पुळ्ळुयर्त्ताय् ऎऩ्ऩुम्, उळ्ळम्  
+मलङ्क वॆव्वुयिर्क्कुम्, कण्णीर् मिकक्  
+कलङ्किक् कैतॊऴुम् निऩ्ऱिवळे.  
+
+ila'nkai seRRavanE ennum, pinnum valam koL puL uyarttAi ennum, uLLam mala'nga vevvuyirkkum, kaNNIr migak kala'ngik kai tozhum ninRu ivaLE.
+
+'My daughter is crying out to You with hope, while breathing out hot air in her agony, recounting that You burnt the whole of la'nkA for the sake of sItA PirATTi. She is recounting Your riding with the powerful garuDan, with him being in Your flag as well. Tears are flowing out of her eyes as she is constantly thinking of You with folded hands'.
+
+svAmi deshikan chooses the phrase 'kShvelapratyarthi ketam'- (kShveda - venom, poison; [[P55]] pratyartha - to combat; pratyarthin - hostile, inimical; keta - mark, sign) - One who has garuDan, the remover of all poison, adorning His high-rising flag - 'valam koL puL uyarttAi'. It is not very clear what instance in BhagavAn's leelA-s is being referred to here by svAmi deshikan, when he refers to 'garuDan who removes all poison'. The meaning given by shrI Ve'nkaTEshAcArya, shrImad ANDavan, and Sri PBA are all consistent, and give the above meaning for the words 'kShevala pratyarthi ketam'.
+
+In his tAtparya ratnAvali vyAkhyAnam, shrI UV comments that the incident referred to is garuDan removing the poison from the nAgAstram that had bound Lord rAma when indrajit used the nAgAstram (the 'snake' astra) on Lord rAma during the battle. shrI UV notes that the guNam of vyasana nirasanam or removal of distress by BhagavAn is indicated by His appearing at the very instant as the 'garuDa dhvajan' (One with venom-removing garuDan in His flag) to provide help to His devotee.
+
+In his detailed vyAkhyAnam for this pAsuram, shrI UV makes the following comments: Even though the phrase "valam koL puL uyarttAi" does not pertain to rAmAvatAram (which is referenced by AzhvAr at the start of the pAsuram - 'ila'nkai seRRavanE'), it is used here with reference to instances such as the gajendra mokSham, the incident of His rescuing rukmiNi from shishupAlan, His rescuing of the many girls in narakAsuran's prisons, etc. In all of these cases, He came riding His garuDa vAhanam, though none of these involved the removal of poison etc. In rAmAvatAram itself, when rAma was bound by nAga pAsham by indrajit, garuDan came and released Him from the poison of the nAgAstram, and BhagavAn gave him the high position in His flag. It is said: garuDa dhvajAnusmaraNAt viSha vIryaM prashAmyati - 'meditation on the garuDa dhvaja of BhagavAn removes the power of the worst poison'. It is probably with this in mind that SvAmi deshikan describes the guNam to meditate on in this pAsuram as 'kShvelapratyarthi ketam' - One who has GaruDan who removes all poison adorning His high-rising flag.
+
+The sense in which BhagavAn's guNam is to be understood here is that He is One who helps His devotees in distress by hurrying in His garuDa who has the power to destroy His devotee’s enemies. shrI Rangachari has described this guNam of BhagavAn with the following words: "On His ensign is venom's antidote (garuDa) - assurance of security to the distressed". AzhvAr uses the word 'valam koL puL uyarttAi', where 'valam koL puL' refers to 'the strong and mighty garuDan'. He is both the vAhanam (vehicle) and flag for emperumAn. In pAsuram 1.4.1 (a'nciRaiya maDa nArAi pAsuram), AzhvAr refers to the role garuDan plays in BhagavAn's protection of His devotees - ve'nciRaip puL uyarttArkku, which is captured by svAmi deshikan as 'trANe baddha dhvajatvAt' - 'valam koL puL uyarttAi' – ve’nciRaip puL uyarttArkku - BhagavAn has raised His flag declaring that He will protect His devotee at all costs. It is the same idea [[P56]] that is conveyed here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram – parAnkuSa nAyaki‘s mother says “after sustaining herself for a little while on hearing from me about SrI rAma, again unable to bear the sorrow, she started blabbering and praying”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, she felt distressed speaking about his favours to everyone.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the fourth pAsuram – parAnkuSa nAyaki‘s mother says “She called out to him highlighting his favours to people in historical times and since such emperumAn did not come to help her, she became pained”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – parAnkuSa nAyaki‘s mother says”that he destroyed rAvaNa’s lankA” is not his natural quality; it only happens some times; unable to bear that parAnkuSa nAyaki repeats the same incident.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – she  
+pinnum – (with more distress than before) again  
+ilangai – lankA (where mAli et al lived)  
+seRRavanE – Oh one who destroyed!  
+ennum – said
+
+For that,  
+valam koL – having strength  
+puL – periya thiruvadi (garudAzhwAr)  
+uyarththAy – Oh one who is having as flag and vehicle!  
+ennum – said
+
+Since, he did not arrive in such garuda,  
+uLLam – heart  
+malanga – becoming vexed  
+vem – hot  
+uyirkkum – breathe  
+kaNNIr – tears  
+miga – abundance  
+kalangi – with bewildered knowledge  
+ninRu – thinking (that he is coming)  
+kai thozhum – performs anjali (joining the palms to pray)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+She again said with great distress “Oh one who destroyed lankA! Oh one who is having the strong garuda as flag and vehicle!”; But since he did not arrive, her heart became vexed, started breathing out hot air, with abundance of tears and becoming bewildered, she performed anjali (joining the palms to pray) thinking that he is coming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ilangai seRRavanE ennum* – two explanations:
+  - parAnkuSa nAyaki said “Oh one who helped me before!” (She is saying this to her mother to emphasise that helping others is natural quality for him). She is calling out to him as if he helped her before and not helping now.
+  - parAnkuSa nAyaki said “Do you have to build a bridge, lift a mountain (to bring herbs to bring back lakshmaNa’s consciousness) or draw an arrow (to fight) on the bow? What hurdle is there to come to me?” Whatever her mother said to get her to leave emperumAn, she is using the same for holding on to him further.
+- *pinnum …* – Further, she said “you are having the entourage (garuda) to help like someone having a water jug at a higher level to feed water for thirsty persons”. This indicates – having the able garuda in his flag or having garuda as his vehicle. Even though garuda is present (who can bring him to her), since he is not coming, as if her heart is taken away from her, she is heaving very hot air as said in SrI rAmAyaNam sundhara kANdam 17.29 “*dhahanthImiva ni:SvAsairvrukshAth pallava dhAriNa: …* ” (hanuman saw sIthA pirAtti who looked like burning down the trees, which are having fresh leaves and are in neck deep water, with her hot breath …).
+- *kaNNIr miga* – Whatever started as heavy breathing, turned into tears.
+- *kalangith thozhum* – beloved (while in separation) would usually not be praying with pristine knowledge (she will be bewildered).
+- *ivaLE* – she, who is so great to be prayed by him, is now herself praying for him.
+</details>
 </details>
 </details>

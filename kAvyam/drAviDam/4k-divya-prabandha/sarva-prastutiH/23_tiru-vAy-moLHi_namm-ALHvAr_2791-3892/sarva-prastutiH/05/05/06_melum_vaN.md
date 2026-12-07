@@ -1,7 +1,6 @@
 +++
 title = "०६ मेलुम् वण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८२ - ०६</summary>
 
 मेलुम् वऩ्पऴि नङ्गुडिक्किवळ्  
@@ -18,7 +17,7 @@ title = "०६ मेलुम् वण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उपर्य् अपि प्रबलापवादो ऽस्मत्-कुलस्येयम् इति माता द्रष्टुं न प्रयच्छति, उद्यानावृत-शीतल-श्रीकुरङ्ग-नगर-पूर्णस्य मया दर्शनानन्तरम् । सुन्दरोन्नत-नासा-लता तामरस-नयने बिम्बाधरश् च श्यामल-विग्रहश् चत्वारो भुजाश् च मन्-मनसि परिपूर्णाः । ॥ ६ ॥
 </details>
@@ -38,7 +37,7 @@ his blue body and four arms have filled my heart with love:”
 ’इवळु नम्म ऒळ्ळॆय वंशक्कॆ इन्नु मेलॆयू \(ऎल्लक्किन्तलू हॆच्चागि\) तीव्रवाद नगॆपाटलन्नु तरुववळु’ ऎन्दु नन्न तायि नन्नन्नु देवमन्दिरदल्लि स्वामियन्नु काणगॊडिसुवुदिल्ल. उपवनगळिन्द सुत्तुवरिदिरुव तिरुक्कूरुङ्गुडिय परमपुरुषनन्नु नानु कण्ड बळिक, अवन सुन्दरवाद ऎसळाद, मॊनॆचाद\(बागिद\) मूगन्नू, कॆन्दावरॆयन्तॆ विशालवाद कण्णन्नू, \(तॊण्डॆ\) हण्णिनन्तॆ मधुरवाद \(कळित\) तुटिगळन्नू, नीलवर्णद देहवन्नू \(सौन्दर्यवन्नू\), नाल्कु तोळुगळन्नू, नन्न मनस्सु तुम्बिकॊण्डिदॆयल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[एषोपर्यन्तमस्कुलाङ्क|??]] इति नो माता ददातीक्षणं
 पूर्णोद्यान-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -108,7 +107,7 @@ The Mother is apprehensive that the Nāyakī is transgressing her bounds as a �
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 पूर्णस्य दिव्यावयव-शोभा मन्-मनसि परिपूर्णं प्रविश्य बाधन्त इत्य् आह ।
 
@@ -116,14 +115,14 @@ The Mother is apprehensive that the Nāyakī is transgressing her bounds as a �
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 उपर्य् अपीत्य् आदि - इदानीं केचन चतस्रो वार्ता अभिधाय जार इति न, अनन्तरम् अप्य् अस्य कुलस्य अतिस्थिरम् अपवादं वर्धयेद् इयम् इति । माता द्रष्टुं न प्रयच्छति - स्वया सह साम्यं प्राप्ता वदन्तीति न, किन्तु प्रथमं मम जननार्थं [[व्रतमनुष्ठायर|व्रतम् अनुष्ठाय]] मां प्रसूतेयम् अप्य् एवम् वदति । उद्यानेत्य् आदि - श्रमहरेणोद्यानेनावृते श्रीकुरङ्गनगरे स्थितस्य पूर्णस्य । मया दर्शनानन्तरम् - यत्रापवादः कीर्तिः स्यात् तत्र विषये ऽवगाहं प्राप्तया मया दर्शनानन्तरम् | 'अपवादः' इति भयं प्रदर्श्य यथा निवर्तयितुम् अशक्या स्यां तथा ऽवगाहं प्राप्तया मया दर्शनानन्तरम् । सुन्दरोन्नतेत्य् आदि - सौन्दर्याधिक-लता-सदृश-श्री-नासिका, तथा-विध-तामरस-नयने च । तस्यां लतायां विकसिते कुसुमे इव श्रीनेत्रे भवतः । बिम्बाधरश् च - तत्रोत्पादितं फलम् इव स्थितो बिम्बाधरः, तत्-कमल-पत्रवच् छ्यामलः श्री-विग्रहश् च; एक-महाप्रवाह इव भवति श्रीविग्रहः, तत्-तरणार्थं कल्पिताः केचन प्लवा इव स्थिताः श्री-भुजाश् चत्वारश् च । मन्-मनसि परिपूर्णाः - युष्मद्-हित-वचनानां सर्वेषां किञ्चिद् अपि मन्-मनसि स्थलं नास्ति ॥ ६ ॥ (रा॰ सुं॰ १६.२५) (रा॰ अ॰ १८.२७)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीनम्बिनारायण भगवान् के दिव्य अवयवों की शोभा, मेरे मन में परिपूर्ण रूप से प्रवेश कर पीड़ा पहुँचा रही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -180,5 +179,159 @@ The Mother is apprehensive that the Nāyakī is transgressing her bounds as a �
 
 ता॥ नम्म वंशक्कॆ इवळु प्रबलवाद अपवादवन्नु तरुववळागि दाळॆ-ऎन्दु तायियु ननगॆ नम्बियन्नु नोडुवुदक्कॆ अवकाशवन्नु कॊडुवुदिल्ल. उद्यान परिवृतवागि शीतळवागिरुव तिरुक्कुमुडिय स्वामियाद नम्बियन्नु नानु कण्डमेलॆ अवन अलङ्काररूपवाद दीर्घवाद कल्पलतासदृशवाद नासिकॆयू, तावरॆयन्तिरुव नेत्र युगवू, बिम्बफलदन्तिरुव अधरवू, नीलवर्णवुळ्ळ दिव्यविग्रहवू, 
 चतुर्भुजगळू नन्न मनस्सिनल्लि तुम्बि इवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In  pAsuram, parAnguSa nAyaki says “nambi’s beauty of the divine limbs fully entered my heart and are hurting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In  pAsuram, parAnguSa nAyaki says “nambi‘s beauty of his divine face and facial parts fully entered my heart and are hurting me”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nam kudikku – for our clan (which is waiting to see him come)  
+ivaL – she (who is in haste to see him)  
+mElum – forever (not just today)  
+van – tight (which is difficult to eliminate)  
+pazhi – embodiment of ridicule  
+enRu – saying that  
+annai – mother  
+kANa – to see nambi  
+kodAL – does not allow;  
+sOlai – garden  
+sUzh – surround  
+thaN – invigorating  
+thirukkuRungudi – of thirukkuRungudi  
+nambiyai – nambi  
+nAn – I (who has attachment which makes me consider those ridicules to be praises)  
+kaNda pin – after seeing  
+kOlam – beautiful  
+nIL – long  
+kodi – like a kalpaka (celestial plant/tree) creeper  
+mUkkum – divine nose  
+thAmarai – (like the flower of such creeper) resembling a lotus  
+kaNNum – divine eyes  
+kani – (like the fruit in that flower) ripened  
+vAyum – divine lips  
+neelam – (contrasting such reddish lips) having a blue complexion  
+mEniyum – divine form
+
+(resembling the branches of a green tree)  
+nAngu – four  
+thOLum – divine shoulders  
+en – my  
+nenjam – heart  
+niRaindhana – filled.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Mother of parAnguSa nAyaki does not allow her to see nambi saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mElum* … – Saying that “she will cause eternal blame to our clan, not just a few people blaming us, for now”.
+- *annai kANa kodAL* – My own mother who prayed too long to beget me is saying like this, not those other mothers who helped her to raise me.
+- *sOlai* … – nambi  of thirukkuRungudi which is surrounded by invigorating garden.
+- *nAn kaNda pin* – After I, who am engaged in him fully to consider ridicules as praises, have seen him. After I, who cannot be frightened by saying “others will ridicule you”, have seen.
+- *kOla nIL* … – The divine nose which looks like an abundantly beautiful creeper, the divine eyes which are similar \[to the same beautiful creeper\]. The divine eyes appear like a flower blossomed out of the creeper.
+- *kani vAyum* – The divine lips/mouth which appear like a fruit ripened out of that flower and the divine form which appears like the bluish leaf of that lotus flower; the divine form/body appears like a flood and the divine shoulders appear like floats on that flood.
+- *en nenjam niRindhanavE* – I have no room in my heart for your advice \[since it is already filled with nambi emperumAn’s bodily features\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. parAnguSa nAyaki says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
+
+*mElum van pazhi nam kudikkivaL enRu annai kANa kodAL*  
+*sOlai sUzh thaN thirukkuRungudi nambiyai nAn kaNda pin*  
+*kOla nIL kodi mUkkum thAmaraik kaNNum kani vAyum*  
+*neela mEniyum nAngu thOLum en nenjam niRaindhanavE*
+
+Mother of parAnguSa nAyaki does not allow her to see nambi saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छठे पासुरम में, पराङ्कुश नायिका कहती हैं—’ हमारे सर्वेश्वर प्रभु ‘नम्बि’ के वे विशिष्ट एवं अलौकिक अंग-प्रत्यंग, उनके परम प्रतापी विशाल कंधे और उनके मुखमंडल का वह सम्मोहक सौंदर्य साक्षात मेरे हृदय के अंतस्थल में प्रवेश कर गए हैं और उन्होंने मेरे संपूर्ण अस्तित्व को अपनी अनन्य दिव्यता से परिपूर्ण कर दिया है।’
+
+**छठे पासुरम**
+
+*मेलुम् वन् पऴि नम् कुडिक्किवळ् ऎन्ऱु अन्नै काण कॊडाळ्   
+सोलै सूऴ् तण् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+कोल नीळ् कॊडि मूक्कुम् तामरैक् कण्णुम् कनि वायुम्  
+नील मेनियुम् नान्गु तोळुम् ऎन् नॆन्जम् निऱैन्दनवे*
+
+पराङ्कुश नायिका की माता लोक-निंदा और कुल् की मर्यादा के भय से व्याकुल हैं। वे यह सोचकर कि उनकी पुत्री लोक-समाज में सदैव के लिए केवल उपहास और अपयश का प्रतीक बनकर रह जाएगी, उसे प्रभु ‘नम्बि’ के दर्शन करने से बलपूर्वक रोक रही हैं। किंतु, नव-ऊर्जा और शीतलता प्रदान करने वाले सुरम्य उपवनों से घिरे उस पावन धाम ‘तिरुक्कुुऱुगुडि’ के सर्वेश्वर प्रभु ‘नम्बि’ की दिव्य छवि, कल्पवृक्ष की सुंदर, सुडौल लता के समान उनकी वह तीखी और दीर्घायु नासिका, कमल के समान खिले उनके करुणामयी नयन, पके हुए रसीले फल के सदृश उनके अद्वितीय लाल अधर, मेघों के समान श्यामल (नील-वर्ण) कांति से दमकता उनका वह अलौकिक विग्रह, और उनकी वे चार प्रतापी, अभय प्रदान करने वाली भुजाएँ… अब साक्षात मेरे हृदय के रोम-रोम में समा चुकी हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। नम्बियिऩ् तिरुमुगत्तिऩ् अऴगुम्, रूबम्, पुजम् मुदलियवऱ्ऱिऩ् उयर्त्तियुम् ऎऩ् नॆञ्जिले पूर्णमाग निऱैन्ददु ऎऩ्गिऱाळ्।
+
+*मेलुम् वऩ् पऴि नम् कुडिक्किवळ् ऎऩ्ऱु अऩ्ऩै काण कॊडाळ्*  
+*सोलै सूऴ् तण् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*कोल नीळ् कॊडि मूक्कुम् तामरैक् कण्णुम् कऩि वायुम्*  
+*नील मेऩियुम् नाऩ्गु तोळुम् ऎऩ् नॆञ्जम् निऱैन्दऩवे*
+
+अवऩ् वन्दु कैक्कॊळ्ळुम् वरै कात्तिरुक्कुम् नम् कुडिक्कु, ताऩागक् काण आसैप्पडुम् इवळ्, उळ्ळदऩैयुम् पॆरियदाऩ पऴि ऒरु वडिवॆडुत्ताप्पोले इरुक्किऱाळ् ऎऩ्ऱु तायाराऩवळ् नम्बियैक् काण अऩुमदिप्पदिल्लै। सोलै सूऴ्न्द कुळिर्च्चियाऩ तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् कण्डबिऩ्बु, मिगवुम् अऴगाय् नीण्ड कऱ्पगक् कॊडि पोलेयिरुक्किऱ तिरुमूक्कुम्, तामरैप् पूप्पोऩ्ऱ तिरुक्कण्गळुम्, पऴुत्त तिरुवदरमुम् नील निऱत्तैयुडैय तिरुमेऩियुम् नाऩ्गु तिरुत्तोळ्गळुम् ऎऩ् नॆञ्जिले वन्दु निऱैन्दऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 6:**  
+  
+परांकुश नायकियु हेळुत्ताळॆ “ अवर विशिष्टवाद मुखलक्षणगळु मत्तु भुजगळ अंदवु नन्न हृदयवन्नु तुंबिकॊंडिदॆ.  
+  
+***मेलुम् वन्‍पऴि नम्‍कुडिक्कु इवळ् ऎन्‍ऱु अन्नै काणकॊडाळ्  
+शोलैशूऴ् तण्‍त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+कोलनीळ् कॊडि मूक्कुम् तामरै क्कण्णुम् कनिवायुम्  
+नीलमेनियुम् नान्गुतोळुम् ऎन्नॆञ्जम् निऱैन्दनवे॥  ***
+  
+परांकुश नायकिय तायियु अवळन्नु नंबियन्नु काणलु बिडुवुदिल्ल. परांकुश नायकियु ऎंदॆंदिगू हीयाळिसल्पडुवळु ऎंदु आतंक पडुत्तारॆ. तिरुक्कुरुंगुडिय नंबियन्नु नोडिद मेलॆ , कल्पक बळ्ळियन्नु अवर सुंदर नीळवाद दिव्य मूगु, तावरॆयन्नु होलुव अवर दिव्य कण्णुगळु, मागिद तॊंडॆ हण्णन्नु होलुव अवर दिव्य तुटिगळु , नील बण्णद अवर दिव्य रूप, अवर नाल्कु दिव्य बाहुगळु नन्न हृदयवन्नु आवरिसिदॆ ऎंदु परांकुश नायकियु हेळुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** “अतडि विशेष शारीरक सौंदर्यमु गुणालु, दिव्य भुजालु, अतडि मुख सौंदर्यमु अन्नी ना हृदयंलोकि प्रवेशिंचि नन्नु निंपिवेशायि” अनि परांगुश नायकि तॆलुपुतुंदि..
+
+मेलुं वन् पळि नंगुडिक्किवळ्‌ ऎन्ऱु अन्नै काण कॊडाळ्  
+शोलै शूळ्‌ तण्‌ त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+कोल नीळ्‌ कॊडि मूक्कुं तामरै क्कण्णुं कनि वायुं  
+नील मेनियुं नांगु तोळुं ऎन् नॆंजं निऱैंदनवे (6)
+
+ऎत्तैन उद्यानवनालु चुट्टू व्यापिंचि उन्न तिरुक्कुरुंगुडि नंबिनि चूसिन तरुवात, कल्पक लतनि पोलि उंडे अतडि पॊडवैन दिव्य नासिकमु (मुक्कु) , तामरनु पोलि उंडे अतनि दिव्य नेत्रालु, ऎर्रटि पंडु वंटि अतटि दिव्य अदरमुलु, नील वर्णमुतो चतुर्भुजालनु धरिंचिन उन्न अतडि दिव्य स्वरूपमु ना हृदयान्नि निंपि वेसिन तरुवात इक ऎप्पटिकी ऎगताळिकि गुरि अवुतारनि परांगुश नायकि  तल्लि, आमॆनु नंबिनि चूडटानिकि अनुमतिंचट्लेदु.
+</details>
 </details>
 </details>

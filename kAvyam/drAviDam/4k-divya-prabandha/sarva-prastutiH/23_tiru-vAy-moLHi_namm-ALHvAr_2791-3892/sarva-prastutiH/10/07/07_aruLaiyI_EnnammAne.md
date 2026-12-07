@@ -1,7 +1,6 @@
 +++
 title = "०७ अरुळैयी ऎन्नम्माने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५५ - ०७</summary>
 
 अरुळैयी ऎन्नम्माने\! ऎन्नुम् मुक्कणम्मानुम्  
@@ -35,7 +34,7 @@ praise the lord saying, “O father, give us your grace!”
 “नन्न स्वामिये\! नन्नविषयदल्लि नीम कृपॆयन्नुमाडबेकु” ऎन्दु बेडुत्तिरुव मुक्कण्ण नाद रुद्रदेवनू, अत्यन्त ज्ञानियाद ब्रह्मनू, इन्द्रनेमॊदलाद देवतॆगळू, इतिहास, पुराण, वेदशास्त्रगळिन्द, स्तोत्रमाडुव सर्वेश्वरनु ई भूलोकदल्लि तन्न लीलॆगागि नॆलॆसिरुव बॆट्टवे तिरुमालिरुंशोलै. अदु अवनन्नु नाम आश्रयिसुमदक्कॆ तडॆयागिरुव अविद्यॆ मॊद लादवन्नु होगलाडिसुव अत्यन्त श्रेष्ठवाद मलॆयु. बेरावबॆट्टक्कू इन्था महिमॆ इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! मत्-स्वामिन् ! दयां [[देह्ययधिकमिति|देह्य् अधिकम् इति]] निज-स्वामिना त्र्यम्बकेन
 ज्ञानोच्च-ब्रह्मणा च स्व-निवह-विभुना देव-राजाऽमरैश् च ।
@@ -160,5 +159,131 @@ The Devas and their Chief and sages who steer clear of dark nescience.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Seeing that Tirumāliruñcōlai is the place from where all that felicity, currently enjoyed by him, flows, the Āḻvār now adores that mountain itself, as the one that dispels ignorance and all other kindred impediments which stand between us and our destined goal. What more? It is the place coveted by the Lord who is adored by the exalted Devas, Śiva and Brahmā and enlightened sages, with deep devotion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en ammAnE – Oh my lord!  
+aruLai I – mercifully grant (your) mercy;  
+ennum – saying this  
+mukkaN ammAnum – the three-eyed rudhra (who thinks of himself as ISvara)  
+theruL koL – one who has qualities such as gyAnam etc (which helps his being the creator etc)  
+piraman ammAnum – brahmA who is the lord of the universe, by being the creator  
+dhEvarkOnum – indhra who is the controller of dhEvas  
+dhEvarum – dhEvas (in the count of thirty three distinguished dhEvathas and crores of other dhEvas)  
+iruLgaL – darkness (such as gyAna abhAvam (lack of knowledge), anyathA gyAnam (understanding an object to be something else) and viparItha gyAnam (understanding the object’s attributes incorrectly) etc on svarUpa (true nature) and purushArtha (goal))  
+kadiyum – those who can eliminate through the instructions in the form of purANa etc  
+munivarum – great sages  
+Eththum – to praise  
+ammAn – lord’s divine abode  
+thirumalai – thirumalai \[divine mountain\]  
+maruLgaL – confusions such as avidhyA (ignorance) etc which are hurdles for the goal  
+kadiyum – which can eliminate  
+maNi – distinguished, to be ultimately enjoyable  
+malai – hill  
+thirumAlirunjOlai – having the name, thirumAlirunjOlai  
+malaiyE – the divine hill only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is praised as “Oh my lord! Mercifully grant (your) mercy” by the three-eyed rudhra who has qualities such as gyAnam etc,  brahmA who has qualities such as gyAnam etc and who is the lord of the universe, by being the creator, indhra who is the controller of dhEvas, dhEvas and great sages who can eliminate darkness through instructions in the form of purANa etc.  The divine hill, which is the divine abode of such emperumAn, which can eliminate confusions such as avidhyA (ignorance) etc which are hurdles for the goal, which is distinguished to be ultimately enjoyable, is the one which is known as thirumAlirunjOlai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aruLai I enbargaL* – They will pray to emperumAn requesting to shower his mercy.
+- *en ammAnE* – Is there any other refuge for us if you don’t shower your mercy? They will say “You, who are apt for us, should shower your mercy”.
+
+When asked “Who are those who pray for such mercy?” AzhwAr says,
+
+- *mukkaN …* – rudhra, who is having an eye in the forehead and who considers himself to be the lord. chathurmukha (brahmA) who is having the greatness of being the knowledge-giver and creator of such rudhra, indhra who checks the presence of dhEvas every Saturday and Wednesday, dhEvas who bring glory to indhra by being his subjects. the meditating sages who eliminate the ignorance in the form of darkness along with the trace. This thirumAlirunjOlai is the divine abode of such sarvESvaran, who is praised in one tone by all of these entities, who comes and resides eagerly.
+- *maruLgaL kadiyum maNi malai* – The abode which will completely eliminate the hurdles for the goal. That is – it will eliminate the thought of considering something other than thirumalai as the goal. When asked “Which entity does that?” AzhwAr says, “Is there anything else? It is thirumAlirunjOlai malai only”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
+
+*aruLai I ennammAnE! ennum mukkaN ammAnum*  
+*theruLkoL piraman ammAnum dhEvarkOnum dhEvarum  
+iruLgaL kadiyum munivarum Eththum ammAn thirumalai  
+maruLgaL kadiyum maNi malai thirumAlirunjOlai malaiyE*
+
+emperumAn is praised as “Oh my lord! Mercifully grant (your) mercy” by the three-eyed rudhra who has qualities such as gyAnam etc,  brahmA who has qualities such as gyAnam etc and who is the lord of the universe, by being the creator, indhra who is the controller of dhEvas, dhEvas and great sages who can eliminate darkness through instructions in the form of purANa etc.  The divine hill, which is the divine abode of such emperumAn, which can eliminate confusions such as avidhyA (ignorance) etc which are hurdles for the goal, which is distinguished to be ultimately enjoyable, is the one which is known as thirumAlirunjOlai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। तम्मै एऱ्ऱुक्कॊळ्वदऱ्काग अवऩ् वन्दु निऩ्ऱ तिरुमलैयिऩुडैय पॆरुमैयैप् पुगऴ्न्दु अरुळुगिऱार्।
+
+*अरुळै ई ऎऩ्ऩम्माऩे! ऎऩ्ऩुम् मुक्कण् अम्माऩुम्*  
+*तॆरुळ्गॊळ् पिरमऩ् अम्माऩुम् तेवर्गोऩुम् तेवरुम्*  
+*इरुळ्गळ् कडियुम् मुऩिवरुम् एत्तुम् अम्माऩ् तिरुमलै*  
+*मरुळ्गळ् कडियुम् मणि मलै तिरुमालिरुञ्जोलै मलैये*
+
+ऎऩ्ऩुडैय स्वामिये! क्रुबैयैत् तन्दरुळवेण्डुम् ऎऩ्ऱु मुक्कण्णऩाऩ रुत्रऩुम्, ञाऩम् पोऩ्ऱ कुणङ्गळैयुडैय प्रह्मावुम् तेवर्गळिऩ् तलैवऩाऩ इन्द्रऩुम् मुप्पत्तु मुक्कोडि तेवर्गळुम् अज्ञाऩम् मुदलिय तमस्सुक्कळै पोक्कक्कडवराऩ रिषिगळुम् स्तोत्रम् पण्णुम्बडियाऩ स्वामियिऩ् इरुप्पिडमाऩ तिरुमलैयाय् ऎल्ला विदमाऩ कलक्कङ्गळैयुम् पोक्कक्कूडिय मिगवुम् इऩिमैयाऩ सिऱन्द मलै तिरुमालिरुञ्जोलै मलैये।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम् :  
+आळ्वाररु तम्म एळ्गॆगॆ कारणवाद तिरुमालिरुंचोलैनन्नु हॊगळुत्तारॆ,  
+  
+**अरुळै ई ऎन्नम्माने ऎन्नुम् मुक्कण् अम्मानुम्,  
+तॆरुळ् कॊळ् पिरमनम्मानुम् देवर् कोनुम् तेवरुम्,  
+इरुळ्‍गळ् कडियुम् मुनिवरुम् एत्तुम् अम्मान् तिरुमलै,  
+मरुळ्‍गळ् कडियुम् मणिमलै तिरुमालिरुञ्जोलै मलैये ॥**  
+  
+ऎंपॆरुमानरु ई रीतियागि हॊगळल्पडुत्तारॆ. “ ओह्! नन्न स्वामिये! करुणॆयिंद दयॆतोरु “ ऎंदु ज्ञान मुंतादुवुगळन्नु हॊंदिरुव मूरुकण्णुगळिरुव रुद्रनु मत्तु सृष्टिगे कर्तृ मत्तु मूलभूतनागिरुव ब्रह्मनु , देव देवतॆगळिगॆल्ला मत्तु पुराणगळिंद अंधकारवन्नु दूर माडुव ऋषिगळन्नु नियंत्रिसुव इंद्रनिंद पूजिसल्पडुत्तानॆ. दिव्य पर्वतवु अंतह ऎंपॆरुमानर ऒंदु वासस्थानवागिदॆ. अंतह दिव्य बॆट्टवु अविद्या (अज्ञान) मुंतादुवुगळु नम्म गुरियन्नु तलुपलु तॊंदरॆगळन्नुंटुमाडुव अनेक अडचणॆगळन्नु दूरमाडुत्तदॆ. मत्तु विशिष्टवागि परम आनंदवन्नु नीडुत्तदॆ. अदे तिरुमालिरुंचोलै.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** आळ्वारु तनकि कलिगिन फलितालकु कारणमैन तिरुमलनि  कीर्तिस्तुन्नारु.
+
+अरुळै ई ऎनम्माने ! ऎन्नुं मुक्कण्‌ अम्मानुं  
+तॆरुळ्‌कॊळ्‌ पिरमन्‌ अम्मानुं  तेवर्कोनुं तेवरुं  
+इरुळ्गळ्‌ कडियुं मुनिवरुं एत्तुं अम्मान्‌ तिरुमलै  
+मरुळ्गळ्‌ कडियुं मणिमलै तिरुमालिरुंजोलै मलैये
+
+ज्ञानमु मॊदलैन लक्षणालनु कलिगि उंडि सृष्टिकर्त अनि पेरुगांचिन ब्रह्म, देवतलनु नियंत्रिंचु इंद्रुडु, पूराणाल रूपंलो उपदेशालनु इस्तू चीकटिनि तॊलगिंचगल देवतलु मरियु महा ऋषुलु, ज्ञानमु मॊदलैन लक्षणालनु कलिगि उन्न त्रिनेत्रुडु कूडा,” ओ स्वामी! मी दय चूपिंचुमु” अनि भगवानुडिनि प्रार्थिंचारु. अटुवंटि भगवानुडि दिव्य निवासमैन  आ दिव्य कॊंड, मन लक्ष्यानिकि अड्डंकुलैन अविध्य, अज्ञानमुलनु, मन भ्रमलनु, तिकमकलनु तॊलगिंचगलदु. अत्युत्तम आनंदान्नि अनुग्रहिंचेदिगा कीर्तिगांचिनदि आ तिरुमालिरुंजोलै.
+</details>
 </details>
 </details>

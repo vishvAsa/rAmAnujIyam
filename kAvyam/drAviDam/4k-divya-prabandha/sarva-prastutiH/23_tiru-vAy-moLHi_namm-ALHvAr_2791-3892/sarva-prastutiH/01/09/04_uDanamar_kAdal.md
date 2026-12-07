@@ -1,7 +1,6 @@
 +++
 title = "०४ उडनमर् कादल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८२ - ०४</summary>
 
 उडऩमर्क्कादल्मगळिर् तिरुमगळ्मण्मगळ् आयर्  
@@ -37,7 +36,7 @@ and he is always near me:
 जॊतॆयल्ले कूडिकॊण्डिरलु आशिसुव देवियरु, श्रीदेवि, भूदेवि, गोवळर श्रीमन्तपुत्रि ऎन्दु इवरु मूवरु. ऒडॆतन माडुव लोकगळू मूरे. अवुगळन्नु ऒट्टिगॆ ऒन्दे सल कबळिसि, आलदॆलॆयन्नु सेरिदवनाद नन्न स्वामियु कडलिनन्तॆ समृद्धियागि \(अपारवागि\) आश्चर्यकरनागि, स्वामियाद श्रीकृष्णनु नन्न सॊण्टदल्लि बन्दु सेरिदनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-भूमी मुग्ध-नीला इति सह-वसतौ यस्य देव्यस् समुत्कास्
 तिस्रो रक्ष्याश् च लोकास् त्रय इदम् अखिलं चैक-यत्नान् निगीर्य ।
@@ -47,7 +46,10 @@ and he is always near me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-संश्लेषैकरसाश्च यस्य कमला भूमिश्च नीला स्वयं ! यस्यासीदुदरे जगत्त्यमपि ! स्वामी शयानोऽम्बुधौ मायी यो वटवृक्षपत्रशयितः कृष्णः प्रभुश्श्रीधर- स्सोऽयं भाति हि पार्श्वतो मम तनौ नित्यं यशोदासुतः ||
+[[संश्लेषकर सास्त्र|संश्लेषैक-रसाश् च]] यस्य कमला [[भूमि नीळा|भूमिश् च नीळा]] स्वयं!  
+[[यस्मादुदरे जयनु सि ! स्वामि तयानो७मु|यस्यासीद् उदरे जगत्-त्रयम् अपि! स्वामी शयानो ऽम्बुधौ]]  
+[[मायि|मायी]] यो वट-वृक्ष-पत्र-शयितः कृष्णः [[प्रभु धर|प्रभुश् श्री-धर-]]  
+[[सोयं|स् सो ऽयं]] भाति हि पार्श्वतो मम तनौ नित्यं यशोदा-सुतः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -158,7 +160,7 @@ Kaṇṇaṉ, my Liege-Lord is on my hip seated now.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:4. The Lord Śrīman Nārāyaṇa is performing the impossible activities**
 
@@ -269,9 +271,9 @@ The Āḻvār, in this stanza asserts that, the Lord is capable of performing im
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र उर्ड-कूडि इरुत्त, अम‌-ऒन्दागि सेरि इरलु, कादल्- आशॆयुळ्ळ, मकळि-पत्नियराद, तिरुमक - श्रीदेवियू, मण् मकळ्-भूदेवियू, आयर्‌मडमक-नीळादेवियू(गोपकुलदल्लि हुट्टि दिव्य गुणसन्नॆ याद नन्नॆ यम्ब नीतियू), ऎ ऎन्दु प्रसिद्धराद, इव‌मूवर्-ईमूवरू, आळुम्-तन्निन्द आळल्पडुव, उलकमुम्- लोकगळू, म मूरु प्रकारवागिये इवॆ (भू, भुवः, सुव-ऎम्बि कृतकलोक, मर्ह ऎम्ब कृतका कृतक कवू, जनः, तपः, सत्यम्-ऎम्बि अकृतकलोकवू – ईप्रकार मूरु विधवागिये इवॆ), अ-अवुगळन्नु, उर्ड-तारतम्यनिल्लदॆ ऎल्लवन्नू, ऒक्कवि- एककालदल्लिये (प्रळयदल्लि) भक्षिसि, आलि वटपत्रदल्लि (आलद ऎलॆयल्लि), शेर्‌नर्व -सेरि शयनमाडुववनागि, ऎर्मा-नन्न स्वामियु, कडल-क्षीरसमुद्रदल्लि, मलि-शयनमाडि, अदन्नु अभि वृद्धि पडिसुववनागि, माय-आश्चरगुण चेष्टितगळिन्द, पॆरुर्मा- निरवधिकमहिमॆयुळ्ळवनाद, कर्ण-श्री कृष्णनु, ऎ ऒक्क लैयाने (यशोदॆय मग्गलल्लिरुवन्तॆ) नन्न पार्श्वदल्लि मग्गलल्लॆ) इरुत्तानॆ.
+[[प्र|प्र॥]] उर्ड-कूडि इरुत्त, अम‌-ऒन्दागि सेरि इरलु, कादल्- आशॆयुळ्ळ, मकळि-पत्नियराद, तिरुमक - श्रीदेवियू, मण् मकळ्-भूदेवियू, आयर्‌मडमक-नीळादेवियू(गोपकुलदल्लि हुट्टि दिव्यगुण[[सन्नॆ याद|सम्पन्नॆयाद]] [[नन्नॆ यम्ब नीतियू|नप्पिन्नॆयॆम्ब देवीयू]]), ऎ ऎन्दु प्रसिद्धराद, इव‌मूवर्-ईमूवरू, आळुम्-तन्निन्द आळल्पडुव, उलकमुम्- लोकगळू, म मूरु प्रकारवागिये इवॆ (भू, भुवः, सुव-[[ऎम्बि|ऎम्ब]] कृतकलोक, [[मर्ह|महः]] ऎम्ब कृतकाकृतकलोकवू, जनः, तपः, सत्यम्-[[ऎम्बि|ऎम्ब]] अकृतकलोकवू – ईप्रकार मूरु विधवागिये इवॆ), अ-अवुगळन्नु, उर्ड-[[तारतम्यनिल्लदॆ|तारतम्यविल्लदॆ]] ऎल्लवन्नू, ऒक्कवि- एककालदल्लिये (प्रळयदल्लि) भक्षिसि, आलि वटपत्रदल्लि (आलद ऎलॆयल्लि), शेर्‌नर्व -सेरि शयनमाडुववनागि, ऎर्मा-नन्न स्वामियु, कडल-क्षीरसमुद्रदल्लि, मलि-शयनमाडि, अदन्नु अभिवृद्धिपडिसुववनागि, माय-[[आश्चरगुण|आश्चर्यगुण]] चेष्टितगळिन्द, पॆरुर्मा- निरवधिकमहिमॆयुळ्ळवनाद, कर्ण-श्रीकृष्णनु, ऎ ऒक्क लैयाने (यशोदॆय मग्गलल्लिरुवन्तॆ) नन्न पार्श्वदल्लि [[मग्गलल्लॆ)|मग्गलल्लॆ]] इरुत्तानॆ.
 
-ता॥ (अन्तह सर्वॆश्वरनु यशोदॆय मग्गलल्लि हेगॆ इरुति द्दनो हागॆ नन्न मग्गलल्लि ईग सेरिकॊण्डिद्दानॆन्दु हेळुत्तारॆ), श्री भू नीळादेविगळु मूवरू, मूरु लोकगळू मुन्तादुवुगळन्नॆल्ला ऒन्दे सल न वटुत्ततायियागिद्दवनॆ तन्न ऒडॆयनागि, क्षीरार्णव शायियागिदॆ, निरवधिकमहिमॆयुळ्ळ वागि, यागियू बन्दु ईग नन्न मग्गलल्लि सेरिकॊण्डिद्दानॆ.
+[[P96]] ता॥ (अन्तह सर्वेश्वरनु यशोदॆय मग्गलल्लि हेगॆ इरुत्तिद्दनो हागॆ नन्न मग्गलल्लि ईग सेरिकॊण्डिद्दानॆन्दु [[हेळुत्तारॆ),|हेळुत्तारॆ.)]] श्री भू नीळादेविगळु मूवरू, मूरु लोकगळू मुन्तादुवुगळन्नॆल्ला ऒन्दे सल [[न वटुत्ततायियागिद्दवनॆ|वटपत्रशायियागिद्दवनॆ]] [[तन्न|नन्न]] ऒडॆयनागि, [[क्षीरार्णव शायियागिदॆ|क्षीरार्णवशायियागि]], [[निरवधिकमहिमॆयुळ्ळ वागि, यागियू बन्दु|निरवधिकमहिमॆयुळ्ळवागि, श्रीकृष्णरूपियागियू बन्दु]] ईग नन्न मग्गलल्लि सेरिकॊण्डिद्दानॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -279,5 +281,113 @@ The Āḻvār, in this stanza asserts that, the Lord is capable of performing im
 \(i\) The Universal Lord sits on the hip of the Āḻvār even as He sat on the hip of Yaśōda, during His Avatāra, as Śrī Kṛṣṇa.
 
 \(ii\) The three worlds referred to are the Svarga, up above, the Underworld, down below (Pāthāla) and the Earth, in between. The three Spouses of the Lord in His transcendental setting are: Śrī (Tirumakaḷ), Bhū (Maṇmakaḷ) and Nīla (Āyar maṭa makaḷ).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उटऩमर् कातल् मकळिर् तिरुमकळ् मण्मकळ् आयर्  
+मटमकळ् ऎऩ्ऱिवर् मुमूवर् आळुम् उलकमुम् मुमूऩ्ऱे,  
+उटऩवै यॊक्कविऴुङ्कि आलिलैच् चेर्न्तवऩ् ऎम्माऩ्,  
+कटल्मलि मायप् पॆरुमाऩ् कण्णऩ् ऎऩ् ऒक्कलै याऩे.  
+
+uDan amar kAdal magaLir tirumagaL maN magaL Ayar maDa magaL enRu ivai mUvar, ALum ulagum mUnRE uDan avai okka vizhu'ngi Alilaic cErndavan en ammAn kaDal mali mAyap perumAn kaNNan en okkalaiyAnE.
+
+"KaNNan en okkalaiyAn" - (okkal, okkalai - hip). KaNNan has climbed on to AzhvAr's waist, like He gets on to YaSodA's waist. The same KaNNan who has Periya PirATTi, BhUdevi and Nappinnai seated with Him, the One who rules over all the three worlds, the One who swallows all the three worlds at the time of praLaya and then reclines on a banyan leaf, my own Lord, and One whose leelA-s are beyond comprehension and deeper and broader than the oceans - He has now climbed on to my waist. It is one of His many leelA-s, that He has now made me His mother and He has become my child."
+
+svAmi DeSikan describes AzhvAr's anubhavam in this pASuram with the words 'Dimbhavat pArSva lInam' - (dimbhah - a small child; pArSva - on the side; lInam - climbing) - KaNNan en okkalaiyAnE. BhagavAn is giving the experience as Mother YaSodA to AzhvAr, by getting on to his waist in the form of Child KaNNan.
+
+BhagavAn gives the experience of Himself to His devotees according to their levels of accomplishment. He explained the extent of His vibhUti to arjuna, [[P224]] and when arjuna assimilated that and wanted to actually see BhagavAn in all His extensions, BhagavAn gave him the divine vision and then manifested His viSva rUpam. In AzhvAr's case, He goes beyond that, and gives AzhvAr the actual physical experience of Himself step by step, starting as Child KaNNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Subsequently, AzhwAr explains in the manner in which emperumAn engaged with him.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr says that krishNa who is sarvEsvaran, athyAscharya bhUthan (most amazing person) and my master, climbed up my hip and sat there.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that bhagavAn who is complete and the protector of all sat on my hip.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr says that emperumAn is supreme; he is capable of performing impossible tasks; such emperumAn sat on my hip just like he sat on mother yasOdhA’s hip and considered that as his fortune.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+udan – being together  
+amar – having  
+kAdhal – love  
+magaLir – his consorts  
+thirumagaL – lakshmi (who has amazing rich form)  
+maNmagaL – bhUmi dhEvi (who is embodiment of forbearance)  
+Ayar mada magaL – (most-suitable) nappinnai who is having great family heritage and great qualities  
+enRu – being the main and well known  
+ivar – these divine consorts  
+mUvar – three  
+ALum – ruling over (protecting)  
+ulagamum – universe/world  
+mUnRE – three layers – 1) from pAthALa lOka to svarga lOkam, 2) jana lOkam, thapa lOkam, sathya lOkam, 3) mahar lOkam  
+avai – (during praLayam/annihilation) those  
+udan – without any distinction  
+okka – evenly  
+vizhungi – consumed  
+Alilai – on banyan leaf  
+sErndhavan – lying down  
+emmAn – (by doing this) being my lord and master  
+kadal – in kshIrArNavam (milk ocean)  
+mali – having the glories of resting  
+mAyam – with amazing qualities/activities  
+perumAn – one with naturally unlimited qualities  
+kaNNan – krishNa  
+en okkalaiyAn – (like on yasOdhA) sat on my hip
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn krishNa is seated with his three well-known, primary and divine/lovable consorts srI mahAlakshmi, srI bhUmi dhEvi and srI neeLA dhEvi (nappinnai), who rule over the three worlds. He consumed those three worlds evenly during (total) annihilation without any distinction and lay down on a banyan leaf and thus won over me and became my master. Such kaNNan emperumAn who is having the glories of resting in kshIrArNavam (milk ocean) with naturally unlimited qualities, sat on my hip (like he sat on mother yasOdhA’s hip).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *udan amara kAthal magaLir* – divine consorts who have great love to be always with bhagavAn. They always feel as stated in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not leave even for a moment).
+
+Who are they?
+
+- *thirumagaL* – periya pirAttiyAr (srI mahAlakshmi) – the principal consort of sarvEsvaran, the empress and the one who says as stated in srI rAmAyaNam yudhdha kANdam 116.45 “*na kaschinnAparAdhaythi*” (there is no one who does not commit mistakes).
+- *maNmagaL* – srI bhUmi pirAttiyAr (bhUdhEvi) – the one who teaches emperumAn “should you even see the mistakes?” and the one who is the origin of forbearance.
+- *Ayar madamagaL* – nappinnai pirAttiyAr (neeLA dhEvi) – the one who keeps emperumAn engaged by her beauty etc., and hides the mistakes of others.
+- Another explanation – *thirumagaL* is his wealth; *maNmagaL* is the place where it (the wealth) grows; *Ayar madamagaL* – the one who enjoys that wealth.
+- *ivar mUvar* – Individuals who are separately available to establish bhagavAn‘s supremacy and to be the purushakAram (mediator).
+- *ALum ulagamum mUnRE* – lOkam could indicate the residents of the lOkam and three indicates the three types of chEthana (jIvAmthmAs) \[viz nithya – eternally free souls, muktha – liberated souls, badhdha – bound souls\]. It could also mean the top, middle and the bottom layers of a single universe.
+- *udan avai okka vizhungi* – Without missing anything, consuming them all at once and protecting them inside his stomach. Since paramapadham is eternal, this only applies to the bound souls in the material realm.
+- *Alilaich chErndhavan* – After consuming everything and having them in his stomach, he rested on a banyan leaf. This means he has agaditha gatanA sAmarthyam (achieving the impossible) \[i.e., consuming everything which is huge and then lying down on a banyan leaf which is so small\].
+- *emmAn* – by such act, he won over me. He acquired me through pathrAlambanam (dual meaning – by climbing on a leaf, by writing in a document to be my master). This act of accepting is even more impossible in comparison to the act of lying down on a banyan leaf since I was completely staying away from emperumAn. He transformed me to be totally existing for him only.
+- *kadal mali mAyap perumAn* – Descending into the kshIrAbdhi (milk ocean) and resting there without any defects and having amazing qualities/activities. Also explained as one who is having more amazing aspects than an ocean.
+- *kaNNan* – manifesting all those aspects in this form of krishNa
+- *en okkalaiyAnE* – He sat on my hip Just like he sat on mother yasOdhA’s hip.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ कोदिलवण् पुहऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३७ - ०४</summary>
 
 कोदिल वण्बुगऴ् कॊण्डु समयिगळ्,  
@@ -14,7 +13,7 @@ title = "०४ कोदिलवण् पुहऴ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ऋजीष-शून्योदार-गुणान् अवलम्ब्य समयिभिः, भेदान् उक्त्वा प्रलप्यमानस्योपकारकस्य परस्य ।  
 चरणयोर् अलङ्कार-भूत-विकसित-स्वर्ण-तुलसीत्य् एव, अधीते हन्त ! प्राप्त-पापायाः मम विशाल-स्कन्धा ॥ ४ ॥
@@ -118,13 +117,13 @@ By the votaries over there with great fascination.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 प्रवहन्नदी शुष्केव एकदा सर्वान् उज्जीव्य गता अवताराः, तत्रत्यो ऽहम् इदानीम् क्वान्वेषायामीत्य् अतः; तन् मा अस्तु, सर्वदैकरूपतया स्थितस्य परम-पद-निलयस्य चरणयोस् तुलस्याः लाभे को ऽवरोधः इति वदतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 ऋजीष-शून्य - दोष-रहितेत्य् अर्थः; हेय-प्रत्यनीकेति यावत् । गुणानाम् ऋजीष-राहित्यम् नाम एक-गुणानुसन्धान-काले गुणान्तर-गमन-प्रतिरोधः । अनेवम्-भूतश् चेद् विषयान्तराद् व्यावृत्तिर् न स्यात् खलु । उदार-गुणान् - कल्याण-गुणान् एतान् गुणान् अनुसन्दधद्भिः । समयिभिः - एकैक-गुणेषु सम्यग् अवगाह्य गुणान्तरेषु गन्तुम् अशक्तेः । "शील-गुणो बन्धकः, ततो ऽपि वीर-गुणो बन्धकः, ततो ऽपि रूप-गुणाः सौन्दर्यादयो बन्धकाः" इति तन्-निष्ठाः समयिनः । उक्तान् एतान् विना, सद्-विद्या-निष्ठाः दहर-विद्या-निष्ठाः उपकोशल-शाण्डिल्यादि-विद्या-निष्ठाः वोच्यन्ते । भेदान् उक्त्वा - स्व-स्वानुभाव्य-गुणानाम् आधिक्यम् उक्त्वा । अयम् अर्थः - शील-गुणम् अनुभूय "अयम् अप्य् एको गुणः, अयम् इव भवति किम् वीर-गुणः ?" इति वद् उक्त्वेति । प्रलप्यमानस्य - अक्रमेणोच्यमानस्य तद्-गुण-विद्धाः ज्वर-सन्निपतित-वद् अक्रमेणाक्रोशेयुः । उपकारकस्य परस्य - तेषाम् एवम् उपकारस्य श्री-वैकुण्ठ-नाथस्य । 
 
@@ -133,7 +132,7 @@ By the votaries over there with great fascination.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वर्षाकालीन नदीप्रवाह के समान, किसी विशेष काल में लोगों की रक्षा करके चले जाने वाले अवतारों को, मैं इस समय ढूँढ़कर नहीं पा सकती, तथापि सदा एक रूप में विराज- मात्र परमपदनाथ के पादारविन्दों में समर्पित तुलसी के लाभ में क्या प्रतिबन्ध है ? ऐसा कह रही है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -198,5 +197,84 @@ By the votaries over there with great fascination.
 \(i\) The debate by the distinguished denizens of Heaven arises from the fact that one section feels attracted by the Lord’s transcendent glory (Paratva) while another is drawn towards His ‘Saulabhya’, simplicity galore. Each section adores the Lord from its own angle. A trait is said to be flawless only when the person who contemplates it is wholly immersed in it without being led on to any other trait. The Lord’s traits are flawless in the sense that each one of them is of unlimited dimensions and one can get immersed in, rather, rivetted to it, for all time.
 
 \(ii\) The mother having pointed out that the Lord’s incarnate forms belonged to the irretrievable past, like the rivers, once in spate, having gone dry, the Nāyaki would be satisfied if she could at least get hold of the tuḷaci garland from the Lord, in His transcendental abode.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – Mother says “Her daughter is desiring for the thiruththuzhAy from the divine feet of sarvESvaran who is greater than all and residing in thirunAdu (paramapadham)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. When asked “Where will I search for the thuLasi from avathArams which helped everyone long ago and disappeared like a river in floods which dried up?”, parAnkuSa nAyaki replies “Leave that aside. What is the hurdle in getting the thuLasi from the divine feet of paramapadhanAthan (emperumAn in SrIvaikuNtam) who remains unchanged forever?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOdhu – defect (of looking for self praise)  
+ila – without that (purely existing for others’ enjoyment)  
+vaN – distinguished  
+pugazh – qualities  
+koNdu – having  
+samayigaL – \[philosophers, thinkers\] focussed on groups of qualities such as Seelam (simplicity) etc , Sauryam (valour) etc, Anandham (bliss) etc  
+bEdhangaL – differences (in greatness of such qualities)  
+solli – saying them  
+pidhaRRum – one who gives experience to make them speak in a (very relishable) disorderly manner  
+pirAn – great benefactor  
+paran – greater than all  
+pAdhangaL mEl – at the divine feet  
+aNi – decorated (by nithyasUris)\_  
+pai – greenish \[fresh\]  
+pon – attractive  
+thuzhAy enRE – “thiruththuzhAy (thuLasi)” only  
+Odhum – (always) recites \[desiring it\];  
+Uzh vinaiyEn – I who have great sins which are existing with me since time immemorial  
+thadam – rounded  
+thOLi – having shoulders.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn (in paramapadham) is without any defect having distinguished qualities; he gives experience to make the nithyasUris speak in a (very relishable) disorderly manner, \[each one is\] focussed on the differences of groups of qualities such as Seelam (simplicity) etc , Sauryam (valour) etc, Anandham (bliss) etc; such great benefactor who is greater than all, has his divine feet decorated with greenish \[fresh\] attractive thiruththuzhAy (thuLasi); I who have great sins which are existing with me since time immemorial; my daughter who has well rounded shoulders, always recites such thuLasi \[desiring it\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOdhu ila* – faultless; opposite to all faults. Qualities of emperumAn being faultless implies, when one meditates upon a particular quality, it will bind the person who meditates into that quality and would not let him/her move on to the next quality. If that is not the case, there is no difference between this (emperumAn’s qualities) and other worldly pleasures \[where one will be constantly seeking new things\].
+- *vaN pugazh* – auspicious qualities. Meditating upon them.
+- *samayigaL* – Those \[nithyasUris (eternally free souls) and mukthas (liberated souls)\] who engage in one quality and will not move on to the next one. Those who are focussed on different qualities saying “emperumAn’s sauSeelyam \[simplicity\] is very attractive; his valour is more attractive than that; the qualities of his form such as beauty etc are even more attractive”. Further, it can also indicate different types of upAsakas who are engaged in different types of practices such as sadhvidhyA (focussing on bhagavAn’s nature along with his qualities such as omniscience etc), dhahara vidhyA (focussing on both his qualities and his nature), upakOSala vidhyA (focussing on bhagavAn who resides in everyone’s eyes), SANdilya vidhyA (focussing on bhagavAn in his viSwarUpam) etc.
+- *bEdhangaL solli* – Glorifying the qualities they enjoy. For example – one who enjoys his sauSeelyam will say “There is no comparison of this quality. Can his valour match his simplicity?” and so on.
+- *pidhaRRum* – Being immersed in such qualities, they would call him out speaking incoherently like a person affected with high fever would do.
+- *pirAn paran* – SrIvaikuNtanAthan who blessed them this situation. Being a benefactor for them means – as said in thiruviruththam 98 “*imaiyOr thamakkum sevvE nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (this amazing incident of krishNa accepting butter as his food, is difficult to comprehend even for nithyasUris), he presented such qualities within their reach for them to enjoy – so AzhwAr calls him “*pirAn*“.
+- *paran pAdhangaL mEl aNi paim pon thuzhAy enRE OdhumAl* – She always speaks about the fresh and attractive thiruththuzhAy (thuLasi) which was offered at his divine feet by nithyasUris who are great servitors as said in thiruviruththam 21 “*sUttu nan mAlaigaL thUyana Endhi*” (carrying beautiful pure garlands which are ready to be worn).
+- *Uzh vinaiyEn* – I who have sins which have properly reached me. Uzh – in proper sequence.
+- *thadam thOLiyE* – My daughter who is extremely beautiful is desiring for the thiruththuzhAy from the divine feet of emperumAn, which is the abode of auspicious qualities. Who will babble in such incoherent manner – the one who is the target of these beautiful shoulders (emperumAn) or she herself? \[He should be longing for her instead\].
+</details>
 </details>
 </details>

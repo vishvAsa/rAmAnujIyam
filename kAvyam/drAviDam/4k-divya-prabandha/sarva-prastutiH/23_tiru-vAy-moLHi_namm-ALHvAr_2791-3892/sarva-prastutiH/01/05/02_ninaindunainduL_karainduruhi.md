@@ -1,7 +1,6 @@
 +++
 title = "०२ निनैन्दुनैन्दुळ् करैन्दुरुहि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३६ - ०२</summary>
 
 निऩैन्दु नैन्दुळ् करैन्दुरुगि,  
@@ -38,7 +37,7 @@ if the gods use only earthly things to worship you?
 मायात्मने \(आश्चर्यकारकने\), अनेकानेक देवतॆगळू महर्षिगळू कट्टिद हारवन्नू नीरन्नू गन्धवन्नू धूपवन्नू ऎत्तिकॊण्डु बन्दु नमस्करिसिदरॆ, योचनॆगॆ बरतक्क ऎल्ला वस्तुगळिगू कारणनागि, निन्न स्वरूपदल्लिये, विकारगॊळ्ळदन्तॆये मनस्सु माडुवन्थ सङ्कल्पज्ञानवुळ्ळ निन्न हिरिमॆयु मासुवुदिल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्मृत्वा सन्न-मनस्-तनु-द्रुति-[[पुजो|जुषो]] [[ऽने के|ऽनेके]] ऽमरास् तापसा
 बद्ध-स्रग्-जल-गन्ध-चन्दन-लसद्-धूपार्पणैश् चेन् नताः ।
@@ -48,7 +47,10 @@ if the gods use only earthly things to worship you?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-देवास्ते मुनयोऽपि हन्त बहवस्सर्वे स्वयं चेतसा स्मृत्वा त्वद्गुणसन्ततिं शिथिलितस्वाङ्गा द्रवीभूय च । मालातीर्थसुगन्धधूपसहितास्त्वां चेन्नमन्त्यच्युतं; मायिन्! सर्वपदार्थमूल! मलिनं किं स्यान्न ते वैभवम् ॥
+देवास ते मुनयो ऽपि [[हन्न ! बहुवसर्वे|हन्त ! बहवस् सर्वे]] स्वयं चेतसा  
+[[स त्या त्वद्दु जसन्ततिं|स्मृत्वा त्वद्-गुण-सन्ततिं]] [[शिथिलिताङ्गा|शिथिलित-स्वाङ्गा]] द्रवी-भूय च ।  
+माला-तीर्थ-[[सुगन्धधूपसतास्त्रां चेन्न मच्युतं,|सुगन्ध-धूप-सहितास् त्वां चेन् नमन्त्य् अच्युतम्,]]  
+[[मायि!|मायिन् !]] सर्व-पदार्थ-मूल ! मलिनं किं स्यान् न ते [[वैभव|वैभवम्]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -167,7 +169,7 @@ Flowers, sandal paste, sacramental water and incense burn?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:2. Nammāḻvār decided to associate with the Lord Śrīman Nārāyaṇa**
 
@@ -296,7 +298,9 @@ The Lord as prakāri remained with its originality without having any sorts of c
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति इमैयोर्-अनिमिषराद ब्रह्मादिदेवतॆगळू, मुनिवरुम् -मननशीलराद सनकादि महर्षिगळू आद, पलरुम्-असङ्ख्यात जीववर्गगळू, निनैन्नु निन्न गुणगळन्नु मनस्सिनल्लि अनुसन्मानमाडि, नैन्नु (अदरिन्द शरीरदल्लि शैथिल्यव पडॆदु, उक्रैन्नु-मनस्सु करगि, उरुकि-प्रवहिसि, पुनै-प्रेमदिन्द रचिसल्पट्ट, कण्णि-पुष्प मालॆयन्नू, नीर्-अर्घपाद्यादि तीर्थवन्नू, शान्सम् -चन्दन वन्नू, पुकैयोडु-धूपदॊडनॆ, ए- कैयल्लि तॆगॆदुकॊण्डु, वणद नाल्- नमस्कार माडिदरॆ, मायोने-आश्चरगुणचेष्टितने, निनैन्- सृष्टि कालदल्लि दयॆयिन्द स्मरिसल्पट्ट, ऎल्ला वॊरुळ्ळुक्कु-समस्त पदार्थगळिगू, वित्ता-मूलकारण (बिज) नागि, मुदलिल् शिद्यॆ यामॆ-स्वरूपविकारवु उण्टागदन्तॆ, मनम्-मनस्सिनिन्द, शॆय्- माडल्पट्ट, नत्तु-सङ्कल्परूपवाद ज्ञानवुळ्ळ, र्उ-निन्न, पॆरुमै -महिमॆयु, मातु ऊणादो मालिन्यवन्नु हॊन्दुवुदिल्लवो ?
+[[P51]]
+
+**ता॥** (देवादिगळू कूड करण-त्रयदिन्द निन्न महिमॆगॆ मालिन्यवन्ने उण्टुमाडुवरल्लवॆ ऎन्दु इल्लि हेळुत्तारॆ.) अनिमिषराद देवतॆगळू, मनन-शीलराद सनकादि-महर्षिगळू मुन्ताद असङ्ख्यात-चेतन-वर्गगळू निन्न गुणगळन्नु मनस्सिनिन्द स्मरिसि शरीरदल्लि शैथिल्यवन्नु पडॆदु द्रवीभूत-चित्तरागि कुसुम-माला-तीर्थ-चन्दन-धूपादिगळॊडनॆ बन्दु निनगॆ नमस्कारवन्नु माडिदरॆ, ऎलै सर्व-जगत्-कारण-भूतनाद आश्चर्य-गुण-चेष्टितनाद [[सरेश्वरने|सर्वेश्वरने]] ! दिव्य-सङ्कल्पवुळ्ळ अपारवाद निन्न महिमॆगॆ [[आदरिन्द|अदरिन्द]] मालिन्य उण्टागदो ? (हीगॆये नानु माडुव सेवॆयू निन्न विषयदल्लि अयुक्तवॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -304,5 +308,114 @@ The Lord as prakāri remained with its originality without having any sorts of c
 \(i\) In this stanza, the Āḻvār realises that he is unfit even to say that he has defiled the Lord, What is his title, cither way, to dabble in God-head? It is something like a person, who, by reason of his birth, is precluded from learning the Vedas, saying that he has not learnt the Vedas, as if he has failed to learn a thing he is entitled to learn. This feeling of the Āḻvār could be inferred from his present observation that even the worship offered through their triple faculties of word, deed and thought, by the exalted Devas, like Brahmā, and Sages of the eminence of Sanaka, pales into insignificance and would only detract from His great glory, as the Supreme Architect of all. It is little better than a team of ants worshipping the majestic lion.
 
 \(ii\) Once the seed is sown, what comes up is the tree; cotton disappears, when turned into thread which again disappears, when turned into a fabric. But it redounds to the great glory of the Lord, one of His many marvels, that He remains unchanged despite His being the material cause of the entire universe. Well, What glory is there in His being worshipped by His own creatures? It would make sense only if the Lord is worshipped by persons of comparable stature but alas! there is none falling in this category.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+निऩैन्तु नैन्तु उळ्करैन्तुरुकि इमैयोर् पलरुम् मुऩिवरुम्  
+पुऩैन्त कण्णि नीर्चान्तम् पुकैयोटु एन्ति वणङ्किऩाल्  
+निऩैन्त ऎल्लाप् पॊरुळ्कट्कुम् वित्ताय् मुतलिल् चितैयामे  
+मऩञ्चॆय् ञाऩत्तु उऩ्पॆरुमै माचूणातो मायोऩे!  
+
+ninaindu naindu uL karaindu urugi imaiyOr palarum munivarum punainda kaNNi nIr SAndam pugaiyODu Endi vaNa'nginAl ninainda ellAp poruLgaLukkum vittAi mudalil SidaiyAmE manam Sei j~nAnattu un perumai mASUNAdO mAyOnE!
+
+mAyOnE! ninainda ellAp poruLgaLukkum vittAi mudalil SidaiyAmE manam Sei j~nAnattu un perumai, imaiyOr palarum munivar palarum ninaindu naindu uL karaindu urugi punainda kaNNi nIr SAndam pugaiyODu Endi vaNa'nginAl mASUNAdO? - The Lord of prakRti! Your paratvam (Supremacy) that is [[P151]] evidenced by Your being the Material cause of everything that exists through Your sheer will, while not undergoing the slightest change Yourself, is beyond the comprehension of all gods and Rshi-s. No matter what kind of superior and well-planned worship is offered by all these imperfect beings including all the different gods and Rshi-s – using flowers, water, sandalwood paste, incense etc., they can't do justice to Your greatness, and it will end up being totally inadequate. (Yet you willingly take the arcA form as desired by them, and make Yourself available to them for worship).
+
+Ideally, if emperumAn takes into consideration the fact that the 'worship' offered by even the best of gods and Rshi-s only ends up being at so low a level that it ends up being an 'insult' to His true greatness, then it will be understandable if He desists from taking His arcA form so that He can avoid being 'insulted' with lowly and inadequate worship. But, in spite of this poor worship bordering on 'insult', He makes Himself available to us through His arcA incarnation, because He wants to come and be in our midst and be accessible to us easily – because of His sauSIlyam. It is this aspect that svAmi DeSikan captures as the essence of this pASuram – nija-mahima-tiraskAraka arcA priyatvAt – He gladly accepts the arcA form, even though the worship offered to Him in this form totally abuses His Supremacy. This is in the same category as the 'insult' to His greatness by His being called a 'thief', 'the leader of a set of uneducated cowherds', etc., that AzhvAr referred to in the previous pASuram. In both instances, it would be appropriate if BhagavAn decides to keep away from the likes of us, but because of His sauSIlyam, He loves to come down to our level, and associate with us and bestow His blessings on us. Even abandoning the ArAdhanam performed by the nitya sUri-s who truly know His greatness, He comes down to us samsAri-s, and accepts our inadequate worship with delight – a reflection of His unlimited sauSIlyam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr says “Who am I to say I am not qualified to glorify you? Only brahmA, rudhra et al can say that they are not qualified to glorify you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently – AzhwAr considering that emperumAn is asking him “How would your relationship with me cause disrepute to me?” replies “Even if the great dhEvas et al approach you with the sole aim of serving you \[which in itself is a rarity\], for your distinct greatness, it is a disgrace” (even if they come with pure thoughts, that is no match for your greatness).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – Previously , AzhwAr said “I committed a mistake (causing disrepute to you) by thinking in my mind (about you), by speaking (about you) and by becoming physically depleted”. Here he says “I committed the mistake of saying that I caused disrepute to you. My saying that I am unqualified and leaving you is like a chaNdALa (abominable person) saying that he is not qualified (he is not even qualified to say that). Because, only brahmA et al who have overflowing love for emperumAn can say that they are not qualified to glorify him”. AzhwAr is now cursing himself for claiming his disqualification and leaving emperumAn (since he considers himself most lowly even to do that).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+imaiyOr – dhEvas starting with brahmA, who don’t blink their eyes (ever)  
+munivarum – those great sages who are constantly meditating on you – such as sanaka kumAras  
+palarum – many more  
+ninaindhu – thinking (about your auspicious qualities in their hearts/minds)  
+naindhu – body becoming  weak/depleted due to such constant meditation  
+uL karaindhu – being heart-broken  
+urugi – becoming melted  
+punaindha – prepared/made (with such great love)  
+kaNNi – garland  
+nIr – water for arghyam (washing hands), etc.  
+sAndham – sandalwood paste  
+pugaiyOdu – with fragrant incense sticks  
+Endhi – holding them (for your acceptance)  
+vaNanginAl – when they worship (you for having accepted their offerings)  
+mAyOnE – Oh the one who is always present together with the magnificent and distinct realm!  
+ninaindha – (out of mercy during creation) thought upon  
+ellAp poruLgatkum – for all entities  
+viththAy – being the upAdhAna kAraNa (raw-material cause)  
+mudhalil sidhaiyAmE – without any change in your true nature  
+manam – in heart/mind  
+sey – performed  
+gyAnaththu – having knowledge in the form of sankalpam (vow)  
+un – your  
+perumai – glories  
+mAsUNAdhO? – would they not be tarnished?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the one who is always present together with the magnificent and distinct wealth (realm)! dhEvas who don’t blink their eyes, the sanakAdhi (sanaka et al) rishis who are always meditating upon you, and many more, are on constant meditation upon your auspicious qualities, becoming depleted (due to great emotions out of such meditation) and becoming heart-broken and totally melted for you. They stand seeking your acceptance holding garlands which were prepared with great love/affection, water (for washing hands etc), sandalwood paste, fragrant incense sticks and worship you gratefully on your acceptance. But even when such great personalities worship you, who out of great compassion became the material-cause for all entities through your knowledge in the form of a vow, without any transformation to your true nature, would that not tarnish your glories?
+
+The inner meaning is – bhagavAn is worshipped by nithyasUris and mukthas who are free from any bondage in parampadham. In such case, though the dhEvathas, rishis et al are great, since they are conditioned souls with ignorance etc., they cannot do full justice in worshipping bhagavAn to match his lofty glories.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+For emperumAn‘s compassion during srushti (creation), periyavAchchAn piLLai quotes srIrangarAja sthavam uththara sathakam 41 “*achidhavisEshithAn praLayasImani samsaratha: karaNakaLEbarair gatayithum dhayamAnamanA: …*” (During praLayam (annihilated state), AthmAs were in the state of achith (matter), i.e., in a subdued/inactive state; out of your compssion, to engage them in activities (which will lead them to mOksham), you provided them body and senses by mercifully transforming subtle matter into gross matter, just out of your sankalpam (vow)).
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninaindhu*… – When brahmA et al come to worship emperumAn, they come prepared with garland etc.
+- *ninaindhu* – They think “When we bring these items for worship, he will mercifully glance at us”. First they will think just as it is said in srIvishNu purANam 5.17.12 “*mAmakrUra vakshyathi*” (he will enquire me with care calling me ‘*you faultless akrUra*‘”).
+- *naindhu* – subsequently, unable to sustain themselves, they become emaciated
+- *uL karaindhu* – will become totally melted for you
+- *urugi* – become completely depleted that they cannot even regain their composure
+- *imaiyOr palarum munivarum …* – Who are they? dhEvas starting with brahmA and the four kumAras (sanaka, sanandhana, sanAthana and sanath kumAra). Just as when they are engulfed in the qualities of rajas (passion) and thamas (ignorance) they think so high of themselves, when their sathva (goodness) guNam (quality) is predominant, they would melt by meditating on the auspicious qualities of bhagavAn. In such times, they prepare garland, water for washing emperumAn‘s hands, sandalwood paste to anoint emperumAn and fragrant incense sticks etc. With these, they come and fall at the divine feet of emperumAn without an iota of pride.
+- *Endhi vaNanginAl* – They feel great satisfaction when emperumAn accepts those offerings with great interest. emperumAn feels great satisfaction in just seeing them carrying those offerings to solely satisfy him. Just like it is explained in thiruviruththam 21 “*sUttu nanmAlaigaL thUyana Endhi*” (Holding pure garlands which are to be worn by emperumAn) with respect to nithyasUris, here too, same logic is applied.
+- *ninaindha* … – While subsequently AzhwAr says “*manam sey gyAnam*” (knowledge in the form of vow) – what does this term “*ninaindha*” (thinking) indicate? Here this thinking relates to emperumAn‘s merciful thought to help jIvAthmAs. When everything was in subtle state as mentioned in chAndhOgya upanishath 6.2.1 “*sadhEva*” (sath/bhagavAn only existed at that time of praLayam), like a person who lost his children or a person who is in separation from his son who has travelled to a different country, bhagavAn too is thinking about the loss of jIvAthmAs (being in subtle state unable to perform any action towards liberation).
+- *ninaindha ellAp poruLkatkum viththAy* – ninaiththal also indicates kalaththal, kUdal etc., in thamizh which means being together – so this indicates the chith (jIvAthmAs/souls) and achith (matter) which are attached to him and emperumAn being the cause for the same – this is the explanation given by piLLai amudhanAr. Another explanation – being the cause for such jIvAthmAs which are mercifully thought about.
+- *mudhalil sidhaiyAmE …* – While engaging in creation, there is no impact on his true nature. When clay becomes pot, lamp etc.,  clay itself has transformed to pot, lamp etc., and the clay is no longer existing in its original form. But here, emperumAn’s prakAram (attribute/form) has only changed – emperumAn (the substratum) has remained without any change. This indicates that, what is seen here in this world as “material cause” (where the raw material itself becomes the object and the raw material is no longer existing) is no comparison for bhagavAn being upAdhAna kAraNam (material cause). Another question arises here. In that case, is the sankalpam (vow) the cause? Is sUkshma chidhachidhvisishta brahmam (brahmam with souls and matter in subtle form) not the cause? Though bhagavAn with sankalpam is (the efficient) cause, since it is said as in thaiththiriya upanishath “*bahu syAm*” (let me become many), the sankalpa visishta brahmam (bhagavAn with the knowledge in the form of vow) is the efficient cause – but the material cause is sUkshma chidhachidhvisishta brahmam (bhagavAn with souls and matter in subtle form). So bhagavAn is both upAdhAna kAraNam (material cause) and nimiththa kAraNam (efficient cause) (In fact, he is also the sahakArikA kAraNam – ancillary cause). bhagavAn has this greatness of creating everything through his sankalpam (vow) in an effortless manner – for such greatness, brahmA et al can think “How can we, who are created simply by his vow, be qualified to worship him, to justify his greatness?”. AzhwAr thinks “I am not qualified even to be considering my disqualification”.
+- *mAyOnE* – Most amazing person. AzhwAr tells emperumAn “You are so fascinating that even brahmA et al are seen in front of you as commoners”.
+
+Note: To understand the mood of AzhwArs towards other dhEvathAs, the following articles would be very helpful.
+
+- part 1 – <http://ponnadi.blogspot.in/2013/02/dhivya-prabhandha-pramanya-samarthanam-1.html>
+- part 2 – <http://ponnadi.blogspot.com/2013/02/dhivya-prabhandha-pramanya-samarthanam-2.html>
+</details>
 </details>
 </details>

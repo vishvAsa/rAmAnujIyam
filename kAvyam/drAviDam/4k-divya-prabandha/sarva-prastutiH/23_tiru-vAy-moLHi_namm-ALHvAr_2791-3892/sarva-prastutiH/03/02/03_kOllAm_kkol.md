@@ -1,7 +1,6 @@
 +++
 title = "०३ कॊल्लाम् क्कोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२६ - ०३</summary>
 
 कॊल्ला माक्कोल् कॊलैसॆय्दु पारदप्पोर्,  
@@ -35,7 +34,7 @@ and destroyed all the armies on the battlefield:
 कॊल्ललारद \(याव बाधकवू इल्लद\) कुदुरॆय ऊटियिन्द, विस्तारवाद भूमिय मेलॆ, भारतयुद्धदल्लि ऎल्ला सेनॆयन्नू कॊलॆमाडि, \(भूभारवन्नु\) तॊडॆदुहाकिद नन्न तन्दॆये, दुःखपूर्णवाद देहसम्बन्धद कर्मवन्नु \(कर्मबन्धनवन्नु\) कडिदु हाकुवुदक्कॆ साध्यविल्लवागिदॆ- नानु निन्नन्नु सेरुवुदक्कॆ ऒन्दु उपायवन्नु हेळु. \(हेळि कृपॆमाडु\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निस्संहार-तुरङ्ग-यष्टि निहतां श्री-भारताजौ समां
 सेनां क्षेत्र-वरान्तरा निहतवन् ! स्वामिन् ! सु-दुष्टात्मनः ।
@@ -45,10 +44,10 @@ and destroyed all the armies on the battlefield:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नृत्याकृत्यविवेकशून्यहृदयश्चासं पुरा सर्वदा नानादुर्विषयप्रवर्तितमना दूरं गतोऽहं तव ।  
-सङ्ख्यातीतमनेकजन्तुनिवहं सङ्कल्पमात्राद्भवा-  
-नुत्पाद्यास्ति परः ! कदा बत ! भजे दिव्यं त्वदङ्घ्रिद्वयम् ॥  
-५८
+नेतुं वाजि-गणं हि [[वेत्रभदभूं|वेत्र-भृद् अभूस् त्वं]] [[शस्त्रहीनो ७वधी-|शस्त्र-हीनो ऽवधीर्]]  
+[[र्दुर्ष्टा|दुष्टान्]] भारत-सङ्गरे ! मम विभो ! त्वं [[सर्वसेनानक|सर्व-सेनान्तकः]] ।  
+भूम्याम् अत्र न नश्यति स्वयम् अयं [[दुर्दॆहबन्नू|दुर्देह-बन्धो]] मम  
+[[स्वार्मि|स्वामिन्]] ! मे वद [[साधन|साधनं]] तव [[महासज्ञाय|महा-सङ्गाय]] संरक्षितुः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -199,14 +198,9 @@ So that I do attain your lovely feet.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति कॊल्ला – कॊल्लुवुदक्कॆ आयुधवल्लद, मा - कुदुरॆयन्नु नडॆसलु साधनवाद, कोल-चावटि कोलिनमूलक, कॊलैकॆयु - शत्रुवधवम्माडि, पारतर् - भारतयुद्धदल्लि, ऎल्लानै युम् (भूभारवागिद्द) उभयपक्षगळ सैन्यगळन्नू, इरुनिलत्तु 
-246 
-तृतीय शतक. 
-(धर्मक्षेत्रवाद) महाभूमियल्लि, अवित्त नाशपडिसिद, ऎन्साय् नन्न स्वामिये ! पॊल्ल – अनर्थ हेतुवाद, आक्ऱ्ऱ्यि-शरीरद, पुणर्विन्य-सम्बन्नवन्नु, अक्कल् भेदिसलु यत्निसिदरू, अ (नन्निन्द) अदु छेद्यवल्ल ; र्या-नानु, उन्नै-रक्षकनाद निन्नन्नु, शार्वदु - सेरुवुदक्कॆ, ओरगि - ऒन्दु ऒळ्ळॆ उपायवन्नु, शिल्लाय्-(अर्जुननिगॆ हेळिदन्तॆ) कृपॆयिन्द हेळु.
+**[[प्रति|प्र॥]]** कॊल्ला – कॊल्लुवुदक्कॆ आयुधवल्लद, मा - कुदुरॆयन्नु नडॆसलु साधनवाद, कोल - चावटि-कोलिन मूलक, [[कॊलैकॆयु|कॊलैक्कैयुम्]] - शत्रु-वधवम्माडि, पारतर् - भारत-युद्धदल्लि, ऎल्लानैयुम् - (भू-भारवागिद्द) उभय-पक्षगळ सैन्यगळन्नू, इरुनिलत्तु - [[P246]] (धर्म-क्षेत्रवाद) महा-भूमियल्लि, अवित्त - नाशपडिसिद, ऎन्साय् - नन्न स्वामिये! पॊल्ल – अनर्थ-हेतुवाद, आक्ऱ्ऱ्यि - शरीरद, पुणर्विन्य - [[सम्बन्नवन्नु|सम्बन्धवन्नु]], अक्कल् - भेदिसलु यत्निसिदरू, अ - (नन्निन्द) अदु छेद्यवल्ल ; र्या - नानु, उन्नै - रक्षकनाद निन्नन्नु, शार्वदु - सेरुवुदक्कॆ, ओरगि - ऒन्दु ऒळ्ळॆ उपायवन्नु, शिल्लाय् - (अर्जुननिगॆ हेळिदन्तॆ) कृपॆयिन्द हेळु.
 
-ता॥ (कृष्णावतार चरितवन्नु स्मरिसि, आ कालदल्लि नानु निन्नन्नु आश्रयिसलिल्लवॆन्दु खिन्नरागुत्तारॆ. शस्त्रवन्नु तानु हिडियदॆ, सारथ्य वन्नु माडुवुदक्कागि चावटिकोलन्नु हिडिदु, भारतयुद्धदल्लि (भूभारवागिद्द) उभय पक्षगळ सैन्यगळन्नू ध्वंसमाडिद नन्न स्वामिये ! अनर्थहेतुवाद ई शरीरद सम्बनवन्नु भेदिसलु नन्निन्द साध्यवल्ल. आदुदरिन्द सर्वरक्षकनाद निन्नन्नु नानु सेरु वुदक्कॆ ऒन्दु ऒळ्ळॆ उपायवन्नु नीने हेळि अर्जुनन्नु अनुग्रहिसि 
-अनुग्रहिसु - ऎन्दु प्रार्थिसुत्तारॆ. 
-दन्तॆ नन्न
+**ता॥** (कृष्णावतार-चरितवन्नु स्मरिसि, आ कालदल्लि नानु निन्नन्नु आश्रयिसलिल्लवॆन्दु खिन्नरागुत्तारॆ.) शस्त्रवन्नु तानु हिडियदॆ, सारथ्यवन्नु माडुवुदक्कागि चावटिकोलन्नु हिडिदु, भारत-युद्धदल्लि (भू-भारवागिद्द) उभय-पक्षगळ सैन्यगळन्नू ध्वंसमाडिद नन्न स्वामिये ! अनर्थ-हेतुवाद ई शरीरद [[सम्बनवन्नु|सम्बन्धवन्नु]] भेदिसलु नन्निन्द साध्यवल्ल. आदुदरिन्द सर्व-रक्षकनाद निन्नन्नु नानु सेरुवुदक्कॆ ऒन्दु ऒळ्ळॆ उपायवन्नु नीने हेळि [[अर्जुनन्नु|अर्जुननिगॆ]] अनुग्रहिसिदन्तॆ नन्न अनुग्रहिसु - ऎन्दु प्रार्थिसुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -214,5 +208,90 @@ So that I do attain your lovely feet.
 \(i\) It is sheer ignorance to hold that the great battle of Mahā Bhārata was won by the Pāṇḍavas. Actually it was Lord Kṛṣṇa, who got Mother Earth rid of her unwholesome burden, and it was indeed the purpose of His incarnation. Barring a few, on both sides (the five Pāṇḍavas, Aśvattāma, Kṛpācārya and Kṛtavarmā), all the rest were annihilated and it was all the work of Śrī Kṛṣṇā’s whip. With no other weapon in hand, the Master strategist directed and controlled the military strategy at every turn and made it possible for the Pāṇdavas to claim victory. A mere chariot driver holding the horse whip, He ostensibly was, and yet, Arjuna thoughtfully leaned on Him, fully conscious of the basic truth that, where Lord Kṛṣṇa is, there and there, success is. On the other hand. Duryodhana who had been advised by the grand old Bhīṣmācār [Bhīṣmācārya?] to seek Śrī Kṛṣṇa’s help and enlist Him on the side of the Kauravas, did make a formality of an appointment with Śrī Kṛṣṇa, but decided to give Him up, on being told that He was all alone, with no fighting force behind. The sagacious Bhīṣma regretted this fatal decision of Duryodhana and sent him back to Śrī Kṛṣṇa to extract an assurance from Him that He would not wield any weapon during the battle. The Lord readily agreed and, therefore it is, that Nammāḻvār says, in this song, that it was the mere horse-whip in the hand of the Divine Charioteer that proved so deadly.
 
 \(ii\) The Saint laments that he had, not only missed the benefit of the Lord’s incarnation as ‘Vāmana’ but also that of Kṛṣṇāvatāra, the proximate one.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – AzhwAr says “You took birth as krishNa to accept those who missed out when you appeared as vAmana; I missed out that opportunity as well; you have to find the ways for such person (me) to reach you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who is capable of eliminating the enemies of your devotees, have to mercifully tell me a way through which I can reach you”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. emperumAn asks AzhwAr “Since vAmanAvathAram happened in ancient times, and since you are after that time and have missed out the opportunity there, I descended as krishNa, and obeyed the words of pANdavas to protect the mangaLasUthram of a lady (the ornament which identifies a married woman); can you not come and take shelter there?” and AzhwAr replies “I missed out the opportunity there too”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kollA – tool which is not meant to kill  
+mA – that which drives a horse  
+kOl – stick with thorn
+
+as said in “*mayaivaithE nihathA:*“, purely through his will,  
+kolai – killing  
+seydhu – done  
+bhAradhap pOr – in the mahAbhAratha yudhdham (battle)  
+ellAch chEnaiyum – all the armies (irrespective of them belonging to the enemies or pANdavas, those who are causing burden to the earth)  
+iru nilaththu – in the vast land (of dharmakshEthra – the righteous place of kurukshEthra)  
+aviththa – destroyed  
+endhAy – my swAmy (lord and master)!  
+pollA – that which causes disaster  
+Akkaiyin – with the body  
+puNarvinai – connection  
+aRukkal – (if I tried) to cut off  
+aRA – unable to do so;  
+yAn – me (who is caught in this)  
+unnai – you (who can eliminate my hurdles)  
+chArvadhu – to reach  
+Or – distinct  
+sUzhchchi – method  
+sollAy – please tell (like you explained to arjuna)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord and master who destroyed all the armies (irrespective of them belonging to the enemies or pANdavas, those who are causing burden to the earth) in the mahAbhAratha yudhdham (battle) in the vast land (of dharmakshEthra – the righteous place of kurukshEthra) with the thorny stick (as said in “*mayaivaithE nihathA:*“, purely through his will) which is meant to drive the horse and not to kill! even if I tried to cut off the connection with the body I am unable to do so; (like you explained to arjuna,) please tell me (who is caught in this) a distinct method to reach you (who can eliminate my hurdles).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kollA* – When krishNa was mercifully resting, dhuryOdhana and arjuna arrived there to request for his help; dhuryOdhana stayed at the side of krishNa’s divine head and arjuna stayed at the side of krishNa’s divine feet; when krishNa woke up, he asked “How are the kings?” \[looking at arjuna\]; dhuryOdhan says “I came first” and krishNa replies “It is alright that you came first; but I saw arjuna first \[since he was standing at his divine feet\]” as said in mahAbhAratham udhyOga parvam 6 “*bhavAnabhigatha: pUrvamathra mE nAsthi samSaya:…*” (I have not doubt that you came here first, but arjuna was seen by me first) and argues in favour of arjuna thus; then he enquires “what do you both need?” and both say “we need help for our battle”; hearing that, krishNa says “Alright; one of you can have my army; and the other can have me”; Like those who think the actions themselves will bear fruits \[instead of knowing, bhagavAn who is pleased/pained by actions will give the results\], dhuryOdhan chose to accept krishNa’s army and bhIshma, dhrONa et al condemned him for his mistake and instructed him to go back to krishNa and request him not to take up arms during the battle; he comes back and asks “you should not take up arms” and krishNa replies “Agreed. I won’t take up weapons”, and then uses his thorny stick which is used to drive the horse, to finish everyone \[simply by driving around the horse\].
+- *bhAradhap pOr* – in the battle of mahAbhAratha
+- *ellAch chEnaiyum* – In both the armies, there were many evil persons. He finished all of them except a few here (pANdavas) and a very few there (aSwaththAmA, krupAchArya et al).
+- *iru nilaththu* – the place where the battle happened was such a holy site that even if those who lost their lives did not have anything good in them, they would still reach heaven for their valour.
+- *aviththa* – dampened. When bhIshma et al came like forest fire to attack, he dampened them like a dark-cloud pouring heavy rain. His arrival is explained in periyAzhwAr thirumozhi 3.4.1 as “*mazhaikolO varuginRadhu*” (is it rain that is coming?).
+- *endhAy* – AzhwAr feels that whatever help done for pANdavas back then is like help done to AzhwAr himself.
+- *pollA Akkai …* – This (body) is not as cool as those dhuryOdhana et al who were killed by you \[it is more cruel than them\]. While it looks like it is favourable, in reality it is dangerous. It will create enjoyableness in it and will thus conceal the enjoyableness of bhagavAn. When some one has many blemishes, the learned elders would consider him as downtrodden and give up on him. Similarly, AzhwAr considers all the blemishes of the body and says “*pollA Akkai*” (disastrous body). The sins sins that are combined with each other, that caused this body. *puNarvinai* means the connection with such a body.
+- *aRukkalaRA* – it will repeatedly reappear like rAvaNa’s head \[everytime SrI rAma knocked off rAvaNa’s head, it will grow again due to the mystical power rAvaNa had; similarly the karmas are not easy to eliminate\].
+- *sollAy* – You should mercifully tell me a method through which I can eliminate these karmas and reach you. If I know that method, I will try to escape \[and be bound still in this material realm\]. So, you have to find a method which I won’t know. But you also have to tell me \[so, I am pacified that I will escape\].
+- *yAn* – Like some one who is held in prison, me who is tied in this material realm.
+- *unnai* – You who is enjoyed by the nithyasUris in the special abode of SrIvaikuNtam.
+- *chArvadhOr sUzhchchiyE* – Tell me a method to reach you. i.e., mercifully saying as in SrI bhagavath gIthA 18.66 “*sarvapApEbhyO mOkshayishyAmi*” (I will make you relieved of all sins).
+</details>
 </details>
 </details>

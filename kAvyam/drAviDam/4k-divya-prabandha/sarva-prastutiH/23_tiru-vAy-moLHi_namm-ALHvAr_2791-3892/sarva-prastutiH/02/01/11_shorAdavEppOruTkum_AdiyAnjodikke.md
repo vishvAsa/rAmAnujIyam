@@ -1,7 +1,6 @@
 +++
 title = "११ शोरादवॆप्पॊरुट्कुम् आदियाञ्जोदिक्के,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९११ - ११</summary>
 
 सोरादवॆप्पॊरुट्कु आदियाम् सोदिक्के,  
@@ -34,7 +33,7 @@ they will surely reach Vaikuṇṭam:
 अळियद \(नाशविल्लद\) ऎल्ला वस्तुगळिगू आदियागिरुव परञ्ज्योतिगॆये आशॆयन्नुळ्ळ तिरुक्कूरुहूरिन शठगोपनु हेळिद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळन्नु मरॆतुहोगदवरु दृढवागि वैकुण्ठवन्नु बिडुवुदे इल्ल कण्डिरा\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यानश्यत्-सकल-चिद्-अचित्-[[कार|कारक]]-ज्योतिषस् तत्-
 प्रेमातृप्ति-ज्वलित-कुरुकाधीट्-शठारातिनोक्ते ।
@@ -46,8 +45,10 @@ they will surely reach Vaikuṇṭam:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वात्मनामपि च मूलमनादि तेजः प्राप्तुं परं शठारिपुः कुरुकापुरेशः । साहस्रमाह तदिदं दशकं पठन्त- स्तत्र प्रयान्ति परमं पदमेव धन्याः ॥  
-अथ द्वितीयशतके
+सर्वात्मनाम् अपि च मूलम् अनादि तेजः  
+[[प्रापं|प्राप्तुं]] परं [[शरिपुः|शठ-रिपुः]] [[कुगुकापुरेशः|कुरुका-पुरेशः]] ।  
+[[साहसमाह !|साहस्रम् आह !]] तद् इदं दशकं [[मान्य-|??]]  
+[[सूत्र|??]] [[प्रया|प्रयान्ति]] परमं पदम् एव धन्याः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -275,18 +276,9 @@ Of one and all, shall surely enjoy for ever, Heavenly bliss.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र शोराद ऒन्दन्नू बिडद, ऎरुळ्ळु - ऎल्ला वस्तु गळिगू आदियाम्-मूलकारणवाद, तोदिक्के-तेजोरूपियाद भगवनिगोस्कर (अवन स्तुतिरूपवागि), आराद – ऎन्दिगू तृप्ति हॊन्दद, कादल्-आशॆयुळ्ळ, कुरुकूर् शडकोर्प – कुरुकापुराधि पतियाद श्रीशठारिमुनियु, ओ‌-अद्वितीयवाद, आयिरम्-सहस्र पद्यरूपवागि, तॊन्नवन - रचिसिरुव अवुगळॊळु, इपत्तु- ई हत्तु पद्यगळन्नु, शोरार् - बिडदॆ अनुसन्मानमाडुववरु, वैकुन-वैकुण्ठवॆम्ब परमपदवन्नु, तिण्णन-सत्यवागि (दृढवागि), विडार् कण्णीर् -बिडदॆ आश्रयिसुवरष्टॆ.
+[[प्र|प्र॥]] शोराद - ऒन्दन्नू बिडद, ऎरुळ्ळु - ऎल्ला वस्तुगळिगू, आदियाम् - मूल-कारणवाद, तोदिक्के - तेजो-रूपियाद भगवनिगोस्कर (अवन स्तुति-रूपवागि), आराद – ऎन्दिगू तृप्ति हॊन्दद, कादल् - आशॆयुळ्ळ, कुरुकूर् शडकोर्प – कुरुकापुराधिपतियाद [[श्रीशठारिमुनियु|श्री-शठारि-मुनियु]], ओ‌ - अद्वितीयवाद, आयिरम् - सहस्र-पद्य-रूपवागि, तॊन्नवन - रचिसिरुव अवुगळॊळु, इपत्तु - ई हत्तु पद्यगळन्नु, शोरार् - बिडदॆ [[अनुसन्मानमाडुववरु|अनुसन्धानमाडुववरु]], वैकुन - वैकुण्ठवॆम्ब परम-पदवन्नु, तिण्णन - सत्यवागि (दृढवागि), विडार् कण्णीर् - बिडदॆ आश्रयिसुवरष्टॆ.
 
-ता॥ सकलवस्तुगळिगू मूल कारणभूतनाद दिव्यतेजोरूप नाद भगवन्नन एषयदल्लि अपारवाद आसॆयुळ्ळ श्री शतारियु रचिसिरुव अद्वितीयवाद सहस्र पद्यमालॆयॊळु ई दशकवन्नु बिडदॆ अनुसन्मान माडुववरु सत्यवागि वैकुण्णवन्नु (ऎन्दिगू बिडदॆ) आश्रयिसुवरष्टॆ (ई विषयदल्लि यावसन्नॆहवू इल्लवॆन्दु भाववु ) 
-(3-W-2011) 
-पूर्वानुभूतमुरवैरिगुणाभिवृद्ध तद्भाह्य सङ्गमरुचिस्तदलाभखिन्न सर्वानपि स्वसमदुःखिन एव भावा- नाह द्वितीयशतकस्य शठारा ॥ 
-128 
-द्वितीय दशक 
-( द्र- उ- ता र 11 ) 
-निद्रादिच्छेदकत्वादरतिजनतो जसङ्क्षॆभकत्वा- 
-दष्टु प्रेरकालविरणात्यार्शदैन्यादि कृत्यात्! चित्ताक्षेपाद्विसञ्ज्ञकरण, उपसन्तोषण वर्जनाभ्यां दृष्टा स्वादस्य कौरे क्षणवि-कादशादस्थ पत्वं जगद । द्वितीयशतकदल्लि 
-ई प्रथमदशकद सारांश) 
-इल्लि श्री शतारिमुनिवररु नायिकावस्थॆयम्पडॆदु नालै-आल् मुन्ताद पक्षिगळन्नू, समुद्र, वायु मेघ, चन्न, अन्नकार, कालुवॆ, दीप - ई वस्तुगळन्नू सम्बोधिसि तन्न हागॆ अव्रगळू भगव द्विरह सप्तवागिरबहुदॆन्दु भाविसि अनुशोचिसुत्त बहु शास्त्रियं पडॆदाग भगवन्ननु प्रत्यक्षनागलु इन्नु मेलॆ नीनु नन्नन्नु ऎन्दिगू बिडकूडदु ” ऎन्दु प्रार्थिसि - ई दशकपतनदिन्द परमपद प्राप्तियागुवुदॆन्दु फलवन्नू निरूपिसिरुत्तारॆ.
+ता॥ सकल-वस्तुगळिगू मूल-कारण-भूतनाद दिव्य-तेजो-रूपनाद [[भगवन्नन|भगवन्तन]] [[एषयदल्लि|विषयदल्लि]] अपारवाद आसॆयुळ्ळ [[श्री शतारियु|श्री-शठारियु]] रचिसिरुव अद्वितीयवाद सहस्र-पद्य-मालॆयॊळु ई दशकवन्नु बिडदॆ अनुसन्धान माडुववरु सत्यवागि [[वैकुण्णवन्नु|वैकुण्ठवन्नु]] (ऎन्दिगू बिडदॆ) आश्रयिसुवरष्टॆ (ई विषयदल्लि याव [[सन्नॆहवू|सन्देहवू]] इल्लवॆन्दु भाववु)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -294,5 +286,90 @@ Of one and all, shall surely enjoy for ever, Heavenly bliss.
 \(i\) It is only after the Lord came and joined the Āḻvār that He became God indeed, the Protector of oṇe and all, *without any exception*; again, the Lord became resplendent, only after His union with the Āḻvār.
 
 \(ii\) It is also noteworthy that, In this decad, the Āḻvār has come to be identified through his boundless love for the Lord; that is why he is referred to not as mere Kurukūr Caṭakōpaṉ but as Caṭakōpaṉ of insatiable God-love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who learned this decade will eternally live in paramapadham; this is certain”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says that the result of (learning) this decad is the attainment of paramapadham.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end – AzhwAr says “Those who learned this decad, instead of staying in samsAram (material realm) where everything that is visible is suffering in separation from bhagavAn, will enter paramapadham (spiritual realm) where everyone who is visible is blissfully living in union with bhagavAn”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sOrAdha – without leaving out even a single entity  
+epporutkum – for all entities  
+AdhiyAm – being the cause  
+sOdhikkE – one who is known by the term “paramjyOthi” \[supreme effulgence\]  
+ArAdha – insatiable  
+kAdhal – having affection  
+kurukUrch chatakOpan – nammAzhwAr  
+Or – unique  
+Ayiram – in thousand pAsurams,  
+sonna avaRRuL – among those which are spoken  
+ivai paththum – these 10 pAsurams (which are filled with great love)  
+sOrAr – ones who stick to (these pAsurams)  
+vaikundham – that paramapadham  
+thiNNana – certainly  
+vidAr kaNdIr – those who will never miss it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who stick to these ten pAsurams amongst the unique thousand pAsurams which are spoken by AzhwAr who has insatiable affection towards bhagavAn who is known as paramjyOthi and who is the cause of everything, will certainly never miss to reach paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sOrAdha epporutkum AdhiyAm sOdhikkE* – For descending upto AzhwAr and helping AzhwAr sustain himself, bhagavAn is highlighted as the Iswara (controller) of all and because of bonding with AzhwAr, he became radiant \[jyOthi\]. Before bonding with AzhwAr, his sarvESwarathvam (being the controller of all) seemed to have disappeared. If emperumAn fails AzhwAr, then his sarvESwarathvam will completely vanish. But, after bonding with AzhwAr to the full satisfaction of AzhwAr, he becomes controller of all.
+- *sOdhikkE* – Instead of considering the loss/gain as AzhwAr‘s, bhagavAn considers fulfilling AzhwAr’s desires as his own gain and not doing so is his own loss – so after AzhwAr’s desire was fulfilled, bhagavAn‘s form became radiant \[out of happiness\]. He became as explained in samkshEpa rAmAyaNam “… *kruthakruthya: …*” (After crowning vibhIshaNa as the king of lankA, srI rAma felt as one who has performed all his duties and one who was relieved from fever).
+- *ArAdha kAdhal* – It is explained in this decad – AzhwAr‘s great affection towards emperumAn, which makes him think that all the entities he sees are suffering in separation from emperumAn like he himself is going through.
+- *kAdhal kurukUrch chatakOpan* – AzhwAr is identified by his love/affection \[krishNa thrushNA thathvam\]. Only he himself can explain his nature.
+- *sonna* – He spoke thiruvAimozhi with this great love.
+- *avaRRuL ivai paththum* – if we compare this decad with the rest of thiruvAimozhi, this decad reveals AzhwAr‘s love fully (unlike other decads).
+- *ivai paththum sOrAr vidAr kaNdIr vaikundham* – those who suffered here for all entities which were seen that they are suffering in separation, will give up this place and reach paramapadham where every visible person is fully and joyfully engaging with bhagavAn and eternally be blissful there. By saying “*kaNdIr*“, AzhwAr is raising his hands and showing “see for yourself”.
+- *thiNNanavE* – this is most-certain; if we say something based on the matters/persons of this material realm, there is room for doubt, but when it is said based on bhagavAn‘s abilities/greatness, there is no doubt.
+
+From the first pAsuram, AzhwAr grieved for crane, ibis, sea, wind, cloud, moon, darkness, salt-pan, oil-lamp and became very week. At that time, emperumAn arrives there and AzhwAr says to him “Never leave me hereafter” and explains the result for those who learned this decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

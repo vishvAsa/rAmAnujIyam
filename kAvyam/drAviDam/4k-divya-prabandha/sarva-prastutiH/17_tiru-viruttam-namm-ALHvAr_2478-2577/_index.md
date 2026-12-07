@@ -2,7 +2,6 @@
 title = "+१७ तिरुविरुत्तम्-नम्माऴ्वर् २४७८-२५७७ पॊय् न्निन्ऱ"
 
 +++
-
 <details><summary>Anbil Srinivasan (en)</summary>
 
 *By Anbil Srinivasan (`sadagopan.org`, AV064, English).*
@@ -10141,6 +10140,27 @@ OUTOT........
 **
 </details>
 
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+iyaRpA
+
+thiruviruththam forms the fifth prabandham (divine composition) in the third thousand “iyaRpA” among the four thousand pAsurams of nAlAyira dhivya prabandham (divine compositions). This was composed by nammAzhwAr who was blessed by emperumAn with divine knowledge and devotion without any fault. This is the first prabandham of the four prabandhams composed by swAmy nammAzhwAr. It is the essence of rig vEdham (first among the four vEdhams, sacred texts, namely rig, yajur, sAma and atharvaNa). This is composed of one hundred pAsurams. periyavAchchAn piLLai has written the commentary for this divine composition. There have been others too who have written commentaries for this prabandham, including nampiLLai who had mercifully written Idu, special meanings mercifully given by azhagiya maNavALa jIyar, commentary written by parakAla jIyar. appiLLai (a disciple of maNavALa mAmunigaL) too has written explanatory notes for this prabandham. It is said that pUrvAchAryars (early preceptors) such as bhattar, had written commentary for this prabandham, but these are not available now.
+
+We will explore the meanings of this prabandham with the commentary of periya vAchchAn piLLai.
+
+---
+
+**vyAkhyAna pravESam**
+
+Having mercifully decided in his divine mind to write the vyAkhyAnam (commentary) for thiruviruththam, periyavAchchAn piLLai starts to describe the greatness of nammAzhwAr who has composed this prabandham.
+
+Some people call AzhwAr \[whenever the term AzhwAr alone is mentioned, it usually refers to nammAzhwAr\], as *mukthar* (one who had been liberated from samsAram (materialistic realm) and had attained SrIvaikuNtam). One follower of aruLALapperumAL emperumAnAr \[a disciple of bhagavadh SrI rAmAnujar\] would say that AzhwAr is a *mukthaprAyar* (one who is on par with mukthAthmAs and possibly living in SwEthadhwIpam (the land mass in which we live is called as jambudhwIpam; SwEthadhwIpam is another land mass, but in a different galaxy)). Some other people will say that emperumAn ordained someone there (in SrIvaikuNtam) to be born on earth. vangipuraththu nambi (a disciple of bhagavath SrI rAmAnujar) had said that emperumAn himself took the incarnation of nammAzhwAr. All these have been said in view of AzhwAr’s greatness.
+
+If AzhwAr had been one among the mukthars who had been sent by emperumAn, he would have waited thinking “We (it was normal during those times to address the self in plural instead of in singular number) have been ordained to come to this earth; once our goal has been reached, we will return to SrIvaikuNtam. Hence why should we make a fuss for this?” However, since AzhwAr kept calling out to emperumAn, just as he had mercifully said (a) in thiruviruththam pAsuram 1 “*inninRa nIrmai ini yAm uRamai*” (We do not want to put up with this nature of being born repeatedly in this samsAram) (b) thiruvAimozhi 6-9-9 “*pala nI kAttip paduppAyO*” (will you display many types of worldly pursuits to me so that I get attached to them, and perish in the bargain?) (c) thiruvAimozhi 2-6-8 “*mARi mARip pala piRappum piRandhu*” (being born repeatedly in various births) (d) thiruvAimozhi 7-1-10 “*mun paravai kadaindhu amudham koNda mUrththiyO*” (Are you the one who in an earlier time churned the ocean and gave nectar to the celestial entities and helped them?) it is clear that he was one among the samsAris, having been born here repeatedly and suffered. In a country without a king, a person on whom the elephant places the garland becomes the new king. In the same way, emperumAn searched and located a samsAri on whom he showered his grace.
+
+A question arises here. Could a person, who had been suffering for a long time in samsAram, change like this (gaining knowledge about matters related to emperumAn and becoming deeply devoted to him)? SrI vishNu purANam 5-6-28 says “*brindhAvanam bhagavathA krushNEnAklishta karmaNA* \| *SubhEna manasA dhyAtham gavAm vrudhdhim apIpsadha* \|\|” (brindhAvan, which was like a forest of thorns got a facelift due to the incarnation of krishNa who is capable of carrying out great deeds; cows became healthy due to his divine mind). SrI vishNu purANam 5-6-37 says “*uthpanna navachashbhAtyam*” (Fresh grass sprouted). Thus a forest of thorns became converted into a verdant land mass due to emperumAn. In the same way, AzhwAr too got changed due to emperumAn’s grace.
+</details>
+
 ## ००१ पॊय् न्निन्ऱ
 
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२४७८ - ०१</summary>
@@ -10219,11 +10239,9 @@ OUTOT........
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-pravesam/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 emperumAn shows to AzhwAr the greatness of his *svarUpam* (basic nature), *rUpam* (divine form), *guNam* (auspicious qualities) as well as his wealth of *nithya vibhUthi* (SrIvaikuNtam) and *leelA vibhUthi* (materialistic realm). AzhwAr realises the knowledge, activities and the way the nithyAthmAs (permanent dwellers of *nithya vibhUthi*) and *mukthAthmAs* (those who have reached *nithya vibhUthi* after being liberated from *leelA vibhUthi*) live there. He also thinks about his situation in samsAram which is the exact opposite of those who dwell in *nithya vibhUthi* and appeals to emperumAn to sever his connection with *prakruthi* (samsAram) which is a hurdle for his enjoying emperumAn.
 
@@ -10235,8 +10253,9 @@ Why is the AzhwAr projecting emperumAn’s followers in the forefront in many pA
 *inninRa nIrmai iniyAm uRAmai uyir aLippAn*  
 *enninRa yOniyumAyp piRandhAy imaiyOr thalaiva*  
 *meynninRu kEttaruLAy adiyEn seyyum viNNappamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *uyir* – all the created entities  
 *aLippAn* – to protect  
@@ -10263,12 +10282,14 @@ Why is the AzhwAr projecting emperumAn’s followers in the forefront in many pA
 *viNNappam* – appeal  
 *ninRu* – remaining firm  
 *kEttaruLAy* – please listen to, mercifully
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who incarnated in many births in order to protect all the creatures! Oh the lord of nithyasUris (permanent dwellers of SrIvaikuNtam)! We should be without these births which are the cause for our sorrow and which are with knowledge which is the opposite of truth (we should be without faulty knowledge), with wrongful deeds, physical forms which are full of impurity etc. You should stand firmly and hear my appeal to you from me, your servitor, for the sake of this.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **poy ninRa gyAnamum** – this term refers to the knowledge which considers that which is not self as the self, viz. considers body which is not the soul, as the soul. This is called as *anyathA gyAnam* (inaccurate or erroneous knowledge); it is erroneous knowledge because it is about *prakruthi* (primordial matter which is the raw material for all creations) and *prAkrutham* (those which are derived from *prakruthi*); instead of knowledge about true meanings, it is knowledge about untruths. SrI vishNu purANam 6-5-87 says “*thathgyAnam agyAnamanthOnyadhuktham*” (that by which we know emperumAn is knowledge; all the rest are only false knowledge). How can we say that whatever is seen by the eyes in *prakruthi* is false knowledge? It is not the way that *baudhdha* follower says as false or *mAyAvAdhi* (one who is a follower of *adhvaitham*) says as *thuchcham* (non-existing). The opinion is that whatever is seen in *prakruthi* is not like *AthmA* (soul). Just as it is said in SrI vishNu purANam 2-13-100 “*yaththu kAlAntharENApi nAnyasamgyAmupaithivai pariNAmAdhi sambhUthAn thadhvasthu nrupadhachchakim*” (that for which this world which keeps changing is present and that which does not change at all, though in the grip of time) *AthmA* does not change unlike the other objects. This remains the same all the time. Since the other objects keep changing constantly, AzhwAr refers to them as false knowledge. ***ninRa*** refers to the fact that these objects have been existing in this samsAram from time immemorial. ***gyAnamum*** – the state where one who sees *prakruthi*, which is insentient, as something great, leading to the state where self becomes equally insentient. The erroneous knowledge which results from such a state, including mistaking body for *AthmA*.
 
@@ -10276,12 +10297,7 @@ Oh one who incarnated in many births in order to protect all the creatures! Oh t
 
 **azhukkudambum** – the insentient *prakruthi* which is the cause for the above two mentioned characteristics. We can also consider this term to refer to the physical form which is misconstrued as AthmA (*ahankAram* or ego) and those which are considered as one’s own, even though they are not (*mamakAram* or possessiveness). Even mahAbhAratham could not state clearly the difference between *prakruthi* and *purusha* (body and AthmA) just as one cannot clearly separate hay from jackfruit with which it is stuck. However, AzhwAr, since he has been showered with faultless knowledge and devotion by emperumAn, differentiates between *prakruthi* and *purusha* through these three terms:
 
-1.  *poy ninRa gyAnam* – by terming prakruthi as false, the correctness
-    of AthmA has been established. 2.  *pollA ozhukku* – due to the connection with physical form, one
-    thinks “I am doing”; however, carrying out service to emperumAn is
-    always the basic nature of AthmA. 3.  *azhukkudambu* – if there is no connection between AthmA and the
-    physical form (which is the effect of prakruthi), AthmA is full of
-    true knowledge.
+1.  *poy ninRa gyAnam* – by terming prakruthi as false, the correctness of AthmA has been established. 2.  *pollA ozhukku* – due to the connection with physical form, one thinks “I am doing”; however, carrying out service to emperumAn is always the basic nature of AthmA. 3.  *azhukkudambu* – if there is no connection between AthmA and the physical form (which is the effect of prakruthi), AthmA is full of true knowledge.
 
 **inninRa nIrmai** – the nature which has got destabilised like this. ammangi ammAL would say that AzhwAr is explaining his position as well that of the people of the world through these words just like a person, who has been hurt badly, would display his blood stained clothes. swAmy ALavandhAr would say – just like the sages of dhaNdakAraNyam who had been hurt by demons would show their scars to SrI rAma, as mentioned in SrI rAmAyaNa AraNya kANdam SlOkam 6-16 “*Ehi paSya SarIrANi*” (look at our forms), AzhwAr is showing his AthmA which has been tortured by samsAram. *poy ninRa gyAnam . . . .* – just like a person who has injuries on his physical form would display them, AzhwAr says “look at this injury; look at this hurt”, displaying the injuries inflicted on his AthmA.
 
@@ -10320,6 +10336,7 @@ emperumAn is puzzled that someone, who is in samsAram, is making an appeal witho
 vyAkyAthA (commentator for this pAsuram) periyavAchchAn piLLai shows further that this pAsuram explains artha panchakam (five meanings) – svasvarUpam (nature of self, the jIvAthmA), parasvarUpam (nature of paramAthmA, emperumAn), upAya svarUpam (nature of means, the path which leads us to our goal), upEya svarUpam (nature of goal) and virOdhi svarUpam (nature of hurdle). The words *poyninRa gyAnam* and *inninRa nIrmai* explain the nature of hurdles. The words *enninRa yOniyumAyp piRandhAy* reveal the nature of means. The words *imaiyOr thalaivA* explain the nature of goal. The word *adiyEn* explains the nature of self. The words *seyym viNNappam* reveal that kainkaryam (to emperumAn) is the benefit that one gets on attaining the goal.
 
 We will take up the second pAsuram in the next article.
+</details>
 </details>
 </details>
 
@@ -10415,11 +10432,9 @@ May he prosper!”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-1/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr had called out to emperumAn as “*imaiyOr thalaivA*” (lord of nithyasUris), referring to emperumAn’s quality of supreme masculinity. He wanted to attain emperumAn immediately. Since that did not fructify, he assumed the pathos of a lady. Is it possible for a man to assume the mental make-up of a lady? SrI rAmAyaNa ayOdhyA kANdam SlOkam 3-79 says “*pumsAm dhrushti chiththApahAriNam*” (SrI rAma would steal the eyes and minds of men). Since that was possible, this also is possible. While it is possible, how is it that AzhwAr donned the role of a noble damsel instead of a normal lady? This is so because AzhwAr felt supremely happy when united with emperumAn, felt very dejected when separated from him and wanted to enjoy and perform service to emperumAn with all his faculties \[of mind, body and speech\]. While this is acceptable, how is it that he also assumed the conduct of the mother as well as friend of the damsel? Just as excess water during severe flood breaches river and flows into its tributaries and canals before reaching the ocean, since the matter which AzhwAr is experiencing (viz., emperumAn) is without any limit, his supreme affection makes it possible for him to don various roles (of the damsel, her friend and her mother).
 
@@ -10435,8 +10450,9 @@ Let us go through the pAsuram and its meanings.
 *azhunIr thuLumba alamaruginRana vAzhiyarO*  
 *muzhunIr mugilvaNNan kaNNan viNNAttavar mUdhuvarAm*  
 *thozhunIr adiyiNaikkE anbu sUttiya sUzhkuzhaRkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *muzhu* – replete  
 *nIr* – having imbibed water  
@@ -10465,12 +10481,14 @@ Let us go through the pAsuram and its meanings.
 *nIr* – tears  
 *thuLumba* – to be agitated  
 *alamaruginRana* – to be bewildered
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The divine feet of krishNa who is having the complexion of a cloud replete with water, are constantly worshipped by nithyasUris, who came ahead of all others. A girl with curly hair and whose eyes roam around here and there like fish in a beautiful, water-filled pond, offers her garland of love to such divine feet. Her eyes which have reddish lines, are shedding tears and are bewildered since she is separated from emperumAn. Let her condition, in which her love is blooming, remain forever.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **sezhunIrth thadaththuk kayal miLirndhAl oppa** – (her eyes) are like fish which keep moving from left to right and back to left, in a pond which has pure water. The greatness of what is being compared with is so high that the simile needs a correction. In other words, the fish will not equal her eyes in all ways; they could, to an extent be like her eyes. The eyes are having such greatness.
 
@@ -10491,8 +10509,7 @@ The divine feet of krishNa who is having the complexion of a cloud replete with 
 **adikkE anbu sUttiya** – wouldn’t the others, who have been won over by a person’s sheer simplicity, fall at the feet of that person! Why use the term *sUttiya* (to adorn)? It is similar to thiruvAimozhi 4-3-2 “*vAsagam sey mAlaiyE*”(garland strung with words).
 
 **sUzh kuzhaRkE** – locks which are curled; alternatively, locks which attract others and make them to follow.
-
-In the next article, we shall take up the 3^(rd) pAsuram.
+</details>
 </details>
 </details>
 
@@ -10588,11 +10605,9 @@ or will it return?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-2/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, unable to bear the pain of separation from emperumAn, the leading lady had assumed the pathos of her friend; she assumed the shyness typical of a girl and mentioned about her sorrows. Since she is sure that she can sustain herself only if she speaks to her friend, she asks her “My heart has gone behind him. Will it return or will it stay there itself?”
 
@@ -10602,8 +10617,9 @@ Let us go through the pAsuram and its meanings:
 *nizhaRpOlvanar kaNdu niRkungol meeLungol thaNNandhuzhAy*  
 *azhaRpOladum chakkaraththaNNal viNNOr thozhak kadavum*  
 *thazhaRpOl sinaththa appuLLin pOna thani nenjamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thaN* – being cool  
 *am* – being beautiful  
@@ -10633,12 +10649,14 @@ these three pirAttimArs,
 *kaNdu* – after seeing them  
 *niRkungol* – will it stay there itself?  
 *meeLungol* – will it return?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 One who dons the cool and beautiful divine thuLasi garland, one who has the *chakrAyudham* (weapon in the form of disc) which roasts enemies like fire, is worshipped by nithyasUris. garuda is conducted by such emperumAn and his anger is like fire. My mind went behind such garuda. After seeing nappinnaip pirAtti who has beautiful locks and who incarnated in the clan of cowherds, bhUmippirAtti and periya pirAtti, will my mind stay there itself or will it return to me?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kuzhaR kOvalar madappAvai** – cowherds with flutes. Just like brAhmaNas will carryout sandhyAvandanam (worshipping the conjunction of day and night) as their norm, this (playing of flutes) is typical of cowherds. Alternatively, this term would refer to nappinnaip pirAtti, who has beautiful locks and was obedient towards them.
 
@@ -10665,8 +10683,7 @@ periya pirAtti will condone the faults of those who attain her. SrI bhUmippirAtt
 **thani nenjam** – independent mind. Even when she tells it “Do not go behind emperumAn” it goes behind him and does not return.
 
 *svApadhEsam* (distinguished/internal meaning of the pAsuram): By referring to pirAttimArs and nithyasUris, she \[AzhwAr in feminine pathos\] affirms the superiority of emperumAn and says that affection towards SrIvaikuNtanAthan (the lord of SrIvaikuNtam) was created in her.
-
-In the next article, we will see the 4th pAsuram.
+</details>
 </details>
 </details>
 
@@ -10757,11 +10774,9 @@ who drank milk from the breast of the devil Putana?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-3/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Just as AzhwAr had addressed emperumAn in the first pAsuram as “*imaiyOr thalaivA*” (lord of nithyasUris), he had mentioned about how garudan, thuLasi and others, who reside in nithyavibhUthi, had troubled her (AzhwAr in feminine mood) further, so far. Wind joined them now. All these kindled memories of emperumAn more. Let us go through the pAsuram and its meanings:
 
@@ -10769,8 +10784,9 @@ Just as AzhwAr had addressed emperumAn in the first pAsuram as “*imaiyOr thala
 *ini nenjam inguk kavarvadhu yAm ilam nI naduvE*  
 *muni vanjap pEychchi mulai suvaiththAn mudi sUdu thuzhAyp*  
 *pani nanja mArudhamE emmadhAvi panippiyalvE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thani* – distinguished  
 *nenjam* – heart  
@@ -10805,12 +10821,14 @@ Just as AzhwAr had addressed emperumAn in the first pAsuram as “*imaiyOr thala
 *Avi* – prANan (life)  
 *panippu* – shivering  
 *iyalvE* – is it its nature? (is it correct?)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 garuda had already stolen my mind completely such that there is no connection between me and my mind. I do not have another mind with me so that his cool thuLasi garland could steal from me. Oh wind which is coming with coolness resulting from pervading through the thuLasi garland which adorns the beautiful crown of krishNa who had drunk milk from the bosom of demon pUthanA who was full of anger and deceit! When I am already struggling like this, is it proper for you to come in between and make me to shiver further?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thani nenjam** – AzhwAr had only his mind; but there are several entities such as garudan, thuLasi, wind etc who were attempting to steal it. Thus, the implication is that those who create hurdles are more in number.
 
@@ -10851,6 +10869,7 @@ How did she (AzhwAr in feminine mood) know that emperumAn had thuLasi on his cro
 *svApadhESam* (distinguished/internal meaning): Since AzhwAr had earlier enjoyed sarvESvaran through the faculty of his mind, all the materials which are connected with emperumAn are now reminding him about emperumAn. Since he is in separation from emperumAn, he is in distress and he is speaking about how the cool breeze is troubling the leading lady who is separated from her beloved.
 
 We will take up the 5th pAsuram in the next article.
+</details>
 </details>
 </details>
 
@@ -10937,11 +10956,9 @@ make a rule for the wind to blow so cold?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-4/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 All the materials in this world are present to remind us about emperumAn. But these thoughts are also hurtful. As said in chAndhOgya upanishath “*na cha punarAvarthathe*” (one does not return again), one can reach that land of no return only after getting rid of all the contractions to knowledge. It is only after reaching that place could one know about him and entities connected to him, fully. Wouldn’t those entities, which are connected to him, remind about him, only after that? How is it then that it was possible for AzhwAr to be reminded of these entities, even while he was living in this world? The knowledge which AzhwAr had, was not obtained due to his effort. That was granted to him by emperumAn through his causeless mercy. Since he was granted faultless knowledge and devotion by emperumAn, it was possible for him to attain the states of *parabhakthi* (knowledge about emperumAn), *paragyAnam* (inability to sustain self when separated from emperumAn) and *paramabhakthi* (attaining emperumAn) simultaneously, even while living here. Thus, the entities connected with emperumAn are capable of reminding him about emperumAn even when he is still here and they are capable of hurting him, too. This is the nature of his knowledge.
 
@@ -10951,8 +10968,9 @@ Let us go through the pAsuram and its meanings:
 panippiyalvellAm thavirndhu erivIsum andhaNNandhuzhAy  
 panippuyal sOrum thadangaNNi mAmaith thiRaththuk kolAm  
 panippuyal vaNNan sengOl orunAnRu thadAviyadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *panippu* – creating chillness  
 *iyalvAga udaiya* – having as its nature  
@@ -10979,12 +10997,14 @@ panippuyal vaNNan sengOl orunAnRu thadAviyadhE*
 *sengOl* – order  
 *oru nAnRu* – today  
 *thadAviyadhu* – became bent
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Making things cool is the nature of northerly wind. But even that wind, in this place and at this time, discarding its nature, is emitting fire everywhere. Why did the sceptre of sarvESvaran, who has the quality of a cool, rain-bearing cloud, bend like this? Was it to destroy the complexion of this lady, who desired his beautiful, cool thuLasi and who sheds tears like rain-bearing clouds?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **panippu iyalvAga udaiya thaN vAdai** – the northerly wind which has chillness alone as its basic nature.
 
@@ -11001,6 +11021,7 @@ Making things cool is the nature of northerly wind. But even that wind, in this 
 **oru nAnRu thadAviyadhE** – to attain her, his sceptre bent a little, today. The lady’s mother laments that it should not bend any further.
 
 *svApadhEsam* (distinguished meaning): While for all the people, in samsAram (materialistic realm), while outside entities (those which are not connected with emperumAn) are favourable, for AzhwAr who cannot sustain himself without emperumAn, even the entities which are close to emperumAn are creating trouble.
+</details>
 </details>
 </details>
 
@@ -11093,15 +11114,14 @@ Protect yourselves:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-1.  arrow which has an expansive edge – the expansive eyes of the
-    leading lady 2.  that which can be felt only after it pierces us – we can feel only
-    after the glance of the leading lady falls on us 3.  arrow together with the bow – expansive eyes together with the
-    eyebrows 4.  crooked arrow – the glance which hurts us in an indirect \[hidden\]
-    manner
+<details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**murindha silaigaLum** – the term *murindha* would refer to being curved. Since it is bent on its own, it cannot be said that it was bent for a particular person or that it was bent by a particular person. In other words, the implied meaning is that her glance is not meant for a few specific people. Instead of saying *ambugaLum silaigaLum*, addressing both in plural, why has it been said as *ambum silaigaLum*? Since *ambu* refers to eyes where the vision is singular \[two eyes are seeing the same entity\] and *silaigaL* refers to eyebrows and eyes together, it has been said this way. **pOgavittuk kadAyina koNdu** – she was thinking as to on whom she has to glance with her eyes. Since there was none in this world worth her glance, she controlled her glance within herself. The fact that AzhwAr did not open his divine eyes for a long time when he was in samsAram, has been brought out by this narration. **olgum valli idhEnum** – just as a creeper would be in anguish without a supporting pole for leaning onto, even though she is without her leading man to lend her support, her activity is like this. **asurar mangak kadAviya vEgap paRavaiyin pAgan**– the lord who conducts garuda who gains speed on looking at the armies of demons in order to annihilate them. If demons come to witness such a fight, even if they were not willing to fight with sarvESvaran, garudan will destroy them on his own. Through the term *paRavaiyin pAgan* he refers to the superior quality of emperumAn. **madhana sengOl nadAviya** – Just as emperumAn has rukmiNi pirAttiyAr (SrI mahAlakshmi), he treats AzhwAr too, who is like a creeper, as his dear consort. She herself (AzhwAr in feminine pathos) is here to carry out the orders of manmatha (cupid). The implied meaning is that AzhwAr conducts the devotion towards the lord of garuda. Instead of bewildering us with the arrows of cupid, she unites us with emperumAn and ends our miseries. **uyir kANmingaL gyAlaththuLLE** – thus, if you wish to be immersed in this samsAram, escape from her glance. *svApadhEsam* (distinguished meaning): If you wish to remain in this samsAram forever, worrying about your consort and children, do not go to AzhwAr thirunagari and see this AzhwAr who is sitting under a tamarind tree there. If AzhwAr sees you, he would aim the arrows of devotion, towards emperumAn, on you and make you lose your lives. In the next article, we will take up the 7th pAsuram. adiyEn krishNa rAmAnuja dhAsan archived in <https://divyaprabandham.koyil.org> pramEyam (goal) – [https://koyil.org](https://koyil.org/) pramANam (scriptures) – <http://granthams.koyil.org> pramAthA (preceptors) – <http://acharyas.koyil.org> SrIvaishNava education/kids portal – [http://pillai.koyil.org](https://pillai.koyil.org/)
+1.  arrow which has an expansive edge – the expansive eyes of the leading lady 2.  that which can be felt only after it pierces us – we can feel only after the glance of the leading lady falls on us 3.  arrow together with the bow – expansive eyes together with the eyebrows 4.  crooked arrow – the glance which hurts us in an indirect \[hidden\] manner
+
+**murindha silaigaLum** – the term *murindha* would refer to being curved. Since it is bent on its own, it cannot be said that it was bent for a particular person or that it was bent by a particular person. In other words, the implied meaning is that her glance is not meant for a few specific people. Instead of saying *ambugaLum silaigaLum*, addressing both in plural, why has it been said as *ambum silaigaLum*? Since *ambu* refers to eyes where the vision is singular \[two eyes are seeing the same entity\] and *silaigaL* refers to eyebrows and eyes together, it has been said this way. **pOgavittuk kadAyina koNdu** – she was thinking as to on whom she has to glance with her eyes. Since there was none in this world worth her glance, she controlled her glance within herself. The fact that AzhwAr did not open his divine eyes for a long time when he was in samsAram, has been brought out by this narration. **olgum valli idhEnum** – just as a creeper would be in anguish without a supporting pole for leaning onto, even though she is without her leading man to lend her support, her activity is like this. **asurar mangak kadAviya vEgap paRavaiyin pAgan**– the lord who conducts garuda who gains speed on looking at the armies of demons in order to annihilate them. If demons come to witness such a fight, even if they were not willing to fight with sarvESvaran, garudan will destroy them on his own. Through the term *paRavaiyin pAgan* he refers to the superior quality of emperumAn. **madhana sengOl nadAviya** – Just as emperumAn has rukmiNi pirAttiyAr (SrI mahAlakshmi), he treats AzhwAr too, who is like a creeper, as his dear consort. She herself (AzhwAr in feminine pathos) is here to carry out the orders of manmatha (cupid). The implied meaning is that AzhwAr conducts the devotion towards the lord of garuda. Instead of bewildering us with the arrows of cupid, she unites us with emperumAn and ends our miseries. **uyir kANmingaL gyAlaththuLLE** – thus, if you wish to be immersed in this samsAram, escape from her glance. *svApadhEsam* (distinguished meaning): If you wish to remain in this samsAram forever, worrying about your consort and children, do not go to AzhwAr thirunagari and see this AzhwAr who is sitting under a tamarind tree there. If AzhwAr sees you, he would aim the arrows of devotion, towards emperumAn, on you and make you lose your lives. In the next article, we will take up the 7th pAsuram. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
+</details>
 </details>
 </details>
 
@@ -11186,11 +11206,9 @@ I don’t know: I have done bad karma:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-6/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The leading man had told the leading lady that he will return once the monsoon starts. Since he did not return, though monsoon had set in, the lady starts feeling sorrowful. The lady’s friend, to console the lady who suffers after seeing the change of season and in order to make her sustain herself in separation, tells the lady “this is not the season that he had said that he would come by”, thus bewildering the lady into believing that it is not the monsoon time. She tells the lady that these are not clouds in the sky but they are dark coloured bulls which, due to the enmity between them, have risen to the sky since there isn’t sufficient space on the ground for them to fight with each other. The friend denies arrival of monsoon just as those \[bhaudhdhas\] who deny existence of world by saying that the world which we see with our eyes does not exist. They will say that neither the world nor emperumAn exists. However, the friend says that though monsoon has not arrived, emperumAn exists, as does the world. Is it appropriate to tell a lie like this \[denying that monsoon has arrived\]? If she had not said this, the leading lady may not live due to separation from her leading man. If she does not live, emperumAn (the leading man) too would not live and with him, the entire wealth \[of both spiritual realm and materialistic realm\] would become nonexistent.
 
@@ -11200,8 +11218,9 @@ Let us go through the pAsuram and its meanings:
 neela vallERu poRA ninRa vAnam idhu thirumAL  
 kOlam sumandhu pirindhAr kodumai kuzhaRu thaN pUm  
 kAlam kolO aRiyEn vinaiyAttiyEn kANginRavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *idhu* – this  
 *neelam* – darkening  
@@ -11228,13 +11247,15 @@ kAlam kolO aRiyEn vinaiyAttiyEn kANginRavE*
 *thaN* – cool  
 *pU* – beautiful  
 *kAlangolO* – is it the (rainy) season  
-*aRiyEn* – I am not sure****
+*aRiyEn* – I am not sure
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 (Looking at the monsoon clouds) Are these the skies which appear like bulls which are raring to fight with each other with anger, such that the world trembles, letting out the water from their bodies and scratching the ground with their hoofs? (Or) Are these the cool, beautiful clouds during rainy season which have taken the bluish divine complexion of sarvESvaran, who is the consort of pirAtti, revealing his cruelty due to separation? I, having lot of sins, am unable to know this (she says that looking at the leading lady’s sorrowful state is due to her sins)
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **gyAlam panippach cheRuththu** – the leading lady tells her friend “You could see the entire world trembling on account of the chilly wind and rain, blasting here”. The friend tells the lady “It is not like that. This isn’t the rainy season at all. The world is trembling on seeing two bulls which are fighting with each other fiercely”
 
@@ -11255,8 +11276,7 @@ kAlam kolO aRiyEn vinaiyAttiyEn kANginRavE*
 **vinaiyAttiyEn kANginRavE** – what is the reason for this situation? It cannot be said that he is the type who gives up on those who desire him or those who he desires; it cannot be said that the leading lady is not desiring him; it cannot be said that this is not the time for him to come; and it cannot be said that she will not attain him. What else can be the reason? Only reason is that it is because of my (the friend’s) sins; *math pApamEva nimiththam*. In other words, the friend says “Seeing this sorrowful condition of my leading lady is only due to my sin”.
 
 *swApadhEsam* (distinguished meaning): Looking at the sorrowful condition of AzhwAr in separation from emperumAn, it becomes pertinent on the part of SrIvaishNavas to sustain him even if they have to tell lies that something doesn’t exist \[in this case, saying that the monsoon season has not arrived\].
-
-In the next article, we will take up the 8th pAsuram.
+</details>
 </details>
 </details>
 
@@ -11340,11 +11360,9 @@ to earn wealth, and it seems certain he will go:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-7/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, the friend comforted the leading lady with different types of reasoning. The leading man then came there and spoke to the lady. The friend, looking at his actions, feels that they were not natural. She doubts whether these are pretences by the man in order to separate again from the lady.
 
@@ -11354,8 +11372,9 @@ Let us go through the pAsuram and its meanings:
 pANkunRa nAdar payilginRana idhellAm aRindhOm  
 mANkunRam Endhi thaN mAmalai vEngadaththumbar nambum  
 sENkunRam senRu poruL padaippAn kaRRa thiNNanavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *innAL* – at the present moment  
 *kANginRanagaLum* – activities (of yours) which are seen  
@@ -11381,12 +11400,14 @@ sENkunRam senRu poruL padaippAn kaRRa thiNNanavE*
 *kaRRa* – taking efforts  
 *thiNNanavu* – deceitful  
 *aRindhOm* – we have come to know
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 If we analyse the activities carried out and words spoken of, by the lord of the place with mountains, they appear to be feigned. What is the purpose of doing all these? It appears that he wants to reach the cool, huge hills of thiruvEngadam, which belongs to krishNa who had lifted the distinguished gOvardhana hill, and which is apt to be attained by nithyasUris too. It appears that he is doing all these activities since he wants to remain on that hill and earn materials.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kANginRana** – even as he is standing, he would suddenly bend and hold on to the feet; he would feign as if he is prostrating.
 
@@ -11419,8 +11440,7 @@ If we analyse the activities carried out and words spoken of, by the lord of the
 **kaRRa** – these pretences were not seen in you earlier. From which teacher did you learn these?
 
 **thiNNanavE** – from where did this harshness come in you, superseding the earlier softness?
-
-In the next article, we will take up the 9^(th) pAsuram.
+</details>
 </details>
 </details>
 
@@ -11512,11 +11532,9 @@ as lovely as a precious flourishing creeper?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-8/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The leading lady tells the leading man “You are determined to leave me and go to thirumalai”. He tells her “I did not think that way. Did you not think of going there?” Further he tells her “After reaching the stage of being together with the followers of emperumAn, is it not you (AzhwAr) who is thinking of being together with emperumAn? We have understood that you have not realised your greatness. You may not have understood about us. Would we too be like that?” An incident is cited here. Once emperumAnAr (bhagavadh rAmAnujar) had decided to go to thiruvEngadam and mentioned this to his disciples. piLLai uRangAvallidhAsar immediately went to his house. Seeing this, emperumAnAr sent a SrIvaidhNavar to see what was happening there. He returned and told emperumAnAr “He is reciting the pAsuram ‘kANginRanagaLum’ with tears in his eyes”. Immediately emperumAnAr told him “Shouldn’t you have reminded him about the pAsuram ‘vaN pU maNivalli yArE piribavardhAm’ and consoled him?”
 
@@ -11526,8 +11544,9 @@ Let us go through the pAsuram and its meanings.
 *vaNpU maNivalli yArE piribavar thAm ivaiyO*  
 *kaNpUngamalam karum sudar Adi veNmuththarumbi*  
 *vaNpUnguvaLai madamAn vizhikkinRa mAyidhazhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thiN* – being firm  
 *pU* – being beautiful  
@@ -11555,12 +11574,14 @@ Let us go through the pAsuram and its meanings.
 *kaNNO* – eyes!  
 *ArE* – who  
 *piribavardhAm* – will separate (from you who are like this)?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who is like a beautiful creeper and who is full of enjoyment similar to the *paramapadham* (SrivaikuNtam) of sarvESvaran who is wealthy and has the divine disc which is firm, beautiful, fiery and sharp which are fitting together! Are your eyes, mere eyes? No! They are like lotus flower, like the beautiful water-lily, emitting a bluish splendour. Whitish pearl like tear drops are welling up in those eyes. Your eyelids are like tender mango leaves. Who will separate from you who are opening eyes slowly, like an obedient doe?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thiNpU** – the nature of divine disc is that it will not step back when it comes to annihilating the enemies of emperumAn’s followers. The term *thiN* refers to firmness while *pU* refers to gentleness. In other words, divine disc is firm when it is a weapon and gentle when it is an ornament.
 
@@ -11597,8 +11618,7 @@ Oh one who is like a beautiful creeper and who is full of enjoyment similar to t
 **mA idhazhE** – the word *mA* could refer to either black or reddish colour. If it refers to being black, it would apply to the black eyes while if it refers to being red, it would apply to the reddish lips.
 
 *svApadhESam* – even when he is together with SrIvaishNavas, AzhwAr is sorrowful anticipating that they would separate from him and go away and wonders as to what will happen should they separate from him. This pAsuram is the result of their mocking at him because of his doubts.
-
-In the next article, we will consider the 10th pAsuram
+</details>
 </details>
 </details>
 
@@ -11682,11 +11702,9 @@ Tell me, I have done bad karma:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-%209/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram comes under the classification of *madhiyudan paduththal* in thamizh literature. This signifies that the leading man, who had separated the previous day, returns the next day and expresses his desire to the leading lady and her friends when they are guarding the paddy fields (from birds). The opinion is that he expresses his feelings to the friends and, bewildering them, tells them to inform his desire to the leading lady.
 
@@ -11696,8 +11714,9 @@ Let us look at the pAsuram and its meanings:
 *nOyO uraikkilum kEtkinRileer uraiyIr numadhu*  
 *vAyO adhu anRi valvinaiyEnum kiLiyum eLgum*  
 *AyO adum thoNdaiyO aRaiyO idhu aRivaridhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mAyOn* – belonging to thiruvEngadamudaiyAn (lord of thiruvEngadam), the one with amazing activities  
 *vadathiruvEngadanAda* – those who are dwellers of thirumalai which is on the northern side  
@@ -11719,12 +11738,14 @@ Let us look at the pAsuram and its meanings:
 *uraiyIr* – please tell the reason for this disease  
 *aRivaridhu* – unable to ascertain  
 The term *aRaiyO* refers to a battle cry.
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh women who are like the creeper plant and who are dwelling in thiruvEngadam hills which are to the northern side and for which thiruvEngadamudaiyAn, who has amazing activities, is the lord! You are not aware, on your own, of my disease of separation and are not listening to me when I reveal it to you. You should tell me as to what is troubling me. Is it your talk which is troubling me? Or am I, having lot of sins, the reason for this? Or is it the sound “AyO” which you make to drive away the parrots which are sitting on the trees? Or is it your lips which are reddish like the fruit?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **mAyOn** – one who has amazing activities. Why is he \[AzhwAr\] talking about amazing activities here? While emperumAn has *paramapadham* (SrIvaikuNtam) which is beyond one’s words and mind, he left that and took residence atop thiruvEngadam hills, as said in nAnmugam thiruvandhAdhi pAsuram 47 “*gAnamum vAnaramum vEdum udai vEngadam*” (thiruvEngadam which has forests, monkeys and hunter-tribe people). This simplicity, even when he is so supreme, is the reason which makes AzhwAr to address him as one with amazing activities.
 
@@ -11755,6 +11776,7 @@ Oh women who are like the creeper plant and who are dwelling in thiruvEngadam hi
 *svApadhEsam* (distinguished meaning) – SrIvaishNavas were engaged with the qualities of AzhwAr’s AthmA (soul) as well as his *dhEham* (physical form) such as his pAsurams, his splendour etc, without making any distinction among them.
 
 We will take up the 11th pAsuram in the next article.
+</details>
 </details>
 </details>
 
@@ -11845,11 +11867,9 @@ and disappearing before me, making me suffer:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-10/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The leading lady was united with the leading man in total happiness, not knowing anything about separation. A person came and told the leading man about earning wealth in a different place. On hearing this, the leading lady thought “While I was thinking that we could be together like this for a long time, he is thinking of separating from me” and was distressed. Seeing this, the leading man was amazed, thinking “Even when I had not told her anything about leaving her, she is so distressed”
 
@@ -11859,8 +11879,9 @@ Let us go through the pAsuram and its meanings.
 periyana kAdham porutkO pirivena gyAlam eydhaRku  
 uriyana oN muththum paim ponnum Endhi OrO kudangai  
 periyana keNdaikkulam ivaiyO vandhu pErginRavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kaNNan* – krishNa’s  
 *viN aNaiyAy* – Oh one who is most enjoyable like paramapadham (SrIvaikuNtam)  
@@ -11891,12 +11912,14 @@ periyana keNdaikkulam ivaiyO vandhu pErginRavE*
 *inRu* – now  
 *kANginRana* – what we see  
 *ariyana* – are rare
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who gives happiness similar to krishNa’s paramapadham (SrIvaikuNtam)! I had merely said that it is normal for the head of a family to travel afar for earning wealth, but had not left you. On hearing this, your eyes which are capable of keeping the world under their control, which are as large as the palm of one’s hand, which are like the carp fish, are shedding tears of pearl and fresh gold with distinguished colour. How amazing is this! What I see here is very much a rarity.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **ariyana** – even as we (the leading man says of himself and the lady) were together, why is she in such a tearful condition, wonders the leading man. He says that he had not seen this condition when they were together or when they were separated \[in earlier times\].
 
@@ -11933,6 +11956,7 @@ Oh one who gives happiness similar to krishNa’s paramapadham (SrIvaikuNtam)! I
 **vandhu pErginRavE** – they are being spoken of as animate objects.
 
 *svApadhESam* (distinguished meaning): AzhwAr wanted to be together with SrIvaishNavas all the time. He expressed his feelings in this pAsuram as though they would separate from him and go on their own.
+</details>
 </details>
 </details>
 
@@ -12027,11 +12051,9 @@ because his good heart loves me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-11/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In several pAsurams so far, AzhwAr had considered SrIvaishNavas as the leading man and composed the pAsurams. In this pAsuram, he is considering emperumAn as the leading man. It is natural for union with emperumAn to end with union with SrIvaishNavas as also for union with SrIvaishNavas to end with union with emperumAn. In the pAsurams before the 6^(th) pAsuram of *thadAviya ambum*, he had mentioned about his distress on account of separating from emperumAn and from the 6^(th) pAsuram *thadAviya ambum* till the 11th pAsuram he mentioned about his distress due to his doubt that the SrIvaishNavas will separate from him. In this pAsuram, separation from emperumAn is causing him distress.
 
@@ -12041,8 +12063,9 @@ Let us go through the pAsuram and its meanings:
 UrginRadhu kangul UzhigaLE idhellAm inavE  
 IrginRa chakkaraththu emperumAn kaNNan thaNNandhuzhAy  
 sArignRa nannenjinAr thandhu pOna thani vaLamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *IrginR*a – splitting (me) with (his) beauty  
 *chakkaraththu* – having the divine disc  
@@ -12069,12 +12092,14 @@ What is it?
 *UzhigaLE* – grew like unending time  
 *idhellAm* – all these sickness etc  
 *inavE* – became hindrance
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 krishNa is holding the beautiful divine disc and is splitting me with his beauty. My mind desired such krishNa’s cool and beautiful thuLasi garland, and left me, following thuLasi. Due to this, it made my beautiful complexion to change. Sickness due to love is spreading throughout my form. Nights lengthened to unending *yugas* (long periods of time). Entities such as breeze etc became hindrances for me.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **pErginRadhu maNimAmai** – the complexion in my distinguished form is changing. Just as it has been mentioned in the 5^(th) pAsuram of thiruviruththam *mAmai thiRaththukkolAm*, the complexion of the form which he \[emperumAn\] desired is receding. My complexion is getting destroyed as I keep seeing him. *maNi mAmai* refers to beautiful complexion. Is it proper for one to praise one’s own complexion? Since he \[emperumAn\] praises her form saying “Oh the complexion! Oh the beauty!” there is nothing wrong in her praising it herself. Since she exists for his sake rather than for her sake, it is not improper in her praising something which is pleasing to him.
 
@@ -12099,6 +12124,7 @@ krishNa is holding the beautiful divine disc and is splitting me with his beauty
 **thandhu pOna thani vaLamE** – the loss of complexion is the wealth which emperumAn left for him.
 
 *svApadhESam* (distinguished meaning) for the pAsuram: AzhwAr is mercifully mentioning through the words of the leading lady, her inability to suffer separation from her leading man, since her heart has got fully engaged with him, as a result of which how she decayed being unable to bear the separation.
+</details>
 </details>
 </details>
 
@@ -12190,11 +12216,9 @@ Who will protect me? The night grows like an eon:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-12/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Daylight, which gives some comfort, has gone and night time, which creates sorrow, has arrived. Entities such as cool wind have joined hands with night time to increase the sorrow. The person, who could save her from these entities, has not arrived yet. Hence the leading lady says that she will perish. During daytime, since the sensory organs can engage with various entities, it was possible to forget the separation from her beloved and survive. In the night time, however, since all entities subside, the sensory organs impel the mind to engage with the entity which has got separated (the leading man) and since it is the time for uniting, it becomes all the more difficult to survive.
 
@@ -12204,8 +12228,9 @@ Let us go through the pAsuram and its meanings.
 panivaLar sengOl iruL vIRRirundhadhu pAr muzhudhum  
 thunivaLar kAdhal thuzhAyaith thuzhAvu thaN vAdai thadindhu  
 ini vaLai kAppavar Ar enai UzhigaL IrvanavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thani* – unique  
 *vaLar* – growing  
@@ -12236,12 +12261,14 @@ vaLai* – bangles
 *enai* – me  
 *UzhigaL* – (these nights) like eons  
 *IrvanavE* – are splitting
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sUriyan (sUrya), who is the lord of heat and who is unique, is ruling the world with his effulgence which is forever growing. Darkness, which has increasing levels of chillness, spread throughout this world in such a way that sun’s rule ended. Who can stop the northerly breeze which comes with the fragrance of thuLasi from my lord, which is the reason for exasperating my sorrow to a great extent? Who can protect and stop the bangles from slipping from my hands? These nights, which seem to extend to eons, are splitting me.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thanivaLar sengOl nadAvu** – sUriyan, on his own, without the help of any secondary entity, emits an effulgence during day which is far greater than the combined light emitted by moon and thousands of stars in the night. Unlike darkness which makes sUriyan to set before letting out its dominance, sUriyan is splendorous without making anything else to disappear, through his radiance. Even when the moon and stars are there during daytime, sUriyan puts their brightness to shade through his radiance. Is there an event when something had shone even when his enemies were around? krishNa did that when dhuryOdhana et al were present, as brought out by the term *kurUnprachchAdhayanaSriyA*.
 
@@ -12262,6 +12289,7 @@ sUriyan (sUrya), who is the lord of heat and who is unique, is ruling the world 
 **inivaLai kAppavar Ar** – is it possible for her to unite with her beloved, so that her bangles could be protected from the chill wind by destroying the wind?
 
 **enai UzhigaL IrvanavE** – the nights which are like this, appear to be stretching to several eons. This implies that the world is not congruent with AzhwAr.
+</details>
 </details>
 </details>
 
@@ -12351,11 +12379,9 @@ of the shining dark-colored god:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-13/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram comes under the classification of *nalam pArAttu*. In other words, the leading man praises the qualities of the leading lady. Here, the leading man, bewildered by the beauty of the leading lady’s eyes, describes their beauty in several ways.
 
@@ -12365,8 +12391,9 @@ Let us go through the pAsuram and its meanings:
 pErvanavO alla dheyva nal vEL kaNai pEroLiyE  
 sOrvana neelach chudar vidumEniyammAn visumbUr  
 thErvana dheyvam annIrakaNNO ichchezhum kayalE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *Irvana* – splitting  
 *vElum* – as the weapon spear  
@@ -12397,16 +12424,18 @@ thErvana dheyvam annIrakaNNO ichchezhum kayalE*
 *sezhum* – well rounded  
 *kayal* – fish  
 *kaNNO* – eyes?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Her eyes are like the sharp spear as well as like beautiful fish. They are pouncing on my life as if they wish to take it under their control. These eyes emit an effulgence similar to the one emitted by the arrows of the beautiful *manmatha* who looks divine. Moreover, these eyes are searching for nithyasUris who are in SrIvaikuNtam which is the abode of sarvESvaran who has a dark bluish form, emitting splendour. Are these, which appear like well grown-up fish, your eyes?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **IrvanevElum anjElum** – there are two interpretations to this term – one is taken as *IrvanavElum anjElum* and the other is taken splitting the two words as *Irvana vElum* and *am sElum*. In the first interpretation, the meaning is – *manmatha*’s arrows will break all the creatures in this world. They enter the creatures through the five senses. Her two eyes create the same impact which the arrows of *manmatha* create through the five senses. In the second interpretation, the meaning is – just as the spear will pierce enemies, her beautiful eyes which are like fish, will pierce the lives of people. Thus, two interpretations namely *vaidhakdhyam* and *maukdhyam* were described here. *maukdhyam* refers to *saundharyam* (overall beauty). This beauty was explained through the term *am sEl* (beautiful fish). Just as a spear will destroy an enemy without changing its form, her eyes will pounce on the person standing opposite them, without undergoing any change in themselves. Through the term *IrvanavElum* the commentator described in a distinguished manner, the entity which created an effect and he also described the effect.
 
-**uyirmEl miLirndhu *–*** here, he describes the entity which is affected \[by the eyes\]. Even though her eyes pounced on the leading man like a spear, they did not create any injury on the body, unlike the spear. Thus her eyes, instead of hurting the body, which has being destroyed as its nature, desires to pierce the life, which has been termed in [SrI bhagavath gIthA 2-24](http://githa.koyil.org/index.php/2-24/) as *achchEdhyOyam* (incapable of being split); in other words, it attempts to destroy life which is indestructible.
+**uyirmEl miLirndhu *–*** here, he describes the entity which is affected \[by the eyes\]. Even though her eyes pounced on the leading man like a spear, they did not create any injury on the body, unlike the spear. Thus her eyes, instead of hurting the body, which has being destroyed as its nature, desires to pierce the life, which has been termed in SrI bhagavath gIthA 2-24 as *achchEdhyOyam* (incapable of being split); in other words, it attempts to destroy life which is indestructible.
 
 **miLirndhu** – just as the spear thrown at an enemy pierces him and stays there, her eyes also pierce the life and stay there.
 
@@ -12427,6 +12456,7 @@ Her eyes are like the sharp spear as well as like beautiful fish. They are pounc
 **dheyvam annIra** – these eyes are unlike what we see in this samsAram; they are *aprAkrutham* (beyond primordial matter). The word *annIra* refers to such distinction in her eyes. They are like that, being *aprAkrutham*.
 
 **kaNNO ichchezhum kayalE** – makes one wonder initially whether they are eyes, but subsequently ascertain that they are fish only.
+</details>
 </details>
 </details>
 
@@ -12511,11 +12541,9 @@ every day for a long time we have guarded the millet field:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-14/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 When the leading man had separated from the leading lady earlier, he had hinted that he would come again, after sometime, and meet her. Once that time has arrived, he comes to the field to meet his beloved. On seeing that she is with her friends and not alone, he is perplexed. He tells them “I have come looking for an elephant” in order not to reveal his intention in coming there. The lady’s friends tell him “You had said that you were leaving in order to earn wealth. You are now saying that you have come to find an elephant. You are also hinting that you are suffering due to separation from our friend. However, we do not see any connection among these three”. There are two interpretations for talking about elephant, as given by the commentator, periyavAchchAn piLLai – to imply the first meaning, he said that the leading man is a warrior. In other words, he said that he goes for hunting elephants. Secondly he said that he had come looking for an elephant. To imply the second meaning, the commentator says that he has come looking for an elephant which has lost its female elephant. He implies that just as a male elephant wanders here and there, in exultation, after losing its mate, the leading man too is wandering in order to overcome the anxiety of separating from his leading lady.
 
@@ -12525,8 +12553,9 @@ Let us go through the pAsuram and its meanings:
 ayalOr aRiyilum Idhenna vArththai kadal kavarndha  
 puyalOdu ulAngoNdalvaNNan punavEngadaththemmodum  
 payalOvileer kollai kAkkinRa nALum palapalavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *numa* – your  
 *kaNgaL* – eyes  
@@ -12553,12 +12582,14 @@ payalOvileer kollai kAkkinRa nALum palapalavE*
 *kAkkinRa* – those who are protecting  
 *emmodum* – with us  
 *payalO ileer* – you have not become familiar
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The leading man complimented the leading lady about her eyes. Seeing this, the leading lady and her friends queried him “You came looking for an elephant, but you are talking about our eyes. If others hear these words, what will they think of this? We are residing in the hills of thiruvEngadamudaiyAn who has the complexion of cloud which has imbibed all the water from the ocean and is roaming. We are protecting the fields which are in this place, for a long time. We do not know as to who you are”
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kayalO numa kangaL** – the leading man had come to the field in order to talk to his leading lady about an elephant which had come there. However, he had not expected her to be with her friends there. Becoming perplexed on seeing them, he asks the leading lady “Are your eyes fish?” like a person closing his mouth while eating. The commentator cites an example to show how the leading man will forget about the elephant on seeing the eyes. chAndhOgya upanishath 8-12-9 says *nOpajanam smaran idham SarIram* – mukthAthmAs (those who are liberated from samsAram and are leaving for SrIvaikuNtam) will not think of samsAram. He \[the leading man\] stood as if he had forgotten about himself and the matter which he wanted to talk about (since he asked whether her eyes are fish, the opinion here is that he forgot about himself; matter related to emperumAn is such that it will not allow anything else to be thought of; matter related to followers of emperumAn will also act in a similar way). chAndhOgya upanishath 7-23-1 says “*yathra nAnyath paSyathi nAnyath SruNOthi nAnyath vijAnAthi sa bhUmA*” (that, which when seen will not require others to be seen, which when heard will not require other things to be heard, which when known will not require other things to be known, is supreme). This is because of the fact that matter related to *brahmam* (supreme entity) is superior to everything else. Is it apt to equate eyes with fish? Why can’t the eyes be compared to the eyes of a deer? This is because the eyes \[of the leading lady\] keep darting, like fish. Why should they \[the eyes\] be referred to in plural? Just as emperumAn has thousands of friends, the leading lady too has thousands of friends. They may be with her, but will their eyes too be similar to hers? The commentator quotes from muNdaka upanishath 2-1-9 “*niranjana: paramam sAmyam upaithi*” (they too attain the same state of being without any fault). Just as he forgot about himself, he forgot about those he saw. He did not seem to know beyond what he saw.
 
@@ -12579,6 +12610,7 @@ The leading man complimented the leading lady about her eyes. Seeing this, the l
 **kollai kAkkinRa nALum palapalavE** – Are we looking at the fields? Are we not looking at you? She says that they had been looking for such a long time that the crop has become mature, ready for harvesting; she is fearful that they may not be allowed to come to the field anymore by their parents. We had been waiting for you, all along. Did you come now, to manifest your sorrow in separation? She implies that though they had been waiting for him, only now it has dawned on him. Just as you came here with the excuse of going for hunting elephant, we had come here with the excuse of looking after the fields. We are now returning home, since we had done enough of looking after the fields. Just as we had been protecting the fields all along, you may now protect the field, after we leave. Since we are leaving now, did you come as a protector for us, on our way back home? Or else, did you think that we are on our own and hence you failed to show up all along, in order not to accept us?
 
 *svApadhESam* (distinguished meaning): AzhwAr had told the SrIvaishNavas “We would like to instruct you about matters related to emperumAn; hence please come soon” However, the SrivaishNavas arrived, after a delay. AzhwAr tells them “What is the purpose in coming now? He \[emperumAn\] has granted us SrIvaikuNtam. You have come this late!”
+</details>
 </details>
 </details>
 
@@ -12663,11 +12695,9 @@ This darkness gives me much pain:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-15)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The leading man separated from his lady after being united with her for a long time. As a result of this, the sorrow due to separation became severe. This pAsuram could be considered as the leading lady telling her friend or as the friend telling the leading lady.
 
@@ -12677,8 +12707,9 @@ Let us go through the pAsuram and its meanings.
 palapala kURitta kURAyidum kaNNan viNNaNaiyAy  
 palapala nALanbar kUdilum nIngilum yAm melidhum  
 pala pala sUzhal udaiththu amma vAzhi ippAyirulE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kaNNan* – krishNa’s  
 *viNNaNaiyAy* – one who is enjoyable like paramapadham  
@@ -12707,12 +12738,14 @@ pala pala sUzhal udaiththu amma vAzhi ippAyirulE*
 *udaiththu* – has  
 *vAzhi* – let it live long  
 (this is termed as *nindhAsthuthi* – abusing, as if being praising)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who is enjoyable like krishNa’s paramapadham! Even if one were united with an affectionate beloved person for a long time, that time would appear as fleeting as breaking down a *nAzhigai* (24 minutes) into infinitesimal parts. It would end that fast. However, if the same man leaves even for a brief time, even an infinitesimal portion of a broken down *nAzhigai* would appear to be as long lasting as many kalpams. I have been in such a sorrowful state, for a long time. This night, which brought my situation to this level, is full of deceitful acts. Let this darkness live forever.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **palapala UzhigaLAyidum** – After being together for a long time, if one were to separate for a short time, even that short span of time appears like eons.
 
@@ -12731,6 +12764,7 @@ Oh one who is enjoyable like krishNa’s paramapadham! Even if one were united w
 **vAzhi** – if this is considered as having been spoken of by the leading lady, this implies that she is paying backhanded compliment just like telling her brothers who had taken her possessions “Oh my brothers! May you live up to the age of hundred”; if it is considered as having been told by the lady’s friend, this would imply that the friend genuinely wishes her to get out of her troubles.
 
 *svApadhESam* (distinguished meaning): this pAsuram conveys the unwillingness of AzhwAr to stay in samsAram (materialistic world)
+</details>
 </details>
 </details>
 
@@ -12821,11 +12855,9 @@ Do not erase the tracks of the wheels of the chariot on which my beloved rides:�
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-16/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 After being united with the leading lady for some time, the leading man thought that the people of the town may talk ill of them and hence decided to leave her and go, for some time. If she saw him going, she would not bear it; hence he leaves on his chariot in the night, unknown to her as well as to the people of the town. SrI rAma left ayOdhyA in the night \[for spending fourteen years in exile\] since he knew that the people would not be able to tolerate his separation if they saw him going. Lest they find out the route by which he had gone, he ensured that there were no marks of his chariot in the pathway. Unlike that, the leading man here did not remove the chariot marks. Looking at those marks, the leading lady consoled herself. At that time, ocean, with its waves, set out to destroy the marks. Immediately, she surrenders to the ocean. Is it proper to surrender to an insentient entity such as the ocean? Just as SrI rAma had done, as mentioned in SrI rAmAyaNam yudhdha kANdam “*prathiSiSyE mahOdhadhE*” (SrI rAma prostrated in front of that huge ocean), AzhwAr too \[in the pathos of the leading lady\] surrendered to the ocean.
 
@@ -12835,8 +12867,9 @@ Let us go through the pAsuram and its meanings:
 iruL pirindhAr anbar thEr vazhi thUral aravaNai mEl  
 iruL viri neelak karu nAyiRu sudar kAlvadhu pOl  
 iruL viri sOdhip perumAn uRaiyum eRi kadalE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *iruL* – darkness  
 *viri* – spread out  
@@ -12863,12 +12896,14 @@ iruL viri sOdhip perumAn uRaiyum eRi kadalE*
 *thirai koNdu* – with waves  
 *thUral* – do not destroy  
 *vAzhiyarO* – may you be happy
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh ocean on whom sarvESvaran, who is like a bluish gem emitting darkness, who is dark like sUriyan (sUrya) emitting radiance and who has a dark complexion, is lying on the mattress of AdhiSEshan! My beloved has left me, separating from me. Please do not destroy the marks left behind by his chariot. May you live long!
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **iruL virindhAlanna** – looking at the ocean which has spread out expansively, like darkness. While water is associated with the colour white, why is AzhwAr comparing it with black coloured darkness? This is because of the abundance of water present in the ocean. However, if one scoops water in one’s palm, it would appear white. Both black and red denote anger. Thus, the opinion is that ocean looks dark because of anger in its mind.
 
@@ -12891,6 +12926,7 @@ Oh ocean on whom sarvESvaran, who is like a bluish gem emitting darkness, who is
 **eRi kadalE** – since you are always with him, you know only of union. Since you do not know of separation, please know that separation is not something which is new to this world. Don’t those who attain him have qualities similar to his? \[here she is referring to ocean\] Why are you seeking a fault by destroying these marks left behind by his chariot? Should you not learn from him? periya thirumozhi 11-3-5 “*thammaiyE okka aruL seyvarE*” (he mercifully grants equality \[in eight qualities\] to those who seek him) is cited here as reference.
 
 *svApadhESam* (distinguished meaning): It appears to AzhwAr that everything which causes separation for him from SrIvaishNavas is harmful for him.
+</details>
 </details>
 </details>
 
@@ -12985,11 +13021,9 @@ The tears this girl sheds are like a waterfall:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2020/11/thiruviruththam-17/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The leading man had told his beloved “I will return once monsoon arrives”; however, he did not return even after monsoon had arrived. This pAsuram indicates the mental make-up of the *nAyaki* (leading lady) regarding the monsoon season. This pAsuram, like the seventh pAsuram in this prabandham (*gyAnam panippa*) belongs to the classification of *kAlamayakku* (bewilderment due to change in time). While this has been spoken about in the seventh pAsuram itself, what is the need to mention the same here too? That pAsuram was composed when monsoon had just set in. However, this pAsuram speaks about the *nAyaki*’s anguish at the non-arrival of her beloved when the rainy season is about to end. It has been said this way since she is of a soft nature who cannot tolerate separation, he is one with greatness and this is the time at which he had promised he would return. There is no other way for her to sustain herself other than crying about his continued absence. thirumangai AzhwAr had spoken about *SaraNAgathi* (surrendering to emperumAn) in ten different ways in ten different pAsurams. This AzhwAr too is carrying out in the same way. He too is bewildered on account of *kAlamayakku*. In the seventh pAsuram, she \[AzhwAr in feminine pathos\] comprehended what she had seen – gathering of clouds – as two bulls fighting with each other; here, she is comprehending a similar incident (rainfall) as arising out of the fight between ocean and cloud. She is mistaking the intimacy of ocean and cloud as a fight between them and is bewildered.
 
@@ -12999,8 +13033,9 @@ Let us look at the pAsuram and its meanings:
 kadal koNdu ozhindha adhanAl idhu kaNNan maNNum viNNum  
 kadal koNdu ezhundha akkAlam kolO puyaRkAlam kolO  
 kadal koNda kaNNIr aruvi seyyA niRkum kArigaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kadal* – ocean  
 *koNda* – defeating  
@@ -13029,12 +13064,14 @@ kadal koNda kaNNIr aruvi seyyA niRkum kArigaiyE*
 *akkAlam kolO* – is it that time of deluge?  
 *puyaRkAlam kolO* – or is it the monsoon time  
 (I am unable to determine)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh lady who is shedding tears like a flood, which can defeat the water contained by ocean! The sky imbibed the entire water present in ocean and rose up. Ocean, becoming furious at this, followed that sky and went up. Reaching the sky, it retrieved the water from. At the end of all this, a few drops of water fell down as rain. I do not know whether this is the time for seasonal rains or the time when deluge swallowed krishNa’s upper world and this world.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kadal koNdu ezhundhadhu vAnam . . .** – the term *vAnam* here refers to cloud \[and not to sky\]. Cloud drank up the water from ocean so completely that the ocean bed was visible. Due to this, creatures living in the ocean started struggling for life. Seeing this, the ocean became furious thinking “Our citizens are suffering acutely. The cloud has taken away our possession of water so easily”. It ran behind the cloud to retrieve its water. The term *anRi* refers to fury. These should be taken as the words of the nAyaki’s \[leading lady’s\] friend. The *nAyakan* \[leading man\] had not returned during monsoon time, as he had promised when he separated from the leading lady. Since it started raining, and a few drops of water fell on her, the leading lady queries her friend “The monsoon has arrived; however, the *nAyakan* has not arrived”
 
@@ -13051,6 +13088,7 @@ Oh lady who is shedding tears like a flood, which can defeat the water contained
 **kArigaiyE** – you are like a helpless woman, unable to tolerate these.
 
 *svApadhESam* (distinguished meaning) for this pAsuram: This pAsuram appears to have been narrated by those who are unable to bear the anguish of AzhwAr who is anxious to unite with emperumAn or his followers at the correct time. It appears that since deluge has come in, it has created an urge in him to unite with emperumAn and has bewildered his knowledge.
+</details>
 </details>
 </details>
 
@@ -13140,11 +13178,9 @@ whose words are few:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-18/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The friend, in order to placate the *nAyaki* \[leading lady\] had told her several lies, as in the previous pAsuram when she told her that it is not the rainy season. Just because she had told lies, will the real monsoon season become false? Just as it has been mentioned in SrI rAmAyaNam kishkindhA kANdam 28-31 “*raNOthyathAnAm ivavAraNAnAm*” (clouds which have thunder and lightning as their flags), the clouds have surrounded on all sides, like an army of elephants and are pouring rain. Seeing this, the *nAyaki* swooned, thinking that her *nAyakan* (leading man) has not returned yet, to her. Looking at this, the *nAyaki*’s friend too swooned. Looking at this state, the *nAyaki*’s mother says “Let her sorrow take leave of her”
 
@@ -13154,8 +13190,9 @@ Let us go through the pAsuram and its meanings.
 mAri kaiyERi aRaiyidum kAlaththum vAzhiyarO  
 sArigaip puLLar andhaNNandhuzhAy iRai kUyaruLAr  
 chErikaiyERum pazhiyAy viLaindhadhu en chinmozhikkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kArigaiyAr* – of the women  
 *niRai* – modesty  
@@ -13181,12 +13218,14 @@ chErikaiyERum pazhiyAy viLaindhadhu en chinmozhikkE*
 *pazhiyAy* – as an accusation  
 *viLaindhadhu* – happened  
 *vAzhiyarO* – let this sorrow get eliminated
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The clouds, becoming darker, have gathered on all sides and ask uproariously “Which women could protect their modesty in our presence? Or, who is there to protect the modesty of these women?” Even during this time, sarvESvaran, who has garuda who can circle rapidly in the skies, has not called out to her and given her his cool, beautiful thuLasi garland. As a result, those who live in our neighbourhood raise their arms and accuse my daughter who talks very few words. Let her live long, after getting rid of this sorrowful state.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kArigaiyAr . . .** – There are two interpretations for this term – one meaning is that the clouds ask “When we are roaming here, who is there to protect these women who are suffering in separation from their beloved?” The other meaning is that the clouds ask “When we are roaming, which lady can protect herself or another person?”
 
@@ -13209,6 +13248,7 @@ The clouds, becoming darker, have gathered on all sides and ask uproariously “
 **chEri kaiyERum pazhiyAy viLaindhadhu** – looking at my state, all those who are near me are saying “Oh how she is craving”. Everyone started pointing out to me, saying “Instead of waiting for him, she is attempting to seek the benefit on her own!”
 
 **chinmozhikkE** – it is not the age for her to crave like this! Isn’t her age such that even if she were asked to say something, she is unable to utter anything!
+</details>
 </details>
 </details>
 
@@ -13294,11 +13334,9 @@ who swallowed all the seven worlds and put it on her:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-19/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram belongs to the classification of *veRivilakku* in thamizh literature. Concerned with the illness of the *nAyaki* (leading lady), the mothers engage fortune tellers to tell them the reason for her state. They say that it is because of (a lowly) deity. Believing that, the mothers engage in remedial activities to rid the *nAyaki* of her illness. The lowly deity, seeing all these, possesses a person in the crowd, making him to go into a frenzy. The *nAyaki*’s friend tells the mother to stop all these and drives away the one who is in frenzy. This is called as *veRivilakku*.
 
@@ -13310,8 +13348,9 @@ Let us go through the pAsuram and its meanings:
 inmozhi kEtkum iLam dheyvam anRu idhu vEla nil nI  
 en mozhi kENmin en ammanaimIr ulagu Ezhum uNdAn  
 sonmozhi mAlai andhaNNandhuzhAy koNdu sUttuminE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *chinmozhi* – **she, who speaks (illegible) small words , her  
 *nOy* – illness  
@@ -13341,12 +13380,14 @@ sonmozhi mAlai andhaNNandhuzhAy koNdu sUttuminE*
 *mAlai* – garland  
 *koNdu* – bring  
 *sUttumin* – adorn
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 *nAyaki*’s friend tells her mothers “The reason for the illness of this girl, who talks only a few words, is the supreme entity who is huge. Her disease has not been caused by any lowly God, as said by some people. Oh subramaNya! Go far from this place. Oh my mothers! Do listen to what I am saying. Keep reciting the divine names of the supreme entity who ate up the seven worlds. Offer her a garland strung with beautiful, cool, divine thuLasi”.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **chinmozhi** – there are two interpretations: one who uses very few words because of her young age or one who uses few words because of deep sorrow. The commentator uses the former meaning. If one were to consider this as a case where the girl is so young that she cannot even repeat the words spoken of by others, one would wonder as to how such a person became engaged with emperumAn to such an extent that she suffers in separation. The commentator gives reference here to SrI rAmAyaNam bAlakANdam 18-27 “*bAlyAth prabhruthi susnigdha:*” (lakshmaNa was very affectionate towards SrI rAma from infancy stage). In the same way, the *nAyaki* too has been affectionate towards emperumAn from a young age. However, the illness which she exhibits is not congruent with her age. Does it not come after observing many deeds? Is it proper to term the love that one shows towards emperumAn as *illness*? Since it is a state which one takes upon oneself, it is apt only. The *svarUpam* (true nature) of the person is such that it becomes difficult to sustain himself/herself when separated from emperumAn.
 
@@ -13371,6 +13412,7 @@ sonmozhi mAlai andhaNNandhuzhAy koNdu sUttuminE*
 **mAlai andhaNNandhuzhAy koNdu sUttuminE** – ensure that the divine, cool, beautiful thuLasi garland on his divine shoulders touches this girl’s form. The commentator says that *sonmozhi* (reciting the divine names of emperumAn) is internal medicine while *thaNNandhuzhAy koNdu sUttumin* is external medicine for her illness.
 
 *svApadhESam* (distinguished meaning) – for nammAzhwAr, connection with other deities and their followers is harmful while connection with emperumAn and his followers is the reason for his sustenance.
+</details>
 </details>
 </details>
 
@@ -13458,11 +13500,9 @@ and you danced the kuḍakkuthu dance:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-20/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, it should be said that both mother and friend (of the *nAyaki*) did not know the greatness of emperumAn. While the mother was in bewilderment, the friend told the mothers to adorn her with the divine thuLasi garland which had earlier adorned the divine shoulders of emperumAn. On hearing this, the *nAyaki* woke up. In other words, the mere mention of the word thuLasi was sufficient for the *nAyaki* to come to her senses and wake up. There was no need for adorning her with the garland made of thuLasi. Such was the greatness of emperumAn. How would we know that on waking up, the *nAyaki* engaged with krishNa’s incarnation? On waking up, she did not speak about thiruvAimozhi 1-1-1 “*uyarvaRa uyar nalam udaiyavan*” (one who had greatness nonpareil) but spoke about 1-3-1 “*uralinOdu iNaindhirundhu Engiya eLivu eththiRam*” (What simplicity did emperumAn have that he remained tied to a mortar!) The opinion is that followers of emperumAn, when they wake up after being in bewilderment for a long time, would engage with his incarnation as krishNa which only is apt for them \[this pAsuram, which follows the earlier one, talks about krishNavathAram\].
 
@@ -13472,8 +13512,9 @@ Let us go through the pAsuram and its meanings:
 Atti andhUbam tharA niRkavE angu Or mAyaiyinAl  
 Ittiya veNNey thodu uNNappoNdhumilERRuvan kUn  
 kOttidaiyAdinai kUththu adalAyar tham kombinukkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *angu* – in that nithya vibhUthi (spiritual realm)  
 *thUyana* – being sacred  
@@ -13505,14 +13546,16 @@ kOttidaiyAdinai kUththu adalAyar tham kombinukkE*
 *Ayar tham* – the cowherd boys’  
 *kombinukku* – for nappinnai pirAtti  
 *kUththAdinai* – you had danced
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 nithyasUris, who are the permanent dwellers of the spiritual realm, are holding ornaments and divine thuLasi garland, which are apt to be adorned on your divine crown, to submit to you, after divinely bathing you with sacred water. Even as they were waiting to offer you the divine fragrant smoke, you, with your incomparable divine vow, took birth in the clan of herdsmen in order to steal and eat butter which had been gathered by them. You danced in between the curved horns of the strong bulls in order to marry nappinnai pirAtti, who was also born in that clan.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**sUttu** – distinguished materials which are apt to be decorated on the head. If emperumAn’s followers wish to offer something to his divine feet, just as mentioned in the words “*gruhNAthi SirasA svayam*” he would lower his head and accept the offering on his head. When ponnAchchiyAr asked her husband piLLai uRangAvillidhAsar (a disciple of SrI rAmAnuja) as to why emperumAn accepts on his head what had been proffered to his divine feet, he responded by quoting [SrI bhagavath gIthA SlOkam 9-26](http://githa.koyil.org/index.php/9-26/) “*pathram palam pushpam thOyam yO mE bhakthyA prayachchathi* \| *thadhaham bhakthyUpahrutham aSnAmi prayathAthmana:* \|\|” (if one offers me a leaf, a flower, a fruit or water with devotion, I partake of that article with pure consciousness). When he \[emperumAn\] is like that, should we even say that he would accept with his head any material which has been proffered to his divine feet?
+**sUttu** – distinguished materials which are apt to be decorated on the head. If emperumAn’s followers wish to offer something to his divine feet, just as mentioned in the words “*gruhNAthi SirasA svayam*” he would lower his head and accept the offering on his head. When ponnAchchiyAr asked her husband piLLai uRangAvillidhAsar (a disciple of SrI rAmAnuja) as to why emperumAn accepts on his head what had been proffered to his divine feet, he responded by quoting SrI bhagavath gIthA SlOkam 9-26 “*pathram palam pushpam thOyam yO mE bhakthyA prayachchathi* \| *thadhaham bhakthyUpahrutham aSnAmi prayathAthmana:* \|\|” (if one offers me a leaf, a flower, a fruit or water with devotion, I partake of that article with pure consciousness). When he \[emperumAn\] is like that, should we even say that he would accept with his head any material which has been proffered to his divine feet?
 
 **nanmAlaigaL** – these are not flowers of *erukkam* or *thumbai* (shrubs such as Indian madder plant or dead white nettle) plants which are offered to him because he is willing to accept any leaf or any flower; these are distinguished flowers which are apt and most appropriate for him. When krishNa was going along with balarAma to mathurA for participating in the bow-festival, he came across a washerman who refused to give the clothes which krishNa asked for; krishNa dealt him a blow which killed the washerman. Next he went to a garland vendor and got himself the beautiful garlands which he desired and donned them on his divine crown. Then he saw a *kUni* (grotesque woman) who was selling sandalwood paste. He asked for sandalwood paste to apply on his form. Thinking that these lads are cowherd boys who do not know the value of sandalwood, she gave him a watery paste; he smelt it and said “*sugandham Ethath*” (the smell of this paste is not appealing) and wanted a better paste. When she offered a better paste, he said “*rAjArham*” (it is fit to be applied to kings); I need better than this. She then gave him an even better paste; he said “*ruchiram*” – its colour alone is beautiful. On hearing this, the affection which the *kUni* had in her mind, for krishNa, spread to her face too. She was amazed, thinking “We thought that the herdsmen do not know about the differences in sandalwood paste, but these boys seem to know!” She then proceeded to offer him the sandalwood paste which she had kept for kamsan (the king of mathurA). krishNa told her “*AvayOrgAthrasadhruSam dhIyathAm anulEpanam*” (You are capable of offering the most distinguished type of sandalwood paste) Don’t you know which type of sandalwood would suit which type of person? You decide which type of sandalwood would suit my brother’s divine form and my form and offer that.
 
@@ -13533,6 +13576,7 @@ Just as it has been mentioned in SrI rAmAyaNam AraNya kANdam 14-1 “*atha panch
 **imilERRi . . .** – he pounced on the strong bulls which had powerful, curved horns, in order to embrace nappinnaip pirAtti next. Since it was appropriate for him, AzhwAr calls it as *kUththu* (dance).
 
 **adalAyar tham kombinukkE** – just as it has been said “*krishNASrayA: krishNabalA: krishNanAthAScha: pANdavA:*” (krishNa was the refuge, strength and lord for the pANdavas), after krishNa was born amidst them in the clan of herdsmen, the herdspeople looked upon him as their strength and did not respect their enemies. Why was nappinnaip pirAtti not offered to him immediately after he came to gOkulam by pouring water on his hands as symbolic of offering her, but bulls were lined up for him to fight with? If he had to embrace nappinnai who was like a *kombu* (she had waist as thin as a stick; the term *kombu* would refer both to thinness of the waist of a lady and to the horns of a bull), he had to fight with the bulls which had *kombu* (horns). The term *tham* refers to his identification with the clan of herdsmen, just as it has been mentioned in SrI rAmAyaNam bAla kANdam 67-22 “*janakAnAm kulE kIrthim Aharishyathi mE suthA*” (king janaka tells of his daughter “My daughter sIthA will bring celebrity to the clan of janakas”)
+</details>
 </details>
 </details>
 
@@ -13618,11 +13662,9 @@ to answer naughty questions like this?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-21/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan* (leading man) asks the *nAyaki* (leading lady) and her friend as to who are the people who had put them in charge of guarding the fields. Just as one goes to a place where those who are dear to that person are assembled, asking for water (in order to start a conversation), the *nAyakan* goes to the fields where these girls are guarding with some foliage in his hand and asks them “Have you seen an elephant here?” in order to strike a conversation with them. They respond asking in return “Are we here to guard these fields or are we here to answer your queries?” When the *nAyakan* went there, why did he break the shoot of a tree? This was to tell them \[especially the *nAyaki*\] that just as the tree shoot has started withering after being separated from the tree which is its sustaining force, he too is withering in separation from the *nAyaki*. However, the shoot appeared to have become fresh due to its contact with sarvESvaran (supreme entity) who is the *nAyakan*. The friend, thinking that her friend, the *nAyaki*, has not become rejuvenated like the shoot after coming in contact with the *nAyakan*, tells him “You have brought this foliage in order to express your anguish in separation. However, the foliage appears to be as fresh as it would have been had it been on the tree”. The *nAyakan* responds “Any entity which is in your presence will not get withered. Won’t the entities show signs of drooping only when they are in their respective place, being separated from you?”
 
@@ -13632,8 +13674,9 @@ Let us go through the pAsuram and its meanings:
 ambAr kaLiRu vinavuvadhu aiyar puLLUrum kaLvar  
 tham pAragaththenRum AdAdhana thammiR kUdAdhana  
 vambAr vinAchchollavO emmai vaiththadhu ivvAn punaththE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kombu* – stick  
 *Ar* – full of  
@@ -13666,12 +13709,14 @@ vambAr vinAchchollavO emmai vaiththadhu ivvAn punaththE*
 *vambAr* – complete with oddities  
 *vinA* – query  
 *sollavO* – is it to answer?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 It is only foliage which is held by this respectable person in his hands. There is no mark of any scar which would have occurred had he held a bow in his hand. It is only to talk to us that he is saying that he has come hunting \[an elephant\] This sort of incident has never taken place in this world, belonging to sarvESvaran who conducts garuda. His words are contradicting one another other. Is it to respond to his odd queries that we have been appointed here?
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kombAr thazhai kai** – at a place where one can gain \[sympathy\] by standing with a forlorn face, why should that person carry a bow and show his valour?
 
@@ -13692,6 +13737,7 @@ It is only foliage which is held by this respectable person in his hands. There 
 **ivvAn punaththE** – We do not have the time to respond to your queries. We do not have the time even to guard these huge fields.
 
 *svApadhESam* (distinguished meaning): these are words mentioned by nammAzhwAr to SrIvaiNavas who were engaged with the *svarUpam* (true nature), *rUpam* (form) and *gUnam* (qualities) of AzhwAr who himself is fully engaged with the *svarUpam, rUpam* and *guNam* of emperumAn.
+</details>
 </details>
 </details>
 
@@ -13780,11 +13826,9 @@ Tell me, what are your divine qualities?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-22/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, the *nAyaki* (leading lady) and her friends had posed a few questions to the *nAyakan* (leading man). In this pAsuram, the *nAyakan* poses a few questions to them.
 
@@ -13794,8 +13838,9 @@ Let us go through the pAsuram and its meanings:
 manamO magaLir num kAval solleer puNdarIgaththangEzh  
 vanamOranaiya kaNNan kaNNan vAnAdamurum dheyvaththu  
 inamOranaiyIrgaLAy ivaiyO num iyalvugaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *am* – beautiful  
 *kEzh* – having complexion  
@@ -13823,12 +13868,14 @@ inamOranaiyIrgaLAy ivaiyO num iyalvugaLE*
 *solleer* – please tell me  
 *num iyalvu* – your nature  
 *ivaiyO* – is it this?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh girls who are in a way similar to nithyasUris who live in the enjoyable paramapadham of krishNa, who has eyes similar to the colour of a forest of lotus flowers! Should the fields be kept under your protection or should it be the mind belonging to me, who has cruel sins and who is going in the path near the fields? Please tell me.
+</details>
 
-**vyAkhyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **punamO** – why is the *nAyakan* calling himself as a sinner \[this comes later in the pAsuram\]? He feels that had he been that field itself, he would have had the fortune of being looked at by the girls continuously (since they are standing guard over the fields). Instead of that, he is a human being, a sentient entity. A doubt arises here: it was only in the previous pAsuram that the *nAyaki* had fully seen him holding foliage in his hand. Why then is he wailing that he would have been looked at by the *nAyaki* had he been the field? The reason perhaps is that the *nAyakan* is longing for her side-glance instead of a straight forward look at him.
 
@@ -13855,6 +13902,7 @@ Oh girls who are in a way similar to nithyasUris who live in the enjoyable param
 **anayIrgaLAy ivaiyO . . . .** – is this your true nature? You enslave me somehow but do not offer anything for my sustenance. Is this your nature? Even after laying siege on my mind, you are not uttering a word. Is this your nature?
 
 *svApadhESam* (distinguished meaning): Looking at the affection of nammAzhwAr towards nithyavibhUthi, these are the words spoken by SrIvaishNavas.
+</details>
 </details>
 </details>
 
@@ -13943,11 +13991,9 @@ What will become of the heart of my daughter ornamented with lovely bangles?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-23/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Looking at the uncontrolled engagement and unflinching love which the *nAyaki* (leading lady) had for the *nAyakan* (leading man), her mother gets worried as to what will happen to the *nAyaki.*
 
@@ -13957,8 +14003,9 @@ Let us go through the pAsuram and its meanings:
 kayalpAyvana perunIrkkaNgaL thammodum kunRam onRAl  
 puyalvAyina niraikAththa puLLUrdhi kaLLUrum thuzhAyk  
 koyalvAy malar mEl manaththodu ennAngol em kOl vaLaikkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *iyalvAyina* – being of one’s nature  
 *vanjam* – caused by (emperumAn’s) deception  
@@ -13985,12 +14032,14 @@ koyalvAy malar mEl manaththodu ennAngol em kOl vaLaikkE*
 *kOl* – one who is beautiful  
 *vaLaikku* – for her who is having bangles  
 *ennAngol* – what will happen?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Her eyes are darting here and there due to the disease of love which occurs naturally and which is difficult to be seen by others. Each of her eyes is the size of a palm and is like a fish darting in water. The eyes seem to hold plenty of water. What will happen to my daughter who has such eyes and who desires the thuLasi garland, dripping with honey, and which belongs to krishNa who had protected from rain, the herd and herd-people in an earlier time with gOvardhana hill and who conducts garuda?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **iyalvAyina** – something that is natural, and not assumed. Just as it has been mentioned in thiruvAimozhi 2-3-3 “*aRiyAkkAlaththuLLE adimaikkaN anbu seyviththu*” (you engaged me in servitude towards you at an age when I did not know anything) and in SrI rAmAyaNam bAlakANdam SlOkam “*bAlyath prabhruthi susnigdha:*” (lakshmaNa was affectionate towards SrI rAma from very young age itself), this too has been there from the beginning and did not come up in between.
 
@@ -14010,7 +14059,7 @@ Her eyes are darting here and there due to the disease of love which occurs natu
 
 **kunRamonRAl** – he \[sarvESvaran as krishNa\] wanted to protect the herd and herd-folk. He lifted what was near his hand so that they could take shelter under it. It so happened that what was near his hand was a hill and hence he lifted it.
 
-**puyalvAy** – in the hurricane. It was not any ordinary rain. Just as it is mentioned in [thiruvAimozhi 7-4-10](https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-4-10-mey-nirai/) “*thImazhai*”(rain which caused disaster), it was torrential rain.
+**puyalvAy** – in the hurricane. It was not any ordinary rain. Just as it is mentioned in thiruvAimozhi 7-4-10 “*thImazhai*”(rain which caused disaster), it was torrential rain.
 
 **inanirai kAththa** – while protecting, one should have the determination to protect, come what may. One should not distinguish between the sentient and insentient entities at that time. Everyone and everything has to be protected. This word only talks about protecting the cows. Were the cowherds not protected? Since the herd-folk are identified only through their cows, the term cow would include the cowherd too. Hence the herd-people were protected too.
 
@@ -14025,6 +14074,7 @@ Her eyes are darting here and there due to the disease of love which occurs natu
 **malar mEl manaththodu** – along with her eyes, her mind to went to him, obediently.
 
 *svApadhESam* (distinguished meaning): SrIvaishNavas took comfort with the presence of nammAzhwAr in samsAram; however, on seeing his excessive involvement with matters related to emperumAn, they were worried as to what will happen to him.
+</details>
 </details>
 </details>
 
@@ -14106,13 +14156,11 @@ may give to those who love him like me on this earth”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-24/)
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**avathArikai (Introduction)**
-
-The *nAyaki*’s (leading lady’s) mother wonders whether among those who had been engaged with *bhagavath vishayam* (matters relating to emperumAn) and who had taken refuge only under him, anyone else had suffered this much. The commentator refers to [mUnRAm thiruvandhAdhi 27](https://divyaprabandham.koyil.org/index.php/2018/03/munram-thiruvandhadhi-27/) “*ArE thuyaruzhandhAr . . .*” (who has suffered even for one day after attaining emperumAn? Who has experienced sorrow like that?”
+The *nAyaki*’s (leading lady’s) mother wonders whether among those who had been engaged with *bhagavath vishayam* (matters relating to emperumAn) and who had taken refuge only under him, anyone else had suffered this much. The commentator refers to mUnRAm thiruvandhAdhi 27 “*ArE thuyaruzhandhAr . . .*” (who has suffered even for one day after attaining emperumAn? Who has experienced sorrow like that?”
 
 Let us go through the pAsuram and its meanings:
 
@@ -14120,8 +14168,9 @@ Let us go through the pAsuram and its meanings:
 sengOl vaLaivu viLaivikkum mAl thiRal sEr amarar  
 thangOnudaiya thangOn umbar ellAyavarkkum thangOn  
 nangOn ugakkum thuzhAy enseyyAdhu ini nAnilaththE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thiRralsEr* – being strong  
 *amarar thangOnudaiya* – brahmA who is the lord of dhEvas (indhra et al), his  
@@ -14146,12 +14195,14 @@ nangOn ugakkum thuzhAy enseyyAdhu ini nAnilaththE*
 *nAnilaththu* – on the earth, which is of four types \[of lands\]  
 *enseyyAdhu* – what will it not do?  
 *Al* – how amazing!
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 He is the lord of brahmA who is the lord of all the dhEvas who are more powerful than human beings; he is the lord of nithyasUris who dwell in paramapadham (SrIvaikuNtam); he is the lord of people like us. What is the divine garland of thuLasi, which is worn with pleasure by such sarvESvaran, doing? It is not offering salutations to my daughter who is wearing beautiful bangles, and who is under the protection of sarvESvaran’s orders, which rule both this world (earth) and upper worlds. What else will this divine thuLasi not do on this earth which is of four types?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **engOl vaLai mudhala** – it is said that this pAsuram has been sung by the *nAyaki*. Some others will say that it is the *nAyaki*’s friend who had sung while yet others will say that it is the *nAyaki*’s mother who had sung it. Since the pAsuram starts with the words *engOlvaLai* (my bangles) *nayaki* becomes the subject. Elsewhere in the vyAkyAnam the words “If one attains such a helpless woman in samsAram” are seen, indicating that the *nAyaki*’s friend who has sung the pAsuram. The previous pAsuram has been sung by the *nAyaki*’s mother and hence it could be taken that she has sung this pAsuram too. If the pAsuram is taken as the words of the *nAyaki*, the meaning for this term will be “Should the *nAyakan* manifest his independent nature by destroying my soul?” If it is taken as the words of the mother, the meaning will be “To kill my daughter”
 
@@ -14168,6 +14219,7 @@ He is the lord of brahmA who is the lord of all the dhEvas who are more powerful
 **nangOn** – he is the lord of not only the two vibhUthis; he is my lord too.
 
 **ugakkum thuzhAy** – thuLasi is such that it is desired by even such a lord, as mentioned in thiruvAimozhi pAsuram 1-9-7 *thOLiNai mElum nanmArbin mElum* (the garland of divine thuLasi is in contact with his divine shoulders and divine and distinguished chest).
+</details>
 </details>
 </details>
 
@@ -14261,11 +14313,9 @@ and make us feel good in this desert land:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-25/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram comes under the classification of *puNarndhudan pOkku* or *nagarkkAttal* (the *nAyakan* (leading man) guides the *nAyaki* (leading lady) to his dwelling place by foot. The distance is fairly long and the *nAyaki* could get tired. In order to keep her spirits up, the *nAyakan* encouragingly tells her ‘my house is very near’ so that she gets consoled). As they cross an arid land (desert) he tells her “Once we cross the arid land, we will reach the cool place which is green”
 
@@ -14275,8 +14325,9 @@ Let us go through the pAsuram and its meanings:
 vEnilanjelvan suvaiththumizh pAlai kadandha ponnE  
 kAnilandhOyndhu viNNOr thozhum kaNNan vehkA udhu am pUm  
 thEnalanjOlai appAl adhu eppAlaikkum sEmaththadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *ponnE* – oh one who looks like lustrous gold!  
 *vEnil* – having hot rays  
@@ -14309,12 +14360,14 @@ thEnalanjOlai appAl adhu eppAlaikkum sEmaththadhE*
 *sOlai* – orchard  
 *eppAlaikkum* – in all states  
 *sEmaththadhu* – will be good
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one with the complexion of gold! sUriyan, who is beautiful and who has fiery rays, started chewing this earth with the help of his hot rays, in his mouth, drank up all the water on earth and spat out the residue which is called as desert land. We have crossed that desert land. The divine land of thiruvehkA, in which kaNNan has taken residence mercifully and which is worshipped by celestial entities with their feet placed firmly on earth, is nearby. After that is the beautiful orchard which is full of beautiful flowers and honey, which will remove all sorrows and give happiness.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **nAnilam vAykkoNdu** – sUriyan takes earth which is classified into four types, through his fiery rays which are like his mouth. The four types are – *kuRinji* (mountainous region), *mullai* (forest region), *marudham* (agricultural region) and *neydhal* (oceans with their shores). *thamizhars* (people living in the land where thamizh is spoken) will add a fifth region, *pAlai* (desert region) and AzhwAr recognises this.
 
@@ -14335,6 +14388,7 @@ Oh one with the complexion of gold! sUriyan, who is beautiful and who has fiery 
 **eppAlaikkum sEmaththadhE** – it will remove all the sorrows created by the desert land and offer the protection that we need.
 
 *svApadhESam* (distinguished meaning) – nammAzhwAr knows that samsAram is to be given up and bhagavath vishayam (matters relating to emperumAn) is to be attained. Since the attainment \[of SrIvaikuNtam\] is getting delayed, he feels distressed. SrIvaishNavas, who look at him, comfort him saying “It shouldn’t matter that samsAram has still not left; since divine lands are nearby, you are standing in SrivaikuNtam only”
+</details>
 </details>
 </details>
 
@@ -14411,11 +14465,9 @@ in the middle of every night makes me cool:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-26/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The mercy of emperumAn, who is our lord and who helps us as his nature, without any reason, is the apt protector for AthmAs (all living creatures). When he looks at us with mercy, all the hindrances change themselves so that they become our helpful entities. This is similar to those who had ostracised a prince when he was imprisoned, falling head over heels in welcoming him when he ascends the throne. When sIthAppirAtti was in aSOka vanam, having been imprisoned by rAvaNa, she was tortured by demons some of whom had single eye or single ear. When they came to know that SrI rAma was very much present in lankA \[to fight with rAvaNa\] they became favourable to her.
 
@@ -14425,8 +14477,9 @@ Let us go through the pAsuram and its meanings:
 Emam peRa vaiyam sollum meyyE paNdellAm aRai kUy  
 yAmangaL dhORu eri vIsum nam kaNNan thaNNam thuzhAyth  
 thAmam punaiya avvAdai IdhO vandhu thaN enRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *paNdu ellAm* – before (this)  
 *aRai kUy* – making war cry (like a soldier)  
@@ -14454,12 +14507,14 @@ thAmam punaiya avvAdai IdhO vandhu thaN enRadhE*
 *vaiyam* – people of the world  
 *sollum* – words  
 *meyyE* – are true
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh the mercy of the beautiful emperumAn who is the lord for all! During the time that I was separated from sarvESvaran, my lord, the northerly wind was blowing fire on me every hour, just like a soldier would make a war-cry against his enemies in the battlefield. However, that northerly wind is now blowing the fragrant smell from thuLasi garland, worn by krishNa who is dear to us, and it appears cool. Thus, the words of the people of the world that even enemies would become friendly at some point of time, ring true.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **sEmam sengOn aruLE** – only the mercy of emperumAn, who is the lord and who is apt for the AthmA, is the apt protector for AthmA. Even though sarvESvaran is the protector, the jIvAthmA acts in ways which make him undeserving of sarvESvaran’s mercy. sarvESvaran creates the worlds, gives body and senses to the jIvAthmAs, creates paths for them such as *bhakthiyOgam* (path of devotion) etc to attain him and takes residence in divine abodes such as thirumalai etc so that they could approach him easily. However, the jIvAthmas discard all these and act as if *dhEham* (physical body) is AthmA. The horrendous knowledge of AthmA is such that he would destroy himself while sarvESvaran’s wisdom will be just like as it is mentioned in mudhal thiruvandhAdhi 69 “*uLan kaNdAy nannenjE*” (Oh heart! emperumAn exists only to protect us) – willing to take the jIvAthmA into himself.
 
@@ -14486,6 +14541,7 @@ Oh the mercy of the beautiful emperumAn who is the lord for all! During the time
 **avvAdai** – she \[the nAyaki who is saying all these\] changes her countenance – in other words, it is the same northerly wind which caused her harm.
 
 **IdhO vandhu thaN enRadhE** – now it is blowing with a comforting coolness. Thus it proves the words of the people of the world “Those who carry out harmful deeds towards us will do us beneficial acts once we get sarvESvaran’s mercy”
+</details>
 </details>
 </details>
 
@@ -14573,11 +14629,9 @@ Give us your grace:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-27/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Due to the greatness of the entity which is lying at thiruvehkA (sarvESvaran) and due to knowing about that entity in the mind, the desire for that entity grew a lot. As a result of that desire, there was a need to unite with that entity. Since that union did not fructify, that led to separation from the entity. All those which were helping the *nAyaki* (leading lady) so far turned into her foes and started distressing her. When the King gets angry with a person, wouldn’t the other citizens too show their anger on that person? Northerly wind, which was cool until it carried the fragrance of thuLasi, now started blowing fire on her. Just as food which had been cooked could not be eaten due to a lack of opportunity, despite getting thuLasi etc from thiruvehkA, the *nAyaki* could not get the opportunity to embrace sarvESvaran who is lying inside thiruvehkA, and that led to separation.
 
@@ -14587,8 +14641,9 @@ Let us go through the pAsuram and its meanings:
 vaNNandhuzhAvi Or vAdai ulAvum valvAy alagAl  
 puNNandhuzhAmE porunIrth thiruvarangA aruLAy  
 eNNandhuzhAvum idaththu uLavO paNdum innannavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thaN* – being cool  
 *am* – being beautiful  
@@ -14617,12 +14672,14 @@ eNNandhuzhAvum idaththu uLavO paNdum innannavE*
 *innanna* – the nature of not showing mercy  
 *paNdum* – earlier too  
 *uLavO* – was it there?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 With the help of their bent beaks, birds are trying to peck and take away the snails which are inside the river kAviri. However, kAviri is pushing away the birds with its waves and protecting the snails. Oh thiruvarangA who is reclining on that kAviri river! The thuLasi garland which is donning your broad shoulders is making my bangles to slip out \[since I am thinning\]. This is apt only, since we are willing to lose them for your sake. However, a northerly wind, with which we have no connection, is coming in between and making my complexion become pale, due to which my mind is saddened. You are not coming to my rescue in these circumstances. Please tell me whether in the past too, there have been instances like this when you had not shown your mercy
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thaNNandhuzhAy . . . .** – there is no embargo on thuLasi. thuLasi can cause me pain any number of times. There is nothing wrong in it. The *nAyaki* says these since there is a connection of ‘harming’ and ‘being harmed’ between them (thuLasi is harming her and she is being harmed). thuLasi is a very distinguished and superior entity for sarvESvaran. She \[*nAyaki\]* has a connection with his divine feet always. Thus, even if thuLasi were to harm her indirectly, considering the circumstances, she is willing to accept it since this is the reason for her having a connection with thuLasi. If the King becomes angry with someone, the King’s army too will become angry with that person and look at him as an enemy. Hence, since sarvESvaran is causing her distress, thuLasi, which is his great entity, is also causing her distress.
 
@@ -14645,6 +14702,7 @@ With the help of their bent beaks, birds are trying to peck and take away the sn
 **aruLAy** – if emperumAn has mercifully granted “*mayarvaRa madhinalam*” as in thiruvAimozhi 1-1-1 (knowledge and devotion without any shortcoming), should not the result be “*sudaradi thozhudhezhu*” (worship his splendorous divine feet and rise)? Has it been your practice not to shower grace on those who are in turmoil and bewilderment? Or is it being done only now?
 
 **uLavO paNdum innannavE** – is it not famously known that “emperumAn has showered his mercy on those who had cried to him in distress”? Has this not been seen in the cases of dhraupadhi, SrI gajEndhrAzhwAn, SrI prahlAdhan, SrI vibhIshaNan, kAkAsuran et al?
+</details>
 </details>
 </details>
 
@@ -14734,11 +14792,9 @@ Aren’t you the right ones to go for me?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-28/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, she had submitted to periya perumAL saying *porunIrththiruvarangA aruLAy*. As a response to this, thiruvarangan did not say either “I will shower my mercy” or “I will not shower my mercy”. Hence, she sends a few swans as messenger to him.
 
@@ -14748,8 +14804,9 @@ Let us go through the pAsuram and its meanings:
 annanna sollAp pedaiyodum pOyvarum neelamuNda  
 minnanna mEnip perumAn ulagiR peN thUdhu sellA  
 annanna nIrmai kolO kudichchIrmaiyil annangaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kudi* – arising out of being born in a clan  
 *sIrmai* – quality  
@@ -14777,12 +14834,14 @@ annanna nIrmai kolO kudichchIrmaiyil annangaLE*
 (saying so)  
 *annanna* – like that  
 *nIrmai kolO* – do you have such a nature?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh swans who do not have the distinction of having been born in a distinguished clan! You are roaming with your female swans, thinking in your mind “This girl is beseeching us to go as messengers since she could not get anyone else” and are not carrying her message. Is it your nature not to carry such message to paramapadham which is the residence of sarvESvaran who has a complexion similar to dark bluish clouds and who has a divine form which is similar to effulgent lightning?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **innanna thUdhu** – sending an errand like this is not carried out when one is living in happy times; it is not sent for one’s pleasure; it is sent as a sustenance for oneself. Just as sithAppirAtti tells hanuman in SrI rAmAyaNam sundhara kANdam 39-22 “*gathEhi harisArdhUla puna: AgamanAyathu praNAnAmapi sandhEhO mama syAn na athra samSaya*:” (Oh warrior of the monkey clan! If after this there is any doubt about your return, then there will be a doubt about my survival too. There is no doubt about this matter), here too a similar narrative is mentioned.
 
@@ -14794,12 +14853,11 @@ Oh swans who do not have the distinction of having been born in a distinguished 
 
 **ivaL** – she is similar to sIthAppirAtti who was spoken of as in SrI rAmAyaNam AraNya kANdam 37-18 “*apramEyamhi thaththEja*:” (that rAma, whose wife is janaka’s daughter, is with inestimable resplendence)
 
-**annanna sollA** – they did not say anything like that. Those who go on errand should say what the person, who had sent them, told them to say,
-as well as say a few words of their own, in order to add strength to the message given. This is termed in thamizh language as *Olai pAdhi-thUdhu* pAdhi (what is seen in the letter sent through the messenger is 50% and what the messenger adds of his own, is 50%). But these \[swans\] did not do that, but made a mockery of that proverb in thamizh. Some people will not desire anything. But shouldn’t they help those who desire something and carry on in that state?
+**annanna sollA** – they did not say anything like that. Those who go on errand should say what the person, who had sent them, told them to say, as well as say a few words of their own, in order to add strength to the message given. This is termed in thamizh language as *Olai pAdhi-thUdhu* pAdhi (what is seen in the letter sent through the messenger is 50% and what the messenger adds of his own, is 50%). But these \[swans\] did not do that, but made a mockery of that proverb in thamizh. Some people will not desire anything. But shouldn’t they help those who desire something and carry on in that state?
 
 **pedaiyodum pOy varum** – when they carry out such errands, when they go to sarvESvaran, they will meditate on his auspicious qualities and when they return, they will meditate on the experience gained through their service. Those who carry out service to sarvESvaran do so as a pair. We could see this in the cases of sEnai mudhaliyAr- sUthravathi, garudan-sukIrthi, athri-anasUyai et al. Will meditating on his auspicious qualities be the basis for their sustenance? The commentator quotes the verse *pAdhEyam puNdarIkAksha nAma sankIrthanAmrutham* – meditating on the divine names of the one with lotus-like eyes is the nectar which sustains one.
 
-**neelamuNda . . .** – he is everything to those who are in SrIvaikuNtam. Just as it is said in vEdham *neelathOyathamadhyasthA vidhyullEkEva bhAsvarA*, he keeps pirAtti always on his splendorous chest, like lightning across bluish, dark clouds. The situation during separation will be as mentioned in [thirunedundhANdagam 25](https://divyaprabandham.koyil.org/index.php/2021/10/thirunedunthandakam-25/) *minnilangu thiruvuruvu* – his divine form will be like lightning and when united with him, the situation will be as mentioned in [thirunedundhANdagam 24](https://divyaprabandham.koyil.org/index.php/2021/10/thirunedunthandakam-24/) *karumugiloppar* – he will resemble dark clouds.
+**neelamuNda . . .** – he is everything to those who are in SrIvaikuNtam. Just as it is said in vEdham *neelathOyathamadhyasthA vidhyullEkEva bhAsvarA*, he keeps pirAtti always on his splendorous chest, like lightning across bluish, dark clouds. The situation during separation will be as mentioned in thirunedundhANdagam 25 *minnilangu thiruvuruvu* – his divine form will be like lightning and when united with him, the situation will be as mentioned in thirunedundhANdagam 24 *karumugiloppar* – he will resemble dark clouds.
 
 **peN thUdhu sellA** – would you go as a messenger only if sent by a man? Would you not go on errand for a lady? Did you think that none other than sarvESvaran will send someone as a messenger? There is no point in blaming either you \[swans\] or him \[sarvESvaran\]. All the blame is mine only.
 
@@ -14808,6 +14866,7 @@ as well as say a few words of their own, in order to add strength to the message
 **neelamuNda minnanna mEnip perumAn** – he keeps his divine form not for his sake but for keeping periya pirAtti in his divine chest. Since you have come in a clan which does not have *kudichchIrmai* it appears that you are not listening to me.
 
 *svApadhESam* (distinguished meaning) – AzhwAr is in distress due to separation from emperumAn. This pAsuram speaks about his state where even those who are helping him to attain emperumAn are not to his liking.
+</details>
 </details>
 </details>
 
@@ -14888,11 +14947,9 @@ Understand that helping me is the right thing for you to do:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-29/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 When we send messengers, until they return, we may engage in some pastime activities such as gambling, chess etc. In the case of *nAyaki*, however, since the entity to whom she had sent the messengers is a great one, she keeps sending all those whom she sees, as messengers. SrI rAmAyaNam sundhara kANdam SlOkam 30-3 says “*yAm kapInAm sahasrAni subahUni ayUthAni cha dhikshu sarvAsu mArganthE sA iyam AsAdhithA mayA*” (that sIthAppirAtti, who was searched out by thousands of monkeys in many directions, was found out by me). Thus there is precedence for sending many messengers towards one entity. In the referred instance, hanuman feels that while all the monkeys who had set out to locate sIthAppirAtti should have seen her, he alone was able to see her. The happiness which would not have been sufficient had all the monkeys experienced it, was left to him, to enjoy alone. However, he did share his happiness with the rest of the monkeys. While returning from lankA, on entering kishkindhA, he let the monkeys to enter the private garden of sugrIva maharaja, known as madhuvanam, which was guarded by sugrIva’s uncle dhadhimukhan and his army. When dhadhimukhan tried to resist the invasion, hanuman told the monkeys, as in SrI rAmAyaNam sundhara kANdam 62-1 “*ahamAvArAyishyAmi yushmAkam paripanthina*” (you enjoy the honey in the garden. I will take care of those who oppose you). On hearing about this incident, sugrIva told lakshmaNa as in SrI rAmAyaNam sundhara kANdam SlOkam 63-17 “*dhrushtA dhEvI na sandhEhO na cha anyEna hanUmathA*” (there is no doubt that sIthAppirAtti has been seen by none other than hanumAn himself). The happiness which sugrIva felt on hearing about the destruction to his favourite garden made his tail to grow to such an extent that it reached the peak of rushyamukha hill. bhattar, the son of kUraththAzhwAn, would explain this sequence by saying “Had that madhuvanam not been there, SrI rAma’s and lakshmaNa’s backs would have taken a beating from the monkeys (by their patting) who were celebrating their happiness”.
 
@@ -14902,8 +14959,9 @@ Let us go through the pAsuram and its meanings:
 munnam selveergaL maRavElminO kaNNan vaigundhanOdu  
 ennenjinAraik kaNdAl ennaich cholli avaridai nIr  
 innam solleerO idhuvO thagavu enRu isaimingaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *annam selveerum* – those who are going \[as my messengers\] as swans  
 *vaNdAnam selveerum* – those who are going as storks  
@@ -14924,12 +14982,14 @@ innam solleerO idhuvO thagavu enRu isaimingaLE*
 *selleerO* – will you not go?  
 *idhuvO thagavu* – is this (your) nature?  
 *enRu isaimingaL* – please say
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 I took refuge under and beseeched the swans and storks who are going (as my messengers). Those (among you) who are going ahead, should keep in your minds, without forgetting. When you are flying, if you see my mind who is roaming around with vaikuNtanAthan who incarnated as krishNa, please inform my anguished state and tell further “Will you not return to that *nAyaki* after all these days? Is this your nature?”
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **annam selveerum vaNdAnam selveerum** – those who are going as swans and as storks.
 
@@ -14954,6 +15014,7 @@ I took refuge under and beseeched the swans and storks who are going (as my mess
 **idhuvO thagavu** – agreed that you may not have much of involvement with me. But should you not have a mind to show pity on a person even if (s)he were an enemy, just as it has been said in SrI rAmAyaNam sundhara kANdam 38-41 “*AnruSamsyam parOdharmamsthvaththa Eva mayASrutha*:” (I have heard from you alone that kindness is the best righteousness)?
 
 **isaimingaLE** – tell that heart, she informs the birds. She tells them to speak boldly and with pride in such a way that it destroys his \[her heart\] *svarUpam* (true nature). She is not sure whether to address the heart as a masculine gender or as a feminine gender.
+</details>
 </details>
 </details>
 
@@ -15038,11 +15099,9 @@ will you do that and go to see him?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-30/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In thiruviruththam 29^(th) pAsuram, the *nAyaki* had sent messengers to paramapadham as mentioned in the verse *neelamuNda minnanna mEnipperumAn ulagu* (the abode where emperumAn with dark complexion resides). She realised that paramapadham can be entered only by those who are engaged with *parabhakthi, paragyAnam* and *paramabhakthi* and not by others. Then she sent messengers to emperumAn who had incarnated as krishNa (in the previous pAsuram) as mentioned in the term *kaNNan vaigundhan*. She realised that here too, it is possible only for those who had lived at the same time as the incarnated emperumAn and not for those who followed later. Hence she now sends messenger to thiruvEngadamudaiyAn who resides on the hills of thiruvEngadam and who is easily approachable for those who had come after the time of incarnations.
 
@@ -15052,8 +15111,9 @@ Let us go through the pAsuram and its meanings:
 asaimingaL enRAl asaiyum kolAm am pon mAmaNigal  
 thisaimin miLirum thiruvEngadaththu van thAL simayam  
 misai min miLiriya pOvAn vazhikkoNda mEgangaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *am* – beautiful  
 *pon* – gold  
@@ -15079,12 +15139,14 @@ misai min miLiriya pOvAn vazhikkoNda mEgangaLE*
 *asaimingaL* – roam  
 *enRAl* – if requested  
 *asaiyum kolAm* – could you not?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 thiruvEngadam is emitting a glow which is shining like gold and various gems in all the directions. Oh clouds who are attempting to go towards the strong peaks of such thiruvEngadam emitting lightning everywhere! When I requested you to take my errand \[to emperumAn\], you are not doing that. When I requested you to roam on my head, you are not doing that too.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **isaimingaL …..** – Oh clouds who are going towards thirumalai! If I tell you “Please convey my message”, you are not responding by saying that you would accept it. Since you are deeply engrossed in your travel to thirumalai, you are not speaking anything. If I ask you to keep your feet on my head, would you do that? Aren’t the divine feet of those who are going to thirumalai very exalted? Will such divine feet of those who are going to thirumalai be easily accessible? In SrI rAmAyaNam sundhara kANdam 68-3, sIthAppirAtti told hanuman “*viSrAntha*” – stay here for a day – but hanuman refused that and left immediately. The clouds too are going like that without keeping their feet on my head.
 
@@ -15095,6 +15157,7 @@ thiruvEngadam is emitting a glow which is shining like gold and various gems in 
 **min miLiriya …..** – similar to holding light for kings who are radiant like lightning
 
 **pOvAn vazhikkoNda** – the clouds are fully focussed on their path towards thiruvEngadam. Will they carry my message if I ask them to carry it? Will they keep their feet on my head if I request them to? Just as thirumangai AzhwAr says in periya thirumozhi 7-4-1 “*thaNchERai emperumAn thAL thozhuvAr kANmin en thalai mElArE*” (the feet of those who worship the divine feet of emperumAn who is residing at thiruchchERai will be on my head), this AzhwAr too considers the divine feet of those who proceed towards thiruvEngadam to be of high esteem.
+</details>
 </details>
 </details>
 
@@ -15181,11 +15244,9 @@ you give rain to the world and make it flourish:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-31/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram the *nAyaki* had told the clouds “Oh clouds! You are not carrying my message to him when I ask you to; you are not keeping your feet on my head when I ask you to”. Since they did not listen to her, she tells them “Even if you are not doing these, please come down here and say a few words”. Imagining that on hearing her words, the clouds said “We cannot do that; our gathering is very large; if we do not proceed now, we will get into difficulties” she tells them “You do not have to come down here; tell me a few comforting words from wherever you are”
 
@@ -15195,8 +15256,9 @@ Let us go through the pAsuram and its meanings:
 yOgangaL ungaLukku evvARu peRRIr uyiraLippAn  
 mAgangaL ellAm thirindhu nannIrgaL sumandhu nundham  
 AgangaL nOva varuththum thavamAmaruL peRRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *O mEgangaL* – Oh clouds!  
 *thirumAl* – the consort of SrI mahAlakshmi  
@@ -15220,12 +15282,14 @@ AgangaL nOva varuththum thavamAmaruL peRRadhE*
 *nOva* – to be painful  
 *varuththum* – troubling  
 *thavamAm* – would be due to penance
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh clouds! Through which means did you get the complexion equalling the divine form of sarvESvaran who is the consort of SrI mahAlakshmi? You are roaming here and there, putting your forms to difficulties, carrying the pure water which is essential and which sustains the life of all the creatures. As a result of this penance, which is tormenting your forms, you have received the grace of sarvESvaran to equal the complexion of his divine form.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **mEgangaLO** – she is calling out to the clouds so that they will realise her anguish in separation, in totality. After hearing her sadness-filled voice, anyone will stop to hear her narrative. However, these clouds did not stop; being amazed, she raises her voice so that they too will hear her. She called out in such a way that even those afar could hear her. Since it appeared to her that the clouds stopped on hearing her voice in distress, she tells them *uraiyIr* – tell me. They had not carried out what she had told them earlier – they did not go on her errand, they did not keep their divine feet on her head, they did not come near her and speak comforting words. Yet, why did she make an appeal to them submissively? This is because she did not feel any slackness or deficiency in her desire. She feels that she would be able to sustain herself if they speak just a word or two to her.
 
@@ -15238,6 +15302,7 @@ Oh clouds! Through which means did you get the complexion equalling the divine f
 **nal nIr sumandhu** – on those streets where emperumAn mercifully goes in procession during festivities in temples, people would erect *thaNNIr pandhal* (places where water is served to quench thirst), crying out “*Elakkuzhambu*” (fragrant water). In the same way, the clouds too bear pure water after taking salty water from oceans.
 
 **nundham AgangaL …** – is it because of the penance that you are doing by subjecting your forms to such difficulties that you got such a divine complexion?
+</details>
 </details>
 </details>
 
@@ -15327,11 +15392,9 @@ but we see her growing pale and her beauty being spoiled:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-32/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Clouds gathered on all sides. Looking at this, the *nAyaki* was bewildered and dazed. The *nAyaki*’s mother looks at her and thinks that he \[sarvESvaran\] is the one who controls everything just as it has been said in thaiththirIya upanishath “*bhIshAsmAth vAtha:pavathE bhIshOdhEthi sUrya*:” (out of fear for sarvESvaran wind blows, sun rises). Isn’t it his order which enables every entity to work in clockwork precision here, without having any freedom to carry out what each entity desires? When such is the case, she wonders whether protecting her daughter is a difficult task for him and calls out to him.
 
@@ -15341,8 +15404,9 @@ Let us go through the pAsuram and its meanings:
 iruLAr vinai kedachchengOl nadAvudhir IngOr peNpAl  
 poruLO ennum igazhvO ivaRRin puRaththAL enReNNO  
 theruLOm aravaNaiyIr ivaL mAmai sidhaikkinRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 aruL – mercy  
 *Ar* – to the brim  
@@ -15371,12 +15435,14 @@ aruL – mercy
 *enRu* – saying so  
 *eNNO* – is it your divine opinion?  
 *theruLOm* – we do not know
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh the one who has AdhiSEshan as your mattress! You are ruling both the expansive sky and this earth such that sins which are caused by ignorance run away, through your divine disc. In such a condition, the beautiful complexion of this *nAyaki* is continuously fading. What is the reason for this? Is it because you feel contemptuously that a girl is also an entity in these realms or is it because you think that she is outside the area of your kingdom? We do not know this.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **aruLAr thiruchchakaraththAl** – *chakkaraththAzhwAn* (divine disc) is filled to the brim with mercy. Even if sarvESvaran himself stops showering mercy, *chakkaraththAzhwAn* will be full of mercy. periya pirAtti is mercy personified. Even if such pirAtti does not show mercy, *chakkraththAzhwAn*’s mercy will not change. The opinion here is that if someone thinks of him, he will immediately rush to help that person; he has such independence. vyAkyAthA (commentator for the prabandham) periyavAchchAn piLLai calls this as *madu arugil URRUppOlE* (he is like a spring near a pond, continuously supplying water to the pond so that it never dries up). He cites the narration of chakravarthi ambarIsha (in the clan of ikshvAku). ambarIsha would observe total fasting on EkAdhaSi days \[eleventh day after full or new moon\] and on the next day, dhvAdhaSi, he would observe *pAraNam* (breaking the fast before a particular time). Once sage dhurvAsa wanted to test ambarIsha. Hence, on the day of dhvAdhaSi, he came to ambarIsha’s palace and told him that he would come to have pAraNam with the chakravarthi and went for having a bath. Despite passage of time, he did not come \[deliberately\]. ambarIsha was getting anxious since there was very little time left for breaking the fast and if he did not have anything, he would not get the benefit of observing fast on the day of EkAdhaSi. dhurvAsa would get very angry and curse him if he did not wait for the sage before taking any food item. Hence, as a compromise, he took a sip of holy water alone and waited for the sage to join him. Once dhurvAsa returned, he realised what had happened. With raging fury \[at having been slighted by ambarIsha in not waiting for him\], he wanted to curse the chakravarthi. ambarIsha realised what the sage was going to do. He thought of *chakkraththAzhwAn* to save him. That same moment, *chakkaraththAzhwAn* appeared there and started chasing sage dhurvAsa. The sage started running, seeing the divine disc. He sought refuge from all the deities such as brahmA, rudhra, indhra et al. None was willing to help him. He went to sarvESvaran himself who told him that he is under the control of his devotees and told him to take refuge under ambarIsha himself. He did that and was saved from the divine disc on ambarIsha’s request. If the divine disc looks at someone as his enemy, there is no refuge for that person other than sarvESvaran himself.
 
@@ -15395,6 +15461,7 @@ Oh the one who has AdhiSEshan as your mattress! You are ruling both the expansiv
 **aravaNaiyIr** – you do not deny your divine form to those who desire you. When the *nAyaki* is lying on the floor, do you need to recline on the bed of AdhiSEshan? If you are lying alone on the bed, could you enjoy anything?
 
 **ivaL mAmai** – her complexion is very difficult to get. Are you thinking that since you are the creator of everything, you could create her again, should she perish? Your quality of *suhrudham sarvabhUthAnAm* – friendly towards all – seems to be failing in her case. If a child falls into a well, the blame will fall on the mother. The world will say that she had pushed the child into the well. In the same way, the world will blame you for destroying her. When looking at her position and his status, there is no shortcoming for her attaining him. However, considering the delay in his coming to her rescue, the mother feels sad, fearing as to what will happen.
+</details>
 </details>
 </details>
 
@@ -15481,11 +15548,9 @@ I don’t know how to help her and keep her from worrying so:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-33/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki* is unable to tolerate until the *nAyakan* arrives. Hence she engages with *kUdal* to find out whether he would come or not \[*kUdal* is drawing a large circle on sand, either at the river or at the ocean, and drawing many smaller circles inside the large circle. If the count of the small circles is even, it would indicate that the *nAyakan* would return and if it is odd, it would indicate that he would not\]. Since this also did not yield the desired result, she gets angry with *kUdal*, as much as the anger that she would have felt had the *nAyakan*, who had separated from her, returned.
 
@@ -15495,8 +15560,9 @@ Let us go through the pAsuram and its meanings:
 udhaikkinRa nAyagam thannodum mAlE unadhu thaN thAr  
 thadhaikkinRa thaNNam thuzhAy aNivAn adhuvE manamAyp  
 padhaikkinRa mAdhin thiRaththu aRiyEn seyaRpAl adhuvE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mAlE* – Oh swAmy (lord)!  
 *Azhi* – ocean  
@@ -15524,12 +15590,14 @@ padhaikkinRa mAdhin thiRaththu aRiyEn seyaRpAl adhuvE*
 *mAdhin thiRaththu* – in the matter of the girl  
 *seyaRpAladhu­* – what you intend doing  
 *aRiyEn* – I do not know
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh my lord! She (my daughter) is kicking the ocean with her beautiful feet since the waves of the ocean are destroying the circles that she has drawn. She has a great urge to don the cool, beautiful garland of thuLasi which you are wearing. What do you intend doing in her matter? I do not know.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **sidhaikkinRa** – three different interpretations are given here: the opinion of those who were prior to parASara bhattar, the opinion of parASara bhattar and the opinion of nampiLLai. In the first two interpretations, the term *Azhi* (in both the verses *sidhaikkinRadhu Azhi* and *Azhiyaich chIRi*) refers to *kUdal*. In the first opinion, the interpretation is – she started carrying out *kUdal*. Since it did not reflect her desire, out of anger, she kicked it. bhattar’s interpretation is – *kUdal* did not hint her desire that he would come and unite with her. Instead, it hinted that he will not come. Becoming angry, she destroyed it. In nampiLLai’s interpretation, the first *Azhi* refers to *kUdal* and the second *Azhi* refers to ocean. Thus, when she drew the circles on the shore, the waves of the ocean destroyed them. Becoming angry with the ocean, she kicked the waves. Is there any precedence for a person becoming angry with ocean? The *vyAkyAtha* (commentator) periyavAchchAn piLLai cites the case of SrI rAma in SrI rAmAyaNam yudhdha kANdam 21-22 “*chApamAnaya*” (bring the bow) when he threatened to dry up the ocean with his bow and arrows when the samudhrarAjan (King of oceans) did not respond to his surrendering to him to give way for his army to cross it and reach lankA. The second reference is also from yudhdha kANdam 21-13 “*rAmO rakthAntha lOchana*” (SrI rAma had eyes which were blood red in colour due to his anger) again, in the same context.
 
@@ -15542,6 +15610,7 @@ Oh my lord! She (my daughter) is kicking the ocean with her beautiful feet since
 **unadhu thaN thAr …** – she desires to don the garland of divine thuLasi which appears to be fresher when in contact with your divine form than when it is in its plant. Her condition is similar to the one mentioned in thiruvAimozhi 2-4-9 “*pattapOdhu ezhupOdhu aRiyAL virai mattalar thaN thuzhAy ennum*” (she who does not know as to when the sun rises or sets, keeps repeating the word ‘thuLasi’ which is filled with fragrance and honey). The moment she hears the word thuLasi, she starts craving it. Her condition is similar to lakshmaNa when he says as in SrI rAmAyaNam ayOdhyA kANdam 96-23 “*pAdhasyavathE dhOsham nAham paSyAmi*” (I do not see any fault in killing this bharatha) and in SrI rAmAyaNam yudhdha kANdam 17-29 “*vadhyathAm*” (vibhIshaNa, who has come seeking refuge under SrI rAma) should be killed). Though bharatha and vibhIshaNa had come to SrI rAma with good intentions, due to excessive devotion towards SrI rAma, lakshmaNa became furious. In the same way, the *nAyaki* kicks at the ocean thinking that it is coming to harm her.
 
 **aRiyEn seyaRpAl adhuvE** – I do not know as to what you intend doing with her. Attaining him in course of time and her craving are not the means, since he is the end goal.
+</details>
 </details>
 </details>
 
@@ -15628,11 +15697,9 @@ gives to those who long for his thulasi garland:"
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-34/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki*’s mother gets worried on seeing the onset of evening, which is far worse than all the other sorrowful situations that the *nAyaki* has been in so far and wonders “How will this end for her?” All those things which the *nAyaki* enjoyed when she was together with the *nAyakan*, turned hostile for her now. All along the mother was distressed by the sorrows of her daughter. Now she feels sorry also for the lady who is in the western direction \[this is a simile for dusk time which brings with it, its own trails of sadness\]. This is similar to the situation of the pirAtti who felt sorry for various naturally occurring events in thiruvAimozhi 2-1 padhigam “*vAyum thiraiyugaLum*”. Everything that one looks at, becomes inimical.
 
@@ -15642,8 +15709,9 @@ Let us go through the pAsuram and its meanings:
 mEl pAl dhisaippeN pulambuRum mAlai ulagaLandha  
 mAl pAl thuzhAykku manam udaiyArkku nalgiRRai ellAm  
 sOlvAn pugundhu idhu Or panivAdai thuzhAginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *pAlvAy* – having milk in its mouth  
 *piRai* – crescent of moon  
@@ -15670,12 +15738,14 @@ sOlvAn pugundhu idhu Or panivAdai thuzhAginRadhE*
 *pani* – cold  
 *vAdai* – northerly wind  
 *thuzhAginRadhu* – gently hugging
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The western direction is like a lady who has lost daytime, her husband, and was crying. She had on her waist, the moon who is like a child which had milk in its mouth. At this time, the cold northerly wind gently hugged people who were waiting to get the divine garland of thuLasi from sarvESvaran, who had seized all the worlds, with the intention of stealing from those people, whatever had been given by sarvESvaran.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **pAlvAyp pirAppiLLai** – The lady called as western direction, stood with the crescent moon on her waist, crying for having lost her husband, the daytime or sUriyan. She appears like one who has lost her husband recently, crying out for him, carrying her infant who cannot even suckle properly.
 
@@ -15694,6 +15764,7 @@ The western direction is like a lady who has lost daytime, her husband, and was 
 **panivAdai** – northerly wind which is poisoned. Since it belongs to the clan of *prANan* (vital air in the body; existence), it knows where the vital air is and it tries to steal it. When queried as to what it was doing, it would say “Are we destroying the world? We are only trying to take our relative with us” and tried to destroy her.
 
 *svApadhESam* (distinguished meaning): Looking at the condition of AzhwAr for whom even favourable entities appear to be inimical because of separation from emperumAn, the SrIvaishNavas are fearing as to what will happen to his existence.
+</details>
 </details>
 </details>
 
@@ -15778,11 +15849,9 @@ How could he be so cruel to her?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-35/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 It is the basic nature of both the daughter of King janaka (sIthAppirAtti) and nammAzhwAr to consider that all the benefits which they get are due to emperumAn’s mercy and all the sorrows which they experience are due to their misfortune. When his existence cannot take place without emperumAn’s presence, AzhwAr doubts emperumAn’s ability to protect him, considering his lowly situation. Just as it is said in SrI rAmAyaqNam yudhdha kANdam 26-24 “*EshaivASam sathE lankAm svEnAnIkEna mardhithum*” (the army which went under the leadership of naLa hastened (to destroy lankA) in which each monkey cried out “Only I will destroy” and went further) wind and night time competed with each other to destroy her (*nAyaki*, AzhwAr in feminine mood).
 
@@ -15792,8 +15861,9 @@ Let us go throu0gh the pAsuram and its meanings:
 ezhA nedu Uzhi ezhundha ikkAlaththum Ingu ivaLO  
 vazhA nedum thunbaththaL enRu irangAr ammanO ilangaik  
 kuzhA nedu mAdam idiththa pirAnAr kodumaigaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *than* – belonging to self  
 *thaN* – cool  
@@ -15821,12 +15891,14 @@ vazhA* – without missing
 *kodumaigaL* – cruel acts  
 (were like this)  
 *ammanO* – how terrible
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Night time came, like an unending *kalpa kAlam* (the day of brahmA running into several millions of years) with such darkness and pervading everywhere, that one has to know objects only by feeling them and not by seeing them. She is unable to tolerate the distress of separation, thinking of emperumAn’s divine thuLasi garland while he remains unaware of her sorrows and is not showing mercy on her. How cruel is the quality of the benefactor who destroyed all the huge mansions in lankA!
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thuzhA nedum sUzh iruL enRu** – the term *thuzhA* could mean both destruction and touching \[objects\] to feel; holding tightly on to an object which has been just found so that it does not slip out of one’s hands.
 
@@ -15844,15 +15916,14 @@ Night time came, like an unending *kalpa kAlam* (the day of brahmA running into 
 
 **IngivaLO** – is her condition similar to that of the samsAris (those who are in the materialistic realm) and their position in samsAram? They had lost their forms and senses during *praLayam*. Here her existence is in question. There, it is related to primordial matter; here it is related to the AthmA. There it is *praLayam* due to water; here it is *praLayam* due to darkness. There, the water, which is visible, is destroying the form \[of sentient entities\], which is visible; here it is the invisible darkness which is trying to destroy the invisible AthmA. There, they did not realise the danger that they were in, only emperumAn was aware of their condition; here, she fully knows the danger that she is in and she has the desire too for his protection.
 
-**vazhA nedum thunbaththaL enRu irangAr** – he is not taking pity on her condition where she is in deep sorrow which will not go away. Just as it is mentioned in SrI rAmAyaNam sundhara kANdam 15-39 “*dhukkEna bubudhE sIthAm*” ((hanumAn) recognised sIthAppirAtti who was in deep sorrow); hanumAn could recognise sIthAppirAtti from her sorrowful mood. sarvESvaran did not recognise the *nAyaki*’s sorrow. *karma* (deeds from previously encountered sins and virtues) would keep whittling down as it is experienced. But her sorrow is such that it will keep increasing as it is experienced. Since this sorrow is coming on the basis of *bhagavath ruchi* (engagement with sarvESvaran), it is not possible to alter it and it is not possible to make it to be without distinction. For one \[sarvESvaran\] who is the opposite of all faults, is it not expected of him to remove the faults of those who are engaged with him and shower mercy on them? If affection \[from her\] is not needed, should her *AthmasvarUpam* (true nature of AthmA) too not be required? If he is steadfast in his stand that he will protect only during times of danger, is her anguished state of being separated from him, false?
-Is she devoted to someone else for you not to show mercy on her? If it is a fault for us to move away from you, it is also a fault for you not to come towards us \[to protect us\]. If you come to us, our total dependence on you will be sustained and if you do not come to us, your state of being our lord will be harmed. Is it not the duty of the servants to create eminence for the lord? Creating eminence for one who is complete in all aspects \[such as sarvESvaran\] is not to protect oneself under any situation. This has been demonstrated in SrI rAmAyaNam ayOdhyA kANdam 31-22 when lakshmaNa tells SrI rAma “*vaidharmyam nEha vidhyathE*” (Make me your servant; there is nothing unrighteous in this. Besides I will be accomplishing my objective of being your servant). Due to the backing of SrI rAma’s powerful shoulders, just as one inserts one’s hand into the mouth of a poisonous snake, sIthAppirAtti, while being in aSOka vanam, told rAvaNa as in SrI rAmAyaNam sundhara kANdam 22-16 “*thvam nIcha: SaSavath smrutha*:” (you, a lowly person, are said to be like a hare). For such a pirAtti, the situation now is that she doubts his ability to protect her. The reason for this is because of her doubt on her own nature, similar to the condition in which sIthAppirAtti said as in SrI rAmAyaNam sundhara kANdam 38-48 “*mamaiva dhushkrutham kinchith…*” (it is because of the faults in me that the two brothers, SrI rAma and lakshmaNa are neglecting me). If this is the case, why did she say that sarvESvaran is not showering mercy on her? The vyAkyAtha explains this by saying that she has knowledge about his quality of showering mercy but not on her nature. In other words, she has not understood his anguish. His condition has been described in SrI rAmAyaNam sundhara kANdam 36-42 “*naivadhamSAn namaSAkAn*” (he does not even drive away the insects and flies crawling on his body). This is because of the reason mentioned in the same SlOkam 36-42 “*thvathgathEnAntharAthmanA*” (his mind is fully engrossed in you), as told by hanuman to sIthAppirAtti. His mind is agitated like the agitation one sees in an ocean and not the agitation that takes place in the puddle of water under the hoof of a cow \[in other words, his distress is real and deep\]. While her condition was just as it was described in SrI rAmAyaNam sundhara kANdam 66-25 “*Urdhvam mAsAnam najIvishyE*” (I will not live for more than one month) his condition was described in sundhara kANdam 66-10 “*na jIvEyam kshaNamapi*” (I cannot live for a moment more). Both spoke about killing themselves because of the desire that each knew of the other. The vyAkyAthA quotes a few references to prove that one cannot survive without the other, as in nAnmugan thiruvandhAdhi 7 “*inRAga nALaiyEyAga inichchiRidhu ninRAlum ninnaruL en pAladhE nanRAga nAn unnai anRi ilEn kaNdAy nAraNanE nI ennai anRi ilai*” (either today or tomorrow or even after a longer time than that, your grace will certain fall on me since for me, your servant, there is no existence other than through you and for you there is no one to be protected other than me). There is no nArAyaNan without nAram (sentient entities). nArAyaNan refers both to the nature \[being the lord etc\] and the qualities \[being with motherly forbearance, simplicity etc\]. One cannot speak of a complete person if there were no incomplete (or faulty) persons; there can be no lord without servants.
+**vazhA nedum thunbaththaL enRu irangAr** – he is not taking pity on her condition where she is in deep sorrow which will not go away. Just as it is mentioned in SrI rAmAyaNam sundhara kANdam 15-39 “*dhukkEna bubudhE sIthAm*” ((hanumAn) recognised sIthAppirAtti who was in deep sorrow); hanumAn could recognise sIthAppirAtti from her sorrowful mood. sarvESvaran did not recognise the *nAyaki*’s sorrow. *karma* (deeds from previously encountered sins and virtues) would keep whittling down as it is experienced. But her sorrow is such that it will keep increasing as it is experienced. Since this sorrow is coming on the basis of *bhagavath ruchi* (engagement with sarvESvaran), it is not possible to alter it and it is not possible to make it to be without distinction. For one \[sarvESvaran\] who is the opposite of all faults, is it not expected of him to remove the faults of those who are engaged with him and shower mercy on them? If affection \[from her\] is not needed, should her *AthmasvarUpam* (true nature of AthmA) too not be required? If he is steadfast in his stand that he will protect only during times of danger, is her anguished state of being separated from him, false? Is she devoted to someone else for you not to show mercy on her? If it is a fault for us to move away from you, it is also a fault for you not to come towards us \[to protect us\]. If you come to us, our total dependence on you will be sustained and if you do not come to us, your state of being our lord will be harmed. Is it not the duty of the servants to create eminence for the lord? Creating eminence for one who is complete in all aspects \[such as sarvESvaran\] is not to protect oneself under any situation. This has been demonstrated in SrI rAmAyaNam ayOdhyA kANdam 31-22 when lakshmaNa tells SrI rAma “*vaidharmyam nEha vidhyathE*” (Make me your servant; there is nothing unrighteous in this. Besides I will be accomplishing my objective of being your servant). Due to the backing of SrI rAma’s powerful shoulders, just as one inserts one’s hand into the mouth of a poisonous snake, sIthAppirAtti, while being in aSOka vanam, told rAvaNa as in SrI rAmAyaNam sundhara kANdam 22-16 “*thvam nIcha: SaSavath smrutha*:” (you, a lowly person, are said to be like a hare). For such a pirAtti, the situation now is that she doubts his ability to protect her. The reason for this is because of her doubt on her own nature, similar to the condition in which sIthAppirAtti said as in SrI rAmAyaNam sundhara kANdam 38-48 “*mamaiva dhushkrutham kinchith…*” (it is because of the faults in me that the two brothers, SrI rAma and lakshmaNa are neglecting me). If this is the case, why did she say that sarvESvaran is not showering mercy on her? The vyAkyAtha explains this by saying that she has knowledge about his quality of showering mercy but not on her nature. In other words, she has not understood his anguish. His condition has been described in SrI rAmAyaNam sundhara kANdam 36-42 “*naivadhamSAn namaSAkAn*” (he does not even drive away the insects and flies crawling on his body). This is because of the reason mentioned in the same SlOkam 36-42 “*thvathgathEnAntharAthmanA*” (his mind is fully engrossed in you), as told by hanuman to sIthAppirAtti. His mind is agitated like the agitation one sees in an ocean and not the agitation that takes place in the puddle of water under the hoof of a cow \[in other words, his distress is real and deep\]. While her condition was just as it was described in SrI rAmAyaNam sundhara kANdam 66-25 “*Urdhvam mAsAnam najIvishyE*” (I will not live for more than one month) his condition was described in sundhara kANdam 66-10 “*na jIvEyam kshaNamapi*” (I cannot live for a moment more). Both spoke about killing themselves because of the desire that each knew of the other. The vyAkyAthA quotes a few references to prove that one cannot survive without the other, as in nAnmugan thiruvandhAdhi 7 “*inRAga nALaiyEyAga inichchiRidhu ninRAlum ninnaruL en pAladhE nanRAga nAn unnai anRi ilEn kaNdAy nAraNanE nI ennai anRi ilai*” (either today or tomorrow or even after a longer time than that, your grace will certain fall on me since for me, your servant, there is no existence other than through you and for you there is no one to be protected other than me). There is no nArAyaNan without nAram (sentient entities). nArAyaNan refers both to the nature \[being the lord etc\] and the qualities \[being with motherly forbearance, simplicity etc\]. One cannot speak of a complete person if there were no incomplete (or faulty) persons; there can be no lord without servants.
 
-**irangAr** – if he does not come, the quantum of sandalwood paste applied and its quantum which dries up and withers due to waiting for
-his arrival, appear to be doubling.
+**irangAr** – if he does not come, the quantum of sandalwood paste applied and its quantum which dries up and withers due to waiting for his arrival, appear to be doubling.
 
 **ammanO** – she says this word with the fear that she would have had if she had sighted a tiger or a snake. He is the entity who looks at everyone as “*suhrudham sarvabhUthAnAm*” (I am friendly towards all creatures), and she is scared of such an entity. thaiththirIya upanishath Anandhavalli says “*Anandham brahmaNO vidhvAn na bibhEthi kuthaSchana*” (one who knows the extent of the happiness of *brahmam* (supreme being) does not fear anything). One who has known brahmam’s Anandham need not fear the sins that he has committed knowingly. Her situation is such that despite knowing about *brahmam*, she has to be scared. The final syllable *O* refers to the cruelty of her sorrow.
 
 **ilangai . . . pirAnAr kodumaigaLE** – while interpreting this, embAr \[cousin of rAmAnujar as well as the one who succeeded him in the AchArya guruparamparai\] would say “What happened to the one who destroyed the huge mansions of lankA for the sake of one lady, by bridging the ocean and shooting arrows which carried the names of SrI rAma and lakshmaNa, and the one who destroyed the gardens such that all the coconut trees lost all their leaves and looked like tonsured heads?” thirumalai nambi \[maternal uncle of rAmAnujar as well as one of his AchAryas\] would interpret this as “He destroyed lankA out of jealousy since it appeared more beautiful than ayOdhyA and it was not due to a lady”.
+</details>
 </details>
 </details>
 
@@ -15938,11 +16009,9 @@ How could she walk with him in the terrible forest?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-36/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki* who was distressed after being separated from her *nAyakan*, could not wait till he returned and left on her own \[in search of him\]. She went through a cruel forest which had animals and people, capable of harming, sounds which caused fear in one, and paths which were dangerous. Her mother found out that her daughter was not in her bed and gets bewildered thinking “Alas! She has gone through a dangerous path. What is she doing?” In the case of the daughter in thirukkOLUr (thiruvAimozhi 6-7) decad, the mother knew as to where her daughter had gone. But in the case of this mother, she did not know as to where her daughter had gone and feels distressed.
 
@@ -15952,8 +16021,9 @@ Let us go through the pAsuram and its meanings:
 kadungAl iLaigyar thudipadum kavvaiththu aruvinaiyEn  
 nedungAlamum kaNNan nINmalarppAdham paravippeRRa  
 thodungAl osiyumidai iLamAn senRa sUzh kadamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *aruvinaiyEn* – I, having cruel sins  
 *nedungAlamum* – for a long time  
@@ -15983,12 +16053,14 @@ thodungAl osiyumidai iLamAn senRa sUzh kadamE*
 *thudi* – small drum (tambourine)  
 *padum* – created from  
 *kavvaiththu* – had a sound
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 I, who am having cruel sins, prayed to the long, lotus-like divine feet of krishNa and got this daughter. She has a waist which will quiver by merely being touched and she jumps around like a youthful deer. This girl has, however, left me. The place that she went to is a cruel forest – which has people having curved bows, who steal cows as their profession, young people who kill others and who have legs which will carry them fast and from whose drums (tambourines) a sound is created.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kodum kAl silaiyar** – just as it has been mentioned in SrI rAmAyaNam bAla kANdam 6-21 “*yOdhAnAm agni kalpAnAm pESAlAnAm mAhEshuNAm*” which describes those who are guarding the city of ayOdhyA (firebrand like skilful warriors), these people always carry their curved bows. The term *kodum kAl silaiyar* has two interpretations – it could refer to those who have bows with curved legs or it could refer to those who carry bows and who have cruel legs. In the former case, it would mean that they are constantly ready with drawn bow in order to harm others. For the bow, cruelty refers to its nature of sending another entity (arrow) to cause harm and does not go by itself to harm someone.
 
@@ -16017,6 +16089,7 @@ I, who am having cruel sins, prayed to the long, lotus-like divine feet of krish
 **iLamAn senRa** – she could not tolerate any of the difficulties which lay in that path
 
 **sUzh kadam** – the forest which had pervaded in a cruel way.
+</details>
 </details>
 </details>
 
@@ -16105,11 +16178,9 @@ who measured the world and the sky at Mahābali’s sacrifice?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-37/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 When yOgis (those who are meditating) are in meditation for a very long time, they will turn their attention towards worldly matters for a short time, in order to engage more deeply in meditation once they resume it. In the same way, he too \[nammAzhwAr\] turned his attention towards worldly objects in order to enhance his experience with matters relating to emperumAn. However, since he has been showered with knowledge and devotion without any illusion, even the worldly objects which he saw reminded him of emperumAn and tortured him further. It is as difficult to turn the AzhwArs away from the path of vEdhas, and towards worldly matters just as it is difficult to turn us away from worldly matters, and towards the path of vEdhas. Just as it is difficult to turn us away from materialistic pursuit and towards matters relating to bhagavAn, it is equally difficult to turn AzhwArs away from matters relating to bhagavAn and towards materialistic pursuits. embAr, the disciple of rAmAnujar, mercifully mentioned these two.
 
@@ -16119,8 +16190,9 @@ Let us go through the pAsuram and its meanings:
 thadamAyina pukku nIr nilai ninRa thavam idhu kol  
 kudamAdiya maNNum viNNum kulunga ulagaLandha  
 nadamAdiya perumAn uruvoththana neelangaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *neelangaL* – blue Indian water lilies  
 *immaNNum* – this earth  
@@ -16144,12 +16216,14 @@ nadamAdiya perumAn uruvoththana neelangaLE*
 *nIr* – in water  
 *nilai ninRa* – residing for a long time  
 *thavangol* – could be the penance
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 In krishNAvatharam he danced with pots such that this earth and the upper worlds shook with amazement; in thrivikramAvathAram, he measured all the worlds. The blue lilies are having a complexion much similar to the sarvESvaran who roamed like this. The reason for this could be that they paid back their three types of debts, entered water bodies with the strength of their legs, stayed there for a very long time and carried out penance.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kadamAyinagal kazhiththu** – just as it is mentioned in manusmrithi 6-35 “*ruNAnithrINyabAkruthya”* – after fulfilling the three debts owed. yajUshi kANdam says “*brahmacharyENa rushibhya***:** *yagyEna dhEvEbhya prajayApithrubhya”* – through *brhamacharyam* (observing the tenets of being a bachelor), one pays back the debt owed to rishis (sages); through yAgams (rituals involving *agni*, fire) one pays back the celestial entities and through siring children, one pays back the forefathers. Similarly, the blue lilies pay back their debts through the distress caused to their bodies in hot season, at the hottest time. Here, the body, hot season and hot time are the debts owed.
 
@@ -16166,6 +16240,7 @@ In krishNAvatharam he danced with pots such that this earth and the upper worlds
 **uruvoththana neelangaLE** – was it through paying back the debts, entering water bodies through the strength of your legs and carrying out penance over long periods that you attained equality with emperumAn in all aspects of his divine form?
 
 The vyAkyAthA says that the knowledge that AzhwAr had was such that even if he wanted to look at worldly objects due to separation from emperumAn, even those objects remind him of emperumAn only.
+</details>
 </details>
 </details>
 
@@ -16246,11 +16321,9 @@ with a dark body and lotus eyes:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-38/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, the blue coloured objects appeared like the divine form of sarvESvaran and tortured her. The divine form established itself in a superior part, the divine eyes. AzhwAr describes as to how the divine eyes tortured him such that he could not move away from them. As an example of how each part reminded of another and finally the whole, the vyAkyAthA cites SrI rAmAyaNam sundhara kANdam 36-4 “*gruhIthvA prEkshamAnA*” (taking hold \[of that ring\] and looking at it, sIthAppirAtti thought of the finger over which the ring had been placed, and felt as if she had reached her husband).
 
@@ -16260,8 +16333,9 @@ Let us go through the pAsuram and its meanings:
 pOlap polindhu emakku ellAvidaththavum pongu munnIr  
 gyAlappirAn visumbukkum pirAn maRRum nallOr pirAn  
 kOlangariya pirAn empirAn kaNNin kOlangaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *pongu* – agitating  
 *munnIr* – composed of water from three sources, viz from river, from spring and from rain  
@@ -16288,18 +16362,20 @@ kaNNin* – eyes’
 *emakku* – for us  
 *ellAvidaththavum* – at all places  
 (were gleaming)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 He is the benefactor of earth which has three types of agitating water – water from river, water from spring and water from rain; he is the benefactor of brahmA et al who are in the upper worlds; he is the benefactor of nithyasUris and mukthAthmAs; he has a dark bluish complexion; he is the benefactor for people like me. Such empeurmAn’s beautiful eyes are like a huge pond filled with lotus flowers atop a huge mountain of bluish gem, shining in all the places.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **neelaththadavarai mEl** – just as it is said in thirumAlai 2 “*pachchai mAmalai pOL mEni*” (the divine form is like a mountain made of emerald), his divine form is described here as a hill made of bluish gem.
 
 **puNdarIga . . .** – his eyes were like huge ponds of lotus flowers which had occupied his entire divine form; his divine form appeared to be full of eyes. The eyes of the beholder would focus on only on those eyes and will not see any other limb. This is something similar to SrI rangarAjasthavam 1-98 “*krupayA parayA karishyamANE sakalAngam*” (the divine eyes of periya perumAL wanted to shower mercy; hence they attempted to change all the limbs of periya perumAL into divine eyes). Those eyes were similar to the ones mentioned in chAndhOgya upanishath 16-7 “*thasyayathA kapyAsam puNdarIksham EvamakshiNI*” (they eyes were similar to lotus flower which has just then blossomed on seeing sUriyan (sUrya)).
 
-**emakku ellAvidaththavum** – those eyes followed everywhere in such a way that there is no place on earth which had not been visited upon. If one were to close the eyes so that one need not see those eyes which torment the beholder, those eyes will enter the beholder’s eyes; they will pervade everywhere. They have come to win me over, in this way. This could be compared with [thiruvAimozhi 7-7-1](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-7-1-ezhaiyar-avi/) “*sUzhavum thAmarai nANmalar pOl vandhu thOnRum kaNdIr*” (they will appear from all sides, like just then blossomed lotus flower) as well as [thiruvAimozhi 8-9-1](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-1-karu-manikka-malai/) “*karumANikka malaimEl maNiththadandhAmaraikkAdugaL pOl*” (like huge forest of lotus flowers atop a hill of dark carbuncle).
+**emakku ellAvidaththavum** – those eyes followed everywhere in such a way that there is no place on earth which had not been visited upon. If one were to close the eyes so that one need not see those eyes which torment the beholder, those eyes will enter the beholder’s eyes; they will pervade everywhere. They have come to win me over, in this way. This could be compared with thiruvAimozhi 7-7-1 “*sUzhavum thAmarai nANmalar pOl vandhu thOnRum kaNdIr*” (they will appear from all sides, like just then blossomed lotus flower) as well as thiruvAimozhi 8-9-1 “*karumANikka malaimEl maNiththadandhAmaraikkAdugaL pOl*” (like huge forest of lotus flowers atop a hill of dark carbuncle).
 
 **pongu munnIr gyAlappirAn** – he is one who keeps rendering help to those who are on this earth which is surrounded by agitating oceans which are made up of three types of water – from rivers, from springs and from rain. As an example of rendering help, the vyAkyAthA cites the instance when he kept the worlds inside his stomach during the time of deluge and protected all.
 
@@ -16312,6 +16388,7 @@ He is the benefactor of earth which has three types of agitating water – water
 **empirAn** – just as he is their lord, he is my lord too.
 
 **kaNNin kOlangaLE** – the distinguished eyes of one who is my benefactor. Just as lotus ponds have occupied the entire mountain of bluish gems, these eyes shine in all the places that I see.
+</details>
 </details>
 </details>
 
@@ -16405,11 +16482,9 @@ and put it on me to make me happy?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-39/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 She (the *nAyaki*), who had spoken about the supreme being who controls everyone and everything, has reached a stage where she speaks about one noon time.
 
@@ -16419,8 +16494,9 @@ Let us go through the pAsuram and its meanings:
 neelakkangul kaLiRellAm niRaindhana nErizhaiyIr  
 gyAlappon mAdhin maNALan thuzhAy nangaL sUzh kuzhaRkE  
 Elappunanindhu ennaimAr emmai nOkkuvadhu enRu kolO*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kOlam* – being beautiful  
 *pagal* – sUriyan (sUrya – sun)  
@@ -16448,12 +16524,14 @@ Elappunanindhu ennaimAr emmai nOkkuvadhu enRu kolO*
 *emmai – us  
 nOkkuvadhu* – protect  
 *enRu kol* – when will it be
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 A unique elephant, called as the most beautiful sUriyan, entered the western setting mountains. Immediately, a herd of elephants, called as night, with dark bluish colour, filled up the entire place. Oh my friends who are donning apt ornaments! On which day will our mothers apply the divine thuLasi garland of azhagiya maNavALan, who is the consort of SrIdhEvi and bhUdhEvi, on our dense locks and decorate us?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kOlappagal kaLiru onRu kaRpuyya** – A unique elephant called as noon, which gives happiness to those who see it, entered the setting mountains on the western side. The term noon refers to sUriyan. Why is the noon giving happiness? During noon time, each of the five senses is focussed on its work, enabling the person to sustain himself/herself since the person could bear the anguish of separation \[when the senses are not united in torturing the person\].
 
@@ -16472,6 +16550,7 @@ A unique elephant, called as the most beautiful sUriyan, entered the western set
 **ennaimAr** – she is looking up to her mothers who are keen on separating her from her *nAyakan* to get her the remedy which she needs to sustain herself. It is similar to asking for water from a person who is shutting the channel which brings in water.
 
 **emmai nOkkuvadhu enRu kolO** – he \[AzhwAr in feminine mood\] is asking as to when he will get the protection which he needs.
+</details>
 </details>
 </details>
 
@@ -16559,11 +16638,9 @@ and the cruel wind burns me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-40/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, at the end, the *nAyaki* said “*emmai nOkkuvadhu enRu kolO*?” She was wondering as to who will be her protector. A northerly breeze affects such a *nAyaki*; wind, which is the sustaining entity for life, is harming her.
 
@@ -16573,8 +16650,9 @@ Let us go through the pAsuram and its meanings:
 onRum uruvum suvadum theriyilam Ongu asurar  
 ponRum vagai puLLaiyUrvAn aruL aruLAdha innAL  
 manRil niRai pazhi thURRi ninRemmai vankARRu adumE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *enRum* – always  
 *idhu* – this  
@@ -16602,12 +16680,14 @@ manRil niRai pazhi thURRi ninRemmai vankARRu adumE*
 *kARRu* – breeze  
 *emmai* – us  
 *adum* – is harming
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 We have experienced this northerly breeze. However, we have not known any entity like this which brings with it cruel heat, form and nature. This day, sarvESvaran, who conducts garuda who annihilates the well grown demons, is not showering his mercy. This cruel breeze is spreading slanderous words in the open and is harming me, without moving out of this place.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **enRum punvAdai idhu kaNdaRidhum** – it is similar to having been born in prison and brought up only there. *punvAdai* is gentle breeze.
 
@@ -16632,6 +16712,7 @@ We have experienced this northerly breeze. However, we have not known any entity
 **adumE** – it is not even considering my femininity. It is not even thinking that it is torturing a lady.
 
 *svApadhESam* (distinguished meaning): this pAsursm narrates as to how despite staying in samsAram for a very long time, as engagement with emperumAn starts increasing, compatibility with samsAram starts disappearing.
+</details>
 </details>
 </details>
 
@@ -16722,11 +16803,9 @@ are like the soft lotuses in a pond waving in a strong wind:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-41/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 She said that it is difficult for her to survive the onslaught of this breeze and that she would perish. As soon as she said this, he showered his mercy on her.
 
@@ -16736,8 +16815,9 @@ Let us go through the pAsuram and its meanings:
 menkAR kamalaththadam pOl melindhana maNNum viNNum  
 enkARku aLavinmai kANmin enbAn oththu vAn nimirndha  
 thanpAR paNindha en pAl empirAna thadangaNgaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 maNNum – the earth  
 *viNNum* – the upper worlds  
@@ -16764,12 +16844,14 @@ maNNum – the earth
 *kamalam* – lotus flowers’  
 *thadam pOl* – like ponds  
 *polindhana* – were full of beauty
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 I worshipped the divine feet of sarvESvaran’s, of which he said “See, neither the earth nor the upper words would equal my divine feet”. How were his divine eyes towards such me? They bent towards me, just like the lotus flowers with long creepers in a pond would, when a strong breeze blows, bend towards one side.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **van kARRu . . .** – *menkAl kamalam* refers to a lotus whose stem is so slender that it cannot withstand even a gently blowing breeze. *van kARRu* refers to a breeze which blows hard without taking into consideration the gentleness of this lotus.
 
@@ -16794,6 +16876,7 @@ Whose eyes are they?
 **en pAl** – this is similar to saying *orungE maRindhu kidandhu alarndha*
 
 **empirAna thadakkangaLE** – he took the efforts for mahAbali to get the benefit. That sarvESvaran feels happy that the benefit is his, is clear from the blossoming of his divine eyes.
+</details>
 </details>
 </details>
 
@@ -16868,11 +16951,9 @@ cannot describe his beautiful color:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-42/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 There is no avathArikai written by the vyAkyAthA for this pAsuram.
 
@@ -16882,8 +16963,9 @@ Let us go through the pAsuram and its meanings:
 vaNNam kariyadhOr mAl varai pOnRu madhi vigaRpAl  
 viNNum kadandhu umbar appal mikku maRReppAl yavarkkum  
 eNNum idaththadhuvO empirAnadhu ezhil niRamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kaNNum* – divine eyes too  
 *sendhAmarai* – are like reddish coloured lotus flower  
@@ -16910,12 +16992,14 @@ eNNum idaththadhuvO empirAnadhu ezhil niRamE*
 *yavarkkum* – for nithyasUris too  
 *eNNum* – for thinking  
 *idaththadhuvO* – is it a matter?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 His divine eyes are like a reddish coloured lotus flower; his divine hands and divine feet are also like the lotus flower. His divine form is like a dark, huge mountain which is without any parallel. The beauty of such sarvESvaran, who is a benefactor for us all, is past the entities who are dwelling in *svargam*, past brahmA et al, who live beyond them, and is also past the knowledge of nithyasUris who pervade everywhere through their knowledge. Is his beauty a matter for them to think about!
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 In the previous pAsuram, he enjoyed the divine eyes of sarvESvaran by speaking of them as *empirAna thadangangaLE*. The beauty of those eyes took him to the other limbs.
 
@@ -16927,28 +17011,18 @@ In the previous pAsuram, he enjoyed the divine eyes of sarvESvaran by speaking o
 
 **vaNNam . . .** – the divine form is the means for those who swoon and fall at his divine feet to get back to life. piLLaippiLLai AzhwAn (one of the disciples of kUraththAzhwAn) would say “Just like an infant which is suckling looks at the mother’s face keenly, those who fall at his divine feet look at his divine form”
 
-***viNNum kadandhu umbar appal mikku maRReppAl yavarkkum madhi vigaRpAl eNNum idaththadhuvO empirAnadhezhil niRam***
+***viNNum kadandhu umbar appal mikku maRReppAl yavarkkum madhi vigaRpAl eNNum idaththadhuvO empirAnadhezhil niRam*
 
-**madhi vigaRpAl** – due to differences in the level of intellect. Even though there is difference in the intelligence levels of samsAris and dhEvAs (celestial entities), it is not possible to know. What is not possible to know? …
+madhi vigaRpAl** – due to differences in the level of intellect. Even though there is difference in the intelligence levels of samsAris and dhEvAs (celestial entities), it is not possible to know. What is not possible to know? …
 
 **viNNum . . .** – starting with brahmA who is the cause of samsAris and who has his place of birth at sarvESvaran and who got his knowledge through sarvESvaran, and extending to nithyasUris, is it possible to know the beauty of sarvESvaran, who is my benefactor?
 
 **empirAn** – AzhwAr celebrates how sarvESvaran manifested his beauty to him, as described in
 
-- mahAbhAratham mOksha dharmam (187-4) *nagrAhya kEnachith kvachith* –
-  he cannot be estimated by anyone, in any way
-- kEnOpanishath 1-2 *yasyAmatham thasya matham* – one who thinks that he
-  does not know (about emperumAn), knows; one who thinks that he knows,
-  does not know.
-- SrI rAmAyaNam AraNya kANdam 1-12 *rUpasamhananam lakshmIm saukumAryam
-  suvESathAm dhadhru vismithAkArA rAmasya vanavAsina:* – the sages
-  dwelling in \[dhandakAraNya\] forest saw the physical build, its
-  augustness and softness, and the fine arrangement of limbs, remaining
-  in wondrous form. Sri rAma’s softness of divine form is such that even
-  if sIthappirAtti or lakshmaNa looks at his form, it will wither away.
-  Such a *dharSan* (sight) which even the dwellers of his kingdom
-  ayOdhyA could not get, was manifested to these sages who dwell in
-  forests.
+- mahAbhAratham mOksha dharmam (187-4) *nagrAhya kEnachith kvachith* – he cannot be estimated by anyone, in any way
+- kEnOpanishath 1-2 *yasyAmatham thasya matham* – one who thinks that he does not know (about emperumAn), knows; one who thinks that he knows, does not know.
+- SrI rAmAyaNam AraNya kANdam 1-12 *rUpasamhananam lakshmIm saukumAryam suvESathAm dhadhru vismithAkArA rAmasya vanavAsina:* – the sages dwelling in \[dhandakAraNya\] forest saw the physical build, its augustness and softness, and the fine arrangement of limbs, remaining in wondrous form. Sri rAma’s softness of divine form is such that even if sIthappirAtti or lakshmaNa looks at his form, it will wither away. Such a *dharSan* (sight) which even the dwellers of his kingdom ayOdhyA could not get, was manifested to these sages who dwell in forests.
+</details>
 </details>
 </details>
 
@@ -17057,11 +17131,9 @@ or what his greatness is.”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-43/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Some people asked AzhwAr “You say that sarvESvaran is not an entity who could be attained as per our wish. Is it not possible to know about him?” He responds saying “It is not that way. With his mercy, we could know about him”.
 
@@ -17071,8 +17143,9 @@ Let us go thorugh the pAsuram and its meanings:
 aRamuyal gyAnachchamayigaL pEsilum angangellAm  
 uRavuyar gyAnachchudar viLakkAy ninRadhanRi onRum  
 peRa muyanRAr illaiyAl empirAna perumaiyaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *niRam* – due to the beauty (of the divine form)  
 *uyar* – wondrous  
@@ -17098,12 +17171,14 @@ peRa muyanRAr illaiyAl empirAna perumaiyaiyE*
 *onRum* – in any way  
 *peRa* – to attain  
 *muyanRArillai* – they did not attempt
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 People who are firmly established in the path of righteousness may instruct about the decorations, divine names, auspicious divine forms etc which had attained greatness due to emperumAn’s beauty. However, it cannot be said that they have splendorous knowledge about emperumAn’s beauty etc. They have not attempted to describe fully his incomparable greatness in any way.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **niRam . . .** – beauty is what one gets as existence after holding on to sarvESvaran. vyAkyAthA narrates about what hanuman said after looking at SrI rAma’s beauty and becoming subservient to him. SrI rAma and lakshmaNa, searching for sIthAppirAtti, had approached the place where sugrIva and others were hiding. sugrIva was worried that they could be inimical people and sent hanuman to find out about them. hanuman came to their place, saw them, and forgetting his primary task, started singing paens on them, as mentioned in SrI rAmAyaNam kishkindhA kANdam 3-14 “*simhas skandhau mahOthsAhau samadhau ivagOvrishau AyathAScha suvruthASha bhAhava: parighOpamA:*” (lion-shouldered, full of fortitude, vigorous like bulls, lengthy and circular shoulders, looking similar to clubs). sarvESvaran is that beautiful. hanuman realised that on merely seeing them, the purpose for which he came had become successful \[to befriend sugrIva and help him in getting back his wife and kingdom\]. *AyathA: AjAnubhAhu* – SrI rAma’s divine arms came down to his knees and extended further beyond. hanuman found that both SrI rAma and lakshmaNa, who is referred to as in SrI rAmAyaNam yudhdha kANdam 28-24 “*rAmasya dhakshiNObhAhu*” (right hand of SrI rAma) had not decorated themselves with any ornament. He continues, as in SrI rAmAyaNam kishkindhA kANdam 3-15 “*sarvabhUshaNa bhUshArhA: kim artham na vibhUshithA:*” (while your physique is fit for being decorated with all ornaments, why have you not decorated with any ornament?) Why have you not worn the ornaments which have lost their beauty (since they are not decorating you)? Some kings would take a vow that they would not drink milk or eat betel leaves until they won over a particular king. Have you too taken a vow that you will not wear ornaments until you annihilate the enemies of sages in forests? Or are you not wearing ornaments thinking that you could attract monkeys roaming in the forest such as me with your external beauty?
 
@@ -17128,6 +17203,7 @@ People who are firmly established in the path of righteousness may instruct abou
 **uyar gyAnachchudar viLakkAy ninRadhanRi** – they will get distinguished knowledge about that one mode alone. Apart from that . . .
 
 **perumaiyai onRum peRa muyanRArillaiyAl** – they had not attempted to attain the knowledge about emperumAn’s greatness. They could not say anything in full about his greatness other than what he had manifested to them out of his mercy.
+</details>
 </details>
 </details>
 ## ०४५ पॆरुङ्गेविलार् तम्
@@ -17212,11 +17288,9 @@ O ignorant heart, only he can remove our births:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-44/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 There is no avathArikai for this pAasuram.
 
@@ -17226,8 +17300,9 @@ Let us go through the pAsuram and its meanings:
 orungE piRazha vaiththAr ivvakAlam oruvar nam pOl  
 varungEzhbavar uLarE thollai vAzhiyanjUzh piRappum  
 marungE varappeRumE sollu vAzhi mada nenjamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *perum kEzhalAr* – varAhapperumAL (divine wild boar) who has a huge form  
 *tham* – his  
@@ -17256,12 +17331,14 @@ Am* – beautiful (being cruel)
 *nenjamE* – oh heart!  
 *sollu* – tell  
 *vAzhi* – may you live long
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 varAhap perumAn (Sriman nArAyaNa who incarnated as the divine wild boar) with his huge divine form, kept his divine eyes which were like blossomed lotus flowers, completely upon me. Is there anyone else, during this time, who had got the benefit just like we had obtained? When such is the situation, could the cycle of births, which is like a huge ocean surrounding us and which cannot be crossed, come near us? Oh my mind! You please tell. May you live long.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **perum kEzhalAr** – In the previous pAsuram, AzhwAr had said that we cannot attain sarvESvaran through our efforts and that he attained sarvESvaran through his mercy. Some people asked AzhwAr, who was joyous because of this “You seem happy that sarvESvaran manifested himself to us who are standing in the middle of samsAram. Would the benefit of crossing this samsAram last eternally for us?” He responds through this pAsuram saying that for those who got total mercy through him, there is no shortcoming. varAha avathAram (incarnation as divine wild boar), who protected bhUmippirAtti, the protected entity, was very huge. Just as it is mentioned in nAchchiyAr thirumozhi 11-8 “*mAsudambil nIr vArA*” he let all the dirt gather on his divine form \[to appear as natural as a boar\]. Just as SrI rAma said in SrI rAmAyaNam yudhdha KANdam 120-11 “*AthmAnam mAnusham manyE*” (I am rAma, the son of dhaSaratha and I am a human being), the radiance of this *varAha* was such that even the radiance of SrI vaikuntanAthan was no match for this. Just as it has been said in thiruvAimozhi 3-3-6 “*en mEL pAsam vaiththa param sudar sOdhiyai ISan vAnavarkkenban enRAl adhu thEsamO*” he manifested himself to many, including monkeys, who had not known him. When such is the case, is it apt to say that he manifested himself to those who knew him?
 
@@ -17282,6 +17359,7 @@ varAhap perumAn (Sriman nArAyaNa who incarnated as the divine wild boar) with hi
 **thollai . . .** – when such is the situation, will the cycle of births, which is very ancient, which has grown without any shortcoming, which is full of faults and which surrounds us wherever we go, come anywhewre near those who are related to me? ALavandhAr had said in SthOthra rathnam 5 “*madhanvayAnAm*” (those who are related to me); AzhwAr says that no ill will befall him or those who are related to him.
 
 **sollu vAzhi mada nenjamE** – Oh heart, you have been roaming around everywhere, giving your opinion on everything. Tell me on this. This AzhwAr is going to say in the 66^(th) pAsuram of this prabandham “*vaigundham annAL kuzhalvAy virai poL viNdugaL vArum malaruLavO*”. Oh heart! You are obedient to me. May you live long.
+</details>
 </details>
 </details>
 
@@ -17374,11 +17452,9 @@ but wanders sweetly with him:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-45/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr praised his heart saying “*vAzhi mada nenjamE*”. His heart asked him “Why should you praise me like this? What did I do?” He replied saying “You have been here all along to explain the relationship between sarvESvaran and me. Now, you have become the target of his mercy. You have become friendly with him. Was it not because of you that I too got this fortune?” Having celebrated like this, the previous experience (between AzhwAr and sarvESvaran) became like a dream, with the experience limited to internal faculty (mind). AzhwAr desired external union and since that did not fructify, AzhwAr became upset. Looking at his distressed condition, his divine mind asked him “What should I do here?” AzhwAr told his mind “Go to the divine feet of narashimhan who tore the heart of hiraNyakasipu and inform him of my condition”. The mind too went, but did not return, which made AzhwAr to become more afflicted. While he desired to be united with *perum kEzhalAr* (sarvESvaran in varAhAvathAram), why is he sending his mind to narasimhAvathAram? Since both the incarnations were benevolent towards followers, he sent the messenger to the latter. In the previous pAsuram when he called his heart as *mada nenjamE* (Oh obedient heart!) it too, not refusing, became favourable towards him and agreed to carry out his task. Now he is disgusted with the same heart. Why did he praise it earlier and why is he disgusted with it now? The mind created deep desire in him for sarvESvaran and nurtured that desire to such an extent that AzhwAr could not sustain himself without uniting with him. Instead of fulfilling that task by being together with him, the heart deserted him. Hence he is disgusted with it. The mind \[in all these vyAkyAnams, mind and heart are interchangeably used\], apart from being the reason for creating a relationship with sarvESvaran, should also be the reason for attaining *mOksham* (uniting with sarvESvaran in paramapadham). While sarvESvaran is the reason for *mOksham*, why is AzhwAr saying that mind is the casue for *mOksham*? Just as it has been mentioned in SrI rAmAyaNam kishkindhA kANdam 1-127 “*raraksha dharmENa balEna cha*” ((lakshmaNa vigilantly) protected (SrI rAma) (with an undespaired mind and) even by his virtue and strength), AzhwAr’s mind should have stayed with him until he attained sarvESvaran and told him “Whatever troubles you have had, I too had experienced with you”. While the words of those who say that only sarvESvaran is the means \[for attaining him\] are uttered after discriminating between what is apt and what is inapt, there are certain requirements from the chEthana (sentient entity) too who wishes to attain *mOksham*. First he should exist. Even if he exists, he should engage with the means; he should know the *purushArtham* (end-goal or benefit) which is apt for him and a heart which helps to develop *ruchi* (interest / taste) in that benefit. Moreover, he should shun the other means, carrying out activities which alone will be apt for sarvESvaran. When sarvESvaran himself is the means and readily available, the reason for the chEthana to continue in samsAram is because the requirements mentioned above have not developed in him. Thus, when the heart should have stayed with him until he attained his end-goal, since it did not do, he is upset with his heart.
 
@@ -17388,8 +17464,9 @@ Let us go through the pAsiuram and its meanings
 vida nenjai uRRAr vidavO amaiyum appon peyarOn  
 thadanenjam kINda pirAnAr thamadhikkIzh vidappOyth  
 thida nenjamAy emmai nIththu inRu thARum thiriginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *appon peyarOn* – that hiraNyakaSipu’s  
 *thadam* – broad  
@@ -17416,12 +17493,14 @@ thida nenjamAy emmai nIththu inRu thARum thiriginRadhE*
 *uRRAr* – those who had planned  
 *vida* – to drop (that activity)  
 *amaiyum* – will be apt
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 I sent my mind with the intention of taking refuge under the divine feet of narasimhan, who had torn the broad chest of hiraNyakaSipu. My mind which went like this, instead of returning to me, stayed firmly there itself, considering those divine feet as an apt place for itself. Those who think that our mind is obedient to us and is ours, and who are planning to send it on an errand, would do well to drop that firmness.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **mada nenjam enRum thamadhenRum** – there is a wrong impression among many that their minds are obedient to them. The mind has been provided by sarvESvaran as an aid along with the physical form to enable the chEthana (sentient entity) to reach his end-goal. Hence they may consider the mind as theirs. Moreover, apart from the physical form and the five senses, sarvESvaran had provided the heart to propel the chEthana towards the end-goal and to create an interest in it. This being the case, there is no fault in thinking that the heart is one’s own. If one were obedient to another and the other person becomes distressed, the obedient entity should stand by that person and tell him “I am also suffering the same difficulties which you suffered”. Also, one who is a *SEshan* (carrying out servitude) should reveal his master’s fame and good qualities. However, AzhwAr says that the heart does not have these qualities.
 
@@ -17462,6 +17541,7 @@ AzhwAr is mentioning a connection that he has with him.
 **emmai nIththu** – leaving me aside, completely.
 
 **inRu . . .** – let us at the least hear that the heart felt bad saying “Now that I have left him, to whom will he cry about his distress in separation? How bad that we have left him like this?” The heart was roaming around, like this.
+</details>
 </details>
 </details>
 
@@ -17550,11 +17630,9 @@ What will happen to my gentle daughter?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-46/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki*’s mother, looking at the distress of her daughter in separation (from the *nAyakan*) after being united with him, wonders as to what will happen to her, considering the greatness of various things which torment her as well as considering her softness.
 
@@ -17564,8 +17642,9 @@ Let us go through the pAsuram and its meanings:
 soriginRadhu adhuvumadhu kaNNan viNNUr thozhavE  
 sariginRadhu sangam thaNNandhuyAkku vaNNam payalai  
 viriginRadhu muzhu meyyum ennAngol en melliyaRkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vadamArudham* – northerly wind  
 *thiriginRadhu* – is blowing  
@@ -17591,12 +17670,14 @@ viriginRadhu muzhu meyyum ennAngol en melliyaRkE*
 *viriginRadhu* – pervaded  
 *en melliyaRku* – for my soft-natured daughter  
 *en Angol* – will anything harmful happen (later)?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The northerly wind is blowing everywhere. Moon is showering cruel fire. Other entities such as the evil cuckoo etc are also raining fire, just like the moon. Since my daughter is thinking of continuously enjoying SrIvaikuNtam, the dwelling place of krishNa, her bangle is slipping out of her hands since her desire is not getting fulfilled. Due to her desire for his cool, beautiful divine thuLasi garland, her natural complexion is fading and she is becoming pale. Where will all these end for my daughter?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thiriginRadhu vada mArudham** – Just like an elephant in rut would size up a man and roam around, the northerly wind was roaming here and there. Waiting for the moment when the *nAyakan*’s glance would move away from her face, it wanted to harm her and was roaming around. Another interpretation – normally, northerly breeze would be cool. But it changed its nature and blew hot.
 
@@ -17619,6 +17700,7 @@ The northerly wind is blowing everywhere. Moon is showering cruel fire. Other en
 **ennAngol . . . .** – the *nAyikA*’s mother wonders “if even the northerly breeze could turn her complexion into a pale colour, if these things too happen (entire body becoming pale, bangles slipping out etc) what will happen to her?”
 
 *svApadhESam* (distinguished meaning): AzhwAr sings through the pAsuram of those who were nearby, and who felt, on seeing his natural softness and distressed condition as well as the entity that he desired is confidential “Would we lose him forever?” seeing his condition in separation.
+</details>
 </details>
 </details>
 
@@ -17715,11 +17797,9 @@ I hope that is true:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-47/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr felt as if he was deprived of strength, wondering as to why he was being kept in samsAram. sarvESvaran thought in his divine mind “He feels that he is on fire while in samsAram because he feels that he is staying there for himself. If I tell him ‘You are here for my sake’ he will be able to sustain. Moreover, that is also the nature that he wishes to attain”. He told AzhwAr “AzhwIr! Do not feel anguished. There is no connection for you with this samsAram; you are not living here for your sake; it is only for my sake. We want to bring out a few pAsurams (hymns) through you, which will appeal to me as well as to those who are with me. We wanted to bring out our qualities such as simplicity etc through those pAsurams. Is it not for this that we kept you here?” On hearing this, AzhwAr thought “Then there is no hurdle. If it is going to be aligned to my true nature and it is the one which I am going to attain, there is no issue at all”. He is amazed that sarvESvaran is accomplishing this task through him and speaks about sarvESvaran’s quality of considering him as an object worthy of attention.
 
@@ -17729,8 +17809,9 @@ Let us go through the pAsuram and its meanings:
 selliya selgaiththu ulagai enkANum ennAlum thannaich  
 cholliya sUzhal thirumAl avan kavi yAdhu kaRREn  
 palliyin sollum sollAk koLvadhu uNdO paNdu paNdE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *melliyal* – being soft  
 *Akkai* – having a form  
@@ -17755,12 +17836,14 @@ palliyin sollum sollAk koLvadhu uNdO paNdu paNdE*
 *sollum* – whatever it says  
 *sollAk koLvadhu* – recognising as true (whether it is favourable or unfavourable)  
 *uNdu* – has been in vogue
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 A worm, which has a soft form, is born in this samsAram which is like a wound. What will the worm, which keeps getting tossed about inside that wound, know about the world? sarvESvaran, who has unlimited greatness, who is an amazing entity and who is the consort of SrI mahAlakshmi, made me, who has no capability in anything, to speak about his qualities. I learnt from him all those words of praise \[about him\]. Is it not in vogue from time immemorial to consider the sounds of a lizard as subtly hinting about the future?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **melliyal Akkaik kirumi** – There is nothing among his svarUpam (true nature), *rUpam* (divine form), *guNam* (auspicious qualities), *aiSvaryam* (wealth) etc which is known to me. He decided to carry out the task of explaining about him through me who knows nothing about him.
 
@@ -17793,6 +17876,7 @@ A worm, which has a soft form, is born in this samsAram which is like a wound. W
 **palliyin sollum . . . .** – when a person with very little knowledge starts saying something, one with deep knowledge would correct it and complete it. Lizard would make some sounds such as *nathu nathu* which would be meaningless. However, learned people would make use of that sound for their favourable / unfavourable events. Similarly, I had said some gibberish which came to me at various points of time and he corrected them as if to refer to his auspicious qualities and accepted them.
 
 **paNdu paNdE** – from time immemorial, we have seen respect for lizard’s sounds like this. sarvESvaran made that to be seen in AzhwAr’s matter, by all.
+</details>
 </details>
 </details>
 
@@ -17886,11 +17970,9 @@ this darkness of the night also makes me suffer:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-48/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Earlier, AzhwAr was wondering whether sarvESvaran had not blessed him in a distinguished way. In the previous pAsuram, he realised that he has been showered with distinguished mercy by sarvESvaran. He now wonders “Though he has showered his mercy, why is he still keeping me in samsAram which is a hurdle for enjoying him continuously?” Due to this distress of separation from sarvESvaran, he assumes the mood of pirAtti (consort of sarvESvaran). After being united with sarvESvaran and having separated from him, the *nAyaki*, unable to tolerate this distress, tells how she is suffering in the night time. Or, these words could be taken to have been spoken by her friend.
 
@@ -17900,8 +17982,9 @@ Let us go through the pAsuram and its meanings:
 kaNdum aRivadhum kEtpadhum yAmilam kALavaNNa  
 vaNdundhuzhAyp perumAn madhusUdhanan dhAmOdharan  
 uNdum umizhndhum kadAya maNNEranna oNNudhalE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kALam* – dark  
 *vaNNam* – having colour  
@@ -17931,12 +18014,14 @@ dhAmOdharan* – sarvESvaran who has the (scar of) the rope tied around his stom
 *kaNdum* – seen  
 *aRindhum ilam* – have not known  
 *kEtpadhum ilam* – have not heard of
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran has the divine thuLasi garland from which dark coloured beetles are drinking honey; he killed the demon madhu and has the \[scar of the\] rope with which yaSOdhAppirAtti had tied him \[when he stole butter during his incarnation as krishNa\] on his divine stomach. Oh one who has a beautiful forehead which is as beautiful as the earth which that sarvESvaran swallowed during deluge, spat out during creation and protected! We have seen different types of nights in the past. However, have we seen or heard of or known a night which has spread out as much as this?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **paNdum palapala vIngiruL kANdum** – In earlier times too, she has spent several nights in distress due to separation from him. AzhwAr says that just as sage mArkaNdEya has seen several deluges, he too has suffered in distress over several nights in the past.
 
@@ -17957,6 +18042,7 @@ sarvESvaran has the divine thuLasi garland from which dark coloured beetles are 
 **maNNEranna** – when it is considered that she is an entity to be protected by him, she is like bhUmi (earth). If this pAsuram is considered to have been recited by the *nAyaki*, the meaning will be – just like bhUmippirAtti was protected by you from being annihilated during deluge, if I have to exist after being caught by this dark night, it will be with your assistance only; if it is to be considered as having been recited by the *nAyaki*’s friend, the meaning will be – you should understand that he is not one who will see his wealth being destroyed; he is one who will look at with consideration. Just as he had protected bhUmippirAtti from deluge, he will not leave until he protects you too from the sadness of this night.
 
 **oNNudhalE** – I had cited an example (bhUmi) only to illustrate that you are his wealth. However, will that bhUmi match you? Don’t you alone have the beauty of form which will attract him?
+</details>
 </details>
 </details>
 
@@ -18040,11 +18126,9 @@ and falls to the ground:
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-49/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, he had mentioned about how he had not seen a long night and suffered distress like this. Just as it is said in bhagavath gIthA 10-9 “*bodhayantha: parasparam*” (enlightening one another), the *nAyakan* comes to console her. The distance which SrI rAma had covered only by walking for fourteen years, was covered by him in one afternoon time when he realised the agitation that bharathAzhwAn had. In the same way, the *nAyakan* is coming with a great urge. He tells the charioteer certain words then.
 
@@ -18054,8 +18138,9 @@ Let us go through the pAsuram and its meanings:
 naNNudhal vENdum valava kadAginRu thEn navinRa  
 viNmudhal nAyagan nINmudi veN muththa vAsigaiththAy  
 maNmudhal sErvuRRu aruvi seyyA niRkum mAmalaikkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *valava* – Oh charioteer, who is strong!  
 *oN* – beautiful  
@@ -18082,12 +18167,14 @@ maNmudhal sErvuRRu aruvi seyyA niRkum mAmalaikkE*
 *nam thEr* – our chariot  
 *kadAginRu* – conducting  
 *naNNudhal vENdum* – we should reach
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The *nAyakan* tells his charioteer “Oh charioteer who is strong! Before the complexion of *nAyaki*, who has a beautiful forhead, changes colour, drive the chariot fast \[to her place\]. We should go fast towards thirumalai hills which have the character of the whitish pearls which are present on the long crown of the lord of paramapadham and which have rivers which start from the peak and flow abundantly towards earth”
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **oNNudhal mAmai oLi payavAmai** – the beautiful complexion of *nAyaki* who has a beautifully radiant forehead. Radiance is the brightness in the complexion. Before that radiance becomes dull …
 
@@ -18110,6 +18197,7 @@ The *nAyakan* tells his charioteer “Oh charioteer who is strong! Before the co
 **aruvi seyyA niRkum malaikkE** – all our difficulties will be removed once we reach there. nAchchiyAr thirumozohi 8-3 says *kuLir aruvi vEngadam* – thiruvEngadam (thirumalai) which is with cool streams.
 
 *svApadhESam* (distinguished meaning): looking at the anguish of AzhwAr in separation, the followers of sarvESvaran come quickly to console him. Just as pirAtti (SrI mahAlakshmi) forgot all about mithilA after attaining SrInivAsan who is standing amidst cool streams, AzhwAr also forgot about \[AzhwAr\]thirunagari and the followers are rushing to see him in this state.
+</details>
 </details>
 </details>
 
@@ -18195,11 +18283,9 @@ Does the ocean want to have them back because they belong to it?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-50/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Before the *nAyakan* could reach her, the *nAyaki* heard the noise from ocean and reveals how it distressed her. SrI rAma wanted to cover the distance, which he had travelled over fourteen years by foot, within an afternoon. Knowing that bharthAzhwAn would not be able to tolerate even that, he sent hanuman as his messenger to tell bharathan that he was on his way. Until someone is sent as a messenger to her, all the things which she sees appear to cause her harm. SrI rAma tells hanuman as in SrIrAmAyaNam yudhdha kANdam SlOkam 125-17 “*sangathyA bharatha*: *SrImAn rAjyEnArthi svayam bhavEth* l *praSAsthum vasudhAm sarvAmakhilAm raghunandhana*: ll” (bharathAan who is full of the wealth of servitude and devotion, could continue to rule over ayOdhyA should he wish to do so, since he has been ruling it for many years). There are two interpretations for this SlOkam – some learned people, looking at it superficially, would say that since bharathan has been ruling for a long time, he would have developed a desire and a hold on the kingdom. Thus, if bharathan wishes to continue to rule over the kingdom, SrI rAma would not wish to go to ayOdhyA and would rather stay at sage bharathwAja’s ASram (hermitage) itself. Since he thought this way, he sent hanuman ahead of him on an errand. Our pUrvAchAryars (preceptors) considered that this opinion did not gel with SrI rAma’s greatness. The correct meaning of this SlOkam, in our pUrvAchAryas’ opinion, is this \[given as the reasoning of SrI rAma\]: as per dhaSarathan’s order and due to the boon which kaikEyi had obtained, we had given the kingdom to bharathan. bharathan followed us to the forest and said “Oh rAma! If you delay returning to ayOdhyA even by a day, I will not be able to sustain my life”. We are now returning after fourteen years. When he is in a state of bliss upon seeing us, we will tell him “You get ready for the coronation”. In the supreme happiness of seeing us, due to bewilderment, he would accept it instead of saying “I will not”. dhaSarathan wanted to see us being coronated. But he could not live to see that. To reverse that, we will be ecstatic to see our child bharathan being coronated. Hence you go ahead, he told hanuman and sent him.
 
@@ -18213,8 +18299,9 @@ Let us go thorugh the pAsuram and its meanings:
 alai kaNdu koNda amudham koLLAdhu kadal baradhar  
 vilai koNdu thandha sangam ivai vEriththuzhAyth thuNaiyAth  
 thulai koNdu thAyam kiLarndhu koLvAn oththu azhaikkinRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kadal* – ocean  
 *malai* – manthara hill  
@@ -18240,12 +18327,14 @@ thulai koNdu thAyam kiLarndhu koLvAn oththu azhaikkinRadhE*
 *koLvAn oththu* – as if taking  
 *kiLarndhu* – agitatingly  
 *azhaikkinRadhu* – makes a noise
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran had done great benefits such as keeping the manthara mountain as the churning shaft, the snake vAsuki as the churning rope and churned the ocean to obtain nectar. The ocean did not accept that nectar which was taken from it in such a way that its waves rose up. Traders in pearl had taken payment from me (*nAyaki*) and given me bangles. The ocean, with the support of divine thuLasi garland, with the thought of destroying me, is making huge noise in order to take these bangles from me, just like relatives would partake of their share in a property.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **malai koNdu maththA** – sarvESvaran made the immovable mountain to move.
 
@@ -18257,8 +18346,7 @@ sarvESvaran had done great benefits such as keeping the manthara mountain as the
 
 **pirAn** – he benefited me by manifesting the beauty of his divine form to me. He is AzhwAr’s nectar.
 
-**alai kaNdu . . .** – he churned he ocean in such a way that the sand at the bottom rose to the top and the sand at the top sank to the bottom, by planting the mountain manthara at the centre of the ocean’s heart like a mammoth pestle. He took away the nectar from the ocean. The ocean did not have the courage to go to him to retrieve its nectar from him. Just as it has been mentioned in nAchchiyAr thirumozhi 10-9
-“*kadalE kadalE unnaik kadaindhu kalakkuRuththu..*” the ocean did not go to him to trouble him; instead it is creating distress for me. In this world, it has become natural for strong people to show their strength towards the weak ones.
+**alai kaNdu . . .** – he churned he ocean in such a way that the sand at the bottom rose to the top and the sand at the top sank to the bottom, by planting the mountain manthara at the centre of the ocean’s heart like a mammoth pestle. He took away the nectar from the ocean. The ocean did not have the courage to go to him to retrieve its nectar from him. Just as it has been mentioned in nAchchiyAr thirumozhi 10-9 “*kadalE kadalE unnaik kadaindhu kalakkuRuththu..*” the ocean did not go to him to trouble him; instead it is creating distress for me. In this world, it has become natural for strong people to show their strength towards the weak ones.
 
 **baradhar** – the ocean is attempting to take the bangles which I had bought from the pearl traders after payment of money. Did we go near the ocean on our own?
 
@@ -18269,6 +18357,7 @@ sarvESvaran had done great benefits such as keeping the manthara mountain as the
 **thAyam . . .** – even after a land had got changed hands four or five times, the relatives of the original owner of the property would stake their claim on that land. In the same way, the ocean, on seeing the bangles on *nAyaki*’s hands, claimed that these bangles came from it (from conches which are in the ocean), and is trying to take them away.
 
 **azhaikkinRadhE** – it is calling like a waylaying robber. When the omnipotent entity immersed a huge pestle inside it, churned it with the power of his shoulders and took away nectar from it, this ocean did not have the capability to challenge him and retrieve that nectar. Since I am a helpless lady, it is trying to harm me. The vyAkyAtha cites an example of how the sounds made by the ocean troubled the *nAyaki*, from a SlOkam in SrI rAmAyaNam kishkindhA kANdam “*nisvanam chakravAkAnAm niSamya sahachArinAm puNdarIka visAlAkshI kathamEshA bhavishyathi*” (on merely hearing the noise made by chakravAka birds when they fly, sIthAppirAtti will be joyous; what sort of difficulty is she in, who has eyes like lotus flower?) Just as the noise made by the birds brought memories of sIthAppirAtti to SrI rAma and troubled him, the sound made by the ocean troubled the *nAyaki*.
+</details>
 </details>
 </details>
 
@@ -18356,11 +18445,9 @@ it looks as if she were shedding tears and saying,
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-51/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This is in the classification of *kAla mayakkuth* thuRai (similar to pAsurams 7 and 18) which occurs due to bewilderment regarding time. *nAyakan* who had promised to return by monsoon time, is delaying his return. With the monsoon having arrived, *nAyaki* is in distress since he has not returned yet. Her friend tells her “This is not rainy season. What you are seeing now is not rain, but the tears of bhUmippirAtti (bhUdhEvi)”, thus bewildering the *nAyaki* into thinking that it is not rainy season.
 
@@ -18370,8 +18457,9 @@ Let us go through the pAsuram and its meanings:
 mazhaikkaN madandhai aravaNai ERa maN mAdhar viN vAy  
 azhaiththup pulambi mulai malai mEl ninRum ARugaLAy  
 mazhaik kaNNa nIr thirumAl kodiyAn enRu vArginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *alarvAy* – having been born in a lotus flower  
 *mazhaikkaN* – having a cool glance, just like rain \[in terms of coolness\]  
@@ -18396,12 +18484,14 @@ mazhaik kaNNa nIr thirumAl kodiyAn enRu vArginRadhE*
 *mazhaik kaNNIr* – tears like rainfall  
 *ARugaLAy* – like rivers  
 *vArginRadhu* – created copiously
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The bluish ocean invited periya pirAtti who was born in a lotus flower and who has a glance, as cool as the rain. Taking hold of the whitish waves of that ocean, periya pirAtti, along with her lord, sarvESvaran, started mercifully to ascend the mattress of AdhiSEshan. At that time, bhUmippirAtti, standing atop the mountains which are like her bosoms, calling out loudly from the sky, started wailing saying “The consort of SrI mahAlakshmi is a cruel entity” and started letting down her tears of rainfall copiously, like rivers.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **azhaikkum karum kadal** – in line with the saying “*apAm api Suklam*” – the colour of water is white. However, when it is in abundance, it would appear to be dark. With the bottom portion of the ocean appearing dark and the top portion appearing white (because of the white coloured waves), it appeared like a place made with bluish gems having whitish steps. When SrI rAma was on the mAlyavAn mountain along with lakshmaNa, he told lakshmaNa looking at the clouds, as in SrI rAmAyaNam kishkindhA kANdam 28-4 “*Sakyam ambaram Aruhya mEgha sOpAna pankthibhi*: \| *kutaja arjuna mAlAbhir alankarthum dhivAkara*: \|\|” (it appears that it is possible to decorate the supreme entity, who is at the centre of sUryamaNdala, through the steps of clouds, with wild jasmine and other flowers). He said that there is a deficiency in this. While garlanding the supreme entity, it is necessary to go with one’s wife, just as it is mentioned in Sri rAmAyaNam ayOdhyA kANdam 6-1 “*saha pathnyA viSAlAkshyA nArAyaNamupAgatham*” (SrI rAma meditated on SrIman nArAyaNa along with sIthAppirAtti, who has wide eyes). While sIthA was with us then, she is not here now to help us. This is the deficiency.
 
@@ -18434,6 +18524,7 @@ While it is the normal rainy season, the *nAyaki*’s friend tells her “While 
 When sarvESvaran is united with periya pirAtti, both bhUdhEvii and neeLAdhEvi would think that he has united with their soul and when he is united with bhUdhEvi and neeLAdhEvi, periya pirAtti would think that he has united with her bosoms and shoulders. Thinking like this is their true nature. Since he is without any limit, everyone has to enjoy him together. When such is their true nature, how is it said that bhUdhEvi is wailing on seeing sarvESvaran being united with periya pirAtti? Our pUrvAchAryars prior to ALavandhAr would explain this saying “bhUdhEvi is in tears because when sarvESvaran and periya pirAtti are together, we are unable to help them by bringing them flowers, sandalwood paste etc” ALavandhAr explained it by quoting thiruvAimozhi 9-2-10 “*vadiviNai illA malarmagaL*”- I have made such periya pirAtti who is unparalleled in her beauty and soft nature to shiver in the cool water and being carried away by the ocean even as I remained as a mattress for her – and wept because of that. parASara bhattar on hearing this would say “There is no need for all these explanations. The *nAyaki* on hearing such inapt explanation from her friend would have thought ‘How is this possible?’ By the time she analyses this and decides on it, the *nAyakan* would have returned. AzhwAr would have mercifully said this, for this position”
 
 *svApadhESam* (distinguished meaning): Since AzhwAr cannot sustain himself without attaining sarvESvaran, he has to be consoled by pointing to events which take place nearby, which may not be true.
+</details>
 </details>
 </details>
 
@@ -18518,11 +18609,9 @@ and fan her with it:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-3/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Though the friend had said that it is not the rainy season, in the previous pAsuram, it was raining steadily like a true rainy season. Since the *nAyakan* who had promised to return before the rains had not returned, the *nAyaki* fell down unconsciously. Her relatives who had seen this were bewildered, not knowing the reason for her behaviour. They thought that this must be the act of a lowly deity and started engaging in activities to remedy the situation. An old, knowledgeable woman, who was passing that way and who knew her real condition, told them “The remedies which you are trying to carry out will not revive her. Carry out the remedy which I am going to tell you”
 
@@ -18532,8 +18621,9 @@ Let us go through the pAsuram and its meanings:
 sIrAyina dheyva nal nOy idhu dheyvaththaNNandhuzhAyth  
 thArAyinum thazhaiyAyinum thaNkombadhAyinum kIzh  
 vErAyinum ninRa maNNAyinum koNdu vIsuminE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *ivaL* – this *nAyaki  
 vAr* Ayina – apt bodice with which to tie  
@@ -18560,12 +18650,14 @@ vAr* Ayina – apt bodice with which to tie
 *maNNAyium* – whether it is the soil  
 *koNdu* – bringing that  
 *vIsumin* – blow it such that the wind from that \[object\] falls on her
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The *nAyaki*’s bosoms are apt to be tied with a bodice. The disease that she has is a distinguished one, caused by SrIman nArAyaNan, the lord of nithyasUris and the one who has auspicious qualities. Obtain the cool, beautiful flower of thuLasi plant or its petals or its stem or its root or the soil from which the plant sprouted and blow it on her such that the wind from that falls on her.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vArAyina mulayAL ivaL** – she is not in a position to accept the harsh remedies which you are carrying out towards a lowly deity. Isn’t her position such that without wasting time, you have to carry out a remedy immediately?
 
@@ -18626,6 +18718,7 @@ It is due to the connection between the cause of her disease \[sarvESvaran\] and
 **dheyvam . . .** – try to save her by bringing a material which, through its contact with the supreme entity, has his true nature, such as the leaves of thuLasi, or its stem or its root or the soil from which the thuLasi plant sprouted. With other medicines (obtained through the grace of other deities), only harm will result while medicines which are connected with sarvESvaran, even if they are far removed from sarvESvaran, will be the apt remedy. Just as it has been mentioned in thiruvAimozhi 3-7-9 “*endhai pirAn thanakku adiyAr adiyAr tham adiyAr adiyAr….*” it is enough if someone has direct contact with sarvESvaran or contact through several of his followers in a lineage. That alone will do.
 
 *svApadhESam* (distinguished meaning): This pAsuram brings out AzhwAr’s belief that contact with other deities will be the cause of destruction of one’s existence and contact with any material which has even a remote connection with sarvESvaran will be the cause for one’s existence
+</details>
 </details>
 </details>
 
@@ -18708,11 +18801,9 @@ Help me reach his faultless feet:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-53/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, a lady who was going that side said “fan her with any material \[related to emperumAn\] even if it is the soil \[from which his divine thuLasi had sprouted\]” However, there was no need to do anything like that. It appeared that from her words and activities, one would know that she is conscious. When a person is afflicted with deep hunger, he would be able to tolerate it if he were asleep. However, it is not possible to bear that hunger if he were awake. In the same way, since she was unconscious in the previous pAsuram, it appeared to be normal. She had forgotten him for sometime. Since she is awake now, she can sustain herself only if someone comes from there \[from the *nAyakan*\] or someone goes from her side as a messenger to him and to await his arrival. It did not appear that anyone would come from there. From her side, there was none who could walk to his place. She is sending beetles which are near her, to go as her messenger to him.
 
@@ -18722,8 +18813,9 @@ Let us go through the pAsuram and its meanings:
 pEsumbadiyanna pEsiyum pOvadhu ney thodu uNdu  
 Esumbadiyanna seyyum emmIsar viNNOr piRAnAr  
 mAsinmalaradikkIzh emmaichchErvikkum vaNdugaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *viNNOr* – for nithyasUris  
 *pirAnAr* – being their lord  
@@ -18749,12 +18841,14 @@ mAsinmalaradikkIzh emmaichchErvikkum vaNdugaLE*
 *pEsumbadi* – whatever is to be spoken (there)  
 *anna* – those words  
 *pEsiyum pOvadhu* – should speak (in our presence)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh beetles! You have the capability to take us under the faultless, flower-like soft divine feet of sarvESvaran who was spoken of derisively after he stole and ate butter from the houses of those who were in thiruvAyppAdi (SrI gOkulam) and who is the lord of nithyasUris. You are flying with widespread wings. It will be easy for you to reach paramapadham where he dwells. Please tell us the words which you are going to tell there.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vIsum siRagAl** – The term *vIsugai* refers to swaying, speed and being widespread.
 
@@ -18772,8 +18866,7 @@ Oh beetles! You have the capability to take us under the faultless, flower-like 
 
 **mAsin malaradi** – his divine, soft feet which are without any fault. It is not that he goes to someone only after that person sends him a messenger since he had not gone to that person, saying “Oh, I forgot completely”. Even if someone were to send him a message, he would put the words in the messenger’s mouth.
 
-The vyAkyAthA explains the SlOkam 40-3 in SrI rAmAyaNam sundhara kANdam “*yathA tham purusha vyAgram gAthrai: SOka abhikarSithai*: \|
-*samspriSEyam sakAmA aham thathA kuru dhayAm mayi* \|\|” (due to grief, my form has become very enervated. I wish to embrace that tiger among men, SrI rAma. Show mercy on me and fulfil my desire) \[this SlOkam tells how sIthAppirAtti informs hanuman about her condition and her desire, so that he could take that message to SrI rAma\]
+The vyAkyAthA explains the SlOkam 40-3 in SrI rAmAyaNam sundhara kANdam “*yathA tham purusha vyAgram gAthrai: SOka abhikarSithai*: \| *samspriSEyam sakAmA aham thathA kuru dhayAm mayi* \|\|” (due to grief, my form has become very enervated. I wish to embrace that tiger among men, SrI rAma. Show mercy on me and fulfil my desire) \[this SlOkam tells how sIthAppirAtti informs hanuman about her condition and her desire, so that he could take that message to SrI rAma\]
 
 *yathA tham purusha vyAgram* – I don’t have to think that time has passed and that I have to tell him something to make him do it. He is like a male tiger who is capable of carrying out whatever he thinks of, the moment he thinks about it.
 
@@ -18786,6 +18879,7 @@ The vyAkyAthA explains the SlOkam 40-3 in SrI rAmAyaNam sundhara kANdam “*yath
 **emmaich chErvikkum vaNdugaLE** – Aren’t you the beetles who feel that you would realise your *svarUpam* (true nature) only if you unite me with him?
 
 *svApadhESam* (distinguished meaning): AzhwAr is conveying his distress in separation to sarvESvaran’s divine heart through the mode of sending messengers.
+</details>
 </details>
 </details>
 
@@ -18883,11 +18977,9 @@ Have you ever seen such flowers anywhere else?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-54/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan* comes and unites with the *nAyaki* after she sends him her errand. Subsequently the time to separate from her came. In order to make her sustain herself even in separation, he praises her so that she thinks “Oh, such a person will not delay in returning”. This comes under the classification of *nalam pArAttudhal* (similar to pAsuram 14). SrI rAma too praised sIthAppirAtti as mentioned in SrI rAmAyaNam ayOdhyA kANdam 26-20 “*kulE mahathi sambhUthE*” (Oh one who was born in a great clan!)
 
@@ -18897,8 +18989,9 @@ Let us go through the pAsuram and its meanings:
 uNdu kaLiththu uzhalvIrkku onRu uraikkiyam EnamonRAy  
 maNdugaLAdi vaigundham annAL kuzhalvAy virai pOl  
 viNdugaL vArum malar uLavO num viyalidaththE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vaNdugaLO –* Oh beetles!  
 *nIrppU* – among the flowers in water  
@@ -18928,14 +19021,16 @@ viNdugaL vArum malar uLavO num viyalidaththE*
 *viyal* – amazing  
 *idaththu* – places  
 *uLadhO* – is it there?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 (This has been told by the *nAyakan* to the beetles)
 
 Oh beetles! I am going to tell you all, who are drinking honey from flowers which are present on water, on land and on trees and are roaming happily. Please come and listen to me. Among the places where you keep roaming, have you seen the sweet fragrance on flowers, which you are seeing on the locks of this *nAyaki* who is as enjoyable as the paramapadham of sarvESvaran who incarnated as a unique wild boar and took on all the dust which is present on this earth?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vandugaLO vammin** – Oh beetles! Please come here.
 
@@ -18950,6 +19045,7 @@ Oh beetles! I am going to tell you all, who are drinking honey from flowers whic
 **vindugaL . . .** – Have you seen among the flowers on the wonderful earth where you roam around fully, any fragrance like this, such that you will not bother about passage of time?
 
 *svApadhESam* (distinguished meaning): SrIvaishNavas enjoy the auspicious qualities of sarvESvaran in his para, vyUha, vibhava etc forms (sarvESvaran in paramapadham, in thiruppARkadal, in incarnations etc). They are asked “Among all the qualities which you enjoy there, have you seen any quality similar to the one that AzhwAr has?” In other words, the greatness of *bhAgavatha* (follower of sarvESvaran) is higher than that of *bhagavAn* (sarvESvaran). vyAkyAthA quotes from thaiththirIya upanishath nArAyaNavalli “*ambasyapArE bhuvanasya madhyE nAkasya prushtE*” wherein *ambasya* is taken as being equivalent to vyUham, *bhuvanasya* is taken as being equivalent to vibhavam and archchai, and *nAkasya* is taken as being equivalent to param. These are the three different types of flowers mentioned in the first line.
+</details>
 </details>
 </details>
 
@@ -19037,11 +19133,9 @@ I am happy:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-55/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan*, after being united with the *nAyaki* for some time, separated from her. The *nAyaki*’s friend realised that there was a delay in his returning and that the *nAyaki* was in distress because of that. The friend thought “Her sadness due to the separation is so harsh; there is no sign of his returning; she will decide that there is no reason for her to be alive anymore. Thus, will we lose her?” The *nAyaki* realised her friend’s predicament. At that time, by chance, the *nAyaki* felt that there was a connection with a material which had a connection with him. She tells her friend “Without your knowledge, a connection happened just now, with him. Hence, you do not have to feat about my position”. She narrates the connection that she got, to her friend.
 
@@ -19051,8 +19145,9 @@ Let us go through the pAsuram and its meanings:
 uyalidam peRRu uyndham anjalam thOzhi Or thaN thenRal vandhu  
 ayalidai yArum aRindhilar am pUndhuzhAyin in thEn  
 puyaludai nIrmaiyinAl thadaviRRu en pulan kalanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *am* – beautiful  
 *thOzhi* – Oh friend!  
@@ -19084,14 +19179,16 @@ puyaludai nIrmaiyinAl thadaviRRu en pulan kalanE*
 *thadaviRRu* – touched  
 *ayalidai yArum* – none in the vicinity  
 *aRindhilar* – knew (it)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 (The *nAyaki* tells her friend)
 
 Oh beautiful friend! Due to a distinguished merciful act of sarvESvaran who is the benefactor of this amazing earth, I got an opportunity to uplift myself and live. Do not fear. The cool, southerly breeze, carrying honey from the flowers of divine thuLasi, and with the nature of clouds, came here and blew gently on my senses and my ornaments. None here knew it.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 The friend told *nAyaki* “If we have to get his mercy just as *bhUmi* (earth) had got, we should have something with us \[which he likes\]. But we do not know as to what it is” …
 
@@ -19132,6 +19229,7 @@ The friend asks her as to what happened further? . . . .
 **thadaviRRu en pulan kalanE** – it gently touched all my sensory organs and all my ornaments. It touched my sensory organs as if to satisfy their thirst and the ornaments so that they do not slip out of my limbs. Thus the *nAyaki* tells her friend as to how the *nAyakan* united with her.
 
 *svApadhESam* (distinguished meaning): AzhwAr describes that he survived due to the knowledge of sarvESvaran’s auspicious qualities. thaiththirIya upanishath Anandhavalli says *Anandham brahmaNO vidhvAn nabibhEthi kuthaSchana* – one who knows about the joyfulness of brahmam (sarvESvaran) does not fear anything.
+</details>
 </details>
 </details>
 
@@ -19219,11 +19317,9 @@ No one will gossip about us—our love is true:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-56/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 After being united with the *nAyaki*, when the *nAyakan* separated from her, his distress became more acute. Though he had to separate from her for a reason, just as it is mentioned in SrI rAmAyaNam sundhara kANdam 66-10 “*na jIvEyam kshaNamapi*” (I cannot live even for a moment without her), his distress in separation was very difficult for him. Looking at his distress in separation and a lack of liveliness in him, the *nAyakan*’s friend told him “The way you are distressed about one issue, without engaging with other matters, does not fit well with your leadership qualities” and tried to bring him back to normal situation. The *nAyakan* tells him “You are speaking like this since you do not know how those who have been the target of her glance have suffered. If you too experience her glance, you would not speak like this” denying his accusation.
 
@@ -19233,8 +19329,9 @@ Let us go thorugh the pAsuram and its meanings:
 vilakkuNdu ulAginRu vEl vizhikkinRana kaNNan kaiyAl  
 malakkuNdu amudham surandha maRikadal pOnRavaRRAl  
 kalakkuNda nAnRu kaNdAr emmai yArum kazhaRalarE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *pulam* – visible  
 *kuNdalam* – having ear-rings  
@@ -19260,12 +19357,14 @@ kalakkuNda nAnRu kaNdAr emmai yArum kazhaRalarE*
 *yArum* – whosoever  
 *ennai* – me  
 *kazhaRalar* – will not admonish
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The eyes of the *nAyaki* which appear to be battling each other, present on her lotus-like face having beautiful ear rings, are separated by the nose, which is like a creeper. The two eyes are moving around, looking in a cruel way, like a spear. Just like the ocean which was agitated by the divine hands of krishNa and secreted the nectar, I too am bewildered. Whosoever had seen me at that time, would not find fault with me.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **pulakkuNdala . . .** – The *nAyakan*’s friend had spoken about the condition of *nAyakan* without knowing the facts. The *nAyakan* tells him about the eyes of the *nAyaki* so that he will realise as to what would happen if he were to undergo a similar experience. He would then say “Oh my bad! What all did he suffer? How did he manage?” The ear rings of the *nAyaki* are capable of stealing all the sensory organs. They are present on her face which looks like a lotus flower. The term *kuNdalam* would also refer to a circular shape. If the text is *polakkuNdalam*, it would refer to golden ear-rings.
 
@@ -19286,6 +19385,7 @@ The eyes of the *nAyaki* which appear to be battling each other, present on her 
 **emmai yArum kazhaRalarE** – apart from you, a friend who knows my nature well, even those who have not known me, will not speak a word ill of me.
 
 *svApadhESam* (distinguished meaning): SrIvaishNavas were fully engaged with AzhwAr’s *SrIvaishNavaSrI* (wealth of AzhwAr’s service). They could not be retrieved even by showing them matters relating to sarvESvaran. This pAsuram depicts such a position of SrIvaishNavas, who remained just like madhurakavi AzhwAr who said as in kaNNinuN siRuththAmbu 2 “*dhEvumaRRaRiyEn*” (I do not know of any deity other than nammAzhwAr). They will take a liking to matters relating to sarvESvaran only because AzhwAr liked them, just like the saying *bhavatha: paramOmatha:.*
+</details>
 </details>
 </details>
 
@@ -19368,11 +19468,9 @@ for the lotus-eyed Kaṇṇan to measure:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-57/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr now narrates an incident carried out by sarvESvaran by which the different types of fatigue experienced earlier get negated. He kept his divine feet on the heads of everyone, without discriminating between those who are favourable to him (his followers) and those who are not favourable to him (his enemies). Through this, he said that there is none who he considers as an enemy. AzhwAr mercifully mentions that after doing all these activities, sarvESvaran remained as if he had not done anything.
 
@@ -19382,8 +19480,9 @@ Let us go through the pAsuram and its meanings:
 nizhaRara ellA visumbum niRaindhadhu nINda aNdaththu  
 uzhaRalar gyAnach chudar viLakkAy uyarndhOrai illA  
 azhaRalar thAmaraikkaNNan ennO ingu aLakkinRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *onRu* – being single  
 *kazhal thalamE* – divine foot itself  
@@ -19409,12 +19508,14 @@ azhaRalar thAmaraikkaNNan ennO ingu aLakkinRadhE*
 *ingu* – at this place  
 *aLakkinRadhu* – measuring  
 *ennO* – what is it?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 One divine foot measured such that the entire world came under it. The other divine foot grew, went up the sky such that it pervaded all the words above and gave shadow to the ones below. What is krishNa, who keeps roaming all over the universe, who has a radiant, self-illuminating knowledge and who has eyes which are like lotus flowers which have blossomed in slush, measuring in my case?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kazhaRalamonRE nilamuzhudAyiRRu** – as soon as a drop of water \[from mahAbali\] fell on \[sarvESvaran’s\] divine hand, one divine foot spread out such that the entire earth came under it. *kazhaRalam* – kazhal thalam (foot)
 
@@ -19447,6 +19548,7 @@ The vyAkyAthA cites the reference of bhagavath gIthA 7-16 “*Artha: jigyAsu art
 **ennO ingu aLakkinRadhE** – We could not see the joy of having measured. There should be a time interval for saying that he measured. Even that time interval was not seen. Since he stood in the same place, can we say that he measured? Only if a step has been moved after keeping one step could it be said that something has been measured. Thus, none saw him measuring. Alternatively, it could be said that even as he kept his divine foot on the heads of everyone, without any reason, he stood as if he had done nothing. AzhwAr feels exhilarated in his divine mind, thinking as to what he cannot do.
 
 **ennO ingu aLakkinRadhE** – Will anyone measure if the entity to be measured is extremely small and the entity, which is measuring it, is too large? Thus, the opinion here is that since the people to be protected are very small, he stood as if he has nothing to do.
+</details>
 </details>
 </details>
 
@@ -19527,11 +19629,9 @@ I have done bad karma:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-58/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr was joyous, praising the incarnation of thrivikrama, by saying “sarvESvaran, who is difficult to attain in SrIvaikuNtam, incarnated here and made himself easily approachable”. While his separation from sarvESvaran when he was in SrIvaikuNtam did not trouble him much, AzhwAr felt very sad due to his separation from sarvESvaran despite his coming here and taking residence. He attained the state of a pirAtti (AzhwAr in feminine form). Though there was a connection with sarvESvaran, since he did not come to see the *nAyaki* (AzhwAr in feminine form) during night time, which is the apt time for being together, she was unable to bear the distress of being separated from him now, after being united with him earlier. Her cry of “This night is harmful to me” is recited by her mother, in this pAsuram.
 
@@ -19541,8 +19641,9 @@ Let us go through the pAsuram and its meanings:
 kuLapperum kAdhalil nILiyavAyuLa Ongu munnIr  
 vaLapperu nAdan madhusUdhanan ennum valvinaiyEn  
 thaLapperu nINmuRuval seyyavAya thadamulaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *val* – being cruel  
 *vinaiyEn* – as my daughter, who has sins  
@@ -19574,14 +19675,16 @@ thaLapperu nINmuRuval seyyavAya thadamulaiyE*
 *nAdan* – one who has land  
 *madhusUdhanan* – destroyer of demon madhu  
 *ennum* – she will say so
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 (The mother is speaking with reference to the state of her daughter)
 
 Being the daughter of me has cruel sins, she has greatness of a soft smile similar to jasmine buds, reddish lips and expansive bosoms. She says “The night times, which are crueler than *kalpams* which are very difficult to measure, are longer and bigger than my desire which is present in my mind for the cool, divine thuLasi. madhusUdhanan has the expansive earth which is surrounded by ocean, which is formed from the three types of water and which is huge”.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **aLapparum thanmaiyavvUzhiyam kangul** – night times, which are as long as *praLayam* (deluge) are difficult to measure even for sarvESvaran who measured with his divine feet the immeasurable entities too. If it is possible for him to measure them, wouldn’t he have appeared during the night? These nights have as their nature, the quality of being immeasurable.
 
@@ -19608,6 +19711,7 @@ What is the reason for the mother saying that it is her sin which is the reason 
 **thadamulaiyE** – due to the separation from sarvESvaran, the bosom appeared like the ear of corn which has drooped. It appeared that the time frame set by the *nAyakan* was insufficient.
 
 *svApadhESam* (distinghished meaning) – this refers to the words of SrIvaishNavas who speak of the distress of separation caused by the incongruence of the connection and knowledge of true nature of AzhwAr with the time suitable for enjoyment.
+</details>
 </details>
 </details>
 
@@ -19692,11 +19796,9 @@ Is Thiruvenkaṭam the hill where he stays?’”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/periya-thirumozhi-1-3-5/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, she \[the *nAyaki*\] had said “*thaLapperu nINmuRuval seyyavAya thadamulai vaLapperu nAdan madhusUdhan ennum*”. Her mother says “What is surprising about her saying such words in her youthful state? Isn’t this how she has been thinking even in her childhood days?”
 
@@ -19706,8 +19808,9 @@ Let us go through the pAsuram and its meanings:
 kalaiyO araiyillai nAvO kuzhaRum* *kadal maNNellAm  
 vilaiyO ena miLirum kaN ivaL paramE perumAn  
 malaiyO thiruvEngadam enRu kaRkinRa vAsagamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mulaiyO* – if one considers her bosom  
 *muzhumuRRum* – even a little bit  
@@ -19732,12 +19835,14 @@ malaiyO thiruvEngadam enRu kaRkinRa vAsagamE*
 *kaRkinRa* – learning  
 *vAsagam* – spoken word  
 *ivaL paramE* – is it apt for her in her state?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The bosoms of this girl have not sprouted. Her locks which are dense and beautiful are short. The dress which she wears does not sit well on her waist. Her tongue has not grown out of her child-like gibberish way of speaking. However her eyes are sparkling such that one could say that even the earth, surrounded by ocean, is not equivalent in terms of compensation for them. Her words saying that sarvESvaran’s divine hill is thiruvEngadam is indeed surprising.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **mulaiyO . . .** – these words are best said after reaching a certain stage \[in the development of a girl’s life\].
 
@@ -19762,6 +19867,7 @@ The bosoms of this girl have not sprouted. Her locks which are dense and beautif
 **kaRkinRa vAsagam** – the words spoken by her; alternatively, the words taught by her mothers so that they could hear them from her mouth. thiruvAimozhi 6-5-7 says “*ivaL vAyanagaL thirundha*” (to appear clearly from her mouth). The verse could be arranged as *ivaL paramE perumAL malaiyO thiruvEngadamenRu kaRkinRa vAsagamE* in which the meanings would be as given till now; alternatively, the words could be arranged as *perumAL malai thiruvEngadamenRu kaRkinRa vAsagamE O ivaL paramE* in which case, the sound *O ivaL paramE* would indicate astonishment.
 
 *svApadhEsam* (distinguished meaning): Just as it has been mentioned in SrI rAmAyaNam bAla kANdam 18-28 “*bAlyAth prabhruthi susnigdha*:” (amiable since childhood) and thiruvAimozhi 2-3-3 ”*aRiyAkkAlaththuLLE*” (at that age when I did not know about servitude), this pAsuram speaks about how AzhwAr’s engagement with matters relating to emperumAn has always been his sustaining force.
+</details>
 </details>
 </details>
 
@@ -19840,11 +19946,9 @@ and was born as a baby there:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-60/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, the *nAyaki*’s mother, after hearing her saying “*perumAn malaiyO thiruvEngadam enRu kaRkinRa vAsagamE*” elucidated it. On hearing this explanation, AzhwAr returned to his original form \[from his feminine form\]. Once he realises his true nature, since he is always engaged with krishNAvathAram, he is once again amazed \[at the simplicity of that avathAram\] .
 
@@ -19854,8 +19958,9 @@ Let us go through the pAsuram and its meanings:
 nAyagan nAyagar ellAm thozhumavan gyAlam muRRum  
 vEyagamAyinum sOrAvagai iraNdE adiyAl  
 thAyavan AykkulamAy vandhu thOnRiRRu nam iRaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thollai vAnavar tham* – for nithyasUris who have been present from time immemorial  
 *nAyagan* – as the lord  
@@ -19871,12 +19976,14 @@ thAyavan AykkulamAy vandhu thOnRiRRu nam iRaiyE*
 *vandhu thOnRiRRu* – that he came and incarnated  
 *vAsagam seyvadhu* – to narrate it  
 *nam paramE* – is it possible for us?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Is it possible for us to speak about the incarnation, in the clan of herdsfolk, of one who is the lord of nithyasUris who have been present from time immemorial, who is worshipped by brahmA who is the lord of celestial entities, who measured this world with just two steps without leaving space even for a bamboo pole to be planted and who is our lord?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vAsagam seyvadhu nam paramE** – apart from being unconscious, as mentioned in thiruvAimozhi 1-3-1 “*eththiRam*” (how amazing!), is it possible for us to praise sarvESvaran? Why can’t we praise him through pAsurams? . . .
 
@@ -19899,6 +20006,7 @@ Is it possible for us to speak about the incarnation, in the clan of herdsfolk, 
 **AykkulamAy** – just as bruhadhAraNyaka upanishath 5-5 says “*bAlyEnathishtAsEth*” (leaving aside the qualities of silence and not being silent, one becomes a brahmA gyANi (knowing about sarvESvaran)), if a samsAri gains even a little bit of wisdom, he will not manifest his expertise. When such is the case, what is surprising when sarvESvaran, who is omniscient, hides all his supreme nature etc and does not reveal about himself? SrI rAmAyaNam ayOdhyA kANda, 1-7 says “*jagyE vishNu: sanAthana*:” (vishNu, the eternal entity, was indeed born) – when those who attained him and those who have been there from time immemorial do not take birth here, is it possible to praise him when he is born here?
 
 **vandhu thOnRiRRu** – didn’t SrI vishNu purANam 5-3-2 say “*AvirbhUtham*” (he appeared)? \[bhagavAn’s incarnations are unlike AthmAs assuming bodies, by their karma\]
+</details>
 </details>
 </details>
 
@@ -19982,11 +20090,9 @@ Is this right, O lord?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-61/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr was reminiscing about krishNavathAram. He felt saddened that he had not been born in this world, during that time. Due to the pain of this separation, he returned to his earlier feminine mood (as *nAyaki*). Her mother says that the sounds of the ocean aggravated her distress of separation.
 
@@ -19996,8 +20102,9 @@ Let us go through the pAsuram and its meanings:
 aRaiyO ena ninRu adhirum karungadal IngivaL than  
 niRaiyO ini un thiruvaruLAl anRik kApparidhAl  
 muRaiyO aravaNaimEl paLLi koNda mugil vaNNanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *karum kadal* – **ocean which has a dark complexion  
 *irakkinum* – even if beseeched  
@@ -20020,12 +20127,14 @@ muRaiyO aravaNaimEl paLLi koNda mugil vaNNanE*
 *un thiruvaruLAl anRi* – other than by your mercy (with any other entity)  
 *kAppu aridhu* – difficult to protect  
 *muRaiyO* – (is this) apt?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The dark ocean, despite being beseeched by her, is not taking any pity on her, even though she is without any support. The ocean is like those who are making a war-cry, being very firm. How cruel is this! Oh lord, who is having the complexion of cloud and who is reclining on the mattress, AdhiSEshan! Her situation is such that she cannot be protected by anything other than your mercy, henceforth. Is her condition proper?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **irakkinum IngOr peNpAl enavum iRaiyO irangAdhu** – this ocean is not taking even a little bit of pity on her despite her falling at its feet, saying “taking refuge is indeed a great act which manifests her state”, despite hinting “she is without any help and has no other refuge”. This is similar to revealing our weakness to those who harm us, thus giving them an opportunity to harm us even more. vyAkyAthA cites SrI rAmAyaNam yudhdha kANdam SlOkam 21-8 “*adhya mE maraNam vAtha tharaNam sAgarasya vA*” (Sri rAma says that today either he should cross the ocean or die). Even after SrI rAma performed SaraNAgathi (surrendered) to the king of ocean, he did not come. However, the moment he strung the arrow on his bow, he came helter-skelter. Thus, the ocean will not take pity for SaraNAgathi, but will, for the arrow. It will not consider SaraNAgathi but will take pity when faced with death.
 
@@ -20046,6 +20155,7 @@ The dark ocean, despite being beseeched by her, is not taking any pity on her, e
 **mugil vaNNanE** – when a person was reading out this line, embAr (disciple and successor of ramAnujar) \[sarcastically\] told him “even after she has called out so much, if he is not going to turn in her direction, he should be a great sage. Hence, instead of saying *mugil vaNNan*, call him as *mugil vaNNar* (the end syllable *ar* in *vaNNar* is an honorific term, indicating respect while the end syllable *an* in *vaNNan* indicates someone who is of same status or lower status). Even if one gets hit with stick, the person who is hitting should be addressed respectfully” embAr is one who takes delight in the togetherness of perumAL and pirAtti; here, he takes the side of pirAtti when they are separated \[and shows his anger on perumAL who is delaying in uniting with pirAtti\].
 
 *svApadhESam* (distinguished meaning): This pAsuram illustrates how the distress in separation makes one to destroy one’s *svarUpam* (true nature) to attain the end benefit, instead of waiting for the appropriate time, in line with one’s *svarUpam*.
+</details>
 </details>
 </details>
 
@@ -20125,11 +20235,9 @@ my heart thinks of him constantly without stopping:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-62/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 She had asked him whether it was correct (*muRaiyO?*) in the previous pAsuram. The *nAyakan* came immediately and looked at her with comforting eyes.
 
@@ -20139,8 +20247,9 @@ Let us go through the pAsuram and its meanings:
 thaNmen kamalaththadam pOl polindhana thAm ivaiyO  
 kaNNan thirumAL thirumugam thannOdum kAdhal seydhERku  
 eNNam pugundhu adiyEnOdu ikkAlam irukkinRavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vaNNam* – due to colour  
 *sivandhuLa* – becoming red  
@@ -20164,18 +20273,20 @@ eNNam pugundhu adiyEnOdu ikkAlam irukkinRavE*
 *adiyEnodu* – with me, the servitor  
 *ikkAlam* – during the present time  
 *irukkinRavE* – are present
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The eyes \[of sarvESvaran\] are reddish in colour, are the sustaining force for nithyasUris who are in SrIvaikuNtam due to their refreshingly cool glance and are splendorous like cool, soft lotus flowers which have blossomed in a pond. These eyes entered my heart on their own, when I was with the intention of desiring the divine face of Sriya:pathi, the obedient kaNNan, and are present without leaving me.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vaNNam sivandhuLa** – the divine eyes of sarvESvaran are reddish as a natural corollary of not having seen AzhwAr. With this term *vaNNam sivandhuLa*, it is opined that these were like this even earlier. The distress of separation is similar to what SrI rAma had said in SrI rAmAyaNam sundhara kANdam 66-10 “*najIvEyam kshaNamapi*” (I cannot live even for a moment (without sIthAppirAtti)). The implication is that the reddishness in the eyes which happened due to not seeing AzhwAr, has now gone.
 
 **vAnAdu amarum kuLir vizhiya** – those in *thripAdhvibhUthi* (SrIvaikuNtam which is three times bigger than *leelAvibhUthi*, the materialistic realm) sustain themselves through these divine eyes. The divine eyes are cool, so that they \[nithyasUris\] could sustain themselves. Sustenance for them is through eating, dressing and living, because of the divine eyes. They are *dhArakam, pOshakam* and *bhOgyam* (water as sustaining material, food as nourishment and betel leaves as enjoyment) for nithyasUris.
 
-****thaN . . .** – the divine eyes appear like a pond whose surface is full of just blossomed lotus flowers which are cool and soft.
+thaN . . .** – the divine eyes appear like a pond whose surface is full of just blossomed lotus flowers which are cool and soft.
 
 **thAmivaiyO** – just as it has been mentioned in chAndhOgya upanishath 1-6-7 “*thasya yathA kapyAsam puNdarIkam Evam akshiNI*”, we have heard through those who recite vEdhams that sarvESvaran’s divine eyes are like just blossomed lotus flowers. Would they be like these?
 
@@ -20190,6 +20301,7 @@ The eyes \[of sarvESvaran\] are reddish in colour, are the sustaining force for 
 **ikkAlam** – I do not know if the reason for the benefit that I had attained \[of his divine eyes entering me\] had happened earlier.
 
 **irukkinRavE** – just as it has been said in chAdhOgya upanishath 8-15 “*na cha punarAvarthathE* ” (those who reach SrIvaikuNtam do not return), it appears as if mOksham has been attained. It appeared that he would not separate again from her. It appeared that he had come right in front of her.
+</details>
 </details>
 </details>
 
@@ -20281,11 +20393,9 @@ because he cannot get a ripe one:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-63/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the earlier pAsuram AzhwAr had said that sarvESvaran had glanced at him with his divine eyes and showered his mercy on him. He analysed this saying “Why did he glance at me with his divine eyes instead of at his favourable ones?” He concludes saying “I had recited his divine names superficially and not even wholeheartedly. It could be because of this”
 
@@ -20295,8 +20405,9 @@ Let us go through the pAsuram and its meanings:
 thiruththALiNai nilaththEvar vaNanguvar yAmum avA  
 orukkA vinaiyodum emmodum nondhu kaniyinmaiyil  
 karukkAy kadippavar pOl thirunAmachchol kaRRanamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *irukku* – being mentioned in *rig vEdham* (one of the four parts of sacred texts)  
 *Ar* – completely (explaining the true nature of supreme entity)  
@@ -20320,12 +20431,14 @@ karukkAy kadippavar pOl thirunAmachchol kaRRanamE*
 *kadippavar pOl* – those who eat  
 *thirunAmachchol* – divine names without following the meanings  
 *kaRRanamE* – learnt
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 brAhmaNas who are referred to as celestial entities on earth, keep worshipping the two divine feet \[of sarvESvaran\] which measured all the worlds, through purusha sUktham seen in rig vEdham, which explains the true nature of the supreme entity, without transgressing from the path of righteousness. We grieve at our sins and our nature which are a hurdle to realise our desire of worshipping in a similar way. Consequently, we learnt only to recite the divine names of sarvESvaran, just as those who eat only unripened fruit since ripened fruit is not available.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **irukkAr mozhiyAl** – Due to the distinguished knowledge of those who had carried out *prapaththi* (SaraNAgathi, or act of surrendering) to SarvESvaran, through the lines mentioned in rig vEdham, the lands where crops grow to a meagre extent as well as arid lands became fully grown lands. The vyAkyAthA says that there is no need to feel bewildered that in vEdhams, terms such as Sambhu et al denote rudhra, brahmA et al as eminent entities. This is because the distinguished divine word of nArAyaNan as mentioned in places describing sarvESvaran’s *svarUpam, rUpam, guNam, vibhUthi* (true nature, divine form, auspicious qualities and wealth respectively) is superior to everything else. In other words, he says that in nArAyaNa anuvAkam, only sarvESvaran is spoken of. In yajur AraNyakam, the verse *sarvE vEdhA yathraikambhavathi* refers to the fact that only nArAyaNan is being recited in everything \[including the defining names of all entities\]. Since all the terms which refer to eminent entities in this nArAyaNa anuvAkam speak only about nArAyaNan, it should be considered that all the terms refer only to him.
 
@@ -20348,6 +20461,7 @@ Alternative explanation:
 **avA . . .** – there is a sin which enables the desire which is there for worldly matters to be diverted towards matters related to sarvESvaran. It is referred to as *bhakthi* \[devotion\]. Could *bhakthi* be termed as sin? Since it is the cause for suffering when one does not attain bhagavAn, it can be termed as a sin.
 
 **kani inmaiyil karukkAy kadippavar pOl** – just as those who eat the unripened fruit when ripened ones are not available, AzhwAr had to make do with reciting divine names. He wanted to see sarvESvaran with his eyes and embrace him with his hands. In such a situation, what could he do with only reciting of divine names? There is another interpretation for the word *kani inmai*. Just as people would eat an unripened fruit before it becomes ripened, before nithyasUris could enjoy him \[sarvESvaran\], AzhwAr destroyed him by only speaking about him.
+</details>
 </details>
 </details>
 
@@ -20419,11 +20533,9 @@ Her divine eyes swallow me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-64/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan*, caught in the glance of *nAyaki*, narrates how her eyes harmed him.
 
@@ -20433,8 +20545,9 @@ Let us go through the pAsuram and its meanings:
 uRRuppayinRu seviyodusAvi ulagamellAm  
 muRRum vizhungi umizhndha pirAnAr thiruvadikkIzh  
 uRRumuRAdhum miLirndha kaNNAy emmai uNginRavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kanRu* – being youthful  
 *piNai* – doe’s \[female deer’s\]  
@@ -20459,12 +20572,14 @@ uRRumuRAdhum miLirndha kaNNAy emmai uNginRavE*
 *kaNNAy* – having the name ‘eyes’  
 *emmai* – us  
 *uNginRa* – (two entities) are harming me
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The eyes of the *nAyaki,* emerging victorious over the eyes of a rangale of deer \[a herd of deer\], determining to carry out a job and attempting to carry it out, engaged in a discussion with her ears. Despite being present under the divine feet of sarvESvaran who benefitted the worlds by swallowing them (during the time of deluge) and by spitting them out (during the time of creation), the two entities of the *nAyaki*, called as eyes, are engaging and disengaging with me, harming me in the bargain.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kaRRuppiNaimalar** – deer which is young; the eyes of such a young deer.
 
@@ -20472,7 +20587,7 @@ The eyes of the *nAyaki,* emerging victorious over the eyes of a rangale of deer
 
 **kulam venRu** – being victorious over the eyes of all young deer.
 
-**OrO karumam . . .** – thinking of a specific task only, and discussing with ears on that specific task. Instead of engaging with several tasks at the same time, without attachment with any of those, thinking intently about one task alone; just as it has been mentioned in [SrI bhagavath gIthA 10-9](http://githa.koyil.org/index.php/10-9/) “*bOdhayantha: parasparam*” (discussing with each other), glancing at only the *nAyakan*. When he looks at her, she will change her glance and appear to look elsewhere, just as it has been mentioned in thirukkuRaL 1094 “*yAnOkkungAlai nilan nOkkum nOkkAkAl thAn nOkki mella nagum*” (when I look at her, she will avoid my look and look at the ground below; when I am not looking at her, she will look at me and smile gently).
+**OrO karumam . . .** – thinking of a specific task only, and discussing with ears on that specific task. Instead of engaging with several tasks at the same time, without attachment with any of those, thinking intently about one task alone; just as it has been mentioned in SrI bhagavath gIthA 10-9 “*bOdhayantha: parasparam*” (discussing with each other), glancing at only the *nAyakan*. When he looks at her, she will change her glance and appear to look elsewhere, just as it has been mentioned in thirukkuRaL 1094 “*yAnOkkungAlai nilan nOkkum nOkkAkAl thAn nOkki mella nagum*” (when I look at her, she will avoid my look and look at the ground below; when I am not looking at her, she will look at me and smile gently).
 
 **ulagamellAm . . .** – despite being under the divine feet of the protector of all the worlds. The eyes will cause harm in spite of being under his boundary.
 
@@ -20481,6 +20596,7 @@ The eyes of the *nAyaki,* emerging victorious over the eyes of a rangale of deer
 **kaNNay emmai uNginRavE** – A harmful object, allegedly called as eyes, will harm me.
 
 *svApadhESam* (distinguished meaning): This is the situation of SrivaishNavas who are looking at AzhwAr’s situation. The verse *kaRRuppiNaimalarkkaNNin kulam venRu* refers to innocence regarding what is to be done. *OrO karumam uRRup payinRu* refers to *prapaththi* (SaraNAgathi, the act of surrendering to sarvESvaran). Is this not related to knowledge? How is there a connection with the previously stated innocence? Even though *prapaththi* is manifestation of knowledge, there is a lack of focus in it, due to innocence. The act of *prapaththi* arises out of one’s true nature as a jIvAthmA and is not to be considered as an effort taken by the jIvAthmA to attain the means.
+</details>
 </details>
 </details>
 
@@ -20582,11 +20698,9 @@ my thoughts are only on her.”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-65/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram also reveals the words spoken by the *nAyakan* who is engaged with the beauty of the *nAyaki*’s eyes.
 
@@ -20596,8 +20710,9 @@ Let us go through the pAsuram and its meanings:
 eNNAy miLirum iyalvinavAm eri nIr vaLi vAn  
 maNNAgiya emperumAn thanadhu vaigundhamannAL  
 kANNAy aruvinaiyEn uyirAyina kAvigaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *eri* – for fire  
 *nIr* – for water  
@@ -20620,12 +20735,14 @@ kANNAy aruvinaiyEn uyirAyina kAvigaLE*
 *eNNAy* – to think about  
 *miLirum* – being radiant  
 *iyalvinavAm* – they have that nature
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 She is like SrIvaikuNtam, which is the abode of sarvESvaran who remains as the indwelling soul of the five elements, fire, water, air, sky and earth.Her two eyes are like red water lily and are the life sustaining airs for me. Her eyes, which are radiant, are such that even great yOgis, who keep constantly meditating on sarvESvaran, foregoing their food and sleep, would keep thinking of.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **uNNadhu . . .** – unable to sustain themselves through the pleasures available in this world, with the intellect that this world and its materials are to be renounced, being firm in their minds that only the AthmA which is the goal to be attained is apt, considering that even that entity AthmA is not independent but a conduit for obtaining knowledge about sarvESvaran – even for such yOgis
 
@@ -20646,6 +20763,7 @@ She is like SrIvaikuNtam, which is the abode of sarvESvaran who remains as the i
 **uyirAyina kAvigaLE** – it appeared as if life took a form to harm me.
 
 *svApadhESam* (distinguished meaning): Thus, for the SrIvaishNavas who are enjoying the *SrIvaishNavaSrI* (wealth of service to sarvESvaran) of AzhwAr, this gives their position of *dhEvum maRRaRiyEn* (we do not know of any other deity). They cherish him because of connection with sarvESvaran. This states how his *SrIvaishNavaSrI* is so complete that they do not cherish sarvESvaran but cherish him. Those who are engaging with *charamAvathi* (ultimate position) will not engage with *prathamAvathi* (primary position) \[in other words, AchAryan takes precedence over sarvESvaran, which is the underlying principle of SrIvaishNavam\]
+</details>
 </details>
 </details>
 ## ०६७ कावियुम् नीलमुम्
@@ -20731,11 +20849,9 @@ She is like a soft-feathered swan:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-66/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In this pAsuram too, the *nAyakan* keeps talking about the beauty of her eyes.
 
@@ -20745,8 +20861,9 @@ Let us go through the pAsuram and its meanings:
 Aviyin thanmai aLavalla pArippu asuraichcheRRa  
 mAviyam puL valla mAdhavan gOvindhan vEngadam sEr  
 thUviyam pEdai annAL kaNgaLAya thuNai malarE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *asurai* – demons  
 *seRRa* – one who annihilated  
@@ -20774,12 +20891,14 @@ thUviyam pEdai annAL kaNgaLAya thuNai malarE*
 *Aviyin* – AthmA’s  
 *thanmai* – svabhAvam (true nature)  
 *aLavalla* – cannot be contained (it will go beyond)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 This nAyaki is like a female swan which is permanently residing in thiruvEngadam. This is the abode of sarvESvaran, who conducts garuda who annihilates demons. He has great eminence and has amazing activities, who has SrI mahAlakshmi constantly on his chest and who tends to cows. Such *nAyaki*’s eyes are like flowers which match each other well. Their expansive nature wins over many entities such as red lily, blue lily, spear, fish etc and are beyond the nature of AthmA.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kAviyum . . .** – If one were to look for an entity which matches her eyes, one has to refer to SrI rAmAyaNam bAla kANdam 1-18 “*vishNunA sadhruSA: vIryE sOmavath priya dharSana: kAla agni sadhruSA: krOdha kshamayA prithvI samA:*” (matching SrI mahAvishNu in valour, chandhiran (chandhra – moon) in attracting others, agni in anger, bhUmi (earth) in patience); as mentioned in this SlOkam, in each attribute, one has to compare with several entities and even then, one will have a doubt whether these would be an exact match for that attribute. In this SlOkam, in the verse *vishNunA sadhrusO vIryE* he compared parathvam (supreme) only to the quality of valour. Here, it is not so. By its \[eye’s\] reddish colour it was superior to red lily, by its dark colour it was superior to blue lily, by its sharpness it was superior to a spear and by its innocence it was superior to fish; thus it was superior to several entities.
 
@@ -20796,6 +20915,7 @@ This nAyaki is like a female swan which is permanently residing in thiruvEngadam
 **kaNgaLAya thuNai malarE** – being referred to as eyes, they became two flowers which matched each other.
 
 *svApadhESam* (distinguished meaning): AzhwAr is enjoying the pAsuram of SrivaishNavAs who say that as per AzhwAr there is no limit to those who enjoy the simplicity of one who stands in thirumalai \[sarvESvaran\].
+</details>
 </details>
 </details>
 
@@ -20880,11 +21000,9 @@ with their branches where long golden flowers hang:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-67/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan*, who had united and later separated from the *nAyaki*, told her before leaving “I will come when the *konRai* flowers blossom (*konRai* is a tree belonging to the legume family, with elongated clusters of yellow flowers)” The *konRai* flowers started blossoming with the arrival of that season. Since the *nAyakan* had not returned, the *nAyaki* felt distressed. Her friend sees the flowers, knows that the season has arrived, but still tells her “They are only in the process of blossoming but have not blossomed yet. He will certainly return at the correct time; do not worry”
 
@@ -20894,8 +21012,9 @@ Let us go through the pAsuram and its meanings:
 pulandhOy thazhaippandhal thaNduRa nARRip poru kadal sUzh  
 nilandhAviya emperumAn thanadhu vaigundham annAy  
 kalandhAr varavedhirkoNdu van konRaigaL kArththanavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *poru* – agitating  
 *kadal* – ocean  
@@ -20921,12 +21040,14 @@ kalandhAr varavedhirkoNdu van konRaigaL kArththanavE*
 *uRa* – fitting  
 *nARRi* – making it to hang  
 *malarndhEyozhindhila* – have not blossomed fully
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who gives joy like SrIvaikuNtam which belongs to sarvESvaran, who had measured this earth surrounded by agitating oceans! The cruel *konRai* trees are waiting with buds, for the arrival of sarvESvaran who had united with you. They are not seen with blossomed flowers on their branches which come down like strings of garlands or garlands with golden strings, to the ground from the bower on which they have spread.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **malarndhE ozhindhila** – the friend tells *nAyaki* “This is not the season when he said he would return” The *nAyaki* tells her “How do you say so even after seeing that the flowers have blossomed?” The friend says “You could only see them trying to blossom; they have not blossomed fully”
 
@@ -20945,6 +21066,7 @@ Oh one who gives joy like SrIvaikuNtam which belongs to sarvESvaran, who had mea
 **kArththana** – they formed buds. When the embryo is formed, it would change colour. This indicates that. It could also be taken to refer to rainy season.
 
 *svApadhESam* (distinguished meaning): this pAsuram states how those who were nearby comforted AzhwAr, saying that due to his knowledge of sarvESvaran’s auspicious qualities and due to the fact that sarvESvaran had entered his mind, sarvESvaran will not remain without coming during the time which is apt for enjoyment.
+</details>
 </details>
 </details>
 
@@ -21035,11 +21157,9 @@ You will not lose your bangles:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-68/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Next, dusk came and started tormenting her. Since the time after dusk is the happy time of night, and since the *nAyakan* had not come there to be with her, the *nAyaki* feels distressed. Her friend tells her “This is not dusk. Two bulls are raring to fight with each other”, making her feel bewildered about time and trying to console her.
 
@@ -21049,8 +21169,9 @@ Let us go through the pAsuram and its meanings:
 pOrERRu edhirndhadhu punthalai mAlai bhuvaniyellAm  
 nIrERRaLandha nediya pirAn aruLAvidumE  
 vARERRiLa mulaiyAy varundhEl un vaLaiththiRamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *iruL* – **darkness  
 *kAr* – black  
@@ -21078,12 +21199,14 @@ vARERRiLa mulaiyAy varundhEl un vaLaiththiRamE*
 *iLa mulaiyAy* – Oh one who has youthful bosoms!  
 *un vaLaiththiRam* – regarding your bangles  
 *varundhEl* – do not grieve
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The bull of darkness had lost out to the bull of reddishly splendrous sUriyan. However, in order to win against that bull, it came during dusk, which lasts only briefly. Will sarvESvaran, who had accepted water, as a sign of receing alms from mahAbali, and measured all the worlds, not show his mercy on you at this time of dusk? Oh one has held her bosoms in a bodice! You need not grieve regarding your bangles.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kArERRiruL** – darkness looks like a black bull.
 
@@ -21108,6 +21231,7 @@ The bull of darkness had lost out to the bull of reddishly splendrous sUriyan. H
 **varundhEl un vaLaiththiRamE** – you do not have to grieve for the bangles slipping out of your hands. If you wish, you could grieve for entities on his hands slipping out. Just as it has been said in thiruppallANdu 2 “*appAnchasanniyamum pallANdu*” (long live that conch, pAnchajanyam), praise his conch \[our bangles are representative of the conch since they are made of conch\].
 
 In the previous pAsuram, how AzhwAr sustained himself through the knowledge of sarvESvaran’s auspicious qualities and through sarvESvaran entering his mind, was mentioned. In this pAsuram he says that even that is not required; mere knowledge that he is the protector and we are the entities to be protected is sufficient. *varundhEl un vaLaiththiRamE* – this is similar to the saying in bhagavath gIthA 18-66 SlOkam “*mA Sucha*:” (do not grieve). Through the words *aham thvA*, the true nature of both (sarvESvaran and AzhwAr) has been explained and only after that has *mA Sucha*: been said.
+</details>
 </details>
 </details>
 
@@ -21183,11 +21307,9 @@ one year or a thousand eons and makes me suffer:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-69/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Due to the craving arising out of the desire of obtaining the garland of thuLasi which had been worn by SrIvaikuNanAthan \[sarvESvaran\], this pAsuram narrates the difficulty in spending time.
 
@@ -21197,8 +21319,9 @@ Let us go through the pAsuram and its meanings:
 thaLaivAy narungaNNith thaNNandhuzhAykku vaNNam payalai  
 viLaivAn miga vandhu nAL thingaL ANdu Uzhi niRka emmai  
 uLaivAn pugundhu idhuvOr kangul Ayiram UzhigaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vaLai* – being bent  
 *vAy* – having mouth  
@@ -21228,12 +21351,14 @@ uLaivAn pugundhu idhuvOr kangul Ayiram UzhigaLE*
 *pugundhu* – entering  
 *Ayiram* – many  
 *UzhigaL* – increased as kalpams
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 I desired the cool, beautiful thuLasi garland which is fragrant and has the nice opportunity of decorating the divine crown of our lord sarvESvaran, who has the divine discus which has curved mouth and who is the controller of paramapadham. As a result of this, in order for the complexion in my form to lose its colour and become pale, this one night appears to extend beyond one day, one month, one year and many kalpams, troubling me.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vaLaivAy thiruchchakaraththu** – divine disc which has a bent mouth. Alternatively, one who has *vaLai* – SrI pAnchajanyam (divine conch) and *vAy* – divine disc which has mouth. Reference is made to SrI rAmAyaNa SlOkam yudhdha kANdam “*thamasa: paramOdhAthA Sanka chakra gadhAdhara*:” (one who is beyond the darkness of ignorance, one who is supreme and who adorns the divne weapons of conch, disc, mace etc).
 
@@ -21248,6 +21373,7 @@ I desired the cool, beautiful thuLasi garland which is fragrant and has the nice
 **miga vandhu** – each part came, getting worse than the previous. Thus, several nights came this way. How one night turned out to be!
 
 *svApadhESam* (distinguished meaning): this pAsuram explains the benefit that AzhwAr desired similar to the benefit which sIthAppirAtti attained in SrI rAmAyaNam as mentioned in ayOdhyA kANdam 16-21 “*pathi sammAnithA sIthA*” (sIthAppirAtti who was given a happy message by her husband) and how it became extremely difficult to spend time on not attaining that benefit.
+</details>
 </details>
 </details>
 
@@ -21336,11 +21462,9 @@ O friends, my mother thinks that I think of his color.”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-70/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyakan* who had clandestinely united with the *nAyaki* and separated from her, sends a few persons to sell fruits to the place where the *nAyaki* resides. These fruits resemble the complexion of his divine form and would help her to lessen her distress in separation. Looking at those fruits, the *nAyaki* sustains herself. Her mother notices this and chides her. The *nAyaki* tells her friends about this excessive act of her mother’s.
 
@@ -21350,8 +21474,9 @@ Let us go through the pAsuram and its meanings:
 Azhi kaLAm pazhavaNNam enRERku ahdhE koNdu annai  
 nAzhivaLO enRum gyAlam uNdAn vaNNam solliRu enRum  
 thOzhigaLO uraiyIr emmai ammanai sUzhginRavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *UzhigaLAy* – being the controller of all the worlds ruled by time  
 *Ezhu ulagum* – (during deluge) all the seven worlds  
@@ -21377,15 +21502,16 @@ thOzhigaLO uraiyIr emmai ammanai sUzhginRavE*
 *sUzhginRa* – saying it repeatedly  
 (remedy for this)  
 *uraiyIr* – please tell
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh friends! I had not revealed the name of my *nAyakan* explicitly by saying “He is the lord of all the worlds ruled by time and he protected the seven worlds in his stomach during deluge”. Instead, looking at the colour of berry fruits, I had said “The colour of ocean is the colour of this fruit”. My mother, who listened to my words, said “This girl is very clever! She is referring to the complexion of the one who swallowed all the worlds” Please tell me a remedy since my mother is accusing me repeatedly and hurting me.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**UzhigaLAy Ezhulagum uNDAn enRilam** – Had I said “During deluge, he swallowed and protected the seven worlds”, I could be accused of talking about him (sarvESvaran). However, I had not said “He is the controller of all entities such as time etc; he is the great benefactor who swallowed all these entities during deluge”. Those who say that sarvESvaran does not have auspicious qualities will give a different meaning to the words *sathyam, gyAnam* etc which are mentioned in thaiththirIya upanishath Anandhavallee “*sathyam gyAnam anantham brahma*” (the supreme entity is permanent, omniscient and unlimited). In the same way, the *nAyaki* too feels happy to praise the greatness of his auspicious qualities by saying indirectly about his complexion etc. She has a right to say this. Her mother too has a right to deny what the *nAyaki* had meant. The right for the *nAyaki* comes from the basis that she cannot remain quiet about someone who has carried out a beneficial act for her; one with intellect cannot keep quiet. Her mother, on the other hand, felt that the *nAyaki*’s thoughts would torment her later.
-She thought that deep involvement with the qualities of a person would lead to worries later on.
+**UzhigaLAy Ezhulagum uNDAn enRilam** – Had I said “During deluge, he swallowed and protected the seven worlds”, I could be accused of talking about him (sarvESvaran). However, I had not said “He is the controller of all entities such as time etc; he is the great benefactor who swallowed all these entities during deluge”. Those who say that sarvESvaran does not have auspicious qualities will give a different meaning to the words *sathyam, gyAnam* etc which are mentioned in thaiththirIya upanishath Anandhavallee “*sathyam gyAnam anantham brahma*” (the supreme entity is permanent, omniscient and unlimited). In the same way, the *nAyaki* too feels happy to praise the greatness of his auspicious qualities by saying indirectly about his complexion etc. She has a right to say this. Her mother too has a right to deny what the *nAyaki* had meant. The right for the *nAyaki* comes from the basis that she cannot remain quiet about someone who has carried out a beneficial act for her; one with intellect cannot keep quiet. Her mother, on the other hand, felt that the *nAyaki*’s thoughts would torment her later. She thought that deep involvement with the qualities of a person would lead to worries later on.
 
 **pazham kaNdu** – when one looks at an entity in this world, it is natural to identify it by its name. Whether it is *ghatam* (pot) or *patam* (cloth), it is called by its name. Is identifying a material by its name, an offence?
 
@@ -21408,6 +21534,7 @@ What is the greatness of the *nAyaki*?
 **sUzhginRa** – my mother is exaggerating things three times. While I am seeing something and speaking about the same thing, my mother torments me saying that there is some other meaning to what I am saying. Only you have to offer me a remedy for this.
 
 *svApadhESam* (distinguished meaning): this pAsuram says that it is not possible to sustain oneself without looking at entities which are equivalent to sarvESvaran and that it is not possible to redeem someone who is having overflowing affection towards sarvESvaran.
+</details>
 </details>
 </details>
 ## ०७२ शूळ् हिन्ऱ
@@ -21490,11 +21617,9 @@ How can I survive with this bright moon?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-71/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 When the *nAyaki* had to sustain herself by looking at objects which were similar to the *nAyakan*, during the time of separation, the night time entered and started tormenting her. When she was thinking “Who will protect me from the torment of separation?” chandhiran (chandhra – moon) appeared. piLLai amudhanAr used to narrate a story here. One ascetic brAhmaNa was walking through a forest when a cow started following him. He was wondering as to who will protect him from the cow when a tiger happened to come there; it killed the cow and ate it up. It then came in front of the brAhmaNa, twitching its tail. The brAhmaNa thought “I could have at the least saved my life from the cow. Now it appears that there is no way that I could survive this”. The *nAyaki*’s situation is similar to this.
 
@@ -21504,8 +21629,9 @@ Let us go through the pAsuram and its meanings:
 pOzhginRa thingaL am piLLaiyum pOzhga thuzhAy malarkkE  
 thAzhginRa nenjaththoru thamiyAttiyEn mAmaikkinRu  
 vAzhginRavAru idhuvO vandhu thOnRiRRu vAliyadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *sUzhginRa* – pervading everywhere  
 *kangul* – caused by the night  
@@ -21529,12 +21655,14 @@ vAzhginRavAru idhuvO vandhu thOnRiRRu vAliyadhE*
 *inRu* – during this time  
 *vAzhginRa ARu* – the way I live  
 *idhuvO* – is it like this?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Let chandhiran, who rose up to split the black coloured darkness which occurred in the night and which pervaded everywhere, split me too. The beautiful and strong chandhiran, who appeared like a son, seems to have risen up only for splitting me. I am alone, with no support, longing for the divine thuLasi garland worn by sarvESvaran, with a languishing heart. Is this the way to live for my complexion?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **sUzhginRa** – just as praLayam (deluge) pervades everywhere, this \[darkness\] pervaded everywhere, without leaving a place where one can take rest away from it.
 
@@ -21563,6 +21691,7 @@ Let chandhiran, who rose up to split the black coloured darkness which occurred 
 The verses should be arranged this way to convey the sequential meaning: *thingaL am piLLaiyum pOzhga* – let that also come and harm; *vandhu thOnRiRRu vAliyadhE* – over and above that darkness, this chandhiran too appeared to harm; *mAmaikkinRu vAzhginRavARidhuvO* – is this the way for my complexion to survive?
 
 *svApadhESam* (distinguished meaning): Just as it has been said in periya thiruvandhAdhi 24 “*iruLanna mAmEni*” (divine form which resembles darkness), the dark night reminded AzhwAr of sarvESvaran’s divine form and tormented him. On top of that, chandhiran reminded him of sarvESvaran’s divine face and divine conch and tormented him even further.
+</details>
 </details>
 </details>
 
@@ -21649,11 +21778,9 @@ How could he not give his grace to her?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-72/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The moon rose to be a huge entity, harming the *nAyaki*, who swooned, unconsciously. Her mother, seeing this, said “Look at the disgrace which has befallen righteousness”
 
@@ -21663,8 +21790,9 @@ Let us go through the pAsuram and its meanings:
 pAl viNsuravi suramudhirmAlai paridhivattam  
 pOlum sudar adalAzhippirAn pozhilEzhu aLikkum  
 sAlbin thagaimaikolAm thamiyAtti thaLarndhadhuvE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *veN thingaL enRum* – being referred to as the whitish moon  
 *viN* – moving in the sky  
@@ -21689,12 +21817,14 @@ sAlbin thagaimaikolAm thamiyAtti thaLarndhadhuvE*
 *aLikkum* – protection  
 *sAlbin* – the eminence of protection  
 *thagaimai kolAm* – is it the true nature?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 This matured evening (night) is filling up the milk of whitish moon in the container of world. It also has the secretion of the cow which is roaming in the sky as moon. During this time, this girl, who is without anyone to help her, is lying in a crumbled state. Is this due to the nature of sarvESvaran who is having the divine disc which has the radiance of the halo of the sun, and who has the greatness of protecting all the worlds?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vAl veNNilavu . . .** – the *nAyaki*’s mother is having doubts on the capability of sarvESvaran in protecting people, after looking at her daughter’s oppressive state. Whitish moon, which looks like a cow, is in the sky, secreting its white light which looks like milk, into the world, which looks like a container for holding that milk.
 
@@ -21707,6 +21837,7 @@ This matured evening (night) is filling up the milk of whitish moon in the conta
 **thamiyAtti thaLarndhadhuvE** – Will he, the protector be like this if someone within his sphere of protection remains like this \[like the *nAyaki*\]? The mother says that despite her \[mother\] being together \[with the *nAyaki*\], the *nAyaki* considers herself to be alone, without any support. This is because she considers only the sarvESvaran as the protector and the rest as those who worship other dhEvathAs (deities). In the last stages of one’s life, when the messengers of yama (the deity for righteousness) surround the person, they will not come for help. They will merely say “Whatever has been destined to happen, has to happen” and cause distress only.
 
 *svApadhESam* (distinguished meaning): This pAsuram states the doubt that those, who saw AzhwAr suffering from the distress due to separation, had in the protective ability of sarvESvaran.
+</details>
 </details>
 </details>
 
@@ -21793,11 +21924,9 @@ comes and blows on me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-73/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Southerly breeze was blowing then. The *nAyaki* feels saddened seeing this saying “The southerly breeze has set in; but the *nAyakan* has not come” Her friend tells her “Do you think that this is merely southerly breeze? When the fragrance of the palace starts spreading, it would indicate the arrival of the prince. In the same way, along with this breeze you could smell the fragrance of divine thuLasi. This is a hint that the *nAyakan* is coming. You need not feel sad”
 
@@ -21807,8 +21936,9 @@ Let us go through the pAsuram and its meanings:
 vaLarndhum aRivuRRum vaiyam vizhungiyum mAlvaraiyaik  
 kiLarndhum aRidharak kINdeduththAn mudi sUdu thuzhAy  
 aLaindhuN siRu pasum thenRal andhO vandhu ulAginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thaLarndhum* – crumbling down  
 *muRindhum* – breaking down  
@@ -21839,12 +21969,14 @@ aLaindhuN siRu pasum thenRal andhO vandhu ulAginRadhE*
 *vandhu* – reaching  
 *ulAginRadhu* – is blowing  
 The word *andhO* is an indication of the happiness felt on seeing the gentle breeze
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran is lying on the divine mat of thiruppARkadal in which the huge waves are rising, crumbling and breaking down repeatedly. sarvESvaran has closed his beautiful, divine eyes and meditating on protecting the worlds. He keeps all the worlds in his divine stomach during the time of deluge and lifts up the gOvardhana mountain from earth, holding it upside down to protect all the herd and herdsfolk. A gentle breeze has pervaded the divine thuLasi which is decorating his long divine crown and, without contacting any other entity, is blowing here, making me feel happy.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thaLarndhum . . .** – thiruppARkadal (milky ocean) has huge waves which rise up, crumbling down on their own weight as well as breaking down due the effect of wind. sarvESvaran is reclining on that mat, with his beautiful eyes which indicate that he is the sarvESvaran, closed, thinking of ways to protect the worlds.
 
@@ -21857,6 +21989,7 @@ sarvESvaran is lying on the divine mat of thiruppARkadal in which the huge waves
 **mudi sUdu thuzhAy** – her thoughts are on the divine thuLasi on his divine feet, just as it has been mentioned ini thiruvAimozhi 4-2-1 “*thALiNai mElaNi thaNNandhuzhAy*” (the divine, cool thuLasi applied on top of his divine feet); he considers that as *gruhNAthi SirasAsvayam* – he considers that which has been offered to his divine feet, as having been offered to his divine crown. Hence the friend says this way. The breeze pervades the divine thuLasi which has been laid out on his divine crown, takes the fragrance from there and without entering any other entity, comes to the place where the *nAyaki* is present and blows there. The friend asks the *nAyaki* “Do you have the time for feeling sad?” The pAsuram says “*mudi sUdu thuzhAy*”. The reason for all the explanation thus far has been to indicate that the breeze approaches him \[sarvESvaran\], pervades the place fully and brings the fragrance to her.
 
 *svApadhESam* (distinguished meaning): By this, the pAsuram explains how those who were near AzhwAr comforted him \[when he was suffering from separation from sarvESvaran\] by telling him about the qualities of sarvESvaran lying in thiruppARkadal, protecting the worlds by keeping them in his divine stomach and carrying out *gOvardhanOddhAraNam* (lifting the gOvardhana mountain) to protect the people. AzhwAr sustains himself by meditating on such qualities.
+</details>
 </details>
 </details>
 
@@ -21951,11 +22084,9 @@ where he lives, worshiped by the gods in the sky?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-74/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram describes the *nAyakan* celebrating the *nAyaki* when they are united. Alternatively, it could be taken as a natural doubt raised by the *nAyakan* \[after looking at her eyes\].
 
@@ -21965,8 +22096,9 @@ Let us go through the pAsuram and its meanings:
 kulAginRa venjilai vANmugaththIr kuni sangidaRip  
 pulAginRa vElaip puNari am paLLiyammAn adiyAr  
 nilAginRa vaigundhamO vaiyamO num nilaiyidamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *ulAginRa* – roaming  
 *keNdai* – innocent, like fish  
@@ -21995,12 +22127,14 @@ nilAginRa vaigundhamO vaiyamO num nilaiyidamE*
 *nilAginRa* – place of dwelling  
 *vaikundhamO* – is it SrIvaikuNtam?  
 *vaiyamO* – or, is it leelAvibhUthi (materialistic realm)?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh you people who have radiant face having splendorous eyes which are like arrows piercing our lives and which look like fish which keep roaming, and eye-brows which are like cruel and bent bows! Is your place of dwelling SrIvaikuNtam which is inhabited by the followers of sarvESvaran who has as his mattress the divine milky ocean (thiruppARkadal) where conches curved to the right side are pushed to the shore by the waves or is it this earth?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **ulAginRa keNdai** – the innocence of the eyes looks like roaming fish.
 
@@ -22021,6 +22155,7 @@ Oh you people who have radiant face having splendorous eyes which are like arrow
 **ammAn . . .** – instead of remaining constantly at paramapadham \[SrIvaikuNtam\] where sarvESvaran holds the court so that both he and the nithyasUris could spend their time together, he enters thiruppARkadal which roars because of his presence and stays there similar to those who set up a house in a place of their liking, with the purpose of protecting the words and reclines. This makes nithyasUris to be amazed at his simplicity. \[The *nAyakan* asks the *nAyaki*\] Is your residence SrIvaikuNtam which is the dwelling place of such nithyasUris or is it the leelAvibhUthi (materialistic realm) which he visits occasionally and which keeps getting created and destroyed similar to the arrangement of pandhal etc made during festival times? Just as it is said in thiruvAimozhi 3-9-9 “*vAnavar nAdu*” SrIvaikuNtam is the place where the nithyasUris would draw the rules and regulations \[since nithyasUris are *parathanthrars* (totally dependent on him) he allows them to run that realm as per their desire\]. However, leelAvibhUthi (materialistic realm) has chEthanas (sentient entites) who are *svathantharars* (independent) having ego and possessive qualities. Hence he does not let them rule it as they wish; instead, he rules it by himself. piLLai thirunaRaiyUr araiyar would say *“adiyAr nilAginRa vaigundhamO anRikkE avanadhAna vaiyamO?*” (is it SrIvaikuNtam ruled by nithyasUris or this leelAvibhUthi ruled by sarvESvaran?)
 
 *svApadhESam* (distinguished meaning): those who saw AzhwAr said “There is none like AzhwAr in both the vibhUthis”. Those who are in nithyavibhUthi are constantly in engagement with bhagavath vishayam (matters relating to sarvESvaran). Those who are here (leelAvibhUthi) are constantly engaging with worldly matters. AzhwAr is distinct from both of them. He is without permanent engagement with bhagavath vishayam \[since he is still here\]. He is not sustaining himself with food, water etc \[like the chEthanas who are here\]. Thus this explains how he is outside the nature of both vibhUthis.
+</details>
 </details>
 </details>
 
@@ -22104,11 +22239,9 @@ makes my conch bangles loose:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-75/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 During the time of moon rising, the *nAyaki* feels very distressed. She tells her mind “It is the nature of chandhiran (moon) to carry out simple tasks such as to make the lotus to close its petals and to make lily to blossom. Do not grieve regarding this’.
 
@@ -22118,8 +22251,9 @@ Let us go through the pAsuram and its meanings:
 vadam pOdhil naiyum madanenjamE nangaL veLvaLaikkE  
 vidam pOl viridhal idhu viyappE viyan thAmaraiyin  
 thadam pOdhu odunga mellAmbal alarvikkum veN thingaLE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *idam* – at various places  
 *pOy* – going  
@@ -22154,12 +22288,14 @@ thadam pOdhu odunga mellAmbal alarvikkum veN thingaLE*
 *viridhal* – spreading its rays  
 *idhu* – this \[activity\]  
 *viyappE* – is it of any surprise?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh mind which is craving for the beautiful divine thuLasi garland of sarvESvaran who measured the world at all places with his divine foot! Is it any surprise that the whitish moon, which makes lotus to close its petals and lily to blossom, is spreading like poison on top of my pale bangles?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **idam pOy virindhu** – just as flood will fill up all the low lying areas, \[sarvESvaran’s\] divine foot permeated wherever there was space. Beautiful, cool divine thuLasi is there on the divine form of the one who measured all the worlds; the divine garland is there as the sustenance for that divine thuLasi. Oh mind, which is stubbornly desirous of that garland since it is beautiful and cool on account of being in constant contact with is divine form! You are languishing because the divine thuLasi is not attained and you are not listening to me when I say that it is not easy to obtain that!
 
@@ -22170,6 +22306,7 @@ Oh mind which is craving for the beautiful divine thuLasi garland of sarvESvaran
 **viyan thAmarai . . .** – when someone does not know the distinction between a great and a lowly entity, what will he not do? When chandhiran is capable of making the great and wondrous lotus flower to contract and the lowly lily flower to blossom, is it a surprise that it is spreading like poison on our bangles?
 
 *svApadhESam* (distinguished meaning): AzhwAr is narrating about how in a situation when he could not get the beautiful divine thuLasi garland which sarvESvaran wore when he mercifully measured the worlds, even favourable objects \[such as chandhiran\] turn out to be harmful.
+</details>
 </details>
 </details>
 
@@ -22256,11 +22393,9 @@ appears before me, makes me pallid and hurts me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-76/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This narrates the words of the *nAyaki* who is feeling saddened by the onset of dusk.
 
@@ -22270,8 +22405,9 @@ Let us go through the pAsuram and its meanings:
 sengaLam paRRi ninRu eLgu pun mAlai thenpAl ilangai  
 vengaLam seydha nam viNNOr pirAnAr thuzhAy thuNaiyA  
 nangaLai mAmai koLvAn vandhu thOnRi naliginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thingaL* – chandhiran (moon)  
 *am* – beautiful  
@@ -22300,12 +22436,14 @@ nangaLai mAmai koLvAn vandhu thOnRi naliginRadhE*
 *vandhu* – reaching  
 *thOnRi* – rising  
 *naliginRadhu* – is tormenting
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 It was the time of dusk when the King sUriyan, who has been ruling righteously with his sceptre, was about to meet his end in the reddish battlefield \[of western horizon\] and son of dusk, chandhiran, was about to rise, crying. It \[the chandhiran\] is trying to take our desire for the divine thuLasi garland, worn by SrI rAma, who created a battlefield in the southern place of lankA, as its support and is trying to torment us by destroying our natural complexion.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thingaLam piLLai** – the beautiful son, chandhiran. Just as it has been mentioned in SrI rAmAyaNam AraNya kANdam 66-3 “*mahathA thapasA*” (by superlative control), he is a son sired after lot of difficulties.
 
@@ -22326,6 +22464,7 @@ It was the time of dusk when the King sUriyan, who has been ruling righteously w
 **nangaLai mAmai koLvAn** – for those who covet others’ complexion, is complexion a necessity at all? Instead of calling us to support it during its difficult time, it is craving for tormenting us, who are already in distressed condition.
 
 *svApadhESam* (distinguished meaning): In the previous pAsuram, AzhwAr’s distress in not getting the garland which sarvESvaran wore at the time he measured the worlds, and which he desired, was narrated. In this pAsuram, AzhwAr’s distress in not getting the garland which sarvESvaran wore after annihilating rAvaNa, which AzhwAr desired, has been narrated.
+</details>
 </details>
 </details>
 
@@ -22397,11 +22536,9 @@ I am left only with the pain of my love:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-77/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki* who was engaged with krishNAvathAram (incarnation as krishNa) desires to obtain a material connected with it. This pAsuram narrates that.
 
@@ -22411,8 +22548,9 @@ Let us go through the pAsruam anda its meanings:
 valiyum perumaiyum yAn sollum nIrththalla maivaraipOl  
 poliyum uruvil pirAnAr punai pUm thuzhAy malarkkE  
 meliyum mada nenjinAr thandhu pOyina vEdhanaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *naliyum* – troubling  
 *naraganai* – the demon narakAsuran  
@@ -22437,12 +22575,14 @@ meliyum mada nenjinAr thandhu pOyina vEdhanaiyE*
 *nenjinAr* – mind  
 *thandhu pOna* – given  
 *vEdhanai* – (this) agony
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The strength and greatness of sarvESvaran’s acts in the annihilation of narakAsuran and severing the thousand shoulders of bANAsuran are not of that simple a nature to be narrated by me. The agony of my heart, pining with stubbornness for the divine thuLasi garland which is worn by krishNa who looks beautiful like a black mountain, is like this.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **naliyum naraganai** – the demon narakAsuran imprisoned those who were apt to be part of sarvESvaran’s retinue.
 
@@ -22452,8 +22592,7 @@ The strength and greatness of sarvESvaran’s acts in the annihilation of narakA
 
 **vANan . . .** – bANAsuran, the demon, who imprisoned ushai (ushA, his daughter) and anirudhdhan (grandson of krishNa) instead of allowing them to be together.
 
-**thiN thOL** – the demon was thinking that he had very powerful shoulders after taking refuge of some other deity \[and not sarvESvaran\]. The vyAkyAthA explains a few verses from thaiththirIya upanishath Anandhavalli 2 to distinguish this from one who takes refuge under sarvESvaran. “*Anandham brahmaNO vidhvAn*” – one who knows about the joy of brahmam (sarvESvaran); *na bibhEthi kuthaSchana* – will not fear anything; *EshashyEvAnandhayAthi* – due to that courage, he will not respect entities which his intellect respects. Due to the false courage that the demon bANan had about his taking refuge under some other deity, he did not show reverence to those entities which his intelligence accepted as reverential. The strength and greatness \[of sarvESvaran\] who severed the shoulders of such bANAsuran.
-Alternatively, the greatness of such strength.
+**thiN thOL** – the demon was thinking that he had very powerful shoulders after taking refuge of some other deity \[and not sarvESvaran\]. The vyAkyAthA explains a few verses from thaiththirIya upanishath Anandhavalli 2 to distinguish this from one who takes refuge under sarvESvaran. “*Anandham brahmaNO vidhvAn*” – one who knows about the joy of brahmam (sarvESvaran); *na bibhEthi kuthaSchana* – will not fear anything; *EshashyEvAnandhayAthi* – due to that courage, he will not respect entities which his intellect respects. Due to the false courage that the demon bANan had about his taking refuge under some other deity, he did not show reverence to those entities which his intelligence accepted as reverential. The strength and greatness \[of sarvESvaran\] who severed the shoulders of such bANAsuran. Alternatively, the greatness of such strength.
 
 **yAn sollum nIrththalla** – is it something which would be narrated by me at this time?
 
@@ -22472,6 +22611,7 @@ Then, was it due to someone else?
 **punai . . .** – only for the divine thuLasi garland which he has donned.
 
 **meliyum mada nenjinAr** – if one desires something which is possible to get, yet if it is not obtained, there will be sorrow. But what will happen if one desires to get something which is impossible to get? This is what the stubborn heart did for me, leading to this agony.
+</details>
 </details>
 </details>
 
@@ -22568,11 +22708,9 @@ and they are higher than the gods in the sky for me:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-78/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr is mercifully speaking about those who are able to enjoy firmly all the matters related to bhagavAn, unlike himself who becomes faint on thinking about him.
 
@@ -22582,8 +22720,9 @@ Let us go through the pAsuram and its meanings:
 nAdhanai gyAlam vizhungum anAdhanai gyAlandhaththum  
 pAdhanaip pARkadal pAmbaNai mEl paLLi koNdaruLum  
 sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vEdhanai* – one who is described by vEdhas (sacred texts)  
 *veN* – whitish  
@@ -22605,12 +22744,14 @@ sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*
 *thozhuvAr* – those who worship  
 *viNNuLArilum* – more than nithyasUris  
 *sIriyarE* – are eminent
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran is described by the vEdhas, he wears the divine sacred thread with white strands and is worshipped by nithyasUris. He swallows all the worlds, doesn’t have a lord for himself and measures all the worlds and keeps them under his divine feet. He reclines on the divine mattress of AdhiSEshan in the divine thiruppARkadal and has coolness as his true nature. Those who worship him are more eminent than the nithyasUris.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **vEdhanai** – AzhwAr thinks of vEdhas which keep thinking, just like himself, only about sarvESvaran and which do not have a beginning or end.
 
@@ -22631,6 +22772,7 @@ sarvESvaran is described by the vEdhas, he wears the divine sacred thread with w
 **sIdhanaiyE thozhuvAr** – those who worship him without expecting some other benefit \[instead of himself\]; those who worship him without becoming faint hearted on hearing his divine name.
 
 **viNNuLArilum sIriyarE** – unlike those who are permanently enjoying sarvESvaran from *that* place \[nithyavibhUthi\], those who are in samsAram, which is the exact opposite of nithyavibhUthi, and having the activity of worshipping him as a constant behaviour, are more eminent than nithyasUris.
+</details>
 </details>
 </details>
 
@@ -22712,11 +22854,9 @@ Do not leave us: Give us your grace:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-79/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The sun had set and darkness engulfed fully. This pAsuram reflects the words of the *nAyaki* in distress due to that.
 
@@ -22726,8 +22866,9 @@ Let us go through the pAsuram and its meanings:
 pArarasoththu maRaindhadhu nAyiRu pAraLandha  
 pErarasE em visumbarasE emmai nIththu vanjiththa  
 OrarasE aruLAy iruLAy vandhu uRuginRadhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *sIr* – very well  
 *arasu* – kingdom  
@@ -22757,12 +22898,14 @@ OrarasE aruLAy iruLAy vandhu uRuginRadhE*
 *Or* – being unique  
 *arasE* – oh one who became the king!  
 *aruLAy* – show your mercy
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The sUriyan (sun) set like kings who rule very well for some time and then leave. Darkness which followed that, engulfed me fully. Oh my lord who measured this earth! Oh the lord of paramapadham which is close to us! Oh the lord who deceitfully left me! You should show your mercy on me.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **sIrarasu ANdu** – ruling the kingdom well. When the pANdava king dharman left the country for *vanavAsam* (to dwell in the forest), the people of the country followed him with all their ritualistic paraphernalia, saying “if dharmaputhran does not rule the country we too would not stay here”; ruling the kingdom in such a noble way.
 
@@ -22793,6 +22936,7 @@ What is the need to shower his mercy here, now?
 **uRuginRadhE** – darkness has come to envelop her fully. Before that, she wants to unite with sarvESvaran who is referred to in periya thiruvandhAdhi 26 as “*iruLanna mAmEni”* – the huge form of sarvESvaran which is dark.
 
 *svApadhESam* (distinguished meaning): AzhwAr mercifully says that since the time of stay in samsAram creates ignorance, he wants sarvESvaran to redeem him soon from it.
+</details>
 </details>
 </details>
 
@@ -22878,11 +23022,9 @@ She is growing weak, suffering from the fire of love:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-80/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Darkness had set in everywhere. The *nAyaki* has become unconscious, thinking about him. Even after seeing her position, her relatives do not seem worried about it; they say “We will do the appropriate remedy at the appropriate time”. An old, knowledgeable woman, seeing this, says “Her position is sinking; her eminence is so great; when such is the case, why are they so lackadaisical? Are they not her parents?”
 
@@ -22892,8 +23034,9 @@ Let us go through the pAsuram and its meanings:
 peRuginRa thAyar meynondhu peRArgol thuzhAy kuzhal vAyth  
 thuRuginRalar thollai vEngadamAttavum sUzhginRalar  
 iRuginRadhAl ivaLAgam mellAvi eri koLLavE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mel* – being soft  
 *Avi* – (her) vital air  
@@ -22918,12 +23061,14 @@ peRuginRa* – those who begot
 *thAyar* – mothers  
 *mey nondhu* – with the body in pain  
 *peRAr kol* – did they not give birth to?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The fire of separation is slowly destroying the *nAyaki*’s soft life. Her mothers do not seem to know the distinguished activities which will remove her distress. They are not applying the divine thuLasi, worn by sarvESvaran. They are not giving her a bath in the pond at the ancient thiruvEngadam. It appears that her mothers did not give birth to her, after suffering severe pain in their bodies \[implying that she is not born to them but probably adopted\].
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **uRuginRa** – The old lady is wondering whether there is no activity to be performed by them \[relatives of *nAyaki*\] considering the relationship between them and the *nAyaki*.
 
@@ -22950,6 +23095,7 @@ Should the disease as well as the remedy be fully analysed before doing anything
 **mellAvi eri koLLavE** – is it proper to look at the process when her soft AthmA is getting burnt by the fire of separation?
 
 *svApadhESam* (distinguished meaning): this pAsuram narrates the way AzhwAr is immersed in matters relating to bhagavAn such that it becomes difficult both for those who try to sustain him and for sarvESvaran \[the protector\].
+</details>
 </details>
 </details>
 
@@ -23038,11 +23184,9 @@ Tell us, is this what he does to all the world?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-81/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 jIyar \[nanjIyar\] would mercifully say that this pAsuram is not to his liking. This is because, just as it is mentioned in periya thirumozhi 7-1-9 “*thAyAyaLikkinRa thaNdAmaraikkaNNA*” (Oh one who has divine eyes similar to cool, reddish lotus flower and who showers mercy like a mother!), sarvESvaran’s eyes which are soft are described in this pAsuram as being fiery. We could experience what AzhwAr is saying only if we too are suffering in distress, just like AzhwAr.
 
@@ -23052,8 +23196,9 @@ Let us go through the pAsuram and its meanings:
 *viriginRa vaNNaththu emperumAn kaNgaL mINdavaRRuL*  
 *erikoL sendhIvIzhasuraraippOla empOliyarkkum*  
 *virivasolleer idhuvO vaiyamuRRum viLariyadhE**
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *emperumAn* – sarvESvaran, who is my lord  
 *kaNgaL* – divine eyes  
@@ -23077,12 +23222,14 @@ Let us go through the pAsuram and its meanings:
 *viLariyadhu* – calling out  
 *idhuvO* – was it for this?  
 *solleer* – please tell
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The divine eyes of sarvESvaran appear like two sUriyans, spitting fire, which have risen at the same time over the mountains. Just like demons die in the splendour of sUriyan’s flames, sarvESvaran’s divine eyes are harmful for us who are devoted to him. Please tell us whether it is for this that the world is calling out to that sarvESvaran.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **eri . . .** – The divine eyes of sarvESvaran are similar to two reddish sUriyans which are spitting fire and spreading it when they rise over the mountains.
 
@@ -23097,6 +23244,7 @@ Alternatively
 **mINdavaRRuL erikoL sendhIvIzhasuraraippOl empOliyarkkum** – just like those demons who fall into that flame of sUriyan’s splendour and perish, these eyes are harmful for people like me.
 
 **viriva solleer** – tell me a refuge. In this context, the term *viriva* refers to being expansive and thus implies a refuge.
+</details>
 </details>
 </details>
 
@@ -23176,11 +23324,9 @@ I don’t know how she will survive:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-82/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, sarvESvaran’s divine eyes tormented the *nAyaki*. This pAsuram narrates her sadness at seeing two nightingale birds sitting on a palm tree in the frontyard of her house. The two birds had locked their beaks when the female bird leaves. The male calls out after her. Seeing this, the *nAyaki* goes into a state of stupor. Her mother, hearing the bird’s high pitched calls, says “The sound of the bird is like this. Her \[the daughter’s\] distress due to separation is like this. Her softness is like this. Will I see her happy with her desire fulfilled?” When parASara bhattar was narrating this, his disciple nanjIyar asked him “Could you please narrate an incident similar to this from SrI rAmAyaNam?” bhattar responded saying “When lakshmaNa left sIthAppirAtti alone in the forest \[when she was pregnant\] she let out a cry. Sage vAlmIki who heard her cry of distress had a mental makeup similar to the *nAyaki*’s mother”
 
@@ -23190,8 +23336,9 @@ Let us go through the pAsuram and its meanings:
 muLarik kurambai idhu idhuvAga mugil vaNNan pEr  
 kiLarikkiLarip pidhaRRum mellAviyum naivumellAm  
 thaLariRkolO aRiyEn uyyalAvadhu iththaiyalukkE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mel* – having a soft nature  
 *pedai* – with female bird  
@@ -23217,12 +23364,14 @@ thaLariRkolO aRiyEn uyyalAvadhu iththaiyalukkE*
 *uyyalAvadhu* – to be alive  
 *thaLaril kolO* – is it possible  
 *ariyEn* – I am not sure
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 There is a palm tree in the frontyard of *nAyakí*’s house where a male nightingale bird, with a high pitch, is living with its female nightingale which has a soft nature, inside a nest made with lotus flowers. Her mother says that she is not sure if the *nAyaki* will survive since she keeps babbling the divine names of sarvESvaran, since she has a soft nature and since her form is crumbling \[due to separation from sarvESvaran\].
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **viLarikkural anRil** – the term *viLari* refers to a high pitched voice. The male nightingale bird calls with such a high pitched voice.
 
@@ -23249,6 +23398,7 @@ There is a palm tree in the frontyard of *nAyakí*’s house where a male nighti
 **thaLariRkolO** – without even this blabbering, the only way to survive is to perish. I do not know whether she can survive without perishing.
 
 *svApadhESam* (distinguished meaning): those who saw AzhwAr found that his form was getting tormented a lot. They said “Would we see him sustain himself until he reaches his end goal of attaining sarvESvaran? It appears that there is hope only after he leaves this physical form”
+</details>
 </details>
 </details>
 
@@ -23327,14 +23477,11 @@ and golden discus in your hands:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-83/)
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**avathArikai (Introduction)**
-
-This pAsuram says how the *nAyaki*, in a state of bewilderment, runs here and there, calling out to sarvESvaran, since she is not able to see him. This is similar to the way SrI rAma wandered in the forest, looking for sIthAppirAtti, as mentioned in SrI rAmAyaNam AraNya kANdam 60-36, 37 “*kvachith udhbhramathE vEgAth kvachith vibhramathE balAth* \|\|
-*kvachith maththa iva AbhAthi kAnthA anvEshaNa thathpara*: \|” (somewhere by forcefulness of illusion and somewhere else by the powerfulness of allusion and elsewhere, due to the love for his impassioned ladylove, he was running like a madman).
+This pAsuram says how the *nAyaki*, in a state of bewilderment, runs here and there, calling out to sarvESvaran, since she is not able to see him. This is similar to the way SrI rAma wandered in the forest, looking for sIthAppirAtti, as mentioned in SrI rAmAyaNam AraNya kANdam 60-36, 37 “*kvachith udhbhramathE vEgAth kvachith vibhramathE balAth* \|\| *kvachith maththa iva AbhAthi kAnthA anvEshaNa thathpara*: \|” (somewhere by forcefulness of illusion and somewhere else by the powerfulness of allusion and elsewhere, due to the love for his impassioned ladylove, he was running like a madman).
 
 Let us go through the pAsuram and its meanings:
 
@@ -23342,8 +23489,9 @@ Let us go through the pAsuram and its meanings:
 aiyanallArgaL kuzhiya vizhavinum angangellAm  
 kaiya ponnAzhi veNsangodum kANbAn avAvuvan nAn  
 maiyavaNNa maNiyE muththamE enRan mANikkamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thaiyal naLLArgaL* – gems of women  
 *kuzhAngaL* – association  
@@ -23367,12 +23515,14 @@ maiyavaNNa maNiyE muththamE enRan mANikkamE*
 *nAn* – I  
 *kANbAn* – to worship (you)  
 *avAvuvan* – desired
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who has a divine form like a black pigment which is comforting for the beholder! Oh one who is easily approachable! Oh one who has a cool nature similar to pearl’s! Oh one who is like a carbuncle and who is my lord! Among the huge gatherings of women who are like gems and among the festive gatherings of wise men, I desire to see your divine hands holding the radiant divine disc and the divine white conch.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thiyanallAr . . .** – there are women who are like gems; there are huge gatherings of such women. When AzhwAr sees such gatherings, he would presume that krishNa is amidst them, ready to begin the dance called as *kuravai* (a dance in which two people will hold their hands tightly together and spin around, holding their feet at the centre).
 
@@ -23393,6 +23543,7 @@ Oh one who has a divine form like a black pigment which is comforting for the be
 **muththamE** – if the entity were embraced, all the thirst would evaporate.
 
 **enRan mANikkamE** – absolutely inestimable.
+</details>
 </details>
 </details>
 
@@ -23472,11 +23623,9 @@ I am apart from you in this evening:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-84/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 This pAsuram reveals the words of the *nAyaki* who is saddened by the appearance of night. This could also be treated as the words of the *nAyaki*’s mother who is lamenting the *nAyaki*’s position.
 
@@ -23486,8 +23635,9 @@ Let us go through the pAsuram and its words:
 ANipponnanna sudar padumAlai ulagaLandha  
 mANikkamE en maradhagamE maRRoppAraiyillA  
 ANipponnE adiyEn adi Avi adaikkalamE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kurangu* – monkey  
 *mANikkam* – gem \[carbuncle\]  
@@ -23513,12 +23663,14 @@ ANipponnE adiyEn adi Avi adaikkalamE*
 *adi* – being your servitor  
 *Avi* – vital air  
 *adaikkalam* – is to be protected (by you)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh one who measured all the worlds! Oh one who is virtuous and is like an invigorating emerald gem to me! Oh one who is like distinguished gold, without anyone being your equal! Just like a monkey threw a carbuncle gem, the dusk time has thrown out sUriyan who is like eminent gold. This *AthmA* (soul) of mine, your servitor, has to be protected by you.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **mANikkam koNdu kurangu eRivoththu** – Just like a monkey would throw a gemstone of carbuncle. A monkey, without knowing the great value of a gemstone, throws it out such that it reaches a place where it will be of no use to anyone. Alternatively, being an animal, it throws the gemstone where it cannot be used even by the monkey itself and the gem remains losing its shine.
 
@@ -23536,7 +23688,8 @@ Instead of merely speaking about evening, she now speaks about sarvESvaran’s g
 
 **adiyEn** – AzhwAr calls himself as *adiyEn* \[servitor\] manifesting his enjoyability \[by sarvESvaran\].
 
-**adiyAvi** – If these are the *nAyaki*’s words, this would refer to the *Athmavasthu* (her soul) which is subservient to sarvESvaran. It is so much subservient to sarvESvaran that even offering it to him would tantamount to being an act in excess \[it belongs to sarvESvaran; hence there is no need even to offer it to him\]. It is to be offered as soon as one is bewildered; once offered, it would be so severed from him/her that it would make him/her shrink from thinking “I offered an entity of mine to him”. It will be similar to [sthOthra rathnam 53](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-53/) “*athavA kinnu samarppayAmi thE*” (What can I offer you?) and [thiruvAimozhi 7-9-10](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-9-10-udhavik-kaimmaru/) “*uRReNNil adhuvum aRRu AngavanRannadhu*” (if I wanted to call it as mine, even that *Athmavasthu* happened to be his). The vyAkyAthA (periyavAchchAn piLLai, commentator for this prabandham) narrates an incident when kUraththAzhwAn was sent by bhagavdh rAmAnujar to thirukkOttiyUr nambi (rAmAnujar’s AchAryan) to find out whether it is *gyAthruthvam* (being with knowledge about matters relating to sarvESvaran) or *SEshathvam* (being a servitor of sarvESvaran) which is *AthmasvarUpam* (the true nature of AthmA). nambi mercifully informed kUraththAzhwAn “Oh my child! Where he should have said *ennuLLAn* \[within me\] as in [thiruvAimozhi 8-8-2](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-8-2-adiyen-ullan/) ‘*adiyEnuLLAn udaluLLAn*’ (he is within me), he had said *adiyEnnuLLAn* to signify that it is servitude which is the true identity for AthmA”
+**adiyAvi** – If these are the *nAyaki*’s words, this would refer to the *Athmavasthu* (her soul) which is subservient to sarvESvaran. It is so much subservient to sarvESvaran that even offering it to him would tantamount to being an act in excess \[it belongs to sarvESvaran; hence there is no need even to offer it to him\]. It is to be offered as soon as one is bewildered; once offered, it would be so severed from him/her that it would make him/her shrink from thinking “I offered an entity of mine to him”. It will be similar to sthOthra rathnam 53 “*athavA kinnu samarppayAmi thE*” (What can I offer you?) and thiruvAimozhi 7-9-10 “*uRReNNil adhuvum aRRu AngavanRannadhu*” (if I wanted to call it as mine, even that *Athmavasthu* happened to be his). The vyAkyAthA (periyavAchchAn piLLai, commentator for this prabandham) narrates an incident when kUraththAzhwAn was sent by bhagavdh rAmAnujar to thirukkOttiyUr nambi (rAmAnujar’s AchAryan) to find out whether it is *gyAthruthvam* (being with knowledge about matters relating to sarvESvaran) or *SEshathvam* (being a servitor of sarvESvaran) which is *AthmasvarUpam* (the true nature of AthmA). nambi mercifully informed kUraththAzhwAn “Oh my child! Where he should have said *ennuLLAn* \[within me\] as in thiruvAimozhi 8-8-2 ‘*adiyEnuLLAn udaluLLAn*’ (he is within me), he had said *adiyEnnuLLAn* to signify that it is servitude which is the true identity for AthmA”
+</details>
 </details>
 </details>
 
@@ -23629,11 +23782,9 @@ I can only prattle on praising my dear lord:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-85/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, he had narrated the way darkness had tormented him. He says in this pAsuram that however much darkness surrounds and torments, sarvESvaran’s true nature is such that one cannot blame him about anything.
 
@@ -23643,8 +23794,9 @@ Let us go through the pAsuram and its meanings:
 mudaikkalaththUN munnaranukku nIkkiyai Azhisangam  
 padaikkalamEndhiyai veNNeykkanRu Aychchi van thAmbugaLAl  
 pudaikkalandhAnai emmAnai ensollip pulambuvanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *adaikkalaththu* – as an entity to be protected  
 *Ongu* – grown well  
@@ -23672,12 +23824,14 @@ pudaikkalandhAnai emmAnai ensollip pulambuvanE*
 *emmAnai* – one who is my lord  
 *en solli* – by speaking about what deficiencies  
 *pulambuvan* – could I call?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 brahmA was born in the lotus flower which originates from the divine navel of sarvESvaran who is the refuge for all. rudhra took his food from the skull (head) of brahmA \[which was plucked by rudhra\] which had an unpleasant smell. sarvESvaran removed that curse on rudhra; he holds the divine weapons of disc and conch; when he incarnated as krishNa, he stole butter and was hit by strong ropes by yaSOdhA \[his mother\]. With what deficiencies in him could I call him, who is my lord?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **adaikkalaththOngu** – growing under sarvESvaran, to whom he has surrendered, brahmA is like *nikshEpam* (treasure)
 
@@ -23697,15 +23851,16 @@ brahmA was born in the lotus flower which originates from the divine navel of sa
 
 **Aychchi** – he could not seek a remedy for the difficulty posed by a herdswoman!
 
-**van thAmbugaLAl** – whatever ropes she \[yaSOdhA\] could lay her hands on, turned out to be short to tie him. Hence she took more ropes and hit him with those. The anger towards a person would be present to the same extent as affection towards that person. It is pertinent here to recall [periya thiruvandhAdhi 38](https://divyaprabandham.koyil.org/index.php/2018/11/periya-thiruvandhadhi-38/) pAsuram “*idaichchi kumaiththiRangaL . . .*” (the difficulties that he had undergone at the hands of yaSOdhA)
+**van thAmbugaLAl** – whatever ropes she \[yaSOdhA\] could lay her hands on, turned out to be short to tie him. Hence she took more ropes and hit him with those. The anger towards a person would be present to the same extent as affection towards that person. It is pertinent here to recall periya thiruvandhAdhi 38 pAsuram “*idaichchi kumaiththiRangaL . . .*” (the difficulties that he had undergone at the hands of yaSOdhA)
 
 **pudaikkalandhAnai** – even when he was in such difficulties he did not take any remedial action.
 
-**alandhAnai** – the term *ala* refers to blossoming. As she \[yaSOdhA\] hit him with the ropes, his face became more and more blossomed. [periya thirumozhi 5-9-7](https://divyaprabandham.koyil.org/index.php/2025/04/periya-thirumozhi-5-9-7/) says “*kaNNiyAr kuRungayiRRAl katta vettenRirundhAn*” (as he was tied with short ropes which were tied together, he stood as if agreeing to that act)
+**alandhAnai** – the term *ala* refers to blossoming. As she \[yaSOdhA\] hit him with the ropes, his face became more and more blossomed. periya thirumozhi 5-9-7 says “*kaNNiyAr kuRungayiRRAl katta vettenRirundhAn*” (as he was tied with short ropes which were tied together, he stood as if agreeing to that act)
 
-**emmAnai** – as he was being tied and hit, he shed copious amount of tears from his eyes and his dark divine form became pale; with such an act, he made me to be subservient only to him. Just as it has been mentioned in [thiruvAimozhi 5-10-3](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-3-peyyum-punguzhal/) “*paiyavE nilaiyum*” (the way he stood trembling in fear), it was this which made me lose my steadfastness.
+**emmAnai** – as he was being tied and hit, he shed copious amount of tears from his eyes and his dark divine form became pale; with such an act, he made me to be subservient only to him. Just as it has been mentioned in thiruvAimozhi 5-10-3 “*paiyavE nilaiyum*” (the way he stood trembling in fear), it was this which made me lose my steadfastness.
 
 **en sollip pulambuvanE** – I desired for him now and am wailing since I could not attain him. I was not there when he carried out his activites in krishNAvathAram and I cannot point out to any deficiency in him. I am unable to attain him now because of the result of my past deeds. He has no shortcoming in him for me to blame him.
+</details>
 </details>
 </details>
 
@@ -23785,11 +23940,9 @@ Is this how you play?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-86/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 The *nAyaki’*s mother tells sarvESvaran “During this time when she is separated from you, harmful entities are tormenting her. You have made her to call out to you which is being seen by the people of the world!”
 
@@ -23799,8 +23952,9 @@ Let us go through the pAsuram and its meanings:
 alambum kana kural sUzh thirai Azhiyum Angu avai nin  
 valam puLLadhu nalam pAdum idhu kuRRamAga vaiyam  
 silambumbadi seyvadhE thirumAL iththiruvinaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thirumAl* – Oh the consort of SrI mahAlakshmi!  
 *nin* – as your vehicle  
@@ -23829,12 +23983,14 @@ silambumbadi seyvadhE thirumAL iththiruvinaiyE*
 *vaiyam* – the world  
 *silambumbadi* – to cry out  
 *seyvadhE* – you are making!
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh the lord of SrI mahAlakshmi! The nightingale bird is crying out with a loud voice, splitting the hearts. The ocean, with its waves, is splashing around, to flow copiously into the salt pans. This lakshmi (my daughter) is singing on the strong garuda, your vehicle, about his auspicious qualities. Looking at this, the world is abusing her. You are making all these to happen!
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **pulambum kanai kural** – the nightingale bird is speaking about various matters, with a heavy voice, splitting the hearts of those who have separated from you.
 
@@ -23853,6 +24009,7 @@ What is her fault for these entities to harm her?
 **iththiruvinaiyE** – is she in any way inferior to those who desired you? Is she capable of remaining as patient as sIthAppirAtti who was crowded around by the demonic women sent by rAvaNa? Will you allow the people of the town when they blame her condition of being tormented by ocean etc? Will it not be your fault if your consort is distressed?
 
 *svApadhESam* (distinguished meaning): Those who are near AzhwAr are asking sarvESvaran “Will it not be a deficiency for you if you delay coming to him when he is so distressed, being unable to overcome separation from you?”
+</details>
 </details>
 </details>
 
@@ -23929,11 +24086,9 @@ and I will not experience the results of my bad karma:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-87/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Even though the people of the town blamed her, the *nAyaki* (AzhwAr) mercifully says in this pAsuram “There is no shortcoming in us, even though the whole town has been blaming us” What has been said in this pAsuram is this – sarvESvaran’s divine form is without any equivalent entity, at all times. If a simile for that is seen, instead of consoling oneself saying “We are able to see a simile for an entity which is non-pareil”, it will create a craving in us to see the original entity itself. For such a person like us, is there any fault? Alternatively, when looking at his activity of creating all the entities and remaining as the sustaining force for them, instead of stopping with that, it would create a desire to see his distinguished divine form. For such a person like us, is there any deficiency?
 
@@ -23943,8 +24098,9 @@ Let us go through the pAsuram and its meanings:
 thirumAl thirukkaith thiruchchakkaram okkum anna kaNdum  
 thirumAl uruvOdu avan chinnamE pidhaRRA niRpadhOr  
 thirumAl thalaikkoNda nangatku engE varum thIvinaiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *mEru* – the mountain mEru  
 *thirumAl* – the consort of SrI mahAlakshmi  
@@ -23971,12 +24127,14 @@ thirumAl thalaikkoNda nangatku engE varum thIvinaiyE*
 *nangatku* – for us  
 *thIvinai* – cruel sins  
 *engE varum* – how will it happen?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The mEru mountain is a match for the divine form of sarvESvaran, who is the consort of SrI mahAlakshmi. sUriyan, with his reddish rays, on top of the mEru mountain, is a match for the divine sudharSana chakram held in the divine hand of sarvESvaran. Thus, even though we are able to see the entities which equal the divine form and the divine disc of sarvESvaran, we desire to see the divine form of sarvESvaran and his divine disc. When we call out to him, which is like an eminent bewilderment for us, how will cruel sins reach us?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thirumAl uruvokkum mEru** – the mountain mEru, through its huge size and radiance, matches the divine form of SrIya:pathi (consort of SrI mahAlakshmi).
 
@@ -24001,6 +24159,7 @@ Alternatively,
 **thalaikkoNda** – *thalaikkoLLudhal* refers to being firm in a matter and not dropping it since some people spoke against it. Not considering the way some people had blamed her \[in the previous pAsuram\], remaining firm in matters related to sarvESvaran, just like diamond cannot be destroyed by fire.
 
 **nangatku** – for us, who are involved in matters related to sarvESvaran. Just as the saying goes “*avaSyam anubhOkthavyam krutham karma SubhASubham*” (everyone has to necessarily experience the results of their deeds, whether good or bad), are our deeds capable of creating any fault in us?
+</details>
 </details>
 </details>
 
@@ -24097,11 +24256,9 @@ with his two feet in ancient times.”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-88/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr says “We have reached the stage of being distinct from samsAris; when will we mingle with the people who have attained him and are experiencing him?”
 
@@ -24111,8 +24268,9 @@ Let us go through the pAsuram and its meanings:
 pUvinai mEviya dhEvi maNALanaip punmai eLgAdhu  
 Avinai mEykkum vallAyanai anRu ulagu IradiyAl  
 thAvina ERRai emmAnai egyAnRu thalaippeyvanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *thI* – cruel  
 *vinaikku* – (followers’) sins  
@@ -24139,12 +24297,14 @@ thAvina ERRai emmAnai egyAnRu thalaippeyvanE*
 *emmAnai* – sarvESvaran, who is my lord  
 *egyAnRu* – when  
 *thalaippeyvan* – will I approach?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran is the rare poison for the cruel sins of his followers; he is the sweet nectar for their good deeds; he is the consort of SrI mahAlakshmi who dwells on a lotus flower; without considering as a despicable act, he tended to cows, having been born in the clan of cowherds and measured all the worlds with just two steps; when will I reach such sarvESvaran?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thIvinaikky aru nanjai** – he \[sarvESvaran\] is the intolerable poison for the bad deeds which are a hurdle in attaining him.
 
@@ -24169,6 +24329,7 @@ Next he explains as to why he removes our sins and creates an engagement in us, 
 **emmAnai** – just as sarvESvaran felt proud and eminent after his victories, AzhwAr too felt eminent after losing out to him for such activities of sarvESvaran’s.
 
 **egyAnRu thalaippeyvanE** – when sarvESvaran’s activites are like these, AzhwAr knows that he is bound to attain him but is not sure as to when. Just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 24-37 “*apIdhAnIm sa kAlassyAdh*” ((kausalyA dhEvi tells SrI rAma) may that time be just now), though kausalyA knows that SrI rAma would come at the end of fourteen years, she could not wait for those fourteen years to end and wished that that day had come then itself. AzhwAr too is in the same state.
+</details>
 </details>
 </details>
 ## ०९० तलैप्पॆय्दि यानुन्
@@ -24252,11 +24413,9 @@ O father, but I cannot reach you:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-89/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram AzhwAr was lamenting “*egyAnRu thalaippeyvanE*” (when will I attain you?) sarvESvaran asked him “Why cannot you remain with the belief that connection with sarvESvaran will yield the result of uniting with him?” AzhwAr says “I could remain like that If I do not have any desire in you, like the samsAris” He says that it is impossible for him to spend time without thinking of sarvESvaran. What is he saying in this pAsuram? If I think about the facts that I have obtained a physical form which is capable of attaining you and that it is uncertain, due to the unbearability of not being with you, the time to attain you seems to extend forever. Alternatively, since I have obtained a nature by which I cannot sustain myself through any entity other than you, and since this nature came about because of my presence in samsAram, time is not sufficient to think about the fact that this is not uniform.
 
@@ -24266,8 +24425,9 @@ Let us go through the pAsuram and its meanings:
 nilaippeydha Akkaikku nORRa immAyamum mAyam sevvE  
 nilaippeydhilAdha nilaimaiyum kANdORasurar kuzhAm  
 tholaippeydha nEmi endhAy thollai Uzhi surungaladhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *asurar* – demons’  
 *kuzhAm* – for their clan  
@@ -24293,12 +24453,14 @@ kAN dhORu* – whenever I think of
 *thollai* – being ancient  
 *Uzhi* – kalpam (brahmA’s lifetime)  
 *surungaladhu* – is not shrinking
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Oh my swAmy who has the divine disc and who destroys the clan of demons! I have obtained a form by carrying out some good deeds in the past many thousands of births due to which I could attain you and don your divine feet on my head. When I think of these amazing activities as well as the condition of not reaching you soon enough, I realise that the time to reach you and experience you is extending without any shrinkage.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **thalaippeydhu** – attaining you
 
@@ -24323,6 +24485,7 @@ In this thought process, while it appears that carrying out good deeds in the pa
 **asurar . . .** – Oh my swAmy who destroyed the clan of demons and who has the divine disc! Am I consoling myself that you are without ability, that you cannot be attained or that I am suffering due to my deeds?
 
 **thollai . . .** – this time which is ancient is not shrinking \[viz., it is not reducing in terms of its length\]; it is extending further. Alternatively, if I keep thinking about this amazing nature, time does not seem to shrink; time is not passing.
+</details>
 </details>
 </details>
 
@@ -24405,11 +24568,9 @@ My heart doesn’t want to love anyone but him:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-90/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr had felt miserable about time not shortening \[to attain sarvESvaran\]. A few samsAris, on seeing this, told him “We are engaged with matters relating to samsAram and are not complaining that time is not lengthening or shortening. We are enjoying the matters relating to samsAram even if time lengthens or shortens. Why don’t you change your involvement from matters relating to bhagavAn and engage with worldly matters?” AzhwAr says “Yes, I could do it provided I get a heart which is capable of doing that; my heart knows nothing other than bhagavAn. Even this heart I can engage with, provided he had not stolen it”
 
@@ -24419,8 +24580,9 @@ Let us go through the pAsuram and its meanings:
 orunguRavuNda peruvayiRRALanai mAvali mAttu  
 irunguRaLAgi isaiya Or mUvadi vENdichchenRa  
 perungiRiyAnai allAl adiyEn nenjam pENaladhE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *surungu* – contracted (with the aid of deceptive ropes)  
 *uRi* – hoop like structure, hung from ceiling to keep pots etc  
@@ -24447,12 +24609,14 @@ perungiRiyAnai allAl adiyEn nenjam pENaladhE*
 *adiyEn* – a servitor only for him  
 *nenjam* – mind  
 *peNaladhu* – will not like
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 My heart will not like anyone other than sarvESvaran who ate butter from the hoop by stealing, who kept all the worlds inside corner of his stomach, who went to mahAbali, seeking alms as a dwarf and made him agree to giving him three steps of land and who is a great means \[for attaining himself\].
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **surunguRi veNNey** – it was a hoop made with deceptive ropes \[so that its location would not be known easily\].
 
@@ -24477,6 +24641,7 @@ My heart will not like anyone other than sarvESvaran who ate butter from the hoo
 **adiyEn** – AzhwAr is not like mahAbali, about to give something. He is not like indhra \[head of celestial entities\] too, waiting to obtain one. He is one who has lost out to that activity of sarvESvaran’s and made himself as a servitor to sarvESvaran.
 
 **nenjam pENaladhE** – he will not desire even the supremacy of the supreme entity, just like hanuman did in SrI rAmAyaNam uththara kANdam 40-15 “*bhAvO nAnyathra gachchathi*” (my thoughts will not go to anyone other than you0
+</details>
 </details>
 </details>
 
@@ -24557,11 +24722,9 @@ one of your many forms?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/03/thiruviruththam-91/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr had said in the previous pAsuram “*perungiRiyAnai allAl adiyEn nenjam pENaladhE*”. Here he says that dhEvas (celestial entities) who are limited \[by their abilities\] but are higher than samsAris, are not involved even to this extent with sarvESvaran. Their deficiency is that while we attempt to attain sarvESvaran by destroying our sense of possessiveness, they try to gain advantages for themselves even if they have to make him transform himself.
 
@@ -24571,8 +24734,9 @@ Let us go through the pAsuram and its meanings:
 nINagar nILeri vaiththu aruLAy enRu ninnai viNNOr  
 kAnilam thOyndhu thozhuvar nin mUrththi pal kURRil onRum  
 kANalumAngol enRE vaigal mAlaiyum kAlaiyumE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *munnIra –* surrounded by ocean  
 *perum* – expansive  
@@ -24598,12 +24762,14 @@ kANalumAngol enRE vaigal mAlaiyum kAlaiyumE*
 *pal kURRil* – among the many forms  
 *onRu* – at the least one form  
 *kANulAmAngol enRE* – is to see (that they worship)? (No)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The celestial entities worship you everyday, both during dawn and dusk, planting their feet firmly on earth, asking you to save them by setting fire to lankA which is inhabited by demons. lankA is a small part of the expansive earth, surrounded by ocean. The demons, who do not have the quality of protection, inhabit it. Are they doing this considering that they would like to see one form among your many divine, beautiful forms? (No, they are doing this to serve their own interests).
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **pENalam . . . (munnIra perum padhiyaip pENalamillA arakkar)** – your realm, composed of many different parts, which is surrounded by ocean.
 
@@ -24632,6 +24798,7 @@ The celestial entities worship you everyday, both during dawn and dusk, planting
 **anRiRE** – they are not like the great people mentioned in sthOthra rathnam 56 “*sakruth thvadhAkAra vilOkanASayA thriNikruthAn uththama bhukthi mukthibi:*” (the followers who consider their great qualilties as inferior to a blade of grass if they could see your divine form once).
 
 **vaigal mAlaiyum kAlaiyumE** – the worshipping carried out by celestial entities is not for the purpose of seeing your divine form which your followers will worship for; yet they will keep worshipping you incessantly, for a much longer time \[in order to destroy the demons and enable them to live peacefully\].
+</details>
 </details>
 </details>
 
@@ -24714,11 +24881,9 @@ do not need to recite his praise or think of his dark form:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-92/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Celestial entities, due to their pride of calling themselves as *ISvaran* (one who controls everything) have forgotten sarvESvaran. Are the others worshipping him? Without making any distinction between one and the other, for everyone, it is only the worldly matters which are of interest.
 
@@ -24728,8 +24893,9 @@ Let us go through the pAsuram and its meanings:
 mAlai veyyOn pada vaiyagam paravuvar anna kaNdum  
 kAlai nangyAnaththuRai padhindhAdik kaNpOdhu seydhu  
 mAlai nannAvil koLLAr ninaiyAr avan maippadiyE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *kAlai* – during dawn  
 *veyyORku* – for sUriyan (sun)  
@@ -24761,12 +24927,14 @@ mAlai nannAvil koLLAr ninaiyAr avan maippadiyE*
 *mai* – being black like pigment  
 *padi* – divine form  
 *ninaiyAr* – will not keep in their hearts
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 The mischievous person, called as night, runs before sUriyan rises in the morning. But he returns in the dusk time, once sun sets. Despite seeing time flying away like this, every day, there are people who do not think of sarvESvaran alone, in the morning, which is when knowledge about sarvESvaran is full, who do not take a bath on the bank of that knowledge and who do not keep away from engaging with worldly matters through their eyes and other sensory organs. Such people, who do not recite the divine names of sarvESvaran from their tongue, cannot keep the divine form of that sarvESvaran, which is dark like a black pigment, in their hearts.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **kAlai . . .** – when sUriyan rises in the morning with his powerful rays, he drives away darkness; during night, darkness overpowers sUriyan. Despite seeing this activity, just as it has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 105-24 “*nandhanthi udhitha AdhithyE nandhanthi asthamithE ravau*” (people are delighted when the sun rises and are happy when the sun sets), they feel happy when it dawns so that they could go in search of worldly matters to feed their sensory organs; they are again happy when sun sets since the time has come to experience worldly matters without others knowing about them.
 
@@ -24795,6 +24963,7 @@ There is no distinction between knowing other \[worldly\] matters and sewing rag
 **nal nAvil** – *nal nA* refers to avoiding all the unwanted worldly matters and talking about matters relating to sarvESvaran. AzhwAr says that despite being provided with a tongue which is apt to speak about sarvESvaran, the samsAris are going for outside \[worldly\] matters. SrI vishNu dharmam – 1 says *sA jihvA* – tongue is there only to speak about him.
 
 **ninaiyAr avan meyppadiyE** – no one thinks about the divine form \[of sarvESvaran’s\] which cannot be given up even if he does only harmful activities towards us instead of being infatuated with us and carrying out benevolent activities. sUrppaNakA says in SrI rAmAyaNam, after looking at the divine form of SrI rAma \[and lakshmaNa} *tharuNau* – youthful entities; despite being severed of her nose and ears by SrI rAma, this is how she described to rAvaNa of their physical beauty. Other than being filled with happiness on seeing their divine forms, for what did she have to describe them this way, despite being harmed by them?
+</details>
 </details>
 </details>
 
@@ -24881,11 +25050,9 @@ I have not seen you: What else can I do?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/02/thiruviruththam-93/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 sarvESvaran asked AzhwAr “You say that since celestial entities have a pride that they are eminent and since samsAris are ignorant, they lose out on *bhagavath vishayam* (matters relating to sarvEsvaran). Do you have any deficiency?” AzhwAr responds “You have created a deficiency in me. You had showered faultless knowledge as well as devotion. You showered that knowledge with devotion. Due to the devotional trance, in my state of bewilderment, I did not praise you”. In thiruvAimozhi decad 1-5 *vaLavEzh*, AzhwAr had said that due to his being without any qualification, he would not say anything. This is similar to that.
 
@@ -24895,8 +25062,9 @@ Let us go through the pAsuram and its meanings.
 meyppadiyAl un thiruvadi sUdum thagaimiyinAr  
 eppadi UrAmilaikkak kuruttAmilaikkum ennum  
 appadi yAnum sonnEn adiyEn maRRu yAdhu enbanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vaidhikarE* – those devotees who know your true nature as mentioned in vEdhas (sacred texts)  
 *mai* – black pigment  
@@ -24922,12 +25090,14 @@ appadi yAnum sonnEn adiyEn maRRu yAdhu enbanE*
 *adiyEn* – I, in a devotional trance  
 *maRRu* – beyond that  
 *yAdhenban* – what will I say?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 You have a divine form which is dark in complexion like black pigment and reddish, divine eyes which are like lotus flower. Only those people who know your true nature as mentioned in vEdhas, are qualified to don your divine feet truly on their heads. When cows return home after grazing during the day, the cows will moo \[in anticipation of seeing their calves\]. Hearing this, a blind cow too will moo. In the same way, I too said a few words about you. What else can I, who am in devotional trance, say beyond this?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **maippadimEniyum** – divine form which is like black pigment. The divine form which is soothing on the eyes of the beholder. vyAkyAthA narrates an incident which occurred during the time of bhattar (son of kUraththAzhwAn). bhattar was explaining this pAsuram. piLLai vizhuppararaiyar and AppAn thiruvazhundhUraraiyar were in the audience. bhattar said for this verse “The divine form which causes infatuation in the hearts of those who think about sarvESvaran” nanjIyar, bhattar’s disciple quoted periya thirumozhi 10-10-9 “*innAr enRu aRiyEn*” (I do not who this entity is, who is holding the divine disc and divine conch). bhattar asked as to who made that remark. The araiyars said that it was nanjIyar who made the remark. bhattar prasied him, saying “We did not think of that. You were born in a place which is hundreds of miles away from here and you are explaining this to us so well!”
 
@@ -24942,6 +25112,7 @@ sarvESvaran asks of AzhwAr “That may be so. If only such people are apt to att
 **appadi yAnum sonnEn** – without thinking “Who am I to speak about sarvESvaran when only knowledgeable people can speak about him” I too spoke a few words about you, like those blind cows.
 
 **adiyEn maRRu yAdhu enbanE** – am I, in a state of devotional trance towards you, capable of speaking clearly about you and completing it? Alternatively, am I, leaving you after speaking in an inapt way about you, capable of speaking anything matching your auspicious qualities and completing it?
+</details>
 </details>
 </details>
 
@@ -25025,11 +25196,9 @@ I worship him to reach him:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-94/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Instead of leaving sarvESvaran showing his inadequacy in either his devotional trance or inaptness in meditating on him, he bowed down to the divine feet of sarvESvaran since he created engagement in AzhwAr to be fully devoted to matters relating to him and distaste in worldly matters. vyAkyAthA narrates an event regarding nanjIyar with reference to this pAsuram. When parASara bhattar was in thirukkOttiyUr, one SrIvaishNava, rAmAnujadhAsar, approached him and asked him to mercifully explain thiruviruththam to him. bhattar told him “Due to my separation from perumAL (periya perumAL, SrI ranganAthan, at SrIrangam) I am in a state of distress and I am not in a frame of mind to say anything”. Turning to nanjIyar, bhattar told him “You please explain to him”. nanjIyar also started explaining thiruviruththam to him. Another person, vaLavan pallavatharaiyan, joined them in this. He was a follower of thirukkOttiyUr nambi (one of the AchAryars of SrI rAmAnujar). When this pAsuram was about to be explained, vaLavan pallavatharaiyar was in tears. Looking at this, nanjIyar asked him “I have not started explaining this pAsuram. Why are you in this state already?” pallavatharaiyar replied “When thirukkOttiyUr nambi was instructing me about thiruviruththam, he had mercifully told me to recite this pAsuram in front of sarvESvaran everyday. I was reminiscing that”. Hearing this, nanjIyar asked him “Could you recollect a few words which thirukkOttiyUr nambi had mercifully told you about this pAsuram?” pallavatharaiyar said “I do not remember that. All that I remember is reciting this pAsuram” nanjIyar felt very happy that thirukkOttiyUr nambi liked this pAsuram so much and spoke in praise of that for a few hours.
 
@@ -25039,8 +25208,9 @@ Let us go through the pAsuram and its meanings:
 mUdhAviyil thadumARum uyir munnamE adhanAl  
 yAdhAnum paRRi nIngum viradhaththai nal vIdu seyyum  
 mAthAvinaip pithuvai thirumAlai vaNanguvanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *uyir –* jIvAthmA (soul)  
 *munnamE* – from time immemorial  
@@ -25064,12 +25234,14 @@ mAthAvinaip pithuvai thirumAlai vaNanguvanE*
 *pithuvai* – being well-intentioned like father  
 *thirumAlai* – the consort of SrI mahAlakshmi  
 *vaNanguvan* – I will attain
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 jIvAthmA (soul) has been, from time immemorial, entering some physical form, getting tied down to it, and at one point of time, getting liberated from it. It would then enter a subtle form and keep going to *svargam* and *naragam*. With that bondage (to that form) as the reason, it has been holding on to some matter or the other related to worldly pursuits and leaving matters related to sarvEScvaran. However, sarvESvaran made me give up my firm vow (to keep vacillating among these sates, mentioned here); he has been like a mother to me, being affectionate, and he has been like a father to me, being well-intentioned about me. I will attain such sarvESvaran.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **yAdhAnum Or Akkaiyil pukku** – entering some *SarIram* (physical form), and praising it as *mamAyam dhEha*: (this is an amazing form), even if it is a lowly form. Having taken such a form, due to firm bondage with it, an inability to leave that form and getting involved with it fully. Since it is referred to as *Akkai*, as per the root of the word *dhEham* which is *dhiha upachayE*, dhEham attains *upachayam* or growth. Thus, it keeps growing.
 
@@ -25104,6 +25276,7 @@ From when has this stumbling and existing been like this?
 **thirumAlai** – since he is the consort of SrI mahAlakshmi, as said in mahAbhAratham *pithA mAthA cha mAdhava*: – both father and mother are mAdhavan, the consort of SrI mahAlakshmi, he is mentioning both.
 
 **vaNanguvanE** – it is not possible for us to carry out a beneficial act to sarvESvaran matching his beneficial act towards us in creating a distaste in us for worldly matters and affection towards him. The only action that we can do is to submit the entity which was his, always (AthmA).
+</details>
 </details>
 </details>
 
@@ -25189,11 +25362,9 @@ and I will worship only you:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-95/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 In the previous pAsuram, AzhwAr had submitted the AthmA which belongs to sarvESvaran back to him since he could not match the benefit that sarvESvaran had carried out for him. The benefit that sarvESvaran had done for AzhwAr was that he had stopped the interest in worldly pursuits and created interest in matters related to him, when AzhwAr was unable to seclude himself without speaking about it or could not remain without speaking either (about these two – refraining from worldly pursuits and engaging with matters relating to bhagavAn). In this pAsuram, he says that all the ingredients to attain sarvESvaran are not available here. Since you \[refers to sarvESvaran\] have given up, does it mean that I too \[refers to AzhwAr\], who am capable of carrying out your tasks, should give them up? When all the chEthanas \[sentient entities\] were lying like achEthana entities during the time of deluge, you had granted the qualities which are exclusive to chEthanas and the knowledge to choose between what is to be acquired and what is to be discarded. The reason for granting them this was for them to decide as to what is the end goal for them and how to attain that. However, since that knowledge is common with engaging with worldly pursuits and being firmly rooted in them, due to their association with karmas (deeds, both good and bad) since time immemorial, with that knowledge these chEthanas have been engaging with worldly pursuits. Thus, since you made them engage with worldly pursuits, your situation has become similar to a mother who was unable to prevent her child from falling into the well and was accused of having pushed that child into the well.
 
@@ -25203,8 +25374,9 @@ Let us go through the pAsuram and its meanings:
 piNangum samayangaL palapalavAkki avai avaidhORu  
 ANangum palapalavAkki nin mUrththi parappi vaiththAy  
 iNangu ninnOrai illAy ninkaN vEtkai ezhuvippanE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *vaNangum* – to attain (other deities)  
 *pala pala* – many  
@@ -25227,12 +25399,14 @@ iNangu ninnOrai illAy ninkaN vEtkai ezhuvippanE*
 *ninkaN* – towards you  
 *vEtkai* – desire  
 *ezhuvippanE* – I will create
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 You have created many different paths for people to attain their goals; you created many different philosophies due to differences in the levels of intellect and deities, who are all part of your form, for those philosophies. Even though those deities are a part of you, you have none who is equal to you. I will create desire in the minds of samsAris, towards you.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 sarvESvaran asked AzhwAr “You are saying that I had pushed these chEthanas in samsAram. What can I do for it?” AzhwAr responds . .
 
@@ -25247,6 +25421,7 @@ sarvESvaran asked AzhwAr “You are saying that I had pushed these chEthanas in 
 **iNangu ninnOrai illAy** – if you create a maze of such philosophies and deities for those philosophies, there is none through whom these could be avoided. There is none who could stand equalling you, none who is like you. On hearing this, sarvESvaran asked AzhwAr “That may be. What are you going to do now?”
 
 **nin kaN vEtkai ezhuvippanE** – I will stop these activities of yours which you are carrying out due to your unlimited independence; I will stop them \[samsAris\] from experiencing the results of their activities which they are indulging in due to the faults in their knowledge; I will make them run towards you with desire, just like me. This has arisen out of AzhwAr getting faultless knowledge even while he was in samsAram.
+</details>
 </details>
 </details>
 
@@ -25332,11 +25507,9 @@ close their eyes and sleep?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-96/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 sarvESvaran tells AzhwAr “You had said in thiruviruththam 91 *perungiRiyAnai allAl adiyEn nenjam pENaladhE* and in the previous pAsuram *nin kaN vEtkai ezhuvippanE*, appearing very worried. If you keep meditating on these aspects, you will keep feeling distressed, unavoidably. If you look at other samsAris you would find that they are totally devoted to worldly pursuits, enjoying themselves, spending their time eating and sleeping. Could you not follow their practice, forgetting about me and engaging with worldly pursuits?” AzhwAr says “They are indulging in all these, since they do not know you”
 
@@ -25346,8 +25519,9 @@ Let us go through the pAsuram and its meanings:
 kazhivadhum kaNdu kaNdu eLgalallAl imaiyOrgaL kuzhAm  
 thozhuvadhum sUzhvadhum sey thollai mAlaik kaNNArak kaNdu  
 kazhivadhOr kAdhal uRRArkkum uNdo kaNgaL thunjudhalE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *ezhuvadhum* – the way of creating  
 *mINdE* – the same way  
@@ -25375,12 +25549,14 @@ kazhivadhOr kAdhal uRRArkkum uNdo kaNgaL thunjudhalE*
 *kaNgaL* – their eyes  
 *thunjudhal* – closing (sleeping)  
 *uNdO* – could it happen?
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Other than giving up the repeated cycles of taking birth and perishing after sometime, for those who desire to see to their eyes’ content, sarvESvaran who is surrounded and worshipped by nithyasUris, will hurdles such as closing the eyes (sleeping) occur?
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **ezhuvadhum . . .** – there are two interpretations. First interpretation: either being born and perishing immediately or being born, living for sometime and perishing. Just as it has been mentioned in chAndhOgya upanishath 5-108 “*jAyasva mriyasva*” (being born and dying) some people die within moments of being born while some are born at the time of creation and die at the time of deluge. To AzhwAr, both appear identical.
 
@@ -25397,6 +25573,7 @@ Second interpretation: **ezhuvadhum . . .** – repeated rising and setting \[of
 **uRRArkkum** – for those who have that affection firmly.
 
 **uNdO . . .** – we have heard that the fully independent perumAL (SrI rAma) had slept; however, have we ever heard that iLayaperumAL (lakshmaNa) who followed him to the forest, had ever slept? Have we ever heard before that those who are involved with sarvESvaran had closed their eyes \[slept\]?
+</details>
 </details>
 </details>
 
@@ -25496,11 +25673,9 @@ could steal butter and eat it? Is it his magic?”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-97/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Some people told AzhwAr “You are constantly involved with sarvESvaran and are speaking about it, you are trying to correct others through your experiences and make them to turn their heads towards sarvESvaran; you are feeling distressed due to all these. Instead of doing this, since krishNAvathAram is very dear to you, why do you not spend your time meditating on the narration of krishNa stealing butter?” They do not know the extent of his involvement in such matters. In thiruvAimozhi 1-3-1 “*eththiRam*” did he not remain unconscious for months together, reminiscing about sarvESvaran’s act of stealing butter and getting beaten up by yaSOdhAppirAtti, after being tied down to a mortar? AzhwAr says that one cannot even think about such an act \[of sarvESvaran’s\]
 
@@ -25510,8 +25685,9 @@ Let us go through the pAsuram and its meanings:
 enjApppiRavi idar kadivAn imaiyOr thamakkum  
 than sArvilAdha thanipperu mUrththy than mAyam sevvE  
 nenjAl ninaipparidhAl veNNey UN ennum InachchollE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *enjA* – without contraction  
 *piRavi* – happened in samsAram  
@@ -25536,12 +25712,14 @@ nenjAl ninaipparidhAl veNNey UN ennum InachchollE*
 *sevvE* – very well  
 *nenjAl* – through mind  
 *ninaippu aridhu* – will be impossible to think of
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 sarvESvaran is one who is worshipped and followed by eminent sages such as sanaka et al who do not have any contraction in their knowledge as well as by other samsAris such as brahmA et al, in order to remove the sorrows which happen due to samsAram; he does not have anyone to protect him; he is unique and does not have any limitation. The amazing activity which is indicated by the words “He stole butter and ate” is impossible even for nithyasUris to think of.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **enjAppiRavi idar kadivAn thunjA munivararum allAdhavarum thudara ninRa** – *thunjA munivar* is one who is similar to the one mentioned in SrI bhagavath gIthA 2-69 ”*nisA sarvabhUthAnAm*” (when it is night time for all living beings, the enlightened will be awake). In the earlier pAsurams, AzhwAr had said “My mind will not go after anyone other than sarvESvaran” “Sleep will not befall those who are involved with matters relating to sarvESvaran” “I will make all the sAmsAris to be involved with him like I am”. Some people, who heard him, told him “Why are you getting distressed like this, thinking of others? Isn’t krishNAvathAram very dear to you? Don’t you keep reminiscing his act of steaing butter? Why don’t you continue to think about that?” AzhwAr responds saying “If I think of other activities of sarvESvaran, I might probably exist. However, I cannot think of the depth of this particular activity; I cannot sustain myself too; thus instead of thinking of this activity and getting caught, it would be better not to think of it”
 
@@ -25564,6 +25742,7 @@ The vyAkyAthA narrates an incident from the life of piLLai uRangAvillidhAsar (a 
 The pAsuram should be rearranged to read like this to get sequential meaning:
 
 *thunjA munivarum allAdhavarm enjAppiRavi idar kadivAn thudara ninRa than sArvilAdha thanipperu mUrththi udaiya veNNey UN ennum InachchollAna mayAmaAnadhu imaiyOr thamakkum sevvE nenjAl ninaipparidhAl*
+</details>
 </details>
 </details>
 ## ०९९ ईनच्चॊल्लायिनुमाह, ऎऱितिरैवैयमुऱ्ऱुम्
@@ -25653,11 +25832,9 @@ I have not known any good thing but him:”
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-98/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 Seeing this AzhwAr deeply involved with bhagavath vishayam (matters relating to sarvESvaran) and falling unconscious, SrIvaishNavas told him “Due to your involvement with bhagavath vishayam, we are unable to determine when you will fall unconscious and when you will be in normal state. We are unable to have complete faith in you because of that”. The vyAkyAthA narrates a few incidents about those who are deeply engaged with sarvESvaran, falling unconscious. He starts with the incident from SrI rAmAyaNam when bharatha had swooned, remaining unconscious, and kausalyA dhEvi is trying to wake him up, as it has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 87-9 “*adhya rAja kulasya ..*” (the life of this royal ikshvAku clan is dependent on you). Just as people will get perturbed when the stone used by an alchemist (one who converts iron into gold) falls on the ground, the queen mothers were worried on seeing bharathan falling down unconscious \[on hearing about the departure of SrI rAma for the forest\]. They tell him “We thought that we would be alive, treating you as the leader of this kingdom. The chakravarthy (dhaSaratha, the emperor) has passed away, SrI rAma has left for the forest. We are alive because of you. We are holding on to our lives in the hope that SrI rAma and the other two will return after seeing the sorrow on your face. If you are not there, will they even look in this direction? ” Just as it has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 87-9 “*puthra vyAdhi na thE kaSchith SarIram paribAdhathE*” they ask him “Oh child! I hope that no ailment is afflicting your body” SrI rAmAyaNam ayOdhyA kANdam 59-4 says “*api vrukshA:*” (even trees were withering due to the sorrow of SrI rAma leaving them) – thus, when everyone in ayOdhyA was in distress, bharathan fell down unconscious suddenly as a result of which his mothers had to ask him “Oh son! What is your disease?” Since they have only *sathva guNa* (the quality of goodness) it is difficult to know as to when they will swoon and when they will be aware. AzhwAr is one who will remain unconscious for six months, just reminiscing krishNa’s quality of *saulabhyam* (easy to approach).
 
@@ -25687,8 +25864,9 @@ Let us go through the pAsruam and its meanings:
 EnaththuruvAy idandha pirAn irum kaRpagam sEr  
 vAnaththavarkkum allAdhavarkkum maRRellAyavarkkum  
 gyAnappirAnai allAl illai nAn kaNda nalladhuvE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *Inachchol* – (my) word is without any benefit  
 *Ayinum* – even if it is  
@@ -25713,12 +25891,14 @@ sEr* – desirous of reaching it
 *nAn* – I  
 *kaNda* – ascertained  
 *nalladhu* – benefit (is only this)
+</details>
 
-**Simple Translation**
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 Even if my words are without any benefit, let them be so. I would still say this. There is no means other than SrIman nArayaNan, who in the form of a wild boar, pierced and protected all the worlds which have oceans with rising and agitating waves. This is true for celestial entities who are desirous of reaching the celestial tree *kaRpagam*; this is true for nithyasUris, who are different from the celestial entities; this is true for other creations such as humans, animals etc. This is my ascertained view.
+</details>
 
-**vyAkyAnam**
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **InachchollAyinumAga** – When some people are willing to listen with interest, I will not refrain from saying it. When sarvESvaran initially saw the sorrow on the face of arjuna, he gave him all the secretive meanings and later grieved over it saying that he had brought out into the courtyard explicitly, what had been kept hidden in a corner. AzhwAr shares his misgivings at the forefront itself. *Inachchol* is a word which is not doing any good; in other words, which is not beneficial. It is against the true nature of a *chEthana* (sentient entity). It is saying something which he could not do himself. Since he has entrusted all his activities with the omnipotent sarvESvaran, this is not an impossible activity to engage with. This position is congruent with his nature of being under the control of sarvESvaran. If one were to hold on to a supreme entity, then there is no possibility for deficiency in knowledge or in strength.
 
@@ -25747,6 +25927,7 @@ Some people who listened to AzhwAr saying this, ask him “There is a saying in 
 Once thirukkOttiyUr nambi had come to SrIrangam to witness a temple festival. He wanted to instruct rAmAnujar the supreme philosophy that apart from sarvESvaran, there is no other means and he wanted to instruct that confidentially. Thus, he took rAmAnujar to a secluded spot inside the temple. However, he saw a person, who was engaged in cleaning the temple, sleeping soundly there. He instructed rAmAnujar the philosophy on another occasion when there was none nearby to hear it. As soon as he heard this supreme philosophy, rAmAnuja hurried, in hot weather, to kUraththAzhwAn’s thirumALigai (divine residence), where kUraththAzhwAn was having his lunch. He told kUraththAzhwAn “nambi had told me not to reveal this to anyone else; however I cannot refrain from instructing you this” and shared the philosophy of *sahakAri nairapEkshyam* (sarvESvaran not expecting any assistance in granting liberation to a chEthana). Now, only the nature of chEthana who experiences the benefit and the means which he had adopted, remain as assists. AzhwAr now removes this too …
 
 **nAn kaNda** – since knowledge is composed of both virtues and vices, when virtues surface, the knowledge gets manifested clearly and when vices surface, it gets bewildered. However, this knowledge that I received as bhagavath prasAdham (blessed by sarvESvaran) is not meant to bewilder the others through any deceitful acts. I did not reveal it in order to tell others. I revealed it as an outlet for my enjoyment.
+</details>
 </details>
 </details>
 
@@ -25822,11 +26003,9 @@ Once thirukkOttiyUr nambi had come to SrIrangam to witness a temple festival. He
 </details>
 </details>
 
-<details><summary>सारथिदासः (En)</summary>
+<details><summary>तोताद्रि-सारथिः</summary>
 
-[Previous](https://divyaprabandham.koyil.org/index.php/2021/04/thiruviruththam-99/)
-
-**avathArikai (Introduction)**
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
 AzhwAr was asked “You have the knowledge to obtain the mercy of sarvESvaran and the position to clearly state that sarvESvaran is the means to attain him, as a result of which you have been able to get rid of samsAram which is a hurdle in attaining sarvESvaran. However, what can samsAris, who do not have your knowledge and who are not fortunate to attain sarvESvaran, do?” AzhwAr responds saying “They may not have knowledge to the extent that I have; it is enough if they recite these pAsurams; they will also attain the same benefit which I attained”
 
@@ -25836,8 +26015,9 @@ Let us go through the pAsuram and its meanings:
 vallAr adikkaNNi sUdiya mARan viNNapm seydha  
 sollAr thodaiyal innURum vallAr azhundhAr piRappAm  
 pollA aruvinai mAyavan sERRaLLal poynnilaththE*
+</details>
 
-**Word-by-Word Meanings**
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 *nallAr* – distinguished people\\  
 *navil* – speaking (permanently repeating what AzhwAr said)  
@@ -25867,11 +26047,91 @@ pollA aruvinai mAyavan sERRaLLal poynnilaththE*
 *nilaththil* – in this prakruthi (primordial matter)  
 *azhundhAr* – will not be caught
 
-**Simple Translation**
+perum thuyar – being the recipient of great sorrow  
+idumbaiyil – in the body which is the cause for all sorrows  
+piRandhu – being born  
+kUdinEn – being unable to distinguish between body and soul, and remained closely together;  
+kUdi – having remained in this manner for a long time  
+iLaiyavar – young women  
+tharum – giving  
+kalaviyE – union only  
+karudhi – thinking about  
+avar thammOdu – following their foot steps  
+OdinEn – ran behind them;  
+Odi – in this manner, not remaining in any place, running around many matters seeking joy  
+manaththAl – with the intellect which was following the worldly pleasures  
+varundhinEn – experienced sorrow; further,  
+vAdinEn – suffered (like a support-less creeper);  
+vAdi – having suffered  
+uyvadhu – for being uplifted  
+Or poruLAl – a nice principle (sarvESvaran’s mercy)  
+uNarvu enum – gyAnam (knowledge)  
+perum – big  
+padham – state  
+therindhu nAdinEn – understood as it is, analysed “bhagavath vishayam (matters relating to bhagavAn) is good and samsAram (bondage in material world) is bad”;  
+nAdi – having analysed  
+nAn – I, who am unqualified to recite the divine name  
+nArAyaNA ennum – nArAyaNa  
+nAmam – the divine name  
+kaNdu koNdEn – got to see.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
 AzhwAr is the lord of thirukkurugUr where distinguished people keep reciting his divine words. He dons on his head the divine feet of SrIvaishNavas who keep reciting the divine names of SrIman nArAyaNan, the divine consort of SrI mahAlakshmi. Those who learn well the hundred pAsurams which are like a garland composed of fully complete words and which are divinely composed by such nammAzhwAr, will not get caught in this samsAram which perpetuates birth in it, which destroys the true nature of AthmA and which presses like a quagmire.
 
-**vyAkyAnam**
+Being the recipient of great sorrow, being born in the body which is the cause for all sorrows, being unable to distinguish between body and soul, I remained closely together with the body; having remained in this manner for a long time, only thinking about the union given by young women, ran behind them, following their footsteps; in this manner, not remaining in any place, running around many matters seeking joy, with the intellect which was following the worldly pleasures, I experienced sorrow; further, I suffered like a support-less creeper; having suffered, I understood as it is, the great state of gyAnam with the help of a nice principle (sarvESvaran’s mercy) which leads to being uplifted, and analysed “bhagavath vishayam (matters relating to bhagavAn) is good and samsAram (bondage in material world) is bad”; having analysed, I, who am unqualified to recite the divine name, got to see the divine name, nArAyaNa.
+
+**Highlights from vyAkyAnam (Commentary)**
+
+- *vAdinEn* – Like a shoot which lost its supporting stem; since the AthmA cannot be destroyed, AthmA is suffering (without being fully destroyed). If emperumAn decided to protect, there is qualification in the AthmA to be protected. As every AthmA is having the apt qualification to remain with bhagavAn as sIthA pirAtti said in SrI rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I always remain united with SrI rAma), once AzhwAr realised such relationship, there is nothing wrong in saying “vAdinEn” for having lost such enjoyment thus far. SrI rAmAyaNam ayOdhyA kANdam 17.4 “*yaScha rAmam na paSyath thu*” is explained here.
+  - *rAmam* – The apt target for the eyes; one who is not seeing such SrI rAma. *ya:* – However great he may be. *thu* – Even if this (seeing SrI rAma) is lost. It is specifically highlighted \[with *thu*\], to say that the loss of not being seen by SrI rAma is much greater.
+  - *yancha rAmO napaSyathi* – Even the most inferior person will not be missed by SrI rAma’s merciful glance.
+  - *yam* – However inferior he may be. The most inferior person will be seen by SrI rAma \[to be blessed by him\]. thiruvAimozhi 1.3.4 “*yArum Or nilaimaiyan ena aRivaraiya emperumAn* *yArum Or nilaimaiyan ena aRiveLiya emperumAn*” (Such emperumAn is having a state that is not understandable by those who are not devoted to him and is understandable by those devotees even though they may be very ignorant) – he will be beyond the knowledge of brahmA et al and will be under the auspices of cowherd girl (yaSOdhA and others) and hunter (SrI guhap perumAL and others). Irrespective of one’s greatness, if he did not have the dharSan of namperumAL’s procession at least one day, he is not great; even the most inferior person will not be missed by his glance; those who are not seen by such emperumAn, will not even be considered on a par with achith (matter). He will be counted among those who are discarded – everyone will look down upon such a person. When asked “Will he be despised only by a few like vasishta et al?”
+  - *nindhithas sa vasEl lOkE* – *lOkE – nindhitha:* There is none who does not despise such person. Those who are immersed in worldly pleasures, will be blamed now and will also go to hell in next life, yet he will think “I am doing something good”; will such a person \[who was not seen by SrI rAma\] think like that?
+  - *svAthmApyEnam vigarhathE* – He will despise himself as well. When one misses out on the thirukkaiththala sEvai (namperumAL being carried by archakas in their hands), one will think “I who missed to witness today’s procession can live through death if I get camphor and lemon (as prasAdham from emperumAn\]”; if these are the words of those who lost just one puRappAdu (procession) of namperumAL, the one who lost bhagavAn forever cannot say anything other than “*vAdinEn*“.
+- *vAdinEn* – What state of AzhwAr does this word represent? When he was enjoying worldly pleasures, since he remained joyfully at that state, there is no suffering then; after starting to enjoy bhagavAn, there is no suffering; hence this is the state where AzhwAr had acquired knowledge about the true nature of the self and then contemplated about his previous situation. Only while attaining the ultimate result, will the previous situations not be remembered anymore; such previous remembrance will not occur as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm); since AzhwAr acquired true knowledge, his previous situations appear to him in front of his eyes.
+- *vAdi* – The repetition of this word can be combined with both the previous and subsequent words; it appears to be implying that this loss has been occurring forever and is also causing subsequent disaster; it appears to be implying that this attachment to worldly pleasures was not just occasional, but would redeem oneself after atoning, but was occurring forever; and not stopping with that, it appears to be hinting at the further disaster it is causing.
+
+When asked “What is the subsequent disaster?”, AzhwAr says,
+
+- *varundhinEn manaththAl* – I experienced suffering in the mind too. Senses will be attached to worldly pleasures, and while trying to enjoy them, they will fail, and even if they succeed, there is no real enjoyment in these pleasures; I suffered in my mind also; since I was unable to divert the mind which is the root of all senses, to focus internally, I suffered in my mind. With this, it is explained that being engaged in worldly pleasures like Sabdha (sound) etc \[sparSa (touch), rUpa (form), rasa (taste) and gandha (fragrance)\], I was unable to think about the divine feet of emperumAn.
+- *perum thuyar idumbaiyil piRandhu* – \[This body, i.e. matter\] caused taste in worldly pleasures, created impressions, increased desire and hatred, and due to the ignorance and virtuous/vicious acts being the cause for the occurrence of \[another, repeated\] body, I took birth. Both thuyar and idumbai mean sorrow; with this, the body is both the abode of sorrow and the cause for sorrow. Being capable of being both the abode of sorrow and the cause for subsequent countless sorrows.
+
+Why did AzhwAr say “*vAdinEn*” first instead of saying “*perum thuyar idumbaiyil piRandhu kUdi, vAdinEn*“? As the relationship with karma is beginning-less and connection with achith (matter) is also pravAha rUpENa nithyam (it is eternal in a continuous stream of births), AzhwAr is just picking something in the middle and is starting with that.
+
+- *piRandhu* – Though AthmA has no birth and death, he is said to be born and dead, in prevalent terms as spoken by everyone. \[It is really, acquiring body and relinquishing the same\]
+- *kUdinEn* – AthmA who is eternal, in a singular form and is identified by his knowledge and bliss, and is subservient to bhagavAn, is said as celestial being, human being and so on.
+- *kUdinEn* – AthmA remained so closely united with the body, that one thinks that the AthmA cannot exist without the body.
+- *kUdinEn* – By saying kUdinEn – it appears that, this \[material body\] is not natural for the AthmA, is acquired due to a reason and is extraneous. When Iron is heated, the fire sparks subtly enter the iron and due to the close connection, iron acquires the heat and colour of the fire. Similarly, this AthmA too, due to being together with achith, has become like achith to be called as achith. Just as the iron loses the colour but remains hot for a long time, even after fire sparks leave the iron, AthmA considers self to body for sometime even after acquiring knowledge.
+- *kUdi* – Remaining together to be unable to tolerate the separation from body. After acquiring knowledge, one will pray hard to have the body removed. In this “*kUdi*“, it appears that the togetherness of AthmA and achith is forever and so is the subsequent disaster which occurred.
+
+When asked “What is the subsequent disaster?”, AzhwAr says,
+
+- *iLaiyavar thammOdu avar tharum kalaviyE karudhi OdinEn* – *iLaiyavar* (youth) – To be unable to analyse that attachment towards worldly pleasures is disaster, and to be unable to understand the greatness of bhagavath vishayam and engage in it, the young girls will show their youth and attract.
+- *thammOdu* – Whatever is said in mUla samhithA “*chAyAvA sathvam anugachchEth*” (like a shadow following its owner), is all observed towards these young women; when they find a nice garland, instead of decorating themselves with that or considering themselves as respectable, they will offer it to the women. Whatever is said in parama samhithA “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi*” (wherever the lord goes, the servitor follows), is observed towards these young women.
+- *avar tharum kalavi* – While initially being approached, they will speak sweet words, but once the person is trapped, they will move away, to increase the longing in the person.
+- *kalaviyE karudhi* – Here the usage of the word “karudhi” (contemplating) is significant. Only if they could enjoy, could that be highlighted. Here, only the man is desiring for such union. Since the man has committed sins, he can only desire and the enjoyment will not occur. When there is no scope for enjoyment, the man should withdraw from the efforts. But as they keep moving away, the man’s desires will increase further considering “there is some enjoyment”. This is due to his own sins.
+
+When the man understands that there is nothing enjoyable in a woman, he should withdraw from further efforts to get her. Instead of doing that, the man will seek the next woman and keep on doing the same thing.
+
+- *OdinEn* – This worldly enjoyment is not of a nature to retain the enjoyer for more than a fraction of a moment; union with woman is such that, one will have to carry the tools for enjoyment with her, and after enjoyment, one should bathe to purify oneself. Knowing well the defects of such union, to cover it up, one carries perfumes and so on and tries to enjoy with her. Even what is perceivable by the senses (i.e. the defects) are unable to help \[in stopping from the indulgence\]. Though one does not need SAsthram to understand the defects of these aspects and can perceive directly with one’s own senses, they remain irresistible! Attachment for worldly pleasures is similar to a snake with open hoods. While it is waiting to swallow the prey, the prey will go and hide under the shade of its hoods. The joy acquired in this worldly pleasures is similar to a person who is about to be hanged, but feeling thirsty, becomes satisfied on quenching his thirst. One is perceiving that among the many sorrows, a particular aspect is joyful. The real bliss is explained in SrIvishNu purANam 6.5.59 “*sukhabhAvaika lakshaNA*” (bhagavath vishayam is the real bliss).
+- *Odi* – It appears that even though this has been the routine forever, somehow, it has led to some goodness. I ran away escaping the helping hands of sarvESvaran himself who comes saying “I will protect”.
+- *uyvadhu Or poruLAl* – When I ran behind the worldly pleasures being immersed in them and fell down out of fatigue, emperumAn protected me due to his mercy having that as the reason saying “Now, he will not be able to withdraw from this on his own”. With the good principle which leads to being uplifted. Good principle is bhagavath krupai. Due to respect, AzhwAr is indicating it in a concealed manner; in the fourth pAsuram, he will explicitly identify it as “*AzhiyAn aruL*” (mercy of one who carries sudharSana chakra). nammAzhwAr, being unable to wait any further, explicitly mentioned in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (emperumAn granted me knowledge which is well-matured as devotion). I got an opportunity for being uplifted while I was engaged in sinful activities which lead to self-destruction as said in periya thirumozhi 1.9.2 “*nAnE nAnAvidha naragam pugum pAvam seydhEn*” (I committed many sins which will lead me to many hell) and thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*” (Will you keep me in this samsAram, showing many of these worldly aspects?). While I remained as said in thaithtirIya upanishath “*asannEva bhavathi*” (he is as good as non-existing), a good principle to make me as said in thaiththirIya upanishath “*santhamEnam thathOvidhu:*” (he is known to be existing), occurred.
+- *uNarvenum perum padham* – jithanthE sthOthram 1-11 “*vigyAnam yadhidham*” (this great knowledge). Just as flood enters the place where one is sleeping on a mat \[unexpectedly\].
+- *perum padham* – The greatness of this is such that we can say “Even he is not required, knowledge about him is sufficient”.
+- *thirindhu* – Since worldly pleasures are with boundary, I returned after realising that there is nothing to enjoy in them.
+- *therindhu* – Alternative for thirindhu. In this case, once knowledge dawned, everything was understood clearly. It appears that hence, previous situations were considered as darkness.
+- *nAdinEn* – As the knowledge dawned, I started analysing “What did I go through previously? What am I going to suffer in future?”
+- *nAdi* – In the worldly pleasures, even when I consciously tried to get them, since it only leads to disaster, there is no result; but when I set out to engage in bhagavath vishayam, it leads to result.
+- *nAn* – I who said “*OdinEn*“. Just as the one (SrI vibhIshaNAzhwAn) who ate the remnants of rAvaNa in his palace for a long time, became part of rAma gOshti (SrIrAma’s team), even without taking a bath. vElvetti nambiyAr (A SrIvaishNava), once on a thirukkArthigai day, sent a message through a person to nampiLLai who was mercifully stationed in a village which was located east of SrIrangam. The message read “If I asked this question to anyone, they will think that I am ignorant and that there is none who can clarify this doubt; you should clarify this doubt”. The question is “When perumAL (SrI rAma) surrendered to the ocean,he followed proper rules such as facing east etc and surrendered; is this prapaththi (surrender) also having prerequisites, like rest of the upAyams (means)?” nampiLLai mercifully explained – this is not a prerequisite for prapaththi, this happened due to the nature of those who pursued the means; as the rAkshasa clan is lowly and unqualified, SrI vibhIshaNAzhwAn who is one among the clan advised SrI rAma as said in SrI rAmAyaNam yudhdha kANdam 19.31 “*samudhram rAghavO rAjA SaraNam gandhumarhathi*” (SrI rAma should surrender to the king of ocean); we did not see SrI vibhIshaNAzhwAn following any rules and we saw SrI rAma following the rules”. With this, it is explained that, for prapaththi, an unqualified person need not earn qualification and a qualified person need not give up his qualification. Everyone is qualified as (s)he is. That is, this prapaththi can be pursued by everyone.
+- *kaNdu koNdEn* – AzhwAr says so since it feels as if a wealth-less person is acquiring wealth and as if that wealth is hereditary.
+- *nAn kaNdu koNdEn* – Feels as if the one who lost it himself found it.
+- *nArAyaNA* – Since there is no praNavam, nama: and chathurthi (to make it complete ashtAksharam), just accepting that we are part of his wealth (which is indicated by the divine name, nArAyaNa) is sufficient; implies that, to acquire the result, the limbs of the manthram are not required.
+- *ennum nAmam* – “*ennum*” highlights the renowned nature of this divine name which is revealed in nArAyaNa anuvAkam (sUktham) which does not speak about anyone else. “*nAmam*” implies that it is desirable as it is, the right time is when the person acquires desire and the person who sets out to recite the name is the qualified person. nanjIyar asked parASara bhattar “Should one be pure while reciting thirumanthram or is that not required?” bhattar mercifully explained “Not required. When one goes to take sacred bath in gangA, should he first take bath in a water-body before? When it is ready to bestow great benefits now, will it also not bestow the qualifications which are required?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
 **nallAr navil** – all the people in the world keep chanting “AzhwAr, AzhwAr” just like the people in ayOdhyA kept reciting “rAma rAma” as mentioned in SrI rAmAyaNam yudhdha kANdam 128-103 “rAmO rAmO rAma:” (while SrI rAma ruled the kingdom, the people kept reciting rAma, rAma, rAma). SrI rAmAyaNam bAla kANdam 1-16 says “*sarvadhA abhigatha: sadhbi:*” (always accessible to purely good people) – just as ocean is attained by rivers, SrI rAma is attained by sages. When SrI rAma sits in a place to take rest after completing his chores, sages, who keep thinking of others’ good, would reach him. Their purpose is not to remove any shortcoming in SrI rAma – do rivers reach ocean in order to fill it up, which has been filled up already? No, they need to sustain themselves – in the same way, these sages attain SrI rAma in order to get rid of their shortcomings.
 
@@ -25911,47 +26171,24 @@ periyavAchchAn piLLai thiruvadigaLE SaraNam
 
 jIyar thiruvadigaLE saraNam
 
-
-## 
-
-
-## 
-
-
 **periya thirumozhi – 1.1 – vAdinEn**
-
-[periya thirumozhi](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi/) \>\> [First Centum](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1/)
-
 
 AzhwAr only had two qualities – adhvEsham (non-hatred) and understanding of worldly pleasures to be lowly. Also, emperumAn considered AzhwAr’s rasikathvam (being one who relishes enjoyable aspects) as the reason, thought “Let me make all his sins since time immemorial, to be a target of my mercy”. To make AzhwAr understand emperumAn’s greatness in comparison to the lowly nature of the worldly pleasures, just as some generous ones will grant wealth along with the silk cloth which contains the wealth, emperumAn fully manifested his svarUpa (true nature), rUpa (forms), guNa (qualities) and vibhUthi (wealth), by first bestowing the thirumanthram (SrI ashtAksharam). AzhwAr enjoyed the same and became grateful thinking “emperumAn accepted me who is unqualified considering such disqualification as the reason” and hence repeated the divine name “nArAyaNa” (which is the anchor of thirumanthram) which was shown to him once, nine times and called out emperumAn. One cannot do anything in return for bhagavAn’s help and need not do as well \[as bhagavAn does not expect anything from the AthmAs\]; one should simply remain grateful for the favour bestowed upon the self, to distinguish oneself from achith (matter).
 
-- [pAsuram 1 – vAdinEn
-  vAdi](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-1/)
-- [pAsuram 2 – AviyE
-  amudhE](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-2/)
-- [pAsuram 3 – sEmamE
-  vENdi](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-3/)
-- [pAsuram 4 – venRiyE
-  vENdi](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-4/)
-- [pAsuram 5 – kaLvanEn
-  AnEn](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-5/)
-- [pAsuram 6 – empirAn
-  endhai](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-6/)
-- [pAsuram 7 –
-  iRpiRappu](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-7/)
-- [pAsuram 8 – kaRRilEn
-  kalaigaL](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-8/)
-- [pAsuram 9 –
-  kulandhaRum](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-9/)
-- [pAsuram 10 – manjulAm
-  sOlai](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1-10/)
+- pAsuram 1 – vAdinEn vAdi
+- pAsuram 2 – AviyE amudhE
+- pAsuram 3 – sEmamE vENdi
+- pAsuram 4 – venRiyE vENdi
+- pAsuram 5 – kaLvanEn AnEn
+- pAsuram 6 – empirAn endhai
+- pAsuram 7 – iRpiRappu
+- pAsuram 8 – kaRRilEn kalaigaL
+- pAsuram 9 – kulandhaRum
+- pAsuram 10 – manjulAm sOlai
 
+**periya thirumozhi – 1.1.1 – vAdinEn vAdi
 
-**periya thirumozhi – 1.1.1 – vAdinEn vAdi**
-
-[periya thirumozhi](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi/) \>\> [First centum](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1/) \>\> [First decad](https://divyaprabandham.koyil.org/index.php/2020/11/periya-thirumozhi-1-1/)
-
-**Highlights from avathArikai (Introduction)**
+Highlights from avathArikai (Introduction)**
 
 Just as nammAzhwAr did not realise the full impact of the benediction he received after visualising emperumAn and thought about his previous state and contemplated in thiruviruththam 1 “*inninRa nIrmai ini yAmuRAmai*” (I cannot tolerate these lowly aspects anymore), thirumangai AzhwAr too, after being accepted by bhagavAn, contemplated his previous states and says “*vAdinEn*” (I suffered).
 
@@ -25965,284 +26202,6 @@ Just as nammAzhwAr did not realise the full impact of the benediction he receive
 *uNarvenum perumpadham therindhu*  
 *nAdinEn nAdi nAn kaNdu koNdEn*  
 *nArAyaNA ennum nAmam*
-
-****Word-by-Word meanings****
-
-perum thuyar – being the recipient of great sorrow  
-idumbaiyil – in the body which is the cause for all sorrows  
-piRandhu – being born  
-kUdinEn – being unable to distinguish between body and soul, and remained closely together;  
-kUdi – having remained in this manner for a long time  
-iLaiyavar – young women  
-tharum – giving  
-kalaviyE – union only  
-karudhi – thinking about  
-avar thammOdu – following their foot steps  
-OdinEn – ran behind them;  
-Odi – in this manner, not remaining in any place, running around many matters seeking joy  
-manaththAl – with the intellect which was following the worldly pleasures  
-varundhinEn – experienced sorrow; further,  
-vAdinEn – suffered (like a support-less creeper);  
-vAdi – having suffered  
-uyvadhu – for being uplifted  
-Or poruLAl – a nice principle (sarvESvaran’s mercy)  
-uNarvu enum – gyAnam (knowledge)  
-perum – big  
-padham – state  
-therindhu nAdinEn – understood as it is, analysed “bhagavath vishayam (matters relating to bhagavAn) is good and samsAram (bondage in material world) is bad”;  
-nAdi – having analysed  
-nAn – I, who am unqualified to recite the divine name  
-nArAyaNA ennum – nArAyaNa  
-nAmam – the divine name  
-kaNdu koNdEn – got to see.
-
-**Simple translation**
-
-Being the recipient of great sorrow, being born in the body which is the cause for all sorrows, being unable to distinguish between body and soul, I remained closely together with the body; having remained in this manner for a long time, only thinking about the union given by young women, ran behind them, following their footsteps; in this manner, not remaining in any place, running around many matters seeking joy, with the intellect which was following the worldly pleasures, I experienced sorrow; further, I suffered like a support-less creeper; having suffered, I understood as it is, the great state of gyAnam with the help of a nice principle (sarvESvaran’s mercy) which leads to being uplifted, and analysed “bhagavath vishayam (matters relating to bhagavAn) is good and samsAram (bondage in material world) is bad”; having analysed, I, who am unqualified to recite the divine name, got to see the divine name, nArAyaNa.
-
-**Highlights from vyAkyAnam (Commentary)**
-
-- *vAdinEn* – Like a shoot which lost its supporting stem; since the
-  AthmA cannot be destroyed, AthmA is suffering (without being fully
-  destroyed). If emperumAn decided to protect, there is qualification in
-  the AthmA to be protected. As every AthmA is having the apt
-  qualification to remain with bhagavAn as sIthA pirAtti said in SrI
-  rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I always
-  remain united with SrI rAma), once AzhwAr realised such relationship,
-  there is nothing wrong in saying “vAdinEn” for having lost such
-  enjoyment thus far. SrI rAmAyaNam ayOdhyA kANdam 17.4 “*yaScha rAmam
-  na paSyath thu*” is explained here.
-  - *rAmam* – The apt target for the eyes; one who is not seeing such
-    SrI rAma. *ya:* – However great he may be. *thu* – Even if this
-    (seeing SrI rAma) is lost. It is specifically highlighted \[with
-    *thu*\], to say that the loss of not being seen by SrI rAma is much
-    greater.
-  - *yancha rAmO napaSyathi* – Even the most inferior person will not be
-    missed by SrI rAma’s merciful glance.
-  - *yam* – However inferior he may be. The most inferior person will be
-    seen by SrI rAma \[to be blessed by him\]. [thiruvAimozhi
-    1.3.4](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-4-yarumor-nilaimaiyan/)
-    “*yArum Or nilaimaiyan ena aRivaraiya emperumAn* *yArum Or
-    nilaimaiyan ena aRiveLiya emperumAn*” (Such
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    is having a state that is not understandable by those who are not
-    devoted to him and is understandable by those devotees even though
-    they may be very ignorant) – he will be beyond the knowledge of
-    brahmA et al and will be under the auspices of cowherd girl (yaSOdhA
-    and others) and hunter (SrI guhap perumAL and others). Irrespective
-    of one’s greatness, if he did not have the dharSan of namperumAL’s
-    procession at least one day, he is not great; even the most inferior
-    person will not be missed by his glance; those who are not seen by
-    such emperumAn, will not even be considered on a par with achith
-    (matter). He will be counted among those who are discarded –
-    everyone will look down upon such a person. When asked “Will he be
-    despised only by a few like vasishta et al?”
-  - *nindhithas sa vasEl lOkE* – *lOkE – nindhitha:* There is none who
-    does not despise such person. Those who are immersed in worldly
-    pleasures, will be blamed now and will also go to hell in next life,
-    yet he will think “I am doing something good”; will such a person
-    \[who was not seen by SrI rAma\] think like that?
-  - *svAthmApyEnam vigarhathE* – He will despise himself as well. When
-    one misses out on the thirukkaiththala sEvai (namperumAL being
-    carried by archakas in their hands), one will think “I who missed to
-    witness today’s procession can live through death if I get camphor
-    and lemon (as prasAdham from emperumAn\]”; if these are the words of
-    those who lost just one puRappAdu (procession) of namperumAL, the
-    one who lost bhagavAn forever cannot say anything other than
-    “*vAdinEn*“.
-- *vAdinEn* – What state of AzhwAr does this word represent? When he was
-  enjoying worldly pleasures, since he remained joyfully at that state,
-  there is no suffering then; after starting to enjoy bhagavAn, there is
-  no suffering; hence this is the state where AzhwAr had acquired
-  knowledge about the true nature of the self and then contemplated
-  about his previous situation. Only while attaining the ultimate
-  result, will the previous situations not be remembered anymore; such
-  previous remembrance will not occur as said in chAndhOgya upanishath
-  8.12.3 “*nOpajanam smaran idham SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm); since AzhwAr acquired true knowledge, his previous
-  situations appear to him in front of his eyes.
-- *vAdi* – The repetition of this word can be combined with both the
-  previous and subsequent words; it appears to be implying that this
-  loss has been occurring forever and is also causing subsequent
-  disaster; it appears to be implying that this attachment to worldly
-  pleasures was not just occasional, but would redeem oneself after
-  atoning, but was occurring forever; and not stopping with that, it
-  appears to be hinting at the further disaster it is causing.
-
-When asked “What is the subsequent disaster?”, AzhwAr says,
-
-- *varundhinEn manaththAl* – I experienced suffering in the mind too.
-  Senses will be attached to worldly pleasures, and while trying to
-  enjoy them, they will fail, and even if they succeed, there is no real
-  enjoyment in these pleasures; I suffered in my mind also; since I was
-  unable to divert the mind which is the root of all senses, to focus
-  internally, I suffered in my mind. With this, it is explained that
-  being engaged in worldly pleasures like Sabdha (sound) etc \[sparSa
-  (touch), rUpa (form), rasa (taste) and gandha (fragrance)\], I was
-  unable to think about the divine feet of emperumAn.
-- *perum thuyar idumbaiyil piRandhu* – \[This body, i.e. matter\] caused
-  taste in worldly pleasures, created impressions, increased desire and
-  hatred, and due to the ignorance and virtuous/vicious acts being the
-  cause for the occurrence of \[another, repeated\] body, I took birth.
-  Both thuyar and idumbai mean sorrow; with this, the body is both the
-  abode of sorrow and the cause for sorrow. Being capable of being both
-  the abode of sorrow and the cause for subsequent countless sorrows.
-
-Why did AzhwAr say “*vAdinEn*” first instead of saying “*perum thuyar idumbaiyil piRandhu kUdi, vAdinEn*“? As the relationship with karma is beginning-less and connection with achith (matter) is also pravAha rUpENa nithyam (it is eternal in a continuous stream of births), AzhwAr is just picking something in the middle and is starting with that.
-
-- *piRandhu* – Though AthmA has no birth and death, he is said to be
-  born and dead, in prevalent terms as spoken by everyone. \[It is
-  really, acquiring body and relinquishing the same\]
-- *kUdinEn* – AthmA who is eternal, in a singular form and is identified
-  by his knowledge and bliss, and is subservient to bhagavAn, is said as
-  celestial being, human being and so on.
-- *kUdinEn* – AthmA remained so closely united with the body, that one
-  thinks that the AthmA cannot exist without the body.
-- *kUdinEn* – By saying kUdinEn – it appears that, this \[material
-  body\] is not natural for the AthmA, is acquired due to a reason and
-  is extraneous. When Iron is heated, the fire sparks subtly enter the
-  iron and due to the close connection, iron acquires the heat and
-  colour of the fire. Similarly, this AthmA too, due to being together
-  with achith, has become like achith to be called as achith. Just as
-  the iron loses the colour but remains hot for a long time, even after
-  fire sparks leave the iron, AthmA considers self to body for sometime
-  even after acquiring knowledge.
-- *kUdi* – Remaining together to be unable to tolerate the separation
-  from body. After acquiring knowledge, one will pray hard to have the
-  body removed. In this “*kUdi*“, it appears that the togetherness of
-  AthmA and achith is forever and so is the subsequent disaster which
-  occurred.
-
-When asked “What is the subsequent disaster?”, AzhwAr says,
-
-- *iLaiyavar thammOdu avar tharum kalaviyE karudhi OdinEn* – *iLaiyavar*
-  (youth) – To be unable to analyse that attachment towards worldly
-  pleasures is disaster, and to be unable to understand the greatness of
-  bhagavath vishayam and engage in it, the young girls will show their
-  youth and attract.
-- *thammOdu* – Whatever is said in mUla samhithA “*chAyAvA sathvam
-  anugachchEth*” (like a shadow following its owner), is all observed
-  towards these young women; when they find a nice garland, instead of
-  decorating themselves with that or considering themselves as
-  respectable, they will offer it to the women. Whatever is said in
-  parama samhithA “*yEna yEna dhAthA gachchathi thEna thEna saha
-  gachchathi*” (wherever the lord goes, the servitor follows), is
-  observed towards these young women.
-- *avar tharum kalavi* – While initially being approached, they will
-  speak sweet words, but once the person is trapped, they will move
-  away, to increase the longing in the person.
-- *kalaviyE karudhi* – Here the usage of the word “karudhi”
-  (contemplating) is significant. Only if they could enjoy, could that
-  be highlighted. Here, only the man is desiring for such union. Since
-  the man has committed sins, he can only desire and the enjoyment will
-  not occur. When there is no scope for enjoyment, the man should
-  withdraw from the efforts. But as they keep moving away, the man’s
-  desires will increase further considering “there is some enjoyment”.
-  This is due to his own sins.
-
-When the man understands that there is nothing enjoyable in a woman, he should withdraw from further efforts to get her. Instead of doing that, the man will seek the next woman and keep on doing the same thing.
-
-- *OdinEn* – This worldly enjoyment is not of a nature to retain the
-  enjoyer for more than a fraction of a moment; union with woman is such
-  that, one will have to carry the tools for enjoyment with her, and
-  after enjoyment, one should bathe to purify oneself. Knowing well the
-  defects of such union, to cover it up, one carries perfumes and so on
-  and tries to enjoy with her. Even what is perceivable by the senses
-  (i.e. the defects) are unable to help \[in stopping from the
-  indulgence\]. Though one does not need SAsthram to understand the
-  defects of these aspects and can perceive directly with one’s own
-  senses, they remain irresistible! Attachment for worldly pleasures is
-  similar to a snake with open hoods. While it is waiting to swallow the
-  prey, the prey will go and hide under the shade of its hoods. The joy
-  acquired in this worldly pleasures is similar to a person who is about
-  to be hanged, but feeling thirsty, becomes satisfied on quenching his
-  thirst. One is perceiving that among the many sorrows, a particular
-  aspect is joyful. The real bliss is explained in SrIvishNu purANam
-  6.5.59 “*sukhabhAvaika lakshaNA*” (bhagavath vishayam is the real
-  bliss).
-- *Odi* – It appears that even though this has been the routine forever,
-  somehow, it has led to some goodness. I ran away escaping the helping
-  hands of sarvESvaran himself who comes saying “I will protect”.
-- *uyvadhu Or poruLAl* – When I ran behind the worldly pleasures being
-  immersed in them and fell down out of fatigue, emperumAn protected me
-  due to his mercy having that as the reason saying “Now, he will not be
-  able to withdraw from this on his own”. With the good principle which
-  leads to being uplifted. Good principle is bhagavath krupai. Due to
-  respect, AzhwAr is indicating it in a concealed manner; in the fourth
-  pAsuram, he will explicitly identify it as “*AzhiyAn aruL*” (mercy of
-  one who carries sudharSana chakra). nammAzhwAr, being unable to wait
-  any further, explicitly mentioned in thiruvAimozhi 1.1.1 “*mayarvaRa
-  madhi nalam aruLinan*” (emperumAn granted me knowledge which is
-  well-matured as devotion). I got an opportunity for being uplifted
-  while I was engaged in sinful activities which lead to
-  self-destruction as said in periya thirumozhi 1.9.2 “*nAnE nAnAvidha
-  naragam pugum pAvam seydhEn*” (I committed many sins which will lead
-  me to many hell) and thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*”
-  (Will you keep me in this samsAram, showing many of these worldly
-  aspects?). While I remained as said in thaithtirIya upanishath
-  “*asannEva bhavathi*” (he is as good as non-existing), a good
-  principle to make me as said in thaiththirIya upanishath “*santhamEnam
-  thathOvidhu:*” (he is known to be existing), occurred.
-- *uNarvenum perum padham* – jithanthE sthOthram 1-11 “*vigyAnam
-  yadhidham*” (this great knowledge). Just as flood enters the place
-  where one is sleeping on a mat \[unexpectedly\].
-- *perum padham* – The greatness of this is such that we can say “Even
-  he is not required, knowledge about him is sufficient”.
-- *thirindhu* – Since worldly pleasures are with boundary, I returned
-  after realising that there is nothing to enjoy in them.
-- *therindhu* – Alternative for thirindhu. In this case, once knowledge
-  dawned, everything was understood clearly. It appears that hence,
-  previous situations were considered as darkness.
-- *nAdinEn* – As the knowledge dawned, I started analysing “What did I
-  go through previously? What am I going to suffer in future?”
-- *nAdi* – In the worldly pleasures, even when I consciously tried to
-  get them, since it only leads to disaster, there is no result; but
-  when I set out to engage in bhagavath vishayam, it leads to result.
-- *nAn* – I who said “*OdinEn*“. Just as the one (SrI vibhIshaNAzhwAn)
-  who ate the remnants of rAvaNa in his palace for a long time, became
-  part of rAma gOshti (SrIrAma’s team), even without taking a bath.
-  vElvetti nambiyAr (A SrIvaishNava), once on a thirukkArthigai day,
-  sent a message through a person to nampiLLai who was mercifully
-  stationed in a village which was located east of SrIrangam. The
-  message read “If I asked this question to anyone, they will think that
-  I am ignorant and that there is none who can clarify this doubt; you
-  should clarify this doubt”. The question is “When perumAL (SrI rAma)
-  surrendered to the ocean,he followed proper rules such as facing east
-  etc and surrendered; is this prapaththi (surrender) also having
-  prerequisites, like rest of the upAyams (means)?” nampiLLai mercifully
-  explained – this is not a prerequisite for prapaththi, this happened
-  due to the nature of those who pursued the means; as the rAkshasa clan
-  is lowly and unqualified, SrI vibhIshaNAzhwAn who is one among the
-  clan advised SrI rAma as said in SrI rAmAyaNam yudhdha kANdam 19.31
-  “*samudhram rAghavO rAjA SaraNam gandhumarhathi*” (SrI rAma should
-  surrender to the king of ocean); we did not see SrI vibhIshaNAzhwAn
-  following any rules and we saw SrI rAma following the rules”. With
-  this, it is explained that, for prapaththi, an unqualified person need
-  not earn qualification and a qualified person need not give up his
-  qualification. Everyone is qualified as (s)he is. That is, this
-  prapaththi can be pursued by everyone.
-- *kaNdu koNdEn* – AzhwAr says so since it feels as if a wealth-less
-  person is acquiring wealth and as if that wealth is hereditary.
-- *nAn kaNdu koNdEn* – Feels as if the one who lost it himself found it.
-- *nArAyaNA* – Since there is no praNavam, nama: and chathurthi (to make
-  it complete ashtAksharam), just accepting that we are part of his
-  wealth (which is indicated by the divine name, nArAyaNa) is
-  sufficient; implies that, to acquire the result, the limbs of the
-  manthram are not required.
-- *ennum nAmam* – “*ennum*” highlights the renowned nature of this
-  divine name which is revealed in nArAyaNa anuvAkam (sUktham) which
-  does not speak about anyone else. “*nAmam*” implies that it is
-  desirable as it is, the right time is when the person acquires desire
-  and the person who sets out to recite the name is the qualified
-  person. nanjIyar asked parASara bhattar “Should one be pure while
-  reciting thirumanthram or is that not required?” bhattar mercifully
-  explained “Not required. When one goes to take sacred bath in gangA,
-  should he first take bath in a water-body before? When it is ready to
-  bestow great benefits now, will it also not bestow the qualifications
-  which are required?”
-
-In the next article we will enjoy the next pAsuram.
+</details>
 </details>
 </details>

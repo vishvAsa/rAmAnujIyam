@@ -1,7 +1,6 @@
 +++
 title = "०८ नमक्कुम् पूविन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७४ - ०८</summary>
 
 नमक्कुम् पूविऩ्मिसै नङ्गैक्कुम् इऩ्पऩै, ञालत्तार्  
@@ -14,7 +13,7 @@ title = "०८ नमक्कुम् पूविन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अस्माकं पुष्पोपरि पूर्णायाश् च स्नेहिनं भूमि-स्थानाम्, [[दिवी- कसां|दिवौकसां]] च स्वामिनं [[शीतलकमल । ध्रियमाणपादं|शीतल-कमल-ध्रियमाण-पादं]] स्वामिनं वाचक-माला वक्तुं प्रकारम्, निर्वोढुं शक्तानाम् इतः परं को वा सदृशो विस्तृताकाशे ॥ ८ ॥
 </details>
@@ -33,7 +32,7 @@ Who, even in the wide sky, could be my equal?
 नमगू, हूविनल्लिरुव लक्ष्मीदेविगू प्रीतिपात्रनन्नु, भूलोकदवरिगू स्वर्गादि मेलणलोकगळवरिगू \(परमपदवासिगळिगू\) ऒडॆयनु, तण्णनॆय तावरॆयु भरिसुव पादगळुळ्ळ सर्वेश्वरनन्नु कुरितु मातिन हारगळन्नु हेळुवन्तॆ जोडिसतक्कवरिगॆ इन्नु विस्तारवाद परमपददल्लिये यारु साटि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* “समस्त-विषयान् वक्तारम् अस्मत्-प्रभुम्" इति पाठः [[पहली|??]] साक्षात्-स्वाम्यादृतार्थ-दायी स्याद्; वक्ता इति तृन्-अन्तत्वाद् विषयान् इत्य् अत्र द्वितीया ॥
 
@@ -126,13 +125,13 @@ Whose lovely feet the cool lotus bears?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 स्वामिनः स्व-विषये विद्यमान-सङ्गातिशयम् अनुसन्धाय, तस्योभय-विभूतियोगस्य सौकुमार्यस्य चानुरूपं काव्यं वक्तुं समर्थस्य मम दिव्य-लोके ऽपि सदृशो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 अस्माकम् - अद्य स्व-चरणाव् आश्रितानामस्माकम् । नित्य-संसारिभ्यो ऽप्य् अधः स्थितानामस्माकम् । 'नीचो ऽहं किञ्चित्-पूर्ति-शून्यः' (स॰ ३३.४) इत्य् अवोचत् खलु । पुष्पोपरि पूर्णायाश् च - नित्य-सूरिभ्यो ऽप्य् उपरि स्थितायाः, रूप-गुणैर् आत्म-गुणैश् च पूर्णायाश् च । पुष्पोपरि-पूर्णा - पुष्पे पृथक्-कृत-परिमल-वत् स्थित-सौकुमार्यवती भोग्य-भूता । अत्रापूर्ति-वत् तत्रान्यूनता । स्नेहिनम् — स्नेही भवति [[प्रथममंत्र|प्रथमम् अत्र]][^5_8_2], पश्चात् तस्याः स्नेहो भवति । 'त्वयि किञ्चित् समापन्ने किं कार्यं सीतया मम (रा॰ यु॰ ४१.४) । - स्वामिनि लङ्काया बहिस् तिष्ठति रावणो [[गोपुरशिखर|गोपुर-शिखरे]] आरुह्यातिष्ठत्, 'राम-द्रोही क्षुद्रो ऽग्रे कथं तिष्ठेद्' इति महाराजं तद्-उपर्य् उत्प्लुत्य जित्वागतं स्वाम्य् अवोचत् - 'एवम् साहस-युक्तानि न कुर्वन्ति नरेश्वराः (रा॰ यु॰ ४१.४) । [[केचिदा-|केचिद् आ]] [[P85]] क्रमणीयाश् चेत्, परिकरे स्थिते प्रधानाः किम् आक्रमेरन् । 'लोक-नाथः पुरा भूत्वा सुग्रीवं नाथम् इच्छति (रा॰ कि॰ ४.१८) । 'लभ्यतां न लभ्यतां वा, इच्छाम् करोति । 'सुग्रीवं शरणं गतः (रा॰ कि॰ ४.१६) = '[[श्रीविभषणसूरेः|श्रीविभीषणसूरेः]] प्रवेशं नानुमन्ये' इत्य् अवोचन् महाराजः, 'अयं न प्रविशति चेद् अहं न भवामी' त्य् अवोचत् स्वामी, एवम् उभयोर् विप्रतिपत्तेस् तात्पर्यं किम् ? इति यतिर् अपृच्छत्, 'उभावपि शरणागतं न त्यजेयम् इति विप्रतिपत्तिम् अकुरुताम् इति भट्टार्योक्ता वार्ता । 'सुग्रीवं शरणं गतः' इत्य् उक्तं निर्वोढुं विचारितवान् महाराजः, 'राघवं शरणं गतः' इत्य् उक्तं निर्वोढुं विचारितवान् स्वामी । अत एव '[[आनयैनमि|आनयैनम्]]' (रा॰ यु॰ १८.२७) इति तं पुरस्कृत्याह्वानं कर्तव्यम् आसीत् । त्वयि किञ्चित् समापन्ने = तव महाराजत्व-रूप-गौरवाननुगुणं स[^5_8_4] एकं वचो वदेच् चेत्, त्वया ऽन्विष्यमाणेन वस्तुना[^5_8_5] मम किं कर्तव्यम् इत्य् अवदत् खलु । एवं स तिष्ठतीत्य् अत्र को हेतुः ? भूमि-स्थानाम् इत्य् आदि - एवम् अत्यन्त-तरतम-भावापन्न-विषयेषु स्नेह-तौल्यस्य कारणं किम् ? उभयत्र[^5_8_6] स्थले विद्यमानैः सह समानत्वेनावस्थितायां प्राप्तौ तस्य शेषित्वावस्थितेर् अत्र पारतन्त्र्यावस्थितेश् च तौल्यात् । माता-पितरौ प्रजासु ये दुर्बलास् तेषु किल दयां कुरुतः, अतः संसारिणः प्रथमं भवेयुः । तद्-विभूतेः सत्त्वे हि 'स एकाकी न रमेत' (महोपनिषदि, स॰ ७.६.४) इत्य् उच्यते । शीतल-कमल-ध्रियमाण-पादं स्वामिनम् - शीतलेनासन-पद्मेन ध्रियमाणौ श्री-चरणौ यस्य तं सर्व-स्वामिनम् । शैत्येन, परिमलेन, रुच्या च श्री-चरणेन जितं सत् तामरसं चरणौ धरतीव ज्ञायते, 'तामरसं त्वन्-नयन-चरण-करस्य सदृशं न' (स॰ ३.१२, रा॰ यु॰ १०.३४) इत्य् उक्तम् । वाचक-मालाः - 'सर्वेश्वरः - ' सूरे ! अस्माकम् एकं [[कवि|कविं]][^5_8_6_2] वदेति वदति चेत् तदानीम् एव काव्यम् उक्त्वा समापयितुं समर्थानामस्माकम्' इति पूर्व-प्रधाना निर्वहेयुः, [[भट्टार्थस्तु|भट्टार्यस् तु]] - 'अहं भूत्वा दोषं विना स्वं काव्यं स्वयम् उक्त्वा १०' इत्य् उक्त-प्रकारेण - सर्वेश्वरः काव्यम् अगायत् तस्मात् काव्य-गाने निरोधो नास्ति; सो ऽङ्गीकृत्य श्री-नेत्राभ्यां शीतलम् अवलोक्य, 'त्वम् एकं काव्यं वदे' त्य् वदति चेत् प्रीत्या वैक्लव्यम् अप्राप्य धैर्येण स्थित्वा वक्तुं समर्थस्य ममेति - वदेत् । तस्योभय-विभूतियोग-प्रयुक्तैश्वर्यस्य सौकुमार्यस्य चानुरूपं काव्यं गातुं समर्थस्य मम । इतः परं को वा सदृशो विस्तृताकाशे - परम-पदे धैर्येण स्थित्वा, 'अहमन्नमहमन्नमहमन्नम्' इति वादिनो मम कथं सदृशाः । त्रिपाद्-विभूतिर् [[वेशात्यवतीत्येतावदेव|देशाद् अवतीत्य् एतावद् एव]] किम् अपेक्षितम्, ज्ञानाकाशत्वात् तत्-स्थलम् एव वादयेत्, तमः-प्रद-महाभूमित्वाद् इदं स्थलं तद् विघटयेत्; 'श्रीमन्तम् एवाश्रयन्तो [[दिविष योऽपि|दिविषदो ऽपि]] श्रीमन्तः' (रा॰ कि॰ ४.१८) इत्य् उक्तं हि ॥ ८ ॥
 
@@ -145,7 +144,7 @@ Whose lovely feet the cool lotus bears?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् की, अपने विषय में विद्यमान अतिशय आसक्ति का चिन्तन कर, 'उभय- विभूतिनाथ सौन्दर्यमूर्ति श्रीप्रभु के अनुरूप काव्यगान करने में समर्थ मेरे सदृश, द्युलोक में भी कोई नहीं हैं' यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -212,5 +211,91 @@ Whose lovely feet the cool lotus bears?
 \(ii\) As already stated in III-1-1, the Lord’s feet stand poised on a lotus base. And here, the lotus is said to carry the Lord’s feet. This is because the Lord’s feet score over the lotus, in all respects-chillness, fragrance and tint. The lotus thus stands subjugated and carries its victor, the Lord’s feet.
 
 \(iii\) The Āḻvār’s capacity to sing hymns is commendable, not because of his excellence as a poet, but because he could steady himself and sing, when called upon by the Lord to sing His praise, instead of thawing down in ecstasy. The Āḻvār’s poetic excellence is not emphasised here; actually, in the Seventh centum, ninth decad, the Āḻvār says that it is the Lord who sings His own glory, keeping the Āḻvār as but His mouthpiece.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram, AzhwAr thinks about emperumAn‘s attachment towards him and says “There is no one comparable to me even in paramapadham, to praise such sarvESvaran“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Is there any one equivalent to me in paramapadham to praise sarvESvaran who is the lord of both spiritual and material realms?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr thinks about emperumAn‘s attachment towards him and says “there is no one comparable to me even in paramapadham, to praise emperumAn matching his lordship over the two realms and his tenderness”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+namakkum – for us (who are lower than nithya samsAris (eternally bound souls), due to our involvement with ignorance etc since time immemorial)  
+*pUvin misai nangaikkum* – for pirAtti (SrI mahAlakshmi) who is greater than nithyasUris (eternally free souls) due to her enjoyable aspect of being born in a lotus flower and her completeness in all auspicious qualities.  
+inbanai – one who gives bliss (due to his ultimately enjoyable nature)
+
+(causing these two aspects)  
+gyAlaththAr thamakkum – the residents of material realm (who are not greatly knowledgeable)  
+vAnaththavarkkum – residents of paramapadham (who are greatly knowledgeable), without any difference  
+perumAnai – one who is having natural lordship for all
+
+(being captivated by his qualities such as beauty, fragrance, tenderness and attractive nature, on top of his enjoyable nature and greatness)  
+thaN – having freshness  
+thAmarai – lotus flower  
+sumakkum – carrying  
+pAdham – one who is having divine feet  
+perumAnai – the supreme lord
+
+(staying firm and not becoming overwhelmed by meditating upon such features of emperumAn)  
+sol mAlaigaL – garlands of words  
+sollumARu – to praise  
+amaikka vallERku – to remain firm  
+agal – vast  
+vAnaththu – in thripAdh vibhUthi (paramapadham, spiritual realm)  
+yAvar – who (can enjoy without becoming emotional)  
+ini – now  
+nigar – match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn gives bliss for both us and SrI mahAlakshmi, is having natural lordship for both the residents of material realm and spiritual realm and is the supreme lord carried by fresh lotus flower; who can match me in the spiritual realm to remain firm after praising him with garlands of words?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *namakkum* – For us who took shelter of his divine feet today. For us who are lower than nithya samsAris (eternally bound souls). AzhwAr already said in thiruvAimozhi 3.3.4 “*nIsanEn niRai onRum ilEn*” (I am very lowly and have no good qualities).
+- *pUvin misai nangaikkum* – For pirAtti who is greater than nithyasUris and who is complete in qualities of her form and nature.
+- *pUvin misai nangai* – She is tender and enjoyable like the fragrance in the flower. Just as we have no good qualities, she has no shortcomings.
+- *inbanai* – While giving bliss, first he will associate with us and then only with her. SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*” (even if you were insulted a little bit, what is the use of my getting back sIthA?). When SrI rAma arrived, rAvaNa appeared on the top of the tower. Looking at that \[sugrIva\] mahAraja thinks “How dare you lowly person stand atop in front of SrI rAma?”, jumps on him \[knocks his crown\] and returns back. Seeing that SrI rAma says “*Evam sAhasa yukthAni kurvanthi janESvara:*” (Kings should not do such daring acts themselves) – when some one needs to be attacked, should the king himself go and do that while the servitors are waiting for the king’s orders \[SrI rAma considers himself to be a servitor of sugrIva\]? SrI rAmAyaNam kishkinthA kANdam 4.18 “*lOkanAtha: purA bhUthvA sugrIva nAthamichchathi*” (SrI rAma who is the lord himself, desires sugrIva as his lord) – whether his desire is fulfilled or not, he desired for that. SrI rAmAyaNam kishkinthA kANdam 4.17 “*sugrIvam SaraNam gatha:*” (SrI rAma surrendered to sugrIva). \[Expanding further on the relationship between SrI rAma and sugrIva\] When SrI vibhIshaNa AzhwAn came to surrender to SrI rAma, sugrIva said “I won’t allow him to come to our side” and SrI rAma said “I won’t consider myself to exist, if I don’t accept him”. nanjIyar asked \[his AchArya, bhattar\] “Why do they have such differing view points?” and bhattar mercifully said “Both are differing, since both want to protect the one who surrendered to each of them”. sugrIva tried to fulfil the aspect of “*sugrIvam SaraNam gatha:*” and SrI rAma tried to fulfil the aspect of “*rAghavam SaraNam gatha:*” (vibhIshaNa surrendered to SrI rAma). That is why SrI rAma said “*Anaya*” (bring him over) to sugrIva \[himself, who opposed\] and accepted vibhIshaNa. SrI rAma said “*thvayi kinchith samApannE”* – If he \[rAvaNa\] causes even the slightest insult to your stature of being the king, of what use to me is the object (sIthA) which you went searching for?
+
+What is the cause for his such attachment towards us?
+
+- *gyAlaththAr* … – The reason for his equal attachment towards distinctly different entities \[those in material realm and those in spiritual realm\], though his relationship with everyone is common, is that AzhwAr is on the earth (bhUmip pirAtti), which is his mattress; hence there is special attachment.  While his being the Lord is congruent with their \[nithyasUris, in paramapadham\] being the servitors, just as parents would show more compassion towards their children who have shortcomings, emperumAn also shows more attachment towards samsAris \[as their abilities, intelligence etc are less in comparison with nithyasUris\]. As said in mahOpanishath, “*sa EkAki na ramEtha*” (SrIman nArAyaNa, who was alone during deluge, was not joyful) emperumAn was not happy even though SrIvaikuNtam was very much existing.  
+- *thaN thAmarai sumakkum pAdhap perumAnai* – The sarvasvAmi (lord of all) who is having divine feet which are held by cool lotus flower. It appears that the lotus flower lost the competition with the lotus feet in coolness, fragrance and freshness and in turn, are carrying the lotus feet. AzhwAr already said in thiruvAimozhi 3.1.2 “*thAmarai nin kaN pAdham kai ovvA*” (lotus flower does not compare to your divine eyes, divine feet and divine hands).
+- *sol mAlaigaL* – Previous AchAryas explained this as AzhwAr saying – When emperumAn said to me “Why don’t you praise me with a poem?” I would at once compile a poem, for such competent me \[This is called Asukavi – one who is able to instantaneously write a poem\]; But, bhattar explained it as AzhwAr saying – As said in thiruvAimozhi 7.9.4 “*ennAgiyE thappudhal inRith thanaik kavi thAn solli*” (Through me, you praised yourself with poems which have no defects), since it is sarvESvaran who is singing \[through me\], there is no surprise in instantaneously singing his praises; but when he acknowledges and mercifully glances at me and says “You sing a poem in praise of me”, I can stay firm without becoming overwhelmed and recite a poem in praise of him – for such me. For me who can recite poems which match his wealth and tenderness which are acquired as a result of his lordship over the spiritual and material realms.
+- *ini yAvar nigar agal vAnaththE* – Are those who stay firm in paramapadham and sing as in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am the food to be enjoyed by bhagavAn \[repeated thrice\]), a match for me? Even if everyone from the vast spiritual realm were compared with me, are they a match for me? Since paramapadham (spiritual realm) is known as “*theLi visumbu*” (the spiritual realm where every one is perfectly wise), it will naturally make them recite \[perfectly\]; but since this samsAram (material realm) is known as “*iruL tharumA gyAlam*” (the world which gives ignorance), this will deviate everyone from such recitals \[as I stay in this material realm and recite firmly, I am greater than them\]. AzhwAr already said in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship cool natured emperumAn only \[in this realm\], are better than the residents of paramapadham).
+</details>
 </details>
 </details>

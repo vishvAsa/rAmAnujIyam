@@ -1,7 +1,6 @@
 +++
 title = "०९ तिरत्तुक्केतुप्पुरवाम् तिरुमालिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४९ - ०९</summary>
 
 तिरत्तुक्केतुप्पुरवाम् तिरुमालिन् शीर्  
@@ -14,7 +13,7 @@ title = "०९ तिरत्तुक्केतुप्पुरवाम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चिकीर्षितस्यैव सामर्थ्य-वतः श्री-वल्लभस्य गुणान्, भूते भविष्यत्-काले भुञ्जानो ऽपि [[तप्र्ष्यामि|तर्ष्यामि]] किम् ? । विस्मृति-शून्यं मां स्वं कृत्वा मया स्वम्, सम्यग् बहु-विध-मधुर-काव्यान्य् उक्तवत उपकारकस्य ॥ ९ ॥
 </details>
@@ -34,7 +33,7 @@ How can I repay him for his help?
 आऴ्वाररिगॆ स्वामिय कल्याणगुणगळन्नु ऎष्टु वर्णिसिदरू तृप्तियागुत्तिल्ल. हिन्दिन पद्यदल्लि “मूरु लोकगळल्लिरुव चेतनरून्दिगॆ सेरि अवनगुणगळन्नु हाडिदरू तृप्तियागुमदे? इल्ल. ऎन्दरु. ईग बेरॆ रीतियल्लि तनगिरुव अशक्ततॆयन्नु तोरिसिकॊळ्ळुत्तारॆ. तन्न बग्गॆ अवरिगॆ मरॆम, विस्मृतिइल्ल. ऎन्दरॆ तानु सदा तन्नबग्गॆये चिन्तिसुत्तिद्देनॆ. ऎन्नुत्तारॆ अदु नम्मन्नु कुरिते हेळि द्दु. नावू हागॆ नम्म बग्गॆये योचिसुत्तिरुत्तेवल्लवे? सदा भगवन्तन ध्यानदल्लिरुव आऴ्वारर नैच्यानुसन्धान इदु. मत्तॆहेळुत्तारॆ “स्वामी\! हीगिरुव नन्नन्नू नीनु निन्न विषयदल्लि चिन्तिसु वन्तॆयू, ज्ञानियागिरुवन्तॆयू माडिदॆ. नन्नमूलक निन्न कुरितागि, अनेक सुन्दर अर्थपूर्ण कवितॆगळन्नु रचिसि, हाडिसिदॆ. निन्न ई उपकारवन्नु नानु हेगॆताने मरॆयलि? मरॆयुवॆ?” ऎन्नुत्तारॆ आऴ्वाररु. मुन्दुवरॆदु, “निन्न विविध लीलॆगळ प्रकारक्कॆ तक्कन्तह शक्तियुळ्ळ, लक्ष्मी पति याद निन्न औदार्य, सौशील्य मुन्ताद गुणगळन्नु नानु कळॆदु होद कालदल्लू मुन्दॆ बरुव कालगळल्लू अनुभविसिदरू तृप्ति हॊन्दुवने?” ऎन्नत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अविस्मरणतोचितं स्व-सदृशं विधायैव मां
 मया स्व-विषये दृढं सु-बहु-काव्य-वक्त्रा कृतम् ।
@@ -84,7 +83,7 @@ I would still never feel satiate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 मां काव्यं गापितवन्तं महोपकारकं, सकल-चेतन-भोक्तृत्व-शक्तिमान्
 [[P174]]
@@ -92,7 +91,7 @@ I would still never feel satiate.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 चिकीर्षितस्यैवेत्य् आदि - यत्र कुत्रचिद् विषयये, एकेन तृणे कार्य कर्तुं विचारे कृते तद्-द्वारेणैव कार्य समापयितुन् अनुकूलम् - यत् सामर्थ्यं तद्-वतः । तत्र निदानं किम् ? इति चेत्, श्री-वल्लभस्य - चिन्तितं कार्यं कृत्वा समापयितुम् उपयुक्तेन सामर्थ्येन युक्तस्य श्रियः पत्युः कल्याण-गुणान् । एकेन क्रियमाणं समाप्ति-पर्यन्तं निष्पद्यते चेत्, 'स सन्मार्ग-पादो भोः !, श्रीमता कृतं सर्व समीचीनं भवेत्' इत्य् उच्यते किल । भूते भविष्यतीत्य् आदि - समस्त-चेतनानां वागाद्य् उपकरणैर् भोक्तृत्वादि-शक्तिभश् च युक्ते मय्य् अनुभवायोद्युक्ते ऽपि, जीवन-निदानस्यायुषो ऽल्पत्वाद् उपकार-स्मृतेः कालो न पर्याप्तः । ' कस्मिन् काले चिन्तयित्वा तृप्तो भवेय' (स॰ ७.६७) - मित्य् उक्ति-निरपेक्षम्; तत्तद् उपकरणैर् युक्तः सन् गते काले भविष्यति काले चानुभवितापि [[तर्यामि|तर्ष्यामि]] किम् ? । सर्वेषामुपकरणान्यादाय सर्वस्मिन् कालेऽनुभवकरणेपि तव तृप्तिर्ना - स्तीत्युक्तं तत्तेन कृतस्य कस्योपकारस्य स्मरणे ? इति चेत्, विस्मृतिशून्यमित्यादि- विस्मृतिशून्यं माम् । विस्मृतेः पूर्वक्षणवर्त्यनुसन्धानमपि मम नास्तीति वक्तुम् - विस्मृति - शून्यमिति शब्दमाह । विस्मृतिशून्यमिति किमर्थं वक्तव्यम् ? इति चेत्, स्मरणाधिकरणे हि विस्मरणं स्यात् । तथाच - कादाचित्कस्मृतिरपि मम नास्तीत्याह । विस्मृतिशून्यं मां स्वं कृत्वा -- कादाचित्के स्मरणे सति पश्चादेकदा विस्मरणं जातं, तमनवलोक्यैवं विषयो - कृतवान् किम् ? प्रथममेव स्वविषयस्मृतिशून्यं मां स्वं कृत्वा । मया - 'विस्मृतवांस्त्वां
 [[P175]]
@@ -101,7 +100,7 @@ I would still never feel satiate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आठवीं गाथा में वर्णित उभयवितिस्थ चेतनों की भोक्तृत्वशक्ति से युक्त होकर, महोपकारक सर्वेश्वर के गुणों का भूत और भविष्यकाल में अनुभव करने पर भी मैं तृप्त नहीं होऊँगा; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -158,5 +157,85 @@ I would still never feel satiate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār mustered the combined power of speech of the denizens, currently on Earth, Heaven and Milk-ocean but now he invokes the aid of those who dwelt in those places in the past as well as the future inhabitants; with his insatiable ardour, he feels that all these agencies, put together, would still be inadequate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Even if I enjoyed the great benefactor who made me sing his glories, with the ability of all chEthanas (sentient beings), I will not be satisfied”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(due to not remembering once before)  
+maRappu ilA – not having forgetfulness  
+ennai – me  
+thannAkki – granting knowledge which will ensure that I don’t forget him  
+ennAl – through me  
+thannai – him  
+uRa – continuous words \[without break\]  
+pala – in the count of thousand  
+in – sweet  
+kavi – poem  
+sonna – spoke  
+udhavikku – for the favour  
+thiRaththukku – the acts in which he engaged  
+Ey – matching  
+thuppuravu Am – one who has Sakthi (ability)  
+thirumAlin – Sriya:pathi’s (divine consort of SrI mahAlakshmi)  
+sIr – qualities such as audhArya (magnanimity), Seela (simplicity), saulabhya (easy approachability) etc  
+iRappu edhir kAlam – having the ability of all chEthanas from past and future  
+parugilum – even if enjoyed  
+ArvanO – will I be satisfied?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn spoke the sweet poem \[prabandham\] which has thousand continuous pAsurams through me who is not having forgetfulness \[due to not remembering him previously\] by granting knowledge which will ensure that I don’t forget him; for his such favour and the Sakthi who has matching the acts in which he engaged, will I be satisfied even if I enjoyed the qualities such as audhArya, Seela, saulabhya etc,  having the ability of all chEthanas from past and future?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Ninth pAsuram. Previously, AzhwAr said “Even if I enjoyed the great benefactor who sung him through me, with the enjoyability of all chEthanas forever, I will not be satisfied?” Here, he is saying “even if I enjoyed with that ability to enjoy, in past and future, I will not be satisfied”.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiRaththukkE …* – In any situation, if he needs to just use a blade of grass to complete a task, he has the ability to do so. thuppuravu – sAmarthyam – ability. What is the reason for such ability? Since he is Sriya:pathi, he has the ability to accomplish any task.  Such Sriya:pathi’s auspicious qualities \[are to be enjoyed\]. When a person starts a task and when it takes shape towards completion, people would say “he has auspicousness, when a SrImAn (auspicious person) starts something, it will complete successfully”.
+- *iRappu edhir …* – Even if I try to enjoy after acquiring the tools like speech etc of all chEthanas and their ability to enjoy etc, since the time left for me to live is short, there won’t be enough time to just show my gratitude. Instead of having to say as in thiruvAimozhi 7.9.7 “*ennAL sindhiththArvanO*” (when will I think and be satisfied?), will I ever be satisfied even if I have the tools of everyone and even if I enjoyed in the past and the future?
+
+When asked “Which favour of his are you thinking about which will leave you unsatisfied even if you enjoyed with the tools of everyone forever?” AzhwAr says,
+
+- *maRappilA …* – I who am not forgetful. AzhwAr is mercifully saying in this manner to indicate that he has not thought about him \[emperumAn\] ever to start with, only then one can forget. But should he say “*maRappilA*“? Only where there is remembrance, there is forgetfulness. Hence, he is saying “I never think about him”.
+- *maRappilA ennaith thannAkki* – Did he pursue me ignoring my occasional remembrance which was followed by forgetfulness? Engaging me who never had any thought about him to start with, in his service.
+- *ennAl* – Engaging me who is not even atoning as said in periya thirumozhi 6.2.2 “*maRandhEn unnai munnam*” (I previously forgot you).
+- *thannai uRap pala in kavi sonna* – nanjIyar mercifully explains this as follows – The way AzhwAr clearly explained emperumAn and his qualities which were even given up by vEdham as in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned). piLLAn explains “Matching sarvESvara’s stature”.
+- *pala in kavi sonna* – As said in SrI rAmAyaNam bAla kANdam 4.2 “*chathur vimSath sahasrANi SlOkAnAm ukthavAnrushi:*” (Sage vAlmeeki recited twenty four thousand SlOkams), AzhwAr is amazed thinking “In this samsAram, emperumAn has sung these thousand distinguished pAsurams \[through me\]!”. For such favour, even if enjoyed SrIman nArAyaNan’s qualities in the past and future, will I be satisfied?
+</details>
 </details>
 </details>

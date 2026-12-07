@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎङ्गुवन्दुरुगो? ऎन्नैयाळ्वाने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६८ - ०६</summary>
 
 ऎङ्गुवन्दुरुगो? ऎन्नैयाळ्वाने\! एळुलगङ्गळुं नीये  
@@ -14,7 +13,7 @@ title = "०६ ऎङ्गुवन्दुरुगो? ऎन्नैय�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कथम् आगत्य प्राप्स्यामि ममेशितः सप्त लोकाश् च त्वम् एव, तत्र तेषां स्थापिता देवाश् च त्वम् एव, तत्तत्-कर्माणि च त्वम् एव । अधिकानि बहिः-प्रदेशे वस्तूनि सन्ति चेत्, तान्य् अपि त्वम् इत्य् एवम् एव चेत्, लय-स्थानम् अरूपं सूक्ष्मं च त्वम् एव, महद् इन्द्रियम् अतिक्रान्तं च त्वम् एव ॥ [[३|६]] ॥
 </details>
@@ -35,7 +34,7 @@ You are everything in the sky and above the sky.
 ऎल्लि हुडुकलि? ऎल्लि निन्नन्नु सेरलि?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एत्य प्राप्स्ये कथं त्वां ? मम पुनर् अवितः ! सप्त लोकास् त्वम् एव
 ह्य् अत्रैतेषां प्रक्लृप्तास् त्वम् असि सुर-वरास् तत्-तद्-इष्टास् त्वम् एव ।
@@ -90,13 +89,13 @@ Well, such a one where and how do I attain?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[उक्तार्थ|उक्तार्थं]] विस्तारयति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 कथम् आगत्य प्राप्स्यामि - मेरु-शिखरस्योपरि वर्तमानम् एकम् एकः [[पंगु|पङ्गु]]र् गत्वा प्राप्नुयात् किम् ? । ममेशितः - एतावद् आगत्य् अतिष्ठम् अहम्, चेद् उपर्य् अप्य् अहम् आगत्योपगन्तुम् अवलोकयेयम् ? | सप्त लोकाश् च त्वम् एव - सकला लोकाश् च त्वदधीनाः यथा स्युस् तथा वर्तमान ! । अपेक्षमाणं मां विना वैमुख्येन वर्तमानाः एव किं स्वाधीनाः[^1_6_1] भवन्ति ? । तत्र तेषां स्थापिता [[P212]] देवाश् च त्वम् एव - तेषां दास्यं स्वीकुर्वाणाः देवताश् च त्वदधीनाः । तत्तत्-कर्माणि च त्वम् एव — तत्तद्-देवतानां सृष्ट्यादि-व्यापाराः वा किं तासु वर्तन्ते ? । एवम् अत्र विद्यमानः कार्य-वर्गस् त्वदधीन इत्य् अर्थः उक्तः । अधिकानीत्यादि - एकस्माद् एकं विस्तृतम्, अण्डाद् [[वहि|बहिर्]] विद्यमा[[नाननि|नानि]], तस्य आवरण-भूतानि महदादीनि कानिचित् सन्ति चेत्, तान्य् अपि त्वदधीनानि । लय-स्थानम् इत्यादि - कार्याकारस्य कात्स्न्येन नाशे सूक्ष्मावस्थां प्राप्य स्थितम् अव्यक्तं च त्वदधीनम् । महद्-इन्द्रियम् अतिक्रान्तं च त्वम् एव - एतत्-प्रकारं विना, महत्-अव्यक्तं व्याप्तुं योग्या, चक्षुरादि-करणानाम् अविषया कारण-भूत-जीव-समष्टिश् च त्वदधीना । बद्धात्म-स्वरूपं च त्वदधीनम् [[मित्यति|इति]] यावत् । एवम् एव चेत् कथम् आगत्य प्राप्स्यामि - अर्थ-तत्त्वे एवम्भूते सति कथम् आगत्योपगमिष्यामि ? | 'लय-स्थानम् अरूपं सूक्ष्मम्' इति - बद्ध-समष्टिः इति, 'महद्-इन्द्रियम् अतिक्रान्तम्' इति मुक्त-स्वरूपं चोच्यते इति कुरुकाधिनाथः । तदानीम् असत्-सम-सूक्ष्मात्म-समष्टिः, परमपदे ऽतीन्द्रियं मुक्तात्म-स्वरूपं च इति निर्वाहः । अनेनोक्तं किम् ? इति चेत्, कार्यावस्थायां मुक्तावस्थायां च अविशेषेण चाविशेषेण त्वत्-करावलोकनस्यावश्यकत्वे सति, अहम् मत्-कार्यस्य निर्वाहकः स्याम् इत्य् एकं प्रमेयम् अस्ति किम् ? ॥ ६ ॥
 
@@ -105,7 +104,7 @@ Well, such a one where and how do I attain?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व में वर्णित विषय का इस गाथा से विस्तार किया जा रहा है ।
 
@@ -169,5 +168,98 @@ Well, such a one where and how do I attain?
 \(ii\) As already stated in V-2-8, it is the Supreme Lord Who has set up in different climes the minor deities to receive the homage the votaries pay them and grant them boons. This is reinforced here. The prescriptive rites and rituals offered to these deities actually reach the Supreme Lord Whose agents these deities are, rather His bodies through which He carries out His multifarious functions.
 
 \(iii\) As mentioned in Śloka 17 of Śrī Āḷavandār’s ‘Stotra Ratna’, the Lord’s possessions (Vibhūti) are indeed very vast and immense, comprising, *inter alia*, the numerous Cosmic worlds with all their inner contents and the external multiplicity of layers, each of which is ten times bigger than the immediately preceding one. (yat daśottarāṉyāvaraṇāni yāni ca). The region beyond the seven worlds, alluded to in this song, denotes these external layers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr elaborates what was highlighted in the previous pAsuram.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Since you are the antharyAmi of both causal and effectual entities, where can I come and attain you?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+ALvAnE – (to reach up to this stage) oh one who ruled!  
+Ezh ulagangaLum – all worlds (wherein those who engage in sAdhanAnushtAnam (means to attain emperumAn) do their practice, and where they get their results)  
+nIyE – at your disposal;  
+angu – in those worlds  
+avarkku – worshippers (who desire for results)  
+amaiththa – made (for the fulfilment of their wishes and for their worship)  
+dheyvamum – \[demi\] gods  
+nIyE – at your disposal;  
+avaRRavai – towards those demigods  
+karumamum – rituals (of worship)  
+nIyE – at your disposal;  
+pongiya – overflowing (beyond these worlds)  
+puRambAl – outside  
+poruL – all entities (such as mahath (the great element) etc)  
+uLavElum – as they are present (as explained popularly in pramANams (authentic texts))  
+avaiyum – those as well  
+nI – at your disposal;  
+mangiya – without name and form (during the state of deluge)  
+aruvAm nErppamum – chith (sentient entities) and achith (insentient entities) in subtle state  
+nIyE – at your disposal;  
+vAn – in supreme sky (paramapadham)  
+pulan iRandhadhum – the group of mukthAthmAs who are beyond our senses  
+nIyE – at your disposal;  
+innE – in this manner  
+AnAl – as you are the antharyAmi of all entities  
+nAn – I (who am under your exclusive control)
+
+(with my effort)  
+unnai – you  
+engu – where  
+vandhu uRugO – will come and attain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who ruled me! All worlds are at your disposal; all the demigods who are created for the worshippers, are at your disposal; all the rituals towards those demigods are at your disposal; all entities which are present outside these worlds as well are at your disposal; all chith and achith in subtle state without name and form are at your disposal; the group of mukthAthmAs who are beyond our senses, in supreme sky, are at your disposal; as you are the antharyAmi of all entities in this manner, where will I come and attain you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engu vandhuRugO* – Can a lame person reach one who is on top of the peak of the mEru \[a huge mountain which anchors the universe\]?
+- *ennai ALvAnE* – Only if I reached this stage on my own, I could aim to reach you \[on my own\]?
+- *EzhulagangaLum nIyE* – Oh one who has all the worlds at your disposal! Unlike me who has desire, those others who are indifferent towards you only are under your control!
+- *angavarkku amaiththa dheyvamum nIyE* – The dhEvathAs (demigods) who rule over the residents of those worlds, are under your control.
+- *avaRRavai karumamum nIyE* – Are the responsibilities and actions of those dhEvathAs under their own control? \[No – they are also under your control\] Thus, it is expalined that all the effectual entities are under your control.
+- *pongiya …* – More expansive when compared to one another, mahath etc which are beyond these worlds, are also under your control.
+- *mangiya …* – Even the avyaktha (unmanifest matter) which has attained the subtle state after deluge is under your control.
+- *vAn pulan iRandhadhum nIyE* – Unlike these, like the ether which can pervade avayaktha, which is beyond the senses such as chakshur (eyes) etc, the whole group of AthmAs are also under your control. AzhwAr is saying “all the bound souls are also at your disposal”.
+- *innE AnAl … engu vandhuRugO* – As this is the true reality, where will I come and attain you?
+
+piLLAn explains that “*mangiya aruvAm nErppam*” means whole group of bound souls and “*vAn pulan iRandhadhu*” means whole group of liberated souls. In that case, the \[bound\] souls in subtle state which are as good as achith \[during deluge\], and the \[liberated\] souls in paramapadham which are beyond the senses, are explained. What is implied through this? Whether it is causal state, effectual state or in liberated state, everyone is looking for your support. Hence, is there anything I can do here?
+</details>
 </details>
 </details>

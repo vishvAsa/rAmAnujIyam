@@ -1,7 +1,6 @@
 +++
 title = "०५ अप्पने\\! अडलाऴियाने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९३ - ०५</summary>
 
 अप्प ऩे।अड लाऴियाऩे,  
@@ -18,7 +17,7 @@ title = "०५ अप्पने\\! अडलाऴियाने\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वामिन् ! बलवच्-चक्रवन्न् अगाध-समुद्र-मथन-समर्थ, तव भुजानां [[चतुर्णा|चतुर्णां]] दर्शनं घटेत इति । सर्वदा नेत्रयोर् जलं दधानः प्राणे [[शुष्यशुष्यन्|शुष्यञ्-शुष्यन्]], इदानीम् एवागन्तव्यम् इति चपलो ऽहं पश्यामि ॥ ५ ॥
 </details>
@@ -38,7 +37,7 @@ Pitiful, I long for you and call you saying,
 तन्दॆये, सुप्रसिद्धवाद\(बलिष्ठ\) चक्रायुधवन्नु धरिसिदवने, आळवाद \(गम्भीरवाद\) कडलन्नुकडॆद चतुरने \(समर्थने\), निन्न नाल्कु तोळुगळन्नू कण्डुकॊळ्ळबहुदॆन्दु ऎल्ला कालगळल्लू कण्णीरु सुरिसुत्ता प्राणगळु सॊरगि सॊरगि, ईगले बन्दुबिडु ऎन्दु बडवनाद नानु निरीक्षिसुत्तिद्देनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्विषद्-भयद-चक्र ! हे ! पितर् अगाध-[[वामन्थन-|वार्-मन्थन-]]
 प्रवीण ! तव किं चतुर्-भुज-विलोकनं मे भवेत् ।
@@ -131,13 +130,13 @@ Greedily do I look around my Soul drying up, again and again,
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मादीनाम् अपि ज्ञात्वा पारयितुम् अशक्यं भवतो विग्रह-सौन्दर्यं पश्येयम् इत्य् अभिलषामि, कीदृशं मम चापल्यम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वामिन् - यदा त्वं मुखं न प्रदर्शयसि तदापि यथा ऽहं त्वाम् एवोक्त्वा क्रोशामि तथा ममैतावान्-महोपकारं [[कृतवन्|कृतवान्]] ! | बलवद्-इत्यादि - सर्वदा युद्धोन्मुख्य-विरोधि-निरसन-शील-मत्-प्रतिबन्धक-निवर्तन-परिकर-[[श्रीसुदर्शनघन्|श्रीसुदर्शनवन्]] ! । अगाध-समुद्रेत्यादि - त्वय्य् अस्नेहिनाम् - "प्रयोजनान्तरम् एवालम्" इति वदताम् अपि, "अप्रमेयो महोदधिः" (रा॰ यु॰ १६.३१) इति केनापि [[P126]] [[सहस्रगोतो|सहस्रगीतौ]] चतुर्थ-शतके सप्तम-दशके परिच्छेतुम् अयोग्यस्य समुद्रस्य मथनानुगुण-सामर्थ्यवत् ! । तवेत्यादि - [[त|ते]] इव लवण-सारम् आदाय गन्ता न भवत्य् अयम् । तत्-समुद्र-मथन-समये व्यापृतान् भुजान् द्रष्टुं किलायम् अभिलषते । "मधुर-सुन्दर-सारादातृ-सुन्दर-भुजः" (नाच्या॰ ति॰ मो॰ 819) खलु । तव भुजानां चतुर्णां दर्शनं घटेत किम् इति । सर्वदा प्राप्तेः सम्भावनाया योग्ये देश इवाश्रु-प्रवहंस् तिष्ठति । प्राणे - मम प्राणः । शुष्यञ्-शुष्यन् - निरार्द्र-भावम् अशुष्यत् एवं शुष्को नाशम् अपि न लभते, गुणाधिक-विषयत्वात् "दर्शनं भवेद्" इत्य् आशा-नाशं प्रतिबध्नाति अतो धृतिः पुनः शोषणम् इत्य् अवस्थितिः सर्वदा भवेत् । विनाश-धृती सर्वदा ऽऽगच्छतः । इदानीम् एवागन्तव्यम् इति - [[स्वस्था- तिमेव|स्व-स्थितिम् एव]] ताम्र-शासनं कृत्वा ऽर्ध-क्षण-विलम्बम् अपि विना ऽऽगन्तव्यम् इति । पश्यामि - आगमनस्य [[सम्भावनाहीं|सम्भावनार्हां]] दिशं पश्यामि । आगमनस्य प्रयोजिकां तस्मिन् काञ्चिच् चिन्तां ज्ञात्वा किम् अयम् एवं करोति । चपलो ऽहम् - तन् नास्ति मम चापल्यं खल्व् अस्ति । कूरेशोक्त-वरदराज-स्तवे एकं श्लोकं [^7_6_2] श्रुत्वा रामानुजः - "अमुं श्लोकं शृणोति चेत् स्वामी दयां न कुर्याद्" इति न, "कूरेश ! त्वन्-मुखं प्रदर्शय" इत्य् अपश्यत् ॥ ५ ॥
 
@@ -146,7 +145,7 @@ Greedily do I look around my Soul drying up, again and again,
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे प्रभो ! ब्रह्मादि देवों को भी, जानकर पार न मिलने वाले आप के श्रीविग्रह को मैं देखने की अभिलाषा कर रहा हूँ; यह मेरी कैसी चपलता है ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -214,5 +213,87 @@ Greedily do I look around my Soul drying up, again and again,
 His condescending love unto Gajendra and Prahlāda, the Āḻvār is so certain of the Lord’s unfailing response that he keeps looking around for Him all the time.
 
 \(ii\) *The greedy looks*: Here is a thrilling anecdote. Krimikaṇṭa, a cōḻa king, was a rash bigot of Śaivism. He launched a crusade of religious persecution and forcibly compelled every one to sign a bull, he had proclaimed, to the effect that there was no other God but Śiva. Kūrat-tāḻvāṉ, an intimate disciple of Śrī Rāmānuja, was also ordered to sign the declaration in the Royal court. He not only declined to do so but vindicated the supremacy of Lord Viṣṇu, quoting chapter and verse. The enraged king, however, ordered Āḻvāṉ’s eyes to be gouged but Āḻvān plucked out his eyes himself, exclaiming that the pair of eyes which had the misfortune to see the wicked king, weren’t worth having any more. When Śrī Rāmānuja got to know about this later, his heart bled at this catastrophe and he intensely longed for the restoration of Āḻvāṉ’s eye-sight. At the Master’s command, the blinded Āḻvāṉ composed hymns lauding Lord Varadaraja, enshrined in Kāñchīpuram, known as ‘Varadarāja Stava’ when the verses were read out by Āḻvāṉ to Śrī Rāmānuja, the latter rejoiced, in particular, when he came upon the twenty-second verse, and burst out, “Āḻvāṉ, when the Lord listens to this particular verse, He cannot but grant you the vision to behold Him. Well, turn this side, let me scan your face, right now”. This anecdote illustrates the firm belief of the devotees that the Lord will surely respond to such a moving submission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram, AzhwAr says “As I cannot sustain myself after desiring to see your beauty that cannot be seen even by brahmA et al, I said ‘Come right now’ and will wait to see you when you arrive without missing that. How desirous am I!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Though you are difficult to attain for dhEvas, for your devotees, you fulfilled their desires by engaging in great efforts – thinking about this, I eagerly desired to see you”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appanE – Oh one who has the nature to bestow favours (to devotees starting with making them exist)!  
+adal AzhiyAnE – Oh one who is having the divine chakra which is of the nature of destroying their \[devotees’\] enemies!  
+Azh kadalai – deep ocean  
+kadaindha – churned and fulfilled their \[devotees’ – here dhEvas’\] desires  
+thuppanE – Oh very majestic lord!
+
+(for those who were not present at that time, the enjoyable)  
+un thOLgaL nAngum – your four shoulders  
+kaNdidak kUdum kol – is it possible to see?  
+enRu – thinking in this manner  
+eppozhudhum – always  
+kaNNa nIr koNdu – with tearful eyes  
+Avi – prANa (life)  
+thuvarndhu thuvarndhu – drying up more and more  
+ippozhudhE – right now (before existence ceases)  
+vandhidAy – you should come  
+enRu – looking forward with great eagerness  
+EzhaiyEn – the desirous me  
+nOkkuvan – seeing (in the direction from where he may come seeing my current state of existence)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has the nature to bestow favours! Oh one who is having the divine chakra which is of the nature of destroying their \[devotees’\] enemies! Oh very majestic lord who  churned the deep ocean and fulfilled their \[devotees’ – here dhEvas’\] desires! I am always thinking “Is it possible to see your four shoulders?”, with tearful eyes and my prANa drying up more and more; I, who is desirous, am looking forward with great eagerness, am seeing in the direction thinking “you should come right now”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *appanE* – Oh lord who has done such great favour to me that I call out to you only even if you don’t turn towards me!
+- *adal* … – adal – midukku – majestic. Always being alert and ready to fight to destroy the enemies. Oh lord who carries the disc which can eliminate my hurdles!
+- *Azh kadal …* – Oh lord who has the ability to churn the great ocean which is described as in SrI rAmAyaNam yudhdha kANdam 14.31 “*apramEyO mahOdhadhi*” (immeasurably deep ocean) and helped even those who do not desire for you and just desire for other worldly aspects!
+- *un* … – AzhwAr is unlike those dhEvas who accept the salt water \[amrutham – nectar\]. Instead, he is desiring to see the shoulders which churned that ocean. emperumAn is explained in nAchchiyAr thirumozhi 9.1 as “*madhurak kozhunjARu koNda sundharath thOLaniRE*” (emperumAn with beautiful shoulders who accepted the divine nectar). AzhwAr is saying “Shall I see your four shoulders?”.
+- *eppozhudhum* – Like a low-level land which is ready to accept flowing waters always, AzhwAr‘s eyes are always with tears.
+- Avi – my prANa (life).
+- *thuvarndhu thuvarndhu* – drying up totally; neither dying after drying up nor living due to having faith that our desire to see emperumAn with great qualities will be fulfilled; some times AzhwAr sustains and other times he becomes totally agonised – this keeps repeating.
+- *ippozhudhE thandhidAy enRu* – emperumAn should only consider AzhwAr‘s agony as the proof and should arrive without even wasting a fraction of a moment.
+- *nOkkuvanE* – I will be looking at the direction from where you can arrive.
+
+Is he doing like this since emperumAn is having some intention to arrive?
+
+- *EzhaiyEn* – No. I am only having the desire. \[emperumAnAr orders kUraththAzhwAn to compile varadharAja sthavam in praise of dhEVap perumAL and pray for regaining his eyesight. AzhwAn compiles the prabandham too\] When emperumAnAr listens to one of the SlOkams, he tells AzhwAn “emperumAn will surely bestow his mercy on hearing this SlOkam; you just show your face \[eyes\] to him \[and get it cured\]” \[AzhwAn eventually prays to emperumAn to have the vision to see perumAL and emperumAnAr only\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ अन्रियामॊरु पुगलिडम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८५ - ०३</summary>
 
 अन्रियामॊरु पुगलिडम् इलम् ऎन्रॆन्रलऱ्ऱि  
@@ -36,7 +35,7 @@ and our troubles will be removed.
 “राक्षसरन्नु कण्डु भयपडुव नाम निन्नहॊरतु बॆराव आश्रय स्थळवू इल्लदवरु- ऎन्दु यावागलू हेळिकॊण्डु ब्रह्म शिव इन्द्रादिदेवतॆगळ ऒळगूडि निन्नन्ने हुडुकिकॊण्डु आश्रयिसु व समयदल्लि अवर विरोधिगळन्नु नाशमाडि, ई मूरु लोकगळन्नू रक्षिसुत्ता इदे तनगॆ हॊत्तु कळॆयुव हव्यासवॆम्बन्तॆ सुत्तुव स्वामियु, ईग तिरुमोगूरिनल्लि नॆलॆसिद्दानॆ अवनन्नु कण्डु “नमगॆ यारुजॊतॆ ऎन्दुकेळि नम्मन्नु कष्टपडिसुव दुःखगळु होगुवन्तॆयू बेरॆ याव प्रयोजनवन्नु बेडदन्तॆयूइद्दु केवल अवनन्ने अनुभविसुमदक्कागिये आश्रयिसोण”.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वां हित्वा वयम् अन्यद् एक-शरणाभावा इति क्रोशनं
 भक्त्याऽऽस्थाय चतुर्-मुखेश-सहितामर्त्येषु निध्यायिषु ।
@@ -164,5 +163,129 @@ That refuge they had none but Him.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “The Lord at Tirumōkūr is the Universal Protector and we, His vassals, are keen on getting His protection. We will, therefore, do well to get near the holy city, seek shelter at the feet of the Lord, as an end in itself, and be rid of all of our miseries”, says the Āḻvār. Herein lies the difference between the Āḻvār’s method of approach and that of Brahmā and other Devas who sought the Lord at the Milk-ocean, to secure their personal ends and the demoniac Kālayavanan, Jarāsanthan etc. who went to Mathura, bent upon evil.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRi – other than you  
+yAm – we  
+oru pugalidam – another refuge  
+ilam – do not have  
+enRu enRu alaRRi – calling out many times while becoming weak every time  
+ninRu – standing (until result is attained)  
+nAnmugan aranodu – with brahmA and rudhra  
+dhEvargaL – celestial beings  
+nAda – as \[they\] seek and approach  
+venRu – winning over the enemies  
+immUvalagu – this three layered universe  
+aLiththu uzhalvAn – one who has such protection \[of everyone\] as his routine  
+thirumOgUr – thirumOgUr  
+nAm – we  
+namadhu – our  
+idar keda – to eliminate the mental stress (of seeking a companion for the final journey)  
+ini – after (the presence of the protector)  
+nanRu – being ananya prayOjanar (one who is without any expectation)  
+naNugudhum – will reach him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Calling out many times “Other than you, we do not have any other refuge” while becoming weak every time, as the celestial beings stand along with brahmA and rudhra, seek emperumAn and approach him, let us reach thirumOgUr which is the abode of the one who wins over his enemies in this three layered universe and who has such protection \[of everyone\] as his routine, to eliminate our mental stress; being ananyaprayOjanar, we will reach him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anRi …* – Even prayOjanAntharapara (those who expect benefits other than kainkaryam) are speaking the words of ananyaprayOjana, to have his presence. Forever calling out incoherently saying “Other than your highness, we have no refuge”.
+- *ninRu* – Remaining put there, until they accomplish the task just as the ananyaprayOjanas would do.
+- *nAnmugan …* – chathurmuka (four-headed) brahmA, rudhra and all the celestial beings approach him.
+- *venRu …* – This is the abode of the one who has as his main routine, protecting \[the surrendered ones\] from their enemies, protecting this three-layered universe which is meant for them.
+- *nanRu nAm ini naNgudhum* – (ini nAm nanRu naNugudhum (now, we will approach him well)) – as he is the protector of all, we, who have desire to be protected, should approach him well. We will approach him as ananyaprayOjana unlike kAlayavana, jarAsandha et al who approached krishNa in SrI mathurA and unlike brahmA et al who approached kshIrAbdhi (milk ocean) as said in thiruviruththam 92 “*nINagar nILeri vaiththaruLAy*” (Please burn down the great town of lankA).
+- *namadhu idar kedavE* – The sorrow of us who are as said in thiruvAimozhi 5.1.9 “*AvAr Ar thuNai*” (who will be my companion?).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
+
+*anRi yAm oru pugalidam ilam enRenRalaRRi*  
+*ninRu nAnmugan aranodu dhEvargaL nAda*  
+*venRu immUvulagaLiththu uzhalvAn thirumOgUr*  
+*nanRu nAm ini naNugudhum namadhidar kedavE*
+
+Calling out many times “Other than you, we do not have any other refuge” while becoming weak every time, as the celestial beings stand along with brahmA and rudhra, seek emperumAn and approach him, let us reach thirumOgUr which is the abode of the one who wins over his enemies in this three layered universe and who has such protection \[of everyone\] as his routine, to eliminate our mental stress; being ananyaprayOjanar, we will reach him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎल्ला उलगत्तैयुम् रक्षिक्कुम् तऩ्मैयै उडैय ऎम्बॆरुमाऩिऩ् तिरुमोगूरै नम् तुक्कम् कॆडुम्बडि अडैवोम् ऎऩ्गिऱार्।
+
+*अऩ्ऱि याम् ऒरु पुगलिडम् इलम् ऎऩ्ऱॆऩ्ऱलऱ्ऱि*  
+*निऩ्ऱु नाऩ्मुगऩ् अरऩॊडु तेवर्गळ् नाड*  
+*वॆऩ्ऱु इम्मूवुलगळित्तु उऴल्वाऩ् तिरुमोगूर्*  
+*नऩ्ऱु नाम् इऩि नणुगुदुम् नमदिडर् कॆडवे*
+
+उऩ्ऩैत् तविर नाङ्गळ् वेऱु ऒरु पुगलै उडैयवर्गळ् अल्लोम् ऎऩ्ऱु तङ्गळ् तळर्त्ति तॆरियुम्बडि पलमुऱै कूप्पिट्टु, पलऩ् किडैक्कुम् वरै निऩ्ऱु, प्रह्मा रुत्रऩ् आगिय तेवर्गळ् तेडि वणङ्ग, विरोदिगळै वॆऩ्ऱु इन्द मूऩ्ऱु लोगङ्गळैयुम् काप्पदैये तॊऴिलागक् कॊण्डवऩुडैय तिरुमोगूरै नाम् नम् तुक्कम् तीरुम्बडि इऩि वेऱु पलऩै ऎदिर्बार्क्कादवर्गळाग इरुन्दु कॊण्डु, अडैवोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नावॆल्लरू तिरुमोगूर्‌गॆ होगि सेरोण. अल्लि सर्वेश्वरनु ऎल्ला कल्याण गुणगळन्नु हॊंदि, निरंतरवागि वासवागिद्दानॆ. अवनु नम्म ऎल्ला संकटगळन्नु दूर माडुत्तानॆ. इदन्नु ऒळ्ळॆय सलहॆयागि तॆगॆदुकॊळ्ळि.”  
+  
+***अन्‍ऱि याम् ऒरुपुगलिडम् इलम् ऎन्‍ऱॆन्‍ऱलट्ऱि,  
+निन्‍ऱु नान्मुगन् अरनॊडु देवर्गळ् नाड  
+वॆन्‍ऱु इम्मूवुलगळित्तु उऴल्वान् तिरुमोगूर्,  
+नन्‍ऱु नाम् इनि नणुगुदुम् नमदिडर् कॆडवे ॥  ***
+  
+ऎंपॆरुमानरन्नु मत्तॆ मत्तॆ कूगि करॆदु “ निन्नन्नु बिट्टरॆ बेरॆ याव गतियू इल्ल “ ऎंदाग , प्रतियॊंदु सलवू दुर्बलनागुत्ता, अनेक देवतॆगळु ब्रह्म, रुद्र मुंतादवरु आकाशदल्लि निंताग, नावु ऎंपॆरुमानरन्नु हॊंदलु समीपिसलु नावॆल्लरू तिरुमोगूरिगॆ होगोण. अल्लि मूरु पदरद विश्वदल्लि वैरिगळन्नु जयिसुव ऒब्बन वासस्थानवागिदॆ. मत्तु ऎल्लर रक्षणॆयु अवन दिनचर्‍यवागिदॆ. नम्म मनस्सिन संघर्षगळन्नु तॆगॆदु हाकलु, मत्तु अनन्यप्रयोजनरागि नावु अवनन्नु तलुपोण.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**  “मन दुःखालन्नी तॊलगिपोयेला, अन्नि शुभ लक्षणालुन्न सर्वेश्वरुडु निवासुडै उन्न तिरुमोगूर्कि मनंदरमू चेरुकुंदां; इदे उत्तममु”, अनि आळ्वारु अंटुन्नारु.
+
+अन्ऱियां ऒरु पुगलिडं इलं ऎन्ऱॆन्ऱलऱ्ऱि  
+निन्ऱु नान्मुगन्‌ अरनॊडु  तेवर्गळ्‌ नाड  
+वॆन्ऱु मूवुलगळित्तु उळल्वान्‌ तिरुमोगूर्‌  
+नन्ऱु नां इनि नणुगुदुं नमदिडर्‌ कॆडवे
+
+“नीवु तप्पा माकु वेरे आश्रयं लेदु” अनि पदे पदे आर्तितो प्रार्थिस्तू बलहीनुलैन देवलोक वासुलु, ब्रह्म मरियु रुद्रुनितो चेरि निलबडि भगवानुडिनि आश्रयिंचिनट्ले, ई मुल्लोकाल शत्रुवुलपै गॆलुपु पॊंदिन वाडु, सर्वरक्षकुडु अयिन वाडु निवासुडै उन्न तिरुमोगूर्कि मनं अनन्यप्रयोजनुलुगा चेरुकुंदां. मन मानसिक ऒत्तिडिनि तॊलगिंचुकुंदां.
+</details>
 </details>
 </details>

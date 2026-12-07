@@ -1,7 +1,6 @@
 +++
 title = "०८ कॊम्बुपोल् शीदैपॊरुट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४१ - ०८</summary>
 
 कॊम्बुबोल् सीदै पॊरुट्टिलङ् गैनगर्  
@@ -14,9 +13,17 @@ title = "०८ कॊम्बुपोल् शीदैपॊरुट्ट
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 लता-सदृश-सीता-निमित्तं लङ्का-नगरे, बाणानलं प्रवेशितवतश् चरण-युगलस्य अलङ्कार-भूत-सपरिमल-विकसित-शीतल-सुन्दर-तुलसी-कुसुमे एव इयम्, आशां करोत्य् अहम् अस्य किं कुर्यां पूर्तिमत्यः ॥ ८ ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
+
+लता-सदृश-जानकी-कृत उपेत्य लङ्का-पुरे  
+शराग्निम् उपयुञ्जतः पद-युगी-विभूषा-श्रियाम् ।  
+सु-गन्धि-हिम-चारु-सत्-तुलसिका-सुमानाम् इयं  
+किम् अस्य करवाणि विश्वसिति हे [[गुणाढयाः|गुणाढ्याः]] स्त्रियः ! ॥
 </details>
 
 <details><summary>Hart - DP_३१४१</summary>
@@ -112,13 +119,13 @@ On Laṅkā to reclaim Cītai, like unto the comely creeper?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 श्री-जनक-राज-कुमार्याः विरोधि-निवर्तितवतः श्री-चक्रवर्ति-कुमारस्य चरणयोर् अर्पितां श्री-तुलसीम् अभिलषति इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 लता-सदृश - वञ्जुल-लता-सदृशेत्य् अर्थः; यद्-वा, लता-शब्दस्य वञ्जुलैकदेश-परतया "अनन्या" (वि॰ पु॰ १.६.१०५) इत्य्-उक्त-प्रकारेणैक-वस्त्वेकदेश इत्य्-अर्थः । सीता-निमित्तम् - सीता-प्राप्तये इत्य्-अर्थः । लङ्का-नगरे - यत्र चन्द्रादित्यौ संचरितुं बिभ्यतः । बाणानलं प्रवेशितवतः - बाणानलम् - शराग्निम् । चक्रवर्ति-कुमारो ऽमुं हस्तेन स्पृष्ट्वा शिक्षित्वा गुणवन्तं कृत्वा पश्चात् खलु प्रेषितवान्, तस्मात् केवलाग्निर् यत्र प्रवेष्टुं बिभेति तत्र नगरे स्व-मुख-बलेन प्रविवेश शराग्निः । 
 
@@ -129,7 +136,7 @@ On Laṅkā to reclaim Cītai, like unto the comely creeper?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह मेरी पुत्री, श्रीजनकराजदुलारी के विरोधिनिवर्तक, श्रीचक्रवर्तीकुमार के श्री- चरणों में समर्पित श्रीतुलसी को चाह रही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -188,5 +195,85 @@ On Laṅkā to reclaim Cītai, like unto the comely creeper?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The creeper is but a part of the tree and Sītā, the lovely creeper is thus part of the tree, namely, Rāma (like unto the gem and its lustre, the Sun and its sheen).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – Mother says “My daughter (parAnkuSa nAyaki) desires for the thiruththuzhAy (thuLasi) from the divine feet of chakravarathi thirumagan (SrI rAma, the son of emperor dhaSaratha) who burnt down lankA for sIthA, the daughter of SrI janakarAja”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kombu pOl – extremely beautiful like a slender twig  
+sIthai poruttu – for sIthA, the daughter of SrI janakarAja  
+ilangai nagar – in the town of lankA  
+ambu eri – fiery arrows  
+uyththavar – one who made them enter  
+thAL iNai mEl – on the divine feet  
+aNi – submitted (by brahmA et al after praising SrI rAma)  
+vambu avizh – freshly blossomed with fragrance  
+thaN – cool  
+am – beautiful  
+thuzhAy – thiruththuzhAy’s (thuLasi)  
+malarkku – flower garland  
+ivaL – my daughter  
+nambum – desires  
+nangai mIr – Oh girls who are complete in all aspects!  
+idhaRku – this great attachment  
+nAn – I  
+en seygEn – what shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI rAma shot the fiery arrows to make them enter the town of lankA for the daughter of SrI janakarAja, sIthA, who is extremely beautiful like a slender twig. Oh girls, who are complete in all aspects! My daughter desires for the cool beautiful flower garland of thuLasi which is freshly blossomed with fragrance and submitted (by brahmA et al after praising SrI rAma) on the divine feet of such SrI rAma; what shall I do for this great attachment \[of my daughter towards emperumAn\]?
+
+Implies that, emperumAn only can incarnate and fulfil the desire of her daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *ambu eri uyththavar* – Fire (agni dhEvathA) will only cook food in this town. It will not manifest its fiery nature. Even when hanuman entered lankA, he was sent by SrI rAma, like sending an arrow only.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kombu pOl* – Like a *“vanjik kombu”* (a variety of slender twig); also explained as a part of the singular whole (bhagavAn) as said in SrI rAmAyaNam sundhara kANdam 21.15 “*ananyA …*” (sIthA – Like sun’s rays never separate from the sun, I never separate from SrI rAghava).
+- *sIthai poruttu* –  for sIthA.
+- *ilangai nagar* – the town which was feared by sun and moon to freely move around \[due to rAvaNa’s rule\].
+- *ambu eri uyththavar* – He sent the collection of fiery arrows and made them enter there. \[How did fire enter the town when sun and moon were fearful?\] SrI rAma touched the arrows and sent them along with fire after giving them enough power/force; this is why, they entered with that strength given by SrI rAma. That which adorns the divine feet of such SrI rAma who can give strength to even those who are fearful.
+- *vambu avizh thaN am thuzhAy malarkkE* – Fragrant flower, ever fresh flower. SrI rAma, even though being the son of emperor \[in a human form\], he is present along with all his glories as in paramapadham (spiritual realm) – similarly, whatever garland he wears, that appears as thiruththuzhAy only for his devotees.
+- *nambumAl* – she always desires for that.
+- *nAn idhaRku en seygEn nangaimIr* – Unlike krishNa who was commonly accessible for everyone, SrI rAma is an EkadhAravrathan (strictly attached to a single wife). How can I go and search for the thiruththuzhAy from the divine feet of such emperumAn? Please tell.
+- *nangaimIr* – While you all are complete, please see her suffering.
+</details>
 </details>
 </details>

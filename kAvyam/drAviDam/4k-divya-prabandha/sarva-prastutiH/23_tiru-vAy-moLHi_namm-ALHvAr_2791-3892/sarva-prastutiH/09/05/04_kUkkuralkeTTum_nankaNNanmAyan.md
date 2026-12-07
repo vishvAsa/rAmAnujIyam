@@ -1,7 +1,6 @@
 +++
 title = "०४ कूक्कुरल्केट्टुम् नङ्कण्णन्मायन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२० - ०४</summary>
 
 कूक्कुरल्केट्टुम् नङ्कण्णन्मायन् वॆळिप्पडान्  
@@ -14,7 +13,7 @@ title = "०४ कूक्कुरल्केट्टुम् नङ्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कूजित-शब्दं श्रुत्वाप्य् अस्मत्-कृष्णो मायी नाविर्भवेत्, [[उपजू- म्भमाणशब्दान्|उपजृम्भमाण-शब्दान्]] मा कुरुत यूयं युष्मत्-पुरुषाश् च मयूर्यः । वाङ्-मनः कर्म चास्माकं तत्रैव, शरीरं प्राणश् च मध्ये स्थित्वा क्लिश्यति ॥ ४ ॥
 </details>
@@ -34,7 +33,7 @@ and my body and life are up in the sky, where they swirl.”
 “हॆण्णु कोळिगळे\! नीवू निम्म सङ्गातिगळाद गण्डु कोळिगळू (हुञ्जगळू) गट्टियागि कूगुवशब्दवन्नु केळियू आ मायावियाद कृष्णनेकॆ बन्दु नन्नमन्दॆ काणुत्तिल्ल? आद्दरिन्द नीम कूगि करॆयुमदु नन्नप्राणवन्नु तॆगॆयुमदक्कागिये ताने? ईगागले नन्न मातू, मनवू अवनल्लिये होगि सेरिबिट्टिवॆ. शरीरवू प्राणवू मात्र नडुवॆ निन्तु अल्लडुत्ता कष्ट पडुत्तिवॆ. नीम कूगि शब्दमाडि, नन्नन्नु हिंसिसबेडि.” ऎन्दु आर्तळागि पराङ्कुशनायकि बेडुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रुत्वाऽऽह्वान-ध्वनिं वो ऽद्भुत-चरित इहाऽऽयाति नास्माक-कृष्णः
 यूयं युष्मत्-पुमांसो ऽप्य् उपरि न कुरुतारावम् उच्चैर् मयूर्यः ! ।
@@ -85,13 +84,13 @@ But left in the lurch, my body and soul struggle a lot.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[P431]] कांश्चन मयूरान् प्रति, यूयम् उच्चैः कूजितं कृत्वा मां बाधध्वे इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 कूजित-शब्दं श्रुत्वापि - युष्माभिः क्रियमाणं [[ध्वनि|ध्वनिं]] श्रुत्वापि । एतेषां ध्वनिर् यत्र न गच्छेत् तादृशं स्थानं नास्तीति जानाति । अस्मत्-कृष्णः - वट-यक्ष-प्रसिद्धिवद् भो भव्य इत्य् एतत्[^430_1] | मायी — आश्चर्यशीलः; संश्लेष-समये सत्यम् इव विनियोगं कर्तुं शक्तः । नाविर्भवेत् -'इयं न जीवेद्' इति न प्रादुर्भवति; 'तासाम् आविरभूत्' (भागवते १०.३२.२) इत्य् उक्तः खलु । ऋषिरपि, 'आविरभूद्' इत्य् अवदत् । इयमपि 'नाविर्भवेद्' इत्य् अवदत् । उपजृम्भमाण-शब्दान् मा कुरुत- उपजृम्भमाण-शब्दा  उच्चैर्-ध्वनिः । जात्युचितं [[प्रणयवृत्तोच्चवन|प्रणय-वृत्तोच्च-स्वनं]] मा कुरुत । अस्यां पुनःपुनर् विद्धायां सत्याम् एकं तानं योजयित्वा शब्दम् अकुर्वन् । यूयं युष्मत्-पुरुषाश् च - एकेनारब्धं कार्यं सहचरो ऽपि प्रारभ्यावशिष्टम् अपारयत् । मयूर्यः - स्त्री-वधं कर्तुम् एक-जाति-मात्रेणोद्युक्तेन भवितव्यं किम् ? "यूयं न बाधध्वम्" इति वचन-पर्यन्तम् अवलोकयन्तो न खलु वयं तिष्ठामः, सर्व-करणान्य् अप्य् अपहर्तुम् आगता वयं निवर्तामहे किम् ? प्रारब्धं कार्यं समापनीयं खल्व् अस्माभिर् इति तात्पर्ये सति तद् अर्थं [[चेर्त्ताहि|चेत् तर्हि]] तत्र गच्छतेत्य् आह । वाङ्-मनः कर्म चास्माकं तत्रैव मम सर्व-करणानि तत्-पार्श्व गतानि; 'तत्र गत्वैतेषु कूजत्सु स धारणा-शक्त्या ऽऽगत्य मुखं प्रदर्शयेत्' इति मत्वा ऽऽह । तत्र चेद् वचनम् इदं चेष्टितं च कथं भवतः ? इति चेत्, [[शपीरं|शरीरं]] प्राणश् च मध्ये स्थित्वा क्लिश्यति - व्यसन-वासनया, देहः प्राणश् च मध्ये स्थित्वा क्लेशम् अनुभवतः । आकृष्ट-विसृष्ट-शाखावद् वासनैवास्ति । दुःखानुभवः कर्तव्य इत्य् एतावद् अस्ति । बाधाया आश्रयो नास्ति ॥ ४ ॥
 
@@ -100,7 +99,7 @@ But left in the lurch, my body and soul struggle a lot.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कतिपय मयूरों के आवाज में बोलकर मुझे बाधा पहुँचा रहे हो ।
 
@@ -164,5 +163,88 @@ But left in the lurch, my body and soul struggle a lot.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī wonders why the amorous shouts of these merry birds, which could be heard all over, did not stir up her Lord’s emotions, in the same way as she reacted. She admonishes the parrots not to warble any more, in such high pitch and torment her, seeing that their cooings had not evoked the Lord’s response. The parrots would not, however, obey the Nāyakī and persisted in shouting. Apprehending that these birds were bent upon teasing her, the Nāyakī disclosed to them that her triple faculties of speech, thought and action had already fled over to the Lord and that the birds would, therefore, do well to shift their scene of activity to where her Lord was. The parrots could not swallow this statement of the Nāyakī, seeing that she was actually talking to them. The Nāyakī clarified that her body and soul were just tottering at this end and that she didn’t exist, in the real sense.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says to hens “Don’t torment me by making loud noise”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says to \[pea\]hens “Don’t torment me by making loud noise”. krishNa, who has amazing activities, is not appearing yet.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOzhigAL – Oh peahens!  
+kUkkural – Your calling out for each other  
+kEttum – while it is audible even in his abode  
+nam – obedient (to be considered by everyone as “our own”)  
+mAyan – one who engages those who approach him, with his amazing qualities and acts  
+kaNNan – krishNa  
+veLippadAn – he is not coming;  
+num – your  
+sEvalum nIrum – your spouse and yourself together  
+mEl – further  
+kiLai koLLenmin – don’t call out as a group!  
+namakku – for us  
+vAkkum manamum karumamum – speech, mind and body  
+AngadhE – reached him;  
+Akkaiyum – body  
+Aviyum – life  
+andharam ninRu – in between  
+uzhalumE – being tormented.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh peahens! Though your calling out for each other is audible even in his abode, the obedient krishNa who engages those who approach him, with his amazing qualities and acts, is not coming; your spouse and yourself together don’t call out as a group, further! Our speech, mind and body have reached him; the body and the life are being tormented in between. kOzhi – peahen; kiLaiththal – making sound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUkkural kEttum* – Even after hearing the way you make your sound. She is thinking that there is not a single place where this sound cannot reach.
+- *nam kaNNan* – His obedience is as popular as vatayaksha prasidhdhi \[a ghost is present in this banyan tree – imaginary\].
+- *mAyan* – amazing personality; pretending to be truthful during union.
+- *veLippadAn* – He is not arriving, thinking that “she won’t survive \[in my absence\]”; he is said as in SrI bhAgavatham 10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls like the cupid for cupids)! rishi (sage) said “*AvirabhUth*” (appeared) and she is saying “*veLippadAn*” (not appearing).
+- *mEl kiLai koLLEnmin* – High pitch. Don’t make high pitched sound which matches your species and your romantic situation. As she was being engaged, it increased its pitch.
+- *nIrum sEvalum* – When the peahen started, the peacock continued it and completed it.
+- *kOzhigAL* – Should you come as a clan to defeat a woman? kOzhi – mayil – peahen.
+
+parAnguSa nAyaki considers the birds to be saying “Are we going to be bothered about your statement ‘do not torment me’? Would we stop without taking away all of your faculties? We need to complete the task we have taken up” and says “for that, you have to go there”.
+
+- *vAkkum manamum karumamum namakku AngadhE* – All my faculties (mind, speech and body) are with him now, She is saying this thinking “these birds will go there and make sound, which will make it unsustainable for him, and he will arrive”.
+
+When asked “if they are there, how can you speak and act in this manner?” She says
+
+- *Akkaiyum Aviyum andharam ninRu uzhalumE* – Due to the previous sorrows, my body and life are suffering in between \[neither here, nor there\]. Like a horn which was held and released, we only have the impressions. There is something which is needed here to be tormented \[by you\], but the faculties which can be tormented are not here.
+</details>
 </details>
 </details>

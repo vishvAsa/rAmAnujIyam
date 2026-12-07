@@ -1,10 +1,9 @@
 +++
 title = "+०९ करुमाणिक्कमलैमेल्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 आत्म-स्वरूपम् अवबुद्ध्य च शेष-भाव-
 पूर्त्या भजन् वर-तनोर् अथ भावम् एषः ।
@@ -12,7 +11,7 @@ title = "+०९ करुमाणिक्कमलैमेल्"
 याली-गिरा वदति किङ्करता-सु-निष्ठाम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा
 </details>
@@ -37,7 +36,7 @@ title = "+०९ करुमाणिक्कमलैमेल्"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 स्थितम् आत्मस्वरूपम् अवशिष्टगाथाभिर् अनुसन्धाय पूर्वस्मिन् दशके, प्रथमं सार्द्धाभ्यां द्वाभ्यां गाथाभ्याम्, तस्य सौन्दर्यशीलादीन् अनुसन्धाय, तद्-विलक्षणम् अनन्यार्हतया प्रीतो जातः; तेन शेषत्व-रसेन प्रीतः सन् प्रीति-पारवश्येन विनष्ट-स्वस्वभाव एकस्याः स्वामिन्या दशां प्राप्तः स्वदशाम् अन्यापदेशेन भाषमाणः प्रीणीते । "प्रीताव् अन्यापदेश इदं दशकम् एकमेवेति" कुरेश-निर्वाहः । तिरुप्पुलियूर्-दिव्यदेशे स्वामिना सह यादृच्छिकं संश्लेषं प्राप्य विश्लेषं प्राप्तैका स्वामिनी तेनापहृतचित्ता तिष्ठतीति तस्याः प्रकारं प्राणसखी दृष्ट्वा, अस्याः शरीरे अन्यथाभावेन वचस्य् अन्यथाभावेन च "संश्लेषः प्रवृत्तः" इत्य् अजानात्; इदम् एकम् अप्य् अजानन्तः, "पति-संयोग-सुलभं वयो दृष्ट्वाऽथ मे पिता" (रा॰ अ॰ ११८.३४) इत्य् उक्त-प्रकारेण प्राप्तयौवनेत्य् एतद् एवावलम्ब्य पित्रादयः "स्वयम्बराय राजपुत्रा आगच्छन्तु" इति नगरे कल्याणभेरीम् अताडयन्,
 
@@ -48,7 +47,7 @@ title = "+०९ करुमाणिक्कमलैमेल्"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 विगत दशक में साढ़े दो ( २ १/२ ) गाथाओं से आल्वार, भगवान् के दिव्य - मङ्गलविग्रह की शोभा और शील आदि गुणों का अनुसन्धान करके फिर अवशिष्ट गाथाओं से परमात्मा का अनन्यार्ह शेषभूत परिशुद्ध आत्मस्वरूप का अनुसन्धान कर प्रसन्न हुए थे । उस भगव - च्छेष रस के अनुसन्धान से उत्पन्न प्रीति के परवश होकर, आल्वार अपने स्वभ व को खोकर एक विरहिणी नायिका की दशा को प्राप्त करके अपनी अवस्था को सखीवाणी से प्रगट करते हैं । इस ग्रन्थ में यह एक ही विलक्षण दशक है जिसमें विश्लेष रहते हुए भी दुख की बात नहीं आती । प्रीति में अन्यापदेश है । केरल प्रदेश के अन्तर्गत तिरुप्पुलियूर दिव्यदेश में विराजमान सर्वेश्वर के साथ गुप्त - रूप से मिलकर बिछुड़ी हुई शठकोपनायिका, नायक द्वारा चित्त चुरा लिये जाने से विपरीत दशा को प्राप्त कर चुकी हैं। नायिका के आकार-प्रकार व वचनों से उसकी प्रियसखी उस रहस्य को समझ गई; उसको निश्चय हो गया कि - इस नायिका का सर्वेश्वर से मिलन हो चुका है । परन्तु इस रहस्य को न जानने वाले माता-पिता आदि बन्धुवर्ग, कुमारी को यौवनावस्था में प्रवेश करते देखकर इसके विवाह का प्रयत्न करने लगे ।
 
@@ -69,5 +68,46 @@ The background of this decad is, as follows:
 Seeing that Parāṅkuśa Nāyakī (Āḻvār) has come of marriageable age, the parents make known to the folks in the town their intention to get her married to an eligible bachelor. Parāṅkuśa Nāyakī is, however, fiercely steeped in the Supreme Lord. As a matter of fact, she has already had secret contacts with the Lord, enshrined in Kuṭṭanāṭṭu Tiruppuliyūr (Kerala State), of which her parents were not aware. The mate, who enjoys the Nāyakī’s confidence, however, knew about it from the change wrought in the Nāyakī’s person and the manner of her talking, but she was afraid of inviting the wrath of the elders upon herself, in case she publicised the truth about the Nāyakī. At the same time, if the truth was not revealed to the elders, they might go ahead with the unwholesome project of getting the Nāyakī married off locally to some one and embarrass poor Nāyakī who might keep reticent out of shyness. Caught thus, in the horns of a dilemma, the mate hits upon a via-media to tide over the situation. The mate makes it appear that she has just got to know about the Nāyaki’s affair with the Lord at Kuṭṭanāṭṭu. Tiruppuliyūr and points out to the elders that, in view of this development, it would no longer be feasible for them to pursue their former plans. This brings to the fore the Nāyakī’s inalienability from the Lord to whom she stands totally dedicated as the object of His exclusive enjoyment. Thus, the essential nature of the soul, as set out in the last decad, gets crystallised still further in this decad.
 
 It deserves to be noted that, enlightened by the Lord about the soul’s grandeur as His vassal, highly delectable to Him, the Āḻvār is mighty jubilant, to the point of being turned into the feminine state (Nāyakī). The Āḻvār, thus transformed, highlights the current mood of the Nāyakī, her total dedication to the Lord as His exclusive vassal in the esoteric sense, adopting the theme as above. In fact, this is the solitary decad in the entire hymnal, where the Nāyakī gives vent to her joy, indirectly though. In all other decads reflecting the Nāyakī stance, she is in a state of extreme discomfiture due to the immediate non-fulfilment of her particular longing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad,  previously AzhwAr acquired clarity in his mind as in “For sarvESvaran who has qualities such as saundharya (beauty), Seela (simplicity) etc, the pure AthmA is subservient as prakAra (form)” and set out to explain the thadhEka rakshyathva (being protected by bhagavAn only) and thadhEka bhOgyathva (being enjoyed by bhagavAn only) of that AthmA, the servitor and highlighted the following aspects:
+
+1.  the lord’s physical beauty 2.  his beauty with the ornaments he is wearing 3.  his ability to eliminate the unfavourable aspects 4.  his great qualities 5.  his being with unlimited wealth/opulence 6.  his great magnanimity 7.  his great love \[towards his devotees\] 8.  his being the target of worship in all rituals 9.  his being revealed in all sections of vEdham 10. his amazing nature
+
+AzhwAr became immersed in the experience of sarvESvaran who is residing in \[kuttanAttuth\] thiruppuliyUr with these aspects and became blissful which reflected on his form; observing that, the well-wishers of AzhwAr who were in his proximity became inquisitive about the glow in AzhwAr’s form and AzhwAr’s very dear well-wisher explains them the situation; AzhwAr mercifully explains this scenario through the example of parAnguSa nAyaki who naturally united with the thiruppuliyUr nAyanAr (lord of thiruppuliyUr) and as a result had physical changes in her form; a close friend of parAnguSa nAyaki observed that and understood that there has been a union between emperumAn and her; without realising this, her relatives assumed that she has attained the proper age to get married; parAnguSa nAyaki’s friend understands that this is undesirable for parAnguSa nAyaki based on her speech and physical changes, and decides to stop those efforts by her relatives; she tells them “parAnguSa nAyaki is constantly speaking about the qualities and names of thiruppuliyUr nAyanAr; she has some emotional bonding with him; he is – a person with matching beauty, well decorated, a valorous man, with great qualities, very opulent, very magnanimous, very loving, with good conduct, must be an expert in vEdham and an amazing person; hence, as she is having unique bodily features which reveal her union with him, she belongs to him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, in the first two and a half pAsurams, AzhwAr enjoyed emperumAn‘s qualities such as saundharya, Seela etc and in the remaining pAsurams, he enjoyed similarly glorious AthmA which is subservient to emperumAn, and became pleased; being pleased with the taste of servitude, out of great joy, AzhwAr gave up his own nature and assumed a feminine nature, and speaks about his own state through anyApadhESam (the emotions of someone else). (kUrathth)AzhwAn explains “only in this decad, AzhwAr speaks about his joy through anyApadhESam”. A close friend of a pirAtti (parAnguSa nAyaki) who naturally united with thiruppuliyUr emperumAn and separated, observed that the pirAtti’s heart was captured by him, and understood that they both have had a union based on pirAtti’s speech and physical signs; without knowing any of these, as said in SrI rAmAyaNam ayOdhyA kANdam 119.36 “*pathi samyOga sulabham vayO dhrushtvA cha mE pithA*” (sIthAp pirAtti says – janaka, my father, drowned in an ocean of sorrow thinking about me, ready to be married \[and yet not finding the right groom for me\]), simply considering to have attained the proper age for marriage, the pirAtti’s father et al announce her svayamvara to invite interested princes to come and marry her, by beating the drums in the town; she (parAnguSa nAyaki’s friend) heard that and went through the same emotions as bharathAzhwAn did when he heard that “you are the king” and thought “if parAnguSa nAyaki hears this, we will lose her since she is of the nature as said in nAchchiyAr thirumozhi 1.5 ‘*mAnidavarkku enRu pEchchup padil vAzhagillEn*‘ (I will not live if anyone links me with any mortal being); so I should act soon; while doing something to avert the situation, if I said ‘she united with thiruppuliyUr nAyanAr’, that will put the blame on my own lethargy in letting it happen; if I don’t explain that, we will lose her; what shall I do now?” and thought “her relatives will ask ‘there are some differences in her body; what is the reason for them?’; I will work along with them to find out the reason and pretend that I found out during such analysis and avert the situation”; she gave good advice saying “from the looks of her, it seems that she had united with thiruppUliyUr nAyanAr; she is constantly reciting his qualities and activities; you try to avoid your efforts”. They responded “this is not dharma (fair)” and continued “but, the thiruppuliyUr nAyanAr whom you speak about should have matching greatness for her; he should have decoration, valour, qualities, opulence, magnanimity and love; he should have the best conduct; he should have true knowledge in vEdhAntham; does he have all of these?” She said “It is not just limited to what you ask for; he is full in all of these aspects; further, even if he does not have any of these aspects, she has become exclusively subservient to him; you avoid your efforts now” to stop them. This comes under a poetic category known as “*maNavilakku*” (stopping a marriage). In thirumanthram \[in nama:\], ananyArha SEshathvam (exclusive subservience) \[towards emperumAn\] is explained after eliminating ones existence for self and others \[other than emperumAn\]; that is explained here. In the previous decad, ananyArha SEshathvam was explained; in this decad – it is explained that anya SEshathvam (being subservient to others) and svasvAthanthriyam (being independent) are inapt goals. For an unmarried woman, to exist for only one person and in such case not existing for all others, are natural aspects.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

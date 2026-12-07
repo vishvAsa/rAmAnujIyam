@@ -1,7 +1,6 @@
 +++
 title = "०९ तॊळुदु मामलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०३ - ०९</summary>
 
 तॊळुदु मामलर् नीर्शुडर्दूपम्कॊण्डु  
@@ -14,7 +13,7 @@ title = "०९ तॊळुदु मामलर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रणम्य महा-कुसुम-जल-दीप-धूपान् आदाय, वर्धमहीत्य् एतद् अधिकं तस्मात् ।  
 अवद्य-रहितानादि-कीर्ते ! उरग-शयन-शायिन्, आलिंगनोपायं न जानामि तव चरणयोः ॥ ९ ॥
@@ -36,7 +35,7 @@ I do not know how to embrace your feet.
 स्वामिये\! ऎल्ला दोषगळिगू नीनेविरोधि, अन्दरॆ नीनु दोषविल्लदवनु. अनादिया दवनू, ऎल्ला कल्याणगुणगळुळ्ळवनू आदआदिशेषने निन्नहासिगॆ, श्रेष्ठवाद हूमगळन्नू, तीर्थ गळन्नू दीपधूपगळन्नू तन्दु निन्न पूजॆमाडि, सेवॆमाडोण, अदरिन्दलादरू नन्न जीवनम उद्धारवागलि ऎन्दु आसॆ पडुमदु नन्न पालिगॆ कैगॆटुकद बयकॆये. एकॆन्दरॆ, नानु निन्नन्नु आराधिसलू अशक्त, नीनु सर्वेश्वर, नानु अत्यन्त कॆळगिन स्तरदल्लिरुववनु. निन्नन्नु सेरुव बगॆयन्नु नानरिये.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नत्वा सु-पुष्प-जल-दीप-सु-धूप-हस्ता
 एधामहे त्व् इति गिरः प्रचुरास् तवातः ।
@@ -84,7 +83,7 @@ The ritualistic worship with flowers fine, lamp and fragrant fumes.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 एवं सुलभस्य चरणयोर् उपगमन-लाभे ऽपि, आश्रयण आभिमुख्ये सन्तुष्टस्य, तव शीलवत्ताम् अनुसन्धाय, एकाम् अपि प्रवृत्तिं कर्तुं क्षमो न भवामीत्य् आह । अथवा, "अत्र गाथा-त्रयेण[^3_9_3] स्वस्यायोग्यतां वदती" त्य् अपि वदन्ति; तन् नास्ति किल नेत्रयोर् [[रक्ता४द्|रक्ताद्]] अनन्तरम् अस्य । "एतच् छिर एकस्यार्थनया प्राप्तिर् अधिका यथा स्यात् तथा स्थितस्य तस्योपाय-भावं वदती" त्य् अपि केचित् । "एतत् सर्वं न भवति, तस्य सन्निधौ क्रमेण विनियोगः कर्तुं न शक्येत यथा तथा शिथिली-कुर्वतस् तस्य शील-गुणं वदती" त्य् अस्मदीयानां निर्वाहः ।
 
@@ -94,7 +93,7 @@ The ritualistic worship with flowers fine, lamp and fragrant fumes.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 प्रणम्येत्य् आदि — "श्लाघ्यानि पुष्पाद्य् उपकरणान्य् आदाय दास्यं कृत्वोज्जीवयाम[^3_9_1]" इति विचारे कृते, एतद् अधिकं यथा स्यात् तथा किल तव शील-वत्ता वर्तते । "अन्यत् पूर्णाद् अपां [[कुम्भार-|कुम्भाद्"]] (भार॰ उद्योगे सप्ताशीतितमे ऽध्याये १३ श्लोके विदुरवाक्यम्) इत्य् उक्तो विषयः किल । तस्मात् — एवं शीलाधिकत्वात् । "दुराराध" इति दोषं विना, स्वाभाविक-स्वाराधत्व-प्रथा-विशिष्टो भूत्वा तन्-निदानतया श्रीमद्-अनन्त-सूरिणा संश्लेषं कुर्वन् वर्तमान ! । आलिंगनोपायं न जानामि — तव चरणयोर् आलिंगनोपायं न जानामि । बल-हान्या प्रथमम् उपगमनम् एव दुष्करम्, उपगमने ऽपि शीलाधिक्यम् अनुसन्धायैकां प्रवृत्तिं कर्तुं क्षमो न भवामि ॥ ९ ॥
 
@@ -103,7 +102,7 @@ The ritualistic worship with flowers fine, lamp and fragrant fumes.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उनकी सन्निधि में क्रमबद्ध रूप से कैङ्कर्य जिस प्रकार किया न जा सके उस प्रकार शिथिल कर देने वाले सर्वेश्वर के शीलगुण का वर्णन, इस गाथा से किया जा रहा है ।
 
@@ -161,5 +160,83 @@ The ritualistic worship with flowers fine, lamp and fragrant fumes.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord refutes the stand taken by the Āḻvār, in the preceding song, that only Devas can possibly worship the Lord at Tiruvēṅkaṭam, by pointing out to him that even men of this world do go there and worship. But then, the Āḻvār is quick to realise that the Lord’s tender solicitude for His subjects is such that He deems even the simple service of offering flowers and sacramental water and burning incense before Him, much-too-heavy. This, the Āḻvār points out to the Lord and enquires of Him what service he could render unto Him. The Vedic text, ‘Bhūyiṣṭāṃ te namauktiṃ videma’ is interpreted, by some, as “we will utter, in plenty, the word ‘namaḥ’,” meaning that we do not belong to ourselves but exclusively to the Lord. The great Vaiṣṇava preceptors would, however, interpret it, in the light of this particular song, emphasising the Lord’s remarkable tenderness of heart and amazing solicitude for His subjects. Accordingly, the text in question is taken by them to mean: “We will utter the word ‘namaḥ’ which, according to Your extra-liberal standards, is too weighty a submission by us”. The prose order is arranged as “te bhūyiṣṭāṇṭ nama uktiṃ videma”, in order to get at this meaning. In fine, the Āḻvār says that it is well nigh impossible to render any service to the Lord, when one meditates on His remarkable tenderness of heart, which makes Him look upon even the simple offerings like flowers and water and burning incense as part of worship, as imposing a heavy burden on Him. This is indeed very true to His time-honoured fame, as One of easy worshippability.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Even if I surrender unto your divine feet, as said in ‘*anyath pUrNAth apAm kumbAth’,* as you become pleased easily even by the favourable attitude of the one who surrendered, it is difficult to perform any service for you due to your simplicity”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+
+Alternatively – some explain “AzhwAr is speaking about his disqualification in these three pAsurams \[8, 9, 10\]”; but that is not there for AzhwAr after thiruvAimozhi 8.8 “*kaNgaL sivandhu*“. Some others explain “AzhwAr is speaking about the upAya bhAvam (being the means) of emperumAn, where praying to him to attain something, is itself considered superfluous \[he will do even without praying\]”. These are not the focus here. Our AchAryas explain this as “AzhwAr speaking about emperumAn’s Seela guNam (simplicity) which will make one melt in his presence and hence one will not be able to serve him properly”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – praiseworthy  
+malar – flower  
+nIr – water in the form of arghya (offering to wash hands) etc  
+sudar dhUbam – dhIpa (lamp) and dhUpa (incense)  
+koNdu – gathering  
+thozhudhu – to worship  
+ezhudhu – we will set out  
+ennum idhu – this
+
+(due to your ultimate simplicity)  
+migai Adhalin – due to being superfluous  
+pazhudhu – fault (of being difficult to worship)  
+il – not having  
+thol pugazh – having natural, ultimate simplicity
+
+(revealing that)  
+pAmbu – thiruvanthAzhwAn (Adhi SEsha)  
+aNai – having as mattress  
+paLLiyAy – Oh one who is resting, being eternally united with Adhi SEsha!  
+una thALgaL – your divine feet  
+thazhuvum – being united  
+ARu – method  
+aRiyEn – I don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Since it is superfluous to think “we will set out to worship you by gathering praiseworthy flower, water in the form of arghya etc, lamp and incense”, you are not having any fault (of being difficult to worship) but you are having natural, ultimate simplicity; I don’t know the method to unite with your divine feet, Oh one who is resting on thiruvananthAzhwAn (Adhi SEsha) and having him as mattress and being eternally united with him!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thozhudhu …* – When we think “Let us offer praiseworthy flower etc, serve him and seek uplifting”, doesn’t your simplicity make such efforts look superfluous? You are as explained in mahAbhAratham udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” (krishNa does not desire for anything more than a pot filled with water).
+- *Adhalin* – Since you are ultimately simple. Instead of having the fault of “being difficult to worship”, you are having the natural greatness of being easily worshippable. Oh one who is being united with AdhiSEsha due to such simplicity!
+- *thazhuvum ARu aRiyEn* – I don’t know the means to unite with your divine feet. Due to my weakness, it is difficult to reach first; even if I reach, I will be unable to do any service, thinking about your ultimate simplicity.
+</details>
 </details>
 </details>

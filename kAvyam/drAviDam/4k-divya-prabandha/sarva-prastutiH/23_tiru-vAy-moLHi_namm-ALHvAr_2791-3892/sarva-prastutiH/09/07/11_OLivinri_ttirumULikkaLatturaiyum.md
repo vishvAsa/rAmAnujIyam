@@ -1,7 +1,6 @@
 +++
 title = "११ ऒळिविन्रि त्तिरुमूळिक्कळत्तुरैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४९ - ११</summary>
 
 ऒळिविन्रि त्तिरुमूळिक्कळत्तुरैयुम् ऒण् शुडरै  
@@ -14,7 +13,7 @@ title = "११ ऒळिविन्रि त्तिरुमूळिक्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > विच्छेदम् अन्तरा तिरु-मूलिक्कले नित्यं वसद्-उज्ज्वल-तेजः,  
 > विच्छेद-शून्य-सुन्दराव्यक्तोक्ति-शुकालापाया प्रलपितोक्ति-रूपम् ।  
@@ -38,7 +37,7 @@ their sicknesses will go away.
 तिरुमूऴिक्कळवॆम्ब दिव्यदेशदल्लि आऊरिन अन्दक्के मारुहोगि, अल्लि नॆलॆसिरुव स्वामि य, अदन्नु ऒन्दुक्षणवू बिट्टिरलारदन्तॆ, अल्लि ऎन्दॆन्दू वासिसुत्तिरुवनु. अन्त्यवे इल्लद सौन्द र्यवन्नु हॊन्दिद सर्वेश्वरनन्नु कुरितु, अवनन्नुबिट्टु अगलिदरॆ इवळू इल्लवागुवळु ऎम्ब मातन्नु हेळुवन्तह गिणियन्तॆ, सुन्दरवाद मुग्धभाषॆयल्लि हेळुव लक्ष्मीदेवियु आर्तळागि हेळिदमातुगळिन्द, (अवळ स्वभावदल्लि ऒन्दू कॊरतॆयिल्ल) सुन्दरवाद कुरुहूरिन शटगोपनु हाडिद साविरपद्यगळल्लि ईहत्तु पद्यगळन्नु हाडुववरिगॆ, स्वामिय विषयदल्लि उण्टागुव विरह वॆम्ब व्याधियु नाशवागुमदु. आ साविर पद्यगळू केळुववर मनस्सिनिन्द ऎन्दू दूरवागदु. ई हत्तुपद्यगळन्तू ऎन्दॆन्दू भगवन्तन सङ्गवन्नु नम्मॊडनॆ सेरिसिडुवन्थम. आद्दरिन्द इवन्नु पठिसि, नाम ऎन्दू अवनन्नु ध्यानिसुत्तले इरबेकॆन्नुमदु आऴ्वारर आसॆ. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 रम्यत्वाच् छ्री-तुलस्या श्रित-जन-सहितत्वेन पद्माक्षतायाः
@@ -108,13 +107,13 @@ Will the fell malady, the bondage of saṃsāra dispel.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यताम्, विश्लेषस्य निदानं संसार-दुरितम् इदम् एव छित्त्वा दद्याद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 विच्छेदम् अन्तरा तिरुमूलिक्कले नित्यं वसत् - कदापि त्यक्तुम् अविचार्य तत्र ग्रामे नित्यवासं कुर्वन्तम्।
 
@@ -138,7 +137,7 @@ Will the fell malady, the bondage of saṃsāra dispel.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 स्वीयं वियोगिजन हन्तृनिजाभिरूप्यं विस्मृत्य संश्रितजनैर्वस्तस्सहैव । अर्चाहरेः क्वचन तत्प्रतिबोधनाय दूतीचकार विहगानधिसप्तमं सः ॥ ८७ ॥
@@ -153,7 +152,7 @@ Will the fell malady, the bondage of saṃsāra dispel.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में यह बता रहे हैं कि इस दशक का अभ्यास करने वाले सज्जनों के वियोग का कारणभूत सांसारिक पाप को मिटाकर, यह दशक ही वियोग- शून्य देश में प्रवेश करा देगा |
 
@@ -234,5 +233,82 @@ I
 This decad will cut out the bondage of its chanters, the worldly ties, which operate as an impediment to the attainment of God-head. In other words, this decad cures the malady of separation from the Lord and the resultant state of desolation.
 
 The resplendent Lord, in His iconic manifestation in Tirumūḻikkaḷam, is the Doctor who stays on permanently in our midst, determined to cure the malady of ‘saṃsāra’ of the devout seekers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “This decad will eradicate the samsAra dhuritha (difficulties in bondage) which is the equivalent of separation from perumAL, for those who learn/practice it”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ozhivu inRi – to not separate (ever)  
+thirumUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – due to eternally residing  
+oN sudarai – one who is having distinguished radiance  
+ozhivillA – unable to sustain in separation  
+aNi – beautiful  
+mazhalai – gibberish \[childish speech\]  
+kiLi mozhiyAL – one whose speech matches a parrot’s  
+alaRRiya – spoke incoherently due to her sorrow  
+sol – pAsuram  
+vazhu illA – without any shortcoming (in that love)  
+vaN kurugUr – leader of the distinguished AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+vAyndhu uraiththa – spoken after approaching and enjoying (emperumAn‘s qualities)  
+azhivu illA – not leaving the hearts of the enjoyers  
+Ayiraththu ippaththum – this decad among the thousand pAsurams  
+nOy – the disease of samsAra (which is the cause for separation from bhagavAn)  
+aRukkum – will eradicate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, who is the leader of the distinguished AzhwArthirunagari, whose beautiful childish speech matches a parrot’s speech, incoherently spoke these pAsurams without any shortcoming, due to his \[her\] sorrow of being unable to sustain in separation from emperumAn who is eternally residing in thirumUzhikkaLam to not separate from there and is distinguishably radiant due to that. This decad among the thousand pAsurams which are spoken after approaching and enjoying emperumAn’s qualities, which are not leaving the hearts of the enjoyers, will eradicate the disease of samsAra.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ozhivinRith thirumUzhikkaLaththu uRaiyum* – One who eternally resides in this town without ever contemplating to leave.
+- *oN sudar* – This is the radiance acquired due to his presence in this town as said in thirunedundhANdagam 10 ‘*pinnAnAr vaNangum sOdhi thirumUzhikkaLam*‘ (the radiant lord in thirumUzhikkaLam who is worshipped by those who are of later times); the radiance acquired due to the enjoyability in the town and his presence for the sake of those who are of later times.
+- *ozhivillA* – Just as emperumAn cannot sustain without this town , parAnguSa nAyaki cannot sustain without him; she is of the nature to say as said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA nachAhamapi rAghava*” (Oh rAghava! I too will not sustain in separation from you just as sIthA would not).
+- *aNi mazhalaik kiLi mozhiyAL* – One who is having speech which is similar to that of a beautiful, young parrot.
+- *alaRRiya sol* – The words which were spoken incoherently due to her sorrow.
+- *vazhu illA vaN kurugUrch chatakOpan* – AzhwAr who is no less than pirAtti (SrI mahAlakshmi) herself in any aspect.
+- *vAyndhu uraiththa* – approached and spoke; implying that it was spoken with great emotions considering the intimate relationship.
+- *azhivu illA Ayiraththu ippaththu* – This decad which will stay forever in the hearts of those who heard it. For those who heard this decad, it will bring in the emotions every time, as if it is happening in the present.
+- *nOy aRukkumE* – It will eradicate the disease of separation from bhagavAn; one need not unite and separate, and then suffer by falling at the feet of animals/birds; one will enter the abode where there is no separation.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ तीर्मरुन्दिन्रि ऐन्दुनोयडुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५७ - ०५</summary>
 
 तीर्मरुन्दिन्रि ऐन्दुनोयडुम् शॆक्किलिट्टुत्तिरिक्कुम्ऐवरै  
@@ -14,7 +13,7 @@ title = "०५ तीर्मरुन्दिन्रि ऐन्दुन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[परिहारोषधं|परिहारौषधं]] विना [[पंचभिर्व्याधिभिहिंसति|पञ्चभिर् व्याधिभिर् हिंसद्भिः]] तल-यन्त्रे प्रवेश्य बाधमानानि पञ्च, [[पुरोभागपार्श्ववत्तया|पुरोभाग-पार्श्व-वर्तितया]] प्रवेश्य त्यजद्भिस् तुल्यो ऽसि । क औषधम् इतः परं भवेयुर् [[युद्धयमान|युध्यमान]]-चक्रं धृत्वा ऽसुराणां बलवत्-कुलम्, [[मूल- पाश्वेन|मूल-पार्श्वेन]] छिन्नवान् अस्य् आकाश-स्थानां स्वामिन् भोः ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ Who can relieve me of that pain?
 ई पद्यदल्लि आऴ्वाररु अळुत्तले मातन्नु मुन्दुवरिसुत्तारॆ. स्वामिये\! नानु हेगो ऒन्दु समाधानक्कॆ बरोणवॆन्दुकॊळ्ळुवागले अदु साध्यविल्लदन्तॆ विषय सुखगळन्नु नीडुव ऐदु इन्द्रियगळिन्द नन्नन्नु नोयिसि, कैबिट्टरॆ, ननगॆ रक्षकरारु प्रभु?” ऎन्दु केळुत्तारॆ. ऐदु इन्द्रियगळू नीडुमदु शब्ब, स्पर्श, रूप, रस, गन्ध, ऎम्ब अनुभवगळन्नु पञ्चेन्द्रियगळाद किवि, त्वचॆ, कण्णु, नालिगॆ मत्तु मूगु इमगळ तन्मात्रॆगळु आ अनुभवगळु ई अनुभवगळे नम्म शत्रुगळु ऎन्नुत्तारॆ आऴ्वाररु, अम मत्तॆमत्तॆ नम्मन्नु. अदे अनुभवगळु बेकॆम्बन्तॆ माडुम दरिन्द नाम अमगळ वशवागिबिडुत्तेवल्लवे? आद्दरिन्द आऴ्वाररिगॆ आ अनुभवगळे बेड ऎन्दु अनिसिकॆ. “नन्न ऎदिरल्लू पक्कदल्लू आ इन्द्रियगळन्नु शत्रुगळन्तॆ ऒत्तॊत्तागि निल्लिसि, ऎल्लि नोडिदरू अवे काणुवन्तॆ माडि, ऎण्णॆय गाणदन्तिरुव ई शरीरवन्नु सुत्तिसुत्तिद्दीयल्ला\! इदरिन्दले निनगॆ नानु बेडदवनागि ऎन्दु तोरुत्तदॆ” ऎन्नुत्तारॆ. इदक्कॆ स्वामियु हीगॆ उत्तरिसिरबेकु. “आऴ्वाररे\! नीनु निम्म व्याधिगळिगॆ एनादरू औष धियन्नु सेविसबहुदल्लवे? वृथा नन्नन्नेकॆ दूरुत्तीरि”. ऎन्दु अदक्कॆ आऴ्वारर उत्तर. “स्वामी\! शत्रुगळ तलॆयन्नु तरिदु, अवरन्नु गॆल्लुमदरल्लि प्रवीणनाद सुदर्शनचक्रवन्नु धरिसिदवने\! राक्ष सर कुलवन्नु बडसमेत नाशपडिसिदवने\! नीने ई इन्द्रियगळन्नु एनू माडदे कैबिट्ट मेलॆ ननगॆ इन्नारुगति? नन्न रक्षकनीने ऎन्दु इदुवरॆगू नम्बिद्दॆ अष्टेअल्ल. ऎल्ल व्याधिगळिगू औषदवू नीने ऎन्दू नानु दृढवागि तिळिदिद्देनॆ. श्रीविष्णु सहस्रनामदल्लि “निर्वाणं भेषजं भिषक्” ऎन्दल्लवे निन्नन्नु कॊण्डाडिद्दारॆ\! हागे, मरुन्दुऎन्दरॆ औषधवन्नु अर्चतन ऎम्बन्तॆ नपुंसक लिङ्गदल्लि हेळिल्ल ऎम्बुदन्नु गमनिस बेकु इनि मरुन्दागुवार् यार्? इन्नु औषधियागुववरु यारु? ऎन्नुत्तारॆ आऴ्वाररु. पुरष, अदरल्लू परम पुरुषनॊब्बने आ औषध ऎन्नुमदे आऴ्वारर मनद मातु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा माम् अनिवर्तकौषधि तुदत्-पञ्चामये तैल-कृद्-
 यन्त्रे पीडक-पञ्चकञ् च पुरतः पार्श्वे च [[बध्वान्यथा|बद्ध्वान्यथा]] ।
@@ -88,13 +87,13 @@ You are loosening. Who indeed will hereafter my elixir be?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 विषयैर् इन्द्रियैश् च अप्रतिक्रियं बाधित्वा मां त्वं त्यजसि चेद् अन्यो रक्षको ऽस्ति किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 परिहारौषधं विना - अन्यैक-प्रतिक्रिया-सत्त्वे ऽपि सोढुं शक्येत । सर्व-शक्तिना ऽपि निवर्तनम् अशक्यं हि । पञ्चभिर् व्याधिभिर् [[हिसति|हिंसति]] तैल-यन्त्रे प्रवेश्य -- शब्दादि-विषय-रूपैर् व्याधिभिर् इमम् आत्मानं नाशयति शरीर-रूपे तैल-यन्त्रे प्रवेश्य । बाधमानानि पञ्च -- बाधां कुर्वन्ति श्रोत्रादीनि । पुरो-भाग-पार्श्ववत्तया प्रवेश्य - अग्रे पार्श्वयोश् च प्रवेश्य । अभिमन्यु-नामानम् एकं बालं बाधितुम् अतिरथ-महारथाः सर्वे यथा परितः स्थितास् तथा इदम् अपीन्द्रियाणां स्वाधीनं कृत्वा । त्यजद्भिस् तुल्यो ऽसि - इदं च किं मम सु-स्थिरं तिष्ठेत् ? 'एवं वा गच्छेद्' इति यथा स्थातुं न शक्यते तथा त्वद्-विषये कृतं विश्वासं नाशयसि । [[तर्हं|तर्हि -]] अस्मत्-प्रकार एतादृशश् चेत् तवैकं परिहारं मृगयेत्य् उक्तः आह । कः औषधम् इतः परं भवेयुः - मद्-विषये ऽन्यैः [[कार्य|कार्यं]]
 
@@ -107,7 +106,7 @@ You are loosening. Who indeed will hereafter my elixir be?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 - भावार्थ - भगवन् ! विषय और इन्द्रियों के द्वारा अपरिहार्य रूप से पीड़ित कर मुझे आप यदि छोड़ते हैं तब अन्य कोई रक्षक है क्या ? 'यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -176,5 +175,97 @@ You are loosening. Who indeed will hereafter my elixir be?
 \(ii\) If the Lord, who is at once the Drug and the Doctor, gave up the subject, could there be any cure for the malady? How could any one survive without that infallible medicine, the Lord? That is why the text of the song is “*Who* shall be my elixir?” instead of “*What* shall be my life-saving drug?”; the drug being an inanimate substance, is usually referred to in the neuter gender.
 
 \(iii\) The Āḻvār’s address to the Lord as the Chief of the Celestials is meant to stir up the feelings of the Celestials in that glorious setting of unalloyed bliss and draw their attention to his own critical condition down below. This is like unto the wailing of Sītā, during her captivity in Laṅkā.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Will there be any other protector for me if you leave me to become unresponsive by tormenting me with the worldly pleasures and senses?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adal – being set out to fight (to destroy the enemies of devotees)  
+Azhi – thiruvAzhi (divine chakra)  
+Endhi – holding  
+asurar – asuras (demons) who are unfavourable  
+van – very strong  
+kulam – groups  
+marungu vEr – with the roots in sideways  
+aRuththAy – being the one who severed  
+viNNuLAr – for the residents of paramapadham  
+perumAnE – Oh leader who is infinitely enjoyable!
+
+(any other)  
+thIr – pacifier  
+marundhu – remedial medicine  
+inRi – to not have  
+aindhu – five types of  
+nOy – by diseases (subtle elements such as Sabdha (sound), sparSa (touch), rUpa (form), rasa (taste) and gandha (smell))  
+adum – which can finish  
+sekkil – in the mortar of body, which can cause bewilderment  
+ittu – placing  
+thirukkum – bewildering  
+aivarai – five senses  
+nEr – in front of me  
+marungu – in the side  
+udaiththA – to have  
+adaiththu – placing  
+negizhppAn okkinRAy – you are breaking me;  
+ini – now (after you who are the eliminator of hurdles, are nurturing the hurdles)  
+marundhu – medicine  
+AguvAr – be  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh leader who is infinitely enjoyable for the residents of paramapadham, who held the divine chakra which is set out to fight and severed the groups of very strong asuras along with their roots even in sideways! You are breaking me by placing  the five types of diseases \[pleasures derived from Sabdha etc\] which are not having any pacifier which is a remedial medicine, in the mortar of body, which can cause bewilderment, and the bewildering senses in front of me, and in the sides; now, who will be my medicine? Will the sensual pleasures which are the diseases be the medicine? Will I, the sufferer be the medicine? Will the senses which torment me, be the medicine? AzhwAr becomes very anguished thinking “being comparable to nithyasUris to enjoy emperumAn, I am being inflicted with diseases and experiencing the trouble” and highlights it with “O”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIr marundhu inRi* – If there is any other option, one can be pacified; even if sarvaSakthi (emperumAn who is all capable) tries, it is not possible to eliminate \[i.e. the disease is so powerful\].
+- *aindhu nOy adum sekkil ittu* – With the disease of pleasures which are derived from Sabdha (sound) etc, placing in the body which finishes the soul.
+- *thirukkum aivarai* – Senses such as SrOthra (ear), eye, nose, tongue and skin which torment. Placing the soul in the body, showing the pleasures and tormenting with the senses.
+- *nEr marungu udaiththA adaiththu* – Being placed in front and the sides \[fully surrounding\]. Just as many great warriors/charioteers surrounded to attack the child abhimanyu, \[emperumAn\] had the senses under his control.
+- *negizhppAn okkinRAy* – You appear to be diminishing my faith in you while I was thinking “Would this torment remain forever?”, “Would this suffering go on forever?” \[i.e. the senses will naturally torment and this will stop after some time surely\].
+
+emperumAn said “This being my state now, why don’t you seek out for some remedy?”.
+
+- *Ar marundhu ini AguvAr* – Would I seek any other protector? When others and I cannot protect myself, you are there; who will protect when you abandon? \[another explanation\] emperumAn asks “Can you not protect yourself?”; can I not protect myself if I too have divine chakra in my hand? Would we not need a chEthana (sentient being) to become the medicine? \[no other insentient means could remedy my situation\]. As said in mUnRAm thiruvandhAdhi 4 “*marundhum poruLum amudhamum thAnE*” (medicine, that which will bestow the result and nectar are all emperumAn), everything is emperumAn only.
+- *adal Azhi Endhi asurar van kulam vEr marungu aRuththAy* – Oh one who is holding up the divine chakra which is set out to fight, and destroyed the clan of asuras along with their roots! Is that habit \[of tormenting the enemies of devotees\] making you torment me?
+- *viNNuLAr perumAnEyO* – Just as an imprisoned person would feel anguished due to his absence from his family, when his parents and brothers engage in joyful activities, AzhwAr ponders over emperumAn‘s presence along with pirAtti and nithyasUris in paramapadham and calls out to make them his hear his plight. Just as sIthAp pirAtti cried out when she was alone as said in SrI rAmAyaNam sundhara kANdam 28.8 “*hA rAma hA lakshmaNa hA sumithrE*” (Oh rAma! Oh lakshmaNa! Oh sumithra!), AzhwAr is calling out to shake the grand assembly in paramapadham.
+</details>
 </details>
 </details>

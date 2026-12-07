@@ -1,7 +1,6 @@
 +++
 title = "०९ शॊल्लीरॆन्नम्मानै ऎन्नावियाविदनै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५३ - ०९</summary>
 
 सॊल्लीरॆऩ्ऩम्माऩै यॆऩ्ऩावियाविदऩै,  
@@ -33,7 +32,7 @@ and the fragrance of alli flowers:
 नन्न स्वामियन्नु, नन्न आत्मन आत्मनन्नु, मितियिल्लद गुणकीर्तिगळुळ्ळवनन्नु, इन्द्रनीलमणियन्तॆ प्रकाशवुळ्ळवनन्नु, अत्यन्त श्रेष्ठवाद अमृतदन्थवनन्नु, पडॆदुकॊळ्ळुवुदक्कॆ सुलभसाध्यवॆनिसद स्थानवागिरुववनन्नु, तावरॆहूविन परिमळद हागॆ इरुववनन्नु, गण्डु अल्लदवनन्नु, हॆण्णु अल्लदवनन्नु कुरितु हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नील-श्री-मणि-कान्ति-कान्तम् [[अमित आढ्यं|अमितैर् आढ्यं]] गुणैश् शोभनो
 ऽम्भोज-प्रसवाति-सौरभ-युतं मान्यामृतं स्वामिनम् ।
@@ -201,5 +200,98 @@ UMVE
 \(i\) Although the Āḻvār found himself speechless, yet he could not resist the urge to sing the Lord’s praise, in the company of the worldlings. And, therefore, he exhorts them to desist from the worldly affairs, at least for a while, and sing the Lord’s glory along with him.
 
 \(ii\) Being a ‘Puruṣa’ (Male), the Lord is certainly not a female and being a ‘Puruṣottama’ (gem of a male), He is very different from the other males, we know of. That is why it has been said here that He is neither the male nor the female *of the known variety*.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चॊल्लीरॆऩ्ऩम्माऩै ऎऩ्ऩावियावितऩै  
+ऎल्लैयिल् चीरॆऩ् करुमाणिक्कच्चुटरै  
+नल्ल अमुतम् पॆऱऱ्करिय वीटुमाय्  
+अल्लिमलर् विरैयॊत्तु आणल्लऩ् पॆण्णल्लऩे.  
+
+sollIr en ammAnai en AviyAvi tanai ellai il sIr en karumANikkac cuDarai nalla amudam peRaRkariya vIDumAi allimalar virai ottu ANallan peN allanE.
+
+nalla amudam peRaRku ariya vIDumAy alli malar virai ottu AN allan peN allan ellai il sIr en karu mANikkac cuDarai en AviyAvi tannai en ammAnai sollIr – All of you should sing the praise of my Lord who is Supreme Nectar here itself, obtained only through realizing and adopting Him as the only means, is like the fragrance of the lotus flower, [[P74]] very different from all those called men and women, is endowed with infinite auspicious qualities, is enjoyable and shining like the precious blue diamond, and is the Lord of my soul. SvAmi deshikan has described the main guNam sung in this pAsuram as ‘sad-guNa Amoda hR^idyam’ – (Amoda – delight, joy, pleasure; hR^idya – loved.) – He who is extremely likable because of His infinite kalyANa guNa-s and His delightful appearance. shrI UV lists the following guNa-s sung by AzhvAr in this pAsuram: ammAn – svAmittvam, His being the Lord of all; Avi – His act of controlling everything; en karu mANikkac cuDar – His saulabhyam or easy accessibility; ellai il sIr – His unlimited generosity associated with His unlimited wealth. In another dimension, He is a delight to enjoy in all respects cuDar – a delight for the eyes; amudu – a delight for the tongue; virai – a delight for the nose; Avi – a delight for the mind; and sollIr – a delight for the ears.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – As AzhwAr was unable to speak about emperumAn, he completely stopped speaking; subsequently, out of desire (to speak about him), he calls everyone and starts engaging in a conversation with them.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “If you are able to speak about the unsurpassed sweet emperumAn, please do so”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the ninth pAsuram – AzhwAr who withdrew after deciding that he cannot speak about emperumAn, out of utmost desire calls everyone and starts speaking to them.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr will not stop speaking about him saying “I cannot”.  He says to samsAris (worldly people) “Can you all together speak about my lord?” \[Previously AzhwAr said no one can speak about emperumAn; now he is calling out again to see if there is some intelligent ones who may be capable of doing that\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me  
+ammAnai – being the lord  
+en Avi – for my soul  
+Avi thanai – being the soul  
+ellai il – boundless  
+sIr – having qualities such as saukumAryam (beauty) etc  
+en karumANikkach chudarai – one who allowed me to experience his blue emerald like form  
+solleer – speak (if it is possible to do so for all of you together)
+
+when asked, the reason for being unable to speak about him,  
+nalla – being distinct (from worldly nectar)  
+amudham – eternally sweet nectar
+
+even for great yOgis  
+peRaRku – to attain  
+ariya – difficult  
+vIdumAy – the controller of the eternal land (of paramapadham – spiritual realm)  
+alli malar – in water lily flower  
+virai oththu – most enjoyable like the fragrance  
+peN allan – like he is different from women (due to his being a man)  
+AN allan – he is different from all men other than himself (due to his being purushOththama – supreme man)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Do so if you can speak about emperumAn who is my lord, who is the soul of my soul (paramAthmA – in-dwelling super soul), who is having boundless qualities such as beauty etc and who allowed me to experience his blue emerald like form; (when asked, the reason(s) for being unable to speak about him) he is eternally sweet nectar which is distinct from worldly nectar; he is the controller of paramapadham (spiritual realm) which is difficult to attain (even for great yOgis); he is most enjoyable like the fragrance in water lily flower; just as he is different from women (due to his being a man), he is also different from all men other than himself (due to his being purushOththama – supreme man) .
+
+Hence it is to be understood that it is difficult to speak about him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *solleer en ammAnai* – Oh ones who are able to enjoy worldly (lowly) pleasures and explain about that! Can you speak about him?
+- *en ammAnai* – bhagavAn who manifested his divine qualities and activities and thus engaged me in proper servitude towards him.
+- *en Avi Avi thanai* – one who is the antharAthmA (in-dwelling super soul) of my AthmA (soul).
+- *ellai …* – Even if one can understand the limit of the qualities of his divine svarUpam (true nature) \[such as gyAnam, Anandham etc\], one can never understand the limit of the qualities of his divine vigraham (form) \[such as saukumAryam etc\]. Also explained as AzhwAr saying “emperumAn who allowed me to experience his unlimited auspicious qualities of the divine svarUpam (true nature) and  his cool divine blue emerald like beautiful form”.
+- *nalla amudham* – eternal and most enjoyable nectar. Also explained as best among available nectar.
+- *peRaRku ariya vIdumAy* – being the mOksha purushArtham (liberation – the fourth goal desired by AthmAs \[dharma (righteousness), artha (wealth); kAma (enjoyment) and mOksha (liberation) are the four goals desired by AthmA\].
+- *alli malar virai oththu* – For his sweetness, he is comparable to the fragrance of the water lily flower.
+- *AN allan peN allan* – Not like any other man.  Just like he is unlike any other woman, he is also unlike any other man. This indicates that he cannot be compared to any one.
+</details>
 </details>
 </details>

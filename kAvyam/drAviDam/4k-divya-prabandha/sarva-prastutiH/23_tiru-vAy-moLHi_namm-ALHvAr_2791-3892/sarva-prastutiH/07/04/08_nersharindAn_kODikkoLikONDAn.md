@@ -1,7 +1,6 @@
 +++
 title = "०८ नेर्शरिन्दान् कॊडिक्कोळिकॊण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९३ - ०८</summary>
 
 नेर्शरिन्दान् कॊडिक्कोळिकॊण्डान् पिन्नुम्  
@@ -14,7 +13,7 @@ title = "०८ नेर्शरिन्दान् कॊडिक्को
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आभिमुख्याद् भ्रष्टो ध्वजे कुक्कुटवान् पुनश्च, आभिमुख्याद् भ्रष्टो ज्वलद्-अनलो ऽपि पुनश्च । आभिमुख्याद् भ्रष्टस् त्रिनेत्र-मूर्तिः पश्यत पित्रा, प्रधानो भ्रष्टो बाणो दृढ-भुजानां लवन-दिने ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ and were all defeated in the battle.
 ईग आऴ्वाररु स्वामिय शौर्य, पराक्रमगळन्नु ई पद्यदल्लि वर्णिसुत्तारॆ. कृष्णावतार वन्नु नॆनॆयुत्तारॆ. “हिन्दॆ श्रीकृष्णनु तन्न मॊम्मग अनिरुद्धनन्नु अपहरिसिद बाणासुरनॊडनॆ युद्धमाडिद सन्दर्भ बाणनू वीर. आदरॆ असुर. अवनॊडनॆ कादाडुवाग श्रीकृष्णनु अवन दृढवागद तोळुगळन्नु कत्तरिसुत्ता होद. कृष्णन ऎदुरिगॆ बाणासुर निल्ललारदॆ हिन्तॆगिद, शरणागतनाद पञ्चभूतगळल्लि ऒन्दागि, ऎल्लवन्नू सुट्टु भस्म माडुव अग्निदेवनिगू स्वामिय मुन्दॆ निल्ललागदे हिन्दॆ सरिद. कुक्कटध्वज ऎन्दे प्रसिद्धनाद, कोळियन्नु तन्न ध्वजदल्लि धरिसिद सुब्रह्मण्यनू कृष्णनॊडनॆ युद्धमाडलु बयसिदरू अवनन्नु ऎदुरिसलागदॆ हिन्दॆ सरिद. इन्नु मूरुकण्गळुळ्ळ परमशिवनू, शौर्यक्कॆ हॆसरादवनॆन्दु तिळिदिद्दीरल्लवे? अवनू आ सन्दर्भदल्लि तन्नभक्तनाद बाणासुरनन्नु कापाडलु बन्दरू श्रीकृष्णन पराक्रमदॆदुरु निल्ललारदे बदिगॆ सरिदु निन्त. हीगिदॆ, नन्न स्वामिय पराक्रम\!” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आयातः कान्दिशीको ऽभवद् अभिमुखतो नील-कण्ठ-ध्वजो ऽथ
 प्रभ्रष्टो ऽभूज् ज्वलन्न् अप्य् अभिमुखम् अनलो ऽभ्येत्य पश्चात् पुनश् च ।
@@ -85,20 +84,20 @@ The triple-eyed (Rudra) too beat a retreat, in like manner.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 बाण-विजय-वृत्तान्तम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[आभिमुख्याभ्रष्टो|आभिमुख्याद् भ्रष्टो]] ध्वजे कुक्कुटवान् - मयूर-ध्वजो देव-सेनाधिपतिर् अतिबालो युद्ध-मुखे स्थाता सुब्रह्मण्यो ऽपि दर्शन एव भ्रष्टः । पुनश्चेत्य्-आदि - - तदानीम् एकोनपञ्चाशद्-अग्नयश् च महत्या वृद्धया सह ज्वलन्तो ऽग्रे प्रादुर्बभूवुः, ते ऽपि सर्वे पृष्ठं प्रकाशयन्तो गताः । पुनश्चेत्य्-आदि - 'पुत्रो ध्वजं [[बध्वा|बद्ध्वा]] गत्वा दैन्यं प्राप्तवान् इति स्व-ध्वजं विहायागत्य प्रादुर्-बभूव, अनन्तरं नेत्रम् आच्छादयन् धावितुम् आरेभे । तस्मिन्न् आच्छाद्य गच्छति, अयम् त्रिनेत्र-मूर्तिः पश्यतेति (तिरुच्चं॰ विरु॰ ७०) - नेत्रं प्रदर्शयति । सर्वम् अपि क्रियतां देह-[[चिह्न|चिह्नं]] नापह्नोतुं शक्यं किल । 'बाणस्य द्वि-पञ्च-शतानां भुजानां लवन-समये तत्-तद्-व्याकुलत्वम् इति वाचा वक्तुम् अशक्यं व्याकुलत्वं किल तत् । पित्रा - निरुपाधिक-रक्षकेण । प्रधानो भ्रष्टो बाणः - प्रधानो बाणासुरः स्वयम् आगत्य प्रादुर्बभूव, सो ऽपि पृष्ठं प्रदर्श्य धावितुं प्रारभे । स्थित-स्थले स्थित्वा, पृष्ठं प्रादर्शयद् इति वा । हस्ताद् आयुधं त्यक्तवन्तः, विकीर्ण-केशाश् च न हन्तव्याः किल । दृढ-भुजानां लवन-दिने -- स्व-सदृशीम् एकाम् अनुपयुक्तां देवताम् आश्रित्य प्राकारान्तर्वर्तिन इव दृढो ऽतिष्ठत् । पुरुषोत्तम-समाश्रयणं कृत्वा तिष्ठन्त इव, कापालि-स्कन्धानाश्रित्य निर्भरो ऽतिष्ठत् । सर्वेश्वरम् आश्रित्य 'न बिभेति कुतश्चने' (तै॰ आ॰ ६) ति स्थितान् अनुसंहितवान् । [[P85]] दृढ-भुजानां लवन-दिने - 'ऊषा पितृ-हीना मा भूद् इति करांश् चिच्छेद | 'कर-बाधा किलेमम् दृष्टानां पादयोर् अपातयद्' इति तस्य विद्यमानं करं दूरीकृत्य, ऋण-शून्यं कृत्वा विससर्ज । 'यौ तत्-पूजा-करौ करौ' इति 'विचित्रा देह-सम्पत्तिर् ईश्वराय' (विष्णुधर्मे) ति विधानं श्रुत्वापि, सहस्र-भुजैर् अप्य् अप्राप्त-विषये कार्य-स्वीकारात् तांश् छिन्नवान् । तया देवतयाऽऽगत्य, 'वर-प्रदस् त्वम् एवेमं नाशयसि किम् ? त्वम् इमं हनिष्यसि चेन् मम पादौ नन्तुम् अधिकारिणो न स्यु'रिति दन्त-प्रदर्शनाद् विससर्ज । 'कृष्ण कृष्ण महाबाहो ! जाने त्वां पुरुषोत्तमम्' (वि॰ पु॰ ५.३३.४१) = भवन्तं यथावस्थित-प्रकारेणाजानन् बाणान् क्षिपतः स्थितिम् अवलोक्य 'एतावान् एव' इति स्थितो ऽहम् । 'कण्ठे पाश-वेष्टनान्तरं भोः ! अहम् एतद् इति ज्ञातवान् ' इति वदन्त इव । अनेनोक्तं भवति - ईश्वर-व्यतिरिक्ताः सर्वे ऽपि, स्वेषां सत्ता-समये रक्षकत्वाभिमानं कुर्वन्तः, आपद्य् आगतायाम् एतान् अग्रे निधाय स्वम् आदाय गच्छेयुरिति; सर्वावस्थायाम् अपि स्वं विनाश्याप्य् आश्रित-रक्षणं कुर्यात् सर्वेश्वर एव, अत आश्रयणीयः स एव; अन्ये आश्रयणीया न भवन्तीत्य् उक्तम् आसीत् ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में बाणासुर का वृत्तान्त वर्णन कर रहे हैं ।
 
@@ -163,5 +162,132 @@ The triple-eyed (Rudra) too beat a retreat, in like manner.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Kṛṣṇa’s encounter with Vāṇaṉ (Bāṇāsura) and his allies has already been set out, in detail, in the notes under III-10-4. Subrahmaṇya, Son of Śiva, is referred to here as the one with peacock banner. Agni, the fire-god, flaunted all his forty-nine facets, in vain; he had to cut a sorry figure, like his compatriots, before Lord Kṛṣṇā.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr is reminiscing \[krishNa’s\] victory over bANa.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – krishNa who helped anirudhdha \[krishNa’s grandson\]
+
+(with the support of rudhra et al)  
+nEr sari – sided  
+vANan – bANa’s  
+thiN – strong as a result of the boon etc  
+thOL – shoulders  
+koNda – won over  
+aNru – on that day  
+kOzhi – peacock  
+kodi – as flag  
+koNdAn – subrahmaNya, who has  
+nEr sarindhAn – fell down, unable to resist;  
+pinnum – further,  
+eriyum – with rising flame (having the cruelty of rudhra)  
+analOn – agni (fire)  
+nEr sarindhAn – fell down, unable to resist;  
+pinnum – further,  
+mukkaN – having great power due to having three eyes  
+mUrththi – rudhra, the chief among dhEvathAs
+
+(unable to resist)  
+nEr serindhAn – ran away from the battlefield;  
+kaNdIr – see \[it is well known\]!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+On that day when krishNa who helped anirudhdha, won over the strong shoulder’s of bANa who sided \[with rudhra et al\], subrahmaNya, who has peacock flag, fell down, unable to resist; further, agni, with rising flame, fell down, unable to resist; further, rudhra, the chief among dhEvathAs, having great power due to having three eyes, ran away from the battlefield; aren’t these well known?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nEr sarindhAn kodik kOzhi koNdAn* – subrahmaNya who has peacock as his flag, is the commander-in-chief of dhEvas, like a colt (young one of a horse) in the battlefield, lost in the beginning itself.
+- *pinnum …* – At that time, the forty nine agni dhEvathAs appeared with great fervour, only to run away.
+- *pinnum …* – rudhra hiding his flag thinking “our son pridefully showed his flag only to be insulted in the end” arrived there; immediately he lost the battle and was running away, covering his third eye. While he ran, hiding his eye, AzhwAr catches him red-handed by saying “*mukkaN mUrththi kaNdIr*” (see the one with the third eye) and reveals his identity to everyone. Whatever one may do, one cannot hide one’s main bodily identity. This sorrow is beyond words and cannot be even said as “the sorrow inflicted upon me when bANa’s thousand shoulders were severed”. appan – causeless protector.
+- *nEr sari vANan* – Now the chief, bANAsura is coming; he too runs away from the battlefield – says AzhwAr; or AzhwAr is saying “he is turning around from wherever he is standing to look away \[indicating that he has given up fighting\]”. Those who dropped the weapons and those who showed their hair \[i.e. their back, turning away from the battle\] cannot be killed.
+- *thiN thOL koNda anRE* – bANAsura remained firmly as if remaining in a fort, holding on to a dhEvathA (demigod) who is as good as himself. He remained free from fear holding on to rudhra, who has skull attached to his palm \[due to a curse\], similar to those who are surrendered to the supreme lord. He pretended similar to those who remain as said in thaiththirIya upanishath “*na bibEthi kuthaSchana*” (Those who are surrendered to sarvESvaran do not fear anything).
+- *thiN thOL koNda* – Considering “ushA cannot become fatherless”, he just severed bANa’s hands. It is due to his having many hands, he fell at the feet and worshipped any dhEvathA he saw. Due to this, krishNa severed his hands and made him lord-less. While it is ordained that one should use the body and limbs in the service of emperumAn as said in SrIvishNu dharmam “*yau thath pUjA karau karau*” (only those hands which worship emperumAn are called hands) and SrIvishNu dharmam “*vichithrA dhEhasampaththir ISwarAya nivEdhithum …*” (Oh brAhmaNa! To offer oneself and other materials, AthmA previously got connected to the amazing body with hands and legs), he engaged his thousand hands in inapt matters and hence emperumAn severed them. As the dhEvathA (rudhra) himself came begging and prayed to emperumAn “Can you who made me a dhEvathA, invalidate it? If you kill my devotee, no one else will come and surrender unto me”, he let bANa live. SrIvishNu purANam 5.33.41 “*krishNa krishNa mahAbAhO jAnEthvAm purushOththamam*” (krishNa! krishNa! Oh mighty armed! I know you as the best among the men) – \[rudhra says\] without realising your true nature, I just saw your shooting posture and thought that you were just a warrior; like those who say “only after aiming and marking my neck, I realised the true nature”. With this, it is explained – everyone other than ISvara, while they are doing well, they will consider themselves to be the protectors and when they are in danger, they will lead the danger to their devotees and they will escape; it is explained that since in every situation, sarvESvaran will protect his followers by transforming himself, even in dire situations, he is the only one who is fit to be surrendered unto; others are not to be surrendered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr is reminiscing \[krishNa’s\] victory over bANa.
+
+*nEr sarindhAn kodik kOzhi koNdAn pinnum*  
+*nEr sarindhAn eriyum analOn pinnum*  
+*nEr sarindhAn mukkaN mUrththi kaNdIr appan*  
+*nEr sari vANan thiN thOL koNda anRE*
+
+On that day when krishNa who helped anirudhdha, won over the strong shoulders of bANa who sided \[with rudhra et al\], subrahmaNya, who has peacock flag, fell down, unable to resist; further, agni, with rising flame, fell down, unable to resist; further, rudhra, the chief among dhEvathAs, having great power due to having three eyes, ran away from the battlefield; aren’t these well known?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। पाणासुर युत्तम् नडन्द विदत्तै निऩैत्तुप् पार्क्किऱार्।
+
+*नेर् सरिन्दाऩ् कॊडिक् कोऴि कॊण्डाऩ् पिऩ्ऩुम्*  
+*नेर् सरिन्दाऩ् ऎरियुम् अऩलोऩ् पिऩ्ऩुम्*  
+*नेर् सरिन्दाऩ् मुक्कण् मूर्त्ति कण्डीर् अप्पऩ्*  
+*नेर् सरि वाणऩ् तिण् तोळ् कॊण्ड अऩ्ऱे*
+
+तऩ् पेरऩाऩ अनिरुत्तऩुक्कु उदविय कण्णऩ् ऎम्बॆरुमाऩ्, रुत्रऩ् मुदलियवर्गळै नम्बि वन्द पाणऩुडैय तिडमाऩ तोळ्गळै अऱुत्तु वॆऱ्ऱि कॊण्ड अऩ्ऱु , मयिलैक् कॊडियाग उडैय सुप्रह्मण्यऩ् ऎदिरे निऱ्क मुडियामल् साय्न्दुबोऩाऩ्। मेलुम् रुत्रऩो ऎऩ्ऱु प्रमिक्कुम्बडियाऩ क्रौर्यत्तैयुडैय अक्ऩियुम् ऎदिर् निल्लामल् सरिन्दाऩ्। मेलुम् मूऩ्ऱु कण्गळै उडैयवऩागैयाले सक्ति मिगुन्दवऩाऩ रुत्रऩुम् पुऱमुदुगिट्टुप् पोऩाऩ्। इदै नीङ्गळ् ऎल्लोरुम् पार्त्तीर्गळे!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 8:  
+आळ्वाररु कृष्णनु बाणन मेलॆ विजय साधिसिद्दन्नु मॆलुकु हाकुत्तारॆ.  
+***नेर् शरिन्दान् कॊडिक्कोऴिकॊण्डान् , पिन्नुम्  
+नेर् शरिन्दान् ऎरियुम् अनलोन्, पिन्नुम्  
+नेर् शरिन्दान् मुक्कण् मूर्त्ति कण्डीर् ,अप्पन्  
+नेर् शरि वाणन् तिण् तोळ् कॊण्डवन्‍ऱे ॥***  
+आ दिन कृष्णनु अनिरुद्धनिगॆ सहाय माडलु , बाणन मेलॆ विजय साधिसिदनु. बाणन सहायक्कॆ रुद्ररु, सुब्रह्मण्य मुंतादवरु इद्दरु. नविलिन ध्वजवन्नु हॊंदिरुव सुब्रह्मण्यरु युद्ध माडलारदॆ बिद्दरु. अग्नियु तन्न एरुत्तिरुव ज्वालॆय जॊतॆगे कृष्णनन्नु तडॆयलारदे बिद्दनु, तन्न मूरु कण्णुगळिंद अत्यंत शक्तिवंतराद देवतॆगळिगे मुख्यनाद रुद्ररु युद्ध भूमियिंद ओडिहोदरु. ई कथॆगळॆल्ला प्रसिद्धवागिरुवुदल्लवे ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** बाणासुरुनिपै कृष्णुनि विजयान्नि आळ्वारु गुर्तुचेसुकुंटुन्नारु.
+
+नेर्‌ शरिंदान्‌ कॊडि क्कोळि कॊंडान् पिन्नुं  
+नेर्‌ शरिंदान्‌  ऎरियुमनलोन् पिन्नुं  
+नेर्‌ शरिंदान्‌ मुक्कण्‌ मूर्ति कंडीर्‌  अप्पन्‌  
+नेर्शरि वाणन्‌  तिंतोळ्‌ कॊंड अन्ऱे
+
+रुद्रुडु मॊदलगु अन्यदेवतल सहकारमुतो बलमैन भुजालतो उन्न बाणासुरुनि तो जरिगिन युद्दमुलो श्री कृष्णुडि सहकारमुतो अनिरुद्दुडु विजयान्नि पॊंदाडु; आ रोजुन, नॆमलि ध्वजमुतो उन्न सुब्रमण्युडु प्रतिद्वंदिनि अड्दुकोलेक किंद पडिपोयाडु; ऎत्तैन ज्वाललतो कूडा अग्निदेवुडु प्रतिघटिंचलेक किंद पडिपोयाडु; देवतललो अति प्रमुखुडु त्रिनेत्रुडैन रुद्रुडु युद्धभूमि नुंडि पारिपोयाडु; इवन्नी मनकि बागा तॆलिसिनवे कदा?
+</details>
 </details>
 </details>

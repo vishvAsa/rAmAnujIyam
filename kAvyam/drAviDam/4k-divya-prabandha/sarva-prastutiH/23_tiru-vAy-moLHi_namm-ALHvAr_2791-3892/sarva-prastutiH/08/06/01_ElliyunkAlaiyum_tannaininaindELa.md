@@ -1,7 +1,6 @@
 +++
 title = "०१ ऎल्लियुङ्कालैयुम् तन्नैनिनैन्दॆळ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१८ - ०१</summary>
 
 ऎल्लियुङ्कालैयुम् तन्नैनिनैन्दॆळ  
@@ -14,7 +13,7 @@ title = "०१ ऎल्लियुङ्कालैयुम् तन्न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नक्तं-दिवं स्वं स्मृत्वा वर्द्धितुम्, समीचीन-कृपा अस्मभ्यम् एव दत्त्वा कृपां कुर्वतः । दल-सुन्दर-शीतल-सुन्दर-तुलसीक-शिरसः पितुर् ग्रामः, सम्पत्-समृद्धाभिवृद्धि-स्थानं तिरुक्कडित्तानम् एव ॥ १ ॥
 </details>
@@ -34,7 +33,7 @@ is the god of Thirukaḍithanam where good devotees live.
 कडित्तानम् ऎम्ब दिव्यदेशम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नक्तन्-दिवं स्व-स्मृति-जाभिवृद्ध्यै
 श्लाघ्यां दयां मे ददतो दयाब्धेः ।
@@ -89,13 +88,13 @@ And making us meditate on Him always [day and night].
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 मदार्ति-निवर्तकः सर्वेश्वर एव तस्य ग्रामः तिरुक्कडित्तानम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[P288]]
 नक्तं-दिवम् इत्य्-आदि -- दिवा-रात्र-विभागं विना सर्वस्मिन् काले उपकारकं स्वम् अनुसन्धाय यथोज्जीवेयम् तथा । समीचीन-कृपाः - मम दोषं वा, स्वस्य सार्वज्ञं वा ऽनवलोक्य, स्वफलतया कृताः कृपाः । माया-नटे[^6_4_1] ऽवसादे सति कृपां कृतवान् इति न तिष्ठति । अस्मभ्यम् एव दत्त्वा कृपां कुर्वतः - "बहूनां दासानामग्रे कृपां कृतवते[^6_4_2]" इत्य् उक्त-प्रकारेण नित्यसूरयो ऽपि स्वेन प्राप्तं फलं न प्राप्ता इत्य् अनुसन्धाय तिष्ठति । दल-सुन्दर-शीतल-सुन्दर-तुलसीक-शिरसः - पूर्व-दशके - "निबिड-स्पृहणीयधामशीतल-तुलसीपरिमलवन्माल-स्वामिन्न्" इत्य् एतद्-अभिलषित-प्रकारेण प्रादर्शयत् । पितुर् ग्रामः - एवमुपकारकस्य वर्तनाद् अस्माकं प्राप्यभूमिः तिरुक्कडित्तानम् इत्य् आह । सम्पत्-समृद्धाभिवृद्धि-स्थानम् - मायानटो नक्तं-दिवं च यथा न स्याताम्, तथा ऽनुभवेन कालं क्षिपन्तः । "लक्ष्मणो लक्ष्मिसम्पन्नः[^6_4_3]" इत्य् उक्त-प्रकारेण यावन्तः केचन । नक्तं-दिवम् इत्य्-आदि - पितुर् ग्राम इति वा सम्पत्-समृद्धाभिवृद्धि-स्थानम् - ग्रामः तिरुक्कडित्तानम् इति वा; दल-सुन्दर-शीतल-सुन्दर-तुलसीक-शिराः पिता समीचीन-कृपा अस्मभ्यम् एव दत्त्वा कृपां कुर्याद् इति वा ॥ १ ॥
@@ -107,7 +106,7 @@ And making us meditate on Him always [day and night].
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे क्लेश को मिटाने वाले सर्वेश्वर ही हैं; तथा उनका निवास ग्राम 'तिरुक्कडि - त्तान' हैं; यह विषय, प्रथम गाथा से वर्णन किया जा रहा है ।
 
@@ -166,5 +165,90 @@ And making us meditate on Him always [day and night].
 \(i\) The Āḻvār is indeed overwhelmed by the Lord’s spontaneous grace. Well, he doesn’t take it on a *quid-pro-quo* basis, that is, he does not look at this influx of the Lord’s extra-ordinary grace, making him meditate on Him day and night, as compensation for the grief he experienced in the last decad, but as one shed on him for the Lord’s own pleasure and exultation, at His sweet will. What more? The Āḻvār feels that the Lord has not shed on any one else, not even the ‘Nityas’ in Heaven, grace of this magnitude. It is indeed most gratifying to the Āḻvār that the Lord presents Himself in Tirukkaṭittāṉam, wearing the tulaci garland, pretty and fragrant, as longed for by him in the third song of the last decad.
 
 \(ii\) *Rich devotees*: The text of the song, as in the original refers to this pilgrim centre, as one inhabited by rich persons. The richness, alluded to here, is, however, not of the material kind but the ‘*Kaiṅkarya Śrī*’ like that of Lakṣmaṇa who served Lord Rāma in all possible ways and was thus extremely rich in divine service. Real affluence lies in eternal service to the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “sarvESvara (lord of all) is the one who would mercifully eliminate my sufferings; his abode is thirukkadiththAnam”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “The abode of sarvaSEshi (lord of all) who has come to do unsurpassed favours, is thirukkadiththAnam”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+elliyum kAlaiyum – without any distinction between night and day  
+thannai – him (who is the benefactor)  
+ninaindhu – remembering  
+ezha – to be uplifted
+
+(due to being nirhEthuka (unconditional))  
+nalla – distinguished  
+aruLgaL – unconditional mercies (for arrival in close proximity, entering in the heart, eliminating hurdles, giving experience etc)
+
+(as said in “*thArEn piRarkku un aruL ennidai vaiththAy*“)  
+namakkE – exclusively for us  
+thandhu – granting
+
+(further, continuously)  
+aruL – mercy  
+seyvAn – bestow
+
+(as AzhwAr desired in “*dhAmath thaN thuzhAyk kadi sEr kaNNip perumAn*“)  
+alli – having flowers  
+am – attractive  
+thaNNam – cool  
+thuzhAy – being decorated with thiruththuzhAy (thuLasi) garland  
+mudi – having divine crown  
+appan – lord, the benefactor’s  
+Ur – (distinguished) abode  
+selvargaL – bhAgavathas (who have the wealth of kainkaryam to bhagavAn)  
+vAzhum – (due to continuous experience, joyfully) living  
+thirukkadiththAnam – thirukkadiththAnam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn exclusively grants us his unconditional mercies to uplift me by making me remember him without any distinction between night and day and further bestows his mercy; the abode of such lord, the benefactor who has divine crown decorated with attractive, cool thiruththuzhAy garland with flowers, is thirukkadiththAnam where bhAgavathas are living.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *elliyum kAlaiyum* – To be uplifted always thinking without any distinction between night and day about emperumAn, who is the benefactor.
+- *nalla aruLgaL* – The mercy which was granted by emperumAn for his own sake, without seeing my faults and his omniscience. AzhwAr is not just thinking that emperumAn is granting this mercy to eliminate the suffering he went through in the previous decad “*mAyakkUththA”*.
+- *namakkE thandhu aruL seyvAn* – AzhwAr thinks that even nithyasUris have not received such benediction from emperumAn as said in thiruvAimozhi 7.10.5 “*palar adiyAr munbaruLiya*” (granting his grace in the presence of many servitors).
+- *alli am thaNNam thuzhAy mudi* – emperumAn manifested the form which was desired by AzhwAr in the previous decad as in thiruvAimozhi 8.5.3 “*moy pUndhAmath thaN thuzhAy* *kadi sEr kaNNip perumAnE!*” (Oh emperumAn who is greatest of all, being the lord with the divine crown which is well fitting your head, who is wearing distinguished, dense, attractive, radiant, cool, very fragrant thiruththuzhAy garland!).
+- *Ur* – Since such benefactor is residing there, AzhwAr is saying that thirukkadiththAnam is the ultimate destination for us.
+- *selvargaL vAzhum* – Those who constantly enjoy bhagavAn unlike AzhwAr who had “mAyakkUththA” (suffering in separation) and “*elliyum kAlaiyum*” (joy in union); as said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of kainkaryam), these are the ones who have the wealth of kainkaryam.
+- *elliyum …* – this is the abode of appan (benefactor); thirukkadiththAnam is the abode of those who have the wealth of kainkaryam; the benefactor who is wearing a crown decorated with cool, attractive thuLasi, will grant us distinguished mercies and shower his grace upon us.
+</details>
 </details>
 </details>

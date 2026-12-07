@@ -1,7 +1,6 @@
 +++
 title = "०९ यानुम्नीदानेयावदोमॆय्ये अरुनरगवैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७१ - ०९</summary>
 
 यानुम्नीदानेयावदोमॆय्ये अरुनरगवैयुम् नीयानाल्  
@@ -14,7 +13,7 @@ title = "०९ यानुम्नीदानेयावदोमॆय्�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अहम् अपि त्वम् एव भवामीति सत्यम् एव दुस्सह-नरकश् च [[त्ववेवं|त्वय्येवम्]] सति, आकाशे ऽतिशयितस्य आनन्दस्य प्राप्तौ किम् अन्य-नरक-प्राप्तौ किम् एवम् अपि । अहम् अपि त्वम् इति प्रतिविशद-ज्ञानं सम्यग् बिभेमि नरकस्य मया प्राप्तेः, आकाशे ऽतिशयितानन्दं प्राप्य वैलक्षण्येनोपविष्टो ऽस्य् अनुगृहाण तव चरणौ मम [[॥ ६ ॥|॥ ९ ॥]]
 </details>
@@ -37,7 +36,7 @@ Give me the grace of reaching your feet.
 नानू नीनेयागिरुमदु अन्दरॆ शेषियाद निन्न भागवे आद शेषनागिरुमदु सत्यवे. हीगॆन्दु शास्त्रगळु, वेदगळु हेळुत्तवॆ. हागॆये ई संसारदल्लिरुव ऎल्ल वस्तुगळू निनगॆ वश्य वे. हीगिरुवाग नीनिरुव वैकुण्ठक्कू, ई संसारवॆम्ब प्रकृतिगू एनु व्यत्यास? ऒन्दुवेळॆ आ परमपदक्के होगि परमानन्दवन्नु हॊन्दिदरो, ईग ई संसारदल्लिल्लद एनु अतिशयवाद व्यत्यासउण्टु? सुखक्कॆ विरोधियाद ई कृतकवाद संसारदल्लि नानु निन्न शेष ऎन्दु अनु सन्धान माडुत्तिद्दरॆ, अदु सुखवॆन्दे तोरुत्तदॆ. आद्दरिन्दले वैकुण्ठक्कू, ई संसारक्कू नानु एनूव्यत्यासवन्ने काणुत्तिल्ल. अल्लिन सन्तोषम बेड. इल्लिन दुःखवूबेड. ई संसारद दुःखक्कॆ नानु भयपडुमदिल्ल. निनगे नानु दासनॆम्बुदन्नु मरॆताग मात्र नानु संसारक्कॆ अञ्जुत्तेनॆ. इवरु चेतनरु, इम वस्तुगळु ऎम्बभेदविरुव संसारवन्नु नोडि, नानु अञ्जु त्तेनॆ. आदरॆ, ऎल्लवू ऒन्दे विधवागिरुव वैकुण्ठवन्नु हॊन्दलु नानु आसॆपडुत्तेनॆ. अल्लिरुव नित्यसूरिगळु, मुक्तरु ऎम्बुवरल्लि यामदे भेदविल्ल अल्लवे? अन्था परमपददल्लि निरन्तरवागि निन्न सेवॆयन्नु माडलु आसॆपडुत्तेनॆ. हे\! ऎल्लरिगू शेषियागि, (ऒडॆयनागि) वैकुण्ठदल्लि विरा जमाननागिरुववने\! निन्न अडिदावरॆगळल्लि नन्नन्नु सेरिसिकॊळ्ळुव कृपॆ माडु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सत्यं खल्व् अस्य् अहं त्वं त्व् इति यदि नरक-स्थानि च त्वं भवेस् सं-
 प्राप्ते किं श्लाघनीये परम-पद-सुखे नारके ऽन्यत्र वा किम् ? ।
@@ -88,13 +87,13 @@ To bless me that I do your lovely feet attain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 'सकल-पदार्थास् त्वद्-अधीनाः' इत्य् अनेन ज्ञानेन सह स्थिति-दशायां संसार-परम-पदयोर् विशेषो नास्ति, तथाप्य् अस्य ज्ञानस्य विरोधिनि संसारे स्थितेर् बिभेमि, अस्यानुकूलं परम-पदं मां प्रापयेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 अहम् अपि त्वम् एव भवामीति सत्यम् एव - अहं 'त्वम्' इति शब्दे यथा ऽन्तर्-भवेयं तथा तव [[प्रकार:,|प्रकारः,]] ब्रह्म-शब्द-वाच्यो भवामीत्य् अयम् अर्थस् तु, सत्य एव । 'आत्मेत्य् एव तु गृह्णीयात्' (ब्र॰ सू॰ ४.१.३; वाक्यकारवचनम्), 'अहं मनुर् अभवं सूर्यश् चे' (ऋक् सं॰ ४.२६.१; बृ॰ ३.४.१०) ति किल मुक्तानां[^1_9_3] व्यवहारः । सत्यम् एव - - तत्र न संशयः । दुस्सह-नरकश् च त्वम् - मया सोढुम् अशक्यः पादम् अनाकृष्य स्थातुम् अशक्यः संसारश् च त्वद्-अधीनः । अहं यथा त्वद्-अधीनस् तथा सकल-पदार्थाश् च त्वद्-अधीनाः - इदानीमस्योक्तिः, त्वदिच्छा-समये निवारयितुं समर्थस् त्वम् इति ज्ञापनार्था । एवम् अहं [[मन|मम]] विरोधी संसारश् च तव प्रकारः । एवं सति — अर्थत्वम् इदं चेत् । आकाशे ऽतिशयितस्यानन्दस्य प्राप्तौ किम् - शेषत्व-ज्ञानेन सह श्री-वैकुण्ठे प्रविश्य निरतिशयानन्द-प्राप्तौ किम् ? अन्य-नरक-प्राप्तौ किम् - सुखस्य शेषत्व-ज्ञानस्य च प्रतिकोटौ संसारे स्थितौ किम् । एवम् अपि -- [[स्ववान्|स्वामी]] यत्र निदधाति तत्र स्थातव्यम् इत्य् एकस्यार्थस्य सद्भावे ऽपि । एवम् अपि -- एतस्यार्थस्यैवं प्रकारत्वे ऽपि । [ [[अयमपि|अहम् अपि]] त्वम् इति प्रति-विशद-ज्ञानं सम्यग् बिभेमि नरकस्य मया प्राप्तेः[^1_9_4] ] अहम् अपि त्वम् इति प्रति-विशद-ज्ञान-मयम् अयं संसारस् त्वद्-बहिर्भूत इत्याकारेण विना, सकल-पदार्थानां तवात्यन्त-परतन्त्रत्वात् 'अहं तवात्यन्त-शेष-भूत' इति विशद-ज्ञाने जाते जाते । सम्यग् बिभेमि नरकस्य मया प्राप्तेः - शेषत्व-ज्ञानोत्पत्त्यनन्तरं शेष-वस्तु शेषिणा क्रियमाणं पश्येत् तस्य सीमायां [[तिष्ठेदेता- वदेव|तिष्ठेद् एतावद् एव]] हि, अस्मान् निर्बध्नीयात् कथम् ? इति किल भवतो ऽनुसन्धानम्; तवेदम् अनुसन्धानं चेद् अपि । अत्र संसारे [[स्थिते रहमत्यन्तं|स्थिते ऽहम् अत्यन्तं]] बिभेमि, शेषत्व-प्रतिपत्ति-विरोधित्वात् । त्वं विभेषि चेन् मया [[कर्त्यव्यमस्ति|कर्तव्यम् अस्ति]] किम् ? । आकाशे ऽतिशयितानन्दं प्राप्य वैलक्षण्येनोपविष्टो ऽसीत्य्-आदि -- इदम् एव न भवति, नित्य-विभूतौ निरतिशयानन्द-युक्तः सन् त्वच्-छेषित्व-व्यावृत्ति-प्रकाशं
 
@@ -108,7 +107,7 @@ To bless me that I do your lovely feet attain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'प्रभो ! समस्त पदार्थ आपके अधीन हैं', ऐसे ज्ञान के सहित रहने की अवस्था में, संसार और परमपद में कोई अन्तर नहीं है, फिर भी इस ज्ञान के विरोधी संसार में मैं भयभीत रहता हूं; अतः इस ज्ञान के अनुकूल स्थान श्रीवैकुण्ठ में मुझे पहुँचाने की कृपा कीजिये; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,115 @@ To bless me that I do your lovely feet attain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 To those gifted with the vision of the Lord’s Universal Form (Viśvarūpa), like Prahlāda and Nammāḻvār, it should indeed be possible to perceive the presence of the Lord everywhere, looking upon Hell and Heaven alike, with perfect mental equanimity. The doubt, therefore, arises why the Āḻvār abhors existence over here and aspires for his ascent to Heaven, exhibiting a distinct predilection for the latter. This song clears up the position in this regard. It is the corroding, rather, the corrupting influence of life in the midst of the worldlings with its potential risk of seriously interfering with his essential nature, as the exclusive vassal of the Lord solely dependent on Him, that scares the Āḻvār and frightens him to such an extent. No wonder, therefore that he longs for his quick ascent to Heaven where the Lord can be served and enjoyed in that transcendent setting, without break and fear of contamination of any sort.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Since every entity is subservient to you, though there is no difference being with this knowledge in this samsAram (material realm) or thirunAdu (paramapadham – spiritual realm), I am scared to remain in samsAram which is a hurdle for this knowledge of subservience (towards you); hence, you should take me to thirunAdu, which is favourable for such knowledge”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAnum – I too (indicated as self)  
+nIdhAnE – remain as you (as I am your prakAram (attribute));
+
+(in this manner, as said in “*ahamvai thavamasi bhagavO dhEvathE*“)  
+Avadhu – this principle
+
+(as it is well known through authentic scriptures)  
+meyyE – is the ultimate truth;  
+aru – insurmountable  
+naragu avaiyum – the entities in this greatly sorrowful samsAram
+
+(as per “*sarvam kalvidham brahma*“)  
+nI – your attributes;  
+AnAl – this being the case  
+vAn – in paramapadham (which matches the state of AthmA, the servitor for you who are distinguished)  
+uyar – great  
+inbam – bliss  
+eydhil en – what if we get it?  
+maRRai – (due to being inferior, nurturing independence and filled with sorrow) contrasting that \[i.e. bliss in paramapadham\]  
+naragamE – this naraka (hell) of samsAram (material realm)  
+eydhil – if we get  
+en – so what?  
+eninum – though this principle is prevalent in the world  
+yAnum – I (who am distinguished, being identified by gyAna (knowledge) and Anandha (bliss))  
+nIdhAnAy – being you since it \[the self\] is an attribute for you (who are the opposite to all defects and the abode of all auspicious qualities)  
+theLidhoRum – when realised  
+naragam – this hellish samsAram  
+nAn – I  
+adaidhal – reaching \[remaining\]
+
+(like placing the SrI kausthuba jewel (which is seen on emperumAn‘s chest and is the principle which relates to jIvAthmA) in mud)  
+nanRum – very  
+anjuvan – scared;  
+vAn – in paramapadham (which is indicated by the word “*paramavyOma*” (supreme sky))  
+uyar – great (beyond speech and mind)  
+inbam – bliss  
+manni – having
+
+(eternally)  
+vIRu – manifesting your distinguished nature of being the lord of all  
+irundhAy – oh one who is mercifully seated!
+
+(enjoyed and served by those who are in this realm)  
+nin – your  
+thALgaLai – divine feet  
+enakku – for me  
+aruLu – mercifully give.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This principle “I too remain as you” is the ultimate truth; the entities in this insurmountable, greatly sorrowful samsAram are your attributes; this being the case, though the principle “so what if I remain in paramapadham with great bliss or I remain in this hellish samsAram, which contrasts paramapadham?”  is prevalent in the world, whenever I realised that I am you because of being your attribute, I feel very scared to remain in this hellish samsAram. Oh one who is mercifully seated in paramapadham manifesting your distinguished nature of being the lord of all, having great bliss! Mercifully give your divine feet to me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAnum nIdhAnE AvadhO meyyE* – I am your attribute to be considered as implied by the word “You”, this meaning of I being indicated by the word “brahma” is truth. mukthAthmAs always recite as said in bruhadhAraNyaka upanishath “*AthmathyEvathu gruhNIyAth*” (one should meditate on paramAthmA considering him as self).
+- *meyyE* – There is no doubt in it.
+- *aru naragu avaiyum nI* – This samsAram which is unbearable for me and cannot resist leaving it, is also at your disposal. AzhwAr is saying this now to indicate “You cannot eliminate this samsAram for me when you please \[you have to do it now\]”. Hence, this samsAram, which is a hurdle for me, and I are your attributes.
+- *AnAl* – as this is the general principle.
+- *vAn uyar inbam eydhil en* – So what if we attain perfect bliss after reaching paramapadham with knowledge of servitude?
+- *maRRai naragamE eydhil en* – So what if we remain in samsAram which is contrary to bliss and knowledge of servitude? There is a principle that one should remain where the owner places him/her.
+- *eninum* – Though this principle is there.
+- *nAnum nIdhAnAyth theLidhoRum* – Instead of thinking that this samsAram is outside your desire, as I get the clarity of “I am your confidential servitor”.
+- *nanRum anjuvan naragam nAn adaidhal* – Your highness thinks “As you have acquired knowledge of servitude, should the servitor not see what the master desires and remain as per his limits? Can the servitor force me?” Though you are thinking like this, I am very scared about existence is this samsAram since this samsAram is contrary to one’s faith in servitude.
+
+emperumAn asks “Can I do anything just because you are scared?” AzhwAr says
+
+- *vAn uyar inbam manni vIRRirundhAy …* – Instead of being here \[in this samsAram\], you have a particular presence in nithyavibhUthi (paramapadham) where you remain perfectly blissful, manifesting your supremacy; you should invite me there and grant me distinguished interactions with you.
+</details>
 </details>
 </details>

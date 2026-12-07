@@ -1,7 +1,6 @@
 +++
 title = "११ अळवियन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३४ - ११</summary>
 
 अळवियऩ्ऱ एऴुलगत् तवर्बॆरुमाऩ् कण्णऩै  
@@ -35,7 +34,7 @@ and joining the gods:
 अळतॆगॆ मीरिदवनू, एळुलोकगळवर ऒडॆयनू आद श्रीकृष्णपरमात्मनन्नु कुरितु, समृद्धवाद गद्दॆ बयलुगळिन्द सुत्तुवरिदिरुव सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु प्रेमपूर्णवागि \(अत्यादरदिन्द\) हेळिद अन्तादि काव्यद कट्टुपाडिनिन्द शोभिसुव ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळ मधुरवाद मातुगळिन्द परमपददल्लि उत्कृष्टवाद महदैश्वर्यवन्ने पडॆदुकॊळ्ळलु साध्यवागुवुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निस्सीम-श्री-सकल-भुवन-स्थायि-सर्वेश-कृष्णं  
 सत्-केदारावृत-सु-कुरुकाधीट्-शठार्य्-आप्ततोक्ते ।  
@@ -45,12 +44,10 @@ and joining the gods:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-उत्तुङ्गामितसप्तलोकसरणेर्नाथं च कृष्णं हरिं दिव्यज्ञानबलाद्भजन् हि कुरुका पुर्याश्शठारिः प्रभुः । साहस्रं व्यतनोच्च वृत्तरचनैरन्तादिपद्यावलीं तत्रेदं दशकं तु भक्तपठितं दिव्यं पदं प्रापयेत् ॥  
-(१) पूवै - - पक्षिविशेष ।  
-१३  
-१४  
-सहस्रगाथारलविली |  
-प्रथमशतके
+उत्तुङ्गामित-सप्त-लोक-सरणेर् नाथं च कृष्णं हरिं  
+दिव्य-ज्ञान-[[बलादौर्ज|बलाद् भजन्]] हि कुरुका-पुर्याश् शठारिः प्रभुः ।  
+साहस्रं व्यतनोच् च वृत्त-[[रचनैनादिपद्यावळीं|रचनैर् अन्तादि-पद्यावळीम्]]  
+[[तदं|तत्रेदं]] दशकं तु भक्त-पठितं दिव्यं पदं [[प्राशयेत्|प्रापयेत्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -253,7 +250,7 @@ Will attain the Supreme bliss of service in Heaven.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:11. The attainment of paramapada is the phala of reciting this decade**
 
@@ -392,25 +389,14 @@ The Saint Maṇavāḷamāmuni, by learning this decade thoroughly and praised t
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र अळवु ऎल्लॆयन्नु, इयस्थ मीरिद, ए उलकत्तवर्-सप्त लोकगळॊळगिरुव चेतनरिगू, पॆरुर्मा - स्वामियाद, कण्ण- (आश्रितसुलभनाद) कृष्णनन्नु, वळ-समृद्धवाद, वयल् -(सस्यवुळ्ळ) क्षेत्रगळिन्द, शू परिवृतवाद, वण्-रम्यवाद, कुरुकूर्- कुरुका पुरिगॆ निर्वाहकराद, शवकोर्स-नावारु, नाय'न्नु-(ज्ञान भक्तिगळिन्द) आश्रयिसि, उरैत्त (हेळिरुव) रचिसिरुव, अळवु इयन्न शब्दार्थालङ्कारादि साङ्गत्यवुळ्ळ, अनादि अनादि रूपवाद आयि रत्तुळ्- सहस्र पद्यावळियल्लि इप्पर्त्ति-ई दशकद, वळम्-भोग्यवाद उरैयाल्-सूक्ति मात्रदिन्दले, र्वा-परमपददल्लि, ओब्बु - उत्तु बि वाद (अत्युत्तमवाद), पॆरुवळ-कैङ्कय्यरूप महासाम्राज्यवन्नु पॆरलाकु-हॊन्दलागुवुदु (हॊन्दबहुदु). 
-مه 
-48
+(११) अळविय वेलकवर् पॆरुर्मा कण्णनै,  
+वळवर्य वुरुकूरडकोर्प वायन्नु रै,  
+अळवियन्न वन्नादि यायिरत्तुळिप्पर्त्ति  
+ऎळवुरैयाल् पॆटलाकुम मानोष्टु पॆरुवळमे ॥
 
-ता॥ सप्तलोकगळिगू निर्वाहकनाद स्वामियाद श्रीकृष्णनन्नु ज्ञानभक्तिगळिन्द आश्रयिसि सङ्कीर्तनमाडिरुव श्री कुरुकापुरिय शठारिमुनिवररिन्द विरचितवाद अस्त्रादिरूपवाद सहस्रगाधात्मक प्रबद्ध दॊळ् दिव्यतमवाद ई दळकवु पठनमात्रदिन्दले परमपद दल्लि उत्तमवाद कैङ्कय्य साम्राज्यवन्नु उण्टुमाडुवुदु. 
-( द्र- उ -सं. }- 
-तत्काङ्क्षितानधिगमेन मुनिर्विषण्ण 
-प्राफ्ट् दकां च हरिभुक्त वियुक्तनाद्याः । सापराधसहतानवबोध्य दूतै- 
-क्यरे दोष परतामलुनाच्च तुरे ॥ 
-(2,-2-33-3)- 
-ताने बद्ध ध्वजाचुभनयनतया स्वार्थलाभेर्थिभावा- तिम्यघ स्वभावा जगदुपजनन स्थापनातिप्रियत्वात् । कारुण्याप्तत्वयोगा दनुगतमहिषीसन्नि रेस्सङ्गदै र्फ्या न्यानाबस्सुरारहिततमतया हाम्यतीत्साह कृष्णम् ॥ सधीभव्या सुवाचस्सु चरितसुभग कृष्ण सारूप्य सौर्म्या स्वाहारोदारशीलां स्वसुधृत भगवल्लक्ष 
-छात्र स्वच्छन्नवृनभिगत शिशिरानर 
-बाल्यगुप्ता 
-योग्या- 
-नाचार्ल्या कृष्णलबौ शरणमवृणुत प्रेयसीदूतनीत्या ॥ 
-चतुर्थ दशक. 
-(ई चतुर्थदशकद सारांश) 
-49 
-ई दशकदल्लि श्री शतारिमुनिवररु तावु नायिकारूपवन्नु धरिसि तम्म विरहसन्तापवन्नु भगवन्ननिगॆ पक्षिगळ मूलक तिळियपडिसि अवन क्षमॆयन्न अङ्गीकारवन्नू प्रार्थिसि इरुत्तारॆ.
+**प्र** अळवु-ऎल्लॆयन्नु, इयस्थ-मीरिद, ए उलकत्तवर्-सप्त-लोकगळॊळगिरुव चेतनरिगू, पॆरुर्मा-स्वामियाद, कण्ण-(आश्रित-सुलभनाद) कृष्णनन्नु, वळ-समृद्धवाद, वयल्-(सस्यवुळ्ळ) क्षेत्रगळिन्द, शू-परिवृतवाद, वण्-रम्यवाद, कुरुकूर्-कुरुकापुरिगॆ निर्वाहकराद, शवकोर्स-नम्माळ्वारु, नायन्नु-(ज्ञान-भक्तिगळिन्द) आश्रयिसि, उरैत्त-(हेळिरुव) रचिसिरुव, अळवु इयन्न-शब्दार्थालङ्कारादि-साङ्गत्यवुळ्ळ, अनादि-अनादि-रूपवाद, आयिरत्तुळ्-सहस्र-पद्यावळियल्लि, इप्पर्त्ति-ई दशकद, वळम्-भोग्यवाद, उरैयाल्-सूक्ति-मात्रदिन्दले, र्वा-परम-पददल्लि, ओब्बु-[[उत्तु बि वाद|उत्तमवाद]] (अत्युत्तमवाद), पॆरुवळ-[[कैङ्कय्यरूप|कैङ्कर्य-रूप]] महा-साम्राज्यवन्नु, पॆरलाकु-हॊन्दलागुवुदु (हॊन्दबहुदु).
+
+**ता॥** सप्त-लोकगळिगू निर्वाहकनाद स्वामियाद श्री-कृष्णनन्नु ज्ञान-भक्तिगळिन्द आश्रयिसि सङ्कीर्तनमाडिरुव श्री-कुरुकापुरिय शठारि-मुनिवररिन्द विरचितवाद [[अस्त्रादिरूपवाद|अन्तादि-रूपवाद]] [[सहस्रगाधात्मक प्रबद्ध दॊळ्|सहस्र-गाथात्मक-प्रबन्धदॊळ्]] दिव्यतमवाद ई [[दळकवु|दशकवु]] पठन-मात्रदिन्दले परम-पददल्लि उत्तमवाद [[कैङ्कय्य|कैङ्कर्य]]-साम्राज्यवन्नु उण्टुमाडुवुदु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -418,5 +404,132 @@ The Saint Maṇavāḷamāmuni, by learning this decade thoroughly and praised t
 \(i\) In the preceding decad, expatiating on the Supreme Lord’s easy accessibility, the Saint wanted to abide in the proximate Kṛṣṇa avatāra but failure to achieve it led him to send errands to the Lord in this decad. Having seen the intensity of the love of Parāṅkuśa Nāyakī and her yearning for Divine presence, too deep for words, as revealed in the preceding ten stanzas, the Lord could not stay back any longer, except at the risk of the Āḻvār being lost to this world altogether. The fact that the Lord has been restored to the Saint can be inferred from the very tenor of this stanza, where the Lord is being extolled as the Chief of all the worlds, thus presenting His overlordship and easy-accessibility, side by side.
 
 \(ii\) Even the mere recital of the text of these stanzas, without so much as delving into their spirit and meaning, will, it is claimed, shoot one up, from the bottom-most depths of worldly existence to the highest state of Service unto the Lord in the High Heavens.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says those who learned this thiruvAimozhi (padhigam/decad) will get the unlimited wealth of the liberated souls in paramapadham.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that the result of this thiruvAimozhi is the wealth and enjoyment of liberation.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says that just by reciting the pAsurams in this thiruvAimozhi (padhigam/decad), one will reach paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aLavu – boundary  
+iyanRa – crossed/beyond  
+Ezhu – seven types of  
+ulagaththavar – chEthanas (sentients) who are residents of world  
+perumAn – one who is glorified as the master  
+kaNNanai – krishNa (who is easily approachable by his devotees)  
+vaLam – abundant/rich  
+vayal – fertile fields  
+sUzh – surrounded by  
+vaN – beautiful  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+vAyndhu – approached (with gyAnam (knowledge) and prEmam (devotion))  
+uraiththa – mercifully spoken by  
+aLavu – in pramANams (which are decorated properly in poetic metrics)  
+iyanRa – being present  
+andhAdhi – in andhAdhi type of poem (last word/letter of one pAsuram remains consistent with the first word/letter of the next pAsuram)  
+Ayiraththu – in the thousand pAsurams  
+uL – those which reveal AzhwAr‘s bhAva (mood) and bandha (relationship)  
+ippaththin – of these 10 pAsurams  
+vaLam – sweet  
+uraiyAl – words alone  
+vAn – in paramapadham  
+Ongu – lofty  
+peru vaLam – kainkarya sAmrAjyam (the kingdom of servitude)  
+peRalAm – can be achieved
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, who is the controller of beautiful AzhwArthirunagari which is surrounded with fertile fields, approached and mercifully spoke about kaNNan emperumAn who is the master of chEthanas who are the residents of the seven types of worlds in these 1000 pAsurams of thiruvAimozhi in andhAdhi style. For those who recite this padhigam (decad – 10 pAsurams) which reveals AzhwAr‘s devotional mood and relationship with emperumAn, lofty wealth of kainkaryam in parampadham is achievable.
+
+“*aLavu iyanRa*” (crossing the boundaries) is attributed to kaNNan emperumAn who crossed the limits in mixing with his devotees. It can also be attributed to the thiruvAimozhi itself which has unlimited glories.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aLaviyanRa* – “viyandha” has become “viyanRa”. viyaththal means kadaththal (crossing) which means beyond measurement. bhagavAn is “*aparichchEdhya mahiman*” (one with unlimited glories). This indicates that he is filled with auspicious qualities such as gyAnam etc to bless us.
+- *Ezhulagaththavar perumAn* – Being the master of everyone without giving up his nArAyaNathvam (being the protector of everyone). AzhwAr too is inside the 7 worlds – thus indicating his own dependence on him.
+- *kaNNanai* – One who freely mixed with his devotees – thus eliminating the defect of not showing mercy. As AzhwAr greatly desired to enjoy krishNa in “*paththudai adiyavar*“, he sends a messenger – so when emperumAn becomes visible to him now, he says its krishNa. From this, we can understand that emperumAn‘s mEnmai (greatness) and saulabhyam (easy approachability) got established after showing mercy to AzhwAr.
+- *vaLAvayal* – rich fields.  Jut as it is said in srI rAmAyaNam yudhdha kANdam 127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (srI rAma requests bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on our way, let the trees blossom even during non-season and give us fruits and honey-giving-flowers).
+- *vAyndhu uraiththa* – Reciting in great suffering/pain in separation.
+- *aLavu iyanRa andhAdhi* – Since the pAsurams talk about emperumAn who has unlimited glories, the pAsurams too have unlimited glories.
+- *vAnOngu peru vaLam peRalAm* – Just like milk (which is tasty) itself is medicine for certain diseases, this pAsuram (which is sweet) leads to paramapadham. By reciting these pAsurams without any expectation, one can give up the limited state in this material realm, reach paramapadham, attain real inherent nature of jIvAthmA and enjoy endless pleasure of servitude to emperumAn.
+
+Two summaries given by nampiLLai in the end.
+
+First summary – explaining the message in each pAsuram:
+
+- In the first pAsuram, parAngusa nAyagi sends a nArai (crane) as messenger to emperumAn.
+- In the second pAsuram, she teaches to some cuckoos as to what to say when they go to him.
+- In the third pAsuram, she requests some swans to go and tell him “my sins are endless (may be that is holding you up)”.
+- In the fourth pAsuram, she asks some love birds, “would you go and inform him about my state or not?”.
+- In the fifth pAsuram, she tells some herons “Tell him to preserve his nArAyaNathvam (by protecting me also)”.
+- In the sixth pAsuram, she tells a bumble bee “you go and tell him to take a stroll in my street so we can sustain ourselves and his nArAyaNathvam can be preserved”.
+- In the seventh pAsuram, she speaks to a parrot “Ask him if he will just look only at my defects. Ask him to look at his aparAdha sahathvam (quality of forgiving defects) also”.
+- In the eighth pAsuram, she speaks to a pUvai which becomes exhausted seeing her exhaustion “I am going to die soon; you go and seek out someone who can protect you”
+- In the ninth pAsuram, she tells the cool wind “When you go and inform my suffering to him and if he rejects me, you return to put me to my end”.
+- In the tenth pAsuram, she sends her mind/heart to him telling “Don’t leave him until our desire is fulfilled”.
+- In the end, he declares the result for those who recited this padhigam and completes the padhigam.
+
+Second summary – explaining the attributes of gataka (AchArya) as seen in the pAsurams:
+
+- In the first pAsuram, AzhwAr explains the greatness of AchArya’s knowledge.
+- In the second pAsuram, he explains that the AchArya speaks sweet language.
+- In the third pAsuram, he says AchArya is sAra asAra vivEkagya (one who can intelligently distinguish between essence and residue).
+- In the fourth pAsuram, he recollects AchArya’s beautiful form.
+- In the fifth pAsuram, he explains that AchArya is so pure that he will have patience to attain the desired goal.
+- In the sixth pAsuram, he explains that AchArya only enjoys bhagavAn; his form is beautiful, he is also merciful and grave.
+- In the seventh pAsuram, he explains that though the AchArya may be all-knowing, he would not say something which is not heard from his AchAryas. Thus AchArya’s trustworthiness is established.
+- In the eighth pAsuram, he says that taking care of AchArya’s bodily needs is the most important spiritual duty of the sishya.
+- In the ninth pAsuram, he explains that relationship with AchArya is the only thing that sustains the sishya.
+- In the tenth pAsuram, he explains that anything other than AchArya sambandham is an impediment for the sishya’s sustenance.
+- Thus, the sishya being situated in the manner explained in each pAsuram in relationship with AchArya and serving such AchArya, his desire in kainkaryam to bhagavAn becomes nurtured and will reach emperumAn in paramapadham.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 4th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ इन्रुपोय्प्पुगुदिरागिल् ऎळुमैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९५ - ०२</summary>
 
 इन्रुपोय्प्पुगुदिरागिल् ऎळुमैयुम् एदंशारा  
@@ -33,7 +32,7 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 म.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शैल-श्रीक-गृहान्तिके निबिडिते पुन्नाग-कुन्दैः [[स्फुरत्-|स्फुरद्-]]
 गन्धाढ्योपवने त्व् अनन्त-नगरे नामाद्भुतस्यैककम् ।
@@ -172,5 +171,96 @@ That holy Centre becomes the very Heaven indeed.
 \(i\) “The name of the Lord at Aṉantapuram shall by itself extend unto you protection, on all fronts. If you’d only get into that holy centre, sins shall not come near you, not only now but in all successive births”, this is how the Āḻvār exhorts the people around. The mere mention of the name of the Lord, enshrined there, will transform that place into Heaven. Yet another way of interpreting the text of this song is that one need not even go to Aṉantapuram, as such, but one is assured of heavenly ascent, by merely spelling out the name of the Lord enshrined there, a name that is potent enough to fulfil the functions of the other names, as well.
 
 \(ii\) “*Castles rising like mountains*”—Unlike the ordinary run of man-kind, given to hurrying, those soaked in God-love move about leisurely, enjoying the sight of the high mansions, turrets and towers lining the streets of pilgrim centres, drinking them in, as it were, with their eyes, in rapturous admiration.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Reciting a single divine name is sufficient to eliminate the hurdles; that itself is a protection in thousand ways”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inRu – without any delay, on the same day when the desire is acquired  
+pOy – go  
+pugudhir Agil – if you reach
+
+(as said in “*nOpajanam smaran*“)  
+ezhumaiyum – forever  
+Edham – the defect of samsAra  
+sArA – will not affect;
+
+(the abode which is reached)  
+kunRu nEr – like a mountain  
+mAdam – mansions  
+mAdE – in the proximity  
+kurundhu sEr – with kurundhu tree  
+serundhi – serundhi flower tree  
+punnai – punnai tree  
+manRu – in the centre of the town  
+alar – blossoming  
+pozhil – being enjoyable, having garden  
+ananthapura nagar – in the town of thiruvananthapuram  
+mAyan – (having qualities such as saundharya (beauty), sauSeelya (simplicity), saulabhya (easy approachability) etc which are enjoyed by his devotees) the amazing lord’s  
+nAmam – the names which highlight such qualities  
+onRum – any one of them  
+Or – being distinguished  
+Ayiram A – in thousand ways  
+uLLuvArkku – for those who determine
+
+(the enjoyment of such qualities in that abode itself)  
+umbar Ur – paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If you go without any delay on the same day when the desire is acquired, and reach thiruvananthapuram, the defect of samsAra will forever not affect you; in thiruvananthapuram, blossoming gardens are present in the centre of the town which has proximity of mountain like mansions, kurundhu trees, along with serundhi trees and punnai trees; for those who determine in thousand ways, any one of the names which highlight the qualities of the amazing lord in such thiruvananthapuram, that town itself is paramapadham. Implies that paramapadham can be given up. manRu also implies manRal (spreading), meaning the garden which spreads fragrance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inRu pOy pugudhirAgil* – If you go and reach there, today itself when you acquired the desire to go. “To become a qualified person, is it not required to have detachment towards worldly aspects etc? Is it enough to have the desire alone?” Yes. They are required for the matter \[bhakthi yOgam etc\] where such qualifications are expected as said in jAbAli smruthi “*yadhaharEva virajEth thadhaharEva pravrajEth*” (one should accept sanyAsam as soon as one acquires vairAgyam \[detachment\]); for that matter (emperumAn related matter) which is common for all, which is apt, and which is already desiring for him and waiting for his desire, such desire alone is required; since he cannot earn the qualification matching emperumAn’s greatness and emperumAn as said in nAnmugan thiruvandhAdhi 60 “*ALpArththuzhi tharuvAy kaNdu*” (Oh! Lord you are in search of a person who has surrendered unto your divine feet), nothing else is required. He is of the nature to say as said in SrI rAmAyaNam yudhdha kANdam 18.19 “*yadhivA rAvaNasvayam*” (even if it is rAvaNa himself, bring him); \[SrI rAma says\] don’t come back empty handed, even if rAvaNa had come carrying the name “vibhIshaNa”. When asked “Why?” \[SrI rAma says\] Don’t think whether it is not enough if we accepted someone who came from lankA. Only those who have shortcomings are desired by us; that (shortcomings) is present in rAvaNa. Since vibhIshaNa has good qualities as said in SrI rAmAyaNam AraNya kANdam 17.23 “*vibhIshaNasthu dharmAthmA*’ (vibhIshaNa is of noble character) , he can even come in the future; isn’t rAvaNa the one who is in a dangerous situation where even if he delays a fraction of a moment, he will see disaster? Hence, should we not accept rAvaNa first? Now, if we accept vibhIshaNa, these four assistants will also benefit along with him; but if we accept rAvaNa, we can accept the whole of rAkshasa clan; just as we accepted sugrIva mahAraja, leading to the uplifting of the whole monkey clan.
+- *ezhumaiyum Edham sArA* – Calamities will never befall us.
+- *sArA* – Even he need not specifically think about it. As said in periyAzhwAr thirumozhi 5.4.3 “*summenAdhE kaivittOdum*” (will run away being unable to breathe), they will not come close thinking “this is not the abode for us”; due to our relationship with the royal clan \[of emperumAn\], they will flee; periiya thiruvandhAdhi 54 “*vAnO maRikadalO* …” (After worshipping the divine feet of krishNa who killed vathsAsura and kapiththAsura, I don’t know where my sins went. Did they hide in the sky? Did they dissolve in the ocean? Did they merge in the wind? Did they melt in the fire? Did they hide in the forest?)
+- *kunRu …* – The enjoyability of the wealth in the town is such that even if we are affected with the sufferings, we will desire to go there. The mansions which seem to be carved out of mountains, the kurundhu, serundhi and punnai trees which are in close proximity as if giving shade for the mansions; they are located close to each other.
+- *manRalar pozhil* – The gardens which are blossomed in the surroundings of the town. Alternatively, manRu – manRal which means fragrance, and alar means spreading, indicating the gardens where the fragrance is well spread.
+- *kunRu nEr mAdam* – nanjIyar would mercifully say “I saw with reverence, piLLai thirunaRaiyUr araiyar and bhattar entering \[the SrIrangam town with saptha prAkAram – seven layers\] and circumambulating the same; others would do it quickly, but these two would see the divine palaces \[residences\] and divine towers as if drinking through their eyes; seeing that, I thought ‘while the act of circumambulation is the same for all, what a great distinction they have over others’ “.
+- *sEr serundhi* – It is as said in SrI rAmAyaNam sundhara kANdam 16.5 “*raghavOrhathi vaidhEhim*” (SrI rAma suits sIthA pirAtti in all aspects). Here AzhwAr is talking about the plants/trees while subsequently he talks about nithyasUris. In dhivyadhESams, due to all of them being desirable for emperumAn, AzhwArs/AchAryas would think that there is no difference between distinguished personalities and plants/trees; for nithyasUris, there is scope to go to paramapadham; while they will not think like that due to their great love towards dhivyadhESam out of knowledge; but they do have the ability to think like that; but, for these plants, they don’t even have that scope \[so, they are most fortunate to remain in dhivyadhESams forever\]. \[An incident is explained\] Think about embAr’s merciful words when piLLai jananAtha brahmarAyAr was organizing a tree cutting event in SrIrangam \[This incident is explained in detail in thiruvAimozhi 5.9.1\]. When AchchAn thiruvAli nAdu dhAsar gave some high quality betel nuts to bhattar, bhattar mercifully said “How are they looking so good? Did they grow in thiruvaruL kamugu (areca trees which received the divine mercy of emperumAn)?” They were not grown with water but with his merciful glance.
+- *ananthapura nagar mAyan* – His great simplicity of leaving SrIvaikuNtam and arriving here thinking “Let me give audience to lowly persons” and not leaving thiruvananthapuram, is spoken here.
+- *nAmam onRum Or AyiramAm* – It is said that even his single name will eliminate all the hurdles; in the same manner, one who has thousand divine names, which will protect in thousand ways.
+- *uLLuvArkku* – Desirability is abundantly available; now, those who can meditate upon that are required.
+- *uLLuvArkku* – Those who can meditate upon emperumAn’s quality of simplicity in thinking “let me give audience to lowly persons” and residing here joyfully, while he, as sarvESvaran, lives amidst nithyasUris in SrIvaikuNtam.
+- *umbar UrE* – For those who meditate upon the divine names, their residence itself is paramapadham; alternatively – the abode which those who meditate upon the divine names attain is paramapadham. paramapadham is desirable due to his eternal presence there. Now, when one who has dharmaikyam (being the same in paramapadham and thiruvananthapuram), is residing here, there is nothing wrong to say that this abode is desirable.
+</details>
 </details>
 </details>

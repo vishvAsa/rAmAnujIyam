@@ -1,7 +1,6 @@
 +++
 title = "०६ वन्दॆय्दुमारु अरियेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१३ - ०६</summary>
 
 वन्दॆय्दुमारु अरियेन् मल्गुनीलच्चुडर्तळैप्प  
@@ -14,7 +13,7 @@ title = "०६ वन्दॆय्दुमारु अरियेन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आगत्य प्राप्तुम् उपायम् न जानामि पूर्ण-नील-कान्तौ वर्धमानायाम्,  
 रक्त-कान्ति-ज्योतिः-पुष्पितम् एकम् माणिक्यम् प्राप्तम् इव ।  
@@ -37,7 +36,7 @@ wearing a red silk garment.
 हिन्दिन पद्यगळल्लि श्रीमहाविष्णुम तन्ननाभियल्लि कमलपुष्पवन्नु सृष्टिसि अदरल्लि ब्रह्मनन्नू अवनमूलक जगत् सृष्टियन्नु माडिद बगॆयन्नु वर्णिसिदरष्टे. ई पद्यदल्लि शयन भङ्गियल्लि स्वामियु मलगिरुव चित्रवन्नु कण्णमुन्दॆ तन्दुकॊण्डु अनुभविसुत्तिद्दारॆ. स्वामिय दिव्य शरीरम नीलमणियन्तॆ प्रकाशमानवादुदु. आ दिव्यमङ्गळ विग्रहदिन्द हॊम्मुत्तिरुव नीलवर्णद कान्ति य सुत्तलू हरडुत्तदॆ. अदर जॊतॆगॆ कॆम्पुबण्णद तुटिगळू, बङ्गारद बण्णद पीताम्बरवू, कॆम्पाद हस्तगळू, पादगळू कॆम्पुबण्णद कान्तियन्नु हरडुत्तिवॆ. अवन नाभि, लक्षीदेवियिरुव वक्ष स्थल, सुन्दरवाद कैकालुगळु ऎल्लवू मलगिरुव आ स्वामिय दिव्य तिरुमेनियल्लि ऎद्दु काणुत्तिवॆ. इन्था स्वामियन्नु नानु यावाग सेरुवॆनो, नानरियॆ. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जाने नैत्य-प्रपदन-विधां व्याप्तिमन्-नील-तेजो-
 वृद्धौ रक्त-द्युति-कुसुमिताद्वैत-माणिक्क-तुल्याम् ।
@@ -88,13 +87,13 @@ Like unto a ruby radiating lovely rays red.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 तथापि, येन केनापि प्रकारेण त्वयापि किञ्चित् कृत्वा प्राप्तिर् न कर्तव्या किम् ? इत्य् उक्तः, तव प्राप्तेर् उपायम् न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[P122]]  
 आगत्य प्राप्तुम् उपायम् न जानामि — तव समीपम् आगत्य त्वाम् प्राप्तुम् उपायम् न जानामि । त्वम् एव उपरि निपत्य त्वद्-विग्रह-सौन्दर्यम् प्रदर्शयसि चेत् तद्-अप्रतिषेधस्य अपेक्षितम् अस्ति; मया तवैकम् साधनम् अनुष्ठायागत्य प्राप्तिर् न शक्यते कर्तुम् । तर्हि त्यज; त्याग-योग्यः किम् तव प्रकारो भवतीत्य् आह । पूर्ण-नील-कान्तौ वर्धमानायाम् — [[सौन्दय|सौन्दर्यम्]] नास्तीति त्यजामि किम् ? प्रापयितुम् पुरुष-कारो नास्तीति त्यजामि किम् ? ममाशा नास्तीति त्यजामि किम् ? । पूर्ण-नील-कान्तौ — अन्यूनायाम् नील-कान्तौ । वर्धमानायाम् — कर्मणा निबन्धनेनानागतत्वाद् उत्तरोत्तरम् अधिका भवेत् किल; एतावतीति वक्तुम् अशक्या सत्य् उत्तरोत्तरम् वर्धेत । रक्त-कान्ति-ज्योतिः-पुष्पितम् — रक्तया प्रभया युक्तम् तेजः, काल-कुसुमम् इव यत्र विकसति । एकम् माणिक्यम् प्राप्तम् इव — अनुभव-योग्यम् यथा स्यात् तथा माणिक्यम् एकम् स्थितम् इव । पूर्ण-नील-कान्तौ वर्धमानायाम् इत्य्-उक्तत्वात् — वर्ण-याथात्म्यम् उक्तम्; रक्त-कान्ति-ज्योतिः-पुष्पितम् [[इत्युक्त्वात्|इत्य्-उक्तत्वात्]] — दिव्यावयव-प्रकार उक्तः; एकम् माणिक्यम् प्राप्तम् इवेत्य्-उक्तत्वात् — उभयोर् आश्रयः श्री-विग्रह उच्यते । रक्त-कान्ति-ज्योतिः-पुष्पितम् इत्य् अत्र विदितम् यथा न स्यात् तथा गूढम् अभिधीयमानम् एकम् अस्ति [[तद्वक्तमभिदधात्युपरि|तद् वक्तुम् अभिदधात्य् उपरि]] । मध्यस्योपरीत्यादि — मध्यम् — शरीरस्य मध्य-प्रदेशः — अवलग्नम् । श्रीमत्य् अवलग्ने श्री-पीताम्बरेण सह श्री-चरणौ श्री-नाभि-कमलम्, श्री-हस्तौ, श्री-महालक्ष्म्या वास-स्थानत्वात् पूर्वोक्तेन सदृशतया वक्तुम् योग्यम् रक्तम् श्री-वक्षस्थलम्, श्री-नयने, श्रीमद्-अधरम् । रक्त-प्रभ-ज्योतिः स्रावयति — रक्त-प्रभया युक्तम् तेजः प्रसरति । शयानम् मच्छ्री-वक्षस्कम् — इदम् अप्य् एकम् आभरणम् इव । मम स्वामिनीम् श्री-महालक्ष्मीम् श्री-वक्षसि [[दुधानम्|दधानम्]] । श्री-क्षीरार्णवे जल-काठिन्य-प्रयुक्त-वेदनाभावाय [[श्रीमदनन्दसूरि|श्रीमद्-अनन्त-सूरिम्]] शयनीयम् कृत्वा, तत्र नाना-वर्णे वितते उपरि आच्छादन-वस्त्र इव तस्मिञ् शयाने, उपर्य् आस्ते श्री-महालक्ष्मीः । "पर्यायेण [[प्रसुत|प्रसुप्तः]]" (भार॰ वन॰ १६३) इत्य् उक्तम् किल ॥ ६ ॥
@@ -102,7 +101,7 @@ Like unto a ruby radiating lovely rays red.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आप भी किसी प्रकार कुछ साधनानुष्ठान करके मुझे प्राप्त नहीं कर सकते ? भगवान् के इस आशय को समझकर सूरि कहते हैं कि - प्रभो ! मैं आपकी प्राप्तिका उपाय नहीं जानता; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -167,5 +166,95 @@ Like unto a ruby radiating lovely rays red.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here again, the Saint repeats that he has no “Means” other than the Lord reclining in the Milk-ocean like unto a multi-coloured garment spread over the soft, somnolent serpent-bed, and that He should, therefore, admit him unto His fold in the exercise of His voluntary grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “I have no means in me to attain you who are infinitely enjoyable; you should accept me yourself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malgu – in abundance  
+neelach chudar – bluish radiance  
+thazhaippa – spreading
+
+(in between)  
+sem – reddish  
+sudar – having radiance  
+sOdhigaL – splendorous lustre  
+pUththu – blossomed  
+oru mANikkam – a bluish gem  
+sErvadhupOl – as fitting perfectly  
+andharamEl – in supreme sky (paramapadham)  
+sem – reddish  
+pattOdu – with the divine pIthAmbaram (yellow garment)  
+adi – divine feet  
+undhi – divine navel  
+kai – divine hand  
+mArbu – divine chest  
+kaN – divine eye  
+vAy – divine mouth  
+sem – reddish  
+sudar – having radiance  
+sOdhi – light  
+vida – to spread  
+uRai – his merciful presence  
+en – revealing to me  
+thirumArbanai – SrImAn (divine consort of SrImahAlakshmi)  
+vandhu – coming there and  
+eydhum – reaching  
+ARu – means  
+aRiyEn – don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t know the means to reach the SrImAn who revealed his merciful presence in the supreme sky, spreading the radiant, reddish light with the reddish, divine pIthAmbaram, divine feet, divine navel, divine hand, divine chest, divine eye and divine mouth which are fitting perfectly like a bluish gem with well spread, abundant bluish radiance interleaved with blossomed, radiant, splendorous lustre. Implies “You who know the means, should come here and take me there”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhu eydhum ARu aRiyEn* – I don’t know the means to come and reach you there. When you yourself manifest your physical beauty, I should not reject it; but I cannot pursue any means and reach you. When asked “what if you lost me?”; AzhwAr responds “Is your form such that, I will lose you”.
+- *malgu neelach chudar thazhaippa* – Should I give up due to lack of physical beauty in him? Should I give up due to lack of purushakAram (recommendation) to attain him? Should I give up due to lack of desire in me?
+- *malgu neelach chudar* – abundant bluish radiance
+- *thazhaippa* – since it \[radiance\] is not acquired due to karma, it grows infinitely; it keeps growing to let us not define it within certain boundaries.
+- *sem sudarch chOdhigaL pUththu* – The lustre which is having reddish radiance, blossomed like a flower which blossoms at various times of the day.
+- *oru mANikkam sErvadhupOl* – To be enjoyed, like a gemstone resting. “*malgu neelach chudar thazhaippa*” indicates the beautiful complexion; “*sem sudarch chOdhigaL pUththu*” indicates the divine limbs; “*oru mANikkam sErvadhupOl*” indicates the divine form which is the abode for both the complexion and the limbs. It is seen here that, emperumAn‘s features are explained in a concealed manner, subsequently, AzhwAr is explaining them in an explicit manner.
+- *andaramEl …* –  andharam – middle portion. Middle portion for the body is waist. The divine feet with the divine waist decorated with the divine pIthAmbaram; divine navel, divine hands, the reddish divine chest which is comparable to these aforementioned limbs, due to the merciful presence of periya pirAttiyAr, divine eyes, divine mouth/lips.
+- *sem sudarch chOdhi vida* – to release the lustre with reddish radiance.
+- *uRai en thirumArbanaiyE* – this \[presence of periya pirAttiyAr on his chest\] also appears to be a divine ornament; one who has my lady lord, periya pirAttiyAr on his divine chest. As emperumAn mercifully reclines on thiruvananthAzhwAn (AdhiSEshan) having him as the mattress on thiruppARkadal (milky ocean) so that the water does not bother him, periya pirAttiyAr is staying on emperumAn \[his chest\] who is seen as a multi-coloured bed-spread.  It is said SrI rAmAyaNam sundhara kANdam 38.20 “*paryAyENa prasuptha:*” (Due to being very tired, I was resting on SrI rAma’s lap).
+</details>
 </details>
 </details>

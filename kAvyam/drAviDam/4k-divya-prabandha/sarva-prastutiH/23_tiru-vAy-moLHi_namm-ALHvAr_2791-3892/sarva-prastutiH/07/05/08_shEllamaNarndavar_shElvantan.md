@@ -1,7 +1,6 @@
 +++
 title = "०८ शॆल्लमणर्न्दवर् शॆल्वन्तन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०४ - ०८</summary>
 
 शॆल्लमणर्न्दवर् शॆल्वन्तन् शीरन्रिक्कर्परो?  
@@ -14,7 +13,7 @@ title = "०८ शॆल्लमणर्न्दवर् शॆल्वन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गन्तुं ज्ञानवन्तः श्रीमतो गुणान् विनाऽभ्यस्येयुः किम्?, अवधिशून्य-महातपसा बहुभिः क्रियमाणैर् उपद्रवैः । दुःखं देवानां कुर्वतो हिरण्यस्य शरीरे, महाहरिरूपेण कृतां मायां ज्ञात्वापि ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ of our precious Kaṇṇan.
 ई पद्यदल्लि आऴ्वाररु नरसिंहावतारद महिमॆयन्नु कॊण्डाडुत्तारॆ. “हिन्दॆ असुरनाद हिरण्यकशिपुम घोरवाद तपस्सन्नाचरिसि, तन्नबलदिन्द देवतॆगळन्नु विधविधवागि पीडिसि, हिंसिसि द्दनु. अवनन्नुरक्षिसि, देवतॆगळन्नु रक्षिसुमदक्कागिये श्रीमहाविष्णुम नरनागियू, सिंहनागि यू ऒन्देरूपदल्लि इरुवन्तॆ नरसिंहनागि अवतरिसिद नन्तर असुर हिरण्यकशिपुविन शरीरवन्नु अवनु सीळिद आ कृत्य भयानकवू, अद्भुतवू आदुदु. ई नरसिंहावतारद माहात्म्यवन्नू कीर्तियन्नू अरितज्ञानिगळु आ कीर्तियन्नल्लदे मत्तेनन्नादरू कॊण्डाडुवरे? ऎन्नुत्तारॆ आऴ्वा ररु. स्वामिय ऒन्दॊन्दु अवतारवू अद्भुतवे आया अवतारगळन्नु कॊण्डाडुवाग अदे दॊड्डदु ऎम्बन्तॆ कॊण्डाडि, अनुभविसुमदु भक्तर लक्षण.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्राज्ञाः किन् नु पठन्ति शोभन-गुणान् हित्वान्यद् [[उच्चैरश्रियः|उच्चैः-श्रियः]] ?
 वेलातीत-महत्तरेण तपसा लोकेषु पीडा-कृतः ।
@@ -85,13 +84,13 @@ Acquired enormous strength and did the Devas tease and torment?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 देवतान्तरभजनं कृतवन्तं विषयीकृतवान् इत्य् एतन् महागुणात्, नरत्वं सिंहत्वम् उभयम् अप्य् आरोप्याश्रितरक्षणं कृतवतो महान्तं गुणम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[P107]] गन्तुं ज्ञानवन्तः — आभासरूपैश्वर्यात्मप्राप्तिमात्रे पर्यवसानं विना, सीमाभूमि-भूत-भगवत्-पुरुषार्थ-पर्यन्तं गन्तुं ज्ञानवन्तः । तस्य नित्यभोगम् अपेक्षमाणाः, उपरितनप्रकृति-प्राकृतानि विना, आत्मयाथात्म्यज्ञान-पूर्वक-भगवत्प्राप्ति-पर्यन्तं गन्तुं ज्ञानवन्तः । श्रीमतो गुणान् विनाऽभ्यस्येयुः किम् — श्रीमतो तस्य कल्याणगुणान् विनाऽभ्यस्येयुः किम्? [['पुनश्च वद श्रीमन्त' मु्युक्त|'पुनश् च वद श्रीमन्तम्' इत्य् उक्तं]] किल । अवधिशून्य-महातपसा — अतिप्रमाणेन महता तपसा । वरप्रदानां देवजातीनाम् अपि गृहे वासो यथा दुर्लभः स्यात् तथा किल फलं जातम् । बहुभिः क्रियमाणैर् उपद्रवैर् दुःखं देवानां कुर्वतः — देवजातिः [[स्वावस्थान|स्वस्वस्थाने]] यथा न तिष्ठेत् तथा बहूपद्रवान् कृत्वा दुःखं कुर्वतो हिरण्यस्य शरीरे । उपद्रव-कार्यम् — दुःखम् । महाहरिरूपेण — 'महाविष्णु' (पेरियति॰ मो॰ ५२८२४) मित्युक्तप्रकारेण, हिरण्यो यथा गोष्पदं स्यात् तथा महान्तं विग्रहं स्वीकृत्य । यद्वा, महच्छब्देन — सम्पद् उच्यते, तथा च — लक्ष्मीनृसिंहरूपेण इत्य् अर्थः; 'नारायणो नृसिंहस् तु शक्तिस् त्वम् अमरेश्वरि!' किल । तां विना कदापि न तिष्ठेत् । कृतां मायां ज्ञात्वापि — बालस्य प्रतिज्ञासमकालं प्रादुर्भूय, हिरण्यदेहं द्विधा भिन्नवत एतद् आश्चर्यचेष्टितानि ज्ञात्वापि । एकस्मिन् पुरुषकारत्वेन आगते तम् अरक्षद् इत्य् अयम् एको गुणः किम्? पितरि द्वेषिणि सति, उत्तमाङ्गम् एकरूपं विग्रहम् एकरूपं स्वीकृत्यारक्षद् इति गुणापेक्षया । 'उत्पादका उत्पाद्य निवृत्ताः पश्चात् स्थित्वा दासस्य मम बन्धुर् भूत्वा [[द्वितवानि|द्वितवान्]][^5_8_2]' इत्य् उक्तप्रकारेण आगत्य रक्षितवतो गुणः किल ॥ ८ ॥
 
@@ -100,7 +99,7 @@ Acquired enormous strength and did the Devas tease and torment?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त गुण की अपेक्षा भी, नरत्व और मनुष्यत्व का अपने में आरोप करके नरसिंह होकर आश्रितों की रक्षा करने वाले का गुण महान् है; यह भाव, प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -162,5 +161,88 @@ Acquired enormous strength and did the Devas tease and torment?
 \(i\) The knowledgeable persons, whose thoughts can reach the farthest lengths, will not stop short of revelling in the Supreme Lord’s glory, His auspicious traits and wondrous deeds.
 
 \(ii\) Hiraṇya (Iraṇiyaṉ) was very formidable indeed, armed with many a boon acquired by Him, by dint of the severest penance imaginable. But he paled into insignificance before the mighty Ari (Narasiṃha) of enormous size like unto the water collected in the hoof-mark of the cow (the shallow depression on the ground caused by the hoof of the animal) vis-a-vis the oceanic waters. Could one’s mind be turned away from a Lord shedding such astounding grace on His devotees?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr meditates upon emperumAn‘s assuming of a form which is part-human and part-lion, at once, due to the urge in protecting of his devotee which is greater than the quality of accepting the one who worshipped another dhEvathA.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ellai ilAdha – boundless  
+perum thavaththAl – with great thapasyAs (penances)  
+pala – various ways  
+sey – made  
+miRai – causing trouble to the world  
+amararai – for dhEvas who grant results
+
+(to become eternally sorrowful losing their residences as said in “*bibrANam mAnushim thanum*“)  
+allal – sorrow  
+seyyum – giving  
+iraNiyan – hiraNya’s  
+Agaththai – body  
+mallal – huge as said in “*mahAvishNum*”  
+ari uruvAy – assuming narasimha form  
+seydha – effortlessly tore  
+mAyam – amazing act  
+aRindhum – even after learning from pramANams (authentic texts)  
+sella – to go up to the boundary of his partiality towards his followers which is the essence of that incarnation  
+uNarndhavar – those who realise  
+selvan than – the SrImAn who has narasimha form  
+sIr – the glorious, valorous history  
+anRi – other than
+
+(anything else)  
+kaRparO – will they learn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, assuming the huge narasimha form as said in “*mahAvishNum*“, effortlessly tore the body of hiraNya who was giving sorrow to dhEvas who grant results and was causing trouble to the world in various ways due to his boundless, great thapasya; even after hearing this amazing act of emperumAn from pramANams, will those who realise to go up to the boundary of his partiality towards his followers which is the essence of that incarnation, learn anything other than the glorious, valorous history of the SrImAn who has narasimha form?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sella uNarndhavar* – Those who realised to go up to the ultimate result of serving bhagavAn instead of stopping at the superficial results like worldly wealth and Athma prApthi (kaivalyam). Those who desire to enjoy eternally with him. Instead of stopping at the initial stage such as bodily matters, those who go up to serving bhagavAn, with true realisation of the true nature of the self.
+- *selvan than sIr anRik kaRparO* – Will they learn anything other than the auspicious qualities of SrImAn (the opulently beautiful emperumAn)? It is said “*innam sollAy sImAnai*” (Tell more about SrImAn).
+- *ellai ilAdha perum thavaththAl* – By boundless, great thapasyA.  The boons were so powerful that the dhEvas were driven out from their own residences.
+- *pala sey miRai allal amararaich cheyyum* – the body of hiraNya who is troubling them in many ways, not to let the dhEvas stay in their residences, and giving them sorrow. The effect of his troubles is sorrow.
+- *mallal ari uruvAy* – mallal – greatness. As said in narasimha manthram “*mahAvishNum*” (The great vishNu), assuming a huge form, to make hiraNya’s form look very small. \[Alternative explanation\] mallal – wealth, implying “*lakshmi narasimha*” (narasimha with SrI mahAlakshmi); as said in “*nArayaNO nrusimhas thu Sakthis thvam amarESvari*” (nArAyaNa is narasimha and you are his power), he can not remain without her ever.
+- *seydha mAyam aRindhumE* – Knowing well the amazing acts of emperumAn who appeared on the vow of the child \[prahlAdhAzhwAn\] instantaneously and tearing apart hiraNya’s body into two.
+
+What is so great about protecting someone who approaches emperumAn with purushakAram (recommendation) of another person? \[the reference here is to the previous pAsuram where mArkkaNdEyA’s narrative was mentioned\] Is it comparable to the quality of narasimhan emperumAn‘s protection with lion’s head and human’s body, when one’s own father \[prahlAdha’s father\] has become inimical? This is the quality of protecting as said in periya thirumozhi “*peRRAr peRRozhindhAr pinnu ninRadiyEnukku uRRAnAy vaLarththu*” (after my parents abandoned me, you remained my relative and raised me).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ मायप्पिरान् ऎनवल्विनैमाय्न्दर"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२१ - ०४</summary>
 
 मायप्पिरान् ऎनवल्विनैमाय्न्दर  
@@ -14,7 +13,7 @@ title = "०४ मायप्पिरान् ऎनवल्विनैम
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 माय्य्-उपकारको मम बलवत्-पापानां नाश-निवृत्तये, स्नेहेन चित्त-जनपदं वासस्थानं स्वीकृतवान् । तेजस्व्य्-अमर-तिरुक्कडित्तानम्, परिमल-वद्-उद्यान-युक्तं मन्दिरत्वेन स्वीकृतवान् ॥ ४ ॥
 </details>
@@ -32,7 +31,7 @@ where all the gods in the sky come and worship him.
 माडिकॊण्डनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तेजिष्ठ-सूर्याप्त-कटि-स्थलं सा-
 मोदाग-वाटीं कलयन् निवासम् ।
@@ -85,13 +84,13 @@ The kingdom of my heart, to get my dire sins ruined.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्कडित्तानं दिवस-वास-स्थानम् एव स्वीकृत्य, [[संगातशयेन|सङ्गातिशयेन]] मम मन एव निरन्तर-वास-स्थानतया स्वीचकारेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 माय्य्-उपकारकः - आश्चर्य-गुण-चेष्टितवान् उपकारकः । मम बलवत्-पापानां नाश-निवृत्तये - स्वविश्लेषेण मया ऽनुभूतः क्लेशः सर्वो ऽपि यथा नष्टो गच्छेत् तथा । मायानटे द्रष्टुम् आगच्छेत्य् एवम् नयनयोरद्हरे च शुष्केनानुभूतः क्लेशः सर्वो ऽपि वासनया सह यथा निवर्तेत तथा । स्नेहेन - स्वेन मयि कृतेन संगेन । चित्त-जनपदम् — संश्लेष-विश्लेषाभ्याम् एक-त्रिपाद्-विभूति-सदृशम् अकरोद् अस्य श्री-मनः । वासस्थानं स्वीकृतवान् - सपरिकरो नित्य-वासं करोति; उरगशयनीय प्रकारेण । [[तेजख्यमरतिरुक्कडित्तानम्|तेजस्व्य्-अमर-तिरुक्कडित्तानम्]] - नित्यानुभव-करणात् सञ्जातेन तेजसा युक्तानां नित्य-सूरिणां प्राप्यं तिरुक्कडित्तानम् । परिमल-वद्-उद्यान-युक्तम् - वासना-युक्तोद्यानैर् युक्तम् । तेजस्व्य्-अमर-तिरुक्कडित्तानम् - मन्दिरत्वेन स्वीकृतवान् - स्नेहेन चित्त-जनपदं वासस्थानं स्वीकृतवान् ॥ ४ ॥
 
@@ -100,7 +99,7 @@ The kingdom of my heart, to get my dire sins ruined.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् तिरुक्कडित्तान को दिन का वासस्थान बनाकर, प्रेमाधिक्य से वे मेरे मन को ही नित्य निवास स्थान के रूप में स्वीकार किये हुए हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -154,5 +153,79 @@ The kingdom of my heart, to get my dire sins ruined.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Whereas the Lord gives ‘dharśan [darśana]’ to the votaries in the pilgrim centres only during stated hours, mostly by day, He stays for ever, in the heart of the Āḻvār, coveted by Him a great deal. This very thought, coupled with the realisation of the fact that the Lord has chosen to grace Tirukkaṭittāṇam, only to please him, has heightened the Āḻvār’s joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “emperumAn is having thirukkadiththAnam as his day time residence only, and is having my heart as his most beloved and mercifully resides in there eternally”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEsam – those who have (unsurpassed) thEjas (glow)  
+amarar – destination for the nithyasUris (eternal residents of paramapadham)  
+vAsam – very fragrant  
+pozhil mannu – having garden  
+thirukkadiththAnaththai – thirukkadiththAnam  
+kOyil – as temple/abode  
+koNdAn – one who had  
+mAyap pirAn – amazing benefactor  
+ena – my  
+val – strong  
+vinai – sins  
+mAyndhu aRa – to destroy  
+nEsaththinAl – due to great attachment towards me  
+nenjam – my heart  
+nAdu – the vast place  
+kudi – as residence (for him)  
+koNdAn – acquired
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The amazing benefactor who had thirukkadiththAnam which is having a very fragrant garden and is the destination for nithyasUris who have unsurpassed glow, as his abode, acquired the vast place of my heart as his residence, to destroy my strong sins, due to great attachment towards me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyap pirAn* – The benefactor who has amazing qualities and activities.
+- *ena val vinai mAyndhu aRa* – To destroy all my sufferings in separation from him; to eliminate all the sufferings which I underwent in mAyakkUththA saying in thiruvAimozhi 8.5.2 “*kANa vArAy enRu kaNNum vAyum thuvarndhu*” (saying “you should come to be seen by me”, my eyes and mouth dried up) with its trace,
+- *nEsaththinAl* – due to the attachment he had towards me.
+- *nenjam nAdu* – \[How is it that the miniscule heart became so vast?\] emperumAn made AzhwAr‘s divine heart to be like paramapadham \[which is three times bigger than this material realm\], by his union and separation.
+- *kudi koNdAn* – He eternally resided there along with his paraphernalia; as said in periyAzhwAr thirumozhi 5.2.10 “*aravaththamaLiyinOdum …*” (emperumAn arrived with his serpent mattress, SrI mahAlakshmi et al into my heart).
+- *thEsaththu amarar thirukkadiththAnaththai* – thirukkadiththAnam, the ultimate destination for nithyasUris who have the glow due to their eternal experiencing of emperumAn.
+- *vAsap pozhil mannu* – Having fragrant garden. To be recited as “*thEsaththamarar thirukkadiththAnaththai kOyil koNdAn, nEsaththinAl nenjam nAdu kudi koNdAn*“.
+</details>
 </details>
 </details>

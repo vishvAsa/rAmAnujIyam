@@ -1,7 +1,6 @@
 +++
 title = "११ नायहन् मुऴुवेऴुलहुक्कूमाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८६ - ११</summary>
 
 नाय कऩ्मुऴु वेऴुल कुक्कुमाय्  
@@ -18,7 +17,7 @@ title = "११ नायहन् मुऴुवेऴुलहुक्कू
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नायकः सकल-सप्त-लोक्या भूत्वा [[सकलसप्तलोकों|सकल-सप्त-लोकीं]] स्वस्य, अन्तः-प्रवेशो यथा स्यात् तथा निधायोद्गीर्य तद्रूपो भूत्वाऽतद्रूपश् च भूत्वा स्थितस्य । केशवस्य चरण-युगलस्योपरि कुरुकापुरी-शठकोपेनोक्ते, परिशुद्ध-सहस्र एतद्-दशकेन भक्ता भवेयुर् दोषं विना ॥ ११ ॥
 </details>
@@ -39,7 +38,7 @@ they will become his faultless devotees:
 पूर्तियागि एळुलोकगळिगू प्रभुवागि \(निर्वाहकनागि\), ऒट्टागि एळु लोकगळन्नू तन्न बायल्लि हॊगिसिट्टु, अवुगळॆल्लवू तानागि, अवुगळिन्द तानु बेरॆयागियू इरुव केशवन ऎरडु तिरुवडिगळ विषयवागि तिरुक्कुरुहूरिन शठगोपनु \(नम्माळ्वाररु\) रचिसि हेळिद निर्मलवाद ऒन्दु साविर पाशुरगळल्लि ई हत्तरिन्दले दुःखसङ्कटगळिल्लदॆये भक्तरागुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वस्यास् सप्त-लोक्याः प्रभुर् अपि निखिलां सप्त-लोकीं निजास्ये
 यो ऽन्तः कृत्वा निगीर्योद्गिरति तद्-अखिली-भूय तद्-भिन्न-रूपः ।
@@ -117,19 +116,19 @@ From them remain apart, will blemishless devotees become.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, कृष्ण-चेष्टितान्य् अभिदधद् [[एतद्दश कमभ्यस्यन्तः|एतद्-दशकम् अभ्यस्यन्तः]], स्व इव [[कृष्ण- भक्ता|कृष्ण-भक्ता]] भवेयुर् इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 नायक इत्य् आदि - सकल-चेतनाचेतनानां नियन्ता सन्, प्रलयापदि श्रीमद्-उदरे निधाय रक्षित्वा, अन्तः-स्थित्या सम्बाधाभावाय बहिर्-लोक-दर्शनं निर्गमय्य, सर्वावस्थायाम् अपि सकलाः पदार्थाः स्व-वचसि यथाऽन्तर्-भवेयुस् तथा तान् प्रकारतया शरीराणि कृत्वा, तद्-विशिष्टः सन् स्थितो ऽपि तद्-गत-दोषैर् असंस्पृष्टो भवति तस्य । केशवस्य चरण-युगलस्योपरि - केशि-हन्तुः सर्वेश्वरस्य चरणयोः । 'पूर्व-दशक उक्तं सर्वेश्वरत्वम् अपि, अत्र दशक उक्तम् - केशि-हन्तुः कृष्णस्यावतारम् अप्य् अनुभाष्य समाप्यते' इत्य् अवदत् । 'कृष्ण एव हि लोकानाम्' (भार॰ स॰ ३८.२३) इत्य् उक्त-प्रकारेण, कृष्ण-विषय एव उच्यत इति वा । परिशुद्ध-सहस्र [[एत- छशकेन|एतद्-दशकेन]] भक्ता भवेयुर् दोषं विना - एतद्-दशकम् अभ्यस्तवन्तः सूरिवद् भवेयुः । [[एतद्द-कघठितत्वात्|एतद्-दशक-घटितत्वात्]] पारिशुद्ध्य-विशिष्टं सहस्रम् इति भावः अथवा, सहस्र-मध्ये, कृष्ण-वृत्तान्त-प्रतिपादकत्वात् पारिशुद्ध्य-विशिष्टम् एतद्-दशकम् इति वा । दोषं [[बिना|विना]] भक्ता भवेयुः - दोषश् चावतारान्तर-गमनम् तं विना कृष्ण-वृत्तान्त-प्रवणा भवेयुः ॥ ११ ॥ (स॰ ३७११)
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आनन्दशीतलितवागनुसन्दधीय कृष्णस्य वीर्यचरितान्यहमादरेण । इत्थं पुरा स्वयमपेक्षितवान्मुनिस्तल्लब्ध्वा समोऽस्ति न ममेत्यवदच्चतुर्थे ॥५४॥ |
@@ -144,7 +143,7 @@ From them remain apart, will blemishless devotees become.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, श्रीकृष्ण प्रभु की अद्भुत चेष्टाओं के प्रतिपादक इस दशक के अभ्यास करने वाले, अपने समान कृष्णभक्त बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -219,5 +218,83 @@ From them remain apart, will blemishless devotees become.
 ई दशकदल्लि श्री शठारिमुनिवररु श्री कृष्णावतारद रास क्रीडादि वैभववन्नु वर्णिसलु उपक्रमिसि-गोपीविहार-गोव वर्धनोद्धारण-काळियमर्दन-अनशयन-वेणुगान-पशुघासन नीळासमाशेष-मल्लनि बर्हण मत्तगजमर्दन- दामोदरबन - पूतनास्तन्यपान-शकटासुरमर्दन - गोकुलवास - कंसवध बक विदारण – वृषभध्वंसन – यमळार्जुन भन त्रिविक्रमचरित - नानावतारगळल्लि शत्रुनाशन बाणासुर सहस्रबाहुच्छेदन-वैदिक पुतानयन भारत समरवन भूभारहरणाद्यने कचेष्टित गळन्नु अनुसन्मान माडि अत्यन सृष्टरागि- “ननगॆ समानरु यारु इदारॆ ? ' ऎन्दु तम्म निस्समत्ववन्नु हेळि, श्रीकृष्णावतार चरित्र गळन्नॆल्ला तावु प्रत्यक्षवागि अनुभविसिदन्तॆये वर्णिसि इरुत्तारॆ. 
 52 
 षष्ठॆ शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learned this decad which speaks about krishNa’s activities, will become an exclusive devotee of krishNa like himself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the result as becoming an exclusive devotee of bhagavAn on having connection with this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muzhu Ezh ulagukkum – for all worlds  
+nAyagan – controller  
+Ay – being  
+muzhu Ezh ulagum – the worlds which are controlled
+
+(to save from total deluge)  
+than – his  
+vAyagam – inside his mouth  
+puga – to enter  
+vaiththu – keep  
+umizhndhu – spit out
+
+(being the antharyAmi)  
+avaiyAy – having them as his body  
+avai allanum – being untouched by their defects  
+Am – being  
+kEsavan – krishNa, who killed kESi (the demon in the form of a horse)  
+adi iNai misai – on the divine feet  
+kurugUrch chatakOpan – AzhwAr  
+sonna – mercifully spoke  
+thUya – faultless  
+Ayiraththu – thousand pAsurams  
+ip paththAl – by this decad (which highlights the krishNAvathAram)  
+thuvaL inRip paththar Avar – will be endowed with ananya prayOjana bhakthi (devotion without any other expectation) towards krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr mercifully spoke this decad among the thousand pAsurams on the divine feet of krishNa, who killed kESi. krishNa, who is the controller of all worlds, made the worlds which are controlled, enter through his mouth, kept them safely and spat them out, having all of them as his body and still being untouched by their defects; by this decad, one will be endowed with ananya prayOjana bhakthi towards krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAyagan* … – Being the controller of all chEthanas (sentient beings) and achEthanas (insentient entities) , protecting them all by placing them in his divine stomach during deluge, letting them out so that they are not compressed for space inside, having them all as his body to have them identified as “thAn” (himself) in all states and forms, and being untouched by their defects even when he has them all as his body.
+- *kEsavan adi iNai misai* – On the divine feet of sarvESvara who is the killer of kESi. It is explained \[by pUrvAcharyas\] that “AzhwAr is speaking together the supremacy which was explained in the previous decad and krishNAvathAram where emperumAn killed kESi which is explained in this decad and concludes here in this manner”. Another explanation – also explained as speaking about krishNa’s aspects/activities only as said in mahAbhAratham sabhA parvam 38.23 “*krishNa Eva hi lOkAnAm*” (krishNa is the cause for all worlds).
+- *thUya Ayiraththu ippaththAl paththar Avar thuvaL inRiyE* – Those who practice this decad will become like AzhwAr. Due to the presence of this decad, the thousand pAsurams are having purity; alternatively – among the thousand pAsurams, since this decad speaks about krishNa’s activities, it can be said as the decad which is having purity.
+- *thuvaL inRiyE paththar Avar* – thuvaL means defect. That is, instead of seeking out other incarnations of emperumAn, they will immerse in krishNAvathAram only.
+</details>
 </details>
 </details>

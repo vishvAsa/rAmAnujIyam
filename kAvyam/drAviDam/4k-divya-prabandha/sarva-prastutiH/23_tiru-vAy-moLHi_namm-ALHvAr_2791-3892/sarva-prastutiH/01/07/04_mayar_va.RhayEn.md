@@ -1,7 +1,6 @@
 +++
 title = "०४ मयर् वऱयॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६० - ०४</summary>
 
 मयर्वऱवॆऩ्मऩत्ते मऩ्ऩिऩाऩ् ऱऩ्ऩै,  
@@ -33,7 +32,7 @@ how could I allow him to leave me?
 नन्न अज्ञानवु तॊलगुवन्तॆ नन्न मनदल्लि नॆलसिरुववनागि, महोन्नतवाद कर्मगळन्ने उण्टु माडुव साटियिल्लद तेजोराशियन्नु, मरॆवु ऎम्बुदे इल्लद नित्यासूरिगळिगॆ आदिकारणनाद \(मूल\) शिशुवन्नु, ननगॆ तक्क सामर्थ्यवन्नु इत्तवनन्नु, एनन्नु हेळि नानु बिट्टुबिडलि\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अज्ञान-नाश-हृतये मम चित्त-संस्थं
 सत्-कर्म-कारकम् उदुज्ज्वल-धाम-पुञ्जम् ।
@@ -43,8 +42,10 @@ how could I allow him to leave me?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मोहं प्रणाश्य मम यो हृदि नित्यवास ज्ञानादिवृद्धिकृदसौ महसां च राशिः । देवाधिदेवमपि मेऽनुमतिं दधानं चेतोहरं मम कथं बत ! सन्त्यजेयम्  
-१९२०
+मोहं [[प्रणाश|प्रणाश्य]] मम यो हृदि [[नित्यवासि|नित्य-वासी]]  
+ज्ञानादि-वृद्धि-कृद् असौ महसां च [[राशि-|राशिः]] ।  
+[[देवाधिदेवमसि मे७नुमतिं|देवाधिदेवम् अपि मे ऽनुमतिं]] दधानं  
+चेतो-हरं मम कथं बत तं त्यजेयम्? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -152,7 +153,7 @@ Round and to root out my ignorance lodged in me firmly?
 + अज्ञान को समूल नष्ट करने के लिये मेरे मन में विराजमान, ज्ञान, विश्वास और भक्ति को देने वाले, मनोहर तेजोमय, नित्यसूरियों के नायक, मेरी अनुमति से प्रवेश पाने वाले भगवान् को, मैं किस प्रकार छोड़ सकता हूं ॥ ४ ॥
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:4. The Lord’s supremacy makes Nammāḻvār not to leave Him**
 
@@ -260,13 +261,9 @@ Apart from the above stated thinking, the Āḻvār goes further and inquires by
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मयव-अज्ञानवु, अ-नाशहॊन्दुवन्तॆ ऎमन नन्न मनस्सिनल्लि, मन्निर्नात-नित्यवासमाडुववनागियू, उय‌ विनैयॆ-(ननगॆ) ज्ञान क्ताद भिवृद्धियन्ने, तरुम – तरुववना गियू, ऒण्-अत्यन्तरम्यवाद, शुडर् कणय्य - तेजोराशियाद मूर्तियागियू, अयर्वु-विस्कृतियु, इल्-इल्लद, अमर‌ कळ् नित्यसूरिगळिगॆ, आदि - कारणभूतनाद अधिपतियागियू, ऎ इश् एनै-(तन्नन्नु आश्रयिसुवुदक्कॆ नन्न सम्मतियन्नु ताने उण्टु 
-सप्तम दशक. 
+[[प्र।|प्र॥]] मयव-अज्ञानवु, अ-नाशहॊन्दुवन्तॆ ऎमन नन्न मनस्सिनल्लि, मन्निर्नात-नित्यवासमाडुववनागियू, उय‌ विनैयॆ-(ननगॆ) [[ज्ञान क्ताद भिवृद्धियन्ने|ज्ञानभक्त्याद्यभिवृद्धियन्ने]], तरुम – तरुववनागियू, ऒण्-अत्यन्तरम्यवाद, शुडर् कणय्य - तेजोराशियाद मूर्तियागियू, [[अयर्वु-विस्कृतियु|अयर्वु-विस्मृतियु]], इल्-इल्लद, अमर‌ कळ् नित्यसूरिगळिगॆ, आदि - कारणभूतनाद अधिपतियागियू, ऎ इश् एनै-(तन्नन्नु आश्रयिसुवुदक्कॆ नन्न सम्मतियन्नु ताने उण्टु [[P77]] माडुववनागियू, (इरुव सर्वेश्वरनन्नु) ऎ९ कॊल्लि – याव न्यूनतॆयन्नु (अवनल्लि) हेळि, र्या- नानु (अवन पादवन्नु आश्रयिसि अनुभवरसवन्नु तिळिद नानु, [[एडुवेनो|विडुवेनो]] - बिडुवॆनो? (ऎन्दिगू बिडलारॆनु.)
 
-77 
-माडुववनागियू, ( इरुव सर्वेश्वरनन्नु ) ऎ९ कॊल्लि – याव न्यूनतॆयन्नु (अवनल्लि) हेळि, र्या- नानु (अवन पादवन्नु आश्रयिसि अनुभवरसवन्नु तिळिद नानु, एडुवेनो - बिडुवॆनो ? (ऎन्दिगू बिडलारॆनु.)
-
-ता॥ (इष्टु सरसनाद इवनन्नु नानु ऎन्दिगू बिडलारॆनॆन्दु हेळुत्तारॆ. नन्न अज्ञानवु नाशहॊन्दुवन्तॆ नन्न मनस्सिनल्लि नित्यवा सव माडुत्तॆ, ननगॆ ज्ञानक्कागि वर्धकनागिद्दु, दिव्यतॆबोराशि यागि, नित्यसूरीश्वरनागि, ननगॆ तन्न आमुख्यवन्नु०टुमाडुवव नागिरुव सर्वेश्वरनन्नु (अवन यावविधवाद न्यूनतॆयन्नु हेळि) नानु बिडुवॆनो ? (ऎन्दिगू बिडलारॆनॆन्दु तात्पय्य.)
+ता॥ (इष्टु सरसनाद इवनन्नु नानु ऎन्दिगू बिडलारॆनॆन्दु हेळुत्तारॆ. नन्न अज्ञानवु नाशहॊन्दुवन्तॆ नन्न मनस्सिनल्लि [[नित्यवा सव माडुत्तॆ|नित्यवासवं माडुत्त]], ननगॆ [[ज्ञानक्कागि वर्धकनागिद्दु|ज्ञानभक्त्यादिवर्धकनागिद्दु]], [[दिव्यतॆबोराशि यागि|दिव्यतेजोराशियागि]], नित्यसूरीश्वरनागि, ननगॆ तन्न [[आमुख्यवन्नु०टुमाडुवव नागिरुव|आभिमुख्यवन्नुण्टुमाडुववनागिरुव]] सर्वेश्वरनन्नु (अवन यावविधवाद न्यूनतॆयन्नु हेळि) नानु बिडुवॆनो? (ऎन्दिगू बिडलारॆनॆन्दु [[तात्पय्य.|तात्पर्य.)]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -274,5 +271,115 @@ Apart from the above stated thinking, the Āḻvār goes further and inquires by
 \(i\) In the preceding song, the Āḻvār acknowledged the Lord’s benevolence in rooting out all his ignorance. This is exactly what he had prayed for in his supplication to the Lord in the very first song of his first work (Tiruviruttam). Having achieved his purpose, can the Āḻvār now afford to forget the Lord? No, having removed all the vestiges of ignorance in the Āḻvār, the Lord continually resides in his mind, shutting out effectively the further growth of nescience in him. And what more? He is continually heaping upon the Āḻvār torrents of wisdom (Jñāna) and love (Bhakti). A beautiful bundle of brilliance, He is also the first Lord of the ‘Nitya Sūrīs’ (Eternal Heroes). How can the Āḻvār get himself divested of One, so great and so charming, ever inducing in him a passionate desire to be very close to Him? Thus, nothing is wanting on the Lord’s side to admit of a divorce from Him. If at all one wishes to throw odium on such a loving Lord, it can only be a sin-contrived dodge, like the one in the following anecdote:
 
 \(ii\) A peasant boy who visited his father-in-law, was asked by the latter to help him to work a water-lift. The two of them started the work early in the morning and the boy who was high up on the lift, naturally felt tired when it was past mid-day. The father-in-law did not, however, have the courtesy to give the young son-in-law the much-needed relief. There upon, the latter, in sheer exasperation, spat on the back of the elder, just to provoke him. “How cool!” exclaimed the elder and went on with the work. The boy sharply jumped down, saying, “Better get hold of one who will spit on you hot!”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मयर्वऱ ऎऩ्मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै  
+उयर्विऩैयेतरुम् ऒण्चुटर्क्कऱ्ऱैयै  
+अयर्विल् अमरर्कळ् आतिक्कॊऴुन्तै, ऎऩ्  
+इचैविऩै ऎऩ्चॊल्लि याऩ्विटुवेऩे.  
+
+mayarvaRa en manattE manninAn tannai [[P193]] uyarvinaiyE tarum oN SuDark kaRRaiyai ayarvil amarargaL Adik kozhundai, en iSaivinai en Solli yAn viDuvEnO.
+
+"What fault can one find with my sweet Lord who permanently stays in my mind and removes all ignorance, who only keeps on elevating me higher and higher in my knowledge and devotion with His supreme brilliance, and who is the eternal sustenance and the Lord for all the deva-s? (There is no fault of any kind that can be found in Him that can justify my leaving Him.)"
+
+svAmi DeSikan captures the gist of this pASuram through the words "tyAge hetu ujjhitasya" – He who is devoid of any reason whatsoever that can justify someone leaving Him - en Solli yAn viDuvenO? (tyAga – to leave, to abandon; hetu- reason; ujjhita – to abandon, leave, quit; to avoid, escape from). AzhvAr points out why it is impossible to move away from Him, even if he wanted to. BhagavAn has entered his mind of His own accord, and has removed his ignorance and filled it with true knowledge (mayarvaRa manattE manninAn); BhagavAn only keeps elevating the enjoyment of Him by AzhvAr (uyarvinaiyE tarum); He keeps illuminating AzhvAr's mind ever more by His unexcelled brilliance, and in fact He shines brilliantly as if He has derived immense benefit by occupying AzhvAr's mind (oN SuDark kaRRai); the joy He gives is equal to the joy that the deva-s derive from worshipping Him (ayarvu il amarar Adik kozhundu); and, BhagavAn is occupying AzhvAr's heart and mind exactly as AzhvAr desires (en iSaivinai). Thus, there is no cause or ground on which AzhvAr sees that one can even consider not worshiping Him. AzhvAr can't see a justification for anyone leaving Him by saying that their aj~nAnam continues, or that He is too far away to attain, or that He is really interested in someone else, or that He is not helping us, or that His Supremacy is not adequate enough and there is someone else who is truly more supreme, or that He is looking for some help in return from us. There is absolutely no cause for not worshiping Him - He is a delight to worship – sevanam svAdu.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+AzhwAr says that there is no termination of his communion with emperumAn in any manner.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr says that he does not have any reason to give up the association of mahOpakArakan (the one who has done great favours) who convinced AzhwAr by showing his divine form/nature and mingled with AzhwAr like he would mingle with nithyasUris.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says there is no reason to give up on emperumAn who is enjoyable.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Fourth pAsuram – See nanjIyar”s introduction. Because, previously he said “*ayOgyan*” (unqualified) and shied away from emperumAn, now he is saying “*ini vidEn*” (I won’t leave him any more).
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – Some ask AzhwAr – First you said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this samsAram \[material life\] any more) and your desire was fulfilled (in arumpadham, previous pAsuram “*mAyap piRavi mayarvaRuththEnE*” \[I eliminated any further births in this samsAram\] is highlighted). Should you not stay calm/relaxed (let him go free now and hold on to him later) now? AzhwAr replies “How can I give up on him?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mayarvu – ignorance  
+aRa – to remove  
+en manaththE – into my heart/mind  
+manninAn thannai – residing eternally  
+uyarvinaiyE – increasing my gyAnam, bhakthi etc  
+tharum – one who gives  
+oN – being infinitely enjoyable  
+sudark kaRRaiyai – having a radiantly shining form  
+ayarvu – forgetfulness  
+il – not having  
+amarargaL – for the nithya sUris  
+Adhik kozhundhai – being the leader (who sustains them etc)  
+en isaivinai – one who has full control over my acceptance (to approach him)  
+en solli – what reason can I say  
+yAn – me (who knows about him)  
+viduvEn – give up
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What reason can I say to leave emperumAn who is residing in my heart removing my ignorance, who bestowed me increase in my knowledge, devotion etc., who has a radiantly shining form, who is the leader of nithyasUris who do not have forgetfulness etc., and thus sustaining them and who controls my mind in accepting him also?
+
+AzhwAr asks – Would I give up on him saying:
+
+- he did not remove my ignorance \[he did\]
+- he is too far from me \[he is within me\]
+- he is not great \[he is\]
+- he is not radiant \[he is\]
+- he is not enjoyable \[he is\]
+- I have full control over my actions \[he has full control over my actions\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mayarvu aRa* – eliminating agyAnam (ignorance) along with its vAsanA (impressions)
+- *en manaththE manninAn thannai* – to prevent ignorance entering my mind, he entered in my heart and positioned himself like an immovable plant/tree. Just like an emperor will not leave his main centres of the kingdom, emperumAn stays in my heart as if there is no other place to stay for him.
+
+Being situated there, what does he do?
+
+- *uyarvinaiyE tharum* – he will bestow me gyAnam (knowledge), visramba (confidence/conviction) and bhakthi (devotion). Also explained as – he gives such greatness to even walk on the heads of yama dharmarAja et al.
+- *tharum* – not satisfied with giving once, he will be giving eternally. Many pAsurams are quoted to establish that bhagavAn gives great devotion to AzhwAr – thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya*” (so much love like an ocean), thiruvAimozhi 7.3.6 “*kAdhal kadalin migap peridhAl*” (AzhwAr’s love towards emperumAn is bigger than ocean), thiruvAimozhi 7.3.8 “*nIL visumbum kazhiyap peridhAl*” (my love for emperumAn is greater than the space which accommodates all of material creation), thiruvAimozhi 10.10.10 “*sUzndhadhanil periya*” (greater than all 3 thathvams – chith, achith and Iswara) \[This also shows the progressive development of AzhwAr’s devotion/love towards bhagavAn\].
+- *oN sudark kaRRaiyai* – showing great radiance by doing this (bestowing knowledge etc) and thinking that I (AzhwAr) helped him (emperumAn) instead of his helping me. it can also be explained as AzhwAr revealing the beauty of emperumAn which attracted him. This is similar to srIvishNu purANam 1.9.63 “*thEjasAm rAsimUrjitham*” (one who shines like collection of radiant rays and who has the valour to demolish his enemies).
+
+Such emperumAn who helped me as if its a favour to himself – does he not have anyone who would enjoy him?
+
+- *ayarvil amarargaL Adhik kozhundhai* – there is abundant number of persons (nithyasUris) who cannot sustain themselves, when bhagavAn does not show his favours (mercy). bhagavAn is the one who sustains nithyasUris who cannot ever forget him for even a moment and undoubtedly enjoy him all the time.
+- *en isaivinai* – he himself entered my heart and ensured that I will not leave him saying I am unqualified.
+- *en solli yAn viduvEnO* – Why should I leave him?
+  - Should I leave him saying there is a little bit of ignorance left? (*mayarvaRa*)
+  - Should I leave him since he eliminated my ignorance, yet stayed away from me? (*en manaththE manninan*)
+  - Should I leave him since he did not continue to bestow good things? (*uyarvinaiyE tharum*)
+  - Should I leave him since he expected some thing back from me for his favours? (*oN sudark kaRRaiyai – explaining this as auspicious quality*)
+  - Should I leave him since he does not have physical beauty? (*oN sudark kaRRaiyai – explaining this as physical form*)
+  - Should I leave him since he does not have enough supremacy? (*ayarvil amarargaL Adhik kozundhai*)
+  - Should I leave him since I attained him out of my own efforts? (*en isaivinai*)
+</details>
 </details>
 </details>

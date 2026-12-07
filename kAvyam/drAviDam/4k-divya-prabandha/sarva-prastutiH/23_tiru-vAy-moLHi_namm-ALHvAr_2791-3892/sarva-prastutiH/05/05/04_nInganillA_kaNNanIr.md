@@ -1,7 +1,6 @@
 +++
 title = "०४ नीङ्गनिल्ला कण्णनीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८० - ०४</summary>
 
 नीङ्गनिल्लाक् कण्ण नीर्गळॆऩ्ऱु  
@@ -18,7 +17,7 @@ title = "०४ नीङ्गनिल्ला कण्णनीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 निवारणे न विरमन्ति नेत्रजलानीति मातरश् च कुप्यथ, मया दर्शनानन्तरम् । पुष्प-शीतल-माला-शीतल-तुलसी स्वर्ण-किरीटं विग्रहश् च, उचित-भासमान-क्षौमं कटि-सूत्रं च पापिष्ठाया मम पार्श्व एव ॥ ४ ॥
 </details>
@@ -39,7 +38,7 @@ are always before me: I am pitiful:”
 इवळ कण्णीरु निल्लिसिदरू निल्लवु ऎन्दु तायन्दिराद नीवु नन्नन्नु दण्डिसिदिरि. जेनु तुम्बिद उपवनगळ तिरुक्कूरुङ्गुडिय परमपुरुषनन्नु नानु कण्ड बळिक, अवन सुन्दरवाद तम्पाद हारवू तण्णनॆय तुलसियू, चिन्नद किरीटवू, आकर्षक रूपवू, हॊन्दिकॆयागि तोरुव पीताम्बरवू, चिन्नद उडिदारवू, पापियाद नन्न मग्गुलल्लिये काणुत्तिवॆयल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (नित्यं) रुद्धा बाष्प-सरिद् दृशोर् अविरतेत्य् अम्बाश् च कुप्यन्ति मां
 [[मध्वा श्रीद्ध|??]]-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -105,7 +104,7 @@ All these beside this sinner do always shine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 रक्षणार्थं धृतः किरीटः, एकावली माला[^5_4_2] पीताम्बर-गुण एतत्-प्रभृतयः, पार्श्वे स्थित्वा मां बाधन्त इत्य् आह ।
 
@@ -113,14 +112,14 @@ All these beside this sinner do always shine.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 निवारणेन विरमन्ति नेत्रजलानीति — तस्य स्वयम् निवारणे नेत्र-जलानि न निवार्यन्ते । यद्वा निवारणे क्रियमाणे ऽपि न विरमन्ति — अतीव न विरमन्ति इत्य् अर्थः । मातरश् च कुप्यथ — युष्माकम् नेत्राणि आनन्दानुस्रावम् अपि न जानन्ति किम् ? [[मधुशानीत्यादि|मधु-शाखिनीत्यादि]] — तत्र उद्याने मधु शोषयितुम् न शक्नुथ, अहम् मम नेत्र-जलम् विरमयामि । अस्य नेत्र-जलस्य सह्यः (रा॰ कि॰ ३६) तस्मिन् ग्रामे भोग्यतेव भवति । मया दर्शनानन्तरम् — तस्य स्वाभाविकम् उत्कर्षम् जानन्त्या मया दर्शनानन्तरम् । पुष्प-शीतलेत्यादि — उभय-विभूत्य्-अर्थम् प्रधानतया समर्पित-दर्शनीय-शीतल-च्छविमत्-[[च्छविमत्तुलस्य|तुलस्याः]] द्वितीय-माला, उभय-विभूतिः अपि स्व-किरीटे यथा अन्तर्भवेत् तथा धृतम् [[किरीटस्|किरीटम्]], तस्या मालायास् तस्य किरीटस्य चानुरूपो विग्रहः; "अयम् एव मालायाः किरीटस्य चानुरूपः" इति विग्रहम् उद्धृत्य दर्शयितुम् योग्यः । [[विग्रहश्व|"विग्रहश् च"]] इत्य् उच्यते किल इति विद्धो भवेत् । उचितम् भासमानम् क्षौमम् — [[श्रीमत्यवलग्ने|श्रीमत्य् अवलग्ने]] विकसितम् इव तस्य अनुरूपतया भासमानम् श्रीपीताम्बरम् च । कटिसूत्रम् च पापिष्ठाया मम पार्श्व एव — अनुभवेन स्थितेः, प्रत्यक्षतया भान-निवृत्तेश् च प्रतिबन्धकम् महा-पापम् अकरवम् । पार्श्वे स्थित्वा प्रकाशन्ते, अनुभव-योग्या न भवन्ति । परिष्वङ्गाय प्रदानम्, [[विप्रकर्षस्थिति|विप्रकर्ष-स्थितिम्]] च न करोति ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — जगत् रक्षा के निमित्त धारण किया हुआ किरीट, मुक्ताहार, पीताम्बर, कटिसूत्र प्रभृति, मेरे सम्मुख अवस्थित होकर मुझे पीड़ा पहुँचा रहे हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -177,5 +176,150 @@ All these beside this sinner do always shine.
 प्र कण्ण‌ कळ् - (इवळ) कण्णुनीरिन प्रवाहगळु, नीज् - होगुवन्तॆ, निल्ला निल्लुवुदे इल्ल ; ऎनु-ऎन्दु, अनैयरु-जननि दुराद नीवू मुनिति‌-कोपिसिकॊळ्ळुत्तिद्दीरि, तेकॊळलॆ- मधुभरितवाद वृक्षषण्डगळुळ्ळ, तिरुकुुडि - तिरुक्कुट्टुडिय नम्मिय्य-स्वामियन्नु, र्नाकण्ण र्पि-नानु कण्डमेलॆ, पूम्-स्पृह णीयवाद, तण् शीतळवाद (श्रमहरवाद), मालै-मालारूपवाद, तण्तुायुम्-रम्यवाद तुळसियू, पॊन्मुडियुम् - सुवर्ण किरीटवू, वडिवुम् - (दिव्यसौन रवुळ्ळ) अवन मूर्तियू, पाज्य - चॆन्नागि हॊन्दिकॊण्डु, तोनुम्-प्रकाशिसुव, पट्टु-पीताम्बरवू, नाणु उडिदारवू, पाविर्ये- (इवुगळन्नॆल्ला अनुभविसुव भाग्य विल्लद, पापिष्ठॆयाद नन्न, पक्कत्तवे-पार्श्वदल्ले निन्तिवॆ.
 
 ता॥ इवळ कण्णु नीरिन प्रवाहगळु निल्लुवुदे इल्लवॆन्दु जननिय राद नीवू कूड नन्न विषयदल्लि कोपिसिकॊळ्ळुत्तिद्दीरि. नानो आ (मधुभरित वृक्षपरिवृतवाद) तिरुक्कुब्दु डिनम्बियन्नु कण्डमेलॆ, आ स्वामिय दिव्यतुळसीमालॆय, स्वर्णकिरीटवू, अवन दिव्य मूर्तियू, दिव्यपीताम्बरवू, दिव्य काञ्चीदामवू (वापिष्ठॆयाद) नन्न पार्श्वदल्लि निन्तिवॆ. (नानु इवुगळन्नॆल्ला स्पर्शिसि संश्लेषवं पडॆयुव भाग्यविल्लद पापिष्ठॆयागिदेनॆन्दु भाववु)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says “The divine garland on his divine shoulders, his garments etc are staying close to me and tormenting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “nambi‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. parAnguSa nAyaki says “The crown which he adorns for the protection \[of others\], his garland, the way he is wearing his garments etc are staying close to me and tormenting me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNA nIrgaL – (her) tears  
+nInga – flow  
+nillA – not stopping  
+enRu – saying that  
+annaiyarum – you who engaged me in nambi to start with  
+munidhir – are scolding;  
+thEn – honey  
+koL – containing  
+sOlai – having gardens  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
+nAn – I (who rejoice his supremacy)  
+kaNda pin – after enjoying  
+pU – enjoyable  
+thaN – invigorating  
+mAlai – in the form of a garland  
+thaN thuzhAyum – fresh thuLasi  
+pon – attractive, highlighting his supremacy  
+mudiyum – crown  
+vadivum – form (which matches that garland and crown)  
+pAngu – fitting (the divine waist)  
+thOnRum – appearing  
+pattu – silk garment  
+nANum – waist string (which is worn on top of the garment)  
+pAviyEn – having me who is having the sin (of not attaining and enjoying the same, while they shine inside),  
+pakkaththa – came in close proximity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying nambi of thirukkuRungudi which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nInga nillA  kaNNa nIrgaL* – While he left, the tears are not leaving. Alternative explanation – Not stopping. Another explanation – “*nIkka nillA*” (to be wiped off by the mothers) has become “*nInga nillA*” – i.e., as they wipe the tears off, it keeps flowing.
+- *annaiyarum munidhir* – Have your eyes not shed happy tears? \[Why are you scolding me for shedding happy tears?\]
+- *thEn koL* … – Only if you can stop the flow of honey in those gardens, I can stop my tears. It appears that the cause for these tears is the enjoyability of this divine abode of thirukkuRungudi.
+- *nAn kaNda pin* – After I who know his natural supremacy, have seen it.
+- *pUn thaN* … – Highlighting that he is the lord of both spiritual and material realms, attractive cool fresh thuLasi garland, the divine crown which is worn to highlight that he conducts both the realms, and the form which matches that garland and crown; it is easy to determine that “he is the deserving person for this garland and crown”. nanjIyar with great emotions would mercifully say “*vadivum enbadhE*” (she is counting his form amidst enjoying the ornaments).
+- *pAngu thOnRum pattum* – The divine pIthAmbaram (yellow garment) which appears to have naturally grown out of the waist in the most fitting manner.
+- *nANum* – waist string.
+- *pAviyEn pakkathavE* – I have committed a great sin that he is neither presenting me himself to enjoy nor hiding himself in such realistic visualization. While he is appearing in close proximity, I am unable to enjoy him. He is neither letting me embrace him nor moving away from me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. parAnguSa nAyaki says “nambi‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
+
+*nInga nillA kaNNa nIrgaL enRu annaiyarum munidhir*  
+*thEn koL sOlaith thirukkuRungudi nambiyai nAn kaNda pin*  
+*pUndhaN mAlaith thaNduzhAyum pon mudiyum vadivum*  
+*pAngu thOnRum pattum nANum pAviyEn pakkaththavE*
+
+You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying nambi of thirukkuRungudi which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चतुर्थ पासुरम में, पराङ्कुश नायिका (भगवद-रंग में आकंठ डूबे हुए श्री नम्माऴवार) कहती हैं—’हमारे परम आराध्य प्रभु ‘नम्बि’ के वे दिव्य और विशिष्ट परिधान (पीतांबर आदि दिव्य वस्त्र), अब निरंतर मेरे अत्यंत सन्निकट बने रहते हैं और मुझे अपनी पावन छाया में समेटे रखते हैं।’
+
+**चतुर्थ पासुरम –**
+*नीङ्ग निल्ला कण्ण नीर्गळ् ऎन्ऱु अन्नैयरुम् मुनिदिर्  
+तेन् कॊळ् सोलैत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+पून्दण् मालैत् तण्डुऴायुम् पॊन् मुडियुम् वडिवुम्  
+पाङ्गु तोन्ऱुम् पट्टुम् नाणुम् पावियेन् पक्कत्तवे*
+
+हे मेरी माताओं! आप ही वे थीं जिन्होंने पूर्व ही मुझे प्रभु ‘नम्बि’ के इस अनुराग-पाश में बांधा था। किंतु आज आप ही मुझे यह कहकर झिड़क रही हैं कि “इसकी आँखों से बहने वाली अश्रु-धाराएँ भला थम क्यों नहीं रहीं!” किंतु जब से मैंने मधुर मकरंद से परिपूर्ण उपवनों से सुशोभित उस पावन धाम ‘तिरुक्कुऱुङ्गुडि’ के चित्ताकर्षक प्रभु ‘नम्बि’ के दिव्य सौंदर्य का रसपान किया है, तब से मुझ जैसी अल्पभागिनी के अत्यंत सन्निकट एक आलौकिक दृश्य उपस्थित हो गया है। उनकी वह नवीन और सुगंधित तुलसी-माला जो मन को परम आनंद और नव-ऊर्जा से भर देती है, उनकी सर्वोच्च सत्ता और संप्रभुता को उद्घोषित करता उनका वह दीप्तिमान स्वर्ण-मुकुट, उनके दिव्य स्वरूप पर सर्वथा सुशोभित उनका वह पीतांबर (रेशमी वस्त्र), और उनकी कटि पर बंधा हुआ दिव्य कटिबंध (करधनी)… यह सब साक्षात मेरे अत्यंत निकट खींचे चले आए हैं और मुझे अपनी पावन छत्रछाया में समेटे हुए हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। मेऩ्मै पॊलियुम् नमबियिऩ् तिरुमेऩि अऴगिऩ् उयर्त्ति ऎऩ् अरुगिल् वन्ददु ऎऩ्गिऱाळ्।
+
+*नीङ्ग निल्ला कण्ण नीर्गळ् ऎऩ्ऱु अऩ्ऩैयरुम् मुऩिदिर्*  
+*तेऩ् कॊळ् सोलैत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*पून्दण् मालैत् तण्डुऴायुम् पॊऩ् मुडियुम् वडिवुम्*  
+*पाङ्गु तोऩ्ऱुम् पट्टुम् नाणुम् पावियेऩ् पक्कत्तवे*
+
+इवळ् कण्णीर् कुऱैयविल्लै ऎऩ्ऱु नम्बि विषयत्तिल् मूट्टिऩ ताय्मार्गळाऩ नीङ्गळुम् कोबप्पडुगिऱीर्गळ्। तेऩैयुडैय सोलैगळैक्कॊण्ड तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् अऩुबवित्त पिऩ्बु अऩुबविक्कत् तगुन्ददाय् कुळिर्च्चियाय् मालै वडिविल् इरुक्कुम् सॆव्वित् तिरुत्तुऴायुम् अवऩ् परत्वत्तैक् काट्टुम् विरुम्बत्तक्क किरीडमुम् तिरुमेऩियुम् अदऱ्कुत् तगुन्द पट्टाडैयुम् अरैनाणुम् अरुगिले सॆऩ्ऱु अऩुबविक्क मुडियाद पाबत्तैयुडैय ऎऩ् अरुगिल् वन्दऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 4:**  
+परांकुश नायकियु हेळुत्ताळॆ “ नंबिय दिव्य मत्तु विशिष्टवाद अलंकारगळु अवर श्रेष्ठत्ववन्नु निरूपिसुत्तदॆ मत्तु ननगॆ तुंबा हत्तिरवागिदॆ”.  
+  
+***नीङ्गनिल्ला क्कण्णनीर्गळ् ऎन्‍ऱु अन्नैयरुम् मुनिदिर्  
+तेन्‍कॊळ् शोलै त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्दपिन्  
+पून्दण्‍मालै त्तण्डुऴायुम् पॊन् मुडियुम् वडिवुम्  
+पाङ्गु तोन्‍ऱुम् पट्टुम् नाणुम् पावियेन् पक्कत्तवे॥***  
+  
+नीवु मॊदलु नंबिय मेलॆ नन्न मनस्सन्नु व्यस्तगॊळिसि, ईग नन्नन्नु बैयुत्तिद्दीरि “अवळ कण्णीरु निल्लुत्तले इल्ल “ ऎंदु. तिरुक्कुरुंगुडिय नंबियन्नु आनंदिसिद मेलॆ , ऎल्लि उद्यानवनगळल्लि मधुवु तुंबि तुळुकुत्तदॆयो, अवर हसिराद तुळसियु मालॆय रूपदल्लि उत्तेजकवागिदॆयो, अवर आकर्षकवाद किरीटवु अवर सर्वश्रेष्ठत्ववन्नु तोरिसुत्तदॆयो, अवर रेश्मॆ वस्त्रगळु अवर मैकट्टिगॆ सरिहॊंदुत्तदॆयो अवर सॊंटद डाबु ऎल्लवू ई पापियाद नन्न हत्तिर बरुत्तिवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  “नंबि यॊक्क आधिपत्यान्नि चूपिंचे वारि विशेष दिव्य वस्त्रालंकरण ऎप्पटिकी ना मनस्सुलो निलिचि उंटुंदि” अनि परांगुश नायकि तॆलुपुतुंदि.
+
+नींग निल्ला क्कण्ण नीर्गळ्‌ ऎन्ऱु अन्नैयरुं मुनिदिर्  
+तेन् कॊळ्‌ शोलै त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+पून्दण्‌ मालै त्तण्दुळायुं पॊन् मुडियुं वडिवुं  
+पांगु तोन्ऱुं पट्टुं नाणुं पावियेन् पक्कत्तवे (4)
+
+मुंदु नुंडि नंबिवैपु नन्नु तोसिंदि नुव्वु, इप्पुडु नन्नु “आमॆ कन्नीळ्लु आगडं लेदु” अनि माटलंटुन्नावु; तेनॆलु कारे तोटलु कलिगि उन्न तिरुक्कुरुंगुडिलो  ताजा तुळसि माललनु धरिंचि आकट्टुकुने स्वरूपमुतो उन्न नंबिनि अनुभविंचिन तरुवात, अतनि आधिपत्यान्नि ऎत्तिचूपे आकर्षणीयमैन अतडि किरीटमु, अतडि स्वरुपानिकि चक्कगा हत्तुकॊनि उन्न पट्टु पीतांबरमु, अतडि तीग लांटि सन्निनि नडुमु मॊदलैनवि नन्नु आकर्षिंचि नाकु दग्गरैनायि. इप्पुडु इक्कड तप्पॆवरिदि?
+</details>
 </details>
 </details>

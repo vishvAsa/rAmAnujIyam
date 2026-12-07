@@ -1,7 +1,6 @@
 +++
 title = "०२ तुणैयुं शार्ममागुवार्पोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७४ - ०२</summary>
 
 तुणैयुं शार्ममागुवार्पोल् शुऱ्ऱत्तवर्पिररुम्  
@@ -14,7 +13,7 @@ title = "०२ तुणैयुं शार्ममागुवार्प
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सहाया अपाश्रयाश् च भवन्त इव बान्धवा अन्ये च, उपगतम् ऐश्वर्यम् अस्ति चेज् जलूकावच् चूषेयुः । शरेणैकेन सप्त तरूंश् च विद्धवन्तम् अस्मत्-काल-मेघम्, प्रतिभूरित्यादि - प्रतिभूर् इत्य् उज्जीवन-प्राप्तिम् अन्तरा नास्ति पश्यतार्थः । ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ He is like a boat in the storm of life.
 निम्म बन्धुगळू, सम्बन्धिकरू, निम्म सुखदुःखगळल्लि निमगॆ जॊतॆयागिरुवन्तॆयू, आप त्तु बन्दकालदल्लि निम्मन्नुरक्षिसुववरन्तॆयू, ताम पडॆयबहुदाद सम्पत्तु निम्म कैयल्लिरुवव रॆगू अट्टॆहुळुगळन्तॆ, निमगॆ अण्टिकॊण्डिद्दु निम्मसम्पत्तन्नु इतर ऎल्लाऐश्वर्यवन्नू हीरिबिडुव रु. अष्टु सालदॆम्बन्तॆ अवरे निम्मन्नु रक्षिसुववरु ऎम्ब भ्रमॆयन्नु निमगॆ उण्टुमाडुवरु. आद्दरिन्द निम्म बन्धुगळू स्नेहितरू निम्मन्नु कापाडुवरॆम्ब भ्रमॆयन्नु बिट्टुबिडि. आदरॆ, ऒन्दे ऒन्दु बाणदिन्दले एळुमरगळन्नू नाशपडिसिद श्रीरामचन्द्रनन्नु, इन्नेनु मळॆसुरिसुव मोडदन्तिद्दु करुणॆयन्ने हरिसुववनन्नु आश्रयिसि, नम्म जीवनवन्नु सार्थक माडिकॊळ्ळबेके विनः बेरॆयारन्नो आश्रयिसि प्रयोजनवे इल्लकाणिरि”. ऎन्दु आऴ्वाररु नमगॆ बुद्धिवाद हेळु त्तारॆ. (ऎच्चरिकॆ कॊडुत्तारॆ)
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 साहाय्याश्रयदा भवन्त इव ते ते बान्धवाश् चाऽपरे
 नेदिष्ठा यदि सम्पद् अस्ति [[सुसुस्वादा|??]] जलूका यथा ।
@@ -84,13 +83,13 @@ Take note, pinning your faith on others.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 उपकारकवत् स्थित्वा स्व-प्रयोजनान्य् एव साधयितुं विचारयतोऽविश्वसनीयान् विहाय, निर्हेतुकं विश्वास-जनकस्य [[अपत्खस्याश्रयणं|आपत्सखस्याश्रयणं]] विना प्रयोजनं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P363]] सहाया इत्यादि - सहायत्वं नाम - "एकं दुःखं सुखं च नौ" (रा॰ कि॰ ५.१८) इति तुल्यं सुख-दुःखानुभवितृत्वम् । अपाश्रया नाम - शरणाभाव-दशायां स्वयम् एव शरण-भूताः । पाण्डवानां वन-वासेऽसहायता-दशायां मुख-प्रदर्शनं, द्रौपदीं जित्वाऽऽदाय गमन-समये "जगाम तां भार्गवकर्म-शालाम्" (महाभारते) इति, तैर् उषिते कर्मगृहे[^363_7] प्रविश्य मुखं प्रदर्श्य सह एव शयित्वा रोदनं च कृत्वा सहायो ऽभवद् यथा, भगदत्तेन क्षिप्तां शक्तिम् अर्जुनं पराकृत्य स्वस्य वक्षसि धृत्वा रक्षणं भवन्त इव - स्वेषाम् अबन्धुत्वानुगुणं दूरे [[स्थितिम कुर्वन्तः|स्थितिम् अकुर्वन्तः]], कुर्वन् कृष्ण इव स्थिताः । "रक्षका" इति भ्रमो यथा स्यात् तथा वर्तेरन् । बान्धवा अन्ये च - ज्ञातयो ऽन्ये च विद्यमानाः । उपगतमित्यादि - हस्त-लभ्यम् ऐश्वर्यम् अस्ति चेत्, "अस्य पार्श्वे स्वेषां प्रयोजनम् अस्ति" इति ज्ञायते चेद् इत्य् अर्थः । स्वेषां समीपे ऽस्यैकं प्रयोजनम् अस्ति इति ज्ञायते चेद् इति वा । जलूकावच् चूषेयुः - रक्त-स्पर्श-निवृत्त्याकर्षण-समये, अस्य हितकारिण इव भवन्ति ते । तथैव, उपकारं प्राप्ता इव न स्वीकुर्युः, किन्तु हितकारिण इव स्वीकृत्योपजीवेयुः । "त्वन्-निकटे धनम् अस्ति चेत् स्वीकुर्युः, तन् मय्य् आरोप्य स्थापय" इति तस्य हितकारिणो भवन्त उपजीवेयुः । शरेणेत्यादि - "एकेन महेषुणे" (मूल॰ रा॰ ६६) इति हस्त आगतेन एकेनेषुणा, महाराजः, असहायो भीतः, ज्येष्ठ-भ्रातृ-शत्रुकः, मनुष्य-सञ्चार-शून्ये ऽरण्ये तिष्ठन्, स्वामिनं बालस्वामिनं च दूराद् अवलोक्य, "[[प्रेषितौं|प्रेषितौ]]" इति भीतः प्रधाव्य श्री-मारुतिं प्रेष्य, ज्ञापितवान् अनन्तरम्; "वयं तव कार्यं कर्तुं शक्नुमः" इति तप्तायः-पिण्डं धृत्वा विश्वासम् उत्पाद्य तस्य कार्यम् अकरोत् किल । सप्त तरूंश् च विद्धवन्तम् - एकेन द्वाभ्यां वा महाराजस्य अतिशङ्कायां निवृत्ति-योग्यायां सत्याम् अपि, सप्त च तरून् विद्धवन्तम् । अस्मत्-काल-मेघम् - अस्मद् इति - आश्रिता उच्यन्ते; यद्वा, आत्मनि बहु-वचनम्, महाराजस्यार्थे कृतं स्वार्थे कृतम् इत्य् अनुसन्धाय वर्तमानत्वाद् वा । काल-मेघम् - परमोदारम् । तस्य प्रकारो ऽयं [[चेस्माभिस्तस्य|चेद् अस्माभिस् तस्य]] कर्तव्यं किम्? इति चेत्, प्रतिभूरित्यादि - दातव्य एक उपहारो नास्ति, उक्ति-मात्रम् एव अलम् । "मम कार्यं तवैव भरः" इत्य् एकस्या वार्तायाः तस्यार्थे व्ययः कर्तव्यः । नास्ति पश्यतार्थः - बहिः कस्यचिद् आश्रयणेन किञ्चित् प्रयोजनं नास्ति । बहिर् आश्रयणे क्लेशं प्राप्तुं केचन सन्ति; प्रयोजन-रूपं किमपि नास्ति ॥ २ ॥ [[P364]]
 
@@ -99,7 +98,7 @@ Take note, pinning your faith on others.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपकारक सदृश बनकर अपने स्वार्थ को साधने के इच्छुक इन अविश्वासियों को छोड़कर, निर्हेतुक विश्वास के उत्पादक व आपत्काल के सखा सर्वेश्वरका आश्रय लेनेके अतिरिक्त और किसी के आश्रयण से कोई लाभ नहीं है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -161,5 +160,94 @@ Take note, pinning your faith on others.
 \(i\) (The earthly relations flock, in strength, to those enjoying wealth and opulence, just to grab whatever they can. These are veritable parasites, putting on the garb of well-wishers and benefactors and are least dependable. On the other hand, the Lord succours even those who are sceptical and entertain doubts about His strength and dispensation. Sugrīva’s attitude towards Lord Rāma, even after He had promised to relieve the distress of the former by slaying Vali, the powerful monkey king, is the pointer. Sugrīva’s doubts about Śrī Rāma’s ability to vanquish the formidable Vāli were dispelled only after He ably demonstrated His strength and skill by (1) Kicking off, to an enormous distance, the skeleton of Dundubi, the Rākṣasa, slain by Vāli, after a long and grim struggle and (2) sending a powerful shaft which pierced the Seven *Sāl* trees and the seven worlds beyond and ultimately returned to the Lord’s quiver, as proof-positive of His enormous strength, more than a match indeed for Vāli, despite the latter’s colossal strength. It should also be noted that the Lord seeks nothing in return, like unto the benevolent rain-clouds unleashing water all over. Therefore it is, He is referred to here, as the cloud-hued.
 
 \(ii\) Again, look at the multifarious ways in which Lord Kṛṣṇa stood beside the Pandavas and Droupati, through thick and thin and protected them at every turn. The lesson to be learnt, from all these, is that the Lord is our sole support and leaning on Him is always productive of immense good while dependence on others can only breed miseries.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Instead of the discardable ones who pretend to be benevolent but only look out for personal benefits, hold on to the son of dhaSaratha who is only focussed on being benevolent towards others”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(for joy and sorrow)  
+thuNaiyum – companions
+
+(and during danger)  
+sArvum – the refuge  
+AguvAr pOl – pretending to be  
+suRRaththavar – relatives  
+piRarum – others  
+aNaiya – their  
+vandha – getting  
+Akkam – benefit  
+uNdEl – if present  
+attaigaL pOl – like leeches  
+suvaippar – pretending to be doing favour for him, but will suck out completely;
+
+(unlike them, to instil faith for those who had doubts about his benevolence during dangerous times)  
+kaNai onRAlE – with an arrow  
+Ezh maramum – seven ebony trees  
+eydha – the benefactor who shot  
+em – one who makes us faithful too  
+kArmugilai – one who has the nature of a dark cloud  
+puNai enRu – considering as refuge  
+uyyap pOgal allAl – other than being uplifted  
+poruL – benefit  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The relatives and others, pretending to be companions and refuge, and pretending to be doing favour for the individual, will completely suck out like leeches if some benefit is present. Other than considering the benefactor who shot seven ebony trees with an arrow, who makes us remain faithful and who has the nature of a dark cloud, as refuge and being uplifted, there is no other benefit.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thuNai …* – thuNai means being a companion and sharing the joy and sorrow as said in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy); sArvu means when there is no other refuge, themselves being the refuge. This is as how krishNa remained the companion where he presented himself while the pANdavas were living alone in the forest during their vanavAsam, and how he went to the workshop of the potter where pANdavas were staying while taking dhraupadhi away, stayed with them and cried along with them as said in mahAbhAratham sambava parvam “*jagAma thAm bhArgava karmaSAlAm*” (krishNa went along with balArAma to the potter’s workshop). He remained as a refuge when he faced the arrows shot by bagadhaththa which were aimed at arjuna.
+- *AguvAr pOl* – Since they are not really related, instead of staying away, they will come close and remain in vicinity as if they are the protectors.
+- *suRRaththavar piRarum* – Blood relatives and others.
+- *aNaiya …* – When there is wealth in their reach. Explained as – they pretend that there is some benefit for them in him. Also explained as – they pretend that there is some benefit for him in them.
+- *attaigaL pOl suvaippar* – While sucking the blood, the leeches appear to be doing good to the individual on whom they are present; similarly, these people will remain as if he is benefitting from them while in reality they are benefitting from him. They will advice him “If you keep the wealth, someone will take them away from you. You give them to me and I will keep them safe for you” and survive.
+- *kaNai …* – With a random arrow as said in SrI rAmAyaNam bAla kANdam 1.66 “*EkEna mahEshuNA*” (With a single arrow, SrI rAma pierced the seven ebony trees and the lower worlds). When sugrIva mAhArAja was alone in the forest, in a distressed state, with his own brother becoming an enemy, he saw perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa) from a distance, and feared that they were sent by vAli, he sent thiruvadi (hanumAn) and became introduced to them; at that time perumAL pacified him saying “We are capable of fulfilling your desire” and did the same.
+- *Ezh maramum eydha* – When sugrIva’s doubt would have been cleared by shooting down one or two trees, he shot all seven trees.
+- *em kAr mugilai* – *em* (we) could mean devotees; or it could be “royal we” (self), where AzhwAr is thinking that whatever favour done for sugrIva as done for self.
+- *kAr mugilai* – The great benefactor.
+
+When asked “When this is his nature, what are we supposed to do for him?” AzhwAr says,
+
+- *puNai …* – There is nothing to offer to him. Just a word is sufficient. We only need to pray “my burden is your responsibility”.
+- *illai kaNdIr poruLE* – By holding on to others, there is no benefit. There are some who become worried, when we surrender unto them; but there is nothing which gives benefit.
+</details>
 </details>
 </details>

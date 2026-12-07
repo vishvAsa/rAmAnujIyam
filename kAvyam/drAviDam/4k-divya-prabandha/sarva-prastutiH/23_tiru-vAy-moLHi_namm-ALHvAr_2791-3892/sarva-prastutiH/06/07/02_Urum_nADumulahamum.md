@@ -1,7 +1,6 @@
 +++
 title = "०२ ऊरुम् नाडुमुलहमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१० - ०२</summary>
 
 ऊरुम् नाडुम् उलगुम्  
@@ -18,7 +17,7 @@ title = "०२ ऊरुम् नाडुमुलहमुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ग्रामेण देशेन लोकेन च स्ववत् तस्य नाम्नो मालानाम् एव प्रलपनार्थं मर्यादां महतीम् अतिलङ्घ्य | अनुरूप-सत्सम्पद्युक्त-केदार-युक्त-तिरुक्कोलूर् एव, प्रविशेत् किम्? वदत पापिष्ठाया मम लता शारिकाः! | ॥ २ ॥
 </details>
@@ -40,7 +39,7 @@ Tell me—I have done bad karma:”
 मैनाहक्किगळे, पापिष्ठळाद नन्न मगळु ऊरन्नू, देशवन्नू, लोकवन्नू तन्न \(निन्न\) हागॆ अवन \(भगवन्तन\) दिव्यनामगळन्ने, दिव्यलाञ्छनगळन्ने ऒदरुवुदक्कॆ, स्त्रीसहजवाद मर्यादॆगळन्नॆल्ला तॊरॆदु, कॆसरिन उत्तमवाद गद्दॆगळु, तुम्बिद नीर्नॆलॆगळ तिरुक्कोळूरिगे सेरि होगुत्ताळो हेगो? हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ग्रामा देशाश् च लोकाः प्रलपितुम् अखिलान्य् आत्मवत् तस्य नाम
 स्रक्-चिह्नान्य् एव हित्वा तृणवद् अपि निजां दुस्त्यजां स्त्रीत्व-पूर्तिम् ।
@@ -107,7 +106,7 @@ If she would at least for your sake come back here?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्कोलूर् एव गत्वा प्रविष्टा मम सुता पुनर् आगच्छेत् किम्? वदतेति शारिकाः[^7_2_0_3] श्रीमाता पृच्छति ।
 
@@ -115,7 +114,7 @@ If she would at least for your sake come back here?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 ग्रामेण देशेनेत्य्-आदि - अत्र स्थितौ का वा [[न्यूननताऽस्ति|न्यूनता ऽस्ति]] । अत्र काचिन् न्यू-नता जाता, इति तत्र तां दूरीकर्तुं गता किम् ? अत्र 'बोधयन्तः परस्परं' (गी॰ १०.९) कर्तुम् अधिका-रिणो ऽभावात् 'यत्र पूर्वे साध्याः सन्ति देवाः' (पुरुषसूक्ते) इत्य् उक्तम् एकं देश-विशेषम् अन्विष्य गता किम् ? 'निरञ्जनः परमं साम्यम् [[उपती|उपैति]]' (मुं॰ ३.१.३) स तत्रत्यान् स्व-साम्यापन्नान् यथा ऽकरोत्, तथा ऽत्र-त्यान् इयम् स्व-साम्यापन्नान् अकरोत् । ग्रामेण देशेन लोकेन च स्ववत् - आत्मीय-ग्रामेण, तत्-सम्बन्धवता देशेन तत्-सम्बन्धवता लोकेन [[त्र|च]] । रामावतारे एक एव ग्रामः शोधितः, अत्र संसार-मात्रं शोधितं भोः । अद्यास्मत्-पर्यन्तम् उद्गम्य प्लावन-योग्यो ऽस्याः सम्ब-न्धः प्रावहत् । 'लोके ऽवतीर्ण परमार्थ समग्र-भक्ति योगाय' (स्तोत्ररत्ने ३) इत्य् उक्त-प्रकारेण समस्तेषूच्च-स्थानेषूदगच्छत् । ग्रामेण देशेनेत्य्-आदि - '[[काल|काले]] उत्थाय नील-लघु-पक्षि-गणा व्यामुग्धस्यागमनम् उक्त्वा' (नाच्या॰ ति॰ मो॰ १२.८) = ब्राह्मे मुहूर्ते तिर्यञ्चो ऽप्य् उत्थाय, 'सो ऽस्या विषय उन्मादं प्राप्यागच्छेद्' इति वदन्ति । यस्य वास-स्थाने ऽनया गन्तव्यं तस्यास्या वास-स्थान आगमनम् उक्त्वा । [[स्वव-तस्य|स्ववद् अस्य]] नाम्नो मालानाम् एव प्रलपनार्थम् - तेनाज्ञान-निवृत्ति-मत्यानन्दे [[दत्त|दत्ते]] आगतम् इदम् अस्याः प्रलपनम् अनया निदानेनागतं प्रलपनं किलैतेषाम् । प्रलपनार्थम् - अनु-सन्धायाभिधानं विना, भगवद्-गुणेष्व् अवगाहनेन नष्ट-प्रज्ञं यथा वदेयुस् तथा कृत्वा । तस्य नाम्नो मालानाम् एव - शङ्खः, इति वदति चक्रम् इति वदति तुलसीति वदति' 'देव-देवोपकारकः, परिमल-मधु-युक्त-पुष्प-शीतल-तुलसी'ति चोक्तिः । प्रलपनार्थम् - 'श्रुतो ऽयम् [[मुर्थो|अर्थो]] रामस्य जामदग्न्यस्य जल्पतः' (भार॰ मोक्षधर्मे ३४) इत्य् उक्त-प्रकारेण । मर्यादां महतीम् अतिलङ्घ्य - केना-प्य् अनतिलङ्घनीयां मर्यादाम् अतिलङ्घ्य । महा-पर्वत-सदृशीं मर्यादाम्, पादस्याधः स्थितम् एकं क्षुद्र-पाषाणम् इवातिलङ्घ्य । महतः प्रवाहस्य लघु-तटे महा-तटे चाविशेषेणोद्गमनम् इव; लज्जा-पूर्ति-भयादिषूपेक्षया गमनम् । मर्यादां महतीम् अतिलङ्घ्य - 'प्रबलं ज्ञानम् इति वा; महत्-ज्ञानम् इति वे'त्य् अपि वदेत् । तदा, मर्यादा-शब्देन - तन्निदानं ज्ञानं लक्ष्यते, महच्-छब्देन - बलं, महत्त्वं वोच्यते । अभिनिवेशस्य एकं प्रमाणम् अस्ति चेन् मर्यादा ऽपि कुत्रचित् स्यात् । 'रक्षामध्यम् अतिक्रम्य' (पेरि॰ति॰मो॰ ३.६.१) इत्य् उक्तम् । "ययौ च काचित् प्रेमान्धा" (वि॰ पु॰ ५.१३.१६) = एका निर्गत्य गता । इमां को वाऽनयत्? इति चेत्, प्रेम-प्रयुक्तान्धकारे मार्गं प्रदर्शयति गता । "गुरवः किं करिष्यन्ति दग्धानां विरहाग्निना" (वि॰ पु॰ ५.१८.२२) = "भो! गुरवस् तिष्ठन्ती" इत्य् उक्ता दग्धस्य पततः एक-घट-जलं निपातयेयुः किम्? इत्य् अवोचत् । अनुरूपेत्य् आदि — अत्रान्यान् रक्षितुं तिष्ठन्ती तत्र स्वोदर-भरणार्थं गच्छति । अत्रान्या शोधयितुं स्थिता, तत्र शोधितं स्थलम् अन्विष्य गता । अत्र स्वम् अवलोक्य अन्येषाम् वृद्ध्य्-अर्थं स्थिता, स्वयं तम् अवलोक्य वर्धितुं गता । अनुरूप-सत्सम्पदित्य् आदि — अनुरूपा समीचीना सम्पन् मिथो युक्त-जल-स्थल-युक्त-तिरुक्कोलूर् एव । तिरुक्कोलूर्-ग्रामम् एव प्रविशेत् — अथवा, अस्याः प्रथमम् एव स्व-मनः गतम् इति, तत्र स्थिता सती, सा मार्गे कांश्चिद् अन्तरायान् विनाऽऽगच्छेद् इत्य् आहेति । अथवा, सत्सम्पद्ययुक्त-केदार-युक्त-तिरुक्कोलूर् एव गता — लता, भोः शारिकाः! प्रविशेद् इति वदत । ततो निवृत्ता निर्गत्यागत्यात्र प्रविशेत् किम्? प्रवेष्टुं शक्नुयात् किम् वदत । पापिष्ठाया मम — अस्याः जनयितुं भाग्यं कृतवती, युष्मत्-समीपे तदागमन-प्रश्न-करण-प्रयोजकं पापम् अकरवम् । लता — उपघ्नं विना भूमौ पतेत् । उपघ्नम् अन्विष्य धावत्-किसलयम् इव भवति स्वामिनम् अन्विष्य धावन्-मनः किल । पापिष्ठाया मम लता — जननीं मां विनाऽपरो ऽपि कश्चिद् अपाश्रयः स्याद् यथा तथाविधं पापम् अकरवम् । जनन्या मातुः परित्यागः कुल-स्वभाव इव भोः । शारिकाः! प्रविशेत् किम् वदत — जनन्या मातुस् त्याग एव सम्भवति, न पुनर् उत्पन्नानां[^7_2_3_2] त्यागः सम्भवतीति तिष्ठति स्वात्मानं निरूप्य । गमनागमने मह्यं किल न वक्तुम् उचिते, युष्मभ्यं त्व् अनाच्छाद्य वदेत् किल, उदराद् उत्पन्नेषु के ऽप्य् अपह्नवं न कुर्युः । वदत — तस्याम् उक्त्वा गतायाम् अप्य् एताः न वदन्तीति जानाति । "प्रविशेत् किम्" — इति संशयस्य कारणम् — पापिष्ठाया मम सत्त्वान्न आगच्छेदपि, युष्माकं सत्त्वाद् आगच्छेदपि मम पापस्यैव प्रबलत्वान् न आगच्छेद् एव किम्? युष्मान् अवलोक्यागच्छेद् अपि वदत; ज्ञापयित्वा गच्छेच् चेद् रामावतारः इव लोकः कार्त्स्न्येनानुगच्छेत् किल; बन्धुषु सर्वेष्व् अनुगच्छत्सु किल गतः ॥ २ ॥
 
@@ -124,7 +123,7 @@ If she would at least for your sake come back here?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुक्कोलूर दिव्यदेश में ही पहुंचकर, मेरी पुत्री पुनः वायस आयेगी क्या ? यह प्रश्न, माताश्री, शारिकाओं से पूछ रही हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -184,5 +183,100 @@ If she would at least for your sake come back here?
 प्रति ऊरुम् - (तानु वास माडुव) ग्रामवू ना डुव'- देशवू, उलक मुम-लोकवू, तन्नॆल्-तन्न०तॆये, अवनु डैय-अवन, पेरु – नामधेयगळन्नू, ताळुमे-मालिकॆ गळन्नू (हारगळन्नू), सिद - स्तुतिसुवन्तॆ, र्वा - आकाशदन्तॆ अति विस्तीर्णवाद, कट्टु - स्त्रीत्व मय्यादॆ यन्नु, इडी -अतिक्रमिसि, नलवळम् - विलक्षणवाद समृद्धियॊडनॆ, शेर्-सेरिद, पन-सस्य क्षेत्रगळुळ्ळ, तिरुक्कोळूर - तिरुक्कोळूरिगे, शेरुम्-होगि सेरुववळाद, कॊडिये कॊडि अति कठिनहृदयॆयाद नन्न ई लताङ्गि याद कन्नॆयु, पोरुल्-पुनः बरुवळे ?, पूवैकळे-पूवै यॆम्ब पक्षिगळे!, उरैयार्-(नीवु) हेळिरि, (निमगॆ तिळिदिरबहुदष्टॆ!)
 
 ता॥ तानु वास माडुव ग्रामवू, देशवू, लोकवू - ऎल्लवू तन्नन्तॆये अवन नामधेयगळन्नू मालिकादि चिह्नॆगळन्नू स्तुतिसु वन्तॆ, तन्न प्रीत्व मय्यादॆयन्नु अतिक्रमिसि, समृद्द सस्यक्षेत्रभरित वाद तिरुक्कोळूरिगे होगि सेरुववळाद नन्न ई लताङ्गियाद कनैयु पुनः बरुवळे? अवळिगॆ प्रियवाद पूवैपक्षिगळे ! नीवु हेळिरि, (निमगॆ तिळिदिरबहुदष्टॆ !)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki‘s mother asks the mynA birds “Would my daughter who entered thirukkOLUr ever return?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Urum – the town (where she resides)  
+nAdum – the country (which encompasses the town)  
+ulagamum – the world (which encompasses the country)  
+thannaip pOl – like herself  
+avanudaiya – his  
+pErum – name  
+thArgaLum – garland  
+pidhaRRa – blabbering (in many ways)  
+vAn – boundless like the sky  
+kaRpu – feminine modesty  
+idaRi – crossing over  
+nal – distinguished  
+vaLam – with opulence  
+sEr – having  
+pazhanam – having water bodies  
+thirukkOLUrkkE – to thirukkOLUr  
+sErum – reaching  
+kodiyEn – my daughter who has given the suffering of separation to me  
+kodi – my daughter who cannot sustain herself without him like a creeper which requires support  
+pOrum kol – would she return?  
+pUvaigaLE – Oh mynAs! (birds belonging to the Starling family)
+
+(Unlike me, you may be able to say)  
+uraiyIr – please tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mynAs! My daughter who has given the suffering of separation to me and who cannot sustain herself without him like a creeper which requires support, making the town, the country and the world blabber his name and garland, crossed the feminine modesty which was boundless like sky, and reached thirukkOLUr which is having distinguished opulence and water bodies. Would she return? Please tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Urum nAdum* … – What is the shortcoming in her situation here?  Did she have some shortcoming here and go there to eliminate such shortcoming? \[Or\] Did she not have good companions here as said in SrI bhagavath gIthA 10.9 “*bOdhayantha: parasparam*” and go searching for a special abode seeking out for such companion as said in purusha sUktham 1.18 “… *yathra pUrvE sAdhyAs santhi dhEvA:*” (Those dhEvas in paramapadham know that abode as a great one)? Similar to how emperumAn made those who are in paramapadham as good as he is, as said in muNdaka upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*” (jIvAthmA attains equality (in eight qualities) with supreme lord), she too made everyone as good as herself here.
+
+\[Did she transform others to be like her?\]
+
+- *Urum nAdum ulagamum thannaip pOl* – The town she lived (AzhwArthirunagari), the region which encompasses that town (pANdiya nAdu) and the world which encompasses it. \[Mother is\] saying “In SrI rAmAvathAram, only one town (ayOdhyA) got reformed; but here the whole material realm got reformed!”. Her effect is so great that it has reached even up to us. Saying that it climbed all kinds of lands as said in sthOthra rathnam 3 ” *lOkE’vathIrNa paramArtha samagra bhakthi yOgAya*” (one who has incarnated in this world, being the ultimate benefit and being complete and having bhakthi yOga).
+- *Urum nAdum* … – As said in nAchchiyAr thirumozhi 9.8 “*kAlai ezhundhirundhu kariya kuruvik kaNangaL mAlin varavu solli*” (The blackish sparrows, waking up early in the morning, inform the arrival of emperumAn) – during brahma muhUrtha (early morning hours) even the birds wake up and inform her how emperumAn is arriving with lots of love towards her. Informing about how emperumAn who should be visited by everyone, is visiting her.
+- *thannaip pOl avanudaiya pErum thArgaLumE pidhaRRa* – Her blabbering is the result of his bestowing her with unblemished knowledge and devotion! Their blabbering is the result of her \[state\]!
+- *pidhaRRa* – Making her speak incoherently after being immersed in bhagavath vishayam, unlike spoken coherently after thinking through what to speak.
+- *avanudaiya pErum thArgaLum* – Her saying “*sangennum chakkamennum thuzhAyennum*” (his conch, disc and thuLasi garland), “dhEva dhEvapirAn” (dhEvapirAn the lord of all dhEvas) , and “*virai mattalar thaNdhuzhAy*” (fresh, honey filled thuLasi garland).
+- *pidhaRRa* – As said in mahAbhAratham mOksha dharmam 34 “*SruthOyamarthO rAmasya jAmadhagnyasya jalpatha:*” (This principle is heard from the blabbering of paraSurAma who is the son of jamadhagni).
+- *kaRpuvAnidaRi* – Stepping over the feminine modesty which is as lofty as sky. Crossing over the modesty which cannot be crossed by anyone. Stepping over the mountain like modesty like stepping over a lowly stone and as a great flood will flow over high and low lying lands in the same manner, going to thirukkOLUr, disregarding nAN (shyness), madam (humility), achcham (fear) etc.
+- *kaRpu vAnidaRi* – Also said as strong knowledge and great knowledge. In this case, kaRpu means kalvi (knowledge). Thus, knowledge is said with kaRpu and its strength is said with vAn. Alternatively, kaRpu means kalvi and vAn means pride/fame, indicating great knowledge. Only when there is a limit to the desire, there will be hurdles. They are of the nature of saying as in periyAzhwAr thirumozhi 3.6.1 “*kAvalum kadandhu*” (crossing the barrier). SrIvishNu purANam 5.13.19 “*yayau cha kAchith prEmAnthA*” – a woman \[from gOkulam\] left \[seeking krishNa\]. Who took her? Guided by the darkness of love, she went. SrIvishNu purANam 5.18.22 “*kurava:kim karishyanthi dhagdhAnAm virahAgninA*” (what would the elders do to us. I am burnt by this fire of separation) – When said “they are elders, you have to listen to them”, she said “can they pour water on this fire of separation to cool it down?”.
+- *sErum* … – She who is waited here by her dear ones \[like madhurakavi AzhwAr et al\] has left for there to satisfy her own desire! She who lived here to reform others is now seeking a reformed abode \[dhivya dhESam with emperumAn\]! She who is looked up for their sustenance here, is now seeking him for her sustenance!
+- *sEru nal vaLam* … – Only to thirukkOLUr which is having matching wealth and water bodies.
+- *thirukkOLUrkkE pOrum kol* – pOrum kol implies pugum kol (enter). Alternative explanation – She is saying about her daughter’s heart which reached there before her and is looking for her safe arrival. Another explanation – She is asking the mynAs if her daughter would return.
+- *kodiyEn* – Though I am fortunate to have her as my daughter, I have committed sins to ask you about her.
+- *kodi* – Without the support, my daughter will stay on the ground like a creeper. iraNdAm thiruvandhAdhi 27 “*kOl thEdiyOdum kozhundhadhE pOnRadhE* *mAl thediyOdum manam”* (my heart which is seeking emperumAn is resembling a creeper which seeks a supporting pole).
+- *kodiyEn kodi* – I have committed a great sin that she gave me  up, who gave birth to her and ended up searching for some one else. It appears that “leaving the mother” is a hereditary quality for this clan \[of AzhwArs as seen in periya thirumozhi 3.7.1 “kaLvan kol” and in periyAzhwAr thirumozhi 3.8.1 “*nalladhOr thAmaraip poygai*”.
+- *pUvaigAL – pOrungol – uraiyIr* – She is looking at herself and thinking “one can leave one’s mother but one can never leave one’s children”. She would not want me to know about her plans to go but she would have shared the same with you. \[You, the mynAs, are like her children\] One cannot hide anything from one’s children.
+- *uraiyIr* – She thinks that while her daughter informed them about her plans, they are not revealing the same to her.
+- *pOrum kol* – The reason for her doubt on whether her daughter will return or not is – since I am here, she may not return; but since you are here, she may return for you; would my strong sins stop her from returning? Or would she return on seeing you? Please tell! \[But\] If she had told you before leaving as said in SrI rAmAvathAram, the whole world would have followed her! Didn’t they all follow SrI rAma as said in perumAL thirumozhi 8.6 “*suRRam ellAm pin thodara …*” (followed by all the kinsmen, SrI rAma entered the forest)
+</details>
 </details>
 </details>

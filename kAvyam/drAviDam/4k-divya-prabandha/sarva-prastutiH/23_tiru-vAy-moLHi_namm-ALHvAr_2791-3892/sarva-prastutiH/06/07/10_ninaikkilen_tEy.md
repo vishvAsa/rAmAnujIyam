@@ -1,7 +1,6 @@
 +++
 title = "१० निनैक्किलेन् तॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१८ - १०</summary>
 
 निऩैक्किलेऩ् तॆय्वङ्गाळ् नॆडुङ्गण्  
@@ -18,7 +17,7 @@ title = "१० निनैक्किलेन् तॆय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 न [[स्मतु|स्मर्तुं]] शक्नोमि देवाः दीर्घनयना बाल-मृगीतः परं गत्वा, सर्व-लोक-स्वामिनम् अरविन्द-लोचनम् ।  
 क्षण-मात्रम् अपि न त्यजति तद्-वास-स्थानं [[तिरुक्कोलरमेव|तिरुक्कोलूरम् एव]], कुलस्य महापवादम् अपि न स्मरति गन्तुं न्य् अदधत् ॥ १० ॥
@@ -40,7 +39,7 @@ that will come to our family:”
 दैवगळे, हीगागुवुदॆन्दु नानु स्वल्पवू योचिसिरलिल्ल. विशालवाद कण्णुगळ ऎळॆय जिङ्कॆयु \(नन्न मगळु\) इन्नू होगि, समस्तलोकगळू उळ्ळ अरविन्दलोचननन्नु ऎळ्ळष्टु अल्पकालवू बिडळु. मनॆतनक्कॆ बरुव भारि अपवादवन्नू नॆनॆयदॆ, अवनु नॆलसिरुव तिरुक्कोळूरिगॆ हॊरटेहोदळल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्मर्तुं शक्ष्ये न देवाः ! पृथु-दृग् इयम् इतो ऽभ्येत्य बाला कुरङ्गी
 शेषित्वं सर्व-लोकेष्व् अपि दधतम् उषस्-स्थारविन्दायताक्षम् ।
@@ -102,13 +101,13 @@ Unable to brook separation from her daughter, the mother feels that the Nāyakī
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 अस्य कुलस्य आगच्छन्-महापवादम् अस्मरन्ती, तिरुक्कोलूरि प्रविश्य तं किंचित्-कालम् अपि न जहातीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 गता । न स्मर्तुं शक्नोमि देवाः ! — समुद्रस्य पारो न द्रष्टुं शक्यते । स्वां विहाय मार्गे क्लेशाः, तत्र प्रवेशानन्तरम् अनयाऽनुभाव्यानि चानेकानि किल । देवाः ! — इदम् "गुणहीने" ति वदतां मुखम् अवलोक्य न वक्तुम् उचितम् । अपवादानभिधानं, कारा-सम्बन्धवत् स्वया सह निद्रां विना स्थितिं चावलोक्याह । देवाः ! — न स्मर्तुं शक्नोमि — व्यापार-विरामेण[^7_10_1] हस्तम् आकृष्य[^7_10_2] वदति वार्ताम् इमाम् । [[दीर्घनियना|दीर्घ-नयना]] बाल-मृगीतः परं गत्वा पर्यवसानानभिज्ञत्वान् निर्गम्य गता भोः ! । एतद्-नेत्र-गोचरैः, सर्प-यागे [[सर्पेरिव|सर्पैर इव]] कुण्डली-भूतैः स्व-परत्वेन सह आगत्य पतनीयं भोः ! । इतः परं गत्वा — केन कर्तव्यं को वा करोति ? चक्षुष्मत्यय् अपि स्वयं निर्गत्य गच्छन्त्य् अपि स्वयम् एवाभूत् । [[एतच्छिरसः|एतच्-छिरसः]] [[प्रवृत्त्य- भावस्य|प्रवृत्त्य्-अभावस्य]] स्वरूपम् एवालम् । सर्व-लोक-स्वामिनम् अरविन्द-लोचनम् — एतावद् एव भोः ! तस्य नेत्रेण पराजितम् । [[एकओभयो|एकोभय]]-विभूतिर् एव भोस् तस्य नेत्रेण विद्धा जाता, तम् अपि पराजयेद् अस्या नेत्रम् । स सर्व-लोक-स्वाम्य् अरविन्द-लोचनः इयं दीर्घ-नयना बाल-मृगी स, स्वयं स्व-विभूत्या सह अस्या नेत्रस्यैकस्मिन् कोणे ऽन्तर्भवेत् तथा-विधं नेत्रम् । नेत्रे ऽन्यत् स्थलम् अस्या अवस्था चान्तरेव दह्येत । क्षण-मात्रम् अपि न त्यजति — पृथग्-भूय परिष्वङ्गम् अपि न सहेत । अत्र स्थित्वाऽनुभूत-क्लेशेन "त्वां न विश्लिष्यामी"ति वार्ताया अपि मनो न ददाति । कार्य-वशाद् विश्लेषो ऽपि मनसो ऽवकाशं लब्ध्वा श्रोतव्यः किल । कुलस्य महापवादम् अपि न स्मरति — कुलस्य प्रबलम् अपवादम् अपि न स्मरति । अभिमत-साधनं न भवतीत्य् एतावद् एव न, किन्तु "विरोधी"त्य् अपि तिष्ठति । "एतच्-छिरसो गमनम् अपवाद एवे"ति तिष्ठति पश्य ।
 
@@ -126,7 +125,7 @@ Unable to brook separation from her daughter, the mother feels that the Nāyakī
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने कुल में आये हुए अपवाद का ख्याल किये बिना, तिरुक्कोलूर क्षेत्र जाकर, उसे अब एक क्षण भी नहीं छोड़ती; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -188,5 +187,89 @@ Unable to brook separation from her daughter, the mother feels that the Nāyakī
 भो देवाः कथमद्य चित्र मिह मे सेयं सुता श्रीहरिं लोकेशं त्वरविन्नलोचनममुं नेषच्च जातु त्यजेत् । श्रीकोळूरपुरमद्य तस्य हि गता द्रागेव मुग्गा मृगी नैवेयं किल चियेजकुलदं कळजायितम् ॥ 
 ता॥ दैवगळे ! इवळ उच्छम्बल प्रवृत्तियन्नु नानु स्मरिस लारॆनु. विशालनेत्रॆयाद तरुणहरिणीशिशुविनन्तॆ इरुव इवळु सकल लोकाधिपतियाद अरविनलोचननन्नु स्वल्प हॊत्तू बिडदॆ, अवनु वासमाडुव तिरुक्कोळूरिगे होगि ई वेळॆगॆ शीघ्रवागि सेरि बिट्ट दाळॆ. तन्न कुलक्कॆ बरुव प्रबलवाद अपवादवन्नू कूड ऎणिसुवुदिल्ल. 
 सप्तम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki‘s mother says “Not considering the blame which will befall the family. she is determined to go to thirukkOLUr and never leave him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dheyvangAL – Oh Gods!  
+ninaikkilEn – I cannot comprehend (her out of bound activities)  
+nedu – huge (to behold all his greatness in it)  
+kaN – having eyes
+
+(if we look at her age)  
+iLam – young  
+mAn – she who appears like a deer  
+ini – now (though she is having beautiful eyes herself)  
+pOy – go  
+anaiththulagum – for all worlds  
+udaiya – to be the apt lord  
+aravindhalOchananai – aravindhalOchanan  
+thinaiththanaiyum – even for a moment  
+vidAL – not leaving  
+avan – his  
+sEr – residence  
+thirukkOLUrkkE – to thirukkOLUr only  
+sella vaiththanaL – left at once;
+
+(her such leaving)  
+manaikku – for the family  
+vAn – big  
+pazhi – blame  
+ninaiyAL – did not consider.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh Gods! I cannot comprehend the activities of my young deer like daughter who is having huge eyes who left at once and is now going to thirukkOLUr, which is the residence of aravindhalOchanan, the apt lord for all worlds and is not going to leave him even for a moment; she did not consider the great blame which befell upon the family.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninaikkilEn* – It is impossible to see the shore of an ocean. There are so many aspects – the way she left leaving the mother behind, the trouble enroute, and the torment she will go through after entering thirukkOLUr.
+- *dheyvangAL* – This cannot be told to those who are blaming her \[mother\] by saying as in in thiruvAimozhi 6.7.4 “*kollai*“. \[Why would she call out for dhEvathAs, though she is totally dependent on emperumAn\] dhEvathAs have the following similarities with her – they are also not blaming and they are also not sleeping \[as they are known as animisha (those who don’t close their eyes)\] like those who become friends while staying in prison, she is calling out for them.
+- *dheyvangAL – ninaikkilEn* – This is said in a helpless state.
+- *nedum kaN iLa mAn inip pOy* – She left, not knowing what is coming in the future! Those who are seen by her eyes, will come to her with all their greatness as all the serpents fell in to the sarpa yAgam (fire sacrifice performed by janamEjayan to kill all the serpents in revenge for his father’s killing by a serpent\].
+- *inip pOy* – Who is doing whose job! How can she be having beautiful eyes and yet go to thirukkOLUr \[seeking beautiful eyed emperumAn\]! Her true nature is sufficient for her to not go there \[by nature, one should be fully dependent for emperumAn to come\].
+- *anaiththulagum udaiya aravindhalOchananai* – His eyes have just won over ubhaya vibhUthi (his two realms – spiritual realm and material realm). But her eyes are capable of winning over himself. He is aravindhalOchanan who owns all worlds! She is the who is having huge eyes \[which own him\]. He along with his two realms can reside in a corner of her expansive eyes. The remaining portion of her eyes and her age have no specific use.
+- *thinaiththanaiyum vidAL* – She cannot even bear a little bit relaxation during an embrace. Due to the sufferings she went through here, she cannot even bear him say “I won’t separate from you” \[i.e., she cannot even hear the word “separation” from him, not even to say “I won’t separate”\]. Even if he needs to go away for specific tasks, he needs to explain clearly that it is done for good reasons.
+- *manaikku vAn pazhiyum ninaiyAL* – She \[parAnguSa nAyaki\] is not considering even the greatest blame for the family. Not only is she disregarding the apt means \[of waiting for him\], but is considering that to be a hurdle. The mother considers “going towards him on her own” is a blame! mahAbhAratha SlOkam where dharma dhEvathA instructs yudhishtra is explained here. *atha pAthaka bhItha: thvam sarva bhAvEna bhAratha* – in this manner, dharma dhEvathA is instructing yudhishtra who performed many rAja sUya yagyams, yet had to visit naraka (hell) for telling a lie once. Here it implies that both sath karma (righteous act) and asath karma (unrighteous act) are hurdles, and krishNa only is the true refuge. *vimukthAnya samArambha*: – don’t fall apart by just holding on to rituals which are insentient. *nArAyaNa parObhava* – Try to hold on to emperumAn who is befitting your true nature.
+- *sella vaiththanaLE* – Two explanations – a) she placed her heart in going there, b) she went there to be seen by all of us. That is – a) she set out to go there; b) as she reached there, not to return, she made us also reach there.
+</details>
 </details>
 </details>

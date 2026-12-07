@@ -1,7 +1,6 @@
 +++
 title = "११ कळ्करियपिरमन् शिवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२९ - ११</summary>
 
 कळ्करियपिरमन् शिवन् इन्दिरनॆन्रु इवर्क्कुम्  
@@ -14,7 +13,7 @@ title = "११ कळ्करियपिरमन् शिवन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुम् अशक्यानां ब्रह्मा शिव इन्द्र इत्य् एतेषाम् अपि द्रष्टुम् अशक्यं कृष्णं कुरुकापुरी-शठकोपेन प्रणीते । सामर्थ्य-युक्ते सहस्रे इदम् अप्य् एकं दशकम् अभ्यस्यन्तः, [[सामर्थ्य व भिदि विषद्भिस्समानाः|सामर्थ्यवद्भिर् विबुद्भिः समानाः]] सर्वदा न नश्येयुः ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ and will never die.
 ई हत्तु पद्यगळ फलश्रुति इदु. ब्रह्मा, शिव, इन्द्र मॊदलाद देवतॆगळे नम्म कण्णिगॆ काणि सलाररु. अवर कण्णिगे काणिसदिरुववनु कृष्ण. अन्थ कृष्णनन्नु कुरितु, कुरुहूरिन शटगोपनु हाडिद साविरपद्यगळल्लि ई हत्तु पद्यगळन्नु अरितु हाडबल्लवरु. आ भगवन्तन गुणगळन्नु अनुभ विसुव शक्तियुळ्ळ देवतॆगळॆ, नित्यसूरिगळ जॊतॆयल्लि ऎन्दॆन्दिगू इरुत्तारॆ ऎम्बुदे आ फलश्रुति. आऴ्वारर साविर पद्यगळू स्वामिय गुणगळन्नु वर्णिसलु शक्त उळ्ळम. अदे शक्ति देवतॆगळिगू, नित्यसूरिगळिगू इदॆ. नावू हागे ई पद्यगळन्नु हाडिदरॆ, स्वामिय गुणगळ अनुभव नमगू आगुत्तदॆ ऎम्बुदे तात्पर्य. नावॆल्ल पामररु. नमगॆ भगवन्तन सौन्दर्यवन्नो गुणगळन्नो नेरवागि अनुभवि सलु शक्यवे इल्ल. आदरॆ अवन्नु कण्णारॆ कण्डु अनुभविसिद आऴ्वारर पद्यगळन्नु ओदिये नाम आ सौन्दर्यवन्नु मनद मुन्दॆ तन्दुकॊळ्ळबेकु. इदु आऴ्वररु नमगॆ माडिरुव महदुपकार.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दुर्दर्शानां विधीशामर-पतय इति ख्यात-नाम्नाम् अमीषां
 दुर्दर्शाकार-कृष्णं प्रति शुभ-कुरुकाधीट्-शठ-द्वेषिणोक्ते ।
@@ -95,13 +94,13 @@ Will for ever remain in the company of ardent Celestials in Heaven.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः, भगवद्-विश्लेष-जन्य-क्लेशम् अप्राप्य, नित्य-सूरिभिर् मिलित्वा नित्यानुभवं प्राप्नुयुर इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुम् [[द्रष्टुमशक्यानामित्यादि|अशक्यानाम् इत्य्-आदि]] - मनुष्याणां नेत्रस्य अविषयतया स्थितानां ब्रह्म-रुद्रादीनाम् अपि नेत्रस्याविषयतया स्थितं कृष्णम् । ब्रह्मादीनां नेत्रस्याविषयीभूते कृष्णे शक्य-विस्मृति-[[प्रत्यक्षसमानाकारमानसे|प्रत्यक्ष-समानाकार-मानसे]] भासमाने, तेन बाधां प्राप्य, यत्र यत्र गम्यते तत्र सर्वत्र व्याप्तम् इति वक्तुं योग्यम् अस्य प्रकाशते + । तेषां नेत्रस्य यथा दुर्लभो जातस् तथा ऽस्य नेत्रस्य '[[परि- तस्तामरसनवीनकुसुमवदागत्य|परितस् तामरस-नवीन-कुसुम-वद् आगत्य]] प्रकाशते' इति-वत् प्रकाशते । कुरुकापुरी-शठकोपेन प्रणीते - सूरिणोक्ते । सामर्थ्य-युक्त इत्य्-आदि -- प्रतिपाद्यस्य अर्थस्य यथावस्थित-स्वरूप-प्रतिपादने शक्ति-युक्ते सह । (सहस्रान्तर्गतम्) - एतद्-दशकम् अभ्यसितुं समर्थाः, [[करणे:- प्युपर्युपरि|करणैर् अप्य् उपर्युपरि]] भगवद्-गुणानां परिपूर्णतया अनुभवस्यानुकूलया योग्यतया युक्तानां नित्य-सूरीणां गोष्ठ्याम् अन्तर्भूताः । सर्वदा न नश्येयुः (रा॰ अ॰ ३३.७) - - नाशः प्रत्यक्ष-समानाकार-मानसे इति च पर्याय इति तिष्ठति भोः ! । न नश्येयुः -- विश्लेषं न प्राप्नुयुः । [[दासां|दासानां]] [[संधैः सह|सङ्घैः सह]] [[संगम्य|सङ्गम्य]] नित्यानुभवं प्राप्नुयुः । भगवदपचार-भागवतापचारयोः सतोर् यद् भवेत् तद्-वन् न भवति किल प्रथमं भगवदङ्गीकारे नाते ऽनन्तरं तस्य स्थैर्याभावेनानुभूयमानः क्लेशः । प्रलयः [[आक्रमन्निव|आक्रमन्न् इव]] नेत्रं [[नेत्रमाक्रमत्तिष्ठति|नेत्रम् आक्रमन् तिष्ठति]] । परितः - - एतत् सर्वं तेन कण्ठाद् उपरि प्रापितः क्लेशः किल ॥ ११ ॥
 
@@ -109,7 +108,7 @@ Will for ever remain in the company of ardent Celestials in Heaven.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 तत्प्रार्थितानधिगमेऽपि च भावनाया भूम्नः पुरस्थितमिवाननमच्युतस्य । आलोकयन्नपि करेण न संस्पृशन् सः पीडामवाप महतीमथ सप्तमेन ॥ ६७ ॥
@@ -125,7 +124,7 @@ Will for ever remain in the company of ardent Celestials in Heaven.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, भगवान् के वियाग से उत्पन्न क्लेश को पाये विना, नित्यसूरियों के साथ नित्य सुखानुभव प्राप्त करेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -200,5 +199,80 @@ Will for ever remain in the company of ardent Celestials in Heaven.
 Those that chant these ten songs don’t have to languish without enjoying Lord Kṛṣṇa’s Divine presence. They will remain in Heaven partaking of the eternal bliss of divine Service, along with the holy band of ‘Nitya Sūrīs’ inseparably. The entire hymnal of Tiruvāymoḻi depicts the Lord’s Form, attributes and wealth faithfully. There lies its merit, its great strength.
 
 It is noteworthy that the Lord, whom even the exalted Devas like Brahmā, Śiva, Indra and others cannot easily behold, made Himself visible to the Saint wherever he turned.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who know this decad, will not go through the sufferings which I endured in this decad, and will eternally associate with ayarvaRum amarargaL (nithyasUris)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+katku – for the eyes (of humans et al)  
+ariya – difficult to see  
+piraman sivan indhiran – brahmA, rudhra, indhra et al  
+enRu – as told  
+ivarkkum katku – for their eyes  
+ariya – difficult to see  
+kaNNanai – krishNa  
+kurugUrch chatakOpan – AzhwAr (who experienced through visualisation)  
+sonna – mercifully spoke  
+utku – strength (to reveal bhagavAn’s svarUpa (true nature), rUpa (forms), guNa (qualities) etc)  
+udai – having  
+AyiuraththuL – among the thousand pAsurams  
+oru – distinguished (due to revealing bhagavAn’s great beauty)  
+ivaiyum paththum – this decad  
+vallAr – those who can practice  
+utku udai – those with strength (to eternally experience bhagavAn)  
+vAnavarOdu – with the residents of paramapadham  
+enRum – always  
+udanAy – to be known as equals  
+mAyAr – will live (without destruction in nature of self which is in the form of bondage in samsAram).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr mercifully spoke this distinguished decad among the thousand pAsurams which are having strength \[to reveal bhagavAn’s true nature, forms, qualities etc\] and which are on krishNa who is difficult to be seen by the eyes of brahmA, rudhra, indhra et al who are told to be difficult to be seen by the eyes of humans et al. Those who can practice this decad will be always known as equals to the residents of paramapadham who have the strength to eternally experience bhagavAn and will live with them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *katkariya …* – krishNa who cannot be seen by the eyes of dhEvathAs such as brahmA et al who cannot be seen by the eyes of humans. krishNa, who cannot be seen by brahmA et al, revealed himself to AzhwAr through visualisation so that AzhwAr cannot forget him and krishNa chased and surrounded AzhwAr wherever he went. Just as he made it difficult for the eyes of brahmA et al to see him, he manifested himself to AzhwAr, as said in “*sUzhavum thAmarai nANmalarmEl vandhu thOnRum*” (he came and appeared like fresh lotus flower).
+- *kurugUrch chatakOpan sonna* – Mercifully spoken by AzhwAr.
+- *utkudai AyiraththuL …* – Among the thousand pAsurams which have the strength to reveal the subject matter as it is, those who can practice this decad, will become united with the nithyasUris who have the qualification to keep enjoying bhagavAn while eternally experiencing him.
+- *enRum mAyArE* – AzhwAr is considering uruveLippAdu (visualisation) and mAygai (separation) as synonyms. mAyAr – will not separate. They will become part of the assembly of devotees as said in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai – udan kUduvadhu*“. Unlike sufferings inflicted by bhagavath apachAram (offenses committed towards bhagavAn) and bhAgavatha apachAram (offenses committed towards bhAgavathas), this suffering \[of AzhwAr\] is caused after getting acceptance of bhagavAn and not having that joy perpetually. As in deluge, AzhwAr’s eyes is directly covered by emperumAn‘s eyes \[not letting him see anything else and hence suffering. Such suffering will not be there for those who practice this decad\].
+- *sUzhavum* – \[trick\] All of these are done by him over his neck \[i.e – suffering inflicted by his facial beauty; this would also mean that he inflicted this suffering just from his mouth and not from his heart\].
+</details>
 </details>
 </details>

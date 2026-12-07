@@ -1,3 +1,0 @@
-+++
-title = "+krishnamachari_en"
-+++

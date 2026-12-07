@@ -1,7 +1,6 @@
 +++
 title = "०७ इरन्ददुम् नीयेयॆदिर्न्ददुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६९ - ०७</summary>
 
 इरन्ददुम् नीयेयॆदिर्न्ददुम् नीये निगळ्वदो नीयिन्नेयानाल्  
@@ -14,7 +13,7 @@ title = "०७ इरन्ददुम् नीयेयॆदिर्न्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अतीतं त्वम् एव, भविष्यद् अपि त्वम् एव, वर्तमानम् अप्य् एकस् त्वम् इत्य् एवम् एव चेत्, अधिकस्य तव स्वभावः सो ऽयं मध्यमश् चेति ज्ञाने एकस्मिञ् [[शंके|शङ्के]] पापिष्ठो ऽहम्, दुग्ध-क्षीर-घृत-घृतस्य भोग्य-भूत-रस-समुद्रे ऽमृतामृत-ज, भोग्य-रस-तद्-रस-फल-नीला-भुजम् आलिङ्गितवन्-महागोप ! ॥ ७ ॥
 </details>
@@ -34,7 +33,7 @@ is this, that, or in between. I have done bad karma.
 ई पाशुरदल्लि आऴ्वाररु स्वामियन्नु कालस्वरुपनागियू, सृष्टि, स्थिति, लयगळ कर्तनागि यू, निर्वाहकनागियू काणुत्तिद्दारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूतं त्वं भाव्य् अपि त्वं त्वम् असि खलु भवच् चैवम् अर्थ-स्थितिश् चेत्
 सर्वेशस् ते प्रकारास् तद् इदम् अनिदम् इत्य् अत्र शङ्के स-पापः ।
@@ -95,13 +94,13 @@ As the Lord Supreme of all things, near, far and in between.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 सकल-[[पदार्थाच|पदार्थाश् च]] तव प्रकारतया शेष-भूताः, त्वं प्रकारी सन् त्वम् एव तेषां निर्वाहकः इति ज्ञानेनैकेन धृतिं प्राप्य स्थितो ऽहं, मम पापेन तत्राप्य् अतिशङ्कां करोमीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 अतीतमित्यादि -- 'अस्य कालस्याहं निर्वाहकः, अन्यस्य कालस्यान्ये केचन निर्वा- हका:' इति त्वया वक्तुं शक्यते किम् ? भूतकाले विद्यमाना भविष्यत्काले विद्यमाना वर्तमानकाले विद्यमानाश्वाविशेषेण सर्वे त्वदधीनाः । 'एवमेव चेत्कथमागत्य प्राप्स्यामीति पूर्वगाथायामन्वयः । अधिकस्य तव स्वभावः सो ऽयं मध्यमश्चेति -- दूरस्थाः, सन्निहिताः, अदूरविप्रकृष्टाश्च सकलपदार्थाः, शेषित्वेन परिपूर्णस्य तव प्रकाराः । एवमेव चेत्, अतीतं च त्वमेवेति वा अधिकस्य तव स्वभाव इति वा । एवं कालत्रयवतिपदार्थानामपि त्वदधीनत्वात्सकलपदार्था अपि तव प्रकारा इति वा, दूर- स्थानां सन्निहितानामदूरविप्रकृष्टानां च तव प्रकारत्वात् कालत्रयवर्ति पदार्थास्त्वदधीना इति वा । इति ज्ञान एकस्मिञ्शं के-स्वव्यतिरिक्तानां सर्वेषां स्वस्य प्रकारत्वात्स्वस्य प्रका- रितया स्थितत्वात्, अस्यागतं स्वस्यागतमित्यनुसन्धाय स्थातैक इति ज्ञानं ह्यस्य जीवनस्य हेतुः; तत्रैकस्मिन् शङ्कां करोमि, तस्य मत्कार्यकरत्वाभावात् । पापिष्ठो ऽहम् - क्षोभेनाति- शङ्काकरणमात्रेण तस्य स्वरूपं नास्तीति न भवेत्किल, ममैतद्बुद्धय त्पत्तेनिदानं मम पापं किल । 'शंके मद्भाग्यसंक्षयात्' (रा॰ सु ं॰ २६.१३) ।' पूर्वातिशंकाया अस्या महान् विशेषो ऽस्ति । आश्रित- परतन्त्र इति स्वभावेऽतिशङ्कायामाश्रयणन्यूनतयेत्यनुसन्धानं सम्भवेत्, अत्र तस्य सद्भावे किलातिशङ्का । प्रकारितया किल तस्य सत्ता । स्वव्यतिरिक्तास्तस्य प्रकारतया किल सन्ति । एवं स्वरूपेऽतिशङ्काया निदानं किम् ? इति चेत्, अतिशङ्काहेतुरुच्यते । दुग्ध - क्षीरेत्यादि — व्यतिरेके जगदुपसंहृतमित्यनुसन्धान प्रयोजकस्तव भोग्यताप्रकर्षोऽतिशङ्का हेतुः । दुग्धक्षीर- दोहनसमयीयरसः स्मर्यते, अन्यथाऽदुग्धं क्षीरं नास्ति किल, उपाधि- विशेषप्रयुक्तरसविशेषो व्यावर्त्यते । घृत -- तत्र सारांशः । घृतस्य भोग्यभूतरस - घृते विद्यमानो भोग्यंभूतो यो रसस्तद्रूप । समुद्रे ऽमृत - - महत्तत्वं क्षोभयित्वा ततः सारांशत[^1_7_2] योद्धृतममृतमिव भोग्यभूत । अमृतजभोग्यरस -- तत्र रसांश उच्यते  तद्रस्रफल -- रसानुभव सुखरूप । एकैकस्मादुत्कृष्टाः सारांशा उक्ताः, तेषामपर्याप्तत्वात्त मे- वाह । नीलाभुजमालिंगितवन्महागोप -- एक मिथुनानुभवो ह्यस्य भोग्यः । संसारिणाम् -
 
@@ -112,7 +111,7 @@ As the Lord Supreme of all things, near, far and in between.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'प्रभो ! समस्त चेतनाचेतन पदार्थ आपके विशेषण होने से 'शेष' हैं, तथा आप शेषी होने से उनके निर्वाहक हैं, इस ज्ञान से धैर्य प्राप्त करके रहने वाला मैं आज अपने पाप के कारण उस (ज्ञान) पर भी अत्यन्त शंङ्का कर रहा हूँ, यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -175,5 +174,108 @@ As the Lord Supreme of all things, near, far and in between.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār says that the knowledge of the Lord being the Supreme Controller of all things and beings, abiding in all, which sustained him hitherto, is forsaking him now, the sinner that he is. Time, with its triple components of ‘Past’, ‘Present’ and ‘Future’ and all things and beings embraced within its folds, are but the Lord’s modes. The Āḻvār could, therefore, discern the hand of the Lord, in all happenings, at all times. The Lord is the quintessence of all that is delicious, the inner core of sweetness. This sweetness gets heightened manifold, when the Lord is in conjunction with His Divine Consort. The Āḻvār can, therefore, hardly subsist without partaking of such unalloyed and unlimited bliss and yet, in his present state of separation from Him, he is even led to suspect whether all this glory, attributed to the Lord, is at all real or a mere figment of imagination. The doubt expressed by the Āḻvār earlier in this decad, was about the Lord’s capacity to redeem His subjects. There at least, the Lord could escape by putting the blame on the supplicant’s inadequacy, failings etc. But here, the Āḻvār is led to suspect even the basic feature of the Lord, as the all-pervading, inner Controller of all things and beings, said to be but His modes or attributes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “I, who am sustaining myself with the knowledge that the whole cosmos is subservient to you, am doubting whether this is false due to my own karma \[sinful deeds\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaRandha – even while extracted  
+pAl – milk (which is having natural taste)  
+neyyE – ghee (which is the essence of milk)  
+neyyin – ghee’s  
+in – sweet  
+suvaiyE – being the taste
+
+(unlike milk, ghee which are tastes of this world, to be heavenly enjoyment)  
+kadalinuL – came from the \[milk\] ocean  
+amudhamE – being nectar  
+amudhil – in that nectar  
+piRandha – originated from  
+in suvaiyE – sweetness (which is greater than what is found in this earth)  
+suvaiyadhu – caused by such sweetness  
+payanE – the resulting pleasure
+
+(not just worldly enjoyment, to be enjoyable for the exclusive devotees)  
+pinnai – nappinnaip pirAtti  
+thOL – with her divine shoulders  
+maNandha – united  
+pErAyA – oh great krishNa!  
+vinaiyEn – I who am having sins (which stop me from enjoying your eternal enjoyability)  
+iRandhadhum nIyE edhirndhadhum nIyE nigazhvadhu O nI – all entities (individually) from past, future and present are at your disposal  
+innE – in this manner  
+AnAl – being the case  
+adhu – far  
+idhu – close by  
+udhu – all entities which are present in between  
+siRandha – distinguished  
+nin – your  
+thanmai – attributes  
+enRu – as  
+aRivu – this true knowledge of knowing  
+onRum – everything  
+sangippan – I doubt if that will be lost
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh great krishNa who united with nappinnaip pirAtti’s divine shoulders! You are the naturally tasty milk, ghee and the sweet taste of ghee; you are the nectar which came from the ocean, the sweetness originated from that nectar and the resulting pleasure from that sweetness; I have true knowledge of knowing that all entities (individually) from past, future and present are at your disposal and all the entities which are present far away, close by and in between, are the  attributes of you who are distinguished; due to my sins, I doubt if that knowledge too will be lost.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *iRandhadhu …* – Can you say “I am in charge, as of now, and there are others who will take care of other times”? All entities of past, future and present are at your disposal. This has to be read along with \[the previous pAsuram\] “*innE AnAl … engu vandhuRugO*” (this being the case, where can I attain you?)
+- *siRandha nin thanmai adhu idhu udhu enRu* – All entities which are at a distance, close by and in between are prakAra (attribute) for you who are distinguished due to your lordship. This is explained in two ways – a) as entities from all three times (past, future and present) are at your disposal, it can be said that all entities are your attributes; b) as entities which are at a distance, close by and in between are your attributes, all entities of past, future and present are at your disposal.
+- *enRu aRivonRum sangippan* – AzhwAr sustains himself by the knowledge that as everything other than himself are his attributes \[reference is to emperumAn\], if anything happens to them, he would feel that he is impacted and care for them; as that has not materialized for me, I am doubting that knowledge itself.
+- *vinaiyEn* – as I doubt unnecessarily due to my bewilderment, he will not lose his nature; I am having this confusion due to my own sins. SrI rAmAyaNam sundhara kANdam 26.13 “*SankE madhbhAgya sankshayAth*” (it is only my misfortune, which makes me unnecessarily doubt like this) – there is a huge difference between the doubt here and the doubt in the fourth pAsuram. If there is an unnecessary doubt in emperumAn‘s quality of being ASritha parathanthra (fully dependent on his devotees), one can convince oneself that there may be some shortcoming in the devotee’s surrender towards him; but here the unnecessary doubt is in his intrinsic nature itself. His existence is based on having everything as attributes; all other entities exist due to being his attributes.
+
+When asked “Why are you having unnecessary doubt in his intrinsic nature itself?” AzhwAr explains
+
+- *kaRandha pAl …* – The reason for my unnecessary doubt is due to your enjoyability which makes one think the whole universe has dissolved, in your separation.
+- *kaRandha pAl* – AzhwAr is thinking about the natural taste even while extracting; there is no milk which is not extracted \[so no need to specifically say “*kaRandha pAl*“\]; here AzhwAr is distinguishing the taste acquired by other reasons \[such as boiling it, adding sugar etc\].
+- *neyyE* – the essence of milk, ghee.
+- *neyyin in suvaiyE* – Oh one who is the sweet taste of ghee!
+- *kadalinuL amudhamE* – Oh one who is enjoyable like the nectar which is the essence acquired by churning the great ocean!
+- *amudhil piRandha in suvaiyE* – AzhwAr is talking about the taste of the nectar.
+- *suvaiyadhu payanE* – Oh one who is the embodiment of the pleasure acquired by enjoying the taste of nectar!
+
+After explaining the intrinsic taste in a step by step manner \[starting from milk, up to the pleasure of nectar\], since that was not satisfying, AzhwAr is highlighting emperumAn himself directly.
+
+- *pinnai thOL maNandha pErAyA* – AzhwAr’s enjoyment rests on the divine couple. As emperumAn gives pleasure to samsAris \[worldly people to attract them\], nappinnaip pirAtti gives pleasure to the blissful emperumAn. For AzhwAr, their beautiful togetherness is the object of enjoyment.
+</details>
 </details>
 </details>

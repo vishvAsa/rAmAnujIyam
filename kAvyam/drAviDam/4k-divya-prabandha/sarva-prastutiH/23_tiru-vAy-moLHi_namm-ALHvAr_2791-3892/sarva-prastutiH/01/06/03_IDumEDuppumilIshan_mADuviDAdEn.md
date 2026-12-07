@@ -1,7 +1,6 @@
 +++
 title = "०३ ईडुमॆडुप्पुमिलीशन्, माडुविडादॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४८ - ०३</summary>
 
 ईडु मॆडुप्पुमि लीसऩ्  
@@ -32,7 +31,7 @@ and my body dances for him as if it were possessed:
 नन्न मनस्से, सर्वेश्वरनु साटियिल्लदवनु. चेतननिन्द दूरवागुववनल्ल, अवनन्नु बिडबेड. अवनिगॆ अड्डबीळु. नन्न नालगॆ अवनन्नु स्तुतिसि हाडुत्तदॆ \(स्तुतिसुत्तदॆ\). नन्न अङ्गगळॆल्लवू \(मैयॆल्ला\) दैवावेशगॊण्डु कुणिदादुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्याग-ग्रह-त्यक्त-हृदीश्वरस्या-
 त्यजत्-समीपं हृदयं ममास्ति ।
@@ -42,8 +41,10 @@ and my body dances for him as if it were possessed:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-त्यागे परिग्रहविधौ च नृणां समानं  
-नैव त्यजेन्मम मनः किल तं प्रभुं मे । गानं न हि त्यजति मे रसना च तस्य प्रेम्णा ममाद्य किल नृत्यति देहयष्टिः ॥
+त्यागे [[परिग्र हविधे|परिग्रह-विधौ]] च नृणां समानं  
+[[नैव त्यजेन्मद मनः|नैव त्यजेन् मम मनः]] किल तं प्रभुं मे ।  
+गानं न हि [[त्यज ॆ|त्यजति]] मे रसना च तस्य  
+[[प्रवा|प्रेम्णा]] ममाद्य किल नृत्यति देह-यष्टिः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -146,7 +147,7 @@ While my body danceth in ecstatic glow.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:3. Nammāḻvār, out of his mind, etc., adored the Lord Śrīman Nārāyaṇa**
 
@@ -236,15 +237,9 @@ In the above noted context, some devotee asked the Āḻvār, ‘since you are n
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ ई डुम्-(दोषगळन्नु नोडि) त्यजिसोणवू ऎडुप्पुम् (गुणगळन्नु नोडि) स्वीकरिसोणवू, इल्-इल्लद, ईर्श-सर्वॆश्वरन माडु-सप्तापवन्नु, ऎ मन नन्न मनस्सु, विडादु-बिडुवुदिल्ल. र्ऎ ना-नन्न नालिगॆयु, अर्व आ सर्वॆश्वरन विषयवाद, पाडल् सङ्कीर्तनगळन्नु, पाडु - हाडुत्तिरुवुदु, र्ऎ अण्ण -नन्न शरीरवु, अण-आवेश बन्दन्तॆ, आडु-आडुत्तिरुवुदु
+प्र॥ ईडुम्-(दोषगळन्नु नोडि) त्यजिसोणवू ऎडुप्पुम् (गुणगळन्नु नोडि) स्वीकरिसोणवू, इल्-इल्लद, ईर्श-सर्वॆश्वरन [[माडु-सप्तापवन्नु|माडु-स्वभाववन्नु]], ऎ मन नन्न मनस्सु, विडादु-बिडुवुदिल्ल. र्ऎ ना-नन्न नालिगॆयु, अर्व आ सर्वेश्वरन विषयवाद, पाडल् सङ्कीर्तनगळन्नु, पाडु - हाडुत्तिरुवुदु, र्ऎ अण्ण -नन्न शरीरवु, अण-आवेश बन्दन्तॆ, आडु-आडुत्तिरुवुदु.
 
-ता। चेतनर गुणदोषगळन्नु नोडदॆ भक्तरन्नॆल्ला अङ्गीकरि 
-सुव स्वभाववुळ्ळ सर्वॆश्वरनन्नु नन्न मनस्सु बिडलारदॆ आश्रयिसिरु 
-9 
-65 
-66 
-प्रथम शतक, 
-वुदु; नन्न नालिगॆयु सङ्कीर्तनमाडुत्तिरुवुदु; नन्न देहवु आवेश्य बन्दन्तॆ नर्तन माडि आडुत्तिरुवुदु-ई प्रकार नन्न करणत्रयवू अवन विषयदल्लिये (अत्यन्न प्रेमपरवशवागि) नित्य सक्तनागिरुवुदु.
+[[ता।|ता॥]] चेतनर गुणदोषगळन्नु नोडदॆ भक्तरन्नॆल्ला [[अङ्गीकरि सुव|अङ्गीकरिसुव]] स्वभाववुळ्ळ [[सर्वॆश्वरनन्नु|सर्वेश्वरनन्नु]] नन्न मनस्सु बिडलारदॆ [[आश्रयिसिरु वुदु;|आश्रयिसिरुवुदु;]] [[P65]] [[P66]] नन्न नालिगॆयु सङ्कीर्तनमाडुत्तिरुवुदु; नन्न देहवु [[आवेश्य|आवेश]] बन्दन्तॆ नर्तनमाडि आडुत्तिरुवुदु-ई प्रकार नन्न करणत्रयवू अवन विषयदल्लिये ([[अत्यन्न|अत्यन्त]] प्रेमपरवशवागि) [[नित्य सक्तनागिरुवुदु.|नित्यसक्तवागिरुवुदु.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -252,5 +247,90 @@ In the above noted context, some devotee asked the Āḻvār, ‘since you are n
 \(i\) The Lord does not extend special favours by reason of one’s high parentage, calibre and conduct, nor does He give up those of low descent, meagre intellect and poor conduct. He is absolutely impartial. †Prahlāda and Vibhīṣaṇa of Asura and Rākṣasa clan, respectively, were among His beneficiaries. If the other Asuras and Rākṣasas came to grief the fault was not with the Lord. It is like a few persons falling, now and then, into the tank dug up for the common good of all and killing themselves.
 
 \(ii\) It is noteworthy that the Āḻvār stands rivetted to the Lord by word, deed and thought.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ईटुम् ऎटुप्पुम् इल् ईचऩ् माटु विटातु ऎऩ् मऩऩे  
+पाटुम् ऎऩ् ना अवऩ् पाटल् आटुम् ऎऩ् अङ्कम् अणङ्के.  
+
+[[P174]] IDum eDuppum il ISan mADu viDAdu en mananE pADum en nA avan pADal ADum en a'ngam aNa'ngE.
+
+"en manan IDum eDuppum il ISan mADu viDAdu; en nA avan pADal pADum; en a'ngam aNa'ngu ADum – My mind does not ever move away from the Lord who has the guNam that does not discriminate between people, such as favoring some people and ignoring some. My tongue will always keep singing His Glory. My body will keep dancing with joy thinking of Him. (aNa'ngu ADal = to be taken over by a deity, and then dancing under that influence)." svAmi DeSikan captures the guNam conveyed in this pASuram through the words 'alpa tushTeh' – Even if what we do towards His worship is alpam – meager, He becomes extremely pleased by accepting it - IDum eDuppum il en ISan – One who does not favor one thing while discarding another. All that AzhvAr does is sit in one place and devote his thought, word and deed on emperumAn, and AzhvAr is saying that with this 'meager offering', PerumAL is very pleased.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+When asked “Why no qualification is expected by him?” AzhwAr says that emperumAn naturally does not have the attitude to reject those who have the desire to serve him in spite of their inferior birth, qualities and actions.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – AzhwAr contemplates the qualities of emperumAn which are explained in the previous two pAsurams and mercifully explains how his mind, speech and body are happily engaged in the service of sarvEsvaran.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – meditating upon emperumAn‘s qualities (as explained previously), forgetting his purpose (of parOpadhEsam – advising others), AzhwAr mercifully explains how his mind, speech and body are happily engaged in emperumAn’s service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Idum – (Due to the defects) leaving behind  
+eduppum – (Due to the good qualities) accepting  
+il – not present  
+Isan – ISwaran’s (one who has eternal relationship with everyone)  
+mAdu – proximity  
+en manan – my mind/heart  
+vidAdhu – will not give up  
+en nA – my tongue  
+avan pAdal – this thiruvAimozhi that glorifies him  
+pAdum – will sing  
+en angam – my body  
+aNangu – like possessed by some divine force  
+Adum – will dance
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Meditating upon bhagavAn’s quality of not rejecting anyone due to his/her defects and not accepting any one due his/her qualities (i.e., being neutral towards everyone), my mind will not leave his proximity; my tongue will sing this thiruvAimozhi; my body will dance like being possessed by a divine force.
+
+Repetition of “*en*” (mine) exhibits AzhwAr‘s great pleasure in engagement of his three faculties (of mind, speech and action). “EkAram” (exclusiveness) which is identified in “*mananE*” is applied for all three activities (*vidAdhu, pAdum, Adum*).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Idum eduppumil Isan* – sarvESvaran who does not accept some people and reject some others, Since his relationship with everyone is the same, he cannot reject some. jithanthE 1.2 “*dhEvAnAm dhAnvAnAm cha sAmAnyamadhidhaivatham*” (Oh the one who is the common lord for dhEvas and asuras!) – he has the same relationship with the ones whom he accepts and the ones he rejects.
+- *Isan mAdu vidAdhu en mananE* – My mind will not give up his proximity. Only when he is approached for attaining ulterior goals, could be forgotten after the goals are accomplished. I cannot even engage in the activity I started (advising others about his easily worshippable nature) – my mind is fully focussed on him.
+
+It is explained by AzhwAr himself in thiruvAimozhi 4.5.4 “*nAviyalAl isai mAlaigaLEththi*” (making garlands of poems and singing them with the tongue). Why don’t you just explain that to us with your words? No need for your mind’s involvement (let it be engaged in enjoying emperumAn).
+
+- *pAdum en nA avan pAdal* – My tongue too started following the mind’s way \[So, I am not even able to talk to you\].
+
+At the least, show your hand in upadhEsa mudhrA (instructing posture) – that will make us understand the meanings.
+
+- *Adum en angam aNangE* – My body too started dancing out of bliss \[So, I can’t even show you the hastha mudhrA\].
+</details>
 </details>
 </details>

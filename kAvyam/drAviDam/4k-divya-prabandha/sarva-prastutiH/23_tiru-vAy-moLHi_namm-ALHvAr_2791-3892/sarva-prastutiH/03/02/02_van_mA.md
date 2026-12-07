@@ -1,7 +1,6 @@
 +++
 title = "०२ वन् मा"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२५ - ०२</summary>
 
 वऩ्मा वैयम् अळन्द ऎम् वामऩा,निऩ्  
@@ -35,7 +34,7 @@ I suffer in many births because of your many māyas:
 बलिष्ठवाद मत्तु विस्तारवाद भूमियन्नु अळॆदुकॊण्ड नम्म वामनने, निन्न अद्भुतवाद मायद हुट्टुगळल्लि बिद्दुतॊळलाडुत्तिरुव नानु अनादिकालद, अगाधवाद, क्रूरवाद, पापगळ अनुभववन्नु मॊदलल्लिये \(मुन्दॆयादरू\) अरितुकॊण्डु, निन्न श्रेष्ठवाद तिरुवडियन्नु सेरि \(निन्न बळियल्ले\) नॆलसुवुदु अदॆन्दिगो काणॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[काठिन्येत|काठिन्येन]] [[महामहोतल मिते|महा-मही-तल-मिते]] ! मद्-वामन ! त्वन्-महा-
 नाना-क्रीडन-जन्म-जात-लुठनो ऽनादीर् अहं शृङ्खलाः ।
@@ -45,8 +44,10 @@ I suffer in many births because of your many māyas:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-घोराघाब्धिनिमम एव सुचिरं प्रभ्रष्टमार्गस्स्वयं  
-आन्तोऽहं किल मन्दभाग्य इह हि ! त्वां नाश्रितोऽहं तदा । गोपालं जगतां च मानविधये त्रैविक्रमप्रक्रमम् ! क्रन्दन्नेवमनाथवद्भुवि कदा त्वत्सन्निधिं प्राप्नुयाम् ॥
+मातुं त्वं पृथिवीं विशाल-कठिनां [[पादाब्ब तो|पादाब्जतो]] वामन-  
+[[श्रीशाभूः कि!|श्रीशाभूः किल !]] मायया तव हरे ! [[नानाविधानतः|नाना-विधाज् जन्मतः]] ।  
+[[क्लिद्रोहं|क्लिन्नो ऽहं]] बत ! [[दुर्निवारदुरितशानुबनावळि-|दुर्निवार-दुरित-क्लेशानुबन्धावळि-]]  
+मूल-च्छेद-करः कदा तव महत्-[[पादाम्युजं|पादाम्बुजं]] संश्रये ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -190,14 +191,9 @@ And I remain stable at your lovely feet?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति वल्-कातिन्यदिन्द बलिष्ठवाद, मा-विशालवाद, वैयम्- भूमियन्नु, आळन्न- अळॆद, ऎम् रामना-नम्म वामनने, र्नि- 
-द्वितीय दशक. 
+**[[प्रति|प्र॥]]** वल् - [[कातिन्यदिन्द|काठिन्यदिन्द]] बलिष्ठवाद, मा - विशालवाद, वैयम् - भूमियन्नु, आळन्न - अळॆद, ऎम् [[रामना|वामना]] - नम्म वामनने, र्नि - [[P245]] निन्न, पल् - अनेक-विधवाद, ना मायम् - महा-माया-रूपवाद प्रकृतियिन्द उण्टाद, पल् सिविवियिल् - (देवादि) अनेक जन्मगळल्लि, पडिन - हॊन्दि सेरिरुव, र्या - नानु, तॊल् - अनादियाद, मा - अपरिच्छेद्यवाद, वल् - प्रबलवाद, ऎन्य - पापगळ, तॊडर कट्टॆ - [[आनुबगळन्नु|अनुबन्धगळन्नु]] (परम्परॆगळन्नु), मुदल् - समूलवागि, अरिन्नु - छेदिसि, र्नि - निन्न, मा - [[श्लान्यवाद|श्लाघ्यवाद]], ताळ् - पादगळन्नु, शेर्‌नु - सेरि, निदु - स्थिरवागि निल्लोणवु, ऎल्लानुकूल - याव कालदल्लो!
 
-245 
-निन्न, पल्- अनेकविधवाद, ना मायम् महा मायारूप वाद प्रकृतियिन्द उण्टाद पल् सिविवियिल् (देवादि) अनेक जन्म गळल्लि, पडिन हॊन्दि सेरिरुव, र्या-नानु, तॊल्-अनादियाद मा-अपरिच्छेद्यवाद, वल्- प्रबलवाद, ऎन्य-पापगळ, तॊडर कट्टॆ आनुबगळन्नु (परम्परॆगळन्नु), मुदल् - समूलवागि, अरिन्नु- छेदिसि, र्नि-निन्न, मा-श्लान्यवाद, ताळ्-पादगळन्नु, शेर्‌नु-सेरि, निदु-स्थिरवागि निल्लोणवु, ऎल्लानुकूल -याव कालदल्लो! 
-नुकूल'-याव
-
-ता॥ (वामनावतारदल्लि माडिद महोपकारवन्नु स्मरिसि, जग इन्नॆल्ला अळॆद आ पादारविन्नवन्नु ऎन्दिगॆ सेर वॆनॆन्दु हेळुत्तारॆ. विशालवागियू कठिनवागियू इरुव भूमियन्नॆल्ला अळॆद वामनने! निन्न मायारूपवाद प्रकृतिगॆ वश्यनागि अनेक जन्मगळन्नु हॊन्दि सप्तनागिरुव नानु प्रबलवाद पापकगळन्नु समूलवागि छेदिसि निन्न श्लाम्यवाद पादारविनगळन्नु स्थिरवागि ऎन्दिगॆ सेरुवॆनो ! ऎन्दु हम्बलिसुत्तारॆ,
+**ता॥** (वामनावतारदल्लि माडिद महोपकारवन्नु स्मरिसि, [[जग इन्नॆल्ला|जगवन्नॆल्ला]] अळॆद आ पादारविन्दवन्नु ऎन्दिगॆ [[सेर वॆनॆन्दु|सेरुवॆनॆन्दु]] हेळुत्तारॆ.) विशालवागियू कठिनवागियू इरुव भूमियन्नॆल्ला अळॆद वामनने! निन्न माया-रूपवाद प्रकृतिगॆ वश्यनागि अनेक जन्मगळन्नु हॊन्दि [[सप्तनागिरुव|सन्तप्तनागिरुव]] नानु प्रबलवाद [[पापकगळन्नु|पाप-कर्मगळन्नु]] समूलवागि छेदिसि निन्न [[श्लाम्यवाद|श्लाघ्यवाद]] [[पादारविनगळन्नु|पादारविन्दगळन्नु]] स्थिरवागि ऎन्दिगॆ सेरुवॆनो! ऎन्दु हम्बलिसुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -216,5 +212,96 @@ And I remain stable at your lovely feet?
 > sought me out, as Vāmana, I drifted to another part of the ocean, very
 > much beyond your reach and failed to avail of that golden opportunity
 > of mass benefit”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – AzhwAr calls out for emperumAn saying “I escaped from having your divine feet on my head when you touched everyone’s head without discriminating land/water; in such case, when will I reach your divine feet?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “You came to  take alms like a mendicant and won over the universe completely; when will I reach your exalted divine feet?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. emperumAn says “If you are not coming to my place with your body and unite with me, when I assumed the form of vAmana and stood in front of mahAbali; why did you not approach me there?”, AzhwAr replies “I missed that opportunity also”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+val – being tight due to firmness  
+mA – vast  
+vaiyam – world  
+aLandha – measured (with your tender divine feet)  
+em – made me exist fully for him by such act  
+vAmanA – Oh vAmana!  
+nin – for your sport  
+pal – variegated (due to the qualities and resulting forms)  
+mA – very difficult to cross over  
+mAyam – in prakruthi (material realm) which is amazing  
+pal piRaviyil – many different forms (such as dhEva, manushya etc)  
+padiginRa – living in a well fitting manner  
+yAn – I  
+thol  – since time immemorial  
+mA – countless  
+val – difficult to eradicate  
+vinai – sins  
+thodargaLai – chains  
+mudhal – with their cause  
+arindhu – cut them off  
+nin – your (who is apt to be attained)  
+mA – having great glories (that are to be attained)  
+thAL – divine feet  
+sErndhu – reach  
+niRpathu – stay there firmly (without moving away)  
+engyAnRu kol – when will that be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh vAmana who measured (with your tender divine feet) the tight (due to firmness) and vast world and made me exist for you fully by that act! I am living in a well fitting manner assuming many  different forms (such as dhEva, manushya etc) in prakruthi (material realm) which is amazing, that is variegated (due to the qualities and resulting forms), is very difficult to cross over and that which exists for your sport. When will I cut off the countless chains of sins that are difficult to eradicate and that exist since time immemorial, reach your (who is apt to be attained) divine feet that are having great glories (that are to be attained) and stay there firmly (without moving away)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vanmA vaiyam aLandha* – This world \[people of world\] was so hard that even when he himself came and manifested his beautiful form, it did not feel any emotion. It did not even have the tenderness of mahAbali who is born in demoniac clan. He did not heed to the advice of SukrAchArya et al \[to ignore vAmana\]. It is also explained as – due to the righteousness of mahAbali, the world was difficult to be measured at that time. Another explanation – He measured the world which had harsh forests and mountainous terrains with his tender divine feet which are touched by the most tender SrI mahAlakshmi and bhUdhEvi with utmost care. Here vanmai (hardness) is explained as the hard nature of the heart of materialistic people, the hard nature of earth and the “hard to enter” nature of the world that was due to being protected by mahAbali’s strong shoulders.
+- *em vAmanA* – AzhwAr considers vAmanAvathAram is for AzhwAr himself and not for indhra who lost his kingdom.
+- *nin* – What was said by bhagavAn in SrI bhagavath gIthA 7.14 “*mama mAyA dhurathyayA*” (this material realm which is mine is difficult to cross over) has become true in my case.
+- *pal mA mAyam* – *mAyam* means mUlaprakruthi (primordial matter). Here variegated nature is – the resulting variegated forms is applied on the primordial matter which is the cause for the same. Alternatively, it can be explained as – since prakruthi is the abode of three types of guNas (sathva, rajas, thamas), due to this difference in qualities, it can be explained as variegated.
+- *pal piRaviyil* – Due to the connection of prakruthi (matter), AthmA assumes many different births.
+
+In such births,
+
+- *padiginRa* – being submerged completely. AzhwAr is saying “*padiginRa*” (fitting well) instead of “*vizhuginRa*” (falling into) because, the AthmA is happily living in these births without any discomfort. Due to padiginRa being in present tense, it implies that the AthmA is submerging (like in a ocean without hitting the bottom).
+- yAn – me who is roaming in this material realm
+- *thol mA* *val vinai* – the sins that have been present since the presence of AthmA (*thol* – without a beginning), inexhaustible even if the results of the sins are experienced (mA – great), very strong such that even if bhagavAn is to eradicate them, he needs to position himself firmly and eradicate them (val – strong) – eliminating such sins that are together, along with the traces.
+- *thodar* – chain
+- *nin mA thAL sErththu* – attaining your divine feet that are most apt to be attained and are infinitely enjoyable.
+- *niRpadhu* – The nithya samsAri (one who has been eternally bound in this material realm) surrendering unto bhagavAn is like placing heavy object on a leaf \[that was used to eat, considered impure\] so that it does not fly \[and spread its impurity\]. This is explained in thaiththiriya upanishath “*atha sO ‘bhayangathO bhavathi*” (thus \[by being firm in bhagavAn\], he reaches the fearless state).
+- *niRpadhu engyAnRu kolO* – Let it be this day \[ennAL (which day) is considered as innAL (this day)\] . As said in SrI rAmAyaNam ayOdhyA kANdam 24.37 “*apIdhAnIm sa kAla: syAth*” (kausalyA tells SrI rAma – let the day when I see you be this day). Alternatively, it is considered as a question – “which day will I firmly stay at your lotus feet?”.
+</details>
 </details>
 </details>

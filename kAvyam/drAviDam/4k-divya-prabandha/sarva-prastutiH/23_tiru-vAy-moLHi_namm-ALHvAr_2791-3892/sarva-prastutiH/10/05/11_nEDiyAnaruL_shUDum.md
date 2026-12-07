@@ -1,7 +1,6 @@
 +++
 title = "११ नॆडियानरुळ् शूडुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३७ - ११</summary>
 
 नॆडियानरुळ् शूडुम्, पडियान् शटगोपन्  
@@ -30,7 +29,7 @@ they will have the grace of the lord.
 अत्यन्त महिमॆयुळ्ळ लक्ष्मीपतिय कृपॆयन्नु, पुष्पवन्नु तलॆयल्लि धरिसुवन्तॆ, शिरसावहिसि कॊण्डु अनुभविसुव आऴ्वाररिन्द हेळल्पट्ट पद्यगळाद साविरपद्यगळल्लि ई हत्तुपद्यगळन्नु आगाग हेळुव शक्तियुळ्ळवरिगॆ आ स्वामिय कृपॆय लाभम निश्चयवागियू सिगुमदु. ऎम्बुदु ई हत्तु पद्यगळ फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 नाम्नां सङ्कीर्तनेन स्व-परिबृढ-तया भावनातो ऽनुवेलं
@@ -181,5 +180,67 @@ Will put the chanters on a par with him.
 \(ii\) Rāmāyaṇa, the great Ithihāsa, took birth in the grace of the four-headed Brahmā who is anything but steady, while ‘Viṣṇu Purāṇa’, the ‘Purāṇa-Rātna is the outcome of the benedictive grace of ‘Puḷasthya [Pulastya] one of the four disciples of Śiva of tāmasik temperament and habits. On the other hand, Tiruvāymoḻi flowed from the loving grace of Lord Mahā Viṣṇu, the Puruṣottama of unalloyed purity. Herein lies the overwhelming superiority of Tiruvāymoḻi over Rāmāyaṇa, the epic of top-ranking excellence and Viṣṇupurāṇa which occupies the pride of place among the Purāṇas.
 
 \(iii\) The Āḻvār could himself declare that he was the recipient of the Lord’s grace galore, because he was quite conscious of its great impact on him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “Those who practice this decad will become the target of emperumAn’s pursuit, as I was”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nediyAn – sarvESvara who is greater than all, his  
+aruL – (learning) his mercy in all ways  
+sUdum – enjoying  
+padiyAn – having nature  
+satakOpan – AzhwAr’s  
+nodi – word  
+Ayiraththu – among thousand pAsurams  
+ippaththu – this decad  
+adiyArkku – for the servitors of bhagavAn  
+aruL pERu – will lead to the result of his mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr has the nature of enjoying in all ways, the mercy of sarVESvara who is greater than all,. For the servitors of bhagavAn, this decad among thousand pAsurams which are the words of such AzhwAr, will lead to the result of his mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nediyAn …* – AzhwAr is exclusively having the nature of being the target of the mercy of sarvESvaran. That is, previously AzhwAr became blissful thinking about how emperumAn gave AzhwAr the experience of his qualities and activities in a step by step manner as said in thiruvAimozhi 4.5.5 “*ARRa nalla vagai kAttum ammAn*” (emperumAn, being the natural lord, reveals his distinct attributes as much as acceptable); now, AzhwAr has become expert in enjoying his repeated mercy. *nodidhal* – speaking.
+- *ippaththu adiyArrku aruL pERE* – This decad, for those who practiced/recited it, will lead to sarvESvaran’s mercy as said in “*nediyAn aruL sUdum padiyAn*“. If ISvaran can give sAdharmyam (equivalence in some aspects), why can’t AzhwAr do the same?
+</details>
 </details>
 </details>

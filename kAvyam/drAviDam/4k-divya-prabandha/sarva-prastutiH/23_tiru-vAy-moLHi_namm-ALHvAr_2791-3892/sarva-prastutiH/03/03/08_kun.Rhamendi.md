@@ -1,7 +1,6 @@
 +++
 title = "०८ कुन्ऱमेन्दि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४२ - ०८</summary>
 
 कुऩ्ऱम् एन्दिक् कुळिर्मऴै कात्तवऩ्,  
@@ -35,7 +34,7 @@ and if we worship him, just that will remove our karma:
 बॆट्टवन्नॆत्ति हिडिदु चळिमळॆगळिन्द रक्षिसिदवनू, अन्दु, लोकवन्नु अळॆदुकॊण्ड स्वामियू आद सर्वेश्वरनु होगि \(बन्दु\) नॆलसिरुव तिरुवॆङ्कट ऎम्ब श्रेष्ठवाद बॆट्टवॊन्दन्ने पूजिसुवुदरिन्द नम्म पापगळॆल्लवू तॊलगि होगुवुवु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गोप्ता गो-धर-वाहनेन स गवां शीतात् पुरा वर्षतो
 माता नाम तदा समस्त-जगताम् आप्तोपकारः परः ।
@@ -45,7 +44,10 @@ and if we worship him, just that will remove our karma:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-उद्धृत्य चाद्रिमपि रक्षति शीतवर्षा- द्विक्रान्तसर्वभुवनस्स्म परात्परोऽसौ । स्वामी विचित्य तमिमं किल बेङ्कटाि प्राप्तोऽयमेव गिरिरस्मदघप्रहन्ता ||
+[[उद्धत्य चाद्रिवपि|उद्धृत्य चाद्रिम् अपि]] रक्षति शीत-वर्षाद्  
+[[द्विका सर्वभुवनस्सु|विक्रान्त-सर्व-भुवनस् स्म]] परात्परो ऽसौ ।  
+[[स्वामिा|स्वामी]] विचित्य तम् इमं किल [[वेटाद्रि|वेङ्कटाद्रिं]]  
+[[प्रापोयमेव|प्राप्तो ऽयम् एव]] गिरिर् [[अस्मदसप्रकन्ना|अस्मद्-अघ-प्रहन्ता]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,15 +196,154 @@ That’s enough to extricate us from all our sins.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र कुळिरम-महाशि तळवाद वर्षवन्नु (निवारणमाडलु) कुनम्-गोवर्धनगिरियन्नु, ए-धरिसि, कार्व - (गोगोपी जनरन्नु) रक्षिसिदवनागियू, अनु- (महाबलियिन्द आक्रमिसल्पट्टाग), लव-भूमियन्नु, आळन्न अळॆदु व्यापिसिद, पिर्रा स्वामियागि यू, पर्त- परमशेषियाद भगवननु, तनु (वासमाडलु) होगि, केर् सेरिद, तिरुवेडम्- श्री वेङ्कटाद्रियॆम्ब, मामलै ऒनुमे महापर्वत ऒन्दन्ने, तॊ - अनुभविसलु, नर्म एनै-नम्म पाप गळु, ओयुमे-नष्टवागुवुवष्टॆ ! 
-262
+**प्र॥** कुळिरम - महा-शीतळवाद वर्षवन्नु (निवारणमाडलु), कुनम् - गोवर्धन-गिरियन्नु, ए - धरिसि, कार्व - (गो-गोपी-जनरन्नु) रक्षिसिदवनागियू, अनु - (महा-बलियिन्द आक्रमिसल्पट्टाग), लव - भूमियन्नु, आळन्न - अळॆदु व्यापिसिद, पिर्रा - स्वामियागियू, पर्त - परम-शेषियाद भगवन्तनु, तनु - (वासमाडलु) होगि, केर् - सेरिद, तिरुवेडम् - श्री-वेङ्कटाद्रियॆम्ब, मामलै ऒनुमे - महा-पर्वत ऒन्दन्ने, तॊ - अनुभविसलु, नर्म एनै - नम्म पापगळु, ओयुमे - नष्टवागुवुवष्टॆ !
 
-ता॥ (ई पर्वतवन्नु भजिसिदरॆ प्राप्ति प्रबद्धकवाद नम्म सकल पापगळू स्वयमेव नष्टवागुवु-ऎन्दु हेळुत्तारॆ. महा शीतलवर्षवन्नु निवारणमाडुवुदक्कागि गोवर्धनगिरियन्नु ऎत्ति गोगोपकुलवन्नॆल्ला रक्षिसिदवनागियू, त्रिविक्रमनागि भूमिय न्नॆल्ला अळॆदवनागियू इरुव परात्परनाद स्वामियु नित्यवास माडुव ई श्रीवेङ्कटाद्रियॆम्ब महापर्वतवन्नु भजिसिदरॆ नम्म सकलपापगळू नष्टवागुवुवु ऎम्बुदु सिद्धवष्टॆ. 
-اله
+[[P262]]
+
+**ता॥** (ई पर्वतवन्नु भजिसिदरॆ [[प्राप्ति प्रबद्धकवाद|प्राप्ति-प्रतिबन्धकवाद]] नम्म सकल-पापगळू स्वयम् एव नष्टवागुवु - ऎन्दु हेळुत्तारॆ.) महा-शीतल-वर्षवन्नु निवारणमाडुवुदक्कागि गोवर्धन-गिरियन्नु ऎत्ति गो-गोप-कुलवन्नॆल्ला रक्षिसिदवनागियू, त्रिविक्रमनागि भूमियन्नॆल्ला अळॆदवनागियू इरुव परात्परनाद स्वामियु नित्य-वासमाडुव ई श्री-वेङ्कटाद्रियॆम्ब महा-पर्वतवन्नु भजिसिदरॆ नम्म सकल-पापगळू नष्टवागुवुवु ऎम्बुदु सिद्धवष्टॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here again, the over-riding importance of the Sacred Mount vis-a-vis the Lord enshrined there, is emphasised. Mount Tiruvēṅkaṭam thus becomes the goal or destination of the Lord and His devotees alike. If it was Mount Govardhana during the Lord’s incarnation as Śrī Kṛṣṇa that shielded the subjects of Gokula it is now Mount Tiruvēṅkaṭam that operates as the Saviour, during His Arcā (Iconic) manifestation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram, AzhwAr says “thirumalai is the ultimate goal for emperumAn who is most enjoyable by his acts of lifting up the gOvardhana hill etc; does it need to give us something? It is in itself the ultimate goal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “By experiencing such thirumalai, the hurdles for the goal will naturally disappear”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr says “thirumalai AzhwAr (the divine hill) himself will eliminate the hurdles that were identified in ‘*vEnkatangaL*‘ pAsuram”. Also explained as AzhwAr saying “Should it fulfill a particular goal? thirumalai itself is the goal; does it need to be separately mentioned as the goal for SEshabhUtha (servitor), when it is the goal for SEshi (lord) himself?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kuLir mazhai – hailstorm (which troubled the cows and cowherd clan)  
+kunRam – a hill  
+Endhi – lifted up  
+kAththavan – being the protector  
+anRu – back then (when the world was mischievously taken by mahAbali)  
+gyAlam – earth  
+aLandha – measured  
+pirAn – one who is the saviour (by entirely owning it)  
+paran – supreme lord  
+senRu – went  
+sEr – reached  
+thiruvEnkatam – thiruvEnkatam  
+mA – huge  
+malai – divine hill  
+onRumE – that alone  
+thozha – experience (not having to follow any regulation such as reaching up to the dhESika (leader/lord))  
+nam – our  
+vinai – hurdles that are sins (that stop experiencing the leader)  
+Oyum – will naturally disappear
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the supreme lord, who lifted up a hill to protect from hailstorm (which troubled the cows and cowherd clan) and who is the saviour (by entirely owning the earth) back then (when the world was mischievously taken by mahAbali) by measuring the earth, went and reached thiruvEnkatam which is a huge divine hill; On experiencing  (not having to follow any regulation such as reaching up to the dhESika (leader/lord)) that (divine hill) alone, our hurdles that are sins (that stop experiencing the leader), will naturally disappear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kunRam Endhik kuLir mazhai kAththavan* – Always, hill is used by emperumAn as an instrument to eliminate the hurdles. As said in  SrIvishNu purANam 4.11.13 “*gOgOpIjanasangulam athIvArtham*” (for the suffering cows, cowherd boys and girls), when the cows and cowherd clan were targeted to be destroyed, he picked up a hill that was visible right in front of him and held it effortlessly for seven days and protected them.
+- *anRu* … – Previously, his help for a small village was explained. Now, his help for the entire world is explained. When the earth was taken over by the enemy mahAbali, he, the saviour, walked over its boundaries and reclaimed it back. His being sarvarakshaka (protector of all) and ASritharakshaka (protector of indhra, his devotee) is explained.
+- *paran* – sarvasmAthparan – greater than all.
+- *senRu sEr thiruvEnkata mAmalai* – He himself arrived considering it as “my goal” and living here.
+- *onRumE thozha* – emperumAn who is dwelling inside the hill is also not needed; thirumalai AzhwAr (divine hill) himself is sufficient.
+- *nam vinai OyumE* – Two explanations.
+  - The sin of thinking “We have not attained our goal yet”.
+  - The sins that are identified in “*vEnkatangaL*” pAsuram as the hurdles in attaining the goal. Both types of sins will be removed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr says “By experiencing such thirumalai, the hurdles for the goal will naturally disappear”.
+
+*kunRam Endhik kuLir mazhai kAththavan*  
+*anRu gyAlam aLandha pirAn – paran*  
+*senRu sEr thiruvEngada mA malai*  
+*onRumE thozha nam vinai OyumE*
+
+emperumAn, the supreme lord, who lifted up a hill to protect from hailstorm (which troubled the cows and cowherd clan) and who is the saviour (by entirely owning the earth) back then (when the world was mischievously taken by mahAbali) by measuring the earth, went and reached thiruvEngadam which is a huge divine hill. On experiencing  (not having to follow any regulation such as reaching up to the dhESika (leader/lord)) that (divine hill) alone, our hurdles that are sins (that stop experiencing the leader), will naturally disappear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आठवा पासुरं: आळ्वार कहतें हैं कि, ऐसे विशेष तिरुमलै के अनुभव में, प्राप्ति(लक्ष्य) के विरोधियाँ(बाधाएं) स्वयं मिट जाएँगे।  
+
+*कुन् रम ऐंदि कुलिर मळै कात्तवन  
+अनृ ग्यालं अळंद पिरान – परन  
+सेनृ सेर तिरुवेंगड मा मलै  
+ओनृमे तोळ नम्* *विनै ओयुमे *
+
+घना बारिश से पीढ़ित ब्रज वासियों की गोवर्धन गिरि उठाकर जिन्होने रक्षा किया, जिन्होने भूमि को नाप कर (महाबलि से) अपनाया, ऐसे उपकारी सर्व श्रेष्ठ एम्पेरुमान विशाल तिरुमलै पर्वत जा पहुँचे है – ऐसी दिव्य तिरुमलै पर्वत के पूजने मात्र से ही हमारी बाधाएं/पाप खुद गायब हो जायेंगे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। इप्पडिप्पट्ट तिरुमलैयै अऩुबविक्क, प्राप्तिक्कुत् तडैयाग इरुप्पवै ताऩे अऴिन्दुविडुम् ऎऩ्गिऱार्।
+
+*कुऩ्ऱम् एन्दिक् कुळिर् मऴै कात्तवऩ्*  
+*अऩ्ऱु ञालम् अळन्द पिराऩ् परऩ्*  
+*सॆऩ्ऱु सेर् तिरुवेङ्गड मा मलै*  
+*ऒऩ्ऱुमे तॊऴ नम् विऩै ओयुमे*
+
+कल् मारियाले तिरुवाय्प्पाडियिल् इरुन्दवर्गळ् तुऩ्बप्पड, कोवर्त्तऩ मलैयै एन्दि अवर्गळैक् कात्तवऩाय्, अऩ्ऱु पूमियै अळन्दु तऩक्कागक् कॊण्ड उबगारगऩाऩ उयर्न्द तलैवऩ् सॆऩ्ऱु सेर्न्द तिरुवेङ्गडमागिऱ पॆरिय तिरुमलै ऒऩ्ऱै मट्टुम् तॊऴ, नम्मुडैय विरोदिगळ् ताऩे ऒऴिन्दुविडुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ८- अंतह तिरुमलैयन्नु अनुभव पडॆदुकॊंड मेलॆ गुरि मुट्टलु ऒदगुव तॊंदरॆगळु ताने सहजवागि दूरवागुत्तवॆ ऎंदु आऴ्वार् हेळुत्तारॆ.
+
+कुन्ड्रम् एन्दिक् कुळिर् मऴैक् कात्तवन्  
+अन्ड्रु ज्ञालम् अळंद पिरान्  
+सॆन्ड्रु सेर् तिरुवेंगड मा मलै  
+ऒन्ड्रुमे तॊऴ नम् विनै ओयुमे॥
+
+ऎंपॆरुमानरु बॆट्टवन्ने ऎत्ति बिरुगाळि, मळॆयिंद हसु, करु मत्तु हसुमेयिसुव ( गॊल्लर) संततियन्नु कापाडिदरु. अवरु इडी भूमियन्नु महाबलिय कुचेष्टॆगळिंद रक्षिसिदरु(अवरु त्रिविक्रमनागि भूमियन्नु अळॆयुवाग) अवरु तावे स्वतः तिरुवेंगक्कॆ ( ऎत्तरवाद, दॊड्ड, पवित्रवाद बॆट्ट) बंदरु.  
+अंतह तिरुमलैयन्नु अनुभविसिद मेलॆ, याव रीतिय षरत्तु ( निर्बंधगळू इल्लदे) आ पवित्र बॆट्टवु ताने  
+नम्म लोकद तॊंदरॆगळन्नु पापगळन्नु यावुवु नम्म नायकनाद तिरुवेंगडमुडैयानरन्नु अनुभव पडॆयलु तडॆहिडिदिवॆयो अंतह पापगळन्नु निवारिसबल्लदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** “अटुवंटि तिरुमलनु दर्शिंचि अनुभविंचडं द्वारा मन लक्ष्य साधनलो अड्डंकुलु अवंतकु अवे अदृश्यमवुतायि” अनि आळ्वारु चॆबुतुन्नारु.
+
+कुन्ऱं एंदि क्कुळिर्‌ मळै कात्तवन्  
+अन्ऱु ज्ञालं अळंद पिरान् परन्‌  
+शॆन्ऱुशेर् तिरुवेंगड मामलै  
+ऒन्ऱुमे तॊळ नं विनै ऒयुमे
+
+गोवर्धन गिरिनि तन चिटिकॆन व्रेलुतो ऎत्ति रेपल्लॆ वासुलनु मरियु गोवुलनु  रक्षिंचिन आ देवादि देवुडु, सर्वरक्षकुडिगा तन पादमुतो भूमिनि कॊलिचि महाबलि नुंडि रक्षिंचिन आ देवादि देवुडु वॆळ्लि दिव्य कॊंड अयिन तिरुमलकि चेरुकुन्नाडु. मनमु आ तिरुमलकि चेरुकॊनि वेंकटनाथुनि दर्शिंचडं चेतने मन अवरोधाल रूपमुलो उन्न मन पापालु मायमौतायि.
+</details>
 </details>
 </details>

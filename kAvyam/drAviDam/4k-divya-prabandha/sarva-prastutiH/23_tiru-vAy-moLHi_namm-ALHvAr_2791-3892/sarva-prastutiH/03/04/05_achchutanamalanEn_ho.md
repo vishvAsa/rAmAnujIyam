@@ -1,7 +1,6 @@
 +++
 title = "०५ अच्चुतनमलनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५० - ०५</summary>
 
 अच्चुदऩ् अमलऩ् ऎऩ्को,  
@@ -39,7 +38,7 @@ Are you the taste of honey? Are you the taste of fruit or milk?
 अच्युत \(नाशरहित\), अमल \(परिशुद्ध\) ऎन्नलो, आश्रितर कर्मगळन्नु नीगिसुव आशिसुवन्थ उत्तमवाद औषधि ऎन्नलो, सद्गुणगळ कडलिन अमृत ऎन्नलो, आ रुचिकरवाद कल्लुसक्करॆ ऎन्नलो, अपरूपवाद रुचिय उणिसु ऎन्नलो, तुप्पद रुचिय मधु \(जेनुतुप्प\) ऎन्नलो, \(मागिद\) हण्णु ऎन्नलो, हालु ऎन्नलो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निर्दोषाच्युत इत्य् अथाश्रित-जनाघ-ध्वंसकं रस्यता-
 शास्यं वाथ महौषधं [[सबुदधेः|समुदधेः]] प्राप्तं वदेयामृतम् ।
@@ -49,13 +48,10 @@ Are you the taste of honey? Are you the taste of fruit or milk?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-अच्चुतनमलनेन्गो  
-किं वाऽयं त्वमलोऽच्युतश्श्रितजनक्लेशापहः किं हरिं: 2 किं विश्वस्तमहौषधं ? किमु सुधावाराशिसारामृतम् ? | किं बा तं मधुरं ब्रुवे रसघनं ? कि षड्स वोदनं किं बेदं मधु साज्यमेव ! किमहो ! पक्कं फलं वा पयः ॥ ६. पालेन्गोनान्गुवेदप्पयनेन्गो-  
-शाखारूपमिदं चतुश्श्रुतिफलं किं नीतिसूत्रात्मकं ? किं सङ्गीतमिदं मनोरममुत श्रेष्ठं च सर्वेष्वपि । सर्वातीतमिदं फलं किमसमं ? कृष्णं ब्रुवेऽहं पतिं मायाचेष्टितमादिपुरुष मिमं देवाधिदेवं हरिम् ॥  
-1. बानवरादियेन्गो-  
-देवानामपि मूलमेव किमिमं तेषां च पूज्यं ब्रुवे किं तेषामपि भोगमेव च फलं । तेषां च किं रक्षणम् किंवैश्वर्यमनश्वरं च कलये ! किं स्वर्गलोक स्थिरं ! नित्यासङ्कुचितं च मोक्षमथवा माणिक्यवर्ण ब्रुवे ॥  
-द्वितीयशतकम् । ..  
-६३
+किं वाऽयं [[त्वमलो७च्युतश्चितजनकापहः|त्व् अमलो ऽच्युतश् श्रित-जन-क्लेशापहः]] किं हरिः ?  
+किं विश्वस्त-महौषधं ? [[किवु|किमु]] सुधा-वाराशि-सारामृतम् ? ।  
+किं वा तं मधुरं ब्रुवे रस-घनं ? किं [[षड्रसं पौदनं|षड्-रसं चौदनं]] ?  
+किं [[वेदं|चेदं]] मधु [[साज्य मेव?|साज्यम् एव ?]] किम् अहो ! पक्वं फलं वा पयः ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -219,6 +215,15 @@ Or the honey as tasty as ghee or fruit or milk?
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+**[[प्रति|प्र॥]]** अच्चुर्द - आश्रितरन्नु कैबिडदवनाद, अमलनॆ - निर्मल-स्वभावनु ऎन्दु हेळलो, अडियव‌ - भक्तर, एनै - [[भोगालाभ केशवन्नु|भोगालाभ-क्लेशवन्नु]], कॆडुक्कु - नाशपडिसुव, नच्चुम् - प्रियवाद, [[मानु रुन मॆनॆ|मामरुन्दु मॆनॆ]] - दिव्यौषधवॆन्दु हेळुवॆनो, नल् - विलक्षणवाद, अम् - रम्यवाद, कडल - समुद्रदल्लि, अनुदमनॆ - (अवनिन्द उत्पन्नवाद) अमृतवॆन्दु हेळलो, अच्चु वै - आ अमृत-रसवुळ्ळ, कट्टियॆन्नॊ - बॆल्लद गट्टियॆन्दु हेळलो, अशुवै - [[षड्रसोपेतवाद|षड्-रसोपेतवाद]], अडिशिलॆ - अन्नवॆन्दु हेळि, नॆम् शुवै - तुप्पद रसवुळ्ळ, लॆन्नो - जेनु तुप्पवॆन्दु हेळलो, कनियॆनॆ - मधुरवाद हण्णु ऎन्नलो, पालॆन्स् - हालु ऎन्नलो ? (एनॆन्दु अवनन्नु नानु वर्णिसलि ?)
+
+[[P271]]
+
+**ता!!** (रसवत्-पदार्थगळन्नु तन्न विभूतियागि उळ्ळवनॆन्दु [[सत्व श्वरनन्नु|सर्वेश्वरनन्नु]] अवुगळॊडनॆ एकीभविसि अनुसन्धानमाडुत्तारॆ.) आश्रितरन्नु कैबिडद अच्युतनु - नित्य-निर्मल-स्वभावनु ऎन्नलो, [[भक्तकेशनाशक वाद|भक्त-क्लेश-नाशकवाद]] दिव्य-महौषधवॆन्नलो, विलक्षण (दिव्य) मनोरमवाद अमृतवॆन्नलो, अमृत-रसवुळ्ळ बॆल्लद गट्टि (कल्लु-सक्करॆ) ऎन्नलो, [[दिव्य षड सोपेतवाद|दिव्य-षड्-रसोपेतवाद]] अन्नवॆन्नलो, तुप्पद रसवुळ्ळ जेनु-तुप्पवॆन्नलो, मधुरतमवाद पक्व-फलवॆन्नलो, परिशुद्धवाद हालु ऎन्नलो ? एनॆन्दु अवनन्नु वर्णिसलि ऎन्दु तात्पर्य. (अवनु [[सर्वदोषप्रणा शकनागियू|सर्व-दोष-प्रणाशकनागियू]] आश्रितरॊडनॆ नित्य-संश्लेषमाडुववनागियू सकल-विध-[[केशापहारियागियू|क्लेशापहारियागियू]] परम-भोग्यनागियू इद्दानॆन्दु भाववु.)
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 \(i\) True to the Upaniṣadik text, depicting the Lord as very delicious, the Āḻvār presents the Lord here as all those things that are juicy and appetising.
@@ -226,5 +231,91 @@ Or the honey as tasty as ghee or fruit or milk?
 \(ii\) *Cutting out the devotees’ ills and evils*: The expression ‘Ills and evils’ is used in a comprehensive sense, covering the effective operation of both ‘Puṇya’ and ‘Pāpa’, as the former is a golden fetter and the latter, an iron fetter and thus both are impediments, seeing that a golden fetter is, all the same, a fetter. The Lord, on His part, will not confine Himself to a life of ease and peace, in the high heavens, but come down post-haste to the rescue of His devotees, as He did in the case of Gajendra, the elephant. Again, the ills He cures are not the ordinary bodily ailments but the much worse malady of the soul. The Lord is, therefore, referred to as the delectable medicine, easy to take and absolutely harmless even if the directions for its use are given the go-by or not closely adhered to.
 
 \(iii\) The Lord is indeed far superior to the nectar that was obtained by churning the milk ocean. The Lord, the non-satiate nectar, will make Himself available to His beloved devotees without undergoing the rigours of churning the ocean.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr says “All tasty objects are his wealth”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+achchudhan – one who is having sweetness that never lets go of those who enjoy him  
+amalan – having purity (of letting us enjoy him, as a fortune for him)  
+adiyavar – those who are related to him  
+vinai – suffering of not attaining the desired results  
+kedukkum – that which eliminates  
+nachchum – that which is desired (due to its taste)  
+mA marundham – medicine acquired from cow  
+nal – (due to the connection of milk) being distinguished  
+am – (due to connection with bhagavAn) being pleasant to the eyes  
+kadal – in the ocean  
+amudham – nectar (which was churned and fetched by him)  
+a – that nectar’s  
+suvai – having taste  
+katti – sugar (cane) block  
+aRusuvai – having six types of tastes (madhura (sweet), amla (sour), lavaNa (salty), katu (pungent), kashAya (astringent), thiktha (bitter))  
+adisil – rice  
+ney – of ghee  
+suvai – having taste  
+thERal – honey  
+kani – fruit (which cannot be left unconsumed due to its ripened state)  
+pAl – milk (which has natural taste)  
+enkO (enkEnO) – should I say/call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Should I call emperumAn as the one who is having sweetness that never lets go of those who enjoy him? Should I call him as having purity (of letting us enjoy him, as a fortune for him)? Should I call him as the medicine acquired from cow which is desired (due to its taste) and which eliminates the suffering of not attaining the desired results for those who are related to him? Should I call him as the nectar (which was churned and fetched by him) that was found in the (due to the connection of milk) distinguished ocean that is (due to connection with bhagavAn) pleasant to the eyes? Should I call him as sugar (cane) block that is having the taste of that nectar \[found in the milk ocean\]? Should I call him as rice having six types of tastes (madhura (sweet), amla (sour), lavaNa (salty), katu (pungent), kashAya (astringent), thiktha (bitter))? Should I call him as honey having the taste of ghee? Should I call him fruit (which cannot be left unconsumed due to its ripened state)? Should I call him milk (which has natural taste)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *achchudhan amalan enkO* – Should I call him as the one who never loses his state of being with nithya vibhUthi (spiritual realm)? Or as the one who is the opposite of all inauspicious qualities and the abode of all auspicious qualities?
+- *adiyavar …* – For his devotees, not having to grieve that he is too far away (in a distant abode named SrIvaikuNtam), he is of the nature that he will jump right at the banks of the pond when the elephant was in trouble.
+- *adiyavar vinai kedukkum* – one who protects by eliminating the troubles of those who are fully dependent on him.
+- *nachchu mA marundham* – We can be faithful that he will come and protect us when we are in danger, instead of having to go and search for a solution at the time of danger \[like how hanumAn had to go and search for herbs in the mountains when indhrajith downed SrI rAma and lakshmaNa into an unconscious state using brahmAsthram\].
+- *nachchu mA marundham* – the medicine that is desired.
+- *mA marundham* – Great medicine. Three explanations:
+  - The medicine is far more powerful than the disease. That is, just by smelling the medicine, the disease will be cured.
+  - Being a single medicine that needs to be fed only once to cure the disease.
+  - The medicine which does not demand any strict diet from the patient. That is, emperumAn would ignore those sins that were committed by his devotees unknowingly. If a devotee \[surrendered person\] knowingly commits a sin, it will contradict the knowledge he acquired \[about his own nature, bhagavAn‘s nature etc\]. After knowing the true nature of self, one will not engage in such \[sinful, worldly\] activities; still, since the  body, that is a hurdle to one’s spirituality, continues to exist, being bewildered by ignorance, he may engage in such activities \[like sugrIva who ignored his promise to help SrI rAma, but emperumAn forgave him at that time since he realized his mistake subsequently\]; subsequently, if he realizes his mistake, he will atone and withdraw from such activities; instead, if he continues to commit mistakes knowingly, it can be concluded that he has not acquired the true knowledge.
+  - *nalam kadal amudham enkO* – Should I call him as the nectar that came out without churning the ocean?
+  - *achchuvaik katti enkO* – Since this “*katti*” (block) is indicated after nectar, this should be a sugar block. Should I call him as a sweet sugar block?
+  - *aRusuvai* – The six tastes are sweet, sour, salty, pungent, astringent and bitter. Should I call him as the rice porridge that has all these six tastes?
+  - *neychchuvaith thERal enkO* – *ney* – abundance. Abundantly tasty honey. Should I call him as tasty ghee \[here *ney* is considered directly as ghee\]?  Should I call him abundantly tasty honey?
+  - *kani* *enkO pAl enkEnO* – Should I call him a fruit that is very sweet? Should I call him milk?
+</details>
 </details>
 </details>

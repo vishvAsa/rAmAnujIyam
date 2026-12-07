@@ -1,7 +1,6 @@
 +++
 title = "०३ पॊरुळ्कैयुण्डाय् शॆल्लक्काणिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७५ - ०३</summary>
 
 पॊरुळ्कैयुण्डाय् शॆल्लक्काणिल् पोऱ्ऱियॆन्रेऱ्ऱॆळुवर्  
@@ -14,7 +13,7 @@ title = "०३ पॊरुळ्कैयुण्डाय् शॆल्ल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अर्थे करे विद्यमाने सञ्चरन्तं पश्यन्ति चेन् मङ्गलम् इति गृहीत्वोत्तिष्ठेयुः तमः-शालि-[[दुःखहेतुदारिद्रये|दुःख-हेतु-दारिद्र्ये]] दृष्टे हन्तेति वक्तारो ऽपि न सन्ति । अज्ञान-शालि-कर्मासुराणां नाशायोत्तर-मथुरायां जातस्य दयाशालि-दासा भूत्वोज्जीवनं विना नास्ति पश्यत रक्षकः । ॥ ३ ॥
 </details>
@@ -36,7 +35,7 @@ who destroyed the terrible Asurans and their cruel deeds.
 निम्म बळि सम्पत्तिद्दुदन्नु कण्डरॆ, ओडिबन्दु, निम्मन्नु हॊगळि “नीम चॆन्नागि बाळि”. ऎन्दु आशीर्वादवन्नु माडि, नीम कॊट्टधनवन्नु तगॆदुकॊण्डु ओडिहोगिबिडुवरु. अदे नीम कष्टदल्लि द्दु दुःखपडुत्तिद्दरॆ, अथवा नीम दारिद्र्यदिन्द क्लेशपडुत्तिद्दरॆ, निम्मन्नु केळुववरे यारूइरु मदिल्ल. आद्दरिन्द, ऎल्लर मनस्सन्नु दुःखपडिसुवन्थ क्लेशपडिसुवन्था राक्षसरन्नु नाशपडिसुवन्था, उत्तरद मथुरॆयल्लि अवतरिसिद श्रीकृष्णनन्नु आश्रयिसि, अवन कृपॆगॆपात्रराद दसजनरन्नु नीवू आश्रयिसि, ऒळ्ळॆयरीतियल्लि जीविसबेकेहॊरतु, बेरॆरक्षकरारू नमगिल्लवॆम्बुदन्नु नीम अरियि रि. ऎन्दु ऎच्चरिसुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हस्ते ऽर्थेषु चरत्सु मङ्गलम् इति स्तुत्वा हृतार्थाः प्रया-
 न्त्य् अज्ञानावह-दुःख-दैन्य-समये किंवादिनो ऽप्य् अत्र नो ।
@@ -88,13 +87,13 @@ To quell the Asuras, who did on all inflict pain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[तद्वियतिरिक्ताः|तद्-व्यतिरिक्ताः]], प्रयोजनस्य सद्भाव-समये बान्धवा भूत्वा श्लाघित्वा, आपदागमने ऽवलोकयन्तो ऽपि न सन्ति; अतः, निरुपाधिकस्यापत्सखस्य कृष्णस्य कृपा-पात्री-भवनं विनाऽन्ये रक्षका न सन्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 अर्थे करे च विद्यमाने सञ्चरन्तं पश्यन्ति चेत् - "अयं च कानिचिद् विस्रस्य बध्नीयात्, भूमौ खनित्वा स्थापयेत्" एवं सञ्चरेत् किल । हस्तगत-धनं सञ्चरन्तं पश्येयुश् चेत् । मङ्गलम् इति - पर-समृद्धये कप्रयोजनवद् वार्तां वदेयुः । तवेतो ऽप्य् अधिकं धन-सञ्चय-वस्त्रं[^365_1] पूर्णं भवतु इति वदेयुः । "अस्मत्-समृद्धये कस्वप्रयोजनः कश्चिद् अस्ति किले" ति सुशीतलम् अवलोकयेत्, अयम् इतः परम् अस्मासु निर्दयो न भवेद् इति ज्ञानानन्तरम् । गृहीत्वोत्तिष्ठेयुः - "दद्याः, गच्छेयम्" इति गृह्णन्त उत्तिष्ठेयुः । तम इत्यादि - अज्ञानावहे, दुःख-हेतु-दारिद्र्ये दृष्टे । हन्तेति वक्तारो ऽपि न सन्ति - "हा हा" इति वक्तारो ऽपि न सन्ति । पिल्लै तिरुनरैयूररैयर्, "एकस्मै [[दत्त्वको|दत्त्वा एको]] दरिद्रो जातश् चेत्, तेन समृद्धिं प्राप्तेन तेन इमं प्रति किम्" इति वार्तायाः परामर्शः, अस्य गृहम् आगत्यैकस्मिन् दिने पादं प्रक्षाल्य गच्छेच् चेत्, तावन्-मात्रेण "अमुको ऽमुकस्य बन्धुः" इति ज्ञायेत, एतावन्-मात्रेण जीवनं सम्भवेच् चेत् तावन्-मात्रम् अपि कर्तारो न सन्ति" इति वदेत् ।  
 [[P365]] अज्ञानेत्यादि - अर्थे हस्ते विद्यमाने संचारादर्शन-काले [[१ऽप्याश्रिताना|ऽप्याश्रितानाम्]] आपन्-निवारणायाकर्म-वश्यः स्वयम् आगत्यावतीर्योपकारस्य कर्तेको ऽस्तीत्य् उच्यते उपरिष्टाच् चेतनानां हृदये ऽन्धकारो यथा सुप्रतिष्ठितः स्यात् तथाविधाभिः प्रवृत्तिभिर् युक्तो ऽसुर-वर्गो यथा [[दिन- श्येत्|विनश्येत्]]; तथा केषुचिद् अपेक्षम् अकुर्वाणेष्व् अपि स्वयम् एवागत्यावतीर्य रक्षतस् तस्य । तस्य अस्माभिः कर्तव्यं किम्? इति चेत्, दयाशालीत्यादि - कृपा-पात्र-शेष-भूताः भूत्वोज्जीवनम् अन्तरा । तेन क्रियमाणायाः दयायाः प्रतिषेधाभाव एव अपेक्षितः; स्वस्य दयां स्वीकुर्वाणान् "उदाराः" (गीता ७.१८) इति वदेत् किल सः । अस्य निकटे ऽस्माद् उपरि स्वीकार-योग्यं नास्ति; तस्याप्य् एतद् उपरि कर्तव्यं नास्ति पूर्णत्वात् । सम्बन्धस् तु स्वाभाविको ऽतिष्ठत्, अनेन [[लभ्योऽशोऽस्ति|लभ्यो ऽंशो ऽस्ति]] चेत्, तं स्व-फलम् अनुसन्दध्यात् तादृशो हि सः, इतः परं प्रतिषेधाभावः किल् अपेक्षितः । नास्ति पश्यत रक्षकः - रक्षकम् इदम् एकम् एव; अन्यत् सर्वम् अनर्थे पर्यवस्येत् । बाल-प्रजा "गुञ्जा-बीजम्" इति दहने यथा करं निदध्यात् तथा भवति इदम् एकं बहिर् अयं रक्षकत्वेनानुसन्दधाति इति । 
@@ -109,7 +108,7 @@ To quell the Asuras, who did on all inflict pain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुछ लोग प्रयोजन के रहते बान्धव बनकर खूब प्रशंसा कर, आपत्ति आने पर उस ओर झांकते तक नहीं; इसलिये आपत्ति काल के निरुपाधिक सखा भगवान् कृष्ण का कृपापात्र होना चाहिए; उनसे अतिरिक्त कोई भी रक्षक नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -177,5 +176,96 @@ P
 \(i\) The worldly men are essentially selfish and they befriend only those who possess money and lavish praises on them. The latter easily succumb to these sycophants and are misled into believing that they are all genuine well-wishers, with no personal ends in view. The confidence-tricksters will then have no hesitation in fleecing the wealthy men, cheating them, right and left, all the time, and deserting them altogether, once their money is drained off.
 
 \(ii\) It is with supercilious disdain that the world looks on poverty. Piḷḷai Tirunaraiyūr Araiyar used to relate thus: A man grew rich with the help of a friend who, however, became poor in the process. The latter invited the former for dinner, on a certain occasion. The rich man would not, however, condescend to respond nor even care to enquire of the welfare of the poor man, lest, by doing so, he might (1) suffer in the estimation of the world, as having kinship with a poor man and (2) let the poor man rise in the estimation of the world, as one favoured by a rich friend. In dire contrast to this, the supreme Lord readily responds to the call of the destitute. All that one needs to do is to invoke His redemptive grace and not to shrink away from it, as and when it descends. It is, therefore, no use hankering after lesser persons, for protection; by doing so, one would be asking for trouble, like unto the little babe wanting to touch fire, mistaking it for a red seed (used for weighment of Gold).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “All others but emperumAn would pretend as relatives when there is a benefit for them and will abandon when there is danger; hence, worship krishNa who is the natural Apathsaka (companion during danger) for all”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kai – in hand  
+poruL – wealth  
+uNdAy sella – present  
+kANil – when they see  
+pORRi enRu – performing mangaLASAsanam  
+ERRu – accepting (whatever was given by him (the individual))  
+ezhuvar – leave (as they desire);  
+iruL koL – abundance of ignorance and darkness  
+thunbaththu – very sorrowful  
+inmai – poverty  
+kANil – when they see  
+ennE – alas!  
+enbArum – showing compassion saying  
+illai – not there;
+
+(for the universe)  
+maruL koL – heart wrenching  
+seygai – having activities  
+asurar – demons  
+manga – to destroy them  
+vada madhurai – in northern mathurA  
+piRandhARku – for krishNa who incarnated in  
+aruL koL – being the target of his mercy  
+ALAy – being servitors  
+uyyal allAl – other than being uplfited  
+araN – other refuge  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When they (relatives) see the presence of wealth in his (individual’s) hand, they will perform mangaLASAsanam, accept what is given by him and leave; when they see very sorrowful poverty which has abundance of ignorance and darkness, they won’t be there to show compassion saying “alas!”; hence, other than being uplifted by being servitors and being the target of the mercy of krishNa who incarnated in northern mathurA to destroy the demons who were having heart-wrenching activities, there is no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poruL kai uNdAych chellak kANil* – This individual will open the bag, close the bag and save certain things. When such wealth is actively being accessed by him and seen \[by others\]…
+- *pORRi enRu* – They will speak as if they are fully focussed on the welfare of others. They will say “your wealth should increase further”. He will affectionately look at them thinking “there is someone who is fully caring towards us!”
+
+Knowing that he will never become merciless towards them,
+
+- *ERRu ezhuvar* – They will rise saying “We are leaving. Should you not give us something?”
+- *iruL …* – When looking at poverty which causes ignorance and sorrow,
+- *ennE enbArum illai* – There is no one to even say “alas!” piLLai thirunaRaiyUr araiyar would explain – An individual gives \[wealth\] to another person and in the end becomes poor; the one who received and became rich even would not come and enquire “how are you doing?” Not just that, if that person who became rich visits the one who initially gave him wealth and spends some time, at least others would think “Oh! This (poor) person is related to that (rich) person” and the poor person can survive with that reputation; but the second person would not even do that.
+- *maruL …* – Now, it is explained that emperumAn who is akarmavaSya (not affected by any karma) incarnates and helps his devotees even when they did not have any wealth to offer, to eliminate their sufferings. For one who incarnated without anyone praying to do so, to destroy the demoniac clan which engages in activities which cause bewilderment in the hearts of chEthanas (sentient beings).
+
+what should we do for him?
+
+- *aruL koL …* – Other than being the target of his mercy, and becoming uplifted, all one needs to do is to not reject emperumAn‘s mercy; emperumAn is of the nature that he will praise those who accept his mercy as in SrI bhagavath gIthA 7.18 “*udhArA*:” (magnanimous persons). There is nothing in the individual to accept; for emperumAn, there is nothing more to be done, since emperumAn is pUrNa (complete in himself). The relationship \[between paramAthmA and jIvAthmA\] is natural; if the individual decides to pursue emperumAn, emperumAn considers it as his own gain; hence *vilakkAmai* (non-rejection) is the only requirement.
+- *illai kaNdIr araNE* – This is the only protection; everything else will end up as disaster only. Any other means which are considered as protection is similar to a child considering fire to be a bundle of gems. “*AdharENa yadhAsthauthi dhanavantha dhanEchchayA \| thadhAchEth viSvakarthAram kOna muchyEdhabandhanAth \|\|*” (If one who gleefully praises a wealthy person with the desire to acquire wealth, praises the creator of the world with such great desire, why would he not be freed from bondage?) – since he is used to praising others, he would praise highly. But is he praising a magnanimous person? \[No\] dhanavantham – useless blade of grass; there is no real love in him. And who prayed to him? *dhanEchchayA* (those who are interested in wealth). If the same desire is shown towards emperumAn who is the owner of everything, who is much greater than the wealthy person explained previously, emperumAn will not place this individual in a position to praise a mortal person for wealth.
+</details>
 </details>
 </details>

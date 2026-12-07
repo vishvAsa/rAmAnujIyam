@@ -1,7 +1,6 @@
 +++
 title = "०५ पुनैयिळैगळणिमम् आडैयुडैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५५ - ०५</summary>
 
 पुनैयिळैगळणिमम् आडैयुडैयुम् पुदुक्कणिप्पुम्  
@@ -14,7 +13,7 @@ title = "०५ पुनैयिळैगळणिमम् आडैयुड
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 धृताभरणानां सौन्दर्ये वस्त्रधारणे नूतनकान्तौ च, चिन्तायोग्यस्वभावो न भवत्य् अस्या इदं स्थित्वा चिन्तितुम् उद्योगे कृते । सरस्सु विपुलतामरसं विकसति यत्र शीतल-तिरुप्पुलियूरि, प्रधानस्य त्रिलोकी-नियन्तुः पितुः श्रीकृपायां निमग्ना ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ where large lotuses bloom in mountain springs.”
 मग्नळागिद्दाळष्टे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आमुक्ताभरण-श्रिया च वसने कान्त्या नवोल्लासने
 चिन्तायां स्थिरम् अस्ति \*ते दुरवबोधो ऽस्याः स्वभावो ऽस्य हि ।
@@ -92,20 +91,20 @@ In cool Tiruppuliyūr in whose ponds lotus flowers are in full bloom.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 केवलम् आपत्-सखत्वम् अलं किम्? अस्या अनुरूपम् ऐश्वर्यं चापेक्षितम् इत्य् अतः, तद् अप्य् अस्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[धृताभरणानां|धृताभरणानां]] सौन्दर्ये — [[आभरणान्यस्माभिर्धारितानीव|आभरणान्य् अस्माभिर् धारितानीव]] तिष्ठन्ति किम् ? | वस्त्र-धारणे — मुखं ज्ञात्वा धृतम् इव तिष्ठति किम् ? । नूतन-कान्तौ — [[जलपूरितसस्यव - दस्याः|जल-पूरित-सस्यवद् अस्याः]] शरीरे [[संजातां|सञ्जातां]] कान्तिं पश्यत । चिन्ता-योग्य-स्वभावो न [[भवत्यस्या|भवत्य् अस्याः]] इदं स्थित्वा [[चिन्तितुमुद्योगे|चिन्तितुम् उद्योगे]] कृते — स्थित्वा [[चिन्तितुमुद्योगे|चिन्तितुम् उद्योगे]] कृते — चिन्ता-योग्य-स्वभावो न [[भवत्यस्या|भवत्य् अस्याः]] इदम् । [[उपक्रम्याविहाय,|उपक्रम्य अविहाय,]] [[कालतत्त्वपर्यन्तं|काल-तत्त्व-पर्यन्तं]] स्थित्वा निरूपणे कृते ऽपि अस्याः [[संजातान्ये. तानि|सञ्जातान्य् एतानि]] सौन्दर्याणि [[चिन्तयितुमशक्यानि|चिन्तयितुम् अशक्यानि]] । "यतो वाचो निवर्तन्ते" (तै॰ उप॰ २.९.१) इत्य् उच्यमानस्य विषयस्य परिच्छेदे कृते ऽपि अस्याः प्रकारः परिच्छेदायोग्यः । अनेन सर्वेण त्वया [[परिच्छिन्नोंऽशः|परिच्छिन्नो ऽंशः]] को वा ? इति चेत् पितुः श्री-कृपायां निमग्ना सरस्सु विपुल-तामरसं विकसति यत्र — एकं कुसुमम् एव तटाकम् निरवकाशं [[कवलीकुर्वदिव|कवलीकुर्वद् इव]] विकसेत् । तत्र ग्रामे पदार्था [[अन्येषामव- काशं|अन्येषाम् अवकाशं]] न दद्युर् इत्याह । अस्याः बहिर्गमनं नास्ति । तिरुप्पुलियूरि-प्रधानस्य — तस्य ग्रामस्य प्रधानः । त्रिलोकी-नियन्तुः — समस्तां लोकानाम् अपि निर्वाहकः । ऐश्वर्यस्य [[बहिरेक - मन्विष्य|बहिर् एकम् अन्विष्य]] न गन्तव्यम् । पितुः — "[[’ऐश्वर्येणाप्यन्यूनं|ऐश्वर्येणाप्य् अन्यूनं]] प्राप्ता ऽस्मीति" स्व-प्रीत्या वदति । श्री-कृपायां निमग्ना — समुद्राक्रान्तस्य वस्तुनो निवर्तनाय कथं विचार्यताम् ? कृपा-सागरे [[निमग्नेयं|निमग्नेयम्]] निवर्तयितुं शक्यते वा युष्माभिः ? ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — केवल आफ्त्सखा होना ही पर्याप्त नहीं है, इस कुमारी के अनुरूप ऐश्वर्य भी तो रहना चाहिए; इस पर सखी कहती है कि - माताओं ! वह भी हमारे नायक में परिपूर्ण है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -168,5 +167,92 @@ In cool Tiruppuliyūr in whose ponds lotus flowers are in full bloom.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mate is gradually getting into the thick of the subject, by way of adducing incontrovertible evidence of the Nāyakī’s involvement with the Deity at Tiruppuliyūr, in order to convince the Nāyakḻ’s mother, still bent upon binding her daughter to the earthly home and heart'. The mate’s initial suspicion about the Nāyakī’s intimacy with the Deity at Tiruppuliyūr gets confirmed on three counts, namely, (i) the manner in which the jewels are worn by the Nāyakī at present, differs from that in which they were worn before, revealing the fact of their having been interferred with by some one else, removed and put back on her person; (2) her clothes also bear evidence of similar interference, and (3) the wholesome change in her complexion and comportment like unto the parched-up-land getting flushed with a copious supply of water, turning it lush and green. These are, as the mate puts it to the Nāyakī’s mother, unmistakable indications of the Nāyakī’s love affair with the Lord, which the mother should also take due note of. It is indeed impossible to reclaim the Nāyakī, drowned in the ocean of the Lord’s grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, when asked “Are we not talking about emperumAn‘s qualities such as beauty etc? Shall we not consider that she is also speaking in this manner?” parAnguSa nAyaki‘s friend says “For those who have seen her form, it is understandable that she became immersed in his qualities such as opulence and united with him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+punai – (previously) worn  
+izhaigaL – ornaments  
+aNivum – having worn (now with added beauty)  
+Adai udaiyum – the beauty of her clothes  
+pudhukkaNippum – freshness (acquired in her form)  
+ninRu – staying (as long as we exist)  
+ninaikkap pukkAl – even if we try to enjoy  
+ivatku – for her  
+idhu – this greatness  
+ninaiyum – to think (as per worldly order)  
+nIrmai adhu anRu – not of the nature;
+
+(hence)  
+sunaiyinuL – inside the ponds  
+thadam – huge  
+thAmarai – lotus flowers  
+malarum – blossomed  
+thaN – invigorating  
+thiruppuliyUr – of thiruppuliyUr  
+munaivan – being the primary leader  
+mU ulagu – for the universe  
+ALi – being the lord  
+appan – benefactor’s  
+thiruvaruL – divine, unlimited favour  
+mUzhginaL – she immersed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if we stay and try to enjoy her greatness in the way she is wearing the previously worn ornaments \[with added beauty now\], the beauty of her clothes and her freshness, it is beyond our thoughts; she is immersed in the divine, unlimited favour of the primary leader of the invigorating thiruppuliyUr, which has huge blossomed lotus flowers in ponds, and who is the lord of the universe and the benefactor.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *punai izhagaL aNivum* – Do you think the ornaments appear to have been decked by us on her? \[They appear to be disturbed due to embracing by emperumAn\]
+- *Adai udaiyum* – Are these clothes worn according to emperumAn’s desire? \[Yes\]
+- *pudhukkaNippum* – Look at her freshness which resembles freshly watered field!
+- *ninaiyum nIrmai adhanRu ivatku idhu ninRu ninaikkap pukkAl* – Not just starting to think and leaving it subsequently, even if analysed forever, one cannot understand the beauties which she has acquired. Even if one can comprehend the greatness of emperumAn which is incomprehensible as declared by vEdha purusha in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned), her state cannot be comprehended.
+
+When asked “What did you comprehend from all of these?” parAnguSa nAyaki‘s friend says
+
+- *appan thiruvaruL mUzhginaL sunaiyinuL thadam thAmarai malarum* – Each flower will blossom to appear that it is spreading all over the pond. She is saying that the residents of this town will not accommodate others. There is no other go for her.
+- *thiruppuliyUr munaivan* – The main leader of this town.
+- *mU ulagu ALi* – The controller of all worlds. One need not seek anyone else for wealth.
+- *appan* – She is saying “appan” \[benefactor\] due to being satisfied by having acquired all the necessary wealth \[from him\].
+- *thiruvaruL mUzhginaLE* – How can we retrieve something which is drowned in the ocean? Is it possible for you to redeem her who has drowned in the ocean of emperumAn‘s mercy?
+</details>
 </details>
 </details>

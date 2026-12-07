@@ -1,7 +1,6 @@
 +++
 title = "१० अडियानिवनॆन्रु ऎनक्काररुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१५ - १०</summary>
 
 अडियानिवनॆन्रु ऎनक्काररुळ् शॆय्युम्  
@@ -14,7 +13,7 @@ title = "१० अडियानिवनॆन्रु ऎनक्कार
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दासो ऽयम् इति मम पूर्ण-कृपां कुर्वन्तम् महान्तं [[पूर्णकीति-|पूर्णकीर्ति-]]सुन्दर-पक्ष-पक्षि-ध्वजम् अन्यूनं लोकान् मितवत् पादम् आश्रित्य दासस्य ममोज्जीवनस्य प्रकारः ॥ १० ॥
 </details>
@@ -32,7 +31,7 @@ I have received him and am saved.
 “सौशील्यमळ्ळवनु सुलभनु ऎम्ब विपुलवाद कीर्तियुळ्ळ स्वामिय सुन्दरवाद रॆक्कॆगळ न्नुळ्ळ गरुडपक्षियन्नु वाहनवागिउळ्ळवनु, तन्नध्वजदल्लि स्थानवित्तु, आ ध्वजवन्नु तन्नरथद मेलिरिसि कॊण्डवनु आ स्वामिये गरडनिगॆ अनुग्रह माडिदन्तॆ, “इवनु ननगॆ दास” ऎन्दु नन्नमेलॆ कृपॆ
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासो ऽयम् इत्याहित-सत्-कृपं मे
 महान्तम् आपूर्ण-यशस्-सु-पक्षम् ।
@@ -84,13 +83,13 @@ Has lavished on me, as His vassal dear, His grace supreme.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 एवम् तं लब्ध्वा कृतार्थो ऽभवम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 दासो ऽयम् इति - “उपरि करिष्यमाणम् औदार्यं प्राप्तव्यम्”[^423_1] इति वक्तुम्, 'दास' इत्य् एकं नाम कृत्वा [[खपाकरोत्|स्वपाकरोत्]] । मम पूर्ण-कृपां कुर्वन्तं महान्तम् - स्वीकुर्वतो मम परिमाणम् अनवलोक्य, स्व-परिमानेनोपकृतवन्तं सर्वेश्वरम् । कृपां लभमानाः दासाः किल । पुत्राणाम् अंश एव किल अस्ति ; सर्वत्र भागो ऽस्ति किल दासानाम् । अकलङ्क-ब्रह्मरायः, “भट्टार्यम् समाधातुम्” इति “इरुकै-मद-वारणम्” इति नामानं प्रेषयामास, “तं हृदयेन विषयीकृत्य तिष्ठति” इति विचार्य ; सो ऽप्यागत्य काश्चन वार्ता विज्ञापयामास । हृदयं प्रसन्नं जातं तदानीम्, “अस्य वैष्णवत्व-स्थितिं हृदयेन विषयीकृत्य वर्तते किल” इत्य् अवदन्[^423_2] ; “वक्तव्यं किम् ? गर्भ-दासः किले”ति तद् आरभ्य, इमां गाथामवदत् । पूर्ण-कृपां कुर्वन्तम् - प्राप्तुर् मम परिमाणानुरूपं विना, ददतः स्वस्य परिमाणानुरूपं दत्तवान् । तस्य स्वस्य परिमाणं कीदृशम् ? महान्तम् - “सर्वेश्वर” इति तावद् वक्तव्यम् । पूर्णेत्यादि - इदं च मयाद्य स्थित्वोपपादनीयं किम् ?, बद्धेन ध्वजेन न ज्ञायते किम् ? शौर्य-वीर्यादि-गुण-प्रथावान्, [[निरन्तरभग- दनुभवेन|निरन्तर-भगवद्-अनुभवेन]] [[दर्शनीयबेषवान्|दर्शनीय-वेषवान्]] गरुत्मान् ध्वजो यस्य तम् । गरुत्मन्तमिव मां विषयीकुर्वन्तम् । एवम् विषयीकारस्यात्र शिरसि किम् सामीचीन्यमस्ति ? इति चेत्, अन्यूनं लोकान् मितवत्-पादम् — गुणागुण-निरूपणम् अकृत्वा श्री-लोकं यथा मितवान्, तथा निर्हेतुकं जात इत्य् आह । एकः पदावशेषो ऽपि यथा न स्यात् तथा भूमि-विस्तारं सर्वं मितवता श्री-चरणेन युक्तम् । स्वस्य महत्त्वं, सौलभ्यं च माम् अन्वभावयत् । आश्रित्य दासस्य ममोज्जीवनस्य प्रकारः - शेषत्वेनैव हेतुना उज्जीवनस्य प्रकारः कीदृशः ? शेषत्व-ज्ञानस्यैतावत् प्रयोजनम् अस्ति किम् ? ॥ १० ॥ [[P423]]
 
@@ -100,7 +99,7 @@ Has lavished on me, as His vassal dear, His grace supreme.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से प्रभु को प्राप्त करके मैं कृतकृत्य हो गया; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -162,5 +161,87 @@ Has lavished on me, as His vassal dear, His grace supreme.
 \(i\) The Āḻvār proclaims with great joy that the Lord has lavished on him His grace galore, looking upon him as His vassal. Here is a suggestion that, although he is not a true servant as such of the Lord, He has deigned to look upon him as one and, on that score, lavished all His affections on him. Delving into the inner core of the meaning yielded by the original text of this song, Nampiḷḷai would say, the Lord’s bounty, which is commensurate with His own greatness, is for His own delectation and does not, in the least, depend upon the stature of the recipient, high or low. Did not the Lord set His lovely pair of feet on one and all, without distinction of high or low, unasked and unsolicited, during His advent as Tṛvikrama?
 
 \(ii\) It is noteworthy, in this context, that the subject fares better as the Lord's servant (vassal) than as His child. Whereas children inherit but a portion of the father’s property, the servants become the sole objects of the master’s strong affections. Further, the former is but a material gain whereas the latter is spiritual in its content. When Piḷḷai Akalaṅka Brahma Rāyar, the disciple of Kūrattāḷvāṉ, offended, unwittingly though, Parāśara Bhaṭṭar, the Guru’s son, the latter left Śrīraṅgam for Tirukkōṭṭiyūr. Rāyar naturally felt uneasy over this turn of events; in his great anxiety for conciliation with Bhaṭṭārya, Rāyar sought the good offices of one ‘Irukai mata vāraṇaṉ’, an intimate servant of Bhaṭṭārya, for mediation and despatched him to Tirukkōṭṭiyūr on a peace-mission. With his coaxing eloquence and personal magnetism, the servant, a mere weaver, by caste, so very dear to Lord Raṅganātha and Bhaṭṭārya alike, brought about the change of heart in Bhaṭṭārya who deigned to forgive Rāyar. When observers exḷaimed that it is only an exemplary servant, who could accomplish such a difficult task, Bhaṭṭārya responded, saying that Vāraṇaṉ was, by his very nature, a born-servant, who could conquer all. So great is the efficacy of service and it is little wonder then that the Lord values it most and lavishes His affections on the devout servants.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “I am grateful having attained emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivan adiyAn – he (AzhwAr) is my natural servitor  
+enRu – having this in thiruvuLLam (divine heart)  
+enakku Ar – complete for me  
+aruL – mercy  
+seyyum – while showering  
+nediyAnai – being great and feeling as though he has done nothing and having eagerness to do more  
+niRai – matching this protection  
+pugazh – having great qualities starting with Seela (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (ability) etc  
+am – distinguished  
+siRai – having wings  
+puLLin – periya thiruvadi (garudAzhwAr)  
+kodiyAnai – having as flag to manifest his great protection  
+kunRAmal – to eliminate the shortcoming of being claimed by others  
+ulagam – world  
+aLandha – measured and accepted  
+adiyAnai – one who has the divine feet which reveal the eternal relationship  
+adaindhu – reached  
+adiyEn – I who have the nature of servitude, which is displayed  
+uyndha ARE – got uplifted!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having in his thiruvuLLam (divine heart) “he (AzhwAr) is my natural servitor”, while showering his complete mercy, remained great and felt as though he has done nothing and was having eagerness to do more; he is  having great qualities starting with Seela (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (ability) etc matching this protection; he is having periya thiruvadi who is having distinguished wings as his flag to manifest his great protection; he measured and accepted the world to eliminate the shortcoming of being claimed by others, with his divine feet which reveal the eternal relationship; I who have the nature of servitude, which is displayed, reached such divine feet and got uplifted!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyAn ivan enRu* – To say “my subsequent generosity towards you is apt”, he favoured me highlighting that I am his servitor.
+- *enakku Ar aruL seyyum nediyAnai* – sarvESvara who favoured to his ability instead of my capacity \[to accept\]. It is said in thiruvAimozhi 10.6.1 “*aruL peRuvAr adiyAr*” (devotees who receive his mercy). Children only get to claim their share \[of mercy\]; but servitors will have theirs in everything. \[An incident is highlighted to explain that bhagavAn will greatly bless his devotees\] piLLai agaLanga brahma rAyar desired to pacify parASara bhattar \[piLLai agaLanga brahma rAyar is a disciple of kUraththAzhwAn, but committed an offense towards bhattar, which led bhattar to go to thirukkOshtiyUr and stay there for some time, being distressed\]; he sent a very dear devotee of namperumAL named “*iru kai madhavAraNam*” (a weaver) thinking that bhattar’s heart will be joyed at seeing him; as iru kai madhavAraNam arrived there and had a conversation with bhattar, bhattar became blissful; those who were there said “appears that your divine heart is cherishing his vaishNavathvam” and bhattar said “Should we even say it? Are these devotees not garbhadhAsas (devotees from the time of conceiving)?” and mercifully continued to recite this pAsuram.
+- *Ar aruL seyyum* – Instead of showering his mercy to my accepting capacity, he did to his ability.
+
+When asked “What is his greatness?” AzhwAr says,
+
+- *nediyAnai* – He can only be said as “sarvESvaran” \[cannot be explained further\].
+- *niRai …* – Do I have to explain this today? Is it not visible from the flag he has hoisted? periya thiruvadi has great qualities such saurya (valour), vIrya (strength) etc and has a beautiful form due to constant enjoyment of bhagavAn; one who has such periya thiruvadi as his flag. One who accepted me just as he accepted periya thiruvadi.
+
+When asked “What is the goodness in you for being accepted by bhagavAn?” AzhwAr says,
+
+- *kunRAmal ulagam aLandha adiyAnai* – Just as he mercifully measured the world \[and touched everyone with his divine feet\] without checking the qualities of anyone, he did it without any reason. One who has the divine feet which measured every inch of the vast earth. He allowed me to enjoy his greatness and simplicity.
+- *adaindhu adiyEn uyndha ARE* – How did I become uplifted just due to my SEshathvam (servitude)? Is there so much benefit for the SEshathva gyAnam (knowledge about one’s servitude towards bhagavAn)?
+</details>
 </details>
 </details>

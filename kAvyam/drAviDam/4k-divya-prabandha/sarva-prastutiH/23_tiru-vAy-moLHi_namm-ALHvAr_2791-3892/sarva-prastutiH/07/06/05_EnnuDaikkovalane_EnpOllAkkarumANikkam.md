@@ -1,7 +1,6 @@
 +++
 title = "०५ ऎन्नुडैक्कोवलने\\! ऎन्पॊल्लाक्करुमाणिक्कमे\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१२ - ०५</summary>
 
 ऎन्नुडैक्कोवलने\! ऎन्पॊल्लाक्करुमाणिक्कमे\!  
@@ -14,7 +13,7 @@ title = "०५ ऎन्नुडैक्कोवलने\\! ऎन्पॊ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मदीय-गोपाल ! मदीय-दुष्ट-नील-माणिक्य, त्वन्-नाभौ विकस्वरॉँल् लोकॉँस् त्रीन् व्याप्य । त्वज्-ज्योतिः-प्रवाहस्य अन्तस् त्वाम् दृष्ट्वा, मदीयः पूर्ण-प्राणः कथम् वाऽऽगत्य प्राप्स्यति ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ How can I find you in my heart and join you?
 “नन्न प्रीतिय गोपालने\! ऎन्दु मत्तॆमत्तॆ आऴ्वाररु सम्बोधिसुत्तारॆ. कृष्णनन्नु तायि यशोदॆ काडिगॆ कळिसुत्तिद्दुदे हसुगळन्नु मेयिसिकॊण्डु बरलु सर्वेश्वरनादरू, अवनु ई अवतारदल्लि गोपालने, अदु अवनसौशील्यवॆम्ब गुण, अदु आऴ्वाररिगॆ बलु प्रियवाद गुण. ई अवतारदल्लि कृष्णनगुणदष्टे मोहक. अवन नीलरत्नदन्थॆ हॊळॆयुव कप्पुबण्ण. अदन्ने आऴ्वाररु सम्बोधनॆयागि बळसुत्तारॆ आऴ्वाररु. नीलमणिवण्णने ऎन्नुत्तारॆ. अदॊन्दु अपूर्वबण्ण हिन्दॆन्दू अन्थाबण्णवन्नु अवरु नोडिल्लवन्तॆ. आ बण्णमळ्ळ सुन्दर रूपवन्नु नन्न मनदल्लि अच्चॊत्तिदवने\!”. ऎन्दु करॆयुत्तारॆ आऴ्वाररु. मत्तॆ मातनाडुत्तारॆ. “नानु निन्नन्नु सेरलु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[मगो|मद्-गो]]पालाक्षत-मद्-अनघानील-माणिक्क-रत्न !
 त्वन्-नाभी-भू-कमल-ज-जगत्-[[तत्रयं|तत्-त्रयं]] व्याप्य तिष्ठन् ।
@@ -87,13 +86,13 @@ In the High Heaven, the land aglow, unique and eternal?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 सर्वम् कृतम् तथापि, शास्त्र-फलम् प्रयोक्तरि (पूर्वमीमांसायाम्) किल फलम् तव, तस्मात् [[तस्मा- वयापि|त्वयापि]] केचन यत्नाः कर्तव्या इत्य् उक्तः; त्वया सृष्टेषु लोकेषु प्रति-विषयम् अवरुद्धः स्थितो ऽहम्, त्वाम् प्राप्तुम् एकम् साधनम् अनुष्ठायागत्य प्राप्नुवामीत्य् एकम् प्रमेयम् अस्ति किम् ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 मदीय-गोपाल — "पाण्डवानाम् पुरुषः" इति [[वदियम्|वदत्य् इयम्]] । अयम् शील-प्रकारः । मदीय-दुष्ट-नील-माणिक्य — अयम् विग्रह-सौन्दर्य-प्रकारः । "सुन्दरम्" [['सुन्दर' मिट्युक्तौ|इत्य्ुक्तौ]] लोक-सदृशम् स्याद् इत्य् अवलोक्य, [[विसजातीय|वि-सजातीय]][^121_1] शब्देनाह । [[अकृतच्छिंद्रमणिर्वा|अकृत-च्छिद्र-मणिर् वा]] | [[अछिद्रस्यापि|अच्छिद्रस्यापि]] धारण-विरोधित्वेन दोष-प्रायत्वात् एवम् चानुपभुक्त-रत्न-सादृश्यम् उक्तम् स्यात् । त्वद्-इत्यादि — तव प्रकार एतादृशे [[P121]] सति त्वद्-व्यतिरिक्तानाम् विषयाणाम् रूप-सौन्दर्ये गुणेषु च गाढ-निविष्ट-पदो ऽहम् स्थितः । तव नाभौ विकस्वरेषु लोकेषु त्रिषु च विद्यमाना ये विषयास् तेषु, प्रत्येकम् गाढावरुद्ध-पादः स्थितो ऽहम् । त्वया त्वत्-सर्व-शक्तियोगेन व्याप्तेषु स्थलेषु सर्वत्राहम् मदीय-चापल्येनावरुद्ध-पादः समचरम् । इयम् मम स्थितिः । तद्-उपरि त्वम् हस्तालभ्ये स्थले वास-स्थानवान् असि । त्वज्-ज्योतिरित्यादि — तवैवासाधारणः, निरवधिक-तेजो-रूपः, [["अत्यर्कानलदीप्तं तत्स्थान"- मिट्युच्यमानः|"अत्यर्कानल-दीप्तम् तत्-स्थानम्" (बृहच्छ्रौत्रामणी ३४)-इत्य्-उच्यमानः]] श्रीवैकुण्ठो वास-स्थानम् यस्य तम् त्वाम् प्रकृति-प्राकृतेषु विद्यमानम् सम्बन्धम् छित्त्वा बहु-दीर्घ-मार्गम् आगत्य तद्-अनुरूपम् एकम् शरीरम् परिगृह्य, परम-पदम् प्राप्नुयाच् चेद् अनुभवितुम् योग्यता स्यात् । एवम् मम स्थितिरेतादृशी तव स्थितिस्तादृशी, मम मनसि प्रावण्यम् इदम्; एवम् सति, अयम् प्रधानः[^121_3] शीघ्रम् आगत्य त्वाम् न प्राप्नुयात् किम् ? एवम् स्वरूपम् त्वद्-अधीनम् जातम्; तेषाम् तत्तद्-उत्कर्षाश् च त्वद्-अधीना आसन् । मम स्थितिर् इयम् तव स्थितिस् सा, मम मनसि [[प्राव- व्यमिदम्|प्रावण्यम् इदम्]]; एवम् सति, अहम् एकम् साधनानुष्ठानम् कृत्वा आगत्य संगमिष्यामि — इत्य् एकः पदार्थो ऽस्ति किम् इत्य् आह ॥ ५ ॥
 
@@ -103,7 +102,7 @@ In the High Heaven, the land aglow, unique and eternal?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! आपके बनाये हुए लोकों में रहते हुए प्रत्येक विषयों में बँधा हुआ मैं, आपकी प्राप्ति के लिए साधनानुष्ठान करके आपकी सन्निधि में पहुँचूँगा, ऐसा समझाना भी सम्भव है क्या ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -163,5 +162,77 @@ In the High Heaven, the land aglow, unique and eternal?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār avers that one like him steeped in sensual pleasures cannot attain the Lord of Supreme Splendour in the High Heaven, except through His spontaneous grace. This is obviously his reply to the question supposed to have been posed unto him by the Lord, whether he should not make some effort to attain the end in view.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “How will I, who am used to objects which are created by you, who are greatly distinguished, sever my attachment from them and reach your divine feet on my own?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. emperumAn says – whatever may be said \[about greatness of emperumAn\], isn’t it said “*SAsthrapalam prayOkthari*” (SAsthram becomes purposeful only when jIvAthmA has doership)? As the result is for you, you should also not put in some effort. See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennudaik kOvalanE – Oh one who revealed to me your obedience towards your followers to be ordered by them saying “go, tend the cows”!  
+pollA – unused  
+en karu mANikkamE – oh one who is enjoyable to me like a perfect blue gem!  
+unnudai – your  
+undhi – in the divine navel  
+malar – blossomed  
+ulagam avai mUnRum – in matters relating to the (popular) three-fold qualities \[sathva, rajas, thamas\] of the worlds  
+parandhu – immersed
+
+(considering self to be the enjoyer of those aspects)  
+ennudai AruyirAr – my (dear) self  
+unnudai – your  
+sOdhi veLLam – glow which is in the form of collection of splendorous rays  
+agampAl – inside  
+unnai – you who are the ultimately attainable goal  
+kaNdu koNdittu – as said in “*sadhA paSyanthi*” (always seeing) (like someone who found a treasure)  
+vandheydhuvar – attaining  
+enganEkol – how is it possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who revealed to me your obedience towards your followers to be ordered by them saying “go, tend the cows”! Oh one who is enjoyable to me like a perfect, unused, blue gem!  While my dear self is immersed in the matters related to the three-fold qualities of the worlds which blossomed in your divine navel, how is it possible for me to attain you who are the ultimately attainable goal inside your glow which is in the form of collection of splendorous rays, as said in “*sadhA paSyanthi*“? Implies “What is the means for me who is fully immersed in worldly pleasures?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennudaik kOvalanE* – He became to me as he was for pANdavas; this is how his simplicity is.
+- *en pollAk karu mANikkamE* – This is how his physical beauty is. If AzhwAr says “*azhagidhu*” (beautiful), then it will just be understood as worldly beauty, he is using a contrary word “*pollA*” (bad) \[this is explained as viparItha lakshaNA – example – *nalla pAmbu* (very poisonous snake)\]; alternatively – it is explained as a gem without a hole \[i.e. previously unused\]. Saying “a gem which is very worthy of enjoyment”.
+- *unnudai …* – While your nature/form is such, I became immersed in the beauty and qualities of objects other than you. I became individually attached to the three \[layers of\] worlds which blossomed from your divine navel. Due to my desire, I became immersed in every entity which is pervaded by you, by your omnipotence. This is my state now. On top of this, you were dwelling in a place which was unattainable for me.
+- *unnudaich chOdhi …* – You are present in SrIvaikuNtam which is your exclusive abode, which is greatly radiant and is as said in mahAbhAratham AraNya parvam “*athyarkAnaladhIptham thath sthAnam*” (SrIman nArAyaNan’s divine abode parampadham is many thousands of times more radiant than the sun and moon); I have to sever my relationship with matter and material aspects, travel a long distance, acquire a fitting \[spiritual\] body \[matching paramapadham’s nature\], reach paramapadham and enjoy you who are in such abode; thus, this is my state and that is your state; this is how the desire \[to reach you\] is in my heart; this being the case, how quickly will my respected self reach you? (AzhwAr is using viparItha lakshaNA and chastising his own self as “respected self” due to his attachment to worldly pleasures) Thus, everyone’s svarUpam (true nature) is at your disposal; everyone’s greatness is also at your disposal; this is my state and that is your state; there is desire in my heart; this being the case, is there anything such as myself pursuing some means to reach you? \[No, you have to make me reach you, seeing my helpless state, your greatness and my desire\]
+</details>
 </details>
 </details>

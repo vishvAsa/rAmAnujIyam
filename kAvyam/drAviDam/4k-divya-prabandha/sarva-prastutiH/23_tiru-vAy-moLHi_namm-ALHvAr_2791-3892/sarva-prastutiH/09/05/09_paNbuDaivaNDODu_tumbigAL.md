@@ -1,7 +1,6 @@
 +++
 title = "०९ पण्बुडैवण्डॊडु तुम्बिगाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२५ - ०९</summary>
 
 पण्बुडैवण्डॊडु तुम्बिगाळ् पण्मिळऱ्ऱेन्मिन्  
@@ -14,7 +13,7 @@ title = "०९ पण्बुडैवण्डॊडु तुम्बिग
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[स्वभाववभ्रमरस्सह|स्वभाववद्-भ्रमरैस् सह]] भ्रमर-विशेषा गानं मा कुरुत, व्रण-च्छेदे कुन्त-वेध-सदृशो भवति [[युष्मद्भग्यध्वनिः|युष्मद्-भोग्य-ध्वनिः]] । शीतल-महाजल-तटाके विकसित-तामरस-सदृश, विशाल-नेत्रः कृष्णो ऽस्मत्-प्राणम् अपहृत्य विश्लिष्य गतः ॥ ९ ॥  
 [[स्वभाववमरैरसह|स्वभाववद्-भ्रमरैस् सह]] भ्रमर-विशेषाः गानं मा कुरुत - सुस्वभावविशिष्टैः भ्रमरैः
@@ -38,7 +37,7 @@ approached us only to take our life away.”
 ईग आऴ्वाररु अल्लि सुत्तुत्तिरुव दुम्बिगळिगॆ आदेशिसुत्तिद्दारॆ. “ऒळ्ळॆय स्वरूपमळ्ळ दुम्बि गळे\! भ्रमरगळे\! नीम माडुत्तिरुव झेङ्कार चॆन्नागेनोइदॆ. आदरॆ, नानु नन्न प्रियकरनाद कृष्णनन्नुअगलि दुःखपडुत्तिद्देनॆ. नीम अवन श्रीनामगळन्ने हाडिकॊण्डु नन्न सुत्त हाराडुत्ति द्दरॆ, आ इम्पाद गानवू निनगागिरुव हुण्णिन ऒळगिरुव गायदमेलॆ कत्तियिन्दलो अथवा ईटि यिन्दलो चुच्चिदन्तॆ भासवागुत्तिदॆ. ननगॆ अदरिन्द बहळ नोवागि कष्टवागुत्तिदॆ. आद्दरिन्द नीम हीगॆ गानमाडबेडि.” ऎन्नुत्ताळॆ पराङ्कुशनायकि आग आ दुम्बिगळू, “ऎलै ऒडती\! अवन कुरिताद गानम निनगॆ तुम्बा इष्टवादुदल्लवे?” ऎन्नुत्तवॆ. अदक्कॆ पराङ्कुशनायकि.” निम्म ई गानम ऒन्दु कालदल्लि ननगबहळ इष्टवादुदे. आदरॆ ईगइल्ल. एकॆन्दु हेळुत्तेनॆ, केळि, विशाल वाद कॊळऒन्दरल्लि अरळिरुव कमलपुष्पगळन्तॆ अगलवाद सुन्दरकण्णुगळिरुव कृष्णनु नन्नॊड निद्दु सन्तोषपट्टु कॊनॆगॆ नन्नप्राणगळन्नू अपहरिसिकॊण्डु होगिबिट्टिद्दानॆ. आद्दरिन्द ईग अवन हॆसरन्नॆत्तिद्दरे ननगागदु. निम्म गायनम ननगॆ दुःखवन्ने उण्टु माडुत्तिदॆ. दयविट्टु हाडुमदन्नु निल्लिसि.” ऎन्नुत्ताळॆ. विरहतापदिन्द बॆन्दवळिगॆ इम्पाद हाडू इष्टवागुत्तिल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! भृङ्गाः ! सत्-स्वभावैस् सहित-मधुकरैः कार्ष्ट मा गीति-शब्दं
 युष्मच्-छब्दा व्रणान्तर्-विवर-कृत-महा-हेति-वेधेन तुल्याः ।
@@ -87,20 +86,20 @@ Kaṇṇaṉ, my Lord, did my life snatch and abscond.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 मधुपान-मत्तान् गायतः कांश्चन भ्रमरान् भ्रमर-विशेषांश् च प्रति, "युष्माकं ध्वनिर् मम दुस्सहो वर्तते, यूयं मा गायते" त्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 सह वर्तमाना भ्रमर-विशेषाः ! । गानं मा कुरुत - स्वर-गानाधिकालापं मा कुरुत । "सुन्दर-नादवद्" इति पाठे सुन्दरं ध्वनिं कुर्वाणैर् इत्य् अर्थः । [[व्रणच्छेदै|व्रण-च्छेदे]] कुन्त-वेधवद् वर्तते [[युष्म- ड्रोग्यध्वनि :-|युष्मद्-भोग्य-ध्वनिः -]] प्राग् एवान्येषां तेषां ध्वनिना संजात-व्रणा किल तिष्ठति, तत्र कुन्त-वेधवद् वर्तते युष्माकं ध्वनिः । शीतल-महाजलेत्य् आदि - अतिशीतलैर् महाजलैर् युक्ते तटाके विकसितं तामरस-कुसुमम् इव स्थिते तावन्मात्रं विना विशाले नेत्रे यस्य तथाविधः कृष्णः । अस्मद्-आदि - तद्-विग्रह-सौन्दर्य प्रदर्श्य मां विनाश्य विश्लिष्य गतः ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, मधुपान से मत्त होकर गान करने वाले कुछ सामान्य और कुछ विशेष भ्रमरों के प्रति, नायिका कह रही है कि 'तुम्हारी ध्वनि मुझे असह्य हो रही है, अतः मत गाओ ।'
 
@@ -167,5 +166,80 @@ Kaṇṇaṉ, my Lord, did my life snatch and abscond.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Fed well on the honey gathered from the flowers in bloom, the sonorous bees hum nicely and it would indeed be a treat to the Nāyakī if she were in the company of her beloved Lord. But now, He is not merely away from her but has also stolen away her heart, by exhibiting His exquisite charm, particularly, His large and lovely eyes like unto the lotus, in fullbloom, in a big pond full of cool water. The Nāyakī finds the humming of the bees quite agonising, in her present state, and appeals to their good sense to desist from humming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki says to some singing honey-drunken beetles and dragonflies “Your sounds are causing sorrow; don’t sing”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paNbudai – having the good quality tunes  
+vaNdodu thumbigAL – dragonflies which are with the beetles!  
+num in kural – your sweet voice  
+puN purai – in a wound  
+vEl kodu – with a spear  
+kuththAl okkum – feels like piercing;
+
+(you)  
+paN mizhaRREnmin – don’t sing sweet tunes!  
+thaN – cool  
+peru – filled  
+nIr – having water  
+thadam – pond  
+thAmarai malarndhAl okkum – like a lotus blossoming  
+perum kaN – having greatness of eyes  
+kaNNan – krishNa  
+nam – our  
+Avi – prANa  
+uNdu – stealing  
+ezha naNNinAn – planning to leave.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh dragonflies which are with the beetles, having good quality tunes! Your sweet voice feels like a spear piercing in a wound; don’t sing sweet tunes! krishNa who is having the great eyes which look like a blossoming lotus in cool, water filled pond, is planning to steal our prANa and leave. When paNbudai is recited as paNburai, it implies “having natural sound”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNbudai vaNdodu thumbigAL* – Oh dragonflies which are with beetles having good quality \[simplicity\]!
+- *paN mizhaRREnmin* – Don’t hum abundant tunes! When it is recited as “*paNburai*“, it indicates paNbAna urai (humming noble sounds); it could also mean, humming tunes.
+- *puN purai vEl kodu kuththAl okkum num in kural* – I am already hurt with the sounds of other birds etc; your humming feels like piercing a spear into that wound.
+- *thaN peru nIr …* – krishNa who has eyes which look greater than a blossoming lotus in a cool, water filled pond.
+- *nam …* – He showed his beauty to finish me off and left me.
+</details>
 </details>
 </details>

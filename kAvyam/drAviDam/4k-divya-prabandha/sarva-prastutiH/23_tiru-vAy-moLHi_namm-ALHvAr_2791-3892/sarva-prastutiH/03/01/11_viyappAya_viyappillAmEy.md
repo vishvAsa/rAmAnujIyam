@@ -1,7 +1,6 @@
 +++
 title = "११ वियप्पाय वियप्पिल्लामॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२३ - ११</summary>
 
 वियप्पाय वियप्पिल्ला मॆय्ञ्ञाऩ वेदियऩै,  
@@ -35,7 +34,7 @@ they will not be born again in this world surrounded by roaring oceans:
 विस्मयकरवाद \(आश्चर्यकरवाद\) अळतॆगॆ मीरिद सत्यपूर्णवाद ज्ञानद वेदगळिन्द प्रतिपाद्यनादवनन्नु, स्वप्रेरणॆयिन्द \(तावागि\) कीर्तिसुववरु हलवारु जन बाळुव प्रसिद्धवाद तिरुक्कूरुहूरिन शठगोपनु दोषरहितवाद पूजॆगोस्कर हेळिद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळु अब्बरिसुव कडलिन ई भूमण्डलदल्लिये हुट्टुविकॆयन्नु कत्तरिसि हाकुत्तवॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आश्चर्या अपि यद्-गता, न हि तथा सज्-ज्ञान-वेदोदिते  
 कैङ्कर्यान्वित-नैक-वास-विपुलां +++(→कुरुकां ←)+++ **शास्त्रा** शठारातिना ।  
@@ -45,9 +44,10 @@ they will not be born again in this world surrounded by roaring oceans:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-चित्राणामपि चित्रमेव विशदज्ञानैकवेद्यं हरिं  
-त्वा श्रीकुरुकापुरे शठरिपुस्तुष्टाव जिष्ण्वाश्रये । साहसे दशकं तदेतदपि चोद्दुष्टं समुद्रावृते चास्मिन् भूमितले समुद्धतिकरं बाभाति जन्मापहम् ॥  
-अथ तृतीयशतके
+चित्राणाम् अपि चित्रम् एव [[निशदज्ञानैकवेद्यं|विशद-ज्ञानैक-वेद्यं]] हरिं  
+नत्वा श्री-कुरुकापुरे [[शठरिसुस्तुष्टाव|शठरिपुस् तुष्टाव]] [[जिष्टाश्रये|जिष्ण्व्-आश्रये]] ।  
+[[साहसी|साहस्रे]] दशकं तद् एतद् [[असि|अपि]] [[चोद्रुष्टं|चोद्घुष्टं]] समुद्रावृते  
+[[र्चा भूमित|चास्मिन् भूमि-तले]] [[समुद्धतिकरं|समुद्धृतिकरं]] बाभाति जन्मापहम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -265,18 +265,9 @@ Will from rebirth rid men of this world, bound by roaring waters.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ सर्वविधवाद आश्चय्यगळिगू आश्चय्यकरनाद दिव्यज्ञानैक वेद्यनाद सर्वॆश्वरनन्नु, ज्ञान वैराग्यादि भूषितराद महात्मरिन्द अलङ्कृतवाद कुरुकापुरिगॆ र्निहकराद श्री शठारिमुनिवरर संशयविपर्यादि मनोवैकल्यविल्लदन्तॆ भजिसि स्तोत्र माडलु रचिसिद सहस्र पद्य मालॆयॊळु ई दशकवु पठनमाडुव सकल चेतन रन्नू उद्बविसुवन्तॆ माडि अवर जन्मपाशवन्नु छेदिसुवुदॆन्दु तात्पय्य. 
-(23-ev-2011)- 
-आ तृतीयशतकस्य वनाद्रिबर्तु- रापादमौल्यवयत्नाभरणाभिरूपम् । ब्रह्मार वा विषयं च महाप्रभावं सौन्रमग्न हृदयकृरजिच्छशंसॆ ॥ 
-द्वितीय दशक. 
-(2-ev-3-811)-- 
-सुष्का कल्पमज्रनुपम सुषुमं व्यक्ति निमदीप्तं स्वान सादुश्वदेहं सुखभजनपदं वता 
-महिष्या । 
-243 
-स्तोत्रातिक कीर्तिं मलिनिमरत्मिपवाक्यं वीताश्वर केत्रकृतिसुवनुतिं चित्र सौन् "विध्यम् ॥ 
-(ई प्रथमदशकद सारांश.) 
-ई मॊदलनॆयदशकदल्लि - श्री शारिमुनिवररु वनगिरीश्वरनाद सुरबाहु (अकर्‌) मूर्तिय दिव्य सौर दिव्याभरणकास्त्रादि गळन्नु आपादमस्तकवागि वर्णिसि, सर्वलोक सृष्टि स्थिति लय कारणभूतनागि सर्वदेवाधिदेवनाद ई भगवन अपारवाद महिमॆयन्नु ब्रह्मरुद्रेादिगळू कूड वर्णिसलु अनर्हरॆन्दु हेळि (सौरातिशयदल्लि मग्न हृदयरागि) वाचा वर्णिसलु नानु हेगॆ शक्तनॆन्दु निवृत्तरागिरुत्तारॆ. 
--96:0:56+
+**[[प्रश्नॆ|प्र॥]]** ऎयप्पु आय - (इतरर) [[आश्चर करवाद|आश्चर्यकरवाद]] गुण-चेष्टितगळु, एल्ला - (तन्न विषयदल्लि) [[आश्चय्य करवल्लदॆ|आश्चर्यकरवल्लदॆ]] अवुगळू तन्निन्दले [[P242]] प्रकाशिसुवन्तॆ इरुव, मॆय्ञानम् - ई [[याथात्म ज्ञानवन्नु|याथात्म्य-ज्ञानवन्नु]] प्रतिपादिसुव, वेदियनै - वेदगळिगॆ वेद्यनादवनन्नु, शद - संसारवन्नु जयिसुवुदरिन्द उण्टाद, पुकार् - ज्ञान-वैराग्य-भूषितरादवरु, पलर् - अनेकरु, व्याम् - बाळुव, तडवर - विशालवाद, [[कुर-कापुरिगॆ|कुरुकापुरिगॆ]], निर्वाहकराद श्री [[शरिय|शठारिय]], तुयक्कु इ - संशय-विपर्यादि-मनो-वैकल्यवु इल्लदन्तॆ, तॊ०दु - भजिसि, उरैत - हेळिद, आयिरत्तु - सहस्र-पद्य-मालॆयॊळु, इप्पत्तुम् - ई दशकवु, ऒलिवन्नि‌ - [[उद्योषिसुव|उद्घोषिसुव]] समुद्रदिन्द परिवृतवाद, इलत्तु - भूमियल्लि, उयण - [[उद्बविसुवन्तॆ|उज्जीविसुवन्तॆ]] माडि, पिप्पु अक्कुम् - [[जन्मसष्टन्नवन्नु|जन्म-बन्धवन्नु]] भेदिसुवुदु.
+
+**ता॥** सर्व-विधवाद [[आश्चय्यगळिगू|आश्चर्यगळिगू]] [[आश्चय्यकरनाद|आश्चर्यकरनाद]] दिव्य-ज्ञानैक-वेद्यनाद सर्वेश्वरनन्नु, ज्ञान-वैराग्यादि-भूषितराद महात्मरिन्द अलङ्कृतवाद [[कुरुकापुरिगॆ र्निहकराद|कुरुकापुरिगॆ निर्वाहकराद]] श्री-[[शठारिमुनिवरर|शठारि-मुनिवररु]] संशय-विपर्यादि-मनो-वैकल्यविल्लदन्तॆ भजिसि स्तोत्र माडलु रचिसिद सहस्र-पद्य-मालॆयॊळु ई दशकवु पठनमाडुव सकल-चेतनरन्नू [[उद्बविसुवन्तॆ|उज्जीविसुवन्तॆ]] माडि अवर जन्म-पाशवन्नु छेदिसुवुदॆन्दु [[तात्पय्य|तात्पर्य]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -284,5 +275,108 @@ Will from rebirth rid men of this world, bound by roaring waters.
 \(i\) The Lord is a marvel unto Himself. What appears to be a matter of wonder for us, with limited intellect and meagre perception, is by-no-means wonderful for Him, who is the All-powerful Lord of the entire Universe. If some one presented to another as many as four cows at a time, it would indeed be a matter for surprise but if Lord Rāma gifted away thousands of cows to a poor brahmin (Tṛjaḍar) on the eve of setting out in exile, as we read in Chapter 32 of Ayodhyā Kāṇḍa of Vālmīki Rāmāyaṇa, it looks quite natural and there is nothing odd about it.
 
 \(ii\) The chanters of this decad will get elevated from the bottom-most depths, as good as non-existent, to the highest heights.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “This decad will uplift those who learn it and also will eradicate the worldly sorrow”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains elimination of this worldly birth as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+viyappAya – surprising to see qualities, activities etc (when seen in others)  
+viyappillA – nothing unusual (in bhagavAn‘s case)
+
+those which shine due to being related to bhagavAn,  
+mey gyAnam – that which explains such true knowledge  
+vEdhiyanai – one who is known through vEdhams  
+sayam – jayam – victory (over samsAram (worldly bondage)) leading to  
+pugazhAr – one who has glories (such as gyAnam (knowledge), vairAgyam (detachment))  
+palar – many  
+vAzhum – living (enjoying AzhwAr’s greatness)  
+thadam – vast  
+kurugUr – leader of AzhwArthirunagari  
+SatakOpan – nammAzhwAr  
+thuyakku – confusion of mind (in the form samSaya (doubt), viparyaya (error))  
+inRi – without  
+thozhudhu – rendering service (which is the natural act of true knowledge)  
+uraiththa – mercifully spoken  
+AyiraththuL ippaththum – this decad among the thousand pAsurams  
+oli – joyful noise  
+munnIr – having the ocean which has three types of water (river water, ground water and rain water)  
+gyAlaththu – in the world  
+uyak koNdu – uplifting (by bestowing knowledge etc)  
+piRappu – relationship with \[further worldly\] births  
+aRukkum – will eradicate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn in whom the amazing qualities etc are natural (nothing unusual) whereas in others it is surprising to see any qualities, activities etc; such emperumAn is revealed by vEdhams that shine due to being related to bhagavAn and that which explain such true knowledge. nammAzhwAr, who is the leader of AzhwArthirunagari, where many glorious personalities who have won over the worldly bondage, live enjoying greatness of nammAzhwAr. This decad among the thousand pAsurams, which is mercifully spoken by such nammAzhwAr without any confusion in his mind (in the form of doubt, error) and rendering service (which is the natural act of true knowledge). Such decad will uplift (by bestowing knowledge etc) those jIvAthmAs in this world which is having the ocean that makes joyful noise and that has three types of water (river water, ground water and rain water) and will eradicate the relationship with \[further worldly\] births.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viyappAya viyappillA* – \[Those qualities, activities etc\] When observed in others, we will be surprised, but when seen in bhagavAn, it will seem normal. When some one donates four (a few) cows in charity, it will make us wonder. But when we hear that “SrI rAma gave in charity”, it will sound quite normal. When SrI rAma was giving away wealth in charity and completed it, a brAhmaNa named thrijada arrived there, Since SrI rAma wondered what to give, he said “You throw your stick as far as possible, and I will give you cows fitting that distance”. The brAhmaNa obliged and went away with so many cows \[that fit within the boundary\].
+- *mey gyAna vEdhiyanai* – emperumAn who has the greatness of being revealed by vEdham which speaks the truth as it is.
+- *sayam* … – Like AzhwAr himself who said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this lowly life in this material realm), many SrIvaishNavas live here enjoying AzhwAr – AzhwArthirunagari which is the vast abode that accommodates all such SrIvaishNavas.
+- *thuyakku inRi* – thuyakku means confusion in mind. This decad which is among the thousand pAsurams, which was composed after AzhwAr fully visualized the truth without any doubt, error.
+- *oli munnIr gyAlaththE* – In this world which has the noisy ocean which has the three types of water, this decad will uplift those who were as said in thaiththiya upanishath  “*asannEva sa bhavathi*” (as good as non-existing) to become as in thaiththiya upanishath “*santhamEnam thathO vidhu:*” (due to knowing brahmam, others know him to be existing) and will also eliminate the hurdles. Like when a kingdom becomes leaderless, \[if there were a prince who was imprisoned for some reason\] the prince would first be crowned and then his shackles will be broken, this decad would first engage one in kainkaryam at the divine feet of azhagar emperumAn and then the bondage in this material world which is a hurdle for such kainkaryam, would be eliminated.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr meditated upon the perfect match between azhagar emperumAn‘s divine ornaments and divine form.
+- In the second pAsuram, he said “For such perfect match, those examples given by worldly people will only cause blemish to you”.
+- In the third pAsuram, emperumAn said “forget about worldly people, why can’t you explain that?”, AzhwAr replied “I won’t be able to completely explain that”.
+- In the fourth pAsuram, “you, who is great and infinitely sweet, confused the worldly people so that they lose you”.
+- In the fifth pAsuram, emperumAn said “you are different from worldly people, why can’t you speak?” and AzhwAr replied “You have transformed me to be different from worldly people, but you have not made yourself to be limited \[you are still unlimited\]”.
+- In the sixth pAsuram, emperumAn said “why don’t you along with vEdhams speak about me?” and AzhwAr replied “Even vEdhams cannot fully understand you”.
+- In the seventh pAsuram, emperumAn said “Leave aside vEdhams; there are some vaidhika purushas (those who are well-versed in vEdham). What is the problem in them glorifying me?” and AzhwAr replied “Even that will cause blemish only to you”.
+- In the eighth pAsuram, AzhwAr said “even if we imagined a brahmA who is not in karma bhAvanA (engaging in worldly creation etc) and is fully in brahma bhAvanA (total devotion towards bhagavAn), even such brahmA’s glorification would cause blemish only to you”.
+- In the ninth pAsuram, AzhwAr said “as we are not able to speak about his supremacy, is his simplicity easy to speak about?”.
+- In the tenth pAsuram, AzhwAr said “Isn’t it a blemish if those who are created by brahmA who was created by you, glorify you?”.
+- In the end, AzhwAr mercifully explained that, this decad by itself will give the ultimate result.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ शुररऱिवरुनिलै विण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९८ - ०८</summary>
 
 सुररऱि वरुनिलै विण्मुदल् मुऴुवदुम्  
@@ -34,7 +33,7 @@ Even the gods in the sky wonder about his nature:
 ब्रह्मादिदेवतॆगळु अरितुकॊळ्ळलारद अपरूपवाद स्थितिय मूल प्रकृति मॊदलागि पूर्तियागि ऎल्लक्कू श्रेष्ठनाद मॊदलनॆयवनागि \(आदिकारणनागि\), अवुगळन्नॆल्लवन्नू पूर्तियागि उण्डवनाद परापरनु \(परमपुरुषनु\) त्रिपुरगळन्नु सुट्टु देवतॆगळिगॆ ज्ञानवन्नित्त हरनु अजनु\(ब्रह्मनु\) ऎन्दु लोकगळन्नु नाशपडिसि, सृष्टिसि, इरुववने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवानाम् अपि दुर्ग्रह-स्थिति-युतो व्योमातिगानां वशे
 हेतुः सन्न् अखिलं [[निजोदन|निजौदन]]-करो यो यः परस्मात् परः ।
@@ -44,8 +43,10 @@ Even the gods in the sky wonder about his nature:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ब्रह्माद्योपि नैव वेद्यमिति स्कूलु परं सर्वत शाकारादिपदार्थजातमखिल #र्स्म पराणां परः । दाचापि पुरत्रयं सुरगणानुधर्य ब्रह्मा वेळॆ विभावि विश्वनयमेवानि होत्पादa ॥  
-वो
+ब्रह्माद्यैर् अपि नैव वेद्यम् इति यन् [[स्कूलु|मूलं]] परं सर्वतश्  
+चाकाशादि-पदार्थ-जातम् अखिलं [[#र्स्म|चाश्नन्]] पराणां परः ।  
+[[दाचापि|दग्ध्वा चापि]] पुर-त्रयं सुर-गणान् [[उधर्य ब्रह्मा वेळॆ|उद्बोधयन् यश् शिवो]]  
+[[विभावि विश्वनयमेवानि होत्पादa|ब्रह्मा वेति विभाति विश्व-मयम् एवाश्नन्न् इहोत्पादयन्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -172,7 +173,7 @@ The Supreme Lord is beyond the comprehension of even Brahmā and other *Curar* (
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:8. The Lord Śrīman Nārāyaṇa performs the creation and the destruction**
 
@@ -290,15 +291,179 @@ The Commentator, at the first introduced the subject matter as, ‘supreme reali
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति शुर‌-ब्रह्मादिदेवतॆगळिगॆ, अवु अरु - तिळियलत क्यवाद निलै-स्थितियुळ्ळ, ए‌मुद आकारवे मॊदलाद, युवमुम् ऎल्ला वस्तुगळिगू, र्पमुदलाद" श्रीष्टवाद कारण पवागि, अनैमु न्दु आ ऎल्ला पदार्थगळन्नू, उट्ट भक्षिसिद, परपर परा त्वरनु, ऒरु मरु परम'. अद्वितीयवाद त्रिपुरवन्नु, ऎत्तु भ माडि, अमररुम् - देवतॆगळिगू, अवु ज्ञानवन्नु, इन्नु कॊट्टु, अर्व अर्य ऎन रुद्रनो ब्रह्मनो ऎम्बन्तॆ, उलकु-लोक गळन्नु, अत्तु अत्तु नाशपडिसि सृष्टिसि, उळ अरामियागिरु 
-ववनु,
+(८) शुररवरुनि विद्युदल् मुवदु,  
+वरन्नु दलाय मुदु परसर्र,  
+पुरमॊर मूनॆरिमरर्क्कुमॆणिवियन्नु,  
+अरनयनन वुल प्रवॆत्तळने ॥
 
-ता!! (व्यष्टि-सृष्टि-संहार कर्तराद ब्रह्मरुद्ररू श्रीभगवद धीनरे हेगॆन्दरॆ, ब्रह्मादिदेवतॆगळिन्दलू तिळियलशक्यवाद कारण वस्तुवागि तानॆ? आकाशादि सर्व पदार्थगळन्नू (समष्टियल्लि सृष्टिसि अनन्तर अवुगळन्नॆल्ला ताने प्रभॆय कालदल्लि भक्षिसिद आ परात्परने ; त्रिपुरदहनवन्नू माडि देवतॆगळिगॆल्ला ज्ञानवन्नू उण्टुमाडि, ब्रह्मरुद्रादि शब्द वाच्यनागियू तदन्नरामियागियू निन्तिरुवनु आदुदरिन्द, इवनु ब्रह्म ! सु? ! ऎन्दु ऎल्लरू भ्रमिसुवन्तॆ अन्वर्गुप्तनागिरुववनु, 
-प्रथम दशक,
+**ता॥** (व्यष्टि-सृष्टि-संहार-कर्तराद ब्रह्म-रुद्ररू श्री-भगवद्-अधीनरे हेगॆन्दरॆ, ब्रह्मादि-देवतॆगळिन्दलू तिळियलशक्यवाद कारण-वस्तुवागि ताने आकाशादि-सर्व-पदार्थगळन्नू (समष्टियल्लि) सृष्टिसि अनन्तर अवुगळन्नॆल्ला ताने [[प्रभॆय|प्रळय]]-कालदल्लि भक्षिसिद आ परात्परने; त्रिपुर-दहनवन्नू माडि देवतॆगळिगॆल्ला ज्ञानवन्नू उण्टुमाडि, ब्रह्म-रुद्रादि-शब्द-वाच्यनागियू [[तदन्नरामियागियू|तद्-अन्तर्यामियागियू]] निन्तिरुवनु आदुदरिन्द, इवनु ब्रह्म ! [[सु? !|रुद्रनो !]] ऎन्दु ऎल्लरू भ्रमिसुवन्तॆ [[अन्वर्गुप्तनागिरुववनु|अन्तर्गुप्तनागिरुववनु]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It has been made out in the preceding stanzas that (1) Lord Mahāviṣṇu is the Supreme Lord, proclaimed, as such, by the Vedas and (2) He is the Soul of all that exist, controls their creation, sustentation and dissolution. All these might appear to be one-sided, displaying a marked partiality for Mahāviṣṇu, ignoring the claims of the Stalwarts like Brahmā, Rudra and other powerful Devas, who have to their credit several achievements, such as creation of the worlds and dissolution thereof, destruction of the flying citadels of the three tough demons, etc. By way of dispelling the superficial belief and knowledge that Mahāviṣṇu is but a co-functionary, on a par with Brahmā and Rudra, that Mahāviṣṇu has the limited function of sustentation only, while the other two are the sole monarchs of their respective fields of creation and dissolution, it is now stated that all the three functions vest in Mahāviṣṇu alone, who gets them discharged through the appropriate authority. Śvetāśvatāropaniṣad clarifies that Brahmā emerged from the lotus flower that blossomed on the stalk sprouting from Mahāviṣṇu’s navel and was imparted by Him, the requisite knowledge of the Vēdas to carry on the work of creation and disseminate the Vēdas to others. As regards the function of dissolution, Rudra and Yama have their own limitations which Mahāviṣṇu transcends as their Inner Self, sustaining, directing and controlling them all.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चुररऱि वरुनिलै विण्मुतल् मुऴुवतुम्  
+वरऩ् मुतलाय् अवै मुऴुतुण्ट परपरऩ्  
+पुरमॊरु मुमूऩ्ऱॆरित्तु अमरर्क्कुमऱिवियन्तु  
+अरऩयऩ् ऎऩ उलकऴित्तमैत् तुळऩे.  
+
+surar aRi aru nilai viN mudal muzhuvadum varan mudalAi avai muzhudu uNDa para paran puram oru mUnRu eRittu amararkkum aRivu iyandu aran ayan ena ulagu azhittu amaittuLanE.
+
+Surar aRivaru nilai, viN mudal muzhuvadum varan mudalAi avai muzhudu uNDa para paran, ayan ena amararkku aRivu iyandu, aran ena oru mUnRu puram eRittu, ulagu amaittu, azhittuLan.
+
+[[P70]] tRyaksha brahmAtma bhAvAt - tRyaksha - one wth three eyes, a reference to rudra; brahmA - refers to the four-faced brahmA; Atma bhAvAt - because He is the AtmA or antaryAmI for rudra and brahmA. Since there are those who incorrectly argue that brahmA is the Supreme Deity because he has the function of creation, or those who incorrectly argue that rudra is the Supreme Deity because he controls samhAra, NammAzhvAr clarifies in this pASuram that brahmA and rudra get their power purely because of BhagavAn, and the true Creator, Destroyer and Protector is only BhagavAn. This is the guNa that svAmi DeSikan captures as the gist of this pASuram - "tri-aksha brahmA Atma bhAvAt".
+
+Recall the guNa of paratvam at the daSakam level, the guNa of sevyatvam at the Satakam level, and the gUna of BhagavAn being the only One worthy of worship and attainment at the grantham level. The guNa of His being the antaryAmI and controller of everything including the likes of brahmA and rudra, that is identified by svAmi DeSikan as the key guNa sung in this pASuram, explains and supports all the above guNa-s at the different levels.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+This pAsuram refutes kudhrushtis (those who misinterpret vEdham) who say that such sarvEsvaran popularly being established through vEdham is one amongst the dhEvathAs like brahmA who is involved in srushti, rudhra who is involved in samhAram etc.
+
+**Highlights from nanjIyar‘s introduction**
+
+Similar to piLLAn‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr says brahmA and rudhra who are responsible for vyashti srushti (creation of variegated forms) and vyashti samhAram (annihilation of variegated forms) respectively are under the full control of bhagavAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to piLLAn‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Someone questions nammAzhwAr “You say that bhagavAn is established by vEdham and is the antharAthmA for every thing.  But others are also responsible for certain aspects like brahmA being responsible for creation, rudhra for annihilation etc. If you say that everything is controlled by one person, then you seem to be biased”. nammAzhwAr replies “I am not biased towards a single person, but if we analyse the pramANams (scriptures), we can understand that those dhEvathAs are not (independantly) performing their responsibilities”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+surar – for dhEvathAs starting with brahmA  
+aRivarum – difficult to know  
+nilai – having such position/stage  
+viN mudhal – AkAsam etc  
+muzhuvadhum – All entities in samashti rUpam (pancha bhUthams in aggregate state)  
+varan mudhalAy – being the largest cause  
+avai – those  
+muzhudhu – without remainder/balance  
+uNda – annihilating  
+para paran – one who is greater than great brahmA, rudhra et al who are responsible for vyashti (variegated) srushti (creation) and samhAram (annihilation)  
+aran – rudhra  
+ayan – brahmA  
+ena – being well-known  
+puram oru mUnRu – the unique 3 towns  
+eriththu – burnt down  
+amararkku – to the dhEvathAs  
+aRivu – gyAnam/knowledge  
+iyandhum – taught  
+ulagu – the different layers/planets of the egg shaped universe  
+azhiththu – annihilated  
+amaiththu – created them  
+uLan – being the antharyAmi of such brahmA, rudhra et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn being the cause for mUla prakruthi etc, which cannot be comprehended by brahmA, rudhra et al, consumed (annihilated) all of the material realm being the supreme lord of such dhEvathAs, assumed the form of rudhra to destroy the 3 towns (thripura samhAram), annihilated everything, created the variegated forms (again), gave the knowledge to dhEvathAs et al. He does all of these being the antharyAmi of dhEvathAs such as brahmA, rudhra et al.
+
+As explained in gArggi vidhyai in bruhadhAraNyaka upanishath “*kasminnu kalvAkAsa Othascha prOthascha*” (mUla prakruthi exists in many different forms) where AkAsa is used to indicate mUla prakruthi, here nammAzhwAr also uses viN (AkAsam) to explain mUla prakruthi. With this, kudhrushtis (those who misinterpret vEdham) who claim brahmA, rudhra et al as supreme, are refuted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Quoting many pramANams from sAsthram to establish that brahmA was born inside the universe (aNdam – sphere that contains the 14 planetary layers) and rudhra was born as the son of brahmA (Note: There are innumerable such universes with each universe having one brahmA, one rudhra and so on), bhagavAn‘s supremacy is established.
+
+nammAzhwAr says that those who are born inside the universe would not understand the mUla prakruthi (primordial matter – unmanifested state), mahAn (manifested matter), ahankAram (ego), etc which are beyond and outside the scope of such universes. bhagavAn directly performs the samashti srushti first (initial creation of the five elements) and the ultimate samhAram (consuming the remaining items outside the universe). Also, svEthAsvathAra upanishath says “*yO brahmANam vidhadhAthi pUrvam…*” (bhagavAn created brahmA and taught him vEdham) and mahAbhAratham says “*vishNurAthmA bhagavathO bhavasyAmithathEjasa: …*” (vishNu is the antharyAmi of siva who is most glorifiable and has great radiance). Through these pramANams, we can understand that emperumAn (who gave gyAnam to dhEvathAs, who helped in thripura dahanam (burning of 3 towns) etc) is the lord of brahmA, rudhra et al since he is the one who performs samashti srushti/samhAram (which are beyond the reach of brahmA, rudhra et al and who performs vyashti srushti/samhAram by being the antharyAmi of brahmA, rudhra et al.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *surar aRivaru nilai* – As explained in brahma sUthram 1.3.9 “*aksharam ambarAnthadhruthE:*” (aksharam indicates paramAthmA only, since mUla prakruthi which is the source of AkAsam is held by him) and  gArggi vidhyai in bruhadhAraNyaka upanishath says “*kasminnu kalvAkAsa Othascha prOthascha*” (mUla prakruthi exists in many different forms), AkAsa indicates mUla prakruthi here based on kAraNa-kArya bhAvam (cause-effect relationship where mUla prakruthi is the cause and AkAsam is the effect). dhEvathAs starting with brahmA do not understand the true nature of mUIa prakruthi etc.
+- *varan mudhalAy* – bhagavAn pervades everything in the subtle state of mUla prakruthi (primordial nature) and the gross state of mahAn (manifested matter), ahankAram etc – as part of srushti. Since he controls everything by pervading everything, he is explained as the ultimate cause of everything.
+- *avai muzhudhuNda* – In samhAram too, he is the one who consumes everything. In katavallI 1.2, it is explained that “*yasya brahma cha kshthrancha ubhE bhavatha Odhana: \| mruthyur yasya upasEchanam \| ka iththA vEdha yathra sa:* \|\|” (one who has all brAhmaNas, kshathriyas (indicating all entities) as his food, one who has yama (the lord of death) himself as upasEchanam (like curd, pickle etc which are used as side-dish and eaten in the end as well). Who will know the greatness of that great person?).
+- *paraparan* – brahmA,etc al who are qualified (in some ways) are greater than general population. bhagavAn is much greater than such dhevathAs. This is explained in vishNu purANam 1.2.10 “*para: parANAm …*” – Different from the great brahmA, rudhra et al and greater than they. nammAzhwAr himself says in thiruvAimozhi 8.7.5 “*manisarkkuth thEvar pOlath thEvarkkum dhEvA*” (Just like dhEvas are superior to humans, you are superior to such dhEvas).
+- *puram oru mUnREriththu amararkku aRivy iyandhu* – It is popularly known that rudhra performed thripura samhAram (destroying the 3 towns) and brahmA gave gyAnam (knowledge) to dhEvas. But if we analyse that, we will understand that, srIman nArAyaNa is the one who creates these dhEvathAs and gives them the ability to perform various tasks.
+  - In mahAbhAratham karNa parvam, learned scholars such as vyAsa said “*vishNurAthmA bhagavathO bhavasyAmithathEjasa: \| thasmAdhdhanurgyAsam sparsam sa vishEhE mahEsvara:* \|\|” (vishNu is the antharyAmi for siva who is most courageous and worshippable. It is because of bhagavAn‘s presence as antharyAmi that siva managed to tie the string and launch the bow during thripura samhAram). thirumangai AzhwAr (who is one among the AzhwArs who were blessed by bhagavAn himself with blemishless knowledge) declared in periya thirumozhi 6.1.3 “*naNNAr nagaram vizha nanimalai silai vaLaivu seydhu angazhal niRa ambu adhu AnavanE*” (emperumAn who became the arrow in the huge bow which is fiery, to knock down the 3 towns).
+  - In svEthAsvathAra upanishath, it is said “*yO brahmANam vidhdhAthi pUrvam yOvai vEdhAmscha prahiNOthi thasmai*” (that bhagavAn who created brahmA first, that bhagavAn who taught vEdham to him).
+- *aran ayan ena ulagu azhiththu amaiththu uLAn* – In mahAbhAratham sAnthi parvam 169, it is said that “*Ethau dhvau vibudhasrEshtau prasAdhakrOdhajau smruthau \| thadhAdharsithapanthAnau srushtisamhArakArakau \|\|*” (brahmA and rudhra are best among dhEvathAs who were born out of srIman nArAyaNa‘s mercy and anger (respectively). They are explained in smruthi as the ones who perform creation and annihilation as learnt from srIman nArAyaNan himself). So, as per pramANam (scriptures), they have involvement in creation and annihilation. Since it is emperumAn who performs srushti and samhAram being the antharyAmi of brahmA and rudhra, I (nammAzhwAr) told that bhagavAn is the real creator/annihilator and not because of my bias towards srIman nArAyaNa. Thus, nammAzhwAr refutes the kudhrushtis (ones who misinterpret vEdham) in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. nammAzhwAr says brahmA and rudhra who are responsible for vyashti srushti (creation of variegated forms) and vyashti samhAram (annihilation of variegated forms) respectively are under the full control of bhagavAn.
+
+*surar aRivaru nilai viN mudhal muzhuvadhum*  
+*varan mudhalAy avai muzhudhuNda paraparan*  
+*puram oru mUnReriththu amararkkum aRivu iyandhu*  
+*aran ayan ena ulagu azhiththu amaiththu uLanE*
+
+bhagavAn being the cause for mUla prakruthi etc, which cannot be comprehended by brahmA, rudhra et al, consumed (annihilated) all of the material realm being the supreme lord of such dhEvathAs, assumed the form of rudhra to destroy the 3 towns (thripura samhAram), annihilated everything, created the variegated forms (again), gave the knowledge to dhEvathAs et al. He does all of these being the antharyAmi of dhEvathAs such as brahmA, rudhra et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आठवाँ पासुरम: नम्माळ्वार कहतें हैं कि ब्रह्मा और रुद्र जो व्यष्टि सृष्टि (भिन्न रूपों के सृष्टि ) और व्यष्टि संहारम (भिन्न रूपों के संहारम) के लिए ज़िम्मेदार हैं, भगवान के नियंत्रण में हैं।  
+
+*सुरर अरिवरू निलै विण मुदल मुळुवदुम *
+
+*वरन मुदलाय अवै मुळुदुंड परपरन *
+
+*पुरम ओरु मूंरेरित्तु अमरर्क्कुं अरिवु इयंदु *
+
+*अरन अयन एन उलगु अळित्तु अमैत्तु उळने *
+
+भगवान मूल प्रकृति जैसो के कारण हैं (यह ब्रह्मा रद्रादियों के ज्ञान के पार है), और सारे प्रकृति मंडल की सँहार करते हैं ; देवताओं के स्वामी हैं, रूद्र के रूप में तीन पुरियों के सँहार किये (त्रिपुर संहारम), सर्वत्र के सँहार करतें हैं, पुन: सर्वत्र कि सृष्टी किए, देवताओँ को ज्ञान दिये। ब्रह्म रुद्रादियों के अंतर्यामी होते हुए भगवान ये सब करतें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। व्यष्टि स्रुष्टि (अण्डत्तुक्कुळ् पल वगैयागक् काणप्पडुम् पॊरुळ्गळैप् पडैत्तल्) मऱ्ऱुम् व्यष्टि सम्हारत्तैच् चॆय्युम् प्रह्मा मऱ्ऱुम् रुत्रऩुम् ऎम्बॆरुमाऩुक्कु अदीऩप्पट्टवर्गळ् ऎऩ्गिऱार्।
+
+*सुरर् अऱिवरु निलै विण् मुदल् मुऴुवदुम्*  
+*वरऩ् मुदलाय अवै मुऴुदुण्ड परबरऩ्*  
+*पुरम् ऒरु मूऩ्ऱॆरित्तु  अमरर्क्कुम् अऱिवु इयन्दु*  
+*अरऩ् अयऩ् ऎऩ उलगु अऴित्तु अमैत्तु उळऩे*
+
+तेवर्गळाऩ प्रह्मा मुदलियवर्गळुक्कुम् अऱियमुडियाद निलैयैयुडैत्ताऩ आगासम् मुदलाऩ समष्टिरूबत्तिल् (पिरित्तुप् पार्क्क मुडियाद निलैयिल् इरुक्कुम्) ऎल्लाप् पॊरुळ्गळुक्कुम् पॆरिय कारणमाय् अवऱ्ऱै मुऴुवदुमाग उण्डु अऴिप्पदाले परर्गळाऩ (पॆरियवर्गळाऩ) प्रह्मा रुत्रऩ् पोऩ्ऱवर्गळुक्कुम् परऩाऩवऩ् ऎम्बॆरुमाऩ्। अन्द ऎम्बॆरुमाऩ्, रुत्रऩ् ऎऩ्ऱुम् प्रह्मा ऎऩ्ऱुम् प्रसित्तराय् तऩित्तुवम् वाय्न्द मूऩ्ऱु नगरङ्गळै ऎरित्तुम्, तेवर्गळुक्कु ञाऩत्तैक् कॊडुत्तुम्, अण्डत्तुक्कुळ् इरुक्कुम् उलगङ्गळै अऴित्तुम् अवऱ्ऱै स्रुष्टित्तुम्, अवर्गळुक्कुळ्ळे अन्दारात्मावाग उळ्ळाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**८.पासुरम्-** ई पासुरदल्लि आऴ्वार्, व्यष्टि सृष्टि ( वैविध्यमय रूपगळ सृष्टि) माडुव ब्रह्मनु मत्तु व्यष्टि संहार ( वैविध्यमय रूपगळ सर्वनाश) माडुव रुद्रनु ऎंपॆरुमानिन नियंत्रणदल्लि इरुववरु.  
+  
+**सुरर् अरिवरु निलै विण् मुदल् मुऴुवदुम्  
+वरन् मुदलाय् अवै मुऴुदुंड परपरन्  
+पुरम् ऒरुमून्रॆरिमून्रॆरित्तु अमरर्क्कु अरिवु इयंदु  
+अरन् अयन् ऎन उलगऴित्तु अमैत्तु उळने!**  
+  
+मूल प्रकृतिगॆ कारणनाद ऎंपॆरुमान्, तन्नन्नु ग्रहिसलादंतह ब्रह्म मत्तु रुद्रनल्लि अंतर्यामियागिद्दुकॊंडु रुद्रन रूपदल्लि मूरू पट्टणगळनन्नु संहार माडि सकल वस्तु लोहगळन्नु सर्वनाश माडि(प्रळय), पुनः वैविध्यमय रूपगळन्नु सृष्टिसि, ब्रह्म मत्तु रुद्रनिगॆ ज्ञानवन्नु नीडिदनु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** व्यष्टि सृष्टि ( सृष्टिंचडं), व्यष्टि संहारमु (संहरिंचडं) बाध्यतलनु वहिस्तुन्न ब्रह्म रुद्रुलनु संपूर्णंगा नियंत्रिंचुवाडु भगवानुडनि नम्माळ्वार्लु विवरिस्तुन्नारु.
+
+शुरर्‌ अऱिवरु निलै  विण्‌ मुदल्‌ मुळुवदुं  
+वरन्मुदलाय्‌ अवै  मुळुदुंड पर परन्  
+पुरं ऒरु मून्ऱॆरित्तु अमरर्‌क्कुं अऱिवियंदु  
+अरन्‌ अयन्‌ ऎन  उलगळित्तमैत्तुळने
+
+ब्रह्म, शिवुडु मॊदलैन इतर देवतलु कूडा अवगाह्युडु कानि भगवानुडु मूल प्रकृतिकि कारण भूतुडु. ई देवतलंदरिकी सर्वाधिकारिगा उंडि ई भौतिक संसारान्नि तनलोकि तीसुकुंटाडु (म्रिंगुताडु), मूडु पट्टणाल (त्रिपुर संहारं) नाशनं चेयडानिकि रुद्र रूपान्नि धरिस्ताडु, समस्थ जगत्तुनि नाशनं चेसि, मरळा सृष्टिंचि आया देवतलकि ज्ञानान्नि प्रसादिस्ताडु. इवन्नी अया देवतलकि अंतर्यामिगा उंडि आ कार्यमुलनु वहिस्ताडतडु.
+</details>
 </details>
 </details>

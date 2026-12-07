@@ -1,7 +1,6 @@
 +++
 title = "०१ कोवैवायाळ् पॊरुट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४५ - ०१</summary>
 
 कोवै वायाळ् पॊरुट्टेऱ्ऱिऩ्  
@@ -18,7 +17,7 @@ title = "०१ कोवैवायाळ् पॊरुट्टु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 बिम्बाधराय वृषभाणां ककुदो ऽशिथिलयः प्राकारवल् लंका, नायको यथा नश्येत् तथा चापम् अनामयः कुलीन-सद्-गज-दन्तं बभञ्जथ । पुष्पाविनाभूतं जलं समर्प्य समये नाश्रितवान् अहम् तथापि, त्वत्-पुष्पाविनाभूत-विग्रहस्य [[लेपनाह|लेपनार्ह]] चन्दनं [[मन्मन|मन्-मनः]] एव ॥१॥
 </details>
@@ -39,7 +38,7 @@ and you broke the tusks of the strong elephant Kuvalayabeeḍam:
 तॊण्डेहण्णिनन्तॆ तुटियुळ्ळवळ निमित्तवागि गूळिगळ् कत्तन्नु \(हिळिलन्नु\), मुरिदवने, कोटॆयिन्द सुभद्रवाद लङ्कॆय ऒडॆयनु सायुवन्तॆ बिल्लन्नु बग्गिसिदवने, उत्तमजातिय आनॆय दन्तगळन्नु मुरिदवने, हूवन्नू नीरन्नू चिमुकिसुत्ता \(ऎरॆचुत्ता\) हॊत्तुहॊत्तिगॆ सरियागि निनगॆ ऎरगुवॆनादरू, हूवन्नु सॊरगिसुवन्थ निन्न देहक्कॆ पूसुव गन्धवु नन्न मनस्से आगुवुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[बिम्बोष्ठयं|बिम्बोष्ठ्यै]] हृतवन् ! महोक्षककुदं सत्-साल-लङ्केश-सं-
 हृत्यै स-ज्यम् [[अधा|अधाः]] धनुः कुलज-सद्-[[दन्तीट् रदं|दन्तीड्-रदं]] चाच्छिनः ।
@@ -142,13 +141,13 @@ My mind is the sandal paste fit for your lovely body of lily tint.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 श्रीनीलादेवी-श्रीजनकराजकुमारी-प्रभृतिषु तव प्रणयिनीषु सतीषु, त्वं तासां सर्वासां सकाशे यथा तिष्ठसि तथा मत्-सकाशे यथा तिष्ठेस् तथा मम सत्तेव तव सर्वं जातम् इत्य् आह । यद्वा, आश्रित-विरोधि-निरसन-स्थलेषु तत्तत्-समयेषु आगत्य पुरतो भूत्वा दास्यं नाकरवम्, मय्य् एवम् स्थिते ऽपि मम हृदय-सत्ताम् एव स्वस्य भोग्यत्वेनांगीकरोति किम् आश्चर्यम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 बिम्बाधरायै - स्वम् अनादृत्य तस्यैतद्-वृषभोपरि निपतनस्य निदानम् अवयव-शोभेति वक्तुम् आह । [[P37]] वृषभान् अग्रतः कृत्वा 'एतान् जयत, इमाम् अलंकृत्य' इति, इमाम् अलंकृत्याग्रतो ऽवस्थापयामासुः; 'अस्याः आलिङ्गनं लभ्यं चेद् एतान् नाशयामः' इति, स्वम् अनादृत्य तेषाम् उपरि निपपात । 'श्रीबलदेव-प्रभृतिष्व् आगतेष्व् एतन्-मस्तके जयो ऽस्ति चेत् [[किकर्तव्य'|किं कर्तव्यम्']] इति क्षोभेनावाङ्मुख्य् अतिष्ठत् सा कृष्ण आविर्भवति प्रीति-प्रकर्षेण स्मितम् अकरोत्, तदानीम् अधर-रक्तिमोच्यते । तेन स्मितेन निर्जितः स्वं [[तस्था|तस्याः]] अकरोत् । वृषभाणां ककुदो ऽशिथिलयः - ककुत् - तेषां स्कन्ध-प्रदेशे स्थूलो मांस-पिण्डः । तेषाम् अभिमान-हेतुः ककुत्, तान् अनाशयत् । वीराः शत्रु-हस्त-गतम् आयुधं केवल-हस्ता गत्वाऽऽछिन्दन्ति तद्वद् अनेन कृतो ऽयं व्यापारः; ते हि शीर्षायुधेन तिष्ठन्ति । माया-मृगस्य पृष्ठतः स्वामिनि गन्तुम् उद्युक्ते बाल-स्वामी अवहितः स्थित्वा 'अयं माया-मृगः, राक्षस-माया' इत्य् अवोचत् यथा, मया तदा तत्र स्थित्वा, 'एते ऽसुराविष्टाः' इति खलु वक्तव्यम्; तथा नाकरवम् इत्य् आह । प्राकारवल् लंका - 'अयं प्राकारो ऽयं ग्रामो ममास्ती'ति गर्वेण चक्रवर्ति-कुमारस्य शात्रवम् अकरोत् । सर्व-रक्षकं स्वामिनं विहाय, प्राकारे रक्षकत्व-बुद्धिम् अकरोत् एतावती स्वयं स्वस्य क्रियमाणा रक्षा । लंका-नायकः - 'लंकां रावण-पालिताम्[^7]' = भू-स्वभावेनैव कस्यापि प्रवेशो दुश्शकः, तद् उपर्य् अन्तः स्थित्वा रक्षणं कुर्वाणस्य बलम् । 'प्राकारवत्या लंकाया निर्वाहको न भवामि किम् ?' इत्य् अभिमानवान् रावणो यथा नश्येत् तथा ।
 चापम् अनामयः - यथा राक्षसा माया-प्रयोगम् अन्तरा न जानन्ति तथा ऋजु-युद्धम् अन्तरा न जानात्य् अयम् । 'भवान् यथा धर्म-युद्धे कुशलस् तथा राक्षसा माया-प्रयोग-कुशला किले'ति श्रीविभीषण-सूरिवन् न ज्ञापितवान् । कुलीन-सद्-गज-दन्तं बभञ्जथ - आकरोत्पन्नस्य सर्व-लक्षणोपेतस्य कुवलयापीडस्य दन्तम् अनायासेन भङ्क्तवान् । तदानीं श्रीमथुरायां कन्या इव स्थित्वा न समं युद्धम् इत्याहुः' (रा॰ यु॰ १०३.५४) इति नावदम् । पुष्पाविनाभूतं जल [[समर्य|समर्प्य]] पुष्पं चरणयोः समर्प्य, जलं समयेत्य् अर्थः यद्वा, पुष्पाविनाभूतं जलम् = सदा पुष्पेण सहितं जलम्, तत् समर्प्य । समये - तत्तत्-समयेषु पुष्पाविनाभूतं जलं समर्प्य । नाश्रितवान् अहम् तथापि - वृषभ-सप्तक-दमन-प्रभृति-कालेषु संजात-श्रम-निवृत्तये शिशिरोपचारं न कृतवान् तथापि । त्वत्-पुष्पाविनाभूत-विग्रहस्य -- पुष्पं विना स्थातुम् अशक्तस्य विग्रहस्य । यद्वा, अतसी-पुष्प-सदृशस्य विग्रहस्य । पुष्प-हास-सुकुमारस्य विग्रहस्य । विग्रहस्य [[लेपनाह|लेपनार्ह]] चन्दनम् - 'आवयोर्गात्र-सदृशम्' (वि॰ पु॰ ५.२०.१६) इत्य् उक्त-प्रकारेण । अग्रजः स्वयं च मथुरां प्रविश्य कुब्जां दृष्ट्वा 'ज्येष्ठ-भ्रातुर् मम च [[लेपनाह|लेपनार्ह]] चन्दनं दातुं शक्तासि किम्' इत्य् अवदत्; सा च साधारण्येन देयं चन्दनम् अदात् । सुगन्धम् एतत् = इदं तवाऽस्तु । तस्माद् उत्कृष्टम् एकम् अदर्शयत् । राजार्हम् = इदं कंसस्योचितम् । तत उत्कृष्टम् एकम् अदर्शयत् । रुचिरम् = [[वर्णएवास्योपजीव्यः|वर्ण एव अस्योपजीव्यः]] । एवं वदति, 'नवनीत-गन्ध-परिचय-शालिनौ द्वौ मुग्धौ चन्दन-वैलक्षण्यं कथं जानीतः' इति तत्-प्रयुक्त-हर्षाभिव्यञ्जकं स्मितम् अकरोत् । रुचिरानने = समीचीन-चन्दनं दातुम् इदं मुखं कीदृशं जातम् इत्य् आह । आवयोर्गात्र-सदृशं दीयताम् = समीचीन-[[वस्तुविनियोजयः|वस्तु-विनियोगः]], तद् आदाय विनियोजयतां शरीर-वैलक्षण्यं ज्ञेयम्; मम शरीरस्य ज्येष्ठ-भ्रातुः शरीरस्य चानुरूपं चन्दनं देहि । एवं वैलक्षण्यं ज्ञात्वा चन्दन-लेपनार्हस्य विग्रहस्य [[लेपनाह|लेपनार्ह]] चन्दनं मम हृदयं जातम् ॥ १ ॥
@@ -158,7 +157,7 @@ My mind is the sandal paste fit for your lovely body of lily tint.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् के द्वारा अपने अतीत अवतारों व चेष्टाओं का अनुभव कराने पर, श्रीसूरि यह सोचकर पश्चात्ताप करने लगे कि - हाय ! मैं उन अवतार स्थलों में उपस्थित होकर सेवा न कर सका; फिर भी प्रभु, मेरे हृदय को भोग्य मानकर स्वीकार कर रहे हैं; कंसा आश्चर्य है ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -241,5 +240,95 @@ My mind is the sandal paste fit for your lovely body of lily tint.
 \(ii\) Had the Āḻvār been by the side of Lord Kṛṣṇa when He pounced upon the unruly bulls, he could have cautioned Him that they were not bulls, as such, but demons in disguise, even as Lakṣmaṇa, pointed out to Śrī Rāma, that the deer, coveted by Sītā, was but a Rākṣasa in disguise.
 
 \(iii\) There is no greater security for us than the Lord and yet, Rāvaṇa relied on his forts and moats, and Kaṃsa, on Kuvalayāpīḍa, the mighty tusker and the like and little wonder then, they all came to grief.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – AzhwAr says “Though I did not get to pamper emperumAn to relieve him of his fatigue after defeating enemies of his devotees, survival/sustenance of my heart itself became pampering for him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In first pAsuram, AzhwAr looks at emperumAn who destroys the hurdles which stop one from achieving the goal and says “you have my heart as your angarAga (scented cosmetic)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In first pAsuram – AzhwAr says “When the likes of nappinnaip pirAtti, sIthAp pirAtti who is the divine daughter of SrI janakarAja are your most dear lovers, my existence has become everything for you such that you manifest the divine love you have for them, towards me”. Alternatively – same as nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOvai – reddish like a kOvai fruit (a type of reddish force)  
+vAyAL poruttu – for nappinnai who has lips  
+ERRin – bulls’  
+eruththam – nape (the back of the neck)  
+iRuththAy – one who broke  
+madhiL – having forts  
+ilangai – for lankA  
+kOvai – rAvaNa who is the kO (ruler)  
+vIya – to finish  
+silai – bow  
+kuniththAy – one who drew  
+kulam – having high birth (best breed)  
+nal – having best abilities  
+yAnai – kuvalayApIda’s  
+maruppu – tusk  
+osiththAy – Oh one who (effortlessly) broke!
+
+(in this manner, you who eliminated the hurdles of nappinnai, sIthA, girls of mathurA)  
+pUvai – flowers  
+vIyA – inseparable from  
+nIr – water  
+thUvi – offering unto you in a disorderly manner (due to love)  
+pOdhu – at those times  
+vaNangEnElum – though I did not worship  
+nin – your  
+pUvai vIyAm – having the complexion of pUvaippU (a dark-blue coloured flower)  
+mEnikku – for the divine form  
+pUsum – qualified to apply  
+sAndhu – angarAga (scented cosmetic)  
+en nenjamE – let it be my heart!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who broke the nape of the bulls for nappinnai who has lips which are reddish like a kOvai fruit, who bent your bow to finish rAvaNa who is the kO (ruler) of lankA which has forts, who (effortlessly) broke the tusk of  kuvalayApIda which is having high birth and best abilities! though I did not worship you (in this manner, you who eliminated the hurdles of nappinnai, sIthA, girls of mathurA) at those times offering flowers, which are inseparable from water, unto you in a disorderly manner (due to love), let my heart be the angarAga (scented cosmetic) which is qualified to be applied on your divine form, which is having the complexion of pUvaippU.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOvai vAyAL poruttu* – Highlighting the beauty of nappinnai’s lips which made emperumAn go up against the fierce bulls disregarding his own safety. They decorated her and showcased her saying “the one who wins over the bulls can marry her”; krishNa went up against the bulls thinking “Why shouldn’t I fight the bulls, if I can embrace her?”. nappinnai was upset seeing nambi mUththa pirAn (balarAma) first stepping up thinking “what if he controls the bulls?”; but as krishNa pushes away balarAma and takes charge, out of great joy, she smiles; the reddish lips appeared at that time. Being captivated by that sight, he made himself her’s.
+- *ERRin eruththam iRuththAy* – broke the nape of the bull; eruththam – pidar – high nape; it is the cause for the bull’s pride. He broke that pride. A real brave fighter would go weaponless against an enemy who has weapon in his hand and snatch that – this is what krishNa did; the bulls have top weapons (on their upper body). When perumAL (SrI rAma) started chasing the mAyAmrugam (the mysterious deer), iLaiya perumAL (lakshmaNa) understood the situation and warned him about it saying “there is something mysterious; it is a rAkshasa in the form of a deer”; I too should have gone to krishNa when he was getting ready to fight the bulls and should have warned him that they are possessed by some demoniac force; but I did not do that – says AzhwAr.
+- *madhiL ilangai* – rAvaNa opposed chakravarathi thirumagan (SrI rAma) thinking “I have this great town and the fort surrounding it”. Leaving perumAL who is the sarvarakshaka (protector of all), he considered this fort as protection; this is the only thing one can do to protect oneself \[i.e., considering emperumAn as protector\].
+- *ilangaik kOvai vIya* – SrI rAmAyaNam sundhara kANdam 1.39 “*lankAm rAvaNa pAlithAm*” (to lankA which is ruled by rAvaNa). The town is so well protected that no one can easily enter there. On top of that, the ruler’s strength is also great. To finish rAvaNa who pridefully thinks “I have this well protected lankA”.
+- *silai kuniththAy* – Just like rAkshasas only know mAyAprayOgam (covert attacks), you \[referring to emperumAn\] only know honest way of fighting. Like SrI vibhIshaNAzhwAn who advised you “rAkshasas only know to attack covertly as you only know to attack directly”, I could not inform you about such aspects.
+- *kula nal yAnai maruppu osiththAy* – Oh one who effortlessly broke the tusk of the elephant which is best right from birth to its nature. At that time I could not stand along with the girls of mathurA and say as in SrIvishNu purANam “*… na samam yudhdhamithyAhu:…* ” (this is not a fair battle between SrI rAma who is positioned on the ground and the rAkshasas who are positioned in their chariots).
+- *pUvai vIyA nIr thUvi* – Explained as placing the flowers at his divine feet and sprinkling water; also explained as flower which is \[fresh\] with water – placing that at his divine feet.
+- *pOdhu* – Though I did not worship him at those times with flowers and water; though I did not pamper him to eliminate his fatigue at those times when he won over the bulls and so on.
+- *nin pUvi vIyA mEnikku* – The divine body/form of yours which can only be pampered with \[soft\] flowers; alternatively – the divine body/form that has the complexion of pUvaippU (dark-coloured flower). vI is a synonymous noun for pU (flower). For his body which is as tender as a flower.
+- *mEnikkup pUsum sAndhu* – As said in SrIvishNu purANam kANdam 5 “*AvayOrgAthra sadhruSam*” (matching the body), when nambi mUththa pirAn (balarAma) and he (krishNa) entered SrI mathurA, they looked at kUni (the hunched-back lady) and told her “can you apply sandalwood paste on my elder brother and me, which is suitable for us?”, she first gave very inferior quality sandalwood paste; “*sugandhamEthath”* – he said “this may be suitable for you”; she then presented little better quality paste; “*rAjArham*” – he said “this may be suitable for kamsa”; she then presented even better quality paste; “*ruchiram*” – he said “this can be applied on us”. Hearing his merciful words, kUni wondered “How is that these young cowherd boys who are engaged with butter, know about the different qualities of sandalwood pastes?” and smiled due to that;  “*ruchirAnEna*” – he says “this is a beautiful face suitable to provide best quality sandalwood paste!”. Thus, krishNa says “Those who supply best quality sandalwood paste, should know about the bodies of the consumer of the same; thus you provide the suitable \[best\] sandalwood paste for my elder brother and myself”. For such body which is applied with the best sandalwood paste, let my \[AzhwAr‘s\] heart be the sandalwood paste.
+</details>
 </details>
 </details>

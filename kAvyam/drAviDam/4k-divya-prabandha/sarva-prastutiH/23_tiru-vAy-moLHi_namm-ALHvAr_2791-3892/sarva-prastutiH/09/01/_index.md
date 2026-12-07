@@ -1,10 +1,9 @@
 +++
 title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ्ऱार्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 भगवत इति दास्यात् तस्य भक्ताङ्घ्रि-दास्यं
 वरम् इति कथयन् तत् तस्य मूलं प्रसादः ।
@@ -12,7 +11,7 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 उपदिशति शठारिः कृष्ण एवेति तत्त्वम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा
 </details>
@@ -42,7 +41,7 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 पूर्वदशके[^1_0_1], भागवत-शेषत्व-पर्यन्तं [[निरतिशयपुरुषार्थ|निरतिशय-पुरुषार्थं]] निखिल-विरोधि-निवृत्ति-पूर्वकं तस्मिन् प्रदर्शयति, अतिप्रीत्या तं महोपकारम् अनुसन्धाय "[[स्वयमेवदास्ये|स्वयम् एव दास्ये]] स्थिरं तिष्ठताम्" इति "विश्लेष-शून्य-दासानाम्" इति "निर्दोष-दासानाम्" इति च, [[भागवतानादृतवान्|भागवतान् आदृतवान्]] । आप्पान्तिरु-वलुन्दूररैयर् आश्रितवान् [[कुरेशं|कूरेशं]], तिरुवायमोलि तत एव श्रुतवान् किल । "स्वयम् एव दास्ये स्थिरं तिष्ठताम्" इति [[श्रीभरतसूरिसदृशा|श्री-भरत-सूरि-सदृशाः]] उच्यन्ते; "विश्लेष-शून्य-दासानाम्" इति, बालस्वामि-सदृशाः; "निर्दोष-दासानाम्" इति [[श्रीशत्रुघ्न सूरिसदृशा|श्री-शत्रुघ्न-सूरि-सदृशाः]] उच्यन्ते" इति कूरेशेनोक्तम् इत्य् अवदत् । "एवंभूत-भागवत-शेषत्व-रूप-पुरुषार्थ-[[पुरुषार्थ सीमामस्माकं|सीमाम् अस्माकं]] दत्तवान् सर्वेश्वर एव अस्माकं [[तिरुपाधिक-|निरुपाधिक-]]बन्धुः, अन्ये सर्वे सोपाधिक-बान्धवाः । स एव [[निरुपाधिकसुहृत्र|निरुपाधिक-सुहृत्]][^1_0_2], अन्येषु दृश्यमानं सौहार्दं सोपाधिकम्; इति [[प्राप्याभासात्|प्राप्याभासान्]] विहाय, स एव प्राप्य इति, प्रापकाभासान् विहाय स एव प्रापक इति, निश्चित्य जातेन लाभेनोत्पन्नेन हर्षेण चेतनान् प्रति, 'यूयं [[सोपाधिकबन्धून- न्याहित्वा|सोपाधिक-बन्धून् अन्यान् हित्वा]] निरुपाधिक-बन्धुं तम् एवाश्रित्योज्जीवितुम् अवलोकयते' इति परोपदेशे प्रवर्तते । "[[सर्वे- षामेव|सर्वेषाम् एव]] [[लोकाना|लोकानाम्]]" (भारते राजसूये मार्कण्डेयः) [[मिट्यादि|इत्य् आदि]]; "अव्ययः पिता, अन्ये माता-पिता इति नाम-धारिणः, चतुरो दिवसान् स्थित्वा पुलिनानीव भ्रष्टा भवेयुः, न तथाऽनश्वरः सर्वदाऽविशेषेण रक्षन् पिता स एव भवेत् । स्वस्य हितम् अभिहितवन्तं विभीषणं "त्वां तु धिक्-कुल-पांसन" (रा॰ यु॰ १६.१५) [[मिट्ठि|इति]] निष्कासयामास किल रावणः; तस्य भ्रातरं विना न स्थातुं शक्यते इत्य् अवदत् खलु स्वामी । महाराजस्य ज्येष्ठेन क्लेशं प्राप्य स्थितस्य, असहायत्वावस्थायाम् आगत्योपकारम् अकरोत् स्वामी किल । उत्पादितवति स्व-पितरि द्वेषिणि सति, ततः सन्निहितस् सन् आगत्योपकारं कृतवान् किल श्री-प्रह्लाद-सूरेः । माता-पितृभ्यां त्यक्तं जयन्तं ब्रह्मास्त्रं प्रयुञ्जानस् तिष्ठन् स्वयम् एव किल शरणम् अभूत । "स पित्रा च परित्यक्तः सुरैः" (रा॰ सुं॰ ३८.३३) इत्यादि । सः = जले प्रविश्य मज्जन्त इव धारक एव [[वाधको|बाधको]] भूत्वा शरं सन्दध्यात् तथाऽपराधं कृत्वा स्थितः सः । शेषं पूर्ववत्[^1_0_6] । द्रौपदी, धर्म-प्रधानेषु भर्तृषु पञ्चसु [[भूमि|भूमिं]] लिखत्सु तिष्ठत्सु तान् विहाय दूरस्थं कृष्णम् एवास्मरत्, सः "तस्याम् आपन्नायां सत्याम् अस्मान् स्मरन्त्यां वयम् उपकारं न कृतवन्तः" इति "कृष्णा मां दूरवासिनम्" (भारते श्रीकृष्णः) इति सञ्जात-व्रणो जातः किल । अर्जुने "मद्-अभिमतं मया पारयितुं न शक्यम्" [[मिटि|इति]] शोचति; "त्वया सम्पादितम् एकं फलस्य निदानं भवति चेत् किल त्वया शोकः कर्तव्यः, तव सर्व-भरान् मच्छिरस्य् आरोप्य, अहम् एव निर्वाहक इति तिष्ठ, तव विरोधि-वर्गं सर्वम् अहम् एव निवर्तयिष्यामी" इत्य् अवदत् किल । एतैः प्रकारैः स एव निरुपाधिक-बन्धुः, "तम् एवाश्रित्योज्जीवितुम् अवलोकयत" इति स्वयं निश्चितम् अर्थं [[स्वाश्रतानामुज्जीवनोपायतयोपदिश्यानुग्रहीतुं|स्वाश्रितानाम् उज्जीवनोपायतयोपदिश्यानुग्रहीतुं]] परोपदेशे प्रवृत्तो भवति ।
 
@@ -53,7 +52,7 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 विगत आठवें शतक के आठवें दशक में श्रीशठकोप सूरि ने भगवत्कृपा से – उनका अनन्यार्हशेषभूत जीवात्मस्वरूप का साक्षात्कार किया, तथा नौवें दशक से अन्यशेषत्व और स्वस्वातन्त्र्य की निवृत्ति को प्रदर्शित किया; एवं दशवें दशक से वह निरतिशय पुरुषार्थ की चरमसीमा भागवत - शेषत्व ही है - इस निष्कर्ष पर पहुँचे और उसी की कालतत्त्व की स्थिति पर्यन्त कामना की । इस प्रसंग पर आल्वार ने 'विश्लेषशून्य दास, स्वयमेव दास और निर्दोषदास' ऐसा विभाग करते हुए तीन प्रकार के भागवतों का उल्लेख किया। इस प्रकार तीन दशकों से अष्टाक्षर मन्त्र के प्रणव सहित नमः पद का अर्थ विवरण किया गया। अब नारायण पद का विवरण करने जा रहे हैं ।
 प्रस्तुत दशक में आल्वार, पूर्वोक्त भागवत शेषत्व रूप विलक्षण पुरुषार्थ को प्रदान करने वाले
@@ -70,5 +69,46 @@ In the last decad (8-10), the Āḻvār had revealed to us the quintessence of h
 This decad copiously illustrates, in a telling manner, the utter futility of our hanging on to the earthly relations and all else except the Supreme Lord. Who alone is our Eternal Saviour and Sole Sustainer, under all circumstances. The miserable hollowness of the ephemeral bonds of the earthly relations and associates, the veritable parasites, is exposed in all its nakedness. Actually, this is but an elaboration of what the Āḻvār had already stated in V-1-8, wherein he pointed out that the Lord is the sum-total of all the happiness derived by the worldly men through glittering wealth, dazzling damsels, dutiful sons, doting parents and so on. It is this decad that set the pace for the great Piḻḻai Lokācāryā’s theme that none but the Lord is our Protector, set out in aphorism 39 of Mumukṣuppaḍi and further elaborated by him, in his esoteric treatise, known as ‘Prapanna Paṛtrāṇam’.
 
 This decad is deemed to be in benedictive adoration of Mathurā, in Uttara Pradesh, in view of the frequent reference, in this decad, to that holy centre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first decad, after having all the hurdles removed to have faith in the enjoyment of thadhIya SEshathvam (servitude towards bhAgavathas), AzhwAr meditated upon the enjoyability of emperumAn which is the cause for the enjoyment of thadhIya SEshathvam, and highlighted the following aspects which explain his all types of relationship which is the cause for his being the benefactor in all manners:
+
+1.  his Apathsakathvam (helping in dangerous times) 2.  his elimination of lack of faith on him in us 3.  his compassion which eliminates our unfavourable aspects 4.  his great qualities in his incarnations 5.  his quality of destroying our undesirable aspects, which makes us pursue him 6.  his praiseworthy qualities 7.  his simplicity in being for us just based on our meditation upon him 8.  his being the cause for our uplift 9.  his being with enjoyable divine form 10. his elimination of the burden of the earth
+
+Meditating upon these, AzhwAr mercifully instructs those who surrendered unto him the principle which he is firmly confident on saying “Only such sarvESvara is the natural relative to us; others are related to us due to particular reasons \[karma\]. Hence, give them up, pursue him and be uplifted”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, emperumAn revealed the ultimate goal leading up to bhAgavatha SEshathvam after eliminating all the hurdles. AzhwAr became very pleased, mediating upon that great favour, desired for bhAgavathas as said in thiruvAimozhi 8.10.2 “*sayamE adimai thalai ninRAr*” (those whose serve without any expectation), thiruvAimozhi 8.10.9 “*nIkkam illA adiyAr*” (inseparable devotees) and thiruvAimozhi 8.10.10 “*kOdhil adiyAr*” (blemishless devotees). AppAn thiruvazhundhUr araiyar surrendered to kUraththAzhwAn and learned thiruvAimozhi from him. He would quote AzwAn explaining “*sayamE adimai thalai ninRAr*” are those who are like SrI bharathAzhwAn; “*nIkkam illA adiyAr*” are those who are like iLaiya perumAL and “*kOdhil adiyAr*” indicates those who are like SrI SathrugnAzhwAn. AzhwAr eliminated the prApyAbAsam (fake goal) and prApakAbAsam (fake means) thinking “sarvESvara who gave such ultimate goal of bhAgavatha SEshathvam is the natural relative; all others are incidental relatives. He is the only natural well-wisher and the wishes of others are incidental” and determined that emperumAn is the true means and became joyful; being focussed on instructing others, he said to chEthanas (sentient beings) “You try to give up these incidental relatives and pursue emperumAn, the natural relative and aim for being uplifted”. mahAbhAratham says “*sarvEshAm Eva lOkAnAm …*” (SrIman nArAyaNa is father and mother for all beings); mahAbhAratham SrI vishNu sahasranAmam says “*avyaya:pithA:*” (the imperishable father); others will remain as mother and father and will leave after some time just as a sand-house gets destroyed; instead, emperumAn is the only one who will is the imperishable father who will protect us forever. rAvaNa drove out vibhishNa who gave him good advice as said in SrI rAmAyaNam yudhdha kANdam 16.15 “*thvAm thu dhik \[kulapAmsanam\]*” (I am abandoning you); perumAL (SrI rAma) said “I cannot be without his \[rAvaNa’s\] younger brother”. When sugrIva mahArAjar was tormented by his elder brother, perumAL helped him. When SrI prahlAdhAzhwAn’s father became his enemy, emperumAn came and helped him with great love. When jayantha (kAkAsura) was abandoned even by his own mother and father, perumAL who shot the brahmAsthram on him, became his refuge. SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrAcha …*“. “*sa:*” – Just as a person will drown in water \[which usually sustains everyone\], the sustainer himself became the tormentor by shooting the arrow on him. As previously explained in thiruvAimozhi 3.7.8 ,when dhraupadhi ignored her five righteous husbands who were helpless and thought about krishNa who was far away, he felt hurt thinking as in mahAbhAratham uththara parvam 47-22 “*krishNAmAm dhUravAsinam*” (While she is thinking about me in danger, I am unable to help her). When arjuna became sad saying “I cannot fulfil my desires”, krishNa said “Only if something can accomplished by you, can you feel sad for that? You place all your burdens on me and be confident that I will fulfil them; I will eliminate all your hurdles”. In this manner, AzhwAr set out to mercifully instruct those who are surrendered unto him, the principle which he has determined saying “emperumAn is the natural relative; you pursue him only”.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ गुणङ्कॊळ निऱैपुहऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३० - ०८</summary>
 
 कुणङ्गॊळ् निऱैबुगऴ् मऩ्ऩर्क्कॊडैक्कडऩ् पूण्डिरुन्दु,  
@@ -14,7 +13,7 @@ title = "०८ गुणङ्कॊळ निऱैपुहऴ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गुण-शालिनः पूर्ण-यशसो राजन्या औदार्य-स्वभाव-भूषा स्थित्वा, सौलभ्येन लोकं स्वाधीनं कुर्वन्तो ऽपि तत्र तच्-छून्याः । गुणवद्-भोगे ऽनुप्रविष्टा अपि भ्रष्टा भवन्ति च्युतिर् नास्ति, फण-शालि-भुजग-शयनस्य श्री-नाम-प्रवणा भवत ॥ ८ ॥
 </details>
@@ -34,7 +33,7 @@ of the lord who rests on the snake bed on the ocean:
 गुणवन्तरू, तुम्बिद कीर्तिवन्तरू आद राजरु कॊडुगैयन्नु तम्म कर्तव्यवागि माडिकॊण्डु शीलवन्तरागि लोकवन्नु आळुत्तिद्दरू, बहळ स्वारस्यवाद भोगवन्नु पडॆदिद्दरू मरणिसुत्तारॆ बिडुगडॆयिल्लदन्तॆ. हॆडॆगळन्नुळ्ळ हावन्नु हासुगॆयागि उळ्ळवन पवित्र हासुगॆयागि उळ्ळवन पवित्रनामवन्नु पठिसिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पूर्णाः कीर्त्या स्व-शुभ-[[गुणयोदारता|गुणोदारता]]-शील-भूपाः
 स्थित्वा हृद्याश् श्रित-जन-[[दशी|वशी]]-कारिणो ऽतत्-[[कृ. पाश्चेत्|कृपाश् चेत्]] ।
@@ -121,20 +120,20 @@ And wealth eternal do earn.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 राज्य-श्रियः स्थैर्याभावो लौकिकैः सह प्रीत्या वर्तनाभाव-प्रयुक्तः खलु, तैः सह प्रीति-पूर्वकं वर्तने सा  स्थिरा भवेत् ? इत्य् आकांक्षायाम्; तैः साकं प्रीति-पूर्वकं वर्तने ऽपि भगवद्-आश्रयणाकरणे सा नास्ति, तम् आश्रित्य प्राप्तापि सा स्व-स्वभावेन अस्थिरा, एवम् सति तम् एव प्रयोजनत्वेन आश्रयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 गुण-शालिन इत्यादि - गुणैर् युक्ताः - गुणाधिकाः । पूर्ण-यशसः - परिपूर्ण-गुणवत्ता-प्रथावन्तः । एवं भूतो ऽप्य् उपेक्ष्यते ऽप्राप्तश् चेत् । राजन्याः - अभिषिक्त-क्षत्रिय-पुत्राः । प्राप्तम् अपि न अनुसरन्ति लुब्धम्; औदार्य-स्वभाव-भूषाः, उदारम् अपि प्रतापिनं न अनुसरन्ति । सौलभ्येन - सौलभ्येन सर्वैर् मिलित्वा । लोकं स्वाधीनं कुर्वन्तो ऽपि - "रामो राज्यम् उपासित्वा" (संक्षेप रा॰ ८७) इत्य् उक्त-प्रकारेण स्वाधीनं कुर्वन्तः । तत्र तच्-छून्याः - तत्रार्थे तत्-प्रसादाभावे तादृश-राज्य-श्रीर् अपि दुर्लभा । गुणवद् इत्यादि - भगवत्-प्रसादेनैश्वर्यं प्राप्ताः । गुणवद्-भोगः - श्रीमान् भोगः - ऐश्वर्यम् । तादृशैश्वर्य-प्राप्ताव् अपि तस्य स्वभावेन भ्रष्टा भवन्ति । च्युतिर् नास्ति तस्मात् "न च पुनरावर्तते" (छां॰ १५.१) इत्य् उक्तं फलं प्राप्तव्यम् । केन इति चेत् - फण-शालीत्यादि - स्वस्पर्शेन विकसित-फणः श्रीमद्-अनन्त-सूरि-निरूपको यस्य तस्य श्री-नामस्व् अवगाहनं कुरुत । श्री-नामस्व् अवगाहमानान् श्रीमद्-अनन्त-सूरिम् इव न त्यजेत् । यद्वा, "एवंवित् पादेनाध्यारोहति" (कौषीतकी १.५) इत्य् उक्त-प्रकारेण विमर्दन-पूर्वकारोहण-योग्य-शयनीय-वत इत्य् अर्थः । फलाभिसन्धि-रहितं दान-धर्मम् अनुष्ठाय स्वामिनम् उद्देश्यम् अकृत्वा, फलाभिसन्धि-युक्तम् अनुष्ठाय स्वर्गादि-भोगानाम् आश्रयणे स्थैर्यं नास्तीति वा ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — राज्यलक्ष्मी में अस्थिरता की प्रतीति, लौकिक जनों के साथ अनुरक्त न होने के कारण ही है; उन के साथ प्रेमपूर्वक रहने पर तो वह स्थिर ही भासित होती है । इस पर श्रीसूरि कहते हैं कि - लौकिक जनों से प्रेमपूर्वक रहने पर भी, भगवत्समाश्रयण न करने पर वह दुर्लभ है और आश्रयण कर प्राप्त होने पर भी वह स्वभाव से चंचला है; ऐसी परिस्थिति में आप लोग श्रीप्रभु को ही अपने पुरुषार्थ रूप में स्वीकार कर उनका आश्रयण करो; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -203,5 +202,166 @@ And wealth eternal do earn.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Even kings of flawless fame will get dislodged from their seat of distinction, if they do not turn their minds towards God in grateful acknowledgement of His gifts. But those who laud the Lord’s glory and recite His holy names are bound to enjoy the perennial bliss of eternal service unto the Lord, even as Ādi-Śeṣa does. The Lord will also cling fast to such devotees even as He clings to Ādiśeṣa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – AzhwAr says “Without approaching emperumAn, one cannot get the enjoyments such as ruling an empire etc; even if one gets them by approaching emperumAn, such aspects will not remain permanent”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of bhagavAn, you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. When asked “rAjyaSrI (wealth of ruling over the kingdom) is temporary only when there is no harmony with the citizens; if there is harmony, would it not remain permanent?”, AzhwAr says “Even if there is harmony, without approaching emperumAn, one will not acquire such wealth; even if it was acquired by pursuing him, due to their \[worldly aspects\] nature, they will not remain forever; this being the case, approach him having himself as the goal”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+guNam – for qualities such as seelam (simplicity) etc  
+koL – being the abode  
+niRai – being complete (since everyone praises these qualities)  
+pugazh – famous  
+mannar – crowned princes  
+kodai – magnanimity (of making their wealth available for the welfare of all)  
+kadan – nature  
+pUNdu – assuming  
+irundhu – well established  
+iNangi – fitting well together  
+ulagu – world  
+udan Akkilum – even while protecting harmoniously  
+Angu – in matters relating to such aiSwarya (wealth/control)  
+avanai – sarvESvara  
+illAr – those who are not subservient to  
+maNam – freshness of daily celebrations  
+koNda – having  
+bOgaththu – joy of wealth  
+manniyum – though staying firm in this manner  
+mILvargaL – will become bankrupt;  
+mILvu illai – you will attain the goal from where there is no return;  
+paNam koL – with hoods which are expanded (due to coming in contact with him)  
+aravu – AdhiSEsha  
+aNaiyAn – one who is inclined to be united with his devotees, since he is having as bed  
+thirunAmam – divine names  
+padimin – recite/practice
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those kings who are the abode of qualities such as seelam (simplicity) etc, who are having complete fame, who are crowned princes, who are well established having assumed the nature of magnanimity (of making their wealth available for the welfare of all); even if they are fitting well together with the world and protecting harmoniously, those who are not subservient to sarvESvara in matters relating to such wealth, though staying firm in this manner having freshness of daily celebrations and joy of wealth, they will become bankrupt; if you recite/practice the divine names of one who is inclined to be united with his devotees, since he is having AdhiSEsha with expanded hoods as bed, you will attain the goal from where there is no return.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *guNam koL* … – Those who are having good qualities – in abundance; having complete fame; \[also explained as\] being famous for having good qualities.
+
+Even with such qualities, one will not be liked, if they are not apt –
+
+- mannar – crowned princes \[who are liked by their citizens\].
+
+Even such apt kings with good qualities will not be approached if they are misers.
+
+- *kodaik kadan pUNdu irundhu* – they are having natural magnanimity.
+
+Even in that case, if they consider themselves to be powerful, people will be afraid to approach them.
+
+- *iNangi* – being a sulabha (easily approachable) person, fitting well together with the citizens.
+- *ulagudan Akkilum* – even if they worked together with the world; working together as said in SamkshEpa rAmAyaNam “*rAmOrAjyam upAsithvA*” (SrI rAma ruled the kingdom, working with everyone in a harmonious manner).
+- *Angu avanai illAr* – If bhagavAn‘s mercy is not there in this matter, one will not get such rAjyaSrI (wealth of kingdom).
+- *maNam koNda* … – Such wealth is acquired by bhagavAn’s mercy.
+- *maNam koNda bOgam* – Ever-fresh wealth. Even if one acquires such wealth, due to its temporary nature, they will lose it.
+- *mILvillai* – This being the case, one can attain the goal which is explained in chAndhOgya upanishath as “*na cha punar AvarthathE*” (there is no return).
+
+How is that attained?
+
+- *paNam koL* … – Engage in reciting the divine names of emperumAn who is identified by thiruvananthAzhwAn (AdhiSEsha) who has expanded hoods due to coming in contact with him. It implies that those who are engaged in reciting his divine names will be treated by him as he treats AdhiSEsha. Alternative explanation – One who is having a bed which can handle very rough usage as said in “*EvamvidhpAdhEnanAdyhArOhathi*” (Those who know him, climb his bed by stepping on it).
+- *mILvillai* – \[Another explanation establishing “not just pleasures in this earth, even pleasures in heaven are temporary”\] Instead of performing virtuous actions without attachment in the result and having emperumAn as goal, if one performs actions with the expectation of enjoyment such as life in heaven etc., that is also not permanent \[even if acquired by emperumAn’s grace\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of bhagavAn, you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
+
+*guNam koL niRai pugazh mannar kodaik kadan pUNdirundhu*  
+*iNangi ulagudan Akkilum Angavanai illAr*  
+*maNam koNda bOgaththu manniyum mILvargaL mILvillai*  
+*paNam koL aravaNaiyAn thirunAmam padiminO*
+
+Those kings who are the abode of qualities such as seelam (simplicity) etc, who are having complete fame, who are crowned princes, who are well established having assumed the nature of magnanimity (of making their wealth available for the welfare of all); even if they are fitting well together with the world and protecting harmoniously, those who are not subservient to sarvESvara in matters relating to such wealth, though staying firm in this manner having freshness of daily celebrations and joy of wealth, they will become bankrupt; if you recite/practice the divine names of one who is inclined to be united with his devotees, since he is having AdhiSEsha with expanded hoods as bed, you will attain the goal from where there is no return.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आठवे पाशुरम में आऴ्वार् कहते हैं कि “चूँकि भगवान की कृपा के बिना ये अर्जित किए हुए राज्य लंबे समय तक टिकने वाले नहीं हैं, आप सभी अनंतशायी (शेषनाग की शय्या पर विराजमान भगवान श्रीमन् नारायण) के दिव्य नामों का संकीर्तन (जप) करें।”
+
+**आठवाँ पाशुरम –**
+
+*गुणम् कॊळ् निऱै पुगऴ् मन्नर् कॊडैक् कडन् पूण्डिरुन्दु  
+इणङ्गि उलगुडन् आक्किलुम् आङ्गवनै इल्लार्  
+मणम् कॊण्ड बोगत्तु मन्नियुम् मीळ्वर्गळ् मीळ्विल्लै  
+पणम् कॊळ् अरवणैयान् तिरुनामम् पडिमिनो।*
+
+वे राजा जो शील (सरलता) आदि श्रेष्ठ गुणों के निवास स्थान हैं, जो पूर्ण कीर्ति से संपन्न हैं, जो मुकुटधारी राजकुमार हैं, और जो उदारता के स्वभाव को अपनाकर (अपनी संपत्ति को सभी के कल्याण के लिए उपलब्ध कराकर) अच्छी तरह स्थापित हैं; भले ही वे संसार के साथ तालमेल बिठाकर बहुत ही सामंजस्यपूर्ण रूप से प्रजा का पालन कर रहे हों, किंतु यदि वे इस ऐश्वर्य के विषय में सर्वेश्वर (भगवान) के अधीन नहीं हैं, हालाँकि इस तरह से दैनिक उत्सवों की नयापन और धन-वैभव के सुख में दृढ़ता से टिके रहने पर भी, वे एक दिन पूरी तरह से दरिद्र (कंगाल) हो जाएँगे। इसके विपरीत, यदि आप फैले हुए फणों वाले आदिशेष की शय्या पर विराजमान और अपने भक्तों से मिलन के लिए सदैव आतुर रहने वाले भगवान के दिव्य नामों का संकीर्तन और अभ्यास करेंगे, तो आप उस परमपद (मोक्ष) को प्राप्त करेंगे जहाँ से फिर कभी (इस संसार में) लौटना नहीं पड़ता।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। पगवाऩुडैय अरुळ् इल्लादबोदु किडैक्कुम् राज्यमुम् निलैयऱ्ऱदागैयाले आदिसेषऩिल् सयऩित्तिरुप्पवऩ् तिरुनामङ्गळैच् चॊल्लुङ्गळ् ऎऩ्गिऱार्।
+
+*कुणम् कॊळ् निऱै पुगऴ् मऩ्ऩर् कॊडैक् कडऩ् पूण्डिरुन्दु*  
+*इणङ्गि उलगुडऩ् आक्किलुम् आङ्गवऩै इल्लार्*  
+*मणम् कॊण्ड पोगत्तु मऩ्ऩियुम् मीळ्वर्गळ् मीळ्विल्लै*  
+*पणम् कॊळ् अरवणैयाऩ् तिरुनामम् पडिमिऩो*
+
+सीलम् मुदलिय कुणङ्गळुक्कु इरुप्पिडमाय् पूर्णमाऩ पुगऴैयुडैयवराय् क्षत्रिय कुल पुत्रर्गळाय् वळ्ळल् तऩ्मैयै एऱिट्टुक्कॊण्डु निलैबॆऱ्ऱु निऩ्ऱु इरुन्दु उलगम् उडऩ्बडुम्बडि रक्षित्तुप् पोऩालुम् अन्द ऐच्वर्य विषयमाग सर्वेच्वरऩै अडिबणिन्दु निल्लादवर्गळ्, ऎप्पॊऴुदुम् पुदियदाग इरुक्कुम् ऐच्वर्य इऩ्बत्तिले इप्पडि निलैनिऩ्ऱार्गळागिलुम् अन्द ऐच्वर्यत्तै इऴप्पार्गळ्। विरिगिऱ पणङ्गळैयुडैय आदिसेषऩैप् पडुक्कैयाग कॊण्डुळ्ळ ऎम्बॆरुमाऩ् तिरुनामङ्गळै ऎप्पॊऴुदुम् सॊऩ्ऩाल् मीण्डुम् इव्वुलगुक्कु वरवेण्डाद मोक्षम् किडैक्कुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+८.पासुरम्- “नीवु पडॆदिरुव ई राज्यवु भगवंतन अनुग्रहविल्लदॆ शाश्वतवाददल्ल! अनंतसायिय ( आदिशेषन मेलॆ शयनिसुव ऎंपॆरुमान्) दैविक तिरुनामगळन्नु पठिसिरि” ऎंदु ई पासुरदल्लि आऴ्वार् हेळुत्तारॆ.
+
+गुणम् कॊळ् निरै पुगऴ् मन्नर् कॊडैक् कडन् पूंडिरुन्दु  
+इणङ्गि उलगुडन् आक्किलुम् आङ्गवनै इल्लार्  
+मणं कॊंड भोगत्तु मन्नियुम् मीळ्वर्गळ् मीळ्विल्लै  
+पणं कॊळ् अरवणैयाय् तिरुनामम् पडिमिनो॥
+
+शीलम्(सरळतॆ) इत्यादि ऒळ्ळॆय गुणगळन्नु हॊंदिरुव, प्रसिद्धराद, स्थिरवागि स्थापिसिरुव, हृदय वैशाल्य हॊंदिरुव( तम्म ऐश्वर्यदिंद ऎल्लरिगू लाभवन्नु नीडुव) जगत्तिगॆ जन्नागि तक्कंतिरुव, सामरस्यदिंद तम्म प्रजॆगळन्नु रक्षिसुव, किरीटवन्नु धरिसिरुवंतह राजनादवनु, प्रतिदिन संतोषदिंद तन्न ऐश्वर्यवन्नु आचरिसिकॊंडु, तनगॆ आ ऐश्वर्य, कीर्ति ऎल्लवन्नू कॊट्ट सर्वेश्वरनिगॆ सेवकनागिल्लदॆ,अधीननागिल्लदॆ कृतज्ञतॆ सल्लिसदिद्दरॆ, अवनु दिवाळितन अनुभविसुत्तानॆ. विस्तारवाद हॆडॆ हॊंदिरुव आदिशेषनन्नु सुप्पत्तिगॆयागि हॊंदिरुव, तन्न भक्तरॊंदिगॆ सदा कूडिरुलु आशिसुव ऎंपॆरुमानिन दैविक नामगळन्नु नीवु पठिसुत्तिद्दरॆ, पुनः ई लीला विभूतिगॆ बरुवुदन्नु तप्पिसुव गुरियन्नु पडॆयुत्तीरि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “गडिंचि संपादिंचिन ई राज्यालु भगवंतुनि कृप लेकुंडा ऎक्कुव कालं उंडवु काबट्टि, मीरु अनंतशायि यॊक्क दिव्य नामालनु पठिंचंडि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+गुणं कॊळ्‌ निऱै पुगळ्‌ मन्नर्‌ कॊडैक्कडन् पूंडिरुंदु  
+इणैंगि उलगुडन् आक्किलुं आंगवनै इल्लार्  
+मणं कॊंड बोगत्तु मन्नियुं मीळ्वर्गळ्‌ मीळ्विल्लै  
+पणं कॊॆळ्‌ अरवणैयान्  तिरुनामं पडिमिनो
+
+सीलं (सरळत) वंटि लक्षणालुन्न राजुलु, राज कुमारुलुगा पट्टाभिषेकं अयिनवारु, ख्याति गांचिनवारु, उदार स्वभावुलु (अंदरि संक्षेमं कोसं तम संपदनु खर्चुपॆट्टेवारु), सुस्वरमुगा शांतिप्रियुलु अनि ई प्रपंचंतो पेरु प्रख्यातुलु उन्न वारु  ऎवरैनाकानी, अष्ट ऐश्वर्याललो सुसंप्पन्नुडै उन्नप्पटिकी आ संपदकु संबंधिंचिन विषयाललो सर्वेश्वरुडिकि अधीनुडै लेनिवारु, दिवाळा तीसि आ ऐश्वर्यमु कोल्पोतारु; काबट्टि,  तन भक्तुलतो ऐक्यमै उंडटानिकि इष्टपडे वाडि दिव्य नामालनु मीरु पठिस्ते / आचरिस्ते, आ अनंत शेषुडु तन शय्यगा उन्नवाडु, मळ्ळी ई संसारानिकि तिरिगि रानि चोटकि मिम्मल्नि तीसुकुवॆळतारु.
+</details>
 </details>
 </details>

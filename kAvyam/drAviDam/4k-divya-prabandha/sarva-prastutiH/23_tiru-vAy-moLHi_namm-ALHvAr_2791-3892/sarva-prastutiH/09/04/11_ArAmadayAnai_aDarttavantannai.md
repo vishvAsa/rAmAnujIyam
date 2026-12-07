@@ -1,7 +1,6 @@
 +++
 title = "११ आरामदयानै अडर्त्तवन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१६ - ११</summary>
 
 आरामदयानै अडर्त्तवन्तन्नै  
@@ -14,7 +13,7 @@ title = "११ आरामदयानै अडर्त्तवन्तन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अविच्छिन्न-मदं गजं हिंसितवन्तम् पङ्क-पूर्ण-केदार-सुन्दर-कुरुकापुरी-शठकोपेन । शतश उक्ते [[एकस्मिन्सहस्र|एकस्मिन् सहस्रे]] एतद् दशकम्, [[प्रेमव|प्रेमवद्]] दद्याद् दिविषदां [[भोग्यप्राणस्यां|भोग्य-प्राणस्याम्]] ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will reach the god, the dear life of the gods in the sky.
 ऎन्दूकडिमॆयागदे सदामददिन्दले इरुत्तिद्द कुवलयापीडवॆम्ब आनॆय मदवडगिसि द, कृष्णनन्नुकुरितु, कॆसरुतुम्बिद फलवत्ताद हॊलगद्दॆगळन्नुळ्ळ सुन्दरवाद कुरुहूरिन शटगो पनु नूरुनूरु पद्यगळागि हाडिद साविरपद्यगळल्लि ई हत्तु पद्यगळन्नु भक्तयिन्द पठिसुववरिगॆ देवतॆगळ आत्मस्वरूपक्कॆमुख्यनाद (अवरिगू अन्तर्यमियाद) स्वामियु तन्न कुरिताद ज्ञान वन्नु, भक्तियन्नू अल्लदे तन्नन्ने कॊडुवनु ऎम्बुदे ई हत्तु पद्यगळ फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 लक्ष्मी-वक्षस्क-भावात् स्व-जन-सुलभता-पर्वतोद्धारणाद्यैर्
@@ -103,19 +102,19 @@ The chief of the Celestials, unto them very sweet.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकं स्व-भोग्यतया नित्यसूरीणां हृदयं पीडयेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 अविच्छिन्न-मदं गजं हिंसितवन्तम् - सर्वदा विच्छेदं विना वर्तमानेन मदेन युक्तं कुवलयापीडं निरस्तवन्तम् । तं यथा निरस्तवांस् तथा मम विरोधीनि [[निर्वार्तितवन्तम्|निवर्तितवन्तम्]] । पङ्क-पूर्ण-केदार – कुवलयापीडः किम् ? श्री-नगर्यां केदाराणां कर्षणारोपण-प्रतिबन्धकः स्थितः । शतश उक्त [[एकस्मिन्सहसे|एकस्मिन् सहस्रे]] - भागशो भागशो ददाना इव, शतशः शतशः उक्तवान् । भारत-रामायणादिषु काण्ड-पर्वादि-भेदवत् ; धारणं कुर्वाणानां सौलभ्यार्थं कृतवान् इति । इदं दशकं नित्यसूरीणां हृदयं सव्रणं कुर्याद् इत्य् अर्थः । नित्यसूरीणाम् अनुरूपं सर्वेश्वरं दद्याद् इत्य् अर्थो वा ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 
@@ -128,7 +127,7 @@ The chief of the Celestials, unto them very sweet.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, यह दशक अपनी भोग्यता से नित्यसूरियों के भी हृदय को विद्ध कर देगा, यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -205,5 +204,74 @@ The chief of the Celestials, unto them very sweet.
 \(iii\) The fields of Kurukūr provide its inhabitants with copious food while the Āḻvār, the great ṛavant of the place, feeds sumptuously, the ‘Mumukṣus’, the seekers of salvation, all over.
 
 \(iv\) Even as every decad brings into focus a central topic or theme, every Centum stresses a particular aspect of God-head. See aphorism 215 of ‘Ācārya Hṛdayam’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “This decad will cause pain in the hearts of nithyasUris, due to its enjoyability”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ARA – uncontrollable forever  
+madham – intoxicated  
+yAnai – the elephant named kuvalayApIdam  
+adarththavan thannai – on krishNa who annihilated  
+sERu – mud  
+Ar – abundance  
+vayal – having fields  
+then – beautiful  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – AzhwAr  
+nURE – in hundreds  
+sonna Or AyiraththuL ippaththum – this decad among the thousand pAsurams  
+vAnavar tham – for the nithyasUris  
+in – dear  
+uyirkku – reaching the heart  
+ERE tharum – will climb.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad which is one among the thousand pAsurams which are composed in \[collections of\] hundreds by AzhwAr, who is the controller of AzhwArthirunagari which is having fields with abundant mud, on krishNa who annihilated the elephant, kuvalayApIdam which was uncontrollably intoxicated, will reach the dear heart of nithyasUris and climb there. Also explained as, this decad will grant sarvESvaran who is the lord of the dear heart of nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ARA madha yAnai adarththavan thannai …* – One who annihilated kuvalayApIdam which was uncontrollably intoxicated forever. One who eliminated my hurdles just as he annihilated it.
+- *sEr Ar vayal* – That kuvalayApIdam was working in the fields here \[making it to remain muddy\]!
+- *nURE sonna Or Ayiram …* – Just as gifts are given in separate packages, AzhwAr sang these pAsurams in hundreds. Just as we see kANdam, parvam etc in mahAbhAratham, SrI rAmAyaNam etc, AzhwAr composed this prabandham in hundreds to facilitate easy memorising/understanding for the readers. This decad will cause pain in the hearts of nithyasUris \[This is to say that their hearts will be captured by this decad – as being captured is painful in worldly aspects, similar narration is done by AzhwAr\]; alternative explanation – this will bestow the lord of nithyasUris.
+</details>
 </details>
 </details>

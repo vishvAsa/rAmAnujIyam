@@ -1,7 +1,6 @@
 +++
 title = "०९ शेर्वन् शॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८३ - ०९</summary>
 
 शेर्वन् शॆन्रु ऎन्नुडैत्तोळिमीर्गाळ्\! अन्नैयर्गाळ्\!ऎन्नैत्तेऱ्ऱवेण्डा  
@@ -14,7 +13,7 @@ title = "०९ शेर्वन् शॆन्रु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रविशामि गत्वा मम सख्यो मातरो ममाश्वासनं मा कुरुत, युष्माभिर् उच्यमानं किम् अस्या मनः-पूर्तिश् च ममात्र नास्ति । नील-वर्णो नील-समुद्र-भूमिं भुक्तवान् कृष्ण उपकारक आगत्य वैलक्षण्येनोपविष्टो यत्र, अनडुत्-समृद्धिमत्-सुन्दर-केदार-जल-प्रदेशवति [[सुन्दरतिरुप्पेरंस्थले|सुन्दर-तिरुप्पेरै-स्थले]] महा-नगरे ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ filled with flourishing paddy fields plowed by farmers.”
 पट्टणक्के.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गत्वा प्राप्स्यामि सख्यो ! मम स-गुरु-जना ! मां तु माश्वासयेत
 युष्माभिर् वाच्यम् अत्रास्त्य् अपि किम् इह न मे स्त्रीत्व-पूर्तिर् मनश् च ।
@@ -92,13 +91,13 @@ Who the Sea-bound worlds did gulp.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 युष्माकम् इतः परं मां प्रत्याश्वासनस्य प्रयोजनं नास्ति, सुन्दर-तिरुप्पेरै-स्थले गत्वा प्रविशेयम् इति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 प्रविशामि गत्वा - तवावसादेन [[कानिचिदसि|कानिचिद् असि]] चेत् तद्-अवसान-पर्यन्तं स्यात् किम् ? अवश्यं तत्र प्रवेशं न जहामीत्य् आह । मम सख्य इत्यादि - मह्यं भूत्वा स्थिता, मां स्वाभ्यो ऽनुसन्धाय स्थिताश् च किम् अपि न वदत । सखीनां मातृणां तारतम्यं नास्ति अस्या आश्वासनाभावाय । अज्ञा वा व्यवसितान् अप्य् उपदेशेन निवर्तयितुं विचारयेयुः । विषयाधीन-तया आगतं साधने किञ्चिल्-लेखनं कुर्वन्त्यो वा मम वार्तां वदेयुः । इयं स्वां विस्मृत्य,
 
@@ -110,7 +109,7 @@ Who the Sea-bound worlds did gulp.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे माताओं ! अब आप लोगों के द्वारा मुझे आश्वासन देने से कोई लाभ नहीं है; सुन्दर तिरुप्पेरै दिव्यदेश में जाकर अवश्य प्रवेश करूँगी; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,109 @@ Who the Sea-bound worlds did gulp.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī insists upon going to Tiruppēreyil, as the mates and elders counselled her patience and infused in her hopes of an early return of her Beloved Lord. The Nāyakī is, however, in no mood to listen to such hollow inducements. As a matter of fact, stripped of her mind, which has preceded her in its flight to the Lord, she can hardly be receptive to all that they say. At any rate, she did not have that type of mind, that would respond to their advice. Further, she stands enthralled by the exquisite charm of the blue-hued Lord, the great Redeemer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki says “You cannot console me; I will go and enter thenthiruppEreyil”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennudai – while sharing my grief, setting out to advice me  
+thOzhimIrgAL – friends!  
+annaiyargAL – oh mothers (who always advice me)!  
+ennai – me  
+thERRa vENdA – need not console me;  
+idhaRku – for this state
+
+(to console me)  
+nIngaL – you  
+en – what words  
+uraikkinRadhu – can you speak?  
+nenjum – heart (which will remain pacified)  
+niRaivum – completeness  
+enakku – for me  
+ingu illai – not present;
+
+(as they have gone there, the pacification also has gone there; hence, to steal my heart and obedience)  
+kAr – dark  
+vaNNam – form  
+kArk kadal – consumed by deluge  
+gyAlam – world  
+uNda – his quality of protecting in danger, of consuming  
+pirAn – who has the obedience of being the benefactor for his followers  
+kaNNan – krishNa  
+vandhu – arrived  
+vIRRirundha – having as residence  
+Er – plough’s  
+vaLam – having abundance  
+oN – beautiful  
+kazhani – fields  
+pazhanam – having water bodies  
+thenthiruppEreyil – thenthiruppEreyil  
+mA nagar – big city  
+senRu sErvan – will reach
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friends who are setting out to advice me while sharing my grief! Oh mothers! You need not console me; what can you speak for this state? My heart and completeness are not present; krishNa, who is having dark form and who has the quality of protecting the world from being consumed by deluge, by consuming it, arrived at thenthiruppEreyil and having it as residence; I will reach this big city which is having abundance of ploughs, beautiful fields and water bodies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sErvan senRu* – They say “though you are speaking in anguish, is this practically possible?” she says “I will certainly reach there”.
+- *ennudaith thOzhimIrgAL …* – Those who exist for me \[friends\] and those who think I exist for them \[mothers\] need not say anything. To be unable to console her, there is no difference between friends and mothers. Can ignorant persons instruct wise person and save them? Can those who consider my love towards him which is due to his nature, to be a means, advice me? She is forgetting herself and speaking with her focus on him; they are forgetting him, and focussing on themselves, trying to withdraw her.
+- *nIrgaL uraikkinRadhen idhaRku* – Can those who are confused \[friends and mothers\], console the one who is clear \[parAnguSa nAyaki, who is clear on her goal\]? What is your state? And what is my state? How can you who consider my leaving as a fault/blame, advice me who is determined to go to him?
+- *idhaRku* – For my state.
+
+They say “Still, is this how one who has a heart and obedience will speak? Should you not listen to advice and follow us?” She says,
+
+- *nenjum niRaivum enakku ingu illai* – If you want to say that, you go there and say that. My heart and obedience have reached him. niRaivu – obedience. nenju – the container of that.
+- *kAr vaNNan …* – Is his form such that my heart and obedience will be under my disposal?
+- *kAr vaNNan* –  One who has a beautiful form which makes me disregard the words of mothers and friends.
+
+When asked “Does he only have physical beauty?” She says,
+
+- *kArk kadal gyAlam uNda* – The saviour for the suffering ones.
+
+When asked “would he just protect during dire situations and leave subsequently?” She says,
+
+- *kaNNA pirAn* – The benefactor who places himself at the disposal of others.
+- *vandhu vIRRirundha* – Being present there manifesting all his opulence.
+- *Er …* – I will reach the great city of thenthiruppEreyil which is having abundance of ploughs \[implying fertile lands\], beautiful fields and water bodies. I will neither withdraw myself seeing the hurdles you place nor will I remain on the way \[looking at the beauty\]. Don’t console me.
+</details>
 </details>
 </details>

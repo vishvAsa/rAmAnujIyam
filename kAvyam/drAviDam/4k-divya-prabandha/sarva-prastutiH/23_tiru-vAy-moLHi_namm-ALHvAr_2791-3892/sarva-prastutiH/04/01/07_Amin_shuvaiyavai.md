@@ -1,7 +1,6 @@
 +++
 title = "०७ आमिन् शुवैयवै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२९ - ०७</summary>
 
 आमिऩ् सुवैयवै आऱॊडडिसिलुण् डार्न्दबिऩ्,  
@@ -14,7 +13,7 @@ title = "०७ आमिन् शुवैयवै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनुरूप-मधुर-रसैः षड्भिर् अन्नं भुक्त्वा तृप्त्य्-अनन्तरम्, परिशुद्ध-मृद्व्-आलापासु मुग्धाङ्गनासु प्रार्थयमानासु पुनर् अपि भुक्तवन्तः । प्रयच्छत ममैकं कवलम् इति स्खलन्ति तस्मात्, अनुभवत तुलसी-युक्त-किरीटादि-सुन्दर-ज्योतिषो गुणान् ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ whose head is adorned with a thulasi garland:
 वास्तववागि बहळ रुचिकरवाद आरु रसगळिन्द कूडिद अन्नवन्नुण्डु तृप्तिपडॆद बळिकलू, परिशुद्धवाद मत्तुमृदुवागि मातनाडुव स्त्रीयरु बेडिकॊळ्ललु, आमेलू, ननगॆ ऒन्दु तुत्तुकॊडि ऎन्नुत्ता दुडुकुत्तारॆ. आद्दरिन्द तुलसियहारवन्नु किरीटवागि धरिसिरुव ऎल्लक्कू आदिकारणनाद, परमसुन्दरवाद ज्योतिस्वरूपिय कल्याणगुणगळन्ने उण्डु अनुभविसि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 1. [[‘azy' gfa qara 2ą|??]] ॥
 
@@ -128,13 +127,13 @@ Of the Lord resplendent with tuḷaci garland on His crown.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 ऐश्वर्यस्य भवद्-उक्त-दोषाणां सत्त्वे ऽपि, अन्न-पानादिकस्य धारकत्व-भोग्यत्वाकारौ स्तः ? इत्य् आकांक्षायाम्; तस्य अपि स्थैर्यं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 अनुरूप-मधुर-रसैः इति — सम्यग् भोग्य-भूत-रसैः । तैः । षड्भिः "षड्रसः" इति प्रसिद्धेः सह । अन्नम् भुक्त्वा — पूर्वम् भिक्षाम् कृत्वा भुञ्जानः प्रस्थ-तण्डुल-लाभेन जीवने लब्धे, एकाम् दासीम् सम्पाद्य ग्रामणी-व्यपदेशम् प्राप्य "ओदनम् अभ्यवहरति" इत्य् अभिधीयेत । तृप्त्यनन्तरम् — लब्धेन सर्वेण उदरम् प्रपूर्य, रुधिर-पानम् कृत्वा स्वतो विमुक्त-मुख-जलूकवद् आध्मातोदरो गतागताक्षमो लुण्ठेत्; तदानीम् अस्मिन् स्नेहवत्यः काश्चन वामा आगत्य "देहो ऽयम् तुषवत् कृशो जातः, अनेन अस्मान् कथम् रक्ष्य-वर्गात् रक्षिष्यसि" इति वदेयुः; तच् छ्रुत्वा, "पूर्वम् अहम् न भुक्तवान् किम् ?" इति भ्रान्तो भवेत्; प्राग् एतासाम् अपेक्षायाम् भोजनम् न अनुमन्येत, पश्चात् एकम् महान्तम् पिण्डम् समूह्य उद्धृत्य, "इदम् मत्-कबलम्" इति वदेयुः, पश्चात् अभुक्त्वा स्थातुम् न शक्नुयात्; तद्-आलाप-भोग्यतया विद्धः पुनर् अप्य् अद्यात् । एता एवम्-अवस्थायाम् अन्यः कश्चन आक्रमेत, तम् अपि पूर्वतनम् इव प्रार्थनया भोजयेयुः एताः तत्र । अनिर्वाह्य-स्वोदरो[^1_7_1] गत्वा "युष्माभिः सर्वाभिर् ममैकः पिण्डो देयः" इति वदेत् । मम — पूर्वम् समीचीनम् पश्यति चेत् स्व-मुखे न प्रक्षिपेत् एतद्-अर्थम् कुर्यात् सः, इदानीम् स्वस्य अनिर्वाहात् "मम" इति वदति हि । तत्-कालीन-प्रीत्य्-अर्थम् ताः मुखम् न पश्येयुः । स्खलन्ति — पुनश् च स्खलन्तः सञ्चरेयुः । तस्मात् — जीवनास्थैर्यस्य एतादृशत्वात् सर्वैश्वर्य-सूचक-श्रीतुलसी-मालाम् श्रीकिरीटे दधतः, जगद्-कारण-भूतस्य, निरवधिक-तेजो-रूप-विग्रहस्य सतो गुणान् अनुभवत । आदि-सुन्दर-ज्योतिषो गुणान् अनुभवत — स्वरूप-गतान् विग्रह-गतान् कल्याण-गुणान् एकीकृत्य अनुभवत; "अहम् अन्नादः" "सो ऽश्नुते" इति । "निरवधिकम् अन्नम् भुङ्क्ष्व" (पेरिय॰ तिरुवं ७८) इति च उक्त-प्रकारेण अनुभवत ॥ ८ ॥
 
@@ -143,7 +142,7 @@ Of the Lord resplendent with tuḷaci garland on His crown.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ऐश्वर्य में आप के कहे हुए दोष रहने पर भी खाद्य और पेयादि पदार्थों में धार- कत्व और भोग्यत्व आकार है ही ? इस जिज्ञासा पर श्रीसूरि कहते हैं—उस में भी स्थिरता नहीं
 यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
@@ -213,5 +212,158 @@ Of the Lord resplendent with tuḷaci garland on His crown.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is yet another stanza wherein the Āḻvār brings out, in sharp contrast, the fleeting and the firm, the ephemeral and the eternal. The pompous participants in the pleasures of the world put up a poor show when their wealth is gone and health is lost, naturally forsaken by the sycophants who once paraded in their courts and pampered them. Recounting the great glory of the Lord and His auspicious traits, one can, however, enjoy the eternal bliss, with no ups and downs like its earthly counterpart, the mundane happiness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr explains the temporary nature of food, drinks and similar pleasures.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction. Thus, meditate upon the qualities of emperumAn who is the cause of all and who is greater than all.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. When asked “Though wealth has the defects which you highlight, food, drinks etc have the quality of being dhAraka (that which sustains), bhOgya (that which gives pleasure)”, AzhwAr replies “even they are not permanent”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Am – Matching the nature  
+in – pleasing  
+avai – world renowned  
+ARu suvaiyOdu – having six types of tastes (madhura (sweet), amla (sour), lavaNa (salty), katu (pungent), kashAya (astringent), thiktha (bitter))  
+adisil – (distinguished) food  
+uNdu – ate  
+Arndha pin – after feeling full \[filled with such food\]  
+thU – pure (due to affectionate attitude)  
+men – soft (audible)  
+mozhi – having speech  
+madavAr – (humble) damsels  
+irakka – due to their desire
+
+(unable to refuse)  
+pinnum – again  
+thuRRuvAr – will eat, with difficulty
+
+(after losing such wealth, they will go to the places of those damsels and tell them – you too,)  
+emakku – for us  
+oru thuRRu – a handful of food  
+Imin – give  
+enRu – asking so  
+idaRuvar – (even if they don’t get that, at every house) knock around;  
+Adhalil – thus  
+thuzhAy – decorated by thiruththuzhAy (thuLasi)  
+mudi – the infinitely enjoyable lord, due to having the divine crown  
+Adhi – being the cause of all  
+am – beautiful  
+sOdhi – one who has radiant divine form, sarvESvaran’s  
+guNangaL – qualities  
+kOmin – enjoy together
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+\[The rich folks\] after eating (distinguished) food which is matching the nature \[of oneself\], pleasing, world renowned and having six types of tastes, and feeling full, they will again eat with difficulty, unable to refuse the desire of pure (due to the affectionate attitude) and soft-spoken, damsels; after losing such wealth, they will go to the places of those damsels asking “you too give us a handful of food” and knock around (their entrances); thus, together you enjoy the qualities of beautiful sarvESvaran who has radiant divine form, who is infinitely enjoyable lord due to having the divine crown which is decorated by thiruththuzhAy (thuLasi) and who is the cause of all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Amin suvai* – Apt and good taste.
+- *avai AROdu* – the well-known shat-rasam (six types of tastes)
+- *adisil uNdu* – the one who begged for food previously, once he got some money, will appoint a maid-servant, call himself “mudhaliyAr” (Honourable person, landlord) and will use the term “*adisil uNdAr*” (ate food) \[Usually, food/rice is mentioned as sORu in thamizh in colloquial language, but elegant way of saying is “adisil”\].
+- *Arndha pin …* – filling the stomach with whatever is available, remained like a leech which can neither leave nor stay attached, after sucking the blood; at that time some of his damsel friends would come and tell him “you look very weak; how are you going to protect us if you are like this?”; he will then wonder “have I not eaten before?”. First when they tell, he will refuse; but then, they will take a handful of food and feed him lovingly. He will not refuse at that time; being captivated by their sweet-talks he will eat again.
+- *Imin* … – In the same manner, some one else will own these damsels. They will feed such \[new\] person in the same way; at that time, he will go there and ask them to give at least a handful of food.
+- *emakku* – The same person who would offer anything good to them instead of eating/using himself, out of helpless situation, is saying “for me”. But these damsels will not even look at him, to keep the new person satisfied.
+- *idaRuvar* – They will again go around, knocking.
+- *Adhalin* – Thus, this being the truth of life.
+- *kOmin* … – Enjoy the auspicious qualities of bhagavAn who has thiruththuzhAy (thuLasi) garland which signifies him as the owner of all wealth, who is the cause of entire creation, who is having infinitely radiant form.
+- *Adhi am sOdhi guNangaLaik kOmin* – Enjoy the qualities of his svarUpam (true nature) and vigraham (form) together. Enjoy them as said in chAndhOgya upanishath “*aham annAdha:*” (bhagavAn is the food and I am the enjoyer), thaiththirIya upanishath “*sOSnuthE …*” (jIvAthmA enjoys all the auspicious qualities of bhagavAn, along with him) and in periya thiruvanthAdhi 78 “*OvAdha UNAga uN*” (enjoy as eternal bliss).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr explains the temporary nature of food, beverages and similar pleasures.
+
+*Amin suvai avai AROdu adisil uNdArndha pin*  
+*thU men mozhi madavAr irakkap pinnum thuRRuvAr*  
+*Imin emakkoru thuRRenRu idaRuvar Adhalin*  
+*kOmin thuzhAy mudi Adhi am sOdhi guNangaLE*
+
+\[The rich folks\] after eating (distinguished) food which is matching the nature \[of oneself\], pleasing, world renowned and having six types of tastes, and feeling full, will again eat with difficulty, unable to refuse the desire of pure (due to the affectionate attitude) and soft-spoken, damsels; after losing such wealth, they will go to the places of those damsels asking “you too give us a handful of food” and knock around (their entrances); thus, together you enjoy the qualities of beautiful sarvESvaran who has radiant divine form, who is infinitely enjoyable lord due to having the divine crown which is decorated by thiruththuzhAy (thuLasi) and who is the cause of all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवे पाशुरम में आऴ्वार् भोजन, पेय पदार्थों और इसी प्रकार के अन्य (सांसारिक) सुखों की क्षणभंगुर (अस्थायी) प्रकृति के बारे में बताते हैं।
+
+**सातवाँ पाशुरम –**
+
+*आमिन् सुवै अवै आऱोडु अडिसिल् उण्डार्न्द पिन्  
+तू मॆन् मॊऴि मडवार् इरक्कप् पिन्नुम् तुट्रुवार्   
+ईमिन् ऎमक्कॊरु तुट्रॆन्ऱु इडऱुवर् आदलिन्  
+कोमिन् तुऴाय्  मुडि आदि अम् चोदि गुणङ्गळे।*
+
+वे \[धनी लोग\] जो अपनी रुचि के अनुकूल, अत्यंत स्वादिष्ट, जगप्रसिद्ध और छः प्रकार के रसों (षडरस) से युक्त उत्तम भोजन को पेट भरकर खाने के पश्चात भी, उन शुद्ध (स्नेही दृष्टिकोण के कारण) और मृदुभाषी युवतियों की इच्छा को अस्वीकार करने में असमर्थ, पुन: बड़ी कठिनाई से खाते थे; वही लोग बाद में अपना सारा धन खो देने पर, उन्हीं स्त्रियों के द्वारों पर जाकर गिड़गिड़ाएँगे कि “हमें भी एक मुट्ठी भोजन दे दो” और उनके दरवाजों पर ठोकरे खाकर, भोजन न मिलने पर इधर-उधर भटकते हैं। इसलिए, आप सभी मिलकर, तुलसी (तिरुत्तुऴाय) से सजे दिव्य मुकुट को धारण करने वाले, असीम आनंद के सागर और संपूर्ण सृष्टि के आदि-कारण, अनंत आनंददायक दिव्य स्वरूप वाले सुंदर सर्वेश्वर (भगवान) के कल्याणकारी गुणों का आनंद लें ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। उडम्बै वळर्क्कुम् उणवु मुदलिय इऩ्बमुम् निरन्दरमऱ्ऱदु आगैयाल् ऎल्लारुक्कुम् कारणमाऩ सर्वेच्वरऩ् कुणङ्गळै निऩैयुङ्गळ् ऎऩ्गिऱार्।
+
+*आमिऩ् सुवै अवै आऱोडडिसिल् उण्डार्न्द पिऩ्*  
+*तू मॆऩ् मॊऴि मडवार् इरक्कप् पिऩ्ऩुम् तुऱ्ऱुवार्*  
+*ईमिऩ् ऎमक्कॊरु तुऱ्ऱॆऩ्ऱु इडऱुवर् आदलिऩ्*  
+*कोमिऩ् तुऴाय् मुडि आदि अम् सोदि कुणङ्गळे*
+
+प्रक्रुदिक्कुच् चेर्न्ददाय् विरुम्बत्तक्कदाय् उलग प्रसित्तमाऩ आऱु रसङ्गळोडु कूडिऩ उयर्न्ददाऩ अऩ्ऩत्तै उण्डु त्रुप्तियडैन्दबिऩ्, सुत्तमाय् मॆऩ्मैयाऩ पेच्चैयुडैय स्त्रीगळ् केट्पदाल् मीण्डुम् मुयऩ्ऱु उण्णुबवर्गळ्, अन्दच् चॆल्वम् अऴिन्द पिऱगु, अन्द स्त्रीगळिडमे सॆऩ्ऱु ऎङ्गळुक्कु ऒरु पिडि अऩ्ऩम् इडवेणुम् ऎऩ्ऱु केट्टु अदु किडैक्काददाल् आङ्गाङ्गे तिरिवार्गळ्। आदलाल् तिरुत्तुऴायाले अलङ्गरिक्कप्पट्ट किरीडत्तैयुडैय ऎल्लारुक्कुम् कारणमाऩ, अऴगिय ऒळिबडैत्त तिरुमेऩियैयुडैय सर्वेच्वरऩिऩ् कुणङ्गळै, अवऩै अडैन्दु अऩुबवियुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+७.पासुरम्-ई पासुरदल्लि आऴ्वार् आहार, पानिೕयगळु मुंताद भोगगळ तात्कालिक स्वभाववन्नु विवरिसुत्तारॆ.
+
+आमिन् सुवै अवै आरोडु अडिसिल् उण्डार्नद पिन्  
+तू मॆन् मोऴि मडवार् इरक्कप् पिन्नुम् तुट्ट्रुवार्  
+ईमिन् ऎनक्कॊरु तुट्ट्रॆन्रु इडरुवर् आदलिन्  
+कोमिन् तुऴाय् मुडि आदि अम् सोदि गुणङ्गळे॥
+
+श्रीमंतरु तमगॆ तक्कंतह विशिष्टवाद, इष्टवाद आहारवन्नु हॊट्टॆ तुंबा तिन्नुत्तारॆ. जगत्तिनल्लि हॆसरुवासिगळागिरुत्तारॆ. आवरु आरु तरह रुचि पडॆदिरुववरागिरुत्तारॆ. आदरू, शुद्धवाद, मृदुवाद युवतियर बयकॆयन्नु निराकरिसदॆ पुनः तिन्नुत्तारॆ. तम्म ऐश्वर्यवन्नु कळॆदुकॊंड मेलॆ, अदे युवतियर बागिलन्नु तट्टि आहारवन्नु बेडुत्तारॆ आदुदरिंद, तुळसियिंद अलंकरिसिरुव दैविक किरीटवन्नु धरिसिकॊंडिरुवुदरिंद ऎल्लॆ इल्लद आनंदवन्नु नमगॆ कॊडुवंतह, प्रकाशवाद दैविक रूपवन्नु हॊंदिरुव, ऎल्लादक्कू कारणवागिरुव सर्वेश्वरन सुंदरवाद दैविक कल्याण गुणगळन्नु संतोषदिंद अनुभविसिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** आहार पानीयालु मॊदलैन भोगालु तात्कालिकमैनवनि आळ्वारु विवरिस्तुन्नारु.
+
+आमिन् शुवैयवै आऱोडु अडिशिल्‌ उंडार्‌ंद पिन्  
+तू मॆन् मॊळि मडवार्‌ इरक्क पिन्नुं तुऱ्ऱुवार्‌  
+ईमिन् ऎमक्कॊरु तुऱ्ऱॆन्ऱु इडऱुवर्‌ आदलिन्  
+कोमिन् तुळाय्‌ मुडि आदियंशोदि गुणंगळे
+
+धनवंतुलु तम स्वभावानिकि सरितूगे रुचिकरमैन, प्रपंच प्रख्यातिगांचिन आरु रकाल रुचुलु उन्न आहारान्नि तिन्न तरुवात, आनंदंगा तृप्तिपडिन तरुवात कूडा, वड्डिंचे युवतुलनु, मॊहमाटंतो कादनलेक, अति कष्टंतो वॆळ्ळि मळ्ळी आरगिस्तारु; कानी तम संपदनु कोल्पोयिन तरुवात, वारु “माकु भोजनमु पॆट्टंडि” अनि अडुगुतू आ युवतुल दग्गरके वॆळ्लि वाळ्ळ द्वारालनु तट्टुतारु; अंदुकनि, दिव्य तेजोमय स्वरूपुडु, अति सुंदरुडैन सर्वेश्वरुनि गुणालनु आनंदिंचंडि, तिरु तुलसितो अलंकरिंचबडिन किरीटान्नि धरिंचिन आ स्वामि अनंतमैन आनंदान्नि कलिगिंचेवाडु, सर्वकारकुडु कूडा.
+</details>
 </details>
 </details>

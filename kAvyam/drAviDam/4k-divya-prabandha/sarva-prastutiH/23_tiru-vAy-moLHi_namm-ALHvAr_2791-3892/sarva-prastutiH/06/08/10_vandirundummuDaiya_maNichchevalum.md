@@ -1,7 +1,6 @@
 +++
 title = "१० वन्दिरुन्दुम्मुडैय मणिच्चेवलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२९ - १०</summary>
 
 वन्दिरुन् दुम्मुडैय  
@@ -18,7 +17,7 @@ title = "१० वन्दिरुन्दुम्मुडैय मणि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आगत्योपविश्य युष्माकं मणि-पुरुषस् त्वं च सर्वे, अन्तरं किंचिद् अपि विना पुष्पोपरि [[संचरत्यो|संचरन्त्यो]] हंस्यः। मच्छ्री-वक्षसं माम् एवम्-प्रकारेयम् पश्येति, मन्त्रयित्वैकं ज्ञापयित्वा [[वदतं|वदत]] प्रतिवचांसि ॥ १० ॥
 </details>
@@ -39,7 +38,7 @@ and then come back in the morning and tell me his answer:”
 सामान्यवागि ऎदुरल्लि निम्म सुन्दरवाद हॆण्णुहक्किगळू नीवू ऎल्लवू स्वल्पवू अन्तरविल्लदन्तॆ ऒट्टॊट्टागि हूगळ मेलॆ आडुत्तिरुव हंसपक्षिगळे, नन्न स्वामियाद लक्ष्मीवल्लभनिगॆ नन्नन्नु कुरितु ’इवळु ई बगॆयवळु काणिरि’ ऎन्दु \(एकान्त\) मन्दिरदल्लि स्वल्प तिळियपडिसि, अवन प्रत्युत्तरवन्नु ननगॆ हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अप्य् अन्ये भवदीय-भव्य-दयिता यूयं समेत्य स्थिता
 विच्छेदं [[त|तु]] विना विहार-रसिका ! हंस्यस् सदाऽब्जोपरि ।
@@ -106,13 +105,13 @@ The Swans are instructed by the Nāyakī, to disclose her critical condition to 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 कानिचिद् [[कानिचिद्वंसमिथुनानि|धंस-मिथुनानि]] दृष्ट्वा स्वामिन्याः स्वस्य चैकान्तावस्थायां मद्-दशां विज्ञाप्य प्रत्युत्तरम् आगत्य वदतेत्याह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 आगत्योपविश्य - कीदृशम् इदम् आपत्-सखत्वम्? युष्माकं सौहार्दस्य कीदृशो ऽयं प्रकारः? बाल-स्वामि-द्वारौष्ण्यं प्रकाश्याह्वानं न कर्तव्यम्[^8_10_1] । आगत्योपविश्य - महाराजस्य दुःखं स्वामी पृच्छन् गत्वा यथा न्यवर्तयत् तथा। मद्-आर्तस् सर्वस्यास् सम-भागिन्यः स्थित्वा। युष्माकं मणि-पुरुषस् त्वं च सः - परमपदे स्त्री-पुरुष-रूपेण स्थितिर् अपि यथा दास्यस्योपयुक्ता भवति, तथाऽनयोर् अयम् भेदो ऽपि स्वस्याः कार्यस्योपयुक्त इति जानाति। मणि-पुरुषः - अयम् अप्य् एकः पुमान्। स्वस्याः मणि-पुरुषः, दूरे स्थित्वाऽस्याः शरीरं पाण्डुरं कृत्वा स्वयम् अनन्यथा-भूत-लक्ष्मा किल तिष्ठति। सर्वे - "स-पुत्र-पौत्रः स-गणः"[^8_10_2] इतिवत्। भार्या-पुत्रादिभिः सहान्येषां कार्यं कर्तुं तद्-एकोद्योगास् तिष्ठन्त इव। अन्तरं किंचिद् अपि विना - ममेव विश्लेष-व्याप्तेन संश्लेषेण विना स्थितिर् लब्धा किल। संश्लेष-वर्धकेनापि विश्लेषेण विना। मिथुनी-भूय वर्तमानानां पुष्पे पाद-निधानं सम्भवति। पुष्पोपरि संचरन्त्यो हंस्यः - पुष्पे चरण-संस्थितेर् हेतुर् गर्वः किल युष्माकम्। न्यूनता-शून्यानां स्थिति-प्रकारो ह्य् अयम्। मच्छ्री-वक्षसम् - मम तत्रैकस्य निदानस्याभावेनाहं क्लिश्यामि किम्? "सीता-समक्षं काकुत्स्थम्" (रा॰ अ॰ १५६), इति, यत्रोक्ता वार्ता सफला भवेत् तत्र तस्याः सन्निधौ वदत। येन क्रमेणाहमाश्रिता तेन क्रमेणाश्रयतेत्याह। माम् एवम्-प्रकारेयम् पश्येति - वचसो ऽगोचर इव। माम् - तन्-मिथुन-सन्निधौ दास्यं कर्तुम् आशावतीं माम्। एवं दुर्गताऽभवद् इयम् इति। "अस्याः वैवर्ण्यं स्व-शरीरे प्रदर्शयितुम् अलम् इयम्" इति यतिर् अवदत्।
 
@@ -127,7 +126,7 @@ The Swans are instructed by the Nāyakī, to disclose her critical condition to 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुछ हंसों के जोड़ों को देखकर 'श्रीजी के साथ एकान्त में विराजमान सर्वेश्वर से मेरी दशा बताकर उनका प्रत्युत्तर ले आओ' यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -185,5 +184,99 @@ The Swans are instructed by the Nāyakī, to disclose her critical condition to 
 हेळिरि.
 
 ता॥ ऎलै हंसगळिरा ! नीवु निम्म पक्षिगळॊडनॆ यथेच्छ वागि पुष्पगळ मेलॆ कुळितु विहारमाडुत्तिद्दीरि, नन्न ई अवस्थॆयन्नु आ लक्ष्मीपतियाद स्वामिगॆ एकाव्यदल्लि तिळिसि, अवन प्रत्युत्तरगळन्नु तन्दु ननगॆ हेळिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki says to swan couples which move around her “You go to the abode where emperumAn and pirAtti are privately enjoying, explain my situation and bring me a message”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki prays to some swans “Go to emperumAn who is having Sriya:pathithvam (being the lord of SrImahAlakshmi) which is the cause for his supremacy and simplicity, tell him privately my situation, and bring me his message”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vandhu – coming here (without any expectation)  
+irundhu – remaining here (with full focus)  
+ummudaiya – your pleasant  
+maNi – best  
+sEvalum – pairs  
+nIrum – you all  
+ellAm – all the relatives
+
+(for the togetherness)  
+onRum – any  
+andharam – hurdle  
+inRi – without  
+alar mEl – on top of the flowers  
+asaiyum – moving around  
+annangAL – Oh swans!  
+em – lord for those girls like me  
+thiru – lakshmi  
+mArvaRku – having in his chest  
+ennai – me  
+ivaL – she  
+innavARu – in this manner  
+AnAL – has become  
+kANmin – see  
+enRu – saying that  
+mandhiriththu – in his (and her) private abode  
+onRu – a word  
+uNarththi – informing him  
+maRu mARRangaL – reply (he mercifully gives)  
+uraiyIr – tell me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans coming here and remaining here who are coming along with your pleasant, best pairs and relatives, and moving around atop the flowers without any hurdle! Go to the private abode of emperumAn who is the lord for those girls like me, who is having lakshmi in his divine chest and tell him a word about me “see her situation and what she has become” and tell me his reply.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhirundhu* – What a help in need! How kind-hearted you are! You did not have to be forcefully invited through iLaiya perumAL \[as he angrily drew the attention of sugrIva\].
+- *vandhirundhu* – Just as SrI rAma voluntarily went to sugrIva mahArAja, enquired his situation and provided a solution, you remained together during these sorrowful times.
+- *ummudaiya maNich chEvalum nIrum ellAm* – Though AthmAs assume different masculine and feminine forms in paramapadham, all of those forms are meant for service to lord \[not just for physical distinction\]; similarly, she considers these varieties \[swans, their pairs, relatives etc\] to be present to accomplish her task.
+- *maNich chEval* – What a beautiful \[male\] spouse! Her beautiful spouse \[emperumAn\] is staying away from her, making her become pale and still remains without any sorrow.
+- *ellAm* – As said in SrI rAmAyaNam bAla kANdam 1.99 “*sa puthra pauthras sagaNa:*” (with children, grandchildren and relatives); like those who set out to help others along with wife, children et al.
+- *andharam onRum inRi* – Unlike me who is having separation after union; not even having separation which leads to union.
+- *alar mEl asaiyun annangAL* – You who are couples, are able to move atop flowers too. Your pride is such that you can step on flowers too. This is how you remain without any shortcoming.
+- *en thirumArvaRku* – Am I suffering due to lack of support for me there? As said in SrI rAmAyaNam AraNya kANdam 15.6 “*sIthA samaksham kAkuthstham*” (He spoke to SrI rAma in the presence of sIthAp pirAtti), you inform him where your words will become worthy; you approach him like I did.
+- *ennai innavARu ivaL kANmin enRu* – Her situation is beyond the scope of speech.
+- *ennai* – me who desired to serve that divine couple. nanjIyar would mercifully explain “they can show her pale complexion in their body highlighting her pathetic situation”. Alternatively – tell him “Is she your privately worshippable deity! isn’t she an associate \[of periya pirAtti\] in your private quarters?”. \[dhEvAram\] archchai (deity at home) – is she totally dependent like worshippable deity at home?
+- *mandhiraththu onRu uNarththi* – Don’t inform him in the grand assembly; there would be those who would say as in SrI rAmAyaNam yudhdha kANdam 17-29 “*vadhyathAm*” (let vibhIshaNan be killed). You inform him where her words will have value \[that is while emperumAn and pirAtti are enjoying together\].
+- *uraiyIr mARRangaLE* – When he replies without the same urge \[like me\], you, not being satisfied with that, inform in front of the one \[pirAtti\] who tells as in SrI rAmAyaNam yudhdha kANdam 116-44 “*na kaSchinnAparAdhyathi*” (There is none who has not committed a sin).
+- *mandhiram* – praNavam.
+- *onRu* – the middle portion in it \[ukAram\]; informing my ananyArhathai (not existing for anyone else).
+- *uraiyIr maRu mARRangaLE* – Hearing the words speak seeing my previous offenses, and the words she speak on seeing our relationship and my situation, and inform them to me.
+</details>
 </details>
 </details>

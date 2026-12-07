@@ -1,7 +1,6 @@
 +++
 title = "०८ ताननगर्गळ् तलैच्चिरन्दॆङ्गॆङ्गुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२५ - ०८</summary>
 
 ताननगर्गळ् तलैच्चिरन्दॆङ्गॆङ्गुम्  
@@ -14,7 +13,7 @@ title = "०८ ताननगर्गळ् तलैच्चिरन्द
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्थान-नगराणि श्लाध्यानि सर्वत्र, आकाश इयं भूमिः सागरः सर्वाण्य् अपि मन्-मायिन एव । तथापि मन्-मनः तिरुक्कडित्तानम्, नगरं च स्व-दाय-स्थानम् ॥ ८ ॥
 </details>
@@ -32,7 +31,7 @@ and Thirukaḍithanam for his temples .
 आऴ्वाररन्नु यारो केळिदरन्तॆ. “तिरुक्कडित्तानवन्नू, निम्म मनस्सन्नू तन्न मनॆयन्ना गि स्वामि माडिक्कॊण्डिरुवनु ऎन्दिरल्ला\! अवनिगॆ वैकुण्ठवू ई भूमियू, क्षीरसागरवू अत्यन्त योग्यवाद वासस्थानवॆन्दु कॊण्डाडल्पट्टवल्लवे? “ ऎन्दु अदक्कॆ आऴ्वाररु हेळुत्तारॆ. “अम श्लाघ्यवाद स्थानगळे आदरू, तिरुक्कडित्तानवू, नन्न मनस्सू तन्दॆयिन्द अवनिगॆ हक्किनिन्द बन्द पित्रार्जित आस्तियन्तॆ हॆच्चु प्रियवादुवॆन्दु आऴ्वाररु हेळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पुरः ख-भूम्य्-अब्धि-मुखा मदीया-
 श्चर्यस्य वर्याः स्थितये ऽभितो ऽपि ।
@@ -83,20 +82,20 @@ Are just the ones, the Lord has chosen as His favourite spots.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 तस्य विलक्षणेषु नगरेषु बहुषु विद्यमानेष्व् अपि मन्-मनः तिरुक्कडित्तानं च दाय-प्राप्त-स्थानम् इत्य् आदृत्य तिष्ठतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 स्थान-नगराणीत्य्-आदि - आकाश इयं भूमिः सागरः - सर्वत्र - श्लाघ्यानि स्थान-नगराणि - सर्वाणि मन्-मायिन एव तथापि -- उपरितन-लोकेषु, भूमौ सागरे, दृष्टस्थले सर्वत्रातीव-श्लाघ्यानि वास-स्थान-भूतानि नगराणि सर्वाणि, मय्य् अभिनिवेश-विशिष्टस्याश्चर्यभूतस्य । तथापि - एवं सत्यपि मन्-मनः तिरुक्कडित्तान-नगरं च स्वस्य दाय-प्राप्त-स्थानम् इत्य् आदृत्य तिष्ठति ॥ [[५|८]] ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर के अनेक विलक्षण नगरों के रहने पर भी, वे मेरे मन और तिरुक्कडित्तान नगर को अपना दाय प्राप्त स्थान रूप में आदर करके रहते हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -152,5 +151,75 @@ Are just the ones, the Lord has chosen as His favourite spots.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There are innumerable delectable centres here, there (Heaven) and elsewhere, which could regale the Lord. Still, Tirukkaṭittāṉam and the Āḻvār’s heart are the only two regions, which the Lord feels compelled to enjoy and esteem, as devolving on Him as a matter of right.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “While emperumAn has many distinguished abodes, he is considering my heart and thirukkadiththAnam as hereditary/native abode and shows great affection”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAn – paramapadham  
+i – this  
+nilam – earth  
+kadal – kshIrArNava (milk ocean)  
+engengum – in all places  
+thAnam – residing place  
+nagargaL – towns  
+muRRum – all  
+thalai – great  
+siRandhu – having glories  
+em mAyaRkE – for my amazing lord  
+Ana idaththum – though they are there  
+en – my  
+nenjum – heart  
+thirukkadiththAnam nagarum – this town thirukkadiththAnam (where he first came before arriving in my heart)  
+thana – for him  
+thAyam – hereditary  
+padhiyE – remain as distinguished abodes
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Though there are many towns as residing places in many distinguished abodes with great glories such as paramapadham, this earth, kshIrArNavam, for my amazing lord, my heart and this town thirukkadiththAnam remain as distinguished, hereditary abodes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAna nagar …* – In the higher worlds, in earth, in the ocean and wherever we see, he has many distinguished towns as abodes; such amazing lord who has great desire towards me.
+- *Ana idaththum* – Still, he desired my heart and this town thirukkadiththAnam as his native/hereditary abode.
+</details>
 </details>
 </details>

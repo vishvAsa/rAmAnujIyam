@@ -1,7 +1,6 @@
 +++
 title = "०७ नलमॆन निनैमिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००८ - ०७</summary>
 
 नलमॆऩनिऩैमिऩ् नरगऴुन्दादे,  
@@ -35,7 +34,7 @@ goodness will abound in your life:
 नरकदल्लि बिद्दु तॊळलदॆ इरुवुदक्कॆ इदु श्रेयस्करवॆन्दु तिळियिरि. हिन्दॆ, ऒन्दु कालदल्लि, भूमियन्नु हिडिदु ऎत्तिदवनु शाश्वतवागि नॆलसिरुव देवालयवागि कळङ्करहितनाद चन्द्रनु सेरुवन्थ तिरुमालिरुञ्जोलैमलैयन्नु बलगडॆयिन्द \(प्रदक्षिणॆयागि\) क्रमवरितु सेरि, \(भगवन्तनॊडनॆ\) कूडिकॊळ्ळुवुदु बलवे अल्लवे? \(आज्ञॆये अल्लवे?\) \(जयवे अल्लवे?\)
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मन्यध्वं तद् इदं हितं नरकतो हित्वा तु सम्मज्जनं
 पूर्वानेहसि [[भूमिमृद्धृतवतो|भूमिम् उद्धृतवतो]] दीर्घाधिवास-स्थलम् ।
@@ -167,5 +166,145 @@ Your mind this advice good, let it not dredge in hell.
 \(ii\) The Moon’s blemishes having been removed by his rubbing against the hill-top of this station, he is shining quite clear.
 
 \(iii\) “*With due reverence*”: duly realising the inter-relationship between Man and God.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr says “It is victorious when one acts favourably on hearing the word ‘thirumalai'”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “It is best to be favourable towards thirumalai which is the abode of emperumAn who helps during praLayam (deluge)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr says “It is victorious for the AthmA to approach thirumalai and reside there permanently”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naragu – (being outside) in this hell named samsAram (material realm)  
+azhundhAdhE – instead of being immersed
+
+(this)  
+nalam – ultimate goal  
+ena – as  
+ninaimin – keep it in your intellect  
+munam – once upon a time (during praLayam (destruction))  
+nilam – earth  
+idandhAn – lifted up (in the form of varAha)  
+nIduRai – eternally residing  
+kOyil – being the temple  
+malamaRu – having no blemish (due to rubbing on the peaks)  
+madhi – chandra  
+sEr – well placed  
+mAlirunjOlai – thirumalai  
+muRai – due to the relationship (as SEsha/servant and SEshi/master)  
+valam – AnukUlyam – favourable aspects  
+eydhi – acquire  
+maruvudhalE – being well placed  
+valam – ultimate goal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of emperumAn who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nalam ena ninaimin* – You keep my instructions as the most valuable advice in your intellect. Also explained as – keep this as the ultimate/best goal in your intellect.
+- *naragu azhundhAdhE* – For AzhwArs, naraka (hell) is well defined \[i.e., separation from bhagavAn is hellish for them\]; this is explained through the beautiful SrI rAmAyaNa SlOkam ayOdhyA kANdam 30.18 “*yasthvayA saha sa svarga: nirayO yasthvayA vinA \| ithi jAnan parAm prIthim gachcha rAmamayAsaha \|\|*” (sIthA pirAtti says to SrI rAma – To be with you is heaven for me and to be separated from you is hell for me; knowing this great love of mine towards you, you go along with me to the forest); *yasthvayA saha sa svarga: …* – SrI rAma said to sIthA “To be in the forest is sorrowful and to be in the palace is very comfortable”. But it is not like that; sukam and dhukkam are determined based on the individual who goes through the situations; \[sIthA pirAtti says\] whatever experience I get with you \[even in the forest\] – that is joyful for me and if I am separated from you \[even if I am in the palace\], it is sorrowful for me. *ithi jAnan* – If you don’t have such feelings \[towards me\], you have to learn it from others \[me\]! *parAm prIthim* –  my love towards you is not the same as your love towards me \[my love towards you is greater\]. SrI rAma asks “You are saying that you have greater love towards me. What should I do now?” *gachcha rAma mayA saha* (Oh rAma! Just come along with me to the forest) – as said in SrI rAmAyaNam ayOdhyA kANdam 27.9 “*agrathasthE gamishyAmi*” (I will go before you), as I start towards the forest, you let me go first and just follow me. iLaiya perumAL (lakshmaNa) also said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA …*” (Just as sIthA cannot live in separation from you, I too cannot live in separation from you. We will only survive for a moment in separation from you just like a fish can only live for a moment when separated from water) \[It is not just females (his consorts) who cannot bear his separation, even males (all his devotees irrespective of their gender) cannot handle his separation\].
+- *nilam …* – In the beginning of varAha kalpam (kalpa is one day of brahmA), bhagavAn assumed the form of a huge wild-boar, dived into the causal ocean and rescued the earth that was attached to the walls of the aNdam (universe); emperumAn has such kind heart as a natural quality; such emperumAn’s eternal residence unlike those incarnations who live for a short period (in the material realm) and return to paramapadham (spiritual realm).
+- *malam aRu* – since the hill is very tall touching the sky, whenever the moon passes by, he rubs on the peaks and becomes radiant like a knife that is sharpened by rubbing it on a sharpener. Alternatively, piLLAn explains this as “the divine hill itself will bestow pure knowledge”.
+- *valamuRai eydhi* – Approaching emperumAn in a favourable manner unlike kAlayavana, jarAsandha et al \[who approached emperumAn to fight with him\].
+- *maruvudhal valamE* – to do so will give strength; also explained as *maruvudhal va**r**amE* which means, to do so is the best thing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says “It is best to be favourable towards thirumalai which is the abode of emperumAn who helps during praLayam (deluge)”.
+
+*nalamena ninaimin naragazhundhAdhE*  
+*nilamunam idandhAn nIduRai kOyil*  
+*malamaRu madhisEr mAlirunjOlai*  
+*valamuRai eydhi maruvudhal valamE*
+
+Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of emperumAn who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवाँ पासुरम। प्रळय काल रक्षक एम्पेरुमान के निवास स्थल जो दिव्यगिरि है, उसके प्रति किये जाने वाले अनुकूलन कार्य ही श्रेष्ट है।   
+
+*नलमेन निनैमिन नरगळुंदादे *
+
+*निलमुनम इडंदान नीडुरै कोयिल *
+
+*मलमरु मदिसेर मालिरुन्चोलै *
+
+*वलमुरै येइदि मरुवुदल वलमे *
+
+सँसार नामक घोर नरक में न डूबे, बल्कि इसी को सर्वश्रेष्ठ लक्ष्य समझिये। भूमा देवी के रक्षक श्री वराह स्वामी के निरंतर निवास स्थान \[ जो प्रलय काल में भूमि को असुर से बचाया था \] , निष्कलंक चँद्रमा से अलंकृत दिव्यगिरि के प्रति स्वामि/सेवक के क्रम में अनुकूलन कैंकर्य करना ही श्रेष्ट प्रयोजन है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। प्रळय आबत्तिले नम्मैक् काक्कुम् ऎम्बॆरुमाऩ् वाऴ्गिऱ तिरुमलै विषयत्तिल् सॆय्युम् अऩुगूलमाऩ सॆयल्गळे सिऱन्ददु ऎऩ्गिऱार्।
+
+*नलमॆऩ निऩैमिऩ् नरगऴुन्दादे*  
+*निलमुऩम् इडन्दाऩ् नीडुऱै कोयिल्*  
+*मलमऱु मदिसेर् मालिरुञ्जोलै*  
+*वलमुऱै ऎय्दि मरुवुदल् वलमे*
+
+संसारम् ऎऩ्ऩुम् नरगत्तिल् अऴुन्दादे इदै उयर्न्द कुऱिक्कोळ् ऎऩ्ऱु ऎण्णुङ्गळ्। मुऱ्कालत्तिले पूमियै इडन्दॆडुत्तवऩ् निरन्दरमाग वाऴ्गिऱ कोयिलाय्, कळङ्गमिल्लाद सन्द्रऩ् पॊरुन्दियिरुक्कुम् तिरुमलैयै तलैवैऩ्/तॊण्डऩ् ऎऩ्ऱ क्रमत्तिल् अऩुगूलमाऩ सॆय्लगळैच् चॆय्दु पॊरुन्दुवदे उयर्न्द प्रयोजऩम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+७.पासुरम्-ई पासुरदल्लि आऴ्वार्, प्रळय कालदल्लि नमगॆ सहायकनागिरुव ऎंपॆरुमानिन वासस्थळवाद तिरुमलैयन्ने बयसि, अनुकूलवागिरुवुदे अत्युत्तम!  
+  
+**नलमॆन निनैमिन् नरगऴुन्दादे  
+निलमुनम् इडन्दान् नीडुरै कोयिल्  
+मलमरु मदिसेर् मालिरुन्जोलै  
+वलमुऱै एय्दि मरुवुदल् वलमे!  **
+  
+संसार ऎन्नुव नरकदल्लि मुळुगुवुदक्कॆ बदलु, चॆन्नागि इरिसलाद निष्कळंकवाद ( तिरुमलैय शिखरगळन्नु मुट्टि उज्जिकॊंडिरुव कारण निष्कळंकवाद चंद्रनु) चंद्रनन्नु हॊंदिरुव, प्रळय( सर्व नाश) कालदल्लि भूमियन्नु ऎत्तिद वराह पॆरुमाळाद ऎंपॆरुमानिन निरंतर वासस्थळवाद तिरुमलैयल्लि अवनॊंदिगॆ नमगिरुव शेष /सेवक हागु शेषि /यजमान संबंधद अनुकूलवाद अंशगळन्नु पडॆयलु मतियल्लि( बुद्धियल्लि) नावु इट्टुकॊळ्ळबेकु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-**  “प्रळय समयंलो मनल्नि कापाडे भगवान् निवासमुन्न ई तिरुमल पट्ल अनुकूल्यतगा उंडटं उचितमैन मार्गमु” अनि आळ्वार् तॆलुपुतुन्नारु.
+
+नलमॆन निनैमिन् नरगळुंदादे  
+निल मुनं इडंदान् नीडुऱै कोयिल्  
+मलमऱु मदिशेर् मालिरुंजोलै  
+वलमुऱै ऎय् दि मरुवुदल्‌ वलमे
+
+ई संसारमने नरकंलो मुनिगे कन्ना,  मच्चलेनि चंद्रुडु उन्न ई तिरुमललो शेषि शेषत्व भावान्नि अत्युन्नत लक्ष्यंगा मन मदिलो उंचुकोवालि.  भूमिनि पैकॆत्तिन वराह पॆरुमाळ् अवतारमॆत्तिन भगवान् ई तिरुमललो नित्य निवासुडै उन्नाडु.
+</details>
 </details>
 </details>

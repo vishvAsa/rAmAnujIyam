@@ -1,12 +1,11 @@
 +++
 title = "+०२ कङ्गुलुम्पगलुम्कण्तुयिलरियाळ्"
 +++
-
 पीठिकॆ-सङ्गति--आऴ्वाररु तिरुमलॆय श्रीवेङ्कटेश्वरनल्लि आचार्यर मूलकवे शरणा गति माडिद्दारॆ. श्रीमहालक्ष्मी देविये अवरिगॆ आचार्यळु. अन्था आचार्यळ मूलक माडिद शरणागतिये तनगॆ फलिसलिल्लवल्ल ऎन्दु हिन्दिन पद्यगळल्लि गोळाडिद्दारॆ. फलिसलिल्ल ऎन्दरॆ शर णागति व्यर्थवायितु ऎन्दल्ल. भगवन्त अवरन्नु ऒडनॆये ई प्रकृतियिन्द बिडिसि, मोक्षवन्नीय लिल्लवॆन्दु अवर कॊरगु अदक्कुत्तर इष्टे. भगवन्तनिगॆ, श्रीनिवासनिगॆ, आऴ्वाररु, ईगले संसार दिन्द बिडुगडॆ हॊन्दुमदु इष्टविल्ल. तिरुवाय्मॊऴियॆम्ब घनकार्यवन्नु अवरु आरम्भिसिद्दारॆ. अवरे मुगिस बेकल्लवे? इदु अवन इच्छॆ. आऴ्वाररो अय्यो\! ई मुट्ठाळ संसारवन्नु नन्नॊब्बनिन्द तिद्दलादीते\! इन्नू ऎष्टो जनरु ई कैङ्कर्यदल्लि तॊडगिसिकॊण्डिद्दारल्लवे? अवरु माडलि, ननगॆ इल्लिन्द बिडुगडॆ माडु” ऎन्नुत्तारॆ श्रीनिवास इदक्कॆ एनुताने उत्तर नीडियानु? आऴ्वाररु श्रीरङ्गदल्लि मलगिरुव रङ्गनाथनन्नु ननॆयुत्तारॆ. श्रीनिवासनन्नु इन्नु नम्बि प्रयोजनविल्ल? ऎन्दु मनदल्ले ऎणिसुत्तारॆ. हेगादरू, ई संसारदिन्द आदष्टु बेग हॊरटु, भगवन्तन पादगळन्नु सेरिबिडबेकु ऎन्दु चडपडिसुत्ता रङ्गनाथनल्लि मॊरॆयिडुत्तारॆ. ई हत्तु पाशुरगळलि आऴ्वाररु तम्मन्ने ताम मरॆतु, तानु, “पराङ्कुश नायकि, रङ्गनाथन प्रेयसि” ऎम्ब भाववन्नु ताळुत्तारॆ. तन्न विरहवन्नु अनुभविसुत्ता कष्टपडुव ई मगळन्नु नोडि, सहिसलारदॆ, स्वामियन्नु अङ्गलाचुव, आक्षेपिसुव, दूरुव तायियागियू, तम्मन्ने भाविसिकॊळ्ळत्तारॆ आऴ्वाररु ई पाशुरगळल्लि तन्न मगळु अळुमदु, गोळाडुमदु, स्वामियन्नु मोहिसुमदु, प्रलापिसुमदु, हुच्चळन्तॆ बडबडिसुमदु, इल्लदिद्दरॆ मूकियन्तॆ माताडदे इरुमदु मुन्ताद ऎल्ला अवस्थॆगळन्नू पडुत्तिरुव तन्नमगळ बगॆ रङ्गनाथन बळि हेळिकॊण्डु अळुत्तारॆ. ईग नाम ई पद्यगळ अर्थगळबग्गॆ हेगॆल्ला योचिसिदरू, अन्दु आऴ्वाररु अनुभविसिदसङ्कट नम्मन्थ सामान्यरिगॆ हेगॆ अर्थवादीतु? ऎन्नुत्तारॆ. श्री कूरत्ताऴ्वाररपुत्रराद श्री पराशरभट्टरु आद्दरिन्द आऴ्वारर ई पाशुरगळ अर्थवन्नु अनुसं धान माडोण. इमगळिगॆ ताय् पाशुरगळु ऎन्दु करॆयुमदु वाडिकॆ. शॆङ्कयल् पाय् नीर् तिरुअरङ्गत्ताय्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 इति विलपति सूरौ तत्-प्रबन्ध-प्रपूर्त्या
@@ -15,7 +14,7 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 कपट-[[धिषणयेतं|धिषणयैतं]] गर्हते मातृ-वाचा ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा ।
 </details>
@@ -40,7 +39,7 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 द्वितीय-दशके — 'अन्तस्तिष्ठद्'-भ्यो नमः-शब्दार्थम् अनेकैः प्रकारैः "दास-दास-दास-दासेन [[शठ- कोपेने|शठकोपेने]]"ति — तदीय-शेषत्व-पर्यन्तं यथावस्थित-प्रकारेणानुसमदधात् । लोक-ग्रासि-विपुलास्ये (स॰ ६.१० दशके) [[श्रीमहालक्ष्मी|श्रीमहालक्ष्मीं]] पुरस्कृत्य श्री-वेङ्कट-स्वामिनः श्री-चरणयोः पतित्वा शरणागतिम् अकरोत्; विषयाणाम् इन्द्रियाणां च सञ्चार-स्थले संसारे मां यदा न्यदधात् तदैव स्व-सकाशाद् दूरी-कर्तुमवालोकयदित्याक्रोशत् — [[अन्तस्तिष्ठौ|अन्तस्तिष्ठन्]] । व्यभिचारम् अन्तरा व्यवधानं चान्तरा स्थितस्य साधनस्यावलम्बनानन्तरम् अपि फलाभावे तम् एवोपालभ्याक्रोशः क्रियत एतावद् एव किल । एवम् अनन्यथा-सिद्धः कुतो नाफलत् ? इति चेत्, तस्मिन् फलति, क्रम-प्राप्तेर् अपर्याप्तत्वाद् असहमानः क्लिश्यति । ईश्वरस्य सर्वज्ञत्वाद् अपि दूर-वर्त्यस्य मार्दवस्य प्रकारः । स्वामिनीव "तत्तस्य सदृशं भवे" (रा॰ सु॰ ३६.३०) दिति न स्थातुं शक्नोति रुचेर् अपरिमितत्वात् । संसारस्य दोषे स्वामिनो गुणोत्कर्षे चानुसंहिते विलम्बो न सह्येत किल । भगवद्-विषयानभिज्ञाः संसारिणो ऽस्य सहाया न भवन्ति, [[अनावश्यकभगवदलाभज्ञाना|अनावश्यक-भगवद्-अलाभ-ज्ञानाः]] [[नित्यसुरयो|नित्य-सूरयो]] ऽप्य् अस्य न सहायाः, अलाभ-ज-क्लेशानुभवस्यायम् एकाक्य् अभवत् । भट्टार्यः एतद्-दशकाभिधान-समये सदा "सूरेर् वर्तमानां दशाम् अजानन्तस्तद्-भाव-वृत्ति-शून्या वयं किं वदाम" इति श्री-मस्तके करं न्यदधद् अतिष्ठत् । सो ऽपि "अयम् —
 
@@ -55,7 +54,7 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 सहस्रगीति के छठे शतकके अन्तिम दशक में आल्वारने श्रीमहालक्ष्मी के पुरुषकार पूर्वक भगवान् की शरणागति की, परन्तु उनका मनोरथ पूर्ण नहीं हुआ, अर्थात् उन्हें तत्काल परमपद नहीं मिला, अतएब वे यह कहते हुए आक्रोश करने लगे कि - भगवान् मुझे इन्द्रिय और शब्दादि विषयों के क्रीडास्थल इस संसार में डालकर अपने से दूर रखना चाहते हैं । समस्त उपद्रवों से रहित इस प्रपत्तिरूप साधन का साक्षात् अवलम्बन लेने पर भी आल्वार को जब पूर्वोक्त (वैकुण्ठ) तत्काल फल नहीं मिला तब विगत दशक में वे, भगवान्को ही खरी-खोटी सुनाने लगे । पर इस दशक में आकर तो आल्वार की दशा एकदम बदल गई । 'भगवान् स्वयं आकर मुझे ले जायेंगे तो उनके अनुरूप होगा' इस प्रकार प्रभु के आगमन की प्रतीक्षा करने वाली जानकी की तरह ये महानुभाव नहीं है । रुचि की अधिकता के कारण इन्होंने विलम्ब सहा नहीं । भगवान् के न मिलने पर इस प्रकार क्लेश का अनुभव करने वाले सम्भवतः ये अकेले रहे, अतः इस प्रकार का अधिकारी उभय-विभूति में दुर्लभ है । इस दशक का कालक्षेप करते समय श्रीपराशर भट्ट कहा करते थे कि - 'श्रीसूरि की वर्तमान दशा को न समझने वाले, तथा उनकी भाववृत्ति (आतुरता) से शून्य हम क्या बतावें ? जिस प्रकार भूखे बालक की उपेक्षा करके भी घर में आये हुए अतिथि का सत्कार पहले करते हैं उसी प्रकार भगवान् भी 'आल्वार दो चार दिन और कष्ट पाते हैं तो कोई हर्ज नहीं, हमें इनके ग्रन्थ द्वारा इस लोक का कल्याण करना है' यह विचार कर उन्हें तत्काल परमपद नहीं भेज रहे हैं । जिस प्रकार भगवान् राम को लौटाने के लिये चित्रकूट गये हुए श्रीभरतजी को प्रभु ने अपनी चरणपादुका देकर वापस किया, उसी प्रकार आल्वारको उनकी इच्छा के विपरीत कुछ वस्तु देकर भुलानेकी चेष्टा की, अर्थात् श्रीरङ्गनाथ भगवान् की अर्चाविग्रह के अनुभव करने की प्रेरणा करके स्वयं दूर हो गये, किन्तु आल्वार को इससे सन्तोष नहीं हुआ । असन्तोष का कारण यह है कि - भगवान् श्रीरङ्गनाथ श्रीरङ्गक्षेत्र में आकर भक्तों को नित्य सान्निध्य प्रदान करते हुए शयन कर रहे हैं । फिर भी आल्वार को उनके सान्निध्य में पूर्ण तृप्ति नहीं मिली, अर्थात् भगवान् के दर्शन स्पर्शन के साथ-साथ वार्तालाप भी नहीं हुआ । इस प्रकार विरह दुःख की पराकाष्ठा को प्राप्त कर अचेतन (मूर्छित) होकर यह नायिका पृथ्वी पर पड़ी हुई है । इसकी यह दशा देखकर माता, श्रीरङ्गनाथ भगवान् से प्रार्थना करती है कि हे नाथ ! आप इस बाला की रक्षा का उपाय बतावें । इस पर एक प्राचीन इतिहास प्रसिद्ध है । श्रीपराशर भट्टजी, श्रीरङ्गनाथ मन्दिर के प्राकार (चहारदीवारी) के निर्माण के लिये मन्दिर के अधिकारियों को आज्ञा दे रहे थे । तब श्रीवैष्णवों के कुछ घरों को गिराने का प्रसंग उपस्थित हुआ । इस पर भट्टार्य ने अधिकारियों से कहा कि - भगवान् की रक्षा के लिये प्राकार का निर्माण कराया जा रहा है, किन्तु इस प्राकार की अपेक्षा उस प्राकार के भीतर भगवान् के भजन में मग्न रहने वाले श्रीवैष्णवों का घर ही प्रभु का रक्षक बनेगा । अतः प्राकार बनाने की अपेक्षा, श्रीवैष्णव के घर की रक्षा करना सुन्दर कार्य होगा । 'यह कार्य मैं कर रहा हूँ' इस भावना को छोड़कर 'भगवान् करा रहे हैं' यह भाव रखो। यही, तुम्हारे लिये सन्मार्ग में जाने के अनुकूल होगा । इस प्रकार श्रीभट्टार्य ने भी समस्त भार प्रभु में अर्पण करने का उपदेश दिया । इसी प्रकार शठकोप नायिका की माँ भी, अपना समस्त भार, श्रीरङ्गनाथ भगवान् के ऊपर समर्पित कर, अशरण्यों के शरण्य आदि गुणों का स्मरण [[कराती हूई|कराती हुई]], देश, काल, अधिकारी के नियम बिना, सब के लिये समाश्रयणीयत्व स्वभाव का अनुसन्धान कर पुत्री की दशा को भगवान् के हृदयगोचर कराती हैं । यही इस दशक का मुख्य प्रतिपाद्य विषय है ।
 
@@ -69,5 +68,105 @@ Towards the end of the sixth centum, we saw the Āḻvār surrendering himself a
 But then, the Āḻvār, in deep anguish, is once again (figuratively) transformed as the Nāyakī (Mistress), weighed down by melancholy too deep for words. The critical condition of the speechless Nāyakī and her various moods are narrated in this decad by the (Imagined) mother to Lord Raṅganātha, enshrined in Śrīraṅgam (Tamilnadu), bending over her daughter, right in the Sanctum. The mother enquires of Lord Raṅganātha, the Sole Saviour, as to what His intentions are and how exactly He would like to deal with her lovetom daughter.
 
 Whenever Śrī Parāśara Bhaṭṭar discoursed on this decad, he would place both his palms over his head, charged with emotion, and cry, “How can we, hard-hearted people, incapable of feeling the pulse of Parāṅkuśa Nāyakī, her sentiments and yearning do justice to the words of deep love uttered by her in this decad?” How can any one indeed enter into the spirit of the Nayakī whose torrential tears were bailed out by her palms? It was like attempting to drain off the oceanic waters with a tiny leaf. c.f. Hanumān’s enquiry as soon as he met Sītā in Aśoka vana how it was that tears kept flowing from her lovely eyes like a cascade.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+parAnguSa nAyaki and SrI ranganAthan
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the second decad – previously, AzhwAr called out to emperumAn with anguish on meditating the cruel acts of the worldly pleasures and senses; due to the previously experienced enjoyability in “*kannalE amudhE*“, he undergoes anguish along with great attachment, and as he did not attain the expected experience, he thinks that it is due to the hurdles and highlights the following aspects about emperumAn who can eliminate those hurdles and bestow that experience:
+
+1.  his being with enjoyable symbols 2.  his specific acts for the protection of all 3.  his eliminating the hurdles which stop his protection from taking effect 4.  his infinite greatness 5.  his being desired by his devotees 6.  his completeness with the weapons which are used to protect his devotees 7.  his reclining on the \[milk\] ocean for the protection of his devotees 8.  his suprahuman activities during his incarnations 9.  his great love 10. his great lordship of being the antharyAmi of even those who consider themselves to be the lords
+
+Meditating upon these aspects, AzhwAr thinks “emperumAn who is the protector and is enjoyable as mentioned here, has not eliminated my hurdles and let me enjoy him” and due to great sorrow, performed many acts in discontent and became unhappy. Seeing his state, those who care for him, inform periya perumAL, who is in the easily approachable archAvathAram (deity form), about AzhwAr’s unconscious state due to overwhelming affection. AzhwAr explains this scenario through the words of the mother of the nAyaki (parAnguSa nAyaki, AzhwAr in feminine mood) who is separated from periya perumAL (the lord), being unable to bear her daughter’s great sorrow, out of her helpless situation, visualising periya perumAL’s presence and informing him the same.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr observed the meaning of the term “*nama:*” in thiruvAimozhi 7.1 “*uNNilAviya*” stretching it up to servitude towards devotees as said in thiruvAimozhi 7.1.11 “*thoNdar thoNdar thoNdar thoNdan satakOpan*” (AzhwAr, who is the servitor of the chain of devotees of emperumAn). In thiruvAimozhi 6.10 “*ulagumuNda peruvAyA*“, he surrendered at the divine feet of thiruvEngadamudaiyAn in the presence of periya pirAttiyAr as purushakAram (mediation, recommendation); since emperumAn still placed AzhwAr in this world where sensual pleasures and senses are in vogue, he thought emperumAn may be trying to abandon him and hence cried out in “*uNNilAviya*“. If one does not attain the result even after pursuing the sAdhana \[means, emperumAn\] which has no vyabichAra (invisibility of result) and vyavadhAna (delay), one would become upset and call out for emperumAn only. But why is he still not attaining the result? While the result is on its way, AzhwAr is suffering due to his impatience; he is so tender that his tenderness even defeats ISvara’s omniscience. He does not remain patient as pirAtti as said in SrI rAmAyaNam sundhara kANdam 39.40 “*thath thasya sadhruSam bhavEth*” (it will be fitting if SrI rAma could come on his own and take me), due to his overwhelming taste \[towards emperumAn\]. One cannot remain patient if one meditates upon the faults of samsAram (material realm) and emperumAn’s great qualities.
+
+samsAris (worldly people) who don’t know about bhagavAn are not companions for him; nithyasUris (eternal residents of paramapadham) who don’t need to know about not being with bhagavAn \[since they never separate from him\], are not companions for him as well; to suffer in separation, AzhwAr is the lone person. Whenever bhattar set out to explain this decad, he would place his hand on his head \[highlighting one’s own ignorance\] and say “How can we speak about this decad, when we do not understand AzhwAr’s state and when we do not have his emotions?”
+
+emperumAn too remained thinking “as AzhwAr has declared that his everything is in my responsibility, and as I have decided to take care of him, would I not fulfil his desires? Whatever experience he would get in paramapadham, while he enjoys the same right here in samsAram, and if he unnecessarily doubts ‘the hurdles are not removed’, I will eliminate his doubts as well; would there not be few days delay here and there? What is the issue here?”. Now, can he keep AzhwAr in this samsAram while he cannot tolerate it? As a \[righteous\] person would make his own children starve to care for the guests, emperumAn is thinking “Let him suffer for a few days if necessary; let us uplift the world with his prabandham”. emperumAn kept AzhwAr in this world thinking that AzhwAr’s presence here even for a muhUrtham (48 minutes) would be sufficient to reform the world which could not be reformed even by emperumAn himself; AzhwAr was thinking “if he knows my state, and if he is not lacking in ability, why should he use me in his purpose? Why can’t he use someone who can tolerate the suffering here, to reform the world?”. And emperumAn remains thinking “I should reform the world only with the one who cannot tolerate to be in this world”. One should fulfil his/her purpose with the help of a dhESika (AchArya, preceptor). The prapaththi (surrender) which was performed by AzhwAr did not lead to immediate result. This is like brahmAsthram \[the best weapon\] becoming ineffective.
+
+\[SrI bharathAzhwAn is cited as an example for emperumAn‘s svAthanthriyam (freewill) in placing someone in a situation which is undesirable for that person, to fulfil his own purpose\]
+
+Now, SrI bharathAzhwAn returned from his uncle’s place and offered his obeisances to his mother; she calls him “rAjan” (Oh king). Unable to bear the anguish of hearing that word, he straightaway runs to SrI rAma \[who was in the forest\] and surrenders at his divine feet. He prays to SrI rAma “your highness should return to ayOdhyA”; perumAL (SrI rAma) cites many reasons for not returning at the moment and tells him “Dear brother! You should not force me; you spoke as if you are independent; realise your dependence upon me and return to ayOdhyA now”. Similarly, emperumAn is supremely independent to bestow something other than what is prayed by AzhwAr and abandon him; this is why, he is able to do whatever and whenever he desires. AzhwAr’s state is so special that even emperumAn who is sarvagya (omniscient) who can understand AzhwAr’s state cannot do anything for him.
+
+AzhwAr called him saying thiruvAimozhi 7.1.5 “*viNNuLAr perumAnEyO*“, thiruvAimozhi 7.1.10 “*mun paravai kadaindhu amudham koNda mUrththiyO*” and thiruvAimozhi 7.1.9 “*pala mudhal padaiththAy*“, highlighting his parathvam (supremacy in paramapadham), avathAram (incarnations) and jagath kAraNathvam (vyUha state of being the cause of the world); among those, as parathvam is outside this material realm, AzhwAr could pacify himself saying that it is difficult to attain him; as avathAram is in previous ages, he could pacify himself saying that emperumAn did not help me back then; jagath kAraNathvam is done during srushti (creation) when one is in an unconscious state to realise emperumAn‘s help and hence he could pacify himself saying that he could not have done anything in that state; now, to make for all those losses, if emperumAn eternally resides in kOyil (SrIrangam) as periya perumAL, and if one surrenders to such periya perumAL and still does not get his desire fulfilled, one cannot tolerate that. One can tolerate if emperumAn is not present or if there is something lacking in emperumAn’s knowledge (ability etc), one can sustain oneself. AzhwAr is not losing due to lack of simplicity or supremacy in emperumAn. Even in this state, as AzhwAr did not attain the interactions he desired at the divine feet of emperumAn, he loses his own mood and acquires a feminine mood; that too, unable to speak about the state of self, AzhwAr acquires the mood of the divine mother of a nAyaki (parAnguSa nAyaki) and calls out for emperumAn.
+
+Due to the gain/loss in union/separation, AzhwAr acquires feminine mood; why did he acquire the nature of a mother? When a river floods, it could spill over the banks and separately run as rivers, yet, the amount of water reaching the ocean will not reduce. Similarly AzhwAr’s love is so great as said in thiruvAimozhi 10.10.9 “*adhaniRperiya avA*” (the love which is greater than bhagavAn himself); hence he could assume any mood. parAnguSa nAyaki is unconscious and all her relatives are unconscious; though iLaiya perumAL (lakshamaNa) was more tired than perumAL (SrI rAma), still as he is focussed on protecting perumAL, he would be more alert; in the same say, the  divine mother would become conscious for the protection of her daughter, as they have the family heritage of always depending on the divine feet of emperumAn even in dire situations. She places her daughter at the divine feet of periya perumAL and tells him “she is crying, offering obeisances, becomes unconscious, blabbering, speaking incohesively, breathing heavily, stopping even that, being stunned and having great sorrow in this manner; what are you going to do for her?” and keeps calling out for him.
+
+This clan will always looks towards periya perumAL only.
+
+\[Two examples are cited\]
+
+ANdAL (dharmapathni of kUraththAzhwAn) said to AzhwAn “Our children have reached the suitable age for marriage; why are you not doing anything about it?” and AzhwAn responds “Why should I start worrying from today for bhagavAn‘s family? You send them to periya perumAL sannidhi around the time when I finish my recital”. ANdAL sends parASara bhattar and SrIrAmap piLLai (vEdha vyAsa bhattar) when AzhwAn completes the recital and stands at the divine feet of periya perumAL. periya perumAL enquires AzhwAn “It appears that you want to say something!” and AzhwAn submits to him saying “Everyone is saying that these children are ready for marriage”. emperumAn said “I will take care”; the subsequent day, suitable brides arrived for them.
+
+agaLanga brahmarAyar \[a king and disciple of parASara bhattar\], was building the fort in the adaiyavaLandhAn \[the outer fort around the SrIrangam temple\], and was planning to demolish the house of iLaiyAzhwAn to build the fort. bhattar mercifully heard this and said to the king “Dear son! Don’t think that the fort you build is the protection for periya perumAL; the devoted families who live here are the protection for him; so, what you are doing is fine; but don’t think \[pridefully\] that you are doing all of this and instead think that periya perumAL is getting it done through you; this way, you will be walking the noble path”.
+
+In this manner, this divine mother of parAnguSa nAyaki too, placing all responsibilities on him, and placing her daughter in between the two auspicious pillars (in front of periya perumAL), humbly reciting his qualities such as aSaraNya SaraNyathva (being the refuge for those without a refuge), and meditating upon emperumAn being the refuge for all irrespective of time, place and qualification, highlights the state of her daughter in the divine heart of periya perumAL.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+parAnguSa nAyaki and SrI ranganAthan
+
+nammAzhwAr having reached the peak state of sorrow in separation from emperumAn, acquired feminine mood. As parAnguSa nAyaki, due to great love towards SrIranganAtha, reached a state where she could not longer speak, further assumed the state of parAnguSa nAyaki’s divine mother. The mother took her daughter and placed her in between the divine pillars in front of periya perumAL, informed her pathetic state to him and prayed to him saying “You should protect her in all ways”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+parāṅgusa नायगियुम् श्रीरङ्गनादऩुम्
+
+ऎम्बॆरुमाऩैत् तुऱन्दु तुयरत्तिऩ् उच्चियै अडैन्द नम्माऴ्वार् तऩ्ऩिलै माऱिप् पॆण्णिलैयै अडैन्दार्। पराङ्गुस नायगियाग श्रीरङ्गनादऩिडत्तिल् मिगवुम् ईडुबट्टु पेस मुडियाद निलैयै अडैन्दु, पराङ्गुस नायगियिऩ् तिरुत्तायारागत् तऩ् मगळैक् कॊण्डु पोय् पॆरिय पॆरुमाळ् तिरुमुऩ्बे इरुक्कुम् तिरुमणत्तूण्गळुक्कु नडुवे किडत्तित् तऩ् मगळिऩ् अवल निलैयै अवऩिडत्तिल् मुऱैयिट्टु “इवळ् विषयत्तिल् नी ताऩ् ऎल्ला रक्षणङ्गळैयुम् सॆय्यवेण्डुम्” ऎऩ्ऱु प्रार्त्तित्तु निऱ्किऱाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+**परांकुश नायकि मत्तु श्रीरंगनाथर्**
+
+नम्माळ्वाररु अती खिन्नरागि दुःखदिंद परवशगॊंडु , ऎंपॆरुमानरिंद अगलिकॆ हॊंदि, दुःखदिंद स्त्रीय भावनॆयन्नु हॊंदिदरु. परांकुश नायकियु , श्रीरंगनाथर मेलॆ अप्रतिमवाद प्रेमवन्नु हॊंदि, मातु हॊरबारदे प्रज्ञॆ तप्पिदळु. मत्तू मुंदॆ होगि, परांकुश नायकिय दिव्य तायिय रूपवन्नु हॊंदिदरु. आ तायियु तन्न मगळन्नु करॆदुकॊंडु होगि, पॆरिय पॆरुमाळिन मुंदॆ इरुव दिव्य कंभद नडुवॆ कूडिसिदरु. अवळ अत्यंत दीन स्थितियन्नु पॆरिय पॆरुमाळिन मुंदॆ विवरिसि, ‘नीनु अवळन्नु ऎल्ला रीतियल्लियू कापाडबेकु’ ऎंदु प्रार्थिसिदरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+- परांकुश नायकि, श्री रंगनाथुडु
+
+भगवानुडितो  नम्माळ्वार्ल विरह वेदन शिखरानिकि चेरि वारु स्त्री यॊक्क मानसिक भावननु पॊंदुतारु. परांकुश नायकिगा  श्रीरंगनाधुनि पट्ल अंतुलेनि प्रेम कारणंगा, इक माट्लाडलेनि स्थितिकि चेरि विरह वेदनलो ऒक अडुगु मुंदुकु वेसि परांकुश नायकि यॊक्क दिव्य मात (तल्लि) पात्रनु वहिस्तारु. आ तल्लि तन कुमार्तॆनु तीसुकॊनि पॆरिय पॆरुमाळ्ळ मुंदु उन्न दिव्य स्थंभाल मध्य उंचि, आमॆ दयनीय स्थितिनि अतडिकि तॆलियजेस्तू, “नीवु सर्व विधालुगा आमॆकु रक्षणनिव्वालि” अनि प्रार्थिस्तुंदि.
+</details>
 </details>
 </details>

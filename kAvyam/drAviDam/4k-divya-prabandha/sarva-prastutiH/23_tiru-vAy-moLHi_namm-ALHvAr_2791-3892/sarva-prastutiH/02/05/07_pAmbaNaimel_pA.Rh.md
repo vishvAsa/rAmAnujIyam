@@ -1,7 +1,6 @@
 +++
 title = "०७ पाम्बणैमेल् पाऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५१ - ०७</summary>
 
 पाम्बणैमेल्बाऱ्कडलुळ् पळ्ळियमर्न्ददुवुम्,  
@@ -35,7 +34,7 @@ with a cool thulasi garland tied with flowers:
 सर्पद हासुगॆय मेलॆ, पाल्गडलल्लि पवडिसिरुवुदू, बॆत्तद हाइरुव तोळिन नप्पिन्नैदेविगागि एळुगूळिगळन्नु ऒट्टिगॆ सायिसिद्दू, जेनु तुम्बिद दट्टवाद तोपिन एळु ताळॆय मरगळन्नु हॊडॆदद्दू, सॊबगुतुम्बिरुव तम्पाद तुलसिय सिरिमुडिय सुन्दरवाद परमसमर्थनाद वृषभने.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दुग्धाब्धौ भुजगेश्वरे शयितवान् तादृक्ष-दोर्-वल्लिका-
 नीलार्थं [[हृत सप्तगोपतिमदः|हृत-सप्त-गो-पति-मदो]] भेत्ता [[वनत्वश्रियः|??]] ।
@@ -203,5 +202,100 @@ For the sake of Piṉṉai of shoulders fine and pierced the trees seven.
 \(i\) In terms of the new technique adopted by the Lord, as set out in the previcus song, the Lord exhibited a few of the wondrous deeds performed by Him long back and the Āḻvār records them here, as envisioned by him.
 
 \(ii\) According to one tradition, Nappiṇṇai, the charming shepherdess, believed to be an incarnation of Goddess Nīlā Devī, was a niece of Yaśodhā. Her father had set up a precondition for any one seeking her hand, namely, the taming of seven unruly bulk, all at once. Śrī Kṛṣṇa’ assumed seven different forms, tackled these bulls effectively and tamed them to win the charming bride. A Demon named Kālanēmi had been slain by the Lord in a previous Yuga. The seven sons of the demon swore vendetta against the Lord and were reborn as seven bulls, determined to kill Śrī Kṛṣṇa.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पाम्पणैमेल् पाऱ्कटलुळ् पळ्ळियमर्न्ततुवुम्  
+काम्पणै तोळ् पिऩ्ऩैक्का एऱुटऩेऴ् चॆऱ्ऱतुवुम्  
+तेम्पणैय चोलै मरामरमेऴ् ऎय्ततुवुम्  
+पूम्पिणैयतण्टुऴाय्प् पॊऩ् मुटियुम्पोरेऱे.  
+
+pAmbaNai mEl pARkaDaluL paLLi amarndaduvum kAmbaNai tOL pinnaikkA EruDan Ezh seRRaduvum tEmbaNaiya sOlai marAmaram Ezh eydaduvum pUmbiNaiya taN tuzhAip pon muDi am pOrERE.
+
+pAl kaDaluL pAmbaNai mEl paLLi amarndaduvum kAmbu aNai tOL pinnaikkAi Ezh Eru uDan seRRaduvum tEmbaNaiya sOlai marAmaram Ezh eydaduvum pUmpiNaiya taN tuzhAi pon muDi ampOr ErERE – My Lord is the same one who presents Himself like a ferocious bull ready to knock out anything that opposes it; He is the same One who wears the fragrant, cool tuLasI on His golden crown, is reclining on the AdisheShan in the Milky Ocean for the protection of all, destroyed the seven wild bulls for the sake of nappinnai, and pierced all seven huge trees with one arrow to please sugrIvan.
+
+AzhvAr’s anubhavam is that BhagavAn performs all these feats just for endearing Himself to AzhvAr.
+
+SvAmi deshikan describes the bhagavad guNam central to this pAsuram as ‘prakhyAta prIti lIlam – He who is full of many famous sports that are motivated by His desire to please His devotee as part of His leelA (prakhyAta – famous; prIti lIlam – His famous sports that are meant to please His devotee). It should be noted that all these leelA’s of BhagavAn are a result of His prIti – affection and attachment – to His devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr enjoys the divine activities which were mercifully manifested by emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr enjoys the divine activities of emperumAn which shone nicely after uniting with him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In seventh pAsuram – AzhwAr enjoys emperumAn‘s divine activities.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “You being the master of nithyasUris who have unblemished knowledge, rested in kshIrAbdhi (milk ocean) and assumed the forms of SrI rAma, krishNa et al for me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pARkadaluL – In the milk ocean  
+pAmbu aNai mEl – on the serpent bed  
+paLLi – resting  
+amarndhaduvum – firmly placed  
+kAmbu aNai – Like bamboo  
+thOL – having shoulders  
+pinnaikkAy – for nappinnaip pirAtti  
+ERu Ezhu – seven bulls  
+udan – at the same time  
+seRRadhuvum – killed  
+thEn – honey  
+paNaiya – having branches  
+sOlai – (due to that) grown like a garden  
+marAmaram – pipal (peepal) tree  
+Ezh – seven  
+eydhadhuvum – shot  
+pU – beautiful  
+piNaiya – woven  
+thaN – cool  
+thuzhAy – decorated by thuLasi  
+pon – very radiant  
+mudi – having crown  
+am – delight to watch  
+pOr – prideful, being focused on destroying the enemies  
+ERu – Like a bull
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is like a beautiful (delightful to our eyes), prideful bull that is focused on destroying the enemies, wearing a very radiant crown which is decorated by cool, beautifully woven thuLasi. He is firmly resting on the serpent bed in the milk ocean. He killed the seven bulls at once to marry nappinnaip pirAtti. He shot down the seven pipal trees which had honey and many branches which made them look like a garden by themselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAmbaNai* – To protect his devotees, emperumAn is resting in the milk ocean. \[As he is most tender\] not wanting to be affected by the fluids in the ocean, he is resting on thiruvanthAzhwAn (Adhi SEshan) who has coolness, nice fragrance and is most tender.
+- *kAmbu …* – Beautiful shoulder of nappinnaip pirAtti resembles bamboo for the circumference and smoothness. To marry such nappinnaip pirAtti, krishNa killed the bulls (which were the hurdles for marrying her) together, at once.
+- *thEn paNaiya (thEmbaNaiya)* – sugrIva mahAraja said “You cannot kill vAli” and to instill confidence in him, he shot down the seven pipal trees which had honey, lots of large branches and grown like a bush which make them difficult to take aim.
+- *pU …* – Having nicely woven flowers; being decorated with nicely decorated thuLasi garland, wearing beautiful divine crown which signifies his supremacy, and after bestowing such wonderful experience to nithyasUris and feeling prideful due to that, he is looking like a bull which is ready for a fight. It is also like AzhwAr saying “all of these are done by emperumAn for me (to enjoy)”.
+</details>
 </details>
 </details>

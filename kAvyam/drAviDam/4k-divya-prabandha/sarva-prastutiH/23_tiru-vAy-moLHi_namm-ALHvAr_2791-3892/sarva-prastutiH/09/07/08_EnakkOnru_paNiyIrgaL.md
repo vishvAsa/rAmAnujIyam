@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎनक्कॊन्रु पणियीर्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४६ - ०८</summary>
 
 ऎनक्कॊन्रु पणियीर्गळ् इरुम्पॊळिल्वाय्इरैतेर्न्दु  
@@ -14,7 +13,7 @@ title = "०८ ऎनक्कॊन्रु पणियीर्गळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > [[मर्मकां|ममैकां]] वदत महोद्यान-मुखे आहारं विचित्य,  
 > चित्ताह्लादं संश्लिष्यन्तो [[भ्रमरसंघा|भ्रमर-संघाः]] भ्रमर-विशेषाः ।  
@@ -39,7 +38,7 @@ surrounded by strong walls how I suffer from my love for him.”
 दुम्बिगळ समूहगळे\! विशालवाद तोटगळल्लि निम्मआहारवाद मधुवन्नु हुडुकि कॊण्डु, निम्ममनस्सिगॆ सन्तोषवागुव हागॆपरस्पररल्लि प्रेमालापवन्नू माडुत्तिद्दीरि\! नानु इल्लि नन्नप्रियनाद स्वामियन्नगलि कष्टपडुत्तिद्देनॆ. ईग नीम ननगोस्कर ऒन्दु कॆलसवन्नू माडबेकु. दृढवाद प्राकारगळिन्द सुत्तुवरिद तिरुमूऴिक्कळन्नल्लि वासमाडुत्तिरुव स्वामियु, तानिरुव स्थळदल्ले बॆळॆद अगसेहूविन बण्णद शरीरमळ्ळवनागि, सुगन्धभरित तुळसी मालॆयन्नु तन्नशिरदल्लू, किरीटदल्लूधरिसि सिङ्गारगॊण्डिद्दानॆ. अवनबळिहोगि, नीम नन्न परवागि ऒन्दु मातन्नु हेळबेकु ऎन्दु पराङ्कुशनायकि प्रार्थिसुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एकं ब्रूत ममाततोपवन-गाः ! भक्ष्यं विचित्यान्तर्-उद्-
 भूतानन्द-मितादरा ! भ्रमरका ! भृङ्गाश् च यूयं समे ।
@@ -93,7 +92,7 @@ Surrounded by walls, tough and tall.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 कांश्चिद् भ्रमरान् भ्रमर-विशेषांश् च प्रति, तस्यार्थे यथा भीतिर् न कर्तव्या तथा सुरक्षिते देशे स्थितिम् अलभामहि, अथ [[ममातिं|ममार्तिं]] ज्ञापयतेत्य् आह ।
 
@@ -101,14 +100,14 @@ Surrounded by walls, tough and tall.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 ममैकां [[तदत|वदत]] - युष्माभिर् एकस्या वार्ताया अनभिधाने नाशयोग्यदशा किल मम दशा । [[महोद्यानमुख|महोद्यान-मुखे]] आहारं विचित्य — विपुल उद्याने सर्वत्र स्थले प्रविश्याहारम् अन्विष्य । चित्ताह्लादं संश्लिषन्तः - मनस्य्-आनन्दो यथोत्पद्येत तथा किल यूयं संश्लेषं कुरुथ । विरह-प्रयुक्तः क्लेशो यथा न फलेत् तथा संश्लेषं कुर्वन्ति - विश्लेषे ऽप्य् अशुष्यन्न् आनन्दो यथोत्पद्येत तथा संश्लेषं कुर्वन्ति । घनत्वशालीत्य्-आदि - [[घनीभूतैर्ह ढैः|घनीभूतैर् दृढैः]] प्राकारैः परितो व्याप्ते तिरु-मूलिक्कले नित्य-वासं कुर्वतः । तच्छिरसि सौन्दर्ये ऽनुसंहिते, रक्षा मृग्या भवति । तेन सहोपगम्य संश्लेषस्यालाभाद् आगच्छन्न् एको ऽवसादो ऽस्ति; तस्य क्व वा किम्बा अवद्यं स्याद् इत्य् एको ऽवसादो ऽस्ति तत्रैको निवृत्तः प्रप्रथमम् । क्षेत्र-शाल्य्-अतसी-विग्रहस्य सुन्दर-तुलसी-किरीटस्य - स्वक्षेत्रे विद्यमानाया अतस्या वर्ण इव तस्य वर्णो भवति; तद्विग्रहसौन्दर्यस्योपर्य्-अलङ्कार-सौन्दर्येण युक्तस्य । [[विग्रहसौन्दर्य|विग्रह-सौन्दर्यं]] तत् अलङ्कार-सौन्दर्यं तत् । तद्विग्रह-सौन्दर्यम् अलङ्कार-सौन्दर्यं चानुभूय विश्लेषं प्राप्ताया ममैकां वार्तां वदत ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में कुछ सामान्य और कुछ विशेष प्रकार के भ्रमरों से नायिका कह रही है कि प्रभु के निमित्त जिस प्रकार हमें भय उत्पन्न न हो, उस प्रकार के सुरक्षित स्थल में उनका निवास तो प्राप्त हो गया, अब मेरी पीड़ा को भी जाकर बता दो ।
 
@@ -165,5 +164,80 @@ Surrounded by walls, tough and tall.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī says, there is no use of these bees and beetles making merry in the company of their mates, gathering honey, without making her also happy. She, therefore, beckons them to go and tell the Lord in that holy centre, well fortified, how she longs to behold His exquisite Form. Here, at this end, the Nāyakī is in a precarious condition, while, at the other end, the Lord stands pledged to redeem the devout seeking His protection.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says to some beetles and dragonflies “emperumAn is mercifully residing in a well-protected abode so that we need not fear for his beauty. Now, the only desire is to eliminate my suffering. Hence, inform him about my suffering”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iru – vast  
+pozhilvAy – in the garden  
+irai thErndhu – seeking the enjoyable honey  
+manakkku – for the mind  
+inbam pada – to cause joy  
+mEvum – uniting and residing  
+vaNdu inangAL thumbigAL – Oh groups of beetles and dragonflies!  
+kanam koL – heavy  
+thiN – firm  
+madhiL – fort  
+pudai – surrounding  
+sUzh – surrounded  
+thirumUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – one who is eternally residing  
+punam koL – staying in its own habitat  
+kAyA mEni – having the complexion of kAyAm pU (a purple coloured flower)  
+pU thuzhAy mudiyArkku – one whose divine crown is decorated with attractive thiruththuzhAy (thuLasi)  
+enakku – for me  
+onRu – a word  
+paNiyIr – should tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of beetles and dragonflies who are seeking the enjoyable honey in the vast garden and uniting and residing there to cause joy for the mind! You should tell a word for me to emperumAn who is eternally residing in thirumUzhikkaLam which is surrounded by heavy and firm fort, who is having the complexion of kAyAm pU which is staying in its own habitat, and whose divine crown is decorated with attractive thiruththuzhAy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enakku onRu paNiyIrgaL* – My position is such that if you don’t say a word on my behalf I will die.
+- *irum pozhilvAy irai thErndhu* – Entering the vast garden and searching for food.
+- *manakku inbam pada mEvum* – You are uniting to bring joy in the mind. They united nicely so that I don’t feel my sorrow in separation – they united in such an intimate manner that even while separated their bliss will not become extinct.
+- *kanak koL …* – For the one who is eternally residing in thirumUzhikkaLam which is surrounded by heavy and firm fort on all sides. When one thinks about his beauty, one will seek protection \[for him\] certainly.  A deep sorrow will affect one when not being united with him; another sorrow will affect one on thinking about the danger that will befall him; one such sorrow is eliminated first \[since the town is well protected\].
+- *punak koL kAyA mEnip pU thuzhAy mudiyArkkE* – emperumAn‘s complexion resembles the complexion of kAyAm pU (purple coloured flower) in its natural habitat. for the one who is also beautifully decorated on top of that physical beauty. This is his physical beauty; this is his decoration. Please tell on behalf of me who enjoyed that physical beauty and decoration and separated from him.
+</details>
 </details>
 </details>

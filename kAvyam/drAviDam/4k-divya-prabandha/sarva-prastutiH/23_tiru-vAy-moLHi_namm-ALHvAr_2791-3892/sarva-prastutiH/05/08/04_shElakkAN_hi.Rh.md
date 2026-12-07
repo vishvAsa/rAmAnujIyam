@@ -1,7 +1,6 @@
 +++
 title = "०४ शॆलक्काण् हिऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१३ - ०४</summary>
 
 सॆलक्काण् किऱ्पार् काणुम् अळवुम्  
@@ -18,7 +17,7 @@ title = "०४ शॆलक्काण् हिऱ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दूर-दर्शन-शक्तानाम् दृष्टि-गोचर-पर्यन्तम् गच्छत्-कीर्ते !, नाश-
 शून्य सकल-लोक-वद् एक-मूर्ते । कल्याणाधिकैर् व्याप्ते
@@ -38,7 +37,7 @@ Yearning to see you, I look at the sky, cry and worship you:
 मेलिन्द मेलॆ नोडुववरु काणुवष्टू हॆच्चागि वृद्धिहॊन्दिरुव कीर्तियुळ्ळवने, आ निन्न कीर्तिगॆ कॊनॆयॆम्बुदे इल्लदवने, ऎल्ला लोकगळन्नू निन्न ऒडॆतनदल्लि उळ्ळ साटियिल्लद मूर्तिये, अतिशयवाद भक्तियुळ्ळवरु बाळुव कुम्भकोणदल्लि पवडिसिरुववने, निन्नन्नु काणुवुदक्कागि अलॆदलॆदु सङ्कटपट्टवनागि, आकाशवन्नु नोडुत्ता अळुत्तेनॆ, नमस्करिसुत्तेनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दूर-ज्ञान-समर्थ-बुद्धि-विभवातीतात्म-[[कीर्त्यज्ज्वला-|कीर्त्य्-उज्ज्वला-]]
 नन्तैश्वर्य-गुणाद्वितीय ! [[चिवचिच्छेष्युज्ज्वलद्विग्रह|चिद्-अचिच्-छेष्य्-उज्ज्वलद्-विग्रह]] !
@@ -107,13 +106,13 @@ The Āḻvār does not seek out the Lord in Heaven or in the Milky-ocean but the
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरे सति, [[आश्रितार्थ|आश्रितार्थम्]] तिरुक्कुडन्दै दिव्य-देशे सन्निधाने [[सत्य- प्यपेक्षित|सत्य् अप्य् अपेक्षित-]] विनियोगालाभात् क्लिश्यामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 दूरेत्यादि — तव गुणवत्ता-प्रथा कात्स्न्येन न शिष्यति भोः । दूर-दर्शन-शक्तानाम् दृष्टि-गोचर-पर्यन्तम् गच्छत्-कीर्ते — सर्वोत्कृष्ट-शक्तिमन्तो ऽपि स्व-व्यवस्थाम् दूरीकृत्य ततः परम् द्रष्टुम् उद्युञ्जते चेत्, तावद्-अवधि-विशिष्ट इत्य् अर्थः । "वक्तुम् शक्ताः यावद् वदेयुस् तावद् एव — [[वक्रघ्नस्य विग्रहः|वक्र-घ्नस्य विग्रहः]]" (तृतीय तिरु॰ अ॰ २१)[^05_08_4_1] — दिव्य-विग्रह-वैलक्षण्याभिधान-शक्ता यावत्-पर्यन्तम् वदेयुः, तावान् भवेत् । नाश-शून्य — स्वरूप-गुणाः पुरुष-बुद्ध्य्-अधीन-परिमाण-शून्या अपि, सावधयः किम् ? इति चेत्, नाश-शून्य-स्वतोऽदृश्य-सीमानो भवन्ति इति । स्वेनापि स्व-स्वभावो ज्ञातुम् अशक्यः किल । सकल-लोकवद् एक-मूर्ते — विग्रह-सौन्दर्यम् प्रदर्श्य [[सर्वप्राणिन- श्श्र्चरणयोरधः|सर्व-प्राणिनाश् चरणयोः अधः]] स्थापयितुम् समर्थः । विग्रह-दर्शन-समय एव "अयम् एव अस्य सर्वस्य निर्वाहकः" इति ज्ञातुम् योग्यस् तिष्ठति । मूर्ति-शब्दः — विग्रहस्य ऐश्वर्यस्य च वाचकः; तदा सकल-लोक-निर्वाहको ऽद्वितीयः सर्वेश्वर इति । अनेन अस्य को लाभः ? इति चेत्, भ्रष्ट-स्व-माहात्म्यो भवेः इत्य् उक्तम् स्यात्; "[[त्वइवसादस्थलं|त्वद्-अवसाद-स्थलम्]] मम सीमायाम् अन्तर्गतम् न भवति" इति न शक्यते वक्तुम् तेन । कल्याणाधिकैः व्याप्त तिरुक्कुडन्दै-दिव्यदेशे शयितवान् असि — त्वम् स्व-स्वरूप-रूप-गुण-विसजातीयः सन्न् तत्र स्थितश् चेद् अहम् विलम्ब-सहो न तिष्ठामि किम् ? त्वाम् विना स्थातुम् अशक्तानाम् देशम् आहत्य त्यक्तुम् अशक्तश् छिन्न-पतित-वनवत् स्थितो ऽसि । धिकैर् व्याप्ते — अपर्याप्त-क्रम-प्राप्तिभिः[^05_08_4_2] स्नेहिभिः । [[तवां|त्वाम्]] दिदृक्षमाणो ऽहम् — श्रीवैकुण्ठे सभायाम् सत्याम् अपि, आश्रितान् हातुम् अशक्ततया तिरुक्कुडन्दै-दिव्यदेशे निद्राणम् त्वाम्, शिरो-द्वय[^05_08_4_3]-वैपरीत्यम् जातम्, अहम् द्रष्टुम् आशाम् कृत्वा व्याकुलीभवामि । अहम् — अत्यभिनिविष्टो ऽहम् । [[तवां|त्वाम्]] दिदृक्षमाणो ऽहम् — त्वाम् द्रक्ष्यामि अहम् किल, दर्शनम् तव किल; एवम् च सति कथम् वा विलम्ब-क्षमता | त्वाम् — पूर्वोक्त-भोग्यतावन्तम् त्वाम् इति वा । व्याकुलः — दुःखितः । "दर्शन-समये पश्येम" इति द्यूत-चतुरङ्ग-खेलनेन विलम्ब-योग्यो न भवति विषयः । दर्शनालाभेनागतो ऽवसादः । आकाशम् अवलोक्य — मारुतेः ध्वनौ [[मारुतेर्ध्व नावेकस्यां|एकस्याम्]] दिशि वर्तमाने, "सा तिर्यगूर्ध्व च" (रा॰ सु॰ ३१.१६) इति स्वामिनी सर्वत्र अविशेषेण अपश्यत् । "त्वाम्" इति वदन्न् एव, "आकाशम् अवलोक्ये" ति किम् इति वदति ? इति चेत्, 'व्याकुलः' इत्युक्तम् खलु, क्षोभ-कार्यम् ईदृशम् । विषये सन्निहिते ऽप्य् आकाशावलोकनम्, अपेक्षित-विनियोगालाभात् । 'श्रीगजेन्द्र-सूर्य् अर्थम् आगत्याविर्भाव-वत् स्व-दशाम् अवलोक्याविर्भवति किम्' इति विचार्य । 'आकाशम् अवलोक्य मम निरालम्बताम् अवलोक्ये' ति कुरुकाधिनाथोक्तिः । यद्वा, 'गगनासक्तलोचनः' (रा॰ अ॰ १३.१६) (रा॰ अ॰ १३.१६)[^8_4_1] इतिवत्, नेत्रे लक्ष्ये प्रवेष्टुम् असमर्थे जाते । रोदिमि प्रणमामि - स्नेहिभिः [^8_4_2] कर्तव्यम् करोमि, कृपणैः [^8_4_3] कर्तव्यम् करोमि । चपलैः क्रियमाणम् करोमि, [[विरक्तः|विरक्तैः]] क्रियमाणम् करोमि ॥ ४ ॥
 
@@ -127,7 +126,7 @@ The Āḻvār does not seek out the Lord in Heaven or in the Milky-ocean but the
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! सर्वेश्वरत्व के साथ, आश्रितों के लिये श्रीकुम्भकोण दिव्यदेश में आप के विराजमान रहते हुए भी, इच्छानुसार सेवा न मिलने से मैं क्लेश उठा रहा हूँ; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -189,5 +188,140 @@ The Āḻvār does not seek out the Lord in Heaven or in the Milky-ocean but the
 निल्लदवने, ऎल्ला उलकुम्-सर्वलोकगळन्नू, उडैय-दास्यवृत्ति यल्लि उळ्ळ, ऒरुमूर्ति-अद्वितीयवाद ऒन्दु मूर्तियादवने !, नलाल् मिक्कार् - भक्तिप्रकर्षवुळ्ळवरु वासमाडुव, कुडनॆ तिरुक्कुडनॆयॆम्ब क्षेत्रदल्लि, किडन्साय् - शयन माडिरुववने !, उ-(इन्तह परात्परनागि सर्वसुलभवाद, निन्नन्नु, र्ना-नानु, कास्टा-कण्डु अनुभविसुवुदक्कॆ, अलप्पाम् - अत्यन्न आशॆयिन्द शास्तनागि, आकाशनो आकाशवन्नु नोडि, अधुर्व अळुत्त, तॊर्व-प्रपन्नरन्तॆ अम्बलि माडुवॆनु.
 
 ता ॥ ऊर्ध्वलोकगामिगळिगॆ दृष्टि : गोचरवागुववरॆगू होगुत्तिरुवन्तॆ गुणविभूत्यादि विस्तरवुळ्ळवने ! अन्नविल्लदवने ! सकल लोकगळन्नू दास्य वृत्तियल्लि नियमिसुव अद्वितीय मूर्तिये ! भक्ति प्रकर्षवुळ्ळ महात्मरु वासमाडुव श्री कुम्भ पुरियल्लि शयनमाडिरुववने! निन्नन्नु नानु कण्डु अनुभविसबेकॆम्ब आशॆयिन्द श्राननागि आकाशवन्नु नोडि अळुत्त प्रसन्नरन्तॆ अम्बलि माडुत्त निन्नन्ने सेविसुवॆनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being sarvESvara (supreme lord) and I am having the desire to see you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sela – to go further  
+kANgiRpAr – those who have the ability to see  
+kANum aLavum – as far as they can see  
+sellum – having greatness of going beyond the reach  
+kIrththiyAy – one who is having qualities, wealth etc
+
+(for those qualities and wealth)  
+ulappu – end  
+ilAnE – one without having  
+ellA ulagum – all of the world  
+udaiya – having at his service  
+oru – distinguished  
+mUrththi – having a form, which is the goal  
+nalaththAr mikkAr – of those who have great love towards you  
+kudandhai – in thirukkudandhai  
+kidandhAy – Oh one who is resting (for their enjoyment)!  
+unnai – you (who is greater than all, yet easily accessible for all)  
+nAn – I (who am very determined)  
+kANbAn – to see and enjoy as desired  
+alappAy – grieved  
+AkAsaththai – the sky (from where you can descend)  
+nOkki – looking at  
+azhuvan – crying out like those who have great devotion  
+thozhuvan – worshipping you (like those who have surrendered to you).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sela* … – All your glories which were acquired through your auspicious qualities are going to be destroyed.
+- *selak kANgiRpAr kANum aLavum sellum kIrththiyAy* – Even if greatly knowledgeable persons acquire more knowledge and try to reach you, you will prove to be beyond their reach. As said in mUnRAm thiruvanthAdhi 21 “*pEsuvAr evvaLavu pEsuvar avvaLavE … vakkaranaik konRAn vadivu*” (emperumAn the one who is wearing fragrant flower and thuLasi garland, who is having radiant divine disc, divine conch, divine bow and the one who killed dhanthavkthra; the nature and qualities of such emperumAn match the ability of those who praise him) – his greatness keeps rising up to that level to which people speak of the greatness of his divine auspicious forms
+- *ulappilAnE* – While his true nature, form, qualities are beyond the reach of an individual’s intelligence, will he himself be limited in any sense? \[No\] “*ulappilAnE*” (endless) – even he himself cannot see the boundary of his qualities \[This is an important point to understand clearly – if he does not know his boundary, it will be construed as a shortcoming of “his not knowing something”. But since there is no boundary for his greatness, he does not know of something which does not exist. So it is not a shortcoming, it only adds to his greatness of having endless glories\]. AzhwAr himself explains in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*” (emperumAn does not know his own greatness\].
+- *ellA ulagum udaiya oru mUrththi* – One who manifests his beautiful form, captures all creatures and places them at his divine feet. When people see his form, they will know that he is the controller of everything. The term “mUrththi” indicates both vigraham (form) and aiSvaryam (control, wealth); in that case, this is understood as – distinguished sarvESvaran who is the controller of all the worlds. What is the purpose of explaining these? AzhwAr is saying “you are setting out to destroy your own glories”; emperumAn cannot say “the place wherein you are suffering is not within my reign” \[since everything is his\].
+- *nalaththAl mikkArk kudandhaik kidandhAy* – Had you remained put in your distinct nature, form etc in paramapadham, I would have remained relaxed. But you are holding on firmly to the divine abode \[of thirukkudandhai\] which is dear to those who cannot exist without you.
+- *nalaththAl mikkAr* – Those who are affectionate towards you without being able to follow the rules \[due to overwhelming devotion towards you\]. nalam – snEham – affection.
+- *unnaik kANbAn nAn* – I am suffering with desire to see you who has SrIvaikuNtam as your divine assembly yet resting in thirukkudandhai without leaving your devotees, in the manner in which you desire to see me. I who am greatly determined.
+- *unnaik kANbAn nAn* – It is I who am seeing you; and you who are seen; in this case, how can I remain relaxed.
+- *unnai* – Also explained as, you who are enjoyable as previously explained.
+- *alappAy* – Being grieved. This (emperumAn) is unlike casual sports/games like gambling, chess etc., which can be enjoyed sometimes and disregarded in other times. It is the unbearable suffering due to not seeing emperumAn.
+- *AkAsaththai nOkki* – Three explanations – 1) Though thiruvadi’s (hanuman’s) voice was heard in one direction, sIthAp pirAtti looked around everywhere out of anxiety as said in SrI rAmAyaNam sundhara kANdam 31.19 “*sA thiryak Urdhvam cha*” (while the voice of hanuman came from up). While saying “*unnai”* (you, who are in front), why is he saying “*AkAsaththai nOkki*“? This is the reaction of being bewildered as said in “*alappAy*” (being grieved). While emperumAn is right in front of AzhwAr, AzhwAr is looking up in the sky since his desire was not fulfilled. He is looking up thinking “emperumAn will come for my rescue seeking my state, as he came for SrI gajEndhrAzhwAn”. 2) ANdAn explains this as “seeing my helpless state” \[here AkASam is cited to say that AzhwAr is having no other support/refuge\]. 3) As said in SrI rAmAyaNam ayOdhyA kANdam 13.16 “*gaganAsaktha lOchana:*” (dhaSaratha’s state after hearing kaikEyi’s words – having eyes pointing towards the sky), he is in such a sorrow state that his eyes cannot focus on emperumAn who is in front of him.
+- *azhuvan thozhuvanE* – I am doing what is done by both upAsakas (bhakthi yOga practitioners – crying out) and prapannas (those who have nothing in them and are fully surrendered – worshipping); I am doing what is done by those who are having unfulfilled desires \[crying\] and also those who are having detachment \[worshipping\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being sarvESvara (supreme lord) and I am having the desire to see you”.
+
+*selak kANgiRpAr kANum aLavum sellum kIrththiyAy!*  
+*ulappilAnE! ellA ulagum udaiya oru mUrththi!*  
+*nalaththAl mikkAr kudandhaik kidandhAy unnaik kANbAn nAn*  
+*alappAy AgAsaththai nOkki azhuvan thozhuvanE*
+
+emperumAn is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। अळवऱ्ऱ पॆरुमैयैयुडैय सर्वेच्वरऩाऩ उऩ्ऩै इन्द अर्च्चावदारत्तिले अऩुबविक्क आसैप्पट्टु अदु मुडियामल् कलङ्गि निऱ्किऱेऩ् ऎऩ्गिऱार्।
+
+*सॆलक् काण्गिऱ्पार् काणुम् अळवुम् सॆल्लुम् कीर्त्तियाय्!*  
+*उलप्पिलाऩे! ऎल्ला उलगुम् उडैय ऒरु मूर्त्ति!*  
+*नलत्ताल् मिक्कार् कुडन्दैक् किडन्दाय् उऩ्ऩैक् काण्बाऩ् नाऩ्*  
+*अलप्पाय् आगासत्तै नोक्कि अऴुवऩ् तॊऴुवऩे*
+
+मेले पोगक् काणवल्ल सक्तियैयुडैयवर्गळ् काणुमळवुक्कुम् मेले पोगक्कूडिय कुण कीर्त्तियैयुडैयवऩाय् अदऱ्कु मुडिविल्लामल् इरुप्पवऩे! ऎल्ला उलगत्तैयुम् अडिमैयागवुडैय अत्विदीयमाऩ तिरुमेऩियैयुडैयवऩाय् उऩ्बक्कल् आसै विञ्जियिरुप्पवर्गळुडैय तिरुक्कुडन्दैयिले सयऩित्तिरुप्पवऩे! उऩ्ऩै नाऩ् निऩैत्तबडि कण्डु अऩुबविक्कैक्काग अलमन्दु आगासत्तै नोक्कि पक्तिबरवसरैप्पोले अऴुदु प्रबऩ्ऩरैप्पोले तॊऴुवेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 4:**  
+आळ्वाररु हेळुत्तारॆ. “नानु निन्नन्नु काणलु साध्यवागदे इरलु नरळुत्तिरुवॆ. सर्वेश्वरनागियू नीनु तिरुक्कुडंदैगॆ इळिदु बंदु विश्रमिसुत्तिरुवॆ. ननगॆ निन्नन्नु नोडबेकॆंदु आसॆ”.  
+**शॆल क्काण् गिऱ्पार् काणुमळवुम् शॆल्लुम् कीर्त्तियाय्,  
+उलप्पिलाने ऎल्लावुलगुम् उडैय ऒरुमूर्त्ति,  
+नलत्ताल् मिक्कार् क्कुडन्दै क्किडन्दाय् उन्नै काण्बान् नान्  
+अलप्पाय् , आकाशत्तै नोक्कि अऴवन् तॊऴवने॥**  
+  
+ऎंपॆरुमानरिगॆ कॊनॆयिल्लद कल्याणगुणगळु, ऐश्वर्‍य मुंतादुवुगळु इवॆ. यारिगॆ बहळ मुंदॆ (मत्तू मुंदॆ) होगलु साध्यविदॆयो , अवर कैमीरि होगुव सामर्थ्यवन्नू ऎंपॆरुमानरु हॊंदिद्दारॆ. अवरु इडी प्रपंचवन्नु तम्म सेवॆगागि इट्टिद्दारॆ. अवरिगॆ विशिष्टवाद रूपवु इदॆ. अदे नमगॆ सरियाद गुरियागिदॆ. अंतह ऎंपॆरुमानरु जनगळु अवर मेलिन प्रेमदिंदले कट्टिद तिरुक्कुडंदैयल्लि विश्रमिसुत्तिद्दारॆ. निन्नन्नु नोडलु मत्तु नानु आसॆ पडुव रीतियल्लि आनंदिसलु , नानु आकाशवन्ने नोडुत्ता अळुत्तिद्देनॆ. नानु श्रेष्टवाद भक्तियन्नु हॊंदिदवर, निन्नन्ने पूजिसुववर रीतियल्लि कूगि करॆयुत्तिद्देनॆ. ऎंदु आळ्वाररु ऎंपॆरुमानर हत्तिर मॊरॆयिडुत्तारॆ.  
+\[इल्लि मगुविन रीतियल्लि अळुवुदन्नू, दॊड्डवर रीतियल्लि पूजिसुवुदन्नू उल्लेखिसलागिदॆ.\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नाल्गव पाशुरमु-** “सर्वेश्वरुडवैन नीवु इक्कड तिरुकुडंदैलोकि दिगिवच्चि शयनिंचि उन्ना निन्नु चूडलेकपोतुन्नाननि बाधपडुतुन्नानु. निन्नु चूडालनि कोरुकुंटुन्नानु” अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+शॆल क्याण्गिब्बार्‌ काणुं अळवुं शॆल्लुं कीर्तियाय्‌  
+उलप्पिलाने  ऎल्ला उलगुं उडैय ऒरु मूर्ति  
+नलत्ताल्‌ मिक्कार्‌ कुडंदै क्किडंदाय्‌  उन्नै क्माण्बान्नान्‌  
+अलप्पाय्‌ आगाशत्तॆ नोक्कि अळुवन्‌ तॊळुवने ॥
+
+ऎंबॆरुमान् अंतुलेनि गुणालु, ऐश्वर्यमु उन्नवाडु. अतडु, मुंदु चूपु सामर्थ्यमु उन्नवारिकि मिंचिन सामर्थ्यमु कलवाडु;  समस्थ लोकालु तन सेवलो उन्नवाडु; मनकि अत्युन्नत लक्ष्यमैन ऒक विशेष स्वरूपान्नि कलिगि उन्नवाडु; मी पट्ल गॊप्प प्रेम प्रपत्तुलु उन्नवारितो तयारैन तिरुक्कुडंदैलो विश्रामिस्तुन्न ओ भगवानुडा!  गॊप्प भक्ति प्रपत्तुलतो निन्नु आराधिंचे वारिला, निन्नु चूसि आनंदिंचालने कांक्षतो आकाशं वैपु चूस्तू दुःखिस्तुन्नानु. चिन्नपिल्लवाडिला एड्चुट, परिपक्वमैन व्यक्तिला आराधिंचुट अनि विवरिंचबडिंदि.
+</details>
 </details>
 </details>

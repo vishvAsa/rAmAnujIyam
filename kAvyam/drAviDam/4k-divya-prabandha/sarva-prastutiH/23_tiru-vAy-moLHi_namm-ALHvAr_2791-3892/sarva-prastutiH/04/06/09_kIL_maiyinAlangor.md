@@ -1,7 +1,6 @@
 +++
 title = "०९ कीळ् मैयिनालङ्गोर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८६ - ०९</summary>
 
 कीऴ्मैयिऩा लङ्गोर् कीऴ्मगऩिट्ट मुऴविऩ्कीऴ्,  
@@ -14,7 +13,7 @@ title = "०९ कीळ् मैयिनालङ्गोर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नैच्येन तत्रैक-चण्डाल-प्रवर्तित-मर्दलस्याधः, दोषान् बहून् उक्त्वा युष्माकं देवाविष्ठ-नृत्यम् अनृतं द्रष्टुं न शक्नोमि । [[सप्तानां जन्मनां मोsस्य|सप्तानां जन्मनां क्षेमो ऽस्य]] रोगस्य चेदम् एवौषधम्, प्राप्तं च कृष्णस्योपकारकस्य चरणयोर् मङ्गलाशासनं कुरुत स्मृत्वा ॥ [[ई|९]] ॥
 </details>
@@ -115,13 +114,13 @@ It will cure this lady’s sickness besides.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[युष्याभिः|युष्माभिः]] क्रियमाणं निष्फल-व्यापारं नाहम् अवलोकितुं शक्नोमि, कृष्णस्य चरणौ स्मृत्वा मङ्गलाशासनं कुरुत - अस्याः जीवनम् इच्छन्ति चेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 .
 
@@ -134,7 +133,7 @@ It will cure this lady’s sickness besides.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आप लोगों के द्वारा किये जा रहे निष्फल कर्मों को मैं अब अधिक देख नहीं सकतीं, अतः इसे जिलाने की इच्छा हो तो श्रीकृष्ण के पादारविन्दों का स्मरण करते हुए मङ्गलाशासन करिये; इस सखी वाक्य का इस गाथा से वर्णन किया जा रहा है ।
 
@@ -191,5 +190,92 @@ It will cure this lady’s sickness besides.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 While condemning the base activities indulged by the womenfolk, the mate advises them to meditate on Lord Kṛṣṇa’s feet and sing His glory, as this will operate both ways, that is, it will stand them in good stead for generations to come besides curing Parāṅkuśa Nāyakī of her God-sickness. This is like those harvesting jute making bundles of it with jute itself, unlike the paddy stalks, for tying which one has to look for some other material, a string or rope.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram, parAnkuSa nAyaki‘s friend says “I cannot witness your worship of this petty dhEvathA, which does not lead to any benefit; if you want parAnkuSa nAyaki to be saved, you think about krishNa’s divine feet and perform mangaLASAsanam to them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kIzhmaiyinAl – lowliness (due to non-definability)  
+angu Or – one who cannot be explained as “He is from this place, of this nature”  
+kIzhmagan – lowly person  
+itta – promoted by  
+muzhavin kIzh – playing the musical instruments  
+nAzhmai pala – praising the greatness of other dhEvathAs in many ways  
+solli – speaking  
+nIr – you all  
+aNangu Adum – engaged in worshipping those dhEvathAs being engrossed in them  
+poy – useless activity  
+kANgilEn – I cannot witness;  
+Ezhmaip piRappukkum – (as said in “*sapthasapthachasapthacha*” (twenty one births)), all births which can be one among the seven types  
+sEmam – comforting  
+IdhE – this  
+innOykkum marundhu – the medicine for this disease;  
+Uzhmaiyil – befitting the true nature of self and following the ancient practice  
+kaNNapirAn – krishNa who is a benefactor through his saulabhyam (simplicity)  
+kazhal – divine feet  
+unniththu – meditating upon  
+vAzhththumin – perform mangaLASAsanam (wishing well)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I cannot witness you all speaking about and praising the greatness of other dhEvathAs in many ways such as playing the musical instruments, which are promoted by a lowly person whose lowliness cannot be explained as “He is from this place, of this nature” and engaged in the useless activity of worshipping those dhEvathAs, being engrossed in them; befitting the true nature of self and following the ancient practice, you perform mangaLASAsanam to the divine feet of krishNa who is a benefactor through his saulabhyam; this is the comforting aspect for all births which can be one among the seven types and the medicine for this disease.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kIzhmaiyinAl* – Due to your lowly nature. Being lowly in their case is, being consumed by rajO guNam (passion) and thamO guNam (ignorance). It is due to this reason, they are engaged in such \[inferior\] activities.
+- *angu Or* … – Playing the musical instruments which are promoted by a chaNdALa (very lowly person) who cannot be said “He is from this place, of this nature” \[his identity, nature are not worthy of discussion\].
+- *nAzhmai pala solli* – nAzhmai – faults; praising those dhEvathAs with non-existing greatness in them. They would praise those dhEvathAs saying “He did this, he did that” as sarvEsvaran is \[naturally\] glorified as in thiruvAimozhi 4.5.10 “*uNdum umizhndhum kadandhum idandhum*” (emperumAn placed the world in \[his\] stomach, spat it out, measured it and placed it under his foot, lifted it up, laid down \[as SrI rAma\]). nAzh indicates faults, speaking of non-existing greatness and considering oneself to be great.
+- *nIr* … – Your fake engagement being possessed by this dhEvathA does not appear as a \[worthy\] matter for me. As said in katavalli upanishath 2.4.11 “*nEhanAnAsthi kinchana*” (There is no plurality of entities), only when one considers “any other dhEvathA has existence independent of bhagavAn“, can think that their act is in line with truth.
+
+The relatives ask “If you consider our acts to be fake, until when will your prediction/suggestion be true?”. She replies,
+
+- *Ezhmaip piRappukkum sEmam* – When something good happens, it is usually multiplied by 7 and presented. This is the protection in all births. “*Ezhmaip piRappu*” is also explained as lowly birth – i.e., it is the protection even in lowly births.
+
+They ask “Are we seeking for protection in our births? Are we not simply seeking the cure for her disease? Why are you speaking about some thing other than that?”, she says “After having the grass cut by one person, do we seek some one else to organize it?”,
+
+- *innOykkum IdhE marundhu* – This is the medicine which holds on to the divine feet of emperumAn. Uzhmaiyil – in proper way. Instead of what you are doing now, this process is done as per the norms.
+- *kaNNa pirAn …* – Praise and sing mangaLASAsanam to the divine feet of krishNa. This medicine is very worthy.
+
+While doing that,
+
+- *unniththu* – As said in SrIvishNu purANam 1.17.78 “*smruthOyachchathiSOpanam*” (As soon as one thinks about bhagavAn, bhagavAn brings auspiciousness to them), all of you together meditate and perform mangaLASAsanam to him. By doing this, it will be the protection for all births; and the cure for her disease too; it is also done in the proper way.
+</details>
 </details>
 </details>

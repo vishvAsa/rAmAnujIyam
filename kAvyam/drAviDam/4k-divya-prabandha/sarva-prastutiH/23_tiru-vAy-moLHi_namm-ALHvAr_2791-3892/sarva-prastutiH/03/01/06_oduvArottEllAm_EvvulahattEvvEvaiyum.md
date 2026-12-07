@@ -1,7 +1,6 @@
 +++
 title = "०६ ओदुवारोत्तॆल्लाम् ऎव्वुलहत्तॆव्वॆवैयुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१८ - ०६</summary>
 
 ओदुवार् ओत्तॆल्लाम् ऎव्वुलगत् तॆव्वॆवैयुम्,  
@@ -35,7 +34,7 @@ What can I say to praise you?
 अध्ययन माडुववर ओदॆल्लवू \(वेदगळॆल्लवू\), याव लोकद यावयावुदादरू \(शास्त्रादिगळादरू\), असत्यद बॆरकॆ इल्लदन्तॆ यथार्थवागि निन्न गुणकीर्तनॆय कट्टुपाडिनल्लिरुवुदल्लदॆ बेरेनू इल्ल. हूबॆळॆयुव क्षेत्रगळ तुलसिय हारवन्नुतलॆयल्लि धरिसिरुववने, हूविन मेलण पॆण्मणियु नित्यवास माडुव ऎदॆयुळ्ळवने, नानु एनन्नु हेळि निन्नन्नु स्तुतिसलि\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तत्-तल्-लोक-ग-तत्-तद्-आदृत-विधाध्येतृ-प्रपञ्चोदितो
 वेदस् ते सु-गुणैक-देश-विरतः साधुर् न चैवान्यथा ।
@@ -45,7 +44,10 @@ What can I say to praise you?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-वेदा वेदविदां समस्त जगतां सर्वे वदन्त्यंशतः पूर्णस्यापि गुणांस्तवैव तुलसीमालाकिरीटोज्ज्वल ! पद्मा च स्वयमस्ति नित्यवसतिर्वक्षस्थले ते हरे ! शब्दैः कैः कथयाम्यहं कथमहो ! तादृक् च ते वैभवम् ॥
+वेदा वेद-विदां समस्त-जगतां [[सर्वॆ वदंश तः|सर्वे वदन्त्य् अंशतः]]  
+[[पूर्ण स्यापि|पूर्णस्यापि]] [[गुणांस्तव|गुणांस् तवैव]] तुलसी-माला-[[किरीटोल|किरीटोज्ज्वल]] !  
+पद्मा च स्वयम् अस्ति नित्य-वसतिर् [[वक्षले|वक्षः-स्थले]] ते हरे !  
+[[तट्टॆ 38 कृः|शब्दैः कैः]] कथयाम्य् अहं कथम् अहो ! [[तादृक्ष|तादृक् च]] ते वैभवम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -193,17 +195,93 @@ How indeed I can praise you occurs not to my mind.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र ओदुवार्- वेदाध्ययनमाडुववर, ओत्तॆल्ला - वेद गळॆल्ला, ऎव्वल कत्तु-ऎल्ला लोकगळल्लि उ०टाद, ऎवैयुवर् - ऎल्ला शाखॆगळन्नू पडॆदु, शादुवाय्-सत्य प्रकाशरूपवाद सद्धर 
+**[[प्र|प्र॥]]** ओदुवार् - वेदाध्ययन-माडुववर, ओत्तॆल्ला - वेदगळॆल्ला, ऎव्वल कत्तु - ऎल्ला लोकगळल्लि [[उ०टाद|उण्टाद]], ऎवैयुवर् - ऎल्ला शाखॆगळन्नू पडॆदु, शादुवाय् - सत्य-प्रकाश-रूपवाद [[सद्धर|सद्धर्म]] [[P237]] वुळ्ळ, र्नि पुर्क - निन्न गुणगळ, तक्कॆ अल्लाल् - [[माहात्मवन्नु|माहात्म्यवन्नु]] हॊरतु, पित्तिदु इ - बेरॆ यावुदर विषयदल्लू प्रवर्तिसलारवु. पोदु - पुष्पगळुळ्ळ, पुनम् वा - उद्यानगळल्लिरुव, तुय् - तुळसियिन्द अलङ्कृतवाद, मुडियिनाय् - किरीटवुळ्ळवने!, पूर्वि मेल्‌मानु - पद्मदमेलॆ वासमाडुव लक्ष्मी-देवियु, वां - नित्य-वासमाडुव, मार्बिनाय् - [[वक्षलवुळ्ळवने|वक्षः-स्थलवुळ्ळवने]]!, र्या - नानु, ऎण्णॆ शूल्लि - (निन्न) याव याव गुणवन्नु हेळि, वातुर्व - स्तोत्र माडुवॆनु?
 
-प्रथम दशक 
-237 
-वुळ्ळ, र्नि पुर्क - निन्न गुणगळ, तक्कॆ अल्लाल् - माहात्मवन्नु हॊरतु, पित्तिदु इ-बेरॆ यावुदर विषयदल्लू प्रवर्तिसलारवु. पोदु-पुष्पगळुळ्ळ, पुनम् वा - उद्यानगळल्लिरुव, तुय्- तुळसियिन्द अलङ्कृतवाद, मुडियिनायकिरीटवुळ्ळवने !, पूर्वि मेल्‌मानु-पद्मदमेलॆ वासमाडुव लक्ष्मीदेवियु, वां-नित्य वासमाडुव, मार्बिनाय्-वक्षलवुळ्ळवने!, र्या-नानु, ऎण्णॆ शूल्लि - (निन्न) यावयाव गुणवन्नु हेळि, वातुर्व - स्तोत्र माडुवॆनु?
-
-ता॥ वैदिकर वेदगळॆल्लवू सम्पूर्णमहिमनाद निन्न गुणगळन्ने अ०शतः हेळुत्तिरुवुवु. दिव्यतुळसीमालालङ्कृत किरीटोल नाद निन्न वक्षस्थलदल्लि साक्षालक्ष्मि देवियु नित्यवासमाडुत्तिदाळॆ. इन्तह अपरिच्छिन्न महिमनाद निन्न वैभववन्नु नानु याव शब्द गळिन्द स्तोत्रमाडबल्लॆनु ? (इदु सर्वरिगू वागतीतवॆन्दु भाववु.) (७) वायत्तुवार' पलराक्, निन्नु नानु कनै, मूवत्त नीरुलकॆल्ला पड्डॆयन्नु मुद पडैत्ताय, केट् शीररिदलाळ‌दॆनाय् तिळरन्नु, शूसमर‌ तुदित्तालु तलुपुर्क मातूणादे
+**ता॥** वैदिकर वेदगळॆल्लवू सम्पूर्ण-महिमनाद निन्न गुणगळन्ने [[अ०शतः|अंशतः]] हेळुत्तिरुवुवु. [[दिव्यतुळसीमालालङ्कृत|दिव्य-तुळसी-मालालङ्कृत]]-[[किरीटोल नाद|किरीटोज्ज्वलनाद]] निन्न वक्षः-स्थलदल्लि [[साक्षालक्ष्मि देवियु|साक्षात्-लक्ष्मी-देवियु]] नित्य-वासमाडुत्तिद्दाळॆ. इन्तह अपरिच्छिन्न-महिमनाद निन्न वैभववन्नु नानु याव [[शब्द गळिन्द|शब्दगळिन्द]] स्तोत्रमाडबल्लॆनु ? (इदु सर्वरिगू वागतीतवॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 All the scriptures and sacred texts can only make an attempt to sing the Lord’s praise; none of these can, however, sing His glory, *in toto*. These praises are like unto the rain drops falling on the surface of the oceanic waters without, however, swelling them up. The faculty of speech dowered on us by the Lord is indeed put to proper use when we sing His glory, however poor our capacity may be. If the tongue is, however, put to any other use, it gets defiled like rain drops falling on mud becoming muddy, unlike those falling into the ocean remaining in tact.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram – emperumAn tells AzhwAr “Like the vEdhams which praise  me, you too can do it” and AzhwAr says “Even vEdhams tried to praise you, but after beginning to do so, they withdrew from doing the same. Is there any way for me, who is totally unworthy, to glorify you who are having such unlimited greatness?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “What will I sing in glorification of you, who cannot be glorified by all of vEdhams?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+OdhuvAr – having classification such as rig, yajur, sAma etc to be pursued by the qualified persons belonging to such branches of vEdham  
+Oththu ellAm – all of vEdhams  
+evvulagaththu – in all worlds  
+evvevaiyum – having all branches  
+sAdhuvAy – having the goodness (of teaching the meanings as it is)  
+nin – your  
+pugazhin – qualities’  
+thagai allAl – will stop with a little engagement  
+piRidhu – explaining completely or beyond  
+illai – not there;  
+pOdhu – having flower  
+punam vAzh thuzhAy – being decorated with divine thuLasi which is fresh as if it is staying in its natural base  
+mudiyinAy – having the divine crown
+
+(to enjoy such decoration)  
+pUvin mEl – eternally residing on top of the lotus flower  
+mAdhu – SrI mahAlakshmi  
+vAzh – (leaving that) eternally residing  
+mArbinAy – Oh one who is having the divine chest!  
+en solli – saying what (can I sing your sweetness? can I sing your attachment towards SrI mahAlakshmi?)  
+yAn – I  
+vAzhththuvan – will praise?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+vEdhams are having classification such as rig, yajur, sAma etc to be pursued by the qualified persons belonging to such branches of vEdham; even such vEdhams which are present in all worlds having all branches, having the goodness of teaching the meanings as they are, will stop with a little engagement in explaining your qualities and cannot explain them completely or beyond that; you are decorated with a divine crown that has fresh divine thuLasi with flowers; Oh one who is having the divine chest which is the eternal abode of SrI mahAlakshmi, who was eternally residing in the lotus flower! What will I say and how will I praise you (Can I sing your sweetness? Can I sing your attachment towards SrI mahAlakshmi)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *OdhuvAr Oththu ellAm* – By saying OdhuvAr, the diversity of qualified individuals is highlighted.
+- *Oththu + ellAm* – rig, yajur, sAma and atharva vEdhams. Thus, all of vEdhams which are classified into multiple branches based on the diversity of students.
+- *evvulagaththu evvevaiyum* – All manifestations in all worlds. Even in svarga lOkam (heaven – abode of indhra) and brahma lOkam (abode of brahmA), vEdham would exist based on the intellect of the residents of those places. For example, SrI rAmAyaNam in brahma lOkam contains unlimited SlOkams, while in our earthly abode, it has 24000 SlOkams.
+- *sAdhuvAy* – being good. goodness for Sabdham (vEdham, word) means revealing the meaning as it is. Alternatively, sAdhuvAy (goodness) could be seen as adjective for pugazh (qualities of emperumAn).
+- *sAdhuvAy nin pugazhin thagai allAl piRidhu illai* – neither does it go beyond your auspicious qualities nor can it experience emperumAn fully. \[Another explanation\] As said in SrIrangarAja sthavam 1.20 “*… varshabindhOrivAbdhau sabandhAth svAthmalAbha: …*” (when rain-drop falls into the ocean, it becomes worthy), when a rain-drop falls into the ocean, it does not pervade all of the ocean! It does not become extinct either \[By reaching the ocean, the rain-drop’s goal is reached; similarly by praising emperumAn, one’s true nature is established\].
+- *pOdhu …* – Even while the vEdhams are trying and giving up, how can I praise this togetherness \[of the divine couple\]? Oh the one who is having flower and divine thuLasi, which is fresh as if it is staying in its natural base \[when flowers are attached to the tree/plant, they would remain fresh\], on your divine crown! The thuLasi flower is living gloriously being crowned! Is this divinely decorated appearance within the limits of my praise?
+- *pUvin mEl …* – Only when pirAtti (SrI mahAlakshmi) is separated, the decorated flowers would be dried. Her togetherness with emperumAn which is a decoration on top of the decoration (that was explained previously) – is that within the limits of my praise? Oh one who has the divine chest which is the abode of SrI mahAlakshmi who felt the lotus flower to be too hot (in comparison to your divine chest)! If only sIthA pirAtti had ever returned to mithilA after marrying SrI rAma \[which never happened\], SrI mahAlakshmi would consider leaving his divine chest and returning to the lotus flower which was her birth place.
+- *en solli yAn vAzhththuvanE* – Is this decoration and togetherness singable in praise by me?
+</details>
 </details>
 </details>

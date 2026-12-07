@@ -1,7 +1,6 @@
 +++
 title = "०९ आरुयिर्पट्टदु ऎनदुयिर्पट्टदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३६ - ०९</summary>
 
 आरुयिर्पट्टदु ऎनदुयिर्पट्टदु  
@@ -14,7 +13,7 @@ title = "०९ आरुयिर्पट्टदु ऎनदुयिर्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > कस्य प्राणेनानुभूतं मत्-प्राणेनानुभूतम्,  
 > महा-दल-तामरस-नयनस्य फलाधरस्यैक ।  
@@ -36,7 +35,7 @@ and my dear life has joined him.
 ई अनुभव दॊरकुवदुण्टे?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्-दीर्घच्छद-सरसिजाक्षस्य बिम्बाधरस्या-
 [[श्चर्यानीलोज्वल|श्चर्यानीलोज्ज्वल]]-जलद-भ-श्रीमरुत्-तीर-धाम्नः ।
@@ -92,20 +91,20 @@ Who has in Teṉkāṭkarai, taken up His abode?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "त्वम् एव किम् एवम् अन्वभवः, गुणानुभवैक-यात्राणां नित्य-सूरीणाम् अप्य् अनुभव-प्रकारो ऽयं किल ?" इत्य् उक्तः, तस्य सन्निधौ स्थितानां तेषां विद्यमानो ऽनुभवो ऽस्माकम् अस्ति किम् ? एतद्-देशे ऽस्माभिर् अनुभूतं क्लेशं तैर् अन्वभावि किम् ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 कस्य [[प्राणेनानुभतं|प्राणेनानुभूतं]] [[मत्प्राणेनानुभ तम् —|मत्-प्राणेनानुभूतम् —]] मयाऽनुभूतं क्लेशं नित्य-सूरिष्व् एको ऽनुभूतवान् अस्ति किम् ? भगवद्-गुणानाम् अभूमौ संसारे मयाऽनुभूतं क्लेशम्, नित्य-विभूतौ विद्यमाना वाऽन्वभवन् किम् ? इत्याह । "अत्र मद्-आत्मनाऽनुभूतं तत्र कस्यात्मनानुभूतम्" इति श्री-भाष्यकारः । "सर्वे गुणानुभवं चेत् कुर्वते ऽस्येदं वैलक्षण्यं कथं संगच्छते" इति [[मपि|मयि]] पृच्छति, "नवोढायाः स्त्रियो भर्तृ-कर-स्पर्शे सति यथा व्याकुलता भवति, तथा ऽस्यानुभवे नव्यत्वाद् भवतीदम्" इति यतिर् अवोचत् । [[प्राणनाशनहेतव|प्राण-नाशन-हेतवः]] उच्यन्ते उपरि - महा-दल-तामरस-नयनस्य फलाधरस्यैक - महद्भिर् दलैर् युक्तेन तामरसेन सदृशाभ्यां नयनाभ्यां रक्तेनाधरेण च युक्तस्य । नील-वर्ण-मेघ-सदृशस्य [[काट्करैमन्िरशालिनः|काट्करै-मन्दिर-शालिनः]] – श्यामलेन वर्णेन युक्तो यो मेघस् तत्-सदृश-विग्रहवतः, तिरुक्काट्करै-रूप-मन्दिर-वतः । श्री-सौन्दर्य-वच्-चतुर्-दीर्घ-भुजस्य - वीरश्रिया सौन्दर्येण च युक्ताः, कल्पक-तरु-शाखा-वत् स्थिताश् चत्वारो मांसला भुजा यस्य तस्य । देव-सागरस्य — देव-पतन-स्थान-समुद्रस्य । देवानाम् उत्पादकस्य । अभिमानिनाम् उत्पादको भोः ! [[अभिनशून्यं|अविनाश-शून्यं]] माम् अनाशयत् । विग्रह-सौन्दर्य तद्-ग्रामे स्थितिं च प्रदर्श्य अमुम् अनाशयत् ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — क्या आपको ही ऐसा दुःखानुभव हुआ है ? गुणानुभव ही जिनकी जीविका है - ऐसे नित्यसूरियों का भी तो यही हाल है ? इस प्रश्न पर, आल्वार कहते हैं कि - इस संसार में मेरे द्वारा अनुभूत क्लेश को क्या वे वहाँ कभी अनुभव किये हैं ?
 
@@ -167,5 +166,83 @@ Who has in Teṉkāṭkarai, taken up His abode?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 To a question, supposed to have been put to the Āḻvār, as to whether all those engrossed with the Lord’s attributes are not in the same plight as he and why he should make much ado about it, this is the Āḻvār’s reply. He avers that even the ‘Nitya Sūrīs’ in Heaven, the Eternal Angels, known for their deep absorption in the Lord’s auspicious traits and incessant communion with Him do not suffer from an infatuation of this kind. The Lord’s delicious Form has brought on this devastation of the Āḻvār’s foul, enthralled by His bewitching eyes and coral lips. The Lord is the ocean which gave birth to a host of things including the minor deities (Celestials).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, when asked “Would he not indulge in this manner with whosoever he interacts with?” AzhwAr says “Did nithyarsUris who are fully immersed in his qualities go through what I went through?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pEr idhazh – having large petal  
+thAmarai – like a lotus  
+kaN – eyes  
+kani – reddish like a fruit  
+vAyadhu – having lips/mouth  
+Or – distinguished  
+kAr ezhil – having dark beauty  
+mEga – like a cloud  
+then – beautiful  
+kAtkarai – thirukkAtkarai  
+kOyil koL – having as residence  
+sIr ezhil – having vIraSrI (bravery) and beauty  
+nAl – four different  
+thadam – huge  
+thOL – having divine shoulders  
+dheyvam – for dhEvathAs  
+vArikku – being the ocean which is the originating place  
+enadhu uyir – my AthmA  
+pattadhu – being immersed as the enjoyable object  
+Ar uyir pattadhu – did the nithyasUris who enjoy him eternally immerse in the same way?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having eyes which resemble a lotus with large petal; his lips/mouth resemble a reddish fruit; he resembles a beautiful cloud having dark beauty; he is having thirukkAtkarai as his residence; he is having four huge, divine shoulders which are having vIraSrI (bravery) and beauty; he is the ocean which is the originating place for dhEvathAs; did nithyasUris, who enjoy such emperumAn, eternally immerse in him the same way that my AthmA immersed in him as the enjoyable object? Implies that the experience with new/beloved person is more enjoyable than prevailing/married person.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ar uyir pattadhu enadhu uyir pattadhu* – Did nithyasUris become immersed as I did in him? Did nithyasUris who reside in nithyavibhUthi (paramapadham) get the experience I got in this material realm which is no place for enjoying bhagavAn? emperumAnAr says “*ingu enadhuyir pattadhu angu Aruyir pattadhu*?” (whatever I experienced here, did anyone experience it there?). nanjIyar mercifully explained – I asked \[parASara bhattar\] “Isn’t everyone engaged in enjoying emperumAn‘s qualities? Why is this distinguished experience for AzhwAr?” he explained “Just a newly married woman will sweat and have goosebumps when coming in contact with her husband, AzhwAr is feeling this way since this experience is new to him \[got it in this birth only\]”
+
+Subsequently, AzhwAr explains how his life was finished.
+
+- *pEr idhazhth thAmaraik kaN kanivAyadhu Or* – One who is having eyes which resemble a lotus with large petal and reddish lips/mouth.
+- *kAr ezhil mEgath thenkAtkarai kOyil koL* – Having a form which resembles dark and beautiful cloud, and having thirukkAtkarai as his abode.
+- *sIr ezhil nAl thadam thOL* – Having four, well-rounded, divine shoulders which resemble well branched out kalpa tharu (celestial tree), having vIraSrI (bravery) and beauty.
+- *dheyva vArikku* – vAri – ocean. The ocean which is the origin for dhEvathAs. The creator of dhEvathAs. One who is the creator of prideful dhEvathAs, finished me who has no pride! He finished AzhwAr by showing his beauty and his presence in this town.
+</details>
 </details>
 </details>

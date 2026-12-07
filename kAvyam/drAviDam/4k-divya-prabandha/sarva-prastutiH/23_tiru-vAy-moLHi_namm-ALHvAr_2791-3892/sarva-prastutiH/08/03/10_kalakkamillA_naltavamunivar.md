@@ -1,7 +1,6 @@
 +++
 title = "१० कलक्कमिल्ला नल्तवमुनिवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९४ - १०</summary>
 
 कलक्कमिल्ला नल्तवमुनिवर् करैकण्डोर्  
@@ -14,7 +13,7 @@ title = "१० कलक्कमिल्ला नल्तवमुनिव
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मोह-शून्य-समीचीन-तपस्विनो मुनयः पारदृश्वानः, कम्प-शून्या दिविषदः सर्वे सेवन्ते । सक्षोभं महासमुद्रं मथितवतः, सुस्पष्टम् [[अस्माभि- स्स्तवनं|अस्माभिस् स्तवनं]] कीदृशं कृत्यं वदत ॥ १० ॥
 </details>
@@ -35,7 +34,7 @@ What can we do? Tell me.
 नानेनु माडबेकॆन्दु हेळुस्वामि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निष्कल्कम् उज्ज्वल-तपो-मुनयस् तु दृष्ट-
 पारा नमन्त्य् अचल-बुद्ध्य् अखिलामराश् च ।
@@ -91,20 +90,20 @@ His glory great, seeing that unto it there is no end.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 अस्य भयं [[परिहर्तुमस्माकं|परिहर्तुम् अस्माकं]] सनकादयो मुक्ता नित्यसूरय एते समीपे स्थित्वा विनियोगं कुर्वन्ति, वयम् अपि दुष्कर-व्यापारात् कर्तुं समर्थाः केचन एवं सति, [[त्वमस्मदर्थ|त्वम् अस्मदर्थं]] भयं मा [[कुवित्युक्तः|कुर्वित्य् उक्तः]] ; [[पूर्व|पूर्वं]] भय-हेतूनाम् एव भय-निवृत्ति-हेतुत्वात्, तान् अनुसन्धाय प्रीतो भवति । [[अस्यामुकसमय|अस्यामुक-समये]] इदं [[भयहेतुर्भवेत्|भय-हेतुर् भवेत्]], [[अमुकसमय|अमुक-समये]] इदं परिहार इति ज्ञानं नास्ति किल ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 मोह-शून्य-समीचीन-तपस्विनो मुनयः - स्वेषां ज्ञाने विषय-प्रयुक्त-क्षोभं विना, महा-तपो-विशिष्टा मननशीलाः सनकादयः । पारदृश्वानः - मुक्ताः । कम्प-शून्या दिविषदः -- [[संसार स्पर्शशून्या|संसार-स्पर्श-शून्या]] नित्यसूरयः । कम्पश् चलनम् । तच् च - संकोचः । सर्वे सेवन्ते -- मुमुक्षवो मुक्ता [[नित्यसिद्धाश्चैते|नित्य-सिद्धाश् चैते]] दास्य-कर्तारः । दास्यं हि स्वामिनो ऽतिशयावहत्वात्, मङ्गलाशासनं [[P252]] भवति । सक्षोभम् इत्य् आदि - महत्तत्त्वं समुद्रो यथा क्षुभ्येत् तथा मथितवतो महाबलस्य । स्नेहिनः स्वयम् अपि यथा रक्ष्या भवेयुस् तथा महाबलवान् । सुस्पष्टम् इत्य् आदि - तस्य प्रकारं साक्षाद् अजानन्तो वयं स्नेहे ऽवगाह्य कात्स्न्र्त्स्न्येन वक्तुम् उद्युक्ता भवामः, इत्य् एतत् किं [[कृतवन्तोऽ- भवाम|कृतवन्तो ऽभवाम]], वदत ? [[पूर्व|पूर्वं]] स्वस्य बलस्य प्रदर्शन-स्थलेषु तत्र [[प्रतिपत्ति|प्रतिपत्तिं]] [[नाकरोदस्यैवाभिधानेन|नाकरोद् अस्यैवाभिधानेन]], इदानीं समाहितो जात इत्य् एतत्-प्रबन्ध-समाप्तेः कर्तव्यत्वाद् वा, ईश्वरस्य जीवनादृष्टेन वा स्यात् ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! सनकादि महर्षि, मुक्तात्मा और नित्वसूरिगण, हमारे समीप रहकर सेवा करते हैं, तथा हम भी दुष्कर कर्मों को करने में समर्थ हैं, अतः हमारे निमित्त आप भय मत करो; इस प्रकार सर्वेश्वर द्वारा आश्वस्त करने पर, पूर्वोक्त उन्हीं चरित्रों का अनुसन्धान कर आल्वार प्रसन्न होते हैं; यह विषय, इस गाथा से वर्णन किया जारहा है ।
 
@@ -160,5 +159,83 @@ His glory great, seeing that unto it there is no end.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It was only when the Lord finally brought home the fact, quite reassuring, that He was carefully attended upon by the most eminent sages like Sanaka, Nandana and others, the ‘Muktas’, released from the bondage of samsāra and the ‘Nityas’, the Eternal Heroes in Heaven, and, above all, His own prowess unlimited, the Āḻvār’s fears were set at naught. But then, it might be asked whether this was not already known to the Āḻvār, endowed by the Lord with perfect knowledge. The love-intoxicated Āḻvār just didn’t know when and what could be the source of his anxiety about the Lord’s well-being and when and how such anxiety would get cleared, as the illustrious Nampiḷḷai would put it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, emperumAn mercifully says “There are many who think about my tenderness etc and care for me; I am also too strong to be cared by anyone”; AzhwAr thinks about it and becomes joyful being relieved from his fear.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Whatever was causing fear in AzhwAr previously, now becomes the reason for the removal of fear and hence AzhwAr becomes joyful. We cannot understand what will cause fear in AzhwAr at a particular time and what will remove the fear at that time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being brahma bhAva nishta (foccussed on brahmam, the supreme being))  
+kalakkam – bewilderment (which is natural in this samsAram (material realm))  
+illA – not having  
+nal thavam – having thapas (penance) in the form of gyAnam (knowledge)  
+munivar – sages sanaka et al  
+karai kaNdOr – (as said in “*sOdhvana: pAram ApnOthi*“) mukthAthmAs (liberated souls) who have reached the other shore (after crossing samsAra)
+
+(due to being untouched by samsAra ever)  
+thuLakkam – wavering \[thoughts\]  
+illA – not having  
+vAnavar – nithyasUris (eternally free souls)  
+ellAm – all  
+thozhuvArgaL – worship and perform mangaLASAsanam (wishing well with care)  
+mA – boundless  
+kadal thannai – ocean  
+malakkam eydha – to agitate  
+kadaindhAnai – omnipotent emperumAn who churned  
+nAm – us  
+ulakka – to see fully  
+pugazhgiRpadhu – and this ability to praise him  
+en seyvadhu – how to do?  
+uraiyIr – Please tell – AzhwAr asks the worldly people.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Sages such as sanaka et al who are not having any bewilderment and are having thapas in the form of gyAnam, mukthAthmAs who have reached the other shore \[liberated\] and all of the unwavering nithyasUris worship and perform mangaLASAsanam to the omnipotent emperumAn who churned the boundless ocean to agitate it; how can we fully see and praise him? Please tell – AzhwAr asks the worldly people.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kalakkam illA nal thava munivar* – Sages such as sanaka et al who are meditators having great penance, and not having any bewilderment which are acquired by worldly pleasures.
+- *karai kaNdOr* – mukthAthmAs.
+- *thuLakkam illA vAnavar* – thuLakkam – shivering. The nithyasUris who have no connection with samsAram. thuLakkam – wavering. That is, contraction \[in their knowledge\].
+- *ellAm thozhuvArgaL* – mumukshus (liberation seekers), mukthAthmAs and nithyasUris are those who serve emperumAn. As service means bringing glories to the lord, it is mangaLASAsanam only.
+- *malakkam …* – The greatly capable lord due to churning the great ocean to agitate it. He is so capable that even those who care for him, are protected by him only.
+- *ulakka …* – While we cannot understand his nature fully, how can we care for him and speak about him fully? Please tell. While emperumAn manifested the same valour previously, AzhwAr did not believe that and feared for it, but why is he feeling satisfied seeing the same now? This is because AzhwAr should complete this prabandham or it can be due to ISvara not sustaining himself \[by AzhwAr being satisfied, emperumAn will sustain himself\].
+</details>
 </details>
 </details>

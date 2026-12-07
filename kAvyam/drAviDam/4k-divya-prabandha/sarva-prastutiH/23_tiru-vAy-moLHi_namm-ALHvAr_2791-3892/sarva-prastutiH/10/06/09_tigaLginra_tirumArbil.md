@@ -1,7 +1,6 @@
 +++
 title = "०९ तिगळ्गिन्र तिरुमार्बिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४६ - ०९</summary>
 
 तिगळ्गिन्र तिरुमार्बिल् तिरुमङ्गैतन्नोडुम्  
@@ -36,7 +35,7 @@ and he will never leave my heart.
 स्वामिय तनगॊप्पुव चिरयुवतियाद लक्ष्मीदेवियु तन्न तेजस्सुळ्ळ वक्षस्थलदल्लिद्दुदरिन्द इन्नू प्रकाशमानवागि हॊळॆयत्तिरुवनु. आ देविय विषयदल्लि अत्यन्त प्रीतियुळ्ळ स्वामियु सेरिरुव स्थळम तम्पागिरुव तिरुवाट्टारु क्षेत्रम. ऎल्ला सेवॆगळन्नू अवनिगॆ माडुवनॆम्ब कीर्ति यन्नुळ्ळ गरुडपक्षियन्नु वाहनवागि उळ्ळवनु. युद्धगळल्लि राक्षसरन्नु निर्नाम माडि, आश्रितराद देवतॆगळन्नु रक्षसिदवनॆम्ब कीर्तियळ्ळ अवनु अल्लनाद नन्नन्नु उपेक्षॆमाडदे नन्नन्नु बिट्टिर लागदवनन्तॆ नन्न मनस्सिनल्लि बन्दुनिन्तु सन्तोष पडुत्तिरुवनल्ला\! इदु एनाश्चर्य इदे सशील्यवॆम्ब गुण\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[भास्वक्षसि|भास्वद्-वक्षसि]] नित्य-यौवन-जुषा देव्या श्रिया भास्वतः
 लक्ष्म्यां मोह-जुषस् सु-रम्य-वसतौ वाट्टारु-पुर्यां वसन् ।
@@ -158,5 +157,81 @@ Stays forever in my despicable heart, with no disgust?
 \(i\) Surely, it is the farthest limit up to which the Lord’s love for His devotees could go; the Lord has chosen to stay firmly and, for ever, in the Āḻvār’s despicable heart, without the slightest disgust or uneasiness.
 
 \(ii\) The Lord, Who has got lodged on His winsome chest Lakṣmī, the Goddess of affluence, stays in cool Tiru-vāṭṭāṟu, with Garuḍa, famed as the very embodiment of Vedas, as His favourite mount. And yet, one of such peerless eminence has chosen to stay, firm and fast, in the Āḻvār’s heart, as if He has nowhere else to go, rather, does not like to go anywhere else. What is at the bottom of this massive love of the Lord? Well, this is what is exercising the Āḻvār’s mind at the moment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr says “emperumAn who is very complete, is not leaving my heart ever, and is not despising me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thigazhginRa thirumArbil – in the naturally shining divine chest  
+thirumangai thannOdum – with lakshmi who is naturally young forever  
+thigazhginRa thirumAlAr – Sriya:pathi who is shining  
+sErvidam – the eternal abode (of his)  
+thaN – rejuvenating  
+vAttARu – thiruvAttARu;
+
+(as said in sthOthra rathnam 41 “*dhAsassakhA*“)  
+pugazh ninRa – one who is the abode for the fame of servitude  
+puL – periya thiruvadi (garudAzhwAr)  
+Urdhi – one who rides
+
+(with the strength of this vAhana (vehicle))  
+pOr – strong in warfare  
+arakkar – rAkshasas’ (demons’)  
+kulam – group  
+keduththAn – one who destroyed  
+en nenjaththu – in my lowly heart  
+igazhvinRi – without any detachment  
+eppozhudhum – always  
+piriyAn – never separates.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvAttARu is the rejuvenating, eternal abode of the shining Sriya:pathi who is with lakshmi who is naturally young forever, in his naturally shining divine chest; emperumAn who rides periya thiruvadi who is the abode for the fame of servitude, destroyed the group of rAkshasas who are strong in warfare; such emperumAn never separates from my lowly heart and remains there without any detachment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thigazhginRa* … – Sriya:pathi, whose divine chest is naturally shining on its own, is shining further due to the togetherness with periya pirAttiyAr who is mercifully residing there. Even others are called “SrImAn” as an honour; it is unlike that here \[it is perfectly true in emperumAn’s case\]; since he is shining with SrI mahAlakshmi, he is known as Sriya:pathi. The rEpam (“Ar”) in the end of thirumAlAr has no specific meaning; it just indicates he is “*thirumAl*” (one who has SrI mahAlakshmi as his consort); as it is said in “*puLLUrdhi*” (one who rides garudAzhwAr).
+- *sErvidam thaN vAttARu* – Having this abode as his residence is as great as being Sriya:pathi.
+- *pugazh …* – periya thiruvadi, the vehicle, who has all fame in him. All the fame remains in him; having this fame is his greatness.
+- *pOr …* – He destroyed the whole clan of rAkshasas in righteous warfare.
+- *igazhvu …* – Instead of holding back considering me to be a samsAri (bound soul), and instead of remaining in my heart for a purpose and leaving it afterwards, he never ever leaves my heart. Just as one who is suffering from bile disease will never give up sandalwood paste, he never leaves me even for a moment.
+</details>
 </details>
 </details>

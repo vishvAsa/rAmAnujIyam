@@ -1,7 +1,6 @@
 +++
 title = "१० ऎन्परंशुडरे\\!ऎन्रु उन्नैयलऱ्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६२ - १०</summary>
 
 ऎन्परंशुडरे\!ऎन्रु उन्नैयलऱ्ऱि उन्इणैत्तामरैगळ्कु  
@@ -14,7 +13,7 @@ title = "१० ऎन्परंशुडरे\\!ऎन्रु उन्न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[मत्परज्ज्योतिरिति|मत्-परञ्ज्योतिर् इति]] [[त्वामाक्रुश्य|त्वाम् आक्रुश्य]] [[त्वयुगलीभूततामरसयोः|त्वद्युगली-भूत-तामरसयोः]], स्नेहेन [[द्रवीभूयोवस्थानं|द्रवीभूयावस्थानं]] तस्मिन् [[तिष्ठत्परं|तिष्ठत् परं]] दत्तवानसि । [[प्रबलभरानारोप्य|प्रबल-भरान् आरोप्य]] पंच [[दिशि दिश्याकृष्य|दिशि दिश्य् आकृष्य]] बाधन्ते पूर्वं समुद्रं [[मथित्वाऽमृतं|मथित्वा ऽमृतं]] [[गृहीतवन्मूर्ते|गृहीतवन् मूर्ते]] [[१|॥ १० ॥]]
 </details>
@@ -33,7 +32,7 @@ O lord who churned the milky ocean and took nectar from it.
 गुत्तिल्लवल्ला\! हिन्दॊम्मॆ क्षीरसागरवन्ने तडॆदु अमृतवन्ने तन्दुकॊट्ट स्वामिये, नन्न प्रीतिय परञ्ज्योतिये ऎन्दु आ ररु कूगिकरॆयुत्तारॆ. अवरु हागॆ करॆयुमदु प्रेमातिशय दिन्द, अवन ऎरडू अडिदावरॆगळ विषयदल्लि अवरु हागॆ प्रेमदिन्द करगिरुमदु अवरु पडॆद भाग्यवॆन्दे अवरिगॆ तिळिदिदॆयन्तॆ. आदरॆ आ भाग्यवन्नु अनुभविसलु ऒन्दु शरीरवन्नू इत्तवनु आ स्वामियेअल्लवे? अष्टे अल्लदॆ आ शरीरद मेलॆ प्रबलराद विषयगळॆम्ब भारवन्नु हॊरिसिदव नू अवने अल्लवे? आ विषयगळिगॆ ऒडॆयराद पञ्चेन्द्रियगळु देहद ऒन्दॊन्दु मूलॆयल्लू सेरिकॊण्डु आऴ्वाररन्नु ऒडॆदु हिंसिसुत्तवॆ. ईग नोम तडॆयलागदॆ आऴ्वाररु अळुत्तिद्दारॆ. ऎन् परञ्जुडरे\! ऎन्नुत्तारॆ आऴ्वाररु. “प्रभुवे\! निन्न अडिगळल्लि सेवॆ माडबेकु ऎम्बु दॊन्दे नन्नआसॆ. आ आसॆगॆ तक्कन्तॆ, बेकाद शरीरवन्नू नीनॆ ननगॆकॊट्टॆ. अदन्ने नॆप माडि कॊण्डु ई पञ्चेन्द्रियगळू नन्नल्लि बन्दु सेरिदम. अमगळ हिंसॆयन्नु नानु ताळलारॆ. नीने अमगळन्नु नियन्त्रिसि, आ हिंसॆयन्नु परिहरिसबेकु.” ऎन्दु आर्तरागि मॊरॆयिडुत्तारॆ. “परं ज्योतिये\! ऎन्दु प्रीतियिन्द सम्बोधिसुत्तारॆ, ईग, श्रीनाथ, नारायण, वासु देव, श्रीकृष्ण, भक्तप्रिय, चक्रपाणे, श्रीपद्मनाभ, अच्युत, कैटभारे, श्रीराम, पद्माक्ष, हरे मुरारे हीगॆल्ल भगवन्तन नाम स्मरणॆयिन्दले कालवन्नु कळॆयुमदु. भक्तर जीवनक्रम हागॆ निन्न नामगळन्नु उच्चरिसुत्तले प्रेमानुसन्धानदल्लि करगि नीरागुत्तिरुमदू नन्न भाग्यवे सरि.” ऎन्नुत्तारॆ. अदे ननगुचितवाद स्वरूप, निन्न पादकमलगळल्लि सेवॆ माडलु अनुकूलवागुवन्तॆ नीनु ई शरीरवन्नित्तुदेनो सरि. आदरॆ नानु ई ऐदु इन्द्रियगळिगे सेवॆमाडबेकागि बन्दि रुमदु नन्न दौर्भाग्य” ऎन्दु दुःख पडुत्तारॆ. नावू नम्म शरीरगळन्नु भगवन्तन सेवॆगागि उपयोगिसबेके विना इतर विषय सुख गळिगागि अवन्नु आश्रयिसबारदु ऎन्दु आऴ्वाररु नमगे सन्देश नीडुत्तिद्दारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वाम् आक्रुश्य सदा मदीय-परम-ज्योतिस्-स्वरूपेति ते
 पादाब्ज-द्वय-रागतो द्रवति मय्य् अन्यं भरं चाप्य् अदाः ।
@@ -86,20 +85,20 @@ Poor me, pulling indifferent directions, alas! I can hardly bear.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 दासस्य विरोधिनो [[विषयानुभवस्यानुकूलं|विषयानुभवस्यानुकूलं]] देहं दत्तवान् [[तेनैव|तेनैव]] हेतुना [[पंचेन्द्रियाणि|पञ्चेन्द्रियाणि]] बाधन्ते तानि [[परिहृत्यानुगृहाणेत्यार्त्या|परिहृत्यानुगृहाणेत्य् आर्त्या]] [[सहाक्रोशति|सहाक्रोशति]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[मत्परं ज्योतिरित्यादि|मत्-परञ्ज्योतिर् इत्यादि]] - मम [[त्वद्विग्रहसौन्दर्य|त्वद्-विग्रह-सौन्दर्यं]] [[प्रदश्यपकृतवन्निति|प्रदर्श्योपकृतवद् इति]] त्वां [[प्रत्यक्रममा- क्रुश्य|प्रत्यग्रम् आक्रुश्य]] । [[त्वद्युगलीमूततामरसयोरित्यादि|त्वद्युगलीभूत-तामरसयोर् इत्यादि]] -- परस्परं सदृशयोः द्वयोः [[कान्तिमत्कुसुमयोरिव|कान्तिमत्-कुसुमयोर् इव]] [[स्थितयोस्तव|स्थितयोस् तव]] [[श्रीचरणयोर्भोग्यतानुसन्धानेन|श्री-चरणयोर् भोग्यतानुसन्धानेन]] [[प्रेमपारवश्येन|प्रेम-पारवश्येन]] [[द्रवीभूय|द्रवीभूय]] [[जलतयाऽवस्थानमस्या- त्मनः|जलतया ऽवस्थानम् अस्यात्मनः]] स्वरूपं भवेत् । [[तस्मिंस्तिष्ठत्परं|तस्मिंस् तिष्ठत् परं]] दत्तवानसि - स्वरूपे एतादृशे सति [[त्वत्तो|त्वत्तः]] [[दूरीकृत्य|दूरी-कृत्य]] विषयेषु नीत्वा प्रवेशयितुं शक्तं शरीरं दत्तवानसि । [[त्वदनुभवनिदानत्वेन|त्वद्-अनुभव-निदानत्वेन]] देहं [[दत्तवांस्त्वं|दत्तवान् त्वं]] तदेव मम नाशस्य निदानमभवत् । राजपुत्र-शिरसि [[किरीटमपाकृत्यारं|किरीटम् अपाकृत्यारं]] निधाय मार्गे स्थापिते, [[मूलानभिज्ञा|मूलानभिज्ञा]] भारं वाहयन्तो [[गच्छेयुर्यथा|गच्छेयुर् यथा]] तथा [[भवतीदं|भवतीदं]] [[भगवदनुभवानुकूलतया|भगवद्-अनुभवानुकूलतया]] दत्तं [[शरीरमिन्द्रियाणां|शरीरम् इन्द्रियाणां]] दास्यं [[कर्तु|कर्तुं]] योग्यं जातम् । [[अरमिति|अरम् इति]] - [[भारवाहकैर्मस्तके|भार-वाहकैर् मस्तके]] [[भारका- ठिन्यप्रयुक्तपीडाया|भार-काठिन्य-प्रयुक्त-पीडाया]] अभावाय [[भारमस्तकयोरन्तरा|भार-मस्तकयोर् अन्तरा]] [[चक्राकारं|चक्राकारं]] [[वस्तूच्यते|वस्तूच्यते]] । [[शरीररूपमरं|शरीर-रूपम् अरं]] दत्तवानसि । [[प्रबल भारानित्यादि|प्रबल-भारान् इत्यादि]] - "अप्राप्तेषु [[विषयेष्वन्वगच्छ' मिति|विषयेष्व् अन्वगच्छम्" इति]] किम् [[इदानीमहं|इदानीम् अहम्]] बिभेमि ? [[वहनक्षमो|वहन-क्षमो]] भार [[आरोपितश्चेन्न|आरोपितश् चेन् न]] वहामि किम् ? [[प्रबलभारानारोप्य|प्रबल-भरान् आरोप्य]] । [[अति- गुरून्|अति-गुरून्]] [[भारानारोप्य|भारान् आरोप्य]] । पंच ते च - [[एकौ द्वौ वा चेदहं|एको द्वौ वा चेद् अहम्]] न सहे किम् ? । [[दिशि दिश्याकृष्य-|दिशि दिश्य् आकृष्य]] [[P20]] एते सर्वे एकां दिशं [[गन्तुमाकर्षेयुश्चेदहं|गन्तुम् आकर्षेयुश् चेद् अहम्]] मन्दं मन्दं न गच्छेयं किम् ? । बाधन्ते - स्वामी चेत् सुसहं बाधेत । एकस्य दुर्बलस्य [[शिरस्यतिभारमारोप्य|शिरस्य् अति-भारम् आरोप्य]] परितः स्थित्वा [[स्वस्वमार्गे|स्व-स्व-मार्गे]] आकृष्य गन्तुं [[यथा विचारयेयुस्तथा|यथा विचारयेयुस् तथा]] भो [[एतान्यपि|एतान्य् अपि]] । [[पूर्व समुद्रमित्यादि|पूर्वम् इत्यादि]] - समुद्रं [[पीड- यित्वा|पीडयित्वा]] [[ततोऽमृतं|ततो ऽमृतं]] स्वीकृत्य, [[प्रयोजनान्तरपरेभ्योऽपि|प्रयोजनान्तर-परेभ्यो ऽपि]] दातुं [[समर्थैर्महाबाहुभिर्युक्त|समर्थैर् महा-बाहुभिर् युक्त]] ! । [[ममे- न्द्रियाणि|ममेन्द्रियाणि]] दूरं प्रधाव्य, [[समुद्रमथनसमयीयालङ्कारेण|समुद्र-मथन-समयीयालङ्कारेण]] सह तव विग्रहं प्रदर्शयितुं शक्नोषि न किम् ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'भगवन् ! आप ने इस दास को, स्वरूप - विरोधी विषयानुभव के अनुकूल शरीर प्रदान किया है, इसी कारण ये पाँच इन्द्रियाँ सता रही हैं, उन्हें हटाकर मुझ पर कृपा कीजिये' यह कहते हुए आल्वार, इस गाथा में आर्त होकर आक्रोश करने लगते हैं ।
 
@@ -161,5 +160,94 @@ Poor me, pulling indifferent directions, alas! I can hardly bear.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Alvar is puzzled how the Lord gives nectar to some and the sense-bound body to some, like unto a deadly poison. The very body, dowered by Him for God-enjoyment, has deteriorated into a facile field for the foul play of the domineering senses, each pulling in a different direction; oh, what a tragic picture, like unto a Prince standing on the road-side, wearing a head-gear for carrying load, iṅ place of his regal crown, being forced by strangers to carry their loads!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr cries out with great anguish saying “You gave me this body which is a hurdle to serve you and is apt for worldly enjoyment; due to that, these five senses are tormenting me immensely; you should mercifully eliminate them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mun – previously  
+paravai – the expansive ocean  
+kadaindhu – churned  
+amudham – nectar (which is the essence of that ocean)  
+koNda – accepting and offering it (to dhEvas)  
+mUrththi – Oh one who is having lordship!  
+en – for me  
+param sudarE – Oh infinitely radiant enjoyable entity!  
+enRu – saying so  
+unnai – seeing you  
+alaRRi – calling you incohesively due to \[my\] attachment  
+un – your  
+iNai – mutually fitting  
+thAmaraigatku – for the pair of divine feet  
+anbu – out of love  
+urugi – becoming fluid  
+niRkum – remaining  
+adhu – that state of perfect essence  
+niRka – while that is the nature  
+sumadu – body which is a baggage \[burden\]  
+thandhAy – you gave;
+
+(due to that)  
+van – very strong  
+parangaL – sensual pleasures  
+eduththu – using  
+aivar – five senses  
+thisai thisai – the directions of their liking  
+valiththu – pulling  
+eRRuginRanar – tormenting.  
+O – what a disaster!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While I have attained the ultimate, fluid \[melted\] state out of love towards your mutually fitting pair of divine feet, saying incohesively due to attachment “Oh one who previously churned the expansive ocean, accepting the nectar and offering it to the dhEvas, and who is having lordship! Oh infinitely radiant enjoyable entity for me!” , you gave this body which is a baggage; due to that, the five senses are using the very strong sensual pleasures to torment me by pulling me to the directions of their liking. What a disaster!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en param sudar …* – Calling you saying incohesively “Oh one who is favouring me by manifesting your beautiful form”.
+- *un iNaith thAmarai …* – It is the true nature of this AthmA to be in a fluid \[melted\] state having experienced the enjoyability of your divine feet which appear like a pair of fresh flowers which are mutually fitting.
+- *adhu niRkach chumadu thandhAy* – While this is my true nature, you gave me this body which would push me away from you and engage me in worldly pleasures; you gave me this body to let me enjoy you; but the same body led to my loss. If the crown of a prince was removed and a baggage \[which is a burden\] was placed on his head, those who don’t know that he is prince, will use him in their service. \[Similarly\] The body you gave me to experience you, is now serving the senses. You gave this body, which is the baggage.
+- *van parangaL …* – Am I fearing that I am engaged in inappropriate matters? \[No\] If I am given manageable burden, can I not bear it? Placing heavy baggage.
+- *aivar* – I can manage if they were just one or two \[but they are five\].
+- *thisai thisai valiththu* – Will I not move slowly, at least if they all pulled me in the same direction?
+- *eRRuginRanar* – \[present tense\] If one is the owner, one may pause for a bit before harming again. These senses will place heavy baggage on a weak person, will surround him from all sides and pull from all directions.
+- *mun paravai …* –  Oh one who is having great shoulders to churn the ocean, extract the nectar from it and distribute them to the dhEvas who were interested in ulterior aspects \[instead of kainkaryam to emperumAn\]! You have not driven out my senses fully and manifested the beautifully decorated form which you assumed during the churning of the ocean!
+</details>
 </details>
 </details>

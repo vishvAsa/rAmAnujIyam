@@ -1,7 +1,6 @@
 +++
 title = "०७ पादङ्गळ् मेलणि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२७ - ०७</summary>
 
 पादङ्गळ् मेलणिबूत् तॊऴक्कूडुङ्गॊल् पावैनल्लीर्,  
@@ -14,7 +13,7 @@ title = "०७ पादङ्गळ् मेलणि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > पादयोरुपरि समर्प्य पुष्पाणि सेवा संभवेद् वा सालभञ्जिकाः समीचीनाः,  
 > सागर-विस्तीर्ण-तटाकेषून्नतानि तामरसानि [[कलाराणि|कह्लाराणि]] ।  
@@ -38,7 +37,7 @@ of the dear god?”
 ऒळ्ळॆय गुणवतियराद युवतियरे, सागरदन्तॆ विस्तारवाद तटाकगळल्लि सिद्धवागिरुव ऎत्तरवाद कॆन्दावरॆ हूगळन्नू, कन्नैदिलॆ हूगळन्नू, तायन्दिर तेजस्सिन मुखगळन्नू कण्णन्नू हॊन्दिकॊळ्ळुवन्थवन्नु, तिरुवल्लवाऴ् नाथनू, ई भूमण्डलवन्नु उण्डवनू आद नम्म स्वामियपादगळन्नु पूजिसुवुदु साध्यवागुवुदे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अन्ध्याकारे|अब्ध्याकारे]] सरसि [[बिकस|विकसत्]]-पद्म-कल्हार-पुष्पैर्
 [[नारोमास्वन्|नारी-भास्वन्]]-मुख-नयन-जिद्-[[बल्लबाळ|वल्लवाळ्]]-क्षेत्र-नेतुः ।
@@ -97,13 +96,13 @@ Are studded with flowers fine and the women wear faces bright?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्य [[श्रीचरणयोनित्यं|श्रीचरणयोर् नित्यं]] पुष्पाणि समर्प्य [[नमस्थितुं|नमस्यितुं]] शक्नुमः किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 पादयोरुपरि [[समय|समर्प्य]] पुष्पाणि सेवा संभवेद् वा - श्रीचरणयोर् उपरि पुष्पाणि समर्प्य अस्माभिः सेवायाः करणम् संभवेद् वा । सालभञ्जिकाः समीचीनाः - इमाम् निषेधितुम् अक्षमाः स्तिमितास् तिष्ठन्ति । चित्रे लिखिताकृतय इव स्थिताः । निषेधाकरणात् - प्रीत्या सम्बोधयति । सागरेत्य् आदि - समुद्रवद् अति-महत्सु तटाकेष्व् अन्तरा, औन्नत्यवन्ति तामरसानि [[कलाराणि|कह्लाराणि]] च तद्-ग्राम-स्थानाम् वनितानाम् कान्तिमन्-मुखानि नयनानि च धरन्ति । यद् वा, गोष्ठी-क्रमेण तानि [[बहिष्कतु|बहिष्कर्तुं]] सामर्थ्यवन्ति । वनितानाम् उज्ज्वल-मुखानि नेत्राणि च धरन्ति - ग्रामस्य केदारस्य च वैलक्षण्यम् दुर्ज्ञेयम् भवति । [[तिरुवल्लवा- निनाथस्य|तिरुवल्लवालि-नाथस्य]] - श्रीवैकुण्ठनाथाद् आधिक्यम् । श्रीवैकुण्ठस्य निर्वाहक इति - अन्तःपुरस्य निर्वाहक इत्य् एतावन्-मात्रम् कान्तिमद्-वलयायाम् श्रियि त्वयि चैवाधिवसत्-स्थलं किल; इदम् तथा न भवति, एकस्य वस्त्रम् यत्र सप्त धरेयुस् तत्र व्यर्थ-भू-शोधनार्थम् (गी॰ ७.१७) स्थितस्य स्थलम् । इमाम् भूमिम् भुक्तवतः परत्वम् अनवलोक्य श्रान्तानाम् शरणम् भवति । आपदम् ताम्रशासनम् कृत्वोदरे निधाय रक्षेत् । तत्-कथायाम् श्रोतव्यम् किम् ? । अस्मत्-स्वामिनः - संसार-प्रलयाक्रान्तम् माम् उद्धृत्यैतावन्तम् कृत्वोपकृतवान् । प्रतिदिनम् - पादयोरुपरि समर्प्य पुष्पाणि सेवा सम्भवेद् वा ॥ ७ ॥ [^9_7_2][^9_7_3]
 
@@ -113,7 +112,7 @@ Are studded with flowers fine and the women wear faces bright?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त वामन भगवान् के पादारविन्दों में क्या मैं निरन्तर पुष्प समर्पण कर नमस्कार कर सकूँगी ? यह अभिलाषा, प्रस्तुत गाथा से व्यक्त की जा रही है ।
 
@@ -171,5 +170,92 @@ Are studded with flowers fine and the women wear faces bright?
 
 ता॥ ऎलै सुन्दरिगळाद सखियरे ! समुद्रदन्तॆ विशालवाद तटाकगळल्लि उन्नतवागि बॆळॆदिरुव तावरॆ मत्तु नीलोत्पल-इवुगळु - स्त्रीयर मुख मत्तु नेत्रगळिगॆ समानवागि शोभिसुत्तिरुव श्री संवृद्धिपुरक्कॆ नायकनाद (प्रळयकालदल्लि जगद्रक्षकनाद) नम्म स्वामिय पादगळमेलॆ अलङ्कृतवाद पुष्पवन्नु प्रतिदिनवू सेविसुव भाग्यवु नमगॆ उण्टागुवुदो ? 
 नवम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki says “Would we eternally pray by placing flowers at the divine feet of emperumAn who is mercifully standing in thiruvallavAzh?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “Would we at least worship the flowers which were worn by Apathsakan (companion in difficult situations), the lord of thiruvallavAzh which is having attractive ponds?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Odham – like ocean  
+nedu – vast  
+thadaththuL – in ponds  
+uyar – tall  
+thAmarai – lotus  
+sengazhunIr – red lily  
+mAdhargaL – women  
+vAL – having radiance  
+mugamum – beauty of the face  
+kaNNum – beauty of eyes  
+Endhum – reflecting  
+thiruvallavAzh – for thiruvallavAzh  
+nAdhan – being the lord  
+i – this  
+gyAlam – world  
+uNda – with the incident of his consuming and protecting from total deluge  
+nam – for us  
+pirAn thannai – appearing as our benefactor  
+nAL thoRum – eternally  
+pAvai – like a doll  
+nalleer – oh beautiful ladies who are having features!  
+pAdhangaL – divine feet  
+mEl – on  
+aNi – wearing  
+pU – at least the flower  
+thozha – to worship  
+kUdum kol – will it be possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvallavAzh is having ponds which are vast like ocean, with tall lotus and red lily flowers which reflect the radiance from the beautiful face and eyes of the ladies. emperumAn, who is the lord of such thiruvallavAzh consumed and protected the world from total deluge. Hence he is appearing as our benefactor. Oh beautiful ladies who are having features like a doll! Will it be possible to at least worship the flower which is on the divine feet of such emperumAn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAdhangaL mElaNi pUnthozhak kUdum kol* – Will it be possible for us the decorate his divine feet with flowers and worship him?
+- *pAvai nalleer* – Three explanations – 1) The ladies who appear like doll to not have the ability to stop her. 2) They appear like an \[beautiful\] art work. 3) parAnguSa nAyaki is conversing happily with them since they are not stopping her.
+- *Odham …* – In the ponds which are as vast as the ocean, the tall lotus and red lily flowers reflect the radiantly beautiful faces and eyes of the ladies of the town \[both the flowers and beauty of ladies are comparable\]. Alternative explanation – as in a great scholarly assembly ignorant people will be discarded, the beauty of the town discards everything else \[such as the beauty of tall lotus and red lily flowers, the radiance of the beautiful faces and eyes of the ladies\].
+- *mAdhargaL vAL mugamum kaNNum Endhum* – It is difficult to distinguish between the \[beauty of the\] town and fertile fields.
+- *thiruvallavAzh nAdhan* – Superior to SrIvaikuNtanAthan. Being the lord of SrIvaikuNtam means being the lord of antha:puram (private quarters of the queen) only, since it is said in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilA niRpa*” (While SrImahAlakshmi, the one who is having distinguished forearms with ornaments like bangles, and you stand alone; but this samsAram (material relam) is unlike that, it is barren land where one person’s clothes are to be shared by seven persons \[and you are mercifully here to help everyone here\].
+- *i gyAlam uNda* – Without considering his own supremacy, he will be the abode of those who are suffering. Just considering the danger, he would place everyone in his stomach and protect them.
+
+When asked “Was this only heard in history?”, parAnguSa nAyaki replies,
+
+- *nam pirAn* – emperumAn who rescued me who was consumed by the deluge of samsAram and brought me up to this stage.
+</details>
 </details>
 </details>

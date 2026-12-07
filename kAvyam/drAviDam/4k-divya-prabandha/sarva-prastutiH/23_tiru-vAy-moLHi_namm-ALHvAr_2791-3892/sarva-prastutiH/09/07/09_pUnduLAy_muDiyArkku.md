@@ -1,7 +1,6 @@
 +++
 title = "०९ पून्दुळाय् मुडियार्क्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४७ - ०९</summary>
 
 पून्दुळाय् मुडियार्क्कु प्पॊन्नाळिक्कैयार् क्कु  
@@ -14,7 +13,7 @@ title = "०९ पून्दुळाय् मुडियार्क्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > सुन्दर-तुलसीक-शिरसः स्वर्ण-चक्र-हस्तस्य, जल-धृत-बाल-सारस ! तिरु-मूलिक्कल-स्वामिनः ।  
 > धृताभरण-स्तन-वैवर्ण्यं प्राप्य ममोभयोः कुसुम-नयनयोर् जले पूर्णे,  
@@ -38,7 +37,7 @@ It isn’t fair that you loved her and left her.’”
 नीरिनल्लि तेलाडुव ऎळॆय कुरुहु पक्षिये\! सुन्दरवाद तुळसिय मालॆयन्नु तन्न मडि यल्लि धरिसिरुव, सुन्दरवाद सुदर्शनचक्रवन्नु तन्नकैयल्लि धरिसिरुव, तिरुमूऴिक्कळन्नल्लि वासि सुव नन्नस्वामिगॆ हेळिरि. ऎदॆयल्लि हारगळन्नू इतर आभरणगळन्नू धरिसि, मरॆसिकॊण्डिरबेकाद नन्नस्तनगळु ईग अवन विरहदिन्द आकारवन्नू सौन्दर्यवन्नू कळॆदुकॊण्डु विवर्णवागि, नन्न जोडि कमलदन्था कण्णुगळल्लि नीरुतुम्बिरलु नन्नस्वामियु नन्नन्नु हीगॆ बिट्टु होगिरुमदु अवन स्वरूपक्कॆ तक्कुदल्ल ऎन्दु केळिरि.” ऎन्दु हेळुत्ताळॆ पराङ्कुशनायकि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृश्यां श्री-तुलसीं स्व-मूर्ध्नि दधतश् चक्रं मनोज्ञं करे
 तोयोढ-सु-बाल-सारस ! हरेः श्री-मूळि-धामौकसः ।
@@ -87,13 +86,13 @@ And my breasts bedecked, lose their lustre fine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 एकं सारसं प्रति, निरतिशय-भोग्यः स्वयं गच्छति चेत्तदा स्वमादाय गमनं, स्वस्य दयाया अनुरूपं किम् ? इति विज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 सुन्दर-तुलसीक-शिरसः - श्री-शिरसो ऽलंकारस्य बलयस्य प्रकारः । स्वर्ण-चक्र-हस्तस्य - श्री-हस्तस्य वलयमिदम् । जल-धृत-बाल-सारस - अधिक-जले, धरण्याम् इव [[संचा- रक्षमबालसारस|सञ्चार-क्षम-बाल-सारस]] ! । तव गमन-सामर्थ्येन जायमानं फलम् अहं प्राप्स्यामि किल । मध्ये जले मध्य-भित्तौ सत्यपि निवेशो न कर्तव्यः किल तव । तिरु-मूलिक्कल-स्वामिनः - वलय-वद्-आभरण-वच्च तद्ग्रामे स्थितिरपि सौन्दर्यस्य निदानं भवति । तानि यथा विग्रहस्याभरणम्, तथा शीलं स्वरूपस्याभरणं किल । सौन्दर्य गुणाश् चैकरूपाः किलात्र विषये । धृताभरण-स्तन-वैवर्ण्यं प्राप्य - आभरणानि धर्तुं योग्यः स्तनो वैवर्ण्यम् अधरत् । आभरणानि संश्लेषार्थम् अपाकर्तव्यानि, इदं संश्लेषं विना नापाक्रियेत । व्यतिरेक एवम् अवस्थानं किल स्त्रीत्वं नाम; एवम् अवस्थित्य्-अभावे पुंस्त्वाद्वयावृत्तिर् न स्याद्धि । ममोभयोः कुसुम-नयनयोर् जले पूर्णे - युगलीभूत-[[कुसुमवस्थिते|कुसुमवद्-अवस्थिते]] मम नयने । स्व-सौन्दर्यैक-लक्ष्ये नयने, शोकाश्रु-लक्ष्ये जाते । तेनोक्त-प्रकारं ज्ञात्वा स्थितत्वाद् वदति, अन्यथा स्वकीयनयनस्यैवं कथनमनुचितं किल । जले पूर्णे ---आनन्दाश्रु-योग्ये नयने शोकाश्रु-पूर्णे जाते । स्वयम् — सुन्दर-तुलसीक-शिरसः, स्वर्ण-चक्र-हस्तस्य, [[तिरुमूलिक्कलस्वामिन|तिरु-मूलिक्कल-स्वामिनः]] इत्य् उक्त्वा, 'स्वयम्' इति वदति किल । 'सुन्दर-तुलसीक-शिरसः [[स्वर्णचक्रहस्तस्यeत्युक्तत्वात्|स्वर्ण-चक्र-हस्तस्येत्य् उक्तत्वात्]] विग्रहसौन्दर्यमुक्तम्, 'तिरुमूलिक्कल-स्वामिनः' इत्युक्तत्वात् - गुण उक्तः एवम्भूतविग्रह-सौन्दर्यगुणवान् स्वयम् । 'स्वम् आदाय दूरीभवनम्' इत्येतत् स्वस्य विश्लेष आवश्यकश् चेत् 'एतद्विग्रहविश्लेषं प्राप्ता न जीवेयुर्' इति तं विहाय किल गन्तव्यम् । स्वम् आदर्श-मुखे ऽपश्यत् किल । स्वस्य विश्लेष-दशायाम् उपकारं कुर्यादिति किल स्वयं दृष्टः ; 'इमामवस्थामापन्नो नेह पश्यामि राघवम्' (रा॰ आ॰ ५६.२६) इत्य् उक्त-प्रकारेण । 
 
@@ -106,7 +105,7 @@ And my breasts bedecked, lose their lustre fine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में एक छोटे सारस पक्षी के प्रति नायिका कह रही है कि अत्यन्तभोग्य- भूत स्वयं (आत्मस्वरूप से) वे चले गये तो भी अपने शरीर को लेकर जाना क्या उनकी दया के अनु- रूप है ? यह बात उनसे जाकर निवेदन कर दो ।
 
@@ -159,5 +158,88 @@ And my breasts bedecked, lose their lustre fine.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī is so much obsessed with the Lord’s exquisite charm that she feels, it was hardly fair of Him to have got away from her, after their erstwhile union, without leaving His body behind! Ludicrous it might seem but it goes to convey that the Nāyakī just cannot bear being apart from the Lord, even for a split second.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki says to a heron which can complete the task it thinks  “You ask emperumAn ‘should you who are perfectly enjoyable not take her along while leaving?'”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Endhu nIr – not being feared by water, sustaining the water  
+iLa – being youthful (which is required for ability to travel)  
+kurugE – Oh heron!  
+pU thuzhAy mudiyArkku – having attractive thiruththuzhAy (thuLasi) on his crown (to highlight his supremacy over everyone)  
+pon – attractive  
+Azhi – thiruvAzhi (divine chakra)  
+kaiyArkku – having in in his hand  
+thirumUzhikkaLaththArkku – one who is present nearby in thirumUzhikkaLam  
+pUN – ornament  
+Endhu – holding  
+mulai – bosom  
+payandhu – having paleness  
+en iNai malar kaN – my eyes which are like a pair of flowers (which blossom on seeing him)  
+nIr thadhumba – filled with sad tears (due to separation)  
+thAm – he (who is having subservience, enjoyability and simplicity)  
+thammaik koNdu – knowing him  
+agaldhal – moving away  
+thagavu anRu enRu – that it does not match his mercy  
+uraiyIrE – tell – she says in respectable way.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh youthful heron which does not fear water but sustains by that water! You tell emperumAn who is present nearby in thirumUzhikkaLam having attractive thiruththuzhAy on his crown and divine chakra in his hand, that I am having paleness in my bosom which is holding ornament and my eyes which are like a pair of flowers are filled with sad tears and that moving away from me does not match his mercy after knowing himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pU thuzhAy mudiyArkku* – This is the decorative garland on the crown.
+- *pon Azhik kaiyArkku* – This is the decorating ring (chakra) for the hand.
+- *Endhu nIr iLam kurugE* – Oh young heron who can walk on vast water, like walking on land! I am trying to attain the result of your ability to travel. Even if this water remains a hurdle for you, don’t hesitate.
+- *thirumUzhikkaLaththArkku* – Just as the garland and the ornament, his presence in the town is also adding to his beauty. Just as those \[garland, ornament\] are ornaments for his form, his simplicity is an ornament for his svarUpam (true nature). Beauty and qualities relate to particular entity.
+- *Endhu pUN mulai payandhu* – The bosom which is supposed to wear ornament is now wearing paleness. Ornaments are removed during union; but this paleness will not go unless there is union. This is the natural quality of a woman in separation; if this is not the case, a woman cannot be differentiated from a man.
+- *en iNai malark kaN nIr thadhumba* – My eyes which resemble a pair of flowers. My eyes which are focussed on his beauty are now the abode of sad tears. As she knows about her eyes from him, she is speaking like this; otherwise it is not apt to praise one’s own aspects.
+- *thadhumba* – My eyes which deserve to get joyful tears are now filled with sorrowful tears.
+- *thAm* – After saying pUndhuzhAy mudiyAr, ponnAzhik kaiyAr and thirumUzhikkaLaththAr, now she is saying thAm (him). By saying “*pUndhuzhAy mudiyArkkup ponnAzhik kaiyArkku*“, she highlighted his physical beauty; by saying “*thiumUzhikkaLaththArkku*“, she highlighted his qualities \[such as easy approachability\]; he who is having such beauty and qualities.
+- *thammaik koNdu agaldhal* – If he wants to go, should he not leave his form and go, thinking “those who separate from this form cannot live”? He knows about his own form having seen it in the mirror. He has seen his own form to help those who separate from him; as said in SrI rAmAyaNam ayOdhyA kANdam 59.26 “*athO nu kim dhu:khatharam sOham ikshvAku nandhanam \| imAm avasthAm Apanna nEha paSyAmi rAghavam \|\|*” (Having attained this state, I am not seeing SrI rAma, the scion of ikshvAku dynasty; what is more sorrowful than this?) one’s sorrow will make one say everything. He is there for the sake of presenting himself, caressing me and protecting me by being close to me when I am in distress. There is no sorrow for me which is greater than being separated from him. dhaSaratha said “I am still not seeing perumAL (SrI rAma).
+
+Alernatively,
+
+- *thAm thammaik koNdu agaldhal* – While he can take me along and leave, can he leave just by himself? If he desires to leave himself, should he leave behind what is owned by him \[me\] and take along what is owned by others \[his forms\]? His form remains as said in jithanthE sthOthram “*bhakthAnAm*” (for the  sake of devotees). AthmA remains as said in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake).
+- *thagavu anRu enRu uraiyIrE* – While he has love and tenderness, you inform him that this is an act of a merciless person. You inform him that he did what is done by one who does not fear killing a woman.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ इङ्गेतिरिन्देर्किळुक्कुऱ्ऱॆन्? इरुमानिलम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६५ - ०४</summary>
 
 इङ्गेतिरिन्देर्किळुक्कुऱ्ऱॆन्? इरुमानिलम् मुन्नुण्डुमिळ्न्द  
@@ -14,7 +13,7 @@ title = "०४ इङ्गेतिरिन्देर्किळुक्�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अत्र संचरतो मम हीनता का महा-महा-पृथिवीं पूर्व भुक्त्वोद्गीर्णवतः, रक्त-सुन्दर-प्रवालाधरस्य रक्त-तामरस-नयनस्य मत्-स्वामिनः।  
 अभिवृद्ध-सुन्दर-गुणा मुखे भवेयुश् चेद् इन्द्रिय-ग्राही विग्रहो मन्-मनसि तिष्ठेच् चेत्, तद्-अनुरूप-पुष्पाणि करे तिष्ठेयुश् चेन् मार्गम् आश्रित्य [[धावितु|धावितुं]] कृपां कुर्याच् चेत् ॥ ४ ॥
@@ -36,7 +35,7 @@ the god who swallowed the large world and spat it out.
 एनु कॊरतॆ?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 का हानिर् मे ऽस्ति लोके चरत इह ततां क्ष्मां पुरोच्चां निगीर्या-
 प्य् उद्गीर्यारक्त-रुच्याधर-मणि-कमलारक्त-दृष्टेर् ममेशः ।
@@ -99,13 +98,13 @@ In the foot-steps of His devotees of great fervour?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 श्रीवैष्णवानां प्रिय-भूतं भगवत्-कैङ्कर्यं [[सिद्धेयच्चेत्|सिद्धयेच् चेत्]], तेषां संचारेण श्लाध्ये ऽस्मिञ् जगति स्थितिर् एव पुरुषार्थ इत्य् आह। "लघु-महा-मनुष्येषु" इत्य् अवोचः, "अत्र" इत्य् अवोचः, इयं तमः-प्रद-महा-भूमिः किल भागवत-कैङ्कर्यस्य वर्धको भगवद्-अनुभवः पूर्णतया सिद्धयेत् परम-पदे किल? इति चेत्, सो ऽनुभवस् तस्य प्रसादेनात्र [[सिद्धये च्चेदत्र|सिद्धयेच् चेद् अत्र]] स्थितौ कश् छेद इत्य् आहेति वा। तत्रत्यानुभवस्यापि तस्य प्रसाद एव किल हेतुः सो ऽत्र लभ्येत चेत् कश् छेद इति भावः।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 अत्र संचरतो मम हीनता का — अपकर्षः को वेत्य् अर्थः। महा-महा-पृथिवीं पूर्व भुक्त्वोद्गीर्णवतः — अधिक-वैशाल्य-शालिनी भूमिं प्रलय-काले उदरे निधाय रक्षित्वा, [[P350]] सृष्टि-काल उपस्थिते उद्गीर्णवतः। रक्त-सुन्दर-प्रवालाधरस्य — प्रलये निपात्यमानेनापि त्यक्तुम् अशक्येन श्रीमद्-अधरेण युक्तस्य। रक्त-सुन्दर-प्रवाल-सदृशः श्रीमद्-अधरः। रक्त-तामरस-नयनस्य मत्-स्वामिनः — माम्, अवलोकनेन "जितम्" इति वक्तारं कृतवतः। उक्त-गुणेन सौन्दर्येण च मां लेखितवतः। अभिवृद्धेत्यादि — सर्वतो व्याप्ताः सुन्दर-कल्याण-गुणा मुखे भवेयुश् चेत्। नदी-प्रवाहवद्-वृद्धिमन्तः प्रविष्टान् वर्धयितुं समर्था गुणाः। इन्द्रिय-ग्राही विग्रहो मन्-मनसि तिष्ठेच् चेत् — सर्वेन्द्रियापहार-क्षमो विग्रहो मन्-मनसि सन्निहितश् चेत्। तद्-अनुरूप-पुष्पाणि करे तिष्ठेयुश् चेत् — तस्य विग्रहस्यानुरूपाणि पुष्पाणि हस्ते तिष्ठेयुश् चेत्। मार्गम् आश्रित्य [[धावितु|धावितुं]] कृपां कुर्याच् चेत् — कैङ्कर्य-मार्गेण गन्तुं कृपां कुर्याच् चेत्, तादृश-कृपा लभ्येत चेत्। मनो-वाक्-कायैस् तस्य चरणयोर् निरन्तरं कैङ्कर्यं कर्तुं तस्य प्रसादो लभ्येत चेत् अत्र संचरतो मम हीनता का? भागवत-प्रीति-रूपं भगवत्-कैङ्कर्यं तस्य [[प्रसा देनात्र|प्रसादेनात्र]] लभ्येत चेन् मम तदेव पुरुषार्थ इत्य् आह ॥४॥ [^10_4_1] (स॰ ३.७ दशकम्)  (स॰ ८.१०) [^10_4_4] (तै॰ शिक्षा ११, स॰ ८.१.३)
 
@@ -115,7 +114,7 @@ In the foot-steps of His devotees of great fervour?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवैष्णवों को प्रिय लगने वाला भगवत्कैङ्कर्य मिल जाय तो उन महानुभावों के चलने-फिरने से श्लाघ्य इस संसार में रहना ही पुरुषार्थ है; यह विषय इस गाथा से वर्णन किया
 ज़ा रहा ।
@@ -178,5 +177,150 @@ In the foot-steps of His devotees of great fervour?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is but meet that the ‘carama parva niṣṭā’, that is, one who adores the Lord’s devotees much to the delight of the Lord, should adore Him also for the gratification of the devotees. Matura Kavi Āḻvār, who knew no God other than Parāṅkuśa (Nammāḻvār), said, in the third stanza of ‘Kaṇṇiṇuṇ Ciṟuttāmpu,’, that there was nothing wrong in his adoring the cloud-hued Lord, for the delectation of Nammāḻvār, His staunch devotee. That song of his would appear to have been inspired only by this song of his master. The Āḻvār’s tongue, which should sing the glory of the Lord’s devotees, now sings His praise; his mind, where the devotees are to be enshrined, now holds the Lord and his hands which should offer flowers at the feet of the great apostles of the Lord, now place those flowers at His lovely feet. This does not, however, constitute any deviation from his arrowed stance of being the vassal of His devotees (Bhāgavata śeṣatva). Verily, it. is but an extension of that, directed towards the pleasure of those devotees themselves, c.f. Śatrugna’s devotion to Śrī Rāma, as but a corollary to the former’s devotion to Bharata, by-on-means detracting from it. See also the elucidation in aphorism 127 of ‘Acārya Hṛdayam’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “If I get to praise and serve emperumAn to please SrIvaishNavas, the ultimate goal for me is to remain here in this world itself which is praiseworthy due to their moving around here”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iru – expansive  
+mA – praiseworthy  
+nilam – universe  
+mun – during the danger of deluge  
+uNdu – consumed  
+umizhndha – while spitting it out (subsequently)  
+sem – reddish  
+kOlaththa – having beauty  
+pavaLam – like coral  
+vAy – divine lip  
+sem – reddish  
+thAmarai – like lotus  
+kaN – having divine eye  
+en – my  
+ammAn – lord  
+pongu – actively  
+Ezh – rising  
+pugazhgaL – his qualities  
+vAyavAy – to be the target of my speech  
+pulan koL – captivating all the senses  
+vadivu – form  
+en – my  
+manaththadhAy – to be in my heart  
+angu – there  
+Ey – matching  
+malargaL – flowers  
+kaiyavAy – to be in hands  
+vazhi – in the path (of service done by bhAgavathas with the three faculties)  
+pattu – being aligned  
+Oda – and act  
+aruLil – if he blesses
+
+(Would I have any desire for paramapadham?)  
+ingE – in this world  
+thirindhERku – for me who is moving around  
+en – what  
+izhukkuRRu – is the insult?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, my lord, is having beautiful, coral-like, reddish, divine lips which consumed the expansive, praiseworthy universe during the danger of deluge and spat it out, and is having reddish, lotus-like, divine eye; what is the insult if he blesses me who is moving around in this world, to be aligned and act in the path to have his actively rising qualities to be the target of my speech, his form which captivates all my senses to be in my heart and to hold flowers matching his greatness in my hands?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ingE thirindhERku* – You said in previous pAsuram “*siRu mA manisar*” and “*ingE*“; but isn’t this world said as in thiruvAimozhi 10.6.1 “*iruL tharu mA gyAlam*” (the world which gives darkness/ignorance)? Isn’t it in paramapadham where one gets to engage in bhagavath anubhavam (enjoying bhagavAn) which leads to bhAgavatha kainkaryam (service to bhAgavathas)? AzhwAr is saying “What is wrong to live here, if we get the same bhagavath anubhavam by his mercy here itself?” Implies AzhwAr saying – even for our experience in paramapadham, his mercy is the reason; if that is received here itself, what is wrong?
+- *izhukkuRRu en* – What is the inferiority?
+- *iru mA nilam mun uNdu umizhndha* – During deluge, placing the greatly expansive universe in his stomach and protecting it, and releasing it during creation.
+- *sem kOlaththa pavaLa vAy* – One who is having beautiful divine lips which will make one not to let go of him even if he pushes one in to the deluge. Reddish, beautiful coral-like divine lips.
+- *sem thAmaraik kaN en ammAn* – One who made me say “jitham” (you have won) by his glance. One who enslaved me by the qualities and beauty mentioned here.
+- *pongEzh …* – pongi – spreading out; kEzh – beauty. To have his actively rising auspicious qualities in my mouth. The qualities which have the agitation of a flood, which can agitate those who entered \[to enjoy them\].
+- *pulan koL vadivu en manaththadhAy* – To have his form which captivates all the senses, in my mind.
+- *angEy malargaL kaiyavAy* – To have flowers matching his form, in my hands.
+- *vazhipattOda aruLil* – If we are blessed to follow the path properly; if we get his mercy so that we get to serve his divine feet with my mind, speech and body.
+- *ingE thirindhERku izhukkuRRu en* – AzhwAr is saying that if he gets bhagavath kainkaryam which is pleasing to bhAgavathas, in this world itself, by his mercy, that will be considered as his purushArtham (attainable goal).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr says “If I get to praise and serve emperumAn to please SrIvaishNavas, the ultimate goal for me is to remain here in this world itself which is praiseworthy due to their moving around here”.
+
+*ingE thirindhERkizhukkuRRen? iru mA nilam mun uNdumizhndha*  
+*sengOlaththa pavaLa vAych chendhAmaraik kaN en ammAn*  
+*pongEzh pugazhgaL vAyavAyp pulan koL vadiven manaththadhAy*  
+*angEy malargaL kaiyavAy vazhipattOda aruLilE*
+
+emperumAn, my lord, is having beautiful, coral-like, reddish, divine lips which consumed the expansive, praiseworthy universe during the danger of deluge and spat it out, and is having reddish, lotus-like, divine eye; what is the insult if he blesses me who is moving around in this world, to be aligned and act in the path to have his actively rising qualities to be the target of my speech, his form which captivates all my senses to be in my heart and to hold flowers, matching his greatness, in my hands?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। अडियार्गळ् इरुक्कुम् इव्वुलगिल् अवर्गळुक्कु उगप्पागुम्बडि आबत्तिल् रक्षिक्कुम् ऎम्बॆरुमाऩुडैय कैङ्गर्यमुम् किडैत्ताल् कुऱैयिल्लै ऎऩ्गिऱार्।
+
+*इङ्गे तिरिन्देऱ्किऴुक्कुऱ्ऱॆऩ्? इरु मा निलम् मुऩ् उण्डुमिऴ्न्द*  
+*सॆङ्गोलत्त पवळ वाय्च् चॆन्दामरैक् कण् ऎऩ् अम्माऩ्*  
+*पॊङ्गेऴ् पुगऴ्गळ् वायवाय्प् पुलऩ् कॊळ् वडिवॆऩ् मऩत्तदाय्*  
+*अङ्गेय् मलर्गळ् कैयवाय् वऴिबट्टोड अरुळिले*
+
+परन्ददाऩ सिऱन्ददाऩ जगत्तै प्रळयाबत्तु वन्द कालत्तिले अमुदुसॆय्दु पिऩ्बु उमिऴुम्बोदु सिवन्द अऴगिय पवळम्बोले इरुक्किऱ तिरुवदरत्तैयुम्, सिवन्द तामरैबोऩ्ऱ कण्णैयुम् उडैयवऩ् ऎऩ् स्वामि। वळर्न्दु किळम्बुगिऱ तऩ् कुणङ्गळ् वाक्कुक्कु विषयमागवुम् नम् पुलऩ्गळैक् कवरुम् तिरुमेऩि ऎऩ् मऩत्तिलेयागवुम् अन्द ऎम्बॆरुमाऩुक्कुत् तगुन्ददाऩ मलर्गळै कैयिले कॊळ्ळवुम् अडियार्गळिऩ् वऴियिले नाऩुम् उडऩ्बट्टु इङ्गे नडक्कुम्बडि अरुळुमागिल् इङ्गे तिरियुम् ऎऩक्कु ऎऩ्ऩ ताऴ्च्चि एऱ्पडुम्? ताऴ्च्चि एऱ्पडादु ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ “”ननगॆ इल्लिये श्रीवैष्णवरन्नु आनंद पडिसलु ऎंपॆरुमानरन्नु हाडि हॊगळलु अवकाश सिक्करॆ, नन्न अंतिम गुरि इदे भूमियल्लि निरंतरवागि इरुवुदु . ई भूमियु अंतहवर चलनदिंदागि निजवागियू प्रशंसॆगॆ योग्यवागिदॆ.  
+**इङ्गे तिरुन्देऱ्किऴुक्कुत्तॆन् इरुमा निलम् मुन् उण्डुमिऴ्‍न्द  
+शॆङ्गोलत्त पवळवाय् च्चॆन्दामरै क्कण् ऎन्नम्मान्  
+पॊङ्गेऴ् पुगऴ्‍गळ् वायवाय् प्पुलन्‍कॊळ् वडिवॆन्‍मनत्तदाय्  
+अङ्गेय् मलर्गळ् कैयवाय् वऴिपट्टोड अरुळिले ॥**  
+ऎंपॆरुमानरु नन्न स्वामि. अवरु सुंदरवाद , हवळदंतह कॆंपाद दिव्य तुटिगळन्नु हॊंदिद्दारॆ. अवुगळु प्रळय कालदल्लि अपायदल्लिरुव ,विस्तारवागुत्तिरुव , प्रशंसॆगॆ योग्यवाद भूमंडलवन्ने नुंगिदरु मत्तु अदन्नु कापाडि , नंतर उगिदरु. अवरिगॆ कॆंपाद तावरॆयंतिरुव दिव्य कण्णुगळिवॆ. अवर कल्याण गुणगळन्नु नन्न मातिनल्लि हेळि, अवर दिव्य रूपवन्नु मनदल्लि तुंबिकॊंडु, नन्न ऎल्ला इंद्रियगळन्नु सूरॆगॊंडु , अवरिगागि अवर श्रेष्ठतॆयन्नु मॆरॆसलु हूगळन्नु नन्न कैगळल्लि हिडिदुकॊंड नन्नन्नु अवरु आशीर्वदिसिदरॆ यारिगॆ एनु कष्टवागुत्तदॆ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- ** “ श्रीवैष्णवुलनु मॆप्पिंचटानिकि भगवानुडिनि कीर्तिंचि सेविंचिना, श्रीवैष्णवुलु नडैयाडिन ई भूमिपैने इक्कडे उंडटं नाकु अत्यंत यॊग्यमैनदि, अत्युन्नतमैन लक्ष्यमु कूडा”, अनि आळ्वारु तॆलुपुतुन्नारु.
+
+इंगे तिरिंदेऱ्किळुक्कुऱ्ऱॆन्?‌ इरु मा निलं मुन्‌ उंडुमिळ् न्द  
+शॆंगोलत्त पवळ वाय् शॆंदामरै कण्‌ ऎन्नम्मान्  
+पॊंगेळ्‌ पुगळ्गळ् वायवाय् प्पुलन्‌ कॊळ्‌ वडिवॆन्‌ मनत्तदाय्  
+अंगेय्‌ मलर्गळ्‌ कैयवाय्‌  वळि पट्टोड अरुळिले
+
+ना स्वामि अयिन भगवानुडु तन अंदमैन पगडमु लांटि ऎर्रटि दिव्य अदरमुलतो प्रळय समयमुलो ई विशाल विश्वान्नि म्रिंगि आपद तॊलगिन तरुवात मरळ तनलो नुंडि बयटकु तीसि ई विश्वान्नि स्थापिस्ताडु. अटुवंटि भगवानुडिकि ऎर्रटि कमलमु वंटि अंदमैन दिव्य नेत्रालु उंटायि; ई प्रपंचंलो संचरिस्तुन्न नाकु, अतडि गुण गणालनु वाक्कुतो कीर्तिंचमनि अनुग्रहिंचि,  दिव्य आकर्षण कलिगि उन्न अतडि स्वरूपमुतो ना इंद्रियालनु कट्टिवेसि, ना हृदयंलो स्थिरपरचि, अतडि गॊप्पतनानिकि सरिपोले दिव्य पुष्पालनु ना चेतुल्लो उंचिते तप्पेमुंदि?
+</details>
 </details>
 </details>

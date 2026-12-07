@@ -1,7 +1,6 @@
 +++
 title = "०३ नीर्मैयाल्नॆञ्जम् वञ्जित्तुप्पुगुन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३० - ०३</summary>
 
 नीर्मैयाल्नॆञ्जम् वञ्जित्तुप्पुगुन्दु ऎन्नै  
@@ -14,7 +13,7 @@ title = "०३ नीर्मैयाल्नॆञ्जम् वञ्ज
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > "प्रकारेण मनो वञ्चयित्वा प्रविश्य आम्,  
 > द्रवीभूतं कृत्वा मम प्राणो भूत्वा मम प्राणं भुक्तवतः ।  
@@ -37,7 +36,7 @@ I do not understand his tricks.
 मधुवन्नु हीरुव हूमगळिरुव, हण्णुगळिन्दलू समृद्धियागिरुव तोटगळन्नू हॊन्दिद दक्षिणद सुन्दर नगरियाद काट्करैयॆम्ब ऊरिनल्लि नित्यवास माडुत्तिरुव स्वामिये\! मळॆ तुम्बि रुव मोडद बण्णदवनाद सुन्दरने\! नन्नन्नु निन्न दासनागि माडिकॊळ्ळुवॆ ऎन्दु हेळिदवनु, निन्नसौशील्य मॊदलाद सद्गुणगळिन्द नन्नप्राणवन्नू आत्मवन्नू वशपडिसिकॊण्डॆ. नन्तर निन्नन्ने नन्न वशवागिरुवन्तॆ तोरिसि, वञ्चनॆयिन्द लीलॆगळन्नू माडि, तोरिसि, नीने दास, नाने स्वामि ऎम्बन्तॆ निन्नसौशील्यवन्नु तोरिसिद्दूअल्लदॆ, इन्नॊन्दुकडॆ, नन्नन्नु सीळिदन्तॆ भेदिसि, कष्ट पडिसुत्तिद्दीय. एनेनो वञ्चनॆय लीलॆगळन्नुमाडि तोरिसि निन्नन्नुबिट्टु इरुमदु नन्निन्द साध्यवागदु ऎम्बन्तॆ नन्न उसिरन्नू प्राणगळन्नू निन्नवश माडिकॊण्डिद्दीयॆ. इदॆल्ला निजवागि नडॆदुदो अथवा नन्नभ्रमॆयो ऎन्दु अरियदवनागिद्देनॆ.” ऎन्दु गॊन्दलक्कॊळगागुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सौशील्याद्यैर् मम च हृदयं वञ्चयन् मां प्रविश्य
 [[छित्वा|छित्त्वा]] भूत्वा मद्-असु-रदतो मे ऽन्तरात्मानम् इष्टम् ।
@@ -86,14 +85,14 @@ In Teṉkāṭkarai, amid lovely gardens, I can’t tell.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 दास्यं स्वीकर्तव्यम् इति प्रविश्य स्व-प्रकारान् प्रदर्श्य सर्वस्वापहारस्य कृतस्य प्रकारान् अनुसन्धातुं क्षमो न भवामीत्य् आह ।  
 > * शीलकार्यं सत्-अधः - इति स्यात् ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 प्रकारेण मनो वञ्चयित्वा प्रविश्य मां द्रवीभूतं कृत्वा - मनो वञ्चयित्वा प्रविश्य माम् - प्रकारेण द्रवीभूतं कृत्वा स शेषी, अहं शेषभूत इति क्रमेण विनियोगः कर्तव्य इति मनो ऽनुमतिमत् कृत्वा, कृत्रिमं कृत्वा प्राविशत्; अक्रमेण प्रविशामीत्य् उक्तौ न सम्मन्येत किल् अयम् । कृत्रिम-करणं नाम - एकम् अभिधाय अन्यस्य करणम् । तत् किम् ? इति चेत्, प्रकारेण - मां द्रवीभूतं कृत्वा - अत्र प्रकारो नाम - अधः स्थित्वा क्रियमाणो विनियोगः, तन्-निदानं शीलं च । माम् - "क्रमेण विनियोगं कर्त्तुम् आगच्छेत्य् उक्तं सत्यम्" इति ज्ञात्वा स्थितं माम् । द्रवीभूतं कृत्वा - द्रवीभावोपयुक्त-प्रकारं कृत्वा । स्वस्याधः स्थित्युपयुक्त-व्यापारैर् विद्धं कृत्वेत्य् अर्थः; अहं जलं यथा स्यां तथा कृत्वेति वा । मम प्राणो भूत्वा मम प्राणं भुक्तवतः - मम धारक इव प्रविश्य मां नाशितवान्; बाधको भूत्वा प्रविशेच् चेद् अयम् नानुमन्येत किल; अनेन सह मिलित्वा भोक्तुं प्रविश्य भोक्ता स्वयम् एवाभूत् । मम प्राणो भूत्वा मम प्राणं भुक्तवतः - मां स्व-व्यतिरेकेणानिर्वाह्यं कृत्वा मां भक्षितवाञ् चेति वा ।
 
@@ -104,7 +103,7 @@ In Teṉkāṭkarai, amid lovely gardens, I can’t tell.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'सेवा स्वीकार की जाय' इस विचार से प्रवेश कर हृदय में अपने गुणों को प्रदर्शित करके सर्वस्व हरण करने वाले श्यामसुन्दर के व्यापारों का स्मरण करने में मैं समर्थ नहीं हो रहा हूं ।
 
@@ -138,5 +137,86 @@ In Teṉkāṭkarai, amid lovely gardens, I can’t tell.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If only the Āḻvār had a prior knowledge of the Lord’s intention to reverse the normal gear and serve him, His born vassal, he would not have allowed Him access to the interior of his heart. Having gained entry, the Lord displayed His amazing simplicity whereby He made the Āḻvār just melt down and dwindle. Having kindled God-love in the Āḻvār, the Lord just devoured him through His all-conquering love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “I cannot think about the ways emperumAn mischievously made me loyal to him and saying ‘I will accept your service’, entering me and fully taking me with his qualities and disorderly activities”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIrmaiyAl – due to revealing the quality of svasvAmi sambandham (property-owner relationship)  
+nenjam – my heart  
+vanjiththu – owning me  
+pugundhu – entering me
+
+(with his activities revealing simplicity, easy approachability etc)  
+ennai Irmai seydhu – melting me  
+en uyir Ay – (with these two aspects) being the one who sustains me  
+en uyir uNdAn – being the one who consumes me  
+sIr malgu – having abundance of honey and flowers  
+sOlai – having garden  
+then – beautiful  
+kAtkarai – due to the presence in thirukkAtkarai  
+en appan – being my benefactor  
+kAr mugil vaNNan than – the monsoon-cloud like greatly generous emperumAn‘s  
+kaLvam – his mischievous act where the means and end are different  
+aRigilEn – I don’t understand it to be in a particular manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn owned me and entered my heart by revealing the quality of svasvAmi sambandham; he melts me, he is the one who sustains me and consumes me; he is my benefactor due to being present in thirukkAtkarai which is having beautiful garden with abundance of honey and flowers; I don’t understand the monsoon-cloud like greatly generous emperumAn’s mischievous act where the means and end are different, to be in a particular manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIrmaiyAl nenjam vanjiththup pugundhu ennai Irmai seydhu* – He convinced me that we should interact in a manner that he is the lord and I am the servitor, and entered my heart through deception; if he had told that their interactions will be contrary to that, AzhwAr would not have agreed. kruthrima (deception) means saying one way and doing it differently.
+
+When asked “What was that?” AzhwAr says,
+
+- *nIrmaiyAl ennai Irmai seydhu* – nIrmai means his humble interactions, and Seelam (simplicity) which is the cause for that.
+- *ennai* – I who was thinking “he will arrive for proper interaction” as truth.
+- *Irmai seydhu* – Make me melt. Saying that emperumAn melted him with his humble actions; or saying that he is causing compassion in my heart; or to make me become fluid.
+- *en uyirAy en uyir uNdAn* – He entered me as if he will sustain me, but ended up finishing me off. AzhwAr would not have agreed for his entry if he entered to cause harm! While both united, emperumAn ended up being the sole enjoyer;
+- *en uyirAy en uyir uNdAn* – Alternative explanation – he made me to be totally dependent on him and consumed me.
+- *sIr malgu sOlai* – Very beautiful garden. The completeness he acquired by uniting with me, is showcased by the garden in his town itself.
+- *then kAtkarai en appan* – One who is sulabha (easily approachable \[due to be being in thirukkAtkarai\]) and nirupAdhika bandhu (eternal relative \[due to being my father\]); one who is present here highlighting the relationship which says that he is determined to fulfil my desire.
+- kAr mugil vaNNan – Due to his union with me, he acquired freshness in his divine form similar to a monsoon season cloud which has absorbed the whole ocean. Just as he desired in thiruvAimozhi 8.5.3 “*thU nIr mugil pOl thOnRAyE*” (you should appear like a pure cloud), emperumAn appeared and allowed AzhwAr to enjoy him, this is how fresh emperumAn was.
+- *than kaLvam aRigilEn* – I don’t understand his actions which are different in the beginning and the end. I don’t understand his act of serving me while he set out to accept service from me.
+- *aRigilEn* – The lord who is greater than everyone else should not interact in this humble manner; am I confused? AzhwAr is talking about what is said in thiruvAimozhi 8.7.3 “*maruL thAn IdhO*” (is this hallucination?) in union.
+</details>
 </details>
 </details>

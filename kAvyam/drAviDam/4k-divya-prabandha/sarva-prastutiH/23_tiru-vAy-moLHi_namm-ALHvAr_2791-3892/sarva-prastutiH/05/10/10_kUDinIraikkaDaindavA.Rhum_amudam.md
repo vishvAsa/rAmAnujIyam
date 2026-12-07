@@ -1,7 +1,6 @@
 +++
 title = "१० कूडिनीरैक्कडैन्दवाऱुम् अमुदम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४१ - १०</summary>
 
 कूडि नीरै कडैन्द वाऱुम्  
@@ -16,7 +15,7 @@ title = "१० कूडिनीरैक्कडैन्दवाऱुम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सङ्गम्य जल-मथन-प्रकारो देवानामृत-भोजनार्थम् असुराणाम्, त्याग-प्रकारम् एव कृत्वा गतस्याश्चर्याणि। अन्तः प्रविश्य मत्-प्राणं द्रावयित्वा भक्षयन्ति यथा तथा स्थितं त्वाम्, अनुभवितुम् उपायं वद विषोरग-शयन! ॥ १० ॥
 </details>
@@ -35,7 +34,7 @@ Tell me how can I come and join you?
 परस्पर वैरिगळादवरन्नु कूडिसि, कडलन्नु कडॆयिसिद रीतियन्नू, अमृतवन्नु देवतॆगळु उण्णुवन्तॆयू, असुररु अदन्नु कुडियद हागॆ विचित्रगळन्नु माडिहोद विस्मयकारक रूपवन्नू, \(नन्न\) अन्तरङ्गवन्नु प्रवेशिसि, नन्न जीववन्नु करगिसि उण्णुत्तिरुव निन्नन्नु \(नानु \) कण्डुकॊळ्ळुव रीतियन्नु, विषद सर्पद हासुगॆयवने, \(ननगॆ\) हेळिकॊडबेकु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 संयुज्यादित्य-[[वेत्यः|दैत्यैर्]] जलधि-मथन-सद्-रीतिम् अवामृतं चा-
 मर्त्याः पातुं सुर-द्विट्-त्यजन-कृत-महोपाय-चातुर्य-यानम् ।
@@ -101,13 +100,13 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 समुद्र-मथन-वैचित्र्यम् अनुसन्धाय शिथिलीभवामि, त्वां धृतिं प्राप्य स्थित्वा ऽनुभवामि येनोपायेन तं वदेत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 सङ्गम्य जल-मथन-प्रकारः — "वयं समभागं कृत्वा [[भुंजमहे|भुञ्जमहे]]" इत्य् असुरैः सङ्गम्य समुद्रस्य मथन-प्रकारः। मथित्वा गृहीत्वा किलास्य प्राणम् अद्रावयत्। देवानामृत-भोजनार्थम् इत्यादि — [[फलसमय|फल-समये]] आगते प्रयोजन-भूतम् अमृतम् अनुकूल-वर्गो देव-जातिर् एव यथा भुञ्जीत, तथाऽऽसुर-प्रकृतयः "अमृतं शुने प्रयच्छ" इत्य् तत् त्यक्त्वा ते यथा ऽनुधावेयुस् तद्-अनुगुणं दर्शनीयं स्त्री-रूपं स्वीकृत्य गतस्य विस्मयनीया व्यापाराश् च।
 
@@ -124,7 +123,7 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मैं, समुद्रमथन की विचित्रता का अनुसन्धान कर शिथिल हो रहा हूं; आगे धैर्य - पूर्वक जिससे आपका अनुभव कर सकूँ उस उपाय को बताने की कृपा करें; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -182,5 +181,87 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 
 पञ्चम शतक. 
 नन्न आत्मवस्तुवन्नु, उरुक्कि-द्रवीकरिसि, उण्णॆडुकिन-भक्षिसुत्तिवॆ. न-विरोधि ध्वंसकवाद विषवुळ्ळ, नाकु-सर्पवाद आदिशेषनन्नु, अण्याने - शयनवन्नागि माडिकॊण्डिरुव स्वामिये, 'र्नि तट्टॆ- निन्नन्नु, नाडुम् - (नानु) नित्यानुभव माडुव वण्ण-प्रकार वन्नु, कॊल्लाम्-(कृपॆयिन्द) हेळु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr prays to emperumAn saying “I become weakened thinking about your amusing activity of churning the ocean; you should let me know the way to sustain myself and enjoy you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUdi – being together with dhEvas (celestial persons) and asuras (demoniac persons)  
+nIrai – making arrangements such as mortar, rope and base to churn the fluid in the milky ocean  
+kadaindha – churned  
+ARum – way  
+amudham – the amrutham (nectar) which appeared there  
+dhEvar – dhEvas  
+uNNa – to drink  
+asurarai – demons  
+vIdum – driving away  
+vaNNangaL – assuming the beautiful form of a damsel etc  
+seydhu pOna – performed  
+viththagamum – amazing aspects  
+Udu – inside  
+pukku – entered  
+enadhu – my  
+Aviyai – AthmA  
+urukki – melting to become fluid  
+uNdiduginRa – consumed;  
+nanju – hurdles for the experience
+
+(one who is having the poison to destroy)  
+nAgam – with thiruvananthAzhwAn (AdhiSEshan)  
+aNaiyAnE – one who is eternally together  
+nin thannai – you  
+nAdum – enjoying eternally  
+vaNNam – way  
+sollAy – mercifully tell
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You remained together with dhEvas and asuras, made arrangements such as mortar, rope and base to churn the fluid in the milky ocean and churned the ocean; the amazing aspects of your assuming the beautiful form of a damsel to let the dhEvas drink the amrutham which appeared there and driving away the asuras; these amazing aspects entered inside my heart and melted my AthmA to become fluid and consumed it \[the AthmA\]. Oh one who is eternally together with thiruvananthAzhwAn who can destroy the hurdles for my experience with you! Mercifully tell me the way to enjoy you eternally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdi nIraik kadaindha ARum* – The way emperumAn brought dhEvas and asuras together telling them “we will divide the nectar amongst ourselves and consume it”. Only by churning the ocean, emperumAn melted his heart.
+- *amudham dhEvar uNNa …* – When the result was to be reaped, emperumAn fed the nectar to the dhEvas and made the asuras ignore the nectar saying “throw that nectar to dogs \[with disregard\]”, by assuming a divine damsel form and have them \[asuras\] chasing that form – such amazing acts of emperumAn. SrIvishNu purANam “*mAyayA mOhayithvA thAn vishNus sthrI rUpamAsthitha:*” (vishNu mesmerized the asuras with his mAyA by assuming the form of a damsel). periya thirumozhi 2.6.1 “*vAnavaraip peNNAgi amudhUttum perumAnAr*” (the great lord who assumed the form of a damsel to feed the nectar to the dhEvas). By the way he churned the ocean and his other amazing acts.
+- *Udu pukku* – Instead of just being at the outer layer, entering into the inner most layer (heart).
+- *enadhu Aviyai* – The AthmA which is explained as in SrI bhagavath gIthA 2.24 “*achchEdhya: … adhAhya*:” (cannot be cut, burnt).
+- *urukki uNdiduginRa nin thannai* – You who melted me to become fluid and finished me. I became weakened thinking about your auspicious qualities, wondering “why is the purushOththama (best among men) doing like this?”. You should tell me a good means to sustain myself and enjoy you. When emperumAn asks “Can I sustain you?”, AzhwAr responds – Have you not let AdhiSEshan (parambhOgi – great snake, great enjoyer) sustain and enjoy you? Similarly, you should mercifully let me also sustain and enjoy you.
+</details>
 </details>
 </details>

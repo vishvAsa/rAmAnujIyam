@@ -1,7 +1,6 @@
 +++
 title = "०६ निन्ऱनरिरुन्दनर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९६ - ०६</summary>
 
 निऩ्ऱऩर् रिरुन्दऩर् किडन्दऩर् तिरिन्दऩर्  
@@ -33,12 +32,20 @@ and he is the mighty one:
 निन्तिरुववरु, कुळितिरुववरु, मलगिरुववरु, अलॆदाडुववरु, निन्तिरदवरु, कुळितिरदवरु, मलगिरदवरु, अलॆदाडदवरु, इवरु, यावागलू ऒन्दे रीतिय ऒप्पुवन्थ सहजस्वभावदवरु, ऎन्दु तिळियलु \(भाविसलु\) अरियदवरु. इवरु, यावागलू ऒन्दे सहजस्वभावदिन्द कूडिरुव नम्म दृढवन्तरे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ये तिष्ठन्ति य आसते चिद्-अचितो ये शेरते यान्ति ये
 तिष्ठन्त्य् आदि-निवृत्ति-भाज उभये ते ते यदीयात्मकाः ।
 नो शक्यः सततैक-शील इति यस् [[स्मतुं|स्मर्तुं]] च सर्वात्मको
 यो ऽस्तित्वेन सदैक-रूप-विभवः श्रीमान् स नः संश्रुतः ॥ ६ ॥
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+[[तिष्यनॊ (७प्पुवेशिसि|तिष्ठन्तो ऽप्य् उपवेशिनो ऽपि]] शयिताश् चार-शीलाश् च ते  
+नोत्तिष्ठन्ति च [[नोवेशिन|नोपवेशिन]] इमे सुप्ता न सञ्चारिणः ।  
+एवं नैक-विध-[[स्वभाव आस्पर्वेश्वर् भाहो !|स्वभाव-सहितास् सर्वेश्वरो भात्य् अहो !]]  
+नित्यं [[चैकदक्किव|चैक-विध-स्वभाव]] इति यत् [[प्रमा रै :|सत्यं प्रमाणैस् स्थिरैः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -145,7 +152,7 @@ We have it on the firm authority of the Vedas, that it is our Supreme Lord, who 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:6. The Lord Śrīman Nārāyaṇa controls the worldly activities**
 
@@ -254,12 +261,14 @@ Moreover, if the content and treatment of this verse is accepted, then the above
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ र्निनर्-निन्तिद्दवु, इरुवन‌- कुळितिद्दवरु, कडिनर्- मलगिद्दवरु, तिरिस्टन‌- सञ्चरिसुत्तिद्दवरु; निलर् निन्तिल्ल, इरु लर्-कुळितिल्ल, किडन्सिलर् मलगिल्ल, तिरिन्सिलर् सरिसुत्तिल्ल; र्ऎम् -यावागलू, ओर् इयल्विनर्- ऒ०दे स्वभाववुळ्ळवरु, ऎन ऎन्दु, निनैवु अरियुव-चिन्तिसलु अशक्यरादवरु- यावागलू ऒ०दे स्वभाववुळ्ळवरु यारॆन्दरॆ ) ऎन्नु- ऎन्दिगू, ओर् इल्नोडु ऒन्दे स्वभावदॊडनॆ कूडि, निन्न निन्तिरुव, ऎष्ट नम्म, तिडर्- (वेदप्रमाणादिगळिन्द सिद्धवाद) दृस्वभाववुळ्ळ सर्वेश्वरनु! (2-ñ-811)---- 
-तिष्यनॊ (७प्पुवेशिसि शयिताञ्चारशीलाश्च ते नोत्तिष्ठन्ति च नोवेशिन इमे सुप्ता न सञ्चारिण एवं नैकविधस्वभाव आस्पर्वेश्वर् भाहो ! नित्यं चैकदक्किव इति य प्रमा रै : ॥ 
-प्रथम दशक. 
-13
+(६) निन्ननरिरुन्दनं किडिन नर्,  
+निलरिरुलर् किडलर् तिरिस्टर्,  
+ऎन्नुमोरियल्लिनरॆन निनै वरियवल्  
+ऎनुमोरियलॊडु निन्नवॆडरे ॥
 
-तागि (यावलोकगळल्लि) नि०तिद्दवरु, कुळितिद्दवरु, मलगिद्द वरु, सञ्चरिसुत्तिद्दवरु- ऒन्देरीतियल्लि निन्तिल्ल, कुळितिल्ल मलगिल्ल, सञ्चरिसुत्तिल्ल. ई प्रकार अवरवरु ऎल्लरू ऒन्दे स्वभावविल्लदवरा गिरुत्तारॆ. नम्म सर्वेश्वरनॊ ऎन्दरॆ, नित्यवू ऒन्दे स्वभाववुळ्ळ वनागि (एकरूपना) प्रकाशिसानॆबुदु सकल वेदवेदान्नादि प्रमाणगळिन्द सिद्धवागिवॆ,
+[[P13]]
+
+**[[तागि|ता॥]]** (याव लोकगळल्लि) [[नि०तिद्दवरु|निन्तिद्दवरु]], कुळितिद्दवरु, मलगिद्दवरु, सञ्चरिसुत्तिद्दवरु-ऒन्दे रीतियल्लि निन्तिल्ल, कुळितिल्ल, मलगिल्ल, सञ्चरिसुत्तिल्ल. ई प्रकार अवरवरु ऎल्लरू ऒन्दे स्वभावविल्लदवरागिरुत्तारॆ. नम्म सर्वेश्वरनॊ ऎन्दरॆ, नित्यवू ऒन्दे स्वभाववुळ्ळवनागि (एक-रूपनागि) [[प्रकाशिसानॆबुदु|प्रकाशिसुत्तानॆम्बुदु]] सकल-[[वेदवेदान्नादि|वेद-वेदान्तादि]]-प्रमाणगळिन्द सिद्धवागिवॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -267,5 +276,142 @@ Moreover, if the content and treatment of this verse is accepted, then the above
 \(i\) In stanzas 4 and 5, the Supreme Lord was shown to be the Sole Architect and Sustainer of the created world of differences (*līlā vibhūti*) and now, in this stanza, He is declared to be the cause of motion as well as rest—‘*pravṛtti*’ as well as ‘*nivṛtti*’.
 
 \(ii\) To a poser whether God, on Whom all our actions or motions are said to be dependent, is again required to bring our activity to rest, Empār replied in the affirmative and brought home the point by citing the example of sage Viśvāmitra, who had pushed King ‘Triśaṅku’, bodily, on to *Svarga*, arresting his fall therefrom and making him stay mid-way in the process.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram starting with "ninRanar irundanar kiDandanar": svAmi DeSikan gives the guNa for this pASuram as 'yatana vaibhavAt' - BhagavAn is the One Who gives the power to the cetana-s to indulge in any kind of activity or desist from any activity - all their actions are bhagavad adhInam - under His total control. SrI Ve'nkaTeSAcArya explains yatana vaibhavam as "cetanAcetana samasta vastu pravRtti nivRttikaLum tat-sa'nkalpa adhInam".
+
+SrImad TirukkuDandai ANDAvan explains the concept involved here by pointing out that He is the antaryAmI in those whose actions include standing, sitting, lying down, or walking. (ninRanar irundanar kiDantanar tirindanar) This covers everything a cetana can do, and these are examples of pravRtti. Those who desist from doing any of these actions - ninRilar, irundilar, kiDantilar, tirintilar (nivRtti) also have Him as their antaryAmI, and so He is responsible for their [[P68]] inactions also. Works and the absence of works are all as He ordains. SrImad ANDavan's words are: niRpadu, utkAruvadu, paDuppadu mudaliya pravRttikaLaic ceikiravarkaLukkum avan antaryAmIyAga irukkiRAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+This pAsuram explains that the actions and inaction of all chith (sentients) and achith (insentients) are under the adhInam (control) of bhagavath sankalpam (divine will of bhagavAn).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+nammAzhwAr explains that all actions/inaction are under bhagavAn‘s control through sAmAnAdhikaraNyam.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Same as vAdhi kEsari azhagiya maNavALa jIyar‘s introduction
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr explained previously that the sustenance of leelA vibhUthi is under the control of bhagavAn. In this pAsuram, he explains that leelA vibhUthi’s pravruththi (actions) and nivruththi (inaction) are working under the divine will of bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninRanar irundhanar kidandhanar thirindhanar – entities which are the abode of the actions of standing, sitting, lying down and walking (are under the full control of emperumAn)  
+ninRilar irundhilar kidandhilar thirindhilar – entities which are the abode of the inaction (not standing, not sitting, not lying down, not walking) (are under the full control of emperumAn)  
+enRum – always  
+oru iyalvinar – having  such quality  
+ena – as  
+ninaivu ariyavar – inconceivable  
+enRum – always  
+oru iyalvodu ninRa – being distinct from all other entities  
+em thidar – our lord who is firmly established by sAsthram (which is the strongest and most authentic evidence)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the controller of all entities for their actions (such as standing, sitting, lying down, walking etc) and inaction (not standing, not sitting, not lying down, not walking etc). Such emperumAn is inconceivable and being distinct from all other entities . He is our lord who is firmly established by sAsthram which is the strongest and most authentic evidence.
+
+Instead of quoting niRRal, iruththal, etc., (the actions), AzhwAr quotes (ninRanar, irundhanar, etc) the persons who have such actions/inaction. This is because actions/inaction always depend on the individual. Since, previously it was established that all chith (sentients) and achith (insentients) are under full control of bhagavAn, here the focus is on the actions/inaction of such entities. A question is raised – it looks OK to say actions require bhagavAn‘s will. But does inaction require his will? Yes, even to be detached from sinful activities, unless bhagavAn allows, such thing cannot be accomplished. So, both actions and inaction require bhagavAn‘s approval.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+This pAsuram explains that the actions and inaction of all chith (sentients) and achith (insentients) are under the adhInam (control) of bhagavath sankalpam (divine will of bhagavAn).
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+- Since bhagavAn has many prakArams (attributes/aspects), he cannot be limited to any one attribute/aspect.
+- “*em*” emphasises personal favour received by AzhwAr from emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- Though ninRanar (one who is standing) etc., are identified instead of niRRal (the action of standing) etc., this pAsuram is focussed on establishing that the actions (and inaction) of everyone are under the control of bhagavAn since the individual entities themselves are under the control of bhagavAn has been previously established. An example is cited for this aspect from yajur vEdham. “*aruNayA pingAkshayA sOmam krINAthi*” (Purchase sOma plant by giving red colored cow with golden eyes). Already it is explained in other places that cow should be given in exchange for sOma plant. So, the important aspect is red color and golden eyes. Similarly, since the all sentient/insentient entities being under full control of bhagavAn has already been explained, the focus is on the actions/inaction of such entities. But if we take this example, sAmAnAdhikaraNyam cannot be explained. So, in this case, it is explained that standing etc are the aspects of jIvAthmA and that jIvAthmA is fully dependent on paramAthmA. Thus, all actions/inaction are under the full control of paramAthmA/bhagavAn.
+- *ninRilar* … – When some one asks embAr “It is understandable that one’s actions are dependent on bhagavAn. But does inaction depend on bhagavAn?” embAr replies “When thrisangu was pushed down from svargam, viswAmithra stopped him from falling. So, even for negating an action, unless bhagavAn‘s will is there, that will not happen”.
+- *enRumoriyalvinar ena ninaivu ariyavar* – Even if one keeps on trying as long as time exists (eternally) he cannot comprehend the true nature/attributes of bhagavAn.
+- *em thidar* – bhagavAn is emphasised greatly in vEdham which is most authentic due to its being apaurushEyam (Note: apaurushEyam means not written by any person – not even by bhagavAn himself. bhagavAn only reveals the eternal vEdham time and again).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsruam. nammAzhwAr explains that all actions/inaction are under bhagavAn‘s control through sAmAnAdhikaraNyam.
+
+*ninRanar irundhanar kidandhanar thirindhanar*  
+*ninRilar irundhilar kidandhilar thirindhilar*  
+*enRumoriyalvinar ena ninaivariyavar*  
+*enRumoriyalvodu ninRa em thidarE*
+
+emperumAn is the controller of all entities for their actions (such as standing, sitting, lying down, walking etc) and inaction (not standing, not sitting, not lying down, not walking etc). Such emperumAn is inconceivable and being distinct from all other entities. He is our lord who is firmly established by SAsthram which is the strongest and most authentic evidence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छटवा पासुरम : नम्माळ्वार समझाते हैं कि कर्म /अकर्म सारे सामानाधिकरण्यम द्वारा भगवान् के नियंत्रण में है।  
+
+*नींरनर इरुंदनर किडंदनर तिरिंदनर *
+
+*निंड्रिलर इरुंदिलर किडंदिलर तिरिंदिलर *
+
+*एँरुमोरियलविनर एन निनैवरियवर *
+
+*एँरुमोरियलवोडु नींर एम् तिडरे *
+
+एम्पेरुमान सारे तत्वों के कर्म (जैसे खड़ा होना, बैठना, लेट जाना, पैदल चलना) और अकर्म (खड़ा न होना, नहीं बैठना, लेटे न रहना , पैदल न चलना) के नियंता हैं।  ऐसे एम्पेरुमान अचिंत्य और सारे अन्य तत्वों से विशिष्ट हैं।  ये  हमारे भगवान हैं जो शास्त्रों से स्थापित किये गए हैं और शास्त्र ही सबसे विश्वसनीय साक्ष्य हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। ऎल्ला प्रव्रुत्ति (सॆयल्बाडु), निव्रुत्तिगळुम् (सॆयल्बडामल् इरुप्पदु) ऎम्बॆरुमाऩिऩ् अदीऩत्तिल् उळ्ळऩ ऎऩ्ऱु सामाऩादिगरण्यात्ताले अरुळिच्चॆय्गिऱार्।
+
+*निऩ्ऱऩर् इरुन्दऩर् किडन्दऩर् तिरिन्दऩर्*  
+*निऩ्ऱिलर् इरुन्दिलर् किडन्दिलर् तिरिन्दिलर्*  
+*ऎऩ्ऱुमॊरियल्विऩर् ऎऩ निऩैवरियवर्*  
+*ऎऩ्ऱुमॊरियल्वॊडु निऩ्ऱ ऎम् तिडरे*
+
+निऱ्ऱल् इरुत्तल् किडत्तल् तिरिदल् आगिय प्रव्रुत्तिगळुक्कु इरुप्पिडमाऩ पॊरुळ्गळुम्, निव्रुत्तिक्कु इरुप्पिडमाऩ पॊरुळ्गळुमाय्, इदऩाले, ऎऩ्ऱुम् ऒरु कुऱिप्पिट्ट तऩ्मैयै उडैयवर् ऎऩ्ऱु निऩैक्क मुडियादवऩाय् इरुप्पाऩ् ऎम्बॆरुमाऩ्। ऎल्लाप् पॊरुळ्गळिलुम् इरुन्दु वेऱुबट्टवऩ्। वेदम् ऎऩ्ऱ उऱुदियाऩ प्रमाणत्ताले अऱियप्पडुबवऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**६.पासुरम्-** ई पासुरदल्लि आऴ्वार् ऎल्ला क्रियॆगळु मत्तु निष्क्रियॆगळन्नु ऎंपॆरुमान् सामानाधिकरण्यद मूलक नियंत्रिसुत्तानॆ ऎंदु विवरिसुत्तारॆ.  
+  
+**निन्रनर् इरुन्दनर् किडंदनर् तिरिन्दनर्  
+निन्रिलर् इरुन्दिलर् किडंदिलर् तिरिंदिलर्  
+ऎन्रुमोरियल्विनर् ऎन निनैवु अरियवर्  
+ऎन्रुमॊरु इयल्वॊडु निन्र ऎम् तिडरे!**  
+  
+ऎल्ला अस्तित्वगळ क्रियॆ ( निल्लुवुदु, कूरुवुदु, मलगुवुदु, नडॆयुवुदु इत्यादि) मत्तु निष्क्रियॆगळन्नू( निल्लदिरुवुदु, कूरुवुदिरदु, मलगुवुदिरदु, नडॆयदॆ इरुवुदु इत्यादि)आ ऎंपॆरुमानने नियंत्रिसुत्तानॆ.  
+ऎल्ला अस्तित्वगळिंदलू विशिष्टनाद, भावनातीतनाद अ ऎंपॆरुमानने नमगॆ नायक ऎंदु प्रबलवाद मत्तु अधिकृतवाद शास्त्र स्थापिसिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** . अन्नि कार्य अकार्यमुलनु भगवान् सामानाधिकरण्यंतो नियंत्रिस्ताडु अनि नम्माळ्वार्लु विवरिस्तुन्नारु.
+
+निन्ऱनर्‌ इरुंदनर्‌  किडंदनर्‌ तिरिंदनर्  
+निन्ऱिलर्‌ इरुंदिलर्‌  किडंदिलर्‌ तिरिंदिलर्  
+ऎन्ऱुमोर्‌ इयल्विनर्‌ ऎन निनैवरियवर्  
+ऎन्ऱुमोर्‌ इयल्वॊडु निन्ऱवॆंदिडरे
+
+‌‌समस्थ तत्वमुल क्रियलनु (निलबडटं, कूर्चोवडं, पडुकोवडं, नडवडं मॊदलैनवि) मरियु निष्क्रियात्मकत चर्यलनु (निलबडकपोवडं, कूर्चोवकपोवडं, पडुकोक पोवडं, नडवक पोवडं) भगवानुडु नियंत्रिस्ताडु. इटुवंटि ऎंबॆरुमान् ग्रहिंच शक्यं कानि विशिष्थतगलिगिनवाडु. प्रामाणिक ऋजुवुलैन शास्त्रमुचे दृढीकरिंचबडिन अतडु ना प्रभुवु.
+</details>
 </details>
 </details>

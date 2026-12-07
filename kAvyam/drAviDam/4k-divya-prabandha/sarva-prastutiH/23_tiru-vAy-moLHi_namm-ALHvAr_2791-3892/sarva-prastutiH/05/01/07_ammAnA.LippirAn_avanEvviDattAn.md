@@ -1,7 +1,6 @@
 +++
 title = "०७ अम्मानाऴिप्पिरान् अवनॆव्विडत्तान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३९ - ०७</summary>
 
 अम्माऩ् आऴिप्-पिराऩ् अवऩ् ऎव्व् इडत्ताऩ्? याऩ् आर्?,  
@@ -14,7 +13,7 @@ title = "०७ अम्मानाऴिप्पिरान् अवनॆ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वामी [[चक्रवानुपकारकः|चक्रवान् उपकारकः]] स [[कुत्रत्योऽहं|कुत्रत्यो ऽहं]] कः, [[यादृशामपि|यादृशम् अपि]] [[महा- पापिष्ठानामपि|महा-पापिष्ठानाम् अपि]] विधौ फलति [[फलत्येव|फलत्य् एव]] । [[हस्तिपशुदुःखं|हस्ति-पशु-दुःखं]] [[निर्वाततवानसीति|निवर्तितवान् असीति]] [[शिरोहस्त|शिरो-हस्तम्]] [[आक्रश्यंव,|आक्रुश्यैव,]] [[सत्यव्यामोहवानभवं|सत्य-व्यामोहवान् अभवं]] [[मदुपकारकोऽपि|मद्-उपकारको ऽपि]] [[मदुपर्यभूत्|मद्-उपर्य् अभूत्]] ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ He joined me with him:
 अवनु ऎन्थ स्थानदल्लिरुववनु\! चक्रायुधवन्नु हिडिदवनु. नानु यारु\! ऎन्थ महापापिगळिगू दैवानुग्रहवु फलिसिये फलिसुवुदु, कण्डिरा\! आनॆय कष्ट \(सङ्कटवन्नु\) नीगिसिदवने ऎन्दु तलॆय मेलॆ कैजोडिसिये, वास्तववाद प्रेमियागिद्देनॆ. भगवन्तनू नन्नल्लि प्रीतियुळ्ळवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स [[चक्रचुपकृतिप्रभुः|??]] क्व [[भव|??]] एष चाहं क्व नु
 प्रसिद्ध-सु-महांहसाम् अपि फलेत् फलोत्के विधौ ।
@@ -110,13 +109,13 @@ Piḻḻai-amutaṉar would exclaim: “How great and worthy He is, the Lord wie
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तत्-कृपया स्वेन प्राप्तं फलं दृष्ट्वा विस्मितः सन् [[भगवत्कृपायां|भगवत्-कृपायां]] वर्तमानायाम्, केषाञ्चित् 'अहम् अयोग्यः' [[इत्यलाभोऽयुक्त|इत्य् अलाभो ऽयुक्तः]] इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 स्वामी - सर्वेश्वरः । [[चक्रवामुपकारकः-|चक्रवान् उपकारकः -]] [[सुदर्शन हस्तताप्रयुक्तं|सुदर्शन-हस्तता-प्रयुक्तं]] सौन्दर्यम्, [[नित्यसूरीननुभावयन्|नित्य-सूरीन् अनुभावयन्]] विद्यमानः । स कुत्रत्यः - स [[कियन्महिमशालिनामनुभाष्यः|कियन्-महिम-शालिनाम् अनुभाष्यः]] ।
 
@@ -131,7 +130,7 @@ Piḻḻai-amutaṉar would exclaim: “How great and worthy He is, the Lord wie
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवत्कृपा से अपने द्वारा प्राप्त फल को देखकर विस्मित होते हुए श्रीसूरि कहते हैं कि - प्रभु कृपा होने पर किसी को भी 'मैं अयोग्य हूँ' अतः मुझे यह लाभ नहीं मिलेगा' इस प्रकार सोचना उचित नहीं है; इस विषय को प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -197,5 +196,103 @@ Piḻḻai-amutaṉar would exclaim: “How great and worthy He is, the Lord wie
 ऊम्, 
 मालार् वननाळडिये मनक्कॆ मन्निनार्, 
 शेलेय कण्णियरु
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr, becoming joyful as a result of the benefit he acquired, says “Even for worst sinners, emperumAn‘s krupA is there, and hence, everyone will get the benefit”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – with the divine hand and divine chakra  
+pirAn – the great benefactor who lets his devotees enjoy him  
+ammAn – natural lord  
+avan – he  
+evvidaththAn – where is he standing (to be not measured and enjoyed even by nithyasUris who have unlimited knowledge)  
+yAn – (the lowly) I (who am doing mischievous aspects in this matter)  
+Ar – what is my capacity?
+
+(this being the case)  
+kaimmA – not seeing the inferior birth of the elephant (which set out to worship your divine feet)  
+thunbu – suffering  
+ozhiththAy – Oh one who eliminated!  
+enRu – saying that  
+kai – hand  
+thalai – placing on top of the head  
+pUsalittE – calling out well  
+meymmAl – having superior love  
+AyozhindhEn – have become;  
+em – reforming me, ignoring my inferior nature  
+pirAn – benefactor  
+en mElAn – become intent on pursuing me;
+
+(thus)  
+e – any  
+mA pAviyarkkum – great sinners  
+vidhi – destiny in the form of unmissable mercy of bhagavAn  
+vAykkinRu – when it sets out to bestow the result  
+vAykkum kaNdIr – will certainly bring the result
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Where is emperumAn who is with the divine hand and divine chakra, the great benefactor who lets his devotees enjoy him, the natural lord standing? What is my capacity? I am calling out well saying “Oh one who eliminated the suffering of the elephant not seeing its inferior birth!” and have become a person with superior love \[towards you\] to have my hands placed on my head \[saluting you\]; such benefactor who reformed me, ignoring my inferior nature, has also become intent on pursuing me; thus, even for the greatest sinners, when the destiny in the form of unmissable mercy of bhagavAn sets out to bestow the result, it will certainly bring the result.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ammAn* – sarvESvaran.
+- *Azhip pirAn* – He who is manifesting the beautiful combination of his hand and the chakra to the nithyasUris.
+- *avan evvidaththAn* – which capable persons can interact with him?
+- yAn Ar – I am even lower than nithya samsAris (eternally bound souls). piLLai amudhanAr used to point high while reciting “ammAn Azhip pirAn” and low while reciting “yAn Ar”.
+- *em mA pAviyarkkum* … – If bhagavAn‘s krupA (mercy) sets out to flow towards even the most horrible sinners, that cannot be stopped. If the flood of his mercy starts flowing, one cannot say “I remain on the shore and I can escape it”.
+
+When asked “How did you surrender to emperumAn?”, AzhwAr says
+
+- *kaimmA* … – The elephant which has no high birth, conduct or knowledge, due to impressions from previous birth, remembered the divine feet of emperumAn when harmed, just like when some one steps on a thorn will naturally cry out “*ammE*” (Oh mother!); emperumAn disregarding his supremacy, at once flew on garuda with dishevelled attire/decorations and protected the elephant; thinking about this mercy of emperumAn saying “what a benefactor he is!”, I \[AzhwAr\] recited these words, which are recited with great emotions by those who are associated with emperumAn, without any such emotion.
+- *kai thalai pUsalittE* – Three explanations – a) placing my hand on my head, I called out from my mouth b) performing anjali \[joined palms\] continuously c) not changing the hand which was placed on the head. On reciting the emotionless words which are recited with great emotions by those who consider the help to elephant as helping themselves being won over by gratitude towards emperumAn, those words penetrated my heart and my fake devotion became real devotion.
+
+When asked “What did he do to you?”, AzhwAr says,
+
+- *em pirAn en mElAnE* – Would emperumAn who truly pursues me (whether I am speaking truth or lies), ever leave me? emperumAn, pursued me as a benefactor and as a hungry person who saw food.
+
+Due to this reason,
+
+- *em mA pAviyarkkum vidhi vAykkinRu vAykkum kaNdIr* – However great sinner one may be, where bhagavAn‘s krupA flows, one cannot escape.
+
+pUsalidugai means calling out well, and joining together.
+</details>
 </details>
 </details>

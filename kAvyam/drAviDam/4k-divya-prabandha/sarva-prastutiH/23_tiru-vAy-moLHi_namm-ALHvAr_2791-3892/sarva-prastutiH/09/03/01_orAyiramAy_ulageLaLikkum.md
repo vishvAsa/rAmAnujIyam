@@ -1,7 +1,6 @@
 +++
 title = "०१ ओरायिरमाय् उलगेळळिक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९५ - ०१</summary>
 
 ओरायिरमाय् उलगेळळिक्कुम्  
@@ -14,7 +13,7 @@ title = "०१ ओरायिरमाय् उलगेळळिक्कु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 एकसहस्र-रूपतया लोकान् सप्त रक्षन्, [[नामसहसवान-|नामसहस्रवान् अ]]द्वितीय-माहात्म्यवान्। मेघ-रूप-श्यामल-समीचीन-विग्रहः, नारायणो ऽस्मद्-उपकारकः स एव ॥ १ ॥
 </details>
@@ -32,7 +31,7 @@ he is truly Narayanan, our dear lord.
 “ऒन्दु श्रीनामवे अदर अर्थवन्नु साविर रीतियल्लि, निर्वाह माडुमदादरॆ, साविर नामगळू अमगळ अर्थगळू ऎष्टिरबहुदु\! इन्था साविर नामगळुळ्ळ अद्वितीयनाद स्वामियु एळुलोकगळल्लिरुव ऎल्लरन्नू ऒब्बॊब्बरन्नागि रक्षिसदे, ऎल्लरन्नू सेरिये रक्षिसुवन्थवनु. हीगॆ साविर श्रीनामगळुळ्ळवनू, अदरिन्द असमानवाद, साटियेइल्लद महिमॆयुळ्ळवनू आदवनू, मळॆतुम्बिद मोडदन्तॆ नीलबण्णदवनूआद अप्राकृतवाद दिव्यशरीरमळ्ळ, नारायणने नमगॆ रक्षकनु. अवने नमगॆल्ल स्वामियु ऎम्बुदक्कॆ बेराव कारणवू बेकिल्ल.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वैकम् एव बहु रक्षित-सप्त-लोका-
 भिख्या-सहस्र-युग-तुल्य-[[महत्व|महत्त्व]]-शाली ।
@@ -81,13 +80,13 @@ Will the functions fulfil of a thousand names.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 "स नारायणः खलु, अस्मद्-अपेक्षितं कुर्याद्" इति निश्चितम् इति [[स्वस्थ|स्वस्य]] श्री-स्वान्तं प्रत्याह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 एकसहस्र-रूपतया - एकैक-श्रीनामान्य् एव सहस्र-मुखेन रक्षणे समर्थानि। "[[ऐश्वर्यस्थ|ऐश्वर्यस्य]] समग्रस्य वीर्यस्य यशसः श्रियः" (स॰ ८.१०.१) (वि॰ पु॰ ६.५.७४) इति - निर्वचन-भेदेनानेक-प्रकारेण रक्षणे समर्थानि किल भवन्ति। लोकान् — रक्षण-प्रसङ्गे, एकैकं रक्षेयुर् इति न, किन्तु लोकं रक्षेत्। सप्त - तत्राप्य् एकं लोकम् एवैति न, सर्वांल् लोकांश् च रक्षेयुः। आश्रितम् एकं रक्षेदित्य् एतद् अस्ति किल तस्य; न तथा श्री-नाम। रक्षन् — अनेन कृतानि पापान्य् अवलोक्य, "क्षिपामि" (गी॰ १६.१९) इति वचनम् अपि कादाचित्कम् अस्ति, तस्य रक्षणम् एकम् एव अस्य स्वभावः। नाम — रक्षणायैकं नामैव भोः! अपेक्षितम्। तादृशानि श्री-नामानि कति सन्ति तस्य? इति चेत्, [[सहस्रवानव्दितीय-|नामसहस्रवान् अद्वितीय-]]माहात्म्यवान् - "देवो नामसहस्रवान्" (स॰ ६.२.११) (महाभारते) इतिवत्। नैकगोमान् इतिवत्। सर्वातिथ्यं कर्तुं विचारयन्तः, ओदनं जलं चान्यूनं सम्पाद्य स्थापयेयुस् तथा, जगद्-रक्षण-चिन्तां कृतवत ईश्वरस्य, तद्-उपायाः सहसं श्री-नामानि भवन्ति। [[कोयिलायत्तान्|कोयिल्-आयात्तान्]] पुत्र-वियोगे श्री-भट्टार्य-श्रीपादयोर् गत्वा स्वस्य शोकः सर्वो ऽपि यथा भासेत तथा निपत्यातिष्ठत्, तदा तेनोक्ता वार्ता [^402_3] [^402_3_1] स्मर्तव्या। सहस्रनामवत्त्वेनागतेन माहात्म्येन युक्तः। तानि कूलङ्कषा-कावेरीव विस्तृततया तिष्ठन्ति चेत्, तानि सर्वाण्य् एक-मुखानि कृत्वाऽनुभवितुम् अनुकूलेन विग्रहेण युक्तस् तिष्ठेत्। मेघ-रूप-श्यामल-समीचीन-विग्रहः — मेघ एव इति जानाति, रूपक-पूर्तेः। श्यामलेन पूर्वं प्रस्तुतस्य नारायणशब्दस्यार्थम् आह।
 
@@ -105,7 +104,7 @@ Will the functions fulfil of a thousand names.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में आल्वार अपने मन से कह रहे हैं कि हे मन ! वे नारायण हैं, अतः हमारे अभीष्ट की पूर्ति अवश्य करेगे ।
 
@@ -170,5 +169,92 @@ Will the functions fulfil of a thousand names.
 \(i\) When it is said that the Supreme Lord bears a thousand names, “Devo nāmasahasravān”, it only means ‘many’ and not literally limited to a bare thousand. When it is said, pointing to a band of valiant warriors of established fame, that each one of them is equivalent to a thousand fighters, we don’t take this figure literally but understand that each one possesses the strength and skill of many. Even so, the Lord bears innumerable names, each of which has the potentiality of several other names and fulfils the multifarious functions of the Lord. Indeed, the holy names of the Lord are most endearing and soothing to a great degree. Koyilāyttāṉ a staunch disciple of Śrī Parāśara Bhaṭṭar had a son, named after the Ācārya, out of love for him. The son, however, passed away, plunging Koyilāyttāṉ in inconsolable grief. Bemoaning his great loss, he cast himself at the feet of the Ācārya who consoled him thus: “I know your grief is so great, because your son bore my name, which is very dear unto you. Now, I ask you not to grieve any more, for I bear that name and am alive to comfort you”, So saying, the compassionate Ācārya got an image made like himself and handed it to the bereaved disciple, to dwell upon lovingly, as a holy Souvenir.
 
 \(ii\) The Lord’s exquisite Form helps one to see. in Him the aggregate of the excellences denoted by His numerous names and enjoy them, all at once. His Form thus impounds His names like the embankment which contains the flooding waters, preventing their erosive excursions in different directions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr mercifully says to his own divine heart “Isnt’ he nArAyaNa? He will certainly fulfil our desire”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As per differences in the meanings highlighted in phrases such as “*sambharthA*” \[vyuthpaththi bhEdham\] and by the different names themselves \[nirvachana/nirukthi bhEdham\])  
+Or – every divine name  
+AyiramAy – in thousand ways  
+ulagEzhu – all types of chEthanas \[sentient beings\] and achEthanas (insentient objects\]  
+aLikkum – protecting  
+pEr – divine names  
+Ayiram – thousand  
+koNdadhu – having  
+Or – distinguished  
+pIdu – greatness  
+udaiyan – one who is having
+
+(what is revealed through these names)  
+kALa kAr Ayina – dark like a black cloud  
+nan – spiritual  
+mEniyinan – having a divine form  
+nArAyaNan avanE – one who has the primary name, nArAyaNa, which is the root of all of those names  
+nangaL – for us  
+pirAn – benefactor
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having thousand distinguished divine names where each one of them is protecting all chEthanas and achEthanas in thousand ways; he is our benefactor having a divine spiritual dark form like that of a black cloud, and has the primary name, nArAyaNa, which is the root of all of those names.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Or AyiramAy* – Each divine name is capable of protecting in a thousand ways. As said in SrIvishNu purANam 6.5.74 “*aiSvaryasya samagrasya vIryasya yaSaSSriya: …*” (Since bhaga means having aiSvarya (opulence), vIrya (valour), kIrthi (fame), sampath (wealth), gyAnam (knowledge) and vairAgyam (detachment)) – by differences based on etymological interpretation of the word, there can be several ways of protection.
+- *ulagu* – While protecting, instead of doing it individually, he will protect everyone.
+- *Ezhu* – Even in that, instead of protecting one world only, he will protect all the worlds. emperumAn would only protect his devotees; such restriction is not there for his divine names.
+- *aLikkum* – There is a possibility for emperumAn to say as in SrI bhagavath gIthA 16.19 “*kshipAmi*” (I push them \[in demoniac births\]) on seeing their sins; but his names are naturally focussed on protection only.
+- *pEr* – Just one name is enough for protection.
+
+When asked “How many such names does he have?” AzhwAr says,
+
+- *Ayiram koNdadhu Or pIdu udaiyan* – As said in mahAbhAratham “*dhEvO nAma sahasravAn*” (The shining emperumAn who has thousand names) just as saying “he has many cows”. Just as one who desires to feed everyone will provide abundance of rice and water, ISvara who thought about protecting the universe, has thousand names as tool for that. Recollect the words of parASara bhattar when kOyil AyththAn lost his son, came to him and fell at his divine feet, with great agony \[kOyil AyththAn was a disciple of bhattar. He named his son as bhattar in memory of his AchArya. When that son died, he came to bhattar with great agony. At that time bhattar said “Don’t worry for the loss of your son who had my name” and made a sculpture of himself and gave that to kOyil AyththAn saying “Now, you keep this for you; I will be with you in this name and form” – this is to highlight that the divine name will be the refuge even in dire situations\] One who has the greatness of having thousand names.
+
+Even if his thousand names are spread out like cauvery river without shores, his form will be such that the names can be brought together, to be enjoyed.
+
+- *kAr Ayina kALa nan mEniyinan* – AzhwAr thinks of emperumAn as cloud itself as the similarity is so close. Being similar to a very dark, black cloud; even this is said since one who steps in to a flooded river will search for a boat to sustain oneself \[here AzhwAr compares emperumAn’s form to a dark cloud\], when explaining emperumAn’s form, a similar object is highlighted; but if we look at his divine form, it has no match otherwise.
+
+When asked “who is this person?” AzhwAr says
+
+- *nArAyaNan* – While gyAna (knowledge), Sakthi (ability) etc are all his qualities, gyAna (knowledge), Anandha (bliss), amalathva (being pure) etc are *svarUpa niRupaka* (that which identifies him); similarly, when asked “Who is *pErAyiram koNdadhu Or pIdudaiyan*?” – where it is said “*innAn*” (this person), AzhwAr says “*nArAyaNan*” – hence this name is his primary identity. Highlighting thousand names, there are three manthrams (nArAyaNa, vAsudhEva, vishNu manthrams) which are said to be primary being vyApaka manthrams (those manthrams which highlight his all pervasiveness); since the other two \[vAsudhEva and vishNu\] are now pushed along with the rest of the names, the predominance of this name can be understood. thirumangai AzhwAr said in thirunedundhANdagam 4 “*andhaNar mAttu andhi vaiththa mandhiraththai*” (sarvESvaran, the secret entity who is kept safely in the knots of vEdhAnthams which are the wealth of brAhmaNas), periya thirumozhi 8.10.3 “*nin thiruvettezhuththum kaRRu nAn uRRadhum*” (I understood after learning your ashtAksharam), periya thirumozhi 1.1.1 “*nArAyaNa ennum nAmam*” (the name, nArAyaNa) and periya thirumozhi 6.10.1 “*namO nAraNam*” (I worship nArAyaNa); nammAzhwAr too stated in thiruvAimozhi 1.2.10 “*vaN pugazh nAraNan*” (nArAyaNa, who is with auspicious qualities) and recited this name only throughout thiruvAimozhi. This is the path taken by vEdhams, AzhwArs and our AchAryas; even for us, there is nothing wrong in pursuing this even now; did we not discard the other two vyApaka manthrams because they were pursued by Sudhras et al \[Saivas and others who were unfavourable towards bhagavAn\] and others \[such as mAyAvAdhis\]? We have to only pursue the path taken by our AchAryas.
+- *nangaL pirAn avanE* – He is the only benefactor who will protect us. By the avadhAraNam (exclusivity indicated by “***E***” in *avanE*), it is indicated that it is not apt for us to pray for our result saying “*kUvudhal varudhal seydhidAy*“.
+</details>
 </details>
 </details>

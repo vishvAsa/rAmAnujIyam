@@ -1,7 +1,6 @@
 +++
 title = "०८ आ नानानानायन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७५ - ०८</summary>
 
 आऩा ऩाऩायऩ्, मीऩो टेऩमुम्,  
@@ -30,7 +29,7 @@ all because he loves devotees like me:
 दनकरुगळन्नु मेयिसुव गोपालनागियू, मीनागियू, वराहनागियू ताने आदनु ऎन्दरॆ, तानु लॆक्कविल्लदष्टु रूपगळे आदनु \(आगिद्दानॆ\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गवां गोपो बभूवापि
 [[मोनः|मीनः]] कोलादयः स्वयम् ।
@@ -40,8 +39,8 @@ all because he loves devotees like me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आमानानायन्  
-गोपवेषधरोऽप्येष स्वयं मत्स्यवराहवत् । अवतीर्णोऽभवन्मह्यमवतारा असङ्ख्यकाः ॥
+[[गोपवेष धरो७ ष|गोप-वेष-धरो ऽप्य् एष]] स्वयं [[मत्तु|मत्स्य-]]वराह-वत् ।  
+[[अवतीर्णो ७भवन्नहमवतारा असकाः|अवतीर्णो ऽभवन् मह्यम् अवतारा असङ्ख्यकाः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -135,7 +134,7 @@ He took, just to get hold of me.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:8. The Lord Śrīman Nārāyaṇa took so many avatāras for Nammāḻvār**
 
@@ -216,15 +215,95 @@ If compared the prominence of the Lord’s avatāras[^1_8_37], Kṛṣṇāvatā
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ अनार्य - परुगळु, गोपालकनागि, आर्ना - आदनु ; मानोडु - विन रूपदॊडनॆ, एन- म् - नरहरूपियागियू, 
-- म 
-र्ता-शानॆ, आना९-८दनु ; ऎल्- ऎन्दु हेळलु आरम्भिसिदरॆ, ता अवन्नु अय-माडिद अवतारगळु, कट्टि-शङ्खवॆम्ब महासङ्ख्यॆय वरिगू गणिसल्पडुवुवु.
+प्र॥ अनार्य - [[परुगळु|पशुगळ]], गोपालकनागि, आर्ना - आदनु; मानोडु - [[विन रूपदॊडनॆ|मीनरूपदॊडनॆ]], एन- म् - [[नरहरूपियागियू|वराहरूपियागियू]], र्ता-ताने, [[आना९-८दनु|आनान्-आदनु]]; ऎल्- ऎन्दु हेळलु आरम्भिसिदरॆ, ता अवन्नु [[अय-माडिद|आ-माडिद]] अवतारगळु, कट्टि-शङ्खवॆम्ब महासङ्ख्यॆय वरिगू गणिसल्पडुवुवु.
 
-ता॥ (आश्रितरिगागि अवनु माडिद अवतारगळु ऎणिसलशक्यवादुवु गळॆन्दु हेळुत्तारॆ. हीगॆ गोपालवेषवन्नु धरिसि नन्नॊडनॆ संश्लेषि सिदवने, खानरूपियागियू, वराहरूपियागियू इद्दवनु-ऎन्दु इवन अवतारगळन्नॆल्ला गणनॆमाडलारम्भिसिदरॆ शङ्खवॆम्ब महा सङ्ख्यॆयवरिगू गणनॆ माडबेकागुवुदु. (अवतारगळु अष्टु असं ख्यातगळॆन्दु भाववु.)
+[[P89]] ता॥ (आश्रितरिगागि अवनु माडिद अवतारगळु ऎणिसलशक्यवादुवुगळॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] हीगॆ गोपालवेषवन्नु धरिसि नन्नॊडनॆ संश्लेषिसिदवने, [[खानरूपियागियू|मीनरूपियागियू]], वराहरूपियागियू इद्दवनु-ऎन्दु इवन अवतारगळन्नॆल्ला गणनॆमाडलारम्भिसिदरॆ शङ्खवॆम्ब महासङ्ख्यॆयवरिगू गणनॆ माडबेकागुवुदु. (अवतारगळु अष्टु असङ्ख्यातगळॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels that the innumerable Avatāras of the Lord were all for his delectation, mainly directed towards getting hold of him and uniting with him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आऩाऩ् आऩ् आयऩ् मीऩोटेऩमुम्  
+ताऩाऩाऩॆऩ्ऩिल्, ताऩाय चङ्के.  
+
+AnAn An Ayan mInODu Enamum tAn AnAn; ennil tAnAya Sa'ngE.
+
+"An Ayan AnAn mInODu Enamum tAn AnAn; ennil tAn Aya Sa'ngE – The same One who took incarnation as a cowherd, also took incarnations as matsya (Fish), VarAha (Boar) etc. This way, the incarnations He has taken are countless (Sa'nkham – a very large number)."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'vibhava sama tanau' – AnAn An Ayan mInODu Enamum – He whose incarnations are as unlimited as His greatness. SrI PBA explains this as: tannuDaiya vibhava'ngaLukku ellai illAdAp pOlE tan vigraha'ngaLukkum ellai illAdavan – Just as there is no limit to His greatness, there is no limit to His incarnations also. AzhvAr is enjoying His greatness, exclaiming that He took so many beautiful incarnations just to make it possible for AzhvAr to enjoy His greatness (another interpretation for 'ennil tAnAya Sa'ngE' – it is because of His great attachment to me that He took all these different incarnations. ennil = enniDattil, towards me; tAn Aya = for Him, naturally; Sa'ngu = attachment).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “sarvESvaran mercifully descended into dhEva (celestial), manushya (human) etc forms out of great attachment towards me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that there is no limit to the incarnations of emperumAn which are focussed on his devotees.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “there is no limit to his incarnations that are aimed at me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AnAn An Ayan – Became a cow-herd boy who is naturally inclined towards protecting cows  
+thAn – he  
+mInOdu Enamum – (to protect his devotees) in the forms of fish, boar etc  
+AnAn – he incarnated  
+ennil – while saying that  
+thAnAya – (naturally most distinct) incarnations of his  
+sangu – no sankyA (no limits)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who descended as krishNa (a cow-herd by who is naturally inclined towards protecting cows) also descended as fish, boar etc – while saying this we can see his most distinct incarnations are infinite. sangu – is explained as infinity as well as attachment. When explained as attachment – AzhwAr is saying “due to his attachment towards me, he assumed the forms of fish, boar etc.”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AnAn An Ayan* – Born in a cow-herd family, out of great commitment towards the birth, he engaged in herding the cattle instead of desiring to be crowned in the kingdom.
+
+Did he stop with that?
+
+- *mInOdu Enamum thAn AnAn* – previously AzhwAr spoke about krishNAvathAram. When compared with these avathArams such as mathsya (fish) and varAha (boar), krishNAvathAram is like nithyasUris (in-front of samsAris). bhagavAn who is sarvAdhika (greater than all), became one amongst these species (of fish and boar). Though these two incarnations appeared in sequence, AzhwAr, out of hurry, recites them together as if they appeared at the same time.
+- *AnAn* – his form, act etc match the particular species’ form, act etc. The purpose of these three incarnations is to impart knowledge \[mathsyAvathAram was taken to protect/retrieve vEdham, varAha emperumAn is known as gyAnappirAn and krishNa is gIthAchAryan\].
+
+And the purpose of these incarnations is
+
+- *ennil thAnAya sangE* – three explanations:
+  - sangam is explained as bonding; the great desire of emperumAn to be united with me.
+  - sangE – mahA sankyA – a special measurement of identifying great number such as lakhs, crore etc; his incarnations are countless/infinite.
+  - sangE – mahA sankyA? – it is asked like a question; is it limited to mahA sankyA? Is there an end to his incarnations? This is explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not).
+</details>
 </details>
 </details>

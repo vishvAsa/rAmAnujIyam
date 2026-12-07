@@ -1,7 +1,6 @@
 +++
 title = "०७ उलहिल् तिरियुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३७ - ०७</summary>
 
 उलगिल् तिरियुम् करुम गतियाय् उलगमाय्,  
@@ -14,7 +13,7 @@ title = "०७ उलहिल् तिरियुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 लोके [[प्रवर्तमानकर्मगतिभुत्वा|प्रवर्तमान-कर्म-गतिर् भूत्वा]] लोको ऽपि भूत्वा, लोकस्यैक आत्मापि जातो ऽसि अण्डाद् बहिः ।  
 [[संख्यातीतदशदिग्व्याप्तारूपिभ त !|संख्यातीत-दश-दिग्-व्याप्तारूपिन् !]] संख्यातीताज्ञानवतो मम कृपां कुरु ॥ ७ ॥
@@ -34,7 +33,7 @@ Give me, an ignorant one, your grace, O shining lord:
 लोकदल्लि व्यत्यासहॊन्दुत्तिरुव \(व्यापकवागि नडॆसुव\) क्रियॆय \(कर्मसाधनॆय\) नडॆये \(मार्गवे\) आगिरुववने, इडिय विश्ववे आगिरुववने, विश्वक्कॆ साटियिल्लद ऒन्दु आत्मने आगिरुववने, ब्रह्माण्डदिन्द आचॆगॆ इरुववने मुक्तात्मरस्वरूपियागिरुववने, रूपरहितने, हत्तु दिक्कुगळू आगिरुववने, ऎणिकॆगॆ मीरि बॆळगुव अज्ञानियाद ननगॆ कृपॆदोरु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लोके सञ्चरमाण-कर्म-गति-कृद् भूत्वा च लोकस् तथा
 लोकैकात्मतया व्यवस्थित ! बहिश् चाण्डाद् असङ्ख्यत्वतः ।
@@ -108,7 +107,7 @@ Whosoever performs acts as the means for securing certain objectives, owes the v
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 लोके संचरेयं किम् इति [[वाढर्च|वाढम् च]] प्रयुक्तं स्वातन्त्र्यं तव मस्तके तिष्ठति किलेत्य् उक्तः, साधनं साधकाश् च [[त्वंदधीनाश्चेत्|त्वद्-अधीनाश् चेत्]] पश्चात्, अयम् अवसादश् च मम स्वरूपे ऽन्वेति किलेत्य् आह ।
 
@@ -116,7 +115,7 @@ Whosoever performs acts as the means for securing certain objectives, owes the v
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 लोके [[प्रवर्तमानकर्मगतिभ त्वा-लोके|प्रवर्तमान-कर्मगतिर् भूत्वा - लोके]] विनियुज्यमान-कर्मात्मक-साधनं भूत्वा । त्वां विना फल-प्रदान-शक्तं [[किमिप्यस्ति|किम् अप्य् अस्ति]] [[कि|किं]] ? लोको ऽपि [[भत्वानुष्ठातारः|भूत्वा - अनुष्ठातारः]] [[कि|किं]] [[स्वतन्त्रास्तिष्ठन्ति|स्वतन्त्रास् तिष्ठन्ति]] ? लोक-शब्दस् तत्रत्य-चेतन-परः । लोकस्यैक आत्मापि जातो ऽसि - एकस्मिन् शरीरे एकश् चेतन [[आत्मतयाऽभिमानं|आत्मतयाभिमानं]] कृत्वा यथा तिष्ठति, तथा सकल-पदार्थानाम् एकात्म-भूतो ऽसि । "अन्तः-प्रविष्टः शास्ता[^9_7_1]" । फल-भूतः स्वयम् एव, कर्ता कर्मोपकरणानि च भवति । उभयम् अपि तव शिरसि स्थितं [[चेतु|चेत्]] त्वां [[विनाऽहं|विनाहं]] क्व जीवेयम् ? । [[अण्डाद्बहिः संख़्यातीतदशदिग्व्याप्तारूपिंभ तू|अण्डाद् बहिः संख्यातीत-दश-दिग्-व्याप्तारूपिणां तु]] - [[असंख्य्येयाः|असंख्येयाः]], स्वामी यथा स्वरूपेण व्याप्नोति तथा ज्ञानेन दशापि दिशो व्याप्नुवन्तः, रूपि-द्रव्यवन् नेत्र-विषयत्वम् अन्तरा रूप-द्रव्याणि ये आत्मानस् तेषां निर्वाहक ! | मुक्ताः [[कि|किं]] स्वतन्त्राः ? तत्र दश दिशो वर्तन्ते किम् ? इति चेत्, अत्र [[स्थित्वाऽनुसन्दधतंवमुक्तौ|स्थित्वानुसन्दधताम् एव मुक्तौ]] विरोधो नास्ति । अथवा, मुक्ता [[लीलाविभूत्यनुसन्धानसमय अत्र|लीला-विभूत्य्-अनुसन्धान-समये ऽत्र]] स्थित-प्रकारेणैवं [[प्रतिपत्ति|प्रतिपत्तिं]] कुर्युः किल । संख्यातीताज्ञानवतो मम - भगवत्-स्वरूप-रूप-गुण-विभूतीनां परिच्छेद-सम्भवे ऽप्य् अस्मद्-अज्ञानस्य [[परिपरिगणनाऽशक्येत्याह|परिगणनाशक्येत्य् आह]] । [[अज्ञान निवृत्तिमत्यानन्दं|अज्ञान-निवृत्त्यानन्दं]] प्राप्तस्य वार्ता किल । कृपां कुरु - परिकरे सति कृपायाः कः प्रतिबन्धकः ? "अनुत्तमं पात्रम् इदं दयायाः २" इतिवत् ॥ ७ ॥
 
@@ -125,7 +124,7 @@ Whosoever performs acts as the means for securing certain objectives, owes the v
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ' लाभ आपको है तो कुछ प्रयास स्वयं भी करो' भगवान् के इस अभिप्राय को समझ कर, 'प्रभो ! जब सब कुछ आपके अधीन है तब मैं अपने कार्य करने के लिए स्वतन्त्र हूँ क्या ?" यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -178,5 +177,85 @@ Whosoever performs acts as the means for securing certain objectives, owes the v
 प्रति उलकिट् लोकदल्लि, तिरियुम्-व्यापिसुत्तिरुव, करुमगळ या-करगतिगळिगॆ निर्वाहकनागियू, उलकमाय्-लोकदल्लि रुव प्राणिगळिगॆल्ला अन्तरात्मनागियू, उलकुक्कु सर्वलोकगळिगू, ओरुयिरुमानाय्-अद्वितीय शरीरियादवनागियू, सुवण्णत्तु- अण्णाहिर्वति्रगळागि, अलकिल्‌ पॊलिन् - असङ्ख्यात स्वरूपराद, पत्तु तिज्ञॆ आय-हत्तु दिक्कुगळल्लि व्यापिसिरुव, अरुवे-मुक्तवर्ग गळिगू शरीरियादवने !, अलकिल्‌ पोलि - अपरिमितवाद, अतिविले नुक्कु-अज्ञानक्कॆ वश्यनाद ननगॆ, अरुळाय्-(साधनवू नीने, फलवू नीने आगि सर्वस्ववू नीने आगुवन्तॆ) कृपॆमाडु, ओ-अय्यो ।
 
 ता॥ लोकदल्लि प्रचारदल्लिरुव सर्वकरगळिगू सर्वप्राणिगळिगू अण्णाहिर्वति्रगळाद मुक्तात्मवर्गक्कू-हीगॆ ऎल्ला वस्तुगळिगू निर्वाहकनाद स्वामिये ! नानु अपरिमितवाद अज्ञानक्कॆ वश्यनागि रुवुदरिन्द ननगॆ कर्तव्यांशवे तोरुवुदिल्ल. साधनवू नीने, फलवू नीने आगि निन्तु, ननगॆ कृपॆमाडु. (इल्लदिद्दरॆ नानु हेगॆ उद्बविसुवॆनु ?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, emperumAn says “You too should put in some effort” and AzhwAr responds “Am I counted outside your vow of protecting everyone?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who are the antharAthmA (in-dwelling super-soul) for all worldly entities which are doers or actions, should bestow your mercy upon me who do not know the means to attain you”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.\`
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. emperumAn says “There is a streak of independence in you based on the fact that you are grieving for this world” and AzhwAr responds “While the means and the doers are at your disposal, this grief is just a natural quality \[in separation\]”. Alternatively – see nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ulagil – in the world  
+thiriyum – engaged  
+karumam – leading to result  
+gathi – for the means  
+Ay – being the controller  
+ulagam – for the doers of those means  
+Ay – being the promoter (by being the antharAthmA)
+
+(Not only being such promoter)  
+ulagukku – for all the worlds  
+Or uyirum – being the singular soul  
+AnAy – being the one  
+puRa aNdaththu – those who remain outside the oval shaped universe  
+alagil polindha – with countless (endless) nature
+
+(by their dharmabhUtha gyAnam (knowledge))  
+paththu – ten  
+thisai – in directions  
+Aya – pervaded  
+aruvE – Oh one who is having the mukthAthmAs (liberated souls) as prakAram (form)!  
+alagil polindha – countless \[endless\]  
+aRivilEnukku – me who is not having the means to attain you, due to my ignorance  
+aruLAy – should shower your mercy (to have you as the means and end).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who is the controller of everything engaged in this world leading to result for the means! Oh one who is the promoter for the doers of those means! Oh one who is the singular soul for all the worlds! mukthAthmAs (liberated souls) who remain outside the oval shaped universe, with endless nature, pervaded in ten directions; oh one who is having such mukthAthmAs as prakAram (form)! You shower your mercy on me who is not having the means to attain you, due to my ignorance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ulagil thiriyum karuma gathiyAy* – The means which is practiced in this world. Is there any one other than you who can bestow the results?
+- *ulagamAy* – Are the practitioners independent? \[They are controlled by you too\] “*ulagam enbadhu uyarndhOr mAdu*” (the term world implies the learned elders residing in the world); this can also mean all residents of the world.
+- *ulagukkE Or uyirum AnAy* – Just as a body is considered as the possession of an AthmA, oh one who is the singular soul of all objects! yajur AraNyakam 3-11-21 “*antha:pravishtaSSAstha janAnAm sarvAthmA*” (emperumAn pervades all *janas* (those who are born) and controls them). One who bestows the result himself remains the doer, the action and the instruments. When both (karma and karthA) are at your disposal, how can we survive without you?
+- *puRa aNdaththu* – As said in “*aNdAthbahi:*” (outside the oval shaped universe).
+- *alagil podhindha thisai paththAya aruvEyO* – Oh one who is the controller for the countless AthmAs (mukthAthmAs) who pervade in all ten directions with their gyAnam just as emperumAn pervades everything with his true nature, who are without \[material\] form unlike entities with \[material\] form! Are the mukthas independent? \[No\] Would paramapadham have ten directions? Since AzhwAr is saying this from here, he is saying like that. Alternatively – when mukthas think about the leelA vibhUthi (samsAram), they will experience it as it is seen here.
+- *alagil polindha aRivilEnukku* – AzhwAr is saying that even if he can comprehend bhagavAn’s svarUpa, rUpa, guNa, vibhUthi etc, he cannot comprehend his own ignorance. This is the conclusion of the one who attained unblemished knowledge/devotion from bhagavAn himself.
+- *aruLAyE* – As I have the prerequisite (not having anything in me), what stops you from bestowing your mercy! As said in sthOthra rathnam 24 “*anuththamam pAthram idham dhayAyA:*” (You now have the best recipient for your mercy).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ वार्कडावरुवियानैमामलैयिन् मरुप्पिणैक्कुवडिरुत्तुरुट्टि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९६ - ०१</summary>
 
 वार्कडावरुवियानैमामलैयिन् मरुप्पिणैक्कुवडिरुत्तुरुट्टि  
@@ -14,7 +13,7 @@ title = "०१ वार्कडावरुवियानैमामलै�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रवहन्-मद-जल-निर्झर-[[ग जमहागिरि|गज-महागिरि]]-दन्त-युगली-भूत-शिखरे भक्त्वा पातयित्वा गज-सञ्चारयितृ-दृढ-हस्तिपक-प्राणं हृत्वा रङ्गे मल्लान् हत्वा परितो मञ्चेषु स्थिताः । युद्धोन्मुखा राजानो यथा पश्चाद्-भागं दर्शयित्वा गच्छेयुस् तथा [[हर्योपरि|हर्म्योपरि]] कंसं प्रहृतवतः, श्रीमतो बाल-गोपस्य तिरुच्चङ्गनूर्-दिव्यदेशे तिरुशित्तार् अस्माकं प्रवेश-स्थानम् ॥ १ ॥
 </details>
@@ -37,7 +36,7 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 यिसबेकाद स्थळम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्यन्दन्-मदाम्बु-झर-दन्त्य्-अद्रि-दन्त-युग-कोटिं विलोढ्य दलयन्-
 सञ्चार-कृत्-सु-दृढ-पाका-सुहृद्-रण-ग-मल्लान् निहत्य परितः ।
@@ -92,13 +91,13 @@ The twin peaks and the mahout as well, making the armed kings around run back.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 कुवलयापीड-प्रभृतीन् प्रतिकूलान् निरस्तवतो गुण-शालिनो बाल-गोपस्य तिरुच्चङ्गनूर्-दिव्यदेशे श्री-शित्तार् अस्माकं निर्भयं शरणम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 प्रवहन्-मद-जल-निर्झर-गज-महागिरि - - प्रवाहरूपेण निस्सृत-मद-जल-रूप-निर्झरवान् गज-रूपो महा-गिरिस् तस्य इत्य् अर्थः । मदकर-द्रव्याण्य् [[आदयित्वोन्मादवन्तं|आदापयित्वोन्मादवन्तं]] कृत्वा, प्रवेश-द्वारि स्थापयामास, प्रमादेन आगतम् इति[^4_1_1] मातुलः सन् नेत्र-जलं स्रावयित्वा [[तिष्ठेयर|तिष्ठेयम्]][^4_1_2] इति विचार्य । 'प्रवेश-मुखे स्थितो गजो यथा निपतेत् तथा युद्धं [[कृतवा|कृतवान्]]' (पेरियति॰ मो॰ ६.५.६) इत्य् उक्तं किल । दन्त-युगली-भूत-शिखरे भङ्क्त्वा -- दन्तरूपे युगलीभूते शिखरे अनायासेन भङ्क्त्वा । तस्मिन् पर्वते द्वे शिखरे भङ्क्त्वा इव । पातयित्वा - - दन्त-भङ्गानन्तरं गजो निषसाद, श्री-चरणाभ्याम् अनायासेन न्यपातयत् । गज-सञ्चारयितृ-दृढ-हस्तिपक --- जीवतः पदार्थान् इव सञ्चारयितुं शक्नोति शिक्षा-बलेन । दृढः सन् गजस्य सञ्चारयिता यो हस्तिपकस् तस्य । प्राणं हत्वा -- तस्मिन् निपातिते ऽप्य् अस्य प्राणे अनापगते स[^4_1_4] नष्टो न भवेत् । रङ्गे मल्लान् हत्वा -- गजस्य शृङ्ग-द्वयं च उभाव् अपि स्वीकृत्य रङ्ग-मध्ये प्रविविशतुः, तद्-गर्वासहिष्णुतया, युद्धोन्मुखाव् आगतौ चाणूर-मुष्टिकौ हत्वा । गजस् तिर्यक्त्वा - [[दुपायानभिज्ञो|द् उपायानभिज्ञो]] मृतः, तस्य नष्टत्वे ऽपि मल्लौ स्त इति कंसो [[यावनुसहितवांस्तौ|याव् अनुसन्धितवांस् तौ]] नष्टौ कृत्वा ।
 
@@ -114,7 +113,7 @@ The twin peaks and the mahout as well, making the armed kings around run back.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुवलयापीड प्रभृति विरोधियों का निरास करने वाले गुणशाली बालगोपाल का निवासस्थान तिरुच्चंगनूर् दिव्यदेश में तिरुशित्तार् क्षेत्र, हमारा निर्भय रक्षक है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -195,5 +194,108 @@ The rest is self-explanatory and yet, it is interesting to note down here what �
 > is then punished as he might deserve.”
 
 It was a frustrated and terribly frightened Kaṃsa, who had taken shelter in the first floor of his palace, who was pounced upon by young Kṛṣṇa who shot up to where the felon of an uncle was hiding. The Divine lad pulled Kaṃsa down, by the locks and broke him up like an earthen pot, still wet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “thiruchchengunRUr thiruchchiRRARu which is the divine abode of the glorious young cowherd who destroyed enemies such as kuvalAyApIdam (elephant), wrestlers et al, is the refuge which removes our fear”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAr – flowing  
+kadA – exultation  
+aruvi – fluid falling down  
+Anai – elephant  
+mA – huge  
+malaiyin – mountain’s  
+maruppu – tusks  
+iNai – pair  
+kuvadu – peaks  
+iRuththu – broke  
+urutti – rolling (the elephant effortlessly)  
+Ur koL – to guide the elephant to walk (even in that state of broken tusk)  
+thiN – one who is having the ability  
+pAgan – mahout’s  
+uyir – life  
+seguththu – destroyed
+
+(subsequently)  
+arangil – those who were present in the middle of the wresting arena  
+mallarai – wrestlers (chANUra and mushtika)  
+konRu – killed  
+sUzh – around (the arena)  
+paraNmEl – in the balconies (those who are standing)  
+pOr – battle  
+kadA – those who can conduct  
+arasar – kings  
+puRakkida – to flee  
+mAda mImisai – present on the highest platform  
+kanjanai – kamsa  
+thagarththa – tore him apart (like knocking off unburnt pot)  
+sIr – wealth of valour  
+koL – having  
+siRu – child  
+Ayan – where krishNa is present  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARu – thiruchchiRRARu  
+engaL – for us  
+sel – to go and approach  
+sArvu – abode of refuge
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa broke the peaks, i.e. the tusks of the mountain, i.e. the elephant which has waterfalls i.e. the exultation fluid flowing, and rolled it; he then destroyed the life of the mahout who was having the ability to guide the elephant to walk; he then killed the wrestlers who were present in the middle of the wresting arena; he then tore apart kamsa who was on the highest platform to make the kings who were standing in the balconies around the arena, flee the place; thiruchchiRRARu in thiruchengunRUr where such young child krishNa, who is having the wealth of valour is present, is the abode of refuge for us to go and approach.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAr kadA aruvi yAnai mA malaiyin* – The mountain of elephant having flowing waterfalls of exultation fluid. kadA – madham (exultation). kamsa made the elephant consume fluids which caused it madness, and placed it at the entrance, yet he pretended to be sober and was planning to cry for krishNa \[if he gets killed by the elephant\] as a maternal uncle would do, identifying it to be an accident. periya thirumozhi 6.5.6 “*puguvAy ninRa pOdhagam vIzhap porudhAn*” (krishNa who battled to kill the elephant which was placed in the entrance by kamsa).
+- *maruppu iNaik kuvadu iRuththu* – Breaking the pair of peaks, i.e. pair of tusks; effortlessly breaking the tusks which resemble mountain peaks. Just as breaking two peaks from that mountain.
+- *urutti* – As it lost its tusks, it lost its strength as well; so emperumAn knocked it off effortlessly with his divine feet.
+- *Ur koL thiN pAgan* – The mahout was still conducting the elephant as if it was alive; being an able mentor, he was conducting the elephant.
+- *uyir seguththu* – Though the elephant was knocked off, unless the mahout was killed, it cannot be considered as dead.
+- *arangin mallaraik konRu* – As krishNa and balarAma entered the arena pridefully carrying the tusks of the elephant which was killed; unable to bear their pride, chANUra and mushtika attacked them only to be killed. kamsa thought “as the elephant was an animal, it died without knowing how to kill krishNa; but we have the wrestlers who will kill krishNa” and krishNa ended up killing them as well. As those who were present, including the girls, were becoming fearful as said in SrI rAmAyaNam yudhdha kANdam 103.5 “*na samam yudhdham ithyAhu:*” (this is not an even battle), he effortlessly killed the wrestlers to eradicate their fear.
+- *sUzh paraN mEl* – Those who were standing on the balconies around the arena.
+- *pOr kadA arasar puRakkida* – Those kings who can motivate a demotivated army, to conduct \[and win\] battles; as said in SrI rAmAyaNam ayOdhyA kANdam 1.29 “*sEnAnaya viSaratha:*” (one who is capable of leading the army), these kings who will not return without victory in battle field, were fleeing.
+- *mAda mImisai* – Being seated in the tallest balcony/platform as said in SrIvishNu purANam 5.20.26 “*thunga manja vyavasthitha:*” (he was seated in the highest throne). He raised the platform to the extent of his fear.
+- *kanjanaith thagarththa* – He jumped up to the place where kamsa was seated, knocked him down by pulling him by his hair and tore him apart like breaking a fresh pot (which is not burnt yet) as said in periya thirumozhi 3.10.3 “*kanjan kunji pidiththadiththa pirAn*” (the benefactor who knocked kamsa by grabbing his hair); as said in SrIvishNu purANam 5.20.91 “*avagyayA hatham dhrushtvA krishNEna mathurESvaram*” (subsequently, seeing krishNa effortlessly killing kamsa). SrIvishNu purANam 5.20.86 “*kESEshvAkrushya vigaLath kirItam avanIthalE \| kaim sampAthayAmAsa thasyOparipa pAthacha \|\|*” (That krishNa knocked the crown on kamsa’s head, grabbed his hair and pushed him to the ground; krishNa landed on him) – ammangi ammAL explains “When traitors of the kingdom are killed, their medals/honours will be revoked and be killed then – similarly, emperumAn revoked the crown conferred by him to kamsa and killed him”.
+- *sIr koL siRRAyan* – While not old enough, not having any shortcoming in the wealth of valour.
+- *thiruchchengunRUril thiuchchiRRARu* – Just as a bush where a tiger resides, the town which is feared by enemies.
+- *engaL* – For us, who care for emperumAn, such as periyAzhwAr, SrI vidhura, self (AzhwAr), piLLai uRangA villi dhAsar, and others who are similar.
+- *sel sArvE* – The refuge where they can enter and remain without any fear. That, the fear he was having previously is gone, can be seen in his clear \[jubilliant\] tone/recital.
+</details>
 </details>
 </details>

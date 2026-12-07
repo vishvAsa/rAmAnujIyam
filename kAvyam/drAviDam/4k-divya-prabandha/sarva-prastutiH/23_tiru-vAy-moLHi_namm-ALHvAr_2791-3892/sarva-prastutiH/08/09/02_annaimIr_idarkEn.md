@@ -1,7 +1,6 @@
 +++
 title = "०२ अन्नैमीर्\\! इदर्कॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५२ - ०२</summary>
 
 अन्नैमीर्\! इदर्कॆन् शॆय्गेन्? अणिमेरुविन्मीदुलमम्  
@@ -14,7 +13,7 @@ title = "०२ अन्नैमीर्\\! इदर्कॆन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मातरो ऽस्य किं कुर्यां सुन्दरं मेरोर् उपरि संचरन् निबिड-परिव्याप्त-प्रभ-सूर्यो ऽन्यानि बहूनि तेजांसीव । विद्योतमान-दीर्घ-किरीटं हारो नानाऽऽभरणानि स्वीयानि यस्य मत्-स्वामिनः पुन्नाग-सुन्दरोद्यानावृत-तिरुप्पुलियूरं श्लाघते इयम् ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ surrounded with beautiful punnai groves.”
 रम्यवाद मेरुपर्वतद मेलॆ दट्टवाद पुन्नै मरगळिरुव तोटगळिन्द सुत्तुवरिदिरुव तिरुप्पुलियूर् ऎम्ब दिव्यदेशदल्लि भव्यवागिनॆलॆसिरुव स्वामिय सौन्दर्यवन्नु एनॆन्दु वर्णिस लि? सूर्यनन्तॆ हॊळॆयुत्तलू, अवन सुत्त सुत्तुत्तिरुव ग्रहगळन्तॆयू, नक्षत्रगळन्तॆयू फळफळ ऎन्दु हॊळॆयुत्तिरुव ऎत्तरवाद किरीट, हार, इतर अनेक अभरणगळन्नु धरिसिरुव स्वामियन्ने नन्नमगळु यावागलू स्तोत्रमाडुत्तिद्दाळॆ. अवनु अवन सौन्दर्यदल्ले मग्नळागि होगिद्दाळॆ. इदक्कॆ नानेनु माडलि? ऎन्नुत्ताळॆ नायकिय तायि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दिव्यं मेरु-शिरस्य् उदीत-निबिड-व्याप्त-प्रभार्क-श्रिया
 [[किश्ञ्चासङ्ख्यक|किञ्चासङ्ख्यक]]-भ-ग्रहैर् इव किरीटेनापि हारैर् अपि ।
@@ -87,13 +86,13 @@ And the grand galaxy of stars luminous?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 तस्याभरण-शोभायाम् अवरुद्धेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 मातरो ऽस्य किं कुर्याम् यूयं नाकल्पयत, अहं नाकल्पयम्, अस्याहं किं कुर्याम्? | सुन्दरेत्य् आदि — सुन्दरमेरौ संचरन् दृश्यमानपरिमाणातिरिक्तनिबिडपरिव्याप्ततेजस्वान् विलक्षण आदित्यः । अन्यानि बहूनि तेजांसीव — अन्यानि तथाविधानि नक्षत्रादीनि तेजः-पदार्था इव च ।
 
@@ -104,7 +103,7 @@ And the grand galaxy of stars luminous?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह कुमारी, सर्वेश्वर के आभरणों की शोभा में बंध गयी है; यह विषय, इस गाथा से वर्णन किया [[जा रहा हैं|जा रहा है]] ।
 
@@ -170,5 +169,94 @@ And the grand galaxy of stars luminous?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mate goes on repeating, “what can I do for this lady’s condition?” just to impress upon the elders that she was not a party to this involvement of the Nāyakī and that it was a sudden development, of which neither she nor they had any inkling. Besides uttering the Lord’s holy names, the Nāyakī is said to be all praises for Tiruppuliyūr which abounds in fertile fields and lovely gardens. She could also describe in detail, the Lord’s beaming person, His crown, garland and jewels shining like the grand assembly of all luminous bodies; surely, this throws sufficient light on her intimate contact with the Deity over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the 2nd pAsuram, parAnguSa nAyaki‘s friend says “She is captivated by emperumAn‘s beautiful ornaments”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – Oh mothers!  
+idhaRku – for her state (which occurred without our knowledge)  
+en – what  
+seygEn – shall I do?  
+aNi – beautiful  
+mEruvin – mEru mountain’s  
+mIdhu – atop  
+ulavum – roaming  
+thunnu – dense  
+sUzh – surrounded  
+sudar – having radiance  
+nAyiRum – sun  
+anRiyum – not just that  
+pal – many types  
+sudargaLumpOl – like the radiance of planets and stars  
+minnu – having glow  
+nIL – tall  
+mudi – divine crown  
+Aram – necklace (etc)  
+pal – many types  
+kalan thAn – ornaments  
+udai – one who is wearing  
+emperumAn – the sarvAdhika (greater than all) who enslaved us (showing such beauty)  
+punnai – having punnai tree  
+am – beautiful  
+pozhil – by gardens  
+sUzh – surrounded  
+thiruppuliyUr – thiruppuliyUr  
+ivaL – she  
+pugazhum – is praising
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! emperumAn is wearing a glowing, tall divine crown which resembles the sun surrounded with densely radiant rays atop the beautiful mEru mountain and not just that, resembling the planets and stars which have many types of radiance, and many types of ornaments; she is praising thiruppuliyUr which is surrounded by beautiful gardens having punnai trees, which is the abode of such sarvAdhika (greater than all) who enslaved us. What shall I do for her state? aNi mEru is a simile for emperumAn’s reddish form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *annaimIr idhaRken seygEn* – This situation was neither created by you nor by me; what shall I do for this?
+- *aNi …* – Distinguished sun who has radiance which is not limited to what we see but is dense and fully surrounding the sun, which is roaming atop the beautiful mEru mountain.
+- *anRiyum pal sudargaLum pOl* – And other luminous objects such as stars etc which have similar radiance.
+- *minnu nIL mudi* – The divine crown which was explained as “*thunnu sUzh sudar nAyiRu*” (sun with well surrounded radiance).
+- *Aram* – The divine necklace which is explained as in thiruvAsiriyam 1 “*am sudar madhiyam pUNdu*” (wearing the moon which has beautiful cool rays).
+- *pal kalan* – Other divine ornaments.
+- *emperumAn* – Loving way of addressing \[addressing him as parAnguSa nAyaki would do\]. My lord who remains truthful to these aspects.
+- *punnai am pozhil sUzh* – She is speaking about the pleasing gardens \[in that town\]. These are the words of one \[parAnguSa nAyaki\] who united with emperumAn in the garden \[This is why she is praising the gardens\].
+- *thiruppuliyUr pugazhum ivaLE* – Dear child \[the friend speaking in exclamation\]! How did she know about this town? Does she not appear to be immersed in the gardens in the town, the town itself just as she is immersed in his beautiful ornaments?
+</details>
 </details>
 </details>

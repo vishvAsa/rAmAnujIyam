@@ -1,7 +1,6 @@
 +++
 title = "११ विडलिल्शक्करत्तु अण्णल"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००१ - ११</summary>
 
 विडलिल्सक्करत् तण्णलै, मेवल्  
@@ -34,7 +33,7 @@ they will reach moksha where there is no suffering:
 बिडुविल्लद चक्रायुधवन्नुळ्ळ स्वामियन्नु कूडिकॊळ्ळुवुदन्नु बिडदन्तॆ इरुव सुन्दरवाद तिरुक्कूरु हूरिन शठगोपनु हेळिद नाशविल्लद ऒन्दु साविर पाशुरगळल्लि, ई हत्तन्नू ओदि अभ्यासमाडुववरिगॆ शाश्वतवाद बिडुगडॆयन्नुण्टुमाडुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[चकत्या गकथा|चक्र-त्याग-कथा]]-विहीन-महतो विश्लेष-वैदेशिकौ-
 दार्य-श्री-[[कुरु का|कुरुका]]-शठारि-वचसा क्लृप्ते सहस्रात्मके ।
@@ -278,5 +277,102 @@ Them ardently, bestow heavenly bliss, from all ills freed.
 \(i\) These ten stanzas will confer on those who recite them heavenly bliss. It need not be questioned how these songs could, by themselves, grant Mokṣa, which is the sole prerogative of the Supreme Lord. What is intended to be conveyed by this end-song is that the recital of these ten songs will gladden the Lord and, as a consequence thereof, His gift of Mokṣa will follow. C.f. IV-5-11 where the lotus-born Lakṣmī is said to confer Mokṣa on those who recite the ten stanzas in that decad. Actually, the Lord is the sole Granter of Mokṣa but He grants it only through the instrumentality of Śrī Lakṣmī, as the Grand Intercessor between Man and God and her recommendatory role plays a very vital part in the ascent of Man to the foot-stool of God.
 
 \(ii\) In the last song, the Āḻvār had requested the Lord not to let him slip back to his old ways. The Lord assured the Āḻvār that he need have no misgivings whatsoever and added that it was not for giving up devotees like him that He was carrying in His hand the discus all the time. By implication, He could hold on to His devotee as firmly as He held the discus.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who have faith in this decad will achieve the goal explained in it”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “mOksham (liberation) is the result of this decad”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vidal – putting away  
+il – not  
+chakkaraththu – having divine chakra (disc)  
+aNNal – master/lord  
+mEval – approached  
+vidalil – one who cannot bear leaving  
+vaN – most magnanimous  
+kurugUrch chatakOpan – nammAzhwAr  
+sol – mercifully said  
+kedal – disaster  
+il – that which will not occur  
+AyirathtuL – among the thousand pAsurams  
+ivai paththum – these 10 pAsurams  
+kiLarvArkku – for those who recite with desire  
+kedalil – not having disasters such as avidhyA etc  
+vIdu – blissful mOksham  
+seyyum – will facilitate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The most magnanimous nammAzhwAr who cannot bear leaving emperumAn, approached his lord/master emperumAn who never puts away his divine chakra; these ten pAsurams among the thousand pAsurams sung \[by such AzwAr\], ensure that those who recite them with desire will not be affected by any disaster; the pAsurams will themselves lead those persons to blissful mOksham where there are no disasters such as avidhyA etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+emperumAn showed his divine chakra saying “Why are you doubting unnecessarily that I will leave you? See I never leave anyone”,
+
+- *vidalil chakkaraththu aNNalai* – AzhwAr praised sarvESvaran who never puts away his divine chakra.
+- *mEval vidalil …* – The most magnanimous AzhwAr who approached him due to his nature (of never putting his chakra away), who cannot handle the separation from emperumAn. mercifully sang these pAsurams. Here, *vaNmai* (magnanimity) is the aspect of revealing his experience in the form of these pAsurams to help others.
+- *kedalil Ayiram* – These pAsurams which are giving good instructions to avert the disaster for the AthmA (self).
+- *avaRRil ippaththum* *kiLarvArkku kedalil vIdu seyyum* – for those who are faithful on these pAsurams instead of being “I won’t give up if I get it, but I won’t try for it hard if I don’t get it”, these pAsurams will facilitate the result which is natural for the self, that has no evil aspects, as prayed in “*thanakkEyAga vENum*” (should exist without any ahankAram and mamakAram for the pleasure of bhagavAn exclusively) by AzhwAr .
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr prayed for service to emperumAn through his body/action.
+- In the second pAsuram, he prayed for service to emperumAn through his mind.
+- In the third pAsuram, he prayed for service to emperumAn through his speech/words.
+- In the fourth pAsuram, he established the goal which fits his true nature.
+- In the fifth pAsuram, when emperumAn asked “who are you asking for this result as”, he replied “whoever I may be, you should bless me that I experience you and become blissful”.
+- In the sixth pAsuram, he asked emperumAn to bless him to experience him with all three faculties (body, mind, speech) with love.
+- In the seventh pAsuram, he became upset since emperumAn did not bless him like that immediately.
+- In the eighth pAsuram, he said “if you unite with me matching my nature even for a moment, I won’t ask for that ever”.
+- In the ninth pAsuram,  he said “though I am qualified \[as a soul\] to enjoy you, I have caused disaster to myself in not achieving that”.
+- In the tenth pAsuram, he said “Don’t ever let me fend for myself saying ‘I have given him sufficient special knowledge’”
+- In the end, AzhwAr explains the result for those who learn this decad and completes the same.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

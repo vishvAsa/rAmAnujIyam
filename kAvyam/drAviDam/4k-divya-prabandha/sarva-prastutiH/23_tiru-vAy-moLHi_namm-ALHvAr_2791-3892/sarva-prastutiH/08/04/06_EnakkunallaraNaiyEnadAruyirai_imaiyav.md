@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎनक्कुनल्लरणैयॆनदारुयिरै इमैयवर्तन्दै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०१ - ०६</summary>
 
 ऎनक्कुनल्लरणैयॆनदारुयिरै इमैयवर्तन्दै ताय्तन्नै  
@@ -14,7 +13,7 @@ title = "०६ ऎनक्कुनल्लरणैयॆनदारुय�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मम समीचीन-रक्षकं मत्-पूर्ण-प्राणम् अनिमिषाणां पितरं मातरं तम्, स्वेनापि स्व-स्वभावे ज्ञातुम् अशक्यं विशाल-समुद्र-शयनं स्वामिनम् । मनो-ग्राह्य-गुणानां त्रि-सहस्राणां [[प्रधानंः|प्रधानैः]] शिवाजाभ्यां स्वेन च तुल्यानां वृद्धि-स्थाने, घनत्व-शालि-दृढ-गृहे [[तिरुच्च गरि|तिरुच्चङ्गरि]] तिरुच्चित्तार्-प्रदेशे ऽपश्यम् || ६ ||
 </details>
@@ -37,7 +36,7 @@ Nānmugan and devotees live.
 कण्डॆनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*सद्-रक्षकं मम मद्-आत्मायितं च मम सूरीश-मातृ-पितृ-भू-
 तं स्वस्य चाविषय-नैजानुभावम् इनम् अल्पेतराब्धि-शयनम् ।
@@ -95,7 +94,7 @@ And Ayaṉ, in whose whose hearts the Lord stands enshrined.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 नित्य-सूरीणां सर्वविध-बन्धुः सन् ब्रह्मादीनाम् आश्रयणीयो भूत्वा श्री-क्षीर-सागरे निद्राणम् इमं 'तस्य किं वा स्याद्' इति भयं यथा न स्यात् तथा निर्भये तिरुच्चङ्गनूरि द्रष्टुं लब्धवान् इत्य् आह ।
 
@@ -103,7 +102,7 @@ And Ayaṉ, in whose whose hearts the Lord stands enshrined.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मम समीचीन-रक्षकम् - "अथ सो ऽभयं गतो भवति" (तै॰ आ॰ ७) इत्य् उक्तस्य विषयस्यार्थे बिभ्यतो मम निर्भय-रक्षकम् । मत्-पूर्ण-प्राणम् - स्वस्य रक्षकत्वं प्रदर्श्य मम धारकत्वेन स्थितम् । अनिमिषाणां पितरं मातरं तम् - अस्थाने भय-शङ्कां कुर्वतां नित्य-सूरीणां सर्व-विध-बन्धुम् । "परितः स्थित्वा स्तुयुर् बहु-शरदः[^263_2]" (तिरुप्प॰ १२) इत्य् उच्यते किल । स्वेनापि स्व-स्वभावे ज्ञातुम् अशक्यम् - स्वतः सर्वज्ञेन स्वेनापि स्व-स्वभावः परिच्छेतुम् अशक्यः । प्रथमतो भयस्य अवकाशो नास्ति । एकं वस्तु परिच्छिद्य बाधा कर्तव्या हि । विशाल-समुद्र-शयनं स्वामिनम् -- श्वेतद्वीप-वासिभिर् आश्रयणीयत्वाय, [[मधुकैटभादेविनाशाय|मधुकैटभादेर् विनाशाय]], ब्रह्मादीनां स्नेहाय च श्री-क्षीर-सागरे शयितम् । मनोग्राह्य-गुणानां त्रि-सहस्राणाम् - भगवद्-गुणान् मनसि कृत्वा "अस्य गुणाधिकस्य किं वा स्यात्" इत्य् अस्थाने भय-शङ्कां कृत्वा वर्तमानास् त्रीणि सहस्राणि ब्राह्मणाः सन्ति । तत्र ग्रामे ब्राह्मणा अप्य् अस्य कोटावभवन्; "ववन्दे नियतो मुनि (पेतियति॰ मो॰ २.३.२)" (रा॰ यु॰ १२४.१) मित्य् उक्तेन भरद्वाज-महा-मुनिना तुल्यास् ते । यदा स्वं विश्लिष्य गतस् तं दिनम् आरभ्य रावणं हत्वा प्रत्यागमन-पर्यन्तं सदा "एतेषां किम् वा स्याद्" इति [[दितोदमेव|इदम् एव]] अनुसन्धायातिष्ठत् किल श्री-भरद्वाजो भगवान् । प्रधानैः शिवाजाभ्यां स्वेन च तुल्यानां वृद्धि-स्थाने - त्रिभिः कर्तव्यं कार्यं चैक एव कर्तुं शक्तो भवत्य् एतादृशास् ते । अधिकारि-पुरुषेभ्य एतेषां विद्यमानं वैलक्षण्यम् । घनत्व-शालि-[[हढे|दृढे]] गृहे - एते
 [[P264]] ऽप्य् अधिका एव, ग्रामस्य प्राकार एव केषाञ्चित् प्रवेशार्हो न भवति । [[तिरुच्चित्ता|तिरुच्चित्तार्-]]प्रदेशे ऽपश्यम् - भय-स्थान एव भय-निवृत्तिवत्, संसार एव निर्भय एको देशो ऽभवत् तत्र दर्शनं लब्धवान् ॥ ६ ॥
@@ -113,7 +112,7 @@ And Ayaṉ, in whose whose hearts the Lord stands enshrined.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नित्यसूरियों के सर्वविध बन्धु होते हुए ब्रह्मादि देवों के आश्रयण योग्य होकर क्षीर- सागर में शयन करने वाले भगवान् को, अनिष्ट की आशङ्का से रहित निर्भय तिरुच्चंगूर में दर्शन प्राप्त किया; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -187,5 +186,102 @@ Which means:
 > devotees themselves”.
 
 \(ii\) These Brahmins, immersed in devout contemplation of the Lord’s numerous auspicious traits, are ever alert to the impending danger, studiously safeguarding the Deity of their hearts. They are on a par with Sage Bharadvāja, who was apprehensive of the safety of Śrī Rāma and party in exile, during the interval between their first meeting with him and their subsequent return after vanquishing Rāvaṇa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “emperumAn is having such great nature which cannot be understood even by himself, he is all kinds of relatives for nithyasUris, he is mercifully resting in thiruppARkadal (kshIrAbdhi – milk ocean) as the refuge for brahmA et al; I got to see such emperumAn in thiruchchiRRARu in thiruchchengunRUr which is safe, to not fear thinking ‘what will happen to him?’
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enakku – for me  
+nal – to remain fearless  
+araNai – being the refuge
+
+(not just that)  
+enadhu – for me  
+Ar uyirai – sustenance
+
+(since he is the cause for the sustenance and activities of nithyasUris)  
+imaiyavar – for them  
+thandhai thAy thannai – being the father and mother  
+thanakkum – even for himself (who is sarvagya (omniscient))  
+than – his  
+thanmai – greatness  
+aRivu ariyAnai – difficult to know
+
+(for the sake of protecting his devotees)  
+thadam – expansive  
+kadal – in the ocean  
+paLLi – mercifully resting  
+ammAnai – sarvESvara  
+manam – in the heart  
+koL – held  
+sIr – having qualities of bhagavAn  
+mU Ayiravar – three thousand  
+vaN – having wealth of knowledge etc  
+sivanum – rudhra  
+ayanum – brahmA  
+thAnum – himself (who is sarvESvara)  
+oppAr – to match (each one of them is capable of the creation etc of the universe)  
+vAzh – being the abode where they have wonderful life (of being engaged in bhagavath anubhavam and not having interest in activities such as creation etc as said in brahma sUthram “*jagath vyApAra varjanam*“)  
+ganam – density  
+koL – having  
+thiN – firm  
+mAdam – having mansions  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARu adhanuL – in the distinguished abode of thiruchchiRRARu  
+kaNdEn – got to see.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I got to see sarvESvara, who is the refuge for me to remain fearless, who is my sustenance, who is the father and mother for the nithyasUris, whose greatness is difficult even for himself to know, and who is mercifully resting in the expansive ocean, who is in the distinguished abode of thiruchchiRRARu in thicuchchengunRUr, which has dense, firm mansions, and whose qualities are held in the hearts of three thousand persons who are having wealth of knowledge etc, and are a match to rudhra, brahmA and himself and are having wonderful life in this divine abode.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enakku nal araNE* – One who became a refuge which removes the fear for me who fears for matters as explained in thaiththirIya upanishath Anandhavalli “… *athasO bhayangathO bhavathi*” (when he attains emperumAn with devotion to be without fear for samsAram, he gets rid of fear of samsAram).
+- *enadhu Ar uyirai* – One who became my sustainer by manifesting his protection.
+- *imaiyavar thandhai thAy thannai* – One who is all kinds of relatives for the nithyasUris who fear for emperumAn unnecessarily. It is said in thiruppallANdu 12 “*sUzhndhirundhu Eththuvar pallANdE*” (In paramapadham, everyone will surround him and perform mangaLASAsanam\[wishing well\] for him).
+- *thanakkum than thanmai aRivariyAnai* – Even for the naturally omniscient emperumAn, his glories cannot be comprehended. To start with there is no scope for fear; only if one can comprehend someone can they trouble that person.
+- *thadam kadal paLLi ammAnai* – One who mercifully rested in thiruppARkadal, for the SvEtha dhvIpa residents to take shelter of him, to destroy demons such as madhu kaitabha et al and to let brahmA et al care for him.
+- *manak koL mU Ayiravar* – There are three thousand brAhmaNas who behold bhagavAn’s qualities in their heart and unnecessarily fear for his safety thinking “what is going to happen to such emperumAn with great qualities?” Even the brAhmaNas of this town are of AzhwAr‘s nature; they are similar to the great sage SrI bharathwAja muni as said in SrI rAmAyaNam yudhdha kANdam 127.1 “*vavandhEni yathO munim*” (SrI rAma who is having his mind, speech and action in harmony, worshipped SrI bharathwAja muni). SrI bhathwAja bhagavAn was constantly fearing for their \[SrI rAma, sIthA and lakshmaNa\] safety as soon as they left him, until they came back after killing rAvaNa.
+- *vaN sivanum ayanum thAnum oppAr vAzh* – They are all individually capable of performing the duties of brahmA, rudhra and vishNu. This is the greatness of these brAhmaNas over the three main deities.
+- *kanak koL thiN mAdam* – Even they are extraneous as the fortified town itself will deter anyone from entering.
+- *thiruchchiRRARu adhanuL kaNdEnE* – As one’s fear removed inside the place where such fear existed, there is an abode which makes us feel fearless within this samsAram (material realm) – I got to see emperumAn there.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ इल्लैकण्डीर् इन्बम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७८ - ०६</summary>
 
 इल्लैकण्डीर् इन्बम् अन्दो उळ्ळदुनिनैयादे  
@@ -14,7 +13,7 @@ title = "०६ इल्लैकण्डीर् इन्बम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नास्ति पश्यत सुखं हन्त सन्तम् अस्मृत्वा प्राचीनाः कति जनित्वा मृत्वा निवृत्ताः । [[समृद्ध चिरन्तननगर|समृद्ध-चिरन्तन-नगरे]] उत्तर-मथुरायां जातस्योदार-गुणान् एव उक्त्वोज्जीवन-प्राप्तिम् अन्तरा ऽन्यः को ऽपि नास्ति संक्षेपः ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ This is my humble advice to you.
 भगवन्तनाद स्वामियहॊरतु बेरॆसुखवू पुरुषार्थवू इल्लकाणिरि. ई सत्यवन्नु, अन्दरॆ अवन आनन्दस्वरूपवन्नु अरियदे, हिन्दॆ ऎष्टोजनरु हुट्टि, बाळि, सत्तुहोदरु. अवरिगॆ जनन मरणवॊन्दे आद अनुभव\! अय्यो इवर जीवनवे व्यर्थवागि होयितल्ला\! हळॆय ऊराद उत्तरदमथुरॆयल्लि जनिसिद अवतरिसिद कृष्णन उदारवाद कल्याणगुणगळन्ने हाडि स्तोत्रमाडि, चॆन्नागि, नम्म उद्धारक्कागि बाळबेकल्लदे, बेरॆयाव उपायवू इल्लवेइल्ल. इदन्नु सङ्ग्रहवागि हेळुत्तिद्देनॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नैवाहो ! सुखम् अन्यद् एतद् [[अविचिन्त्यर्तं|??]] कति प्राक्तना
 उत्पन्नाश् च विनाशिताश् च बहवो जातस्य सम्पद् भुवि ।
@@ -83,13 +82,13 @@ Which, in no other way, one can explain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 निरतिशय-पुरुषार्थम् अज्ञात्वा पूर्वतनाः अनेके ऽनश्यन्; तथैव यूयम् अपि नाशम् अप्राप्य, आश्रितार्थम् अवतीर्य रक्षन्तम् एवाश्रयन्तु तद्-विनाऽऽत्मनो हितं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[P370]]
 नास्ति पश्यत सुखम् - "सर्वं दुःखमयं जगत्" इत्य् उक्ते संसारे, दुष्टाः ! सुख-लेशो नास्ति पश्यत । हन्त - भोक्तृणां [[युस्माकं|युष्माकं]] मयोपदेशः कर्तव्यो जातः । [[प्रत्यक्षेऽप्यकिं चि- करे|प्रत्यक्षे ऽप्य् अकिञ्चित्करे]] सति उपदिशति किल । सन्तम् अस्मृत्वा - विद्यमानं पुरुषार्थम् अस्मृत्वा । "सुखरूपतया नित्यतया वर्तमानो भगवद्-विषय" इत्य् अननुसन्धाय । सन्तम् असद्-भावम् इति पूर्वेण योजना वा ।
@@ -99,7 +98,7 @@ Which, in no other way, one can explain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — निरतिशय पुरुषार्थ को न जानकर पुराने लोग नष्ट हो गये; उसी प्रकार आप लोग भी नष्ट न होकर, आश्रितों के निमित्त अवतार लेकर रक्षा करने वाले सर्वेश्वर का ही आश्रय लो, ऐसा किये बिना आत्मा का हित नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -162,5 +161,85 @@ Which, in no other way, one can explain.
 The Āḻvār deplores the fate of myriads of men who have come into this world and passed out, without realising the eternal values of life and the everlasting happiness resulting therefrom. What a pity! these men failed to discover that there is no real happiness over here and that the Supreme Lord alone can bestow real and lasting happiness through our loving and intimate service unto Him.
 
 The Saint, therefore, exhorts the men of the contemporary world not to follow in the footsteps of those men of the past and get bogged down, but attain salvation by singing the great glory of Lord Kṛṣṇa who was born in North Mathura—the holy city, hallowed by the advent of Lord Vāmana and Lord Kṛṣṇa and by virtue of its having been the capital of Śatrughna, the Youngest brother of Śrī Rāma.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “Many perished without knowing the principle of emperumAn being the ultimate goal; without perishing like this, you surrender unto sarvESvara who incarnated in Sri mathurA for his devotees; there is nothing better than this for the AthmA; I have stated this briefly here”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(in this samsAram which is said as “*sarvam dhu:khamayam jagath*“)  
+inbam – that which is in the form of joy  
+illai kaNdIr – not there;  
+andhO! – alas!  
+uLLadhu – the true nature of bhagavAn who is eternal and blissful  
+ninaiyAdhE – instead of thinking  
+thollaiyArgaL – those who were there in ancient times  
+eththanaivar – many persons  
+thOnRik kazhindhu ozhindhAr – they were fully engaged in birth and death repeatedly;
+
+(hence)  
+mallai – with abundance of perfect wealth  
+mudhu – ancient (connected with emperumAn since vAmanAvathAram)  
+Ur – town  
+vadamadhurai – in northern mathurA  
+piRandhavan – one who incarnated  
+vaN – refreshing  
+pugazh – qualities  
+solli – praising  
+uyyap pOgal allAl – other than being uplifted  
+maRRu – any other  
+surukku – that which is to be stated briefly  
+onRu illai – there is none.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+There is no joy; alas! Many persons of ancient times were fully engaged in birth and death repeatedly without knowing the true nature of bhagavAn who is eternal and blissful; other than being uplifted by praising the refreshing qualities of the one who incarnated in the abundantly wealthy, ancient town of northern mathurA, there is nothing more which is to be stated in a brief manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illai kaNdIr inbam* – In this samsAram which is said as in “*sarvam dhu:khamayam jagath*” (the whole world is filled with sorrow), there is not even a trace of joy.
+- *andhO!* – I have to explain this to you who are enjoyers \[experiencing the sorrow already\]! AzhwAr is instructing this since their real time experience did not make them realise that.
+- *uLLadhu ninaiyAdhE* – Instead of thinking about the real goal. Instead of thinking “bhagavath vishayam is eternal and blissful”. It can also be read along with previous phrase and understood as “instead of thinking about the obvious non-existence of joy”.
+- *thollai …* – For many persons from ancient times, as the birth led them to death, they perished without using the time in-between for the real goal. Just as some grass would perish where it sprouted from, these people too died without knowing anything.
+- *mallai …* – Opulent, and being his eternal abode which was known as sidhdhASramam when SrI vAmana was mercifully present, which was held as the capital city by SrI SathrugnAzhwAn, and where krishNa incarnated; in this manner, mathurA is constantly having bhagavath sambandham.
+- *mUdhu Ur* – Very ancient town; instead of praising the great glories of emperumAn who incarnated there and be uplifted.
+- *maRRu onRu illai surukkE* – Being present and explaining it elaborately, this cannot be stated briefly.
+</details>
 </details>
 </details>

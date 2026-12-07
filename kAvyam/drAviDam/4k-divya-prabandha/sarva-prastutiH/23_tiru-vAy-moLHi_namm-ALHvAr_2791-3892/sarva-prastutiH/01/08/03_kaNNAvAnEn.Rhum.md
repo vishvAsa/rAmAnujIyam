@@ -1,7 +1,6 @@
 +++
 title = "०३ कण्णावानॆन्ऱुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७० - ०३</summary>
 
 कण्णा वाऩॆऩ्ऱुम्, मण्णोर्विण्णोर्क्कु,  
@@ -30,7 +29,7 @@ where the hills touch the sky:
 भूलोकवासिगळिगू मेलणलोकदवरिगू यारु ऎल्ल कालक्कू कृपाधारनागिरुत्तानो आ स्वामिये तम्पु तुम्बिरुव तिरुवेङ्कटवॆम्ब तिरुमलॆयल्लि नॆलसिरुव नित्यसूरिगळस्वामि\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवानाम् अपि मर्त्यानां
 चक्षुर्-भूतस् सदा समम् ।
@@ -40,10 +39,8 @@ where the hills touch the sky:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-कण्णावान्  
-सर्वेश्वरोऽप्यसौ केशिहन्ता कृष्णोऽब्जलोचनः आश्रितार्थं स्वयं जातस्सर्वमाहात्म्यशोभितः ॥  
-देवानामपि मर्त्यानां चक्षुर्यो वेङ्कटाचले ।  
-सूरीणामपि सेव्योऽसौ भाति रम्ये सुशीतले ||
+देवानाम् अपि [[मतानां|मर्त्यानां]] चक्षुर् यो [[वेटाचले|वेङ्कटाचले]] ।  
+सूरीणाम् अपि [[से७सौ|सेव्यो ऽसौ]] भाति रम्ये सु-शीतले ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -138,7 +135,7 @@ The Celestials’ favourite haven.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:3. The Lord Śrīman Nārāyaṇa stationed at Vēṅkaṭam**
 
@@ -233,14 +230,85 @@ Nammāḻvār, in this stanza clarifies that, just like a mother who positioned 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति मण्णूर् भूलोकवासिगळिगू एको‌कु ऊर्ध्व लोक वासिगळिगू, ऎस्टम् - ऎन्दिगू (सर्व कालदल्लियू, कण् आर्ना नेत्रप्रायनागिरुवनु, तण् आर् -कृत्यदिन्द पूर्णवाद, वेडम्- वेटाद्रियॆम्ब, एर् - नित्य सरिसेव्यवाद, वॆर्प-बॆट्टवन्नु (वासस्थानवागि) उळ्ळवनु 
-86
+[[प्रति|प्र॥]] मण्णूर् भूलोकवासिगळिगू एको‌कु ऊर्ध्वलोकवासिगळिगू, ऎन्ऱुम् - ऎन्दिगू (सर्वकालदल्लियू), कण् आर्ना नेत्रप्रायनागिरुवनु, तण् आर् -[[कृत्यदिन्द|शैत्यदिन्द]] पूर्णवाद, [[वेडम्-|वेङ्कटाद्रियॆम्ब]], एर् - [[नित्य सरिसेव्यवाद|नित्यसूरिसेव्यवाद]], वॆर्प-बॆट्टवन्नु (वासस्थानवागि) उळ्ळवनु.
 
-ता!! ( नित्यसूरिगळिगू संसारिगळिगू सेव्यवागि ने०कटाद्रियल्लि निन्तिद्दानॆन्दु भगवन सौशील्यातिशयवन्नु वर्णिसुत्तारॆ. भूलोक वासिगळाद संसारिचेतनरिगू द्युलोकवासिगळाद नित्यसूरिगळिगू नेत्रप्रायनागिरुव सर्वॆश्वरने तन्न सौशील्यातिशयदिन्द दिव्यसूरि सेव्यवाद श्रीवेङ्कटाद्रियॆम्ब तिरुपति बॆट्टवन्नु आश्रयिसि निन्तिदानॆ. (संसारिचेतनर उजीवनक्कागि ई काव्यवन्नु माडिदनॆन्दु कॊण्डा डुत्तारॆ.)
+[[ता!!|ता॥]] (नित्यसूरिगळिगू संसारिगळिगू सेव्यवागि [[ने०कटाद्रियल्लि|वेङ्कटाद्रियल्लि]] निन्तिद्दानॆन्दु भगवन सौशील्यातिशयवन्नु [[वर्णिसुत्तारॆ.|वर्णिसुत्तारॆ.)]] भूलोकवासिगळाद संसारिचेतनरिगू द्युलोकवासिगळाद नित्यसूरिगळिगू नेत्रप्रायनागिरुव सर्वॆश्वरने तन्न सौशील्यातिशयदिन्द दिव्यसूरिसेव्यवाद श्रीवेङ्कटाद्रियॆम्ब तिरुपति बॆट्टवन्नु आश्रयिसि [[निन्तिदानॆ.|निन्तिद्दानॆ.]] (संसारिचेतनर [[उजीवनक्कागि|उज्जीवनक्कागि]] ई [[काव्यवन्नु|कार्यवन्नु]] माडिदनॆन्दु कॊण्डाडुत्तारॆ.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Like unto the mother of twins lying in between her two kids, the Lord stays in Tiruvēṅkaṭam (in Andhra Pradesh), the meeting ground of the Earthlings and the Celestials. The Āḻvār even goes to the extent of calling this glorious hilly retreat as the home of the Celestials, on the ground that the Celestials visiting it far exceed the number of the earthly visitors. Actually, it is the amazing simplicity of the Supreme Lord, making Himself easily accessible even to the monkeys and hunters around this sacred spot, that drags the celestials on to this centre. It is reverently held by our elders that the fauna and flora on the sacred Hills are but Celestials transplanted there.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्णावाऩॆऩ्ऱुम् मण्णोर् विण्णोर्क्कु  
+तण्णार् वेङ्कट विण्णोर्वॆऱ्पऩे.  
+
+kaN AvAn enRum maNNOr viNNOrkku taNNAr Ve'nkaTa viNNOr veRpanE.
+
+"maNNOr viNNOrkkuk kaN AvAn; taN Ar vE'nkaTam viNNOr veRpanE – He who is the Lord of the deva-s as well as those in this world, took incarnation in the cool Hills of tiruVe'nkaTam where the nitya sUri-s dwell." svAmi DeSikan presents the emphasis of this pASuram through the words "kshudra divyaika netre" – maNNOr viNNOrkkuk kaN AvAn – He who took incarnation in His arcA form in tiruVe'nkaTam in a place accessible to the people of this world as well as to the nitya sUri-s (kshudra – lower level beings; refers to the jIva-s embodied in this world; divya – divine, refers to the nitya sUri-s). The message conveyed is that BhagavAn has taken His arcA incarnation in tiruVe'nkaTam such that He is accessible both to the nitya sUri-s and to us at the same time. enRum kaN AvAn – He who is always accessible to the eyes of the devotees in this world as well as to the nitya sUri-s. The 'cool Hills' refers to the fact that it removes the tApam or thirst of the devotees who wish to worship Him, and also removes His tApam for wanting to redeem His devotees by being accessible to them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram – AzhwAr explains that bhagavAn mercifully arrived at thirumalai to bond with both badhdha (bound souls in material realm) and muktha entities (liberated souls in spiritual realm).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the position of emperumAn in thirumalai which is common for both nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr mercifully explains the simplicity which which emperumAn mercifully presents himself in thirumalai to both nithyasUris (eternally free souls) and samsAris (bound souls), just like a mother of twins will position herself to breast-feed both of them,
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNOr – (as explained in yajur vEdham – “*chakshurdhEvAnAmutha marththyAnAm*”  – one who blesses knowledge to the residents of higher realms and earthly realms) for the residents of the material realm  
+viNNOrkkum – for the residents of the spiritual realm  
+enRum – always  
+kaNNAvAn – being the controller  
+thaN – with coolness  
+Ar – abundant  
+vEnkadam – the place which is named as thiruvEnkadam  
+viNNOr veRpan – one who has thirumalai which is worshippable by nithyasUris
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn who has thirumalai which is worshippable by nithyasUris, being the controller, resides in the abundantly cool thiruvEnkadam always for the residents of material and spiritual realms.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.,
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNAvAn* – two meanings – being the controller; to become visible (through knowledge). Explaining 2nd meaning further, nampiLLai says that AzhwAr mercifully reveals the principle explained in Sruthi (yajur vEdham 4.6.8) – “*chakshurdhEvAnAmutha marththyAnAm*”  – one who blesses knowledge to the residents of higher realms and earthly realms.
+- *maNNOr viNNOrkku enRum kaNNAvAn* – Explaining 1st meaning further, nampiLLai says that bhagavAn is the controller for all whether it is nithyasUri or samsAri – here, a question is raised as to why he should be the controller of nithyasUris (and mukthas) who are fully knowledgable. nampiLLai answers – though they are fully knowledgable, they are also fully dependent on emperumAn and consider him as their controller – so he obliges.
+- *thaNNAr vEnkadam* – As explained in nAchchiyAr thirumozhi 8.3 “*kuLir aruvi vEnkadam*” (thiruvEngadam which has cool waterfalls), the place that can remove the distress of both bhagavAn not having someone to be protected and these AthmAs not having someone to protect them.
+- *viNNOr veRpanE* – Though he is presenting himself equally for both nithyasUris and samsAris, thirumalai is owned by nithyasUris. As in the case of paramapadham which is called as “*vAnavar nAdu*” (land of the nithyasUris/mukthas – thiruvAimozhi 3.9.9), here it is said “*viNNOr veRpu*” (the mountain of the nithyasUris/mukthas). nithyasUris meditate upon emperumAn‘s simplicity in presenting himself for the monkeys etc., in the forest as highlighted in nAnmugan thiruvanthAdhi 47 “*kAnamum vAnaramum*” (forests, monkeys) and become immersed in him – thus AzhwAr declares thirumalai belongs to such nithyasUris.
+</details>
 </details>
 </details>

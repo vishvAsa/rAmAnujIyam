@@ -1,7 +1,6 @@
 +++
 title = "०२ कॊडियेरिडै क्कोगनगत्तवळ्केळ्वन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५१ - ०२</summary>
 
 कॊडियेरिडै क्कोगनगत्तवळ्केळ्वन्  
@@ -14,7 +13,7 @@ title = "०२ कॊडियेरिडै क्कोगनगत्तव
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 लता-सुन्दरावलग्न-[[को कनदाङ्गनावल्लभस्य|कोकनदाङ्गना-वल्लभस्य]], निशित-कुन्त-  
 विशाल-नयन-मुग्ध-नीला-वल्लभस्य ।  
@@ -37,7 +36,7 @@ where the lord Nediyān stays, surrounded by groves?
 बळ्ळियन्तॆ सुन्दरवाद नडुवन्नुळ्ळ हागू तावरॆ हूविनल्ले वासिसुव लक्ष्मीदेविगॆ तक्क नायकनू, चूपादवेलायुधदन्तॆ हॊळॆयुव, हागू विशालवादकण्गळुळ्ळ नप्पिन्नै ऎम्ब यौव नभरितॆयाद नीळादेविगॆ, प्रियकरनाद, अत्यन्तमहिमॆयुळ्ळ स्वामियु नॆलॆसिरुव तोटगळिन्द सुत्तुवरियल्पट्ट तिरुनावाय् ऎम्ब क्षेत्रवन्नु नानु हॊन्दुव दिनगळु यावागलो?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कुशाग्र-शक्त्यायत-नेत्र-नीला-
 लतावलग्नाम्बुज-वासिनीशः ।
@@ -87,13 +86,13 @@ The favourite of (Lakṣmī,) the lotus-born with waist akin to a creeper?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 [[तिरुनावायी|तिरुनावायि]] प्रवेश-दिवसः को वा ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P474]]
 लता-सुन्दरेत्य् आदि - लतावत्-सुन्दरेण मध्य-देशेन युक्तायाः पुष्पे परिमलोपादानकत्वेनोत्पन्नाया लक्ष्म्या वल्लभस्य । "न कश्चिन् नापराध्यती"[^8_2_1] ति वदन्त्यां समीपे तिष्ठन्त्याम् अप्य् अलाभो भवेत् किम् ? इत्य् आह ।
@@ -106,7 +105,7 @@ The favourite of (Lakṣmī,) the lotus-born with waist akin to a creeper?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुनावाय् दिव्यदेश में प्रवेश करने का कौन-सा दिन होगा ? यह जिज्ञासा इस गाथा से प्रगट की जा रही है ।
 
@@ -168,5 +167,79 @@ The favourite of (Lakṣmī,) the lotus-born with waist akin to a creeper?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here are two great intercessors of proven efficiency, Lakṣmī, the thin-waisted and Nappiṉṉai, with lovely eyes, the two Divine Spouses in the Lord’s immediate presence. No wonder then, the Āḻvār is eager to drive home the advantage and gain access to the Lord, in this highly propitious setting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “When will I enter thirunAvAy?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodi Er idai – having creeper like (slender) waist  
+kOganagaththavaL – for lakshmi who is perfectly enjoyable having been born in lotus flower  
+kELvan – being a match  
+vadi vEl – having radiance and sharpness of a well made spear  
+thadam kaN – having vast eyes  
+madam – and having humility  
+pinnai – for nappinnaip pirAtti  
+maNALan – being the enjoyer
+
+(not just these)  
+nediyAn – one who is having endlessly great enjoyability  
+uRai – residing (abode)  
+sOlaigaL – with many different gardens  
+sUzh – surrounded  
+thirunAvAy – thirunAvAy  
+adiyEn – I (who cannot enjoy anything else)  
+aNugap peRum nAL – days of reaching  
+evaikolO – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the match for lakshmi who is perfectly enjoyable having been born in lotus flower and is having a creeper like (slender) waist; he is the enjoyer of nappinnaip pirAtti who is having vast eyes which have radiance and sharpness of a well made spear and is having humility; he is having endlessly great enjoyability and is residing in thirunAvAy which is surrounded with many different gardens; when are the days of my reaching such thirunAvAy? vadi also indicates a type of mango, where the eyes appear like cut mango or a spear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodi Er …* – emperumAn is the beloved consort of pirAtti who is having creeper like slender waist and who took birth from the buds of the lotus flower. AzhwAr is asking “should I lose him even while pirAtti who said in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed) is present with him?”
+- *vadi vEl thadam kaN madap pinnai maNALan* – nappinnaip pirAtti is having such a sharp spear like eyes where one glance will win over anyone and is having enjoyability beyond anyone’s enjoying ability; emperumAn appears to be born only to enjoy nappinnaip pirAtti’s freshness.
+- *nediyAn* – One who cannot be comprehended by such divine consorts and associates.
+- *uRai …* – thirunAvAy which is surrounded by vast gardens which give space to him and his wealth without any limitation.
+- *adiyEn* – When perumAL \[SrI rAma\] and \[sIthAp\] pirAtti set out to leave for the forest, iLaiya perumAL (lakshmaNa) also set out to perform all services as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE*” (While you enjoy with sIthA in the foothills of the mountain, I will serve you both in all the ways), here AzhwAr set out to serve them here. Unlike in the case of iLaiya perumAL there is no shortage of those who can engage AzhwAr in service. There, it was only the divine daughter of SrI janakarAja \[here both consorts are present\],
+- *aNugap peRu nAL evaikolO* – When will I reach that abode \[of thirunAvAy\]?
+</details>
 </details>
 </details>

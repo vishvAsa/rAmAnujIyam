@@ -1,7 +1,6 @@
 +++
 title = "११ करविशुमॆबॆरिवळि नीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०१ - ११</summary>
 
 +++(भूतोत्पत्ति-लय-क्रमेतः-)+++कर+++(=स्थिर)+++-विशुम्ब्+++(=ख)+++-ऎरि-वळि+++(=वायु)+++--नीर्-निलम् इवैमिशै+++(=एषु)+++,  
@@ -35,7 +34,7 @@ they will reach moksha:
 बॆळगुव आकाश, अग्नि, वायु, जल, भूमि – इवुगळल्लि श्रेष्ठवाद शब्द, सामर्थ्य, बल, तम्पु, शान्ति सहनॆगळागि इरुव ’पर’ वस्तुविन \(परमपुरुषन\) तिरुवडिगळन्नु कुरितु तिरुक्कूरुहूर् शठगोपन मातुगळु ऒप्पुवन्तॆ समनागिरुव ताळबद्धवाद \(लयबद्धवाद\) साविरपाशुरगळल्लि ई हत्तु पाशुरगळू कूड बिडुगडॆ माडतक्कवे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सौक्षम्योपेत|सौक्ष्म्योपेत]]-वियद्-धुताशन-मरुत्-तोय-क्षिति-व्याप्तिमत्-  
 श्रेष्ठत्वावह-शब्द-दाह-बलिता-शैत्य-क्षमा-रूपिणः ।  
@@ -45,8 +44,10 @@ they will reach moksha:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सूक्ष्माकाशतलानल|निलजलावन्यात्मकास्तद्गुणा- इश्लाघ्याश्शब्दसुतापशक्तिधरताशैत्यानि चाधारता । एवं सर्वविधात्मकस्य परमस्यास्यैव पादाम्बुजे साहसे दशकं शठारिरचिते चैतत्स्वभक्तयाऽर्पितम् ॥  
-- (0) -
+सूक्ष्माकाश-तलानलानिल-जलावन्यात्मकास् [[तद्दु णा|तद्-गुणाः]]  
+[[क्या फ्याश्यब्द सुतापशक्तिधरताशैत्यानि|श्लाघ्याश् शब्द-सुताप-शक्ति-धरता-शैत्यानि]] चाधारता ।  
+एवं सर्व-विधात्मकस्य परमस्यास्यैव पादाम्बुजे  
+[[साहसी|साहस्रे]] दशकं [[शरारिरचिते|शठारि-रचिते]] चैतत् [[स्वभा७र्पितम्|स्व-भक्त्याऽर्पितम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -317,7 +318,7 @@ The foregoing ten stanzas, out of the thousand, rich alike in sound and substanc
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:11. The aspirants obtain the spiritual benefits as that of Nammāḻvār**
 
@@ -459,22 +460,35 @@ As such, by realizing the greatness of Nammāḻvār’s utterances, the Saint M
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ करविशुवु - सूक्ष्मवागि नीलवाद आकाशवु, ऎं-अग्नि, वळि-वायु, नीर-जल, निलम्-भूमि (इवुगळु), इवैमि-इवुगळ न्नाश्रयिसिरुव (गुणगळाद), वरनविल्-श्रेष्ठवाद शब्दवु, आल्- दाहकत्ववु, वरि-बलवु, अळि-शैत्यवु, प्रॊ-धारकत्ववु (इवुगळॆल्ला), आय नि-ताने आगि निन्तिरुव पर्र-सर्वेश्वरन, अडिमेल्-पादार विन्दवन्नु कुरितु, कुरुकू‌ शडकोर्स-कुरुकापुरियल्लि अवतरिसि शठराद बाह्य कुदृष्टिगळन्नु जयिसिरुव शतारियॆम्ब नम्माळ्वार, शूल्- श्रीसूक्तियाद, निर -शब्दार्थ गान स्वर ताळादिगळु सङ्गत वागि पूर्णवागि सेरिरुव, आरत्तु-सहस्रपद्यात्मकवाद प्रबद्धदल्लि, इ पत्तु-(पर प्रतिपादकवाद) ई दशकवु, विडे (भगव तादारविन्ददल्लि) समर्पिसल्पट्टिदॆ. (मोक्षफलप्रदवागिदॆयॆन्दू तात्पर )
+[[P17]]
 
-ता!! (ई पद्यदल्लि ई दशकवु नोपुद्रदवॆन्दु दशकद फलवु सूचिसल्पट्टिदॆ. पञ्चभूतगळू, अवुगळ गुणगळू ताने ऎम्बन्तॆ प्रकारियागि निन्तिरुव सर्वेश्वरन पादारविन्द स्तुतिरूपवागि श्रीशठारि मुनिवरिन्द विरचितवागिरुव सहस्र पद्यात्मक प्रबभदल्लि भक्तियिन्द अर्पितवाद ई दशकवु फलप्रदवॆन्दु तात्पय्य, 
-3 
-18 
-प्रथम शतक. 
-(दविडोपनिषत्सङ्गति) 
-(श्री नादिकेसरि अकियमणवाळजियरिन्द एरचितवादुदु.) 
-तादिमेतु शतके दशक तवाद्य सरगु णाकृति निभूति समेतारन । अध्यक्षर्यपरमसुग्रतयात्सदा स्मयोचितमनाद भून ॥ 
-विडोपनिषत्तात्ररत्नावळि. 
-(श्री वेदान देशिकरिन्द विरचितवादुदु) सिद्यष्टुणक्कादमितरसतयानन्नलीलास्पद- 
-फ्ल्याया शेषसातिय नभदा वैभवा, रूख्यात् । तक्षब्रह्मात्म भावात्सव'वनगळे स्पर्वत 
-पूर्ते 
-र्प योगी परं तत्पदकमलनतान शावात्म चित्रव ! 
-ई प्रथमदशकद सारांश. 
-ई प्रथमशतकद प्रथमदशकदल्लि श्रीशारमुनिवरनु सश्वरन कल्याणगुणगळन्नू परादि विभूतिद्द यादि माहात्मवन्नू वर्णिसि अवन चरणारविनयुगळदल्लि तम्म मनस्सन्नु नित्य सक्तनागिरुवन्तॆ प्रेरिसिरुत्तारॆ,
+(११) करविशुमॆरिवळि नी‌निलमिश्र  
+वरनविल्‌ल वलि उळिप्रॊपालयाय निन्न,  
+परनडिमेल् कुरुकूर् चडकोर्पशोलॆ',  
+निरनिष्ठयायिरसत्तुनर् वीडे ॥
+
+**ता॥** (ई पद्यदल्लि ई दशकवु [[नोपुद्रदवॆन्दु|मोक्ष-प्रदवॆन्दु]] दशकद फलवु सूचिसल्पट्टिदॆ.) पञ्च-भूतगळू, अवुगळ गुणगळू ताने ऎम्बन्तॆ प्रकारियागि निन्तिरुव सर्वेश्वरन पादारविन्द-स्तुति-रूपवागि श्री-शठारि-मुनिवरिन्द विरचितवागिरुव सहस्र-पद्यात्मक-[[प्रबभदल्लि|प्रबन्धदल्लि]] भक्तियिन्द अर्पितवाद ई दशकवु फल-प्रदवॆन्दु [[तात्पय्य|तात्पर्य]].
+
+[[P18]]
+
+**([[दविडोपनिषत्सङ्गति|द्रविडोपनिषत्-सङ्गतिः]])**  
+(श्री-[[नादिकेसरि अकियमणवाळजियरिन्द|वादि-केसरि-अळगिय-मणवाळ-जीयरिन्द]] [[एरचितवादुदु|विरचितवादुदु]].)
+
+[[तादिमेतु शतके दशक तवाद्य|आदिमे तु शतके दशकं त्वाद्यं]]  
+[[सरगु णाकृति निभूति समेतारन|सद्-गुणाकृति-विभूति-समेतम्]] ।  
+[[अध्यक्षर्यपरमसुग्रतयात्सदा स्मयोचितमनाद भून|??]] ॥
+
+**[[विडोपनिषत्तात्ररत्नावळि.|द्रविडोपनिषत्-तात्पर्य-रत्नावळिः.]]**  
+(श्री-[[वेदान देशिकरिन्द|वेदान्त-देशिकरिन्द]] विरचितवादुदु.)
+
+[[सिद्यष्टुणक्कादमितरसतयानन्नलीलास्पद-|सिध्यद्-गुणौकाद् अमित-रसतयानन्त-लीलास्पद-]]  
+[[फ्ल्याया शेषसातिय नभदा वैभवा, रूख्यात्|??]] ।  
+[[तक्षब्रह्मात्म भावात्सव'वनगळे स्पर्वत|तद्-ब्रह्मात्म-भावात् ??]]  
+[[पूर्ते र्प योगी|पूर्तेर् ?? योगी]] परं तत्-पद-कमल-नतान् [[शावात्म चित्रव|??]] ॥
+
+**ई प्रथम-दशकद सारांश.**
+
+ई प्रथम-शतकद प्रथम-दशकदल्लि [[श्रीशारमुनिवरनु|श्री-शठारि-मुनिवररु]] [[सश्वरन|सर्वेश्वरन]] कल्याण-गुणगळन्नू परादि-विभूति-[[द्द यादि|द्वयादि]]-माहात्म्यवन्नू वर्णिसि अवन चरणारविन्द-युगळदल्लि तम्म मनस्सन्नु [[नित्य सक्तनागिरुवन्तॆ|नित्य-सक्तनागिरुवन्तॆ]] प्रेरिसिरुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -489,5 +503,170 @@ As such, by realizing the greatness of Nammāḻvār’s utterances, the Saint M
 > contemplated by him, a resolution, as it were, to sing as many songs.
 
 \(ii\) Summing up, in this stanza, the decad as a whole, the Saint has made it abundantly clear that our salvation lies in seeking refuge at the Lord’s Feet, the path of loving surrender to God being the central theme of the whole work, otherwise known as ‘*Dīrgha Śaraṇāgati*’. Actually, the first decad is the epitome of the entire hymnal, even as the first three stanzas of this, decad sum up the topic of the whole decad while the-first stanza is the quintessence of the first three stanzas and the opening Jine of the first stanza, the; brilliant summary thereof.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, nammAzhwAr concludes that these 10 pAsurams are offered as devotional service at the lotus feet of emperumAn who is explained in the 10 pAsurams in great detail (same is explained in nampiLLai‘s introduction).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, summarizing the supremacy of bhagavAn that is explained previously, AzhwAr declares that the result of (learning/reciting/understanding) this decad is mOksham.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+- In the first pAsuram, bhagavAn having auspicious qualities, being the master of nithya vibhUthi (spiritual realm) and having beautiful and distinct form are explained.
+- In the second pAsuram, bhagavAn‘s svarUpam (true nature) – the abode of the previously said aspects (auspicious qualities, being with spiritual realm and having divine body) – is explained as distinct from chith and achith.
+- In the third pAsuram, AzhwAr enjoys the leelA vibhUthi (material realm) which is similar to nithya vibhUthi in the sense that both are owned/controlled by him.
+- In the fourth pAsuram, AzhwAr says that the leelA vibhUthi’s svarUpam (true nature) is under bhagavAn‘s control.
+- In the fifth pAsuram, AzhwAr says that the existence of the material realm is also under bhagavAn‘s control.
+- In the sixth pAsuram, AzhwAr says that action and inaction are under bhagavAn’s control.
+- In the seventh pAsuram AzhwAr says that since jagath (material realm) and Iswara share body and soul relationship, the aikyam (union) explained between jagath and Iswara is based on sarIra-Athma bhAvam.
+- In the eighth pAsuram, AzhwAr refutes kudhrushtis (ones who misinterpret vEdham).
+- In the ninth pAsuram, AzhwAr refutes sUnyavAdhis (ones who reject vEdham and say that everything is void).
+- In the tenth pAsuram, AzhwAr explains the convenient nature of emperumAn‘s vyApthi (omni-presence).
+
+Thus, bhagavAn‘s parathvam (supremacy) is elaborately established by AzhwAr previously. In this pAsuram, AzhwAr says that ones who engage in this decad, gets the same result (bhagavath kainkarya mOksham) as he (AzhwAr) had got.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kara – since AkAsam is more sUbtle than others, it is said as invisible or strong  
+visumbu – AkAsam – ether  
+eri – agni – fire  
+vaLi – vAyu – air  
+nIr – jalam – water  
+nilam – bhUmi – earth  
+ivai misai – being the abode or having them as attributes  
+varan – best  
+navil – sabdham – words (attribute of ether)  
+thiRal – heat (attribute of fire)  
+vali – bhalam – strength (attribute of air)  
+aLi – coolness (attribute of water)  
+poRai – forbearance (attribute of earth)  
+Ay ninRa – being these dharmi (elements) and dharmams (their attributes)  
+paran – the most supreme  
+adi mEl – on the lotus feet (which removes sorrows)  
+kUrukUrch chatakOpan – one who is born in AzhwArthirunagari and one who wins over bhAhyas and kudhrushtis who are identified by sata (ignorance, etc)  
+sol – mercifully spoken  
+niraniRai Ayiraththu – enriched/complete due to the words, meanings, tunes, music etc coming together  
+ivai paththum – these 10 pAsurams which reveal his supremacy  
+vIdE – (*vidappattana –* submitted) offered to the lotus feet of emperumAn. Since these 10 pAsurams lead one to mOksham, *vIdE* (*vIdu* = mOksham in thamizh) can also be taken as indicating the ultimate result.,
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by nammAzhwAr (who is born in AzhwArthirunagari) at the lotus feet of emperumAn who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective qualities (sound, strength, heat, coolness and forbearance) or has them as his attributes. Just like vAlmIki is glorified in srI rAmAyaNam bAla kaNtam 4.1 for his trustworthy nature, here AzhwAr ‘s trustworthy nature is highlighted. Since the count 1000 is highlighted, bhagavAn who is the divine force behind these pAsurams is established. This padhgam (decad) falls under the thamizh poem category of “*kali viruththam*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+This thiruvAimozhi (padhigam/decad) explains emperumAn who has two vibhUthis – nithya vibhUthi (spiritual realm – bhOga upakaraNa – tool for his joy) and leelA vibhUthi (material realm – leelA upakaraNa – tool for his sport). AzhwAr focusses this on his lotus feet since it is the most suitable object of worship. Looking at the beauty of the words, meaning, tune, truthful nature of the pAsurams etc AzhwAr desires that 1000 such pAsurams are sung to glorify emperumAn.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kara visumbu … ivai misai* … *poRai Ay ninRa* – By explaining the five elements and their qualities – leelA vibhUthi is explained. leelA vibhUthi is explained as upalakshaNam (a sample) for nithy vihUthi. Thus, the supreme lord who is the master of both realms.
+- *kurukUrch chatakOpan* – As said in srI rAmAyaNam bAla kANtam 4.1 “*vAlmIkir bhagavAn rushi:*” (the most knowledgable sage vAlmIki), here AzhwAr‘s name is revealed to highlight his trustworthy nature.
+- *nira niRai* – Can be “*niral niRai*” (made of best words and filled with great meanings) or “*niran niRai*” (Having 4 lines where line is similarly composed and matching the tunes of music etc in proper andhAdhi (last word/letter in one pAsuram matching next pAsuram’s first word, letter etc.,) format as explained for srI rAmAyaNam slOkams).
+- *Ayiram* – Similar to srI rAmAyaNam bAla kANtam 2.41 “…*kAvyam rAmAyaNam kruthsnamIdhrusai: karavANyaham*” (Let me compose this epic called srI rAmAyaNm in such manner) which was composed by vAlmIki (by the blessings of brahmA), AzhwAr who was fully blessed by emperumAn with blemishless knowledge declares that he is going to compile these pAsurams. Also, since his experiences cannot be revealed at once, he says he will reveal them in 1000 pAsurams in sequence. Also, it can be said that, since bhagavAn‘s greatness cannot be explained in a few words, AzhwAr says he will explain them over 1000 pAsurams.
+- *ivai paththum vIdE* – These are offered at the lotus feet of emperumAn. It can also be explained as – Just like when one looks at a field that has paddy crop and says “this field is filled with paddy” (even when it is not grown, yet indicating the result will be paddy), here, AzhwAr says these 10 pAsurams will lead to vIdu (mOksham).
+- AzhwAr mercifully explains that bhagavAn‘s mercy gave him blemishless knowledge, that knowledge leads him to mOksham and one who engages in this prabandham in any manner, will also get the same benefit.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 1st decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. Summarising the supremacy of bhagavAn that is explained previously, AzhwAr declares that the result of (learning/reciting/understanding) this decad is mOksham.
+
+*kara visumbu eri vaLi nIr nilam ivai misai*  
+*varanavil thiRalvali aLi poRai Ay ninRa*  
+*paran adi mEl kurukUrch chatakOpan sol*  
+*niraniRai Ayiraththu ivai paththum vIdE*
+
+These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by nammAzhwAr (who is born in AzhwArthirunagari) at the lotus feet of emperumAn who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective quality (sound, strength, heat, coolness and forbearance) or has them as his attributes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+ग्यारहवीं पासुरम : आळ्वार कहतें हैं कि, भगवान के परत्व को संक्षेपण करने वाले इन दस पासुरमो को सीखने/कहने/समझने का फल मोक्ष है।  
+
+*कर विसुंबु एरि वळि नीर निलम इवै मिसै *
+
+*वरनविल तिरलवलि अळि पोरै आइ निन्र *
+
+*परन अड़ि मेल कुरुकूर्च चटकोपन सोल *
+
+*निरैनिरै आयिरत्तु इवै पत्तुम वीडे *
+
+ये १० पासुरम (अत्यंत कृपा संग गाये गए , और जो सम्पूर्ण कल्याण करने वाले हैं ) नम्माळ्वार (जो आळ्वारतिरुनगरी में जन्में) एम्पेरुमान के दिव्य चरण कमलों में समर्पित किए गए हैं। जो पञ्चभूतों (आकाश, वायु, अग्नि, जल, और भूमि) और उन्के गुणों (नाद , ताकत , गर्मी, शीतलता, और सहनशीलता) के निवास हैं; जिन्के ये सभी लक्षण हैं।  
+
+अडियेन प्रीती रामानुज दासी
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इदुवरै विळक्किय पर्त्वत्तै सुरुङ्गच् चॊल्लि इत्तिरुवाय्मॊऴिक्कुप् पलम् मोक्षमाग अरुळिच्चॆय्गिऱार्।
+
+कर विसुम्बु  ऎरि वळि नीर् निलम् इवै मिसै  
+वरऩविल् तिऱल्वलि यळि पॊऱै याय् निऩ्ऱ  
+परऩ् अडि मेल् कुरुगूर्च् चडगोबऩ् सॊल्  
+निरऩिऱै आयिरत्तु इवै पत्तुम् वीडे
+
+मऱैन्दु इरुक्कुम् आगासम्, अक्ऩि, वायु, जलम्, पूमि आगिय इवऱ्ऱै इरुप्पिडमागक्कॊण्ड, मेलुम् इवऱ्ऱुक्कुत् तऩ्मैगळाग उळ्ळ उयर्न्ददाऩ सप्तम्, ऎरिक्कुम् तऩ्मै, वलिमै, कुळिर्त्ति, पॊऱुमै आगिय इन्दप् पॊरुळ्गळुम् अवऱ्ऱिऩ् तऩ्मैगळुम् ऎल्लाम् तऩक्कु प्रगारमाम्बडि (सरीरमाम्बडि) निऩ्ऱ सर्वेच्वरऩुडैय तिरुवडि विषयमाग, तिरुनगरियैप् पिऱप्पिडमाग उडैयराय्, ऎदिर्वादम् सॆय्बवर्गळै वॆल्लुम् तऩ्मैयैयुडैयवराऩ आऴ्वार् अरुळिच्चॆय्ददाय् पॊरुत्तमाग निऱैन्दिरुक्कुम् आयिरम् पासुरङ्गळुक्कुळ्, इन्दप् पदिगम्, ऎम्बॆरुमाऩ् तिरुवडिगळिल् समर्प्पिक्कप्पट्टऩ। इवै मोक्षत्तै अळिक्कगूडियवै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**११.पासुरम्-**ई पासुरदल्लि आऴ्वार्, ई हत्तु पासुगळन्नु कलितु, अर्थ माडिकॊंडु पठिसुववरिगॆ मोक्ष ऎंदु घोषिसिद्दारॆ.  
+  
+**कर विसुंबु ऎरि वळि नीर् निलम् इवै मिसै  
+वरनविल् तिरल् वलि अळि पॊरैयाय् निन्र  
+परन् अडि मेल् कुरुगूर् चटगोपन् सॊल्  
+निरैनिरै आयिरत्तु इवै पत्तुम् वीडे!**  
+  
+हॆच्चागि समृद्धगॊळिसुव ई हत्तु पासुरगळन्नु ( आऴ्वार् तिरुनगरियल्लि अवतरिसिद) नम्माऴ्वार्, सर्वोच्चनाद , पंचभूतगळिगॆ( अग्नि, वायु, जल, आकाश मत्तु पृथ्वि) मत्तु अवुगळ गुणगळिगॆ (ज्वालॆ, ध्वनि,बल, तंपु मत्तु सहिष्णुतॆ) वासस्थळनाद हागु अवुगळन्नु तन्न गुणगळागि हॊंदिरुव ऎंपॆरुमानिन पादकमलदल्लि समर्पिसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु- **मुंदु विवरिंचिन भगवान् यॊक्क आधिपत्यान्नि संग्रहिंचि, ई पदिगान्नि नेर्चुकॊनि  पठिंचि अर्थं चेसुकॊन्न वारिकि फलितं मोक्षमनि आळ्वार् प्रकटिस्तुन्नारु.
+
+कर विशुम्बॆरि वळि नीर्‌ निलं इवै मिसै  
+वरनविल्‌ तिऱल्‌ वलि अळि पाऱैयाय्‌ निन्ऱ  
+परन् अडिमेल्‌ कुरुगूर्‌ च्चडगोपन् शॊल्  
+निरनिऱै आयिरत्तु इवै पत्तुं वीडे
+
+पंच भूताललो (आकाशमु, वायु, अग्नि, जलं, भूमि) वाटि गुणाललो (शब्दं, शक्ति, सीतोष्णमुलु, सहनं) निवासमुन्न भगवान् यॊक्क पाद पद्माल यंदु नम्माळ्वर् ई पदि पाशुरालनु समर्पिस्तुन्नारु.
+</details>
 </details>
 </details>

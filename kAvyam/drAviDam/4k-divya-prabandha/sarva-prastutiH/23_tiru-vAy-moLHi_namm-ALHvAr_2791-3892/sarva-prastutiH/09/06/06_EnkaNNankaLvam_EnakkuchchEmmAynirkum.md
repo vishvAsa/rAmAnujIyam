@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎङ्कण्णन्कळ्वम् ऎनक्कुच्चॆम्माय्निर्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३३ - ०६</summary>
 
 ऎङ्कण्णन्कळ्वम् ऎनक्कुच्चॆम्माय्निर्कुम्  
@@ -14,7 +13,7 @@ title = "०६ ऎङ्कण्णन्कळ्वम् ऎनक्कु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > मम कृष्णस्य कपटं ममर्जु भवति,  
 > तेन कृष्णेन भुक्तं मम [[प्राणजषमिदम्|प्राणर्जीषम् इदम्]] ।  
@@ -35,7 +34,7 @@ and praising Thirukāṭkarai, saying, “He is my Kaṇṇan.”
 “नन्न विषयदल्लि अत्यन्त व्यामोहमळ्ळ कृष्णनु माडुव मायालीलॆगळु आग अमगळ मूल स्वरूपवन्नु तोरदॆये, नमगॆ निजवॆन्दे तोरुवन्तॆ भ्रान्तियुण्टु माडुत्तवॆ. अवनु नन्न मेलिन प्रीतियिन्द निस्सारवाद (ऎण्णॆतॆगॆद मेलॆ उळिद काळिनचरटदन्तॆ) आदरॆ श्रेष्ठवू आद नन्नआत्मवन्नु अनुभविसि होगि बहळ कालवागिबट्टितु. आदरॆ आ अनुभवदिन्द उण्टाद रसम ऎष्टो कालदनन्तर ननगॆ मत्तॆ दॊरतिदॆ. अदर अरिम ईग उण्टागिदॆ. आगॆल्ला आ कृष्णनन्नु काणलु, रात्रियू, हगलू, “नन्नकृष्ण नन्नकृष्ण” ऎन्दु प्रलाप माडुत्ता, ईग तिरुक्काट्करै दिव्य
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्-कृष्णीयं कपट-चरितं भासते मे ऋजुत्वात्
 श्लाघ्यो भुक्तस् त्व् अधिक-चपलेनायम् आत्मा त्व् ऋजीषम् ।
@@ -88,13 +87,13 @@ And on Kāṭkarai meditates where He does reside.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 "स कृत्रिम इति जानासि चेत् तत्र स्थित्वा मनो-व्यासङ्गम् अलब्ध्वा दूरे त्वं तिष्ठसि चेत् किं स्यात् ?" इत्य् उक्तः, तस्य दर्शनानन्तरं, ताः वञ्चनाः सर्वाः सत्या इति तिष्ठामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 ### कृष्णस्य चापल्यं
 
@@ -107,7 +106,7 @@ And on Kāṭkarai meditates where He does reside.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वे कपटी हैं - यह बात यदि आपको मालूम है तो उनके पास ठहर कर मनस्ताप प्राप्त करने की अपेक्षा दूर हट जाते तो क्या बिगड़ता ? इस जिज्ञासा पर, आल्वार कहते हैं कि - उनके दर्शन के बाद वे सब वञ्चनायें सत्य प्रतीत होने लगती हैं ।
 
@@ -171,5 +170,76 @@ And on Kāṭkarai meditates where He does reside.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, who points the accusing finger at the Lord and calls Him names while in a state of desolation due to separation from Him, sinks all such thoughts, rather, forgets all about them, when the Lord presents Himself before him. Here then is the tantalising charm of the Lord. The Āḻvār took Him at His face value and thoroughly enjoyed his erstwhile union with Him. But when the Lord withdrew Himself from the Āḻvār, the latter was consigned to the bottom-most depths of dejection and felt completely sapped. And yet, he would keep ruminating over His blandishments during their erstwhile union.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “When I see krishNa who greatly torments me after coming to me as if accepting my service, I will consider his deceptive acts to be truthful acts”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+em kaNNan – krishNa who has great love towards me, his  
+kaLvam – deceptive acts (which are one way on the face and other way in the inside)  
+enakkuch chemmAy irukkum – look truthful to me;
+
+(when asked “How?”)  
+angaNNan – being desirous, due to his love  
+uNda – due to consuming  
+kOdhu – faulty  
+en Ar uyir idhu – my soul
+
+(considering emperumAn‘s acceptance of its essence as a favour, and not leaving him)  
+punkaNmai eydhi – attaining a miserable state  
+en kaNNan enRu – saying that he is obedient to me  
+irAp pagal pulambi – lamenting in night and day  
+avan kAtkarai – thirukkAtkarai where he is residing  
+Ehthum – praising.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The deceptive acts of krishNa who has great love towards me look truthful to me. My faulty soul considering his being lovingly desirous and consuming of it, attaining a miserable state, saying that he is obedient towards it, lamenting in night and day, is praising thirukkAtkarai where he is residing. punkaNmai is also explained as being very less intelligent.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em kaNNan kaLvam enakkuch chemmAy niRkum* – The deceptive acts of krishNa who appears to be obedient towards me, look truthful to me. If I get caught in his deception once, I will never retract. As he is in front of me, all his acts appear truthful to me. A thamizh scholar explained “*enakkuch chemmAy irukkum*” as “*enakkuch chEmamAy irukkum*” (will be my protection). Though it ends in previous pAsuram as “*nam kaNNan kaLvangaL*“, it starts here as “*em kaNNan kaLvangaL*“, since nAm and yAm are synonyms, and here the type of anthAdhi (andhAdhi) is known as “*poruL isai andhAdhi*” (where the meaning of the words are connected together). If it ended in previous pAsuram as “*em kaNNan kaLvangaL*“, that would be “*iyal isai andhAdhi*” (words are connected together directly).
+- *angaNNan uNda* – Enjoyed by the most desirous. Very desirous persons are known as “*angaNNar*“.
+- *en Ar uyirk kOdhu idhu* – My AthmA which is like chaff. He interacted with the soul to turn it into chaff.
+- *punkaNmai* – pEgaNippu (sorrow); saying that he had an evil glance. bhattar explains this as “surviving again”. nampiLLai mercifully explained – nanjIyar said “This does not match the word; how can we relate the word with the meaning which we heard \[from bhattar\]?” I replied “What has become chaff, needs to be enlivened again to feel the sorrow; this can be explained in that sense”. nanjIyar heard that and became very pleased.
+- *em kaNNan enRu irAp pagal pulambi* – Calling out in day and night saying “krishNa was obedient to me previously”, AzhwAr praised thirukkAtkarai which is the abode of emperumAn; as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*” (SrI rAma’s residence).
+</details>
 </details>
 </details>

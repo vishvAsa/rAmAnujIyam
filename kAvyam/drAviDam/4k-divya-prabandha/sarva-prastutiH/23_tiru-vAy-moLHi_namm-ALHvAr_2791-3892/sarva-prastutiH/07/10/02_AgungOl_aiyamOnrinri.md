@@ -1,7 +1,6 @@
 +++
 title = "०२ आगुङ्गॊल्? ऐयमॊन्रिन्रि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५३ - ०२</summary>
 
 आगुङ्गॊल्? ऐयमॊन्रिन्रि अगलिडम्मुऱ्ऱमम् ईरडिये  
@@ -14,7 +13,7 @@ title = "०२ आगुङ्गॊल्? ऐयमॊन्रिन्र�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[सिद्धय ेत्किं|सिद्धयेत् किम्]] सन्देहम् एकं विना विस्तीर्णः प्रदेशः सर्वो ऽपि द्वयोः पदयोर् एव, यथान्तर्भवेत् तथा विवृद्धस्य श्रीवामनस्य पितुः सादर-नित्य-वास-स्थान-भूते । महाकाश-व्याप्त-ध्वज-सौधे दीर्घ-प्राकारवति तिरुवारन्विलै-[[विलं दिव्यदेशे|तिरुवारन्विळै-दिव्य-देशे]], महा-परिमल-जलम् आदाय समर्प्य प्रदक्षिणं कृत्वा हस्ताभ्यां प्रणामः [[सिद्धय ेत्किम्|सिद्धयेत् किम्]] ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ and circle the hill and worship him folding my hands?
 ई पाशुरदल्लि आऴ्वाररु मत्तॆ वामनावतारनन्नु नॆनॆयुत्तारॆ. आकाशवन्नू भूमिय न्नू ऒळगॊण्डु, ऎल्लालोकगळन्नू तन्नऎरडे पादगळिन्द अळॆदु तोरिसिदवनु, वामन रूपि यागिद्दु. धिडीरने आकाशवन्नु भेदिसिकॊण्डु बॆळॆदु त्रिविक्रमनाद श्रीमहाविष्णु. हीगू ऒन्दु सम्भव नॆडॆयुमदुण्टे ऎन्दु ऎल्लरू आश्चर्य पडुत्तिरुवन्तॆये आ त्रिविक्रम भूमियन्नॆल्ला आवरिसुवन्तॆ, पादगळन्नूबॆळॆसिद. इन्नॊन्दुपादवन्नु आकाशक्कॆनीडिद नन्तर बन्दु, तिरुवाऱन् विळै ऎम्ब ई ऊरिनल्लि नॆलॆसिद. आ ऊरु ऎन्थाद्दु? सुन्दरवाद उप्परिगॆगळुळ्ळ मनॆगळ ई ऊरिनल्लिवॆ. अमगळ मेलॆ आकर्षकवाद ध्वजगळू हाराडुत्तिदॆ. आ मनॆगळ सुत्तलू उन्नतवाद प्राकारगळू इवॆ. हीगॆ इदॊन्दु सुन्दर नगरि. इल्लिगॆ बन्दु चन्दन, अगरु, कर्पूर मुन्ताद सुगन्ध द्रव्यगळन्नु सेरिसि, परिमळयुतवाद नीरिनिन्द स्वामिगॆ अभिषेकमाडि अवनन्नु नमस्करिसि, प्रदक्षिणॆमाडि ऎन्दु पूजिसुवॆनो ऎन्दु हीगॆ सन्तोषपडुवॆनो? ऎन्दु आऴ्वा ररु हम्बलिसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शक्यं किन् त्व् एतद् इत्थं विशय-लवम् ऋते कृत्स्न-विस्तीर्ण-भूमिं
 मातुं पाद-द्वयेनैधित-वपुर् उपकृद्-वामनादर्य-धाम ।
@@ -84,20 +83,20 @@ In two strides, with no misgivings whatever, the worlds one and all?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 तिरुवारन्विलै दिव्य-देशे ऽधिक-परिमलवन्-नीरम् आदाय सिक्त्वा परिक्रम्य हस्ताभ्यां प्रणामः [[सिद्धये त्किम्|सिद्धयेत् किम्]] ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[सिध्दयत्किं|सिद्धयेत् किम्]] सन्देहम् एकं विना -- इदम् अनुभाषणं [[सदाऽऽद रातिशयसूचकं|सदाऽऽदरातिशय-सूचकं]] भवति । एकं संशयं विना ऽस्माकम् इदं सम्भवेत् किम् ? अथवा, सिद्धयेत् किम् इति संशयेनापि विना, द्वयोः पादयोर् एव यथान्तर्भवेत् तथा विवृद्धस्येति योजना । सर्वेषु कृतेष्व् अपि 'अस्माकम् इदं सम्भवेन् न वा' इत्य् अतिष्ठन् मौग्ध्येन । विस्तीर्णः प्रदेशः सर्वो ऽपि - वैशाल्यवती भूमिर् भुवर्-लोकादयः सर्वे ऽपि द्वयोः पादयोर् अन्तर्भवेयुस् तथा विवृद्धस्य । द्वाभ्यां पादाभ्यां भूम्य्-अन्तरिक्षादीन् सर्वान् मितवान् एकस्मै पादाय इमं कारायां स्थापयितुं विचार्य । श्रीवामनस्य पितुः - श्रीवामनस्य महोपकारकस्य । सादर-नित्य-वास-स्थान-भूते - इन्द्रस्य राज्यम् आदाय दत्त्वा श्रीक्षीरसमुद्रे प्रविश्य शयितवान्, तथा विना, स आगत्य यत्र नित्य-वासं करोति तत्र । महाकाशेत्यादि - तच्-चरणेन मित आकाशे सर्वत्र अवकाशे व्याप्ता ध्वजा येषां तादृशाः प्रासादा यत्र तस्मिन्, उन्नत-प्राकारवति [[तिरुवा रविले|तिरुवारन्विलै]] दिव्य-देशे । महापरिमलेत्यादि - "सिञ्चन्तु वसुधां कृत्स्नां हिमशीतेन वारिणा" (रा॰ अ॰ २.१७) इति = श्रीनन्दिग्रामम् आरभ्य श्रीभरद्वाजस्य भगवत आश्रम-पर्यन्तं, शीत-जलेन सेचनम् अकारयच् छ्रीशत्रुघ्न-सूरिर् इत्य् उक्तं किल; तथैव, महा-परिमलं जलम् आदाय सेचनं कृत्वा, अनुकूल-वृत्तीः कृत्वा हस्ताभ्यां प्रणामः [[सिद्धये त्किम्|सिद्धयेत् किम्]] ॥ २ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, तिरुवान्विलं दिव्यदेश में जल की सिंचाई कर परिक्रमा कर साञ्जलि प्रणाम क्या सिद्ध हो सकेगा ? यह मनोरथ किया जा रहा है ।
 
@@ -167,5 +166,91 @@ In two strides, with no misgivings whatever, the worlds one and all?
 \(i\) Even now, the devout pilgrims visiting this centre besmear the temple walls with sweet-smelling sandal paste, echoing the sentiments of the Āḻvār as disclosed by this song.
 
 \(ii\) Did not Śatrugna sprinkle ice-cold water all the way from Nandigrām to the Āśram of Sage Bharadvāja, to greet Śrī Rāma’s home-coming?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Will I be able to sprinkle wondrously fragrant water, circumambulate and worship with joined palms in thiruvARanviLai!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+onRu – a  
+aiyam inRi – without doubt  
+Agum kol – will occur?
+
+(what)  
+agal – vast  
+idam – worlds  
+muRRavum – all  
+IradiyE Agum parisu – to be consumed in two feet  
+nimirndha – mercifully grew  
+thirukkuRaL – SrI vAmana  
+appan – great benefactor  
+amarndhu – seated (firmly even more than dhEva lOkam (heaven) where he was born as SrI vAmana)  
+uRaiyum – residing  
+mA – vast  
+kam – in the sky  
+thigazh – shining  
+kodi – having flags  
+mAdangaL – mansions  
+nIdu – tall  
+madhiL – having forts  
+thiruvARanviLai – thiruvARanviLai  
+mA – distinguished  
+gandham – having fragrance  
+nIr – water  
+koNdu – with  
+thUvi – sprinkling  
+valam seydhu – circumambulating  
+kai thozha – to perform anjali (joined palms)  
+kUdungolO – would it be possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI vAmana, the great benefactor, mercifully grew to consume all the vast worlds under his divine feet; such emperumAn is seated and residing in thiruvARanviLai which is having  mansions with flags which are shining in the vast sky and tall forts; will it be possible to sprinkle water with distinguished fragrance, circumambulate and perform anjali there? Will it occur without a doubt? It appears that, AzhwAr is subsequently highlighting that it is indeed possible. “Without a doubt” can be associated with emperumAn measuring the world too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Agum kol aiyam onRu inRi* – Instead of being assertive, this more appears to be highlighting AzhwAr‘s longing. Will it be possible for us without a doubt? Alternatively – emperumAn measured the worlds with two steps, without any doubt. Due to his childishness, though he is capable to do everything, he initially thought “will this be possible for us or not?”.
+- *agalidam muRRavum* – Grew to have the vast earth and heavenly worlds in two steps. He measured earth, heaven etc with two steps, thinking that he would capture mahAbali with the other step \[as he requested three steps of land\].
+- *thirukkuraLappan* – SrI vAmana, the great benefactor.
+- *amarndhuRaiyum* – Unlike in SrI vAmanAvathAram, where he returned to thiruppARkadal and reclined there immediately after helping indhra, here he is residing permanently.
+- *mAgam thigazh …* – thiruvARanviLai which has mansions having flags which shine in the vast sky, measured by his divine feet, and having tall forts.
+- *mAgandha nIr …* – SrI SathrugnAzhwAn poured fragrant, cool water from SrI nandhigrAmam to SrI bharathwAja bhagavAn’s ASramam \[to welcome SrI rAma\] as said in SrI rAmAyaNam yudhdha kANdam 130.6 “*sinchanthu vasUdhAm kruthsnAm himaSIthEnavAriNA*” (Let the earth be drenched with cool water); similarly will I also be able to sprinkle greatly fragrant water and engage in favourable activities there?
+</details>
 </details>
 </details>

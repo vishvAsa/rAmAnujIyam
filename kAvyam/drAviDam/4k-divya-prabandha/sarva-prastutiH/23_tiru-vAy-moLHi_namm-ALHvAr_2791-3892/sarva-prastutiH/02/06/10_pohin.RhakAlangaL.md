@@ -1,7 +1,6 @@
 +++
 title = "१० पोहिन्ऱकालङ्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६५ - १०</summary>
 
 पोगिऩ्ऱकालङ्गळ्बोयगालङ्गळ्बोगुगालङ्गळ्, ताय्दन्दैयुयि  
@@ -36,7 +35,7 @@ lord of the cool Venkaṭam hills:
 हिन्दॆ, ईग, मुन्दॆ ऎम्ब मूरु कालगळल्लियू तायि, तन्दॆ मत्तु प्राणवे अगिरुववने, निन्नन्नु नानु शरणुहॊक्किद्देनॆ. निन्नन्नु बिट्टुबिडुवॆनो? पुरातनवागि हाडिहॊगळल्पडुव कीर्तियुळ्ळवनागि मूरु लोकगळिगू ऒडॆयनागिरुववने, सर्वोत्तमने, तम्पाद तिरुवॆङ्कटगिरियल्लि नॆलसिरुववने, परिमळवन्नु हरडुत्तिरुव तम्पाद तुलसिय हारवन्नु धरिसिरुववने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूते काले भविष्यत्-समय उत तथा वर्तमाने पिता नः
 प्राणो माता भवन् हे ! ऽभि-समुपगतवान् [[कि|किं]] त्यजेयं भवन्तम् ।
@@ -47,8 +46,10 @@ lord of the cool Venkaṭam hills:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-कालेष्टतनेष्टतसमयेष्टागामिकालेष्टपि  
-त्वं माता च पिता ममासि हि ममाप्याता जगन्मायकः । सौशील्यामुनिधिं च वेङ्कटपतिं त्वां दिव्यमालोज्वलं संश्रित्याद्य कथं त्यजामि तुलसीसौगन्यसारान्वितम् ? ॥
+[[कालेष्टतनेष्टत|कालेषु ??]] [[समयेष्टागामिकालेष्टपि|समयेष्व् आगामि-कालेष्व् अपि]]  
+त्वं माता च पिता ममासि हि [[ममाप्याता|ममाप्य् आत्मा]] [[जगन्मायकः|जगन्-नायकः]] ।  
+[[सौशील्यामुनिधिं|सौशील्याम्बु-निधिं]] च वेङ्कट-पतिं त्वां [[दिव्यमालोज्वलं|दिव्य-मालोज्ज्वलं]]  
+संश्रित्याद्य कथं त्यजामि [[तुलसीसौगन्यसारान्वितम्|तुलसी-सौगन्ध्य-सारान्वितम्]]? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -184,20 +185,9 @@ As Father, Mother and Soul, at all times, past, present and future.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति पोष्ण काल 
-वर्तमानकालगळू, पोयकालल्. 
+[[प्रति|प्र॥]] पोष्ण काल-वर्तमान-कालगळू, पोयकालल्-भूत-कालगळू, पोकुकाल-भविष्यत्-कालगळू (इवुगळल्लॆल्ला), [[P181]] ताय् तन्नॆ उयिर् आनि-(नीने) तायि-तन्दॆ-आत्मा-ऎल्ला आगिरुत्तीयॆ; पाकिन-विस्तरिसिकॊण्डिरुव, तॊल्-अनादियाद, पुक-कीर्तियुळ्ळ, मूवुलकुक्कुम्-मूरु-लोकगळिगू, नादने-स्वामियॆ, [[परमा-श्रेष्टने|परमा-श्रेष्ठने]], तण्-शीतळवाद, वे डम्-वॆङ्कटाद्रियन्नु, मेकिन-हॊन्दिरुववनॆ, तण्-शीतळवाद, विरैन्माणु-परिमळ-भरितवाद, तुभाय् कण्णिने-तुळसी-मालॆयुळ्ळवनॆ, उ-निन्नन्नु, र्ना-नानु, अडैर्न्-आश्रयिसिदॆनु; [[निडुवेनो|बिडुवेनो]]-(इन्नु मेलॆ) बिडुवॆनो? (बिडलारॆनु.)
 
-भूतकालगळू, पोकुकाल - भविष्यत्कालगळू (इवुगळल्लॆल्ला), 
-नन्न दशक, 
-181 
-ताय् तन्नॆ उयिर् आनि - (नीने) तायि-तन्दॆ- आत्मा-ऎल्ला आगिरुत्तीयॆ; पाकिन - विस्तरिसिकॊण्डिरुव, तॊल् - अनादियाद, 
-- पुक-कीर्तियुळ्ळ, मूवुलकुक्कुम्- मूरुलोकगळिगू नादने स्वामिये, परमा-श्रेष्टने, तण्-शीतळवाद, वे डम्-वे०कटाद्रि यन्नु, मेकिन-हॊन्दिरुववने, तण् - शीतळवाद, विरैन्माणु- परिमळभरितवाद, तुभाय् कण्णिने – तुळसी मालॆयुळ्ळवने, उ-निन्नन्नु, र्ना-नानु, अडैर्न्-आश्रयिसिदॆनु; निडुवेनो- (इन्नु मेलॆ) बिडुवॆनो ? (बिडलारॆनु.
-
-ता॥ वर्तमान – भूत-भविष्यत्कालगळल्लॆल्ला नीने मातापितृ रूपियागियू अरात्मनागियू इरुत्तीयॆ. तैलोक्याधिपतियागि यू परात्परनागियू इरुव नीनु वेङ्कटाद्रियॊळु निन्तु प्रकाशिसु तीयॆ, इन्तह दिव्यसुगळ तुळसीमालाधरनाद निन्नन्नु आश्रयिसि रुव नानु निन्नन्नु बिडुवॆनो ? (ऎन्दिगू बिडलारॆनॆन्दु तात्पर ' (११) कण्णित्तण्णनुय्युडि क्कमलत्तडम् पॆरुम् 
-कण्णनॆ फुर्कन र्तॆकुरुकूर् चडकोर्प 
-मार्जन्न 
-र्विलनादि,यायिरुळ्ळि वैयुमो‌ 
-पत्तिकैयॊडु म्, पण्णिल् पाडवल्लारवर केशर्व तमरे,
+ता॥ वर्तमान-भूत-भविष्यत्-कालगळल्लॆल्ला नीने माता-पितृ-रूपियागियू [[अरात्मनागियू|अन्तरात्मनागियू]] इरुत्तीयॆ. [[तैलोक्याधिपतियागियू|त्रैलोक्याधिपतियागियू]] परात्परनागियू इरुव नीनु वेङ्कटाद्रियॊळु निन्तु [[प्रकाशिसु तीयॆ,|प्रकाशिसुत्तीयॆ,]] इन्तह [[दिव्यसुगळ|दिव्य-सुगन्ध-]]तुळसी-माला-धरनाद निन्नन्नु आश्रयिसिरुव नानु निन्नन्नु बिडुवॆनो? (ऎन्दिगू बिडलारॆनॆन्दु [[तात्पर '|तात्पर्य.)]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -212,5 +202,83 @@ As Father, Mother and Soul, at all times, past, present and future.
 *Āḻvār to the Lord*: Reply as in the stanza, above.
 
 \(ii\) A doubt might be raised how the Āḻvār could talk about the benefits he would be receiving, in future, as well. Well, the Lord is the Sole Benefactor, at all times, past, present and future. After all, the present is itself, the future of the past and will, in turn, become the past of the future. Time-sequence makes no difference at all. the Lord being the constant Benefactor, at all times.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram  – AzhwAr says “After visualizing/experiencing you who favoured me in all manners in all times (past, present and future), is there any reason for me to leave you?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Having attained you and seen your favours, would I leave you?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. When emperumAn says “I won’t leave you; but you have to see that you don’t leave me”, AzhwAr replies “after seeing your favours, is there any reason for me to leave you?” He says that since you are related to me in all manners in all times (past, present and future), there is no reason to leave you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pOginRa kAlangaL pOya kAlangaL pOgu kAlangaL – present, past and future times  
+thAy thandhai uyirAginRAy – one who is caring for me like my mother, father and self  
+pAginRa – spreading thus to protect all  
+thol – eternally present  
+pugazh – having \[auspicious\] qualities  
+mUvulagukkum – for the three types of chEthana \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and achEthana \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\]  
+nAdhanE – being the lord  
+paramA – having no one superior for such greatness
+
+Concealing such greatness,  
+thaN – cool (giving relief from fatigue)  
+vEngadam – in thirumalA  
+mEginRAy – staying there out of love, being easily approachable
+
+revealing such supremacy, simplicity and sweetness,  
+thaN – cool  
+thuzhAy – having thuLasi leaves  
+virai – fragrance  
+nARu – spreading  
+kaNNiyanE – oh one who is wearing garlands!  
+unnai – you who are of such qualities  
+adaindhEn – having united  
+nAn – I  
+viduvEnO – will \[I\] leave?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the one who is caring for me like my mother, father and self in present, past and future times spreading thus to protect all, having \[auspicious\] qualities which are eternally present, being the lord for the three types of chEthana \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and achEthana \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\] and having no one superior to him with such greatness; concealing such greatness, he is staying there out of love, being easily approachable in cool thirumalA; Oh one who is wearing garlands that are having cool thuLasi leaves and spreading fragrance, revealing such supremacy, simplicity and sweetness! After you, who are of such qualities, united with me, how will I leave you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pOginRa* … –  Taking care of me in all three times (past, present and future) like a mother, doing what a father who is focused on the well-being of the child would do and even if they give up as said in SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrA cha parithyaktha:*” (being given up by his (kAkAsura) own mother and father), like ones’ own AthmA would care for oneself, after attaining you who are being the apt lord and the one who favoured, how can I, who has gratitude, leave you?
+- *pAginRa …* – As said in SrI rAmAyaNam sundhara kANdam 21.20 “*vidhitha: …*” (known by everyone popularly as virtuous and one who is affectionate towards the surrendered ones), emperumAn being famous and pervaded even in the enemy camp, naturally having auspicious qualities, being the lord of the three worlds (all worlds and the residents of such worlds).
+- *paramA* – if we think about you for auspicious qualities and protection, not having anyone else matching such greatness, and being greater than all. To be understood as – having such greatness, to accept my service, you have arrived into the cool thirumalA; I have attained you, would I leave you now?
+- *thaN thuzhAy virai nARu kaNNiyanE* – Having accepted AzhwAr and eliminated all his sufferings, giving him wonderful experience and having his own doubts of “what if AzhwAr leaves?” also eliminated, emperumAn is gracefully standing there with the beautiful garlands which have wonderful fragrance and design.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० तलैप्पॆय् कालम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३३ - १०</summary>
 
 तलैप्पॆय् कालम् नमऩ्तमर् पासंविट्टाल्,  
@@ -34,7 +33,7 @@ and be saved as my life joins its true soul:
 यमभटरु समीपिसुव कालदल्लि, यमपाशवन्नु बीसिदरॆ, सॊरगि सङ्कटपडुवुदन्नु अनुभविसुव आ सङ्कटवॆल्लवन्नू नीगिसलु हलवारुशास्त्रगळु तिळिसुव ज्ञानमूर्तियाद नम्म आकर्षकनन्नु \(कृष्णनन्नु\) अरितुकॊण्डु \(कण्डुकॊण्डु\)नन्न मनस्सु दृढवायितु, नन्न आत्मवु नित्यत्ववन्नु पडॆयितु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अन्ते काल उपागतैर् यम-भटैर् मुक्ते ऽथ पाशे शुचां
 वैयाकुल्य-कृतां यथा च गलनं तासां [[समासां|??]] भवेत् ।
@@ -44,10 +43,10 @@ and be saved as my life joins its true soul:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-काले चान्न कदूतपाशविततेसद्दुःखकान्स्  
-स्वयं  
-वेदैर्वद्य मुदारमत सुलभं त्वां कृष्ण माश्रितः। मच्चित्तं समभूरं किल! तदा त्वात्मा च मे नित्यतां समान्यव कृतत्वमुत्तममगादित्येव मे निर्णय  
-द्वितीय दशक.
+काले [[चान्न कदूतपाशविततेसद्दुःखकान्स् स्वयं|चान्तक-दूत-पाश-विततेस् तद्-दुःख-शान्त्यै स्वयं]]  
+[[वेदैर्वद्य|वेदैर् वेद्यम्]] उदारम् अत्र सुलभं त्वां [[कृष्ण माश्रितः|कृष्णम् अस्म्य् आश्रितः]] ।  
+मच्-चित्तं [[समभूरं|समभूत् स्थिरं]] किल ! तदा त्वात्मा च मे नित्यतां  
+[[समान्यव कृतत्वमुत्तममगादित्येव|सम्प्राप्यैव कृतित्वम् उत्तमम् अगाद् इत्य् एव]] मे [[निर्णय|निर्णयः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -195,7 +194,11 @@ To pristine purity, its due stature.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता!! (हीगॆ विषण्णराद इवरन्नु नोडि निमगोस्कर नानु शेषाद्रियल्लि बन्दु निन्तिद्देनॆन्दु भगवनु हेळलु इवरु कण्णिनिन्द नोडि सन्तुष्टरागुत्तारॆ.) यमदूतर बलॆगॆ सिक्कि अनुभविसुव दुःख वॆल्ला होगुवन्तॆ, वेदवेद्यनाद श्रीकृष्णनन्नु (शेषाद्रियल्लि कण्डु नन्न मनस्सु सैन्यवन्नु हॊन्दितु ; नन्न आत्मस्वरूपवू नित्य त्ववन्नु हॊन्दितु-ऎन्दु सुष्टरागिद्दारॆ.
+**[[प्रश्नॆ|प्र॥]]** नम्मन मर् - यम-दूतरु, तलैप्पॆय कालम् - समीपिसुव कालदल्लि, पाशम्‌विट्बाल् - बलॆयन्नु बीसिदरॆ, अलै स्पूर्ण् - (सिक्कि) अलॆयुवुदन्नु, उण्णु - अनुभविसुवन्तॆ बरुव, आ अल्ललॆल्ला - आ दुःखवॆल्ला, अकल - बिट्टु होगुवन्तॆ, ऎल् - नाना-विध-वेद-शास्त्रगळ, इनत्तु - ज्ञानदिन्द वेद्यनागि, [[ऎननगॆ|ऎनगॆ]] सुलभनाद, कण्णनै - कृष्णनन्नु, कण्णु कॊण्णु - कण्डु, ऎळनॆ - नन्न मनस्सु, निलै - [[सैन्यवन्नु|स्थैर्यवन्नु]], पै - हॊन्दि, उयिर् - आत्म-स्वरूपवू, नीडु - नित्यत्ववन्नु, पैन्दु - हॊन्दितु.
+
+[[P253]]
+
+**ता!!** (हीगॆ विषण्णराद इवरन्नु नोडि निमगोस्कर नानु शेषाद्रियल्लि बन्दु निन्तिद्देनॆन्दु [[भगवनु|भगवन्तनु]] हेळलु इवरु कण्णिनिन्द नोडि सन्तुष्टरागुत्तारॆ.) यम-दूतर बलॆगॆ सिक्कि अनुभविसुव दुःखवॆल्ला होगुवन्तॆ, वेद-वेद्यनाद श्री-कृष्णनन्नु (शेषाद्रियल्लि कण्डु) नन्न मनस्सु [[सैन्यवन्नु|स्थैर्यवन्नु]] हॊन्दितु ; नन्न आत्म-स्वरूपवू नित्यत्ववन्नु हॊन्दितु - ऎन्दु [[सुष्टरागिद्दारॆ|सन्तुष्टरागिद्दारॆ]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -209,5 +212,83 @@ Finding the Āḻvār in an extremely critical condition, the Lord calls upon hi
 \(iii\) Tirukkurukaippirāṉ Piḷḷāṉ, in his commentary known as Aṟāyirappaṭi, presents the current scene of reunion of the Lord and the Saint as follows:
 
 The Lord seems to have got frightened of His own loss of reputation when an ardent devotee, who has taken refuge at His feet, is left in the lurch, exposed to the vagaries of Yama’s assistants. C.F. Śloka 25, of Saint Yāmuna’s Stotra Ratna.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – AzhwAr becomes hopeless and is unable to survive the grief; seeing that emperumAn manifests his divine form in thirumalA (thiruvEnkatam) to AzhwAr’s total satisfaction and makes AzhwAr sustain himself.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, krishNa seeing AzhwAr hopelessness in “*engu inith thalaip peyvan*” (How I am I going to attain the goal?), manifests his form in well known vicinity where he is present to help the people of future generation \[in the form of deity in a temple\] and AzhwAr having his sorrows removed becomes satisfied.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. Seeing AzhwAr‘s hopeless state, emperumAn thinking that “AzhwAr cannot wait patiently for the result” says “Knowing you are greatly desirous, I am standing in north thirumalA specifically for you” to sustain him and AzhwAr becomes pleased by sustaining himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naman thamar – the servitors of yama  
+thalaip pey kAlam – in the last moments  
+pAsam – rope  
+vittAl – throw  
+alaippUN – being tortured  
+uNNum – such as experiencing it (due to seeing enemies)  
+a – that  
+allal ellAm – sorrows  
+agala – to eliminate  
+pal – many types of  
+kalai – vEdhams  
+gyAnam – having known  
+en – \[emperumAn\] who is easily approachable by me  
+kaNNanai – krishNa  
+kaNdu koNdu – having seen  
+en nenjam – my heart (which is broken)  
+nilai – stability  
+peRRu – acquired  
+uyir – AthmA (which was going to be finished due to grief)  
+nIdu – eternity  
+peRRadhu – acquired
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In the last moments, when the servitors of yama throw their rope and will torture \[the AthmA\], that will lead to experiencing great sorrows (due to seeing enemies – i.e, the servitors of yama); after seeing krishNa who is known by many types of vEdham, eliminating such sorrows, my broken heart acquired stability and the AthmA (which was going to be finished due to grief) acquired eternity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thalaip pey kAlam naman thamar* – thalaip pey kAlam – the time when the servitors of yama reach us \[to take our life\]. When one was alive and engaging in whatever sins he liked, they will keep noting them down and will arrive and manifest themselves when one is about to reap the fruits of their activities.
+- *pAsam vittAl* – when they throw the ropes from their hands towards such a person in his last moments \[to strangle him and pull him\]
+- *alaippUN uNNum* – There is no end to their suffering, as the AthmA will try to pull the rope towards his side since he likes his mundane life and the servitors of yama will pull the rope towards their side.
+- *avvallal ellAm agala* – “*avvallal*” can only be said as “that suffering” – there is no example to explain that suffering. Will these be applicable for SrIvaishNavas as there are certain pramANams which say that it is not applicable for SrIvaishNavas? embAr explains that these sufferings \[of AzhwAr\] are similar to AthmAs suffering in the hands of the servitors of yama. i.e., the sufferings in separation from bhagavAn is the same as the sufferings of AthmA‘s final moments. Alternatively – ANdAn explains this as – once we have not attained bhagavAn, naturally we will end up with the servitors of yama – to eliminate such sorrows.
+- *kalai* … – As said in SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (from all of vEdhams, I am only known), having the glories of being known from many \[parts of\] vEdhams; instead of being in too far away place and only heard from pramANams (SAsthrams), having seen his appearance as krishNa.
+- *nilaip peRRu en nenjam* – The heart that was said in thiruvAimozhi 3.2.5 “sindhAmal seyyAy” (you are not protecting my heart from being broken), also became stable somehow.
+- *uyir nIdu peRRadhu* – That AthmA which is explained in SrI bhagavath gIthA 2.24 as “*achchEdhyO ’yam adhAhyO*” (This AthmA cannot be cut, burnt) was going to be finished. Only now, it acquired permanence. But is there destruction for AthmA which is eternal while it is explained as “*chEdhyAdhi visajAthIyam*” (distinguished category which cannot be cut etc)? There is no destruction to bhagavAn‘s qualities which can enter subtly into the AthmA and destroy it \[by fully taking over the AthmA\]. Destruction for the eternal AthmA is dhAsya asidhdhi (not having servitude). When SEshathvam (being a servitor) is the true identity of AthmA, there is no identity other than this.
+</details>
 </details>
 </details>

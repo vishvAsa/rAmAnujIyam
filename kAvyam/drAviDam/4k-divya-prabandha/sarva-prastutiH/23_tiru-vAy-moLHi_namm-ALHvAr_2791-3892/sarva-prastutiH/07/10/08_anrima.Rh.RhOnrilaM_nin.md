@@ -1,7 +1,6 @@
 +++
 title = "०८ अन्रिमऱ्ऱॊन्रिलं निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५९ - ०८</summary>
 
 अन्रिमऱ्ऱॊन्रिलं निन् शरणेयॆन्रु अगलिरुम्पॊय्गैयिन् वाय्  
@@ -14,7 +13,7 @@ title = "०८ अन्रिमऱ्ऱॊन्रिलं निन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "विना गति-शून्यो ऽहं त्वच्चरणाव् एवेति विशाल-महाहदे, स्थित्वा स्वस्य दीर्घ-चरणौ स्तुतवतो गजस्य मनो-दुःखं [[निर्वार्तितवत|निवर्तितवतः]] उपकारकस्य, आगत्य तत्र सुखेन नित्य-वासस्थान-भूतं सुन्दरोद्यानावृतं तिरुवारन्त्विलै-दिव्य-देशम् प्राप्य, प्रदक्षिणे क्रियमाने, उपागच्छेत् किम्? दुष्कृतं मनस्य् अपि न सम्बध्नीयात्" ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ the bad karma that troubles your mind will go away.
 मनस्सिनिन्दले तॊलगि होगुववू. ईग गजेन्द्र मोक्षद प्रसङ्गवन्नु आऴ्वाररु नॆनॆयुत्तारॆ. “निन्नन्नल्लदे बेरारन्नु शरणु हॊन्दलि?” ऎन्दॆणिसिद गजेन्द्रनु निन्नपादगळन्ने नम्बिद्देनॆ” ऎन्दु स्वामियन्नु स्तोत्र माडिद आळवाद मडुविनल्लि मॊसळॆय बायिगॆसिक्कु अवनु नारायणा\! आदिमूला\! ऎन्दु मॊरॆयिडलु, गजेन्द्रनिगॆ ऒदगिद आपत्तन्नू अवनिगाद मनोव्यथॆयन्नू परिहरिसलु वैकुण्ठदिन्द ओडिबन्द नम्मस्वामियु सुन्दरवाद उद्यानगळिन्द सुत्तुवरियल्पट्ट नम्म तिरुवाऱन्विळै ग्रामक्कॆ बन्दु नॆलॆसि, इल्ले वासमाडुत्तिद्दानॆ. अवनन्नु आश्रयिसि, आ क्षेत्रवन्नु प्रदक्षिणॆमाडिदरॆ. नम्म पापग ळॆल्लवू पूर्णवागि नाशहॊन्दुवम.” ऎन्दु आऴ्वारर भाव.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नान्योपायो ऽस्मि [[तेऽङ्ग्रेरिति|ते ऽङ्घ्रेर् इति]] वितत-गभीरोदकासार-मध्ये
 स्थित्वात्मीयोच्च-पाद-स्तवक-गज-मनः-खेदनादोपकर्तुः ।
@@ -86,13 +85,13 @@ On His lovely feet, squeeze we can from our hearts all sins.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 तिरुवारन्विलै-दिव्य-देशे प्रवेशे सति, अस्माकं सर्वाणि दुःखानि गच्छेयुर् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 "विना गति-शून्यो ऽहं त्वच्चरणाव् एवेति" — "त्वच्चरणाव् एव", "विना गति-शून्यो ऽहम्" — इति। बहिर् एव केषुचिद् रक्षकत्वेन भ्राम्यतो ऽवस्थितिर् अपि निवृत्ता, "गज आकर्षते तीरे ग्राह आकर्षते जले" (वि॰ ध॰ ६८) इत्य् उक्तत्वात् स्वस्मिन् रक्षकत्व-भ्रान्तिर् अपि निवृत्ता, "मनसा ऽचिन्तयत्" (पेरियति॰ मो॰ ४.६.२) इत्य् उक्तत्वाद् आक्रोशस्य [[कार्यकरत्वसोमापि|कार्यकरत्व-सीमापि]] निवृत्ता। तस्मिन्न् अवलोकिते ऽन्यवत् स्वयम् अपि बहिर् एव यथा स्यात् तथा हि किल प्राप्तिर् भवति। अत एव किल प्रणवे मध्यम-पदे तिष्ठति, श्री-मन्त्रे मध्यम-पदं जीवति।
 
@@ -117,7 +116,7 @@ On His lovely feet, squeeze we can from our hearts all sins.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुवारन्विलै दिव्यदेश में प्रवेश करने पर हमारे सभी दुःख दूर हो जायेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -185,5 +184,103 @@ On His lovely feet, squeeze we can from our hearts all sins.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, who rid Gajendra, the pious elephant, of dire distress, and now stays in Tiruvāṟaṉviḷai, will certainly cure us of all ills and evils. With its leg right in the jaws of the tough crocodile, the elephant was engaged in a titanic struggle for years, trying to extricate himself from the monster. When this self-effort, grim and long, proved not only abortive but turned out to be a hindrance to the influx of the Lord’s grace, the great devotee that the elephant was, he looked upon the Lord as the Sole Saviour and deliverance followed. The elephant was not in the least bothered about its own emaciation and eventual dissolution but its sole concern was to offer the lotus flower plucked by it, at such a heavy cost and still held in its trunk, at the feet of the Supreme Lord. What distressed the elephant even more, was his deep concern that the Lord’s reputation as the Sole Saviour should not get tarnished by His not coming down to his rescue. It is precisely this, that has been referred to in this song, as the deep distress of the elephant. And so, the Lord feels benefited by the elephant, helping Him to redeem His reputation as the Sole Saviour of His subjects. This great trait of Lord Mahāviṣṇu of identifying Himself as the recipient of a favour when He is actually conferring one on His devotees and feeling distressed over the miseries of His subjects even more than they do, is inherited by His devotees. A true Vaiṣṇava (a votary of Lord Viṣṇu) is, therefore, one who possessed this remarkable trait.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “as we enter thiruvARanviLai, all our sorrows will disappear”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nin – your  
+charaN – divine feet  
+anRi – without  
+maRRu – other  
+onRu – any  
+ilam – we are not having  
+enRu – thinking that  
+agal – vast  
+irum – deep  
+poygaiyin vAy – in the pond  
+ninRu – standing (being caught by the crocodile)  
+than – his  
+nIL – stretch up to those who are in danger  
+kazhal – divine feet  
+Eththhiya – praised (saying “nArAyaNA” highlighting the eternal relationship)  
+Anaiyin – elephant’s  
+nenju idar – the sorrow in the heart (“we are not able to offer the flower before it loses its freshness)  
+thIrththa – one who eliminated  
+pirAn – great benefactor  
+senRu – went (to help his devotees)  
+angu – there  
+inidhu – sweetly  
+uRaiginRa – being the residing place  
+sezhum – very enjoyable  
+pozhil – garden  
+sUzh – surrounded  
+thiruvARanviLai – thiruvARanviLai  
+onRi – reach  
+valam seyya – as we circumambulate  
+onRumO – will it occur?
+
+(if that happens)  
+thI – cruel  
+vinai – sins  
+uLLaththin – the heart’s  
+sArvu – fit in  
+allavE – won’t have.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+gajEndhrAzhwAn, the elephant, while standing in the vast, deep pond thinking “we are not having anything other than your divine feet”, praised emperumAn’s divine feet which stretch up to those who are in danger; the great benefactor who eliminated the elephant’s sorrow in its heart, went to thiruvARAnviLai which is surrounded by very enjoyable garden and had it as his sweet residing place; will we reach there and circumambulate the place? If that happens, cruel sins won’t fit in our heart \[they will leave\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anRi maRRu onRu ilam nin charaNE enRu* – should be read as “*nin charaNE anRi maRRu onRu ilam enRu*” – there is no hold for me other than your divine feet; eliminating the bewilderment of considering others as saviours. Also eliminating the thought of self as saviour as said in vishNu dharmam 68 “*gaja AkarshathE thIrE grAha AkarshE jalE*” (the elephant was pulling to the shore and the crocodile was pulling to the water). As it says in vishNu dharmam 68 “*manasA chinthayath*” (thinking in the mind), it has crossed the stage where crying out will help. When we see emperumAn, ” the self” will also be similar to “others” when it comes to protecting oneself. This is why while the middle word (*ukAram*) is present in *praNavam*, the middle word of *thirumanthram* (*nama:*) also survives \[*ukAram* explains that AthmA is not for self and others – it only exists for emperumAn. *nama:* specifically explains that AthmA does not belong to self. This is explained in mumukshuppadi in detail especially in sUthrams 65, 78 to 80 and 91. Can be heard in detail at \].
+- *agal irum poygaiyin vAy* – As it fits to speak about the vastness and depth, irum indicates depth there \[generally, iru means big\]. What is the purpose of highlighting the vastness and depth? To indicate that there is no other way than getting protected by him and perishing due to the lack of his protection.
+- *agal irum poygaiyin vAy ninRu* – The vastness and depth made it so helpless that it remained still in the dangerous place, as if standing in a safe place. At this stage, the act of crocodile pulling into the water and the act of elephant pulling to the shore stopped, and the crocodile only was pulling the elephant into the water.
+- *than nIL kazhal* – The divine feet which stretches up to the other person’s helplessness. Even when caught by the crocodile, on meditating upon emperumAn, one can remain fearless. It is said in thaiththirIya upanishath “*Anandham brahmaNO vidhvAn na bibEthi*” (One who knows bhagavAn’s bliss, will not fear). *kuthaSchana* – one can remain fearless, not just for unintentional mistakes, but even for intentional mistakes. When emperumAn says as in periyAzhwAr thirumozhi 4.9.2 “*seydhArEl nanRu seydhAr*” (even if my devotees committed mistake, they did it properly only). When intentional mistakes are not to be feared \[as explained in the aforementioned pAsuram\], unintentional mistakes are naturally not to be feared. Even in bhakthi yOga, one need not fear for unintentional mistakes \[the speciality of SaraNAgathi is that, one need not even fear for intentional mistakes\].
+- *Eththiya* – Just as one would spontaneously cry out “*ammE*” (Oh mother) on stepping on a thorn, the elephant naturally cried out to emperumAn.
+- *Anaiyin nenju idar thIrththa pirAn* – It was such a desperate situation that, even its trunk was going into the pond; emperumAn was waiting for the elephant’s effort to stop \[so that he can help\]; as the elephant gave up its efforts, emperumAn jumped to its help.
+- *Anaiyin nenju idar thIrththa pirAn* – He eliminated the elephant’s sorrow “I am not able to offer this flower before it loses its freshness!”; alternatively – it is the sorrow “emperumAn is going to acquire disrepute because of me”. That is, the elephant thought “What if people would think ‘While the elephant is suffering, this is how emperumAn is protecting it! We are thinking that he is the saviour!’ “. emperumAn arrived at the shore of the pond, tore apart the mouth of the crocodile, and eliminated the sorrow of the elephant, to eliminate the sorrow for both as said in nAnmugan thiruvandhAdhi 12 “*iraNdum pOy iraNdin vIdu*” (relieving both the elephant and crocodile from their previous state, and liberating them both). bhattar explains mercifully this in this manner – when a prince was imprisoned, even his guard will be given royal food. Both got liberated! The crocodile was liberated from the curse and the elephant was liberated from this material world.
+- *pirAn* – AzhwAr is thinking about emperumAn eliminating the sorrow of the elephant, as emperumAn doing a favour for AzhwAr himself, instead of helping the elephant. Only when one has such attitude, can one be a SrIvaishNava. One will have SrIvaishNavathvam (the quality of being a SrIvaishNava) only when one thinks about a favour to a devotee as a favour to self and a disaster to a devotee as a disaster to self.
+- *senRu angu inidhu uRaiginRa* – Just as the elephant grieves when sarvESvaran does not help its cause, sarvESvaran grieves when he does not reach this dhivyadhESam. Performing circumambulation etc in thiruvARanviLai where he has arrived and residing with great eagerness and which is surrounded by beautiful garden.
+- *onRumO* – Will that occur?
+- *thI vinai uLLaththin sArvallavE* – When that happens, cruel sins will not remain in our heart. Will light and darkness reside together? When emperumAn eternally resides in the heart, is there any place for the cruel sins?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ कूडिवण्दऱैयुम् तण्डार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५६ - ११</summary>
 
 कूडिवण् डऱैयुम् तण्दार्क्कॊण्डल्बोल् वण्णऩ् ऱऩ्ऩै  
@@ -33,7 +32,7 @@ surrounded by the gods, they will enjoy the pleasures of moksha:
 दुम्बिगळु गुम्पुगुम्पागि कूडि झेङ्करिसुव, तम्पाद हारवन्नु धरिसिद कार्मुगिलिनन्तॆ बण्णवुळ्ळवनन्नु कुरितु ऎल्लॆडॆगळल्लू हूबिट्टिरुव उपवनगळिन्द कूडिद तिरुक्कूरुहूरिन उदारियाद शठगोपनु \(नम्माळ्वाररु\) हेळिद ऒन्दु साविरहाडुगळ पैकि साटियिल्लद ई हत्तन्नू बल्लवरु ऎडॆबिडदन्तॆ भगवदनुग्रहवन्नु पडॆदुकॊण्डु अमररॊडनॆ कूडिकॊण्डु हर्षिसुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सङ्घी-भूत--षड्-अङ्घ्रि--घोष-विलसच्--छीत-स्रजं वारिद-  
 श्रीकं प्रान्त-लसत्--स्व्-अरण्य-कुरुका-**भास्वच्-छठारीरिते** ।  
@@ -43,8 +42,10 @@ surrounded by the gods, they will enjoy the pleasures of moksha:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-दास्ये भक्तगणान्नियोज्य सकलैः पूर्ण गुणैरच्युतं देवानामधिदेवमीश्वरमयं श्रीशं शठारिर्मुनिः । अस्तावीत्कुरु कापुरस्य विलसत्सस्यावृतस्य प्रभु- स्साहस्रे दशकं तदेतदखिलं हन्यान्महापातकम् ॥  
-अथ तृतीयशतके
+[[भोजपेतसुमस्रजं|भृङ्गोपेत-सुम-स्रजं]] हरिम् इमं [[नीलाब्ब वर्णं सुर्व|नीलाब्द-वर्णं स्तुवन्]]  
+साहस्रं [[कुरुकेश्वरठरिपुर्भव्यं|कुरुकेश्वरश् शठरिपुर् भव्यं]] त्व् [[कार्षिच्चुभम्|अकार्षीच् छुभम्]] ।  
+[[तत्रदं|तत्रेदं]] दशकं [[पठस्ति|पठन्ति]] भुवि ये ते नित्य-सूरि-प्रिया  
+नित्यं स्युः परमे पदे भगवतो नित्यानुभूत्या स्वयम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -248,23 +249,9 @@ And eternal service enjoy, becoming the Celestials’ favourites.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति वण्णु -दुम्बिगळु, कूडि-सेरि, अयुम्-शब्द माडुव, तण् - शीतळवाद, तार्-मालॆयन्नु धरिसिरुव, कॊण्णल्‌पोल् 
-चतुर्थ दशक. 
-277 
-वर्ण्णत - नीलमेघदन्तॆ वर्णवुळ्ळ सर्वॆश्वरनन्नु, (स्तोत्र माडलु) अलर् - सुत्तलू हरडिकॊण्डिरुव, फोयिल् - वृक्ष षण्डगळुळ्ळ, कुरुकूर्-कुरुकापुरिगॆ निर्वाहकराद, वण्‌शडकोर्प उदारराद नम्मा ारु, तॊन्न-हेळिद रचिसिद), पाडल्-गानस्वर दॊडनॆ कूडिद, ओर् आयिरत्तुळ्-अद्वितीयवाद सहस्र पद्य मालॆ यॊळु, इवैयुम्-अखिलविभूतिप्रकारत्व प्रतिपादकवाद ई, ऒरु - अद्वितीयवाद, पत्तु -दशकवन्नु, वल्लार्-अभ्यसिसिदवरु, वीडु इल-अविच्छिन्नवाद, पोकम्-भगवदनुभववन्नु, ऎय्‌दि-हॊन्दि, अमरर्-नित्यसूरिगळु, मॊयु - ऎल्लरूसेरि, विरुष्टुवर्-आशॆ पडुवन्तॆ दिव्य पदवियन्नु हॊन्दुवरु.
+**[[प्रति|प्र॥]]** वण्णु - दुम्बिगळु, कूडि - सेरि, अयुम् - शब्द माडुव, तण् - शीतळवाद, तार् - मालॆयन्नु धरिसिरुव, कॊण्णल्‌पोल् [[P277]] वर्ण्णत - नील-मेघदन्तॆ वर्णवुळ्ळ सर्वेश्वरनन्नु, (स्तोत्र माडलु) अलर् - सुत्तलू हरडिकॊण्डिरुव, फोयिल् - वृक्ष-षण्डगळुळ्ळ, कुरुकूर् - कुरुकापुरिगॆ निर्वाहकराद, वण्‌शडकोर्प - उदारराद [[नम्मा ारु|नम्माऴ्वारु]], तॊन्न - हेळिद (रचिसिद), पाडल् - गान-स्वरदॊडनॆ कूडिद, ओर् आयिरत्तुळ् - अद्वितीयवाद सहस्र-पद्य-मालॆयॊळु, इवैयुम् - अखिल-विभूति-प्रकारत्व-प्रतिपादकवाद ई, ऒरु - अद्वितीयवाद, पत्तु - दशकवन्नु, वल्लार् - अभ्यसिसिदवरु, वीडु इल - अविच्छिन्नवाद, पोकम् - भगवद्-अनुभववन्नु, ऎय्‌दि - हॊन्दि, अमरर् - नित्य-सूरिगळु, मॊयु - ऎल्लरू सेरि, [[विरुष्टुवर्-आशॆ पडुवन्तॆ|विरुम्बुवर् - आशॆपडुवन्तॆ]] दिव्य-पदवियन्नु हॊन्दुवरु.
 
-ता॥ (ई दशकवन्नु अभ्यासमाडुववरु अविच्छिन्न भगवदनुभववं हॊन्दि नित्यसूरिगळिन्दलू आदरिसल्पडुवरॆन्दु फलश्रुतियन्नु हेळु तारॆ. शब्दायमानवाद भ्रमरगळिन्द कूडिद मालॆयन्नु धरिसिरुव नीलमेघवर्णनन्नु स्तोत्र माडलु श्री कुरुकापुरी निर्वाहकराद नम्मारु रचिसिरुव गानात्मक सहस्र पद्यमालॆयॊळु ई अद्विती यवाद दशकवन्नु बल्लवरु अविच्छिन्नवाद भगवद्योगवं पडॆदु नित्य सूरिगळिगू आदरणीयरागुवरु. 
-( द्र- उ-सं ॥ - 
-सर्वं जगमवलोक्य विभोशरीरं तद्वाचिन सकलानपि शब्दरार्शि । 
-ता९ भूतभौतिकमुर्खा कथर्य पदार्था दास्यं चकार वचसैव मुनिश्चतुर्थे ॥ 
-278 
-तृतीय शतक, 
-( द्र-उ-ता-र ॥) 
-F8 
-भूतैस्तत्कार भूतैश्यु भनिजवपुषा दीप्ति म- पदार्थ् पथ्यास्वादोपप शुतिमुखसुभगाशेष शब्द प्रसल्स् । नानाकारै : पुमर्थ्यजि्रगदधिपतिभिश्चितनाचेतनौफ्ट्- र्जुष्टं दोष्टॆरदुष्टं निखिलतनुतया सम्प्रतुष्टान कुष्ट ः ॥ 
-(ई चतुर्थदशकद सारांश ) 
-) 
-ई नाल्कनॆय दशकदल्लि श्री शठारिमुनिवररु सकल भूत भौतिक पदार्थगळू, माणिक्यादि सकलवस्तुगळू, सकलरसवत्पदार्थ गळू, सकलवेदादि शब्दराशिगळू, ऐश्वय्यादि पुरुषार्थगळू, ब्रह्म रुद्रादि देवतॆगळू, सकल चेतनाचेतनगळू सर्वॆश्वरन विभूति रूपवॆन्दु वर्णिसि, अवुगळ दोषगळु इवनन्नु मुट्टलारवॆन्दु निरूपिसि इरुत्तारॆ. (इदे वाचिकङ्करवॆन्दु परिगणितवागिदॆ.)
+**ता॥** (ई दशकवन्नु अभ्यासमाडुववरु अविच्छिन्न-भगवद्-अनुभववं हॊन्दि नित्य-सूरिगळिन्दलू आदरिसल्पडुवरॆन्दु फल-श्रुतियन्नु हेळुत्तारॆ.) शब्दायमानवाद भ्रमरगळिन्द कूडिद मालॆयन्नु धरिसिरुव नील-मेघ-वर्णनन्नु स्तोत्र माडलु श्री-कुरुकापुरी-निर्वाहकराद [[नम्मारु|नम्माऴ्वारु]] रचिसिरुव गानात्मक-सहस्र-पद्य-मालॆयॊळु ई अद्वितीयवाद दशकवन्नु बल्लवरु अविच्छिन्नवाद [[भगवद्योगवं|भगवद्-भोगवं]] पडॆदु नित्य-सूरिगळिगू आदरणीयरागुवरु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -272,5 +259,109 @@ F8
 \(i\) *Gracious caṭakōpaṉ*: The Āḻvār’s grace lies not in his seeing the Lord, in all things and beings, but in his making us also realise it, through these songs.
 
 \(ii\) The Nitya Sūris (Celestials in Heaven) love those that recite these ten songs. This is because of their great love and regard for the Āḻvār who possesses Divine knowledge on a par with them, despite his location down below in this land of darkness and nescience.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr says “those who learn this decad, will attain eternal service and be liked by nithyasUris (eternally free souls of paramapadham)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains uninterrupted experience of bhagavAn as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – bumble bees  
+kUdi – grouped  
+aRaiyum – buzzing (due to the joy of drinking honey)  
+thaN – cool  
+thAr – wearing divine garland  
+koNdal pOl – like a black cloud  
+vaNNan thannai – being the one with such complexion  
+mAdu – on all sides  
+alar – blossomed  
+pozhil – having gardens  
+kurugUr – leader of AzhwArthirunagari  
+vaN SatakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+pAdal – with music  
+Or – distinguished  
+AyiraththuL – in the thousand pAsurams  
+oru – distinguished  
+ivaiyum paththum – this decad also (which explained bhagavAn having all worlds as his wealth like having distinguished form)  
+vallAr – those who can practice  
+vIdila – uninterrupted  
+bOgam – experience of bhagavAn  
+eydhi – attain  
+amarar – nithyasUris  
+moyththu – surround  
+virumbuvar – be desired
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having gardens that are filled on all sides with blossomed flowers, mercifully spoke with music in this distinguished decad (which explained bhagavAn having all worlds as his wealth like having distinguished form) in the distinguished thousand pAsurams about emperumAn who is the one with black cloud like complexion and wearing cool divine garland that has groups of bumble bees buzzing (due to the joy of drinking honey); those who can practice this decad \[which has such greatness\] will attain uninterrupted experience of bhagavAn and will be surrounded and desired by nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdi vaNdaRaiyum* … – Here AzhwAr is explaining the matching beauty of emperumAn‘s shoulders and the garland which decorates them, similar to his wealth which was explained in detail previously. AzhwAr praised sarvESvaran who is having a pleasant cloud like form and a pleasant garland which is entered by bumble bees as a group like it is done while stepping into a flowing river \[when entering a flowing river, usually people would enter as a group to secure each other\] and which are buzzing after drinking the honey.
+- *mAdalar* … – Mercifully sung by the most magnanimous nammAzhwAr who is the leader of AzhwArthirunagari which has well blossomed \[flower bearing\] gardens.
+- *pAdal Or Ayiram* … – Those who can practice this thousand pAsurams with music which resembles a flower which blossoms with fragrance.
+- *vIdila bOgam eydhi* – attaining the blissful liberation where there is no question of break.
+- *virumbuvar amarar moyththE* – Will be greatly desired by nithyasUris. \[Why would nithyasUris desire for those who practice these pAsurams?\] Since nithyasUris consider the material realm as owned by bhagavAn and since they lovingly and greatly admire AzhwAr thinking “whatever we enjoy being in this spiritual realm \[which is favourable for bhagavath vishayam\], AzhwAr being in material realm \[which is unfavourable for bhagavath vishayam\], having acquired this pristine knowledge and enjoying the same experience”, they would approach and greatly enjoy those who recite such AzhwAr’s prabandhams even at the expense of not enjoying sarvESvaran \[This is in context of nithyasUris desiring those who practice these pAsurams even in this material realm\].
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr explained briefly in this pAsuram, the principle that was explained in detail in this decad.
+- In the second pAsuram,  he spoke about the effect/result of \[pancha\] bhUthams (5 great elements) in order.
+- In the third pAsuram, he enjoyed emperumAn being the sustainer of entire universe and his distinguished form together.
+- In the fourth pAsuram, he said “emperumAn is the owner of radiant precious gems such as ruby etc”.
+- In the fifth pAsuram,  he mercifully spoke about emperumAn having tasteful objects as wealth.
+- In the sixth pAsuram, he said “emperumAn is the owner of varieties of sounds in the form of prose and music/tune such as vEdham”.
+- In the seventh pAsuram, he said “emperumAn is the owner of purushArthams (goals) such as aiSwarya (worldly wealth) etc”.
+- In the eighth pAsuram, he said “emperumAn is the owner of primary entities of the material realm such as brahmA, rudhra et al”.
+- In the ninth pAsuram, he briefly spoke about emperumAn having chEthana and achEthana as wealth, since his vast wealth cannot be spoken about individually.
+- In the tenth pAsuram, he said “though he pervades all of these \[chEthana and achEthana\], he is unaffected by their defects”.
+- In the end, he explains the result for those who learned this decad and concludes the same.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

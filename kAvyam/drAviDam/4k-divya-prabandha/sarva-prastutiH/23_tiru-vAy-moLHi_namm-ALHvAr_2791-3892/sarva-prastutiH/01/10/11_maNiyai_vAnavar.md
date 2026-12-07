@@ -1,7 +1,6 @@
 +++
 title = "११ मणियै वानवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०० - ११</summary>
 
 मणियैवाऩवर् कण्णऩैत्तऩ्ऩतोर्  
@@ -34,7 +33,7 @@ they will become good scholars:
 अत्युत्तमवाद रत्नवन्नु, नित्यसूरिगळ नाथनन्नु, तन्नदे आद साटियिल्लद आभरणवन्नुकुरितु, सॊबगिन तिरुक्कूरुहूरिन शठगोपन मातुगळॆम्ब कैङ्कर्यवाद ऒन्दु साविरदल्लि ई हत्तरॊडनॆ तृप्तियिल्लद हागॆ कलितुकॊळ्ळुववरादरॆ, ज्ञानवु समृद्धवागुवुदु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तन्-नील-रत्नम् अमरेक्षणम् आत्मनीनं+++(=आत्मने हितं)+++  
 किञ्चिद् विभूषणम् अदः कुरुकाधिनेतुः ।  
@@ -44,11 +43,10 @@ they will become good scholars:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-माणिक्यवर्णमपि सूरिवरेन्द्रनाथं कृष्णं तमप्रतिमसुन्दरमूर्तिमीशम् । स्तोतुं शठारिरतनोत्सुरसं सहस्रं ! तत्रेदमेव दशकं पठतां हि सिद्धिः ॥  
-इति श्रीपरमात्मना श्रीमत्कल्किसिंह महाकवीन्द्रेण  
-विरचितायां सहस्रगाथारत्नावल्यां  
-|| प्रथमशतकं सम्पूर्णम् ॥  
-(*)-
+माणिक्य-[[वर्णमसि|वर्णम् अपि]] सूरि-वरेन्द्र-नाथं  
+कृष्णं तम् अप्रतिम-सुन्दर-[[मूर्ति शम्|मूर्तिम् ईशम्]] ।  
+[[सोतुं|स्तोतुं]] शठारिर् [[अतनोत्सु रसं सहस्र|अतनोत् सु-रसं सहस्रं]]  
+[[तदमेव|तत्रेदम् एव]] दशकं पठतां हि सिद्धिः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -281,7 +279,7 @@ Will with knowledge divine be filled.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:11. This decade counsels to perform the kaiṅkarya to Śrīman Nārāyaṇa**
 
@@ -405,38 +403,9 @@ The Saint Maṇavāḷamāmuni, after studying the in depth subject matters and 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मणि-नीलरत्न दन्तिरुववनन्नु, वानव‌-नित्यसूरिगळिगॆ, कण्ण-निर्वाहकनादवनन्नु, तन्न दोर् अणियॆ तनगॆ ताने अद्वि तीयवाद आभरणरूपियादवनन्नु (इन्तह सर्वॆश्वरनन्नु), तॆ कुरुकूर् – श्रीकुरकापुरिगॆ निर्वाहकराद, शडकोर्प-श्री शठारि यॆम्ब अारु, कॊल्-सूक्तिगळिन्द, पणिलॆय्-स्तुतिसलु रचिसिद, आयिरत्तु- सहस्र पद्यगळॊळु, इपत्तु - ई हत्तु पद्यगळन्नु, उर्ड-अर्थसहितवागि, तणिवु इल‌-तामसमाडदवरागि (क्षिप्रवागि), करेल्-(गुरुमुखदिन्द) कलितरॆ, कल्वि-(आ) विद्यॆयु, वायुम्- 
-फलरूपवाद नित्यर दॊडनॆ सेरिदुदागुवुदु, (3-12-811)-
+[[P114]] [[प्र|प्र॥]] मणि-नीलरत्नदन्तिरुववनन्नु, वानव‌-नित्यसूरिगळिगॆ, कण्ण-निर्वाहकनादवनन्नु, तन्न दोर् अणियॆ तनगॆ ताने अद्वितीयवाद आभरणरूपियादवनन्नु (इन्तह सर्वेश्वरनन्नु), तॆ कुरुकूर् – [[श्रीकुरकापुरिगॆ|श्रीकुरुकापुरिगॆ]] निर्वाहकराद, शडकोर्प-श्री शठारि यॆम्ब [[अारु|आऴ्वारु]], कॊल्-सूक्तिगळिन्द, पणिलॆय्-स्तुतिसलु रचिसिद, आयिरत्तु- सहस्रपद्यगळॊळु, इपत्तु - ई हत्तु पद्यगळन्नु, उर्ड-अर्थसहितवागि, तणिवु इल‌-तामसमाडदवरागि (क्षिप्रवागि), करेल्-(गुरुमुखदिन्द) कलितरॆ, कल्वि-(आ) विद्यॆयु, वायुम्- फलरूपवाद [[नित्यर दॊडनॆ|नित्यसूरिगळॊडनॆ]] सेरिदुदागुवुदु.
 
-ता! (ई दशकवन्नु कलितवरिगॆ निरतिशयपुरुषार्थवाद भगवत्तै बरवु सिद्ध फलवागुवुदॆन्दु-फलश्रुतियन्नु हेळुत्तारॆ.) नीलमणि वर्णनागियू, नित्यसूरीश्वरनागियू, स्वयं अद्वितीयाभरण रूपि यागियू इरुव सर्वॆश्वरनन्नु स्तोत्रमाडुवुदक्कागि श्री शठारि मुनिवररु वाचिक कैङ्कररूपवागि रचिसिरुव सहस्र पद्य मालॆयॊळु ई दशकवन्नु अर्थसहित कलितवरिगॆ श्री भगवङ्कय्य सिद्धियु क्षिप्र वागिये फलिसुवुदॆन्दु तात्पय्य, 
--(3-en-2011)- 
-इत्थं श्रियःपतिकृत स्वसमस्तदेह- संश्लेषलक्षणफलस्य सुदुर्लभस्य । भक्तादिवत् स्वगणने७पिच तत्पसादा- निर्ह्रतुकत्वमवददृशमे शठारिः । 
-दशम दशक. 
--( द्र-उ-ता-र 1)- 
-115 
-विष्य कादृश्यं विगणन सुलभं व्यक्तपूर्वोपकारं स्वास्थ्यकारहेतुं स्वयम दयजुषं बन्ध 
-माप 
-यातम् । 
-चिन्नास्तु त्यादिलक्षं नतजन सततश्लेषिणं दर्शितार्चं स्म चित्र मिषन्नं स्ववितरणमहौदार 
-तुष७ भचष्ट । आदावित्थं परत्वादखिलसमतया भक्त सौलभ्यभूमा निश्लेषागस्स 
-हत्वात्म पणसुघटनात्मक संराधनात् । स्वादुस्कोपासनत्वात् प्रकृतिऋजुतया साक्ष्य भोगप्रदत्वा दव्याजोदारभावादमनुतशतकी माधवं सेव्यमा ॥ 
-(ई दशमदशकद सारांश)- 
-श्रीयःपतियाद भगवन्नु हीगॆ तम्मॊडनॆ सर्वावयव संस्थॆ षवं माडिदुदक्कॆ कारणवेनॆन्दु श्री शठारिमुनिवररु तम्मॊळु विचारिसुत्त तम्म आकिञ्चन्यवन्नु तिळिदु, ईश्वरन निर्देतुकवाद महोपकारित्ववे आ संश्लेषक्कॆ कारणवॆन्दु निर्णयिसिरुत्तारॆ. 
-(ई प्रथमशतकद सारांश) 
-ई प्रथमशतकदल्लि सर्वेश्वरन ईगुणगळु क्रमेण वर्णिसल्पट्टिवॆ,- (१) सर्वस्मात्परत्व (२) सर्वसमाश्रयणीयत्व (३) सौलभ्य (४) अपराधसहत्व (1) सौशील्या तिशय (६) स्वाराधत्व (२) आश्रयण स्वारस्य (८) आर्जवगुण (९) साक्ष्यभोगप्रदत्व (१०) निर्हेतुक महोपकारित्व- ई प्रकार क्रमेण १० दशकगळ तात्पर सङ्ग्रह. 
-श्रीभगवङ्कर परवाद ई प्रथमशतकदल्लि रक्षकत्ववु 
-प्रतिपादितवागिदॆ. 
-116 
-प्रथम शतक 
-श्रीमद्यादवशैलशृज्ञरविणा श्रीकसिंहात्मना श्रीमल्लेश्वरकृष्ण सन्निधिजुषा कल्याणपुरा मिह । सर्वेषां जगतां तमश्यमयता कर्णाटवाणा७धुना व्याख्यातं शतकं किलादिममिदं गाधासहस्र मुनेः ॥ सहस्रगाधारत्नावत्या व्याख्या मयाकृत्ता गोर्वाणी प्रथमं तत्र व्याख्यातर शतकं शुभम् ॥ 
-मम श्रीकल्कि सिंहस्य भक्ता भगवतो हरेः । कठारिवत्सुयं भोग्याः परमान माुयुः ॥ 
-इन्तु श्रीशठारि मुनिवर विरचितवाद तिरुवायॊतियॆम्ब 
-प्रसिद्धवाद सहस्रगाधात्मक-द्राविड दिव्यप्रबन्मद ललितसरणियॆम्ब कर्णाटभपाटीकॆयॊळ प्रथमशतकद व्याख्यानवु इल्लिगॆ 
-सम्पूर्णवागिदॆ. 
-(ई सहस्रगाधाव्याख्यानवू, सहस्रगाधारत्नावळियॆम्ब संस्कृत परिवर्तनवू सकललोकॊजीवनक्कागि श्री कसिंह स्वामियवरिन्द विरचितवागिवॆ.) 
-श्रीमते शठकोपाय नमः  
-श्रीमते कल्लिसिंह स्वामिने नमः, 
-वॆ, बि. सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि,
+[[ता!|ता॥]] (ई दशकवन्नु कलितवरिगॆ निरतिशयपुरुषार्थवाद [[भगवत्तै बरवु|भगवत्कैङ्कर्यवु]] सिद्धफलवागुवुदॆन्दु-फलश्रुतियन्नु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] नीलमणि वर्णनागियू, नित्यसूरीश्वरनागियू, स्वयं अद्वितीयाभरणरूपियागियू इरुव [[सर्वॆश्वरनन्नु|सर्वेश्वरनन्नु]] स्तोत्रमाडुवुदक्कागि श्री शठारि मुनिवररु [[वाचिक कैङ्कररूपवागि|वाचिककैङ्कर्यरूपवागि]] रचिसिरुव सहस्रपद्यमालॆयॊळु ई दशकवन्नु अर्थसहित कलितवरिगॆ श्री [[भगवङ्कय्य|भगवत्कैङ्कर्य]] सिद्धियु क्षिप्रवागिये फलिसुवुदॆन्दु [[तात्पय्य.|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -467,5 +436,127 @@ The Saint Maṇavāḷamāmuni, after studying the in depth subject matters and 
 (1-9): The Omniscient Lord regulates the influx of His grace in such a manner that the recipient is able to stomach it all right. *In the ninth decad*, as well as the fifth decad of the fourth centum, according to the Āḻvār’s own admission, the Lord unfolds unto him, His glorious traits and wondrous deeds, only by stages, consistent with his capacity for in-take (Sātmia bhoga pradatva). Being the last of the staggering series of bodies donned by the Āḻvār, in which alone the Lord could reclaim him, He naturally covets his body. And yet, He would not jump straightaway into the crown of the Āḻvār’s head; He would first stand close to him, get into his hip and thence move upwards, limb by limb. Had the Lord not adopted this process of gradual occupation of the Āḻvār’s body, the latter would have just collapsed, like unto a pauper from birth, who suddenly comes by a sizeable treasure;
 
 (1-10): *In the concluding) decad of this centum*, the Lord’s voluntary or Spontaneous grace (nirhetuka kṛpā) is brought out prominently and extolled by the Āḻvār who also gives vent to his boundless joy resulting from the Lord’s contact with him, limb by limb, as set out in the ninth decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says that those who learn this decad will get kainkaryam to bhagavAn which is the unsurpassed and ultimate result to be achieved. It can also be understood as, those who learn this decad will acquire this true knowledge naturally.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+AzhwAr says “the result of this decad – studying this by itself is a kainkaryam”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNiyai – One who has a form like (radiant) ruby
+
+(with that form)  
+vAnavar – For those residents of paramapadham  
+kaNNanai – being the controller
+
+(Since there is nothing comparable for his beauty)  
+thannadhOr aNiyai – the distinct one who himself is a decoration for him  
+then – obedient  
+kurukUr – the leader of AzhwArthirunagari  
+satakOpan – AzhwAr  
+sol – by his word  
+paNisey – served  
+AyiraththuL – among the thousand pAsurams  
+ivai paththu – this decad  
+udan – agreeing in principle  
+thaNivilar – those who are being disturbed  
+kaRparEl – if learnt (with great desire through an AchArya)  
+kalvi – that learning/knowledge  
+vAyum – will lead to the result in the form of kainkaryam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who learn this decad among the thousand pAsurams (through an AchArya with great desire), agreeing to the principles spoken in the mood of service by nammAzhwAr who is the leader of AzhwArthirunagari (which is being obedient towards AzhwAr), on bhagavAn who has a form which resembles radiant ruby, who is the controller of nithyasUris, and who is decorated naturally having none to compare against him, this decade will lead to the ultimate result in the form of kainkarayam.
+
+When recited as “*sol paNi sey*“, it means “AzhwAr‘s words served emperumAn (as an assistant to AzhwAr)”. Alternatively, if it is said as “*satakOpan sol*” and “*paNisey Ayiram*“, that means – “*these words of nammAzhwAr in the form of kainkaryam*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNiyai* – Here, emperumAn‘s saulabhyam (simplicity) of being able to be tied in one’s cloth (as a precious gem) is explained. This is the same saulabhyam which was explained in thiruvAimozhi 1.10.9 “*thenkuRungudi ninRa*” (one who is standing in thirukkuRungudi).
+- *vAnavar kaNNanai* – Here emperumAn‘s supremacy is explained. Already seen in thiruvAimozhi 1.10.9 “*umbar vAnavar Adhi am sOdhi*” (the leader of nithyasUris).
+- *thannadhOr aNiyai* – AzhwAr is thinking about the divine form which was highlighted in thiruvAimozhi 1.10.9 “*achchemponE thigazhum thirumUrththi*” (the divine form which is in molten-reddish golden form). bhagavAn‘s supremacy is a fresh collection of these three aspects.
+- *thenkurukUrch chatakOpan* – Seeing AzhwAr compiling the verses, the words come forward and request him “Please accept me! Please accept me!” to be engaged in kainkaryam. It can also be explained as vAchika kainkaryam (service through words/speech) – kainkaryam in the form of thousand pAsurams.
+- *udan thaNivilar kaRparEl* – When learnt with agreement to the principles. thaNivu means mAndhyam (feeling feeble, being without faith), thaNivilar means being faithful. Instead of being “If I get it, I will not leave it; if I don’t get it, I won’t seek out for it”, learning it with total faith.
+- *kalvi vAyumE* – As said in mudhal thiruvandhAdhi 67 “*oN thAmaraiyAL kELvan oruvanaiyE nOkkum uNarvu*” (knowledge/consciousness which is fully focussed on srIman nArAyaNan only) – gyAnam means that which is rooted in bhagavath vishayam (spiritual matters centered on bhagavAn). So,learning this decad will, by itself, lead to the result which is kainkaryam.
+- *kalvi vAyum* – Alternatively, it is explained as, this learning/knowledge, by itself is the result.
+
+Final summary from nampiLLai (for this decad):
+
+- In the first pAsuram, AzhwAr briefly explained the meanings which were to be elaborated in the subsequent pAsurams.
+- In the second pAsuram, he said that bhagavAn will be friendly towards those who have parama bhakthi (ultimate devotion) and those who just think about him.
+- In the third pAsuram, he said to his heart “since you have seen bhagavAn‘s nature, you also behave according to your nature”.
+- In the fourth pAsuram, on seeing his heart worshipping bhagavAn, he praised it.
+- In the fifth pAsuram, he mercifully explained to his heart that his previous saying of “*eNNilum*” became manifested in result.
+- In the sixth pAsuram, he said to his heart that if both he and his heart stayed like this, there will be no defect.
+- In the seventh pAsuram, he said that whatever he feared previously came true.
+- In the eighth pAsuram, he explained the bodily changes that occurred to him on hearing the divine names of bhagavAn.
+- In the ninth pAsuram, when asked “what if you forget bhagavAn?” he said “there is no way to forget bhagavAn“.
+- In the tenth pAsuram, when asked “what if you tried hard to forget bhagavAn?” he replied “How can I forget bhagavAn who is in my heart?”
+- Finally, he explained the result for those who learnt this decad.
+
+nampiLLai gives a summary for the whole of 1st centum.
+
+AzhwAr said emperumAn is sarvasmAthparan (greater than every one else – 1st decad), bhajanIyan (worshippable – 2nd decad), sulabhan (easily approachable – 3rd decad), aparAdhasahan (one who tolerates offenses – 4th decad), seelavAn (who has the qualities of simplicity etc. – 5th decad), svArAdhan (easily worshippable – 6th decad), nirathisaya bhOgyan (most enjoyable – 7th decad), has Arjavam (honesty – 8th decad) and is sAthmyabhOgapradhan (one who gives joy in a step-by-step manner – 9th decad). Such emperumAn accepts \[me/us\] out of his causeless mercy (10th decad). Thus, he instructs his heart to worship him as said in thiruvAimozhi 1.1.1 “*avan thuyaraRu sudaradi thozhudhu ezhu en mananE*“.
+
+nampiLLai goes on to summarize each centum of thiruvAimozhi here:
+
+- In the first centum, AzhwAr established that the ultimate goal is to perform bhagavath kainkaryam (service to bhagavAn).
+- In the second centum, he eliminated the weeds in such kainkaryam.
+- In the third centum, he explained that kainkaryam where the weeds are eliminated is bhagavath kainkaryam which leads all the way to bhAgavatha kainkaryam (serving bhagavAn‘s devotees).
+- In the fourth centum, he explained that aiSwaryam (worldly wealth) and kaivalyam (self-enjoyment) are the hurdles for such kainkaryam.
+- In the fifth centum, he explained that emperumAn is the only one who can remove those hurdles.
+- In the sixth centum, he surrenders unto the lotus feet of such emperumAn who eliminates the hurdles.
+- In the seventh centum, seeing that even after surrendering to emperumAn with the purushakAram (recommendation) of srI mahAlakshmi, as in the case of “dhagdhapata nyAya” (a cloth which is burnt, but seemingly looks alright), he is still in samsAram (material world), he becomes very dejected.
+- In the eighth centum, AzhwAr thinks “I may be suffering in samsAram even after becoming a surrendered person as in the case of “dhagdhapata nyAya”, due to my attachments to myself and the objects owned by me” and declares that he is detached from everything \[other than emperumAn\].
+- In the ninth centum, AzhwAr wonders why he is still not protected (liberated); emperumAn says “I am nArAyaNan; one who has all capabilities; I will fulfil all your desires” and he becomes overwhelmed by emperumAn‘s qualities.
+- In the tenth centum, AzhwAr mercifully explains how emperumAn seeing his urgency, descends to thirumOgUr, shows archirAdhi gathi (the path that starts with archis and leads up to paramapadham) and fulfills his desires.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 10th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

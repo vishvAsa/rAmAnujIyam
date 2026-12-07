@@ -1,7 +1,6 @@
 +++
 title = "०७ पळ्ळियालिलै एऴुलहुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१८ - ०७</summary>
 
 पळ्ळियालिलै येऴुलगुम्गॊळ्ळुम्,  
@@ -32,7 +31,7 @@ Who knows the thoughts of that thief Māyan?
 मलगुव स्थळ आलदॆलॆ. एळु लोकगळन्नू सेरिसिकॊळ्ळुवन्थ उदारवाद \(बलुदॊड्ड\) बलिष्ठवाद हॊट्टॆ. इन्थ हिरिमॆयुळ्ळवनन्नु \(स्वामियन्नु\) अन्तरङ्गदल्लि यारु अरियबल्लरु? अवन कपटदिन्द कूडिद आश्चर्यगळु मनस्सिन विषयवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शयानः पलाशे वटस्योदरे स्वे
 विशाले वितन्वन् दृढे सप्त-लोकान् ।
@@ -42,7 +41,10 @@ Who knows the thoughts of that thief Māyan?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-धृत्वा निजोदरतले किल सप्तलोकीं धीरकुर्वटदळे शतः प्रभुर्नः । गोप्यं च तस्य गहनं च विचित्र माया- सज्जल्प वैभवविदन्नु दुस्सयं के ? ।
+धृत्वा निजोदर-तले किल सप्त-लोकीं  
+[[धीरकुर्वटदळे|धीरश् शिशुर् वट-दळे]] [[शतः|शयितः]] प्रभुर् नः ।  
+गोप्यं च तस्य गहनं च विचित्र-माया-  
+[[सज्जल्प वैभवविदन्नु दुस्सयं के ?|सङ्कल्प-वैभवम् इदन्तु विदुस् स्वयं के ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -175,14 +177,109 @@ And repose on a tender fig-leaf?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र पळ्ळि-हासिगॆयु, आलि वटपत्रवागलु, एलकुम्-सप्त लोकगळन्नू, कॊळ्ळु धरिसुवन्तह, वळ्ळल् - उदारवाद (विशाल वाद), वल्-शक्तियुळ्ळ, वयितु-उदरदॊडनॆ कूडिद पॆरुर्मा- स्वामियाद, अर्वत्र-अवन कळ्ळम्-यारिगू गोचरवागद (कृत्रिम नावु, मायम्- आश्चर करवाद, मनक्कॆरुत्तु मानस सल्पवन्नु (जगद्रक्षण चिन्नॆयन्नु), उळ्ळुळ्-मनस्सिनल्लि, अतिवार्-तिळियुववरु, 
-Go-cach ?
+[[P134]]
 
-ता॥ वटपत्रशायियागि सर्वलोकगळन्नू धरिसुवष्टु विशाल वाद तन्न उदरदल्लि एळुकगळन्नू धरिसि रक्षिसुवन्तह नम्म स्वामिय गोप्यवाद मायास वैभववन्नु यारु ताने तिळिय बल्लरु ? (ई वैभववु यारिगू गोचरवल्लवॆन्दु भाववु.
+[[प्र|प्र॥]] पळ्ळि - हासिगॆयु, आलि - वट-पत्रवागलु, एलकुम् - सप्त-लोकगळन्नू, कॊळ्ळु - धरिसुवन्तह, वळ्ळल् - उदारवाद (विशालवाद), वल् - शक्तियुळ्ळ, वयितु - उदरदॊडनॆ कूडिद, पॆरुर्मा - स्वामियाद, अर्वत्र - अवन, कळ्ळम् - यारिगू गोचरवागद ([[कृत्रिम नावु|कृत्रिम-भाववु]]), मायम् - [[आश्चर करवाद|आश्चर्यकरवाद]], मनक्कॆरुत्तु - मानस-[[सल्पवन्नु|सङ्कल्पवन्नु]] (जगद्-रक्षण-[[चिन्नॆयन्नु|चिन्तॆयन्नु]]), उळ्ळुळ् - मनस्सिनल्लि, अतिवार् - तिळियुववरु, [[Go-cach ?|??]]
+
+ता॥ वट-पत्र-शायियागि सर्व-लोकगळन्नू धरिसुवष्टु विशालवाद तन्न उदरदल्लि [[एळुकगळन्नू|एळु लोकगळन्नू]] धरिसि रक्षिसुवन्तह नम्म स्वामिय गोप्यवाद माया-[[स वैभववन्नु|सङ्कल्प-वैभववन्नु]] यारु ताने तिळियबल्लरु ? (ई वैभववु यारिगू गोचरवल्लवॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Only the Supreme Lord is capable of achieving the seemingly impossible, blending within Himself the incompatibles, such as holding inside His stomach all the worlds and lying as a tender babe on a fig- leaf floating on the watery expanse. None can indeed probe His mysteries and comprehend them. It can only be said that nothing is beyond Him and there lies the clue to His supremacy.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पळ्ळियालिलै एऴुलकुम् कॊळ्ळुम्  
+वळ्ळल् वल्वयिऱ्ऱुप् पॆरुमाऩ्  
+उळ्ळुळारऱिवार् अवऩ्तऩ्  
+कळ्ळमाय मऩक्करुत्ते.  
+
+paLLi Alilai Ezh ulagum koLLum vaLLal val vayiRRup perumAn uLLuL Ar aRivAr avan tan kaLLa mAya manak karuttE.
+
+Who would even be able to comprehend the intricate plans of emperumAn who is reclining as a tiny baby on a banyan tree leaf and who has swallowed all the seven worlds and kept them in His tiny stomach?
+
+SvAmi deshikan captures the Supremacy of BhagavAn revealed in this pAsuram through the phrase 'nyagrodha patre suptam' - He who is reclining on a tiny banyan leaf at the time of praLaya - paLLi Alilai Ezh ulagum koLLum vaLLal.
+
+As in the previous pAsuram, the question arises as to what specific guNam of BhagavAn is related to His unique Supremacy, and is reflected through the words 'nyagrodha patre suptam'. The same qualities that applied to the last pAsuram apply here also as possibilities - His concern for protection of the jIva-s at the time of praLaya, His magnanimity in protecting everything at the time of the ultimate deluge, His aghaTita ghaTanA sAmarthyam, etc. However, AzhvAr's words in the pAsuram - 'uLLuL Ar aRivAr avan tan kaLLa mAya manak karuttE' - suggest the guNam of His being deep in His designs that are beyond comprehension of anyone and inscrutable in His thoughts. shrI UV refers to the shlokam from shrImad rAmAyaNam - samudra iva gAmbhIrye dhairyeNa himavAn iva (bAla. 1.17) - deep as the Ocean and strong and firm as HimavAn. These are two among the attributes of BhagavAn shrI rAma that sage nArada tells ValmIki. Thus, the unimaginable depth of thoughts of KaNNan that are beyond anyone's comprehension as He is reclining on the tiny banyan leaf is the guNam that is sung here as another sign of [[P31]] sarveshvaratvam - as identified by sage nArada himself.
+
+In ARAyirap paDi vyAkhyAnam, PiLLAn comments - 'sarveshvaratva cihna bhUta divya ceShTita'ngaLukku oru muDivu unDO engiRAr' - His divine leelA is beyond comprehension. His reclining on the tiny banyan leaf in the form of a child, with all the worlds inside His stomach, is one of His leelA-s that AzhvAr gives as one example of His depth that is beyond anyone's comprehension. Why He destroyed everything first, why He preserved everything in His stomach afterwards, why He chose to be a child, why He chose a banyan leaf, etc., etc., are all beyond our comprehension, and only He, the sarveshvaran, knows the answers. SAkShAt svAmi expands on this, and says: 'sarveshvaratvamAna vaTa daLa shayana rUpa ceShTitattai sollik koNDu, manak karuttai yAr aRivAr enRu muDukkaiyAlE, manak karuttu engiRa shabdam tAd^isha ceShTita param Agai ucitam enRu karuttu - Beginning with the example of His reclining on a tiny banyan leaf as an example of His sarveshvaratvam, and ending by saying that His divine acts are beyond comprehension.
+
+PiLLAn is indicating that all such divine acts of His, establish His Supremacy - paratvam. In his shabdArtham - word-for-word meaning, he uses the words: 'atyanta agAdhamAna, aparicchedyamAna, oruvarukkum teriyAdE irunda, terindaduvum AscariyamAi irunda, manassAlE sa'nkalpikkap paTTa ceshTita'ngaLai, oruvarum aRiya mATTAr' – No one can know His divine leelA-s that He accomplishes just by His will, are immensely deep in scope, beyond anyone's comprehension, not known to anyone and are absolutely astounding when known.
+
+Thus, through the words 'nyagrodha patre suptam', BhagavAn's Supremacy is established because of His inscrutable acts such as His sleeping on a tiny banyan leaf with all the worlds contained in His stomach, which are only possible for sarveshvaran.
+
+For those who have difficulty comprehending how this small KaNNan on a banyan leaf could keep all the seven worlds in His stomach, think how we are all born from something tiny that we cannot even see or predict when and if anything will come out of it, to what we are when we are born. shrI UV surmises that maybe emperumAn is giving an indication of how the jIva-s are going to be 'born' with a body in this world, by His keeping all the things in His stomach. Who can comprehend what His thoughts are! 'samudra iva gAmbhIrye' - 'deep as the ocean and beyond comprehension' - another aspect of sarveshvaratvam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr explains emperumAn’s vatadhaLaSayana (lying down on banyan leaf during praLayam) which is impossible (for anyone else) and says that due to this reason too, he is supreme.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paLLi – bed  
+Al ilai – as banyan leaf  
+Ezh ulagum – all worlds  
+koLLum – provide space to accommodate them  
+vaLLal – having generosity  
+val – and Sakthi (power)  
+vayiRu – having stomach  
+perumAn – greater than all  
+kaLLam – without anyone knowing  
+mAyam – spectacular  
+manak karuththu – contemplation (for protecting the worlds)  
+uLLuL – contemplation  
+aRivAr – those who know  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having the banyan leaf as his bed, emperumAn who is greater than all, having a stomach which is both generous and capable of holding all worlds, is contemplating spectacularly without any one knowing about it. Who can comprehend this act of his? It can be said that it is difficult for anyone to know about it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paLLi Al ilai* – banyan leaf being the resting place
+- *Ezh ulagum koLLum* – resting in this bed having the seven worlds in his stomach
+- *vaLLal* – having space to accommodate more such worlds
+- *val vayiRRup perumAn* – having power/pride so that the entities which entered the stomach have no fear inside
+- perumAn – the natural protector – the owner.
+- *uLLuL … karuththE* – I have told whatever I have seen, but there is much more which cannot be known by anyone in his mind. Who will know that?
+</details>
 </details>
 </details>

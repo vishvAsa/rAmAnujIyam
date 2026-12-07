@@ -1,10 +1,9 @@
 +++
 title = "+०७ एळैयरावियुण्णुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 भगवति निज-याञ्चा-वाङ्मये ऽत्र प्रसङ्गाद्
@@ -15,7 +14,7 @@ title = "+०७ एळैयरावियुण्णुम्"
 [[GmrijGCoon? Amwor★|??]]
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - मन्दाक्रान्ता
 </details>
@@ -40,7 +39,7 @@ title = "+०७ एळैयरावियुण्णुम्"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 पूर्वदशके — "पूर्णनीलकान्तौ वर्धमानायां रक्तकान्तिज्योतिः पुष्पितम् एकं माणिक्यं प्राप्तम् इव मध्यस्योपरि पीताम्बरेण सह चरण-नाभि-कर-वक्षो-नयनाधरे रक्तप्रभज्योतिः स्रावयति शयानं [[मच्छीवक्षस्क|मच्छ्रीवक्षस्क]]" (स॰ ७.६.६) इति तस्य विग्रह-सौन्दर्यम् [[अनुसमदधात|अनुसन्दधाति]]; तस्य विग्रह-सौन्दर्यस्य मनसि स्रोतोरूपेण स्थितत्वात् तद् एव भावयित्वा तद्-भावना-प्रकर्षेण प्रत्यक्ष-समानाकारे, तस्मिन् प्रत्यक्ष-बुद्धिं कृत्वाऽऽलिङ्गनं कर्तुं विचार्य करौ प्रसारितवान् तदानीम् एव लाभाभावेन स्वस्य सञ्जातम् अवसादं, स्वामिनं संश्लिष्य विश्लेषं प्राप्तायाः प्रत्यक्ष-समानाकार-मानस-साक्षात्कारेणावसीदन्त्या एकस्या देव्या वाक्येनाह।
 
@@ -53,7 +52,7 @@ title = "+०७ एळैयरावियुण्णुम्"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक की छठी गाथा में श्रीशठकोपसूरि ने भगवान् के श्रीविग्रह का सौन्दर्य अनुभव किया; उस सौन्दर्य की मनमें प्रवाहरूप से अवस्थिति होने से इस दशक में उसी का निरन्तर चिन्तन होने लगा, जिससे मानसिक साक्षात्कार में प्रत्यक्ष बुद्धि तुल्य हुई, तब श्रीविग्रह का आलिङ्गन करने के लिये हाथ फैलाया; उसके तत्काल न मिलने से सूरि को महान् दुःख हुआ । इस के बाद किसी नायक के संयोग के अनन्तर वियोग को प्राप्त करके निरन्तर चिन्तन से प्रत्यक्ष के समान, श्रीसूरि भी नायिकाभाव में प्रस्तुत दशक का गान करने लगे । सर्वेश्वर के साथ संश्लेषादि की अभिलाषा से व्यथित श्रीशठकोप नायिका की दशा का अनुभव करने वाली माता व सखियों के पूछने पर उसने बताया कि — सर्वेश्वर के एक-एक अव्यव आकर मुझे बाधा पहुँचा रहे हैं, अतः आप लोगों के समझाने से मेरा मन शान्त नहीं हो सकता, ऐसी स्थिति में आप लोग मुझे छोड़ दें तो उचित है; इस प्रकार से कहती हुई प्रत्येक गाथा के माध्यम से वह अपने अवसादको व्यक्त कर रही है। यही इस दशक का प्रतिपाद्य विषय है।
 
@@ -65,5 +64,48 @@ title = "+०७ एळैयरावियुण्णुम्"
 The soul-stirring utterances of the Saint, as in the last decad, should indeed have gone straight to the Lord in Heaven. In a way, the Lord would seem to have pacified the Āḻvār by enabling him to comprehend mentally His exquisite Form, limb by limb. Led away by the Lord’s charming beauty, the Āḻvār, aims at physical enjoyment of the Lord’s exquisite Form, with outstretched hands and feels frustrated when such an experience is denied to him. Thrown into deep dejection, the Āḻvār, once again (figuratively) transformed as the Nāyakī, hits back the mates and elders. She asserts that she could hardly yield to their threats and cajoling, overwhelmed as she was by the Lord’s bewitching Form, in all its details, on a par with physical perception through the senses.
 
 This decad is similar to V-5 and yet, there is a difference between the two. There was an alternation of the Āḻvār’s rejoicing and regret, in the earlier decad, while, in the current one, the expression of stinging regret dominates, in so far as the Āḻvār could not envision the Lord’s Form as a whole, but perceive only one limb, at a time, whetting his appetite, all the more, for visualising the Lord’s Form, in its entirety. In this peculiar context, the Nāyakī would look upon the bewitching eyes of the Lord’s as but death-dealing twins.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the seventh decad – AzhwAr who called out with sorrow in this manner, thought about emperumAn‘s physical beauty which came up as in “*adi undhi kai mArbu kaN vAy*“, emperumAn’s distinguished, top most limb and all other limbs shone brightly as if present directly, each limb individually and collectively; upon seeing them, AzhwAr highlights the following aspects:
+
+1.  the divine eyes of krishNa who is having an unlimited nature 2.  the nostrils of such emperumAn who is attached to his devotees 3.  the beautiful reddish lips which contrast his dark complexion 4.  his eyebrows which make him so attractive, and to make him the father of manmadha (cupid) 5.  the gentle smile of the one who effortlessly lifted gOvardhana 6.  the nicely decorated ears of such ananthaSAyi (one who is reclining on serpent) 7.  the beautiful forehead of the one with strong shoulders 8.  the beautiful face of krishNa with such beautiful limbs 9.  the beautiful hair of such amazing emperumAn 10. his beautiful crown which reveals his supremacy over everyone
+
+AzhwAr meditated upon these aspects; but since it it did not end in union with emperumAn, he became greatly anguished; seeing that the noble ones and the caring ones became sorrowful and AzhwAr explains his emotions to them just as a nAyaki (consort of emperumAn) in separation from her consort krishNa, having visualized his divine limbs but could not physically experience him, became sorrowful and explained her emotions to her friends and mothers who set out to advice her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad – AzhwAr meditated upon emperumAn‘s physical beauty as in “*malgu neelach chudar thazhaippach chenjudarch chOdhigaL pUththu oru mANikkam sErvadhupOl – andhara mEl sempattOdi undhi kai mArbu kaN vAy – senjudarch chOdhi vida uRai en thirumArbanaiyE*“; such beauty became well established in his heart and having enjoyed it thoroughly, due to that relishable mood, emperumAn was fully visualised where the visualisation matched physical presence, and AzhwAr stretched his hands thinking emperumAn is present in front of him only not to find him there; he became very sorrowful and started mercifully speaking in the mood of a pirAtti (consort) who united and separated from sarvESvaran, and is suffering due to *uruveLippAdu* (visualisation/hallucination).
+
+A pirAtti \[parAnguSa nAyaki\] who is suffering in separation after union with sarvESvara; when a man unites with a woman, usually it starts with eye-contact and then extends to other interactions; hence – first parAnguSa nAyaki meditates upon the beauty of his divine eyes, and through that she meditates upon his face and subsequently desires for further interactions but becomes sorrowful since her desires did not materialise immediately; her friends and mothers observed her state and asked her “what is going on with you?” Her suffering became so great that it could no longer be revealed to some while hidden from others. Hence, she said to all of them “The beauty of his divine face both part by part and fully, is coming and tormenting me”; she heard from those who advice and despise saying “This way of speaking does not match your femininity; it does not match his supremacy too; it does not match your nature of caring for us as well; so, you give it up”; she replied “the way it torments is not a match for your angry words, to make me withdraw myself from it; now, I will just keep thinking about what I am impacted with; hence, you should just give up on me” highlighting that they should give up attachment towards her, and her helpless state. AzhwAr keeps going through the following emotions in thiruvAimozhi – desiring for sarvESvaran‘s qualities, that being an internal experience, desiring for the qualities other than those which were enjoyed, not being able to be patient in enjoying them, and that makes him forget his previous state. What is explained more in this decad which talks about the visualisation? While the previously acquired clarity was present, new desire dawned in him which turned out to be the visualisation. In other places, only after losing the previously acquired clarity, he will acquire new desire. Even in thiruvAimozhi 5.5 “*enganEyO*“, the same experience was undergone by AzhwAr. What is the difference between there and here? There – AzhwAr is having both joy and sorrow equally and here sorrow is more. \[For example\] The harm caused by emperumAn‘s divine eyes makes AzhwAr address them as “*iNaikkURRam*” (pair of death).
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

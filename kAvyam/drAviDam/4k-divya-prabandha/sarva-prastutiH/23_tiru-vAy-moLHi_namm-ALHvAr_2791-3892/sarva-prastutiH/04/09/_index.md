@@ -1,10 +1,9 @@
 +++
 title = "+०९ नण्णादार् मुऱुवलिप्प"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (उपमालिनी)
 हरि-विरह-कृतायाः [[शुचोप्यति|शुचो ऽप्य् अति]]-खेद-दं
@@ -13,9 +12,17 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 प्रवितर मम हेति श्रियः पतिम् [[अश्वति|??]] ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - शार्दूलविक्रीडितम्
+</details>
+
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (५४)</summary>
+
+कारुण्यादब्धिमाथी तदुपरि शयितस् तत्समानाङ्गवर्णः  
+ख्यातौदार्यः स्वदाने रुचिरमणिरुचिर् वेषतोऽतीव भोग्यः ।  
+आत्मत्वेनानुभाव्यः दुरधिगमपदः बन्धमोक्षस्वतन्त्रः  
+स्वान्यप्रेमोपरोधी स्वदत इह विभुस् तत्पदोत्कण्ठिताय ॥ (4-9) 54
 </details>
 
 <details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
@@ -48,7 +55,7 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "देहो नापेक्षितः, आत्मा नापेक्षितः" इति तान् उपेक्ष्यापश्यत् ममोपेक्षा-मात्रेण तदानीम् एव [[निवर्तेरन|निवर्तेरन्]][^9_0_1] इति निश्चित्य; ते न निवृत्ताः एकस्य प्राप्त्य्-अर्थम् एव विना तन्-नाशार्थम् अपि त्वद्-आज्ञा-पत्रम् अपेक्षितं चेत् तद् [[दद्या|दद्याः]] इत्य् आह । एतद्-अमङ्गल-शब्दस्याग्रतो[^9_0_2] विज्ञापनस्य प्रयोजिका जाता ऽस्य संसारे जुगुप्सा । गोविन्दाचार्यः, "त्वद्-विश्लेष-जन्य-क्लेश-परिमाणो न भवति, त्वत्तो बहिः सुख-दुःख-रूपस्य संसारस्य मध्ये स्थित्या जायमानः क्लेशः, अयं निवर्तनीय इत्य् आहेति" वदेत् । "उत्पपात गदा-पाणिः" (रा॰ यु॰ १६.१६) - रावणे ऽप्रीतौ जातायाम्, पादेन स्प्रष्टुम् अशक्ये ऽग्नितप्ते स्थले इव तत्र पाद-दाहेनागतः । गदा = तत्रत्येषु "न नमेयम्" (रा॰ यु॰ ३६.११) इति नावोचत् गदैकैव । [[चतुभिः|चतुर्भिः]] = सा ऽप्य् उत्थाप्य स्कन्धेनोह्या, तस्याप्य् अपेक्षा नास्ति [[चतुष्वेव|चतुर्ष्व् एव]] । एतेन - कश्चित् "भगवद्-विरोधे सुस्थितः" इति जानाति चेत् स्वात्मानम् आदाय दूरं गच्छेद् इति युक्तम् । अन्यथा - कूरेशः ५, "वृषभ-नियामकेन स्वामिनि[^9_0_6] स्वस्यावसादस्य सहायाः सन्ति किम्" इति लोक-वृत्तान्तम् अन्विष्य संसारिणो ऽपश्यत् ते, स्वयम् अस्मिन् विषये यथा प्रवणस् तिष्ठति, तथा शब्दादि-विषयेषु प्रवणाः सन्तः, तत्-प्राप्त्य्-अप्राप्ती एव लाभालाभाव् इति स्थिताः; "खङ्गावस्कन्दने दृष्टे वृश्चिकारोहणं[^9_0_7] नष्टम्", [[तद्दर्शनानन्तरंद|तद्-दर्शनानन्तरं]] स्व-क्लेशं विस्मृतवान्, एतेषां क्लेशः[^9_0_8]
 
@@ -70,7 +77,7 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में श्रीशठकोप सूरि ने 'प्रभो आप से अपेक्षित मुझे देह नहीं चाहिये, आत्मा नहीं चाहिये' यह प्रार्थना करते हुए समस्त आत्मा और आत्मीय पदार्थों की उपेक्षा की; किन्तु इस उपेक्षा से भी उन की निवृत्ति नहीं हुई । यदि किसी पुरुषार्थ प्राप्ति के समान, देहादि विनाश के लिये भी आप की सम्मति आवश्यक हो तो उस के लिये भी मैं प्रार्थी हूं, यह कहने लगे । इस प्रकार स्वयं के विनाश के निमित्त प्रार्थना करने का कारण - संसार के प्रति उन की घृणा ही है ।
 
@@ -93,5 +100,68 @@ The genesis of this decad is appreciated by Empār and Kūrattāḻvāṉ in two
 
 Kūrattāḻvāṉ’s elucidation is, however, as follows: The Āḻvār’s attention turned on the world around in search of like-minded persons with whom he could share his grief due to separation from  
 God and secure some relief. But he found them all steeped in sensual pleasures, as intensely as he himself was in the realm of God-love and God enjoyment. This was, according to the Āḻvār, far more calamitous than his own privation and he, therefore, forgot his own misery, like unto a person stung by a scorpion not minding his own agony so much, when he sees another in greater distress, smitten by a sword. The Āḻvār, therefore, enters into a dialogue with the Lord and pleads for the redemption of the worldlings but the Lord asks the Āḻvār not to worry about them who are sense-buried, totally oblivious of Him and leave them to their fate. Thereupon, the Āḻvār insists that he should no longer be kept in their midst. The Lord, however, consoled the Āḻvār by pointing out to him that he was already on a pedestal of his own, unattached to the world. As a further concession, by way of curing the Āḻvār’s grief caused by his looking at the world, the Lord revealed to him the glorious setting in Heaven where He is seen along with the Divine Mother, Lakṣmī, surrounded by the exalted Celestials. Beholding this heavenly splendour with great joy, the Āḻvār ends this decad on a jubilant note. Such an approach is only indicative of the melting tenderness of heart of Kūrattāḷvāṉ and his extraordinary solicitude for fellow-beings. It is said that once he saw, as he was passing along, a frog in the jaws of a snake, croaking piteously in agony. He sighed, “Alas! to whom does this frog appeal and who will hear it and come to its rescue?” and fainted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+AzhwAr, in this manner was suffering from the heat of separation from paramapurusha (SrIman nArAyaNa); on top of that, he is torched by the association of avaishNavas who are indifferent towards togetherness/separation from bhagavAn and are joyful/sorrowful based on togetherness/separation from worldly pleasures. He then prays to emperumAn saying “Giving up my life is better than being in the association of these avaishNavas; this being the case, you should finish me”.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In ninth decad – AzhwAr, even after showing detachment towards AthmA and its belongings which are not liked by emperumAn, does not get the experience of bhagavAn; as a result, he becomes very anguished, and observes that the residents of this material realm do not qualify to accompany him and are more anguished and hence highlights the following aspects:
+
+1.  sarvESvaran being the eliminator of all sorrows, being perfectly enjoyable – his ability to fulfil the desires of those who pray to him. 2.  His common relationship with all. 3.  His unconfined beauty. 4.  His magnanimity of letting others enjoy such beauty. 5.  His simplicity of being totally controllable by those who enjoy him. 6.  His greatly enjoyable nature. 7.  His being the antharyAmi of everything/everyone. 8.  His being the origin for all universes. 9.  His nature of being together with his devotees. 10. His being the perfectly apt attainable goal due to being with SrI mahAlakshmi.
+
+Meditating upon these aspects, AzhwAr says “You who are with such qualities, instead of keeping me in this samsAram which is the abode of great pain and anguish, should accept me at your divine feet”; emperumAn fulfilling his desire, manifests his divine form as seen in paramapadham, as said in “*SrIyAsArdham jagathpathi:*“; seeing that with his internal vision, AzhwAr explains his divine feet as the ultimate goal after explaining the lowly nature of aiSvarya (worldly pleasure) and kaivalyam (self-enjoyment).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+\[Three explanations connecting this decad to the previous one are given\].
+
+\[First explanation\]
+
+AzhwAr rejected everything saying “I don’t want my body; don’t want my self”; but they did not leave him just by hearing his words; so, he says “even to remove something, your grace is needed, just as your grace is needed to get something, your token of acceptance is required and kindly bestow that”. His hatred for samsAram was so much that he ended up requesting this inauspicious aspect \[death\] in the divine presence of emperumAn.
+
+\[Second explanation\]
+
+embAr mercifully explains this as AzhwAr saying “the suffering of being amidst mundane people whose joy/pain is outside you, is greater than the suffering of being in separation from you; so you eliminate that”.
+
+SrI rAmAyaNam yudhdha kANdam 16.16 is explained here:
+
+- *uthpapAdha gadhA pANi* – vibhIshaNa, after developing difference of opinion \[in the matter of returning sIthA to SrI rAma\], was unable to be in lankA as one cannot stand on fire.
+- *gadhA* – Among those residents of lankA, only his mace did not say “*na namEyam*” (I will not bow down in front of SrI rAma).
+- *chathurbhi:* – The gadhA (mace) needs to be lifted up by some one and placed on their shoulders. For these four persons, even that is not required \[they voluntarily followed vibhIshaNa themselves\].
+
+From this, we can understand that, when a person is fixated on enmity towards bhagavAn, one should avoid any association with such person.
+
+\[Third explanation\]
+
+kUraththAzhwAn explains – AzhwAr, after suffering in “*ERALum iRaiyOnum*” (previous decad), looked around to see if he will find a companion to share his grief and searched in the worldly people; but they were attached to worldly pleasures just as AzhwAr was attached to bhagavAn, and were joyful/sorrowful based on the acquiring/non-acquiring of such pleasures; as said in “*vALERu kANath thELERu mAyndhu*” \[when a person crying out in pain due to being bitten by a scorpion, sees another person whose hands are cut-off by sword, the first person will forget his pain and start worrying for the other person\], AzhwAr forgot his own suffering \[seeing the plight of worldly people\]; he only thought about the suffering of those people; he looked at sarvESvaran; sarvESvaran remained omniscient, omnipotent, very magnanimous, having vowed to protect all, being tolerant of all mistakes committed by others, and being the controller of everything; AzhwAr wondered “this being his nature, is this world suffering due to being a lordless land?” and prayed to emperumAn holding his divine feet “while you remain the lord of all, very merciful, apt lord and are able to know and eradicate their sufferings, can they suffer like this here? please help them”; emperumAn consoles AzhwAr saying “what can I do? since they are chEthanas (sentient beings, who have knowledge), they should have the desire; whatever I bestow should be purushArtham (desired goal); purushArtham is that which is bestowed based on the request of an individual);  they are unlike [achith](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html) (matter) which can be used as we desire; even after my facilitation for them to develop attachment towards me, they have disregarded those options and hence I cannot do anything; you forget about them”; AzhwAr says “I can be convinced by your reply only if you say that ‘they have independently chosen their paths’ \[this is highlighted based on 7th pAsuram in this decad, where AzhwAr says everything is controlled by emperumAn only\]”; emperumAn replies “since they are chEthanas, I have given them in a scale, both myself and worldly pleasures and told them ‘choose whichever you prefer’, as the side of the scale which has the worldly pleasures is lowered \[two meanings – lowly, best (in the minds of worldly people)\], they chose worldly pleasures; I have tried my best and have given up on them; now, I cannot do anything more; so you too forget about this”; AzhwAr says “if that is the case, you have to first pull me out of these people whose gains/losses are outside you”; emperumAn replies “I have already done that for you; as I have made you incompatible to exist amidst worldly people, this is your state of being relieved from the anguish acquired from worldly experience” and manifests his form in paramapadham where the nithyasUris are serving him along with periya pirAttiyAr in the most distinguished manner; emperumAn says “if your heart is fully attached to that paramapadham, what is the great worry in attaining that goal? what shall I do now?”; AzhwAr considers both these aspects \[his own incompatibility in this world and emperumAn‘s divine presence with SrI mahAlakshmi in paramapadham\], sustains himself and concludes the decad with gratitude. Once, AzhwAn was travelling, he heard the cry of a frog which was caught by a snake, AzhwAn fainted thinking “who is it calling for it’s rescue”; this explanation matches AzhwAn’s \[most compassionate\] nature.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

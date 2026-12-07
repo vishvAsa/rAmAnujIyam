@@ -1,7 +1,6 @@
 +++
 title = "११ अमरर्हळ् तॊऴुदॆलु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२३ - ११</summary>
 
 अमरर्गळ् तॊऴुद् ऎलु अलैकडल् कडैन्दवन् तन्नै,  
@@ -36,7 +35,7 @@ and they will go to heaven and stay with the gods:
 अमररु सेवॆमाडु \(पूजिसि\) अभ्युदय \(अभिवृद्धि\)गॊळ्ळुवन्तॆ अलॆगळिन्द तुम्बिद कडलन्नु कडॆदवनन्नु कुरितु, दृढवागि हॊन्दिकॊण्डिरुव प्रकृतिसम्पत्तन्नुळ्ळ तिरुक्कूरुहूरिन शठगोपन सेवॆगळाद \(कैङ्कर्यवाद\) रुचिभरितवाद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळन्नू बल्लवरु, तम्म हुट्टिन सुन्दरवाद सॆरॆयन्ने कडिदुहाकुत्ता अत्युन्नत स्थळदल्लि \(परमपददल्लि\) अवररॊडनॆ सेरिकॊळ्ळुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवेष्व् **आनम्य** हृष्टेष्व् अथ कृत-मथनं वारिधौ वीचि-पूर्णे  
 प्रोद्दिश्य +उपान्त-लीला-वन-शुभ-कुरुकाधीशितुः श्री-शठारेः ।  
@@ -46,10 +45,10 @@ and they will go to heaven and stay with the gods:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-अमरर कलू तोलुदेल  
-देवानामपि सेव्यमच्युतमिमं पाथोधिमन्थप्रभुं स्तोतुं श्रीहरिमेव दिव्यकुरुकापुर्यां शठारिर्मुनिः । कैङ्कर्यं किल वाचिक व्यतनुत श्रीसूक्तिसाहस्रत- स्तत्रेदं दशकं तनोति पठतां मुक्तिं च सूरींन्द्रता  
--10°  
-प्रथमशतके.
+देवानाम् अपि सेव्यम् अच्युतम् इमं [[पाथोधिमन्म|पाथोधि-मन्थ-]]प्रभुं  
+[[तुं|स्तोतुं]] श्री-हरिम् एव दिव्य-कुरुका-[[पुरां|पुर्यां]] शठारिर् मुनिः ।  
+[[कृरं|कैङ्कर्यं]] किल वाचिकं व्यतनुत श्री-सूक्ति-साहस्रतस्  
+[[दं|तत्रेदं]] दशकं तनोति पठतां मुक्तिं च [[सूरीक्ष्यताम्|सूरीन्द्रताम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -221,7 +220,7 @@ Those that are conversant with these ten songs, out of the thousand sung sweetly
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:11. The aspirant raises to the level of the nityasūris**
 
@@ -364,17 +363,110 @@ Note: The readers of this book have to bear in mind that, the Lord Kṛṣṇa i
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र ॥ अमरर् कळ् – देवतॆगळु, तॊन्दु ऎ- सेविसि वृद्धि यन्नु हॊन्दुवन्तॆ, अलै कडल् - चलिसुत्तिरुव क्षीरसमुद्रवन्नु कड्डॆन र्वत-मथनमाडिद सर्वेश्वरनन्नु कुरितु, अमर् सङ्गत वागिरुव, पॊयॆल् वळम-वृक्षगळ रमणीयरचनॆयुळ्ळ, कुरुकूर्- श्री कुरुकापुरिय निर्वाहकराद, शडकोर्प-श्रीशठारिय, कुडि वल् कळ्-वाचिकङ्कररूपवाद, शुनै अमर्-शब्द स्वारस्यवू अर्थ स्वारस्यवू हॊन्दिरुव, आयिरत्तु अवनुळ् - सहस्रपद्यगळादवुग ळल्लि, इवैपत्तु म्-ई हत्तु पद्यगळन्नु, वल्ला‌-अभ्यसिसुववरु, अमर रोडु-नित्यसूरिगळॊडनॆ, उयर्विल्- परमपददल्लि शॆनु सेरि, तम् पिवि तम्म तम्म जन्मगळॆम्ब, अम् शिष्य-प्रबलवाद बण्णवन्नु, अळुव‌ छेदिसुवरु. 
-36
+**प्र॥** अमरर्कळ्–देवतॆगळु, तॊन्दु ऎ-सेविसि वृद्धियन्नु हॊन्दुवन्तॆ, अलै कडल्-चलिसुत्तिरुव क्षीर-समुद्रवन्नु, [[कड्डॆन र्वत|??]]-मथनमाडिद सर्वेश्वरनन्नु कुरितु, अमर्-सङ्गतवागिरुव, पॊयॆल् वळम-वृक्षगळ रमणीय-रचनॆयुळ्ळ, कुरुकूर्-श्री-कुरुकापुरिय निर्वाहकराद, शडकोर्प-श्री-शठारिय, कुडि वल् कळ्-[[वाचिकङ्कररूपवाद|वाचिक-कैङ्कर्य-रूपवाद]], शुनै अमर्-शब्द-स्वारस्यवू अर्थ-स्वारस्यवू हॊन्दिरुव, आयिरत्तु अवनुळ्-सहस्र-पद्यगळादवुगळल्लि, इवैपत्तु म्-ई हत्तु पद्यगळन्नु, वल्लार्-अभ्यसिसुववरु, अमररोडु-नित्य-सूरिगळॊडनॆ, उयर्विल्-परम-पददल्लि, शॆनु-सेरि, तम् पिवि-तम्म तम्म जन्मगळॆम्ब, अम् शिष्य-प्रबलवाद बन्धवन्नु, अळुवर्-छेदिसुवरु.
 
-ता॥ देवतॆगळॆल्लरू सेविसि कृतार्थरागुवन्तॆ समुद्रमथनवं माडि अमृतवन्नु सम्पादिसि कॊट्ट श्रीमहाविष्णुवाद भगवन्ननन्नु स्तोत्रमाडुवुदक्कागि श्रीकुरुकापुरीश्वरराद शठारि मुनिवररु वाचिकङ्कर रूपवागि रचिसिद शब्दार्थ स्वारस्यभरितवाद सहस्र पद्य मालॆयॊळु ई दशकवन्नु तिळिदु पठिसुववरु भवबन्धमुक्तरागि परम पददल्लि नित्यसूरिगळॊडनॆ सेरि आनन्दिसुवरु, 
-(3-ev-2011)- 
-दूरस्थ मप्यथ मुनिः कमलासहाय मैसमुद्भवशस्सु लभीभवनम् । आख्याय भक्ति मसि तत्र विधाय तस्य । सेवां चकाङ्क्ष करणत्रयततीये ॥ 
-( द्र-उ-ता-र 1) 
-बार्हत्वा 
-3 
-भरधिकतरगुणानन्म दिव्यावतारात् । सर्वेष्टासक्ति मत्तान्नतसुगमतया स्व प्रबोधप्रदत्वात् । ख्याता भिख्यादिचिह्वात्मरुचि वितरणात्सर्वकालाशयत्वा- च्छर्वादेस्सा दानात्महितपदतयान सौलभ्य माह ॥ (ई तृतीयदशकद सारांश.) 
-ई दशकदल्लि - सर्वेश्वरनाद भगवनन्नु नीचकमनाद चेतननु हेगॆ भजिसि कृतार्थनागुवनॆन्दु आलोचिसि श्री शठारिमुनिवररु भग वन्ननिगॆ तन्न भक्तरविषयदल्लिरुव अत्यन्त सौलभ्यवन्नु सकारणवागियू सप्रमाणवागियू निरूपिसि करणत्रयदिन्दलू तङ्कवन्नु माडलु अपेक्षिसिरुत्तारॆ. 
-चतुर्थ दशक.
+**ता॥** देवतॆगळॆल्लरू सेविसि कृतार्थरागुवन्तॆ [[समुद्रमथनवं|समुद्र-मथनवं]] माडि अमृतवन्नु सम्पादिसि कॊट्ट श्री-महाविष्णुवाद [[भगवन्ननन्नु|भगवन्तन्नु]] स्तोत्रमाडुवुदक्कागि श्री-कुरुकापुरीश्वरराद शठारि-मुनिवररु [[वाचिकङ्कर रूपवागि|वाचिक-कैङ्कर्य-रूपवागि]] रचिसिद शब्दार्थ-स्वारस्य-भरितवाद सहस्र-पद्य-मालॆयॊळु ई दशकवन्नु तिळिदु पठिसुववरु भव-बन्ध-मुक्तरागि परम-पददल्लि नित्य-सूरिगळॊडनॆ सेरि आनन्दिसुवरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+AzhwAr says that those who practice (understand/recite) this decad will first be honoured by being in the line of nithyasUris and have their relationship with this samsAram (material world) severed.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarargaL – those dhEvas who wanted to get a medicine \[nectar\] to become immortal  
+thozhudhu ezhu – performing anjali (namaskAram with folded hands) as he did in thiruvAimozhi 1.1.1 “*thozhudhu ezhu*”  
+alai kadal – the sea with waves  
+kadaindhavan thannai – the one who churned to agitate it  
+amar – well-fit  
+pozhil vaLam – being beautiful due to the presence of gardens  
+kurukUr – belongs to AzhwArthirunagari  
+satakOpan – nammAzhwAr‘s  
+kuRREvalgaL – confidential kainkaryams (reciting pAsurams)  
+suvai – both sweet sound and meaning  
+Ayiraththu avaRRinuL – among those 1000 pAsurams  
+ivai paththum – this decad which is like the amrutham (nectar) which came out of thiruppARkadal (kshIrAbdhi – milk ocean)  
+vallAr – those who can repeatedly recite/understand  
+uyarvil – in greatness  
+amararOdu senRu – equaling nithyasUris  
+tham piRavi – their birth  
+am siRai aRuvar – will destroy that prison
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The dhEvas (celestial beings) who wanted to become immortal, worshipped emperumAn (like AzhwAr himself worshipped him) who churned the milk ocean. nammAzhwAr who belongs to AzhwArthirunagari which is beautiful due to the presence of many gardens, sang such emperumAn in this decad (among the 1000 pAsurams) which is like the nectar that came out of milk ocean. Those who can understand this decad will rise to the level of nithyasUris and eliminate their birth in this world which is like being in a prison.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amarargaL thozhudhu ezha* – “*‘uppuchchARu kiLaRuvadheppOdhO?’ enRu kidakkiRa dhEvajAthi’* – dhEvas who were waiting for the salt-essence (amrutham – nectar is explained like this since it merely brings immortality for a longer period in comparison to human life, but its not going to liberate any one from the clutches of samsAram) to come out.
+- *alai kadal kadaindhavan thannai* – With garlanded beautiful/broad shoulders, emperumAn was churning the ocean. “*oru kadal oru kadalai ninRu kadaiyumApOlE*” (like one ocean is churning another ocean) – bhagavan is an ocean of mercy, kshIrAbdhi is milk ocean.
+- *thozhudhezha* – AzhwAr offered himself being overwhelmed by emperumAn‘s auspicious qualities, dhEvas became mesmerized by the beauty of emperumAn.
+- *satakOpan kuRREvalgaL* – serving emperumAn through words. In case of complete personalities, one cannot do anything more than glorifying through words (since they already have everything). Even nithyasUris are engaged in glorifying emperumAn through words only, as explained in rig vEdham (vishNu sUktham) “…*thadhviprAsO vipanyava:..*” (the most learned ones who are well-capable to glorify).
+- *amar suvai Ayiram* – those most enjoyable 1000 pAsurams – this indicates that one need not glorify emperumAn as duty-bound but glorify out of great desire (due to the most enjoyable nature of the pAsurams and emperumAn).
+- *avaRRinuL ivai paththum* – Just as it is explained in periya thirumozhi 6.1.2 “*viNNavar amudhuNa amudhil varum peNNamudhuNda*” (while the dhEvas were enjoying the nectar, emperumAn accepted/enjoyed srI mahAlakshmi who is the real nectar), this decad is the most relishable among all of thiruvAimozhi.
+- *avaRRinuL ivai paththum vallAr amararOdu uyarvil senRu aRuvar tham piRavi am siRaiyE* – Those who are able to meditate on this decad, will achieve the greatness of nithyasUris and then will have the shackles of birth in this samsAram removed.
+- When any one learns this decad, immediately they are considered as nithysUris. As soon as the body falls, the AthmA will go to paramapadham. A coupe of examples are given:
+  - When a king gifts something to someone, it will reach the person surely. Similarly, when emperumAn himself considers him \[a samsAri\] to be nithyasUri, his existence in this samsAram will be terminated surely and he will reach paramapadham.
+  - If a prince is imprisoned for some reason, when he needs to be released, he will first be crowned and then his shackles will be cut (to be freed). Similarly, first such persons who learn this decad will be considered as nithyasUris and subsequently, their binding in this samsAram will be removed.
+- *amararOdu uyarvil senRu aRuvar tham piRavi am siRaiyE –* This is also explained as “one will reach with the help of AdhivAhikas (who are celestial beings, who help the AthmA (after death of the gross body) travel through different layers of the material world and reach the banks of vrajA river) and have his subtle body also removed (to get a new spiritual body before entering paramapadham).  The result of this padhigam (decad) is as explained by gIthAchAryan in gIthA 4.9 “*thyakthvA dhEham punar janma naithi mAmEthi*” (after giving up this body, there is no birth again in this material world and one will reach me).
+- nampiLLai summarizes the whole decad in the end.
+  - In the 1st pAsuram, AzhwAr said emperumAn is sulabhan (easily approachable).
+  - In the 2nd pAsuram, AzhwAr explained that saulabhyam in detail.
+  - In the 3rd pAsuram, AzhwAr said that his avathAra rahasyam cannot be understood by anyone.
+  - In the 4th pAsuram, AzhwAr said that his avathAra rahasyam can be understood by those who are surrendered unto him and not be understood by those who are not surrendered unto him.
+  - In the 5th pAsuram, AzhwAr instructed everyone to approach him through the bhakthi mArgam (the path of devotion) that was explained by emperumAn himself.
+  - In the 6th pAsuram, AzhwAr explained the nature of emperumAn and how to approach him.
+  - In the 7th pAsuram, AzhwAr said since you are having short life span, surrender unto him quickly.
+  - In the 8th pAsuram, AzhwAr said while surrendering unto him, all the obstacles will be removed.
+  - In the 9th pAsuram, AzhwAr explained the reason for avathArams of emperumAn who is the cause of brahmA, rudhran et al.
+  - In the 10th pAsuram, AzhwAr tried to enjoy such emperumAn with his mind, words and deeds.
+  - In the last pAsuram, AzhwAr explained the fruits of those who learn/practice this decad.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 3rd decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

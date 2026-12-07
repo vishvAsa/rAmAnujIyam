@@ -1,7 +1,6 @@
 +++
 title = "०३ ओडिवन्दॆन् कुऴल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२२ - ०३</summary>
 
 ओडिवन् दॆऩ्कुऴल्मेल् ऒळिमामल रूदीरो,  
@@ -14,7 +13,7 @@ title = "०३ ओडिवन्दॆन् कुऴल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शीघ्रम् आगत्य मम केशपाशोपरि कान्तिमत्-महाकुसुमं धमत, मिलितभ्रमरसमूहाः ! कुरुदेशवतां पञ्चानाम् अर्थे । नृत्यत्-तुरङ्ग-महारथेन सेनां भस्मीभावाय हिंसितवत उपकारकस्य, धृतशीतल-तुलसीं भुक्तवत्-परिशुद्ध-मध्व्-आस्यैः सह || ३ ॥
 </details>
@@ -34,7 +33,7 @@ and destroyed his enemies for the five Pāndavas, the rulers of Kuruksetra?”
 ऒट्टुगूडिरुव दुम्बिय हिण्डुगळे, कुरुनाडन्नुळ्ळ ऐवरिगॆ ऒदगि बन्दु, नुग्गि हरिदाडुव दॊड्ड विस्तारवाद तेरिन सैन्यवन्नु पुडिपुडियागुवन्तॆ नाशपडिसिद परमपुरुषनु मुडिदिरुव तम्पाद तुलसियन्नुण्ड शुद्धवाद जेनिन बायन्निट्टुकॊन्दे, ओडि बन्दु, नन्न तलॆगूदलिगॆ मुडिदिरुव प्रकाशिसुव दॊड्डहूगळमेलॆ ऊदिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लिष्टाः ! भृङ्ग-गणाः ! कुरु-क्षिति-युजे राट्-पञ्चकायोन्नटत्-
 रथ्यात्य्-उ[[च|च्च]]-रथ-स्थितेर् उपकृतः कृत्वा चमूं भस्मसात् ।
@@ -89,13 +88,13 @@ And, amid the flowers bright, on my hair make merry.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन भ्रमरान् प्रति तं मम दशां ज्ञापयित्वागत्य मम शिरसि वर्तध्वम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 शीघ्रम् आगत्य - त्वरितम् आगमनं कर्तव्यम् । ममावस्थां दृष्ट्वा गच्छद्भिर् युष्माभिः, मम सत्तासमये एव आगत्योपकारः कर्तव्यः । अथवा, [[तदन्युभवे|तद्-अनुभवे]] विद्यमानया त्वरया वा- शीघ्रम् आगन्तव्यम् इत्य् आह । मम केशपाशोपरि - अतिगौरववद्भिः क्रियमाणं व्यामोहं दृष्ट्वा, स्वकेशपाशवैलक्षण्यं स्वयं जानाति किल । "धृतशीतल-तुलसीं भुक्तवत्-परिशुद्ध-मध्व्-आस्यैः सह - शीघ्रम् आगत्य मम केशपाशोपरि कान्तिमत्-महाकुसुमं धमते" ति किमर्थं वदति ? [[कार्ये|कार्यं]] कृत्वा समापिते हस्ते भूति ददतः इव ? इति चेत्, एतेषाम् अस्याः केशपाशे विषयेण भवितव्यम् । इदानीं मधुनिवृत्त्या [[शुष्कोभूय|शुष्कीभूय]] तिष्ठति किल, एते प्रत्यागच्छन्ति चेत् [[किलात|किलात्र]] शिरसि कान्तिर् भवेत् ।
 
@@ -118,7 +117,7 @@ And, amid the flowers bright, on my hair make merry.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में नायिका, कुछ भ्रमरों के प्रति 'नायक को मेरी दशा बता कर के लौट कर मेरे शिर पर विराजो' यह कह रही है ।
 से
@@ -180,5 +179,100 @@ And, amid the flowers bright, on my hair make merry.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here is a case of collective bargaining by a swarm of bees, on behalf of the Nāyakī. And when they come back with their mouths, soaked in honey from the Lord’s locks, they could jolly well play right on the Nāyakī’s head and thus indirectly feed her with the Lord’s honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki says to a swarm of bees “You inform my state to emperumAn, return to me and live on top of my head”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says to some swarm of bees “As you go on behalf of me, krishNa, the destroyer of the enemies of his devotees, will behold you on his head; you would become refreshed; you return to me and suck the fresh flowers on my hair, which were decorated thinking ‘he is coming’ “.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUdiya – mutually close  
+vaNdu inangAL – swarm of bees!  
+kuru nAdudai – the leaders of kurukshEthra  
+aivargatku Ay – for the five pANdavas  
+Adiya – having beautiful movements  
+mA – horses  
+nedu – tall  
+thEr – chariots  
+padai – army  
+nIRu ezha – to become dust particles  
+seRRa – destroyed  
+pirAn – krishNa, the great benefactor  
+sUdiya – decorated on his divine hair  
+thaN – invigorating  
+thuLabam – from the thiruththuzhAy  
+uNda – drank  
+thU – pure  
+madhu – having honey  
+vAygaL – mouth  
+koNdu – having  
+Odi vandhu – coming here immediately
+
+(that which is enjoyable for him in all manner)  
+en – my  
+kuzhalmEl – on hair  
+oLi – radiant  
+mA – best  
+malar – in flower  
+UdhIr – suck it as you sucked the honey
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swarm of bees who are mutually close to each other! Having drunk the pure honey from the invigorating thiruththuzhAy which is decorating the divine hair of krishNa, the great benefactor, who destroyed the horses which were having beautiful movements, tall chariots and the army to become dust particles, for the five pANdavas who were the leaders of kurukshEthra! Coming here immediately with the same mouth, suck the best flower which is on my radiant hair.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Odi vandhu* – You should return soon. As you have seen my state, you should arrive when I am alive. Alternatively, she is asking them to return soon due to the urge in enjoying them.
+- *en kuzhal mEl* – She would know the greatness of her hair based on how a great personality (emperumAn) is attracted to it. Why is she speaking like those who pay fees after completing a task in saying “sUdiya thaNduLabam uNdE thUmadhuvAygaL koNdu Odi vandhu en kuzhal mEl oLi mA malar UdhIrO”? For the bees, there should be something in her hair. Now, the honey has dried out and the hair is withered; only when they return \[with happy news\], her hair will become fresh again.
+- *en kuzhal mEl* – This is the greatness of these bees who go as her messenger, over those \[monkeys\] who went as his messenger \[with respect to the gift they got after going as messenger\]. There sugrIva mahArAja’s madhuvanam (the orchard) was destroyed; here she is saying “I am giving my forest like hair which is dear to him, to you”. aLagAdavi (hair-forest) is the top most gift (as it is on the head, and it is the best). There is no dhadhimuka et al who can be a hurdle here \[dhadhimuka was the guard for madhuvanam, who tried stopping hanuman and others from enjoying\]. The peaceful hanuman said in SrI rAmAyaNam sundhara kANdam 62.2 “*aham AvArayishyAmi yushmAkam paripanthina:*” (Enjoy the honey! I will keep off your enemies). Though sugrIva mahArAja did not know about hanuman’s sighting of sIthAp pirAtti, as soon as he heard about madhuvanam’s ransacking, he smashed his tail on the rishyamuka parvatham \[monkeys smash their tail when they are joyful\]. As they are ransacking madhuvanam even though the time limit given to them is over, they must have spotted sIthAp pirAtti. bhattar mercifully used to say “If the madhuvanam was not present, the joy of the monkeys in finding pirAtti would have reflected on the back of the princes” \[patting the back in joy is a common act – every monkey would have joyfully patted the back of SrI rAma and lakshmaNa\].
+- *en kuzhal mEl oLi mA malar UdhIrO –* The bees should always be drinking the honey from her hair. thiruvAimozhi 9.9.4 “thUvi am puL udaith theyva vaNdu” (the divine bee (emperumAn) who has pure, beautiful garuda) or these bees. She is saying “Can emperumAn only give sAmyApaththi (a type of mOksha, where emperumAn gives his devotees all his qualities)? I too will give you sAmyApaththi (equality) with him \[in enjoying my hair\]”. As said in thaiththirIya upanishath “sOSnuthE …” (the liberated soul enjoys with bhagavAn), I will feed \[give pleasure to\] you both \[emperumAn and the bees\] from the same container \[her hair\]. This is the topmost food.
+- *en kuzhal mEl oLi mA malar UdhIrO –* In my hair which became fresh on your arrival, would you drink the honey from the best, radiant flower?
+- *UdhIrO* – Due to the abundance of honey, like someone who hesitates to enter flood waters, the bees are hesitating. While it is your duty \[to inform emperumAn\] and it is a help to others \[me\], why are you waiting?
+- *kUdiya vaNdinangAL* – There is no need for you to assemble the army like sugrIva mahArAja had to do. You have all already assembled to help me. sugrIva ordered his army only after iLaiyaperumAL (lakshmaNa) went to the entrance of kishkindhA and praised \[chastised\] him.
+- *kuru nAdu udai aivargatkAy* – emperumAn is of the nature that he will feel sorry for the wives of others \[pANdavas\] whose hair is not well maintained \[due to sorrow\]; as said in periyAzhwAr thirumozhi 4.9.6 “*maiththunar mAr kAdhaliyai mayir mudippiththu avargaLaiyE mannarAkki*” (Helping the wives of his cousins tie their hair \[after their husbands became victorious\] and crowning his cousins). He thinks that pANdavas are the owners of the kingdom and considers himself to be their servitor.
+- *kuru nAdu udai aivar* – dhuryOdhana and his brothers were like someone who climbed the ceremonial elephant without the permission of the elephant’s caretaker. As said in thiruvAimozhi 6.6.4 “*nAdudai mannar*“, pANdavas are the real owners of the kingdom. AzhwAr is speaking based on bhagavAn’s opinion which is “the current regime under dhuryOdhana et al is unlawful”; AzhwAr’s thoughts follow emperumAn’s thoughts.
+- *Adiya mA nedum thEr* – With the huge chariot that has horses with beautiful steps; with the chariot that is described in SrI bhagavath gIthA 1.14 “*mahathi syandhanE sthithau*” (seated in the huge chariot).
+- *padai nIRezhach cheRRa pirAn* – Since he was not allowed to take up arms, he rode the chariot wheels to destroy the army into pieces.
+- *cheRRa pirAn* – Favouring others even at the cost of obliterating himself, is his natural quality. She considers that he reduced himself as the charioteer due to a particular reason \[not his natural quality\].
+- *cheRRa pirAn* – arjuna et al are similar to his weapons; emperumAn himself declared in SrI bhagavath gIthA 11.33 “*mayaivaithE nihathA: pUrvam Eva*” (as I have vowed to finish them already).
+- *sUdiya thaN thuLabam uNda* – The bees which drink the honey from the garland which he wore while riding arjuna’s chariot. Whatever garlands he wears in his incarnations, thiruththuzhAy (thuLasi) assumes such garland forms to favour emperumAn.
+- *thU madhu vAygaL koNdE* – Having their mouth purified and sweetened after drinking the honey from that garland; it can also mean – the bees which have sweet speech.
+- *thU madhu vAygaL koNdE – Odi vandhu en kuzhal mEl oLi mA malar UdhIrO* – SrI rAmAyaNam yudhdha kANdam 5.6 is explained here. *vAhivAtha* – As you \[wind\] cannot be seen by eyes, what did you get? *thvayimE gAthra samsparSa:* – Contact with sIthAp pirAtti for my senses, is through you. I only get to touch you who touched her. *chandhrE dhrushti samAgama:* – Touch is similar to vision for me \[I can only see the moon that was seen you\]. \[Another meaning – mouth is pure\] With the mouth which makes that which fell apart to stick together \[when dhraupadhi was in the forest, due to her purity, on hearing her words, a mango which fell from the tree went back to the tree and stuck to it\]. Like hanuman said in SrI rAmAyaNam sundhara kANdam 65.10 “*dhrushtA sIthA*” (I have seen sIthA) \[and eventually united sIthAp pirAtti and SrI rAma\], you make me drink this honey and you too drink it.
+</details>
 </details>
 </details>

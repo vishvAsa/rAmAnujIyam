@@ -1,7 +1,6 @@
 +++
 title = "०६ पालॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५१ - ०६</summary>
 
 पालॆऩ्को। नाऩ्कु वेदप्  
@@ -39,7 +38,7 @@ Should I say you are Māyan? You are the ancient one::
 देवतॆगळिगॆल्ल देवनागिरुववनन्ने ’हालु’ ऎन्नले नाल्कु वेदगळ सारवॆन्नले, वैदिकधर्मद नीति \(क्रम\)मार्गवन्नू सूचिसुव शास्त्रगळु ऎन्नले, कम्पनगळिन्द तुम्बिद मातुगळिन्द कूडिद गानवॆन्नले, इवुगळल्लॆल्ला उत्तमवाद मेल्मॆ ऎन्नले, कर्मगळ बहळ उत्तमवाद फलवॆन्नले, अत्याकर्षकनॆन्नले, व्यामोहकनॆन्नले, अत्याश्चर्यकारि ऎन्नले\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्षीरं वेति वदानि किं किमु चतुर्-वेदी-फलं सामय-
 न्यायं शास्त्रम् इति ब्रुवाणि जनित-[[श्रुत्याश|??]]-गानेति वा ।
@@ -49,8 +48,10 @@ Should I say you are Māyan? You are the ancient one::
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-चतुर्थ दशक.  
-किं वा७यं त्वमलो७च्युतश्चितजनकापहः किं हरिः ? किं विश्वस्त महौषधं? किवु सुधावाराशिसारामृतम् ? । किं वा तं मधुरं ब्रुवे रसघनं ? किं षड्रसं पौदनं ? किं वेदं मधु साज्य मेव? किमहो! पक्वं फलं वा पयः? ॥
+[[शापारूपमिदं|शाखा-रूपम् इदं]] [[चतुश्रुतिफलं|चतुश्-श्रुति-फलं]] किं नीति-सूत्रात्मकम् ?  
+किं [[सङ्खतमिदं|सङ्गीतम् इदं]] मनोरमम् उत श्रेष्ठं च [[सर्वेष्टसि|सर्वेष्व् अपि]] ।  
+सर्वातीतम् इदं फलं किम् असमं ? कृष्णं ब्रुवे ऽहं पतिं  
+[[मायाचेष्टितवादिपूरुषमिमं|माया-चेष्टितम् आदि-पूरुषम् इमं]] देवाधिदेवं [[हरि ?|हरिम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -215,22 +216,9 @@ Or as Kaṇṇaṉ, Māl (Tirumāl), Māyaṉ (the Lord of wondrous deeds and tr
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति अच्चुर्द- आश्रितरन्नु कैबिडदवनाद, अमलनॆ-निर्मल स्वभावनु ऎन्दु हेळलो, अडियव‌-भक्तर, एनै-भोगालाभ केशवन्नु, कॆडुक्कु -नाशपडिसुव, नच्चु म्- प्रियवाद, मानु रुन मॆनॆ-दिवौषधवॆन्दु हेळुवॆनो नल्- विलक्षणवाद, अम्- रम्यवाद, कडल-समुद्रदल्लि, अनुदमनॆ - (अवनिन्द उत वाद) अमृतवॆन्दु हेळलो, अच्चु वै - आ अमृतरसवुळ्ळ, कट्टि यॆन्नॊ-बॆल्लद गट्टियॆन्दु हेळलो, अशुवै षड्रसोपेतवाद, अडिशिलॆ--अन्नवॆन्दु हेळि, नॆम् शुवै-तुप्पदरसवुळ्ळ, लॆन्नो जेन तुप्पवॆन्दु हेळलो, कनियॆनॆ - मधुरवाद हण्णु ऎन्नलो, पालॆन्स्-हालु ऎन्नलो ? ( एनॆन्दु अवनन्नु नानु वर्णिसलि ?) 
-AM 
-ते
+**[[प्र!|प्र॥]]** वानवर् - ऎल्ला देवतॆगळिगू, आदि - आदि-कारण-भूतनन्नु, नानु वेदम् - नाल्कु वेदगळु, पालॆन्स् - शाखादि-विभागवॆन्नलो, पयनॆनॆ - अवुगळ प्रयोजन-रूप-फलवॆन्नलो, शमयम् - अर्थव्यवस्थापकवाद, नीदि - न्यायगळन्नु प्रतिपादिसुव, नूलॆ - [[मामांसाशास्त्रवन्न लो|मीमांसा-शास्त्रवॆन्नलो]], नुडु - [[प्रोतृ चित्रा कर्षकवाद|श्रोतृ-चित्ताकर्षकवाद]], केळ्वि - विचारगळ (कीर्तनगळ), इच्छॆयॆन्नॊ - गानवॆन्दु हेळलो, इवpp - इवुगळॊळु, नल्ल - विलक्षणवाद, मेल् ऎन्नॊ - निरतिशय-भोग्यवॆन्नलो, एनैयिल् - साधनातिरिक्तवाद, मिक्क - अतिशयितवाद, पयनॆ - पुण्य-फलवॆन्नलो, कण्णनॆ - आ फल-रूपनाद ([[P272]] आनन्दात्मक) श्री-कृष्णनॆन्नलो, मालॆन्स् - आश्रित-व्यामोहवुळ्ळवनॆन्नलो, मायनॆन्नो - [[आश्चर|आश्चर्य]]-गुण-चेष्टितादि-युक्तनु ऎन्नलो ? (एनॆन्दु वर्णिसलि ? )
 
-ता!! (रसवत्पदार्थगळन्नु तन्न विभूतियागि उळ्ळवनॆन्दु सत्व श्वरनन्नु अवुगळॊडनॆ एकीभविसि अनुसन्धानमाडुत्तारॆ. आश्रितरन्नु कैबिडद अच्युतनु-नित्यनिर्मलस्वभावनु ऎन्नलो, भक्तकेशनाशक वाद दिव्यमहौषधवॆन्नलो, विलक्षण (दिव्य) मनोरमवाद अमृत वॆन्नलो, अमृतरसवुळ्ळ बॆल्लदगट्टि (कल्लुसक्करॆ) ऎन्नलो, दिव्य षड सोपेतवाद अन्न वॆन्नलो, तुप्पद रसवुळ्ळ जेनुतुप्पवॆन्नलो, मधुरतमवाद पक्वफलवॆन्नलो, परिशुद्धवाद हालु ऎन्नलो ? एनॆन्दु अवनन्नु वर्णिसलि ऎन्दु तात्पय्य. (अवनु सर्वदोषप्रणा शकनागियू आश्रितरॊडनॆ नित्य संश्लेषमाडुववनागियू सकलविध केशापहारियागियू परमभोग्यनागियू इदानॆन्दु भाववु) (६) पालॆनॆ नानु वेदप्पयनॆन्नो, शमयनीदि नूलॆन्स्, नुडद्दु केळ्ळियिशैयॆनो, इवरॆ हुळिनल्ल मेलॆ विनैयिल् मिक्क पयनॆन्नो, कण्णनॆन्नो मालॆल्लो मायनॆल्लो वानवरादियॆये 
-— 
-
-प्र! वानवर्-ऎल्ला देवतॆगळिगू, आदि आदिकारणभूतनन्नु, नानु वेदम्-नाल्कु वेदगळु, पालॆन्स् - शाखादिविभागवॆन्नलो, पयनॆनॆ - अवुगळ प्रयोजनरूप फलवॆन्नलो, शमयम् अर्थव्यवस्थापकवाद, नीदि-न्यायगळन्नु प्रतिपादिसुव, नूलॆ- मामांसाशास्त्रवन्न लो, नुडु प्रोतृ चित्रा कर्षकवाद, केळ्वि-विचारगळ (कीर्तनगळ), इच्छॆयॆन्नॊ - गानवॆन्दु हेळलो, इवpp-इवुगळॊळु, नल्ल-विलक्षणवाद, मेल् ऎन्नॊ-निरतिशय भोग्यवॆन्नलो, एनैयिल्-साधनातिरिक्तवाद, मिक्क-अतिशयितवाद, पयनॆ-पुण्यफलवॆन्नलो, कण्णनॆ-आ फलरूपनाद (आन 
-6 
-
-272 
-तृतीय शतक 
-नात्मक) श्रीकृष्णनॆन्नलो, मालॆन्स् - आश्रितव्यामोहवुळ्ळव नॆन्नलो, मायनॆन्नो आश्चर गुणचेष्टिता दियुक्तनु ऎन्नलो ? (एनॆन्दु वर्णिसलि ? ) 
-( स-गा-र 1 ) 
-शापारूपमिदं चतुश्रुतिफलं किं नीतिसूत्रात्मकु ? किं सङ्खतमिदं मनोरममुत श्रेष्ठं च सर्वेष्टसि ? । सर्वातीतमिदं फलं किमसमं कृष्णं ब्रुवे७हं पति मायाचेष्टितवादिपूरुषमिमं देवाधिदेवं हरि ? ॥ 
-ता!! (वेद-वैदिकादि शास्त्ररूप शब्द राशियन्नू सङ्गीतादि शब्द राशियन्नू इवन विभूतियॆन्दु अनुसन्मानमाडुत्तारॆ. सत्वदेवादि मूलभूतनन्नु सकलवेदशाखात्मकनु ऎन्न लो, अवुगळ फलरूप वॆन्नलो, सकलविध नीति प्रतिपादकवाद खमांसाशास्त्रवॆन्नलो, शोतृ चित्ताकर्षकवाद दिव्यगानवॆन्नलो, सर्वश्रेष्टवाद निरति शयभोग्यवस्तुवॆन्नलो, साधनातिरिक्तवाद सकलपुण्य फलवॆन्नलो, श्री कृष्णनॆन्नलो, आश्रितव्यामोहवुळ्ळवनॆन्न लो, आश्चर गुणचेष्टित नन्न लो-एनॆन्दु इवनन्नु वर्णिसलि ?
+**ता!!** (वेद-वैदिकादि-शास्त्र-रूप-शब्द-राशियन्नू सङ्गीतादि-शब्द-राशियन्नू इवन विभूतियॆन्दु [[अनुसन्मानमाडुत्तारॆ|अनुसन्धानमाडुत्तारॆ]].) [[सत्वदेवादि|सर्व-देवादि]]-मूल-भूतनन्नु सकल-वेद-शाखात्मकनु ऎन्नलो, अवुगळ फल-रूपवॆन्नलो, सकल-विध-नीति-प्रतिपादकवाद [[खमांसाशास्त्रवॆन्नलो|मीमांसा-शास्त्रवॆन्नलो]], [[शोतृ चित्ताकर्षकवाद|श्रोतृ-चित्ताकर्षकवाद]] दिव्य-गानवॆन्नलो, [[सर्वश्रेष्टवाद|सर्व-श्रेष्ठवाद]] निरतिशय-भोग्य-वस्तुवॆन्नलो, साधनातिरिक्तवाद सकल-पुण्य-फलवॆन्नलो, श्री-कृष्णनॆन्नलो, आश्रित-व्यामोहवुळ्ळवनॆन्नलो, [[आश्चर|आश्चर्य]]-गुण-चेष्टितनॆन्नलो - एनॆन्दु इवनन्नु वर्णिसलि ?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -242,5 +230,87 @@ The Śāstras, referred to, are the sacred texts, such as Itihāsas, Purāṇas 
 \(ii\) *The wondrous Lord*: The wonder lies in that the Overlord of the Celestials serves His devotees in the humblest manner, such as running an errand, driving the chariot etc.
 
 \(iii\) Even as a small quantity of seeds sown produces a rich harvest of grains, the Lord showers on us a plethora of benefits, out of all proportion to the magnitude of our efforts, real or feigned.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – AzhwAr speaks about emperumAn having the wealth of all sound forms, be it prose or musical poetry, starting with vEdham.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar – for all dhEvas  
+Adhiyai – one who is the cause for their existence etc  
+nAngu vEdham – vEdhams’  
+pAl – classifications such as SAkA (branch) etc  
+nAngu vEdham – such four vEdhams’  
+payan – result  
+samayam – establishing the meanings  
+nIdhi – explaining logic  
+nUl – mImAmsA SAsthram  
+nudangu – engaging (the listeners)  
+kELvi – having sounds  
+isai – songs/tunes  
+ivaRRuL – in these (which have been discussed)  
+nalla – distinguished  
+mEl – unlimited, wondrous enjoyment  
+vinaiyil – not matching the effort  
+mikka – great  
+payan – result  
+kaNNan – krishNa (who is blissful, in the form of such result)  
+mAl – who enjoys (those who enjoy him) with great love  
+mAyan – having matching amazing activities  
+enkO – should I call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What should I call emperumAn who is the cause for existence etc of all dhEvas? Should I call him as classifications such as SAkA (branch) etc of vEdhams? Should I call him as the result of such four vEdhams? Should I call him as mImAmsA SAsthram which explains logic and establishes the meanings? Should I call him as songs/tunes that are having sounds that engage (the listeners)? Should I call him as the distinguished unlimited, wondrous enjoyment in these (which have been discussed)? Should I call him as the great result that does not match the \[minimal\] effort? Should I call him as krishNa (who is blissful, in the form of such result) who enjoys (those who enjoy him) with great love and has matching amazing activities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAl enkO* – Reminded of the taste that was discussed in the previous pAsuram.
+- *nAngu vEdhap payan enkO* – Should I call him as vEdham which is the essence of all authentic scriptures? Only if there is a portion of vEdham which glorifies any one else, it should be said “result of four vEdhams”. Since that is not there, AzhwAr is saying “the result of vEdham which has four different aspects”. Alternatively, it is explained as – since emperumAn is fully explained while explaining the nature of worship and the object of worship, since there is nothing except him in vEdham in all four corners of it, he says so. emperumAn himself said in SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (In all of vEdhams, I am only fully explained).
+- *samaya nIdhi nUl enkO* – Should I call him as the ithihAsas (epics) and purANas (ancient history) which establish the principles of vaidhika samayam (vEdhic religion)? It is said in bArhaspathya smruthi “*ithihAsapurANAbhyAm vEdham samupabrumhayEth*” (vEdham should be explained through ithihAsams and purANams).
+- *nudangu kELvi isai enkO* – Should I call him as tunes/songs having sounds which mesmerize those who heard them?
+- *ivaRRuL nalla mEl enkO* – Should I call him as something that is beyond these great aspects that have been highlighted? He should tell about all, but will not do so \[since he is going to explain further that he is greater than the means that help achieve him\].
+- *vinaiyil mikka payan enkO* – Should I call him as many great results which are accomplished by insignificant efforts? Like planting a handful of paddy seeds and reaping a huge harvest as result. \[As said in SrI rAmAyaNam yudhdha kANdam 18.3\] In this side \[of jIvAthmA\], there is “*mithra bhAva”* (pretending to be friend) and in that side \[of bhagavAn\], there is “*na thyajEyam*” (I will never leave you).
+- *kaNNan enkO* – Should I call him as krishNa who said “I am there for you”, as in SrI bhagavath gIthA 18.66 “mA sucha:” (do not grieve)? krishNa is the one who tells “All you need to do is to not reject what I provide you and accept the same. I will be there for you”.
+- *mAl enkO* – Should I call him as totally mad for his devotees? While reciting this SlOkam (SrI bhagavath gIthA 18.66), he did not say before “*idham thE nAthapaskAya*” (Do not reveal this to those who are not austere … – SrI bhagavath gIthA 18.67). Like he warned in SrI bhagavath gIthA 9.1 “*idham thu thE guhya thamam pravakshyAmi*” (I am speaking to you this most confidential knowledge about bhakthi yOgam) \[before instructing bhakthi yOgam\], it should have been proper to speak “*idham thE nAthapaskAya*” before revealing it \[i.e., the principle of surrender in charama SlOkam, that is SrI bhagavath gIthA 18.66\]. Instead, he first spoke about surrender and then said “*idham thE nAthapaskAya*” after that. When nanjIyar asked bhattar “Why did he do like this?”, bhattar mercifully explained “Unable to bear witnessing dhraupathi’s untied hair \[she vowed to knot her hair only after the kauravas were killed and it is generally considered inauspicious to have the hair left untied. Also dhraupathi is so very dear to krishNa that he could not bear her grief at all\], wanting to have it tied, without knowing what to do, he brought out the great principle in the open battle field; after doing so, he contemplated about the confidentiality of the principle, and thought ‘who is qualified to hear this? I have thrown a priceless gem in the ocean’ and said ‘pathaN pathaN’ \[a phrase that identifies he worried greatly\]”.
+- *mAyan enkO* – Should I call him as some one who performs amazing activities for his devotees such as going as messenger and being their charioteer? mahAbhAratham udhyOka parvam “*kruthArthA bhunjathE dhUthA:*” (krishNa to dhuryOdhana – Messenger will eat in the home and accept the worship (of the host) after completing their task. If you fulfill my desire, I will accept your food/worship).
+- *vAnavar AdhiyaiyE* – What can I say about emperumAn who is the cause for existence etc of brahmA et al, who considers me as the cause for his existence etc?
+</details>
 </details>
 </details>

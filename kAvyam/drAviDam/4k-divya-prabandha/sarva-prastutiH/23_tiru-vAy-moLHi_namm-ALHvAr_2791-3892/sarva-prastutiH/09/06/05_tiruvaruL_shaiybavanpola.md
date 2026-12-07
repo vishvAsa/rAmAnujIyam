@@ -1,7 +1,6 @@
 +++
 title = "०५ तिरुवरुळ् शैय्बवन्पोल"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३२ - ०५</summary>
 
 तिरुवरुळ् शैय्बवन्पोल ऎन्नुळ्पुगुन्दु  
@@ -14,7 +13,7 @@ title = "०५ तिरुवरुळ् शैय्बवन्पोल"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्रीकृपां कुर्वन्न् इव मद्-अन्तः प्रविश्य रूपं च पूर्ण-प्राणं च सहैव भुक्तवतः । श्री-समृद्धोद्यान-सुन्दर-काट्करं मत्-पितुः, श्यामल-वृद्धि-मद्-विग्रहस्य मत्-कृष्णस्य कपटानि ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 नन्नन्नु दासनागि स्वीकरिसि, अदन्नु दॊड्ड उपकारवॆन्दॆणिसिद स्वामियु नन्न मेलॆ कृपॆ यन्नु सुरिसुत्ता नन्न मनस्सिनल्लि हॊक्कु, नन्न शरीरवन्नू, आत्मनन्नू प्राणगळन्नू सेरिये उण्डु अनुभविसिदनु. नानुअल्पनु. आदरू अदन्नु परिगणिसदे नन्नन्नु स्वीकरिसिदनु सम्पद्भरित वाद हागू सुन्दर तोटगळिन्द कूडिद तिरुक्काट्करैयल्लिरुव नन्नस्वामिये नीलमेघ श्याम नाद कृष्णनु. अवनु माडिद चेष्टॆगळु ऒन्देऎरडे? मॊदलु नन्नन्नु तन्न दासनागिसि कॊळ्ळु वन्तॆ बन्दवनु, नन्तर ननगॆ दासनागिरुवन्तॆ, तोरिकॊण्डु नन्नआत्मावन्न प्रीतिसि अनुभविसि द्देनो सरि. आदरॆ अवन अनुभवक्कॆ विरोधवाद ई शरीरवन्नू प्राणगळन्नू तन्न वशवन्नागि ये माडिकॊण्ड, अवन चेष्टितगळन्नु नानु हेगॆ वर्णिसलि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मच्-चित्ते श्री-युत-निज-कृपा-कारि-वत् सम्प्रविश्य
 श्लाघ्यात्मानं सह च वपुषा भुक्तवत्-स्वामिनो मे ।
@@ -81,13 +80,13 @@ My body foul and soul dear alike, with delight immense,
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 - मम दास्यं स्वीकर्तेव प्रविश्य, मम शरीरम् आत्मानं च सहैव भुक्तवान्, एकस्य व्यामोहः कीदृग्विध इति विस्मितो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 श्रीकृपां कुर्वन्न् इव - सर्वस्व-दानं कृत्वा दास्य-स्वीकर्तार इव भोः ! प्रविष्टः । [[दुख-|दुःख-]]निवर्तक-तेजश्-चरणाव् आश्रित्योज्जीवनायाज्ञान-निवृत्तिमत्य् आनन्द-प्रद इव प्राविशत् । "इवे"त्य् उच्यते - मद्-विषये कृतं तथा नेति ज्ञापयितुं, श्रीकृपां स्वयं लब्धवान् इव भवति । मद्-अन्तः [[P448]] प्रविश्य - [[अप्रच्युतिकैङ्कर्य|अप्रच्युति-कैङ्कर्यं]] कर्तुं मनोरथं कृतवति मयि प्रविश्य । रूपं च - प्रथमम् "मलिनदेहम् " (तिरुविरुत्तम् १) इत्युक्तम् आद्रियते, तस्याङ्गीकारात् पूर्वम् अयम् देहम् एवाहत्य स्थितः सो ऽङ्गीकाराद् अनन्तरम् अस्य देहम् [[आदर्तु|आदर्तुं]] प्रारेभे । अस्य तेन सहवासः स्वरूप-ज्ञानस्य निदानम् अभूत्; तस्यानेन सहवासो देहात्माभिमानस्य [^448_2] निदानम् अभूत् । रूपं च - "अयमपेक्षितः किम् ? अस्य 'मदीय'म् इत्य् अभिमान-विषय एकं नालं किम् ?" इति तिष्ठति । पूर्ण-प्राणं च - [[अपर्यवसा नवृत्त्याऽऽत्मपर्यन्तं|अपर्यवसान-वृत्त्याऽऽत्म-पर्यन्तं]] [[गच्छे|गच्छेद्]] , अस्य [^448_3] तत्-पर्यन्तत्वं विना स्थित्य् असम्भवाद् आत्म-पर्यन्तं गच्छेत् । सहैव भुक्तवतः - तत्र च तारतम्यं कृत्वा न भुक्तवान् । [[भुवतवतः|भुक्तवतः]] - मम अवकाशम् अप्रयच्छन् स्वयम् एव भोक्ता जातः । [[श्रीसमृद्धोद्यान सुन्दरका करै|श्री-समृद्धोद्यान-सुन्दर-काट्करैः]] मत्-पितुः - स्वयम् एव भोक्ता भूत्वा भुक्तवान् इत्य् एतत्, तत्र ग्राम उद्यानं विग्रहश् च पिशुनयेत् । सौन्दर्यम् अभिवर्धते यस्य तथा-विधोद्याने । [[श्यामल वृद्धिमदिग्रहस्य|श्यामल-वृद्धि-मद्-विग्रहस्य]] - श्यामता यत्र वर्धते तादृश-विग्रहस्य । "सदैक-रूपम्" (वि॰ पु॰ १२.१) इत्य् एतद् इदानीं [[नपश्यामः|न पश्यामः]] । अस्मत्-कृष्णस्य - आश्रित-भव्यस्य कृष्णस्य । कपटानि - मुखे [^448_5] एका, अवसाने एका, एवम्-भूताः प्रवृत्तयः - दास्य-स्वीकर्तार इव प्रविश्य स्वयं नियाम्यो भूत्वा ऽधः स्थितः, विरोधि-शरीरं निवर्तयामीति प्रविश्य देहात्म-विवेकं कर्तुं न शक्नोति, भोग्य-भूतः प्रविश्य स्वयं भोक्ता भवति, मद्-फलतया प्रवेशं कृत्वा स्व-फलतया पर्यवसानं करोति, एतत्सर्वं विग्रहे ऽन्यथा-भावेन यथा ज्ञायेत तथा तिष्ठति च । एतच्-छिरस्य् आत्मापहार-निराकरणं स्वस्यात्मापहार-निराकरणं स्वस्यात्मापहारेण जातम् ॥ ५ ॥
 
@@ -100,7 +99,7 @@ My body foul and soul dear alike, with delight immense,
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी सेवा स्वीकार करने के बहाने से हृदय में प्रवेश कर मेरे शरीर और आत्मा का एक साथ भोग करने वाले सर्वेश्वर की यह कैसी विचित्र वञ्चना है ? ऐसा विचार कर इस गाथा में आल्वार आश्चर्यचकित हो रहे हैं ।
 
@@ -158,5 +157,80 @@ My body foul and soul dear alike, with delight immense,
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord sheds His grace, according to the Āḻvār, when He takes service from him, true to his essential nature. The Āḻvār welcomed the Lord’s entry into the interior of his heart, thinking that it would help to sustain his basic stance, as His exclusive vassal from time immemorial. But what actually transpired sent him aghast. Prior to the dawn of true knowledge of his essential nature and his relationship unto the Lord, the Āḻvār mistook his body for the soul and lavished his affections on it (body). But the spiritually regenerated Āḻvār would hate it, as something foul, full of dirt, as set out in the opening song of his very first hymnal (Tiruviruttam). And yet, the Lord, in His unbounded love for the Āḻvār, took to his body also with great relish, making the Āḻvār look on Him with bewildering excitement.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr becomes blissful thinking “emperumAn‘s greatness is such that he entered in me as if accepting my service but consumed my body and soul!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiruvaruL – the great favour (of accepting my service, as I prayed in thiruvAimozhi 3.3.1 “*adimai seyya vENdunAm*“)  
+seybavanpOla – like those who do  
+ennuL – in my heart  
+pugundhu – entered  
+uruvamum – my body (which is to be given up by me)  
+Ar uyirum – and the soul which is pervading (in the body)  
+udanE uNdAn – he desired without discriminating between what is to be given up and what is to be pursued!  
+thiruvaLar – most beautiful  
+sOlai – having garden  
+thenkAtkarai – in thirukkAtkarai  
+en appan – being my lord  
+karuvaLar mEni – having form with dark complexion (due to uniting with me)  
+en kaNNan – my very obedient krishNa’s  
+kaLvangaLE – deceptive acts are!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn entered my heart like those who will do great favour, and desired for my body and the soul which is pervading, without discriminating between what is to be given up and what is to be pursued! This is how deceptive the acts of my obedient krishNa who is my lord having form with dark complexion and residing in thirukkAtkarai having most beautiful garden, are! Some of his acts are coming as an enjoyable person to favour me, benefited being the enjoyer, coming to me as if he will highlight the difference between body and soul to me, enjoying my body and my soul without discriminating between them and becoming radiant due to that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruvaruL seybavanpOla* – He entered me as if presenting himself fully and accepting my service. For what is said in thiruvAimozhi 1.1.1 “*thuyaraRu sudaradi thozhugai*” (worshiping his radiant divine feet), he entered as “*mayarvaRa madhinalam aruLvAr*” (blessing faultless knowledge and devotion). Here “*pOla*” (like) indicates, that emperumAn did not shower his mercy on AzhwAr, rather, he accepted the mercy of AzhwAr.
+- *ennuL pugundhu* – Entering me who desired to perform eternal service as said in thiruvAimozhi 3,3,1 “*vazhuvilA adimai*“.
+- *uruvamum* – First emperumAn desired for AzhwAr‘s body which was known as dirty body as said in thiruviruththam 1 “*azhukkudambu*“; before emperumAn’s acceptance of AzhwAr, AzhwAr had liking for this same body; after emperumAn accepted AzhwAr, emperumAn started liking AzhwAr’s body. AzhwAr’s interaction with emperumAn led to AzhwAr’s svarUpa gyAnam (knowledge about true nature of the self); emperumAn’s interaction with AzhwAr led to emperumAn’s dhEhAthmAbhimAnam (considering body and soul (of AzhwAr) to be equally enjoyable).
+- *uruvamum* – emperumAn thinks “Do I need AzhwAr? Is it not sufficient for me to enjoy what is considered as AzhwAr’s belonging?”
+- *Ar uyirum* – Stretching up to the AthmA, since his love in AzhwAr’s divine body will not stop there. Since the body cannot be separated from soul, emperumAn‘s desire to enjoy cannot be stopped at the body.
+- *udanE uNdAn* – He did not consume them showing discrimination between them.
+- *uNdAn* – He himself became enjoyer, without giving any opportunity for me.
+- *thiruvaLar sOlaith thenkAtkarai en appan* – The garden in this town, which has its beauty increasing and his own beauty are revealing how he enjoyed AzhwAr fully.
+- *karu vaLar mEni* – His form where his darkness keeps increasing. We are not seeing here, what is explained about his form in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form).
+- *nam kaNNan* – krishNa who is obedient towards his devotees.
+- *kaLvangaL* – His acts which appear one way on the face and different inside; entering the heart as if he is accepting AzhwAr‘s service, but ending up serving AzhwAr; entering the heart saying that he will eliminate the body which is a hurdle, but ending up enjoying AzhwAr’s body and soul (AthmA) without any discrimination; entering as the enjoyable person but ending up being the enjoyer; entering to favour me but ending as being the one receivied my favour and revealing all of these in his divine form. emperumAn eliminated my AthmApahAram (claiming ownership of self) by himself claiming ownership of my soul.
+</details>
 </details>
 </details>

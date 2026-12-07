@@ -1,7 +1,6 @@
 +++
 title = "०५ तॊण्डीर्\\!वम्मिन् नंशुडरॊळियॊरुतनिमुदल्वन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८७ - ०५</summary>
 
 तॊण्डीर्\!वम्मिन् नंशुडरॊळियॊरुतनिमुदल्वन्  
@@ -35,7 +34,7 @@ worship the lord and dance the kuthu dance.
 हिन्दॆ ऒन्दुकालदल्लि तनगॆ अनेकहॆसरुगळु रूपगळु इल्लद प्रळयकालदल्लि ताने रूप गळु हॆसरुगळुउळ्ळ जगत्तन्नु सृष्टिसि अदक्कॆ महाबलियिन्द आपत्तुबन्दु ऒदगिदाग तन्न दिव्य पादगळिन्दले ब्रह्माण्डदल्लिरुव मूरुलोकगळन्नु अळॆदु अदन्नु रक्षिसिदनु. अप्राप्तवाद दिव्य शरीरमळ्ळ अवनन्नु खण्डितवागि नाम अनुभविसलेबेकु आद्दरिन्द भूमिगॆ अलङ्कार प्रायवाद तिरुमोगूरन्नु तन्न वासस्थानवागि माडिकॊण्डु, अदरल्लि नॆलॆसिरुवनु आ ऊरिनल्लि ऎण्टु दिक्कु गळल्लू सिहियादकब्बु अदक्कॆ नॆरळन्नु नीडुवन्तॆ ऎत्तरवागि बॆळॆद कॆम्पुभत्तद पैरु बॆळॆयुवन्तॆ समृद्धि उण्टागिरुमदु. आ ऊरन्नु नामहोगि सेरि प्रदक्षिणॆयन्नुमाडि अनुभविसुव सन्तो षदिन्द कुणिदाडोण बन्निभक्तरे ऎन्दु आऴ्वाररु प्रीतियिन्द करॆयुत्तिद्दारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[मात्रेकासखकारणेन|??]] जगताम् अण्डे सताम् अष्ट-दिक्ष्व्
 अप्य् उद्यन्-मधुरेक्षु-\*[[गारुण|??]]-महा-नीवार-वृद्ध्यै च नः ।
@@ -173,5 +172,133 @@ Our Lord, Who spanned the three worlds of the Universe vast.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord at Tirumōkūr having attracted the Āḻvār by revealing His glory, as the first cause of all things and beings, and His exquisite Form, the Āḻvār wants to share this extra-ordinary bliss with those around. He, therefore, invites them all to join him, so that they may all go round the temple at Tirumōkūr, dancing in ecstasy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nam – being enjoyable for us  
+sudar – having endless radiance  
+oLi – having luminous divine form  
+oru thani mudhalvan – being the three types of causes viz nimiththa (efficient), upAdhAna (material) and sahakAri (ancillary) kAraNa (causes) himself  
+aNdam – present inside the created oval shaped universe  
+mU ulagu – three layers of worlds  
+aLandhavan – one who measured and accepted  
+aNi – beautiful  
+thirumOgUr – in thirumOgUr  
+eN dhisaiyum – in all directions  
+In – sweet  
+karumbodu – with sugarcane  
+perum sennel – tall and reddish paddy  
+viLaiya – to flourish  
+koNda – accepted  
+kOyilai – temple  
+ingu – in this world  
+valam seydhu – circumambulating  
+kUththAdudhum – out of overwhelming love, we will dance;  
+thoNdIr – Oh you who are desirous!  
+vammin – Come!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you who are desirous! Come! emperumAn who is enjoyable for us, who is having endlessly radiant luminous divine form, who is himself the three types of causes viz efficient cause, material cause and ancillary cause, who measured and accepted the three layers of worlds which are present in the created oval shaped universe, has accepted the temple in thirumOgUr as his abode, which has flourishing sweet sugarcane and tall and reddish paddy in all directions. In this world itself, let us circumambulate such temple and dance out of overwhelming love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thoNdIr vammin* – Oh those who are desirous in bhagavath vishayam! Come!
+- *nam sudar oLi oru thani mudhalvan* –  One who is endlessly radiant and who is himself the three types of causes. “nam” indicates the well-known nature of the pramANam (source of knowledge). Alternatively it indicates that he is the one who revealed his physical beauty and his aptness due to being the cause.
+- *aNdam mU ulagaLandhavan* – One who is beyond the oval-shaped universe. One who measured and accepted the three kinds of worlds inside the universe which were stolen by mahAbali. Not only does he create the universe, but he also protects it by walking all the way when the created universe is claimed by strong persons.
+- *aNi thirumOgUr* – The abode which is a decoration for him; or, the abode which is a decoration for the material realm.
+- *eN dhisaiyum …* – To have sweet sugarcane and paddy crops growing in all directions.
+- *koNda kOyil* – The abode which was accepted by him in his divine heart. The paddy crop appears to be giving shade for the sugarcane \[it is that tall\]. Due to his presence, the town remained as said in SrI rAmAyaNam yudhdha kANdam 127.19 “*akAla palinO vrukshA:*” (the trees blossomed in non-season).
+- *valam seydhu* – circumambulating etc.
+- *ingu Adudhum kUththE* – We will enjoy at thirumOgUr, the same enjoyment which will be enjoyed there in paramapadham as said in thaiththirIya upanishath “*ahamannam ahamannam ahamannam:*” (I am the food and I am the consumer of food\[repeated thrice\] – residents of parampadham are enjoyed by emperumAn and they in turn enjoy emperumAn).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
+
+*thoNdIr! vammin nam sudaroLi oru thani mudhalvan*  
+*aNdamUvulagaLandhavan aNi thirumOgUr*  
+*eNdhisaiyum In karumbodu perunjennel viLaiyak*  
+*koNda kOyilai valanjeydhu ingu Adudhum kUththE*
+
+Oh you who are desirous! Come! emperumAn who is enjoyable for us, who is having endlessly radiant luminous divine form, who is himself the three types of causes viz efficient cause, material cause and ancillary cause, who measured and accepted the three layers of worlds which are present in the created oval shaped universe, has accepted the temple in thirumOgUr as his abode, which has flourishing sweet sugarcane and tall and reddish paddy in all directions. In this world itself, let us circumambulate such temple and dance out of overwhelming love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎल्लोरुडऩुम् कूडुम् तऩ्मैयैयुडैय त्रिविक्रमऩ् वाऴुम् तिरुमोगूरिल् कोयिलै अऩुबविट्त्तु इऩ्बमडैवोम् वारुङ्गळ् ऎऩ्गिऱार्।
+
+*तॊण्डीर्! वम्मिऩ् नम् सुडरॊळि ऒरु तऩि मुदल्वऩ्*  
+*अण्डमूवुलगळन्दवऩ् अणि तिरुमोगूर्*  
+*ऎण्दिसैयुम् ईऩ् करुम्बॊडु पॆरुञ्जॆन्नॆल् विळैयक्*  
+*कॊण्ड कोयिलै वलञ्जॆय्दु इङ्गु आडुदुम् कूत्ते*
+
+नमक्कु अऩुबविक्कत्तक्कदाय्, मिगवुम् ऒळिबडैत्त ऒळिवडिवाय् इरुक्कुम् तिरुमेऩियैयुडैयवऩाय्, उलगुक्कु उबादाऩ, निमित्त, सहगारि कारणङ्गळाय्त् ताऩे इरुप्पवऩाय्, पडैक्कप्पट्ट अण्डत्तुळ् इरुक्कुम् मूऩ्ऱु लोगङ्गळैयुम् अळन्दु कॊण्डवऩुडैय अऴगिय तिरुमोगूरिले ऎल्लात् तिसैगळिलुम् इऩिय करुम्बॊडु पॆरिय सॆन्नॆलाऩदु विळैयुम्बडि एऱ्ऱुक्कॊण्ड कोयिलै इन्द पूमियिले प्रदक्षिणम् सॆय्दु प्रीदियिऩ् मिगुदियाल् नडऩम् आडुवोम्। आसैयुडैय तॊण्डर्गळे! वारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम् :  
+आळ्वररु हेळुत्तारॆ, “ ऎंपॆरुमानरु करुणॆयिंद आगमिसि, नॆलॆसिरुव तिरुमोगूरिगॆ बंदु शरणागतरागि.”  
+  
+***तॊण्डीर् वम्मिन् नम् शुडरॊळि ऒरुतनिमुदल्वन्,  
+अण्डमूवुलगळन्दवन् अणि तिरुमोगूर्,  
+ऎण्डिशैयुम् ईन् करुम्बॊडु पॆरुम् शॆन्नॆल् विळैय,  
+कॊण्ड कोयिलै वलम् शॆय्‍दु इङ्गाडुदुम् कूत्ते ॥  ***
+  
+ओह्! शरणागतरागलु इच्छिसुववरे! बन्नि ! आनंदमयवाद , अपरिमितवागि हॊळॆयुव दिव्य प्रकाशतॆयुळ्ळ रूपवन्नु हॊंदिरुव ऎंपॆरुमानरु, मूरु रीतिय कारणकर्तृवागिद्दारॆ. अवु : समर्थतॆय कारणकर्तृ, लौकिक कारणकर्तृ, मत्तु पूरक कारणकर्तृ. अवरु अंडाकारद विश्वमंडलदल्लिरुव मूरु पदरद लोकगळन्नॆल्ला अळॆदु, स्वीकरिसिद्दारॆ. सिहियाद कब्बुगळिरुव , ऎत्तरद कॆंपाद भत्तद गद्दॆगळु ऎल्ला दिक्किनल्लिरुव तिरुमोगूरिन गुडियल्लि वासिसलु ऒप्पिकॊंडिद्दारॆ. ई लोकदल्लिये इरुव अंतह देवस्थानक्कॆ प्रदक्षिणॆयन्नु हाकि, अतियाद प्रेमदिंद हाडि, आडोण.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** “मनंदरि पैन दयतो दिगिवच्चि तिरुमोगूर्लो निलबडि उन्न भगवानुडिकि शरणागति चेयडानिकि रंडि”  अनि आळ्वारु पिलुस्तुन्नारु.
+
+तॊंडीर्‌! वम्मिन्‌ नं शुडरॊळि ऒरु तनि मुदल्वन्‌  
+अंड मूवुलगळंदवन्‌  अणि तिरुमोगूर्‌  
+ऎण्‌ दिशैयुं ईन्‌ करुंबॊडु पॊरुंजॆन्नॆल्‌ विळैय  
+कॊंड कोयिलै वलंजॆय्दु इंगाडुदुं कूत्ते
+
+कोरिक उन्न वाळ्ळारा! रंडि!  निमित्त कारणं, उपादान कारणं मरियु सहायक कारणालैन मूडु रकाल कारणालकु मूल भूतुडु, अंडाकारपु विश्वामु यॊक्क मूडु पॊरलनु कॊलिचि स्वीकरिंचिनवाडु,  अनंतंगा प्रकाशिंचे प्रकाशवंतमैन दिव्य स्वरूपमुतो मनकि आनंदिंपजेसेवाडु, तीपि चॆरकु पॊलालु मरियु पॊडवैन ऎर्रटि वरि चेनुलु अन्नि दिक्कुललो व्यापिंचि उन्न तिरुमोगूर्लोनि आलयान्नि तन निवासंगा स्वीकरिंचाडु. इक्कडे ई भूमिपैने, अलांटि आलयानिकि मनमु प्रदक्षिणलु चेसि, भक्तिलो मुनिगि नाट्यमु चेद्दां, रंडि!
+</details>
 </details>
 </details>

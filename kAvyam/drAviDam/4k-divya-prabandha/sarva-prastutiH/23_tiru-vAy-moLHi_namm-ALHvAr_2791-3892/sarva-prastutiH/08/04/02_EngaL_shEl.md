@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎङ्गळ् शॆल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९७ - ०२</summary>
 
 ऎङ्गळ् शॆल् शार्म यामुडैयमुदम् इमैयवरप्पनॆन्नप्पन्  
@@ -14,7 +13,7 @@ title = "०२ ऎङ्गळ् शॆल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अस्माकं प्रवेश-स्थलम् अस्माकम् अमृतम् अनिमिषाणां पितरं मत्पितरम्, विस्तृतांस् त्रीन् लोकान् [[सृष्ट्या|सृष्ट्वा]] रक्षित्वा संहरन्तम् अनुरूप-त्रिमूर्तिम् अस्मद्-आत्मानम् । रक्त-मत्स्य-सञ्चार-युक्त-मधु-जल-स्थल-परिवृत-समीपे तिरुच्चङ्गनूर् इति तिरुचित्तार्-प्रदेशे, तत्र सन्निहितम् आदिं विना को वा अन्यो ममानुकूल-सहायः ॥ २ ॥
 </details>
@@ -42,7 +41,7 @@ on the banks of the Thiruchitrāru that ornaments the southern land.
 नामहॊगि सेरबेकाद्दु यारल्लि? ऎन्दु आऴ्वाररुहेळुत्तारॆ. अवनु नमगॆ अमृतदन्ति रुववनु. देवतॆगळिगॆ नायकनु. नमगू अवने स्वामियु मेलॆमेलॆ अभिव्थद्धि हॊन्दुत्तिरुव मूरुलोकगळन्नू सृष्टिसि, रक्षिसि नाशवन्नुमाडि, आमूरु कार्यगळिगॆ तक्कुदाद मूरु रूप गळन्नुळ्ळवनु, आदरू नमगॆतन्नन्नु तोरिसि, तन्न विरोधिगळिगॆ काणदन्तह नम्म अन्तर्यामि यादवनु, अवनु नॆलॆसिरुमदु तिरुच्चॆङ्गन्रूर्, तिरुच्चिट्रार् ऎम्ब ऊरिनल्लि. अल्लि कॆम्पु बण्णद मीनुगळु हाराडुव गद्दॆ, तोटगळु जेनिनन्तॆ सिहियाद पैरुगळुळ्ळ हॊलगळु सुत्तुवरिदिरुव आ ग्रामदल्लि नॆलॆसिरुव आदिदेवनल्लदॆ ननगॆ बेरारु सहायकरु? ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्मत्-सुखाप्य-गतिम् अस्मत्-सुधाम् अमर-नाथं च नाथम् अपि मे
 वृद्धं त्रि-लोकम् अपि \*\* [[सृष्ऱ्ऱा|सृष्ट्वा]] ऽवितारम् अपि संहारकं त्रि-वपुषम् ।
@@ -92,13 +91,13 @@ And dissolution, the triple forms appropriate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 जगत्-सृष्ट्यादि-समर्थं तिरुच्चङ्गनूर् इति स्थितं विना ममैकः सत्-सहायो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 अस्माकं प्रवेश-स्थलम् - अनुकूलानां सर्वेषां निर्भय-प्रवेश-स्थलम् । अस्माकम् अमृतम् - शरण्यम् एव इदम्, [[भोगं|भोग्यं]] वस्त्व् अन्यद् अन्वेषणीयम् इति नास्ति । अस्माकम् इति वक्तुम् अनेके सन्ति, केशवीयानन्तरम् एकाकी न भवति किल । पर्वतम् उद्धृतवत उपकारकस्य दासेष्व् अन्तर्भूतस्य शठकोपस्य' (स॰ ७.४.११) इति तैः सहैकरसतया स्थितेनोच्यमाना वार्ता किल । अनिमिषाणां पितरं मत्पितरम् - नित्यसूरीन् दासान् यथा अङ्गीकृतवांस् तथा मां दासं स्वीकृतवान् । न्यूनता-रहितानां सत्ता-हेतुः, न्यूनताया अवधि-भूतस्य मम अपी सत्ता-हेतुः । विस्तृतानि इत्यादि - विस्तृतं त्रैलोक्यम् उत्पाद्य रक्षित्वा संहरन्तम् । अनुरूप-त्रिमूर्तिम् — एतद्-व्यापारानुरूपाभिस् त्रिभिर् मूर्तिभिर् युक्तम् । ब्रह्मणो ऽन्तर्यामी सन् सृजेत्, रुद्रस्य अन्तर्यामी सन् संहरेत्, स्वेन रूपेण स्थित्वा पालनं कुर्यात् । आनुरूप्यं नाम - रजस्तमः-प्रचुर-ब्रह्म-रुद्रयोर् दिव्य-विग्रहेण तारतम्याभावः । अस्मद्-आत्मानम् - 'अन्येषां कार्यम् [[मस्म|अस्मद्-]]बुद्ध्य्-अधीनं भवति, अस्मत्-कार्यम् अन्येषाम् इच्छाधीनं न भवति भोः !' इति मां ज्ञापयित्वा मम भयस्य [[निवृत्ति|निवृत्तिं]] कृत्वा मम धारकतया स्थितम् । 'उत्पत्ति-स्थिति-नाशानाम् अहेतुं हेतुम् ईश्वरम्' (वि॰ पु॰ १.६.३६) = स्वेतराणि सर्वाणि स्वेच्छा-धीनानि भवन्ति, स्वयं कस्यचिद् इच्छाधीनो न भवति, एवंभूतां [[स्थिति|स्थितिं]] प्रदर्श्य मां धारितवन्तम् । रक्त-मत्स्य-सञ्चार-युक्त - यौवनेन रक्त-रूपवन्तो मत्स्याः [[गविता|गविताः]] यत्र वर्तन्ते तादृशो देशः । स्नेहिनो न सन्तीति प्रथमं क्लेशं प्राप्य, पश्चात् प्रवहन्-मद-जल-निर्झरे प्रीतैर् भवितव्यम् 
 
@@ -108,7 +107,7 @@ And dissolution, the triple forms appropriate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — जगत् की सृष्टि आदि कार्य करने में समर्थ, तिरुच्चंगनूर क्षेत्र में विराजमान सर्वेश्वर
 को छोडकर मेरा एक भी सच्चा सहयोगी नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
@@ -174,5 +173,110 @@ And dissolution, the triple forms appropriate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Lord displayed His valour and now He reveals His nectarean sweetness. When the Āḻvār refers to Him, as ‘our Nectar’, instead of “My Nectar’, it only bespeaks his universal love and catholicity, his deep concern for us all, who have the great, good fortune to be connected with him. the Progenitor of the clan of ‘Prapannas’, vide also II-7. The Lord discharges the functions of creation and dissolution, standing within Brahmā and Rudra, as their Internal Controller, while He Himself looks after the function of ‘Protection’ of the whole Universe. Such a one stays permanently in Tirucciṟṟāru in His Iconic Form, (Unlike His Incarnate Forms as Rāma and Kṛṣṇa, of limited duration, in by-gone days), the safe haven of the Āḻvār and all those associated with him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “There is none other than emperumAn, who is capable of creating the universe etc and is mercifully standing in thiruchchengunRUr, who is my companion”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engaL – for us  
+sel – to go and surrender  
+sArvu – refuge
+
+(not just the refuge)  
+yAm – our  
+udai – having  
+amudham – enjoyablility  
+imaiyavar – for nithyasUris (who have unfailing knowledge)  
+appan – being the benefactor
+
+(further)  
+en – for me  
+appan – being the benefactor  
+pongu – rich  
+mU ulagum – three worlds  
+padaiththu – create  
+aLiththu – protect  
+azhikkum – being the one who annihilates  
+porundhu – matching (for this)  
+mU uruvan – having three forms
+
+(to manifest these forms to me)  
+em – for me  
+aruvan – being the antharAthmA (indwelling super soul)
+
+(not just being present in this invisible form, but to be seen and enjoyed)  
+sem – reddish (due to being youthful)  
+kayal – fish  
+ugaLum – to jump joyfully  
+thEm – filled with honey  
+paNai – marudha (cropland) region  
+pudai sUzh – surrounded  
+thiruchchengunRUr – in thiruchchengunRUr  
+thiruchchiRRARu – thiruchchiRRARu  
+angu – in that distinguished abode  
+amarginRa – one who resides fittingly  
+AdhiyAn – one who is the cause for sustenance of all  
+allAl – other than  
+maRRu – any one  
+en – for me  
+amar – matching  
+thuNai – companion  
+yAvar – who is?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruchchiRRARu, in thiruchchengunRUr, which is surrounded by  marudha region which is filled with honey to make the reddish fish jump joyfully is the distinguished abode where emperumAn who is my antharAthmA, who is having three matching forms to create, protect and annihilate the three worlds, who is the benefactor for our nithyasUris and me, and who is the refuge to go and surrender, and the enjoyable aspect, resides fittingly; who else is a matching companion for me other than such emperumAn who is the cause for sustenance of all? paNai also indicates neydhal (water and areas close to water).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engaL sel sArvu* – The refuge for those who are favourable to remain fearless.
+- *yAmudai amudham* – Not just being the refuge, he is also the enjoyable aspect which need not be searched elsewhere. “engaL, yAm” indicates plural because after thiruvAimozhi 2.7 “*kEsavan thamar*” AzhwAr is not alone, he is always in the group of devotees. These are words spoken by AzhwAr being together with devotees as said in thiruvAimozhi 7.4.11 “*kunRam eduththa pirAn adiyArodum* *onRi ninRa satakOpan*” (AzhwAr remained united with and having the same nature as the bhAgavathas who are distinguished servitors for krishNa, the great benefactor, who lifted gOvardhana).
+- *imaiyavar appan en appan* – One who enslaved me just as he enslaved the nithyasUris; being the cause for sustenance to nithyasUris who have no faults and to me who is the ultimate abode of faults.
+- *pongu …* – One who creates, protects and annihilates the three expansive worlds.
+- *porundhu mU uruvan* – One who is having matching forms for those activities; remains as the antharyAmi of brahmA and creates; remains as the antharyAmi of rudhra and annihilates; remaining in his original form \[as vishNu\], he protects. Fitting well would indicate that he does not any difference between brahmA et al who are filled with rajas (passion) and thamas (ignorance), and his own divine form.
+- *em aruvan* – emperumAn eradicated my fear by revealing to me “the activities of others are at my disposal and not the other way around” and sustained me. As said in SrIvishNu purANam 1.9.36 “*uthpaththisthithi nASAnAm ahEthum hEthum ISvaram*” (Surrender unto ISvara who has no separate origin for himself, and who is the cause for creation, sustenance and annihilation), he manifested that everything other than himself acts according to his thoughts and he does not act according to anyone else’s will, and sustained me.
+- *sem kayal ugaLum* – The abode where the fish which are reddish due to their youthful nature, jump around and play joyfully. Unlike AzhwAr who first feared thinking that emperumAn does not have anyone who cares for him in in previous decad, and became joyful on reciting “*vAr kadA aruvi*“, the abode where all entities remain joyful always.
+- *thEm paNai sUzh* – Saying that the abode is surrounded with water bodies having honey, or abode that is surrounded with fertile fields.
+- *angu amarginRa* – Unlike avathArams where he leaves for his divine abode after the incarnation is completed, he remains here eternally – such an abode.
+- *AdhiyAn* – Saying that one who is the cause for everything or one who is the cause for my sustenance; just as a mother who remains in close proximity of her child, emperumAn who looks after my sustenance.
+- *allAl yAvar maRRu en amar thuNaiyE* – There is no one else other than emperumAn who is a matching companion. Others pretend like companion, but end up strangling my neck, only to lead me to disaster.
+</details>
 </details>
 </details>

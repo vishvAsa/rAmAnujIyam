@@ -1,7 +1,6 @@
 +++
 title = "०८ नाळुं वाय्कनङ्गळ्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६९ - ०८</summary>
 
 नाळुं वाय्कनङ्गळ्कु नळिर्नीर्क्कडलैप्पडैत्तु तन्  
@@ -14,7 +13,7 @@ title = "०८ नाळुं वाय्कनङ्गळ्कु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रतिदिनं सिद्धयत्व् अस्माकं शीतल-जल-समुद्रम् उत्पाद्य स्वस्य, चरणौ भुजा-शिरांसि चासदृशानि बहूनि प्रस्तीर्य । दीर्घ-व्याप्त-पुष्प-कल्पकोद्यानवतः परिपूर्णानेक-सूर्य-तेजस्वतो मणि-पर्वतस्य इव शयानस्य दासानां समुदायः ॥ ८ ॥
 </details>
@@ -34,7 +33,7 @@ I long for the bliss of joining his devotees.
 कबेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सृष्ट्वा शीताम्बु-वार्धिं निज-चरण-भुजा-शीर्षम् आस्तीर्य नाना
 निस्तुल्यं विस्तृतोच्चै रुचिर-सुर-नगानेक-सूर्यातपाढ्यः ।
@@ -89,13 +88,13 @@ And gardens fine, beaming with the radiance of Suns in myriads.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 भागवतैस् सह संश्लेष-सुखं भूयाद् इत्य् अवोचत् पूर्वम् तत् सर्वम् अपेक्षितं किम् ? तेषां संघस्य [[चक्षुषाऽवलोकनम्|चक्षुषावलोकनम्]] एव अलम् इत्य् आहात्र ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 प्रतिदिनं सिद्ध्यत्व् इत्यादि - अयम् एव पुरुषार्थ इति तिष्ठताम् अस्माकम् इदं प्रतिदिनं सिद्धयतु । शीतल-जल-समुद्रम् उत्पाद्य - शैत्यैक-स्वभाव-जलवत् सागरम् उत्पाद्य । निद्रायाः संदृशं जलम् इति भावः । असदृशानि - चरणौ भुजा-शिरांसि च -- उपमान-रहितान् दिव्यावयवान् । [[बडूनि|बहूनि]] प्रस्तीर्य - स सागरः केवल-प्रदेशो यथा न [[स्थात्तथा|स्यात् तथा]] विग्रहेण तम् अलंकृत्य । दीर्घ-व्याप्त-पुष्प-कल्पकोद्यानवतः - निरवधिक-भोग्य-पुष्पवत्-स्थितौ चरणौ, कल्पकोद्यानवत्-स्थिता भुजाः । चरणयोर् भुजानां चावस्थितिः । परिपूर्णानेक-सूर्य-तेजस्वतः - शिरस्-सहस्र-
 
@@ -108,7 +107,7 @@ And gardens fine, beaming with the radiance of Suns in myriads.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भागवतों के साथ संश्लेष का सुख मुझे प्राप्त हो - यह पूर्व गाथा में कहा गया; जबकि इस गाथा में, उन (भागवतों ) का इन नेत्रों से दर्शन ही पर्याप्त है - यह बता रहे हैं ।
 
@@ -174,5 +173,139 @@ And gardens fine, beaming with the radiance of Suns in myriads.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Nothing more is needed, the Āḻvār now says, than even the mere sight of the grand congregation of the Lord’s self-less devotees, steeped in the enjoyment of His enchanting Form, as described herein. Creating, first of all, the vast expanse of water, the Lord lay on it with perfect ease, stretching out His numerous feet, shoulders and crowns, like unto an emerald mount abounding in lovely orchards in repose.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Due to not being with other elements)  
+naLir – naturally cool  
+nIr – having water  
+kadalai – causal ocean  
+padaiththu – created (as said in “*apa Eva sasarjAthau*“)  
+than – (that itself) being distinguished as revealed in vEdham  
+saman – match  
+ilAdha – without having  
+thALum – divine feet  
+thOLum – divine shoulders  
+mudigaLum – divine crowns/heads  
+pala – as many (to be in count of thousands)  
+parappi – spreading out  
+nILum – rising  
+padar – grown  
+pU – beautiful  
+kaRpagak kAvum – garden of kaRpaka (kalpa – celestial) trees  
+niRai – dense  
+pal – many (rays)  
+nAyiRRin kOLum – the radiance of the sun  
+udaiya – having  
+maNi malai pOl – like a carbuncle hill  
+kidandhAn – one who is resting, his  
+thamargaL – of the servitors  
+kUttam – union  
+nangatku – for us  
+nALum – forever  
+vAykka – should occur.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here AzhwAr prays for the presence of such crowd in front of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALum vAykka …* – For us who have this as the purushArtham (goal), this should occur forever.
+- *naLir nIrk kadalaip padaiththu* – Creating the ocean which has coolness as its nature. Also implies the water that is apt for his resting.
+- *saman ilAdha thALum thOLum mudigaLum* – His limbs which have no similes.
+- *pala parappi* – Decorating the whole ocean with his form to eliminate the vacuum in there.
+- *nILum padar pUm kaRpagak kAvum* – Divine feet which resemble ultimately enjoyable flower and divine shoulders which resemble a garden of kaRpaka tree. This is how his divine feet and shoulders are.
+- *niRai pal nAyiRRin kOLum* – This resonates with what is said in thiruvAimozhi 8.8.10 “*mudigaLAyiraththAy*” (having thousand divine heads). kOL – thEjas (radiance). The head which appears to be made of millions of suns together. kOL – graham (planet). Since planets emit light, here also kOL implies radiance.
+- *maNi malai pOl kidandhAn* – His resting looks like a carbuncle hill which is laid down.
+- *thamargaL kUttamE nALum vAykka* – AzhwAr is not praying for eternal occurrence of \[seeing\] such emperumAn who is resting so beautifully that one cannot take one’s eyes off him; AzhwAr is saying that he should be part of those SrIvaishNavas who are captivated in his beauty of resting as said in thirumAlai 23 “*kidandhadhOr kidakkai*” (unparalleled resting posture); or he is saying that it is sufficient to just see such groups of SrIvaishNavas. Just as a hungry person will say “bring me lot of rice”, AzhwAr is saying \[“want to see the groups of SrIvaishNavas”, instead of just saying “want to see SrIvaishNavas”\] matching is desire. It is said in mArkaNdEya purANam “*sadhbhirEva sahAsItha*” (should be with elders) and in perumAL thirumozhi 2.1 “*Ittam kaNdidak kUdumEl*” (if we can see the presence of bhAagvathas). Previously, AzhwAr said “I would like to unite with SrIvaishNavas who are captivated by his benefactorship”; here he is saying “it is sufficient to just see the groups of SrIvaishNavas who are captivated by his resting posture”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
+
+*nALum vAykka nangatku naLir nIrk kadalaip padaiththuth than*  
+*thALum thOLum mudigaLum samanilAdha pala parappi*  
+*nILum padar pUngaRpagak kAvum niRai pannAyiRRin*  
+*kOLum udaiya maNimalaipOl kidandhAn thamargaL kUttamE*
+
+emperumAn created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here AzhwAr prays for the presence of such crowd in front of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। तऩिक्कडलिल् सयऩित्तिरुक्कुम् सर्वेच्वरऩुडैय अडियार्गळोडु उण्डाऩ सेर्त्तिये नमक्कु ऎप्पॊऴुदुम् वेण्डुम् ऎऩ्गिऱार्।
+
+*नाळुम् वाय्क्क नङ्गट्कु नळिर् नीर्क् कडलैप् पडैत्तुत् तऩ्*  
+*ताळुम् तोळुम् मुडिगळुम् समऩिलाद पल परप्पि*  
+*नीळुम् पडर् पूङ्गऱ्पगक् कावुम् निऱै पऩ्ऩायिऱ्ऱिऩ्*  
+*कोळुम् उडैय मणिमलैबोल् किडन्दाऩ् तमर्गळ् कूट्टमे*
+
+कुळिर्न्द जलत्तैयुडैय कडलैप् पडैत्तु तऩक्कॆऩ्ऱु इरुप्पदाय् वेदत्तिल् काट्टप्पट्ट ऒप्पिल्लाद तिरुवडिगळैयुम् तिरुत्तोळ्गळैयुम् तिरुमुडिगळैयुम् (किरीडम्) पलवागप् परप्पि, नीळ्गिऩ्ऱ, पणैत्तु अऴगाऩ कऱ्पगच्चोलैयैयुम् निऱैन्द पलवाऩ आदित्य तेजस्सैयुम् उडैय माणिक्कमलैबोले सयऩित्तिरुप्पवऩिऩ् अडियार्गळोडु एऱ्पट्ट सेर्त्तियाऩदु नमक्कु ऎप्पॊऴुदुम् किडैक्क वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ ,” नानु निजवागि भागवतरॊंदिगॆ कूडि संभाषणॆ माडबेकॆ? अवर जॊतॆ इद्दरॆ साकु. इल्लवादरॆ अवर गुंपन्नु नोडिदरॆ साकु.”  
+**नाळुम् वाय्‍क्क नङ्गट्कु नळि नीर् कडलै पडैत्तु, तन्  
+ताळुम् तोळुम् मुडिगळुम् शमन् इलाद पल परप्पि,  
+नीळुम् पडर् पूङ्गऱ्‌पग क्कावुम् निऱैप न्नायित्तिन्,  
+कोळुमुडैय मणिमलैपोल् किडन्दान् तमर्गळ् कूट्टमे ॥**  
+  
+ऎंपॆरुमानरु हागॆये सहजवागि तण्णगिन नीरिन समुद्रवन्नु सृष्टिसिदरु मत्तु अदरल्लि वेदगळल्लि हेळिरुव हागॆ मलगि विश्रांतिसिदरु. अवरिगॆ विशिष्टवाद , सरिसाटियिल्लद बहु दिव्य पादगळु, दिव्य तोळुगळु, कॆंपु रत्नद बॆट्टद मेलॆ इरुव कर्पग मरगळंतिरुव मत्तु प्रकाशमानवाद सूर्‍य मत्तु अवन किरणगळंतिरुव दिव्य किरीट/तलॆ . अंतह भगवंतन जॊतॆगॆ नम्म मिलनवागबेकु. ऎंदॆंदिगू. कूट्टम् सेर्त्ति – अंदरॆ ऎल्लरन्नू सेरिसुवुदु. आळ्वाररु अंतह जनगळॊंदिगॆ (भागवतरॊंदिगॆ) अवर मुंदॆ निल्लिसबेकॆंदु केळिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु- “**नेनु भागवतलतो कलिसि वारितो संभाषिंचाल्सिन अवसरं उंदा? केवलमु वाळ्ळ मध्य उन्ना चालु नाकु. लेदा वारि  समूहालनु दर्शिंचिना चालु नाकु”. अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+नाळुं वाय् क्क नंगट्कु नळिर् नीर् क्कडलै प्पडैत्तु तन्  
+ताळुं तोळुं मुडिगळुं शमनिलाद पल परप्पि  
+नीळुं पडर्‌ पूंगऱ्पग क्कावुं निऱै पन्नायिऱ्ऱिन्‌  
+कोळुं उडैय मणिमलैपोल् किडंदान्‌ तमर्गळ्‌ कूट्टमे
+
+वेदमु वॆल्लडिंचिनट्लुगा, भगवानुडु चल्लनि नीटि समुद्रान्नि सृष्टिंचि,  प्रत्येकमैन असमानमैन रीतिलो अनेक दिव्य मुखालतो, अनेक दिव्य किरीटालतो, अनेक दिव्य भुजालतो, अनेक दिव्य चरणमुलतो अंदमैन कल्प वृक्षमुलु पॆरुगे माणिक्य पर्वतमुला अनेक दिव्य किरणालतो प्रकाशिस्तुन्न सूर्युनि वले आ सागरमुलो विश्रमिस्तुन्नारु; अटुवंटि भगववानुडि सेवकुलतो नित्य संबंधमु मनकु ऎप्पटिकी उंडालि. कूट्टं – सेर्ति – कलयिक. मरोविवरण – कुट्टं अंटे संघमु (समूहमु), इक्कड आळ्वारु अटुवंटि समूहमु तन ऎदुट उंडालनि प्रार्थिस्तुन्नारु.
+</details>
 </details>
 </details>

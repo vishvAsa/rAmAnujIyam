@@ -1,10 +1,9 @@
 +++
 title = "+०५ वळवेऴुलहिन् मुदलाय"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरे स्वार्त्त्य्-असहे **प्रदर्श्य**  
 सर्वेश्वरत्वादिकम् **आगते** ऽपि ।  
@@ -12,7 +11,7 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 **मत्वा** स्व-नैच्यात् **ददृशे** सु-शीलम् ॥ ५
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - उपजातिः
 </details>
@@ -23,6 +22,40 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 सर्वत्राप्य् अङ्घ्रि-**दानात्**, स-विध-शयनतः+++(=??)+++ स्व्-आङ्घ्रि-सक्तैक-रस्यात् ।  
 गोपाद्य्-आप्तेर्, अशेषेक्षण-विषयतया, भक्त-वस्तु-प्रसक्तेः  
 **श्लिष्यन्** नाश-व्यपोहात् तद्-अहित-शमनात् **प्राह** नाथं सुशीलम् ॥ (1-5) 16
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P147]] tiruvAimozhi 1.5 - vaLavezh
+
+क्षुद्र आह्वान आभिमुख्यात् (1.5.1) निज महिम तिरस्कारक अर्चा प्रियत्वात् (1.5.2)  
+सर्वत्र अपि अङ्घ्रि दानात् (1.5.3) सविध शयनतः (1.5.4) स्वाङ्घ्रि  
+सक्त ऐकरस्यात् (1.5.4)।  
+गोपाद्याप्तेः (1.5.6) अशेष ईक्षण विषयतया (1.5.7) भक्त वस्तु प्रसक्तेः (1.5.8)  
+श्लिष्यन्-नाश व्यपोहात् (1.5.9) तद् अहित शमनात् (1.5.10)  
+प्राह नाथं सुशीलम्॥ (1.5)  
+
+kshudra AhvAna AbhimukhyAt (1.5.1) nija mahima tiraskAraka arcA priyatvAt (1.5.2)
+
+sarvatra api a'nghri dAnAt (1.5.3) savidha Sayanatah (1.5.4) svA'nghri
+
+sakta aikarasyAt (1.5.5) ।  
+
+gopAdyApteh (1.5.6) aSesha IkshaNa vishayatayA (1.5.7)
+
+bhakta vastu prasakteh (1.5.8)
+
+Slishyan'nASa vyapohAt (1.5.9) tad ahita SamanAt (1.5.10)
+
+prAha nAtham su-Silam (1.5) ॥  
+
+The guNa of BhagavAn that is sung in this tiruvAimozhi is identified by svAmi DeSikan as sauSIlyam – BhagavAn's ability to be able move with even the [[P148]] lowliest of lowly beings without any differentiation (indicated by 'prAha nAtham su-Silam' at the end of the above Slokam). As in previous Slokam-s, svAmi DeSikan identifies the principal guNa sung in each of the ten pASuram-s of this tiruvAimozhi and shows that all of these lend support to PerumAL's guNam of sauSIlyam sung at the daSakam level.
+
+[[P166]] In summary, in the ten pASuram-s of tiruvAimozhi 1.5, AzhvAr sings different dimensions of BhagavAn's sauSIlya guNam (someone at a very high level moving with others at very low levels without distinction), and svAmi DeSikan captures the gist of the pASuram-s as follows: Even when people use insulting words by calling Him 'butter thief', still He comes down to their level and associates with them; Even though the ArAdhanam or worship offered by even the likes of brahmA to Him is far too inferior in quality compared to His level of Supreme Lordship over all, He still gladly accepts it He blessed everyone without distinction by giving them the association with His Feet and thus purified them in His Tri-vikrama incarnation He descends down from SrI vaikuNTham which is inaccessible to the gods and deva-s, and reclines in the Milky Ocean in order to be accessible to them when they get into trouble with the asura-s and need His protection He is extremely attached to those who are attached to His divine Feet He hides His Supremacy completely, and integrates Himself in the midst of His devotees – the cowherd families etc.
+
+He takes incarnations such that He is accessible to everyone who seeks Him He loves His devotees so much that He creates opportunities to move with them closely by even stealing their belongings and getting blamed – such as stealing their butter He removes all the difficulties of His devotees By being the In-dweller (antaryAmI) in everything and everyone, He is always concerned in the welfare and wellbeing of all, and removes the effects of bondage caused by the karma-s when one resorts to Him, and guides the devotee to parama padam.
+
+[[P167]] svAmi DeSikan concludes Slokam 16 of tAtparya ratnAvaLi, summarizing tirvAimozhi 1.5, by pointing out that AzhvAr sings BhagavAn's sauSIlya guNam in this tiruvAimozhi – prAha nAtham suSIlam, illustrated by different dimensions of His sauSilya guNam sung in each pASuram of this tiruvAimozhi. Note the choice of the word 'nAtham', followed by the word 'suSIlam' – that He is the Supreme Lord of all on the one hand, but He is also the epitome of sauSIlyam on the other.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -97,7 +130,7 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P505]]
 
@@ -167,5 +200,48 @@ In each of the preceding four decads, the Āḻvār has highlighted a particular
 [^sm_01_05_1]:  ‘sthanyaṃ tat viṣa sammiśraṃ rasyamāsīth jagad guro’.
 
 When, in response to the heart-rending, rather, heart-warming appeal of the Āḻvār, in the preceding decad, the Lord presented Himself before the Āḻvār, in all His grandeur, betokening the enormity of His grace unto the Āḻvār, one should have expected the latter to just jump in and get himself locked up in the Lord’s sweet embrace. But what did he do? The Āḻvār beheld, with bewildering amazement, the Lord, in His full splendour, in dire contrast to his own littleness, a very picture of oppressive contrast indeed, oppressive because he dared not defile and desecrate the Great One, taking undue advantage of His condescending love. And so, he attempted to run away from the Lord, a very strange behaviour for which the only possible explanation is that he just got drifted into such a mental complex at the mere thought of the Lord’s transcendent glory. Such alternating extremes of behaviour are, however, noticeable in Saint Yāmuṉa, Kūratṭāḻvāṉ and his illustrious son, Śrī Parāśara Bhaṭṭar also. As a matter of fact, the draw-backs in us serve as the foil against which the Lord’s ‘Sauśīlya’ (condescension) shines all the more.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+AzhwAr becomes distressed in separation from emperumAn and prays to him “Out of your unlimited compassion, you should forgive all my mistakes and mercifully accept service from me “. emperumAn too accepts AzhwAr’s prayers and comes to AzhwAr to be together with him. At that time AzhwAr observes emperumAn’s greatness and thinks “I am such a lowly person and he is so great – if I serve him, it will only bring disrepute to him – so instead of serving him, causing him disrepute and uplifting myself, it is better not to serve him and meet his end. So, let me move away from him”, gives up service to the lotus feet of the supreme lord and is scolding himself for not realising this earlier.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In fifth thiruvAimozhi (padhigam/decad) – After AzhwAr informs his state through gataka (AchArya/messenger) to emperumAn, emperumAn appears to the full satisfaction of AzhwAr as mentioned in thiruvAimozhi 1.4.11 “*aLaviyanRa Ezhulagaththavar perumAn kaNNan*” with both his swAmithvam (supremacy  as in *Ezhulagaththavar perumAn*) and sauseelyam (simplicity in *kaNNan*). AzhwAr desiring to sing about sarvEsvaran‘s niravadhika sauseelyam (infinite simplicity), meditates upon emperumAn’s sarvEsvarathvam (being supreme to everyone), sarva kAraNathvam (being the cause of everything), asEsha jana samslEshaththvam (being together with everyone), vibhUthidhvaya nirvAhakathvam (being the controller of spiritual and material realms), AsridhArththa pravruththi (engaging in activities for his devotees), svabhAva nAma yOgam which is bhOgyam (having most enjoyable names), bhOgyathA prakAsaka saulabhyam (his easy approachability which highlights his enjoyable nature), Asritha vishaya vyAmOham (being mad for his devotees), sarvAthma vathsalathvam (having motherly forbearance towards all AthmAs) and Asritha upakAra adhisayam (his greatly helping his devotees). Thinking that he is very lowly and that it will not be appropriate for him approach such great emperumAn, he tries to move away from him. emperumAn shows his simplicity and AzhwAr enjoys that quality of emperumAn and subsequently still tries to move away, emperumAn shows his “*hEyaprAthipatyam*” (being opposite/destroyer of defects) and “*Asritha vyAmOham*” (great love for his devotees). AzhwAr then becomes satisfied after realising emperumAn’s upakArakathvam (helping others) and pArippu (emperumAn’s desire) towards him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the first padhigam (decad), AzhwAr said that those who surrender to sarvEsvaran have no defects. In the second padhigam, he said that since such surrender is unto purushOththaman (supreme person), the result will surely be achieved. In the third padhigam, he said that since emperumAn descends for his devotees, it is fine to glorify him. In the fourth padhigam, he said that since that sulabhan (simple person) is also aparAdhasahan (one who forgives mistakes), surely result will be achieved. In this padhigam, he says that emperumAn is such a seelavAn (humble, easy to mix with everyone) that even those who move away highlighting their own lowliness, will also be convinced by emperumAn to be with him.
+
+Previously, AzhwAr sending messenger, due to suffering in separation, is out of love. Here trying to move away from emperumAn is out of wisdom.  After hearing AzhwAr’s message, emperumAn instantly arrived just as he came for the rescue of gajEndhrAzhwAn. At that time, AzhwAr observes emperumAn’s greatness and his own nature of being bound in material body currently. He starts thinking “this form of emperumAn is for the pleasure of nithyasUris et al – it would be inappropriate if I approach him. So, let me move away”. Would he survive if he moves away from emperumAn? No – he will surely meet his end. But those who seek out glories for their masters would not give importance to personal losses. When srI rAma and the dhEva dhUtha (heavenly messenger) were discussing – dhurvAsa rishi wanted to enter the private quarters immediately. lakshmaNa feared that if he stopped dhurvAsa, he may curse him and  that will cause pain in srI rAma’s heart. So, he decided to enter the room himself and accept the punishment (Previously the dhEva dhUtha had said anyone entering the room during their conversation would have to be given death punishment). Similarlly, when sIthA pirAtti was dropped off alone at the banks of gangA by lakshmaNa, she also says “I am holding on to my life only for the progeny of srI rAma that I am carrying”.
+
+AzhwAr thinks that if he tries to approach emperumAn, who is enjoyed by nithyasUris, it would cause embarrassment for emperumAn, just like throwing junk in a pond (which is useful for everyone) or mixing poison in nectar. Hence AzhwAr starts moving away from emperumAn. emperumAn, thinking “Oh! we cannot lose him”, asks AzhwAr “AzhwIr! Are you trying to leave me?” and AzhwAr replies “yes”. emperumAn says “You are leaving me thinking that your service would cause embarrassment to me. But if you leave like that, everyone will think that I am approachable by highly qualified persons only and no one will come to me. But if you. who consider lowly about yourself, approach me, then everyone will think that all can approach me. Thus your leaving me will cause real embarrassment for me. It has been established that no one is disqualified to approach me. I have touched everyone irrespective of his qualities by touching everyone’s head with my lotus feet while measuring the worlds”.  At that time, AzhwAr, instead of approaching emperumAn, thinks that if emperumAn gets more glorification due to his approach, that also is not correct \[since that may mean that he did not have such glorification before\] and thus tries to leave. emperumAn then says “While you don’t want me to get more glories by your approach, would you not want me to sustain myself which can only happen by your being together with me?” He says “Your association with me is like my having butter in AyppAdi (gOkulam) – that is my sustenance. If you leave me, that is like someone taking butter away from me in gOkulam – if you leave me, you will also go to the same place (hell) like those who took butter away from me in gOkulam. My sustenance will become impossible in your absence”. AzhwAr says that emperumAn convinced him at the end, to engage with him, just as emperumAn said with respect to vibhIshaNAzhwAn in srI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna samprAptham…*” (Even if one approaches me with a friendly mood \[without any deep love\], I will never fail him) – even if the other person is filled with defects, If I fail him, my existence will be questioned and just as emperumAn convinced arjuna (who did not want to fight with his relatives) to say “*kaishyE vachanam thava*” (bhagavath gIthA 18.73 – I will follow your orders \[and fight right now\]),
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

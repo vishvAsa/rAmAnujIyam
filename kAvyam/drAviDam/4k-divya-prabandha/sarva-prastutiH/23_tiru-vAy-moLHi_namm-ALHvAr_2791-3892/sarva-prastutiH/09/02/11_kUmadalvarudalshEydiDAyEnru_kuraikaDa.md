@@ -1,7 +1,6 @@
 +++
 title = "११ कूमदल्वरुदल्शॆय्दिडायॆन्रु कुरैकडल्कडैन्दवन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९४ - ११</summary>
 
 कूमदल्वरुदल्शॆय्दिडायॆन्रु कुरैकडल्कडैन्दवन्तन्नै  
@@ -14,7 +13,7 @@ title = "११ कूमदल्वरुदल्शॆय्दिडाय�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आह्वानम् आगमनं वा [[कुर्विति|कुर्व् इति]] घोषन्तं समुद्रं मथितवन्तम्, आहत्य [[सम्यक्प्रविष्टस्य|सम्यक्-प्रविष्टस्य]] [[विस्मयनीयजलताम्रपर्णीकवलुतिदेशस्य|विस्मयनीय-जल-ताम्रपर्णी-कवलित-देशस्य]] [[शठको- पस्य|शठकोपस्य]] । जिह्वायां प्रवृत्तानां गाथानां [[सहस्र एतच्चकं|सहस्रे एतद्]] दशकम् अभ्यस्यन्तः, विच्छेदमन्तरा [[लोकाँस्त्रीन्|लोकांस् त्रीन्]] [[मितवतश्चरणयुगलं|मितवतश् चरण-युगलं]] [[मनस्यभ्यस्येयुः|मनस्य् अभ्यस्येयुः]] । ॥ ११ ॥
 </details>
@@ -37,7 +36,7 @@ of his two feet that measured the three worlds.
 कडॆयलसाध्यवाद क्षीरसागरवन्नु अलॆगळिन्दकूडि, गट्टियागि शब्दमाडुत्तिरुव आ पाल्गड लन्नु कडॆदववनन्ने अत्यन्त श्रेष्ठनाद प्राप्यवस्तु (हॊन्दबेकाद वस्तु) ऎन्दॆणिसि, “बारय्य” ऎन्दु करॆयदॆये, “हीगॆमाडु, हागॆमाडु” ऎन्दु बेरावउपायवन्नू हुडुकदॆये करॆय दॆये, तनगॆ दॊरकिदवनू आद, स्वामियन्नु अद्भुतवाद जलराशियन्नु हॊन्दिरुव ताम्रपर्णी नदिय तीरदल्लिरुव तिरुवऴुदि ऎम्ब नाडिनल्लिरुव शटगोपनु तन्न नालिगॆयिन्द स्तुतिसि हाडिद साविरपद्यगळल्लि ई हत्तु पद्यगळन्नु चॆन्नागि अरितु हाडुववरु आश्रितरिगॆ सुलभनागि मूरु लोकगळन्नू तन्न पादगळिन्द अळॆदवनू आद त्रिविक्रमन पादयुग्मगळन्नु तम्ममनदल्ले नॆनॆ दु पूजिसुवरु. आनन्दवन्नु अनुभविसुवरु. इदु ई हत्तुपद्यगळ फलश्रुति \-०००-.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 लक्ष्मी-सम्बन्ध-भूम्ना मित-धरणि-तया पद्म-नेत्रत्व-योगात्
@@ -103,13 +102,13 @@ Who once did all the three worlds span.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः, [[निरन्तरमनुभवयुरित्याह|निरन्तरम् अनुभवेयुर् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 आह्वानम् इत्यादि — घोषन्तं समुद्रं मथितवन्तम् - आह्वानम् आगमनं वा[^2_11_1] [[कुविति|कुरु इति]] किलायम् वदति । मर्यादा-भङ्गो वा, मर्यादा वा स्यात्, द्रष्टव्यम् इत्य्-एतावद् एवापेक्षितम् । घोषन्तम् इत्यादि - एतद्-अपेक्षा-शून्यानाम् अपि देहे पीडा यथा स्यात्-तथा समुद्रं मथित्वाऽमृतं ददतं खल््व् अयम् अपेक्षितवान् । आहत्य सम्यक्-प्रविष्टस्य - - एतत्-स्वभावानुसन्धानेन प्रीतस् सन् धरण्यां पादं निदधे । विस्मयनीयेत्यादि - विस्मयनीय-जल-विशिष्ट-श्री-ताम्रपर्णी-विशिष्टस्य श्री-वलुतिवल-देशस्य निर्वाहकस्य सूरेः । जिह्वायां प्रवृत्तानां गाथानाम् - मनस्-सहकारेण विनोक्तम् । विच्छेदम् अन्तरेत्यादि - आश्रित-सुलभस्य चरणयोर्-निरन्तर-हृदयेनानुसन्धानं प्राप्नुयुः । एतावत्-पर्यन्तम्, अयं च '[[एतल्लभेय' मित्यपेक्षया|'एतल्-लभेयम्' इत्य्-अपेक्षया]], 'श्री-नयनाभ्यां सुशीतलम् अवलोकय, श्री-चरणौ शिरसि निधेहि, ते उपविष्टस्य अवस्थितिं पश्येयम्, देवीनां भवतश्-च स्थितिं पश्येयम्, संचार-प्रकारं पश्येयम्, स्मित-स्थितिं पश्येयम्' इत्य्-आशां कृतवतोऽस्य तदानीम् एव अलाभेन, '[[एतल्लभेय 'मिति|'एतल्-लभेयम्' इति]] मनोरथ एव फलतया भातः; एतद्-अभ्यासवताम् अप्य्-अयम् मनोरथो निरन्तरम् आ-समाप्ति वर्तेतेत्याह । 'यदि नाशं न विन्देत तावतास्मि कृती सदा' (जितन्ते १.१२) इत्य्-उक्त-प्रकारेण ॥ ११ ॥
 
@@ -117,7 +116,7 @@ Who once did all the three worlds span.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 बन्धुत्वतस्स्वमनुकम्पितवन्तमादावासन्नधाम्नि भुजगाधिपतौ शयानम् । स्वापेक्षितम्मुनिरयाचत तं द्वितीये तस्यैकरूपशयनेऽपि च दुःखितोऽभूत् ॥ ८२ ॥
@@ -131,7 +130,7 @@ Who once did all the three worlds span.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अध्ययन करने में समर्थ जन, भगवान् का निरन्तर अनु- भव प्राप्त करेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -204,5 +203,92 @@ Who once did all the three worlds span.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, who exerted Himself a lot to meet the aspiration of the self-centred Devas and got them ambrosia from the depths of the Milk-ocean, will certainly fulfil the wishes of the selfless devotees like the Āḻvār. The chanters of this decad will also be capacitated to enshrine the Lord’s pair of feet in their hearts and meditate on them, without intermission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will perpetually enjoy emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(for dhEvas who are prayOjanAntharaparas (seek benefits other than kainkaryam))  
+kurai – having great noise  
+kadal – ocean  
+kadaindhavan thannai – savrvESvara who churned  
+kUvudhal – inviting me there  
+varudhal – coming (to where I am)  
+seydhidAy – do it  
+enRu – desired in this manner  
+mEvi – acquiring his acceptance
+
+(due to that)  
+nangu – well  
+amarndha – one who sustained  
+viyan – abundant  
+punal – having water  
+porunal – having divine porunal (thAmirabharaNi) river  
+vazhudhinAdan – leader of thiruvazhudhinAdu (AzhwArthirunagari and surroundings)  
+satakOpan – AzhwAr‘s  
+nA iyal – activity of the tongue  
+pAdal AyiraththuLLum – in thousand pAsurams  
+Or – distinguished  
+ivaiyum paththum – this decad also  
+vallArgaL – experts  
+mUnRu ulagam – three worlds  
+aLandhAn – sarvESvaran, who measured  
+adi – divine feet  
+iNai – both  
+Ovudhal – ending  
+inRi – without  
+uLLaththu – in heart  
+OrvAr – will get to enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr said to sarvESvara who churned the very noisy ocean “invite me there or come here”, desired to acquire his acceptance and sustained himself; he is the leader of thiruvazhudhinAdu (AzhwArthirunagari and surroundings) which has divine porunal/thAmirabharaNi river with abundance of water; those who are experts in this decad among the thousand pAsurams which are the result of the activity of such AzhwAr’s tongue, will get to endlessly enjoy in their heart, both the divine feet of sarvESvara who measured the three worlds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvudhal …* – AzhwAr said “*kurai kadal kadaindhavan thannai kUvudhal varudhal seydhidAy*” (the one who churned the noisy ocean should invite me there or arrive here). Either in proper manner or in improper manner, the end result is to see him only.
+- *kurai kadal …* – He desired for emperumAn who undertook the trouble himself to churn the ocean and give the nectar to those who did not have such desire.
+- *mEvi nangu amarndha* – Due to thinking about such nature of emperumAn, AzhwAr remained firmly.
+- *viyan …* – AzhwAr, the leader of thirvazhudhinAdu which has thirupporunal with amazing water.
+- *nA iyal pAdal* – AzhwAr spoke \[spontaneously\] without the help of his mind.
+- *Ovudhal …* – One who got to perpetually enjoy the divine feet of the one who is easily approachable by his devotees. All along, as AzhwAr was saying to emperumAn “You should mercifully glance with your divine eyes, you should mercifully place your divine feet on my head; I should see the merciful sitting posture of your highness; I should see the togetherness of your consorts and your highness; I should see you walk around; I should see your gentle smile” and desiring for them without getting those desires fulfilled, it appears that, this longing desire is the goal; even for those who recited this decad, this longing desire will continue all along – says AzhwAr as said in jithanthE sthOthram “*yadhinASam navindhEtha thAvadhAsmi kruthIsadhA*” (I will remain satisfied forever, if my heart which is placed on you remains the same forever).
+</details>
 </details>
 </details>

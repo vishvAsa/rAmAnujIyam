@@ -1,7 +1,6 @@
 +++
 title = "०७ शॆव्वायुन्दि वॆण्पल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३५ - ०७</summary>
 
 शॆव्वायुन्दि वॆण्पल् शुडर्क्कुळैतन्नोडु  
@@ -14,7 +13,7 @@ title = "०७ शॆव्वायुन्दि वॆण्पल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 रक्ताधर-नाभि-धवल-रदनं तेजस्वत्-कुण्डले तैः सह सर्वदेश-कान्तिश् च मिथो ऽहमहमिकया व्याप्नुवत्सु ।  
 शोणाधर-स्मितेन मम हृदय आसीनस्य, तद्-देशं विना ऽहं न जानाम्य् अन्यां कृपाम् ॥ ७ ॥
@@ -33,7 +32,7 @@ I know no grace except the grace of the smile of his mouth.
 मॊदलु, तन्न सौन्दर्यवन्नु तोरिसि, नन्नन्नु वशपडिसिकॊळ्ललु स्वामि बन्द, ईग नन्नॊ डनॆ सेरिद सन्तोषदल्लि, ऒन्दु हॊसकान्ति अवन कॆन्दावरॆयन्थ मुखदल्लि हॊम्मुत्तिद्दु, कॆम्पु हवळदन्थ तुटिगळल्लू, नाभियल्लू, मुत्तुगळन्नु जोडिसिदन्था बिळिय हल्लुगळल्लू मकर कुण्ड लगळन्नु धरिसिद किविगळल्लू, इन्नू इतर अवयवगळल्लू ऎद्दुकाणुत्तिदॆ. आ कान्तियु नन्न मुन्दॆ बन्दु नन्नन्नु वशपडिसिकॊळ्ळुवन्तॆ ऎल्लाअवयवगळू नामुन्दु, तामुन्दु ऎन्दु काणिसिकॊळ्ळु त्तिवॆ. आदरॆ ऎल्लक्किन्त मुख्यवागि, कॆम्पाद तुटिगळ मेलॆ मूडिरुव अवन मन्दहासम अवन आ रूपवू नन्नमनस्सिनल्लि स्थिरवागि मूडिद्दु इदक्किन्तबेरॆ कृपॆयॊन्दु उण्टॆन्दु नानु भाविसिल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[नाभ्यारक्ताधर|नाभ्य्-आरक्ताधर]]-रुचि-लसत्-कुण्डल-स्वच्छ-दन्तैः
 साकं चान्यावयवम् अभितस् तेजसो ऽग्रे वरीतुम् ।
@@ -81,20 +80,20 @@ In my heart with beaming smile which on His red lips plays.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्मिन् स्वेन सह संश्लेषेण हृष्टे, तं स्वफलम् इत्य् अनुसन्धाय हसति श्रीमद्-अधरम् अनुभूय प्रीतो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 रक्ताधर् इत्य् आदि - रक्तः श्रीमद्-अधरः, श्रीनाभिः (अमलनादिपिरान् ३), शुक्ला दन्ताः कान्तिमती श्रीमकर-कुण्डले, एतैः सह । सर्वदेश-कान्तिश् च - अन्यत्र सर्वत्र वर्तमानं तेजश् च । देश-शब्देनावयवान्तराण्य् उच्यन्ते । मिथो ऽहमहमिकया व्याप्नुवत्सु - परस्परम् "अहमहम्" इति प्रथमं निर्गत्य सर्वतो व्याप्नुवत्सु । अहमहमिकया मां पर्यावृण्वत्स्व् इति वा । शोणाधर-स्मितेन मम हृदय आसीनस्य - "अवाक्य् अनादरः" (छां॰ ३.१४) इत्य् उच्यमानं तत्त्वं किल, इमं प्राप्य "इदं स्वफलम्" इति यथा ज्ञायेत तथा स्मितम् अकरोत् । पुष्पस्य विकास-समये सर्वत्राविशेषेणैका छविर् यथा जायते, तथा [[दिव्यावयववेषु|दिव्यावयवेषु]] सर्वत्रैका विकृतिर् यथोत्पद्येत तथा स्मितम् अकरोत् । तद्-देशं विना - तदवयवं विना । स्मितं कुर्वतः [[सतोऽवस्थिति|सतो ऽवस्थितिं]] विना । "कान्त-स्मिते" (रा॰ सु ६३.१२) इति स्वरूपम् उक्त्वा, "जातहासे" (रा॰ सु ६३.१२) इत्य् उक्तं किल तदानीन्तन-हर्षेण संजाताया विकृतेर् भानार्थम् । [[P306]] अन्यां विद्यमानां कृपाम् अहं न जानामि । इदम् एवालम्, अन्यत् किम् अपि नापेक्षितम् इत्य् अर्थः ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभु, सूरि के साथ संश्लेष कर हर्षित हो उसे अपना लाभ मानकर हँसने लगे; तब आल्वार उस हास्ययुक्त अधर का अनुभव, इस गाथा से कर रहे हैं ।
 
@@ -158,5 +157,86 @@ In my heart with beaming smile which on His red lips plays.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Although the Lord’s limbs vie with each other in casting their fascinating spell on the Āḻvār in whose heart the Lord is now lodged, His bewitching smiles, revealing His great delight in mingling with the Āḻvār, are said to attract him most. Consequently, his mind is solely fixed on these ravishing smiles and the Lord’s unique grace. Like unto the flower in fresh bloom, the Lord’s radiant smile illumines His entire Form, limb by limb.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr becomes very pleased on enjoying the beautiful smile of emperumAn which occurred after emperumAn‘s union with AzhwAr.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sem – reddish  
+vAy – mouth  
+(sem) undhi – reddish divine navel  
+veN – whitish  
+pal – divine teeth  
+sudar – having radiance  
+kuzhai thammOdum – divine ear rings, along with these  
+evvAy – all limbs  
+sudarum – radiance  
+thammil – with each other  
+mun – competing  
+vaLayk koLLa – surrounded
+
+(revealing his internal pleasure)  
+sem – reddish  
+vAy – divine lips’  
+muRuvalOdu – with the smile  
+enadhu – my  
+uLLaththu – in my heart  
+irundha – present  
+a – that  
+vAy – manner  
+anRi – other than that  
+maRRu – any other  
+aruL – form  
+yAn aRiyEn – I don’t think
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The radiance of every limb of emperumAn‘s such as reddish mouth, reddish divine navel, whitish divine teeth, radiant divine ear rings, competing with each other, surrounded me; I cannot think of any form other than the manner in which such emperumAn is present with the smile in his reddish divine lips.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sevvAy …* – Along with the reddish divine lips, divine navel, whitish divine teeth, radiant divine ear rings.
+- *evvAych chudarum* – The radiance of every other limb. vAy – place.
+- *thammil mun vaLAyk koLLa* – Each one of them highlighting itself, competing with each other, surrounded me saying “I, I”. Implies each one of them highlighting itself and surrounding me. Alternative explanation – each one of them competes with me and is surrounding me.
+- *sevvAy muRuvalOdu enadhu uLLaththirundha* – The entity who is explained in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), is similing here highlighting that attaining AzhwAr is for his benefit. As a flower blossoms, freshness will be seen all over the flower; similarly he smiled to have an impact in all of his limbs \[to become reddish\].
+- *avvAy anRi* – Other than this place. Other than this smiling form. In SrI rAmAyaNam AraNya kANdam 63.12, first the nature of sIthAp pirAtti is said as “*kAnthasmithA*” (one who has a gentle smile) and was then said as “*jAthahAsA*” (smiling) to differentiate the change in her state after becoming joyful at that time.  I don’t know about any other mercy of his. Implies, AzhwAr is satisfied with this and does not need anything else.
+</details>
 </details>
 </details>

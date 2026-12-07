@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎन्नॆञ्जत्तुळ्ळिरुन्दु इङ्गिरुन्दमिळ्नूलिवैमॊळिन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४१ - ०४</summary>
 
 ऎन्नॆञ्जत्तुळ्ळिरुन्दु इङ्गिरुन्दमिळ्नूलिवैमॊळिन्दु  
@@ -34,7 +33,7 @@ truly gives his grace to us.
 "नानो अनेक अवगुणगळिन्द मनस्सिनिन्दलू, अशुद्धनादवनु. हीगिरुव नन्नन्नू प्रीति सि, नन्नॊळगॆ हॊक्कु अदरल्लि नॆलॆयागि नि०तवनु. ई तमिळुशास्त्र ग्रन्थवाद (तिरुवाय् मॊऴि यन्नु) नन्नन्नु ऒन्दु उपकरणवागिट्टुकॊण्डु ईलोकदल्ले तानेरचिसिदनु. हिन्दॆ, द्वेषदिन्द लू, गर्वदिन्दलू, कठिणवाद मनस्सुळ्ळ हिरण्यकशिपुविन ऎदॆयन्नु बगॆदवनू, महाभारत युद्ध दल्लि राजरॆल्ल भयपट्टु ओडुवन्तॆ, पाण्डवरिगॆ सहायमाडि, तानु ऎत्तुमदिल्लवॆन्दु हेळिद्द सुद र्शन चक्रवन्नुऎत्ति शत्रुगळन्नु हॆदरिसि, पाण्डवरन्नु रक्षिसिदनु, ईग ऎल्लरू, ऎल्ला कालदल्लू तन्नन्नु काणुवन्तॆयू, आपत्कालदल्लि नमगॆल्ला सहायमाडुवन्तॆ, तिरुवायिपाडियल्लि नॆलॆसि द्दानॆ. भगवद्विषयदल्लि चॆन्नागि शास्त्राभ्यासमाडिद नन्न ऒळ्ळॆय मनस्से \! नन्न विषयदल्लि इष्टॊन्दु प्रीतियिरुव सर्वेश्वरनु नमगॆ वैकुण्ठवन्नु कूडदिरुवने? (नन्नन्नु केवल ऒन्दु उपकरणवागिट्टुकॊण्डु, तिरुवाय्मॊऴियॆम्ब ग्रन्थवन्नु रचिसिदवनू अवने) आगिद्दानॆ. इद क्किन्तदॊड्डउपकारबेके?"ऎन्नुत्तारॆआऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा मद्-धृदयान्तरे वितत-सच्-छास्त्रं त्व् इदं द्राविडं
 प्रावोचद् बलि-हृद्-धिरण्य-हृदयाच्छेदी स वाट्टार्-प्रभुः ।
@@ -183,5 +182,98 @@ A
 \(ii\) The Āḻvār’s mind, steeped, for ages, in sensual pleasures, was taken possession of. by the Lord, at the appropriate moment, and there He established Himself firmly lest He should be denied re-entry into the Āḻvārs mind, once He got out of it. Well, what was all this herculean effort for, on the part of the Lord? Here is the answer: It was from this vantage point that the Lord sang ‘Tiruvāymoḻi’, these songs, *par excellence*, chaste and elegant, syntactically perfect, setting the pace for future grammarians to emulate and enjoy. The authorship of ‘Tiruvāymoḻi’ is thus clearly ascribed to the Lord Himself.
 
 \(iii\) Lord Kṛṣṇa controlled and conducted the military strategy of the great war of Mahābhāratha, at every turn. Once, it so happened that the horses of the Pāṇḍava army were almost dying of thirst and there was no water near at hand. The Lord, who could divine the presence of water even in rocky soil, drew forth plentiful supply of water from the bosom of the earth and retrieved what seemed to be a forlorn situation beyond remedy. Naturally, the Lord’s presence on the battlefield, as a partisan of the Pāṇḍavas, ever ready to surmount difficulties of whatever magnitude, struck terror in the hearts of the kings ranged on the side of the Kauravas, and they sank down, with diffidence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. When asked “Will sarvESvaran’s commitment of fulfilling our desire as per our command, happen?” AzhwAr says “If one considers his ASritha pArathanthriyam (dependence on his devotees), nothing is impossible”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nal nenjE – Oh heart which has attachment for bhagavath vishayam!  
+vannenjaththu – hard-hearted (which not only lacks attachment, but also is filled with hatred)  
+iraNiyanai – hiraNya
+
+(as the spot of the disease will be dug and cured)  
+mArvu idandha – plucked the heart where his mind is present
+
+(for the protection of the devotees)  
+vAttARRAn – being present in thiruvAttARu  
+man – all the kings  
+anja – to fear  
+bAradhaththu – in mahAbhAratha battle  
+pANdavarkku A – for pANdavas  
+padai thottAn – having the partiality to take up arms (after vowing not to do so)  
+namperumAn – being our lord (by these acts)  
+en nenjaththu – attracting my heart (which was focussed elsewhere)  
+uL irundhu – remaining fixed inside  
+ingu – in this stay  
+irum – huge (to be greatly distinguished)  
+thamizh – in dhrAvida (thamizh) language  
+nUl – in the form of SAsthram  
+ivai – this thiruvAimozhi which is having imperceivable enjoyability  
+mozhindhu – mercifully speaking, as the propagator
+
+(not stopping with that)  
+namakku – for us  
+aruL – great favours  
+thAn seyvAnE – was eager to do.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart which has attachment for bhagavath vishayam! emperumAn who plucked the heart of the hard-hearted hiraNya where his mind is present, is present in thiruvAttARu; he is our lord who created fear in all the kings by showing his partiality to take up arms during the mahAbhAratha battle; such emperumAn, remaining fixed in staying inside my heart and attracting it, as the propagator, mercifully spoke this thiruvAimozhi which is having imperceivable enjoyability, which is in the form of a great SAsthram in thamizh language and was eager to do great favours for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.a
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en nenjaththu* – AzhwAr is upset with his heart saying “*ennenju*” (my heart) since it was engaged in worldly pleasures based on Sabdham (sound) etc in this samsAram (material realm) since time immemorial. But emperumAn is falling head-over-heels on AzhwAr’s heart since AzhwAr claimed ownership, ignoring the goodness and faults of the heart. AzhwAr tried to move out of his heart; emperumAn considered that \[his ownership\] as the reason and tried to enter it.
+- *uL* – Just as tired/thirsty person would push away the water from the top and immerse deeply into a river, emperumAn entered the heart.
+- *irundhu* – He \[emperumAn\] did not think that there is another abode \[paramapadham\] for him, and should go there. He remained in AzhwAr’s heart, like a tree.
+- *ingu* – He created new wealth here \[in samsAram\] which is not present there \[paramapadham\] \[That is, he revealed thiruvAimozhi through AzhwAr here\].
+- *irum thamizh* – The goodness of this prabandham is so vast that it is even beyond the capacity of paramapadham. It is said in thiruvAimozhi 10.6.11 “*kEttArAr*” (They will never satiate hearing thiruvAimozhi – would hear it repeatedly).
+- *nUl* – This prabandham remains a role model for poets of subsequent times. Though AzhwAr spoke this in sorrow, emperumAn made AzhwAr speak it with all necessary qualities.
+- *ivai* – Amidst saying “emperumAn did this”, AzhwAr himself enjoys thinking about thiruvAimozhi and says “ivai”.
+- *mozhindhu* – Even when one learns and recites poems of another author, he will have attachment and be possessive about the same; AzhwAr is not even claiming such ownership. He is not even valuing his own words in thiruvAimozhi 7.9.2 “*en mun sollum*” (emperumAn who is reciting pAsurams before me \[so that I can repeat them\]).
+- *vannenjaththu …* – thiruvAttARRAn (emperumAn in thiruvAttARu) who effortlessly plucked the hard heart of hiraNya whose strong heart is so angry on hearing about bhagavath vishayam. AzhwAr is implying that emperumAn who helped the son when the father became inimical, will certainly help AzhwAr too. He dug and plucked the spot \[heart\] where hiraNya’s pride was present.
+- *vAttARRAn* – One who is residing in thiruvAttARu to help the people of subsequent times. Just as he eliminated the sorrow of his \[hiraNya’s, prahlAdha’s\] heart, he is standing here to eliminate the sorrow in our hearts.
+- *man anja* – To have the great warriors who are known as athiratha and mahAratha \[different titles for powerful warriors\] succumb just like a fox will do while seeing a lion. To instill fear in all of the kings.
+- *pANdavarkkAy* – Being their servitor to be said as in periya thirumozhi 2.2.3 “*innAr thUdhan*” (their messenger).
+- *padai thottAn* – It is not that he took up arms \[chakra\] and then himself disarmed; he just abandoned his own vow \[of not using the arms\]; he just did not use them. \[How did you take up arms? Did you not vow not to take up arms?\] He is known as sathya sankalpa (one with unfailing vow) only in the cases other than for his devotees; he gave up arms since arjuna prayed “It will cause disrepute to me that you launched arms, Why don’t you give up?” \[periyAzhwAr thirumozhi 4.2.7 is explained here\] *mannar maRuga …* – When arjuna’s horses became tired, since krishNa knows where to find water in the ground, he spotted it, shot vAruNAsthram on the ground to bring out the water, fed water to horses, caressed them, got them back on their feet and got them ready. All the kings saw this and became fearful thinking “How can we win over arjuna when krishNa is so partial towards arjuna?” *mun angu ninRu mOzhai ezhuviththa* – He got the water to bubble, to be seen by everyone. As the heart meditated upon his ASritha pArathanthriyam, the heart became favourable.
+- *nannenjE …* – You are there to say no; he is there to say yes; his krupai (mercy) is there to instigate him \[towards us\].
+- *namperumAn* – He who is our lord, will shower his mercy certainly; he will certainly bestow the result as said in “*viNNulagam tharuvAnAy viraginRAn*“; this is certain. You are there to agree; he is there to make us agree; the relationship is present to act according to the agreement; is there any shortcoming for our result now?
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०१ वैहल् पूङ्गऴि"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 न्यस्त-पुस्तक-हस्तं तन् निस्तुलं हय-मस्तकम् ।
 स्वस्ति-कृत् स्वस्-स्तुतं चेतो-वास्तु वस्तु सदास्तु नः ॥
@@ -30,7 +29,7 @@ title = "+०१ वैहल् पूङ्गऴि"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 पूर्वमनुष्ठिततप आरभ्य चतुर्वारं शरणागतिप्रयोगे कृते ऽपि स्वापेक्षितं न लब्धवान् । फलाव्यभिचारिण्यविलम्ब्यफलप्रद उपाये स्वीक्रियमाणे ऽपि कुतो ऽपेक्षितालाभः ? इति चेत्, सुरेहितस्येव जगतो हितस्यापि निर्वाहकत्वादीश्वरबुद्धया पूर्तिर्न जाता । प्रत्यभिमतदिव्यदेशं प्रविश्य [[स्खलन पर्याटत्|स्खलन् पर्यटन्]], तत्र स्वेच्छाप्रकारेण विनियोगं नालभत, यथेच्छं विनियोगाऽवतारे[^1_0_2] प्रविवेश, तस्य कालान्तरीयत्वान्न लब्धवान्; तदेव शैथिल्य-निदानं जातम् । अथ नित्य-सन्निधिमत्, मुख-परिचय-न्यूनता-रहितम्, शक्ति-वैकल्य-शून्यमिदं स्थलम् एव[^1_0_3] वाऽलम् इति न्यवर्तत[^1_0_4] । तच्चानुसन्धानं पादयोर्गमनाशक्त्यापादकं [[सहिद्धमकरोत्|संसिद्धम् अकरोत्]], पादगतिमतां पादयोर् निपत्य दूत-प्रेषणं करोति । स्वयं प्राग् अनुसंहितो ऽवतारो [[दूर्तर्गत्वा|दूतैर् गत्वा]] ज्ञापयितुम् अशक्यः स्थितः; 'अथ ज्ञापयितुं योग्यतया सन्निहितश्चेत् तिरुवण्वण्डूरि-दिव्यदेशे ज्ञापयामः' इति तत्र दूतं प्रेषयति । अस्योत्पन्ना ज्ञान-कर्मानुगृहीता भक्तिर्न भवति, एकस्य प्रसादेन हेतुनाऽऽगता किल । स्व-शिरसि च किञ्चिद् अस्ति[^1_0_5] ' तस्य समापनम् आवश्यकम्' इति स्थितौ विलम्बक्षमता स्यात्, तथा वक्तुं योग्यं किमपि नास्ति । अनेन परिगृहीतं साधनं ६  
 
@@ -59,7 +58,7 @@ title = "+०१ वैहल् पूङ्गऴि"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 सहस्रगीति के छठे शतक के प्रथम दशक में श्रीशठकोपसूरि, एक विरहिणी नायिका की दशा को प्राप्त कर, केरल प्रान्त के अन्तर्गत 'तिरुवण्वण्डूर' नामक दिव्यदेश में विराजमान भगवान् के पास कतिपय पक्षियों को दूत बनाकर अपना सन्देश भेज रहे हैं । विगत ७ से १० तक चार दशकों में आल्वार ने चार बार भगवत्शरणागति की, फिर भी उनके अभीष्ट फल की सिद्धि नहीं हुई। अचूक अविलम्बफलप्रद शरणागति रूप उपाय को स्वीकार करने पर भी, उन्हें अपेक्षित लाभ क्यों नहीं मिला ? यह प्रश्न उठता है । इसका समाधान यह है कि - सर्वेश्वर को श्रीसूरि के समान, जगत् का भी हित देखना है, जो ग्रन्थ के पूर्ण होने पर ही सम्भव है; पहले ही उन्हें उक्त फल मिल जाने पर यह अधूरा ही रह जाता ; अतः भगवान् की दृष्टि में उक्त उपाय अभी
 
@@ -75,5 +74,52 @@ title = "+०१ वैहल् पूङ्गऴि"
 We saw in the preceding centum from V-7 and onwards the Āḻvār seeking refuge in successive Pilgrim centres, at the feet of the Lord enshrined there. If the surrender at the feet of the Lord which should yield the result as a matter of course, did not meet with immediate response from the Lord, it was because He willed that the contemporary world as well as posterity should benefit through the Āḻvār’s scintillating hymns flowing from his sweet lips. It is indeed our great good fortune that the Āḻvār was not immediately lifted up to Heaven. In V-10, the Alvar prayed intensely for the acceleration of his union with the Lord and now he seeks out the Lord at Tiruvaṇvaṇṭūr, a pilgrim centre in Keralā, but is too feeble to reach that place. The next best he could do in such a forlorn state, was to acquaint the Lord with his critical condition through some one. The Āḻvār, once again, gets tran-formed as a Nāyakī and sends some birds and bees to convey her message to the Lord. The birds, with their pair of wings, typify the devout, endowed with *great knowledge* and *good conduct*, the efficient Preceptors, with a happy blending of these two essential requisites, for serving as an effective medium between Man and God.
 
 This technique of the Āḻvār sending messages to the Lord through birds, bees etc., has already been elaborated upon, vide preamble to 1-4. There are four decads, in the whole work, where such messages are sent, the other three being I-4, VI-8 and IX-7. Whereas the message in I-4 was sent to the Lord in His ‘Vyūha’ aspect at the Milky ocean, the seat of His creative activity, the present one is held to have been addressed to the Lord in His ‘Vibhava’ or Incarnate Forms. As the message is being sent to the Lord in His ‘Arca’ (Iconic) Form at Tiruvaṇvaṇṭūr, it might be questioned how the Āḻvār is stated to have sent emissaries to the Lord in His Incarnate Forms. The clue for this can be had from the tenth stanza of this decad, where the Āḻvār specifically mentions Śrī Rāma, stationed at that pilgrim centre. Further, the message in the last of the four decads, referred to above, namely, IX 7, is addressed to the Lord in His *Arca* (Iconic) Form and there is hardly any need for duplication in this regard. In 1-4, the Āḻvār invoked the Lord’s special trait of forgiveness, while, in this decad, the accent is on His pledge, the creed of extending protection to His devotees, seeking Him ardently, vide also aphorism 156 of ‘Ācārya Hṛdayaṃ’
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+A pirAtti who united and subsequently separated from emperumAn \[her sending messengers is highlighted in this decad\].
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first decad, AzhwAr, after having surrendered in 4 decads starting from thiruvAimozhi 5.7 “*nORRa nOnbu*” and still not having him arrive towards him, thinks “Though emperumAn is having auspicious qualities, being sarvagya (omniscient), sarvaSakthi (omnipotent) and sarvanirvAhakshama (able to manage everything), since the richness of thiruvaNvaNdUr is making him not think of me and since he does not know my state, he has not come; if I inform him of my state, he will come”; since AzhwAr \[in the mood of parAnguSa nAyaki\] does not find anyone in her entourage to go as a messenger to emperumAn, she goes towards the seashore to reduce her grief; she finds some birds there, shows great love towards them and sends them as messengers to thiruvaNvaNdUr.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In first decad – since reaching bhagavAn is done through an AchArya, AzhwAr highlights the following aspects:
+
+1.  emperumAn‘s natural lordship of manifesting his beautiful form having the combination of his hand and chakra (disc), and accepting our service 2.  his protection during dangers, due to such relationship 3.  his predominant form having both protection and enjoyability 4.  the great obedience of emperumAn towards his devotees, which makes him enjoyable 5.  his special completeness which came about due to his enjoyability and lordship 6.  his control over nithyasUris, which is an effect of his complete lordship 7.  his distinguished features which make him enjoyable 8.  his distinguished features which highlight his special predominance 9.  his great love towards his devotees which is the cause for his obedience towards them\\ 10. his ability to eliminate the enemies, out of his great love \[towards his devotees\]
+
+Meditating upon these aspects, AzhwAr determines that such sarvESvaran should be surrendered unto through gatakas (connectors \[AchAryas\]), AzhwAr explains how he expressed his state to emperumAn through the entities who have the qualities of such gataka, as a girl \[parAnguSa nAyaki\] would send a messenger to her beloved consort who is in separation from her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+Previously, AzhwAr performed surrender unto emperumAn in four decads starting with thiruvAimozhi 5.7 “*nORRa nOnbu*” but did not have his desire fulfilled. Though AzhwAr pursued this means \[i.e., SaraNAgathi\] which is unfailing and instantaneous in producing the result, why did he not have his desire fulfilled? This is because, as ISvara is equally responsible for the well being of both AzhwAr and this universe, from ISvara’s perspective, it is reasonable to delay AzhwAr’s result \[to reform the universe, emperumAn is using AzhwAr\].
+
+AzhwAr entered many dhivya dhESams where emperumAn willfully and joyfully descended and AzhwAr did not have his desire fulfilled. He then went upto avathArams (incarnations) where one can have close interactions with emperumAn, but since they are in different era, AzhwAr did not have his desire fulfilled there too; and that weakened AzhwAr further. Now, he retracted to dhivya dhESams thinking that there is eternal presence, familiarity and no lack of ability; as such thoughts immersed AzhwAr and stopped him from walking  further,  hence he falls at the feet of birds and sends them as messengers. The incarnation he meditated upon in previous decad was beyond the reach of messengers and hence he is sending his messengers to thiruvaNvaNdur where emperumAn is residing. The bhakthi AzhwAr acquired was not by his own efforts through gyAna yOgam, karma yOgam etc., but was acquired by the grace of emperumAn. Only those who have some personal abilities and who think “let me become complete on my own”, can be patient to attain the goal and such aspects cannot be attributed to AzhwAr. And the means AzhwAr pursued \[i.e., SaraNAgathi\] cannot tolerate any delay! There is significant difference between this upAyam (means) and other upAyams. One who pursued such upAyam will not be patient; that is why, out of great grief, he is sending a messenger to emperumAn to inform about his state. AzhwAr is not of the nature to think “After surrendering, we shall be patient until emperumAn bestows the result”. Now, AzhwAr is sending a messenger after the brahmAsthram \[the ultimate weapon of SaraNAgathi\] itself failed – it is not known if AzhwAr has acted in knowledge or plain desire; we cannot say AzhwAr is ignorant since he effortlessly sang pAsurams on emperumAn who was given up by Sruthi (vEdham) itself saying in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned unable to measure bhagavAn‘s qualities); but since he is falling at the feet of birds, we cannot say that he is knowledgeable. So what does this mean? AzhwAr‘s act is in desire which is an effect of \[real\] knowledge. The effect of true knowledge is said to be detachment towards aspects other than emperumAn. And the result of such knowledge is desire towards emperumAn. It is said in sthOthra rathnam 1 “*gyAna vairAgya rASayE*” (collection of knowledge and detachment). Now, when AzhwAr sets out to send a messenger, he is not seeking an aindhra vyAkaraNa paNditha (hanuman is well known for his expansive knowledge and communication abilities). Does this imply that AzhwAr is greater than pirAtti (SrI mahAlakshmi) herself? Yes – that can also be said. sIthAp pirAtti’s state was based on her experience with SrI rAma only. But AzhwAr has the greatness of seeking to enjoy both pirAtti and perumAL. Due to such emperumAn \[and pirAtti\] her anguish is also more than sIthAp pirAtti’s anguish. Since for parAnguSa nAyaki there is no restriction of responding to emperumAn‘s messenger only \[as in the case of sIthA\] due to rAvaNa’s control of lankA, parAnguSa nAyaki just sends whoever she sees as the messenger.
+
+Those in separation generally seek neydhal (seashore) region \[this is explained in thamizh literature\]; thiruvallavAzh, thiruvaNvaNdUr etc are coastal regions. Those who send messenger, will see certain qualities in their beloved consorts; those are – having the knowledge to recognize the anguish of the other person, having the compassion and care to reach out after knowing about the anguish,  and having the ability to reach out; for the one (emperumAn) who is sent messenger by parAnguSa nAyaki, there is no lacking in such qualities. For knowledge, he is capable of educating even great sages like vaSishta who taught him as said in SrI rAmAyaNam bAla kANdam 1.12 “*gyAna sampanna:*” (well endowed with knowledge); for compassion, he is said as in SrI rAmAyaNam ayOdhyA kANdam 21.6 “*ripUNAmapi vathsala:*” (one who is loving towards enemies too) and is as said in SrI rAmAyaNam kishkinthA kANdam 23.24 “*samjAthapAshpa:*” (with tears in eyes); for power/ability he is even praised by the enemies as said in SrI rAmAyaNam yudhdha kANdam 16.6 “*ranjanIyasyavikramamai:*” (one who pleases \[others\] with his valour). Now, a nAyaka (leader) is some one who is endowed with knowledge, completeness, discipline and conduct. The reason for the lack of arrival of emperumAn who is with such qualities is – due to the presence of many devotees in thiruvaNvaNdUr, he focussed on them and forgot about parAnguSa nAyaki; while engaged in protection he is as said in mAlathI mAdhava play “*asmithAnyabhAvam*” (forgets everything else); hence she thought if she informed him about her anguish, he will come. When informing to bhagavAn, there is no one who has greater grief than she. She cannot herself go and inform him, and her relatives are more anguished than herself; so, she needs some one who can reach upto him; she then notices the birds in her vicinity, thinks “they are capable of fulfilling my desire, just due to the relationship with her which came about due to residing in the same place”, falls at their feet and sends them \[to emperumAn\].
+
+Everytime while mercifully explaining this decad, nanjIyar mercifully tells “Though krishNa was with pANdavas for their sake and was being with them all along, they suffered anguish; AzhwAr too is going through same anguish; they suffered being bewildered that there are some righteous means \[instead of fully following emperumAn\], but AzhwAr does not even have such bewilderment and yet why should he suffer”. parAnguSa nAyaki’s state is as said by dhraupadhi in mahAbhAratham udhyOga parvam “*sAham kESagraham prApthA – thvayi jIvathya prabhO*” (Oh lord krishNa! Even while you were alive, I was dragged by my hair and with great anguish reached the assembly where pANdavas were present). It was great danger where she could not be protected by her husbands who are fake protectors and herself – she was told before as in mahAbhAratham udhyOga parvam “*mahathyApathi samprApthE smarthavyO bhagavAn hari:*” (when you are in great danger, remember lord hari). *bhagavAn* – Is he not complete \[bhagavAn means one who is complete in all auspicious qualities\]! parASara rishi thinks incomplete individuals cannot accomplish the tasks. *hari:* – she surrendered unto emperumAn who is naturally inclined towards eliminating the enemies of his devotees. While Sakthi is already part of the six qualities such as gyAna etc which are explained in the term “*bhagavAn*“, *hari:* (one who has Sakthi to eliminate the enemies of the devotees) is explicitly mentioned in this SlOkam to highlight that the Sakthi (power/ability) is natural for emperumAn unlike others who occassionally acquire such quality.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

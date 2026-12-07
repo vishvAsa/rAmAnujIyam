@@ -1,7 +1,6 @@
 +++
 title = "०३ नीयुम् पाङ्गल्लैकाण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६८ - ०३</summary>
 
 नीयुम्बाङ् गल्लैगाण् नॆञ्जमे। नीळिरवुम्,  
@@ -14,7 +13,7 @@ title = "०३ नीयुम् पाङ्गल्लैकाण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 त्वम् अप्य् अनुकूलं वर्तसे न मनो दीर्घा रात्रिश् च, उपरति-काल-शून्या कल्प-रूपा दीर्घाभूत् ।  
 दहत्-कठिन-चापो मत्-काकुत्स्थो नायाति, मरणोपायं न जानामि प्रबल-पापा अहं स्त्री-जन्मा ॥ ३ ॥
@@ -37,7 +36,7 @@ I do not even know how to die:”
 मनस्से, नीनू सह अनुकूलियल्ल कण्डॆया. दीर्घरात्रियु कॊनॆयागुव \(मुगियुव\) कालवन्निल्लदॆ, युगवागि \(कल्पवागि\), बॆळॆदिदॆ, अय्यो नाशमाडुव क्रूरवाद बिल्लिन नन्न काकुत्स्थानुबारनु. अय्यो, सङ्कटवन्नु मरॆयुव बगॆयन्नु अरियॆनु. हॆण्णागि हुट्टिये कडुपापियागिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वं चाभव्यतयासि खल्व् अयि ! मनः ! विश्रान्ति-कालं बिना
 दीर्घा रात्रिर् अनल्प-कल्प-कलया हन्ताति-दीर्घा ऽभवत् ।
@@ -102,13 +101,13 @@ The Nāyakī is in the same predicament as Sītā during her captivity in Laṅk
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 सकल-दुःख-निवर्तन-स्वभावः काकुत्स्थो नायाति परतन्त्रत्वात् मरणोपायम् अपि न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 स्वम् अपि अनुकूलं वर्तसे न मनः — गङ्गा-तीर-प्राप्ति-दिने बाल-स्वामिनम् अवलोक्य, "पुत्र ! त्वम् अपि पुरं प्रविश" इत्य् अवोचत् खलु, "वन-वासम् इमं विना पारयितुं शक्यः" इति भ्रान्त्या; तथैव अयम् अपि स्व-हृदयम् अवलोक्य, "त्वम् अपि न अनुकूलं वर्तसे" इत्य् आह । "मन एव मनुष्याणाम्" (वि॰ पु॰ ६.७.२८) इत्य् उक्त-प्रकारेण — मनो ऽवलम्ब्य किल सर्वं लब्धुं तिष्ठति; एवं सत्य् अपि, क्षोभे — न आह । दीर्घा रात्रिश्चेत्यादि — प्रथमं दीर्घा-रात्रिः, तद्-उपरि, अदृश्यावसान-समया वर्तते । अशक्य-दर्शनादिः, अशक्य-दर्शनावसान-सीमा वर्तते । अशक्य-दर्शनावसानम् अपि सादि[^275_2] वर्तते किल । इदं तथा न भवति । उपरि काल-शून्या — स्थित-स्थलात् पादोद्धरण-शून्या । कल्प-रूपा — "शात्तन्, कूत्तन्" इतीव किंचिद्-नामानः स्वयं जीवन-लाभानन्तरं लघु-नाम विहाय "शोलक्कोनार, तोण्डमानार्" इत्य् अभिषिक्त-नाम प्राप्य यथा वर्धेरन्, तथा रात्रिर् गता "कल्पः" इति नामवती जाता । दीर्घा ऽभूत् — तस्याप्य् एकम् अवसानम् अस्ति हि, तद् अपि नास्त्य् अस्याः । दहत्-कठिन-चाप इत्यादि — एकस्याः[^275_3][^275_3_alt] दीर्घ-रात्रिं परिहर्तुं व्यापृतं धनुर् यस्य सो ऽपि नायाति । प्रतिपक्षोपरि कुप्यत्[^275_4][^275_4_alt] शत्रून् स्वामिनि पश्यत्य् अपि[^275_5_c] स्वयम् अपश्यच् चापं यस्य । तस्य शार्ङ्गम्[^275_6_c] मद्-विषये नापश्यम् । मत्-काकुत्स्थः — स्वामिनी-विषये कृत उपकारः "स्व-विषये कृतः" इति जानाति । "दशरथस्य सुतं तं विना अन्य-शरणवान् नास्मि" (स॰ ३.६.८) इति मया शरणत्वेन निश्चितो ऽपि नायाति । कोपेनेत्य् आदि — स्वामिन्या विरोधिनो निरसनं तद्-अर्थं कृतम् इति न अनुसन्दधाति, किंतु स्वस्य क्रोधापनयनार्थम् इत्य् अनुसन्दधाति तादृशः । काकुत्स्थः — पूर्वम् "कृष्णो ऽपि नायाति" इत्य् उक्तम्; अभिषिक्त-क्षत्रिय-पुत्र-भिन्नाः स्वयं निवर्तन्ताम्, किरीटं धृत्वा रक्षतां कुले जातस्य आगमने कः प्रतिरोधः ? काकुत्स्थ-कुलोद्भवो ऽप्य् [[P276]] अनागत्य विरमति किल ।
 
@@ -129,7 +128,7 @@ The Nāyakī is in the same predicament as Sītā during her captivity in Laṅk
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — समस्त दुखों को दूर करने में अभ्यस्त भगवान् राम नहीं पधारे; परतन्त्र होने से मरने का उपाय भी मैं नहीं जानती; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -181,5 +180,85 @@ The Nāyakī is in the same predicament as Sītā during her captivity in Laṅk
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता। ऎलै नन्न मनस्से ! नीनू ननगॆ अनुकूलवागि इल्ल रात्रियू अति दीर्घवागि ऒन्दु कल्पदन्तॆ बॆळॆयुत्तिदॆ. नन्न कोडण्ण पाणियाद काकुत्सनू बन्दु रक्षिसुवुदिल्ल. महा पापवन्नु माडिरुव हॆण्णागिहुट्टि ईप्रकार नन्न आयुःपरिणामवन्नू तिळियदॆ भानॆयागिद्देनॆ ऎन्दु भाववु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki becomes sad thinking “kAkuthstha (SrI rAma) who is of the nature of eliminating all sorrows and uplifting, has not come; and I, being a dependent, do not know the means to finish myself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjamE – Oh heart!  
+niyum – you who are the main cause for all actions  
+pAngu allai – are not obedient;  
+nIL – already extending  
+iravum – night  
+Oyum pozhudhu – ending time  
+inRi – not having  
+UzhiyAy – like a kalpa (a day of brahmA)  
+nINdadhu – stretched;  
+kAyum – roasting the enemies of his devotees  
+kadu – cruel  
+silai – having SrI SArnga \[divine bow\]  
+en kAguththan – \[kAkuthstha\] SrI rAma, chakravarthi thirumangan (divine son of emperor dhaSaratha), who is born in the family heritage which gives great importance to helping others  
+vArAn – has not helped me like he helped sIthA, the divine daughter of king SrI janaka  
+val vinaiyEn – I who am having great sins (which stop even emperumAn from helping)  
+peN – woman (who does not even have the independence to kill herself)  
+piRandhu – having been born  
+mAyum vagai – ways to finish myself  
+aRiyEn – I don’t know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! you, the main cause for all actions, are not obedient; the already extending night is not having the ending time and is appearing to be stretched like a kalpa; SrI rAma, chakravarthi thirumangan who is having the cruel SrI SArnga \[bow\] which roasts the enemies of his devotees and who is born in the family heritage which gives great importance to helping others, has not helped me like he helped sIthA, the divine daughter of king SrI janaka; I who am having great sins, having been born as a woman, don’t know the ways to finish myself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *nIyum pAngallai kAN nenjamE* – SrI rAma, after reaching the other side of gangA, saw iLaiya perumAL (lakshmaNa) and told him “Son! you too go back to our capital (ayOdhyA)”, being bewildered that he can complete his vanavAsam (exile from the kingdom to the forest) without him; similarly, AzhwAr is saying to his divine heart “*nIyum pAngallai kAN*” (you too are not obedient towards me). As said in “*mana Eva …*” (mind (heart) is the cause for one’s bondage and liberation), he can attain everything only with the help of his heart. Still, out of sadness, AzhwAr is saying this.
+- *nIL iravu* … – Initially, it was just lengthy night; subsequently, it became endless. It appeared to be both without a beginning and endless. There are some cases where there would have been a beginning which ceased to exist (like creating a product from a raw material – the raw material existed before but is gone now), but yet is endless – this night is not like that \[there was no beginning to start with\].
+- *UzhiyAy* – Ordinary persons such as “*sAththan, kUththan*” (common names), when they acquire wealth, they will leave aside their common names and will live with special titles such as “*chOzhak kOnAr, thoNdamAnAr*” (respectable names); in the same way, the night acquired the name “kalpam”  (a day of brahmA).
+- *nINdadhAl* – Even for the kalpa, there is an end, but there is no end for this \[night\].
+- *kAyum kadum silai* … – Even the one who has the strength of the bow which eliminated the lengthy night of a woman (sIthAp pirAtti), has not come. One who is having the bow which roasts the enemies, which would show no mercy towards the enemies even if perumAL (SrI rAma) wants to show mercy. I have not seen his SAngam (bow, favouritism) towards me.
+- *en kAguththan* – parAnguSa nAyaki considers his help to sIthAp pirAtti as help to her own self. Even the one she considered as refuge as said in thiruvAimozhi 3.6.8 “*thayarathaRku magan thannai anRi maRRilEn thanjam*” (I will not have anyone other than the divine son of dhaSaratha as my refuge), has not come. thiruppAvai 12 “*sinaththinAl …*” (out of anger) – while eliminating the hurdles/enemies of pirAtti, instead of thinking that he is doing a favour to her, he considers him having his own anger subdued \[by killing the demons\].
+- *kAguththan* – Previously, she said “*kaNNanum vArAnAl*” (krishNa has not come); that son of king who was not crowned, did not come \[krishNa coming in the clan of yayAthi, where yayAthi refused to crown his son \[who is the ancestor of krishNa\] for not helping him\]; but I was not helped by even those who are born in the family of crowned kings who have protected others. Even the descendant of kakuthsthaa has not come \[kakuthstha is well known to have helped others\].
+- *vArAnAl* – The one who does not wait for enemies to come to him and rather would go to his enemies, has not come. SrI rAmAyaNam ayOdhyA kANdam 1.29 is explained here. *abhiyAthA* – He considers it his duty to go to the enemies’ place \[to defeat them\] instead of waiting for them to come. *praharthA cha* – While standing in the front row of the battle field, when asked “who will hit first?”, that will be his (SrI rAma’s). *sEnAnaya viSAradha:* – Even while he is not physically present, he is able to arrange the army perfectly, and win the battle easily.
+- *mAyum vagai aRiyEn* – After knowing that he has not come, the only way to attain joy is by finishing myself, but I do not know how to do it.
+- *val vinaiyEn* – I have committed such sin that, I cannot even attain death, if such death is considered joyful. How strange that, my sin is making me live instead of making me die! It is only my sin which is causing this unfavourable state for me that makes both living and dying difficult to attain.
+- *peN piRandhE* – Is it possible to dies as and when they desire, having been born in a dependent birth? I have committed great sin to be born in this female birth, where one is to live for others. It is said in mahAbhAratham “*pApAnAmAkarassthriya:*” (this female form is considered as embodiment of sins). SrI rAmAyaNam sundhara kANdam 36.30 is explained here. *nachAsya mAthA* – After sIthAp pirAtti saw thiruvadi (hanuman), out of praNaya rOsham (romantic anger) towards perumAL (SrI rAma), considering hanuman to be sent by him, she spoke to hanuman angrily; hanuman pacified her saying “only due to not knowing the location of your highness, SrI rAma did not come for your rescue. It is not due to lack of attachment towards you; you can only blame him if he delays coming to you even after knowing your location”; further hanuman said “it has been ten months since you separated from him, you too have survived until now, without finishing yourself”.  sIthA said “Oh! is that what you think? Now listen to me. For people, their attachment would be split among many entities such as mother, father, brother, relatives; but perumAL has all those attachment towards me; so he will do whatever it takes like building a bridge across the ocean etc and will come to me seeking for me like a thirsty person crying ‘water! water!’; when a thirsty person arrives in a water shelter with great difficulty and finds the water pots broken he will not survive; similarly, if he arrives here only to find me dead, he will not live either; so, I sustained myself for him. You can make this statement, only if you see me alive after meeting him”. *dhUtha* – previously, she addressed hanuman as “*vAnara*” (monkey) etc, and now her anger is turned towards hanuman \[dhUtha – SrI rAma‘s messenger\] and said “you are sent by SrI rAma \[so you too would have the same attitude\]”.
+- *val vinaiyEn peN piRandhE – mAyum vagai aRiyEn* – One can as and when they desire, if they are men like dhaSaratha, bhIshma et al; either gyAnavAn (very wise) \[like bhIshma\] or svathanthra (one who considers themselves to be independent) \[like dhaSaratha\] to die as and when they desire; would it be possible for ignorant persons who are born as women?
+</details>
 </details>
 </details>

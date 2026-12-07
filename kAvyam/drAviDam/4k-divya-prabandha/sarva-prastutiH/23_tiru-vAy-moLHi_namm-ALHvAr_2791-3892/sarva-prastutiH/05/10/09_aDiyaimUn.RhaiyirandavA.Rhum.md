@@ -1,7 +1,6 @@
 +++
 title = "०९ अडियैमून्ऱैयिरन्दवाऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४० - ०९</summary>
 
 अडियै मूऩ्ऱै यिरन्द वाऱुम् अङ्गेनिऩ्ऱाम्  
@@ -16,7 +15,7 @@ title = "०९ अडियैमून्ऱैयिरन्दवाऱु�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[पादां|पादानां]] त्रयाणां याच्ञा-प्रकारस् तत्र स्थित्वा ऽगाध-समुद्रं भूमिम् आकाशं च कृत्स्नं द्वाभ्यां पादाभ्यां पारयतो मुख्यं च । कथनवेलायां > तच्छ्रवण-वेलायां सर्वदा मन्-मनस् त्वद्-अर्थम् एव द्रवीभूय शिथिलीभवति, क्रूर प्रबल-पापो ऽहं त्वां कदा वा संगमिष्यामि ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ I have done bad karma—when can I reach you?
 मूरु हॆज्जॆय नॆलवन्नु याचिसि, आगले, \(अल्ले\) निन्तु, आळवाद कडलन्नू भूमियन्नू \(इडिय भूमण्डलवन्नू\), मेलण लोकगळन्नू, पूर्तियागि, निन्न ऎरडु हॆज्जॆगळिन्दले अळॆदु आक्रमिसिबिट्टु, मुख्यवादद्दन्नु हेळुवष्टु कालवू, आ अद्भुतप्रसङ्गवन्नु केळुवागलॆल्ला नन्न मनस्सु निन्न विषयवागिये, करगि उत्साहगॊळ्ळुतदॆ. अत्यन्त पापियाद नानु निन्नन्नु कूडिकॊळ्ळुवुदु अदॆन्दिगो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[याश्चा|याच्ञा]]-रीतिस् त्रि-पद्याः स्थित इह महतागाध-[[वाघि|वार्धि]]-क्षिति-खं
 व्याप्तः पाद-द्वयेनाप्य् अखिलम् अपि वशी-कृत्य [[भातन्नुदाक्ष|??]] (कार्यातिदक्ष) ! ।
@@ -98,13 +97,13 @@ That I am, when will ḷ on You meditate, calm and steady?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 त्रैविक्रमापदानानुसन्धानेन शिथिलीभूतो ऽहं त्वां धृतिं प्राप्यानुभविष्यामि कदा इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 पादानां त्रयाणां याच्ञा-प्रकारः — अस्यापेक्षा-शक्त्य्-अभाव-दशायाम् [[एतद्धित- चिताकरणमात्रमेव|एतद्-हित-चिन्ताकरण-मात्रम् एव]] किम्? अस्मिञ् जाते ऽपि लघु महद् यथा न बाधेत तथा रक्षति स एवेत्य् उच्यते।
 
@@ -123,7 +122,7 @@ That I am, when will ḷ on You meditate, calm and steady?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवन् ! आप के त्रिविक्रमावतार के वृत्तान्त का अनुसन्धान कर शिथिल होने वाला मैं, धैर्यपूर्वक आप का अनुभव कब प्राप्त करूंगा ? यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -185,5 +184,94 @@ That I am, when will ḷ on You meditate, calm and steady?
 केळुम् तोम्-केळुवागलॆल्ला, ऎ९ नॆ र्नि तनक्के निन्न सौशील्यातिशयक्कॆ, करैनु - द्रवीभूतवागि, उकुम्- प्रविसुत्तिदॆ वल्- प्रबलवाद, कॊडिय - क्रूरवाद, विनैर्ये महा पापवुळ्ळ नानु, उन्नै-निन्नन्नु, ऎनुकॊल् यावागलो, कूडुवदु-सेरुवुदु ?
 
 ता॥ मूरु हॆज्जॆ भूमियन्नु नीनु याचिसिद प्रकारवू, अल्लि निन्ते समुद्रगळन्नू भूमियन्नू आकाशवन्नू समग्रवागि निन्न ऎरडु पादगळिन्द आक्रमिसि निन्न मनोरधसिद्धियं पडॆद प्राधान्यवू इवुगळन्नॆल्ला केळुव समयदल्लॆल्ला नन्न मनस्सु निन्न सौशील्यादि गुणक्कॆ वशवागि द्रवीभूतवागि स्रविसुत्तिदॆ. इन्तह प्रबलवाद महा पापवुळ्ळ नानु निन्नन्नु सेरि अनुभविसुवुदु यावागलो ? (ऎन्दु चिन्नाकान्यरागुत्तारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “I have become very weak thinking about your incarnation of thrivikrama. When will I sustain myself and enjoy you?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Instead of asking for the three worlds)  
+mUnRu – three  
+adiyai – feet  
+irandha – humbly requested so that he \[mahAbali\] cannot refuse  
+ARum – way  
+angu – in that yagyavAtam (the place of fire sacrifice) where he agreed and promised on water  
+ninRE – standing  
+Azh – deep  
+kadalum – oceans  
+maNNum – the earth which has seven islands  
+viNNum – the sky going up to brahma lOkam (the abode of brahmA)  
+IradiyAl – with two feet  
+mudiya – to cover  
+mudiththuk koNda – fulfilled his desire  
+mukkiyamum – predominance  
+avai – those  
+nodiyum – to say  
+ARu – way  
+kEtkum thORum – every time I hear  
+en – my  
+nenjam – heart  
+nin thanakkE – Being avAptha samastha kAma (one how is having no unfulfilled desires), you became a seeker for the sake of your devotee – your qualities such as simplicity  
+karaindhu – melt  
+ugum – flowing away;  
+val – too strong to be atoned  
+kodiya – which cannot be wished away other than by experiencing  
+vinaiyEn – me who am having sin in the form of love (to not become broken), to steady myself and enjoy you  
+unnai – you  
+enRu kol – when  
+kUduvadhu – will I reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The way emperumAn humbly requested three feet \[of land\] so that he \[mahAbali\] cannot refuse; his predominance of standing right in that yagyavAtam and fulfilling his desire by covering with two feet the deep oceans, the earth which has seven islands and the sky going up to brahma lOkam; every time I hear anyone telling those aspects, my heart is melting and flowing away towards the qualities such as simplicity of yours, who are avAptha samastha kAma yet became a seeker for the sake of your devotee. When will I, who am having very strong unatonable sin in the form of love (to not become broken), reach you to steady myself and enjoy you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyai mUnRai irandha ARum* – Though these (worldly entities) do not pray for your mercy, not only you show your care towards them, you also ensure that the strong do not trouble the weak.
+- *adiyai mUnRai irandha ARum* – Instead of directly attacking mahAbali, emperumAn prayed for three feet. Had emperumAn only prayed for two feet, he could not have imprisoned mahAbali \[The third step was placed on the head of mahAbali to imprison him\].
+- *angE ninRu* – If he stepped away from the hermitage where the fire sacrifice was happening, some one could blame him “he cheated” \[hence, he scaled the worlds from right there\].
+- *Azh kadal …* – emperumAn started taking the first step to melt AzhwAr‘s heart. He scaled the earth and the sky in his two steps and covered them all.
+- *mukkiyamum* – Greatness (predominance). The greatness acquired due to cheating \[others\] for the sake of his devotees. Alternative explanation – the greatness of having everything other than himself under his divine feet.
+- *nodiyumARu …* – nodidhal – solludhal (speaking). The great incident of thrivikrama incarnation is narrated by great sages such as vyAsa et al – everytime I hear the way they explain it. I don’t need to speak about it \[just hearing is sufficient to melt me\].
+- *en nenjam nin thanakkE karaindhugum* – I am neither having generosity like mahAbali nor ruling the worlds like indhra; but my mind is becoming very weak towards you.
+- *kodiya val vinaiyEn* – As said in SrIvishNu dharmam mangalyasthavam “*yannAma sankIrthanathO mahAbayAth vimOkshamApnOthi*” (On reciting whose names, one becomes freed from great fear), while it is said that chanting of the divine names will relieve one from great sins, I am such a great sinner that, the same \[chanting of the divine names\] is causing my weakness.
+- *unnai enRu kol kUduvadhE* – When will I sustain myself and enjoy you? When I reach you to enjoy you?
+</details>
 </details>
 </details>

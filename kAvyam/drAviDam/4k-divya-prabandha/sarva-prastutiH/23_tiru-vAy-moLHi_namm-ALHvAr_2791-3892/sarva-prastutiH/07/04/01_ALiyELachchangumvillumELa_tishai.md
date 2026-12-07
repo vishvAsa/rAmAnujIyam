@@ -1,7 +1,6 @@
 +++
 title = "०१ आळियॆळच्चङ्गुम्विल्लुमॆळ तिशै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८६ - ०१</summary>
 
 आळियॆळच्चङ्गुम्विल्लुमॆळ तिशै  
@@ -14,7 +13,7 @@ title = "०१ आळियॆळच्चङ्गुम्विल्लु�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सुदर्शनेन वर्धमाने [[शंखचापयोर्वद्धमानयोदिक्षु|शंख-चापयोर् वर्धमानयोर् दिक्षु]], मङ्गलाशासने वर्धमाने गदा-खङ्गयोर् वर्धमानयोर् अण्डे । छिद्रेण जलप्रवाहे वर्धमाने शिरः पादे वर्धमाने पितुः, काले वर्धमाने लोकाक्रमण-प्रकारः ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ This is the way the world and the eons appeared. CHECK
 अत्यन्त आश्चर्यकरवादुदु. ई पद्यदल्लि आऴ्वाररु त्रिविक्रमावतारवन्नु वर्णिसुत्तारॆ. वामननु त्रिविक्रमनागि बॆळॆद सन्दर्भवन्नु नॆनॆयुत्तारॆ. बलियिन्द मूरडिगळल्ले सकललोकगळन्नू दानवागि पडॆद वाम ननु त्रिविक्रमनागि बॆळॆदरू यावआयुधगळन्नू धरिसिरलिल्ल. आ अवतारदल्लि अवन दिव्यपादगळे अवनआयुध. सामन्यवागि अवनु धरिसिरुव शङ्खवू चक्रवू अन्दु अवनल्लि इल्ल. अवॆल्ल भग वन्तनल्लि सदा अन्तर्धानवागिये इद्दम. आदरू, नम्म स्वामियु अष्टॆत्तरक्कॆ बॆळॆदु बिट्टनल्ला ऎन्दु योचिसि, ईग ताम स्वामियॊडनॆ सेरि अवनिगॊदगदिद्दरॆ, तम्म स्वरूपक्कू हानि, अल्लदॆ अवनिगेनु केडुण्टागुमदो ऎन्दू भाविसि ऒन्दॊन्दागि मेलॆद्दवन्तॆ. ऎल्लक्कू मॊदलु अवन प्रधान आयुधवाद सुदर्शनचक्रम मेलॆद्दु स्वामिय आगिन आकारक्कॆ तक्कन्तॆ तानू बॆळॆदु अवन बलहस्तक्कॆ होगि सेरिकॊण्डितन्तॆ. नन्तर पाञ्चजन्यवॆम्ब शङ्खवू बॆळॆदु अवन ऎडगैगॆ सेरिकॊण्डितन्तॆ. हागॆये अवन शार्ङ्गवॆम्ब बिल्लू, कौमोदकी गदॆयू, कत्तियू बॆळॆदु तम्मतम्म स्वस्थानगळिगॆ सेरिकॊण्डवन्तॆ. अदे ऒन्दु आश्चर्य ऎन्नुत्तारॆ आऴ्वाररु आदृश्य हेगिरबहुदॆन्दु आऴ्वारर मातिनमूलक ऊहिसिये नम्म मै जुम्मॆन्नुत्तदॆ. अल्लवे? हागे त्रिविक्रमनु बॆळॆयुत्त ब्रह्माण्डवन्नू भेदिसिकॊण्डु मत्तू बॆळॆदिद्दु इन्नू ऒन्दु आश्चर्यकर अद्भुत. हीगॆबॆळॆद त्रिविक्रमनन्नु अल्लिद्दवरॆल्ल अन्दरॆ ब्रह्मनू, रुद्रनू, इतर देवतॆ गळू स्तोत्रमाडुव गम्भीर ध्वनियु ऎल्ला लोकगळल्लू मॊळगुत्तिरलु, कष्टकालम होगि, जगत्तिगॆ ऒळ्ळॆयकालम प्रारम्भवायितन्तॆ, हीगॆ, आऴ्वाररु मनदल्ले ऎन्दो नडॆद त्रिविक्रमाव तारवन्नु नॆनॆदु मङ्गळ हाडुत्तारॆ. अप्पन् ऎन्दरॆ, महदुपकारवन्नु माडिदवनु ऎन्दु विद्वांसर व्याख्यान सर्वेश्वरु माडिद दॊड्डउपकारवे बलियिन्द ऎल्ला ऐश्वर्यवन्नू वशवडिसिकॊण्डु देवतॆगळिगॆ मरळिसिद्दु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चक्रे शङ्खे च [[शार्गे|शार्ङ्गे]] दिशि-दिशि नुतिभिर् वर्धमानेषु वृद्धिं
 कौमोदक्या च खड्गे भजति शिरसि संवर्धमाने च पादे ।
@@ -89,13 +88,13 @@ And for Devas, the good days showed themselves up.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 तस्य सर्वस्य निदानत्वेन, लोक-क्रमण-रूपं महाविजयम् अनुसन्दधाति । 'देवाः स्वस्थानम् आयान्ति निहता दैत्य-दानवाः । न भयं विद्यते किंचिज् जितं भगवता जगत् ॥ ' इत्य् उक्त-प्रकारेण स्वस्मै करण-रूपो व्यापारः किल । रावणम् इव शत्रुम् अकृत्वा, गुण-लव-वत्त्वात् स्थितस्य स्थित्या जित्वा, स्वी-कृतवान् । नायकस्य दासाः किल जित्वा दद्युः ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 सुदर्शने वर्धमाने -- 'त्रैलोक्यम् अपि पादस्य अधः [[कुर्या मित्यभिप्रायेोऽस्ति|कुर्याम् इत्य् अभिप्रायो ऽस्ति]] सर्वेश्वरस्य किल, तद्-अभिसन्ध्य्-अभावे ऽपि तस्मात् पूर्वं परिकरस् सन्नद्धो जातः । 'वनं गच्छे' इति न्ययमयत् स्वामिनम् एव हि, बालस्वामी प्रथमं निर्गतो यथा । [['पूर्वज स्यानुयात्रार्थे|'पूर्वजस्यानुयात्रार्थे]] द्रुम-चीरैर् अलंकृतः' (रा॰ सु॰ ३३.२८) (रा॰ सु॰ ३३.२८)[^4_1_1] इति गमनानुगुण्येन प्रथमम् एवालंकुर्वन्न् अतिष्ठत् किल । सुदर्शने वर्धमाने - उपक्रमे राज-युद्धं प्रावर्तत; हेति-राजः किल - दिव्यायुधानां सर्वेषां प्रधानं किल श्री-सुदर्शनम् । परिकरेषु विद्यमानेषु महाराजो रावणस्योपरि यथा चक्राम | 'क्षुद्रः किरीटं दधानः स्वामिनो ऽग्रे तिष्ठति हि, द्वैराजकं जातं किम् ?" इत्य् असहमान उपरि [[पंपात|पपात]] किल । 'अथ हरिवर-नाथः' (रा॰ यु॰ ४०.२६) = स्वेन तुल्यं युद्धं कर्तु प्रत्येकं समर्था अनेके किल । प्राप्य संग्रामकीर्तिम् २= एतैः सह मिलित्वा स्थित्वा तुल्ययुद्धो न स्याम्, युद्धमुख एकम् अतिशयं कृत्वा बहुमानं प्राप्नुयाम् इति स्थितः । युद्धमुखे स्वामिनो विद्यमानां कीर्तिं स्वशिरस्य् आरोपितवान् । निशिचर-पतिम् = तत्रापि तत्तुल्या युद्धकरणे समर्थ अनेके किल । 'तस्य अधः संचरन्तः सदृशा न भवन्तीति तेन सहायुध्यत । आजौ ते इवामार्गेणाजित्वा, [[ऋजुबुद्धं|ऋजु-युद्धं]] कृत्वा ऽश्रमयत् । योजयित्वा श्रमेण = एतत्पूर्व येन नामिलत् तेनामेलयत् । गगनम् अति-विशालं लंघयित्वा = अति-विपुलम् आकाशं बलेन प्रयासं [[विनोदलंघत|विनोदेनालङ्घत]] । अर्कसूनुः = प्रत्यागमन-समये स्वस्य आगमनं यथा न ज्ञायेत तथा प्रत्यागच्छत् । जन्मानुगुणमकरोत् । स्वभूमिः किल । आदित्ये एकस्मात्-प्रदेशाद् अन्य-प्रदेशं गच्छति गमनं न ज्ञायते किल । हरिवर-गण-मध्ये = 'एतेभ्यो व्यावृत्तेर् भानं माभूत्' इत्य् एतेषां मध्ये ऽतिष्ठत् । [[रामपार्श्व|राम-पार्श्वं]] जगाम = 'युद्धमुखे श्लाघ्यस्यैकस्य युद्धस्य कर्ता किलाग्रे स्थातुमर्हती' इति स्वामिनः पार्श्व आगत्यातिष्ठत् । 
 
@@ -111,7 +110,7 @@ And for Devas, the good days showed themselves up.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस दशक में वर्णन किये जाने वाले विजय वृत्तान्त का मूलकारणभूत जगत् को अपने चरण से नापना रूपी महाविजय का अनुसन्धान आल्वार प्रस्तुत गाथा से कर रहे हैं । त्रिवि- क्रमावतार में, रावण के समान शत्रुता किये विना, दानरूपी कवच धारण करने वाले महाबलि को जीतकर त्रिलोकी को स्वीकार किया गया है । स्वामी के दास या चरण ही विजय के पश्चात् देवों का हक लौटाया करते हैं ।
 
@@ -179,5 +178,169 @@ And for Devas, the good days showed themselves up.
 
 The breath-taking expansion of the Lord as Trivikrama, spanning the entire Universe, up and below, is mentioned first. When the King embarks on a mighty undertaking, his immediate attendants vie with each other in exhibiting their eagerness to ensure its successful achievement. When Rāma set out on exile, Lakṣmaṇa was the first to step forward to accompany Him. Likewise, when the Lord started expanding upward, His discus, the principal weapon, was the first to expand, the other weapons following suit. In Śrī Nampiḷḷai’s unique way of putting things, the discus coolly stuck to the Lord’s hand so that when the Lord rose high up, it could automatically go up; actually, the amazing rapidity with which the Lord rose up made the discus sceptical of keeping pace with the Lord through its own effort and hence this device. The luminous discus shone with extra brilliance while the conch bellowed forth, striking terror in the hearts of the ungodly. The discus has always had a dominant role to play in all the Avatāras of the Lord. During His advent as Rāma, the aura of the discus permeated the bow, the same aura charged itself into the bent tooth, long and protruding, of the great Boar (varāha), into Narasiṃha’s nails and Paraśu Rāma’s axe. It was the discus that spoilt the eye of Śukrācārya, the high priest of the Asuras, assuming the shape of the twisted grass in Vāmana’s finger. Ever sharp, the alert discus would dart forth from the Lord’s hand and instantly hit the target, the Lord wishes to attack, the moment He thinks of it. (Śudarśana śatakam)  
 Iṉ this marvellous expansion, the Lord’s crown and feet seemed to rise together. With the ascent of the Lord and His appendages, in this manner, the good days were also coming up for the down-trodden Devas. The entire scene is presented by the Āḻvār, as if it was a contemporaneous event televised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr meditates about emperumAn‘s divine act of measuring the world and becomes blissful.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(During his act of divinely measuring the world, while he was growing, as said in “*spuradhAyudha:*“)  
+Azhi – the divine chakra, who is the chief \[among the weapons\]  
+ezha – appearing to rise to the front
+
+(subsequently)  
+sangum – SrI pAnchajanya (conch)  
+villum – SrI SArnga (bow)  
+thaNdum – the maze  
+vALum – the sword  
+ezha – as they all appear
+
+(seeing this completeness of weapons, as said in vishNu dharmam “*sangaissurANAm …*” (groups of dhEvas from the heavenly planets, groups of humans from earth, plane-dwellers from the sky, glorified thrivikrama. Let such thrivikrama who measured the world be there for my auspiciousness))  
+thisai – present in every direction  
+vAzhi – the tumultuous sound of mangaLASAsanam (wishing well by dhEvas, manushyas etc)  
+ezha – to rise
+
+(due to immediate rising)  
+aNdam – breaking the top portion of the oval shaped universe
+
+(the water surrounding the oval shaped universe)  
+mOzhai – bubble  
+ezha – to rise
+
+(due to the sudden rise)  
+mudi – the divine crown  
+pAdham – the risen, divine feet  
+ezha – to rise together
+
+(to end the times of demoniac mahAbali’s rule)  
+Uzhi – distinguished times  
+ezha – to commence  
+appan – sarvESvaran, who is the lord of all  
+ulagam – the world  
+koNda – measured and accepted  
+ARu – method  
+E – this is how \[amazing\] it was!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The divine chakra appears to rise to the front, along with the conch, the bow, the maze and the sword; the tumultuous sound of mangaLASAsanam was raised by those who are present in every direction; the divine crown and the divine feet rose together to break the top portion of the oval shaped universe and the bubbles \[from the water\] rose; this is how amazing, the method by which sarvESvaran, who is the lord of all measured and accepted the world, to commence the distinguished times!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+As said in “*dhEvAs svAsthAnamAyAnthi nihathA dhaithya dhAnavA: \| nabhayam vidhyathE kinchith jitham bhagavathA jagath \|\|*” (dhEvas are returning to their residences; asuras were killed; there is no fear left; bhagavAn won over the universe) \[This is how jAmbavAn celebrated emperumAn‘s thirvikrama avathAram\], this is the act of emperumAn redeeming the universe for himself. Unlike in the case of rAvaNa where he was made an enemy and killed. as mahAbali had a few good qualities, he was won over in a natural manner.
+
+Would the servitors not help in bringing victory to the master?
+
+- *Azhi ezha* – Only sarvESvara would have the total inclination to have the whole universe under his divine feet; though such desire is not found in his paraphernalia they set out to do that first. This is similar to iLaiya perumAL (lakshmaNa) decorating himself and getting ready to go to forest when perumAL (SrI rama) was only asked to go, as said in SrI rAmAyaNam sundhara kANdam 33.28 “*pUrva jasyAnuyAthrArthE dhrumachIrairalankrutha:*” (the virtuous iLaiya perumAL decorated himself with tree-bark clothes to follow SrI rAma).
+- *Azhi ezha* – Commencing with a kingly battle; he is known as hEthirAja. thiruvAzhi (divine chakra) is the chief among the divine weapons. While the army remained still, sugrIva mahArjAja jumped at rAvaNa, being unable to tolerate the situation, thinking “How can this lowly person stand in front of SrI rAma wearing a crown! It will imply that there are two kings”. SrI rAmAyaNam yudhdha kANdam 40.29 is explained here \[sugrIva went to attack rAvaNa even before SrI rAma did\].
+  - *atha harivara nAtha:* – There were many valiant \[monkey\] warriors like him \[sugrIva\].
+  - *prApya sangrAma kIrththim* – He could not just fight along with those who were there. He wanted to have special glory for him in the battle field. He assumed the greatness of perumAL (SrI rAma) in the battle field, on himself.
+  - *niSichara pathim* – Even on the other side \[rAvaNa’s side\], there were many great warriors. But he directly set out to fight rAvaNa considering no one else in their side as equals.
+  - *Ajau* – Unlike them (the enemies) who attacked them (SrI rAma’s army) in illegal ways, he attacked rAvaNa in an upfront manner.
+  - *yOjayithvA SramENa* – Gave him the suffering which he had never tasted before.
+  - *gaganamathi viSAlam lankayithvA* – He crossed the expansive sky effortlessly with his skills;
+  - *arkasUnu:* – He returned without others realising about his return. He acted according to his heritage \[he is the son of sUrya\]. Sky is his natural habitat. One cannot know how the sun travels from one place to another.
+  - *harivara gaNa madhyE* – He went and stood among the monkey warriors not desiring to distinguish himself from them.
+  - *rAma pArSvam jagAma* – He stood near SrI rAma thinking “only those who have performed respectable feats in the battle field will stand in the front”.
+- *Azhi ezha* – As said “the little one of a bird which can fly at thousand feet, will practice flying at five hundred feet”, the divine chakra first rose. Will those who fear for his safety even where there is no danger, be fearless in this abode \[material realm\] where there is scope for danger? His greatness is such that they will fear for his safety even where there is no danger. Being paranoid \[about his own palace\], vidhura checked the mattress in his own palace, when he saw how dhuryOdhana et al tried mischievously to harm krishNa; mahAbhAratham udhyOga parvam “*samspruSan ASanam SaurE: vidhuras sa mahAmathi:*” (the wisest vidhura checked the mattress \[which was placed by himself\] on which krishNa was seated) – as an ocean will be agitated to its capacity \[i.e. vidhura became fearful based on his love towards krishNa\]. piLLai uRangAvilli dhAsar asked “Does ‘mahAmathi:’ indicate losing one’s mind?” During namperumAL’s puRappAdu, piLLai uRangAvilli dhAsar would hold up his knife and worship him saying “if there is even a slight shaking for namperumAL, I will kill myself” \[indicating that perumAL should be carried very carefully\]; our elders, the SrIvaishNavas, would call him as “mahAmathi”. Real wisdom means losing one’s mind in matters relating to bhagavAn.
+- *Azhi ezha* – Looking at emperumAn‘s inclination to grow, thiruvAzhi (chakra) feared “he cannot rise alone” and started to rise.
+- *sangum villum ezha* – Just as the junior warriors will follow the senior warriors entering the war, other AzhwArs (weapons) too started rising from the other hand. Those who keep roaring where there is no prey \[i.e. no war in paramapadham\], will not abandon one another where there is prey \[opponents in samsAram\]. \[Alternative explanation\] Just as the relatives will come and surround someone who became rich, all the divine weapons started to rise along with sudharSana chakra. iraNdAm thiruvandhAdhi 71 is explained here.
+  - “*idangai valampuri ninRArppa*” (the conch in his left hand stood firm and blew vociferously), meditating upon emperumAn’s beauty SrI pAnchajanya blew vociferously.
+  - *eri …* – Unlike having opportunity to make vociferous sound like SrI pAnchajanya, spitting fire. The divine chakra which wanted to consume namuchi \[son of mahAbali who challenged emperumAn while measuring the universe\] et al.
+  - *vidangAlum …* – thiruvananthAzhwAn (AdhiSEshan) could only remain where he is and spit poisonous fire on the enemies.
+  - *aravaNai mEl thOnRal* – The chief who has AdhiSEshan as his mattress.
+  - *thisai aLappAn pUvAradi nimirththa pOdhu* – He measured the forests, plains and plateaus with his tender flower like feet. He measured the bhU (earth) with his pU (lotus like divine feet). If emperumAn who fits in the tender mattress and is having such tender form set out to measure this rough world, would they \[his divine weapons\] not be agitated like this? They cannot remain silent, when he sets out to measure the world like this.
+- *thisai vAzhi ezha* – The divine weapons rise thinking “what danger is falling upon him?” Others were fearing for them and singing mangaLASAsanam (well wishes) thinking “what danger is falling upon them?” as said in thiruppallANdu 2 “*vadivAr sOdhi valaththuRaiyum chudarAzhiyum pallANdu* *padaipOr pukku muzhangum appAnjasanniyamum pallANdE”* (Long live the radiant chakra which is on the right hand! Long live the conch which is blowing vociferously while entering the war!) As said in thiruppAvai 22 “*nin kaiyil vEl pORRi*” (Long live the spear in your hand), even the spear should be cared for. The “vAzhi vAzhi” wishes of the favourable ones are rising from all directions. As AzhwAr is reciting the rising of mangaLASAsanam amidst the rising of the divine weapons, it can be construed that he thinks such mangaLASAsanams are greater protection than the divine weapons for him.
+- *thisai vAzhi ezha* – He is as said in thiruvAimozhi 2.2.11 “*Eththa Ezh ulagum koNda kOlak kUththan*” (The beautiful dancer who measured the worlds to be praised by everyone). SrI vishNu purANam 5.5.17 “*thrivikrama: kramAkrAntha thrailOkyas spurathAyudha:*” (the weapons rose when emperumAn set out to measure the worlds).
+- *thaNdum vALum ezha* – The remaining ones too started rising thinking “If they follow the emperumAn in the battle, only they will be glorified”; this is how every one of emperumAn’s weapons thought “we are lagging behind; we are lost”; this is similar to many persons fighting for a single person’s food. Those who said in SrI rAmAyaNam yudhdha kANdam 17-29 “*vadhyathAm*” (let vibhIshaNan be killed) when a favourable person entered, will not remain quiet where the enemies are present. namuchi, son of mahAbali, held emperumAn’s divine feet and said “my father does not know your mischief. You should measure with the little feet you had before” as said in periyAzhwAr thirumozhi 1.9.8 “*en idhu mAyam en appan aRindhilan munnaiya vaNNamE koNdaLavAy*“. As this is an act of emperumAn who was born on a particular day and grew up immediately, there is good reason for everyone to care for him. periya thiruvandhAdhi 16 “*sIrAl piRandhu siRappAl vaLarAdhu pEr vAmanan …*” (not being cared while he was born and raised) – do you have to accept this world in this manner, while you have toyed with the world in many ways like how cotton seed goes through twelve types of evolution.
+- *aNdam mOzhai ezha* – He started to stretch his foot thinking to measure the three worlds (bhU:, bhuva:, svarga) for indhra’s sake; but as his will was not just, he stretched his foot upto the top of the oval shaped universe. His divine foot reached upto the external shell of the universe and pierced through it as said in thirunedunthANdagam 5 “*oN midhiyil punal uruvi oru kAl niRpa*“. The water surrounding the universe rises. The oval shaped universe is simply like a seed in the causal water. His anger at that time in measuring the world made everyone fear thinking “is his act of protection causing danger?”. mOzhai – bubble.
+- *mudi pAdham ezha* – The divine feet \[foot\] rise upto the level of his divine crown. Also recited as “*mudi mElE pAdham ezha*” (the foot going over the crown) to highlight his dancing posture.
+- *appan Uzhi ezha* – The bad times of mahAbali’s inapt regime ends and the apt, good times commenced; to have the good times rise.
+- *appan – ulagam koNda ARE* – Saying “How amazing is it that sarvESvaran, the great benefactor, accepted the world!” Alternative explanation – asking “How did he accept the world?” Also said that AzhwAr is becoming blissful saying “appan” repeatedly.
+- *appan* – AzhwAr is saying “emperumAn made me exist by the act of presenting the kingdom to indhra”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr meditates about emperumAn‘s divine act of measuring the world and becomes blissful.
+
+*Azhi ezhach changum villum ezhath thisai*  
+*vAzhi ezhath thaNdum vALum ezha aNdam*  
+*mOzhai ezha mudi pAdham ezha appan *  
+*Uzhi ezha ulagam koNdavARE*
+
+The divine chakra appears to rise to the front, along with the conch, the bow, the mace and the sword; the tumultuous sound of mangaLASAsanam was raised by those who are present in every direction; the divine crown and the divine feet rose together to break the top portion of the oval shaped universe and the bubbles \[from the water\] rose; this is how amazing, the method by which sarvESvaran, who is the lord of all measured and accepted the world, to commence the distinguished times!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। ऎम्बॆरुमाऩ् तिरुवुलगळन्दरुळिऩ विदत्तै निऩैत्तुप् पार्त्तु आऩन्दप्पडुगिऱार् आऴ्वार्।
+
+*आऴि ऎऴच् चङ्गुम् विल्लुम् ऎऴत् तिसै*  
+*वाऴि ऎऴत् तण्डुम् वाळुम् ऎऴ अण्डम्*  
+*मोऴै ऎऴ मुडि पादम् ऎऴ अप्पऩ्*  
+*ऊऴि ऎऴ उलगम् कॊण्डवाऱे*
+
+आयुदङ्गळिल् मुक्यमाऩवऩाऩ तिरुवाऴियाऴ्वाऩ् मुऩ्ऩे उयर्न्दु तोऩ्ऱवुम्, उडऩे श्रीबाञ्जजन्यमुम् श्रीसार्ङ्गमुम् तोऩ्ऱवुम्, कदैयुम् वाळुम् तोऩ्ऱवुम्, इन्द आयुद पूर्त्तियैक् कण्डु तिसैदोऱुम् निऩ्ऱवर्गळ् पॆरुत्त कोषत्तुडऩ् मङ्गळासासऩम् सॆय्य, ऎम्बॆरुमाऩ् वेगमाग वळर, अण्डगबालम् पिळन्दु अदु वऴियाग आवरण जलम् नीर्क्कुमिऴियागक् किळम्बुम्बडि तिरुमुडियुम् तिरुवडियुम् उयरक्किळम्बुम्बडि, नल्लगालमुम् तोऩ्ऱुम्बडि सर्वेच्वरऩ् उलगत्तै अळन्दु कॊण्ड विदम् इरुन्दबडिये!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 1:  
+आळ्वाररु ऎंपॆरुमानर दिव्य क्रियॆयाद मूरु लोकगळन्नु अळॆयुवुदन्नु ई पासुरद मूलक विवरिसि संतोष हॊंदुत्तारॆ.  
+***आऴियॆऴ च्चङ्गुम् विल्लुम् ऎऴ, तिशै  
+वाऴि ऎऴ त्तण्डुम् वाळुम् ऎऴ, अण्डम्  
+मोऴैयॆऴ मुडि पादम् ऎऴ, अप्पन्  
+ऊऴियॆऴ उलगम् कॊण्डवाऱे॥***  
+दिव्य चक्रवु दिव्य शंखुविनॊंदिगॆ , दिव्य बिल्लु, दिव्य गदॆ, दिव्य कत्तिगळॊंदिगॆ मेलॆद्दु बरुवंतॆ काणिसुत्तिदॆ. मंगळाशासनद गद्दलवु ऎल्ला दिक्किनल्लिरुव जनगळिंद केळि बरुत्तिदॆ. दिव्य किरीटवु मत्तु दिव पादगळु ऎरडू ऒट्टिगॆ मेलॆद्दु बंदु, अंडाकारद ई विश्ववन्ने मेल्भागदल्लि ऒडॆदु एरुव हागिदॆ. नीरिनिंद गुळ्ळॆगळु एरुत्तिवॆ. ई रीतियिंद सर्वेश्वरनु ऎल्ला लोकगळिगू नायकनादवनु अवुगळन्नु अळॆदु स्वीकरिसि, आश्चर्‍य पडिसिदनु. कालगळ व्यत्यासवन्नु तिळियपडॆसिदनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** भगवानुडु अन्नि लोकालनु कॊलिचु आ दिव्य लीलनि, आळ्वारु ध्यानिस्तू अनुभविस्तुन्नारु.
+
+आळियॆळ शंगुं विल्लुं ऎळ त्तिशै  
+वाळियॆळ तंडुं वाळुं ऎळ अंडं  
+मोळै ऎळ, मुडि पादं ऎळ अप्पन्‌  
+ऊळियॆळ उलगं कॊंडवाऱे
+
+दिव्य  शंख चक्रमु, विल्लु, गद, खड्गमु अन्नि आयुधालु पॆरिगि पॆद्दविगा गोचरिस्तुन्नायि; अन्नि दिक्कुललोनि वाळ्ळु, वाळ्ळ मंगळाशासनाल द्वनुलु मारुम्रोगिस्तुन्नारु. वारि दिव्य चरणमुलतो पाटु, दिव्य किरीटमु कूडा पॆरिगि पॆद्ददै विशाल रुपान्निदाल्चि अंडाकारपु विश्वमुलोकि  चील्चुकुपोयि आ नीटि नुंडि बुडगलु रासागायि; इंत अद्भुतमैन विधमुगा सर्वोन्नतुडैन सर्वेश्वरुडु विश्वान्नि कॊलिचि स्वीकरिंचि नवीन कालान्नि प्रारंभिंचारु.
+</details>
 </details>
 </details>

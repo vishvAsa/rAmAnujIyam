@@ -1,7 +1,6 @@
 +++
 title = "०४ कोविन्दन् कुडक्कूत्तन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७० - ०४</summary>
 
 कोविन्दऩ्कुडक्कूत्तऩ्कोवलऩॆऩ्ऱॆऩ्ऱेगुऩित्तु  
@@ -34,7 +33,7 @@ and made us join him for all our seven births:
 गोविन्दनु, कॊडद कुणितदवनु, गोवळनु, ऎन्दॆन्दे नम्रनागिये देवत्ववन्नू तन्न सौलभ्य \(सहज\) गुणवन्नू हाडि, कॊण्डाडि, कुणिदाडुवन्तॆ तिद्दि, नन्नन्नु स्वीकरिसि, नन्न पापगळन्नॆल्ल बिट्टोडुवन्तॆ माडि, नम्मवर एळेळु जन्मगळल्लू तन्नन्नु कूडिकॊण्डिरुव स्वभाववुळ्ळवरन्नागि माडिदवनु समर्थनू नम्म स्वामियू आद विष्णुवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गोविन्दो घट-नृत्त-कोविद-वरो गोपाल इत्यालपन्
 नृत्यन्न् आश्रित-पारतन्त्र्यम् अपि तत्-पारम्यम् [[आसं|??]] तथा ।
@@ -44,10 +43,10 @@ and made us join him for all our seven births:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-पुलनैन्दु मेयुम्  
-पञ्चेन्द्रियैर्विषयपञ्चकभुक्तिसक्तैः  
-मुक्ताः परं पदमनन्तसुखं विशन्तः ।  
-यूयं भवेत सकलासुरनाशकस्य श्रीशस्य सन्ततबलादिगुणाब्धिममाः ||
+[[गोविन्नू|गोविन्दो]] मम नायकः [[प्रधुरसौ|प्रभुर् असौ]] [[जिष्णु र्घ टैर्लीलया|जिष्णुर् घटैर् लीलया]]  
+गोपालो [[विहरन्म हानि|विहरन् ??]] पृथक् [[सर्त्य|??]] नृत्यादिभिः ।  
+सो ऽहं यामि च सञ्चरन् मम महा-[[पापावळिं|पापावळीं]] [[ध्वंसर्य|ध्वंसयन्]]  
+[[मद्दन्नूश्च|मद्-बन्धूंश् च]] स सप्त-सप्त-[[पुरुर्षा|पुरुषान्]] [[विष्णुर्निजानातनोत्|विष्णुर् निजान् आतनोत्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -213,9 +212,9 @@ He has made; how potent is Viṣṇu, my benefactor great.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ वर्ल्ल - सर्वशक्तनाद ऒट्टु विष्णुवु (सर्वव्यापकनु), ऎम् पिर्रा - नम्म स्वामिय, गोए - पशुसमृद्धियुळ्ळवनु, कुडक्कू घटलीला लोलनु, कोवर्ल-गोपालकनु, ऎन्नु -ऎन्दु अनेकावृत्ति हेळि कुसित्तु - नर्तनमाडि तेवु - परत्व नन्नू, तन्नॆुम्- तन्न सौशील्यवन्नू, पाडि स्तोत्रमाडि हाडि, आड- सञ्चरिसुवन्तॆ, तिरुत्रि-परिष्करिसि, ऎ नन्नन्नु, कॊण्डु-स्पीक रिसि, ऎण्णॆ-नन्न, पावयुम् - पापगळन्नू, पा-ओडुवन्तॆ, कैत्तु दूर होगलाडिसि, ऎमर् - नम्मवरु, एनॆ सिप्पु म्- एळेळु जन्मगळल्लू, मेवु - तन्नन्ने हॊन्दुव, तन्नॆ- स्वभाववुळ्ळवरागुवन्तॆ र्आ-माडिदरु.
+[[प्र॥|प्र॥]] वर्ल्ल-सर्व-शक्तनाद ऒट्टु विष्णुवु (सर्व-व्यापकनु), [[ऎम् पिर्रा|ऎम्पिरान्]]-नम्म स्वामिय, गोए-पशु-समृद्धियुळ्ळवनु, कुडक्कू-घट-लीला-लोलनु, कोवर्ल-गोपालकनु, ऎन्नु-ऎन्दु अनेकावृत्ति हेळि, [[कुसित्तु|कुनित्तु]]-नर्तनमाडि, तेवु-[[परत्व नन्नू|परत्ववन्नू]], तन्नॆुम्-तन्न सौशील्यवन्नू, पाडि-स्तोत्रमाडि हाडि, आड-सञ्चरिसुवन्तॆ, तिरुत्रि-परिष्करिसि, ऎ-नन्नन्नु, कॊण्डु-[[स्पीकरिसि|स्वीकरिसि]], ऎण्णॆ-नन्न, पावयुम्-पापगळन्नू, पा-ओडुवन्तॆ, कैत्तु-दूर होगलाडिसि, ऎमर्-नम्मवरु, एनॆ सिप्पु म्-एळेळु जन्मगळल्लू, मेवु-तन्नन्ने हॊन्दुव, तन्नॆ-स्वभाववुळ्ळवरागुवन्तॆ, र्आ-माडिदरु.
 
-ता॥ सर्वशक्तनाद विष्टुवे नम्म स्वामियु, पशुसमृद्धि युळ्ळवनु, घटलीलालोलनु, गोपालकनु' ऎन्दु अनेकावृत्ति हेळि नर्तनमाडि नानु अवन परत्ववन्नू सौशील्यवन्नू हाडि आडुवन्तॆ नन्नन्नु परिष्करिसि अङ्गीकरिसि, नन्न पापगळन्नॆल्ला ओडिसि, एळु जन्मगळल्लि नम्म वंशदवरॆल्ला तन्नन्नॆ हॊन्दुवन्तॆ अवर विषयदल्लू परमानुग्रहवं माडिरुत्तानॆन्दु तात्पय्य,
+ता॥ सर्व-शक्तनाद [[विष्टुवे|विष्णुवे]] नम्म स्वामियु, पशु-समृद्धियुळ्ळवनु, घट-लीला-लोलनु, गोपालकनु' ऎन्दु अनेकावृत्ति हेळि नर्तनमाडि नानु अवन परत्ववन्नू सौशील्यवन्नू हाडि आडुवन्तॆ नन्नन्नु परिष्करिसि अङ्गीकरिसि, नन्न पापगळन्नॆल्ला ओडिसि, एळु जन्मगळल्लि नम्म वंशदवरॆल्ला तन्नन्ने हॊन्दुवन्तॆ अवर विषयदल्लू परमानुग्रहवं माडिरुत्तानॆन्दु [[तात्पय्य|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -225,5 +224,90 @@ He has made; how potent is Viṣṇu, my benefactor great.
 \(ii\) ‘Govinda’ has been repeated twice in Śrī Viṣṇu Sahasranāma, yielding two different meanings, viz. (i) The recipient of praise and (2) The redeemer of the Earth (hidden by an Asura). The better known meaning is one possessing cows. Śrī Kṛṣṇa was coronated as ‘Govinda’ by Devendra, after the former’s glorious protection and preservation of the pastoral life of the whole community *in tact*, by holding aloft Mount Govardhana for a whole week. This is indeed a unique wealth acquired by the Lord, come down to Earth, which cannot be had even in the Eternal Land,. Śrī Vaikuṇṭha.
 
 \(iii\) *Pot-dancing*: Even as the affluent Brahmins resort to the performance of ‘Yāgas’, the Shepherds, in affluence, indulge in sports like pot-dance-with pots piled one over the other, on the head and both the shoulders. The dancers will throw up pots alternately using both hands, without disturbing the equilibrium of the piled-up pots. Lord Kṛṣṇa, as a member of the cowherd community, naturally participated in all such sports and revelled, rather excelled!.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr becomes amazed thinking “How ingenious is he! He has changed those who are related to me like myself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the ingenuity of emperumAn for bestowing the same favour to all his relatives and their families too.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vallan – being capable (of completing any task he desires)  
+vittu – pervading all objects \[as vishNu\]  
+empirAn – my lord who acknowledged me (like rounding up a town to catch a single person\]  
+gOvindhan – (suiting his birth) having abundance of cows  
+kudak kUththan – (expressing the joy of such abundance of cattle through) being a dancer (with pots)  
+kOvalan – having a birth in cowherd clan (which matches such wealth and activities)  
+enRu enRE – saying these aspects individually  
+kuniththu – dancing out of great joy  
+thEvum – dhEvathvam – supremacy (which is the cause for such simplicity)  
+thannaiyum – his special aspect of simplicity  
+pAdi – singing (to express the joy)  
+Ada – to dance  
+thiruththi – reformed me (to be on a par with nithyasUris like an alchemist who would change iron to gold)  
+ennai – me  
+koNdu – accepting (me as his own)
+
+hurdles, which stop such acceptance,  
+en – my  
+pAvam thannaiyum – sins  
+pARa – to run away  
+kaiththu – drove  
+emar – those who are related to me  
+Ezh ezhu piRappum – seven times seven births  
+mEvum thanmaiyum – made us to desire for him and attain him  
+AkkinAn – done
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being capable (of completing any task he desires), pervading all objects \[as vishNu\] is my lord who acknowledged me (like rounding up a town to catch a single person\]; he is having abundance of cows, (expressing the joy of such abundance of cattle through) being a dancer (with pots) matching his birth in the cowherd clan. He made me dance and sing out of great joy saying individually his aspects such as his supremacy (which is the cause for simplicity) and his special aspect of simplicity. He reformed me (to be on a par with nithyasUris like an alchemist who would change iron to gold) and accepted me. He also drove my sins to run away from me and reformed my relatives of seven times seven births \[many many ancestors/descendants\]. How great is his capability!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *gOvindhan* – This wealth is not even seen in SrIvaikuNtam (spiritual realm). Wealth due to abundance of cows is only seen here \[in vrindhAvanam\].
+- *kudak kUththan* – Like brAhmaNas would perform fire sacrifices when there is abundance of wealth, when cowherds get abundance of wealth, they would spend it by dancing with pots. bhagavAn who is explained in chAndhOgya upanishath as “*avAkyanAdhara:*” (anAdhara: – not caring for anyone since he has no desires left to be fulfilled;  avAkI – he maintains silence considering everything else as unworthy of conversation – this is bhagavAn‘s state in SrIvaikuNtam), dancing crazily like well-grown crop swinging in heavy wind.
+- *kOvalan* – gOpAla (cowherd) – having birth which matches aforementioned qualities / activities. This wealth was earned by bhagavAn taking birth in this cowherd clan.
+- *enRu enRE kuniththu* – contemplating such aspects, \[AzhwAr\] naturally started dancing; when AzhwAr thinks about bhagavAn’s dependence on his devotees \[as in krishNAvathAram\], he cannot stop glorifying it.
+- *thEvum* – Here *dhEvathvam* (supremacy) indicates aiswaryam \[ability to control all\]; *thannai* (self – natural aspect) indicates being controlled by his devotees; this dependence towards his devotees is his natural quality; vaSishta said to SrI rAma in SrI rAmAyaNam ayOdhyA kANdam 111.7 “… *AthmAnam nAthivarthEthA: …*” (You accept bharatha’s words and ensure that your true nature of being dependent on your devotees is retained). Some would say it as “*AthmabhUtham bharatham* *nAthivarthEthA*:” (Don’t lose bharatha who is like your AthmA). But bhattar would explain it as “vaSishta is saying ‘your natural quality is to be dependent on your devotees. By discarding your brother’s request, don’t lose your such natural quality'”.
+- *pAdi Adath thiruththi* – What is the difference between “*enRu enRE kuniththu*” and here (also speaking about dancing and singing)? Previously his simplicity was glorified while dancing/singing; here both supremacy and simplicity are glorified while dancing/singing. So, it can be explained that the object of singing/dancing is different in two places. Alternative explanation: Previously, it can be said as AzhwAr just starting to dance/sing without full intent of his heart and now he is fully engrossed into it with full intent of his heart.
+- *thiruththi* – Like a barren land is refined to be fertile, AzhwAr is transformed to have the behaviour/activities of nithyasUris.
+- *ennaik koNdu* – accepting me. If AzhwAr says “now he made me pursue him through some means”, that will not match AzhwAr’s philosophy which emphasises on his acquiring this glory due to bhagavAn‘s grace only. So, what is AzhwAr saying here? Like a person would pick-up a precious gem from mud, wash it thoroughly and use it to his heart’s content, bhagavAn accepted him, destroyed AzhwAr’s sins which cannot be destroyed by self efforts and drove those sins away.
+- *emar* … – Not only he did this for me, but he bestowed the same mercy of reaching him naturally for my ancestors/descendants for many generations.
+- *empirAn vittu vallan* – sarvEsvaran who is my saviour, who can do whatever he pleases. Is there anything that cannot be done by the omnipotent lord? AzhwAr considers emperumAn‘s omnipresence also is for him only.
+</details>
 </details>
 </details>

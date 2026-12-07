@@ -1,7 +1,6 @@
 +++
 title = "०६ तलैमेलताळिणैगळ् तामरैक्कण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४३ - ०६</summary>
 
 तलैमेलताळिणैगळ् तामरैक्कण् ऎन्नम्मान्  
@@ -38,7 +37,7 @@ who rests on a snake bed.
 आ सुन्दरवाद तन्नऎरडू पादगळन्नु नानु प्रार्थिसिदन्तॆ नन्न तलॆयमेलॆ अलङ्कार वागि इरिसिदनु. हीगॆ माडिद्दरिन्द उण्टाद सन्तोषदिन्द अरळिदमगळू कॆन्दावरॆयन्थ कण्णु गळ सौन्दर्यक्कॆ दासनागि माडिकॊण्ड नन्नन्नु तन्न नोटदिन्दले तम्पागिसिद नन्न मनस्सिनिन्द ऎन्दू अवनू दूरवागनु. नन्न मनदल्लि अवनु स्थिरवागिरुवनु. ऎल्लरिगिन्तलू श्रेष्ठनाद अवनु तिरुवाट्टारु ऎम्ब बॆट्टदमेलॆ, ऎत्तरवागिरुव देवस्थानदल्लि आदिशेषनमेलॆ पवडिसिद्दानॆ. मद हिडिद, कॊलॆयन्नु माडलु सिद्धवागिद्द कुवलयापीड ऎम्ब आनॆय दन्तगळन्नु मुरिद कृष्णन नू पुरगळिन्द शब्बमाडुव पादगळन्नु नामआश्रयसिदॆम. (आऴ्वाररिगॆ आ शब्द केळिसिरबेकु).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सा पादाब्ज-युगी विभाति शिरसि स्वामी ममाम्भोज-दृक्
 मच्-चित्तं न जहाति नित्य-वसतिं त्व् अस्मन्-महा-पूरुषः ।
@@ -176,5 +175,90 @@ Of the Lord by Whom the monstrous elephant was slain.
 \(ii\) Describing the Lord at Tiruvāṭṭāṟu, as reclining on the serpent couch, the Āḻvār would appear to picture in his mind the stepping on to the Lord’s lap, right on His serpent couch in the yonder heaven, by the ‘Muktā’ (Released Soul), as the Upaniṣads make out.
 
 \(iii\) The slaying of Kuvalayāpīḍam, the formidable elephant in must set upon Lord Kṛṣṇa by the tyrannical Kaṃsa, by the Lord pulling out its tusks, signifies the riddance by the Lord of all ills and evils, the impediments in the way of the Āḻvār attaining Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr says “We got to reach the divine feet of emperumAn who is present in thiruvAttARu and who will not let go of me in any way”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAL iNaigaL – his divine feet  
+thalai mEla – are on my head;
+
+(manifesting the joy acquired due to that act to be his own)  
+thAmaraik kaN – having lotus like reddish divine eyes  
+en ammAn – my swAmy (lord) who considers acquiring me as his great benefit
+
+(not stopping with that)  
+en nenjaththu – in my heart  
+eppozhudhum – always  
+nilai pERAn – not moving from his position  
+emperumAn – being the greatest of all, due to remaining firm in me
+
+(to help me)  
+malai – like a mountain  
+mAdam – having mansions  
+vAttARu – in thiruvAttARu  
+aravaNai mElAn – mercifully resting on the divine serpent mattress
+
+(the hurdles for the goal)  
+madham mikka – heavily intoxicated  
+kolai – intent of killing  
+yAnai – kuvalyApIdam  
+maruppu osiththAn – just as he broke the tusks, he eliminated my hurdles too, his  
+kurai – the sound (of his valorous anklet)  
+kazhalgaL – divine feet  
+kuRuginam – got to reach.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn’s divine feet are on my head; my swAmy who is having lotus like reddish divine eyes and who considers acquiring me as his great benefit, is not moving from his position in my heart always; he is the greatest of all, due to remaining firm in me; he is mercifully resting on the divine serpent mattress in thiruvAttARu which is having mountain like mansions; I got to reach the resounding divine feet of such emperumAn who eliminated my hurdles just as he broke the tusks of kuvalayApIdam which was heavily intoxicated and was intent on killing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thalai mEla thAL iNaigaL* – As I prayed in thiruvAimozhi 2.9.1 “*nin semmA pAdha paRputh thalai sErththu*” (placing your reddish divine lotus feet on my head) and thiruvAimozhi 9.2.2 “*pAdha pangayamE thalaikkaNiyAy*” (your lotus feet are the decoration for my head), he decorated my head with his beautiful divine feet.
+- *thAmaraik kaN ennammAn* – He stood in front of me, gave a cool glance and won over me as said in “*jitham*” (victory).
+- *nilai pErAn en nenjaththu* – He is doing all of these without leaving my heart. As saubari assumed 50 forms, as AthmA would assume many forms to enjoy him, emperumAn assumed many divine forms to enjoy AzhwAr.
+- *eppozhudhum* – He pursued all the options which I pursued to enjoy him as I did in thiruvAimozhi 2.5.4 “*eppozhudhum nAL thingaL ANdu Uzhi Uzhi*” (every moment, day, month, year and yuga cycle). He manifested all of his omnipotence. He did everything such as remaining in my heart, standing in front of me, placing his divine feet on my head etc simultaneously.
+- *emperumAn* – The owner sustaining himself by acquiring his possession is \[higher and\] not the same as the property sustaining itself by acquiring the owner.
+- *malai …* – emperumAn who is mercifully resting on thiruvananthAzhwAn (AdhiSEshan) in thiruvAttARu  which is having mansions which appear as if they are carved out of mountains. With this, the attainable goal is explained as highlighted in paryanka vidhyA \[scripture which narrates how SrIman nArAyaNan is present on AdhiSEsha throne\].
+- *madham …* – All the hurdles for our enjoyment will see the same fate that was faced by kuvalayApIdam. As emperumAn eliminates the AthmA’s hurdles, the AthmA will get to enjoy him.
+- *kurai kazhalgaL kuRuginam* – The sound of the ornaments is heard. We attained what we prayed in thiruvAimozhi 6.9.9 “*thadandhAmaraigatkE* *kUvik koLLum kAlam innam kuRugAdhO?*” (Will the time to invite me to engage in those divine feet, not happen soon, even at this stage?)
+</details>
 </details>
 </details>

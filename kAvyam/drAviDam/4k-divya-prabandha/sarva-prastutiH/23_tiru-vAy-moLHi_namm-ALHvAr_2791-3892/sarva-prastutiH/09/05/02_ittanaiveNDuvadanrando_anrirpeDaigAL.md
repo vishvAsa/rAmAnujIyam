@@ -1,7 +1,6 @@
 +++
 title = "०२ इत्तनैवेण्डुवदन्रन्दो\\! अन्रिर्पेडैगाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१८ - ०२</summary>
 
 इत्तनैवेण्डुवदन्रन्दो\! अन्रिर्पेडैगाळ्  
@@ -14,7 +13,7 @@ title = "०२ इत्तनैवेण्डुवदन्रन्दो\
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 एतावद् अपेक्षितं न भवति हन्त ! क्रौञ्चाङ्गनाः कियत्-पर्यन्तं यूयं युष्मत्-पुरुषाश् च द्रवीभूय क्लिश्यथ । विस्मयनीयो गोविन्दः सत्यवादी न भवति कस्यापि तावदेव भवेद् इतः परं मम प्राणस् तत्-कर-गतः ॥ २ ॥
 </details>
@@ -33,7 +32,7 @@ Why do I say these things? My life is in his hands.”
 हॆण्णु अनऱिल् पक्षिगळिरा\! नीवू कोगिलॆ पक्षिगळ जोडियन्तॆये नन्नन्नु कष्टपडिसुत्तिद्दीरि. नीम निम्मनायकनाद गण्डुकोगिलॆगळु निम्म मेलिट्टिरुव प्रीतियन्नरितु अवू निम्म प्रीतिय न्नरितु. हीगॆ परस्परर मेलिरुव प्रेमदिन्द करगि, कलकलवॆन्दु सरससल्लाप माडुत्ता सन्तो षवागिरुविरि. आदरॆ, ईगागले नन्नस्वामियिन्द बेर्पट्ट ननगॆ नीम माडुत्तिरुव प्रेम सल्लापद शब्दम कॆम्पागि कायिसिद बाणदन्तॆ वेदनॆयॆन्नुण्टु माडुत्तिदॆ. नन्न प्राणम गोविन्दन बळिगॆ होगुमदक्कॆ इष्टॊन्दु कष्टपडबेके? नीम हीगॆगट्टियागि शब्द माडकूडदु. अय्यो\! गोविन्द नु आश्रितरिगॆ सुलभनु ऎन्दु मेल्नोटक्कॆ कण्डरू, निजवागि अवनु सुलभवल्ल. अवनु सत्य शीलनू अल्ल. अवनिगॆ यार विषयदल्लू स्नेहवो, नम्बिकॆयू ननगिल्ल. एनादरागली, इन्नु मेलॆ नन्नप्राणम अवन कैयल्ले इदॆ. अदक्कॆ अवनन्नु बिट्टु बेरॆ गतिइल्ल. आदरॆ नीम मात्र नन्नॆ दुरल्ले हीगॆ प्रेमसल्लापद कलरव माडबेडि.” ऎन्नुत्ताळॆ पराङ्कुशनायकि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नैवापेक्ष्याथ किञ्चिद् बत ! मयि सरसास् सारस-स्त्री-जना ! भोः !
 यूयं युष्मत्-पुमांसो ऽप्य् अति-रस-शिथिलाः [[क्रूजथोद्गद्गदाढ्यम्|कूजथोद्गद्गदाढ्यम्]] ।
@@ -81,13 +80,13 @@ My life is in His keeping and help I need from none.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 काश्चन क्रौञ्चाङ्गनाः प्रति 'युष्मत्पुरुषाः यूयं च प्रणय-कूजितैर् मां बाधध्वे' इदं किमित्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[एवावदपेक्षितं|एतावद् अपेक्षितं]] न भवति - मां विनाशयितुम् एतावन् नापेक्षितम् । कोकिलान् अवलोक्य, 'एतावद् अपेक्षितं किम् ?' इति वदन्त्याम् मध्ये क्रौञ्चानां ध्वनौ बाधमाने, सा [[वार्तावैतान्|वार्तैवैतान्]] प्रत्य् अपि वक्तव्या जाता, एतादृशी किलोत्पन्ना दशा । महाराजे वालिनि च युद्धयतोर् मध्ये गूढ-बाणं स्वामी यथा चिक्षेप तथा; कोकिला[^428_1] इयं च कूजनं मा कुरुतेति वदति, उच्चैर् आक्रोशन्ति, इत्य् एवम् दशायाम्, मध्ये क्रौंचे, श्रोत्र-मार्गेणाग्निं द्रावयित्वा क्षिपतीव ध्वनि कुर्वति, परिवृत्त्यावलोक्य, 'एत एव नालं किम् ? [[यूयमप्यपेक्षाः|यूयम् अप्य् अपेक्षिताः]] किमित्याह । [[अस्पा- मेवं|अस्याम् एवम्]] वदन्त्याम् अपि ध्वनिं कर्तुं प्रारभत । हन्त - 'शरणम्' इति वदद् आस्यं शरेण पूरयन्त इव,
 
@@ -100,7 +99,7 @@ My life is in His keeping and help I need from none.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कुछ क्रौञ्च पक्षियों की स्त्रियों के प्रति, नायिका कह रही है कि — तुम्हारे पुरुष और तुम लोग अपनी प्रणयध्वनि से मुझे बाधा पहुंचा रहे हो; यह क्या उचित है ?
 
@@ -162,5 +161,88 @@ My life is in His keeping and help I need from none.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Koel-birds kept silent, in response to the Nāyakī’s appeal. Meanwhile, the Krauñca (Aṉṟil) birds started warbling along with their inseparable male partners. The Nāyakī chides them, saying that neither the female nor the male is any better than the Koel-birds and wants to know why they are all out to kill her. The birds tried to beat back the Nāyakī’s admonition by pointing out that she should not make all this fuss over her temporary separation from the Lord, seeing that He covets her company so much that He could not bear being away from her for long. In her present state of deep dejection, the Nāyakī is in no mood be believe that the Lord is most easily accessible unto the devout and beyond the reach of others. She reshapes the slogan and avers that He is true to none and is hardly the Universal Saviour, He is believed to be. And yet, He is so enigmatic that He can neither be clung to, as the Saviour nor be given up, as being antagonistic. Either way, her life is in His keeping and, therefore, she does not need the help of these birds or, for the matter of that, of any one else. Actually, the Lord’s dispensation, in any form, is always welcome to His true devotees, who have realised their essential nature, as His exclusive vassals, solely dependent on Him. Lord Kṛṣṇa’s proverbial mendacity is as wholesome to them as Lord Rāma’s classical veracity, both being beneficial.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki prays to some female curlews saying “Don’t torment me with love-fights, being with your spouses”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRil pEdaigAL – Oh female curlews (who cannot live in separation from your spouses)  
+nIrum – you (who interact according to the desires of your spouses)  
+num sEvalum – your spouses (which interact according to your desires)  
+eththanai – in how many ways  
+karaindhu – melting inside due to the enjoyment in union  
+Engudhir – making sounds?  
+iththanai – this over-action  
+vENduvadhu anRu – not required;  
+andhO – alas!
+
+(one who brought you in front of me to torment me)  
+viththagan – one who has amazing acts  
+gOvindhan – krishNa who attracts the world by manifesting his simplicity in protecting cows  
+oruvarkkum – for any one (irrespective of townspeople or noble ones)  
+meyyan allan – will not interact truthfully;
+
+(hence, since your acts follow his thoughts)  
+ini en uyir – now, my life  
+avan kaiyadhE – depends on him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh female curlews! In how many ways, your spouses and you are melting inside due to the enjoyment in union and making sounds? This over-reaction is not required; alas! krishNa who attracts the world by manifesting his simplicity in protecting cows and who has amazing acts, will not interact with any one truthfully. Now, my life depends on him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *iththanai vENduvadhu anRu* –  You should not be so enthusiastic to finish me off. While she \[AzhwAr in the mood of parAnguSa nAyaki\] was saying “Should you be so enthusiastic!” to the cuckoos, she was tormented by the sound of curlews; she was in a state to repeat the same words to the curlews too. When \[sugrIva\]  mahArAjar and vAli were fighting, perumAL (SrI rAma) shot the shining arrow; similarly, when she was arguing with the cuckoos saying “don’t make noise” and they were making loud noise and so on, the curlews came in between them and started making noise as if pouring fire through the ears; she understood their intent and said “are the cuckoos not enough! are you needed too!” They continued to make noise even while she was telling them to stop.
+- *andhO* – She is saying “Your attitude is similar to someone filling with arrows, the mouth of the one who surrenders saying ‘SaraNam’! Alas!”
+- *anRil pEdaigAL* – I am not seeing any difference between the female cuckoos and you.  I am not seeing any difference between your spouses and you as well. When it comes to tormenting me, you are worse than sajAthIya (your own kind – female cuckoos) and vijAthIya (others – males of your species).
+
+They ask “What did we do?” parAnguSa nAyaki says,
+
+- eththanai – very much
+- *nIrum num sEvalum* – You who act according to the thoughts of your spouses and your spouses which act according to your thoughts. As said in SrI rAmAyaNam bAla kANdam 77.2 “*antharjAtham abhivyaktham*” (As perumAL is in the heart of sIthAp pirAtti, she knows her thoughts clearly), the male curlews which act according to the desire of the female curlews.
+- *karaindhu Engudhir* – One cannot hurt oneself to torment others! They are interacting with each other and manifesting how weakened they are due to their love for each other. Is this the time for your union? Even if you unite, should you express your inner emotions?
+- *viththagan …* – They ask “If he is delaying a little bit, should you say that he is tormenting you through us?” She responds “Listen to me about his qualities!”
+- *viththagan* – Amazing personality. Now, he is so amazing to be known by the favourable ones.
+- *gOvindhan* – rakshaka (protector) of all. With this, \[it is said that\] he pretends to be the protector of all but really hurts \[the favourable ones\].  He can neither be surrendered to considering him to be the protector nor be ignored considering him to be the offender.
+- *meyyan allan oruvarkkum* – Even you, who thought of him to be “very loving, protector of all” and engaged in his cause, will end up with disappointing results. You are thinking him to be SrI rAma who said in SrI rAmAyaNam ayOdhyA kANdam 18.30 “*rAmO dhvirnAbhibhshathE*” (SrI rAma is not double-tongued , i.e. does not change his stand), SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults) and SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham mama*” (This is my vow); but the acts of krishNa are such as changing day into night, taking up arms after vowing not to do so etc. The curlews said “His truth in rAmAvathAram and his lies in krishNAvathAram are the refuge for his devotees; what if he is truthful or a liar? We will accept him joyfully whichever way he is” and were focussed on their acts.
+- *aththanaiyum ini …* – She is saying “Now, they should not be like this! Due to their focus, I am ending up with his thoughts only!” As my life is in his hands, why should I hold on to your feet for my protection?
+</details>
 </details>
 </details>

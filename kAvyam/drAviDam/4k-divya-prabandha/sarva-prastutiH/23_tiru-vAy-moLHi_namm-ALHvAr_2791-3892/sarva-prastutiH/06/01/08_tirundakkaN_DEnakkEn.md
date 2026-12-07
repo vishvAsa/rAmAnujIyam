@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुन्दक्कण् डॆनक्कॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५० - ०८</summary>
 
 तिरुन्दक् कण्डॆऩक् कॊऩ्ऱुरै  
@@ -18,7 +17,7 @@ title = "०८ तिरुन्दक्कण् डॆनक्कॆन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[दृढमलोक्य|दृढम् अवलोक्य]] ममैकं ब्रूहि सुन्दर-बाल-टिट्टिभे!,  
 निबिड-वेतसी-वकुल-पुन्नाग-परिवृते शीतल-तिरुवण्वण्डूरि ।  
@@ -41,7 +40,7 @@ See him, tell him of my love and then return and tell me what he has told you:�
 चॆन्नागि कण्डु, ननगॆ स्वल्प हेळिरि. सुन्दरवू श्रेष्ठवू आद हूविनन्तॆ बायुळ्ळ सुरहॊन्नॆ, नाळल् मर, आनन्दद हॊन्नॆमर, इवुगळिन्द सुत्तुवरिदिरुव तम्पाद तिरुवण् वण्डूरिनल्लि, दॊड्ड, तम्पाद तावरॆयन्तॆ कण्णुळ्ळवनू, बहळ उन्नतवाद किरीटवन्नुळ्ळवनू, नाल्कु विशालवाद तोळुगळुळ्ळवनू, करिय अति दॊड्ड मुगिलिनन्तॆ दिव्यवाद देहकान्तियुळ्ळ तिरुवडि\(स्वामि\)गळ विषयवागिये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्यग् वीक्ष्य ममैकम् उज्ज्वल-तनो ! त्वं शारिके ! बालिके !
 ब्रूहीशं वकुलैश् च वेतस-घनैः पुन्नाग-पूगैर् वृते ।
@@ -97,13 +96,13 @@ Unless the emissary is a keen observer, he can’t be an effective messenger. Th
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 काश्चन शारिकाः प्रति, निवृत्त्यागत्य मम वक्तुं योग्यतया व्यक्तम् अवलोक्य, एकं प्रत्युत्तरं श्रुत्वाऽऽगत्य ब्रूतेत्य् आह । दर्शनाशक्यताया अपेक्षितान् हेतून् उक्त्वैव पुनश् च, व्यक्तम् अवलोकयतेत्य् आह किल ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 युष्मभ्यम् [[युष्मभ्यमव-|अवधार्य]] [[दृढमवलोक्य-|दृढम् अवलोक्य]] - [[प्रयोक्तानि|प्रोक्तानि]] [[निह्नान्येकमप्यविहायावलोकयत|चिह्नान्य् एकम् अप्य् अविहाय अवलोकयत]] । [[लोकतमकृत्वा|लोलत्वम् अकृत्वा]], अन्येषाम् अभिधानार्हमवलोकयत । मम - युष्मद्-वचनं श्रुत्वा धर्तुं तिष्ठन्त्या मम । एकं ब्रूहि मम तस्य प्रकाराः सर्वे न वक्तव्याः, एकस्याभिधानम् अलम् । भोगार्थं न [[होयमन्वेषति|ह्य् अयम् अन्वेषति]], सत्तारक्षणार्थं किलावलोकयति । 'यानि रामस्य चिह्नानि' इत्युक्तौ विद्यमानास्सर्वे ऽपि प्रकारा वक्तुं योग्याः । तं दृढमवलोक्य [[मर्मकम्|ममैकं]] ब्रूहीत्य् अर्थो वा । [[समार्थे|सङ्क्षेपार्थे]] एकं ब्रूहीति वा । एवम्, आभ्यां द्वाभ्याम् - आचार्य-वार्ता-श्रवणेन धारणम्, तदभिमानेन धारणम् इति द्वयं विना किञ्चिन् नास्तीत्य् उक्तम् । सुन्दर बाल-टिट्टिभे - युष्मदुद्योगं [[पश्य-त्या|पश्यन्त्या]] ममापेक्षा ऽधिका भवति, अन्येषां कार्यं कर्तुं शरीरं परिगृहीतवान् इव तिष्ठति युष्मद्-उद्योगः । बाल-टिट्टिभे - समुद्र-लङ्घन-समये एक-रूपेण, शत्रु-पत्तन-प्रवेश-समये एक-रूपेण भवितव्यम् इति प्रकृते न अपेक्षितम् एतत्-शरीर-लाघवं तादृशम् । सौन्दर्यं [[दृष्ट्ठे व|दृष्ट्वैव]] स्थातुं योग्यम् । निबिडेत्यादि - तत्-पार्श्व-गमनं न अपेक्षितम्, भोग-स्थानम् एव सुसमृद्धम् । अनागमनं तस्य
 
@@ -112,7 +111,7 @@ Unless the emissary is a keen observer, he can’t be an effective messenger. Th
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कुछ शारिकाओं को, लौटकर अपने लिये सन्देश लाने योग्य मानकर, नायिका कह रही है कि- तुम लोग, मेरे स्वामी का प्रत्युत्तर सुनकर मुझे सुनाना ।
 
@@ -159,6 +158,100 @@ Unless the emissary is a keen observer, he can’t be an effective messenger. Th
 ऒऩ्ऱु उरैयाय् - अवऩ् तिरुमेऩि यऴगिल् ओर् अंसम् अल्लदु अवऩ् पेच्चिल् मुक्कियमाऩ तॊऩ्ऱु सॊल्वायाग।  
   
 इङ्गे मुऩ्सॊऩ्ऩ तिरुक्कण्गळिऩ् विसेषम्, तिरुवबिषेगम्, तिरुत्तोळ्गळ् नाऩ्गु, मुगिल् पोऩ्ऱ तिरुवुरुवम् ऎऩ्ऱ अडैयाळङ्गळ् कूऱप् पॆऱ्ऱऩ। (८)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says to a maina “You see him properly and tell him a message so that if I hear his argument I can give him a proper response”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends a maina towards emperumAn who is having the symbols of dominance/supremacy.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oN – attractive  
+siRu – having a small form as said in “*pulan koL mAN*” (dwarf which can be captured by the eyes)  
+pUvAy – Oh maina!  
+serundhi gyAzhal magizh punnai – by four types of flower-bearing trees  
+sUzh – surrounded by  
+thaN – invigorating  
+thiruvaNvaNdUr – in thiruvaNvaNdUr  
+peru – very broad  
+thaN – cool  
+thamarai – like lotus flower  
+kaN – divine eyes
+
+(revealing his reign over the universe)  
+peru – huge  
+nIL – tall  
+mudi – having the divine crown  
+thadam – well rounded  
+nAl – four  
+thOL – divine shoulders  
+karu – having dark complexion  
+thiN – remaining very firm instead of fading away eventually  
+mA mugil pOl – like a great cloud  
+thirumEni – having a divine form  
+adigaLai – the sarvaswAmi (supreme lord of all)
+
+(his thoughts)  
+thirundha – properly  
+kaNdu – see  
+enakku – for me who is desiring to know his opinion  
+onRu – a message  
+uraiyAy – bring me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh attractive maina who is having a small form as said in “*pulan koL mAN*“! The sarvaswAmi who is in invigorating thiruvaNvaNdUr which is surrounded by four types of flower-bearing trees, is having very broad, cool lotus like divine eyes, huge and tall divine crown, four well rounded divine shoulders, and is having divine cloud like form which is having dark complexion which remains very firm instead of fading away eventually. You see him properly and bring a message for me who is desiring to know his opinion. gyAzhal – a type of greenish creeper. With this, it is explained that the compact stature of the gatakas (AchAryas) and their presentation of truth as they have seen it \[without any dilution\], are to be enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirundhak kaNdu* – You see him as I have identified him. Don’t just see for yourself, but see that you can explain to others.
+- *enakku* – for me who is going to survive hearing your message.
+- *onRu uraiyAy* – You don’t need to tell me everything about him, but just one aspect is sufficient. \[Now\] She is not seeking to enjoy but merely to sustain herself. When said as in SrI rAmAyaNam sundhara kANdam 34.3 “*yAni rAmasya chinAni*” (SrI rAma’s features), one cannot avoid saying about everything. Explained as – see him clearly and give me a message. Also explained as – please give me a message for my sake. Thus, by these two explanations, there is no other option than sustaining oneself by hearing AchArya’s words or sustaining by his grace.
+- *oN siRu pUvAy* – On seeing your efforts I realise that my request is extraneous! Your action says that you are set out to help others!
+- *siRu pUvAy* – Their compact form is convenient unlike hanuman who had to assume a huge form while crossing the ocean and a small form form while entering the palaces of the enemies in lankA. oNmai – their attractive beauty.
+- *serundhi* … – One need not even consider his beautiful features, just the joyful abode is sufficient \[to bind oneself there\]. His non-arrival is not his fault, but is due to the joyful nature of the land.
+- *serundhi gyAzhal magizh punnai sUzh* – He will come if there is one or two aspects that bind him there; when they surround him from all four directions, how can he come? It appears that each side is having a type of tree.
+- *perum thaN thAmaraik kaN* – The invigorating eyes which are broader than those who can enjoy; having well-blossomed form, freshness, coolness, fragrance etc.
+- *peru nIL mudi* – One who is crowned as the lord for both nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm). Also explained as – his lordship of thiruvaNvaNdUr is greater than being the lord of both realms. Alternative explanation – as said in SrI rAmAyaNam AraNya kANdam 37.108 “*yasya sA janakAthmajA*” (for that SrI rAma whom sIthA is the consort), the crown which he is wearing after captivating her.
+- *peru nIL* – great growth.
+- *nAl thadam thOL* – The shoulders which have expanded like the branches of kalpaka (celestial) tree, on embracing her. The divine shoulders which four in number and well rounded.
+- *karum thiN …* – His form is similar to a dark, firm and great cloud. Alternative explanation \[bhattar‘s view\] – a form that resembles a firm, infinitely huge cloud, which is having an invigorating complexion. Only the colour is comparable to the cloud; his hardened heart is his special feature. Only if we find a dark cloud which is also hard-hearted, it can match him (emperumAn).
+- *thirumEni adigaLaiyE* – Without having to explain anything else, just on seeing his divine form, he will make one think “he is the lord for everything”. Alternative explanation \[bhattar‘s view\] – having such divine form, and yet keeping such form for his own enjoyment.
 </details>
 </details>
 </details>

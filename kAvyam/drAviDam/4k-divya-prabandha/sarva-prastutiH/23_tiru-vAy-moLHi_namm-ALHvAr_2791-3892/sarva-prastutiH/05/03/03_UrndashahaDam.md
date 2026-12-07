@@ -1,7 +1,6 @@
 +++
 title = "०३ ऊर्न्दशहडम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५७ - ०३</summary>
 
 ऊर्न्द सगडम् उदैत्तबादत्तऩ्, पेय्मुलै  
@@ -14,7 +13,7 @@ title = "०३ ऊर्न्दशहडम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आगत-शकट-[[प्रहतु|प्रहर्तृ]]-पादः पिशाच्याः स्तनम्, [[आलिंग्य|आलिङ्ग्य]] पीतवान् रक्ताधरो मम पूर्तिम् अपाहरत् । गत्वा ऽऽगत्य च तेन विना किञ्चिद्-वचो-रहिता ऽस्मि, निवृत्तमत्-सखि ! किं करिष्यति ग्राम्याणाम् अपवादः ॥ ३ ॥
 </details>
@@ -36,7 +35,7 @@ What can the gossip of the village do to me?”
 नुग्गिबन्द बण्डियन्नु ऒदॆद पादवन्नुळ्ळवनु, राक्षसिय मॊलॆयन्नु आशॆयिन्द तृप्तिकरवागि उण्ड कॆन्दुटिगळवनु नन्नन्नु परिपूर्णवागि स्वीकरिसिद्दानॆ. यावुदादरॊन्दु बगॆयल्लि अवनॊडनॆ सेरुवुदल्लदॆ बेरॊन्दु मातन्नु इल्लदवळागिद्देनॆ. अनुभववुळ्ळ आप्त गॆळति, ऊरवर अपवादवे आदरू नन्नन्नेनु माडुवुदु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उपेत-शकटासुर-प्रहरद्-अङ्घ्रिकः पूतना-
 स्तनादर-पिबारुणाधर-दलस् तु मत्-पूर्णताम् ।
@@ -109,7 +108,7 @@ The Nāyakī feels tortured and tormented, due to her separation from the Lord. 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 "किं कुर्याद् ग्राम्याणाम् अपवादः" इत्य् अवोचत्; "सर्वस्मिन् कृते ऽपि अपवादो न परिहर्तव्यः"[^3_3_4] किम् इति किल तिष्ठत्य् इयम्; "[[अपपाद:|अपवादः]]" इति मम तत्-परिहाराशक्त्यापादक-प्रावण्य-वर्धकः स कुत्रत्यः[^3_3_5] ? "अयम् अपवादः" इत्य् अस्मान् निवृत्तिर् यथा न स्यात्, तथा ऽस्मिन् विषये प्रावण्यवत्य् अहं[^3_3_6] कियद्-अवस्थायां स्थिता, "अयम् अपवादः" इति वादिनः[^3_3_7] [[कियवस्थायां|कियद्-अवस्थायां]] तिष्ठन्ति, तद्-उक्तम् अभिदधती सखी त्वम् अपि कुत्र तिष्ठसीत्य् आह ।
 
@@ -120,7 +119,7 @@ The Nāyakī feels tortured and tormented, due to her separation from the Lord. 
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 आगत-शकट-प्रहर्तृ-पादः - इतः पूर्वं सर्वदा; शकटासुर-निरसनं, पूतनायाः स्तन्यं पीत्वा तस्याः निरसनं च, "कंस-प्रेरितानाम् आगतानां निरसनम्" इत्य् अबुध्यत् सा; "मम स्व-विषये प्रावण्यं वर्धयितुम् अकरोत्" इति जानात्य् इयम् । परिपाक-पूर्त्य्-अनन्तरं[^3_3_1_2] प्रणयिना तत्र देशिकेन कृतं किल अस्याः स्व-विषये प्रावण्यातिशयार्थं कृतं स्यात्, बाल्ये कृतम् अस्या निदानं कथं स्यात् ? अस्याः स्व-विषये प्रावण्योत्पादनं तस्य सत्ता-प्रयुक्तम् इति तत्त्वम् । "किं किं [[योनिजतिर !|योनि-जातिः]]" (पेरियति॰ मो॰ ३७.२) इति तान्[^3_3_3_2] विना पश्चात् कृता व्यापाराः सर्वे ऽपि स्वार्थं कृता इति तिष्ठत्य् इयम् । आगत-शकट - आगच्छच्-छकटो न; तेन कर्तव्यं सर्वं कृतम्, अयं जीवनादृष्टेन निर्मुक्तः । द्वौ शकटावानीय पार्श्व-द्वये निधाय मध्ये डोलायां शाययित्वा गता माता; ग्राम-रक्षक एवेति यथा चौर्यं कुर्वन्ति, तथा रक्षार्थं स्थापितः शकट एव असुरावेशन स्यन्दमान आगतः । अचेतनं शकटम् आविश्य असुरा बाधितुम् आगताः किल । प्रहर्तृ-पादः - सो ऽपि कर्तव्यं सर्वम् अकरोत्, अयमपि सर्वप्रकारेण अवरुद्धो ऽतिष्ठत्; श्री-पादयोरवधानेन मोचितः । [[अमु|अमुं]] पादो रक्षित्वा समचरत् किल । प्रहर्तृ-पादः - स्तन-पान-विलम्बे कोपेन प्रसारितयोश् चरणयोर् लक्ष्यीभूय धूलीभूय गत इत्य् एतावत्; "स्तन्यार्थी प्ररुरोद ह" (वि॰ पु॰ ५.६.१) । अस्मत्-प्राप्य-भूतौ श्री-चरणाव् एव अस्मद्-अनिष्टानि दूरीकृत्य दद्याताम् । शकटासुर-निरसनम् इदम्, परिपाक-पूर्त्यानन्तरं कृतेन कंस-वधेन सदृशतया वक्तुं योग्यं किल ततः पूर्वं पूतना-निरसन-व्यापारे निरूपिते । शकट आगत्योपागते मात्रा अन्यैर् वा तत्-परिहारः कर्तुं शक्यः पूतनायां मातृ-रूपं परिगृह्य बाधितुम् आगतायां परिहारो नास्ति किल, जननी एव विषं भोजयति चेद् यथा, तथेदम् अपि । पिशाच्याः स्तनम् इत्यादि - प्रजाः स्तन्यं पातुम् उद्युक्ताः, मातुः स्तनस्य अधो मुखं योजयेयुस् तदा दुग्धं स्रवेत्, पश्चाद् दुग्धं पीत्वा उपकार-स्मृत्या मुखम् अवलोक्य स्मितं कुर्युः; तथैव सा ऽपि माता भूत्वा ऽऽगत्य स्तनम् अदात्, अतो ऽयम् अपि पुत्रो भूत्वा स्तनस्य अधो मुखं योजयित्वा पीत्वा, उपकार-स्मृत्या मुखम् अवलोक्य अधर-राग-प्रकाशं स्मितं कुर्वन् स्तनम् अपिबत् । "अव्यक्तं मन्दहासं मध्ये मध्ये करोति मुखे स्तने स्थिते मम मुखम्" (पेरिया॰ ति॰ मो॰ १.७.७) इत्य् उक्तम् । "प्राण-शोषणम् आदाय भुञ्जानस्य" (पेरिय॰ ति॰ मो॰ १.३.१ । [[P253]]) इत्य् उक्त-प्रकारेण - [[स्तेन्येन|स्तन्येन]] सह प्राणो ऽपि [[यथाऽधगच्छेत्तथा|यथा ऽऽगच्छेत् तथा]] स्तनम् अपिबत् । मम पूर्तिम् अपाहरत् — एकेन व्यापारेण द्वे[^3_3_7_2] स्त्रियाव् अवधीत् स्वस्मिन् आशावद्-भूयो ऽपि द्वेषिणाम् एव समीचीनं जातम्; तां सम्यग्-वधम् अवधीत्, मां प्राण-वधम् अवधीत् । तस्य व्यापारेषु किञ्चिन्-न्यूनतायां वा मत्तो ऽपहृतेषु किञ्चिन्-न्यूनतायां वा सत्यां त्वद्-उक्त-हित-वचनं श्रोतुं शक्नुयाम् । तर्हि, एतादृश-दशासु सञ्जातासु तं विषयं विस्मृत्य लोक-यात्राम् अन्विष्य बहिर् एव किञ्चिद् एव अवलम्ब्य[^3_3_1_3] कालं क्षिप्त्वा न स्थातव्यं किम् ? सर्वम् अपि क्रियतां हानि-योग्या किं पूर्तिः ? । गत्वा ऽऽगत्य च इत्यादि - विस्मरणं च स्मरणे एकं स्याच् चेद् अहं तूष्णीं भवेयम् । "किं कृत्वा विस्मरामि" (तिरुविरुत्तम् १) इत्य् उक्तम्; लौकिका अभिमत-विषय-संश्लेष-समये तान् स्मृत्वा विश्लेष-समये तान् विस्मरेयुः संश्लिष्ट-विषयस्य विश्लिष्ट-विषयस्य च हेयतया अस्य विषयस्य लोक-विसजातीयत्वात्, विश्लेष-दशायां विस्मरण-योग्यता नास्ति, अथ मिलित्वा पश्यामो यदि विस्मरणं सम्भवेद् इत्य् आह । संश्लेषे सति विस्मरणं सम्भवेत् किम् ? तदानीं तत्-सम्भवे विश्लेष-समये विस्मरणम् । सम्भव इति व्यतिरेकोक्तिः । गत्वा ऽगत्य च तेन विना किञ्चिद्-वचो-रहिता ऽस्मि - "तं स्मर, तं विस्मरे" त्य् एव यूयं वदथ, अतस् तं विना मम एकम् अन्यद् वचो नास्ति । अस्याम् एवम् अभिदधत्याम्, निषेधन्ती सख्य् अप्रीणात् - "अस्माकम् इमां तेन मेलयितुं महान् परिश्रमो ऽभूत् एवं मेलयन्तीष्व् अस्मास्व् [[अनां|एनां]] विश्लेषयितुं यतमानासु च अविस्मरणम् अवगाहत किले" ति प्रीता जाता[^3_3_3_3]; इयम् अस्याः निषेधोक्तिं विना हृदयम् अपश्यत् । निर्वृत्तमत्-सखि ![^3_3_8][^3_3_8] - मातृभिर् उच्यमानं हित-वचनं वदन्ती "त्वम् अपि ताभिः सह निषेधसी" त्य् अतिष्ठम्; [[त्वच्चिन्तै|त्वच्-चिन्ता]] तादृशी[^3_3_4_3] लब्धा किल, त्वं त्वत्-प्रकारैव अतिष्ठः, आगच्छ उपविश इत्य् आह; "रावण-प्रेषितो ऽयम्" इति शङ्कितवती, "स्वामि-सकाशाद् आगतो ऽयम्" इति ज्ञात्वा यथा तं प्रशशंस । "अर्हसे च कपि-श्रेष्ठ ! मया समभिभाषितुम्" (रा॰ सु ३६.१०) - "सखीभिः[^3_3_6_3] सुखम् आस्व" इत्य् उक्तानां स्वभाववान् भवसि त्वम् इत्य् आह । "समा द्वादश तत्र अहम्" (रा॰ सुं॰ ३३.१७) इति अपि त्वत्-समीपे वक्तव्यम् आसीत् । सा च सखी, "अन्यैर् उच्यमानं हित-वचनं च अस्याः श्रोत्रं यथा प्राप्नुयात् तथा इयं तिष्ठति किम्" इति ज्ञातुम् अवोचत् किल । ग्राम्याणाम् अपवाद-भयात् खल्व् अहं प्रतिषेधामि इत्य् अत्र आह - किं करिष्यति इत्यादि - तर्हि तव एवम् एव वक्तुम् उचितम् । "ग्राम्या अपवदेयुः" इत्य् अनुक्त्वा "मन्-मनस्य् एवं वर्तते" इति वक्तव्यम् अस्ति चेद् वद इत्य् आह । ग्राम्याणाम् अपवादेन किं कार्यम् ? त्वन्-मनसि कालुष्याभावः खलु मम अपेक्षित इत्य् आह ॥ ३ ॥
 
@@ -136,7 +135,7 @@ The Nāyakī feels tortured and tormented, due to her separation from the Lord. 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'यह अपवाद है' ऐसा मानकर मेरे छोड़ने के सामर्थ्य को कुण्ठित करने वाले प्रीतिवर्धक वे प्रभु कहाँ ? तथा अपवाद मानकर छोड़ने में असमर्थ अत्यन्त अनुरक्ता में किस अवस्था तक पहुँच चुकी हूँ ? इस प्रेम में दोष बुद्धि रखने वाले ये संसारी किस अवस्था में हैं ? एवं उन चचनों की चर्चा करने वाली मेरे समान दुखी सखी तुम किस अवस्था में हो ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 + असुर के आवेश से युक्त शकट को चरण प्रहार से चकनाचूर करने वाले, पूतना के स्तन को गाढ़ आलिंगन पूर्वक पीने वाले, रक्त अधर युक्त भगवान् ने मेरा सर्वस्व अपहरण कर लिया है । मैं, उधर से निवृत्त होकर भी, उनके शिवा दूसरी कुछ भी चर्चा नहीं कर सकती । हे मेरे हित की बात करने वाली सखि ! लोकनिन्दा भी अब मेरा क्या बिगाड़ेगी ? ॥ ३ ॥
@@ -199,5 +198,105 @@ The Nāyakī feels tortured and tormented, due to her separation from the Lord. 
 बल्लुदु ?
 
 ता॥ शकटासुरभञ्जन माडि मायापूतनॆय स्तनवन्नु हीरि अवळन्नु कॊन्द बिम्बाधरनाद स्वामियु नन्न स्त्रीत्वपूर्तियन्नु (गौरववन्नु) अवहरिसिबिट्टनु. बारिबारिगू अवनॊडनॆ संश्लेष माडिद मातन्नु बिट्टु बेरॆ ऒन्दु मातन्नू नानु हेळलारॆनु, हीगिरुवल्लि ऊरिनवर निन्दावचनवु नन्नन्नु एनुमाडबल्लुदु? नन्न पक्षदल्लि निश्चयवुळ्ळ प्रियसखिये ! नीने हेळु ऎन्दु भाववु
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, when the friend asks “Instead of spending your time in something, if you engage in inapt actions, wouldn’t the \[people of the\] town accuse you?”, parAnguSa nAyaki replies “I cannot sustain myself without him; what will the accusations of the people of this world do? \[implies, it will do nothing\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “What will the accusations of the people of the town do to me who is captivated in his very childhood activities of eliminating enemies?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. parAnguSa nAyaki said “*en seyyum Uravar kavvai*” (what will the accusations of these worldly people do?” and her friend asks “Still, should you not seek a remedy for being accused?”; and parAnguSa nAyaki asks “where is emperumAn who created such attachment in me which makes me pursue him even if I know that it is wrong?”, “where am I who is so attached to him that I cannot even withdraw from it even after knowing that it is wrong?”, “Where are those who say that ‘this is wrong’?”; and where are you, my friend, who repeats their words?” \[“where is” implies “what is the state”\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Urndha – rolled over to kill  
+sagadam – Sakata (wheel)  
+udhaiththa – (having just stopped crying for mother’s milk) kicked (to break)  
+pAdhaththan – having divine feet
+
+(that being a little matured age, even in toddler stage)  
+pEy mulai – bosom of the demoniac lady \[pUthanA\]  
+sArndhu – (considering whole-heartedly to be his mother’s bosom) fixing well  
+suvaiththa – consumed (\[the milk\] along with the vital air)  
+sem – reddish  
+vAyan – having divine lips
+
+(by these acts which do not fit his age)  
+en – my  
+niRaiyai – completeness of femininity  
+koNdAn – stole;
+
+(hence)  
+pErndhum peyarndhum – repeatedly  
+avanOdu anRi – other than being together with him  
+Or – any other  
+sol – word  
+ilEn – not having  
+en – having a heart which reflects mine  
+thIrndha – fixated  
+thOzhi – Oh friend!  
+Uravar – of the people  
+kavvai – accusations  
+en – what  
+seyyum – will do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having the divine feet which kicked the Sakata (wheel) which rolled over to kill him; he is having reddish divine lips which consumed the milk from the bosom of the demoniac lady; he stole the completeness of my femininity; I am not having any word other than being with emperumAn; Oh friend who is having a fixated heart which reflects mine! What will the accusations of the people do to me? Implies – Would that bring back my completeness? or would it make me accept anyone other than him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Urndha sagadam udhaiththa pAdhaththan* – Previously – parAnguSa nAyaki‘s friend thought that killing SaktaAsura and consuming pUthanA’s milk and killing her are for “eliminating those demons who were sent by kamsa”; parAnguSa nAyaki thinks “he did these to develop my attachment towards him”. The activities done by him as a loving man, after attaining the matured age and having expertise in such romantic matters, can be said as those which develop attachment towards him. Would those activities done when he was a child be considered as such? Yes – because, developing attachment for her towards him is that which sustains him. She is also thinking that all activities done by emperumAn subsequently also are for her sake as said in thiruviruththam 1 “*enninRa yOniyumAyp piRandhAy*” (You were born in every species).
+- *Urndha sagadam* – It is not rolling now (past) – it had done what it was expected to do. By some life saving fortune, he escaped. Mother yaSOdhA tied a swing by connecting two wheels and let krishNa rest there; like those who are meant for protection of the town themselves steal, the wheel which was there for \[krishNa’s\] protection became possessed with a demon and started rolling towards him. In the insentient wheel, asuras (demons) entered and made it roll towards krishNa to kill him.
+- *udhaiththa pAdhaththan* – The wheel did it’s task and he too got caught in between; it was the alertness of the divine feet which saved him. They saved him from the disaster.
+- *udhaiththa pAdhaththan* – As he lifted his feet being upset for not getting mother’s milk on time, the wheel got kicked and broke into pieces; it is said in SrIvishNu purANam 5.6.1 “*sthanyArthI brahrurOdhaha*” (desiring for mother’s milk, he cried and lifted his feet). They are the same divine feet which are our refuge, which remove our unfavourable aspects too. The killing of SakatAsura can be compared to his killing of kamsa at a matured age, when compared to killing of pUthanA. When Sakata (wheel) comes to attack, at least some one can notice and stop that; but when pUthanA assumed the form of his mother and tried to kill him, no one could have stopped her – it is like the mother herself giving poison to her child.
+- *pEy mulai* … – When the toddlers come in contact with their mothers’ bosoms, milk will start secreting; they would drink the milk and out of gratitude, would look at their mothers’ face and smile; similarly, when pUthanA came as his mother and tried to breast feed him, he too like any ordinary child, went under her bosoms, consumed her milk, looked at her face and smiled revealing his reddish lips. It is said in perumAL thirumozhi 7.7 “*mazhalai mennagai idai idai aruLA vAyilE mulai irukka en mugaththE*” (while drinking milk, krishNa was looking at my face frequently and smiling innocently). As said in periya thirumozhi 3.1 “*uyirai vaRRa vAngi uNda vAyAn*” (one who is having the mouth which sucked and consumed the vital air of pUthanA), he consumed the milk such that he extracted milk as well as her life.
+- *ennai niRai koNdAn* – By one act, he defeated two women. He was better towards one who was inimical towards him even more than one who is desirous of him; he killed her at once and he is killing me slowly. I can listen to your good advice only if either he stops one of his acts \[torturing me\] or I should not have lost an aspect \[of completeness\].
+
+When asked “Alright, if you are at this state, why don’t you forget him, think about some worldly matters and spend your time in something else? Whatever may be lost, is one’s completeness worthy of losing?”, parAnguSa nAyaki says,
+
+- *pErndhum peyarndhum* – Only if forgetting is part of remembering, I can remain peacefully. periya thirumozhi 9.3.3 “*Edhu seydhAl maRakkEn*” (What can I do to forget him?); worldly people will remember when being together with worldly matters and will forget when separated – this is due to the inferior nature of the matter which was together and separated. Since emperumAn is totally different from worldly matters, he could not be forgotten even in separation, so, she says “let me see if I can forget him after uniting with him”. Can he be forgotten after uniting with him? No – only if that is possible, he could be forgotten in separation \[so, forgetting him is never possible for AzhwAr\].
+- *pErndhum peyarndhum* – Go and come (keep roaming around).
+- *avanOdu anRi Or sollilEn* – As you are saying “forget him, remember him”, everything is related to “him” – thus I have no other words. Hearing this the friend becomes very pleased thinking “the efforts I took in uniting her with him and the resulting bonding is so strong that even if I who united her with him, try to make her forget him, it is not happening”.
+
+parAnguSa nAyaki, observed the heart of her friend through her friend’s words which stop her from engaging in madal.
+
+- *thIrndha en thOzhi* – Seeing that you were also giving advice like the mothers, I thought “you too are stopping me like them”, but now that your thoughts are like this, you are behaving according to your nature, I welcome that; as sIthA initially thought hanuman to be sent by rAvaNa, and later realised that he was sent by perumAL (SrI rAma) and praised him; SrI rAmAyaNam sundhara kANdam 36.10 “*arha sEcha kapiSrEshta mayA samabhibhAshithum*” (Oh hanuman! As you have come from SrI rAma, I can share confidential matters with you). You too are like dear friends who are explained in “*sakIbhissukamAsva*” (Be joyful with your friends). I could share everything with you as in SrI rAmAyaNanam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham*” (I remained in SrI rAma’s palace for twelve years enjoying all pleasures). Her friend spoke in this way \[advising to stop engaging in madal\] to check the state of parAnguSa nAyaki if she is hearing the advise of others.
+
+The friend says “I am only advising you being fearful about the accusations of the people”, and parAnguSa nAyaki replies,
+
+- *en seyyum* … – This is what I can tell you. Don’t tell me “people will hurl accusations. If you think that is what you think, tell me. I don’t care about the accusations of others. But I don’t want any worries in your heart”.
+</details>
 </details>
 </details>

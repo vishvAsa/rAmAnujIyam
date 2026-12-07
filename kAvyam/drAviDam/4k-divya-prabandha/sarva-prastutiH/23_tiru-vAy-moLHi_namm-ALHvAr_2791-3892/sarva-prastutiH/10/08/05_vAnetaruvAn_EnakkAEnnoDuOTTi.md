@@ -1,7 +1,6 @@
 +++
 title = "०५ वानेतरुवान् ऎनक्काऎन्नोडुऒट्टि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६४ - ०५</summary>
 
 वानेतरुवान् ऎनक्काऎन्नोडुऒट्टि  
@@ -32,7 +31,7 @@ and removing the karma that causes confusion.
 जेनु तुम्बिद तोटगळिन्द सुत्तुवरिदिरुव सुन्दरवाद तिरुप्पेर् नगरदल्लि नॆलॆसिरुव सर्वेश्वरनु लोकगळॆल्लवू अवरिगॆतक्कवल्ल ऎन्दुऎणिसि, वैकुण्ठवन्ने कॊडुववनागि, ”मांस दिन्दकूडिद नन्न सण्णशरीरदल्लि नीनुसेरबेड,” ऎन्दु हेळिदरू, ”नानु सेरिये तीरुवॆनु”. ऎन्दु प्रतिज्ञॆमाडि, वैकुण्ठवन्नु ननगॆकॊडुमदक्कॆ तडॆयागिरुव पुण्यवॆन्दू, पापवॆन्दू हेळ ल्पट्ट कर्मगळन्नु ताने होगलाडिसिदनु. इन्नुनाम चिन्तिसुमदेनू इल्ल. ऎन्दु समाधान पडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रम्यालि-पूर्ण-वन-वत्-[[श्रूयभिधा|श्र्य्-अभिधा]]-पुरीशः
 वैकुण्ठम् एव मम मय्य् उदितोक्ति दित्सुः ।
@@ -167,5 +166,130 @@ Rid me of all impediments, the fruits of my past actions.
 \(ii\) The Lord’s ardent fervour in taking the Āḻvār to Heaven is admirably elucidated here. He has taken a vow to grant the Āḻvār, the high Heaven, failing which He would forfeit His commanding position as the Lord of Heaven. This is indeed comparable with the solemn pledges the Lord had made during His incarnation as Rāma, once in regard to His crossing over to Laṅkā, through the sea, along with His army, and again, during His encounter with Rāvaṇa. The first oath was: “Adhya me maraṇam vāpi tharaṇam Sāgarasya vā” (either I get across the ocean or give up my life); the second one was: ‘Arāvaṇamarāmaṃ vā’ (either Rāvaṇa or Rāma shall cease to be).
 
 \(iii\) No doubt, the Lord was intent upon taking the Āḻvār bodily to Heaven but He had to yield to the Āḻvār’s persistent demand to give up the idea. The next best He could do was to delve, with great delight, into the foul, fleshy body of the Āḻvār and cut out, *suo moto* (of His own accord) the ills and evils, separating the Aḻvār from Him. ‘puṇya’ (merit, accrued by dint of one’s good deeds) is but a gold fetter while ‘Pāpa’ (sin or demerit devolving from bad deeds) is an iron fetter. A gold fetter is a fetter, all the same, and thus it is as much an impediment as the iron fetter, which sin is.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “emperumAn who is in thiruppEr nagar vowed to me that he has decided to bestow me thirunAdu (paramapadham), and eliminated the hurdles which make me perplexed”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEn Ey – abundance of beetles  
+pozhil – having garden  
+then – beautiful  
+thiruppEr nagarAn – one who resides in the city named thiruppEr  
+enakku – for me  
+vAnE tharuvAn Ay – vowing to bestow me paramapadham  
+ennOdu – with me  
+otti – taking oath  
+Un Ey – abundance of flesh  
+kurambai idhan uL – inside this body which is a skeleton
+
+(without any request from my side)  
+inRu – today  
+thAnE – on his own  
+pugundhu – arrived and entered  
+thadumARRam – reason for the perplexity (in his separation)  
+vinaigaL – puNya (virtues), pApa (vices)  
+thavirththAn – eliminated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is residing in the beautiful city named thiruppEr which is having garden filled with beetles, vowing to bestow me paramapadham, taking oath with me, on his own, arrived and entered inside my body which is a skeleton filled with abundance of flesh, and eliminated puNya and pApa which are the reason for our perplexity. thEn also indicates honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAnE tharuvAn enakkAy* – To be ready to bestow paramapadham to me. He stopped engaging me in his service here; saying “the abodes of brahmA et al do not fit AzhwAr’s greatness”, he eliminated that as well; he decided to bestow the abode of nithyasUris to me, a samsAri.
+- *ennOdu otti* – Taking an oath along with me. Vowing along with me as said in SrI rAmAyaNam yudhdha kANdam 21 “*arAvaNam vA arAmam vA*” (You are going to see this world either without rAvaNa’s presence or rAma’s presence), while I did not desire for it. Vowing with me saying “I will bestow you emmAvIdu (the great paramapadham)” to me who said in thiruvAimozhi 2.9.1 “*emmA vIttuth thiRamum seppam*” (I won’t ask for the form of liberation that is great in all ways).
+- *Un Ey …* – emperumAn says – if I delayed thinking “I would like to carry you to paramapadham with this body”, will I remain content to carry you without the body?
+- *Un Ey …* – Just as a thirsty/tired person will immerse fully in a pond, emperumAn immersed fully into my body instead of just superficially mixing with my body which is abundant with flesh and is the abode of the AthmA. Without separation even for a moment as said in thiruvAimozhi 10.7.8 “*enadhudalE* *arumA mAyaththenadhuyirE manamE vAkkE karumamE orumA nodiyum piriyAn*” (emperumAn, being the cause for all entities which are controlled by time, to acquire me, is not separating even for a fraction of a moment from thirumAlirunjOlai hill, thiruppARkadal , my head, paramapadham where he is residing as Sriya:pathi as said in “*SriyAsArdham*“, invigorating periya thirumalai, my body, my AthmA which is united with the insurmountable, great, amazing prakruthi, my mind ,speech and action).
+- *inRu* – There was no such thought yesterday.
+- *thAnE* – emperumAn who is not bound by karma. AzhwAr had great attachment for body \[matter\] since time immemorial and never left it; now, as AzhwAr developed attachment towards emperumAn, emperumAn who is not attached to matter, came and entered AzhwAr’s body.
+- *idhan uL pugundhu* – Only if AzhwAr were unsure about next step like emperumAn, will he not see the defects in this body? \[AzhwAr is seeing his own body to be defective, while emperumAn likes it\]
+- *thAnE …* – Does he voluntarily enter but subsequently let me also act favourably towards him \[for my benefits\]? \[No, he himself takes care of everything\]
+- *thadumARRa …* – He eliminated the sins which separate me from him and cause perplexity in me. They are explained as in thiruvAimozhi 10.7.10 “*pongaim pulanum …*” (five types of rising, enjoyable aspects such as sound, touch, form, taste and smell, five traps such as eye, ear, nose, tongue and skin which are gyAnEndhriyams, five karmEndhriyams (senses of action) which help in engaging in such aspects, pancha bUthams such as earth, water, air, fire and ether which are the abodes for Sabdha etc and which are the cause for the body which holds the senses, primordial matter which is closely bound with AthmA in this samsAram, mahAn which facilitates creation, ahankAra which facilitates ego/intellect and mind which is the cause for sankalpa).
+- *thEn Ey …* – emperumAn who has thiruppEr nagar which is having garden with abundance of honey, has entered my body and is not leaving it even for a moment; what shortcoming he had to be fully engaged with me in this manner?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “emperumAn who is in thiruppEr nagar vowed to me that he has decided to bestow me thirunAdu (paramapadham), and eliminated the hurdles which make me perplexed”.
+
+*vAnE tharuvAn enakkA ennOdu otti*  
+*UnEy kurambai idhanuL pugundhu inRu  
+thAnE thadumARRa vinaigaL thavirththAn  
+thEnEy pozhil thenthiruppEr nagarAnE*
+
+emperumAn who is residing in the beautiful city named thiruppEr which is having garden filled with beetles, vowing to bestow me paramapadham, taking oath with me, on his own arrived and entered inside my body which is a skeleton filled with abundance of flesh, and eliminated puNya and pApa which are the reason for our perplexity. thEn also indicates honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। इप्पडिप् पुरुषार्त्तत्तैक् कॊडुप्पदऱ्काग ऎऩ्ऩुडैय ऎल्ला विरोदिगळैयुम् पोक्किऩाऩ् ऎऩ्गिऱार्।
+
+*वाऩे तरुवाऩ् ऎऩक्का ऎऩ्ऩोडु ऒट्टि*  
+*ऊऩेय् कुरम्बै इदऩुळ् पुगुन्दु इऩ्ऱु*  
+*ताऩे तडुमाऱ्ऱ विऩैगळ् तविर्त्ताऩ्*  
+*तेऩेय् पॊऴिल् तॆऩ्दिरुप्पेर् नगराऩे*
+
+वण्डुगळ् निऱैन्द पॊऴिलैयुडैत्ताय् अऴगियदाऩ तिरुप्पेर् नगरिले ऎऴुन्दरुळि इरुप्पवऩ्, ऎऩक्कुप् परमबदत्तैये तरुवदाग ऎण्णि, ऎऩ्ऩोडु सेर्न्दु सबदम् सॆय्दु मांसम् निऱैन्द कूडाऩ इन्द सरीरत्तुक्कुळ्ळे इऩ्ऱु ताऩे वन्दु पुगुन्दु, अवऩैप् पिरिन्दु नाम् तडुमाऱुवदऱ्कुक् कारणमाऩ पुण्य पाबङ्गळैप् पोक्किऩाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+तिरुप्पेर् नगरदल्लिरुव ऎंपॆरुमानरु ननगॆ तिरुनाडन्नु (परमपदवन्नु) अनुग्रहिसलु शपथ माडिद्दारॆ. नन्नन्नु कंगालागि, दिग्भ्रांतनन्नागि माडुव ननगिरुव अनेक तॊंदरॆगळन्नु अवरु निवारिसिद्दारॆ.  
+***वाने तरुवानॆनक्काय् ऎन्नोडॊट्टि,  
+ऊनेय् कुरुम्बैयिदनुळ् पुगुन्दु, इन्‍ऱु  
+ताने तडुमाऱ्ऱ विनैगळ् तविर्त्तान्,  
+तेनेय् पॊऴिल् तॆन् तिरुप्पेर् नगराने ॥***  
+अनेक जीरुंडॆगळन्नु हॊंदिरुव तोटगळिंद कूडिद सुंदरवाद नगरवाद तिरुप्पेर् नल्लि ऎंपॆरुमानरु वासवागिद्दारॆ. ननगॆ परमपदवन्नु करुणिसुवुदागि भरवसॆयन्नु कॊट्टु, नन्नॊंदिगॆ प्रतिज्ञॆ माडि, अवनु तानागिये नन्न मूळॆ, मांसगळिंद तुंबिरुव देहदॊळगॆ बंदु प्रवेशिसि, गॊंदलगळिगॆ कारणवाद नन्न पाप, पुण्यगळन्नु निवारिसिद्दानॆ. इल्लि तेन् ऎंदरॆ जेनु ऎंदू अर्थवागबहुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  “तिरुप्पेर् नगर्लो उन्न भगवानुडु नन्नु बाधपॆट्टे अड्डंकुलनु तॊलगिंचि नाकु तिरुनाडु (परमपदं) नि प्रसादिंचालनि निर्णयिंचुकुन्नारनि नाकु माट इच्चाडु.
+
+वाने तरुवान्‌ ऎनक्का ऎन्नोडॊट्टि  
+ऊनेय्‌ कुरंबै इदनुळ्‌ पुगुंदु इन्ऱु  
+ताने तडुमाऱ्ऱ विनैगळ्‌ तविर्तान्‌  
+तेनेय्‌ पॊळिल्‌ तॆन्‌ तिरुप्पेर्‌ नगराने
+
+तुम्मॆदलु समृद्दिगा विहरिस्तुन्न तोटलतो चुट्टुमुट्टि उन्न तिरुप्पेर्  अने अंदमैन नगरंलो निवसिस्तुन्न भगवानुडु नाकु परमपदान्नि अनुग्रहिस्ताननि माट इच्चारु. मांसमु यमुकलतो कूडिन ई  ना शरीरंलोकि स्वयंगा वच्चि प्रवेशिंचि, ना कष्टालकु कारमैन पाप पुण्यालनु तॊलगिंचारु. ‘तेन्’ अनगा तेनॆ अनि अर्थमु.
+</details>
 </details>
 </details>

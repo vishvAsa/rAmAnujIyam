@@ -1,7 +1,6 @@
 +++
 title = "१० चक्करत्तण्णलेयॆन्ऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९८ - १०</summary>
 
 सक्क रत्तण् णलेयॆऩ्ऱु  
@@ -18,7 +17,7 @@ title = "१० चक्करत्तण्णलेयॆन्ऱु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चक्र-स्वामिन् इति [[नत्रीभूय|नम्रीभूय]] नेत्र-जले प्रवहति, पार्श्वे ऽवलोक्य स्थित्वावसन्नः पापिष्ठो ऽहं द्रष्टुं न शक्नोमि । पूर्ण-ज्ञान-मूर्तिं वेद-दीपम्, मद्-उचित-ज्ञान-नेत्राभ्यां दृष्ट्वा ऽऽलिङ्गामि ॥ १० ॥
 </details>
@@ -37,7 +36,7 @@ I want to see you with my eye of knowledge and embrace you:
 चक्रायुधधारियाद स्वामिये ऎन्दु मनःक्लेशगॊण्डु, कण्णुगळल्लि नीरु तुम्बिसिकॊण्डु, ऎल्ला कडॆयू नोडुत्ता इरुत्त, सङ्कटपडुत्तिद्देनॆ. पापियाद नानु \(स्वामियन्नु\) काणलिल्ल. अपरिमितवाद ज्ञानस्वरूपियाद वेदगळन्नु बॆळगिसुववनन्नु ननगॆ तक्कुदाद ज्ञानद कण्णुगळिन्द कण्डुकॊण्डु \(अवनन्नु\) आलिङ्गिसिकॊळ्ळुत्तेनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निपत्य [[घृत|धृत]]-चक्र-राड् इति दृग्-अश्रु-[[पुरोद्गमं|पूरोद्गमं]]
 विलोक्य स-विधे स्थितो न स-विषादम् ईक्षे [[ऽप्यधी|??]] ।
@@ -131,13 +130,13 @@ The One who is supreme knowledge personified, by Vedas illumined.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 दर्शनालाभे विस्मरणेन जीवनस्य विरोधिनी ममानुरूपैका ज्ञान-दृष्टिः कुतः सञ्जातेत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 चक्र-स्वामिन् इति नम्रीभूय - श्रीसुदर्शनं प्रदर्श्य मां [[लेखितवन्नित्येतदुक्त्या|लेखितवान् इत्य्-एतद्-उक्त्या]] भूमौ निपत्य । नेत्र-जले प्रवहति - नेत्रयोर् जले ऽधिके सति । अस्यावसादस्यावधिर् दृश्यते नेत्र-जलेन । पार्श्वे ऽवलोक्य स्थित्वावसन्नः - आगमनस्य सम्भावनाया योग्यां दिशम् अवलोक्य स्थित्वा क्षोभं प्राप्तः । "परमापदम् आपन्नः" (विष्णुधर्मे) इत्येतद्-अवधिः किल । पापिष्ठो ऽहं द्रष्टुं न शक्नोमि - आपत्-सखत्वे ऽपि, महा-पापित्त्वाद् अहं दर्शनं न प्राप्तः ।
 
@@ -146,7 +145,7 @@ The One who is supreme knowledge personified, by Vedas illumined.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दर्शनका लाभ न होने पर विस्मरण युक्त होकर रहनेके विरुद्ध, अब मेरी ज्ञानदृष्टि कैसे हो गई; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -204,5 +203,85 @@ The One who is supreme knowledge personified, by Vedas illumined.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If, in spite of all the efforts of the Āḻvār to see the Lord outwardly, He abstained from the Āḻvār the other alternative would be for him to forget all about the Lord and carry on as before. But then, the Lord has endowed the Āḻvār with the appropriate knowledge and is perpetually in front of his mind’s eye. Forgetting the Lord is, therefore, out of the question. And so, there are two distinct facets in the Āḻvār, namely, God-love (Prema) and knowledge (Jñāna); the former makes him intensely long for external perception of the Lord, formal worship with flowers etc, as distinguished from a mere mental rapport with the Lord, which always subsists by virtue of the Alvar’s profound knowledge (Jñāna)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram, AzhwAr becomes distressed thinking “How is this internal vision occurring which affects my joy of being forgetful of him when he is not seen physically?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “When I desired to see emperumAn who is known from vEdham, with his divine hand and chakra, and did not get that physical vision, should he shine in my internal vision, making it impossible for me to forget him and sustain myself?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+chakkaram – manifesting the beautiful combination of your divine hand and the chakra  
+aNNalE – Oh my lord who enslaved me!  
+enRu – saying this  
+thAzhndhu – falling down on the ground (due to not being able to enjoy him)  
+kaN nIr thadhumba – having overflowing tears  
+pakkam nOkki – looking around  
+ninRu – remained  
+alandhEn – anguished;  
+pAviyEn – I who am a sinner (sins, which stop me from seeing him)  
+kANginRilEn – unable to see him;
+
+(but to not forget him, at this stage)  
+mikka gyAna mUrththiyAya – being natural embodiment of boundless knowledge  
+vEdham viLakkinai – one who is seen through the lamp of vEdham  
+en – for me (who desires to see him physically and anguishing due to that)  
+thakka – matching  
+gyAnam – gyAnam (wisdom)  
+kaNgaLAlE – eyes  
+kaNdu – see  
+thazhuvuvan – will embrace him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying “Oh my lord who enslaved me by manifesting the beautiful combination of your divine hand and the chakra!”, falling down on the ground and having overflowing tears, I remained anguished; I who am a sinner, was unable to see him; with my matching gyAnam as the \[internal\] eyes, I will embrace emperumAn who is the natural embodiment of boundless knowledge and is seen through the lamp of vEdham. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom also became the cause for anguish.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *chakkaraththaNNalE enRu thAzhndhu* – Falling on the ground saying “Oh lord who enslaved me showing your divine chakra!”.
+- *kaN nIr thadhumba* – To have overflowing tears in the eyes. The limit of AzhwAr’s sorrow is known from his tears.
+- *pakkam nOkki ninRu alandhEn* – Looked eagerly at the direction from where he is likely to come and became vexed \[due to his not coming\]. As described in vishNu dharmam 68 “*paramApadhamApanna:*” (fell in great danger).
+- *pAviyEn kANginRilEn* – Though in great danger \[deserving to be helped by him\], since I was a great sinner, I did not get to see him.
+
+Though I am unable to see him, did I at least become saved by forgetting him due to his not shining in my heart?
+
+- *mikka gyAna mUrththiyAya* – one who is the embodiment of complete knowledge.
+- *vEdha viLakkinai* – One who is seen through the lamp of vEdham; also explained as – one who is revealed in vEdham.
+- *en thakka* … – Matching my nature, I will have an internal vision and through that I will see emperumAn and enjoy him. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom in the heart also became the cause for anguish. The gyAnam (knowledge) and bhakthi (devotion) explained in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (emperumAn blessed faultless gyAnam and bhakthi), became the hurdles themselves. AzhwAr says “Do I even need this knowledge which matches my stature, which stops me from forgetting him and sustaining myself?”.
+</details>
 </details>
 </details>

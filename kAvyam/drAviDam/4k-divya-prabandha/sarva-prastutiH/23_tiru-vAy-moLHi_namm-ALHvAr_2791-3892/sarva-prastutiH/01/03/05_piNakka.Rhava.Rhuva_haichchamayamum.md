@@ -1,7 +1,6 @@
 +++
 title = "०५ पिणक्कऱवऱुव हैच्चमयमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१७ - ०५</summary>
 
 पिणक्कऱ अऱुवगैच् चमयमुम् नॆऱियुळ्ळि युरैत्त,  
@@ -37,7 +36,7 @@ the desires of your senses will go away:
 विरोधगळिन्द तुम्बिरुव अपरूपरीतिय आरु मतगळन्नू अवुगळ मार्गगळन्नू परिशीलिसि हेळिद लॆक्कविल्लदष्टु कल्याणगुणगळुळ्ळवनू, अन्तविल्लदवनू, आदियू आद, दिव्यसुन्दरनाद भगवन्तनल्लि नमस्कारदॊडनॆ कूडिद भक्तिमार्गद दारियल्लिद्दुकॊण्डु, इतर मार्गगळन्नु बिट्टुकॊट्टु, बन्धनवन्नु कडिदुहाकलु अवन \(स्वामिय\) ज्ञानवन्नुण्टुमाडिकॊण्डु अरितवरागि, सॊरगदॆ इरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 षोढा प्रख्यात-तत्-तत्-समय-कलह-संशान्तये वेद-[[मार्ग|मार्गं]]
 ज्ञात्वा [[वक्तु|वक्तुं]] विमृश्यानवधिक-सु-गुणाब्धेर् अनन्तस्य तस्य ।
@@ -47,8 +46,10 @@ the desires of your senses will go away:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारत्नावली |  
-एवं षट्समयैश्व वादसरणिर्नश्येदिति श्रीघरो वेदान्तार्थ सुधारसं हि भगवान् कल्याणशीलोऽब्रवीत् । आदिश्वान्तविवर्जितः किल हरिस्तद्भक्तिमार्गं शुभं - प्राप्यानन्यपरायणाश्च भवत प्रध्वस्तकर्माशयाः ॥
+एवं [[षट्टमय्य|षट्-समयैश् च]] वाद-[[सरणिर्नदिति|सरणिर् नश्येद् इति]] श्रीधरो  
+[[वेदानार्थसुधारसं|वेदान्तार्थ-सुधा-रसं]] हि [[भगर्वा|भगवान्]] कल्याण-शीलो ऽब्रवीत् ।  
+[[आदिष्टान|आदिश् चान्त-]]विवर्जितः किल [[हरिसद्दक्ति|हरिस् तद्-भक्ति-]]मार्गं शुभं  
+प्राप्यानन्य-परायणाश् च भवत [[प्रध्वस्तकराशयाः|प्रध्वस्त-कर्माशयाः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -165,7 +166,7 @@ The eternal Lord, the lovely Primate possessing the Six principal attributes of 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:5. Through the bhakti mārga, one can obtain the Lord Śrīman Nārāyaṇa**
 
@@ -280,17 +281,100 @@ For all the people, the knowledge may be incurred with demerits because of the b
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति अवक्कॆ शमयमुम्- आरुविधवाद सम मगळू (षण्मत गळू), पिणक्कु अज-तम्म तम्म विवादगळन्नु बिडुवन्तॆ, नॆ-वेद मार्गवन्नु, उळ्ळि-चॆन्नागि परिशीलिसि, उरैत्त (गीतादि शास्त्रद्वार) उपदेशिसिद; कणक्कु अणु- सङ्ख्यातीतवाद (असङ्ख्यातवाद), नलत्त 
-तृतीय दशक. 
-29 
-र्न कल्याणगुणगळुळ्ळ, अन्समिल् आप्तविल्लद, आदि जगत्कारण वस्तु वाद, अम्-सर्वलक्षणसन्ननाद, बगर्व - ज्ञानशक्रादि षड्गुण विशिष्टनाद भगवन, वणक्कु नमस्कारादिगळन्नु, उडै-हॊन्दिरुव, तवनॆ 5 -भक्ति प्रपत्तिगळ, म-मार्गदल्लि, निम्मु-निन्तु, पुनॆ-बेरॆ मार्गगळॆम्ब, कळ्ळि-कळॆगळन्नु, कट्टु-कित्तु हाकि, अवनु - अवन विषयवाद, उणवुकॊण्डु भक्तिरूप ज्ञानदमूलक, उणर्‌ न्नु- परिशीलिसि, पळ्ळि – करवासनारूपवादपाशवु, अ-नाशहॊन्दुवन्तॆ, उणक्कु र्नि ऒणगिसिरि (अदन्नु ध्वंसमाडिरि).
+(५) पिणक्क वुवक्कॆ क्षमॆ.यम नॆडॆयुळ्ळियुरै,  
+कणक्करु नलननन्द मिलादियमृ गर्व,  
+वक्कुडै, इवनॆवरिनिस्टु प्रनेति कळ्ळॆकट्टु,  
+उक्कु मि९ पय ववनुडैयुणव ॥
 
-ता॥ ईप्रकार आरुवुतगळिगू इरुव परस्पर विवादसरणियु नष्टवागुवन्तॆ वेदवेदान्न मार्गवन्नु चॆन्नागि परिशीलिसि (गीतादि शास्त्ररूपदिन्द) उपदेशिसिदवनागियू, असङ्ख्यात सकलकल्याण गुण विशिष्टनागियू, अनरहितनाद जगत्कारणवस्तुवागियू इरुव भगव आन प्रणामादिगळॊडनॆ कूडिद भक्ति मार्गदल्लि स्थिरवागि निन्तु, बाह्य मार्गगळन्नु बिट्टु, समाचीनवाद भगवद् ज्ञानदिन्द चॆन्नागि अवन महिमॆयन्नु विवेचनवाडि, वासनारूपवाद करापाशवन्नु ध्वंस 
-माडिरि,
+**ता॥** ई प्रकार [[आरुवुतगळिगू|आरु-मतगळिगू]] इरुव परस्पर-विवाद-सरणियु नष्टवागुवन्तॆ [[वेदवेदान्न|वेद-वेदान्त]]-मार्गवन्नु चॆन्नागि परिशीलिसि (गीतादि-शास्त्र-रूपदिन्द) उपदेशिसिदवनागियू, असङ्ख्यात-सकल-कल्याण-गुण-विशिष्टनागियू, अन्त-रहितनाद जगत्कारण-वस्तुवागियू इरुव [[भगव आन|भगवन्तन]] प्रणामादिगळॊडनॆ कूडिद भक्ति-मार्गदल्लि स्थिरवागि निन्तु, बाह्य-मार्गगळन्नु बिट्टु, समीचीनवाद भगवद्-ज्ञानदिन्द चॆन्नागि अवन महिमॆयन्नु [[विवेचनवाडि|विवेचन माडि]], वासनारूपवाद [[करापाशवन्नु|कर्म-पाशवन्नु]] ध्वंसमाडिरि.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As regards the concrete manner of worshipping the Supreme Lord, the Āḻvār, calls upon the fellow beings to tread the path of ‘Bhakti’ (God-love of melting tenderness of heart) indicated by the Lord Himself in His ‘Song Celestial’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पिणक्कऱ अऱुवकैच् चमयमुम् नॆऱियुळ्ळि उरैत्त  
+कणक्कऱु नलत्तऩऩ् अन्तमिल् आतियम् पकवऩ्  
+वणक्कुटैत् तवनॆऱि वऴिनिऩ्ऱु पुऱनॆऱि कळैकट्टु  
+[[P100]] उणक्कुमिऩ्, पचैयऱ अवऩुटै उणर्वु कॊण्टुणर्न्ते.  
+
+piNakkaRa aRu-vagaic-camayamum neRi uLLi uraitta kaNakkaRu nalattanan antam-il Adi am-bhagavan vaNakkuDait-tava neRi vazhi ninRu puRa neRi kaLai kaTTu uNakkumin paSai aRa avanuDai uNarvu koNDu uNarndE.
+
+antam-il Adi em-bhagavan, aRu vagaic-camayamum neRi uLLi, piNakku aRa uraitta kaNakkaRu nalattanan. avanuDai uNarvu koNDu uNarndu, vaNakkuDai tava neRi vazhi ninRu, puRam neRi kaLai kaTTu, paSai aRa uNakkumin - In order to resolve this dispute once and for all, emperumAn who is the Creator of all and who is endowed with infinite auspicious qualities, and who naturally possesses infinite knowledge etc., analysed the six non-vedic faiths compared to the path shown by the veda-s, and showed us through His own words (through the gItA) that the path of devotion to Him to the exclusion of all other paths, is the correct path to follow. Realize this truth shown by Him very clearly, and completely detach yourself from all other attachment. svAmi DeSikan captures the essence of this pASuram through the phrase "svaprabodha pradatvAt" - Because He gives us the true knowledge about Himself through SAstra-s such as the gItA - piNakkaRa aRu vagaic-camayamum neRi uLiLi uraitta kaNakkaRu nalattanan. (Even though He is the same One who created the diverse faiths) He has revealed the true knowledge about Himself through His own words in the form of the gItA, the pA'ncarAtra, etc. He is a sulabhan (recall the guNam at the daSakam level) because He has made this information available to us through these easy means, so that we can be free of confusion, and attain Him through the path He has shown us. The gItA makes it crystal clear that we should not follow the tAmasic and rAjasic grantha-s, but should follow the sAttvic texts, that we should do all our actions by dedicating any benefit to Him alone, and that worship of anya devatA-s is for those with inferior intellect.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRuvagaich chamayamum piNakku aRa – Removing the confusions which are in the six philosophical systems and eliminating the debate of such philosophers with vaidhikas (the followers of vEdham)  
+neRi – the path of vEdham  
+uLLi – analysed  
+uraiththa – mercifully spoken/explained  
+kaNakkaRu nalaththanan – unlimited auspicious qualities such as audhArya (generosity), Asritha vAthsalya (motherly forbearance towards the surrendered persons) etc  
+andhamil – endless  
+Adhi – eternal since he is the cause of everything  
+am – hEya prathibatan (rivalling all inauspicious aspects)  
+pagavan – bhagavAn who is the abode of auspicious qualities such as gyAnam, sakthi etc  
+vaNakku – nama: etc (worshipping)  
+udai – having  
+thava neRi vazhi – bhakthi mArgam (path of bhakthi)  
+ninRu – being stable  
+puRa neRi – giving up useless paths as explained in muNdaka upanishath “*anyA vAchO vimunchatha*” (give up talking about the other aspects)  
+kaLai – weed  
+kattu – removing  
+avanudai – in his matters  
+uNarvu koNdu – through bhakthi rUpa gyAnam (knowledge matured into devotion)  
+uNarndhu – having seen  
+pasai – attachment due to vAsanA (impressions)  
+aRa – to remove  
+uNakkumin – eliminate it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn who is eternal (being the cause), who is endless, who is filled with auspicious qualities such as audhAryam, Asritha-vAthsalyam etc., who is rivalling all inauspicious qualities, analysed the vEdham and compassionately eliminated the confusions which existed between avaidhikas (followers of six philosophical systems mainly) and vaidhikas.  Being situated in such bhakthi yOgam explained in srI bhagavath gIthA, understanding the glorious aspects of bhagavAn, giving up attachments to other paths which are like weeds, giving up focus on everything other than emperumAn, with the help of devotion towards him and seeing him, one should eliminate such attachments fully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+To eliminate the confusion between the unfavourable persons who follow the six philosophies and the favourable ones who follow vEdham, he \[bhagavAn\] himself who is omniscient naturally, yet analyzed thoroughly and presented in srI bhagavath gIthA that
+
+- he (bhagavAn) is the object of all of vEdham
+- the vEdham is blemishless due to its being not created by any one and
+- these six philosophies which speak contrary to vEdham are not authoritative source of information
+
+So, giving up attachments to worldly pleasures, through bhakthi yOgam, approach bhagavAn who compassionately revealed the important principles of vEdham. How to give up worldly pleasures? Contemplate on the most auspicious qualities of bhagavAn which are explained in gIthA and after understanding his glories, give up the attachment to worldly pleasures which are insignificant.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *piNakkaRa aRuvagaich chamayamum* – In the arumpadham, the six systems are listed as sAkya (baudhdha), ulUkya (vaisEshika), akshapAdha (naiyyAyika), kshapaNaka (jaina), kapila (sAnkya), pathanjali (yOga)
+- *neRi uLLi uraiththa* – Just like someone who does not have full understanding will analyse it thoroughly and explain, emperumAn too analysed the subject matter of vEdham deeply and then explained. Even though he can explain it instantaneously, out of great attachment towards the well-being of arjuna, if he says quickly, someone may complain that “krishNa explained the principles quickly without thinking through”. To avoid such fault-finding by others, he analysed it thoroughly and explained the same.
+- *kaNakkaRu nalaththanan* – It can be said as – He has unlimited auspicious qualities or he has unlimited attachment towards arjuna (and his devotees). No one requested him to explain these principles – it was out of motherly affection that he revealed these important principles.
+- *andhamil* – endless. When someone says something just out of love/attachment, would that be true/beneficial? He is endless. Only when there is binding of karmA through birth/death, there is expansion/contraction of gyAnam (knowledge). Since, he is endless, he is akarmavasyan (not controlled by karmA).
+- am pagavan –  The word bhagavAn truly rests on srIman nArAyaNan only. It is attributed on persons who have some minor glories (brahmA, vyAsa bhagavAn, vAlmIki bhagavAn et al) – those are just for praising such qualities as explained in srI vishNu purANam 6.5.77 “*anyathra hyupachAratha*:” (In case of others such as dhEvas et al the term ‘bhagavAn‘ is used as ceremonial glorification).
+- *am pagavan vaNakkudaith thavaneRi vazhininRu –* This bhakthi yOgam explained by bhagavAn in gIthA is most enjoyable since bhakthi is focussed on glorifying bhagavAn’s auspicious qualities. Just as how materialists \[those who are not devoted to emperumAn\] would enjoy embracing a woman (being fully immersed in it), devotees would enjoy glorifying bhagavAn’s qualities. Here, AzhwAr uses “*vaNakkudai*” since krishNa said in srI bhagavath gIthA 9.34 “*mAm namaskuru*” (offer obeisances to me). AzhwAr indicates bhakthi through the word “thava” (thapas) since
+  - bhakthi is a special state of gyAnam.
+  - It is also based on muNdaka upanishath 1.1.10 “*yasya gyAnamayam thapa:*” (brahmam’s thapas/sankalpam is filled with gyAnam) – gyAnam and thapas are thus related.
+  - It is also based on bhagavAn considering such devotee’s prEma (devotion) itself as thapasya (austerity).
+- *puRa neRi kaLai kattu* – Eliminating other aspects. In case of *neRi* being considered as bhakthi, one should eliminate all desires which are aimed at achieving something other than kainkaryam. In case of *neRi* being considered as prapaththi, all other upAyams should be eliminated.
+- *uNakkumin pasaiyaRa* – give up such attachments with ruchi (taste) and vAsanA (impressions).
+- *avanudai uNarvu koNdu uNarndhu* – How to give up such attachments?
+  - Through gaining knowledge on him, or
+  - Through knowledge explained by him, or
+  - Through the path of devotion, or
+  - Through holding on to the principle explained by him in charama slOkam.
+</details>
 </details>
 </details>

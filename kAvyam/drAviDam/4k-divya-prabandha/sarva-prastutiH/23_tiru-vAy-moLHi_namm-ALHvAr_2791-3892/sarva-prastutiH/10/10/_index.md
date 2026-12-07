@@ -1,10 +1,9 @@
 +++
 title = "+१० मुनिये! नान्मुगने!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 ॥ [[4|??]] ॥
 अग्न्यादि-मार्ग इति स-प्रणयं स्व-यात्रां
@@ -64,5 +63,78 @@ It was indeed a rude jolt to the Āḻvār, who was shocked into a sense of star
 Weighed down by a gnawing sense of guilt, the merciful Lord, of remarkable tenderness of heart, felt even more depressed than the Āḻvār himself. And so, the Lord and His Divine Consort rushed down, mounted on Garuḍa, flying at supersonic speed. The Lord cut out the Āḻvār’s material contacts *in toto* and led him to the transcendental sanctum (Śrī Vaikuṇṭa). And there, in the high Heaven, the ultimate destination of the yearning soṇṭ, the Āḻvār entered the august gathering of the great devotees of Lord Vaikuntanāthaṉ and mingled freely with them, the joyous intercourse with this holy band in the exalted land, pined for by him since long, thus becoming an accomplished fact. According to the Āḻvār’s own admission, in this decad, vide stanza 10, the Lord’s love for him outgrew his own and made it dwindle down to naught. The Āḻvār’s love for the Lord progressed by stages, as one can perceive, going through the entire gamut of this grand hymnal and currently, it hat attained its full stature (Parama Bhakti), outstripping all else, assuming supra-cosmic proportions, even to the extent of enveloping the Lord Himself. The Lord, however, forestalled the Āḻvār, enveloped his ‘avā’ (deep love) and thereby held him in His sweet embrace. In the concluding stanza of this decad, which is also the grand finale of this great hymnal, the Āḻvār gives vent to his sense of completion and fulfilment, saying that he has reached the ultimate destination, all the impediments having been eradicated, root and branch.
 
 The Supreme Lord, Śrīman Nārāyaṇa is the Subject sung about in this hymnal which, in the Āḻvār’s own words, is styled as ‘avāvil antāti’, a species of prosody, charged with ‘Bhakti’, in which the closing word of each song is the opening word of the next one. Saint Śaṭhakopa, the Lord’s own poet, endowed by Him with divine knowledge, full and perfect, clear and concise, is the grand author of this glorious hymnal. The Āḻvār’s advent in this world was indeed on a par with that of the Lord, both being due to the great, good fortune of the meritorious ‘sādhius’, the devout, immersed in incessant contemplation of the divine.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the tenth decad, previously, sarvESvaran manifested the journey of a mukthAthmA (liberated soul) in archirAdhi mArgam (path leading to paramapadham), reaching paramapadham, entering the thirumAmaNi maNdapam, becoming part of the assembly of nithyasUris and mukthAthmAs, being ultimately blissful; AzhwAr enjoyed with paragyAnam (the state of clear visualisation of bhagavAn) as self’s benefit through visualisation, and since such vision was disrupted, became very sorrowful on seeing the samsAra which he feared as said in thiruvAimozhi 4.9.7 “*kodu ulagam kAttElE*” (hide the cruel world from me); having acquired parama bhakthi (state before reaching paramapadham), in the form of unbounded eagerness, being unable to sustain without attaining paramapadham, AzhwAr meditated thinking “emperumAn who brought me up to this stage, himself desiring to conduct me further, climbed on the divine shoulder of periya thiruvadi (garudAzhwAr) and arrived here, placing his divine feet on my head, being very eager to grant the result”.  Due to the purity attained by such meditation, he highlighted the following aspects of such sarvESvaran who manifested directly:
+
+1.  his enjoyable form, which is a favour \[to us\] 2.  his being dear to lakshmi 3.  his being the cause of everything 4.  his having all entities as his prakAra (form/attribute) 5.  his ultimate enjoyability 6.  his being a great lover 7.  his being the protector for his devotees 8.  his being the in-dwelling soul of everything/everyone 9.  his bestowing everything 10. his complete granting of all enjoyment
+
+Meditating upon these aspects, in the presence of such sarvESvaran, AzhwAr announced emperumAn’s favour etc to reveal self’s sorrow, great eagerness, vowed on pirAtti so that he does not refuse, and greatly cried out “You who are the protector for me, should grant me complete experience”, and meditated upon emperumAn’s act of enjoying fully with pirAtti, with qualities, forms, wealth to welcome AzhwAr; determining that there is no more hurdle to attain the goal, AzhwAr mercifully speaks and completes how he became avAptha samastha palar (one who has no unfulfilled goals).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+Entering paramapadham and remaining in that assembly with perfect bliss as said in thiruvAimozhi 10.9.11 “*andhamil pErinbaththu adiyarOdu irundhamai*” (being with the devotees in endless bliss), was only in the mind and not observed in a physical union; even after this, AzhwAr observed that he is still in this samsAram where he instructs others saying as in thiruvAimozhi 9.1.6 “*illai kaNdIr inbam*” (there is no joy here) and in thiruviruththam 100 “*piRappAm pollA aruvinai mAya van sERRaLLal poynnilam*” (birth in this amazing, strong muddy, slushy world, which is caused by karma), being bound by matter \[in a material body\]; he felt anguished just as a person who becomes hurt after remaining without any sorrow and with great bliss on the peak of mount mEru (huge mountain which anchors and holds the world) would fall in to the very deep pAthALam (lowest world) which is filled with sorrows, is invincible and has no solid ground to remain firm; further, AzhwAr thought about emperumAn being accessible previously for him \[as said in thiruvAimozhi 10.10.3 “*AvikkOr paRRuk kombu ninnalAl aRiginRilEn nAn*” (I don’t know any other support for myself other than you)\], that there is no other means than bhagavAn himself to attain bhagavAn \[as said in thiruvAimozhi 10.10.3 “*mEvith thozhum piraman sivan*” (brahmA, Siva who all worship you)\] and emperrumAn being the protector of all including those who pursue through their own efforts as means to attain him, having not attained such emperumAn at once, became very anguished thinking “Why is such emperumAn letting us suffer in this manner!” Just as a nursing baby would cry out uttering the name of the mother while anguishing in hunger and thirst even after having the presence of mother and father \[AzhwAr cried in thiruvAimozhi 10.10.3 “*en pollAk karu mANikkamE*” (Oh one who has a pure, distinguished, dark gem like form!)\]
+
+AzhwAr, who is having the nature as in thiruvAimozhi 1.5 “*vaLavEzh ulagu*” \[where he considered himself very inferior\], being incapable of thinking about his own true nature, being incapable of sending a messenger, having great sorrow which made him stand in front of emperumAn without any shyness and vow on pirAtti \[to deliver him\], to melt even the heart of the most cruel persons, to not let emperumAn remain in paramapadham without protecting AzhwAr, cried out in a loud voice as someone who is caught in forest fire and being unable to sustain the self started surrendering unto emperumAn’s divine feet as said in SrI rAmAyaNam yudhdha kANdam 60.45 “*SAkA mrgA: rAvaNa sAyakarthA jagmuSSaraNyam SaraNam smarAmam*” (The monkeys were fleeing being hurt by rAvaNa’s arrows and surrendered to SrI rAma who is their refuge); since emperumAn is parama dhayALu (greatly merciful), he thought “we cannot let him suffer in this manner!” and suffered even more than AzhwAr; he climbed on periya thiruvadi (garudAzhwAr) along with pirAtti and appeared fully in front of AzhwAr as AzhwAr desired, severed AzhwAr’s connection in this material world, made him enter in the divine assembly as he desired in thiruvAimozhi 2.3.10 “*adiyAr kuzhAngaLai – udan kUduvadhu enRukolO*” (when will I enter the groups of nithyasUris), eliminated AzhwAr’s fatigue as highlighted by AzhwAr in thiruvAimozhi 10.10.10 “*en avAvaRach chUzhndhAyE*” (you surrounded me to satisfy my desire) and thiruvAimozhi 10.10.11 “*avAvaRRu vIdu peRRa*” (I who got liberated, having my desires satisfied), mercifully united with AzhwAr, to eliminate his (emperumAn’s) own suffering which is greater than AzhwAr’s suffering – says AzhwAr.
+
+The pramEyam (object/goal) for this prabandham is – sarvESvaran; this prabandham is – avAvil andhAdhi (poem of desire, in the type of antha + Adhi, where the ending of one pAsuram is connected to the beginning of the next pAsuram); the poet – one who was mercifully blessed with mayarvaRa madhinalam (unblemished knowledge and devotion). Now, AzhwAr’s avathAram (birth) is the same as the avathAram (incarnation) of sarvESvaran, which occurs by the good deeds of saintly people.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Having experienced paramapdham in his mind, AzhwAr opened his divine eyes and realised that he was still in samsAram and became very anguished. He understood that he could not bear this anymore, cried out to emperumAn and vowed on SrImahAlakshi and prayed to emperumAn to accept him in paramapadham. emperumAn became even more anguished due to separation from AzhwAr, immediately left paramapadham climbing on garuda vAhanam along with pirAtti and arrived where AzhwAr was present and himself carried AzhwAr to paramapadham. AzhwAr too blissfully declared “avAvaRRu vIdu peRRa kurugUrch chatakOpan” and completes this prabandham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+परमबदत्तै माऩसीगमाग अऩुबवित्त आऴ्वार्, तऩ्ऩुडैय तिरुक्कण्गळै विऴित्तुप् पार्त्तुत् ताऩ् इऩ्ऩुम् संसारत्तिल् इरुप्पदैप् पार्त्तु, मिगवुम् वरुत्तप्पट्टार्। इऩियुम् तऩ्ऩाल् तरिक्क मुडियादु ऎऩ्ऱुणर्न्दु ऎम्बॆरुमाऩैक् कदऱि अऴैत्तुम्, पिराट्टियिऩ् मीदु आणैयिट्टुम् ऎम्बॆरुमाऩिडत्तिल् तऩ्ऩैप् परमबदत्तिल् सेर्त्तुक्कॊळ्ळुम्बडि प्रार्त्तिक्क, ऎम्बॆरुमाऩुम् इवर् पिरिवाल् इवरै विडवुम् वरुन्दि, उडऩे परमबदत्तिल् इरुन्दु पिराट्टियुडऩ् तऩ्ऩुडैय करुड वाहऩत्तिल् पुऱप्पट्टु आऴ्वार् इरुन्द इडत्तुक्कु वन्दु, आऴ्वारैत् ताऩे परमबदत्तुक्कु अऴैत्तुच् चॆऩ्ऱाऩ्। आऴ्वारुम् आऩन्दमाग “अवावऱ्ऱु वीडु पॆऱ्ऱ कुरुगूर्च् चडगोबऩ्” ऎऩ्ऱु ताऩे आऩन्दत्तुडऩ् सॊल्लि इन्द प्रबन्दत्तैत् तलैक्कट्टुगिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः
+
+  
+तन्न मनस्सिनल्लि परमपदवन्नु अनुभविसिद मेलॆ , आळ्वाररु तम्म दिव्य कण्णुगळन्नु तॆरॆदरु. अवरु तावु इन्नू ई संसारदल्लिये इरुवुदन्नु तिळिदुकॊंडु बहळ उद्विग्नरादरु. अवरु इदन्नु इन्नु तावु हॆच्चु सहिसिकॊळ्ळलागुवुदिल्ल ऎंदु तिळिदु, ऎंपॆरुमानरन्नु कूगि करॆदरु. अवरु श्रीमहालक्श्मिय मेलॆ आणॆ माडि तम्मन्नु परमपदक्कॆ स्वीकरिसुवंतॆ ऎंपॆरुमानरिगॆ प्रार्थिसिदरु. ऎंपॆरुमानरु आळ्वारर अगलिकॆयिंद इन्नू उद्विग्नरागिद्दरु. अवरु ऒडने गरुडवाहनदल्लि पिराट्टियॊंदिगॆ कुळितु परमपदवन्नु बिट्टु , आळ्वाररु इरुवल्लिगॆ तक्षण बंदु अवरन्नु परमपदक्कॆ करॆदॊय्दरु. आळ्वाररु तावु आनंदमयवागि घोषिसिदरु , “अवावऱ्ऱु वीडु पॆऱ्ऱ कुरुगूर् च्चडगोपन्” ऎंदु मत्तु तम्म प्रबंधवन्नु पूर्णगॊळिसिदरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तन मनस्सुलो परमपदान्नि अनुभविंचिन आळ्वारु तम दिव्य नेत्रमुलनु तॆरिचि, अतनु इंका संसारं लोने उन्नाननि ग्रहिंचि वेदन चॆंदुतारु. वारु इक भरिंचलेननि अर्थं चेसुकॊनि, पिराट्टिनि प्रार्थिस्तू भगवानुडिनि तनकु परमपदान्नि प्रसादिंचमनि आर्तितो वेडुकुंटारु. कानी आळ्वारु कंटे ऎक्कुव विरह बाधनु भगवानुडु अनुभविस्तू वॆंटने पिराट्टितो पाटु गरुड वाहनान्नि अधिरोहिंचि परमपदमु नुंडि बयलुदेरारु. आळ्वारु उन्न चोटिकि वच्चि, स्वयंगा आळ्वारुनि ऎक्किंचुकॊनि परमपदानिकि तीसुकुवॆळ्ळाडु. आळ्वारु आनंदंतो “अवावऱ्ऱु वीडु पॆऱ्ऱ कुरुगूर् च्चडकोपन्” अनि प्रकटिंचि ई प्रबंधान्नि पूर्ति चेशारु.
+</details>
 </details>
 </details>

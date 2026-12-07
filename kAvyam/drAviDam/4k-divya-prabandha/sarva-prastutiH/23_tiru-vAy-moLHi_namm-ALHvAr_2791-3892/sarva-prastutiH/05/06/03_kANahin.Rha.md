@@ -1,7 +1,6 @@
 +++
 title = "०३ काणहिन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९० - ०३</summary>
 
 काण्गिऩ्ऱ निलमॆल्लाम् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०३ काणहिन्ऱ"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृश्यमाना पृथिवी सर्वा ऽप्य् अहम् एवेति वदति दृश्यमानाकाशः सर्वो ऽप्य् अहम् एवेति वदति, दृश्यमानः क्रूरो ऽग्निः सर्वो ऽप्य् अहम् एवेति वदति दृश्यमानः एतद्-वायुः सर्वो ऽप्य् अहमेवेति वदति । दृश्यमान-समुद्रः सर्वो ऽप्य् अहमेवेति वदति, दृश्यमान-समुद्र-वर्ण आविष्टः स्यान् ननु, पश्यन्तीनाम् लोक-स्थानाम् इदम् किम् इति वदामि पश्यन्त्या मम बालया [[क्रियमानम्|क्रियमाणम्]] ॥ ३ ॥
 </details>
@@ -42,7 +41,7 @@ What my daughter says is strange:”
 कण्णॆदुरल्लिरुव ऎल्ला भूमियू नाने ऎन्नुत्ताळॆ. कण्णिगॆ काणिसुव ऎल्ला आकाशवू नाने ऎन्नुत्ताळॆ, कण्णॆदुरल्लि अनुभविसुत्तिरुव सुडुव बॆङ्कियॆल्लवू नाने ऎन्नुत्ताळॆ. कण्णिगॆ काणुवन्तॆ स्पर्शिसुत्ता वस्तुगळन्नु अलुगिसुव ई गाळियॆल्लवू नाने ऎन्नुत्ताळॆ. मितियिल्लदन्तॆ काणुत्तिरुव ऎल्ला कडलू नाने ऎन्नुत्ताळॆ. नन्न मगळु अनुभविसि माडुत्तिरुवुदु ऎल्लवू नाने ऎन्नुत्ताळॆ. नम्मॆदुरल्लि बाळुत्तिरुव लोकिगरिगॆ नानेनु हेळलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वक्तीक्षित-[[भूसर्वाऽमितीयं|??]]
 [[वक्तीक्षि|वक्तीक्षित]]-नाकस् सर्वो ऽहम् इतीयम् ।
@@ -113,13 +112,13 @@ The mother tells the kinsmen that, unlike them all, with a narrow vision, confin
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 कारणानि पृथिव्यादीनि पञ्च-भूतानि मद्-अधीनानीति वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 दृश्यमानेत्यादि -- दर्शनोद्योगे कृते दृष्ट्वा पारयितुं न शक्यते यस्या विस्तारस् तादृश-विस्तारवती भूमिः सर्वापि मद्-अधीनेति वदति । एवम्-भूता कार्य-रूपा पृथिवी किल, नेत्र-विषयी-भूतेयम् एतावती चेत्, एतस्या अपि कारण-भूता स्वयं शास्त्र-वेद्या सैतावती न भवति किल । दृश्यमानेत्यादि --- दर्शनोद्योगे कृते दृष्ट्वा पारयितुम् अशक्यः, [[अस्याध्यव- काशप्रद|अस्यावकाश-प्रद]] आकाशो ऽपि मद्-अधीन इति वदति । दृश्यमानेत्यादि -- तथाविधं तेजस्तत्त्वम् अपि मद्-अधीनम् इति वदति । स्पर्श-वेद्यो वायुरपि मद्-अधीन इति वदति । दृश्यमान -- पश्यतां दृष्ट्वा पारयितुम् अशक्यः यस्य विस्तारस् तादृशः समुद्रः सर्वो ऽपि मद्-अधीन इति वदति । दर्शने प्रारब्धे दृष्ट्वा निवृत्तिर् यतो न सम्भवति [[समुद्रवच्छुमहर|समुद्र-वत् श्याम-वर्ण-तादृश-विग्रहवानन्]] सर्वेश्वर आगत्याविशत् किम् ? । पश्यन्तीनाम् इत्यादि - यूयम् अप्य् अहम् इव पश्यथ चेत्, [[पुष्माकं|युष्माकम्]] अहं केन शब्देन वदामि ? कथनाशक्तौ युष्माकं मम च तारतम्यम् अस्ति किम् ? । पश्यतेत्यादि -- "यतो वाचो निवर्तन्ते" इत्य् उक्तम् अपरिच्छेद्य-विषयम् अन्तः प्रविश्य वदन्त्या मम बालया क्रियमाणम् इदम् अहं वदामि कथम् ॥ ३ ॥
 
@@ -130,7 +129,7 @@ The mother tells the kinsmen that, unlike them all, with a narrow vision, confin
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कारणस्वरूप पृथिवी आदि पंचमहाभूत भी मेरे ही अधीन हैं; यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -173,5 +172,97 @@ The mother tells the kinsmen that, unlike them all, with a narrow vision, confin
 
 ता!! (जनरिगॆ) काणुव भूमियू, आकाशवू, अग्नियू, वायुवू, समुद्रवू, ऎल्लवू नाने ऎन्दु ई नन्न मगळु हेळुत्ताळॆ समुद्र वर्णनाद आ स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ. इवळ चरित्र गळन्नु निमगॆ नानु एनॆन्दु वर्णिसलि ? 
 षष्ठ दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the th pAsuram, parAnguSa nAyaki‘s mother says “My daughter is saying that the unlimited pancha bhUthams (five elements) starting with earth are all at her disposal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “My daughter is saying that the pancha bhUthams (five elements) which are the main cause for the universe which is known through pramANams (authentic scriptures), are all at her disposal”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kANginRa – seen (through pramANam)  
+nilam ellAm – all the pruthvi (land/earth, which is the last of the five elements)  
+yAnE – I am  
+ennum – she said;  
+kANginRa – seen, in the same manner  
+visumbu – AkASam (Ether, which is the first of the five elements)  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – main among the luminous objects  
+vem – hot  
+thI – agni (fire)  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – the previous element \[to fire, in sequence of creation\]  
+i – these – being in close proximity, due to sustaining  
+kARRu ellAm – vAyus (airs)  
+yAnE – I am  
+ennum – she said;  
+kANginRa – the next element \[to air, in sequence of creation\]  
+kadal – water  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – attractive  
+kadal – (infinite) ocean like  
+vaNNan – sarvESvaran who is having such form  
+ERak kolO – has entered?  
+kANginRa – seeing  
+ulagaththIrkku – you who don’t know anything beyond this world  
+kANginRa – my very beautiful daughter who can see what is not seen by any one  
+kArigai – daughter  
+seyginRa – actions  
+en – in what way  
+sollugEn – I can explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter, parAnguSa nAyaki said “I am all the land which is seen”; she said “I am the ether which is seen”; she said “I am the hot fire, which is main among the luminous objects”; she said “I am all these vAyus, which arrive previous \[to fire, in creation sequence\], which are in close proximity, due to sustaining us”; she said “I am all the water, which is the next element \[to air in creation sequence\]”; Has sarvESvaran who is having an ocean like attractive form, entered into her? Oh you who don’t know anything beyond this world which you are seeing! In what way can I explain the actions of my very beautiful daughter who can see what is not seen by any one?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANginRa* *nilam* … – She is saying that the whole land mass which cannot be seen if one sets out to see them, is at my disposal. This is the pruthvi (earth) which is in the form of effect and can be seen by our eyes. If this itself is so vast, the nature of the pruthvi which is in the causal form can only be known by SAsthram and is much greater than the visible earth.
+- *kANginRa visumbu* … –  She said that the AkASam (ether/space) which provides space for this vast earth, which cannot be fully seen, is also at her disposal.
+- *kANginRa* *ikkARRu* … – In the same manner, she said that the fire and the air which can be felt, are at her disposal.
+- *kANginRa kadal vaNNan …* – She said that the ocean which cannot be fully seen by those who desire to see it, is also at her disposal. Did the sarvESvaran who is having invigorating ocean like form, where the onlookers cannot take their eyes off, come and enter her?
+- *kANginRa ulagaththIrkku …* – As you too are watching her like me, what can I tell you now; is there any difference between you and me, in being unable to explain her state?
+- *kANginRa* *en kArigai* … – What can I explain about my daughter who is immersed in the infinite emperumAn as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned unable to measure bhagavAn‘s qualities) and is speaking about him?
+</details>
 </details>
 </details>

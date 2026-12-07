@@ -1,7 +1,6 @@
 +++
 title = "११ तिरुवडियै नारणनैक्केश्वनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२१ - ११</summary>
 
 तिरुवडियै नारणऩैक्केसवऩैप् परञ्जुडरै,  
@@ -14,7 +13,7 @@ title = "११ तिरुवडियै नारणनैक्केश्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्रीस्वामिनो नारायणस्य केशवस्य परंज्योतिषः, श्रीचरणयोः प्राप्तिम् उद्िश्य सुन्दर-कुरुकापुरी-शठकोपेन । श्रीचरणयोर् उक्ते [[द्राविडसहस्र|द्राविड-सहस्रे]] एतद् दशकम्, श्रीचरणाव् एव प्रापयेच् चरणौ प्राप्यापृथग् भवत ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ and you will join his divine feet:
 सर्वेश्वरनागि, नारायणनागि, केशवनागि, इरुव परञ्ज्योतिस्वरूपियन्नु समीपिसलु आशिसि, सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\), स्वामिय तिरुवडिगळ मेलॆ तमिळिनल्लि रचिसि हेळिद ऒन्दु साविरदल्लि ई हत्तुपाशुरगळु आ सर्वेश्वरन तिरुवडियन्नु दॊरकिसिकॊडुत्तवॆ. आ तिरुवडिगळन्नु पडॆदुकॊण्डु, अवुगळन्नु हॊन्दिकॊण्डिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-नारायणम् ईश्वरं चिद्-अचितां ज्योतिः परं केशवं
 तत्-पादाप्ति-कृताशयेन कुरुका-[[नेवा' श्ठ|नेत्रा शठ]]-द्वेषिणा ।
@@ -207,13 +206,13 @@ To those very feet; steadfast unto those feet do therefore remain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यत इदम् एव तस्य चरणौ प्रापयेद् इत्य् आह । बहिर् विद्यमानां रुचिं निवर्त्य स्वविषय-रुचम् उत्पादितवतः उपकारम् अनुसन्धाय स्तौति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 श्री-स्वामिनः - सर्व-स्वामिनः । नारायणस्य - केवल-स्वामित्वं न, किन्त्व् अयम्, "न भवामी"ति यदा तिष्ठति तदापि स्वेन त्यागाभाव-प्रयोजकं वात्सल्यम् अप्य् अस्ति, तादृश-वात्सल्यवतः । केशवस्य - वत्सलः सन् दूरे न तिष्ठति, तैस् सजातीयः सन्न् अवतीर्य तेषां विरोधीनि निवर्तयतः । परञ्ज्योतिषः - एवम् अवतार-स्थले विद्यमानं मनुष्यत्वे परत्वम् उच्यते । श्री-चरणयोः प्राप्तिम् उद्दिश्य - "तस्य चरणौ प्राप्नुयाम्" इति मनोरथवता । प्रथमम् आरभ्य मनोरथो ऽयं किल "दुःख-निवर्तक-तेजश्-चरणाव् आश्रित्य वर्धस्वे"ति । सुन्दर-कुरुकापुरी-शठकोपेन - तन्-नगरीजन्मास्यैतत् प्रावण्यस्य निदानम्; श्रीमद्-अयोध्यायां मृद्-स्वभाव एव यथा राम-भक्तिम् उत्पादयेत् । श्री-चरणयोर् उक्तः [[इत्यादि-विषय|इत्य्-आदि-विषये]] उक्ते । [[द्राविडसहस्र|द्राविड-सहस्रे]] एतद्-दशकं तच्-चरणौ प्रापयेत् । गत्वोपगच्छत । तच्-चरणयोर् उपगमन-समये, ओदन-भाण्ड-वत्[^9_11_3] यो [[नित्यकर्ये|नित्य-कैङ्कर्ये]] ऽन्वयं विचारयत, "सायुज्यं प्रतिपन्नाये" (परमसंहितायाम्) इति "येन येन धाता गच्छति तेन तेन  
 - तस्य चरण-  
@@ -226,7 +225,7 @@ To those very feet; steadfast unto those feet do therefore remain.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 शोचन्मुनिस्स्वसदृशञ्च सहायमिच्छन् लोकं विलोक्य विपरीतच विषण्णः । अत्रत्यवासमसहन हरिणा स्ववासं वैकुण्ठकं प्रकटितन्नवमे ददर्श ॥ ३६ ॥
@@ -244,7 +243,7 @@ To those very feet; steadfast unto those feet do therefore remain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वालों को, यह दशक ही भगवच्चरणार- विन्द में पहुंचा देगा, यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -316,5 +315,93 @@ To those very feet; steadfast unto those feet do therefore remain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār exhorts the people of this world to keep on chanting this decad, as long as they stay in this abode, as that will ensure their attaining His feet in Heaven. Throughout this decad, the Āḻvār longed for the feet of the Lord and by merely chanting this decad. one can attain those very feet in Heaven and render uninterrupted service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “This decad will help those who practice (learn/recite) it to attain the divine feet of emperumAn; hence,  you practice it, reach his divine feet and be uplifted”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiruvadiyai – being sarvaSEshi (master of all)  
+nAraNanai – having the ability to be present as in-dwelling soul in every entity, to lord over every entity  
+kEsavanai – eliminating the hurdles of his devotees just as he killed kESi, the demoniac horse  
+param sudarai – on krishNa who is having unsurpassed radiance (due to having the relationship with all, having vAthsalyam (motherly forbearance) and having the ability to eliminate the enemies)  
+thiruvadi – his divine feet  
+sErvadhu – to attain  
+karudhi – having the intention  
+sezhum kurugUr – being the leader of AzhwArthirunagari which is having unsurpassed enjoyability  
+SatakOpan – nammAzhwAr  
+thiruvadi mEl – on his divine feet  
+uraiththa – mercifully spoke  
+thamizh AyiraththuL – among the thousand thamizh pAsurams  
+ip paththum – this decad  
+thiruvadiyE – those divine feet themselves  
+adaivikkum – help attain;
+
+(you who are engaged in this decad)  
+thiruvadi – those divine feet  
+sErndhu – attain  
+onRumin – (being inseparable) try to serve them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having unsurpassed enjoyability, having the intention to attain the divine feet of krishNa, mercifully spoke about him who is the sarvaSEshi, who is having the ability to be present as in-dwelling soul in every entity, to lord over every entity and who eliminates the hurdles of his devotees just as he killed kESi, the demoniac horse; mercifully spoke in this decad among the thousand thamizh pAsurams on his divine feet; such decad will help one attain those divine feet themselves; you, who are engaged in this decad, attain those divine feet and try to serve them (being inseparable).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- AzhwAr meditates upon emperumAn‘s act of eliminating the attachment towards other aspects and nurturing attachment towards emperumAn himself, and praises emperumAn;
+- *thiruvadiyai* – one who is the lord of all.
+- *nAraNanai* – Not just the having lordship, but even when one rejects such lordship, emperumAn has the vAthsalyam (motherly forbearance) which makes him not give up on anyone.
+- *kEsavanai* – Instead of merely showing motherly affection from outside, he appeared as a human \[cowherd boy\] and eliminated the enemies of them \[the cowherd clan\].
+- *param sudarai* – His supremacy which was visible even while assuming a human form.
+- *thiruvadi sErvadhu karudhi* – One who has the desire to reach his divine feet. From the beginning this is AzhwAr‘s desire, as seen in thiruvAimozhi 1.1.1 “*thuyaraRu sudaradi thozhudhu ezhu*” (bow at the divine feet which removes the sorrows and rise).
+- *sezhum kurugUrch chatakOpan* – It is the birth in this town which caused this great love in AzhwAr \[towards emperumAn\] – similar to the nature of the land in SrI ayOdhyA will nurture rAma bhakthi.
+- *thiruvadi mEl uraiththa .*.. – Among the thousand pAsurams, this decad will help one reach his divine feet; you too, for this, please go and pursue his divine feet. As you approach his divine feet, like a rice pot \[which is totally dependent on its owner\], giving up all enjoyment for self, try to serve his divine feet eternally. You serve him to his divine heart’s content, by being inseparable like iLaiya perumAL (lakshmaNa) and serve him, as said in “*sAyujyam prathipannAyE*” (having attained an equal position, and having their hurdles eliminated, they remain eternal servitors) and as said in parama samhithA “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi*” (wherever the lord goes, the servitor follows). For those who serve in this manner, do they have to give up what was given up by AzhwAr and pursue what was pursued by AzhwAr? This decad, on being meditated and practiced upon, will nurture detachment in worldly pleasures and will also help one reach his divine feet.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

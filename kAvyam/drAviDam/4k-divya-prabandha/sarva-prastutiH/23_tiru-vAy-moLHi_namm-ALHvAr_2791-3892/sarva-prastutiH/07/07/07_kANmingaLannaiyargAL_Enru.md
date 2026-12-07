@@ -1,7 +1,6 @@
 +++
 title = "०७ काण्मिन्गळ्अन्नैयर्गाळ्\\! ऎन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२५ - ०७</summary>
 
 काण्मिन्गळ्अन्नैयर्गाळ्\! ऎन्रु काट्टुंवगैयरियेन्  
@@ -14,7 +13,7 @@ title = "०७ काण्मिन्गळ्अन्नैयर्गा�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "पश्यत मातरः" इति प्रदर्शन-प्रकारं न जानामि, नूतन-वर्धमान-शुभ्रचन्द्रो वा स्नेहिनां विष-पत्त्रं वा । दीर्घ-मांसल-[[चतुविशालभुजस्य|चतुर्-विशाल-भुजस्य]] स्वामिनः श्रीललाटम् एव, [[ग्रहण आदरं|ग्रहणे आदरं]] कृत्वा प्राणं बाधते पापिष्ठाया मम प्राण-सौन्दर्यं नाशयित्वा ॥ ७ ॥
 </details>
@@ -37,7 +36,7 @@ Surely I have done bad karma.”
 ई पद्यदल्लि आऴ्वाररु स्वामिय सुन्दरवाद ललाटद अन्दरॆ, हणॆय वर्णनॆयन्नु माडुत्तारॆ. “अदु शुक्लपक्षदल्लि दिनदिन्द दिनक्कॆ बॆळॆयुत्तिरुव चन्द्रनन्तॆ बॆळ्ळगू शुभ्रवागियू इदॆ.” ऎन्नुत्तारॆ आऴ्वाररु. आ सुन्दरवाद हणॆयु नन्नमनस्सन्नु अपहरिसि, पीडिसुत्तिदॆ. “नीनु नन्नन्नु कण्डु आसॆपडबेड, नाने निन्नन्नु वशमाडिकॊळ्ळुत्तेनॆ.” ऎन्नुवन्तॆ अदुनन्नन्नु आवरिसि कॊण्डिदॆ. नाल्कुदृढवाद तोळुगळिरुव आ सुन्दरनाद स्वामिय हणॆये नन्नप्राणगळन्नु नोडि. इमगळन्नु नाने कॊण्डुहोगबेकु ऎन्दु निश्चयमाडिरुवन्तॆ, पापियाद नन्नन्नु बह ळ कष्टपडिसुत्तिदॆ. तायन्दिरे\! अदेनॆन्दु नमगूतोरिसु. ऎन्नुविरा? अदुकैगळिगॆ सिगुवन्तद ल्लवल्ल\! निमगॆ हेगॆ तोरिसलि? अष्टे अल्लदॆ, अदु नन्न मनस्सिन कण्णुगळिगॆ तोरुत्तिरुमदरिन्द नीवू निम्म मनदिन्दले अदन्नु काणिरि ऎन्दु हेळबहुदु. आदरॆ ई ऎरडू साध्यविल्लद्दरिन्द, निमगॆ आ सुन्दर हणॆयन्नु तोरिसुव बगॆयन्नु नानरियॆ.” ऎन्नुत्तारॆ आऴ्वाररु. भगवन्तन ऎल्ल अवयवगळू सुन्दरवे\! अवन हणॆये आऴ्वाररन्नु इष्टु आकर्षिसिदॆ. अदू, अवनन्नु तन्न मनदल्ले काणुत्तिरुवाग, ऎन्दरॆ, अवर भक्ति हेगिरबहुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पश्यन्त्व् अम्बा ! भवत्यस् त्व् इदम् इति न हि वो दर्शनस्य प्रकारं
 जाने किं सर्वदोद्यद्-धवल-विधुर् अयं प्रेम-वत्-काल-पत्रम् ।
@@ -91,13 +90,13 @@ That blisters this sinner’s soul, out to snatch my life.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 "इदम् अस्या अग्रे स्थातुं योग्यं किम् ? अस्याहं मुखस्थाने किले" इति श्रीललाट-सौन्दर्यम् आगत्य बाधत इति तत्-प्रकारम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 पश्यतेत्य् आदि — इदं बाधत इति वदसि, [[अस्माभिरिन्न|अस्माभिर् न]] ज्ञायते, वयमपि यथा जानीमस् तथा वदेत्य् उक्तौ पश्यतेत्य् आदि — यूयमपीदं पश्यतेति, युष्माकं प्रदर्शनीयं प्रकारं न जानामि । मद्-हस्त-ग्राह्यं भवति चेत्, युष्माकं प्रत्यक्ष-समानाकार-मानसो वा भवति चेन् मया प्रदर्शयितुं शक्येत । मातरः — पुरुषाणां प्रदर्शनं सम्भवति चेद् अधिक-वयस्कानां युष्माकं प्रदर्शन-सम्भवः । नूतन-वर्धमान-शुभ्र-चन्द्रो वा — पूर्वाष्टमी-चन्द्रो वा ? स्नैग्ध्यावस्थितेर् उत्तरोत्तरं वृद्धेः, दर्शनीयावस्थितेश् च । स्नेहिनां विष-पत्रं वा — आशावतां विष-वल्ली वेत्य् अर्थः, स्वस्मिन् आशावताम् आशायोग्यं वेति वा । "आशा-योग्य-महौषधम्" (स॰ ३.४.५) इति वक्ता किलेदानीं सम्भ्रान्त-दृष्टिर् इमां वार्तां वदति । "अमुक-पर्वतेऽस्ति" इति तत्र गत्वाऽन्वेषणे यः प्रयासस् तद्-अनपेक्षम्, आशां कुर्वतः पश्चिम-वात-सम्बन्धे सति रोग-निवारकम् औषधम् । महौषधं भवति = [[अपथ्य हमौषधम्|अपथ्य-हरम् औषधम्]] । अस्य शिरस्य् अपवादम् आपाद्य परित्यजद् औषधं न भवति, आकाश-महा-पर्वते (२.१ दशके)[^7_7_1] शिरो-भूतम् औषधं किलेदानीम् अस्या विष-वल्ली जातम् । दीर्घेत्य् आदि — औन्नत्य-विशिष्टाः, कल्पक-तरु-शाखा इव मांसलाः श्रीभुजास् तेषां सौन्दर्येण माम् अनन्यार्हां कृतवतो ललाटम् एव । "आयताश् च सुवृत्ताश् च" (रा॰ कि॰ ३.१४) इत्य् उक्त-प्रकारेण यत्र घट्ट मारुतिर् अवरुद्धस् तत्र किलेयम् अप्य् अवरुद्धा । श्रीललाटम् एव — पापिष्ठाया मम प्राण-सौन्दर्यं नाशयित्वा — [[ग्रहणआदरं|ग्रहणे आदरं]] कृत्वा प्राणं बाधते — मदीयस्य प्राणस्य सौन्दर्यं नाशयित्वा तत्-स्वीकारे आदरं कृत्वा नाशयति ॥ ७ ॥
 
@@ -107,7 +106,7 @@ That blisters this sinner’s soul, out to snatch my life.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर का ललाट-सौन्दर्य आकर मुझे बाधा पहुँचा रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -175,5 +174,92 @@ That blisters this sinner’s soul, out to snatch my life.
 \(ii\) The Lord is indeed a delicious herb, as acknowledged by the Āḻvār himself in V-7, but He turns out to be deadly like poison, in the Nāyakī’s present state of dejection.
 
 \(iii\) If the Lord’s charming features should turn out to be oppressive, it is because of the Āḻvār’s sins, as he put it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki explains how emperumAn‘s divine forehead is tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki explains how mighty-shouldered krishNa’s divine forehead is tormenting her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr is mercifully explaining how the beauty of emperumAn‘s divine forehead is tormenting her thinking “can these limbs stand in front of him? are we not in forefront of all of these?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(the way I am tormented)  
+annaiyargAL – Oh mothers!  
+kANmingaL – “(you) see”  
+enRu – saying  
+kAttum – to show  
+vagai – means  
+aRiyEn – I don’t know;  
+nAL – with the day (ending with ashtamI (eighth day after no moon and full moon))  
+mannu – fitting well  
+vEN – whitish (without any blemish due to being half in size)  
+thingaLkol – is it moon?  
+nayandhArgatku – for those who desired  
+nachchu – in the form of poison  
+ilaikol – is it not?  
+sEN – tallness  
+mannu – having  
+nAl – four types  
+thadam – branched out  
+thOL – with the shoulders  
+perumAn than – the great krishNa’s  
+thiru – attractive  
+nudhalE – divine forehead itself  
+kOL – pride  
+manni – assuming  
+kodiyEn – me who is pathetic (where his beauty itself starts harming me)  
+uyir – life  
+kOL – having  
+izhaiththu – determined  
+Avi – my soul  
+adum – tormenting
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! I don’t know the means to show you saying “(you) see” \[my suffering\]; Is it the whitish moon which is fitting with the day? Is it not a form of poison for those who desired?  The attractive, divine forehead of krishNa who is having greatness of having four types of branched out, tall shoulders, assuming pride, being determined to have the life of me who is pathetic, is tormenting my soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANmingaL …* – The mothers said “You are saying that his forehead is tormenting you; we are not seeing it; can you explain us in a manner which will make us understand that”,
+- *kANmingaL …* – I don’t know the means through which I can say “You too see this”. Only if I can catch hold of him or if you also experience the *uruveLippAdu* (visualisation), can I show it to you?
+- *annaiyargAL* – Only if I can show it to men, I can show it to you who have become older.
+- *nAL mannu veN thingaL kol* – Is this pUrvAshtamI chandhra (moon, which is just reaching the eight day)? To be very young, to grow further and to be attractive.
+- *nayandhArgatku nachchu ilaikol* – Is this like poisonous herb for those desired for it? Alternative meaning – \[nachchu illai is explained as not to be desired\] Is this not to be desired by those who desired for it? AzhwAr who previously said thiruvAimozhi 3.4.5 “*nachchu mA marundham*” (the medicine which is desired), Instead of having to know that it is in a particular mountain and having to go and fetch from there with great effort \[like hanuman had to bring the sanjIvini herb\], it \[emperumAn\] is a remedy which will work by just smelling it,  mA marundham – medicine which does not have any specific diet along with it. It is not a medicine which will blame the consumer having failed to work; it is the best medicine from paramapadham, which has now become like a poisonous herb for her.
+- *sEN …* – The divine forehead of emperumAn who is having tall, well rounded shoulders like the branches of kalpa tharu (celestial tree) and who acquired me by those beautiful shoulders. She is also caught in the same aspect in which thiruvadi (hanuman) got caught as said in SrI rAmAyaNam kishkindhA kANdam 3.14  “*AyathAScha suvruthAScha …*“ (one who is having the shoulders which are long, well rounded and cannot be overcome by anyone).
+- *kodiyEn uyir kOL izhaiththu – kOL manni Avi adum* – It desired to destroy the beauty of my life and finished my soul.
+</details>
 </details>
 </details>

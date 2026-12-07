@@ -1,7 +1,6 @@
 +++
 title = "०१ मैयार्करुङ्गण्णि कमलमलर्मेल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०६ - ०१</summary>
 
 मैयार्करुङ्गण्णि कमलमलर्मेल्  
@@ -14,7 +13,7 @@ title = "०१ मैयार्करुङ्गण्णि कमलमल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अञ्जनपूर्णासितेक्षणा कमल-कुसुम-वासि-रक्ताङ्गना श्री-वक्षःस्था-लक्ष्मी-व्यामोहवन् । क्रौर्य-पूर्ण-कान्तिमत्-सुदर्शनावर्तवच्-छङ्खधर-हस्त, त्वां द्रष्टुम् अभिलषति मन्-नेत्रम् ॥ १ ॥
 </details>
@@ -34,7 +33,7 @@ My eyes long to see you.
 “सहजवागिये काडिगॆ हच्चिदन्तिरुव कप्पुकण्गळुळ्ळवळू तावरॆहूविन मेलॆ कुळितिरुव वळू, बङ्गारद मैबण्णदवळूआद लक्ष्मीदेवियु सेरिद वक्षस्थलउळ्ळवने\! अवळ विषयदल्लि अत्यन्त प्रीतिउळ्ळवने\! श्रियःपतिये\! सुडुव शक्तियन्नुळ्ळ तेजस्सुळ्ळ सुदर्शनचक्रवन्नु ऒन्दु कै यल्लू, इन्नॊन्दरल्लि रेखॆगळू, सुळिगळू इरुव सुन्दरवाद बिळियपाञ्चजन्य शङ्खवन्नू धरिसि दवने, निन्न सौन्दर्यवन्नु काणलु नन्न कण्गळु आसॆयिन्द तवकिसुत्तिवॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नीलाञ्जन-व्याप्त-दृग्-अम्बुजस्थ-
 हेमाभया भास्वद्-उरः [[श्रूयधीश|??]] ! ।
@@ -81,13 +80,13 @@ Whose dark eyes are with collyrium neatly dressed.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 "श्रियः पतिं पश्येयम्" इति स्वस्य चक्षुर्-इन्द्रियस्य संजातं चापल्यम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 अञ्जनपूर्णासितेक्षणा - "तं प्राप्नुयाम्" इति स्थितैर् आशा-करणं तस्याः पुरतः, प्राप्तौ जातायां पश्चात् कैङ्कर्य-करणं चोभयोः सहावस्थाने भवति किल । अञ्जनपूर्णासितेक्षणा - एकेन[^4_1_1] समाधानं न कर्तव्यं यथा स्यात् तथा स्वाभाविक-सौन्दर्यवती भवतः श्रीनयने । अथ मङ्गलार्थं ध्रियते किलाञ्जनम् । "असितेक्षणे" इति वदन्, "अञ्जनपूर्णे" इति वदति चेत्, मङ्गलार्थम् अञ्जन-धारणम् इति ज्ञायते । कमल-कुसुम-वासि-रक्ताङ्गना - एवं किल सौकुमार्य-प्रकारः । श्रीवक्ष इत्यादि - कमल-कुसुमे परिमलेन केसरैश् च पाद-दाहे, त्वद्-वक्षसि च पादो निधेयः स्यात् तादृश-वक्षस्थलवान् । इयम् एतादृशातिशयैः सर्वैर् युक्तापि तद्-वक्षसः परं न गन्तुं शक्नोति । तद्-विस्तारस्य सर्वस्य भोग्यतया स्थितत्वात् ततः परं गमनम् अपि नापेक्षितम् । लक्ष्मी-व्यामोहवन् - सो ऽपि, अनया, वक्षस्य् अनुभूयमानम्, अस्याः सर्वावयवेषून्मादं प्राप्य तिष्ठेत् । तस्य श्रीनयने रक्तं भवतः, तेनास्यां निरन्तरं कटाक्ष-करणात्, तस्य नेत्रयो रक्तिमास्या उपरि संक्रान्तस् ततो ऽस्याः श्रीविग्रहो रक्तो भवति; अनया तस्मिन् निरन्तरं कटाक्ष-करणात्, अस्याः नेत्र-नीलिमा तस्य श्रीविग्रहे व्याप्तो भवति, तेन तस्य श्रीविग्रहः श्यामलो भवति । अस्या नेत्रे शीतले भवतः, तस्य वात्सल्यम् अधिकं भवति । तेन सह सम्बन्धेन किल्यास्याः कृपाधिका वर्तते; अनया सह सम्बन्धेन किल तस्य वात्सल्यम् अधिकं वर्तते । तथा च, उभयोर् अप्य् उभयम् अप्य् अन्यूनं भवति प्रणयित्वेन । प्रेषिते दूते नाशं कर्तुम् [[उद्यु- वते|उद्युक्ते]] सति, "न कश्चिन् नापराध्यति" (रा॰ यु॰ ११६.४४) इति वदेद् इयम्; "मद्दासास् तन् न कुर्युः" (पेरिया॰ ति॰ मो॰ ४.८.२) इति तया सह विवादं कर्तुं योग्यो भवति सः; ततः, उभयोः समवधाने सत्य् एते उभयोर् अन्यूने तिष्ठत इति वा ।
 
@@ -99,7 +98,7 @@ Whose dark eyes are with collyrium neatly dressed.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मैं श्रीजी के पति का दर्शन करू" ऐसी अभिलाषा करने वाले नेत्र की चंचलता को आल्वार इस गाथा से व्यक्त कर रहे हैं ।
 
@@ -173,5 +172,93 @@ It is imperative that Mahā Lakṣmī, the eternal Spouse of the Supreme Lord, t
 \(iii\) *Lakṣmī, the lotus-born of red complexion*: Emerging from the red lotus, the Divine Mother acquires its colour as well—“Padme sthitām padma varṇām”, as the Śrī-Sūkta says. The lotus-born Lakṣmī found even the lotus petals, known for their softness, a little too hard for her tender feet and chose to get herself lodged on the Lord’s winsome chest. It is indeed a case of mutual attraction, the Lord succumbing to the Mother’s charms and the latter, in turn, getting intoxicated by the Lord’s exquisite Form. As Nampiḷḷai would put it, the Mother feels drawn to the lovely conch and discus, gracefully held by the Lord, in His hands, even as the Lord is attracted by the lotus flower held by the Mother.
 
 \(iv\) Instead of saying straightaway that he pines for the Lord’s presence in sweet conjunction with the Divine Mother and the lovely weapons, the Āḻvār says that his eyes long to behold Him. This is like the hungry beggar pleading for the appeasement of his child’s hunger first.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr mercifully highlights the desire of his *chakshu:* (eyes) which feel “I should see emperumAn who is Sriya:pathi (consort of SrI mahAlakshmi)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maiyAr – having decorated with black pigment (for the eyelashes)  
+karu – having natural darkness to be said as in “*asithEkshaNA*”  
+kaNNi – one who is having divine eyes  
+kamala malar mEl – residing on a lotus flower  
+seyyAL – lakshmi who is having reddish complexion (due to being in the colour of lotus)
+
+(saying “*agalagillEn iRaiyium*“)  
+thirumArvinil – (being immersed) in the beauty of his divine chest  
+sEr – to be united
+
+(being overwhelmed by her beautiful limbs and high heritage)  
+thiru – towards her  
+mAlE – being the one who shows great affection
+
+(while being protective, having unwarranted fear for this togetherness towards the enemies)  
+vey Ar – very cruel  
+sudar – having fire  
+Azhi – thiruvAzhi (divine chakra)  
+suri – having circular marks (where the appearance itself will destroy the enemies and bring enjoyment for the devotees)  
+sangam – SrI pAnchajanyam (divine conch)  
+Endhum – carrying  
+kaiyA – Oh one who is having divine hands!  
+unnai – you (who are Sriya:pathi and the possessor of Sanka, chakra and gadhA)  
+en – my  
+kaN – (desirous) eyes  
+kANa – to see constantly (like nithyasUris do)  
+karudhum – are desiring.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+lakshmi who is having divine eyes which are naturally dark to be said as in “*asithEkshaNA*” and are decorated with black pigment, who is residing on a lotus flower and is having reddish complexion, is united in your beautiful divine chest; you show great affection towards her; oh one who is having divine hands carrying the very cruel, fiery divine chakra and SrI pAnchajanyam which is having circular marks! My eyes are desiring to see you constantly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maiyAr karum kaNNi* – Those who desire to attain him, seek him through her and when they attain him, they would serve in that togetherness only.
+- *maiyAr karum kaNNi* – The divine eyes are so beautiful naturally that nothing else is needed for decoration; now, the black pigment \[anjanam\] is applied for auspiciousness. When it is already said as “karungaNNi” (dark-eyed), “maiyAr” (decorated with black pigment) is said to indicate that the black pigment is applied only for auspiciousness.
+- *kamala malar mEl seyyAL* – This is how tender she is.
+- *thirumArvu …* – Oh one who has the chest which can hold her feet if the fragrance and pollen (of lotus) become too hot for her to remain! Even after having such greatness, she will not look beyond his chest. Since the whole chest is so enjoyable, one need not look beyond it.
+- *thirumAlE* – He too, will be madly in love with all of her limbs just as she is with his chest. His eyes are reddish. Since he is constantly glancing at her, the redness from his eyes becomes fixed on her divine body and hence her divine body is reddish in colour; since she is constantly glancing at him, the blackness from her eyes becomes fixed on his divine body and hence his divine body is blackish in colour. Her eyes are cool \[hence the black colour\]; his eyes have abundance of vAthsalyam (motherly forbearance) \[hence the red colour\]; it is due to their togetherness, he has abundance of vAthsalyam. Hence both of them will have both coolness and motherly forbearance, due to their love for each other. When the messenger (hanuman) desired to destroy the servants of rAvaNa, she said in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed); with her \[who is so compassionate\], he argues saying as in periyAzhwAr thirumozhi 4.9.2 “*ennadiyAr adhu seyyAr*” (My devotees would not do anything wrong);  hence, both of them have both the qualities perfectly. Even while in separation, these qualities will remain perfectly in them.
+- *thirumArvinil sEr* – While enjoying his divine chest eternally, she would worry as someone who newly attained him will feel, saying as in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not leave even for a moment). This is shown by “*sEr*” (uniting), being in present tense.
+- *veyyAr …* – Just as the lotus in her hand is enjoyable for him, the divine weapons in his hands are pleasing to her. They are the tools with which he destroys the enemies of his devotees, for her pleasure. The radiant divine chakra which will manifest great cruelty on the enemies and SrI pAnchajanyam which can be seen without taking the eyes off and not having to do anything other than its presence.
+- *Endhum kaiyA* – Neither just the weapons, nor just his hands; AzhwAr desires for the combination of both. He says in thiruvAimozhi 6.9.1 “*kUrArAzhi veN sangEndhi – vArAy*” (you come, holding the sharp chakra and white conch).
+- *unnai* – You who are having lakshmi as your consort, divine weapons and divine form. This is how AzhwAr‘s desirable entity is.
+- *kANak karudhum* – My eyes desire to see your divine form which is described in SrI rAmAyaNam yudhdha kANdam 114.15 “*Sanka chakra gadhAdhara: – SrIvathsa vakshA:*” (maNdOdhari says “One who is holding conch, disc and mace, who has SrIvathsa mole on your chest”). Those who desire for him, do not desire him to fulfil some goal, but just to see him. It is said in nAnmugan thiruvandhAdhi 39 “*thiruvEngadaththAnaik kANa*” (to see thiruvEngadamudaiyAn) and in siRiya thirumadal “*kArAr thirumEni kANumaLavum pOy*” (going to see the dark, divine form of emperumAn). nithyasUris too, constantly see emperumAn’s divine form only. Those who are here \[in material realm\] will be fully focussed on seeing his divine form as said in amalanAdhipirAn 10 “*aNi arangan en amudhinaik kaNda kaNgaL maRRonRinaik kANAvE*” (My eyes which have seen you, SrI ranganAtha, my nectar, will not see anything else); those who are there \[in spiritual realm\] will also be focussed on seeing his divine form as said in chAndhOgya upanishath “*EthadhEvAmrutham dhrushtvA thrupyanthi*” (dhEvas (nithyasUris) do not eat; they drink this nectar and remain satisfied).
+- *en kaNNE* – The difference between samsAris’ \[materialistic perons’\] desire and AzhwAr‘s desire is the same as AzhwAr’s desire and his eyes’ desire. They have the greatness of being AzhwAr’s eyes \[the primary sense\].
+</details>
 </details>
 </details>

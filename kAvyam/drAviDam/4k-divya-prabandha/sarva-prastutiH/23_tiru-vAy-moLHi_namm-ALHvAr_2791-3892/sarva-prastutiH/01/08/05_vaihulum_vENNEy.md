@@ -1,7 +1,6 @@
 +++
 title = "०५ वैहुलुम् वॆण्णॆय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७२ - ०५</summary>
 
 वैग लुंवॆण्णॆय्, कैग लन्दुण्डाऩ्,  
@@ -30,7 +29,7 @@ he did not lie:
 बॆण्णॆयन्नु यावागलू कैगळल्लि तुम्बिकॊण्डु उण्णुव स्वामियु, सुळ्ळिगॆ \(भ्रान्तिगॆ\) ऎडॆकॊडदन्तॆ, नन्न देहदल्लि \(बन्दु\) कूडिकॊण्डनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सव्य-दक्षिण-हस्ताभ्याम्
 अपि भक्षितवान् सदा ।
@@ -40,10 +39,8 @@ he did not lie:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारलावली  
-नवनीतं सदा भुङ्क्ते स्वयं बाहू प्रसार्य यः । स मे वपुषि संसक्तो भाति सत्योऽनृतं त्यजन् ॥  
-4. कलन्देनावि-  
-संलिप्य मम चात्मानं कृत्वा स्वीयं मम प्रभुः । सर्वेन्द्रियहरो भाति वामनो धरणीं भजन् ॥
+नवनीतं सदा [[भुज|भुङ्क्ते]] स्वयं बाहू [[प्रसार|प्रसार्य]] यः ।  
+स मे वपुषि [[संसक्कू|संसक्तो]] भाति [[सत्यो७नृतं त्यर्ज|सत्यो ऽनृतं त्यजन्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -137,7 +134,7 @@ And there ensued the grand fusion.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:5. The Lord Śrīman Nārāyaṇa enjoys Nammāḻvār’s śarīra**
 
@@ -213,13 +210,93 @@ If asked Nammāḻvār, ‘if you enjoy the religious nobilities of the Lord Śr
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ वैकलु-प्रतिदिनवू, वॆण्णॆ-बॆण्णॆयन्नु, कैकलन्नु कै यन्नु चॆन्नागि नीडि, उण्णर्व-भक्षिसिदवनु, पॊय् कलवादु - कपट विल्लदॆ ( अत्यन प्रीतिपूर्वकवागिये ), ऎण्णॆ-नन्न, मॆय्-(ई प्राकृत वाद) शरीरदल्लिये, कलर्ना-ऒन्दागि सेरिदनु.
+[[P87]] प्र॥ वैकलु-प्रतिदिनवू, वॆण्णॆ-बॆण्णॆयन्नु, कैकलन्नु कैयन्नु चॆन्नागि नीडि, उण्णर्व-भक्षिसिदवनु, पॊय् कलवादु - कपटविल्लदॆ ([[अत्यन|अत्यन्त]] प्रीतिपूर्वकवागिये), ऎण्णॆ-नन्न, मॆय्-(ई प्राकृतवाद) शरीरदल्लिये, कलर्ना-ऒन्दागि सेरिदनु.
 
-ता॥ (इह कृष्णनु नन्न ई देहवन्नु प्रेमातिशयदिन्द आश्र यिसि संश्लेषिसिदनॆन्दु अवन भक्त वात्सल्यवन्नु सूचिसुत्तारॆ. प्रति दिनवू बॆण्णॆयन्नु कैनीडि भक्षिसुव स्वभाववुळ्ळ श्रीकृष्णने काप विल्लदॆ अत्यन्तप्रीतियिन्द नन्न ई प्राकृत शरीरदल्लिये सेरि ऒन्दा संश्लेषिसिरुत्तानॆ.
+ता॥ (इह कृष्णनु नन्न ई देहवन्नु प्रेमातिशयदिन्द आश्रयिसि संश्लेषिसिदनॆन्दु अवन भक्तवात्सल्यवन्नु [[सूचिसुत्तारॆ.|सूचिसुत्तारॆ.)]] प्रतिदिनवू बॆण्णॆयन्नु कैनीडि भक्षिसुव स्वभाववुळ्ळ श्रीकृष्णने [[काप विल्लदॆ|कपटविल्लदॆ]] अत्यन्तप्रीतियिन्द नन्न ई प्राकृतशरीरदल्लिये सेरि [[ऒन्दा|ऒन्दागि]] संश्लेषिसिरुत्तानॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On the one hand, the Āḻvār goes into raptures in contemplation of the Lord’s auspicious attributes and, on the other, the Lord covets the Āḻvār’s body with the same avidity with which He swallowed butter in Gokula.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वैकलुम्वॆण्णॆय् कैकलन्तुण्टाऩ्  
+पॊय्कलवातु ऎऩ् मॆय् कलन्ताऩे.  
+
+vaigalum veNNai kai kalandu uNDAn poi kalavAdu en mei kalandAnE.
+
+"Vaigalum veNNai poi kalavAdu kai kalandu uNDAn, poi kalavAdu en mei kalandAnE – He ate the butter every day without hiding the fact that He was stealing the butter – by dipping His hands deep inside the containers; similarly, He mingled with my imperfect body also without any hesitation. What a great wonder He is!"
+
+[[P211]] svAmi DeSikan describes the gist of this pASuram through the words 'Srita tanu rasike' – He who mingles with the bodies of His devotees with sincere desire. Just as AzhvAr has interest only in BhagavAn's kalyANa guNa-s, BhagavAn has only interest in His devotee's body. Just as He enjoyed the butter in tiruvAippADi, He enjoys intermingling with His devotee. Even though this devotee has a body that is afflicted by the flaws of association with the three guNa-s, He still sincerely mingles with the devotee's body because of His Arjavam. Just as the vaikuNTha nAthan dived into the pot of butter with both His hands with great love of butter, He mingled with AzhvAr's body truly with the same love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr mercifully explains how emperumAn persevered with him seeing AzhwAr starting to sing emperumAn‘s qualities and glories.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains how such (glorious) krishNa bonded with him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – when asked “if you meditate upon his qualities, what does he do?”, AzhwAr replies “Just like I focussed on emperumAn‘s qualities more than him, he too is liking my body more than me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaigalum – always  
+veNNey – butter  
+kai kalandhu – stretching the hand fully  
+uNdAn – one who ate  
+poy kalavAdhu – being truthful (without deceit)  
+en – my  
+mey – body (which is to be rejected)  
+kalandhAn – became immersed in me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+One who stretched his hands fully (to fetch the butter) and ate the butter, without any deceit, immersed in my body (that is to be rejected). *kai kalandhu* – also explained as eating butter with both hands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigalum* – Just like his qualities are the ones which sustain me as I mentioned in “*kaRpan vaigalE*” in previous pAsuram, he sustains himself by accepting those things which have been touched by his devotees.
+- *veNNey kai kalandhu uNdAn* – 3 explanations given:
+  - Out of great desire for the butter, he accepted the butter in both his hands and consumed that.
+  - As explained in siRiya thirumadal “*thArAr thadanthOLgaL uLLaLavum kai nItti*” (put his hand fully up to his shoulder in the pot to dig out as much butter as possible), emperumAn due to being a small child, considered that his stomach will be filled by fetching as much butter in his hands as possible and ate the same.
+  - When he was blamed for stealing butter, he mingled with those who were searching for the thief and at the same time consumed the butter smartly.
+
+Does it make sense to say that bhagavAn who is sarvAdhikan (greater than all) desired for the body of AzhwAr who was eternally in samsAram (material realm) just as emperumAn desired for the butter in AyarpAdi (gOkulam)?
+
+- *poy kalavAdhu en mey kalandhAnE* – Just like he had true desire for that butter, his bonding with my body is also most truthful – says AzhwAr.
+- *en mey* – my body – this shows that emperumAn is showing great interest in AzhwAr but AzhwAr is shying away from him. AzhwAr is saying – that which I reject as “*azhukkudambu*” (dirty body – thiruviruththam 1) is desired greatly by him.
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०८ एऱाळुमिऱैयोनुम् किशैमुहनुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (उपमालिनी)
 अपि बहु-विध-हूताव् अनागत ईश्वरे
@@ -13,7 +12,7 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 विरहम् अधि निराशा विदेह-सुता-सृतौ ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तं - शार्दूलविक्रीडितम्
 </details>
@@ -50,7 +49,7 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 पूर्वदशके — शृण्वन्तः सर्वे यथा द्रवीभवेयुस् तथा ऽऽक्रोशम् अकरोत्; "एवम् आक्रोशे [[क्रियमा- osपि|क्रियमाणे ऽपि]] सर्वेश्वरो ऽस्माकं मुखं न प्रयच्छति" इत्य् एतद्-अस्मद्-विषये उपेक्षया स्याद् इति विचार्य, "प्राप्तः सुशीलो विरोधिनिरसनशीलश् चेद् इदं नापेक्षितम्" इति तिष्ठति चेन् मम वा किम् इदम् अपेक्षितम् इति त्यक्तुं विचार्य, "तस्यानपेक्षितो ऽहं मदीयं च नापेक्षितं मम" इति आत्माऽऽत्मीयेषु नैराश्यम् अन्यापदेशेनाह। तद्-आदरेण हेतुना किल् आत्माऽऽत्मीयेष्व् आदरः प्राप्तः, तथा ऽऽदराभावे प्राचीन-देहात्माभिमान-वत् स्यात्; न देहम् (स्तो॰ २०५७) = एतावच्-चन्दन-सुगन्धार्थं[^8_0_2] सुस्थिरस्यादृष्टस्यापि[^8_0_3] नाशोपयोगी किल देहे क्रियमाणो ऽभिमानः, तादृशो देहो नापेक्षितः। न प्राणान् = [[देह|देहे]] आदरः प्राणार्थः किल, तादृशाः प्राणा अपि नापेक्षिताः। न च सुखम् — प्राणेष््व् आदरश् च सुखार्थः, तत्-सुखम् अपि नापेक्षितम्। एतद्-अर्थत्वेन सम्पादनीयम् अन्यद् अपि मम नापेक्षितम्। एतत्-सर्वं पुरुषार्थो भवत्य् आत्मन एव स आत्मापि नापेक्षितः। एवं विभज्य किमर्थम् अभिधीयते? त्वद्-चरण-शेषत्व-साम्राज्याद् बहिर्भूतानि यानि कानि च तेष्व् एकम् अपि मम नापेक्षितम्। नाथ = स्वामिनो बहिर्भूतादरस्य प्राप्तिर् अस्ति किम्? तथा सति[^8_0_4] क्रमेण इति चेत्, एक-क्षणम् अपि न मर्षये इदं निवर्त्य दूरे ऽपि मा स्थापय, विनाशय। इदं कण्ठाद् ऊर्ध्वं वचः किल। तत्-सत्यं मधुमथन = न चेद् एवम् भवतो ऽग्रे मिथ्यावादिनां [[गति|गतिं]] प्राप्नुयाम्।
 
@@ -70,7 +69,7 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 विगत पूर्वदशक में श्रीशठकोपसूरि, भगवान् के वियोग में इतने रोये कि सुनने वालों का हृदय भी द्रवित हो गया । इस प्रकार दुःखी होने पर भी जब श्रीप्रभु का दर्शन न मिला तब श्रीसूरि विचार करने लगे कि — इस का कारण, मेरे विषय में उन की उपेक्षा ही हो सकती है; जब वे, सर्वस्वामी, सुशील और आश्रितों के विरोधियों का निरास करने वाले होकर भी 'इस की मुझे अपेक्षा नहीं है' इस विचार से उपेक्षा करते हैं, तब मैं भी, इस आत्मा और आत्मीय वस्तु में क्यों अपेक्षा भाव रखू ? भगवान् के अनुपयोगी होने की स्थिति में, देह एवं देहसम्बन्धी समस्त वस्त्र आभूषणादि, अन्ततः आत्मा भी मुझे नहीं चाहिए; इस विषय को, नायिकाभाव के माध्यम से बतलाया गया है । इस दशक के भाव को ही, श्रीयामुनाचार्य ने 'स्तोत्ररत्न' के 'न देहं न प्राणान्' इस श्लोक से अनुसन्धान किया है। दूसरा उदाहरण श्रीरामायण से उद्धृत है । श्री- जानकीजी ने भी विलाप करते हुए कहा कि- राक्षसियों के मध्य में निवास करने वाली मुझे, महारथि भगवान् राम के विना, ऐश्वर्य, भूषण और अपने जीवन से भी कोई प्रयोजन नहीं है । इस से यही तात्पर्य निकलता है कि- ज्ञानी भक्तजन, भगवत्सेवा में उपयोगी समझ कर ही आत्मा आत्मीय पदार्थों की अपेक्षा करते हैं. इस के विपरीत स्थिति में सब पर उनका उपेक्षाभाव ही रहता है ।
 
@@ -82,5 +81,52 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 The Āḻvār’s passionate appeal to the Lord, in the last decad, did not yield the desired result. The Lord didn’t present Himself before the ardent devotee, and the latter, therefore, concluded that he was not in His good books. And, in this context, the Alvar felt that neither he nor his possessions deserved to exist. The very valuable Śāstraic meaning that anything, which hinders Divine Service and does not actively aid and participate in such service, deserves to be eschewed, is imparted in this decad. The Āḻvār is now in the same predicament as that of Sītā during her captivity in Laṅkā. Sītā then exclaimed that her very existence was meaningless, staying so far away from her Lord and not rescued by Him as yet. The sentiments expressed by the Āḻvār in this decad, are fully echoed by Saint Yāmuna, in Śloka 57 of his ‘Stotra Ratna’. The saint swears that he would not tolerate for a moment anything which was outside the domain of His service, be it his body, his very life, the happiness desired by all beings, the Soul and other social relations like wife, children, friends etc., and that he would want all these to get destroyed in a hundred ways, if they proved a hindrance to Divine Service.
 
 Even in this decad, the Āḻvār continues in the feminine state, as is evident from the text of the songs referring to the Nāyakī's bangles, garments, complexion etc. Śrī Āṇṭāḷ is found even more emphatic when she says in ‘Nācciyār Tirumoḻi’ that, if her beloved Lord would not come and embrace her, she would rather pluck out her breasts from their base, and throw them at Him. The breasts, as already explained earlier, signify the emotional upsurge, divine love, too deep for words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+AzhwAr, even after being greatly anguished due to separation from emperumAn and calling out to him, he did not arrive; AzhwAr then decides himself that emperumAn does not like him and mercifully explains through the words of another person \[as a nAyaki, consort, of emperumAn\] “there is no benefit of my AthmA and its belongings which are disregarded by him; let these be destroyed”.
+
+**Highlights from nanjIyar‘s introduction**
+
+See **piLLAn**‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In eighth decad – Since emperumAn did not turn towards AzhwAr, when AzhwAr called out for emperumAn, AzhwAr thinks emperumAn is not interested in him, highlights the following aspects:
+
+1.  His being the upAyam (means) due to his being attainable for devotees and unreachable for others. 2.  His completeness in being the upEyam (goal) due to being the recipient of \[our\] kainkaryam (service). 3.  His destruction of enemies in disguise, which is an effect of his being the means. 4.  His destroying the hurdles for the desirable aspects. 5.  His destroying the incidental hurdles. 6.  His intellect which enslaves others with his instructions. 7.  His crushing the great enemies. 8.  His destroying the 100 enemies. 9.  His destroying the limbs of the body of his enemy. 10. His destroying all enemies without leaving a trace of them.
+
+Meditating upon these aspects, AzhwAr says “I have no need for this AthmA and its belongings which were disregarded by emperumAn who favours his devotees” and mercifully speaks about her special detachment, through the words of a consort \[of  lord\] who disregards her own self and belongings which were disregarded by ISvara.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr called out to emperumAn, which made everyone melt; deciding that “even after calling out like this, sarvESvara did not turn towards me due to having disregard for me”, he decides to give up \[his own self and belongings\] thinking “if the lord who is naturally apt for me, is with good qualities and is able to destroy the enemies himself does not want these \[self and belongings\], do I need them?”, and says “I don’t want my self and my belongings which are disregarded by him” and highlights his detachment towards them through the words of another person \[as a consort of the lord\]. This AthmA is desired only because it is desirable for him; when he does not regard this AthmA as desirable, having attachment to that AthmA is as good as previous state \[before enlightenment\] of considering the soul to be the same as body \[and pampering it\];
+
+sthOthra rathnam 57 “*na dhEham*” \[is explained here\].
+
+*na dhEham* – One is so attached to his/her body that it will make one give up the eternal but invisible benefit also just for bodily enjoyment; I don’t want such body. *na prANAn* – the body is desired to sustain one’s prANa (life); I don’t want such prANa. *na cha sukham* – One desires one’s life for it’s joy; I don’t need that joy. I don’t want anything else which supports these. And, all of these are part of the goal for AthmA; I don’t want that AthmA too. Why are you addressing these aspects individually? \[ALavandhAr says\] There are many aspects which are outside the kingdom of service at your divine feet.I do not want any of these. *nAtha* – Is there any reason to be desiring for those which are beyond the desire of the owner? \[emperumAn says\] Alright. In that case, let me eliminate those over time for you. \[ALavandhAr says\] I cannot even tolerate these for even a single moment. You cannot just keep them away, you have to fully destroy them. \[emperumAn asks\] Is this your truthful desire? \[ALavandhAr says\] *thath sathyam* – Truth. *madhu mathana* – If I am not telling the truth, let me suffer the fate of those deceptive persons in front of your highness. SrI rAmAyaNam sundhara kANdam 26.5 “*nahimEjIvithEnArthO naivArthair na cha bhUshaNai: \| vasanthyA rAkshasImadhyE vinA rAmam mahAratham*” (For me who is separated from SrI rAma, the mahAratha (the great charioteer) and living amidst the demoniac ladies, there is no use of my life; no use of any objects; no use of any ornaments) – sIthA pirAtti says “my existence is amidst the demoniac ladies, and I am separated from perumAL (SrI rAma), what is the use of any of these?”.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

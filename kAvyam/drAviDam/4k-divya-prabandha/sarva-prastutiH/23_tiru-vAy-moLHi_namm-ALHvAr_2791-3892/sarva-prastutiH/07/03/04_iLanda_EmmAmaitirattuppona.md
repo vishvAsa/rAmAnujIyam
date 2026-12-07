@@ -1,7 +1,6 @@
 +++
 title = "०४ इळन्द ऎम्मामैतिरत्तुप्पोन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७८ - ०४</summary>
 
 इळन्द ऎम्मामैतिरत्तुप्पोन ऎन्नॆञ्जिनारुम् अङ्गेयॊळिन्दार्  
@@ -14,7 +13,7 @@ title = "०४ इळन्द ऎम्मामैतिरत्तुप्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[गतायं|गतैव]] मत्-कान्त्यै गतानि मन्-मनांसि च तत्रैव स्थितानि, पतित्वेतः परं कमवलम्ब्य किं [[संल्लपिष्यामि|संलपिष्यामि]] तरङ्गवत् समुद्र-घोषवत् सर्वत्र । विजृम्भमाण-समीचीन-वेद-घोषः स्थित्वा विवर्धते यत्र सुन्दर-तिरुप्पेरं स्थले वैलक्षण्येनोपविष्टस्य, [[ध्वनच्छङ्गहस्तस्य|ध्वनच्-छङ्ख-हस्तस्य]] मायायाम् अमज्जं मातरो मयि किं कोपेन ॥ ४ ॥
 </details>
@@ -38,7 +37,7 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 तायन्दिरे\! नीम नन्नन्नु ऎष्टु बारि केळिदरू सरि, नन्न निलुम निर्धार अदे ऎन्नुत्ताळॆ पराङ्कुशनायकि, “नीनु माडुमदु सूक्तवो अल्लवो?” ऎन्दु विचार माडबारदे ऎन्दु कोपिसिकॊळ्ळुत्तीरा? आ नन्न देवरु अपहरिसिकॊण्डु होद नन्न मै कान्तियन्नु मत्तॆ मरळि तरुवन्तॆ नन्न मनस्सन्ने अवनबळि कळिसिद्देनॆ. आदरॆ, आ मनस्सु नानु हेळिद कॆलसवन्नु माड दे, अवनबळि होगि, अल्ले निन्तुबिट्टिदॆ. अवन सौन्दर्यदल्लि लीनवागि अल्ले इन्नू सुत्तुत्तिदे”.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्-त्यक्त-श्री-निमित्तं मम तम् उपगतान्य् एव तत्रैव लग्नान्य्
 उच्चैश् चेतांस्य् इतः कं शरणम् उपगता कस्य वक्ष्यामि किं वा ? ।
@@ -94,13 +93,13 @@ Of Nalvētam, reverberating all over like the roaring sea?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 ' [[यत्किचिदेकमवलम्ब्य|यत्-किञ्चिद् एकम् अवलम्ब्य]] कथंचिद् अपि [[कालक्षेपमकृत्वैवं|काल-क्षेपम् अकृत्वैवम्]] करणम् उचितं किम्' इति निष्ठुरं वदन्तीर् मातृः प्रति मन्-मनस् तेनापहृतम्, अहं किम् अवलम्ब्य कालं क्षिपेयम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 गतायै मत्-कान्त्यै गतानि - लज्जां पूतिं चात्यजत् - इत्य् एतद्-उपलक्षणं भवति, अनुभाषणे कान्ति-प्रहाणस्य प्रकाशम् अभिधानात् । "अस्माभिस् तत्र [[विद्यमान सर्वस्वापहारः|विद्यमान-सर्वस्वापहारः]] कर्तव्यस् तद् गतम्, अस्मासु विद्यमानेष्व् एकं केचिद् अपहृत्य कथं [[गच्छेयु रित्यभिमानेन|गच्छेयुर् इत्य् अभिमानेन]]" "इदानीम् एवानेष्यामी" इति त्वरितं सद्-गतं मनस् तत्रायुध-भ्रष्टं जातम् । मन्-मनांसि च तत्रैव स्थितानि -- तत्र प्रविष्टान्य् अपि स्व-स्वभावान् अकरोत् । "न विश्लिष्यामी" इत्य् उक्तवान् किलैतच्-छिरसो विश्लेषानन्तरम् अस्मरन्न् आस्ते । मनांसि - विलोल-शिरो-वेष्टन-वस्त्राणि संत्य् अन्तरङ्गानि सन्ति संचरन्ति । मनांसि - "प्रवेक्ष्यामि च वाहिनीम्" (रा॰ यु॰ १६.२३) इति = सेनामुखे व्याप्स्यामीत्य् अवदत् किल श्री-विभीषण-सूरिः । गताया इत्यादि - कान्ति-प्रभृतीन्य् अपहृतानि सर्वाणि प्रत्याहरिष्यामीत्य् उक्त्वा गतानि मनांसि च तत्र प्रवणानि जातानि । युद्धमुखे सेनां स्ववशे कुर्वन्त इव बहुमानं दत्त्वा स्व-साम्यापत्तिम् अप्य् अददात् । "राजा ह्य् एष विभीषणः" (रा॰ यु॰ २८.२७) इतिवत् बहुमानं लब्ध्वा संचरन्ति । रावणस्याग्रे, [[तस्थान्नं|तस्यान्नं]] भुक्तवन्तौ शुकसारणौ विभीषणं, "राजेति" कथं वदेताम् ? इति चेत्, अक्षर-रूपे ऽनन्यथाभूते सत्यपि, [[उपर्यनुस्वारचिह्न|उपर्य् अनुस्वार-चिह्ने]] कृते तद् विहाय (रा॰ सु॰ १६.५)[^3_4_3] यथोपरि पठन्ति,
 
@@ -111,7 +110,7 @@ Of Nalvētam, reverberating all over like the roaring sea?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'जिस किसी एक का अवलम्बन लेकर किसी प्रकार काल यापन किये बिना, इस प्रकार तड़फना उचित है क्या ?" इस प्रकार निष्ठुर वचन बोलने वाली माताओं के प्रति, नायिका
 
@@ -188,5 +187,112 @@ Of Nalvētam, reverberating all over like the roaring sea?
 \(ii\) She herself is now caught up in the compelling charm of the Lord at Teṉtiruppēreyil and she keeps musing over the Lord’s fascinating features, all the time.
 
 \(iii\) This pilgrim centre is said to be resonant with the sweet, chanting of Nalvētam (Sāmaveda)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki‘s mothers angrily say “Should you not pass your time thinking about something in anguish?” and she replies “even my heart was stolen by him; how can I pass my time?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+izhandha – previously lost  
+em – my  
+mAmaith thiRaththu – for the complexion  
+en – my  
+nenjinArum – heart  
+angE – in close proximity there  
+ozhindhAr – due to the connection with emperumAn, he remained with him;  
+ini – now
+
+(after heart, the confidante, left)  
+uzhandhu – being anguished  
+Arai – those who are ignorant about my state  
+koNdu – with  
+en – what principles (which are beyond them)  
+usAgO – will discuss?
+
+(I who am ready to discuss)  
+Odham – having rising waves  
+kadal oli pOla – like the sound of the ocean  
+engum – everywhere  
+ezhundha – rose  
+nal vEdhaththoli – the loud sounds of sAma vEdham recital  
+ninRu – present (always)  
+Ongu – rising  
+thenthiruppErEyil – in thenthiruppErEyil  
+vIRRirundha – one who is mercifully seated  
+muzhangu – blowing (along with the vEdham recital)  
+sangam – SrI pAnchajanya  
+kaiyan – who holds it in his divine hand  
+mAyaththu – in amazing activities which reveal his simplicity, beauty etc  
+AzhndhEn – immersed;  
+annaiyargAL – Oh mothers (who consider themselves having the experience and relationship to stop her)!  
+ennai – you (who is engaged in him, without any companion)  
+munindhu – being angry  
+en – what is the benefit?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My heart which reached in close proximity there seeking my previously lost complexion, remained with him due to the connection with emperumAn; now, being anguished, what principles will I discuss with those who are ignorant about my state? I am immersed in the amazing activities which reveal his simplicity, beauty etc of the one who is holding the blowing SrI pAnchajanya in his divine hand and is mercifully seated in thenthiruppErEyil where the loud, rising sounds of sAma vEdham recital which resemble the sound of the rising waves of the ocean everywhere, are present always; oh mothers! What is the benefit of your being angry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *izhandha emmAmaith thiRaththup pOna* – Saying “*nANum niRaiyum izhandha*” (lost my shyness and obedience), implies the other aspects which were lost; while reiterating, she is highlighting the loss of her complexion explicitly. Her heart thought “While we should steal everything he has, how can he steal some of our aspects”, went to him saying “I will bring those back from him immediately”, only to remain there.
+- *en nenjinArum angE ozhindhAr* – emperumAn transformed the one who entered there to be like him. He who said “I will never separate from you” is now there without thinking about me.
+- *nenjinAr* –  My heart is remaining there with his disturbed clothes, becoming a close confidante to him.
+- *nenjinAr* – As in SrI rAmAyaNam yudhdha kANdam 19.23 “*pravEkshyAmi cha vAhinIm*” (I will also enter the army), SrI vibhIshaNAzhwAn told that he will fight along with SrI rAma \[came from the opponent’s side only to become a confidante of emperumAn, similarly, my heart said that it will fight for me, but ended up staying with him\].
+- *izhandha* … – My heart which went saying that it will bring back my complexion etc, ended up staying there. Just as one will eliminate the foundation of the enemy, emperumAn gave my heart rewards and sAmyApaththi (equivalence to himself) too. As said in SrI rAmAyaNam yudhdha kANdam 28.27 “*rAjAhyEsha vibhIshaNa:*” (Isn’t this vibhIshaNa the king?), my heart got its reward. Why are Sukha and SAraNa who grew up eating the food provided by rAvaNa, hailing SrI vibhIshaNAzhwAn as the king in front of rAvaNa himself? \[In samskritham language\] while a letter may exist, if a dot were placed on top of it, the letter would not be counted for the total number of letters in a sentence/verse. Here, as SrI vibhIshaNAzhwAn was already crowned by SrI rAma, who is the emperor \[who crowns other kings\], rAvaNa no longer is counted as a king. Still, why would they address SrI vibhIshaNAzhwAn as the king, knowing well the cruelty of rAvaNa? They thought “would an image harm us?” \[as rAvaNa became delinquent already\]. One would think “let us use this capable person to eliminate the enemy” and reward him.
+- *en nenjinArum angE ozhindhAr* – One who went to bring back my complexion became like the one who stole my complexion. The heart which went there seeing my emptiness became like the one who left me seeing my completeness. Everyone who leaves her tells her while leaving that they are going to fulfil her purpose! emperumAn left her saying “our love for each other should increase”; my heart left me seeing my emptiness, to save me. What is the point in hating them? As said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), after entering the abode where there is no return from?
+- *angE ozhindhAr* – They remained there saying “I will fill the gaps in an ocean”.
+- *uzhandhu …* – Did those who lost their hearts previously, become pained but sustained themselves by crying along with others? Could you also not spend your time in anguish with some?
+- *uzhandhu* – being anguished
+- *ini* – after losing my heart. Now, being anguished, what could I discuss with whom, to pass my time? Even for the one who was held captive in lankA, there was a person (SrI vibhIshaNAzhwAn) and a family (his daughter, thrijadA); I don’t even have that! SrI rAmAyaNam sundhara kANdam 37.11 “*jyEshtA kanyAnalA nAma vibhIshaNa suthA*” (nalA, the eldest maiden daughter of vibhishaNa) – \[sIthAp pirAtti tells hanuman\] while she is here, she really belongs there \[to us\]! “*kapE”* – just as you are helpful at times, she too is helpful. To be precise, she is comparable to you!
+- *Araik koNdu en usAgO* – Would I be able to pass my time with samsAris (materialistic people) who are dhEhAthmAbhimAnis (considering soul to be the same as body)? Would I be able to pass my time with brahmA, ISAna (rudhra) et al who consider themselves to be the lords as said in SrI bhagavath gIthA 16.14 “*ISvarOham*” (I am the lord)? Would I be able to pass my time with nithyasUris who never think about anything other than bhagavath vishayam? Would I be able to pass my time with emperumAn who even stole my clothes and left me? With whom can I pass my time?
+- *en usAgO* – sIthAp pirAtti could at least say as in SrI rAmAyaNam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham*” (I enjoyed blissfully with SrI rama for twelve years). Is there anything like that for me? This is how insufficient her \[parAnguSa nAyaki’s\] union \[with him\] is.
+- *Araik koNdu* – Is there anyone who is as compatible as the heart?
+
+When asked “So, what can be done?” She says,
+
+- *Odhak kadal …* – Since the continuous celebrations which happen there \[in paramapadham\], are now happening here \[in thenthiruppEreyil\], we should also go there. The one who is seated in thenthiruppEeryil where the loud sound of vEdham recital resembles the sound of rising waves in an ocean, is spreading everywhere.
+- *nal vEdham* – Everywhere, the sound of sAma vEdham which is hailed in SrI bhagavath gIthA 10.22 “*vEdhAnAm sAmavEdhO’smi*” (I am sAma vEdham among the vEdhams), is seen everywhere. Just as the mukthAthmAs would sing sAmagAnam seeing emperumAn’s posture there.
+- *muzhangu chakkarak kaiyan* – As the SrI pAnchajanya hears the sound of vEdham recital there, it would release its sound.
+- *mAyaththu AzhndhEn* – I got captured deeply, not to return, in his smile, glance etc.
+- *annaiyargAL ennai en munindhE* – Would you be angry with me only due to being my mother and having the right to do so? Should there not be someone present to receive your wrath? You have to show anger only when the entity (I) would exist!
+- *mAyaththAzhndhEn – ennai en munindhE* – There is benefit only if you show your anger on the one you controls! \[I have already become emperumAn’s property – so you cannot show your anger on me\]
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ नाणुम् निऱैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६३ - ०९</summary>
 
 नाणुम् निऱैयुम् कवर्न्दॆऩ्ऩै  
@@ -18,7 +17,7 @@ title = "०९ नाणुम् निऱैयुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 लज्जां पूतिं च अपहृत्य मम समीचीनं मनो ऽपहृत्य, उन्नतो नताकाशे वसन्तं देव-नायकं तम्। शपे मत्सखि! प्रति-लोकम् अपवादम् उक्त्वा शक्यानि, कौटिल्यानि कृत्वा केवला [[मडलं|मण्डलम्]] गृहीत्वा [[सञ्चराणि|सञ्चरामि]] ॥ ६ ॥
 </details>
@@ -39,7 +38,7 @@ but I will ride on a madal, the palm-leaf horse:”
 नाचिकॆयन्नु मानमर्यादॆयन्नू कसिदुकॊण्डु, नन्न ऒळ्ळॆय मनस्सन्नु आकर्शिसि, स्वाधीनपडिसिकॊण्ड, ऎटुकलारद ऎत्तरद परमपददल्लिरुव देवदेवनन्नु कुरितु, आणॆ मादि हेळुत्तेनॆ गॆळति, लोकदल्लॆल्ला प्रेमापवादवन्नु हरडि, साध्यवागुवष्टु कुचेष्टॆगळन्नु माडि, मानबिट्ट हॆण्णागि, नन्न प्रेमभङ्गवन्नु अनुभविसुत्तेनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कृपां|त्रपां]] मम सु-पूर्तिम् अप्य् अपहरन् मनश् च क्षिपन्
 समुन्नत-नभस्-स्थल-स्थितम् अपेक्ष्य सूरीश्वरम् ।
@@ -118,7 +117,7 @@ in the seventh song of this decad. the Nāyakī had complained that the Lord had
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 मनस्य् अ-लाभ-क्लेशेन[^3_9_av_3] व्याकुले ऽपि स्व-स्त्रीत्वेनेतः पूर्वम् आवृणोत्; इतः परम् ‘तं नाशयितुम् उद्युक्ता कस्यावृणोमी’ति तद् एवाह।
 
@@ -126,7 +125,7 @@ in the seventh song of this decad. the Nāyakī had complained that the Lord had
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[P266]] लज्जां पूर्तिश् च अपहृत्य - सत्ता-प्रयुक्तम् अपाहरच् चौर्यागमने[^3_9_1] आगच्छद् अप्य् अपाहरत् । द्वाराद् बहिर्गमन-प्रतिबन्धकीभूतां लज्जाम् अपहृत्य, अन्तः स्थितस्य मातॄणाम् अग्रतो ऽपि गोपन-निदानं पूर्तिश् च अपहृत्य । मम - तद्-एक-निरूपणीयायाः मम । समीचीनं मनो ऽपहृत्य - अपहृतयोर् लज्जा-पूर्त्योः पुनर्-दाने ऽपि तन्-निधानार्थं पात्रम् अपि यथा न स्यात् तथा; तद्-आश्रयभूतम्, मत्तो ऽपि स्व-विषये ऽधिको जित-भाव-बन्धवन्-मनः स्व-समीप आहूयापहृत्य । "एतत् स्वीकृत्य इतः परम् अपि समुद्रे शये चेत्, इयम् अति-त्वरावत्त्वात् तरङ्गोपरि पदं निदधती मडल-हस्ताऽऽगत्याग्रे तिष्ठेद् अपि" इति विचार्य, अत्य्-उन्नत-स्थाने ऽलभ्ये गत्वाऽतिष्ठत् । उन्नतोन्नताकाशे वसन्तम् - अत्र उन्नतोन्नतेति - उन्नतेभ्यो ऽप्य् उन्नतम् इति अत्य्-औन्नत्यम् उच्यते । तेनान्तर-जातीनाम् इन्द्रादीनां वास-स्थाने नातिष्ठत्, किन्तु परम-पद इत्य् उक्तम् । देवनायकं तम् - अत्रागत्यापहृत्य नीतां लज्जां [[पूतिं|पूर्तिं]] च बलात्-कृतं धनं बहु मन्यमानः, स्व-जयं प्रकाशयंस् तिष्ठति । "संसार-मण्डलं गत्वा मया सम्पाद्यानीतम् इदम्" इति स्व-जयं प्रकाशयन् यत्र तिष्ठति, सभा सा । प्रप्रथमं सा जाताऽस्मद्-भाग्यं किल, ब्रह्मादीनां सभेव लाभालाभयोर् अवश्यं-भाविनीं व्यग्रताम् अजानन्ती सभा न भवति । व्यतिरेक-प्रयुक्त-व्यसनानभिज्ञापि, अन्वय-युक्त-रसं जानाति प्रथमम् । उन्नतोन्नताकाशे वसन्तं देवनायकं तम् - स च, "प्रलयाविनाश्यं स्थलम्" इति - एतावद् उत्कर्षं तस्य स्थानस्य जानाति; "विरह-प्रलय आरुह्य न व्याप्नुयाद् यत् तत्-स्थलं नास्तीति" न जानाति; जानाति चेत् स्थित-स्थले[^3_9_2] तिष्ठेत् खलु । तम् - पश्य ननु, सा सभा स[^3_9_4] सा स्थितश् च मयाऽऽपादितां कीदृशीम् अवस्थां प्राप्स्यति; यत्र तिष्ठति तत्र स्थितिं न प्रतिरुन्ध्याम् इति जानासि किम् ? इदानीम् एवं गृहे शौर्यं वदसि चेत्, तत् पारयेः किम् ? । शपे - इयम् इदानीं तेन शपते, अथवा सख्या ? इति चेत्, यं विनाशयितुम् इच्छति तेन न शपेत्, परिशेषात् सख्या शपते । एतत्-सहकारिणीं सखीं विना, "काचन पर-देवताऽस्ति" इति नाध्यवस्येत् खल्व् इयम् । "इयम् उक्ति-सारम् एव न भवेत्, इयम् एतत्-सर्वं कृत्वा पारयेद्" इति स्वाभिप्रायं व्यञ्जयन्ती स्थिता, ताम् "मत्-सखी" इत्य् आलिङ्गति । "इयम् इदं सम्भवेत् किम्" इति स्थिता, ताम् अवलोक्य, "अवरोधः कः" इत्य् आह । स मदुक्ति-मार्ग आगच्छेच् चेत्, त्वं मद्-अभिप्राये ऽन्तर्भवसि चेत्, जननी-प्रभृतीनां वार्तया प्रयोजनाभावात्, को वाऽवरोध इति वा । तस्यैतद्-उक्ति-मार्ग आगमनं कीदृशम् ? इति चेत्, एवं स सर्वा-[[P267]]धिकत्वान् नापर्यवसायिनीम् उपेक्षां न कुर्यात्, इयम् अप्य् अस्या अभिप्राये ऽन्तर्भूयागच्छेत् । अतः प्रतिरोधो नास्ति । प्रतिलोकम् अपवादम् उक्त्वा - "असाधारण-विभूतिस्थाः[^3_9_1_2] अन्ये यथा जानीयुस् तथा न तिष्ठेयुः" इति न मन्तव्यम्, तस्यां सभायाम् एव किम् अहं वदिष्यामि ? सर्वत्र पथि मया कीदृश्य्-अवस्थाऽऽपादनीया मम हस्ते[^3_9_2_2] पश्य । लोके सर्वत्र प्रविश्य नाशयेयम् । मां ग्राम्यैर् उच्यमानस्य अपवादस्य पात्रं कुर्याच् चेत् तं सर्वैर् लोकैर् उच्यमानस्य अपवादस्य पात्रं कुर्याम् । शक्यानि कौटिल्यानि कृत्वा मया कर्तुं शक्यानि क्रौर्याणि सर्वाणि कुर्याम् । कौटिल्यम् - क्रूर-व्यापारः । स च मयि मडल-हस्तायां निर्गच्छन्त्याम् "अस्मद्-गुण-निष्ठानां प्रकारो ऽयं खल्व्" इति गुण-श्लाघां कृत्वा तत्र व्ययं[^3_9_3_2] लिखेत्, तदा "त्वां प्राप्तुं साधनानुष्ठानं करोमि" इति वदानि । मयि मडल-हस्तायाम् उपगतायां भीतो ऽभिमुखं निर्गत्य तिष्ठेत्, तदानीं तच्-चरणयोर् नम्रीभवानि[^3_9_6_2] । "ऋणं प्रवृद्धमिव" (भार॰ उद्योगे) इति प्रकारेण स्पृष्ट्वा परिहराणि[^3_9_5], "शिरसा याचतस्तस्य वचनं न कृतं मया" (रा॰ यु॰ १२४.१६) [^3_9_8] इति संजात-व्रणं कुर्याम् । वत्सेन[^3_9_7] शिरसा प्रार्थितं कार्यम् अकृत्वाऽऽगताः स्मेत्य् अवदत् खलु । मयैवं कृते स स्व-मानुष्याविनाशाय, "स्वेनासाधारण-सम्बन्धो येषां तैर् आदरेण कर्तव्यम् एकं खल्व् इदम्" इति वदेत् । "तत् न भवतीदम्, अहम् साधनानुष्ठानं करोमि" इति वदानि । "नित्याञ्जलिपुटा हृष्टाः" (भार॰ मो॰ १६४.४) इत्य् अत्र व्यय-लेखं[^3_9_11] स विचारयेत्; "तथा न, तव देह-लाभाय करोमि" इति वदानि । केवला - उच्छृङ्खला नारी, मर्यादाम् अतिक्रान्ता नारीति यावत् । निर्मर्यादाहम् इति पर्यवसितो ऽर्थः; यद्वा, केवलेत्यनेन - केवल-पात्रम् उच्यते । स्त्रीणां धनम् - लज्जा पूर्तिश् च खलु, तन्-निधान-पैत्रं किल शरीरम्, तद्-अपगमात् केवलं शरीरम् एव जातम् । ताल-शाखां वाजिनं कृत्वा हस्ते दधाना संचरामि । मडलं गृहीत्वा संचराणि - "इदं कर्तव्यम्" इति निश्चयानन्तरम्, एकं विचार्यैकं किम् इति वदामीति विचार्य तद् एवाह ॥ ६ ॥
 
@@ -147,7 +146,7 @@ in the seventh song of this decad. the Nāyakī had complained that the Lord had
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व में, विरह जन्य क्लेश से मन व्याकुल होने पर भी, नायिका ने अपने स्त्रीत्व स्वभाव से उसे छिपाये रखा था; आगे 'नायक के स्वरूप का नाश करने को तत्पर होती हुई मैं, अब किस के लिये उसे छिपाऊँ' यह कह रही है ।
 
@@ -212,5 +211,104 @@ in the seventh song of this decad. the Nāyakī had complained that the Lord had
 532
 
 ता॥ नन्न प्रियसखिये ! नन्न लज्जॆयन्नू स्त्रीत्वगौरव पूर्ति यन्नू अपहरिसि, स्नेहातिशयवुळ्ळ नन्न मनस्सन्नू कूगि करॆदु कॊण्डु, अत्युन्नतवाद परमपदक्कॆ होगि सेरिकॊण्डु, अल्लि वास माडुव नित्यसूरीश्वरनन्नु कुरितु निन्नाणॆयागि नानु सकल लोक गळल्लि अवन निन्दॆयन्नु प्रख्यापिसि, नन्न कैलाद वक्रचेष्टॆगळन्नॆल्ला माडि, गण्डुबीरियागि मडलूरोणवॆम्ब (प्राणात्मकवाद) अति साहसकृत्यवन्नू कूड माडुवॆनु. (अवनु माडिद वञ्चनॆगॆ तक्क शिक्षॆयं माडुवॆनॆन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki explains explicitly to her friend how she became determined in her heart to engage in madal.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki reveals her heart to her friend “I will engage in madal towards emperumAn who completely captured me and is remaining in an unreachable state, to have the whole world blame him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. Due to her femininity she hid her feelings in her heart while it was crying internally; now that “I have decided to destroy him \[his reputation\], who should I hide this from”, she tells the same \[to her friend\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+nANum – shyness  
+niRaiyum – completeness  
+kavarndhu – capturing  
+nal – very friendly  
+nenjam – heart  
+kUvik koNdu – inviting
+
+(as said in “*viSvatha: prushtEshu sarvatha: prushtEshu*“)  
+sEN uyar – very lofty  
+vAnaththu – paramapadham (which is indicated by the word *paramAkASa*)  
+irukkum – one who is being present  
+dhEvar – sUris (eternally free souls in paramapadham)  
+pirAn thannai – one who is greater than all (one who reveals his activities of the material realm)  
+en – one who is obedient towards me  
+thOzhi – Oh friend!  
+ANai – its my vow on you  
+ulagu thORu – in all worlds  
+alar – accusations  
+thURRi – spreading (to make it well known)  
+Am – which can be done  
+kONaigaL – all troubles  
+seydhu – performing  
+kudhiri – shameless girl who cannot be controlled by anyone  
+Ay – being  
+madal – madal  
+Urdhum – will engage.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, captured my shyness and completeness, invited my very friendly heart, and is present in the very lofty paramapadham and is the lord of the nithyasUris and is greater than all; Oh obedient friend! I vow on you that I will spread all accusations in all words and perform all possible troublesome acts and be a shameless girl who cannot be controlled by anyone and will engage in madal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nANum niRaiyum kavarndhu* – He stole both my shyness which sustains me and my completeness which is present in youth. \[That is\] capturing her shyness which will stop her from stepping out of her house and her modesty which makes her hide her inner emotions even from her own mother.
+- *ennai* – me who is identified by these qualities.
+- *nal nenjam kUvik koNdu* – took away the heart (container) too so that even if the shyness and completeness are returned, there is no place for them to remain; capturing my heart which is the abode for those qualities, and which is more attached towards him.
+
+emperumAn thinking “with her urge, if we still remain in milky ocean, she may sail across and reach me” and left for the unreachable abode \[of paramapadham\].
+
+- *sEN uyar vAnaththirukkum* – Both sEn and uyar mean “lofty”; by using these synonymous words, it is implied that the abode is very lofty. Being in the sky. Not in the residence of the sky-dwellers such as indhra, but in paramapadham.
+- *dhEva pirAn thannai* – Manifesting his victory by showing off the stolen wealth of my shyness and completeness; manifesting his victory by showing off the wealth of my shyness and completeness which were taken away from me who is like a strangled cow \[bound in this material realm\]. It is the primary and divine assembly in paramapadham where emperumAn shows off the wealth he captured from samsAram (material realm). Unlike the assembly which has brahmA et al (in this material realm) who are emotionless based on gain/loss, though the assembly in paramapadham does not know about suffering in separation (since the divine abode is always occupied by emperumAn), they know how to enjoy the presence of emperumAn there.
+- *sEN uyar vAnaththhirukkum dhEva pirAn thannai* – He thinks that “it being not destroyed during total deluge” as the distinguished greatness of the abode; but he does not know that “it is not beyond the reach of the deluge of separation” and had he known that, he would not have left from where he was.
+- *thannai* – You see what happens in my hands, to that assembly, him and his presence there; do you think I will let him be where he is peacefully?
+
+Her friend asks “You are saying these words here, but would you be able to do anything?”, parAnguSa nAyaki says,
+
+- *ANai* – It’s a vow; now is she vowing on him or her friend? She cannot vow on the one who she is trying to destroy \[his reputation\]; so, this is a vow on her friend. Except for the friend who agrees with her, she does not consider anyone else as supreme \[ANai – a practice of vowing on some one (who is dear) to accomplish a task\]. She thought “this is not just for words’ sake, and this should be done” and embraced her friend saying “*en thOzhi*” (Oh my friend). Alternative explanation – ANai – thadai (hurdle). As the friend thinks “is parAnguSa nAyaki going to attain her goal?”, and parANguSa nAyaki says “*ANai en?*” (what is the hurdle \[we will surely attain\]?). If he is going to obey me, and if you are going to support my thoughts, there is no use of the words of mothers et al. So, what is the hurdle now? – this is another explanation. How will he obey her? Because he is sarvAdhika (greater than all), he will not let her die, and her friend is always following parAnguSa nAyaki’s thoughts only.
+- *ANai en* – What is the hurdle?
+- *ulagu thORalar thURRi* – For emperumAn to think “Those in paramapadham would not reveal emperumAn’s shortcomings” and remain pacified, parAnguSa nAyaki says – I will not reveal about him in that divine assembly, but I will torment him throughout my journey. I will enter all worlds and destroy his reputation. alar – pazhi – blaming, accusations. If he makes the people of the town accuse me, I will make the whole world accuse him.
+- *Am kONaigaL seydhu* – I will trouble him in whatever way possible for me. kONai – miRukku – trouble, insult etc. That is:
+  - When I set out to engage in madal, I will praise his qualities and say “this is how a person who is immersed in his qualities will suffer”.
+  - I will say “I will engage in pursuing different means to attain you” \[we should consider emperumAn as the only means and pursuing any other means is a great insult for him\].
+  - When I start engaging in madal, he will be frightened and appear in front of me and at that time I will fall at his feet. As said in mahAbhAratham udhyOga parvam 58.22 “*ruNam pravruththam iva*” (I feel like I owe you so much), I will touch him \[his heart, and make him indebted\]. I will make him suffer as he felt in SrI rAmAyaNam yudhdha kANdam 24.19 “*SirasA yAchathas thasya vachanam na kruthammayA*” (I could not fulfil the words of bharathAzhwAn who bowed at my feet with his head). He deeply grieved saying “I ignored the words of the child (bharatha) who prayed to me”. If I did this \[bowed at his divine feet\], to not lose his own reputation, he will say “Is this not done by those who are having distinguished relationship?”; and I will reply “It is not that; I am engaging in sAdhanAnushtAnam \[pursuing the bowing down as means to attain him\]”. He will try to account it as said in mahAbhAratham mOksha dharmam “*nithyAnjali putA hrushtA:*” (they are always performing anjali); and I will say “No. I am specifically performing this \[as means\] to attain your \[divine\] body”.
+  - *kudhiriyAy* – “kundhiri” has become “kudhiri”. That is an uncontrolled woman and free woman, saying she is having no limits; alternative explanation – kudhiri means pot/container; for a woman, her shyness and completeness are the wealth; the body is where they exist. Since they are taken away, it is simply a body. Also explained as – making a toy-horse with the palm leaves and holding it in the hand visibly.
+  - *madal UrdhumE* – As she has decided to engage in madal, she is thinking “why should our thought and speech be contradictory?” and is saying about the same \[madal\]”.
+</details>
 </details>
 </details>

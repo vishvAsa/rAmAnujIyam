@@ -1,7 +1,6 @@
 +++
 title = "०१ किळरॊळियिळमै कॆडुवदन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००२ - ०१</summary>
 
 किळरॊळियिळमै कॆडुवदऩ्मुऩ्ऩम्,  
@@ -34,7 +33,7 @@ and dancing is the best thing you can do:
 उक्कि बरुव तेजस्सू यौवनवू कॆडुवुदक्कॆ मुञ्चॆये, कडमॆयागद \(बॆळॆयुत्तिरुव\) तेजस्सन्नुळ्ल आश्चर्यकारियु \(भगवन्तनु\) नॆलसिरुव मन्दिरवागि, बॆळॆयुत्तिरुव ऎळॆय प्रायद तोपुगळिन्द सुत्तुवरिदिरुव तिरुमालिरुञ्जोलैमलै क्षेत्रवन्नु कुरितु अलक्षिसिदवरादरॆ, अवरु सेरुवुदु महदैश्वर्यवन्ने.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्यन्तोज्ज्वल-यौवनस्य विलयात् प्राग् एव मायाविना
 प्रोद्यद्-धामवता निजास्पदतया प्रीत्या परं स्वीकृतम् ।
@@ -208,5 +207,142 @@ Of (growing splendour and) mounting radiance.
 \(ii\) There is nothing like growth or diminution, waxing or waning for the Lord Who is immutable and yet, His Splendour is said to grow by virtue of the exhilarating impact of this lovely station on the Lord. This is sheer poetic grandeur extolling the beauty of the place.
 
 \(iii\) This is one of the four principal Vaiṣṇava Pilgrim centres,, the other three being Śrīraṅgam, Tirumalai and Kāñcīpuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – AzhwAr says “To attain thirumalai (the divine hill of thirumAlirunjOlai) is the unsurpassed goal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram – AzhwAr says “The goal is thirumalai which is dear to sarvESvaran who has unsurpassed radiance”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kiLar – rising  
+oLi – qualified for gyAnam (knowledge) and aujvalyam (radiance)  
+iLamai – (beginning of) youth  
+keduvadhan munnam – before going astray (in worldly matters)  
+vaLar – increasing (after descending here for his devotees)  
+oLi – radiance of auspicious qualities (such as simplicity etc)  
+mAyOn – sarvESvaran who has amazing abilities  
+maruviya – staying firmly  
+kOyil – being the divine abode  
+vaLar – though growing  
+iLam – yet youthful  
+pozhil – gardens  
+sUzh – surrounded by  
+mAlirunjOlai – thirumalai which is being called “mAlirunjOlai” due to that (being surrounded by gardens)  
+thaLarvu – sorrow (in the form of relationship with ulterior motives)  
+ilarAgi – being free from  
+sArvadhE – to reach only that, is  
+sadhir – best
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant sarvESvaran who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kiLaroLi iLamai* … – AzhwAr said “take shelter of thirumalai”; worldly people said “yes” and remained indifferent; seeing that, AzhwAr asked “What makes you stay relaxed? Have you not heard about SrI rAmAyaNam yudhdha kANdam 5.5 “*vayOsyA hyathivarthathE*” (sIthA’s age is passing by without being enjoyed \[by me (SrI rAma)\])? You are being relaxed only to waste the days which pass by; can you regain the days which were lost?
+- *kiLaroLi iLamai* – when the mind becomes faithful \[in matters related to bhagavAn\], before that faith disappears and becomes attached to worldly matters. Second explanation – a person may become faithful in something at one time; he may become unfaithful in the same thing after some time; so – before that attachment fades away. Third explanation – Though people may understand thirumalai as the goal, they may not have the physical ability (in old age) to pursue; so – when their body and senses are in tact and before they become old. This is explained by prahlAdhAzhwAn in SrIvishNu purANam 17.74 and 17.75. *bAlyE krIdanakAsakthA: …* – in their childhood, they are attached to playing sports etc and in their youth they are attached to worldly pleasures. *thasmAdhbAlyE vivEkAthmA yathEtha* – thus, one should pursue \[spiritual matters\] in childhood with intelligence.
+- *vaLaroLi* – The divine abode of thirumalai is such that it will bring in vikAra (changes) in bhagavAn who has no growth/decay naturally \[he is popularly glorified in SrIvishNu saharsnAmam as “*avikArAya…*“\]. sarvESvaran who has amazing abilities, having growing radiance, resides eternally in thirumAlirunjOlai unlike his vibhava incarnations, where he returns to his divine abode of parampadham after some time in the material realm.
+- *vaLar iLam pozhil sUzh mAlirunjOlai* – Those who serve are with rising youthfulness; one who accepts the service is with rising radiance and amazing abilities; the divine abode where they serve is surrounded by well-grown and fresh gardens; thus, those who serve, one who accepts the service and the divine abode are all matching in qualities; though they grow, the youthfulness is still maintained.
+- *thaLarvilarAgil* – “*yanmuhUrtham kshaNam vApi vAsudhEvO na chinthyathE …*” (even if one does not think about vAsudhEva for a moment, that is great loss, great evil etc). AzhwAr feels that if one does not approach thirumalai – that is disaster in all respects. Also explained as – after having acquired the knowledge of “thirumalai being the goal”, being relieved from the sorrow of not reaching thirumalai.
+- *sArvadhu sadhirE* – for the AthmA, reaching thirumalai is the best option; everything else is foolishness. Your thought of “instead of pursuing those \[worldly\] pleasures which are perceivable by the senses, you \[spiritualists\] are pursuing something that is not perceivable by the senses” is foolishness; this \[attaining thirumalai\] is the most intelligent goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “The goal is thirumalai which is dear to sarvESvaran who has unsurpassed radiance”.
+
+*kiLaroLi iLamai keduvadhan munnam*  
+*vaLaroLi mAyOn maruviya kOyil*  
+*vaLariLam pozhil sUzh mAlirunjOlai*  
+*thaLarvilarAgil sArvadhu sadhirE*
+
+thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant sarvESvaran who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पहला पासुरम : आळ्वार गाते हैं, “अद्वितीय कांतिमान सर्वेश्वर के प्रिय यह दिव्यदेश/तिरुमलै ही हमें प्राप्य हैं।” 
+
+*किळरोळि इळमै केडुवदन मुन्नम *
+
+*वळरोळि मायोन मरुविय कोयिल *
+
+*वळरिळं पोळिल सूळ मालिरुनचोलै *
+
+*तळर्वीलरागिल सार्वदु सदिरे *
+
+प्रचुर एवं पुष्ट वाटिकाओं से घेरे यह दिव्यदेश इसी कारण तिरुमालिरुन्चोलै कहलाया गया है। यह अद्वितीय कांतिमान सर्वेश्वर का निवास है। सर्वेश्वर अद्भुत गुण संपन्न हैं ; भक्तजनों केलिए अपने नित्य-निवास श्रीवैकुण्ट से यहाँ उतरने से इन्कि कांति कम नहीं बल्कि अत्यधिक ही हुयी हैं।  ऐसे यह सर्वेश्वर इस तिरुमालिरुन्चोलै दिव्यदेश को अपना स्थिर निवास बनाए हैं। आळ्वार गाते हैं कि इस सर्वश्रेष्ठ दिव्यदेश जो उदीयमान ज्ञान एवं कांति के हेतु है तथा शोकनाशनी है, इस्को प्राप्त करना ही उचित है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। मिगवुम् ऒळिविडुम् सर्वेच्वरऩ् विरुम्बिय तिरुमलैये नमक्कुक् कुऱिक्कोळ् ऎऩ्गिऱार्।
+
+*किळरॊळि इळमै कॆडुवदऩ् मुऩ्ऩम्*  
+*वळरॊळि मायोऩ् मरुविय कोयिल्*  
+*वळरिळम् पॊऴिल् सूऴ् मालिरुञ्जोलै*  
+*तळर्विलरागिल् सार्वदु सदिरे*
+
+किळर्न्दु वरुगिऱ ञाऩ ऒळिक्कु योक्यदै उण्डाऩ इळमैयाऩदु कॆडुवदऱ्कु मुऩ्ऩे वळर्न्दु वरुगिऱ कुण ऒळियैयुडैय आच्चर्य रूबऩाऩ सर्वेच्वरऩ् पॊरुन्दि वाऴ्गिऱ तिव्यस्ताऩमाय् वळर्न्दिरुन्दालुम् इळमैयाग इरुक्कुम् पॊऴिल्गळाले सूऴप्पट्टु अदऩाले मालिरुञ्जोलै ऎऩ्ऱु तिरुनामम् कॊण्ड तिरुमलैयै वेऱु प्रयोजऩङ्गळै ऎदिर्बार्क्कुम् तळर्त्ति इल्लामल् अडैवदुवे सिऱन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**१.पासुरम्- **ई पासुरदल्लि आऴ्वार्, अतिशयद कांतियुळ्ळवनाद ऎंपॆरुमानिगॆ बहु प्रीतियाद तिरुमलैये नम्म गुरियागिरबेकु ऎंदु हेळुत्तारॆ.  
+  
+**किळरॊळि इळमै कॆडुवदन् मुन्नम्  
+वळरॊळि मायोन् मरुविय कोयिल्  
+वळरिळम् पॊऴिल् सूऴ् मालिरुन्जोलै  
+तळर्विलरागिल् सार्वदु सदिरे॥**  
+  
+दुःखवे इल्लद, हॆच्चुत्तिरुव ज्ञानक्कॆ अर्हतॆ हॊंदिरुव, मॊदमॊदलु शुरुवाद यौवनदल्लिरुव, इल्लि धृडवागि नॆलॆसिरुव, अद्भुतवाद सामर्थ्यगळन्नु हॊंदिरुव, कांतियु कूडुत्तिरुव आ सर्वेश्वरन (भक्तरिगागि इल्लि बंद नंतर अवन कांति हॆच्चागुत्तिदॆ) वास स्थळवाद, बॆळॆदिद्दरू यौवनदिंद कूडिरुवंतह वनगळिंद आवरिसल्पट्टिरुवुदरंद ‘तिरुमालिरुन्जोलै’ ऎंदु हॆसरु पडॆदिरुव अंतह तिरुमलैयन्नु सेरुवुदे अत्युत्तम!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “सर्वेश्वरुडिकि प्रियमैन तिरुमल ना लक्ष्यं ” अनि आळ्वार् पलुकुतुन्नारु.
+
+किळरॊळि यिळमै कॆडुवदन् मुन्नं  
+वळरॊळि मायोन् मरुविय कोयिल्  
+वळरिळं पॊळिल् शूळ् मालिरुंजोलै  
+तळर्विल रागिल् शार्वदु शदिरे
+
+चुट्टू आह्लादकरमैन ऎत्तैन चॆट्ल तोटलतो उन्न तिरुमालिरुंजोलै अनि पिलुवबडे तिरुमल, अद्भुतमैन सामर्ध्यालुन्न सर्वेश्वरुडि दिव्य धाममु.  ज्ञानं तेजस्सु विकसिंचे दशलो उन्न युवत इटुवंटि तिरुमलनि चेरुकोवडं श्रेष्ठमु.
+</details>
 </details>
 </details>

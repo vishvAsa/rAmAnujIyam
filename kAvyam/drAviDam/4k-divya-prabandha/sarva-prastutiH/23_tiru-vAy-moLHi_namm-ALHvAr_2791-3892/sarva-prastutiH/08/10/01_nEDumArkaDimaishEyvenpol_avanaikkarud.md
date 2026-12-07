@@ -1,7 +1,6 @@
 +++
 title = "०१ नॆडुमार्कडिमैशॆय्वेन्पोल् अवनैक्करुद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६२ - ०१</summary>
 
 नॆडुमार्कडिमैशॆय्वेन्पोल् अवनैक्करुद वञ्जित्तु  
@@ -14,7 +13,7 @@ title = "०१ नॆडुमार्कडिमैशॆय्वेन्�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 महतो व्यामोह-वतो दास्य-कारिणेव मया तस्मिन् स्मृते वंचित्वा, प्रतिरोध-शून्य-दुर्गतयः सर्वा निवृत्ताश् चातुर्ये ऽनुसंहिते। क्रूर-महा-पापस्य मम तद्-दासानां चरणयोर् एव समाश्रयणम् एतद् विना, त्याग-प्रकार इत्य् अयम् कथं हन्त! विस्मयनीय-त्रिलोकी-लाभे ऽपि ॥१॥
 </details>
@@ -35,7 +34,7 @@ than to get the three wide worlds.
 ई पद्यदल्लि भगवन्त हागू भागवतर दास्यवन्नु माडुमदर महिमॆयन्नु आऴ्वाररु कॊण्डाडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भक्त-व्यामोह-भाजं स्मृतवति मयि तं दास्य-कृद्वत् प्रलोभ्य
 स्वस्थोग्राघौघ-मोक्षोचित इति च मया चिन्तिते तु प्रकारे ।
@@ -96,13 +95,13 @@ Be it even a gift unto me of all the worlds immense?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 लौकिकैर् आद्रियमाणं [[ऐश्वर्य|ऐश्वर्यं]] पुरुषार्थो मयाऽऽश्रितेन-पुरुषार्थेन तुल्यो न भवतीति प्रसज्य-प्रतिषेधस्याप्य् अर्हो न भवतीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[P345]]
 महतो [[व्यामोहव्रतः|व्यामोह-वतः]] — व्यामोह-शब्देन महत्त्वम् उच्यते। महत इत्य् अपि तत्र महत्त्वम्। तथा च — अधिक-महत्त्व-वत इत्य् अर्थः। तस्य शेषित्वस्य सीमाम् अवलम्बते [^10_1_1], स्वयं शेषत्व-सीमां यतो ऽनुसन्दधाति। अथवा, व्यामोह-शब्दस् तत्-पर एव तत्र महत्त्वेनातिशयित-व्यामोह उच्यते। स्व-पर्यन्तम् एव विना स्वीय-पर्यन्तं स्थापनानुगुणो व्यामोहः। "दासानां मां दास कृतवान् विमलः " (स॰ ३.७ दशके)। दास्य-कारिणेव मया (तस्मिन् स्मृते — तस्य दास्यं कुर्वाणेनैव तस्मिन् स्मृते। मित्र-भाव एव विचारे सो ऽपि मिथ्या। प्रतिरोध-शून्य-दुर्गतयः सर्वा निवृत्ताः — एकं सत्कर्मानुष्ठाय ततः प्रतिरोध-करणस्याभावात् प्रतिहति-शून्यतया वर्तमाना अविद्यादयः कार्त्स्न्येन निवृत्ताः। कथं निवृत्ताः? इति चेत्, वंचित्वा निवृत्ताः। दिवसे सर्वस्मिन् सहैव वर्ताव" इत्य् उक्त्वा रात्रावेकस्मिन् पात्रे भुक्त्वा, सह शयित्वा दीपे ज्वलति, अज्ञात-गमना वंचित्वा यथा गच्छेयुस्तथा। दास्य-कारिणेव तम् — वंचित्वा — स्मृते सति — इति वा सर्वा निवृत्ताः — मया निवर्तन-समये किल क्रमेण निवृत्तिः स्यात्। "सर्वे पाप्मानः [[प्रद्-' यन्ते|प्रदूयन्ते]]" (रा॰ अ॰ १११) "सर्व-पापेभ्यो मोक्षयिष्यामि" (गी॰ १८.६६) इति किल तेन निवर्तन-समये स्यात्। चातुर्ये ऽनुसंहिते — तस्य चरणयोर् न [[स्रीभवनमात्रे|स्त्रीभवन-मात्रे]] दुष्कर्मणां [[कात्स्न्येंत|कार्त्स्न्येन]] निवृत्ति-प्रकारे ऽनुसंहिते, पुरुषार्थ-सीमा-भूताः खल् आश्रयणीयाः। औचित्ये विचार्यमाणे तदीयानाम् आश्रयणं किलोचितम्। क्रूर-महा-पापस्य मम — प्रीतेर् उन्मस्तकत्वाद् आह। गानं [^10_1_5] शृण्वन्तः, गानेन विद्धा अनन्तरम् "पापिनो वयम्" इति यथा वदेयुः। अथवा, प्रथमावधौ [[चरमावधि|चरमावधिं]] न प्राप्तवान् इत्य् आह। [[तद्दासानं|तद्-दासानां]] चरणयोर् एव [[समाश्रयणमेतदिना|समाश्रयणम् एतद् विना]] — स्व-चरणयोर् आश्रितेषु सो ऽधिक-व्यामोहं करोति चेत्, तेनाद्रियमाणेष््व् आदरणं किलास्माकम् उचितम्। स आश्रित-व्यामुग्धो भवति चेत् तस्य प्रिय-विषयस्य किलास्माभिर् आश्रयणम् उचितम्। अवधारणेन — (तेन) तत्र साम्यापन्नः स्थाता न भवति स यथा शेषित्व-सीमायां तिष्ठति, तथा ऽयम् अपि शेषत्वस्य सीमायां तिष्ठति। चरणयोर् एव समाश्रयणम् — तैस् सह भोजनं कर्तुं न स्थाता, तेषां चरणाव् आश्रयिता किल। त्याग-प्रकार इत्य् अयम् कथम् — बहिर् विद्यमानेषु विषयेषु त्यागः स्वीकार इत्य् एतद् [[एतस्स्मिन्|एतस्मिन्]] विषये ऽपि कर्तुम् उचितं किम्? हन्त — मया ऽऽश्रितात् पुरुषार्थात् [^10_1_6] [[त्रिचतुरांशतोऽ७धः|त्रि-चतुरांशतो ऽधः]] स्थितम् ऐश्वर्यम् अनेन सदृशं न भवतीति वक्तव्यं जातं हन्तेति वदति। विस्मयनीय-त्रिलोकी-लाभे ऽपि —
@@ -119,7 +118,7 @@ Be it even a gift unto me of all the worlds immense?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — संसारिजनों का आदरणीय ऐश्वर्यरूप पुरुषार्थ, मेरे द्वारा समाश्रित भागवत-शेषत्व रूप पुरुषार्थ के समान नहीं है, अतः वह प्राप्त होकर प्रतिषेध के योग्य भी हो नहीं सकता; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -182,5 +181,144 @@ Be it even a gift unto me of all the worlds immense?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If the mere wish of the Āḻvār, with hardly any semblance of sincerity to serve the Lord, could surely blot out all his deadly sins, that very moment, without his being aware of the whole process how much more beneficial could whole-hearted devotion to His apostles be? This is how the Āḻvār revolved, in his mind, seeing that the Lord bears inordinate love for His devotees and service unto His devotees would, therefore surely please Him much more than direct service unto Him. If the Āḻvār were to choose between service unto the Lord’s devotees on the one hand, and possession of the combined wealth of all the three worlds devolving on him as an unconditional gift on the other, he would not set his eye on the latter but firmly stick to the former; the latter stands no comparison whatever with the former.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Even more than ruling over the amazing three worlds, serving bhAgavathas is most enjoyable for me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. AzhwAr says “It is not even worthy to say that worldly wealth which is considered as the goal by worldly people cannot be compared to the goal I have pursued”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nedu – unlimited  
+mARku – for sarvESvara (who has great love for his devotees)  
+adimai seyvEnpOl – as to serve  
+avanai – him  
+karudha – as I thought  
+thadumARRam – wavering  
+aRRa – remaining in me, to eliminate  
+thIkkadhigaL – the evil ways (which are in the form of avidhyA \[ignorance\], causing sorrow)  
+muRRum – all  
+vanjiththu – deceiving me (without my knowledge)  
+thavirndha – left me (as said in “*kAnO orungiRRum kaNdila mAl*“);
+
+(now)  
+sadhir – apt  
+ninaindhAl – if we see  
+avan – for him (who has motherly affection towards devotees)  
+adiyAr – bhAgavathas, who are his servitors  
+adiyE – divine feet only  
+kUdum idhu allAl – other than attaining  
+viyan – vast  
+mU ulagu – wealth of three worlds  
+peRinum – even if attained  
+kodu – to highlight the difference between aiswaryam (wealth) and thadhIya SEshathvam (being subservient to devotees)  
+mA vinaiyEn – I who am having great sin
+
+(that subservience towards devotees)  
+vidum – leaving  
+ARu – as ways  
+enbadhu – saying  
+en – why?  
+andhO – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As I thought to serve the unlimited sarvESvara, he remained in me to eliminate the wavering in me and ensured that the evil ways left me through deception; if we see what is apt, other than attaining the divine feet of bhAgavathas who are his servitors, why is attaining the vast wealth of three worlds said as ways for me who is having great sin (to highlight the difference between aiswaryam (wealth) and thadhIya SEshathvam (being subservient to devotees), to leave the divine feet of such bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nedumARku* – For *nedumAl*. *mAl* means the great. By saying *nedu*, the greatness is emphasised; implies “very great person”. AzhwAr is seeking the ultimate state of his lordship, since he is focussed on the ultimate state of servitude. Alternative explanation – *mAl* indicates love, and *nedu* the greatness of that. His love is such that he does not just place \[me\] at him but leads \[me\] up to his devotees; amalanAdhipirAn “*adiyArkkennai Atpaduththa vimalan*” (the pure lord who made me serve his devotees).
+- *adimai seyvEn pOl avanaik karudha* – As I considered him similar to those who serve him. It is only mithra bhAva (superficial friendship) and when deeply analysed, being a liar.
+- *thadumARRu aRRa thIkkadhigaL muRRum thavirndha* – Since I have not performed any virtuous activity which will remove my ignorance, all of such ignorance etc were eliminated. How were those eliminated? By deception. Just as naLa who said to dhamayanthi in the day time “we will live together forever”, ate together in the night from the same plate, slept together under lit lamp, but left her without her knowledge. Could also be recited as “*adimai sEvEn pOl avanai – vanjiththu – karudha*” (To deceive him as if I am serving his devotees).
+- *muRRum thavirndha* – Only when I eliminate my ignorance etc, they will go gradually. When he does, it will be as said in chAndhOgya upanishath 5.25 “*Evam hAsya sarvE pApmAna: pradhUyanthE*” (For one with such true knowledge in vEdhAntham, all his sins will be destroyed like dust thrown into fire) and in SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from all sorrows).
+- *sadhir ninaindhAl* – As we think about how all our evil effects were removed on surrendering at his divine feet, should we not pursue the ultimate state of purushArtham (i.e. being surrendered to bhAgavathas)? Should we not be surrendered to bhAgavathas if we see what is apt?
+- *kodumA vinaiyEn* – AzhwAr is speaking with great bliss just as someone who becomes immersed in hearing a song, exclaims “*pAviyEn*” (Oh I am a sinner!) when the notes become jarring. Alternative explanation – AzhwAr is saying that he did not get to serve the ultimate state (bhAgavathas) in the initial stage itself.
+- *avan adiyAr adiyE kUdum idhu allAl* – If emperumAn shows great love towards those who are surrendered to his divine feet, should we also not desire for those who are desired by him? If he is greatly attached to his devotees should we also not pursue what is pleasing to him? By the avadhAraNa (exclusivity – “E” in adiyE), it is explained that AzhwAr does not consider himself to be equivalent to those who are surrendered to emperumAn‘s divine feet; as emperumAn is the ultimate state of lordship, AzhwAr stands at the ultimate state of servitude.
+- *adiyE kUdum* – AzhwAr is not desiring to enjoy along with the bhAgavathas, but is of the nature to hold on to their divine feet.
+- *vidum ARu enbadhu en* – Can I deal with this aspect (serving bhAgavathas) as I pursue or give up worldly aspects? \[One should pursue this with utmost sincerity\]
+- *andhO* – AzhwAr is saying “alas!” feeling “I am trying to compare aiSwaryam which is way below the goal I pursued \[bhAgavatha SEshathvam\]”
+- *viyan mU ulagu peRinum* – Even if the forests and hills in the three worlds were cleared and the three worlds were made to be enjoyable, and placed at my full disposal, how can I think about leaving bhAgavatha SEshathvam! AzhwAr is saying “This aiSvaryam is not comparable to the goal I have pursued”, since it \[aiSvaryam\] is desired by worldly people, even though it is totally incomparable to bhAgavatha SEshathvam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “Even more than ruling over the amazing three worlds, serving bhAgavathas is most enjoyable for me”.
+
+*nedumARkadimai seyvEn pOl avanaik karudha vanjiththu*  
+*thadumARRaRRa thIkkadhigaL muRRum thavirndha sadhir ninaindhAl*  
+*kodu mA vinaiyEn avan adiyAr adiyE kUdum idhuvallAl *  
+*vidumARenbadhen? andhO! viyan mUvulagu peRinumE*
+
+As I thought to serve the unlimited sarvESvara, he remained in me to eliminate the wavering in me and ensured that the evil ways left me through deception; if we see what is apt, other than attaining the divine feet of bhAgavathas who are his servitors, why is attaining the vast wealth of three worlds said as way for me, who is having great sin (to highlight the difference between aiswaryam (wealth) and thadhIya SEshathvam (being subservient to devotees), to leave the divine feet of such bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। अडियार्गळिडत्तिल् अऩ्बुगॊण्डवऩाऩ सर्वेच्वरऩुक्कु अडियार्गळाऩ पागवद विषयमाऩ सेषत्वत्तुक्कु मूऩ्ऱु लोग ऐच्वर्यम् ऒप्पऩ्ऱु ऎऩ्गिऱार्।
+
+*नॆडुमाऱ्कडिमै सॆय्वेऩ् पोल् अवऩैक् करुद वञ्जित्तु*  
+*तडुमाऱ्ऱऱ्ऱ तीक्कदिगळ् मुऱ्ऱुम् तविर्न्द सदिर् निऩैन्दाल्*  
+*कॊडु मा विऩैयेऩ् अवऩ् अडियार् अडिये कूडुम् इदुवल्लाल्*  
+*विडुमाऱॆऩ्बदॆऩ्? अन्दो! वियऩ् मूवुलगु पॆऱिऩुमे*
+
+ऎल्लैयिल्लाद आसैयै उडैय सर्वेच्वरऩुक्कु अडिमैसॆय्बवऩ्बोल अवऩै मऩदिले निऩैत्त निलैयिल्, ऎऩ्ऩुडैय तडुमाऱ्ऱम् पोगुम्बडियुम्, ऎऩ्ऩिडत्तिल् इरुक्कुम् पॊल्लावऴिगळ् ऎल्लाम् वञ्जित्तु ऎऩ्ऩै विट्टुप्पोयिऩ। इऩि, तगुन्ददु ऎदु ऎऩ्ऱु पार्त्ताल् अवऩुक्कु अडियवर्गळाऩ पागवदर्गळुडैय तिरुवडिगळैये अडैवदैत् तविर परन्द मूऩ्ऱु उलगङ्गळिऩ् सॆल्वत्तैयुम् पॆऱ्ऱालुम् कॊडिय, पॆरिय पाबत्तै उडैय नाऩ् अन्द अडियवर्गळुक्कु अडिमैयाग इरुप्पदै विडुवदु ऎऩ्ऱु सॊल्लवुम् कूडुमो? ऐयो!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ अद्भुतवाद मूरु लोकगळन्नु आळुवुदर बदलु नानु भागवतरिगॆ सेवॆ माडलु बयसुत्तेनॆ.”  
+**नॆडुमाऱ्कु अडिमै सॆय्वेन् पोल् अवनै क्करुद वञ्जित्तु,  
+तडुमाऱ्ऱऱ्ऱ तीक्कदिगळ् मुऱ्ऱुम् तविर्न्द शदिर् निनैन्दाल्,  
+कॊडुमाविनैयेन् अवन् अडियार् अडिये कूडुमिदुवल्लाल्,  
+विडुमाऱॆन्बदु ऎन् अन्दो वियन् मूवुलगु पॆऱिनुमे ॥**  
+“नानु अनंतवाद सर्वेश्वरनन्नु सेवॆ माडलु योचिसिदॆ , अवनु नन्नल्लिये उळिदुकॊंडु नन्नल्लिरुव अस्थिरतॆयन्नु होगलाडिसि, कॆट्ट रीतिय दारिगळु नन्नन्नु बिट्टु होगुवंतॆ नोडिकॊंडनु. सेवकराद नमगॆ यावुदु सूक्तवॆंदु योचिसिदरॆ, भागवतर दिव्य पादगळन्नु सेरुवुदन्नु बिट्टरॆ, मूरु लोकद विशालवाद संपत्तन्नु गळिसुवुदे मार्गवॆंदु यारादरू हेळिदरू, ऐश्वर्‍यक्कू मत्तु तदीय शेषत्वक्कू (भक्तरिगे सेवकनागुवुदु) व्यत्यासवन्नु नोडिद परमपापियाद नानु भागवतर दिव्य पादगळन्नु बिट्टु बिडुवॆने? “ ऎंदु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-**  “मुल्लोकालनु एले कंटे, भागवतुलनु सेविंचडमु नाकु अत्यंत प्रीतिदायकमु” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+नॆडुमाऱ्कडिमै शॆय्वेन् पोल् अवनै क्करुद वंजित्तु  
+तडुमाऱ्ऱऱ्ऱ तीक्कदिगळ्‌ मुऱ्ऱुं तविर् न्द शदिर्‌ निनैंदाल्‌  
+कॊडु मा विनैयेन्‌ अवन्‌ अडियार्‌ अदिये कूडुं इदुवल्लाल्  
+विडुमाऱॆन्बदॆन्‌ अंदो! वियन्‌ मूवुलगु पॆऱिनुमे
+
+नेनु अनंतमैन आ सर्वेश्वरुडिकि सेव चेयालनि अनुकुन्नप्पुडु, अतडु नालो उंडि ना चंचलत्वान्नि तॊलगिंचि, दुष्ठ शक्तुलु नन्नु विडिचिपॆट्टेला चूसुकुन्नाडु; भागवतुल दिव्य पादालनु पॊंदडं मिनहा, मनकि श्रेयस्करमैनदि एदि अनि चूस्ते, महा पापात्मुडनैन नाकु मुल्लोकाल ऐश्वर्यमु पॊंदडं ऎंदुकु गॊप्प, भागवतुल दिव्य पादालनु विडवालनि नाकु ऎंदुकु सूचिंचबडिंदि? (ऐश्वर्यमु मरियु तदीय शेषत्वमु मध्य उन्न तेडानि नॊक्कि चूपिंचडानिकि).
+</details>
 </details>
 </details>

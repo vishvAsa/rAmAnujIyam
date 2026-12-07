@@ -1,7 +1,6 @@
 +++
 title = "०६ विनैयेन् विनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४० - ०६</summary>
 
 विऩैयेऩ् विऩैदीर् मरुन्दाऩाय्।  
@@ -39,7 +38,7 @@ and I melt with devotion and long to reach you, saying,
 पापियाद नन्न पापगळन्नु तीरिसुव मद्दादवने \(औषधियादवने\), नित्यसूरिगळ ऒडॆयने, केशवा, गोवळर मनॆगळल्लि सेरि, अवर कुलक्के यजमाननादवने, अद्भुताश्चर्यकारकने, माधवा, कॊम्बॆगळिन्दलू हसुरॆलॆगळिन्दलू कूडिद एळु सालवृक्षगळन्नू ऒन्दे बाणदिन्द रन्ध्रमाडिदवने, श्रीधरा, नाशकारकने, अञ्जतक्क हॆसरिनवने, ऎन्दु पादसेवकनाद नानु सङ्कटपडुत्तिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठस्य ममाद्य [[हौषध|ह्य् औषध]] ! वियत्-सूरीशितः ! केशव !
 [[प्राप्तोको|प्राप्तौको]]-व्रज-वंश-मूल ! चरितैर् आश्चर्य ! हे माधव ! ।
@@ -49,9 +48,10 @@ and I melt with devotion and long to reach you, saying,
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-पापिष्ठस्य च पापशान्तिविधये दिव्यौषधात्माऽसि भो ! देवानामपि सर्वतः परिवृढस्त्वं केशवोऽसि प्रभो ! | गोपानां कुलमूलनायक ! विभो ! मायामयो माधव ! त्वं वै सप्ततरुच्छिदेव बहुधा त्वामाश्रये श्रीधर ! | ७. अडियंन् शिरिय जानत्तन्-  
-अल्पज्ञोऽस्मि हि दास एष महतां तं ज्ञानिनां दुर्लभं श्रीकृष्णं तुलसीस्रगश्चितमपि श्रीशं भवार्तिच्छिदम् । द्रष्टुं हा! बत! कामयेऽद्य मनसा मूढोऽस्मि पापी स्वयं ! किं वेतः परमस्ति मौढ्यमधिकं दृष्टं श्रुतं वा कश्चित् ॥ ८. उण्ढायुलकेल् मुन्नमे --  
-मायाचेष्टित! पूर्वमेव हि भवान् भुङ्क्ते स्म लोकानिमान् सप्तापि स्वयमुद्गिरन्नपि पुनर्जातो मनुष्यात्मना । एवं किं नवनीतभुक्पुनरभू: ? पूर्वोक्तमृद्भक्षणा च्छेषं किं द्रवयेस्सितत्वहतये दिव्यौषधं किं घृतम् ? |
+पापिष्ठस्य च [[पापशा विधये|पाप-शान्ति-विधये]] [[दिव्यषधाता७सि|दिव्यौषधात्मा ऽसि]] मे !  
+सूरीणाम् अपि सर्वतः [[परिभ्रढ|परिवृढः त्वं]] केशवो ऽसि प्रभो !  
+गोपानां कुल-मूल-नायक ! विभो ! [[मायाम|मायामयो]]  
+माधव ! त्वं वै सप्त-तरुच्-छिद् एव बहुधा त्वां [[चिन्मये|चिन्तये]] श्रीधर ! ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -177,7 +177,7 @@ And the relative names You are pleased to bear.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:6. Since the Lord Śrīman Nārāyaṇa is delayed, Nammāḻvār suffered**
 
@@ -279,14 +279,143 @@ Oh! Śrīdhara, the husband of Śrī Lakṣmī you owned Vīralakṣmī, the wea
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ एनैये-पासियाद नन्न, एनै-सापल्लि, तीर्-शान्तिकर वाद, मरुक्षानाय्-दिव्याषढवादवने, विक्टोर्-नित्यसूरिगळिगॆ, तलैवा-स्वामियादवने, केशवा केशवने, मनैशी‌-गुडिसलुगळल्लि वासमाडुव, आयर्-गोपर, कुल-कुलक्कॆ, मुदले-मूलभू तने, मामायने-अत्याश्चर गुणचेष्टितने, मादवा-श्रीयःपतिये, शिनै एय्-अ०कुर चिगरु)गळॊडनॆ कूडिद, तप य-ऎलॆगळुळ्ळ, मरा मर एम्-सप्त साल वृक्षगळन्नू, ऎम्‌राय्-छेदिसिदवने? ति०दरा-आदुदरिन्द वीर श्रीधरने, इनैयाय्-इन्तह स्वभाववुळ्ळ वने, इनैयसॆयरिनाम् ऎन्नु- इन्तह नामधेयवुळ्ळवने ऎन्दु, अडिर्ये-दासभूतनाद नानु, नैर्व(चिन्तिसि) कृशनागुत्तिदेनॆ.
+[[P56]]
 
-ता॥ पापियाद नन्न पापशास्त्रिगॆ दिव्यषधवागिरुववने, नित्य सूरिगळिगॆ स्वामियादवने, ब्रह्मरुद्रादिगळिगू कारणभूतनाद केश वने, गोपकुलक्कॆ मूलनायकने, अत्याक्टर गुणचेष्टितने, माध वने, सप्त सालच्छेदनवन्नु माडिदवनादुदरिन्द वीर श्रीयन्नु धरि सिरुव श्रीधरने, इन्तह स्वभाववुळ्ळवने, इन्तह नामधेयवुळ्ळ वने- ऎन्दु निन्न दासनाद नानु नानाप्रकारगळिन्द चिन्तिसि कृशनागु तिदेनॆ. 
-कण
+**ता॥** पापियाद नन्न [[पापशास्त्रिगॆ दिव्यषधवागिरुववने|पाप-शान्तिगॆ दिव्यौषधवागिरुववने]], नित्य-सूरिगळिगॆ स्वामियादवने, ब्रह्म-रुद्रादिगळिगू कारण-भूतनाद केशवने, गोप-कुलक्कॆ मूल-नायकने, [[अत्याक्टर|अत्याश्चर्य]]-गुण-चेष्टितने, माधवने, सप्त-साल-च्छेदनवन्नु माडिदवनादुदरिन्द वीर-श्रीयन्नु धरिसिरुव श्रीधरने, इन्तह स्वभाववुळ्ळवने, इन्तह नामधेयवुळ्ळवने—ऎन्दु निन्न दासनाद नानु नाना-प्रकारगळिन्द चिन्तिसि कृशनागुत्तिद्देनॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is a song sung in the same mood as the immediately preceding song.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+विऩैयेऩ् विऩैतीर् मरुन्ताऩाय्! विण्णोर् तलैवा! केचवा!  
+मऩैचेर् आयर् कुलमुतले! मा मायऩे! मातवा!  
+चिऩैयेय् तऴैय मरामरङ्कळ् एऴुम् ऎय्ताय्! चिरीतरा!  
+इऩैयाय्! इऩैय पॆयरिऩाय्! ऎऩ्ऱु नैवऩ् अटियेऩे.  
+
+vinaiyEn vinai tIr marundAnAi! viNNOr talaivA! kESavA!
+
+manai SEr Ayar kula mudalE! mA mAyanE! mAdhavA!
+
+SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi SirIdharA!
+
+inaiyAi! inaiya peyarinAi! enRu naivan aDiyanE.
+
+Even though I am afflicted with the disease of trying to keep away from You, You are turning out to be the medicine that cures that disease! Oh Slayer of kESi! You were a part of all the cowherd families, and You were their Leader as well! You are the Great mAyan who hid Your Supremacy from all of them! When sugrIvan doubted Your valor, You aimed Your arrow and pierced the seven huge trees with dense leaves and branches with one arrow! You who are [[P157]] attached very much to Periya PirATTi! You have infinite such kalyANa guNa-s (auspicious attributes), and infinite nAma-s that describe these kalyANa guNas! I am Your eternal servant who is moved to the utmost just by thinking about Your sauSIlyam!
+
+svAmi DeSikan captures the sauSIlya guNam of BhagavAn sung in this pASuram as "gopAdyApteh" (gopAdi Apteh) – a friend of the cowherds etc. – viNNOr talaivA! manai SEr Ayar kula mudalE! – He is the Supreme Lord of all the gods, and at the same time, He is an integral part of all the households of all the cowherds, and their Leader too. Look at how AzhvAr simultaneously refers to His Supremacy – viNNOr talaivA!, and immediately in the next word, brings out His coming down as 'manai SEr Ayar kula mudalE!', thus vividly bringing out His sauSIlyam. AzhvAr points to another case of His sauSIlyam in this pASuram as well – His friendship with sugrIvan, the king of the monkeys, by referring to the incident of BhagavAn piercing the seven trees to 'convince' sugrIvan that He is truly sugrIvan's friend who will protect him - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi SirIdharA.
+
+It is very moving to go through SrImad TirukkuDandai ANDavan's thoughts summarizing this pASuram in his bhagavad vishaya sAram, where he portrays AzhvAr repeatedly alternating between BhagavAn's paratvam and sauSIlyam in this pASuram: "The Lord of nitya sUri-s! (viNNOr talaivA!); One who created brahmA and Siva! (keSavA!); Even so, One who became part and parcel of every household in AyarpADi! (Ayar manai SEr); One who became the Leader of the cowherds! (Ayar kula mudalE!); One who performed great wonders, such as letting Himself be tied to a mortar by a woman even though He is paramaAtman Himself (mA mAyanE!); The Consort of LakshmI! (mAdhavA!); One who instills confidence in those who are unsure of His nature of protection, and then protecting them! (sauSIlyam - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi); One who pierced seven huge trees that were so densely grown that one could not even identify the individual tree stems, all with a single arrow in one shot (valor - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi); One who is endowed with vIra SrI (SirIdharA!); One who is endowed with infinite kalyANa guNa-s! (inaiyAi!); One who is known by infinite nAma-s representing the infinite kalyANa gunA-s! (inaiya peyarinAi!).
+
+[[P158]] viNNOR talaivA- The Lord of tiruviNNagaram!
+
+158 [[P159]] SrI PBA explains svAmi DeSikan's words – 'gopAdyApteh' as "iDak-kai valak-kai aRiyAda iDaiyargaLODum kalandu pazhagubavan" - BhagavAn's sauSIlya guNam of moving at their level with the cowherds who can't even distinguish between their right hand and their left hand.
+
+The reference to svAmi DeSikan's Slokam from dayA Satakam (nishAdAnAm… - dayA Satakam 65) that we saw in the pASuram 1.5.1 is appropriate as further explanation for the current pASuram as well. Please refer to the earlier writeup for the significance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – Since emperumAn did not fulfil his desire immediately,  AzhwAr meditates on emperumAn‘s enjoyable nature and his divine names in order to get his desire fulfilled and  becomes heart-broken.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – AzhwAr turns towards emperumAn, but emperumAn delays a little bit (in accepting AzhwAr’s kainkaryam). AzhwAr says to emperumAn “you have lost me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vinaiyEn – most qualified to be called as “most sinful”  
+vinai – for the sins (which make me shy away from emperumAn though having great love towards him, seeing my lowly nature)  
+thIr – that will rid  
+marundhu AnAy – being the medicine (that is in the form of simplicity/auspicious qualities)  
+viNNOr – sUris – the residents of paramapadham (where there are no such obstacles to enjoy you)  
+thalaivA – Oh controller/leader!  
+kEsavA – Oh one who is having the name kEsava (which means – not only is he the leader of the residents of parampadham, he is also the leader of brahmA, rudhra et al who seek him for worldly benefits – for he is the one who sustains them)  
+manai sEr – land which is attached to  
+Ayar – cowherd  
+kula – for the clan  
+mudhalE – Oh the primary one!  
+mAmAyanE – having amazing activities (stealing butter etc)  
+mAdhavA – Having the name mAdhava! (as said in popular pramANam “Esha nArAyaNa SrImAn” (nArAyaNan who is the husband of srI mahAlakshmi) which is the cause for the amazing activities)  
+sinai – with branches  
+Ey – joined  
+thazhaiya – having well-sprouted leaves as well  
+marAmarangaL Ezhum – 7 peepal trees  
+eydhAy – Oh one who shot  
+siridharA – Oh one who is having the name SrIdhara (after attaining vIraSrI-bravery due to shooting down those trees)  
+inaiyAy – Oh one having such qualities!  
+inaiya peyarinAy enRu – Oh one who is having such auspicious names!  
+adiyEn – I who have (unconditional/eternal) relationship (with you)  
+naivan – becoming emaciated
+
+From this pAsuram, many aspects of emperumAn such as removal of hurdles for the experience with him, being in the ultimate destination of enjoyment (paramapadham), being the sustainer of the devotees, showing simplicity etc towards devotees, blossoming of such qualities, relationship with srI mahAlakshmi which is the cause for such aspects, instilling of faith in his devotees, the glowing radiance of him due to such aspects are understood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have become emaciated after having said “Oh the one who is the medicine for my sins which stop you from accepting my kainkaryam! Oh the controller of the residents of parampadham (spiritual realm)! Oh the lord of brahmA, rudhra et al ! Oh the primary one of the cowherd clan! Oh the one who has amazing activities due to the eternal relationship with SrI mahAlakshmi! Oh the one who shot down the well-grown seven peepal trees (and achieved valour due to that)! Oh the one having such qualities! Oh the one who is having such auspicious names!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vinaiyEn …* – Don’t you see your stature (of being great/magnanimous) and my stature (of being meek/sinful) \[if you do, you will surely help me\].
+- *vinaiyEn vinai* – AzhwAr‘s sins are unlike other chEthanas‘ sins. Other chEthanas like to have union with bhagavAn, but AzhwAr wants separation now.
+- *thIr marundhAnAy* – You are the medicine that will remedy my thought of “my approaching bhagavAn will cause disrepute to him”.
+
+From where did the quality of being the medicine come?
+
+- *viNNOr thalaivA* – Because, though he is the leader of nithyasUris and eternally enjoying in paramapadham and he is facilitating himself such that, those who think and shy away from seeing his greatness, would also be attracted towards him.
+- kEsavA – descending to vyUha state from parampadham and being the master of brahmA, rudhra et al as highlighted in SrIvishNu purANam 5.3.14 “*ka ithi brahmaNO nAma IsOham sarvadhEhinAm \| AvAm thavAngE sambhUthau thasmAth kEsavanAmavAn \|\|*” (ka indicates brahmA; I am (rudhra) the lord of all entities (in the material world); both of us appeared from your body as a part; thus you have the name kEsava which means that ka and Isa were born from you – as said by siva towards srIman nArAyaNan).
+- *manisEr Ayar kula mudhalE* – descending from vyUha state to vibhavan (avathAram – here krishNAvathAram) and coming close to us. manai generally means land/house. Three explanations given:
+  - Since it is explained to have five lakh families in nandhagOpAla’s town, the houses are laid touching each other. Being the leader of such clan.
+  - Arriving at the houses of the cowherds and being the leader of their clan.
+  - Bringing along some bamboo sticks always and joining them to make a hut wherever they go. Being the leader of such clan.
+- *mAmAyanE* – one who performs amazing activities – being born in the cowherd clan, having that which is prepared by them (butter) to sustain himself, even that – consuming the stolen butter, still being dissatisfied – gets caught with the butter red-handed and gets punished for the same.
+
+What is the cause for this simplicity of emperumAn?
+
+- mAdhavA – Oh the who is eternally together with SrI mahAlkshmi (the cause for emperumAn‘s simplicity)!
+- *sinai Ey* … – the act that was performed by srI rAma to bring confidence of his valour in the mind of sugrIva mahArAja; The seven peepal trees where filled with branches having abundance of leaves which make it difficult to take an aim and shoot them down in one shot. From this it can be understood that when a devotee doubts emperumAn‘s abilities, emperumAn will go to the extent of clearing the doubts of the devotee and protecting the devotee.
+- *sirIdharA* – Hailing the vIra lakshmi (the wealth of valour) that was visible even as srI rAma was taking aim at the trees.
+- *inaiyAy* – \[inaiyAy means describing someone based on one’s qualities\] Oh the one who is having such qualities and activities!
+- *inaiya peyarinAy* – Oh the one who is having suitable names for such qualities and activities!
+- *enRu naivan* – I am becoming emaciated thinking as mentioned here.
+- *adiyEnE* – Whose wealth is getting lost? AzhwAr is saying that he is bhagavAn‘s wealth and bhagavAn should ensure that he does not lose it.
+  - Am I looking/suffering as an independent entity? \[No – I am fully dependent on you\]
+  - Am I becoming weak due to dependence on some one else? \[No – I am fully dependent on you\]
+  - Am I suffering since you are unable to protect me? \[No – You have all the ability to protect me\]
+  - Am I suffering since I can protect myself? \[No – I have no ability to protect myself. You have to protect me\]
+</details>
 </details>
 </details>

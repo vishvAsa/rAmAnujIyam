@@ -1,7 +1,6 @@
 +++
 title = "११ पुक्क अरियुरुवाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१८ - ११</summary>
 
 पुक्क अरियुरुवाय् अमणनुडल्कीण्डुगन्द  
@@ -14,7 +13,7 @@ title = "११ पुक्क अरियुरुवाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > प्रविश्य तद्-हरि-रूपेण हिरण्यस्य शरीरं विदार्य प्रीतम्, चक्रवन्तं श्रीमन्तं कुरुकापुरी-शठकोपेन प्रणीते । अतिशयितः एकस्मिन् सहस्रे एतद्-दशकम् अभ्यस्यताम्, [[संघीभूय|सङ्घीभूय]] मङ्गलम् आशास्य चामरं वीजयेयुर् अबलाः ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ and sing “Pallāṇḍu!”
 बीसि उपचरिसुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तादृक्-सिंहाकृतिम् उपगते भिन्न-हैरण्य-काये
 हृष्टे चक्र-श्रियि तु [[कुरुकाधीशठ|??]]-द्वेषिणोक्ते ।
@@ -100,19 +99,19 @@ And there the damsels bright will adore them and entertain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यतः, चन्द्रानना [[मुग्धांगना|मुग्धाङ्गना]] आहत्य [[श्रीमङ्ग- लाशासनं|श्री-मङ्गलाशासनं]] कृत्वा श्लाघेरन् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 प्रविश्य [[तदरिरूपेण|तद्-हरि-रूपेण]] -- तद्-हरि-रूप-विशिष्टः -- प्रविश्य । तद्-हरि-रूपेण इत्य् एतावद् एव वक्तव्यम् आसीत् । नरसिंह-वेषेण विरोधि-सन्निधौ प्रविश्य । अथवा, हिरण्य-शरीरं विदार्य निर्गमन-समये झटित्य् एव बहिः प्रदेशाद् एक आगत्येदम् अकरोद् इति न ज्ञायते किन्त्व् अन्तः प्रदेशाद् एकः सिंहो विदार्य बहिर्निर्गत इतीव भासते; तद् इदम् उच्यते । हिरण्येत्यादि -- हिरण्य-शरीरं विदार्य विसृज्य, 'बालस्य विरोधी निवृत्तः किल' इति प्रीतो जातः । चक्रवन्तं श्रीमन्तम् -- हिरण्यस्य शरीरेणापि नखस्यार्धोदर-पूरणात् पश्चात्-सौन्दर्यार्थम् आयुधं बद्धम् । कुरुकापुरी-त्यादि -- सूरिणा प्रणीते, अतिशयितः [[एकस्मिन्सहस्र|एकस्मिन् सहस्रे]] -- भगवद्विषयस्य यावतः प्रतिपादके सहस्रे, एतद्-दशकम् अभ्यस्यतः । [[संघीभूयेत्यादि|सङ्घीभूयेत्यादि]] -- प्रवाहे ऽवगाहताम् इवासहायस्य [[अवगाहना- संभवात्|अवगाहना-सम्भवात्]] सङ्घीभूय, 'वर्धतां वर्धतां [[वर्धता|वर्धताम्']]' (स॰ ५.२.१) इति मङ्गलाशासनं कृत्वा, सर्वेश्वर-विषये कर्तव्या असाधारण-परिचर्याः सर्वा एतद्-दशकाभ्यासवद्-विषये कुर्युः चन्द्रानना [[मुग्धांगनाः|मुग्धाङ्गनाः]] । दीर्घ-काले संसारे ऽनुभूतानां क्लेशानां सर्वेषां निवृत्तिर् यथा स्यात् तथा ताभिः श्लाध्या भवेयुः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 ताहग्गुणप्रविशदानुभवप्रवृद्धस्वापेक्षिताभिरुचितातिमहार्णवस्सन्
@@ -128,7 +127,7 @@ And there the damsels bright will adore them and entertain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जनों का. चन्द्रमुखी देवांगनायें, श्रीवैकुण्ठ में सादर मङ्गलाशासन पूर्वक प्रशंसा करेंगी, यह विषय, प्रतिपादन किया जा रहा है ।
 
@@ -205,5 +204,85 @@ And there the damsels bright will adore them and entertain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Although the Lord did not wield the discus or, for the matter of that, any other weapon during His Avatāra as Nara-Siṃhā, it could be seen from ‘Sudarśana Śatakam’ that that the aura of Sudarśan (Discus) permeated Narasiṃha’s nails, which tore open Avuṇaṉ’s (Hiraṇya’s) body. The chanters of this decad will have a good reception in Heaven, attended upon by the Apsarās over there. See also X-9-7.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will be praised with ‘thiruppallANdu’ by beautiful-faced damsels”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+a – very wonderful  
+ari uruvAy – having lion form  
+pukku – setting out towards the enemy  
+avuNan – hiraNya, the demon, his  
+udal – body  
+kINdu – tore  
+ugandha – became pleased due to effortlessly eliminating prahlAdha’s enemy
+
+(due to not having opportunity for killing the enemies)  
+sakkarach chelvan thannai – having the divine disc which is part of his beauty and wealth  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+mikka – having greatness of presenting the qualities and activities of bhagavAn clearly  
+Or – distinguished  
+AyiraththuL – among the thousand pAsurams
+
+(revealing the affection due to bhagavAn being the goal and the eliminator of enemies)  
+ivai paththum – this decad  
+vallAravarai – those who are able to practice  
+Ezhaiyar – “*madhi muga madandhaiyar*” (beautiful-faced damsels) who are servitors of bhagavAn and are eager to serve bhAgavathas  
+thokku – in group  
+pallANdu isaiththu – performing mangaLASAsanam  
+kavari – chAmara (fan) kainkaryam (which is done for bhagavAn) etc  
+seyvar – will serve
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, having a very wonderful lion form, set out towards the enemy hiraNya, the demon, and tore his body and became pleased due to effortlessly eliminating prahlAdha’s enemy; nammAzhwAr, leader of AzhwArthirunagari, mercifully spoke about such emperumAn who is having the divine disc which is part of his beauty and wealth, in this decad, among the distinguished thousand pAsurams which are having greatness of presenting the qualities and activities of bhagavAn clearly; those who are able to practice this decad will be performed mangaLASAsanam by “*madhi muga madandhaiyar*” who are servitors of bhagavAn and are eager to serve bhAgavathas and be served with chAmara (fan) etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pukka ari uruvAy* – avvari uruvAy pukku. We can only say “*avvari uruvu*” (that lion form) \[it’s beyond description\]. Assuming the human-lion form and entering into the place of the enemy. Alternatively – the fierce anger with which emperumAn tore and moved forward. Instead of someone from outside doing that, it appeared as if a lion came out of hiraNya’s body tearing it apart; AzhwAr is speaking about that.
+- *avuNan …* – After tearing apart hiraNya’s body, emperumAn became pleased thinking “the enemy of the child is gone”.
+- *sakkarach chelvan thannai* – As hiraNya’s body could only partly satisfy the divine nail \[which is an incarnation of sudharSana chakra\], it was only present for adding beauty.
+- *kurugUr …* – Those who learnt this decad among the thousand pAsurams which are mercifully spoken by AzhwAr, which reveal bhagavath vishayam fully.
+- *thokku …* – As people will enter flood waters in a group instead of entering alone, madhi muga madandhaiyar (beautiful-faced damsels) will perform mangaLASAsanam saying “poliga, poliga”, and serve in a distinguished manner just as they will serve sarvESvaran, to those who practice this decad. They will be praised so much that they will be relieved of the sufferings which they went through in this samsAram since time immemorial.
+</details>
 </details>
 </details>

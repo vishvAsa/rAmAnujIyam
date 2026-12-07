@@ -1,7 +1,6 @@
 +++
 title = "०५ पाशङ्गळ्नीक्कि ऎन्नैउनक्के"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३४ - ०५</summary>
 
 पाशङ्गळ्नीक्कि ऎन्नैउनक्के अरक्कॊण्डिट्टु नी  
@@ -14,7 +13,7 @@ title = "०५ पाशङ्गळ्नीक्कि ऎन्नैउन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पाशान् निरस्य मां तुभ्यम् एव सम्यक्-स्वीकृत्य त्वम्, सुरभित-पुष्प-शीतल-तुलसी-शीर्ष मायिन्न् अनुगृहाण । कायो जीवश् च भूत्वा नाशो भूत्वा जन्म च [[भुत्वा|भूत्वा]] पुनश् च त्वम्, मायाः कृतवान् अस्य् एतानि कीदृशानि मोहनानि ॥ ५ ॥
 </details>
@@ -37,7 +36,7 @@ and you keep me here with your maayams.
 What are these tricks?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीतामोदि-प्रसव-तुलसीकाद्भुत ! त्वं दयेथाश्
 छित्वा पाशान् त्वम् इह तव मां नान्य-शेषं विधाय ।
@@ -87,13 +86,13 @@ In this body foul, what glamour You find in it, please tell.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 अस्य दशकस्य निदानं गाथेयम् । तथाहि - अज्ञान-निवृत्ति-मत्यानन्द-प्रदानानन्तरम् अपि [[ममासह|मम असह्ये]] संसारे माम् अवस्थाप्य जीवयन् वर्तसे, इमम् आश्चर्य-प्रकारं मम वदेति वदति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 पाशान् निरस्य - अज्ञानं छित्त्वा । अविद्यादीन् निरस्य (स॰ १.१.१) । बहुकृत-पाप-दृढ-रज्ज्वा सम्पादितं दूरीकृत्य । माम् - विषयान्तर-प्रवणं माम् । तुभ्यम् एव सम्यक्-स्वीकृत्य - 
 > "दुःख-निवर्तक-तेजश्-चरणाव् आश्रित्य वर्द्धस्व"  
@@ -102,7 +101,7 @@ In this body foul, what glamour You find in it, please tell.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस दशक का सारभूत यह गाथा है । इस में आल्वार, भगवान् से पूछ रहे हैं कि - प्रभो ! मुझे भक्ति रूपापन्न ज्ञान देने के बाद भी आप इस असह्य संसार में रखकर जिला रहे हैं, यह कैसा आश्चर्य है ? बताइये |
 
@@ -163,5 +162,93 @@ In this body foul, what glamour You find in it, please tell.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the key-song, providing the preamble for this decad. The Saint asks the Lord to elucidate the riddle of His keeping him, in this material body, in mundane surroundings, even after weaning him away from the worldly things and engendering in him inordinate God-love, brooking no further delay in its consummation. With all this special equipment provided unto him by the Lord Himself, the Āḻvār felt sanguine that the Lord had admitted him into His sweet fold. Prolongation of his stay in this abode of dark nescience, however, makes him doubt the Lord’s intentions and hence the clarification now sought.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr merciful explains the main principle of this decad saying “You have eliminated my attachment towards material aspects and fully sustain on you, yet it is amazing that you are leaving me in this material world”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who is totally subservient to you, who is fully protected by you)  
+pAsangaL – inapt aspects  
+nIkki – eliminating
+
+(as said in thiruvAimozhi 2.9.4 “*thanakkEyAga enaikkoLLum IdhE*“)  
+unakkE aRa – to exist exclusively for your sake  
+koNdittu – accepting  
+vAsam – having great fragrance manifesting total subservience  
+malar – having flower  
+thaN thuzhAy – decorated with fresh thiruththuzhAy (thuLasi)  
+mudi – having hair  
+mAyavanE – Oh amazingly enjoyable one!  
+nI – you (who are protector and the enjoyable one)  
+kAyamum – the body which binds  
+sIvanum – bound soul  
+kazhivu piRappu – the death and birth (which occur to these)  
+Ay – while at your disposal  
+pinnum – further
+
+(nI – you)  
+(to become attached to body etc)  
+mAyangaL – deceptions such as avidhyA (ignorance), karma (puNya/pApa), vAsanA (impressions), ruchi (taste)  
+seydhu – created  
+vaiththi – and placed;  
+ivai – these  
+enna mayakkukkaL – what kind of bewildering acts!  
+aruLAy – mercifully explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazingly enjoyable one who eliminated inapt aspects from me and accepted me to exist exclusively for your sake, who is having hair which is decorated with fresh thiruththuzhAy having flower and great fragrance manifesting total subservience! While the body \[matter\] which binds and the souls which are bound, and their death and birth, at your disposal, you further created deceptions such as avidhyA, karma, vAsanA, ruchi and placed them. What kind of bewildering acts are these! Mercifully explain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAsangaL nIkki* – Eliminating ignorance. Eliminating avidhyA etc and the bondage of tight ropes which are in the form of karma.
+- *ennai* – me who is engaged in worldly pleasures.
+- *unakkE aRak koNdittu* – Made me to be as said in thiruvAimozhi 1.1.1 “*thuyar ARu sudaradi thozhudhezhu*” (to rise after worshipping the divine feet which eliminate sorrows).
+
+What did emperumAn manifest to eliminate the bondage and to make AzhwAr exist fully for him?
+
+- *vAsa malar …* – He manifested the thuLasi garland on his hair and eliminated AzhwAr’s attachment to worldly pleasures and made AzhwAr exist fully for him.
+- *aruLAy* – Did you develop me into such \[advanced\] state to torment me by keeping me here?
+- *kAyam …* – Body and soul, and birth and death.
+- *pinnum …* – After granting knowledge about you, you are still placing me in this samsAram where I don’t fit anymore.
+- *ivai enna mayakkukkaLE* – What kind of inconceivable acts are these! I thought that you accepted me since you eliminated my attachment towards worldly pleasures and developed my attachment towards you; but I am thinking that you are planning to abandon me since you have still kept me in this samsAram; what kind of bewilderment is this!
+</details>
 </details>
 </details>

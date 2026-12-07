@@ -1,7 +1,6 @@
 +++
 title = "०५ इनियार् ञानङ्गळाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२७ - ०५</summary>
 
 इऩियार्ञाऩङ्गळा लॆडुक्कलॆऴादवॆन्दाय्,  
@@ -36,7 +35,7 @@ I came and joined your feet:
 इन्नु यारिन्दलू, याव बगॆयज्ञानविशेषदिन्दलू तिळियलसाध्यनाद नन्न स्वामिये, मागिद फलदन्तॆ बिडुगडॆयॆम्ब पूर्णवाद आनन्दस्वरूपने, कडलल्लि उद्भविसिदन्थ नन्न अमृतवे. असहायकनाद \(अकिञ्चननाद\) नन्न बाळ्वॆगॆ कारणने, एळुलोकगळन्नू साटियिल्लद वराहनागि मॊनचाद कोरॆहल्लुगळिन्द उद्धरिसि स्थापिसिदवने, निन्न तिरुवडिगळन्नु सेरिद्देनॆ \(आश्रयिसिद्देनॆ\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ज्ञानस्याति-विलक्षणस्य निधिभिर् भोक्तुं न शक्य ! प्रभो !
 ज्ञानेनाति-[[सुवक्व|सु-पक्व]]-मानस-नृणां मुक्ताख्य-मोदाकृते ! ।
@@ -217,5 +216,106 @@ As the Boar unique and so have I your feet now attained.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that he has been reclaimed by the Lord from the Ocean of Saṃsāra, even as He reclaimed the Earth from under the Oceanic waters, after slaying Hiraṇyākṣa, the golden-eyed demon.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इऩियार् ञाऩङ्कळाल् ऎटुक्कलॆऴात ऎन्ताय्  
+कऩिवार् वीट्टिऩ्पमे ऎऩ्कटल्पटा अमुते  
+तऩियेऩ् वाऴ्मुतले पॊऴिलेऴुमेऩमॊऩ्ऱाय्  
+नुऩियार् कोट्टिल् वैत्ताय्! उऩ् पातम् चेर्न्तेऩे.  
+
+iniyAr j~nAna'ngaLAl eDukkal ezhAda endAi!
+
+kanivAr vITTu inbamE! en kaDal paDA amudE!
+
+taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuniyAr kOTTil vaittAi! un pAdam sErndEnE!
+
+[[P42]] iniyAr j~nAna'ngaLAl eDukkal ezhAda endAi! kanivAr vITTu inbamE! kaDal paDa en amudE! taniyEn vAzh mudalE! Enam onRAi Ezh pozhilum nuni Ar kOTTil vaittAi! un pAdam sErndEn – My Lord! You are beyond the grasp of anyone through pure knowledge! You are the delight of Salvation for those with the mature minds that deserve it! You are my delightful and eternal Nectar for which I didn't have to churn the ocean (I didn't have to make any effort!)! You are the cause for my existence, who has no other go except You! You are the One who lifted the seven worlds from beneath the Ocean in Your varAha incarnation! At last I have attained Your feet.
+
+SvAmi deshikan presents the guNam from this pAsuram as 'bhajad amR^ita rasam' - kanivAr vITTu inbamE! en kaDal paDA amudE! taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuni Ar kOTTil vaittAi! - He who is Nectar for those who have surrendered to Him, without any effort on their part. The ease of accessibility of BhagavAn to the devotees is sung here by AzhvAr. shrI UV quotes the ease with which hanumAn could carry lakShmaNan from the battlefield, while rAvaNan with his twenty hands couldn't even as much as move him - laghutvam agamat kapeH. He is like the treasure that is inside the house itself, without one having to look for it elsewhere. In the three words 'bhajad amR^ita rasam', svAmi deshikan captures a lot of thoughts conveyed by AzhvAr in this pAsuram - kanivAr vITTu inbamE! en kaDal paDA amudE! taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuniyAr kOTTil vaittAi! - He who bestows Salvation to those who sincerely desire It; there is no effort involved in attaining Him for a devotee; He is available even for those with scant means, and He uplifts the soul deeply drowned in samsAra and retrieves it to safety, even as He demonstrated in His varAha incarnation by lifting all the seven worlds from the depth of the ocean and bringing them to safety.
+
+shrImad ANDavan illustrates this joy with the example of YashodA - tollai inbattu irudi kaNDALE - YashodA found the upper limit of joy through the pranks of Child KR^iShNa!.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – AzhwAr becomes satisfied saying “Just like you lifted up the world from praLayArNavam (causal ocean), you have also lifted me up from the samsAra sAgaram (ocean of material realm) by mercifully showing my relationship with your lotus feet; so, I have now attained your lotus feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Since you have shown your divine relishable nature and have been the one who triggered my attachment towards you, have I not attained your lotus feet? (yes, I have)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – When asked “Is it sufficient to have knowledge? Should the result be not accomplished?” AzhwAr says “you being my first well wisher, having transformed me to be different from samsAris (worldly people), I have attained the result then and there”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAr – even those who are great  
+gyAnangaLAl – with the knowledge  
+edukkal – to grasp  
+ezhAdha – cannot grasp  
+endhAy – my lord  
+kanivAr – those with well matured heart (due to their attachment towards you)  
+vIttu inbamE – one who is like the bliss in liberation  
+en – for me (who neither has knowledge nor has a matured heart)  
+kadal – in the ocean  
+padA – not created from  
+amudhE – being (divine) nectar  
+thaniyEn – lonely me (due to not fitting in this material realm)  
+vAzh – (glorious) living (matching my nature)  
+mudhalE – (due to his triggering the attachment, etc) the primary cause  
+pozhil Ezhum – (to demonstrate lifting me up from the material world) the universe which is structured as seven islands  
+onRu – distinct  
+EnamAy – being mahAvarAha (great wild-boar)  
+nuniyAr – sharp  
+kOttil – in the tusk  
+vaiththAy – Oh one who placed it!  
+ini – now (after your being my controller)  
+un pAdham – your divine feet  
+sErndhEnE – reached (certainly)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who cannot be grasped even by great persons! Oh divine nectar which is not sourced from the ocean (like the worldly nectar which came out of churning milk ocean)! Oh the one who is primary cause for the glorious life of mine who is lonely here in this material world! Oh distinct great varAha who lifted up the seven-island universe and placed it in your sharp tusk (to demonstrate that you will lift me up from this samsAram as well)! Now (after your being my controller), I have certainly reached your divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ini* – explained further…
+- *Ar gyAnangaLAl edukkal ezhAdha endhAy* – Oh my lord who cannot be understood by the  self-effort of one who may be however greatly knowledgeable! That is, emperumAn could not be comprehended by dhuryOdhana and could not be lifted up by rAvaNa.
+- *kanivAr vIttu inbamE* – For those who melt for you, you are their bliss of liberation; also explained as, for those who melt for you, you descend to their own place and give them bliss. Where did we see this? Mother yaSOdhA enjoyed ultimate bliss at her own residence (given by krishNa) as explained in perumAL thirumozhi 7.8 “*thollai inbaththu iRudhi kaNdALE*” (she enjoyed that ancient ultimate bliss).
+- *en kadal padA amudhE* – Oh most enjoyable lord who I got without my effort! I am not counted in either group – enemies (like rAvaNa) or devotees (like yaSOdhA) – since I only have adhvEsham (no hatred towards you when you try to help).
+- *thaniyEn vAzh mudhalE* – the primary cause (well-wisher) for such experience of lonely me. Like sIthA pirAtti who felt lonely amidst the rAkshasis (demoniac servants of rAvaNa), AzhwAr feels lonely in this samsAram.
+- *pozhil Ezhum Enam onRAy* – AzhwAr is explaining emperumAn‘s help when he was feeling lonely. Assuming the most distinct form of a great varAha (wild-boar), he rescued the seven worlds which were consumed by the praLayam (annihilation).
+- *nuniyAr kOttil vaiththAy* – nuni – sharpness;  Ar – abundance; placing it in the abundantly sharp tusk.  This implies emperumAn‘s desire for protecting everything which is a lot greater than that of those who need to be protected.
+- *ini una pAdham sErndhEnE* – Just like lifting up the world from the praLayam, when you rescued me from the ocean of samsAram, I have attained the divine feet of your highness. Right at the time when you gave knowledge to me to say in thiruviruththam 1st pAsuram “*imaiyOr thalaivA – in ninRa nIrmai ini yAm uRAmai*” (1st prabandham of nammAzhwAr), I have attained your divine feet.
+</details>
 </details>
 </details>

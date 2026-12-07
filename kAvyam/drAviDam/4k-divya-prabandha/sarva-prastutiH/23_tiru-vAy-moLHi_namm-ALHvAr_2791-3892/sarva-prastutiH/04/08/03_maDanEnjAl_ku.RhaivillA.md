@@ -1,7 +1,6 @@
 +++
 title = "०३ मडनॆञ्जाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०२ - ०३</summary>
 
 मडनॆञ्जाल् कुऱैविल्ला मगळ्दाय्सॆय् तॊरुबेय्च्चि,  
@@ -14,7 +13,7 @@ title = "०३ मडनॆञ्जाल् कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मुग्ध-मनो-न्यूनता-शून्यां स्त्रियं मातरं कृतवत्या एकस्याः पिशाच्याः, [[क्ररविषस्तनपाय्यधिकज्ञानात्पशिशुना|क्रूर-विष-स्तन-पाय्य्-अधिक-ज्ञानाल्प-शिशुना]]। फणवन्-नाग-शयने स्वपता महापर्वत-भुजेन परमपुरुषेण, दीर्घ-मायिना ऽनादृतया पूर्त्या न्यूना न भवामः ॥ ३ ॥
 </details>
@@ -36,7 +35,7 @@ of my being a chaste woman?”
 अविवेकवाद मनस्सिनिन्द, याव कॊरतॆयू इल्लदन्तॆ, तायियन्तॆ वेषधरिसिदवळाद ऒब्ब राक्षसिय क्रूर विषद मॊलॆयन्नु बिच्चिद सर्पद हासुगॆयल्लि पवडिसिद दॊड्ड बॆट्टद हागिरुव तोळुगळुळ्ळवनू, पुरुषोत्तमनॆन्दु हॆसरु पडॆदवनू, अत्यन्त आश्चर्यकारियादवनन्नु आशिसद दृढमनस्सिनिन्द कॊरतॆ इल्लदवरागिद्देवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[यतिभङ्ख|यति-भङ्ग]]-गन्ध-निवारणाय अयं पादः "भूषणाय [[तपीव राद्रि|??]]-महांस-हस्त-महारिणा"
 </details>
@@ -130,7 +129,7 @@ And suckled Him with deadly poison on her breast.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 विरोधि-निरसन-समर्थेनात्यन्त-विलक्षणेन प्रथमं मय्य् अत्यन्ताभिनिविष्टेनानादृतः संकोचो[^8_3_1] मम नापेक्षित इत्य् आह।
 
@@ -138,7 +137,7 @@ And suckled Him with deadly poison on her breast.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 मुग्ध-मनो-न्यूनता-शून्याम् — मौग्ध्यम् — मार्दवम्। तच् च — मनस्य् आर्द्रता। सा च — स्तन-पान-समये यशोदा-देव्या जायमानां प्रीतिम् आरोप्यागमनम्। अन्तर्-वर्तमान-द्वेषम् आच्छादयन्ती सत्यानुकूल्यं यथा प्रकाशेत तथा ऽऽगता। स्त्रियं मातरं कृतवत्याः — मातरं स्त्रियं कृतवत्याः। स्त्री-शब्देन — मनुष्य-स्त्रीर् उच्यते। पिशाचीम् आत्मानं मनुष्य-वेषां कृतवत्याः, तत्रापि "जननीमाते" (पेरियति॰ मो॰ ३.१) वेत्य् उक्त-प्रकारेण मातृ-वेषां कृतवत्याः। एकस्याः पिशाच्याः — [[hi निकृतिः|हि निकृतिः]]। निकृताव् अद्वितीयाया इत्य् अर्थः। "बाधां कर्तुम् आगते" इति कोपेनानादरोक्तिर् वा। क्रूर-विष इति — विषे क्रौर्यं नाम एतद्-अपेक्षाया लोके विद्यमानं विषं सर्वम् [[सर्वममृत कल्पमिति|अमृत-कल्पम् इति]] वक्तुं योग्यं यथा स्यात् [[यथा स्यातथा|तथा विधत्वम्]]। पिशाच्याः क्रूर-पिशाच्याः प्राण-त्यागानुकूलं क्रौर्यम्। विष-स्तन-पायि — विष-स्तनं पीत्वा। "प्राण-शोषणं गृहीत्वा भुक्तवद्-आस्यः" (पेरियति॰ मो॰ ३.१) इत्य् उक्त-प्रकारेण प्राणो दुग्धं च यथा सहैव प्रशुष्य गच्छेत् तथा ऽपिबत्। विष-स्तन-पायि — "प्राण-सहितं पपा३" इत्य् उक्त-प्रकारेण, निरार्द्र-भावम् अपिबत्। अधिकज्ञान-[[P141]]-अल्प-शिशुना — अबाधित-मौग्ध्ये ऽपि, रस-ज्ञानेन "अयं मातृ-स्तनो न भवति, [[कित्वन्यस्तनः|किन्त्व् अन्य-स्तनः]]" इति स्तन-पान-काले महाज्ञानवान्। सा "माते" इत्य्-आगता, अयम् "माते"त्य्-एवं स्तनम् अपिबत्, तथापि वस्तु-स्वभावेनागतम् अन्यथा न भवेत् किल; तस्माद् अन्यथा जातम्। फणवन्-नाग-शयने स्वपता — भोजनानुगुणं किल शयनम् अपि। विषं [[भुवत्वा|भुक्त्वा]] विषसर्पे खलु शेते, विषं विषस्य प्रत्यौषधं किल। विरोधि विनाश्य गत्वा [[शनीये|शयनीये]] शेते — इति वा। यद्वा, "नागपर्यङ्कम् उत्सृज्य"[^8_3_1_2] इत्य् उक्तं शयनीयं विसृज्यागत्य विरोधि न्यवर्तयद् इति वा; आश्रितानाम् आर्त-नादे श्रुते भोगं मनो नाद्रियेत किल। सर्वेश्वरः श्रीविग्रहे शेत इति हर्षेण फणा विकसिता भवन्ति यस्य सः। असुर-वर्गः समीप आगतश् चेत् "सन्निहितौ मधुकैटभो ऽद्रुतोदरौ नष्टा"[^8_3_2_2] इत्य् उक्त-प्रकारेण यथा नश्येत् तथा ऽनुकूला उपागच्छन्ति चेद् वर्धेरन्। महापर्वत-भुजेन — श्रीमद्-अनन्तसूरि-स्पर्शेन, एकरूपस्यापि विग्रहस्य जायमानो विकार उच्यते। कर्म-निबन्धना विकारादयो न सन्ति — इत्य् एतावन्-मात्रं विना, आश्रित-संश्लेषेण विकारो न जायत [[इत्युक्ता- वेतद्वस्तु|इत्य् उक्ताव् एतद्-वस्तु]]-संश्लेषो नाभिलषणीयः स्यात्। परमपुरुषेण — स्वर्णे निबद्धं माणिक्यं यथा महार्घ्यं भवति, तथा श्रीमद्-अनन्तसूरौ शयनानन्तरम् "सर्वाधिकः" इति ज्ञायते। दीर्घ-मायिना — मदीयाङ्क-रस-ज्ञानानन्तरं शयनीय आदरं न जानाति। महापर्वत-वद् अभिवृद्ध-भुज-शालिना। "उत्तमः पुरुषः ३" इत्य् उक्तेन परमपुरुषेण, निरवधिकाश्चर्य-गुण-चेष्टित-वता कृष्णेन। अनादृतया — तथा ऽऽदरं कृतवतो ऽमुष्य उपेक्षा-करणानन्तरम्, मम मदीयेन स्त्रीत्वेन किं कार्यम् अस्ति। पूर्तिः = संकोचः। स च स्वान्तः-स्थितं यथा ऽन्ये न जानीयुस् तथा ऽवस्थानं स्त्रीत्वम् ॥ ३ ॥ (वि॰ पु॰ ५५६)
 
@@ -148,7 +147,7 @@ And suckled Him with deadly poison on her breast.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विरोधियों के निरासक, अत्यन्त विलक्षण तथा पूर्व में मुझ पर अत्यन्त अभिनिवेश करने वाले स्वामी से तिरस्कृत स्त्रीत्वपूर्ति मुझे नहीं चाहिये; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -218,5 +217,88 @@ And suckled Him with deadly poison on her breast.
 Pūtanā, the demoness played the perfect mother and Kṛṣṇa, the Omniscient Babe also played the perfect babe, and sucked her breasts, coated with deadly poison, without the reservation usually shown to strangers and, in the bargain, sucked her life out. Thence forward, even Yaśodhā was awakened to the realisation that it was not a mere babe and began to look upon it with great awe. That is why Śrī Kṛṣṇa is referred to, in this song, as the Omniscient Babe, ‘*the little babe with great knowledge*’, even as the Lord’s devotees have been referred to elsewhere as the ‘little big men’, that is, men of great prowess moving about, in frail physical frames.
 
 \(iii\) *The Lord Supreme (Parampuruṭaṉ*): It is only when He reclines on Ādiśeṣa, the Lord looks the Supreme Sovereign that He is, like unto the gem, well set on the foil.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram, parAnkuSa nAyaki says “I don’t need my modesty which is not desired by the greatly distinguished emperumAn who showed great affection towards me previously”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki desiring to explain anishta nivruththi (removal of unfavourable aspects) etc which make emperumAn the upAyam (means), in the subsequent pAsurams fully, first starts explaining the killing of pUthanA who appeared as an anUkUla Sathru (enemy in disguise), and says “There is no use of my modesty when it is not desired by krishNa who descended from the serpent bed”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. parAnkuSa nAyaki says “I don’t need my modesty which is not desired by emperumAn who is capable of destroying the enemies, who is greatly distinguished and who was greatly affectionate towards me previously”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madam nenjAl – having an affectionate heart (towards the nursing baby)  
+kuRaivillA – without any shortcoming  
+thAy magaL – mother (yaSOdhA)  
+seydhu – arriving in the form  
+oru – distinguished to defeat (the opponent)  
+pEychchi – the lady devil’s  
+vidam nanjam mulai – the breast which is covered with strong poison (where the poison of this world appears like nectar, when compared to her poison)  
+suvaiththa – completely sucked out  
+migu gyAnam – knowledgeable about different tastes  
+siRu kuzhavi – being an innocent toddler
+
+(to kill the enemy who appeared in this way)  
+padam nAgaththu aNai – on the serpent bed (where the serpent’s hoods are expanded due to coming in contact with emperumAn)  
+kidandha – one who rests  
+paru varai thOL – one who is having mountain like huge shoulders  
+param purudan – (as said in “*uththama:purusha:*“) being the supreme lord  
+nedu mAyan – krishNa who is having infinitely amazing qualities and activities  
+kavarAdha – not desired by  
+niRaivinAl – completeness in my feminine nature  
+kuRaivu ilam – what use is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+pUthanA (the lady devil) arrived in the form of mother yaSOdhA who has no shortcoming in her affectionate heart; kaNNan emperumAn, being an innocent toddler, knowledgeable about different tastes, completely sucked \[her vital air\] from her breast which is covered with strong poison; what is the use of my completeness in my feminine nature when it is not desired by such emperumAn who rests on the serpent bed, who is having mountain like huge shoulders, who is the supreme lord and who is having infinitely amazing qualities and activities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mada nenjAl kuRaivillA* – madappam – tenderness; that is having a soft heart. pUthanA assumed the care which is usually shown by mother yaSOdhA while she nurses krishNa. While she had hatred inside her towards krishNa, externally she manifested favourable intent.
+- *magaL thAy seydhu* – makkaL has become magaL – it indicates human being. Though she was a devil, she assumed the form of a human being, that too assuming krishNa’s mother’s form as said in periya thirumozhi 1.3.1 “*peRRa thAy pOl*” (like his own mother).
+- *oru pEychchi* – How wicked! Implying “Unparallel wickedness”. It can also be considered as disregard for her as saying “some devil”, due to parAnkuSa nAyaki having anger on pUthanA’s act of trying to kill krishNa.
+- *vida nanjam* – Repetition of poison by saying “visham” and “nanjam” – this implies the heavy nature of the poison; when compared to this, other poisons appear to be nectar.
+- *pEychchi vida* – To have her life taken away.
+- *nanja mulai suvaiththa* – One who consumed \[through\] the poison-afflicted breast. As said in periya thirumozhi 1.3.1 “*uyirai vaRRa vAngi uNda vAyan*” (emperumAn who sucked her life), he sucked in such a manner that along with milk, her life too came out; to get her life out of her, as said in SrIvishNu purANam 4.5.5 “*prAnasahitham papau*” (along with the life).
+- *migu gyAnach chiRu kuzhavi* – Though he was an infant, due to knowing the different tastes, he spotted that “this is not my mother’s breast; it is someone else’s breast” and fed on it. Alternative explanation – though she comes as his mother, and though he may consider her to be his mother, the nature of the object \[poisonous milk\] will have its effect.
+- *pada nAgaNaik kidandha* – His resting place also matches what he consumes. He consumes poison and reclines on a poisonous serpent. Poison is the antidote for another poison. Two explanations – after killing the enemy, emperumAn goes and rests on the serpent; another explanation – as said in hari vamsam 113.62 “*nAgaparyankamuthsrujya*” (he descends from the serpent bed), he steps out from his bed and kills the enemy. When he hears the cry of his devotee, his heart will not be satisfied with “*bhOga*” (bhOga means enjoyment as well as serpent). Due to the joy of sarvESvara resting on him, his (Adhi SEshan’s) hoods will be expanded. Just as demoniac entities will be killed when they approach \[emperumAn\] as said in mUnRAm thiruvanthAdhi 66 “*vAyndha madhu kaidaparum vayiRurugi mANdAr*” (even the brave madhu and kaitap got killed), when devotees approach emperumAn, they will end up with a joyful life.
+- *paru varaith thOL* – The changes in the EkarUpa (unchanging form) of emperumAn after coming in contact with thiruvananthAzhwAn (Adhi SEshan) is explained. For emperumAn, except for no changes/impacts due to karma \[puNya, pApa\], if we say that there is no change at all, then there is no point in desiring to embrace such emperumAn.
+- *param purudan* – As a diamond pressed on a gold plate will shine more than ever before, emperumAn, after reclining on Adhi SEsha, appears to be “*sarvAdhika*” (greater than all).
+- *nedu mAyan* – After knowing the flavour of resting on my lap, he does not rest on the lap of Adhi SEshan with satisfaction. (One who has huge mountain like shoulders; being the supreme lord as said in “*uththama:purusha:*‘; krishNa who has infinitely amazing qualities and activities.)
+- *kavarAdha* – If one who showed great attachment like this before, disregards me now, what is the use of my sthrIthva (feminine nature)?
+- *niRaivu* – modesty. That is, the feminine nature, where a woman does not reveal to others, what is in her mind.
+</details>
 </details>
 </details>

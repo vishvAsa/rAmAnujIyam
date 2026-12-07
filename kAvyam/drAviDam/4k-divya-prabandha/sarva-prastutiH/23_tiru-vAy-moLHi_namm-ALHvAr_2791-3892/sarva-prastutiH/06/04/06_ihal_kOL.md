@@ -1,7 +1,6 @@
 +++
 title = "०६ इहल् कॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८१ - ०६</summary>
 
 इगल्गॊळ् पुळ्ळै पिळन्द तुम्इ मिल्  
@@ -18,7 +17,7 @@ title = "०६ इहल् कॊळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 युद्धोन्मुख-पक्षि-विदारणं च ककुद्मतां वृषभाणां संहरणं च, औन्नत्य-शालि-वन-कुन्द-[[भंजनं|भञ्जनं]] च एतत्-प्रभृतीन्य् अन्यानि बहूनि । वैशाल्य-शालि-[[भूमि|भूमिं]] मितवतो मायिनो मम पितुर् माया एव दिवारात्रं स्तोतुं प्राप्तवान् मम किं मनो-दुःखम् । ॥ ६ ॥
 </details>
@@ -39,7 +38,7 @@ I will have no trouble in my heart:
 वञ्चिसि बन्द पक्षियन्नु सीळिहाकिद्दन्नू, कॊब्बिद हिळिलुगळ गूळिगळन्नु कॊन्दद्दन्नू, ऎत्तरवागि बॆळॆद तोपिन बेलद मरवन्नु नाशपडिसिद्दन्नू, इन्थवे आद हलवारु अद्भुतगळन्नू विस्तारवाद भूमियन्नळॆदुकॊण्ड आश्चर्यकारियाद नन्न तन्दॆय मायगळन्ने हगलू रात्रियू ऎडॆबिडदन्तॆ स्तुतिसुत्तिरुववनागिद्देनॆ. ननगॆ इन्नेनु मनदाशॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 युद्धायोद्यत्-बकास्योद्दलनम् अपि ककुद्मत्-वृषोन्मर्दनं चा-
 प्य् उच्चैश्-शाखाप्त-कुन्द-क्षपणम् अपि पराण्य् एवम्-आदीनि तानि ।
@@ -111,13 +110,13 @@ Could there for me be mental affliction any longer?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 कृष्णस्य प्रतिकूल-निरसन-परम्पराणाम् अनुभवं प्राप्तस्य ममेकं मनो-दुःखं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 युद्धोन्मुख-पक्षि-विदारणं च - केवलपक्षी सन्न् आगत्य न प्रकटीबभूव, किन्तु युद्धोन्मुखः सन्न् आगत्य सम्मुखम् अतिष्ठत्, तस्य पक्षिणो निरसनं च । असुरावेशेनागमन-समये ऽपि "बाधितुम् आगच्छती"ति भयं यथा ऽन्येषां न स्यात् तथा शरीरं स्वीकृत्यागतः । अवटे चरत्य् अक्षि-रूपम् आदायागतः । ककुद्मताम् ऋषभाणां संहरणं च - ककुत् - पृष्ठ-भागे विद्यमानो मांस-पिण्डः, तद्वताम् ऋषभाणां संहारः । औन्नत्य-शालि-वन-कुन्द-[[भंजनं|भञ्जनं]] च - औन्नत्य-शालिनो वनी-भूतस्य कुन्दस्य [[भंजनं|भञ्जनं]] च । "मुग्धानाम् आकर्षको भवामी"ति - एक-निबिड-पत्रादिर् अतिष्ठत् । "अथेमं भंक्त्वा कार्यं स्वीकुर्मः" इति धूली-चकार । एतत्-प्रभृतीन्य् अन्यानि बहूनि - एवम्-प्रकाराणि प्रतिकूल-निरसनान्य् अन्यान्य् अनेकानि । वैशाल्य-शालि-भूमिम् इत्यादि - विस्तारवतीं भूमिं कृत्स्नाम् अनायासेन मितवत आश्चर्य-भूतस्य उपकारकस्य आश्चर्य-चेष्टितान्येव । दिवारात्रं स्तोतुं प्राप्तवान् - लौकिकैर् अभिमत-विषय-भोगार्थं "दिवसो रात्रिर्" इति विभक्तौ कालौ द्वयोरप्य् एतद्-विषयानुभवं लब्धवतो मम नक्तन्दिवं बहिर् एव विषयम् अनुभवतां मनो-दुःखम् अस्ति किम् ? ॥ ६ ॥ [^4_6_1]
 
@@ -126,7 +125,7 @@ Could there for me be mental affliction any longer?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् कृष्ण के, विरोधि-निवर्तक स्वभाव का अनुभव प्राप्त करने वाले मुझे कोई मानसिक दुख नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 चीरना, बड़े जूड़े वाले सात वृषभों का नापने वाले, आश्चर्य स्वरूप मेरे पिता
@@ -183,5 +182,90 @@ Could there for me be mental affliction any longer?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 A demon, set upon child Kṛṣṇa by Kaṃsa, stood on the bank of the river Yamuna, in the form of a gigantic stork and swallowed the Divine Child Who, however, blistered the stomach of the bird. Unable to bear the torture inside, the devil spat the child out and was about to peck at Him with its beak, when the latter took time by the forelock and split the bird’s beak into two and killed it. In his ‘Yādavābhyudhayam Śrī Vedānta Deśika says that the bird was of formidable proportions, looking like a winged Kailās mountin, creeping slowly and that, after it was slain, its plumes were tied up, here and there, by the shepherd boys, as a warning signal for evil-doers, with sinister designs on the Divine child.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “There is no mental grief for me who got to enjoy krishNa’s activities of killing the enemies”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “There is no mental grief for me who got to enjoy krishNa’s activities of killing the enemies and won over the three worlds in his previous incarnation, to eliminate the ego of mahAbali”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+igal – in the battle  
+koL – came with focus  
+puLLai – bakAsura (the demon in the form of a crane)  
+piLandhadhum – tore his beak;  
+imil – having (prideful) hump  
+ERugaL – bulls  
+seRRadhuvum – angrily killed;  
+uyar – tallness  
+koL – having  
+sOlai – well grown  
+kurundhu – kurundhu (a type of tree)  
+osiththadhum – broke  
+utpada – including  
+maRRum – other  
+pala – many activities relating to killing the enemies  
+agal – expansiveness  
+koL – having  
+vaiyam – earth  
+aLandha – measured and eliminated the ego of mahAbali  
+mAyan – amazing as thrivikrama  
+en – manifesting the similarity between that thrivikrama avathAram and krishNavathAram for me  
+appan than – the great benefactor, krishNa’s  
+mAyangaL – amazing activities  
+pagal irA – day and night, without any difference  
+parava – to praise  
+peRREn – got;  
+enakku – for me  
+enna – what  
+manapparippu – grief is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn tore the beak of bakAsura who came focussed in battle; he angrily killed the bulls which were having humps; he broke the tall and well grown kurundhu tree; including these and many other activities relating to killing of enemies were manifested to me by the great benefactor, krishNa who measured the expansive earth as thrivikrama to eliminate the ego of mahAbali; having got to praise these amazing activities day and night, without any difference, what grief is there? Implies that only when bhagavath anubhavam is absent, grief will be present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *igal koL puLLaip piLandhadhum* – (igal – battle) It just did not appear as a bird, but also was fiercely focussed to fight with krishNa, and krishNa killed it. Though the demon came to kill krishNa, he assumed a bird’s form which will not threaten anyone so that others would not mistake him to be coming to harm krishNa, as said in periyAzhwAr thirumozhi 2.5.4 “*paLLaththil mEyum paRavai uruk koNdu*” (assuming the form of a bird which is gazing in the shallow area).
+- *imil ERugaL seRRadhuvum* – how he killed the bulls with the humps.
+- *uyar koL sOlaik kurundhu osiththadhum* – Breaking the kurundhu tree which was tall and bushy. It grew out nicely thinking “this will be attractive for children”; krishNa broke it into pieces thinking “let me break it”.
+- *utpada maRRum pala* – There are many such destroying of enemies by him in this manner.
+- *agal koL vaiyam …* – Many such amazing activities only of such emperumAn who effortlessly measured the expansive earth.
+- *pagal irAp paravap peRREn* – Wordly people have divided the time into day and night, to engage in worldly pleasures; for me who got to enjoy emperumAn’s activities during both day and night, is there the same mental grief of those who enjoy worldly pleasures? parivu \[paribu\] – grief; even if paribu is read as parippu, it has the same meaning.
+</details>
 </details>
 </details>

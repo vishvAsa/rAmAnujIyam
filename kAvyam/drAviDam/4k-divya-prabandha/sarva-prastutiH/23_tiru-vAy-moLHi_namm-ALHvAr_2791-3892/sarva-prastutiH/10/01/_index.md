@@ -1,10 +1,9 @@
 +++
 title = "+०१ ताळतामरैत्तडमणिवयल् तिरुमोगूर्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 देहावसान-समये ध्रुव एव मोक्षः
 श्री-कृष्ण-[[पूर्वसतिनेति|??]] समीरितो ऽसौ ।
@@ -12,7 +11,7 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 [[भूया|भूयान्]] ममेति भजते [[ऽत्कग|??]]-[[मोहनशम्|मोहनेशम्]] ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् — शार्दूल-विक्रीडितम्
 </details>
@@ -71,5 +70,76 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 The declaration, made by the Saint in the preceding decad, that the Lord is the great Benefactor Who would grant ‘Mokṣa’ (eternal emancipation) when this body of ours falls off, is with reference to the clear assurance given to him by the Lord, to this effect. What looked earlier like an indefinite prospect has now acquired a concrete shape, time-bound, the farthest limit being the fall of the body at the end of the current span of life. Well, that he was fast nearing the end of his soul’s journey, the Āḻvār was quite conscious of. His body had worn out to an extent that gave clear indication of its falling off very soon and the Āḻvār knew quite well that the day of his promised ascent to Heaven was near at hand. So then, the Āḻvār set about preparing for the final lap of his journey to the Celestium and sought the good offices of the Lord, in His worshippable form at Tirumōkūr, to escort him through. Finding the Lord at Tirumōkūr, as the super-abundant Benefactor, with profound knowledge and prowess, capable of steering through all obstacles, the Āḻvār got hold of Him as the unfailing escort, during his onward march to yonder Heaven.
 
 But then, it might be questioned whether, during the soul’s ascent to Heaven, the Lord’s good offices should be specially requisitioned as above, seeing that the ‘Arcis’ and other functionaries do conduct the Heaven-bound souls and take charge of them at the various stages of the journey, in all their details. The answer to this poser can, however, be found in the Lord’s own declaration in the carama śloka, delivered during His advent as Varāha Nāyaṉār (The Great Boar)—“Ahaṃ smarāmi Mad bhaktaṃ *nayāmi* paramāṃ gatim”. The word in italics reveals that the Lord Himself conducts the liberated souls to the highest abode, namely, Heaven. This “Mārga Bandhu”, the Āḻvār could spot out in the Lord at Tirumōkūr (near Maturai, in Tamil Nāḍu) and he, therefore, extols Him, in this decad. Apart from the Lord’s attainments, His bewitching beauty is enough to make the Āḻvār follow Him, enjoying His exquisite charm, all along.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first decad, since the previously highlighted kainkarya prathi sambandhithvam (emperumAn being the recipient of kainkaryams) is complete in the special abode of paramapadham, AzhwAr determined that he needs someone who would guide him in the journey to paramapadham, after eliminating his harmful hurdles in traveling there and highlights the following aspects of sarvESvaran who is residing in thirumOgUr:
+
+1.  his having pleasantly enjoyable form 2.  his having complete names which help our eternal enjoyment of him 3.  his protection of all worlds 4.  his reclining on the AdhiSEsha for the purpose of such protection of the worlds 5.  his mingling with everyone 6.  his trustworthiness which is pleasing 7.  his being the creator of all worlds 8.  his simplicity and coolness which are seen in his incarnations 9.  his having distinguished limbs 10. his pursuing forms with the desire to protect his devotees
+
+Meditating upon these, he determines that only such sarvESvaran will be the best companion and mercifully holds on to the divine feet of such kALamEga emperumAn as the refuge.*  *
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr said in thiruvAimozhi 9.8.4 “*nALEl aRiyEn enakkuLLana*” (I don’t know the date fixed for me); ISvaran gave confirmation saying in thiruvAimozhi 9.10.5 “*maraNam AnAl*” (at the end of this body). If he says “done” and nods his head in acceptance, one can be confident of getting the result and act accordingly. Hence, AzhwAr started planning for the journey; in that journey, one is leaving his body which he is used to, he is leaving behind the relatives whom he is used to, and is going alone towards the abode which is never seen before, which is far away and there are lots of hurdles en route – there are endless hurdles such as avidhyA (ignorance), karma (deeds), vAsanA (impressions), ruchi (taste) etc; to eliminate all of these and to have a companion, one should have sarvESvaran as the companion. Why is that? Should the AthmA not have himself as the companion? \[No\] Until today, the AthmA engaged in acts that will bind him in samsAra (material realm); though he enquired about the well-being while being in this \[final\] body, if we observe his previous history of acts, he cannot be a good companion for himself. While guiding through the  journey, the companion should be sarvagya (omniscient) to know about the hurdles which will block AzhwAr; after knowing about them he should be sarvaSakthi (omnipotent) to eliminate them and carry him; as seen in pramANams (scriptures) such as muNdaka upanishath “*yassarvagya: sarvavith*” (one who knows the basic nature and basic qualities of all entities), sarvESvaran was explained as sarvagya and sarvaSakthi. Even if one is having the ability, if there is no apt relationship, the ability will not be of any use. He is explained as all types of relationship in subhAla upanishath as “*mAthA pithA brAthA nivAsa: SaraNam suhrudh gathir nArAyaNa:*” (nArAyaNa is mother, father, brother, residence, refuge, well-wisher, goal). As said in periya thirumozhi 7.2.3 “*emmAnum emmanaiyum …*” (my father and mother abandoned me) etc, worldly parents will beget a child due to their lust and abandon it considering it to be an enemy for their youthfulness; but emperumAn out of real love, will respond in female voice when the AthmA cries out “*ammE*!” (Oh mother!) and in a male voice when the AthmA cries out “*appA*!” (Oh father!). As the body becomes useless \[after death\], he should know the means to carry the soul to paramapadham by eliminating the hurdles which occur in the journey; he should also be capable of severing the enemies who come in the journey; he should also be trustworthy that one shows him as the refuge when one cannot protect the self. He is already well known as “sarvagya, saravaSaktha” as seen in pramANams; AzhwAr himself declared emperumAn as the refuge in thiruvAimozhi 3.6.9 “*thanjamAgiya thandhai thAyodu thAnumAy*” (emperumAn is the refuge, father and mother, along with them, the self). AzhwAr has personally seen emperumAn’s mercy in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (emperumAn blessed unblemished knowledge and devotion to me). Now, since he is the SEshi (lord), he is also aptly related. Hence, AzhwAr is determining firmly “kALamEgam emperumAn will eliminate our enemies, guide us up to paramapadham, the ultimate destination”. Just as those who travel through dangerous route will have strong confidantes for security, handover their precious belongings to such companions, and will get those belongings back after reaching safe areas, AzhwAr deposits himself in kALamEgam emperumAn at the time of shedding the body thinking “let me get it back on reaching paramapadham”. Even if emperumAn does not have any of the aforementioned qualities, he is so beautiful that if he starts walking, one will naturally follow him, with the only intent of walking behind him enjoying his beauty. While surrendering, one should surrender unto someone who is feared by the enemies as said in periya thirumozhi 8.10.8 “*vaLLalE! un thamarkkenRum naman thamar kaLLar pOl*” (Oh generous one! For your devotees, the servants of yama will feel like lowly persons who will stay away in fear). yama himself said in SrIvishNu purANam 3.7.4 “*parihara madhusUdhana prapannAn prabhuraham anya nruNam na vaishNavAnAm*” (do not approach those who have surrendered to madhusUdhana (emperumAn))
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr desired to perform eternal kainkaryam to emperumAn. But he realised that he could not do it here in this world and desired to ascend to paramapadham and perform such kainkaryam there. He felt that kALamEgam emperumAn in thirumOgUr is the one would could eliminate the hurdles and lead him to paramapadham and surrenders to that emperumAn considering him to be the companion in the path to paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎम्बॆरुमाऩुक्कु नित्यगैङ्गर्यत्तैप् पण्ण आसैप्पट्ट आऴ्वार् अदु इङ्गे सॆय्य मुडियादु ऎऩ्ऱुणर्न्दु, परमबदत्तुक्कुच् चॆऩ्ऱु कैङ्गर्यम् सॆय्वदै आसैप्पड, अङ्गे पोवदऱ्काऩ विरोदिगळैक् कऴित्तु नम्मै अऴैत्तुप् पोगक्कूडियवऩ् तिरुमोगूरिले इरुक्कुम् काळमेगम् ऎम्बॆरुमाऩे ऎऩ्ऱु अवऩे तऩक्कु वऴित्तुणैयाग इरुप्पाऩ् ऎऩ्ऱु अवऩ् तिरुवडिगळैत् तञ्जमागप् पऱ्ऱुगिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+  
+आळ्वाररु ऎंपॆरुमानरिगागि शाश्वतवागि कैंकर्‍यवन्नु माडलु बयसुत्तारॆ. आदरॆ ई लोकदल्लि अदु साध्यविल्लवॆंदू, अदक्कागि परमपदवन्नु एरि ,आ कैंकर्‍यवन्नु माडबेकॆंदु मनगाणुत्तारॆ. अदक्कागि तिरुमोहूर्‌नल्लिरुव काळमेगम् पॆरुमाळ् ऒब्बरे परमपदक्कॆ सेरलु इरुव तॊंदरॆयन्नु निवारिसलु मत्तु परमपदक्कॆ करॆदॊय्यलु साध्यवॆंदु आ ऎंपॆरुमानरिगॆ शरणागतरागुत्तारॆ. परमपदद प्रयाणक्कॆ तन्नन्नु जॊतॆगारनागि परिगणिसबेकॆंदु कोरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+आळ्वारु भगवानुडिकि नित्य कैंकर्यान्नि चेयालनुकुन्नारु. कानी वारु ई प्रपंचंलो इक्कड चेयलेननि ग्रहिंचि, परमपदानिकि अधिरोहिंचि अक्कड शाश्वत कैंकार्यं चेयालनुकुन्नारु. तिरुमोगूर्लोनि कलामेग ऎंबॆरुमानुडु तन अड्डंकुलनु तॊलगिंचि परमपदमु वैपु नडिपिंचगलडनि भाविंचारु. परमप
+
+द मार्गमुलो तनकु तोडुगा उंडालनि कोरुतू आ भगवानुडिकि शरणागति चेशारु.
+</details>
 </details>
 </details>

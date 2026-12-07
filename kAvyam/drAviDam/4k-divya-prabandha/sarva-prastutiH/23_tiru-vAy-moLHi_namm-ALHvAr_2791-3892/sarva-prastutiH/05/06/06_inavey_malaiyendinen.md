@@ -1,7 +1,6 @@
 +++
 title = "०६ इनवेय् मलैयेन्दिनेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९३ - ०६</summary>
 
 इऩवेय्मलै येन्दिऩेऩ् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०६ इनवेय् मलैयेन्दिनेन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सङ्घी-भूत-वंश-पर्वतं धृतवान् अहम् एवेति वदति सङ्घी-भूतर्षभान् [[हतवानप्यहमेणेति|हतवान् अप्य् अहम् एवेति]] वदति, सङ्घी-भूत-महा-वत्सांश् च [[चारितवानप्यहमेणेति|चारितवान् अप्य् अहम् एवेति]] वदति [[संघीभूतगोसमूहात्रक्षितवानप्यहमेवेति|सङ्घी-भूत-गो-समूहान् रक्षितवान् अप्य् अहम् एवेति]] वदति । [[संघीभूतगोपप्रधा- नोऽप्यहमेोति|सङ्घी-भूत-गोप-प्रधानो ऽप्य् अहम् एवेति]] वदति सङ्घी-भूत-देव-प्रधान आगत्याविष्टः स्यान् ननु, सङ्घी-भूत-कुन्त-नयनानाम् इदं किं वदामि सदृश-कुन्त-नयनया मत्-सुतया प्राप्तानि ॥ ६ ॥
 </details>
@@ -41,7 +40,7 @@ about my young daughter?
 दट्टवाद बिदिरिन बॆट्टवन्नु ऎत्ति हिडिदवनुनाने’ ऎन्नुत्ताळॆ. ऒट्टागि नुग्गि बन्द ऎत्तुगळन्नु कॊन्दवनु नाने’ ऎन्नुत्ताळॆ, ’करुगळ मन्दॆयन्नु काय्दवनु नाने’ ऎन्नुत्ताळॆ. ’गोवळर कूटक्कॆ ऒडॆयनु नाने’ ऎन्नुत्ताळॆ. ’देवतॆगळ कूटक्कॆ ऒडॆयनु बन्दु आवाहनॆयागिद्दानो काणॆ. सुन्दरवाद वेलायुधदन्तॆ \(विशालवाद\) कण्णुगळुळ्ळवराद निमगॆ एनु हेळलि? सुन्दर वेलायुधद हागॆ कण्णुळ्ळवळाद नन्न मगळु बहळवागि हेळुवुदु हीगॆये \(इवुगळन्ने\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[वक्तघुत्कट|वक्त्य् उत्कट]]-वंश-धर्तास्म्य् अहम् [[अद्र|अद्रेः]]
 [[वक्त्तचौघ|वक्त्य् ओघ]]-वृषाणां हन्ताहम् [[इतोयम्|इतीयम्]] ।
@@ -120,13 +119,13 @@ The Supreme Lord, Chief of the ‘Nitya Sūrīs’ in Heaven, having taken posse
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 गोवर्धनोद्धरण-प्रभृति-कृष्ण-चेष्टितानि सर्वाणि कृतवान् अहम् एवेति वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 सङ्घी-भूत-वंश-पर्वतम् - छत्रम् अधोमुखं धृतम् इव, सङ्घशः सङ्घशः यत्र वंश-दण्डास् तिष्ठन्ति तं पर्वतम् अनायासेन धृतवान् अहम् एवेति वदति । सङ्घी-भूत - एको द्वौ वा न भवतः, किन्तु सप्त-मृत्यु-समान् ऋषभान् सप्त चैकदा कण्ठे गृहीत्वा [[मदितवानहमेवेति|मर्दितवान् अहम् एवेति]] वदति । सङ्घी-भूत-महा-वत्सान् - "वत्स-मध्य-गतं बालम् १" इत्य् उक्त-प्रकारेण मत्-सदृश-परिपाकान् [[वत्सां-|वत्सान्]] वारितवान् अहम् एवेति वदति । सङ्घी-भूत-गो-समूहान् - पूर्वं ब्रह्मचर्यम् अनुष्ठाय [[पश्चाद्गार्ह स्थ्यमनुतिष्ठन्त|पश्चाद् गार्हस्थ्यम् अनुतिष्ठन्त]] इव, बाल्ये वत्सान् वारयित्वा [[परिपाकपूर्ती|परिपाक-पूर्तौ]] गाश् चारितवान् अहम् एवेति वदति । सङ्घी-भूत-गोप - "स्व-सदृश-सहस्र-कुमारैः " (पेरिया॰ ति॰ मो॰ ३.१.१०, वि॰ पु॰ ५.१७.१६) इत्य् उक्त-प्रकारेण मत्-सदृश-परिपाकैः कुमारैः सह अहम्
 
@@ -137,7 +136,7 @@ The Supreme Lord, Chief of the ‘Nitya Sūrīs’ in Heaven, having taken posse
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी पुत्री, 'गोवर्धन पर्वत को उठाना इत्यादि कार्य मैंने ही किया ऐसा कहरही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -188,5 +187,110 @@ The Supreme Lord, Chief of the ‘Nitya Sūrīs’ in Heaven, having taken posse
 षष्ठ दशक.
 
 ता॥ गोवर्धन गिरियन्नु ऎत्तिदवनु नाने ऎन्दू, सप्त वृषभ गळन्नू संहरिसिदवनु नाने ऎन्दू करुगळन्नॆल्ला मेयिसिदवनु नाने ऎन्दू, पशुगळन्नु रक्षिसिदवनु नाने ऎन्दू, गोमल बालक रिगॆल्ला स्वामियु नाने ऎन्दू -ई नन्न मगळु हेळुत्ताळॆ इवळन्नु सर्वदेवाधिदेवनाद भगवत्तनु आवेशिसि इरबहुदष्टॆ ! ई उत्स लाक्षिय व्यापारगळन्नॆल्ला निमगॆ नानु एनॆन्दु वणि-सलि ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki‘s mother says “She said that she is the one who performed krishNa leelAs such as lifting up the gOvardhana hill”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inam – abundant  
+vEy – having bamboos  
+malai – gOvardhana hill  
+EndhinEn – lifted  
+yAnE – I  
+ennum – she said;  
+inam – surrounded  
+ERugaL – seven bulls  
+seRREnum – killed  
+yAnE – I  
+ennum – she said;  
+inam – as a single herd  
+An kanRu – calves  
+mEyththunum – shepherded  
+yAnE – I  
+ennum – she said;  
+inam – groups of  
+Anirai – cows  
+kAththEnum – protected  
+yAnE – I  
+ennum – she said;  
+inam – having similar qualities  
+Ayar – for the cowherd boys  
+thalaivanum – leader  
+yAnE – I am  
+ennum – she said;  
+inam – assembled  
+dhEvar – nithyasUris  
+thalaivan – sarvESvaran, who is the controller  
+vandhERak kolO – did he enter?  
+inam – enriched  
+vEl – like a spear  
+kaN – having beautiful eyes  
+nalleerkku – for you all  
+vEl – spear  
+inam – matching  
+kaNNi – having eye  
+en – my  
+magaL – daughter  
+uRRana – acquired  
+ivai – these aspects  
+en – how  
+sollugEn – shall I explain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “I lifted the gOvardhana hill which is having abundance of bamboos”; she said “I killed the seven bulls which surrounded me”; she said “I shepherded the calves as a single herd”; she said “I am the leader among the cowherd boys who have similar qualities like me”;did sarvESvaran, who is the controller of the assembled nithyasUris enter her? How shall I explain these aspects acquired by my daughter who is having a matching spear like eye to you all who are having enriched spear like beautiful eyes?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ina vEy malai* … – She said “I effortlessly held the gOvardhana hill which has abundance of bamboos, like an umbrella was held upside down”.
+- *inam* *ERugaL* … – She said “Not just one or two, but seven deadly bulls were killed at once by me by strangling their necks”.
+- *ina An kanRu* … – She said “I shepherded the calves which were of the same age as me as said in SrIvishNu purANam 5.17.19  ‘*vathsa madhyagatham bAlam’ (*child amidst calves)”.
+- *ina Anirai* … – She said “as those who practice brahmacharyam (bachelorhood) followed by gArhasthya dharmam (householder life), I first tended the calves in my childhood and later tended cows”.
+- *ina Ayar …* – She said “While I engage in mischievous activities along with the cowherd boys of my age as said in periyAzhwAr thirumozhi 3.1.1 “*thannErAyira piLLaigaLOdu*” (krishNa along with boys who match his age, qualities etc), there is none who can match my mischiefs”.
+- *inath thEvar* … – Did the leader of nithyasUris who are comparable to emperumAn in not having any expectations from anyone, enter my daughter? \[Here, *inam* is explained as “same species”\]
+- *inath thEvar* … -Alternate explanation – Since the nithyasUris do not enjoy bhagavAn individually and enjoy as a group only, inam indicates many groups of nithyasUris. It is already said in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaL*” (groups of nithyasUris).
+- *ina vEl …* – What shall I say to you all who are sharply observing her thinking “what will she end up with?”.
+
+When asked “What is the difficulty in explaining?”, she says
+
+- *ina vEl kaNNi* … – Shall I explain the torment she is going through which would normally be experienced by those who are caught in her eyes? Those who are caught in her eyes go through what is explained in thiruviruththam 6 “*uyir kAmingaL gyAlaththuLLE”* (Oh those who are in this world! Save yourself).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ अवनुडैयरुळ्पॆरुम्बोदरिदाल् अव्वरुळल्लन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६६ - ०६</summary>
 
 अवनुडैयरुळ्पॆरुम्बोदरिदाल् अव्वरुळल्लन अरुळुमल्ल  
@@ -14,7 +13,7 @@ title = "०६ अवनुडैयरुळ्पॆरुम्बोदर�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तस्य कृपा-लाभ-कालो दुर्लभो हा! तस्य कृपाया व्यतिरिक्ताः कृपा न भवन्ति तत्-कृपा-लाभ-पर्यन्तं प्राणो न तिष्ठेद् बाधिका दिवसस्य सन्ध्या च मनो ऽपि न पश्यामि । शिवेन सह ब्रह्मणोदार-श्रीदेव्या च आश्रितः श्री-देहो मत्-प्राणं बाधते, क्वेतः परं प्रवेशस्थानं किं करिष्यामि कस्य किं वदामि मातरः ॥ ६ ॥
 </details>
@@ -38,7 +37,7 @@ To whom should I tell my pain?”
 कृष्णन कृपॆयन्नू, अदु कॊडुव फलगळन्नो नानु हॊन्दुव कालम दुर्लभवागिदॆ. अदु दॊरकुववरॆगू बेरॆ यामदन्नादरू आश्रयिसोणवॆन्दरॆ, अम यामवू नन्न प्राणवन्नु रक्षि सुव साधनॆगळेअल्ल. अवनकृपॆयु ऒदगिबरुववरॆगू कायोणवॆन्दरॆ, अल्लियवरॆगू नन्न देह दल्लि आत्मम निल्ललारदु. आद्दरिन्द बेरॆ यामदन्नादरू आश्रयिसोणवॆन्दरॆ, हगलु होगि सायङ्कालवू बन्दुबिट्टितु. (जीवनद सन्ध्यॆयूबन्दितु वयस्सागिदॆ. ईग बेरॊन्दु उपाय वन्नु हुडुकलुशक्तियिल्ल). नन्नदेआद मनस्सूकूड ईग नन्नजॊतॆयल्लिल्ल. ऎल्ला कल्याणगुणगळुळ्ळ वळू, अवनिगॆ मितियेइल्लद ऐश्वर्यवन्नु नीडुववळू स्त्रीयरल्ले अत्यन्त श्रेष्ठळू आद लक्ष्मी देवियन्नु तन्न वक्षस्थलदल्ले इट्टुकॊण्डिरुवन्तॆ, अवनु बेरॆ उपायगळन्नु हॊन्दिरुव ब्रह्म रुद्रादिगळन्नु तन्न शरीरदल्ले इट्टुकॊण्डिद्दानॆ. आदरॆ ई भाग्यम ननगिल्लवल्ला, अवन सौशील्य वॆम्ब आगुणवे नन्नन्नु इन्नू दुःखपडिसुत्तिदॆ. अवन नॆनपन्नु हॆच्चिसुव स्थळवे बेडवॆन्दु बेरॆल्लि गादरू होगिबिडोणवॆन्दरॆ, अन्थदॊन्दुस्थळम ननगॆ काणुत्तिल्लवल्ल\! अवनॊडनिद्द क्षणगळ अनु भववन्नु यारॊन्दिगादरू हेळिकॊळ्ळोणवॆन्दरॆ, सखियरॆल्ल ईगागले अवन विषयदल्लि मोह गॊण्डु नन्निन्द दूरसरिदिद्दारॆ. तायन्दिरे\! एनु माडलि? यारिगेनु हेळलि\! ऎन्दु आऴ्वाररु अळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तस्यात्यन्तं बत ! न सु-लभः श्री-दया-प्राप्ति-कालः
 नैवास्माकं भवति हि कृपा तत्-कृपातः कृपाऽन्या ।
@@ -96,13 +95,13 @@ And to whom shall I my appeal make?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 नित्यानपायिन्याः श्रीलक्ष्म्या अन्यपराणां ब्रह्म-रुद्रादीनां च अविशेषेण विग्रहं ददतस् तस्य सौशील्यं मद्-आत्मानं [[बाधत|बाधते]] इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 तस्येत्यादि — स्वीकुर्वाणाः यथा मृग्याः स्युस् तथा किल तस्य कृपा तिष्ठति। प्रपायां स्थापितं शीतलं नीरं श्रान्तानां दुर्लभं भवति तथा किल मम दुर्लभो जातः। तस्य कृपायाः लाभ-पर्यन्तं बन्धूनां प्रियवचः-श्रवणेन वा धृति-करणे कथं स्याद्? इति चेत्, तस्य कृपायाः व्यतिरिक्ताः कृपा न भवन्ति — "बहूनां कृपा ऽपि विफला — समीचीनस्य कृपां विना" (प्रथम तिरु अं॰ १५)। श्रान्तस्याग्निकणैः श्रम-परिहार-वद् भवति[^9_6_2] किल। परिहारो न कर्तुं शक्य इत्य् एव न, किन्तु बाधकाश् च भवेयुः। तस्य कृपा ऽवश्यम्भाविनी चेत् प्राप्ति-पर्यन्तं स्वास्थ्येनावस्थानम् अनुचितं किम्? इति चेत्, तस्य कृपा-लाभ-पर्यन्तं प्राणो न तिष्ठेत् — तस्य प्रसादस्य प्राप्ति-पर्यन्तं प्राणो धृतिं न प्राप्नोति। क्रम-प्राप्ति-सहम् एकं प्राणम् अलभामहे चेत् स्वास्थ्येनावस्थितिर् युज्यते किल। बाधिका दिवसस्य सन्ध्या च मनो ऽपि न पश्यामी — दिवसं विनाशयन्ती सत्य् आगच्छन्ती सन्ध्या च प्रादुर्भवति, मनो ऽपि न पश्यामी। सन्ध्यां च न पश्यामी मनो ऽपि न पश्यामीति वा। एतद् उक्तं भवति — उपर्य् आगच्छतः कालस्य क्रौर्यस्य दर्शनानन्तरं, प्राचीना सन्ध्या च मृग्या जाता। मार्ग-गमन-समये दिङ्-मोहे जाते “करे विद्यमानम् अर्थं स्वीकृत्य वा मार्ग-प्रदर्शने, समर्थाः प्रबल-चोराश् च न लभ्यन्ते” इति-वत्, आश्वास-करं श्रीजटायु-महाराजं विनाश्यैकाक्ष्य्-एककर्ण्य्-आदीनां राक्षसीनां करे समर्प्य रावणो यथा दूरे ऽतिष्ठत्, तथा ऽऽश्वासकरं दिवसं विनाश्यागत्य दूरे स्थिता सन्ध्या मृग्या जाता, एवं निष्पन्नम्। शिवेन सह ब्रह्मणेत्यादि — श्रीलक्ष्म्याः अन्यपराणां रुद्रादीनां च अविशेषेण देह-प्रदानस्य अनुकूलं शीलं स्मारकं सन्, नित्यम् आत्मानं नाशयति। कापालिक-कन्दानां[^9_6_3] सुलभो भो! अस्माकं दुर्लभो जातः। [[तहि|तर्हि]] बहिर् वा गत्वा धारणं लभ्यताम्? इति चेत्, क्वेतः परं प्रवेश-स्थानम् — सर्वसाधारणस्य विग्रहस्यालाभे[^9_6_4] इतः परं क्व प्रविश्य धृतिः कर्तव्या?
 [[P468]]
@@ -115,7 +114,7 @@ And to whom shall I my appeal make?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कभी न बिछुड़ने वाली श्रीमहालक्ष्मी और विषयान्तर में व्यस्त ब्रह्मरुद्रादि देवों को समान रूप से अपने श्रीविग्रह को प्रदान करने वाले सर्वेश्वर का शीलगुण, मेरी आत्मा को व्यथित कर रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -182,5 +181,112 @@ And to whom shall I my appeal make?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “How is it”, the Nāyakī revolves in her mind, “the Lord, Who was anxiously looking out, for some one to be the recipient of His grace, has made it scarce, in my case?” Well, cannot one look up to some one else, for such grace? No, there is no grace but His and yet, the Saint cannot patiently await its descent in due course; his yearning soul can hardly be sustained except by the rapid influx of the Lord’s grace. “What a pity!”, the saint vexes himself, “I can’t have what these blokes, Kāpāli (Śiva, holding the skull in hand) and Kantar (Brahmā) could have easy access to”, referring to the allotment of space on His very person by the Lord for them. While the Lord’s navel is the seat of Brahmā, Tirumaṭantai (Lakṣmī) is inseparably poised on the Lord’s winsome chest and Śiva takes shelter in the space allotted on the right side of the Lord’s body, in times of grave emergency, as a measure of safety.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says “emperumAn is easily approachable for periya pirAttiyAr who is exclusively dependent on him and for rudhra et al who are not exclusively dependent on him; such emperumAn’s simplicity is piercing my AthmA”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanudai – his  
+aruL – favour of union  
+peRum – getting  
+pOdhu – state  
+aridhu – is difficult;  
+a aruL allana – other than this favour, anything else which pacifies  
+aruLum alla – are not favours;  
+avan aruL – his favour  
+peRum aLavu – by the time of getting (to remain calm)  
+Avi – life  
+nillAdhu – won’t be able to sustain;
+
+(to not see the entities and spend our time)  
+mAlaiyum – evening time  
+adu pagal – is having day time which was destroyed;  
+nenjum – heart (which helps in loneliness)  
+kANEn – I don’t see it being helpful;  
+sivanodu – rudhra (who considers himself as lord)  
+piraman – brahmA (who has the fame of being the father of rudhra too)  
+vaN – having all auspicious qualities  
+thiru – being embodiment of unabated wealth  
+madandhai – without differentiating from lakshmI who is best among women  
+sEr – to be held as the auspicious abode  
+thiru – having the wealth of simplicity  
+Agam – divine form
+
+(being the object of our thoughts)  
+em Avi – my AthmA  
+Irum – piercing;  
+ini – even after the divine form which is the abode of everyone, is not helping  
+pugum idam – place of refuge  
+evam – which?  
+evam seygEnO – what favour can I (who is fully under his disposal) do (on my own)?  
+annaimIrgAL – Oh mothers! (who are trying to control me without knowing my urge)  
+Arukku – for whom (among you who do not care for this)  
+en sollugEn – how can I explain (to you who do not understand this)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+It is difficult to get that favour of being in the state of union with him; other than this favour, anything else which pacifies is not considered as favour; I won’t be able to sustain my life by the time I get his favour; as the day time has gone, evening time has arrived; I don’t see my heart being helpful. My AthmA is pierced by emperumAn‘s divine form which is having the wealth of simplicity and is the auspicious abode for rudhra, brahmA and lakshmi who is having all auspicious qualities, who is the embodiment of unabated wealth and who is best among women; which is the place of refuge for me even after his divine form, which is the abode for  everyone, is not helping? What favour can I do on my own for me? Oh mothers! How can I explain this, to whom?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanudai …* – His mercy is desired by those who get it. Just as a thirsty person who reaches a water distribution centre and does not get water, it has become difficult for me to get him.
+
+When asked “Can you not sustain yourself with the sweet words of the relatives until you get his mercy?” she says,
+
+- *avvaruL allana aruLum alla* – As said in mudhal thiruvandhAdhi 15 “*pallAr aruLum pazhudhu – nallAn aruL allAl*” (other than mercy of emperumAn, others’ mercy is of no use), it is like pouring fire on someone who is thirsty. Not only will the mercy of others not be a remedy, it will also end up causing more harm.
+
+When asked “When his mercy is guaranteed, why don’t you remain calm until you get it?” she says
+
+- *avan aruL peRum aLavu Avi nillAdhu* – I won’t be able to retain my life by the time his mercy is attained. If I had a life which will wait for sequential attainment of the goal, I can remain calm.
+- *adu pagal mAlaiyum nenjum kANEn* – The evening time which finished the day time is seen now; I am not seeing my heart. Alternate explanation – I am neither seeing the evening time nor the heart. That is – as she thinks about the further torment later in the night, she preferred the previously experienced evening time itself. While travelling, if one gets lost of direction, one would say “even if we meet with a thief, even if he takes away our wealth, at least we can ask him directions” – similarly, she is preferring evening time over the night time. Just as rAvaNa killed periya udaiyAr (jatAyu), who could pacify sIthAp pirAtti, and left her with single-eyed, singled-eared female demons, and stayed away, here evening time drove out the day time and is leading her to the night. Hence she prefers the evening time over the night time.
+  - *sivanodu piraman …* – She was reminded by emperumAn‘s simplicity of giving his divine form xas the abode for pirAtti as well as other dhEvathAs such as rudhra et al who are not solely focussed on emperumAn, and that quality was killing her AthmA. The form which is easily available for the one with skull in the hand (rudhra) is difficult for me to attain!
+
+When asked “Why don’t you go away and sustain yourself?” she says,
+
+- *evam inip pugum idam* – Having lost the divine form which is commonly available for everyone, where will I go and sustain myself? When his form is not reached, can I sustain myself by holding on to the forms of you all, who are giving me good advice?
+
+When asked “Can you not discuss with your friends and sustain?” she says,
+
+- *Arukku* – Just as speaking thamizh to telugu speakers, who is qualified to hear my words? My friends with whom I would discuss, have perished even before me.
+- *en sollugEn* – Even if I get some qualified listeners, what can I tell them?
+- *annaimIrgAL* – The friends have perished, townspeople are not interested, you, my mothers are only remaining here; can I tell you? Or can I tell this to nithyasUris like feeding water to fish? Or shall I tell this to brahmA et al who remain as said in SrI bhagavath gIthA 16-14 ‘*ISvarOham’* (I am the controller)?  Or shall I tell this to samsAris (materialistic people) who are chasing worldly pleasures? Or shall I tell this to those who have surrendered to an AchArya, attained true knowledge about the self and remain firmly focussed on the principle of “we cannot even cut a blade of grass to attain emperumAn \[he should only accept us on his own\]”? What can be said to whom? There are no words to express; there is no one qualified to hear.
+</details>
 </details>
 </details>

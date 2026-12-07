@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नान् शॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१२ - ०३</summary>
 
 ऎऩ्नाऩ् सॆय्गेऩ्। यारे कळैगण्?  
@@ -18,7 +17,7 @@ title = "०३ ऎन्नान् शॆय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किम् अहम् कुर्याम् को वा गतिर् माम् किम् करोषि त्वत्तो ऽन्यस्मात् कस्माच् च किम् अप्य् अपेक्षितम् न प्रार्थये । शिल्प-पूर्ण-प्राकार-परिवृत-कुम्भकोणे शयितवान् असि दासस्य [[ममाणोजी 'वनकालः,|ममाणोर् जीवन-कालः,]] यावांस् तावत्-कालम् त्वत्-पादम् अवलम्ब्यैव क्षिपेयम् अवलोकय ॥ ३ ॥
 </details>
@@ -39,7 +38,7 @@ may spend all the days of my life worshiping your feet:
 नानेनु माडबल्लॆ? ननगॆ ऒदगि बरुववरु यारिद्दारॆ? नन्नन्नु एनु माडबेकॆन्नुवॆ? निन्निन्द मात्रवल्लदॆ नानु यारन्नू एनॊन्दन्नू बेडॆनु. कुशल कॆलसगळिन्द तुम्बिरुव कोटॆयिन्द सुत्तुवरिदिरुव कुम्भकोणदल्लि पवडिसिरुववने, पादसेवकन जीववु \(आत्मवु\) इल्लिरुवष्टु \(बदुकिरुवष्टु\) काल, इदुवरॆगॆ कळॆद काल, ऎष्टु कालवो अष्टु कालवू निन्न पादगळन्नु हिडिदे नडॆसुवन्तॆ कटाक्षिसु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 किं कुर्वे ? मम रक्षकश् च कतरः ? कीदृग्-विधं मां करोष्य्-
 अन्यस्मात् [[त्ववहं|त्व् अहं]] किम् अप्य् अभिमतं काङ्क्षे न कस्माद् अपि ।
@@ -107,13 +106,13 @@ No doubt, the Lord had endowed the Āḻvār with supreme knowledge and yet, it 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 एवं छिन्नाश इव व्याकुल आक्रोशत्य् अपि, शीतलावलोकनस्यालापस्य चाकरणात्, लाभः स्वस्य चेल् लभमानैर् अपि किंचित् कर्तव्यम् इति जानन्न् अतिष्ठद् इति निश्चित्य; अहम् मत्-कार्यं कुर्याम् इति किंचिद् अस्ति किम् ? त्वं कृत्वा पारयेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 समुद्रम् तारयति प्राप्तुम् अभिसन्धिम्, शप्त्वा प्राप्तुम् अभिसन्धिम् अकुर्वाणा स्वामिनी इव । तद्-उभय-शिरो-नाशनम् खलु । केनापि काञ्चिन् न्यूनताम् परिहर्तुम् न अपेक्षे । शिल्पपूर्ण-प्राकार-परिवृत-कुम्भकोणे शयितवान् असि — अस्योपायः प्राकारम् कृत्वा वर्तते । स एव [[उपायोपेया "विति|उपायोपेयाविति]]" कृत-निश्चयानाम्, तस्मिन् प्रीत्या तस्य रक्षणम् कार्यम् किल; "ऋजु-चरण-कान्तेः श्रीरक्षा"[^05_08_3_1] किल । शिल्प-पूर्ण-प्राकार — अधिक-शिल्पि-व्यापारवत् प्राकार इत्य् अर्थः, [[शिल्पशब्दस्ता|शिल्प-शब्दस् तत्र]] प्रकृते शिल्पि-व्यापारे [[लाक्षणिको वार|लाक्षणिकः वा]] | दासस्य ममाणोः — तव अनन्यार्हस्य स्वस्य अनर्हस्य आत्म-वस्तुनः । जीवन-कालो यावान् — जीवता यापनीयो यावान् । तावत्-कालम् — तावत्-पर्यन्तम् । त्वत्-पादम् अवलम्ब्यैव क्षिपेयम्, अवलोकय — पाद-भागम् अपि यथा न जह्याम् तथा दृष्ट्वा अनुगृहाण | "किम् अपी अपेक्षितम् न प्रार्थये" इत्य् [[इत्युक्तधनन्तर-|उक्तवद् अनन्तरम्]] आगत्य अपेक्षितम् पूरयन्तम् न अपश्यत्, अथ अनुभव-लाभ-काले लभे, "त्वत्तो ऽन्यस्मात् कस्माच् च किम् अपि अपेक्षितम् न प्रार्थये" इत्य् अध्यवसायो यथा न हीयेत तथा अवलोकयेत्य् आह । पाद-त्यागे ऽध्यवसायस्य हानिः स्यात्, पादम् अवलम्ब्य जीवितवान् तम् न त्यजेद् इदानीम् । अध्यवसायो ऽयम्, रुचौ आगतश् चेत् परम-भक्ति-युक्तः, विलम्ब-हेतुः कः ? इति चेत्, भक्ति-विपाकार्थम्, अस्य प्रेम-परिवाह-रूपोक्त्या लोकम् शोधयितुम् च ॥ ३ ॥
 
@@ -129,7 +128,7 @@ No doubt, the Lord had endowed the Āḻvār with supreme knowledge and yet, it 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से आशा टूटे हुए पुरुष के समान, व्याकुल होकर आक्रोश करने पर भी, श्रीप्रभु का शीतल कटाक्ष और सुमधुर वार्तालाप जब न मिला, तब ' लाभ अपना है तो उसे प्राप्त करने वाले को भी कुछ करना चाहिये' शायद प्रभु ऐसा सोचते होंगे - यह निश्चय कर, श्री - सूरि इस गाथा से निवेदन कर रहे हैं कि - 'भगवन् ! मैं अपना कार्य करू" इस प्रकार सोचना स्वरूपानुरूप है क्या ? अतः आप ही उसे सम्पादन करने की कृपा करें ।
 
@@ -190,5 +189,169 @@ No doubt, the Lord had endowed the Āḻvār with supreme knowledge and yet, it 
 ऎन्नाळ्-ऎष्टु दिनगळो, अन्नाळ् - आ कालवॆल्ला, उनताळ् -निन्न पादगळन्नु, पिडि-हिडिदुकॊण्डे, शॆलक्काणे (नन्न कालवु कळॆयु वन्तॆ कटाक्षिसु.
 
 ता॥ नानु एनु माडबल्लॆनु ? ननगॆ ईग रक्षकरु यारु ? अशक्तनाद नन्नन्नु नीनु एनु माडबेकॆन्दु इद्दीये ? निन्निन्द हॊरतु इन्नु यारिन्दलू नानु यावुदन्नू बेडुवुदिल्ल. घनवाद प्राकारगळिन्द परिवृतवाद श्री कुम्भपुरियल्लि शयन माडिरुववने ! नन्न आत्मवस्तुवु उद्बविसुव कालवु ऎष्टु दिनगळवरॆगू, आ कालदल्लॆल्ला (नित्यवागि) निन्न पादगळन्नु नानु हिडिदुकॊण्डे इरुवन्तॆ कटाक्षिसु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, since AzhwAr did not have his desires fulfilled even after calling out like this, he thinks “Hopefully emperumAn is not thinking that I will conduct my activities on my own” and says to emperumAn “you should mercifully fulfil my desires”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I who am an akinchana (empty handed), do not want my desires fulfilled from anyone other than you; you who made me like this, should see that I serve at your divine feet forever”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAn – I (who have no control over my doership)
+
+(to protect myself)  
+en – what activity  
+seygEn – shall do;
+
+(others, among the chEthanas (sentient entities) who don’t even know their own actions)  
+kaLaikaN – protector  
+yAr – who?  
+ennai – me (who am incapable)  
+en seyginRAy – what are you planning to do? (are you planning to engage me in difficult upAyams (means)? or are you considering to accept responsibility for me?)  
+unnAl allAl – other than you (who are protector of all, apt and capable)  
+yAvarAlum – anyone else (who is not a protector, inapt and incapable)  
+onRu – anything  
+kuRaiyum – desire
+
+(to have fulfilled)  
+vENdEn – I will not pray;  
+kan – firmness  
+Ar – abundant  
+madhiL – fort  
+sUzh – surrounded  
+kudandhai – in thirukkudandhai  
+kidandhAy – Oh one who is mercifully resting!  
+adiyEn – I who am your servitor  
+aru – AthmA  
+vAzh – uplifting  
+nAL – time  
+sel – happening  
+nAL – day  
+e – how many  
+nAL – days  
+annAL – those days  
+una – your  
+thAL – divine feet  
+pidiththE – holding on  
+sela – to be  
+kAN – kindly see to it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What activity shall I do \[to protect myself\]! Who \[else\] is the protector! what are you planning to do to me? I won’t pray to anyone else other than you to fulfil any of my desires. Oh one who is mercifully resting in thirukkudandhai which is surrounded by abundantly firm fort! You kindly see to it that I who am your servitor hold on to your divine feet until the time I am uplifted, for as many days as it may take. aru indicates AthmA which is atomic in nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+\[In SrIvachana bhUshaNa dhivya SAsthram sUthram 46, “*en nAn seygEn*” is quoted. In the previous sUthrams it is explained that one may surrender to [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) due to agyAnam (not having knowledge to practice other means), adhika gyAnam (being greatly knowledgeable about the nature of self being totally dependent on emperumAn) and bhakthi pAravaSyam (overwhelming devotion). This sUthram explains that AzhwAr exhibits all these three qualities while surrendering to emperumAn. Let us see how this is explained by piLLai lOkAchAryar and maNavALa mAmunigaL.
+
+- First, AzhwAr says “what can I do?” to indicate that he has no knowledge to practice other means and hence he is surrendering to emperumAn.
+- emperumAn asks “But I have bestowed you unblemished knowledge, so why don’t you use that and practice any of the means such as karma yOgam, gyAna yOgam, bhakthi yOgam etc?”. For that, AzhwAr says, “As you have bestowed me with unblemished knowledge, I realise that I am fully dependent on you and so I cannot practice any other means which are contrary to the total dependence; so, what can I do?”.
+- Finally, he says “Had you just bestowed knowledge, even if it is contrary to the nature of the self, I could have practiced other means \[to attain you\]. But you have bestowed devotion which is a matured state of knowledge. So, every time I think about you I become overwhelmed with devotional emotions; so, what can I do?”
+
+So, in this “*en nAn seygEn*” itself, all these three moods are manifested by AzhwAr in showing his helpless situation\]
+
+- *en nAn seygEn yArE kaLaikaN ennai en seyginRAy* – Have you left it to me to take care of myself? Are you leaving to others to protect me? Or are you planning to protect me yourself?
+- *en nAn seygEn* – AzhwAr is not asking “what can I do?”, \[he is thinking\] there is no match between me and the actions that are to be done by me.
+- *yArE kaLaikaN* – Can a drowning person rescue another drowning person? How can those who are not even qualified for sharing of mutual experience as said in SrI bhagavath gIthA 10.9 “*bOdhayantha parasparam*” do anything?
+- *ennai en seyginRAy* – As said in periya thiruvandhAdhi 6 “*neRi kAtti nIkkudhiyO nin pAl karumA muRi mEni kAttudhiyO*” (Would you lead me to other upAyams and shun me, or would you show your beautiful form resembling dark leaf and uplift me?), what are you thinking to do?
+- *en nAn seygEn yArE kaLaikaN ennai en seyginRAy* -Don’t you know me? Don’t you know others? Don’t you know yourself? Looks like you are thinking of me to be an independent person who is capable of accomplishing his own goals!
+- *yArE kaLaikaN* – How can those who are not up to my level \[in attaining your mercy, or in knowledge/devotion\], protect me?
+- *ennai en seyginRAy* – Are you planning to fulfil my desires? Or, are you going to shun me by telling me “engage in some sAdhanam (means) and attain me” as naLa led dhamayanthi \[to her parents’ place\].
+- *en nAn seygEn* – AzhwAr is withdrawing from his own protection.
+- *yArE kaLaikaN* – AzhwAr is withdrawing from accepting others’ protection.
+- *ennai en seyginRAy* – Are you planning to tell me as in SrI bhagavath gIthA 9.34 “*mAdhyAji mAm namaskuru*” (worship me, bow down to me) \[i.e., engage me in bhakthi yOgam\]? Or are you planning to tell me as in SrI bhagavath gIthA 18.66 “*mA sucha:*” (do not worry) \[krishNa telling “I will be your means”\]?
+- *unnAl allAl yAvarAlum onRum kuRai vENdEn* – If you told me “*mAm namaskuru*“, my grief will not disappear. Even to attain you, I would only do that through you; I would not want to attain you by me (my own efforts) or through others. Some explain this “*unnAl allAl*” in context of upEyam (goal) and say this as “Except for attaining you, I have no other desire”.
+- *yAvarAlum* – Instead of saying “*yAvaiyAlum*” (by any means), AzhwAr is saying “*yAvarAlum*” (by any one) due to the fact that upAyam is associated with a chEthana (sentient) \[only a conscious person can be the trigger for any means and the means are simply processes which on their own have no standing\].
+- *onRum kuRai vENdEn* – Though other processes can \[eventually\] lead to fulfilment of one’s desires, since pursuing them is like having the deity of death decorating our finger with a ring, it is contrary to our nature, so I will not accept that. \[AzhwAr is \] Just like sIthAp pirAtti who did not reach SrI rAma riding on hanuman who was ready to cross the ocean and take her to SrI rAma \[attaining the goal through others\] or by cursing \[rAvaNa to be destroyed, that is by her own efforts/abilities\]. That is, destroying the true nature of both \[bhagavAn and AthmA, by doing what is contrary to their nature\]. I do not want anyone to remove any of me worries.
+- *kannAr madhiL sUzh kudandhaik kidandhAy* – The manner which AzhwAr’s means (emperumAn) is securely present. \[AzhwAr is happy about emperumAn being protected in the fort\] It is the responsibility of those who remain with emperumAn as the upAyam and upEyam, to protect him due to overwhelming care towards him. As said by periyAzhwAr in thiruppallANdu 1 “*sevvadi sevvi thirukkAppu*” (let his divine reddish feet be protected\].
+- *kannAr madhiL* – The fort which has abundance of activities, copper and firmness \[kan has these three meanings\].
+- *adiyEn aru* – This AthmA which exists exclusively for you without even a tinge of self-interest.
+- *vAzh nAL sen nAL en nAL* – The day in which I will be uplifted.
+- *an nAL* – Until that day.
+- *una thAL pidiththE selak kANE* – You should mercifully see that I am constantly beholding your divine feet. You should mercifully ensure that I don’t even leave them for a fraction of a second. AzhwAr is saying – you did not come and fulfil my desire when I said “I don’t want anything from anyone”; I may get that experience some day; but until then you mercifully ensure that my faith does not diminish as said in “*unnAl allAl yAvarAlum onRum kuRai vENdEn*“. If he lets go of the divine feet, then his faith will diminish. One who lived by holding on to his divine feet, will not let them go now \[also, explained as, from the beginning, AzhwAr was holding on to his divine feet and will not let go of them now\]. With this faith, AzhwAr is a parama bhakthi yukthar (fully situated in ultimate devotion), and so what is the reason for \[emperumAn‘s\] delay? emperumAn is keeping him here to nurture his bhakthi further and to reform the world with his love-filled words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr says “I who am an akinchana (empty handed), do not want my desires fulfilled from anyone other than you; you who made me like this, should see that I serve at your divine feet forever”.
+
+*en nAn seygEn yArE kaLaigaN ennai en seyginRAy*  
+*unnAl allAl yAvarAlum onRum kuRai vENdEn*  
+*kannAr madhiL sUzh kudandhaik kidandhAy adiyEn aruvANAL*  
+*sennAL ennAL annAL una thAL pidiththE selakkANE*
+
+What activity shall I do \[to protect myself\]! Who \[else\] is the protector! What are you planning to do to me? I won’t pray to anyone else other than you to fulfil any of my desires. Oh one who is mercifully resting in thirukkudandhai which is surrounded by abundantly firm fort! You kindly see to it that I who am your servitor hold on to your divine feet until the time I am uplifted, for as many days as it may take. aru indicates AthmA which is atomic in nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। कैम्मुदल् इल्लाद नाऩ् उऩ्ऩैत् तविर वेऱॊरुवरालुम् रक्षिक्कप्पड वेण्डाम्। इप्पडियाक्किऩ नीये ऎप्पॊऴुदुम् ऎऩ्ऩै उऩ् तिरुवडिगळिले अडिमै कॊळ्ळाप् पार् ऎऩ्गिऱार्।
+
+*ऎऩ् नाऩ् सॆय्गेऩ् यारे कळैगण् ऎऩ्ऩै ऎऩ् सॆय्गिऩ्ऱाय्*  
+*उऩ्ऩाल् अल्लाल् यावरालुम् ऒऩ्ऱुम् कुऱै वेण्डेऩ्*  
+*कऩ्ऩार् मदिळ् सूऴ् कुडन्दैक् किडन्दाय् अडियेऩ् अरुवाणाळ्*  
+*सॆऩ्ऩाळ् ऎन्नाळ् अन्नाळ् उऩ ताळ् पिडित्ते सॆलक्काणे*
+
+नाऩ् ऎऩ्ऩैक् कात्तुक्कॊळ्ळ ऎऩ्ऩ सॆयलैच् चॆय्वेऩ्? ऎऩक्कु रक्षगर् यार्? ऎऩ्ऩै ऎऩ्ऩ सॆय्वदाग इरुक्किऱार्? उऩ्ऩैत् तविर वेऱु यारालुम् ऒरु कुऱैयुम् पोक्कप्पड वेण्डियवऩाग नाऩ् इल्लै। मिगवुम् तिण्णिय मदिळ् सूऴ्न्द तिरुक्कुडन्दैयिले सयऩित्तिरुप्पवऩे! अडियेऩुडैय आत्मा उज्जीविक्कुम् कालम् इरुक्कुम् नाळ् ऎत्तऩै नाळो अन्द नाळॆल्लाम् उऩ् तिरुवडिगळै पिडित्तुक्कॊण्डे नडक्कुम्बडि पार्त्तरुळवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 3:**  
+आळ्वाररु हेळुत्तारॆ, “नानु ऒब्ब अकिंचन ,(कै खालि इरुववनु), नन्न आसॆगळन्नु निन्नन्नु बिट्टु बेरॆ यारिंदलू पूर्ति माडिसलु इष्टविल्लदिरुववनु. नन्नन्नु ई रीतियागि माडिद नीने, नानु निन्न दिव्य पाद कमलगळल्लि सेवॆ सल्लिसुव हागॆ माडबेकु.”  
+**ऎन् नान् शॆय्‍हेन् यारे कळैकण् ऎन्नै ऎन्‍शॆय्‍हिन्‍ऱाय्,  
+उन्नालल्लाल् यावरालुम् ऒन्‍ऱुम् कुऱै वेण्डेन्,  
+कन्नार् मदिळ् शूऴ् कुडन्दै क्किडन्दाय् अडियेन् अरुवाणाळ्,  
+शॆन्नाळ् ऎन्नाळ् अन्नाळ् उनताळ् पिडित्ते शॆल क्काणे॥**  
+  
+नानु नन्नन्नु रक्षिसिकॊळ्ळलु एनेनु माडबेकु? बेरॆ यारु ननगॆ रक्षकनु? नन्न जॊतॆगॆ एनु माडबेकॆंदु योचिसिरुवॆ? नानु नन्न आसॆगळन्नु पूरैसलु निन्नन्नु बिट्टु बेरॆ यारन्नू बेडुवुदिल्ल. भद्रवाद कोटॆगळन्नु हॊंदिरुव तिरुक्कुडंदैयल्लि करुणॆयिंद निद्रिसुत्तिरुव ऎंपॆरुमानरे! नीवु दयविट्टु निम्मिंद नानु मेलॆत्तल्पडुववरॆगॆ निम्म दिव्य पादगळन्ने नानु भद्रवागि हिडियुवंतॆ , निन्न सेवकनागिये इरुवंतॆ नन्नन्नु नोडिकॊळ्ळि. ऎष्टु दिनवादरू सरि ऎंदु आळ्वाररु कळकळियिंद प्रार्थिसुत्तारॆ.  
+(‘अरु’ अथवा अणु ऎंदरॆ आत्म ऎंदु अर्थ माडिकॊळ्ळबेकु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**  “अकिंचनुडिनि (खाळी चेतुलुन्न) अयिन नेनु, नी द्वारा तप्पा मरॆवरि नुंडि ना कोरिकलु नॆरवेरकूडदनुकुंटुन्नानु; नन्नु इला मलचिन नीवु, नेनु ऎप्पटिकी नी दिव्य पादालकु सेव चेसेला चेयालि ” अनि आळ्वारु अंटुन्नारु.
+
+ऎन्‌ नान् शॆय्गेन्‌ यारे कळै कण्‌, ऎन्नैऎन्‌ शॆय्गिन्ऱाय्  
+उन्नाल्‌ अल्लाल्‌ यावरालुं ऒन्ऱुं कुऱै वेंडेन्  
+कन्नार्‌ मदिळ्‌ शूळ्‌ कुडंदै क्किडंदाय्‌ अडियेन्‌ अरुवाणाळ्  
+शॆन्नाळ्‌ ऎन्नाळ्‌ अन्नाळ्‌ उन ताल् पिडित्ते शॆलक्काणे
+
+नन्नु नेनु रक्षिंचुकोवडानिकि नेनेमि चेयालि! इंकॆवरु नाकु रक्षकुडु? नीवु नन्नु एमि चेयालनुकुंटुन्नावु? ना कोरिकलु नॆरवेर्चमनि निन्नु तप्पा मरॆवरिनी प्रार्थिंचनु. दृढमैन कोटतो चुट्टुमुट्टि उन्न तिरुक्कुडंदैलो दयतो विश्रमिस्तुन्न ओ भगवानुडा! ऎन्नि रोजुलैना सरे, नेनु विमुक्तुडिनि अय्ये समयं वरकु, मी दासुडनैन नेनु नी दिव्य पादालनु पट्टुकॊनि उंडेला चूडुमु. ‘अरु’ अनगा अणु स्वरूपमुलो उन्न आत्मनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

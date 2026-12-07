@@ -1,7 +1,6 @@
 +++
 title = "०३ ऒरुवरिरुवरोर्मूवरॆननिन्रु उरुमकरन्दुउळ्ळुन्दोरुन्तित्तिप्पान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२० - ०३</summary>
 
 ऒरुवरिरुवरोर्मूवरॆननिन्रु  
@@ -14,7 +13,7 @@ title = "०३ ऒरुवरिरुवरोर्मूवरॆननि�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 द्वाव् अद्वितीयास् त्रयो वेति स्थितः, प्रति-चिन्तनं [[मधुरोभवति|मधुरीभवति]] । लक्ष्म्य्-अधिष्ठित-वक्षास् तिरुक्कडित्ताने, आदरेण नित्यं वसन् माय्य्-उपकारकः ॥ ३ ॥
 </details>
@@ -32,7 +31,7 @@ Whenever I think of him he is sweet.
 “नन्न स्वामियु माडिरुव उपकारम इदॊन्देना? अवनु मॊदलु ऒब्बने आगिद्दवनु. नन्तर तानेइब्बराद मुन्दॆ मूवरूआद. रावणनॊडनॆ युद्धमाडुवाग बाणगळ मळॆगरॆद वनु, अवनिगॆ ऎल्लॆल्लू तानेतानागि रामनागि काणिसिदनन्तॆ. अदक्कू मेलॆ तन्न वक्षस्थलदल्ले लक्ष्मीदेवियन्नुळ्ळवनु. इन्थास्वामियु तिरुक्कडित्तानं दिव्यदेशवन्नु इष्टपट्टु अल्लिबन्दु नॆलॆसिरु ववनु, अद्भुतवाद उपकारकनु नानु नॆनॆसिदागलॆल्ला नन्नमनस्सिनल्लि सिहियागियू हितवागि यू तोरुववनु”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एको ऽथ वा द्वौ त्रय इत्य् उदित्वा
 गूढो ऽथ सो ऽनुस्मृति-नित्य-भोग्यः ।
@@ -81,13 +80,13 @@ And is indeed very sweet to contemplate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 श्रिया सह तिरुक्कडित्ताने नित्य-वासं कुर्वन्न् आश्चर्यभूत उपकारकः प्रत्य्-अनुसन्धानं भोग्यो भवतीत्य् आह । शरवर्षप्रकारः कीदृशः इति चेद् एवम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[एकोन्दावव्दितीयास्त्रयो वेति|एको द्वावद्वितीयास् त्रयो वेति]] स्थितो रूपेण सूक्ष्मः — एकः प्रतिभासेत, द्वौ प्रतिभासेत, प्रतिभासेत[^6_3_1], [[पश्चादिन्द्रियार्थसंयोगो|पश्चाद् इन्द्रियार्थ-संयोगो]] यथा [[न स्यात्तथा|न स्यात् तथा]] वेगेनागत्य । [[एको द्वावद्वितीयास्त्रयो वेति|एको द्वावद्वितीयास् त्रयो वेति]] स्थितो रूपेण सूक्ष्मः — गर्वं प्राप्य तदा भ्रान्तानां राक्षसानां शरीर-नाशाय [[शरवर्ष कृदेकः|शर-वर्ष-कृद् एकः]] — तिरुक्कडित्ताने मम चित्ते च सहैव [[व्यापृत्यान्तः प्रतिष्ठित|व्यापृत्यान्तः-प्रतिष्ठित]] उपकारकः पश्यतेति [[पूर्वगाथया|पूर्व-गाथया]] सहान्वयः । [[लक्ष्म्यधिष्ठितवक्षाः|लक्ष्म्य्-अधिष्ठित-वक्षाः]] — "न कश्चिद् नापराध्यति" (रा॰ यु॰ ११६.४४) इति [[P260]] वदन्त्या श्रिया सह किलागतः । लक्ष्म्य्-अधिष्ठित-वक्षास् [[तिरुक्कडित्तान|तिरुक्कडित्ताने]] आदरेण नित्यं वसन् माय्य्-उपकारकः - प्रति-चिन्तनं मधुरीभवति - श्रीमहालक्ष्म्या नित्य-वास-स्थान-भूत-वक्षस्कः, तिरुक्कडित्ताने आदरेण नित्य-वासं कुर्वाणो मय्य् आश्चर्यं यथा स्यात् तथा प्रावण्यवान्, प्रत्य्-अनुसन्धानं नूतनः सन् भोग्यो भवति ॥ ३ ॥
 
@@ -96,7 +95,7 @@ And is indeed very sweet to contemplate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीजी के साथ तिरुक्कडित्तान क्षेत्र में नित्य निवास करते हुए आश्चर्य चेष्टायुक्त महोपकारक सर्वेश्वर, मेरे प्रत्येक अनुसन्धान में परम भोग्य बन रहे हैं; यह विषय प्रस्तुत गाथा से वर्णन कर रहे हैं ।
 
@@ -152,5 +151,77 @@ And is indeed very sweet to contemplate.
 \(i\) This song does not stand by itself, being but a follow-up of the preceding song. The warrior, referred to, is Śrī Rāma. When Rāvaṇa unleashed his special Reserve forces (Mūlabala [Mūlabalam]), after the valiant Rākṣasas had vanished, one by one, into the jaws of death, the manner in which this extra-ordinary situation, which struck unspeakable terror in the minds of the Devas, was handled by Śrī Rāma, is alluded to here. The battle was as spectacular as it was terrific and Vālmīki was simply thrilled by the uncanny and superhuman effort, displayed by Sri Rama. In śloka 22 of chapter 94 of Yuddha Kāṇḍa, it has been said that Rāma was hardly visible and yet, one could see the enormous extent of destruction wrought by Him. This only reveals the marvellous agility with which He went gyrating around, routing the enemy forces. A little further down, in śloka 27, it has been stated that thousands of Rāmas were seen in action. Again, in the latter half of the same śloka, it has been stated that Rāma alone and none else could be seen on the battlefield. It was indeed a wonderful wonder of wonders the way the Lord encountered the enemies who were not only powerful but also very elusive.
 
 \(ii\) The Lord exhibits even greater love towards the Āḻvār than that bestowed on the Divine Consort, borne on His very chest, the simple reason that he is Her ward. Again, the Lord loves Tirukkaṭittāṉam, only because it is adored by the Āḻvār. This has already been set out, at length, in the notes below the second song. Yet, it is mentioned here, only to reveal the Āḻvār’s immense jubilation, as he meditates on this aspect.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “emperumAn who descended to thirukkadiththAnam along with pirAtti, and resides their fittingly well, is greatly attached to me and is very sweet everytime I think about him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(due to having the wealth of valour to destroy the core strength (of rAvaNa’s army))  
+oruvar – (first) as one  
+iruvar – (subsequently) as two  
+mUvar ena – (further) to be said as three  
+ninRu – standing  
+Or – distinguished  
+uruvu – form  
+karandhu – being beyond sense perception (to not take aim at)
+
+(to say that the one who poured a rain of arrows to destroy the rAkshasas, arrived with the vIraSrI (wealth of valour))  
+thiru – lakshmi  
+amar mArvan – having in his divine chest  
+thirukkadiththAnaththai – thirukkadiththAnam  
+maruvi – fitting well  
+uRaiginRa – one who resides eternally  
+mAyap pirAn – being amazing benefactor  
+uLLum thORum – everytime he is thought about  
+thiththippAn – he feels sweet
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn (SrI rAma) stood with one, two and subsequently three distinguished forms and remained beyond sense perception, having lakshmi in his divine chest, resides eternally in thirukkadiththAnam, fitting well there. Everytime such amazing benefactor is thought of, it feels sweet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oruvar …* – When asked “how did SrI rAma shoot his arrows?” AzhwAr says “this is how he did it”.
+- *oruvar iruvar Or mUvar ena ninRu uruvu karandhu* – He first appeared as one, and then as two and then as three and then moved so swiftly to be beyond sense perception. This is to be recited along with the previous pAsuram as in “*oruvar iruvar Or mUvar ena ninRu uruvu karandhu – serukkaduththanRu thigaiththa arakkarai urukkeda vALi pozhindha oruvan avan – thirukkadiththAnamum ennudaich chindhaiyum orukkaduththu uLLE uRaiyum pirAn kaNdIr*“.
+- *thiru amar mArvan* – He came along with pirAtti who says as in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed).
+- *thiru amar mArvan thirukkadiththAnaththai maruvi uRaiginRa mAyap pirAn uLLum thORum thiththippAn* – Whenever I think of emperumAn who is having the divine chest where periya pirAtti eternally resides, who fittingly resides in thirukkadiththAnam and who shows amazing love towards me, he feels sweet as a new person every time.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ मानेय् नोक्कुनल्लीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२१ - ०१</summary>
 
 माऩेय् नोक्कुनल्लीर्। वैगलुंविऩै येऩ्मॆलिय,  
@@ -14,7 +13,7 @@ title = "०१ मानेय् नोक्कुनल्लीर्\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > मृग-सदृश-नयनाः समीचीनाः सर्वदा पापिष्ठाया ममावसादार्थम्,  
 > व्योम-व्याप्त-सुन्दर-क्रमुकैर् मधु-मल्लिकाभिर् वासितैः ।  
@@ -38,7 +37,7 @@ When will the day come when this slave of the god can join him?”
 जिङ्कॆयन्तॆ नोटवुळ्ळ ऒळ्ळॆयवरे \(हॆङ्गळे\), ऎल्ल कालदल्लू तुम्बि, गगनवन्नॆल्ला तुम्बि हरडिरुव, सॊगसाद अडकॆय मरगळिन्दलू परिमळिसुव मधुमल्लिगॆ बळ्ळिगळ जेनु तुम्बिद उपवनगळिन्द सुत्तुवरिदिरुव तिरुवल्लुवाळ् नल्लि नॆलसिरुव सर्वेश्वरन तिरुवडिगळन्नु दासनु सेरुवुदु अदॆन्दिगो काणॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एणाक्ष्यो ! ऽहं सतत-दुरिता सद्-गुणा ! मे ऽवसत्त्वं
 [[प्राध्वाकाशमुक-अधुन|??]]-मल्लिकामोद-रम्ये ।
@@ -94,13 +93,13 @@ And throws forward its fragrance fine, making this sinner thin down?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 सखीः प्रति, तिरुवल्लवा-दिव्य-देशे स्थितस्य सर्वेश्वरस्य चरणयोः समीपं कदा प्राप्नुयाम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 मृग-सदृश-नयनाः समीचीनाः - "अहं तिरुवल्लवालि गत्वा यथा प्रविशेयं तथा युष्मन्-नयनेन शीतलम् अवलोक्य प्रसादं कुरुतेत्य् आहे" ति कुरुकाधिनाथो ऽवदत् । मृग-सदृश-नयनाः समीचीनाः - मृगेण तुल्ये नयने यासां तथाविधा मद्विषये समीचीनाः । "विश्लेषावसादेन दुःखं प्राप्य, उद्यान-सौन्दर्येण [[विद्वा|विद्धा]] च अस्मद्-हित-वचनेन शिथिला चेयम् अस्मन्-निषेध-वचनं श्रवणं प्राप्नोति चेत्, [[मुझे दिति|मुह्येद् इति]] निषेध-कार्यं यथा प्रकाशेत तथा [[कातरेक्षणास्तिष्ठन्तीः|कातरेक्षणास् तिष्ठन्तीः]] "मृग-सदृश-नयनाः समीचीनाः" इत्य् आह । अस्याः[^9_1_star] "अनसूयवे" (गी॰ ९.१) इत्य् एतावद् एवापेक्षितम् । "इदं तु ते गुह्यतमं प्रवक्ष्यामि" (गी॰ ९.१) - निधितया स्थापितं सर्वं वक्ष्यामि शृणु । अनसूयवे = तस्मिन्[^9_1_2] न्यूनता-रहिते सति, अयं कथं[^9_1_3] तिष्ठेत् ? । सर्वदा पापिष्ठाया ममावसादार्थम् - एकदा ऽवसादं प्राप्तानां पुनर् धृतिं प्राप्नुवतां किल विश्लेष-क्षमता । सर्वदा - अवसादार्थम् - काले व्यतीते व्यतीते ऽनुरागस्य ह्रासः खलु विषयान्तरेष्व् आदरवतां भवेत्; मननं कृतम्, भावनारूपं, पश्चाद्-दर्शनं सत् प्रत्यक्ष-समानाकारं भवेत्, तद्-अनन्तरं शरीर-वियोगं प्रतीक्षमाणानां किलायम् प्रकारः[^9_1_1_2] । तस्य (छां॰ ६.१४)[^9_1_2_2] = मे; "अथ सम्पत्स्ये" (छां॰ ६.१४) (छां॰ ६.१४)[^9_1_2_2] इत्य् उपर्युत्तमेनान्वयः आवश्यकः । "तावद् एव चिरम्" = मम तावान् एव ननु विलम्बः, यावन् न विमोक्ष्ये "अथ सम्पत्स्ये" - अनन्तरं सम्पन्नो भवेयम् । सा च - "परं ज्योतिर् उपसम्पद्य" (छां॰ ८.१२) किल । एवं शरीर-विमोक्ष-प्रतीक्षाणां प्रकारः खल्व् अयम् । सर्वदा पापिष्ठाया ममावसादार्थम् - स्व-विश्लेष-निदानं महापापं कृतवत्य् अहम्, प्रतिदिनं व्यसन-परम्परया यथावसन्ना स्यां तथा । एकदिनावसादम् असहमान-प्रकृतिर् इयम् किल बहुकालम् अवसीदति । मारुतिना गत्वा दर्शनानन्तरं स्वामिन्या अनुभूतं सर्वम् अनुभवतीयम् । एकरात्रौ व्यसन-सहनाशक्तः खलु मारुतिः । "इमामसितकेशान्ताम्" (रा॰ सं॰ १६.२८) = श्यामल-वर्ण-सुगन्धि-केशस्य अप्य् अभिलाष-योग्या केशवती किल । "शतपत्रनिभेक्षणाम्" (रा॰ सं॰ १६.२८) = 'कमलपत्राक्षः' इत्य् उक्ताभ्यां नेत्राभ्यां सदा दर्शनीया असित-नेत्रा किल । [[सुखाहम्|सुखार्हाम्]] = तस्यां के स्थातुं योग्याम् । "दुःखितां दृष्ट्वा" = [[एतत्स्थित्यनहीं|एतत्स्थित्यनर्हाम्]] दृष्ट्वा । "ममापि व्यथितं मनः" = शोक-हर्षाभ्याम् अविकृतं मम मनश् चायासयति । एवम् एव किल इयम् अपि वर्तते । पापिष्ठाया मम - दिने व्यतीते व्यतीते - आशाविरति-निदानं पापम् अकरवम् । अवसादार्थम् - जल-पदार्थवत्[^9_1_1_5] नश्यति । व्योम-व्याप्तेत्य्-आदि - अत्रावसादे [[पुन- जति|पुनर् जायते]] तत्र पूर्तिर् भवति । तत्र ग्राम उद्यानस्य नीरम् अत्र अवसाद इव भोः । व्योम-व्याप्तम् - आकाशं कवली-कुर्वन् इव तिष्ठति । अस्या वास-स्थलम् अपि वृक्षा परिम्लानाः, तस्य वास-स्थलम् अकाल-फलिनो वृक्षाः । सुन्दर-क्रमुकैः - दर्शनीयता । "गुच्छ-व्याप्त-[[परिप- कूफलाणि|परिपक्व-फलानि]] अपरिपक्व-फलानि परिपक्व-वृन्तानि च यत्र शिरसि पूर्णानि तादृश-बाल-क्रमुकैः" (पेरियति॰ मो॰ ६.६.८) इति-वद् भवति । सुन्दर-क्रमुकैः - सौन्दर्यम् औदार्यम् । लतानुसरणानपेक्षं, स्वयं लतानां शरीरं दत्त्वा स्थितानाम् औदार्यम्, तथा सत्यम् एव ददत औदार्यं किल इदम् । मधु-मल्लिकाभिर् वासितैः - अफलत्वं विना, पुष्प-गुच्छैः सहाश्लेष-करणात् । तद्-विस्तारः सर्वो ऽपि पुष्प-मयो भवति । मधुमतीनां मल्लिकानां परिमले ऽस्याः वास-स्थाने आगत्य
 
@@ -126,7 +125,7 @@ And throws forward its fragrance fine, making this sinner thin down?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में श्रीशठकोपनायिका, अपनी सखियों के प्रति 'हे सखि ! मैं, श्रीवल्लभ- दिव्यदेश में विराजमान सर्वेश्वर के चरणारविन्दों में कब पहुँचूँगी ?" यह मनोरथ व्यक्त कर रही हैं ।
 
@@ -191,5 +190,98 @@ And throws forward its fragrance fine, making this sinner thin down?
 प्र मानेनोक्कु - हुल्लेमृगद कण्णिनन्तॆ कण्णुळ्ळ, नल्लीर् ऒळ्ळेवराद सखिगळे !, एनैर्य- पापिष्ठॆयाद नानु, वैक लुम्-यावागलू, मॆलिय-कृशवागुवन्तॆ, र्वा-आकाशवॆल्ला, आर्- तुम्बुवन्तॆ, वण्-उदारवाद, कमुकु-अडिकॆमरगळू, मदु- मधुसूयाद, मल्लिकै मल्लिगॆयु, कमम्- परिमळभरितवागियू (इरुव), तेनार् - मधुपानमत्त मधुपावृतवाद, शोलैकळ् - वृक्षषण्णगळिन्द, शू-परिवृतवाद, तिरुवल्लवागि-तिरुवल्लवा ऎम्ब क्षेत्रदल्लि, उयुम्-नित्यवासमाडुव, कोनारै-सर्वॆश्वरनाद स्वामियन्नु, अडिये-दास्यवुळ्ळ नानु, अडि कूडुवदु-वादगळल्लि आश्रयिसोणवु, ऎन्नुकॊलो-यावागलो ?
 
 ता॥ ऎलै मृगलोचनॆयराद नन्न ऒळ्ळॆय सखियरे ! तिरुवल्ल वा ऎम्ब श्री संवृद्धिपुरवु, उन्नतवाद अडिकॆमरगळिन्दलू, मल्लिगॆ पुष्पगळ परिमळदिन्दलू, मधुश्यनिवृक्षगळिन्दलू भरितवागिदॆ आ क्षेत्रदल्लि नित्यवासमाडुव सर्वॆश्वरन वादगळन्नु पापिनियाद नानु यावाग हॊन्दुवॆनो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, this pirAtti (parAnguSa nAyaki) is grieving and her friends whose eyes resemble that of deer’s ask her “what are you thinking in your divine heart?”; she replies to them “When will I reach the divine feet of emperumAn who is in thiruvallavAzh?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAn – deer’s eyes  
+Ey – matching  
+nOkku – having eyes  
+nalleer – those who are identified as well-wishers for me!  
+vinaiyEn – I who am having sin (which stops me from interacting with him as desired)  
+vaigalum – always  
+meliya – to weaken me  
+vAn – the sky  
+Ar – to cover  
+vaN – generous (to offer its own body as support to the jasmine creeper \[which is growing near it)  
+kamugum – areca tree  
+madhu – with flowing honey (due to being with the areca tree)  
+malligai – jasmine \[creeper\]  
+kamazhum – being fragrant  
+thEn – beetles which extract honey and the fragrant buds  
+Ar – filled with  
+sOlaigaL – gardens  
+sUzh – surrounded  
+thiruvallavAzh – in thiruvallavAzh  
+uRaiyum – eternally residing  
+kOnArai – unconditional lord  
+adiyEn – I who am a servitor (captivated by his supremacy)  
+adi – his divine feet  
+kUduvadhu – reach  
+enRu kolO – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh those who are identified as well-wishers for me and whose eyes match the eyes of deer! When will I, the servitor \[of emperumAn\], who am sinful and am always weakened by emperumAn who is eternally residing in thiruvallavAzh which is surrounded by gardens which have the generous areca trees, fragrant jasmine \[creeper\] with flowing honey and are filled with beetles which extract honey and the fragrant buds, reach his divine feet? “*vinaiyEn meliya*” is recited with “*vaN kamugu*” \[indicating that the rich areca trees weaken her\] and “*thiruvallavAzh uRaiyum*” \[indicating that the emperumAn who resides in thiruvallavAzh weakens her\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAnEy nOkku nalleer* – piLLAn explains this as – parAnguSa nAyaki is requesting her friends to mercifully shower their cool glance to facilitate her reaching thiruvallavAzh.
+- *mAnEy nOkku nalleer* – Oh those who have eyes matching those of a deer’s eyes and are well-wishers for me. Her friends thought “she is suffering due to separation, engaged in the beauty of the gardens and is weakened due to our advice; if she hears our words which stop her from her pursuit, she will become unconscious” and manifested their emotions with their eyes which resemble a deer’s eyes, and so she is calling them “*mAnEy nOkku nalleer*“. For her, all it takes is to be as said in SrI bhagavath gIthA 9.1 “*anasUyavE*” (not having hatred). “*idham thu thE guhya thamam pravakshyAmi*” (I shall explain to you this most secretive knowledge about upAsana (practicing bhakthi yOga)) – I am explaining you this precious wealth \[of knowledge\]. Once there is no shortcoming in arjuna, will there be any limiting factor in krishNa?
+- *vaigalum vinaiyEn meliya* – Only those who can sustain after becoming weakened once on separation, can tolerate separation \[she is always weakened\].
+- *vaigalum meliya* – For those who are interested in worldly pleasures, as time goes by, they lose interest in their object of interest; but this \[AzhwAr’s love towards bhagavAn\] is first meditated upon, followed by deep contemplation, and then vision, and then vision which matches physical experience and finally wait for the shedding of the body \[for the soul to reach bhagavAn permanently\]. \[chAndhOgya upanishath SlOkam is highlighted here\] *thasya* (*mE*) – for (that person who is) me; this (*thasya*) should be read along with “*atha sampathsyE”*; *thAvadhEva chiram* – the delay \[to reach bhagavAn\] is only until that time \[when he sheds his body\]; *yAvanna mOkshE athasampathsyE* – subsequently I will become perfect (in liberated state). That is, as said in chAndhOgya upanishath “… *paramjyOthi: upasampathya …*” (he reaches paramAthmA and realises his true nature). This is the nature of those who are waiting to shed their bodies.
+- *vaigalum vinaiyEn meliya* – I who am greatly sinful to be separated from emperumAn, am very weak due to the suffering in separation constantly. She is so tender that she cannot even bear the weakening one day! Now she is suffering for many days. She is going through the same suffering as sIthAp pirAtti went through after thiruvadi (hanuman) met her and left \[to inform SrI rAma\]. thiruvadi could not bear witnessing her suffering for one night. SrI rAmAyaNam sundhara kANdam 16.28 chapter – *imAmasithakESAnthAm* – She has got beautiful hair which can be desired even by those who have hair as said in thirunedunthANdagam 21 “*mai vaiNNa naRungunji*” (dark and fragrant hair); *Sathapathra nibhEkshaNam* – one who is having dark eyes which deserve to be constantly seen by SrI rAma who is explained as “*kamalapathrAksha:*” (one who has lotus-petal like eyes); *sukArhAm* – deserves to rest on the comfortable lap of emperumAn; *dhu:khithAm dhrushtvA* – having seen her in an undeserving state; *mamApi vyathithammana:* – even my heart which is undisturbed by sorrow/joy became grieved. parAnguSa nAyaki is also in the same state.
+- *vinaiyEn* – I have committed such a sin that even after many days passing  by, my desire \[for emperumAn\] is not reducing.
+- *meliya* – Melting like ice.
+- *vAnAr* … – As she was becoming weakened the other side grew proportionately. It appears that her weakening is the water (that nourishes) the garden there.
+- *vAnAr* … – The areca trees are such that they cover the sky. Her abode is as said in SrI rAmAyaNam ayOdhyA kANdam 59.4 “*apivrukshA: parivlAnA:*” (the trees withered), and his abode is as said in SrI rAmAyaNam yudhdha kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even during non-season).
+- *vaN kamugum* – attractive. As said in periya thirumozhi 6.9.8 “*kulaiyArndha pazhukkAyum pasungAyum pALaimuththum thalaiyArndha iLangamugu*” (The areca trees with well ripened fruits, fruits which will ripe soon etc).
+- *vaN kamugu* – Instead of the creeper having to reach out to the tree, the tree itself is leaning towards the creeper to facilitate spreading on it – such generosity. This is true generosity; also explained as generosity of giving one’s own body.
+- *madhu malligai kamazhum* – Not a barren creeper! Due to embracing the areca tree, it is with vastness and flowers. The fragrance of the jasmine flowers which are having honey, reaches up to her abode and hits her.
+- *thEnAr sOlaigaL sUzh* – Whatever explained previously are places but the town itself is filled with honey. The areca trees were tossed up and down in flood of honey, and suffered as mArkaNdEya rishi was tossed around during the deluge. The lord of thiruvallavAzh who is residing in thiruvallavAzh which is surrounded by the gardens which are flooded with honey. While both emperumAn and I should together enjoy drinking the honey, I am suffering here while he is enjoying there. Alas! Should he not say that he won’t drink the honey as said in SrI rAmAyaNam sundhara kANdam 36.42 “*na chApi madhu sEvathE*” (he is not even drinking honey). The reason for AzhwAr’s singing praises of the gardens even while suffering is due to the enjoyable nature of emperumAn who is residing in the temple and the gardens etc. Just as emperumAn who is the target of meditation, will present himself for those who \[are attached to him yet\] cannot meditate upon him, these \[beautiful aspects of thiruvallavAzh\] too present themselves to parAnguSa nAyaki. This is similar to emperumAn who is the goal, also assumes the state of being the means. emperumAn who is the eternal goal and is residing in paramapadham, assumes a divine form which is desired by his devotees and presenting himself for them, the residents of paramapadham too follow him, descend to these dhivyadhESams and assume immovable \[plants, assembly halls etc\], movable \[vAhanams etc\] and animal \[cow, elephant etc which serve emperumAn in temples\] forms and remain close to him. nithyasUris (eternal residents of paramapadham), mukthAthmAs (liberated souls) and those badhdhAthmAs (bound souls) who have the devotion towards emperumAn – all of these devotees are greatly attached to ugandharuLina nilangaL (dhivyadhESams); in SrI rAmAvathAram lakshmaNa et al (nithyasUris), vAnaras (dhEvas, celestial beings assumed the forms of monkeys etc) and vibhIshaNa et al (mumukshus, those bound souls who were desirous of mOksham) were surrendered to SrI rAma. \[Why would anyone be born as sthAvara (immovable plants)?\] for human and animal forms there is possibility of leaving the dhivyadhESam, but for plants, there is no such scope. When jananAtha brahmarAyar was planning to cut a tree in SrIrangam, embAr heard about that and told him “Oh lord (in a sarcastic way)! Are you trying to destroy bhagavAn’s wealth?”; jananAtha brahmarAyar enquired embAr with curiosity “Is there any place which is not owned by bhagavAn?” and embAr mercifully explained “This place is unlike other places; just as an emperor and empress would maintain their own personal garden by watering the plants etc themselves, this place is personally created by periya perumAL and periya pirAtti”. For those who have true faith in dhivyadhESams everything present there will be enjoyable. This samsAram (material realm) where one could not stand for even a moment, became enjoyable in one sense when it is considered as his wealth. When something is perceivable (through the senses), it is more believable, unlike the belief in pramANam (SAsthram, authentic texts).  For AzhwAr, like mukthAthmAs, bhagavAn’s ownership of everything is perceivable as he is seeing through his own eyes. For a bonafide person, unless it is in pramANam (SAsthram), he will not believe it. \[An incident is cited to explain this\] nallAn, a disciple of bhattar, was devoted to bhattar for a long time. During his last moments, bhattar mercifully arrived at his place and asked him “What are you thinking?”. nallAn replied “I was thinking – when sarvaSakthi (omnipotent emperumAn) favours, he will greatly favour like this”. bhattar asked “Oh! You are away from your native town, your relatives etc. And you are going to reach emperumAn’s divine feet after suffering like this. What is the favour in this?”. nallAn replied “Being in a different place, I would have died as an unknown person. But he brought me over here to SrIrangam, made me take refuge at your divine feet, instigated my love towards him and made me shed my body in this divine abode in your presence \[what more is required?\]”. bhattar asked “Still, how could you think like this when the body which was considered as self is dying?”. nallAn replied “I am thinking this based on pramANam”. For those who have pristine knowledge without any shortcoming, this is how they will think.
+- *thEnAr sOlaigaL sUzh thiruvallavAzh uRaiyum kOnArai* – He is on his own, where he should enjoy with me too.
+- *uRaiyum* – Unlike \[vibhava\] avathArams \[like SrI rAma, krishNa et al\], here \[in archAvathAram\] he is not leaving.
+- *kOnArai adiyEn* – \[Explains this as thirumanthram\] As in the word “nArAyaNa” and in praNavam, it is not possible to explain emperumAn without highlighting self; self cannot be explained without highlighting emperumAn. kOnArai indicates the meaning of nArAyaNa, adiyEn indicates praNavam. praNavam is focussed on jIvAthmA \[where it says jIvAthmA is exclusively existing for bhagavAn, and it is an instruction for the jIvAthmA\] and nArAyaNa is focussed on ISvara (bhagavAn) \[where it says emperumAn is the abode of everything and emperumAn is present in everything\]. “*adikUduvadhu enRu kolO*” reveals the meaning of chathurthi \[hidden “*Aya*” in praNavam\]; “*enRu kolO*” indicates prArthanA \[prayer to emperumAn for accepting our service, which is indicated in *nama:*\].
+- *kOnArai adiyEn* – The lord is courageous \[kOn – leader\]; she is lacking in courage \[adiyEn – weak\].
+- *adiyEn adi kUduvadhu enRu kolO* – Matching the nature \[of the soul\], it \[the pAsuram\] is ending with vibhakthi \[*nArAyaNAya*\]. Whatever state AzhwAr may be in, his nature will not be lost. Whether he is singing as himself, or in the mood of a pirAtti or any other mood beyond that, at all times, his true nature \[of being a servitor, who is attached to emperumAn’s divine feet\] will not change; even if mruth (clay soil) takes the form of a block, pot or a container, it will still remain soil and that is never lost. In his own state, he will say as in thiruvAimozhi 1.1.1 “*adi thozhudhu ezhu*” (worship the divine feet and be uplifted); while instructing others he will say as in thiruvAimozhi 1.2.10 “*thiN kazhal sEr*” (reach the firm divine feet); while sending messages he will say as in thiruvAimozhi 1.4.2 “*thiruvadik kIzh kuRREval*” (serving at the divine feet); while speaking about some one else, he will say as in thiruvAimozhi 2.1.2 “*thAL patta thaNdhuzhAyth thAmam kAmuRRAyE*” (You desired for the thuLasi garland which decorated emperumAn’s divine feet); even while becoming bewildered and engaging in madal he will say as in thiruvAimozhi 5.3.7 “*thalaiyil vaNangavumAngolO*” (can we bow by our head?); while in a mad state of love for him, he will say as in thiruvAimozhi 4.4.8 “*kaNNan kazhalgaL virumbumE*” (will desire krishNa’s divine feet) and as in thiruvAimozhi 4.4.7 “*ERiya piththinOdu ellA ulagum kaNNan padiaippu*” (being maddened she will say everything is krishNa’s creation).
+</details>
 </details>
 </details>

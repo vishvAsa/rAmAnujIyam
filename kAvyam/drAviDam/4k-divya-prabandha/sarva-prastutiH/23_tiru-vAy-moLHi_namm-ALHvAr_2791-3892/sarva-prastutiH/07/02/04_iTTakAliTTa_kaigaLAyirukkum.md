@@ -1,7 +1,6 @@
 +++
 title = "०४ इट्टकालिट्ट कैगळायिरुक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६७ - ०४</summary>
 
 इट्टकालिट्ट कैगळायिरुक्कुम् ऎळुन्दुलाय्मयङ्गुं कैकूप्पुम्  
@@ -17,7 +16,7 @@ title = "०४ इट्टकालिट्ट कैगळायिरुक
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 न्यस्त-पादा न्यस्त-करा तिष्ठति उत्थाय चरित्वा [[मुह्यत्यं- जलि|मुह्यत्य् अञ्जलिं]] बध्नाति कष्टं प्रेमेति [[मुच्छंति|मूर्च्छति]] समुद्र-वर्ण कठिनो ऽसि भोः ! इति वदति । वर्तुलास्यनेमि-दक्षिणकरेति वदत्य् आगच्छेत्य् एवम् उक्त्वा मुह्यति, शिष्ट ! पूर्ण-जल-श्रीरङ्ग-वासिन्न् अस्या विषये किम् अचिन्तयः ॥ ४ ॥
 </details>
@@ -43,7 +42,7 @@ What do you think you are doing to her?”
 इदॊन्दु निन्दास्तुति तायि मत्तॆ रङ्गानाथनन्नु गोगरॆयुत्ताळॆ, “नन्न मगळिगॆ कै गळू, काल्गळू स्वाधीनदल्लिल्ल, ऒन्दु दीपम आरिहोगुव मुन्न प्रकाशिसुवन्तॆ, इवळू धिढीरॆन्दु ऎद्दु अल्लि, इल्लि ओडाडि, मूर्छॆहोगुत्तिद्दाळॆ. स्पल्प हॊत्तिननन्तर ऎद्दु दुःखदिन्द मत्तॆ कै मुगि युत्ताळॆ. ”निन्नल्लि(इट्टिरुव) आसॆयेकॆट्टद्दे ईऎल्लादुःखक्कू कारणवे हॊरतु, अदरिन्द सुखविल्ल.” ऎन्दु हेळुत्ता हेळुत्ता, मत्तॆ, मत्तॆ मूर्छॆ होगुत्तालॆ. इदुवरॆगू, निन्नन्नु “कडलबण्णदवने\!” ऎन्दु निन्न रूपवन्नू, असङ्ख्य कल्याणगुणगळन्नु बण्णिसुत्तिद्दवळु, ईग अदन्नु बिट्टु. “नीनु करुणॆ इल्लदवनु. इदरल्लि सन्देहवेइल्ल.” ऎन्दु हेळुत्तिद्दाळॆ. “आश्रितरन्नु कापाडलु, निन्न सुत्तलू चूपाद हल्लुगळाद सुदर्शनवॆम्ब चक्रवन्नु बलगैय्यल्लि धरिसिरुववने\!” ऎन्नुत्त चक्रधरिसिरुव निन्न सौन्दर्यवन्नु नोडुलु आसॆपट्टु हेळतॊडगि, नन्तर इदन्नु पूर्तियागि वर्णिसलागदे, मध्यॆये निल्लिसिबिडुत्तिद्दाळॆ. ऒम्मॆ “स्पल्प निधानवागि बा” ऎरडु निन्नन्नु करॆयुत्ताळॆ. मत्तॊम्मॆ “नीनु बेग, अदू ऒडनॆये बा”, ऎन्नुत्ताळॆ.” नीनु बारदिरुमदन्नु गमनिसि, मत्तॆ, मत्तॆ मूर्छॆ होगुत्ताळॆ. शिष्टने\! सच्चरित्रने\! इदेना निन्न ऒळ्ळॆयनडतॆ? तम्पाद सिहि नीरुळ्ळ श्रीरङ्गदल्लि मलगिरुववने\! योग्यनन्तॆ निन्नन्नु भाविसिकॊण्डु, तम्पादनीरिन दडदल्लि मलगि रुवॆ. ऎल्लरू ओडाडुत्तिरुव, यामदो समारम्भद चप्परदल्लि कॊलॆमाडलु हॊरटवन हागिदॆ निन्ननडतॆ? इवळ, अन्दरॆ नन्नमगळ विषयदल्लि एनुनिर्धार माडिरुवॆ? इवळु सदा मूर्छॆय ल्ले इरुवन्तॆ ऎणिसुवॆया अथवा इवळन्नु स्वीकरिसुवॆया? ऎन्दु तायि ईग स्पल्प बिरुसिनिन्द ले केळुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आस्ते न्यस्ताङ्घ्रि-हस्तोत्थिति-युगित-गतिर् मुह्यति प्राञ्जलिर् हा !
 कष्टं प्रेमेति मूर्छत्य् उदधि-सम-रुचे ! निर्घृणो ऽसीति वक्ति ।
@@ -97,13 +96,13 @@ Reclining in fertile Tiruvaraṅkam, what is it you do for her contemplate?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 त्वां विना जीवितुम् अशक्ताया अस्या विषये चिकीर्षितं किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 न्यस्त-पादा न्यस्त-करा तिष्ठति - अस्यै त्वं शरीरं मा प्रयच्छ, अस्या अवयवान् अस्या अधीनान् [[कुविदमेवालम्|कुर्वन्न् एव अलम्]], "सखीभिर् न्यस्त-प्रकीर्ण-परतन्त्र-विपाण्डुराङ्गीम्" इति, [[सखीभियंत्र|सखीभिर् यत्र]] न्यस्ता तत्रैव तिष्ठति । स्वाधीनाभावात् सखीभिर् न्यस्त-हस्त-पाद-युक्ता वर्तते । उत्थाय चरित्वा मुह्यति - नश्यन् दीपो यथा ऽभिवृद्धो ज्वलेत्, तथा निर्मूलम् उत्थानं निर्मूलः सञ्चारश् च भवति । स यथा वृद्धि-समनन्तरं नश्येत् तथा मोहं प्राप्नोति । अञ्जलिं बध्नाति -  
 
@@ -113,7 +112,7 @@ Reclining in fertile Tiruvaraṅkam, what is it you do for her contemplate?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे रङ्गनाथ ! आपके बिना, जीवित रहने में असमर्थ इस पुत्री के विषय में आप क्या करना चाहते हैं ? यह माता का प्रश्न इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,156 @@ Reclining in fertile Tiruvaraṅkam, what is it you do for her contemplate?
 \(ii\) The mother’s reference to an Immaculate God is rather ironical. She seems to suggest that, after inflicting all this pain on her daughter, He masquerades as the perfect One, like unto a Brahmin going about chanting Vedas, wearing white sacred thread and twisted Kuśā grass in the fourth finger, the very picture of a perfect Brahmin, after killing several Brahmins.
 
 \(iii\) *Fertile Tiruvaraṅkam*: The mother chides the Lord whether He came down to that cosy place only to sleep away, unmindful of the precarious condition of her daughter and His duty towards her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki’s mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(due to great urge, being fully subdued)  
+itta itta – wherever placed  
+kAl – leg  
+kaiyaL – and hand  
+Ay – having  
+irukkum – remains;
+
+(due to having matured urge, like one who regained composure)  
+ezhundhu – stands up, after regaining consciousness  
+ulAy – walks around;  
+mayangum – subsequently becomes unconscious;
+
+(after regaining composure again, thinking “he may come”)  
+kai kUppum – performs anjali (joined palms);
+
+(as he is not arriving)  
+kAdhal – love  
+kattamE – is difficult to handle  
+enRu – becoming upset  
+mUrchchikkum – loses conscious;  
+kadalvaNNA – oh one who is like immeasurable ocean which secures everything inside it!  
+kadiyai kAN – You are being cruel towards me!  
+ennum – says;
+
+(in protecting devotees)  
+vatta vAy – wholesome  
+nEmi – divine chakra  
+valam kaiyA – oh one who is having in your right hand!  
+ennum – says;
+
+(taking a break, in between)  
+vandhidAy – come here with the divine chakra in your hand  
+enRu enRE – repeatedly requesting  
+mayangum – loses her mind thinking “I lost my nature due to repeatedly calling him, and lost the desire/goal as he did not come”;
+
+(tormenting her in this manner)  
+sittanE – pretending to be a reputed person  
+sezhu nIrth thiruvarangaththAy – oh one who is reclining on the beautiful banks of the river \[kAvEri\]!  
+ivaL thiRaththu – in her case (where she is bewildered in separation)  
+en – what  
+sindhiththAy – are you thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter’s leg and hand remain \[unmoved\] wherever they were placed; after regaining consciousness, she stands up, walks around and subsequently becomes unconscious; she performs anjali; becoming upset saying “love is difficult to handle”, she loses consciousness; she says “Oh one who is like immeasurable ocean which secures everything inside it! You are being cruel towards me!” She says “oh one who is having the wholesome divine chakra in your right hand!”; She is repeatedly requesting him saying “come here with the divine chakra in your hand” and loses her mind thinking “I lost my nature due to repeatedly calling him, and lost the desire/goal as he did not come”; oh one who is reclining on the beautiful banks of the river, pretending to be a reputed person! What are you thinking in her case? Implies, “Are you thinking to only keep her bewildered? Or are you planning enlighten her?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *itta kAl itta kaigaLAy irukkum* – You need not present your form to her, it is sufficient if you can make her limbs obey her command. She will remain where her friends placed her as said in “*sakIbhi: nyastha prakIrNa parathanthra vipANdurAngI*” (One who has pale limbs which were spread by her friends, who is unconscious). As she is unconscious, she would remain the way her friends placed her legs and hands.
+- *ezhundhulAy mayangum* – Like a lamp which will shine brightly before going off, she is having baseless rising and roaming around; just as the lamp will be off as it starts shining brightly, she too fell unconscious.
+- *kai kUppum* – She does not perform anjali (worshipping with joined palms) only while awakening and does remain without worshipping while unconscious, since does not do the worship as a means; but she cannot avoid worshipping when in distress.
+- *kattamE kAdhal enRu …* – If she is performing anjali as a means, she would not say that it is difficult. Since the love is the cause for torment in separation, she is saying it is difficult.
+- *kadal vaNNA kadiyai kAN ennum* – The ocean will contain everything in it, and will ensure that one creature does not trouble another creature; she says “such you (emperumAn) have become cruel”. Alternative explanation – she says “you who have a form without which those who are separated cannot sustain themselves, have now become cruel like a murderer”.
+- *vatta vAy nEmi* – She has crossed the stage of saying “*sangu chakkarangaL*“. Though invisible now, the thought of the chakra causes hatred; wherever touched one can feel its mouth (opening). You are not without the tools to eliminate the hurdles.
+- *vandhidAy enRenRE mayangum* – She is unable to remain if it is said that you will be coming soon. A thirsty person would cry out repeatedly saying “water” until his thirst is quenched;  similarly, parAnguSa nAyaki says “vandhidAy! vandhidAy!”; she does not know anything else.
+- *mayangum* – she will recite it repeatedly having her inclination as the teacher \[who makes her repeat it\].
+- *enRenRE* – Just as the sound of bell metal will keep echoing.
+- *sittanE* – \[condemning his act\] Here SrIman nArAyaNa is said to be the Sishta (reputed). Saying that he has great love towards pirAtti; also explained as one who drives pirAtti crazy on him and torments her; your conduct is very nice \[sarcastic\]. Helpless women will be finished if there were a few reputed persons like you. You are nicely showering your mercy \[sarcastic\]. Your act resembles that of those who do abominable acts such as killing brAhmaNas, but walking around wearing bright yagyOpavIdham (sacred thread), having pavithram (a sacred ornament made out of dharbha grass) and reciting vEdhams.
+- *sezhu nIrth thiruvarangaththAy* – kOyil (SrIrangam) which has invigorating water bodies. Your reclining here is like the presence of a murderer in a water booth \[which is placed during summer time to distribute water\].
+- *ivaL thiRaththu en sindhiththAyE* – The mother thinks that even emperumAn who is sarvagya (omniscient) has to ponder on a remedy for her daughter’s state; this is the clarity of the divine mother of parAnguSa nAyaki. She is praying at his divine feet thinking “emperumAn’s thoughts can only lead to solution”. He is the one who thinks for the favourable ones as said in “*SrEyO dhyAyathi kESava:*” (kESava looks out for the well-being of the favourable ones). Will you just keep thinking like this, and will you not give a firm solution?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. parAnguSa nAyaki’s mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
+
+*itta kAl itta kaiyaLAy irukkum ezhundhulAy mayangum kai kUppum*  
+*kattamE kAdhal enRu mUrchchikkum kadal vaNNA! kadiyai kANennum*  
+*vatta vAy nEmi valangaiyA ennum vandhidAy enRenRE mayangum*  
+*sittanE! sezhu nIrth thiruvarangaththAy! ivaL thiRaththen sindhiththAyE?*
+
+My daughter’s leg and hand remain \[unmoved\] wherever they were placed; after regaining consciousness, she stands up, walks around and subsequently becomes unconscious; she performs anjali; becoming upset saying “love is difficult to handle”, she loses consciousness; she says “Oh one who is like immeasurable ocean which secures everything inside it! You are being cruel towards me!” She says “oh one who is having the wholesome divine chakra in your right hand!”; She is repeatedly requesting him saying “come here with the divine chakra in your hand” and loses her mind thinking “I lost my nature due to repeatedly calling him, and lost the desire/goal as he did not come”; oh one who is reclining on the beautiful banks of the river, pretending to be a reputed person! What are you thinking in her case? Implies, “Are you thinking to only keep her bewildered? Or are you planning enlighten her?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। मिगवुम् पॆरुमै पॊरुन्दियवऩाय् इरुन्दु इवळै तुऩ्बत्तुक्कु आळाक्किऩ नी इवळ् विषयत्तिल् ऎऩ्ऩ निऩैत्तिरुक्किऱाय् ऎऩ्गिऱाळ्।
+
+*इट्ट काल् इट्ट कैयळाय् इरुक्कुम् ऎऴुन्दुलाय् मयङ्गुम् कै कूप्पुम्*  
+*कट्टमे कादल् ऎऩ्ऱु मूर्च्चिक्कुम् कडल् वण्णा! कडियै काणॆऩ्ऩुम्*  
+*वट्ट वाय् नेमि वलङ्गैया ऎऩ्ऩुम् वन्दिडाय् ऎऩ्ऱॆऩ्ऱे मयङ्गुम्*  
+*सिट्टऩे! सॆऴु नीर्त् तिरुवरङ्गत्ताय्! इवळ् तिऱत्तॆऩ् सिन्दित्ताये?*
+
+इट्टु वैत्त इडत्तिल् इरुक्कुम्बडियाऩ कालैयुम् कैयैयुम् उडैयवळाय् इरुप्पाळ्। अन्द निलै माऱि ऎऴुन्दिरुन्दु उलावुवाळ्। पिऱगु मोहिप्पाळ्। ऎम्बॆरुमाऩ् वरुवाऩ् ऎऩ्ऱु कैगूप्पुवाळ्। वाराददाल्, इन्दक् कादल् मिगवुम् कष्टप्पडुत्तुगिऱदु ऎऩ्ऱु वॆऱुत्तु मूर्च्चै अडैवाळ्। ऎल्लावऱ्ऱैयुम् तऩ्ऩुळ्ळे वैत्तु रक्षिक्कुम् कडलैप्पोऩ्ऱवऩे! ऎऩक्कु मिगवुम् कडियवऩाय् निऩ्ऱाऩ् ऎऩ्बाळ्। ऎल्लाप् पक्कङ्गळिलुम् वायैयुडैय तिरुवाऴियै वलक्कैयिले उडैयवऩे ऎऩ्बाळ्। वन्दुविट्टाय् ऎऩ्ऱु पलमुऱै आसैप्पट्टुप्पार्त्तु अप्पडि वाराददाले मयक्कम् अडैवाळ्। पेरॊऴुक्कम् उडैयवऩैप्पोले अऴगिय नीर्क्करैयिले, तिरुवरङ्गत्तिले सयऩित्तिरुप्पवऩे! इवळ् विषयत्तिल् ऎऩ्ऩ निऩैत्तिरुक्किऱाय्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 4:  
+परांकुश नायकिय तायियु पॆरिय पॆरुमाळिन हत्तिर केळि कॊळ्ळुत्ताळॆ “ ई हुडुगिगॆ करुणॆयिंद ऒळ्ळॆयदु माडुवंतॆ योचिसु” ऎंदु.  
+**इट्टकाल् इट्टकैयळाय् इरुक्कुम् ऎऴुन्दुलाय् मयङ्गुम् कैकूप्पुम्  
+कट्टमे कादल् ऎन्‍ऱु मूर्च्चिक्कुम् कडल्‍वण्णा कडियै काण् ऎन्नुम्  
+वट्टवाय् नेमि वलङ्गैया ऎन्नुम् वन्दिडाय् ऎन्‍ऱॆन्‍ऱे मयङ्गुम् ,  
+शिट्टने शॆऴु नीर् त्तिरुवरङ्गत्ताय् इवळ् तिऱत्तॆन् शिन्दित्ताये ॥**  
+नन्न मगळ कैगळु मत्तु कालुगळु ऎल्लि इरुत्तदॆयो अदु कदलुवुदे इल्ल. ज्ञान तप्पि मत्तॆ तिळियादाग , अवळु निल्लुत्ताळॆ, सुत्त नडॆदु मत्तॆ प्रज्ञॆ तप्पि बीळुत्ताळॆ. अवळु अंजलियन्नु हिडियुत्ताळॆ. अवळु सिडिसिडिगॊळ्ळुत्ताळॆ. मत्तु हेळुत्ताळॆ “ प्रीति माडुवुदु कष्ट साध्य. “ अवळु मत्तॆ प्रज्ञॆ तप्पि बीळुत्ताळॆ. मत्तॆ अवळु हेळुत्ताळॆ “ ओह्! सागरदंतॆ अळतॆगॆ सिगदॆ अगाधवागि तन्नल्लि ऎल्लवन्नू इट्टुकॊंडु रक्षिसुववने! नीनु नन्न बग्गॆ क्रूरियागिबिट्टॆ. अवळु हेळुत्ताळॆ “ओह्! अंदवाद दिव्य चक्रवन्नु तन्न बलगैयल्लि हिडिदिरुववने! “ ऎंदु मत्तॆ मत्तॆ अवनन्नु केळिकॊळ्ळुत्ताळॆ “ दयविट्टु निन्न दिव्य चक्रदॊंदिगॆ प्रत्यक्षवागु” मत्तु तानु तन्न मतियन्नु संपूर्ण कळॆदुकॊंडु “नानु नन्न सहजवाद गुणवन्नु , पदे पदे अवरन्नु करॆदू पूरा कळॆदुकॊंडिरुवॆ. मत्तु नानु नन्न आसॆयन्नु मत्तु गुरियन्नु संपूर्ण वागि कळॆदुकॊंडिरुवॆ. एकॆंदरॆ अवरु बरलिल्लवाद्दरिंद.” ओह्! सुंदरवाद नदी तीरदल्लि मलगिरुववने! नीनु बहळ जनप्रिय प्रसिद्धनंतॆ भाविसिरुवॆ. नीनु अवळ बग्गॆ एनॆंदु आलोचिसिरुवॆ?  
+इदर अर्थ =\> अवळन्नु इदे रीति आश्चर्यचकितळन्नागि माडुत्तीया इल्लवादरॆ अवळिगॆ ज्ञानद प्रकाशवन्नु नीडुत्तीया?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  “मी दयतो ईमॆनु एमि चेयालनि आलोचिस्तुन्नारु?” अनि परांकुश नायकि यॊक्क तल्लि पॆरिय पॆरुमाळ्ळनि अभ्यर्थिस्तुंदि.
+
+इट्टकाल्‌ इट्ट कैगळाय्‌ इरुक्कुं ऎळुन्दुलाय् मयंगुं कै कूप्पुं  
+कट्टमे कादल्‌ ऎन्ऱु मूर्च्चिक्कुं कडल्वण्णा । कडियै काण्‌ ऎन्नुं  
+वट्ट वाय्‌ नेमि वलंगैया ऎन्नुं वंदिडाय्‌ ऎन्ऱॆन्ऱे मयंगुं  
+शिट्टने! शॆणु नीर्‌ त्तिरुवरंगत्ताय्‌ ! इवळ् तिऱत्तॆन्‌ शिंदित्ताये?
+
+ना कूतुरिकि काळ्ळु चेतुलु आडट्लेदु; स्पृह तिरिगि वच्चिन तरुवात, आमॆ लेचि निलुचॊनि कॊंत नडिचि तरुवात मळ्ळी स्पृह तप्पि पडिपोतुंदि; नमस्कारमु पॆडुतुंदि; कलवरंगा “ई प्रेमनु भरिंचडं कष्टं” अनि चॆप्पि कलत चॆंदुतू मळ्ळी आमॆ स्पृह कोल्पोतुंदि; “ अन्निंटिनी जाग्रत्तगा  तनलो भद्रपर्चुकुने,  कॊलतकु अंदनि महा सागरमु लांटिवाडा! नीवु ना पट्ल अति क्रूरंगा व्यवहरिस्तुन्नावु!”, “ कुडि हस्थंलो दिव्य चक्रान्नि धरिंचिन ओ भगवानुडा!” अनि अंटू पदे पदे “नी दिव्य चक्रमुतो इक्कडिकि रा” अनि आमॆ अतडिनि पदेपदे अभ्यर्थिस्तोंदि, “अतडिनि पदेपदे पिलवडं वल्ल नेनु ना स्वभावान्नि कोल्पोयानु, अतडु राकपोयेसरिकि ना कोरिक कूडा नशिंचिपोयिंदि” अनि आलोचिस्तू आमॆ मति ब्रमिंचिपोयिंदि”; ” आह्लादकरमैन नदि ऒड्डुन शयनिंचि महोन्नतुडिविगा नटिस्तुन्न ओ भगवानुडा! आमॆ विषयंलो नीवु एमि आलोचिंचावु?” अनि आ तल्लि मॊरपॆट्टुकुंटुंदि. अंटे –  “नीवु आमॆनु भ्रमलोने उंचालनुकुंटुन्नावा लेक आमॆनु उद्दरिंचालनुकुंटुन्नावा?” अनि अर्थमु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ तेनैनन्पालैक्कन्नलैयमुदै त्तिरुन्दुलगुण्डवम्मानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०६ - ११</summary>
 
 तेनैनन्पालैक्कन्नलैयमुदै त्तिरुन्दुलगुण्डवम्मानै  
@@ -14,7 +13,7 @@ title = "११ तेनैनन्पालैक्कन्नलैयम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > मधु-समीचीनं क्षीरम् इक्षु-रसम् अमृतं [[क्लृप्तल्लोकान्|क्लृप्तांल् लोकान्]] भक्षितवन्तं स्वामिनम्, आकाश-स्थं चतुर्मुखं विकसित-शीतल-नाभि-कुसुमे सृष्टवन्तं मायिनम् । नायकम् उदार-कुरुकापुर्य् उदार-शठकोपेनोक्ते [[सहस्र|सहस्रे]] एतद्-दशकम । आकाशस्योपर्य् आरोप्य कृपां कृत्वा नाशयेज् जन्म महा-माया-नाटकम् ॥ ११ ॥
 </details>
@@ -37,7 +36,7 @@ and their illusory births will go away.
 जानिनन्तॆयू आगतानेकरॆद हालिनन्तॆयू कल्लुसक्करॆयन्तॆयू, अमृतदन्तॆयू सह जवागिये सिहियागि भोग्यवागियू तापवन्नु नीगिसुववनू, विविध स्वरूपगळुळ्ळ वस्तुगळिन्द कूडिद लोकगळन्नु प्रळयकालदल्लि तन्न हॊट्टॆयॊळगिट्टु रक्षिसुववनू, तन्न हूक्कुळिनिन्द कमल वन्नु उण्टुमाडि, अदरल्लि चतुर्मुख ब्रह्मनन्नु सृष्टिसिधवनू, अद्भुतवाद मायालीलॆगळन्नु माडि ऎल्लरिगू स्वामियादवनबग्गॆ, सुन्दरवाद कुरुहूर् नगरियल्लिरुव, उदारनाद शटगो पनु दयपालिसिद साविरपद्यगळल्लि ईहत्तु पद्यगळन्नु हेळुववरिगॆ, इल्लि ई भूमियल्लि कैङ्कर्यवन्नु उण्टुमाडि संसारवॆम्ब मायानाटकवन्नु मुगिसि वैकुण्ठक्कॆ हत्तिसुवनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भोग्यं सु-दुग्ध-मधु-खण्डामृताद्यम् इव गीर्ण-व्यवस्थित-भुवं
 नाथं [[नभस्थ|नभः-स्थ]]-विधि-सृक्-शीत-नाभि-दलद्-अम्भोजम् अद्भुतम् इनम् ।
@@ -98,20 +97,20 @@ The mysterious cycle of birth and rebirth, no more to dread.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यताम्, इदम् एव प्रथमं परम-पदं प्रापय्य, पश्चात् संसार-महा-नाटकं छिद्याद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 मध्वित्यादि - अस्य भय-शङ्का-हेतव उच्यन्ते । तस्य रस्यता किलास्य भयम् उत्पादयेति । मम सर्व-विध-भोग्यम् । "सर्वरसः" (छां॰ ३.१४.२) इत्य् उच्यते किल । क्लृप्तांल् लोकान् भक्षितवन्तमित्यादि - उपरि भय-निवृत्ति-हेतव उच्यन्ते । पृथग् असङ्कीर्णतया सृष्टं जगत् प्रलये नाशो यथा न स्यात् तथा श्रीमद्-उदरे निधायोपकृतवन्तं महान्तम् । आकाशस्थमित्यादि - "नाभौ - विकसित-शीतल-कुसुमे - आकाश-स्थं चतुर्मुखम् - सृष्टवन्तं मायिनम् ।" आकाशे - (सत्यलोके) स्थितं चतुर्मुखं, सृष्ट्य्-अनुगुण-कान्तिमति श्री-नाभि-कमले सृष्टवन्तम् आश्चर्य-भूतम् । | नायकम् - निरुपाधिक-शेषीणम् । पूर्वं ब्रह्मादीनाम् उक्तम् ऐक्यं स्वरूपेण [[नभवति|न भवति]], किन्तु कार्य-कारण-भावेनेत्य् अर्थो ऽयम् अत्र स्पष्टः । आपत्-सखं विनष्टम् उत्पादयितुं समर्थम्, प्राप्तं चेत्य् अर्थः ।
 [[P270]] उदार-कुरुकापुरीत्यादि - अराजके सति राज-पुत्रस्य शिरसि किरीटं निधाय शृङ्खलां छिन्दन्ति यथा, तथेदम् एव प्रथमं परम-पदं दत्त्वा, पश्चात् संसार-रूप-महा-नाटकं छिन्द्यात् ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 क्षेमं स्वशौर्यमधिकं विमतैरधृष्यं ग्रामं च कञ्चन निजावसथायमानम् । तत्र द्विजानरिजितः स्वसमात् प्रदर्श्य निर्भीरकारि नितरां स मुनिश्चतुर्थे ॥ ७४ ॥
@@ -125,7 +124,7 @@ The mysterious cycle of birth and rebirth, no more to dread.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वालों को, यह दशक ही परमपद पहुँचा- कर संसार रूपी महानाटक को मिटा देगा; यह विषय, वर्णन किया जा रहा है ।
 
@@ -219,5 +218,92 @@ The mysterious cycle of birth and rebirth, no more to dread.
 \(i\) Release from family bondage, that is, end of the great saga of worldly life and attainment of the final bliss of eternal service unto the Lord in Heaven are the benefits of chanting this decad. Attainment of the heavenly bliss automatically results in the severance of worldly ties, like unto the prince, languishing in prison, being crowned as soon as the king dies, (so as to avoid the land going without a monarch even for a while), followed by the removal of his fetters.
 
 \(ii\) The Āḻvār grew apprehensive of the Lord’s safety because of His extra-ordinary sweetness, like unto honey, milk and cane-juice and this fear got dispelled by the recollection of the Lord’s unique prowess in sustaining all the worlds, during the deluge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr explains the creation etc which are the key principle of sAmAnAdhikaraNyam (emperumAn being the subtratum of all), which is explained in this decad and highlights the results for those who learn this prabandham.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “for those who practice this decad, this decad itself will take them to paramapaham first and will eliminate this great drama of samsAra (material realm)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEnai – being honey (which has a combination of all tastes)  
+nan – naturally tasty  
+pAlai – being milk  
+kannalai – sugarcane (which is sweet in every part)  
+amudhai – being nectar (amrutham which brings one’s life back from death)
+
+(being relishable in all manner in this way)  
+thirundhu ulagu – distinguished great world  
+uNda – protected by consuming (so that it does not get destroyed in deluge)  
+ammAnai – being the lord  
+vAnam – resident of higher world  
+nAnmuganai – brahmA  
+malarndha – blossomed  
+thaN – fresh  
+koppUzh malar misai – in the lotus flower in the divine navel  
+padaiththa – created  
+mAyOnai – amazing emperumAn  
+kOnai – (due to that) being the natural lord  
+vaN – having unsurpassed wealth  
+kurugUr – being the leader of thirukkurugUr (AzhwArthirunagari)  
+vaN – greatly magnanimous  
+satakOpan – AzhwAr  
+sonna – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+vAnin mIdhu – on paramapadham  
+ERRi – will help those practice it to reach  
+aruL – acceptance by bhagavAn (of kainkarya sAmrAjyam (engaging in constant service))  
+seydhu – facilitate  
+piRavi – in the form of this bondage in material realm  
+mA mAyak kUththinai – amazing drama  
+mudikkum – will finish
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is like honey, naturally tasty milk, sugarcane and nectar; being the lord, he protected the distinguished great world by consuming it; such amazing emperumAn created brahmA in the blossomed, fresh lotus flower in his divine navel and is hence the natural lord; the greatly magnanimous AzhwAr of thirukkurugUr which is having unsurpassed wealth mercifully spoke about such emperumAn in this decad among the thousand pAsurams; this decad will will help those who practice it to reach paramapadham and facilitate acceptance by bhagavAn and will finish this amazing drama in the form of this bondage in material realm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- thEnai … – The reasons for AzhwAr‘s fear are highlighted; emperumAn‘s relishable nature is that which causes fear in AzhwAr. emperumAn who is relishable for me in all manner. He is said as “*sarvarasa:*” (root of all taste).
+- *thirundhulaguNda …* – The reasons for the removal of fear are explained. The great lord who consumed the organised world to be not destroyed in deluge by placing it in his stomach and protecting it.
+- *vAnam …* – The amazing lord who created brahmA who is in the sky \[higher world\] in the lotus flower in his \[emperumAn’s\] divine navel, which has freshness which is necessary for creation.
+- *kOnai* – The natural lord. It is clear that the oneness of emperumAn with brahmA et al which was highlighted previously are not in direct entity itself, but in a cause-effect relationship \[bhagavAn being the cause and everyone else being effect\]. Being the companion when needed during dangerous times, being capable of re-creating those whch were annihilated and being the apt lord.
+- *vaN kurugUr …* – When a country become leaderless, the prince \[who was previously prisoned for some reason\] will be crowned first and then his shackles will be cut off; similarly, this decad will first grant paramapadham and then eliminate this great drama of samsAra.
+</details>
 </details>
 </details>

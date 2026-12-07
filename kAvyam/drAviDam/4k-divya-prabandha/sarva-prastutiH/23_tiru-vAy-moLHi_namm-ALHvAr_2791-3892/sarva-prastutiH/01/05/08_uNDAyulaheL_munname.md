@@ -1,7 +1,6 @@
 +++
 title = "०८ उण्डायुलहेळ् मुन्नमे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४२ - ०८</summary>
 
 उण्डा युलगेऴ् मुऩ्ऩमे,  
@@ -38,7 +37,7 @@ when it is upset because you ate mud?
 हिन्दॆ प्रारम्भदल्लिये एळु लोकगळन्नू उण्डवने- \(अदन्नु मत्तॆ\) हॊरहाकिदवने; \(मत्तॆ\), मायॆयिन्द ई लोकवन्नु प्रवेशिसि \(अवुगळल्लि प्रवेशिसि\)दवने, अल्पराद मानवर हेयवाद \(तुच्छवाद\) देहद स्थितियन्नु पडॆदु बॆण्णॆयन्नुण्डवने; उण्डाग्गू सह मण्णल्लवे जारि होगुवुदु? मनुष्यरिगॆ उण्टागुव अञ्जिकॆयु स्वल्पवादरू उण्टागदॆ \(अण्टदॆ\) इरुव हागॆ, मण्णु करगि होगुवुदक्कागि, तुप्पद उणिसु\(अदक्कॆ\) औषधियी? आश्चर्यकारिये\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पूर्वं भक्षितवान् हि सप्त भुवनान्य् उद्गीर्य माया-बलात्
 हेय-क्षुद्र-नृ-देह-संस्थितिम् अदन् हैयङ्गवीनं विशन् ।
@@ -48,9 +47,10 @@ when it is upset because you ate mud?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मायाचेष्टित ! पूर्वमेव हि भर्वा भुज लोका  
-निर्मा  
-सप्तापि स्वयमुद्दि रन्नपि पुनर्जातो मनुष्यात्मना । एवं किं नवनीतभुक् पुनरभूः ! पूर्वोक्त मृध्यक्ष णा - चोषं किं द्रवयेस्सि तत्वहाये दिवौषधं किं कृत?॥
+माया-चेष्टित ! पूर्वम् एव हि [[भर्वा भुङ्क्ते स्म लोकानिमान्|भवान् भुङ्क्ते स्म लोकान् इमान्]]  
+सप्तापि स्वयम् [[उद्दि रन्नपि|उद्गिरन्न् अपि]] पुनर् जातो मनुष्यात्मना ।  
+एवं किं नवनीत-भुक् पुनर् अभूः ! पूर्वोक्त-[[मृध्यक्ष णा-|मृद्-भक्षणाच्]]  
+[[चोषं|च्-छेषं]] किं [[द्रवयेस्सि तत्वहाये दिवौषधं किं कृत|द्रवयेस् सितत्व-हतये दिव्यौषधं किं घृतम्]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -151,7 +151,7 @@ The fell sickness that befalls humans? (I think it wasn’t that).
 + हे आश्चर्यमय गुण-चेष्टा वाले भगवन् ! आपने प्रलयकाल में सातों लोकों को निगलकर पश्चात् सृष्टिकाल में उगलकर उसे बाहर किया । तथा अपनी संकल्पशक्ति से क्षुद्र मनुष्यों के हेय शरीर के समान, विग्रह धारण पूर्वक इस लोक में प्रवेश कर मक्खन का भोग लगाया । यह कैसे हो सकता है कि — उक्त लोकों के उगलते समय थोड़ी मिट्टी रह जाने पर भी साधारण मनुष्यों के सदृश अजीर्ण होने से, उसको मिटाने के लिये औषधि रूप में आपने माखन खाया ॥ ८ ॥
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:8. The objects touched by devotees of the Lord stand for His sustenance**
 
@@ -256,16 +256,127 @@ At that time, I thought that, there would be some remnant in my stomach. So, you
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! मायोने-आश्चय्य भूतने, मुन्न मे- पूरैकालदल्लिये, उलके-सप्तलोकगळन्नू, उण्डाय्-(नीनु) भक्षिसिदॆ, उम्मिन्नु -(अवुगळन्नु) पुनः उगिदु( सृष्टिसि), श्री मनिशर्-अल्पराद मनुष्यर, उवलै-हेयवाद, आ-शरीरद, निलै-स्थितियन्नु, ऎय्दि-हॊन्दि, मायॆयाल्-कृत्रिमदिन्द, पुक्कु-प्रवेशिसि, वॆण्णॆ-बॆण्णॆयन्नु, उण्णाय्-(नीनु) भक्षिसिदॆ, मजर्ता-आ कालदल्लि भक्षिसिद मण्णिन लेशांशवू, शोर्‌ दुलुम् जीर्णवागदे निन्तिद्दरू मनॆ श‌कु-मनुष्यरिगॆ, आकुम्-आगुव, पीर्-बिळेमान्दवॆम्ब रोगवु, शिदुम्-अल्पवू, अण्णावण्ण-बारदन्तॆ, मण्-आ मण्णु, करॆय -करगिहोगुवन्तॆ माडुवुदक्कॆ नॆट् ऊण्-(बेरॆ अवतारदल्लि) तुप्पवन्नु भक्षिसोणवु, मरुनॆ-औषधवो ? (अल्लवष्टॆ).
+[[P58]]
 
-ता। ऎलै मायाचेष्टितने ! नीनु पूत्वदल्लि एळु लोकगळन्नू भक्षिसि पुनः अवुगळन्नु उगिदु मनुष्य शरीरदल्लू प्रवेशिसि बॆण्णॆयन्नु 
-पञ्चनु दशक. 
-59 
-कद्दु भक्षिसिदॆयष्टॆ. हिन्दॆ नीनु लोकगळन्नु भक्षिसिदाग जीर्णवा गदॆ निन्तिद्द मण्णिनशेषवु एनादरू इद्दरॆ बिळी मान्दवॆम्ब अजीर रोगवु स्वल्पवू निनगॆ उण्टागदॆ इरुवन्तॆ आ मण्णु करगिहोगुवु दक्कॆ मत्तॊन्दु अवतारदल्लि (कृष्णावतारदल्लि) तुप्पवन्नु भक्षिसोणवु औषधवो ? (अल्लवष्टॆ ऎन्दु परिहासमाडुत्तारॆ. इदरिन्द आश्रित रॊडनॆ संश्लेषमाडुवुदे निन्न स्वभाववादुदरिन्द नीनु कृष्णावतार दल्लि हीगॆ माडिदॆयल्लवॆ? ऎन्दु तात्पय्य.
+(८) उण्णायुलकेट् मुन्न मे युमिन्नु  
+मायॆयाल् पुक्कु उण्णायर् वॆण्णॆय श्रीमनितरुबियाक्कॆ निष्क्रियॆयिदि,  
+मर्ण्णाशोर 'न्नदुहोलुव मनिशाकुम्पीर्,  
+अण्णावण्ण मण्मरॆय नॆयण मरु मायोने ॥
+
+**ता॥** ऎलै माया-चेष्टितने ! नीनु [[पूत्वदल्लि|पूर्वदल्लि]] एळु लोकगळन्नू भक्षिसि पुनः अवुगळन्नु उगिदु मनुष्य-शरीरदल्लू प्रवेशिसि बॆण्णॆयन्नु [[P59]] कद्दु भक्षिसिदॆयष्टॆ. हिन्दॆ नीनु लोकगळन्नु भक्षिसिदाग जीर्णवागदॆ निन्तिद्द मण्णिन शेषवु एनादरू इद्दरॆ बिळी मान्दवॆम्ब [[अजीर|अजीर्ण]] रोगवु स्वल्पवू निनगॆ उण्टागदॆ इरुवन्तॆ आ मण्णु करगिहोगुवुदक्कॆ मत्तॊन्दु अवतारदल्लि (कृष्णावतारदल्लि) तुप्पवन्नु भक्षिसोणवु औषधवो ? (अल्लवष्टॆ ऎन्दु परिहासमाडुत्तारॆ. इदरिन्द आश्रितरॊडनॆ संश्लेषमाडुवुदे निन्न स्वभाववादुदरिन्द नीनु कृष्णावतारदल्लि हीगॆ माडिदॆयल्लवॆ ? ऎन्दु [[तात्पय्य|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 We are indeed under a deep debt of gratitude to those intellectual stalwarts, our great *Pūrvācāryas*, which we can hardly repay. Look at how they have delved in and unfolded the genesis of this song, from the way it has been worded. The Lord was bent upon having a rapport with the Āḻvār and hit upon a plan which would work well and bring round the Āḻvār, shaking off his inferiority complex. There ensued a dialogue wherein the Lord wanted to elicit from the Āḻvār the purpose of His having come down to Gokul, as a cowherd and gobbled up all the available butter. When the Āḻvār pleaded ignorance, the Lord Himself gave out that it was just an antidote against the ill-effects of the mud, if any, still sticking inside His stomach, which had once kept all the seven worlds within and thrown them out after some time. The Āḻvār could hardly swallow such a fantastic explanation, firstly, because of the heavy time-lag between the two events and secondly, because there was no reason why He should have appropriated to Himself all the butter produced in that pastoral village, if it was to be a mere medicine. The Āḻvār opined that the Lord ate up avidly all that butter because it was produced by the loving hands of His devotees, a produce which He coveted very much and would not mind taking even stealthily, when not given for the asking. Precisely here, the Āḻvār fell into the Lord’s trap. The Lord was quick to point out that the Āḻvār was dear to Him for the same reason and, by trying to keep aloof from Him, he would only join the rank and file of those who tried to keep the butter from Him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उण्टाय् उलकेऴ् मुऩ्ऩमे उमिऴ्न्तु मायैयाल् पुक्कु  
+उण्टाय् वॆण्णॆय् चिऱुमऩिचर् उवलै आक्कै निलैयॆय्ति  
+मण्ताऩ् चोर्न्ततुण्टेलुम् मऩिचर्क्काकुम् पीर् चिऱितुम्  
+अण्टा वण्णम् मण्करैय नॆय्यवूण् मरुन्तो मायोऩे!  
+
+uNDAi ulagu Ezh munnamE umizhndu mAyaiyAl pukku uNDAi veNNai SiRu maniSar uvalai Akkai nilai eidi maN tAn SOrndadu uNDElum maniSarkAgum pIr SiRidum aNDA vaNNam maN karaiya nei UN marundO mAyOnE!
+
+mAyOnE! munnamE Ezh ulagu uNDAi; umizhndu, SiRu maniSar uvalai Akkai nilai eidi, pukku, mAyaiyAl maniSarkkAgum pIr SiRidum aNDA vaNNam veNNai uNDAi; maN tAn SOrndadu uNDElum, maN karaiya nei UN marundO! – Oh Lord of many wonders! Even before praLaya, you swallowed all the worlds and kept them in Your stomach; then as You created the worlds of jIva-s with their bodies according to their karma-s, You also took birth in their midst with a body apparently similar to theirs, and as if to prove that, You swallowed all the butter without leaving even a trace for anyone else. Is it because You considered the butter to be the medicine for any clay left over in Your stomach when You had swallowed all the worlds!
+
+[[P162]] svAmi DeSikan captures the rasam in this pASuram through the words 'bhakta vastu prasakteh' – "He who is extremely attached to things belonging to His devotees"
+
+(prasakti means devotion, attachment, addiction).
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "ASritar ugaNda dravyaika dhArakan AgaiyAlum – Because BhagavAn supports Himself purely from the objects that are liked by His devotees. SrI UV comments that His devotees themselves are His vastu-s – His belongings, and He is very much attached to them, and therefore He is 'bhakta-vastu prasaktan' – 'bhaktargaLagiRa tan vastuvilE adhika prItiyinAlE…' AzhvAr enjoys this 'bhakta vastu prasakti' of BhagavAn – His liking for objects that are liked by His devotee, beautifully by noting that BhagavAn ate all the butter without leaving even a trace for anyone – maniSarkkAgum pIr SiRidum aNDA vaNNam veNNai uNDAi". AzhvAr wonders aloud: "Did You swallow the huge quantity of butter just to cure Yourself of any stomach ailment from the left-over clay when You had swallowed all the seven worlds before praLaya, and then spat them out! But then again, You swallowed the worlds before pralayam, and now You are swallowing the butter when You are devakI putran. So the reason that it is for medicinal purposes is not true. It is also not because of hunger, since You can eat the whole world when You wish, and so You didn't have to eat the butter from the gopis' houses. You swallowed the butter only because You love anything belonging to Your devotee, and also because You wanted to move intimately with them and be blamed and rebuked by them – all because of Your sauSIlyam. The gopi-s for their part wanted You to come and steal their butter, and that is why they sang very loudly as they were churning the butter"
+
+SrImad TirukkuDandai ANDavan comments that BhagavAn just cannot remain without associating with His devotees – bhakta prasaktan. His prasakti is so intense that He does not even leave a minute particle of the butter for the devotee – pIr SiRidum aNDA vaNNam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+AzhwAr curses himself and moves away from emperumAn. Seeing that, emperumAn shows his true nature as the one having the quality of sustaining himself by being together with his devotees and consoles AzhwAr.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – Seeing AzhwAr leave, to bring AzhwAr towards him, emperumAn shows his inability to sustain himself in separation from his devotees – AzhwAr becomes amazed at that.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently – AzhwAr thus tries to move away losing hope. Seeing that, emperumAn shows his great attachment towards his devotees saying “I will not fail those who are bound to me; I cannot sustain myself without them; there is no disrepute for me in being with you and you can see that yourself in my history” and AzhwAr becomes consoled after seeing that.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – When AzhwAr tries to leave like this, emperumAn thinks “He is quite brave; he should be made to understand” and asks AzhwAr “Oh AzhwIr! Have you not heard about the incidents in thiruvAyppAdi (gOkulam)?”  AzhwAr replies “I am unaware of that” desiing to hear about it from emperumAn. emperumAn says “Once upon a time, I rescued the earth and protected it by keeping in my stomach; Subsequently, I released it; I then thought that there may be residue in my stomach – so to have them digested properly, I consumed some butter in gOkulam”. AzhwAr questions “Both events happened at different times. What is the relationship?” emperumAn then asks “So, you tell me – why did I do that?” AzhwAr replies “Because you sustain yourself with the things which are touched by your devotees \[butter churned by the cowherd girls\], you consumed the butter”. emperumAn says “Just like that butter, you too are very dear to me. In that case, if you don’t present yourself to me, you will reach the same hell as those who hid the butter away from me”. In this pAsuram, AzhwAr repeats emperumAn’s words thinking that he has understood emperumAn’s desire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyOnE – Oh amazing person (who does not get impacted negatively even while mixing with everyone in all aspects)  
+munnamE – once upon a time  
+ulagEzh – the seven worlds (which is a sample of all creation)  
+uNdAy – you consumed  
+umizhndhu – (without any residue) spat them out  
+siRu manisar – insignificant humans  
+uvalai – to be avoided/abandoned  
+Akkai – body  
+nilai – position/situation  
+eydhi – descended/took  
+mAyaiyAl – in cunning ways  
+pukku – entered  
+veNNey – butter  
+uNdAy – ate  
+maNdhAn – some residue from the earth that was consumed before  
+sOrndhu adhu uNdElum – remaining that is present  
+manisarkku – for the humans  
+Agum – that occur  
+bIr – indigestion  
+siRidhum – even a little  
+aNdA vaNNam – kept away  
+maN – that soil  
+karaiya – to dissolve  
+ney UN – (in a different incarnation) eating ghee  
+marundhO – is that a medicine? no
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazing person (who does not get impacted negatively even while mixing with everyone in all aspects)! Once upon a time, you consumed all the worlds and spat them out. Subsequently, you descended as an insignificant human being bound in a body (that is generally considered to be avoided). You ate butter to keep away the indigestion that occurs to humans. Is eating ghee a medicine to dissolve the residual soil? (No).
+
+Consuming the world is also to protect the devotees (jIvAthmAs); consuming the butter also is to highlight that emperumAn cannot sustain without the things which are touched by his devotees. Here *veNNey* (butter) and *ney* (ghee) are used as synonyms.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyaiyAl pukku uNdAy veNNey –* As explained in *vEdha nigaNdu* (vEdha dictionary), “*mAyA vayunam gyAnam*” (mAyA is synonymous with wisdom, knowledge) – consumed butter (which is a form of knowledge) with desire.
+
+It would not suit well if we say emperumAn was born as srI rAma, stole butter and consumed the same. So,
+
+- *siRu manisar uvalai Akkai nilai eydhi* – He took up the body (that is to be avoided) of lowly humans. He presented his own aprAkrutha (divine) form as a lowly human form. As explained in thiruvAimozhi “*kaRaiynAr thuvar udukkai*” (wearing dirty clothes), he was born amongst cowherd boys and enjoyed butter. While it is said in SrIvishNu purANam 5.3.14 “*sapalam dhEvi sanjAtham jAthOham yat thavOdharAth*” (the result of your prayers in previous births, led to the result of me entering your womb – krishNa to dhEvaki), it is also said in mahAbhAratham “*naisha garbbathvamApEdhE na yOnyAmavasath prabhu:*” (This krishNa does not have the quality of staying in someone’s womb and never stayed in anyone’s womb). How is this possible that without being in the womb of the mother, he is born? It is purely by his Sakthi (power).  A king descending in the ikshvAku vamsam was once performing a yAgam. He became thirsty and consumed the water that was sanctified with manthras and that led to him becoming pregnant. Though only the union of man and woman generally leads to pregnancy – in this case it was the special power of the manthram which got him pregnant. If this can be said for a normal king who drinks sanctified water, why should it not be possible for bhagavAn to appear in the form which he likes?
+
+Consuming the soil is for the sustenance of the worlds. Consuming the butter was to sustain yourself (by being in contact with your devotees).
+
+- *maNdhAn …* – Here consuming ghee is explained in two ways.
+  - *bIr* is explained as *vaivarNyam* (becoming pale) – If there is any residual soil remaining in the stomach, for common men, it leads to becoming pale (due to indigestion etc). So, to avoid that, he is eating butter to dissolve the soil.
+  - *bIr* is explained as “a little” here – emperumAn is consuming butter without leaving behind even a little portion for others.
+- *marundhO?* – Is that a medicine? No. You are not consuming it as medicine, but you are consuming it since it was touched by cowherd girls who are very dear to you – and you are so mad for your devotees that you cannot sustain yourself without things which are touched by them.
+</details>
 </details>
 </details>

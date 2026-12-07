@@ -1,10 +1,9 @@
 +++
 title = "+०१ तेविमारावार् तिरुमगळ्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 आरन्विलाम् अधि हरेः पद-किङ्करत्वं
 सद्यो भवेद् इति मनोरथवान् अनाप्त्या ।
@@ -12,7 +11,7 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 इच्छोर् ददात्य् अथ यथेषित-दर्शनं सः ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा
 </details>
@@ -42,7 +41,7 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 देवीभिः सह नित्यपरिकरेषु सेवमानेषु, पर्यङ्क-विद्यायाम् उक्त-प्रकारेण [[श्रीमदनन्तसुरेरु- परि|श्रीमद्-अनन्त-सूरेर् उपरि]] सर्वेश्वरः, अस्माभिर्गीतं प्रबन्धं श्रोतुं तिरुवारन्विलै-दिव्यदेशे उपाविशत्, वयं तत्र गत्वा प्रबन्धममुं श्रावयित्वाऽनुकूल-वृत्तीः कृत्वाऽनुभवाम इति मनोरथमकरोत्; तन्-मनोरथ-मात्रं जातम्, यथाऽभिमति न [[निर्वृत्नम्|निर्वृत्तम्]] । देवीषु पार्श्वे विद्यमानासु नित्यसूरिषु विद्यमानेषु, यथेष्टं कार्यं कृत्वा [[पारयिनुमनुकूल|पारयितुम् अनुकूल]] ऐश्वर्ये ऽत्यूने सति, आश्रितैर् आहतं स्वस्य विग्रहत्वेन स्वीकृत्योपकार-करण-स्वभावेन युक्ते सति; मम रुचाव् अन्यूनायां सत्याम् अपि, इष्ट-विनियोगं नालभामहीत्य् अप्रीतो ऽभवत् । अयं स्वयं सर्वेश्वरे [[स्वस्थ|स्वस्य]] शरणत्वेनाध्यवस्य तिष्ठति द्वौ स्वभावौ - आश्रित-परतन्त्रतया [[स्थितिए|स्थितिः]], स्व-व्यतिरिक्त-समस्त-वस्तूनां प्रकारत्वात् स्वस्य तत्-प्रकारितया स्थितस्य, तेषाम् आगतं व्यसनं स्वस्यागतम् इति स्मृत्वा [[स्मृितेनिदानं|स्मृतेर् निदानं]] प्राप्तिं च; एतद्-उभयम् अपि स्व-विषये कार्यकरं नापश्यत्; ममैकस्याविर्भावेन सर्वेश्वरस्येदम् अप्य् अनृतं स्यात् किम् इत्य् अतिशङ्काम् अकरोत् ।
 
@@ -56,7 +55,7 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में श्रीशठकोपसूरि ने मनोरथ किया कि - श्री भू-नीला देवियों के सहित नित्य पार्षदों से सुसेवित होकर, पर्यङ्क विद्या में बताई हुई रीति से शेषशय्या के ऊपर सुशोभित सर्वेश्वर, मेरे गाये हुए प्रबन्ध पाठ को सुनने के लिये तिरुवारविलै दिव्यदेश में आकर विराजमान हैं, मैं वहाँ जाकर प्रबन्ध को सुनाकर कैंकर्य करते हुए, उनका अनुभव करूँगा; परन्तु यह सब मनोरथ मात्र ही रहा, साकार न हो सका, अर्थात् आल्वार वहाँ न जा सके अपितु इमली के पेड़ के नीचे ही बैठे रह गये । अब ये महानुभाव विचार करने लगे कि - शिफारिस कराने वाली दिव्य महिषियों व नित्यसूरियों के भगवत्सन्निधि में रहते हुए, इच्छानुसार कार्य आरम्भ करके पूर्ण करने के
 
@@ -73,5 +72,64 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 In the last decad, the Āḻvār longed for the pleasure of singing Tiruvāymoḻi before the Divine couple at Tiruvāṟaṉviḷai and rendering unto Them other kinds of service as well. But then, the project did not get off the ground and non-fulfilment of his cherished desire made the Āḻvār grow sceptical of the Lord’s bonafides and His ability to concede the wish of His devotees. This doubt is expressed in this decad.
 
 The Āḻvār feels vexed that he has been thwarted from achieving his desired objective even under the most propitious circumstances. The Divine consorts are beside the Lord, reclining on the serpentbed at Tiruvāṟaṉviḷai, ready to grant him audience and the ‘Nitya Sūrīs’ are also around; the Lord is omnipotent and can easily meet the aspirations of the devotees by assuming any Form, suited to the purpose and on his part, the yearning is much-too-deep. And yet, the Āḻvār could not achieve his objective, giving rise to frustration that casts doubts in his mind as to whether the well-known traits of the Lord such as His readiness to respond to the requests of His devotees, looking upon their woes as His own, in the sense that they are but His modes etc., have become ineffective, because of him. This was precisely how Sītā bemoaned her miserable lot during her captivity in Laṅkā, seriously suspecting Śrī Rāma’s intentions and inclinations towards her. As a matter of fact, the saint, subsist solely on the sweet contemplation of the Lord’s auspicious traits and once this vital communication is cut out, they will just cease to exist. The Lord apprehended that the Āḻvār, sunk in despair under the delusion that the Lord’s auspicious traits have dried up, might collapse altogether and, therefore, set at naught his doubts by calling upon him to ponder over all that He had done for him earlier and assuring Him of the due fulfilment of whatever He intended to do further for him. Thus consoled, the Āḻvār feels elevated from the erstwhile depression.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first decad – as AzhwAr desired to perform services in archAvAthAra sthalam, but could not have his desires fulfilled, with great sorrow, he feels great craving to serve emperumAn highlights the following aspects of him:
+
+1.  his complete wealth (nithya vibhUthi and leelA vibhUthi, spiritual and material realms) which is the cause for AzhwAr’s desire 2.  the great enjoyability of his incarnations which are done for the protection of the realms 3.  his ability to eliminate the unfavourable aspects, while being humble towards his devotees 4.  his favourable and unfavourable forms towards his devotees and enemies respectively 5.  his protection in all different forms 6.  his being the AthmA of everything 7.  his being enjoyable in all different forms 8.  his reclining in the kshIrArNava (milk ocean) in protection for his devotees 9.  his residing in the parampadham (spiritual realm) which is the ultimate goal for everyone 10. the ultimate greatness acquired by emperumAn’s great favour in the form of AzhwAr’s desire
+
+AzhwAr meditated upon these aspects, and mercifully explains how such emperumAn appeared in front of him as per his desire and calmed him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr thought “sarvESvaran, as explained in paryanka vidhyA, remained seated on thiruvanthAzhwAn (AdhiSEshan), along with his dear consorts, being served by his eternal associates in thiruvARanviLai, to hear thiruvAimozhi; let me go there, make him listen to thiruvAimozhi, engage in favourable acts and enjoy him”; but it remained a desire, and could not be fulfilled. AzhwAr became very upset thinking “even as his dear consorts are present near him, even as the nithyasUris are present, even as the opulence to fulfil any of his desires is present, even as he has the divine archA (deity) form for the sake of his devotees, and even as there is no shortage in my desire, I am not getting my desires fulfilled!” AzhwAr expects only two qualities from sarvESvaran:
+
+- his being totally dependent on his devotees
+- his aptness to consider the sorrows of all other entities as his own, due to all other entities being his prakAram (form, attribute) and his being the prakAri (underlying soul)
+
+AzhwAr did not see that happen towards himself; AzhwAr started excessively doubting “is sarvESvaran going to lose these qualities, after my birth?” emperumAn thought “if AzhwAr who sustains with knowledge about my qualities, suspects my qualities, he will not sustain himself; we cannot lose him; let me think about a means to pacify him” and said to him “Come on! Why are you unnecessarily doubting everything? Have I not done anything for you? I who favoured you to this extent, will also do the remaining favours; please do not unnecessarily doubt like this” and pacifies AzhwAr by manifesting his auspicious qualities starting with his ability to infuse enthusiasm in others and the favours he did to AzhwAr; AzhwAr being pacified, meditates upon those qualities and becomes pleased.
+
+\[nampiLLai explains how sIthA pirAtti highlights her excessive doubt, in SrI rAmAyaNam sundhara kANdam 26.13\]
+
+- *prAgya:* – One who has great knowledge so that those who don’t have enough knowledge will not lose him, as he knows the ability of himself and the others.
+- *kruthagyaScha* – One who knows to present himself so that the one who approaches him will give up hatred towards him and start facing him favourably.
+- *sAnukrOSScha* – One who feels pity for the loss of those who don’t know how to approach him even after having sufficient knowledge.
+- *rAghava:* – This is not just his quality; it is coming in his family heritage.
+- *sathvruththa:* – One who fully exists for the nourishment of others.
+- *kyAtha:* – In this manner, he is popular even in the enemy camp.
+- *niranukrOSaSSankE* – Due to his non-arrival, I doubted perumAL (SrI rAma) who has all these auspicious qualities, to be a hard-hearted person who has none of these qualities. He will never be devoid of auspicious qualities.
+- *math bhAgya sankshayAth* – This is only due to my lack of fortune.
+
+AzhwAr too said “*aRivonRum sangippan vinaiyEn*” (I being sinful, doubt emperumAn’s qualities) \[7th pAsuram\]. ALavandhAr mercifully explains this SlOkam to be matching this decad.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

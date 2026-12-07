@@ -1,7 +1,6 @@
 +++
 title = "०१ ऒरुनायहन् ऒरुनायहमाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२३ - ०१</summary>
 
 ऒरुना यगमाय् ओड,वुलगुड ऩाण्डवर्,  
@@ -33,7 +32,7 @@ is to worship the feet of divine Narayaṇan:
 साटियिल्लद प्रभुवागि, ओडुत्तिरुव लोकवन्नु ऒट्टागि आळिदवरु करिय नायिगळिन्द हिडियल्पट्ट कालुगळुळ्ळवरागि, सीळिद भिक्षापात्रॆयन्नु हिडिदु, विस्तारवाद देशदवरॆल्लरू काणुवहागि, ई लोकदल्लिये तावु भिक्षवन्नॆत्तुत्तारॆ. श्रीमन्नारायणन तिरुवडिगळन्नु सकालदल्लि पडॆदुकॊळ्ळुवुदक्कागि चिन्तिसुत्ता उद्धारगॊळ्ळिरि. यावुदु हितकर? ई लोकदल्लि अस्थिरवू अशाश्वतवू आगिरुव सम्पत्तु दर्पगळिन्द कूडिद प्रभुत्ववे? शाश्वतवाद भगवन्तन सान्निध्यसुखवे? ई विषयवन्नु कुरितु इल्लि जनसामान्यक्कॆ हितवचनवन्नु नुडियलागुत्तिदॆ. इदक्कागि ऒन्दु सॊगसाद निदर्शनवन्नु ऎत्तिकॊळ्ळलागिदॆ. इदक्कागि ऒन्दु सॊगसाद निदर्शनवन्नु ऎत्तिकॊळ्ळलागिदॆ. प्रपञ्चद भोगगळ नानारूपगळन्नु, ऎन्दरॆ, यौवन, सम्पत्तु, प्रभुत्त, अविवेकदिन्द कूडिद अट्टहास इवुगळन्नु ऎत्तिकॊळ्ळलागिदॆ. इवुगळॆल्लवन्नू पडॆदुकॊण्ड चक्रवर्ति सार्वभौमनदरू सह, अवुगळन्नॆल्ला अवनु ऎष्टु कालवादरू उळिसिकॊण्डु बरलु साध्यवादीते? हागादरॆ, एनु माडबेकु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एकैश्वर्याद् अखिल-भुवनं रक्षितारश् चिरेण
 नीलैर् दष्टाश् श्वभिर् अधि-पदं भग्न-भिक्षार्थ-भाण्डाः ।
@@ -240,5 +239,175 @@ Of Tirunāraṇaṉ where indeed lies your salvation.
 \(1\) The first three lines speak about the *ephemeral* wealth while the remaining lines deal with *Eternal* wealth. That the earthly riches, whatever their magnitude, are evanescent, has been brought out by citing the well-known example of mighty monarchs being reduced, in one and the same span of life, to abject poverty, seeking alms under cover of night. Treading upon black dogs during nights, the distinguised beggars get bitten of them but desist from crying out their pain for fear of attracting public attention. But then, the earthen begging bowls drop down from their hands and the resultant noise draws huge crowds witnessing the pathetic plight of their erstwhile monarch. Oh, what a pitiable contrast between these broken earthen bowls and the decorated bowls of gold they ate from before; people who couldn’t have dreamt of coming face to face with the monarch or would have to wait for months before gaining entry into the Palace gates, could now see him right on the road, with an apology of a begging bowl held by the hand which once doled out large territories to petty princes and nobles. So then, the Āḻvār exhorts the men around to adore the feet of Śrīman Nārāyaṇa, the Donor, *par excellance* and attain salvation, the everlasting opulence of Divine Service.
 
 This decad is in propitiation of the Deity, known as ‘Veda Nārāyaṇa’, enshrined in Toṭṭiyam Tirunārāyaṇapuram, in Musiri Taluk, Tiruchirapalli District, in Tamil Nadu. Tradition has it that, during his slay of twelve years in Tirunārāyaṇapuram (Melkōṭ), in Karnāṭaka State, Śrī Rāmānujācārya affectionately bestowed this decad unto the Deity of that pilgrim centre, going by the name ‘Tirunārāyaṇaṉ’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – AzhwAr says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case,  approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. SrI rAmAyaNam yudhdha kANdam – maNdOdhari’s words “*SrIvathsavakshAnithyaSrI:*” (the eternally wealthy lord with SrIvathsa mole in his chest) is quoted to highlight emperumAn‘s eternal wealth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oru nAyagamAy – having supremely independent empire  
+Oda – to conduct (for a lengthy period of time)  
+ulagu – with the world  
+udan – fitting firmly  
+ANdavar – those who protected their kingdom
+
+(when that wealth got destroyed, they went to beg in the night out of shyness \[to go in day time when there is light\])  
+karu – black (unable to distinguish from the darkness)  
+nAy – by a dog  
+kavarndha – bitten  
+kAlar – having leg  
+sidhaigiya – (useless) broken and discarded  
+pAnaiyar – having that as the pot for begging  
+peru nAdu – by the people of this great earth (which was once ruled by them)  
+kANa – to be seen  
+immaiyilE – in this birth itself  
+pichchai – alms  
+thAm – themselves (asking after giving up their shame)  
+koLvar – will accept;
+
+(in this manner, since aiSwaryam (worldly wealth) is temporary,)  
+thiru – being nithyaSrI (eternally wealthy)  
+nAraNan – (the natural lord) nArAyaNan’s  
+thAL – divine feet  
+kAlam peRa – immediately, without wasting any time  
+sindhiththu – meditate upon  
+uymmin – be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those emperors who are conducting supremely independent empire, fitting firmly in the world and protecting their kingdom, (when their wealth gets destroyed, would beg in the night) have their leg bitten by black dog , having a broken and discarded pot (shell/skull) for begging, will accept alms themselves to be seen by the people of this great earth (which was once ruled by them). (Since aiSwaryam (worldly wealth) is temporary,) meditate upon the eternally wealthy lord nArAyaNan’s divine feet immediately, without wasting any time and be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oru nAyagamAy* – humans who hold on to impermanent wealth and burst like bubbles; these kings, like pauNdraka vAsudhEva (who imitated krishNa, to be killed by krishNa in the end) – AzhwAr is saying “*oru nAyagamAy*“, as they think their wealth is similar to emperumAn‘s wealth as said in nArAyaNa sUktham “*pathim viSvasya*” (the lord of the entire creation); being singular emperor.
+- *Oda* – How long this \[ruling\] goes on? for a very lengthy period of time. As said in “60000 years, 70000 years”.
+
+What is being ruled?
+
+- *ulagu* – the whole earth which is surrounded by the ocean. As said in SrIvishNu purANam 4.2.65 “*mAndhAthu: kshEthramuchyathE*” (mAndhAthA’s kingdom spreads from where the sun rises to where it sets); they would rule it effortlessly like managing a small field.
+- *udan ANdavar* – Two explanations:
+  - Those who ruled the earth fully having no place outside their regime.
+  - Those who ruled with authority over every single person as in the case of kArthavIryArjuna who would at once appear with his bow and arrow in front of those who think to engage in sinful activities (even before they set out to performing such activities) as said in raghu vamSam 6 “*akArya chinthA sama kAlam Eva prAthurbhavamS chApadhara: purasthAth*“.
+
+What will such independent emperors, who ruled the world for too long, do? AzhwAr says they will suffer after losing their kingdoms as said in “*rAjyam nAma mahA vyAdhi rachikithsyO vinASana: \| bhrAtharam vAsuthamvApithyajanthi bhUmipA: \|\|*” (kingdom is an uncurable and disaster-causing disease; don’t people even give up brothers and sons for the sake of kingdom?).
+
+- *karu nAy kavarndha kAlar* – After living a royal life for a very long time, one would not tolerate hunger \[while living a simple life, after losing the kingdom\] and say “let me fast today”; with great desire to live, he would set out to beg; but since he lived a royal life, out of shame, he will not go in the day time; he would instead go in the dark night and in dark areas; black dogs would be present in some places like a collection of darkness; not seeing them, he will step into their mouth; they will bite.
+- *karu nAy* – karu indicates anger – angry dog; karu also means pregnant/nursing mother; since its a dog which gave birth to pups, it is protecting them and when it sees people nearby, it will chase and bite those who come near by.
+- *kAlar* – they were previously identified as “those who are wearing anklets of bravery”; now they are identified as “those whose legs are bitten by dog”.
+- *sidhaigiya pAnaiyar* – Searching everywhere, they will only find a useless broken pot. Previously they ate in a golden pot, but now their state is such that they can not even find a new earthen pot. That too, when some one gives some alms, that will fall through the holes in the pot.
+- *peru nAdu kANa* – Previously, everyone will bring offerings to them and wait at their entrance for 6 months, 1 year and so on, unable to gain entry; in contrast, now everyone can see them. Another explanation – since they lived a royal life previously and then became poor, everyone will come to see their transformation.
+
+Does this transformation happen in a subsequent birth?
+
+- *immaiyilE* – in the same birth where they lived a royal life before.
+- *pichchai* – Previously they would give smaller kingdoms to other regional kings; now all they expect is little bit of alms.
+- *thAm koLvar* – Previously, when regional kings bring them gifts, they will collect those gifts through their representatives, since it hurts their ego to accept from certain people; now, they accept themselves without seeing who is giving.
+
+This being the worth of worldly kingdoms,
+
+- *thirunAraNan thAL* – periya thirumozhi 6.9.1 “*idar keduththa thiruvALan iNaiyadi*” (the divine feet of SrIman nArAyaNan who removed the sorrows of rudhra). Approach the divine feet of SrIman nArAyaNan and be uplifted. mathsya purANam “*thathra nArAyaNa SrImAn mayA bhikshAm prayAchitha:*” (rudhra says – I begged that SrIman nArAyaNan for alms). Other than emperumAn, there is no other refuge for those who beg with a pot (shell/skull) in their hand; periya thirumozhi 3.4.2 “*OttUNozhiththa*“van (one who eliminated the need to beg with pot/shell).
+- *thAL* – When bharathAzhwAn was asked “when will you be relieved of internal agony?”, he replied as in SrI rAmAyaNam ayOdhyA kANdam 98.8 “*yAvanna charaNau bhrAthu: pArthivavyanjanAnvidhau SirasA dhArayishyAmi…*” (Until I behold the divine feet of my brother SrI rAma who has all qualities of being a king, I will not have peace), “When perumAL is crowned with suitable throne for him \[being the lord\], and I being crowned with suitable throne for me \[being the servitor\], my distress will be removed” – such divine feet. This is explained in perumAL thirumozhi 10.7 “*arasamarndhAn adi sUdum arasu*” (the crown of the lotus feet of SrI rAma being the emperor). kulaSEkarAzhwAr desires to be living at the divine feet of emperumAn.
+- *kAlam peRa* – Even if it is a small moment, one should come as early as possible. One cannot postpone this to the next day since “*jIvitham maraNAntham hi jarAnthE rUpa yauvanE \| sampadhaScha vinASAnthAjAnan kOdhruthimApnuyAth \|\|*” (life ends with death, youth ends with old age, wealth ends with destruction – how can the one who knows this be fearless?). Thus one should not say “I will surrender unto emperumAn tomorrow”; garuda purANam pUrva 222.22 “*yanmuhUrtham kshaNam vApi vAsudhEvO na chinthyathE \|  sA hAnisthanmahachchidhram sA bhrAnthis sA cha vikriyA \|\|*” (if in a muhUrtha \[48 minutes of our time\] or in a moment vAsudhEva is not thought of, that is a great loss; that is great sorrow; that becomes illusory; that is deterioration) – such lapse in thinking for a moment leads to the disaster of making him to be non-existing as said in thaiththirIya upanishath “*asannEva*“. “*thanmahachchidhram*” (great sorrow) – this leads to disaster. “*sA bhrAnthi*:” (confusion) – this is *viparItha gyAnam* (adverse knowledge). “*sA vikriyA*” (deterioration) – this is prohibited conduct.
+- *sindhiththu* – Don’t give reason that there is nothing \[no tool\] to reach him \[mind is present\]; Use the faculty (mind) that was given by him for him; when this is understood in the heart, one can meditate; SrIvishNu purANam 1.17.78 “*smruthOyachchathiSObanam*” (what is the difficulty in thinking about bhagavAn?).
+- *uymminO* – such meditation ends with the goal \[of upliftment\]. Since AzhwAr thinks that all should get this benefit, he is telling this to all \[in plural\].
+- *uymminO* – If there is no \[care for\] *adi* (feet, root), one (devotee, plant) will become dry; so one should care for the *adi* (feet, root) and be uplifted/revived.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case, approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
+
+*oru nAyagamAy Oda ulagudan ANdavar*  
+*karu nAy kavarndha kAlar sidhaigiya pAnaiyar*  
+*peru nAdu kANa immaiyilE pichchai thAm koLvar*  
+*thirunAraNan thAL kAlam peRach chindhiththuymminO*
+
+Those emperors who are conducting supremely independent empire, fitting firmly in the world and protecting their kingdom, (when their wealth gets destroyed, would beg in the night) have their leg bitten by black dog , having a broken and discarded pot (shell/skull) for begging, will accept alms themselves to be seen by the people of this great earth (which was once ruled by them). (Since aiSwaryam (worldly wealth) is temporary,) meditate upon the eternally wealthy lord nArAyaNan’s divine feet immediately, without wasting any time and be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**पहला पाशुरम –**
+
+*ऒरु नायकमाय् ओड उलगुडन् आण्डवर्*  
+*करु नाय् कवर्न्द कालर् सिदैगिय पानैयर्*  
+*पॆरु नाडु काण इम्मैयिले पिच्चै ताम् कॊळ्वर्*  
+*तिरुनारणन् ताळ् कालम् पॆऱच् चिन्दित्तुय्म्मिनो।*
+
+जो सम्राट इस संसार में सुदृढ़ता से स्थापित होकर, अपने राज्य की रक्षा करते हुए एक परम स्वतंत्र साम्राज्य का संचालन कर रहे हैं, वही सम्राट, जब उनका सारा वैभव नष्ट हो जाता है, तब रात के अंधेरे में भीख मांगते हैं। उनके  स्थिति यह हो जाती है कि उनके पैरों को काले कुत्ते काट रहे होते हैं, भीख माँगने के लिए उनके हाथ में एक टूटा बर्तन (कपाल) होता है जो व्यर्थ मानकर फेंका गया हो, और वे इस महान पृथ्वी के लोगों (जिन पर कभी उन्होंने स्वयं राज किया था) के सामने स्वयं भीख स्वीकार करते हैं। (चूंकि ऐश्वर्य यानी सांसारिक धन अस्थाई है) इसलिए बिना कोई समय व्यर्थ किए, तुरंत उन शाश्वत रूप से समृद्ध भगवान नारायण के दिव्य चरणों का ध्यान करें और अपना उद्धार करें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। मिगप् पॆरिय सक्करवर्त्तिगळे पिक्षै ऎडुत्तु वरुन्दुवार्गळ्। आदलाल् नम्मुडऩ् इयऱ्कैयाऩ सम्बन्दमुडैय, ऎप्पॊऴुदुम् सॆल्वत्तैयुडैय नारायणऩ् तिरुवडिगळै अडैयुङ्गळ् ऎऩ्गिऱार्।
+
+*ऒरु नायगमाय् ओड उलगुडऩ् आण्डवर्*  
+*करु नाय् कवर्न्द कालर् सिदैगिय पाऩैयर्*  
+*पॆरु नाडु काण इम्मैयिले पिच्चै ताम् कॊळ्वर्*  
+*तिरुनारणऩ् ताळ् कालम् पॆऱच् चिन्दित्तुय्म्मिऩो*
+
+ऎल्लावऱ्ऱुक्कुम् तलैवराय् नॆडुङ्गालम् नडक्कुम्बडि उलगत्तुडऩ् पॊरुन्दि राज्यम् नडत्तियवर्गळ् अन्द ऐच्वर्यम् तीर्न्दवुडऩ् पिक्षैयॆडुक्कप्पार्त्तु अन्द समयत्तिल् कऱुत्त नायाले कव्वप्पट्ट कालैयुडैयवर्गळाय् उबयोगमऱ्ऱ पाऩैयैप् पात्रमागक् कॊण्डु इन्दप् पॆरिय पूमियिल् ऎल्लारुम् काणुम्बडि इन्दप् पिऱवियिलेये पिच्चै ऎडुप्पार्गळ्। इप्पडि इव्वुलग ऐच्वर्यम् निरन्दरमाग इल्लाददाल्, ऎप्पॊऴुदुम् सॆल्वत्तुडऩ् इरुक्कुम् नारायणऩुडैय तिरुवडिगळै कालम् ताऴ्त्तामल् उडऩे निऩैत्तु उज्जीवऩत्तैप् पॆऱुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+१.पासुरम्- ई पासुरदल्लि आऴ्वार् ऒंदु दिन राजरु कूड तम्म राज्यवन्नु कळॆदुकॊंड, भिक्षाटनॆ माडिकॊंडु शोचनीयवागि बाळुत्तारॆ ऎंदु तिळिसुत्तारॆ. आदुदरिंद, शाश्वतवागि श्रीमंतनाद तिरुनारायणन पादकमलवन्नु समीपिसि उन्नति हॊंदिरि ऎंदु हेळुत्तारॆ.
+
+ऒरुनायगमाय् ओड उलगुडन् आन्डवर्  
+करु नाय् कवर्न्दद कालर् सिदैगिय पानयर्  
+पॆरु नाडु काण इम्मयिले पिच्चै ताम् कॊळ्वर्  
+तिरुनारणन् ताळ् कालम् पॆरच् चिंदित्तुय्मिनो॥
+
+  
+ऒंदु कालदल्लि जगत्तिगॆ संपूर्णवागि हॊंदिरुव राजरु तम्म राज्यवन्नु अत्यंत स्व स्वातंत्र्यदिंद आळुत्ता ,तम्म राज्यद प्रजॆगळन्नु रक्षिसुत्तिद्दरु. अदे राजरु तम्म राज्यवन्नु कळॆदुकॊंड, भिक्षाटनॆ माडलु रात्रिय वेळॆ होगुत्तिद्दाग, कत्तलॆयल्लि करि नायि अवर कालुगळन्नु कच्चितु.आग अवर भिक्षॆ पात्रॆ कॆळगॆ बिद्दु ऒडॆदुहोदाग,प्रजॆगळॆल्ला बंदु नोडिदरु. ऒंदु कालदल्लि राजनागिद्दवनु ईग भिक्षुकनागिरुवुदन्नु कंडरु! ऐश्वर्य तात्कालिकवादद्दु. यावत्तू समयवन्नु व्यर्थ माडदे शाश्वतवागि श्रीमंतनाद श्रीमन् नारायणन पादकमलवन्नु ध्यानिसि उन्नति हॊंदिरि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “पॆद्द पॆद्द राजुलु, चक्रवर्तुलु एदो ऒक रोजु तम राज्यान्नि कोल्पोयि  बिक्षाटन चेसुकुंटू दीनमैन जीवितान्नि गडिपिन संदर्भालु ऎन्नो उन्नायि. काबट्टि, नित्य ऐश्वर्य वंतुडैन तिरुनारायणुडि (श्रीमन्नारायण) दिव्य पादालनु चेरुकोंडि मरियु उद्धरिंपबडंडि” अनि आळ्वारु विवरिस्तुन्नारु.
+
+ऒरु नायगमाय्‌ ओड उलगुडन् आण्डवर्  
+करु नाय्‌ कवर्‌ंद कालर् शिदैगिय पानैयर्  
+पॆरु नाडु काण इमैयिले पिच्चै तां कॊळ्वर्‌  
+तिरुनारणन् ताळ्‌ कालम्पॆऱ च्चिंदित्तुय् मिनो
+
+ई भूमिपैन स्वतंत्र साम्राज्यालनु एलुतुन्न अत्युन्नतमैन  राराजुलु कुडा वाळ्ळ संपदनु कोल्पोयि, रात्रुल्लो नल्ल कुक्क करिचिन काळ्ळतो, विरिगिन बॊच्चॆ चेतिलो पट्टुकॊनि अडुक्कुटुंटारु. ऒकप्पुडु आ गॊप्प साम्राज्य प्रजलनु एलिन वारु, वारि मुंदे भिक्ष ऎत्तुकुंटारु.  प्रापंचिक  ऐश्वर्यमु तात्कालिकमु, काबट्टि समयं वृधा चेयकुंडा वॆंटने नित्य संपन्नुडैन नारायणुनि दिव्य पादाल यंदु ध्यानिंचंडि उद्धरिंचबडंडि.
+</details>
 </details>
 </details>

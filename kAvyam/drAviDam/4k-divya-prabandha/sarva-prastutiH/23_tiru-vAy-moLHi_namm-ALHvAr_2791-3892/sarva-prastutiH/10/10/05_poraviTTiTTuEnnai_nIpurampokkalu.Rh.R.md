@@ -1,7 +1,6 @@
 +++
 title = "०५ पोरविट्टिट्टुऎन्नै नीपुरम्पोक्कलुऱ्ऱाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८६ - ०५</summary>
 
 पोरविट्टिट्टुऎन्नै नीपुरम्पोक्कलुऱ्ऱाल् पिन्नैयान्  
@@ -36,7 +35,7 @@ as if it were water vaporized by hot iron.
 आदवने.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वत्तो मां त्वम् अपोह्य चिन्तयसि चेद् गन्तुं बहिस् तर्ह्य् अहं
 कं वाश्रित्य किम् अत्र हन्त किम् अहं वाच्यं मदीयं च किम् ।
@@ -173,5 +172,141 @@ Alas! what am I and what is mine?
 \(i\) The Āḻvār deplores his sad plight; he feels that he has been woefully despised by the Lord, despite His role as the great Universal Protector and His omnipotence, reducing him to the unenviable predicament in which he finds himself nowhere. Neglected by the Lord, the Āḻvār betrays his utter helplessness, neither he nor any one else can help him. And so, he feels done up.
 
 \(ii\) Even as the red-hot iron, dipped in water, drinks all that water, needed to cool it down effectively, the Lord exhibited His exquisite charm to the Āḻvār, so as to entice his soul and consume it, in full.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIra – to be cured (of its fever)  
+irumbu – iron  
+uNda – drank  
+nIradhu – like water  
+en Aruyirai – my AthmA’s  
+Ara – fully (to cure the fatigue)  
+paruga – to drink  
+enakku – for me  
+ArA – insatiable  
+amudhAnAyE – you became nectar;
+
+(this being the case)  
+nI – you (who revealed yourself to let me enjoy you knowing your greatness and to lead me to the goal)  
+pOra vittu – discarding it (after destroying it)  
+ittu – abandoning me (like an insentient object will be abandoned)  
+ennai – me (who has no other refuge)  
+puRam – in worldly pleasures which is outside (of you)  
+pOkkal uRRAl – if you think about doing it  
+pinnai – subsequently (after being abandoned by you who are omnipotent)  
+yAn – I (who am incapable)  
+AraikkoNdu – with who else (who will lead me to the goal)  
+eththai – which goal  
+andhO – alas! (will attain);  
+enadhu enbadhu en – I have no faculties which can be claimed as mine  
+yAn enbadhu en – there is no independent doer to be claimed as I.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just as iron drank water to cure its heat, to eliminate the fatigue of my AthmA, you became the insatiable nectar for me to drink fully; if you think about discarding and abandoning me and making me to engage in worldly pleasures which is outside of you, subsequently which goal will I attain, and  with who else; alas! I have no faculties which can be claimed as mine and there is no independent doer to be claimed as I. Implies that there is nothing left. AzhwAr becomes sad in saying the contrary words “*AraikkoNdu eththai*“. Also implies that AzhwAr is saying “You revealed your enjoyability to fully drink me as said in ‘*irumbuNda nIrpOl en AthmAvai muRRap paruginAn*‘ “.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pOra vittu ittu* – Abandoning me and pushing me away from you.
+- *ennai* – I, who have no other refuge.
+- *nI* – You, who brought me up to this level starting from srushti (creation); you who are the protector of all.
+- *ennai* – I, who am the ultimate state of ignorance and inability.
+- *nI* – You, who are complete in knowledge and ability. It looks like pushing someone who is not able to reach the shore, in to the river.
+- *ennai nI* – There is one person who is blind and lame; there is another person who has fit eyes and legs; AzhwAr is asking “who will lead whom?” As said in jithanthE sthOthram “*naiva kinchith parOkshanthE prathyakshOsi na kaSchith*” (There is nothing that you are unaware of; you are not known by anyone).
+- *nI* – You, who are said as in nAnmugan thiruvandhAdhi 60 “*AL pArththuzhi tharuvAy*” (searches for devotees) and thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *puRam pOkkal uRRAl* – If you are determined to engage me outside of you. If you abandon me considering that I can take care of my own destiny.
+- *pinnai yAn Araik koNdu eththai* – After being abandoned by you who are omnipotent, what means can I, who am unable, pursue, and to attain what goal? AzhwAr is saying “*Arai*” (by whom) to indicate that the goal can be attained with the help of a sentient being and not merely with insentient activities \[such as karma, gyAna, bhakthi yOgam\].
+- *andhO* – It is sad that I have to advice you who said in SrI bhagavath gIthA 18.66 “*mAm Ekam SaraNam vraja*” (surrender unto me only)!
+- *enadhu enbadhen yAn enabdhen* – AzhwAr is saying “I am gone”.
+- *nIr …* – Just as a hot iron \[object like rod\] will absorb the water to reduce its fever \[heat\], you showed your perfectly enjoyable nature and captivated me, to fully enjoy my AthmA, .
+- *en Ar uyirai Arap paruga* – I thought you united with me to eliminate my fatigue; but it seems that you showed yourself to me to eliminate your own fatigue. You showed yourself to me for your own sake. Alternative explanation – vibhakthi vyathyayam (case should be changed) \[i.e. Aruyirai should be changed to Aruyir – dhvithIyA vibhakthi (accusative case) should be changed to prathamA (nominative case)\]; to have my AthmA drink you fully; in this case, it will mean “Just as hot iron will drink water to eliminate the heat, oh one who previously remained perfectly enjoyable for me and allowed me to drink you to eliminate all my heat!” \[in the first explanation, emperumAn is equated to hot iron and in the alternative explanation, AzhwAr is equated to hot iron\]
+- *enadhu enbadhen yAn enbadhen* – When asked “If the result is yours, should you also not have a part in the means?” AzhwAr says “Is there any separate faculty for me? Is there an entity named ‘I’ which can remain separate from you? Is there anyone else other than the SarIri (AthmA) who can protect the SarIra (body)? \[Here bhagavAn is AthmA and AzhwAr is the body\]”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
+
+*pOra vittittu ennai nI puRam pOkkal uRRAl pinnai yAn*  
+*Araik koNdu eththai andhO enadhenbadhen? yAnenbadhen?  
+thIra irumbuNda nIradhu pOla en Aruyirai  
+Arap paruga enakku ArAvamudhAnAyE*
+
+Just as iron drank water to cure its heat, to eliminate the fatigue of my AthmA, you became the insatiable nectar for me to drink fully; if you think about discarding and abandoning me and making me to engage in worldly pleasures which is outside of you, subsequently which goal will I attain, and  with who else; alas! I have no faculties which can be claimed as mine and there is no independent doer to be claimed as I. Implies that there is nothing left. AzhwAr becomes sad in saying the contrary words “*AraikkoNdu eththai*“. Also implies that AzhwAr is saying “You revealed your enjoyability to fully drink me as said in ‘*irumbuNda nIrpOl en AthmAvai muRRap paruginAn*‘ “.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎऩक्कु मिगवुम् इऩियवऩाग इरुन्दुम् ऎऩ्ऩै नी विलक्किऩाल् ऎऩक्कु ऒरु उज्जीवऩम् उण्डो ऎऩ्गिऱार्।
+
+*पोर विट्टिट्टु ऎऩ्ऩै नी पुऱम् पोक्कल् उऱ्ऱाल् पिऩ्ऩै याऩ्*  
+*आरैक् कॊण्डु ऎत्तै अन्दो ऎऩदॆऩ्बदॆऩ्? याऩॆऩ्बदॆऩ्?*  
+*तीर इरुम्बुण्ड नीरदु पोल ऎऩ् आरुयिरै*  
+*आरप् परुग ऎऩक्कु आरावमुदाऩाये*
+
+तऩ् काय्च्चल् तीरुम्बडि इरुम्बु उऱिञ्जिऩ नीरैप्पोले ऎऩ् आत्माविऩ् वरुत्तम् तीरुम्बडि मुऴुवदुमागप् परुगुगैक्कु ऎऩक्कु आराद अमुदमाऩाये। नी विलक्कि विट्टु अनादरित्तु ऎऩ्ऩै मऱ्ऱ विषयङ्गळिले पोक्क निऩैत्ताल्, पिऩ्बु नाऩ् मऱ्ऱु आरैक्कॊण्डु ऎन्दप् पलऩैप् पॆऱुवेऩ्? ऐयो! ऎऩ्ऩदु ऎऩ्ऱु सॊल्वदऱ्कु ऎन्द उबगरणमुम् इल्लै। नाऩ् ऎऩ्बदऱ्कु स्वदन्द्रऩ् इल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नीनु नन्नन्नु दूरमाडिद कारण नन्न स्वतः प्रयत्नदिंद नानु निन्नन्नु पडॆयबल्लॆ ऎंबुदागिद्दरॆ नानु नन्नदु ऎंब यावुदादरू स्थितियुंटॆ? नानु ऒडनॆ नाशवागुत्तेनॆ.”  
+***प्पोरविट्टिट्टॆन्नै नी पुऱम् पोक्कलुत्ताल्, पिन्नै यान्  
+आरैकॊण्डु ऎत्तै अन्दो ऎनदॆन्बदॆन् यानॆन्बदॆन्,  
+तीर इरुम्बुण्ड नीरदुपोल ऎन्नारुयिरै  
+आर प्परुग , ऎनक्कारावमुदानाये ॥***  
+काद कब्बिणवु नीरन्नु तक्षण हीरुवंतॆ, नन्न आत्म तृषॆयन्नु तणिसलु नीनु सरिसाटियिल्लद अमृत, नानु निन्नन्नु संपूर्णवागि कुडिदुबिट्टिद्देनॆ. नीनु नन्नन्नु व्यर्थवागि निन्निंद हॊरतागिरुव ई लौकिक आनंददल्लि व्यस्तवागलु ऎसॆदुबिट्टरॆ, नानु याव गुरियन्नु मुट्टुत्तेनॆ? मत्तु यार जॊतॆयल्लि इरुत्तेनॆ? अय्यो! नन्न हत्तिर नन्नदु ऎंदु हेळिकॊळ्ळलु याव वस्तुवू इल्ल. नानु ऎंदु हेळिकॊळ्ळलु याव स्वतंत्रवागि कार्‍यवन्नु माडुव आत्मवू इल्ल. इदर अर्थ इल्लि बेरेनू उळिदिल्ल. आळ्वाररु तद्विरुद्धवागि अत्यंत निराशॆगॊंडु हेळुत्तारॆ, “आरैक्कॊण्डु ऎत्तै” मत्तु आळ्वाररु हेळुत्तारॆ, “इरुम्बुण्ड नीर्‌पोल् ऎन् आत्मावै मुऱ्ऱ परुगिनान्” ऎंदरॆ “नीनु नन्नन्नु पूर्तियागि आनंदगॊंडु कुडिदुबिट्टिद्दीय” ऎंदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **“ना स्वंत प्रयत्नंतो नेनु निन्नु साधिंचगलननि भाविंचि नीवु नन्नु विडिचिपॆडिते ऎला? ‘नेनु’, ‘नादि’ अन्नदि एमैना उंदा? नेनु पतनमै पोतानु”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+पोर विट्टिट्टु ऎन्नै नी पुऱं पोक्कल् उऱ्ऱाल्‌ पिन्नै यान्‌  
+आरै क्कॊंडॆत्तॆ अंदो  ऎनदॆन्बदॆन्‌? यानॆन्बदॆन्?  
+तीर इरुंबुंड नीरदु पोल ऎन्नारुयिरै  
+आर प्परुग ऎनक्कु आरावमुदानाये
+
+इनुमु तन वेडिनि तग्गिंचुकोडानिकि नीटिनि त्रागिनट्लुगा, ना आत्म यॊक्क अलसटनु तीर्चि तृप्तिपरचडानिकि नीवु तेनॆला मारि वच्चावु; नन्नु विस्मरिंचि विडिचिपॆट्टि, नी वॆलुपल उन्न ई प्रापंचिक सुखाललो नन्नु निमग्न परचालनि नीवु भाविस्ते, इक नेनु एमि साधिस्तानु? ऎवरितो साधिस्तानु; अय्यो! नादि अन्न स्वातंत्य्रमु मरियु नादि अनि नेनु चॆप्पुकोदगिनदि ना वद्द एमी लेदु. “आरैक्कॊंडु ऎत्तै“ अने विरुद्धमैन पदालनु प्रयोगिंचि बाध पडुतुन्नारु.  “इरुंबुंड नीर्पोल् ऎन् आत्मावै  मुऱ्ऱ परुगिनान्” – नन्नु संपूर्णंगा त्रागि नी आनंदान्नि वॆल्लडि चेशारनि आळ्वारु चॆप्पिनट्लुगा सूचिस्तुंदि.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ नामङ्गळायिर मुडैय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३१ - ११</summary>
 
 नामङ्ग ळायिर मुडैयनम्बॆरु माऩटिमेल्,  
@@ -14,7 +13,7 @@ title = "११ नामङ्गळायिर मुडैय"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > नाम-सहस्रवतो ऽस्मत्-स्वामिनश् चरणयोर् उपरि, क्षेम-शालि-सुन्दर-कुरुकापुरी-शठकोपेन ज्ञात्वोक्ते ।  
 > नाम्नां सहस्र एतद्-दशकं तिरुवल्लवालि, क्षेमवति तेन्नगरे ऽभिदधाना उत्कृष्टा जनित्वैव ॥ ११ ॥
@@ -36,7 +35,7 @@ if they are born in this world they will have happy lives:
 साविर मगळन्नुळ्ळ नम्म स्वामिय तिरुवडिगळन्नु कुरितु भूवासिगळ मेल्मॆयन्नु गुरियागिट्टुकॊण्ड सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) चॆन्नागि अरितुकॊण्डु हेळिद ऒन्दु साविर नामगळ पाशुरगळल्लि ई हत्तन्नु तिरुवल्लवाळ् ऎम्ब, लोककल्याणदिन्द कूडिरुव सुन्दरवाद तिरुनगरिय मेलॆ हेळुववरु हुट्टिदागिनिन्दलू श्रेष्ठरे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उद्दिश्याख्या दश-शत-यजस् स्वामिनो ऽस्माकम् [[अङ्घी|अङ्घ्री]]
 ज्ञात्वा क्षेमोज्ज्वल-सु-कुरुका-[[घोट्|??]]-शठारि-प्रणीते ।
@@ -108,19 +107,19 @@ Those that recite this decad will indeed gain fame and distinction, not attainab
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकस्याभ्यासे शक्ताः संसारे स्थित्वेव भगवद्-गुणानुभवेन सर्वेभ्य उत्कृष्टा भवेयुरित्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 नामेत्य् आदि - "देवो नाम-सहस्रवान्" (भारते) इत्य् उक्त-प्रकारेण, गुण-चेष्टित-वाचकैर् नामभिर् युक्तत्वात् सर्वेश्वरत्वेन प्रसिद्धस्य । अस्मद् इति प्रसिद्धिः । स्वामिनः - सर्वेश्वरस्य । चरणयोर् उपरि क्षेम-शालि - बहिर् विद्यमानानि पाद-बन्धनानि विहाय, तच्-चरणाव् एव स्वस्य रक्षकत्वेनाश्रितवता सूरिणा । ज्ञात्वोक्ते नाम्नाम् सहस्रे एतद्-दशकम् - तस्य श्री-नाम-वद् गुण-चेष्टादीनाम् प्रतिपादके सहस्रे विचार्योक्तम् । नाम्नाम् सहस्रे ऽभिधीयमाने यथा तस्य गुणाः प्रकाशेन तथा ऽनेनापि तस्य गुणाः प्रकाशेरन् । एतद्-दशकम्, तिरुवल्लवाल्-संज्ञके क्षेमवति तेन्नगरे योजयित्वा ऽभिदधानाः । तेन्नगरम् नाम सुन्दर-नगरम् इत्य् अर्थः । उत्कृष्टा जनित्वैव - एकस्य जन्मापेक्षया ऽपकर्षस्याभावे ऽपि तस्य नाना जन्मा भूत्वा प्रकाशमानतया यथा वर्धन्ते तथैते ऽप्य् अत्र भगवदनुभव-सद्भावात् श्रीमन्तः । "शीतम् एवानुभवन्तो दिव्येभ्यो ऽपि श्रीमन्तः" (तिरुविरु ७६, भगवान् के) इत्य् उक्तम् । एतद्-दशकाभ्यासे शक्ताः, अहम् इव तद्-आवास-देशम् गन्तुम् उद्यम्य बल-हान्या मध्ये मार्गम् पतित्वा दुःखम् अननुभूयाभिमत-स्थलेषु प्रविश्यानुभवम् लभेरन् । एतेषाम् जन्मनाम् कर्म-निबन्धनत्वे ऽपि तद्-अर्थत्वान् मुक्त-शरीराद् अपि श्लाध्यानि । आश्रितार्थम् भगवदवतार-वत् श्लाध्यम् इति भावः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गति:
 अन्यं मुनिः प्रतिहतस्तत एव खेदात् गन्तुं प्रवृत्तमनसाऽपि तु दिव्यदेशम् । तद्भोग्यतामभिदधत्तदधीशपादौ यायां कदेत्यकथयन्नव मे स दैन्यम् ||४६ ॥
@@ -134,7 +133,7 @@ Those that recite this decad will indeed gain fame and distinction, not attainab
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थ प्रेमीजन, संसार में रहकर ही गुणानुभव द्वारा सब से श्रेष्ठ बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -208,5 +207,92 @@ Those that recite this decad will indeed gain fame and distinction, not attainab
 (ई नवमदशकद सारांश)- 
 ई ऒम्बत्तनॆय दशकदल्लि-श्री शठारिमुनिवररु नायिकावस्थॆ यन्नु पडॆदु तिरुवल्लवा ऎम्ब श्री संवृद्धिपुरदल्लिरुव स्वामिय सर्शन - तत्पादसेवा - तद्दु णानुभव - तदीय पुष्पलाभ - 
 - तत्त्वपाश्रयत्व - तन्नामसङ्कीर्तनादिगळु तनगॆ ऎन्दिगॆ उण्टागु वुवो ऎन्दु तन्न अपेक्षितगळन्नु तन्न सखिजनरिगॆ हेळुत्तिरुवुदागि भाविसि-ई क्रमवन्नु वर्णिसि इरुत्तारॆ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are experts of this decad, are best among everyone even while being in samsAram (material realm)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the end, AzhwAr explains the result of this decad as those who can recite this decad are born with qualification to enjoy bhagavAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAmangaL Ayiram udaiya – having thousand names (which are amSam (representation) of the priamary name “nArAyaNan”, as said in “*pErAyiram koNdadhOr pIdudaiyan nArAyaNan*“)  
+nam perumAn – sarvESvaran who can be surrendered by everyone claiming “our lord”, his  
+adi mEl – on divine feet
+
+(while AzhwAr could not enjoy him as desired)  
+sEmam – the firm faith in the form of intelligence of being the bestower of tranquillity  
+koL – having  
+then – orderly  
+kurugUr – the leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+therindhu – analysed and determined (that “these divine feet are the refuge”)  
+uraiththa – mercifully spoke  
+nAmangaL – like divine names which describe him  
+AyiraththuL – among the thousand pAsurams  
+ivai – these  
+paththum – ten pAsurams  
+thiruvallavAzh – thiruvallavAzh  
+sEmam koL – protective  
+then – beautiful  
+nagar mEl – on this town  
+seppuvAr – those who can recite  
+piRandhu – being connected with the material body  
+siRandhAr – having the greatness of being able to enjoy bhagavAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is having thousand names, can be surrendered to by everyone claiming “our lord”. nammAzhwAr, the leader of the orderly AzhwArthirunagari, having firm faith in the form of intelligence of such sarvESvaran’s divine feet being the bestower of tranquillity, analyzed, determined and mercifully spoke the thousand pAsurams which resemble the \[thousand\] divine names which describe him. Those who can recite these ten pAsurams which are on the protective and beautiful town thiruvallavAzh, will have the greatness of being able to enjoy bhagavAn even while being connected with the material body.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAmangaL …* – As said in mahAbhAratham “*dhEvO nAma sahasravAn*” (The shining emperumAn who has thousand names), as he is having many divine names which describe his qualities and activities, he is well known as sarvESvaran. nam – familiarity. perumAn – sarvESvaran.
+- *adi mEl sEmam koL* – AzhwAr who gave up all other bondage and held emperumAn’s divine feet as his refuge.
+- *therindhuraiththa nAmangaL AyiraththuL ivai paththum* – Analysed and spoken from the thousand pAsurams which reveal his qualities and activities as revealed by his divine names. Just as one will experience the divine qualities when reciting the thousand names, these pAsurams will also give the same experience. For those who recite this decad which is on the noble town of thiruvallavAzh. thennagar – beautiful town.
+- *siRandhAr piRandhE* – For an AthmA, accepting birth is the lowest point \[since he is forced into it by his karma (deeds)\], but for emperumAn, his birth leads to increasing his radiance; similarly since these devotees are engaged in enjoying bhagavAn right here, they too are the best. Is it not said in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship the cool emperumAn, are greater than the nithyasUris)? Those who can practice this decad, will enter the dhivya dhESams and enjoy emperumAn unlike me who set out to go to his dhivya dhESam and suffered enroute due to lack of strength. Though their birth is due to their karma, since they are meant for him, their bodies are greater than that of mukthAthmAs (liberated souls). They are as great as bhagavAn’s incarnations which are meant for his devotees.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

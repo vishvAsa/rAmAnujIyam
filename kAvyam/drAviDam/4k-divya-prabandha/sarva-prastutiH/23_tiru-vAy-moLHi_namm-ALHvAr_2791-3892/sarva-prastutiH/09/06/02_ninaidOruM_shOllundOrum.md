@@ -1,7 +1,6 @@
 +++
 title = "०२ निनैदॊरुं शॊल्लुन्दॊरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२९ - ०२</summary>
 
 निनैदॊरुं शॊल्लुन्दॊरुम् नॆञ्जु इडिन्दुगुम्  
@@ -14,7 +13,7 @@ title = "०२ निनैदॊरुं शॊल्लुन्दॊरु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > "प्रतिस्मृति प्रतिवचनं मनो-भिदुरं सद् भवति,  
 > कर्मग्राहि-गुणे गीयमाने ऽपि दह्यते मम पूर्ण-प्राणः ।  
@@ -38,7 +37,7 @@ my dear life burns. I do not know how to serve you.
 चिन्तिसलू शक्ति इल्लदवनागिद्देनॆ. कॆरॆकॊळगळन्नू, सुन्दरवाद हूतोटगळन्नू हॊन्दिरुव सुन्दरवाद तिरुक्काट्करै ऎम्बदिव्यदेशदल्लि नॆलॆसिरुव तन्दॆये\! सर्वेश्वरने\! निन्नसौशील्यादि गुणगळु ऎल्लर दुःखगळन्नू होगलाडिसुवन्था स्वभावमळ्ळम. अमगळन्नु मनदल्लि नॆनॆयुवागलू, बायल्लि हेळुवागलू, हाडुवागलू नन्न मनम शिथिलवागि करगुमदु. निनगॆ अत्यन्त प्रियवाद हागू श्रेष्ठवाद नन्न आत्माम तापवन्नु हॊन्दुमदु. निन्न विषयदल्लि नानेकॆ इष्टु प्रेमवन्नु हॊन्दिरुवॆ गॊत्ते स्वामी\! नन्न कैङ्कर्यवन्नु नीनु ऒप्पिसिकॊण्डिरुमदे ननगॆ नीनु माडिरुव दॊड्ड उपकार. अन्थदिन्नॆष्टो इवॆ. अमगळिगॆ लॆख्कविट्टवरारु? नन्निन्दन्तू अमगळन्नु हेळलू साध्यविल्ल. निन्न सौलभ्यवन्नु नॆनॆसलागदष्टु अशक्तनानु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सत्-कासारोपवन-सु-मरुत्-तीर-पुर्यां [[पितमें|पितर् मे]]
 स्मृत्यां स्मृत्यां द्रवति शिथिलं दुःख-हृत्-सद्-गुणानाम् ।
@@ -89,13 +88,13 @@ If I your praise did sing, serve You I know not how I can.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्काट्करै-स्वामिनं प्रति त्वया सह मया कृतं विनियोगं [[स्मर्तु|स्मर्तुं]] क्षमो न भवामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 प्रतिस्मृति - स्मरामीत्य् उपक्रमेत; तस्याः स्मृतेर् निरन्तरानुवृत्तिर् यथा न स्यात् तथा बल-हानिर् अधिका स्यात्, तथापि न विस्मरेत्; पुनरपि स्मरणायोपक्रमेत, न पारयेत्; कतिकालान् स्मरणायोद्युक्तो जातः, कतिकालं निवृत्तः । प्रतिवचनम् - यस्य विषयस्य स्मरणम् एव दुश्शकं तस्य विषयस्य, अभिधानम् अशक्यम् इति न वक्तव्यं किल । "मनः पूर्वो वागुत्तरः" (तै॰ आ॰ १.२३.१) इति गणना नास्ति, "वामनीभूत-वञ्चकेति वदति सर्वदा मम वाक्" (तिरुच्चं॰ वि॰ ४५) इत्य् उक्त-प्रकारेण, अस्य वाक् स्वयं सर्वदा वदेत्; तया वासनया ऽहृदयं सर्वदा वदेत्; सा च कर्ण-मार्गेण अन्तः प्रविश्य चरित्वा, गुणाधिक-विषयत्वाद् मनो नाशयेत् । मनो भिदुरं सद् भवति – मनः कार्त्स्न्येन नष्टं सज्जलं भवति, नद्यां प्रवहन्त्यां तटं भिदुरं सत् पश्चाद् द्रवीभूय यथा गच्छेत्, एकावयवित्वेन द्रष्टुम् अशक्यं सन्नश्यति ।
 
@@ -110,7 +109,7 @@ If I your praise did sing, serve You I know not how I can.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, तिरुकाट्करं दिव्यदेश के स्वामी से आल्वार निवेदन कर रहे हैं कि- प्रभो ! आपके साथ मेरे द्वारा किया गया जो कैंकर्य करने का प्रकार हैं, उसे स्मरण करने में मैं समर्थ नहीं हो रहा हूँ ।
 
@@ -193,5 +192,91 @@ If I your praise did sing, serve You I know not how I can.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s tender solicitude for the Āḻvār, His amazing simplicity and astounding love, exhibited in VIII-7, made it appear that the Āḻvār was His sole concern and He literally doted on him. In trying to recollect, in this decad, the extra-ordinary posture of the Lord, the Āḻvār only finds that he is attempting the impossible. His mind was not equal to the task, giving way right at the beginning, like unto the embankment of the river, swept off by the flood waters, leaving no trace of its former existence. Even when the mind is not active and virtually defunct, the tongue would utter the Lord’s glory mechanically and these words, trickling down the ears to the region of the heart, would only corrode it still further and disintegrate it. How then could the Āḻvār think of serving the Lord, especially when he is struck dumb and insensate, ruminating over the Lord’s erstwhile utterance unto him, “Thee, I shall serve”, reversing the normal order of things?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr tells emperumAn in thirukkAtkarai “I cannot think about the interactions I had with you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sunai koL – having ponds  
+pUm sOlai – having flower gardens  
+then – attractive  
+kAtkarai – in thirukkAtkarai  
+en appA – oh one who is standing as my eternal relative!  
+vinai koL – revealing your activities relating to the great union  
+sIr – qualities such as Seela (simplicity), saulabhya (easy approachability) etc  
+ninai thoRum – thinking about it, every moment  
+nenju – the tool which is used for such thinking  
+idindhu – becoming broken
+
+(such thinking happening due to affection, becoming the target of speech)  
+sollum thoRum – every moment, I speak  
+urugum – the heart will melt and become fluid;
+
+(since that affection does not stop at a limit)  
+pAdilum – even if I tried to sustain myself by singing (as said in thiruvAimozhi 1.7.10 “*pAdi iLaippilam*” (I have no reason to take a break from glorifying his incomparable auspicious qualities))  
+enadhu Ar uyir – my AthmA (self) which is the abode of the senses  
+vEm – became burnt;
+
+(hence)  
+nAn – I (who am like this)  
+unakku Atcheyyum – to perform service to you  
+nIrmai – form/aspect  
+ninaigilEn – unable to even think.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is standing as my eternal relative in attractive thirukkAtkarai which is having ponds in flower gardens! My heart which is the tool for thinking about you, becomes broken and is melting and becoming fluid, every moment I think and speak about your qualities such as Seela, saulabhya etc which are revealed in your activities relating to the great union; even if I tried to sustain myself by singing, my AthmA which is the abode of the senses becomes burnt; I am unable to think about the form/aspect to perform service to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninai thoRum* – He will set out to meditate; but he will lose strength to continue meditating upon emperumAn, still he will not forget; again he will set out to meditate; will not be able to complete; how long did he think? How long did he stop?
+- *sollum thoRum* – It is obvious that what cannot be meditated, can also be not spoken about. \[But how will AzhwAr speak about emperumAn\] Unlike as said in “*mana:pUrvOvAguththara:*” (first in mind and then speech), but as said in thiruvAimozhi 3.8.2 “*kuRaLAgiya vanjanE ennum eppOdhum en vAsagam*” (I will always say “Oh mischievous one who assumed the form of a vAmana!”) AzhwAr’s mouth will always speak about emperumAn; due to this impression, he will speak without even thinking; and that will enter his heart through his ears, soak there and will melt his heart, since it is on emperumAn who has great qualities.
+- *nenju idindhu ugum* – The heart melts and becomes fluid. Just as a flood will erode the banks and consume them as well, the heart dissolved and became invisible.
+- *vinai koL …* – emperumAn‘s auspicious qualities which will eliminate sins. The qualities which eliminate the sins of everyone, ended up destroying me only; alternatively, sIr – simplicity, vinai – activity, that is, emperumAn’s humble interactions which are a result of his simplicity. It is said in SrI rAmAyaNam kishkindhA kANdam 4.18 “*lOkanAtha: purA bhUthvA sugrIvam nAtham ichchathi*” (One who is the lord of the universe, is now desiring to have sugrIva as his leader).
+- *pAdilum* – Other than incoherently speaking, one will enthusiastically sing as well; even while doing that.
+- *vEm enadhu Ar uyir* – Not only my mind, it even burnt the soul which cannot be burnt. Just as snow which cools down everything will wither a lotus only, emperumAn‘s qualities which eliminate the sins of everyone, are harmful to me only.
+- *vEm enadhu Ar uyir* – When SrI bhagavth gIthA 2.24 said “*adhAhyam*” (cannot be burnt), it meant that the AthmA cannot be burnt by fire, but does not apply to bhagavAn’s qualities.
+- *sunai …* – The places which immersed AzhwAr \[in emperumAn\]. Oh one who is present as the eternal relative in thirukkAtkarai which is having ponds and attractive gardens!
+- *ninaigilEn nAn unakku Atcheyyum nIrmaiyE* – I am unable to think how I can serve you.
+- *nAn* – I who remained as said in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdu nAm*” (I am desiring to perform continuous service).
+- *unakku* – To you who are the apt lord. AzhwAr is saying about the way emperumAn humbly interacted with him by saying “*Atcheyyum nIrmai*” due to his (AzhwAr’s) humility \[as it was an intimate, confidential interaction\]. While emperumAn humbly interacted with AzhwAr, AzhwAr is saying in this manner, to not lose this opportunity of expression as well. When embAr was asked “Why is AzhwAr saying that he does not know how to serve emperumAn, while it was emperumAn who humbly served AzhwAr?” embAr replies “will he lose this opportunity of expression also?”
+</details>
 </details>
 </details>

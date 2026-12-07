@@ -1,7 +1,6 @@
 +++
 title = "०६ महिऴ् कॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९६ - ०६</summary>
 
 मगिऴ्गॊळ्दॆय्व मुलोकम् अलोकम्,  
@@ -37,7 +36,7 @@ Come happily to me so I may worship you:
 आनन्दवन्नु पडॆदिरुव देवलोकवन्नू, भूलोकवन्नू, इन्नितर लोकगळन्नू, आनन्दवन्नु तरुव दिव्यज्योतिगळन्नू उण्टुमाडिद स्वामियन्नु \(ये निन्नन्नु\) चिन्तनदल्लियू, मातिनल्लियू, माळ्कॆयल्लियू \(कार्यदल्लियू\) ऎडॆबिडदन्तॆ बहळवागि आनन्दिसि, निन्नन्नु नमस्करिसुवुदक्कागि कृपॆमाडि बा. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आनन्दान्वित-देवतात्म-निवहो लोकश् च लोकेतरः
 [[स्थानन्द|स्वानन्द]]-प्रद-चन्द्र-सूर्य-मुख-सत्-तेजश् च जाता यथा ।
@@ -195,5 +194,89 @@ That I may worship you ever, by word, deed and thought gaily.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Āḻvār to the Lord: My Lord, you made the celestials, full of bliss, the mankind, radiant with knowledge, the luminous Sun aṇd Moon as well as the non-sentient beings, devoid of knowledge. You, who could create this Kaleidoscopic Universe, can surely make me enjoy you wholly, by word, deed and thought and, for this purpose, you should be before me, at all times.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+AzhwAr says to emperumAn “Just like you have created these dhEvas et al (celestial beings, humans, animals, plants etc) to have their own qualities, you should make me enjoy with pleasing words and mind, speech and body which are attached to you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr desires for external experience based on this internal experience.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction. Also explained as – AzhwAr asking emperumAn “Having created dhEvas et al, you should help me enjoy this experience of enjoying you (which is the purpose of creation) externally instead of stopping with internal experience”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr says to emperumAn “Just like you have created dhEvas et al, you should make me enjoy you”. Also explained as AzhwAr saying “Just like you have established a particular aspect in dhEva et al, you should establish the aspect of enjoying you in me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+magizh koL – abundance of joy  
+dheyvam – dhEvathAs (celestial beings)  
+ulOgam –  humans who have shining knowledge  
+alOgam – animals and plants which lack shining of knowledge  
+magizh – joy (acquired through lustre)  
+koL – having  
+sOdhi – being radiant objects  
+malarndha – one who is expanded (as said in thaiththiriya upanishadh “*bahu syAm*” (let me become many))  
+ammAnE – Oh one who is the lord!  
+magizh koL – with love (due to being friendly with you)  
+sindhai – mind/thoughts  
+sol – speech  
+seygai – action  
+koNdu – having  
+enRum – always  
+magizhvuRRu – being blissful without any worries  
+unnai – you (who created such aspects for all my three faculties of mind, speech, body)  
+vaNanga – to experience  
+vArAy – mercifully come here
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who expanded (as said in thaiththiriya upanishadh “*bahu syAm*” (let me become many)) as dhEvathAs (celestial beings) who have abundance of joy, humans who have shining knowledge, animals and plants which lack shining of knowledge and other radiant objects which have joy (that is acquired through lustre)! You made me blissful without any worries to have mind, speech and action which are attached to you and you should mercifully come here to let me experience you. ulOgam and alOgam also indicate chEthana (sentient) and achEthana (insentient) entities \[ulOgam – chith, alOgam – achith\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+periyavAchchAn piLLai beautifully connects “*magizh koL sindhai sol seygai*“.   
+
+- *magizh koL sindhai* – my heart should be filled with love when I hear about you.
+- *sol* – the overflowing words reflecting such love
+- seygai – the action that follows those loving words
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *magizh koL dheyvam* – celestial beings (residing in heaven etc) who have better bhOgya (joy), bhOgOprakaraNa (tools for enjoyment) and bhOga sthAnam (abodes of enjoyment) in comparison with those of humans.
+- *ulOgam* – As said in “*lOkyatha ithi lOka:*” (because it is seen, it is called lOka), achith (insentient matter), which is perceivable through our five senses (eyes, ears, nose, tongue, skin).
+- *alOgam* – alOka – chith (sentient – soul), that which cannot be perceived by our senses and can only be understood through SAsthram.
+- *magizh koL sOdhi* – Those radiant objects. It can be explained as chandhra (moon), sUrya (sun). Oh sarvESvara who created these!
+- *malarndha* – Since it is his own expansion as said in thaiththiriya upanishadh “*bahu syAm*“, AzhwAr says “*malarndha*” (blossomed). brahmam (bhagavAn) with chith (sentients) and achith (insentient) is both cause and effect \[In causal state (before creation), brahmam has chith and achith in subtle state and after creation, chith and achith become manifested in gross state\].
+
+When asked by emperumAn “Whatever you have said is done by me! What should I do now for you?”,
+
+- *magizh koL* … – you should make my heart become joyful by experiencing you; you should make the same to my speech too; my actions should become loving service to you; I too should exclusively experience you and feel blissful; you should arrive here for me to experience you always.
+</details>
 </details>
 </details>

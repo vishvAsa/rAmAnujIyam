@@ -1,7 +1,6 @@
 +++
 title = "०९ मायमरिबवर् मायवर्काळन्रियावरो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०५ - ०९</summary>
 
 मायमरिबवर् मायवर्काळन्रियावरो?  
@@ -14,7 +13,7 @@ title = "०९ मायमरिबवर् मायवर्काळन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मायां जानन्तो मायिनं दासा विना भवेयुः किम्?, दायम् उद्दिश्य सम्बाधमानानाम् एकशतस्य [[नाशायकपञ्चानामर्थे|नाशाय पञ्चानाम् अर्थे]] । देशविदितम् एकः सारथित्वा गत्वा सेनाम्, नाशयित्वा गतवतः समीचीनवार्तां ज्ञात्वापि [[| 112 11|॥ ९ ॥]]
 </details>
@@ -35,7 +34,7 @@ other than Māyavan, the god with magical power?
 आऴ्वाररिगॆ कृष्णावतारद मेलॆ एनोआकर्षणॆ. आ अवतारदल्लि स्वामियु माडिद माया कृत्यगळु ऒन्दे ऎरडे? “पाण्डवरिगॆ पित्रार्जितवागि सेरबेकाद राज्यवन्नु मोसदिन्द कौरवरु अपहरिसिद्दरष्टे\! आ नूरुजन कौरवरन्नू नाशमाडलु, श्रीकृष्णनु तन्नन्नाश्रयिसिद पाण्डवर रक्षणॆगॆ निन्तनु. पाण्डवरिगॆ तन्नन्नु बिट्टरॆ बेरारू गतियिल्ल ऎन्दु अरितु. अवरिगागि, एनन्नू माडलुसिद्धनागि अवरल्लॊब्बनाद अर्जुनन रथवन्नु सारथियागि नडॆसिद. हीगॆ, पाण्डव रिगॆ बॆम्बलवागि निन्तु, कौरवसेनॆयन्नु नाशमाडिद नन्तर स्वस्थानवाद वैकुण्ठक्कॆ मरळिद. ई दिव्यचरितॆयन्नु तिळिदु, श्रीकृष्णन महिमॆयन्नु अरितु, अवन माया कृत्यगळन्नु अनु भविसि, आनन्दिसिदवरु, आ मायगार कृष्णनिगल्लदे बेरारिगॆ दासरागुवरु? ऎन्नुत्तारॆ आऴ्वार रु. पाण्डवरु ऐवरू तन्न प्राणगळॆन्द श्रीकृष्ण. अवरिगागि ऎल्ल सेवॆगळन्नू माडिद अवर कुदुरॆगळन्नू तॊळॆद. अवरिगॆ राज्यवन्नु दॊरकिसुव नॆपदल्लि भूभारवन्नू कळॆद.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आश्चर्याचरितात् स्युर् अद्भुत-विदो दासास् [[ततोन्यस्य|ततो ऽन्यस्य]] किं ?
 हन्तुं दाय-हृद्-एक-भूपति-शतं पातुं सुहृत्-पञ्चकम् ।
@@ -85,13 +84,13 @@ And the heartening word that He went to the Celestium thereafter?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 आश्रितानाम् अर्थे नृसिंहभवनाद् अप्य् अधिकं गुणं सारथ्यवृत्तान्तम् अनुसन्दधाति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 मायां जानन्तः - तस्य व्यापाराः सर्व आश्रितार्थाः, आश्चर्यरूपाश्चेति जानन्तः । मायिनं - दासा विना भवेयुः किम् - आश्रितपरतन्त्रं विना दासा भवेयुः किम् ? । दाय- मुद्दिश्य सम्बाधमानानामेकशतस्य नाशाय - दायप्राप्त्या बाधमानानां दुर्योधनादिदुर्व- र्गाणां नाशाय । दायमुद्दिश्य समबाधन्त स्वं किम् ? अनुकूलानां पाण्डवानां संबाधा स्वस्य संबाधेव भवति । एकशतस्य - एकपंचानाम् - संबाधमानाः, संबाध्यमानाश्चैवं भूताः । एकपंचानामर्थे – दुर्वर्गाः सर्वे तत्र संघीभूताः, एकं सारथि विना कोऽपि नास्त्ये- तेषाम् । स्वमार्गेऽनागच्छतो नाशयित्वा स्वव्यतिरिक्तानजानतः स्वयमधस्स्थित्वाऽरक्षत् । सम्बन्धस्योभयोः शिरसोस्तुल्यत्वेऽपि दुर्बलं शिरोऽवलोक्य रक्षितवान् किल । 'अर्जुनांक- गतौ[^5_9_1]' इत्यादि = मिथः पादयोरुपरि पादौ निधायैकस्मिन्दिने स्थितयोः, 'संजयो द्वार्यागतः ' इत्यवदन्, 'तं प्रवेशयत, एतां स्थितिमवलोक्य प्रीतोऽभवत्, अमित्राणां मनसि भयं यथा स्यात्तथा वक्तुं शक्त एकः, तस्मात्तमाह्वयते 'त्यवदत् । अस्नेहिनां दृष्टिपातोऽयुक्त इव, स्नेहिनां दृष्टिपाते विद्यमानं सामीचीन्यम्, एवं किल पाण्डवविषये तस्य वर्तनम् । देश- विदितमेकः सारथिभूत्वा - 'पार्थ' रथिनमात्मानं च सारथिं सर्वलोकसाक्षिकं चकार' (पेरियति॰ मो॰ ८६७) इत्युक्तप्रकारेण 'अमुकदूत इति वक्तुं योग्योऽतिष्ठत् (पेरियति॰ मो॰ २.२.३) ' । लोके स्वातन्त्र्यपारतन्त्र्ये यत्र व्यव स्थिते, तत्र रहस्ये किल तत्प्रयुज्यते । भर्ता भार्यायाः पादं संवहेत रहस्ये किल । एवं सत्यपि किल जगत्प्रसिद्धं स्वमधश्चकार । गत्वा सेनां नाशयित्वा --- इदं चार्जुनादीनां बाणेन नेति भावः । ' आयुधं न धर्तव्य' मिति प्रार्थितत्वात्सारथ्यं कृत्वा रथचरणेन मर्दि - तवान् । गतवतः समीचीनवार्तां ज्ञात्वापि — स्वस्योपरि शरवर्ष वर्षन्त्या अस्या नीच- भूमेः, स्वागमनं प्रत्युद्गच्छतां स्थानं गत्वा प्रविवेशेति महतीं वार्तां ज्ञात्वापि । ' कृत्वा - भारावतरण' (भारते मौशलपर्वणि) मित्यादि = दुर्योधनादयो यत्र न सन्ति तत्र गत्वा प्रवेशं लब्धवान्किल | प्राक्कृता व्यापाराः सर्वे, स्वस्य स्वातन्त्र्ये सति कृताः किल । स्वरक्षणाय श्रीनखानि वा
 
@@ -102,7 +101,7 @@ And the heartening word that He went to the Celestium thereafter?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आश्रितों के लिये नृसिंह बनने से भी महान् गुण, सारथि बनना है, उसे इस गाथा में अनुसन्धान कर रहे हैं ।
 
@@ -138,5 +137,96 @@ And the heartening word that He went to the Celestium thereafter?
 Oh, what an amazing simplicity! the Supreme Lord of the entire Universe did the mean job of driving Arjuna’s chariot and that too, in public, on the battle field. When, at his sweet will, a superior person condescends to serve a subordinate, it is usually done *in camera*, and not in public. But here is the Divine charioteer, who not only kept Himself open to public gaze in His Incarnate Form as Kṛṣṇa, but even to day stands before us, in His Iconic (worshippable)
 
 Form as ‘Pārtha Sārathi’ (Arjuna’s charioteer) at Triplicane (Tiru-allikkēṇi) in Madras, and as Pāṇḍava Dhūta in Tamilnadu (near Madras) and also in Kāñcī (also in Tamil nadu).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr meditates upon emperumAn‘s act of charioting which is greater than assuming the form of narasimha for the sake of his devotees.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAyam – the portion of the kingdom which is hereditary right for pANdavas  
+seRum – forcefully captured
+
+(due to their cruel nature and foolish nature due to their acts of insult and attempt to kill etc)  
+oru – unique  
+nURRuvar – the hundred brothers starting with dhuryOdhana  
+manga – to perish  
+Or – isolated  
+aivarkku – for the five pANdavas  
+Ay – himself becoming all types of relatives  
+thEsam aRiya – to be popularly known everywhere
+
+(standing between the two armies)  
+Or – unique  
+sAradhiyAy – as a sArathi (charioteer)  
+senRu – moved around  
+sEnaiyai – all the armies  
+nAsam seydhittu – destroyed
+
+(on accomplishing the elimination of earth’s burden)  
+nadandha – revealing how he mercifully returned to his own radiant abode  
+nal vArththai – the good literature of mahAbhAratham  
+aRindhum – even after knowing  
+mAyam – the amazing essence of such mahAbhAratham, which is his being obedient towards his followers  
+aRibavar – those who know  
+mAyavaRku – the amazing emperumAn (who performs menial services to his devotees, disregarding his own greatness)  
+anRi – other than
+
+(anyone else)  
+AL – servitor  
+AvarO – will they become?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn became all types of relatives and renowned, unique charioteer for the five pANdavas who were isolated. and moved around, destroyed all the armies to finish the unique, hundred brothers starting with dhuryOdhana who forcefully captured the portion of the kingdom which is hereditary right for pANdavas; even after knowing the good literature of mahAbhAratham which reveals how he mercifully returned to his own radiant abode, will those who know the amazing essence of such mahAbhAratham, which is his being obedient towards his followers, become servitor of anyone?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyam aRibavar* – Those who know that all his acts are for the sake of his followers and are amazing.
+- *mAyavaRku AL anRi AvarO* – Would they become servitor of anyone other than the one who is totally dependent on his followers?
+- *thAyam seRum oru nURRuvar manga* – To destroy the evil dhuryOdhana et al due to their refusal to fulfil the pANdava’s hereditary rights. \[Why should he destroy them?\] Did they trouble krishNa himself? krishNa considers their troubling pANdavas who are favourable towards him, as troubling himself.
+- *oru nURRuvar, Or aivar* – This is how those who trouble and those who are troubled remain.
+- *Or aivarkkAy* – While all the evil forces have ganged up together, the pANdavas remain with the sArathi (krishNa, the charioteer) as their only support. He destroyed those who did not follow him and protected those who knew none other than him alone, by minimising his own stature for them. While the pANdavas and dhuryOdhana et al had the same relationship with emperumAn, he protected those who bowed their heads at him. mahAbhAratham udhyOga parvam “*arjunAnga gathau pAdhau kESavasya upalakshaya \| arjunasya thu krishNAyA: subhAyA: cha angagAvupau \|\|*” (I saw, krishNa’s divine feet on arjuna’s lap and arjuna’s feet on the lap of dhraupathi, the most chaste woman) – when krishNa and sathyabAmA, and arjuna and dhraupathi, were resting privately, the guards came in and informed “sanjaya has arrived”, krishNa said “let him, in; he would be rejoiced seeing this; also, he will narrate it beautifully to break the hearts of the unfavourable ones; so, allow him to come inside”. Just as the unfavourable ones cannot see such intimate moments, favourable ones cannot miss out on the joy on seeing them; this is how he remained with pANdavas.
+- *thEsam aRiya Or sAradhiyAy* – As said \[by [emperumAnAr\]]( in SrI gIthA bhAshyam “*pArtham rathinam AthmAnam cha sArathim sarvalOka sAkshikam chakAra*” (Having arjuna as the master of the chariot and himself as sArathi (charioteer)), and in periya thirumozhi 2.2.3 “*innAr thUdhan ena ninRAn*” (he stood to be identified as pANdavas’ messenger). Generally, we observe that svAthanthriyam (independence) and pArathanthriyam (dependence) are manifested in uncertain places and in private only; \[example\] the husband massages his wife’s feet in private only. Still, emperumAn placed himself at a subservient position \[to arjuna\] to be well known to the world.
+- *senRu sEnaiyai nAsam seydhittu* – AzhwAr is saying that it was not the arrows of arjuna et al which killed the enemies. As he was prayed to \[and had vowed\] not to take up arms during the battle, he killed the enemies just by riding the chariot in a skillful manner.
+- *nadandha nal vArththai aRindhumE* – Even after knowing the great message that he left this lowly earth where he was attacked with a rain of arrows and ascended to his divine abode of paramapadham where those who are eager to see him were waiting for his arrival. mahAbhAratham mausala parvam “*kruthvA bhArAvatharaNam …*” (after accomplishing the task of eliminating the burden of earth, krishNa ascended to paramapadham) – he reached the abode where dhuryOdhana et al \[impure AthmAs\] don’t exist.
+
+He did all the previous acts \[as explained in previous pAsurams\], while he was supremely independent. In narasimhAvathAram, he at least had his nails for his protection; it is not like that here; he transformed himself to be totally subservient to his followers; instead of caring for his own divine body, he accepted the arrows of the enemies; will the previously explained qualities match his simplicity explained here?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ ऎन्रुनिन्रेतिगळुम् शॆय्यवीन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२३ - ०५</summary>
 
 ऎन्रुनिन्रेतिगळुम् शॆय्यवीन् शुडर्वॆन्मिन्नुक्कॊल्?  
@@ -14,7 +13,7 @@ title = "०५ ऎन्रुनिन्रेतिगळुम् शॆय
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > सदा [[स्थित्वंव|स्थित्वैव]] प्रकाशमाना रक्तां प्रसारयन्ती [[प्रभां|प्रभा]] धवल-विद्युत् किम्,  
 > अथवा मत्-प्राण-बाधकालङ्कार-मौक्तिकानि वा न जाने।  
@@ -37,7 +36,7 @@ O mothers! I don’t know where I can go to survive.”
 ऒन्दू उपायवन्नु नानरियॆनु).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यं स्थित्वैव दीप्तारुण-रुचि-जननी कापि किं श्वेत-विद्युत् ?
 \*किं वा मे प्राण-बाधा-कर ऋजु-मद्-अलङ्कार-मुक्ता न जाने ।
@@ -91,7 +90,7 @@ Oh, Elders, see I can’t how I can survive at all.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 "अस्य मुखस्यास्य[^137_4] तटे ऽस्मासु वर्तमानेष्व् एते प्रथमं गते किल" इति श्री-स्मित-सौन्दर्यम् आगत्य बाधते इति आह।
 
@@ -99,7 +98,7 @@ Oh, Elders, see I can’t how I can survive at all.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 सदेत्यादि — सदा तुल्यं विच्छेदमन्तरा प्रकाशमाना, रक्तां प्रभां प्रसारयन्ती धवलविद्युत्किम् ? श्रीमदधर-रक्तिमा श्रीदन्तपंक्ति-श्वेतिमा च मिलितौ सन्तौ यदा प्रकाशेते, तदा श्रीमदधर-रागम् इयम् उत्पादयतीव तिष्ठति । इमाम् "अचिरांशुः" इति वदन्ति । मां बाधितुं नित्यत्वम् आरोपयामास । अन्येषां बाधा-प्रसङ्गे दन्ता मिथः संघटयन्त आगच्छन्ति भोः ! । अथवा — मत्-प्राणं नाशयन्ती श्रीदन्तपंक्तिः स्वयमेव वा । अलंकार-मौक्तिकानि वा गजा व्यूहं [[बध्वाssगत्याविर्भूता|बद्ध्वाऽऽगत्याविर्भूता]] इव भवन्ति । अलंकार-मौक्तिकानि — सुन्दराणि मौक्तिकानि । पूर्वम् "धवलविद्युत्किम्" इत्यत्र — श्रीमदधरेण सह मिलित्वा कृताया बाधायाः प्रकार उक्तः; अत्र — प्रत्येकं कृताया बाधायाः प्रकार उच्यते । पर्वतम् उद्धृतवत इत्यादि — पर्वतम् उद्धृत्य वर्ष-बाधा यथा न स्यात् तथा वनिता रक्षितवत उपकारकस्य स्मितं हि ममैकस्याः बाधकं भवति । गाः खलु स्वयम् अरक्षत्; "गोगोपीजन-संकुलम् अतीवार्तम्" (वि॰ पु॰ ५.११.१३) इत्युक्तं किल । वर्ष-प्रयुक्तां पीडां पर्वतम् उद्धृत्य परिहृत्य, तासाम् आर्तिः सर्वापि यथा निवर्तेत तथा स्मितं कुर्वन् अतिष्ठत् । तर्हि, एतद्-अनागमन-स्थलम् अन्विष्योज्जीवनं विचार्यताम् । एकमपीत्यादि — मम इतः गत्वोज्जीवनस्यार्हम् एकं स्थलमस्ति किम् ? इत्यहम् अन्वेषणम् अकरवम्, अत्र परिहार-योग्यम् एकम् अपि स्थलं न पश्यामीत्य् अर्थः । पूर्वोक्तानि सौन्दर्याणि बाधकानि भवन्तीत्य् एतावद् एव, एतत्-परिहारार्थम् आश्रयणीय-च्छाया-भूतम् एकं स्थलं न पश्यामीत्य् अर्थो वा ॥ ५ ॥
 
@@ -109,7 +108,7 @@ Oh, Elders, see I can’t how I can survive at all.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'सर्वेश्वर के अधर में हमारे रहते हुए ये भौंहें पहले पहुँच गई" यह विचार कर नायक का मन्दहास मुझे व्यथित कर रहा है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -177,5 +176,91 @@ Oh, Elders, see I can’t how I can survive at all.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s smiles are likened to the lightning, with this difference that unlike lightning which is seem during a split second, the lightning smiles of the lord stay on and reveal the radiance of His red lips on which they keep dancing. The smiles are also likened to white pearls. The Āḻvār seems to have currently on view the smiles on Lord Kṛṣṇa’s lips when He was holding Mount Govardhana aloft. But then, there a whole township took shelter but poor Nāyakī cannot find a single spot where she can take shelter and escape from the current oppression. Speaking about the Lord’s smiles, Śrī Nampiḷḷai admirably elucidates that they dance on His lips and are thus virtually at the entrance of the lips; they should, as such, have been dealt with first and the lips thereafter. The smiles, therefore, oppress the Nāyakī, now, resenting, as it were, their relegation from the natural order.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki says “krishNa’s smile is greatly tormenting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “The gentle smile of krishNa who effortlessly lifted gOvardhana, is tormenting me; I am not seeing any place where I can escape and save myself”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. AzhwAr is mercifully explaining how his divine smile torments him saying “While I am present at the entrance of the face, how can these go first?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enRum – always  
+ninRE – remaining fixed  
+thigazhum – shining  
+seyya – reddish  
+In – gave birth  
+sudar – having radiance  
+veN – white  
+minnukkol – is it a lightning?  
+anRi – otherwise  
+en – my  
+Avi – life  
+adum – tormenting  
+aNi – set in a row  
+muththam kolO – are they like pearls?  
+aRiyEn – I am unable to determine;  
+kunRam – gOvardhana  
+eduththa – lifted and protected  
+pirAn – great benefactor’s  
+muRuval – smile (which occurred due to the joy of protecting)  
+enadhu – my  
+Avi – soul  
+adum – burning;  
+annaimIr – Oh mothers (who are advising even at this stage)!  
+enakku – for me  
+uyvidam – a place to escape  
+onRum – any  
+aRiginRilEn – I don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it a white lightning with radiance which gives birth to reddish shine which always remains fixed? Otherwise, are they like pearls set in a row, which are tormenting my life? I am unable to determine; the smile of the great benefactor who lifted gOvardhana and protected, is burning my soul; oh mothers! I don’t know any place for me to escape.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enRum* … – Always shining, is this a white lightning which gives birth to reddish radiance? While the redness in the divine lips appear together with the whiteness in the row of his divine teeth, it appears that the redness in the divine lips was given birth by the white teeth. This is said as “*achirAmSu:*” (lightning – which appears and disappears). When said to harm others, the teeth are tightening up and coming at us.
+- *anRi* – Otherwise, is this the row of his pearl like divine teeth, which are aimed at finishing me?
+- *aNi muththam kolO* – It appears like an elephant which is decorated and has appeared.
+- *aNi muththam* – Beautiful teeth. Previously, it was explained in “*veN minnukkol*“, how the teeth tormented due to being together with the divine lips; here, its independent torment is highlighted.
+- *kunRam eduththa …* – The smile of emperumAn who lifted the mountain and protected the cowherd girls from the rain, has become harmful only to me. Did he not protect the cows? It is said in SrIvishNu purANam 5.11.13 “*gOgOpijana sankulam \| athIvArtham*” (cows, cowherd boys and girls are all suffering, he started thinking immediately \[for their protection\]). He removed the sorrow caused by the rain, by lifting the mountain, and stood smiling to remove their anguish.
+
+When asked “But, can you not find a place where it (smile) is not present?”, she responds,
+
+- *onRum* … – She is saying “I started searching ‘if there is any place where I can escape and be saved’; but I am not seeing any such place”; alternatively, she is saying “I can only see the previously explained beauty causing harm, but not finding any place to escape”.
+</details>
 </details>
 </details>

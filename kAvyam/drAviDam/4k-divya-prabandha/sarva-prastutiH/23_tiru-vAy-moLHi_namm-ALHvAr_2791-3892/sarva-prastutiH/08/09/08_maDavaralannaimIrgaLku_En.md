@@ -1,7 +1,6 @@
 +++
 title = "०८ मडवरलन्नैमीर्गळ्कु ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५८ - ०८</summary>
 
 मडवरलन्नैमीर्गळ्कु ऎन् शॊल्लिच्चॊल्लुगेन्? मल्लैच्चॆल्व  
@@ -14,7 +13,7 @@ title = "०८ मडवरलन्नैमीर्गळ्कु ऎन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मुग्धनायकी मातॄणां किम् उक्त्वा वदामि महा-सम्पत्, संस्कृत-भाषा-वेदविद्-ब्राह्मणानां यज्ञेषु घृताग्नि-महाधूमो गत्वा । दृढाकाशे अमर-लोकम् आच्छादयेद् यत्र शीतल-तिरुप्पुलियूरि, फणायुक्तोरग-शयनस्य तस्य नाम विना न प्रलपतीयम् ॥ ८ ॥
 </details>
@@ -36,7 +35,7 @@ She doesn’t say anything except to praise his names.”
 तायन्दिरे\! नन्न स्वामियु ऒळ्ळॆय नडतॆयुळ्ळवनु. ऎन्दु हेगॆहेळि निम्मन्नु नम्बिसलि? अदन्नु नन्नबायिन्द हेळलुसाध्यवो? अवन वैदिकसम्पत्तन्नु नोडि\! अवन आराधनॆगॆ बेकागु वन्थ श्रेष्ठवाद ऐश्वर्यवन्नु हॊन्दिरुववरू, संस्कृतभाषॆयल्लिरुव वेदगळन्नु चॆन्नागि अभ्यसि सि अमगळल्लिरुव ज्ञानवन्नु चॆन्नागिहॊन्दि, अमगळल्लिरुव मन्त्रगळिगॆ निर्वाहवन्नु व्याख्यानवन्नु माडुववराद ब्राह्मणरु अवनिगॆ पूजॆयॆन्दु माडुव जागगळल्लि तुप्पदिन्द माडुव आहुतियु होमदल्लि समर्पिसुत्तिद्दन्तॆये एळुव धूमम (हॊगॆयु) दृढवागि ऎल्ल लोकगळन्नू धरिसि निन्तिरुव आकाशक्किन्तलू मेलिरुव देवतॆगळ लोकवन्नु मरॆसिरुमदु. इन्था वैदिक सम्पत्त न्नुळ्ळ तम्पाद तिरुप्पुलियूरिनल्लि ब्राह्मणरविषयदल्लि प्रीतियुळ्ळस्वामियु सदा वास माडु त्तानॆ. इन्था उत्तम नडतॆयुळ्ळवनागि स्वामियु इद्दानॆन्दु बेरॆ नानु निमगॆ हेळबेके? इवळु (नन्न मगळु) अवनॊडनॆ सेरिरुव सन्दर्भदल्लि आ स्वामियु बिच्चिद हॆडॆगळुळ्ळ अनन्तनन्नु विस्तारवाद हासिगॆयल्लि मलगि इरुव सौन्दर्यवन्नुनॆनॆदु अवन श्रीनामगळन्ने जपिसुत्तिरुवळे हॊरतु बेरेनन्नू हेळुत्तिल्ल.” ऎन्नुत्तारॆ पराङ्कुशनायकिय तायियाद आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातराणां “चिह्नं तथा ऽस्ति स्फुटम्” । इति पाठः स्यात् ।
 
@@ -48,7 +47,7 @@ She doesn’t say anything except to praise his names.”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-युष्माकं जनजनाः ! किवु वदाम्यतन्न समृद्युता गीर्वाणोक्तियुताश्व वेदपठनैराराधयन हरिम् । श्रीमद्वाघ्रपुरे७त्र सन्नि बहवण्णा ज्याहुर्तेमतो लोर्का व्याप्य च! शेषशायिन इयं नामैव सर्तयेत्॥ ता॥ जननियराद निमगॆ नानु एनु हेळलि ? वैदिकोत्तमर वेदघोषगळॊडनॆ कूडिद यागादि करगळ आज्याहुतिय धूमवु ऊर्ध्वमुखवागि व्यापिसि देवलोकवन्नू मरॆसुवन्तह श्री व्याघ्र पुरियल्लि शेषशायियागिरुव स्वामिय नामवल्लदॆ बेरॆ ऒन्दन्नू ई कनैयु हेळुवुदिल्ल.
+युष्माकं जनजनाः ! किवु वदाम्यतन्न समृद्युता गीर्वाणोक्तियुताश्व वेदपठनैराराधयन हरिम् । श्रीमद्वाघ्रपुरे७त्र सन्नि बहवण्णा ज्याहुर्तेमतो लोर्का व्याप्य च! शेषशायिन इयं नामैव सर्तयेत्॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -87,20 +86,20 @@ And envelop the home of the celestials in the region beyond.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 केवलं प्रणयित्वं नालम्, "कर्मणैव हि संसिद्धिम् आस्थिता जनकादयः" (गी॰ ३.२०) इति किलेदं कुलं वर्तते, एवं सत्य् एतद्-अनुरूप आचारो ऽपेक्षितस् तस्येत्य् अतः; तर्हि तद्-ग्रामस्थानाम् आचार-स्थितिं शृणुतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 मुग्धनायकी — अस्या मम भव्यताप्रकारम् । गृहीतस्यात्याग-प्रकारम् इति वा । मातृणाम् — मम हस्त इमामपितवतीनां युष्माकम् । किम् उक्त्वा वदामि — इयं मम मार्गेणागच्छतीति वदामि वा ? इयं ममाभव्येति वदामि वा ? महेत्य् आदि — निरवधिकसम्पद्वतां, संस्कृतस्य वेदस्य च व्यासपदनिर्वहणसमर्थानां ब्राह्मणानां यागेषु घृतेन हुते ऽग्नौ संजातो निबिडो धूमो गत्वा । दृढाकाशे ऽमर-लोकम् आच्छादयेत् — व्यवस्थितस्वभाव आकाशे देव-लोकम् आच्छादयेत् । स्वर्गे विद्यमानानां वैमानिकानामप्सरसां मुखदर्शनेनानुभवं प्रतिरुद्ध्याच्छादयेत् । भोगेकान्ततया तिरस्करिणीं कुर्याद् इति वा । शीतल-तिरुप्पुलियूरि — एवं समाचारश्रीयुक्तो ग्रामः । "संकरस्य च कर्ता स्याम् उपहन्याम् इमाः प्रजाः" (गी॰ ३.२४) इति किल तस्य प्रकारोऽपि । फणायुक्तोरगेत्य् आदि — स्वस्पर्शेन विकसिता फणा यस्य स श्रीमदनन्तसूरिः शयनं यस्य तस्य श्रीनाम विना न प्रलपति । मयि समीपे निष्ठन्त्यां संश्लेषदशायां शय्यायाः सौन्दर्यमुक्त्वा प्रलपति । इयम् — मां विना कुत्राप्यन्यत्र प्रवर्ततुम् अजानती ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — केवल प्रणयित्व गुण पर्याप्त नहीं है, इस कुमारी के अनुरूप नायक में आचार भी होना चाहिए । अच्छा, ऐसी बात है तो आप लोग उस ग्राम के निवासियों के आचरण के विषय में भी सुन लीजिये, यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -156,6 +155,8 @@ And envelop the home of the celestials in the region beyond.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 प्र! अमार् कळ्ळु-जननियराद निमगॆ ऎण्णॆ ल्लि एनु हेळि, शूल्लुर्के-समाधानपडिसुवॆनु ? म (मल्लल्) शॆ-महा सम्म तुळ्ळ, वड-संस्कृत भाषॆय, मत्यवाणर्-वेदशास्त्रज्ञराद ब्राह्मणर, वेळ्वॆयुळ्-यागादि करगळल्लि, नॆम्-आज्याहुतियल्लि, अल्-प्रज्वलितवाद अग्निय, वापुकै-महाधूमवु, पोय् ऊर्ध्वमुखवागि होगि, तिडविशुब्बल्-दृढवाद आकाशदल्लि, अमर‌ साक्षि-देवतॆगळ लोकवन्नु, मुक्कुम्-मरॆसुवन्तह, तण्- शीतळवाद, तिरुप्पुलियूर्-श्री व्याघ्रपुरियल्लि, पड अरवु अणॆर्या र्त- विशालवाद फणॆगळुळ्ळ आदिशेषनल्लि शयनमाडिरुव स्वामिय, नाम अल्लाल्-नामधेयवल्लदॆ, इवळ मडवरल्-ई कनैयु, परवा इन्नु यावुदन्नू हेळुवुदिल्ल.
+
+ता॥ जननियराद निमगॆ नानु एनु हेळलि ? वैदिकोत्तमर वेदघोषगळॊडनॆ कूडिद यागादि करगळ आज्याहुतिय धूमवु ऊर्ध्वमुखवागि व्यापिसि देवलोकवन्नू मरॆसुवन्तह श्री व्याघ्र पुरियल्लि शेषशायियागिरुव स्वामिय नामवल्लदॆ बेरॆ ऒन्दन्नू ई कनैयु हेळुवुदिल्ल.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -163,5 +164,94 @@ And envelop the home of the celestials in the region beyond.
 \(i\) “The Nāyakī would appear to have been attracted by the vedic rites and rituals, in full swing, in Tiruppuliyūr and gone in union with the presiding Deity of the place.” says the mate. The mate is not in a position to say anything more about the Nāyakī. Could it be said that the Nāyakī was subservient to her mate or that the mate was also a party to the excesses committed by the Nāyakī or that the Nāyakī defied her mate and got out of hand? No, none of these and the mate could do nothing better than writhing her hands disconcertingly. It is indeed surprising that the Nāyakī should describe, without any reserve, the very bed she shared with her Lord, overlooking the fact that her mate was standing beside.
 
 \(ii\) It is noteworthy that the Āḻvār, who is the author of the Tamil vedas, got attracted by the rituals performed according to the Sanskrit Vedas. These rituals of the Sanskrit Vedas propitiate the Lord, in His ‘Antaryāmi’ aspect, residing in all things and beings as the Internal Controller but not visible to the naked eye. The hymns of the Tamil vedas aim at service unto the Lord, in His ‘Arca’ or worshippable Form, being sung in front of Him, to His great delectation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki‘s friend says “due to thiruppuliyUr emperumAn‘s wonderful conduct, she is attracted towards him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+When said “Just being with great love is not sufficient. Our family is situated in good conduct as said in ‘*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*‘ (Have janaka et al not attained the result of self-realisation through karma yOga only?) So thiruppuliyUr emperumAn should also have good conduct”, parAnguSa nAyaki‘s friend says “Have you not heard about the conduct of the residents of thiruppuliyUr?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIrgatku – for you, mothers  
+en – what words  
+solli – by telling  
+solluvEn – will explain?
+
+(useful in the worship)  
+mallai – huge  
+selvam – having wealth  
+vadamozhi – samskrutham language (which is uttered during worship)  
+maRaivANar – experts in vEdham (which reveals the methods of worship), their  
+vELviyuL – in rituals such as yAgam (fire sacrifice) etc (which are forms of worship)  
+ney – the offerings made in the form of ghee etc  
+azhal – fire’s  
+vAn – huge  
+pugai – smoke  
+pOy – rising  
+thidam – firm  
+visumbil – in the sky  
+amarar – dhEvas’  
+nAttai – abode  
+maRaikkum – covering (like surrounding it with a screen)  
+thaN – invigorating  
+thiruppuliyUr – in thiruppuliyUr
+
+(as said in “*uthsIdhEyur imE lokA na kuryAm karma chEdh aham*“, as he is engaged in karma for the benefit of the world, depending on the activities of the residents of the town)  
+padam – having hoods (which are expanded due to coming in contact with him)  
+aravu aNaiyAn than – one who is resting on the mattress, thiruvananthAzhwAn (AdhiSEsha), to be worshipped by such rituals  
+nAmam – divine name  
+allAl – other than  
+ivaL madavaral – this obedient girl  
+paravAL – will not speak.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With what words will I explain to you, mothers? In the invigorating thiruppuliyUr, emperumAn is resting on the hooded thiruvananthAzhwAn, the mattress, to be worshipped by rituals such as yAgam (fire sacrifice) etc by the very wealthy experts in samskrutham language and vEdham, where the offerings made in the form of ghee etc by them in the fire gives rise to huge smoke which reaches the abode of dhEvas, in sky and covers it. This obedient girl will not speak about any name other than the divine name of such thiruppuliyUr emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *madavaral* – Her obedience; how she was obedient towards me; also implies, she will not give up on whatever she holds on to.
+- *annaimIrgatku* – For you, who introduced her to me first.
+- *en sollich chollugEn* – Shall I say that she is following my advice? Shall I say that she is obedient towards me?
+- *mallai …* – brAhmaNas who are having infinite wealth, who are experts in samskrutha \[purANas etc\] and vEdham, engage in yAgam where they offer ghee, which gives rise to smoke that goes up.
+- *thida visumbil amarar nAttai maRaikkum* – It will cover the dhEvalOkam (abode of dhEvas) which is in the firmly remaining sky. It will cover the vaimAnikas (pilots of the planes) in svargam (heaven) and will stop the apsaras (damsels) from seeing their faces. It can also be considered to be putting up a curtain for their enjoyment in privacy.
+- *thaN thiruppuliyUr* – His nature is as said in SrI bhagavath gIthA 3.24 “*uthsIdhEyur imE lokA na kuryAm karma chEdh aham \|* *sankarasya cha karthA syAm upahanyAm imA: prajA: \|\|*” (If I did not perform the actions, the residents of this world (who follow my discipline) will be ruined; I would be the one who caused mixture (impurity in the families of dedicated followers); thus, I would be the cause for the downfall (in the future too) of these people).
+- *pada aravu …* – She does not repeatedly utter any name other than the divine name of thiruppuliyUr emperumAn who is resting on thiruvanthAzhwAn whose hoods are expanded due to being in contact with emperumAn. While I am with her, she speaks about the beauty of his mattress, which she enjoyed during her union with him.
+- *ivaL* – She who does not know to interact with anyone other than me.
+</details>
 </details>
 </details>

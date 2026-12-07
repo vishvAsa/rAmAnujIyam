@@ -1,7 +1,6 @@
 +++
 title = "०८ माशूणाच्चुडरुडम्बाय् मलरादु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२० - ०८</summary>
 
 मासूणाच् चुडरुडम्बाय् मलरादु कुवियादु,  
@@ -35,7 +34,7 @@ because he lacks the words to praise you?
 कळङ्कविल्लद तेजोमयवाद देहवुळ्ळवने, विकासवू सङ्कोचवू इल्लद परिशुद्धवाद ज्ञानस्वरूपिये, परिपूर्णने, ऎल्लक्कू आश्रयनागिरुववने, कळङ्कविल्लद दिव्यवाद \(अप्राकृतवाद\) सौन्दर्यवुळ्ळ \(आभरणगळुळ्ळ\) देवतॆगळ ऒडॆयनु पूजिसिद्दरिन्द, परिशुद्धवाद निन्न पादकमलगळ तेजस्सु कुन्दुवुदिल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निर्मालिन्य-महश्-शरीर ! विकचन् नैवाप्य् अहो सङ्कुचन् !
 [[na! auta ! fnfயின் naga ! f ।|??]]
@@ -45,7 +44,10 @@ because he lacks the words to praise you?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीकान्तं निरवद्यनिर्मलमहातेजोनिधिं त्वां हरिं दिव्यज्ञाननिधिं विकाररहितं सर्वाश्रयं सर्वतः । देवेशोऽपि चतुर्मुखश्शुभमतिस्स्तोतुं च सज्जो यदि त्वत्पादाम्बुजयुग्भकान्तिरतुला किं नाप्नुयान्म्लानताम् ! ॥
+[[श्रीकं|श्री-कान्तं]] निरवद्य-निर्मल-महा-तेजो-निधिं त्वां हरिं  
+दिव्य-ज्ञान-निधिं विकार-रहितं सर्वाश्रयं सर्वतः ।  
+[[देवेश ७पि|देवेशो ऽपि]] [[चतुर्मुख शुभमतितुं|चतुर्मुखश् शुभ-मतिस् स्तोतुं]] च [[सज्जॆ|सज्जो]] यदि  
+[[त्वत्पादाम्बुजुकारतुला|त्वत्-पादाम्बुज-युग्म-कान्तिर् अतुला]] किं [[नाप्पु याना नतान् ?|नाप्नुयान् म्लानताम् ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -201,16 +203,88 @@ Even if Brahmā, the impeccable chief sang your glory to his utmost?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र माशु ऊणा-कळङ्कवन्नु हॊन्ददॆ इरुव, शुडर् प्रकाश वुळ्ळ, उडम्मु आय-शरीरवुळ्ळवनागि, मलरादु विकासरहितवागि कुवियादु - सङ्कोचरहितवागि, मातु ऊणा - कळङ्करहितवाद, नमाय्- ज्ञानवन्ने स्वभाववागि उळ्ळवनागि, मुदुमाय्- समस्त गुणविभूतिविशिष्टनागि, मुन्दु-अवुगळॆल्ला, इ- निन्न पक्कदल्लिरुवन्तॆ सर्वाश्रयभूतनादवने 1, माणा मालिन 
-प्रथम दशक. 
-239 
-रहितवाद, र्वाकोलत्तु-विलक्षण ज्ञानादि भूषणयुक्तनाद, अम र‌कॊ- देवतॆगळिगॆ अधिपतियाद ब्रह्मनु, व्यतिप्पट्टाल्-स्तोत्र माडलु उद्युक्तनादरॆ, माणा - निर्मलतमवाद, उनपाद मलर्-निन्न पादारविगळ, शोदि-तेजस्सु, मादेवमलिन नागुवुदिल्लवो ? (क्षीणवागुवुदिल्लवो ?)
+**[[प्र|प्र॥]]** माशु ऊणा - कळङ्कवन्नु हॊन्ददॆ इरुव, शुडर् - प्रकाशवुळ्ळ, उडम्मु आय - शरीरवुळ्ळवनागि, मलरादु - विकास-रहितवागि, कुवियादु - सङ्कोच-रहितवागि, मातु ऊणा - कळङ्क-रहितवाद, नमाय् - ज्ञानवन्ने स्वभाववागि उळ्ळवनागि, मुदुमाय् - समस्त-गुण-विभूति-विशिष्टनागि, मुन्दु - अवुगळॆल्ला, इ - निन्न पक्कदल्लिरुवन्तॆ सर्वाश्रय-भूतनादवने!, माणा - [[मालिन|मालिन्य]] [[P239]] रहितवाद, र्वाकोलत्तु - विलक्षण-ज्ञानादि-भूषण-युक्तनाद, अमर‌कॊ - देवतॆगळिगॆ अधिपतियाद ब्रह्मनु, व्यतिप्पट्टाल् - स्तोत्र माडलु उद्युक्तनादरॆ, माणा - निर्मलतमवाद, उनपाद मलर् - निन्न पादारविन्दगळ, शोदि - तेजस्सु, [[मादेवमलिन नागुवुदिल्लवो|मादे - मलिनवागुवुदिल्लवो]] ? (क्षीणवागुवुदिल्लवो ?)
 
-ता॥ निष्कळ०कवाद दिव्य तेजोमूर्तियागियू, सङ्कोच एकासरहितवाद दिव्यज्ञाननिधियागियू, समस्त गुणविभूतिविशिष्ट नागि सर्वाश्रयनागियू इरुव सर्वॆश्वरने ! निर्मलज्ञानादि भूषितनाद चतुर्मुखब्रह्मन स्तोत्रमाडलु उद्युक्तनादरू, नित्यनिर्मलवाद निन्न पादारविगळ दिव्य तेजस्सिगॆ मालिन्यवुण्टागु वुदिल्लवे ? (आ ब्रह्मन कूड स्तोत्रमाडलु सुतरां अनर्ह नॆन्दु भाववु)
+**ता॥** [[निष्कळ०कवाद|निष्कळङ्कवाद]] दिव्य-तेजो-मूर्तियागियू, सङ्कोच-[[एकासरहितवाद|विकास-रहितवाद]] दिव्य-ज्ञान-निधियागियू, समस्त-गुण-विभूति-विशिष्टनागि सर्वाश्रयनागियू इरुव सर्वेश्वरने ! निर्मल-ज्ञानादि-भूषितनाद [[चतुर्मुखब्रह्मन|चतुर्मुख-ब्रह्मनु]] स्तोत्रमाडलु उद्युक्तनादरू, नित्य-निर्मलवाद निन्न पादारविन्दगळ दिव्य-तेजस्सिगॆ मालिन्यवुण्टागुवुदिल्लवे ? (आ ब्रह्मनु कूड स्तोत्रमाडलु सुतरां अनर्हनॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Even if Brahmā who is relatively superior to Śiva, attempted to sing the Lord’s glory, the result would be just the same.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr considers brahmA who has ubhaya bhAvanA \[both karma bhAvanA – engaging in worldly activities and brahma bhAvanA – engaging in meditation etc upon bhagavAn\] as good as vanaspathi (plant) and says “if there were a greatly wise brahmA who has ultimate intelligence and even if he praises you, that will only conceal your greatness”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “even if brahmA becomes reformed to have ultimate knowledge and starts praising you, would your radiance not be concealed \[by that\]?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. Some explain this as – In previous pAsuram, AzhwAr said that “those dhEvathAs starting with rudhra cannot praise emperumAn” and in this pAsuram, he says “even if brahmA who is the father of rudhra praised you, that will only cause you disgrace”. bhattar mercifully explains this as –  Even brahmA was included in previous pAsuram. Here, AzhwAr is saying “instead of this brahmA who has ubhaya bhAvanA, if there is a brahmA who is fully engaged with brahma bhAvanA alone, even his praising will lead to blemish for your highness”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAsUNA – without a trace of blemish  
+sudar – in the form of radiant light  
+udambAy – having divine form  
+malarAdhu kuviyAdhu – without expansion and contraction  
+mAsUNA – devoid of blemishes such as doubt, error etc  
+gyAnamAy – having such knowledge as a natural quality  
+muzhudhumAy – having all qualities and wealth/realms as attributes  
+muzhudhu – all of those  
+iyanRAy – oh one who is the abode for all of them to exist on you!  
+mAsUNA – devoid of blemishes  
+vAn kOlaththu – being decorated with great knowledge etc  
+amarar kOn – brahmA who is served by the dhEvathAs  
+vazhip pattAl – if he engages in serving you in the form of praising your greatness  
+mAsUNA – being the opposite of all defects  
+un – your  
+pAdha malar – divine lotus feet’s  
+sOdhi – radiance  
+mazhungAdhE – will it not be reduced?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has a divine form which is devoid of any blemishes and that is in the form of a radiant light, who has knowledge that does not expand/contract and has no blemishes such as doubt, error etc., as a natural quality, who has all qualities and wealth/realms as attributes and being the abode for all of them to exist on you! \[Considering that there is a\] brahmA who is decorated with great knowledge etc which is devoid of any blemishes and who is being served by dhEvathAs, if he engages in serving you in the form of praising your greatness, will that not reduce the radiance of your divine lotus feet that is the opposite of all defects? It is implied that brahmA who is a created being (with acquired good qualities) approaching naturally radiant divine feet, is not of great value \[for the divine feet\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAsUNAch chudar udambAy* – Since you are being the opposite of defects, being in the mode of sudhdha sathva (pure goodness), you are having infinitely radiant divine form.
+- *malarAdhu kuviyAdhu* – He is as said in periya thirumozhi 7.10.1 “*arumbinai alarai*” (sprouting flower); As said in “*yuvAkumAra:*” (youth and adolescent), he would manifest both states at the same time. Also explained as said in SrIvishNu purANam 1.2.1 “*sadhaikarUparUpAya*” (having a divine form which matches his divine nature), he would neither have growth or decay.
+- *mAsUNA gyAnamAy* – You who is having knowledge which cannot become blemished due to a particular reason \[karma\]. *malarAdhu kuviyAdhu* (expansion/contraction) is applicable to both his divine form (before the phrase) and his knowledge (after the phrase). His divine form does not acquire expansion/contraction as in the case of the changes that manifest in the bodies of samsAris (bound souls) which are acquired by their karma \[bodies -\> achith – matter – goes through changes to its nature itself\]; nor his knowledge goes through changes like in the case of samsAris whose knowledge expands/contracts \[chith – souls – does not change itself, but its knowledge expands/contracts\] \[Thus, it is established that bhagavAn is changeless both in his nature and qualities and hence he is different from both chith and achith\].
+- *muzhudhumAy* – having all other qualities which are not explicitly highlighted here.
+- *muzhudhumAy* – his state of being the soul of the entire creation.
+- *muzhudhu iyanRAy* – This is re-establishing the same concept that was highlighted in  thiruvAimozhi 3.1.5 “*varambinRi muzhudhiyanRAy*“, one who controls everything \[by being the antharyAmi (in-dwelling super soul\].
+- *mAsUNA …* – As said in varAha purANam “*chathurmukAyu: …*” (If there is some one who has the life span of brahmA with crores of faces and very pure mind, we are not sure if he can explain 1/10000th of your qualities. Oh supreme among Gods! kindly show your mercy”, even if there is such a brahmA who is the leader of dhEvathAs, his praises would also cause blemish only to you. Only AzhwArs perform mangaLASAsanam knowing his greatness. A brahmA who has no blemishes should be created. This is what is implied by “*uthprEkshithanAna brahmA*” (an invented brahmA). Here, for the brahmA, at the end of his life, his knowledge will end too; for this \[invented\] brahmA, there should be no such defect. Since “*kOla*” (decoration) is seen as an adjective for “*vazhippadugai”* (praising/worshipping), it relates to the knowledge \[that is used to praise\]. If such brahmA praises you, the radiance of your divine feet that does not get reduced by the touch of anything else, will that not become minimized when considered “are his divine feet only as great as explained by brahmA \[instead of knowing their unlimited greatness\]?”. Due to his nature of servitude, AzhwAr is saying “*una pAdham*” (your feet) instead of “*un thirumEni*” (your divine form).
+</details>
 </details>
 </details>

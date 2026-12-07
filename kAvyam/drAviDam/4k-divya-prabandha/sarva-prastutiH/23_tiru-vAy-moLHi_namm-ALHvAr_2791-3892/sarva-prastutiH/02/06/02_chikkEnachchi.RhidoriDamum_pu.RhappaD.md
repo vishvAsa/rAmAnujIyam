@@ -1,7 +1,6 @@
 +++
 title = "०२ चिक्कॆनच्चिऱिदोरिडमुम् पुऱप्पडात्तन्नुळ्ळे,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५७ - ०२</summary>
 
 सिक्कॆऩच्चिऱुदोरिडमुम्बुऱप्पडात्तऩ्ऩुळ्ळे, उलगुगळ्  
@@ -35,7 +34,7 @@ He has entered my heart:
 नन्न सॊबगिन तावरॆयन्तॆ कण्णुळ्ळवनु, अत्यल्पवाद अवकाशवू\(स्थळवू\) हॊरबीळद हागॆ ऎल्ला लोकगळन्नू ऒन्दे समनागि, भद्रवागि, नुङ्गि हाकि, नन्नल्लि प्रवेशिसिदनु. प्रवेशिसिद बळिक, बलु हॆच्चाद \(परिपूर्णवाद, अतिशयवाद\)ज्ञानद प्रवाहवाद तेजस्सिन दीपवागि \(साधनवागि\), सन्देहविल्लदन्थ अमृतवागि, ऎत्त कडॆयू तिरुगु नोटवन्नरियदन्तॆ इद्दानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अल्पाल्पं वस्तु कृत्वा समम् उदर-गतं नैव किञ्चिद् विहाय
 क्षिप्रं मच्-चित्तम् आगाद् अथ च मति-मयस् सम्प्रवाहो ऽति-वेलम् ।
@@ -45,9 +44,10 @@ He has entered my heart:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-द्वितीयशतकम् ।  
-द्वाऽपि नहि त्यजेद्वहिरहो ! लोकानशेषान् वहन् स्वस्मिन्नेव किल स्वयं मयि विशन् ज्ञानप्रभाभास्वरः । तेजोराशिरुदार सद्गुणानिधिर्दिव्यामृतात्मा हरिः  
-पद्माक्षो मम नायको ऽन्यपरतां सन्त्यज्य मय्बास्थितः ||
+ईषद् वापि न हि [[त्यजेहिरहो|त्यजेद् बहिर् अहो]]! [[लोकानशेष वर्ष|लोकान् अशेषान् ??]]  
+[[स्वव|??]] किल स्वयं मयि [[विर्श|विशन्]] [[ज्ञानप्रभाभास्वर-|ज्ञान-प्रभा-भास्वर-]] ।  
+[[तेजो राशिरुदारसद्दुणनिधिर्दिव्यामृतात्मा|तेजो-राशिर् उदार-सद्-गुण-निधिर् दिव्यामृतात्मा]] हरिः  
+[[प्रत्यक्षॆ मत नायको ७न्यपरतां सन् ज्य मय्यातः|प्रत्यक्षो मम नायको ऽन्य-परतां सन्त्यज्य मय्य् आगतः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -207,10 +207,9 @@ My nectar, the lotus-eyed Lord, sees not This side or that (and is in me so rapt
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र श्रीदु ओ‌-अत्यल्पवाद, इडमुम्-स्थलवू सुस्पडा- हॊरगॆ आगदन्तॆ, उलकुर्क-लोकगळन्नु, तन्नु तन्नॊळगे, ऒक्क- समवागि, विऎ-अडगिसिकॊण्डु, शिक्कन-दृढवागि (स्थिरवागि), पुकु ना(नन्नॊळु) प्रवेशिसिदनु; पुकुनदर्पि प्रवेशिसिद अनन्तर, मिक्क-अपारवाद, नवॆ-ज्ञानपूर्तियॆम्ब शुडर्- तेजो मयवाद, एळक्काय् ज्योतिरूपनागि, तुळक्कवर्-कम्पवु (चां चल्यवु, अडु-होगि, अमुदमाय्-अमृतदन्तॆ भोग्यतवनागि, र्ऎ-नन्न, पै-रमणीयवाद, तामरै - तावरॆ हूविनन्तॆ इरुव, कण्ण-कण्णुगळुळ्ळवनु, ऎष्टु म्-ऎल्लियू पक्क-पार्श्वदल्लि नोक्क-नोडलु, अर्या-शक्तनल्ल (नन्नन्नु बिट्टु, इन्नु याव कडॆगू दृष्टियुळ्ळवनल्ल.) 
-3
+[[प्र|प्र॥]] [[श्रीदु ओ‌|??]]-अत्यल्पवाद, इडमुम्-स्थलवू, सुस्पडा-हॊरगॆ आगदन्तॆ, उलकुर्क-लोकगळन्नु, तन्नु-तन्नॊळगे, ऒक्क-समवागि, विऎ-अडगिसिकॊण्डु, शिक्कन-दृढवागि (स्थिरवागि), पुकु ना-(नन्नॊळु) प्रवेशिसिदनु; पुकुनदर्पि-प्रवेशिसिद अनन्तर, मिक्क-अपारवाद, नवॆ-ज्ञान-पूर्तियॆम्ब, शुडर्-तेजोमयवाद, एळक्काय्-ज्योति-रूपनागि, तुळक्कवर्-कम्पवु ([[चां चल्यवु|चाञ्चल्यवु]]), अडु-होगि, अमुदमाय्-अमृतदन्तॆ [[भोग्यतवनागि|भोग्यतमनागि]], र्ऎ-नन्न, पै-रमणीयवाद, तामरै-तावरॆ हूविनन्तॆ इरुव, कण्ण-कण्णुगळुळ्ळवनु, ऎष्टु म्-ऎल्लियू, पक्क-पार्श्वदल्लि, नोक्क-नोडलु, अर्या-शक्तनल्ल (नन्नन्नु बिट्टु, इन्नु याव कडॆगू दृष्टियुळ्ळवनल्ल.)
 
-ता॥ सप्तलोकगळन्नू तन्नॊळु अडगिसिकॊण्डु नन्नॊळु दृढ वागि प्रवेशिसिद भगवन्ननु हीगॆ प्रवेशिसिदमेलॆ दिव्यतेजोमय नागियू, ज्ञानप्रभाभास्वरनागियू, कम्प्यनागियू, निरतिशया नन्नामृतस्वरूपनागियू प्रकाशिसुत्त, रमणीयवाद तन्न दिव्य नेत्रारएगळॆन्द नन्नन्ने कक्षिसुत्त अन्यत्र दृष्टिये इल्लदॆ नित्य सन्नुष्टनागिद्दानॆन्दु भाववु.
+ता॥ सप्त-लोकगळन्नू तन्नॊळु अडगिसिकॊण्डु नन्नॊळु दृढवागि प्रवेशिसिद [[भगवन्ननु|भगवन्तनु]] हीगॆ प्रवेशिसिदमेलॆ दिव्य-तेजोमयनागियू, [[ज्ञानप्रभाभास्वरनागियू|ज्ञान-प्रभा-भास्वरनागियू]], [[कम्प्यनागियू|निष्कम्पनागियू]], [[निरतिशयानन्नामृतस्वरूपनागियू|निरतिशयानन्दामृत-स्वरूपनागियू]] प्रकाशिसुत्त, रमणीयवाद तन्न [[दिव्य नेत्रारएगळॆन्द|दिव्य-नेत्रारविन्दगळिन्द]] नन्नन्ने [[कक्षिसुत्त|वीक्षिसुत्त]] अन्यत्र दृष्टिये इल्लदॆ नित्य-[[सन्नुष्टनागिद्दानॆन्दु|सन्तुष्टनागिद्दानॆन्दु]] भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -222,5 +221,89 @@ My nectar, the lotus-eyed Lord, sees not This side or that (and is in me so rapt
 And then, so completely rapt and engrossed with the Āḻvār is the Lord that He wouldn’t turn His attention elsewhere, not even when Lakṣmī, the Lord’s favourite spouse, puts her fair arms round His neck and draws Him extremely close to her breast. The following anecdote is very apt and can easily drive home the point.
 
 \(iii\) On being informed by his preceptor, Maṇakkāl Nampi (Śrī Rāma Miśra), that one Kurukaikkāval Appaṉ had a Yogic secret to communicate, Āḷavantār (Yāmuna) journeyed all the way to Kaṅkaikoṇṭa-Cōḻapuram, to meet the said Yogi. As Appaṉ was seated, deeply engrossed in Yoga, facing a wall, Aḷavantār dared not disturb the Yogi and kept himself behind, at some distance. Lo! Appaṉ suddenly turned round and enquired whether some one belonging to the ‘Coṭṭai’ clan was standing behind. While humbly introducing himself as one of the said pedigree, Āḷavantār begged the Yogi to disclose how the presence of one staying well behind was at all perceived. Appaṉ revealed that, while holding a rapport with him, the Lord would not allow Himself to be disturbed by any one including His alluring and most-beloved spouse, Lakṣmī, and yet, pressing his neck, the Lord turned round, thrice or four times, in the hind direction. The Yogi was well aware that such an extra-ordinary preference was shown by the Lord only to members of the ‘Coṭṭai’ family and hence his enquiry, as above. Āḷavntār was the grandson of Śrīmaṉ Nāthamuṉi of ‘Coṭṭai’ pedigree (the family name). This shows that next to Nammāḻvār, affection of such great magnitude was lavished by the Lord, only on Śrīmaṉ Nāthamuṉi and his descendants.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr speaks about the completeness emperumAn acquired after uniting with him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that after uniting with him, emperumAn became radiant and did not focus on anything else.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the second pAsuram – AzhwAr speaks about how emperumAn enjoyed him and the splendour emperumAn acquired through such experience.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. In the previous pAsuram, emperumAn‘s doubt of “what can I do if AzhwAr leaves me?; the completeness acquired by emperumAn, after hearing AzhwAr say “I won’t leave you”, is explained in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+chiridhu Or – negligible  
+idamum – space  
+puRappadA – to exist outside the scope  
+ulagugaL – worlds  
+than uLLE – in his divine will  
+okkavE – in a singular manner  
+vizhungi – subdued  
+chikkena (sikkena) – firmly so that they never leave  
+pugundhAn – entered (inside me)  
+pugundhadhan pin – after entering  
+mikka – abundant  
+gyAna veLLam – completeness of knowledge  
+chudar (sudar) – that which is the abode for splendor  
+viLakkAy – his svarUpam which is the source of light  
+thuLakku – shivering (which came out of doubts in separation from me)  
+aRRu – being removed  
+amudhamAy – being unsurpassedly sweet  
+en – one who is constantly looking at me  
+paim – beautiful  
+thAmarai – like a lotus  
+kaNNan – having eyes  
+engum – any place  
+pakkam – in  
+nOkka – see  
+aRiyAn – does not know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who consumed (subdued) all worlds within his divine will, in a single manner not leaving even very negligible space outside the scope, entered into me; after entering me, being the source of light (that is his true nature) which has abundant splendour of knowledge, having removed his doubts (about separation from me), being unsurpassed sweetness, he is having beautiful lotus like eyes which are constantly looking at me; such emperumAn can not see anywhere else now other than me.
+
+Underlying principle is – the love he has towards AzhwAr is not seen in him even towards his consorts et al. AzhwAr thinks that the radiance in emperumAn‘s true nature is also due to uniting with him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *siridhOridamum puRappadAth than uLLE ulagugaL okkavE vizhungich chikkenap pugundhAn* – emperumAn thought “while enjoying AzhwAr I should not be like someone who left his sandals/shoes outside the temple and thinking about that while worshiping inside the temple” \[nampiLLai uses a beautiful phrase “*seruppu vaiththuth thiruvadi thozhappukkARpOlE*” – in arumpadham, this is explained nicely. Once a SrIvaishNava entered SrIrangam temple, leaving his sandals outside the temple. It is customary not to wear sandals/shoes inside the sapthaprAkAram (seven layers around SrIrangam temple). But when someone has health issues in the feet, he would wear sandals. The SrIvaishNava left the sandals outside and went inside. Since he kept thinking about the sandals due to fear of losing them, when he went inside the sannidhi, instead of saying “please give thIrtham”, he asked “please give sandals”. The message here is – there should be single focus of emperumAn instead of thinking about petty things. emperumAn is manifesting this in the matter of AzhwAr – he is having single focus on AzhwAr only, arranged for protecting the universe and fully enjoyed AzhwAr without leaving him; the kings will enter the private quarters of their consorts after completing their duties for the kingdom (so there is no disturbance). He ensured that even the smallest particle is protected without being separated from him by placing them in his divine will and then entered AzhwAr.
+- *sikkenap pugundhAn* – Also explained as “entering into AzhwAr simply to enjoy AzhwAr without any other expectation”.
+- *pugundhadhan pin* … – Only after uniting with him and having eliminated his own doubts about AzhwAr leaving him again, bhagavAn‘s knowledge fully blossomed and his shivering stopped. For jIvAthmA who has knowledge as an eternal quality, being bound in this world due to its karma, accepts a body, depends on the senses to acquire knowledge; on a fine day, out of bhagavAn’s blessings, the AthmA’s knowledge’s contraction gets eliminated; for bhagavAn there is no such restriction; still, only after uniting with AzhwAr, bhagavAn’s knowledge became fully blossomed and abundant; his bodily splendour too became great now only.
+- *thuLakku aRRu* – having already witnessed AzhwAr‘s suffering in separation in “*AdiyAdi*“, emperumAn was shivering (thinking about AzhwAr going through the same again if he separates) – but his shivering got eliminated as AzhwAr ensured that he would not leave him. He is explained in samkshEpa rAmAyaNam 85 “… *vijvara: …*” (having his fever removed) \[After crowning vibhIshaNa as the king of lankA, SrI rAma felt that he has completed his task, having his fever (of fear of vibhIshaNa rejecting the throne) eliminated and felt happy – saying this vAlmIkI rishi too feels joyful\]. His fear of “what if AzhwAr leaves me?” is eliminated now.
+- *amudhamAy* – As explained in samkshEpa rAmAyaNam 85 ” … *pramumOdha ha*” (rishi joyfully saying “SrI rAma is happy”). AzhwAr feels joyful that emperumAn accepts him with great affection and joy.
+- *engum pakkam nOkkaRiyAn* – Even if his divine consorts embrace him tightly thinking “we should reduce his great attachment towards AzhwAr“, he would not look at them. Here, an incident from the lives of ALavandhAr and [kurugaik kAvalappan](https://guruparamparai.wordpress.com/2013/02/03/kurugai-kavalappan/) is cited. maNakkAl nambi tells ALavandhAr that kurugaik kAvalappan has a secret. ALavandhAr goes to appan to learn that from him at a place called “gangai koNda chOLapuram” where appan was meditating sitting on a raised platform. ALavandhAr, not wanting to disturb his meditation, hid behind a wall; appan opened his eyes while in the middle of meditation and asked “is there any one from sottaik kulam (SrEshta kulam – the clan of nAthamunigaL)?”. ALavandhAr comes out of the hiding saying “*adiyEn*” (dhAsan) and asked “while we hid behind the wall, how did you find out about our arrival?”. appan mercifully replies “when I blissfully enjoy with bhagavAn during my meditation, even if SrI mahAlakshmi embraces him, he would not care for her, but now he pressed upon my shoulders and looked over my back to see who is present; I understood that there must be someone who is from the sottaik kulam which is very dear to him” \[Similarly, when emperumAn enjoys with AzhwAr, he would not even look anywhere else\].
+- *en paim thAmaraik kaNNanE* – His divine eyes became cool, after the heat they acquired looking at the suffering of AzhwAr in “*AdiyAdi*“.
+</details>
 </details>
 </details>

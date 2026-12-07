@@ -1,7 +1,6 @@
 +++
 title = "१० अमर्न्दनादनै अवरवरागि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०५ - १०</summary>
 
 अमर्न्दनादनै अवरवरागि अवर्क्करुळरुळुमम्मानै  
@@ -14,7 +13,7 @@ title = "१० अमर्न्दनादनै अवरवरागि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनुरूप-नाथं ते ते भूत्वा तेषां कृपाम् अनुगृह्णन्तं स्वामिनम्, अनुरूप-गुणानां त्रि-सहस्राणां वेद-विदां स्थाने भू-देवानां वृद्धि-स्थाने । सन्निहित-शीतल-केदारे तिरुच्चंगनूरि तिरुच्चित्तातर-वासिनम्, सुप्रतिष्ठ-मायिनं त्रिनयन-स्वामिनं चतुर्मुखम् आश्रितो ऽस्मि ॥ १० ॥
 </details>
@@ -34,7 +33,7 @@ The whole world venerates him and I worship him with love.
 इल्लियवरू तिरुच्चॆङ्गन्रूरिनल्लिरुव स्वामियन्नु आश्रयिसबेकेन्दु हेळिद आऴ्वाररु ईग अवनन्नुहॊन्दि होगिसेरि, आनन्दवन्नु अनुभविसुत्तिद्दारॆ, आ आनन्दवन्नु नम्मॊन्दिगॆ हञ्चिकॊळ्ळु त्तारॆ. ननगॆ सहजवागि ऎर्पट्ट स्वामियू, आश्रितरिगॆ सेरिरुमदे तन्नस्वभाववॆन्दु अवरिगॆ बेकाद्दन्नॆल्ला कॊडुववनू, ब्रह्म, रुद्ररिगू आत्मवादवनू, तम्पाद तावरॆ कॊळगळिन्दलू, हूलगद्दॆगळिन्दलू सुत्तुवरियल्पट्ट, तिरुच्चॆङ्गन्रूरिन तिरुच्चित्तार् ऎम्बनदी तीरवन्नु तनगॆ हित वाद ताणवागि ऎणिसुववनू वेदगळन्नुओदि, अवन पदकमलगळल्लि भक्तियुळ्ळ मुरुसाविर भागवतरू अवनिगॆ सेवॆमाडलु, तक्कुदाद सौन्दर्यवन्नु सौशिल्यऎम्ब गुणवन्नु तोरिसुत्तिरु ववनाद स्वामियन्नु नानीग सेरि अनुभविसुत्तिरुवॆनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातराणां पाठश् “चित्ते [[ममोज्वलित|ममोज्ज्वलित]]-भासा स्थितं स्व-वनि-देवैश् चतुश्-श्रुति-धरैः” ।
 \*\* अत्र च “वन्द्यं सहाञ्जलि च तं शोण-शैल-नगरे ऽल्पापगा-तट-गतम् ।” इति
@@ -87,13 +86,13 @@ The triple-eyed Sire (Śiva) and (Brahmā) Nāṉmukaṉ.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरस्य सतः सकल-जन्तूनां समाश्रयणीयत्वाय तिरुच्चंगनूरि स्थितस्यानुभवं लब्धवान् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 अनुरूप-नाथम् - निरुपाधिक-शेषीत्य् अस्यानुरूपतया स्थितम् ; "त्रैलोक्यम् अपि नाथेन येन स्यान् नाथवत्तरम्" (रा॰ बा॰ १.१७) इत्य् उक्त-प्रकारेण त्रैलोक्यम् अपि स्वामिनो रक्ष्यत्वेन हस्तान्तर्गतं भवेद् अपि, रक्ष्यम् अल्पं रक्षकत्व-स्फूर्तिर् एवाधिका स्यात् । "येन नाथेन - नाथवत्तरम् - स्यात् ।" ते ते भूत्वा -- अर्थिन उपगताश् चेत्रे स्वस्य स्वस्य समीचीना भवन्ति, तथा तेषाम् अयं समीचीनो भवति । ते "अस्माकम् इदं भूयाद्" इति तिष्ठन्ति यथा, तथा "एतेषाम् इदं भूयाद्" इति तिष्ठेत् । अथवा, तेषां फल-लाभे [[ऽथित्वं|ऽर्थित्वं]], दत्तस्य स्वीकारे [[ऽथित्वमस्य|ऽर्थित्वम् अस्य ।[^269_3]]] अलभामहीति हर्ष एतेषाम्, तेभ्यो दानं लब्धवान् इति हर्षो ऽस्य । तेषां कृपाम् [[अनुगृहणन्तम्-|अनुगृह्णन्तम् -]] तेषाम् अपेक्षितानि स्व-फल-तया दद्यात् । आददानस्य याच्यां स्वयं प्राप्य दद्यात्; "स सर्वान् [[सर्वानथिनो|अर्थिनो]] दृष्टषा समेत्य प्रतिनन्द्य च" (रा॰ अ॰ १६.२७) इत्य् उक्त-प्रकारेण । स्वामिनम् - सर्वेश्वरम् । पूर्णम् इति वा प्राप्तम् इति वा । सन्निहित-शीतल-केदार इत्यादि - मिथः सन्निहित-शीतल-जल-प्रदेशवति तिरुच्चङ्गनूरि तिरुच्चित्तातरे स्थितम् । अनुरूप-गुणानाम् -- स्वरूपानुरूप-गुणवतां त्रि-सहस्राणां ब्राह्मणानाम् । शेषित्वस्य स यथोचितो भवति, तथोक्तानाम् अतिशयानां सर्वेषां ते ऽनुरूपा भवन्ति । वेद-विदां स्थाने - त्रि-सहस्रभ्यो ऽन्येषाम्, ब्राह्मण-जातीनां वास-स्थाने । भू-देवानां वृद्धि-स्थाने - भू-सुराणां वैष्णवानां प्राप्य-भूमौ । सुप्रतिष्ठ-मायिनम् - तद्-देशे नित्य-वासं कुर्वन्तम् आश्चर्य-भूतं सर्वेश्वरम् । त्रिनयन-स्वामिनं चतुर्मुखम् आश्रितो ऽस्मि -- ब्रह्मादि-सत्तादि-निर्वाहकम् । ब्रह्म-रुद्रादीनां बहुवारम् अभिधानम् अस्य सर्व-निर्वाहकत्व-भानार्थ, निर्वाह्येष्व् एकेन बाधा न संभवतीति
 [[P269]] [[ज्ञापनार्थ|ज्ञापनार्थं]] च । अथवा, "सुप्रतिष्ठ-मायिनम्" इत्य् उक्त्वा, एताव् अभिधाय समापनात् - समानाधिकृत-शब्दानां विशेष्ये पर्यवसानस्यावश्यकतया, प्रकारी-भूतम् इत्य् अर्थः । आश्रितो ऽस्मि - उपगमनं प्राप्तवान् इत्य् आह । "भूतानि विष्णु (रा॰ अ॰ २.१३)" (वि॰ पु॰ २.१२.३६) रित्यादिवत् ॥ १० ॥
@@ -103,7 +102,7 @@ The triple-eyed Sire (Śiva) and (Brahmā) Nāṉmukaṉ.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर होते हुए समस्त प्राणियोंके शरण्य बनने के लिए तिरुच्चङ्गनूर में बिराज- मान भगवान् का मैंने अनुभव प्राप्त किया; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 .२६८ ]
@@ -169,5 +168,97 @@ The triple-eyed Sire (Śiva) and (Brahmā) Nāṉmukaṉ.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Supreme Lord, Mahā Viṣṇu alone deserves the appellation, ‘Master’. His supremacy notwithstanding, He has made Himself visible and easily accessible to one and all, staying in the holy Tirucceṅkuṉṟūr Tirucciṟṟāṟu. The Āḻvār says, he has attained the Great Master, right here. The Lord is the one and only Giver, a liberal Donor, who exults in lavishing His bounty on all those who seek favours from Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr becomes pleased saying “Being sarvESvara, to be the refuge for all creatures, he mercifully arrived at thiruchchengunRUr and mercifully stood there; I got to enjoy such emperumAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Since emperumAn is the natural lord, he is having the existence of incidental lords such as brahmA, rudhra et al at his disposal and considering their benefit as his own, he offers them his wealth, and is residing in thiruchchengunRUr; I got to unite with such amazing emperumAn”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarndha – being apt (controller of all souls)  
+nAdhanai – having (natural) lordship
+
+(incidental lords)  
+mukkaN ammAnai – rudhra who has three eyes  
+nAnmuganai – brahmA who has four heads/faces
+
+(to be called as himself, he is remaining as their antharAthmA and the reason for their sustenance)  
+avaravar – those personalities (who pray and acquire their wealth)
+
+(as they become joyful after acquiring their wealth)  
+Agi – becoming one with them (as said in “*samEthya prathinandhya cha*“)  
+avarkku – for them  
+aruL – the tools to fulfil their wishes  
+aruLum ammAnai – being the one who bestows  
+amarndha – dense  
+thaN – invigorating  
+pazhanam – having water bodies  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARRangaraiyAnai – one who is having the banks of thiruchchiRRARu as his residence  
+amarndha – fitting  
+sIr – Athma guNams (internal qualities)  
+mU Ayiravar – three thousand in count  
+vEdhiyargaL – vaidhikas (followers of vEdham)  
+tham padhi – being the distinguished abode  
+avani dhEvar – bhAgavathas who are bhUsuras (celesital beings of this world)  
+vAzhvu – being the abode having the wealth of bhagavath anubhavam  
+amarndha – living fittingly (considering their wonderful life as his own)  
+mAyOnai – amazing emperumAn  
+amarndhEn – I got to fit with him (without any other expectation).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having apt lordship, who is hailed as rudhra who has three eyes  
+and brahmA who has four heads/faces, due to being their antharAthmA, and also being one with these personalities, being the one who bestows the tools to fulfil their wishes, is residing on the banks of thiruchchiRRARu in thiruchchengunRUr which is having dense, invigorating water bodies; this is the distinguished abode for three thousand vaidhikas and the abode having the wealth of bhagavath anubhavam for bhAgavathas who are bhUsuras; I got to fit with such amazing emperumAn who is living there fittingly. Also explained as emperumAn having apt amazing activities for the enjoyment of vaidhikas and other divine personalities of this world (bhAgavathas) who live in thiruchchiRRARu in thiruchchengunRUr, along with him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amarndha nAdhanai* – One who remains fitting to be identified as the natural lord of both spiritual and material realms. As said in SrI rAmAyaNam ayOdhyA kANdam 2.13 “*thrailOkyamapi nAthEna yEna syAnnAthavaththaram*” (In SrI rAma, all the three worlds have an apt leader) – even if the three worlds are taken together, that which is to be protected will be small and his desire to protect them will be great. *yEna  – nAthEna – nAthavaththaram – syAth*.
+- *avaravar Agi* – As seekers approach them, the dhEvathAs \[rudhra, brahmA et al\] would try to be benevolent towards those seekers; similarly, emperumAn is benevolent towards them. As the dhEvathAs would think “we need these”, emperumAn too thinks “they need these”. Alternatively – The dhEvathAs seek to get something; he is seeking to keep granting and their acceptance. They feel joyful on receiving what they desired; emperumAn feels joyful in giving.
+- *avarkku aruL aruLum* – Granting their wishes as if he himself is benefitting; granting with the same seeking mood of the dhEvathAs who seek from him; as said in SrI rAmAyaNam ayOdhyA kANdam 16.27 “… *sa sarvANarthinO dhrushtvA samEthya prathinandhya cha \|\|*” (That SrI rAma, looking at those who came to accept alms from him, welcomed them, gave them joy and united with his friends).
+- *ammAnai* – sarvESvara; identifying emperumAn as pUrNa (complete) or prAptha (apt).
+- *amarndha thaN pazhanam …* – One who mercifully stood on the banks of thiruchchiRRARu in thiruchchengunRUr which is having dense, cool water bodies.
+- *amarndha sIr* – Three thousand brAhmaNas who are having apt qualities. As he is having perfect lordship, they are having apt glories which are highlighted.
+- *vEdhiyargaL tham padhi* – Not just the three thousand brAhmaNas, but this is the abode for all the brAhmaNas.
+- *avani dhEvar vAzhvu* – The ultimate destination for the vaishNavas who are bhUsuras.
+- *amarndha mAyOnai* – sarvESvara, the amazing lord who is eternally residing in that abode.
+- *mukkaN ammAnai nAnmuganai amarndhEnE* – emperumAn who is the controller for the existence of brahmA et al. AzhwAr is repeating brahmA and rudhra several times to highlight emperumAn’s lordship and not to miss out on any one of the controlled entities. Alternatively – considering “*amarndha mAyOn*“, and since the pAsuram is ending with brahmA and rudhra, as those words which rest on the same personality, will point to that underlying personality, it indicates that emperumAn is the prakAri (substratum).
+- *amarndhEnE* – AzhwAr is saying that he has attained. SrI vishNu purANam 2.12.38 “*bhUthAni vishNu:*” (Every creature is vishNu) etc.
+</details>
 </details>
 </details>

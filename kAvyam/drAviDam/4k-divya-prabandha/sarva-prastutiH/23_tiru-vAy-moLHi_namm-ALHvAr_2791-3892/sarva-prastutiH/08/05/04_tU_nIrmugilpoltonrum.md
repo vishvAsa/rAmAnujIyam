@@ -1,7 +1,6 @@
 +++
 title = "०४ तू नीर्मुगिल्पोल्तोन्रुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१० - ०४</summary>
 
 तू नीर्मुगिल्पोल्तोन्रुम् निन्नुडर्कॊळ्वडिमङ्कनिवायुम्  
@@ -14,7 +13,7 @@ title = "०४ तू नीर्मुगिल्पोल्तोन्र
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वच्छ-जल-मेघवद् भासमानस् त्वत्-तेजः-शालि-विग्रहः फलाधरः, मद्यु-नीर-कमल-नयने चागत्य मन्-मनसि परिपूर्णतया स्थितानि । महा-जल-रजत-पर्वतस्योपर्युदार-वर्ष-नील-मेघ-वत्, परिशुद्ध-जल-समुद्रे शयान ! मत्-स्वामिन् वक्तुं न शक्नोमि ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ O my father, I cannot describe your beauty.
 विशालवाद जलराशियुळ्ळ क्षीरसमुद्रदल्लि, बॆळ्ळिय बॆट्टद मेलॆ, सुन्दरवाद मळॆगालद नीलमेघदन्तॆ मलगिकॊण्डिरुव नन्न स्वामिये\! परिशुद्धवाद नीरिनिन्द तुम्बिद मोडदन्तॆ कङ्गॊळिसुव निन्न दिव्यमङ्गळ शरीरवू, तॊण्डॆहण्णिनन्थ निन्नकॆम्पु तुटिगळू, आगताने अरळि मधुवन्नु सुरिसुत्तिरुवन्था निन्न कण्णुगळू नन्न मनदल्लि तुम्बिकॊण्डिवॆ. नन्न कण्णुगळिन्द निजवागि निन्नन्नु नोडलु साध्यवागलिल्ल. आदरॆ ई मनद अनुभवम ननगॆ दुःखवन्ने उण्टु माडुत्तिरुमदु. ऎष्टु सुन्दरवागि नीनु नन्न मनदल्लि निन्तिरुवॆ ऎम्बुदन्नु नानु बायिन्द हेळलारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वच्छाम्भोब्दवद् [[उज्वल|उज्ज्वल]]च्-छवि-वपुस् ते दिव्य-बिम्बाधरो
 मध्वापेक्षण-पङ्कजे अपि ममा ऽऽगत्यान्तरा-पूरणम् ।
@@ -89,13 +88,13 @@ And eyes lovely, akin to lotus which sweet water holds.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 तव सौन्दर्येण मन्-मनस्य् आगत्य पूर्णो-भूय क्रियमाणा बाधा मयोक्त्वा समापयितुं न शक्यन्त इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्वच्छ-जल-मेघवद् भासमानः - दर्शन-समय एव [[श्रमनिर्वतको|श्रम-निवर्तको]] वर्षुक-वलाहक इव भासते । त्वत्-तेजः-शालि-विग्रहः --- शुद्ध-सत्त्व-मयत्वान् निरवधिक तेजो-रूपस्य श्री-विग्रहस्य, धूम-जलकण-समुदाय-रूपो मेघो दृष्टान्ततया वक्तुं न शक्यते किल । विद्योतमान-तेजः-पुञ्जः किल । फलाधरः - दर्शन-समय एव आस्वादन-योग्य फल-सदृशो ऽधरश् च । मधु-नीर-कमल-नयने च - मधु-रूप-नीरेण युक्ते तामरस-कुसुमे इव स्थिते नयने । अनेन - कान्तिः स्मर्यते । मधु-स्वभाव-नयने इति वा । स च नेत्राभ्यां पान-योग्यत्वम् । आगत्य मन्-मनसि परिपूर्णतया स्थितानि - - आगत्य मन्-मनसि परिपूर्णानि वक्तुं न शक्नोमीति सम्बन्धः । अन्यविषया अनुभवानन्तरं विस्मरण-योग्या भवन्ति, इमं विषयम् अनुभूय दूरतः स्थितावपि मनसि स्रोतः स्यात् । महा-जल-रजत-पर्वतस्योपरि-महा-जल-प्रवाहे एक-रजत-पर्वतस्योपरि । उदार-वर्ष-नील-मेघ-वत् - उदारो नीलः स्निग्ध एको मेघो ऽवस्थित इवेत्य् अर्थः, उदारो वर्षा-काल-भवो मेघो ऽवस्थित इति वा । परिशुद्ध-जल-समुद्रं शयान - शुद्ध-जले श्रीमद्-अनन्त-सूरौ निद्राण । रजत-पर्वत-रूप-दृष्टान्त-बलेन दाष्टन्तिके ऽपि योजना कर्तव्या । मत्-स्वामिन् - पूर्वोक्त-वैलक्षण्या-
 
@@ -105,7 +104,7 @@ And eyes lovely, akin to lotus which sweet water holds.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवन् ! आपके सौन्दर्य द्वारा मेरे मन में आकर परिपूर्ण रूप से की जाने वाली बाधा का मैं वर्णन नहीं कर सकता; यह विषय, इस गाथा से बताया जा रहा है ।
 
@@ -172,5 +171,98 @@ And eyes lovely, akin to lotus which sweet water holds.
 \(i\) This song and the next, striking a jubilant note, the exact opposite of what is revealed by the other songs in this decad, are indeed ironically couched. The Āḻvār really feels vexed that the Lord’s sweet and enchanting Form torments his thoughts, in the absence of the external enjoyment, longed for, by him.
 
 \(ii\) Here is indeed a grand poetic imagery. The cloud-hued Lord resting on Ādi-Śeṣa, the white serpent, in the Milk-ocean, is likened to the transparent water-laden cloud on the crest of a white mountain embedded in the deep oceanic waters. Not only this enchanting Form but the lovely eyes and the fruit-like lips appear before the Āḻvār and each one of these tempts the Āḻvār to enjoy them separately and thus torments him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr presents to emperumAn saying “I am unable to completely express how your beauty enters in my heart, fills it and torments me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – vast  
+nIr – in the ocean (which is present)  
+veLLi malai than mEl – atop a silver mountain  
+vaN – magnanimous  
+kAr – during rainy season  
+neela mugil pOl – like a dark cloud  
+thU – white  
+nIr – having fluid  
+kadal uL – in kshIrArNava (milk ocean)
+
+(On the risen, divine, serpent mattress)  
+thuyilvAn – one who mercifully rests  
+endhAy – oh my lord!  
+thU – pure  
+nIr – filled with water  
+mugil pOl – like a cloud  
+thOnRum – shining  
+nin – your  
+sudar – radiance  
+koL – having  
+vadivum – form  
+kani – like a ripened fruit  
+vAyum – divine lips  
+thEn nIr – having honey  
+kamalam – like a lotus
+
+(invigorating)  
+kaNgaLum – divine eyes  
+vandhu – coming (here)  
+en – my  
+sindhai – heart  
+niRaindhavA – the manner in which they filled  
+solla mAttEn – I cannot express (in words).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is mercifully resting in kshIrArNava having whitish fluid, like a magnanimous dark cloud during the rainy season atop a silver mountain in the vast ocean! I cannot express the manner in which your divine form which is having the shining radiance of cloud filled with pure water, your ripened fruit like divine lips, your divine eyes like a lotus having honey, are all coming and filling my heart. thEnIrk kamalam also implies lotus having the \[sweet\] nature of honey. With the example of veLLi malai (silver mountain), the serpent mattress can be inferred. Or it can also be considered as the risen milk ocean as said in the best, easily approachable, silver mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thU nIr mugil pOl thOnRum* – emperumAn appears like a rain cloud which will remove the fatigue as soon as it is seen.
+- *nin sudar koL vadivum* – Since emperumAn’s divine form is made of pure goodness having perfect radiance, a cloud which is made of worldly matter cannot be cited as example. He is as said in thiruvAimozhi 1.7.4 “*oN sudark kaRRaiyE*” (a radiant beam of rays).
+- *kani vAyum* – His mouth appears like a well ripened fruit which will tempt one to consume it immediately upon seeing it.
+- *thE nIrk kamalak kaNgaLum* – Eyes which resemble lotus which has honey as its water. With this, the freshness is thought about. Also said as the eyes which are having the nature of honey. That is, his eyes are available to be drunk by our eyes.
+- *vandhu en sindhai niRaindhavA* – AzhwAr is saying “I cannot express how emperumAn entered and filled my heart”. Worldly matters can be enjoyed but will be forgotten; matters relating to emperumAn will remain etched in the heart.
+- *mA nIr veLLi malai than mEl* – In the vast water body, on top of a silver mountain.
+- *vaN kAr neela mugil pOla* – Like a magnanimous, darkish, loaded cloud floating \[on that mountain\]. Or like a magnanimous, rainy season cloud floating \[on that mountain\].
+- *thU nIrk kadal pOl thuyilvAnE* – Oh one who is mercifully resting on thiruvananthAzhwAn (AdhiSEsha) in the pure water! As *veLLi malai* (silver mountain) is highlighted in the example, it can be inferred in the actual object as well.
+- *endhAy* – The apt relationship which makes us not to leave him even if he does not have any of the distinguished aspects explained previously.
+- *endhAy – vandhu en sindhai niRandhavA – solla mAttEn* – His shining form in my heart is causing sorrow and I cannot express it. In separation, thinking about his qualities will lead to sorrow only. His reclining on the pure ocean indicates that emperumAn arrived and reclined there ahead of time, for those \[dhEvas\] who don’t even have the desire to see him.
+</details>
 </details>
 </details>

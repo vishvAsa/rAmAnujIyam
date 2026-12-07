@@ -1,7 +1,6 @@
 +++
 title = "०२ कोट्पट्टशिन्दैयैयाय् क्कूर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०२ - ०२</summary>
 
 कोट्पट्टसिन्दैयाय्क् कूर्वाय अऩ्ऱिले,  
@@ -37,7 +36,7 @@ that he wears on his chest and that touches his feet?”
 गोळुतगलिरुव चिन्तनॆये आगिरुव दीनवागि कूगुत्तिरुव क्रौञ्चपक्षिये, दीर्घवाद यामगळन्नु हासुगॆ सेरदॆये दुःखिसुत्तिरुवॆयाद्दरिन्द, सेवॆयल्लि तॊडगिरुव नम्म हागॆये नीनू सह शेषशायिय तिरुवडिगळ सम्बन्धवन्नु पडॆदिरुव तम्पाद तुलसिय हारवन्नु आशिसिरुवॆया? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्रूर-ध्वाने ! बत हत-मनाः [[कश्वि|क्रौञ्चि]] ! [[कि|किं]] [[दोर्धयामान्|दीर्घ-यामान्]]
 त्यक्त्वा शय्याम् असि शिथिल-हृद् दास-भूता यथा ऽहम् ।
@@ -49,7 +48,10 @@ that he wears on his chest and that touches his feet?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-हे ! सुन्दरद्विजे महार्तरवोऽसि दीनो यामेषु सन्ततमहो ! विलपन् किल त्वम् । अस्मादृशोऽस्ति विरहार्तिवशो भवान् किं श्रीशेषशायिपदसत्तुलसीस्पृहार्द्रः ॥
+हे ! सुन्दर-द्विज ! महार्त-रवो ऽसि [[दीन|दीनो]]  
+[[यावेषु|यामेषु]] [[सतमहो !|सन्ततम् अहो !]] [[विलर्प|विलपन्]] किल त्वम् ।  
+[[अस्मादृशस्वि|अस्मादृशो ऽस्ति]] विरहार्ति-वशो [[भवा?'|भवान्]] किं  
+[[श्रीशेषकायिपदसत्तुलसी सहाद्र्र|श्री-शेष-शायि-पद-सत्-तुलसी-स्पृहार्द्रः]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -214,11 +216,132 @@ Of the Lord, reclining on His serpent couch?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ ऎलै ! एरहसप्तवागि गदस्वरवुळ्ळ अपक्षिये अत्यन्तदीर्घवागि तोरुव यामगळल्लॆल्ला (हासिगॆयल्लि सेरदॆ) निद्रॆये इल्लदॆ प्रलाप माडुत्तिरुव निनू नम्म हागॆये (दास्य दिन्द) ई दुर्दशॆयन्नु हॊन्दि श्री शेषशायियाद भगवन्नन पाद मर्दितवाद (भोगकालदल्लि चरणमर्दितवागि भोग्यवागिरुवु तुळसीमालॆयन्नु अपेक्षिसि सन्मान पडुत्तीयो
+[[P119]]
+
+[[।|प्र॥]] कोळ्ळट्ट - अपहृतवाद, शिलैयाम् - मनस्सुळ्ळदुदागि, कूर्‌वाय - आ आर्तियिन्द [[गद दस्वरवुळ्ळ|गद्गद-स्वरवुळ्ळ]], आले - [[अन्सिल्|अन्ऱिल्]] (चक्रवाक) पक्षिये ! शेल्पट्ट - दीर्घवाद, यान - [[झामगळल्लॆल्ला|यामगळल्लॆल्ला]], शेरादु - (हासिगॆयल्लि) सेरदॆ, इरु दि - दुःखिसुत्तीयॆ. आल् - आदुदरिन्द, आल्पट्ट - दास्यवन्नु हॊन्दिद, ऎम्मॆवोल् - नम्महागॆये, नीयुम् - (विरह-दुःखवुळ्ळ) नीनू, अरवणॆ र्या - शेष-शायियाद [[भगवन्नन|भगवन्तन]], ताळ् - चरणगळल्लि, पट्ट - मर्दितवाद, तण् - शीतळवाद (भोग्यवाद), तुनिय् ताम् - तुळसी-मालॆयन्नु, कामुखये - [[आजिपट्टि यो|आशॆपट्टियो]] ?
+
+ता॥ ऎलै ! [[एरहसप्तवागि|विरह-तप्तवागि]] [[गदस्वरवुळ्ळ|गद्गद-स्वरवुळ्ळ]] [[अपक्षिये|आ पक्षिये !]] अत्यन्त-दीर्घवागि तोरुव यामगळल्लॆल्ला (हासिगॆयल्लि सेरदॆ) निद्रॆये इल्लदॆ प्रलाप माडुत्तिरुव [[निनू|नीनू]] नम्म हागॆये (दास्यदिन्द) ई दुर्दशॆयन्नु हॊन्दि श्री-शेष-शायियाद [[भगवन्नन|भगवन्तन]] पाद-मर्दितवाद (भोग-कालदल्लि चरण-मर्दितवागि भोग्यवागिरुव[[ु|)]] तुळसी-मालॆयन्नु अपेक्षिसि [[सन्मान|सन्ताप]] पडुत्तीयो ?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Just as he was addressing the stork, the Āḻvār heard the Aṉṟil birds in the neighbouring palmyra tree, crying out their agony of separation, as and when their bills got unlocked during sleep, vide also the preamble to this decad. The Āḻvār extends his sympathy to these birds, looking upon them as comrades-in-distress.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कोट्पट्ट चिन्तैयाय्क् कूर्वाय अऩ्ऱिले  
+चेट्पट्ट यामङ्कळ् चेरातिरङ्कुतियाल्  
+आट्पट्ट ऎम्मेपोल् नीयुम् अरवणैयाऩ्  
+ताट्पट्ट तण्टुऴाय्त् तामम् कामुऱ्ऱाये.  
+
+kOT paTTa cindaiyAik kUrvAya anRilE sET paTTa yAma'ngaL serAdu ira'ngudiyAl AT paTTa emmE pOl nIyum aravaNaiyAn tAT paTTa taN tuzhAi tAmam kAmuRRAyE?
+
+Oh krau'nca bird with a confused mind because of long nights during which you have not had any association with Him! You are screaming with the high-pitched voice that pierces the hearts of those hearing your cries. I believe you are also longing for the sacred tuLasI garlands that have been sanctified by association with the divine feet of the One who has AdisheShan as His bed. The crane in the previous pAsuram was only pale and sleepless; but the krau'nca bird is crying throughout the night because of separation from Him (AzhvAr's anubhavam in the nAyikA bhAvam) - the krau'nca bird is, in fact, crying because of separation from her male counterpart, but that is not how parA'nkusha nAyaki sees it.
+
+svAmi deshikan captures the gist of this pAsuram through the words 'arati jananataH' - He who causes a state of restlessness (arati - uneasiness, restlessness) - sET paTTa yAma'ngaL serAdu ira'ngudiyAl.
+
+shrI Ve'nkaTeshAcArya explains this as "orukkAlum dhariyAda paDi shaithilyattai uNDAkkugaiyAlum" - Because BhagavAn makes the devotee's mind restless beyond control by making the devotee long for union with Him through His kalyANa guNa-s, His wondrous acts, His beautiful tirumEni, etc. (shaithilyam - laxity, inattention, despair). Recall the guNam being supported at the dashakam level - viraha dashA duH-sahatvam - the unbearability of being separated from Him for a devotee.
+
+shrI PBA explains the intensity of restlessness that AzhvAr is conveying here by explaining the [[P10]] analogy about the krau'nca bird. These birds always stay together with their pair. If even for a moment they are separated, then the bird cries in a moving voice very loudly two or three times; if the pair does not appear right away, the bird will die! In the night, the pair lock their beaks together, and if for some reason the beaks get separated, then again they cry in very highpitched voice of agony. AzhvAr has chosen the krau'nca birds as his example to convey the intensity of suffering that BhagavAn causes in His devotees when they are separated from Him - arati jananataH.
+
+shrI UV gives reference to the shlokam from shrImad BhAgavatam that is similar in meaning to this pAsuram. Recall that we had seen that shlokam 10.90.15 of shrImad BhAgavatam conveyed the message of pAsuram 2.1.1 almost literally; now we see that shlokam 10.90.16 of shrImad BhAgavatam conveys the same message as pAsuram 2.1.2. We will see next that shlokam 10.90.17 of BhAgavatam will convey the same message as pAsuram 2.1.3. Later we will also see that shlokam 10.90.21 matches with pAsuram 2.1.5, and shlokam 10.90.18 matches with pAsuram 2.1.6.
+
+नेत्रे निमीलयसि नक्तमदृष्ट बन्धुः  
+त्वं रोरवीषि करुणं तव चक्रवाकि।  
+दास्यं गता वयमिवाच्युतपादजुष्टां  
+किंवा स्रजं स्पृहयसे कवरेण वोढुम्॥  
+
+netre nimIlayasi naktam adR^iShTa bandhuH
+
+tvaM roravIShi karuNaM tava cakravAki ।  
+
+dAsyaM gatA vayam iva acyuta pAda juShTAM
+
+kiM vA srajaM spR^ihayase kavareNa voDhum ॥ ---bhAga. 10.90.16  
+Meaning:  
+
+Poor cakravAkI, even after closing your eyes, you continue to cry pitifully through the night for your unseen mate. Or is it that, like us, you have become the servant of acyuta and hanker to wear in your braided hair the garland He has blessed with the touch of His feet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – On hearing the sorrowful cry of an ibis which is separated from its partner, parAnkusa nAyaki becomes sad.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkusa nAyaki sees an ibis and asks it “did you also desire to get the thuLasi from the lotus feet of sEshasAyi (one who is resting on Adhi sEsha)?
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – While thus speaking to the crane, AzhwAr hears the sorrowful cry of an ibis bird on a near-by palmyra on having its beak separated from its partner’s and says “Alas! You too have been caught like me (in sorrow)”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOtpatta – stolen  
+sinthaiyaiyAy – having (been stolen of) heart  
+kUrvAya – (reflecting such sorrow in a stammering way) with loud voice  
+anRilE – oh ibis!  
+sEtpatta – lengthy  
+yAmangaL – night time  
+sErAdhu – not having associated  
+irangudhi – being sorrowful  
+Al – thus  
+Atpatta – being servitors  
+emmE pOl – like us  
+nIyum – you too (whose suffering in separation is physically visible)  
+aravaNaiyAn – one who has Adhi sEsha bed as his identity  
+thAL – in his lotus feet  
+patta – having been stepped on (while enjoying)  
+thaN – having freshnesss  
+thuzhAyth thAmam – thuLasi garland  
+kAmuRRAyE – did you desire for that?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh ibis whose heart is stolen and crying out loud due to that! Your suffering in separation for long duration (in the night) is visibly manifested. Did you also desire for the fresh thuLasi garland which was stepped on (touched) by the divine feet of emperumAn who is identified by his Adhi sEsha bed?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *nIyum* – Though you don’t have vEdhAntha gyAnam (knowledge in sAsthram) and have not been blessed by emperumAn directly, you are so attached to him. It is amazing that there is no qualification for developing great love for emperumAn!
+- *thAmam kAmuRRayE* – bhagavath gIthA 2.62 “*sangAth sanjAyathE kAma:*” (attachment leads to great desire) is quoted here.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOtpatta sinthaiyaiyAy* – One whose heart is stolen. How did she know? parAnkusa nAyaki knew it from the helpless cry of the heart.
+- *kUrvAya anRilE* – This cry would break those who are in separation into pieces.
+- *sEtpatta yAmangaL* – Its not just the night itself is long, but each yAmam (each quarter/part of night) is long.
+- *sErAdhu irangudhiyAl* – In such a lengthy night, at least if one is with the partner in the bed, one can sustain. But here, you are breaking into pieces due to separation (from your partner).
+- *Atpatta emmE pOl* – Having lost the heart to him and not having him along in the bed like me, are you also caught in the fragrance for serving his divine feet?
+- *nIyum* – You, who are distinct from the worldly persons. You are neither learned in nArAyaNa sUktham which says “*pathim viswasya*” (bhagavAn is the master of all), yajur ashtakam “*yasyAsmi*” (I belong to bhagavAn) etc. Nor are you blessed with “*mayarvaRa madhinalam*” (faultless knowledge/devotion) by bhagavAn. Though you are not up to my level of knowledge/blessing, still you are suffering like me.
+- *aravaNaiyAn* … – Earlier, she said “*thirumAlAl*” (by srIman nArAyaNan who is dear to srI mahAlakshmi); That means, they both should be lying on the bed (AdhisEsha). Did you desire for the thuLasi garland which was crushed by both of them during their intimate dealings?
+- *thAL patta thaN thuzhAy* – Instead of desiring for the thuLasi garland which is worn by emperumAn in his head/crown, you are desiring for the garland which was crushed by their divine feet. How do you know that the garland was enjoyed by both of them? The fragrance from the civet perfume, flowers etc., are reflecting in that garland.
+- *thAmam* – radiance, garland. Here it is explained as garland.
+- *kAmuRRAyE* – You have reached a stage where you just don’t have the desire to get that garland, but you will live if you get that and you will perish if you don’t get that.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० शूदॆन्ऱुकळवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०११ - १०</summary>
 
 सूदॆऩ्ऱुगळवुम् सूदुंसॆय्यादे,  
@@ -34,7 +33,7 @@ should be the object of your life:
 उपाय ऎन्दु वञ्चनॆ जूजु \(मुन्तादवन्नु\) माडदन्तॆ, हॆण्णुगण्डु नविलुगळु \(आनन्ददिन्द कूडि\) बाळुवन्थ तिरुमालिरुञ्जोलै ऎम्ब हूगळु अरळुव बॆट्टक्कॆ होगि सेरुवुदु अन्तिम पुरुषार्थवे सरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सो ऽयं नः परमः पुम्-अर्थ इति मा [[चौर्य|चौर्यं]] तथा [[वश्वनां|वञ्चनां]]
 सेवध्वं श्रुति-[[विस्तृतो|विस्तृती]] रचयितुः [[पूर्व,|पूर्वं]] पदं वाञ्छितम् ।
@@ -205,5 +204,148 @@ Who did elaborate the contents of the Scriptures, long back.
 \(iv\) The Lord loves to stay in this pilgrim centre, just to attract, by His exquisite charm, those not amenable to His advice (upadeśa).
 
 \(v\) *Final Goal*: Going to Māliruñcōlai is an end in itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – AzhwAr concludes that thirumalai is the ultimate goal as explained in many ways \[in previous pAsurams\].
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr concludes saying “the goal is to enter thirumalai which is the abode of emperumAn who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUdhu – simple means to achieve wealth  
+enRu – thinking so  
+kaLavum – stealing (without the knowledge of the victim)  
+sUdhum – taking away (while the victim is watching)  
+seyyAdhE – instead of doing that  
+mun – long ago  
+vEdham – the principles of vEdham (through gIthOpanishath etc)  
+viriththAn – explained  
+virumbiya – residing joyfully  
+kOyil – being the temple  
+mAdhu – softness  
+uRu – having  
+mayil – peacocks  
+sEr – residing together  
+mAl – tall  
+irum – wide  
+sOlai – in the gardens  
+pOdhu – flower  
+avizh – blossoming  
+malai – in the thirumalai  
+puguvadhE – to enter  
+poruL – purushArtham – goal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of emperumAn who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, wide gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their female-counterparts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUdhenRu* …
+  - One should not engage in gambling and stealing because of there being good opportunity for doing those activities.
+  - Second explanation – Since SAsthram forbids one from engaging ins gambling and stealing, one should not engage in them.
+  - Third explanation – kaLavu means \[sva svAthanthriyam – considering oneself as independent\] stealing the AthmA from bhagavAn as explained in “*chOrENa AthmApahAriNA*” (stealing the AthmA is the biggest theft); sUdhu means \[dhEhAthmAbhimAnam – considering the self to be the same as body\] when someone is being sAthvika (faithful, in the mode of goodness) and believes in SAsthram thinking “sarVESvaran is my protector”, going to such person and telling him that “there is no ISwara (God) beyond the body that is present for you; there is no AthmA (soul) too” and stealing \[his knowledge\] as he is watching.
+- *vEdham …* – the divine abode of *gIthOpanishadhAchArya* (the author of bhagavath gIthA), krishNa, who explained the principles of vEdham to eliminate such habits (kaLavu, sUdhU) from everyone.
+- *mAdhuRu mayil* – mAdhu can be considered as tenderness indicating the peacocks which are feast to the sight; mAdhu can also mean female indicating the peacocks which live in pairs. All the residents of this abode are couples only \[like the divine couple, SrIman nArAyaNan and SrI mahAlakshmi\].
+- *pOdhavizh malaiyE* – It is not that there would be some flowers in between shrubs, leaves, bushes etc., the whole thirumalai is filled with blossomed flowers.
+- *pugavadhu poruLE* – AzhwAr is concluding that reaching thirumalai is the only goal for the AthmA. AzhwAr describes all other activities as useless acts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr concludes saying “the goal is to enter thirumalai which is the abode of emperumAn who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
+
+*sUdhenRu kaLavum sUdhum seyyAdhE*  
+*vEdhamun viriththAn virumbiya kOyil*  
+*mAdhuRu mayil sEr mAlirunjOlai*  
+*pOdhavizh malaiyE puguvadhu poruLE*
+
+Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of emperumAn who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, expansive gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their females.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दसवाँ पासुरम। उपदेश के रूप में गाये गए इस पत्तु को समाप्त करते हुए आळ्वार कहतें हैं कि वेद के पोषण से परवरिश करने वाले एम्बेरुमान के निवास इस दिव्यगिरि तक पहुँचना ही उद्देश्य हैं।  
+
+*सूदु एंड्रु कलवुम सूदुम सैय्यादे *
+
+*वेदमुन विरित्तान विरुम्बिय* *कोयिल *
+
+*मादुरू मयिल सेर मालिरुन्चोलै *
+
+*पोदविळ् मलैये पुगुवदु* *पोरुले*
+
+सुलभ मार्ग समझकर चुराना, अपहरण करना जैसे नीच कार्य न करें, गीतोपदेश द्वारा वेदार्थ विवरित करने वाले एम्पेरुमान की जो प्रिय निवास है, नम्र मोर मिल झुलके रहने वाले, फूलों से भरे बागों से घेरे तिरुमलै को जा पहुँचना ही लक्ष्य है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। वेदत्तै सॊल्लिक् कॊडुत्तु वळर्प्पवऩाऩ ऎम्बॆरुमाऩ् वाऴ्गिऱ तिरुमलैयिल् पुगुगिऱ इदुवे कुऱिक्कोळ् ऎऩ्ऱु तॊडङ्गिय उबदेसत्तै मुडित्तरुळुगिऱार्।
+
+*सूदॆऩ्ऱु कळवुम् सूदुम् सॆय्यादे*  
+*वेदमुऩ् विरित्ताऩ् विरुम्बिय कोयिल्*  
+*मादुऱु मयिल् सेर् मालिरुञ्जोलै*  
+*पोदविऴ् मलैये पुगुवदु पॊरुळे*
+
+ऎळिमैयाऩ वऴि ऎऩ्ऱु निऩैत्तु कळवाडुदल्, पार्त्तुक्कॊण्डिरुक्कुम्बोदे अबहरित्तल् आगियवैगळैच् चॆय्यामल् मुऱ्कालत्तिल् कीदोबदेसम् मूलमाग, वेदार्त्तत्तै विवरित्तवऩाऩ ऎम्बॆरुमाऩ् विरुम्बि वाऴुम् कोयिलाय्, मॆऩ्मैयै उडैय मयिल्गळ् सेर्न्दु वाऴुम् ओङ्गि, परन्द सोलैगळिल् पूवाऩदु मलरुगिऱ तिरुमलैयिले सॆऩ्ऱु पुगुवदे कुऱिक्कोळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**१०.पासुरम्- **ई पासुरदल्लि आऴ्वार् वैदिक ज्ञानवन्नु ( वेदगळ बग्गॆ ज्ञान) प्रचार माडलु प्रारंभिसिद ऎंपॆरुमानिन वासस्थळवाद तिरुमलैयन्नु प्रवेशिसुवुदे नम्म गुरि ऎंदु हेळि, पूर्ति माडुत्तारॆ.  
+  
+**सूदॆन्रु कळवुम् सूदुम् सैय्यादॆ  
+वेदमुन् विरित्तान् विरुम्बिय कोयिल्  
+मादुरु मयिल् सेर् मालिरुन्जोलै  
+पोदविऴ् मलैये पुगुवदु पॊरुळे  
+  ** जीविगळिगॆ, पशुगळिगॆ तिळिदो तिळियदॆयो अवर स्वत्तन्नु कद्दु, ऐश्वर्य पडॆयुवुदु सरळवाद दारि. अंतह कीळागिरुव कार्यगळल्लि ऒळगॊळ्ळुव बदलु, तिरुमालिरुन्जोलैयन्नु प्रवेशिसुवुदे नम्म गुरियागि परिगणिसबेकु.  
+वेदद तत्वगळन्नु भगवद् गीतॆ इत्यादि मूलक उपदेशिसिद ऎंपॆरुमानिन आनंनमयवाद वासस्थळ तिरुमालिरुन्जोलै. तम्म जोडिगळॊंदिगॆ कूडिरुव, मृदुवाद नविलुगळु इरुव, ऎत्तरवाद, बृहत्ताद वनगळिरुव स्थळ तिरुमालिरुन्जोलै!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** “वैधिक ज्ञान निधि अयिन भगवान् निवासुडै उन्न तिरुमललोकि प्रवेशिंचडमे लक्ष्यं” अनि आळ्वार् तॆलुपुतुन्नारु.
+
+शूदॆन्ऱु कळवुं शूदुं शॆय्यादे  
+वेदमुन् विरित्तान् विरुम्बिय कोयिल्‌  
+मादुऱु मयिल्‌ शेर्‌ मालिरुंजोलै  
+पोदविळ्‌ मलैये पुगुवदु पारुळे
+
+ऒक वस्तुवुनि आ यजमानिकि तॆलिसो लेदा तॆलियकुंडनो दॊंगिलिंचुट धनं संपादिंचडानिकि सरळमैन मार्गमनि भाविंचडं तप्पु, अलांटि तप्पुडु पनुललो पाल्गॊनकूडदु; बदुलुगा तिरुमालिरुंजोलैलोकि प्रवेशिंचडान्नि लक्ष्यंगा पॆट्टुकोवालि; द्वापर युगंलो गीतोपदेशं चेसिन परमात्मुडि नित्य निवासं ई तिरुमल; नॆमळ्ळु समूहालुगा विहरिस्तू, विकसिंचिन पुष्पालतो  ऎत्तैन चॆट्लतो विशालमैन तोटलनु कलिगि उन्न प्रदेशमिदि. मादुऱु अंटे मग नॆमळ्ळु तम आड नॆमळ्ळुतो कलिसि निवसिस्तुन्नट्लु  विवरिंचबडिंदि.
+</details>
 </details>
 </details>

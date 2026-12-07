@@ -1,7 +1,6 @@
 +++
 title = "०५ मनमेउन्नै वल्विनैयेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९९ - ०५</summary>
 
 मनमेउन्नै वल्विनैयेन् इरन्दु  
@@ -14,7 +13,7 @@ title = "०५ मनमेउन्नै वल्विनैयेन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मनस् त्वां [[प्रबलपापोऽहमथित्वा|प्रबल-पापो ऽहम् अर्थित्वा]] दृढम् एव अवदम् इदं मा त्यज पश्य। क्षेत्र-प्रवृद्ध-पुष्प-तुलसी-मालस्य, सदृशेन केनापि शून्यस्याश्रयणम् ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ who does not belong to anything.
 तन्नदे आद जागदल्लि बॆळॆद सुन्दरवाद तम्पु तुळसियन्नु मालॆयागि धरिसिदवनू, तानु भोग्यवागिरुवन्तॆ यारन्नू तनगॆ समानरिल्लद स्वामियन्नु ऒन्दुक्षणवू बिडदन्तॆ अनु भविसबेकु मनमे\! ई विषयदल्लि मरॆतुबिडबेड. निन्नन्नुनानु बेडुत्ता दृढवागि हेळुत्तिद्देनॆ. एकॆन्दरॆ, निन्नन्नू नन्नवन्नादवनन्नु अन्यनो ऎम्बन्तॆ, अत्यन्त क्रूरवाद पापगळन्नु नानु माडिद्देनॆ. आद्दरिन्दले हीगॆ हेळुत्तिद्देनॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्प्रार्थ्य चित्त ! बलवद्-दुरितो ऽप्य् अहं त्वा-
 म् एतद् दृढं तद् अवदं खलु मा जहीहि ।
@@ -82,13 +81,13 @@ That thrives so well on His charming person.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 हे मनः! तं मा त्यजेत्य् अवदत् पूर्वम्; तां वार्तां समुदाय-वार्तेति मा स्मरेत्य् आहात्र।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 मनस् त्वाम् — मोक्ष-हेतुर् भूत्वा ऽग्रे तिष्ठत् त्वां खलु पश्चाद् आगच्छन्तं वदन्त इवाहं वदामि। भगवत्-प्रावण्ये तव स्वाभाविके सत्य् अपि मम धृत्यशक्त्या वदाम्य् एतावद् एव किल। "पूर्व-भावि मनः! कार्यं विचारय अस्माभिर् [[मिलित्वे|मिलित्वा]]" (पेरिय-तिरुवन्दादि १) इति - ममापि पादावरोधो यथा कर्तव्यः स्यात् तथा ऽनुभवे पूर्वभावितया स्थितं त्वाम्।
 
@@ -101,7 +100,7 @@ That thrives so well on His charming person.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे मन ! तुम उनको मत छोड़ो - यह जो मैंने पूर्व में कहा, उसे तुम समूह की बात नहीं समझो, यह अन्तरङ्ग वार्ता है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -151,5 +150,82 @@ That thrives so well on His charming person.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apprehending that his mind might treat his advice lightly and even brush it aside, the Āḻvār stresses again, the imperative need of its sticking to the Supreme Lord of exquisite charm, bedecked with tuḷaci garland, cool and fragrant. This is like entreating a person to drink the delicious milk. In Vaiṣṇava symbology, the holy tuḷaci wreath (Vaijayanti) is Lord Viṣṇu’s sovereign insignium, proclaiming His Universal Lordship. The great Nañcīyar would go into raptures on beholding Namperumāḷ, the mobile Deity in Śrīraṅgam. decked with tuḻaci wreaths, during the ceremonial processions. He would then recite this song which sent him into transport of joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr dearly prays to his heart “Do not leave the greatly enjoyable emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+manamE – Oh heart!  
+unnai – you (who are more speedy in this matter)  
+val vinaiyEn – I am having great sin to be unable to tolerate the delay; due to my desire  
+irandhu – prayed  
+kanamE – firmly  
+sollinEn – told;  
+idhu – this  
+sOrEl kaNdAy – don’t let go;
+
+(when asked “which one?”)  
+punam – in its own habitat  
+mEviya – due to growing  
+pU – fresh  
+thaN thuzhAy – thiruththuzhAy (thuLasi)  
+alangal – one who has as garland
+
+(for this enjoyability)  
+Edhum – in any manner  
+inam – match  
+ilAnai – having greatness of not having \[a match\]  
+adaivadhum – this aspect of reaching.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! I am having great sin to be unable to tolerate the delay; due to my desire I prayed to you and firmly told “don’t let go of this”; \[don’t let go of\] this aspect of reaching emperumAn who is having the greatness of not having a match in any manner and who is having thiruththuzhAy garland which is fresh due to growing in its own natural habitat \[emperumAn’s divine body\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *manamE unnai* – Am I not calling you as if you are slow, while you are the cause for my mOksham and is ahead of me in reaching him? While love towards bhagavAn is natural for you, I am telling you this due to my helpless state.You who are ahead of me and who need to be slowed down by me as said in periya thiruvandhAdhi 1 “*mundhuRRa nenjE iyaRRuvAy emmodu nI kUdi*” (Oh heart who has gone ahead (of me)! You too join me and praise him with me).
+- *val vinaiyEn* – I have committed the sin of being unable to wait for the eventual attaining of bhagavath vishayam. I don’t need to pray to you \[because of any shortcoming in you\]; I am praying only due to my great desire.
+- *irandhu kanamE sonnEn* – I held on to your divine feet and firmly told. He is similar to maNakkAl nambi in praying and instructing \[maNakkAl nambi showed great mercy to ALavandhAr by praying for an opportunity to teach him\].
+- *idhu sOrEl kaNdAy* – Even if I told you “Love towards bhagavAn is not beneficial; give it up”, don’t lose it! kanam – gold. AzhwAr says “I have told you the highest principle”. As said in periya thiruvandhAdhi 14 “*sAyAl kariyAnai* …” (AzhwAr telling his mind – How lowly are you to approach emperumAn who is so great?)
+- *idhu sOrEl* – His mind asks AzhwAr “What are you talking about here?”,
+- *punam …* – Reaching the greatly enjoyable emperumAn. Due to wearing the garland made of thiruththuzhAy which grew on its own land, he has no match. One who has this thuLasi garland on his shoulder, is hailed as sarvAdhika (the greatest of all). Once during thirumuLaich chARRu (ankurArpaNam which marks the commencement of a major uthsavam), nanjIyar  mercifully recited this pAsuram. Since he had the previous day’s celebration, *kaiyAr chakkaram* (*AzhwAr thirunAL* – sEnai mudhaliyAr puRappAdu to check the streets) fresh in his mind, he mercifully said “To be *‘punamEviya pUndhaN thuzhAy alangal inam Edhum ilAn*‘ is because he was mercifully seen in yesterday’s puRappAdu” \[here nanjIyar sees and enjoys emperumAn through sEnai mudhaliyAr\]. *adaivadhu sollinEn – idhu sOrEl kaNdAy* – is the kriyA (active instruction); also, when asked “what are you saying to not lose?” – here AzhwAr saying “*inam Edhum ilAnai adaivadhu*” can be considered as the kriyA.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ निल्ला अल्लल्नीळ्वयल्शूळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७० - ११</summary>
 
 निल्ला अल्लल्नीळ्वयल्शूळ् तिरुप्पेर्मेल्  
@@ -35,7 +34,7 @@ they will go to the golden sky and rule there.
 “स्वामियपादगळन्नु आश्रयिसिदवरिगॆ अवनन्नुअगलि पडुवदुःखम ऒन्दुक्षणवू निल्ल लारदु ऎन्दु हेळुवहलम भक्तरु बाळुव तिरुक्कुरुहूरिनल्लि नॆलॆसिरुव शठगोपनु विशालवाद तोटगद्दॆगळिन्द सुत्तुवरिद तिरुप्पेर्नगरदल्लिरुव स्वामियन्नु कुरितु रचिसिद ई हत्तु हाडु गळन्नु ओदि अर्थतिळिदु हाडलु शक्तियुळ्ळ भागवतरु वासिसुवस्थळवे ऎल्लॆल्लू प्रकाशउळ्ळ वैकुण्ठ म. संसारवन्नु तृणदन्तॆ ऎणिसि परमपदवन्नु आळुवन्तॆ स्वामिगॆ अन्तरङ्ग सेवकरागि इरुव रु ऎम्बुदे ई हत्तु पद्यगळ फल श्रुति.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 लक्ष्मी-कान्तत्व-योगाद् विपदि सखितया दिव्य-देश-स्थितत्वान्
@@ -205,5 +204,127 @@ e
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The chanters of this decad are assured not merely of their ascent to heaven but they will go there as masters and not as mere residents.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+allal – for sorrow  
+nillA – being the abode of not letting stay  
+nIL vayal sUzh – being surrounded by vast fields  
+thiruppEr mEl – on thiruppEr  
+nallAr – distinguished personalities  
+palar – many  
+vAzh – living while hearing thiruvAimozhi  
+kurugUrch chatakOpan – nammAzhwAr, the controller of AzhwArthirunagari, his  
+sol Ar – strung with words  
+thamizh – thamizh  
+AyiraththuL – among the thousand pAsurams  
+ivai paththum vallAr – those who can practice this decad  
+thoNdar – bhAgavathas (devotees)  
+ALvadhu – conducting it, being the leader  
+sUzh – pervading everywhere, being boundless  
+pon – radiant  
+visumbu – paramapadham, which is known as paramavyOma.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished personalities live hearing thiruvAimozhi, sang this decad on thiruppEr, the abode which does not let sorrows stay there, and which is surrounded by vast fields, among the thousand thamizh pAsurams strung with words; those devotees who can practice this decad will become the leader and conduct paramapadham, which is known as paramavyOma, which is pervading everywhere, being boundless and radiant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nillA allal* – Sorrows will think “this is not our abode” and leave on their own.
+- *nIL vayal …* – This decad was spoken on thiruppEr which is surrounded by vast fields.
+- *nallAr …* – This decad was mercifully spoken by AzhwAr who owns thirunagari where those who are pleased enjoying AzhwAr, are living. thiruviruththam 1 “*nallAr navil kurugUr*” (thirukkurugUr where noble personalities reside). SankshEpa rAmAyaNam “*sarvadhA apigatha: sadhbhi:*” (One who is reached by great personalities, just as the rivers reach the ocean).
+- *sol Ar …* – Thousand thamizh pAsurams which are strung by words; alternative explanation – the thousand thamizh pAsurams, where the words are sufficient for sweetness as said in SrI rAmAyaNam bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (both words and music are sweet).
+- *ippaththum vallAr thoNdar* – Those who can practice this are SrIvaishNavas who serve through words as said in thiruvAimozhi 10.7.1 “*senjoRkavigAL*” (Oh all of you who can sing poems with honest words!)
+- *ALvadhu sUzh pon visumbE* – They will rule over the perfectly radiant paramapadham! When those who practiced this decad reach paramapadham, those who remain there will say as in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam*” (Rule over these higher worlds).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
+
+*nillA allal nIL vayal sUzh thiruppEr mEl*  
+*nallAr palar vAzh kurugUrch chatakOpan  
+sollAr thamizh AyiraththuL ivai paththum  
+vallAr thoNdar ALvadhu sUzh pon visumbE*
+
+nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished personalities live hearing thiruvAimozhi, sang this decad on thiruppEr, the abode which does not let sorrows stay, and which is surrounded by vast fields, among the thousand thamizh pAsurams strung with words; those devotees who can practice this decad will become the leader and conduct paramapadham, which is known as paramavyOma, which is pervading everywhere, being boundless and radiant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴिक्कुप् पलमागप् परमबदत्तै आळ्वदै अरुळिच्चॆय्गिऱार्।
+
+*निल्ला अल्लल् नीळ् वयल् सूऴ् तिरुप्पेर् मेल्*  
+*नल्लार् पलर् वाऴ् कुरुगूर्च् चडगोबऩ्*  
+*सॊल्लार् तमिऴ् आयिरत्तुळ् इवै पत्तुम्*  
+*वल्लार् तॊण्डर् आळ्वदु सूऴ् पॊऩ् विसुम्बे*
+
+तुक्कत्तुक्कु इडमल्लाद तेसमाय् पॆरिय परप्पै उडैय वयल्गळाले सूऴप्पट्ट तिरुप्पेर् विषयमाग उयर्न्द महाऩ्गळ् पलरुम् तिरुवाय्मॊऴि केट्टु वाऴुम् तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वारुडैय सॊऱ्कळ् सेर्न्दिरुक्कुम् आयिरम् तमिऴ् पासुरङ्गळुक्कुळ् इवै पत्तैयुम् कऱ्क वल्लवराऩ तॊण्डर्गळ् ताङ्गळ् निर्वाहगराय् नडत्तुवदु, पॆरियदागच् चूऴ्न्दिरुक्कुम् पॊऩ्मयमाऩ परमबदमे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हन्नॊंदनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “विशिष्टवाद , तेजस्सन्नु हॊंदिरुव तिरुनाडु (परमपदम्) ई पदिगॆयन्नु कलितवरिगॆ सिगुत्तदॆ. “  
+***निल्ला अल्लल् नीळ् वयल् शूऴ् तिरुप्पेर् मेल्,  
+नल्लार् पलर् वाऴ् कुरुगूर् च्चडगोपन्,  
+शॊल्लार् तमिऴ् आयिरत्तुळ् इवैपत्तुम्  
+वल्लार् , तॊण्डराळ्वदु शूऴ् पॊन् विशुम्बे ॥***  
+आळ्वार् तिरुनगरिगे नायकराद नम्माळ्वार्, तिरुप्पेर् न मेलॆ हाडिद ई पदिगॆयन्नु हाडिदवरिगॆ, दुःखवे इल्लद वासस्थानवागिरुव , गद्दॆगळिंद तोटगळिंद आवृत्तवागिरुव तिरुप्पेर् नगरद मेलॆ हाडिरुव, साविर पासुरगळल्लि शब्दगळ मालॆयाद ई हत्तु पासुरगळन्नु हाडिदवरु , परमव्योमवॆंदे हॆसरागिरुव , ऎल्ला दिक्कुगळल्लियू व्यापिसिरुव , अपरिमितवागिरुव मत्तु तेजस्सन्नु हॊंदिरुव परमपदक्के नायकरागि नॆलॆसुवरु.  
+  
+नम्माळ्वार् तिरुवडिगळे शरणम्
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-** “गॊप्पदैन तिरुनाडु (परमपदमु) ई पदिगमुलो निपुणुलैन वारि अधीनमुलो उंटुंदि” अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+निल्ला अल्लल्‌ नीळ् वयल्‌ शूळ् तिरुप्पेर्मेल्‌  
+नल्लार्‌ पलर्‌ वाळ् कुरुगूर्‌ च्चडगोबन्‌  
+शॊल्लार्‌ तमिळ् आयिरत्तुळ्‌ इवैपत्तुं  
+वल्लार्‌ तॊंडर्‌ आळ्वदु शूळ् पॊन्‌ विशुंबे
+
+अनेक प्रमुख व्यक्तुलु तिरुवाय्मॊळिनि  श्रवणमु चेस्तू निवसिस्तुन्न आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वार्लु, दुःखमुलु लेनि, विशालमैन पंट चेनुल मध्य उन्न तिरुप्पेर् पैन ई पदिगान्नि पाडारु. वारु पाडिन वॆय्यि पाशुरमुललो ई पदिगान्नि निष्ठगा अभ्यसिंचिन भक्तुलु नायकुलै परमव्योम अनि पिलुवबडु नित्यमू प्रकाशिंचे परमपदमुनि मुंदुंडि नडिपिस्तारु.
+</details>
 </details>
 </details>

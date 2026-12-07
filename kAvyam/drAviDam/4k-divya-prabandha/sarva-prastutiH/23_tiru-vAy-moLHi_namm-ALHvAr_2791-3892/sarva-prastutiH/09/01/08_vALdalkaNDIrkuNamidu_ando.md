@@ -1,7 +1,6 @@
 +++
 title = "०८ वाळ्दल्कण्डीर्कुणमिदु अन्दो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८० - ०८</summary>
 
 वाळ्दल्कण्डीर्कुणमिदु अन्दो मायवनडिपरवि  
@@ -14,7 +13,7 @@ title = "०८ वाळ्दल्कण्डीर्कुणमिदु 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उज्जीवनं पश्यत गुण इदं हन्त मायिनः पादं प्रलय, काल-यापनार्थम् अनुसन्धातुं शक्तानाम् अवद्य-रहितानाम् । वर्धन-सहायतयोत्तर-मथुरायां जातस्योदार-गुणान् एव, आशास्य सहायतया गच्छेद् अस्मात् किमपि नास्ति श्रेष्ठम् ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ and lovingly thinking of him as their refuge.
 इल्ल. “प्रपञ्चदल्लिरुव ऎल्लरू बाळबेकाद रीति इदुवे तिळियिरि\!” ऎन्नुत्तारॆ आऴ्वाररु. “अय्यो\! बाळुव ई रीतियन्नु नीम तिळियलारिरि\! नाने हेळुत्तेनॆ केळि”, ऎन्नुत्तारॆ. “माया लीलॆगळन्नुमाडुव अद्भुत कल्याणगुणगळुळ्ळ आ सर्वेश्वरन अडिगळन्नु स्तोत्रमाडि, चिन्तिसबल्ल वराद दोषरहितराद भक्तरु चॆन्नागि बाळुवन्तॆ सहायमाडुव ऒन्दुउपायविदॆ. अदे उत्त रद मथुरॆयल्लि अवतरिसिद कृष्णस्वामिय कल्याणगुणगळन्नु आसॆपट्टु हाडुमदु, इदक्किन्त हॆच्चिन दु यामदूइल्ल. आ गुणगळन्नु आसॆपट्टु हाडुव भक्तरिगॆ सहायवागि इरबेकॆन्दु मनस्सिनल्ले निश्चयिसिकॊण्डु बाळि- अदे सरियागि बाळुवरीति.” ऎन्नुत्तारॆ. “देवरन्नु नेरवागि स्तोत्रमा डुमदक्किन्तलू, अवन गुणगळन्नु स्तोत्रमाडि अवनन्नु प्रीतिसुव भागवतर सेवॆयन्नु माडु मदे जीवनद परम पुरुषार्थ.” ऎन्दु सरळवागि हेळिद्दारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सानन्द-स्थितिर् एष एव हि गुणो हन्तोत्कटस्याङ्घ्रि-सं-
 स्तुत्या काल-विनोदनेच्छु-मनसां स्पष्टानवद्यात्मनाम् ।
@@ -82,13 +81,13 @@ The glory great of the One, born in North Maturai, the wondrous Lord.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अवतारस्य निदानम् उक्त्वा, तस्य एव रक्षकत्वेनाश्रयणं विना, अन्यो विलक्षण एक आश्रयो नास्तीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[P372]]
 उज्जीवनं पश्यत गुण इदम्[^1_8_4] — तस्य गुणानाम् अनुसन्धानेनोज्जीवनम् इदम् एव भो युक्तम् । हन्त – इक्षु-भक्षणाय भृतिं ददानैर् इव, मया एतेषां समीपे ऽपेक्षा कर्तव्या जाता मम । उज्जीवनस्य युष्मदीयत्वे सति, अपेक्षां कुर्वन् सञ्चराम्य् अहं किल । मायिन इत्य्-आदि - सौन्दर्य-शीलादिभिर् आश्चर्य-भूततया तिष्ठतो वस्तुनो गुणैर् जिता भूत्वा प्रीत्या तस्य श्री-चरणावक्रमेण स्तुत्वा तेन काल-क्षेप-करणाय अध्यवसितुं शक्तानां सामीचीन्यवतां श्रीमताम् । अनन्य-प्रयोजनानां श्रीवैष्णवानाम् । आशास्य सहायतया गच्छेत् - तादृशानाम् आशायुक्तानाम् । ज्ञात्वा लिखित्वा पठित्वा श्रुत्वा नत्वा मार्गं [^1_8_6] प्राप्य पूजयित्वा कालं क्षिपन्तः । "एतन्-मायि-चरण-स्तुतिम्, द्यूत-चतुरङ्गादिवत् काल-क्षेपं कुर्वाणानाम् अवद्यं यत् तद्-रहितानां" (वि॰ पु॰ ५.१३.१३) [^1_8_5] इति भट्टार्यः । वर्धन-सहायतयेत्यादि - सावद्यानाम् अपि दूरीकृत्य अस्य एव काल-क्षेपार्थत्व-सम्पादनानन्तरं, प्रथमम् एव तद्-गन्ध-शून्यस्य आश्रित-संश्लेषं विना ऽन्यत् प्रयोजनं नास्ति किल । तेषां स्वस्य गुणानाम् अनुभवेन वर्धनस्य सहायतयोत्तर-मथुरायाम् आगत्यावतीर्णस्य । अवतार-प्रयोजनम् 
@@ -105,7 +104,7 @@ The glory great of the One, born in North Maturai, the wondrous Lord.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व में, भगवान् के अवतार का प्रयोजन बताकर, उन्हें ही रक्षक रूप में वरण करने के अतिरिक्त अन्य कोई विलक्षण आश्रय नहीं है - यह विषय, इस गाथा से वर्णन कर रहे हैं ।
 
@@ -169,5 +168,90 @@ The glory great of the One, born in North Maturai, the wondrous Lord.
 \(ii\) The great Nampiḷḷai puts it that the Āḻvār deplores the callous indifference of the worldly men whom he has to invite, rather beg, to drink deep of the great delicacy that the Lord is, like unto hiring out people to come and taste the sweet sugarcane.
 
 \(iii\) “The blemishless ones”, mentioned in this song, are those who abide in the Lord, all the time, reading and writing about Him, listening to the pious ones and talking to them, resulting in mutual enlightenment and entertainment. This is in contradistinction to those who employ the reading, writing and talking about the Lord’s great glory, as a means for eking out their material existence in luxurious style, literally pawning away God for the enjoyment of worldly pleasures and earning their livelihood, as Parāśara Bhaṭṭārya would say.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr explains the reason for emperumAn‘s divine incarnation to shower his mercy and says “Other than holding on to him considering him as protector, there is no other benefit for anyone”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAzhdhal – living  
+idhu – isn’t this  
+guNam – natural (for everyone)!  
+kaNdIr – Isn’t this world renowned!  
+andhO – alas!
+
+(We don’t know how to live; why?)  
+mAyavan – sarvESvara who has amazing qualities and activities  
+adi – divine feet  
+paravi – praising due to being pleased  
+pOzhdhu pOga – to spend the time  
+uLLagiRkum – being able to think  
+punmai – inferiority (relationship with other benefits)  
+ilAdhavarkku – for those who don’t have  
+vAzh – life matching the true nature  
+thuNaiyA – to be upAyabhUtha (means)  
+vadamadhurai – in northern mathurA  
+piRandhavan – krishNa who incarnated, his  
+vaN – enjoyable for his devotees  
+pugazhE – qualities only  
+vIzh – loving  
+thuNaiyA – as companion for enjoyment  
+pOm – occurring  
+idhanil – in this  
+mikkadhu – greater  
+yAdhum – any other live  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Isn’t this natural living! Isn’t this world renowned! Alas! sarvESvara who has amazing qualities and activities incarnated in northern mathurA, for those who think about praising his divine feet due to being pleased and to spend the time without any inferiority, to be the means for their life matching their true nature; there is nothing greater than this life of having only his qualities which are enjoyable for his devotees, as the companion for enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAzhdhal kaNdIr guNam idhu* – It is apt to live meditating upon his qualities.
+- *andhO* – Just as having to pay to make someone eat sugarcane, I have to pray this to them \[samsAris, the dwellers of this materialistic realm\]. While the glorious life is for you, it is I who has to beg to you to make use of it!
+- *mAyavan …* – Those great devotees who have the goodness of being won over by his amazing qualities such as saundharya (beauty), sauSeelya (simplicity) etc, due to being pleased, who praise his divine feet in an inorderly manner, and spend their time in this way. SrIvaishNavas who seek no other benefits. Those who are as said in nAnmugan thiruvandhAdhi 63 “*theriththezhudhi vAsiththum kEttum vaNangi vazhipattum*” (meditating upon, writing, reading, hearing, bowing down and carrying out [*thiruvArAdhanam* (elaborate worship)](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html)). parASara bhattar would say “Those who don’t have the inferiority of praising this mAyavan to be passing time as playing chess and gambling” \[that is, it is done as timepass instead of real enjoyment\].
+- *vAzh thuNai …* – Even for those who feel inferior, he will eliminate that inferiority and make it an enjoyment for them; if this is the case, for those who have no such defect, there is no benefit other than emperumAn‘s union with his devotees. emperumAn who incarnated in northern mathurA to let them enjoy his qualities and to be their companion, his. The purpose of his incarnation is as explained in SrI bhagavath gIthA 4-8 “*parithrANAya sAdhUnAm*” (to protect the good people).
+- *vaN pugazh …* – Other than desirously holding on to his auspicious qualities as the companion.
+- *vIzh thuNai* – The companion who is desired. vIzh – to fall. Those who are desirous are explained as “fallen” as said in kuRaL 1191 “*thAm vIzhvAr tham vIzhap peRRavar*” (those who love someone and in turn was loved by that person).
+- *idhanil* – Greater than this.
+- *yAdhum illai mikkadhE* – Only if there is something greater than this, it needs to be identified; tThere is nothing greater than this.
+</details>
 </details>
 </details>

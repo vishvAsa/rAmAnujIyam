@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन्नैयाळुम्वन्को ओरैन्दिवैपॆय्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५४ - ०२</summary>
 
 ऎन्नैयाळुम्वन्को ओरैन्दिवैपॆय्दु इराप्पगल्मोदुवित्तिट्टु  
@@ -14,7 +13,7 @@ title = "०२ ऎन्नैयाळुम्वन्को ओरैन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 — मम नियामकैर् बलवद्-राजैर् अद्वितीयः पञ्चभिर् एतैर् उत्पादितं नक्तं-दिवं बाधयित्वा, तव मम प्राप्त्य-भाव-प्रकारं कृत्वा गतवान् असि। शर्करा-खण्डामृत! नील-मेघ-वर्ण! समुद्र-भूमी रक्षन्, द्युतिमन्-नेमे! पापिष्ठस्य मम वेद-वेद्य! ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ so I am unable to come to you.
 हिन्दिन पद्यदल्लि आऴ्वाररु स्वामियन्नु दूरिदरष्टे\! अदक्कॆ अवनु, “आऴ्वाररे\! नीवे हेळिदहागॆ, निमगॆ यावागलू उपकारवन्ने माडिरुवनानु, निम्मन्नु इन्द्रियगळिगॆ वशपडिसि, नन्नॆडॆगॆ बारदन्तॆ माडुवने?” ऎन्दु अवरन्ने, मरुप्रश्नॆ माडिदनॆन्दु आऴ्वारर भावनॆ. मत्तॆ आऴ्वाररु हेळुत्तारॆ. “हे स्वामिये\! नीनु ननगॆ ऎल्ला विधदल्लू उपकारगळन्नु माडिद्दीय ऎन्नुमदेनो निजवे. नीनु बॆल्लदन्तॆयू अमृतदन्तॆयू ननगॆ सिहियागि तोरु त्तिरुवॆ. मळॆगालद कप्पुमोडदन्तॆ नन्नमेलॆ करुणॆ ऎम्ब मळॆयन्नु सुरिसलु तॊडगिद्दीयॆ. नानो निन्नबळि बरलागदष्टु पापगळन्नु माडिरुववनु. अन्थवन मनदल्लू नीनी बन्दिळिदु, निन्दु, निन्नन्नु अनुभविसलु अवकाश माडि कॊट्टिद्दीयॆ. सर्वशक्तनाद नीनु लोकरक्षणॆगॆन्दे चक्रायुधवन्नु धरिसिद्दीयॆ. इन्था ’स्वामियाद नीनु निन्नल्लि शरणागति माडिदमेलू नन्नन्नु ऐदुइन्द्रियगळ नडुवॆये इरिसिद्दीयल्लवे? आ इन्द्रियगळो ननगॆ अधीनरागि नानु हेळिदन्तॆ माडुववनागि इद्दरू, नानु अमगळन्नु तृप्तिपडिसलागदे नाने अमगळ अडियाळागि बिट्टिद्देनॆ. ई इन्द्रियगळु अत्यन्त बलशालिगळागिद्दु हीगॆ नन्नन्नु वशपडिसिकॊण्डुबिट्टिवॆ. अम ऒन्दरमेलॊन्दरन्तॆ इमगळमूलक नन्नन्नु हिंसॆमाडि, नानु हगलू, रात्रियू, सङ्कटपडु वन्तॆ माडुत्तिद्दीयॆ. इष्टॆल्ला तॊन्दरॆयन्नुण्टुमाडि “आऴ्वाररे\! नन्न बळि नीम बारदन्तॆ तडॆयुवॆने? ऎन्नुत्तीया – इदु न्यायवे? ऎन्दु छेडिसुत्तारॆ. मत्तू मुन्दुवरिदु हेळुत्तारॆ. “देवा\! निन्न दासभूतराद शेषरॊडनॆ नानु यावाग सेरुवॆनो ऎन्दु नानु तवकपडुत्तिद्दरॆ, नीनु नन्नन्नु इन्द्रियगळॊट्टिगॆ सेरिसिबिट्टिद्दीयॆ. “ऒऴिविल् कालमॆल्लां” ऎन्दु नाने हिन्दॆ केळिकॊण्डन्तॆ, अनवरवू निन्नसेवॆ माडबेकॆन्दु आसॆपट्टॆ. ईग ई इन्द्रियगळन्नु तृप्ति पडिसुमदरल्ले हगलू, रात्रियू कळॆदुकोगुत्तिवॆ. मत्तॆ स्वामियु आऴ्वाररिगॆ उत्तरिसुत्तानॆ. इदॊन्दु काल्पनिक संवाद. स्वामि “आऴ्वाररे\! ई इन्द्रिगळिन्द निमगेनु तॊन्दरे अमगळ सहायदिन्द नन्नन्नु इन्नू चॆन्नागि अनुभविसि, अदक्केकॆ इष्टॊन्दु दुःख पडुत्तीरि? किविगळिन्द नन्न स्तोत्रगळन्नू नन्न कुरिताद हाडुगळन्नुकेळि. बायिन्द नीवू नन्नन्नु स्तोत्रमाडि, एकॆ? नीवे आरम्भिसिरुव तिरुवाय्मॊऴिय पाशुरगळन्नु हाडि पूर्तिगॊळिसि. कण्णुगळिन्द अर्चामूर्तिय रूपदल्लिरुव नन्नन्नु नोडि आनन्दिसि. मूगिनिन्द नन्न दिव्य सुगन्धवन्नु मूसिनोडि. नानु तॊट्ट तुळसिय परिमळवन्नु हीरिकॊनॆगॆ मनस्सिनल्ले नानुनिम्म बळिये इरुवन्तॆ अनुभविसबहुदल्लवे? ऎन्नु त्तानॆ. आऴ्वाररिगॆ इदु ऒप्पिगॆइल्ल. अवरिगॆ प्रत्यक्षानुभववे बेकु. वेदवेद्य ऎन्दु स्वामियन्नु करॆयुत्तारॆ. तानु पापि ऎन्दू वेदगळिन्द अवनन्नु अरियलु अशक्त ऎन्दू गोळाडुत्तारॆ. शरणागति माडिद मेलॆ, देवरु तन्नन्नु पञ्चभूतगळिन्द बिडिसि, अन्दरॆ मरणद मूलक मोक्षवन्नित्तु तन्नबळिगॆ करसिकॊळ्ळुत्तानॆन्दु निरीक्षिसिद्दरु. आदरॆ स्वामिय सङ्कल्पवे बेरॆ. आऴ्वा ररिन्द अवनिगॆ अनेक कॆलसगळागबेकु. मुख्यवागि तिरुवाय्मॊऴि सम्पन्नावागबेकु. आदरॆ नम्मन्थवर पाडेनु? शरणागति माडिदरू, अवनु नम्मन्नु करॆयुववरॆगू नाम कायलेबेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मां स्वी-कृद्भिर् अमीभिर् उद्-बल-[[विभूभूतासमैः|??]] पञ्चभिस्
 त्वत्-सृष्टैस् त्वद्-अनाश्रयाय गतवान् नक्तं दिवं पीडया ।
@@ -84,13 +83,13 @@ Day and night, and thus from You have kept me away.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 दुर्बलं माम् इन्द्रियैः सर्व-कालं बाधयित्वा अस्य दुःखस्य ज्ञापनम् अपि यथा न सम्भवति, तथा गतवान् असीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 मम नियामकैर् बलवद्-राजैः - सत्तारक्षकस् त्वम्, दास्यं स्वीकुर्वन्तो ऽन्ये केचन भवन्ति किल । तच्-छिर एतच्-छिरो जातम् । ईश्वर इति कश्चिदस्ति, तस्यात्मा शेषः, तस्यान्तरङ्ग-परिकरो मनः, तस्येन्द्रियाणि शेषाणीत्य् एतद् गतम्, शूद्रा कलह इव माम् इन्द्रियाणि नियमयितुं समर्थानि [[जाताति|जातानि]] । बलवद्-राजैः - प्रबलानाम् आगन्तुकानां दास्यं कृत्वा ऽप्रीतो ऽभवम् ।
 
@@ -106,7 +105,7 @@ Day and night, and thus from You have kept me away.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवन् ! मुझ दुर्बल को इन इन्द्रियों से सर्वदा पीड़ा पहुँचाकर, इसका निवेदन भी जिस प्रकार न कर सकें उस प्रकार आप चले गये, अर्थात् अदृश्य हो गये; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,101 @@ Day and night, and thus from You have kept me away.
 \(iv\) *Lord to the Āḻvār*: In the untoward contingency of the senses overpowering you, better let me know so that I do apply the necessary remedies.
 
 \(v\) *Āḻvār to the Lord*: But then, my Lord, You are quite out of hand and I am not in a position to lodge my complaint. Had You not unravelled unto me Your glorious Form, I would jolly well like to be in the company of the senses unmindful of You. But now, I just dread every moment the mischief of the senses which might lead me astray. And You keep Yourself away, out of sight, as if You have to be comprehended only through the Vedas instead of my enjoying You through direct perception!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “You are tormenting me who is weak, with the senses throughout the day and night to stop me from reaching you and you are not even present to be informed about my suffering”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kannalE – having complete sweetness  
+amudhE – not just that, but being the sustainer, and with enjoyability
+
+(while being enjoyable like this)  
+kAr mugil vaNNanE – having the generosity without any restriction like dark clouds which help everyone
+
+(while helping)  
+kadal – surrounded by ocean  
+gyAlam – world  
+minnu – radiant  
+nEmiyinAy – having divine chakra  
+kAkkinRa – being the protector, nourisher  
+vinayEnudai – to be heard by me who is having the sin which stops me from attaining you  
+vEdhiyanE – oh one who is revealed by vEdham only!  
+ennai – me (who is your servitor)  
+ALum – to be ruled over by them to be obedient
+
+(being my senses)  
+van – very strong  
+kO – having independence  
+Or – distinguished  
+ivai – these  
+aindhu – five senses  
+peydhu – using them against me to harm me  
+irAp pagal – continuously throughout day and night  
+mOdhuviththittu – to be affected  
+unnai – you who are apt and enjoyable  
+nAn – I (who know your greatness)  
+aNugAvagai – to not reach  
+seydhu – do  
+pOdhi kaNdAy – gone away from me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having complete sweetness, not just that, but being the sustainer, and with enjoyability, who is having the generosity without any restriction like dark clouds which help everyone, who is having divine chakra which is radiant in the world surrounded by ocean, who is being the protector and nourisher, who is revealed by vEdham only, to be heard by me who is having the sin which stops me from attaining you! You are using these distinguished, very strong, independent five senses against me to harm me continuously throughout day and night and to be ruled over by them, to be obedient towards them; being affected by them, you who are apt and enjoyable, have affected me and stopped me from reaching you and have gone away from me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai ALum van kO* – While you care for my sustenance, there are others who are using my service. While the fact is, there is ISvara, AthmA is subservient to such ISvara, manas (mind) is a confidential instrument for the AthmA, and indhriyas are subservient to the mind, here the senses are ruling over me as it happens during chaotic scenarios.
+- *van kO* – I am disgusted having served the very strong senses who are unnatural inhabitants on my body. vanmai – forceful. periya thirumozhi 7.7.9 “*kOvAy aivar en mey kudiyERik kURai sORivai thAvenRu kumaiththup pOgAr*” (these five senses occupied my body as rulers, and pestered me for clothing, food etc). Why is emperumAn who has good qualities, avoiding to be the SEshi (master)! vanmai – hard-hearted. Instead of emperumAn who is with all auspicious qualities being the master, these cruel senses became the masters.
+- *Or aindhu* – Instead of each sense individually tormenting based on its own nature, they are together tormenting me. The state of being the servitor of the apt lord is gone. emperumAn who is said in nArAyaNa sUktham as “*pathim viSvasya*” (the lord of the universe) and thiruvAimozhi 6.7.10 “*anaiththulagum udaiya aravindhalOchanan*” (the lotus-eyed lord who owns all the worlds) is not the master.
+- *aindhu* – That we are servitors to one single master is no longer true.
+- *ivai peydhu* – How can we blame the senses? Aren’t you the one who is tormenting us with them? Just as hiraNya sent the snakes to torment SrI prahlAdha, you are tormenting me with these senses.
+- *irAp pagal mOdhuviththittu* – What a \[bad\] way to spend my time! I desired to serve you as said in thiruvAimozhi 3.3.1 “*ozhivil kAlam ellAm*” (at all times, without a break). I prayed in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu kolO*” (When will I be amidst the nithyasUris?), but now I have been united with these senses!
+- *unnai nAn* – You who are to be attained to survive, and I who cannot survive without reaching you. You who are infinitely enjoyable and I who cannot sustain without enjoying you.
+- *aNugA vagai seydhu* – Stopping me from reaching you.
+- *pOdhi kaNdAy* – This is similar to how you separated sIthAp pirAtti, who was fully inclined to enjoy you, from you by showing her the mystical deer, and led her to the EkAkshi (one-eyed rAkshasi), EkakarNikA (one-eared rAkshasi) et al.
+- *kannalE amudhE* – Am I satisfied with just some sort of enjoyability? He is said in “*sarvagandha: sarvarasa:*” (root of all fragrance and taste), being unlimited as in thiruvAimozhi 4.7.2 “*koLLa mALA inba veLLam*” (flood of bliss which cannot be easily held). kannal – block of sugar. amudhu – enjoyable and that which leads to immortality.
+- *kAr mugil vaNNanE* – He bestows such enjoyability for his own sake \[without any other expectation\]. He is said to be most generous. Alternative explanation – saying “like clouds in rainy season, oh one who is having an attractive form!”.
+- *kadal gyAlam …* – Now you are away – but did you protect the worlds on anyone’s request! Did anyone pray to you saying “we are tormented by the senses” to have you protect them! Would you not protect even those who don’t know that you are enjoyable? Are you not having the nature of protecting the world which is surrounded by ocean, under your watchful eyes?
+- *kAkkinRa* – Is protecting others an occasional activity for you?
+- *minnu nEmiyinAy* – As you have the ability, would you simply protect using your vow? Don’t your protect with your hand readily holding the weapon! It is said in thiruviruththam 33 “*aruLAr thiruchcharaththAl agal visumbum nilanum iruLAr vinai kedach chengOl nadAvudhir*” (With your merciful divine chakra, you are conducting the vast sky and earth by removing the ignorance and thus having your sceptre ruling over everything). Would you not protect by not placing the sword in it’s sheath? The shining divine chakra.
+- *vinaiyEnudai vEdhiyanE* – While you are equally placed towards everyone as said in jithanthE sthOthram 2 “*dhEvAnAm dhAnavAm cha sAmAnyamadhidhaivatham*” (emperumAn is equal toward dhEvas \[celestial persons\] and demons) and mUnRAm thiruvandhAdhi 88 “*podhu ninRa ponnam kazhal*” (the divine feet which are equal towards everyone), when it comes to me, you are being *vEdhaikasamadhigamyan* (known through vEdham only), and I am being sinful to hear about you only through the scriptures \[and not having your dharSan\].
+</details>
 </details>
 </details>

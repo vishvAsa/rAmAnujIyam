@@ -1,7 +1,6 @@
 +++
 title = "०४ मरुन्दाहुमॆन्ऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८१ - ०४</summary>
 
 मरुन्दागुम् ऎऩ्ऱङ्गोर् माय  
@@ -18,7 +17,7 @@ title = "०४ मरुन्दाहुमॆन्ऱु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 औषधं भवेद् इति [[तत्वकमाथि|तत्त्ववद् इति]] प्रलपनशीलाया वचो ऽवलम्ब्य युष्माभिः, नीलौदनस्यान्य-रक्तौदनस्य च खले कल्पनेन किं प्रयोजनम् । एक-काल एव लोकान् सप्त च निगीर्योद्गीर्णवतः, महा-दैवतस्य नाम वक्तुं समर्थाश् चेद् इमां [[लभध्वे|लभध्वम्]] ॥ ४ ॥
 </details>
@@ -41,7 +40,7 @@ you will cure her sickness:”
 औषधियागुत्तदॆ ऎन्दु अल्लॊन्दु मोसद मातुगळन्नु हेळिकॊण्डु, करिय बण्नद अन्नवन्नू मत्तु कॆम्बण्णद अन्नवन्नू चौकगळल्लि इळॆतॆगॆदु हाकुवुदरिन्द एनु प्रयोजन ऒन्दे गुक्किगॆ एळु लोकगळन्नू उण्डु उगुळिदवनाद सर्वेश्वरन हॆसरन्नु हेळुविरादरॆ, इवळन्नु \(मत्तॆ\) पडॆदुकॊळ्ळुविरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्यात् [[तत्वौषधम्|तत् त्व् औषधम्]] इत्य् अपेक्ष्य कपटाज् जल्पाकयोक्तं वचः
 [[नीलानं|नीलान्नं]] च तथारुणान्नम् अखिलं [[दत्वा|दत्त्वा]] खले [[कि|किं]] फलम् ।
@@ -136,13 +135,13 @@ Who ate The worlds seven (during deluge) and then spat out.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 वञ्चिकायाः उपस्थितम् अभिदधत्याः अस्याः बहु-जल्पादीनि विहाय, आपत्-सखस्य सर्वेश्वरस्य, श्री-नाम वक्तुं समर्थाश् चेद् इयं लब्धुं शक्येत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 औषधं भवेद् इति - अपथ्यं सेवमानाभिः "पथ्यम्" इति व्यवहर्तव्यं किम् ? [[P104]] तत्रैकेति - एकेति - अनादरोक्तिः । [[मायिप्रलपनशीलाया|मायि-प्रलपन-शीलायाः]] वचो ऽवलम्ब्य - [[वंचनपराया|वञ्चन-परायाः]] [[उपस्थितमभिदधत्या|उपस्थितम् अभिदधत्याः]] अस्या वाक्यं श्रुत्वा । युष्माभिः - सात्त्विकानाम्, भगवद्-विषय-व्यतिरिक्तं नाभिदधताम् ऋजूनां वार्तां श्रोतुम् अर्हाभिर् युष्माभिर् अनुभूयमानं दैन्यम् । युष्माभिः - "भुक्त-शेषं ददति चेत् पावनम् (तिरुमाल ४१) इति" सात्त्विक-भुक्त-प्रसाद-वैभवज्ञाभिर् युष्माभिः । सारिकान्नं विना ऽस्पृशन्तीभिर् युष्माभिः । नीलौदनस्येत्य्-आदि - तामसान्नस्य, तद्-समान-स्कन्धस्य राजसान्नस्य च । खले कल्पनेन किं प्रयोजनम् - क्षुद्र-देवता यत्रागत्य सान्निध्यं कुर्वन्ति, तत्-खलम्, तत्र चतुष्पथादिषु, कल्पनेन - तस्य [[तस्योच्यमानैनियमैः|तस्योच्यमानैर् नियमैः]] प्रतिपादनेन । राजस-तामस-देवतानां तत्तद्-देवता-सन्निधान-स्थलेषु राजसानि तामसानि चान्नान्य् आदाय कल्पयितुम् उक्तेन क्रमेण कल्पयथ चेत् किं प्रयोजनम् अस्ति ? प्रयोजनाभाव एव न, विनाशे पर्यवस्येत् । प्रलय-काले सर्व-रक्षकेण सर्वेश्वरेण विना प्रलयापदो रक्षणं संभवति चेद् अस्याः क्षुद्र-देवताभिः रक्षणं संभवेत् । अनेन प्रयोजनं नास्ति चेत्, अन्यत्-प्रयोजन-वत्त्वं यज् जानासि तद् वद; युष्माकम् एकं नाम खलु मयोच्यमानं कुर्वन्ति चेद् [[भवत्य|भवत्यः]] इत्याह । एक-काल एव - एकेन खले कल्पनाभावे ऽप्य् आगत्य तारतम्यम् अकृत्वा रक्षन्तं तम् आश्रयितुं विचारयत । कस्यचित् प्रार्थनाभावे ऽपि, आपदम् एव हेतुं कृत्वा ऽऽगत्योपकारं करोति सः । लोकान् सप्त च - तत्रापि "आश्रिता अनाश्रिताः" इत्य् अनवलोक्य सर्वान् अविशेषेणैक-काले श्रीमद्-उदरे निधाय रक्षित्वा प्रलये निवृत्ते बहिर्देशे दर्शनं यथा स्यात् तथा निर्गमय्य रक्षितवतः । महा-दैवतस्य - पर-देवतायाः । सर्व-रक्षकत्वात् सर्वाधिकस्य सर्वेश्वरस्य । श्रान्तानाम् आश्रयः; प्राक् - मुखम् अप्रदर्श्य स्थितो ऽप्य् आपद्यागतायां मुखं प्रदर्श्य रक्षेत् । एवं भूतत्वात् स स्वाराधः, युष्मद्-आश्रित-देवता-वद् दुश्शीलः, "पक्वं[^6_4_2] निधाया ऽपक्वम् आनयेति" वदन् दुराराधो न भवति । स्व-रक्षण-विषये ऽस्मिन् आनुकूल्य-सूचको ऽप्रतिषेध एवापेक्षितः । लोकान् सप्तेत्य्-आदि - तत्-प्रलयस्य निवर्तकः खलु एतत्-प्रलयस्यापि । वयम् इव प्रलये मज्जन्त्यः क्षुद्र-देवताः किम् आश्रयणीयाः ? वैषम्यं विना सर्व-रक्षकः खल्व् आश्रयणीयः । नाम वक्तुं समर्थाश् चेत् - एवं प्रयास-शून्यत्वे फलम् अल्पं किम् ? इमां [[लभटवे|लभध्वम्]] - कर्तव्यस्य सर्वस्य कृतत्वे ऽपि किं प्रयोजनम् इति - प्रयोजनं नास्त्य् उक्तम् अत्र प्रयासो नाम - नामाभिधानम्, [[फलेंऽस्या|फले ऽस्याः]] लाभः = महा-फलं लभ्यते । नाम वक्तुं समर्थाश् चेद् अस्या लाभो भवेत्, तदभावे ऽलाभ एव ॥ ४ ॥
 
@@ -151,7 +150,7 @@ Who ate The worlds seven (during deluge) and then spat out.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — निरर्थक प्रलाप करने वाली इस स्त्री की बातों पर भरोसा छोड़कर आप लोग, आपत्कालीन सखा सर्वेश्वर के शुभ नामों का कीर्तन कर सकें तो यह नायिका जीवित रह सकेगी; यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -214,5 +213,99 @@ Who ate The worlds seven (during deluge) and then spat out.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Once again, the importance of chanting the Lord’s holy names, proclaiming His glory, is emphasised by the mate besides repeating the warning, not to be led astray by the quacks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram, parAnkuSa nAyaki‘s friend says “What is the use of offering different coloured ric varieties to dhEvathAs who are abundant with rajO guNam (passion) and thamO guNam (ignorance), based on the words of the kattuvichchi (psychic reader) who can speak mischievously? If you can engage in the divine nAma sankIrthanam \[chanting the divine names\] of sarvESvara who is the friend in need, you can redeem her”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. parAnkuSa nAyaki‘s friend says “If you give up the repeated chattering of this kattuvichchi (psychic reader) who speaks whatever comes to her mind, and if you can recite the divine names of sarvESvara who is a friend in need, you will have her alive”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(that which is not remedy)  
+marundhAgum enRu – believing it to be the remedy  
+angu Or – one who cannot be said to be “from this place, of this nature”  
+mAyam – deceitful  
+valavai – one who keeps speaking in a flattering way, her  
+sol – words  
+koNdu – believing  
+nIr – you all (who are not qualified to be in contact with dhEvathAntharams)
+
+(bewildered due to being attached to her, instead of sudhdhAnnam (plain white rice) which is of sAthvika (goodness) nature, \[you are taking\] thAmasa (ignorance) and rAjasa (passion))  
+karum sORum – black rice \[thAmasa food\]  
+maRRai – different from that  
+sem sORum – with red rice \[rAjasa food\]  
+kaLan – in front of the dhEvathAntharams (other dhEvathAs)  
+izhaiththu – placing them (to please them)  
+en payan – what is the use?  
+ulagu Ezhum – all worlds (without differentiating between devotees and others)  
+orungAgavE – at once  
+vizhungi – himself consumed to protect (to save them from being consumed by the deluge)  
+umizhndhitta – spat them out again (after the deluge completes)  
+perum dhEvan – para dhEvathA’s (supreme lord’s)  
+pEr – divine name  
+sollagiRkil – if you can recite  
+ivaLai – (distinguished) parAnkuSa nAyaki  
+peRudhir – will have her alive.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Believing something which is not a remedy to be the remedy, believing the words of the deceitful one \[psychic reader\] who cannot be said to be “from this place, of this nature” and one who keeps speaking in a flattering way, you all are placing the black rice and red rice which is different from the black rice in front of those other dhEvathAs – what is the use of this? If you can recite the divine name of para dhEvathA (supreme lord) who himself consumed all worlds at once to protect and spat them out again, you will have this distinguished parAnkuSa nAyaki alive.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *marundhAgum enRu* – Should one who does not have a strict diet claim to be on diet? “*marundhAm*” – as if it is medicine.
+- *angu Or* – Saying that “some one is there” with disregard for that person.
+- *mAya valavai sol koNdu* – One who deceitfully speaks whatever she thinks about. Listening to the words of such person.
+- *nIr* – What a shame for you who are qualified to hear from those who are sAthvika (goodness personified), honest persons who only speak about bhagavath vishayam.
+- *nIr* – You who realize the value of the food remnants of sAthvika SrIvaishNavas as said in thirumAlai 41 “*pOnagam seydha sEdam tharuvarEl punidham*” (if a SrIvaishNava gives his food remnants, that will be very purifying); you who cannot touch anything but sAthvika annam (prasAdham).
+- *karum sORum …* – thAmasa food and rAjasa food which is close \[in quality\] to that thAmasa food.
+- *kaLan izhaiththu en payan* – kaLan – field, izhaikkai – offering. That is, the places where kshudhra dhEvathAs (petty deities) reside such as four way junctions, izhaiththu – offering with the regulations ordained for such dhEvathAs. What is the use of placing rAjasa and thAmasa food as per the ordained regulations for those rAjasa and thAmasa deities in their places of worship? Implies that there is no benefit; it will end with destruction only. Only if one can be saved from the total deluge by any one other than sarvESvara who is sarva rakshaka (protector of all), she (parAnkuSa nAyaki) can be protected with the help of petty deities.
+
+When asked “If there is no benefit \[in doing what we are doing\], you tell us what you consider as the means to get the benefit” and parAnkuSa nAyaki’s friend says “If you will follow my suggestion, I will only tell you one name \[to recite\]”.
+
+- *orungAgavE* – You approach the one who voluntarily protects without any restriction, even if he is not worshipped with offerings. Even when no one is praying \[for protection\], he will come and protect considering the danger as the only reason.
+- *ulagEzhum* – That too, instead of differentiating between devotees and others, he will place everyone in his divine stomach and protect them, and will release them out after the deluge.
+- *perum dhEvan* – para dhEvathA (supreme deity). Since he is the protector of all, he is the supreme lord; he is the protector for those who are suffering; even though he did not manifest himself previously, when there is imminent danger, he will appear and protect. Due to his such nature, he is svArAdhakan (easily worshippable); unlike the dhEvathAs (deities) you worship who are difficult to worship due to saying “*attadhozhiyach chuttadhu kodu vA*” \[In the incident where rudhra appears as a mendicant, goes to his devotee’s place and asks to kill and cook a young boy, and after eating the body of the boy, he asks for the head too – finally, he brings back the child to life being pleased with his devotees faith\]. emperumAn, while protecting his devotees, only expects aprathishEdham (non rejection) which is a hint for the devotee’s AnukUlya (favourable nature) \[towards emperumAn\].
+- *ulagEzhum* … – That lord who finished \[protected\] during that praLayam (deluge) is the one who can finish my praLayam (suffering). How can we take shelter of the kshudhra dhEvathAs (petty deities) who also suffer along with us during the deluge? Should we not take shelter of the sarva rakshaka?
+- *pEr sollagiRkil* – If you can recite the divine names.
+
+If it is so effortless \[like just reciting the divine names\], would the benefit also be limited/small?
+
+- *ivaLaip peRudhirE* – There \[with respect to petty deities\], whatever may be the effort, the benefit is small/nothing; here, the effort is just reciting the divine names, and the benefit is great in redeeming her. If you recite the names, you will get her, otherwise you will lose her.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ कळ्ळविळ्तामरैक्कण् कण्णने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३३ - ०४</summary>
 
 कळ्ळविळ्तामरैक्कण् कण्णने\! ऎनक्कुऒन्रु अरुळाय्  
@@ -14,7 +13,7 @@ title = "०४ कळ्ळविळ्तामरैक्कण् कण्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 समधु-विकसत्तामरस-नयन कृष्ण ! [[मर्मकमनुगृहाण|मामकम् अनुगृहाण]], सद्-असच् च भूत्वा ऽवधिशून्यं भूत्वा भिन्नं भूत्वा । जल-समृद्धिमद्-विशाल-समुद्रे विषोरग-शय्यायां शयित्वा मनसि बहु-योगं कृतवान् अस्य् एते क उपायाः ॥ ४ ॥
 </details>
@@ -42,7 +41,7 @@ What are these tricks?
 “आग ताने अरळिद जेनुतुम्बिद तावरॆयन्थ कण्णुळ्ळवने\! कण्णा\!” ऎन्दु प्रीतियिन्द करॆ युत्तारॆ आऴ्वाररु. ईग, अवनुजगत्तन्नु सृष्टिसि, निर्वहिसुव वैखरियन्नुकण्डु नॆनॆदु बॆरगागि द्दारॆ. चेतनरु, अन्दरॆ जीवात्मरु अनादि, अम ऎन्दू बदलागुमदे इल्ल, अदे अमगळ स्वरू प. आदरॆ आ जीवात्मरिरुव प्रकृति क्षणक्षणक्कू बदलागुत्तले इरुत्तदॆ. “ई ऎरडरल्लू नीने इद्दी यॆ. अमगळ निर्वाहवन्नू अन्दरॆ, जनन-जीवन-मरण ऎल्लवन्नू निर्वाह माडुत्तिरुववनु नीने\!” ऎन्नुत्तारॆ. आया चेतनगळ कर्मानुसारवागि फलवन्नु तलॆगॆकट्टि, मत्तॆमत्तॆ जन्मवन्नु नीडुत्तिरुव वनू आ स्वामिये, हागॆये अचेतनराद इतर समस्तवस्तुगळल्लू अवने इद्दु अमगळ स्थितिगति गळन्नु निर्धरिसुत्तिरुववनू; निर्वहिसुत्तिरुववनू अवने. अवनीग बिळियाद हालिन समुद्रदल्लि मलगिद्दानॆ. अवन हासिगॆयो विषपूरितवादसर्प अदन्नू लक्षिसदे, आ आदिशेषन मेलॆ प्रीति यिन्द मलगिद्दानॆ. सुम्मने मलगिद्दानॆये? इल्ल\! एनो चिन्तिसुत्तिद्दानॆ. आ चिन्तनयेनॆन्दु आऴ्वाररु केळुत्तारॆ. ऎल्लचेतनरू तन्नबळि बन्दुसेरुव उपायगळेनॆन्दु चिन्तिसुत्तिद्दानॆन्दे आऴ्वारर अभिप्राय.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! कृष्णोद्यन्-मधु-कमल-दृङ् ! मह्यम् एकं दयेथा
 नित्यानित्यं गणन-रहितं वस्तु भूत्वा तद्-अन्यत् ।
@@ -94,13 +93,13 @@ What are the plans up Your sleeves indeed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 लोके नित्यानित्य-पदार्थ-विभूतिकतया स्थितस्य प्रकारम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 समधु-विकसद् इत्यादि - तत्क्षण-विकसत्तामरस-कुसुम-सदृश-श्री-नयनवन् ! भव्यतया वर्तमान ! । तस्य श्री-नयने इवास्य विभूतिरपि आकर्षिका भवति । अथवा, श्री-नयनवत् बाधको भवति विभूत्य्-अनुभवो ऽप्य् अस्य । बाधकत्वं कथम् ? इति चेत्, "अमुक" इति निश्चय-करण-सामर्थ्याभावेन संशये जाते तेन चैकः क्लेशो भवति किल; सो ऽपि बाधको भवेद् हि । "पूर्व-दशके - 'परितस् तामरस-नवीन-कुसुमे इवागत्य भासेते' (स॰ ७.७.१) इत्य् उक्तं स्मरतीति कुरुकाधिनाथः" । अमुं यतिः श्रुत्वा, "पूर्व-वर्तमान-रीत्य्-अनुसारेणेदम् अपि भवति चेत् सुन्दरम्, अन्यथा, इदं रसान्तरतया ज्ञानानन्तरं प्रकरणेन सङ्गतं न स्याद् इत्य् अवोचद् इति श्रुतम्" । सद् इत्यादि - अवधि-शून्यं सत् सद् भूत्वा विभिन्नं सत्, असच् च भूत्वा स्थितयोश् चेतनाचेतनयोर् निर्वाहको भूत्वा । 
 > "यत्तु कालान्तरेणापि नान्यसंज्ञामुपैति वै ।  
@@ -112,7 +111,7 @@ What are the plans up Your sleeves indeed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — लोक में नित्य और अनित्य पदार्थ रूपी विभूति के स्वामी होकर विराजमान सर्वे - श्वर के स्वभाव को, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -173,5 +172,89 @@ What are the plans up Your sleeves indeed?
 \(i\) The Āḻvār seems to question the Lord whether even He has to indulge in this kind of contemplation, despite His omni- science and omnipotence and seeks clarification from Him as to what precisely He means to hit upon, as a result of such deep thinking in a state of Yoga-nidhrā (the highest form of activity).
 
 \(ii\) The sentient beings (the Jīvas) do not change at all, only the material outer cloak, the body changes; on the other hand, the non-sentient things are ephemeral, in the sense that they undergo frequent changes of state. The Lord is the great ordainer of both the species. Innumerable indeed are the Jivas, each one with its own propensities, accumulated wisdom and load of ‘Karma’ (deeds good and bad), unless the Jiva is God-bent, the Lord cannot possibly pull it up and naturally He keeps pondering over the ways and means of resuscitation of the Jivas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr mercifully explains how emperumAn is having nithya (eternal) and anithya (transient) entities as his wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You are having lotus eyes which reveal your enjoyability in the form of supremacy and simplicity, and you are having eternal and transient entities as your wealth; how do you meditate about the protection of such entities?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaL – honey  
+avizh – sprouting  
+athAmarai – like fresh lotus flower  
+kaN – having divine eyes  
+kaNNanE – Oh krishNa!  
+enakku – for me
+
+(the means of protection which you are contemplating)  
+onRu – one  
+aruLAy – you should mercifully tell;  
+uLLadhum – being eternal (due to being nithyam) \[chith (sentient beings)\]  
+illadhumAy – being transient (due to having forms which keep changing) \[achith (insentient objects)\]  
+ulappillanavAy – being innumerable  
+viyavAy – having entities which have differences, as your prakAra (form)
+
+(to protect all these chEthanas and achEthanas)  
+veLLam – fully  
+thadam – having space  
+kadal uL – in milk ocean  
+vidam – spitting out poison (being invincible by enemies)  
+nAgaNai mEl – on the mattress called thiruvananthAzhwAn  
+maruvi – fitting well  
+uLLam – in your divine heart  
+pal – many types  
+yOgu – thoughts for protection  
+seydhi – contemplating;  
+ivai – these  
+enna – what  
+upAyangaL – means!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who is having divine eyes which appear like fresh lotus flowers which sprout honey! you should mercifully tell me one thing; you are having innumerable eternal and transient entities which have differences, as your prakAra; you are contemplating many types of thoughts in your divine heart for the protection of such entities, while fitting well on the mattress called thiruvananthAzhwAn who is spitting out poison, in the fully, spacious milk ocean; what means are you contemplating! I am not sure about what is going on in your divine heart. Are you thinking to incarnate? Are you thinking about how to eliminate the hurdles? Are you thinking about how to fulfil the desires \[of such entities\]? Are you thinking about uniting with your devotees? Are you thinking to become victorious? You should firmly and mercifully explain which is the one that you are thinking about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaL avizh …* – Oh one who is having divine eyes which resemble freshly blossomed lotus flower and who is obedient! emperumAn‘s wealth is attractive to AzhwAr just as his divine eyes. Alternative explanation – just as his divine eyes is hurting AzhwAr, experiencing his wealth too is causing hurt. What is causing hurt here? When one has a doubt due to lack of clarity on a particular subject, one will be distressed, and that would cause hurt. piLLAn explains “AzhwAr is reminiscing what he said in previous decad ‘*sUzhavum thAmarai nAL malar pOl vandhu thOnRum*‘ (They came and appeared like fresh lotus flower which is surrounding everywhere)”. Hearing this nanjIyar mercifully said “it will be nice if this too is similar to the experience AzhwAr had previously; but this being in a different taste, as the context here is AzhwAr being awakened from his previous bewilderment, that principle will not fit here”.
+- *uLLadhum …* – Being the controller for the innumerable AthmAs (souls) which are said as existing \[sath\] and the variegated achith (matter) which are said as non-existing \[asath\]. As said in SrIvishNu purANam 2.13.96 “*yaththu kAlAntharENApi nAnya samgyAm upaithi vai \| pariNAmAdhi sambhUthAm thath vasthu nrupathachcha kim \|\|*” (Oh king! That which has no changes such as growth or shrinkage, is called vasthu; you analyse about that), since achith is transitory it can be said as non-existing; and since AthmA is always singular in form, it is said as existing.
+- *veLLath thadam kadal uL …* – In milk ocean, fitting well on thiruvananthAzhwAn who is spitting poison to stop unfavourable ones from getting close. AdhiSEsha would have his fear placed in inappropriate place \[where there is no reason for fear\] and spit poison as said in nAnmugan thiruvandhAdhi 10 “*AngAravaram adhu kEttu azhal umizhum – pUngAr aravaNaiyAn*” (emperumAn has the furious AdhiSEshan as his mattress, who is spitting fire on hearing the praises of brahmA et al during thrivikrama avathAram, mistaking it to be an army of attackers).
+- *uLLap pal yOgu seydhi* – You are having many thoughts in your divine mind for our protection. Just as there are so many different chEthanas (AthmAs), his thoughts are also so variegated and vast. How is this fitting with the preceding and succeeding sections \[this is related to emperumAn being upAyam, while rest of the pAsuram, decad is focussed on AzhwAr enjoying emperumAn’s wealth\]? achith, being transitory, should be given up; AthmA \[chith\], being singular in nature, should be pursued; ISvara would be the controller for both achith and chith; such emperumAn thinks “This chEthana has karma which he performs and has his own desires; unless he develops desire to reach me, he will not have the means to reach me; as he does not have that, what shall be done” and is resting there, thinking about the means to uplift him thinking “what shall we do to make him reach me, while he does not have the desire and does not say as in thiruviruththam 1 ‘inninRa nIrmai ini yAm uRAmai’ (I cannot bear this lowly life)” as if he said that.
+- *ivai enna upAyangaLE* – As the chEthanas are many, their protection will also be in many forms; and since emperumAn is sarvagya (omniscient) he will know all such means; what \[amazing\] means are these!
+</details>
 </details>
 </details>

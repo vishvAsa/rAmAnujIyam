@@ -1,7 +1,6 @@
 +++
 title = "०४ अरणमावर् अऱ्ऱकालैक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७६ - ०४</summary>
 
 अरणमावर् अऱ्ऱकालैक्कु ऎन्रॆन्रमैक्कप्पट्टार्  
@@ -14,7 +13,7 @@ title = "०४ अरणमावर् अऱ्ऱकालैक्कु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरणं भवेयुर् अभाव-काल इत्य् एवं सम्पादिताः, ऋणं स्वीकृतवन्त इव तुच्छा भवेयुस् तद्-अभावे ऽपि तथैव । वर्णनेन किम्, उत्तर-मथुरायां जातस्योदार-गुणा एव शरणम् इत्य् उज्जीवन-प्राप्तिम् अन्तरेण नास्ति पश्यत चातुर्यम् ॥ ४ ॥
 </details>
@@ -37,7 +36,7 @@ of the lord born in northern Mathura.
 सम्पत्तु नम्मन्नुबिट्टु होदाग इवरु नमगॆ आपत्तिगॆ ऒदगुवरु ऎन्दु अवरिगॆ नम्म कैलि द्द धनवन्नकॊट्टु नम्बिरुत्तेवॆ. अन्थवरु नमगॆ सङ्कट उण्टादाग नामकॊट्ट हणवन्नु सालव न्नु मरळिकॊडदे वञ्चकरेआगुवरु. अवरन्नु नाम दूरविट्टागलू अवरदु अदेबुद्धिये. अद न्नु हेळि एनुप्रयोजन? उत्तरद मथुरॆयल्लि अवतरिसिद श्रीकृष्णन उदार गुणगळन्ने नॆनॆदु अवने रक्षकनॆन्दु शरणुहॊन्दि जीविसबेकल्लदे बेरॆउपायवे इल्लकाणिरि.” ऎन्दु उपदेशिसु त्तारॆ, आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लुप्तार्थे समये सु-रक्षकतयाऽऽयत्ती-कृता बान्धवा
 दभ्रा एव तदोत्तमर्ण-तुलिता यान्त्य् एतद् एवान्यथा ।
@@ -86,13 +85,13 @@ In North Maturai born, for our salvation lies therein alone.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 कांश्चिद् आपत्सखा इत्य् अर्थादिभिश् चिर-कालम् आश्रयीत चेत्, ते आपदागतायां निर्दया [[उपेक्षेरन|उपेक्षेरन्]]; निर्हेतुकम् आगत्यावतीर्य य आपत्-सखो भवति स एवाश्रयणीय इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 अभावकाले शरणं भवेयुर् इत्य् एवं सम्पादिताः - हस्तमूल्यविनाशकाले रक्षकः कश्चनापेक्षित इति बहुकालम् अनुसन्धाय, स्वस्योत्कर्षकाल उपहारं दत्त्वाऽऽश्रित्य स्वस्यापाश्रयत्वेन कल्पितः । एवम् अर्थादिभिर् वशीकृता ये त आपद्य्-उपकारं कथं कुर्युः ? इति चेत्, ऋणं स्वीकृतवन्त इव तुच्छा भवेयुः - अनेन दत्तम् उपहारम् अयम् एकं कृतवान् इति न स्मरेयुः, किन्तु स्वस्य प्राप्तं स्वीकृतवन्तो वयम् इति स्मृत्वा, अस्यैश्वर्याभावेनोपहाराप्रतिपादन-दिने "अस्माकम् उपहारं न दत्तवान्" इत्य् अप्रीताः सन्त एव दत्तं स्वीकुर्वाणा इव तुच्छस्वभावा भवेयुः । तदभावे ऽपि तथैव - उपहारं दत्त्वाऽऽश्रयणस्य अकरणे ऽपि आपद्यागतायां हस्तं त्यजन्तः सुलभाः । आपद्यागतायां हस्तं त्यजताम् उपहारं दत्त्वाऽऽश्रयणं न कर्तव्यम् । अथवा, एकम् एव अस्मिन् एतद्-उपहारं दत्त्वा "अस्माकं रक्षकः" इत्य् आश्रयति, मध्ये सम्रियेत, तदानीम् अपि पूर्वोक्तम् एव फलितं स्यात् । वर्णनेन किम् - उपकृतवतां विषये अपकारं कुर्वतां प्रकारम् अनुसन्धाय अप्रीतः सन् "वर्णनेन किम्" इत्य् आह । बालस्वामी, कैकेय्याः प्रकारान् अनुसन्धाय, 
 
@@ -111,7 +110,7 @@ In North Maturai born, for our salvation lies therein alone.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुछ लोगों की 'ये आपत्कालीन सखा बनेंगे, इस अभिप्राय से धन इत्यादि से चिर- काल सेवा करोगे तो भी आपत्ति आने पर वे निर्दय होकर तुम्हारी उपेक्षा ही करेंगे; इसलिये निर्हे- तुक आकर अवतार लेकर जो आपत्सखा बनते हैं, वे ही आश्रय लेने योग्य हैं; यह विषय, इस गाथा वर्णन किया जा रहा है ।
 
@@ -171,5 +170,90 @@ In North Maturai born, for our salvation lies therein alone.
 \(i\) Even those, who are currently well off, apprehend the possibility of lean days overtaking them and, therefore, lean, right from now, on some one in whom they have great confidence. But that very person, looked upon as their prospective saviour and pampered heavily, miserably lets them down, at the crucial moment. In Taittirīya Saṃhitā, First Kāṇḍa, fifth praśna, it is said that, in an encounter with the Asuras, the Devas once attained victory. Apprehending, however, the probability of their suffering defeat, in their next encounter with the Asuras, the Devas deposited with ‘Agni’ (Fire-God) their choicest wealth, as a stand-by, to fall back upon, during those dark days of defeat. The Fire-God, however, appropriated all that wealth unto himself and deserted them. Actually, those persons who are chosen as our prospective guardians and unto whom we entrust all our precious hoardings, knock them off, as if it was but a repayment of the debt we owed them earlier. Even assuming that the person, in whom we pin such a robust faith, is one of great integrity and, therefore, highly dependable, it is just possible that he suddenly passes away and leaves us in the lurch, at the crucial moment, dreaded by us so much.
 
 \(ii\) Did not Śrī Rāma chide Lakṣmaṇa that the latter would do well to recount Bharatā’s greatness, any length of time, much to his (Rāma’s) delectation but desist from indulging in a tirade against Kaikeyi? Even so, the Āḻvār says that we will do well to meditate on the great qualities of the Lord, instead of wasting our breath in denouncing the ungrateful men of the world. There is no greater good than such sweet contemplation of the Lord, who bestows on us, the eternal reward of Heaven for the mere submission of ours to Him, “I belong to You, I am Yours”. On the other hand, the result achieved by hanging on to others will hardly be commensurate with the effort put in by the supplicant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “Even after considering ‘these people will protect us during dangers’, giving them wealth etc and be surrendered to them for a long time, they would abandon us during dangerous times; hence you surrender unto emperumAn, the Apathsaka (companion during dangerous times) would himself mercifully incarnate \[to protect us\] even when we have not surrendered unto him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRRa kAlaikku – for the times when we have no means (help)  
+araNam Avar – being the refuge  
+enRu enRu – thinking like this repeatedly  
+amaikkap pattAr – those who were captivated by offering wealth etc  
+iraNam – debt  
+koNda – like those who had  
+theppar Avar – will leave;  
+inRi ittAlum – even if we don’t consider  
+ahdhE – their non-helping nature is well established;  
+varuNiththu – highlighting their ungrateful nature  
+ennE – what is the use?  
+vada madhurai – in northern mathurA  
+piRandhavan – the one who is born, his  
+vaN – causeless favour  
+pugazhE – qualities such as Seela (simplicity), saulabhya (easy approachability) etc  
+saraN – refuge  
+enRu – thinking as  
+uyya – being uplifted  
+pOgal allAl – instead of doing
+
+(other)  
+sadhir – activity  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who were repeatedly thought to be the refuge for the times when we have no means and those who were captivated by offering wealth etc will leave us like those who owe us something. Their non-helping nature is well established even if we don’t consider that; what is the use in highlighting their ungrateful nature? Instead of being uplifted by thinking about the qualities such as Seela (simplicity), saulabhya (easy approachability) etc which are causeless favours of the one who was born in northen mathurA, no other activity is present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRRa kAlaikku araNam Avar enRu enRu amaikkap pattAr* – Considering deeply that there should be someone as protector for the times when we have no help, during good times, offering something, surrendering unto them and holding them as refuge. Those who were prepared as help in this manner.
+
+When asked “How would those who were captivated by wealth etc, help us in dangerous times?” AzhwAr says,
+
+- *iraNam koNda theppar Avar* – Not only would they be ungrateful to the one who did all of these, they would consider having received what is rightful for them, and would feel angry for the days when that person was unable to offer something – such lowly persons who accepted whatever was offered to them. theppar – thapra – chapra.
+- *inRi ittAlum ahdhE* – Even if we don’t offer something and surrender unto them, when there is danger, we will find many who would abandon us. There is no use in surrendering unto those who would abandon us in dangerous times. Alternative explanation – in this manner, if the one who offered thought “here is a protector for us” and surrendered unto that person, and that if that person could die in the meantime, we will end up with the same result.
+- *varuNiththu ennE* – AzhwAr is saying “What is the use of explaining this?” being disgusted with those who harm the ones who first helped them. \[perumAL’s (SrI rAma) reaction to iLaiya perumAL (lakshamaNa) getting angry on kaikEyi is explained here\] SrI rAmAyaNam ayOdhyA kANdam 71.10 “*Athma kAmA sadhA chaNdI krOdhanA prAgya mAni nI*” (iLaiya perumAL blamed kaikEyi along the lines of SrI bharathAzhwAn blaming her to be self centered and cruel); perumAL said “Come on son! You are talking about our middle mother in this manner”; as said in SrI rAmAyaNam AraNya kANdam 16.37 “*na thEmbA madhya mAthAtha karhithavyA kathanchana*” (Son, you cannot degrade your middle mother like this) – you should not speak like this about your mother. *thAmEva* (Only those) – You should only apply the well known remedy. “*ikshvAku nAthasya bharathasya*” (ikshvAku clan’s king bharatha’s) – father has died; bharatha is the leader of this clan, who would properly maintain the kingdom which we have abandoned. “*bharathasya kathAm kuru”* (speak about bharatha) – speak those words which will melt our tongue. Hence, what is the use of speaking about those who consider the favourable acts of an individual to be harmful?
+
+AzhwAr says “Even if you don’t offer anything, there is someone who comes forward and helps when there is a need; you surrender unto him and be protected!”
+
+- *vada madhurai …* – Instead of considering that the auspicious qualities such as sauSeelya, saulabhya etc of emperumAn who incarnated himself in SrI mathurA for the protection of everyone when no one went and requested him to do so, and being uplifted.
+- *illai kaNdIr sadhirE* – \[Other acts/means\] Involving too much effort with very little benefit – inferior; where there is less effort and best benefit – that is best. Saying “*namO*” (SaraNAgathi) is the effort \[means\]; “*samankoL vIdu*” (attaining SrIvaikuNtam) is the benefit.
+</details>
 </details>
 </details>

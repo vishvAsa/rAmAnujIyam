@@ -1,7 +1,6 @@
 +++
 title = "०५ वानेरवळितन्द वाट्टाऱ्ऱान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४२ - ०५</summary>
 
 वानेरवळितन्द वाट्टाऱ्ऱान् पणिवगैये  
@@ -35,7 +34,7 @@ O heart, I will not go to hell—let us laugh at it.
 तिरुवाय्प्पाडियल्लि नॆलॆसिरुव स्वामियु वैकुण्ठक्कॆ होगलु आसॆपडुव ऎल्लरिगू अदरल्लि होगलु एरुमदक्कॆ बेकाद उपायवागि, भक्तियन्नु, प्रपत्तियन्नू आमूलक अर्चिरादि मार्ग वॆम्ब दारियन्नू अवने तोरिसिद्दानॆ. मधुतुम्बि हॆच्चागुत्तिरुव हॊगळिरुव तुळसियन्द अलं करिसल्पट्ट दिव्यपादगळन्नु अवनअनुग्रहदिन्द नन्नतलॆय मेलिरिसिकॊण्डॆ, अवन स्पर्शदिन्द तम्पाद मैयन्नुळ्ळ गरुडनमेलॆ अवनु सन्तोषदिन्दलू, तनगॆ भोग्यवागिरबेकॆन्दलू बहळ प्रीतियिन्द अवन मेलेरिकॊण्डु सञ्चरिसुत्तानॆ. अष्टे प्रीतियिन्द नन्नतलॆय मेलॆ तन्न पादगळन्नु इरिसिद्दानॆ मनवे\! हीगाद मेलॆ, अवनन्नु बिट्टु अगलुमदॆम्ब नरकक्किन्त बेरॆ नरक विदॆये\!निजवाद नरकवॆम्बुदन्नु आ स्वामिये परिहास्यमाडि, आ नरकवन्नु नमगॆ तोरसदन्तॆ तप्पिसुत्तानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आरोढुं परमं पदं शुभ-सृतेर् दातुस् तु वाट्टार्-प्रभोर्
 गीतोक्तेर् विधयाहम् आप्तुम् अलभे चेतो ! हसेर् नारकम् ।
@@ -179,5 +178,93 @@ Who roams about on His lovely mount, the Garuḍa.
 \(ii\) The Āḻvār points out to his mind that the Lord has placed His good offices at his disposal, during his ensuing journey through the stellar route, true to His assurance of yore, ‘Mokṣayiṣyāmi Māśucaḥ’ (Bhagavad Gītā XVIII.66). The mind wishes to know what precisely the Āḻvār expects of it, at this crucial juncture and the Āḻvār wants it to scornfully laugh at the hellish existence he had hitherto eked out, wallowing in the stye of worldly life, miserably bound down to home and hearth. The original text of this song specifically says that the Āḻvār called upon his mind to laugh at ‘hell’ but it need not be literally taken so, as life over here, entailing the ungodly pursuit, the scramble for food and raiment, is just as bad as hell. It is a disdainful laughter of dissociation from ‘Saṃsāra which had kept the Āḻvār in its unrelenting grip, for ages. Piḷḷai Aḻakiya Maṇavāḷa Perumāḷ Araiyar, who was confined to sick-bed for quite some length of time, received one day the temple honours, the garland worn by Lord Raṅganātha and the head-gear, sent to his residence, signifying the Lord’s benedictive send-off of the ailing devotee to Heaven. Thereupon, the savant recited this song and called upon his mind to laugh down his malady.
 
 But then, it might be asked whether the Āḻvār should not have done all this jeering at ‘Saṃsāra’, his erstwhile comrade of ages, from the yonder side of Heaven, instead of doing it, while he is still in this land. Well, the Āḻvār has not the slightest doubt about his impending ascent to Heaven and actually, he has before him the glorious vision of the Lord sporting the honey-studded tuḻaci garlands, mounted on Garuḍa. The Āḻvār is indeed amazed at that he bears on his head the feet of the Lord, although He is mounted aloft, on Garuḍa’s hefty back.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. AzhwAr says “I am set to travel through the archirAdhi gathi (the illuminated path starting with archis) which he has kept for his devotees to reach paramapadham; I also got to be accepted by him as an eternal devotee”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAn ERa – to go to paramapadham  
+vazhi thandha – created the archirAdhi mArgam \[path\] and presented it (as said in thiruvAimozhi 3.9.3 “*pOm vazhiyaith tharum*“)
+
+(considering to carry AzhwAr through that path)  
+vAttARRAn – one who is residing in thiruvAttARu  
+paNi vagaiyE – as said in thiruvAimozhi 10.4.9 “*paNdE paraman paNiththa paNi vagaiyE*”  
+nAn – I (who follow his thought fully)  
+ERa – to climb up  
+peRuginREn – getting it;
+
+(for that)  
+thEn – honey  
+ERu – being in abundance  
+malarth thuLavam – thiruththuzhAy (thuLasi) having flower  
+thigazh pAdhan – one with divine feet where such thuLasi shines freshly  
+sezhum paRavai – periya thiruvadi (garudAzhwAr) who has an attractive form  
+thAn ERith thirivAn – one who climbs and rides for the sake of his devotees, his  
+aththAL iNai – both of those enjoyable divine feet  
+en thalai mElE – have decorated my head;  
+nenjE – Oh heart!  
+naragaththai – this samsAra  
+nagu – see that you (disdainfully) laugh at.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is residing in thiruvAttARu created the archirAdhi mArgam and presented it to me to go to paramapadham; I am set to climb up there as said in thiruvAimozhi 10.4.9 “*paNdE paraman paNiththa paNi vagaiyE*“; my head is decorated with the enjoyable divine feet of emperumAn who is adorning thiruththuzhAy (thuLasi) having flower with abundance of honey, and who climbs and rides periya thiruvadi who has an attractive form, for the sake of his devotees. Oh heart! You see that you laugh at this samsAra.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAn ERa …* – One who gave archirAdhi mArgam to travel through and reach paramapadham. The fame of archirAdhi mArgam is such that, even more than reaching paramapadham, the path itself is enjoyable. Its distinguished nature is that one will cherish the travel as said in thiruvAimozhi 3.9.3 “*pOm vazhiyaith tharum*” (one who gives the path to travel to paramapadham).
+- *vAttARRAn* – This is the abode where emperumAn worked for this result.
+- *paNi vagaiyE* – As per his divine heart; that is, AzhwAr is talking about SrI bhagavath gIthA 18.66 “*mAmEkam SaraNam vraja*” (Surrender unto me only); he already said in thiruvAimozhi 10.4.9 “*paNdE paraman paNiththa paNi vagaiyE*” (Previously, sarvESvaran who is greater than all, mercifully explained the manthra rahasya prakAram); AzhwAr could also be talking about what is said in thiruvAimozhi 9.10.5 “*maraNamAnAl*” (when body falls, one will be liberated).
+- *nAn ERap peRuginREn* – I, who would send you as messenger and wait for you as said in thiruviruththam 30 “*kaNNan vaigundhanOdu ennenjinAraik kaNdAl*” (If you see my honourable heart with krishNa, the lord of SrIvaikuNtam), am saying these words now to you \[that I am going to SrIvaikuNtam\]!
+- *nAn …* – I am going to paramapadham.
+
+When heart asked “What should I do now?” AzhwAr says,
+
+- *naragaththai nagu nenjE* – Don’t rush thinking that you have attained the apt abode! Look at his samsAram which had us as citizens and humiliated us for a long time, and laugh at it. Recollect the words of piLLai azhagiya maNavALap perumAL araiyar, where he laughed at a wound and spoke \[that is, when he was ascending to paramapadham, he looked at the wound and said “I have defeated you”\]. samkshEpa rAmAyaNam 68 “*thEna nAthEna mahathA nirjagAma harISvara:*” (Hearing the loud screaming of sugrIva, vAli, the king of monkeys, came out) – As sugrIva mahAraja shouted loud to call vAli, though thArA stopped vAli saying “sugrIva who was previously humiliated is now shouting out with confidence, this cannot happen without a reason; you should not leave at this bad time”, being a kshathriya, vAli came out since he cannot bear an insult and asked “Why are you shouting out so loud? You have given up the cowardice which you had and are confident; there must be a reason for this; still, you will be a good prey, in this manner”. *harISvara:* (king of monkeys) – Previously he had never let anyone survive after shouting out at him. Similarly, drawing strength from emperumAn, one will laugh at samsAram, patting on the arms and saying “I have won over you”. \[Only\] For the ignorant ones, naraka indicates the region controlled by yama et al. samsAram is indicated \[by AzhwAr himself\] as in thiruvAimozhi 8.1.9 “*maRRai naragam*” (the other place, hellish samsAram); this \[narakam – samsAram\] is opposite to what is said in the same pAsuram as “*vAnuyar inbam*” (the great bliss in paramapadham).
+
+When asked “Did we attain the apt target, so that we can clap our hands and laugh at samsAram?” AzhwAr says,
+
+- *thEnERu …* – One who has the shining divine feet which has thiruththuzhAy with flower where honey flows increasingly as days go by, just as overflowing flood.
+- *sezhum paRavai* – thiruvadi (garudAzhwAr) who has a cool and attractive form due to being together with emperumAn. With this, the result of the togetherness with sarvESvaran for the jIvAthmA is highlighted.
+- *thAn ERith thirivAna* – Not just for the sake of garudAzhwAr, but since it is pleasing for emperumAn to be on garudAzhwAr, he roams around on garudAzhwAr.
+- *thAn ERith thirivAna thAL iNai en thalai mElE* – emperumAn placed his divine feet exclusively on my head instead of having them on the divine shoulder of garudAzhwAr and my head. We need not feel bad for garudAzhwAr’s loss, since it was garudAzhwAr who brought emperumAn and handed over to AzhwAr. Hence garudAzhwAr’s greatness only increased.
+</details>
 </details>
 </details>

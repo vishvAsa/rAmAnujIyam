@@ -1,7 +1,6 @@
 +++
 title = "१० वैत्तेन्मदियाल् ऎनदुळ्ळत्तगत्ते"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३८ - १०</summary>
 
 वैत्तेन्मदियाल् ऎनदुळ्ळत्तगत्ते  
@@ -14,7 +13,7 @@ title = "१० वैत्तेन्मदियाल् ऎनदुळ्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 निवेशितवान् मत्या मम हृदयस्यान्तः, श्रान्तो न नंक्ष्यामि सदा सर्व-कालम् ।  
 निरन्तरानुरूप-[[तरंगेष|तरंगेषु]] प्रहरत्सु शीतल-क्षीर-सागर-स्थम्, विशालानुरूप-कान्तिमद्-उरग-शयनम् अस्मत्-परम् ॥ १० ॥
@@ -33,7 +32,7 @@ I will never grow tired of him or let him leave me.
 लारॆनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चित्ते मे ऽन्तः स्थिर-तरम् इहास्थापयं साधु-बुद्ध्या
 विश्लिष्याहं क्षणम् अपि सदा सर्वदा नैव जह्याम् ।
@@ -85,20 +84,20 @@ Suffer shall I no more from pangs of separation.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स्वामी स-परिकरो मम हृदये प्राविशत्, तम् अहम् इतः परं कदापि विश्लिष्य दुःखं न प्राप्नुयाम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 <!-- मूलाधारेऽयं खण्डो नोपलब्धः -->
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् अपने परिकरों के सहित मेरे हृदय में प्रविष्ट हो गये हैं, इससे आगे मैं उनसे बिछुड़कर दुःख नहीं प्राप्त करूँगा; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -162,5 +161,86 @@ Suffer shall I no more from pangs of separation.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Mere passive quiescence on the part of the Āḻvār has resulted in the Lord entering him, with all His retinue. Naturally, this has infused in the Āḻvār robust confidence that he shall no more suffer from the pangs of separation from the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “emperumAn has arrived in my heart along with his retinue; I will never separate from him and suffer”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+moyththu – being dense
+
+(matching the divine form of thiruvananthAzhwAn (AdhiSESha))  
+Ey – matching  
+thirai – waves  
+mOdhu – rising  
+thaN – invigorating  
+pARkadaluL – in kshIrAbdhi (milky ocean)  
+paiththu – with hoods which are expanding  
+Ey – natural  
+sudar – having radiance  
+pAmbu – thiruvanthAzhwAn  
+aNai – having as mattress  
+nam – for us  
+paranai – lord  
+madhiyAl – with my permission  
+enadhu – my  
+uLLaththu agaththE – in my heart  
+vaiththEn – I placed;  
+enRum – all days  
+eppOdhum – at all times  
+eyththE ozhivEn allEn – will not separate from him and suffer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With my permission, I placed in my heart, our lord who is having the naturally radiant thiruvananthAzhwAn who is having hoods which are expanding, as his mattress, in the invigorating kshIrAbdhi which has dense, matching and rising waves; I will not separate from him at any day, any time and suffer \[due to such separation\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaiththEn madhiyAl enadhu uLLaththu agaththE* – I placed him in my heart with my permission; just for a simple permission, what a great benefit I attained!
+- *eyththE ozhivEn allEn* – From now onwards, I will never become weakened and suffer.
+
+When asked “How long will this remain true?” AzhwAr says,
+
+- *enRum eppOdhum* – On all days and in all states.
+- *moyththu Ey thirai* – In the invigorating kshIrAbdhi, where the waves gather together and flow in a matching manner. Even if a small drop falls on emperumAn \[and AdhiSEshan\], his tenderness is such that it makes one say “huge wave hit him”.
+- *paiththEy sudarp pAmbaNai* – AdhiSEsha who is having expanded hoods which stop the waves from hitting emperumAn‘s divine form, and is having matching radiance due to \[constant\] enjoyment of bhagavAn; emperumAn having greatness due to resting on such AdhiSEsha.
+- *nam paranai* – One who revealed such greatness to us; emperumAn entered AzhwAr‘s divine heart as said in periyAzhwAr thirumozhi 5.2.10 “*aravaththamaLiyinOdum azhagiya pARkadalOdum”* (emperumAn arrived with his serpent mattress, SrI mahAlakshmi et al into my heart)
+</details>
 </details>
 </details>

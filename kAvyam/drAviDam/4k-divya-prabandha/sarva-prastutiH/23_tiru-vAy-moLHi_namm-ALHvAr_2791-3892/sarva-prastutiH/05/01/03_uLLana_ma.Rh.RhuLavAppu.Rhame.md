@@ -1,7 +1,6 @@
 +++
 title = "०३ उळ्ळन मऱ्ऱुळवाप्पुऱमे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३५ - ०३</summary>
 
 उळ्ळऩ मऱ्ऱुळवाप्पुऱमेसिल मायञ्जॊल्लि,  
@@ -14,7 +13,7 @@ title = "०३ उळ्ळन मऱ्ऱुळवाप्पुऱमे"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अन्तर् अन्येषु सत्सु बहिर् एव काश्चन माया उक्त्वा, 'उदार-मणिवर्णेत्य्' एवं त्वाम् अपि [[वंचयत्|वञ्चयत्]], कपटं मनस् त्यक्तवान् अस्मि; त्वां दृष्ट्वोज्जीवनं प्राप्तवान्, जल-प्रवाहे शयने शयान! इतः परं त्वां विहाय किं स्वीकुर्याम्॥ ३ ॥
 </details>
@@ -35,7 +34,7 @@ I will not leave you: What is there for me but you?
 मनस्सिनल्लिरुवुदु इतर ऎल्लवू हागॆये इरुवन्तॆये, हॊरगॆ कॆलवु कपटद मातुगळन्नाडि, उदारिये, मणिवण्णा ऎन्दुहेळुत्तले निन्नन्नू मोसगॊळिसुव कळ्ळमनस्सन्नु दूरीकरिसि, निन्नन्नु कण्डुकॊण्डु \(अनुभविसि अरितुकॊण्डु\) उज्जीवनगॊण्डिद्देनॆ. पाल्गडलल्लि शेषन हासुगॆयल्लि पवडिसिरुववने, इन्नु निन्नन्नु बिट्टु एनन्नु कैगॊळ्ळबल्लॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[परन|??]] मनसि स्थिते बहिर् [[उवीयं|उदीर्य]] काश्चिद् गिरः
 मृषा परम् उदार ! हे ! मणि-निभेति ते [[वश्वकम्|वञ्चकम्]] ।
@@ -102,13 +101,13 @@ With a mind duly reconditioned by the Lord, purged of all its erstwhile grossnes
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 'असत्यम् एव कृत्रिमम् उक्त्वा' इति, '[[कानिचिन्नाटयानि|कानिचिन् नाट्यानि]] वदति' इति चोक्तां वार्तां विवृण्वन्, एवं वाङ्-मात्रेण त्वां प्राप्तवान् अहम्, 'त्वां विना किंचिन् [[नाभिलष|नाभिलषे]]' इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 अन्तः - हृदये। अन्येषु सत्सु - अन्येषु केषुचिद् विद्यमानेषु। अन्तःकरणे प्राकृत-विषय-प्रवणे सति इत्य् अर्थः। बहिर् एव काश्चन माया उक्त्वा - बहि-र्लेपनं कानिचिन् मिथ्या-वचनान्युक्त्वा। अनेन - 'नाट्यानि वदति' इत्य् उक्तम् उक्तं भवति।
 
@@ -125,7 +124,7 @@ With a mind duly reconditioned by the Lord, purged of all its erstwhile grossnes
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व दो गाथाओं में वर्णित वार्ता का विस्तार करते हुए, वाचिक कर्म से ही आप को प्राप्त करने वाला मैं, आप के अतिरिक्त कुछ नहीं चाहता; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -192,5 +191,99 @@ With a mind duly reconditioned by the Lord, purged of all its erstwhile grossnes
 प्रधम दशक. 
 495 
 ऎन्दु अनेकावृत्ति कपटोक्तिगळं हेळि निन्नन्नु वञ्चिसुत्तिद्दु, क्रमेण नन्न कृत्रिम स्वभाववन्नु बिट्टु, निन्नन्नु साक्षात्करिसि उज्ज विसिदॆनु. क्षीरार्णवशायियाद स्वामिये ! ईप्रकार निन्न कृषियु फलिसिदमेलॆ नानु निन्नन्नु बिट्टु इन्नु याववस्तुवन्नु अपेक्षिसुवॆनु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “I who attained you by praising you through my speech while my heart was elsewhere, will not desire for any other purushArtham (goal)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “The artificial nature in my heart which deceived even you, the omniscient, is gone and I have seen you; is there any shelter other than you who are such a benefactor?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLLana – internal aspects \[senses\]  
+maRRu – worldly aspects other than you  
+uLavA – while being engaged  
+puRamE – outside, just in the mouth \[without heart’s intent\]  
+vaLLal – Oh generous one!  
+maNi vaNNanE – Oh one with distinguished form!  
+enRu enRu – repeatedly saying so  
+sila – some  
+mAyam – deceptive speeches  
+solli – engaging  
+unnaiyum – you who are sarvagya (omniscient)  
+vanjikkum – to bewilder  
+kaLLam – artificial nature  
+manam – heart  
+thavirndhu – having eliminated  
+unnai – you (who acknowledge just the favourable presentation)  
+kaNdu koNdu – having enjoyed in front  
+uyndhu ozhiundhEn – I who was as good as asath (matter) have become uplifted;
+
+(in this manner, to reform me)  
+veLLam – in the milky ocean  
+aNaik kidandhAy – Oh one who rested!  
+ini – now that your efforts have fructified  
+unnai – you (who are always ready to help and perfectly enjoyable)  
+vittu – leaving aside  
+en – which temporary and difficult to attain goal  
+koLvan – will pursue?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While my internal aspects were engaged in worldly aspects other than you, outside, just from the lips, I was repeatedly saying “Oh generous one! Oh one with distinguished form!” and engaging in some deceptive speeches to bewilder you who are a sarvagya; such artificial nature of my heart was eliminated and having enjoyed you in front, I who was as good as asath (matter) have become uplifted. Oh one who rested in the milky ocean! now that your efforts have fructified, leaving you aside, which temporary and difficult to attain goal will I pursue?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uLLana* – that which is inside the heart.
+- *maRRuLavA* – while focussed on elsewhere. That is, internal heart is attached to worldly pleasures.
+- *puRamE sila mAyam solli* – Externally speaking some flowery words. Here “*kUththuchcholla*” (from previous pAsuram) is explained.
+- *vaLLal maNivaNNanE* – Oh great benefactor! Oh one who gave me your priceless gem like adorable form!
+- *enRu enRE* – Repeatedly saying it in such a manner that even though it is said without heart’s intent, it appeared that AzhwAr is speaking with true emotions.
+- *unnaiyum vanjikkum kaLLa manam* – My mischievous mind which makes you think that I am saying the truth and bewilders even you who are sarvagya (omniscient) and sarvAntharyAmi (omnipresent), knowing every thought of everyone due to being present everywhere.
+- *thavirndhE* – emperumAn is of the nature that, even those who pursue him without heart’s intent, will become fully attached to him.
+- *unnai* – You who say “*na thyajEyam*” (SrI rAma – I will not abandon) even if some one approaches you with “*mithra bhAva*” (as a friend). You who are a suitable master and enjoyable.
+- *kaNdu koNdu* – I who said “Can I see him once some how?”, got to see you, like finding treasure.
+- *uyndhu ozhindhEn* – I who was as said in thaiththirIya upanishath “*asannEva*” (he becomes non-existing), became uplifted. chAndhOgya upanishath *“dhrushtvA thrupthyanthi” (*become satisfied on just seeing).
+
+When asked “What are you going to do now?”, AzhwAr says,
+
+- *veLLaththu aNaik kidandhAy* – Oh emperumAn who left paramapadham (spiritual realm), arrived at kshIrAbdhi (milky ocean) and is mercifully resting there being ready to protect me!
+- *ini* – After leaving paramapadham which is a perfect match for you and mercifully resting in this samsAram (material realm) which is no match for you, for protecting me.
+- *unnai vittu* – Other than you who will not leave me even if I left you.
+- *en koLvanE* – Will I pursue those aspects which accept the pursual but fail while giving the results? Will I pursue those who are difficult to worship and cannot bestow anything? \[No – I will pursue nothing/none other than you\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ नुमरोडुम्पिरियादे नीरुम्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४० - ०२</summary>
 
 नुमरोडुम्पिरियादे नीरुम्नुं शेवलुमाय्  
@@ -14,7 +13,7 @@ title = "०२ नुमरोडुम्पिरियादे नीरु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > युष्मदीय-विश्लेषम् अप्राप्य यूयं [[यस्मत्पुरुषाश्च|युष्मत्-पुरुषाश् च]] संश्रित-प्रणयाः सारस-संघाः !  
 > सुन्दर-मूलिक्कल-वासिना । मदीयानाम् अपवादं प्राप्यात्र किं स्वेन चापमानं प्राप्य,  
@@ -37,7 +36,7 @@ and ask him ‘Am I not fit for your love?’”
 ईग कुरुहुऎम्ब पक्षिगळन्नू आऴ्वाररु स्वामियबळि दूतरन्नागि कळिसुत्तिद्दारॆ. आ जाति य हॆण्णुपक्षिगळिगॆ आऴ्वाररु हेळुत्तारॆ. “ऎलै कुरुहु पक्षिगळे\! नीम निम्म बन्धुगळूडनॆयू निम्मविषयदल्लि प्रीतियुळ्ळ गण्डुपक्षिगळॊडनॆयू सेरि, अगलदन्तॆ जोडियागिद्दीरि\! हीगॆ पर स्पररल्लि प्रीतियुळ्ळनीम नानु पडुत्तिरुव वेदनॆयन्नु तळॆयबेडवो?” ऎन्दु आ पक्षिगळन्नु करॆदु दुःखदिन्द, सुन्दरवाद तिरुमूऴिक्कळदल्लि बजमाडिसिरुव स्वामियु नन्नन्नु उपेक्षॆ माडिद्दानॆ. अनादरिसिद्दानॆ. ननगॆसेरिद नन्न बन्धुगळू नन्नन्नुनिन्दिसुत्तिद्दारॆ. अवन उदासीन वन्नू इवर निन्दनॆयन्नु अनुभविसुत्ता नानु भूमियल्लिद्दु एनुप्रयोजन? होगि बिडुमदे ऒळ्ळॆयदु.” ऎन्दु हेळुत्ता “तिरुमूऴिक्कळदल्लिरुव आ स्वामिगॆ नानु तक्कवळो अल्लवो?” ऎन्दु अवनन्ने केळिबन्नि”. ऎन्दु बेडिकॊळ्ळुत्ताळॆ पराङ्कुशनायकि अन्दरॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विश्लेषं भवदीय-बन्धुभिर् असम्प्राप्यैव यूयं च वः
 सारस्यः ! पतिभिर् युतास् सु-सुखिताः श्री-मूळि-धामौकसा ।
@@ -89,20 +88,20 @@ Won’t be good company for those that on Him attend;
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 कांश्चित् सारस-संघान् प्रति, स्वस्य स्वस्य समीचीनानां च सह-स्थितानां स्थितिम् अहम् अलब्ध्वैव गच्छेयं किम् ? इति ज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P459]] युष्मदीय-विश्लेषम् अप्राप्य - "स्वीयैः सह तत्र वर्तमानस्य" इति हि प्राप्य वस्त्वभिमानं चिकीर्षितम् ; तथैवैतेषामपि न्यूनता नास्तीत्युच्यते । अपूर्णानां कार्यं न्यूनता-शून्यैर् न निर्वर्तनीयं किम् ? भुक्तवतास्, उपोषितानां क्षुत्-परिहारः प्राप्तः किल । यूयं युष्मत्-पुरुषाश् च - पुरुषाणाम् अभिप्रायं ज्ञात्वा विनियोगं कुर्वन्त्यो यूयं युष्माकम् अभिप्रायं ज्ञात्वा विनियोगं कुर्वन्तो युष्मत्-पुरुषाश् च । संश्लेष-रसाभिज्ञे युष्माभिः, विश्लेषं प्राप्तानाम् अनिर्वाह्यता च न ज्ञातव्या किम् ? । संश्रित-प्रणयाः सारस-संघाः - परस्परम् अभिनिविष्टा प्रीतिः । आशायां, विश्लेषम् अफलयन्त्य् आशा ऽप्य् अस्ति किल । आशायाम् अप्य् अन्यूना, विश्लेषम् अपि विना, अभिप्रायं ज्ञात्वा विनियोगं कर्तुं शक्तास् तिष्ठत किल यूयं प्रथमम् । "सारस-संघा" इति सम्बोधनं कृत्वा, प्रारब्धां वार्तां समाप्ति-पर्यन्तं वक्तुम् अशक्ता बल-हान्या ऽर्धोक्तौ तां समाप्य स्वस्याः स्थितौ विषण्णा भवति । मदीयानाम् अपवादं प्राप्य - सुन्दर-मूलिक्कल-वासिना -- स्वेन चापमानं प्राप्य - कादाचित्क-संश्लेषेणैव हेतुना बान्धवाः अत्यजन्, कादाचित्क-संश्लेष-मात्रे स्वयम् अप्य् उपेक्षत; बन्धु-कृत-त्यागेनैव हेतुना ऽङ्गीकारः कर्तव्यः, पश्चाद्-भवानां दर्शनं दातुम् आगत्य स्थितत्वाद् अङ्गीकारः कर्तव्यः, उभयम् अपि मद्-विषय उपेक्षा हेतुर् अभूत् । अत्र किम् - अस्याः स्थिते किं प्रयोजनम् अस्ति ? । स्वं लब्ध्वा तिष्ठामि वा बन्धून् लब्ध्वा तिष्ठामि वा ? अत्रत्यैः परित्यागे कृते पश्चात् स्वस्य सीमायाम् अन्तर्भावो न कर्तव्यः किम् ? भगवद्-विषये यदा ऽन्तः प्रविशेत्, तदा प्रभृति [[त्ययेयुः|त्यजेयुः]] किल संसारे विद्यमानाः । "शरीर-समनन्तरम् एकस्मिन् देश-विशेषे लाभः आवश्यकः" इति विलम्ब-सहस् तिष्ठामि किम् ? इति स्वयम् एव विषण्णा सती, तत् तावन्-मात्रे विच्छिद्य, पुनरपि स्वस्या अनिर्वाह्यत्वेन तान् प्रति वार्तां वदति । स्वीयैः सह तत्र वर्तमानस्य - स्व-परिजनैः सह तत्र नित्य-वासं कुर्वतः स्वस्य, वयं स्वस्योचिता न भवामः किम् ? इति पृच्छत । स्वस्य स्वस्य समीचीनानां च स्थितानां स्थिते, "दासानां संघैः - सङ्गमिष्यामि कदा वा" इति स्थिताः अननुरूपाः किम् ? इति पृच्छत ॥ २ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में नायिका, कतिपय सारस पक्षियों से कह रही है कि- तुम लोग नायक के पास जाकर 'अपने-अपने प्रियजनों के साथ रहने वालों की स्थिति को प्राप्त किये बिना ही क्या इस संसार से मुझे विदा हो जाना चाहिये ?' यह पूछने का कष्ट करो |
 
@@ -162,5 +161,85 @@ Won’t be good company for those that on Him attend;
 \(i\) The Lord stays in Tirumūḻikkaḷam, attended upon by a large number of devotees and it is but natural that the Nāyakī also longs to be in such good company. Her emissaries, the birds, are also merry, enjoying connubial bliss, and moving about in their flocks and it is only appropriate that the Nāyakī invokes their aid to cure her of her solitude and restore her to the Lord’s company in that glorious setting. Indeed, it behoves the affluent, far above wants, to feed the hungry and lift them from the pangs of hunger!
 
 \(ii\) The Nāyakī feels that she is in an unenviable predicament and it would indeed be just as well that she ceased to exist. The Lord and she had been locked up, in union, only to be deserted by Him. This gave her kith and kin the handle to give her up and so, she is neither here nor there. There is, of course, no reason why the Lord should give her up and she suspects that the Lord has just forgotten her, absorbed that He is in the sweet company of His devotees, gathered in that holy centre. The birds in question are now required to remind Him of the lonely existence of the Nāyakī, at this end and the imperative need for His admitting her also into His fold over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki calls some herons and tells them “Go and ask emperumAn in thirumUzhikkaLam ‘Have I lost the opportunity to enjoy thirumUzhikkaLam emperumAn’s presence along with his devotees?’ ”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+numarOdum – with those who are related to you and who follow your heart  
+piriyAdhE – without separating  
+nIrum – you (who are obedient towards your spouses)  
+num sEvalum – your spouses who are obedient towards you  
+amar kAdhal – having love to live together  
+kurugu inangAL – Oh groups of herons!  
+aNi – attractive  
+mUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – eternally residing  
+thammAl – by him  
+izhippuNdu – being abandoned after momentary union
+
+(due to that)  
+emarAlum – by those who are related to me  
+pazhippuNdu – being insulted  
+ingen – what is the use of the presence here!  
+thamarOdu – with the distinguished associates  
+angu – there  
+uRaivArkku – for him who is eternally residing  
+thakkilamE – would we not be acceptable?  
+kELIrE – You ask him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of herons who are having love to live together with your spouses who are obedient towards you, without separating, with those who are related to you and who follow your heart! What is the use of my presence here after being abandoned after momentary union by emperumAn who is eternally residing in thirumUzhikkaLam, and after being insulted by those who are related to me! Ask him “Would we not be acceptable for him who is eternally residing there?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *numarOdum piriyAdhE* – parAnguSa nAyaki thinks about prApya vasthu (bhagavAn, who is the goal) as “*thamarOdanguRaivAr*” (one who resides there with his devotees); these herons are also happily living in that manner. Should those who are fully satisfied not help those who are not satisfied! It is apt for one who ate to satisfy the hunger of the hungry person.
+- *nIrum num sEvalumAy* – You and your spouse who interact according to the desires of each other. Should you who understand the pleasure of union not understand the sorrow of the separated one!
+- *amar kAdhal kurugu inangAL* – Love which is well placed in each other. In desire, isn’t there the desire which does not lead to separation! To begin with, you have complete desire, without any separation, and you are also interacting with mutual understanding! Though she started calling them “*kuruginangAL*“, due to lack of strength she could not even complete her sentence and became sorrowful thinking about her state.
+- *emarAlum pazhippuNdu – aNimUzhikkaLaththu uRaiyum thammAlum pazhippuNdu* – Due to the momentary union, the relatives abandoned her; due to the same union, he too abandoned her. He should have accepted me due to having been abandoned by my relatives; he should have accepted me since he descended here to present his audience to those who have missed him previously; both of these have become the reasons for his abandoning of me!
+- *ingu en* – What is the purpose of my presence here? Have I attained him or do I have my relatives? Should he not keep me in his protection after those who are here have abandoned me? Would these samsAris (materialistic people) not abandon one, the day one starts entering into bhagavath vishayam (spiritual matters)?
+
+Leaving such sorrow at that, again, due to her sorrow, she starts telling them (herons),
+
+- *thamarOdu angu uRaivArkku* – Ask him “Would we not be acceptable for emperumAn who is residing there with his devotees?” Ask him “Would those who remain as said in thiruvAimozhi 2.3.10 ‘*adiyAr kuzhAngaL udan kUduvadhu enRukolO*‘ (when will I unite with the groups of devotees in paramapadham?) be not acceptable for this beautiful presence of emperumAn along with his devotees?”
+</details>
 </details>
 </details>

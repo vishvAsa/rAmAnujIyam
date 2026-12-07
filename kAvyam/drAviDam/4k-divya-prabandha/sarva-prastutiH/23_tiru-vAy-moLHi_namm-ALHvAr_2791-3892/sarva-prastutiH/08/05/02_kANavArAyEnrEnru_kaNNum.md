@@ -1,7 +1,6 @@
 +++
 title = "०२ काणवारायॆन्रॆन्रु कण्णुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०८ - ०२</summary>
 
 काणवारायॆन्रॆन्रु कण्णुम् वायुम् तुवर्न्दु अडियेन्  
@@ -14,7 +13,7 @@ title = "०२ काणवारायॆन्रॆन्रु कण्ण
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुम् आगच्छेत्य् एवम् नयनयोर् अधरे च शुष्को दासो ऽहम्, लज्जित्वा समीचीन-देशे व्याकुलीभवामि चेत् कृपाम् कृत्वैकस्मिन् दिने त्वं हन्त । द्रष्टुं नागच्छसि नील-सूर्योदय-वन्-नील-महा-माणिक्य, नूतन-समीचीन-पर्वत इव कान्ति-ज्योतिः-किरीट-जुष्टोत्तमाङ्ग-स्वामिन् ॥ २ ॥
 </details>
@@ -36,7 +35,7 @@ O father with a shining crown on your dark hair.
 नानु काणुवन्तॆ बारोऎन्दु आऴ्वाररु हलमबारि करॆयुत्तले इद्दारॆ . निन्न सौन्द र्यवन्नु नानु काणबेकु, अनुभविसबेकु ऎन्दु ऎष्टोबारि आसॆपट्टु करॆदरू नीनु बरुत्तिल्ल करॆदू करॆदू नन्न कण्णू बायू ऒणगिहोगिदॆ. हीगॆ निन्न दासनादनानु निन्नन्नु काणलॆन्दु दिक्कुकाणदे अलॆयुत्तिरुमदु ननगे लज्जॆ यागुत्तदॆ. नीनु नन्न करॆगॆ ओगॊट्टु बारदुदरिन्द जनरु निन्नन्नु करुणयिल्लदवनु ऎन्दु हेळुवरेनो ऎन्दू ननगॆ नाचिकॆयागुत्तिदॆ . अदुसरि लोकदल्लि बेरारू नन्नन्तॆ निन्नन्नु हीगॆ करॆयलिल्लवल्ल प्रायशः, अवरॆल्ल ईगागले निन्नन्नु नोडुत्ता सुखवागिरुवरेनो .इन्था देश दल्लि नानॊब्बनु निन्नन्नु काणलिल्लवॆन्दु परितपिसुत्तिद्दरॆ, नीनु बरबेडवो? अप्राकृतवाद प्रभॆ युळ्ळ कप्पाद कूदलुगळुळ्ळ शिरसन्नु होदिरुव स्वामिये\! मृदुवाद माणिक्यद बॆट्टवॊन्दु तन्न शिखरदल्लि कप्पाद उदयकालद सूर्यनन्निट्टुकॊण्डु बरुवन्तॆ नीनु नडॆदु बरबेकु\! हीगॆ नीनु नडॆदुबरुव सौन्दर्यद महिमॆयु निनगॆतिळियदे इद्दरू, नानु दुःख पडुत्तिरुमदाद रू निनगॆ तिळिय बेडवे? ऒन्देऒन्दु बारि नीनु बन्दरॆसाकु नानेनु निन्नन्नु बेरॆ यामदो प्रयोजनक्कागि करॆयुत्तिद्देनॆये इल्लवल्ल\! निन्नन्नु काणुमदे ननगॆ परम उद्देश प्रयोजनवॆन्दु नानु ऎणि सिरुवॆनल्ला\! ऎन्दु हलुबुत्तारॆ आऴ्वाररु .
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आगच्छेक्षितुम् इत्य् अतीव नयने वक्त्रे च शुष्के मयि
 ह्रीणे सद्-विषये ऽवसीदति \* दयावान् त्वं दिने ऽत्र क्वचित् ।
@@ -88,13 +87,13 @@ Stricken with shame, fatigued do I on this good Earth languish.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 मम श्रमः यथा निवर्तेत तथा सुन्दर-केश-पाशेन सहागत्या[[आविभूय|आविर्भूया]]नुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[द्रष्टुमागच्छेत्येवम्|द्रष्टुम् आगच्छेत्य् एवम्]] — एकदा "आगच्छ" [[इत्युक्त्वाऽऽगमनादर्शने|इत्य् उक्त्वा ऽऽगमनादर्शने]], स्वस्थः स्थातुं शक्तो न भवति किल; पुनरपि "द्रष्टुम् आगच्छ, द्रष्टुम् आगच्छ" इत्य् एव ब्रूयात् । [[नयनयोरधरे च|नयनयोर् अधरे च]] शुष्कः — [[इत आगच्छेदिति|इत आगच्छेद् इति]] [[निश्चयाभावात्|निश्चयाभावात्]] प्रतिदिशम् अवलोक्य नयने नीरसम् अशुष्यताम् । "नेत्र-जलानि हस्ताभ्यां विकिरति" (स॰ ७.२.१) इति दशा ऽप्य् अतीता । [[आक्रोशेनाधरोऽप्यशुष्यत्|आक्रोशेनाधरो ऽप्य् अशुष्यत्]] । दासो ऽहं लज्जित्वा — [[तच्छिरोऽवचे|तच्-छिरो ऽवनम्य]] [[स्वीयत्वप्रयोजकसम्बन्धवानहं|स्वीयत्व-प्रयोजक-सम्बन्धवान् अहम्]] लज्जित्वा । "इमं लौकिकाः किं वदेयुः" इति लज्जां कृत्वेत्य् अर्थः, [[प्रयोजनार्थत्वेनाक्रोशमकृत्वा|प्रयोजनार्थत्वेनाक्रोशम् अकृत्वा]], [[सम्बन्धज्ञानेन|सम्बन्ध-ज्ञानेन]] [[दर्शनायाक्रोशं|दर्शनायाक्रोशं]] कृतवताम् अस्माकम् [[उपकारप्रकारोऽतिसुन्दरो|उपकार-प्रकारो ऽतिसुन्दरो]] जात इति लज्जां कृत्वेति वा । [[समीचीनदेशे|समीचीन-देशे]] — [[अनन्तक्लेशभाजनत्वाद्विपरीतलक्षणा|अनन्त-क्लेश-भाजनत्वाद् विपरीत-लक्षणा]] वा, [[विषयानुभवेन|विषयानुभवेन]] गर्विततया वर्तनस्य योग्ये देशे इति वा । [[कुरुकाधिनाथः|कुरुका-धिनाथः]], "स्वामिनं लब्ध्वा ऽनुभवस्य योग्ये देशे" [[इत्यवद - दिति|इत्य् अवदद् इति]] श्रुतम्, "नो चेन् नाक्रोशेयुः किम् ?" इति । व्याकुली-भवामि चेत् कृपां कृत्वा — [[तवापेक्षाभावे|तवापेक्षाभावे]] [[परानर्थेन|परानर्थेन]] वा कृपा न कर्तव्या किम् ? ऋषीणां विद्यमानम् [[विद्यमानमानृशंस्यमपि|आनृशंस्यम् अपि]] नास्ति किम् ? । [[एकस्मिन्दिने|एकस्मिन् दिने]] — [[बहुषु दिनेष्वपेक्षे किम् ?|बहुषु दिनेष्व् अपेक्षा किम् ?]] । त्वम् — [[दर्शनसहितस्थिते-|दर्शन-सहित-स्थितेर्]] [[रावश्यकताप्रयोजकेन|आवश्यकता-प्रयोजकेन]] वैलक्षण्येन युक्तस् त्वम् । हन्त — तव वैलक्षण्यं न जानासि चेत्, [[ममातिं च|ममार्तिं च]] न जानासि किम् ? । [[द्रष्टु नागच्छसि|द्रष्टुं नागच्छसि]] — प्रयोजनार्थी [[सन्नाह्वयामि|सन्न् आह्वयामि]] किम् । [[नील सूर्योदयवत्|नील-सूर्योदय-वत्]] — [[नीलरूपवानादित्यो|नील-रूपवान् आदित्यो]] यत्रोदेति । [[नीलमहामाणिक्यनूतन समीचीनपर्वत|नील-महामाणिक्य-नूतन-समीचीन-पर्वत]] इव — [[तस्यादित्यस्योदयस्योदयगिरिरेतादृशः|तस्य आदित्यस्य उदयस्य उदय-गिरिर् एतादृशः]] । [[नीलमहार्घ्यरत्नपर्वत|नील-महार्घ्य-रत्न-पर्वत]] इव । [[नूतनसमीचीन- पर्वत|नूतन-समीचीन-पर्वतः]] — "नूतन-कुसुमम्" इति-वत्, अभिनवो दर्शनीयः पर्वतः । "[[नीलमहामाणिक्य-नूतनसमी-|नील-महामाणिक्य-नूतन-समीचीन-पर्वतस्योपरि]] — [[नील सूर्यस्योदयकाल इव - किरीटजुष्टोत्तमाङ्गस्वामिन्|नील-सूर्यस्य उदय-काल इव — किरीट-जुष्टोत्तमाङ्ग-स्वामिन्]]" इति सम्बन्धः । [[कांतिज्योतिः|कान्ति-ज्योतिः]]-किरीट — [[अधिकतेजस्वत्किरीट|अधिक-तेजस्वत्-किरीट]] । "नील-सूर्योदय-वत्" इति दृष्टान्त-बलेन, [[किरीटशब्देन|किरीट-शब्देन]] केश-पाश उच्यते । [[जुष्टोत्तमांग|जुष्टोत्तमाङ्ग]] — तस्य आश्रय-भूतो विग्रहो [[रत्नपर्वत|रत्न-पर्वत]] इव भवति । स्वामिन् — सर्वेश्वर ! । संसारी मुक्तः सन् [[गच्छेच्चेत्|गच्छेच् चेत्]], [[तापहरणार्थ|ताप-हरणार्थं]] तेन कर्तव्यः [[श्रीकेशादरः|श्री-केशादरः]] । "केशवः क्लेश-नाशनः"[^5_2_2] इति किल तिष्ठति ॥ २ ॥
 
@@ -103,7 +102,7 @@ Stricken with shame, fatigued do I on this good Earth languish.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरा श्रम, जिस प्रकार निवृत्त हो उस प्रकार सुन्दर केशपाश के सहित आकर दर्शन देने की कृपा करें; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -167,5 +166,105 @@ Stricken with shame, fatigued do I on this good Earth languish.
 \(i\) The eyes have become dry and worn out, looking for the Lord in all directions, hoping that He might come from any direction; the lips have become parched up, by calling Him out frequently. The Āḻvār’s stinging shame is due to the Lord not turning up, even though he had not called him for trivial personal gains but merely for the pleasure of beholding Him. This might make the worldlings look at him askance, in a derisive spirit, that it is such an unresponsive Lord, he is madly after. The expression ‘Good Earth’ could either be in the ironical sense, indicating its notriety indirectly, or might mean, as Piḷḷān would put it, that the Earth is really a good place for all but the Āḻvār, inasmuch as all others presumably enjoy the Lord, quietly as could be iṉferred from their not calling Him out, as the Āḻvār does. It seems the Āḻvār is the solitary soul, left without such enjoyment and, therefore, crying out, as he has been doing.
 
 \(ii\) The Sun, rising over the emerald mount, appears to be dark and the Lord’s person is like an emerald mountain and hence, the imagery.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “You should mercifully appear with your beautiful hair, to remove my faitgue”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karu – dark  
+nAyiRu – sun  
+udhikkum – has appeared and started  
+mA – great  
+karu mANikkam – being a blue gem  
+nAL – fresh  
+nal – attractive  
+malai pOl – like a mountain  
+sudar – having rays (which spread)  
+sOdhi – having radiance  
+mudi – with hair  
+sEr – being together  
+senni – having head  
+ammAnE – oh swAmi!  
+kANa – “(your beauty) to be seen by me  
+vArAy – you should come”  
+enRu enRu – looking out and calling in this manner repeatedly  
+kaNNum – eyes (which are looking out)  
+vAyum – the mouth (which calls out)  
+thuvarndhu – drying up  
+nANi – feeling ashamed (thinking how will his desire be fulfilled)  
+nal – having their wish fulfilled  
+nAdu – in the place  
+adiyEn – me who has SEshathvam (servitude) as the identity  
+alamandhAl – if I become anguished (in this manner)  
+oru nAL – one day  
+irangi – showing your mercy  
+nI – you (who is so beautiful to be even separated for a moment)  
+kANa – to give me the benefit of seeing you  
+vArAy – not coming.  
+andhO – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swAmi who is having divine head along with radiant hair having rays like a great blue-gem like fresh, attractive mountain having a dark sun appearing and starting from it! After looking out and calling out repeatedly saying “you should come to be seen by me”, my eyes and mouth dried up, and feeling ashamed in this place where everyone is having his/her wish fulfilled, even if I who have SEshathvam as my identity, become anguished,  you are not coming one day and showing your mercy to give me the benefit of seeing you. Alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANa vArAy enRu enRu* – AzhwAr is not of the nature to remain peaceful if emperumAn does not appear after calling out once saying “*kANa vArAy*“; he will repeatedly say “*kANa vArAy, kANa vArAy*“.
+- *kANNum vAyum thuvarndhu* – Since AzhwAr does not know as to from where emperumAn will come, he looks at every direction and gets his eyes to dry up. He has even crossed the stage as said in thiruvAimozhi 7.2.1 “*kaNNa nIr kaigaLAl iRaikkum*” (removing the tears with her hands). His mouth too dried up by calling out repeatedly.
+- *adiyEn nANi* – I who have the relationship with emperumAn to feel ashamed for emperumAn’s defects considering them to be our own, felt ashamed. Feeling ashamed thinking as to what the townspeople will say about him \[for not coming\]; alternate explanation – instead of calling out to seek other benefits, AzhwAr called out to see emperumAn, which is the proper attitude; for such state of AzhwAr, emperumAn’s act was good \[i.e. viparItha lakshaNA (sarcasm) – he acted improperly by not showing himself\] – AzhwAr thought about that and felt ashamed.
+- *nal nAdu* – Three meanings.
+  - viparItha lakshaNA (sarcasm) – the abode which is filled with endless sorrow.
+  - the abode where one lives joyfully due to worldly enjoyment
+  - piLLAn explains “this is the abode where one can attain emperumAn and enjoy; if not why would they \[AzhwArs and other devotees\] called for him.
+- *alamandhAl* – If I become anguished.
+- *irangi* – Even if you don’t have interest, should you not show your mercy seeing other’s suffering? Don’t you even have the compassion which the rishis \[like vAlmeeki\] had?
+- *oru nAL* – Am I asking you to come for many days?
+- *nI* – You who are having distinguished nature to be constantly seen.
+- *andhO* – You neither understand your greatness nor my suffering!
+- *kANa vArAy* – Am I calling you seeking other benefits?
+- *karu nAyiRu udhikkum* – rising of the dark sun.
+- *karu mANikka nAL nal malai pOl* – The mountain from where such sun rises from. Like a mountain made of bluish expensive gem.
+- *nAL nal malai* – Like a “nAtpU” (fresh flower), fresh, attractive mountain. Should be recited as “*karu mANikkam – nan malai mEl – karu nAyiRu udhikkum – pozhudhu – pOl – mudi sEr senni ammAn*“. nAL – pozhudhu (time).
+- *sudar sOdhi mudi* – Very radiant hair. In line with the simile “*karu nAyiRu udhikkum*“, mudi here means hair \[generally, mudi means crown\].
+- *sEr senni* – The divine form on which the hair rests, appears like a mountain of gem.
+- *ammAnE* – Oh sarvESvara! When a samsAri \[bound soul\] becomes a mukthAthmA \[liberated soul\], to remove his sorrow, emperumAn manifests his divine hair to him \[mukthAthmA\]. It is said “*kESava: klESa nASana:*” (kESava is the one who destroys the sorrows).
+</details>
 </details>
 </details>

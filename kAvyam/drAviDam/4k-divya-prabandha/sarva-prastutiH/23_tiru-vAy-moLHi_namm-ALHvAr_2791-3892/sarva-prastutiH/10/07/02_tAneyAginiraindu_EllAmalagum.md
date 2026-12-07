@@ -1,7 +1,6 @@
 +++
 title = "०२ तानेयागिनिरैन्दु ऎल्लामलगुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५० - ०२</summary>
 
 तानेयागिनिरैन्दु ऎल्लामलगुम् उयिरुन्तानेयाय्  
@@ -34,7 +33,7 @@ He swallowed all my life and went away.
 हिन्दॆ गीतॆयल्लि “ज्ञानी तुआत्मा’ ज्ञानी भक्तने ननगॆआत्मा. ऎन्दु हेळिदन्तॆ, तनगॆ आत्मा वागि, नन्नन्नु तन्नआत्मावागि ऎणिसि, पूर्णवागि अनुभविसिबिट्टनु. इदन्नु ताने माडिदुदागियू अदरिन्द ताने परिपूर्णनादवनन्तॆयू भाविसिद्दानॆ. ऎल्ला लोकगळिगू, ऒडॆयनागिद्दु, अम गळल्लिरुव ऎल्लाप्राणिगळल्लू आत्मावागिद्दु, अमगळन्नु नियन्त्रिसुव, आळुवसर्वेश्वरनागिरुम दू, अवन लीलॆये. नानु ऎम्ब वस्तुवू ताने आगि, नन्नन्नु परिपूर्णनागि अनुभविसियू, तृप्ति हॊन्दलिल्ल. लीलाविभूतियाद ई संसारक्कू, नित्यविभूतियाद वैकुण्ठक्कू स्टामियाद ताने नन्नॊळगू आत्मावागिद्दु, नन्न मातुगळन्नु ऒळगॊण्ड ई तिरुवाय्मॊऴियन्नु नन्निन्द हेळिसि द. इदु सालदॆम्बन्तॆ, अवनिगॆ नन्नमेलिरुव प्रीतियन्तॆ, ननगू अवनमेलॆ प्रीति उण्टागु वन्तॆ, ननगॆ, जेनन्नू, हालन्नू, कब्बिनरसवन्नू अमृतवन्नूकॊट्टु नन्नन्नु तनगॆ भोग्यवागु वन्तॆ, सिहियागिसिबिट्ट. इष्टॆल्ला आदमॆलॆये तिरुमालिरुंशोलैयल्लिरुमदु सफलवादन्तॆ ऎन्दु ऎणिसिद्दानॆ.” ऎन्दु आऴ्वाररु स्वामियु तन्नॊळगिरुमदन्नु अनुभविसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वा सर्वं स्वयं तन् निखिलम् अपि [[जगद्वयाप्य|जगद् व्याप्य]] जीवश् च भूत्वा
 भूत्वाऽहं-शब्द-वाच्यः स्वयम् अथ च [[नवन्|नुवन्]] स्वं स्वयं वै ततो मे ।
@@ -175,5 +174,140 @@ E
 \(iii\) The Lord is not merely the object of laudation but the very author of laudation, singing, as He does His own glory through the medium of the Āḻvār. If, in the endsong of each decad, it is said that it is Caṭakōpaṉ’s (Āḻvār’s) utterance, well, it is the Lord, Who made him say so.
 
 \(iv\) The Lord is exceedingly delicious to the Āḻvār, but instead of his drinking deep of that insatiable nectar, the Lord forestalled him and drank him up, leaving no trace of him behind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr becomes pleased and enjoys the opulence emperumAn acquired after uniting with him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+muRRum – in all ways  
+uyir uNdu – enjoying the self
+
+(by that)  
+thAnE Agi – being the primary one  
+niRaindhu – being complete  
+ellA ulagum – all worlds  
+uyirum – the creatures which are present in those worlds  
+thAnE Ay – to be himself (being the controller, by being the antharAthmA (indwelling super soul), and not just that common principle)  
+yAn enbAn – being I, the entity which is explained by the presence of consciousness  
+thAnE Agi – to be himself (due to that inseparable nature)  
+thannai – on him, who is praised  
+thAnE thudhiththu – being the one who praises and praising him
+
+(the joy which was acquired by him)  
+enakku – due to revealing to me  
+thEnE pAlE kannalE amudhE – being honey, milk, sugar and nectar and all the taste in these objects  
+thirumAlirunjOlai – mercifully residing in thirumAlirunjOlai  
+kOnE Agi – being the lord, himself  
+ninRozhindhAn – remained here without leaving
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+He is enjoying my self fully in all ways; he is primary and complete; he is all the worlds and the creatures in the worlds \[everything is his body\]; he is I, the entity which is explained by the presence of consciousness; he is the one who praises and one who is praised; due to revealing all these to me, being honey, milk, sugar and nectar and all the taste in these objects, he is the lord who is mercifully residing in thirumAlirunjOlai, remaining there without leaving. Implies that he remained both the enjoyer and enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAnE Agi niRaindhu* – He entered saying that both of us will share the joy but ended up acquiring all the joy.
+- *ellAm …* – He remained as the worlds and all the creatures such as humans et al in those worlds. He became sarvESvaran. When asked “Did he become sarvESvaran now only?” Yes – only when he remains a rakshaka (saviour) his true nature is retained. Without protecting those who need to be protected, one cannot be niyanthA (controller). Before acquiring AzhwAr, his ISvarathva (lordship) was like bright light for a person with a troubled eye. While AthmA is eternal, when bhagavath gyAnam (knowledge about bhagavAn) is not dawned in him, he is said as in thaithtirIya upanishath “*asannEva bhavathi*” (he is as good as non-existing) and after getting such gyAnam, he is said as in thaiththirIya upanishath “*santhamEnam thathOvidhu:*” (he is known to be existing). bhagavAn is also similar to that. Expecting a recipient is common to both \[jIvAthmA and paramAthmA\]. As said in nAnmugan thiruvandhAdhi 7 “*nAnunnai anRi ilEn kANdAy nAraNanE* *nI ennai anRi ilai*” (Oh nArAyaNa! I cannot exist without you and you cannot exist without me) – AthmA exists being a servitor and bhagavAn exists being a lord.
+- *thAnE yAn enbAn Agi* – emperumAn became the entity which is known as “I”. Beyond explaining emperumAn to be the antharyAmi of everyone/everything, AzhwAr is also explaining about emperumAn being the antharyAmi of AzhwAr himself.
+- *yAn enbAn – thAnE Agi* – I, who am existing for namesake, came to be known as emperumAn himself. AzhwAr tried to touch himself and feel him, but he is not seeing him. AzhwAr is seeing emperumAn holding him on the head and hence sees him only; emperumAn is assuming subservience and is placing importance to AzhwAr causing pride in AzhwAr and hence sees AzhwAr only. \[With the help of SarIra-SarIri bhAvam (soul-body relationship between bhagavAn and all other entities), the essence is explained\] In the viSishta vasthu (bhagavAn with attributes), due to viSEshya prAdhAnyam (importance for bhagavAn), AzhwAr is not seeing himself who is viSEshaNam (attribute/form). Both in effectual state and causal state, while brahmam is qualified \[with subtle and form entities\], that brahmam itself is called as upAdhAnam (material cause). And due to the question of his having vikAram (transformation) etc, such vikAram etc are associated with the attributes to ensure that he is free from all defects \[arising out of such aspects\]. Still, brahmam can be said as only one; this is because, the natural relationship \[between bhagavAn and all other entities\] is without any shortcomings. This is unlike pot, cloth etc which can exist separately; here, it is explained based on prakAra-prakAri bhAvam (relationship between attribute-form\[ which are inseparable – apruthak sidhdhi\]); just as jAthi (species) and guNam (quality) are fully existing on the particular entity \[and cannot exist on their own\].
+
+Since, bhagavAn is like this,
+
+- *thannaith thAnE thudhiththu* – As said in jithanthE slOkam 1.7 “*vachasAm vAchyamuththamam*” (being the main meaning for words), just as the meaning of the word “aham” (I) goes all the way up to bhagavAn, the word aham also goes all the way up to bhagavAn. Though the pAsurams originate from AzhwAr, it can be said that emperumAn is the origin for the same \[based on this principle explained here\]. Only if I am the one who is praised, can I be the one who praises? \[emperumAn is both the one who praises and the one who is praised\].
+- *enakku …* – Beyond the common state as said in “*sarvarasa:*” (essence of all tastes), oh one who is perfectly enjoyable for me! As said in thiruvAimozhi 7.1.7 “*kodiyEn paruginnamudhE*” (oh my master who manifested such magnanimous act and is eternally enjoyable to drink for me who is having the anguish unlike them who were satisfied with getting the nectar!) When AzhwAr said “*thannaith thAnE thudhiththu*“, he did not see himself there; now, he is seeing his presence and feeling that emperumAn’s sweetness. AzhwAr becomes pleased seeing that emperumAn is pleased on hearing the pAsurams.
+- *thirumAlirnjOlaik kOnE* – The presence of emperumAn in thirumalai is the same as the tasteful objects highlighted previously. It is said in periya thirumozhi 7.3.6 “*thirumAirunjOlaiyangattiyaik karumbInRa insARRai*” (the sugar block of thirumAlirunjOlai and the juice of sugarcane).
+- *thirumAlirunjOlaik kOnE Agi* – The greatness of having thirumalai as his abode appears to be much bigger than the greatness of having ubhaya vibhUthi (spiritual and material realm).
+- *kOnE Agi* – His rakshakathvam (saviourship) became complete, only after acquiring AzhwAr. If this is not the case, there will be no difference between the presence in SrIvaikuNtam and in thirumalai \[presence in thirumalai is greater as explained previously, due to acquiring AzhwAr, by being here\].
+- *ninRu ozhindhAn* – Only after arriving and standing here, he gave up his restlessness. He became kruthakruthya (one who has accomplished his duties).
+- *ennai muRRum uyir uNdE* – Fully consuming my self. AzhwAr is in such a state that emperumAn who is vibhu (great) acquired glories by consuming AthmA who is aNu (miniscule).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr becomes pleased and enjoys the opulence emperumAn acquired after uniting with him.
+
+*thAnEyAgi niRaindhu ellA ulagum uyirum thAnEyAy*  
+*thAnE yAn enbAn Agith thannaith thAnE thudhiththu enakkuth  
+thEnE pAlE kannalE amudhE thirumAlirunjOlaik  
+kOnEyAgi ninRozhindhAn ennai muRRum uyir uNdE*
+
+He is enjoying my self fully in all ways; he is primary and complete; he is all the worlds and the creatures in the worlds \[everything is his body\]; he is I, the entity which is explained by the presence of consciousness; he is the one who praises and one who is praised; due to revealing all these to me, being honey, milk, sugar and nectar and all the taste in these objects, he is the lord who is mercifully residing in thirumAlirunjOlai, remaining there without leaving. Implies that he remained both the enjoyer and the enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। ऎऩ्ऩुडऩ् कूडिय आऩन्दत्ताले ऎऩक्कु मिगवुम् इऩियवऩागक् कॊण्डु सॆय्य वेण्डियदैच् चॆय्दवऩाग इरुन्दाऩ् ऎऩ्गिऱार्।
+
+*ताऩेयागि निऱैन्दु ऎल्ला उलगुम् उयिरुम् ताऩेयाय्*  
+*ताऩे याऩ् ऎऩ्बाऩ् आगित् तऩ्ऩैत् ताऩे तुदित्तु ऎऩक्कुत्*  
+*तेऩे पाले कऩ्ऩले अमुदे तिरुमालिरुञ्जोलैक्*  
+*कोऩेयागि निऩ्ऱॊऴिन्दाऩ् ऎऩ्ऩै मुऱ्ऱुम् उयिर् उण्डे*
+
+ऎऩ्ऩै ऎल्ला विदत्तिलुम् अऩुबवित्तु, ताऩे प्रदाऩऩागि, परिबूर्णऩाय् ऎल्ला लोगङ्गळुम् आङ्गाङ्गे इरुक्कुम् ऎल्ला प्राणिगळुम् ताऩेयाम्बडि अन्दर्यामियाय् इरुन्दु, नाऩ् ऎऩ्ऱ वार्त्तैयाल् कुऱिक्कप्पडुम् वस्तुवुम् ताऩेयागि, तऩ्ऩैप् पऱ्ऱित् ताऩे तुदिप्पवऩुमाय् इरुन्दु तुदित्तु, अदऩाल् एऱ्पट्ट आऩन्दत्तै ऎऩक्कुक् काट्टुगैयाले, तेऩुम् पालुम् सर्क्करैयुम् अमुदुमाय् अवऱ्ऱिल् इरुक्कुम् ऎल्लाविद इऩिमैयुम् तिरुमालिरुञ्जोलैयिल् ऎऴुन्दरुळियिरुक्कुम् तलैवऩाऩ ताऩेयागि निऩ्ऱुविट्टाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+आळ्वाररु, तम्म मत्तु ऎंपॆरुमानर समागमवाद मेलॆ ऎंपॆरुमानरिगॆ दॊरकिद संतोष मत्तु ऐश्वर्‍यगळन्नु तिळिदुकॊंडु आनंदिसुत्तारॆ.  
+  
+**तानेयागि निऱैन्दु ऎल्लावुलगुम् उयिरुम् तानेयाय्,  
+ताने यानॆन्बानागि त्तन्नै त्ताने तुदित्तु, ऎनक्कु  
+त्तेने पाले कन्नले अमुदे तिरुमालिरुञ्जोलै,  
+कोनेयागि निन्‍ऱॊऴिन्दान् ऎन्नै मुऱ्ऱुम् उयिर् उण्डे ॥**  
+  
+ऎंपॆरुमानरु नन्नन्नु ऎल्ला रीतियल्लू आनंदिसुत्तारॆ. अवने मूलभूत मत्तु परिपूर्ण. अवने ऎल्ला समस्त लोकगळू मत्तु ऎल्ला समस्त जीविगळु अवने \[अवन देहवे ऎल्लवू\]. अवने नानू, ज्ञानद प्रतीकवाद वस्तुवॆंदु करॆयल्पडुत्तेनॆ. अवने हॊगळिकॆगॆ पात्रवागुववनु मत्तु हॊगळुववनु अवने. इदन्नॆल्ला ननगॆ तिळियल्पडुवंतॆ माडिद्दरिंद, जेनु, हालु, सक्करॆ, अमृत – इवॆल्लवुगळ माधुर्‍यवू अवने. अवने तिरुमालिरुंचोलैनल्लि करुणॆयिंद नॆलॆसिरुव स्वामियू मत्तु अल्लिंद होगदे नॆलॆसिरुववनु .  
+इदर अर्थ : अवने आनंदपडुववनु मत्तु आनंदिसल्पडुववनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  तनतो कलिसिन तरुवात भगवानुडिकि कलिगिन भाग्यान्नि गुरिंचि तलचुकॊनि आळ्वारु आनंदपडुतुन्नारु.
+
+तानेयागि निऱैंदु ऎल्ला उलगुं उयिरुं तानेयाय्‌  
+ताने यान्‌ ऎन्नान्‌ आगि तन्नै त्ताने तुदित्तु ऎनक्कु  
+त्तेने पाले कन्नले अमुदे तिरुमालिरुंजोलै  
+क्कोने यागि निन्ऱॊळिंदान्‌ ऎन्नै मुऱ्ऱुं उयिरुंडे*  *
+
+अतडु अन्नि विधालुगा नन्नु संपूर्णमुगा आनंदिस्तुन्नाडु; अतडे आदि मरियु अतडे अंतमु; अतडे समस्थ लोकालु मरियु अतडे आ लोकाललोनि जीवुलु कूडा \[प्रतिदी अतनि शरीरमुलोनि भागमु\]; अतडु ‘नेनु’ अन्न ज्ञानमु यॊक्क उनिकि तॆलियजेसे आदि तत्वमु; अतडु स्तुतिंचेवाडु, स्तुतिंचबडेवाडु; तेनॆ, पालु, तीपि, मधुवु मरियु अनेक वस्तुवुललो ‘रुचि’ गा उंडि, इवान्नी नाकु वॆल्लडि चेस्तू, ऎक्कडिकी वॆळ्ळकुंडा अतडु तिरुमालिरुंजोलैलो दयतो निवासुडै उन्नाडु. अंटे अतडु आनंदिंचेवाडु मरियु आनंदिंपजेसेवाडु अनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

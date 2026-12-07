@@ -1,7 +1,6 @@
 +++
 title = "११ माले मायप्पॆरुमाने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४५ - ११</summary>
 
 माले। मायप् पॆरुमाऩे।  
@@ -38,7 +37,7 @@ they will not have any trouble in their lives:
 सर्वाधिकने, कण्डू काणदन्तिरुव स्वामिये, महदाश्चर्यस्वभावदवने, ऎन्दु बगॆबगॆयागि हेळुत्ता, भ्रमॆयन्ने हच्चिकॊण्डु, भगवत्कृपॆयिन्द स्थिरचित्तनागिरुव तिरुक्कूरुहूरिन शठगोपनु, हालिनन्तॆ परिशुद्धस्वभावदवराद तमिळरु, सङ्गीतगाररु, भक्तरु हाडिहॊगळुव ऒन्दु साविरदल्लि ऒन्दु भागवे आगिरुव ई हत्तन्नू बल्लवरिगॆ दुःखवॆम्बुदे इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 "अत्याश्चर्य-गुणातिचित्र-चरित स्वामिन् ! महन्न्" इत्य् अती-  
 वाशां **प्राप्य** कृपा-वशाद् भगवतस् तद्-भाक्-शठ-द्वेषिणः ।  
@@ -48,16 +47,10 @@ they will not have any trouble in their lives:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वोत्कृ७सि मार्यॆ ! परमपुरुष ! हे माधवेतेव मुग्ध  
-सशस्य प्रसादादरहित हृदयशठारिर्महात्मा । साहस्रं चाह शस्यं द्रविडबुधवरॊर्गानलोलै भक्त  
-दं रत्न रूपं दशकमपि ऎर्द नीतदुःखस्सुखी स्यात् ॥ ता॥ सर्वोत्कृष्टने ! आश्चरभूतने! अपरिमितगुणचेष्टित विशि ष्टने! ऎन्दु मॊरॆयिडुत्त, अत्यन्न मोहाविष्टरागिद्दु अनन्यर भग वन कृपॆयिन्द अवनॊडनॆ सण्ण मवम्पडॆद नमावार अत्यन भोग्यवाद सर्वश्चान्यवाद सहस्रगाधात्मक प्रबन्धदॊळगॆ रत्नदन्तॆ प्रकाशिसुव ई दशकवन्नु अभ्यासमाडुववरिगॆ दुःख लेशवू इरुवु दिल्ल अवरॆल्लरू निरतिशयसुखवन्नु पडॆयुवरु-ऎन्दु भाववु.  
-( द्र-उ-सं )  
-स्वालिङ्गनादिचपले पुरुषोत्तमेपि स्वायोग्यतामभिदध द्विमुख लारिः । विक्रमादिचरितं प्रतिबोध्य तेन नीतशील वशतामथ पट्ट मेजभूत्  
-( द्र- उ-ता- र )  
-क्षुद्राह्वानाभिमुख्या जमहिमतिरस्कारकार्चाप्रियत्यात् सत्वता ०४ दाना विधायनतस्साङ्घिसक्कॆ करस्यात्। गोपाद्याइशेषेक्षणविषयतॆया भक्तवस्तु प्रसक्त शिष्यनाशव्यपोहात्तदहितशमनात्साह नाथं सशीलम् ॥  
-पञ्चम दशक.  
-(पञ्चमदशकद सारांश)  
-ई ऐदनॆय दशकदल्लि-भगवनु नायिकास्वरूपवन्नु हॊन्दि विशेष सन्नप्तरागिरुव शठारियन्नु आलिङ्गनादिगळिन्द सषपडिसलु द्युक्तनादाग, नानु अयोगैयॆन्दु हिञ्जरिदु नैमुख्यदिन्द दूर होगुत्तिरुव ई नायकियन्नु तन्न त्रिविक्रमावतारादि दिव्य चेष्टित गळन्नु बोधिसि तन्न सौशील्यदिन्द तनगॆ वशमाडिकॊण्डनॆन्दु हेळल्पट्टिदॆ.
+[[सर्वोत्कृ७सि मार्यॆ !|सर्वोत्कृष्टो ऽसि मायिन् !]] परम-पुरुष ! हे माधवेत्य् एव मुग्ध-  
+[[सशस्य प्रसादादरहित हृदयशठारिर्महात्मा|स्तस्येशस्य प्रसादाद् अवहित-हृदयस् श्री-शठारिर् महात्मा]] ।  
+साहस्रं चाह शस्यं द्रविड-बुध-वरैर् गान-लोलैश् च भक्तैस्  
+[[दं रत्न रूपं दशकमपि ऎर्द नीतदुःखस्सुखी स्यात्|तत्रेदं रत्न-रूपं दशकम् अपि विदन् वीत-दुःखस् सुखी स्यात्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -214,7 +207,7 @@ Shall for ever be free from affliction.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:11. This decade makes devotee to unite with the Lord Śrīman Nārāyaṇa**
 
@@ -331,10 +324,12 @@ The Saint Maṇavāḷamāmuni, by realizing the indepth meaning of this decade 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मालॆ-परात्परनाद स्वामिये, मायप्पॆरुमाने-आश्चय्य भूतनाद भगवन्नने मामायने. अपरिचित्ववाद गुणचेष्टित्तादि गळुळ्ळवने, ऎल्ल ऎन्नु केळि, माले एणि-(सर्रॆश्वरनन्नु नावु हेगॆ हॊन्दुवॆवु ऎन्दु भ्रमिसि (अनस्तर) माल् अरुळाल्-सर्वेश्वरन कृपॆयिन्द, मन्नु- अवनॊडनॆ सेरिद कुरुकूर् शडकोर्प-कुरुका 
-62 
-प्रथम शतक, 
-पुरीश्वरराद नमा ार पाल् एय्-हालिनन्तॆ भोग्यवाद, तमि ‌-द्रविडभाषापणितरू, इश्चिकार‌-गानरसिकरू, पर् (अर्थ ज्ञानवुळ्ळ अनुष्ठानपरराद) भक्तरू, परवु - आदरिसुवन्तह (स्तोत्र माडुवन्तह), आयिर्रपालॆ - सहस्र पद्यात्मक प्रबन्मदॊ ळगॆ, पट्ट (मुत्तिनन्तॆ सिक्किद; अस्वर्भूतवाद, इपत्तु- ई दशकवन्नु, वल्लार् कुभावयुक्तरागि अभ्यासमाडि पठनमाडुववरिगॆ, परिवदु-(भगवन्नन विश्लेषदिन्द उण्टागुव दुःखवु, इ-इल्ल.
+(११) मालेमाप्पॆरुमाने मामायने यॆन्नन्नु  
+माले यति मालरुळाल्कवन्नु कुरुक‌ चौडकोर्प,  
+पालेय तमिरिश्कार सुत्त‌ परवुमायिर्र,  
+पाले पट्ट विपत्तुर्ल्लाक्कि परिवदे ॥
+
+**ता॥** सर्वोत्कृष्टने ! [[आश्चरभूतने|आश्चर्य-भूतने]] ! अपरिमित-गुण-चेष्टित-विशिष्टने ! ऎन्दु मॊरॆयिडुत्त, [[अत्यन्न|अत्यन्त]] मोहाविष्टरागिद्दु [[अनन्यर|अनन्तर]] भगवन कृपॆयिन्द अवनॊडनॆ [[सण्ण मवम्पडॆद नमावार|सङ्गमवं पडॆद नम्माळ्वार]] [[अत्यन|अत्यन्त]] भोग्यवाद [[सर्वश्चान्यवाद|सर्व-श्लाघ्यवाद]] सहस्र-गाथात्मक-प्रबन्धदॊळगॆ रत्नदन्तॆ प्रकाशिसुव ई दशकवन्नु अभ्यासमाडुववरिगॆ दुःख-लेशवू इरुवुदिल्ल; अवरॆल्लरू निरतिशय-सुखवन्नु पडॆयुवरु—ऎन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -342,5 +337,113 @@ The Saint Maṇavāḷamāmuni, by realizing the indepth meaning of this decade 
 \(i\) The accent here is on the redemptive grace of the Lord, Who, by His condescending love, reclaimed the Āḻvār, thwarting his attempt to run away from Him in a frightfully unsettled state of mind.
 
 \(ii\) These songs are of matchless grandeur and inestimable value for those who want to revel in singing sweet songs of a high order. And again, for those who want to delve into their meanings and eke out their time usefully, these songs afford unlimited scope.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr identifies the result for the ones who learned this decad.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says that the result of this decad is that for those who are engaged in this padhigam, there is no sorrow in contemplating their own lowly nature.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the end – AzhwAr says that for those who learned this decad, there is no sorrow of saying “I am unqualified” and leaving emperumAn.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end – AzhwAr says that for those who can recite and meditate on this decad, they need not go through the suffering of not having emperumAn, considering oneself unqualified and leaving him like AzhwAr had to go through.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAlE – Oh the one who has natural greatness due to being superior to everyone!  
+mAyap perumAnE! – Oh the one who has unlimited amazing qualities (which are capable of placing an eternally materialistic person amidst the eternally liberated souls)!  
+mA mAyanE! – Oh the one who has unlimited wealth, forms and activities!  
+enRu enRu – thus meditating (the greatness of being the master, being the means and being the goal)  
+mAlE ERi – being bewildered (that we will leave meditating upon one’s own lowly nature)  
+mAl – of the sarvEsvaran who has unsurpassed motherly affection  
+aruLAl – out of infinite mercy  
+mannu – approaching after being convinced  
+kurukUrch chatakOpan – nammAzhwAr‘s  
+pAlEy – sweet like milk  
+thamizhar – ones who are learned in thamizh prose  
+isaikArar – ones who are learned in music and can sing  
+paththar – ones who are devotees who understand and relish the meanings  
+paravum – celebrating  
+Ayiraththin pAlE – in these 1000 pAsurams of thiruvAimozhi  
+patta – in (like “kadalilE muththup pattadhu” \[pearls are in the ocean\])  
+ivai paththum – this decad which explains emperumAn‘s auspicious qualities  
+vallArkku – those can recite it with the appropriate mood  
+parivathu – sorrow (out of separation due to considering oneself as lowly and shying away from perumAL)  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr, being bewildered (out of his own humility), calls out to emperumAn – Oh the one who has natural greatness due to being superior to everyone! Oh the one who has unlimited amazing qualities! Oh the one who has unlimited wealth, forms and activities! – and meditates upon his auspicious qualities. After being bewildered and desiring to leave emperumAn, he was convinced by the infinite mercy of emperumAn (to be together) in this decad which is part of AzhwAr‘s thiruvAimozhi (1000 pAsurams) which are celebrated by those who are well-versed in thamizh, those who are well-versed in music and can sing this and those devotees who understand the meaning. For such persons who can recite this decad with the proper attitude/mood, they do not need to go through the sufferings in separation like AzhwAr had to go through.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAlE* – natural omnipresence (greatness).
+- *mAyap perumAnE* – greatness due to auspicious qualities.
+- *mAmAyanE* – greatness due to his divine activities.
+- *enRu enRu mAlEyERi* – Becoming bewildered, saying “I am unqualified” and leaving him after contemplating on such greatness of emperumAn.
+- *mAl aruLAl mannu kurukUrch chatakOpan* – Just like someonewho is trying to hang himself is saved by cutting off the rope, AzhwAr who tried to leave emperumAn, was saved by emperumAn‘s unlimited mercy. Just like princely persons cannot eat every handful of food without ghee, AzhwAr cannot proceed at every stage without emperumAn’s mercy.
+- *pAlEy thamizhar* – Ones who are well-versed in thamizh that is like sweet milk.
+- isaikArar – Ones who can add music to poems – like srI madhurakavigaL and nAthamunigaL \[who were experts in music\].
+- *paththar* – those bhakthas (devotees) who are similar to AzhwAr himself who is always engaged in enjoying bhagavA’s auspicious qualities. Those who are like “*kAlAzhum nenjazhiym kaNsuzhalum*” (legs are becoming weak, heart is melting, eyes are feeling heavy – periya thiruvanthAdhi 34) – bodily changes due to great devotion.
+- *pAlEy thamizhar isaikArar paththar* – kUraththAzhwAn once explained that periya nambi is “*pAlEy thamizhar*“, AzhwAr thiruvarangap perumAL araiyar is “*isaikArar*” and piLLai uRangA villi dhAsar is “*paththar*“; ALavandhAr explained that mudhalAzhwArgaL (poigai AzhwAr, bhUthaththAzhwAr, pEyAzhwAr) are “*pAlEy thamizhar*“, thiruppANAzhwAr is “*isaikArar*” and periyAzhwAr is “*paththar*“. These three terms are explained as “*pAlEy thamizhar*” (those who know the pAsurams), “*isaikArar*” (those who know the tunes for the pAsurams) and “*paththar*” (those who are engrossed in enjoying bhagavAn’s auspicious qualities in those pAsurams).
+- *paravum* – The whole world appreciates these pAsurams after emperumAn removed the thought of leaving from AzhwAr.
+- *Ayiraththin pAlE patta* – Just like a pearl is present in beautiful ocean, this decad is present in the beautiful thiruvAimozhi prabandham.
+- *illai parivadhu* – no sorrow. AzhwAr, after sending messenger in “*anjiRaiya mada nArAy*“and emperumAn arrives, said “I am unqualified” and suffered in separation – such sorrows will not affect those who recite these pAsurams.
+
+Final summary from nampiLLai:
+
+- In the first pAsuram, AzhwAr said “I am unqualified” and left emperumAn.
+- In the second pAsuram, AzhwAr said that he is not qualified to leave emperumAn.
+- In the third pAsuram, emperumAn showed his simplicity and AzhwAr became mesmerised.
+- In the fourth pAsuram, AzhwAr said that the owner of the property will not let the property from slipping.
+- In the fifth pAsuram, AzhwAr prays emperumAn to ensure that AzhwAr is surrendered at his lotus feet.
+- In the sixth pAsuram, on seeing emperumAn delaying a little bit, AzhwAr says he is finished.
+- In the seventh pAsuram, emperumAn rushes to AzhwAr and AzhwAr again says that he is unqualified.
+- In the eighth pAsuram, emperumAn says that being together with AzhwAr is like eating butter in gOkulam.
+- In the ninth pAsuram, AzhwAr says that his association with emperumAn will be poisonous for emperumAn and emperumAn says he would sustain with that poison.
+- In the tenth pAsuram, AzhwAr says that emperumAn convinced him (to remain with him) and started decorating paramapadham to welcome him.
+- Finally, AzhwAr explains the result for those who learned this decade.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 5th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

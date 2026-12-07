@@ -1,7 +1,6 @@
 +++
 title = "०८ तॆय्वङ्गाळ् ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७३ - ०८</summary>
 
 तॆय्वङ्गाळ्। ऎऩ्सॆय्गेऩ्?ओरिरवेऴ् ऊऴियाय्,  
@@ -14,7 +13,7 @@ title = "०८ तॆय्वङ्गाळ् ऎन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 देवाः ! किं कुर्याम् एका रात्रिः सप्त-कल्प-भूता, यथार्थतयाऽऽगत्य स्थित्वा मम प्राणं बाधते । हस्त-स्थित-चक्रो मत्-कृष्णो ऽपि नायाति चेत्, [[शरीरस्पशिशीतलदक्षिणानिलः|शरीरस्पर्शी-शीतल-दक्षिणानिलः]] [[क्रू राग्नेः|क्रूराग्नेः]] स्वयं बाधते ॥ ८ ॥
 </details>
@@ -32,7 +31,7 @@ The cool breeze blows burning like the hot sun:”
 दैवगळे नानेनु माडलि? ऒन्दु रात्रिये एळु युगगळागि, निजवागियू बन्दु निन्तु नन्न प्राणवन्नु कृशगॊळिसुत्तिदॆ. कैयल्लि सिद्धवागि चक्रायुधवन्नु हिडिद नन्न आकर्षकनु \(कृष्णनु\) बारनल्ल\! चुच्चुवन्तॆ बरुव तण्ननॆय तङ्गाळियु \(तॆङ्कणगाळियु\) बेयुव शाखदिन्दले सुडुत्तिदॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवाः ! किं करवाणि रात्रिर् इयम् एका सप्त-कल्पाधिका
 स्थित्वा सत्यतया समेत्य पुरतः प्राणान् वितक्ष्णोति [[मम्|??]] ।
@@ -94,13 +93,13 @@ The Nāyakī is already emaciated due to separation from her Lord; the dark nigh
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 एका रात्रिर् अनेक-युग-रूपा ऽतीव बाधते, अस्मत्-स्वाम्य् अपि नायाति, तद् उपरि दक्षिणानिलो ऽपि बाधत इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 देवाः ! किं कुर्याम् - अन्ये ऽप्य् अनिद्राः सन्ति चेत् खलु तान् अवलोक्योच्येत । एका रात्रिः सप्त-कल्प-भूता - पूर्वम्, 'कल्परूपे'ति - रात्रि-मात्र-रूपेण बाधत इत्य् उक्तम्, अत्रानेक-कल्प-रूपेण बाधत इत्य् उच्यते । सौभरिः, भोगार्थम् अनेकरूपं स्वीचकार यथा, तथा बाधितुम् इयम् अनेक-रूपं स्वीकरोति । यथार्थतयाऽऽगत्य स्थित्वा - रावणः [[Bazal-zag:|विवर-]] स्थल[^4_8_1_2] मन्विष्यागतो यथा, तथा विरह-दशां ज्ञात्वा बाधते । ईश्वर-मर्यादा-भङ्गस्य कर्तुम् अशक्यत्वाद् आगतेत्य् एव न, किन्तु स्वस्यैवाग्रहवन्त इव यथार्थतया ऽग्रे आगत्य स्थित्वा । मम प्राणं बाधते - निर्गतं प्राणं पुनर् दत्त्वा बाधितुं तिष्ठति । 'गतं सर्वथे'ति [[वन्तुं|वक्तुं]] योग्यतया स्थितं मम प्राणं पुनस् सन्तं कृत्वा बाधते; तक्र-द्रवं दत्त्वा ऽऽश्वास्य, सन्दंश-बन्धनं[^4_8_3_2] कुर्वन्त इव । [[हृस्त|हस्त]]-स्थित-चक्रः - एतद्-व्यसन-परिहारे परिकराभावाद् एवम् तिष्ठामि किम् ? आह्वानाकरणे ऽपि छन्दाभिज्ञ आगत्य हस्ते स्थितः सुदर्शनो यस्य । अत्यन्त-विधेय-परिकर इति यावत् । भावज्ञतया कार्य-करण-समर्थ-परिकरवान् । 'भावज्ञेन' (रा॰ आ॰ १५२६) = श्री-पर्ण-शाला-निर्माणावसरे बाल-स्वामिनम्, ऋषिभिस् सह मेलनार्थ सभा-स्थानस्य निर्माणम्, अग्निशाला-निर्माणं च, स्वामी अवदत्; स्वामिन्या सह स्वस्यैकान्त-स्थितेर् अनुकूलं स्थानं निर्मातुं स्व-वाचा न वदेत्, तत्-सर्वम् अभिप्रायं ज्ञात्वा कुर्यात् । स दौत्यकृच् चक्षुषैकं वदति चेत्, अयम् अपि श्रोत्र-चक्षुः श्रुत्वा विरचेत् । कृतज्ञेन = बलाद् अस्य भावम् अन्वगमद् इत्य् एव न, किन्तु षष्टि-वर्ष-सहस्र-पर्यन्तम् अपुत्रः पश्चाद् जातस्य चक्रवर्ती, स्वामिनो ऽनुकूलं स्थलम् अन्विष्य गृहं निर्मितवान्, पूर्वं कृतं विभागं ज्ञात्वा तथैवाकरोत् । धर्मज्ञेन = इदं च 'अनुजो भूत्वा ऽप्य् एवम् अकरोद् इति गुणः स्याद् इति न किन्तु 'इदं कर्तव्यम्' इत्य् अकरोत् । 'उज्जीवन-हेतुतया ऽनुष्ठेय-धर्मो ऽयम्' (तिरुविरुत्तम् ६७)- मित्यकरोत् । त्वया पुत्रेण मृतस्य पितुर् निरय-निस्तारकस् त्वम् एव किल । 'अस्मद्-अवस्थिति-
 
@@ -115,7 +114,7 @@ The Nāyakī is already emaciated due to separation from her Lord; the dark nigh
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — एक रात्रि, अनेक कल्प तुल्य होकर सता रही है, किन्तु हमारे स्वामी नहीं पधारे; इस पर, मलय वायु भी, मुझे कष्ट दे रहा है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -171,5 +170,93 @@ The Nāyakī is already emaciated due to separation from her Lord; the dark nigh
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ देवतॆगळिरा ! नानेनु माडलि ? ऒन्दु रात्रियु एळु कल्पगळागि बॆळॆदु ऎदुरिगॆ बन्दु निन्तु नन्न प्राणवन्नु कृशमाडुत्तिदॆ. चक्रपाणियाद श्री कृष्णनु इन्नू बरुवुदे इल्ल. अय्यो ! नन्नन्नु हिंसिसुवुदक्कागि अति शीतळवाद गाळियु बन्दु सवरिनोडि अग्निगिन्त हॆच्चागि सस्तापवन्नु उण्टुमाडुत्तिदॆ (एनु माडलि ? - ऎन्दु तात्पय्य.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “A single night feels like many eons and is hurting very much; emperumAn has also not come; and moreover even the breeze is torturing me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki tells those dhEvathAs \[who were called out in previous pAsuram\] “krishNa who eliminates the enemies by taking up arms, has not come; moreover even the breeze is torturing; what can I do?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dheyvangAL – Oh dhEvathAs (celestial beings, who are awake)!
+
+(I who am not capable to act in my own protection)  
+en – what  
+seygEn – can (I) do?  
+Or – one  
+iravu – night  
+Ezhu – seven  
+UzhiyAy – feeling like kalpa (brahmA’s day, eon)  
+mey – truthfully  
+vandhu – coming in forefront  
+ninRu – standing
+
+(afflicted by suffering in separation)  
+enadhu – my  
+Avi – prANa (life, vital air)  
+melivikkum – weakens;  
+kai vandha – obedient (to act knowing the inner thoughts fully)  
+chakkaram – having divine disc  
+en kaNNanum – krishNa  
+vArAn – has not come (to eliminate this night with the help of that chakra);
+
+(knowing that he has not come)  
+thai vandha – caressing (like those who come to torture)  
+thaN – cool  
+thenRal – \[southerly\] breeze  
+vem – hot  
+sudaril – more than fire  
+adum – burning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh dhEvathAs! What can I do? One night comes to the forefront and stands, and makes me feel like seven kalpa and weakens my prANa; krishNa who has the obedient divine disc, has not come. Knowing that he has not come, the caressing cool breeze is burning more than hot fire. Also explained as burning like hot fire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dheyvangAL en seygEn* – She can only inform those who are awake, if present.
+- *Or iravu Ezh UzhiyAy* – Previously, when she said “*UzhiyAy*“, she meant “the night alone tortured her”, and here, she is saying “it is torturing in many eons”. As saubhari assumed many forms to enjoy, the night assumed many forms to torture parAnguSa nAyaki.
+- *mey vandhu ninRu* – As rAvaNa came at the right time \[to capture sIthA when she was alone\], the night came knowing well that parAnguSa nAyaki is suffering in separation. Not just it has come to obey the rules laid out by bhagavAn \[that night sets out naturally at the end of the day\], it appears as though it specifically wants to torture me and appeared in front of me.
+- *enadhu Avi melivikkum* – It brings back my life and tortures it; the life which is declared to be “dead”, is brought back and tortured; similar to the case of those who steady the already tired persons by giving them some nutrition and then beating them severely again.
+- *kai vandha chakkaraththu* – Is he without the tool which is required to eliminate this suffering? He has the divine chakra in his hand which follows his thoughts and stays in his hand even if does not invite it. That is, he has the tool which is most obedient towards him. He has the tool which acts according to his mood. SrI rAmAyaNam AraNya kANdam 15.29 is explained here. *bhAvagyEna* – When iLaiya perumAL (lakshmaNa) was building the hermitage for SrI rAma and sIthA to stay in the forest, SrI rAma told him to have an assembly hall to meet with rishis and a hall to perform fire rituals; he did not mention specifically to build a private quarters for him to spend with sIthA; but lakshmaNa built that as well, knowing SrI rAma’s heart. He says something through his eyes, he too listens to them through his eyes and completes the task. *kruthagyEna* – not just following SrI rAma’s thoughts; lakshmaNa also knows the heart of dhaSaratha chakravarthi who remained childless for 60000 years and begot SrI rAma, and built palaces which satisfy his desires. *dharmagyEna* – He did not do these tasks just as being a brother, but did them as “duty which must be done”. He performs these tasks considering them to be those duties which are the cause for uplifting himself. *thvayA puthrENa* – You (lakhsmaNa) are the one who delivers dhaSaratha from hell, after his death. dhaSaratha always worried “I will protect rAma as long as I am present; but after me, who will protect him; what shall I do?”; since you fulfil his responsibilities, you are the one who relieves him from his sorrows. *dharmAthmA* – How great of our father! He is a very righteous person; he took care of my protection while he was alive, and like those who establish water shelters for the benefit of others even after their death, he arranged you for my protection. *nasamvruththa:pithAmama* – You may have lost your father but I have not \[since you are there as my father\]. He is having the obedient tool which will complete all tasks as said in SrI rAmAyaNam yudhdha kANdam 28.25 “*rAmasya dhakshinO bAhu:*” (lakshmaNa is like the right arm of SrI rAma).
+- *kaNNan* – When krishNa set out to attack SrI bhIshma, the divine chakra appeared at once in his hand. As SrI bhIshma attacked arjuna relentlessly for long time, arjuna became weakened; when sarvESvaran saw that, he forgot his own vow \[of not taking up arms\], jumped out of the chariot and chased bhIshma with his divine chakra and bhIshma said “come and mercifully kill me”. He said in mahAbhAratham bhIshma parvam 59.98 “*Ehi Ehi pullAmbhuja pathra nEthra ..*” (Come on! come on! Oh one with blossomed lotus petal like eyes) – if I get to enjoy your beautiful eyes shining with anger, even if you discard your vow, there is no loss! *prasahya* – Mercifully severe my head ordering me to lay down my arms, as I am not fearful of you or your bravery. *lOkanAtha* – Though I won’t be defeated by your bravery, I will be defeated by your supremacy.
+- *en kaNNan* – One who gives up his own vow for the benefit of his devotees. Whatever is done for one devotee is as good as doing it for all of them. Everyone who surrenders to him is doing so thinking “he will even give up his own vow for the benefit of his devotees”. If it is said that emperumAn has some rules which never breaks, there is no guarantee for those who surrender unto him.
+- *thai vandha thaN thenRal* – The cool breeze which came in cool season \[January-February\]; thai varugai – caressing, the cool breeze which reminds the touch of her beloved lord. It is commonly used in the sentence “*thAn senRu maN magaLaith thaivandhAn*” (he went and gently caressed the bhUmi dhEvi).
+- *vem sudaril thAn adumE* – Explained as burning more than hot fire as well as burning like hot fire. The favourable aspect \[cool breeze\] appears different during separation, like the difference between ordinary fire and hellish fire.
+</details>
 </details>
 </details>

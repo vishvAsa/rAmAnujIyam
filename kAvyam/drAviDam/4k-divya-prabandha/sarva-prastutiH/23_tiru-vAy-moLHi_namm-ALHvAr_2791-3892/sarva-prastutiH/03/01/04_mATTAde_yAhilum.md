@@ -1,7 +1,6 @@
 +++
 title = "०४ माट्टादे याहिलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१६ - ०४</summary>
 
 माट्टादे यागिलुमिम् मलर्दलैमा ञालम्,निऩ्  
@@ -35,7 +34,7 @@ if you do not save its people and take care of them?
 साध्यवागदॆ आदरू, ई हूविन मेलिरुव विस्तारवाद लोकवु निन्नन्नु हॊन्दिकॊण्डिरुव हूवन्नु होलुव दिव्यसुन्दररूपदल्लि मनस्सन्नु निल्लिसलु आगदॆ इरुव कॆलवु मतगळल्लि व्यामोहवन्नुण्टुमाडिदवने, हूविनिन्द तुम्बिद तुलसियन्नु धरिसुवुदरल्लिये नीनु मग्ननागिरुववने विस्तारवाद लोकवु व्यथॆपडुवुदिल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पद्माज् जातम् इदं बृहज् जगद् अहो कर्तुं मनो न क्षमं
 पद्म-श्री-सुभगे तवायि ! वपुषि प्रारभ्य कालाद् बहोः ।
@@ -45,9 +44,10 @@ if you do not save its people and take care of them?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-माहादेयाकिलुम्  
-विश्वं नाभिसरोजमस्तकमिदं सत्यं विशालं तव श्रीशस्याम्बुजकोमले वपुषि यच्चित्तं न बघ्नात्यहो !r नानादुर्मतसम्प्रविष्टमपि यद्विश्वं तनोषि स्वयं  
-तस्मात्त्वां तुलसीप्रियं कथमिदं विश्वं समाराधयेत् ? |
+विश्वं नाभि-सरोज-मस्तकम् इदं सत्यं विशालं तव  
+[[श्रीशस्याम्युजकोमले|श्रीशस्याम्बुज-कोमले]] वपुषि यच् चित्तं न [[बद्धात्य !|बध्नात्य् अहो !]] ।  
+[[नानादुर्मतसम्प विष्य मसि|नाना-दुर्मत-सम्प्रविष्टम् अपि]] यद् विश्वं तनोषि [[स्व यं|स्वयं]]  
+[[तस्मात्वां|तस्मात् त्वां]] तुलसी-प्रियं [[कमिदं|कथम् इदं]] विश्वं समाराधयेत् ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -197,10 +197,102 @@ Won’t it be a grievous loss for this world indeed?
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+[[P235]]
+
+**[[प्र|प्र॥]]** मलर् - नाभि-पद्मवन्नु, तलॆ - शिरः-स्थानदल्लि उळ्ळ, इ मा लम् - ई महा-प्रपञ्चवु, र्नि माट्टु आय - निन्न स्वरूपदल्लि सेरिरुव, मलर् पुरैयुम् - पुष्पदन्तॆ सुकुमारवाद, तिरुवुरुवम् - दिव्य-शरीरवन्नु, मन - मनस्सिनल्लि वैक्य - इडुवुदक्कॆ माट्टादे याकिलु - (अनादि-कालदिन्द) शक्तियिल्लदॆ (सम्मतिसदॆ) इद्दरू, माट्टाद - अयोग्यवाद, पलशमयवु मदि - नाना-मतगळल्लि बुद्धि-प्रवृत्तियन्नु, कॊडुत्ताय् - नीनु उण्टुमाडिरुत्तीयॆ; नी - नीने, मलताय् माट्टॆ - विकसितवाद तुळसी-दळगळल्लि, मनम् वै ताम् (पा॥ वैत्ताल्) - मनस्सन्नु इट्टु भोग-प्रसक्तनादॆ (प्रसक्तनादरॆ), मालम् - ई महा-लोकवु, वरुनादे - [[केशपडुवु दिल्लवो|क्लेशपडुवुदिल्लवो]] ? (मनम् वैताल् ऎन्दू [[पातान्तर|पाठान्तर]].)
+
+**ता॥** निन्न नाभि-पद्मदिन्द [[उतवाद|उत्पन्नवाद]] प्रपञ्चवॆल्लवू निन्न अति-कोमलवाद दिव्य-शरीरवन्नु स्मरिसलारदॆ इद्दरू, [[नाना दुर्मत गळल्लि|नाना-दुर्मतगळल्लि]] बुद्धियु प्रवर्तिसुवन्तॆ नीने माडिरुत्तीयॆ. [[तुळसीप्रिय नाद|तुळसी-प्रियनाद]] नीनु भोग-प्रसक्तनादरॆ ई लोकवु [[क्षेशपडुवुदिल्लवो|क्लेशपडुवुदिल्लवो]] ? (निन्न [[सौरातिशयवु|सौन्दर्यातिशयवु]] [[अत्यन्न|अत्यन्त]] भोग्यवागिरुवुदरिन्द ई अज्ञवाद लोकवु निन्नन्नु अनुभविसलारदॆ [[केशपडुवुदॆन्दु|क्लेशपडुवुदॆन्दु]] [[अनुतप्पिसुत्तारॆ|अनुतपिसुत्तारॆ]].)
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 \(i\) Brahmā, the demi-urge, emerged from the lotus stalk on the Lord’s navel and created all the worlds; hence the worlds are said to have come up from the Lord’s navel.
 
 \(ii\) No doubt, in the preceding song, the Āḻvār confessed to his inability to describe the Lord’s attributes and yet it is Lord Aḻakar’s extraordinary beauty that eggs him on, to speak out his mind, deploring, at the same time, the aloofness of the world from the Lord, so sweet and exquisite. People have already no taste for Godhead and it is grievous enough. Further deterioration sets in, when diverse religions expound mutually contradictory and incompatible tenets and doctrines. The Āḻvār says that the Lord gave rise to all this hotch-potch in as much as He didn’t correct the minds of those going the wrong way. If, in a grievous situation like this, the Lord is complacent enough and his attention gets fixed on the sweet fragrance and freshness of His tuḷaci garland, instead of being harnessed to the reclamation of the errant Subject, there is indeed no hope of redemption for this world. This observation of the Āḻvār arises from his enjoyment of Lord Aḻakar’s exquisite beauty and the feeling of sorrow that the world around is unmindful of the Lord, so sweet and exquisite, because of the above factors. There is also the grand poetic imagery, the poet bringing out that Lord Aḻakar’s charm is so alluring that it ensnares Him as well and makes him oblivious of the imperative need to correct the world from going the wrong way under the unwholesome impact of heretical doctrines, propounded by perverts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram – AzhwAr, being induced by azhagar emperumAn‘s abundant divine beauty, explains the same thinking “All the jIvAthmAs should not miss out on you (emperumAn) who are distinctly greater than every one and are the confidential subject of upanishaths”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks emperumAn “If you become fully engaged in enjoying this \[explained in the pAsuram\], would this insentient world not become worried?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr said “I won’t explain” in the previous pAsuram. emperumAn’s greatly relishable nature is not attainable by some \[worldly people\]; feeling that these worldly people should not miss out and thereby not suffer in this material realm, being induced by azhagar emperumAn‘s abundant divine beauty, AzhwAr speaks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malar – the lotus flower in the divine navel  
+thalai – having it as (its) head  
+i – indha – this  
+mA – huge  
+gyAlam – world  
+nin – (the apt) your  
+mAttAya – in the true nature  
+malar puraiyum – tender like a flower  
+thiru uruvam – divine form  
+manam – in the heart  
+vaikka – to keep  
+mAttAdhE Agilum – though not having done it since time immemorial (forever)  
+mAttAdha – unqualified for meditating upon the divine form  
+pala samaya madhi – knowledge about many different philosophies  
+koduththAy – you bestowed;  
+nI – you  
+malar – blossomed  
+thuzhAy mAttE – in the divine thuLasi  
+manam – your heart  
+vaiththAl – enjoying continuously  
+mA gyAlam – this great world  
+varundhAdhE – would it not worry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You bestowed knowledge on this world about many different philosophies (other than the one which should be used for reaching you). This world is unqualified for meditating upon your true nature and your tender flower-like divine form. It has as its head, the lotus flower in your divine navel. It has not meditated upon you from time immemorial. If you keep your heart in the divine thuLasi and enjoy it continuously, would this great world not be put to difficulties?  Implies that it will be put to difficulties as bhagavAn is not even looking at it with his mercy. *malar thalai* also means that the world is on top of the lotus flower.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAttAdhE* … – \[To be read as\] *nin mAttAya malar puraiyum thiru uruvam manam vaikka immalar thalai mA gyAlam – mAttAdhE Agilum*.
+- *nin mAttAya* – Three explanations – 1) in you. 2) near you. 3) mattai (honey) has become mAttu. As said in vishNu sUktham “*madhva uthsa:*” (honey is greatly flowing), since it is the source of honey, his divine form is very enjoyable/sweet. “*immalar thalai mA gyAlam”* is said due to It (the world) being unable to think about bhagavAn, since it is created and bound by karma. mAttai also means mAdu (wealth), nidhi (treasure). This great world, that is having the lotus flower in the divine navel as the base, is unable to meditate upon your treasure like great, flower like tender divine form. *Agilum* means “while the world is not mediating upon (you)”. This itself is disaster. For chEthanas (souls) who are bound by karma, it is impossible to keep their heart on the divine form, which is enjoyable when karma is eradicated.
+
+More than that disaster,
+
+- *nin thiru uruvam manam vaikka mAttAdha pala samaya madhi koduththAy* – Those which don’t engage their hearts in your divine form – there are many philosophies – i.e., other philosophies; you guided their hearts towards such philosophies. “*thiru uruvam manam vaikka*” is to be read with both the sections before and after that phrase. You have created these various philosophies which are outside vaidhika philosophy, so that these chEthanas can be diverted from you and thus they cannot have you in their hearts.
+
+For those souls who have been in ignorance, you have created many philosophies, but since these souls are like achith (matter without any trace of knowledge) due to such ignorant philosophies, at least if you reside in close proximity to them such that they can approach you…
+
+- *malarth thuzhAy mAttE nI manam vaiththAy* – You started enjoying the enjoyable aspects like divine thuLasi etc which will mesmerise even you. With this, AzhwAr implies “Is your sweet nature facilitating some people to approach you \[or stopping you from helping others\]?” \[While AzhwAr was thinking to instruct others about emperumAn‘s joy-filled nature, he sees that the sweet nature of emperumAn which attracts everyone is so mesmerising to emperumAn himself that even emperumAn becomes too immersed in it and forgets his duty of uplifting others. So, he feels sorry for those jIvAthmAs who are missing out on emperumAn’s mercy\]. mAdu means place. Here it means “in” \[i.e., emperumAn placed his heart in thuLasi\].
+- *mA gyAlam* – This great world cannot suffer like this! Since they (jIvAthmAs) are bound by their karma, they are unable to meditate upon you; on top of that, you have created these various philosophies which detract them from you; and you are enjoying groups of objects which give unsurpassed pleasure; \[AzhwAr saying with great grief\] if you are not there to help them, they will clearly suffer by engaging in worldly pleasures as said in SrI bhagavath gIthA 2.63 “*budhdhinASAth praNaSyathi*” (gets destroyed, having lost the intelligence).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ इडङ्गॊळ् शमयत्तैयॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४७ - ०४</summary>
 
 इडङ्गॊळ् समयत्तै यॆल्लाम्  
@@ -18,7 +17,7 @@ title = "०४ इडङ्गॊळ् शमयत्तैयॆल्ला
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्थानव्याप्तसमयान् सर्वान् उद्धृत्य [[दूरीकुवर्न्तीव|दूरीकुर्वन्तीव]], विशाल-समुद्रशायिनः स्वामिनः स्वीय-भूतान्य् एव भूत्वा ।  
 शयानान्य् उपविशन्त्य् उत्थितानि गीतं बहु बहु गीत्वा, संचरन्त्य् उड्डीयमानानि प्रह्वीभूतानि नाट्यं कुर्वन्ति ॥ ४ ॥
@@ -39,7 +38,7 @@ fly, sing many songs, dance and act as if they were in a play:
 आक्रमिसिकॊण्डिरुव \(कालवन्नॆल्ला\) धर्मगळन्नॆल्ला कित्तु नाशमाडुव हागॆ विस्तारवाद कडलल्लि निद्रिसुव स्वामियु तन्न भक्तरे आगि, मलगियू, कुळितू, निन्तू, अनेकानेक हाडुगळन्नु हाडि, नडॆदाडियू, हाराडियू, बग्गियू, नाटकवन्नु माडुत्तिद्दारल्ल? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[श्लोकव्यापक|??]]-सर्व-बाह्य-[[समयानामूलमुत्पाटने|समयान् आ-मूलम् उत्पाटने]]
 बद्धाशा इव [[विस्तृताधिशयनाथस्याङ्घ्रिदासा|विस्तृताब्धि-शय-नाथस्याङ्घ्रि-दासा]] इमे ।
@@ -105,13 +104,13 @@ Like those out to uproot the heretical religions rampant in the world.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 अविचाल्यात् बाह्य-समयात् समूलं छेत्तार इव सर्वत्र वैष्णवा एव भूत्वा भगवद्गुणानुभवजनितहर्षेण गर्विताः संचरन्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्थानव्याप्तेत्यादि - [[सस्याभिभवनाथ|सस्याभिभवाय]] यथा तृणानि वर्धन्ते तथा सात्त्विक-स्थानभ्रंशनाय बाह्यसमया वर्धन्ते तान् सर्वान् उद्धृत्य दूरीकुर्वन्तीव[^2_4_2] । "इवे"ति कथम् ? सात्त्विकानाम् "अन्यबाधा कर्तव्या" इत्य् एकाभिसन्धिर् नास्ति किल; तथापि सस्यपोषणे कृते तृणानि स्वयं यथा नश्येयुः, तथैते ऊर्जिता भवन्ति चेत् क्रमेण ते नश्येयुः । विशाल-समुद्रशायिनः स्वामिनः - चरणौ भुजान् शिरांसि च प्रसार्य निद्रातुम् अनुरूपं वैशाल्यं यस्य तस्मिन् श्री-क्षीर-समुद्रे शयानस्य सौन्दर्यम् अनुसन्धाय, "क्षीरसमुद्रे त्वच्छयनप्रकारं श्रुतवतः पादः स्तब्धो भवति मनः शिथिलं भवति चक्षुर् भ्रमती"ति (पेरियति॰ अ॰ ३.४), तत्र व्यामोहं प्राप्ताः श्रीवैष्णवा एव भूत्वा ।  
 शयानानीत्यादि - स्वेषाम् इष्ट-सर्व-चेष्टा-विषयत्वेन भूमिं स्वीकृत्य । एकैकस्मिन् प्रदेशे शयनं कृत्वा, एकैकस्मिन् प्रदेश उपविश्य, एकैकस्मिन् प्रदेशे स्थित्वा, भगवदनुभवजनितहर्षेण नाना गीतानि गीत्वा, मनोहारि संचारं कृत्वा, भूमाव् अलग्न-पादाः  
@@ -122,7 +121,7 @@ Like those out to uproot the heretical religions rampant in the world.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रबल नास्तिक मत मतान्तरों को समूल उच्छेद करते हुए से, सर्वत्र वैष्णव ही वैष्णव, भगवद्गुणों का अनुसन्धान से उत्पन्न हर्ष से उन्मत्त होते हुए विचरण कर रहे हैं ।
 
@@ -189,5 +188,87 @@ Like those out to uproot the heretical religions rampant in the world.
 \(i\) It is a matter of common knowledge that unwanted things easily multiply themselves at random and can be had in plenty dirt-cheap while life-saving herbs are very rare, needing such herculean effort to get at them, as Hanu-mān undertook to secure the life-giver, in the story of Rāmāyaṇa, uprooting the mount as a whole. Even so, the heretical religions grow up like mushrooms on a rainy day, while the Vedic religions are few, and so their propagation is limited. But now, the Āḻvār is most agreeably surprised to find the land seething with Śrī Vaiṣṇavas, bubbling with God-love. These Godlovers do not have to make any effort, as such, to root out the heresies. The latter will automatically vanish like the blade of grass when the paddy is harvested or the light introduced into a dark room, clearing the darkness as a matter-of-course.
 
 \(ii\) As the devotees are entitled to even greater reverence than the Lord Himself, the Āḻvār enjoys the different postures of the devotees in their ravishing moments of God-love, even as he mentions the Lord’s postures of sitting, standing and lying, quite often.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “vaishNavas were present everywhere as if to uproot all the unshakeable bAhya philosophies and were singing, dancing and roaming around everywhere joyfully as a result of enjoying bhagavAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Those who are immersed in the auspicious qualities of the one who is reclining in the milky ocean and who is the benefactor for his devotees, are performing many joyful activities as if they are banishing the bAhya philosophies”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+idam koL – spreading everywhere (to bring down the presence of vaidhika aspects)  
+samayaththai – bAhya \[not believing in vEdhas\] philosophies such as baudhdha etc  
+ellAm – all
+
+(with the scent)  
+eduththu – banishing  
+kaLaivana pOlE – appearing to be  
+thadam – vast  
+kadal – in the ocean  
+paLLi – resting (for the sake of his devotees)  
+perumAn thannudai – those who are immersed in the qualities of the one who is greater than all  
+bUdhangaLE – bhAgavathas themselves  
+Ay – filled throughout the world
+
+(in those regions)  
+kidandhum – lying down  
+irundhum – sitting  
+ezhundhum – standing
+
+(that which reveals bhagavAn‘s qualities and activities)  
+pala pala – many  
+gItham – songs  
+pAdi – singing  
+nadandhum – attractively roaming around  
+paRandhum – jumping/flying out of joy  
+kuniththum – dancing, in this manner  
+nAdagam – dramatic actions  
+seyginRana – they are engaged.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhAgavathas who are immersed in the qualities of emperumAn who is resting in the vast \[milky\] ocean and is greater than all, are spreading everywhere appearing to be banishing all bAhya philosophies such as baudhdha etc and filled throughout the world; in those regions, they are engaged in dramatic actions such as lying down, sitting, standing, singing many songs, attractively roaming around, jumping/flying out of joy and dancing. This pAsuram is recited along with previous pAsuram \[to get the full meaning\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idam koL* … – Similar to weeds growing to suppress the growth of the crop, the bAhya philosophies which flourish pushing aside sAthvikas (virtuous people) – appearing to be uprooting them. Why is it said “*pOlE*” (appearing to be)? sAthvikas do not aim at troubling others. “*nel seyyap pul thEyumAp pOlE*” (as the crop is nurtured properly, the weeds will naturally disappear), as the devotees establish themselves, the others will naturally disappear.
+- *thadam kadal paLLip perumAn* … – SrIvaishNavas who meditate upon the beauty of emperumAn who is reclining in thiruppARkadal (milky ocean) as said in thiruvAimozhi 8.10.8 stretching his “*thALum thOLum mudigaLum*” (divine feet, shoulders and heads) and divinely resting, and recite as in periya thiruvanthAdhi 34 “*pAlAzhi nI kidakkum paNbai yAm kEttEyum kAlAzhum nenjazhiyum kaN suzhalum*” (as soon as I hear about your quality of resting in the milky ocean, my legs become weak, my heart melts and my eyes start spinning) and become immersed in that form.
+- *kidandhum* … – Having the earth to be at their disposal for their desired activities. Lying down in some places, sitting in other places, standing in yet other places, singing many songs out of great joy in experiencing bhagavAn, roaming around to captivate the hearts of others, dancing in such a manner that their feet don’t touch the ground and so on.
+- *nAdagam seyginRanavE* – For AzhwAr, the activities of such bhAgavathas appear like that of an expert dancer’s dance. nanjIyar and others mercifully explain “as we would glorify emperumAnAr‘s existence, walking, resting etc, and as the king glorified ALavandhAr‘s walk, AzhwAr is glorifying the activities of these bhAgavathas”.
+</details>
 </details>
 </details>

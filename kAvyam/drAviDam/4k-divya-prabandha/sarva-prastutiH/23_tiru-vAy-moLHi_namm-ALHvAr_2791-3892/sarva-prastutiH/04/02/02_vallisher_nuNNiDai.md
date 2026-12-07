@@ -1,7 +1,6 @@
 +++
 title = "०२ वल्लिशेर् नुण्णिडै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३५ - ०२</summary>
 
 वल्लिसेर् नुण्णिडै याय्च्चियर् तम्मॊडुम्,  
@@ -14,7 +13,7 @@ title = "०२ वल्लिशेर् नुण्णिडै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वल्ली-सदृश-सूक्ष्म-मध्याभिः गोपीभिः सह अमर्यादम् कृत्वा रासे बन्धम् कृतवतः ।  
 समीचीन-चरणोपर्यलङ्कार-सुगन्ध-तुलसीत्य् एव, वदति हन्त ! व्याप्त-पापायाः सालभञ्जिका ॥ २ ॥
@@ -40,7 +39,7 @@ What can I do?”
 अपरिमितवाद पापगळन्नु माडिदवळाद नन्न मगळु, बळ्ळियन्तॆ बळुकुव अतिसण्ण नडुवुळ्ळ गॊल्लतियरॊडनॆ हद्दु मीरिद चेष्टॆगळन्नु माडि, रासक्रीडॆयनाडिदवन ऒळ्ळॆय तिरुवडिगळ मेलॆ अलङ्करिसिरुव परिमळ तुम्बिद तुलसि ऎन्तले हेळुत्ताळॆ, अय्यो\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लता-सदृश-जानकी-कृत उपेत्य लङ्का-पुरे
 शराग्निम् उपयुञ्जतः पद-युगी-विभूषा-श्रियाम् ।
@@ -129,13 +128,13 @@ Many a wily prank and with them merrily danced.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 सर्व-रक्षकः सर्वेश्वरः प्रलयापदि स्व-विभूति-रक्षणम् अकरोच् चेत्, तत् त्वत्-प्राप्तेर् निदानम् भवेत् किम् इत्य् अतः, तन् निदानम् न भवति चेद् विरमामि, मत्-समान-वयसाम् कन्यानाम् बहूनाम् उपकारम् कृतवतस् तासामम् सर्वासाम् यावान् अभिनिवेशस् तद्वत्याः मम रक्षणे कः प्रतिरोधः ? इति वदतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 वल्ली-सदृश-सूक्ष्म-मध्याभिः - "वल्ली-मध्या" (पेरिय॰ ति॰ मो॰ ३.७.१) इत्य् उक्तम्, वेतस-लता-वत् सूक्ष्म-मध्य-शालिनीभिर् इत्य् अर्थः यद् वा वल्ली-सदृशाकारवत्यः; मध्यस्योपमानाभावेन - सूक्ष्म-मध्या इत्य् उच्यन्ते । गोपीभिः सह - मत्-समान-परिपाकानाम् गोपीनाम् बह्वीनाम् उपकृतवतस् तासामम् सर्वासाम् यावान् अभिनिवेशस् तद्वत्याः ममोपकारे कः प्रतिबन्धक इत्य् आह । श्री-गोकुले एतत्-समान-वयसाम् कन्यानाम् सर्वासाम् उपकारम् अकरोत् किल । अमर्यादम् कृत्वा - मर्यादातिलङ्घि-व्यापारात् कृत्वा । सौन्दर्यादिभिस् तासाम् मर्यादाम् नाशयित्वा । रासे बन्धम् कृतवतः - ताभिस् सह स्वात्मानम् ग्रथितवतः । समीचीन-चरणोपरि[^2_2_2] - कन्याभिः स्वेन च पर्यायेण मृदित-तुलसीम् लभेयेत्य् अभिलषते । ब्रह्मचारि-स्वामिनश् चरणयोः तुलसीम् अभिलषमाणा न भवतीयम् । सुगन्ध-तुलसी - तेन ताभिश् च परिमृदितेयम् इति जानात्य् इयम् परिमलेन; कदम्ब-सुगन्धः किल । इत्य् एव वदति - चिन्तिताभिधान-विरोधि स्त्रीत्वम् सर्वम् क्व गतम् । व्याप्त-पापायाः - अवश्याकर्षण-हेतु-पापम् अकरवम् । "नैव माम् किञ्चिद् अब्रवीत्" (रा॰ अ॰ ५८.३५) इति तिष्ठन्ती, वार्ताम् वदतीत्य् एतन् मम पापम् एव खलु । सालभञ्जिका - सर्वास्व् अवस्थासु स्वान्तर्गतम् यथा परे न जानीयुस् तथा गोपन-हेतु निरुपाधिक-स्त्रीत्ववतीयम्, स्व-फलार्थम् स्वयम् वार्ताम् वदतीत्य् एतादृशी दशा जाता ॥ २ ॥
 
@@ -144,7 +143,7 @@ Many a wily prank and with them merrily danced.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वरक्षक सर्वेश्वर ने प्रलयकालीन आपत्ति में अपनी विभूति की रक्षा की है तो क्या वह तुम्हारे द्वारा भगवत्प्राप्ति का कारण हो जायेगा ? माताश्री के यह कहने पर, नायिका बोली- यदि नहीं होता तो मैं उस से निवृत्त होती हूं; परन्तु मेरे समान अवस्था वाली अनेक गोप- बालाओं का उपकार करने वाले श्रीप्रभु के लिए, उन्हीं के समान अतिशय प्रीतियुक्त मुझे रक्षा करने में कौन-सी बाधा है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -204,5 +203,84 @@ Many a wily prank and with them merrily danced.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It was a glorious night, the night of nights, when the classical dance, known as ‘Rāsa Krīḍā’, in Sanskrit and ‘Kuravai’, in Tamil, took place in Vrindāvan. Śrī Kṛṣṇa, assuming several forms, enchanting beyond description, danced in between one Gopi and another, His hands being locked up with theirs. Parāṅkuśa Nāyakī now pines for the fragrant tuḷaci worn by the Lord on His feet at that time, being a legitimate aspirant, comparable to the Gopis in question. Perhaps, the gnostic mother had pointed out to the Nāyakī that her pining for the tuḷaci garland worn by the Lord during the great deluge as a measure of universal protection, in a remote past, was not merely out of date but also out of place.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – Mother says “parAnkuSa nAyaki desires to witness the divine activities of krishNa with the gOpikAs (cowherd girls) in rAsa leelA”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, mother says “She (my daughter) is constantly and incoherently reciting \[about\] the thiruththuzhAy at the divine feet of krishNa who performed rAsa leelA”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. Mother says – When she \[my daughter\] was asked “if sarvESvaran who is sarva rakshaka (protector of all), protected his own wealth \[the material realm\] during total deluge, would that be a reason for \[me to have faith in\] me attaining the goal \[with his help\]?”, she replies “that may not be the reason, but since he helped \[the cowherd\] girls of my age, why should he not help me?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+valli – creeper  
+sEr – like  
+nuN – thin  
+idai – having waist  
+Aychchiyar thammodum – with the cowherd girls, mingling freely
+
+(to rid their limits of shyness etc)  
+kollaimai – actions which cross the limits  
+seydhu – performed  
+kuravai – rAsa leelA \[divine interactions between krishNa and gOpikAs\]  
+piNaindhavar – the one who engaged, his  
+nal – beautiful (having steps that follow the dance)  
+adimEl – on the divine feet  
+aNi – worn  
+nARu – very fragrant  
+thuzhAy enRE – “thiruththuzhAy” (thuLasi) only  
+sollum – tells/recites;  
+sUzh – surrounded (to see her without any escape route)  
+vinaiyAttiyEn – I am having sins, my  
+pAvai – daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa engaged in rAsa leelA mingling with the cowherd girls who have creeper like thin waist, performing actions which cross the limits; my daughter keeps reciting the very fragrant thuLasi which were on the beautiful divine feet of such emperumAn; I am having sins which have surrounded me to make me witness such state of my daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valli sEr nuN idai* – As said in periya thirumozhi 3.7.1 “*vaLLi marungul*” (having creeper-like thin waist), the girls who are having “vaLLi” (a type of creeper) like thin waist; Having a form like valli (creeper) and since there is no exact example for their waist, AzhwAr is saying “*nuN idai*” (very thin waist).
+- *Aychchiyar thammodum* – My daughter said – if he can help many girls of my age, why can’t he help me who has all their cravings put together? In thirvAyppAdi (SrI gOkulam), emperumAn helped many girls of her age.
+  - *kollaimai seydhu* – engaging in activities that cross the limits of decency; ridding of their limits by manifesting his beauty etc.
+- *kuravai piNaindhavar* – he strung himself in between them.
+- *nalladi* – My daughter is desiring to get the thuLasi which were repeatedly trampled by the cowherd girls and krishNa. She is not of the nature of desiring for the thuLasi from the divine feet of brahmachAri emperumAn.
+- *nARu thuzhAy* – By smelling the fragrance of the thuLasi, she can tell whether it was trampled by both of them or not. \[How does she know?\] “*kalambagan*” (a term to identify a garland made of two different flowers\] has a unique fragrance \[That is, when thuLasi comes in contact with *lotus* feet of the girls and the *lotus* feet of krishNa, it will have a special fragrance\].
+- *enRE sollumAl* – Chaste women would think about their dear consort but will not speak out their emotions. What happened to such chastity?
+- *sUzh vinaiyAttiyEn* – I have sins which will surely keep me entrapped in this situation. It is due to my sin, I am revealing the words of her who is as said in SrI rAmAyaNam 58.85 “*naivamAm kinchith abhravIth*” (sumanthra’s words after leaving perumaL (SrI rAma), pirAtti (sIthA) and iLaiya perumAL (lakshmaNa) – sIthAp pirAtti was overwhelmed with grief and could not speak a word).
+- *pAvaiyE* – My daughter who has the nirupAdhika sthrIthvam (top-most, unconditional chastity) who will never reveal her mind, is not in a situation where she needs to express herself vocally to attain her goal.
+</details>
 </details>
 </details>

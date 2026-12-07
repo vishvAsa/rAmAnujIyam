@@ -1,7 +1,6 @@
 +++
 title = "१० माय्न्दरुं विनैगळ्तामेमादवा\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०३ - १०</summary>
 
 माय्न्दरुं विनैगळ्तामेमादवा\! ऎन्ननाळुम्  
@@ -36,7 +35,7 @@ they will have endless fame.
 स्वामिय श्रीनामगळल्लि माधवा ऎम्बुदु विशेषवादुदु. लक्ष्मिपति ऎन्दु ई श्री नामद अर्थ. अवनन्नु ई श्रीनामदिन्द पूजिसि नॆनॆदरॆ नम्मपापगळु तावे हॆसरिल्लदन्तॆ नाशवागि होगिबिडुमम. प्रतिदिनवू ऎत्तरवाद बङ्गारद प्राकारगळुळ्ळ अनन्तपुरवन्नु स्वामिय वास स्थानवॆन्दुऎणिसि चन्दनदॊन्दिगॆ दीपदूपगळन्नू सेरिसि तावरॆपुष्पगळल्लि दोषविल्लदमगळन्नु आरिसिकॊण्डु पूजिसि स्तोत्र माडुव शक्ति उळ्ळवरु कॊनॆये इल्लदष्टु कीर्तियन्नु सम्पादिसुव रु. नम्म पूजॆयन्नु अवनु ऒप्पिकॊण्डरॆ अवनु नम्मन्नु अनुग्रहिसिदन्तॆये.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नश्येयुस् स्वयम् एव सान्वयम् अघान्य् उक्ते सदा माधवे-
 त्य् [[अर्हस्वरणावृतावनन्तनगरे|??-अनन्त-नगरे]] श्री-पद्मनाभाय वै ।
@@ -161,5 +160,78 @@ At holy Aṉantapuram, the city bounded by walls of solid gold.
 \(i\) The name, ‘Mātavaṉ’, (Mādhava) denotes the Lord, in conjunction with Mahālakṣmī, the Divine Mother and it is but natural that all our miseries die off, when we ejaculate the Lord’s name, betokening this highly benevolent combination of our eternal Father and Mother.
 
 \(ii\) Serving the Lord with due ceremonies and worshipping Him uninterruptedly, free from distractions, in the High Heavens, is by-no-means a matter of surprise, because that is the land of unalloyed bliss and beatitude, rid of all impediments to the continual meditation and worship of the Lord. Unlike the denizens of the High Heavens, who hold an unbroken rapport with the Lord, the inexhaustible fountain of bliss, here, in this land of darkness and nescience, with its numerous distractions, if there are at least some who procure, with great care and devotion, choice materials with which to worship the Lord in His worshippable Form, it is indeed a matter for great surprise; surely, these are men of undying fame, indeed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “The glories of those who serve emperumAn in thiruvananthapuram are beyond words”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAdhavA! enna – the moment that emperumAn is referred to as Sriya:pathi (husband of SrI mahAlakshmi)  
+vinaigaL – hurdles  
+thAmE – on their own  
+mAyndhu aRum – will be eliminated;  
+nALum – forever  
+Eyndha – rich  
+pon madhiL – having golden fort  
+ananthapura nagar – in the city of thiruvananthapuram  
+endhaikku – for the lord  
+enRu – vowing in this manner  
+nalla – good  
+sAndhodu – with sandalwood paste  
+viLakkam – lamp  
+dhUbam – fragrant smoke  
+thAmarai malargaL – lotus flowers  
+Ayndhu koNdu – preparing (to not being touched by attachment towards result, doership and ownership which are like dry leaves, hair and worms)  
+Eththa vallAr – those who can praise emperumAn, fulfilled with the feeling of having been acknowledged by him  
+andham il – endless  
+pugazhinAr – will have greatness in servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The moment that emperumAn is referred to as “Sriya:pathi” (husband of SrI mahAlakshmi), hurdles will be eliminated on their own; those who can praise emperumAn, fulfilled with the feeling of having been acknowledged by him, preparing good sandalwood paste, lamp, fragrant smoke and vowing that all of these are for the lord, in the city of thiruvananthapuram which is having golden fort forever,  have endless greatness in servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyndhaRum vinaigaL thAmE mAdhava enna* – As we recite the divine names of the mother and father, the sorrows earned since time immemorial will go on their own.
+- *mAdhavA enna – mAyndhu aRum vinaigaL* – As we call him “father”, he will become pleased \[and rid us of our sorrows\].
+- *Eyndha …* – Those who can serve my lord in thiruvananthapuram which has an apt golden fort, offering flowers etc and approaching him.
+- *andham il pugazhinArE* – Not just as said in thiruvAimozhi 10.2.5 “*amararAvAr*” (they will become like nithyasUris), but will be as said in thiruviruththam 79 “*viNNuLArilum sIriyar*” (they are greater than nityasUris).
+</details>
 </details>
 </details>

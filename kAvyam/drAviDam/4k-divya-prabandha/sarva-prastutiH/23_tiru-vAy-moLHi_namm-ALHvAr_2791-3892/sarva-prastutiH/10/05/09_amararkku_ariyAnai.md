@@ -1,7 +1,6 @@
 +++
 title = "०९ अमरर्क्कु अरियानै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३५ - ०९</summary>
 
 अमरर्क्कु अरियानै, तमर्गळ्कुऎळियानै  
@@ -31,7 +30,7 @@ the fruits of their karma will go away.
 तन्नन्नु आश्रयिसद देवतॆगळिगॆ, अवरु ऎष्टेश्रेष्ठरादरू अवरिगॆ तन्नन्नु सेरगॊडदवना गियू, (दुर्लभनागियू) आदरॆ तन्नन्नु प्रीतियिन्द आश्रयिसिदवरिगॆ, सुलभनागियू, इरुव स्वामियन्नु, अवनन्नु हॊन्दुमदक्कागिये भक्तियिन्द नमस्कार माडुववरिगॆ आभक्तिगॆ तडॆयागि रुव पापगळॆल्लवू होगिबिडुमम. अवन सेवॆ माडुमदक्कॆ इरुव अडॆतडॆगळू, पापकर्मगळू तॊलगिबिडुमम. ऎन्दु आऴ्वाररु हेळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अमराणां सु-दुष्प्रापं
 स्वीयानां सु-लभं परम् ।
@@ -130,7 +129,7 @@ Are indeed out of reach of ills and evils.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति एदळ्- दुःखगळु, शारा - समीपक्कॆ बरलारवु. नीर् आर्-जलभरितवाद, मुकिल्-(नील) मेघदन्तॆ, वर्ण्ण बण्णवुळ्ळवन, पेर्-नामधेयवन्नु, आरार् अनुसन्निसुव शक्तियुळ्ळवरागि, आर्-यारु, ओदुवार्-हेळुवरो, (अवरे) अमररे-नित्यसूरिगळु
+प्र॥ अमर‌ कु-ब्रह्मादि देवतॆगळिगॆ, अरियान्य-दुर्लभनादव नन्नु, तमर् कळ्ळु-भक्तरिगॆ, ऎळियानै-सुलभनादवनन्नु, अवर - आदरदिन्द तॊवार् कळु - सेविसुववरिगॆ, एनैकळ् - पापगळु, अमला एसमीपिसले आरवु.
 
 ता॥ ब्रह्मादि देवतॆगळिगॆ दुर्लभनागियू तन्न भक्तरिगॆ सुलभ नागियू इरुव स्वामियन्नु आदरदिन्द सेविसुववरिगॆ याव पाप गळू उण्टागलारवु,
 </details>
@@ -138,5 +137,69 @@ Are indeed out of reach of ills and evils.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is, no doubt, the Great Giver, rather the one and only Giver and there is no gift beyond Him. He is known as ‘Arthidhārtha paridhāna dhīkṣitha’. The ‘Ithihāsas’ and Purāṇas contain frequent references to the Lord’s benevolence unto the Devas vis-a-vis the Asuras, on whom the Lord inflicts sufferings. The Āḻvār has also alluded to this fact, quite often, in this hymnal itself. And yet, the Lord makes Himself scarce, that is, He does not reveal His glory and grandeur to the Devas, their exaltation notwithstanding, because they are only self-seekers, always wanting the Lord to cater to their selfish ends. Even Brahmā, who emerged from the lotus flower which sprouted from the Lord’s navel, couldn’t cash in that unique position of advantage and perceive the Lord’s prowess, His greatness and grandeur, to any appreciable extent. On the other hand, the Lord is easily accessible to the devout, whose love unto Him is one of purity and virginity, with no strings attached. Love rendered to God for God’s sake, culminating in benediction or glorification of God, carries with it the highest reward, namely, the possession of God Himself. This fact is brought home, in this song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the ninth pAsuram, when asked “When birth etc are immaterial, what will happen to the sins which lead to other results” AzhwAr says “if you surrender unto him without any other expectation, the sins will leave on their own”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amararkku – for brahmA et al who are prayOjanAntharaparas (those who seek other benefits)  
+ariyAnai – one who is difficult to attain  
+thamargatku – for the ananyaprayOjanas (those who seek kainkaryam only) who have the knowledge about their relationship with bhagavAn  
+eLiyAnai – one who is easy to attain
+
+(instead of accepting other benefits and leaving, being ananyaprayOjana)  
+amara – to fit well  
+thozhuvArgatku – those who worship  
+vinaigaL – sins which are hurdles for the attainment of the goal  
+amarA – will not touch.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is difficult to attain for brahmA et al who are prayOjanAntharaparas and is easy to attain for the ananyaprayOjanas; for those who worship emperumAn to fit well, sins which are hurdles for the attainment of the goal, will not touch.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amararkku ariyAnai* – Even for most intelligent persons such as brahmA et al, he cannot be attained by their own efforts; SrI vishNu purANam 1.9.55 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all pervading achyutha! We bow down to that supreme dwelling place of yours which even bhagavAn brahmA does not know and which is the sustaining entity for the universe).
+- *thamargatku eLiyAnai* – One who is easy to attain for ananyaprayOjana. Even for a monkey \[sugrIva\], a woman of the hunter clan \[Sabari\], or rishis (sages), emperumAn is easily approachable; as said in SrI rAmAyaNam kishkindhA kANdam 4.19 “*sugrIvam SaraNamgatha:*” (SrI rAma surrendered to sugrIva), SankshEpa rAmAyaNam “*sa: abhyagachchath mahAthEjA:*” (the very radiant, valorous SrI rAma reached Sabari); SrI rAmAyaNam bAla kANdam 31.4 “*imausma munisArdhUla*” (SrI rAma to viSvAmithra – Oh best among sages! We are available to execute your orders).
+- *amarath thozhuvArgatku* – For those who worship him without any expectation as ananyaprayOjana.
+- *amarA vinaigaLE* – The hurdles which are the cause for such seeking of other benefits will not come close.
+</details>
 </details>
 </details>

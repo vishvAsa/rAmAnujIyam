@@ -1,7 +1,6 @@
 +++
 title = "०९ मेवित्तॊऴुदुय् म्मिनीर्हळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५२ - ०९</summary>
 
 मेवित् तॊऴुदुय्म्मि ऩीर्गळ्  
@@ -18,7 +17,7 @@ title = "०९ मेवित्तॊऴुदुय् म्मिनीर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आदरेण प्रणम्योज्जीवत वेद-पूतम् ऋचम्, जिह्वायां निधायाच्युतं ज्ञान-विधि-स्खलनं विना । पुष्प-सहितं धूपं दीपं चन्दनं नीरं च समग्रं कृत्वा, आदरेण [[सेवमानंदसिंर्|सेवमान-दासैर्]] भगवद्भिश् च समृद्धो लोकः ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ Go and worship those devotees and you will be saved:
 वेदगळल्लिरुव परमपवित्रवादवुगळन्नु \(पुरुष सूक्तवे मुन्तादवन्नु\) उच्चरिसुत्ता अच्युतनन्नु ज्ञानवन्नू कर्मवन्नू तप्पदन्तॆ हूवु धूप, दीप, गन्ध, नीरु- इवुगळन्नु समृद्धियागि तॆगॆदुकॊण्डु, भगवन्तनन्नु आश्रयिसि, पूजिसुव भक्तरू भगवद्गुणानुभाविगळू लोकदल्लि तुम्बिकॊण्डिरुत्तारॆ. नीवुगळू भगवन्तनन्नु आश्रयिसि, पूजिसि, उज्जीवनगॊळ्ळि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नत्वोज्जीवत सादरं श्रुतिषु संशुद्धा ऋचो जिह्वया-
 प्य् उच्चार्याच्युतम् अस्त-भक्ति-विरहैः पुष्पैश् च धूपैर् युतम् ।
@@ -108,7 +107,7 @@ Revere them all lovingly, ye, worldlings, and redeem yourselves.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 भगवद्-गुण-निष्ठाः[^2_9_2] कैङ्कर्य-निष्ठाश् च[^2_9_3] श्रीवैष्णवाः भूमौ सर्वत्र व्याप्ताः, यूयम् अपि त इवानन्य-प्रयोजनाः आश्रयतेत्य् आह ।
 
@@ -119,7 +118,7 @@ Revere them all lovingly, ye, worldlings, and redeem yourselves.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 आदरेणेत्य् इत्यादि — अनन्य-प्रयोजनाः सन्तः आश्रित्योज्जीवितुं विचारयत । [[वेद- पूतच|वेद-पूतर्चं]] जिह्वायां निधाय — वेदे तद्-विभूति-विषयतया विस्तृताद् अंशाद् विलक्षणानि, असाधारण-विग्रहे गुणेषु स्वरूपे च विस्तृतानि श्री-पुरुषसूक्तादीनि जिह्वायां निधाय । अच्युतम् — "एते वाचा ऽहृदयं वदन्ति चेद् अपि तत् सहृदयतया स्वीकृत्य 'न त्यजेयम्' (रा॰ यु॰ १८.३) इति वदति" । [[ज्ञान- विधिरिस्खलनं|ज्ञान-विधि-स्खलनं]] विना[^2_9_vidhi] — अत्र ज्ञान-शब्देन ज्ञान-विशेषो भक्तिरुच्यते । भक्ति-बलात् कृतासु क्रियासु किञ्चित् स्खालित्यं विना । पुष्पेत्य् इत्यादि — पुष्पेण सहितानि धूप-प्रभृतीनि समाराधनोपकरणानि समग्राणि स्वीकृत्य तम् अविहाय स्थित्वा दास्यं कुर्वद्भिः, गुणानुसन्धानोपरि किञ्चिद् अपि कर्तुम् अक्षमः श्रीवैष्णवः, समृद्धो लोकः । अनुगम्य कैङ्कर्यं कुर्वता श्री-बाल-स्वामिना, स्थित-स्थले स्थित्वा गुणानुभवं कुर्वता श्री-भरतसूरिणा च तुल्याः श्रीवैष्णवाः किल लोके सर्वत्र व्याप्ताः, यूयम् अप्य् आदरेण प्रणम्योज्जीवत ॥ ९ ॥
 
@@ -128,7 +127,7 @@ Revere them all lovingly, ye, worldlings, and redeem yourselves.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवद्गुणनिष्ठ और कैंकर्य निष्ठ- दो कोटि के श्रीवैष्णव, भूमि में सर्वत्र व्याप्त हैं, आप लोग भी उनके समान अनन्य प्रयोजन होकर भगवान् का आश्रय लो; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -194,5 +193,88 @@ S
 वेदस्यामसि सूक्ति सन्नतिमा वाचा पठ स्वयं शुद्धां भक्तियुताश्च धूपकुसु र्दीश्च गन्नॊदक्कॆ । आराध्याच्युतमेव दास्यनिरताः केचिच्च योगान्विता
 
 ता॥ वेददल्लि पावनतमवाद सूक्तगळन्नु पठनमाडुत्त, शास्रोकरीत्या पुष्पधूप-दीप-चन्नन-तीर्धादि सकलोपकरण गळॊडनॆ बन्दु अच्युतनन्ने अनन्य प्रयोजनरागि आराधिसुव भागव तोत्तमरू अवन गुणानुभवदल्ले सक्तराद (योगनिष्ठराद) मुनिवररू ईग ई लोकदल्लि सर्वत्र तुम्बि इदारॆ. आदुदरि०द नीवुगळू अवरन्ने आश्रयिसि सेविसुत्त अवरन्तॆये भगवत्पावण्य दिन्द उद्बवितरागिरि
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “This world is filled with those SrIvaishNavas who enjoy serving bhagavAn and those SrIvaishNavas who sustain themselves by meditating upon bhagavAn’s qualities and cannot do anything beyond that; hence, you too being ananyaprayOjana (exclusively devoted without any ulterior motives) serve bhagavAn and be uplifted”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEdham – in vEdham  
+punidham – very purifying, due to revealing bhagavAn‘s svarUpa (true nature), guNa (qualities) etc  
+irukkai – special hymns such as SrI purusha sUktha, SrI nArAyaNa anuvAka  
+nAvil – in the tongue  
+koNdu – reciting  
+gyAna vidhi – boundaries of the SAsthram which reveal gyAnam in the form of bhakthi  
+pizhaiyAmE – preserving
+
+(the materials used in worship such as)  
+pUvil – with flowers  
+pugaiyum – fragrance/incense smoke  
+viLakkum – lamp  
+sAndhamum – sandalwood paste  
+nIrum – water  
+malindhu – those who are having them completely \[as much as required\]  
+achchudhan thannai – sarvESvaran who never abandons \[his devotees\]  
+mEvi – being ananyaprayOjana  
+thozhum – approaching through servitude  
+adiyArum – servitors  
+pagavarum – sages who are immersed in meditating upon bhagavAn‘s qualities such as gyAnam (knowledge), Sakthi (strength) etc  
+mikkadhu – became filled with  
+ulagu – this world
+
+(this being the case)  
+mEvi – approaching them  
+thozhudhu – worshipping them  
+nIr – you all  
+uymmingaL – be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This world became filled the devotees of sarvESvaran who never abandons \[his devotees\], the  servitors and sages of bhagavAn, who are ananyaprayOjanas who keep reciting in their tongues the special and very purifying hymns such as SrI purusha sUktha, SrI nArAyaNa anuvAka and are preserving the boundaries of the SAsthram which reveal gyAnam in the form of bhakthi, and are approaching him through servitude and are having flowers, fragrance/incense smoke, lamp, sandalwood paste and water completely. This being the case, you all be uplifted by approaching and worshipping them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEvi …* – Become an ananyaprayOjana and be uplifted.
+- *vEdhap punidha irukkai nAvil koNdu* – Reciting the sacred hymns of SrI purusha sUktham etc which reveal more about his true nature, distinguished form and qualities rather than his wealth \[of spiritual and material realm\].
+- *achchudhan thannai* – emperumAn is of the nature that, even if they recite such hymns in their tongues without their hearts’ intent, still he will consider them to be reciting it heartily and will tell them as in SrI rAmAyaNam yudhdha kANdam 8.3 “*na thyajEyam kathanchana*” (I will never abandon this vibhIshaNa who approached me with friendship).
+- *gyAna vidhi pizhaiyAmE* – gyAnam indicates bhakthi which is a special form of gyAnam. Not skipping any of the activities which are forced upon oneself by their own devotion.
+- *pUvil* … – The world became filled with SrIVaishNavas who have abundance of flower and incense and other materials which are used in worship and will serve him constantly and who are unable to do anything but \[constantly\] meditating upon emperumAn‘s qualities. This world became filled with those who are like iLaiya perumAL (lakshmaNa) (who follows emperumAn constantly and serves SrIrAma) and SrI bharathAzhwAn (who remained outside ayOdhyA constantly meditating upon SrIrAma); you too approach them, serve them and be uplifted.
+</details>
 </details>
 </details>

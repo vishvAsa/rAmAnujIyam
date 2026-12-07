@@ -1,10 +1,9 @@
 +++
 title = "+०४ कुरवैयाय् च्चियरोडु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 स्व-नयन-गत-विभव-ललितज-सुखीस्
 तद्-अलभ-रुषित इति स तद् अपि ददौ ।
@@ -32,7 +31,7 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 अनेन दशकेन सूरिः श्री-वाल्मीकिना भगवता तुल्यो भवति। स च रामावतारं विना [[गति|गतिं]] न जानाति, तस्य प्रबन्धश् च तथैव; अयं च कृष्णावतार-व्यतिरिक्तं न जानाति, इदं दशकम् - कृष्ण-वृत्तान्तं विना किमपि न वदेत्। "भावो नान्यत्र गच्छति" (रा॰ उ॰ ४०.१४) इति - पर-दशाम् अपि [[नापेक्ष|नापेक्षते]] इति वदन् मारुतिर् इवायम् अपि कृष्णावतारं विना कम् अपि न जानाति। "उन्नतोन्नताकाशे वसन्तं देवनायकम्" (स॰ ५.३.६) इति प्रकारेण - समीपे स्थित्वा ऽनुभवं न प्राप्ताः स्म इत्य् अवसाद-निवृत्तिर् यथा स्यात् तथा, भूमाव् अजनि; "अनादिकृपारूपसत्कर्मणा कीर्तनं युज्येत किम्" (स॰ ५.६.१०) इति किलाइयम् अभ्यलषत, तथाहि - आर्द्र-जिह्वया श्री-नाम-संकीर्तनं सुकृत-फलं किल। जन्म-प्रकारे (स॰ ५.१०) ऽस्य संजातस्यावसादस्य सर्वस्य निवृत्तये श्री-वृन्दावन-वृत्तान्तं प्रदर्शयति[^4_0_5] अवलोकितवान् तस्य भूत-कालीनतया भानं विना समकालम् इवोपगम्य स्थित्वा ऽनुभवति। विद्युन्-मध्यानां मुग्ध-योषिति (स॰ ६.२) - "न भवामि" इति नाशायोद्युक्तं स्वं "भवामि" इति वदन्तं कृत्वा संश्लेष-करण-प्रकारम् अनुसन्धाय, एवं समर्थो ऽन्यो नास्त्य् अस्माद् इति समापयति।
 
@@ -45,7 +44,7 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 सहस्रगीति का गान करने वाले श्रीशठकोपसूरि, इस दशक में आकर भगवान् वाल्मीकि के समान बन जाते हैं । जैसे महर्षि वाल्मीकि, भगवान् राम को छोड़कर और किसी अवतार को अपना उपाय नहीं मानते, तथा उन का ग्रन्थ भी श्रीरामावतार का ही [[अबलम्बन|अवलम्बन]] लेने वाला है; उसी प्रकार यहाँ पर प्रतीत होता है कि श्रीसूरि, श्रीकृष्णावतार से अतिरिक्त और किसी को जानते नहीं और यह दशक, श्री कृष्ण चरित्र को छोड़कर अन्य कुछ भी नहीं बताता । श्री- हनुमानजी, श्रीरामावतार में इतने मुग्ध थे कि उन्होंने वैकुण्ठ की भी उपेक्षा कर दी, अर्थात् वहाँ जाने की इच्छा नहीं की; वही स्थिति, आल्वार की यहाँ श्रीकृष्णावतार के विषय में हो गई है । आल्वार की अभिलाषा ऐसी है - निर्हेतुक कृपा मुझ पर हो जाये कि - मैं जीवन भर भगवन्नाम संकीर्तन करू । पिछली ५। ६ । १० गाथा में उत्पन्न विषाद की निवृत्ति के लिए श्रीप्रभु ने जब वृन्दावन के समस्त वृत्तान्त को दिखाया तब, आल्वार उन सब का वर्तमान में ही अनुभव करने का [[सोभाग्य|सौभाग्य]] प्राप्त करते हैं । पूर्व में अघटित घटनाओं का स्मरण कर 'ऐसा समर्थ, संसार में और कोई नहीं है' यह कहते हुए इस दशक को पूर्ण करते हैं ।
 
@@ -57,5 +56,49 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 In the last decad of the last centum, the Āḻvār wished to sustain himself by contemplating the Lord’s wondrous deeds during His Avatāras but literally broke down, overwhelmed by emotion. It was with deep sorrow, born of frustration, he then gave vent to his inability to steady himself and recount the Lord’s deeds, mighty and miraculous. But the picture which has now emerged, is vastly different, the erstwhile emotional break-down and exhaustion yielding place to exhilaration. In every song, the first two lines, (as in the original text), recount the Lord's glorious deeds and activities while the next two lines bespeak the Āḻvār’s extraordinary joy, resulting from such recital *cum* contemplation. In dire contrast to the appalling sense of worthlessness, betrayed by him quite often in the earlier songs, the Āḻvār now concludes each song by showering on himself praises like, “there is none equal to me in all the land”, “there is none above me” etc. These do not. however, smack of bravado or hauteur, being the expressions of an ecstatic mind dissolved in God-love, by-no-means comparable to the utterances of those who are in their normal senses, dominated by egoistic compulsions.
 
 In this decad, the Āḻvār confines himself exclusively to Kṛṣṇāvatāra. Stray references, here and there, to other Avatāras, such as the Lord spanning all the worlds as Trivikram, have also an ultimate bearing on Kṛṣṇāvatāra only. c.f. Periyāḻvār Tirumoḻi where Queen Yaśodhā beckons Baby Kṛṣṇa as “Come. Come, oh, Vāmaṉa Nampī! Come, my darling!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fourth decad – emperumAn manifested his agatithagatanASakthi (ability to unite contrary aspects) and instilled faith in AzhwAr that emperumAn can bestow the desired results; to reveal the pleasantly intoxicating nature of such supreme lord, AzhwAr highlights the following aspects:
+
+1.  his ananthaSAyithvam (resting on the serpent bed)  
+2.  his amazing form 3.  his great splendour 4.  his form being purely spiritual 5.  his bestowing of results for those who desire/pray for such results 6.  his ability to remove our attachment towards others 7.  his greatly enjoyable form 8.  his assuming the form of a person who begs to others and fulfilling his own desire 9.  his having distinguished symbols 10. his supremely radiant nature
+
+Meditating upon these aspects, AzhwAr becomes blissful thinking “who is comparable to me who constantly enjoys right from here in this world, the heart-capturing qualities and activities of such krishNa?” and explains his easily approachable nature.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In this decad, AzhwAr is comparable to SrI vAlmIki bhagavAn. vAlmIki could not spend even a moment without thinking about rAmAvathAram; his prabandham (SrI rAmAyaNam) was in line with that; AzhwAr too, does not know anything but krishNAvathAram; this decad will not talk about anything other than the activities of krishNa. Just as thiruvadi (hanuman) said SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (my thoughts do not go towards anyone else) even rejecting emperumAn‘s para form (supreme form in SrIvaikuNta), AzhwAr too does not know anything other than krishNAvathAram.
+
+emperumAn incarnated in this world to satisfy AzhwAr who was perplexed thinking that he could not approach emperumAn and enjoy him as said in thiruvAimozhi 5.3.9 “*sENuyar vAnaththirukkum dhEvapirAn*” (the supreme lord of celestial beings, who resides in the very lofty paramapadham); he desired as mentioned in thiruvAimozhi 5.3.10 “*thol aruL nal vinaiyAl solak kUdum kol*” (Will we be able to praise him by his virtuous deeds out of his mercy?); that is -reciting his divine names is by his divine mercy. Whatever AzhwAr could not enjoy in thiruvAimozhi 5.10 “*piRandhavARum*“, emperumAn manifests all his activities in SrI vrindhAvanam, now, AzhwAr experiences them as happening in present instead of seeing them as having happened in the past. AzhwAr, meditating upon emperumAn’s act of uniting with him to sustain him \[in previous decad\] while he was going to be finished moving away from him in thiruvAimozhi 6.2 “*minnidai madavAr*“, concludes here \[joyfully\] that there is none capable like emperumAn. He experienced similar emotions in thiruvAimozhi 3.10 “*sanmam palapala*” too; what is the difference between that and this? There – the joy was simply due to AzhwAr acquiring wisdom which differentiated him from other worldly people; but here, as emperumAn approaches AzhwAr closely manifesting his qualities and lets AzhwAr enjoy them, AzhwAr becomes totally out of control, and speaks out joyfully.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

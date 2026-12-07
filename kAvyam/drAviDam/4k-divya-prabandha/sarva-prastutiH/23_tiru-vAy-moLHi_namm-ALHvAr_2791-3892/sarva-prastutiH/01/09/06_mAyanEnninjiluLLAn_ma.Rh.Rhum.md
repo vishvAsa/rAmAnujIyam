@@ -1,7 +1,6 @@
 +++
 title = "०६ मायनॆन्निञ्जिलुळ्ळान् मऱ्ऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८४ - ०६</summary>
 
 मायऩॆऩ्ऩॆञ्जिऩुळ्ळऩ् मऱ्ऱुम्यवर्क्कुम् अदुवे,  
@@ -37,7 +36,7 @@ he is in the hearts of all:
 अद्भुताश्चर्यकरनू, नन्न अन्तरङ्गदल्लिरुववनू, बेरॆयारिगादरू अदे आगुववनू, देहवू जीववू ताने आगिरुववनू, वायुवू अग्नियू ताने आगिरुववनू, अत्यन्त दूरदल्लिरुववनू, अत्यन्तसमीपदल्लिरुववनू, यारिगू ऎन्थ चिन्तनॆगू गोचरनागदवनू, परिशुद्धनू, सन्देहवन्नुण्टुमाडुववनू, भ्रान्तिकारकनू, नन्न तोळुगळ तॆक्कॆयल्लिरुववने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्याश्चर्य-स्व-चर्यो मम हृदि वसतीत्य् एतद् अन्यस्य [[कस्याप्य-|कस्या-]]
 [[यास्ते|प्यास्ते]] किं ? काय-जीवौ स्वयम् अनिल-[[शुचो|शुचौ]] एष एवाति-शुद्धः ।
@@ -47,7 +46,10 @@ he is in the hearts of all:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मायी मे हृदयस्थितः किमितरैरेवंविधस्स्यादसौ ! देहे चात्मनि मे शरीर्यनिलवयात्माऽपि दूरेऽसताम् । भक्तानां सुलभश्च दृप्तमनसां चिन्ताद्यतीतस्स्वयं शुद्धस्संशयमोहकृच्च जगतां बाहूपरिष्ठो मम ॥
+[[माया|मायी]] मे हृदय-स्थितः किम् इतरैर् [[एवं विधस्सादसौ|एवं-विधस् स्याद् असौ]]!  
+देहे चात्मनि मे [[शरीध्यनिलवक्का त्यापि|शरीर्य्-अनिल-वह्न्य्-आत्मा ऽपि]] दूरे ऽसताम् ।  
+भक्तानां सुलभश् च दृप्त-मनसां [[चिन्नातीतयं|चिन्ताद्यतीतस् स्वयं]]  
+शुद्धस् संशय-मोह-कृच् च जगतां [[बाहूपरिष्टू|बाहूपरि-स्थो]] मम ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -165,7 +167,7 @@ He is now on my shoulders firmly mounted.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:6. The Lord Śrīman Nārāyaṇa engaged with [[Nammālvār|Nammāḻvār]]**
 
@@ -259,11 +261,9 @@ Nammāḻvār, in this stanza adds, ‘the Lord Śrīman Nārāyaṇa is the sar
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मार्ज-आश्चरभूतनादवने, ऎनॆञ्जिनुळ्ळा-नन्न मनस्सि नल्लिरुववनु, मम् यवरुम्-मिक्क ऎल्लरिगू, अदुवे-हागॆये इरुत्तानो ? (इल्ल.) कायमुम्-शरीरवू, शिवनु-जीवनू, ताने तानॆ, कालुम्-वायुवू, ऎरियुम् -अग्नियू, अवने- अवने. शीर्य-(अनाश्रितरिगॆ) दूरस्थनागियू, आणिय (आश्रितरिगॆ) समिपनागियू, यवर्क्कु-ऎन्तह ज्ञानाधिकरिगू शिक्कुम् चिन्निसुवुदक्कू (मनस्सिगू), गोचरमर्ल्ल गोचरवल्लदॆ इरुवनु, तूर्य-परिशुद्धनागियू, तुयक्ष-असाश्रितरिगॆ मनःकोभवन्नुण्टु माडुववनागियू, मयर्क्ष - भ्राजनकनागियू, इरुववनु (इन्तह भगवने, ऎन्नुडैय-नन्न, तोळ् इ.र्या ऎरडु तोळु गळमेलू व्यापिसिद्दानॆ. 
-13 
-98
+[[प्र।|प्र॥]] मार्ज-[[आश्चरभूतनादवने|आश्चर्यभूतनादवने]], ऎनॆञ्जिनुळ्ळा-नन्न मनस्सिनल्लिरुववनु, मम् यवरुम्-मिक्क ऎल्लरिगू, अदुवे-हागॆये इरुत्तानो? (इल्ल.) कायमुम्-शरीरवू, शिवनु-जीवनू, ताने तानॆ, कालुम्-वायुवू, ऎरियुम् -अग्नियू, अवने- अवने. शीर्य-(अनाश्रितरिगॆ) दूरस्थनागियू, आणिय (आश्रितरिगॆ) समीपनागियू, यवर्क्कु-ऎन्तह ज्ञानाधिकरिगू शिक्कुम् [[चिन्निसुवुदक्कू|चिन्तिसुवुदक्कू]] (मनस्सिगू), गोचरमर्ल्ल गोचरवल्लदॆ इरुवनु, तूर्य-परिशुद्धनागियू, तुयक्ष-[[असाश्रितरिगॆ|अनाश्रितरिगॆ]] [[मनःकोभवन्नुण्टु|मनःक्षोभवन्नुण्टु]] माडुववनागियू, मयर्क्ष - [[भ्राजनकनागियू|भ्रान्तिजनकनागियू]], इरुववनु (इन्तह [[भगवने|भगवन्तने]], ऎन्नुडैय-नन्न, तोळ् इ.र्या ऎरडु तोळुगळमेलू व्यापिसिद्दानॆ.
 
-ता॥ (सर्वान्यरात्मनादवनु नन्न तोळुगळल्लियू सेरिद्दानॆन्दु हेळुत्तारॆ. मायाचेष्टितनाद भगवन्नने नन्न हृदयदल्लि वास माडुत्तिद्दानॆ. हीगॆये इतरर विषयदल्लि इरुत्तानो ऎन्दरॆ (इल्ल.) ताने शरीर-देव वायु-अग्नि-इत्यादि रूपनागियू, अना श्रितरिगॆ दूरस्थनागियू आश्रितरिगॆ समीपस्थनागियू, मनोवागतीत नागियू, परिशुद्धनागियू, अन्य पररिगॆ मनःशोभ, सनेह, मोहादि जनकनागियू इरुवनु इन्तह सर्वॆश्वरने, ईग नन्न ऎरडु तोळ गळमेलू कुळितिद्दानॆन्दु भाववु.
+ता॥ ([[सर्वान्यरात्मनादवनु|सर्वान्तरात्मनादवनु]] नन्न तोळुगळल्लियू सेरिद्दानॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] मायाचेष्टितनाद [[भगवन्नने|भगवन्तने]] नन्न हृदयदल्लि वासमाडुत्तिद्दानॆ. हीगॆये इतरर विषयदल्लि इरुत्तानो ऎन्दरॆ (इल्ल.) ताने [[शरीर-देव|शरीर, जीव]] वायु-अग्नि-इत्यादि रूपनागियू, अनाश्रितरिगॆ दूरस्थनागियू आश्रितरिगॆ समीपस्थनागियू, मनोवागतीतनागियू, परिशुद्धनागियू, अन्यपररिगॆ [[मनःशोभ, सनेह|मनःक्षोभ, सन्देह]], मोहादि जनकनागियू इरुवनु इन्तह सर्वेश्वरने, ईग नन्न ऎरडु [[तोळ गळमेलू|तोळुगळमेलू]] कुळितिद्दानॆन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -273,5 +273,106 @@ Nammāḻvār, in this stanza adds, ‘the Lord Śrīman Nārāyaṇa is the sar
 \(ii\) Speaking about clarity and copfusion, precision and prevarication, in the above context, it is worth mentioning the following incident by way of illustrating that devotion and conviction go hand in hand and where devotion is wanting, there doubt, ignorance and bewilderment prevail.
 
 \(iii\) Among the many listeners of Śrī Parāśara Bhaṭṭar’s scintillating discourses, there was a learned Pandit whom Bhaṭṭar, however, treated with no more than the barest ordinary courtesy. On the other hand, there was an aged Śrī Vaiṣṇava without any academic learning, whom Bhaṭṭar received with great respect and attention. A third party who felt puzzled over this marked disparity in treatment, and that too, in the reverse order, reverently approached Bhaṭṭar and prayed for clarification. Bhaṭṭar coolly replied, “You may come tomorrow as usual and watch. The parties in question will also come and I will tell you what it is”. The morning came, the Pandit first came and paid obeisance to Bhaṭṭar who, however, received him as usual with ordinary politeness; the third party was also with them by now, when Bhaṭṭar asked the learned Pandit: “Whom have you settled in your mind as the ‘Paratattva’ (ultimate Truth)?” The Pandit went about it, in a ponderous manner, full of doubts and uncertainty, quoting certain texts in favour of the Supremacy of Brahmā (who is but the demi-urge, the appointed agent for creation), some in favour of the overlordship of the All-pervading Viṣṇu and some others, establishing the Sovereign sway of Rudra (the appointed agent for destruction). Ultimately, he wound up by betraying his helplessness that, in the face of these conflicting texts, it would not be possible to arrive at any conclusion. At this stage, the aforesaid elderly person also arrived. Receiving him with great reverence, Bhaṭṭar asked: “Pray, who to you is the Ultimate Truth?” Pat came the reply, with pin-point precision: “I know of none other than Lord Śrīman Nārāyaṇa, whom you discourse about, all these days; I also know of no other truth than what you preach to us daily, namely, Śrī Rāmānuja is my sole Saviour, the Means as well as the End of my salvation”. Turning to the questioner of the previous day (third party) Bhaṭṭar said “I do hope You are now convinced that my attention to the elderly person is not misplaced. Now say, to whom I should bend”. Need it be added that the questioner was fully satisfied?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मायऩ् ऎऩ्ऩॆञ्चिऩुळ्ळाऩ् मऱ्ऱुम् यवर्क्कुम् अःते  
+कायमुम् चीवऩुम् ताऩे कालुम् ऎरियुम् अवऩे  
+चेयऩ् अणियऩ्यवर्क्कुम् चिन्तैक्कुम् कोचरमल्लऩ्  
+तूयऩ् तुयक्कऩ् मयक्कऩ् ऎऩ्ऩुटैत् तोळिणैयाऩे.  
+
+mAyan en ne'njil uLLAn maRRum yavarkkum ahdE kAyamum Seevanum tAnE kAlum eriyum avanE SEyan aNiyan yavarkkum Sindaikkum gocaram allan tUyan tuyakkan mayakkan ennuDait tOLiNaiyAnE.
+
+"ennuDait tOLiNaiyAnE - He got on to my shoulders, just as He is seated on His garuDan. He who is both my body and my soul, He who is Himself the five great elements - air, fire, etc., He who is readily accessible to the devotee and at the same time beyond the remotest comprehension of the non-devotee, He who is bent upon being together with those who have surrendered to Him and therefore has made my mind long after Him - He has now occupied my two shoulders. Has this happened to anyone else?"
+
+svAmi DeSikan captures AzhvAr's anubhavam of bhagavad samSlesham - union with emperumAn, in this pASuram through the words 'bhuja Sikhara gatam' - He has climbed on to the top of my shoulders - ennuDait tOLiNaiyAnE - just as He is seated on garuDan.
+
+Just as we want to have physical contact with the object of our liking, BhagavAn is having physical contact with His devotee whom He likes immensely. tUyan - He who does not have any other objective except to be united with His [[P226]] devotee; tuyakkan - He who keeps always stirring up the mind of the devotee by showing His kalyANa guNa-s; mayakkan - He who mesmerizes the devotee through happiness of thoughts of Him. mAyan - He who is full of wondrous acts such as these; mAyan en ne'njin uLLAn - He who is on my chest; ennuDait tOLiNaiyAnE - has now climbed on to my shoulders; maRRum yavarkkum ahdE - AzhvAr exclaims: Has anyone else had this wonderful union with emperumAn!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – AzhwAr says “bhagavAn who is sarvAntharAthmA (in-dwelling super soul of everyone), who is unreachable for non-devotees and very much reachable for devotees, gets hold of my shoulders and that is his overflowing mercy towards me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – AzhwAr says “one who is sarvAntharAthmA held on to my shoulder and engaged with me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – my  
+nenjin uLLAn – one who resides in (my) heart  
+mAyan – amazing person  
+maRRum yavarkkum – for others  
+adhuvE – can he do that?
+
+(thus being simple and indwelling soul of all)  
+kAyamum – sarIram/body  
+seevanum – AthmA/soul  
+thAnE – having everything as his prakAram (form) and thus being seemingly identical to them  
+kAlum – wind  
+eriyum – fire  
+avanE – having them as prakAram (form)  
+sEyan – being distant (for those who are not his devotees)  
+aNiyan – being close (for his devotees)  
+yavarkkum – even for those great persons  
+sindhaikkum – to meditate upon (trying on their own efforts)  
+gOcharam allan – not within the grasp  
+thUyan – having purity (to be approachable by his devotees)  
+thuyakkan mayakkan – one who creates doubts/errors in the minds (of those non-devotees)  
+ennudai – my (like how he climbs garudAzhwAr)  
+thOLiNaiyAn – stayed on my two shoulders
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Can the amazing emperumAn stay in others’ hearts like he stays in my heart? Having all types of bodies (achith) and souls (chith) as his prakAram, having wind, fire as his prakAram, he is difficult to understand for those non-devotees and easy to understand for his devotees. He is not comprehensible for even the greatest persons. He is pure (to be approachable by his devotees) and the one who creates doubts/errors in those who are not devoted to him. Such emperumAn stayed on my two shoulders just like he stays on garudAzhwAr’s shoulders.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyan en nenjin uLLAn* – What a great blessing! Such great emperumAn with amazing qualities and activities entered my heart. What a union is this which is impossible!
+- *maRRum yavarkkum adhuvE* – No one else has received what has been received by me.
+
+When questioned as to what is the benefit which you got?
+
+- *kAyamum seevanum thAnE –* All types of beings (in various forms) and the AthmAs which control those bodies are under his control.
+- *kAlum eriyum avanE* – wind and agni indicate all 5 elements (earth, water, fire, air ether); they are also his form.
+- *sEyan* – For those who try to see him with self-efforts, he is very difficult to reach.
+- *aNiyan* – For those who approach him through him,  he becomes a tool in their hands to reveal himself.
+- *yavarkkum sindhaikkum gOcharamallan* – showing the limits for the difficulty in reaching him. Even for the most intelligent persons, not only is he invisible for the eyes but also incomprehensible for the mind.
+- *thUyan* – such pure bhagavAn, for yasOdhA et al, presents himself as said in srIvishNu purANam 4.6.15 “*yadhi saknOshi…*” (if you are capable, free yourself) \[so they can even bind him and threaten him with love\].
+- *thuyakkan mayakkan* – For those who are not attached to him, he creates doubts, errors in their mind. Even with me, when I first said in thiruvAimozhi 1.5.1 “*aruvinaiyEn*” (most sinful), he let my mind wander around and then mingled with me and made me say in thiruvAimozhi 1.5.5 “*un thEnE malarum thiruppAdham serumARu*” (let me be at your lotus feet which is the source of honey).
+- *ennudaith thOLiNaiyAnE* – He stayed on my shoulder like staying on garudAzhwAr’s shoulder.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ वैगुन्दनादन् ऎनवल्विनैमाय्न्दर"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४७ - ०७</summary>
 
 वैगुन्दनादन् ऎनवल्विनैमाय्न्दर  
@@ -14,7 +13,7 @@ title = "०७ वैगुन्दनादन् ऎनवल्विनै
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वैकुण्ठ-नाथं मम प्रबल-कर्म-नाशाय निश्शेषम्, यतमानं कुन्दं स्वात्मानं मां कृत्वा मया स्वम् । वैकुण्ठत्वेन स्तोतुम् उदार-मधुर-काव्यं, कृतवन्तं कुन्दं कस्मिन् काले चिन्तयित्वा तृप्तो भवेयम् । ॥ ७ ॥
 </details>
@@ -33,7 +32,7 @@ even if I praise him forever in sweet poems.
 वैकुण्ठदल्लिरुव स्वामियु ई संसारदल्लिरुव नन्न विषयदल्लू ऎष्टॊन्दु प्रीति, अक्करॆ हॊन्दिद्दानॆ. नन्न बलवाद कर्मगळॆल्लवू ऒन्दू इल्लदन्तॆ नाशमाडि, नन्नन्नु कुन्द पुष्पदन्तॆ परिपूर्ण शुद्धनागिरुव तन्नन्तॆये माडि, बहळ कीळुमट्टदल्लिरुव नन्नअज्ञान मुन्ताद ऎल्ला दोषगळू इल्लदन्तॆ निर्दोषनन्नागिमाडि, नन्निन्द अवनस्तोत्रवन्नु माडिसिद्दानॆ. हागॆ माडि सिद्दरिन्द अवन हॆम्मॆयू, महिमॆयू हॆच्चागुमदॆन्दॆणिसि, ताने उदारभावदिन्द, मधुरवाद कवित्ववन्नु नन्निन्दमाडिसि, महोपकार माडिद्दानॆ. हीगॆ हाडुमदरिन्द अवनिगॆ अन्दरॆ तनगे लाभवॆन्दॆणिसुव स्वामियन्नु ध्यानमाडि, नानुऎन्दिगॆ तृप्ति हॊन्दुवॆनु? ऎन्दू आगलारॆनु ऎम्बुदे अर्थ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मम प्रबल-पाप्मनां निहतये तु वैकुण्ठ-पः
 कृतोद्यम-मतिं शुचिं मद्-अविना-भवं तं मया ।
@@ -85,13 +84,13 @@ And putting me on a par with Him, mingling freely.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 मां, परमोदारं निरतिशय-भोग्यं काव्यं गापितवतो महोपकारकस्य, इमं काल-तत्त्व-पर्यन्तम् अनुभूयापि तृप्तो न भवेयम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 वैकुण्ठनाथम् — उपकृतवान् मया सह संश्लेषं कर्तुं स्थातंक इत्यहं स्वस्थ स्तिष्ठामि किम् ? विस्मृतिशून्यामराधिपतिरेकस्य संसारिण उपरि पतति चेत्कथं स्वस्थेन भवित- व्यम् ? 'लोकनाथः पुरा भूत्वा सुग्रीवं नाथमिच्छति' (रा॰ कि॰ ४.१८) इत्येतस्मादप्युपरिष्टात्किलेदं भवति । श्रीसुग्रीवमहाराजनाथकत्वस्य योग्यतासम्पादनं किल पूर्व लोकनाथत्वम् । लभतां न लभतां वा, प्रथममिच्छां करोति । अलभ्ये विषये किलेच्छा बर्तते । ' स रामो वानरेन्द्रस्य प्रसादमभिकांक्षते' (रा॰ कि॰ ४.१८) इव जातम् । मम प्रबलकर्मनाशाय निश्शेषम् - प्रबल- कर्म निवृत्तिर्भवत्वित्य तिष्ठतो मम । अज्ञाननिवृत्तिमत्यानन्दं दत्तवानित्येवोक्तं किल । मम दत्तवानिति वक्तुं कृपायाः पूर्वं स्वमेकं सन्तं नापश्यत्किल । 'असन्नेव स भवती'- त्युक्तप्रकारेण स्थितिः किल प्राक् । प्रबलकर्मनाशाय - निश्शेषम् - सर्वशक्तिना स्वेन वा कर्तुं शक्यते किम् ? । नाशाय निश्शेषं यतमानं कुन्दम् — मत्प्रबल विरोधिनिवर्तक- शुद्धियोगवन्तम् । 'दासानां निवर्त्यासुरान् पापानि प्रापयन्कुन्द' (स॰ २.६.१) इत्युक्त ं किल । मुकु- न्देति नाम्नि प्रथमाक्षरं विहाय कुन्दमित्युक्तमिति वा । अथवा, कुन्द इति श्रीनाम | 'कुमुदः कुन्दरः कुन्द' इति श्रीनामसु कुन्द इति पठितं किल । आश्रितेषु पक्षपातं कृत्वा तैः कृतानि पापान्यनाश्रितेष्वारोप्य ताननुभावयितुमुपयुक्तः शुद्धियोगोऽत्रोच्यते । स्वा- त्मानं मां कृत्वेति-मां स्वसदृशं कृत्वेत्यर्थः, स्वार्थ कृत्वेति वा । मया स्वं वैकुण्ठत्वेन स्तोतुम् -- पिता पुत्रायैकां गां जलधारापूर्वकं दत्त्वा पुनश्च तस्माज्जलधारापूर्वकं तामादत्ते चेद्यथा भवति तथा भवतीदमपि । वैकुण्ठत्वेन स्तोतुम् - नित्यविभूतिः किल सा; तथा- सत्यपि, अनेन कृतेन स्तोत्रेण सा विभूतिः स्वस्य संजातेत्यनुसन्दधाति । आत्मवस्तुनो नित्यत्वेऽपि 'असन्नेवे 'ति 'सन्तमेन' मिति चोच्यते यथा । 'अमुकस्य वाचा काव्यगानानन्तरं स वृद्धिमवापेत्युच्यते किल; तथैव, अनेन स्तुतिकरणानन्तरं स्वस्य तस्यां विभूतौ स्थिति- जतेति स्मरंस्तिष्ठति सः । उदारमधुरकाव्यमित्यादि - उदार भोग्य काव्यानि गोत्वा, तत्र
 
@@ -102,7 +101,7 @@ And putting me on a par with Him, mingling freely.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मुझ से परम उदार सुमधुर काव्य का गान कराने वाले महोपकारक सर्वेश्वर का सर्वदा अनुभव करके भी मैं कभी तृप्त नहीं हो सकूँगा; यह विषय, इस गाथा से वर्णन किया जारहा है ।
 
@@ -161,5 +160,85 @@ And putting me on a par with Him, mingling freely.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord of the Universe, Chief of the exalted Celestials has condescended to shed His limitless grace on a great sinner, and cleanse him throughly, making him pure like Him. And what more? The regenerated Āḻvār, of immaculate purity, is made by Him to sing His heavenly glory and grandeur to His great delectation. It is indeed amazing that the Lord should feel that He flourishes only as a result of the Āḻvār’s laudation; this is akin to a father, who gifted away a cow to his son, getting back the same cow as the latter’s gift. So great is the Lord’s loving condescension that the Āḻvār can’t but muse over it endlessly. Even so, he cannot do adequate justice, seeing that the span of life is much-too-short while the magnitude of the favours heaped on him by the Lord is much-too-large.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “For this great favour of using me as a tool to sing this infinitely enjoyable poems, I will not be satisfied even if I enjoy him forever”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaigundha nAdhan – Having the greatness of being SrIvaikuNtanAtha
+
+(the hurdles to enjoy him)  
+val – very strong  
+en vinai – my sin  
+mAyndhaRa – to destroy  
+sey – doing  
+kundhan – having the nature  
+thannai – him  
+ennAkki – making him to be understood by me  
+ennAl – having me as a tool  
+thannai – he who is having such greatness  
+vaigundhanAga – not to cause any blemish for his nature  
+pugazha – to praise  
+vaN – magnanimously  
+thIm – sweet  
+kavi – poem  
+sey – to do  
+kundhan – having the nature of favouring  
+thannai – him  
+sindhiththu – think  
+ennAL Arvan – when will I get satisfaction?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having the greatness of being SrIvaikuNtanAtha, emperumAn had me as a tool, making him to be understood by me, having the nature of destroying my very strong sin, having such greatness of favouring me to sing magnanimous, sweet poem to praise him and not to cause any blemish for his nature; when will I get satisfaction by thinking about such emperumAn? Implies, that he will never get full satisfaction. “*valvinai mAyndhaRach chey kundhan*” is also explained as one who has the weapon named “*kundha*” to eliminate the enemies. “*kavi sey kundhan*” is also explained as one who is pure in nature, like “*kundha*” flower.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigundha nAdhan* – Should I be satisfied that the one who favoured me is at par with me? How can I stay calm when the leader of nithyasUris comes and pursues me, who is a samsAri? It is even greater than what is explained in SrI rAmAyaNam kishkindhA kANdam 4.18 “*lOkanAtha: purA bhUthvA sugrIvam nAtham ichchathi*” (One who is the lord of the universe, is now desiring to have sugrIva as his leader). He first became lord of the universe to qualify to have SrI sugrIva mahArAja. Whether he attains it or not, he desired for that. Usually, one desires for unattainable goals only. As said in  SrI rAmAyaNam kishkindhA kANdam 4.21 “*sarAmO vAnarEndhrasya prasAdham abikAnkshathE*” (Such SrI rAma desired with noble thoughts, the grace of sugrIva).
+- *en val vinai mAyndhaRa* – Me who does not desire to eliminate my very strong sin.He said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (mercifully bestowed unblemished knowledge and devotion) and did not say “mercifully bestowed unblemished knowledge and devotion **to me**” since he did not see himself as an entity before receiving that mercy; the previous state is explained as in thaiththirIya upanishath “*asannEva bhavathi*” (he does not exist).
+- *val vinai mAyndhaRa* – The sin is so strong that one would wonder whether even the omnipotent lord can remove it.
+- *mAyndhaRach chey kundhan* – One who was having the ability to eliminate my strong enemy; it is said in thiruvAimozhi 2.6.1 “*adiyArkkuth thIrththu asurarkkuth thmaigaL sey kundhA*” (He destroys the cruel sins for those who are his servitors, passes them on to those demoniac individuals causing them disaster). It can be construed that “*mukundhA*” is cut short in the beginning \[thamizh grammar – thalaik kuRai\]. Alternatively kundhan could be considered as a divine name of emperumAn. As seen in SrIvishNu sahasranAmam “*kumudha: kundhara: kundha:*“, kundhan is a divine name of emperumAn. It is explained there \[in sahasranAmam\] as his great ability of his partiality towards his devotees which makes him collect the vices of his devotees and place them on the demoniac persons. “*thannai ennAkki*” implies two meanings – making him \[AzhwAr\] at par with emperumAn and making him \[AzhwAr\] fully exist for emperumAn.
+- *ennAl thannai vaigundhanAgap pugazha* – emperumAn‘s action is similar to that of a father who gives a cow through charity to his son and will get it back from the son as charity.
+- *vaigundhanAgap pugazha* – paramapadham is called nithya vibhUthi (which always exists); but still he thinks that he acquired it due to AzhwAr‘s praises. This is similar to how AthmA is explained in thaiththirIya upanishat as “*asannEva*” (non-existing) and “*santhamEnam*” (to be existing), while AthmA is eternal. It is seen \[in the world\] that “one becomes great due to being praised by so and so person”; similarly, emperumAn thinks that only after AzhwAr’s praises, he feels comfortable in paramapadham.
+- *vaN thIm kavi …* – One who is having the purity of singing poems which are magnanimous and sweet, and considers such praises as his desired results. As said in thiruvAimozhi 1.1.1 “*thuyar aRu sudaradi*” (the divine feet which eliminate sorrow), his sorrows became eliminated after being sung by AzhwAr. Once AzhwAr’s sorrows were eliminated, emperumAn thought that he himself had sorrow and got that sorrow eliminated. When the body becomes afflicted with some disease, it is the soul which suffers \[bhagavAn being the soul of everyone/everything hence anguishes\]. SrI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu manushyANAm” *(He feels the pain of the suffering of lowest of humans) – would he be anguished when his divine consorts in their private quarters or his mothers become anguished? “*manushyANAm bhruSam bhavathi dhu:kitha:*” (the pain of the suffering of lowest of humans). He is not just anguished, but he feels like an elephant which gets stuck in mud. “*dhu:kithO bhavathi*” – for them, they will feel the pain one day but will be healed the next day; but he will feel the pain freshly every day. If the disaster is for the individual, should the resulting sorrow also be for the same individual? Why is emperumAn anguishing here? emperumAn thinks “His suffering is not due to his carelessness but my carelessness” and hence he will feel the anguish freshly everyday. It is said in SrI rAmAyaNam AraNya kANdam 10.10 “*hrIrEshA hi mamAthulA*” (this is a great shame for me). emperumAn feels more shame than the AthmA.
+- *ennAL sindhiththu ArvanO* – His favour is so great; there is not enough time to show the gratitude; what will I do? After leaving this body, as one will be immersed in experiencing emperumAn, there will not be enough time to show the gratitude; the time we are here, there is not enough time; his favour is great; what will I do?
+</details>
 </details>
 </details>

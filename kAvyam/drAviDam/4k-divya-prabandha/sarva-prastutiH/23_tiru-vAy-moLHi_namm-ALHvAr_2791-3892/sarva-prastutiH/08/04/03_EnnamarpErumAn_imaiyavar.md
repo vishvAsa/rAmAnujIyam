@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नमर्पॆरुमान् इमैयवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९८ - ०३</summary>
 
 ऎन्नमर्पॆरुमान् इमैयवर् पॆरुमान् इरुनिलमिडन्दवॆम्बॆरुमान्  
@@ -14,7 +13,7 @@ title = "०३ ऎन्नमर्पॆरुमान् इमैयवर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मद्-अनुकूल-स्वामिनो ऽनिमिषाणां स्वामिनो महा-पृथिवीम् उद्धृतवतो मत्-स्वामिनः, प्राचीन-प्रबल-पापानां सर्वेषां नाशाय मां नियमयतो मत्-स्वामिनः । दक्षिण-दिग्-अलङ्कारे [[तिच्हचङ्गनूरिति|तिरुच्चङ्गनूर् इति]] [[तिरुचित्तातीरे|तिरुचित्तार्-तीरे]] पश्चिम-भागे, स्थितस्य मत्-स्वामिनश् चरणौ विहाय शरणं चिन्तायाम् अप्य् अन्यन् नास्ति मम ॥ ३ ॥
 </details>
@@ -35,7 +34,7 @@ except the two feet of my dear god of Thiruchengundrur
 on the bank of Thiruchitraru that ornaments the southern land.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातरैर् उत्तरार्ध एवं पठनीयः —
 मञ्चेषु योद्धृ-नृप-निष्क्रान्तये विहित-हर्म्य-स्थ-कंस-निहति-
@@ -95,13 +94,13 @@ Of Tiruccheṅkuṉṟūr Tirucciṟṟāṟu, the beaming jewel of the south.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 श्री-वाराहो भूत्वा प्रलयाक्रान्तां भूमिम् उद्धृत्य तिरुच्चङ्गनूरि स्थितस्य तस्य चरणौ विना अन्यो मनोरथे ऽपि मम शरणं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[मदनुक लस्वामिनोऽनिमिषाणां|मद्-अनुकूल-स्वामिनो ऽनिमिषाणां]] स्वामिनः - विस्मृति-शून्यामराधिपतिः सन् ममानुकूल-स्वामित्वेन वर्तमानः । नित्यसूरीणां स्वस्मिन् स्नेहित्वेन [[स्थिति|स्थितिं]] प्रदर्श्य, मां निवृत्त-भयं कृत्वा मम शेषत्वं निर्वर्तितवान् । महापृथिवीम् इत्यादि - - प्रलयाक्रान्तां महा-पृथिवीम् उद्धृतवतः स्वस्य सामर्थ्यं प्रदर्श्य मां दासतया स्वीकृतवान् । प्रलयाक्रान्ता भूमिर् इव 
 
@@ -111,7 +110,7 @@ Of Tiruccheṅkuṉṟūr Tirucciṟṟāṟu, the beaming jewel of the south.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवराह रूप से प्रलयाक्रान्त भूमि का उद्धार करके निरुचङ्गनूर में आकर विराज- मान सर्वेश्वर के श्रीचरणों को छोड़कर मेरे चिन्तन में भी दूसरा कोई रक्षक नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -171,5 +170,94 @@ Of Tiruccheṅkuṉṟūr Tirucciṟṟāṟu, the beaming jewel of the south.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is the Master of the exalted Celestials and that proclaims His Supremacy; but then, He is also the Master of the Āḻvār, the lowliest of the lowly and this brings out His amazing simplicity. The Lord could enlist the Āḻvār as His vassal, by revealing unto him His great prowess as the Sustainer and Redeemer of the universe, during and after the deluge, respectively; the Āḻvār, therefore, seeks refuge at His feet and his mind cannot turn towards any one else.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “I don’t have even in my mind any other refuge than the divine feet of emperumAn who is mercifully standing in thiruchchengunRUr after mercifully rescuing earth from the ocean of deluge”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+imaiyavar – for nithyasUris  
+perumAn – like being the lord  
+en – for me  
+amar perumAn – being the matching lord  
+iru nilam – the great earth  
+idandha – one who dug out and lifted up (to not get caught in the danger of deluge)  
+emperumAn – being my lord
+
+(similarly)  
+munnai – ancient \[since time immemorial\]  
+val – strong  
+vinaigaL – sins  
+muzhudhu – all  
+udan – at once  
+mALa – to be destroyed  
+ennai – me  
+ALginRa – mercifully accepting my service  
+emperumAn – being the one who has greatness  
+then thisaikku – for southern direction  
+aNi – as decoration  
+koL – considered  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARRangarai – on the banks of thiruchchiRRARu  
+mIpAl – on the western direction  
+ninRa – in the beauty of standing posture  
+emperumAn – one who enslaved me, his  
+adi – divine feet  
+allAl – other than  
+enakku – my  
+ninaippilum – even while thinking  
+piRidhu – anything else  
+saraNam – refuge  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is my matching lord just as he remains the lord of nithyasUris, dug out and lifted the great earth, having greatness of mercifully accepting my service to at once destroy the ancient, strong sins of mine; he is having a beautiful standing posture in the western direction on the banks of thiruchchiRRARu in thiruchchengunRUr which is considered as a decoration for the southern direction, using which he enslaved me; other than such emperumAn’s divine feet, even while thinking, I have no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en amar perumAn imaiyavar perumAn* – He is being the lord of nithysUris and my matching lord. One who eliminated my fear and conducted my servitude by manifesting how nithyasUris are caring for him.
+- *iru nilam …* – One who manifested his ability in protecting the great earth which was consumed by deluge, and enslaved me. AzhwAr is saying that emperumAn manifested his act of rescuing the earth to highlight that everyone is under his protection, and eradicated AzhwAr’s fear.
+- *munnai …* – The lord who eradicated the ancient, strong sins with their impressions and enslaved me. AzhwAr is saying that emperumAn manifested his beauty, valour etc and enslaved him by eradicating all the fears he previously had. Here valvinai indicates “great loving devotion” since that was the factor which caused AzhwAr to fear thinking “what will happen to emperumAn who is omnipotent?”.
+- *then thisai …* – The abode which is the decoration for the southern direction which was despised by Aryas (great personalities) \[due to this region being infested with atheism even back in olden days\].
+- *mIpAl ninRa emperumAn* – His presence in the western direction is a cause for greatness as per AzhwAr and the reason for the eradication of fear for him. His supremacy is depending on the direction \[being the lord of paramapadham, the higher world, highlights his supremacy\].
+- *adi …* – Even in my thoughts, there is nothing other than his divine feet, which will be considered as refuge.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ माय् त्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४८ - ०४</summary>
 
 माय्त्तल् ऎण्णि वाय्मुलै  
@@ -18,7 +17,7 @@ title = "०४ माय् त्त"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 हिंसनं विचार्य मुखे स्तनं दत्तवत्या वञ्चक-पिशाच्याः प्राणम्, संहृतवन् गोप-मायिन् वामन ! माधव । [[पुष्पणीतलमालामादाय|पुष्प-शीतल-मालाम् आदाय]] त्वां समये न सेवितवान् तथापि तव, पुष्प-शीतल-मालावद् दीर्घ-किरीटस्य धार्या माला मम प्राण एव ॥ ४ ॥
 </details>
@@ -38,7 +37,7 @@ that I give you to adorn your tall crown:
 कॊल्लुवुदक्कागि ऎणिसि, बायल्लि मॊलॆयन्नु इट्ट मायावियाद राक्षसिय प्राणवन्नु \(हीरि\) मुगिसिद गोवळने, आश्चर्यकारिये, वामनावतारिये, माधवने, तम्पाद हूविन मालॆयन्नु समर्पिसि, निन्नन्नु हॊत्तुहॊत्तिगॆ ऎरगि पूजिसुवॆनादरू निन्न तम्पाद हूविन हारवन्नु धरिसिरुव उन्नतवाद किरीटक्कॆ अलङ्करिसिरुव हूविनहारवॆम्बुदु नन्न प्राण्वे \(आत्मवे\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्वा संहृतिम् आस्य-दत्त-स-विष-स्तन्याः पिशाच्या असून्
 [[! ! ! விளக! । ज|??]]
@@ -137,13 +136,13 @@ You hold dear like the garland on Your crown high?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 पूतनादिनिरसनसमये श्रम-निवृत्तये शिशिरोपचार-करण-योग्यतावान् न अभवम्, तथापि शिशिरोपचारं विना स्थातुम् अशक्य-सौकुमार्यस्य श्री-विग्रहस्य समर्पणीया माला मम सत्तैव जातेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 हिंसनं विचार्य - तस्या [[उद्देश्यप्रकारोऽवश्यं|उद्देश्य-प्रकारो ऽवश्यं]] केषाञ्चिन् मङ्गलाशासन-निदानं जातम् । अमुकस्य [[हिंसनमित्यनुक्तत्वात्|हिंसनम् इत्य् अनुक्तत्वात्]] - [[जगदुपसंहारं|जगद्-उपसंहारं]] कर्तुं किल सा [[निश्चित्यागतेत्याह;|निश्चित्यागतेत्य् आह;]] [[शरीरिणो बाधने|शरीरिणो बाधने]] शरीरं स्वत एव नश्येत्; प्राणे बाधने प्रत्यवयवं बाधा न कर्तव्या, 'लोकानां सर्वेषामेकः प्राणः' (स॰ ८.१५) खलु । 'अस्मान् [[हन्तु ं|हन्तुं]] न संशयः' (रा॰ यु॰ १७.५) इत्य् अवदत् खलु महाराजः । मुखे स्तनं दत्तवत्याः -- तन्मुखे विष-प्रयोगः स्वमुखे विष-प्रयोगवदस्य भासते, अतो दत्तवत्या इत्य् आह । वञ्चक-पिशाच्याः - [[जन्मप्रयुक्तज्ञाना 'शोपरि,|जन्म-प्रयुक्त-ज्ञानांशोपरि]] [[वंचनपराप्या- गता|वञ्चन-पराप्य् आगता]] । तच्च - पिशाच-रूपेणागमनं विना, मातृ-रूपेणागमनम् । 'मातृ-रूपेणागता पिशाची' (पेरियति॰ मो॰ १.५.६) इत्य् उक्तम् । प्राणं संहृतवन् - तद्-उद्देश्यं तस्याम् एव पर्यवसन्नम् । गोप-मायिन् - आश्चर्य-शक्तियुक्तगोप ! अयम् अपि पुत्रः सन् एव पिशाची-स्तनम् अपिबत्, साऽपि माता सती स्तनम् [[मदातु|अदातुं]] वस्तु-स्वभावेन ममार । वामन - तस्मिन् अवतारे, पूतनायां स्तनं दत्तवत्यां तत्-प्रत्य्-औषधत्वेन स्तनं दातुम् एका माताऽस्ति तत्र, 'क्रूर-स्तनं पीतवन्तं निवर्त्य गोपी पाययितुं
 
@@ -156,7 +155,7 @@ You hold dear like the garland on Your crown high?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यद्यपि मैं, पूतना प्रभृति विरोधियों के निरास काल में प्रभु की थकान को दूर करने के लिये व्यजन डुलाने लायक नहीं बन पाया; फिर भी उस उपचार के अनुरूप अति सुकुमार श्रीविग्रह के धारणयोग्य माला, मेरी सत्ता ही बन गई है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -219,5 +218,91 @@ You hold dear like the garland on Your crown high?
 ता॥ (पूतनॆयॆम्ब वञ्चकवेषवुळ्ळ राक्षसियन्नु ध्वंसमाडिद गोपकुलतिलकने ! वामनने ! माधवने ! निन्नन्नु नानु तक्कन्तॆ सकालदल्लि आराधिसदॆ इद्दरू निन्न दिव्यकिरीटक्कॆ नन्न प्राणवु ईग मालॆयन्तॆ अलङ्कार रूपवागिदॆयष्टॆ ! (नीनु हीगॆ नन्न प्राणवन्नु वशीकरिसि इरुत्तीयॆ-ऎन्दु भावव) 
 388 
 (28) कण्णि
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr becomes pleased thinking “My prANa (vital air) has become the suitable pampering tool for your fatigue after performing activities such as accepting milk from \[demoniac\] pUthanA and so on, and for the tenderness of yours, who is Sriya:pathi (lord of SrI mahAlakshmi)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For you who is Sriya:pathi, who has enslaved me completely by killing pUthanA who is anukUla Sathru (enemy in disguise), my prANa became the distinguished decoration on your divine head”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “Though I could not pamper you to remove your fatigue during the killing of pUthanA et al, for your tender divine body which cannot survive without pampering, my existence itself is the suitable garland”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyththal – to finish  
+eNNi – thinking  
+vAy – in the divine mouth  
+mulai thandha – placed her breast  
+mAyam – having a motherly form (which is favourable)  
+pEy – evil demon’s  
+uyir – prANa (vital air)  
+mAyththa – finished  
+Ayan – without any deficiency in “cowherd child” qualities  
+mAyanE – Oh amazing emperumAn!  
+vAmananE – blessing me to see vAmanAvathAram (where he manifested his lordship over the whole universe and showed that everything is fully dependent on him)  
+mAdhavA – Oh one who established (your natural) Sriya:pathithvam (being the lord of SrI mahAlakshmi)!  
+unnai – you (who is the destroyer of enemy in disguise)  
+pU – with distinguished flowers  
+thaN – cool  
+mAlai koNdu – with garlands  
+pOdhu – according to the situation  
+vaNangEnElum – even though I did not get to worship you  
+nin – your  
+pU – abundant flowers  
+thaN – fresh  
+mAlai – decorated with garland  
+nedu – tall (revealing the supremacy over everyone)  
+mudikku – for the divine crown  
+punaiyum – worn as decoration  
+kaNNi – garland  
+enadhu uyirE – my prANa (vital air, life)!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazing emperumAn who finished the life of the evil demon who was having a (favourable) motherly form and place her breast in your divine mouth thinking to finish you, who is without any deficiency in “cowherd child” qualities! Oh you who is blessing me to see vAmanAvathAram! Oh one who established (your natural) Sriya:pathithvam! Even though I did not get to worship you with cool garlands and flowers, my prANa (vital air, life) is the garland which is worn as decoration for your tall divine crown which is decorated with garland made of abundance of flowers!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyaththal eNNi* – Looking at her intentions while approaching krishNa, it is natural that there is need for some one to care for him. Since there is no mention of who is to be finished in “*mAyththal eNNi*” (thinking to finish), AzhwAr is saying “She came to finish the whole universe”; when the soul is destroyed, the body will naturally be destroyed; when the life itself is attacked, one need not attack each limb; he is the singular soul of the entire universe. sugrIva on seeing vibhIshaNa with his assistants said in SrI rAmAyaNam yudhdha kANdam 17.5 “*asmAn hanthum na samSaya:*” (to kill us, there is no doubt).
+- *vAy mulai thandha* – AzhwAr is saying “*thandha*” (gave) since pUthanA trying to breast-feed the poison to krishNa made AzhwAr feel as if she gave it to AzhwAr himself; alternatively, “*thandha*” and “*koduththa*” can be simply treated as synonyms and is simply explaining that she breast-fed poison to krishNa.
+- *mAyap pEy* – Not just evil by birth, she also came in disguise. That is, instead of coming in her real form, she came in a motherly form as said in periya thirumozhi 1.5.6 “*thAyAy vandha pEy*” (the demon which came in the disguise of mother).
+- *uyir mAyththu* – Whatever she came to take \[krishNa’s life\], he did that \[took away her life\] to herself.
+- *Aya mAyanE* – Oh amazingly capable cowherd! He accepted the milk as a toddler; she too gave him milk like a mother; just by the nature of things \[bhagavAn and her enmity towards him\], she died.
+- *vAmananE* – At least in krishNAvathAram, if pUthanA breast-feeds poison, there is a real mother who can give antidote to him there. mUnRAm thiruvanthAdhi 74 “*vengongai uNdAnai mIttu Aychchi UttuvAn, than kongai vAy vaiththAL sArndhu*” (Mother yaSOdhA rescuing krishNa from pUthanA who gave her hot \[evil\] breast, placed her breast in his mouth\], mUnRAm thiruvanthAdhi 29 “*pEychchi pAl uNda perumAnaip pErththu eduththu, Aychchi mulai koduththAL anjAdhE*” (grabbing krishNa from the demon from whom he was drinking milk, without any fear, mother yaSOdhA gave milk”. Another explanation – after giving birth to krishNa, his mother and father were engaged in thapas \[were not paying attention\], so he himself chases down the demons \[and kills them\]. When he goes after the enemies, it creates fear in the devotees’ hearts. This is what is done in periya thiruvanthAdhi 16 “*sIrAl piRandhu siRppAl vaLarAdhu, pEr vAmanan AgAkkAl pErALA!*” (Oh great personality! if you did not take birth as vAmana who did not have wealthy traditions while being born …).
+- *mAdhavA* – As said in a proverb “*thInAL thiruvaudaiyArkku illai*” (those who have SrI mahAlakshmi, have no inauspicious days\], he escaped these dangers to embrace her. Even when there is no danger, they like to sing mangaLASAsanam (well-wishes) to the togetherness of periya pirAttiyAr and periya perumAL; those caring persons \[AzhwArs\] said in thiruppallANdu 2 “*vadivAy nin vala mArbinil vAzhginRa mangaiyum pallANdu*” (Long live, you who is having SrI mahAlakshmi in your beautiful right chest).
+- *pUth thaN mAlai koNdu* – With cool flower garlands. Though I did not get to fall at your divine feet and serve you during the times of pUthanA et al.
+- *ni pUth thaN mAlai nedu mudikku* – For your divine crown which reveals your supremacy over everyone which cannot survive without cool flower garland, my prANa/saththai (life/existence) is the desired garland.
+</details>
 </details>
 </details>

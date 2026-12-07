@@ -1,7 +1,6 @@
 +++
 title = "०१ नङ्गळ्वरिवळैयायङ्गाळो\\! नम्मुडैयेदलर्मुन्बुनाणि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७४ - ०१</summary>
 
 नङ्गळ्वरिवळैयायङ्गाळो\! नम्मुडैयेदलर्मुन्बुनाणि  
@@ -14,7 +13,7 @@ title = "०१ नङ्गळ्वरिवळैयायङ्गाळो\
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[अस्मद्रे खावद्वलयसख्यो|अस्मद्-रेखा-वद्-वलय-सख्यो]] ह्य् [[हास्मच्छत्रूणां|अस्मच्-छत्रूणां]] पुरतो लज्जित्वा, युष्माकं मयैकां वक्तव्यां वार्ताम् अवलोकयामि कुत्र अपि द्रष्टुं न [[शक्नोऽमि|शक्नोमि]] । [[शंखा|शङ्खाः]] [[गलिताश्छायया|गलिताश् छायया]] विहीनाऽस्मि विशाल-स्तनौ विवर्णौ जाताव् आर्ताऽस्मि, क्रूराक्षि-पक्षि-नेतारं मन्-नायकं [[वेंकटनायकमाशास्य|वेङ्कट-नायकम् आशास्य]] गत्वा ।। १ ।।
 </details>
@@ -36,7 +35,7 @@ and I am searching for him.”
 ईग आऴ्वाररु मत्तॆ नायकीभाववन्नु ताळि, सखियरॊडनॆ हेळिकॊळ्ळुत्तारॆ. ’नन्न सखि यरे\! नीम कैयल्लि हाकिकॊण्डिरुव बळॆगळल्लि रेखॆगळिद्दु, अम निम्म कैगळल्लि ऒप्पवागि कुळितिवॆ. आदरॆ ईग निम्ममुन्दॆ नाचिकॆपट्टरू नानु हेळलेबेकाद मातॊन्दिदॆ. हेगॆ हेळबेकॆन्दु तिळि यलारदवळागिद्देनॆ. ईगहेळुत्तेनॆ नन्नकैगळल्लिरुव बळॆगळु अत्यन्तसडिलवागिद्दु, कैगळिन्द जारिवॆ. अन्दरॆ नन्नकैगळु कृशवागिवॆ. अदेकॆगॊत्ते? नानु तिरुमलॆयल्लिरुव वेङ्कटेश्वरनन्नु आसॆपट्टु अवनन्नु नोडलु तिरुमलॆगेहोदॆ. अवनु क्रूरदृष्टियुळ्ळ गरुडन मेलेरि कुळिति द्दानॆ. ऎल्लरू तन्नन्नु बन्दु आश्रयिसबेकॆन्दु अवनू आसॆपडुत्तानॆ. आ वेळॆगागले अवन विरह दिन्द नानु बहळ कृशळागिहोगिद्दॆ. कैयिन्द बळॆगळु बिद्दुहोदम. बङ्गारद बण्णमळ्ळ नानु ईग बण्णवन्नु कळॆदुकॊण्डु निस्तेजळादॆ. दृढवागिद्द नन्नस्तनगळीग सडिलगॊण्डिवॆ. नानीग दुर्बलळागिद्देनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आस्माका ! हा ! वयस्या ! धुरि शुभ-वलया ! लज्जिता ऽस्मद्-रिपूणां
 युष्माकं वाच्यम् एकं वचनम् इह मया चिन्त्यते क्वापि नेक्षे ।
@@ -89,20 +88,20 @@ With the colour off my breasts, I just became jaded.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 [[सखीजना,|सखी-जनाः,]] "अस्नेहिनाम् अग्रे किल लज्जा कर्तव्या, अस्माकम् अग्रे लज्जां किम् इति करोषि ? तव वर्तमानां दशां वदेत्य् अवदन् ; अन्येषाम् अपनुत्य युष्माकं वक्तव्यां [[वार्ता|वार्ताम्]] पश्यन्त्य् एकाम् अपि न पश्यामीत्य् आह" ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[अस्मद्रे' खावदलय|अस्मद्-रेखा-वलयाः]] - पूर्व युष्माकम् अस्माकं [[चाविशेषेण|चाविशेषेण]] सर्वासां विद्यमानानि वलयानि । 'एकं दुःखं सुखं च नौ' (रा॰ कि॰ ५.१८) इति सुख-दुःखे [[एकतयोक्तवत्यो|एकतयोक्तवत्यो]] [[यूयमनुष्ठानसमये|यूयम् अनुष्ठान-समये]] भिद्यध्वे । [[इदानीमनुष्ठाने|इदानीम् अनुष्ठाने]] भेदः को वा ? इति चेत्, हस्ते न पश्यामः किम् ? अहम् [[शंखशून्याऽतिष्ठम्|शङ्ख-शून्या ऽतिष्ठम्]], यूयं [[शंखवत्यस्तिष्ठथ|शङ्खवत्यस् तिष्ठथ ।]] [[रेखावदलय|रेखा-वलयाः -]] [[रेखाविशिष्टवलयेत्यर्थः|रेखा-विशिष्ट-वलया इत्य्-अर्थः]], [[दर्शनीयवलयेति|दर्शनीय-वलयेति]] वा । [[रेखाशब्देन सौन्दर्यमुच्यते|रेखा-शब्देन सौन्दर्यम् उच्यते ।]] एतां धारयितुं ता अपि प्रयासेन वलयानि धृत्वा तिष्ठेयुः किल । [[स्वामिनीविश्लेषसमये|स्वामिनी-विश्लेष-समये]] स्वामिनो ऽपि 'स्वस्य रक्षण-[[च्युत्याssगत'|च्युत्या ऽऽगतम्']] इति हेतोः [[शैौशिल्यस्य|शैशिल्यस्य]] [[द्विगुणत्वेऽपि|द्विगुणत्वे ऽपि]] स्वामी [[शिथिलीभवेदिति|शिथिली-भवेद् इति]] स्वस्य शैशिल्यं न भासेत यथा तथा बाल-स्वामी धृतिं [[प्राप्यातिष्ठत्|प्राप्यातिष्ठत्,]] [[तथैता|तथैता]] अपि धृत्वा [[तिष्ठेयु- वलयानि|तिष्ठेयुर् वलयानि ।]] [[सख्यो|मत्सख्यो]] हा - [[सखीष्वपि|सखीष्व् अपि]] तारतम्ये [[सत्यपि|सत्य् अपि ।]] [[इदानीमेकप्रकारास्तिष्ठन्ति|इदानीम् एक-प्रकारास् तिष्ठन्ति ।]] हा - [[विषादातिशयसूचकम्|विषादातिशय-सूचकम् ।]] ताः सम्बन्ध्य [[वार्ताभिधानात्प्राग्|वार्ताभिधानात् प्राग्]] विषण्णा भवति । [[एतद्वि- पादहेतुर्ब हिविद्यमानाना|एतद्-विषाद-हेतुर् बहिर्-विद्यमानानाम्]] [[अपह्नोतव्योऽपि|अपह्नोतव्यो ऽप्य्]] अस्माकं न वक्तव्यं किम् ? तव विद्यमानां दशां वद । अस्मद् इत्य्-आदि - सख्य इदानीं हितम् उक्त्वा निवर्तयितुम् इच्छन्ति, तथापि लाभ-समये [[पर्यव - सानेनानुमत्य|पर्यवसानेनानुमत्य]] स्थितत्वात् ता अपि मेलयित्वा [['अस्मच्छत्रूणा' म्याह|'अस्मच्छत्रूणाम' इत्य् आह]] । अस्याः केचन शत्रवो न सन्ति किल हितम् उक्त्वा निवर्तयितुं विचारयन्त्यो मातरः किल शत्रवः । शत्रूणां पुरतो लज्जित्वा युष्माकम् - सखीनां सतीनां युष्माकम् । मयेत्य्-आदि - मयैका वार्ता वक्तव्येति निरूप्य पश्यामि । कुत्रापि द्रष्टुं न शक्नोमि - अस्यैकं शब्दं प्रयोज्य वदेयम् इति विचारे कृते ऽपि केनापि प्रकारेण क्षमा न भवामि । न शक्नोमीति किमर्थं वदसि ? [[केषांचिदपह्नुत्याऽऽप्तानां|केषाञ्चिद् अपह्नुत्या ऽऽप्तानां]] वदसि [[चेत्को|चेत् को]] [[विरोध:|विरोधः ?,]] [[शंखा|शङ्खाः]] [[गलिता|गलिताः -]] अहम् इदम् [[haryaत्य|अपह्नुत्य]] केषां प्रकाशयामि ? [[जगदस्तमित' मिटिवत्|'जगद् अस्तमितम्' इति-वत्]] तिष्ठति । अस्या अभावे नायिका नास्ति, [[नायकस्यासत्त्व|नायकस्य असत्त्वे]] उभय-विभूतिर् अपि नास्ति । अयम् अर्थः - इयं वलय-हस्ता न तिष्ठति [[चेन्नायकः|चेन् नायकः]] [[सन्त|सन् न]] भवेत्, उभयोः सन्निधाने सद्भाव-योग्योभय-विभूतिर् अपि नश्येत् । छायया [[P224]] विहीनाऽस्मि - तेन सह संश्लेषेण प्राप्तया, तस्य प्रत्यागमन-पर्यन्तं धारणस्य मूलधन-[[भूत- या|भूतया]] समुदाय-शोभया विहीनाऽस्मि । विशाल-स्तनाव् इत्यादि - तस्यागमनेऽपि प्रयोजनं यथा न स्यात् तथा तस्य हस्त-धनम् अपि नष्टम् । विशाल-स्तनौ - भोक्त्रा भुक्त्वा जरयितुम् अशक्येन वैशाल्येन युक्तौ स्तनौ । विवर्णौ जातौ – सुक्षेत्रं यथा सिकता-मयं भवति । आर्ताऽस्मि - विनष्टानां पुनर्-लाभेऽपि स्थितेर् आश्रयो नास्ति । क्रूराक्षि-पक्षि-नेतारं मन्-नायकम् - विनाश-प्रयुक्त-दुःखस्य हेतुर् उच्यते । क्रूराक्षि-पक्षि -- क्रूरे अक्षिणी यस्य तस्य गरुत्मतः । आगमन-समये प्रतिबन्धकान् अपि निवर्तयन्न् आगच्छेद् इत्य् अर्थः । संश्लेष-समये विश्लिष्य गच्छेद् इति वा ; "अक्रूरः क्रूर-हृदयः" (रा॰ कि॰ ५.१८) । पक्षि-नेतारं मन्-नायकम् - गरुत्मतः पृष्ठे स्थितिं प्रदर्श्य माम् [[मामनन्या- हमकरोत्|अनन्यार्हम् अकरोत्]] । वेङ्कट-नायकम् — परमपदे स्थिताव् आशां नाकरवम्, अस्माकं दर्शनं दातुम् आगत्य स यत्र तिष्ठति तत्र । आशास्य गत्वा - अस्मास्व् आशां कृत्वाऽऽगतम् अहम् आशास्य गत्वा । अहम् आशां कृत्वा गत्वा इत्य् अर्थः । तस्य [[स्वयंमागमनं|स्वयम् आगमनं]] प्रतीक्ष्य स्थितया, तद्-वास-स्थान-पर्यन्तं गतयाऽपेक्षितस्य अलाभेन, [[शंखा|शङ्खाः]] गलिताः । गत्वा - श्रमं प्राप्य इत्य् अर्थो वा ॥ १ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — स्नेह शून्य लोगों के सामने लज्जा करनी चाहिये हमारे आगे लज्जा क्यों करती हो ? सखियों के इस प्रकार पूछने पर नायिका ने कहा - 'अन्य लोगों से छिपाकर भी तुम सखियों से कहने योग्य एक भी बात मैं नहीं देख रही हूँ' यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,125 @@ With the colour off my breasts, I just became jaded.
 Garuḍa, being hot-eyed, is, at times, favourable, and unfavourable at other times, depending upon the particular mood of the God-lover. This mighty bird could quell the ungodly with blistering looks and fly the Lord unerringly down to where the Nāyakī is eagerly awaiting His arrival. The Nāyakī would then thank Garuḍa for his good offices. The same Nāyakī would, however, speak disparagingly of the bird, when he takes away the Lord from her and leaves her sadly alone, as in her present state of ‘Viśleṣa’ (separation). This is just like the Gopis (the damsels of Virundāvan) dubbing the saintly Akrūra as the one with a cruel heart, who separated them from Kṛṣṇa and took Him to Kaṃsa’s citadel (Mathurā)—‘Akrūraḥ Krūrahrudayaḥ’.
 
 \(v\) The Lord has some down all the way from Heaven to Mount Tiruvēṅkatam, to be beheld by us all. He has not come to the Nāyakī and so, she thought of going up to this holy centre, specially courted by Him. But these are the changes instantly wrought in her—the sliding down of the bangles, loss of complexion and all that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki desired for emperumAn and she could not have her desire fulfilled even after going to dhivyadhESams; as she remained with sorrow, her friends told her “Should you not feel shy only in front of unfavourable ones? Should you feel shy in front of us? Tell us what you are going through” and she says “I am not able to find those words which I want to share with you, which I cannot tell others due to feeling shy”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki informs her friends “I desired for thiruvEndamudaiyAn who is easily approachable by all, but only ended up losing my beautiful ornaments and my physical beauty”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vari – having stripes  
+vaLai – having bangles  
+nangaL – our  
+AyangALO – oh friends!
+
+(Unlike you who share my grief)  
+Edhalar – others (mothers who advice and try to withdraw me and hence are inimical)  
+munbu – in front of  
+nANi – feeling shy (to speak)  
+nungatku – for you (who are close to me)  
+yAn uraikkum – what I can say  
+onRu – one  
+mARRam – word  
+nOkkuginREn – I am trying to see;  
+engum – in all ways
+
+(to explain the reason for this transformation)  
+kANa mAttEn – I am not seeing;
+
+(thus, you can only understand by observing my transformation, that is)  
+vem – cruel (to destroy the enemies of devotees)  
+kaN – having sight  
+paRavaiyin – riding periya thiruvadi (garudAzhwAn)  
+pAgan – controller
+
+(manifesting such presence on that carrier)  
+em – one who enslaved me  
+kOn – being the lord
+
+(to enjoy)  
+vEngadam – in thirumalai  
+vANanai – one who has arrived and stood in an easily approachable manner  
+vENdi – desired (in these forms)  
+senRu – went  
+sangam – (my) bangles made of conch  
+sarindhana – slipping \[from my hands\];  
+sAy – (natural) bodily glow  
+izhandhEn – I lost;  
+thadam – huge  
+mulai – bosom  
+pon niRamAy – attaining golden complexion (due to the disease of separation)  
+thaLarndhEn – became weak-bodied.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friends who are wearing bangles with stripes! I am trying to see if there is any word which I can tell you, which I cannot speak in front of others feeling shy; but I am not seeing any such word in all ways; emperumAn who is the controller of periya thiruvadi having cruel sight and riding him, who enslaved me by being my lord, who has arrived in thirumalai and stood there in an easily approachable manner; I desired him, and my bangles made of conch, slipped from my hands; I lost my bodily glow; my huge bosom attained golden complexion and I became weak-bodied. Implies that emperumAn rides the faultless pramANam \[garudAzhwAn who represents vEdham\], has natural relationship and very easily approachable nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nangaL varivaLai* – Previously, all of you and I had the same bangles. You who said as in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy), are now changing your stance when it comes to practice! When asked “What is the change when it comes to practice?” parAnguSa nAyaki says “Have you not seen our hands? I have no bangles on my hands. You have bangles on your hands”.
+- *vari vaLai* – Striped bangles or attractive bangles. To sustain her, they sustain themselves in spite of their sorrow. Though iLaiya perumAL (lakshmaNa) had double the sorrow when sIthAp pirAtti separated from perumAL (SrI rAma) thinking that it was due to his own lethargy in guarding her, he would sustain himself thinking that perumAL will feel more sorrow seeing his sorrow. Similarly, they kept their bangles in tact.
+- *AyangALO* – Though the friends and mothers should have different attitude, now everyone is together in trying to stop parAnguSa nAyaki \[hence, she is calling them all together\].
+- *AyangAL* – Oh friends!
+- *O* – Highlights her great sorrow. After calling them, she becomes filled with sorrow even before starting to speak to them.
+
+Her friends say “You need not express the reason of this sorrow to others, but should you not tell us? Please tell us your state”, parAnguSa nAyaki says
+
+- *nammudai …* – Though the friends are starting to give advice \[which is done by mothers\] and are trying to withdraw her \[from him\], as they will be together with her while getting the result, she is saying “*nammudai Edhalar*” (our enemies). Edhalar – enemies. She does not have any enemies; her mothers who advice her and bring her back, are her enemies.
+- *Edhalar munbu nANi* – Feeling shy in front of the enemies.
+- *nungatku* – for all of you, my friends.
+- *yAn …* – I analysed if there is something I could share with you.
+- *engum kANa mAttEn* – When I tried to find some words to express my feelings, I am unable to do that.
+
+When asked “Why are you fully rejecting everyone? Why can’t you hide it from most of your friends and express it to just a few of them?”, parAnguSa nAyaki says
+
+- *sangam sarindhana* – From whom shall I hide this and to whom shall I reveal this? It appears as said in SrIvishNu purANam “*jagadhasmitham*” (the world is ending). When she is not attained, the nAyakan (emperumAn, lord) ceases to exist; when the lord is not  there, both spiritual realm and material realm will cease to exist. That is – when she is not with the bangles on her hands, emperumAn will not exist; both the realms which exist in the presence of the divine couple, will also cease to exist.
+- *sAy izhandhEn* – I lost my beauty which was acquired by uniting with him and which is the reason for my sustenance until he arrives.
+- *thada mulai …* – The reason for his sustenance \[my bosom which are there for his enjoyment\] is also lost and hence there is no use of his arrival too.
+- *thada mulai* – My huge bosom which give unending pleasure to emperumAn.
+- *pon niRamAy* – became pale. Like a beautiful palace going to ruins.
+- *thaLarndhEn* – I have become so weak that even if I regained the lost features, there is no ability to support them.
+- *vengaN paRavaiyin pAgan em kOn …* – She is highlighting the reason for her loss.
+- *vengaN paRavai* – periya thiruvadi who is having cruel eyes. Saying “where he arrives, he will remove the obstacles there as well”. Also saying “one who would take emperumAn away while he is united with her”; SrIvishNu purANam 5.18.30 “*akrUra: krUra hrudhaya:*” (cruel-hearted akrUra).
+- *paRavaiyin pAgan em kOn* – He enslaved me fully, by manifesting his presence on periya thiruvadi.
+- *vEngada vANanai* – I did not desire for his form in paramapadham; I desired for his form, where he arrived to give audience to us.
+- *vENdich chenRE* – Going with desire to him who arrived here with desire towards us; saying “we went there with desire”. Instead of waiting for his arrival, we went to his abode and still did not have our desire fulfilled, hence the bangles slipped.
+- *senRu* – \[Alternative explanation\] Gone there and totally remained there \[without returning\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ पट्टपोदु ऎऴु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४२ - ०९</summary>
 
 पट्टबोदॆऴु पोदऱियाळ्, विरै  
@@ -34,7 +33,7 @@ what can you do for my poor daughter?”
 मलगुव हॊत्तन्नु एळुव हॊत्तन्नू \(इवळु\) अरियळु. परिमळदिन्दलू मधुविनिन्दलू \(तुम्बि\) अरळिरुव तम्पाद तुलसि ऎन्नुत्ताळॆ. तेजस्सिनिन्द कूडि दुण्डागि मॊनचाय बायन्नुळ्ळ चक्रायुधवुळ्ळवरे, ई दीनळ विषयदल्लि निम्म इष्टवेनिदॆयो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सूर्यस्यास्तमयं न वेत्य् उदयम् अप्य् एषा मधु-स्यन्दिनीं
 [[गन्धाढयां|गन्धाढ्यां]] तुलसी-स्रजं हि शिशिरां प्रस्तौति भूयो गिरा ।
@@ -211,5 +210,109 @@ or
 
 > Will you put her back among the worldlings buried in earthly pleasures
 > oblivious of their essential nature and their relationship with you?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पट्ट पोतॆऴुपोतऱियाळ्, विरै  
+मट्टलर् तण्टुऴाय् ऎऩ्ऩुम्, चुटर्  
+वट्टवाय् नुति नेमियीर्, नुमतु  
+इट्ट मॆऩ्कॊल् इव्वेऴैक्के.  
+
+paTTa pOdu ezhu pOdu aRiyAL, virai maTTu alar taN tuzhAi ennum, cuDar [[P60]] He removes the distress of His devotees - gajendra moksham [[P61]] vaTTa vAi nudi nEmiyIr, numadu iTTam en kol iv EzhaikkE.
+
+This daughter of mine does not know the difference between day and night any more; she just keeps meditating on the cool and fragrant honey-dripping tuLasI garlands that You wear. You with the piercing sharp cakra with its circular mouths spitting flames all around in Your hand! What is Your plan regarding this daughter of mine who has no other go but You! SvAmi deshikan captures the guNam reflected in this pAsuram in support of BhagavAn’s vyasana nirasana vyakta kIrti – His well-demonstrated trait of removing the distress of the devotee – with the words 'dIpta hetim' – cuDar vaTTa vAy nudi nEmiyIr – One who carries the flame-spitting sharp-edged cakra in His hand, ever ready to protect His devotee from their enemies (heti – a missile weapon; hetirAjan – the King of heti-s is a reference to cakrAyudham; dIpta – flaming). Does He really need the cakra or any other weapon for the purpose of protecting His devotee? Far from it – He can protect anyone from any harm whatsoever just by His mere will. But still He carries the divine weapons in order to instill confidence in the devotee’s mind. Another anubhavam is that He is ever ready with the weapons in His hand just so there is no time lost in looking for them if they are ever needed for protecting the devotee. This aspect of BhagavAn’s guNam of concern for the protection of the devotee is also reflected in the following pAsuram of AzhvAr in periya tiruvantAdi (87):
+
+ऎप्पोतुम् कै कऴल नेमियाऩ् नम् मेल् विऩै कटिवाऩ्  
+
+eppOdum kai kazhalA nEmiyAn nam mEl vinai kaDivAn – He is never separated from His divine cakra in His hand, which He carries for our protection; and also in shrI ra’ngarAja stavam (pUrva shatakam 12):
+
+पातु प्रणतरक्षायां विलम्बमसहन्निव।  
+सदा पञ्चायुधीं बिभ्रत्स नः श्रीरङ्गनायकः॥  
+pAtu praNata rakShAyAM vilambam asahanniva ।  
+sadA pa’ncAyudhIM bibhrat sa naH shrI ra'nganAyakaH ॥ –  
+
+May Lord RanganAtha - who ever stands ready with five weapons on His arms, as if to demonstrate that He cannot bear any delay in offering protection to the devotee - grant us protection!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – parAnkuSa nAyaki‘s mother asks “what are you planning to do in the case of parAnkuSa nAyaki who is desiring for you and is suffering permanently, due to separation from you?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki‘s mother asks “You have the tools to protect others – what are your thoughts on her?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the ninth pAsuram – When asked what was parAnkuSa nAyaki‘s suffering?, parAnkusa nAyaki’s mother explains that suffering in this pAsuram; It is also explained as parAnkuSa nAyaki’s mother asking emperumAn “What are you planning to do for her who is desiring to see your beautiful hand and the divine disc (in your hand), who did not even know sunrise or sunset and is desiring for you?”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – When parAnkuSa nAyaki‘s mother said “her daughter suffered”, she was asked “What type of suffering?”. She replies to that “She has suffered so much and there is nothing more to suffer further”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Due to lack of sleep, not having woken up from sound sleep with clear mind,
+
+patta pOdhu – sunset  
+ezhu pOdhu – sunrise  
+aRiyAL – she does not know  
+virai – fragrance  
+mattu – honey  
+alar – spread well  
+thaN thuzhAy – fresh thuLasi  
+ennum – says  
+sudar – radiant  
+vattam – round  
+vAy – mouth  
+nudhi – sharpness  
+nEmiyIr – Oh the one having sudharSana chakra!  
+numadhu – for you (who has the tool to eliminate hurdles and allow in close proximity)  
+ittam – thoughts  
+ivvEzhaikku – for this poor girl who is desirous  
+en kol – what?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+parAnkuSa nAyaki does not know sunset or sunrise (due to lack of sleep, and not having woken up from sound sleep with clear mind). She joyfully says “fresh thuLasi with well spread fragrance and honey”. Oh one who holds the radiant sudharSana chakra which has round mouth and sharpness! What are your (who has the tool to eliminate hurdles and allow in close proximity) thoughts for this poor girl who is desirous \[of attaining you\]?
+
+The inherent meaning is – is the sudharSana chakra present to sustain her or to finish her?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *sudar vatta vAy nudhi nEmiyIr* –  periyavAchchAn piLLai quotes nanjIyar saying “sudharSana chakra would keep away from those who like it and finish them by showing its beauty; and it would finish those who hate it by getting close to them and destroying them”.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *patta pOdhu ezhu pOdhu aRiyAL* – She does not know sunrise and sunset. When asked if she knew anything,
+- *virai mattalar thaN thuzhAy ennum* – She would speak joyfully about the thuLasi \[which emperumAn is wearing\]; virai – what wonderful fragrance! mattu – what wonderful honey! alar – what wonderful flower! thaN – what wonderful coolness! and so on. She is saying as said in thiruvAimozhi 6.7.2 “*ummudaiya pErum thArum ozhiya – aRiyAL*” (She would not know anything beyond your name, garland etc).
+
+Hearing this emperumAn became too joyful and raised his sudharSana chakra thinking “\[finally\] there is someone who is so attached to me” \[In arumpadham, bhagavath gIthA SlOkams 7.18 “*udhArAs sarva EvaithE*” (all those approach me are generous – for letting me manifest my generosity towards them) and 7.19 “*bahunAm janmanAm … sa mahAthmA sa dhurlabha:*” (those who accept vAsudhEva as everything are great souls and are rare to find)\].
+
+- *sudar vatta vAy nudhi nEmiyIr* – Oh one who has radiant, round mouthed, sharp sudharSana chakra in your hand! Why so much adjective for the chakra (when in depressed mood)? Even more than parAnkuSa nAyaki, her mother herself became attracted to the beautiful hand holding the chakra and glorifies that with adjectives. Do you use the same tool to finish both your devotees and others? AzhwAr himself said in thiruvAimozhi 1.7.1 “*Azhippadai andhaNanai maRaviyai inRi manaththu vaippArE*” (without forgetting, they keep that pure emperumAn (who holds the weapon named chakra) in their mind). AzhwArs are of the nature that they melt on seeing emperumAn with his divine hand and chakra.
+- *numadhu ittam en kol* – Are you planning to finish her like you finished rAvaNa, hiraNya et al? Are you planning to let her enjoy the beauty of the divine disc and the divine hand, just like nithyasUris? Are you planning to make her forget about her own true nature and about you (bhagavAn), and let her roam around like samsAris (worldly people) taking care of their stomachs \[feeding it fully\] and wearing nice clothes ? What are you thinking about her attaining her goal?
+- *ivvEzhaikkE* – What are you thinking about this girl who is completely desirous to attain you?
+</details>
 </details>
 </details>

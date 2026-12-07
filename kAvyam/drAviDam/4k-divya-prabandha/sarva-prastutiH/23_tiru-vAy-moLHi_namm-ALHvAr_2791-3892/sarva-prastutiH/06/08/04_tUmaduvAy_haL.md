@@ -1,7 +1,6 @@
 +++
 title = "०४ तूमदुवाय् हळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२३ - ०४</summary>
 
 तूमदु वाय्गळ्गॊण्डु  
@@ -18,7 +17,7 @@ title = "०४ तूमदुवाय् हळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 परिशुद्ध-मध्वास्यैः सहागत्य मम यौथिकानाम् उपरि भृङ्ग-विशेषाः, पुष्प-मधु भोक्तुं [[गच्छ्थ|गच्छथ]] चेत् पापिष्ठाया मम अनृतं कृत्वा दूरं गतम् । महा-मधु-स्यन्दि-शीतल-तुलसीक-किरीटं दिविषन्-नायकं दृष्ट्वा अस्माकम् अयम् "किम् उचित-प्रकारः" इति वक्तव्यं भो युष्माभिः ॥ ४ ॥
 </details>
@@ -43,7 +42,7 @@ What do you want from her to love her back?’”
 परिशुद्धवू पवित्रवू आद मधुविनल्लिट्टिद्द बायन्नु, दुम्बिगळे, नन्नमल्लिगॆ हूविन मेलॆ, हू मधुवन्नुण्णलु होदरॆ, विरहदिन्द दुःखपडुत्तिरुव नन्नन्नु वञ्चिसिअगलिरुव, धारॆयन्तॆ मधुवन्नुसुरिसुत्तिरुव, तम्पाद तुलसिय हारवन्नु मुडिदिरुव, परमपदवासिगळ ऒडॆयनन्नु कण्डु, इदो नावु ई मधुपानक्कॆ तक्क हागॆ बन्दिद्देवॆ’ ऎन्दु निमगॆ नीवे ऎन्नबेकु कण्डिरा\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! भृङ्गा ! मम यूथिकासु निरताः पुष्पेषु पातुं रसं
 याताश् चेद् अनृतं विधाय मयि मां विश्लिष्य पापां गतम् ।
@@ -113,20 +112,20 @@ That He should unto sovereignty stick and from me depart.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "माम् क्लेशयित्वा गत्वालभ्ये स्थले सभायाम् अवस्थानं दया किमिति दिव्यलोके प्रविश्य वदते" ति कांश्चन भ्रमरविशेषान् प्रत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[परिशुद्ध मध्वास्यैः|परिशुद्ध-मध्व्-आस्यैः]] सहागत्य - परिशुद्ध-मधुरालाप-युक्तास्यैः सह गत्वा । आगत्य - गत्वेत्य्-अर्थः । आर्तानाम् उज्जीवन-हेतुभिर् भाग्यैर् वचोभिः सह । मम यौथिकानाम् उपरि भ्रमर-विशेषाः - सहोपोष्य शयाना इव यूयं तिष्ठत । अस्याः केश-पाशस्योपरि विद्यमानानि पुष्पाणीव, उद्याने पुष्पाण्य् अपि शुष्कानि तिष्ठन्ति; 'अपि वृक्षाः परिम्लानाः' इति-वत् । पुष्प-मधु भोक्तुं गच्छथ चेत् - मधु-व्रतत्वात् पुष्प-स्थलम् अन्विष्य मधु-पानं कर्तुं गच्छेत किल । अस्याः परिसरे विद्यमानानि किल म्लानानि तिष्ठन्ति तत्र स्थितानि सर्वाणि [[छवि|छविं]] प्राप्य तिष्ठन्ति किल; महा-मधु-स्यन्दि-शीतल-तुलसीक-किरीटं दिविषन्-नायकं खलु । तेभ्यो ऽस्य व्यावृत्तिः - धृतः किरीटो [[ऽपिता|अर्पिता]] माला च किल । अत्रत्यानां भ्रमराणाम् इवोपवासो न कर्तव्यस् तत्रत्यानाम् । महा-मधु-स्यन्दि-शीतल-तुलसी - विरहे ऽपि स्रोतो-विच्छेद-शून्य-स्थलं हि तत् स्थलम् । पुष्प-मधु भोक्तुं गच्छथ चेत् - अस्याः, केश-पाशे पुष्पे म्लाने मधुनः शोषणानन्तरम् अत्र विभूतौ न स्याद् इति तिष्ठति । अथ विभूतिमतः परिसरे चेद् विद्येतेति तिष्ठति । [[पापिष्ठाया|पापिष्ठायाः]] मम - तेन मम [[समीप|समीपे]] उक्तानि वचांसि कृतो व्यामोहश् च 'सत्यानी'ति विश्वासस्य निदानं पापम् अकरवम् । [[पापिष्ठाया|पापिष्ठायाः]] ममानृतं कृत्वा - 'झटिति विश्लेष-करणे ऽशनि-पात-वद् इयम् नश्येद्' इति विचार्य, 'त्वां न विश्लिष्यामि, विश्लेषम् अपि न सहे' इतीव तस्मिन् विश्लेषं स्मारयति; अहं तस्य तात्पर्यम् अजानन्ती नष्टा । जानीयां चेत्, गमन-निरोधाय पादौ बध्नीयां किल । [[अनुतं|अनृतं]] कृत्वा - संश्लेषे ऽपर्याप्ति-प्रकारो ऽयं चिर-कालं जीवन्तो ऽपि, 'एकः स्वप्नो जातः' इति वदन्ति विश्लेष-व्याप्तत्वात् । स्वप्न इति, इन्द्रजालम् इति, मिथ्येति चापर्याप्त-भोग उच्यते । अनृतं कृत्वा दूरं गतम् - विश्लेषार्थं कल्पितो मार्गः । 'संश्लेषः' इति नाम कृत्वा, पर्याप्तं संश्लेषम् अकृत्वा वञ्चनां कृत्वा [[तरङ्गतः|गतः]] । [[महामद्युस्यन्दिशीतलतुलसीककिरोटम्|महा-मधु-स्यन्दि-शीतल-तुलसीक-किरीटम्]] अत्र विद्यमानम् अपि तत्रत्यं मधु द्विगुणं भवेत् किल । शिरो-भूतं मधु च तत् । संश्लेष-विश्लेषयोर् एक-रूपेण स्थितं तं दृष्ट्वा । दिविषन्-नायकं दृष्ट्वा स्वस्मिन्न् आदरवतां देहं दत्त्वा स्थितं दृष्ट्वा, 'त्वयि [[किंचित्|किञ्चित्-समापन्ने]] किं कार्यं सीतया मम' (रा॰ यु॰ १२१.८) इत्य् उक्तं विहाय प्राचीन-सम्बन्धम् आहत्य स्थितं दृष्ट्वा । अस्माकम् - सापराधत्वात् स्वस्यापराधम् अनुसन्धाय, सभायां [[स्थिति|स्थितिं]] [[व्याजीकृत्यान्-यपरताम्|व्याजी-कृत्यान्य-परताम्]] आरोप्यानभिभवनीयत्वेन तिष्ठेत्; परत्वम् अवलोक्य सङ्कोचम् अकृत्वा स्थित्वा ऽस्मान् पश्येति वक्तव्यम् । एवं सम्बोधितस्य मुख-दर्शनम् आवश्यकं भवेत् तेन दृष्ट्वा मुख-परिवर्तनात् प्राक्, अयम् किमुचित-प्रकारः इति वक्तव्यम् । "आनृशंस्यं परो धर्मः" (गो॰ ११.३३) इति केषांचिद् उक्तवान् किल । "नैव दंशान् न मशकान्" (रा॰ यु॰ ५.६) "न मांसं राघवो भुंक्ते न चापि मधु सेवते" (रा॰ सुं॰ ६५.१०) इत्य् एतत्-सर्वं विग्रहे ऽपश्याम खलु । अयम् किम् उचितः प्रकारः - [[स्त्रीबधं|स्त्री-वधं]] कृत्वा मालां शिरसि धृत्वा सभायाम् अवस्थितिः किम् दया नाम ? इति वक्तव्यं भोः ! – इमां सभाम् अस्य परत्वं च दृष्ट्वा "इदं कथं विनाशितम्" इति यूयम् आनृशंस्यं मा प्रशंसत; [[तदानों|तदानीं]] माम् अवलोक्य वदत । युष्माभिः - तद्-अन्यैर् युष्माभिः (रा॰ यु॰ ४१४) एतावत् कर्तव्यम् । नोचेत्, एतद्-अवस्थायां मुखं प्रदर्शितवतां युष्माकं तस्य च तारतम्यं न स्यात् । युष्माभिः - मम यौथिकानाम् उपरि भ्रमर-विशेषाः खलु, युष्मज्-जीवनं युष्माभिर् एव रक्षणीयम् । स [[स्त्रीवधं|स्त्री-वधं]] कृत्वा स्वरूप-हानिम् अनवलोक्य सभायाम् अतिष्ठत्, अहम् अवसन्ना शये, अथ युष्मत्-स्वरूप-हानिर् युष्माभिर् एव परिहरणीया ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मुझे दुख देकर खुद, दुर्लभस्थान में पहुँच कर रहना क्या यही दया है' इस सन्देश को प्रभु से दिव्यलोक जाकर सुनाना; यह भाव किन्हीं विशेष भ्रमरों के प्रति इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -187,5 +186,109 @@ That He should unto sovereignty stick and from me depart.
 ता॥ नानु बॆळॆसिद मॊल्लॆ गिडगळल्लि मधुपानक्कागि बरुत्तिरुव दुम्बिगळे ! ईग आ गिडगळॆल्ला (नन्न ई अवस्थॆयल्लि बाडिहोगिवॆ. (आदुदरिन्द इदु ऒळ्ळॆय समयवल्ल) नन्नन्नु (कृत्रिमदिन्द वञ्चिसि होगि परमपददल्लि सेरिकॊण्डु नित्यसूरीश्वरनागिरुव स्वामियु दिव्यतुळसीमालालङ्कृत किरीटधारियागिरुवुदरिन्द अवनन्नु नोडि, “निमगॆ इदु उचितवे ? नीवु अवळन्नु हीगॆ वञ्चिसि कै बिड बहुदे ? ” ऎन्दु ऒन्दु मातन्नु हेळिरि, (आग ई मॊल्लॆ गिडगळु चॆन्नागि बॆळॆदु निमगॆ मधुपानक्कॆ योग्यवागुववु.) 
 
 अष्टम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki mercifully tells some dragonflies “Go and inform emperumAn who is in paramapadham ‘is it fitting for you to torment her there while you are enjoying with garland on your crown, in the unreachable abode?’ “.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – raised by me  
+mullaigaL – jasmine  
+mEl – seated on  
+thumbigAL – dragonflies!  
+thU – pure  
+madhu – having honey as identity  
+vAygaL – mouths  
+koNdu – with  
+vandhu – arriving  
+pU – flower’s  
+madhu – honey  
+uNNa – to drink  
+sella – if you set out
+
+(instead of going when they are withered)  
+vinaiyEnai – me who is having the sin which caused the separation \[from emperumAn \]  
+poy – mischievous union  
+seydhu – performed  
+aganRa – separated
+
+(to consider that this separation led to his prosperity)  
+mA – greatly flowing  
+madhu – honey  
+vAr – dripping  
+thaN – cool  
+thuzhAy – decorated with thiruththuzhAy  
+mudi – donning the divine crown  
+vAnavar – for nithyasUris (eternal associates of emperumAn in paramapadham)  
+kOnai – one who is the ruler  
+kaNdu – on seeing  
+nungatku – for you (who are present in such prosperous situation)
+
+(with respectful words, matching his supremacy)  
+yAm – your highness  
+idhuvO – should manifest your supremacy like this?  
+thakkavARu – fitting your merciful stature?
+
+enna vENdum kaNdIr- you should tell him this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh dragon flies seated on the jasmines raised by me! Having pure honey-mouths as your identity, if you have arrived to drink the honey from those jasmine flowers, you first go to emperumAn who performed mischievous union with me and separated, and who is donning the divine crown which is decorated with cool thiruththuzhAy in which honey is greatly flowing and dripping, and who is ruling over the nithyasUris; on seeing him, you tell him “Your highness! Should you manifest your supremacy like this? Is this fitting your merciful stature?”. Implies, only then, me as well as my jasmine flowers will become fresh and you can drink the honey from them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thU madhu vAygaL koNdu vandhu* – Going with the mouth which is pure and having sweet speech. *vandhu* (coming) means *senRu* (going). With the sweet speech which will sustain those who are in anguish.
+- *en mullaigaL mEl thumbigAL* – You too remain hungry like those who suffer along. Both the flowers in her hair and in the nearby garden are in a withered state; as said in SrI rAmAyaNam ayOdhyA kANdam 59.10 “*apivrukshA: parimlAnA:*” (Even the trees withered).
+- *pU madhu uNNach chellil* – Since you have the tendency to extract honey, you will go to places where flowers are present. Only those flowers in her side will be withered; but flowers in his side will be fresh; he is said as “*mA madhu vAr thaN thuzhAy mudi vAnavar kOn*“. The only difference between them (nithyasUris) and him is his divine crown and the garland. Unlike the bees here, those who are there need not remain hungry.
+- *mA madhu vAr thaN thuzhAy* – Even in separation, he remains fresh.
+- *pU madhu uNNach chellil* – Once the flower in hair withered and the honey dried up, she thinks that the same would be the case throughout this material realm; she thinks that now if honey is present anywhere it will only be in emperumAn‘s side.
+- *vinaiyEnai* – I who have committed sins to think that his sweet talks and his love towards me are truthful.
+- *vinaiyEnaip poy seydhu* – Knowing that if he left suddenly she will die unable to bear that, he remained saying “I will never separate from you; I cannot bear your separation”, but suddenly made me realise that he was gone; and I didn’t understand how he did that. Had I known I would have held him and not let him go!
+- *poy seydhu* – This is how dissatisfied she is even in the union. AzhwArs are of the nature that even after spending a long time with emperumAn , they will feel “everything happened \[quickly\] like a dream”, since union always ends with separation. Unfulfilled enjoyment is highlighted as dream, magic or fake.
+- *poy seydhu aganRa* – This is his reason to separate. Pretending to be together, not having fulfilling time together and leaving mischievously.
+- *mA madhu vAr thaN thuzhAy mudi* – Since honey seen is present there too, it will be doubly delightful. That is the best honey too. Seeing him \[his quality\], it (honey) will remain consistent both in union and separation too.
+- *vAnavar kOnaik kaNdu* – Seeing emperumAn who is presenting himself to those who care for themselves. Seeing emperumAn who is ignoring his own words as in SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*” (even if you were insulted a little bit, what is the use of my getting back sIthA?), he is pampering his old relatives \[nithyasUris who are with him forever\].
+- *yAm* – \[calling him out respectfully\] Since he feels guilty, he would pretend to be conducting the grand assembly and will be difficult to be drawn attention to; without fearing his supremacy, draw his attention. On being called, he will have to look into your face; before he turns his face away, you ask him if his act is proper. Didn’t you tell someone as in SrI rAmAyaNam sundhara kANdam 40.41 “*Anrusamsyam parOdharma:*” (being compassionate is the ultimate dharmam). That was visible in your form as in SrI rAmAyaNam sundhara kANdam 36.42 “*naivadhamSAn na maSakAn*” (He will not drive away the flies and mosquitoes), and SrI rAmAyaNam sundhara kANdam 36.41 “*namAmsam rAghavO bhungthE nachApi madhu sEvathE*” (he is neither indulging in meat nor in alcohol) \[But here you seem to be enjoying well\].
+- *idhuvO thakkavARu* – Is hurting a woman and being garlanded in a grand assembly, your compassion?
+- *enna vENdum kaNdIr* – After seeing this grand assembly and his supremacy, you cannot remain compassionate thinking “how can we destroy this?”; in that situation, you think about me and speak.
+- *nungatkE* – You who are not him, should do all of this. Otherwise, there is no difference between you who appeared in front of me in this sorrowful state and him.
+- *nungatkE* – Aren’t you residing in my jasmines! You have to preserve your own nature \[of helping me\]; he caused hurt to a woman (me) and is enjoying the grand assembly without considering the damage done to his nature; I am lying down \[waiting for him\]; now, you have to avoid causing damage to your own nature.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ आय् च्चियाहिय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६४ - ११</summary>
 
 आय्च्चि यागिय अऩ्ऩैयाल् अऩ्ऱु वॆण्णॆय्  
@@ -16,7 +15,7 @@ title = "११ आय् च्चियाहिय"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गोप्या मातुस् (सं॰ श॰ ६६) तदा नवनीत-प्रसङ्गे (तिरु॰ वि॰ १६) क्रोध-गोचरं रुदन्तम्, नृत्यन्तं पितरं कुरुकापुरी-शठकोपेन । स्तोत्रतया प्रणीते द्रविड-माला-सहस्र इदं चैकं दशकं स्वरेण सह जिह्वया सादरम् अनुसन्दधतां नास्ति दारिद्रयम् ॥ ११ ॥
 </details>
@@ -36,7 +35,7 @@ they will have no troubles in their lives:
 गॊल्लतियाद तायियिन्द, अन्दु, बॆण्णॆय विषयदल्लि कोपवन्नन्नुभविसि, अत्तु कूगाडिद \(कुणिदाडिद\) स्वामियन्नु कुरितु तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) स्तुतिसिद तमिळिन पाशुरमालॆयाद ऒन्दु साविरदल्लि ई ऒन्दु हत्तन्नु रागवागि नालगॆगॆ चॆन्नागिरुवन्तॆ हेळुववरिगॆ ऒळ्ळॆय कॊरतॆयॆम्बुदे इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* गोप्या मात्रा तदा रोषितम् अति नवनीतस्य चौर्य-[[प्रसङगे|प्रसङ्गे]]
 नाथं नृत्यद्-रुदन्तं प्रति वर-कुरुकाधीट्-शठारि-प्रयुक्ते ।
@@ -110,7 +109,7 @@ Unto His mother, will never from poverty (of God-love) suffer.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकं सादरं वदतां भगवद्-दारिद्रयं[^2_11_3] नास्तीत्य् आह ।
 
@@ -118,7 +117,7 @@ Unto His mother, will never from poverty (of God-love) suffer.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 गोप्या मातुः - क्षत्रियस्त्रीरेका माता गोप्येका माता, अतः साधारण्यव्यावृत्तये, गोप्या मातुरित्युक्तम् । देवक्या स्वामिन्या ताडने कृत एतावती पीडा न भवेत् । 'मात्रा गृहीताया लघुयष्टेर्भयेन धावित्वा' (पेरियति॰ मो॰ ८.३.२५, स॰५.१०.३) इत्युक्तप्रकारेण - 'इयमस्मान् ताडयति किले'ति भीतः खलु तिष्ठति । देवविदितं मातृत्वमेव हि देवक्यां स्थितम्, स्तनरसज्ञानं मुखपरिचयो वृद्धिश्च सर्वमत्रैव किल । तदा नवनीतप्रसंगे - ग्रामे 'नवनीतस्य चौर्य जात' मित्य- वदन्, तदानीम् 'वयं किलास्य विषयः' इति रोदितुं प्रारेभे । 'मठं लिपेयुः के ?' इत्युक्तौ 'अश्रोत्रियः' इत्यवदन; 'एतद्वं' शाल्यं सर्व मया लेप्तुं शक्यं किमित्यवदत् । तद्वद्ये केचन यत्किचित्कुर्युश्चेदमुमेव वदेयुरेवं किलास्य दौष्टयम् । 'अनेकसहस्रमेतद्ग्रामे बाला दौष्टच कुर्युः, सर्व त्वदुपर्येव भवेन्नान्यत्र गच्छे' (पेरिया॰ ति॰ मो॰ २८५) दित्येवं प्रकारेण हि वर्तते । क्रोधगोचरं रुदन्तं नृत्यन्तं पितरम् - मातरि कुप्यन्त्यां क्रोधविषयः सन् यदा रोदिति तदवस्था- याम् 'सङ्कुचितावस्थान ३' मित्युक्तप्रकारेण स्थितस्य स्थितिः समर्थनृत्यवद्भवति । अथवा, रुदन्तं नृत्यन्तमिति रोदनमेव नर्तनमित्युच्यते, रोदनरूपनृत्यवन्तं महोपकारकमिति वा । इदं कस्य निदर्शनतयोच्यते- 'गच्छ पूर्णे'ति, 'गोष्ठों मारुहे'ति चाभिरभिधानसमये निर- पेक्षस्य पादमाकृष्य गन्तुमशक्तत्वेन स्थितस्य स्थितेद्यतकम् । पितरम् - तां स्थिति प्रदर्श्य मेलयित्वा स्वमुत्पादितवान् । कुरुकापुरीशठकोपेन स्तोत्रतया प्रणीते द्रविडमाला - प्रणयरोषेण 'गच्छ पूर्णे'ति, 'त्वत्कपटमजानतीनां वद पूर्णे 'ति चोक्तं सर्व तस्मिन् रोषे निवृत्ते स्तोत्ररूपं पर्यवसन्नम् । सहस्र इदं चैकं दशकम् - आश्रितेषु विद्यमानस्य भावबन्धस्य प्रकाशकमद्वितीयं दशकम् । स्वरेण सह, वाङ्मात्रेण सादरमनु- सन्दधताम्=अभिदधताम् । नास्ति दारिद्रयम् - तथाहि - दूतप्रेषणं कृत्वा, तस्मिन्ना- गते 'प्रवेशं न संमन्यामहे' इत्यनुभूतः क्लेशो नानुभाव्यः । अन्नं वस्त्रं च लभ्येतेति नोच्यते, भगवद्दारिद्र्य नास्तीत्युच्यते । 'भुज्यमानमन्न' पोयमानं जलं चर्व्यमाणं ताम्बूल च सर्व कृष्णः' (स॰ ६७१) इति स्थितस्यास्य दारिद्र्यं किल तस्मात् । अधिकारानुकूलं ह्यन्नपानादिकं तिष्ठति । 'भोजनमेव वस्त्रमेवेति धावताऽनेन मण्डलेन न सङ्गति कुर्मो वय' (पेरुमा॰ ति॰ मो॰ १.३४) मिति वदन्त इदमैश्वर्यत्वेन न स्मरेयुः किल । 'आगत्य सुस्थिरं स्थिता सम्प' (च॰ तिरु॰ अ॰ ६१) दित्युक्तप्रकारेण, स्वयमेव
 
@@ -128,7 +127,7 @@ Unto His mother, will never from poverty (of God-love) suffer.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 तावद्विलम्बमसहन् प्रेणयेन रोषात् कृष्णं समागतमपि त्वरया विनिन्द्य | तेन स्वसङ्गममनोरथिना द्वितीये सान्त्वोक्तिभिस्समनुनीय समाहितोऽभूत् ॥ ५२ ॥
@@ -142,7 +141,7 @@ Unto His mother, will never from poverty (of God-love) suffer.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का सादर अभ्यास करने वालों को भगवदनुभव का दारि- द्रय नहीं होगा; यह विषय, इस गाथा से वर्णन किया जारहा है ।
 
@@ -224,5 +223,84 @@ Unto His mother, will never from poverty (of God-love) suffer.
 \(i\) Here is a splendid reference to one of the many infant sports of the Lord. The shepherdesses of Bṛndāvaṉ complained to Yaśodha that all their butter had been stolen by some one. Just on hearing this g neral complaint without any mention about Him in particular, child Kṛṣṇa cried immediately, as if to plead that He was not the culprit. Thus, by His own unbidden cry, He betrayed Himself as the urchin thief. An interesting parallel for this is cited in Īṭu commentary. One day, the residents of a mutt (Monastery) asked among themselves as to who should clean and water the monastery and it was decided that the unlearned (uninitiated in the Vedas) among them should be detailed for such menial service. One among them immediately cried (although nobody had spotted him out, as the unlearned): “Sirs, how can I clean such a big place as this?” Poor fellow, he betrayed himself by this spontaneous cry, unnamed and unsought.
 
 \(ii\) The Lord’s grief, at His repulsion by the Gopis, shutting the door against Him, was just as poignant as when He was tied to the pounder by His mother, as a punishment for stealing butter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this with intent will not go through the suffering I had gone through”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says “For those who recite this decad, there is no poverty of bhagavath alAbham (not having emperumAn)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end AzhwAr says “Those who learn this with intent will not have lack of bhagavAn \[i.e., lack of bhagavath anubhavam/kainkaryam\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Aychchi Agiya – born in cowherd clan  
+annaiyAl – by mother yaSOdhA  
+anRu – then  
+veNNey vArththaiyuL – when the news about butter theft came about  
+sIRRamuNdu – angered upon  
+azhu – cried and performed sit-ups \[as punishment\]  
+kUththan – one who is having joyful pastime  
+appan thannai – one who is the benefactor for the world  
+kurugUrch chatakOpan – nammAzhwAr  
+Eththiya – mercifully spoke in the form of praises  
+thamizh mAlai – in the form of a garland in dhrAvida (thamizh) language  
+AyiraththuLLum – among the thousand pAsurams  
+ivai – these (distinguished pAsurams which turned the unfavourable to be favourable)  
+Or paththum – ten pAsurams (decad)  
+isaiyodum – with tune  
+nAththannAl – as a benefit for the tongue  
+navila – well  
+uraippArkku – for those who recite  
+nalguravu – the poverty of bhagavath alAbham (not having bhagavAn)  
+illai – is not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Back then, kaNNan emperumAn was having the joyful pastime of crying and performing sit-ups when angered upon by mother yaSOdhA who is born in cowherd clan. nammAzhwAr mercifully spoke about such emperumAn who is the benefactor for the world, in the form of praises and a garland in dhrAvida (thamizh) language, in these ten pAsurams among the thousand pAsurams. Those who recite this decad well, with tune, as a benefit for their tongue, will not have the poverty of bhagavath alAbham (not having bhagavAn).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Aychchi Agiya annaiyAl* – AzhwAr is specifically highlighting the cowherd mother since kaNNan emperumAn had one kshathriya (kingly) mother and another idaichchi (cowherd) mother. If dhEvakip pirAtti beats him, it will not hurt so much. He remained perplexed thinking that she is going to scold him \[for his misdeeds\] as said in periya thirumozhi 8.3.5 “*thAy eduththa siRu kOlukkuLaindhOdi*” (Feeling perplexed about the stick which mother yaSOdhA carried and ran out of fear). dhEvaki’s motherhood was only known to God \[since no one else knew it at the time of birth\]; but he was nursed and nurtured here \[in gOkulam\] only.
+- *anRu veNNey vArththaiyuL* – Some one said in the town “butter was stolen”; at once emperumAn started crying thinking “we will have to bear the brunt for this”. \[An example is cited for such act of emperumAn. A huge choultry \[free dormitory\] is managed by a person. Someone comes and asks him “Who will clean such big choultry?”; \[the manager replied\] “*aSrOthriyan*” \[a dumb, ignorant person\]; \[an ignorant person who was there, at once said\] “can I clean this whole place on my own?”, similar to that \[emperumAn will start crying as soon as he hears about butter theft\]. His mischief is such that whatever anyone else does, he only gets blamed; as said in periyAzhwAr thirumozhi 2.8.5 “*pallAyiravar ivvUril piLLaigaL thImaigaL seyvAr ellAm un mEl anRip pOgAdhu*” (Though many thousands of children exist in this town and they all may commit mischief, you will be the only one blamed for all such mischief).
+- *sIRRamuNdu azhu kUththa appan thannai* – As the mother shows her anger, his trembling posture with tears in eyes, and standing as said in thiruvAimozhi 5.10.3 “*paiyavE nilaiyum*” (that fearful posture), looks like a seasoned dancer’s posture. Alternatively, it can be construed as the great benefactor who is having the pastime of crying. This proves one thing – this highlights how he, who is free from any expectation, stood fearfully instead of leaving, when they said “*pOgu nambI*” (Oh complete lord! Go!), and “*kazhagam EREl nambI*” (Oh complete lord! Don’t enter our assembly!).
+- *appan thannai* – Manifesting such qualities and attracting/accepting him and bringing him back to life.
+- *kurugUrch chatakOpan Eththiya thamizh mAlai* – As the “*praNaya rOsham*” (romantic anger) disappeared, the angry words such as “*pOgu nambI*“, “*kazhagam EREl nambI*“, “*un puLLuvam aRiyAdhavarkku urai nambI*” etc turned to be praises.
+- *AyiraththuL ivaiyum Or paththu* – This distinguished decad which revealed his special relationship with his devotees.
+- *isaiyodum* – Just with the mouth \[even without understanding the meanings\].
+- *navila uraippArkku* – For those who say with intent/emotions.
+- *illai nalkuravE* – There is no poverty. That is – sending messengers to him and when he comes, one need not suffer saying “we will not allow you to enter”. Here it is not talking about food and clothing; it is saying that one will not be deprived of enjoyment in spiritual matters; this is because, deprivation for AzhwAr who remains “*uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan*” (kaNNan is everything to me – the food that nurtures, the water that sustains and the betel leaf that is enjoyed), is only related to spiritual matters. One’s food and beverages are based on his nature. Those who say as in perumAL thirumozhi 3.4 “*uNdiyE udaiyE ugandhOdum im maNdalaththodum kUduvadhillai yAn*” (I won’t mingle with these materialistic people who are chasing food and clothes), will not consider worldly matters as wealth. As said in nAnmugan thiruvandhAdhi 61 “*senRu onRi ninRa thiru*” (emperumAn, the wealth, which came on its own and settled in me), emperumAn would himself come to them and they would eternally enjoy him. For “*azhu kUththa appan*“, we can recollect perumAL thirumozhi 7.8 “*muzhudhum veNNey aLaindhu thottuNNum*” \[this pAsuram beautifully explains in detail, how kaNNan emperumAn steals butter, how he is caught by mother yaSOdhA, how she scolds and beats him and how he stands trembling in front of her\].
+</details>
 </details>
 </details>

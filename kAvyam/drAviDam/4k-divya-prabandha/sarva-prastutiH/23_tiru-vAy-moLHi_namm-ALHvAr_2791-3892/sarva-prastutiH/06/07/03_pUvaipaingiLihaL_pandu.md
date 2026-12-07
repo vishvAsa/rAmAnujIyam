@@ -1,7 +1,6 @@
 +++
 title = "०३ पूवैपैङ्गिळिहळ् पन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४११ - ०३</summary>
 
 पूवै पैङ्गिळिगळ् पन्दु  
@@ -18,7 +17,7 @@ title = "०३ पूवैपैङ्गिळिहळ् पन्दु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शारिका-हरित-शुक-कन्दुक-लघु-शूर्प-पुष्प-पेटिकाः सर्वा लक्ष्मी-कान्तस्य श्री-नामान्य् एवाक्रुश्योज्जीवन्ती मम । प्रतिमा गत्वेतः परं शीतल-केदार-[[तिरुक्कोरि|तिरुक्कोलूरि]], बिम्बाधरे स्फुरति वर्षन्-नेत्रेण सह किं कुर्याद् वा ॥ ३ ॥
 </details>
@@ -39,7 +38,7 @@ and her eyes shed tears like rain?”
 मैनाहक्कि, हसुरुगिळिगळु, चॆण्डु, आटद कुडिकॆ मडिकॆगळु, हूबुट्टिगळु इवुगळॆल्लवू सर्वेश्वरनाद श्रियःपतिय पवित्रनामगळे ऎन्दु कूगि \(आनन्दिसुव\) उज्जीवनगॊळ्ळुव नन्न मगळु, इन्नू, तम्पाद नीर्नॆलॆगळ तिरुक्कोळूरिगॆ होगि, तॊण्डेहण्णिनन्थ चॆन्दुटिगळु तुडियुत्तिरलु, मळॆहनिगळन्तॆ नीरु सुरिसुत्तिरुव कण्णुगळिन्द एनु माडुत्ताळो काणॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लीलार्थाश् शारिका वा हरित-शुक-ततिः [[कन्तुकं|कन्दुकं]] दूत-भाण्डं
 पुष्पाणां पेटिका वा निखिलम् अपि गणं श्री-पतेर् एव नाम्नाम् ।
@@ -103,13 +102,13 @@ In Tirukkōḷūr. cool and fertile, with trembling lips red and tearful eyes.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्कोलूरि-प्रत्यासन्ने कथं वा शैथिल्यं प्राप्नुयाद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 शारिकेत्यादि - अन्येन केनचित्-काल-यापन-योग्यावस्थायाम् अपि श्री-नामभिर् एव जीवन्ती किल गता । अत्र स्थित-काले ऽन्येन धृतिं लब्ध्वा तत्र गत्वा तेन धृतिं लब्धुं गता किम् ? शारिका-प्रभृति-लीलोपकरणैर् जायमानो हर्षः सर्वो ऽपि द्वय-वत्[^7_3_1] श्रियः पतिर् इति श्री-नामाभिधानेन जायते । "ग्रामेण देशेन लोकेन च स्त्रवद्" इत्य् उक्त-प्रकारेणैतानि[^7_3_2] श्री-नाम वदन्तीति स्वीकारे को दोषः ?" इति पेत्तिः कलिवैरिदासम् अपृच्छत्, "'तत्र व्यभिचारः, कन्दुक-लघु-शूर्पयोर् असंभवाद्' इत्य् अवदत्" सो ऽपि "[[तर्थवे|'तथैव']] इत्य् अङ्गीकृत्यागच्छत् । तस्य श्री-नाम्नाम् एतेषु[^7_3_3] संकेतं कृत्वा क्रोशतीत्य् उक्तौ को दोषः ? इति चेत्, भुज्यमानम् अन्नं पीयमानं जलं चर्व्यमाणं ताम्बूलं च सर्वं "कृष्ण" इत्य् उक्ताव् अतिमात्र-प्रावण्यस्येदम् अनुरूपं न भवति । शारिकेत्यादि - श्री-नाम-रस-ज्ञानानन्तरं [[लोलोपकरणदर्शनमस्या|लीलोपकरण-दर्शनम् अस्याः]] असह्यं भवेत्, श्री-भरत-सूरेर् राज्य-दर्शनं तस्य यथा ऽसह्यम् अभवत् ।  
 चक्रवर्तिनः शास्त्रार्थ-समाप्त्य्-अनन्तरं प्रातः-काले, "'कैकेयी-कृत-कश्मलस्य वयम् अधः-पत्रम् [[म४कुर्मेति|अकुर्मेति]][^7_3_4_b] लौकिका जानन्ति स दोषो ऽस्माकं नास्तीति ज्ञापनीयम्' इति प्रविवेश । राज-लोकाः सर्वे ऽपि संघीभूय 'कर्ता मृतः, अनन्तरं प्राप्तिमान् वनं प्रविश्य गतः इतः परं राज-पुत्रेषु ये स्थितास् तन्-निर्वाहः कर्तव्यः किले'ति विचार्य, मङ्गलावहं तूर्य-घोषं कुर्वन्तः स्थिताः । अस्मिन् ध्वनौ श्रुते सति नीलमाणिक्य-पर्वते स्वामिनी-स्वयंवारार्थं मङ्गल-वाद्ये वाद्यमाने सख्यानुभूतं सर्वम् अन्व्-अभवत् । 'विललाप सभा-मध्ये'" (रा॰ अ॰ ८२.१०) एकान्त-स्थले किल लुण्ठ्यते । स्वस्य शेषत्वं किल स्वरूपम्, स्वरूपं लुण्ठयितुं किल विचार्यते । जगर्हे च सन्ध्या-वन्दनस्य पश्चाद्-भवं शिष्टा यथा गर्हेरन् । पुरोहितम् = अस्य कुलस्यास्मासु हस्तम् आकृष्य तिष्ठत्सु, त्वया ऽग्रे धावित्वा कार्यं निर्वोढुं निष्पादितम् इदम् अतिसुन्दरम् । सभा-मध्ये - जगर्हे = "नियमातिक्रमं रहसि बोधयेत्" इति स्थितिं तत्याज, हेतु-निवृत्तेः । "राज्यं चाहं च रामस्य" (रा॰ अ॰ ८२.१२) = शेष-वस्तुनोर् एकम् एको नियमयेत् किम् ? तथा सति, राज्यम् एव मम निर्वाहकं भवतु । "धर्मं वक्तुम् इहार्हसि" = लोके पितरम् अग्रजं च नाशयित्वा स्वयं राज्यम् अपहरेयुर् इत्य् एकम् अस्ति तद् अत्र व्यक्ताव् अपि स्याद् इति मा तिष्ठ; मत्-प्रकृति-ज्ञताया अनुरूपां वार्तां वद । "कथं दशरथाज् जातो भवेद् राज्यापहारकः" तद्-विश्लेषानन्तरं न शक्तस्य तस्योदराद् उत्पन्नः कथं स्याम् ? तेन त्यक्तं गच्छता राज्यम् अहं परिगृह्णामि चेत् । "नमस्यामि कृताञ्जलिः" (रा॰ अ॰ ८२.१४) (रा॰ अ॰ ८२.१४)[^7_3_4] = अप्राप्तं तेनोक्तस्य श्रवणस्यापवाद-प्रायश्चित्तं करोति ।  
@@ -129,7 +128,7 @@ In Tirukkōḷūr. cool and fertile, with trembling lips red and tearful eyes.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुक्कोलूर के समीप आने पर, यह कुमारी, कैसी शिथिल होगी ? यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -194,5 +193,102 @@ In Tirukkōḷūr. cool and fertile, with trembling lips red and tearful eyes.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mother says: “Even in her childhood days, when one could expect her to play with toys, my daughter revelled in singing the Lord’s holy names. It is not as if she was devoid of the means of sustenance and had to go elsewhere, in search of it. I don’t know why she has at all gone to Tiruk kōḷūr”,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki‘s mother says “How will she grieve when she nears thirukkOLUr?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “How will parAnguSa nAyaki who considers recital of bhagavAn’s divine names to be as good as all the joy she acquires while playing with her beautiful objects such as mynA, ball etc, be grieving on not having her desires fulfilled after reaching thirukkOLUr?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(objects used in play such as)  
+puvai – mynAs  
+pai – green  
+kiLigaL – parrots  
+pandhu – ball  
+thUdhai – small wooden pot  
+pU – to place the flowers  
+puttilgaL –  baskets  
+yAvaiyum – (to acquire the same joy which is acquired from) all these  
+thirumAl – SrIman nArAyaNan’s  
+thirunAmangaLE – divine names only  
+kUvi – reciting  
+ezhum – uplifting oneself through that  
+en – my  
+pAvai – daughter  
+ini – even after this joy of reciting the divine names is available \[here\]  
+thaN – cool  
+pazhanam – having water bodies  
+thirukkOzhUrkkE – to thirukkOLUr only  
+pOy – went
+
+(as he did not come out, welcome, see, converse and embrace to pacify her)  
+kOvai – like kOvai (a reddish) fruit  
+vAy – lips  
+thudippa – to tremble  
+mazhai – have lots of tears like rain  
+kaNNOdu – standing with eyes  
+en seyyum kolO – what will she do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who is uplifting herself only through the recital of SrIman nArAyaNan‘s divine names in place of the joy acquired by the mynAs, green parrots, ball, small wooden pot and the baskets used to keep the flowers, even after this joy of reciting the divine names is available, only went to thirukkOLUr which is having cool water bodies; what will she do standing there with her trembling kOVai fruit like lips and the eyes which have lots of tears like rain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *pUvai* … – She who should be enjoying with playful things, is sustaining herself with recital of the divine names, and has gone! Did she have something else to sustain while she was here and go there to sustain herself by him? Whatever bliss she should acquire with her mynA etc, as said in [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html), she acquired the same by reciting the divine names of Sriya:pathi (SrIman nArAyaNan). \[Now, a few contrary opinions are rejected and to confirm that the aforementioned principle is the actual meaning\]. peRRi asked nampiLLai – as said in \[the previous pAsuram\] “*Urum nAdum ulagamum thannaip pOl*“, can we say that all the entities which she uses in her play-time, are reciting emperumAn‘s divine names? nampiLLai replied “That cannot be said since her belongings include pandhu (ball), thUdhai (small pot) etc, which cannot recite the names”. peRRi was satisfied with the explanation. Can we say that she named them with emperumAn’s divine names and called them? No, that will also not fit her great love for him as said in the first pAsuram “*uNNum sORu parugu nIr thinnum veRRilaiyum*” \[So the original explanation stands out as the correct one\].
+- *pUvai* … – After tasting the divine names, she would not like to see her belongings which she uses in her play; this is similar to SrI bharathAzhwAn becoming averse to seeing his own kingdom. The morning after completing the final rites for dhaSaratha chakravarathi, SrI bharathAzhwAn set out thinking “The citizens may think that I am also in agreement with kaikEyi’s wrong-doings; I should announce that I have no such defects”. While the whole ministry had come together thinking “we have lost the emperor; the apt one to succeed has left for the forest; now we should run the country with the help of the remaining princes” and arranged for playing of auspicious drums and musical instruments. On hearing this SrI bharathAzhwAn went through the torment which parAnguSa nAyaki‘s friend went through on hearing the beating of the drums to announce the groom-seeking event for parAngusa nAyaki as seen in thiruvAimozhi 8.9 “*karumANikka malai*“. SrI rAmAyaNam ayOdhyA kANdam SlOkams 82.10 and 82.12 are explained \[SrI bharathAzhwAn is addressing vaSishta\].
+  - *vilalApa sabhA madhyE –* He is not losing his svarUpam in seclusion \[but in the grand assembly\]. SEshathvam (servitude) is his svarupam \[true nature\]; they are trying to deprive him of that true nature!
+  - *jagarhEcha* – Like those who are late for sandhyAvandhanam would be reprimanded by the elders.
+  - *purOhitham* – While we are here to take care of our traditions \[of elder son taking the throne\], it is amusing that you are trying to change those traditions.
+  - *sabhA madhyE jagarhE* – He violated the principle mentioned in Apasthamba dharmam “*niyamAthikramam rahasibOdhayEth*” (when AchAryas commit mistakes intentionally or unintentionally, they must be enquired humbly in private) since they lost their purOhithathvam \[purOhitha means one who has a long term vision\].
+  - *rAjyam cha aham cha rAmasya* – When there are dependent entities, can one of them rule over the other? If that is the case, let the kingdom rule me.
+  - *dharmam vakthum ihArhasi* – In this world there are some who kill their fathers or elder brothers to take over the kingdom; don’t think that “I will be like that too”; know my nature and speak accordingly.
+  - *katham dhaSarathAjjAthO bhavEth rAjyApahAraka:* – How will I, who am born as the son of dhaSaratha who gave up his life on separation of SrI rAma, think about taking over the kingdom? If I take over the kingdom, which he gave up …
+  - *namasyAmi kruthAnjali:* – SrI bharathAzhwAn is atoning for having to hear such inappropriate words from vaSishta.
+- *en pAvaiyE ini* – My daughter who was fully obedient to me, has now left me. Also, explained as “my daughter who has natural femininity”.
+- *ini pOy* – She is already thinking that emperumAn gives her everything which is given by her play things. What more will she get by going to thirukkOLUr?
+- *thaN pazhanath thirukkOLUrkkE –* To thirukkOLUr which has invigorating water bodies.
+- *kOvai vAy thudippa* – To have her reddish fruit like lips tremble. Her lips are twitching to tell him “You said you won’t leave but left me; you said you will come but did not come; you left me alone in separation; you waited until I arrived there and so on”.
+- *kOvai vAyth thudippa mazhaik kaNNodu* – The tears rolling down her eyes are stopping her from revealing her mind! Being broken, due to her tears, she could not reveal her mind. As said in SrI rAmAyaNam ayOdhyA kANdam 99.38 “*ukthvAryEthi sakruth dhInam punar nOvAcha kinchana*” (SrI bharathAzhwAn said in a meek voice “Arya” and remained silent after that).
+- *en seyyum kolO* – She will not speak; won’t stop speaking; won’t stop crying; what suffering is  she going through? We are fortunate to witness her beautiful posture of enjoying his divine names giving up us and others! But we are unfortunate not to witness her enjoying him. The emotional reactions are not the same when meditating and directly seeing; it is as said in nAnmugan thiruvandhAdhi 78 “*kAman udal koNda thavaththARku umai uNarththa vaNdalambum thAralangal nIL mudiyAn than peyarE kEttirundhu angAralangalAnamiyAl – kaNdu vaNanginArkku*” (rudhra who burnt down manmatha was informed by his wife pArvathi about emperumAn‘s divine name; immediately upon hearing the divine names of emperumAn who is wearing a tall crown which is decorated with a flower garland which resounds the humming sound of beetles, he became immediately charged emotionally; if we analyse this what will happen to those who see and worship him directly?). The mother is saying “I have seen her posture of being in separation but have not seen her posture after her attaining him”.
+</details>
 </details>
 </details>

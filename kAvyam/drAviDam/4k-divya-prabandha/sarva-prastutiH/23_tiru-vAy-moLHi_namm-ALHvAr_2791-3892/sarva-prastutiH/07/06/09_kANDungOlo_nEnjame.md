@@ -1,7 +1,6 @@
 +++
 title = "०९ काण्डुङ्गॊलो? नॆञ्जमे\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१६ - ०९</summary>
 
 काण्डुङ्गॊलो? नॆञ्जमे\! कडियविनैयेमुयलुम्  
@@ -14,7 +13,7 @@ title = "०९ काण्डुङ्गॊलो? नॆञ्जमे\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 द्रक्ष्यामः किम् चेतः ! कठिन-क्रियायाम् एव प्रवर्तमानस्य, पौरुषे [[बलवद्धरेभु' जबलवतो|बलवद्-उरु-भुज-बलवतः]] राक्षसस्य कुलम् संहृत्य । पुनश् च तस्यानुजायैव विस्तृत-जलाम् लङ्काम् दत्त्वा, रक्षित्वा स्व-ज्योतिषि प्रविष्टम् [[प्रविष्टममहयृषभम्|प्रविष्टम् अमहि-वृषभम्]] [[॥ ६ ॥|॥ ९ ॥]]
 </details>
@@ -34,7 +33,7 @@ and finally going to the illustrious heaven in the sky?
 ईग मत्तॆ रामावतारवन्ने कॊण्डाडुत्तारॆ आऴ्वाररु. “क्रूरवाद पापवन्नु माडिद वनु रावण. तन्न प्रीतिय पत्नियाद सीतॆयन्नु बलत्कारदिन्द कद्दॊय्दु लङ्कॆयल्लि सरॆयल्लिट्टद्द. अवनो इतररन्नु निग्रहिसुव शौर्य, बलमळ्ळवनु अन्था रावणन कुलवन्नु तम्म कुम्भकर्ण, मगइन्द्रजित् मुन्तादवरॊडनॆ कुलसमेत नाशमाडिद रामचन्द्र, अवन इन्नॊब्ब तम्म विभी षणन्नु लङ्कॆयराज्यक्कॆ अधिपतियागि (राजनागि) नेमिसिद तानू अयोध्यॆगॆ मरळि, देवतॆगळिगॆ हागू नित्यसूरिगळिगॆ ऒडॆयनाद सिंहश्रेष्ठनन्नु ओ मनसे\! नावू नोडबहुदे? ऎन्दु तन्न मनस्सन्ने आऴ्वाररु केळिकॊळ्ळत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[द्रश्यन्तः|द्रक्ष्यन्तः]] किं हृदय ! कठिने कार्य एवोद्यतस्य
 प्राप्तः पुंस्त्वं धृति-यम-बले रक्षसो ऽपास्य वंशम् ।
@@ -85,13 +84,13 @@ Thousands of years and then to the Celestium returned?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 रावणादीन् निरस्तवन्तम् दशरथात्मजम्, चेतः ! द्रष्टुम् शक्नुमः किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[P126]]
 द्रक्ष्यामः किं चेतः -- अलाभ-क्लेशेनालिङ्ग्य रोदितुं सहाय-भूते त्वयि एतल्-लाभेन निर्वृत्तेनानुभाव्यस्यानुभवस्यापि सहाये सति द्रक्ष्यामः किं वयं तम् । कठिन-क्रियायाम् एव प्रवर्तमानस्य -- मातरं पितरं चोभयत्र स्थले कुर्वाणा इव किल, स्वामिनं स्वामिनीं च द्वयोः स्थलयोरकरोत् । अस्मान् न्यूनः को ऽपि व्यापारो नास्ति तेन क्रियमाणेषु व्यापारेषु । सर्वेश्वरस्य 'क्रमेण फलं दास्यामः' इति विलम्बेन स्थितिर् यथा न स्यात् तथा किल क्रूर-व्यापारान् अकरोत् सः । 'इहैव फलम् अश्नुते (स॰ ३.१०.२) [^126_1_2]' इत्य् उक्त-प्रकारेण । [[अवधारणेत|अवधारणेति]] -- [[सदाचारसम्बधरहितः|सदाचार-सम्बन्ध-रहितः]] । पौरुषे बलवद् इत्यादि -- पौरुषे विषये, [[बलवर्तास्सहस्य|बलवतस् सहस्य]] सिंह-तुल्य-पराक्रमवत इति यावत् । अथवा, बलवांश् च हरिश् चेति विशेषण-द्वयं बलवतः पराभिभवन-सामर्थ्यवतो मृत्यु-सदृशस्य, हरि-शब्दो यमस्य सिंहस्य च वाचकः, तथा च -- मृत्यु-तुल्य-पराक्रमवतो रावणस्य कुलं संहृत्य । 'करिष्ये मैथिली-हेतोर् अपिशाचम् अराक्षसम् (पेरियति॰ मो॰ ६.८.३)' (रा॰ आ॰ ६४६) इत्य् उक्त-प्रकारेण कुलं निरस्य । तस्यानुजायैव विस्तृत-जलां लङ्कां दत्त्वा -- 'यदि वा रावणः [[स्वय३'|स्वयम्']] इति -- शरण-शब्दो ऽतिसुन्दरः, 'तेन सम्बन्धवान् एक आगत इति न स्यात् स स्वयम् एवागतश् चेति तं प्राप्नुमः किम्' इति श्रोत्रं नामयन् स्थितः किल । तत आगतम् एकम् अङ्गीचकारेति नालम् किम् ?, कुतो ऽयं निर्बन्धः ? इति चेत्, तेन सम्बन्धवान् एको ऽङ्गीकृतश् चेत् स च चत्वारश् चाङ्गीकृता भवेयुः । स स्वयम् एवागतश् चेत् सर्वेषां रक्षणं स्यात् किलेति; किं च प्रातिकूल्ये परिपक्वः स्थितः स एव, अतो रक्षकापेक्षा तस्यैव किल । एवं तं विषयीकर्तुं सङ्कल्प्य तस्यालाभेनावसीदतो ऽवसाद-निवृत्तिर् अस्याङ्गीकारानन्तरं जाता किल । 'अनुजो रावणस्याहम्' (रा॰ यु॰ १६.४२) इति तस्मिन् आगच्छति, 'तस्यानुजः' इत्य् एव अयम् अपि तम् अङ्गीचकार । विस्तृत-जलां लङ्कां दत्त्वा -- सागर-परिवृतां लङ्कां दत्त्वा । पुनश् च -- रक्षित्वा -- रावण-वधानन्तरं ब्रह्मादिषु देवतासु 'भवन्तं शराणां विषयं कृत्वा, वयम् अस्मत्-कार्यम् अकुर्मः इतः परं स्वस्य ज्योतिः-प्रवेशार्थं गमनम् उचितम्' इति वदन्तीषु, तदानीं रुद्रः, 'भवान् एवम् मा करोतु, श्रीमद्-अभिषेक-विघ्नस्य जातत्वात् श्रीमातरो [[saसन्नाः|ऽवसन्नाः]] स्थिताः, देशः सर्वो ऽपि क्लेशं प्राप्य स्थितः, श्रीभरत-सूरिर् अप्य् आर्तो ऽतिष्ठत्, तस्मात्, 'आश्वास्य भरतं दीनम्' (रा॰ यु॰ १२२.४, ३, रा॰ यु॰ १८.३४) इत्य् उक्त-प्रकारेण श्रीभरत-सूरि-प्रभृतीनां दुःखं यथा निवर्तेत तथा प्रतिनिवृत्त्य गत्वा, श्रीकिरीटं धृत्वा, लोकं वर्धये' इत्य् अवोचत् तस्य हृदयङ्गम-व्यापारत्वाद् एकादश-सहस्र-संवत्सरान् एक-रीत्या स्थित्वा लोकम् उज्जीव्य । स्व-ज्योतिषि प्रविष्टम् --
@@ -104,7 +103,7 @@ Thousands of years and then to the Celestium returned?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे मन !
 क्या हम दर्शन कर सकेंगे ?
@@ -166,5 +165,96 @@ Thousands of years and then to the Celestium returned?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvāṟ enquires of his mind whether he will be able to behold Lord Rāma in the glorious setting in Heaven, surrounded by Angels, soaked in God-love, unlike the Earth where the ungodly aimed missiles at Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Oh heart! Will we see the son of dhaSaratha who killed rAvaNa et al?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says to his heart “Will we see emperor dhaSaratha’s divine son, who eliminated the clan of rAvaNa without a trace due to his partiality towards vibhIshaNa, who crowned vibhIshaNa as the king of lankA, who himself became coronated and ruled over the kingdom of ayOdhyA, and ascended to paramapadham, with that greatness?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadiya – very cruel  
+vinaiyE – only actions leading to harm for others  
+muyalum – think about and perform the great task  
+AN – having valorous, prideful masculinity  
+thiRal – bravery which hurts others  
+mILi – like a lion  
+moymbil – having huge pride  
+arakkan – rAvaNa who is a demoniac person by birth, his  
+kulaththai – clan (including brother kumbakarNa, son indhrajith et al)  
+thadindhu – severed without any trace
+
+(not stopping with that)  
+mINdum – further
+
+(though being rAvaNa’s brother, due to taking refuge from SrI rAma)  
+avan thambikkE – for vibhIshaNa  
+viri – expansive  
+nIr – having oceanic water  
+ilangai – lankA  
+aruLi – granting the kingdom  
+ANdu – mercifully returning to SrI ayOdhyA, ruling over the kingdom as the crowned emperor for eleven thousand years  
+than – his exclusive  
+sOdhi – paramapadham which is in the form of lustrous light  
+pukka – return and stay there
+
+(due to this greatness)  
+amarar – for nithyasUris \[eternal associates of emperumAn\]  
+ari – like the best among lions  
+ERRinai – one who mercifully remains seated revealing his supremacy  
+nenjamE – Oh heart (which colluded with him for the separation)!
+
+(we)  
+kANdungolO – will see?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rAvaNa a demoniac person by birth, was very cruel, and was thinking about and performing the great task of actions leading to harm for other, was having valorous, prideful masculinity, and lion like bravery which hurts others, and was having huge pride;  emperumAn severed such rAvaNa’s clan without any trace; further he granted the kingdom of lankA with expansive oceanic water to rAvaNa’s brother vibhIshaNa; he mercifully returned to SrI ayOdhyA, ruled over the kingdom as the crowned emperor for eleven thousand years; he returned and remained in his exclusive abode, paramapadham which is in the form of lustrous light; oh heart! will we see him mercifully seated revealing his supremacy, like the best among the lions \[as a leader\] for nithyasUris? Implies – just as he killed rAvaNa, kumbakarNa et al along with their descendants and granted the lankA kingdom to vibhIshaNa, he will eliminate my anyathA gyAna (misunderstanding the attribute of a particular entity incorrectly) and viparItha gyAna (misunderstanding the entity itself incorrectly) which are caused by rajas (passion) and thamas (ignorance), and kAma (lust), krOdha (anger) which are caused by such anyathA gyAna and viparItha gyAna, and grant me full expansion of knowledge which is caused by sudhdha sathva (pure goodness). Will we see such emperumAn who is served by nithyasUris?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANdungolO nenjamE* – Will you who accompanied me to hug and cry out loud in separation, be with me and see him together when we enjoy him without anything else to do?
+- *kadiya vinaiyE muyalum* – He separated perumAL (SrI rAma) and pirAtti (sIthA) and made them live separately, similar to separating mother and father \[which is a very cruel act\]. There is nothing lower than his such lowly act. His cruel acts are such that sarvESvaran cannot remain peaceful thinking “let me punish you in the course of time”. As said in dharma SAsthram “*ihaiva palam aSnuthE*” (for greatly pious acts and greatly vile acts, one will reap the rewards/punishment in this birth itself). By the avadhAraNam (“E” in *vinaiy**E***), it is clear that he does not have any noble qualities at all.
+- *AN thiRal …* – A demoniac person who is like a valorous lion, in masculinity. meeLi – lion. Alternative explanation – eliminated the clan of rAvaNa who has valour, ability to hurt others and pride of death. Eliminated the whole clan as said in SrI rAmAyaNam AraNya kANdam 64.66 “*karishyE maithilee hEthOr apiSAcham arAkshasam*” (For the sake of sIthA, I will eliminate the clans of ghosts and demons).
+- *avan thambikkE viri nIr ilangai aruLi* – \[Is being rAvaNa’s brother, a reason for emperumAn’s acknowledgement?\] His comforting words in SrI rAmAyaNam yudhdha kANdam 18.34 “*yadhi vA rAvaNa svayam*” (Even if rAvaNa had come \[bring him along, he too is given refuge\]), look good. SrI rAma was patiently waiting to hear “it is not just someone related to rAvaNa is here, but rAvaNa himself is here”. Is it not sufficient if someone from lankA was accepted? Why is he expecting rAvaNa himself to arrive and surrender? If someone related to rAvaNa is accepted, only he along with few others who accompanied him will benefit; but if rAvaNa himself arrived looking for refuge, the whole town will be protected; now, though rAvaNa was too advanced in unfavourable thoughts, he is most desired by emperumAn to be protected. Now, emperumAn’s anguish in not having rAvaNa take refuge was eliminated only after accepting vibhIshaNa. As vibhIshaNa introduced himself as in SrI rAmAyaNam yudhdha kANdam 19.4 “*anujOrAvaNasyAham*” (I am the brother of rAvaNa), emperumAn too accepted him considering him to be “rAvaNa’s brother”.
+- *viri nIr ilangai aruLi* – Bestowing him the kingdom of lankA which is surrounded by oceanic water.
+- *mINdum – ANdu* – After the killing of rAvaNa, brahmA and other dhEvathAs said to SrI rAma “We have accomplished our task, by placing your highness as the target of arrows; now your highness can ascend to paramapadham”; at that time rudhra said “Your highness shall not do that; as your coronation was stopped, your divine mothers are all anguished; the whole kingdom is suffering; SrI bharathAzhwAn is also in grief; hence, as said in SrI rAmAyaNam yudhdha kANdam 122.4 ‘*ASvAsya bharatham dhInam*‘ (to pacify SrI bharathAzhwAn who is suffering and others), you should mercifully return to SrI ayOdhyA to eliminate the suffering of SrI bharathAzhwAn et al, become crowned and uplift the kingdom”, and as that was pleasing to his divine heart, he remained there for eleven thousand years and mercifully uplifted the kingdom.
+- *than sOdhi pukka* – leaving the abode where he can be attacked with arrows and ascending to his distinguished, infinitely radiant abode of paramapadham.
+- *amarar ari ERRinaiyE* – Will we see his presence amidst nithyasUris who are favourable by nature and focussed on service to him only, instead of hurling arrows at him? Just as a bull will walk around pridefully amidst a herd of cows, as the nithyasUris praise him, his prideful presence there is explained. The goal is to see emperumAn’s divine presence in the assembly of nithyasUris.
+</details>
 </details>
 </details>

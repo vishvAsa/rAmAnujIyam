@@ -1,7 +1,6 @@
 +++
 title = "०४ वॆळ्ळले मदुशूदना"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५९ - ०४</summary>
 
 वळ्ळले,मदुसूदऩा, ऎऩ्मरगदमलैये, उऩैनिऩैन्दु,  
@@ -37,7 +36,7 @@ and all my sickness and troubles went away:
 उदारिये, मधुसूदनने, नन्न मरकत \(रत्नद\) बॆट्टवे, निन्नन्नु कुरितु चिन्तिसुवुदरल्लिये मग्ननागुवुदन्नुउण्टुमाडिद नन्न तायिये, निन्नन्नु हेगॆ बिट्टिरलि? कडलिगॆ समानवाद निन्न कीर्तियल्लि मुळुगि, आटवाडि, हाडि, उन्मत्तनागि, मितिमीरि आनन्दिसि, नन्नल्लिन ऎल्ल दुःखसङ्कटगळन्नू तॊरॆदु, उज्जीवनगॊण्डु, तक्कवनागिरुवॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्यन्तोदार ! हे ऽस्मन्-मरतक-गिरे ! मध्व्-अरे ! चिन्तयन्तं
 त्वां मां त्वय्य् एव लीनं कलयत इह ते सद्-गुणाब्धौ निमग्नः ।
@@ -47,7 +46,10 @@ and all my sickness and troubles went away:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नित्योदार ! ममप्रभुं मरकतादिं त्वां मधुध्वंसिनं स्मृत्वाऽन्यत्सकलं विसृज्य सुगुणाम्भोधौ निमग्नोऽस्मि ते । नृत्यन् गानपुरस्सरं प्रमुदितः प्रध्वस्तदुःखोऽधुना धन्योऽहं तव सन्निधावनुभवं प्राप्य त्यजाम्येव किम् ? 1
+नित्योदार! मम प्रभुं [[मरकनां|मरकताभं]] तं [[मधुध्वंसिनं|मधु-ध्वंसिनं]]  
+[[स्कृत्वा|स्मृत्वा]] [[कलं|??]] विसृज्य [[सुगुणमो‌ निमगो ते|सु-गुणाम्भोधौ निमग्नो ??]] ।  
+[[न्य|??]] [[नृत्य गानपुरस्पर|नृत्य-गान-पुरस्सर-]]प्रमुदितः [[प्रस्तदुःख ७धुना|प्रध्वस्त-दुःखो ऽधुना]]  
+[[धम्मोहं तन|धन्यो ऽहं तव]] [[सन्निधावनुभवं|सन्निधाव् अनुभवं]] [[प्रा.|प्राप्य]] [[त्वाम्यव|??]] किम्? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -198,11 +200,102 @@ You I have attained, how shall I give you up indeed?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता। सदारस्वभाववागि मरकत परतदन्तॆ उच्चलवागिरुव मधुसूदननॆ- ! निन्नन्नु स्मरिसि बेरॆ विषयगळन्नॆल्ला नानु तिरस्करिसु वन्तॆ माडिरुत्तियॆ इन्तह नन्न स्वामियाद निन्न अनन्य कल्याण गुणसागरदल्लि मग्ननागि आडुत्तलू हाडुत्तलू आनन्न प्रमत्तनागिरुव नानु सकलविद्ददुःखरहितनागि हीगॆ उद्दीपिसि निन्तिरुवल्लि निन्नन्नु हेगॆ बिडुवॆनु ? (ऎन्दिगू बिडलारॆनॆन्दु भाववु )
+[[॥|प्र॥]] नळ्ळलॆ-महोदार-स्वभावनॆ, मदुसूदना-[[मधुसूच नने|मधुसूदनने]], १९ मरतकमलैयॆ-नन्न मरकत-मणि-पर्वतदन्तॆ [[उल नादवने|उज्ज्वलनादवने]], उनैनिनैन्नु-निन्नन्नु स्मरिसि, ऎ कल् तन्न-बेरॆ विषयगळन्नु तिरस्करिसुव स्वभाववन्नु (ननगॆ) उण्टुमाडिद ऎन्नाय्-(नन्न) स्वामियॆ, वॆळ्ळ मे पुरै-महा-समुद्रदन्तॆ अपरिच्छिन्नवाद, [[P175]] र्निपुक-निन्न गुणगळल्लि, कुडैनु-मुळुगि, आडिप्पाडि-सम्भ्रमदॊडनॆ आडुत्तलू हाडुत्तलू, कळित्तु-[[आ नन्नदिन्द|आनन्ददिन्द]] मद-विशिष्टनागि, उकन्नु कण्णु-मेलॆ मेलॆ उक्किबरुव [[सन्नोषवुळ्ळवनागि|सन्तोषवुळ्ळवनागि]], उळ्ळ नो कळॆल्ला-उण्टागिद्द दुःखगळन्नॆल्ला, तुरनु-त्यजिसि (ध्वंसमाडि), [[उम्‌न्नु|उय्‌न्दु]]-[[उजीविसि|उज्जीविसि]], पोष्टु इरुनु-बन्दु निन्तु, उन्नै-(इन्तह) निन्नन्नु, ऎ सुम् एडुकेळि-हेगॆ बिडुवॆनु?
+
+[[ता।|ता॥]] [[सदारस्वभाववागि|सदोदार-स्वभाववागि]] मरकत-[[परतदन्तॆ|पर्वतदन्तॆ]] [[उच्चलवागिरुव|उज्ज्वलवागिरुव]] मधुसूदनने! निन्नन्नु स्मरिसि बेरॆ विषयगळन्नॆल्ला नानु तिरस्करिसुवन्तॆ माडिरुत्तियॆ. इन्तह नन्न स्वामियाद निन्न [[अनन्य|अनन्त]] कल्याण-गुण-सागरदल्लि मग्ननागि आडुत्तलू हाडुत्तलू [[आनन्न|आनन्द-]]प्रमत्तनागिरुव नानु [[सकलविद्ददुःखरहितनागि|सकल-विध-दुःख-रहितनागि]] हीगॆ उद्दीपिसि निन्तिरुवल्लि निन्नन्नु हेगॆ बिडुवॆनु? (ऎन्दिगू बिडलारॆनॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār was again harping on his lowliness while acknowledging the many favours done to him by the Lord. Naturally, such expressions of the Āḻvār’s abject humility make the Lord ill at ease but the Āḻvār hastens to assure Him that, as the recipient of His spontaneous grace in the form of multifarious favours, he shall not give up the Lord, on any account. These favours include, of course, the removal of many an impediment in the way of their union, not the least of which is the Āḻvār’s inferiority complex, even as the Lord slew the demon, Madhu. All the erstwhile miseries and shortcomings of the Āḻvār stand drowned in the rapturous enjoyment, currently going on, singing and dancing in great merriment. There is, therefore, no question of his giving up such a generous Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram – AzhwAr asks emperumAn “you are of such nature that you give yourself to us, you have all auspicious qualities led by the quality of destroying my hurdles; after experiencing you (who are of such nature), is there any reason for me to leave you?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks emperumAn “is there any reasons for me to leave you who are benevolent in all manners?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In fourth pAsuram – when AzhwAr was asked by emperumAn “how long will this love last?”, AzhwAr replies “After experiencing your nature, is there any reason to leave you?”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – On AzhwAr manifesting his humility by saying “*nAm maruvi nangEththi uLLi vaNangi nAm magizndhu Ada*” (we, who are very lowly, approached you, glorified you with our speech, meditated upon you, worshiped you and danced in great joy), emperumAn doubts “what if he leaves me?” AzhwAr says “On experiencing your divine beauty as shown by you and becoming weak, is there any reason for me to leave you?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaLLalE – being most generous (irrespective of whether being asked or not)  
+madhusUdhanA – being the destroyer of my hurdles like you destroyed the demon named madhu  
+en – for me  
+maragadha malaiyE – one who makes me experience his (tall radiant) emerald hill-like beautiful form
+
+as said in mUnRAm thiruvandhAdhi “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as the mind becomes attached towards SrIman nArAyaNa, it withdraws itself from worldly pleasures),  
+unnai – you  
+ninaindhu – on meditating upon  
+eLgal – having acquired detachment (for worldly pleasures)  
+thandha – bestowed  
+endhAy – Oh lord!  
+veLLamE purai – countless like an ocean  
+nin – your  
+pugazh – qualities  
+kudaindhu – immerse in you and experience you  
+Adip pAdi – (out of great joy) dancing and singing  
+kaLiththu – becoming joyful  
+ugandhu ugandhu – (not stopping at some point) increasing more and more  
+uLLa nOygaL ellAm – all diseases (such as ahankAram (considering body as oneself), artham (wealth), kAmam (lust), anubhava viSlEsham (break in divine experience), nikarsha anusandhAnam (considering oneself to be worthy) etc)  
+thurandhu – eliminating them to keep them far away  
+uyndhu – having achieved the goal  
+pOndhu – (leaving the state of existence in this material realm and) reaching unto you  
+irundhu – staying there with permanent experience  
+unnai – you (who are such generous lord)  
+enganam – how  
+vidugEn – will I leave?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who is being most generous (irrespective of whether being asked or not), who is being the destroyer of my hurdles, just like you destroyed the demon named madhu, who is the one who makes me experience your (tall radiant) emerald hill-like beautiful form! As said in mUnRAm thiruvandhAdhi “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as the mind becomes attached towards SrIman nArAyaNa, it withdraws itself from worldly pleasures), my lord, you bestowed me detachment (from worldly pleasures) on meditating upon you! You made me immerse in you and experience your ocean-like countless qualities, made me dance and sing (out of great joy), made me become joyful, increasing my joy more and more, eliminating all my diseases (such as ahankAram (considering body as oneself), artham (wealth), kAmam (lust), anubhava viSlEsham (break in divine experience), nikarsha anusandhAnam (considering oneself to be worthy) etc) and keeping them far away,  having achieved the goal (of leaving the state of existence in this material realm and) reaching unto you and staying there with permanent experience; how will I leave you (who are such a generous lord)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaLLalE* – Oh most generous one who bestowed yourself to me unconditionally!
+- *madhusUdhanA* – While you gave yourself to me, you removed the hurdles which stop me from reaching you, just like you destroyed the demon named madhu
+- *en maradhaga malaiyE* – you bestowed upon me your unlimited divine beautiful form which brings glories to you, is greater than your true nature and that eliminates the fatigue of the beholder.
+- *unai ninaindhu eLgal thandha endhAy* – Oh the one who made me give up on worldly pleasures on meditating upon you! Also explained as – eLgal – attachment; AzhwAr saying – on mediating upon you my lord, you mesmerised me and made me become unconscious as said in periya thiruvandhAdhi 34 “*kAlAzhum nenjazhiyum kaNsuzhalum*” (legs become weak, heart becomes broken, eyes get dizzy)
+- *unnai enganam vidugEn* – Should I leave you because you have no generosity? Should I leave you because you cannot eliminate the hurdles? Should I leave you because you are not beautiful? After having engaged in you, is there any reason to leave you? Also explained as AzhwAr saying – Once I meditate upon you and have become detached from worldly pleasures, is there any reason to leave you?
+
+Further, AzhwAr removes emperumAn‘s doubts,
+
+- *veLLamE …* – having entered into your ocean-like auspicious qualities in all directions, having immersed in them, singing with great love, becoming prideful due to that and becoming greatly attached to you
+- *uLLa nOygaL ellAm thurandhu* – driving out all types of diseases such as those which are experienced due to karma, those sufferings due to separation from you, those sufferings due to considering myself unworthy and leaving you etc.
+- *uyndhu* – having uplifted/revived myself as said in thaiththiriya upanishath “*santhamEnam thathO vidhu:*” (they know him as existing due to his having true knowledge)
+- *pOndhu* – being different from samsAris (materialistic people)
+- *irundhu* – being free from burden – Oh most generous! Oh destroyer of madhu! How (Why) will I leave you?
+</details>
 </details>
 </details>

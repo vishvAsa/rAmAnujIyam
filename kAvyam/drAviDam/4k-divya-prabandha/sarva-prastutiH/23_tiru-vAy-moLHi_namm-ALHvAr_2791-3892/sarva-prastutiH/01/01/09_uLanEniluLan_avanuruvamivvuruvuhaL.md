@@ -1,7 +1,6 @@
 +++
 title = "०९ उळनॆनिलुळन् अवनुरुवमिव्वुरुवुहळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९९ - ०९</summary>
 
 उळऩॆऩि लुळऩव ऩुरुवमिव् वुरुवुगळ्  
@@ -33,7 +32,7 @@ He has both natures, “he is and he is not,” and he is omnipresent:
 इद्दानॆ ऎन्दरॆ इद्दानॆ. अवन रूप ई \(ऎल्ल\) स्थूलरूपगळु. इल्ल ऎन्दरॆ, अवन रूप ई\(ऎल्ल\) सूक्ष्मरूपगळु \(अरूपगळु\). इद्दानॆ ऎन्दू इल्ल ऎन्दू ई ऎरडु गुणगळन्नू ऎरडु ऒप्पुव रीतिगळल्लि इद्दानॆ. कॊनॆये इल्लदवनागिद्दानॆ. ऎल्लॆल्लियू व्यापिसिये \(हरडिकॊण्डे\) इद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ईशो ऽस्तीति यदि स्थितो ऽस्य चिद्-अचि[[द्र|द्रू]]पाणि रूपं न चे-
 द् [[अस्तशो|अस्तस् सो]] ऽयम् अरूपवन्ति चिद्-अचिज्-जालानि सूक्ष्मं वपुः ।
@@ -43,10 +42,10 @@ He has both natures, “he is and he is not,” and he is omnipresent:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-!  
-आव वद्यदि स्वयमयं नास्तिति चौदस्य भाति श्रीपतिरस्य रूपमखिलं विश्वात्मकं रूपधृत् । यज्ञारूपमिदं च त हि परेक्षारूपमङ्कात्मकं सत्यासत्ययुतं स्वयं द्विविधमप्पावित्र्य भात्यव्ययः ॥  
-प्रति (इल्लि बौद्ध मतक्कॆ सेरिद सर्वशून्यवादवु खण्डिसल्पडुत्तदॆ.) ईश्वरनु इद्दानॆन्दरू इल्लवॆन्दरू इरुत्तले इद्दानॆ. इद्दानॆम्बुव धरवू इल्लवॆम्बुव दवू इवनल्लि गुणगागि प्रकाशिसुत्तिवॆ. हेगॆन्दरॆ, इवन रूपवे रूपवन्न सकलवन्नुगळु ; इवन रूपांशवे रूपरहितवाद सफलवस्तुगळु ई प्रकार रूपव, आरूपव- ऎम्ब ऎरडु स्वभावगळॊडनॆ कूये इवनु सर्वव्यापियागियू नाशरहितनागियू इरुत्तानॆ. (इदन सत्त्ववु सकल दृश्य प्रपञ्च गळल्लियू काणुत्तदॆ; इवन आसव, रूपरहितनागि सत्त्वशून्य कागिरुव कालादिपदार्थगळल्लि काणुत्तदॆ. आदुदरिन्द सत्यासत्य गळॆरडू इवन अंशगळ ऎन्दु तात्पय्य)  
-प्रथम शतक.
+[[आव वद्यदि|अस्तीत्य् एव वदेद् यदि]] स्वयम् अयं नास्तीति [[चौदस्य|चेद् अप्य् अहो]] !  
+भाति श्री-पतिर् अस्य रूपम् अखिलं विश्वात्मकं रूप-धृत् ।  
+[[यज्ञारूपमिदं|यच् चारूपम् इदं]] च [[त हि परेक्षारूपमङ्कात्मकं|तस्य हि हरेर् आरूपम् अंशात्मकं]]  
+[[सत्यासत्ययुतं|सत्त्वासत्त्व-युतं]] स्वयं द्वि-विधम् [[अप्पावित्र्य|अप्य् आविश्य]] भात्य् अव्ययः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -164,7 +163,7 @@ Be it said (as *the theists say*), “He is,” or (as the *atheists say*) “He
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:9. The refutation of the doctrines of the Sarva Sūnyavādins**
 
@@ -267,7 +266,14 @@ In this place, before refuting Sarva Sūnyavādins, at the first, it is necessar
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र- उर्ळ ऎनि८-इरुत्तानॆन्दरू; र्उ-इरुत्तानॆ, उर्ळ अर्ल ऎनिक् - इरुववनल्लवॆन्दरू, (र्उ-इरु त्तानॆ) ; अर्व उरुवम्- अवन रूपवे, इरुवुक- ई प्रत्यवाद वस्तुगळु ; अर्व अरु वन - अवन रूपरहितवाद (सूक्ष्म स्वरूप, इद्दरुवुकळ्-ई अप्रत्यक्षनाद वस्तुगु; उ नॆन इलनॆन-इद्दानो इल्लवो ऎम्बन्तॆ, इवॆ. ई ऎरडु प्रकारगळन्नू, गुणम् उमैयिल् (ऎरडु) गुणग *गि उळ्ळवनादुदरिन्द, इरुव गॆन्दु ई यु स्वभावगळॊडनॆ कूडि, परन्नु व्यापिसि, इवु इल नतना, उर्य इरुत्तानॆ.
+[[P15]]
+
+(९) उळनॆनिलुळनवनुरुवमिवुरुवुकळ्  
+उळनलनॆनिलवनरुवमिट्टिरुवुकळ,  
+उळनन विलनॆन विमॆ गुणमुडैमैयिल्,  
+उळनिरु तक्कॆमैयोडॊ विर्ल परने ॥
+
+**[[प्रति|ता॥]]** (इल्लि बौद्ध-मतक्कॆ सेरिद सर्व-शून्यवादवु खण्डिसल्पडुत्तदॆ.) ईश्वरनु इद्दानॆन्दरू इल्लवॆन्दरू इरुत्तले इद्दानॆ. इद्दानॆम्बुव धर्मवू इल्लवॆम्बुव धर्मवू इवनल्लि गुणगळागि प्रकाशिसुत्तिवॆ. हेगॆन्दरॆ, इवन रूपवे [[रूपवन्न सकलवन्नुगळु|रूपवुळ्ळ सकल-वस्तुगळु]]; इवन रूपांशवे रूप-रहितवाद [[सफलवस्तुगळु|सकल-वस्तुगळु]] ई प्रकार रूपवू अरूपवू ऎम्ब ऎरडु स्वभावगळॊडनॆ [[कूये|कूडि]] इवनु सर्व-व्यापियागियू नाश-रहितनागियू इरुत्तानॆ. (इवन सत्त्ववु सकल-दृश्य-प्रपञ्चगळल्लियू काणुत्तदॆ; इवन [[आसव|असत्त्ववु]], रूप-रहितनागि सत्त्व-शून्यवागिरुव कालादि-पदार्थगळल्लि काणुत्तदॆ. आदुदरिन्द सत्यासत्यगळॆरडू इवन अंशगळॆन्दु [[तात्पय्य|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -275,5 +281,170 @@ In this place, before refuting Sarva Sūnyavādins, at the first, it is necessar
 \(i\) The theists (Vaidikas) are those; who subscribe to the authority of the Vēdas;
 
 \(ii\) The atheists (Nāstikas) are those who deny the existence of God. Denial can and ought to be only with respect to a thing, which forms the subject of such denial. That thing should be there, at least notionally, as ‘nothing’, as such, does not warrant denial, rather needs no denial. Thus, this stanza cuts across the exponents of ‘Śunya Vāda’ or the doctrine of nothingness. The Upaniṣadic text ‘*asat vā idamagra āsīth*’ refers to the invisible subtle state (too subtle to be visible), when this world which forms Brahman’s body was gradually reabsorbed into Brahman, each constituent element being refunded into its immediate cause. The word ‘asat’ italicized in the text, does not connote a state of nothingness or non-existence but the ‘subtle’ state as distinguished from the gross or visible, manifest state.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळऩॆऩिल् उळऩ् अवऩ् उरुवम् इव्वुरुवुकळ्  
+उळऩलऩॆऩिल् अवऩरुवम् इव्वरुवुकळ्  
+उळऩॆऩ इलऩॆऩ इवैकुणमुटैमैयिल्  
+उळऩ् इरु तकैमैयॊटु ऒऴिविलऩ् परन्ते.  
+
+uLan enil uLan avan uruvam iv-uruvugaL uLan alan enil avan aruvam iv-aruvugaL uLan ena ilan ena ivai guNam uDaimaiyil [[P71]] uLan iru tagaimaiyoDu ozhivilan parandE.
+
+uLan enil uLan; avan uruvam iv-uruvugaL; uLan alan enil uLan avan aruvam ivaruvugaL; uLan ena ilan ena ivai guNam uDainaiyil iru tagaimaiyoDu ozhivilan parandu uLan.
+
+He Who stands irrefutably established by pramANa-s whether He is considered 'sat' or 'asat'; He Who is covered by the terms sat as well as asat. BhagavAn has as His possession all the cetana-s and acetana-s at all times - both at the times when they have bodies to enjoy the effects of their karma (in their sthUla form), and at the time of pralaya when they have only their sUkshma form, and He protects them in His stomach. 'sat' and 'a-sat' refer to these two forms of His respectively.
+
+The following Sruti declarations, when correctly interpreted, clearly establish that He always exists, and is the Owner and Protector of all that ever existed and exist, either in their sUkshma form at the time of pralaya (referred to as a-sat), or as objects with names and forms (sat).
+
+"asad vA idam agra AsIt । tato vai sat ajAyata । tad AtmAnam svayam akuruta  
+। tasmAt tat sukRtam ucyata iti ।" (taitt. Ananda. 7.1) - All this was in the  
+
+beginning unmanifested Brahman (without articulation of names and forms). From that the manifested came into existence. That Brahman created Itself by Itself. So Brahman is called the one of good deed".
+
+"asad eva idam agra AsIt । idam vA agre naiva ki'ncana AsIt । tat sadAsIt । tat  
+samabhavat ।" - (chAnd. 3.19.1) - Prior to creation, all this universe was without  
+
+differentiation of names and forms, the avyAkRta. That was the 'sat' tending towards the division of names and forms. That assumed a gross form. That became manifested".
+
+SrI Ve'nkaTeSAcArya's vyAkhyAnam is: "evam bhUtanAna ISvaranai 'illai' enRu SUnya vAdikaLAlE Solli muDikka oNNAda paDi avasthA bhedattAlE sat asat vAcyanAi aRiyap paDuvadAlum". Even though the SunyavAdi-s (a branch [[P72]] of Buddhists called mAdhyamika-s) claim that ISvaran does not exist, they are clearly proven wrong by pramANa-s. The words sat and asat both refer to BhagavAn's existence according to pramANa-s. When we say BhagavAn exists (sat), we mean that He has as His belonging everything that exists in sthUla form - with names and forms, after creation. They all form His body. When He is referred to as asat, it means that He has as His possession all the things that are in sUkshma form, at the time of pralaya, when they do not have any names or forms; but He still exists, and has all these in their sUkshma form as His belonging, and protects them in His stomach. He exists with all the things that don't exist in their sthUla form with their own bodies etc. This is what is meant by His a-sat form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+After rejecting kudhrushtis who accept vEdham but misinterpret them, this pAsuram rejects sUnyavAdhis (philosophers of voidness) who say “there is no pramANam (scriptures), there is no pramEyam (goal/bhagavAn); everything is sUnyam (void). Thus there is no vEdham, no bhagavAn (who is the object of vEdham) and no existence of this realm (which is his wealth)”.
+
+**Highlights from nanjIyar‘s introduction**
+
+Similar to piLLAn‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Previously, nammAzhwAr refuted those who partially took some aspects of pramANam (scriptures) and pramEyam (goal) and thus misunderstood bhagavAn‘s svarUpam and his attributes/qualities. In this pAsuram, AzhwAr refutes sUnyavAdhi who rejects both pramANam and pramEyam. Even before the sUnyavAdhi starts giving any reason for his argument, AzhwAr himself declares the truth about bhagavAn who is with vibhUthi (great wealth of (spiritual realm and) material realm).
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In this pAsuram, nammAzhwAr refutes sarva sUnyavAdhi (one who says everything is void in all aspects). He refutes as done by srI bhAshyakArar (emperumAnAr) in srI bhAsyhyam. Since bhAshyakArar is after the times of AzhwAr, we can conclude that bhAshyakArar writes his refutal in srI bhAshyam based on AzhwAr‘s explanations.
+
+Previously kudhrushtis argued that brahmA, rudhra et al are supreme based on some pramANams. But AzhwAr establishes that srIman nArAyaNan is the supreme lord, the entire material realm is for his service just like body is for the AthmA and these are revealed in vEdham.
+
+When we say “something does not exist”, we first need to define that something and then only reject the existence of that thing. Due to the fact that “something” is defined first, it cannot be made void. Merely saying something does not exist (without defining the entity) will not explain complete voidness. sarva sUnyavAdham (complete voidness) can never be established (If there is a proper word that will always indicate some entity. It can never point to non-existing entity. For example if we say “there is no rabbit” – that means rabbit generally exists but it does not exist here at this place. Even if we create composite words like “rabbit-horn” (which is contradictory since there is no horn for rabbit) and say that does not exist, it will only prove that there is no connection between rabbit and horn – but both rabbit and horn exist separately.Thus, sarva sUnyavAdham can never be established).
+
+AzhwAr tells the sUnyavAdhi that you can neither prove voidness by accepting bhagavAn‘s existence nor by rejecting bhagavAn‘s existence. In either case, your desire (of establishing voidness) will not be fulfilled. I will take your word of “bhagavAn does not exist” and prove that bhagavAn exists. Generally, we explain the meaning of a word that indicates the presence or absence of an entity (i.e., when we say something exists, that means that entity exists in a particular place, time and form. Similarly when we say an entity does not exist, that means that entity does not exist in particular place, time and form). If we do not agree to this common platform of debate, you do not have the qualification to participate in the debate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLan enil – if said to be existing as per own philosophy (vaidhika philosophy)  
+uLan alan enil – if said to be non-existing as per other philosophy (avaidhika philosophy)  
+uLan – Should be considered as existing since there should be an entity (substratum) for sath bhAvam (existence) or asath bhAvam (non-existence) while making a statement; thus,  
+uLan ena ilan ena ivai – that which is said as existing or non-existing  
+guNamudaimaiyil – having as attribute  
+ivvuruvugaL ivvaruvugaL – those aspects with form or without form in this material realm  
+avanuruvam avanaruval – having them as prakAram (attribute) that shows or hides  
+iru thagaimaiyodu – having two different aspects  
+uLan – being  
+parandhu – pervading everywhere  
+ozhivilan – present without ever ceasing to exist
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is the substratum for both existence (as per AzhwAr‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, bhagavAn must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+AzhwAr tells a sUnyavAdhi “You cannot prove bhagavAn‘s non-existence through his presence or absence. In general, bhAvam (presence) or abhAvam (absence) of an entity/attribute is based on the place, time and form. When we say bhagavAn is present, that means he is present within gross forms which are visible  and when say bhagavAn is absent, that means he is present within subtle forms which are invisible. Even for other entities (chith and achith), the same rule applies – they either are present in gross or subtle forms. Thus being with form (gross) or without form (subtle) are just his attributes. Thus in either case he exists”. Thus sUnyavAdhi is refuted.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam. nanjIyar highlights that his pAsuram is explained according to kUraththAzhwAn‘s explanation.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanuruvam ivvuruvugaL* – bhagavAn exists with the universe which he controls as explained in bruhadhAraNyaka upanishath “*yasya AthmA sarIram yaya pruthivI sarIram*” (all jIvAthmAs are his body, earth is his body) and has this universe as his sarIram (body) and sEsham (subordinate) – this is the sthUlarUpam (gross form). When it is said as uLAn alan (he does not exist) he exists in the unmanifested (sUkshma – subtle) form.
+- *avanaruvam ivvarugaL* – This is explained as the meaning of the word “nAsthi” (non-existence) which really explains a different state of existence. “*gatOsthi*” (pot exists) indicates an object with an opening at the top with a rounded structure. “*gatO nAsthi*” indicates a different state – when it is not here means it is present else where; when it is not present now means it is present at some other time; it cannot be said that pot does not exist in any form at all times.
+- *uLan ena ilan ena ivai guNam udaimaiyil* – Having the existence (in gross form) and non-existence (existence in subtle form) as qualities indicate that both of them are his attributes.
+- *uLan iru thagaimaiyodu* – He has both types of behaviour of being in existence and being not in existence which are indicated by the words “*uLan*” and “*ilan*“.
+- *ozhivilan parandhE* – I (AzhwAr) established his existence through the word “*uLan*“. You (sUnyavAdhi) established his existence through the word “*ilan*“. So, both of us have established the truth. AzhwAr also says “Just like his existence is established, can we not understand that he exists with this wealth of nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm)?”.
+
+Note: kAnchI P.B aNNangarAchAryar swamy says at the end of his detailed explanation for this pAsuram in his dhivyArththa dhIpikai commentary – “It cannot be explained in any more detail – this should be heard in detail under learned scholars” – what to speak about this English translation? The translation here is to develop the taste in hearing word-by-word kAlakshEpam of these wonderful granthams which are the only way to get reasonable understanding of these pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. nammAzhwAr refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
+
+*uLan enil uLan avan uruvam ivvuruvugaL*  
+*uLan alan enil avan aruvam ivvaruvugaL*  
+*uLan ena ilan ena ivai guNam udaimaiyil*  
+*uLan iru thagailmaiyodu ozhivilan parandhE*
+
+bhagavAn is the substratum for both existence (as per AzhwAr‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, bhagavAn must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नौवीं पासुरम: नम्माळ्वार माद्यमिक बौद्ध तत्ववादियों (शून्यवादी) की खंडन किए।  ये वेद बाह्यो (वेदों को अस्वीकार करने वालें) में से प्रथम हैं।
+
+*उळन एनिल उळन अवन उरुवम इव्वुरुवुगळ *
+
+*उळन अलन एनिल अवन अरुवम इव्वरुवुगळ *
+
+*उळन एन इलन एन इवै गुणं उड़ैमैयिल *
+
+*उळन इरु तगैमैयोडु ओळिविलन परंदे *
+
+भगवान ही अस्तित्व (आळ्वार के वैदिक सिद्धाँत)और अनस्तित्व (अवैदिक सिद्धांत)  के आधार हैं – इसलिए उन्के प्रसंग करते समय, उन्की अस्तित्व को मानना उचित हैं। कभी अनस्तित्व न होते हुए वे सर्वत्र व्यापी हैं। और इस प्राकृतिक मंडल में  उन्के आकार और निराकार आविर्भाव के संग हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। ईच्वरऩै ऒत्तुक्कॊळ्ळाद वेद पाह्यर्गळिल् (वेदत्तै ऒत्तुक् कॊळ्ळादवर्) मुदलिल् करुदप्पडुबवराऩ सर्वसूऩ्यवादिगळाऩ मात्यमिग पौत्तरै निरागरिक्किऱार्।
+
+*उळऩ् ऎऩिल् उळऩ् अवऩ् उरुवम् इव्वुरुवुगळ्*  
+*उळऩ् अलऩ् ऎऩिल् अवऩ् अरुवम् इव्वरुवुगळ्*  
+*उळऩ् ऎऩ इलऩ् ऎऩ इवै कुणम् उडैमैयिल्*  
+*उळऩ् इरु तगैमैयॊडु ऒऴिविलऩ् परन्दे*
+
+नम्मुडैय करुत्ताल् ईच्वरऩ् उळऩ् ऎऩ्ऱालुम् पिऱर् करुत्ताल् ईच्वरऩ् इलऩ् ऎऩ्ऱालुम् उळऩ् ऎऩ्ऱ विषयत्तै ऒत्तुक्कॊण्डे पेसवेण्डुम्। उळऩ् ऎऩ्ऱुम् इलऩ् ऎऩ्ऱुम् सॊल्लुगिऱ इवऱ्ऱै कुणमाग उडैयवऩागैयाले उरुवत्तुडऩुम् उरुवम् इल्लामलुम् इव्वुलगिल् इरुक्कुम् पॊरुळ्गळ् तऩ्ऩै वॆळिप्पडुत्तुम् मऱ्ऱुम् मऱैक्कुम् इरण्डु निलैयिल् इरुक्कुम् तऩ्मैयोडु उळऩाय् अवै ऎल्लावऱ्ऱैयुम् व्याबित्तु, अवऱ्ऱै विडामल् इरुप्पवऩ् इन्द ऎम्बॆरुमाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+९.पासुरम्- ई पासुरदल्लि आऴ्वार्, प्राथमिक शून्यवादिगळाद( वेदवन्नु तिरस्करिसुववरु) माध्यमिक बौद्ध तत्वज्ञानिगळन्नु निराकरिसुत्तारॆ.  
+  
+**उळन् ऎनिल् उळन् अवन् उरुवम् इव्वुरुवुगळ्  
+उळन् अलन् ऎनिल् अवन् अरुवम् इव्वरुवुगळ्  
+उळन् ऎन इलन् ऎन इवै गुणम् उडमैयिल्  
+उळन् इरु तगैमैयॊडु ऒऴिविलन् परंदे!**  
+  
+( आऴ्वारिन वैदिक तत्वज्ञानद प्रकार) अस्तित्वदल्लिरुवुदु मत्तु अस्तित्वदल्लिल्लदिरुवुदु( अवैदिक तत्वज्ञानद प्रकार) ऎरडक्कू ऎंपॆरुमानने तळ. आदुदरिंद, भगवान् ऎल्लॆल्लू इरुववनु, अवनु सर्व व्यापि , नित्य, निरंतरवागिरुववनु ऎन्नुवुदन्नु तिळिदुकॊळ्ळबेकु. अवनु ई वस्तु लोकदल्लि अवन ऎरडु अंशगळु अवनन्नु तोरिसि हागु, मुच्चि इरुवंतॆ रूपदॊंदिगॆ हागु रूपरहितनागिरबल्लनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  वेद बाह्युललो (वेदालनु तिरस्करिंचेवारु) प्रथमुलैन  माध्यमिक बौद्द तत्ववेत्तलनु (ऒक रकमैन शून्यवादुलु) नम्माळ्वार् इक्कड  खंडिस्तुन्नारु.
+
+उळन् ऎनिल्‌ उळन् अव उरुवं इव्वुरुवुगळ्  
+उळन् अलन् ऎनिल्‌ अवन् अरुवं इव्वरुवुगळ्  
+उळन् ऎन इलन् ऎन इवै गुणं उडैमैयिल्  
+उळन् इरु तगैमैयॊडु ऒळिविलन् परंदे
+
+भगवान् अनेवाडु उनिकिलो उन्न (आळ्वार्ल वैधिक शास्त्रं प्रकारं) वाटिकि, उनिकिलो लेनि (अवैधिक शास्त्रं प्रकारं) वाटिकि रॆंडिंटिकी आधारभूतुडु – काबट्टि, भगवान् गुरिंचि संबोधिंचिनपुडु अतडु उन्नट्लुगा अर्थं चेसुकॊनि अंगीकरिंचालि. अतडु ऎप्पुडू उनिकिलो उंडे सर्वव्यापि. अतडि संपूर्ण स्वरूपत्वान्नि निरूपत्वान्नि  ई भौतिक जगत्तु यॊक्क रूपं निरूपं अभिव्यक्त परुस्तायि. ई रॆंडु अंशालु अतन्नि कॊन्नि  कॊन्नि सार्लु दर्शिंपजेस्तायि, मरिकॊन्नि सार्लु दाचि पॆडतायि.
+</details>
 </details>
 </details>

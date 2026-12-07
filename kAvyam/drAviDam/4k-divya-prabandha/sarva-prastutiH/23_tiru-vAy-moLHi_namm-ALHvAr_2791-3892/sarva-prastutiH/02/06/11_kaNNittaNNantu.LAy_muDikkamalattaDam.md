@@ -1,7 +1,6 @@
 +++
 title = "११ कण्णित्तण्णन्तुऴाय् मुडिक्कमलत्तडम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६६ - ११</summary>
 
 कण्णित्तण्णन्दुऴाय्मुडिक् कमलत्तडम्बॆरुङ्  
@@ -34,7 +33,7 @@ they will be the devotees of Kesavan:
 तम्पादि अन्दवागि दुण्डगॆ हारदन्तिरुव तुलसिय हारवन्नु किरीटवागि उळ्ळ, कमलदन्तॆ विशालवागि दॊड्डदागिरुव कण्णुगळुळ्ळवनन्नु कीर्तिसुवुदर मूलक आश्रयिसि, सॊबगिन तिरुक्कुरुहूरिन शठगोपनॆम्बमारनु हाडि हेळिद, चिन्तनॆयल्लि ऎणिकॆयल्लि असड्डॆयिल्लद अन्तादिय ऒन्दु साविर पाशुरगळल्लि अपरूपवाद ई हत्तन्नु रागवागि तक्कन्तॆ \(उत्तम रीतियल्लि\) हाडबल्लवरु केशवन पादसेवकरे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीतां रम्यां [[तुलयास्त्र|तुलस्याः स्र]]-जम् अधि-मकुटं [[संविभर्तुर्|संबिभर्तुर्]] विशाला-
 द् अभ्राम्भोजाभ-नेत्रे यशसि शठ-रिपुः प्राप्य गाढ-प्रवेशम् ।
@@ -44,7 +43,10 @@ they will be the devotees of Kesavan:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-वालाकार सुरम्य शीततुलसीभास्व रीटं हरिं सतुं पद्मविकाललोचनमसौ सूरितारिर्मुनिः । साहस्रं कुरुकापुरप्रभुरहो ! माराभिधान७ब्रवी इदं दशकं प्रगाय रसिकास्सु केशवस्य प्रिया
+[[वालाकार|मालाकार-]]सु-रम्य-शीत-तुलसी-[[भास्व रीटं|भास्वत्-किरीटं]] हरिं  
+[[सतुं|स्तोतुं]] [[पद्मविकाललोचनमसौ|पद्म-विशाल-लोचनम् असौ]] [[सूरितारिर्मुनिः|सूरिः शठारिर् मुनिः]] ।  
+साहस्रं कुरुकापुर-प्रभुर् अहो! [[माराभिधान७ब्रवी|माराभिधानो ऽब्रवीद्]]  
+[[इदं|?? इदं]] दशकं प्रगाय [[रसिकास्सु|रसिकाः ??]] केशवस्य [[प्रिया|प्रियाः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -271,30 +273,118 @@ Will join the rank and file of Kēcavaṉ’s (the Lord’s) devotees.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति कण्णि-मालारूपवागिरुव, तण्-शीतळवाद, अम् तुट रम्यवाद तुळसियिन्द अलङ्करिसल्पट्ट, मुडि-किरीटवन्नु धरिसि रुव, कमलडम्-कमलदन्तॆ विशालवाद, पॆरुम कण्णनै-दीर्घ नेत्रगळुळ्ळ, स्वामियन्नु, पुकन-कल्याणगुणानुभववम्माडि, र्तॆ 
-9 
-182 
-द्वितीय शतक. 
-कुरुकूर्-रम्यवाद कुरुकापुरिय, शडकोर्प मा-र्मा ऎम्ब हॆसरुळ्ळ श्री शतारियु, तॊन्न - स्तोत्रमाडुवुदक्कागि रचिसिद, ऎण्णॆ- भगदनुभवाभिप्रायदल्लि, शोर्विल्-दोषविल्लद, अष्टादि- अनादि रूपवाद, आयिरत्तु-सहस्रपद्यगळॊळु, ओर्-अद्वितीय वाद, इवैपत्तु-ई दशकवन्नु, इच्छॆयॊडु – गानस्वरदॊडनॆ, पण्णिल् 
-हाडुगळागि (कण्ठदल्लि), पाडवल्लारवर् - हाडबल्लवरु केशर्व तम‌-केशवन अन्नरङ्गभक्तरॆ आगुवरु.
+[[प्रति|प्र॥]] कण्णि-मालारूपवागिरुव, तण्-शीतळवाद, अम् तुट-रम्यवाद तुळसियिन्द अलङ्करिसल्पट्ट, मुडि-किरीटवन्नु धरिसिरुव, कमलडम्-कमलदन्तॆ विशालवाद, पॆरुम कण्णनै-दीर्घ-नेत्रगळुळ्ळ, स्वामियन्नु, पुकन-कल्याण-गुणानुभववम्माडि, र्तॆ [[P182]] कुरुकूर्-रम्यवाद कुरुकापुरिय, शडकोर्प मा-र्मा ऎम्ब हॆसरुळ्ळ श्री [[शतारियु|शठारियु]], तॊन्न-स्तोत्रमाडुवुदक्कागि रचिसिद, ऎण्णॆ-[[भगदनुभवाभिप्रायदल्लि|भगवद्-अनुभवाभिप्रायदल्लि]], शोर्विल्-दोषविल्लद, अष्टादि-अनादि-रूपवाद, आयिरत्तु-सहस्र-पद्यगळॊळु, ओर्-अद्वितीयवाद, इवैपत्तु-ई दशकवन्नु, इच्छॆयॊडु-गान-स्वरदॊडनॆ, पण्णिल्-हाडुगळागि (कण्ठदल्लि), पाडवल्लारवर्-हाडबल्लवरु, केशर्व तम‌-केशवन [[अन्नरङ्गभक्तरॆ|अन्तरङ्ग-भक्तरॆ]] आगुवरु.
 
-ता॥ दिव्यतुळसि मालालङ्कृत किरीटधारियाद पुण्डरीक विशाल नेत्रनाद स्वामियन्नु कल्याणगुणानुभवदॊडनॆ स्तोत्रमाडुवुद क्कागि श्री शारिमुनियु रचिसिद निर्दोषवाद अनादिरूप सहस्र पद्य मालॆयॊळु ई दशकवन्नु गानमाडुववरु श्री केशवन अन्यरङ्ग भक्तरे आगुवरॆम्बुदु सत्यवॆन्दु तात्पर. 
-( - उ-सं ॥ 
-नीचं च मावधिगतो ७यमिति स्वसूक्ता । जातां हरेस्सु विरहागमने ७तिशाम् । षष्टे निरस्य दृढसण्ण गिरा शठारि 
-3 
-रात्मान्वयिष्टपि तवादरतो ७नन्न । 
-( द्र- उ - ता-र ॥ - 
-F 
-स्वास्वादापकत्वाचि तनियत दृर्शक भोगप्रदाना- तागानर्जि प्रकाशात् स्थिरपरिचरण स्थापना तापभङ्कत् दुस्साधार्थस्य सिदेर्विरह भय कृतेर्दुर्विभेदात्मयोगा नित्यानेकोपकाराष्ऱ्ऱ विरहचकितं प्रक्षताम्मोरुहाक्षम् ॥ 
-AS 
-सप्तम दशक. 
-(ई षष्टदशकद सारांश) 
-183 
-ई आरनॆय दशकदल्ल श्री शतारिमुनिवररु तम्म नैच्यवन्नु नोडि चित्रा क्रान्न नागिद्द भगवन्ननन्नु अनेक प्रकारगळिन्द समाधान पडिसलारम्भिसि कालत्रयदल्लू सर्वविध बन्नुवाद निन्नन्नु नानु ऎन्दिगू बिडलारॆनु. नीनू नन्नन्नु बिट्टु होगलारॆ'' ऎन्दु प्रतिज्ञॆ माडलु भगवनु सस्तुष्टनादनॆन्दु वर्णिसि इरुत्तारॆ.
+ता॥ दिव्य-तुळसी-मालालङ्कृत-किरीट-धारियाद पुण्डरीक-विशाल-नेत्रनाद स्वामियन्नु कल्याण-गुणानुभवदॊडनॆ स्तोत्रमाडुवुदक्कागि श्री [[शारिमुनियु|शठारिमुनियु]] रचिसिद निर्दोषवाद अनादि-रूप-सहस्र-पद्य-मालॆयॊळु ई दशकवन्नु गानमाडुववरु श्री केशवन [[अन्यरङ्ग|अन्तरङ्ग-]]भक्तरॆ आगुवरॆम्बुदु सत्यवॆन्दु [[तात्पर.|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The glory of the Lord, referred to here, in particular, is His boundless love (vyāmoha) for His devotees, like that shown unto the Āḻvār. To become His devotee, one has only to sing these ten songs, tunefully. Caste, creed and colour shall not stand in his/her way.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who joyfully recite or meditate upon this decad will be accepted by bhagavAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains becoming a servitor of bhagavAn as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “those who practice this decad, whoever they may be, their kula (family tree), charaNa (SAkA – subdivision – the vEdha they belong to), gOthram (clan) etc will become irrelevant; due to their being engaged in singing these pAsurams, they will be identified as servitors of bhagavAn”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNi – in the form of a garland  
+thaN – cool  
+am thuzhAy – being decorated with thuLasi  
+mudi – crown  
+kamalam – delight to watch like a lotus flower  
+thadam – broad  
+perum – wide  
+kaNNanai – one who is having divine eyes  
+pugazh – qualities (which make him unite with his devotees)  
+naNNi – reach  
+then – beautiful  
+kurugUr – being the leader of AzhwArthirunagari  
+mARan – having “mARan” as his family name  
+satakOpan – nammAzhwAr  
+sonna – mercifully compiled  
+eNNil – bhagavAn‘s wishes  
+sOrvil – without missing  
+andhAdhi – in the form of anthAdhi (last word of one pAsuram, being connected to the first word of next pAsuram)  
+AyiraththuL – in the thousand pAsurams  
+Or – distinct/unique  
+ivai paththum – these ten pAsurams  
+isaiyodum – with music  
+paNNil – with proper tune  
+pAda vallAr avar – those who can sing  
+kESavan thamar – will become inseparably related to sarvESvaran who is greater than all
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is wearing a crown which is decorated with cool and beautiful thuLasi in the form of a garland and he has broad and wide divine eyes; nammAzhwAr, the leader of AzhwArthirunagari, who has the family name “mARan”, approached such emperumAn’s qualities (which make him unite with his devotees); those who can sing these distinct/unique ten pAsurams, which are revealing bhagavAn‘s wishes and are part of the thousand pAsurams which are mercifully compiled by such AzhwAr, with music in a proper tune, will be inseparably related to sarvESvaran who is greater than all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNi* … – Only now (after hearing AzhwAr saying that he will not leave emperumAn), emperumAn’s garlands became fresh, crown became well decorated and eyes became broad and shining.
+- *pugazh naNNi* – AzhwAr being drenched in the love that was shown by emperumAn towards himself
+- *then kurugUrch chatakOpan mARan* – one is his divine name (mARan); another explains him as being a terror for the enemies.
+- *eNNil sOrvil andhAdhi* – after contemplating upon the love emperumAn has shown towards him, this decad which is part of the thousand pAsurams that reveals without missing any of such aspects that were enjoyed by AzhwAr
+- *isaiyodum paNNil pAda vallAr* – those who are able to lovingly sing these pAsurams with music and tune. paN – music; isai – pitch variation – high pitch, low pitch etc, matching nicely.
+- *avar kESavan thamarE* – Whoever they are, their kula, charaNa, gOthra etc become irrelevant; just as it is said in “*viNNappam seyvArgaL*” (aRaiyars who sing pAsurams with tune, i.e., without specifically identifying their name, surname etc., as they are simply identified by their title), due to this reason of singing these pAsurams, they will become bhagavAn‘s servitors.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr eliminated emperumAn‘s doubt “what if AzhwAr leaves me?”
+- In the second pAsuram, he explained the freshness acquired by emperumAn after having such doubt eliminated.
+- In the third pAsuram, he became delighted thinking about emperumAn‘s generosity towards him.
+- In the fourth pAsuram, when asked “what was his generosity towards you?”, he replies “he created detachment for matters other than bhagavAn“.
+- In the fifth pAsuram, he said “after having detachment towards matters other than bhagavAn, having engaged in ultimate servitorship towards bhagavAn, I will never leave you”.
+- In the sixth pAsuram, he said “You being the helper of your devotees, is there any worry for me?”.
+- In the seventh pAsuram, he said “there is no worry for my relatives and their relatives”.
+- In the eighth pAsuram, he explained the means that got him this result.
+- In the ninth pAsuram, emperumAn desiring to know his heart, moves away a little bit and AzhwAr says “you cannot leave me”.
+- In the tenth pAsuram, emperumAn says “I won’t leave you; but you need to ensure that you don’t leave me” and AzhwAr replies “there is no reason to leave you, who are related to me in all times (past, present and future) and in all manners”.
+- In the end, AzhwAr explains the result for those who learnt this decad and completes the same.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

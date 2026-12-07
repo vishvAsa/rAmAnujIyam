@@ -1,7 +1,6 @@
 +++
 title = "११ ऎङ्गेकाण्गेन्\\! ईन्तुळायम्मान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१७ - ११</summary>
 
 ऎङ्गेकाण्गेन्\! ईन्तुळायम्मान् तन्नैयान्? ऎन्रॆन्रु  
@@ -14,7 +13,7 @@ title = "११ ऎङ्गेकाण्गेन्\\! ईन्तुळा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कुत्र द्रक्ष्यामि भोग्य-तुलसीकं स्वामिनम् अहम् इत्य्-एवम्, तत्र प्रवणैर् वचोभिः सुन्दर-शीतल-कुरुकापुरी-शठकोपेन । आर्जवेनोक्ते सहस्र एतद् अपि दशकम् अभ्यस्यन्तः, अत्रैव दृष्ट्वाऽत्रैव जन्मनि मुदिता भवेयुर् नक्तं-दिवम् ॥ ११ ॥
 </details>
@@ -36,7 +35,7 @@ because they know the nature of god.
 अनुभवमन्नु हॊन्दि सन्तोषपडुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्रक्ष्याम्य् [[उज्वल|उज्ज्वल]]-सत्-तुलस्य्-अधिपतिं कुत्राहम् इत्य् एवम् इ-
 त्य् अत्रानम्र-गिरा सु-शीत-कुरुका-राजच्-छठ-द्वेषिणा ।
@@ -102,13 +101,13 @@ Will, right here and now, enjoy with no intermission bliss supreme.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः, अनेन सूरिणाऽनुभूतं क्लेशम् अननुभूय, इह लोके ऽस्मिञ् जन्मनि तं लब्ध्वा निरन्तरं सुखिनो भवेयुर् इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 भोग्य-तुलसीकं स्वामिनम् अहम् - कुत्र द्रक्ष्यामि सर्वेश्वरम् अनवलोक्य धर्तुम् अशक्तश् चपलो ऽहं कुत्र पश्येयम् । त्वां निरन्तरम् उक्त्वा । एकदोक्त्वा 'आशाम् आविष्कृतवान्' - ऐश्वर्य-सूचक-श्रीतुलसी-मालावन्तं - ऐश्वर्य-सूचक इत्य्-एवम् - [[परत्वादीन|परत्वादीन्]] लब्ध्वाऽहं इति तूष्णीं न तिष्ठेत् किल,
 
@@ -116,7 +115,7 @@ Will, right here and now, enjoy with no intermission bliss supreme.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 सुक्षेमसुन्दरतनुं परिलिप्सुरीशं शोचन्मुनिर्दहनलोढ इवातितप्तः । एह्येवमित्युपगतस्य
@@ -135,7 +134,7 @@ Will, right here and now, enjoy with no intermission bliss supreme.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जन, आल्वार के द्वारा अनुभूत क्लेशों को पाये विना, इस लोक में इसी जन्म में प्रभु को प्राप्त कर निरन्तर सुखी बनेंगे; यह विषय, वर्णन किया जा रहा है ।
 
@@ -213,5 +212,88 @@ Will, right here and now, enjoy with no intermission bliss supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The end-song avers that those that learn this decad will Me steeped in God-enjoyment, day and night, right in this word and, in this very birth, without undergoing the hardships and the vicissitudes which the Āḻvār had to pass through. The Lord will, on His part, make amends for His remissness in not responding to the Āḻvār’s invitation, as in the opening song of this decad, to come and take service from him, by duly requiting the chanters of this decad. Unto these persons, He will rush up and shower on them divine bliss without intermission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says that those who are expert in this decad, without going through the suffering of AzhwAr, will attain emperumAn in this world, in this birth itself and will remain eternally joyful.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“In – ultimately enjoyable  
+thuzhAy – wearing thiruththuzhAy (thuLasi) garland  
+ammAn thannai – sarvESvara  
+yAn – I (who have great urge/sorrow)  
+engE – where  
+kANgEn – will see”  
+enRu enRu – saying this repeatedly  
+angE – towards his enjoyability and lordship  
+thAzhndha – loving  
+soRkaLAl – with the words  
+am – attractive  
+thaN – invigorating  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – AzhwAr
+
+(while explaining bhagavAn’s nature)  
+sengEzh – with honesty  
+sonna – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+ivaiyum paththum – this decad  
+vallArgaL – those who can recite with true emotions  
+ingE – in this world itself  
+kANa – to be seen (by all)  
+ippiRappE – in this birth itself  
+elliyum kAlai – without a break, in night and day  
+magizhvar – will acquire the joy caused by experiencing bhagavAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr, the leader of attractive, invigorating AzhwArthirunagari was repeatedly saying “where will I see sarvESvara who is wearing ultimately enjoyable thuLasi garland?” mercifully spoke with loving words towards his enjoyability and lordship, with honesty, this decad among the thousand pAsurams. Those who can recite it with true emotions will acquire the joy caused by experiencing bhagavAn, without a break, in night and day, in this world itself to be seen by all, in this birth itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *In thuzhAy ammAn thannai engE kANgEn* – Where will I who cannot sustain without seeing him who is wearing the divine thuLasi garland which highlights his opulence, see him?
+- *enRu enRu* – I who did not attain your various forms such as parathva \[in paramapadham\] etc, saying repeatedly. AzhwAr is not of the nature to say once and remain satisfied feeling “I have stated my desire”; he will repeat until his desire is fulfilled.
+- *angE thAzhndha soRkaLAl* – The words which were engrossed in his shoulders and the garland on his shoulders, and his lordship.
+- *am thaN kurugUrch chatakOpan* – As said by bhIshma in mahAbhAratham “*upathishtanthumAm sarvE vyAdhaya: …*” (let all diseases inflict me; let me reach vishNu’s paramapadham having cleared all my debts), AzhwAr who tolerated such suffering – this is ALavandhAr’s explanation.
+- *sengEzh sonna …* – This decad among the thousand pAsurams which were spoken with mind, speech and body in harmony.
+- *vallArgaL* – those who can recite.
+- *ingE …* – In this world itself, in this current birth itself, they will become joyful due to experiencing bhagavAn continuously in day and night without any break; ISvara who did not present himself for AzhwAr when AzhwAr called him saying in thiruvAimozhi 8.5.6 “*ALak kUppittazhaiththakkAl*” (when I call out for you to enslave me) and was blamed for that, eliminated that blame by quickly presenting himself for those who recite this decad; this is similar to a husband who had a fight with his wife, would praise the children to get her attention.
+</details>
 </details>
 </details>

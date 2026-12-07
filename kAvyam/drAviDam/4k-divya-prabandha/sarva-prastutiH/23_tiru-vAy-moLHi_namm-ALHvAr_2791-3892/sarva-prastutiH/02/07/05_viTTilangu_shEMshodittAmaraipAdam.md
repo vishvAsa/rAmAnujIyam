@@ -1,7 +1,6 @@
 +++
 title = "०५ विट्टिलङ्गु शॆंशोदित्तामरैपादम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७१ - ०५</summary>
 
 विट्टिलङ्गुसॆञ्जोदित् तामरैबादम्गैगळ्गण्गळ्,  
@@ -38,7 +37,7 @@ and a discus that shines like the sun:
 स्वामियाद मधुसूदननिगॆ अरळि बॆळगुव कॆन्दावरॆयन्तॆ पादगळु, कैगळू, कण्णुगळू, चिम्मिहरडुव नीलिय तेजस्सिन बॆट्टवे ऎम्बन्तॆ पवित्रदेह, प्रभॆयन्नु हॊरचॆल्लि हरडि हॊळॆयुव चन्द्रन हागॆ श्रेष्ठवाद शङ्ख मत्तु बॆळगुव सूर्यन हागॆ चक्रायुध, बॆळकन्नु उक्किसि हरडिबॆळगुव किरीटवू – इवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पाणी [[ऱ्ऱक्चरणौ|दृक्-चरणौ]] च दीप्त-सु-महा-रक्ताम्बुजातं तथा
 श्रीमन्-मङ्गल-विग्रहो धरणि-भृद् [[दीप्तोसित|दीप्तो ऽसित]]-ज्योतिषा ।
@@ -48,8 +47,10 @@ and a discus that shines like the sun:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नानार्तिसन्ततिकरीमपि सृष्टिमेतां  
-रक्षां च संहृतिमनादिरयं हि कुर्वन् । देवाधिदेव इह मेऽस्ति च तीर्थरूपो वाजी च मत्स्यकमठादिरहो ! नरात्मा ॥
+[[विक्टोरस्य|विष्णोर् अस्य]] मम प्रभोः [[सुरुचिरश्रीमौळि भूषाकृतो|सु-रुचिर-श्री-मौळि-भूषा-कृतो]]  
+दिव्यं भाति सरोजम् एव [[चरण् ह च नेत्रे|चरणौ हस्तौ च नेत्रे]] हरेः ।  
+[[दीपो|दीप्तो]] नील-महाद्रिर् एव हि [[तन७स्ति श महा|तनुः ?? महान्]]  
+[[नादित्यो|आदित्यो]] मधुसूदनस्य रुचिरश् [[च कायुधात्मा|चक्रायुधात्मा]] विभोः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -210,12 +211,100 @@ His Conch is like the Moon bright and His discus, a veritable Sun.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ सर्वव्यापियागियू, दिव्य किरीटधारियागियू, विष्णुरूपि यागियू इरुव नन्न स्वामियाद मधुसूदनन चरण हस्त नेत्र गळु कमलगळन्तॆ इवॆ; दिव्य शरीरवु नीलमणिपर्वतदन्तॆ इदॆ, रम्य वाद शङ्खवु चॆन्ननन्तॆयू, चक्रवु सूरनन्तॆयू चॆन्नागि प्रकाशि सुत्तिवॆ. (नन्नॊडनॆयू नन्न वंशदवरॊडनॆयू सेरिदमेलॆ अवनिगॆ इन्तह दिव्यतेजःप्रकाशवु उण्टायितॆन्दु तात्पय्य 
-नु
+[[प्रश्नॆ|प्र॥]] बिट्टु-विष्णुवागि, निट्टु-सर्वत्र व्यापिसि, इलण्णु-प्रकाशिसुव, मुडि-[[कि ೕटवुळ्ळवनाद|किरीटवुळ्ळवनाद]], अर्वा-स्वामियाद, मधुशूर्द तनक्कु-मधुसूदननिगॆ, इल-प्रकाशिसुव, कॆंशोदि-कॆम्पाद [[का युळ्ळ|कान्तियुळ्ळ]], तामरियॆ-तावरॆ हूवे, पादम्-पादगळु, कैर्क-हस्तगळु, कण्कळ-नेत्रगळु, निट्टु-विकसितवागि, इलष्टु-प्रकाशिसुत्तिरुव, करुङ्कुडर् मयॆ-[[नीलकायुळ्ळ|नील-कान्तियुळ्ळ]] पर्वतवे, [[तिरुवु डम्मु|तिरुवुडम्बु]]-दिव्य-शरीरवु, शीर्-रम्यवाद, शब्बु-शङ्खवु, विट्टु-विस्तरिसि इल-प्रकाशिसुव, मदियमे-चन्द्रने (चन्द्रनन्तॆ इदॆ), शक्त रम्-चक्रवु, ऎट्टु इल-विस्मरिसि प्रकाशिसुव, परिदिये-आदित्यने ([[सूरनन्तॆये|सूर्यनन्तॆये]] इदॆ.)
+
+ता॥ सर्व-व्यापियागियू, दिव्य-किरीट-धारियागियू, विष्णु-रूपियागियू इरुव नन्न स्वामियाद मधुसूदनन चरण-हस्त-नेत्रगळु कमलगळन्तॆ इवॆ; दिव्य-शरीरवु नील-मणि-पर्वतदन्तॆ इदॆ; रम्यवाद शङ्खवु [[चॆन्ननन्तॆयू|चन्द्रनन्तॆयू]], चक्रवु [[सूरनन्तॆयू|सूर्यनन्तॆयू]] चॆन्नागि प्रकाशिसुत्तिवॆ. (नन्नॊडनॆयू नन्न वंशदवरॊडनॆयू सेरिदमेलॆ अवनिगॆ इन्तह दिव्य-तेजः-प्रकाशवु उण्टायितॆन्दु [[तात्पय्य|तात्पर्य.)]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Tirumāḻai Āṇṭāṉ told Rāmānuja that this song reveals how the Āḻvār was attracted to the Lord through the display of His exquisite personal charms and ascribed this interpretation to his Master, Śrī Āḷavantār (Yāmuṉa) Śrī Rāmānuja was unusually quiet and when asked by the Instructor whether he had nothing to say against, as he very often did, Śrī Rāmānuja signified his approval through his broad, bewitching smile. But Śrī Parāśara Bhaṭṭar would put it differently and say, “The song reveals the extra brilliance displayed by the Lord’s person after making the Āḻvār and his associates His own”. Whereas the former interpretation makes the Lord’s personal charms the cause or instrument for wearing away the Āḻvār and bringing him into the Lord’s fold, the latter shows it as the effect, the result of bringing the Āḻvār and his association unto the Lord's fold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – AzhwAr says “emperumAn reformed me and those who are related to me to enjoy emperumAn, only by showing his beauty”. This also explains AzhwAr saying “emperumAn acquired unsurpassed radiance by accepting AzhwAr and those who are related to AzhwAr”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. When emperumAnAr was listening to the meanings of thiruvAimozhi from thirumAlai ANdAn, emperumAnAr would give explanations to pAsurams and would ask ANdAn “is this meaning apt?”. ANdAn would reply “this is like *viSwAmithra srushti* \[viSwAmithra created a new heavenly planet for thrisangu; ANdAn used to say emperumAnAr is explaining pAsurams in a newer way which is not explained by elders\]; I have not heard this from ALavandhAr“; When explaining this pAsuram, ANdAn asked emperumAnAr “Is there any viSwAmithra srushti (new explanation) for this pAsuram?”, emperumAnAr replied “AzhwAr is saying in this pAsuram ’emperumAn showed his physical beauty and made me to be fully subservient to him'”. In addition, bhattar also mercifully explains a meaning for this pAsuram – emperumAn acquired new radiance in his body after accepting AzhwAr and those who are related to AzhwAr”; it is like as explained in SrI rAmAyaNam 131.15 “*viSOdhithajata: snAthaSchithramAlyAnulEpana: \| mahArhavasanO rAmasthasthau thathra SriyA jvalan \|\|*” (having washed his locks of hair, having mercifully bathed, wearing many different flower garlands, sandalwood paste, expensive clothes, SrI rAma shone radiantly along with the wealth of beauty in that throne – in this SlOkam, it is explained that SrI rAma acquired new radiance after accepting bharatha).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vittu – being vishNu  
+vittu – spread  
+ilangu – shining  
+mudi – having a crown  
+ammAn – being the lord/master  
+madhusUdhanan thanakku – for madhusUdhana  
+ilangu – adding splendour  
+sem – reddish  
+sOdhi – having radiance  
+thAmaraiyE – like a lotus flower  
+pAdham – divine feet  
+kaigaL – divine hands  
+kaNgaL – divine eyes  
+vittu – well expanded  
+ilangu – shining  
+karum – bluish  
+sudar – having rays  
+malaiyE – like a mountain  
+thiru – beautiful  
+udambu – form  
+sIr – beautiful  
+sangu – his pAnchajanyam – conch  
+vittu – expanded  
+ilangu – shining  
+madhiyamE – like the moon  
+chakkaram – sudharSana chakram – disc (wheel)  
+vittilangu – similar (expanded and shining)  
+paridhiyE – like the sun
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being vishNu, my lord madhusUdhanan who is having well-spread shining crown, has reddish radiant divine feet, divine hands and divine eyes which are adding splendour to him;his divine body looks like a shining bluish mountain with bright rays; his beautiful conch looks like the well-expanded shining moon; his disc looks like similarly shining sun.
+
+In this pAsuram, vittu should be treated as vishNu and should be combined with the last line to have proper context.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vittilangu* … (1st line) – The divine feet at which AzhwAr offers obeisances after emperumAn wins over AzhwAr, the divine hands that embrace AzhwAr, the divine eyes that shower cool glance towards AzhwAr – all these look reddish splendorous lotus flower having radiance that is like greatly flowing like water from a dam. Since the example (lotus) is not a direct match for the object (emperumAn), AzhwAr is saying “*thAmarai pAdham…*” (lotus feet) instead of saying “*thAmarai pOnRa pAdham*” (lotus like feet). Alternatively, it is explained as vishNu’s radiant reddish divine feet, hands, eyes \[This alternative explanation is similar to 12000 padi vyAkyAnam\].
+- *vittilangu* … (upto end of the pAsuram) – His bodily beauty is as explained in SrI rAmAyaNam AraNya kANdam 38.15 “*SObhayan dhaNdakAraNyam …*” (SrI rAma through his radiant appearance made the whole dhaNdakAraNyam shine and he looked like a freshly radiant moon); AzhwAr felt the cool comfort of emperumAn when emperumAn embraced him. pAnchajanyam (his conch) looked like a radiantly shining moon.
+- *sIr sangu* – Wealth acquired due to close proximity of bhagavAn. nAchiyAr thirumozhi 7.8 “*uNbadhu sollil ulagaLandhAn vAyamudham kaNpadai koLLil kadalvaNNan kaiththalaththE*” (He \[pAnchajanya, the divine conch\] eats the nectar from the mouth of emperumAn who measured the worlds; he rests on the hands of emperumAn whose complexion resembles sea-water). Like those devotees who simply eat bhagavAn‘s food remnants and rest inside the temple, pAnchajanyam gets fed directly from bhagavAn’s mouth and rests on his hand enjoying his beauty (from close proximity).
+- *sIr sangu* – As said in nAchiyAr thirumozhi 7.7 “*un selvam sAla azhagiyadhu*” (your wealth is most worthy) – this is the real wealth.
+- *chakkaram paridhi* – AzhwAr is citing sun as example to explain sudharSana chakra’s radiance though sudharSana chakra’s radiance is unlimited in comparison to the limited radiance of sun.
+- *vittilangu mudi* – the radiance of his crown will subside the radiance of all of these.
+- *ammAn madhusUdhanan thanakkE* – for the one who is sarvESvaran (supreme lord) and being the destroyer of enemies.
+</details>
 </details>
 </details>

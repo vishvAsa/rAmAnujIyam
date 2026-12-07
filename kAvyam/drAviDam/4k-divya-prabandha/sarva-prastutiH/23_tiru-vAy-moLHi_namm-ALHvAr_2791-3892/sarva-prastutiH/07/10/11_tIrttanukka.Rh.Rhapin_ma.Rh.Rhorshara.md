@@ -1,7 +1,6 @@
 +++
 title = "११ तीर्त्तनुक्कऱ्ऱपिन् मऱ्ऱोर्शरणिल्लै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६२ - ११</summary>
 
 तीर्त्तनुक्कऱ्ऱपिन् मऱ्ऱोर्शरणिल्लै यॆन्रॆण्णि तीर्त्तनुक्के  
@@ -14,7 +13,7 @@ title = "११ तीर्त्तनुक्कऱ्ऱपिन् मऱ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तीर्थायैव भवनानन्तरम् अन्य एकः शरणं नास्तीति [[विचित्य|विचिन्त्य]] तीर्थायैव, निवृत्त-मनसा सता सुन्दर-कुरुकापुरी-शठकोपेनोक्ते। तीर्थानां सहस्रे [[एतदृशकमभ्यस्यतो|एतद्-दशकम् अभ्यस्यतो]] देवास् सर्व-काले, तीर्था एवेति पूजयित्वा प्रीत्या वदेयुः स्व-देवीभ्यः ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ and tell their dear wives about them.
 ई हत्तु पद्यगळ तिरुवाऱन्विळै ऎम्ब दिव्यक्षेत्रवन्नु कुरितु आऴ्वाररु हाडिद पाशुरगळ फलश्रुतिइदु. ई ऊरिनल्लि नॆलॆसिरुव स्वामिगे तानु शेषनॆन्दु आऴ्वाररु मनगण्डिद्दारॆ. आ स्वामियो परमपवित्रनु. अवनन्नु मनदल्ले पूजिसिहाडि, अवनिगे शेषनागिद्दरिन्द तानू पावननादॆ ऎन्दु आऴ्वाररु हेळुत्तिद्दारॆ. अवनन्नाश्रयिसिदमेलॆ तनगॆ बेराव उपायवू बेकिल्लवॆन्दु नमगे हेळुत्तारॆ. अदे ई हत्तु पद्यगळ सार. अदनन्नु अरितु दिनवू हाडुववरु देवतॆगळिगू, नित्यसूरिगळिगू प्रियरागुवरन्तॆ. आ देवतॆगळु तम्म पत्नियरिगॆ इवरन्नु तोरि सि अवरन्नु हॊगळुवरन्तॆ. इवरे महात्मरु पावनरु ऎन्दु अवरन्नु कॊण्डाडुवरन्तॆ. नावू ई पद्यगळन्नुहाडि देवतॆगळ प्रीतिगू, तिरुवाऱन्विळै ग्रामदल्लि नॆलॆसिरुव स्वामिय अनुग्रहक्कू पात्ररागोण.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तीर्थस्येवात्म-सिद्धौ स्व-शरणम् इतरन् नैकम् अस्तीति तीर्थे
 तीर्थी-भूतात्मता श्री-गुण-निधि-कुरुकाराट्-[[शठारिप्रणी|शठारि-प्रणीते]] ।
@@ -107,7 +106,7 @@ Are indeed very pure, entitled to great reverence.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्तवन्तो विस्मृति-शून्यामरैः श्लाघनीया इत्य् आह।
 
@@ -115,7 +114,7 @@ Are indeed very pure, entitled to great reverence.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 तीर्थायेत्य्-आदि - अमुकस्य तीर्थ इत्य् अनुक्तत्वात् स्व-व्यतिरिक्तानां सर्वेषां तीर्थो भवति। तीर्थो नाम स्वयं परिशुद्धस्सन्, स्वं स्पृशतः परिशुद्धान् कुर्वन् पदार्थः। तीर्थ-लोक-विक्रान्त-रक्त-चरणौ ब्रह्मणि प्रक्षालयति, तं तीर्थं [[पावनार्थ|पावनार्थं]] जटा-मध्ये धृतवान् रुद्रः। "सरिद्-आच्छादक-जट"[^10_11_1] इत्य् उक्तं किल। गङ्गा-धर इति नाम तस्य। [[तस्था|तस्याः]] गङ्गाया मूलम् अन्वेषणीयम् इतः परम्; अन्वेषणे कृते तत्-पादम् अवलम्ब्य तिष्ठेत्। गङ्गाया निर्गमनार्थं चरणं प्रसारितवान् कृष्णः किल। तीर्थाय भवनानन्तरम् — स्वस्य भोग्यतातिशयेन स्व-व्यतिरिक्त-विषये विद्यमानाया रुचेर् निवर्तितवते भवनानन्तरम् इति वा। अन्य एकः शरणं नास्तीति विचिन्त्य — तं विना रक्षको नास्तीति विशद-ज्ञानवाञ् जातः। तीर्थायैव निर्वृत्त-मनसा सता — बाह्य-विषयेषु [[रुचि|रुचिं]] [[निवाततवते|निवर्तितवते]] एव स्वीयत्वं विना लिखितवच्-चेतस्स्वता। "त्वां स्मृत्वा त्यागं दत्तवान् स्वामिन्न्" (स॰ २२६.४) इत्य् उक्तवान् प्राक्; "स्वामि-विषये मनसि लग्ने वनितानां भुजं त्यक्त्वे" (तृतीयति॰ अं॰ १४) ति, "परमात्मनि यो रक्तो विरक्तो ऽपरमात्मनी" (बार्हस्पत्यस्मृ॰ ४) ति चोक्त-प्रकारेण, स्व-विषये स्थापितं मनो ऽन्यत्र गन्तुं नोत्सहेत सौन्दर्यम्। "गृह उत्पन्नैर् उत्पत्त्या प्राप्यं महानन्दं [[सर्व|सर्वं]] त्यक्तवन्त आश्रितास् तद्-भुजम्" (द्वितीयति॰ अं॰ ४२) इति — गृहे महानन्दे दूर-गमनं नोत्सहेत। सुन्दर-कुरुकापुरी-शठकोपेनोक्ते — तद्-हेतु-जन्म-भूमिमता सूरिणा प्रणीते। तीर्थानां [[सहस्र े|सहस्रे]] — [[सहस्र|सहस्रं]] गाथाः सहसं तीर्थानि। एतद्-दशकाभ्यास-समर्थान्, देवाः — गरुत्मान्, श्रीमद्-अनन्त-सूरिः, सेनानीर् एतत्-[[P168]]प्रभृतयः, एतान् "सर्वदा पवित्र-भूताः" इत्य् आहृत्य। [[प्रीतया|प्रीत्या]] वदेयुः स्व-देवीभ्यः — महिष्यः [[स्वयश्व|स्वयञ्च]] श्री-वैकुण्ठ-नाथस्य दास्यं कृत्वा, प्रीति-प्रकर्षेण नावम् आरोप्य भृति-स्वीकार-दशायाम् उपस्थितायाम्; तासां सर्वस्व-दानं कृत्वा गौरवेण स्वेषां प्रभाव-कथन-योग्याः भवेयुः। नावम् आरोप्य भृति-स्वीकार-दशा नाम — भगवद्-विषये कैङ्कर्य-करण-समये सहायी-भवनं किल। चरम-श्लोक-रक्षण-दशावत् स्थितासु दशास्व् इत्य्-अर्थः। एतद् उक्तं भवति — [[श्रीभाव्यकारः|श्री-भाष्यकारः]], स्वस्य श्री-गोष्ठीपूर्णेनात्यन्त रहस्यत्वेनोपदिष्टं चरम-श्लोकं तेक्वान्[^10_11_1_2] अग्रे कैङ्कर्य-सहायीभूतानां, तेषु प्रीत्योपदिदेश किल; तद् उच्यते। सर्व-काले पूजयित्वा — "अपर्वणि समुद्रो न स्पृश्यः" इतीव, तस्यैका नियतिर् नास्तीति भावः। "अवधि-शून्यं कालं सर्वं सह-चारी स्थित्वे" (स॰ ३.३.१) इति तद्-विषये ऽनेन प्रार्थितम् एतद्-अभ्यासवत्-तदीय-विषये नित्य-सूरयो दास्यं कुर्युः ॥ ११ ॥
 
@@ -126,7 +125,7 @@ Are indeed very pure, entitled to great reverence.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आनन्दमाकलयितुं कमलासखस्य संश्राव्य तत्करुणया स्वकृतं प्रबन्धम् । अर्ह तदादरणशालिनि दिव्यदेशे यात्रामनोरथमसौ दशमे चकार ॥ ७० ॥
@@ -146,7 +145,7 @@ Are indeed very pure, entitled to great reverence.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने में समर्थ भक्तजन, असंकुचित ज्ञानवान् नित्यसूरियों के प्रशंसापात्र बनेंगे; इस विषय का वर्णन किया जा रहा है ।
 
@@ -278,5 +277,90 @@ e
 (7-9): Perplexed over the prolongation of his stay in this cussed land with its sordid surroundings, the Āḻvār elicits from the Lord his intention tn this regard. The Āḻvār is informed that he has been kept in this abode in order to get from him, the soul-stirring hymns of unparalleled sweetness, for the edification and enjoyment of Himself and His devotees. Overawed by the Lord’s tender solicitude and loving condescension, in choosing him for this assignment, in preference to the eminent sages like Vyāsa, Parāśara and Vālmīki and the sweet singing divine bards, *par excellence*, the first three Āḻvārs, the Āḻvār gratefully acknowledges *in the ninth decad* the Lord’s great gesture, perplexed a great deal over his inability to recompense the Lord, A there was hardly anything he could call his own;
 
 (7-10): The Lord has indeed chosen an enchanting place, namely, Tiruvāṟaṉviḷai (Kerala State) from where He and His dear Consort (Mahālakṣmī) could enjoy listening to Tiruvāymoḻi recital by Saint Nammāḻvār. The Āḻvār, whom we saw, in the ninth decad, remaining perplexed over his inability to recompense the Lord for the extraordinary grace shed by Him, was, therefore, given a chance to fulfil his heart’s desire, by singing this great hymnal unto Him and His Consort, in that holy centre, much to Their dictation.—And so, *in the concluding decad of this Centum*, the Āḻvār attempts to render the service graciously assigned to him by the Lord. So great is his desire to reach this fascinating pilgrim centre, looking upon it as his ultimate destination, relegating even the high Heaven to the background.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are well versed in this decad will be celebrated by ayarvaRum amarargaL (nithyasUris)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIrththanukku – for emperumAn (who is the one who instructs the means)  
+aRRa pin – after becoming an exclusive servitor  
+maRRu – other  
+Or – any  
+saraN – means  
+illai – not having  
+enRu eNNi – determined  
+thIrththanukkE – for emperumAn (who has the supreme purity to free us from all our sins)  
+thIrththa – fully submitted  
+manaththananAgi – with the heart  
+sezhum – beautiful  
+kurugUr – leader of thirunagari (AzhwArthirunagari)  
+satakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+thIrththangaL – individually being the abode of knowledge  
+AyiraththuL – among the thousand pAsurams  
+ivai paththum – this decad  
+vallArgaLai – those who can practice  
+dhEvar – nithyasUris  
+vaigal – always  
+tham – their  
+dhEviyarkku – divine consorts  
+pUsiththu – offering gifts  
+nalgi – friendship  
+thIrththangaLE – as purifying personalities (who remove the sins of samsAram)  
+enRu – as  
+uraippar – will hail.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of beautiful AzhwArthirunagari, after becoming an exclusive servitor for emperumAn, determined that there is no means other than emperumAn, with fully submitted heart for him, mercifully spoke the thousand pAsurams which are individually abodes of knowledge; among those thousand pAsurams, those who can practice this decad, will always be hailed as purifying personalities by nithyasUris to their divine consorts in a friendly manner, offering gifts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIrththan …* – Instead of specifically saying “emperumAn is pure for certain persons”, he is the pure one for everyone other than him \[as there is no adjectives for the first “*thIrththan*“\]. thIrththam means one who is pure himself, and also will purify those who come in contact with him. As brahmA washed the divine feet of emperumAn who measured the world as said in thiruvAimozhi 2.8.6 “*thIrththan ulagaLandha sEvadi*“, that holy water was held by rudhra in his matted hair, to purify himself. rudhra is known as in thiruvezhukURRirukkai “*ARupodhi sadaiyOn*” (one with matted hair, which has a river in it). He is known as gangAdharan. Now, all we need to do is to find the origin for that gangA; when analysed, one will find it to be connected to the divine feet \[of emperumAn\]; periya thirumozhi 4.2.6 “*gangai pOdharak kAl nimirththaruLiya kaNNan*” (krishNa who raised his foot to emanate gangA from it).
+- *thIrththanukku aRRa pin* – Also said as “after becoming an exclusive servitor for the one who manifested his great enjoyability and eliminated the taste for everything other than him”.
+- *maRRu Or saraN illai enRu eNNi* – AzhwAr became clear that there is no other saviour than emperumAn.
+- *thIrththanukkE thIrththa manaththanan Agi* – Having the heart which is fully handed over to emperumAn who eliminated the taste in worldly pleasures. He himself said previously in thiruvAimozhi 2.6.4 “*unai ninaindhu eLgal thandha endhAy*” (Oh lord! meditating upon you, you bestowed on me detachment from worldly pleasures). Once the heart is placed on emperumAn, it will not go anywhere as said in mUnRAm thiruvandhAdhi 14 “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one’s heart becomes attached to SrIman nArAyaNa, his worldly desires will disappear) and in bhArhaspathya smruthi “*paramAthmani yO raktha: virakthOparamAthmani*” (as one becomes attached to paramAthmA, he becomes detached from everything else). His beauty will not let us enjoy worldly pleasures as said in iraNdAm thiruvandhAdhi 42 “*manaippAl* *piRandhAr pirAndhu eydhum pErinbam ellAm* *thuRandhAr thozhudhArath thOL*” (those who worship emperumAn‘s divine shoulders will detest the small pleasures which are attained by those who are born in samsAram).
+- *sezhum kurugUrch chatakOpan sonna* – Mercifully spoken by AzhwAr who has the apt birth place \[for becoming such servitor of emperumAn\].
+- *thIrththangaL Ayiram* – The thousand pAsurams are thousand pure objects. Those who can practice this decad will be hailed as “always purest persons” by dhEvar, i.e. nithyasUris like thiruvadi (garudAzhwAr), thiruvananthAzhwAn (AdhiSEsha), sEnai mudhaliyAr (vishvaksEna) et al, while they enjoy with their dear consorts.
+- *nalgi uraippAr tham dhEviyarkku* – When the nithyasUris serve along with their dear consorts, to SrIvaikuNtanAtha, and when they reach an ecstatic state out of great bliss, which is explained as “*Odam ERRik kUli koLLum dhaSai*” (Some boatmen will allow passengers to board the boat without discussing the fare, and will negotiate the same when the boat reaches midway, where the passenger will not have an option to bargain), they will reveal everything to their consorts and explain the greatness of such SrIvaishNavas. Here, “*Odam ERRik kUli koLLum dhaSai*” means, assisting in kainkaryam \[consorts will assist in the kainkaryam of nithyasUris and become joyful\]. That is, as seen in how [charamaSlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) was protected and carefully taught \[In thirukkOshtiyUr, emperumAnAr revealed the principles of the most confidential charama SlOkam (which was given to him by thirukkOshtiyUr nambi after severe tests), for those who assisted him to serve emperumAn with great joy, being satisfied with their service\].
+- *vaigalum pUsiththu* – As in “one cannot touch the ocean during aparva \[days other than mAsa pravESam, amAvAsyai, paurNami, prathamai and EkAdhaSi\]”, there is no such rule. vaigal also means time. Just as AzhwAr prayed as in thiruvAimozhi 3.3.1 “*ozhivil kAlam ellAm udanAy manni*” (being together at all times) in bhagavAn related matters, nithyasUris who are well learned in this principle, will engage in the matters of emperumAn‘s devotees.
+</details>
 </details>
 </details>

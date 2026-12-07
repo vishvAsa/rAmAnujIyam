@@ -1,7 +1,6 @@
 +++
 title = "०२ शदिरिळमडवार् ताऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००३ - ०२</summary>
 
 सदिरिळमडवार् ताऴ्च्चियै मदियादु,  
@@ -37,7 +36,7 @@ of lovely young women:
 सॊबगिन, यौवनद, स्त्रीयर सम्मोहवन्नु लक्षिसदॆ, मॊळगुव सद्दिन शङ्खवुळ्ळ अळहर् = अवर आलयवागिरुव, चन्द्रनु तॆवळुवन्थ शिखरवुळ्ळ, तिरुमालिरुञ्जोलै ऎम्ब आ तिरुपतियन्नु स्तुतिसि उद्धारगॊळ्ळुवुदु प्रयोजनवल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चातुर्याकर-विभ्रमाढ्य-युवती-नैच्येषु हित्वा [[रति|रतिं]]
 गम्भीर-ध्वनि-[[शा लि|शालि]]-शङ्ख-महित-श्री-सुन्दरस्यास्पदम् ।
@@ -203,5 +202,140 @@ In the temple of Aḻakar, our Lord.
 
 ता॥ चातुरवुळ्ळ यौवनस्त्रीयर विनयादि नटनवन्नु गणनॆ माडदॆ दिव्य घोषवुळ्ळ शङ्खवन्नु धरिसिरुव अकरॆम्ब सुद्दिरबाहु मूर्तिय दिव्यक्षेत्रवाद (पूर्णचा लङ्कृतवाद) तिरुमालिरुं शोलॆ मिलैयॆम्ब पर्वत प्रदेशवन्नु स्तोत्र माडि उत्तीवितरागु वुदे पुरुषा र्थवु 
 दशम दशक
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr says “More than the thirumalai (divine hill), enjoying the dhivya dhESam that is attached to it (thirumAlirunjOlai) is the ultimate goal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Alternatively, this can be taken as AzhwAr speaking about thirumalai itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sadhir – intelligent (in providing their body based on wealth and their own self-defects)  
+iLam – mesmerising through their youth  
+madavAr – damsels  
+thAzhchchiyai – the words and acts which reveal their fallen nature  
+madhiyAdhE – not being attached to  
+adhir kural – blowing (due to the joy acquired from the togetherness)  
+sangaththu – one who has unsurpassed beauty due to having SrI pAnchajanyam (Sanka – divine conch)  
+azhagar – for azhagar  
+tham kOyil – being the divine/special abode  
+madhi – chandra (moon)  
+thavazh – tall, being touched by  
+kudumi – having many peaks  
+mAlirunjOlai – in thirumAlirunjOlai  
+padhi – divine abode  
+adhu – well known  
+Eththi – praise  
+ezhuvadhE – to rise  
+payan – is the goal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+One should not be attached to the words and actions (which reveal their fallen nature) of intelligent (in providing their body to acquire wealth and based on their own self-defects) and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar emperumAn, having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam (Sanka – divine conch) that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by AzhwAr towards his mind/heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sadhiriLa madavAr thAzhchchiyai madhiyAdhu* – Give up your lowly acts towards intelligent youthful damsels; alternative explanation – not being attached to the intelligent youthful damsels who have lowly activitie. If one considers these aspects, there are certain results; in the after-life, one will go to hell; in the current life, this is looked-down by learned persons. These worldly pleasures are unlike the bhagavAn’s aspects which are fully existing for the pleasure of his devotees and are most enjoyable as explained in jithanthE sthOthram “… *bhakthAnAm*” (His names, forms etc exist for his devotees). These damsels are very intelligent to know how to capture others and keep them trapped. They would even pretend that they would die in separation. They capture others by showing their intelligence and youthful charm. Previously AzhwAr said “*kiLaroLi iLamai*” (rising youth) – these are like crocodiles which will capture the young men of this particular age.
+- *adhir kural …* – Due to being in constant touch with the divine hands of emperumAn, pAnchajanyam, the divine conch is always making joyful sounds. Due to the togetherness, he (emperumAn) too is named as sangaththazhagar (sangam means togetherness and conch in thamizh). emperumAn considers in his divine heart that thirumAlirunjOlai is an ideal place to stay and takes care of his devotees. Thus he considers this divine abode as “mine”.
+- *madhi thavazh kudumi* – thirumalai which has peaks which are being touched by the floating moon like pregnant women would climb a hill (slowly and elegantly). padhi (abode) can be explained as mAlirunjOlai itself or the divine abode **in** mAlirunjOlai.
+- *padhi adhu Eththi ezhuvadhu payanE* – Engaging in actions which are fitting to the nature of the AthmA and being uplifted is the goal; others are non-goals. payan – prayOjanam (goal) – prApyam (goal to be reached).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr says “Enjoying the dhivyadhESam that has azhagar’s thirumalai (sacred hill) is the ultimate goal”.
+
+*sadhiriLa madavAr thAzhchchiyai madhiyAdhu*  
+*adhirkural sangaththu azhagar tham kOyil*  
+*madhi thavazh kudumi mAlirunjOlai*  
+*padhi adhu Eththi ezhuvadhu payanE*
+
+One should not be attached to the words and actions of intelligent and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar emperumAn, having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by AzhwAr towards his mind/heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दूसरा पासुरम: आळ्वार कहतें हैं, “जिस दिव्यदेश में अळगर के तिरुमलै है वही उद्देश्य है।”  
+
+*सदिरिळ मड़वार ताळछियै मदियादु *
+
+*अदिर्कुरल संगत्तु अळगर तम कोयिल *
+
+*मदि तवळ कुडूमि मालिरूनजोलै *
+
+*पदियदु एत्ती एळुँवदु पयने *
+
+सुंदरता और अक्लमंदी से सम्मोहित करने वाले नारियों से विमुक्त रहना है और प्रसिद्द क्षेत्र तिरुमालिरुन्चोलै की प्रशंसा करके, उन्नति प्राप्त करना है। चँद्रमा को छूने वालें यह तिरुमालिरुन्चोलै पर्वत अळगर एम्पेरुमान के दिव्य निवास है. अत्यंत सौंदर्य संपन्न अळगर एम्पेरुमान के संघटन की घोषणा कर रही हैं श्री पांचजन्य। यह पासुरम आळ्वार अपने ह्रदय के प्रति गाते हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। अऴगरुडैय तिरुमलैयोडु सेर्न्दु इरुक्कुम् तिव्यदेसत्तैक् कॊण्डाडुवदे कुऱिक्कोळ् ऎऩ्गिऱार्।
+
+*सदिरिळ मडवार् ताऴ्च्चियै मदियादु*  
+*अदिर्गुरल् सङ्गत्तु अऴगर् तम् कोयिल्*  
+*मदि तवऴ् कुडुमि मालिरुञ्जोलै*  
+*पदि अदु एत्ति ऎऴुवदु पयऩे*
+
+सामर्त्यम् मऱ्ऱुम् इळमै आगियवऱ्ऱै उडैय स्त्रीगळुडैय ताऴ्न्ददाऩ कामच्चॊऱ्कळ् मऱ्ऱुम् सॆयल्गळै आसैप्पडामल् मुऴङ्गुगिऱ श्रीबाञ्जजऩ्यत्तै उडैयवरागैयाले मिगवुम् अऴगाग इरुक्कुम् अऴगरुक्कु तऩित्तुवम् वाय्न्द स्ताऩमाय् सन्द्रऩाऩवऩ् तवऴुम्बडि ओङ्गिऩ सिगरङ्गळैक् कॊण्ड तिरुमलैयिल् इरुक्कुम् प्रसित्तमाऩ तिव्यदेसत्तै स्तोत्रम् पण्णि वाऴ्च्चिबॆऱुवदे कुऱिक्कोळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**२.पासुरम्-** ई पासुरदल्लि आऴ्वार्, अऴगर् इरुव तिरुमलै(पवित्रवाद बॆट्ट) दिव्य देशवन्नु आनंददिंद अनुभविसुवुदे नम्म अंतिम गुरियागिरबेकु ऎंदु हेळुत्तारॆ.  
+  
+**सदिरिळ मडवार् ताऴ्चियै मदियादु  
+अदिर्कुरल् संगत्तु अऴगर् तम् कोयिल्  
+मदि तवऴ् कुडुमि मालिरुन्जोलै  
+पदि अदु एत्ति ऎऴुवदु पयने॥**  
+  
+बुद्धिवंतराद युवतियरु सम्मोहिसलु प्रयोगिसुव वार्तॆगळिगॆ मत्तु क्रियॆगळिगॆ लगत्तिसुवुदन्नु बिट्टु , प्रसिद्धवागिरुव तिरुमालिरुन्जोलैयन्नु प्रशंसिसुवुदन्ने गुरियागि पालिसि, उन्नति पडॆयबेकु. चंद्रनु मुट्टुवंतॆ ऎत्तरवाद शिखरगळन्नु हॊंदिरुव, दैविक मलॆ प्रदेशवाद ई तिरुमालिरुन्जोलै अऴगर् ऎंपॆरुमानिन वासस्थळ. अऴगर् ऎंपॆरुमानिन मीरद सौंदर्यक्कॆ जॊतॆगूडि आनंददिंद बारिसुव श्री पांचजन्यवे कारण.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “अळगर्ल  तिरुमल दिव्यदेशान्नि आस्वादिंचि आनंदिंचडं अत्युन्नत लक्ष्यं” अनि आळ्वार् तॆलुपुतुन्नारु.
+
+शदिरिळ मडवार्‌ ताळ्‌च्चियै मदियादु  
+अदिर्‌ कुरल्‌ शंगत्तु अळगर्‌ तं कोयिल्  
+मदि तवळ्‌ कुडुमि मालिरुंजोलै  
+पदि अदु वेत्ति ऎळुवदु पयने
+
+अंदरिनी मंत्रमुग्दुलनु चेसे तॆलिवैन यव्वन कन्यल माटलु विनि मैमरिचिपोकूडदु; बदुलुगा तिरुमालिरुंजोलै अने प्रसिद्ध दिव्य देशान्नि कीर्तिंचालनि तन लक्ष्यंगा पॆट्टुकॊनि पैकि ऎदगालि; पर्वत प्रांतमुलो उन्न ई तिरुमालिरुंजोलै अळगर् ऎंबॆरुमान्ल दिव्य देशमु, चंद्रुडिनि ताके ऎत्तैन शिखरालु उन्न प्रांतमदि; ई अळगर् ऎंबॆरुमान् श्री पांचजन्यमुतो अद्भुत सौंदर्यमुतो दर्शनमिस्तुन्नारु. ई पाशुरान्नि आळ्वार् तन मनस्सुकि चॆप्पुकुंटुन्नारु.
+</details>
 </details>
 </details>

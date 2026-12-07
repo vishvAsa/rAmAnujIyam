@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन् शॊल्लिनिर्पन्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४२ - ०२</summary>
 
 ऎन् शॊल्लिनिर्पन्? ऎन्निन्नुयिरिन्रॊन्राय्  
@@ -14,7 +13,7 @@ title = "०२ ऎन् शॊल्लिनिर्पन्?"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किमुक्त्वा धरिष्यामि मम समीचीनम् आत्मानम् अद्यैकं कृत्वा, मम वाचा मयोक्तो भोग्यकविर् इति वादयित्वा । स्ववाचा स्वयं स्वं कीर्तयन्तं मायिनम्, ममाग्रे वदन्तं त्रिमूर्ति-कारणम् ॥ २ ॥
 </details>
@@ -34,7 +33,7 @@ but all the words I say are his.
 आऴ्वाररु मत्तॆ अदे मातुगळन्नु मुन्दुवरिसुत्तारॆ. निकृष्टवागिद्द नन्न आत्मनन्नू ऒन्दु वस्तुवन्नागि माडि, परिवर्तिसिदवनु नीनु. ईग नानु रचिसिद ई इम्पाद कवितॆयु हीगॆ चॆन्नागि मूडिबरलु नीनेकारण. लोकद जनरॆल्ला, “आऴ्वारर कवितॆ चॆन्नागिदॆ.” ऎन्दु हेळुत्तारन्तॆ. अवरॆल्ला हागॆ हेळुवन्तॆ नन्न कवितॆ चॆन्नागिरुमदक्कू नीने कारण. एकॆ गॊत्ते? अदु नीने निन्न मातुगळिन्दले निन्नन्नु कुरितु हाडिरुमदरिन्दले कवितॆगळुहागिवॆ. हीगॆ बरॆयबेकॆन्दु हेळि कॊट्टवनू नीने. आश्चर्यकर लेलॆगळन्नु माडुव त्रिमूर्तिगळाद ब्रह्म, विष्णु, महेश्वर ऎम्बु वरल्लि नीने मॊदलनॆयवनु. जगत्तिगे कारण भूतनु नीनु. निन्नन्नु नानु हेगॆ कॊण्डाडलि?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विधाय मम चात्म-वस्त्व् अहह ! किञ्चिद् अद्योक्तिभिर्
 मया मम गिरा कृतौ कृतिर् इतीरयित्वा प्रथाम् ।
@@ -86,13 +85,13 @@ Bring out this hymnal and, as its author, make me out?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 स्वयम् एव स्वस्य काव्यं गीत्वा, "अहम् अगायम्" इति लोके [[प्रसिद्धिमकरो-|प्रसिद्धिमकरोत्]]
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 किमुक्त्वा धरिष्यामि तेन मयि कृतो [[विषयोकारो|विषयीकारो]] निर्हेतुक इति वदामि वा, सहेतुक इति वदामि वा ? एतच्-छिरसि निरूप्यावलोकिते हेतुम् एकं नापश्यत् तच्-छिरस्य् अनुसन्धायावलोकिते हेतुम् एकं नापश्यत् । अनादिकालं कर-त्यागस्य अप्य् एकं हेतुं न पश्यति, इदानीं कर-ग्रहणस्य अप्य् एकं हेतुं न पश्यति । किमर्थम्, तत् किम्, स्वामित्वात् स्वस्य स्वम् अपेक्षा-काले विषयीकृतवान् इत्य् उक्तौ किं स्यात् ? तथा कर्तुं न शक्यते; स्वस्य स्वं स्वयं [[विषयोचकारेति|विषयीचकारेति]] नात्र भवति, अस्मिन् वाचा स्वं प्रति काव्यं गायति, स्वः सञ्जातः स्व-भूतिश् च सती जातेत्य् अनुसन्दधानस् तिष्ठति सः तस्मात् स्वस्य धारणायैकाम् [[धारणायैकामवलम्वनष्टं|अवलम्बन-यष्टिं]] न पश्यति । मम समीचीनम् आत्मानम् अथैकं कृत्वा — 'मम समीचीनम् आत्मानम्' भगवदभिप्रायेण, तस्य अङ्गीकारस्य विषयीभूतत्वाद् आहेति वा; अथवा, विपरीत-लक्षणया ऽसमीचीनम् इति वदति । असमीचीनम् — दुष्टम् । अद्यैकं कृत्वा — एतत्-कालात् पूर्वं स्वम् एकं वस्त्व् इति नानुसंहितवान्, अद्य खल्वेकं वस्तु जातम् । एवं त्वां विषयीकृत्य तेन स्वीकृतं कार्यं किम् ? इति चेत्, मम वाचेत्य्-आदि — वाक् च मदीया, वक्ता चाहम् एव, सा च भोग्यकविर् यथा स्यात् तथा लोके प्रसिद्धम् अकरोत् । शब्दश् चेत् सर्वेश्वरस्य सर्वस्वामिनो भवेत् न तु क्षुद्रस्य संसारिणो भवेत् ।
 
@@ -127,7 +126,7 @@ Bring out this hymnal and, as its author, make me out?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् ने स्वयं ही स्वविषयक काव्यगान करके 'मैंने काव्यगांत किया' इस रूप से लोक में प्रसिद्धि कराया - ऐसा विचार कर, उनकी आश्चर्य चेष्टा का अनुभव करते हुए इस गाथा में आल्वार चकित हो रहे हैं ।
 
@@ -188,5 +187,106 @@ Bring out this hymnal and, as its author, make me out?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is indeed at a loss to find words to express the boundless grace of the Lord, who weaned him away from his waywardness and chose him as His mouthpiece to repeat the words dictated by Him and then glorified him as the great author of this grand hymnal. This is just like His discharging the cosmic functions through Brahmā, Rudra, Indra and the whole hierarchy, standing within them all as their Internal Controller. The Āḻvār, it will thus be seen, doos not own authorship of the hymnals sung by him and makes it out as the Lord’s own utterances through the medium of His beloved Saints. Even as the minor deities are made by Him to appear as Creator of the worlds, Destroyer of Tripura the (three flying citadels) and so on, in respect of acts actually performed by the Lord as their Internal Controller, He makes it appear that the Āḻvār is the author of this hymnal. Had the Lord uttered this hymnal directly, it would be just another piece like His Gitā and be far from the juicy thing it is, extremely delectable, coming as it does from the month of the Saint. Apart from the fact that the Lord attaches more importance to the utterances of His devotees than to His own, Nampi Tiruvaḻuti Nāṭu Tācar would illustrate the relative importance of the utterances of the Lord and the Āḻvār and their impact on an assembly of learned men, as follows: When a person, reciting Ślokas from Bhagavad Gītā went there a-begging, they just dismissed him with a handful of rice, without allowing him a place in their midst. On the other hand, when an itinerant came across, warbling the sweet songs of Tiruvāymoḻi, the whole town and the Deity enshrined there, as well, rose to greet him, escorted him to places assigned by them with competitive exuberance and treated him with the utmost respect and hospitality.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “He himself sings his praise and makes it popularly known in the world that I sang them” and becomes blissful seeing emperumAn‘s amazing ability thinking “How amazing his quality is”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+
+AzhwAr says “I have been totally lost, due to my ahankAram and mamakAram since time immemorial and was facing away from him; emperumAn pursued me without any reason and changed me to be favourable towards him; if I think about this act, how can I hold myself together?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – my  
+in – attached to worldly pleasures  
+uyir – AthmA (soul)  
+inRu – today  
+onRAy – as his belonging  
+‘en – my  
+sollAl – words  
+yAn – I, as the author  
+sonna – spoke  
+in kavi – sweet poem’  
+enbiththu – making it popular in the world  
+than – his  
+sollAl – words  
+thAn – being the author  
+thannai – having him as the object of the poem  
+kIrththiththa – one who sang praises
+
+(to show that I sang)  
+en – being inside me  
+mun sollum – reciting pAsurams before me \[so that I can repeat them\]  
+mAyan – amazing lord
+
+(as an example for this)  
+mU uruvAy – having three forms  
+mudhalvan – the causal lord who is present as one  
+en solli niRpan – what will I tell to hold myself together?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Considering my AthmA which is attached to worldly pleasures as his belonging today, emperumAn made it popular in the world that this sweet poem has been spoken by me, and he himself, being the author, sang praises having him as the object of the poem; what will I tell about the causal lord who is present as one, having three forms, who is the amazing lord residing in me and reciting the pAsurams before me, to hold myself together? Implies that this pAsuram is no match for his favour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en solli niRpan* – Should I say his pursuit of me to be nirhEthukam (without any reason) or sahEthukam (due to some reason \[action from my side\])? When AzhwAr analyses the self, he does not see any reason; when he analyses emperumAn, he does not see any reason; \[that is\] he does not see any reason for emperumAn to abandon him since time immemorial; he does not see any reason for emperumAn to suddenly accept him today. Now, what could be the reason? Shall we say “since he is the owner, he could accept his belonging \[AthmA\], when he chooses to do so”? That cannot be said; not only emperumAn thinks he merely accepted his own belonging, but he made AzhwAr sing his praises, and hearing that, he considers himself and his wealth to come into existence; due to this reason, AzhwAr is not able to hold himself together.
+- *in uyir* – \[AzhwAr is praising his own self\] as per bhagavAn’s opinion ; he is saying in this manner due to being part of the cause to be accepted by bhagavAn; alternatively – he is condemning his own self using viparItha lakshaNA \[using contradictory term to explain a principle\].
+- *inRu onRAy* – He did not consider his own self to exist before this day \[inRu – the day when he got unblemished knowledge and devotion from bhagavAn\]; only on this day, his ‘self’ came to be counted as an entity.
+
+When asked “What did he do with you after accepting you?”, AzhwAr says,
+
+- *en sollAl …* – He made it popular in the world that the words are mine, that I am the composer and that the poem is very sweet. Any word will only refer / belong to sarvESvara and not for the lowly samsAri (materialistic person). Now, a chEthana does not qualify to have his own independent action or inaction; since his true nature and existence are under the disposal of emperumAn. He made this thiruvAimozhi to be popular in the world as *iniya kavi* (sweet poem); as said in thiruvAimozhi 1.5.11 “*pAlEy thamizhar isaikArar paththar paravum Ayiram*” (sweet milk like pAsurams which are celebrated by those who are well-versed in thamizh, those who are well-versed in music and can sing this and those devotees who understand the meaning); just as krishNa won the war, but stood along with others and praised arjuna for the victory. periyAzhwAr thirumozhi 2.1.2 “*malai purai thOL mannavarum …*” (emperumAn stood in the chariot witnessing arjuna killing great warriors). *sengaN alavalai* (reddish eyed chattering krishNa) one who remains quiet and aloof in paramapadham as said in chAndhOgya upanishath “*avAkyanAdhara:*“, gave up such qualities and started praising arjuna continuously.
+
+When asked “*you said inkavi enbiththu,* is it in this manner?”, AzhwAr says “No” and when asked “How”, he says,
+
+- *than sollAl* … – Words are his, they are spoken by him and he spoke about himself. Only if I am the object of the praise, I could have sung it.
+
+When asked “If he sang on himself, how did he make it popular in the world that you sang about him”, AzhwAr says,
+
+- *mAyan* – Should I tell about it? Does he not have amazing abilities? He had me as a tool and sang himself.
+
+When asked “How did he have you as a tool and sing?”, AzhwAr says,
+
+- *en mun sollum* – As he first recites, I would recite after him. If he directly spoke, it will end up like SrI bhagavath gIthA which is difficult to understand. nambi thiruvazhudhi nAdu dhAsar would mercifully say “If an expert in SrI bhagavath gIthA arrives in an assembly, after the recital/explanation, he will be given some rice and sent off; he would not be invited inside; but if an expert in thiruvAimozhi recital/discourse arrives, sarvESvaran himself and the villagers will welcome him themselves, present their own residences for his use and honour him”.
+
+When asked “how did he do that?”, AzhwAr says,
+
+- *mU uruvA mudhalvanE* – Just as emperumAn created brahmA, taught him vEdham, and made him transfer the knowledge to dhEvas and would honour him saying “brahmA gave knowledge to dhEvas” and being antharAthmA (in-dwelling super soul) of rudhra, making him burn down the three towns and would honour him saying “rudhra is the thripurAnthaka”, emperumAn himself sang this prabandham, and then claimed that I did it and gave me the honour. Doing the work himself but honouring others is an ancient habit of his! svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahinOthi*“ (emperumAn creates brahmA and imparts vEdham unto him initially) and mahAbhAratham karNa parvam “*vishNurAthmA bhagavathO bhavasya amithathEjasa: thasmAth dhanurjyA samsparSam savishEhE mahESvara:*” (The omnipresent vishNu is the antharyAmi for Siva who is infinitely valorous and worshippable; due to this fact, Siva was able to launch the arrow on the bow during the destruction of the three towns). When asked “Why did he himself do it?” AzhwAr says that just as he would directly engage in activities \[as vishNu\], he would also have brahmA, rudhra et al as his body and would engage in srushti (creation), samhAram (annihilation) etc and would give the honour to them. Similarly, he sang the prabandham himself and gave the authorship to me.
+</details>
 </details>
 </details>

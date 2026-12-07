@@ -1,7 +1,6 @@
 +++
 title = "१० वाय्कतमियेर्कु ऊळिदोरूळियूळि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७१ - १०</summary>
 
 वाय्कतमियेर्कु ऊळिदोरूळियूळि माकायाम्  
@@ -14,7 +13,7 @@ title = "१० वाय्कतमियेर्कु ऊळिदोरू
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[सिद्धत्वद्वितीयस्य|सिद्धयत्व् अद्वितीयस्य]] मम प्रतिकल्पं कल्पं महातसी-पुष्प-ग्राहि-विग्रहस्य चतुर्भुजस्य स्वर्ण-चक्र-करस्य मत्-स्वामिनः । विश्लेष-शून्य-दासानां स्व-दास-दास-दासाः अस्मत्-स्वामिनस् तेषाम् एव सपरिकरं दासत्वेन वर्तन-रूप-समीचीन-प्रकारः । ॥ १० ॥
 </details>
@@ -33,7 +32,7 @@ They are my lords, for they never leave our god.
 बेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्रापि मातृका [[.... 3reg ।|??]]
 अयम् अस्मद्-ऊहतः क्लृप्तः पाठः । “तातकस्य” इत्य् अत्र स्वार्थे क-प्रत्ययः । “तात-मूर्तेश् शुचीनाम्” इत्यादि-रीत्या वा [[qari Aaar: கஜி: 1|??]]
@@ -90,13 +89,13 @@ On me devolve and pass on to my clan, as a whole.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 इदं प्राप्यं मम मत्-परिकरस्य सर्वदा सिद्धयत्व् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[P357]]
 
@@ -107,7 +106,7 @@ On me devolve and pass on to my clan, as a whole.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह पुरुषार्थ मुझे और मेरे सम्बन्धियों को सर्वदा प्राप्त हो; यह शुभ कामना प्रस्तुत गाथा से व्यक्त की जा रही है ।
 
@@ -168,5 +167,134 @@ On me devolve and pass on to my clan, as a whole.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is very keen that such an ardent desire to serve the one that stands last in the long chain of the Lord’s ardent devotees, should not stop with him alone but trickle down to those connected with him, generation after generation. The inseparable devotees, referred to, are those like Lakṣmaṇa, who longed to serve Lord Rāma, day and night, without respite, in all possible ways. (See also notes under VIII-10-9).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – having greatness of being attractive  
+kAyAm pU – the complexion of kAyAm (a dark purple coloured) flower  
+koL – having  
+mEni – divine form  
+nAngu thOL – the four divine shoulders (which are the resting place for the devotees)  
+pon – attractive  
+Azhi – and thiruvAzhi (divine chakra)  
+kai – having divine hand  
+en – one who enslaved me showing this physical beauty  
+ammAn – lord  
+nIkkam – separation  
+illA – enjoying without  
+adiyAr tham – for the servitors  
+adiyAr adiyAr adiyAr – in the distinguished lineage of servitors  
+em – for my associates and I  
+kOkkaL – lords;  
+avarkkE – for them only  
+kudigaLAy – being the clan which engage in service  
+sellum – to be  
+nalla – praiseworthy  
+kOtpAdu – act of pursuing  
+Uzhi thORUzhi – occuring in every mahA kalpa  (brahmA’s one day which is made of thousand four yuga cycles)  
+Uzhi – even in the intermediary kalpas  
+thamiyERku – for me (who has no match for being devoted towards devotees)  
+vAykka – should occur.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn enslaved me by the showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and I, the servitors who are enjoying such lord without any separation, are my lords; it should occur for me to be in the clan which engage in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAykka thamiyERku* – For me who has no simile due to being immersed in the ultimate state of purushArtham (goal), I should get this result only.
+- *Uzhi thORUzhi Uzhi* – Forever, without a break, this is the goal, as long as the AthmA exists.
+- *mA kAyAm pU …* – He made me totally exist for him by showing his beautiful kAyAm flower like divine form, divine shoulders which resemble a well branched out kaRpaka (celestial) tree, and the divine chakra which resemble a blossomed kaRpaka flower.
+- *nIkkam illA adiyAr* – When emperumAn plans to separate, as seen in SrI rAmAyaNam ayOdhyA kANdam 31.22 “*kurushva mAm*” (lakhsmaNa to SrI rAma – You should make me follow you \[otherwise I will not be able to live\]), such devotees who are the ultimate ones in being unable to separate from him, are my lords. AzhwAr is starting with those who were explained in previous pAsuram as “*adiyAr adiyAr adiyAr*“. thiruvAimozhi 8.10.2 “*sayamE adimai thalai ninRAr”* (serving without any expectaion) are those who are like SrI bharathAzhwAn \[who acted for the pleasure of SrI rAma exclusively\]. thiruvAimozhi 8.10.9 “*kOdhil adiyAr*” (blemishless servitors) are those who are like SrI SathrugnAzhwAn \[who did not indulge in rAma bhakthi\]. *nIkkam illA adiyAr* (inseparable servitors) are those who are like iLaiya perumAL \[lakshmaNa, who served without separating from emperumAn\].
+- *avarkkE kudigaLAy* – Instead of being irukaraiyar (those who hold on to emperumAn and devotees), it is apt to be as said in “*nachEth rAmAnujEth EshA chathurA chathuraksharI \| kAmavasthAm prapadhyanthE janthavO hanthamAdhruSa: \|\|*” (If this great, four-lettered manthra of rAmAnuja is not there, I don’t know the most fallen state persons like me will reach).
+- *avarkkE …* – Let this good order of being exclusively devoted to them occur for us (my associates and I).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
+
+*vAykka thamiyERku Uzhi thORUzhi Uzhi mAkAyAm*  
+*pUk koL mEni nAngu thOL pon Azhik kai en ammAn*  
+*nIkkam illA adiyAr tham adiyAr adiyAr adiyAr em*  
+*kOkkaL avarkkE kudigaLAych chellum nalla kOtpAdE*
+
+emperumAn enslaved me by showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and me, the servitors who are enjoying such lord without any separation, are our lords; it should occur for me to be in the clan which engages in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मिगवुम् इऩिमैयाऩ तिरुमेऩि मऱ्ऱुम् अवयवङ्गळैयुडैय सर्वेच्वरऩैप् पिरियामल् इरुक्कुम् अडियार्गळिऩ् सम्बन्दि परम्बरैयिऩ् ऎल्लैयिल् अडिमै सॆय्दु नडक्कवेण्डियदु कल्बन्दोऱुम् उण्डाग वेण्डुम् ऎऩ्गिऱार्।
+
+वाय्क्क तमियेऱ्कु ऊऴि तोऱूऴि ऊऴि मागायाम्  
+पूक् कॊळ् मेऩि नाऩ्गु तोळ् पॊऩ् आऴिक् कै ऎऩ् अम्माऩ्  
+नीक्कम् इल्ला अडियार् तम् अडियार् अडियार् अडियार् ऎम्  
+कोक्कळ् अवर्क्के कुडिगळाय्च् चॆल्लुम् नल्ल कोट्पाडे
+
+अऴगिऩ् उयर्त्तियैयुडैय कायाम्बू निऱत्तैक् कॊळ्ळुम् तिरुमेऩियैयुम् नाऩ्गु तिरुत्तोळ्गळैयुम् विरुम्बत्तक्क तिरुवाऴियै उडैय तिरुक्कैगळैयुम् उडैय, इव्वडिवऴगैक् काट्टिक् कॊडुत्तु ऎऩ्ऩै ऎऴुदिक्कॊण्ड स्वामि ऎम्बॆरुमाऩ्। अवऩै पिरिविल्लादबडि अऩुबविक्किऱ अडियार्गळुक्कु तऩित्तुवम् वाय्न्द सेष परम्बरैयिल् उळ्ळवर्गळ् ऎऩक्कुम् ऎऩ्ऩै उडैयवर्गळुक्कुम् तलैवर्गळ्। अवर्गळुक्के तॊण्डु सॆय्युम् कुलम्, सॆल्लुम्बडियराय् सिऱन्ददाऩ स्वीगारत्तैच् चॆय्वदु ऒरॊरु महा कल्बम् तोऱुम् इङ्गे तऩियऩाग इरुक्कुम् ऎऩक्कुम् उण्डाग वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ ,” नन्न संबंधवन्नु हॊंदिरुववरु मत्तु नानू ई फलवन्नु पडॆयबेकु. ( भागवत शेषत्वम् – भक्तरिगे सेवकरागिरुवुदु. )  
+**वाय्‍क्क तमियेऱ्कु ऊऴितोऱूऴि ऊऴि , माकायाम्  
+पूक्कॊळ् मेवि नान्गुतोळ् पॊन् आऴि क्कै ऎन्‍ अम्मान् ,  
+नीक्कमिल्ला अडियार् तम् अडियारडियारडियार् ऎम्  
+कोक्कळ्, अवर्क्के कुडिगळाय् च्चॆल्लुम् नल्ल कोट्‍पाडे ॥**  
+  
+ऎंपॆरुमानरु तम्म आकर्षक , श्रेष्ठ , तिरुमेनिय सौंदर्‍यदिंद नन्नन्नु तम्म अडियारागिसिकॊंडरु. अवर दिव्य रूपवु कायाम् हूविन (दट्टवाद नेरळॆ बण्णद हूवु) बण्णद हागिदॆ. नाल्कु दिव्य भुजगळु मत्तु अवर दिव्य कैगळु दिव्य चक्रवन्नु हॊंदिदॆ. ननगू मत्तु ननगॆ संबंधिसिदवरिगू , अंतह ऎंपॆरुमानरन्नु अगलिकॆयिल्लदॆ अनुदिनवू आस्वादिसुत्तिरुव भक्तरु नमगॆ नायकरु. अंतह भक्तरिगॆ मात्र सेवॆ सल्लिसुव संततियल्ले नानु हुट्टबेकु. मत्तु हॊगळिकॆगॆ पात्रवागुवंतह कार्यवाद अवरन्नु प्रतियॊंदु महाकल्पगळल्लियू संभविसुव मध्यम कल्पदल्लि अवर सान्निध्य ननगॆ सिगबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **“नातो पाटु ना सहचरुलु अंदरू ई फलितान्नि पॊंदालि (भागवत शेषत्वं)”, अनि आळ्वारु भाविस्तुन्नारु.
+
+वाय् क्क तमियेऱ्कु ऊळि दोऱूळि ऊळि माकायां  
+पूक्कॊळ् मेनि नांगु तोळ् पॊन् आळि  क्कैऎन्नम्मान्  
+नीक्कं इल्ला अडियार्‌ तं अडियार्‌ अडियार्‌ अडियार्‌ ऎं  
+कोक्कळ्‌ अवर्के कुडिगळाय्‌ च्चॆल्लुं  नल्ल कोट्पाडे
+
+कायमु (मुदुरु नीलमु रंगु) वर्णमुतो, चतुर्भुजालतो, अतडि दिव्य हस्थमुलो आकर्षणीयमैन दिव्य चक्रमुतो, आकर्षणीयमैन  गॊप्प स्वरूप सौंदर्यान्नि नाकु चूपिंचि नन्नु आकट्टुकॊनि नन्नु कट्टि वेशाडु; अटुवंटि भगवानुडिनि क्षणमु कूडा विडुवकुंडा सेविस्तू आनंदिस्तुन्न आ दासुलु नाकु मरियु ना सहचरुलकु प्रभुवुलांटिवारु;  प्रति महा कल्पामु नडुम संभविंचे मध्यम कल्पाललो कूडा वारिने कीर्तिस्तू अतडिने अनुसरिंचे वारितो ना सहवासमु संभविंचालि.
+</details>
 </details>
 </details>

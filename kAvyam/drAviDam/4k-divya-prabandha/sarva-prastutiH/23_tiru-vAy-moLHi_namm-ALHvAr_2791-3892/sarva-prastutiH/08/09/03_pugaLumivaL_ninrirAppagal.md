@@ -1,7 +1,6 @@
 +++
 title = "०३ पुगळुमिवळ् निन्रिराप्पगल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५३ - ०३</summary>
 
 पुगळुमिवळ् निन्रिराप्पगल् पॊरुनीर्कडल् तीप्पट्टॆङ्गुम्  
@@ -14,7 +13,7 @@ title = "०३ पुगळुमिवळ् निन्रिराप्प
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 - श्लाघत इयं स्थित्वा नक्तं-दिवं युध्यज्-जलस्य सागरस्य ज्वलनाक्रान्तस्य सर्वत्र, वर्धमानज्वलनेन सह संचरन्न् इव द्योतमान-किरण-चक्र-प्रभृति । श्लाध्यमान-युध्यद्-आयुध-धरस्य युद्धं प्रविश्यासुरान् नाशितवतः, द्योतमान-मणि-दीर्घ-गृह-दीर्घ-तिरुप्पुलियूरः सौन्दर्यम् एव ॥ ३ ॥
 </details>
@@ -36,7 +35,7 @@ filled with tall shining palaces studded with precious jewels.”
 गट्टियागि शब्दमाडुव अलॆगळिन्द कूडिद समुद्रदल्लि बॆङ्कि उण्टागि, आ ज्वालॆय प्रकाशम ऎल्लॆल्लूहरडि नडॆदुबरुवन्तॆ, फळफळ ऎन्दु हॊळॆयुव सुदर्शनचक्रवन्नु, इतर आयुधगळन्नू धरिसि, देवतॆगळिगू राक्षसरिगू नडॆयुव युद्धदल्लि प्रवेशिसि, राक्षसरन्नु नाशमाडिदवनु नॆलॆ सिरुमदु सुन्दरवाद मणिरत्नगळिन्दमाडिद उप्परिगॆय मनॆगळुळ्ळ विस्तारवाद तिरुप्पुलियू रॆम्ब दिव्यदेशम. आ ऊरिन सौन्दर्यवन्ने इवळु, नन्नमगळु हगलू रात्रियू नॆनॆयुत्तले इद्दाळॆ.” ऎन्नुत्तिद्दाळॆ नायकिय तायि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातरैः “तथा मौलेय-हारैर् अपि” इति पाठः स्वीकार्यः ।
 
@@ -88,7 +87,7 @@ Moving along with flames around, and did the Asuras rout.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 अलङ्कार-सौन्दर्यम् ऋषयो ऽपि न वदेयुः किम्? अनेन संश्लेषस्य[^333_1] सूचकेन
 
@@ -100,7 +99,7 @@ Moving along with flames around, and did the Asuras rout.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 - ।
 श्लाघत इयं स्थित्वा [[नवतं|नक्तं]] दिवम् — इयम् — नक्तं-दिवम् स्थित्वा — श्लाघते । [[वोर|वीर]]-वैलक्षण्य-ज्ञानेन विद्धीभावस्यानुरूपेण परिपाकेन रहितेयं श्रुतवतां मुखाच् छ्रुत्वैकदोक्त्वा ऽत्यजत् किम्? अहोरात्रं स्थित्वा प्रलपति । श्लाघते — मनसा स्मृत्वा तत्याज किम्? सवासनं गतलज्जा सती वाचा श्लाघते न किम्? | युध्यज्-जलस्य सागरस्य ज्वलनाक्रान्तस्य — युध्यद्भिर् युक्तस्य सागरस्याग्निना ज्वलितस्य । सर्वत्र वर्धमानज्वलनेन सह संचरन्न् इव — अवकाशे सर्वत्र ज्वलता ऽग्निना सह पादेन संचरन्निव भवति, आयुध-प्रयुक्त-कान्ति-विशिष्टः श्रीविग्रहः । श्लाघ्यमान-[[युदय|युध्यद्]]-आयुधानि — द्योतमान-किरण-चक्र-प्रभृतीनि धृत्वा — "हेतिभिश्चेतनावद्भिरुदीरितजयस्वनम्" (रघुवंशे १०) इति दिव्यायुधानि तं श्लाघन्त इति वा; "शत्रोः प्रख्यातवीर्यस्य रंजनीयस्य विक्रमैः" (रा॰ यु॰ १०६.१६) इत्य् उक्त-प्रकारेण "कर-सुदर्शनयोः सौघट्यं कीदृशम्" इति शत्रुभिः श्लाघ्यमानत्वमुच्यते इति भाष्यकारोक्ति-प्रकारः । [[युदयदायुध-|युध्यद्-आयुध —]] युद्धोद्युक्तायुधेत्य् अर्थः । द्योतमान-किरण — अधिक-तेजस्वच्-छ्री-सुदर्शन-प्रभृति-दिव्यायुध-धरस्य । युद्धं प्रविश्यासुरान् नाशितवतः — सायुधः सन् युद्धे प्रविश्य दुष्प्रकृतीन्नाशितवतः । द्योतमानेत्य् आदि — उज्ज्वल-माणिक्यवद्भिरुन्नतैः गृहैर् युक्तस्य, कल्पावधेस् तिरुप्पुलियूरस्-सौन्दर्यम् —
@@ -112,7 +111,7 @@ Moving along with flames around, and did the Asuras rout.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अलङ्कार का सौन्दर्य क्या ऋषिगण वर्णन नहीं करते हैं ? क्या इसे संश्लेष का ही सूचक होना चाहिए ?, यह भाव, प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -179,5 +178,95 @@ Moving along with flames around, and did the Asuras rout.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here is another grand poetic imagery, the Lord of bluish tint entering the battlefield, wielding the dazzling discus and other weapons of rare excellence, being likened to the blue sea set ablaze, moving about with flames all around. Even as Sītā locked herself up in the sweet embrace of the great warrior, Śrī Rāma, the Vīra Rāghava Who stood victorious in front of her, after vanquishing, single-handed, the entire horde of Rākṣasas in [janaṣāna][?], numbering as many as fourteen thousand, in an amazingly short period, Parāṅkuśa Nāyakī is now all admiration for the warrior in Tiruppuliyūr and keeps on recounting His great prowess. This gives yet another clue to the mate about the Nāyakī’s engrossment with that Deity. Even as Sītā lavished all her affections on Ayodhyā, in preference to Mithila, her birthplace, the Āḻvār is all praises for Tiruppuliyūr, giving Tirunakari, his birthplace the go-by.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki‘s friend says “Being captivated by the masculinity of emperumAn in thiruppuliyUr, she is enthusiastically reciting the divine names of his which relate to his valour etc”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. When asked “Even the sages explain about emperumAn’s beauty; how is her explanation indicative of their union?” parAnguSa nAyaki‘s friend says “Her words resemble those of sIthAp pirAtti who embraced perumAL (SrI rAma) after seeing his valour as said in SrI rAmAyaNam AraNya kANdam 30.40 ‘*bharthAram parishasvajE’* (tightly embraced her husband)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+poru – moving in an agitated manner (due to rising tides)  
+nIr – having water  
+kadal – ocean  
+thIppattu – lit fire  
+engum – everywhere  
+thigazhum – shining  
+eriyodu – with flames  
+selvadhu oppa – occurring like  
+pugazhum – to be praised (even by enemies)  
+sezhum – very  
+kadhir – having radiance  
+Azhi – thiruvAzhi (divine chakra)  
+mudhal – etc  
+poru – well fitting  
+padai – weapons  
+Endhi – holding  
+pOr – in battle  
+pukku – entered  
+asurarai – demons  
+ponRuviththAn – one who destroyed  
+thigazhum – shining  
+maNi – having carbuncles  
+nedu – tall  
+mAdam – having mansions  
+nIdu – being expansive  
+thiruppuliyUr – thiruppuliyUr’s  
+vaLam – beauty  
+ivaL – she  
+irAp pagal – night and day  
+ninRu – continuously  
+pugazhum – is praising.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just as an ocean having water which is moving in an agitated manner which appears like being on fire everywhere with shining flames, emperumAn who is praised even by the enemies, entered the battle holding the well fitting weapons such as the very radiant divine chakra etc and destroyed the demons; through night and day, parAnguSa nAyaki is continuously praising the beauty of the expansive thiruppuliyUr which is the residence of such emperumAn and which is having tall mansions with shining carbuncles. “*poru padai*” also could mean weapons which are ready to battle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pugazhum ivaL ninRu irAp pagal* – She is not at the stage of understanding his valour and becoming attached to him for that; did she hear this from someone and say it once? \[No\] She keeps repeating this night and day.
+- *pugazhum* – Did she just think about it in her heart? \[No\] Did she not give up her shyness and keep praising him?
+- *poru nIrk kadal thIp pattu* – Setting fire on an ocean with agitated tides.
+- *engum thigazhum eriyodu selvadhu oppa* – The radiance acquired by him from the weapons and his divine form make him appear to be walking with blazing fire on such ocean.
+- *pugazhum poru padaiyAna sezhum kadhir Azhi mudhal Endhi* – His divine weapons are praising him as said in raghuvamSam 10 “*hEthibhi: chEthanAvathbhiru dhIrithajayasvanam*” (emperumAn who is eulogised by his weapons which have knowledge); alternative explanation mercifully given by emperumAnAr – even his enemies are praising him saying “how perfectly the weapons fit in his hands!” as said in SrI rAmAyaNam sundhara kANdam 106.6 “*SathrO:prakyAtha vIryasyaranjanIyasya vikramai:*” (SrI rAma who is well-known for bringing joy by his valour and bravery).
+- *poru padai* – Weapon which is ready for battle.
+- *sezhum kadhir* – Holding weapons such as the very radiant sudharSana chakra etc.
+- *pOr pukku asuraraip ponRuviththAn* – Entered the battle with weapons and destroyed the miscreants.
+- *thigazhum …* – She will praise the beauty of thiruppuliyUr which has tall mansions with radiant carbuncles, and which remains until the end of kalpa (brahmA’s day). vaLam – beauty. To stop the enemies from approaching him, even he is not needed, just the town is sufficient. Just as sIthAp pirAtti will ignore SrI mithilA and praise SrI ayOdhyA as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*” (the abode of SrI rAma), parAnguSa nAyaki is praising the glories of thiruppuliyUr ignoring AzhwArthirunagari. Just as she thinks about paramapadham which is explained as “*ayOdhyA aparAjithA*” (paramapadham which is invincible by enemies), she is thinking about thiruppuliyUr. Even for paramapadham AzhwAr is saying in thiruvAimozhi 9.3.7 “*mAga vaigundham kANbadhaRku en manamEgam eNNum irAp pagal inRiyE*” (My heart will continuously think about seeing paramapadham).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ कन्ममन्ऱॆङ्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६० - ०७</summary>
 
 कऩ्ममऩ् ऱॆङ्गळ् कैयिल् पावै पऱिप्पदु कडल्ञा मुण्डिट्ट,  
@@ -14,7 +13,7 @@ title = "०७ कन्ममन्ऱॆङ्गळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कर्म नास्माकं करात् प्रतिमा-च्छेदनं समुद्रभूमिं [[भुक्तवन्!,|भुक्तवन्!]] निर्मलापरिच्छेद्य! तवाप्य् अवद्यम् अवद्यम् एव । क्रूराण्य् एवोक्त्वा ऽस्मांस् त्वं खेलसि तच् छृण्वन्ति चेद् भ्रातरः, धर्मः पापम् इति न वदेयुर् एकस्मिन् दिने यष्टि-युद्धम् एव ॥ ७ ॥
 </details>
@@ -37,7 +36,7 @@ They will take sticks and come to fight with you:”
 कडलिनिन्द सुत्तुवरिदिरुव भूमण्डलवन्नु कबळिसि रक्षिसिद निर्मलने, महोन्नतने, नम्म कैयल्लिरुव हक्कियन्नु कसिदुकॊळ्ळुवुदु \(ऒळ्ळॆय\) कॆलसवल्ल. इदु निनगॆ तक्कद्दादरू तप्पुतप्पे, कण्डॆया\! मार्मिकवाद मातुगळन्नाडि नम्मॊडनॆ नीनु आटवाडुत्ती. अदन्नु केळिदरॆ, नन्न अण्णन्दिरु धर्मपाप ऎन्नदॆ उद्दनाद कोलन्नु बलवागि सॆळॆदु प्रयोगिसुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 युक्तं नास्मत्-कर-स्थ-प्रतिकृति-हरणं सागरेणावृतां क्ष्मां
 कुक्षौ निक्षिप्य रक्षा-कृद् अमल ! सु-गुणानन्त ! ते ऽप्य् एन एनः ।
@@ -113,7 +112,7 @@ For good or bad they wouldn’t care and You they might hit.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 सर्वोपायान् अनुष्ठाय श्रीभरतसूरिणा स्वसमीपे ऽनुभूतं सर्वं स्वयम् आसां समीपे ऽन्वभवत् । [[सर्वोपायन्तु|सर्वोपायं तु]] वर्तिष्ये "विनिवर्तयितुं"[[विनिवर्तयितु'|]] बलात्" (रा॰ अ॰ ८२.१६) इति निवर्तने ऽतीव प्रयासम् अकरोत् किल । "शेष्ये पुरस्ताच् छालायां यावन् मे न प्रसीदति" (रा॰ अ॰ १११.१४) = स्वयम् एव कृपया यथा निवर्तेत तथा कर्तास्मि तच् च श्रुतवतां मुखाच् छ्रोतव्यं किम् ? पुरस्ताद् इत्याह । तथैवायम् अपि सर्वान् अप्य् उपायान् प्रवर्तयामास तथाप्य् अशक्य-समीप-गमनं क्रौर्य-प्रकाशम् अतिष्ठन्; अथ कर्तव्यं किम् [[किमित्यवालोकयत्;|इत्य् अवलोकयत्;]] "बलेन कार्यं स्वीकुर्म" इति निश्चित्य, एतासां चित्र-प्रतिमाम् अपहराम इति तद् उपाक्रमत; "प्रेक्षितज्ञास् तु कोसलाः (रा॰ बा॰ ४.३१) [^2_7_6]" इत्य् अभिप्रेताभिज्ञत्वात्, सर्वा
 
@@ -121,7 +120,7 @@ For good or bad they wouldn’t care and You they might hit.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 "आद्रीयेता" इति । "कर्तुम् अयोग्यं करोषि" इति युष्माभिः किमर्थं वक्तव्यम् ? कर्तुं योग्यस्य कर्तुं योग्यस्य च मर्यादाम् अबध्नाम् अहम् एव" इत्य् अवोचत् । समुद्रभूमिं[^2_7_1_2] भुक्तवन् - [[प्रलयाद्या- पदि|प्रलयाद्य्-आपदि]] सर्वम् एतद् आदायोदरे निधाय नारक्षं किम् ? एतासाम् अपि विषये तथैव भवति । अयं गत्वा नाच्छिद्याच् चेन् नाश-पर्यन्तं स्यात् तासाम् । तद्-अवस्थानन्तरं प्राप्यापि तिष्ठेत् (पेरिया॰ ति॰ मो॰ ३.६.११), आसाम् एतद्-व्यतिरेके सत्ता-नाश एव भवेत् । "आपद्-रक्षकः खल्व् अहम्, तथा सति मया क्रियमाणं सर्वं प्रयोजन-निरपेक्षम् एव भवेत्, तस्मान् ममेदं स्वयं प्रयोजनम्; प्रयोजनापेक्षायाम् अनवस्था स्यात् किल, इदं साधनत्वेनानुसन्दधामि चेत् किलान्यत् किञ्चित्-प्रयोजनत्वेन साधयेयम्" इत्य् अवदत्; [[त्वयैवमुच्यामाना|त्वयैवम् उच्यमाना]] सा वार्ता न भवेत् । अस्माकम् अनुमताव् असत्याम्, बलात्कारेण क्रियमाणस्यापहारस्य "आपद्-रक्षकः" इति कथनम् इदं निदर्शनं न स्याद् भोः!; तस्मात् तव[[तब|]] हानिर् एवोदर्को भवेदित्य् अवदन् । निर्मलापरिच्छेद्य - "बहुगुणस्य मर्मको [[दोषोंऽस्ति|दोषो ऽस्ति]] चेत् स प्रकाशेत किम् ?" इत्य् अवदत् । निर्मलापरिच्छेद्य-निर्मलस्यापि चन्द्रस्य कलङ्कम् अस्ति हि; तस्मात्, गुण-प्रकाश-स्थले सर्वत्र गुण-हानिर् अपि प्रकाशेत भोः! । हेय-प्रत्यनीका परिच्छेद्य महागुण! । तवाप्य् अवद्यम् अवद्यम् एव - अपरिच्छेद्य-गुण-समुदायवतो ऽपि तव [[गुणहानिरुगुणहानिरेव|गुण-हानिर् गुण-हानिर् एव]] भूत्वा तिष्ठेत् । एताभिर् एवम् अभिधानानन्तरम् अस्यैकस्य प्रत्युत्तरस्यादर्शनात्, अन्येषां[^2_7_2_2] शब्दं प्रयुज्य यथा न वक्तुं शक्यं तथैतासां कर्णे किञ्चिद् वक्तुम् उपाक्रमत । "क्रूराण्येवोक्त्वे"ति (नाच्या॰ ति॰ मो॰ ११२.१) स्वासां मनस् तस्य मनश् च जानाति, वाचा व्यवहर्तुं न शक्यते । अस्मांस् त्वं खेलसि - त्वया मर्माभिधान-समये, वदन्तं शृण्वतीर् अस्मांश् च ज्ञात्वा किल वक्तव्यम् । [[खेलसिस स्वात्मानं|खेलसि, स्वम् आत्मानं]][^2_7_3_2] विनाश्यैकस्य मर्मस्य वक्ता जातः, इमास् तत्सर्वं खेलनम् अकुर्वन; कथनेनानेन तव किं प्रयोजनम् अस्ति ? इति वदन्ति । पुनरपि कानिचिद् वक्तुम् उपक्रान्तवान् । तच् छृण्वन्ति चेद् भ्रातरः - उच्यमानं सर्वम् अस्माकं बन्धवः शृणुयुश् चेद् अत्यन्त-दोषे पर्यवस्येत् । भ्रातरः = पुरुषाः सहजाः । धर्मः पापम् इति न वदेयुः - त्वय्यस्माकं भाव-बन्धो नास्तीति न जानन्ति । तवोपर्य् आक्रमणं दृष्ट्वा, इदं कर्तुम् उचितम् इदं नोचितम् इत्य् अनवलोक्य बाधेरन् । "तर्हि किं ते तज्ज्ञास्यन्ति ? ते ऽत्र न सन्ति किल" इत्य् अवोचत् । एकस्मिन् दिने - तत् प्रथमम् एव हीयेत चेन् न जानीयुः, सर्वस्य करणे ऽप्यस्ति चेद् एकस्मिन् दिने जानीयुः, "सुन्दरम् इदम्, जानीयुश् चेत् किं स्यात्" इत्य् अवदत् । यष्टि-युद्धम् एव - प्रहारो महाकलह इति पर्यवस्येत् । रामावतारे सर्व-व्यापारान् धनुषैव प्राप्नुयात्, तथा कृष्णावतारे [[यष्टिनंव|यष्टिनैव]] कार्यं कुर्यात् ॥ ७ ॥
 
@@ -135,7 +134,7 @@ For good or bad they wouldn’t care and You they might hit.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — जिस प्रकार चित्रकूट में भरतजी ने श्रीराम को मनाने के लिये विविध उपाय रचा
 
@@ -194,5 +193,113 @@ For good or bad they wouldn’t care and You they might hit.
 ता॥ नम्म कैयल्लिरुव बॊम्बॆयन्नु कित्तुकॊळ्ळुवुदु युक्तवल्ल. सर्वजगक्षकनाद निर्मलस्वभावने 1 निन्न महत्त्ववन्नु ऎल्लरिगू प्रकाशपडिसिकॊण्डिरुत्तीयष्टॆ. दोषवु (कृत्रिमवु) निनगू दोषवे (अनर्थकरवे), नीनु मर्मोक्तिगळन्नॆल्ला हेळि नम्मॊडनॆ लीलॆगॆ बन्दिरुत्तीयॆ नम्म सोदररिगॆ इदु तिळिदरॆ अवरु धर- करवॆन्दु दाक्षिण्यवन्ने नोडदॆ निन्नन्नु दण्डिसुवरु. ऒन्दुदिन कोलन्नू तन्दु जगळवाडि निन्नन्नु हॊडॆयुवरु (ऎन्दु भयपडिसुत्तारॆ). 
 22 
 षष्ठ शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “It is inapt for you who are having the greatness of protecting all the worlds without expecting any benefit in return, to touch us and grab our doll”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. emperumAn went through all difficulties which SrI bharathAzhwAn had gone through by pursuing many means towards him, with parAnguSa nAyaki and her friends. SrI bharathAzhwAn struggled greatly to bring SrI rAma back as said in SrI rAmAyaNam ayOdhyA kANdam 82.19 “*vinivarthayithumbalAth*” (I am going to pursue all means to bring SrI rAma back). I will make sure that he himself will show his mercy; should he hear it from anyone else? – SrI rAmAyaNam ayOdhyA kANdam 111.14 “*SEshyE purasthAth SAlAyA yAvan mEna prasIdhathi*” (I shall remain lying down at the entrance of SrI rAma’s hut until he returns to ayOdhyA); he said “*purasthAth*” (in front) \[so his efforts are clearly visible to SrI rAma\]. Similarly, though emperumAn tried hard various means, they remained firm to not let him get closer; he thought “what shall we do next?”; he determined “let us accomplish this task by force”, and set out to pick up their doll; as said in “*prEkshithagyAsthu kOsalA:*” (the residents of kOsala kingdom will read the thoughts of others based on the way they see), since they can read emperumAn’s thoughts, everyone picked up her doll; emperumAn thought “this is what we wanted too”. He thought “now, I don’t have to go and try with every one of them \[since they have all collectively taken their doll\]”. He did not have to hold everyone’s hand individually \[by assuming multiple forms\] as he did in thirukkuravai (rAsa krIdai); he thought “this is a good opportunity” and went and grabbed their doll.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engaL – our  
+kaiyil – in the hand  
+pAvai – doll  
+pArippadhu – touching and grabbing  
+kanmam – apt acts  
+anRu – not;  
+kadal – submerged in the causal ocean  
+gyAlam – world  
+uNditta – consumed and protected by placing in stomach  
+ninmalA – Oh one who is having radiance due to doing that as a great accomplishment!  
+nediyAy – Oh one who is having greatness (of letting them out and protecting them thinking “what I have done is not sufficient”)!  
+unakkum – even for you (who are having such greatness)  
+pizhai – mistake (of touching and grabbing the doll from us, the helpless girls)  
+pizhaiyE – is a disgrace;  
+nI – you (who are great in this manner)  
+vanmam – (saying “Shall I touch you? Who were you thinking before?”, reminded us about our previous union) secrets (which cannot be thought about or spoken about by us)  
+emmai – towards us  
+solli – telling  
+viLaiyAdudhi – teasing playfully;  
+ennaimAr – our brothers  
+adhu kEtkil – if they hear that  
+thanmapAvam – will not analyse whether it is right or wrong;  
+ennAr – will not prove  
+oru nAnRu – one day they will come  
+thadi – picking up a stick  
+piNakku Am – will engage in fight.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Touching and grabbing the doll in our hand are not apt acts; oh one who consumed the world and protected it by placing in stomach when it was submerged in the causal ocean, and is having radiance due to doing that as a great accomplishment! Oh one who is having greatness! Even for you, such an act is a disgrace; you are telling us secrets and teasing us playfully; if our brothers hear that, they will not analyse and prove whether it is right or wrong; one day they will come with a stick and engage in fight \[with you\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kanmam anRu* – They said “Come on! It is not apt for you do this”.
+
+He asked “Why is it not apt for me to do?”, they said,
+
+- *engaL kaiyil pAvai paRippadhu* – They said “Who did you think are the owners of this? It does not belong to those you think it belongs to! It is ours!”. He said “that is true!”; mahAbhAratham udhyOga parvam “*yasyaithE thasya thadhdhanam*” (to the one who owns a person, his property also belongs to the same owner). The reason for his liking towards the doll is their claim of ownership. His goal is to make them claim ownership of the doll; their goal is to tell him that it is not owned by those who he thinks to be its owner.
+- *engaL kaiyil pAvai paRippadhu* – He is grabbing as if he is leaving part of the doll in their hands! If they fully leave it, there is no use for him; only when they have part of it and he has part of it, it is enjoyable like \[closely related persons\] eating out of the same plate.
+- *kaiyil pAvai paRippadhu* – While there is so much to do, it is not proper for you to grab the doll from our hands. You are doing what is not allowed to be done; there is no use in doing it – they said. Hence, what is understood from this? When a vaishNava claims ownership for a particular object, that is what is desirable for emperumAn.
+
+emperumAn asks – How come you are telling me “you are doing what is not allowed to be done”! Isn’t it I who set the rules of what can be done and what cannot be!”.
+
+- *kadal gyAlam uNditta* – Did I not protect all of these objects during the dangers such as praLayam (deluge) etc? But their situation \[danger\] is not as limited as that of the worlds \[i.e., it is greater\]. Their state is such that, had he not gone and grabbed the doll, they would have been finished. But this world would still exist \[in a subtle form\] even during deluge; for them, in his absence, their existence itself is destroyed! He said “Am I not Apathrakshaka (saviour when in danger)! Hence, all my acts will be without any expectation; hence, this itself is my benefit! when there is a benefit for benefit, it will lead to anavasthA (unending chain); only when I consider this as means, I will look for a separate result”; they said “you cannot talk like this; while we don’t accept your approach, you are forcefully doing this and calling yourself ‘Apathrakshaka’ is not acceptable; now, this will only lead to a faulty quality in you”.
+- *ninmalA nediyAy!* – emperumAn asked “While I have so many auspicious qualities, do you only see this one fault in me?”.
+- *ninmalA! nediyAy!* – Even for chandhra (moon) who is known as ninmala (pure), there is scar! So, where the auspicious qualities shine, the faults shine too!! Oh one who is opposite of all faults and filled with unlimited, great qualities!
+- *unakkElum pizhai pizhaiyE* – Even for you who have unlimited auspicious qualities, a fault remains a fault.
+
+On hearing this from them, as he could not give an apt reply, he set out to whisper in their ears, what could not be shared with others; they are saying “*vanmamE solli*” (saying secrets). Only their hearts and his heart know about those; and it cannot be explained explicitly.
+
+- *emmai nI viLaiyAdudhi* – When you tell those secrets, should you not tell knowing about you who tells and us who hear \[only when we have a good relationship, you can tell such things\]. (When some devotees asked embAr, “what secrets did he tell”, embAr mercifully replied “when AzhwAr who was divinely blessed with unblemished knowledge and devotion himself just says ‘vanmam’ (secret), how can you expect me to explain what secrets are they?”).
+- *viLaiyAdudhi* – He transformed himself \[minimizing his stature\] and told a secret; but they consider it as his playful act; they ask “when you tell something just for the sake of it, what is the benefit?”.
+
+He again tried to say something.
+
+- *adhu kEtkil ennaimAr* – If our relatives hear your words, it will lead to undesirable results. ennaimAr – brothers.
+- *thanma pAvam ennAr* – They do not know that we have no attachment for you. On seeing you coming at us, they will harm you without thinking about what can be done and cannot be.
+
+emperumAn asked “So what? Would they know that? They are not here now!”, they said,
+
+- *oru nAnRu* – Oh! Now they may not know, but some day they will come to know.
+
+He asked “Alright! What would they do when they come to know?”, they said
+
+- *thadi piNakkE* – It will end up in fights and tussles. As he would use his bow in SrI rAmAvathAram for everything, in krishNAvathAram, he would use his stick for everything \[so they would also fight him with their sticks\].
+</details>
 </details>
 </details>

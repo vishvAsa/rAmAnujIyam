@@ -1,7 +1,6 @@
 +++
 title = "०६ तॊल्लैयञ्जोदिनिनैक्कुङ्गाल् ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७९ - ०६</summary>
 
 तॊल्लैयञ्जोदिनिनैक्कुङ्गाल् ऎन् शॊल्लळवन्रिमैयोर्तमक्कुम्  
@@ -14,7 +13,7 @@ title = "०६ तॊल्लैयञ्जोदिनिनैक्कु�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनादि-सुन्दर-ज्योतिर् अनुसन्धान-काले मद्-वाक्-प्रमितो न भवत्य् अनिमिषाणाम् अपि, अनवधिक-संशयान् कुर्यात् तथाविध-प्रकारे तिष्ठत्य् अपि [[मत्का न्तिमपहृतवान्|मत्-कान्तिम् अपहृतवान्]] । दल-वद्-विकस्वर-शीतल-तुलसीम् अपि न दद्यात् केषां कुर्याम् - इतः परम् आक्रोशं वदत, लता-वत्-सुन्दर-केदार-परिवृते कुडन्दे-दिव्यदेशे महा-कुसुम-नयनयोर् निद्राणो व्यामुग्धः ॥ ६ ॥
 </details>
@@ -39,7 +38,7 @@ surrounded by flourishing fields and valli creepers.”
 हिन्दिन पद्यदल्लि स्वामियु दुर्लभनु ऎन्दु सखियरु हेळिदरु. पराङ्कुश नायिकॆयागि माताडुत्तिरुव आऴ्वाररु गॆळतियरिगॆ मत्तॆहेळुत्तारॆ. “स्नेहितॆयरे अवनु सामान्यराद नमगॆ काणसिगनु ऎन्दुहेळिदिरि. आदरॆ अवनु तानिल्लदन्तॆ नाविल्ल ऎन्नुवष्टु नन्नन्नु आवरिसिरु वनु. अवनु सुलभनो दुर्लभनो एनेआगिरलि, आदरॆ नन्नन्नु वशमाडि कॊण्डिरुवनु. सदा अवन नॆनपल्ले इरुवन्तॆ माडिरुवनु. अवन रूपवन्तू नन्न कण्णमुन्दॆये इदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रत्नं ज्योतिर् विचारे सुभगम् अपि गिरां मे दवीयो ऽमराणाम्
 अप्य् आनन्त्येन कर्ता विशयम् इति \*विधायां जहार श्रियं मे ।
@@ -96,7 +95,7 @@ My complexion fair but wouldn’t favour me with tuḷaci garland, full of fragr
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 त्वद्-उक्त-प्रकारेण सुलभो न भवति, दुर्लभ इत्य् उक्ता, सुलभो वा स्याद् दुर्-लभो वा स्यात् स्वं विना धृतिर् यथा न स्यात् तथाऽस्मात् [[प्रवेशयोग्यान्|प्रवेश-योग्यान्]][^2_6_0] स्थापितवतो [[हाय- क्रोशमकृत्वा,|हाक्रोशम् अकृत्वा,]] सम्बन्ध-शून्यानां द्वारि किम् आक्रोशः कर्तव्य इत्य् आह ।
 
@@ -104,7 +103,7 @@ My complexion fair but wouldn’t favour me with tuḷaci garland, full of fragr
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 अनादि-सुन्दर-ज्योति्-अनुसन्धान-काले - निरूपणोद्योगे, इतर-विसजातीय-विग्रहवान् । मन्दाक्प्रमितो न भवति तस्य वैलक्षण्यं मम वचसो गोचरो न भवति । मयैकयाऽबलया वक्तुं योग्येन परिमाणेन युक्तं किं तस्य माहात्म्यम् ? । "अनिमिषाणाम्" इत्यादि - सर्व-प्रकारेणातिशयित-ज्ञानानां ब्रह्मादीनाम् अप्य् अपरिमितान् संशयान् कुर्यात् । 'यं नायं भगवान्
 
@@ -117,7 +116,7 @@ My complexion fair but wouldn’t favour me with tuḷaci garland, full of fragr
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'तुम्हारे कहे हुए प्रकार से वे सुलभ नहीं होते' सखियों के ऐसा कहने पर नायिका कहती है कि वे सुलभ हों या दुर्लभ, तथापि मुझे अपने विना धैर्य रखने में असमर्थ बना देने वाले के द्वार में जाकर करुण क्रन्दन न करके क्या सम्बन्ध शून्य संसारियों के द्वार में जाकर क्रन्दन करना चाहिये ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -186,5 +185,107 @@ My complexion fair but wouldn’t favour me with tuḷaci garland, full of fragr
 \(i\) The mates would appear to have been prodding the Nāyakī, saying that the Lord is indeed dear to attain and not the easily accessible one, as she was making out. The Nāyakī, however, effectively silences them by pointing out that it matters not whether He is near or far, seeing that He has kept her mind solely fixed on Him. And, in this state of mind, the Nāyakī sees no other way but to be a supplicant at His door-step, instead of hanging on to those with whom she has nothing to do. As a matter of fact, it would not be possible even to the exalted Celestials like Brahmā and Rudra to define the Lord’s stance with any degree of certainty. He, who is beyond reach some times, is the most easily attainable at other times, and the doubt, therefore, assails the minds of one and all, high and low, as to what the Lord would be like, at any one time. In the ‘Mokṣa Dharma’ of Mahābhārata, Brahmā said unto Rudra, that none, including them, could fathom the infinite Mind of the Lord and plumb its mysterious depths.
 
 \(ii\) Such a Great one condescended to reveal His exquisite Form unto the Nāyakī and steal away her heart, as evidenced by the discoloration that has set in. During those moments of His union with the Nayaki, He was totally subservient to her but now that He keeps aloof of her, He would not care to give her even the tuḷaci garland worn on His person, which could, to some extent, alleviate her suffering. Even so, it behoves her to wait at His door-step only, whatever be His dispensation, good, bad or indifferent, because of the inalienable link between the two.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki‘s say “he is not easily approachable as you say, but is unreachable” and she says “Whether he is difficult to attain or easy to attain, instead of calling out for emperumAn who inflicted this suffering upon us, can we be upset with those who are unrelated to us?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninaikkungAl – if we try to analyse  
+thollai – distinguished  
+am – unlimited  
+sOdhi – his radiance  
+en – my  
+sol aLavu – within my speech  
+anRu -not;  
+imaiyOr thamakkum – for (greatly knowledgeable) brahmA et al
+
+(to be indeterminate)  
+ellai ilAdhana – endless  
+kUzhppu – doubt  
+seyyum – cause  
+a – that  
+thiRam – greatness  
+niRka – be;  
+valli – flower bearing creeper  
+vaLam – beautiful  
+vayal – fields  
+sUzh – surrounded  
+kudandhai – in thirukkudandhai  
+mA – great  
+malar – lotus like  
+kaN – divine eyes  
+vaLarginRa – mercifully resting  
+mAl – having great affection towards devotees  
+em – my  
+mAmai – complexion  
+koNdAn – captured  
+alli – flower garland’s  
+malar – blossom  
+thaN thuzhAyum – thuLasi garland too  
+thArAn – not giving;  
+ini – now (after being tormented by him)
+
+(instead of he who tormented)  
+Arkku – for whom  
+pUsalidugO – will call out;
+
+(What is the benefit of calling out for unrelated ones instead of calling out for emperumAn who captured us revealing our relationship?)  
+solleer – Please tell!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If we try to analyse his unlimited, distinguished radiance, it is not within my speech; his greatness causes endless doubt in brahmA et al; emperumAn who is mercifully resting in thirukkudandhai which is surrounded by flower bearing creepers and beautiful fields, who is having great affection towards his devotees, captured my complexion; he is not giving his thuLasi garland which resembles a blossomed flower garland; now, oh friends! Please tell! For whom will I call out?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thollai am sOdhi ninaikkungAl* – If we try to analyse, \[we will understand that\] he has a distinguished form which is not seen in any other species.
+- *en sol aLavu anRu* –  His greatness is not limited to my speech.
+
+Is it because of my being a helpless girl that it is difficult to speak about his greatness?
+
+- *imaiyOr …* – Even for brahmA et al who are most knowledgeable, his greatness will cause unlimited doubts. SrI vishNu purANam 1.9.55 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all pervading achyutha! We bow down to that supreme dwelling place of yours which even bhagavAn brahmA does not know and which is the sustaining entity for the universe), mahAbhAratham mOksha parvam “*na sa Sakyas thvayA dhrashtum mayAnyair vApi saththama* I *sarvEshAm sAkshibhUthO’sau na grAhya kEnachith kvachith* II” (Oh child, rudhra! That emperumAn is not capable of being seen by you, me or anyone else. Even though he sees everyone, he cannot be seen by anyone at any time); alternatively, imaiyOr implies nithyasUris; while they wait to worship him with the necessary paraphernalia as said in thiruviruththam 21 “*sUttu nanmAlaigaL thUyana Endhi*” (carrying the best garlands),  he went seeking butter “*Ittiya veNNey thoduvuNNap pOndhu*“.
+- *aththiRam niRka em mAmai koNdAn* – While he was having such greatness, he manifested his beauty etc and captured my complexion \[i.e. I became pale in his separation\]. Did he, who cannot sustain without uniting with me, not accept my complexion, due to not seeing his greatness?
+- *alli malarth thaN thuzhAyum thArAn* – After capturing my complexion, should he at least not give something which has had direct contact with him \[thuLasi garland\] and uplift me? He is not doing that either. At least if he did that, I can remain satisfied thinking “I offered my complexion to get his garland”.
+- *ArkkidugO inip pUsal solleer* – Instead of calling out at the gates of the one who tormented else. whose gates should we go to and call out? Please tell me!
+- *valli …* – sarvESvaran who is mercifully resting in thirukkudandhai which is surrounded by gardens filled with flower bearing creepers and fertile fields.
+- *mA malark kaN vaLarginRa mAl* – I am not seeing the apt lord’s blossomed lotus like flower, blossoming towards me. Implying, his eyes have not given their special glance towards her. Implying that emperumAn is present to hear our cries.
+</details>
 </details>
 </details>

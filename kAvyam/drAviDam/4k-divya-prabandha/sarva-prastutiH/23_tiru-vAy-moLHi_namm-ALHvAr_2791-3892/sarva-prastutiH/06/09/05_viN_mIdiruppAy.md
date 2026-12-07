@@ -1,7 +1,6 @@
 +++
 title = "०५ विण् मीदिरुप्पाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३५ - ०५</summary>
 
 विण्मीदिरुप्पाय्। मलैमेल् निऱ्पाय्। कडल्सेर्प्पाय्,  
@@ -14,7 +13,7 @@ title = "०५ विण् मीदिरुप्पाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आकाशस्योपर्य् उपविशन् पर्वतस्योपरि तिष्ठन् समुद्रे शयानः, भूम्यां संचरन्न् एतेषु [[सर्वत्रान्तहितो|सर्वत्रान्तर्हितो]] नित्यं वसन् ।  
 संख्याया उपरि वर्तमान-बाह्याण्डवन् ममात्मनि अन्तर् उपरि वर्तमानो [[रूपमप्रदर्श्यान्तहितोऽसि|रूपम् अप्रदर्श्यान्तर्हितो ऽसि]]  
@@ -35,7 +34,7 @@ Give me the knowledge of knowing you:
 परमपददल्लि नॆलसिरुववने, बॆट्टद मेलॆ निन्तिरुववने, पाल्गडलल्लि पवडिसिरुववने, भूमिय मेलॆ सञ्चरिसुववने, इवुगळल्लि ऎल्लॆल्लियू ऎल्ला वस्तुगळल्लियू कण्मरॆयागि इरुववने, ऎणिकॆगॆ मीरि हॊगळबहुदाद कडॆयल्लि \(हॊरगॆ\) ब्रह्माण्डदल्लिरुववने, नन्न आत्मनल्लि बहळवागि नडॆदाडि, निन्न निज स्वरूपवन्नु तोरिसदॆये मुगिसुवॆयो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सौख्यासीन ! परे पदे फणि-गिरौ तिष्ठन् ! शयानाम्बुधौ
 भू-पृष्ठे विचरन् ! अदृश्य-महिमाऽप्य् एतेषु नित्यं वसन् ! ।
@@ -114,13 +113,13 @@ Which You pervade; should you hide yourself after stimulating my mind?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 सर्वत्र सन्निहितो मम हृदये ऽपि स्पष्टं प्रकाशमानः, मम [[नेत्रयो.|नेत्रयोर्]] गोचरं न कुर्याच् चेद् अहम् आर्तो न भवामि किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 आकाशस्योपर्य्-उपविशन् - सदा दर्शन-करण-योग्य-पाकोत्पत्तिमतां दर्शनं ददन् वर्तते । अस्यात्र स्थितेः परमपदे स्थितिः खलु प्रथमं प्रकाशते । पर्वतस्योपरि [[तिष्ठज|तिष्ठन्]] - नित्यसूरीन् नित्यसंसारिणश् चैकस्मिन् घट्टे जलं पाययतः स्थलम् । अत्रत्या अपि स्व-स्थिति-वैलक्षण्यं यथा विद्युस् तथा रुचि-जनको भवति । “वेङ्कटे नृत्यन्-नटः” (पेरियति॰ मो॰ २.११.६) किल । समुद्रे शयानः - पाद-सञ्चारं प्राप्य गन्तुं समर्थानां ब्रह्मादीनाम् अर्थे श्री-क्षीर-समुद्र आगत्य शेते । आकाशस्योपर्य्-उपविशन्न् इति - उपवेशे वैलक्षण्यम् अवोचत्, पर्वतस्योपरि तिष्ठन्न् इति - स्थितेर् वैलक्षण्यम् उक्तम्, समुद्रे शयान इति - [[शयनसौन्दर्य|शयन-सौन्दर्यं]] श्री-क्षीर-समुद्रे पर्यवसितम् । [[भक्ष्यां|भूम्यां]]
 
@@ -131,7 +130,7 @@ Which You pervade; should you hide yourself after stimulating my mind?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सब पदार्थों में विद्यमान, मेरे हृदय में भी स्पष्ट रूप से प्रकाशमान सर्वेश्वर, मेरी आँखों से नहीं दीखेंगे तो मुझे दुख क्यों न होगा ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -191,5 +190,95 @@ Which You pervade; should you hide yourself after stimulating my mind?
 ता॥ परमपददल्लू, पर्वतदमेलू, समुद्रदल्लि, भूमिय मेलू (निन्न अवतारगळल्लि) वासमाडुत्त, ई लोकदल्लि सकल वस्तु गळल्ल अन्नरात्मनागि मरॆसिकॊण्डु इरुववनागि, असङ्ख्यातवाद बहिरण्यगळल्लि वासमाडुव नीनु नन्न अःकरणदल्लि ऒळगॆ सञ्चार माडुत्तिद्दु, निन्न रूपवन्नु ननगॆ तोरिसदॆ मरॆसुत्तीयो ? 
 104 
 षष्ठ शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “While you are present everywhere, and are shining in my heart brightly too, can I sustain myself if you are not visible to my eyes?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Should you, who are letting your devotees enjoy you in the [five forms starting with parathvam](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-parathvadhi.html), hide your form from my eyes while revealing the same in my heart?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being enjoyed by the eternal followers)  
+viN mIdhu – in paramapadham (which is the ultimate manifestation of his supremacy)  
+iruppAy – residing there (superior to everyone)
+
+(to present himself for the inferior ones)  
+malai mEl – in thirumalA (which is the ultimate manifestation of his simplicity)  
+niRpAy – standing there (in archA (deity) form)
+
+(to be the refuge for brahmA et al)  
+kadal – in thiruppARkadal (kshIrAbdhi – milky ocean)  
+sErppAy – reclining mercifully (assuming the anirudhdha form)
+
+(to attract the ignorant ones through his beauty, appearing in forms such as rAma, krishNa et al)  
+maN mIdhu – incarnating on earth  
+uzhalvAy – roaming around (along with the mortals there)  
+ivaRRuL – in this universe  
+engum – in all objects  
+maRaindhu – being invisible to the senses (being the antharAthmA (in-dwelling super-soul))  
+uRaivAy – residing  
+eN – count  
+mIdhu – beyond  
+iyanRa – to go  
+puRam – other  
+aNdaththAy – you who are present in oval shaped universes  
+enadhu – my  
+Avi uL – in the heart (which is the abode for prANa (vital air))  
+mIdhAdi – after being fully present  
+uru – form  
+kAttAdhE – not making visible for my eyes  
+oLippAyO – why are you hiding \[from me\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You (emperumAn) are residing in paramapadham; standing in thirumalA; reclining mercifully in thiruppARkadal; incarnating on earth and roaming around; residing in all objects in the universe being invisible to the senses; why are you, who are present in the other countless oval shaped universes, after being fully present in my heart, not making your form visible for my eyes and hiding from me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viN mIdhu iruppAy* – This is how he presents himself to those who see him constantly. For AzhwAr, emperumAn’s presence in paramapadham appears before his presence here \[in samsAram\].
+- *malai mEl niRpAy* – The abode where nithyasUris (eternal residents of paramapadham) and nithyasamsAris (bound souls) worship him together without any distinction. Being the one who initiates taste (towards himself) to make the residents of this world realise his greatness. He is said as in periya thirumozhi 2.1.9 “*vEngadaththAdu kUththan*” (one who dances in thiruvEngadam hill).
+- *kadal sErppAy* – Reached thiruppArkadal and reclined there for the benefit of brahmA, rudhra et al who are able to access this abode. By saying *viN mIdhu iruppAy*, AzhwAr highlighted his majestic sitting posture; and by *malai mEl niRpAy*, the distinguished standing posture is highlighted by him.
+- *kadal sErppAy* – the reclining beauty rests in the milky ocean.
+- *maN mIdhu uzhalvAy* – Oh one who descends and roams around in front of the samsAris (worldly people) who cannot reach such abodes!
+- *uzhalvAy* – This samsAram has those favourable ones and unfavourable ones who bind him as said in periya thiruvandhAdhi 18 “*thAmbAl AppuNdAlum aththazhumbu thAn iLagap pAmbAl AppuNdARRalum*” (He toiled by the binding of kALiya snake to make the binding by yaSOdhA look insignificant).
+- *ivaRRuL engum maRaindhu uRaivAy* – For those who show their anger when seeing him with their eyes, Oh one who resides within them without their being able to see you! Like a mother who would engage someone dear to her son who is interested only in worldly matters and says “I won’t be with you”, to care for him. That is – even when SiSupAla et al show their envy towards him, he resides inside them as their antharyAmi and protects them.
+- *eN mIdhu iyanRa puRa aNdaththAy* – Oh one who resides in the other countless such oval shaped universes! It is said in SrIvishNu purANam 2.7.97 “*kOti kOti Sathanicha*” (there are hundreds and hundreds  of crores of such universes).
+- *enadhu Avi uL mIdhAdi* – Saying “Roaming around in my heart without any shortcoming”; alternatively saying “roaming inside and outside my heart”.
+- *uruk kAttAdhE oLippAyO* – When not seeing your form, I cannot forget you and sustain myself too. Only for those who sustain themselves with the knowledge about his qualities, sustenance without seeing his form is possible!
+</details>
 </details>
 </details>

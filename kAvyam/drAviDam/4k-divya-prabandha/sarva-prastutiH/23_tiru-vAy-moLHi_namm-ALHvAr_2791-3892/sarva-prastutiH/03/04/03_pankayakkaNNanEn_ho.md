@@ -1,7 +1,6 @@
 +++
 title = "०३ पङ्कयक्कण्णनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४८ - ०३</summary>
 
 पङ्गैयक् कण्णऩ् ऎऩ्को।  
@@ -39,7 +38,7 @@ You are a precious diamond:
 जातिमाणिक्यवाद भगवन्तनन्नु कॆन्दावरॆय कण्णुळ्ळवनु ऎन्नलो, हवळदन्तॆ कॆम्पनॆय बायुळ्ळवनु \(तुटियुळ्ळवनु\) ऎन्नलो, सुन्दरवाद प्रकाशिसुव तिरुवडिगळुळ्ळवनु ऎन्नलो, काडिगॆयन्तॆ बण्णवुळ्ळवनु ऎन्नलो, कॆम्पगॆ सुन्दरवाद हॊळपुळ्ळ किरीटवन्नुळ्ळवनु ऎन्नलो, श्रीदेवियन्नू श्रीवत्सवॆम्ब मच्चॆयन्नू उळ्ळ ऎदॆयुळ्ळवनु ऎन्नलो, शङ्खचक्रगळन्नुळ्ळवनु ऎन्नलो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पद्माक्षेति वदानि विद्रुम-लता-रक्ताधरेत्य् उज्ज्वल-
 कान्त्या सुन्दर-पाद इत्य् अथ वदान्य् अक्ताञ्जन-श्रीर् इति ।
@@ -49,8 +48,10 @@ You are a precious diamond:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारत्नावली ।  
-किं बाऽयं वरपुण्डरीकनयनः ? किं वा प्रवालाधरः ? किं वा रम्यलसत्पदाम्बुजयुगः ? किं नीलवर्णोऽच्युतः । किं वाऽत्युज्ज्वलदिव्यमौलिरुरसि श्रीवत्सचिह्नाङ्कितः ? किं माणिक्यमिदं वदामि विमलं श्रीशङ्खचक्रोज्ज्वलम् ॥
+किं वाऽयं [[वरपु रीकनयनः?|वर-पुण्डरीक-नयनः ?]] किं वा प्रवाळाधरः ?  
+किं वा [[रम्यलसत्रदाम्रुजयुग|रम्य-लसत्-पदाम्बुज-युगः]] ? किं [[नीलवर्णॆ ७च्युतः|नील-वर्णो ऽच्युतः]] ? ।  
+किं [[वा ७त्युज्वलदिव्य मौळिरुरसि|वाऽत्युज्ज्वल-दिव्य-मौलिर् उरसि]] [[श्रीवत्स चिक्कातः|श्री-वत्स-चिह्नाङ्कितः]] ? ।  
+किं माणिक्यम् इदं वदामि विमलं [[श्रीकल्पचलम्|श्री-शङ्ख-चक्रोज्ज्वलम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -195,9 +196,11 @@ Or one that wields the conch and the discus?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र शादिमाणिक आकरवाद माणिक्यदन्तॆ प्रकाशमान वाद विग्रहवुळ्ळवनन्नु, सण्ण क्कण्णनॆ - पद्माक्षनॆन्दु हेळु वॆनो? पवळच्चॆ व्वायनॆ-हवळदन्तॆ कॆम्पागिरुव बायियुळ्ळव नॆन्दु हेळुवॆनो? अकदिर् अडियनॆन्नो-रम्यवाद कायुळ्ळ पादगळुळ्ळवनॆन्दु हेळुवनो ? अनवण्णनॆन्नो - अनदन्तॆ (काडिगॆयन्तॆ) बण्णवुळ्ळवनॆन्दु हेळुवॆनो ? शॆम् कदिर् मुडिय नॆन्नो- कॆम्पाद प्रभॆयुळ्ळ किरीटवन्नु धरिसिरुववनॆन्दु हेळुवॆनो? तिरु-श्रीवत्सवॆम्ब लक्ष्मीस्थानवाद, मु-चिक्कवुळ्ळ, मार्बनॆन्नो वक्षस्थलवुळ्ळवनॆन्दु हेळुवनो ? शब्द शरत्तनॆन्स् - शङ्खचक्र धारियॆन्दु हेळुवनो?
+**[[प्र|प्र॥]]** शादिमाणिक - आकरवाद माणिक्यदन्तॆ प्रकाशमानवाद विग्रहवुळ्ळवनन्नु, सण्ण क्कण्णनॆ - पद्माक्षनॆन्दु हेळुवॆनो? पवळच्चॆ व्वायनॆ - हवळदन्तॆ कॆम्पागिरुव बायियुळ्ळवनॆन्दु हेळुवॆनो? अकदिर् अडियनॆन्नो - रम्यवाद [[कायुळ्ळ|कान्तियुळ्ळ]] पादगळुळ्ळवनॆन्दु हेळुवनो ? [[अनवण्णनॆन्नो|अञ्जन-वण्णनॆन्नो]] - [[अनदन्तॆ|अञ्जनदन्तॆ]] (काडिगॆयन्तॆ) बण्णवुळ्ळवनॆन्दु हेळुवॆनो ? शॆम् कदिर् मुडियनॆन्नो - कॆम्पाद प्रभॆयुळ्ळ किरीटवन्नु धरिसिरुववनॆन्दु हेळुवॆनो? तिरु - श्रीवत्सवॆम्ब लक्ष्मी-स्थानवाद, मु - [[चिक्कवुळ्ळ|चिह्नवुळ्ळ]], मार्बनॆन्नो - वक्षः-स्थलवुळ्ळवनॆन्दु हेळुवनो ? शब्द शरत्तनॆन्स् - शङ्ख-चक्र-धारियॆन्दु हेळुवनो?
 
-ता॥ (जगच्छरीरकनाद इवन असाधारण दिव्य विग्रहद वर्णन वं माडुत्तारॆ. माणिक्यवर्णनाद परमात्मनन्नु नानु पद्माक्ष नॆन्नलो, प्रवाळवक्रनॆन्नलो, निलसत्पादयुत्मनॆन्नलो, अन वर्णनॆन्नलो, विलसरीटधारियॆन्नलो, श्रीवत्स वक्षस्थलनॆन्नलो, शङ्खचक्रधारियन्न लो ? (एनॆन्दु वर्णिसलि ?)
+[[P269]]
+
+**ता॥** (जगच्-छरीरकनाद इवन असाधारण-दिव्य-विग्रहद वर्णनवं माडुत्तारॆ.) माणिक्य-वर्णनाद परमात्मनन्नु नानु पद्माक्षनॆन्नलो, [[प्रवाळवक्रनॆन्नलो|प्रवाळाधरनॆन्नलो]], [[निलसत्पादयुत्मनॆन्नलो|विलसत्-पाद-युग्मनॆन्नलो]], [[अन वर्णनॆन्नलो|अञ्जन-वर्णनॆन्नलो]], [[विलसरीटधारियॆन्नलो|विलसत्-किरीट-धारियॆन्नलो]], श्रीवत्स-वक्षः-स्थलनॆन्नलो, [[शङ्खचक्रधारियन्न लो|शङ्ख-चक्र-धारियॆन्नलो]] ? (एनॆन्दु वर्णिसलि ?)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -205,5 +208,83 @@ Or one that wields the conch and the discus?
 \(i\) In the two preceding stanzas, the Āḻvār described the Lord’s universal aspect and now he describes Him, in His own exclusive form. As a matter of fact, the Āḻvār could discern the Lord in both the Universal and Individual forms with the same ease.
 
 \(ii\) It is indeed interesting to study the sequence set out in the above stanza. The Āḻvār begins with the Lord’s lotus-eyes which shed grace on him and befriended him; next in order is the bewitching smile of the Lord which is an even greater attraction than the Lord’s entrancing looks and hence the mention of the coral lips. And now, the Subjects, attracted by the Lord’s lovely looks and captivating smile, seek refuge at His comely feet; the votaries then enjoy the charming complexion of the Lord. The Lord’s crown, indicative of His overlordship, does not, however, scare them off when they behold the Divine Mother, the grand Intercessor on the Lord’s chest. But then, this exquisite conjunction of the Divine couple induces a sense of fear, a growing apprehension in the minds of the devout regarding the safe continuance of this glorious combination but the weapons held by the Lord in His hands, the conch and the discus, dispel this fear and put them at ease.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – To equate bhagavAn‘s wealth of material realm with his spiritual divine form that is decorated with divine ornaments etc, AzhwAr speaks about the beauty of emperumAn‘s divine form amidst speaking about the material realm. It is the same purpose when he speaks about his distinguished/special nature in other pAsurams also. kadhir means oLi (radiance).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr meditates upon emperumAn‘s distinguished form amidst these prakArams (material forms) and the similarity in them.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. Since there is no difference between bhagavAn having the whole creation as his body and having distinguished divine form, AzhwAr enjoys him being the cause of the universe and his divine form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sAdhi – produced from a mine  
+mANikkaththai – having a precious-gem like (very radiant) form  
+pangayam – like a lotus  
+kaNNan – having eye  
+pavaLam – like a coral  
+sem – reddish  
+vAyan – one who is having lips/mouth  
+am – beautiful  
+kadhir – radiant  
+adiyan – having divine feet  
+anjana(m) – like black pigment  
+vaNNan – one who is having complexion  
+sem – reddish  
+kadhir – having rays  
+mudiyan – one who is having divine crown  
+thiru – in the abode of lakshmI  
+maRu – scar (caused by SrIvathsa mole)  
+mArban – one who is having divine chest  
+sangu chakkaraththan – having completeness in weapons (to protect the private quarters of his divine consort)  
+enkO – should I call him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Should I call emperumAn as one who is having a precious-gem (that was  produced from a mine) like (very radiant) form? Should I call him as the one who is having a lotus like eye? Should I call him as the one who is having coral like reddish lips/mouth? Should I call him as the one who is having beautiful radiant divine feet? Should I call him as the one who is having black pigment like complexion? Should I call him as the one who is having  divine crown that is having reddish rays? Should I call him as the one who is having the divine chest which is the abode of SrI mahAlakshmi, that is having a scar (caused by SrIvathsa mole)? Should I call him as the one who is having completeness in weapons (to protect the private quarters of his divine consort)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pangayak kaNNan enkO* – He engages with the chEthanas (sentient beings) through his eyes. AzhwAr is identifying the beauty of the eyes which made first contact with him.
+- *pavaLach chevvAyan enkO* – Even if someone escapes such glance, they will be captured by his smile – that is explained here.
+- *am kadhir adiyan enkO* – Those who are captivated by his glance and smile, will fall at his divine feet – that is explained here. Should I call him as the one who is having beautifully shining divine feet?
+- *anjana vaNNan enkO* – Those who fall at those divine feet get to enjoy the beautiful form – that is explained here.
+- *sem kadhir mudiyan enkO* – Isn’t it the divine crown that highlights his supremacy and thus the experience with such supreme person is apt \[for the jIvAthmA\]?
+- *thiru maRu mArban enkO* – When one observes the divine crown, one may shy away from bhagavAn thinking about his supremely independent nature. Isn’t it the relationship with SrI mahAlakshmi that eliminates that fear \[from the jIvAthmA and lets him approach with confidence that thAyAr would facilitate his union with bhagavAn\]? Should I call him as the one with SrI mahAlakshmi and the mole in his chest?
+- *sangu chakkaraththan enkO* – For those who fear unnecessarily for the safety of the divine couple, aren’t the divine weapons \[conch and disc\] the ones which instill confidence in them and remove their fear, by protecting the divine couple? Even they \[periyAzhwAr in thiruppallANdu 2\] said “*vadivAy nin vala mArbinil vAzhginRa mangaiyum pallANdu*” (Let thAyAr who resides in the right side of your chest live forever) and immediately followed it up with “*sudarAzhiyum pallANdu*” (Let the radiant disc live forever).
+- *sAdhi mANikkaththaiyE* – Instead of a counterfeit gem, it is real gem which was fetched from a mine. Like that real gem, emperumAn too has no defects and has natural beauty.
+</details>
 </details>
 </details>

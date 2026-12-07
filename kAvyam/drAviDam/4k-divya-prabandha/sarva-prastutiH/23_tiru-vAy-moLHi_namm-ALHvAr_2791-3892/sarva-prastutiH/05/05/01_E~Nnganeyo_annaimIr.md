@@ -1,7 +1,6 @@
 +++
 title = "०१ ऎङ्ङ्गनेयो अन्नैमीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७७ - ०१</summary>
 
 ऎङ्ङऩेयो अऩ्ऩै मीर्गाळ्।  
@@ -18,7 +17,7 @@ title = "०१ ऎङ्ङ्गनेयो अन्नैमीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कथं वा भो ! मातरो मह्यं [[क्र ुध्यथ|क्रुध्यथ]] यूयम्, अस्मत्-सुन्दर-श्री-कुरङ्गपुर-पूर्णस्य मया दर्शनानन्तरम् । शङ्खेन नेमिना च तामरस-नयनाभ्यां च, रक्त-फलाधरेणैकेन च परिवर्तते मन्-मनः ॥ १ ॥
 </details>
@@ -36,7 +35,7 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 तायन्दिरे, नन्नन्नु कुरितु नीवु कोपिसिकॊळ्ळुवुदु एतक्कागि? \(याव कारणक्कागि?\) शङ्खदिन्दलू चक्रदिन्दलू कॆन्दावरॆयन्तॆ आकर्षकसुन्दरवाद कण्णुगळिन्दलू, कॆम्पनॆय हण्णिनन्तिरुव ऒन्दु बायियिन्दलू कूडिद तिरुक्कुरुङ्गुडि क्षेत्रदल्लि नॆलसिरुव नन्न सुन्दरस्वामियन्नु नानु कण्ड बळिक नन्न मनस्सॆल्ला अवन हिन्दॆये होगुत्तिदॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यूयं कुप्यथ मातरः ! किम् इति माम् अस्मत्-प्रभौ सुन्दर-
 श्रीके [[श्रोत|??]]-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -107,13 +106,13 @@ With me how can you, elders, find fault?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 श्री-हस्तयोः सूरिभ्यां युक्तस्य पूर्णस्य श्रीमति मुखे सौन्दर्ये, मद्-अन्तःकरणम् अतीव प्रवणं भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 मातरः-  
 कथं वा भोरित्यादि - हिताभिधाने[^5_1_1] प्रारब्धे स्व-स्व-विस्मृतिर् एव किं कर्तव्या ? एकस्य परिहारो विचारितश् चेत् तन्-निदानं ज्ञात्वा परिहारो न कर्तव्यः किम् ? मम प्रावण्यं परिहर्तुं पश्यत चेत्, ममैतत्-प्रावण्यं वर्धितवतः पूर्णस्य सौन्दर्य ज्ञात्वा ऽनुभवन्त्यो यूयं तस्मै खलु क्रुध्यत । मम स्थितेर् युष्माकं हित-वचनस्य किम् आनुरूप्यम् ? पूर्णस्य सौन्दर्य दृष्ट्वा ऽनुभूतवत्यो यूयम्, तत्र बन्धनं प्राप्तां मां व्यावर्तयितुं विचारयथेतीदं कथं भोः ! | - एतत्-कुलधर्मे मम [[किचित्स्खलनेन|किञ्चित्-स्खलनेन]] स्थितिरस्ति किम् ? 'महापुरुषस्य नामाभ्यस्यतो महतः' (पेरि॰ ति॰ मो॰ ७.४.४) इति, 'ये केचन त एवे' (स॰ ३.७.१) ति युष्माभिर् उच्यमानां वार्तां श्रुत्वा वृद्धि प्राप्ता खल्व् अहम् । स्वेन स्वेन क्रियमाणम् उदर-जातेन कृतं चेद् अपराधो भवेद् एव किम् ? पुत्रा वा स्युः, शिष्या वा स्युः, भगवद्-विषये पदम् एकम् आगताश् चेच् छ्लाघनीया भवन्ति किल । कूरेशस्य पिता एकदा तज्-जनन्यां चरणौ प्राप्तायाम्[^5_1_5], 'पुनर् एकं विवाहं कुर्याम्' इति विचार्य, "अयं च क्रमेण [[कुरेशस्य|कूरेशस्य]] विरोधे पर्यवस्येत्; अथ, 'अनाश्रमी न सन्तिष्ठे'दिति शास्त्रं वदति; इदं शास्त्रम् अनुतिष्ठामि वा? भागवत-परिचर्यां कुर्यां" वा इति विमर्श कृत्वा, 'तस्मात् सामान्य-धर्माद् एतद्-विशेष-धर्मः प्रबलः' इति जहौ । मह्यं क्रुध्यथ यूयम् — मां युष्मद्-वचन-श्रवण-[[जानही|...]] कृतवते पूर्णस्य सौन्दर्याय क्रुध्यथ । मह्यम् - पूर्ण-सौन्दर्य-निबद्धां माम् । तद्-एक-यात्रा यूयं कथं वा निवर्तयथ ? अस्मद् इत्यादि - युष्मान् अस्मांश् च न जानीथ चेत् तं विषयम् अप्य् अजानन्त्यस् तिष्ठत किम् ? । अस्मत् - अस्य कुलस्य पूर्ण-भोजनम् इव पूर्ण-सौन्दर्यम् । सर्वेश्वरम् उद्दिश्याऽनन्त-व्रतम् अनुष्ठाय प्रसूता इव न भवति, पूर्णम् आश्रित्या ऽमुं प्रासूत । '[[उडेयनंगेया|उडैयानङ्गै]][^5_1_1_2] पूर्णम् आश्रित्याऽमुं सूरिम् उदरे दधाविति प्रसिद्धं किल । 'दीर्घ-कालं कृष्णस्य दीर्घ-कुसुम-चरणौ स्तुत्वा' खलु प्रासूत । सुन्दरेत्य् एतत् -- नगरस्यापेक्षिता यावन्तो ऽलङ्कारास् तद्-विशिष्टेति, श्री-कुरङ्गपुर-विशेषणम्; यद्वा, पूर्णस्य साक्षात् सौन्दर्यम् अभिदधाति । पूर्णस्य विषये ऽवरुद्धां मां कथं निवर्तयितुं विचारयथ । पूर्णस्य मया - अवरोद्धं स यथा सौन्दर्य-शीलादिभिर् अन्यूनस् तथा ऽवरोधाय चापल्यादिभिर् इयम् अन्यूनेति भावः । दर्शनानन्तरम् - यूयम् अप्य् एतं विषयं दृष्ट्वा खलु हितं वदथ । दर्शनानन्तरम् - गते जले सेतु-बन्धनं किल यूयं कुरुथ । दर्शनात् प्राङ् न न्यवर्तयत, इतः परं निवृत्तिः सम्भवेत् किम् ? [[निवर्तनाशक्य-ताये|निवर्तना-शक्य-तायै]] किम् आगतम् इदानीम् इत्यतः; हस्तोपर्य् एक-मुखेन स्वावरोध-प्रकारम् आह । शङ्खेनेत्य् आदि - युष्माकं हिताभिधानं मनस्विनां[^5_1_2_2] किल । शङ्खेन - 'रक्त-कमले सद्यो-विकसित-कुसुमे [[मधु-पिबन्|मधु पिबन्]] हंसः (नाच्या॰ ति॰ ७.७, [[P266]]) इव' इत्य् उक्त-प्रकारेण, श्यामलस्य श्री-विग्रहस्य परभाग-भूतेन सित-वर्णेन श्री-पाञ्चजन्येन अस्य हस्तस्यायम् आभरणं भवति चेत्; अन्यान् अपेक्षं स्वयम् एवाभरणीभूय वर्तमानेन नेमिना च । तामरस-नयनाभ्यां च - नेत्र-दर्शने हस्त-त्यागो जातः । विकासादिभिः तामरस-सदृशाभ्यां श्री-नयनाभ्याम् । रक्त-फलाधरेण - दर्शन-समये अहं तव स्वं किल - 'तवास्मी'ति कृतेन स्मितेन । एकेन - संसार-यात्रां मुक्त इव, एतत्-पार्श्वस्थितान् तत्-पार्श्वस्थांश् च अविशेषेण सर्वांश् च यथा विस्मरेत् तथा कर्तुं समर्थेन श्रीमद्-अधरेण । यद्वा, जातिः, प्रति-व्यक्ति यथा परिसमाप्य वर्तते, तथा । मनः प्रति-सौन्दर्य परिवर्तते । सर्वेश्वरेण साम्यम् अलभत किम् इति न ज्ञायते । स व्याप्ति-समये आकाश-व्याप्ति-वैलक्षण्यतया प्रति-पदार्थं परिसमाप्य वर्तते, तथेदम् अपि प्रति-सौन्दर्यं परिसमाप्य वर्तते । परिवर्तते - एतत्-काल-पर्यन्तं तल-दर्शी नाऽभवत् । वयम् अपि सर्वाः पूर्णस्य सौन्दर्यम् अनुभूय तिष्ठामः अस्माकं वचो नानुरोद्धव्यं, युष्मद्-वचो ऽननुरोधे ऽपि पूर्णस्य मुखं [[नानुरोद्ध  ु ं|नानुरोद्धुम्]] शक्यत इत्य् आह । अस्माकम् एवं कुतो न भवति ? इति चेत् - मन्-मनः - युष्माकम् इव न भवति, तेन स्वयम् एव प्रदर्शितस्य लाभात् सम्पूर्णम् अनुभूतवन् मन्-मनः । कथं वेत्य् आदि - हेतवे पूर्णस्य सौन्दर्याय क्रोधम् अकृत्वा, मयि क्रोधः कथं क्रियते ? प्रावण्यैक-स्वभावतया वर्धयित्वा, इदानीं कथं वा क्रोधः क्रियते ? । प्राग् युष्माभिः शिक्षिते, फलोन्मुखे सति कोप एव कर्तव्यः किम् ? । सुन्दर - युष्मद्-हित-वचनेन निवृत्तेः प्रतिबन्धकेन सौन्दर्येण युक्तस्य । श्री-कुरङ्गपुर-पूर्णस्य परत्वस्य प्राधान्ये किम् अहम् अवरुद्धा, यतो निवृत्ति-संभावना ? | पूर्णस्य -- गुण-पूर्त्या किं निवृत्तिः स्यात् । मया दर्शनानन्तरम् - अत्र विषये चापल्याभावेन निवर्ते किम् ? शङ्खेन - श्री-पाञ्चजन्येन विशिष्यैका प्राप्तिर् अस्त्य् अस्याः, वाग्-अमृत-रसाभिज्ञत्वात्; एकस्मिन् पात्रे[^5_2_1] [[भुंजानयोरिव|भुञ्जानयोरिव]] ॥ १ ॥
@@ -129,7 +128,7 @@ With me how can you, elders, find fault?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीकरकमलों में शंख चक्र धारण करने वाले पूर्णपुरुष भगवान् नम्बिनारायण के श्रीमुखारविन्द के सौन्दर्य में मेरा मन, अत्यन्त अनुरक्त हो रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +191,181 @@ With me how can you, elders, find fault?
 548
 
 ता॥ ऎलै जननियरे ! नीवु नन्नन्नु कुरितु कोपमाडोणवु उचितवल्ल ! नीवे परिशीलिसिनोडिरि. नम्म तिरुक्कु ब्बुडि नम्बियॆम्ब सुन्दरमूर्तियन्नु नानु कण्डमेलॆ, अवन शङ्ख चक्र गळॊडनॆयू, पद्मसदृशवाद नेत्रगळॊडनॆयू, बिम्बफलसदृशवाद अधरदॊडनॆयू नन्न मनस्सु यावागलू सञ्चरिसुत्तिदॆ. (अवुगळन्नु बिट्टु इरलारदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki says “On meditating upon the beauty of your divine face which is together with the AzhwArs (nithyasUris in the form of Sankam, chakram etc), my internal sense (heart/mind) becomes very attached towards it”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annimIrgAL – Oh mothers!  
+nIr – You all  
+O – instead of showing your love  
+ennai – me (who became attached to apt matter)  
+O – when you are supposed to be joyful  
+munivadhu – showing anger  
+enganE – why?  
+nangaL – a distinguished person, matching the greatness of our clan  
+kOlam – attractive  
+thirukkuRungudi – of thirukkuRungudi  
+nambiyai – nambi who is complete with all auspicious qualities  
+nAn – I  
+kaNda pin – after enjoying
+
+(the distinguished symbols which highlight his being the goal)  
+sanginOdum – with SrI pAnchajanyam (conch)  
+nEmiyOdum – with the divine chakra (disc)  
+thAmarai – lotus like attractive  
+kaNgaLOdum – with divine eyes  
+sem – reddish  
+kani – fruit like  
+onRu – unique  
+vAyinOdum – divine lips  
+en – my  
+nenjam – heart  
+selginRadhu – becoming attached
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! Why are you all showing anger towards me instead of showing your love when you are supposed to be joyful? After having enjoyed the attractive nambi of thirukkuRungudi, who is a distinguished person matching the greatness of our clan and who is complete with all auspicious qualities, along with SrI pAnchajanyam, the divine chakram, lotus like attractive divine eyes and reddish fruit like unique divine lips, my heart has become attached \[to him\]. kOlam (attractive) is also explained as an adjective for thirukkuRungudi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enganEyO* … – When some one starts advising others they will forget their own situation. Should one not understand the nature of something which they are trying to eliminate? If you are trying to eliminate my attachment, should you not be angry at the beauty of nambi which caused such attachment in me? What is the match between my current condition and your good advice? Why are you all who have enjoyed the physical beauty of nambi, trying to withdraw me who is engrossed in it?
+- *annaimIrgAL* – Have I ever caused disgrace to our family heritage? Did I not grow up hearing your good words as said in periya thirumozhi 7.4.4 “*pErALan pErOdhum periyOr*” (the noble devotees who recite the names of the great lord) and in thiruvAimozhi 3.7.1 “*yavarElum avar*” (anyone who is a devotee)? The same activity which was done by you, if performed by your children, does it become a mistake? Whether it is children or disciples, if they pursue a few steps in bhagavath vishayam, should they not be celebrated? When the wife of kUraththAzhwAr \[the father of kUraththAzhwAn/kUrESa\] shed her body and left for the divine abode, some one asked him “Shall we arrange to have you married again?”, he replied “that will end up being a hurdle for AzhwAn; now, SAsthram says ‘*anASrami na thishtEth’* (one should not be devoid of a proper ASramam \[brahmcharyra (celibate bachelorhood), gruhastha (married life), vAnaprastha (retired life in seclusion) and sanyAsa (mendicant life) are the four ASramams. One should be situated in a proper ASrama. Once having entered gruhastha life, being without wife is considered as inappropriate\]); analysing the situation ‘shall I follow SAsthram or shall I engage in caring for a bhAgavatha \[AzhwAn here\]’, he decided, instead of focussing on sAmAnya dharmam (normal rules of SAsthram), this viSEsha dharmam (special situation) is stronger \[and hence, is given more importance\]” and avoids second marriage.
+- *ennai munivadhu nIr* – Should you not show your anger on nambi, who made me not listen to your advice?
+- *ennai* – Why are all of you who are fully engaged in nambi emperumAn‘s beauty yourselves, showing your anger on me who is fully engrossed in the beauty of nambi?
+- *nangaL …* – If you don’t know your own nature, should you also not know about nambi too?
+- *nangaL* – nambi’s beauty is like a complete diet for this clan \[of this\]. Unlike those who engaged in countless austerities towards sarvESvaran, AzhwAr was begotten by surrendering unto nambi. It is well known that “udaiyanangaiyAr (mother of AzhwAr) surrendered to nambi \[prayed him\] and became divinely pregnant with AzhwAr in her womb”. AzhwAr too himself says in thiruviruththam 37 “*nedungAlamum kaNNan nIL malarp pAdham paravip peRRa*” (AzhwAr was begotten by praying to krishNa’s long lotus like divine feet). kOlam (attractive) is an adjective to explain how the thirukkuRungudi town is decorated well in all aspects; or it can be considered as an adjective for nambi’s beauty.
+- *nambiyai* – Why are you trying to withdraw me who is captivated by nambi who is complete with auspicious qualities?
+- *nambiyai nAn* – Just as there is no shortcoming in emperumAn in his beauty etc to captivate others, I have no shortcoming in desire to be captivated.
+- *kaNda pin –* You too are advising after seeing emperumAn.*  *
+- *kaNda pin* – You are doing “*gathE jalE sEthu bandhanam*” (building a bridge/dam after the floods have passed). You should have stopped me before I saw him, is it possible to do so now?
+
+When asked “What has happened that will not allow us to withdraw you from him?”, she explains how she is captivated by what is on emperumAn‘s hand and his face.
+
+- *sangu* … – Your advice will work only for those who have a heart.
+- *sanginOdum* – As said in nAchchiyAr thirumozhi 7.7 “*sengamala nANmalarmEl thEnugarum annam pOl*” (like a swan sucking the honey from red lotus flower), \[nambi\] has a white SrI pAnchajanyam (divine conch) which is contrasting the dark complexion of his divine form; if this is an ornament for this hand, the nEmi (divine chakra, the weapon) appears as the ornament for the other hand, without the need for any other decoration.
+- *thAmaraik kaNgaLOdum* – On seeing the eyes, she lost focus from the hands. The eyes which resembled lotus flower due to their expanded state etc.
+- *sem kani vAy* – With the smile which says “*thavAsmi*” (I am yours) and makes one think “he is ours”.
+- *onRinOdum* – \[Explaining collectively, how AzhwAr‘s heart is reaching out to all aspects of emperumAn\] With the divine lips which will make one forget everything as the mukthAthmA will forget the material experience. Alternative explanation – the heart reaches out to all beautiful aspects of nambi, as jAthi (species) pervades the whole vyakthi (entity). It appears that AzhwAr’s heart has become equivalent to sarvESvaran. When he pervades, he does so fully unlike the normally pervasive nature of AkASam (ether). Similarly, AzhwAr’s heart too has reached all different beautiful aspects of nambi.
+- *selginRadhu* – It is still going and has not reached the end. When they (the mothers) say “We have also enjoyed nambi’s beauty fully; you cannot refuse our advice”, she replies “I can refuse your advice, but I cannot refuse nambi’s divine face”.
+
+They ask “Why are we not having such feelings?”, she says,
+
+- *en nenjamE* – Unlike you all, my heart has enjoyed him, as he himself revealed about his nature to my heart.
+
+\[It appears that a SrIvaishNava may have entered the assembly, and hence nampiLLai is explaining the pAsuram again\]
+
+- *enganEyO* … – Why are they showing their anger towards me instead of showing it towards nambi, whose beauty is the cause for my attachment towards him? How come they raised me so that I have natural attachment towards nambi, but now showing anger towards me \[for having such attafhment\]? While you yourself have taught these previously, when I set out to enjoy him, why are you condemning me?
+- *kOlam* – He is having such beauty that it will stop me from withdrawing from him.
+- *thirukkuRungudi nambiyai* – Did I get captivated in the supremacy, to be withdrawn? \[No, I am captivated in his saulabhyam (simplicity)\].
+- *nambiyai* – Can I withdraw citing lack of qualities in him? \[No, he is nambi, filled with auspicious qualities\].
+- *nAn kaNda pin* – Can I withdraw citing lack of desire in me? \[No\].
+- *sanginOdum* – She has special association with SrI pAnchajanyam, the divine conch \[which is why she is highlighting it first\], since both \[the conch and parAnguSa nAyaki\] understand the taste of his lips; like those who consume from the same container.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. parAnguSa nAyaki says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+
+*enganEyO annaimIrgAL! ennai munivadhu nIr*  
+*nangaL kOlath thirukkuRungudi nambiyai nAn kaNda pin*  
+*sanginOdum nEmiyOdum thAmaraik kaNgaLOdum*  
+*senganivAy onRinOdum selginRadhen nenjamE*
+
+Oh mothers! Why are you all showing anger towards me instead of showing your love when you are supposed to be joyful? After having enjoyed the attractive nambi of thirukkuRungudi, who is a distinguished person matching the greatness of our clan and who is complete with all auspicious qualities, along with SrI pAnchajanyam, the divine chakram, lotus like attractive divine eyes and reddish fruit like unique divine lips, my heart has become attached \[to him\]. kOlam (attractive) is also explained as an adjective for thirukkuRungudi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+प्रथम पासुरम् में, पराङ्कुश नायिका (प्रेमिका/नायिका भाव में निमग्न श्री नम्माऴ्वार्/पराङ्कुश) कहती है —’मेरा यह व्याकुल हृदय साक्षात उन आऴ्वारों (शंख, चक्र आदि के रूप में अवतरित हुए नित्यसूरियों) के प्रति पूर्णतः अनुरक्त हो चुका है, जो हमारे दिव्य प्रभु ‘नम्बि’ के विशिष्ट, अलौकिक प्रतीक हैं और जो उनकी अनुपम एवं सर्वोपरि शारीरिक छवि की परम शोभा हैं।’
+
+**प्रथम पासुरम –**
+
+*ऎङ्गनेयो अन्नैमीर्गाळ्! ऎन्नै मुनिवदु नीर्  
+नङ्गळ् कोलत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+सङ्गिनोडुम् नेमियोडुम् तामरैक् कण्गळोडुम्  
+सॆङ्गनिवाय् ऒन्ऱिनोडुम् सॆल्गिन्ऱदॆन् नॆञ्जमे*
+
+हे मेरी स्नेहमयी माताओं! इस मंगलमय समय पर जब आप सभी को हर्षित और प्रफुल्लित होना चाहिए, तब आप उत्सव मनाने के स्थान पर मुझ पर ऐसा कोप और क्रोध क्यों प्रदर्शित कर रही हैं?
+
+जब से मैंने हमारे पावन कुल की महिमा और गरिमा के सर्वथा अनुकूल, समस्त दिव्य कल्याणकारी गुणों से परिपूर्ण, परम दिव्य धाम ‘तिरुक्कुऱुङ्गुडि’ के उस अत्यंत मनमोहक *(कोलम्)* प्रभु ‘नम्बि’ के सौंदर्य् का रसपान किया है, तब से मेरा यह चंचल हृदय पूर्णतः उन्हीं के अनुराग में बंध गया है। मेरा यह मन अब पूरे रूप से उनके पावन ‘श्री पाञ्चजन्य’ शंख, उनके तेजस्वी दिव्य चक्र, उनके कमल-समान सम्मोहक एवं विशाल नयनों और पके हुए रक्त-वर्ण (लाल) फल के समान अद्वितीय एवं रसीले अधरों की अनुपम छवि में ही जाकर रम गया है। 
+
+अनुवादक टिप्पणी – *कोलम्* (मनमोहक), जिसे नम्बि भगवान के लिए विशेषण के रूप में समझाया है, यह विशेषण तिरुक्कुऱुङ्गुडि क्षेत्र के साथ भी व्याख्या में स्पष्ट किया जाता है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। नम्बियिऩ् तऩित्तुवम् वाय्न्द अडैयाळमाऩ तिरुवाऴि तिरुच्चङ्गत्ताऴ्वार्गळिलुम्, प्रदाऩमाऩ अवयव अऴगिलुम् ऎऩ् नॆञ्जु ईडुबडुगिऱदु ऎऩ्गिऱाळ्।
+
+*ऎङ्ङऩेयो अऩ्ऩैमीर्गाळ्! ऎऩ्ऩै मुऩिवदु नीर्*  
+*नङ्गळ् कोलत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*सङ्गिऩोडुम् नेमियोडुम् तामरैक् कण्गळोडुम्*  
+*सॆङ्गऩिवाय् ऒऩ्ऱिऩोडुम् सॆल्गिऩ्ऱदॆऩ् नॆञ्जमे*
+
+अऩ्ऩैमीर्गाळ्! ऎऩ्ऩैप् पॆऱ्ऱ नीङ्गळ् ऎऩक्कु विरुप्पमाऩदैच् चॆय्यामल्, ऎऩ्ऩै निऩैत्तु उगक्क वेण्डियिरुक्क इप्पडिक् कोबप्पडुवदु एऩ्? नम् कुडिक्कुत् तऩित्तुवम् वाय्न्दवराय्, अऴगिय तिरुमेऩियुडैयवराय्, तिरुक्कुऱुङ्गुडियिल् कल्याणगुण पूर्त्तियैयुडैय नम्बियै नाऩ् अऩुबवित्तबिऩ् अवरुडैय सङ्गिऩोडुम्, तिरुवाऴियोडुम्, तामरैबोले अऴगाय् इरुक्कुम् तिरुक्कण्गळोडुम् सिवन्द कऩिबोले तऩित्तुवमाय् इरुक्कुम् तिरुवदरत्तोडुम् ऎऩ् नॆञ्जु आसैयुडऩ् सॆल्गिऱदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 1:**  
+  
+परांकुश नायकि हेळुत्ताळॆ “ नन्न हृदयक्कॆ शंखु, चक्र मुंताद आळ्वाररुगळ जॊतगॆ लगत्तु एर्पट्टिदॆ. अवुगळॆल्ला नंबिय विशिष्ट संकेतगळु मत्तु अवर सौंदर्‍यक्कॆ मॆरगु तंदंतहवु.  
+  
+***ऎङ्गनेयो अन्नैमीर्गाळ् ऎन्नै मुनिवदु नीर्  
+नङ्गळ् कोलत्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+शङ्गिनोडुम् नेमियोडुम् तामरैक्कण्‍गळोडुम्  
+शॆङ्गनिवायॊन्‍ऱिनोडुम् शॆल्‍हिन्‍ऱदु ऎन्नॆञ्जमे॥  ***
+  
+ओ! तायंदिरे नन्न मेलॆ एतक्कागि कोपगॊंडिद्दीरि? इदर बदलागि नीवु प्रीतियन्नु तोरि आनंददिंद इरबेकु. तिरुक्कुरुंगुडिय आकर्षक नंबियन्नु आनंदिसिद मेलॆ , अवरु विशिष्टवाद नम्म संततिगॆ सरि हॊंदुववरु. अवरु ऎल्ला कल्याण गुणगळिंद परिपूर्णरादवरु. अवर श्री पांचजन्यम्, दिव्यचक्रम्, तावरॆय दळदंतह आकर्षक कण्णुगळु , कॆंपाद हण्णिनंतह दिव्य तुटिगळु , नन्न हृदयक्कॆ लगत्तु एर्पट्टिदॆ. (कोलम् – आकर्षक ऎंब गुणवाचकवन्नु तिरुक्कुरुंगुडिगॆ इल्लि बळसिद्दारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “नंबि विशेष अलंकरण चिह्नालैन शंख चक्र स्वरूपालुगा उन्न आळ्वार्ल कॊरकै, ना हृदयं आराटपडुतुंदि”. अनि परांगुश नायकि तॆलुपुतुंदि.
+
+ऎंगनेयो अन्नै मीर्गाल् !  ऎन्नै मुनिवदु नीर्  
+नंगळ्‌ कोल त्तिरुक्कुऱुंगुडि नम्बियै नान्‌ कण्ड पिन्  
+शंगिनोडुं नेमियोडुं तामरै क्कण्गळोडुं  
+शॆंगनि वाय्‌ ऒन्ऱिनोडुं शॆल्गिन्ऱदॆन् नॆंजमे
+
+ओ तल्लुलारा! मीरु संतोषमुगा उंडि, नापै प्रेम वॊलकबोयकुंडा कोपं चूपुतुन्नारु ऎंदुकु? गुण संपूर्णुडु, शंख चक्रमुलनु धरिंचि लेत कमलमु वंटि आकर्षणीयमैन नेत्रालतो, दॊंडपंडु वंटि अधर सौंदर्यमुतो तिरुक्कुरुंगुडिलो उन्न अति मनोहरुडैन नंबिनि आस्वादिंचिन तरुवात, ना हृदयं अतडिकि आकर्षितमैपोयिनदि. ‘कोलं’ (आकर्षणीयमैन) कूडा तिरुक्कुरुंगुडिकि ऒक विशेषणंगा इक्कड विवरिंचबडिंदि.
+</details>
 </details>
 </details>

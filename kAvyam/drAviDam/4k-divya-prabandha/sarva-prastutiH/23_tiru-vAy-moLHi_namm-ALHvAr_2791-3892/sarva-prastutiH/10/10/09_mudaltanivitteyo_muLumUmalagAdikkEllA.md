@@ -1,7 +1,6 @@
 +++
 title = "०९ मुदल्तनिवित्तेयो\\! मुळुमूमलगादिक्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८९० - ०९</summary>
 
 मुदल्तनिवित्तेयो\! मुळुमूमलगादिक्कॆल्लाम्  
@@ -34,7 +33,7 @@ among the deep, wide, high places—you are endless.
 अनुभविसुवॆनु?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्स्नैतत्-त्रि-जगत्-प्रभृत्य्-अखिल-वस्त्व्-एकाद्युपादानमा-
 द्य्-एकं त्वा ऽसदृशं कदा स-विधतस् त्वाम् एव भोक्ष्याम्य् अहम् ।
@@ -189,5 +188,177 @@ Of Your Form unique in Heaven, when do I Your feet attain?
 \(i\) Transforming Himself, as He does, into the worlds of forms and names, the Lord is the *Material* Cause of the Universe, just like clay for pot, cotton for cloth and so on. The Lord is also the *instrumental cause* like potter for the pots, weaver for the cloth etc. When the period of the great ‘Pralaya’ (deluge) draws to its close, the Lord, at His sweet volition and ‘Saṅkalpa’, the wishful thinking, “May I become manifold!”, separates into its constituent elements, the whole mass of the enjoying souls and their objects of enjoyment, remembering distinctly the constitution of the worlds prior to ‘praḷaya’. The Lord is, therefore, the *operative cause* as well, His jñāna (knowledge), Śakti (power) etc., being analogous to the potter’s wheel and staff, the weaver’s woof, bobbins, treadle etc. By His transformation into the world of men and matter is meant His immanence, as the Internal Controller of all, revealing the underlying unity of Brahman, qualified by the sentient beings and non-sentient things. He is thus the ‘Viśeṣya’, the substance present in all things, qualified by the ‘Viśeṣaṇa’ or attributes, namely, the sentient beings and non-sentient things. Whatever exists remains what it is, only because of His conjunction and so, ‘Cit’ (what perceives—the sentient being) and ‘Acit’ (what does not perceive—the non-sentient matter) constitute, as it were, the body of Brahman, who is the Super-Soul, pervading all over, things and beings, one and all.
 
 \(ii\) While one can conceive, with respect to the external world of men and matter, the universal aspect of God-head, the Lord’s Viśvarūpa or Universal Form, the phenomenon behind the phenomenal world (the one behind the many, the hidden power behind the visible world of objects), the Āḻvārs, on their part, cannot remain content with a mere notional realisation of the Lord, as the all-pervading Force. They all pine for the Lord’s special Form, extra-ordinary indeed, His effulgent Form in the high Heaven, like a mount of emerald with sinewy arms, shoulders four, silken robes, the dazzling crown proclaiming His overlordship, lotus eyes, coral lips and so on, in the sweet company of His Divine Consort (Mahālakṣmī), surrounded by millions of ‘Muktas’ (Releasted Souls) and ‘Nityas’ (Ever free), in constant attendance on the Divine Couple, c.f. IV-9-10.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, emperumAn asked “After having seen my state of having the whole universe as my form, what more would you like?” AzhwAr says “That is not enough for me; I would like to see your presence in thirunAdu (paramapadham) which is distinguished and fully complete”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. As said in SrIvishNu purANam 1.22.86 “*thAni sarvANi thathvapu:*” (everything is a SarIram (body) for that paramAthmA), subAla upanishath 7 “*yasyAthmA SarIram … yasya pruthivI SarIram*” (for whom, this AthmA is a body, this earth is a body) and SrIvishNu purANam 1.22.38 “… *thath sarvam vai harEsthanu:*” (Whatever is created, they are all body of hari), emperumAn says “I have showed you universal form so that you can see me everywhere”, AzhwAr says “That is common for the favourable and unfavourable ones; only if you don’t have another \[distinguished\] form, could I remain thinking ‘this is enough’? You should manifest your distinguished form in thirunAdu”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muzhu mU ulagu Adhikku ellAm – for all the three worlds etc  
+mudhal – being the primary efficient cause \[nimiththa kAraNa\]  
+thani viththEyO – (without expectation of any assistance) being the unique material cause \[upAdhAna kAraNa\]  
+angum ingum – (in the universe in the effectual form) who are outside the oval shaped universe and inside  
+muzhu muRRuRu – pervading all the entities completely  
+mudhal thani – being the unique cause  
+vAzh – the fertile field for prosperity (of attaining enjoyment and liberation)  
+pAzh Ay – being the controller of mUla prakruthi (primordial matter)  
+mudhal – (in controlling matter and all aspects of matter) being the primary  
+thani – incomparable (due to being different from achith (insentient objects))  
+sUzhndhu aganRu – pervading (through the dharma bhUtha gyAnam (knowledge which helps grasp external aspects))  
+Azhndhu uyarndha – being present in all ten directions  
+mudivileeyO – Oh you who are the controller (of the collection of AthmAs who are all eternal)!  
+mudhal – being primary in all aspects  
+thani – being incomparable  
+unnai – you  
+unnai – you (who are having distinguished nature, form and qualities which are different from all, instead of seeing in that universal form)  
+nAn – I (who am greatly craving due to not attaining and enjoying you)  
+enai nAL – when  
+vandhu kUduvan – will come there and unite with you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you who are the primary efficient cause for all the three worlds etc, who are the unique material cause, who are completely pervading all the entities which are outside the oval shaped universe and inside, who are the controller for mUla prakruthi which is the unique cause and the fertile field for prosperity, who are the primary, incomparable controller who is pervading and present in all ten directions! When will I come there and unite with you who are primary in all aspects and are incomparable?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudhal thani viththEyO muzhu mU ulagu Adhikku ellAm* – Oh you who do not need the help of those who are protected by you, when you set out to protect them! Oh you who are all the three types of causes (upAdhAna (material), nimiththa (efficient), sahakAri (instrumental)) for everything starting with the three worlds!
+- *mudhal* – nimiththa kAraNam.
+- *thani* – sahakAri kAraNam.
+- *viththu* – upAdhAna kAraNam.
+- *mudhal thani …* – When will I come and unite with you who are primary, incomparable and complete in qualities, wealth etc?
+- *enai nAL vandhu kUduvan* – Even for those who realised their true nature by the knowledge granted by him, they can speak like pirAtti \[in desiring to unite with him\].
+- *nAn* – I who have understood the nature of paramapadham; I who desired for your distinguished form.
+- *mudhal thani angum ingum muzhu muRRuRu vAzh pAzhAy* – In mahath etc which are primary, incomparable and present everywhere.
+- *muRRu* – everywhere.
+- uRu – pervading everywhere.
+- *vAzh pAzhAy* – the level playing field for chEthanas to attain bhOgam (worldly enjoyment) and mOksham (liberation).
+
+\[The introduction section is repeated here and the pAsuram is explained once more from the beginning for the sake of a SrIvaishNava who arrived late while nampiLLai was explaining the meaning of this pAsuram\]
+
+- *mudhal thani viththEyO* – *mudhal* – nimiththa kAraNam, *thani* – sahakAri kAraNam, *viththu* – upAdhAna kAraNam.
+- *muzhu mU ulagu Adhikku ellAm* – By “*mU ulagam*“, the three layered aNdam as in “*kruthakam, akruthakam, kruthakAkruthakam*” is explained; by muzhu, the countless oval shaped universes as said in SrIvishNu purANam 2.7.27 “*aNdAnAnAnthu sahasrANAm sahasrANyayuthAni cha – IdhruSAnAntha thathra kOti kOti SathAni cha*” (In that mUla prakruthi thousands of crores of oval shaped universes are present) are explained; by “*Adhi*“, the AvaraNams (covering layers) which are the causes for these aNdams are explained. Hence, oh you who are the cause for everything staring with the three worlds!
+
+Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla and the three middle layers – bhUr lOka, bhuva lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers of the universe – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthakAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift to higher layers at that time\].
+
+- *mudhal …* – Being the primary, incomparable, complete in qualities and wealth, you who are having the universe as your body.
+
+Thus, until now, bhagavAn having leelA vibhUthi (materialistic realm) is explained; subsequently – AzhwAr says that he desires to see the divine beauty of emperumAn’s divine form which is enjoyed by nithyasUris.
+
+- *unnai* – bhagavAn having nithya vibhUthi (spiritual realm) is explained. Will just saying “*unnai*” explain his having nithya vibhUthi? Yes, it will; when emperumAn and pirAtti are mentioned as in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilA niRpa – kaNda sadhir*” (While SrImahAlakshmi, the one who is having distinguished forearms with ornaments like bangles, and you stand alone – determined the best means), the whole of paramapadham is implied.
+- *unnai* – You who are as said in thiruvAimozhi 4.5.1 “*vIRRirundhu Ezhulagum thanik kOl sella*” (sarvESvaran, the lord of all, being distinct from every other entity, seated to conduct seven types of worlds with his matchless sceptre), having
+  - divine crown which can be confused as said in thiruvAimozhi 3.1.1 “*mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO*” (Did the radiance of your divine face rise upwards to become the radiance in your divine crown?)
+  - divine hair as said in thiruvAimozhi 7.7.9 “*mAyan kuzhal*” (divine hair of krishNa who is having an amazing form), the beautiful divine face as said in thiruvAimozhi 7.7.8 “*kOL izhaith thAmaraiyum kodiyum pavaLamum villum* *kOL izhaith thaN muththamum thaLirunguLir vAn piRaiyum* *kOL izhaiyA udaiya kozhunjOdhi vattangol?*” (Is it a complete jyOthirmaNdalam with lotus flowers, creeper, coral, bow, cool pearl, sprouts, cool beautiful crescent having its own radiance as ornament? krishNa’s radiant divine face which, in itself, is an ornament, is stealing the life out of me, who is having cruel sin)
+  - divine neck which resembles the neck of youthful areca tree and conch, which are imprinted with the ornaments worn by the nAchchiyArs (divine consorts) in their hands
+  - divine shoulders as said in thiruvAimozhi 6.6.6 “*kaRpagak kAvana naRpala thOL*” (emperumAn who has many shoulders which resemble a garden of kaRpaga trees)
+  - divine chest which is like the palace of periya pirAttiyAr, which will drive her crazy to say as in thiruvAimozhi 6.10.10 “*agalagillEn*” (I cannot leave) while enjoying it eternally, which is said as in periyAzhwAr thirumozhi 1.3.10 “*kurumA maNip pUN kulAvith thigazhum thirumArbu*” (the divine chest where the kausthuba gem joyfully exists)
+  - divine stomach which roams around in the hearts of nithyasUris and mukthAthmAs as said in amalanAdhipirAn 4 “*uLLaththuL ninRu ulAginRadhE*” (staying in my heart and roaming around in there)
+  - divine navel which resembles a whirl in the ocean of beauty
+  - hip which cannot be explained any further as said in thiruvAimozhi 5.5.8 “*algulum*” (hip)
+  - slender waist
+  - divine lower garment which appears to have branched out of his divine body, which resembles the sky in the dusk time as said in amalanAdhipirAn 3 “*andhi pOl niRaththAdaiyum*” (the lower garment which resembles the complexion of dusk)
+  - divine thighs which are profound as a plantain stem
+  - divine shins which resemble the thorny stem of a lotus flower (due to having goosebumps)
+  - divine feet which are having the symbols as said in sthOthra rathnam 31 “*kadhA punaS SankharathAngakalpaka dhvajAravaindhAnkuSa vajralAnchanam*” (Oh thrivikrama! When will my head be decorated with your two divine feet which are having \[the marks of\] Sankha , chakra , et al?), which are so tender to make the pirAttis hesitate to massage them, which are perfectly enjoyable as said in thiruvAimozhi 1-5-8 “*thEnE malarum thiruppAdham*” (the divine feet from which honey will drip)
+- *enai nAL vandhu kUduvan* – When will I come and reach you? Since he was granted unblemished knowledge and devotion by emperumAn as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinala aruLinan*“, he can speak like pirAtti.
+- *nAn* – I who desired to see that form.
+- *mudhal thani angum ingum muzhu muRRu uRu vAzh pAzhAy* – All of mahath etc, which are primary, incomparable and present everywhere.
+- *muRRu* – Fully. Everywhere.
+- *uRu* – Pervading.
+- *vAzh pAzhAy* – Being the AthmA of prakruthi (primordial matter) which is a level playing field to facilitate bhOga and mOksha for chEthanas (sentient beings).
+- *mudhal …* – Being the primary and controller for prakruthi.
+- *thani* – Incomparable.
+- *sUzhndhu* – Pervading primordial matter and the effectual entities of such matter.
+
+While pervading,
+
+- *aganRu Azhndhu uyarndha* – Pervading in ten directions with knowledge.
+- *mudivileeyO* – Oh controller of the incomprehensible AthmAs!
+- *mudivilee* – mudivu – nASam (destruction), being eternal unlike prakruthi which gets destroyed (fully transformed).
+
+I have seen you who are the cause and in-dwelling soul of all aspects of matter and AthmAs; when will I see you who are enjoyed by nithyasUris in paramapadham? It is not sufficient to enjoy you with your form of being the controller of chith and achith in both kAraNa (causal) and kArya (effectual) state, as shown by you; I would like to enjoy you with your distinguishded form in the special abode of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. emperumAn asked “After having seen my state of having the whole universe as my form, what more would you like?” AzhwAr says “That is not enough for me; I would like to see your presence in thirunAdu (paramapadham) which is distinguished and fully complete”.
+
+*mudhal thani viththEyO! muzhu mUvulagAdhikkellAm*  
+*mudhal thani unnai unnai enai nAL vandhu kUduvan nAn  
+mudhal thani angum ingum muzhu muRRuRu vAzh pAzhAy  
+mudhal thani sUzhndhaganRAzhndhuyarndha mudivileeyO!*
+
+Oh you who are the primary efficient cause for all the three worlds etc, who are the unique material cause, who are completely pervading all the entities which are outside the oval shaped universe and inside, who are the controller for mUla prakruthi which is the unique cause and the fertile field for prosperity, who are the primary, incomparable controller who is pervading and present in all ten directions! When will I come there and unite with you who are primary in all aspects and are incomparable?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। कारणम् मऱ्ऱुम् कार्य निलैयिल् इरुक्कुम् ऎल्ला अऱिवुळ्ळ मऱ्ऱु अऱिवऱ्ऱ पॊरुळ्गळुक्कु अन्दर्यामियाय् इरुप्पदु मुदलाऩ निलैगळाले प्रदाऩऩाय्, अवऱ्ऱिलिरुन्दु वेऱुबट्ट सिऱन्द स्वरूब रूब कुणम् मुदलियवैगळै उडैय उऩ्ऩै ऎऩ्ऱु वन्दु अडैवेऩ् ऎऩ्गिऱार्।
+
+*मुदल् तऩि वित्तेयो! मुऴु मूवुलगादिक्कॆल्लाम्*  
+*मुदल् तऩि उऩ्ऩै उऩ्ऩै ऎऩै नाळ् वन्दु कूडुवऩ् नाऩ्*  
+*मुदल् तऩि अङ्गुम् इङ्गुम् मुऴु मुऱ्ऱुऱु वाऴ् पाऴाय्*  
+*मुदल् तऩि सूऴ्न्दगऩ्ऱाऴ्न्दुयर्न्द मुडिविलीयो!*
+
+मूऩ्ऱु लोगङ्गळ् मुदलाऩ ऎल्लाप् पॊरुळ्गळुक्कुम् निमित्त मऱ्ऱुम् उबादाऩ कारणमाय् अण्डत्तुक्कु उळ्ळुम् पुऱमुम् इरुक्कुम् ऎल्लाप् पॊरुळ्गळैयुम् व्याबित्तु तऩित्तुवम् वाय्न्द कारणमाय् वाऴ्च्चिक्कु विळै निलमाऩ मूल प्रक्रुदियै नडत्तुबवऩाय्, मुदल्वऩाय्, ऒप्पऱ्ऱवऩाय्, ऎङ्गुम् परवि, पत्तुत् तिक्किलुम् उण्डाय्, नित्यमाऩ आत्माक्कळुक्कु नियन्दावऩवऩे! इप्पडि मुदल्वऩाय् ऒप्पऱ्ऱवऩाऩ उऩ्ऩै नाऩ् ऎन्नाळ् वन्दु कूडुवेऩ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम्-  
+ऎंपॆरुमानरु केळुत्तारॆ, “इडी ब्रह्मांडवन्नु नन्न रूपवन्नागि नोडिद मेलॆ, इन्नेनु बेकु निनगॆ?” अदक्कॆ आळ्वाररु हेळुत्तारॆ, “अदु ननगॆ तृप्तियागिल्ल. नानु निन्नन्नु विशिष्टवाद परिपूर्णवाद तिरुनाडिनल्लि (परमपददल्लि) नोडलु इष्ट पडुत्तेनॆ.”  
+***मुदल् तनिवित्तेयो मुऴुमूवुलगादिक्कॆल्लाम्,  
+मुदल् तनि उन्नै उन्नै ऎनैनाळ् वन्दु कूडुवन् नान्,  
+मुदल् तनि अङ्गुमिङ्गुम् मुऴुमुऱ्ऱुऱुवाऴ् पाऴाय्,  
+मुदल् तनि शूऴ्‍न्दगन्‍ऱाऴ्‍न्दु उयर्न्द मुडिविलीयो ॥***  
+ओह्! नीने मूरु लोकगळिगू मूलवाद मत्तु समर्थवाद कारण. अनन्य लौकिक कारण. अंडाकारद ब्रह्मांडद ऒळगॆ मत्तु हॊरगॆ इरुव ऎल्ला वस्तुगळल्लू नीने हरडिकॊंडिरुवॆ. समृद्धतॆय मत्तु फलवत्ततॆय मूल कारणवाद मूल प्रकृतिय नियंत्रकनागिरुवॆ. नीने मूलवाद मत्तु सरिसाटियिल्लद नियंत्रकनागि ऎल्ला हत्तु दिक्किनल्लू उपस्थितनिद्दु, व्यापिसिकॊंडिरुवॆ. नानु यावाग अल्लिगॆ बंदु ऎल्लदक्कू मूलवागिरुव , यारॊंदिगू होलिसलागद निन्नॊंदिगॆ ऒंदागुत्तेनॆ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- ** “समस्थ विश्वमु ना स्वरूपंगा उन्न नन्नु चूसिन तरुवात, इक एमि कोरुकोवालनुकुंटुन्नावु?” अनि भगवानुडु अडुगगा, “इंतटितो नेनु तृप्ति चॆंदलेनु; श्रेष्टमैनदि मरियु संपूर्णमैनदि अयिन तिरुनाडु (परमपदमु)लो उंडगा निन्नु चूडालनुकुंटुन्नानु”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+मुदल्‌ तनि वित्तेयो!  मुळु मूवुलगादिक्कॆल्लां  
+मुदल्‌ तनि उन्नै उन्नै ऎनै नाळ्‌ वंदु कूडुवन्‌ नान्‌  
+मुदल्‌ तनि अंगुं इंगुं मुळु मुऱ्ऱुऱु वळ् पाळाय्  
+मुदल्‌ तनि शूळ्ंदगन्ऱाळ्ंदुयर्ंद मुडिविलीयो!
+
+मुल्लोकालु मॊदलैनवाटिकि सर्वकारकुडवैन ओ भगवानुडा!  भौतिक कारण हेतुवुगा, अंडाकारंलो उन्न ई विश्वमु लोपल मरियु वॆलुपल उन्न अन्नि तत्वाललो संपूर्णमुगा व्यापिंचि उन्न ओ भगवानुडा! सकल श्रेयस्सु  संपदकै सारवंतमैन पंटलु पंडेला मुला प्रकृतिनि नियंत्रिंचुवाडा! अणुवणुवुना दश दिक्कुललो व्यापिंचि अन्निंटिनी असमानमैन रीतिलो नियंत्रिंचुवाडा! नेनु ऎप्पुडु अक्कडकु चेरुकुंटानो? अन्नि कोणाललो साटिलेनि असामान्युडवैन नीतो ऎप्पुडु ऐक्यमौतानो?
+</details>
 </details>
 </details>

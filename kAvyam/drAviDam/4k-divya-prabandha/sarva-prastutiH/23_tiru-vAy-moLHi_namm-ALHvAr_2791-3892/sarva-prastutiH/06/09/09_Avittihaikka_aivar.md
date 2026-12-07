@@ -1,7 +1,6 @@
 +++
 title = "०९ आवित्तिहैक्क ऐवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३९ - ०९</summary>
 
 आवि तिगैक्क ऐवर् कुमैक्कुम् सिऱ्ऱिऩ्पम्,  
@@ -14,7 +13,7 @@ title = "०९ आवित्तिहैक्क ऐवर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > मनो व्याकुलं यथा स्यात् तथा पञ्चानां बाधा-योग्यम् अल्प-सुखम्,  
 > पापिष्ठं मां बहु त्वं प्रदर्श्य नाशयसि किम् ।  
@@ -36,7 +35,7 @@ Won’t the time come soon when I can call you and join you?
 मनस्सु कलकि होगुवन्तॆ, पञ्चेन्द्रियगळु पीडिसुवन्थ अल्पसन्तोषगळु हलवन्नु पापियाद ननगॆ नीनु तोरिसि कॆळक्कॆ कॆडहुवॆयो? विस्तरिसि भूलोकवन्नॆल्ला आक्रमिसि, स्वाधीनपडिसिकॊण्ड विस्तारवाद तावरॆयन्थ तिरुवडिगळ बळिगे नन्नन्नु कूगि करॆदुकॊळ्ळुव काल इन्नू बेगलॆ ऒदगि बरदो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मुग्धे चेतसि पञ्च-कर्तृक-महा-बाधं सुखं लौकिकं
 नानाऽल्पं खलु मां प्रदर्श्य जलधिं किं क्लेशयस्य् अंहसाम् ? ।
@@ -100,7 +99,7 @@ Keeping me unto petty pleasures of the senses five exposed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "त्वाम् अत्रानाशयं कथम् ?"
 
@@ -108,14 +107,14 @@ Keeping me unto petty pleasures of the senses five exposed?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 मनो व्याकुलं यथा स्यात् तथा - इन्द्रियाणां कन्दं मनो यथा क्षुभ्येत् तथा । पञ्चानां बाधा-योग्यम् -- चेतन-समाधितयोक्तिः - बाधनाधिक्यात् । एकं दुर्बलम् आश्रित्य यथा पञ्च-भटाः बाधन्ते तथा "मम विषयं प्रदर्शय" "मम विषयं प्रदर्शय" इति प्रत्येकं बाधेरन् । एवं बाधायाम् अपि आस्वादो भवेच्चेद् युक्तं किल । अल्प-सुखम् - कण्टक-कुसुमे मकरन्दम् इव । अल्प-साराणि किल । भवतो दूरीकरणम् इत्य् अस्ति; अनुभव-योग्यं किम् अपि नास्ति । पापिष्ठं माम् - अन्त-शून्य-महानन्दार्थम् उत्पन्नो ऽहम् अल्प-सुखे ऽन्वयं प्राप्नुयां किल । "अनवधिकानन्द-परमावधौ स्थितो ऽहम्" (स॰ ४.५.३) इत्य् [[स्थितोहर' मित्य|उक्तवान् अयम्]] किलेवं वदति । बहु - एकस्मिन्न् आसक्तं कर्तुं समर्थो विषयो नास्ति किल । त्वं प्रदर्श्य नाशयसि किम् - रक्षकस् त्वं प्रदर्श्य नाशयितुं [[विचा- रसिकप्रदर्श्य|विचारयसि किम् ? प्रदर्श्य]] नाशयसि किम् - लौकिकाः "दर्शनाभावेन जीवामः" इति यत्र तिष्ठन्ति, स विषयो ऽस्य दर्शन-मात्रेण मोह-हेतुर् भवति किल । [[अशुणमा|असुणमा]] इति केचन पक्षिणः सन्ति, ते हि केनाप्य् उपायेन ग्रहण-योग्या न भवन्ति; तान् ग्रहीतु-कामाः प्रथमं गायेयुः, गानं श्रुत्वा ते मनसि द्रवेयुः, अनन्तरं ते भेरीं वादयेयुः, तत्र शब्दस्य काठिन्येन ते पक्षिणः पतेयुः; तथाऽयं भगवद्-गुणैः शिथिलीभवेत्, इतर-विषय-दर्शनेन नाश-योग्यो जातः । बहु-कालम् अनुभवे कृते ऽपि किञ्चिद् दूर स्थिति-समये "वयम् अमुकम् अन्वभवाम" इति स्मरण-योग्यः को ऽपि नास्ति किल; एवं सत्यप्यत्र श्रद्धा-करणं पापातिशयः किल । आक्रम्येत्य् आदि - [[अन्यपरोक्तया-|अन्यपरोक्त्या]] प्राप्य-निष्कर्षं करोति । आक्रम्य भूमिं स्वीकृतवतोः - चिन्तितं पारयितुं शक्नोतीति शक्ति-योग उच्यते । भूमि-विस्तारं सर्वम् अनायासेनाक्रान्तवान् । विशाल-तामरसयोर् एव - भोग्यतायाम् अवधि-शून्ययोः चरणयोः । अनेन - प्राप्यम् उच्यते । आह्वान-काल इत्य् उक्तत्वात् - प्रापक-वेष उच्यते । इतः परम् अपि ह्रस्वो न भवेत् किम् इत्य् उक्तत्वात् - रुचि-वेष उच्यते । इतर-विषय-दर्शनं नाश-पर्यवसायि जातम्, तव चरणयोर् भोग्यता-ज्ञानेन त्यागाशक्यतावस्था जाता, इतः परम् अपि विलम्बः स्याद् एव किम् ? कुरुकाधिनाथस्य अन्तिम-दशायां वेदान्ती खेदं ज्ञातुं गतः स्थितः, "आह्वान-काल इतः परम् अपि ह्रस्वो न भवेत् किम्" इत्य् अनेक-कृत्वस् तेनोक्तम्, तच्छ्रुत्वा वेदान्ती अरुदत्, "यते ! भवान् किमर्थं रोदिति ? 'तत्र गतेन लभ्यं फलम् इतो ऽपि निकृष्टम्' इति भासते किम्" इत्य् अवोचत् ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे प्रभो ! देखने मात्र से अपनी ओर आकृष्ट करने में समर्थ, शब्दादि विषयों का सेवन जहाँ पर होता है वहाँ यदि मुझे रखते हैं तो इससे अधिक और क्या नाश होगा ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -172,5 +171,85 @@ Keeping me unto petty pleasures of the senses five exposed?
 107 
 गळिगॆ, कविक्कॊळ्ळुव-(नन्नन्नु) सेरिसिकॊळ्ळलु कूगि करॆदुकॊळ्ळुव काल-समयवु, इन्न म्- ईगलू, कुकादो - सविापिसुवु 
 दिल्लवो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr explains emperumAn‘s act to finish AzhwAr as “by showing the worldly pleasures and keeping me away from your divine feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Are you planning to keep me in this samsAram where the senses which are under your control, are rampant, and to finish me? Will the day I reach your divine feet not arrive soon?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the ninth pAsuram, AzhwAr expands upon his words from previous pAsuram “*puRaththittu innam keduppAyO*?” and says “Will the day I reach your divine feet not arrive soon?”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. emperumAn asks “How did I trouble you here?” and AzhwAr responds “If you keep me in this world where one gets sucked into the visually appealing aspects, is there anything you need to separately do to trouble me?”. He further says “When you decide to keep me here, is it not like you digging a pit and pushing me in there?”. As said in SrI bhagavath gIthA 16.19 “*thAn aham dvishatha: krUrAn samsArEshu narAdhamAn \|* *kshipAm*i …” (I continuously push those (demoniac people) who are having hatred towards me (as explained previously), being cruel, being lowly amongst men, being inauspicious, in births (which contain repeated birth, death, old-age and disease), that too, in demoniac births).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Avi – heart  
+thigaikka – to tremble  
+aivar – the five senses  
+kumaikkum – torturing saying “give me more”  
+siRu – insignificant  
+inbam – sweet pleasures  
+pala – in many varieties  
+kAtti – revealing  
+nI – you (who have the ability to destroy these)  
+pAviyEnai – me who is a sinner (to be residing in this sorrowful place while being qualified to be joyful endlessly)  
+paduppAyO – are you planning to finish me?  
+vaiyam – earth  
+thAvi – measured to claim full ownership  
+koNda – accepted  
+thadam – infinitely enjoyable  
+thAmaraigatku – to engage in the divine lotus feet  
+kUvik koLLum – to invite me  
+kAlam – the time  
+innam – even at this stage (when I have realised that even the sight of worldly pleasures is the cause to disaster)  
+kuRugAdhO – Will it not happen soon?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Are you planning to finish me who is a sinner, by revealing the many varieties of insignificant, sweet pleasures which are causing my heart to tremble by saying “give me more” and torturing the five senses? Your infinitely enjoyable, divine lotus feet measured the earth to claim full ownership and accepted it. Will the time to invite me to engage in those divine feet, not happen soon, even at this stage?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Avi thigaikka* – To make the heart/mind, which is the root for the senses, tremble.
+- *aivar kumaikkum* – \[Instead of saying “aindhu” (as non-living thing), “aivar” (as living thing) is used\] Due to the level of cruelty, they are addressed like a chEthana (sentient). Just as a weak person will be tortured by five strong persons, each sense will try to extract the best for its interest. Even if they torture like this, at least if there is some taste, one can accept.
+- *siRRinbam* – Like \[non-existing\] honey in muLLi flower. They are as said in thiruvAimozhi 3.2.6 “*aRpa sArangaL*” (insignificant pleasures). Even if you were to be discarded, at least there should be a lot more to enjoy \[even that is not there\].
+- *pAviyEnai* – I who am born to enjoy endless great pleasure as said in thiruvAimozhi 10.9.11 “*andhamil pErinbam*“, am caught in enjoying such insignificant pleasures. AzhwAr who said in thiruvAimozhi 4.5.3 “*vIvil inbam miga ellai nigazhndhanan*” (one who is in the ultimate state of continuous bliss), is saying this now.
+- *pala* – I am not so weak to be just bound by one aspect – so there are many aspects.
+- *nI kAttip paduppAyO* – Are you, the saviour, yourself showing these to finish me?
+- *kAttip paduppAyO* – The same aspects without which the worldly people cannot survive, are causing AzhwAr bewilderment at the very sight of them. There is a particular species of birds named “asuNamA”. These birds cannot be easily caught. Those who try to catch them will first sing and hearing that, the birds will become attracted and melt. At that time, they will beat the drums loudly. Unable to tolerate the sound, they will fall. Similarly, AzhwAr melts on enjoying bhagavAn’s guNas (qualities). At that time, if he sees worldly matters, he will fall. The nature of worldly pleasures is such that – even after enjoying a pleasure for many days, when being away for some time from that, one cannot meditate upon that and explain the nature of that experience clearly; in spite of such nature, one becomes attracted to them due to the abundance of sins.
+- *thAvi …* – While speaking about something else (emperumAn‘s act of measuring the world), AzhwAr is establishing his goal.
+- *thAvi vaiyam koNda* – Explains the potency of emperumAn in fulfilling what he desires. Explains how effortlessly he measured the entire earth.
+- *thadam thAmaraigatkE* – In the divine feet which have infinite enjoyability. With this – the goal is explained. By saying “*kUvik koLLum kAlam*” (the time you will invite me), the nature of the means is explained. By saying “*innam kuRugAdhO*” (has it not arrived yet), AzhwAr‘s taste/craving is explained. Would you still delay even after the stage where I will be finished on seeing worldly matters and not giving up attachment to your divine feet knowing well their enjoyable nature? During the final days of piLLAn, nanjIyar goes to him to enquire about his health. piLLAn keeps saying ” *kUvik koLLum kAlam innam kuRugAdhO?*“. Hearing that nanjIyar starts crying. Seeing that piLLAn says to nanjIyar “Why are you crying? Does it appear that what I am going to get in paramapadham is any lesser than our current situation here?” \[piLLAn indicates that nanjIyar should not be crying and should instead be relishing the thought that he will be in paramapadham soon\].
+</details>
 </details>
 </details>

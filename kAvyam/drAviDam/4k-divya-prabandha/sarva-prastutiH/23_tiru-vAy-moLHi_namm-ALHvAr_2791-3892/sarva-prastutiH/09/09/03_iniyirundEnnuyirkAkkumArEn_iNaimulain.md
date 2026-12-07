@@ -1,7 +1,6 @@
 +++
 title = "०३ इनियिरुन्दॆन्नुयिर्काक्कुमारॆन् इणैमुलैनमुगनुण्णिडैनुडङ्ग"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६३ - ०३</summary>
 
 इनियिरुन्दॆन्नुयिर्काक्कुमारॆन् इणैमुलैनमुगनुण्णिडैनुडङ्ग  
@@ -14,7 +13,7 @@ title = "०३ इनियिरुन्दॆन्नुयिर्का�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अथ स्थित्वा मत्प्राणरक्षणस्योपायः को वोभयोः कुचयोर्[[न- श्रीभवतोः|नमीभवतोः]] सूक्ष्म-मध्ये भज्यमाने, दुःख-महासङ्गमं कृत्वा शरीरे ऽवगाह्य त्यक्त्वा मां विसृज्य विश्लेषी कृष्णः कपटः । अद्वितीय-बाल-सिंहो मन्मायी नागच्छति तामरस-नयने रक्ताधरश् च नील-शीतल-महाकचाश् चत्वारो भुजाश् च पापिष्ठाया मम मनस्य् एव स्थित्वा बाधते हा | ॥ ३ ॥
 </details>
@@ -37,7 +36,7 @@ I am pitiful.”
 “ऎळॆय सिंहदन्तॆ सुकुमारनागियू शूरनागियू, भोग्यनागियू, सुन्दरनागियू इरुवकृष्णनु नन्नॊडनॆ सेरिदकालदल्लि तम्पाद नोटदिन्दलू, मनवन्नाकर्षिसुव मातिनिन्दलू इन्नितर शृङ्गार चॆष्टॆगळिन्दलू नन्न ऎल्लवन्नू सूरॆगॊण्डनु. आगॆल्ला नन्नन्नु इवनॆन्दिगू बिट्टु तॊरॆयलारनु ऎम्बन्तॆ आसॆतोरिसि, नन्नन्नु गाढवागि आलङ्गिसि, नन्नल्ले सेरि होदवनु नन्तर नन्नन्नुबिट्टु, नन्नन्नु तृणसमानवागि भाविसि, तॊरॆदुहोदनु. अदे अवन गुण. अवनु नन्नॊड नॆ सेरिद्दे नन्नन्नु तॊरॆयलु. तावरॆयन्थ कण्णुगळन्नू कॆम्पाद तुटिगळन्नु कप्पाद सुन्दर कूद लिनिन्द अत्यन्त सुन्दरनागिकाणुव अवनु तन्ननाल्कु तोळुगळिन्दलू नन्नन्नु गट्टियागि आलङ्गि सिद्दनु. अवन ई रूपम पापियाद नन्नमनस्सिनल्लि निन्तुबिट्टिदे. अवन नॆनपे नन्नन्नु हिंसि सुत्तिदॆ. अय्यो\! एनु माडलि?” ऎन्दु पराङ्कुशनायकियागि आऴ्वररु अळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वाऽसूनां मम हि तद्-इतो रक्षणे हा ! सृतिः को-
 रोज-द्वन्द्वे मे भजति मृदुतां भज्यमाने ऽल्प-मध्ये ।
@@ -91,13 +90,13 @@ Lovely locks, long and cool and shoulders four.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 नयन-गोचरेषु पदार्थेषु कार्त्स्न्येन बाधमानेषु तेभ्यो भीता नयने न्यमीलयत्, अन्तःकरणे तस्य सौन्दर्यं स्मृतं [[साधत|बाधते]] इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 अथ स्थित्वा मम प्राण-रक्षणस्योपायः को वा - मदीय इत्य् अभिमानस्य विषयो विग्रहो द्वेष्यभूत्, मदीयम् इत्य् अभिमान-विषयः सौन्दर्यं द्वेष्यभूत्, इतः परं स्थित्वा मम प्राणस्य रक्षण-करणम् इत्य् एकं प्रमेयम् अस्ति किम् ? । उभयोः कुचयोर्नमीभवतोः - समयोः स्तनयोर् मिथः सन्निधान-प्रयुक्त-सौन्दर्यम् उक्त्वा प्रलपेत् तयोस् स्तनयोः, कठिन-स्थाने वर्षेण यथा परिपाको भवेत्, तथा संश्लेष-समये तस्य स्पर्शेन मार्दवाप्ति-पूर्वकं नम्रता जाता । सूक्ष्म-मध्ये भज्यमाने - कैवल्ये ऽपि दुश्शक्य-रक्षणतटस्याधः स्थितः केदार इव रक्षितुम् अशक्यम् अवलग्नं[^9_3_1] यथा भज्येत तथा । संश्लेष-समये प्रति-शिरो[^9_3_2] रक्षितुं न ज्ञातवान् स्वस्य अभिनिवेशं [[निर्वार्तित|निवर्तित]]वान् एतावद् एव । दुःख-महासङ्गमं कृत्वा - दुःख-फलकं संश्लेषं कृत्वा । महासङ्गमम् - संश्लेष-समये कृता विनियोग-प्रकाराः, आश्रय-परिमाणका न भवन्ति । संश्लेषा विश्लेषान्तत्वं विना न तिष्ठेयुर् अतः दुःखम् उत्पादयेयुः, तद्-दशायां [[शिरोवैरीत्येन|शिरोवैपरीत्येन]][^9_3_3] संश्लेष-करणाद् असह्यो यथा स्यात् तथा दुःख-रूपम् इत्य् अर्थो वा । शरीरे ऽवगाह्य - अनेन संश्लेषेण जलं कृत्वा, 'एष ब्रह्म-प्रविष्टो ऽस्मि' (भारते मो॰ ४.५०) इत्युक्त-प्रकारेणानया सह संश्लेषम् अकरोत्; ग्रीष्मकाले [[हृदे|ह्रदे]] निमज्य तिष्ठन्त इव । त्यक्त्वा - एवम् अवगाहनं सर्वं त्यागस्य निदानं जातम् । माम् - एवम् आदरस्य यो भूतां माम् । विसृज्य - एवम् अप्य् आदरं कृत्वा कांश्चनाचित-पदार्थान् स्वीकृत्य त्यजन्न् इव त्यक्तवान् इति चिन्ताम् अपि त्यक्तवान् इति भावः । विश्लेषी कृष्णः - अस्य संश्लेषः कादाचित्कः, विश्लेष एव निरूपकः । संश्लेषेण विना विश्लेषासम्भवात् संश्लेषम् अकरोत् । कपटः - संश्लेष-समये सुशीतलम् अवलोकितम् अवलोकनं, व्याहृतो व्याहारः, कृतो विनियोगश् च सर्वं सर्वस्वापहार-क्षमं भवति । संश्लेष-समये कृतं सर्वं स्वस्य अनिर्वाह्यत्वेन कृतवान् इति यथा ज्ञायेत तथा स्थितं विश्लेषे ऽस्मान् बाधितुं कृतम् इत्य् एव । [[अदितीयेत्यादि|अद्वितीयेत्यादि]] - 'यस्य सा जनकात्मजा - अप्रमेयं हि तत्तेजः' (रा॰ आ॰ ३७.१८) इत्युक्त-प्रकारेण, अनया सह संश्लेषेणाद्वितीय इति यथा भासेत तथा स्थितः । बाल - पुनः पुनः संश्लेषे ऽधः प्रवृत्त-वयस्को भवति । सिंहः- अनया सह संश्लेषेणालभ्यं लब्धवान्न् इव [[गवितोऽतिष्ठत्|गर्वितो ऽतिष्ठत्]] । मन्मायी नागच्छति - विश्लेषं विचिन्त्य क्षुभितो हातुम् अशक्तो मद्विषये ऽतिचापल्येन तस्यां दशायां व्याकुलीभूत इदानीं [[P463]]
 नागच्छति । तद्-दशायां च अपत्यम् इव पर्याप्तम् इदानीं विरक्तिर् अपि तदानीं गमने यावान् [[प्रया- नयनयो- सस्तावानिदानीमागमने|प्रयासस् तावान् इदानीम् आगमने]] विद्यमानः प्रयासो ऽपि पर्याप्तः । तामरसेत्यादि — नयनयोः, स, विषयी-भवनं विहाय वर्तते चेद् अस्य मनसो विषयी-भवनं विहाय वर्तनम् अनुचितं किम् ? स्वस्य गमनम् आवश्यकं चेत्, एतद् विहाय गन्तव्यं किम् ? संश्लेष-समये स्व-फलम् इति यथा ज्ञायेत तथा स्थिताभ्यां श्री-नयनाभ्यां युक्तः; विश्लेषं विचिन्त्य वाचा वक्तुं सामर्थ्याभावेनावसादः सर्वो ऽप्य् अवलोकने यथा भासेत तथा स्थितस्य स्थितिर् वा । रक्ताधरश् च — विश्लेषं प्रसज्याऽऽसमाप्ति वक्तुम् अशक्त्या स्थितस्य तदानीं शोणः श्रीमद्-अधरः । अस्य स्फुरद्-अधरस्य, नयनयोश् च प्रका-रो ऽयम् । नील-शीतल-महा-कचाः — संश्लेषेण विकीर्णाः विश्लेष-चिन्तनेन समूहितुम् अशक्याः नीलाः शीतलाः महान्तः कचाः । चत्वारो भुजाः - अस्याः व्याकुलताम् अवलोक्य कचान् समूह्यागमन-पर्यन्तं धृतये सुगाढ-[[परिष्वंग|परिष्वङ्ग]]-कृतश् चत्वारो भुजाः । "उपसंहर" (वि॰ पु॰ ५.३.१३) इति यद् उक्तं तत् तत्-कंसादीनाम् अर्थे किल; वनितानां चत्वारो भासेरन् किल । "शङ्ख-चक्र-गदा-पाणे" (भारते सभाप॰ ७५.४३) ! इत्य् उक्त-वती किल । पापिष्ठाया मम — एतत्-सौन्दर्याणाम् अनुभवानन्तरं तद्-विश्लेषे, विस्मृत्य स्थितेर् अ-भावस्य प्रयोजकं पापं कृतवत्याः । मम मनस्य् एव स्थित्वा बाधते हा — मनसि निरन्तरं स्थित्वा बाधां करोति । [[आलिंगनाय|आलिङ्गनाय]] हस्त-लभ्यतां, मनो ऽलभ्यतां वा नालभे । ज्ञान-भ्रंशेन विस्मृत्य जीवनं यथा न युज्येत तथा कृत्वा गतः ॥ ३ ॥
@@ -109,7 +108,7 @@ Lovely locks, long and cool and shoulders four.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नेत्रगोचर पदार्थों के द्वारा पूर्णरूप से बाधा पहुंचाने पर उनसे डरकर आँखों को बन्द कर लिया, परन्तु अन्तःकरण में प्रभु का सौन्दर्य, स्मरण का विषय होता हुआ मुझे पीड़ा पहुँचा रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,108 @@ Lovely locks, long and cool and shoulders four.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apart from the physical objects around, such as the southerly breeze, fragrance of flowers etc., tormenting the Nāyakī, the Lord’s exquisite Form also comes to her mind’s eye, limb by limb, and oppresses her. Should He, who now keeps aloof, unmindful of her, have at all come and mingled with her and that too. in the manner He did? Poor Nāyakī, she cannot endure her separation from Him, through forgetting Him, because of His inseparable charm, haunting her mental vision all the time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki says “His divine limbs remain in my heart and are tormenting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ini – after those which pacify us become harmful  
+irundhu – survive  
+en uyir – my life  
+kAkkum ARu en – how can I save?  
+iNai mulai – my bosoms which are attractive to him, due to their apt pairing  
+namuga – to soften (due to the joy in his embrace)  
+nuN idai – the slender waist  
+nudanga – to weaken  
+thuni – to increase the sorrow  
+iru – in many ways (more than she can handle)  
+kalavi seydhu – united  
+Agam thOyndhu – immersed in my body and enjoyed me (just as a tired person will fully immerse in the pond with great desire)
+
+(subsequently)  
+emmaith thuRandhu – abandoning me (giving up his mercy)  
+ittu – leaving me behind (like insentient matter)  
+agal kaNNan – krishNa who has the main quality of leaving \[his devotees\]  
+kaLvan – having mischievous activity during union with the intent to separate  
+thani – being distinguished, having attained the unattainable goal  
+iLam singam – (due to that) having youth and pride like young lion  
+em mAyan – one who is having the amazing acts of humbly interacting with me, to separate  
+vArAn – (he) is not arriving;  
+thAmaraik kaNNum – his lotus like eyes which manifested the sorrow in separation  
+sevvAyum – his reddish lips (which will not speak about separation)  
+neelam – having bluish colour (due to being loosened in union)  
+pani – having coolness  
+iru – expansive  
+kuzhalgaLum – divine hair  
+nAngu thOLum – four divine shoulders (which branched out to embrace her, to sustain himself during separation)  
+pAviyEn – me who is having sin (to be separated and engaged in him), my  
+manaththE – in mind  
+ninRu – shining  
+Irum – tormenting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+How can I survive and save my life after those which pacify us become harmful? Causing my bosoms which are attractive to him, due to their apt pairing, to weaken the slender waist, to increase the sorrow in many ways, krishNa who has the main quality of leaving, united with me, immersed in my body and enjoyed me, abandoned me and left me. He who is having mischievous activity during union with the intent to separate, who is distinguished, having attained the unattainable goal, having youth and pride like a young lion and who is having the amazing acts of humbly interacting with me to separate, is not arriving. His lotus like eyes which manifested the sorrow in separation, his reddish lips, his expansive, cool divine hair which is having bluish colour, his four divine shoulders are all shining and tormenting me who is having sin, by remaining in my mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ini irundhu en uyir kAkkum ARu en* – The body which I considered as mine, has become inimical; the beauty which I considered as mine, has become inimical; is there anything such as surviving and trying to save myself?
+- *iNai mulai namuga* – The bosoms which are praised by him for their apt pairing, just as when a hard surface loosens when rained upon, became softened on being touched by him during union.
+- *nuNNidai nudanga* – To weaken the already slender waist which cannot be seen like a field which is covered by crop. While uniting he did not know how to care for the other person; he only got his desire fulfilled.
+- *thuni irum kalavi seydhu* – Uniting only to lead to sorrow.
+- *irum kalavi* – The interactions during the union were beyond her ability to handle. Since union will always end in separation, it is said to be causing sorrow; since the union was beyond her ability to handle, it is said to be causing sorrow.
+- *Agam thOyndhu* – Melting her by the union, as said in mahAbhAratham mOksha dharmam 4.50 “…*Esha brahma pravishtOsmi*…” (like immersing in a cool pond during a hot summer day, AthmA stays satisfied on attaining bhagavAn), he united with her; like those who will remain immersed in a pond during summer time.
+- *thuRandhu* – All his deep engagements like these are only to abandon her.
+- *emmai ittu* – Showing such affection towards me, yet leaving me as some would leave some achith padhArtham (insentient objects) and forget that they have left such objects.
+- *agal kaNNan* – For him, union happens rarely; separation is his identity; he united since without union there is no separation.
+- *kaLvan* – His cool glances, sweet talks and interactions during the union captivate us fully. He interacted in such a manner as to make us think that he is doing those due to great love for us, and in separation we realise that he did all of those to later harm us during separation.
+- *thani …* – As said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka), he remained distinguished due to his union with her.
+- *iLa* – The more he united with him, the younger he became.
+- *singam* – After uniting with her, he shone with pride as if attaining the unattainable goal.
+- *em mAyan vArAn* – The one who became flustered thinking about the separation and due to great desire towards me, is not arriving now. His detachment now is as good as his attachment then. The difficulty he had in leaving me then is the same as his arrival now.
+- *thAmarai …* – Just as he is not visible to our eyes, would these also not be present in the heart \[tormenting me\]? While going, why should he leave these behind \[to torment me\]? She is saying that he is having divine eyes which appeared to be considering the union as their benefit; or saying that emperumAn stood showing all his sorrow in separation without speaking about it.
+- *sevvAyum* – The lips which became reddish due to not explaining about the separation fully. This is emperumAn’s “*nimiyum vAyum kaNgaLum*” \[similar to her features explained in thiruvAimozhi 6.5.2 \].
+- *neelap pani irum kuzhalgaLum* – The dark, cool, expansive divine hair which became loosened during the union and was not cared for due to the separation.
+- *nAngu thOLum* – The four divine shoulders which embraced her to sustain himself on seeing  her stumbling until he cares for the hair; it was as said in SrI bhAgavatham 5.3 “*… upasamhara*” (Oh lord of nithyasUris who is having conch, disc and mace, you have taken birth here with this divine form. Oh my lord! Out of compassion, please conceal this form \[and assume a human form\] for the sake of kamsa et al \[who are unfavourable\]); for the girls, the four shoulders will be visible. dhraupadhi said in mahAbhAratham sabhA parvam 75.43 “*Sanka chakra gadhApANE*” (Oh one who holds conch, disc and mace).
+- *pAviyEn* – I am a sinner to have enjoyed these beauties and lost them, but unable to forget them. My….
+- *manaththE ninRu eerumAlO* – They are eternally present in the mind and tormenting me. I am not having him within my arms’ reach to embrace him and also not being able to push him away from the heart. He has made me not to survive by losing my knowledge and forgetting him.
+</details>
 </details>
 </details>

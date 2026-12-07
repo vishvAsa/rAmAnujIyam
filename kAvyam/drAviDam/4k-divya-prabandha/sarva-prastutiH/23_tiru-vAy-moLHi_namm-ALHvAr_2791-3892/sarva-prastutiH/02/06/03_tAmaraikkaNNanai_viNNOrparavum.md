@@ -1,7 +1,6 @@
 +++
 title = "०३ तामरैक्कण्णनै विण्णॊर्परवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५८ - ०३</summary>
 
 तामरैक्कण्णऩैविण्णोर् परवुम्दलैमगऩै, तुऴाय्विरैप्  
@@ -36,7 +35,7 @@ to sing beautiful pāsurams that praise him:
 तावरॆयन्तॆ कण्णुळ्ळवनन्नु, नित्यसूरिगळु स्तुतिसुव स्वामियन्नु, परिमळ तुम्बिद तुलसियन्नू हूवन्नू कूडिसिरुव हारवन्नु धरिसिरुववनन्नु, नन्न स्वामियन्नु, चिन्नद बॆट्टदन्थवनन्नु, नालगॆयल्लिरिसिकॊण्डु, चॆन्नागि स्तुतिसि चिन्तिसि, नमस्करिसि नावु आनन्ददिन्द कुणिदाडुत्तिरलु \(कुणिदाडलु\), नालगॆयल्लि अरळुव हाडु स्थिरवागि निल्लुवन्तॆ उण्टुमाडिद सद्गुणवे औदार्यवे अल्लवे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पद्माक्षं सूरि-सेव्यं प्रभुम् अथ तुलसी-सौरभेणाञ्चितैस् तैः
 पुष्पैर् बद्धाः स्रजश् च प्रदधतम् अपि मत्-स्वामिनं हेम-शैलम् ।
@@ -46,8 +45,10 @@ to sing beautiful pāsurams that praise him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-तामरैक्कण्णनै विष्णोर परवुम्  
-पद्माक्षं दिवि नित्यसूरिनिव हैस्तव्यं ममैव प्रभु पुष्पोद्यतुलसीराजं च कनकाद्रिं श्रीधरं सादरम् | स्तुत्वा तं मनसा विचिन्त्य वपुषा चानम्य हृष्टा वयं नृत्यामोऽद्य ! स एवं पद्यरचने शक्तिं च मेऽदात्स्वयम् ॥
+पद्माक्षं दिवि [[नित्यसूरिनिवहैव्यं|नित्य-सूरि-निवहैः स्तव्यं]] ममैव प्रभुं  
+[[पुष्पतुलसी प्रजं|??-पुष्प-तुलसी-स्रजं]] च कनकाद्रि-[[श्रीधरं|श्री-धरं]] [[सादर|सादरम्]] ।  
+[[सुत्ता|स्तुत्वा]] तं मनसा [[विचिन|विचिन्त्य]] वपुषा चानन्य-[[कृष्णा|कृत्या]] वयं  
+नृत्यामो ऽद्य! स एव पद्य-रचने शक्तिं च [[मेलदात्|मे ऽदात्]] स्वयम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -204,16 +205,9 @@ And dancing in ecstasy, meditate and worship, how generous of Him indeed!.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ श्र तामरैक्क-तावरॆहूविनन्तॆ कण्णुगळुळ्ळ, विक्टो‌ नित्यसूरिगळु, परवु- अनवरत स्तोत्रमाडुव, तलैन कन्नॆ माता तवुळ्ळ स्वामियन्नु, विक्षॆ - परिमळवू, पॊ - पुप्प, मरुव सेरि हॊन्दि इरुव, 
-तुण्णि तुळसी मालॆयुळ्ळ, ऎम्मि रा- नम्म स्वामियन्नु, पॊम (नम्मॊडनॆ संश्लेषदिन्द) सुवर्ण गिरियन्तॆ उज्वलनागिरुववनन्नु नाम्-नावु, मरुवि आश्रयिसि, नन्नु एत्ति चॆन्नागि स्तोत्र माडि, उळ्ळ ध्यानमाडि (स्मरिसि), वण- नमस्करिसि, (हीगॆ नाम-नावु मन्नु नन्निसुत्त, आड-सम्भ्रम दॊडनॆ नर्तन माडुवन्तॆ, नानालिगॆयल्लि अल‌ विकासवन्नु हॊन्दि हॊरडुव, पा पद्यगळु, मरुविनि दिव्यप्रबन्यरूपवागि निल्लुवन्तॆ, 
-8 
-174 
-द्वितीय शतक. 
-तन्न उपकार माडिद, पास्ट्-स्वभाववु, एय्-सेरिरुव, वळ्ळले उदारगुणविशिष्टने, (इन्तह स्वामिये नन्नन्नु बिट्टु बेरॊन्दन्नु 
-काणनु.)
+प्र॥ श्र तामरैक्क-तावरॆहूविनन्तॆ कण्णुगळुळ्ळ, विक्टो‌-नित्य-सूरिगळु, परवु-अनवरत स्तोत्रमाडुव, तलैन-कन्नॆ [[माता तवुळ्ळ|माता-पितृत्ववुळ्ळ]] स्वामियन्नु, विक्षॆ-परिमळवू, पॊ-[[पुप्प|पुष्प]], मरुव-सेरि हॊन्दि इरुव, तुण्णि-[[तुळसी मालॆयुळ्ळ|तुळसी-मालॆयुळ्ळ]], ऎम्मि रा-नम्म स्वामियन्नु, पॊम-(नम्मॊडनॆ संश्लेषदिन्द) सुवर्ण-गिरियन्तॆ [[उज्वलनागिरुववनन्नु|उज्ज्वलनागिरुववनन्नु]], नाम्-नावु, मरुवि-आश्रयिसि, नन्नु एत्ति-चॆन्नागि स्तोत्र माडि, उळ्ळ-ध्यानमाडि (स्मरिसि), वण-नमस्करिसि, (हीगॆ नाम-नावु मन्नु [[नन्निसुत्त|आनन्दिसुत्त]], आड-सम्भ्रमदॊडनॆ नर्तन माडुवन्तॆ, ना-नालिगॆयल्लि, अल‌-विकासवन्नु हॊन्दि हॊरडुव, पा-पद्यगळु, मरुविनि-[[दिव्यप्रबन्यरूपवागि|दिव्य-प्रबन्ध-रूपवागि]] निल्लुवन्तॆ, [[P174]] तन्न-उपकार माडिद, पास्ट्-स्वभाववु, एय्-सेरिरुव, वळ्ळले-उदार-गुण-विशिष्टने, (इन्तह स्वामिये नन्नन्नु बिट्टु बेरॊन्दन्नु काणनु.)
 
-ता॥ कमलनयननागियू, नित्यसूरिस्तव्यनागियू, दिव्य तुलसि मालालङ्कृतनागियू, स्वर्णादियन्तॆ महोज्वलनागियू इरुव नम्म स्वामियन्नु नावु चॆन्नागि स्तोत्रमाडि, चिन्निसि, नमस्करिसि आनन्न पडुवन्तॆयू ससम्भ्रम नर्तनमाडुवन्तॆयू अवने नम्मल्लि अनुग्रहमाडि, नन्न नालिगॆयॊळु रमणीयवाद पद्यगळु (हीगॆ) दिव्यप्रबद्धरूपवागि हॊरडुवन्तॆ उपकारमाडिरुव आ महोदार स्वभावन माहात्मवु ऎन्तहुदो ! (अवन परमदारवु ऎन्त 
-हरो ! ऎन्दु भाववु.)
+ता॥ कमल-नयननागियू, नित्य-सूरि-स्तव्यनागियू, दिव्य-तुलसी-मालालङ्कृतनागियू, [[स्वर्णादियन्तॆ|स्वर्णाद्रियन्तॆ]] [[महोज्वलनागियू|महोज्ज्वलनागियू]] इरुव नम्म स्वामियन्नु नावु चॆन्नागि स्तोत्रमाडि, [[चिन्निसि|चिन्तिसि]], नमस्करिसि [[आनन्न|आनन्द]] पडुवन्तॆयू स-सम्भ्रम-नर्तनमाडुवन्तॆयू अवने नम्मल्लि अनुग्रहमाडि, नन्न नालिगॆयॊळु रमणीयवाद पद्यगळु (हीगॆ) [[दिव्यप्रबद्धरूपवागि|दिव्य-प्रबन्ध-रूपवागि]] हॊरडुवन्तॆ उपकारमाडिरुव आ महोदार-स्वभावन [[माहात्मवु|माहात्म्यवु]] ऎन्तहुदो! (अवन [[परमदारवु|परमौदार्यवु]] ऎन्तहुदो! ऎन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -221,5 +215,102 @@ And dancing in ecstasy, meditate and worship, how generous of Him indeed!.
 \(i\) Entranced by the sweet glances from His lotus eyes, the celestials keep singing His glory, all the time. It was indeed very generous of the Lord, as the Āḻvār would put it, that He could likewise enable even him, so low, to meditate on Him and compose songs in His praise and sing besides revealing to him, out of His own free will and grace, His exquisite beauty, bedecked with tulacī garland, ever cool, ever lovely and ever fragrant.
 
 \(ii\) Reference to the Lord, as a mountain of gold, shows that He is firmly established inside the Āḻvār, firm as a rock.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram – AzhwAr becomes delighted thinking “emperumAn has blessed me with the ability to describe his saundharyam (beauty) etc like nithyasUris (who have great ability);  how generous he is!”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “the most generous emperumAn who made me experience him through his three types of senses (mind, speech, body) does not know (focus on) anyone but me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr says “How generous emperumAn is! He is so generous that he made me a dhESika (highly capable leader) to enjoy him who is even beyond the abilities of nithyasUris”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAmarai – like a lotus flower  
+kaNNanai – having eyes
+
+with that beauty,  
+viNNOr – nithyasUris  
+paravum – being eternally glorified  
+thalai maganai – having greatness  
+virai – buds  
+pU – flowers  
+maruvu – filled  
+thuzhAyk kaNNi – being the one who is decorated with thuLasi garland  
+em – for us  
+pirAnai – being the lord  
+ponmalaiyai – (due to that togetherness) one who is shining like a golden mountain  
+nAm – we (without leaving, seeing our own lowly nature)  
+maruvi – approached  
+nangu – (like nithyasUris, to be qualified for paramapadham) in a fine manner  
+Eththi – glorifying  
+uLLi – meditating like them (nithyasUris) in our mind  
+vaNangi – falling at his lotus feet
+
+due to the engagement of all three senses as such,  
+nAm – we  
+magizhndhu – being joyful  
+Ada – to dance  
+nA – in the tongue  
+alar – born  
+pA – in the poem  
+maruvi – being attached  
+niRka – to be singing thiruvAimozhi  
+thandha – one who bestowed  
+pAnmai – svabhAvam (nature/quality)  
+Ey – fitting  
+vaLLal – one who is with generosity
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having lotus like eyes; (due to that beauty) he is eternally glorified by nithyasUris and is wearing thuLasi garland that is filled with buds and flowers; he is being our lord and (due to the togetherness with us) is shining like a golden mountain; we (instead of leaving him, seeing our lowly nature) approached him and in proper manner (engaged all our three senses) glorified him, meditated upon him and fell at his lotus feet; (due to this experience in all three senses) the most generous emperumAn having such svabhAvam (quality) of magnanimity, bestowed us to have beautiful poems arising from our tongue, that led us to joy and dancing – Such generous emperumAn would be single-focused on me (AzhwAr).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAmaraik kaNNanai …* – nithyasUris are of such nature that when emperumAn glances at them once, they would feel totally defeated and start glorifying emperumAn like someone  blabbering while being affected with fever. This is as explained in mOksha dharmam “*SruthOyamarthO rAmasya jAmadhagnyasya jalpatha: …*” (This meaning is heard from paraSurAma and vyAsa in a disorderly manner).
+- *thalai maganai* – Though they glorify him, as said in SrIvishNu purANam 5.1.48 “*niravadhya: para: prApthE:*” (excellent and unreachable), he remains supreme.
+- *thuzhAy …* – He won over the nithyasUris by showing his beautiful eyes; he caught AzhwAr through his garland. He got AzhwAr to become bewildered by showing his garland. emperumAn who is having a garland which has abundance of fragrance and flowers.
+- *ponmalaiayai* – he who has become beautiful after uniting with me and who keeps growing. He grew in stature by my glorification. Thus – it is established that emperumAn became radiant after acquiring AzhwAr.
+- nAm maruvi – we, who said “*aruvinaiyEn*” (very sinful) and shied away, are now approaching him.
+- *nangu Eththi* – Glorifying such emperumAn who is glorified by nithyasUris; AzhwAr previously said in thiruvAimozhi 1.10.7 “*vAnavar sindhaiyuL vaiththuch chollum selvanai, endhaiyE enban*” (I call him my father – he is the wealthy one who is meditated upon and glorified by nithyasUris) and shied away. Even when vEdham itself gave up on glorifying bhagavAn as said in thaiththiriya upanishath “*yathO vAchO nivarthanthE*” (the words are returning from glorifying that brahmam), AzhwAr followed him and glorified him.
+- *uLLi* – meditating upon; instead of trying to leave emperumAn, AzhwAr thought about emperumAn.
+- *vaNangi* – worshiped him without any ego, after being forced by bhagavAn’s auspicious qualities. AzhwAr who said in thiruvAimozhi 1.5.2 “*vaNanginAl un perumai mAsUNAdhO*” (If I worship you, would that be an insult), fell at emperumAn‘s lotus feet now.
+- *nAm magizhndhAda* – we who did not have any idea about this divine joy derived from experience with bhagavAn, are now dancing out of great joy.
+- *nAvalar …* – Like a fresh flower arising, the pAsuram which arises out of my tongue and stayed firm in me – Oh such generous emperumAn who is having such generosity as a natural quality!
+- *nA alar pA* – simply arising out of the tongue – even without the help of mind.
+
+It is also explained as AzhwAr saying “Oh lotus eyed lord! Oh you who resemble golden mountain! You have such quality which made us approach you and sing your glories! What a beautiful quality this is! Oh generous one!”.
+</details>
 </details>
 </details>

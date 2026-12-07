@@ -1,7 +1,6 @@
 +++
 title = "०८ कण्डदुवेकॊण्डु ऎल्लारुम्कूडि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८२ - ०८</summary>
 
 कण्डदुवेकॊण्डु ऎल्लारुम्कूडि क्कार्कडल्वण्णनोडु ऎन्तिरत्तु  
@@ -14,7 +13,7 @@ title = "०८ कण्डदुवेकॊण्डु ऎल्लारु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृष्टम् एव अवलम्ब्य सर्वे मिलित्वा नील-सागर-वर्णेन सह मद्-विषये, अङ्गीकृत्यापवादम् उद्घोषयंस् तदा प्रभृति परिगृहीते मद्-अभिनिवेशे कथ्यमाने सखि । मृन्-निबिड-भूमिं सप्त सागरान् महान्तम् आकाशं चातिक्रम्य महान् अभवत्, स्वच्छ-तरङ्ग-परिवृते तस्य वैलक्षण्येनोपवेश-स्थाने [[सुन्दर तिरु- प्पेरस्थले|सुन्दर-तिरुप्पेरै-स्थले]] प्रविशामि गत्वैव ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ surrounded by the ocean with its clear waves.”
 ननगॆ प्रियवादुदन्नू, हितवादुदन्नू माडुव, माडलॆणिसुव गॆळतियरे\! तायन्दिरे\! नीम नन्नमनस्सिनल्लिरुमदन्नु अरियदे, कण्णिगॆ काणुत्तिरुमदन्नु मात्र हेळुत्तिद्दीरि. समुद्रद बण्णदन्तॆ नीलवर्णनादवनॊब्बनू विषयदल्लि इष्टॊन्दु प्रीति ननगॆ उण्टागिरुमदन्ने ऒन्दु अपराधदन्तॆ परिगणिसि, ऒब्ब हॆङ्गसाद इवळिगॆ इष्टॊन्दु प्रेमविरबहुदे? इदु नम्म कुलक्के कळङ्कवल्लवो” ऎन्दे हेळुविरि. नीमहीगॆल्ल हेळिदरू, अदरिन्द ननगॆ अवन मेलिन प्रीति इन्नू वृद्धियागुमदे विना कडिमॆयागुमदिल्ल. अवनल्लि इष्टु प्रीति बेडऎन्दु नीम हेळुमदे ननगॆ अवनल्लि अदु वृद्धियागुमदक्कू ऒन्दु कारणवागिरबहुदु. अदर, आ प्रेमद आळवू, अगलवू, ऎष्टॆन्दु हेळले? ई भूमि यल्लू, एळु समुद्रदल्लू विशालवाद वैकुण्ठलोकदल्लू आ प्रेमवन्नु तुम्बलागदु. अष्टु अप रिमितवादद्दु अवल्लिरुव तिरुप्पेरैनगरदल्लि नॆलॆसिरुववन बळिगॆ नन्नन्नु करॆदुकॊण्डु होगिरि, नीम ऒन्दुवेळॆ करॆदुकॊण्डु होगदिद्दरॆ नानेहोगिबिडुत्तेनॆ. अन्तू नानु अल्लिगॆ होगु मदु खचित. र्तॆ तिरुप्पेरै ऎम्ब दिव्यदेश. इदु पाण्ड्यनाडिन १८ दिव्यदेशगळल्लि १७नॆयदु नवतिरुपति ऎन्दु कॊण्डाडल्पडुव ९ दिव्यदेशगळल्लू ऒन्दु. तमिळुनाडिन तिरुनल्वेलिजिल्लॆयल्लि ई दिव्यक्षेत्रइदॆ. इल्लिय देवरिगॆ मकरनॆडुङ्गुऴैकादन् ऎन्दुहॆसरु. अन्दरॆ मकरकुण्डलगळन्नु किवियल्लि धरिसिद स्वामि ऎन्दु. ई कर्णाभरणगळु ई देवरिगॆ हेगॆ बन्दुसेरिदम ऎन्नुमदक्कॆ ऒन्दु स्थळपुराणवन्नु हेळुत्तारॆ. ऒम्मॆ महालक्ष्मीगॆ भूदेविय विषयदल्लि तुम्बा असूयॆ उण्टायितु. तन्न सवतियाद भूदेवियन्ने पति श्रीविष्णु हॆच्चुइष्टपडुत्तानॆन्दु अवळ भावनॆ. अवळु महर्षि दुर्वासर मॊरॆ होगुत्ताळॆ. कोपिष्ठराद दुर्वासरु वैकुण्ठक्कॆ बन्दाग, भूदेवि पति श्रीमन्नारायणन तॊडॆ य मेलॆकुळितु प्रीतियिन्द पतियन्ने नोडुत्तिरुत्ताळॆ. दूर्वासरु बन्दिद्दन्नू अवळु गमनिस लिल्ल. दूर्वासरिगॆ कोपबन्दु भूदेवियन्नु शपिसुत्तारॆ. आगअवळ मैकान्तियू, सौन्दर्यवू ऒडनॆये नाशवागुत्तदॆ. भूदेवियू हॆदरि दूर्वास ऋषिगळन्ने शापपरिहारक्कागि प्रार्थिसु त्ताळॆ. दूर्वासरु तिरुप्पेरै देवस्थानद कॊळदल्लि स्नानमाडि बरुवन्तॆ आदेशिसुत्तारॆ. आ पुष्क रिणिगॆ शुक्रतीर्थ ऎन्दु हॆसरु. सरि, भूदेवि आ तीर्थदल्लि स्नानमाडलु इळिदु, सूर्यनिगॆ अर्घ्यकॊडलु ऎरडू कैगळन्नु कॊळदल्लि अद्दिदाग अवळ कैगॆ ऒन्दु जॊतॆ मीनिनाकारद किवियल्लि धरिसुव आभरणगळु सिक्किदम. आ आभरणगळु तिरुप्पेरैनगरद देगुलदल्लिरुव स्वामियकिविगॆ बहळ सुन्दरवाद ऒप्पवादम. अन्दिनिन्द अवनिगॆ मकरकुऴैक्कादन् ऎन्दु हॆसरुण्टायितु. इन्नॊन्दु ऐतिह्य इदॆ. मॊदल पद्यदल्लि पिळ्ळैक्कुऴा विळैयाट्टॊलियुम् अऱा तिरुप्पेरैयिल् शेर्वन् नाने ऎन्दिद्दारॆ आऴ्वाररु. ईस्वामिगॆ तन्न देवस्थानद हॊरगॆ पिळैगळु अन्दरॆ मक्कळु माडुव गला टॆ, सम्भ्रम, सडगरगळू बहळ इष्टवन्तॆ. आद्दरिन्द अवनु आगाग तन्न गर्भगृहदिन्द इणुकि अवर आटपाटगळन्नु नोडुवनन्तॆ. आदरॆ अदक्कॆ देवस्थानद गरुडगम्बवे अड्डि ऎन्दु तोरिद्दरिन्द, तन्न सङ्कल्पदिन्दले आ ध्वजस्तम्भवन्नु तुसुबदिगॆ सरिसिदनन्तॆ. इदु अल्लि परम्परॆयिन्द केळि बरु त्तिरुव ऐतिह्य.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 बाह्यं दृष्ट्वैव सर्वे सखि ! मम मिलिता नील-सिन्धु-स्व-भावे-
 नास्मत्-प्रेमावलम्ब्यात्यपवदन-कृतस् तत्-प्रभृत्युत्थ-रागे ।
@@ -97,13 +96,13 @@ My Lord at Tiruppēreyil I have to go and join.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 मम "तं पश्येयम्" इत्य् अभिनिवेशः "सागराद् अतिमहान्" इत्य् उक्त-प्रमाणको न भवति, अतीवातिशयितो जातः; अतो यूयम् अनुमतिं न कुरुथ चेत्, स्व-परत्व-प्रकाशं यत्रोपविष्टस् तत्र सुन्दर-तिरुप्पेरै-स्थले स्वयम् एव गत्वा प्रविशेयम् इति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 दृष्टम् एव अवलम्ब्य - तन्-नामाभिधानम्, "शिरसा प्रणामो ऽपि भविता किम्" (स॰ ५.३.७) इति
 
@@ -115,7 +114,7 @@ My Lord at Tiruppēreyil I have to go and join.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभु के दर्शनार्थ मेरा [[अमिनिवेश|अभिनिवेश]] अब प्रबल हो चुका है, अतः आप लोग यदि जाने- की अनुमति नहीं देती हैं तो वे अपने परत्व को प्रकाशित करते हुए जहाँ विराजमान हैं उस सुन्दर तिरुप्पेरै दिव्यदेश में मैं स्वयं ही चली जाऊँगी; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है।
 
@@ -184,5 +183,109 @@ My Lord at Tiruppēreyil I have to go and join.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The people around could hardly know the depth of the Godlove swelling up the Nāyakī’s bosom but they could, in a way, notice it from the words she uttered, her lamentation and other external changes in her complexion, behaviour etc. Then, they started rebuking her but their remonstration produced the opposite effect, virtually serving as the rich manure for the speedy cultivation of her God-love. And now, it has grown to the astounding dimensions, set out in this song (See also the notes under V-3-4), VII-3-6 and X-10-10).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “my desire to see him is not just greater than ocean, but it has become extreme; hence, if you don’t give your consensus, I will myself go and enter thenthiruppEreyil which is having abundance of water and where he is mercifully seated manifesting his greatness”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNdadhuvE – the external changes only  
+koNdu – with  
+ellArum – everyone (mothers and townspeople)  
+kUdi – together  
+kAr – dark  
+kadal – invigorating like ocean  
+vaNNanOdu – being with the one who is having the form  
+en thiRaththu – my weakness  
+koNdu – considering  
+alar – accusations  
+thURRiRRadhu – throwing  
+mudhalA – as reason  
+koNda – present  
+en – my  
+kAdhal – love  
+thOzhI – oh friend (who first caused)!  
+uraikkil – if I see (to explain it through words)
+
+(not just “*kadalin migap peridhu*” (greater than ocean), but)  
+maN – land  
+thiNi – abundant  
+gyAlam – earth
+
+(surrounding that earth)  
+kadal Ezhum – seven oceans
+
+the great ether (the one which gives space for all of these)  
+visumbum – ether  
+kazhiya – beyond them, having consumed them  
+peridhu – remained huge;
+
+(hence)  
+theL – clear  
+thirai – invigorating due to having waves  
+sUzhndhavan – one nurtured the great love  
+vIRRirundha – residing  
+thenthiruppEreyil – thenthiruppEreyil  
+senRu – go there (to pacify my suffering)  
+sErvan – will reach there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friend! If I try to speak about the love in me which is present due to the accusations thrown at me by everyone seeing my external changes only and my weakness due to desiring to be with emperumAn who is having invigorating ocean like form, it remains huge, beyond the earth which is abundant with land, seven oceans and ether, having consumed them all; I will go to thenthiruppEreyil where one who nurtured my great love is residing, and which is invigorating due to having clear water and waves, and reach there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdadhuvE koNdu* – she would recite his name, perform a praNAmam (obeisance) as said in “*thalayil vaNangavumAngolO?*“; seeing that only, if they become so worried for just these external aspects, what would they feel if they come to know her internal emotions?
+- *ellArum kUdi* – Those \[friends\] who care for her, those \[mothers\] who look for her well-being, and the others \[townspeople\] will all unite together. \[Why would the townspeople come along?\] For blaming someone, even those who don’t normally unite, will unite.
+- *kArk kadal vaNNanOdu en thiRaththuk koNdu* – As she has paled, should she not have lost her complexion to him? Does his complexion not appear as if the ocean flooded and drained subsequently? Uniting my urge with him who is having an invigorating complexion.
+- *alar thURRiththadhu mudhalAk koNda en kAdhal uraikkil* – Would I not remain happy had they not spoken? They are throwing accusations at me to make me withdraw from him fearing their accusations.
+- *alar thURRiRRu* – They threw accusations at me.
+- *adhu mudhal …* – Having that as the cause, my love expanded manifolds like a tree with hundreds of branches.
+- *kAdhal uraikkil* – Even she can’t explain her love. Even if emperumAn‘s qualities which are said in thaiththirIya upanishath as “*yathO vAchO nivarthanthE*” (The speech returned unable to understand and glorify emperumAn), can be explained, her love cannot be explained through words. Her love will consume even emperumAn who is the target of her love. AzhwAr himself, in thiruvAimozhi 10.10.10, first explained emperumAn’s bliss as “*sudar gyAna inbam*” (radiant knowledge and bliss) and then said “*adhanil periya en avA*” (my love which is greater than that).
+- *thOzhI* – You know the efforts which went in to have this love nurtured; now see the result of it.
+- *maN thiNi gyAlam …* – We said “*kAdhal kadalil migap peridhAl*” without analysing; so, how can we explain that? We can only say that it is larger than the largest aspects, but cannot explain it precisely. Earth which has abundance of land. The seven oceans which surround that and the ether which gives space for everything. Beyond all of these.
+
+Her friend asked “If the love overflows like this, what are you going to do?” She says,
+
+- *theL thirai …* – She will reach the place where the emperumAn who will enjoy this love is present. She will go to thenthiruppErai which is surrounded by clear waves, and reach there. We will go to the abode where there is scope for enjoyment as said in SrI rAmAyaNam sundhara kANdam 38.14 “*thasyOpavana shaNdEshu nAnA pushpa sugandhishu \| vihruthya salilaklinnA thavAngE samupAviSam \|\|*” (sIthAp pirAtti says to SrI rAma – I will sweat on playing around the many gardens in the chithrakUta hill which is filled with the fragrance of many flowers, and then rest on your lap).
+- *sErvan senRE* – Now, just the words are not sufficient, I will really go there. I will not send a messenger, and will not wait for his arrival.
+- *senRE sErvan* – Even if I meet him on the way, I will not return. My desire is not to be with him, but to reach the abode \[dhivyadhESam is given greater importance than the emperumAn who resides there\].
+</details>
 </details>
 </details>

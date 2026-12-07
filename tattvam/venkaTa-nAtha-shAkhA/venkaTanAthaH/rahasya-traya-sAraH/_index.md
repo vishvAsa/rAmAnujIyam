@@ -23,6 +23,7 @@ unicode_script = "devanagari"
   - [१](https://archive.org/details/PVir_shrimath-rahasya-traya-saara-part-1-by-shri-sarbodhini-2012-chennai-tamil-shri-nrisimgha-priya-) [२](https://archive.org/details/jXED_shrimath-rahasya-traya-saara-part-2-by-shri-sarbodhini-2013-chennai-tamil-shri-nrisimgha-priya-/page/114/mode/2up)
   - अत्र जटिल-वादाः संस्कृतेनैव केचित् प्रस्तुताः।
 - नरसिंहाचार्यः। 
+- उत्तमूर्-वीरराघवाचार्यः - [१](https://archive.org/details/shrI-vaiShNava-tattva-granthAH/ra-tra-sA_vIra_01.pdf) [२](https://archive.org/details/shrI-vaiShNava-tattva-granthAH/ra-tra-sA_vIra_02.pdf)
 
 ### अज्ञातभाषा
 
@@ -41,7 +42,7 @@ unicode_script = "devanagari"
 - परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः  
   ("घनगिर्यप्पळाचार्यैः कृतां सारप्रकाशिकाम्‌। सङ्ग्रहिष्ये यतिरहं परकालस्तदन्वयः॥")
 - लक्ष्मीपुर-श्रीनिवासः - रहस्य-त्रय-सार-सङ्ग्रहः
-- नीलमेघार्यः - अनुवादः
+- नीलमेघार्यः - अनुवादः [TW](http://nsktu.ac.in/wp-content/uploads/2020/11/srimadrahasyatrayasara-15265.pdf)
 - तूपुल्-वेङ्कटाचार्य-व्याख्या १९३७ [TW](https://archive.org/details/ksu.27792.srimadrahasyaeya0000srik/page/n4/mode/1up)
 
 #### सारः
@@ -63,4 +64,4 @@ unicode_script = "devanagari"
 
 - CM-विजय-राघवः - आचार्यहृदयान्वेषिणी [TW](रहस्यत्रयसारः - कन्नडे - https://archive.org/search?query=creator%3A%22C.M.Vijayaraghavacharya%22)
 
-- सरगूरु-माडभूषि-श्रीनिवास-वरदः - सारचन्द्रिका [१](https://archive.org/details/2015.382277.SrimadraHasya/page/n45/mode/1up)
+- सरगूरु-माडभूषि-श्रीनिवास-वरदः - सारचन्द्रिका [१](https://archive.org/details/2015.382277.SrimadraHasya/page/n45/mode/1up) [२](https://archive.org/details/svs.srimadrahasyatrabhaga2.0000unse/mode/1up)

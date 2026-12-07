@@ -1,7 +1,6 @@
 +++
 title = "०४ इन्नुयिर्क्कुएळैयर्मेल् वळैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२२ - ०४</summary>
 
 इन्नुयिर्क्कुएळैयर्मेल् वळैयुम् इणैनीलविर्कॊल्?  
@@ -14,7 +13,7 @@ title = "०४ इन्नुयिर्क्कुएळैयर्मे�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > सरस-प्राणायैवाबलानाम् उपरि नम्राव् उभौ नील-चापौ वा,  
 > स्थिर-गुणस्य मदनस्येक्षु-चापो वा मदनस्य।  
@@ -38,7 +37,7 @@ come to me and burn my precious heart and body.”
 ईग पराङ्कुशनायकिगॆ स्वामिय हुब्बुगळन्नु वर्णिसुवासॆ. आ हुब्बुगळु मोहकवागिद्दु, तन्नप्राणगळन्नु कॊण्डुहोगलु बन्दिवॆयो ऎम्बन्तॆ बासवागुत्तिदॆयन्तॆ. अष्टर मट्टिगॆ अवळ न्नु वशपडिसिकॊण्डिवॆ. स्वामियन्नु नोडलु आसॆयिन्द बन्दहॆङ्गळॆयर सुत्तलू बन्दु पीडिसु त्तिरुव मन्मथनबिल्लुगळो ऎम्बन्तॆयू तोरुत्तिवॆ. आ मन्मथनू सौन्दर्यवन्ने गुणवागुळ्ळ वनु. (मन्मथनिगॆ सौन्दर्यवे प्रधानगुण) अदे आयुध. कप्पु बण्णद कब्बिन जिल्लॆगळन्तिवॆ अवन बिल्लुगळु. स्वामिय हुब्बुगळु आ कब्बिन जिल्लॆगळन्तिवॆ, अन्दरॆ मन्मथन बिल्लुगळन्तिवॆ. मन्मथनिगॆ तन्दॆयाद नन्नस्वामि कृष्णनु ऎल्लरिगू तन्दॆये मन्मथनन्तॆये स्वामियू सुन्दर. अवन हुब्बुगळु नन्न प्राणवन्नु कष्टपडिसुत्तिवॆ. सदा नन्नकण्ण मुन्दॆ बन्दु अवन प्रेय सियाद नन्नन्नु ऎडॆबिडदे हिंसिसुत्तिवॆ.” ऎन्नुत्तारॆ आऴ्वाररु. स्वामिय सौन्दर्यवे अन्थाद्दु. ऎल्ला अवतारगळल्लू अवनु सुन्दरने. “पुंसां दृष्टि चित्तापहारिणं” ऎन्दु रामचन्द्रनन्नु वाल्मीकिगळु वर्णिसलिल्लवे. पुरुषरू ऎवॆइक्कदे रामनन्नु नोडि कण्तुम्बिकॊळ्ळुत्तिद्दरन्तॆ. आऴ्वा ररू स्वामिय सौन्दर्यवन्नु मनदल्ले अनुभविसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 किं भोग्य-प्राण-हृत्यै सु-दृग्-उपरि-नमन्-नील-कोदण्ड-युग्मं ?
 सौन्दर्य-स्थैर्य-भूमाधिक-मदन-[[धनुर्वेक्षवं|धनुर् वैक्षवं]] मन्मथस्य ।
@@ -90,13 +89,13 @@ At my life, standing quite firm?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "[[किम्वैवमधरोत्तरता|किं वैवम् अधरोत्तरता]] जाता किम्" इति श्री-सौन्दर्यं परित आक्रमद् आगत्य बाधते इति तद्-वाधा-प्रकारम् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[P137]]
 नमनस्य विषयेण च विना — अकर्मकम् अकर्तृकं [[नस्त्रीभवतः|नम्रीभवतः]]। विषयाभावात् कर्म नास्ति, [[नाम- यित्र्यभावात्|नमयित्र्यभावात्]] कर्ता नास्ति। अबलानाम् उपरि नम्रौ नीलाव् उभौ चापौ वा। "शक्र-चाप-निभे चापे गृहीत्वा शत्रु-नाशने" (रा॰ सु॰ ३५.४४) इत्य् उक्त-प्रकारेण। इन्द्रधनुषः "अबलानाम् एव बाधा कर्तव्ये" ति निर्बन्धो नास्ति किल। स्थिर-गुणस्येत्यादि — स्त्री-जन्मनाम् एव बाधार्थः कामस्य चापो वा। तत्रापि रुद्रेण देह-नाशात् पूर्वं तत्-कर-स्थेन चापेन भवितव्यम्। इक्षु-चापो वा — नेत्रस्य आभास-मात्रं बाधकत्वं दृढम्। तत्-सम्बन्ध-प्रयुक्त-राज-कुलम् अवलम्ब्य संचरतो हस्ते विद्यमानस्य चापस्य एतावद् दाढ्र्यं न स्यात्, तस्यापि जनकस्य कृष्णस्य श्रीमद्भ्यां भवितव्यम्। मदनस्येत्यादि — स्व-हस्त-गत-[[स्वहस्तगतशा|शार्ङ्ग]]-सदृश-भ्रू-मण्डल-सुन्दरस्य भ्रूभ्यां स्वयं भवितव्यम्। गोदाम्बाया वार्ता किल् इयम्। "धर्मम् अजानन् धूर्तम्" (रा॰ सु॰ ३६.४२) = धर्म-ज्ञाने ऽभिषिक्त-क्षत्रियस्य उदराद् जातेन न भवितव्यं किम्? यादवाः साक्षात्-किरीटं न धरेयुः किल। आनृशंस्य-विषये प्रथमतो नूतन-भोजनम् अपि न जानाति। श्री-नन्द-गोपः स्वस्य राज्य-कोण-मार्गेण संचरन्तं पुत्रं किल् उत्पादितवान्। स्वहस्तेत्यादि — हस्ते चापे दृष्टे, "मुखे स्थातुं योग्यं हस्ते तिष्ठति" इति वक्तुं योग्यं भवति, मुखे दृष्टे हस्ते स्थातुं योग्यं भवति। "शार्ङ्ग-सदृश" इत्य् अनेन — सर्वथा साम्यम् उच्यते। भ्रू-मण्डल-सुन्दरस्य = "धर्मं" न जानातीति त्यक्तुं न शक्यते, तादृशं किल सौन्दर्यम्। मेलन-शून्यम् = केचन पदार्थाः सन्ति किल — रूपेण सुन्दराः, दर्शने उपभोग-योग्यतां विना [[तिष्ठतः|तिष्ठन्तः]]; तद्वत्, विग्रह-सौन्दर्यम् एव, आशावतां पार्श्वे रसो ऽस्ति चेद् अपि न तिष्ठेत्। अपश्यत किम् = तस्य मेलन-स्वभावाभावे ऽपि, अस्माकं मेलन-स्वभावाभावे किल त्याग-सम्भवः; तस्य मेलनाभावेन अस्माकम् अनुसृत्य सञ्चारः कर्तव्यो जातः। भ्रुवौ ते एव — पूर्वोक्तानि [[सौन्दर्याण्यनुकूलानीनि|सौन्दर्याण्य् अनुकूलानीति]] वक्तुं योग्यानि जातानि — अनयोर् बाधकत्वेन। मम प्राणस्योपर्य् आगच्छन्त्यौ — स्थितिस् तत्र, तथापि दृष्टिर् ममोपरि भवति। कुत्रापि [[पाश्र्ववलोकन|पार्श्ववलोकनम्]] अजानन्त्यौ तिष्ठतः किल। बाधेते — [[हतः|हतौ]]। सदा स्थित्वा — बाधका अप्य् अनित्याः सन्ति हि केचन पदार्थाः, एते न तथा भवतः, सदा ऽविशेषेण बाधेते। मां बाधितुं नित्यत्वम् आरोप्य तिष्ठतः; "नित्यं नित्याकृतिधरम्" (तै॰ आ॰ २.१४) इत्य् उक्तं किल बाधे॥ ४ ॥
@@ -104,7 +103,7 @@ At my life, standing quite firm?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह नीचे रहने वाला अधर ऊपर आ गया है क्या ? ऐसे सोचकर सौन्दर्य आकर मुझे बाधा पहुँचा रहा है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -169,5 +168,87 @@ At my life, standing quite firm?
 \(i\) And now, it is the turn of the Lord’s brows, well bent like a pair of bows, to torment the Nāyakī and sap her life. The proverbial bows of ‘Manmata’ (Cupid) are known to attack their natural targets, the women.
 
 \(ii\) Lord Kṛṣṇa could be regarded as the Father of Manmata, the deity of exquisite charm, inasmuch as He begot upon Rukmiṇī, Pradyumna, extremely charming, as it were, a re-incarnation of Manmata. Kaṇṇaṉ’s brows bore such a perfect resemblance to the bows that they could be easily mistaken for each other.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says “His distinguished, divine eye brows are tormenting so much that it makes me think that previous torments are pleasures”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “The divine eye brows of krishNa who is the real cupid and the cause for kAma (cupid) are tormenting my soul”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr is mercifully explaining how the divine brows are tormenting him asking “What! Have the divine lips become great now?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+in – good  
+uyirkku – life (to steal)  
+Ezhaiyar mEl – on girls (who are desirous)  
+vaLaiyum – (themselves) bend and torment  
+neelam – having dark complexion  
+iNai – pair  
+viRkol – are these bows
+
+(otherwise)  
+manniya sIr – having qualities such as firmness, beauty etc  
+madhanan – cupid’s  
+karuppuch chilai kol – is this the sugarcane bow (which torments those who are in love)?  
+madhanan than – for that cupid  
+uyir – being the life giver  
+thAdhai – being the father  
+kaNNan – krishNa  
+perumAn – greater than all  
+puruvam avaiyE – divine eye brows (like the bow in his hand);  
+en – my  
+uyir mElanavAy – (being desirous) on my soul  
+enRum – always  
+ninRE – remaining firm  
+aduginRana – tormenting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Are they two bows which are having dark complexion when themselves bend and torment the good life of girls? Is this the sugarcane bow of cupid who is having qualities such as firmness, beauty etc? They are the divine eye brows of krishNa who is life giver and the father for cupid, and is greater than all; they are always remaining firm in tormenting my soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in uyirkku* – to take away my good soul.
+- *Ezhaiyar mEl vaLaiyum* – While there is none to bend and no reason to bend – it bent due to no reason and no one to bend. As it says “*Ezhaiyar*” (helpless), there is no reason to bend, as there is none set out to bend, there is no karthA (doer). Are these two bows which are bending (to hurt) helpless girls? As said in SrI rAmAyaNam kishkindhA kANdam 3.9 “*SakrachApa nibEchApE gruhIthvA Sathru nASanE*” (Holding on to bows similar to indhra’s bow which can destroy enemies). For indhra’s bow, there is no restriction that it should only torment helpless girls.
+- *manniya sIr …* – Is it the bow of cupid which only torments girls? That too, this must be the bow in his hand, before he lost his form at the hands of rudhra.
+- *karuppuch chilai kol* – Being unreal to the eyes and the harm is firmly placed in the heart. The bow in the hand of cupid who has royal heritage of having emperumAn as his father, will not do such harm. These must be the divine eye brows of krishNa who is the father of such cupid.
+- *madhanan …* – As ANdAL says in nAchchiyAr thirumozhi 14.6 “*than kaich chArngam adhuvE pOl puruva vattam azhagiya*” \[wife knows better\], these must be the divine eye brows of emperumAn which resemble his own SArnga bow. \[Explaining the meaning of this pAsuram\] “*dharumam aRiyAk kuRumbanai*” – Should he not be born as the son of a crowned king, to know dharmam? yAdhavas are not direct rulers. krishNa does not know mercy at all. SrI nandhagOpar begot a son who would roam around as he pleased \[without any rules\]. “*than kai …*” – when one saw the bow in the hand, he would say “what was in his face \[eye brows\] is now present in his hand!” Similarly on seeing the eye brows in the face, “what was in his hand is now present in his face!” Saying “*adhuvE pOl*” indicates the equivalence between the eye brows and the bow. His divine form is so beautiful that even if he does not know any dharmam, we have to hold on to him. “*poruththamiliyai*” – some objects, when the complexion is nice, will still be unusable; similarly, he \[and his eye brows\] have such beautiful form, he will not let us enjoy him. “*kaNdIrE*” – though he does not want to unite with us, can we give up, if we don’t want to unite with him? His dislike makes us follow him more.
+- *puruvam avaiyE* – The suffering inflicted by the eye brows is such that it makes us think that the previous torments are pleasures.
+- *en uyir mElanavAy* – While they are present in his face, their target is me. They remain as said in thiruvAimozhi 2.6.2 “*engum pakkam nOkkaRiyA*” (they don’t look at anything else).
+- *aduginRana* – they are killing us.
+- *enRu ninRE* – While some objects are harmful, they are temporary too. Unlike those, these (the eye brows) are constantly tormenting me. They have assumed permanence to torment me; that which is said as “*nithyam nithyA kruthitharam*” (that which is permanent and assumed permanence) is tormenting me.
+</details>
 </details>
 </details>

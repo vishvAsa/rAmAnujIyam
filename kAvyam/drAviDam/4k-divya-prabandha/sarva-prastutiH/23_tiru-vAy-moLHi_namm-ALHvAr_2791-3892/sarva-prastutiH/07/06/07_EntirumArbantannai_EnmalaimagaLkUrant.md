@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎन्तिरुमार्बन्तन्नै ऎन्मलैमगळ्कूरन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१४ - ०७</summary>
 
 ऎन्तिरुमार्बन्तन्नै ऎन्मलैमगळ्कूरन्तन्नै  
@@ -14,7 +13,7 @@ title = "०७ ऎन्तिरुमार्बन्तन्नै ऎन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[मच्छीवक्षस्कं|मच्छ्री-वक्षस्कम्]] मच्छैल-सुता-विभागम्, सदा मम जिह्वाङ्गनाम् मुख-प्रदेशे धृतवन्तम् चतुर्मुखम् । [[स्थितशचीपति|स्थित-शचीपतिम्]] भूमिम् उद्धृत्य प्राकारॉँस् त्रीन् दग्ध्वा जित्वेन्द्रियाणि धावितवन्तम् व्योमेशानम् न द्रक्ष्यामि किम् ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ with Girija the daughter of the Himalayas?
 ईग आऴ्वाररु ऎल्लॆल्लू तन्न स्वामियाद श्रीमन्नारायणनन्ने काणलारम्भिसिद्दारॆ. लक्ष्मीदेवियन्नु तन्न वक्षस्थलदल्लिट्टुकॊण्डिरुमदन्नु कण्डु, “इवनल्लवे नन्नस्वामी\! लक्ष्मीदेविय न्नु तन्न अधीनदल्लिट्टुकॊण्डिरुववनु\! ऎन्नुत्तारॆ, हिमवत्पर्वद ऒडॆय हिमवन्तन मगळाद पार्वतियन्नु तन्नशरीरद अर्धभागवन्नागिये माडिकॊण्डिरुव रुद्रदेवनल्लियू अन्तर्यामि यागि अवने इद्दु जगत्तिन लयव्यापारवन्नु माडिसुत्तिरुमदन्नु काणुत्तारॆ. सरस्वतियन्नु पत्नि यन्नागिसिकॊण्डु, अवळन्नु तन्ननालगॆय मेले इरिसिकॊण्ड ब्रह्मनल्लू अवनु अन्तर्यामि जगत् सृष्टियन्नु माडुत्तिरुमदन्नू कण्डु आश्चर्यपडुत्तारॆ. इवरिब्बरिगू समनागि निन्तु स्वर्गलोकवन्नाळुत्तिरुव इन्द्रनल्लू श्रीमन्नारायणनन्नु काणुत्तिद्दारॆ. मत्तॊन्दु क्षणदल्लि स्वामियु वराहनागि, समुद्रदाळदल्लि हुदुगिद्द भूमियन्नु तन्न कोरॆगळिन्द ऎत्ति, अमगळ मेलॆये कूरिसिकॊण्डिद्दन्नू नॆनॆदु, स्वामिय अत्यपूर्व शक्तियन्नु नॆनॆदु अवनन्नु यावाग कण्डेनो ऎन्दु परितपिसुत्तारॆ. त्रिपुरवन्नु दहिसिद परमशिवनिगॆ, अन्तर्यमियागियादवनन्नू इन्द्रियगळन्नू जयिसि गॆद्दब्रह्मनल्लि अन्तर्यमियागिरुववन न्नू, इन्द्रनल्लू इद्दु स्वर्गवन्नाळिदवनु ई स्वामिये ऎन्दु चिन्तिसुत्ता अवनन्नु काणलारॆनो एनो ऎन्दु निरासॆ हॊन्दुत्तारॆ. सरस्वतियन्नु नालिगॆयल्लिट्टुकॊण्ड ब्रह्मनागि सृष्टि माडिदवनू पार्वतियन्नु तन्न देहद अर्धवन्नागिसिकॊण्ड रुद्रनागि त्रिपुरवन्नु दहिसिदवनू, नीने नन्न स्वामी\! ऎन्नुत्तारॆ. ब्रह्म, रुद्र, इन्द्र ऎल्लरू निन्न अधीनरे अन्था सशक्त देवतॆगळे निन्न अधीनरॆन्द मेलॆ, नानू निन्न अधीनने अल्लवे? निन्न कृपॆयिल्लदे नानु निन्नन्नु काणलारॆनल्लवे? स्वामि कृपॆ माडु. आदरॆ आ कृपॆ नन्न मेलॆ यावाग हरिसुवॆ?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-वक्षस्कं मम गिरि-सुता-भागिनं मे सदा वाक्-
 देवी-राजद्-वदन-चतुरास्यान्तरं मे सुराणाम् ।
@@ -83,13 +82,13 @@ The senses, the destroyer great of the triple citadels?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 उद्देश्य-लाभस् तेनेति स्थितम् (रा॰ सु॰ ३८.२०) [[अस्मिञ्शरसि|अस्मिञ् शिरसि]] प्रवृत्तेः प्राप्त्य्-अभाव-रूपम् पारतन्त्र्यम् स्थितम् तेन प्राप्तौ जननीयायाम् को ऽपि बाधो नास्तीति स्थितम्; एवम् सत्य् अप्य् अ-लाभ-दर्शनात्, "अहम् अनेन अ-लाभ-क्लेशेन सह स्थित्वा नक्ष्यामीत्य्-एतावद् एव" इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 मच्छ्री-वक्षस्कम् — अत्र "मत्" इत्यस्य विशेषणांशे ऽन्वयः[^123_1] मच्छ्री-देवी-नित्याधिष्ठित-वक्षस्कवत् । मत्-स्वामिनी महालक्ष्मीर् वक्षसि यस्य तत् । मच्छैल-सुतेत्यादि — अनयोः पदयोर् अस्मद्-शब्दार्थस्य विशेष्यांशे तात्पर्यम् । तस्य विभूति-योगस्य अनुगुणतयोच्यते, "विस्मृत्यापि बहिर् न प्रणमन्तः पुरुषाः" (चतुर्थ ति॰ अ॰ ६८) इति तिष्ठति किल । नैतैः सह स्वस्यैको ऽन्यो ऽस्तीत्य् आह । मच्छैल-सुता-विभागम् — हिमवतस् तनयाम् स्वशरीरे एकस्मिन् पार्श्वे दधानम् रुद्रम् स्वाधीनम् कृत्वा तत्-स्वामित्वेन वर्तमानम् । सदेत्यादि — सरस्वतीम्, सदा तुल्यम् स्वस्य पार्श्वे स्वीकृत्य तिष्ठतश् चतुर्मुखस्य अन्तरात्मतया स्थितम् । स्थित-शचीपतिम् — एतयोर् गणनाया अनन्तरम् स्वस्य गणना यथा स्यात् तथा अन्यूनैश्वर्यवत्तया स्थितस्य इन्द्रस्यान्तरात्मतया स्थितम् । "स ब्रह्मा स शिवः" (तै॰ ना॰ ११) इत्य् उक्तौ "सेन्द्रः" इति तुल्यत्वेनाभिधानस्य योग्यतया [[योग्यतयाऽभिघात५क्षमस्ये- न्द्रस्यान्तर्यामित्वेन|अभिघात-क्षमस्य[^124_2] इन्द्रस्य अन्तर्यामित्वेन]] स्थितम् । इदानीम् एतद्-अभिधानस्य तात्पर्यम् किम् ? इति चेत्, पूर्वम् — स्वरूपम् उच्छ्रायश् च तद्-अधीनम् इत्य् उक्तम्; अत्र प्राप्त-यौवनान् पुत्रादीन् सदृश-विषयेषु विवाहम् कारयितारः पित्रादय इव, अयम् इति । तथा च एतेषाम् महिषी-लाभश् च स्वस्व-प्रयुक्तो न भवति, किन्तु सर्वेश्वर-प्रयुक्त इत्य् उक्तम् भवति । भूमिम् उद्धृत्य इत्यादि — एतेषाम् प्रवृत्तयः सर्वास् तद्-अधीना इत्य् उच्यते — उपरि । भूमिम् उद्धृत्य — प्रलयार्णव-मग्नाम् अण्ड-भित्तौ लग्नाम् भूमिम् महा-वराहो भूत्वा प्रविश्योद्धृत्यारोहण-समये व्यापारस् तद्-अधीनो यथा, तथा तेषाम् व्यापाराश् च तद्-अधीना इत्य् उच्यते । प्राकारॉँस् त्रीन् दग्ध्वा — प्राकार-त्रयम् च दग्ध्वा "विष्णुर् आत्मा" (भारते कर्णपर्वणि ३५.५०) इत्य् उक्तम् किल; तद् अपि त्वद्-अधीनम् ।
 
@@ -102,7 +101,7 @@ The senses, the destroyer great of the triple citadels?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सब प्रकार से भगवत्प्राप्ति का मार्ग प्रशस्त होने पर भी उसका अलाभ देखकर आल्वार इस गाथा में 'मैं इस अलाभजन्य क्लेश के साथ रहकर विनष्ट हो जाऊँगा, वश इतना ही है' इस प्रकार नैराश्य प्रगट करते हैं ।
 
@@ -157,5 +156,87 @@ The senses, the destroyer great of the triple citadels?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord got Brahmā and Śiva married to their respective consorts, Malaimakaḷ (Pārvatī) and Nāmakaḷ (Sarasvati) and so also Indra to Saśi as the parent gets the sons, come of age, suitable brides. The Lord is also the Internal Controller of all including these exalted personalities. There are certain things like redemption of the Earth by the Lord Himself, assuming the gigantic form of a Boar and certain others like the destruction of the Tripurā (three citadels) and the three demoniac brothers who ruled the citadels, functioning as the Internal Controller of Rudra. Brahmā, the Demiurge had to acquire control over the senses, preparatory to his being entrusted with the task of creation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “Will I see emperumAn who is the cause for the enjoyment of brahmA et al starting with their wives, and their super-human activities?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Will I see emperumAn who protects in all manner, both directly and through other agents?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. The expected result is at emperumAn’s disposal. AthmA has pArathanthriyam (total dependence) which makes it inapt to try on its own; there is no shortcoming to acquire the result by emperumAn’s grace; looking at not having attained the result yet, AzhwAr says “Will I perish with this longing to get the result?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en thirumArban thannai – one who revealed to me his Sriya:pathithvam (being the divine consort of SrI mahAlakshmi) which highlights his lordship.  
+en malai magaL kURan thannai – one who revealed to me his having rudhra who has pArvathi in half of his body, as prakAra (form)  
+enRum – always  
+en nA magaLai agampAl koNda nAnmuganai – one who revealed to me his having four-headed brahmA who has sarasvathi, the deity for tongue (knowledge) as his confidential consort, as prakAra  
+ninRa – standing (in equality with them)  
+sasIpathiyai – one who is having indhra, the consort of sasI, as prakAra
+
+(directly)  
+nilam kINdu – lifting up the earth
+
+(being the antharyAmi (indwelling super-soul\|) of rudhra)  
+mUnRu eyil eriththa – burning down the three towns
+
+(as part of srushti, which is done by being the antharyAmi of brahmA)  
+pulan – senses  
+venRu – win over  
+thurandhu – driving away
+
+(being the antharyAmi of indhra)  
+visumbu ALiyai – protecting by ruling the heaven  
+kANEnO – will I not see?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Will I not see emperumAn who revealed to me (a) his Sriya:pathithvam (being the divine consort of SrI mahAlakshmi) which highlights his lordship, (b) his having rudhra who has pArvathi in half of his body, as prakAra (form), (c) his having four-headed brahmA who has sarasvathi, the deity for tongue (knowledge) always as his confidential consort, (d) his having indhra \[who is standing  equally with brahmA and rudhra\], the consort of sasI, as prakAra, (e) who lifted up the earth, who burnt down the three towns \[as being the antharyAmi of rudhra\], and who drove away and won over the senses \[as being the antharyAmi of brahmA\] and who protected by ruling the heaven \[as being the antharyAmi of indhra\]? Implies “I who am considering this seeing of emperumAn who is protector in all manner, as goal, am not seeing him!” eyil – fort, implying town inside the fort.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en thiru mArban thannai* – Here, “*en*” (my) is focussed on viSEshaNAmSam (attribute) \[i.e., thiru is the attribute, and mArban is the entity\]; as seen in thiruvAimozhi 7.2.9 “*en thiru magaL sEr mArban*“, here it means, one who has my lady lord periya pirAttiyAr in his divine chest.
+- *en malai magaL …* – Starting here, “en” is focussed on the viSEshyam (emperumAn, the underlying entity of the dhEvathAs). Except to speak about them as his wealth, AzhwAr who remains as said in nAnmugan thiruvandhAdhi 68 “*maRandhum puRam thozhA mAndhar*” (those who don’t worship any one other than emperumAn), will not consider these dhEvathAs to be related to him \[to identify them with some relation saying “my …”\].
+- *en malai magaL kURan thannai* – emperumAn who has at his disposal, rudhra, who has the daughter of himavAn, pArvathi on one side of his body.
+- *enRum …* – one who is the antharyAmi of four-headed brahmA who always has sarasvathi along with him.
+- *ninRa sasIpathiyai* – one who is the antharyAmi of indhra, who is comparable in wealth, to be counted along rudhra and brahmA. One who is the antharyAmi of indhra, who is recited along in nArAyaNa sUktham as “*sEndhra:*” (he is indhra) while reciting “*sa:brahmA sa:Siva:*” (he is brahmA, he is rudhra) and is supported to stand along with them. What is the purpose of highlighting these? Previously, their true nature and greatness were at emperumAn’s disposal; here, as a father would find a suitable bride for his marriage-ready son et al, their wives were also granted by sarvESvaran only and not acquired on their own.
+- *nilam kINdu …* – Further, it is explained that their activities too are at his disposal.
+- *nilam kINdu* – Just as when mother earth became drowned into the ocean of deluge and became stuck to the wall of the oval shaped universe, emperumAn assumed the form of a mahAvarAha (great wild-boar), lifted her up and had total control over the situation, their \[rudhra et al\] activities are also under his full control.
+- *eyil mUnRu eriththa* – One who burnt down three forts. It is said in mahAbhAratham karNa parvam “*vishNur AthmA*” (vishNu remained as the antharyAmi); that \[act\] was also at his disposal.
+- *venRu pulan thuRandha* – One who won over the senses, as part of creation. One who drove away the senses, winning over them.
+- *visumbu ALiyai* – One who fully rules svargam. (Here AzhwAr is reciting emperumAn along with the agents of this world to emphasise that since all actions are at his disposal, AzhwAr’s desire should also be fulfilled by him only).
+- *kANEnO* – \[Will I not see?\] Hence, it is concluded; attaining the desired goal is at his disposal; my actions are also at his disposal, to not let me try on my own. Now, only if the result is acquired by my effort, there is reason for delay; as the result is at his disposal, there should not be any delay. Even after this being the case, as AzhwAr is seeing himself not having attained the result, becomes anguished thinking “Will I perish with this longing?”
+</details>
 </details>
 </details>

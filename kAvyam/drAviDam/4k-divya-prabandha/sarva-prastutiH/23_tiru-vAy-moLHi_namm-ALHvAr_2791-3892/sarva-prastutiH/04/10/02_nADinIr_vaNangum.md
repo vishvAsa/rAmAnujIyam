@@ -1,7 +1,6 @@
 +++
 title = "०२ नाडिनीर् वणङ्गुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२३ - ०२</summary>
 
 नाडि नीर्व णङ्गुम्  
@@ -18,7 +17,7 @@ title = "०२ नाडिनीर् वणङ्गुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मृगयित्वा युष्माभिर् आश्रयणीयान् देवान् युष्मांश् च प्रथमम् सृष्टवतः, अजहत्-श्री-कीर्तेर् आदिनाथस्य तस्य सादरम् नित्य-वास-स्थानालयाम् । सौध-गृहावृताम् सुन्दर-श्री-कुरुकानगरीम् ताम्, गीत्वा नर्तित्वा स्तुत्वा गच्छत नाना-लोक-स्थाः ! व्याप्य ॥ २ ॥
 </details>
@@ -38,7 +37,7 @@ go to Thirukkuruhur, sing and dance and praise the god:
 ऎल्ला जीवरुगळे, हुडुकि नीवु पूजिसुव दैववन्नू निम्मन्नू हिन्दॆ ऒन्दु कालदल्लि पडॆदवनाद, नित्यसिद्धनाद कल्याणगुणगळुळ्ळ, कीर्तिवन्तनाद, जगदादियाद स्वामियु स्वतः इष्टपट्टु नॆलसिरुव पवित्रमन्दिरवाद, महडिमनॆगळिन्द सुत्तुवरिदिरुव, सुन्दरवाद तिरुक्कूरुहूरन्नु हाडि, नलिदाडि, स्तुतिसि, \(इदर कीर्तियन्नु\) ऎल्लॆल्लू हरडि, नडॆयिरि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अविष्याश्रयणीयम्|अन्विष्याश्रयणीयम्]] अत्र भवतां देवं च वश् चादिना
 [[पूर्व|पूर्वं]] सृष्टवता ऽनवद्य-गुण-सत्-कीर्ति-श्रिया सादरम् ।
@@ -138,13 +137,13 @@ Who created both you and the deities you revere.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 आश्रयतो युष्मान्, आश्रयणीयांस् तांश् च अविशेषेण सर्वान् सृष्टवतो नित्य-वास-स्थानत्वात् प्राप्य-भूताम् श्रीनगरीम् आश्रयत' इति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 मृगयित्वा युष्माभिर् आश्रयणीयान् देवान् - वचनाभासैर् युक्त्याभासैश् च, [[स्वत|स्वतः]]-उत्कर्षाभावेन स्वयं पश्चात् गच्छतः, युष्माभिर् बहिरङ्क्त्वा[^10_2_1] प्रयासेन रक्षितान् युष्माभिर् आश्रयणीयान् देवान् । मृगयित्वा - चोरा इव, अन्विष्य ग्रहीतव्या भवन्ति । अजापहारिणश् चोराः खल्वेते, 'दिव्याया दुर्लभम् औषधम्' इति तत्राजम् अबघ्नन्, अतो ऽन्विष्य ग्राह्याः । 'चोराणां भयस्य वनम् अपि नालम्' इति प्रकारेण, स्वान् आश्रयितुम् आगच्छतो ऽपि स्वबन्धनायागतान् ज्ञात्वा धावन्ति । युष्माभिः - [[राजसंस्तामसैश्च|राजसैस्-तामसैश् च]] युष्माभिः । युष्माभिर् इति - तैस् सह स्वस्य सम्बन्धं छित्त्वा वदति । युष्माकं प्रतिपत्तिर् एव तेषां को ऽप्य् उत्कर्षो नास्ति । युष्माभिर् आश्रयणीयान् देवान् युष्मांश् च - युष्माभिर् आश्रयणीयाः, [[राजसास्तामसाच|राजसास्-तामसाश् च]] देवता युष्मांश् च । प्रथमं सृष्टवतः - सृष्टिसमये ताः प्रथमतः सृष्ट्वा पश्चाद् युष्मान् असृजत् । 'यो ब्रह्माणं विदधाति पूर्वम्' (श्वेता॰ ६.१८) इत्य् उक्त-प्रकारेण - ब्रह्माणं सृष्ट्वा [[पश्चा टिकलार्वाचीनानसृजत्|पश्चाद्-इतरार्वाचीनान् असृजत्]] । युष्माभिर् आश्रयणीयान् देवान् युष्मांश् च प्रथमं सृष्टवतः -  
 
@@ -159,7 +158,7 @@ Who created both you and the deities you revere.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे चेतनों ! आश्रय लेने वाले आप लोगों और आश्रयणीय देवताओं की पूर्णरूप से सृष्टि करने वाले भगवान् की नित्यवासस्थली होने से परम प्राप्य, श्रीकुरुकापुरी का आश्रय लो; यह विषय इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -234,5 +233,164 @@ Who created both you and the deities you revere.
 \(ii\) It is Lord Viṣṇu, the Supreme, that ushered in all the subjects, classified under different denominations and so, worshipping the lesser deities amounts to the worship of one section of the Lord’s subjects, by another. The Āḻvār deprecates the men of this world running after these deities, searching for them, instead of searching for the Supreme Lord, as enjoined by the Scriptures, ‘*Sonveṣṭavyaḥ*’.
 
 \(iii\) The Universal Father is the only Lord and all the others are His vassals. Whoever arrogate to themselves independence are veritable thieves. The lesser gods also are such thieves in as much as they gulp down the sacrificial food which should legitimately go to the Lord and when the sacrificers seek them with prayers for boons, they run away like thieves. These gods only rob from the sacrificers what is God’s own and they have nothing which they can call their own and grant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram, AzhwAr says to those who are created by emperumAn “You and the dhEvathAs you worship are the same \[when it comes to being created by bhagavAn\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr – you (who are filled with rajas (passion) and thamas (ignorance))  
+nAdi – determine (based on your own quality)  
+vaNangum – surrender  
+dheyvamum – dhEvathAs  
+ummaiyum – you as well (who are intent on surrendering to such dhEvathAs)  
+mun – during srushti (creation)  
+padaiththAn – one who created  
+vIdil sIr – having eternal auspicious qualities such as gyAnam (knowledge), Sakthi (ability) etc (for such creation)  
+pugazh – greatness (as per vEdhAntham)  
+Adhip pirAn avan – the first benefactor  
+mEvi – well fixed (to be friendly towards his devotees)  
+uRai – reside  
+kOyil – \[divine\] abode  
+mAdam – mansions  
+mALigai – palaces  
+sUzhndhu – surrounded  
+azhagAya – beautiful to these  
+thirukkurugUr adhanai – thirunagari  
+pal ulagIr – Oh those who are residing in different worlds (due to your quality and taste)!
+
+(with love)  
+pAdi – sing  
+Adi – dance (out of joyful emotions)  
+paravi – praise (in many ways)  
+parandhu senmingaL – engage everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran, the first benefactor who created the dhEvathAs you determine \[to be worshippable\] and surrender unto, and you as well, during the creation, who is having eternal auspicious qualities such as gyAnam (knowledge), Sakthi (ability) etc and greatness, is residing well fixed in this divine abode thirunagari which is beautiful due to being surrounded by mansions and palaces; oh those who are residing in different worlds! you engage in singing, dancing and praising him everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAdi nIr vaNangum dheyvamum* – While the dhEvathAs themselves withdraw them from being glorified due to not having true glories but glories which are built only through fake statements and fake speeches, you try hard and make them stand upright by false praises which are not present in them – such dhEvathAs.
+- *nAdi* – Like a thief is searched and caught, these dhEvathAs are to be searched and found. They are the one who stole goat; since they brought a goat for sacrifice as said in thiruvAimozhi 4.6.7 “*aNangukku aru marundhu angu Or Adum kaLLum*” (What is the benefit of your praying to the other dhEvathA to cut a goat). As said in “*kaLLar achcham kAdu koLLAdhu*” (the fear of the thieves is beyond the capacity of the forest), the dhEvathAs will fear for those who come to surrender unto them to be those who have come to catch them.
+- *nIr* – You who are having rAjasa and thAmasa quality. AzhwAr is saying “You” to highlight that he cannot co-exist with them. They (those dhEvathAs) have nothing to sustain themselves other than your faith in them.
+- *nIr vaNangum dheyvamum ummaiyum* – While creating the dhEvathAs you worship who are having rAjasa and thAmasa quality, along with yourself.
+- *mun padaiththAn* – During creation, he first created them and then created you. As said in svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“ (first bhagavAn created brahmA), bhagavAn created brahmA first followed by everyone else here.
+- *nIr vaNangum dheyvamum ummaiyum* *mun padaiththAn* – Unless he created those dhEvathAs how would you all worship them?
+- *padaiththAn* – If he does not create those dhEvathAs who will you worship? Only when you worship, they become worshippable deities.
+- *vIdil sIr …* – emperumAn is having natural opulence unlike those dhEvathAs whose wealth are under the disposal/control of an individual (bhagavAn), based on their own past karma and when that karma is exhausted, their wealth will also be exhausted.
+- *vIdil sIr* – bhagavAn’s wealth is unlike the wealth of the dhEvathAs you worship which have a boundary/limit; their wealth is based on their karma and when the puNya (virtues) diminishes, their wealth too will decrease; or when the mercy of emperumAn who benedicts the opulence reduces, their wealth will decrease too. uththara mImAmsA 3.2.37 “*pala matha:*” (all benefits are received from that supreme lord).
+- *vIdil sIr* – emperumAn who is having eternally auspicious qualities. As said in “*thasmin yath anthas thadhupAsithavyam*” (that which is inside him is also to be meditated upon), just as we meditate upon emperumAn, we shall also meditate upon his auspicious qualities.
+- *pugazh* – Being famous for protecting everyone. Would he who protects everyone be not considered as the protector? SrI rAmAyaNam kishkinthA kANdam 15.19 “*yaSasaSchaikabhAjanam*” (one who is the abode of glories).
+- *Adhip pirAn* – Not only he is famous for protecting others, he also has natural relationship with everyone.
+- *pirAn* – Not just naturally related to everyone, but also the benefactor for everyone. One who is benefactor; naturally related and famous; one can surrender unto some one who has all the opulence and eternally auspicious qualities only; it is not apt to surrender unto some one who does not have these. That which is the cause for everything is to be meditated upon – chAndhOgya upanishath “*kAraNam thu dhyEya:*”.
+- *avan mEvi uRai kOyil* – bhagavAn remains with anguish in paramapadham. Considering the sufferings of samsAris, he remains in paramapadham thinking “what are they going through?”. Only for the liberated souls who were previously suffering in this material realm, there is no necessity to think about the sorrows of this material realm, as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm). bhagavAn does not have the shortcoming of “when enjoying, by thinking about sorrows, one’s joy may be reduced”. While bhattar mercifully explained “emperumAn mercifully resides in paramapadham thinking about the suffering of the samsAris, in his divine heart with anguish”, a person named “*paNdithar*” presented a question to him saying “AchchAn and piLLai AzhwAn heard this and asked if it is appropriate to consider emperumAn who is with great joy in paramapadham to be in anguish?”. bhattar mercifully explained “Did you not ask them if the SrI rAmAyaNa SlOkam in ayOdhyA kANdam 2.42 ‘*vyasanEShu cha manushyAnAm*‘ (SrI rAma becomes anguished seeing others suffer) explained in context of emperumAn‘s glorification or in his shortcoming? If something is explained as an auspicious quality \[here\], would it not be present there too?”. He is explained as said in SrIvishNu purANam 6.5.84 “*samastha kalyANa guNAthmakOsau*” (one who is having all auspicious qualities naturally). Other than saying that he does not experience anything based on karma without his own desire and If there is no personal experience for him based on his own mercy \[towards others\], it will indicate that bhagavAn is not even a chEthana (sentient being) \[since any chEthana will have personal experience/emotions\]. It is said in mahOpanishath, “*sa EkAki na ramEtha*” (SrIman nArAyaNa, who was alone during deluge, was not joyful) while he has nithya vibhUthi (spiritual realm) and auspicious qualities.
+- *Adhip pirAn avan mEvi uRai kOyil* – As there is none who is lesser than him in paramapadham (to protect), emperumAn happily comes and resides in this abode (AzhwArthirunagari) where samsAris seek protection, like a mother would give up the comforts of her own bed etc and lie down next to the cradle of her child.
+- *mAda mALigai …* – Anyway, you like beautiful towns; doesn’t this place appear to be similar to that which is desired by liberated souls? Being surrounded with mansions and palaces and hence looking very beautiful.
+- *adhanaip pAdi Adi* – AzhwAr is saying – “*adhanuL ninRa Adhip pirAn*” (the Adhip pirAn who resides in this town) is also extraneous. The abode itself is the attainable goal as said in garuda purANam 11th chapter “*vishNOrAyathanEvasEth*” (one should live in the divine abode of vishNu) and “*dhESOyamsarvakAmadhuk*” (the abode which can fulfill all desires).
+- *pAdi Adi …* – Singing out of overwhelming love, dancing by swaying the body and calling out emperumAn‘s names in a disorderly manner. AzhwAr thinks that like himself others would also behave the same way as soon as they hear the name of emperumAn’s abode.
+- *pal ulagIr* – It is not that some one is approaching AzhwAr with very humble and obedient attitude and AzhwAr is instructing him; looking at the suffering everywhere in the world as said in “*ivai enna ulagiyaRkai*” (How sad is the situation here), AzhwAr is instructing everyone.
+- *parandhE* – Like how everyone would arrive from all directions to SrIrangam for periya thirunAL (adhyayana uthsavam), AzhwAr is saying “go over in all directions and sing the glories everywhere”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr says to those who are created by emperumAn “You and the dhEvathAs you worship are the same \[when it comes to being created by bhagavAn\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
+
+*nAdi nIr vaNangum dheyvamum ummaiyum mun padaiththAn*  
+*vIdil sIrp pugazh AdhippirAn avan mEvi uRai kOyil*  
+*mAda mALigai sUzhndhazhagAya thirukkurugUradhanaip*  
+*pAdi Adip paravich chenmingaL pallulagIr parandhE*
+
+sarvESvaran, the first benefactor who created the dhEvathAs you determine \[to be worshippable\] and surrender unto, and you as well, during the creation, who is having eternal auspicious qualities such as gyAnam (knowledge), Sakthi (ability) etc and greatness, is residing firmly in this divine abode thirunagari which is beautiful due to being surrounded by mansions and palaces; oh those who are residing in different worlds! You engage in singing, dancing and praising him everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+द्वितीय पासुरम में, आऴ्वार् भगवान द्वारा सृजित जीवों से कहते हैं कि — “उत्पत्ति के दृष्टिकोण से (अर्थात भगवान द्वारा रचे जाने के परिस्थिति में) तुम और तुम्हारे द्वारा पूजे जाने वाले ये अन्य देवता दोनों एक समान ही हैं। इसलिए, तुम सब त्यागकर उस पावन आऴ्वार् तिरुनगरी की शरण लो, जहाँ सर्वेश्वर जो अनंत ऐश्वर्य हैं, अत्यंत कृपालु होकर साक्षात् विराजमान हैं।”
+
+**द्वितीय पासुरम –**
+
+*नाडि नीर् वणङ्गुम् दॆय्वमुम् उम्मैयुम् मुन् पडैत्तान्  
+वीडिल् सीर्प् पुगऴ् आदिप्पिरान् अवन् मेवि उऱै कोयिल्  
+माड माळिगै सूऴ्न्दऴगाय तिरुक्कुरुगूरदनैप्  
+पाडि आडिप् परविच् चॆन्मिंगळ् पल्लुलगीर् परन्दे ।*
+
+हे भिन्न-भिन्न लोकों के निवासियों! जिस सृष्टि के आदि काल में, तुम्हारे द्वारा आराध्य माने गए उन देवताओं की और स्वयं तुम्हारी भी रचना हुई थी, उसे रचने वाले वे प्रथम उपकारी सर्वेश्वर ही हैं। वे ज्ञान, शक्ति आदि अनंत कल्याणकारी गुणों और असीम महिमा से संपन्न हैं। वे भगवान आज महलों और अट्टालिकाओं से घिरे इस परम सुंदर और दिव्य धाम—आऴ्वार् तिरुनगरी में दृढ़तापूर्वक विराजमान हैं। इसलिए, तुम सब चारों दिशाओं में प्रचारित केवल उन्हीं के गुणगान, कीर्तन, नृत्य और वंदना में नीमग्न हो जाओ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। अन्द तेवर्गळैयुम् उङ्गळैयुम् पडैप्पदऱ्कुत् तेवैयाऩ नित्यमङ्गळ कुणङ्गळै उडैय ऎम्बॆरुमाऩ् वाऴुम् तिरुनगरियै अडैयुङ्गळ् ऎऩ्गिऱार्।
+
+*नाडि नीर् वणङ्गुम् तॆय्वमुम् उम्मैयुम् मुऩ् पडैत्ताऩ्*  
+*वीडिल् सीर्प् पुगऴ् आदिप्पिराऩ् अवऩ् मेवि उऱै कोयिल्*  
+*माड माळिगै सूऴ्न्दऴगाय तिरुक्कुरुगूरदऩैप्*  
+*पाडि आडिप् परविच् चॆऩ्मिऩ्गळ् पल्लुलगीर् परन्दे*
+
+पलवगैप्पट्ट उलगत्तीरे! नीङ्गळ् उङ्गळ् कुणत्तुक्कु एऱ्ऱदाग वणङ्गुम् तेवदैगळैयुम् उङ्गळैयुम् स्रुष्टि कालत्तिले पडैत्तवऩाऩ, अदऱ्कुत् तेवैयाऩ ञाऩम् सक्ति मुदलिय कुणङ्गळैयुडैयवऩाऩ, पुगऴैयुडैय आदिप्पिराऩाऩ ऎम्बॆरुमाऩ्, पॊरुन्दि वाऴुम् स्ताऩमाय्, माडङ्गळुम्, माळिगैगळुम् सूऴ्न्दु अदऩाले अऴगाग इरुक्कुम् तिरुनगरियैप् पाडि आडि स्तुदित्तु ऎल्लाविडत्तिलुम् सॆऩ्ऱु सॊल्लुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऎरडनॆय पासुरम्-**
+
+ऎंपॆरुमानरु सृष्टिसिदवरॊंदिगॆ आऴ्वाररु हेळुत्तारॆ “ नीवु मत्तु नीवु पूजिसुव देवतॆगळु ऎल्ला समानरु. एकॆंदरॆ निम्मन्नु, देवतॆगळन्नु सृष्टिसिरुव भगवंतनॊब्बनॆ. आद्दरिंद नीवु तिरुनगरियल्लि करुणॆयिंद निंतिरुव सर्वेश्वरनिगॆ शरणागि.  
+  
+**नाडि नीर् वणङ्गुम् तॆय्‍वमुम् उम्मैयुम् मुन् पडैत्तान्  
+वीडिल् शीर् पुगऴ् आदिप्पिरानवन् मेवि उऱैकोयिल्  
+माड माळिगै शूऴ्‍न्दु अऴगाय तिरुक्कुरुगूर् अदनै  
+पाडि आडि प्परवि चॆन्मिन्गळ् पल् उलगीर् परन्दे॥**  
+  
+सर्वेश्वरनु, पोषकनाद ऎंपॆरुमानरु ई सकल सृष्टियन्नू, निन्नन्नू ऒळगॊंडु, सकल देवतॆगळन्नू सृष्टिसिरुत्तारॆ. अवरिगॆ निरंतरवाद कल्याण गुणगळाद ज्ञान , शक्ति मुंतादुवुगळु इरुत्तवॆ. अंतह ऎंपॆरुमानरे अनेक अरमनॆगळू, बंगलॆगळिंद कूडिद तिरुनगरियल्लि स्थापिसल्पट्टिरुत्तारॆ. ओह्! अनेक लोकगळल्लि वासवागिरुव जनगळे! इंतह ऎंपॆरुमानरिगागि हाडि, आडि, नृत्य माडि, हॊगळि कॊंडाडिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  भगवानुडि चेत सृष्टिंपबडिन वारितो आळ्वारु इला अंटाडु, “भगवत् सृष्टि विषयानिकि वस्ते मीरु, मीरु पूजिंचे देवतलु ऒकटे; अंदुवल्ल, मीरु तिरुनगरिनि आश्रयिंचंडि, अक्कड नित्य संपदगा सर्वेश्वरुडु कृपतो मीकोसमु वॆलसि उन्नाडु”.
+
+नाडि नीर्‌ वणंगुं दॆय्वमुं उम्मैयुं मुन् पडैत्तान्  
+वीडिल्‌ शीर्‌ प्पुगळ्‌ आदिप्पिरान् अवन् मेवि उऱै कोयिल्  
+माड माळिगै शूळ्‌ंदळगाय तिरुक्कुरुगूर्‌ अदनै  
+प्पाडियाडि प्परवि च्चॆन्मिंगळ् पल्लुलगीर्‌  परंदे
+
+सृष्टि आदिलो निन्नु, नीवु आश्रयिस्तुन्न देवतलनु सृष्टिंचि, मॊट्ट मॊदटि पोषकत्वं वहिंचिनवाडु सर्वेश्वरुडु. औन्नत्यमु, ज्ञानमु, शक्ति वंटि नित्य मंगळ गुणालतो कूडिनवाडु अतडु. अटुवंटि भगवानुडु गॊप्प राजभवनालु, गोपुरालु चुट्टू व्यापिंचि अंदंगा उन्न दिव्य तिरुनगरिलो स्थिरंगा कॊलुवै उन्नाडु; ओ! विविध लोकाललो निवसिस्तुन्न वारा! मीरु अतडिनि अन्नि वेळला अन्नि चोट्ला स्तुतिंचंडि, पाडंडि, आडंडि.
+</details>
 </details>
 </details>

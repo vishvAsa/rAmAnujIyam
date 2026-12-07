@@ -1,7 +1,6 @@
 +++
 title = "०५ वन्दाय् पोले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२८ - ०५</summary>
 
 वन्दाय्बो लेवन्दुम् ऎऩ्मऩत् तिऩैनी,  
@@ -33,7 +32,7 @@ If this is what you do how can I come and join you?
 बन्द हागॆये बन्दु, नन्न मनस्सन्नु चदरिहोगदन्तॆ कृपॆमाडु. हीगॆये नडॆयुवुदादरॆ, गॊञ्चलु गॊञ्चलागिरुव सुन्दरवाद अगसॆय हूविन दिव्यवाद बण्णद नन्न तन्दॆये, नानु निन्नन्नु ऎल्लि बन्दु हत्तिर सेरलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वागत्येव गजादिकं मम मनश्-शैथिल्य-[[संर्वाजतं|संवर्जितं]]
 नापि त्वं कुरुषे समेत्य यद् इयं भूयाद् उपेक्षा दृढा ।
@@ -43,8 +42,10 @@ If this is what you do how can I come and join you?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-वन्दायै पोलेवन्दुम्  
-प्रादुर्भाववशात्समागतममुं चेतो न मे त्वां भजेत् ! त्वत्प्राप्तिर्यदि दुर्लभाऽस्ति सततं चैव मम श्रीपते । कुत्रहन्तु कदाऽऽश्रयेयमतसीगुच्छालिसच्छायमे- चैनं त्वां मम नाथमच्युतमहो ? भाग्यं किमीदृङ्मम ||
+[[प्रादुर्भाववकात्सवागतममुं|प्रादुर्भाव-वशात् समागतम् अमुं]] चेतो न मे त्वां भजेत् !  
+[[त्वत्माप्तिर्यदि|त्वत्-प्राप्तिर् यदि]] [[दुर्लभा७ सततु|दुर्लभा ऽस्ति सततं]] चैवं मम श्री-पते ।  
+[[कुत्रावन्नु|कुत्राहं तु]] कदाऽऽश्रयेयम् अतसी-[[गुच्छालिसच्छायमॆ-|गुच्छालि-सच्छायम् ए-]]  
+[[वैनं त्वां|वैनं त्वां]] मम नाथम् [[अच्युतम !|अच्युतम् अहो !]] भाग्यं [[किविडिदृम?|किम् ईदृङ् मम ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -189,17 +190,93 @@ Pray do appear before me, as you did
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! वाय'पोले-(प्रह्लाद-गबेन्द्रादिगळन्नु कुरितु) बन्द हागॆ, वन्नु म्-(रक्षिसुवुदक्कॆ बन्दादरू, ऎण्णॆ-नन्न, मन-मन स्सन्नु, नी-नीनु, शिन्हामल्-शिथिलवागदन्तॆ, शय्याम्-माडुवुदिल्ल. इदुवे-हीगॆ कैबिडोणवे, इदु आकिल्-निन्न स्वभाववॆम्बिदु आदरॆ कॊट्टु आर्-गॊञ्चलुगळिन्द तुम्बिद, कायार्वि - अतसी जातिय वृक्षद, कॊलुवलर् - रम्यवाद हूविन, तिरुनि - बण्णवुळ्ळ, ऎन्साय्-नन्न स्वामिये, र्या-नानु, उन्नै- (इष्टु सन्सरनागि 
-3 
-248 
-तृतीय शतक 
-प्रकाशिसुत्त नन्नन्नु वशीकरिसिद) निन्नन्नु, ऎष्टु - ऎल्लिगॆ, नन्नु-बन्दु, अणुकि-आश्रयिसबल्लॆनु ?
+**[[प्र!|प्र॥]]** वाय'पोले - (प्रह्लाद-[[गबेन्द्रादिगळन्नु|गजेन्द्रादिगळन्नु]] कुरितु) बन्द हागॆ, वन्नु म् - [[(रक्षिसुवुदक्कॆ बन्दादरू|(रक्षिसुवुदक्कॆ बन्दादरू)]], ऎण्णॆ - नन्न, मन - मनस्सन्नु, नी - नीनु, शिन्हामल् - शिथिलवागदन्तॆ, शय्याम् - माडुवुदिल्ल. इदुवे - हीगॆ कैबिडोणवे, इदु आकिल् - निन्न स्वभाववॆम्बिदु आदरॆ, कॊट्टु आर् - गॊञ्चलुगळिन्द तुम्बिद, कायार्वि - अतसी-जातिय वृक्षद, कॊलुवलर् - रम्यवाद हूविन, तिरुनि - बण्णवुळ्ळ, ऎन्साय् - नन्न स्वामिये, र्या - नानु, उन्नै - (इष्टु [[सन्सरनागि|सुन्दरनागि]] [[P248]] प्रकाशिसुत्त नन्नन्नु वशीकरिसिद) निन्नन्नु, ऎष्टु - ऎल्लिगॆ, नन्नु - बन्दु, अणुकि - आश्रयिसबल्लॆनु ?
 
-ता॥ (हागॆ ननगोस्कर चिरकाल इल्लि वासमाडदॆ इद्दरू, प्रह्लाद-गजेनादिगळिगॆ प्रत्यक्षनादन्तॆयादरू सत् प्रत्यक्षनाग बेकॆन्दु प्रार्थिसुत्तारॆ. ऒन्दुसल बन्दु प्रत्यक्षनागियादरू नन्न वनशैथिल्यवन्नु नीनु निवारण माडुवुदिल्ल. हीगॆ कैबिडोणवे निन्न स्वभाववागिद्दरॆ, रमणीयवाद निन्न विग्रहसौनरवन्नु अनु भविसलु नानु ऎल्लि निन्नन्नु आश्रयिसबल्लॆनु ? ऎन्दु हेळुत्तारॆ.
+**ता॥** (हागॆ ननगोस्कर चिर-काल इल्लि वासमाडदॆ इद्दरू, प्रह्लाद-[[गजेनादिगळिगॆ|गजेन्द्रादिगळिगॆ]] प्रत्यक्षनादन्तॆयादरू [[सत्|??]] प्रत्यक्षनागबेकॆन्दु प्रार्थिसुत्तारॆ.) ऒन्दुसल बन्दु प्रत्यक्षनागियादरू नन्न [[वनशैथिल्यवन्नु|मनः-शैथिल्यवन्नु]] नीनु निवारण माडुवुदिल्ल. हीगॆ कैबिडोणवे निन्न स्वभाववागिद्दरॆ, रमणीयवाद निन्न [[विग्रहसौनरवन्नु|विग्रह-सौन्दर्यवन्नु]] अनुभविसलु नानु ऎल्लि निन्नन्नु आश्रयिसबल्लॆनु ? ऎन्दु हेळुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār requested the Lord to incarnate once more for his sake. The Lord tells the Āḻvār that, as Śrī Rāma, He was in this abode for eleven thousand years and, as Śrī Kṛṣṇa, He stayed here for one hundred years. It would be pretty difficult for Him to incarnate again. The Āḻvār, however, pleads that the Lord should incarnate for his sake, at least for a few days, and if it wasn’t possible, He could at least put in His appearance, as He did for Gajendra and Prahlāda. The Āḻvār cannot brook separation from the Lord because he cannot refrain from enjoying His exquisite beauty. And by himself, he canrot reach Him and hence the request, as above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr says “If you yourself pursue me and sustain me, I don’t have to approach you with my intelligence. Also, this will ensure that I will not miss out on your ultimately enjoyable beauty”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. emperumAn tells AzhwAr “You said ‘I should definitely come and bless you’; but this is difficult for me; once I descended and stayed for 11000 years (as SrI rAma); once I descended and stayed for 100 years (as krishNa); it takes efforts for me to descend” and AzhwAr replies “yes – you should come and bless me for some days like such incarnations; if that is not your divine desire, you should atleast appear for a few moments like you did for  the elephant (gajEndhrAzhwAn) and prahlAdhAzhwAn and help me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vandhAy pOlE – as you came (for prahlAdha, gajEndhra)  
+vandhum – even if appeared  
+en – my (me who desired to approach you)  
+manaththinai – heart  
+nI – you (who helped when in danger)  
+sindhAmal – from becoming weak (thinking about the hurdles)  
+seyyAy – not doing  
+idhuvE – this (being unhelpful )  
+idhu – your true nature  
+Agil – if it is  
+kondhu – bunches  
+Ar – filled  
+kAyAvin – kAyAm (flax – a bluish flower)  
+kozhu malar – fresh flowers  
+thiruniRaththa – having such complexion  
+endhAy – oh the master who won over me (by manifesting such beauty)!  
+yAn – I (who cannot survive without your beauty)  
+unnai – you (who showed this beauty)  
+engu – where (how)  
+vandhu – come  
+aNugiRpan – will be able to approach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if you came and appeared as you came (for prahlAdha, gajEndhra), you (who helped when in danger) are not protecting my (me who desired to approach you) heart from becoming weak and if this (being unhelpful) is your true nature, Oh the master who won over me (by manifesting the beauty of) bunch of fresh kAyAm (flax – a bluish flower) flowers! where (how) will I (who cannot survive without your beauty) be able to come and approach you (who showed this beauty)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhAy pOlE vandhum* – Not like appearing and staying only for a few days.
+- *en manaththinai nI* – You who knows exactly the state of my heart and how to sustain it; you who is capable of re-creating that which lost its stature.
+- *sindhAmal seyyAy* – you are not protecting it from melting it into a fluid state.
+
+AzhwAr is saying “*idhuvE idhu Agil … engu vandhu aNugiRpan” *(if this is his nature, how can I approach him?).
+
+- *idhuvEn idhu Agil* – If it happens that – without you my heart loses its shine and merely watching that (without helping) is your nature.
+- *kondhu Ar …* – If you are not going to help me, why did you show your beauty (and attracted me)? *kondhArndhu* – Oh one who showed your cool complexion which resembles that of bunch of fresh flax flowers and won over me!
+- *yAn* … – (*yAn*) I, who does not have anything worthy in me to reach you; I, who knows the enjoyable nature of your divine form. (*unnai*) You who is having the form that will make others unable to sustain themselves in separation from you. You who presents yourself to others as said in muNdaka upanishath 3.2.3 “… *thasyaisha AthmA vivruNuthE thanUm svAm*” (For such AthmA who bhagavAn pursues, he himself shows his true nature). What sAdhanam (means) will I perform and where (how) will I reach you? Is there even something like “I can reach you \[on my own efforts\]”.
+</details>
 </details>
 </details>

@@ -1,8 +1,13 @@
 +++
 title = "+सर्व-प्रस्तुतिः"
-
 +++
+<details><summary>LLM proofreading state</summary>
 
+- **Model / updated:** Gemini 4 Hydrogen (Medium) via `agy`, 2026-12-07
+- **Scope & progress (माडभूषण-कृष्णमाचार्यः / सारचन्द्रिका):** Renamed all 1,139 blocks across 207 files to `माडभूषण-कृष्णमाचार्यः`. Completed VLM scan-direct proofreading, header/core-repetition stripping, footnote near-use binding, and monotonic anchor-DP re-alignment for **6 adhikāras (131 pages)**: `20` (25 pp), `21` (17 pp), `22` (30 pp), `30` (24 pp), `31` (14 pp), `32` (21 pp). **Remaining (1,131 pages):** `00`–`19` (Vol 1, 512 pp) and `23`–`29` (Vol 2, 619 pp).
+- **Source & offsets:** `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/rts/smk/rts-kn_smk_{1,2}.pdf`; VLM JSONL cache in `.../smk/proofread_cache/v{1,2}_pages.jsonl`. Vol 1 printed page `p` -> 0-based PDF index `p + 49` (`00`..`22` = indices `52`..`610`); Vol 2 `23`..`32` mapped in `doc_curation_projects/vedaanta/rts/proofread_mada_bhusha.py` (`SMK_ADHIKARA_RANGES`).
+- **Lessons & conventions:** Each page has a top Mūla box above a full-width horizontal rule and Sāracandrikā commentary below it (plus optional bottom footnotes). `proofread_mada_bhusha.py` extracts `mula_anchor_kannada` only as an alignment key (never repeating core text inside commentary), strips running headers/boilerplate, stitches `continues_from_prev` across pages, binds `[^mk_<page>_<n>]` footnotes near use, and splits multi-pratīka units cleanly on bold pratīka transitions. Resume with: `~/gitland/python_venv/bin/python doc_curation_projects/vedaanta/rts/proofread_mada_bhusha.py --adhikaras <list> --workers 3`.
+</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 

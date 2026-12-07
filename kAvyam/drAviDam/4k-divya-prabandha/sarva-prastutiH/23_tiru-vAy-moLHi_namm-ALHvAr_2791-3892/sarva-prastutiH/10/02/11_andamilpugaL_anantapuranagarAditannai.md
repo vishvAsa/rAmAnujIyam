@@ -1,7 +1,6 @@
 +++
 title = "११ अन्दमिल्पुगळ् अनन्तपुरनगरादितन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०४ - ११</summary>
 
 अन्दमिल्पुगळ् अनन्तपुरनगरादितन्नै  
@@ -36,7 +35,7 @@ who have bamboo-like arms and beautiful bangles.
 अपरिमितवाद कल्याण गुणगळन्नुळ्ळवनू, ऎल्लवन्नू सृष्टि माडिदवनू, तिरुवनन्तपुर ऎम्बनगरदल्लि नित्यवास माडुत्तिरुववनू आदस्वामियन्नु कुरितु, गॊञ्चलु गॊञ्चलाद हू गळिरुव तोटगळुळ्ळ कुरुहूरिन मारनॆम्ब शठकोपरु, हाडिद साविरपद्यगळल्लि ई हत्तु पद्य गळन्नु हाडुव शक्तियुळ्ळवरु ई जन्मद नन्तर देवयान ऎम्ब मार्गदल्लि चलिसि वैकुण्ठदल्लि नित्यसूरिगळिगॆ प्रियवागुवरु. हेगन्दरॆ नायकरु सुन्दरवाद बळॆगळन्नुतॊट्टु बिदिरिन मळॆ गळन्तॆ दुण्डाद तोळुगळुळ्ळ स्त्रीयरन्नु आलङ्गिसिकॊळ्ळुवन्तॆ नित्यसूरिगळु ई भक्तरन्नु स्वागति सुवरु इदे ई हत्तु पद्यगळ फलश्रुति.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 ऊचे श्री-केशवत्वाद्भुत-चरित-खगाधीश-केतुत्व-योगाद्
@@ -211,5 +210,79 @@ With bamboo-like arms, bedecked with jewels nice.
 \(i\) In the preceding song, the Āḻvār extolled those who worship the Lord at Aṉantapuram, as men of undying fame; now, he is referring to the Lord as of undying fame. Ever as the pious men of this world have surpassed the fame of the denizens of Heaven, the Lord, in His worshippable Form in this abode, excels His own transcendent glory in the High Heaven. Whereas all those, in the high Heaven, have the true knowledge of their essential nature as the Lord’s exclusive vassals, totally dependent on Him, here, in this abode, there are myriads of men straying away from God, oblivious of their true relationship with Him. Does it not, therefore, redound to His great glory, right here, when He tries to wean away the errant mortals, gone astray? But for His tender solicitude and redemptive grace, these poor souls would be drifting farther and farther away from Him.
 
 \(ii\) What is alluded to, in this end-song, as the benefit accruing from the recital of this decad, is not the sensual pleasure enjoyable by the chanters on their attaining Heaven through the ‘Apsaras’, the lovely damsels over there. Indeed, there is no touch of carnality, the skin-deep variety of entertainment, in that blissful land and the entertainment offered by these damsels who play host to the new-comers to Heaven, is the same as that referred to later in X-9-6, 7 and 10,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are experts in this decad will become enjoyable for the residents of thirunAdu (paramapadham)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+andham il pugazh – being with endless qualities  
+ananthapura nagar – residing in thiruvananthapuram  
+Adhi thannai – the cause of all  
+kondhu – flower bunches  
+alar – blossoming  
+pozhil – surrounded by garden  
+kurugUr – controller of AzhwArthirunagari  
+mARan – nammAzhwAr  
+sol – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+aindhinOdu – along with the five pAsurams (which are advice for others)  
+aindhum – the five pAsurams where he adviced others as well as self  
+vallAr – those who can practice  
+pOy – going (in archirAdhi mArgam (path leading to paramapadham))  
+amar ulagil – in the abode of paramapadham, which is the dwelling place of “*ayarvaRum amarargaL*” (nithyasUris, mukthAthmAs)  
+paindhodi – being decorated with ornaments in their arms  
+madandhaiyar tham – divine apsaras (celestial damsels), their  
+vEy maru – distinguished like bamboo  
+thOLiNai – the brahmAlankAram (ultimate decoration) which is done by their shoulders (hands)  
+aNivar – will get to accept.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the controller of AzhwArthirunagari, which is surrounded by garden with blossoming flower bunches, mercifully spoke on emperumAn, the cause of all, who is residing in thiruvananthapuram with endless qualities, five pAsurams as advice for others and five pAsurams as advice for others and self, among the thousand pAsurams; those who can practice this decad will go and reach the abode of paramapadham , which is the dwelling place of “*ayarvaRum amarargaL*“, to accept the brahmAlankAram (ultimate decoration) which is done by the distinguished bamboo like shoulders of the divine apsaras who are decorated with ornaments in their arms. thodi – bangles.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andham il …* – On the one who is the cause of the universe, who is present with endless qualities in thiruvananthapuram; those who surrender are with endless qualities; the one who accepts the surrender is also with endless qualities. Since he left parampadham, arrived in thiruvananthapuram and is mercifully resting there, there is no end for his qualities/greatness; for the devotees, since they became detached from samsAram and engaged in service in ugandharuLina nilangaL (dhivya dhESams, where he is desirously living), there is no end for their qualities/greatness. Due to accepting service from such AthmA \[from samsAram\], there is no end to emperumAn’s greatness; due to serving emperumAn, there is no end for the greatness of such devotees. Only if emperumAn is glorified only while being in samsAram, AthmA will also be glorified while reaching paramapadham. As the AthmA increases his detachment in this world, he acquires greatness; similarly, as emperumAn increases his detachment in paramapadham, he acquires greatness. For both \[AthmA and emperumAn\], both \[paramapadham and samsAram, respectively\] are difficult to attain.
+- *kondhu alar pozhil kurugUr …* – Mercifully spoken by nammAzhwAr who has AzhwArthirunagari which is in spring season always.
+- *aindhinOdu aindhum vallAr* – Just as making a necklace with gems knowing their nature very well and glorifying the necklace, AzhwAr is enjoying five pAsurams at a time.
+- *aNaivar …* – Reach SrIvaikuNtam and will become the target of the care of the apsaras (celestial damsels) as said in kaushIdhaki upanishath “… *Satham mAlA hasthA:*” (With garlands in their hands, hundred apsaras will welcome the mukthAthmA (liberated soul) who enters paramapadham). There is no difference between what is said in thiruvAimozhi 10.9.8 “*mudiyudai vAnavar muRai muRai edhir koLLa*” (the crowned nithyasUris will welcome the liberated soul) and “*vEy maru thOLiNai aNaivar*“. It is said in thiruvAimozhi 10.9.10 “*madhimuga madandhaiyar Endhinar vandhE*” (Ladies with moon like face, with auspicious pots in their hands, came to welcome the liberated soul).
+</details>
 </details>
 </details>

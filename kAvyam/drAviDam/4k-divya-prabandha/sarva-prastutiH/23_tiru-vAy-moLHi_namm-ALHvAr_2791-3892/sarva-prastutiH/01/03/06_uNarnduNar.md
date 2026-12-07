@@ -1,7 +1,6 @@
 +++
 title = "०६ उणर्न्दुणर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१८ - ०६</summary>
 
 उणर्न्दुणर् दिऴिन्दहन्ऱु उयर्न्दुरुवियन्दविन्निलैमै,  
@@ -38,12 +37,20 @@ that there is only one god:
 तिळियुत्ता, तिळियुत्ता, इळिदु, व्यापिसि, उन्नतिगॊण्डु, रूपदल्लिहिरिमॆपडॆद ई स्वरूपस्थितियन्नु, तिळिदु तिळिदु तिळिदरू, भगवन्तन \(परमात्मन\) स्वरूपस्थितियन्नु अरियुवुदु बलुकष्ट \(असाध्य\), चेतनरे, विचारमाडुत्ता माडुत्ता हरि, अज, हर ऎम्ब इवरन्नु तिळियुत्ता तिळियुत्ता \(निम्म\) मनस्सिगॆ हिडिदद्दु ऒन्दन्ने जपिसुत्ता जपिसुत्ता उपासनॆ माडिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ह्रस्व-स्थूलोच्च-देहाद्य्-अति-[[विशभिदे|??]] स्व-स्वरूपे श्रुतेन
 ज्ञात्वा ज्ञात्वा विदित्वा बहु-[[मतन|??]]-[[मुखे रीक्षिते|मुखैर् ईक्षिते]] ऽपीह जीवाः !
 ऐशं रूपं सु-[[दुर्ज|दुर्ज्ञं]] हरि-विधि-सञ्ज्ञान् विदित्वा बहूक्त्वा
 चित्ते निष्पन्नम् एकं [[श्रवत|श्रयत]] बहु-विध-ज्ञान-सङ्कीर्तनश् च ॥ ६ ॥
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+[[ज्ञाकृत्याकृतनं च चिन्मनवर स्टवागिसु दक्ष स्वयं|ज्ञातृत्वात् सततं च चिन्तन-परास् सर्वासु दिक्षु स्वयं]]  
+ज्ञानस्य प्रसरं [[एरच्य|विरच्य]] च [[जडाद वृत्ति नेतां निजाम्|जडाद् व्यावृत्तिम् एतां निजाम्]] ।  
+[[नित्य गात्रुनि|निश्चित्य श्रवणात् पुनश् च]] मननाद् योगाच् च मध्य-स्थितिं  
+[[विर्वि, जनामूर्तिषु ! कृ|विष्णोर् ??-त्रि-मूर्तिषु हृदा]] वाचा भजध्वं परम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -160,7 +167,7 @@ The Āḻvār’s reply is as in this stanza, vide gist given below:
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:6. The Lord Śrīman Nārāyaṇa is known by the discriminative inquiries**
 
@@ -264,6 +271,112 @@ The followers of Nammāḻvār ask, ‘Oh! the great saint!, you advise us to wo
 इप्पडियॆल्लाम् आराय्न्दु, च्रुदि-स्म्रुदि-इदिहास पुराणङ्गळिल् पलवाऱाऩ वाक्यङ्गळ् इरुन्दालुम् सन्दर्बङ्गळैक् कॊण्डु वाक्यङ्गळिऩ् पलाबल (बलाबल)ङ्गळैयुम् नोक्कैयुम् नऩ्गु तॆळिन्दाल् ऎदु मुडिवाऩ मूर्त्तियागिऩ्ऱदो, अदऩैये आच्रयित्तु उय्वदाम्। मूऩ्ऱु मूर्त्तिगळुम् सममॆऩ्बदऱ्कु नियायमिल्लै। कर्मवच्यराऩ प्रम्मरुत्रर्गळिऩ् परिदविप्पॆल्लाम् अबिनयमॆऩ्ऱुम् अवर्गळुम् अवदार मूर्त्तिगळॆऩ्ऱुम् कूऱ सर्वसम्मद प्रमाणङ्गळुमिल्लै। आगैयाल् तिरुवुडै नारणऩ् तिरुवडिगळैये आच्रयिप्पदॆऩ्ऱु करुत्तु।  
 उणर्न्दुणर्न्दु। तार्क्किगादि मदङ्गळिऱ्पोल् अऱिवॆऩ्बदु जडमाऩ आत्माविल् अन्दन्द समयम् उण्डाय् अऴिवदे; मोक्षत्तिल् अऱिवेयिल्लै ऎऩ्बदु सरियऩ्ऱॆऩ विळक्क इरुदरम् प्रयोगित्तदु-उणर्न्दु-नित्यदर्मबूद ज्ञाऩवाऩागि, इऴिन्द कऩ्ऱु उयर्न्दु ऎङ्गुम् ञाऩ विगासमाम् उणर्च्चियैयुम् पॆऱ्ऱॆऩ्ऱबडि। इऴिन्दु इत्यादिक्कु उलगिल् ऎङ्गुम् कीऴुम् मेलुम् कुऱुक्कुम् परवि ऎऩ्ऱ पॊरुळाऩाल् अदु मोक्षत्तिल् वरुवदॊऩ्ऱाम्, ह्रुदयत्तिलुळ्ळ आत्मा तऩ् उडलिल् कीऴुम् मेलुम् कुऱुक्कुम् परवि यॆऩ्ऱाल् पत्त तसैयिले उळ्ळ निलैमैये कूऱिऩदाम्। इदु ईट्टिऱ्कुम् इणङ्गुम्। उबनिषत् पाष्यगारर्, ह्रस्व स्त्तूल तीर्क्क तेहङ्गळैक् काट्टिलुम् वेऱाऩवऩॆऩ्ऱु पॊरुळ् कूऱिऩदुम् इन्द अर्त्तत्तिऩिऩ्ऱु किडैत्त करुत्तुरैयाम्। इप्पडि जीवात्मा अणुवाय् ज्ञात्रुत्वमॆऩ्गिऱ स्वबावमुडैयवऩ् ऎऩ्ऱदायिऱ्ऱु। उणर्वरिदु। लोगप्रसित्त वऴियिले युक्तिगळ् अङ्गे सॆल्ला ऎऩ्ऱबडि। उयिर्गाळ्। तेहत्तैक्काट्लुम् वेऱाग उयिर् अऩुबवत्तिऱ्कु वरुगिऱ वण्णम् प्रम्म रुत्रर्गळैक् काट्टिलुम् वेऱाग इऱैयै, अऩुबवत्ताल् सॊल्लवियलादॆऩ्ऱु करुत्तु। मूऩ्ऱाम् अडियिल् उणर्न्दु इत्यादियाऩदु मूवरैप् पऱ्ऱिय वाक्यङ्गळुक्कु मऱ्ऱ सेदऩासेदनङ्गळैप् पऱ्ऱिय वाक्कियङ्गळैक् काट्टिलुमुळ्ळ प्राबल्यत्तै अऱियवेण्डुमॆऩ्गिऱदु। नाऩ्गाम् अडियिलुळ्ळ उणर्न्दु इत्यादि मूवर् विषयङ्गळाऩ वाक्यङ्गळुळ् ऒऩ्ऱैप् पऱ्ऱिय वाक्यङ्गळुक्कुळ्ळ प्राबल्यत्तैक् करुदुगिऱदु। अरि ऎऩ्ऱु मुदलिऱ्सॊऩ्ऩदु इदऩैये परदत्तुवमागक् काट्टवाम्। मऩप्पट्टदॊऩ्ऱे ऎऩ्ऱु पॊदुवागच् चॊऩ्ऩदु नऩ्गु पक्षबादमिऩ्ऱि विसारिप्पवऩुक्कु नाम् मेले सॊल्वदु संवाद मात्रमेयल्लदु नाम् सॆल्वदऱ्काग इसैय वेण्डियदिल्लै ऎऩ्ऱ करुत्तिऩालाम्। अदुवऩ्ऱि, मूऩ्ऱु मूर्त्तिगळिल् एदेऩुमॊऩ्ऱै इष्टप्पडि त्याऩित्तालुम् पलऩ् पॆऱप्पडुम्, नारायणऩैये त्याऩम् पण्णवेण्डुमॆऩ्बदिल्लै ऎऩ्ऱ करुत्तिऩालऩ्ऱॆऩत् तॆळिग। (६)  
 ==
+</details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+(६) उणर्‌नुणर्‌लि कुयर्‌न्नु रुवियन्न  
+उणर्‌नुणर्‌ुणरिलु मिनि विन्नि लैमै,  
+युणर्वरि दुयिर्‌का, उणर'नुणर्‌नु रैत्तुरैरिययवरनन्नु  
+मिव, उणर्‌नुणर्‌नु रैत्तु रैनार्मि मनप्पट्टदॊ ॥
+
+[[P30]]
+
+**ता।** ओ चेतनरे ! निमगॆ ज्ञातृत्ववे स्वभाववादुदरिन्द नीवु सर्व-दिक्कुगळल्लियू ज्ञान-प्रसरदिन्द [[आत्मवस्तुव|आत्म-वस्तुवु]] जड-वस्तुविगिन्त [[निलक्षणवादुदॆन्दु|विलक्षणवादुदॆन्दु]] चॆन्नागि परिशीलिसि, श्रवण-मनन-योग (निदिध्यासन) गळिन्द आत्म-साक्षात्कारवं पडॆदाग्यू, सर्वेश्वरनु सृष्टि-संहार-कर्तराद ब्रह्म-रुद्रर नडुवॆ [[गुप्तगागि|गुप्तनागि]] ([[रक्षणकतनागि|रक्षण-कर्तनागि]]) निन्तिरुव स्थितियु (निमगॆ) तिळियलशक्यवादुदु. आदुदरिन्द [[हरि, अ हर|हरि, अज, हर]]-ऎम्बी [[P31]] मूवर गुण-विभूत्यादिगळन्नॆल्ला नीवु चॆन्नागि परिशीलिसि शास्त्र-प्रमाणगळन्नू चिर-काल पठनमाडि विचारिसि, ई मूवरल्लि इवने सर्वेश्वरनॆन्दु निर्णयिसि इवन गुण-विग्रहादिगळन्ने [[अनुसन्मानमाडुत्त|अनुसन्धान माडुत्त]], इवन [[नन्न नामस्तोत्रादिगळन्ने|?? नाम-स्तोत्रादिगळन्ने]] पारायणमाडुत्त, इवनन्नॆ भजिसिरि.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P101]] उणर्न्तुणर्न्तिऴिन्तकऩ्ऱु उयर्न्तुरुवियन्त इन्निलैमै  
+उणर्न्तुणर्न्तुणरिलुम् इऱैनिलै उणर्वरितु उयिर्काळ्!  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु अरिययऩरऩॆऩ्ऩुम् इवरै  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु इऱैञ्चुमिऩ् मऩप्पट्टतॊऩ्ऱे.  
+
+uNarndu uNarndu izhindu aganRu uyarndu uruviyanda in'nilaimai uNarndu uNarndu uNarilum iRai nilai uNarvadu aridu uyirgAL ! uNarndu uNarndu uraittu uraittu ari ayan aran ennum ivarai uNarndu uNarndu uraittu uraittu iRai'njumin manappaTTadu onRE. uyirgAL! uNarndu uNarndu izhindu aganRu uyarndu uru viyanda in'nilaimai uNarndu uNarndu uNarilum, iRai nilai uNarvadu aridu; uNarndu uNarndu ari, ayan, aran ennum ivarai uraittu uraittu, manap paTTadu onRu uNarndu uNarndu uraittu uraittu iRai'njumin - Oh you jIva-s! The tattvam (true nature) of the Supreme Lord is not easy to grasp, even though it may be possible to grasp the subtle nature of your soul as different from the body through acquisition of knowledge, your own different experiences, intense analysis involving both depth and breadth, etc. Therefore, using all the available scriptural evidence, thoroughly analyse the tri-mUrti-s - brahmA, VishNu and Siva, with an unbiased mind, analyze, discuss, re-analyze and discuss over and over again their complete personality, traits, attributes, etc., and then come to a firm
+
+## conclusion over who is Supreme among the three, and then surrender to this
+
+one Supreme Deity unconditionally.
+
+svAmi DeSikan identifies the main guNa reflected in this pASuram by the phrase - khyAta abhikhyA Adi cihnAt (uNarndu uNarndu etc.) - Because He stands out through His well-known actions and the associated fame. (khyAta - well-known, renowned; abhikhyA - splendor, beauty, luster). His name - [[P102]] NArAyaNa, His infinite kalyANa guNa-s, His wondrous acts of protecting the other gods at their times of trouble, His infinite Mercy towards His devotees, etc., are all well-known, and clearly show Him to be the Supreme Deity over and above all the other gods. However, for the non-discerning souls, the arguments such as the tri-mUrti sAmyam - equality between the tri-mUrti-s etc., are presented to confuse their mind. AzhvAr advises us to make an effort to understand the significance behind BhagavAn's nAma-s, His actions, etc., based on a thorough, sincere, unbiased, and serious effort to understand these based on pramANa-s, and realize who the Supreme Deity is, and then surrender to Him.
+
+Note that AzhvAr is not coming out and declaring the parttvam of SrIman NArAyaNan in this pASuram explicitly; instead, he gives us a clear direction on how we should be able to find out the answer to who among the tri-mUrti-s is the Supreme Deity, if only we take the time to look at the existing pramANa-s, and think about it in an unbiased way. He does not want to ask us to just accept his word on this. In future pASuram-s, he will make it clear what his conclusive position is on who the Supreme Deity is.
+
+There are eight occurrences of the word uNanrndu in this pASuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Even though one can realise one’s own self which is gyAna svarUpam (being gyAnam), having gyAnam and free (different) from matter, one cannot easily understand sarvEsvaran who descends into many different forms to accept his devotees. One will be always confused as to whether this supreme lord is brahmA, rudhran or srIman nArAyaNan. How to understand the truth in such a case?
+
+**Highlights from nanjIyar‘s introduction**
+
+In this 6th pAsuram, when sarvEsvaran (supreme lord) assumes a form amidst brahmA and rudhran (like them) to manifest his simplicity, that itself becomes the cause of confusion to determine as to who is the supreme lord. nammAzhwAr clarifies that by clearly explaining mUrthy thrayam (three forms) and eliminates the difficulty in establishing his supremacy.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, the first avathAram (incarnation as vishNu) amidst brahmA and rudhran will lead to considering him as the same as the other two – it is difficult to understand the truth, so you contemplate it and approach the right person.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+AzhwAr! you said approach emperumAn‘s incarnations. It is explained in srIrangarAja sthavam 2.81 “*madhyE virincha girisam prathamAvathAra:*” (your first incarnation that was in-between brahmA and rudhra…). Each of those 3 is engaged in equivalent roles (srushti – creation, sthithi – sustenance, samhAram – annihilation). In this situation, it is difficult to determine – “Are all these 3 primary? Is there one among the three who is primary? Is there another one who is higher than these 3?” and approach the right person. Can you not establish the supreme person so that we can approach him? AzhwAr replies “Instead of considering the body as self, considering that the self is different from body is difficult to achieve. Even if this is understood after trying very hard, it is even more difficult to understand the true nature of sarvEsvaran who has brahmA, rudhran, et al as his body. Thus, try to understand him properly though this manner (as explained in the pAsuram) and approach him”. He explains as to who is the approachable object and how to approach him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNarndhu uNarndhu – Since jIvAthmA is naturally knowledgeable, being the one who realises oneself constantly  
+izhindhu aganRu uyarndhu – since that gyAnam (knowledge) is unlimited in its pure form, pervading in all directions  
+uru – unlike achith which can be in a form/shape  
+viyandha – being distinct  
+innilaimai – the state of such AthmA  
+uNarndhu – realising it through hearing  
+uNarndhu – further, realising it through contemplation  
+uNarilum – Even when realised through yOgam  
+iRai nilai – the nature of sarvEsvaran who is concealing his supremacy and presenting himself in between brahmA and rudhran  
+uNarvaridhu – difficult to understand  
+uyirgAL – Oh chEthanas who have the ability to discriminate between different aspects and understand the same!  
+ari ayan aran ennum ivarai – those who are popularly known as hari, ajan (brahmA) and rudhran (siva)  
+uNarndhu uNarndhu – analysing their qualities, wealth, nature etc  
+uraiththu uraiththu – reading through those pramANams which reveal their qualities, wealth etc.  
+manappattadhu onRu – whoever is understood as ISwara  
+uNarndhu uNarndhu – meditating on such person’s guNa (qualities), vigraha (forms) etc., constantly  
+uraiththu uraiththu – reciting manthrams and nAmams (names) of such sarvEsvaran constantly  
+iRainjumin – you perform worship
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh chEthanas who have the ability to discriminate between different aspects and understand the same! Since jIvAthmA is naturally knowledgeable and that knowledge in its pure form is unlimited and expanding in all directions, one can understand that the AthmA is different from body by hearing and meditating and realise the self. Even if that is accomplished, it will be difficult to understand the nature of sarvEsvaran who descends amidst brahmA and rudhran in a concealed manner. Knowing the three popular dhEvathAs brahmA, vishNu and rudhran, analysing their qualities, abilities etc., through the pramANams which reveal them, understand the supreme being amongst them. Having understood that, meditating on his qualities, abilities, etc and reciting the manthrams and his names, approach him and worship him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to simple translation based on vAdhi kEsari azhagiya maNavALa jIyar‘s commentary.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNarndhu* – AzhwAr uses the term “*uNarndhu*” (knowing/realising) instead of “*uNarvu*” (knowledge/gyAnam) – this rejects the philosophy of yOgAchAra (baudhdha school) “knowledge only exists and there is no knower”. The repetition “*uNarndhu uNarndhu*” rejects the philosophy of naiyAyika/vaisEshika “conciousness is accidental (not natural). On liberation, jIvAthmA will become like stone etc., without any consciousness” – insisting that gyAnam is a natural attribute of jIvAthmA which exists always – even in liberated state. Since “gyAthruthvam nithyam” is given (being knowledgable is eternal), this also rejects the philosophy of kriyAvAdhi (a school which believes in action/results) “knowing is the cause of action, since there is beginning and end for action, the cause of such action which is knowledge, is also not eternal”.
+- *izhindhu aganRu uyarndhu* – spread in all directions. nampiLLai says “*ISwaran svarUpaththAlE engum vyApiththirukkumApOlE gyAnaththAlE engum vyApiththirukkum*” (Just as bhagavAn has pervaded naturally himself everywhere, jIvAthmA has pervaded through his gyAnam).
+- *uru viyandha innilaimai* – this nature of jIvAthmA being different from achith which is with form. It is also explained as *“uruvu iyantha*” – chith which is beyond what is seen (achith). In any case, the self is different from the body. Though this can be understood by hearing, meditating on such matters (from sAsthram), one may personally try hard and realise it through yOga sAsthram.
+- *iRainilai uNarvaridhu* – Even if the self is truly realised through difficult means, bhagavAn being the antharyAmi for brahmA, rudhran et al cannot be understood easily.
+- *uyirgAL* – Oh the conscious ones! Are you like achith (which lacks knowledge) to miss out on understanding this? Being a chEthana, the objective should be achieved – if not, its not worth having knowledge.
+- *ari ayan aran ennum ivarai* *uNarndhu uNarndhu uraiththu uraiththu* … – One person is the destroyer of enemies and protector (hari), one person was born directly from the navel of vishNu (brahmA), one person is in-charge only for annihilation (rudhra). By neutrally analysing the authentic texts which explain about them and reciting them, you can understand who is truly superior. Instead of siding with one person just as it is done in (the beginning of) linga purANam “please give me a text that will explain the glories of lingam” (and then the rishi explains the glories of lingam in that purANam), you should analyse the svarUpam (true nature) and svabhAvam (attributes) of these persons. If that is done, you will understand that one person is supreme among the three. You can then hear about him and meditate on him and finally approach him to accomplish the ultimate goal (of being accepted by him to render service to him).
 </details>
 </details>
 </details>

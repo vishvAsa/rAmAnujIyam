@@ -1,7 +1,6 @@
 +++
 title = "०३ अवन् कैयदेऎनदारुयिर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१९ - ०३</summary>
 
 अवन् कैयदेऎनदारुयिर् अन्रिर्पेडैगाळ्  
@@ -14,7 +13,7 @@ title = "०३ अवन् कैयदेऎनदारुयिर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[P429]] तत्-कर-गत एव मम पूर्ण-प्राणः [[कौंचाङ्गनाः|क्रौञ्चाङ्गनाः]], किम् अप्य् उक्त्वा यूयम् अवगाह्य नृत्यथ पार्श्वे सर्वतः । तपो ऽकृतवत्याः पापिष्ठाया मम प्राणो ऽत्रास्ति किम्, किम् उक्त्वा धरामि युष्माकं शिथिलाक्रोश-शब्दं श्रुत्वापि ॥ ३ ॥
 </details>
@@ -34,7 +33,7 @@ after hearing you chatter to each other?”
 हॆण्णु अन्ऱिल् पक्षिगळे\! नन्न प्राणगळॆल्लवू स्वामिय कैयल्ले इरुवम. एकॆन्दरॆ नानु स्वामिय विषयदल्लि तुम्बा प्रेममळ्ळवळागिद्देनॆ. अवनॊडनॆ सदा सेरिये इरुलु नानु याव तपस्सन्नु माडदवळागिद्देनॆ. निम्मिब्बर प्रेम विनिमय व्यापारगळिन्द नानु बहळ दुःख पडुत्तिद्देनॆ. अदु निम्मतप्पल्ल. नानु तुम्बा क्रूर कर्मगळन्नु माडिरुमदरिन्द स्वामियन्नु बिट्टुदूर इदेनॆ. नीविब्बरू परस्परआलङ्गिसुत्ता, प्रेमदिन्द सम्भाषिसुत्ता इरुमदन्नु केळि यू, नोडियू, नन्नमनस्सू प्राणवू नन्नबळि इरुमवो? यामदन्नु आधारवागि हिडिदु कॊण्डु नानिन्नुजीविसलि? नानुहीगॆ कष्टपडुत्तिरुवाग नीविब्बरू नन्नमुन्दॆये शृङ्गार प्रेमा लाप माडिकॊण्डु इल्ले नन्न बळियल्ले सुत्तिसुत्ति बरुमदु सरियो? दयविट्टु हीगॆ माडबेडि.” ऎन्दु आ पक्षिगळन्नु पराङ्कुशनायकि बेडिकॊळ्ळुत्ताळॆ. स्वामिय विरहतापदिन्द बॆन्द आऴ्वार रिगॆ आ पक्षिगळ शृङ्गार चेष्टॆगळन्नु नोडुमदु कष्टवागिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हस्त-स्था एव तस्याखिल-मद्-असु-चया वञ्चक-क्रौञ्च-वध्वः !
 यूयं यां काञ्चिद् उक्त्वा चरथ परिसरे ऽन्योन्य-क्लृप्तानुषङ्गाः ।
@@ -84,13 +83,13 @@ Can I at all subsist even after hearing your love-notes?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 ताः क्रौञ्चाङ्गनाः, पुनरपि स्वस्या [[व्यापारानिर्वाहण|व्यापारानिर्वाहणे]] याचते ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 तत्-कर-गत एव मम पूर्ण-प्राणः — मम प्राणः, तत्-कर-गत एव मिथुनं चेत् प्राणा वैपरीत्येन खलु तिष्ठेयुः, युष्माकम् इदम् अव्युत्पन्नं किम् ? । क्रौञ्चाङ्गनाः :- अन्वय-रसाभिज्ञैः, वियोगिनीनां क्लेशो ऽपि न ज्ञातव्यः किम् ? । किम् अप्य् उक्त्वा — यानि कानिचिद् उक्त्वा । तैर् उच्यमानां वार्तां वदति चेत् स्व-वाग्दत्तेव भोः । यूयम् अवगाह्य — अन्यो ऽन्यम् अवगाह्य | नृत्यथ — विनियोगं कुरुथ । पार्श्वे सर्वतः — सर्वतः पार्श्वे संचरथ; नगरम् अवरुन्धानाः परितः सेनां निवेश्य तिष्ठेयुर् यथा । कर्णौ पिधाय जीवामि वा ? नेत्रे पिधाय जीवामि वा ? स्वामी परिकराश् च लङ्कां नाशयितुं यथा ऽऽवृण्वन् तथा भो अस्या भवति । पापिष्ठायाः मम, युष्माकम् उद्योगस्यात्र विषय-लाभो नास्ति । तपो ऽकृतवत्याः — प्राणम् अत्र निधाय युष्माकम् उपकारं कर्तुं भाग्यं न कृतवती । 'स इव विश्लेष-भीतिर् येन न स्यात् तादृशं भाग्यं नाकरवम्' इति कुरुकाधिनाथो ऽवदत् । प्राणो ऽत्रास्ति किम् — हिंसकानां दीपं प्रज्वाल्य प्रदर्शयेयुर् यथा तथा भोः !, 'अत्रास्ति किम्' इति प्रदर्शयति । किम् उक्त्वा धरामि — किम् वा वच उक्त्वा धारणं कुर्याम् ? | युष्माकमित्यादि — प्रणय-परवशानां युष्माकं ध्वनिं श्रुत्वापि । विश्लेषे धारण-पूर्वक स्थिति-सम्भवे ऽपि युष्मद्-ध्वनेर् जीवितुं शक्ता किम् ? युष्माकं ध्वनिः, शृण्वतो नाशयेदित्य् एव हि । युष्माकं श्रोत्रं पिधाय किं यूयं ध्वनिं कुरुध्वे ?
 
@@ -100,7 +99,7 @@ Can I at all subsist even after hearing your love-notes?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, अपने व्यापार का निर्वाह न होने से नायिका फिर भी उन्हीं क्रौंच- मादाओं से प्रार्थना कर रही है ।
 
@@ -163,5 +162,85 @@ Can I at all subsist even after hearing your love-notes?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The female Krauñca (Aṉṟil) birds, flirting with their males, present a picture entirely different from that of the Nāyakī, sunk deep in dejection. It is only when these birds tasted the bitter fruit of separation from their mates, they would realise the sad plight of the Nāyakī and sympathise with her. It is indeed much more than she can bear, these birds making merry, right in front of her. What is worse, unlike the Lord who wouldn’t mind His separation from the Nāyakī, for a while, the Nāyakī has not been endowed with the capacity to put up with even such momentary desertion by her beloved Lord and remain complacent. The Nāyakī feels that her life is ebbing out and that these birds, warbling their love-notes, are hell-bent to take her life out, not knowing that her life is in His hands. Did not the Āḻvār observe, in IV-3-8, “Oh, Lord, You made my soul Yours and Yours mine”?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki is again praying to the female curlews saying “don’t torment me who is already suffering greatly”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRil pEdaigAL – Oh female curlews!  
+avan kaiyadhE – in the hands of gOvindha, who is having simplicity  
+enadhu Ar uyir – my prANa (life);  
+nIr – you  
+evan solli – speaking in many distinct ways  
+kudaindhu – uniting as if you are inside each other  
+pudai sUzhavE – in my proximity  
+Adudhir – moving around!  
+thavam – unlike him who is having the fortune of being undisturbed in separation  
+seydhillA – instead of having  
+vinaiyAttiyEn – me who is having the sin of suffering on seeing similes, my  
+uyir – life
+
+(as, it has gone to him)  
+ingu uNdO – is it here?  
+num – your  
+Engu – weakened by the union  
+kUkkural – on hearing the sounds  
+evan – what  
+solli niRRum – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh female curlews! My life is in the hands of gOvindha, who is having simplicity; you are speaking in many distinct ways, uniting as if you are inside each other and moving around in my proximity! Unlike him who is having the fortune of being undisturbed in separation, I am having the sin of suffering on seeing similes to him; is my life present here? What shall I say on hearing your sounds which are weakened by the union?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avan kaiyadhE enadhu Aruyir* – My life is in his hands. For a couple, isn’t it natural to have their lives in each other? Can you not understand this?
+- *anRil pEdaigAL* – Should you who understand the joy of union, not understand the pain of separation?
+- *evan solli* – Saying something. It appears that her mouth will burn if she repeats the words of the female curlews.
+- *nIr kudaindhu* – Immersing in each other.
+- *Adudhir* – You are interacting and enjoying.
+- *pudai sUzhavE* – You are moving around in my surroundings. Just as those who try to capture a kingdom will surround the fort. Can I escape this by closing my ears or eyes! She feels that this is similar to perumAL (SrI rAma) and his army surrounding lankA to destroy it. Oh I am a sinner! There is nothing available in me for your enthusiasm.
+- *thavam seydhillA* – I am not fortunate since I don’t have my life here to favour you. piLLAn would explain “I am not fortunate like him to be undisturbed in separation”.
+- *uyir ingu uNdO* – She is saying “is it here!” and showing her heart, just as someone will show the light to a murderer.
+- *evan solli niRRum* – What can I say to sustain myself?
+- *num …* – While surviving in separation, after hearing the sounds of all of you who are immersed in union, will I able to survive that sound! Would your sound, not finish off those who hear it! Are you calling out, after closing your ears? \[Are you not hearing your own voice?\] SrI rAmAyaNam kishkindhA kANdam 80.10 “*nisvanam chakravAgAnAm niSamya sahachAriNAm \| puNdarIka viSAlAkshI katham EshA bhavishyathi \|\|*” (perumAL said – How will sIthAp pirAtti, the one with a huge lotus like eyes, feel after hearing the sweet sounds of female chakravAka birds with their spouses?)
+</details>
 </details>
 </details>

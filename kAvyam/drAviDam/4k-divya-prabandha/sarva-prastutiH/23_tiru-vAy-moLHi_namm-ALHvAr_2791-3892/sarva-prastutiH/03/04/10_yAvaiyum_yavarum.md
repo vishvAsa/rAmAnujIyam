@@ -1,7 +1,6 @@
 +++
 title = "१० यावैयुम् यवरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५५ - १०</summary>
 
 यावैयुम् यवरुम् ताऩाय्  
@@ -37,7 +36,7 @@ he will join him because the lord himself is the soul:
 ज्ञानमूर्तियाद भगवन्तनु ऎल्ला अचेतनवस्तुगळल्लू ऎल्ला चेतनवस्तुगळल्लू ताने आगि \(ताने अन्तर्यामियागि\), आया वस्तुगळ तक्क स्थितिगळॊन्दिगॆ हॊन्दिकॆ इल्लदवनागि, पञ्चेन्द्रियगळिन्द हेळलारदवनागिद्दानॆ. प्राणदॊन्दिगॆ कूडिरुव आत्मनॊळगॆ \(इद्दरू\) यावॊन्दु सम्बन्धवू इल्लदवनु अवनॆम्ब भावनॆयन्नु कूडिकॊण्डिद्दरॆ, अवनन्नू \(आ परमात्मनन्नू\) कूड \(सेर\)बहुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वाचेतन-सर्व-चेतन-वपुर् भूत्वा स तत्-तन्-महा-
 मर्यादा-समयेषु सङ्ग-रहितः पञ्चेन्द्रियागोचरः ।
@@ -49,7 +48,10 @@ he will join him because the lord himself is the soul:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-कर्माण्येव च सर्वकर्मफलमप्येषोऽयमाद्यं स्वयं सर्वेषामपि कारणं च विल्सन्माणिक्यवर्णो हरिः । पद्माक्षं हृदि देवदेवमिममेवाराध्य नृत्तादिभि - निर्लज्जा विहरन्तु भक्तिभरिताश्शंसन्तु तं चाक्रमात् ॥
+सर्वाचेतन-चेतनात्मकतया [[७ष्य स्पष्ट|ऽप्य् अस्पृष्ट]] एव स्वयं  
+[[तत्तदोषगसदि यगणातीतश्च|तत्-तद्-दोष-गणैस् तद्-इन्द्रिय-गणातीतश् च]] [[मूर्तिमतेः|मूर्तिर् मतेः]] ।  
+देहे जीव इव [[स्वयन्नु|स्वयं तु]] विमलस् सत्यं च नित्यं हरिस्  
+[[सत्यम्यावितमेव|तत्-सम्भावितम् एव]] चेत् तु तद् इदं [[चाव सावितम्|चास्त्य् एव सम्भावितम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -207,28 +209,9 @@ Stays likewise the Lord inside the Soul (aloof from its weal and woe).
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र यावैयु सकलविधवाद अचेतनवर्गवू, यवरु- सकलविध चेतनवर्गवू, ताने-तानेयागि, कण्ण-आश्रितरिगॆ सुलभ नागिरुव (कृष्ण रूपियाद), मार्य तन्नै-आश्चर गुणचेष्टितनन्नु, कडल् कजैनु-समुद्रमथन वम्माडि, अमुदम् कॊण्ण-अमृतवन्नु स्वीकरिसिद, अण्ण लै-स्वामियन्नु, अच्चु दनै-आश्रितरन्नु कैबिडदव नाद, अननै - अपरिच्छिन्न स्वरूपादि वैभववुळ्ळवनन्नु, अन र्तमेल्-आदिशेषन मेलॆ, नण्णिचॆन्नागि हॊन्दिकॊण्डु नन्नु उद्य किन्तानॆ आदरदॊडनॆ निद्रॆ माडुत्तिरुववनन्नु, फल उण्णु-सकल लोकगळन्नू उदरदल्लिट्टु रक्षिसि, उमि-ईचॆगॆ बरुवन्तॆ (उद्भ 
-चतुर्थ दशक. 
-275 
-विसुवन्तॆ) माडिद, मालॆ - आश्रितवत्सलनन्नु, ऎण्णु म् आडु निर्णयिसि चिन्निसुव प्रकारवन्नु, अतियर्मा तिळियलारॆनु.
+**[[प्र|प्र॥]]** यावैयुम् - ऎल्ला अचेतन-वर्गवू, यवरुम् - ऎल्ला चेतन-वर्गवू, तानाय् - तानेयागि, अवरवर् - आया चेतनर, शमयनॆ - देवादि-जाति-व्यवस्थॆगळल्लि, तो‌विर्ल - सङ्गविल्लदवनागि, पुलनैन्नुक्कुम् – [[इन्द्रियसकक्कू|इन्द्रिय-पञ्चकक्कू]], शिलप्पा - विषय-भूतनॆन्दु हेळल्पडदवनागियू, उणर्वि मूर्ति - स्वयम्- [[P276]] प्रकाश-ज्ञान-स्वरूपनागियू इरुवनु. (आदुदरिन्द) उयिर्रि - आत्म-स्वरूपद, उळ्ळाल् - आय्तरदल्लि, आदुव ओर् - (शरीर-गतवाद) जडत्व-परिणामित्वादि-स्वभावगळु यावुदॊन्दरल्लू, [[पलाद - समृन|पत्राद - सम्बन्ध]] विल्लद, पाव - भावनॆयु (ज्ञानवु), अदनै - आ आत्म-स्वरूपवन्नु, कूडिल् - सेरुवुदादरॆ, अवनैयुव - आ ईश्वरनन्नू, कूडलाम् - सेरबहुदु ; [[एनिश्चयवु|ऎन्दु निश्चयवु]].
 
-ता ॥ (कार कारणरूपवाद सकलचेतनाचेतनगळू अवने यादुदरिन्द परिच्छेदप्रकारवु ननगॆ तिळियदॆन्दु हेळुत्तारॆ.) सकलविध चेतनाचेतनवर्गगळू ताने आगि, आश्रितरिगॆ सुलभनागि यू, आश्चर गुणचेष्टितनागियू, समुद्रमथन माडि अमृतवन्नु स्वीकरिसिदवनागियू, आश्रितरन्नु कै बिडदवनागियू, अपरिच्छिन्न स्वरूपस्वभावनागियू, शेषशायियागियू, सकललोक सृष्टि स्थिति लयकर्तनागियू, आश्रितवत्सलनागियू इरुव स्वामियन्नु परिच्छे दिसि भाविसुव प्रकारवन्नु नानु तिळियलारॆनु. (इन्तह अपरिच्छिन्न स्वरूपस्वभावनन्नु निर्णयिसि तिळियोणवु साध्यवल्लवॆन्दु भाववु. (१०) यावैयुव यवरु तानायवरवर् 
-शमयसुव, 
-तोविर्ल पुलनैन्नु क्कु, तॊलप्पडा 
-नुणर्वि मूर्त्ति, 
-अविशेरुयिरिनुट्बाल्न दुर् प तिलाद, पावनॆ यदन्नॆ कूडिसदियु कूडलामॆ 
-
-प्र यावैयुम्- ऎल्ला अचेतनवर्गवू, यवरुम्-ऎल्ला चेतनवर्गवू, तानाय्-तानेयागि, अवरवर् - आया चेतनर, शमयनॆ - देवादि जातिव्यवस्थॆगळल्लि, तो‌विर्ल- सङ्ग विल्लदवनागि, पुलनैन्नुक्कुम् – इन्द्रियसकक्कू, शिलप्पा विषयभूतनॆन्दु हेळल्पडदवनागियू, उणर्वि मूर्ति-स्वयं 
-
-276 
-तृतीय शतक. 
-
-प्रकाशज्ञानस्वरूपनागियू इरुवनु. (आदुदरिन्द) उयिर्रि-आत्म स्वरूपद, उळ्ळाल् आय्तरदल्लि, आदुव ओर् (शरीरगतवाद) जडत्व परिणामित्वादिस्वभावगळु यावुदॊन्दरल्लू, पलाद - समृन विल्लद, पाव-भावनॆयु (ज्ञानवु), अदनै-आ आत्मस्वरूपवन्नु, कूडिल्-सेरुवुदादरॆ, अवनैयुव-आ ईश्वरनन्नू, कूडलाम्- सेरबहुदु ; एनिश्चयवु. 
-(x-ma-811)- 
-सर्वाचेतनचेतनात्मकतया ७ष्य स्पष्ट एव स्वयं 
-तत्तदोषगसदि यगणातीतश्च मूर्तिमतेः । देहे जीव इव स्वयन्नु विमलस्सत्यं च नित्यं हरि- सत्यम्यावितमेव चेत्तु तदिदं चाव सावितम् ॥ 
-ता ॥ (चेतनाचेतनवर्गगळिगॆ अन्नरात्मनागिद्दरू अवुगळ दोषगळिन्द इवनु असंस्पष्टनॆन्दु हेळुत्तारॆ. सर्वेश्वरनु चेतनाचेतनवर्गगळॆल्लवू तानेयागिद्दरू, आयाचेतनर देवादि जातिगळल्लि तनगॆ सम्पनविल्लदवनागियू, पञ्चेयागोचरनागि यू, स्वयम्प्रकाशज्ञानस्वरूपनागियू इरुवनु. आदुदरि०द जीवात्मस्वरूपक्कॆ देहगतवाद जडत्व परिणामित्वादि दोषगळ सम्पन्नवु हेगॆ इल्लवो हागॆये सर्वॆश्वरनिगू अवन शरीरवाद चेतनाचेतनवर्गगळ दोषसमृद्धवु सुतरां सम्भविसलारदु- 
-ऎन्दु भाववु.
+**ता॥** (चेतनाचेतन-वर्गगळिगॆ [[अन्नरात्मनागिद्दरू|अन्तरात्मनागिद्दरू]] अवुगळ दोषगळिन्द इवनु [[असंस्पष्टनॆन्दु|असंस्पृष्टनॆन्दु]] हेळुत्तारॆ.) सर्वेश्वरनु चेतनाचेतन-वर्गगळॆल्लवू तानेयागिद्दरू, आया चेतनर देवादि-जातिगळल्लि तनगॆ [[सम्पन्नविल्लदवनागियू|सम्बन्धविल्लदवनागियू]], [[पञ्चेयागोचरनागि यू|पञ्चेन्द्रियागोचरनागियू]], स्वयम्-प्रकाश-ज्ञान-स्वरूपनागियू इरुवनु. आदुदरिन्द जीवात्म-स्वरूपक्कॆ देह-गतवाद जडत्व-परिणामित्वादि-दोषगळ [[सम्पन्नवु|सम्बन्धवु]] हेगॆ इल्लवो हागॆये सर्वेश्वरनिगू अवन शरीरवाद चेतनाचेतन-वर्गगळ [[दोषसमृद्धवु|दोष-सम्बन्धवु]] सुतरां सम्भविसलारदु - ऎन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -236,5 +219,102 @@ Stays likewise the Lord inside the Soul (aloof from its weal and woe).
 This stanza clearly brings out the fact that the Lord who has stationed Himself inside all things and beings, is not affected by their changing fortunes, weal or woe, even as the Individual Soul occupying a particular body is not affected by the biological changes of growth and decay undergone by the body. But then, it might be argued that the Individual Soul partakes of the pain and pleasure experienced through the medium of the body and on this analogy, the Lord inside all cannot also remain unaffected by such experiences. This doubt can, however, be resolved by contrasting the manner in which the Lord and the Individual Soul got inside the body. Whereas the Individual Soul has occupied the body as the medium appropriate to his or her working out the load of Karma, the Lord gets inside the soul at His volition, for the resuscitation of the subject. The Individual is the convict serving a term of imprisonment inside the prison-house, which the body is, while the Lord is like unto the distinguished jail visitor, contemplating the ways and means of welfare and rehabilitation of the prisoners.
 
 The above is the interpretation of Emperumāṉār (Rāmānuja); the other interpretation, namely, exclusive devotion unto the Lord (Super Soul) inside the individual Soul, will enable the latter to attain the former has been brushed aside by him as a misfit, in the present context of highlighting the immanence of the Lord, where it is imperative to bring out that the Lord pervades all things and beings without, at the same time, partaking of their character.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – AzhwAr says “though bhagavAn is pervading all chEthana (sentient entities) and achEthana (insentient objects), their defects do not touch him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAvaiyum – all achEthana (insentient objects)  
+yavarum – all chEthana (sentient entities)  
+thAnAy – being himself  
+avar avar – those sentient entity’s  
+samayam thORum – in their various situations \[bodies\] such as being dhEva (celestial) et al (when united with achith (matter))  
+thOyvilan – has no binding unlike them  
+pulan aindhukkum – through the five sensory organs  
+solappadAn – is not spoken \[understood\]  
+uNarvin mUrththi – one who is naturally self-illuminating;
+
+Hence,  
+Avi – body which is the abode of prANa (vital air)  
+sEr – together with  
+uyirin – AthmA’s  
+uL – in the nature  
+Adhum – qualities such as jadathva (being inanimate), pariNAmithva (changes) etc  
+Or – in any one  
+paRRu – attachment  
+ilAdha – not applicable  
+bAvanai – aspect  
+adhanai – that true nature,  
+kUdil – if affected  
+AdhumOr paRRilAdha – the aspect of not being affected (in the attributes of all chEthana and achEthana)  
+avanaiyum – Iswara (who was spoken about previously and is explained as self-illuminating)  
+kUdalAm – will be applicable  
+E – certainly
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is the one who is himself being all achEthana (insentient objects) and chEthana (sentient entities); though he is \[present along with the souls\] in various situations \[bodies\] such as being dhEva (celestial) et al (when united with achith (matter)), he has no binding unlike those souls; he is is not spoken \[understood\] through the five sensory organs and is naturally self-illuminating; Hence, it is certain that, if the true nature of AthmA that is  together with body which is the abode of prANa (vital air), is not affected by qualities such as jadathva (being inanimate), pariNAmithva (changes) etc which are not attached to it \[the true nature of the AthmA\], the aspect of Iswara (who was spoken about previously and is explained as self-illuminating) not being affected (in the attributes of all chEthana and achEthana) will be applicable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAvaiyum yavarum thAnAy* – bhagavAn being prakAri (entity) and all chEthana and achEthana being prakAra (attribute/form), such that they are contained in the word “thAn” (I – bhagavAn) \[bhagavAn means the paramAthmA who has the entire spiritual realm and material realm, as his body\].
+- *avar avar …* – “*avar avar*” implies the plurality of jIvAthmAs. Since previously both sentient and insentient are identified as “*yAvaiyum* \[plurality of insentient\] and *yavarum* \[plurality of sentient\]”, here too “*avai avai*” should be assumed to be implicitly present, since this is reinforcing previous phrase. But why is not explicitly stated? That is because achEthana is not as important as chEthana and also since in the context of what is being discussed, it is automatically implied \[so need to explicitly state it\]. samayam means vyavasthA \[states\]. This highlights the ever changing nature of achEthana and the feeling of joy and sorrow in chEthana.
+- *thOyvilan* – Though chEthana and achEthana are so inseparable from him that they are identified by the word “*thAn*” (I – bhagavAn), still, their faults which do not affect him. Though chEthanas (souls) do not have the defect of pariNAma (change/transformation) etc., which are natural for achith, yet the souls acquire joy and sorrow due to being together with achith; so, when bhagavAn is pervaded in all these chEthana and achEthana, would their defects not affect him? No, they would not affect him. Though there is no joy/sorrow for AthmA independently, only because of AthmA being together with achith, he acquires joy/sorrow. Would that same principle be applicable for bhagavAn too? No, that principle cannot be applied to him. That is due to the reason for the presence of bhagavAn and AthmA within achith \[any particular body\]. bhagavAn is not present inside a body due to his karma unlike a jIvAthmA; instead he is present due to his mercy \[to sustain the body, since nothing exists without bhagavAn’s presence and to help/guide the jIvAthmA by accompanying him everywhere\]. In a prison, both the prisoner and the prince (of the kingdom) are present. Since the prisoner entered the prison due to his karma (unlawful activity) he is suffering. But since the prince entered the prison out of his own desire, it is joyful for him. This principle is explained in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO abichAkaSIthi \|\|*” (There are two related (servant and master) birds (jIvAthmA and paramAthmA) residing in a tree (body). One bird (jIvAthmA) enjoys the fruits of its actions (karma) and the other one (paramAthmA) being detached is radiantly witnessing that).
+- *pulan aindhukkum solappadAn* – He cannot be comprehended by the five sensory organs starting with ears etc. Alternatively explained as – only if we can think about him, we can go on to explain. He cannot be comprehended by such thoughts.
+
+Then, what is his nature?
+
+- *uNarvin mUrththi* – He is the embodiment of radiance.
+
+But since the connection between these \[chEthana and achEthana\] and bhagavAn is real, how is that their defects do not affect him?
+
+- *Avi sEr* … – Avi – body which is the abode of prANa (vital air), is present. uyir – AthmA (soul), that is connected to the body is also present, When it is considered that the childhood, youth, old age etc that are related to the body, are unrelated to the AthmA, there is nothing wrong in applying similar principle to bhagavAn \[being unaffected by the defects of chith and achith\].
+
+Beyond this, two other explanations are given for the second half of the pAsuram.
+
+- If one has devotion towards bhagavAn, one can attain him.
+- If one gives up all other means and fully surrender unto him, one can attain him.
+
+Another explanation is also given – if one meditates upon him during his final moments, one  can attain him.
+
+emperumAnAr heard these different explanations and said “Since previously emperumAn‘s all pervading nature is explained, this must be explained in the context of the defects of the pervaded entities not affecting emperumAn who is pervading them all; so, this should be the best explanation”.
+</details>
 </details>
 </details>

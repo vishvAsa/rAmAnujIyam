@@ -1,7 +1,6 @@
 +++
 title = "०१ ऎङ्कानलगङ्कळिवाय् इरैतेर्न्दिङ्गिनिदमरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३९ - ०१</summary>
 
 ऎङ्कानलगङ्कळिवाय् इरैतेर्न्दिङ्गिनिदमरुम्  
@@ -14,7 +13,7 @@ title = "०१ ऎङ्कानलगङ्कळिवाय् इरैत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > मत्-सागर-तीरोद्यानान्तः [[समुद्रपरोवाहमुखे|समुद्र-परीवाह-मुखे]] आहारम् अन्विष्यात्र प्रीत्या वर्तमानाः,  
 > रक्त-पाद-मुग्ध-नारदाः ! तिरुमूलिक्कले वसतः ।  
@@ -40,7 +39,7 @@ and tell him of my love?”
 जलप्रदेशदल्लि इरुवनन्नु तोटदल्लि इरुव कन्दकदल्लि आहारवन्नु हुडुकिकॊण्डु, आ स्थळदळल्ले सुखवागि नॆलॆसुवन्था कॆम्पुकालिन सुन्दरवाद नाराय् पक्षिगळे\! मधुभरितवाद सुनन्धबीरुव मालॆयन्नु तन्नमुडियल्लि धरिसिदवनू, कृष्णनागि अवतारमाडि, बॆण्णॆय कॊडव न्निट्टुकॊण्डे अनेकलीलॆगळन्नु ननगॆ तोरिसिद नन्नस्वामियु तन्न सौन्दर्यवन्नू, लीलॆगळन्नू ननगॆ तोरिसिदवनु, अवनन्नु बिट्टु, अगलदन्थनन्नन्नु तन्न दासनागि वशमाडिकॊण्डु, नन्नॊडनॆ इद्दु ऒडनॆये नन्नन्नु बिट्टगलि, तिरुमूऴक्कळं ऎम्ब दिव्यदेशदल्लि नॆलॆसिद्दानॆ. अवनिरुवल्लिगॆ नन्न दूतरागि होगि निम्महॆण्डति मक्कळु मॊदलाद निम्म कुटुम्बदवरन्नू करॆदुकॊण्डु होगि, हीगॆ ननगॆ दॊड्ड उपकारवन्नु माडुव नीम निम्मदिव्यपादगळन्नू नन्नतलॆय मेलॆ इडबेकु. हीगॆ निम्म दिव्यपादगळन्नु नन्न तलॆय मेलिट्टुकॊळ्ळुमदु ननगू नन्नस्वामिगू नडुवॆ इरुव निम्म सम्बन्धदिन्द, गॊत्ते? ऎन्नुत्तारॆ. आऴ्वाररु इल्लि नाराय् पक्षिय आचार्यनन्तॆ आऴ्वाररिगू स्वामिगूमध्यॆ सम्बन्धवागि बॆसॆयुव घटकवागि कॆलसनिर्वहिसुत्तदॆ. ऎन्नुमदु आऴ्वारर भाव.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आस्माकोपवने ऽधि-कुल्यम् उदिताहाराशम् अत्रास्थिताः !
 स्वाद्वारक्त-पदास् सु-नारद-वराः ! श्री-मूळि-धाम-स्थितेः ।
@@ -90,20 +89,20 @@ With your (weary) legs, along with your kin.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 कांश्चिन्-नारद-पक्षिणः प्रति, स स्वस्य सौन्दर्येण गुणैश्च स्वां पराजितां कृतवान् इति तत्-प्रकारम् उक्त्वा, मम दशां तं ज्ञापयित्वा ऽऽगत्य युष्माकं श्री-चरणौ मम शिरसि निदधतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 मत्-सागर-तीरोद्यान - भगवद्-विषये उपकारकैर् ऐकरस्यस्य प्राप्तत्वे ऽपि, "मद्" इति - एकस्य स्वीयत्वम् आरोप्य प्रदानं विना धारणा-शक्ति-प्रयोजकोपकार-स्मृत्योक्तम् । अन्येषाम् उपकारार्थम् आगच्छन् ममकारः उद्देश्यो भवति किल । स्वं भगवद्-विषयाय यदा ऽकरोत्, तदैव स्वीयं सर्वं तस्य शेषं जातं तथापि, उपकार-स्मृतिः किलैवं वादयति । आत्म-समर्पणस्यापि निदानम् इयम् एव किल । सागर-तीरोद्यानेत्य् अनेन - तादृशोद्यानं वा, सागर-तीरं वा विवक्षितम् । अन्तः-समुद्र-परीवाह-मुखे - अन्तर्वर्तमाने [[समुद्रपरवाहे|समुद्र-परीवाहे]] । अन्तर्-गृह-प्रवेशस्यानुमतिर् यथा नापेक्षिता तथा किलैते ऽन्तरङ्गा भवन्ति । "[[रहस्यानी|रहस्यानि]]" (भारते उद्योग॰ कर्णवाक्यम्) इत्य् उक्त-प्रकारेण वर्तन्ते । आहारम् अन्विष्य - "भुक्तम् अशङ्कितम्" (भारते उद्योग॰ कर्णवाक्यम्) इत्य् उक्त-प्रकारेण । पूर्वं स्वस्याः कृतस्योपकारस्य प्रकारम् आहेदानीम् उपकारं कर्तुम् । अत्र - एतच्-छिरो विनाश्य दूत-प्रेषणम् आवश्यकं यथा स्यात् तथा दूरे स्थितः स इव न भवन्ति, सन्निहिताः अभवन् किलेत्य् आह । प्रीत्या वर्तमानाः - अति-भोग्यम् अस्माभिः सह वासं प्राप्ताः ; विलक्षण-भोगान् भुक्त्वा वर्तमानाः इति वा । रक्त-पाद - रक्त-रूपवत्-पाद-विशिष्टाः । मदङ्कस्थ-पाद-वद् वर्तते मया शिरसि धरिष्यमाणः पादो ऽपि । मुग्ध-नारदाः - भव्य-नारदाः । तिरुमूलिक्कले वसतः - दूततया गच्छताम् अति-सन्निहिततया [[P458]] तिरुमूलिक्कले स्थितत्वात्, परम-पदापेक्षया ऽआधिक्यम् । मधु-पूर्ण-सुन्दर-तुलसीक-किरीटस्यास्मत्-कुम्भ-नर्तकस्य - अलङ्कारं मनोहर-चेष्टितानि च मदर्द्यानि कृतवतः । "अस्मद्" इत्यस्य - अलङ्कारे चेष्टिते चोभयत्र सम्बन्धः । अस्मद् इति - आत्मनि बहुवचनम् । [[मम्र|मम]] दूताः भूत्वा - तद्-अलङ्कारे चेष्टिते च पराजितायास् तस्य प्राप्तौ जीवनं नो चेन् नाश इति एतादृशीं दशां प्राप्ताया मम दूत-कृत्ये ऽधिकृत्य । युष्मत्-पादौ मम शिरसि - उपकारकाणां युष्माकं पादौ युष्मासूपकुर्वत्सु जीवितुं स्थिताया मम शिरसि; केशं प्रक्षाल्य पुष्पं धर्तुं तिष्ठन्त इव । तेषां पादश् चेद् अस्याः शिरसि स्थितो द्रष्टुं योग्यः; अस्याः शिरश् चेत् तेषां पादस्य निधान-योग्यम्; उभयम् अपि परार्थं तिष्ठति । योजयत - एकं विधिम् अवलम्ब्य प्रवृत्तिर् न कर्तव्या ऽत्र; यदा तद्-अर्थं कृतं तदैव युष्माकं भवति किल । आदायागत्य योजयत । युष्मदीयैः - "सपुत्र-पौत्रः सगणः" (भारते उद्योग॰ कर्णवाक्यम्) इति-वत्, सपरिकराः; "आचार्यवदाचार्य-पुत्रे वृत्तिः" (आपस्तम्बधर्मसूत्रम्) इत्य् उच्यते किल ॥ १ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कतिपय वगुलों से नायिका कह रही है कि सर्वेश्वर ने अपने सौन्दर्य और गुणों से मुझे अपने अधीन कर लिया है, अब तुम लोग मेरी दशा को उन्हें बताकर लौटने के बाद अपने पाद मेरे शिर पर रखने की कृपा करो ।
 
@@ -175,5 +174,90 @@ With your (weary) legs, along with your kin.
 \(ii\) *Our garden Canal*: Possessivity, that is, “My-ness”, sense of ownership should, in general, be eschewed and yet, it is indeed wholesome and welcome, when it is invoked for the benefit of others, and not for one’s own selfish ends. It is the Nāyakī’s garden where the birds lovingly loiter and this link with them helps her to commission them to carry her message to the Lord, by way of making Him aware of her parlous state. The birds are near at hand, in the Nāyakī’s garden, instead of her having to go in search of them; this is indeed a great boon, comparable to Mahāpūrṇar, the preceptor of Śrī Rāmānuja, staying in the latter’s house and imparting religious instructions.
 
 \(iii\) *Storks with legs, red and lovely*: The storks denote the Ācāryas, as set out in (1) above, and it is but appropriate that their legs, the very haven of the disciple, are alluded to in such endearing terms.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki tells some cranes how emperumAn won over her by manifesting his beauty and activities and tells them “Please inform him my current state and on return, please place your divine feet on my head”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em kAnal agam kazhivAy* – residing in the salt pan inside the garden on the seashore, to be considered as ours, to be engaged in your service  
+irai thErndhu – with liking towards the food here, highlighting your great relationship  
+ingu – in my presence  
+inidhu – with romantic love  
+amarum – residing  
+sem – being reddish as if a decoration for my head  
+kAl – having feet  
+madam – having humility to be ordered to fulfil our desire  
+nArAy – Oh cranes!  
+thirumUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – eternally residing there as ASritha sulabha (easily approachable for devotees)  
+kongu Ar – with abundance of honey  
+pU – attractive  
+thuzhAy mudi – wearing divine crown which is decorated with thiruththuzhAy (thuLasi)  
+em kudak kUththarkku – one who is greatly enjoyable for us due to his heart-captivating activity of kudak kUththu (dancing with pots)  
+en thUdhAy – going as my messenger
+
+(due to that great favour)  
+numarOdE – with your wife and children (who are related to you, as said in “*guruvadh guruvargaScha dhrastavya:*“)  
+num kAlgaL – your divine feet which walked for my sake  
+en thalai mEl – on my head, which is the top most limb, which is the apt target for them  
+kezhumIr – should unite.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh cranes who are residing in the salt pan inside the garden on the seashore, to be considered as ours, to be engaged in your service, with liking towards the food here, highlighting your great relationship, with romantic love , having reddish feet as if a decoration for my head and having humility to be ordered to fulfil our desire! emperumAn who is greatly enjoyable for us due to his heart-captivating activity of kudak kUththu (dancing with pots), is eternally residing in thirumUzhikkaLam as ASritha sulabha and is wearing divine crown which is decorated with attractive thiruththuzhAy with abundance of honey; after going to such emperumAn as my messenger, your divine feet which walked for my sake, along with your wife and children should unite on my head, which is the top most limb, which is the apt target for them. Though AchArya is the only upakAraka (benefactor), the gratitude for such favour should stretch up to his descendants. “*nArAy*” which is in singular, indicates the whole clan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em kAnal* – While it is apt to enjoy together with the upakAraka (AchArya, the benefactor), here parAnguSa nAyaki is saying “*em*” (mine) to indicate the gratitude for the favour, of being unable sustain oneself without claiming ownership and handing it over \[to the one who did the favour\]. mamakAra (ownership) which occurs for the sake of helping others is desirable. It is the gratitude which made her say like this even though all her belongings are his from the day she surrendered to him. This is the reason for Athma samarpaNam (offering oneself to bhagavAn) too. kAnal – garden on the seashore or land near the sea.
+- *agam kazhivAy* – In the salt pan which is located inside. They are so close that they don’t need permission to enter the private quarters. They are residing there as said in mahAbhAratham udhyOga parvam “*kathithAni rahasyAni*” (secret matters were told).
+- *irai thErndhu* – Searching for food; as said in the same SlOkam “*gruhE bhuktham aSangitham*” (they took food without shyness); she is highlighting how they helped her previously, to make them help again.
+- *ingu* – Unlike emperumAn who stayed away from me to make me give up my own nature and send messenger to you, you are in my close proximity.
+- *inidhu amarum* – Living with us in a pleasing manner; also said as, living with distinguished pleasures.
+- *sem kAla* – having reddish feet; the divine feet which I am planning to keep on my head resemble those which I was keeping in my lap (previously, emperumAn‘s divine feet).
+- *mada nArAy* – Oh obedient cranes!
+- *thirumUzhikkaLaththu uRaiyum* – Has more greatness than paramapadham in thirumUzhikkaLam due to being located in close proximity for those who come to you as messengers.
+- *kongu Ar pUm thuzhAy mudi en kudakkUththarkku* – One who presented his decoration and heart-captivating activities for me. “em” is common for both his beauty and activities. “*em*” is *Athmani bahuvachanam* (calling oneself with resepect, what is said as “royal we”).
+- *en thUdhAy* – Engaging as the messenger for me who is won over by his decoration and activities, who will survive on attaining him and will perish on not attaining him.
+- *num kAlgaL en thalai mEl* – The feet of yours, who are the benefactor on the head of mine, who will survive with your help; like those who wash the hair and wait for flowers to decorate the same. Their feet were seeking her head; and her head was waiting for their feet; both were existing for each other.
+- *kezhumIrO* – Here it need not be done as a strict rule; as soon as I am made his, I will become yours too. Why don’t you unite your feet with my head?
+- *numarOdE* – As said in SrI rAmAyaNam bAla kANdam 1.99 “*saputhra pauthra: sagaNa:*” (along with children, grand children and other relatives), with all relatives. It is said in Apathsthamba dharma “*AchAryavath AchArya puthrE vruththi:*” (one should treat AchArya’s son as the AchArya himself).
+</details>
 </details>
 </details>

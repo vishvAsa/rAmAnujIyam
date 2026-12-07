@@ -1,7 +1,6 @@
 +++
 title = "०६ उऩ्ऩैच् चिन्दै सॆय्दु सॆय्दु उऩ् नॆडु मा मॊऴि इसै पाडि आडि ऎऩ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६१ - ०६</summary>
 
 उऩ्ऩैच् चिन्दै सॆय्दु सॆय्दु उऩ् नॆडु मा मॊऴि इसै पाडि आडि ऎऩ्  
@@ -29,7 +28,7 @@ and split open the chest of Hiraṇyan when he disgraced you.
 I am your slave. There is nothing that I cannot do.  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा कृत्वा विचिन्तां तव विपुल-यशो-गायको ऽहं प्रनृत्या-
 नादेर् मत्-पाप-राशेर् लवनम् अकरवं मूलतो ऽहं ततस् ते ।
@@ -39,11 +38,10 @@ I am your slave. There is nothing that I cannot do.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-वक्षस्तस्य हिरण्यकस्य मनसाऽपि त्वां तु धिक्कुर्वत - सम्भिद्यासि पुरा नृसिंह ! जगतां त्राता ! स्मरस्त्वामहम् । दिव्यां पद्यततिं विरच्य वचसा गायंश्च नृत्यन्नहो !  
-?  
-निर्मूल्याप्यघसन्ततिं मम सुखी ! किं वाऽस्त्यसाध्यं मम ॥  
-'  
-४२
+वक्षस् तस्य हिरण्यकस्य मनसा त्वां तु [[धिक्कु वत|धिक्-कुर्वतः]]  
+[[सृद्यासि|??]] पुरा नृ-सिंह! [[ज'तां|जगतां]] [[ताता|त्राता]] [[स्मरंस महम|स्मरंस् त्वाम् अहम्]] ।  
+दिव्यां [[पद्धततिं|पद्य-ततिं]] विरच्य वचसा [[गायं|गायन्]] [[नृत्यन्न हो|?? नृत्यन्न् अहो]]!  
+[[निरूल्या|निर्मूल्य]] [[सन्ततिं|??-सन्ततिं]] मम सुखी! किं वा ऽसाध्यं मम? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -179,13 +177,9 @@ Is there at all anything, this vassal of Yours cannot get?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र उ निन्नन्नु, तिप्पॆयिनल्- मनस्सिनिन्द, इक - तिर स्मरिसिद, इरणिर्य-हिरण्य कशिपुविन, अक मार्वम्- विशालवाद पक्ष स्थलवन्नु, कीणि-तिळिद, ऎण्णॆ-नन्न, मुन्नॆ-अनादियाद, कोळरिये- नरसिंहनादवने, उन्नै-इन्तह) निन्नन्नु, तत्त्वशॆयु शॆय्दु-सन्नत ध्यानमाडि, नॆडु - उत्कृष्टवाद, र्उ- निन्न गुणानुभवरूपवाद 
-षष्ठ दशक, 
-177 
-मॊट-श्रीसूक्तियन्नु (ई तिरुवायॊगियन्नु, मा इत्य-श्लाघ वाद गानस्वरगळॊडनॆ पाडि-हाडि, आडि-आडि, ऎण्णॆ- नन्न, मुतीनि नैकळ् -- अनादिकालदिन्दबन्द महापापगळन्नॆल्ला, र्या - नानु मुवेर् अरिन्सर्न- सम्पूर्णवागि मूलच्छेदमाडि नाशवडिसिदॆनु ऎनक्कु ननगॆ, मुडियाददु असाध्यवादुदु, ऎ-यावुदु ? 
-वक्षस्तस्य हिरण्यकस्य मनसा त्वां तु धिक्कु वत सृद्यासि पुरा नृसिंह! ज'तां ताता स्मरंस महम दिव्यां पद्धततिं विरच्य वचसा गायं नृत्यन्न हो ! निरूल्या सन्ततिं मम सुखी! किं वा७साध्यं मम?॥ 
-ताकॆ निन्नन्नु मनस्सिनिन्द अनादरिसिद हिरण्य कवुविन पक्षिल वन्नु सीळिद अनादियाद नरसिंहमूर्तिये ! नानु निन्नन्नु सन्नत ध्यानमाडि निन्न महिमॆय स्तुतिरूपवाद ई तिरुवायो श्री सूक्ति गळन्नु गानमाडि लीलापरनागि आडुत्त निवृत्त सकलपापमूलसागि आनन्निसुत्तिदेनागि ननगॆ असाध्यवादुदु(अलभ्यवादुदु) यावुदादरू उण्टो (निन्न अनुग्रहदिन्द ननगॆ सर्वाभीष्टसिद्धियुण्टागिदॆयॆन्दु, तात्सर.) 
-2
+[[प्र|प्र॥]] उ-निन्नन्नु, तिप्पॆयिनल्-मनस्सिनिन्द, इक-[[तिर स्मरिसिद|तिरस्करिसिद]], इरणिर्य-हिरण्यकशिपुविन, अक मार्वम्-विशालवाद [[पक्ष स्थलवन्नु|वक्षःस्थलवन्नु]], कीणि-सीळिद, ऎण्णॆ-नन्न, मुन्नॆ-अनादियाद, कोळरिये-नरसिंहनादवने, उन्नै-(इन्तह) निन्नन्नु, तत्त्वशॆयु शॆय्दु-सन्तत ध्यानमाडि, नॆडु-उत्कृष्टवाद, र्उ-निन्न गुणानुभवरूपवाद [[P177]] मॊट-श्रीसूक्तियन्नु (ई [[तिरुवायॊगियन्नु|तिरुवाय्मॊೞियन्नु]]), मा इत्य-[[श्लाघ वाद|श्लाघ्यवाद]] गान-स्वरगळॊडनॆ, पाडि-हाडि, आडि-आडि, ऎण्णॆ-नन्न, मुतीनि नैकळ्-अनादिकालदिन्द बन्द महा-पापगळन्नॆल्ला, र्या-नानु, मुवेर् अरिन्सर्न-सम्पूर्णवागि मूल-च्छेद माडि [[नाशवडिसिदॆनु|नाशपडिसिदॆनु]]; ऎनक्कु-ननगॆ, मुडियाददु-[[असाध्यवादुदु,|असाध्यवादुदु]], ऎ-यावुदु?
+
+[[ताकॆ|ता॥ ऎलै]] निन्नन्नु मनस्सिनिन्द अनादरिसिद [[हिरण्य कवुविन|हिरण्यकशिपुविन]] [[पक्षिल वन्नु|वक्षःस्थलवन्नु]] सीळिद अनादियाद नरसिंह-मूर्तियॆ! नानु निन्नन्नु सन्तत ध्यानमाडि निन्न महिमॆय स्तुति-रूपवाद ई [[तिरुवायो श्री सूक्ति गळन्नु|तिरुवाय्मॊೞि-श्री-सूक्तिगळन्नु]] गानमाडि लीला-परनागि आडुत्त [[निवृत्त सकलपापमूलसागि|निवृत्त-सकल-पाप-मूलनागि]] [[आनन्निसुत्तिदेनागि|आनन्दिसुत्तिद्दॆनागि]] ननगॆ असाध्यवादुदु (अलभ्यवादुदु) यावुदादरू उण्टो? (निन्न अनुग्रहदिन्द ननगॆ सर्वाभीष्ट-सिद्धियुण्टागिदॆयॆन्दु [[तात्सर.|तात्पर्य.]])
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -195,5 +189,96 @@ Lord: Oh, Āḻvār! is there anything more 1 can do for you?
 Āḻvār: Sire! what is there I haven’t got from you? My age-long sins have been rooted out, with a mind solely rivetted in you, I go on singing your great glory and dance in ecstasy. What more do I need?
 
 The Lord is more keen to reward people than to punish them. Even if one’s praise of Him is only lip-deep, the Lord generously takes it at its face value, without probing deeper and exposing the hollowness. His omniscience and omnipotence notwithstanding. On the other hand, when one throws affront at Him, He does not straightaway punish without probing whether the offence was really meant or only casual. That is why Lord Narasiṅka explored Hiraṇya kaśipu, limb by limb, joint by joint, whether there was in him any love lurking for Him anywhere inside the demon. Unfortunately, there was none and the demon had to be vanquished.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram – when emperumAn mercifully asked AzhwAr “What more shall I do for you?” AzhwAr replies “Have I not acquired anything? I have acquired everything”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that by acquiring this servitude towards emperumAn, all his desires are fulfilled.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – AzhwAr says “After emperumAn being someone who would appear instantaneously on the request/vow of his devotee, do I have anything to do?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unnai – you (who are apt lord and helper)  
+sindhaiyinAl – by his heart/mind  
+igazhndha – ignored/insulted  
+iraNiyan – hiraNyakaSipu’s  
+agal – wide, spacious  
+mArvam – chest  
+kINda – one who effortlessly tore  
+en – my (who is the best example for wanting hurdles to be removed)  
+munnai – superceded (his devotee prahlAdha’s thoughts)  
+kOLariyE – Oh one who appeared as narasimha (half-lion half-man incarnation)!  
+unnai – you (who are helper of the needy, apt and sweet)  
+sindhai seydhu seydhu – constantly meditating upon  
+nedu – (out of such devotion) great  
+un – words that highlight your qualities  
+mozhi – thiruvAimozhi  
+mA – having greatness (matching it)  
+isai – with music  
+pAdi – singing  
+Adi – dancing (to the tunes of the singing)
+
+due to the joy acquired for all three senses (mind, speech and body),  
+en – my  
+munnaith thIvinaigaL – sins accumulated since time immemorial
+
+as said in chAndhOgya upanishath “*nOpajanam smaran*” (AthmA will not contemplate about the material realm)  
+yAn – I  
+muzhu vErarindhanan – eliminated completely from the root (once nature of self is realised as completely dependent on bhagavAn, as the joy is for the AthmA, elimination of hurdles can also be attributed to self)  
+enakku – for me  
+mudiyAdhadhu – impossible  
+en – what is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you (who are apt lord and helper) who superceded your devotee prahlAdha’s thought and appeared as narasimha, effortlessly tore the wide chest of hiraNyakaSipu who insulted you with his heart! By constantly meditating upon your great qualities, (out of such devotion) I started singing the great thiruvAimozhi  which has the words which highlight your greatness with matching great music and dancing; by thus engaging all my three senses (mind – meditating, speech – singing, body – dancing), my sins which have been accumulated since time immemorial were eliminated completely from the root. For such me, what is impossible to achieve?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *unnaich chindhai seydhu seydhu* – meditating upon you without any break due to your sweet nature
+- *unnai* – you, who iare enjoyable and apt \[master\] for me
+- *sindhai seydhu seydhu* – Instead of meditating upon you as a matter of following orders in bruhadhAraNyaka upanishath “*nidhidhyAsithavya:*“, I am constantly meditating upon you due to your sweetness.
+- *un nedu mA mozhi isai* – greatness (indicated by nedu and mA) is adjective to mozhi (pAsuram) and isai (tune) respectively. Greatness of the poem and the tune are explained here. Singing the pAsuram where the words and tune are boundless and such tune/words make one dance.
+- *en* … – I eliminated all my accumulated sins without any trace. *muzhu vEr* – down to the root. It is also explained as eliminating even along with the side roots (which grew along).
+- *arindhanan yAn* – though, bhagavAn eliminates those sins, since AzhwAr is the enjoyer of the result, he says he himself removed the hurdles too.
+- *unnai* … – Oh you who helped long ago!
+- *unnaich chindhaiyinAl igazhndha* – hiraNyakaSipu did not insult emperumAn with words alone – deep down his heart, he insulted emperumAn. From this, it can be understood that – to give up on someone, emperumAn sees if they commit mistake from deep tinside heir heart; but to pursue someone, he just looks for them even pretending as friends.
+- *iraNiyan agal mArvam kINda* – Since the well-fed body of hiraNyakaSipu is no match for narasimha’s nails, he effortlessly tore hiraNya’s chest.
+- *en munnaik kOLariyE* – AzhwAr thinks that emperumAn‘s incarnation as narasimha is to help him specifically. kOL – pride, radiance. As said in narasimha dhyAna SlOkam “*mahAvishNum*“, it indicates pride; as said in the same SlOkam “*jvalantham*“, it indicates radiance. When one does not consider a favour done to emperumAn’s devotees as something that was done to themselves, there is no bhagavath sambandham (relationship with bhagavAn).
+- *mudiyAdhadhu en enakkE* – When you are readily appearing to fulfil the vow of your devotee, what is impossible for me? \[nothing is impossible\].
+</details>
 </details>
 </details>

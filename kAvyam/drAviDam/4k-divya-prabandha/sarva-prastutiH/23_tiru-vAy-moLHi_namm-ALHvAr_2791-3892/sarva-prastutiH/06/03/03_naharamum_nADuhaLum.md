@@ -1,7 +1,6 @@
 +++
 title = "०३ नहरमुम् नाडुहळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६७ - ०३</summary>
 
 नगरमुम् नाडुगळुम् ञाऩमुम् मूडमुमाय्,  
@@ -14,7 +13,7 @@ title = "०३ नहरमुम् नाडुहळुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नगरं जनपदाश् च ज्ञानं जडं च भूत्वा, अनुपम-व्याप्त-तेजो भूत्वा ऽन्धकारो भूत्वा [[भूमिभूस्वाssकाशो|भूमिर् भूत्वा ऽऽकाशो]] भूत्वा ।  
 शिखर-गृह-परिवृतं तिरुविष्णगरम् आश्रितस्य उपकारकस्य, दीप्ति-शालि-कीर्तिं विना नास्ति यावताम् अपि पुण्यम् ॥ ३ ॥
@@ -34,7 +33,7 @@ of Thiruviṇṇagar surrounded by palaces:
 नगरगळू हळ्ळिगळू, ज्ञानवू मौढ्यवू आगि, प्रतियिल्लदन्तॆ सुत्तिकॊण्डिरुव दिव्यज्योतियू आगि, इरुळू आगि, भूमियू आगि, आकाशवू आगि, शिखरगळिन्द कूडिद महडिमनॆगळिन्द सुत्तुवरिदिरुव तिरुविण्णहर् क्षेत्रवन्नु सेरिरुव स्वामिय तेजःपूर्णवाद पवित्रगुणकीर्तनॆय हॊरतु यारिगू उज्जीवनक्कॆ मार्गवे इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पुर्यो देशाश् च भूत्वा जन-पद-निलया ज्ञानम् अज्ञानम् अन्या-
 [[दृक्षान्तर्|दृक् चान्तर्]]-व्याप्त-तेजस्-तम उरु-धरणी व्योम-रूपश् च भूत्वा ।
@@ -95,20 +94,20 @@ There are some, enjoying the luxuries of life in big cities with extra amenities
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 तिरुविष्णगर-स्वामिनः कल्याण-गुणान् विना किम् अपि कस्याप्य् उत्तारकं नास्तीति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 नगरं जनपदाश् च - भोग-प्रधानाः सुखिनो नगर-वासिनः कर्षकाः सन्तो देह-यात्रां कुर्वाणा जनपदाः । अथवा, परिच्छिन्नत्वेन स्थितम्, अपरिच्छिन्नत्वेन स्थितं च । ज्ञानं जडं च भूत्वा - पदार्थ-स्वभावं यथावस्थितं गृह्णद् ज्ञानं तद्-विरुद्धतया गृह्णद् अज्ञानं च । अनुपम-व्याप्त-तेजो भूत्वा ऽन्धकारो भूत्वा - उपमान-शून्यं सत् सर्वत्र व्याप्य स्थितं तेजो भूत्वा तस्य प्रतिकोटिर् अन्धकारो भूत्वा । [[भूमिभूस्वाssकाशो|भूमिर् भूत्वा ऽऽकाशो]] भूत्वा - रूपवती भूमिः, अरूप्याकाशश् च भूत्वा । कठिना भूमिः, अच्छ आकाशश् चेति वा । शिखरेत्यादि - पर्वत-शिखराण्य् आनीय परितः स्थापितानीव स्थितानि यानि गृहाणि तैः परिवृतम् । तिरुविष्णगरम् आश्रितस्य नित्यं स्थितस्योपकारकस्य । दीप्ति-शालि-[[कीर्ति|कीर्तिं]] विना नास्ति परमपदे कीर्तिः कुण्ठिता भवति, तत्र स्थितेषु स्वस्मान् न्यूना न सन्ति 'मम साधर्म्यम् आगताः' (गी॰ १४.२), 'परमं साम्यम् उपैति' (मु॰ ३.१.३) 'स्वसाम्यं दद्यात्' (पेरियति॰ मो॰ १०.३.५) इत्य् उक्त-प्रकारेण स्व-साम्यापन्नाः किल तत्र तिष्ठन्ति । न्यूनानां सुख-प्रदानेन किल [[कीर्तेर्दोप्तिः|कीर्तेर् दीप्तिः]] स्यात् । यावताम् अपि पुण्यम् - सर्वेषाम् उत्तारकं तं विना नास्ति । स्वयं मृग्यमाणं सर्वं कण्ठ-व्रणं भवेत्, विद्युन्-मध्यानां मुग्ध-योषितां तस्मिन् समागच्छति, 'मा' इति नाशं प्राप्तुम् उपक्रमः कृतः किल । अनेनावलोक्यमान उपायो ऽस्य कण्ठ-व्रणं भवेत्, तेनावलोक्यमान उपायस् तस्यापि पाद-बन्धनं स्यात् । इयम् एवोपाय-पदवी ॥ ३ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुविष्णगर के स्वामी के कल्याणगुणों को छोड़कर अन्य कोई भी, किसी के उज्जीवन का साधन नहीं हो सकता; यह विषय, इस गाथासे वर्णन किया जारहा है ।
 
@@ -165,5 +164,95 @@ There are some, enjoying the luxuries of life in big cities with extra amenities
 भूमियागियू, विशुमाय् - (प्रकाशस्थानवाद) आकाश (सुर लोक) नागियू, शिकर माड* - शिखरगळुळ्ळ उप्परिगॆगळिन्द शू-परिवृतवाद, तिरुविण्णकर्-श्रीदि व्यपुरियल्लि, शेर्‌न-नित्यवास माडुव, पिर्रा-सर्वॆश्वरन, पुकर्‌ कॊळ् - औज्वल्यवुळ्ळ, कीर्ति यल्लाल् -गुणप्रशंसॆयन्नु बिट्टरॆ, याव‌ुम् - यारिगू, पुण्णियम्-उजीवन साधनवाद सुकृतवु, इल्लिये-इल्लवष्टॆ !
 
 ता॥ नगरग्रामगळू, ज्ञानमाड्यगळू, ज्योतिरन्न कारगळू, भूलोक सुरलोकगळू, ताने आगि उन्नत सौधपरिवृतवाद श्रीदिव्य पुरियल्लि नित्यवासमाडुव सर्वॆश्वरन अत्युज्वल दिव्य कीर्तिप्रशंसॆ यन्नु बिट्टरॆ उजीवन साधनवु इन्नु यावुदू यारिगू इल्लवष्टॆ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “There is no means \[for being uplifted\] other than the auspicious qualities of emperumAn who descended to thiruvinNNagar”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nagaramum – city which has many knowledgeable persons  
+nAdugaLum – countryside which has many ordinary persons
+
+(the cause for such situations)  
+gyAnamum – knowledge  
+mUdamum – foolishness  
+Ay – being
+
+(having equality for such gyAnam and agyAnam)  
+nigar – match  
+il – not having  
+sUzh – expansive  
+sudar – radiance  
+Ay – being  
+iruL – darkness (which is lacking such radiance)  
+Ay – being  
+nilan – (abode of such darkness) earth  
+Ay – being  
+visumbu – (abode of radiance) sky  
+Ay – being  
+sigaram – having peaks  
+mAdangaL – mansions  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – one who is residing well  
+pirAn – sarvESvaran’s  
+pugar – radiance  
+koL – having  
+kIrththi – glorious qualities  
+allAl – other than  
+yAvarkkum – for everyone  
+puNNiyam – fortune which leads to uplifting  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is being \[having forms as\] city which has many knowledgeable persons and countryside which has many ordinary persons, knowledge and foolishness, matchless, expansive radiance and darkness, earth and sky, is residing well in thiruviNNagar which is surrounded by mansions having peaks; for everyone, there is no other fortune which leads to uplifting, than such emperumAn‘s radiant, glorious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nagaramum nAdugaLum* – City people who are engaged in enjoyment and countryside people who work hard to earn their livelihood. Alternatively – this could imply limited (urban) and unlimited (rural) aspects.
+- gyAnamum mUdamumAy – Knowledge which facilitates true understanding of objects, and ignorance which leads to misunderstanding the objects.
+- *nigaril sUzh sudarAy iruLAy* – Being the all-pervading radiance which is incomparable and the darkness which is the opposite to that.
+- *nilanAy visumbAy* – Earth which has \[a beautiful\] form and sky which is formless. Also explained as earth which is hard and sky which is light.
+- *sigaram …* – The benefactor who is residing perfectly in thiruviNNagar which is surrounded with mansions which are having terraces which resemble mountain peaks.
+- *pugar koL kIrththi allAl illai* – His glories are diminished in paramapadham; \[that is because\] there is no one lesser than him there; everyone is equal to him in paramapadham as said in SrI bhagavath gIthA 14.2 “*mama sAdharmyam AgathA:*” (having attained equanimity with me), muNdaka upanishath “*paramam sAmyam upaithi*” (Attaining complete equanimity) and periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (He will bless his devotees to become equal to him). Wouldn’t one’s glories shine only when helping inferior persons?
+- *yAvarkkum puNNiyamE* – Other than his glories, there is no means for the uplifting of everyone. Whatever one seeks for one’s own uplifting will only be a hurdle in reality; in “minnidai madavAr”, as he was coming, AzhwAr said “don’t come” and was going to be finished; the means sought by AthmA is a hurdle for himself; the means shown by emperumAn will bind emperumAn himself \[for uplifting; this is the firm nature of the upAyam \[means\].
+</details>
 </details>
 </details>

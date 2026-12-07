@@ -1,7 +1,6 @@
 +++
 title = "०७ पणिनॆञ्जे\\! नाळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२२ - ०७</summary>
 
 पणिनॆञ्जे\! नाळुम् परमपरम्परनै  
@@ -34,7 +33,7 @@ is pure precious gold.
 वनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यं मनो ! नम परात्परतः परं स्वं
 रोगः कियान् अपि न पाति भवं विनाश्य ।
@@ -161,5 +160,80 @@ That dreadful disease [of Saṃsāra] shall afflict us, no more.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār exhorts his God-bent mind to worship for ever the Supreme Lord of exquisite charm, the great Deliverer. The Sovereign Lord will cut out all our miseries, right at the source, namely, the cycle of birth and rebirth, where one gets caught up in the whirlpool of Saṃsāra, a self-perpetuating dreadful disease. Reference to the Lord, as ‘Madhusūdha’, is significant; even as He destroyed the demons, called Madhu and Kaiṭaba, He will cut out all the impediments standing in the way of our serving Him, of exquisite charm. Blessed indeed are those that behold the Lord, holding the dazzling discus, and drink deep that nectarean charm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventth pAsuram, AzhwAr says “Oh heart! Enjoy sarvESvaran everyday; he will eliminate the hurdles and accept our service”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNi ninRa sOdhi – having complexion which resembles the radiance in a blue gem  
+madhusUdhan – eliminating the hurdles for enjoyment, just as he eliminated madhu  
+en ammAn – my lord who allowed me to enjoy that beauty  
+aNi ninRa – being an ornament for itself  
+sem pon – having an attractive form which resembles reddish gold  
+adal – having engagement in battle to kill the enemies of devotees  
+AzhiyAn – one who has thiruvAzhi (divine chakra)  
+piRavi – our birth  
+keduththu – eliminate  
+ALum – will accept our service;  
+piNi – the sorrows of samsAra  
+onRum sArA – will not affect at all;
+
+(hence)  
+parama param paranai – having none greater than he and being greater than brahmA et al  
+nenjE – Oh heart!  
+nALum – always  
+paNi – worship and enjoy him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having complexion which resembles the radiance in a blue gem, who eliminates the hurdles for enjoyment, just as he eliminated madhu, allowed me to enjoy that beauty; he is having divine chakra which is like an ornament in itself, which is having an attractive form which resembles reddish gold and which is having engagement in battle to kill the enemies of devotees; he will eliminate our birth and accept our service; the sorrows of samsAra will not affect us at all. Oh heart! Always worship such emperumAn who is having none greater than he and being greater than brahmA et al, and enjoy him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNi …* – Oh heart! Try to enjoy him everyday. There is good opportunity for that.
+- *parama param paranai* – emperumAn is the controller of nithyasUris who are greater than brahmA et al, who are greater than indhra et al.
+- *piNi onRum sArA* – Sorrow will not touch us. He will uproot birth which is the root cause for such sorrows and will accept our nithya kainkaryam (eternal service).
+- *maNi ninRa sOdhi* – His physical beauty is such that we cannot abandon him even if causes us birth. One who is having a divine form which looks like an embodiment of the radiance of a blue gem.
+- *madhusUdhan* – One who eliminates the hurdles of those who enjoy that beauty, just as he eliminated madhu.
+- *en ammAn* – One who eliminated my hurdles in this manner and presented himself to me.
+- *aNi …* – One who has the divine chakra in his hand which will eliminate the hurdles of those who enjoy him, which is like an ornament for his divine hand, and which has a form which attracts those who enjoy him, and which is always ready for battle. One who is having the tool which is both the reason for enjoyment and elimination of hurdles.
+</details>
 </details>
 </details>

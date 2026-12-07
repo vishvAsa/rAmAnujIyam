@@ -1,7 +1,6 @@
 +++
 title = "०७ तिरुच्चॆङ्गुन्रूरिल् तिरुच्चिऱ्ऱारदनुळ्कण्ड"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०२ - ०७</summary>
 
 तिरुच्चॆङ्गुन्रूरिल् तिरुच्चिऱ्ऱारदनुळ्कण्ड अत्तिरुवडिऎन्रुम्  
@@ -14,7 +13,7 @@ title = "०७ तिरुच्चॆङ्गुन्रूरिल् त
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तिरुच्चंगनूरि तिरुच्चित्ता-प्रदेशे दृष्टः स स्वामी सदा, श्री-रक्त-कमल-नयनयो रक्ताधरे रक्त-पादयो रक्त-हस्तयोः । श्री-रक्त-कमल-नाभौ रक्त-कमल-वक्षसि समीचीन-पीताम्बरे, श्री-रक्त-किरीटे हारे आयुधे च स्फुरत्सु मम चित्ते वर्तते ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ stays in my heart and shines.
 तिरुच्चॆङ्गन्रूरिनल्लि तिरुचित्तारु ऎम्बनदिय तीरदल्लि ऎल्लरूकाणुवन्तॆ नॆलॆसिरुव स्वामि यादवनु सुन्दरवाद कॆन्दावरॆयन्था नसुगॆम्पाद कण्गळू, हवळदन्तॆ कॆम्पाद तुटिगळू, कॆम्पुतावरॆयन्था हस्तगळू, पादगळू, कॆम्पु तावरॆयन्था आळवाद नाभियू लक्ष्मीदेविय वासस्थानवादद्दरिन्द कॆम्पादवक्षस्थलवू, सायङ्कालद आकाशदन्तिरुव पिताम्बरवू, उदयिसुत्ति रुव सूर्यनन्तॆ प्रकाशिसुत्तिरुव किरीटवू, ऎदॆयल्लि मुत्तिनहारवू, आभरणगळू, आयुधगळू आगिरुव शङ्खचक्रगळू, इतरआयुधगळू, हॊळॆयुवन्तॆ यावागलू नन्न मनस्सिनल्लि निन्तिद्दानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*श्री-शोण-शैल-नगरे ऽध्यल्प-शैवलिनि दृष्टस् स शेष्य् अनुकलं
 श्री-शोण-दृक्-कमल-शोणाधरारुण-पदारक्त-हस्त-सु-तलैः ।
@@ -85,7 +84,7 @@ Silken robes red, the crown red, the lovely jewels and gleaming weapons.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तिरुच्चङ्गनूरि स्थितः गुणशालि-शित्तायन्[^264_3], स्व-सौन्दर्येण सह विस्मृतिर् यथा न स्यात् तथा मम मनस्य् आगत्य प्राविशद् इत्य् आह ।
 
@@ -93,7 +92,7 @@ Silken robes red, the crown red, the lovely jewels and gleaming weapons.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 तिरुच्चंगनूरीत्यादि - निर्भय-स्थाने तिरुच्चंगनूरि [[तिरुचित्ताप्रदेशे|तिरुच्चित्तार्-प्रदेशे]] द्रष्टुं योग्यतया स्थितः स्वामी । श्री-रक्त-कमल-नयनयोः -- सुन्दरयोः, रक्तयोः, विकास-कान्ति-प्रभृतिना तामरस-सदृशयोः श्री-नयनयोः । रक्ताधरे - अवलोकनेन संजातं प्रथम-बन्धं महार्घ्यं कुर्वत् स्मितम् । रक्त-पादयोः - स्मितेन पराजितानां पतन-स्थानं श्री-चरणौ । रक्त-हस्तयोः - श्री-पादयोः पतितान् उत्थाप्यालिङ्गन्तौ श्री-हस्तौ । श्री-रक्त-कमल-नाभौ - परिष्वक्तानां नित्या-नुभाव्या, सौन्दर्य-सीमा-भूमिः, सर्वोत्पत्ति-स्थानत्वेन भासमाना श्री-नाभिश्च । रक्त-कमल-वक्षसि - भगवत्सम्बन्ध-शून्यानां[^265_2] अप्य् अवलम्बन-भूतायाः श्री-महालक्ष्म्या वास-स्थान-भूतत्वाद् रक्तं वक्षः । कमलेति वा । समीचीन-पीताम्बरे — श्री-विग्रहस्य अलङ्कार-भूतम्, पुंस्त्वावहं श्री-पीताम्बरम् । श्री-रक्त-किरीटे - तथा श्री-विग्रहस्य पर-भाग-भूतं भय-निवृत्तये रक्षकत्व-सूचकतया स्थितं श्री-किरीटम् । हारे "महापर्वत-वक्षसि महाहारं धूत्वे" (तृतीयतिरु॰ अ॰ ५५) इत्य् उक्त-प्रकारेण श्री-वक्षसो ऽनुरूपः
 [[P265]] श्री-हारः । आयुधे च - युद्ध-शिरसि आयुधत्वेन, भोग-दशायाम् आभरणत्वेन स्थितानि दिव्यायुधानि च । स्फुरत्सु -- "शोभयन् दण्डकारण्य[^265_1]" मित्य् उक्तेन दिव्यायुधेषु भासमानेषु । सदा मम चित्ते वर्तते -- तस्य सर्वदा मम चित्ते वर्तमानत्वाद् भयस्य स्थातुम् अवकाशो नास्ति ॥ ७ ॥
@@ -104,7 +103,7 @@ Silken robes red, the crown red, the lovely jewels and gleaming weapons.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुच्चंगनूर में विराजमान गुणवान् बालगोपाल के सहित अपने सौन्दर्य के साथ- कभी न भूलने योग्य रहकर मेरे मन में आकर प्रवेश कर चुके हैं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -169,5 +168,97 @@ Silken robes red, the crown red, the lovely jewels and gleaming weapons.
 
 The Āḻvār goes into the details of the Lord’s exquisite charm—the eyes, broad and bewitching, like the red lotus in fresh bloom, the stabilising smile, that is, the Lord’s smile from His coral lips which stabilises the attraction held out by His gracious looks unto the votaries, the lovely feet at which the votaries, enthralled by the Lord’s scintillating smiles, seek refuge, the hands that gather up and embrace those seeking refuge at His feet, the navel, the seat of all creation, the centre of eternal attraction and enjoyment, the winsome chest bearing the Divine Mother, the great intercessor, who could wean away even the ungodly and make them God-bent, the matching robes, the feardispelling crown proclaiming the Lord’s sovereignty and the beneficent weapons. With this intense enjoyment of the  
 Lord’s regal Form, inch by inch, could there at all be any room for any kind of fear in the Āḻvār’s mind?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “The young cowherd with auspicious qualities, who is mercifully standing in thiruchchenguinRUr, has entered my heart with his divine beauty so that I never forget him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARu adhanuL – residing in thiruchchiRRARu   
+kaNda – seen (by me)  
+aththiruvadi – that swAmi (lord)  
+seyya – reddish  
+kamalam – lotus like  
+thiruk kaNNum – divine eyes  
+sem – reddish  
+vAyum – divine lips  
+sem – reddish  
+adiyum – divine feet  
+seyya – reddish  
+kaiyum – divine hands  
+seyya – reddish  
+kamalam – having lotus  
+thiru undhiyum – divine navel  
+seyya – having reddish divine form  
+kamalai – having lakshmi  
+mArvum – divine chest  
+seyya – reddish  
+udaiyum – divine clothes  
+seyya – reddish  
+thiru mudiyum – divine crown  
+Aramum – divine ornaments  
+padaiyum – divine weapons  
+thigazh – to shine  
+enRum – always  
+en sindhai – in my heart  
+uLAn – became present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+That lord I have seen residing in thiruchchiRRARu in thiruchchengunRUr has entered my heart, become present there to shine always, with his reddish lotus like divine eyes, reddish divine lips, reddish divine feet, reddish divine hands, reddish lotus on his divine navel, lakshmi having reddish form in his divine chest, reddish clothes, reddish divine crown, divine ornaments and divine weapons.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruchchengunRUril …* – My swAmi who mercifully stood to be seen by me in thiruchchiRRARu in thiruchchengunRUr which is a safe abode. thiruvadi – swAmi (lord).
+- *thiruchcheyya kamalak kaNNum* –  Divine eyes which are beautiful, reddish and resembling lotus due to its blossomed form, freshness etc.
+- *sevvAyum* – The smile which fully purchases the relationship which was attained by the glance.
+- *sevvadiyum* – The divine feet at which one falls after being won over by the smile.
+- *seyya kaiyum* – The divine hands which lift up and embrace those who fall at his divine feet.
+- *thiruchcheyya kamala undhiyum* – The divine navel which is eternally enjoyable for those who embraced him, being the ultimate abode of beauty and which manifests that it is the origin of everything.
+- *seyya kamala mArvum* – The divine chest which is reddish due to being the abode of pirAtti (SrI mahAlakshmi) who is the hold for even those who have no connection with bhagavAn. kamala is also recited as kamalai \[since kamalA is a divine name of pirAtti, indicating that the chest is pirAtti’s abode\].
+- *seyya udaiyum* – The divine pIthAmbaram (yellow garment) which contrasts his complexion and highlights his masculinity.
+- *thiruchcheyya mudiyum* – The divine crown which is also contrasting the complexion of his divine body and highlights his protection to eradicate the fear of others.
+- *Aramum* – The divine ornament which matches his vast, divine chest as said in mUnRAm thiruvandhAdhi 55 “*periya varai mArbil pEr Aram pUNdu*” (wearing a length ornament on his mountain like chest).
+- *padaiyum* – The divine weapons which act as weapons in battle and as ornaments during enjoyment.
+- *thigazha* – Shining as said in SrI rAmAyaNam AraNya kANdam 38.15 “*Sobayan dhaNdakAraNyam*” (SrI rAma’s divine form’s radiance spread through the forest and lit up the whole forest).
+- *enRum … en sindhai uLAnE* – As he eternally resides in my heart, there is no room for fear.
+</details>
 </details>
 </details>

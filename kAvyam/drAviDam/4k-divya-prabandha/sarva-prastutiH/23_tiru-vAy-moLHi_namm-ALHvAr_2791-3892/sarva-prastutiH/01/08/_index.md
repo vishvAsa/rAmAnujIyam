@@ -1,10 +1,9 @@
 +++
 title = "+०८ ओडुम् पुळ्ळेऱि,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 ऐश्वर्यम् अस्यैव हि **विस्ततार**  
 परं पुरा प्रस्तुतम् आश्रितानाम् ।  
@@ -12,7 +11,7 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 संश्लेषणाद् आर्जवम् अप्य् **अवादीत्** ॥ ८
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तं स्रग्धरा
 </details>
@@ -23,6 +22,76 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 गोपाद्यर्थं धृताद्रौ, श्रित-तनु-रसिके, वामनी-भाव-दृश्ये ।  
 सच्-चित्तानन्य-वृत्तौ, विभव-समतनौ, स्वायुधारूढ-हस्ते  
 नीचोच्च-ग्राह्य-पादे निरुपधिम् **ऋजुतां** नीर-वर्णे **जगाद** ॥ (1-8) 19
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P203]] tiruvAimozhi 1.8 - ODum puL
+
+सूरीणां स्वैर सेव्ये (1.8.1) स्वयम् अवतरति (1.8.2) क्षुद्र दिव्यैक नेत्रे (1.8.3)  
+गोपाद्यर्थं धृताद्रौ (1.8.4) श्रित-तनु-रसिके (1.8.5) वामनी-भाव-दृश्ये (1.8.6) ।  
+सत्-चित्त-अनन्य-वृत्तौ (1.8.7) विभव-सम-तनौ (1.8.8) स्वायुधारूढ-हस्ते (1.8.9)  
+नीचोच्च ग्राह्य-पादे (1.8.10) निरुपधिमृजुतां (1.8) नीर वर्णे जगाद ॥  
+
+sUrINAm svaira sevye (1.8.1) svayam avatarati (1.8.2)
+
+kshudra divyaika netre (1.8.3)
+
+gopAdyartham dhRtAdrau (1.8.4) Srita-tanu-rasike (1.8.5)
+
+vAmanI-bhAva-dRSye (1.8.6) ।  
+
+sat-citta-ananya-vRttau (1.8.7) vibhava-sama-tanau (1.8.8) svAyudhArUDha-haste (1.8.9)
+
+nIcocca grAhya-pAde (1.8.10) nirupadhimRjutAm (1.8) nIra varNe jagAda ॥  
+
+svAmi DeSikan captures the message of this tiruvAimozhi – "ODum puL" through the words "nirupadhimRjutAm" –One who is sincere in his associations with His devotees (nirupadhi means 'without any conceit'; Rju – one who is honest in his dealings, straightforward, Favorable). Another term that has been used by svAmi DeSikan to describe the gist of this tiruvAimozhi is "Arjavam", which is also the term that has been used almost unanimously by all pUrvAcArya-s; this occurs in dramiDopanishad sAram - "…suSIlam svArAdham [[P204]] sarasabhajanam svArjava guNam…" Arjavam means "consistency of behavior between thought, word and deed". When applied to BhagavAn, an example given is that when He moves with His devotee at the devotee's level (sauSIlyam), He does this not only at the external level, but He also simultaneously does not even have the feeling that He is moving with a person at a very low level. SrI PBA gives the example of Lord RAma's response to SUrpaNakhA when she asks Him who He is. Lord RAma could have just given her a brief reply without wasting time to explain to her who He is, but instead, He gives her a detailed and honest reply about who He is etc. VAlmIki uses the word 'Rju buddhitayA' – with honesty, truthfulness, to describe how RAma responds to her: "Rju buddhitayA sarvam AkhyAtum upacakrame".
+
+The word Rju has been used by ALavandAr in stotra ratnam (18) as one of the guNa-s of BhagavAn. svAmi DeSikan explains the term Rjuh in stotra ratna vyAkhyAnam as:
+
+आश्रितेषु मनोवाक् काय वृत्तीनाम् एकरूपतया कौटिल्य रहितः।  
+एतेन विश्वसनीयत्वं व्यज्यते। -  
+ASriteshu mano-vAk-kAya vRttInAm eka rUpatayA kauTilya rahitah ।  
+etena viSvasanIyatvam vyajyate । -  
+
+To His devotees, bhagAavAn's disposition in thought, word and deed are consistent with each other. This is a confirmation that He can be completely relied on. These are illustrated by BhagavAn's life in His incarnations. In his vyAkhyAnam for Slokam 18 of ALavandAr's stotra ratnam, svAmi DeSikan gives references to SrImad RAmAyaNam:
+
+न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः।  
+
+na tu pratij~nAm samSrutya brAhmaNebhyo viSeshatah (AraNya. 10.19) [[P205]] ASrita vatsalan - SrI Bhaktavatsalan of tiruninRavUr thanks: SrI ananth padmanabhan
+
+[[P206]] द्यौः पतेत् पृथिवी शीर्येत् हिमवान् शकली भवेत्।  
+शुष्येत् तोय निधिः कृष्णे न मे मोघं वचो भवेत्॥  
+dyauh patet pRthivI SIryet himavAn SakalI bhavet ।  
+Sushyet toya nidhih kRshNe! na me mogham vaco bhavet ।  
+
+Oh draupadI! The Earth may fall from its orbit; The land may shatter; the HimAlayA mountains may shatter to pieces; the seas may become dry without water; but My words will not be untrue".
+
+Lots of discussion and research are presented by vyAkhyAna-kartA-s on the meaning of the word 'Arjavam' as used here, and SrI UV has given a very detailed discussion on this topic in his tiruvAimozhi vyAkhyAnam. As a summary, a brief note is given below listing the different interpretations of the message of this tiruvAimozhi, without discussion: ARAyirap paDi – ASrita vAtsalyamAgiRa mahA guNattai uLLa paDiyE pESiRRu it-tiruvAimozhi – Extreme affection towards the devotee is revealed in this tiruvAimozhi as it is meant to be.
+
+SrImad TirukkuDandai ANDavan – ip–pattu guNa'ngaLAl avanuDaiya Arjava guNam (aiSvaryam) Sollap paTTadu – Through the ten guNa-s sung in the 10 pASuram-s of this tiruvAimozhi, BhagavAn's Arjava guNam (aiSvaryam – wealth, Supreme Lordship) is sung in this tiruvAimozhi.
+
+36-Ayirap paDi – trividha cetanarODum parimARum iDattil avargaL tan ninaivilE varum paDi paNNugai anRikkE, tannai avrgaLukku IDAga amaittup parimARum ennum av-vazhiyAlE ivanuDaiya Arjava guNam SollugiRAr. – BhagavAn's Arjava guNam is revealed in this tiruvAimozhi, by His bringing Himself to the level of the devotee rather than trying to get the devotee to His level.
+
+[[P207]] PeriyavAccAn PiLLai – RjuvAnavan (Rju – one who is honest in his dealings, straightforward. Favorable.)
+
+Ve'nkaTeSAcArya – emperumAniDattilE nirupAdhikamAna Arjavattai upapAdittu aruLinAr – BhagavAn's disposition to the devotee is one of utmost sincere association with the devotee at the level of the devotee (utmost sauSIlyam – not only in deed, but in thought as well.) PBA – Arjavam – RjuvAi irukkum tanmai. Mano vAk kAyam all in unison. ALavandAr's stotra ratnam also talks about this Rju guNam in the Slokam 'vaSI vadAnyah'. svAmi DeSikan in sAram refers to 'Arjava guNam' as the main emphasis of this tiruvAimozhi – "suSIlam svArAdham sarasabhajanam svArjava guNam…"
+
+R. Rangachari - He is ever truthful, this – His gracious nature – undeviating.
+
+In the concluding pASuram of this tiruvAimozhi – 1.8.11, NammAzhvAr describes emperumAn as 'nIr purai vaNNan' – One who has the complexion resembling water'. SrI PBA comments that the comparison of BhagavAn's complexion to water does not stop there, but extends to His guNam of molding Himself to the wishes of His devotees just as water lends itself to any shape that the container has – a reference to BhagavAn's Arjava guNam that is the subject of this tiruvAimozhi. SrI PBA gives a comparison of BhagavAn's guNas resembling water through a list of 21 points in his tiruvAimozhi vyAkhyAnam. The ten pASuram-s of this tiruvAimozhi thus sing the Arjava guNam of BhagavAn, supported by the following thoughts in each of the pASurams of this tiruvAimozhi: BhagavAn lends Himself for worship and kai'nkaryam by nitya sUri-s such as garuDan as they wish, without any constraint (1.8.1)
+
+He takes incarnations on His own with all His aiSvaryam intact and undiminished, and moves with the likes of us in His leelA vibhUti with the same Arjavam as He does in His nitya vibhUti (without distinction, at our level, in thought, word, and deed) (1.8.2)
+
+He has taken the arcA incarnation in triruVe'nkaTam just to be accessible to both the samsAri-s like us and to the nitya sUri-s at the same time (1.8.3) He bore the govardhana mountain tirelessly in order to protect the cows and the cowherds who sought His protection. (1.8.4)
+
+[[P216]] He mingles with great sincerity with the bodies of those who surrender to Him (1.8.5)
+
+He engages the devotee's soul in His kai'nkaryam by captivating the devotee through His beautiful incarnations such as His VAmana incarnation (1.8.6) He acts such that He makes His wishes coincide with His devotee's wishes. (1.8.7)
+
+He takes countless incarnations among all different species such as His VarAha incarnation, just to be accessible to all, and to attract everyone to His feet (1.8.8)
+
+He carries the divine conch and discus in His beautiful hands in all these incarnations, for protecting His devotees just as they would want (think Arjavam at the tiruvAimozhi level), and also to attract them to Him (1.8.9) He made His divine feet accessible to all without distinction of high and low levels of beings in His Trivikrama incarnation (1.8.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -79,7 +148,7 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P130]]
 
@@ -119,5 +188,59 @@ Some of the Śrīvaiṣṇava scholars describe that, this decade glorifies the 
 In this decad, the Āḻvār brings to the fore the Lord’s quality of ‘Uprightness’ (*ārjava* or *rujuḥ*), His transparence in word, deed and thought, free from sophistry, duplicity, mental reservation, mischievous distortion etc. The Lord would not mean one thing, say another and do a third thing. When Sūrpaṇakhā saw Śrī Rāma at Pañcavaṭi and interrogated Him about His personal history, there would have been nothing wrong if He had tactfully withheld the truth from the demoness. But it was not in His grain to do so and hence He gave out the actual fact with remarkable sincerity.
 
 Tirukkurukaippirāṉ Piḷḷāṉ, the earliest glossator on ‘Tiruvāymoḻi,’ holds that this decad highlights the Lord’s wealth (*Aiśvarya*). The other commentators, Periyavāccāṉ Piḷḷai and Vaṭakku Tiruvīti Piḷḷai, however, prefer to bring into focus the Lord’s ‘*ārjava*’ in this decad, as stated at the outset.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+Previous Decad
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+This decad explains the divine wealth of emperumAn who thus mixed with AzhwAr.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh decad – nammAzhwAr explains – When bhagavAn bonds with chEthanas (mukthas \[liberated souls\], badhdhas \[bound souls\]) one of the two should become subdued. Since, emperumAn feels that instead of reforming jIvAthmAs, it would be enjoyable for him to subdue his glories. This is just like while irrigating water from a lower level to a higher plain – one would put in lot of efforts to bring the water up. Thus emperumAn minimizes his glories and presents himself in an acceptable nature to the jIvAthmAs and mixes with them.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In seventh decad – AzhwAr desiring to speak about the charming emperumAn‘s Arjavam (honesty/sincerity) who mixes with badhdhAthmAs (bound souls) of material realm (instead of shying away from lowly nature) just like he would do with nithyasUris (eternally free souls) and mutkthas (liberated souls), explains that by highlighting the following aspects:
+
+- the first aspect for such quality of emperumAn – his being together with nithyasUris
+- the glories of his avathArams which he takes to bond with the residents of material realm
+- the common positioning of archAvathAram for both spiritual and material realm
+- his nature of helping when needed, which is done by him to bond with his devotees
+- the ultimate manifestation of such bonding of emperumAn with AzhwAr himself
+- such bonding being casually done with everyone by emperumAn
+- bonding of emperumAn with devotees desiring to fulfil their desires completely
+- there being no limit to the number of avathArams which are taken by him to mix with his devotees
+- such avathArams of emperumAn appearing with divine/distinct symbols for the enjoyment of his devotees
+- such emperumAn being understood only through vEdham.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr explained emperumAn as nirathisaya bhOgyan (infinitely enjoyable). Here, he explains emperumAn‘s Arjavam (honesty/sincerity). What is saulabhyam, sauseelyam, Arjavam? saulabhyam – Accepting humble forms amidst the residents of material realm, while having a great assembly in srIvaikuNtam; sauseelyam – while descending (minimizing his stature), not thinking in his divine heart “I have minimized my stature for these insignificant souls”. Now, Arjavam means – while bonding with different types of chEthanas (jIvAthmAs), going by their ways and presenting himself in a manner that is acceptable to them \[In previous padhigams (decads), saulabhyam and sauseelyam were explained and now we are seeing Arjavam\].  ALavandhAr too said in sthOthra rathnam 18 “*vasI vadhAnyO guNavAn rujus…*” \[being subservient to devotees, being benevolent towards the ones who desire for different aspects, one who has sauseelyam, one who has Arjavam\] – “*guNavAn*” (one who has the auspicious quality of sauseelyam) first followed by “*ruju:*” (one who has Arjavam (sincerity)).
+
+Some explain that this decad explains sarvEsvaran’s aiSwaryam (wealth/control); Others say that this decad explains the nature of ISwara (supreme lord). Some others say that since AzhwAr said “*pAdi iLaippilam*” in 10th pAsuram of previous padhigam, here he is enjoying emperumAn. bhattar mercifully explained this as speaking about Arjava guNam (quality of honesty/sincerity). chEthanas (jIvAthmAs) are of three types – badhdhas (bound souls), mukthas (liberated souls), nithyas (ever-free souls). While mixing with them, instead of his forcing his views on them, he subdues himself to their expectation and mixes with them – thus his Arjavam (sincerity) is explained by AzhwAr.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

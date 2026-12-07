@@ -2,6 +2,177 @@
 title = "+२२ पॆरियतिरुमडल् तिरुमङ्गै २७१३-२७९०"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+thirunaRaiyUr nambi with nAchchiyAr
+
+parakAla nAyaki (thirumangai AzhwAr in feminine mood)
+
+There are two thiru*madal* prabandhams (sacred hymns relating to the love that the nAyaki (lady) has towards the nAyaka (the man loved by the lady)) composed mercifully by thirumangai AzhwAr – *siRiya thirumadal* which deals with matters relating to krishNa and *periya thirumadal*, which deals with matters relating to thirunaRaiyUr nambi (emperumAn who resides as archA mUrthy (deity form) in thirunaRaiyur (a dhivyadhEsam or divine abode, near kumbakONam). The term *madalUrdhal* refers to the courage exhibited by the nAyaki (or nayAka), who, after finding that the nAyaka (or nAyaki) is not responding to her (or his) love, abuses him (her) for the all the world to see, so that the people of the world would help her (him) in uniting with him (her). thirumangai AzhwAr, who attains the emotional build-up of a woman, manifests such courage in these two *madals*. This is one of the ways in which a lady displays her emotions when her love becomes irrepressible and she forgets her basic nature. Our pUrvAchAryas (preceptors) would say that this (composing *madal*) along with fasting and *mangaLASAsanam* (praising emperumAn) should be considered as great behaviour since it is born out of ignorance caused by excessive devotion towards emperumAn which is complimented by knowledge about him. *thirukkuRaL* (a composition in thamizh) says “*kadalanna kAmaththarAyinum mAdhar madalUrAr maRRaiyAr mEl*” (women will not engage with *madal* even if they have love which is as deep as the ocean, towards their beloved) and “*kadalanna kAmam uzhandhum madalERAp peNNiR perundhakkadhil*” (there is nothing greater than a lady who does not engage in *madal* on her beloved even if her love is as deep as the ocean). But thirumangai AzhwAr, not subscribing to this view, says in this periya *thirumadal* that he subscribes to the view of the culture of the northerners (north of vindhya mountain)  in which it is accepted that irrespective of a person being man or woman, if the love becomes irrepressible, one can engage in *madal*. It should be appreciated that when desire for a person breaks out of the banks, like the river kAvEri in spate, it will shatter all the boundaries of stated rules and regulations.
+
+In *siRiya thirumadal*, this AzhwAr had attempted to engage with *madal* on emperumAn krishNa. Since krishNa lived in a different age and he himself was lacking in a sense of honour \[he didn’t mind being tied to a mortar by his mother for stealing butter, he put up with all the abuses which the herds-women hurled at him when he indulged in such mischief etc\], it did not fructify. Hence, he attempts to compose a *madal* on the archAvathArap perumAL (emperumAn in deity form) at thirunaRaiyUr, who was very much present during his time, as a symbol of simplicity. Just as nammAzhwAr said in thiruvAimozhi 5-3-9 “*madal Urdhum*” (I will engage with *madal*), this AzhwAr too frightens emperumAn that he is going to engage with *madal* in order to make emperumAn to come to him. But in essence, he only frightened emperumAn but did not engage with *madal* and hence it could be said that there was no harm to the AzhwAr’s basic nature of total dependence on emperumAn.
+
+periyavAchchAn piLLai
+
+The vyAkyAnam for this pAsuram has been composed by periyavAchchAn piLLai as well as by azhagiya maNavALap perumAL nAyanAr. We will follow the vyAkyAnam of periyavAchchAn piLLai and add significant features mercifully given by azhagiya maNavALap perumAL nAyanAr wherever required.
+
+Note: This Introduction is based on puththUr u vE krishNaswAmy iyengAr’s introduction to periya thirumadal vyAkyAnam.
+
+- thaniyan
+- avathArikai
+  - Part 1
+  - Part 2
+- Section 1
+- Section 2
+- Section 3
+- Sections 4 and 5
+- Section 6
+- Section 7
+- Section 7a
+- Section 8
+- Section 9
+- Section 10
+- Section 11
+- Section 12
+- Section 12a
+- Section 13
+- Section 14
+- Section 15
+- Section 16
+- Section 17
+- Section 18
+- Section 19
+- Section 20
+- Section 21
+- Section 22
+- Section 23
+- Section 24
+- Section 25
+- Section 26
+- Section 27
+- Section 28
+- Section 29
+- Section 30
+- Section 31
+- Section 32
+- Section 33
+- Section 34
+- Section 35
+- Section 36
+- Section 37
+- Section 38
+- Section 39
+- Section 40
+- Section 41
+- Section 42
+- Section 43
+- Section 44
+- Section 45
+- Section 46
+- Section 47
+- Section 48
+- Section 49
+- Section 50
+- Section 51
+- Section 52
+- A Recap
+- Section 53
+- Section 54
+- Section 55
+- Section 56
+- Section 57
+- Section 58
+- Section 59
+- Section 60
+- Section 61
+- Section 62
+- Section 63
+- Section 64
+- Section 65
+- Section 66
+- Section 67
+- Section 68
+- Section 69
+- Section 70
+- Section 71
+- Section 72
+- Section 73
+- Section 74
+- Section 75
+- Section 76
+- Section 77
+- Section 78
+- Section 79
+- Section 80
+- Section 81
+- Section 82
+- Section 83
+- Section 84
+- Section 85
+- Section 86
+- Section 87
+- Section 88
+- Section 89
+- Section 90
+- Section 91
+- Section 92
+- Section 93
+- Section 94
+- Section 95
+- Section 96
+- Section 97
+- Section 98
+- Section 99
+- Section 100
+
+---
+
+Full Series*  *
+
+periya thirumadal, like siRiya thirumadal, is a prabandham in which AzhwAr gets bewildered, due to excessive affection, which does not allow him to realise his *svarUpam* (basic nature) and *parasvarUpam* (emperumAn’s nature). This attempt to attain emperumAn through the path of *madal* by  destroying one’s own nature is much similar to a person who, being unable to find paddy grains, sets fire to a heap of harvested paddy and munches the fried grains. The opinion of the *nAyaki* (leading lady) is that if her relatives desert her after seeing her over-zealous nature \[of attaining her beloved\] and the *nAyaka*’s (the male lead’s) relatives desert him after hearing from her all the blemishes in his character, the two of them could then go in their own way.
+
+This prabandham is the result of AzhwAr’s bewilderment arising out of distress caused by his engagement with emperumAn’s auspicious qualities starting from his first pAsuram “*vAdinEn vAdi*” in periya thirumozhi and ending with his siRIya thirumadal prabandham and his efforts at somehow attaining emperumAn, even if he has to tread forbidden path. siRiya thirumadal too had stoked his distress due to his engaging with emperumAn’s auspicious qualities and his inability to see emperumAn. Just as those who have lost a minor battle go back and start building up a huge army in order to engage in a major battle, AzhwAr too engages with this prabandham \[after not seeing emperumAn at the completion of *siRiya thirumadal* prabandham\]. AzhwAr talks about his desire to see emperumAn even if he has to engage with *madal* since he is unable to sustain himself after separating from emperumAn, having been united with him earlier. But doesn’t *madal* create blemish in both the *nAyaka* and *nAyaki*? This prabandham says that when one does not get the results by taking care of the qualities, one can even take blame so long as one gets the desired results. Several references have been cited in avathArikai to show that great personalities such as sIthAppirAtti, bharathAzhwAn (bharatha), iLayaperumAL  (lakshmaNa) and nammAzhwAr have striven to protect the auspicious nature of emperumAn such as:
+
+SrI rAmAyaNam bAlakANdam 1-26 “*rAmasya dhayithA bhAryA nithyam prANasamA hithA* ” (I am SrI rAma’s dear wife; I always strive for his benefit like his life-line)
+
+SrI rAmAyaNam sundhara kANdam 38-47 “*mamaiva dhushkrutham kinchin mahadhasthi na samSaya:* I *samarthAvapi thau yanmAm nAvEkshasE paranthapau* II” (There is no doubt there is a grave mistake that I have committed since SrI rAma and lakshmaNa, who destroy their enemies and who are capable of achieving anything, are not bothered about me)
+
+SrI rAmAyaNam sundhara kANdam 32-9 “*svasthyasthu rAmAya salakshmaNAya thathA pithurmE janakasya rAgya:* “ (let auspicious things happen to SrI rAma who is with his younger brother lakshmaNa and to my father, SrI janaka maharAja)
+
+SrI rAmAyaNa SlOkam “*na mantharAya na cha mAthu rasyA dhOshO na ragyO na cha rAghavasya*” (The reason for SrI rAma going to forest is not the fault of mantharA or my mother kaikEyi or the king dhaSaratha or SrI rAma; it is only due to my sin)
+
+SrI rAmAyaNam uththara kANdam 6-4 “*yadhi prIthir mahArAja yadhyanigrAhyathA mayi* I *aihi mAm nirviSangasthvam prathigyAmanupAlaya* II ” (Oh my Lord! If you have affection for me, if I am apt to be shown mercy, please give me up without an iota of doubt; protect your vow)
+
+In periya thirumozhi 11-1-9 “*mikka sIrththoNdaritta pUndhuLavin vAsamE vaNdu koNdu . . .* ” this AzhwAr too has reflected the same opinion.
+
+When such is the case, is it apt for the greatness of this AzhwAr who has mercifully said in periya thirumozhi 1-1-1 “*uNarvenum perum padham thirindhu nAdinEn*” (I ventured into analysing the benefits and faults by stepping into the great location called as knowledge) to engage in this activity \[of engaging in *madal*\]?
+
+The fault is not due to any lack of knowledge. It is the fault of the beauty of the supreme being. It is not only the beauty; there is a part in this for his auspicious qualities too. When qualities as mentioned in SrI rAmAyaNam ayOdhyA kANdam 2-26 “*bahavO nrupa kalyANa guNA: puthrasya santhithE*  . .” (Oh King! Your son has many auspicious qualities) and in SrI rAmAyaNam kishkindhA kANdam 15-21 “*dhAthunAmiva SailEndhrO guNAnAmAkarO mahAn . .* ” (just as the mountain is the repository of many minerals, SrI rAma is a great repository of (auspicious) qualities) can bind common people, it is only apt that such qualities will engage AzhwAr who has great affection for emperumAn and will propel him into unknown paths (such as *madal*) in order to attain emperumAn.
+
+It is said in SrI rAmAyaNam kishkindhA kANdam 16-5 “*thulya Seela vayO vruththAm*” (it is only SrI rAma who is most apt for sIthA who has matching qualities, age and conduct as well as clan and beauty. In the same way, sIthA, who has blackish eyes is most apt for SrI rAma). Thus, the *nAyaki* and *nAyaka* are most apt for each other in all aspects; they unite together due to their *puNya* (virtuous deeds) and then separate for the same reason. When they wait expectantly to see each other, for a long time, and do not get to see each other through known and unknown means, when they resort to the means of *madal* due to excessive love, it is only apt. It has been mentioned that the two could unite and separate due to their puNya. One could understand their uniting due to their *puNya* but how could they separate due to *puNya*? Just as it is mentioned in SrI rAmAyaNam kishkindhA kANdam 29-6 “*vAthAthapa klAnthamiva praNashtam varshaNE bIjam prathisanjaharsha*” (sIthAppirAtti looked more beautiful than before just as a seed which has been withering in sunshine and wind, sprouts in rain), since separation leads the hearts to grow fonder, separation could be termed to occur due to *puNya*. What are the known and unknown means employed by the *nAyaki* and *nAyaka* to see each other? The known means are sending messengers who are visible to the eyes while the unknown means are similar to the method followed by ANdAL in nAchchiyAr thirumozhi 1-1 “*thaiyoru thingaL*” (throughout the month of *thai* (middle of December to middle of January month) when she approached *kAmadhEva* (deity for love, Cupid), and which are accepted by SAsthras (sacred texts).
+
+While it is acceptable to pray for emperumAn even through unknown paths, similar to what has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 1-52 “*sthriyO vruththAs tharuNyaScha sAyam prAthas samAhitha*: I *sarvAn dhEvAn namasyanthi rAmasyArththE yaSasvina*: II” (the womenfolk, old people, nubile girls \[of ayOdhyA\] pray to all deities both in the morning and evening  for the famed SrI rAma (after he had defeated the demons thAtaka, subAhu and mArIcha)), is it proper to talk ill of him through the method of *madal*? The commentator for this prabandham, SrI periyavAchchAn piLLai says that it is proper. First he explains what *madal* is: foregoing food, bath etc, a person draws the picture of his (or her) beloved, roams around with this picture, and when the love-smitten person becomes delirious, falls over the picture, remains in the fallen state till termites start crawling all over him (or her) and over a period of time, gives  up life. Since these activities stem from love and are manifested to nurture that love, these are apt for the qualities of those in love. While even foolish people will not indulge in activities which are not beneficial, what is the benefit of these activities? The benefit is when he \[emperumAn\] comes hurriedly, with his dress and upkeep in dishevelled condition and shows himself to the *nAyaki*. Even if he does not show himself up, the *nAyaki*, manifesting her love for emperumAn and nurturing that love, will be the benefits of these activities.
+
+There is a saying in SAsthras which goes as “*kAminO varNayan kAmAn lObham labhdhasya varNayan* I *nara*: *kim palamApnOthi kUpEndhamiva pAthayan* II ” (man does not attain any benefit by describing the desires of a lustful person, or describing the penurious behaviour of a miser. It is just like pushing a blind person into a well). This saying speaks very lowly of describing one’s love. The knowledgeable despise this (expressing one’s love) as the act of a lowly person. This act is thus inappropriate since it is negated by SAsthras and knowledgeable people reject it. Why then is it still followed? The reason for this is that a fault happens once a person starts indulging in sensual matters such as *rUpa, rasa, gandha* (form, taste, smell) etc. But this does not become a fault here since the situation is one in which, only devotion towards *bhagavAn* (supreme being), which is in line with vEdhas saying *upAsItha, dhyAyitha* (worship, meditate), is referred to as lust. mahAbhAratham SAnthi parvam 334-47 says “*vyavasAyAdhruthE brahman nAsAdhayathi thathparam*” (Oh brAhmaNa! If one does not have the deep faith (of devotion), (s)he will not attain the supreme being); bhArhaspathya smruthi says “*paramAthmani yO rakthO virakthO’paramAthmani*: I *sarvEshaNAvinirmukthas sa bhaiksham bhOkthumarhathi* II” (let the one who is deeply devoted to the supreme being and has hatred for other matters get rid of his desire for gold and other materials and take up *sanyAsam* (renounce everything and become a hermit)); katOpanishath 2-15 says “*yadhichchanthO brahmacharyam charanthi*” (those who desire the supreme entity and observe celibacy…). Thus, in all these cases, the firm belief of devotion towards emperumAn is termed as lust. ALavandhAr mercifully termed *sanyAsam* which is renouncing relatives and dear ones as *madal*. At the beginning of this *madal* thirumangai AzhwAr despises the three purushArthams of *aRam, poruL* and *vIdu* (rightesouness, material and paramapadham  (SrivaikuNtam) respectively). The reason for deriding the three benefits of *aRam*, *poruL* and *vIdu* is: jApAli maharishi (a sage), in order to somehow get SrI rAma back to ayOdhyA, started speaking about atheism in line with the philosophy of *lOkAyatha*, in the presence of SrI rAma himself. He was praised by vAlmIki bhagavAn as “*jApAlir brAhmaNoththama*” (jApAli, the greatest among brAhmaNas) due to jApAli’s deep love for SrI rAma. In the same way, this (engaging in *madal* by thirumangai AzhwAr in the form of parakAla nAyaki) is also praiseworthy. thirumangai AzhwAr’s aim is not to deride benefits of righteousness, material or SrIvaikuNtam but to praise his preferred benefit of lust.
+
+---
+
+Full Series*  *
+
+In thamizh literature it is said “*kadalanna kAmaththarAgilum mAdhar madalUrAr maRRaiyAr mEl*” (even if their lust is as deep as the sea, women will not engage in *madal*). Thus, while men are permitted to engage in *madal,* women are forbidden from engaging in it. When this is the case, why did parakAla nAyaki engage in *madal*? This should not be taken as something forbidden by vEdhas, just like the order of a king \[king’s order should never be crossed\]. Since lust lends itself to the wishes of individuals, there is nothing wrong if someone engages in *madal* in the matter of that person’s earnest desire. If it is forbidden by vEdhas, even lust should function just like obeying the order of a king. But we do not see it that way.
+
+Who were the ones who had engaged in *madal*? SrI rAma, in SrI rAmAyaNam AraNya kANdam 64-75 says “*sadhEva gandharva manushya pannagam jagath saSailam parivarthayAmyaham*” (I will invert the world which is inhabited by dhEvas, gandharvas (celestial entities), human beings and snakes). He also says in SrI rAmAyaNam AraNya kANdam 60-17 “*aSOka sOkApanudhaSOkOpahatha chEthasam* I *thvan nAmAnam kuru priyAsandharSanEna mAm* II” (Oh the aSOkA tree which removes the sorrow of all! By revealing the whereabouts of my beloved, turn me, who is hurt deeply, into one without sorrow, just like your name, *aSOka*); he says in SrI rAmAyaNam yudhdha kANdam 124-7 “*na mE snAnam bahumatham vasthrANyAbharaNAni cha* I *tham vinA kaikEyiputhram bharatham dharmachAriNam* II” (without the righteous bharatha, the son of kaikEyi, I do not desire bath, dresses or ornaments) and further says in SrI rAmAyaNam ayOdhyA kANdam 33-7 “*yA na SakyA purA dhrashtum bhUthairAkASagairapi* I *thAmadhya sIthAm paSyanthi rAjamArgagathA janA:* II ” (sIthA, who could not be seen by those who live in the skies too, is seen today by all on the regal path). Thus, those who had been smitten by love would engage in *madal*. We have seen similar behaviour in people such as vAsavadhaththai. We have seen only those who are belonging to regal families engaging in *madal*. Is this parakAla nAyaki too a rAjaputhri (daughter of a regal entity)?
+
+SrI vishNu purANam 1-9-11 says “*sa SlAghya: sa guNi dhanyas sa kulInas sa budhdhimAn* I *sa SUra: sa cha vikrAnthO yam thvam dhEvi nirIkshasE* II” (Oh SrIdhEvi! Whoever you glance at mercifully is the greatest; he is the repository of all auspicious qualities; he is fortunate; he is born in a great clan; he is wise; he is valorous; he is brave). mUnRAm thiruvandhAdhi pAsuram 10 says “*thEsum thiRalum thiruvum uruvamum mAsil kudippiRappum maRRavaiyum pEsil valam purindha vAn sangam koNdAn pErOdha nalam purindhu nangadaiyum vandhu* ” (if one were to recite the divine names of the one who has the white conch which has curled towards the right, he or she will get all benefits such as esteem, capability to win over enemies, wealth, beauty, being born in a faultless clan and various others which have not been mentioned, with the benefits coming on their own). periya thirumozhi 1-1-9 says “*kulam tharum selvam thandhidum adiyAr paduthuyar AyinavellAm nilandharam seyyum nILvisumbaruLum aruLodu perunilam aLikkum valam tharum maRRum thandhidum peRRa thAyinum Ayina seyyum nalam tharum sollai nAn kaNdukoNdEn nArAyaNA ennum nAmam*” (By reciting the divine name nArAyaNa, one will get a great lineage, wealth, removal of all sorrows, paramapadham (SrI vaikuNtam), emperumAn’s mercy, kainkaryam to emperumAn, bravery, many other benefits which  have not been stated, more than what a mother will be able to do for her son; I found all these in the divine words namO nArAyaNa).  Just as it has been mentioned in these references, by a mere glance from SrIman nArAyaNa, she (parakAla nAyaki) will get all the greatness of a *rajaputhri* and hence there is no impediment in her engaging with *madal*.
+
+She was like a withered garland, having been separated from bhagavAn. Having deep love for him, while she decided to engage with *madal* and ventured into it, her face was cool and beautiful similar to one who had had a bath and a satisfying feast, unlike the cruel face with anger of one who was fiery. This mood is similar to the one described in periya thirumozhi 2-7-2 “*thuLambadu muRuval thOzhiyarkkaruLAL thuNaimulai sAndhu koNdaNiyAL kuLambadu kuvaLaik kaNNiNai ezhudhAL kOlananmalar kuzhaRkaNiyAL vaLambadu munnIr vaiyam munnaLandha mAlennum mAlinamozhiyAL*” (This girl is having her speech aligned with her bewildered look. She is not smiling at her friends with her teeth which are like the seeds of pomegranate; she is not decorating her bosom with sandalwood paste; she is not applying black pigment to her eyes, which are like the purple lily in the pond; she is not wearing beautiful flowers on her hair; she is saying that emperumAn measured the worlds which are surrounded with oceans, which are the repository of invaluable gems).
+
+bhImasEna told hanumAn that SrI rAma’s divine form with bow in his hand is manifested in hanumAn’s body as mentioned in mahAbhAratham AraNya parvam 149-8 “*nirguNa paramAthmA’sau dhEham dhEvyApyathishtathi* I *thamaham gyAna vigyEyam nAvamanyE na langhayE* II” (that supreme being SrI rAma, with bow which has not been drawn, is present in your body, having permeated it; I will not dishonour him and I will not cross him over). Just as bhImasEna told hanumAn that SrI rAma’s divine form is manifested in his body, parakAla nAyaki’s friend saw the firmness in nAyaki’s body that she will engage in *madal*. Knowing that the nAyaki is going to engage in *madal* just as mentioned in thiruvAimozhi 4-6-1 “*OrppAl ivvoNNudhal uRRa nal nOy idhu thERinOm*” (we are very confident that this girl who has a beautiful forehead is afflicted with a distinguished disease and we can prove it), the friend tried to dissuade her saying “ Considering your lineage, beauty and qualities and considering his greatness just as mentioned in SrI rAmAyaNam bAla kANdam 77-32 “*thayA sa rAjarishi suthO’bhirAmAyA samEyivAnuththamarAjakanyayA* I *athIva rAma: SuSubhE’thikAmayA vibhU: SriyA vishNuivAmarESvara:* II” (that SrI rAma, the son of rAjarishi dhaSaratha, being together with sIthAppirAtti who is beautiful and a regal lady, appeared like vishNu bhagavAn, who is the dhEva of all dhEvas, along with his consort SrIdhEvi), this firmness that you have of engaging in *madal* is not proper. The people of the town will despise you. Your father and mother too will give up on you. Responding to that, the nAyaki proves here that other than engaging in *madal* there is no other distinguished benefit for her birth, just as nammAzhwAr had mentioned in thiruvAimozhi 5-3-2 “*enseyyum Uravar kavvai thOzhi ini nammai*” (what will the slanderous words of the townspeople will do me in this matter?), in thiruvAimozhi 5-3-6 “*annai enseyyilen Ur en sollilen*” (what does it matter as to what my mother does to me or what the people of the town say?) and in thiruvAimozhi 5-3-10 “*yAm madal Urndhum emmAzhiyangaip pirAnudaith thUmalar thaNNandhuzhAy malar koNdu sUduvOm*” (even if I have to engage in *madal*, I will do that so that emperumAn who has beautiful and divine hand holding the divine chakra will grant me the cool garland of thuLasi which has sacred petals and I will adorn it on my head).
+
+Instead of engaging in *madal* immediately, why is parakAla nAyaki responding to the questions of her friend and spending time?  Just as lakshmaNa came running once SrI rAma ordered him, as in SrI rAmAyaNam yudhdha kANdam 21-22 “*chApamAnaya saumithrE*” (bring the bow, oh son of sumithrA!) and just as emperumAn came running as soon as AzhwAr mentioned in thiruvAimozhi 5-3-11 “*iraikkum karum kadal vaNNan*” (emperumAn who has the complexion of the resounding dark ocean), parakAla nAyaki thinks that emperumAn will be upset (if she engages in *madal*) and come running to her. Hence she threatens him like those who stand behind a screen and threaten others. Her friend is also playing her role in the hope that he will come at some point of time and spend time with the nAyaki.
+
+We will next take up the first two lines of periya thirumadal pAsuram.
+</details>
 
 ## ०१ मन्निय पल्
 

@@ -1,7 +1,6 @@
 +++
 title = "०१ नीराय् निलनाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३१ - ०१</summary>
 
 नीराय् निलऩाय् तीयाय्क् कालाय् नॆडुवाऩाय्,  
@@ -14,7 +13,7 @@ title = "०१ नीराय् निलनाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नीरं भूत्वा भूमि-भूत्वा ऽग्नि-भूत्वा वायु-भूत्वा दीर्घाकाशो भूत्वा श्री-पूर्ण-तेजसी उभे भूत्वा शिवो भूत्वा ऽजो जातो ऽसि । तैक्ष्ण्य-पूर्ण-चक्र-धवल-शङ्खौ धृत्वा पापिष्ठस्य मम पुरतः, [[अयाह्य|आयाहि]] कस्मिन् दिने [[भूमि- राकाशश्च|भूमिर् आकाशश् च]] यथा वर्धेताम् ॥ १ ॥
 </details>
@@ -33,7 +32,7 @@ and your white conch as the earth and sky exult in joy:
 भगवन्त, नीनु, नीरागि, नॆलवागि, बॆङ्कियागि, गाळियागि, विस्तारवाद \(उन्नतवाद\) बानागि, श्रेष्ठवाद ऎरडु ज्योतिगळागि, शिवनागि, ब्रह्मनू आगिरुत्ती. हरितवाद चक्रवन्नू बिळिय शङ्खवन्नू धरिसि, भूलोकवू मेलण लोकगळू आनन्दिसुवन्तॆ बारय्य. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आपो भूर् अनलो ऽनिलश् च सु-महाऽऽकाशश् च भूत्वा श्रिया
 [[सम्पूर्ण|सम्पूर्णे]] अपि तेजसी शिव-चतुर्-वक्त्रौ च भूत्वा स्थितम् ।
@@ -95,13 +94,13 @@ And the white conch so that Heaven and Earth do rejoice.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 "जगद्-आकारत्वेन स्थितिं प्रादर्शयाम किल" इत्य् उक्तः, तावन् नालम्, असाधारणं रूपं पश्येयम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 "नीरं भूत्वा भूमि-भूत्वा" इत्य् आदि - "एतद् अजानंस् तद्-उपरितनम् अभिलषते" इति यथा न ज्ञायेत तथा स्व-ज्ञाततां ज्ञापयितुं विज्ञापयति । "नीरं भूत्वा" इति - नारायण इति प्रागेव ज्ञातवान् इत्य् आह । "जलेषु व्याप्य वर्तते" (स॰ ११.१०) इत्य् अवोचत् किल प्राक् । "नीरं [[भत्वा|भूत्वा]]" - "अप एव ससर्जादौ" (मनु॰ १.८) इत्य् उक्त-प्रकारेण प्रथमं जल-सृष्टिं कृत्वा, अनन्तरं पृथिव्यादीन्य् उत्पादितवान् । एतैः कार्य-सृष्टि-समये एकैकस्माद् एकैकस्याधिक्यम् आवश्यकं किल, "समेत्य अन्योऽन्य-संयोगं परस्पर-समाश्रयाः" (वि॰ पु॰ १.२.५४) इति हि सृष्टि-क्रमः; इदं च नैकं द्रव्यम्, अनेकत्वे ऽप्य् एकं द्रव्यं कृत्वैव कार्यं स्वीकर्तव्यं किल; तत्-करण-समये, यथा कुलालो मृदं जलं तुषांश् चैकीकृत्य मर्दयित्वा घटादि-रूपेण परिणमयति तथा; जलम् उत्पाद्य, तस्य द्रवी-भूतत्वात् तेन सह कठिन-पदार्थं मेलयित्वा पुनर् अपि द्रवत्वाधिक्यात् किञ्चिच्-छोषणार्थं तेजः-पदार्थम् उत्पाद्य, तस्य आधिक्येन दाह-पर्यवसानता-दशायां तस्य शमनार्थं वायुम् उत्पाद्य, तस्य सञ्चारार्थम् अवकाश-प्रदम् आकाशम् उत्पाद्य । एतावत्-पर्यन्तं प्रथम-सङ्कल्पेनैवाण्ड-सृष्टिम् अकरोत् ।
 
@@ -118,7 +117,7 @@ And the white conch so that Heaven and Earth do rejoice.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे सूरि ! मैंने आप के लिए अपने जगदाकार को दिखा दिया है, फिर क्यों आतुर हो रहे हो ? भगवान् के इस अभिप्राय को समझकर आल्वार ने कहा - प्रभो ! इतने से पर्याप्त नहीं है, आप के दिव्य रूप के दर्शन की मुझे अभिलाषा है; यह विषय, इस गाथासे वर्णन किया जारहा है ।
 
@@ -186,5 +185,108 @@ And the white conch so that Heaven and Earth do rejoice.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār could certainly cognise the Universal Form of the Lord, in the created world of multifarious things and creatures, even as Prahlāda did. There was obviously no need, in that case, for him to send emissaries to the Lord, here and there, as he has been doing. And now, the Āḻvār clarifies his stand; he pines for the Lord’s extraordinary Form of exquisite charm, wielding the sharp discus and the white conch, the Lord’s ‘Divya maṅgala vigraha’, the Supernal Form. It is for beholding this enthralling Form of the Lord, even if it be but once, that the Āḻvār is pouring out his heart. Did not Arjuna insist, after beholding the Lord’s Viśvarūpa’ (the breath taking Cosmic Form of formidable dimensions) that He be seen as the lovely Kṛṣṇa, as before, with just four arms, as against the thousands shown to him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram,  emperumAn says “I have shown my universal form” and AzhwAr replies “that is not sufficient, I want to see your distinguished form”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “You who are having the entire cosmos as your body, should appear with your distinguished symbols”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr – having importance as said in manu smruthi “*apa Eva sasarjAthau*” (He first created water)  
+Ay – having as body  
+nilan – earth (which is an effect of water)  
+Ay – having as body  
+thI – fire (which is the cause for both water and earth, which is given great importance in chAndhOgya upanishath)  
+Ay – having as body  
+kAl – air (which is the cause for fire)  
+Ay – having as body  
+nedu – very expansive  
+vAn – ether; with all these, the samashti (initial creation)  
+Ay – create, enter inside and be the antharyAmi for them  
+sIrAr – being the primary person for vyashti srushti (variegated creation) (as said in “*sUryA chandhramasau dhAthA yathApUrvamakalpayath*” (Sun, moon etc get created as before by the lord)  
+iraNdu sudargaL – moon and sun (benefactors due to providing heat and coolness)  
+Ay – having as body
+
+(for such srushti (creation) and samhAram (annihilation))  
+sivan – rudhra  
+Ay – having as body  
+ayan – brahmA  
+AnAy – Oh one who is having them as body by being their antharAthmA (indwelling soul)!
+
+(apart from this normal form)  
+kUr – sharpness (in eliminating the enemies)  
+Ar – having  
+Azhi – divine chakra (disc)  
+veN – having pure white complexion (which is enjoyable for the devotees)  
+sangu – SrI pAnchajanyam (the divine conch)  
+Endhi – holding
+
+(saying “how amazing emperumAn’s help for others is!”)  
+maNNum – leelA vibhUthi (material realm) which is highlighted by the earth  
+viNNum – nithya vibhUthi which is highlighted by the term “*parama vyOma*” (supreme sky)  
+magizha – to be delighted  
+kodiyEnpAl – for I who am having cruelty (of forcing you to show your distinguished form)  
+oru nAL – at least on one day  
+vArAy – should arrive
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who is having water which is having importance as said in manu smruthi “*apa Eva sasarjAthau*“, earth, fire, air and the very expansive ether as his body as part of the samashti srushti, creating them, entering inside them and being the antharyAmi for them! Oh one who is the primary person for vyashti srushti, having moon and sun as his body! Oh one who is having rudhra and brahmA as body by being their antharAthmA! You should arrive at least on one day for me who am having cruelty and to the delight of leelA vibhUthi and nithya vibhUthi, holding the divine chakra which is having sharpness and SrI pAnchajanyam which is having pure white complexion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *nIray nilanAy …* – AzhwAr is praying to emperumAn with what he knows already, so that emperumAn does not think that AzhwAr is desiring for him without knowing the truth.
+- *nIrAy* – He says that he already knew that emperumAn is nArAyaNa (one who resides in water). He previously said in thiruvAimozhi 1.1.10 “*nIrthoRum parandhuLan*” (he is pervading every water droplet).
+- *nIrAy* – As said in manu smruthi “*apa Eva sasarjAthau*” (He first created water), he first created water and subsequently created land etc; while using them (five great elements) \[in panchIkaraNam, for further creation of the oval shaped universes\], more of the yet to be created ones are required than the already created ones. Creation is done as said in SrIvishNu purANam 1.2.54 “*samEthya anyOnya samyOgam paraspara samASraya:*” (five great elements with each other; they are related to each other); they are not a single element; while they are being several individual elements they should be combined into a single element and used further; while doing that, just as a potter would mix soil, water and mud, beat them well, and would create pots etc, emperumAn would first create water, and since it is fluid, would mix land which is firm, with it, and as it is still not tight, would create fire to harden it, and since it starts burning, would create air to dry it, and would finally create ether to provide space for air to move around. Up until this point, he created the oval shaped universe, with his prathama sankalpam (first vow); now after creating a huge mansion, it cannot be left in darkness; so he created moon and sun as two lamps. Both sun and moon were created to deal with removing wetness and keeping cool respectively.
+- *sivanAy ayanAnAy* – Created brahmA and rudhra to remain inside the universe and manage creation and annihilation. Why is rudhra highlighted first? That is because annihilation precedes creation always. As “*nIrAy nilanAy*” and “*sIrAr sudargaL iraNdAy*” are read along the same lines, it is clear that both chEthana (sentient beings) and achEthana (insentient objects) are subservient to bhagavAn just like body is to soul as said in bruhadhAraNyaka upanishath “*yasya AthmA SarIram, yasya pruthivI SarIram*” (for the one who has Souls as his body, for the one who has earth etc as his body). As “*sIrAr sudargaL iraNdAy*” and “*sivanAy ayanAnAy*” are read along the same lines, it is explained that both the controlled entities and those who consider themselves as controllers are both subservient to bhagavAn; \[AzhwAr thinks\] Didn’t emperumAn perform jagath srushti (creation) for my purpose? Only if you did some favour me, your action is purposeful! The purpose of srushti is to place the eternally sorrowful AthmA in the abode of unlimited bliss. While that is the case, should you not attain the purpose of your creation? By saying “*nIrAy nilanAyth thIyAyk kAlAy neduvAnAych chIrAr sudargaL iraNdAy sivanAy ayanAnAy*“, it is clear that he recollects ISvara’s wealth similar to someone counting to the digit.
+- *kUrAr Azhi veN sangEndhi* – SrI chakra’s sharpness is as desirable as the whiteness of the SrI pAnchajanyam for AzhwAr.
+- *kUrAr Azhi* – SrI chakra’s sharpness increases as it destroys the enemies. The identification of his beautiful form is the combination of his divine hand and divine chakra.
+- *kodiyEn* – I am forced to such situation! What I am doing is contrary to my true nature! I have not got the nature of SrI bharathAzhwAn who stayed back in ayOdhyA when SrI rAma told him to do so; I have got the nature of iLaiya perumAL (lakshmaNa) who forced SrI rAma saying “*kurushva*” (you should accept me as your servitor and order), when SrI rAma told him to stay put in ayOdhyA!
+- *vArAy* – Even if desired only those who are able, can walk along;
+
+When you say “vArAy”, should he keep coming!
+
+- *oru nAL* – (to sustain me.) As a very thirsty person would say “just quench my thirst once”.
+- *maNNum viNNum magizhavE* – Even if you don’t come for me, you come to ensure that your wealth does not get finished. If you remain thinking “why should I do anything if this material realm gets finished, like the decorations during navarAthri uthsavam get recreated every year?”, your spiritual realm will also be finished; when this realm gets finished, that too will be considered as finished; even while the spiritual realm was there, during the annihilation phase of this material realm, it was said as in “*sa EkAkI na ramEtha*” (that supreme lord was unhappy feeling loneliness). When it says that the spiritual realm will not be finished during praLayam (in material realm), it does not mean that the spiritual realm will not be finished for my sorrow.
+- magizhavE – to avert the destruction and survive.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुवुडय् मन्नरैक्काणिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६३ - ०८</summary>
 
 तिरुवुडै मऩ्ऩरैक् काणिल्  
@@ -18,7 +17,7 @@ title = "०८ तिरुवुडय् मन्नरैक्काणि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्रीमतो राज्ञः पश्यति चेच् छ्रियः पतिम् अपश्यम् इति वदति, आकारवद्-वर्णान् पश्यति चेत् त्रिविक्रम इति नृत्यति। पेशीवद्-देवालयाः सर्वे समुद्र-वर्णस्यालय एव इति वदति, भये मोहे च न विरमति कृष्ण-चरणाव् आद्रियते ॥ [[४|८]] ॥
 </details>
@@ -41,7 +40,7 @@ she wants the ankleted feet of Kaṇṇan:”
 सकलसम्पत्तुगळन्नुळ्ळ राजरन्नु कण्डाग, ’लोकगळन्नळॆदवनु’ ऎन्दु उत्साहगॊळ्ळुत्ताळॆ. विग्रहगळुळ्ळ देवमन्दिरगळॆल्ला ’कडल् वण्णन देवालयवे’ ऎन्नुत्ताळॆ. भयदल्लियू अपजयदल्लियू \(व्यामोहदल्लियू\) उत्तमनाद आकर्षकन \(श्रीकृष्णन\) पादगळन्ने आशिसुत्ताळॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्टेष्व् ऐश्वर्य-भास्वन्-नृपतिषु वदति श्रीशम् अद्राक्षम् अत्रे-
 त्य् आनील-श्लाघ्य-वर्णे नटति नयन-गे लोक-विक्रान्त-बुद्ध्या ।
@@ -136,13 +135,13 @@ Kaṇṇaṉ’s feet, be she amorous or in a state of fear.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अत्यन्त-दुर्दशायां वर्तमानायाम् अपीयं तद्-एक-परा तिष्ठतीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 श्रीमतो राज्ञः पश्यति चेत् — अन्यूनैश्वर्यवतो राज्ञः पश्यति चेत्, श्रियः पतिं किंचित्-प्रकारेण अपश्यम् इति वदति। नाथमुनिः, राजानं सामन्त-मस्तके पादं निधाय [[स्कन्धमा रोहन्तमवलोक्य|गज-स्कन्धम् आरोहन्तम् अवलोक्य]], "सर्वेश्वरो ब्रह्मादीनां मस्तके पादं निधाय गरुत्मन्तम् आरोहत्य् अयम्" इति मुमोहेति प्रसिद्धं खलु। राजनि सपरिकरे गांगकोण्डशोलपुरं गच्छति, परमाचार्ये[^4_8_1] मन्ननम्[^4_8_2] सेवमाने तनया ऽऽगत्य, "अस्मद्गृहे एको मर्कटो, द्वौ भिल्लावेकाबाला चागत्य प्राविशन्न्" इत्य् अवोचत्, तच् छ्रुत्वा "स्वामी बालस्वामी स्वामिनी, ऐन्द्रव्याकरणपण्डितश् च" इति निश्चित्यानुजगाम, "अग्रे गच्छन्ती" इति श्रुत्वा पूर्वद्वारं गत्वा, "एवं गच्छतो ऽपश्यत किम्" इति द्वारि स्थितान् अपृच्छत्, ते "नापश्याम्" इत्य् अवदन्, तेनैव हेतुना दिव्यलोकं जगाम किल। आकारवद्-वर्णान् पश्यति चेत् — नीलम्, नीलोत्पलम्, अतस्य्-आकारवत्तया लिखित-चित्रम्, एतानि पश्यति चेत्, वर्ण-मात्रं मांस-चक्षु-विषयत्व-रूप-सौलभ्यं चादाय, गुणागुण-निरूपणम् अकृत्वा सर्वेषां मस्तके चरणौ स्थापितवान् इति, गो-समीपे बद्धो वत्सो यथोत्प्लुत्य नृत्येत् तथा ससंभ्रम-व्यापारं करोति। पेशीवद् इत्यादि — [[निक्षिप्तशिलानि[^4_8_3]|निक्षिप्त-शिलानि[^4_8_3]]] स्थानानि पश्यति चेत्, तानि सर्वाणि श्रीरङ्गनाथस्य शयन-स्थानानि मन्दिराणीति वदति। एतद्-अन्तः सर्वेश्वरस्य सत्त्वात्, पेशीति वदति। "दिङ्मुखस्य पेश्यां[^4_8_4] वैलक्षण्येन स्थित्वा सृष्टि-कर्माणि च" (स॰ ५.१०.८) इत्य् उक्त-प्रकारेण। पेशीति — गर्भाधार-स्थानस्य नाम। प्रतिमावद्-देवालया इति यावत्। भय इत्यादि — यदा ज्ञानवती बन्धून् दृष्ट्वा बिभेति, तदा ज्ञान-नाशेन मोहं प्राप्नोति। तदाप्य्-अविशेषेण, विच्छेदमन्तरा कृष्ण-चरणाव् आद्रियते। इदं सर्वदा एकरूपं भवति। पर्यायेण मोहो [[ज्ञानवंशद्यं|ज्ञानवैशद्यं]] च भवतः, स्थायी इदम् एव। अनेन — भगवत्-प्रावण्यम् अस्य सत्ता-प्रयुक्तम् इत्य् उक्तम् ॥ ८ ॥
 
@@ -156,7 +155,7 @@ Kaṇṇaṉ’s feet, be she amorous or in a state of fear.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अत्यन्त दुर्दशा की स्थिति में भी यह पुत्री, भगवत्परायण ही रहती है; यह बिषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -230,5 +229,89 @@ Kaṇṇaṉ’s feet, be she amorous or in a state of fear.
 It is said that Saint Nāthamuni once saw a King mounting an elephant, by planting one foot on the head of a subordinate prince standing nearby, and exclaimed: “Well, this is how my universal Lord mounts His vehicle, Garuḍa, stepping on the heads of Brahmā, the demi urge and others”.
 
 During those periods when she is steeped in God-love, the Nāyakī is said to be in an amorous state while, at other times, she is seized with fright, at the sight of the earthly relations around.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – parAnkuSa nAyaki‘s mother says “Even if my daughter is in a distressed state, she will exist only for emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, the mother says “Meditating upon his aiSvarya (wealth/control), beauty and venerable nature, my daughter remembers only him at all states, even while looking at objects which resemble him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiru – complete wealth  
+udai – having  
+mannarai – kings  
+kANil – while seeing  
+thirumAlai – Sriya:pathi (SrIman nArAyaNa, who has the most complete wealth)  
+kaNdEnE – have seen  
+ennum – says;
+
+(ocean, kAyAm flower, karuviLai flower etc \[dark-coloured items\])  
+uru – distinct forms  
+udai – having  
+vaNNangaL – entities  
+kANil – while seeing  
+ulagaLandhAn – one who is having divine fresh physical beauty while divinely measuring the worlds with his divine feet  
+enRu – saying so  
+thuLLum – joyfully dance;  
+karu – garbagruham (inner sanctum)  
+udai – having  
+thEvu ilgaL ellAm – all temples
+
+(to be worshipped by his devotees)  
+kadal vaNNan – sarvESvara who has attractive form like that of an ocean  
+kOyilE – temples only  
+ennum – says;  
+veruvilum – while being fearful (due to the presence of bodily relatives)  
+vIzhvilum – while being unconscious due to the grief  
+OvAL – without any break  
+kaNNan – krishNa  
+kazhalgaL – divine feet  
+virumbum – desires.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While seeing kings who have complete wealth, she says she has seen Sriya:pathi; while seeing \[dark-coloured\] entities, she dances saying “one who is having divine fresh physical beauty while divinely measuring the worlds with his divine feet”; she says that all temples that are having garbagruham are the temples of sarvESvara who has attractive form like that of an ocean, only; without any break while being fearful or unconscious due to grief, she desires only krishNa’s divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruvudai mannaraik kANil* – When she sees kings with faultless wealth, she would say “I have seen a form of Sriya:pathi (consort of SrImahAlakshmi)”. It is well known that nAthamunigaL saw a king placing his feet on his assistant’s head and climbing up the elephant, and said “This resembles sarvESvaran placing his divine feet on the heads of brahmA et al and climbing up on periya thiruvadi \[garuda\]” and fainted. Subsequently, in gangaikoNda chOzhapuram, when the king arrives with his entourage, periya mudhaliyAr (nAthamunigaL) was worshipping mannanAr (emperumAn) at the \[kAttu mannAr kOyil\] temple. His daughter comes and tells him that two archers, a lady and a monkey came to our home. Hearing this nAthamunigaL thinks that “perumAL (SrI rAma), iLaiya perumAL (lakshmaNa), pirAtti (sIthA) and aindhravyAkaraNa paNditha (hanumAn) must have come”, and starts running towards them. He tried to locate them by going in the direction they went and at the eastern entrance \[of the town\], he asks those who were there about the whereabouts of the four persons. When those on-lookers mention that they have not seen any one like that, out of great sorrow, he leaves his body at once and ascends to paramapadham \[SrIvaikuNtam\].
+- *uru udai vaNNangaL kANil* – When seeing well drawn paintings of dark-coloured flowers such as neelam, kuvaLai, kAyAm etc, considering similarity in the complexion and the aspect of being perceived by worldly eyes, she thinks about them as emperumAn who placed his divine feet on the head of everyone without checking their qualities, and jumps around with joy, like a calf who is near its mother-cow.
+- *karu udai* … – Wherever she sees the presence of a stone \[statue/deity\], she considers those places as SrIrangam, where periya perumAL is reclining. Since the in-dwelling super-soul for all these deities (statues and other dhEvathAs too) is sarvESvaran, AzhwAr identifies them as “*karu*” (womb) (karu indicates garbha (womb) as well as garbhAdhAra (the progenitor) who is bhagavAn himself). thiruvAimozhi 5.10.8 “*thisaimugan karuvuL vIRRirundhu padaiththitta karumangaLum*” (the acts done by emperumAn by being the in-dwelling soul of brahmA). thEvil – dhEvAlyam – temple.
+- *veruvilum* … –  She constantly desires for krishNa’s divine feet whether she is fearful seeing her relatives or she is ignorant while being unconscious. Her state of mind remains the same always. The change is in whether she is being conscious or unconscious. With this, it is established that, for AzhwAr, bhagavath prAvaNyam (attachment to bhagavAn) is that which sustains him.
+</details>
 </details>
 </details>

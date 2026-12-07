@@ -1,7 +1,6 @@
 +++
 title = "०६ पॊरुळ् मऱ्ऱॆनक्कुमोर्पॊरुळ्तन्निल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३४ - ०६</summary>
 
 पॊरुळ् मऱ्ऱॆनक्कुमोर्पॊरुळ्तन्निल् शीर्क्क  
@@ -14,7 +13,7 @@ title = "०६ पॊरुळ् मऱ्ऱॆनक्कुमोर्प
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अर्थम् अन्यं [[ममकमर्थे|ममैकम् अर्थं]] श्लाघ्यम् दद्याच् चेत् पश्चात् कस्य स स्वात्मानं दद्यात् ।  
 नील-माणिक्य-पर्वते तामरसवत्, श्री-वक्षः-पाद-[[नयनशय-|नयन-कर-]]रक्ताधर-नाभिमान् ॥ ६ ॥
@@ -36,7 +35,7 @@ that are all as lovely as blooming lotuses
 अवनन्नु बेरॆ पुरुषार्थवॆन्दू ननगॆ तोरुत्तिल्ल ऎन्नुत्तारॆ आऴ्वाररु. आदरॆ स्वामियु तनगॆ अनुग्रहिसि, तन्न मनदल्लि बन्दु निन्तिरुमदक्कॆ कारण एनॆन्दु इन्नू चिन्तिसुत्तले इद्दारॆ. लॆख्कविल्लदष्टु ऐश्वर्यवन्नु ननगॆकॊट्टरॆ, अदेसाकॆन्दु नानु बेरॊन्दु पुरुषार्थवन्नु हुडुक लारॆनॆन्दू अवनु भाविसिल्ल. हागू नन्नन्नु वशपडिसिक्कॊळ्ळुमदक्कागिये अवनु तन्न ऎणॆयिल्लद सौन्दर्यवन्नू ननगॆ तोरिसबेकॆन्देनू इल्ल. आदरॆ अवनिगॆ नन्न विषयदल्लि अपारवाद प्रीति इद्दुदरिन्दले आ सौन्दर्यवन्नु अनुभविसलु आसॆ पडदवरारु?”
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अर्थं कञ्चिन् मम तद्-इतरं चेत् पुमर्थेषु पूर्णं
 दद्याद् दाता जगति मद्-ऋते स स्वयं कस्य वा स्वम् ।
@@ -90,13 +89,13 @@ Is there at all any other to whom He will give of Himself?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 - मम स्वात्मानं विना किंचिद् एकं दद्याच् चेत्, बहिर् एकः स्वात्म-स्वीकर्ता नास्तीति मम [[दत्तवान्किन् ?|दत्तवान् किम् ?]] [[मय्यभिनिविशेनादादित्याह|मय्य् अभिनिवेशेनादाद् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[अर्थ मित्यादि|अर्थम् इत्य् आदि]] - अर्थे - अन्यं ममैकम् अर्थम् - श्लाघ्यं दद्याच् चेत् — पुरुषार्थ-वर्गे ऽन्यं गुरु-पुरुषार्थम् एकम् दद्याच् चेत् - दत्त्वा विसृजति चेत् । पश्चात् कस्य स स्वात्मानं दद्यात् । [[पश्चा- देतमर्थ|पश्चाद् एतम् अर्थं]] शीघ्रं स्वीकर्तारः सन्ति किम् ? [[कि स्वीकर्तारो|किं स्वीकर्तारो]] न [[संति|सन्ति]] ? इति चेत्, नीलमाणिक्येत्य् आदि - एतन् निम्ब-सार-रसस्य बहिः स्वीकर्तारस् सन्ति किम् ? नील-माणिक्य-पर्वते - आश्रयस्य दृष्टान्तः ।
 श्रीवक्षः - पुरुषकार- तामरसवत् - अवयव-शोभायाः दृष्टान्तः ।
@@ -106,7 +105,7 @@ Is there at all any other to whom He will give of Himself?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर, मुझे अपनी आत्मा को छोड़कर अन्य किसी एक वस्तु को दे दें तो बाहर कोई भी मुझे ( आत्मा को ) स्वीकार करने वाला नहीं है - इस विचार से सुलभ नहीं बने हैं, अपितु मुझ पर अतिशय अभिनिवेश होने के कारण अपने को मुझे प्रदान किये हैं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -171,5 +170,88 @@ Is there at all any other to whom He will give of Himself?
 \(ii\) The enchanting description of the Lord’s exquisite charm, as set out, in detail, in the original text of this song, does not stem so much from the Lord’s natural charm as from the extra lustre and grandeur imparted to His whole Form, limb by limb, by His union with the Āḻvār.
 
 \(iii\) Reference to the lotus flowers blooming on the crest of an emerald mount is a grand piece of poetic imagery, flight of poetic fancy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “emperumAn gave himself to me due to his great desire towards me and not because there would be no one to enjoy him, who has greatly distinguished beauty, if he gave me some other benefit”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(with which he has given himself to me)  
+karu mANikkak kunRaththu – on top of a dark carbuncle hill  
+thAmarai pOl – reddish/fresh like a blossomed bush of lotus flowers  
+thirumArvu – divine chest  
+kAl – divine feet  
+kaN – divine eyes  
+kai – divine hands  
+sem – reddish  
+vAy – divine lips  
+undhiyAn – one who has divine navel  
+maRRu – other  
+poruL thannil – among the goals/benefits  
+enakkum – for me  
+Or – a  
+poruL – benefit  
+sIrkka – in the best way  
+tharum El – if he gives  
+pinnai – then  
+avan – he  
+thannai – himself (who is the ultimate goal)  
+Arkku – to whom  
+kodukkum – will he give?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn resembles a dark carbuncle hill with a reddish/freshly blossomed lotus flower bush, with his divine chest, divine feet, divine eyes, divine hands, reddish divine lips and divine navel; If such emperumAn bestows a benefit among the other goals/benefits in the best way to me, then, to whom will he give himself? Implies that emperumAn did not bestow other benefits \[and bestowed himself\] to AzhwAr due to not having an apt entity who can receive him, but due to his mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poruL …* – If he bestows another superior benefit among the purushArthams (goals/benefits).
+- *pinnai yArkku avan thannaik kodukkum* – Is there any one who can quickly accept him?
+
+When asked “Why? Is there no one who can accept him?” AzhwAr says,
+
+- *karu mANikkam …* – Would any one accept such neem juice \[AzhwAr is sarcastically highlighting emperumAn as neem juice which is bitter\]?
+- *karu mANikkak kunRaththu* – \[dark carbuncle hill\] The example for emperumAn, who is the refuge.
+- *thAmarai pOl* – \[lotus flower\] The example for his individual limb-wise beauty.
+- *thiru mArvu* – The divine chest where pirAtti, who is the purushakAram \[one who presents the situation of AthmAs to emperumAn and recommends on their behalf\], resides.
+- *kAl* – The divine feet one will fall at, after being won over by the divine togetherness of emperumAn and pirAtti.
+- *kaN …* – The eyes which shower their cool glance at those who fall at the feet, the eyes which will lift them up and embrace them, the lips which will speak sweet words and the divine navel which is enjoyable for them. Didn’t thiruppANAzhwAr say in amalanAdhipirAn 3 “*undhi mEladhanRO*” (my mind is fully dependent on your navel).
+</details>
 </details>
 </details>

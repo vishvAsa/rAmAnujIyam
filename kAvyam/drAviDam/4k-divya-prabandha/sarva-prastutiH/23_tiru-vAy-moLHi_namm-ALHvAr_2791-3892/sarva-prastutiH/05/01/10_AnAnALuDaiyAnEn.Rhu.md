@@ -1,7 +1,6 @@
 +++
 title = "१० आनानाळुडैयानॆन्ऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४२ - १०</summary>
 
 आऩाऩ् आळुडैयाऩॆऩ्ऱह्देगॊण् डुगन्दुवन्दु,  
@@ -14,7 +13,7 @@ title = "१० आनानाळुडैयानॆन्ऱु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 जातो दासवान् इति तद् एव स्वीकृत्य प्रीत आगत्य, स्वयम् एव सरस-कृपां कृत्वा मम सर्वम् अपि स्वयम् अभूत् । मत्स्यो भूत्वा कच्छपो भूत्वा नरसिंहो भूत्वा वामनो भूत्वा वन-चारी वराहो भूत्वा कल्की भविष्यतीतः परं मेघ-वर्णः ! ॥ १० ॥
 </details>
@@ -32,12 +31,19 @@ he was happy and gave me his sweet grace and became one with me, his slave:
 नन्नन्नुळ्ळवनागिद्दानॆ ऎन्दु अदन्ने स्वीकरिसि, आशॆ उत्साहगळिन्द बन्दु तानागिये इनिदाद कृपॆमाडि, नन्न पूर्तियागि ताने आगिद्दानॆ. मीनागि, आमॆयागि, नरसिंहनागि, वामननागि, काडिनल्लि तुम्बिकॊण्डिरुव महावराहनू आगि, इन्नुमेलॆ कल्कियू आगुत्तानॆ, कार्मुगिल बण्णदवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मया भवति दासवान् इति वचो ऽवलम्ब्यादराद्
 उपेत्य सु-कृपां दधत् सकल-बन्धुर् आस स्वयम् ।
 स-मीन-कमठो भवन् नर-हरिः पुरा वामनः
 वनेचर-किटिः पयोधर-[[निमश्व|निभश् च]] कल्की स्थितः ॥
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कृष्ण, नीलपयोदवर्णमपि तं नाथं सरोजामृक तुं श्रीकुरुकेश्वरररिपुस्साहसमाहाद्भुत । दिव्यं द्राविडमुत्तमं च दशकं तदमत्यादरा- दो भक्ता तु पठ ते किल हरेः पादाम्रुजं प्राप्प युः ॥ 
+प्रथम दशक. 
+503
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -88,13 +94,13 @@ The age-long efforts of the Lord, an indefatigable cultivator, to redeem and rec
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स स्व-कृपया शब्दादि-विषय-प्रावण्यं छित्त्वा स्व-विषये [[रुचिमजन-|रुचिम् अजनयत् ।]] [[P221]] यद् इत्य् एतन् महोपकारम् अनुसंदधातीति कृतज्ञताम् एवावलम्ब्य् आगत्य, मया सह निरवधिक-संश्लेषम् अकरोद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 आगत्य -
 जातो दासवान् – मद्-दास्य-स्वीकर्ता जात इति, अजानन्न् एवम् एकं वचो ऽवदम्; तद्-उक्ति-मात्रम् एव स्वीकृत्य । एवम् अभिधानाय स्व-कृतां [[कृषि सर्वां|कृषिं सर्वां]] विस्मृतवान्, इमाम् उक्तिम् एवाधिकाम् अस्मरत् । प्रीतः - फल-भोक्तुर् मम न प्रीतिर् अपि तस्यैव जाता । तद् अपि व्यत्यस्तं जातम् । स्वयम् एव सरस-कृपां कृत्वा - मय्य् अप्रार्थयति स्वयम् एव स्व-फलत्वेन कृपां कृत्वा ।
@@ -106,7 +112,7 @@ The age-long efforts of the Lord, an indefatigable cultivator, to redeem and rec
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'भगवान् ने अपनी निर्हेतुकी कृपा से मेरी, शब्दादि विषयों के प्रति उत्पन्न आसक्ति को मिटाकर अपने विषय में रुचि पैदा कर दिया' यह मानकर आल्वार, इस महोपकार का चिन्तन कर रहे हैं—इस कृतज्ञता का अवलम्बन लेकर ही प्रभु, यहां पधार कर मेरा सर्वांग संश्लेष कर चुके हैं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -159,6 +165,126 @@ The age-long efforts of the Lord, an indefatigable cultivator, to redeem and rec
 अडियेऩॊडुमाऩाऩॆऩ्ऱेऩ्; इन्दच् चॊल्लैक् केट्ट मात्तिरत्तिले अवऩ् सॆय्द अरुळैक् केण्मिऩ्। 'तेवार् कोलत्तॊडुमॆऩ्ऱु पॊदुविले सॊऩ्ऩीर्; कण्णऩॆऩ्ऱु कुऱिप्पिडविल्लैये, मऩिदवुरुवॆऩ्ऱु कूडक् कूऱविल्लैये। नल्लदु इदु। उमक्कु ऎऩदु ऎल्ला अवदार रूबङ्गळिलुम् ईडुबाडु पोलुम्। नीर् ऎल्ला उरुवङ्गळुक्कुम् तुदि सॆय्दु आट्चॆय्यत् तिऱमैयुडैयीर्। पल तेवर्गळुक्कु ऒरु पसुवायिरुन्दु परलोगत्तिले उऴऩ्ऱु वरुमदैये प्राणिगळ् वेण्ड, नीर् ऎऩ्ऩै ऒरुवऩैये तुणैयागक् कॊण्डीरागैयाले ऎऩदु मूर्त्तिगळ् ऎल्लावऱ्ऱिऱ्कुम् नीर् अडिमै सॆय्दु कळिक्कुम्बडि उमक्कु ऎऩदु अवदारङ्गळै ऎल्लाम् तोऱ्ऱुविक्किऱेऩ्' ऎऩ्ऱाऩाय्, मुऩ्सॊऩ्ऩ अनिष्टनिव्रुत्ति ऎऩ्ऱ अरुळोडु निऱ्कामल् इऩ्ऩरुळ् अदावदु सर्वेष्टप्राप्तियाम् अरुळुम् सॆय्गिऩ्ऱवऩाय्, मत्स्यादि अवदारङ्गळ् सॆय्दऩ सॆय्यप्पोगिऱऩ ऎल्लाम् ऎऩक्के तोऱ्ऱुविक्किऱाऩ्। कार्वण्णणिऩ् क्रुबै कूऱमाळादु। कार्मेगम्, केट्पदै ऎदिर्बारामल् ताऩे पॆय्गिऱदॆऩ्ऱबडि।  
 मीऩाय् वेदङ्गळै मीट्टरुळिऩाऩ्; आमैयाय्त् तुणैयाय् इरुन्दु अमुदळित्ताऩ्; नरसिङ्गमाय् विरैविल् विरोदिगळै अऴित्ताऩ्; कुऱळाय् पिऱरिडम् पोऩ ऐश्वर्यत्तै अबायमिऩ्ऱि वाङ्गियरुळिऩाऩ्; वराहमागि अमिऴ्न्ददै उत्तरित्ताऩ्; कऱ्कियाय् कलियैप् पोक्किऩाऩ्। इव्वाऱु सॆय्य सित्तमाय् इरुक्किऱेऩ् ऎऩ्ऱु अवऩ् तोऱ्ऱङ्गळैक् कॊण्डु तॆरिवित्ताऩ्। आऴ्वारुम् मेले 'पॊलिग पॊलिग' ऎऩ्ऱु मगिऴ्न्दु पेसुम्बडियायिऱ्ऱु इव् अरुळ्। आगैयाल् वेदङ्गळ् पॊरुळ्गळुडऩ् विळङ्गवुम् कलियिऩ् वादै विलगवुम्, कारणमायिऱ्ऱु आऴ्वारिऩ् सॊल् ऎऩ इदऩाल् अऱिग।  
 ऎऩ्ऱह्दे - ऎऩ्ऱदैये; ऎऩ्ऱ सॊल्लैये, अल्लदु ऎऩ्ऱु निऩैत्तदैये। ऎऩ्ऩै मुऱ्ऱवुम् ताऩाऩाऩ् ऎऩ्बदऱ्कु आगरप्पडि पॊरुळ् कूऱियायिऱ्ऱु। ऎऩक्कु ऎल्ला पोगमुमाऩाऩ् ऎऩ्ऱुम्, ऎऩ्ऩै उळ्ळुम् पुऱमुम् ऒरिडम् विडादे वियाबित्ताऩ् ऎऩ्ऱुम् उरैप्पदुम् काण्ग। ऎऩ्ऩै अरुळ् सॆय्दु मुऱ्ऱवुन् दाऩाऩाऩ्। ऎऩक्कु ऎल्ला अवदारङ्गळिऩ् साक्षात्कारम् सॆय्दु वैत्तु अदऩाल्दाऩ् मुऴुमैयुम् सत्तै पॆऱ्ऱाऩ् ऎऩ्ऩलुमाम्। आऴ्वार् साक्षात्करित्तु मङ्गळाशासऩम् सॆय्दबडियाले तऩ् तेशम् तिव्यदेशम् ऎऩ्ऱुम्, ताऩ् सर्वेश्वरऩ् ऎऩ्ऱुम्, सर्वरक्षगऩ् ऎऩ्ऱुम् ऎल्लाम् पॆरुमैगळ् प्रसित्तङ्गळायिऩ। विबवम् अर्च्चै ऎल्लाम् आऴ्वारिऩ् श्रीसूक्तिक्कु विषयमाऩ पिऱगे निऱम् पॆऱ्ऱऩ ऎऩ्ग। मीऩायुम् आमैयायुम् मऱ्ऱुम् पल अवदारङ्गळ् ऎडुत्तदु अन्दन्द समयत्तिले सादु जऩङ्गळैक् काक्कवायिऱ्ऱु। मीऩाय्क् कात्तदु सिलरै। मऱ्ऱुम् सिलरै आमैयाय्। अप्पप्पोदुळ्ळवराल् तऩिये पुगऴप्पट्टुप् पॊलिन्दाऩ्। इप्पोदु ऎल्ला अवदारङ्गळालुम् ऎऩ्ऩैक् कात्ताऩ्; ऎल्लावऱ्ऱैयुम् नाऩ् पुगऴत्ताऩुमाऩाऩ्। अऩ्ऱि, मुऱ्ऱवुम् ताऩाऩाऩ् - ऎङ्गुम् ऎऩक्कु अवऩुडैय काट्चिये आगिऱदु। उळ्ळे सिन्दऩै मुऱ्ऱ - मुदिर्न्दॆऴ, अदऩाल् ऎङ्गुम् अवऩदु तोऱ्ऱमे। इत् तोऱ्ऱमुम् मुऱ्ऱवुम् - ऎप्पोदुमाम्। ऒरु नॊडियावदु ऎऩ्ऩै, ऎम्बॆरुमाऩिऩ् तोऱ्ऱमिऩ्ऱि यारुम् काणादबडि अवऩ् तोऩ्ऱिक्कॊण्डे इरुक्किऱाऩ्। इप् पॊरुळुम् आगरत्तिल् उळदु। (१०)
+</details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र र्मा आय्- मत्स वागियू, आमैयुम् आम् वागियू, नरशिब्द मुम् आय्-नरसिंहनागियू कुळाय्-वामन नागियू, कानार् एनमुमाय्-वनदल्लि सञ्चरिसुव वराहवागियू, इन्नम्-इन्नू, कट्टि-कल्कियू, आम्-आगुवन्तह, कार्‌वर्ण-नील मेघवर्णनाद स्वामियु, (नन्नन्नु) आळ्-दासनागिमाडि, उड्डॆ र्या-पडॆदिरुववनागि, आर्ना आदनु, ऎनु-ऎम्ब अ. दे-आ उक्ति मात्रवन्नॆ कॊट्टु -(व्याजनॆन्दु) स्वीकरिसि, उकन्नु अतिप्रीतियुक्त नागि, वनु बन्दु, ताने-तानु ऒब्बने, इ९ अरुळ् - भोग्यवाद कृपॆयन्नु, शॆय्दु-माडि, ऎन्नै - नन्नन्नु कुरितु, र्ता - तानु मुख्य वुम्-सकलावतार वैभवविशिष्टनागि, आर्ना संश्लेषिसिदनु. 
+అ 
+502 
+(-na-8 11 ) — 
+पञ्चम शतक, 
+मानात्मा कमठाकृतिश्च नरसिंहात्मा स्वयं वामनो 
+चापि वने वराहवपुषा भावी च कल्किः पुनः । एवं नीलपयोदवर्ण इह मां दास्यॆ तु धृत्वा हरि- र्भा स्वानित्यपि मद्व चोहृतमनासर्वात्मक मे७ भवत् । 
+ता॥ * मत्स-कूर-नारसिंह वामन-वराहरूपियागि अव तरिसि, मुन्दॆ कल्कियागि अवतरिसुववनाद नीलमेघश्यामनाद स्वामियु नन्नन्नु तन्न दास्यदल्लि सेरिसिकॊण्डनु '-ऎम्ब उक्ति यन्ने व्याजमाडिकॊण्डु नन्नल्लि अतिप्रीतियिन्द बन्दु कृपापूर्ण नागि नन्नॊडनॆ सकलावतार वैभवविशिष्टनागि संश्लेषिसिदनु (११) का‌वर्ण्ण कण्ण पिर्रा कमलर्ड तन्नॆ 
+ऎर्‌वळवॊण् कनिक्कुरुकोर् चडकोर्प शून्न शि‌वण्ण वॊण् तमि कळि नायिरतुळिप्पत्तु 
+आर्‌वण्ण तालुरप्पारडिक्कि, पुकुवार पॊलिने 
+प्र कण्ण-कृष्णनागि अवतरिसिद पिर्रा-स्वामियु, कार्‌वर्ण्ण- काळमेघवर्णनाद, कमलत्तड कर्ण्णत-तावरॆयन्तॆ विशाल वाद नेत्रगळुळ्ळ सर्वॆश्वरनन्नु कुरितु, एर्‌वळ-एरुगळ (वृषभ गळ) समृद्धियुळ्ळ, ऒणकनि-शाम्यवाद क्षेत्रगळुळ्ळ, कुरुकूर्- कुरुकापुरिगॆ निर्वाहकराद, शडकोर्प-श्रीशरारिमुनियु, तॊन्न- रचिसिद, शि‌वण्ण-प्लान्यवाद लव सुळ्ळ, ऒण-अर्धपुष्टि यिन्द रम्यवाद, तमिकळ् - द्राविडपद्यरूपवाद, इवॆ आयिरत्तुळ् - ई सहस्रगाधाप्रबन्धदल्लि, इप्पत्तुम् - ई दशकवन्नु, आर् वण्ण ताल् - अमृतपानमाडुवन्तॆ, उरॆन्सार् - परनमाडबल्लवरु, वॊलिन्नु -आविर्भूत स्वरूप गुणाद्यभिवृद्धियुळ्ळवरागि, अडिक्कि- अवन पादारविन्दगळ कॆळगॆ पुकुवार् 
+प्रवेशिसुवरु,
+
+ता॥ कृष्णनागि अवतरिसि नीलमेघवर्णनागियू, पुण्डरीकाक्ष नागियू, इरुव स्वामियन्नु कुरितु (स्तोत्ररूपवागि), सस्य क्षेत्रादिभरितवाद कुरुकापुरिगॆ निर्वाहकराद शरारिमुनियु रचिसिद द्राविड दिव्य प्रबद्धवाद सहस्रपद्यमालॆयॊळु ई दशकवन्नु अमृत वानमाडुवन्तॆ परिसबल्लवरु आविर्भूत स्वरूवगुणादि विशिष्टरागि आ भगवन्नन पदारविन्दगळ कॆळगॆ प्रवेशिसि कृतार्धरागुवरु 
+(5-ev-To 11)- 
+अदे मुनिस्स शतकस्य तु पञ्च मस्य 
+श्रेयस्सकीयहितबोधनाक्षमाणः । एतद्विरोधिबहुळस्य ममात्र हेळु 
+कौरे कृव महतीति शशंस भूयः ॥ 
+( 2-ev-3-8 11 ) — 
+चक्रायक्कराजनवशतया रक्षणोद्युक्तभावा- दृव्यत्वात् स्वातदानादमलतनुतया श्रीगजेना वनाच्च । नानाबन्नुत्व गाद्विपदि सखितया व्याजमात्राभिलाषात् कारुण्याधीनवृत्तिं कमलदृशमवैत् कारिसूनुः कृतार्थः ॥ (ई प्रथमदशकद सारांश) 
+ई मॊदलनॆय दशकदल्लि श्री शरारिमुनिवररु तम्म भक्ति नटनरूपवाद कृत्रिमवचनगळिन्दलू कूड सर्वेश्वरनु तुष्टनागि सत्यवाद फलवन्ने उण्टुमाडिदनॆन्दु दृष्टरागि, तमगॆ अवनु सर्व विध बण्णुवागियू, महोवकारकनागियू, अत्यन्त भोग्यनागियू निन्तिरुवुदन्नु वर्णिसि, “निन्नन्नु बिट्टु नानु इन्नु याव वस्तुवन्नु आश्रयिसुवॆनु ?” ऎन्दु हेळि, अवनु तम्मॊडनॆ संश्लेषिसिद प्रकार गळन्नू वर्णिसि इरुत्तारॆ. 
+504 
+
+पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “emperumAn gave his divine union with me just on seeing my observance of gratitude for his great favour”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Such emperumAn who has distinguished form made me enjoy all his incarnations and united with me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “emperumAn gave his divine union with me just on seeing my observance of gratitude for his great favour of creating taste towards him after mercifully eradicating my attachment to worldly pleasures”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(for the protection of the universe)  
+mIn – mathsya (fish)  
+Ay – becoming  
+Amaiyum – kUrma (turtle)  
+Ay – becoming  
+narasingamum – narasimha (lion-headed human)  
+Ay – becoming  
+kuRaL – vAmana (dwarf)  
+Ay – becoming  
+kAnAr Enamum – vana varAha (wild pig/boar)  
+Ay – becoming  
+innamum – further  
+kaRkiyum – kalki  
+Am – become  
+kAr – blackish like a dark-cloud  
+vaNNan – having distinguished form  
+(ennai – me)  
+AL – as a servitor  
+udaiyAn – one who is having  
+AnAn – became  
+enRu – this  
+ahdhE – just the word  
+koNdu – considering  
+ugandhu – being very pleased  
+vandhu – came  
+thAnE – himself, without any expectation  
+in – infinitely enjoyable  
+aruL – mercy  
+seydhu – giving  
+ennai – to capture me  
+thAn – he  
+muRRavum – with all incarnations  
+AnAn – united with me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just considering my words of saying “emperumAn who became mathsya, kUrma, narasimha, vAmana, vana varAha, and further kalki, who is having distinguished blackish form like that of a dark-cloud, became the one who is having me as his servitor”, emperumAn, being very pleased came himself without any expectation, gave his infinitely enjoyable mercy to capture me and united with me, manifesting and making me enjoy all his incarnations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AnAn AL udaiyAn* – Without realizing the meaning, I said “emperumAn will have me as his servitor”; just considering those words only, he forgot all his efforts which led me to say these words and just considered me saying them as a great thing.
+- *ugandhu* – Instead of me being the enjoyer of the result, he himself is the sole enjoyer.
+- *vandhu* – Here too, the roles were reversed \[instead of me approaching him, he came to me\].
+- *thAnE in aruL seydhu* – He bestowed his grace as a benefit for him, while I did not even request to do so.
+- *ennai muRRavum thAn AnAn* – Two explanations – a) he united with me so well without any differentiation, b) he became all types of enjoyment for me. AzhwAr already said in thiruvAimozhi 4.3.3 “*AgamuRRum agaththadakki*” (having your form fully in me).
+- *mInAy* … – One who is different from all species, assumed a form in the aquatic species to bestow knowledge, assumed the form of turtle to sustain \[the manthara mountain\], assumed the human/lion combination form to immediately destroy the enemy, \[as vAmana\] became a seeker with the hands that only grew by giving to others, and assumed the form of wild pig to uplift me from the ocean of nescience.
+- *kAnAr Enam* – He assumed a varAha form which brings beauty to the whole forest as said in SrI rAmAyaNam AraNya kANdam 38.15 “*SObhayandhaNdakAraNyam*” (the dhaNdaka forest acquired glow), the whole forest acquired the glow of SrI rAma’s peacock green color. Also explained as, varAha lives in a forest where there is no human habitat.
+- *kaRkiyAm innam* – Even after fulfilling my desire, emperumAn remains steadfast in his objective thinking “Until he remains in this samsAram, what danger he may face”. He remains prepared to assume the form of kaRki, to protect AzhwAr in the future. Like the births I took to escape him, he has had many births to protect me. Just like I assumed many births out of karma \[puNya/pApa\], he assumed many births out of mercy.
+- *kAr vaNNanE* – He appears like a laden cloud which is ready to rain. He does not appear like an empty cloud which already had shed the rain.
 </details>
 </details>
 </details>

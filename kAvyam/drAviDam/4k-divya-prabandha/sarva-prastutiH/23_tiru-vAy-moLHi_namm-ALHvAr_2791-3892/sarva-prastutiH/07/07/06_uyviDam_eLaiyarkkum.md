@@ -1,7 +1,6 @@
 +++
 title = "०६ उय्विडम् एळैयर्क्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२४ - ०६</summary>
 
 उय्विडम् एळैयर्क्कुम् अशुरर्कुम् अरक्कर्गळ्कुम्  
@@ -14,7 +13,7 @@ title = "०६ उय्विडम् एळैयर्क्कुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > उज्जीवन-स्थलम् अबलानाम् असुराणां राक्षसानां च को वा प्रदेश इति स्फुरन्-मकराकाराङ्कुरित-पल्लवः किम् ? । विस्तृत-विष-भोगि-शयनस्य श्रीमत्-कुण्डल-कर्णाव एव, कर-त्यागम् एकम् अपि विना बाधेते पश्यत ॥ ६ ॥
 </details>
@@ -35,7 +34,7 @@ Those tender shoot-like ears burn me without stopping.”
 ईग आऴ्वाररु भगवन्तन सुन्दरकिविगळन्नु नोडि आनन्दिसुत्तिद्दारॆ. भगवन्तन मुखमं डलदल्लिरुव ई ऎरडू अङ्गगळु यामम? ऎन्दु तम्मन्ने केळिकॊळ्ळुत्तारॆ. मीनिनकारद कुण्ड लगळन्नु धरिसिरुव तावू सुन्दरवागिद्दु स्वामिय सौन्दर्यवन्नु हॆच्चिसुत्तिवॆ. आ सौन्दर्यवन्नु कण्डु असुररू देवतॆगळल्लदवरु भयपट्टु ऎल्लिहोगुमदॆन्दु तिळियदे ओडिहोगुत्तारॆ. अदे अवनल्लि प्रीतियुळ्ळ स्त्रीयरु आकिविगळ सौन्दर्यदल्लि आकर्षितरागि, तम्मन्ने मरॆतु मुळुगि होगुत्तारॆ. ई किविगळो बळ्ळिय हॊसचिगुरुगळो ऎम्बन्तॆयू बासवागुत्तिदॆ. आ किविगळन्नू स्वर्शिसुववनु तन्नहॆडॆगळल्लि विषवन्नु तुम्बिकॊण्डु, स्वामिगॆ विरोधियादवरु बन्दरॆ, फूत्करिसि अवरन्नु दूर तळ्ळुववनाद आदिशेषनॊब्बने. अवने नम्म स्वामिगॆ हासिगॆयागिरुववनु. अवन मेलॆ मलगिरुमदरिन्द स्वामिय सौन्दर्य इन्नुहॆच्चागि शोभिसुत्तिदॆ. अवन किविगळल्लि तूगुत्ता प्रकाशमानवागिरुव मकर कुण्डलगळु (मीननाकारद आभरणगळु) ऎल्लॆल्लू ननगॆ काणुत्ता नन्नन्नुहंसिसुत्तवॆ. काणिरे\! सखियरे\! तायन्दिरे\! ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मुग्धानाञ् चासुराणाम् अपि पिशित-भुजां देश उज्जीवनार्थः
 को वेत्य् आक्षिप्य दीव्यन् मकर-सम-परीणाम-युक्-पल्लवो वा ।
@@ -83,13 +82,13 @@ Womenfolks, asuras and demons and torment me with no break.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 — "अहं कर्ण-गतं सद् इदम् अग्रगामि पश्यन् अतिष्ठं किले" इति श्रीश्रोत्र-सौन्दर्यम् आगत्य बाधत इति तत्-प्रकारम् आह । कर्णं चालयद् वदेत् किल ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 उज्जीवन-स्थलम् इत्यादि — असुर-राक्षसानाम् अबलानां च परिहृत्य गत्वा जीवनस्य स्थानं को वा प्रदेशः ? इति वदन्, उज्ज्वलो मकराकाराङ्कुरित-पल्लवो वा । असुरादयः, सौन्दर्यं दृष्ट्वाऽसहमाना नश्येयुः; अबला अलाभेन नश्येयुः । "अबला[^7_6_1] यथा बाधते, तथा असुर-राक्षसानामपि स्नेहम् उत्पाद्य बाधको भवति" इत्येको द्रविडो व्याख्यौ, तच् छ्रुत्वा यतिः, "अयमर्थः सुन्दरः, तथापि, अपक्षधर्मः — असुर-राक्षसानामपि बाधकौ भवत इतीदानीम् अभिधानम् आवश्यकं न भवति, ततोऽयम् अर्थ इदानीं नापेक्षितः" इत्यवदद् इति श्रुतम् । विस्तृत-विषेत्यादि — स्वस्य स्पर्शेन विकसितैः फणैः, शत्रु-नाश-हेतु-विषेण च युक्तः श्रीमद्-अनन्त-सूरि-शय्या यस्य तस्य श्रीमत्-कुण्डल-कर्णाव एव । श्रीकर्ण-सौन्दर्यं यथा बाधकं भवति, तथा श्रीमद्-अनन्त-सूरेः सम्बन्धोऽपि बाधको भवति । प्राप्तये ऽनन्ते पुरुषकारे सत्येव भोः ! अहं क्लिश्यामि । कर्णाव एवेति — पूर्वं बाधकतयोक्तानि समीचीनानीति वक्तुं योग्यानि तथा किलेदं बाधते । तानि प्रपा-कल्पितेव जातानि (सन्ध्या — तच्चरण-तुलसीम् अभिलषितवन्-मनसा तेनोपकृतं सर्वम् अपहर्तुं प्रविष्टः शीतानिलः सत्ता-स्थानम् अन्विष्य परामृश्यति) सन्ध्या — दत्तं सर्वम् इतिवत् । कर-त्यागम् एकम् अपि विना — कदापि करम् अपरित्यजन्तौ । एकदा त्यक्त्वा गृह्णीत इति नास्ति । बाधेते नाशयतः । पश्यत — तासां सर्वासामपि प्रत्यक्ष-समानाकारो मानसो ऽस्तीति जानाति । उच्चलद्-भङ्गाक्रान्ते[^7_6_2] सूरिः किल ॥ ६ ॥
 
@@ -101,7 +100,7 @@ Womenfolks, asuras and demons and torment me with no break.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभु
 
@@ -162,5 +161,79 @@ Womenfolks, asuras and demons and torment me with no break.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The ears of the Lord leave no chance of survival for the Asuras and Rākṣasas who will die of jealousy on beholding the charming lobes, and again, the weaker sex (women) would pine for the Lord and collapse due to the non-fulfilment of their aspirations. The Āḻvār feels tormented because he could not enjoy the Lord there and then, much as he pined for such enjoyment. It is not merely the natural charm of the Lord’s ear-lobes that torments the Nāyakī but it stands heightened by the pearls worn on them and the back-drop of Ādiśeṣa on whom the Lord is reclining. So then, the poignancy of oppression from this source makes the earlier tormenters pale into insignificance, and they even appear comparatively as benefactors like charitable persons setting up booths to quench the thirst of the weary sojourners.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki mercifully explains how emperumAn‘s divine makara kuNdalam (ear ring) and divine ears are tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki mercifully explains how the root of such avathArams, ananthaSAyi’s (emperumAn in milky ocean) divine makara kuNdalam (ear rings) are tormenting her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. parAnguSa nAyaki is explaining how the beauty of his ear is tormenting her thinking “while we are in the ears, how did we allow these other limbs to go ahead?” They would usually shake their ears and speak!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezhaiyarkkum – for helpless girls (who desired without discriminating between favourable and unfavourable aspects)  
+asurarkkum arakkargatkum – for asuras and rAkshasas (demoniac persons, who oppose emperumAn)  
+uyvidam – place of escape  
+evvidam – which?  
+enRu – asking  
+ilangi – having (great) radiance  
+makaram – in the form of fish  
+thazhaikkum – well grown  
+thaLirkol – like sprout  
+pai – having hoods (which are expanded due to being in contact with emperumAn‘s divine form)  
+vidam – having poison (which cannot be handled by enemies)  
+pAmbu aNaiyAn – one who is having thiruvanthAzhwAn (AdhiSEshan) as mattress  
+thiru – attractive  
+kuNdalam – having earrings  
+kAdhugaLE – ears  
+onRum – in any manner  
+kaividal inRi – without giving up  
+aduginRanan – tormenting  
+kANmingaL – you all see.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The divine ears having attractive earrings which are in the form of fish and are like well grown sprouts, of one who is having hooded, poisonous thiruvanthAzhwAn as his mattress, are tormenting me in all manner without giving up saying “which is the place of escape for helpless girls, asuras and rAkshasas?” – you all see. The enjoyable earrings are harmful for enemies due to their \[ear rings\] being unable to bear their \[enemies\] sight. She is saying “*kANmingaL*” (see for yourself), thinking they will also have that vision.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyvidam* … – Is this a radiant sprout, which is a fish shaped earring, asking “which is the place of escape and survival for asuras, rAkshasas and helpless girls?” asuras et al will perish as they cannot see the beauty and tolerate it; helpless girls will perish due to not attaining the same. A thamizh scholar explained this as “as the helpless girls are tormented, the earrings will develop attachment in asuras and rAkshasas, and will harm them in the end”; nanjIyar mercifully heard this and said “this explanation is nice; but, this does not match the context of this decad; here the focus is not to explain that earrings will harm asuras and rAkshasas; so, it is not required to be explained in this manner”.
+- *paividam …* – Having thiruvananthAzhwAn who is having the hoods which are expanded due to being in contact with him (emperumAn) and the poison which will kill the unfavourable ones, as his mattress; such emperumAn’s ears which are decorated with earrings in the form of fish. Just as the beauty of the divine ears have become harmful, his togetherness with AdhiSEshan too has become harmful \[in separation\]. I am suffering here even while anantha (AdhiSEshan) is present as purushakAram \[a recommendatory role on behalf of jIvAthmAs\]! The way the ears torment, makes previous anguish to be considered as pleasure. It appears that the previous limbs placed water-shelters to care for the self; as said in thiruvuriththam 35 “*mAlai  … nalgiRRaiyellAm*” \[first evening time grabbed everything; subsequently the breeze harmed further to make one thing that the evening was better\].
+- *kai vidal onRum inRi* – Without taking a break; would not leave once and harm later \[will harm continuously\].
+- *aduginRana* – my soul is perishing.
+- *kANmingaLE* – She is assuming that they too can see everything through uruveLippAdu (visualisation); because AzhwAr‘s nature \[of considering everyone to be similar to self\] is explained already in thiruvAimozhi 2.1 “*vAyum thirai*“.
+</details>
 </details>
 </details>

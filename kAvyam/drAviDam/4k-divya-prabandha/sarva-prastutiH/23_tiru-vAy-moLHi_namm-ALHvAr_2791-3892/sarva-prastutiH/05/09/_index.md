@@ -1,12 +1,11 @@
 +++
 title = "+०९ मानेय् नोक्कुनल्लीर्"
 +++
-
 मानेय् नोक्कुनल्लीर्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 ([[वज्रतिमणियाचा|सङ्गति-मणि-माला]])
 ([[मासिवी|मालिनी]])
@@ -16,7 +15,7 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 इति च वचनम् अस्या आलिलक्ष्यं दधानः ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा
 </details>
@@ -41,7 +40,7 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 तिरुक्कुडन्दै-दिव्यदेशे प्रवेशे कृते ऽपि स्वस्यापेक्षितालाभात् तिरुवल्लवा-दिव्य-देशं गन्तुं कृतनिश्चयः, स्वस्याभिमतासिद्धिवत् तत्-पर्यन्तं गमनम् अपि दुष्करं यथा स्यात् तथा स्वस्योत्पन्नम् अवसादम् अन्यापदेशेनाह[^9_0_1] । "कलङ्क-रहित-ज्योतिषि" (सं॰ ५.३ दशके, क) अयम् मण्डल-ग्रहणे उद्युक्तः, "तस्यावद्यम्" इति न्यवर्तत; अत्रावसाद-प्रकाशम् दृष्टेषु दिव्यदेशेषु सर्वत्र गत्वा अन्तः प्रविश्य सञ्चरति; अस्य निदानं किम् इति न ज्ञायते । तत्र तस्य स्वरूपं पर्यहरत् अत्र स्वस्य स्वरूपं रक्षितुं पश्यति; तत्र विग्रह-परिष्वङ्गो भवत्व् इत्य् अभिलषितवान्; पश्चाद् एतत्-पर्यन्तम् तत्र विग्रहे ऽवगाहनाद् अवसादातिशये, "स्थूलयोः स्तनयोर् दुःखं यथा निवर्तेत तथा गोविन्दस्य कम् अन्तरङ्ग-कैङ्कर्यम्" (नाच्या॰ १३.६) इत्य् उक्त-प्रकारेण कैङ्कर्यं कर्तुम् अभिलषते । अथास्य संश्लेषो नाम मानसानुसन्धानम् एव किल प्रवेशोपक्रमे उक्तम्; एवं च सति, अयम् तिरुवल्लवाल-पर्यन्तम् निर्गत्य गच्छतीत्य् एतत् किम् ? [[बन्धुवर्गेनिषेधः|बन्धु-वर्ग-निषेधः]] क्रियमाणः को वा ? इति चेत्, तस्य मानसानुभवस्यैकः क्षोभो भवेद् इति युज्यते किल । स्वामिना सह संश्लेषं प्राप्य विश्लेषं प्राप्तायां विश्लेषावसादेन दुःखयन्त्याम् एकस्याम् देव्याम्, स्वस्या आभिजात्यादिकम् अनवलोक्य
 
@@ -60,7 +59,7 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 विगत दशक में श्रीशठकोपसूरि ने अपने मनोरथ की सिद्धि के लिये श्री कुम्भकोण दिव्यदेश में प्रवेश किया, किन्तु वहाँ प्रवेश करने पर भी जब अपने अभीष्ट की सिद्धि नहीं हुई, तब तिरुवल्लवाल' संज्ञक श्रीवल्लभ क्षेत्र में जाने का निश्चय किया; परन्तु यह भी, अपने मनोरथ की असिद्धि के समान उस क्षेत्र तक पहुँचना दुष्कर ही रहा । इस दुख को अब आल्वार, नायिकाभाव में 'व्यक्त कर रहे हैं। पाँचवें शतक के तृतीय दशक में श्रीसूरि, नायिकाभाव में आकर मडलग्रहण करने के लिए तत्पर होकर भी, प्रभु के रक्षकत्व गुण में किसी प्रकार की न्यूनता न आ जाय - यह विचार कर, उस कार्य से निवृत्त हो गये थे । अब इस दशक में अपने क्लेश को बाहर प्रकाशित करते हुए दृष्टिपथ में आने वाले तत्तत् दिव्यदेशों में उपस्थित होकर भगवत्सन्निधि में संचार
 
@@ -74,5 +73,52 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 A frustrated Āḻvār turns his attention on yet another pilgrim centre, named Tiruvallavāḻ (in Kerala), the coveted communion with the Lord at Tirukkuṭantai not having materialised. Even so, he couldn’t get there, being obsessed with the fragrance wafted across from there along with the breeze, the musical drone of the bees humming in the orchards over there, the vedic chantings etc. Thus stranded, *en route*, the Āḻvār assumes the state of Nāyakī who speaks out her infatuation to her mates. Of course, it is all mental experience and no physical movement, as such, is involved.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad – Previously, AzhwAr desired to enjoy ArAvamudhAzhwAr in thirukkudandhai but could not interact with him as desired and hence became sorrowful saying “*innam uzhalvEnO*“. Even at this stage, there is no other rakshaka (protector) than emperumAn, and there is no other enjoyable goal than dhivyadhESams which are mercifully and joyfully occupied by emperumAn. sarvESvaran who is mercifully residing in thiruvallavAzh which is infinitely  enjoyable and rich, appeared in AzhwAr’s divine heart. AzhwAr becoming overwhelmed in such emperumAn’s qualities etc, highlights the following aspects of emperumAn:
+
+1.  thiruvallavAzh emperumAn’s unconditional lordship 2.  his benefactorship which is derived from his lordship 3.  the permanent nature of his benefactorship 4.  his togetherness with his devotees, which is a manifestation of his favouring 5.  his eternal and infinite enjoyability 6.  his being an arthi (seeker) to favour his devotee 7.  his help for the needy 8.  his rich qualities (such as simplicity) which make him accept everyone without any discrimination 9.  his having weapons which highlight his dominance 10. his distinguished relationship \[with everyone\]
+
+Meditating upon these aspects, being very engrossed in the experience of such sarvESvaran, AzhwAr considering emperumAn‘s divine feet as the means for such experience, mercifully recites these pAsurams towards good-hearted people wondering if such experience is possible in his divine abode thiruvallavAzh which is very enjoyable and rich; here AzhwAr assumes the mood of a girl who united with her consort and then separated, asks her friends “can we enter the abode where he resides”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+Since AzhwAr did not have his desire fulfilled even after going to thirukkudandhai,  he sets out to go to thiruvallavAzh. Just as he did not get his desire fulfilled, he became so grieved that he was unable to even reach there. He mercifully explains this experience through anyApadhESam (a different mood, as in the mood of a girl who is separated from her beloved in this case).
+
+In thiruvAimozhi 5.3 “*mAsaRu sOdhi*“, he set out to engage in madal, but withdrew from it thinking “it will cause disrepute to emperumAn“; here, due to his restless state, he is entering every dhivyadhESam he sees; it is impossible to understand the cause for such state of AzhwAr. There, he preserved emperumAn’s nature \[by not causing disrepute to him\]; here, AzhwAr is trying to preserve his own nature \[by visiting various dhivyadhESams, AzhwAr is sustaining himself\]; there, he wanted to embrace emperumAn’s divine form; here, as he engaged in his divine form, his restlessness took firm shape, and is desiring to serve him as said in nAchchiyAr thirumozhi 13.9 “*kommai mulaigaL idar thIrak kOvindhaRkOr kuRREval*” (to eliminate the suffering of my enlarged breasts, I should do confidential services to gOvindha). Right in the beginning it was explained that AzhwAr’s samSlEsham (union) with emperumAn is mAnasa anubhavam (internal experience); when this is the case, what does it mean when AzhwAr is going to thiruvallavAzh? What does it mean when the relatives of AzhwAr are stopping him? These are nothing but disturbances in his internal experience.
+
+A pirAtti (consort, parAnguSa nAyaki) who is suffering due to first uniting and subsequently separating from emperumAn, sets out to go to thiruvallavAzh disregarding her high family heritage etc. Hearing this, her friends come and advice her “this is not apt and will not match our stature” and try to withdraw her. parAnguSa nAyaki replies “What did I get by listening to you; the beautiful gardens, the southerly breeze which brings the fragrance from there, the sweet singing of the beetles which drank the honey and felt joyful, the vaidhika celebrations of the town, the entertainment in the town etc of the dhivyadhESam invite me constantly as you try to withdraw me; this being the case, what do I get by listening to you?”. Saying this she manifested her suffering to them and persuaded them and told them “I can enter thiruvallavAzh and interact with him as desired”.
+
+nanjIyar used to mercifully explain “I have this same experience”. After taking shelter at bhattar‘s divine feet, once nanjIyar went to thirunArAyaNapuram and with great urge was returning to SrIrangam thinking “I wish to help during the uthsavam (festival)”. As he reached thirukkarambanUr (the other shore of kAvEri river), unexpectedly the river was flooded. He would say “I remained the whole night there, hearing the celebrations of SrIrangam from distance but unable to reach there and was greatly grieving”. AzhwAr is calling out like the four sages who were born from brahmA’s mind who reached the entrance of SvEthadhvIpam (a divine island abode inside the material realm) but due to lacking qualification to enter, wait outside and grieve hearing the residents of the abode making noisy celebrations on seeing emperumAn.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

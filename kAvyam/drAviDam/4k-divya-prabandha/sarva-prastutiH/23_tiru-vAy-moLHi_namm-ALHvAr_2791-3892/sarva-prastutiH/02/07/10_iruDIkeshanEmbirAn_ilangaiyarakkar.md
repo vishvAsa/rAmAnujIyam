@@ -1,7 +1,6 @@
 +++
 title = "१० इरुडीकेशनॆम्बिरान् इलङ्गैयरक्कर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७६ - १०</summary>
 
 इरुडीगेसऩॆम्बिरा ऩिलङ्गैयरक्कर्क्कुलम्,  
@@ -34,7 +33,7 @@ and know surely that he is the almighty:
 हृषीकेशा, नन्नॊडॆया, लङ्कॆय राक्षसर कुलद हटमारितनवन्नु तीरिसिद स्वामिये. नम्म स्वामिये, अमरर \(नित्यसूरिगळ\) ऒडॆयने ऎन्दु मुन्ताइ अरियुवॆयादरॆ, मनस्से, नमस्करिसु. सत्यवन्नु \(निश्चयवन्नु\) अरितुको. अरितुकॊण्डवनागि, नम्म सर्वेश्वरनाद पद्मनाभनन्ने मत्तॆ \(आश्रयिसि\) भक्तिमाडुवुदन्नु बिडबेड कण्डॆया. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 खानां नाथ ! ममोपकार ! हतवन् ! लङ्का-स्थ-रक्षः-कुले
 धूर्त ! तेन कृतोपकारक ! [[सुरस्वामिन्|सुर-स्वामिन्न्]] इति त्वं यदि ।
@@ -44,8 +43,10 @@ and know surely that he is the almighty:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मोक्षप्रदश्च सुरनारकितां च कुर्वन् देवाद्यशेषजगतामपि घारकोऽसौ । यन्ता च बीजमभितो विभुरब्दवर्णः  
-कृष्णो ममास्ति किल लोचनगोचरोऽद्य ॥
+मन्नाथ! त्वम् [[उदारसद्दु ण|उदार-सद्-गुण]]! [[हृषिकेशासि|हृषीकेशासि]] [[ल०केशिकु|लङ्केशितुर्]]  
+[[र्हना|हन्ता]] तस्य [[दकाननस्य|दशाननस्य]] हि हरिर् [[दॆवाधिदेवो ७च्युतः|देवाधिदेवो ऽच्युतः]] ।  
+[[इवं|?? एवं]] मम मानस! त्वम् [[अनुसन्याय|अनुसन्धाय]] प्रणामं कुरु!  
+क्षिप्रं [[विद्यॆ|??]]! यदि भ्रमो [[७ च पुनरा|ऽत्र पुनर् मा]] [[पद्मनाभं|पद्म-नाभं]] त्यज ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -191,9 +192,9 @@ Shrink not from Him still, unto Paṟpanāpaṉ, the perfect, hold on.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति इरुडीकेर्श-हृषिकेशनु, ऎर्रा नमगॆ उपकारकनाद स्वामियु; इल - लङ्कानगरद, अरक्कर् कुलम्-राक्षसकुलक्कॆ, मुरुडु-आधारभूतनाद रावणनन्नु, तीर्‌ पिर्रा - ध्वंसमाडिद महास्वामियु; अवर‌ पॆर्मा-नित्य सरीश्वरनु, ऎन्नु ऎन्नु-ऎन्दु हेळि हेळि, नॆ-मनस्से, तॆरुडियाकिल्-(नीनु) निर्मलज्ञानवं पडॆदिद्दरॆ, वणट्टु -अवनिगॆ नमस्कारमाडु; तिण्ण .. दृढवागि (स्थिरवागि), अति-चिन्निसु; अतिन्नु-इन्तह ज्ञानवं पडॆदु, मरुडि येलुम्-मोहवु (निनगॆ) प्राप्तवादाग्यू, नम्मि कल्याणगुण पूर्णनाद, पनाब-आ पद्मनाभन, विडेल्‌ ण्णा-ऎन्दिगू बिडदॆ आश्रयिसु.
+[[प्रति|प्र॥]] इरुडीकेर्श-हृषीकेशनु, ऎर्रा-नमगॆ उपकारकनाद स्वामियु; इल-लङ्का-नगरद, अरक्कर् कुलम्-राक्षस-कुलक्कॆ, मुरुडु-आधारभूतनाद रावणनन्नु, तीर्‌ पिर्रा-ध्वंसमाडिद महा-स्वामियु; अवर‌ पॆर्मा-[[नित्य सरीश्वरनु|नित्य-सूरीश्वरनु]], ऎन्नु ऎन्नु-ऎन्दु हेळि हेळि, नॆ-मनस्सॆ, तॆरुडियाकिल्-(नीनु) निर्मल-ज्ञानवं पडॆदिद्दरॆ, वणट्टु-अवनिगॆ नमस्कारमाडु; तिण्ण-दृढवागि (स्थिरवागि), [[अति-चिन्निसु|अति-चिन्तिसु]]; अतिन्नु-इन्तह ज्ञानवं पडॆदु, मरुडि येलुम्-मोहवु (निनगॆ) प्राप्तवादाग्यू, नम्मि-कल्याण-गुण-पूर्णनाद, पनाब-आ पद्मनाभन, विडेल्‌ ण्णा-ऎन्दिगू बिडदॆ आश्रयिसु.
 
-ता॥ हृषिकेशनु ननगॆ उपकारकनाद स्वामियु, लङ्कानगरद राक्षसकुलाधिपतिय ध्वंसकनु, नित्य सरीश्वरनु - ऎन्दु हेळि हेळि ऎलै मनस्से ! नीनु निर्मलज्ञानवं पडॆदिद्दरॆ, नीनु अवनिगॆ नन स्कारमाडु ; अवनन्ने चिन्निसि ध्यानमाडु. इन्नह ज्ञानवं पडॆद मेलू निनगॆ अज्ञानवु (मोहवु उण्टादाग्यू कल्याणगुणपूर्ण नाद आ पद्मनाभनन्नु ऎन्दिगू बिडदॆ आश्रयिसुत्तिरु; कण्डॆया ? ऎन्दु तम्म मनस्सिगॆ बोधिसुत्तारॆ.
+ता॥ हृषीकेशनु ननगॆ उपकारकनाद स्वामियु, लङ्का-नगरद राक्षस-कुलाधिपतिय ध्वंसकनु, नित्य-[[सरीश्वरनु|सूरीश्वरनु]]-ऎन्दु हेळि हेळि ऎलै मनस्सॆ! नीनु निर्मल-ज्ञानवं पडॆदिद्दरॆ, नीनु अवनिगॆ [[नन स्कारमाडु|नमस्कार-माडु]]; अवनन्ने [[चिन्निसि|चिन्तिसि]] ध्यानमाडु. [[इन्नह|इन्तह]] ज्ञानवं पडॆद मेलू निनगॆ अज्ञानवु (मोहवु) उण्टादाग्यू कल्याण-गुण-पूर्णनाद आ पद्मनाभनन्नु ऎन्दिगू बिडदॆ आश्रयिसुत्तिरु; कण्डॆया? ऎन्दु तम्म मनस्सिगॆ बोधिसुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -208,5 +209,91 @@ Shrink not from Him still, unto Paṟpanāpaṉ, the perfect, hold on.
 > Lord with all auspicious attributes, and come to grief? The Lord is
 > perfect in every respect, Yon know. His attributes, His form exquisite
 > and His benefaction unto us”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – AzhwAr again instructs his mind “Don’t ever leave emperumAn who has done us great favours”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the desire to not let go of emperumAn who favours him in all ways.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+irudIkESan – controlling my mind (which is the entrance for all my 10 senses)  
+empirAn – my saviour (who favoured me)
+
+citing an incident which is an example for his help,  
+ilangai – in lankA  
+arakkar kulam – for the clan of rAkshasas  
+murudu – most cruel rAvaNa  
+thIrththa – destroyed  
+pirAn – one who helped (the citizens)  
+amarar pemmAn – like nithyasUris (their leader)  
+emmAn – my lord who let me enjoy him (like nithyasUris enjoy him)  
+enRu enRu – meditating like this in many ways  
+nenjE! – oh mind!  
+therudiyAgil – if you are wise  
+vaNangu – see that you worship (him);
+
+this,  
+thiNNam – firmly  
+aRi – know  
+aRindhu – even after having such knowledge  
+marudiyElum – if you get disturbed (due to your unworthiness)  
+nambi – being complete in all qualities  
+paRpanAbanai – this great saviour who has divine lotus flower in his navel (which is the cause for everything)  
+vidEl kaNdAy – don’t let go of him – so says AzhwAr to his heart
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mind! Meditate upon emperumAn again and again, who is being the controller of my mind (which is the entrance for my 10 senses) and one who favours me like he favoured the citizens by destroying the cruel rAvaNa of the rAkshasa clan of lankA, who is my lord who let me enjoy him like the nithyasUris do; if you are wise, see that you worship him; you firmly know this and even after having such knowledge, if you get disturbed (due to your unworthiness), don’t let go of this great saviour who is being complete in all qualities and who has divine lotus flower in his navel (which is the cause for everything).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *irudIkESan empirAn* – emperumAn who is most generous in making me use the senses to know him, instead of letting me engage them in worldly pleasures and go astray.
+- *ilangai …* – How did he eliminate his attachment to his senses? Like in lankA, he destroyed the cruel rAvaNa et al with the help of vibhIshaNa et al (who too are born in the same clan).
+- *emmAn amarar pemmAn* – Not only he eliminated the attachment of my senses to worldly pleasures, he also let me enjoy him like the nithyasUris enjoy him. AzhwAr is saying so \[repeatedly\].
+- *therudiyAgil* – if you grasp this knowledge; he says this to the mind/heart, since mind is the entrance to grasp the knowledge.
+- *nenjE vaNangu* – if you really have the greatness of being the entry point for gyAna indhriyams (organs of knowledge) and knowledge, you fall at the divine feet of the one who favours you \[with such qualities\].
+- *thiNNam aRi* – You understand this firmly instead of superficially understanding it as said in an assembly.
+- *aRindhu* – knowing this is the goal; there is no separate goal to pursue.
+
+Further,
+
+- *marudiyElum vidEl kaNdAy* – You have a pichchu (maruL – agyAnam – ignorance); when you see his exceptional greatness, you would think “why should I insult him \[in the name of glorifying him\]?” and consider yourself unworthy and try to leave him; try to give that up.
+- *nambi paRpanAbanaiyE* – Are you going to eat sand leaving him \[saying – what else can you do in a worthy manner after leaving emperumAn\]? See his completeness of auspicious qualities; see his bodily beauty; you have already seen how he favoured us.
+</details>
 </details>
 </details>

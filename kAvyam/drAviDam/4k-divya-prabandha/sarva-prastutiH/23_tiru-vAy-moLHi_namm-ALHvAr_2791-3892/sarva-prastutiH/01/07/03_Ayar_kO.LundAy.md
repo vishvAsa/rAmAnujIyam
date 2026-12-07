@@ -1,7 +1,6 @@
 +++
 title = "०३ आयर् कॊऴुन्दाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५९ - ०३</summary>
 
 आयर् कॊऴुन्दा यवराल् पुडैयुण्णुम्,  
@@ -33,7 +32,7 @@ and all my delusion in this birth went away:
 गोवळरमगुवागि, अवरिन्द हॊडॆतवन्नुण्णुव आश्चर्यकारकनाद स्वामियन्नु, नन्न अनर्घरत्नवन्नु, ज्योतिस्वरूपनन्नु, परिशुद्धवाद अमृतवन्नु कुडिदुकुडिदु \(चॆन्नागि अनुभविसि\), नन्न भ्रान्तिरूपवाद \(अज्ञानदिन्द बन्द\) हुट्टु ऎम्ब मङ्कुतनवन्नु कडिदुहाकिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्राप्तं व्रजान्यतमतां प्रहृतं च गोपैर्
 आश्चर्य-चेष्टम् उपकारकम् अस्मदीयम् ।
@@ -43,7 +42,10 @@ and all my delusion in this birth went away:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-गोपालबालमपि गोपवशं निबद्धं माणिक्यभासमिह मायिसुधारसं मे । आपीयं सन्ततमहं हतवान् प्रमोहं मायाभवं प्रकृतिजं मम दुस्सहं तम् ॥
+गोपाल-बालम् अपि गोप-वशं निबद्धं  
+माणिक्य-भासम् इह मायि-सुधा-रसं मे ।  
+[[अपीय|आपीय]] सन्ततम् अहं [[हतर्वा|हतवान्]] प्रमोहं  
+माया-मयं प्रकृति-जं मम दुस्सहं तम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -151,7 +153,7 @@ The dazzling gem, the mystic Lord of wondrous deeds,
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:3. The Lord Śrīman Nārāyaṇa eliminated Nammāḻvār’s obstacles**
 
@@ -240,13 +242,9 @@ Nammāḻvār, in the first stanza abused the kevalars, who are all after the se
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ आय‌-गोपालकरिगॆ, कॊन्साय् - तिलकप्रायनागिद्दु, अवराल्-अवरिन्द, पुडॆयुण्णु म् - (नवनीतचौल्यादिगळिन्द) पॆट्टु गळन्नु तिन्नुव, मायरा (अदरिन्द अळलारम्भिसि ऎल्लरन्नू मोह गॊळिसुव) आश्चय्य भूतनादस्वामियन्नु, र्ऎमाणिक्य चोदिय्य-नन्न माणिक्य प्रकाशवुळ्ळवनन्नु, तूय अमुबै-परिशुद्धवाद अमृतस्वरूप 
-76 
-प्रथम शतक, 
-नन्नु, परुकिप्परुकि-सन्नतवागि सान माडि (अनुभविसि), ऎण्णॆ-नन्न मायप्पिनि-प्रकृति जन्यवाद जन्मसमृ 
-स्पदिन्द उण्टाद, मयरु- अज्ञानवन्नु, र्अु-नाशपडिसिदॆनु.
+प्र॥ आय‌-गोपालकरिगॆ, कॊन्साय् - तिलकप्रायनागिद्दु, अवराल्-अवरिन्द, पुडॆयुण्णु म् - (नवनीतचौल्यादिगळिन्द) पॆट्टुगळन्नु तिन्नुव, मायरा (अदरिन्द अळलारम्भिसि ऎल्लरन्नू मोह गॊळिसुव) [[आश्चय्य भूतनादस्वामियन्नु|आश्चर्यभूतनाद स्वामियन्नु]], र्ऎमाणिक्य चोदिय्य-नन्न माणिक्य प्रकाशवुळ्ळवनन्नु, तूय अमुबै-परिशुद्धवाद अमृतस्वरूप [[P76]] नन्नु, परुकिप्परुकि-[[सन्नतवागि सान माडि|सन्ततवागि पानमाडि]] (अनुभविसि), ऎण्णॆ-नन्न मायप्पिनि-प्रकृति जन्यवाद [[जन्मसमृ स्पदिन्द|जन्मसम्बन्धदिन्द]] उण्टाद, मयरु- अज्ञानवन्नु, र्अु-नाशपडिसिदॆनु.
 
-ता!! (आश्रितवात्सल्यदिन्द अवनु अमृतप्रायनागिद्दानॆन्दु अव नन्नु अनुभविसि आ अनुभवद स्वारस्यवन्नु हेळुत्तारॆ). गोपकुल तिलकनागि अवतरिसि आ गोपरिन्दलू पॆट्टुगळं तिन्दु अळुवष्टु आश्चय्य चेष्टितनागि माणिक्यवर्णनागि दिव्य तेजःप्रकाशवुळ्ळ परिशुद्धवाद अमृतस्वरूपनन्नु नानु सन्नतवागि (पानमाडि) अनुभविसि, नन्न जन्म सम्पन्धियाद अज्ञानवन्नु ध्वंसमाडिदॆनु. (अवन अनुभवदिन्दले सकलविरोधि निवृत्तियू आगुवुदॆन्दु तात्पर).
+[[ता!!|ता॥]] (आश्रितवात्सल्यदिन्द अवनु अमृतप्रायनागिद्दानॆन्दु अवनन्नु अनुभविसि आ अनुभवद स्वारस्यवन्नु हेळुत्तारॆ). गोपकुल तिलकनागि अवतरिसि आ गोपरिन्दलू पॆट्टुगळं तिन्दु अळुवष्टु [[आश्चय्य चेष्टितनागि|आश्चर्यचेष्टितनागि]] माणिक्यवर्णनागि दिव्य तेजःप्रकाशवुळ्ळ परिशुद्धवाद अमृतस्वरूपनन्नु नानु [[सन्नतवागि|सन्ततवागि]] (पानमाडि) अनुभविसि, नन्न जन्म [[सम्पन्धियाद|सम्बन्धियाद]] अज्ञानवन्नु ध्वंसमाडिदॆनु. (अवन अनुभवदिन्दले [[सकलविरोधि निवृत्तियू|सकलविरोधनिवृत्तियू]] आगुवुदॆन्दु [[तात्पर|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -254,5 +252,92 @@ Nammāḻvār, in the first stanza abused the kevalars, who are all after the se
 \(i\) Speaking about Gopālakṛṣṇa, in the last song, the Āḻvār had before him the entire panorama of His mysterious deeds and by merely meditating on them, he got all his accumulated nescience, born of age-long material contacts, eradicated in *toto*, root and branch.
 
 \(ii\) In the by-gone days, the Devas got nectar subject to various conditions. Even so, it is by no means comparable to the Āḻvār’s uninhibited and unrestricted Divine experience, drinking deep of that pure nectar which cleansed him thoroughly and rooted out his age-long sins sheathed in ignorance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आयर् कॊऴुन्ताय् अवराल् पुटैयुण्णुम्  
+मायप्पिराऩै ऎऩ् माणिक्कच्चोतियै  
+तूय अमुतै परुकिप् परुकि, ऎऩ्  
+मायप्पिऱवि मयर्वऱुत्तेऩे.  
+
+Ayar kozhundAi avarAl puDai uNNum mAyap pirAnai en mANikkac cOdiyai tUya amudaip parugip parugi, en mAyap piRavi mayarvaRuttEnE.
+
+"Being a child of the cowherds clan, He got beaten up by those cowherds for stealing butter; He provides wonderful help and support to everyone (He is full of wonderful leelA-s); He is my Shining Light, and one who has a wonderful brilliant form; He is the unblemished and insatiable Nectar; By enjoying Him constantly, I have got rid of all the ignorance accumulated over all my countless births."
+
+In this pASuram, AzhvAr declares that the continuous thought of emperumAn automatically removes the sorrows resulting from samsAra. SrImad TirukkuDandai ANDavan comments that this Nectar is something that can be enjoyed without any niyamam – there are no constraints or requirements of any [[P192]] kind to enjoy Him and think of Him and His leelA-s. There is no kAla niyamam, deSa niyamam or daSA niyamam (no constraint of time, place, state, or any other constraint). The sorrow that is removed is the ignorance about the bodysoul relationship, the desire for materialistic benefits, the ignorance of our eternal relationship with Him as that of the Seshan to the SeshI or the servant to the Lord, etc.; the benefit is the realization of the true nature of our eternal subservience to Him, and the realization that He is both the means and the end to be attained.
+
+svAmi DeSikan captures the essence of this pASuram through the phrase "nitya bhogya amRtasya" – Because He is the eternal and insatiable Nectar to be enjoyed (recall 'sevanam svAdu' at the tiruvAimozhi level) – tUya amudaip parugip parugi en mAyap piRavi mayarvu aRuttEnE. He is not just the Nectar that gives long life to the deva-s, but also the Nectar that destroys the ignorance of the jIva-s and their bondage to samsAra in this world. SrI UV points out that AzhvAr is singing BhagavAn's sarva-rasatvam (enjoyable in all aspects) in this pASuram – kozhundu (saundaryam or beauty), puDai uNDu (sauSIlyam or His ability to mix with everyone at their level), pirAn (vAtsalyam or His attachment to His children – the jIva-s like that of the mother cow to its calves), en mANikkac cOdi (aujvalyam – His eternal effulgence), etc. SrI PBA adds saulabhyam and ASrita pAratantRyam – His ease of attainability and His becoming subservient to His devotees (avarAl puDai uNNum mAyap pirAn). Every word of every pASuram – not just this pASuram, is full of Nectar.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – AzhwAr says that while sweetly enjoying emperumAn, his sorrows of this samsAram vanished.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says the humility shown by emperumAn towards his devotees in his avathArams is more enjoyable than the bliss enjoyed with paramapadhanAthan.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction. AzhwAr says “I did not surrender unto him seeking ulterior benefits; I did not surrender unto him for eternal kainkaryam; I desired to enjoy him seeing his sweet nature; the hurdles got eliminated themselves”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr censured kEvalars who seek out self-enjoyment (in the first pAsuram); he explained the attitude of bhagavAn towards his pure devotees (in the second pAsuram); When asked which category he belongs to, AzhwAr replies “I am not a prayOjanAntharaparan (one who seeks out ulterior benefits); I cannot be clearly identified as ananyaprayOjanan (one who purely desires kainkaryam); I simply enjoyed him and he eliminated my hurdles”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ayar – for the cow-herd boys  
+kozhundhAy – being the leader  
+avarAl – (for stealing butter etc) by those  
+pudaiyuNNum – beaten  
+mAyap pirAnai – performing amazing acts (such as crying due to being beaten etc) and giving them joy  
+en mANikkach chOthiyai – one who presented his (well polished) carbuncle-like radiantly shining form (due to his being submissive towards cow-herd boys) for me  
+thUya amudhai – pure nectar (which is not mixed with supremacy and only presenting simplicity)  
+parugip parugi – eternally enjoying  
+en – (just like for the one who drinks milk as a medicine will be cured of indigestion) my  
+mAyam – that which is caused by prakruthi  
+piRavi – due to the birth  
+mayarvu – ignorance  
+aRuththEn – finished
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being the leader of the cow-herd boys, he got beaten by them (for stealing butter etc) and performed amazing acts (like crying like a helpless child after getting beaten) and thus presented his carbuncle-like radiantly shining form to me. By eternally enjoying that pure nectar (which is not mixed with even a tinge of supremacy), I eliminated my ignorance that was due to my birth (in this material realm) which was caused by prakruthi (material activities etc).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ayar kozhundhAy* – Previously, his primary nature among the cow-herds was explained; here his being the singular focus is explained, i.e., they are the root and he is the tender leaf – when the cow-herd boys graze the cows in the forest and become tired, kaNNan emperumAn‘s face will show the fatigue, just like when the root lacks water, the leaf will reflect that.
+- *avarAl pudaiyuNNum* – being beaten by them – irrespective of being men or women, all of them beat krishNa – all the men and women of the five lakh families of AyarpAdi (gOkulam) had so much control over him. As bhattar says “they used to beat kaNNan using the churning staff, casually”.
+- *mAyap pirAnai* – sarvEsvaran who is avAptha samasthakAman (having no unfulfilled desires), born in the cow-herd clan as if he is missing something, unable to sustain himself without that (butter) which was touched by his devotees, stealing it since that was not readily given to him, unable to complete the task properly, being caught red-handed and being beaten – AzhwAr meditates on this and becomes amazed at emperumAn‘s qualities.
+- *en mANikkach chOthiyai* – Just a like a carbuncle shines more with more polishing, the more he gets beaten, more his glories become multi-fold.
+- *en* – the one who gave me that radiance as full fledged meals (full enjoyment).
+- *thUya dparugip parugi* – that nectar churned out of kshIrAbdhi (milk-ocean) for dhEvas was restricted to dhEvas and was given only once. This nectar (bhagavAn) is consumable by all as many times as they desire.
+- *en mAyap piRavi mayarvu aRuththEnE* – I eliminated the ignorance (with the impressions) that came out of amazing birth – birth is amazing because it is different for different persons (and even for the same person in different births).
+- *mayarvaRuththEnE* – Because he is the one who is enjoying the results as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I am unable to bear this life in samsAram) , he says he eliminated them.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ ऒडुङ्गववन् कण्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१० - ०९</summary>
 
 ऒडुङ्ग अवऩ्कण्--ऒडुङ्गलु मॆल्लाम्  
@@ -29,7 +28,7 @@ when you leave your body you will join him:
 अवनल्लिये अडगिहोगु. निन्नॊळगॆ अडगिसिट्टुकॊण्डिरुवुदॆल्लवन्नू बिट्टुबिडु \(तॊलगिसु\). अनन्तर देहवन्नु नीगुव कालक्कॆ ऎदुरुनोडुत्तिरु. \(भगवन्नानस्मरणॆ माडुत्तिरु\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तस्मिन् प्रवणतां नीते
 सर्व-सङ्कोच-मोचनम् ।
@@ -39,7 +38,8 @@ when you leave your body you will join him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आश्रिते च त्वया तस्मिन्नश्यन्ति प्रतिबन्धकाः । शरीरत्यागकालन्तु प्रतीक्षस्व ततः परम् ॥
+[[आते च या तस्सिन्न शनि प्रतिबकाळि|आश्रिते च त्वया तस्मिन् नश्यन्ति प्रतिबन्धकाः]] ।  
+शरीर-त्याग-कालं तु [[प्रतिक्षस|प्रतीक्षस्व]] ततः परम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -136,7 +136,7 @@ Once you (realise your true relationship with God, He, as the Proprietor and you
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:9. When surrender to the Lord, the hurdles will be vanished**
 
@@ -236,16 +236,146 @@ In another occasion, Embhār, the great Saint of the Śrīvaiṣṇava order gav
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र अर्व कण्. आ सवे श्वरनल्लि, ऒरु-सक्तनादरॆ, ऒडुलुम ऎल्लाम्-ज्ञानसङ्कोचादि दोषगल्ला, निडुम” बिट्टु होगुववु. निन्नु-मत्तू, आ 
-शरीरवन्नु, एडुव प्रॊदु बिट्टुहोगुव 
-कालवन्नु, ऎण्- स्मरिसुत्तिरु (निरीक्षिसुत्तिरु)
+(९) ऒडु वष९क-ऒडुलुमॆल्लान,  
+विडुववन्नु माक्कॆ पिडुवर प्रॊद ॥
 
-ता॥ अवनन्नु आश्रयिसिदरॆ ज्ञानसम्पादि दोषगळॆल्ला ताव नाशवन्नु हॊन्दुववु. अनर शरीरगकालवन्नु निरीक्षॆ सुत्तिरु, 
-द्वितीय दशक.
+**ता॥** अवनन्नु आश्रयिसिदरॆ [[ज्ञानसम्पादि|ज्ञान-सङ्कोचादि]] दोषगळॆल्ला [[ताव|तावे]] नाशवन्नु हॊन्दुववु. [[अनर|अनन्तर]] [[शरीरगकालवन्नु|शरीर-त्याग-कालवन्नु]] [[निरीक्षॆ सुत्तिरु|निरीक्षिसुत्तिरु]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As soon as the body drops off, salvation, sure and certain, waits at the door of one who entrusts oneself to the Lord’s keeping, with the spiritual awakening, as above.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऒटुङ्क अवऩ्कण् ऒटुङ्कलुम् ऎल्लाम्  
+विटुम्; पिऩ्ऩुम् आक्कै विटुम्पॊऴुतु ऎण्णे.  
+
+oDu’nga avan kaN oDu’ngalum ellAm viDum pinnum Akkai viDum pozhudu eNNE.
+
+"avan kaN oDu’nga, oDu’ngalum ellAm viDum; pinnum Akkai viDum pozhudu, eN." - When you devote your thought, word and deed to Him, all your karma-s will be removed from you; then, until your prArabdha karma-s (those karma-s that have already started giving fruits) are exhausted and your soul leaves your body, keep meditating on Him.
+
+svAmi DeSikan describes the key guNa sung in this pASram as "sa'nkoca unmocakatvAt" (oDu'ngalum ellAm viDum) - because He frees us from all the limitations to His kai'nkaryam. "avan kaN oDu'nga, ellA oDu'ngalum viDum" - Once we turn the three instruments (namely uLLam, urai and Seyal) towards Him, He removes all the enemies to bhagavat kai'nkaryam that we encounter, such as our sins, our ignorance (avidyA), etc. avidyA or ignorance is the lack of realization that we are eternally subservient to Him, tae lack of realization of our role as a jIva - to be performing eternal kai'nkaryam to Him, and the lack of realization that He is the only Goal to be attained, and that He alone is the means to attain Him. Meditating on His kalyANa guNa-s will automatically lead to the intense desire to perform kai'nkaryam to Him. LakshmaNa declares: aham asya avarah guNaih dAsyam upAgatah - It is my sa'nkalpam to perform kai'nkaryam to RAma because of His kalyANa guNa-s.
+
+All the obstacles to attaining Him - such as avidyA, karma, etc. are not natural [[P88]] attributes of the self; if we resort to Him by turning the karaNa-s - our thought, word and deed - towards Him, these obstacles disappear automatically. If we devote our thought, word and deed in His kai'nkaryam, then once the body falls, moksham is guaranteed - Akkai viDum pozhudu eN - once we get control of our karaNa-s, we should eagerly look forward to the time that our body falls, so that we attain Him.
+
+Again, all that is needed from us is the control of the three karaNa-s of thought, word and deed, and diversion of these towards Him. He takes care of the rest in attaining Him. This is available to everyone who has controlled the three karaNa-s and turned them towards Him, and so He is sarva saman and sarva yogyan – One who can be attained by all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In this ninth pAsuram, nammAzhwAr says that by approaching emperumAn the hurdles which stop us from reaching emperumAn will be destroyed. It is only delayed until the end of this body/life.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr explains the removal of hurdles which is the result of worshiping emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In this ninth pAsuram – Though worshiping emperumAn is easy, aren’t the anAdhikAla sanchithamAna avidhyA etc (ignorance, vAsanA, ruchi, karmA etc which are accumulated since time immemorial) hurdles for worshiping emperumAn? For having the thought “let us worship him” we only need sukrutham (virtue). By engaging in worshiping emperumAn due to that sukrutham, the hurdles will be eradicated fully.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+ninth pAsuram – In the previous 2 pAsurams, nammAzhwAr explained that one should not shy away from emperumAn since everyone is eternally related to emperumAn (pAsuram 7) and worshiping him is by engaging the senses given by him in his service (pAsuram 8). Are we not worshiping him due to lack of knowledge? We are actually not serving him due to our hurdles. nammAzhwAr says that by approaching emperumAn, the hurdles will go away.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avan kaN – unto the master  
+odunga – being bound to him as per apruthak sidhdham (inseparable aspect)  
+odungalum – Contraction of AthmA’s  knowledge etc  
+ellAm – the cause for such contraction such as avidhyA (ignorance) etc  
+vidum – will leave, will be eradicated  
+pinnum – After that, as explained in mahAbhAratham “*kruthakruthyA pradhIkshanthE*” (those learned persons who have completed all that is to be done and expecting).  
+Akkai – the remaining life of the current body  
+vidum pozhudhu – end  
+eN – look out for it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As one gives up everything unto the master (bhagavAn), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
+
+It is explained as “*Akkai vidumpozhudhu eNNa vENumO*” (should we think about him at the end of our life?) Also, some explain this as a part of bhajanam (worshiping or more specifically bhakthi yOgam) saying “subsequently, think about him while giving up your life”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+By engaging our senses in his kainkaryam always, all hurdles will be removed. After that, please wait until the current body dies – that is how long it takes to attain the ultimate result.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *odunga avan kaN* – By you (jIvAthmA) who are prakArabhUtha (attribute/mode) becoming part of (approaching) bhagavAn who is prakAri (substratum for all such jIvAthmAs). Here becoming part of him is explained as giving up svAthanthriyam (independence), accepting oneself as fully subservient to him.
+- *odungalum ellAm vidum* – When what is prAptham (apt/deserving) is pursued, aprAptham (inapt/undeserving) will be eradicated. When what is appropriate for the true nature is pursued, hurdles which are inappropriate for the true nature of jIvAthmA will naturally leave. “*odungal*” indicates that this independence is not natural for jIvAthmA. It can also be considered that “*odukkal*” became “*odungal*” – *odukkal *indicates binding jIvAthmA‘s senses in worldly pleasures.
+- *ellAm vidum* – avidhyA (ignorance), karmA (action/reaction), vAsanA (impressions), ruchi (taste) etc will all be removed. Remember periya thiruvandhAdhi pAsurams 54 “*vAnO maRikadalO*” (where did my sins go after pursuing kaNNan emperumAn) and 59 “*mAdE varappeRuvarAmenRE valvinaiyAr*” (Will great sins come close to me anymore?) If all hurdles leave him, what does he do?
+- *pinnum Akkai vidum pozhudhu eNNE* – Instead of staying calm thinking “being confident of the upAsanam(devotion), the result will come”, one would anxiously be thinking “since all hurdles are removed,  when would this body fall and achieve the ultimate result without any further obstruction”. Just like a beloved would clean herself of sweat etc and be prepared to engage with her beau, jIvAthmA will wait for the removal of the material body to engage with emperumAn (in parampadham). ANdAL too decorated herself and said in nAchchiyAr thirumozhi 8.7 “*kongai mEl kungumaththin kuzhambazhiyap pugundhu oru nAL thangumEl ennAvi thangum*” (When emperumAn comes and embraces me such that the sandalwood paste applied on my bosom is effectively useful, my life will be sustained) and waited for emperumAn. As explained in thiruviruththam 1 “*azhukkudambu*” (dirty/material body), when will this body be removed and the ultimate result be achieved? As explained in  mahAbhAratham “*krutha kruthyA: … mruthyum priyamivAthidhim*” (one who has performed what is to be done, waits eagerly for mruthyu dhEvathA – the dhEvathA for death). *krutha kruthyA:* means one who has accepted that emperumAn is the means to achieve him (pursued the sidhdhA sAdhanam – established means). This is explained in  mahAbhAratham also as “those who know krishNa truly, are the ones who have performed all that is needed to be performed”. Once on ayanam (varusha pravEsam – new year day), kunRaththu jIyar approached emperumAnAr and worshiped his lotus feet. At that time emperumAnAr says “singappirAn! today is an ayanam”. jIyar does not understand the emotions of emperumAnAr and looks at him curiously. emperumAnAr says “Once it is sure that the ultimate result will be achieved at the end of this life, a year of those days of waiting is gone! Isn’t this a happy aspect to celebrate for you?” Another time, embAr gives a different view point for this – “When the cause of this samsAram, i.e. avidhyA etc is eradicated, wouldnt the effect, i.e. the body be naturally eradicated? Wouldn’t the result be accomplished surely? So, what is there to worry about the eradication of this body?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. nammAzhwAr explains the removal of hurdles which is the result of worshiping emperumAn.
+
+*odunga avan kaN odungalum ellAm*  
+*vidum pinnum Akkai vidum pozhudhu eNNE*
+
+As one gives up everything unto the master (bhagavAn), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**नौवां पासुरम:** नम्माळ्वार बतला रहे हैं कि भगवान की आराधना से भव बाधायें मिट जाती हैं।
+
+*ओडुन्ग अवन् कण् ओडुन्गलुम् एल्लाम्  
+विडुम् पिन्नुम् आक्कै विडुम् पोळुदु एण्णे*
+
+सर्वस्व भगवान को समर्पण करने से अविद्या मिट जाती है, और आत्म ज्ञान असीम हो जाता हैं।  इसके पश्चात भगवान की शरणागति कर इस जीवन के अंत में ही उनके कैंकर्य की प्रार्थना कर सकतें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। ऎम्बॆरुमाऩै वणङ्गुवदाल् एऱ्पडुम् विरोदि निव्रुत्तियै अरुळिच्चॆय्गिऱार्।
+
+*ऒडुङ्ग अवऩ् कण् ऒडुङ्गलुम् ऎल्लाम्*  
+*विडुम् पिऩ्ऩुम् आक्कै विडुम् पॊऴुदु ऎण्णे*
+
+ऎम्बॆरुमाऩिडत्तिले मूऴ्गवे आत्माविऩ् ञाऩम् मुदलियवैगळिऩ् सुरुक्कमुम्, अवित्यै मुदलियवैगळ् ऎल्लाम् विट्टुक् कऴियुम्। पिऩ्ऩैयुम् इन्द उडलिऩ् मुडिवै ऎदिर्बार्त्तिरु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 9:**  
+नम्माऴ्वाररु ऎंपॆरुमानरन्नु पूजिसि, आराधिसुवुदरिंद नम्म तॊंदरॆगळु हेगॆ दूरवागुत्तवॆ ऎंदु विवरिसिद्दारॆ.  
+  
+**ऒडुङ्ग अवन्कण् ऒडुङ्गलुम् ऎल्लाम्  
+विडुम् पिन्नुम् आक्कै विडुम् पॊऴुदु ऎण्णे॥**  
+  
+भगवंतनिगागि बेरॆदॆल्लवन्नू बिट्टु, आ ऒडॆयनिगागि नम्मन्नु नावु समर्पिसिकॊंडरॆ, अविद्या (अज्ञान) वु दूरवागि, आत्मद संकुचित मनोभाववु निवारिसल्पडुत्तदॆ. इदु आद नंतर, नावु ऎंपॆरुमानरल्लि शरणागि , ई जीवनद कॊनॆयल्लि अवर कैंकर्‍यगळन्नु माडबहुदागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** भगवानुडिनि आराधिंचडं वल्ल तॊलगे अड्डंकुल निवारण गुरिंचि नम्माळ्वार् विवरिस्तुन्नारु.
+
+ऒडुंग अवन् कण् ऒडुंगलुं ऎल्लां  
+विडुं पिन्नुं आक्कै विडुं पॊळुदु ऎन्ऱे
+
+भगवानुडिकि शरणागति चेसिन तरुवात अज्ञानमु तॊलगि आत्म  ज्ञानं विकसिस्तुंदि.  आ तरुवात, ताननु तानु भगवानुडिकि समर्पिंचुकॊनि ई शरीरमु विडिचिन तरुवात नित्य कैंकार्यान्नि प्रसादिंचमनि वेडुकोवच्चु.
+</details>
 </details>
 </details>

@@ -2,7 +2,6 @@
 title = "+०७ तिरुप्पळ्ळिय्-ऎऴुच्चि तॊण्डरडिप्पॊडि-आऴ्वार् ९१७-९२६"
 
 +++
-
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS070, English).*
@@ -578,6 +577,538 @@ The Naamaangitham of ThoNDaradippodi is the same as in ThiruppaLLiyezucchi is ve
 [[P43]] ThirupaLLiyezucchi Paasura vyAkhyAnam sampoorNam SrI Godharanga ParabrahmaNE Nama: ThoNDardippodi AzhwAr ThiruvadigaLE SaraNam, Srimate Sri Laksminrisimha Divya Paduka Sevaka SrivaNN Satakopa Sri Narayana Yatindra Mahadesikaya Nama: Daasan, Oppiliappan Koil Varadachari Sadagopan
 </details>
 
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+srIranganAthan is the object of glorification of thiruppaLLiyezhuchchi dhivya prabandham which was compiled by thoNdaradippodi AzhwAr (bhakthAngri rENu).
+
+periya perumAL (srIranganAthan) – srIrangam
+
+thoNdaradippodi AzhwAr – thirumaNdangudi
+
+In a beautiful grantham named AchArya hrudhayam, in chUrNikai 85, azhagiya maNavALa perumAL nAyanAr highlights the mahAthmAs (great souls) who sung suprabAtham (auspicious songs to wake some one up) for emperumAn to wake him up. He brings out the glories of nampAduvAn (a dedicated devotee of thirukkuRungudi malai nambi) in comparing him with viswAmithra, periyAzhwAr (vishNuchiththa) and thoNdaradippodi AzhwAr (thuLasi bruthyar – one who maintained thuLasi gardens to make garlands for emperumAn) due to him singing suprabAtham to emperumAn. mAmunigaL brings out the details for the crisp words of nAyanAr.
+
+viswAmithra rishi woke srI rAma up with an auspicious slOka (srI rAmAyaNam, bAla kANdam – 23.2) which is well-known to everyone.
+
+*kausalyA suprajA rAma pUrvA sandhyA pravarththathE \|*  
+*uththishta narasArdhUla karththavyam dhaivamAhnikam \|\|*
+
+*கௌஸல்யா ஸுப்ரஜா ராம பூர்வா ஸந்த்யா ப்ரவர்த்ததே \|*  
+*உத்திஷ்ட நரசார்தூல கர்த்தவ்யம் தைவமாஹ்நிகம் \|\|*
+
+Oh rAma who is the dear son of kausalyA! It is early morning now. Oh tiger amongst men! Wake up and engage in auspicious morning rituals.
+
+periyAzhwAr wakes kaNNan emperumAn up in his periyAzhwAr thirumozhi 2.2.1.
+
+*aravaNaiyAy AyarERE! ammamuNNath thuyilezhAyE…* *அரவணையாய் ஆயரேறே! அம்மமுண்ணத் துயிலெழாயே…*
+
+Oh bull amongst the cowherd boys who was originally lying down on AdhisEsha! wake up and get ready to eat.
+
+thoNdaradippodi AzhwAr compiled a whole prabandham named thiruppaLLiyezhuchchi to wake srIranganAthan up. thoNdaradippodi AzhwAr was fully focussed on srIranganAthan and served him by maintaining a garden and making garlands for him.
+
+For thiruppaLLiyezhuchchi, we currently have 2 vyAkyAnams. First one written by nanjIyar and subsequently another one written by periyavAchchAn piLLai.
+
+nanjIyar
+
+periyavAchchAn piLLai – thiru sanganallUr
+
+**vyAkyAnam for thaniyans** have been provided by piLLai lOkam jIyar.
+
+piLLai lOkam jIyar
+
+puththUr krishNaswamy iyengar has given detailed explanations for the available vyAkyAnams in his publishing of this dhivya prabandham vyAkyAnams. With the help of all of these and the mercy of emperumAn, AzhwArs, AchAryas and [asmadhAchAryan](http://ponnadi.blogspot.in/p/acharyan.html), we will see the english translation for this wonderful dhivya prabandham.
+
+- thaniyans
+- [avathArikai (Introduction)]( "thiruppaLLiyezhuchchi – Introduction (avathArikai)")
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+
+---
+
+thaniyans
+
+ 
+
+ 
+
+periya perumAL – srIrangam
+
+thoNdaradippodi AzhwAr – srIrangam
+
+**Based on introduction given by nanjIyar and periyavAchchAn piLLai  
+
+nanjIyar‘s introduction**
+
+As mentioned in “*anAdhi mAyayA supthO yadhA jIva: prabudhyathE” (அநாதி மாயயா ஸுப்தோ யதா ஜீவ: ப்ரபுத்யதே* – when the jIvAthmA awakes from the sleep of ignorance) , periya perumAL blesses vipranArAyaNan out of his causeless mercy and wakes him up from ignorance. Being blessed with divine knowledge, AzhwAr realizes that periya perumAL is both prApyam (goal) and prApakam (means) and reveals the same through thirumAlai. After that, wanting to serve periya perumAL, AzhwAr sings thiruppaLLiyezhuchchi to wake emperumAn up (roles reversed now – first emperumAn woke AzhwAr up and now AzhwAr wakes emperumAn up).
+
+Once it is understood that goal and means are bhagavAn only, naturally one will constantly meditate on and enjoy bhagavAn‘s divine sleep, divine assembly and ones own kainkaryam by preparing garlands to bhagavAn. ANdAL nAchchiyAr enjoyed this aspect in thiruppAvai 23  “*mArimalai muzhainjil” (மாரிமலை முழைஞ்சில்*). nammAzhwAr established ultimate kainkaryam to bhAgavathas in thiruvAimozhi 8.10 decad “*nedumARkadimai” (நெடுமாற்கடிமை*), instructed the essential principles for the people of this world in thiruvAimozhi 9.1 decad “*koNda peNdir makkaL” (கொண்ட பெண்டிர் மக்கள்*) and revealed his great desire to serve emperumAn after waking him up in thiruvAimozhi 9.2.3 pAsuram “*kidantha nAL kidanthAy” (கிடந்த நாள் கிடந்தாய்*). viswAmithra rishi also woke srI rAma up as mentioned in srI rAmAyaNam, bAla kANdam – 23.2 “*kausalyA suprajA rAma* …” (*கௌஸல்யா ஸுப்ரஜா ராம* …). Along the same lines,  thoNdaradippodi AzhwAr also observes the beauty of periya perumAL waking up and wanting to serve him, sings thiruppaLLiyezhuchchi.
+
+Adhithya (sun) appears in the udhyagiri (mountain in the eastern side). Giving up their pride, dhEvAthAs and kings arrive at the south side of the temple with raw-materials required for [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html). Seeking out for the merciful vision of emperumAn, they push each other and stand infront of emperumAn. AzhwAr too requests emperumAn (who is the protector of all, husband of srImahAlakshmi, one who is very attached to his devotees and one who is approachable by all) to engage him in his kainkaryam. Just like some people will show their kids and earn their livelihood, AzhwAr shows the presence of dhEvathAs  (who are looking for material benefits) and request his desires (kainkaryam) to be fulfilled.
+
+Thus ends nanjIyar‘s introduction to this dhivya prabandham.
+
+**periyavAchchAn piLLai ‘s introduction**
+
+thoNdaradippodi AzhwAr initially being ignorant about svarUpa (true nature of oneself), upAya (means) and purushArththa (goal), considering his dhEham (body) as AthmA (himself), was engaged in wordly pleasures and also engaged his acquaintances to be like that. periya perumAL, out of his causeless mercy, revealed his divine beauty to AzhwAr, eradicated AzhwAr’s worldly desires and stimulated AzhwAr’s attraction towards him. AzhwAr too, approaches periya perumAL with the intent of serving him. But periya perumAL (being [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)), does not physically interact with him and just stays lying down.
+
+But him lying down (pretending to be sleeping) does not mean that perumAL ignores AzhwAr since AzhwAr is dear to him. As emperumAn is sudhdha sathvam (pure goodness), it cannot be said that perumAL is lying down due to indigestion or due to thamO guNam (laziness/lethargy). But it is due to to AzhwAr
+
+- being fully realized about the inappropriate state of material existence for the true nature of jIvAthmA,
+- being fully realized about the true nature of jIvAthmA which is to be a servitor of bhAgavathas
+- having full knowledge about matter and soul
+- having full control over his own senses
+- having no attachment towards other upAyams such as karma, gyAna, bhakthi yOgams, etc
+
+periya perumAL is lying down in srIrangam meditating on getting a dear devotee like AzhwAr, considering his own greatness which reformed AzhwAr and thinking about how to bring all other jIvAthmAs to the same level of AzhwAr.
+
+Just like srI rAma never had good sleep while being separated from sIthA pirAtti, periya perumAL also was having sleepless times when not having AzhwAr as his devotee. But once, AzhwAr became fully devoted to perumAL, perumAL also started sleeping peacefully. Since AzhwAr is so attached to kainkaryam and cannot think about anything else, just like viswAmithra woke srI rAma up (we have already seen “kausalyA suprajA rAma” slOkam), sIthA pirAtti woke srI rAma up as mentioned in srI rAmAyaNam, sundhara kANdam 38.25 “*samayA bOdhitha: srImAn” (ஸமயா போதித: ஸ்ரீமாந்*) and ANdAL woke kaNNan emperumAn up in thiruppAvai 17 “*umbar kOmAnE uRangAthezhundhirAy” (உம்பர் கோமானே உறங்காதெழுந்திராய்*), AzhwAr to wakes periya perumAL up saying “*arangaththammA paLLiyezhuntharuLAyE” (அரங்கத்தம்மா பள்ளியெழுந்தருளாயே*) in this prabandham and requests emperumAn to engage him in kainkaryam to bhAgavathas in the end saying “*thoNdaradippodiyennum adiyanai aLiyanenRaruLi unnadiyArkku AtpaduththAy” (தொண்டரடிப்பொடியென்னும் அடியனை அளியனென்றருளி உன்னடியார்க்கு ஆட்படுத்தாய்*).
+
+The reason for AzhwAr forcefully waking emperumAn up to engage in kainkaryam is because, AzhwAr knows that kainkaryam (service) for the full pleasure of emperumAn is the ultimate goal. iLaiya perumAL (lakshmaNa) said “*aham sarvam karishyAmi jAgrathas svapathascha thE*” (*அஹம் ஸர்வம் கரிஷ்யாமி ஜாக்ரதஸ் ஸ்வபதஸ்ச தே*) in srI rAmAyaNam, ayOdhyA kANdam 31.25 – I will do all types of service to you while you are awake and sleeping. nammAzhwAr said in thiruvAimozhi 3.3.1 “*ozhivil kAlamellAm udanAy manni…” (ஒழிவில் காலமெல்லாம் உடனாய் மன்னி…*) – one should do all kainkaryams at all places, all times, all aspects and that too purely for his pleasure only as mentioned in thiruvAimozhi 2.9.4 “*thanakkEyAga enaikkoLLumIdhE” (தனக்கேயாக எனைக்கொள்ளுமீதே*) – engage me in your service only, purely for your own pleasure.  Even while doing, kainkaryam should be done after receiving the orders from emperumAn as iLaiya perumAL requests srI rAma in srI rAmAyaNam, AraNya kANdam 1.57 “*kriyathAmithi mAm vadha” (க்ரியதாமிதி மாம் வத*) – you order me to construct the hut (which is pleasing to you and sIthA pirAtti). AzhwAr too says to emperumAn in thiruvAimozhi 8.5.7 “*mugappE kUvip paNi koLLAy” (முகப்பே கூவிப் பணி கொள்ளாய்*) – call me in the front and engage me in your kainkaryam. Thus, AzhwAr wakes emperumAn up informing him that the day has dawned and requesting him to engage him in kainkaryams.
+
+Finally, periyavAchchAn piLLai, highlights the difference between thirumAlai and thiruppaLLiyezhuchchi. Let us see them now.
+
+- In thirumAlai, perumAL woke AzhwAr (who has been in samsAram since time immemorial) up from ignorance. Here, AzhwAr wakes perumAL (who is mesmerized due to great love towards AzhwAr) up.
+- In thirumAlai, AzhwAr glorifies vAchika kainkaryam (45 – *punkavithaiyElum empirARkiniyavARe* – performing service by singing, speaking, etc). Here, AzhwAr glorifies kAyika kainkaryam (10 – *thodaiyoththa thuLavamum kUdaiym polinthu thOnRiya* *thOL* – performing physical kainkaryam like maintaining flower gardens, making garlands, etc).
+- In thirumAlai, he received the kainkaryam which is dear to emperumAn (45 – *empirARkiniyavARe).* Here, he prays for kainkaryam which is dear to bhAgavathas (10 – *adiyArkkAtpaduththAy).*
+- In thirumAlai, emperumAn‘s efforts are highlighted (in reforming AzhwAr). Here, the results of such efforts are highlighted.
+- In thirumAlai, AzhwAr requests emperumAn to acknowledge and bless him (37 – *eLiyathOraruLumanRE enthiRaththu*). Here, he matures and desires for more glories to emperumAn (9 – *avarkku nALOlakkamaruLa*).
+
+Thus ends periyavAchchAn piLLai‘s introduction to this dhivya prabandham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम्</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+SrI maNavALa mAmunigaL beautifully reveals the glory of thoNdaradippodi AzhwAr in the eleventh pAsuram of upadhEsa raththinamAlai:
+
+*manniya sIr mArgazhiyil kEtai inRu mAnilaththIr  
+ennidhankku ERRam enil uraikkEn – thunnu pugazh  
+mAmaRaiyOn thoNdaradippodi AzhwAr piRappAl  
+nAnmaRaiyOr koNdAdum nAL*
+
+Oh people of this world! I will tell you all the greatness of this *kEttai* day in mArgazhi, which has the greatness of being a SrIvaishNava month. Listen to me. This is the day which is celebrated by experts in vEdhas such as emperumAnAr (SrI rAmAnuja) as being the day on which thoNdaradippodi AzhwAr, who knew the meaning of vEdhas and who involved himself completely in it, especially being a servitor of emperumAn’s devotees alone, was born.
+
+SrI azhagiya maNavALap perumAL nAyanAr (one of our pUrvAchAryas) shows in the 85^(th) chUrNika (aphorism) of AchArya hrudhayam that among those who sang *suprabhAtham* (beautiful song sung early in the morning) on emperumAn to wake him up from his *yOganidhrA* (meditative sleep (while the body may be at rest, the mind is very much aware of all the happenings)), he calls thoNdaradippodi AzhwAr as *thuLasIbhruthyar* (one who is very fond of carrying out service with thuLasi, to emperumAn). This stems from the fact that thoNdaradippodi AzhwAr called himself in his *thirumAlai* prabandham “*thuLabaththoNdAya thol sIrth thoNdaradippodi ennum adiyanai*” (the servitor who carries out service with thuLasi). thiruppaLLiyezhuchchi is the greatest prabandham which wakes up emperumAn from his *yOganidhrA.*
+
+The simple explanation for this prabandham is being written with the assistance of the commentaries of our pUrvAchAryas.
+
+\*\*\*\*\*
+
+**thaniyans**
+
+*thamEva mathvA paravAsudhEvam  
+rangESayam rAjavadharhaNIyam  
+prAbOdhikIm yOkrutha sUkthimAlAm  
+bhakthAngrirENum bhagavanthamIdE*
+
+I extol thoNdaradippodi AzhwAr who gave the garland of verses, waking up *periya perumAL* (emperumAn in idol form at SrIrangam) who has auspicious qualities such as wisdom, who is reclining on the mattress of AdhiSEshan (serpent), who is worshipped like a king and who is the paravAsudhEva in SrIvaikuNtam.
+
+*maNdangudi enbar mAmaRaiyOr manniya sIr  
+thoNdaradippodi thonnagaran – vaNdu  
+thiNarththa vayal thennarangaththammAnai paLLi  
+uNarththum pirAn udhiththa Ur*
+
+Experts in vEdhas say that thirumaNdangudi is the place where thoNdaradippodi AzhwAr incarnated. The AzhwAr has done us a great benefit by waking up periya perumAL who is reclining in thiruvarangam, which is surrounded by fields which are full of swarms of beetles.
+
+\*\*\*\*\*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः  श्रीमते शठःकोपाय  नमः   श्रीमते रामानुजाय  नमः   श्रीमत् वरवरमुनये नमः
+
+मुदलायिरम्
+
+श्री मणवाळ मामुनिगळ् अपनी उपदेश रत्नमालै के ११ वे पाशुर में तोण्डरडिप्पोडि आळ्वार् (भक्तांघ्रिरेणू आळ्वार्) के बारे मैं बहुत ही सुन्दर ढंग से बतला रहे है ।
+
+“मन्निय सीर् मार्गळियिल् केटै इन्ऱु मानिलत्तीर्
+
+एन्निदन्क्कु एट्रम् एनिल् उरैक्केन् – तुन्नु पुगळ्
+
+मामऱैयोन् तोण्डरडिप्पोडि आळ्वार् पिऱप्पाल्
+
+नान्मऱैयोर् कोण्डाडुम् नाळ् ।“
+
+इस पाशुर में श्री मणवाळ मामुनिगळ् कह रहे है “हे इस जगत के लोगों सुनो मै तुम्हे इस मार्गळि मास, जो वैष्णव मास की महत्ता रखता है, उसका महत्व बतलाता हूँ। यह दिन सम्प्रदाय विद्वानों, वेदों के ज्ञाता जैसे एम्पेरुमानार (भगवत रामानुज स्वामीजी), के द्वारा तोण्डरडिप्पोडि आळ्वार् (भक्तांघ्रिरेणू आळ्वार्) के, प्राकट्य दिवस के रूप में मनाते आ रहे है।  तोण्डरडिप्पोडि आळ्वार्, जो सारे वेदों के ज्ञाता थे, और उन्ही के मनन में मग्न रहते थे।  तोण्डरडिप्पोडि आळ्वार् ख़ास तौर से, स्वयं को श्रीमन्नारायण के भक्तों का दास मानते थे।
+
+श्री अळगिय मणवाळप् पेरुमाळ् नायनार् (हमारे पूर्वाचार्यों में एक) ने अपनी रचना आचार्य हृदयम की ८५ वि चूर्णिका (छोटे छंद) में कह रहे है की, नित्य प्रातः भगवान् श्रीमन्नारायण को सुन्दर सुप्रभातम गाकर उनको योग निद्रा (योग निद्रा उसे कहते जहाँ शरीर सुप्तावस्था में रहता है, पर अपने आस पास घटित सारी बातों का ध्यान रहता है याने मन बुद्धि से जाग्रत अवस्था) से जगाने वाले तोण्डरडिप्पोडि आळ्वार् (भक्तांघ्रिरेणू आळ्वार्) को  तुळसीभ्रुत्यर् (भगवान् श्रीमन्नारायण की तुलसी सेवा में रूचि रखने वाले) नाम से भी जानते है।
+
+यह बात तोण्डरडिप्पोडि आळ्वार् अपने तिरुमलै प्रबन्धम् में अपने लिये स्वयं कह रहे है,  “तुळबत्तोण्डाय तोल् सीर्त् तोण्डराडिप्पोडि एन्नुम् अडियनै” (वह सेवक जो तुलसी से श्रीमन्नारायण की सेवा का निर्वहन करते है)। तिरुप्पळ्ळियेळुच्चि भगवान श्रीमन्नारायण को प्रातः योगनिद्रा से जगाने का महानतम प्रबन्ध है। 
+
+यहाँ पूर्वाचार्यों के व्याख्यानों से उद्घृत, तिरुप्पळ्ळियेळुच्चि का सरल भाषा में अर्थानुसंघान प्रस्तुत है।
+
+**तनियन्**
+
+(तिरुमालै आण्डान्  द्वारा रचित तनियन्।)
+
+तमेव मत्वा परवासुदेवम्
+
+रन्गेसयम् राजवदर्हणीयम्
+
+प्राबोधिकीम् योक्रुत सूक्तिमालाम्
+
+ भक्तांघ्रिरेणू म् भगवन्तमीडे।।
+
+में तोण्डरडिप्पोडि आळ्वार् की स्तुति करता हूँ, जिन्होंने ऐसे पेरिया पेरुमाळ (श्रीरंगम में विराजित भगवान् श्रीरंगनाथजी का श्रीविग्रह), जो आदिशेष पर शयन कर रहे है, जो श्रीवैकुण्ठ में परवासुदेव कहलाते है, जिन्हे यह चराचर जगत, राजा की तरह पूजता है,  उन्हें योग निद्रा से जगाने इतनी सुन्दर प्रबन्ध माला समर्पित किये है।
+
+(तिरुवरन्गप् पेरुमाळ् अरयर् द्वारा रचित तनियन्।)
+
+मण्डन्गुडि एन्बर् मामऱैयोर् मन्निय सीर्
+
+तोण्डरडिप्पोडि तोन्नगरन् – वण्डु
+
+तिणर्त्त वयल् तेन्नरन्गत्तम्मानै पळ्ळि
+
+उणर्त्तुम् पिरान् उदित्त ऊर्।।
+
+विद्वान् लोग जो  वेदों के ज्ञाता है, कह रहे है तिरुमण्डन्गुडि वह मंगल स्थान है जहाँ तोण्डरडिप्पोडि आळ्वार् प्रकट हुये है। आळ्वार् ने तिरुवरंगम में जो चहुँ और खेतो से घिरा हुआ है और जहाँ भृंगों के झुंड रहते है, में शेषशैया पर शयन कर रहे पेरिया पेरुमाळ को प्रातः जगाकर हम पर बहुत उपकार किया है।
+
+\*\*\*\*\*
+
+**प्रथम पाशुर :**
+
+अपने प्रथम पाशुर में ही आळवार संत कृपा करके बतला रहे है की, सभी लोकों के देवी देवता भगवान् पेरिय पेरुमाळ को जगाने श्रीरंगम आते है। इससे यह स्पष्ट होता है की, सिर्फ भगवान् श्रीमन्नारायण ही सबके पूजनीय है। अन्य सभी लोकों के देवी देवता भी इनकी पूजा करते है।
+
+कदिरवन् गुणदिसैच् चिगरम् वन्दणैन्दान्
+
+    कन इरुळ् अगन्ऱदु कालै अम् पोळुदाय्
+
+मदु विरिन्दु ओळुगिन मामलर् एल्लाम्
+
+    वानवर् अरसर्गळ् वन्दु वन्दु ईन्डि
+
+एदिर् दिसै निऱैन्दनर् इवरोडुम् पुगुन्द
+
+    इरुन्गळिट्रु ईट्टमुम् पिडियोडु मुरसुम्
+
+अदिर्दलिल् अलै कडल् पोन्ऱु उळदु एन्गुम्
+
+    अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+तिरुवरंगम में शेष शैया पर शयन करने वाले, हे नाथ ! पूर्व दिशा में रात्रि के अन्धकार को दूर करते हुये पर्वत चोटियों से सूर्यदेव प्रकट हो, दिन के आगमन की सुचना दे  रहे है। प्रातः पल्लवित पुष्पों से मधु पात हो रहा है। सभी लोकों  के देवी देवता, राजा महाराजा, स्वयं को प्रथम आया हुआ बतलाते हुये, आपकी प्रातः उठते ही एक झलक दर्शन पाकर धन्य होने, आपके दक्षिण द्वार पर इकट्ठे हुये है। उनके साथ ही हाथी और हथिनी जो उनके वाहन है, वह भी आये हुये है। आपकी निद्रा से उठते ही एक झलक  पाने, उनके साथ विविध प्रकार के वाद्य लिये  वाद्यकार उन्हें  उत्साह से बजा रहे है, इन वाद्यों की ध्वनि समुद्र की उत्ताल लहरों की ध्वनि की तरह चहुँ और गुंजायमान हो रही है।
+
+**द्वितीय पाशुरम :**
+
+अपने द्वितीय पाशुर में आळ्वार संत कह रहे है पूर्व दिशा से ठंडी बयार आ रही है, जो हंसो को जगा कर भोर होने का अहसास दिला रही है। आपका भागवतों के प्रति अति स्नेह प्रेम है, इस लिये आपको भी योगनिद्रा से जाग जाना चाहिये।
+
+कोळुन्गोडि मुल्लैयिन् कोळुमलर् अणवि
+
+    कूर्न्ददु गुणदिसै मारुदम् इदुवो
+
+एळुन्दन मलर् अणैप् पळ्ळि कोळ् अन्नम्
+
+    ईन्पणि ननैन्द तम् इरुम् सिऱगु उदऱि
+
+विळुन्गिय मुदलैयिन् पिलम्बुरै पेळ्वाय्
+
+    वेळ्ळुयिर् उऱ अदन् विडत्तिनुक्कु अनुन्गि
+
+अळुन्गिय आनैयिन् अरुम् तुयर् केडुत्त
+
+    अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+पूर्वी दिशाओं  से उठती  ठंडी हवायेँ, अभी पल्लवित हुये चमेली के फूलों की बेल को छू कर बह रही है, इन फूलो की बैल पर सो रहे हंस भी इस मदमस्त बयार की सुगंध से अपने पंखो को हिलाते जाग गये है, बरसात की बूंदों की तरह ओस की बुँदे उनके पंखो से झर रही है ।
+
+तिरुवरंगम में शयन करने वाले हे नाथ ! आपने, ग्राह द्वारा अपने नुकीले दातों से गजराज का पैर पकड़कर  अथाह जल राशि में ले जाकर अपने विशाल गुफा जैसे मुँह से निगलने की चेष्टा करने वाले ग्राह को मार कर गजराज की रक्षा की, अब आप को अपनी योगनिद्रा त्याग कर हम पर कृपा बरसाना चाहिये।
+
+**तीसरा पाशुर :**
+
+इस तीसरे पाशुर  में आळ्वार संत कह रहे है भगवान् भुवन भास्कर अपनी किरणों से तारो के प्रकाश की भव्यता को ढक दिये है। संत कह रहे है, वह भगवान् श्रीमन्नारायण के चक्र धारण किये हुये, हस्त की पूजा आराधना करना चाहते है।
+
+सुडर् ओळि परन्दन सूळ् दिसै एल्लाम्
+
+    तुन्निय तारगै मिन्नोळि सुरुन्गिप्
+
+पडर् ओळि पसुत्तनन् पनि मदि इवनो
+
+    पायिरुळ् अगन्ऱदु पैम् पोळिल् कमुगिन्
+
+मडल् इडैक् कीऱि वण् पाळैगळ् नाऱ
+
+    वैगऱै कूर्न्ददु मारुदम् इदुवो
+
+अडल् ओळि तिगळ् तरु तिगिरि अम् तडक्कै
+
+    अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+भगवान सूर्य की किरणे, चहुँ और फ़ैल गयी है। टिमटिमाते तारों का प्रकाश भी सूर्य की किरणों के उजियारे में छुप गया है । शीतल चन्द्रमा की रौशनी भी फीकी पड़ गयी, सुपारी के वृक्षों को स्पर्श कर आती ठंडी हवा वातावरण में मधुर सुवास फैला रही है। अपने हाथों में सुदर्शन चक्र धारण करने वाले, हे तिरुवरंगम में शयन करने वाले, अब जागिये अपने भक्तो पर अपनी करुणा बरसाइये।
+
+**चतुर्थ पाशुर :**
+
+इस चतुर्थ पाशुर  में आळ्वार संत भगवान् से कह रहे है की, उन्हें , प्रातः जल्दी उठकर, उनकी आराधना में आड़े आ रहे शत्रुओं  का विनाश करना चाहिये, ठीक उसी तरह जैसे उन्होंने रामावतार के समय किया था।
+
+मेट्टु इळ मेदिगळ् तळै विडुम् आयर्गळ्
+
+     वेय्न्गुळल् ओसैयुम्  विडै मनिक् कुरलुम्
+
+ईट्टिय  इसै दिसै परन्दन वयलुळ्
+
+     इरिन्दिन सुरुम्बिनम् इलन्गैयर् कुलत्तै
+
+वाट्टिय वरिसिलै वानवर् एऱे
+
+    मामुनि वेळ्वियैक् कात्तु अवबिरदम्
+
+आट्टिय अडु तिऱल् अयोद्दि एम् अरसे
+
+    अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+अपने पशुओं को चराने गये चरवाहों के बांसुरी की धुन की आवाज़ आ रही है, चरते हुए पशुओं के गले में बंधे गलपट्टी की घंटियों के बजने  की आवाज़ भी चहूँ और सुनायी दे रही है। भृंगी भी हरी घांस देख गिनगीना रहे है। अपने  सारंग धनुष से,  शत्रुओं का नाश करने वाले,  हे श्री राम ! आपका सत्व महान है, आप  दैत्यों का संहार कर विश्वामित्र जी के यज्ञ को सफल बनाकर, अवभृथ स्नान कर, शत्रुओं का नाश करने वाली, अयोध्या के राजा बने । 
+
+हे तिरुवरंगम में योगनिद्रा में लीन, हे रंगनाथ! आपको भी प्रातः उठकर हम दास लोगों पर कृपा बरसानी चाहिये।
+
+**पंचम पाशुर :**
+
+पंचम पाशुर में आळ्वार संत कहते है सभी लोकों से देवता लोग पुष्प लेकर आपकी पूजा करने पधारे है। आप, आपके भक्त भागवतों में किसी प्रकार का भेद नहीं रखते है, इसीलिये आपको उठकर सभी की सेवाएं स्वीकार करनी चाहिये।
+
+पुलम्बिन पुट्कळुम् पूम् पोळिल्गळिन् वाय्
+
+   पोयिट्रुक् कन्गुल् पुगुन्ददु पुलरि
+
+कलन्ददु गुणदिसैक् कनैकडल् अरवम्
+
+  कळि वण्डु मिळट्रिय कलम्बगम् पुनैन्द
+
+अलन्गल् अम् तोडैयल् कोण्डु अडियिणै पणिवान्
+
+  अमरर्गळ् पुगुन्दनर् आदलिल् अम्मा
+
+इलन्गैयर् कोन् वळिपाडु सेय् कोयिल्
+
+  एम्पेरुमान् पळ्ळी एळुन्दरुळाये।।
+
+नव खिले हुए फूलों से भरे उद्यान में पक्षी ख़ुशी से कलरव कर रहे है। भोर हो चुकी, रात्रि चली गयी है । पूर्व दिशा से समुद्र के लहरों की गर्जना चहूँ और सुनाई दे रही है। सभी लोकों के देवता लोग, फूलों के हार लिये खड़े है, भँवरे उन फूलों से मधु पान करने उनपर मंडरा रहे है। 
+
+हे !  लंकापति विभीषण के आराध्य, तिरुवरंगम में शेष पर शयन कर रहे हे भगवान आप उठिये और हम पर अनुग्रह कीजिये। 
+
+**छटवां पाशुर :**
+इस पाशुर में आळ्वार संत कह रहे है, सुब्रमण्यम (कार्तिकेय जी)  जो आपके द्वारा देवताओं की सेना में शासन के लिये ,देवताओं की सेना के सेनापति  नियुक्त हुये है, आये है। साथ ही अन्य देवता भी अपनी अपनी अर्धांगिनियों के साथ अपने अपने वाहनों में अपने अपने अनुगामियों के साथ आपकी पूजा कर अपने अपने मनोरथ सिद्ध करने आये है। आप अपनी दिव्य निद्रा त्याग कर उन सब पर अपनी करुणा बरसाइये।
+
+इरवियर् मणि नेडुम् तेरोडुम् इवरो
+
+  इऱैयवर् पदिनोरु विडैयरुम् इवरो
+
+मरुविय मयिलिनन् अऱुमुगन् इवनो
+
+  मरुदरुम् वसुक्कळुम् वन्दु वन्दु ईन्डि
+
+पुरवियोडु आडलुम् पाडलुम् तेरुम्
+
+  कुमरदण्डम् पुगुन्दु ईण्डिय वेळ्ळम्
+
+अरुवरै अनैय निन् कोयिल् मुन्  इवरो।।
+
+  अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये
+
+द्वादश आदित्य अपने रथों में सवार हो आये है, ११ रूद्र जो इस धरा पर शासन करते है वह भी आये है, षण्मुख सुब्रमण्यम (कार्तिकेय जी) भी, अपने मयूर वाहन पर आये है। अन्य लोकों के देवताओं के आलावा,  उनचास मरुतगण, अष्ट वसु (यह भी अन्य देवताओं में आते है)  भी आये है। आपके प्रथम  दर्शन पाने, कतार में प्रथम खड़े रहने यह आपस में लड़ रहे है।  सभी देवता आपकी नज़रों में आने, आपका ध्यान आकर्षित करने , अपने अपने रथो और अश्वों पर बैठे गा रहे है और नाच रहे है। सभी देवता और देव सेना के सेनापति षण्मुगम भी, विशाल पर्वत की तरह दीखते तिरुवरंगम के द्वार पर एकत्रित हुये  है।  तिरुवरंगम में दिव्य निद्रा में शयन कर रहे, हे भगवान् ! आपको उठकर इन सब पर कृपा करनी चाहिये।
+
+**सप्तम पाशुर :**
+
+सप्तम पाशुर, इस पाशुर में आळ्वार संत कह रहे है, सभी लोकों के देवताओं के साथ, देवताओं  के राजा इंद्र और सप्त ऋषि आकाश मार्ग में अंतरिक्ष में , खड़े हो आपका गुणगान कर रहे है। आपको उठकर उन्हें दर्शन देना चाहिये।
+
+अन्दरत्तु अमरर्गळ् कूट्टन्गळ् इवैयो
+
+  अरुन्दव मुनिवरुम् मरुदरुम् इवरो
+
+इन्दिरन् आनैयुम् तानुम् वन्दु इवनो
+
+  एम्पेरुमान् उन कोयिलिन् वासल्
+
+सुन्दरर् नेरुक्क विच्चादरर् नूक्क
+
+  इयक्करुम् मयन्गिनर् तिरुवडि तोळुवान्
+
+अन्दरम् पार् इडम् इल्लै मट्रु इदुवो
+
+  अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+हे नाथ! इंद्र अपने ऐरावत पर विराजे आपके दिव्य मंदिर के द्वार पर खड़े है । स्वर्ग के देवता अपने गणो के साथ आये हुये है। ऋषि महानुभाव और सनकादिक ऋषि , मरुतगण और उनके अनुयायी, यक्ष, गन्धर्व सभी  विद्यावाचस्पति गण (अन्य समूह के देवता)  सभी आकर आकाश मार्ग में खड़े है।  सभी आपकी चरण वंदना करने, एक दूसरे से धक्का मुक्की कर रहे है, सभी व्यामोह में है।  हे तिरुवरंगम ! में शयन करने वाले नाथ, उठिये और हम सब पर कृपा करिये।
+
+**अष्टम पाशुर :**
+
+इस अष्टम पाशुर में आळ्वार संत कह रहे है , आपकी आराधना के लिये यह भोर का समय सबसे उचित है , सारे ऋषि प्रवर, जिन्हे आपकी आराधना के अलावा और कोई दूसरी इच्छा नहीं है। आपकी पूजा आराधना के लिये, समग्र सामग्री लेकर आपके द्वार खड़े है (कृपा निधान)  अपनी दिव्य निद्रा से जागिये और हम सब पर कृपा कीजिये।
+
+वम्बविळ् वानवर् वायुऱै वळन्ग
+
+  मानिदि कपिलै ओण् कण्णाडि मुदला
+
+एम्पेरुमान् पडिमैक्कलम् काण्डऱ्कु
+
+  एऱ्पन आयिन कोण्डु नन् मुनिवर्
+
+तुम्बुरु नारदर् पुगुन्दनर् इवरो
+
+  तोन्ऱिनन् इरवियुम् तुलन्गु ओळि परप्पि
+
+अम्बर तलत्तिनिन्ऱु अगल्गिन्ऱदु इरुळ् पोय्
+
+  अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+हे नाथ, हे भगवान् प्रख्यात ऋषि तुम्बुरु और नारदजी, स्वर्ग में वासित दिव्यात्मा, कामधेनु भी आपके श्रृंगार के लिये दिव्य पत्र, दिव्य सामग्री और निहारने के लिये दर्पण लेकर, तिरुवरंगम में आपकी तिरुआरधना के लिये आये है। अँधेरा दूर हो गया है, सूर्य की किरणे चहूँ और अपना प्रकाश फैला रही है। हे तिरुवरंगम ! में शेष शैया पर शयन कर रहे भगवान, आप जागिये हम पर कृपा बरसाइये।
+
+**नवम पाशुर :**
+
+नवम पाशुर, में आळ्वार संत कह रहे है, स्वर्ग के प्रख्यात वाद्य वादक और नर्तकियां भी आपकी सेवा में उपस्थित है, एम्पेरुमान आप उठकर उनकी सेवा स्वीकार कीजिये।
+
+एदमिल् तण्णुमै एक्कम् मत्तळि
+
+  याळ् कुळल् मुळवमोडु  इसै दिसै केळुमि
+
+गीदन्गळ् पाडिनर् किन्नरर् गेरुडर्गळ्
+
+  गेन्दरुवर् अवर् कन्गुलुळ् एल्लाम्
+
+मादवर् वानवर् सारणर् इयक्कर्
+
+  सित्तरुम् मयन्गिनर् तिरुवडि तोळुवान्
+
+आदलिल् अवर्क्कु नाळोलक्कम् अरुळ
+
+  अरन्गत्तम्मा पळ्ळि एळुन्दरुळाये।।
+
+स्वर्ग लोक के किन्नर, गरुड़, गन्धर्व सभी अपने अपने विविध वाद्य बजा रहे है, जैसे एक्कम (एक तार वाला वाद्य), मत्ताली , वीणा बांसुरी आदि वाद्य की तरंगे और धुन चहूँ और गूँज रही है।  इनमे से कुछ सारी रात बजते रहे है, कुछ वाद्य अभी भोर में बजना शुरू हुये है । विख्यात ऋषियों के साथ दिव्य लोकों के देव, चारण, यक्ष , सिद्ध और अन्य सभी आपकी चरण वन्दना करने आये है।  तिरुवरंगम में अपनी दिव्य योग निद्रा में सोये,  हे नाथ ! जागिये, उन पर कृपा बरसाते हुये अपनी सभा में उन्हें स्थान प्रदान कीजिये।
+
+**दशम पाशुर :**
+
+दशम पाशुर , इस पाशुर में आळ्वार संत एम्पेरुमान से सभी पर कृपा बरसाने की प्रार्थना कर रहे है, साथ ही खुद पर भी कृपा बरसाने की वनती करते हुये कहते है की,  वह पेरिया पेरुमाळ के  सिवाय  किसी और को नहीं जानते।
+
+कडि मलर्क् कमलन्गळ् मलर्न्दन इवैयो
+
+  कदिरवन् कनै कडल् मुळैत्तनन् इवनो
+
+तुडि इडैयार् सुरि कुळल् पिळिन्दु उदऱित्
+
+  तुगिल् उडुत्तु Eऱिनर् सूळ् पुनल् अरन्गा
+
+तोडै ओत्त तुळवमुम् कूडैयुम् पोलिन्दु
+
+  तोन्ऱिय तोळ् तोण्डराडिप्पोडि एन्नुम्
+
+अडियनै अळियन् एन्ऱु अरुळि उन् अडियार्क्कु
+
+  आट्पडुत्ताय् पळ्ळि एळुन्दरुळाये।।
+
+दिव्य कावेरी के मध्य दिव्य योग निद्रा में शयन करे रहे, हे! रंगनाथ, समुद्र उत्ताल लहरों से उगते हुये सूर्य की प्रकाश किरणों का स्पर्श  पाकर कावेरी में कमल पुष्प खिल रहे है। नाज़ुक कमरवाली कन्यायें कावेरी में स्नान कर अपने बाल सुखाकर, शुभ्र स्वच्छ वस्त्र पहन कर कावेरी के घाट पर आ गयी है। 
+
+(हे नाथ !) इस  सेवक तोण्डरडिप्पोडि की तुलसी माला के सेवा स्वीकार कीजिये । इस सेवक को आपके भक्तों की, सेवा भी प्रदान कीजिये। इस सेवा को स्वीकार करने आपको उठकर हम पर आपकी कृपा बरसानी होगी।
+
+अडियेन श्याम सुन्दर रामानुज दास
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदलायिरम्
+
+श्री मणवाळ मामुऩिगळ् तॊण्डरडिप्पॊडि आऴ्वार् पॆरुमैयै उबदेस रत्तिऩ मालै ११आम् पासुरत्तिल् अऴगाग वॆळियिडुगिऱार्।
+
+*मऩ्ऩिय सीर् मार्गऴियिल् केट्टै इऩ्ऱु मानिलत्तीर्  
+ऎऩ्ऩिदऩुक्कु एऱ्ऱम् ऎऩिल् उरैक्केऩ्* *– तुऩ्ऩु पुगऴ्  
+मामऱैयोऩ् तॊण्डरडिप्पॊडि आऴ्वार् पिऱप्पाल्  
+नाऩ्मऱैयोर् कॊण्डाडुम् नाळ्*
+
+उलगत्तवर्गळे! वैष्णवमाऩ मादम् ऎऩ्ऱ पॆरुमैयैक् कॊण्ड मार्गऴियिल्, केट्टै तिऩत्तुक्कु ऎऩ्ऩ पॆरुमै ऎऩ्बदै उङ्गळुक्कुच् चॊल्लुगिऱेऩ्, केळुङ्गळ्। वेद तात्पर्यमाऩ कैङ्गर्यत्तै अऱिन्दु अदिल् तऩ्ऩै मुऴुवदुम् ईडुबडुत्तिक्कॊण्डवरुम् अदिलुम् अडियार्गळुक्के अडिमै ऎऩ्ऱ निलैयिल् निऩ्ऱवरुमाऩ तॊण्डरडिप्पॊडि आऴ्वार् पिऱप्पाल्, ऎम्बॆरुमाऩारैप् पोऩ्ऱ वेद विऱ्पऩ्ऩर्गळ् कॊण्डाडुम् नाळाग इन्द नाळ् वऴङ्गप्पडुगिऱदु।
+
+श्री अऴगिय मणवाळप् पॆरुमाळ् नायऩार् आसार्य ह्रुदयम् सूर्णिगै ८५इल् ऎम्बॆरुमाऩैत् तुयिल् ऎऴुप्प सुप्रबादम् पाडियवर्गळिल् तॊण्डरडिप्पॊडि आऴ्वारै “तुळसीप्रुत्यर्” ऎऩ्ऱु काट्टुगिऱार्। ताऩे तऩ् तिरुमालै ऎऩ्ऩुम् प्रबन्दत्तिल् “तुळबत् तॊण्डाय तॊल् सीर्त् तॊण्डरडिप्पॊडि ऎऩ्ऩुम् अडियऩै” ऎऩ्ऱु सॊल्लिक् कॊळ्वदाल् इव्वाऱु तुळसीप्रुत्यर् ऎऩ्ऱु अऴैक्कप्पट्टार् इवर्। पॆरिय पॆरुमाळाऩ श्री रङ्गनादऩैत् तुयिल् ऎऴुप्पुम् उत्तममाऩ प्रबन्दम् तिरुप्पळ्ळियॆऴुच्चि।
+
+पूर्वासार्यर्गळिऩ् व्याक्याऩङ्गळैत् तुणैयागक् कॊण्डु इन्द प्रबन्दत्तिऩ् ऎळिय विळक्कुवरै ऎऴुदप्पडुगिऱदु।
+
+\*\*\*\*\*
+
+**तऩियऩ्गळ्**
+
+*तमेव* *मत्वा* *परवासुदेवम्* *रङ्गेसयम्* *राजवदर्हणियम्* *\|*  
+*प्राबोदिगीम्* *योक्रुद* *सूक्तिमालाम्* *पक्ताङ्ग्रिरेणुम्* *पगवन्दमीडे* *\|\|*
+
+ञाऩम् मुदलिय कल्याण कुणङ्गळै उडैयवराय्, आदिसेषऩिल् पळ्ळिगॊण्डिरुक्कुम्, राजावैप् पोले वणङ्गप्पडुबवराऩ, श्रीवैगुन्दत्तिल् परवासुदेवऩाग इरुक्कुम् पॆरिय पॆरुमाळैत् तुयिल् ऎऴुप्पुम् पामालैयैत् तन्द तॊण्डरडिप्पॊडि आऴ्वारैक् कॊण्डाडुगिऱेऩ्।
+
+*मण्डङ्गुडि ऎऩ्बर् मामऱैयोर् मऩ्ऩिय सीर्\*  
+तॊण्डरडिप्पॊडि तॊऩ्ऩगरम्\** *वण्डु  
+तिणर्त्त वयल् तॆऩ्ऩरङ्गत्तम्माऩैप्\*  
+पळ्ळि उणर्त्तुम् पिराऩ् उदित्त ऊर्\**
+
+वण्डुगळ् निऱैन्दिरुक्कुम् वयल्गळाले सूऴप्पट्ट तिरुवरङ्गत्तिल् कण्वळर्न्दरुळुम् पॆरिय पॆरुमाळैत् तुयिल् ऎऴुप्पुम्, नमक्कुप् पेरुबगारम् सॆय्द तॊण्डरडिप्पॊडि आऴ्वारिऩ् अवदार स्तलम् तिरुमण्डङ्गुडि ऎऩ्ऱु वेदम् वल्लार्गळाऩ पॆरियोर्गळ् कूऱुवर्।
+
+**\*\*\*\*\***
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मुदलायिरम्
+
+मणवाळ मामुनिगळ् अवरु, उपदेश रत्तिनमालैय ११नॆ पाशुरदल्लि तॊंडरडिप्पॊडि आऴ्वारवर वैभववन्नु बहळ सुंदरवागि बहिरंगपडिसिद्दारॆ.
+
+मन्निय सीर् मार्गऴियिल् केटै इन्नु मानिलत्तीर्  
+ऎन्निदन्कु एट्रम् ऎनिल् उरैक्केन् – तुन्नु पुघऴ्  
+मामरैयोन् तॊंडरडिप्पॊडि आऴ्वार् पिरप्पाल्  
+नान्मरैयोर् कॊंडाडुम् नाळ्
+
+“ओ जगत्तिन जनरे! ‘वैष्णवर तिंगळु’ ऎन्निसिकॊळ्ळुव मार्घऴि तिंगळिन केट्टैय दिनद श्रेष्ठतॆयन्नु हेळुत्तेनॆ केळिरि! ऎंपॆरुमानिन भक्तरिगॆ मात्रवे सेवकनागिद्द, वेदद अर्थगळन्नु अरिदु अदरल्ले तन्नन्नु संपूर्णवागि ऒळगॊंडिसिकॊंड तॊंडरडिप्पॊडि आऴ्वार् जनिसिद दिन मार्घऴि केट्टै ऎंदु वेद निपुणराद ऎंपॆरुमानार् ( श्री रामानुजर्) आचरिसिद दिन.  
+ऎंपॆरुमानन्नु योग निद्रॆयिंद ( देह निद्रॆयल्लिद्दरू सह, मनस्सु ऎल्ला अरितिरुव स्थिति) ऎब्बिसलु हाडुव स्तोत्र सुप्रभात. ‘तुळसीभृत्यर्’ ( ऎंपॆरुमाननिगॆ तुळसी कैंकर्यवन्नु माडुवुदन्नु बहळ मॆच्चुववरु) ( तॊंडरडिप्पॊडि आऴ्वार् स्वतः तम्म प्रबंध ‘तिरुमालै’नल्लि तन्नन्नु”तुळबतॊंडाय तॊल्सीर् तॊंडरडिप्पॊडि ऎन्नुम् अडियनै” (तुळसी कैंकर्यवन्नु माडुव सेवकनु) ऎंदु हेळिकॊळ्ळुत्तारॆ. ) रचिसिद तिरुप्पळ्ळियॆऴुच्चि ऎंपॆरुमाननिगॆ अत्यंत विशेषवाद सुप्रभात ऎंदु आचार्य हृदयद ८५नॆ चूर्णिकॆयल्लि नम्म पूर्वाचार्यरलॊब्बराद अऴगिय मणवाळ पॆरुमाळ् नायनार् तोरिसिद्दारॆ.  
+तिरुप्पळ्ळियॆऴुच्चिय सरळ विवरणॆयन्नु नम्म पूर्वाचार्यर व्याख्यानगळ सहायदॊंदिगॆ बरॆयलागिदॆ.
+
+तनियन्-  
+तमेव मत्वा परवासुदेवम्  
+रंगेशयम् राजवदर्हणीयम्  
+प्राबोधिकीम् योकृत सूक्तिमालाम्  
+भक्तांघ्रि रेणुम् भगवंतमीडे
+
+श्रीवैकुंठदल्लिरुव परवासुदेवनाद, राजनंतॆ पूजिसल्पडुव, आदिशेषन मेलॆ मलगिरुव, ज्ञान इत्यादि कल्याण गुणगळन्नु हॊंदिरुव पॆरिय पॆरुमाळन्नु( श्रीरंगदल्लि विग्रह रूपदल्लिरुव ऎंपॆरुमान्)ऎब्बिसलु स्तोत्र मालॆयन्नु नमगॆ कॊट्ट तॊंडरडिप्पॊडि आऴ्वार् आवरन्नु नानु वंदिसुत्तेनॆ.
+
+मन्डन्गुडि ऎन्बर् मामरैयोर् मन्निय सीर्  
+तॊंडरडिप्पॊडि तॊन्नगरन्.  
+वंडु तिणर्तवयल् तॆन्नरंगत्तम्मानै  
+पळ्ळि उणर्तुम् पिरान् उदित्त ऊर्.
+
+दुंबिगळ गुंपु तुंबिद, गद्दॆगळिंद सुत्तल्पट्ट तिरुवरंगदल्लि शयनिसुत्तिरुव पॆरिय पॆरुमाळन्नु ऎब्बिसि नमगॆल्ला विशेषवाद प्रयोजनगळु दॊरकुवंतॆ माडिद तॊंडरडिप्पॊडि आऴ्वार् आवतरिसिद स्थळवे तिरुमन्डन्गुडि ऎंदु वेद पंडितरु हेळिद्दारॆ
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+मुदलायिरमु
+
+श्री मणवाळ मामुणुल यॊक्क उपदेश रत्नमाल 11व पाशुरमु लो तॊंडरडिप्पॊडि आळ्वारुल गॊप्पतनान्नि अद्भुतंगा वॆल्लडि चेशारु.
+
+मन्निय सीर् मार्गळियिल् केट्टै इन्ऱुमानिलत्तीर्  
+ऎन्निदनुक्कु एत्तं ऎनिल् उरैक्केन् – तुन्नु पुगळ्  
+मामऱैयोन् तॊण्दरडिप्पॊडि आळ्वार् पिऱप्पाल्  
+नान्मऱैयोर् कॊण्डाडुं नाळ्
+
+ओ प्रपंच प्रजलारा! श्री वैष्णव मासंगा कीर्तिगांचिन मार्गळि मासंलो ज्येष्ट नक्षत्रं रोजु यॊक्क गॊप्पतनान्नि नेनु मीकु विवरिस्तानु विनंडि. ऎम्पॆरुमानार् (श्री रामानुज) वंटि वेद निपुणुलु स्तुतिंचे रोजु इदि, वेदार्धालनि ऎरिगि मरियु संपूर्णंगा भगवानुडि भक्तुल दासत्वंलो मुनिगिन तॊंडरडिप्पॊडि आळ्वार् जन्मिंचिन रोजु इदि.
+
+श्री अळगिय मणवाळ पॆरुमाळ् नायनार् (पूर्वाचार्युललो ऒकरु) आचार्य हृदयं 85व चूर्णिकलो चूपिंचारु, योगनिद्र नुंडि भगवानुडिनि मेल्कॊलपडानिकि सुप्रभातं पाडिन वारु, अतनु तॊंडरडिप्पॊडि आळ्वार् अनि अतनु तुलसिब्रुत्यरुडु (ऎम्पॆरुमानुडिकि तुलसितो सेव चेयडनिकि इष्टपडेवाडु) अनि पिलुस्तुन्नारु. तॊंडरडिप्पॊडि आळ्वार् तन तिरुमालै प्रबंधंलो “तुळबत्तॊण्डाय तॊल् सीर् तॊंडरडिप्पॊडि ऎन्नुं अडियनै” (तुलसितो सेव चेसे सेवकुडु) अनि तननु तानु अला पिलुचुकुन्नारु. योगनिद्र नुंडि भगवानुडिनि मेल्कॊलिपे ई गॊप्प प्रबंधं तिरुप्पळ्ळियॆळुच्चि.
+
+ई प्रबंधानिकि सरळमैन विवरण मन पूर्वाचार्युल व्याख्यानमुल सहायंतो व्रायबडिंदि.
+
+\*\*\*\*\*
+
+**तनियन्लु**
+
+तमेव मत्वा परवासुदेवं रंगेशयं राजवदर्हणीयम् ।  
+प्राबोधिकीं योकृत सूक्तिमालां भक्तांघ्रिरेणुं भगवंतमीडे ॥
+
+श्रीवैकुंठंलो ऒक राजुला पूजिंपबडे परवासुदेवुडु, आदिशेषुनिपै पवळिंचि उन्न, ज्ञानं वंटि पवित्रमैन गुणालनु कलिगि उन्नपॆरिय पॆरुमाळ्नि (श्रीरंगंलो विग्रह रूपंलो उन्न ऎम्पॆरुमान्) मेल्कॊलिपेंदुकु पद्याल मालनु मनकिच्चिन तॊंडरडिप्पॊडि आळ्वार्नि नेनु प्रशंसिस्तुन्नानु.
+
+मण्डंगुडियॆंबर् मामऱैयोर्  
+मन्नियशीर् त्तॊंडरडिप्पॊडि तॊन्नगरं  
+वंडु तिणर् त्त वयल्  तॆन्न रंगत्तम्मानै  
+पळ्ळि उणर्तुं पिरान्  उदित्त ऊर्
+
+तॊंडरडिप्पॊडि आळ्वार् अवतरिंचिन स्थलमु तिरुमण्डंगुडि अनि वेद निपुणुलु तॆलियजेस्तुन्नारु. चुट्टू तूनीगल समूहालतो निंडिन पॊलालु उन्न तिरुवरंगंलो पव्वलिंचि उन्न पॆरिय पॆरुमाळ्नि  मेल्कॊलपडं द्वारा आळ्वार् मनकु ऎंतो सहायमु चेशारु.
+
+\*\*\*\*\*
+</details>
+</details>
+
 ## ०१ कदिरवन् कुणदिशैच्चिकरम्
 
 <details open><summary>विश्वास-प्रस्तुतिः - DP_९१७ - ०१</summary>
@@ -709,6 +1240,146 @@ O dear god of Srirangam, wake up and give us your grace:
 पॊऴुदु विडिन्दमैक्कुळ्ळ अडैयाळङ्गळैयुम् तिरुप्पळ्ळि यॆऴुन्दिरुक्क वेण्डिय कारणङ्गळैयुङ्गूऱि उणर्त्तुगिऩ्ऱार्। महाराजऩ् पळ्ळि कॊण्डिरानिऩ्ऱाल् अवऩै उणर्त्तुगैक्कुच् चिऱ्‌ऱञ्जिऱुगालैयिल् सन्द्यादीबङ्गॊण्डु वरुवारैप्पोले सूर्यबगवाऩ् तऩ् किरणङ्गळ् ऎल्लावऱ्‌ऱोडुम् कीऴ्त्तिसैयिल् उदयगिरियिऩुच्चियिल् वन्दु अणैयानिऩ्ऱाऩ्; उडऩे, सॆऱिन्दुगिडन्द इरुळ् सिदऱिप्पोयिऩ: इरुळ् नीङ्गिऩवाऱे “सिऱ्‌ऱञ्जिऱुगालै” ऎऩ्ऩुम्बडियाऩ अऴगिय प्राह्म मुहूर्त्तम् आग, तामरै मुदलिय मलर्गळॆल्लाम् विगसित्तुक् तेऩॊऴुगा निऩ्ऱऩ; इन्दिरऩ्, कुबेरऩ् ऎऩ्ऩुम्बडियाऩ पलदेवर्गळुम् राजाक्कळुम् तम् तम् पदविगळिल् निऩ्ऱुम् तङ्गळुक्कु नऴुवुदल् वारामैक्कत् तेवरीरैत् तिरुवडित्तॊऴुगैयिलुण्डाऩ विरैवु मिगुदियाले वन्दु तिरण्डु “ऎम्बॆरुमाऩ् तिरुप्पळ्ळि युणर्न्दवाऱे नम्मै मुदलिले नोक्कवेणुम्” ऎऩ्ऩुमासैयाले तिरुक्कण्णोक्काऩ ऎदिर्दिसैयिले वन्दु निऩ्ऱार्गळ्। इवर्गळुडऩे वन्द पॆरिय याऩैत् तिरळ्गळुम् इऩम्बिरियाद पेडैगळुम् वात्य कोषङ्गळुम् इन्द समुदायमाग मुऴङ्गुगिऱ मुऴक्कमाऩदु सन्द्रोदयत्तिल् कडल्बोले किळरानिऩ्ऱदु। उबय विबूदि  नादराऩ तेवरीर् तिरुप्पळ्ळियुणर्न्दरुळि इवर्गळुक्कु मुगङ्गॊडुत्तरुळि अडिमै कॊण्डरुळ वेणुमॆऩ्बदु करुत्तु। कुणक्कु + तिसै - कुणदिसै तिसैयोडु तिसैप्पॆयर् सेर उयिर् मॆय्युम् कगरवॊऱ्‌ऱुम् नीङ्गिऱ्‌ऱु, सिगरम् - परिवारम् ऎऩ्ऱ वडसॊल् तिरिबु। कऩविरुळ्-सिन ऎऩ्ऱ वडसॊल् कऩवॆऩत् तिरिन्ददु। आय् = आग ऎऩ्ऩुम् ऎच्चत्तिरिबु। मदु –** ऎऩ्ऱ वडसॊल् तिरिबु “मदु विरुन् दॊऴुगिऩ” ऎऩ्ऩुम् अत्याबग पाडम् व्याख्यानत्तुक्कुच् चेरादु। कळिऱु + ईट्टम् - कळिऱ्‌ऱीट्टम् मुरसु -मुरज ऎऩ्ऱ वडसॊल् तिरिबु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar highlights that the worshippers (dhEvas) of emperumAn have arrived to worship him and thus AzhwAr requests emperumAn to wake up. Through this pAsuram, it is established that srIman nArAyaNan is the worshippable supreme being and all other dhEvathas are his worshippers.
+- periyavAchchAn piLLai highlights that the sun can dispel the external darkness, but only srIman nArAyaNan can dispel the internal darkness (ignorance). AzhwAr requests that emperumAn wakes up to see that the ignorance is dispelled and also to bless the dhEvas, kings, etc., who have arrived to worship him.
+
+*கதிரவன் குணதிசைச் சிகரம் வந்தணைந்தான்  
+கனவிருளகன்றது காலையம் பொழுதாய்  
+மது விரிந் தொழுகின மாமல ரெல்லாம்  
+வானவரரசர்கள் வந்து வந்தீண்டி  
+எதிர் திசை நிறைந்தன ரிவரொடும் புகுந்த  
+இருங்களிற்றீட்டமும் பிடியொடு முரசும்  
+அதிர்தலிலலை கடல் போன்றுள தெங்கும்  
+அரங்கத்தம்மா பள்ளி யெழுந்தருளாயே.*
+
+*kathiravan guNadhisaich chikaram vandhaNainthAn*  
+*kana iruL aganRathu kAlai am pozhuthAy*  
+*madhu virinthu ozhugina mAmalar ellAm*  
+*vanavar arasargaL vandhu vandhu INdi*  
+*ethirdhisai niRainthanar ivarodum pugundha*  
+*irungaLiRRu Ittamum pidiyodu murasum*  
+*adhithalil alaikadal pOnruLadhu engum*  
+*arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+arangaththammA – Oh lord/master who is lying down in srIragangam!  
+kathiravan – sun  
+guNadhisai – in the eastern side  
+chikaram – at the peak (on the udhayagiri)  
+vandhu aNainthAn – arrived and positioned himself  
+kana iruL – heavy darkness (of the night)  
+aganRathu – dispelled and driven out  
+am – beautiful  
+kAlai pozhuthu Ay – as the morning arrived  
+mA malar ellAm – all the best flowers  
+virinthu – blossomed  
+madhu ozhugina – lots of honey dripped  
+vAnavar – dhEvas  
+arasargaL – kings  
+vandhu vandhu – arriving quickly pushing each other  
+INdi – in groups  
+ethirdhisai – south side where bhagavAn‘s divine vision will reach  
+niRainthanar – stood there filling the entire place  
+ivarodum pugundha – arrived along with them  
+iru kaLiRu Ittamum – Big groups of male elephants (which are the vehicles for some the dhEvas, kings, etc)  
+pidiyodu – (Big groups of) female elephants  
+murasum – musical bands  
+adhirthalil – when this crowd makes noise (happily)  
+engum – in all directions  
+alai kadal pOnRu uLathu – alai (waves). resembles the sound of ocean with fierce waves  
+(AdhalAl) paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord/master who is lying down in srIragangam! The sun has arrived at the peak of the eastern side dispelling the heavy darkness of the night. As the beautiful morning time has arrived, honey is oozing out of the best of the flowers. The dhEvas and kings are arriving quickly in groups pushing each other to the south side of the sannidhi (temple) where your divine vision will reach. They stand there filling the entire place. Along with them, big groups of male and female elephants (which are the vehicles of the dhEvas, kings, etc) and persons playing musical instruments have arrived. Their sounds and noises that reaches all directions in eager anticipation of your waking up resembles the great sound of an ocean with fierce waves. Thus, you kindly wake up now and give your blessings to all who have assembled here.
+
+**Highlights from the nanjIyar‘s vyAkyAnam**:
+
+- periyAzhwAr thirumozhi 4.1.1 “*kathirAyiramiravi kalandheriththAl oththa nIL mudiyan*”  – bhagavAn‘s divine head itself shines radiantly with the brightness of 1000 suns. The Sun arises from the eastern side where srIranganAthan‘s lotus feet are.  So, in both sides, bhagavAn‘s radiance is glowing brilliantly.
+- Early morning time is highlighted as auspicious time to meditate on emperumAn.
+- dhEvas and kings (who are filled with pride) arrive at emperumAn‘s sannidhi hurriedly to have their desires fulfilled.
+- srIranganAthan is glorified as ubhaya vibhUthi nAthan (one who rules both spiritual and material worlds) independently. AzhwAr identifying himself as ananya gathi:, meaning one who does not have any other refuge than bhagavAn himself.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam**:
+
+- Just like when some one wakes up, an assistant/servitor may bring a lamp to light their day, when you wake up, sun himself lights the world with his rays. It is Sun’s small kainkaryam (service) for you. He also arrived in the eastern side to have your divine dharsan and the blessings. As quoted in thaithriya upanishadh “*bishOdhEthi sUrya:*“, he appears on time and performs his duty as a fearful servant of you.
+- parAsara smruthi “*brAhmE muhurththam cha uththAya chinthayEth AthamanO hitham \| harir harir haririthi vyAharEdh vaishNava: pumAn \|\|*” – (A vaishNava will wake up early in the morning (around 4am) and will meditate upon the well-being of the AthmA (self). He will recite the name of hari at that time 3 times) and in thiruppAvai 29 “*chiRRam chirukAlE vandhunnaich chEviththu*” (arriving in the early morning to worship you).
+- Since the dhivya dhEsam is srIrangam which is the dwelling place of srIranganAthan who never gets separated from his divine consort srIranganAyaki thAyAr, the male elephants also arrived with their counterparts (female elephants) to serve the divine couple.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr mercifully mentions that all the celestial entities come to SrIrangam to wake up periya perumAL. From this it is clear that only SrIman nArAyaNa is worshipped and that all the other deities and celestial entities are those who worship that emperumAn.
+
+*kadhiravan guNadhisaich chigaram vandhaNaindhAn  
+  kana iruL aganRadhu kAlai am pozhudhAy  
+madhu virindhu ozhugina mAmalar ellAm  
+  vAnavar arasargaL vandhu vandhu Indi  
+edhir dhisai niRaindhanar ivarodum pugundha  
+  irungaLiRRu Ittamum pidiyodu murasum  
+adhirdhalil alai kadal pOnRu uLadhu engum  
+  arangaththammA paLLi ezhundharuLAyE*
+
+Oh the lord who is dwelling in thiruvarangam! Sun has dawned on the eastern side, rising up on the eastern mountain, driving away darkness of night. With the arrival of daytime, honey is dripping from great flowers which are just blossoming. Celestial entities and kings have gathered in large crowds at the southern entrance to the temple, claiming that they had come first to be blessed by your glance. Along with them have come the male and female elephants which are their vehicles, and also those who play on various musical instruments. The sound of clapping that they make in their enthusiasm to see you waking up from your sleep is echoing in all directions, just like the uproarious sound from the agitation of waves in an ocean.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। तेवर्गळ् ऎल्लोरुम् वन्दु पॆरियबॆरुमाळैत् तिरुप्पळ्ळि ऎऴुन्दरुळ वेण्डुमाऱु प्रार्त्तिप्पदै अरुळिच्चॆय्गिऱार्। इदऩ् मूलम् श्रीमन् नारायणऩे आरादिक्कप्पडुबवऩ् ऎऩ्ऱुम् मऱ्ऱ तेवदैगळ् अन्द ऎम्बॆरुमाऩै आरादिप्पवर्गळ् ऎऩ्बदुम् विळङ्गुगिऱदु।
+
+*कदिरवऩ् कुणदिसैच् चिगरम् वन्दु अणैन्दाऩ्  
+      कऩ इरुळ् अगऩ्ऱदु कालै अम् पॊऴुदाय्  
+मदु विरिन्दु ऒऴुगिऩ मा मलर् ऎल्लाम्  
+      वाऩवर् अरसर्गळ् वन्दु वन्दु ईण्डि  
+ऎदिर्दिसै निऱैन्दऩर् इवरॊडुम् पुगुन्द  
+      इरुङ्गळिऱ्ऱु ईट्टमुम् पिडियॊडु मुरसुम्  
+अदिर्दलिल् अलैगडल् पोऩ्ऱुळदु ऎङ्गुम्  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये            *
+
+तिरुवरङ्गत्तिल् पळ्ळिगॊण्डिरुक्कुम् स्वामिये! इरविऩ् इरुळैप् पोक्कियबडि, किऴक्कुत् तिसैयिल्, उदयगिरियिल्, कदिरवऩ् तोऩ्ऱिविट्टाऩ्। अऴगिय पगलिऩ् वरुगैयाल्, सिऱन्द पुष्पङ्गळिल् तेऩ् ऒऴुगत् तॊडङ्गुगिऱदु। तेवर्गळुम् राजाक्कळुम् कूट्टम् कूट्टमाग “नाऩ् मुऩ्ऩे! नाऩ् मुऩ्ऩे!” ऎऩ्ऱु तॆऱ्कु वासलिले तेवरीरिऩ् कडाक्षम् पडुम् इडत्तै वन्दु सेर्न्दु, अन्द इडम् मुऴुवदैयुम् निऱैत्तुक् कॊण्डु निऱ्किऱार्गळ्। अवर्गळुडऩ् सेर्न्दु अवर्गळिऩ् वाहनङ्गळाऩ आण् मऱ्ऱुम् पॆण् याऩैगळुम्, वात्तियम् वासिप्पवर्गळुम् वन्दुळ्ळऩर्। तेवरीर् तुयिलॆऴुवदैक् काणुम् उत्साहत्ताल् अवर्गळ् सॆय्युम् करगोषम् आर्प्परिक्कुम् कडलिऩ् अलैयोसै पोले ऎल्ला तिसैगळिलुम् ऎदिरॊलिक्किऱदु। आगैयाल्, तेवरीर् उडऩे तिरुप्पळ्ळि उणर्न्दु इङ्गु कूडि इरुक्कुम् अऩैवरुक्कुम् अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+१. पासुरम्- ई पासुरदल्लि स्वर्गीय जीविगळॆल्लरू पॆरिय पॆरुमाळन्नु ऎब्बिसलु श्रीरंगक्कॆ बरुत्तारॆंदु आऴ्वार् कारुण्यवागि नमगॆ तिळिसुत्तारॆ. इदरिंद, श्रीमन् नारायण ऒब्बने पूजिसल्पडुववनु, ऎल्ला देवतॆगळू नारायणनन्ने पूजिसुत्तारॆंदु नमगॆ स्पष्टवागि तिळिदु बरुत्तदॆ.
+
+  
+कदिरवन् गुणदिसैच् चिगरम् वंदणैन्दान्  
+कन इरुळ् अगन्रदु कालै आम् पॊऴुदाय्.  
+मधु विरिंदु ऒऴुगिन मामलर् ऎल्लाम्  
+वानवर् अरसर्गळ् वंदु वंदींडि.  
+ऎदिर् दिसैनिरैंदनर् इवरॊडुम् पुहुंद  
+इरुंगळिट्रु ईट्टमुम् पिडियॊडु मुरसुम्  
+आदिर्दलिल् आलै कडल् पोन्रु उळदु ऎंगुम्  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+ओ तिरुवरंगदल्लि वासिसुव नायकने! सूर्यनु पूर्वदल्लि हुट्टिद्दानॆ. पूर्व पर्वतगळल्लि उगमवागि, रात्रिय कत्तलन्नु ओडिसिद्दानॆ! हगलिन आगमनदॊंदिगॆ, ईग अरळुत्तिरुव हूगळिंद जेनु सुरियुत्तिदॆ! राजरु हागु स्वर्गीय जीविगळॆल्लरू, निन्न कण्णु दृष्टियिंद अनुग्रहवन्नु पडॆयलु अवरे मॊट्टमॊदलु बंदिरुवुदॆंदु हेळिकॊंडु गुंपुगुंपागि निन्न देवस्थानद दक्षिण द्वारद मुंदॆ सेरिद्दारॆ. अवरॊंदिगॆ, अवर वाहनगळाद हॆण्णु मत्तु गंडु आनॆगळु, मत्तु विधविधवाद संगीत वाद्यगळन्नु नुडिसुववरु कूड बंदिद्दारॆ. नीनु एळुवुदन्नु नोडि, आवरु अत्यंत संतोषदिंद तट्टुव चप्पाळॆगळु समुद्रदल्लि आक्रोशदिंद उक्कि बरुव अलॆगळंतॆ ऎल्ला दिक्कुगळल्लू प्रतिध्वनिसुत्तिवॆ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+मॊदटि पाशुरमु. पॆरिय पॆरुमाळ्नि मेल्कॊलपडानिकि परलोक वासुलु अंदरू श्रीरंगानिकि वस्तारनि आळ्वार् तॆलियजेस्तुन्नारु. दीनि नुंडि श्रीमन्नारायणुडु मात्रमे आराधिंपबडताडनि, मिगता देवतलु, स्वर्गलोक निवासुलु, देवलोक वासुलु अंदरू आ ऎम्पॆरुमानुडिनि आराधिस्तारनि स्पष्टमवुतुंदि.
+
+कदिरवन् कुणदिशै च्चिगरं वन्दणैंदान्  
+कनैयिरुळ् अगन्ऱदु कालैयं पॊळुदाय्  
+मदु विरिंदॊळुगिन मामलर् ऎल्लां  
+वानवर् अरशर्गळ् वन्दु वन्दींडि  
+ऎदिर् दिशै निऱैंदनर् इवरॊडुं पुगुंद  
+इरुंगळिऱ्ऱीट्टमुं पिडियॊडु मुरशुं  
+अदिर् दलिळ् अलै कडल् पोन्ऱुळदु ऎंगुं  
+अरंगत्तम्मा! पळ्ळियॆळुंदरुळाये
+
+तिरुवरंगंलो निवसिंचे ओ स्वामि! रात्रि चीकटिनि तरिमिवेस्तू तूर्पु कॊंडल नुंडि सूर्युडु उदयिस्तुन्नाडु. वॆलुतुरु रागाने, विकसिस्तुन्न पुव्वुलु नुंडि तेनॆ कारुतुंदि.  देवलोक वासुलु मरियु राजुलु मी दृष्टि अनुग्रह प्रसादंगा पॊंदडानिकि मॊदट मेमु वच्चामु लेदु मेमु वच्चामु अनि प्रस्ताविंचुकुंटू आलय दक्षिण द्वारं वद्द पॆद्द समूहंगा गुमिगूडारु. वारितो पाटु वारि वाहनालु अयिन मग आड एनुगुलु, विविध संगीत वायिद्युलु कूडा वच्चारु. नीवु निद्र नुंडि मेल्कॊंटावनि चूसि वाळ्ळु उत्साहंगा चप्पट्लु कॊडुतुंटे आ ध्वनि अन्नि दिशललो प्रतिध्वनिस्तुंदि, समुद्र अलल नुंडि वच्चे महाध्वनिल अनिपिस्तुंदि अनि वारि विवरिस्तुन्नारु.
+</details>
+</details>
 </details>
 
 ## ०२ कॊऴुङ्गॊडि मुल्लैयिन्
@@ -838,6 +1509,148 @@ wake up and give us your grace:
 सूर्यऩुक्के नेरे उऱवाऩ तामरैप् पूविऩुडैय विगासमेयऩ्ऱिये निलप्पूवाऩ मुल्लैप्पूवुम् विगसित्तु, कीऴ्गाऱ्‌ऱाऩदु अदऩ् मणत्तैक् कॊण्डु तेवरीरैत् तिरुप्पळ्ळियुणर्त्तुमाबोले वन्दु वीसानिऩ्ऱदु इक्काऱ्‌ऱु वीसिऩवाऱे, पुष्पसयऩत्तिले किडन्दुऱङ्गिऩ हंसमिदुनङ्गळुम्,  ‘पॊऴुदु विडिन्ददु’ ऎऩ्ऱऱिन्दु, इरवॆल्लाम् तमदु इऱगुगळिऱ्‌ पडिन्दिरुन्द पऩित्तिवलैगळै उदऱिक्कॊण्डु उऱक्कम् विट्टॆऴुन्दऩ। कजेन्दिराऴ्वाऩै अऩ्ऱु कॊडिय आबत्तिल् निऩ्ऱुम् विडुत्तुक् कात्तरुळिऩाऱ्‌पोले इऩ्ऱु अडियोङ्गळैक् कात्तरुळ्वदऱ्‌काग तेवरीर् तिरुप्पळ्ळि विट्टॆऴुन्दरुळ वेणुमॆऩ्गिऱदु। [विऴुङ्गिय इत्यादि।] मुदलैयाऩदु याऩैयिऩ् कालैच् चिऱिदु कव्विऩ मात्तिरमे यल्लदु विऴुङ्गविल्लैये। अप्पडियिरुक्क “विऴुङ्गिय मुदलैयिऩ्” ऎऩ्ऩलामो? ऎऩिऩ्; पसल्गळ् किणऱ्‌ऱिऩरुगे पोयिऱ्‌ऱॆऩ्ऱाल् “ऐयो! कुऴन्दै किणऱ्‌ऱिल् विऴुन्दुविट्टदु! विऴुन्दुविट्टदु! ऎऩ्बदु पोल् इदऩैक् कॊळ्ग। कूर्न्ददु= कूर्दल्॥।मिगुदल्, अदिगमादल्। मारुदम् - वडसॊल् पळ्ळि कॊण्डऩ्ऩम्” ऎऩ्ऱ सिलर् पाडत्तिल्, पळ्ळिगॊण्ड+अऩ्ऩम् ऎऩप् पिरित्तु, तॊगुत्तल् विगारमागक् कॊळ्ग। ईऩ् पऩि–उण्डाऩबऩि ऎऩ्ऩुदल्, पॆय्गिऱ पऩि ऎऩ्ऩुदल्। पिलम्-सूऩाम्। पुरै–उवमवुरुबु। पेऴ्-पॆरुमै।  विडम्-विषम्। अरुन्दुयर्-मऱ्‌ऱॊरुवरालुम् पोक्क अरिदाऩ तुयर्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar and periyavAchchAn piLLai highlight that the arrival of eastern winds and the waking up of swans indicate the morning. They highlight that thoNdaradippodi AzhwAr requests that bhagavAn being Asritha vathsala (one who is very attached to his devotees), he should wake up now and bless his devotees.
+
+கொழுங்கொடி முல்லையின் கொழு மலரணவிக்  
+கூர்ந்தது குணதிசை மாருத மிதுவோ  
+எழுந்தன மலரணைப் பள்ளி கொள்ளன்னம்  
+ஈன் பனி நனைந்த தமிருஞ்சிற குதறி  
+விழுங்கிய முதலையின் பிலம்புரை பேழ்வாய்  
+வெள்ளெயிறுறவதன் விடத்தனுக்கனுங்கி  
+அழுங்கிய ஆனையினருந்துயர் கெடுத்த  
+அரங்கத்தம்மா! பள்ளி யெழுந்தருளாயே.
+
+*kozhungodi mullaiyin kozhu malaraNavik*  
+*kUrnthathu guNadhisai mArutham ithuvO*  
+*ezhundhana malaraNaip paLLikoL annam*  
+*Inpani nanaintha thamirum chiRagudhaRi*  
+*vizhungiya mudhaliyin pilamburai pEzhvAy*  
+*veLLeyiRu uRavathan vidaththinukkku anungi*  
+*azhungiya vAnaiyin arunthuyar keduththa*  
+*arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+guNadhisai mArutham – Wind from the east  
+kozhu kodi – Well nourished creeper  
+mullai – jasmine plant  
+kozhu malar – beautiful flowers  
+aNavi – touching  
+ithuvO – this  
+kUrnthathu – blowing  
+malar aNai – flower-bed  
+paLLi koL – sleeping  
+annam – swans  
+In pani nanaintha – became wet due to the falling snow/fog (like rain)  
+tham – their  
+iru chiRagu – beautiful wings  
+udhaRi – shaking  
+ezhundhana – waking up  
+vizhungiya – swallowed/held (the legs of elephant)  
+mudhalaiyin – crocodile’s  
+pilamburai – like a cave  
+pEzhvAy – big mouth  
+veLLeyiRu uRa – bitten by white and sharp/hard teeth  
+athan – that elephant’s  
+vidaththinukku – for the poison (from those teeth)  
+anungi azhungiya – suffered greatly in pain  
+Anaiyin – elephant’s (gajEndhrAzhwAn’s)  
+aru thuyar – big sorrow  
+keduththa – dispelled  
+arangaththammA – Oh lord/master who is lying down in srIragangam!  
+(AdhalAl) paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The eastern winds have arrived and is blowing with touching the well nourished jasmine creeper enroute. The swans that sleep in the flower-beds are waking up shaking their wings and feathers which have become wet due to the snow/fog falling like rain. You are the one who removed the sorrows of gajEndhrAzhwAn who suffered greatly in pain due to the poison from the biting of the crocodile’s sharp/hard teeth and the crocodile trying to swallow of its foot using the cave like huge mouth. Oh lord/master who is lying down in srIragangam who helped the elephant! please wake up now to bless us.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- bhagavAn revealed vEdham in his hamsAvathAram as said in periya thirumozhi 5.7.3 “*annamAy anRu angu arumaRai payanthAy arangamA nagaramarnthAnE*“. Since swans have woken up, AzhwAr requests srIranganAthan to wake up as well.
+- As mentioned in vishNu dharmam “*paramApadham Apanna:*” – gajEndhrAzhwAn faced a great danger of being killed by the crocodile. But emperumAn arrived there, removed gajEndhrAzhwAn’s trouble, accepted the flower (which was held by gajEndhrAzhwAn for emperumAn) in his lotus feet and his service. This is bhagavAn‘s greatest favour.  Similarly, he descended into srIrangam as srIranganAthan in archAvathAram to uplift all samsAris (who are present in the times after vibhavAvathArams). AzhwAr requests emperumAn to wake up and fulfill their cravings to be blessed by him (just like he removed the sorrow of gajEndhrAzhwAn).
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- AzhwAr says “*paLLikoL annam*” – in dhivya dhEsams (which are very dear to emperumAn), everything – even swans, are given great respect. When emperumAnAr arrived at thiruvEnkatam (thirumalA), periya thirumalai nambi who is emperumAnAr‘s maternal uncle and one of the AchAryas, himself came to the streets to welcome him. When emperumAnAr asked why he himself arrived and did not send some one of lower stature to welcome him, nambi says “*nammil siRiyArillai ingu vaththippAril*” (among those who live here, there is no one lower to me in stature) –  such was his humility.
+- (similar to nanjIyar‘s vyAkyAnam) Since the swans have woken up, emperumAn who also appeared as swan should have woken up by now.
+- Here AzhwAr says “*vizhungiya*” (swallowed) when really the crocodile bites and holds the foot tight. This is similar to a mother seeing child very close to an open well and screams “I lost him” out of fear.
+- For “*arum thuyar*“, it is explained that the sorrow was so big that, perumAL himself jumped directly from paramapadham to rescue gajEndhrAzhwAn.
+- Why are you still sleeping? Would you not wake up and help us who are already fallen in this miserable ocean of samsAram and being bitten by five senses which are like five crocodiles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. Since the easterlies have started wafting in, waking up the swans, indicating the arrival of dawn, out of great affection towards your devotees, you should wake up from your divine sleep.
+
+*kozhungodi mullaiyin kozhumalar aNavi  
+  kUrndhadhu guNadhisai mArudham idhuvO  
+ezundhana malar aNaip paLLi koL annam  
+  InpaNi nanaindha tham irum siRagu udhaRi  
+vizhungiya mudhalaiyin pilamburai pEzhvAy  
+  veLLuyir uRa adhan vidaththinukku anungi  
+azhungiya Anaiyin arum thuyar keduththa  
+  arangaththammA paLLi ezhundharuLAyE*
+
+The wind from eastern direction is gently rubbing against jasmine creepers whose flowers are just blossoming. Swans which were sleeping on that bed of flowers, wake up shaking off the dew which had fallen on their beautiful wings like rain. Oh lord who is having divine sleep in thiruvarangam! You had killed the crocodile, which had hurt gajEndhran (elephant) by biting his leg with its sharp poisoned teeth and tried to swallow his leg with its cave-like mouth, and removed the elephant’s difficulties. You should wake up now and shower your grace on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। कीऴ्क्काऱ्ऱु वीसत्तॊडङ्गि हंसङ्गळै ऎऴुप्पि विडिवै उणर्त्तिविट्टदाले, अडियार्गळिडत्तिल् पेरऩ्बु कॊण्ड तेवरीर् तिरुप्पळ्ळि ऎऴुन्दरुळवेण्डुम् ऎऩ्गिऱार्।
+
+*कॊऴुङ्गॊडि मुल्लैयिऩ् कॊऴु मलर् अणविक्  
+      कूर्न्ददु कुणदिसै मारुदम् इदुवो  
+ऎऴुन्दऩ मलर् अणैप् पळ्ळिगॊळ् अऩ्ऩम्  
+      ईऩ्बऩि नऩैन्द तम् इरुञ् जिऱगु उदऱि  
+विऴुङ्गिय मुदलैयिऩ् पिलम् पुरै पेऴ्वाय्  
+      वॆळ् ऎयिऱु उऱ अदऩ् विडत्तिऩुक्कु अऩुङ्गि  
+अऴुङ्गिय आऩैयिऩ् अरुन्दुयर् कॆडुत्त  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये*
+
+नऩ्गु मलर्न्द मल्लिगैक् कॊडिगळैत् तडवि वन्द कीऴ्क्काऱ्ऱु वीसिक्कॊण्डिरुक्किऱदु। अन्द मलर्प्पडुक्कैयिल् उऱङ्गुम् अऩ्ऩङ्गळ् मऴैबोले पॊऴिन्द पऩियाले नऩैन्द तङ्गळ् सिऱगुगळै उदऱिक्कॊण्डु ऎऴुन्दऩ। तऩ्ऩुडैय कूरिय विषप् पऱ्कळाले कडित्तुत् तुऩ्बुऱुत्ति, तऩ् कुगै पोऩ्ऱ पॆरिय वायाले कजेन्द्राऴ्वाऩिऩ् कालै विऴुङ्गप्पार्त्त मुदलैयैक् कॊऩ्ऱु कजेन्द्राऴ्वाऩिऩ् तुयरैप् पोक्कियवर् तेवरीर्। तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+२.पासुरम्- पूर्वदिंद बीसुव गाळि, हंसगळन्नु ऎब्बिसि, हगलागुत्तिदॆ ऎंदु सूचनॆ कॊडुत्तिदॆ  
+निन्न भक्तरिगागि अत्यंत प्रीतियिंद नीनु निन्न दैविक योग निद्रॆयिंद एळबेकु! .  
+
+कॊऴुंगॊडि मुल्लैयिन् कॊऴुमलर् अणवि  
+कूर्नददु गुणदिसै मारुदम् इदुवो  
+ऎऴुन्दन मलरणैप् पळ्ळिकॊळ्ळन्नम्  
+ईन्पनि ननैंद तम् इरुंजिरगुदरी  
+विऴुंगिय मुदलयिन् पिलम् पुरै पेऴ्वाय्  
+विळ्ळै इरुर अदन् विडत्तिनुक्कनुंगि  
+अऴुंगिय आनॆयिन् अरुंदुयर् कॆडुत्त  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!  
+
+पूर्व दिक्किनिंद बीसुत्तिरुव तंगाळियु आग तानॆ तन्न हूगळु अरळुत्तिरुव मल्लिगॆय बळ्ळिगळन्नु निधानवागि हॊरसुत्तिदॆ. आ हूविन हासिगॆय मेलॆ मलगिद्द हंसगळु तम्म रॆक्कॆगळ मेलॆ मळॆय नीरिनंतिद्द इब्बनि हनियन्नु ऒदरिकॊंडु एळुत्तिवॆ.  
+तिरुवरंगदल्लि दैविक योगनिद्रॆयल्लिरुव नायकने! गुहॆयंतह बायल्लि गजेंद्रन कालन्नु कच्चि नुंगलु प्रयत्निसुत्तिद्द मॊसळॆयन्नु नीनु कॊंदु गजेंद्रनन्नु आपत्तिनिंद कापाडिदॆ! ईग ऎद्दु नम्मन्नॆल्ला अनुग्रहिसु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+रॆंडव पाशुरमु. तूर्पु दिक्कु वासुलु वारि दिनचर्य मॊदलुपॆट्टारु. वेकुव राकनु सूचिस्तू हंसलनु मेल्कॊलुपुतुन्नारु. मी भक्तुल पट्ल प्रेमानुरागमु चूपिंचि, नीवु नी दिव्य निद्रलो नुंडि मेलुकोंडि.
+
+कॊळुंगॊडि मुल्लैयिन् कॊळु मलरणवि  
+कूरन्ददु कुणतिशै मारुदं इदुवो  
+ऎळुंदन मलर्  अणै प्पळ्ळिकॊळ् अन्नं  
+ईन्बनि ननैंद तं इरुं शिऱगुदऱि  
+विळुंगिय मुदलैयिन् पिलं पुरै पेळ्वाय्  
+वॆळ्ळॆयिरुर अदन् विडत्तिनुक्कनुंगि  
+अळुंगिय आनैयिन् अरुंदुयर्कॆडुत्त  
+अरंगत्तम्मा! पळ्ळियॆळुंदरुळाये
+
+तूर्पु दिक्कु नुंडि वस्तुन्न गालि विरिसिन मल्लॆल तीगलनु मॆल्लिगा रासुकुंटू वीस्तोंदि. आ पुव्वुल तल्पंपैन निद्रिस्तुन्न हंसलु, अवि तम अंदमैन रॆक्कलपै पडिन सन्ननि मंचुनु वर्षंला विदिलिंचुकुंटू निद्र लेस्तुन्नायि. तिरुरंगंलो दिव्य निद्रलो उन्न ओ स्वामी! गजेंद्रुनि कालुनु पदुनैन विषपूरित दंतालतो कॊरिकि, दानि गुह लांटि नोटितो अतनि कालुनु म्रिंगडानिकि प्रयत्निंचिन मॊसलिनि नीवु वधिंचि एनुगु कष्टान्नि तीर्चावु. नीवु इक मेल्कॊनि इप्पुडु नी कृपा वर्षान्नि मापै कूडा कुरिपिंचालि.
+</details>
+</details>
 </details>
 
 ## ०३ शुडरॊळि परन्दन
@@ -957,6 +1770,145 @@ wake up and give us you grace:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 मुदऱ्‌पाट्टिल्, कदिरवऩ् कीऴ्त्तिसैयिल् उदयगिरि सिगरत्तिले वन्दु सेर्न्दाऩ् ऎऩ्ऱदु। इप्पाट्टिल् नेराग उदित्तुत् तऩदु तेजस्सै ऎङ्गुम् परप्पिक्कॊण्डु वन्दु तोऩ्ऱिऩाऩॆऩ्गिऱदु। कण्बार्वै पुगुमिडमॆङ्गुम् सूर्यगिरणङ्गळ् परविविट्टऩ; नक्षत्तिरङ्गळ् प्रगासम् कुऩ्ऱिप्पोय्विट्टदु; नक्षत्रादिबदियाऩ सन्दिरऩुम् वैवर्णिय मडैन्दाऩ्; [पगल् विळक्कुप् पोलायिऩऩ् ऎऩ्ऱबडि।] पाक्कुच् चोलैगळिल् मडल्विरिन्द पाळैयिऩ् परिमळत्तै मुगन्दुगॊण्डु विडियऱ्‌ काऱ्‌ऱाऩदु मिगुदियाग वीसानिऩ्ऱदु; कैयुन् दिरुवाऴियुमाऩ तेवरीरुडैय अऴगै नाङ्गळ् कण्डुगळिक्कुम्बडि तिरुप्पळ्ळियुणर्न् दरुळवेणु मॆऩ्गिऱदु। “पऩिमदि, पडरॊळि पसुत्तऩऩ्” ऎऩ्ऱुम् अन्वयिक्कलाम्। वियाक्कियान श्रीसूक्ति –  “आगासप् परप्पॆल्लाम् मुत्तुप् पन्दल् विरित्ताऱ्‌पोलेयिरुक्किऱ नक्षत्रङ्गळिऩुडैय तीप्तियुम् मऱैन्दु इवऱ्‌ऱुक्कु निर्वाहगऩाऩ सन्द्रऩुडैय तीप्तियुम् पोय्त्तु; तेवरीर् अमलङ्गळाग विऴित्तरुळामैयाले सन्द्रऩ् तऩ्बरिगरमुम्दाऩुम् वेऱ्‌ऱुरुक्कॊण्डाऩ्।” पायिरुळ् =पाय्दल्–वियाबित्तल्। पसुमै + पॊऴिल्-पैम् पॊऴिल्; “ईऱु पोदल् इडैयुगरम् इय्यादल्, आदिनीडल् अडियगरम् ऐयादल्, तऩ्ऩॊऱ्‌ऱिरट्टल् मुऩ्ऩिऩ्ऱ मॆय्दिरिदल्, इऩमिगविऩैयवुम् पण्बिऱ्‌कियल्बे” ऎऩ्बदु नऩ्ऩूल्। “वण्बाऩैगळ्” ऎऩ्ऱविडत्तु, पाळैक्कुम् वण्मैयावदु ऒळदार्यम्= तऩ्बक्कलुळ्ळ मणत्तैक् कॊडुक्कै ऎऩ्ऱुम् कॊळ्ळलाम्। वैगऱै-विडियऱ्‌कालम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar and periyavAchchAn piLLai highlight that the sun has arrived with his radiant rays diminishing the shine of the stars. thoNdaradippodi AzhwAr desires to see the beautiful form of emperumAn with the divine disc (sudharsana chakram) in his divine hands.
+
+சுடரொளி பரந்தன சூழ் திசையெல்லாம்  
+துன்னிய தாரகை மின்னொளி சுருங்கி  
+படரொளி பசுத்தனன் பனி மதியிவனோ  
+பாயிறுளகன்றது பைம் பொழில் கமுகின்  
+மடலிடைக் கீறி வண் பாளைகள் நாற  
+வைகறை கூர்ந்தது மாருத மிதுவோ  
+அடலொளி திகழ் தரு திகிரியந் தடக்கை  
+அரங்கத்தம்மா பள்ளியெழுந்தருளாயே.
+
+*sudaroLi paranthana sUzhdhisai ellAm*  
+*thunniya thArakai minnoLi surungip*  
+*padaroLi pasuththanan panimadhi ivanO*  
+*pAyiruL aganRathu paimpozhil kamugin*  
+*madalidaik kIRi vaNpALaigaL nARa*  
+*vaikaRai kUrnthathu mArutham ithuvO*  
+*adaloLi thigazhtharu thigiRiyan thadakkai*  
+*arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUzhdhisai ellAm – everywhere (in all directions)  
+sudar oLi – sun’s rays  
+paranthana – have spread/permeated  
+thunniya – closely located (in the sky)  
+thArakai – stars  
+min oLi – the bright light/shine  
+surungi – reduced/diminished  
+padar oLi – well spread light (of)  
+pani madhi ivan – even this cool moon  
+pasuththanan – lost his shine  
+pAy iruL – well spread darkness  
+aganRathu – removed  
+vaigaRai mArutham idhu – this early morning breeze  
+pai – greenish  
+pozhil – gardens/groves  
+kamugin – betel-nut trees  
+madalidaik kIRi – cutting through the leaves (flaps)  
+vaN pALaigaL nARa – Beautiful spathes giving out nice fragrance  
+kUrnthathu – blowing (carrying that fragrance)  
+adal – very strong  
+oLi thigazhtharu – radiantly shining  
+thigiri – thiruvAzhiyAzhwAn (chakkaraththAzhwAr – sudharasana chakram)  
+am thada kai – (the one with) beautiful big divine hand  
+arangaththammA – Oh lord/master who is lying down in srIragangam!  
+(AdhalAl) paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The sun’s rays have spread everywhere. The well-spread light of the stars which were closely located have lost their light and even this cool moon have lost its shine. The well-spread darkness have been removed. The early morning breeze which cuts through the flaps of the betel-nut trees in the groves have arrived carrying the beautiful fragrance of the beautiful spathes. Oh the one with the radiantly shining and strong sudharasana chakram in your divine hand! Oh lord/master who is lying down in srIragangam! please wake up now to bless us.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- When the king appears, the impostors run away (fearing for their life). Similarly, when the sun appears the darkness disappears immediately.
+- As the enemies are destroyed by the chakkaraththAzhwAr (sudharsana chakram), AzhwAr requests that the sahaja sathru (the enemy which was born along with us), i.e., being controlled by our senses is destroyed to have the senses focussed on emperumAn only to enjoy him.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- As the sun’s radiance is shining, your radiance (which is the source for sun’s radiance) should also shine – for that you need to wake up. *thEjasAm rAshimUrjitham* (vishNu purANam 1.9.67) and *payilum sudaroLi* (thiruvAimozhi 3.7.1) – speaks about the glories of bhagavAn‘s radiance.
+- Even without the sudharsana chakram, emperumAn‘s divine hands are so beautiful. With the sudharsana chakram the beauty becomes multifold.
+- You have come here to bless the ones who are suffering and are looking for your dharsan. Why still sleeping instead of waking up, blessing them and fulfilling the purpose of your descending here?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. Sun has hidden the splendour of stars with his rays. AzhwAr says that he wishes to worship emperumAn’s divine hand which is holding the divine *chakrAyudham* (disc).
+
+*sudar oLi parandhana sUzh dhisai ellAm  
+  thunniya thAragai minnoLi surungip  
+padar oLi pasuththanan pani madhi ivanO  
+  pAyiruL aganRadhu paim pozhil kamugin  
+madal idaik kIRi vaN pALaigaL nARa  
+  vaigaRai kUrndhadhu mArudham idhuvO  
+adal oLi thigazh tharu thigiri am thadakkai  
+  arangaththammA paLLi ezhundharuLAyE*
+
+Sun’s rays have spread in all directions now. The well spread light from densely packed stars has now got hidden. The cool moon too has lost its brightness. Darkness which had spread well has been driven away. The early morning breeze brings the sweet fragrance from areca plant’s leaves after blowing through them. Oh one who has the strong, divine disc on his hand! Oh the lord who has taken divine rest in thiruvarangam! You should wake up and shower your grace on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। कदिरवऩ् तऩ् कदिर्गळिऩ् ऒळियैक् कॊण्डु नक्षत्रङ्गळै मऱैत्ताऩ्। तेवरीरिऩ् तिरुवाऴि पॊरुन्दिय तिरुक्कैयै अडियेऩ् सेविक्कवेण्डुम् ऎऩ्गिऱार्।
+
+*सुडर् ऒळि परन्दऩ सूऴ् तिसै ऎल्लाम्  
+      तुऩ्ऩिय तारगै मिऩ्ऩॊळि सुरुङ्गिप्  
+पडर् ऒळि पसुत्तऩऩ् पऩि मदि इवऩो  
+      पायिरुळ् अगऩ्ऱदु पैम् पॊऴिऱ् कमुगिऩ्  
+मडलिडैक् कीऱि वण् पाळैगळ् नाऱ  
+ * *    वैगऱै कूर्न्ददु मारुदम् इदुवो  
+अडल्* *ऒळि तिगऴ् तरु तिगिरि अम् तडक्कै  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये*
+
+कदिरवऩिऩ् कदिर्गळ् ऎल्ला इडमुम् परवि विट्टऩ। नॆरुक्कमाग अमैन्दिरुन्द नक्षत्रङ्गळिऩ् नऩ्गु परविय ऒळि इप्पॊऴुदु मऱैन्दु, कुळिर्न्द निलवुम् कूडत् तऩ् ऒळियै इऴन्दुविट्टदु। नऩ्गु परवि इरुन्द इरुळ् ऒऴिक्कप्पट्टदु। इन्द अदिगालैक् काऱ्ऱाऩदु पाक्कु मरङ्गळिऩ् मडल्गळैक् कीऱि अदिलिरुक्कुम् अऴगिय नऱुमणत्तैक् कॊण्डु वन्दु सेर्त्तदु। तिरुक्कैयिल् विळङ्गुम् पलम् पॊरुन्दिय तिरुवाऴियै उडैयवरे! तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+३.पासुरम्- सूर्यनु तारॆगळ वैभववन्नु तन्न किरणगळ कांतियिंद मुच्चिद्दानॆ. ई पासुरदल्लि आऴ्वार् तानु चक्रायुधवन्नु हिडिदिरुव ऎंपॆरुमानिन कैयन्नु पूजिसलु आकांक्षिसुत्तारॆ.
+
+सुडरॊळि परन्दन सूऴ् दिसै ऎल्लाम्  
+तुन्निय तारकै मिन्नॊळि सुरुंगि.  
+पडर् ऒळि पसुत्तनन् पनिमदि इवनो  
+पायिरुळ् अगन्रदु पैम् पॊऴिर् कमुगिन्  
+मडलिडैक् कीरि वण् पाळैगळ् नार  
+वैगरै कूर्नददु मारुदम् इदुवो  
+अडल् ऒळि तिगऴ् तरु तिगिरियन् तडक्कै  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+सूर्यन किरणगळ कांतियु ईग ऎल्ला कडॆयू हरडिदॆ.  
+दट्टवागि कट्टल्पट्ट नक्षत्रगळ बॆळकु मुच्चल्पट्टिदॆ.  
+तंपाद चंद्रनु कूड तन्न कांतियन्नु कळॆदुकॊंडिद्दानॆ.  
+ऎल्ला कडॆगू हरडिद्द कत्तलॆयु ईग ओडिसल्पट्टिदॆ.  
+मुंजानॆय तंगाळि ऐरकॆय(अडिकॆ) गिडगळ ऎलॆगळ मेलॆ बीसिकॊंडु , अवुगळिंद इनिदाद सुवासनॆयन्नु तरुत्तिदॆ. बलवाद दैविक चक्रायुधवन्नु कैयल्लि हिडिदुकॊंडु, तिरुवरंगदल्लि दैविक विश्रांतिगॊंडिरुव नायकने! नीनु ऎद्दु नम्मन्नु अनुग्रहिसबेकु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+मूडव पाशुरमु. सूर्युडु तन किरणालतो नक्षत्र कांतिनि दाचिवेस्तुन्नाडु. दिव्य चक्रायुधमुनु पट्टुकॊनि उन्न भगवानुडि दिव्य हस्तान्नि आराधिंचालनि तानु कोरुकुंटुन्नाननि आळ्वार् विवरिस्तुन्नारु.
+
+शुडरॊळि परन्दन शूळ् दिशै यॆल्लां  
+तुन्निय तारकै मिन्नॊळि शुरुङ्गि  
+पडरॊळि पशुत्तनन् पनिमदि इवनो  
+पायिरुळ् अगन्ऱदु पैम्पॊळिल् कमुगिन्  
+मडलिडै क्कीऱि वण् पाळैगळ्  नाऱ  
+वैकऱै कूरन्ददु मारुदं इदुवो  
+अडलॊळि तिगळ् तरु तिगिरियं तॊडक्कै  
+अरंगत्तम्मा! पळ्ळियॆळुन्दरुळाये
+
+सूर्युनि किरणालु इप्पुडु अन्नि दिक्कुला व्यापिंचि उन्नायि. दट्टमैन नक्षत्राल नुंडि वच्चे कांति इप्पुडु दागिपोयिंदि. चल्लनि चंद्रुडु कूडा तन कांतिनि कोल्पोयाडु. अंतटा व्यापिंचि उंडिन चीकटि मटुमायमय्यिंदि. उदयान्ने वक्क चॆट्टु आकुल गुंडा वीस्तुन्न गालि तीपि सुवासननु तनतो पाटु तीसुकुवस्तोंदि. चेतिलो बलमैन दिव्य चक्रमु उन्नवाडा! तिरुरंगंलो दिव्य विश्रांति तीसुकुंटुन्न ओ स्वामि! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
 </details>
 </details>
 </details>
@@ -1092,6 +2044,140 @@ O dear god of Srirangam, wake up and give us your grace:
 इळङ्गऩ्ऱायिरुक्कच् चॆय्देयुम् ओङ्गियिरुप्पऩवाऩ ऎरुमैक्कऩ्ऱुगळै मेय्च्चलुक्कागक् कट्टविऴ्त्तु विडुगिऱ इडैयर् ऊदुगिऱ पुल्लाङ्गुऴलोसैयुम्, सेक्कळिऩ् कऴुत्तिल् कट्टप्पट्टुळ्ळ मणिगळिऩ् ऒलियुम् इव्विरण्डुम् विरविय त्वनियाऩदु ऎत्तिसैयुम् परविविट्टदु। सोलैक्कुळ् मात्तिर मऩ्ऱिये वॆळिनिलमाऩ वयलिल् तडागङ्गळिलुण्डाऩ तामरै मुदलियवऱ्‌ऱिल् वण्डुगळाऩवै आरावारञ्जॆय्दु कॊण्डु सिदऱिऩ; तेवर्गळिऩ् कारियमुम् मुऩिवर्गळिऩ् कारियमुञ्जॆय्दऱ्‌कुप् पडादऩबट्ट पॆरुमाऩे! इऩ्ऱु ऎङ्गळ् कारियमुम् सिऱिदु सॆय्वदऱ्‌कु पळ्ळियुणर्न्दरुळवेणु मॆऩ्गिऱदु। [इरिन्दऩ सुरुम्बिऩम्।] पॊऴुदुविडिन्दु पूक्कळ् अलर्न्दबिऱगु वण्डुगळ् वन्दु पडिन्दु तेऩैप् परुगिविट्टु आर्त्तुक् कॊण्डु किळम्बिविट्टऩ- ऎऩ्ऱुम्, नेऱ्‌ऱु मालैप्पॊऴुदिल् मदु पाऩत्तिऱ्‌कागत् तामरै मलरिऩुळ् पुगुन्दवाऱे सूरियऩ् अस्तमिक्क, मलर् मूडिक्कॊळ्ळ, इरवॆल्लाम् अदऩुळ्ळे किडन्दु वरुन्दिऩ वण्डुगळ् इप्पॊऴुदु विडिन्दावाऱे पूक्कळ् मलर, आरवारञ्जॆय्दु कॊण्डु किळम्बि ओडिप् पोयिऩ ऎऩ्ऱुम् करुत्तुरैक्कलाम्। इरिदल्-साय्दल्, ओडुदल्। “वेळ्वियुङ् गात्तु” ऎऩ्बदु सिलर् पाडम्। अवबिरदम्-अवप्रुदमॆऩ्ऩुम् वडसॊल् तिरिबु; यञ्ञबागादिगळिऩ् मुडिविल् सॆय्युम् स्नानम् अयोत्ति–अयोत्या।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar highlights that thoNdaradippodi AzhwAr is praying to emperumAn to wake up and help remove the hurdles that stop him from experiencing/enjoying emperumAn just like he helped his devotees as srI rAma by destroying their enemies.
+- periyavAchchAn piLLai highlights that the cowherd boys are taking the cattle for grazing (their free roaming and feeding on grass). The sounds of the bells from the cattle and the humming of the bees are heard identifying the dawn. Thus AzhwAr requests  emperumAn who is the destroyer of enemies and protector of everyone to wake up and bless him.
+
+மேட்டிள மேதிகள் தளைவிடு மாயர்கள்  
+வேய்ங்குழ லோசையும் விடை மணிக் குரலும்  
+ஈட்டிய இசை திசை பரந்தன வயலுள்  
+இருந்தின சுரும்பினம் இலங்கையர் குலத்தை  
+வாட்டிய வரிசிலை வானவ ரேறே  
+மாமுனி வேள்வியைக் காத்து அவபிரதம்  
+ஆட்டிய அடு திறல் அயோத்தி யெம்மரசே  
+அரங்கத்தம்மா பள்ளி யெழுந்தரு ளாயே.
+
+*mEttiLa mEdhigaL thaLai vidum AyargaL*  
+*vEynguzhal Osaiyum vidaimaNik kuralum*  
+*Ittiya visaidhisai parandhana vayaluL*  
+*irinthana surumbinam ilangaiyar kulaththai*  
+*vAttiya varisilai vanavarERE!*  
+*mAmuni vELviyaik kaththu*  
+*avabiratham Attiya adu thiRal ayOththi emmarasE!*  
+*arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEdu iLa mEdhigaL – tall and young buffaloes  
+thaLai vidum – letting them (buffaloes) loose (for grazing)  
+AyargaL – cowherds (who are blowing)  
+vEynguzhal Osaiyum – the sound/music from the flute  
+maNi – (of the) bells  
+kuralum – sound  
+Ittiya isai – the sound of the two (cowherds’ flutes and bells tied on the buffaloes)  
+dhisai paranthana – spread in all directions  
+vayaluL – in the green-fields  
+surumbu inam – group of beetles  
+irinthana – started with cheerful sound  
+ilangiyar kulaththai – rAkshasa clan  
+vAttiya – destroyed  
+vari silai – (one who holds) Beautiful bow named sArngam  
+vAnavar ERE! – dhEvAdhi dhEva! God of gods!  
+mAmuni – visvAmithra maharishi’s  
+vELviyai – yAga – fire sacrifice  
+kAththu – protected  
+avabiratham Attiya – facilitated the holy dip/bathing after successful completion of the yAgam  
+adu thiRal – one who has great valour which can destroy enemies  
+ayOththi emmarasE – My lord! due to you are being the ruler of ayOdhyA  
+arangaththammA – Oh lord/master who is lying down in srIragangam!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The sound/music from the flutes of the cowherds who have let loose their buffaloes for grazing is spread in all directions. The beetles in the green-fields have started their day with cheerful sounds. Oh srI rAma! you destroyed the rAkshsas and protected the yAgam of sage viswAmithra and helped him complete his yAgam and undergo the avabrutha snAnam (holy bathing done after successful completion of yAgam). You are our lord for being the king of ayOdhyA and you have great valour that will easily destroy your enemies. Oh lord/master who is lying down in srIragangam! please wake up now to bless us.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- srI rAma felt great satisfaction after killing rAvaNa with his bow named sArngam since that was the desire of the dhEvas (starting with brahmA) who were being greatly troubled by rAvaNa. Here emperumAn‘s quality of being happy when his devotees are protected is highlighted.
+- The glories of [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) is highlighted. While srI rAma in ayOdhyA was only visible during his life time, as srIranganAthan (in [archAvathAram](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)), he is visible for many many generations (who are well after the time of srI rAma’s vibhavAvathAram). Such is his saulabhyam (easy approachability) in [archAvathAram](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) that he is waiting for everyone to approach him.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- Beautiful sense of humour from periyavAchchAn piLLai. He says AzhwAr highlighting that the cows and cattles have woken up is to indicate to emperumAn that “even beings of lower intelligence have woken up. You are the supreme being with supreme intelligence and should you not have woken up yet?”. narasimha purANa slOkam 16.13 “*AhAra nidhrA bhaya maithunAni thulyAni kalvathra samasthajanthO: \| gyAnAth visishtO hi nara: parEbhyO gyAnEna hIna: pasubis samAna: \|\|*” is quoted. This says: AhAram (eating), nidhrA (sleeping), bhayam (out of fear, living together in a community) , maithuna (mating and progeny) is common for all beings. But human form is more intelligent than other forms. If such intelligence is not manifested/used, he is as good as cows (other animals).
+- Reason for hailing viswAmithra as “mAmuni” (great sage) is explained beautifully. muni means who is in constant meditation – through their intense power they can accomplish any goal just by desiring for such things. Here, viswAmithra, instead of using his own svAthanthriyam (independence) and power to protect his yAgam, he fully submitted to srI rAma and fulfilled his task. This total dependence on emperumAn gained him the fame of “mAmuni” from AzhwAr‘s words.
+- As said in srI rAmAyaNam bAlakANdam 1.97 “*dhasavarsha saharANi dhasa varsha sathAni cha \| rAmO rAjyam upAsithvA brahmalOkam gamishyathi*” – srI rAma will rule his kingdom for 11000 years and will return his own divine abode, srI rAma lived only for 11000 years. But srIranganAthan is here for many many milleniums to help everyone. So, to have the fully accomplished, please wake up and bless us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr tells emperumAn that he should wake up and destroy his enemies who are a hurdle to his enjoying emperumAn, just as he had done during rAmAvathAram.
+
+*mEttu iLa mEdhigaL thaLai vidum AyargaL  
+  vEynguzhal Osaiyum vidai manik kuralum  
+Ittiya isai dhisai parandhana vayaluL  
+  irindhina surumbinam ilangaiyar kulaththai  
+vAttiya varisilai vAnavar ERE  
+  mAmuni vELviyaik kAththu avabiradham  
+Attiya adu thiRal ayOdhdhi em arasE  
+  arangaththammA paLLi ezhundharuLAyE*
+
+The sound as the herd-boys play on their flutes after letting their buffaloes to graze and the sound from the bells tied to the necks of buffaloes together pervade in all directions. The beetles on the grass have started humming. Oh SrI rAma, who has the divine bow SArngam which roasts enemies, and who is the supreme entity! Oh the one who became our lord after destroying the demons, thus helping the sage viSvAmithra to complete his *yAga* (ritual) and who had *avabruthasnAnam* (divine bath), one who became the lord of ayOdhyA which has the strength to destroy its enemies! Oh one who has divine rest in thiruvarangam! You should wake up and shower your grace on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। तेवरीर् तिरुप्पळ्ळि उणर्न्दु अडियेऩुक्कु तेवरीरै अऩुबविक्कत् तडैयाग इरुक्कुम् विरोदिगळै श्रीरामावदारत्तिले सॆय्दाऱ्पोले पोक्कियरुळ वेण्डुम् ऎऩ्गिऱार्।
+
+*मेट्टु इळ मेदिगळ् तळै विडुम् आयर्गळ्  
+      वेय्ङ्गुऴल् ओसैयुम् विडै मणिक् कुरलुम्  
+ईट्टिय इसै तिसै परन्दऩ वयलुळ्  
+      इरिन्दऩ सुरुम्बिऩम् इलङ्गैयर् कुलत्तै  
+वाट्टिय वरिसिलै वाऩवर् एऱे  
+      मा मुऩि वेळ्वियैक् कात्तु अवबिरदम्  
+आट्टिय अडु तिऱल् अयोत्ति ऎम् अरसे  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये।*
+
+तङ्गळ् इळम् ऎरुमैगळै मेयविट्टुक् कुऴल् ऊदुम् इडैयर्गळिऩ् कुऴल् ओसैयुम्, ऎरुदुगळिऩ् कऴुत्तिल् उळ्ळ मणियोसैयुम् सेर्न्दु ऎल्लात् तिसैगळिलुम् परवि उळ्ळदु। पुल्वॆळियिल् इरुक्कुम् वण्डुगळ् रीङ्गारमिडत् तॊडङ्गिविट्टऩ। ऎदिरिगळै वाट्टक्कूडिय सार्ङ्गम् ऎऩ्ऩुम् विल्लै उडैय तेवादिदेवऩाऩ श्री रामऩे! राक्षसर्गळै अऴित्तु विच्वामित्ररिऩ् यागत्तै मुडिक्क उदवि अवप्रुद स्नाऩत्तैयुम् (तीर्त्तवारियैयुम्) नडत्तिय, ऎदिरिगळै अऴिक्कक्कूडिय पलत्तै उडैय, अयोत्तिक्कुत् तलैवऩागैयाले ऎङ्गळुक्कु स्वामियाऩवऩे! तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+४.पासुरम्- ई पासुरदल्लि, तानु ऎंपॆरुमानन्नु अनुभविसलु तडॆयागिरुव तन्न शत्रुगळन्नु रामायणदल्लि माडिदंतॆ संहार माडबेकॆंदु आऴ्वार् ऎंपॆरुमानन्नु केळिकॊळ्ळुत्तारॆ.
+
+मेट्टिळ मेदिगळ् तळै विडुम् आयर्गळ्  
+वैंगुऴल् ओसैयुम् विडै मणिक् कुरलुम्  
+ईट्टिय इसै दिसै परन्दन वयलुळ्  
+इरिन्दन सुरुंबिनम् इलंगयर् कुलत्तै  
+वाट्टिय वरिसिलै वानवर् एरे  
+मा मुनि वेळ्वियैक् कात्तु  
+अवबिरदम् आट्टिय अडु तिरल् अयोद्धि ऎम् अरसे  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+ऎम्मॆगळन्नु मेयिसुव हुडुगरु तम्म ऎम्मॆगळन्नु हुल्लु मेयलु बिट्टु कॊळलन्नु बारिसुव ध्वनि मत्तु आ ऎम्मॆगळ कंठदल्लिरुव घंटॆगळ शब्द ऎल्ला दिक्कुगळल्लू व्यापिसुत्तिदॆ.हुल्लिन मेलिरुव रॆक्कॆ हुळगळु (Beetles) झेंकरिसलु प्रारंभिसिवॆ. सर्वोच्च अस्तित्वनाद, शत्रुगळन्नु सुट्टु हाकुव ‘शार्ंगम्’ऎन्नुव दैविक बिल्लन्नु हिडिदिरुव श्री रामने! शत्रुगळन्नु नाश माडुव शक्तियुळ्ळ अयोध्यॆय राजने! अवभृतस्स्नान (दैविक जळक) माडिदवने! राक्षसरन्नु संहार माडि ऋषि विश्वामित्ररिगॆ यागवन्नु पूर्ति माडलु अनुग्रहिसिदवने! नम्मॆल्लरिगू नायकनादवने! तिरुवरंगदल्लि दैविक विश्रांति तॆगॆदुकॊंडिरुववने! ऎद्दु नम्मन्नु अनुग्रहिसु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+नाल्गव पाशुरमु. तानु भगवानुडिनि आनंदिंचनिव्वकुंडा अड्डंकिगा उन्न तन शत्रुवुलनु रामावतार समयंलो नाशनं चेसिनट्लुगा हतं चेयडानिकि मेल्कोमनि, आळ्वारु भगवानुडिकि विन्नपिंचुकुंटुन्नाडु.
+
+मेट्टिळ मेदिगळ् तळैविडुं आयर्गळ्  
+वेय्ं कुळलोशैयुम् विडै मणि क्कुरलुम्  
+ईट्टिय इशै दिशै परन्दन वयलुळ्  
+इरिंदिन शुरुम्बिनं  इलंगैयर् कुलत्तै  
+वाट्टिय वरिशिलै वानवर् एऱे  
+मामुनि वेळ्वियै कात्तु अवपिरदम्  
+आट्टिय अडुतिऱळ् अयोत्ति ऎम्मरशे  
+अरंगत्तम्मा! पळ्ळियॆळुन्दरुळाये
+
+गो बालुरु तम गेदॆलु मेयडानिकि वदिलि तम पिल्लनग्रोविनि वायिंचुकुंटुन्नारु, वाटि मॆडलो कट्टिन गंटल शब्दं अन्नि दिक्कुललो व्यापिंचिंदि. गड्डिपरकल मीद उन्न तूनीगलु कूडा शब्दं चेयडं प्रारंभिंचायि. ओ श्री रामा, शत्रुवुलनु चील्चिवेसे सारंग विल्लु उन्नवाडा, अत्युन्नत तत्वमैनवाडा!  राक्षसुलनु नाशनं चेसि मा प्रभुवुगा मारिनवाडा,  विश्वामित्रुडने ऋषिनि तन यागं संपन्नमु गाविंचडंलो सहायं चेसिनवाडा, अवब्रुतस्नानं (दिव्य स्नानं) काविंचिनवाडा, शत्रुवुलनु नाशनं चेसे बलमुगल अयोध्यकु प्रभुवु अयिनवाडा!  तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
+</details>
+</details>
 </details>
 
 ## ०५ पुलम्बिन पुट्कळुम्
@@ -1218,6 +2304,149 @@ O dear god, wake up and give us your grace:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कीऴ्बाट्टिल् वयऱ्‌काडुगळिल् वण्डुगळ् उणर्न्दमै कूऱप्पट्टदु; अव्वळवेयल्ल; सोलैवाय्प्पाले पॊऴुदु विडिन्ददुम् अऱियप्पॆऱादे परमसुगमागक् किडन्दुऱङ्गक्कडव पऱवैगळुम् पोदुवैगिऩबडि कण्डु उणर्न्दमै इप्पाट्टिल् कूऱप्पडुगिऩ्ऱदु। वयलुळ् वण्डुगळ् उणर्न्ददु पगवत्प्रवणर् उणर्न्ददॊक्कुम् ऎऩ्बर् पॆरियवाच्चाऩ्बिळ्ळै। उऱङ्गु कैक्के अदिग सामक्रियुळ्ळ संसारिगळ् उणर्वदऩ्ऱो अरुमै। पॊऴिल्गळिऩ् वाय्=वाय्-एऴऩुरुबु। अरवम्-रव: ऎऩ्ऱ वडसॊल् विगारम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar highlights that thoNdaradippodi AzhwAr is saying to emperumAn that the dhEvas have arrived with flowers to worship him and since he (emperumAn) does not distinguish between his devotees (high/low), AzhwAr requests him to wake up and accept everyone’s kainkaryam.
+- periyavAchchAn piLLai highlights that in the previous pAsuram, AzhwAr spoke about beetles that were sleeping in the fields and in this pAsuram, AzhwAr speaks about the birds that are sleeping in the gardens/groves. The beetles that are sleeping in the fields are woken up easily as soon as they see the sun rising – these are like the devotees who have controlled their senses.  But the birds that are sleeping in the gardens/groves are woken up only after full dawn – these are like the materialistic people who are engaged in sense enjoyment.
+
+புலம்பின புட்களும் பூம்பொழில்களின் வாய்  
+போயிற்றுக் கங்குல் புகுந்தது புலரி  
+கலந்தது குணதிசை கனைகடலரவம்  
+களிவண்டுமிழற்றிய கலம்பகம் புனைந்த  
+அலங்கலந் தொடையல் கொண்டடியிணை பணிவான்  
+அமரர்கள் புகுந்தனராதலி லம்மா  
+இலங்கையர் கோன் வழிபாடு செய் கோயில்  
+எம்பெருமான் பள்ளி யெழுந்தருளாயே.
+
+*pulambina putkaLum pUmpozhilgaLin vAy*  
+*pOyiRRuk kangul pugunthathu pulari*  
+*kalanthathu guNadhisai kanaikadal aravam*  
+*kaLivaNdu mizhaRRiya kalambagam punaintha*  
+*alangalan thodaiyal koNdu adiyiNai paNivAn*  
+*amarargaL pugunthanar Adhalil ammA*  
+*ilangaiyarkOn vazhipAdu sey kOyil*  
+*emperumAn paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pU – blossomed  
+pozhilgaLin vAy – in the gardens/groves  
+putkaLum – birds  
+pulambina – (woke up and) made cheerful sounds  
+kangul – the night  
+pOyiRRu – gone  
+pulari – early morning time  
+pugunthathu – arrived  
+guNadhisai – in the eastern direction  
+kanai – noisy  
+kadal – sea/ocean  
+aravam – sound  
+kalanthathu – spread  
+kaLi – joyful (due to drinking of honey)  
+vaNdu – beetles  
+mizhaRRiya – by the humming sound  
+kalambagam punaintha – prepared with different flowers  
+am – beautiful  
+alangal thodaiyal koNdu – having the garlands  
+amarargaL – dhEvas  
+adi iNai paNivAn – to worship (your) divine lotus feet  
+pugunthanar – arrived  
+Athalil – thus  
+ammA – Master of all!  
+ilangaiyarkOn vazhipAdu sey kOyil – temple served by vibhishaNAzhwAn who is the king of lankA  
+emperumAn – Oh my lord/master!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The birds that are in the well-blossomed-flower-rich groves are making cheerful sounds. The night is gone and the day has arrived. The sound of the noisy sea in the eastern direction is heard everywhere. The dhEvas have arrived to worship your lotus feet with garlands prepared using beautiful flowers that still has the beetles that are making joyfully noise after drinking the honey (in the flowers). Thus, you, who are lying down in srIrangam which was worshipped/served by vibhishaNAzhwAn who is the king of lankA! Oh my lord/master (who is lying down in srIragangam)! please wake up now to bless us.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- Night is highlighted as the time when thamO guNam engulfs everyone and puts them to sleep. Early morning is identified as the time suitable for worshiping emperumAn as everyone will be situated in sathva guNam early in the morning.
+- emperumAn crowned vibhishaNAzhwAn as the king of lankA even after him being the brother of rAvaNa who had great enmity towards him. He only saw the devotion of vibhishaNAzhwAn and accept him as his brother.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- thoNdaradippodi AzhwAr himself says in thirumAlai 14th pAsuram “*vaNdinam uralum sOlai, mayilinam Alum sOlai, koNdal mIdhaNavum sOlai*” – srIrangam is filled with beautiful groves where the beetles make beautiful humming sound, the peacocks dance and the clouded sky keeping the place cool. The sound they make resembles them questioning “why is periya perumAL still sleeping?”
+- periyavAchchAn piLLai says AzhwAr is first saying dhEvas who are prayOjanAntharaparars (ones who seek out material benefits) are waiting to serve periya perumAL. But periya perumAL is still not waking up. So he goes on to highlight that emperumAn is lying down facing south where vibhIshaNAzhwAn is crowned by him even though he was the younger brother of rAvaNan. AzhwAr is referring to vibhIshaNAzhwAn saying “You were brought over here by vibhishaNAzhwAn. Should he himself come here and wake you up?”
+- He also explains “*vazhipAdu seygai*” (worshiping) means acting according to the will of emperumAn. emperumAn is Asritha parAdhInan (totally under the control of his devotees). Though vibhishaNAzhwAn was originally carrying periya perumAL to lankA, enroute, emperumAn decided to stay here in srIrangam to uplift everyone. AzhwAr says “to fulfill such desire, you should wake up now and bless us all”.
+
+While in all pAsurams (except last pAsuram), arangaththammA is used in the end, only in this pAsuram emperumAn is used. This is to highlight that periya perumAL is “emperumAn“, i.e., my (AzhwAr‘s) dear master.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says that celestial entities have arrived with flowers to worship you. Since you do not see any distinction among your followers, you should wake up and accept the services of all.
+
+* pulambina putkaLum pUm pozhilgaLin vAy  
+   pOyiRRuk kangul pugundhadhu pulari  
+kalandhadhu guNadhisaik kanaikadal aravam  
+  kaLi vaNdu mizhaRRiya kalambagam punaindha  
+alangal am thodaiyal koNdu adiyiNai paNivAn  
+  amarargaL pugundhanar Adhalil ammA  
+ilangaiyar kOn vazhipAdu sey kOyil  
+  emperumAn paLLI ezhundharuLAyE*
+
+Birds in the gardens, which are full of blossomed flowers, are chirping joyously. Night has withdrawn and dawn has settled in. The sound of ocean on the eastern side is heard in all directions. To worship you, celestial entities have arrived with garlands, in which beetles are humming to drink the nectar. Oh the one who is worshipped by vibhIshaNa, the king of lankA! Oh the one who is having divine rest in thiruvarangam! You should wake up and bless us all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। तेवर्गळ् पुष्पङ्गळुडऩ् तेवरीरैत् तॊऴ वन्दुळ्ळार्गळ्। अडियार्गळिल् उयर्वु ताऴ्वु पार्क्कादवरागैयाल् तेवरीर् तिरुप्पळ्ळि उणर्न्दु ऎल्लोरुडैय कैङ्गर्यत्तैयुम् एऱ्ऱुक्कॊळ्ळ वेण्डुम् ऎऩ्गिऱार्।
+
+*पुलम्बिऩ पुट्कळुम् पूम् पॊऴिल्गळिऩ् वाय्  
+      पोयिऱ्ऱुक् कङ्गुल् पुगुन्ददु पुलरि  
+कलन्ददु कुणदिसैक् कऩैगडल् अरवम्  
+      कळि वण्डु मिऴऱ्ऱिय कलम्बगम् पुऩैन्द  
+अलङ्गल् अम् तॊडैयल् कॊण्डु अडियिणै पणिवाऩ्  
+      अमरर्गळ् पुगुन्दऩर् आदलिल् अम्मा  
+इलङ्गैयर्गोऩ् वऴिबाडु सॆय् कोयिल्  
+      ऎम्बॆरुमाऩ् पळ्ळि ऎऴुन्दरुळाये*
+
+मलर्न्द पुष्पङ्गळ् निऱैन्दिरुक्कुम् सोलैगळिल् उळ्ळ पऱवैगळ् आऩन्दमाग ओसै ऎऴुप्पुगिऩ्ऱऩ। इरवु विलगि विडियल् वन्दुविट्टदु। किऴक्कुत् तिसैयिल् इरुक्कुम् कडलिऩ् ओसै ऎल्ला इडत्तिलुम् केट्किऱदु। तेवर्गळ् तेवरीरैत् तॊऴ, वण्डुगळ् तेऩैक्कुडित्तु आऩन्दमाग रीङ्गारमिट्टुक् कॊण्डिरुक्कुम् अऴगिय मलर्गळाले तॊडुक्कप्पट्ट मालैगळैक् कॊण्डु वन्दुळ्ळऩर्। आगैयाल्, इलङ्गैक्कु राजावाऩ विबीषणाऴ्वाऩाले वणङ्गप्पट्टवरे! तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+५.पासुरम्- ई पासुरदल्लि आऴ्वार् ऎंपॆरुमाननिगॆ “ स्वगीय निवासिगळॆल्ला निन्नन्नु पूजिसलु हूगळन्नु तंदिद्दारॆ. नीनु निन्न भक्तरन्नु भेदभावनॆयिंद नोडुवुदिल्लद कारण , ऎद्दु ऎल्लर कैंकर्यगळन्नू स्वीकरिसु! “ऎंदु हेळुत्तारॆ.
+
+पुलंबिन पुट्कळुम् पूम् पॊऴिल्गळिन् वाय्  
+पोयिट्रु कंगुल् पुहुन्ददु पुलरि.  
+कलंददु गुणदिसैक् कनैकडल् अरवम्  
+कळि वंडु मिऴट्ट्रिय कलंबगम् पुनैंद  
+अलंगल् अम् तॊडयल् कॊंडु अडियिणै पणिवान्  
+अमरर्गळ् पुहुन्दनर् आदलिल् अम्मा  
+इलंगयर् कोन् वऴिपाडु सै कोयिल्  
+ऎंपॆरुमान् पळ्ळि ऎऴुंदरुळाये!
+
+अरळिरुव हूगळु तुंबा तुंबिरुव वनदल्लिरुव पक्षिगळु संतोषदिंद चिलिपिलिसुत्तिवॆ!  
+रात्रि हिंतॆगॆदुकॊंडिदॆ मत्तु मुंजानॆ नॆलॆसिदॆ. समुद्रद शब्द पूर्व दिक्किनिंद ऎल्ला दिक्कुगळल्लू केळिसुत्तिदॆ.  
+जेनन्नु कुडियलु रॆक्कॆ हुळगळु अंटिकॊंडिरुव हूमालॆगळॊंदिगॆ निन्नन्नु पूजिसलु स्वगीय जीविगळु  
+बंदिद्दारॆ. विभीषणनिंद पूजिसल्लट्ट लंकॆय राजने! तिरुवरंगदल्लि दैविक विश्रांतिगॊंडिरुववने! ऎद्दु नम्मन्नु अनुग्रहिसु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+ऐदव पाशुरमु. तननु आराधिंचडानिकि देवलोक वासुलु पुष्पालतो वच्चायनि आळ्वार् विवरिस्तुन्नारु. नीवु नी सेवकुल मध्य तेडा चूपवु काबट्टि, नीवु मेल्कॊनि अंदरि सेवलनु स्वीकरिंचालि.
+
+* *पुलंबिन पुट्कळुं पूम्  पॊळिळ्गळिन् वाय्  
+पोयिऱ्ऱु क्कंगुळ् पुगुंददु पुलरि  
+कलन्ददु कुणदिशै कनै कडलरवं  
+कळि वण्डु मिळऱ्ऱिय कलम्बगन् पुनैन्द  
+अलंगळ् अं तॊडैयळ् कॊण्डु अडियिणै पणिवान्  
+अमरर्गळ् पुगुन्दनर् आदलिल् अम्मा  
+इलंगैयर् कोन् वळिपाडु शॆय् कोयिळ्  
+ऎंबॆरुमान् पळ्ळियॆळुंदरुळाये
+
+विकसिंचिन पुव्वुलतो निंडिन तोटललो पक्षुलु आनंदंगा किलकिललाडुतुन्नायि. रात्रि पोयि वेकुव वच्चिंदि. तूर्पुन उन्न महासमुद्रं यॊक्क अलल शब्दं अन्नि दिक्कुल्लो  विनबडुतुंदि. निन्नु आराधिंचडानिकि, देवलोक वासुलु पूलदंडलतो वच्चारु, वाटिलो नुंडि तुम्मॆदलु तेनॆ त्रागालनि प्रयत्निस्तुन्नायि. लंकाधिपति अयिन विभीषणुनिचे पूजिंपबडेवाडा! तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापै कुरिपिंचालि.
 </details>
 </details>
 </details>
@@ -1347,6 +2576,141 @@ O dear god of Srirangam, wake up and give us your grace
 त्वादसादित्यर्गळ्, एगादसरुत्रर्गळ, तेवसेनाबदियाऩ षण्मुगऩ्, मरुत्तुक्कळागिऱ तेवदैगळ्, अष्टवसुक्कळ् मऱ्‌ऱुम् सॊल्लिच् चॊल्लाद तेवदैगळॆल्लाम् परिगासमेदराय्, तेवारीर् तिरुप्पळ्ळियुणर्न्दरुळुम् पोदिल् मुदऱ्‌ कडाक्षवीक्षणत्तै विरुम्बि “नाऩ् मुऱ्‌पड नाऩ् मुऱ्‌पड” ऎऩ्ऱु तिरण्डु वन्दु निऩ्ऱार्गळ्; तिरुप्पळ्ळियुणर्न्दरुळिक् कडाक्षित्तरुळ वेणुमॆऩ्गिऱदु। “[कुमरदण्डम् पुगुन्दीण्डिय वॆळ्ळम्] ‘तेव सेनाबदि’ ऎऩ्ऱु मुऩ्ऩे सॊल्लुगैयाले ‘कुमरऩ्’ ऎऩ्ऱु अवऩ् पेराय्, ‘तण्डम्’ ऎऩ्ऱु तण्डुक्कुप् पेराय्, इत्ताल् सेनैयुम् वरक्कडवदिऱे अङ्ङऩऩ्ऱिये, तेवजादियागैयाले षोडस वयस्कायिरुप्पार्गळिऱे इऩि, तण्डम् ऎऩ्गिऱदु अव्ववरायुद पेदङ्गळै यॆऩ्ऩवुमाम्” ऎऩ्बदु वियाक्याऩम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar and periyavAchchAn piLLai highlight that along with subrahmaNya who is the chief of the army of the dhEvas, all the dhEvas who are given the position to manage the activities of the material universes (by bhagavAn) have arrived with their wives, vehicles, servants, etc., to worship emperumAn and have their desires fulfilled. thoNdaradippodi AzhwAr requests emperumAn to wake up and give them his merciful vision.
+
+இரவியர் மணிநெடுந் தேரொடு மிவரோ  
+இறையவர் பதினொரு விடையரு மிவரோ  
+மருவிய மயிலினனறு முகனிவனோ  
+மருதரும் வசுக்களும் வந்துவந்தீண்டி  
+புரவியோடாடலும் பாடலும் தேரும்  
+குமரதண்டம் புகுந்தீண்டிய வெள்ளம்  
+அருவரையனைய நின் கோயில் முன்னிவரோ  
+அரங்கத்தம்மா பள்ளி யெழுந்தருளாயே.
+
+*iraviyar maNi nedum thErodum ivarO  
+iRaiyavar padhinoru vidaiyarum ivarO  
+maruviya mayilinan aRumugan ivanO  
+marutharum vasukkaLum vandhu vandhu INdi  
+puraviyOdu Adalum pAdalaum thErum  
+kumara thaNdam pugundhu Indiya veLLam  
+aruvarai anaiya nin kOyil mun ivarO  
+arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNi – best  
+nedu – big  
+thErodum – with the chariot  
+iraviyar – dhvAdhasa (12) Adhithyas (suns)  
+iRaiyavar – the contoller of samsAris  
+padhinoru vidaiyar – EkAdhasa (11) rudhras  
+maruviya – most suitable  
+mayilinan – one who has peacock as his vehicle  
+aRumugan – (the six headed) subrahmaNya  
+marutharum – the 49 marudhas (wind dhEvathAs)  
+vasukkaLum – the eight vasus  
+vandhu vandhu – arriving to the front pushing each other  
+INdI – staying close together in a group  
+puraviyOdu thErum – (their – dhEvas) chariots with the horses  
+pAdalum Adalum – singing and dancing  
+kumarathaNdam pugundhu – groups and groups of dhEvas arrived  
+INdiya veLLam – closely positioned crowd (like a flood of water)  
+aru varai anaiya – like a big mountain  
+kOyil – in the temple  
+ninmun – in front of your divine vision  
+ivarO, ivanO – they are present  
+arangaththammA – Oh my lord/master lying down in srIrangam!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The 12 Adhithyas arrived in their best and big chariots. The 11 rudhras who are the controllers of the material world and the materialistic people have arrived. The six headed subrahmaNya have arrived with his most suitable peacock vehicle. The 49 maruthas and the 8 vasus have arrived to the front pushing each other. Oh our lord/master who is lying down in srIragangam! please wake up now to bless us. Staying close in a huge crowd, the dhEvas, along with their chariots and the horses are engaged in great singing and dancing. Groups of dhEvas along with subrahmaNya in a huge crowd arrived at the front of the temple which resembles a huge mountain, seeking the divine vision of you. Oh my lord/master lying down in srIrangam! (Thus,) you kindly wake up and give your blessings.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- AzhwAr requests that as both prayOjanAntharaparars (ones seeking materialistic benefits) such as dhEvas and ananya prayOjanars (ones seeking emperumAn‘s kainkaryam only – like AzhwAr himself) have arrived, periya perumAL should wake up and give them a merciful glance and bless them all.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- For 11 rudhras being said as “*iRaiyavar*” (controller), a pramANam from yajur samhithA 6.2.8 is highlighted. Here rudhran himself prays to dhEvas “*sObravIth varam vruNA ahamEva \| pasunAmadhipathirasANIthi thasmAth rudhra: pasunAmadhipathi: \|\|*” – I pray unto all of you dhEvas that I should be the leader of these samsAris who are like pasu (cow/cattle/animal). That is why they are said as iRaiyavar by AzhwAr here – since they control the material world and the materialistic people.
+- For INdiya veLLam (flood), it is explained that there are many many dhEvas, etc., who have arrived to worship periya perumAL in srIrangam.
+- For kumara dhaNdam – 2 interpretations are given.
+  - First, kumaran means subrahmaNyan and dhaNdam means stem/stick (in this context, something thick and well maintained). This means that the servants/soldiers are explained as a stick that is held tightly together (dhEvas standing so close to each other due to the huge crowd).
+  - dhEvas look like very young adults (only 16 year old) and have that ever-lasting youthfulness. dhaNdam means collection. So “*kumara dhaNdam*” means a huge crowd of dhEvas. dhaNdam also can indicate the collection of weapons they hold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. subrahmaNyan, the chief of the army of celestial entities, who was appointed by you for administering them, and other celestial entities have arrived along with their consorts, vehicles and followers. Since they have come to worship you and have their desires fulfiled, you should wake up from your divine sleep and shower your mercy on them.
+
+*iraviyar maNi nedum thErodum ivarO  
+  iRaiyavar padhinoru vidaiyarum ivarO  
+maruviya mayilinan aRumugan ivanO  
+  marudharum vasukkaLum vandhu vandhu Indi  
+puraviyOdu Adalum pAdalum thErum  
+  kumaradhaNdam pugundhu INdiya veLLam  
+aruvarai anaiya nin kOyil mun  ivarO  
+  arangaththammA paLLi ezhundharuLAyE  *
+
+The twelve *Adhithyas* (sun gods) have come in their chariots. The eleven rudhras who rule this world have also come. subrahmaNyan, who has six faces, has come in his vehicle of peacock. The forty nine *maruththus* and eight *vasus* \[they are different classes of celestial entities\] are fighting with each other to be the first in the line to have your dharSan. Standing close to each other, all the celestial deities in their chariots and horses are singing and dancing. In order to be within the zone of your glance, all the celestial entities including aRumugan \[subrahmaNyan\] have assembled before thiruvarangam which appears like a huge mountain. Oh the lord, who is having his divine sleep in thiruvarangam! You should wake up and shower your mercy on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। तेवरीराल् इव्वुलग निर्वाहत्तुक्कु नियमिक्कप्पट्ट तेव सेऩादिबदियाऩ सुप्रह्मण्यऩ् मुदलाऩ अऩैत्तु तेवर्गळुम् तङ्गळ् महिषिगळ्, वाहनङ्गळ् मऱ्ऱुम् तॊण्डर्गळुडऩ् तेवरीरै वणङ्गित् तङ्गळ् ऎण्णङ्गळै निऱैवेऱ्ऱिक्कॊळ्ळ वन्दुळ्ळदाल् तेवरीर् तिरुप्पळ्ळि उणर्न्दु अवर्गळुक्कुक् काट्चि कॊडुक्क वेण्डुम् ऎऩ्गिऱार्।
+
+*इरवियर् मणि नॆडुन्देरॊडुम् इवरो  
+      इऱैयवर् पदिऩॊरु विडैयरुम् इवरो  
+मरुविय मयिलिऩऩ् अऱुमुगऩ् इवऩो  
+      मरुदरुम् वसुक्कळुम् वन्दु वन्दु ईण्डि  
+पुरवियॊडु आडलुम् पाडलुम् तेरुम्  
+      कुमर तण्डम् पुगुन्दु ईण्डिय वॆळ्ळम्  
+अरुवरै अऩैय निऩ् कोयिल् मुऩ् इवरो  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये*
+
+पऩ्ऩिरण्डु आदित्यर्गळुम् तङ्गळ् सिऱन्द, पॆरिय तेर्गळिल् वन्दुळ्ळऩर्। इव्वुलगत्तै आळक्कूडिय पदिऩोरु रुत्रर्गळुम् वन्दुळ्ळऩर्। अऱुमुगऩाऩ सुप्रह्मण्यऩ् तऩ्ऩुडैय मयिल् वाहनत्तिल् वन्दुळ्ळाऩ्। नाऱ्पत्तॊऩ्बदु मरुत्तुक्कळुम् अष्ट वसुक्कळुम् “नाऩ् मुऩ्ऩे! नाऩ् मुऩ्ऩे!” ऎऩ्ऱु मुऩ्ऩे वन्दुळ्ळऩर्। इन्दक् कूट्टत्तिल् नॆरुक्कमाग इरुन्दु कॊण्डु, तेवर्गळ् तङ्गळ् तेर्गळिलुम् कुदिरैगळिलुम् इरुन्दुगॊण्डु पाडिक्कॊण्डुम् आडिक्कॊण्डुम् इरुक्किऱार्गळ्। तेवरीरुडैय तिरुक्कण् नोक्कै आसैप्पट्टुक्कॊण्डु, सुप्रह्मण्यऩुडऩ् कूडिय तेवर्गळ् कूट्टम् पॆरिय मलैयैप् पोले इरुक्कुम् तिरुवरङ्गम् पॆरिय कोयिल् मुऩ्ऩे वन्दऩर्। तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+६.पासुरम्- “ स्वर्गीय जीविगळ सैन्यद आडळितवन्नु नडॆसलु सैन्यद मुख्यस्थनागि नीनु नेमिसिद सुब्रह्मण्यनु, मत्तु इतर स्वर्गीय निवासिगळु अवरवर पत्नियरु, वाहनगळु मत्तु अनुयायिगळॊंदिगॆ निन्नन्नु पूजिसि, तम्म आसॆगळन्नु पूरैसलु निन्नन्नु हेळिकॊळ्ळुवुदक्कॆ बंदिद्दारॆ. नीनु ऎद्दु अवरन्नु अनुग्रहिसु!
+
+इरवियर् मणि नॆडुम् तेरॊडुम् इवरो  
+इरयवर् पदिनॊरु विडयरुम् इवरो  
+मरुविय मयिलिनन् अरुमुगन् इवनो  
+मरुदरुम् वशुक्कळुम् वंदु वंदींडि  
+पुरवियोडु आडलुम् पाडलुम् तेरुम्  
+कुमरदंडम् पुहुन्दु ईंडिय वॆळ्ळम्  
+अरुवरै अनैय निन् कोयिल् मुन् इवरो  
+अरंगत्तम्मा पळ्ळि ऎऴुन्दरुळाये!
+
+हन्नॆरडु आदित्यरु( सूर्य देवतॆयरु) तम्म रथगळल्लि बंदिद्दारॆ. ई जगत्तन्नु आळुव हन्नॊंदु रुद्ररू बंदिद्दारॆ. आरु मुखगळन्नु हॊंदिरुव सुब्रह्मण्यनु तन्न वाहनवाद नविलिन मेलॆ बंदिद्दानॆ. नलवत्तु ऒंबत्तु मरुत्तरु मत्तु ऎंटु वरुषगळु( विभिन्न वर्गद स्वर्गीय निवासिगळु) निन्न दर्शनक्कागि सालल्लि मॊदलु निल्ललु जगळवाडुत्तिद्दारॆ. ऎल्ला स्वर्गीय निवासिगळु ऒब्बरिगॊब्बरु हत्तिर निंतुकॊंडु, तम्म रथगळु मत्तु कुदुरॆगळ मेलॆ हाडु हाडिकॊंडु, कुणियुत्तिद्दारॆ.  
+निन्न कण्दृष्टियल्लि बीळलु ऎल्ला स्वर्गीय जीविगळु बृहत्ताद पर्वतदंतॆ काणिसिकॊळ्ळुव तिरुवरंगद मुंदॆ सेरिद्दारॆ. तिरुवरंगदल्लि दैविक विश्रांति गॊंडिरुव ओ देवने! नीनु ऎद्दु नम्मॆल्लर मेलॆ करुणॆ तोरिसु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+आरव पाशुरमु. मीचे नियमिंचबडिन देवलोक सेनाधिपति अयिन सुब्रमण्युडु, इतर देवलोक वासुलु, वारि भार्यलु, वारि वाहनालु, वारि अनुचरुलतो पाटु वेंचेसारु. वारु निन्नु आराधिंचडानिकि वच्चारु, नीवु वारि कोरिकलु तीर्चालि काबट्टि, नीवु इक मेल्कॊनि नी कृपा वर्षान्नि वारिपै कूडा कुरिपिंचालि.
+
+इरवियर् मणि नॆडुं तेरॊडुं इवरो  
+इऱैयवर् पदिनॊरु विडैयरुमिवरो  
+मरुविय मयलिनन् अरुमुगनिवनो  
+मरुदरुम् वशुक्कळुम् वन्दुवन्दु ईण्डि  
+पुरवियोडु आडलुम् पाडलुम् तेरुम्  
+कुमर तण्डम् पुगुन्दु ईण्डिय वॆळ्ळम्  
+अरुवरै अणैय निन् कोयिल् मुन्निवरो  
+अरंगत्तम्मा! पळ्ळियॆळुंदरुळाये
+
+पन्नॆंडु आदित्युलु (सूर्य देवतलु) वारि रथाललो वेंचेसारु. ई प्रपंचान्नि परिपालिंचे पदकॊंडु रुद्रुलु कूडा वेंचेसारु. आरु मुखालुन्न सुब्रमण्युडु तन नॆमलि वाहनंलो वेंचेसारु. नलभै तॊम्मिदि मरुतुलु मरियु ऎनिमिदि वासुलु \[इतर देवलोक वासुलु\] मी दर्शनमु कोसं वरुसलो तनु मुंदनि कादु तानु मुंदनि गॊडवपडुतुन्नारु. ऒकरिकॊकरु दग्गरगा निलबडि, वारि रथालपै, गुर्रालपै देवतलंदरू पाडुतू नृत्यं चेस्तुन्नारु. मी दृष्थि पडेला, सुब्रमण्युनितो सहा देवतलंदरू तिरुवरंगं मुंदु समावेशमय्यारु, इदि ऒक विशाल पर्वतंला कनिपिस्तुंदि. तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी दया वर्षान्नि मापै कुरिपिंचालि.
+</details>
+</details>
 </details>
 
 ## ०७ अन्दरत्तमरर्हळ् कूट्टङ्गळिवैयो
@@ -1468,6 +2832,135 @@ O dear god of Srirangam, wake up and give us your grace:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 अन्दरम् ऎऩ्ऱुम्, अण्डम् ऎऩ्ऱुम्, आगासम् ऎऩ्ऱुम्, तेवलोगत्तुक्कुप् पेर्। मुऩिवरुम् मरुदरुम् इयक्करुम् तिरुवडि तॊऴुवाऩ् मयङ्गिऩर् ऎऩ्ऱु अन्वयम्। सुन्दरर्- अऴगु पॊरुन्दियवर् ऎऩ्ऱबडि। विच्चादरर्-वित्यादरा ऎऩ्ऱ वडसॊल् तिरिबु। नूक्कुदल्- तळ्ळुदल्। इयक्कर्-यक्ष ऎऩ्ऱ वडसॊल् तिरिबु। मुऩिवरुम् मरुदरुम् यक्षर्गळुम् वन्दु पुगुगैयिल् कन्दर्वर्गळुम् वित्यादरर्गळुम् अवर्गळिडैये पुगुन्दु नॆरुक्किप् तळ्ळुगिऩ्ऱऩरॆऩ्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar and periyavAchchAn piLLai highlight that what is explained in the 6th pAsuram briefly  is explained in more detail in this pAsuram and the next 2 pAsurams. nanjIyar highlights that indhran (leader of dhEvas) and saptha rishis (ones who propagate knowledge) arrived filling the whole sky to wake him up by singing auspicious slOkas and to worship emperumAn‘s lotus feet.  periyavAchchAn piLLai highlights that as mentioned in thaithriya upanishadh “*bhIshAsmAth…*” (dhEvas are fearful of emperumAn and act according to his orders), indhran arrived here to manifest his servitude towards emperumAn.
+
+அந்தரத் தமரர்கள் கூட்டங்களிவையோ  
+அருந்தவ முனிவரும் மருதரு மிவரோ  
+இந்திரனானையும் தானும் வந்திவனோ  
+எம்பெருமானுன் கோயிலின் வாசல்  
+சுந்தரர் நெருக்கவிச் சாதரர் நூக்க  
+இயக்கரும் மயங்கினர் திருவடி தொழுவான்  
+அந்தரம் பாரிடமில்லை மற்றிதுவோ  
+அரங்கத்தம்மாபள்ளி யெழுந்தருளாயே.
+
+*antharatthu amararagaL kUttangaL ivaiyO  
+arunthava munivarum marutharum ivarO  
+indhiran Anaiyum thAnum vandhivanO  
+emperumAn una kOyilin vAsal  
+sundharar nerukka vichchAdharar nUkka  
+iyakkarum mayanginar thiruvadi thozhuvAn  
+antharam pAr idamillai maRRidhuvO  
+arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+emperumAn – my lord  
+un(a) kOyilin vAsal – at your divine temple’s entrance  
+indhiran thAnum – indhran (the leader of dhEvas)  
+Anaiyum – airAvatham (his elephant vehicle)  
+vandhu – not only he has arrived  
+antharaththu amarargaL – dhEvas who reside in the svarga lOkam (worldly heaven)  
+kUttangaL – their vehicles, family, assistants, etc  
+aru thavam munivarum – very saintly persons such as sanaka, sanandhana, etc., rishis  
+marutharum – maruthas with their assistants, etc  
+iyakkarum – yakshas  
+sundharar nerukkavum – gandharvas closely standing  
+vichchAdharar nUkka – vidhyAdharas pushing each other (in the crowd)  
+thiruvdi thozhuvAn mayanginar – standing there mesmerized in anticipation of worshipping your lotus feet  
+antharam – sky  
+pAr – bhUmi (earth/land)  
+idam illai – no space  
+arangaththammA – Oh my lord/master lying down in srIrangam!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My Lord! indhiran, the leader of dhEvas, have arrived at the entrance of your divine temple in his airAvatham (elephant – vehicle). Not only him, the dhEvas of the svarga lOkam, their assistants, great saints like sanaka maharishi, etc., the maruthas along with their assistants, etc., yakshas, gandharvas, vidhyAdharas, etc., arrive there standing close to each other and pushing each other filling the sky and the land leaving no space. They all stand mesmerized in anticipation of worshiping your lotus feet. Oh my lord/master lying down in srIrangam! (Thus,) you kindly wake up and give your blessings.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- By the arrival of indhran (who is the leader of dhEvas), saintly rishis, gandharvas, yakshas, vidhyAdharas, etc., to worship emperumAn‘s lotus feet, it is established that srIman nArAyaNan is “sarva swAmy” (master of all).
+- arunthava munivar are explained as sanaka, sanAthana, sanandhana and sanathkumAra – 4 mAnasa puthras (born from the mind) of brahmA who have great thapasyA (austerity).
+- There is so much crowd that even the dhvArapAlakas (the gate keepers) do not have space to stand.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- Though indhran is identified in the 3rd line only, according to the essence of the pAsuram where dhEvas, rishis, etc., are highligted and indhran being the leader of them, his arrival should be explained first. An example is cited for such explanation – In praNavam, though the actual sequence of the letters (a, u, ma) lead to explaining the nature of “jIvAthmA” that the jIvAthmA represented by “ma” is the full servant of paramAthmA represented by “a”, but looking at the essence it explains the full lordship of bhagavAn over everyone else.
+- arunthava munivar are explained as saptha rishis who have **performed** great thapasyA.
+- gandharvas, vidhyAdharas, yakshas are different types of species who have special abilities for singing, dancing, etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says that the celestial entities including indhra and the seven sages have assembled in the sky, filling up the space, and are praising you. You should wake up from your divine sleep and give them your dharSan.
+
+*andharaththu amarargaL kUttangaL ivaiyO  
+  arundhava munivarum marudharum ivarO  
+indhiran Anaiyum thAnum vandhu ivanO  
+  emperumAn una kOyilin vAsal  
+sundharar nerukka vichchAdharar nUkka  
+  iyakkarum mayanginar thiruvadi thozhuvAn  
+andharam pAr idam illai maRRU idhuvO  
+  arangaththammA paLLi ezhundharuLAyE*
+
+Oh lord! indhran has come on his elephant airAvadham and is waiting at the entrance to your temple. Further, celestial entities from *svargam* (heaven) along with their followers, the sages including *sanaka* et al, *maruththus* and their followers, *yakshas, gandharvas* and * vidhyAdharas* \[different groups of celestial entities\] have all arrived and are standing in the sky, jostling with each other. They are all waiting to worship your divine feet, in a state of stupor. Oh the lord, who is having divine sleep at thiruvarangam! Please wake up and shower your grace on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। इन्द्रादि तेवर्गळ् सप्तरिषिगळ् आगिय ऎल्लोरुम् वन्दु आगासत्तै निऱैत्तुक्कॊण्डु निऩ्ऱु तेवरीरैत् तुदित्तुक्कॊण्डु इरुप्पदाल् तेवरीर् तिरुप्पळ्ळि उणर्न्दु अवर्गळुक्कुक् काट्चि कॊडुक्क वेण्डुम् ऎऩ्गिऱार्।
+
+*अन्दरत्तु अमरर्गळ् कूट्टङ्गळ् इवैयो  
+      अरुन्दव मुऩिवरुम् मरुदरुम् इवरो  
+इन्दिरऩ् आऩैयुम् ताऩुम् वन्दु इवऩो  
+      ऎम्बॆरुमाऩ् उऩ कोयिलिऩ् वासल्  
+सुन्दरर् नॆरुक्क विच्चादरर् नूक्क  
+      इयक्करुम् मयङ्गिऩर् तिरुवडि तॊऴुवाऩ्  
+अन्दरम् पार् इडम् इल्लै मऱ्ऱु इदुवो  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये*
+
+स्वामि! तेवर्गळिऩ् तलैवऩाऩ इन्द्रऩ् तऩ् ऐरावदत्तिल् वन्दु तेवरीरिऩ् तिरुक्कोयिल् वासलिले इरुक्किऱाऩ्। मेलुम्, स्वर्ग लोगत्तैच् चेर्न्द तेवर्गळ् मऱ्ऱु अवर्गळिऩ् तॊण्डर्गळ्, सनगादि रिषिगळ्, मरुत्तुक्कळुम् अवर्गळिऩ् तॊण्डर्गळुम्, यक्षर्गळ्, कन्दर्वर्गळ्, वित्यादरर्गळ् आगिय ऎल्लोरुम् वन्दु आगासत्तै निऱैत्तुक्कॊण्डु निऱ्किऱार्गळ्। तेवरीरिऩ् तिरुवडिगळै वणङ्ग अवर्गळ् मॆय्मऱन्दु निऱ्किऱार्गळ्। तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+७.पासुरम्- “ आकाशदल्लि इतर स्वर्गीय जीविगळॊंदिगॆ, इंद्रनु मत्तु सप्त ऋषिगळू जागवन्नु भर्ति माडि सेरि निन्नन्नु प्रशंसिसुत्तिद्दारॆ! नीनु ऎद्दु अवरिगॆ दर्शनवन्नु नीडु” ऎंदु आऴ्वार् हेळुत्तारॆ
+
+अन्दरत्तु अमरर्गळ् कूट्टंगळ् इवयो  
+अरुन्दव मुनिवरुम् मरुदरुम् इवरो  
+इंदिरन् आनयुम् तानुम् वंदु इवनो  
+ऎंपॆरुमान् उन कोयिलिन् वासल्  
+सुंदरर् नॆरुक्क विच्चादरर् नूक्क  
+सित्तरुम् मयंगिनर् तिरुवडि तॊऴुवान्  
+अंदरम् पार् इडम् इल्लै मट्ट्रु इदुवो  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+ओ नायकने! इंद्रनु तन्न वाहननाद आनॆ ऐरावतन मेलॆ बंदु निन्न देवालयद प्रवेशद्वारद मुंदॆ कायुत्तिद्दानॆ. सनक मत्तु इतर ऋषिगळु, मरुत्तुरु मत्तु अवर अनुयायियरु, यक्षरु, गंधर्वरु, विद्याधररु( विभि्न गुंपिन स्वर्गीय निवासिगळु) ऎल्लरू बंदु आकाशदल्लि तमाषॆ माडिकॊंडु निंतिद्दारॆ. निन्न दिव्य पादगळन्नु पूजिसलु इवरॆल्लरू कायुत्तिद्दारॆ. तिरुवरंगदल्लि दैविक विश्रांति तॆगॆदुकॊळ्ळुत्तिरुववने! ऎद्दु नमगॆ अनुग्रहवन्नु नीडु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+एडव पाशुरमु. देवतलंदरितो पाटु इंद्रुडु मरियु सप्त ऋषुलु आकाशंलो समावेशमै मिम्मल्नि प्रशंसिस्तुन्नारनि आळ्वार् विवरिस्तुन्नारु. नीवु नी दिव्य निद्र नुंडि मेल्कॊनि वारिकि मीरु दर्शनमु इव्वालि.
+
+अन्दरत्तमरर् गळ् कूट्टंगळ् इवैयो  
+अरुन्दव मुनिवरुं मरुदरुं इवरो  
+इन्दिरन् आनैयुम् तानुम् वन्दिवनो  
+ऎम्पॆरुमान् उन् कोयिलिन् वाशल्  
+शुन्दरर् नॆरुक्क विच्चादरर् नूक्क  
+इयक्करुम्  मयंगिनर् तिरुवडितॊळुवान्  
+अन्दरं पार् यिडमिल्लै मत्तिदुवो  
+अरंगत्तम्मा! पळ्ळियॆळुंदरुळाये.
+
+ओ प्रभू! इंद्रुडु तन ऐरावतं मीद वच्चि मी आलय प्रवेशद्वारं वद्द वेचि उन्नाडु. इंका, वारि अनुचरुलतो पाटु स्वर्गं नुंडि वच्चिन स्वर्गलोक वासुलु, सनकादुलु, मरुतुलु, वारि अनुचरुलु, यक्षुलु, गांधर्वुलु,  विद्याधरुलु अंदरू वच्चि आकाशंलो ऒकरिनॊकरु तोसुकुंटू निलबडि उन्नारु. मी दिव्य पादालनु आराधिंचालन्न मैकंतो वारंदरू वेचि उन्नारु. ओ स्वामि, तिरुवरंगंलो दिव्य निद्रलो उन्न ओ भगवान्! दयचेसि मेल्कॊनि नी कृपा वर्षान्नि मापैन कुरिपिंचंडि.
 </details>
 </details>
 </details>
@@ -1594,6 +3087,142 @@ O dear god of Srirangam, wake up and give us your grace:
 “वम्बविऴ्” ऎऩ्बदै वाऩवर्क्के अडैमॊऴियाक्कि, नित्य यॆळवनत्तैयुडैय तेवजादिगळ् ऎऩ्ऱुम् पॊरुळ् कॊळ्ळलाम्। पडिमैक्कलम्- तिरुवारादन उबगरणम्। निदि, कबिला, तुम्बुरुनारदर्, रवि, अम्बरदलम्-वड सॊऱ्‌कळ्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar highlights that morning time which is favourable to worship emperumAn has arrived. rishis who are ananya prayOjanas (one who is fully focussed on kainkaryam only) have arrived with the necessary materials for the worshiping. Thus thoNdaradippodi AzhwAr requests emperumAn to wake up and accept their [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html).
+- periyavAchchAn piLLai highlights that thoNdaradippodi AzhwAr identifies that many have arrived with the materials that are required for emperumAn‘s [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html).
+
+*வம்பவிழ் வானவர் வாயுறை வழங்க  
+மாநிதி கபிலையொண் கண்ணாடி முதலா  
+எம்பெருமான் படிமைக்கலம் காண்டற்கு  
+ஏற்பன வாயின கொண்டு நன் முனிவர்  
+தும்புரு நாரதர் புகுந்தன ரிவரோ  
+தோன்றினனிரவியும் துலங்கொளி பரப்பி  
+அம்பர தலத்தில் நின்றகல்கின்ற திருள்போய்  
+அரங்கத்தம்மாபள்ளி யெழுந்தருளாயே.  *
+
+*vambavizh vAnavar vAyuRai vazhanga  
+mAnidhi kapilai oN kaNNAdi mudhalA  
+emperumAn padimaikkalam kANdaRku  
+ERpanavAyina koNdu nal munivar  
+thumburu nAradhar pugundhanar ivarO  
+thOnRinan iraviyum thulangoLi parappi  
+ambara thalaththil ninRu agalginRathu iruLpOy  
+arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vazhanga – to submit to your highness  
+vAyuRai – aRugampul (bermuda grass)  
+mA – the best  
+nidhi – sanga nidhi, padhma nidhi, etc – wealth (having them in their hands)  
+vambu avizh – with nice fragrance  
+vAnavar – dhEvas  
+kapilai – kAmadhEnu (divine cow)  
+oN – radiantly shining  
+kaNNadi mudhalA – Mirror, etc  
+emperumAn – my lord who is the master  
+kANdaRku – to accept them and bless us  
+ERpana Ayina – appropriate (to your stature)  
+padimak kalam koNdu – bringing the materials  
+nalmunivar – good/great saints  
+thumburu nAradhar – thumburu, nAradhar, etc (divine musicians who constantly serve emperumAn)  
+pungundhanar – arrived  
+iraviyum – the sun too  
+thulangu oLi – (his) bright radiance  
+parappi – spreading everywhere  
+thOnRinan – appeared  
+iruL – the darkness  
+ambara thalaththil ninRu – from the sky  
+pOy agalginRathu – disappeared  
+arangaththammA – Oh my lord/master lying down in srIrangam!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is the master! the great rishis, thumburu, nAradha, dhEvas who live in svargam which has a nice fragrance, kAmadhEnu (the divine cow), etc., have all arrived with bermuda grass, great wealth, mirror, etc., and all the other materials to submit them for your [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html). The sun has risen spreading his rays everywhere and the darkness has disappeared. Oh my lord/master lying down in srIrangam! (Thus,) you kindly wake up and give your blessings.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- “*nalmunivar*” is explained as rishis who are ananya prayOjanas – one who dont expect any other prayOjanam than serving emperumAn for his pleasure alone.
+- The sun dispels the external darkness. But the internal darkness (ignorance) can only be removed by emperumAn who is the rakshaka (protector) for all. **Note**: piLLai lOkAchAryar explains that in mumukshuppadi 36th sUthram “rakshakathvam” means removing the hurdles (unfavourable aspects) and providing the needs (favourable aspects). In subsequent sUthrams he identifies hurdles/needs for different types of persons. In sUthram 38, among other things, he explains that – for prapannas/mumukshus, samsAra sambandham (existence is this material world due to ignorance) is the hurdle and reaching paramapadham to serve emperumAn eternally is the need. Such rakshakam can be done by emperumAn only.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- “*nalmunivar*” is explained as the ones who are constantly meditating on what is pleasing for emperumAn – “*aththalaikkup pAngAnavaRRaiyE mananam paNNumavargaL” (அத்தலைக்குப் பாங்கானவற்றையே மனனம் பண்ணுமவர்கள்*).
+- Just like emperumAn listens to lullaby songs while going to sleep, he listens to suprabAtham songs while waking up too. That is why thumburu and nAradha have arrived.
+- As explained by nanjIyar, periyavAchchAn piLLai also explains about how emperumAn should help get rid of internal darkness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram: The time of dawn, which is the most appropriate to worship you, has arrived. Since the sages, who do not have any desire other than you, have come with all the necessary materials to worship you, please wake up from your divine sleep and give them dharSan.
+
+*vambavizh vAnavar vAyuRai vazhanga  
+  mAnidhi kapilai oN kaNNAdi mudhalA  
+emperumAn padimaikkalam kANdaRku  
+  ERpana Ayina koNdu nan munivar  
+thumburu nAradhar pugundhanar ivarO  
+  thOnRinan iraviyum thulangu oLi parappi  
+ambara thalaththininRu agalginRadhu iruL pOy  
+  arangaththammA paLLi ezhundharuLAyE*
+
+Oh swAmy, my lord! Eminent sages, thumburu and nAradha, celestial entities who dwell in the fragrant heaven, kAmadhEnu (divine cow) have arrived with materials such as divine leaves, wealth, mirror etc which are required for carrying out *thiruvArAdhanam* (divine worship) for you. Darkness has faded away and sun is spreading his rays in all places. Oh lord who is having divine sleep at thiruvarangam! Please wake up and shower your grace on us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। तेवरीरै वणङ्गुवदऱ्कु एऱ्ऱ कालैप्पॊऴुदु वन्दु विट्टदु। अनन्यप्रयोजऩराऩ रिषिगळ् तेवरीरै वणङ्गत् तेवैयाऩ पॊरुळ्गळुडऩ् वन्दुळ्ळदाल् तेवरीर् तिरुप्पळ्ळि उणर्न्दु अवर्गळुक्कुक् काट्चि कॊडुक्क वेण्डुम् ऎऩ्गिऱार्।
+
+*वम्बविऴ् वाऩवर् वायुऱै वऴङ्ग  
+      मानिदि कबिलै ऒण् कण्णाडि मुदला  
+ऎम्बॆरुमाऩ् पडिमैक्कलम् काण्डऱ्कु  
+      एऱ्पऩ आयिऩ कॊण्डु नऩ् मुऩिवर्  
+तुम्बुरु नारदर् पुगुन्दऩर् इवरो  
+      तोऩ्ऱिऩऩ् इरवियुम् तुलङ्गु ऒळि परप्पि  
+अम्बर तलत्तिऩिऩ्ऱु अगल्गिऩ्ऱदु इरुळ् पोय्  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये*
+
+ऎऩ् नादऩाऩ स्वामिये! उयर्न्दवर्गळाऩ रिषिगळ्, तुम्बुरु, नारदर्, नऱुमणम् निऱैन्द स्वर्गत्तिल् वाऴुम् तेवर्गळ्, कामदेऩु मुदलाऩोर् अरुगम्बुल्, तऩङ्गळ्, कण्णाडि मऱ्ऱुम् तिरुवारादऩत्तुक्कुत् तेवैयाऩ पॊरुळ्गळुडऩ् वन्दुळ्ळऩर्। इरुळ् मऱैन्दु, कदिरवऩ् तऩ् कदिर्गळै ऎल्ला इडमुम् परवच् चॆय्दुळ्ळाऩ्। तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+८.पासुरम्- निन्नन्नु पूजिसलु हॆच्चु सूक्तवाद समयवाद मुंजानॆयु बंदिदॆ. निन्न पूजॆगॆ अगत्यवाद सामग्रिगळॊंदिगॆ, निन्नन्नु बिट्टु बेरेनू बयसद ऋषिगळु बंदिरुवुदरिंद, नीनु ऎद्दु अवरिगॆ दर्शनवन्नु नीडु!
+
+वंबविऴ् वानवर् वायुरै वऴंग  
+मानिदि कपिलै ऒण् कण्णाडि मुदला  
+ऎंपॆरुमान् पडि मक्कलम् कांडर्कु  
+एर्पन आयिन कॊंडु नन् मुनिवर्  
+तुंबुरु नारदर् पुहुन्दनर् इवरो  
+तोन्रिनन् इरवियुम् तुलंगॊळि परप्पि  
+अंबर तलत्तिनिन्रु अगल्गिन्रदु इरुळ् पोय्  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+“ओ स्वामिये! नन्न नायकने! प्रसिद्ध ऋषिगळाद तुंबुरु मत्तु नारदरु , सुवासनॆ तुंबिरुव स्वर्गद निवासिगळु, कामधेनु(दैविक हसु), ऎल्लरू निन्न तिरु आराधनॆगॆ बेकिरुव दैविक सामग्रिगळाद, ऎलॆ, ऐश्वर्य, कन्नडि ऎल्ला तंदिद्दारॆ. कत्तलॆ मरॆयागि होयितु. सूर्यनु तन्न किरणगळिंद ऎल्ला दिक्कुगळल्लू बॆळकु हरडुत्तिद्दानॆ. तिरुवरंगदल्लि दैविक निद्रॆयल्लिरुववने! ऎद्दु नम्मन्नु अनुग्रहिसु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+ऎनिमिदव पाशुरमु- निन्नु आराधिंचडानिकि अत्यंत समुचितमैन प्रातःकाल समयं आसन्नमैनदि. नुव्वु तप्प वेरे कोरिक लेनि ऋषुलु, निन्नु आराधिंचडानिकि अवसरमैन सामग्रितो वेंचेसारु. काबट्टि, दयचेसि दिव्य निद्र नुंडि मेल्कॊनि वारिकि दर्शनमु इव्वंडि.
+
+वंबविळ् वानवर् वायुऱै वळङ्ग  
+मानिदिकपिलै ऒण् कण्णाडिमुदला  
+ऎम्पॆरुमान् पडिमैक्कलं काण्डर्कु  
+एऱ्पनवायिन कॊण्डु नन् मुनिवर्  
+तुंबुरु नारदर् पुगुन्दनर् इवरो  
+तोन्ऱिनन् इरवियुं तुलंगु ऒळि परप्पि  
+अंबरतलत्तु निन्ऱु अगल् किन्ऱदु यिरुळ् पोय्  
+अरंगत्तम्मा पळ्ळियॆळुंदरुळाये
+
+ओ स्वामी, ना नाथा! प्रमुख ऋषुलु, तंबुरु मरियु नारद महर्षि, सुवासनगल स्वर्गंलो निवसिंचे देवतलु, कामधेनुवु नी तिरुवाराधनं चेयडानिकि अवसरमैन दिव्य पत्रालु, संपद, अद्दं मॊदलैन वस्तुवुलतो वच्चारु. चीकटि तॊलगि सूर्य किरणालु अन्नि प्रदेशाललो व्यापिस्तुन्नायि. तिरुवरंगंलो दिव्य निद्रलो उन्नवाडा! नीवु इक मेल्कॊनि नी कृपा वर्षान्नि मापैकूडा कुरिपिंचंडि.
+</details>
+</details>
 </details>
 
 ## ०९ एतमिल् तण्णुमैयॆक्कम्
@@ -1707,6 +3336,149 @@ O dear god of Srirangam, wake up and give us your grace:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वात्तियङ्गळुक्कुक् कुऱ्‌ऱमिल्लामैयावदु-नादम् नऩ्गु उण्डागुम्बडि अमैदियायिरुक्कै। ऎक्कम्-ताळ मॆऩ्ऱुङ्गूऱुवर्। मुऴवम्- ‘पॆरुवायऩ्’ ऎऩ्ऱॊरु वात्यविसेषमुण्डु; अदऩैच् चॊल्लिऱ्‌ऱागवुमाम्; अप्पोदु- याऴ्गुऴल् मुऴवङ्गळिलुण्डाऩ नादमाऩदु तिसैगळ्दोऱुम् वियाबिक्कुम् पडि किन्नरादिगळ् कीदङ्गळैप् पाडानिऩ्ऱऩर्; कॆन्दरुम् इवर्-कॆन्दर्वर्गळुम् इदो अरुगे वन्दिरानिऩ्ऱार्गळ् ऎऩप्पॊरुळ् कॊळ्ग। सारणर्-तेवजादियिले उलावित्तिरियुवर्गळ्। विमानसञ्जारिगळाऩ तेवर्गळोडु महर्षिगळोडु यक्षसित्तसारण रॆऩ्गिऱ तेवर्गळोडु किन्नरर् करुडर्गळ् ऎऩ्गिऱ मङ्गळासासनम् पण्णुवारोडु इवर्गळिल् तलैवराऩ कन्दर्वर्गळोडु वासियऱ, सिऱियार् पॆरियार् ऎऩ्ऩादे पडुगाडु किडक्किऩ्ऱऩर्। तिरुप्पळ्ळियुणर्न्दरुळि ऎल्लारुम् वाऴुम्बडि कडाक्षित्तरुळ वेणुमॆऩ्गिऱदु। कीदम्–कीदम् ‘कन्दरुवर्’ ऎऩ्बदु मोऩैयिऩ्बम् नोक्किक् “कॆन्दरुवर्” ऎऩ्ऱायिऱ्‌ऱु। नाळोलक्कम्–पिराद: कालत्तिले सीरिय सिङ्गासऩत्तिले पॆरिय कोष्ट्टियाग ऎऴुन्दरुळियिरुन्दु ऎल्लारैयुम् कुळिरक् कडाक्षिक्कुम् सदस्सु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar and periyavAchchAn piLLai highlight that great musicians and dancers have arrived to wake emperumAn up and serve him. Thus, thoNdaradippodi AzhwAr requests emperumAn to wake and accept their service.
+
+* *
+
+ஏதமில் தண்ணுமை யெக்கம் மத்தளியே  
+யாழ் குழல் முழவமோடிசை திசை கெழுமி  
+கீதங்கள் பாடினர் கின்னரர் கெருடர்கள்  
+கந்தருவரவர் கங்குலு ளெல்லாம்  
+மாதவர் வானவர் சாரணரியக்கர்  
+சித்தரும் மயங்கினர் திருவடி தொழுவான்  
+ஆதலிலவர்க்கு நாளோலக்க மருள  
+அரங்கத்தம் மாபள்ளி யெழுந்தருளாயே.
+
+*Ethamil thaNNumai ekkam maththaLi  
+yAzh kuzhal muazhavamOdu isai dhisai kezhumik  
+kIthangaL pAdinar kinnarar kerudar(gaL)  
+kadharuvar avar kanguluLellAm  
+mAthavar vAnavar chAraNar iyakkar  
+siththarum manginar thiruvadi thozhuvAn  
+Athalil avarkku nALOlakkam aruLa  
+arangaththammA paLLi ezhundhu aruLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ethamil – blemishless (without any defect)  
+thaNNumai – small one sided drum  
+ekkam – single string instrument  
+maththaLi – maththaLam (a type of two-sided drum – like a mrdhangam/dOlak)  
+yAzh – vINai (string instrument)  
+kuzhal – pullAnguzhal (flutes)  
+dhisai – in all directions  
+muzhavamOdu – with their sound  
+isai kezhumi kIthangaL pAdinar – ones who are capable of singing with the music spreading (in all directions)  
+kinnarar – kinnaras  
+garudar – garudas  
+gandharuvar avar – gandharvas who are standing there  
+kanguluLellAm – all through the night  
+mAthavar – great rishis (sages)  
+vAnavar – dhEvas  
+chAraNar – chAraNas  
+iyakkar – yakshas  
+siththar – sidhdhas  
+thiruvadi thozhuvAn – to worship your lotus feet  
+mayanginar – became mesmerized (in the crowd/close proximity)  
+Athalil – thus  
+avarkku – for them  
+nALOlakkam aruLa – to bless them audience in the grand assembly in the morning  
+arangaththammA – Oh my lord/master lying down in srIrangam!  
+paLLi ezhundhu aruLAyE – (Thus,) you kindly wake up and give your blessings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The kinnaras, garudas, gandharvas, etc., are playing many blemishless musical instruments such as one sided drums, single stringed instruments, double sided drums, vINai, flutes, etc., making loud sounds which spread in all directions. Some have been arriving throughout the night and others in the morning. Great rishis, dhEvas, chAraNas, yakshas, sidhdhas, etc., have arrived to worship your lotus feet. Oh my lord/master lying down in srIrangam! (Thus,) you kindly wake up and bless them your audience in the grand assembly this morning.
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- thoNdaradippodi AzhwAr says to emperumAn – all the different types of devotees have arrived and are eagerly waiting to have your dharsan. So, since you are the protector of all, kindly wake up and bless them and engage them in your service.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- To establish emperumAn being the protector of all irrespective them being high/low in stature, thirumazhisai AzhwAr‘s nAnmugan thiruvanthAdhi 47th pAsuram is quoted here:
+
+*nanmaNi vaNNanUr ALiyum kOLariyum*  
+*ponmaNiyum muththamum pUmaramum*  
+*panmaNi nIrOdu poruthurLum kAnamum vAnaramum*  
+*vEdum udai vEnkatam*
+
+In this pAsuram, thiruvEnkatam (thirumalA) which is the abode of thiruvEnkatamudaiyAn (srInivAsan) who has blakcish-blue bodily-hue (the color of a pure high quality pearl) is also glorified as the abode of yALi (a lion like huge animal with an elephant-like-tusk), lions, gold, precious stones, pearls, flower-bearing-trees, forests which is abundant of water-falls that bring along valuable gems, monkeys and hunters. Here, the principle is, emperumAn has descended to thiruvEnkatam to bless all these different types of entities which are seen in the mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. Eminent musicians and dancers have assembled to wake you up and to carry out service to you. AzhwAr is telling emperumAn to wake up and accept their service.
+
+*Edhamil thaNNumai ekkam maththaLi  
+  yAzh kuzhal muzhavamOdu  isai dhisai kezhumi  
+gIdhangaL pAdinar kinnarar gerudargaL  
+  gendharuvar avar kanguluL ellAm  
+mAdhavar vAnavar sAraNar iyakkar  
+  siththarum mayanginar thiruvadi thozhuvAn  
+Adhalil avarkku nALOlakkam aruLa  
+  arangaththammA paLLi ezhundharuLAyE*
+
+Celestial entities such as *kinnaras, garudas, gandharvas* et al are playing on various musical instruments such as *ekkam* (single stringed instrument), *maththaLi* (percussion instrument), vINAs, flutes etc and are spreading the music in all directions. While some have been there throughout the night, some have come during the time of dawn. Eminent sages, celestial entities such as *dhEvas, chAraNas, yakshas, sidhdhas* et al have come to worship your divine feet. Oh lord who is having his divine sleep in thiruvarangam! Please wake up and shower your grace on us. Provide them space in your huge assembly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। सिऱन्द इसैक् कलैञर्गळुम् नडऩक् कलैञर्गळुम् तेवरीरै तुयिलॆऴुप्पि तेवरीरुक्कुक् कैङ्गर्यम् सॆय्य वन्दुळ्ळऩर्। तेवरीर् तिरुप्पळ्ळि उणर्न्दु अवर्गळ् कैङ्गर्यत्तै एऱ्ऱुक् कॊळ्ळवुम् ऎऩ्गिऱार्।
+
+*एदम् इल् तण्णुमै ऎक्कम् मत्तळि  
+      याऴ् कुऴल् मुऴवमोडु इसै तिसै कॆऴुमि  
+कीदङ्गळ् पाडिऩर् किऩ्ऩरर् कॆरुडर्गळ्  
+      कॆन्दरुवर् अवर् कङ्गुलुळ् ऎल्लाम्  
+मादवर् वाऩवर् सारणर् इयक्कर्  
+      सित्तरुम् मयङ्गिऩर् तिरुवडि तॊऴुवाऩ्  
+आदलिल् अवर्क्कु नाळ्–ओलक्कम् अरुळ  
+      अरङ्गत्तम्मा पळ्ळि ऎऴुन्दरुळाये।*
+
+किऩ्ऩरर्गळ्, करुडर्गळ्, कन्दर्वर्गळ् आगियोर् तोषमऱ्ऱ इसैक्करुविगळाऩ ऎक्कङ्गळ् (ऒऱ्ऱै तन्दियैयुडैय वात्तियम्), मत्तळिगळ् (मत्तळम्), वीणैगळ्, पुल्लाङ्गुऴल्गळ् पोऩ्ऱवैगळैक् कॊण्डु पॆरुत्त इसैयै ऎल्लात् तिसैगळिलुम् परवच् चॆय्गिऱार्गळ्। सिलर् इरवु मुऴुवदुम् वन्दु कॊण्डिरुक्क वेऱु सिलर् पगलिले वन्दुळ्ळऩर्। सिऱन्द रिषिगळ्, तेवर्गळ्, सारणर्गळ्, यक्षर्गळ्, सित्तर्गळ् मुदलाऩोर् तेवरीरुडैय तिरुवडिगळै वणङ्ग वन्दुळ्ळऩर्। तिरुवरङ्गत्तिल् तिरुप्पळ्ळि कॊण्डुळ्ळ स्वामिये! तिरुप्पळ्ळि उणर्न्दु ऎङ्गळुक्कु अरुळ् पुरिवीराग। तेवरीरुडैय पॆरिय सबैयिल् अवर्गळुक्कु इडम् अळिप्पीराग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+९.पासुरम्-”प्रसिद्धराद संगीतगाररु मत्तु नर्तकरु निन्न सेवॆ माडलु बंदु कायुत्तिद्दारॆ. ऎद्दु अवर सेवॆयन्नु स्वीकरिसु” ऎंदु आऴ्वार् ऎंपॆरुमाननिगॆ हेळुत्तारॆ
+
+एदमिल् तण्णुमै ऎक्कम् मत्तळि  
+याऴ् कुऴल् मुऴवमोडु  
+इसै दिसै कॆऴुमि  
+गीतंगळ् पाडिनर् किन्नरर् गॆरुडर्गळ्  
+गॆंदरुवर् अवर् कंगुलुळ् ऎल्लाम्  
+माधवर् वानवर् सारणर् इयक्कर्  
+सित्तरुम् मयंगिनर् तिरुवडित् तॊऴुवान्  
+आदलिल् अवर्कु नाळ् ओलक्कम् अरुळ  
+अरंगत्तम्मा पळ्ळि ऎऴुंदरुळाये!
+
+स्वर्गद निवासिगळाद किन्नररु, गरुडरु,गंधर्वरु ऎल्ला बंदु विधविधवाद ऎक्कम्(ऒंदु तंतिय वाद्य), मत्तळि( ताळवाद्य), वीणॆ, कॊळलु इत्यादि संगीत वाद्यगळन्नु नुडिसुत्ता संगीतवन्नु ऎल्ला दिक्कुगळल्लू हरडुत्तिद्दारॆ. स्वल्प जन इडी रात्रि इल्ले इद्दरु. इन्नष्टु जन मुंजानॆ बंदरु.  
+प्रसिद्ध ऋषिगळु, स्वर्ग जीविगळाद देवतॆगळु, चारणरु,यक्षरु, सिद्धरु ऎल्ला निन्न दिव्य पादगळन्नु पूजिसलु बंदिद्दारॆ. तिरुवरंगदल्लि दैविक निद्रॆयल्लिरुववने! ऎद्दु नम्मन्नु अनुग्रहिसु. अवरिगॆ निन्न आस्थानदल्लि जाग कॊडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+तॊम्मिदव पाशुरमु. प्रमुख संगीतकारुलु मरियु नृत्यकारुलु मिम्मल्नि मेल्कॊलिपि  मीकु सेवलनु अंदिंचडानिकि समावेशमय्यारु. निद्रनुंडि मेल्कॊनि वारि सेवलनु स्वीकरिंचमनि आळ्वारु भगवानुडिकि विन्नपिस्तुन्नारु.
+
+एदमिळ् तण्णुमै ऎक्कं मत्तळि  
+याळ् कुळल् मुळुवमोडु इशै दिशै कॆळुमि  
+कीदंगळ् पाडिनर् किन्नरर् गरुडर् गळ्  
+कन्दरुवर् अवर् कंगुलुळ् ऎल्लां  
+मादवर् वानवर् शारणर् इयक्कर्  
+शित्तरुं मयंगिनर् तिरुवडित्तॊळुवान्  
+आदलिल् अवर्कु नाळ् ओलक्कमरुळ  
+अरंगत्तम्मा पळ्ळियॆळुंदरुळाये
+
+किन्नरुलु, गरुडलु, गंधर्वुलु तदितर अनेक देवलोक वासुलु ऎक्कं, मत्तळि, वीण, मुरळि मॊदलैन विविध संगीत वायिद्यालतो वायिस्तुन्नारु, आ संगीतमु अन्नि दिक्कुललो  व्यापिंचि उंदि. कॊंदरु रात्रंता इक्कडे उन्नारु, मरि कॊंदरु वेकुवजामु वच्चारु. प्रमुख ऋषुलु, देवतलु, चारणुलु, यक्षुलु, सिद्धुलु अंदरू मी दिव्य पादालनु आराधिंचडानिकि वच्चारु. तिरुवरंगंलो दैविक योग निद्रलो उन्न ओ प्रभू! दयचेसि मेल्कॊनि मी दयनु मापै चूपडंडि. मी विशालमैन सभलो वारिकि स्थानमिव्वंडि.
 </details>
 </details>
 </details>
@@ -1857,6 +3629,157 @@ O dear god of Srirangam, wake up and give us your grace:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कीऴ्क्कूऱिय तेवरिषि कन्दर्वादिगळ् अप्पडि किडक्कट्टुम् “कळ्ळत् तेऩ् नाऩुन् दॊण्डाय्त् तॊण्डुक्के कोलम् पूण्डु” ऎऩ्ऱबडि तेवरीरुडैय अत्ताणिच् चेवगऩ् ऎऩ्ऱु तोऱ्‌ऱुम्बडि पूक्कुडलैयुम् तोळुमाग वन्दुनिऱ्‌किऱ अडियेऩै अङ्गीगरित्तरुळिप् पागवदर् तिरुवडिगळिऱ्‌ काट्टिक् कॊडुप्पदऱ्‌कागत् तिरुप्पळ्ळि युणर्न्दरुवेणुमॆऩ्ऱु पिरार्त्तित्तु इप्पिरबन्दत्तै तलैक्कट्टुगिऩ्ऱऩर्। कदिरवऩ् कडलिल् मुळैत्ताऩ् ऎऩ्बदुम् मलैयिऩुच्चियिल् मुळैत्ताऩ् ऎऩ्बदुम् उबलक्षणमॆऩप्पडुम्; [तुडियिडैयार् इत्यादि] “कोवलऩाय् वॆण्णॆयुण्डवायऩ् …। अणियरङ्गऩ्” ऎऩ्गिऱ समादियाले सॊल्लुगिऱबडि। आयर्मादर् विडियऱ्‌ कालत्तिले ऎऴुन्दु कोऴियऴैप्पदऩ् मुऩ्ऩम् कुडैन्दु नीराडबोरु कैयिल् नीयुम् अवर्गळ् पिऩ्ऩे सॆऩ्ऱु ऒळित्तिरुन्दु अङ्गवर् पून्दुगिल् वारिक्कॊण्डिट्टु, अरवेरिडैयार् इरप्प  “मङ्गै नल्लीर्!  वन्दु कॊण्मिऩ्” ऎऩ्ऱु मरमेऱियिरुक्क, “तोऴियुम् नाऩुन् दॊऴुदोम्” ऎऩ्बदु,  “कोलङ्गरिय पिराऩे! कुरुन्दिडैक्कूऱै पणियाय्” ऎऩ्बदु आग इप्पडि  निगऴुम् रसानुबङ्गळै नी इऴन्दायागिऱाये; अव्वाय्च्चिगळ् नीराडित् तलैदुडैत्तुत् तुगिलुडुत्तुक् करैयेऱिविट्टार्गळे ऎऩ्गिऱदु। [कूडैयुम् पॊलिन्दु तोऩ्ऱिय तोळ्।]  “आऴियुञ्जङ्गु मुडैय नङ्गळडिगळ् ऎऩ्ऱु ऎम्बॆरुमाऩुक्कु लक्षणमागत् तिरुवाऴि तिरुसङ्गु अमैन्दाऱ्‌पोले आऴ्वार्क्कु सेषत्वसूसग लक्षणमागप् पूक्कुडलै अमैन्दबडि। “कनित्रबिडगादर:”ऎऩ्ऱु वनवासत्तिले मण्वॆट्टियुम् कूडैयुमिऱे इळैयबॆरुमाळुक्कु निरूबमागच् चॊल्लिऱ्‌ऱु। [उऩ् अडियार्क्कु आट्पडुत्ताय्।] ऎम्बॆरुमाऩळविले निऱ्‌पदोडु संसारत्तिले मायवऩ् सेऱ्‌ऱळ्ळल् पॊय्न्निलत्तिल् काल्दाऴ्न्दु निऱ्‌पदोडु ऒरु वासियिल्लै; पगवच् चेषत्वत्तुक्कु ऎल्लै निलम् पागवदगैङ्गरियम् ऎऩ्गिऱ सगल सास्त्र सारप्पॊरुळै  नऩ्गु उणर्न्दवरादलाल् ताम्बॆऱ्‌ऱ तिरुनामत्तुक्कु एऱ्‌प, पागवद कैङ्गरियत्तै पिरार्त्तिक्किऩ्ऱार्। [पळ्ळि यॆऴुन्दरुळाय्।] तेवरीर्  पळ्ळिक्कॊण्डिरुप्पदु संसारिगळैप्पोले सोर्वु सोम्बलालऩ्ऱे; ‘ऎवऩैप् पिडिक्कलाम्? ऎवऩै तिरुत्तलाम्?” ऎऩ्ऱु योगुसॆय्युमुऱक्क मित्तऩैयऩ्ऱो? अन्द योगनित्तिरैक्कु पलऩ् कैबुगुन्दबिऩ्बुम् उऱङ्गक्कडवदो? उणर्न्दरुळलागादो?’ ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+- nanjIyar highlights – thoNdaradippodi AzhwAr explains that “From the first pAsuram to the ninth pAsuram, dhEvas, rishis who come with ulterior motives and leave after being fulfilled with those motives are explained. In this pAsuram, kindly wake up and bless me who simply seek out to have the vision of your beauitful face while waking up”.
+- periyavAchchAn piLLai highlights
+  - Here the upakrama (beginning) and upasamhAra (ending) are perfectly in sync/harmony in this prabandham like few others such as nammAzhwAr‘s thiruviruththam (in the first pAsuram, AzhwAr says “*adiyEn seyyum viNNappam*” and in the last pAsuram he says “*mARan viNNappam seytha*“), ANdAL‘s thiruppAvai (in the first pAsuram she says “*namakkE paRai tharuvAn*” and in the last pAsuram she says “*angap paRai koNda*“) and ALavandhAr‘s sthOthra rathanam (in the first slOkam he says “*nAthAya munayE*” and in the last slOkam he says “*pithAmaham nAthamunim vilOkya*“). Here also, AzhwAr starts with “*kathiravan guNadhisaich chikaram vanthaNainthAn*” in the first pAsuram and ends with “*kathiravan kanaikadal muLaiththanan*” in the last pAsuram.
+  - For the lotus flowers blossoming seeing the sun, a beautiful example is given. Just like when a father’s face blossoms seeing the return of a son from foreign-land, the lotus flower blossoms seeing the arrival of sun who disappeared the previous evening.
+
+* *
+
+கடிமலர்க் கமலங்கள் மலர்ந்தன இவையோ  
+கதிரவன் கனைகடல் முளைத்தனன் இவனோ  
+துடியிடையார் சுரி குழல் பிழிந்துதறித்  
+துகிலுடுத் தேறினர் சூழ்புன லரங்கா  
+தொடையொத்த துளவமும் கூடையும் பொலிந்து  
+தோன்றிய தோள் தொண்டரடிப்பொடி யென்னும்  
+அடியனை அளியனென்றருளி யுன்னடியார்க்  
+காட்படுத் தாய்பள்ளி எழுந்தருளாயே
+
+*kadimalark kamalangal malarnthana ivaiyO  
+kathiravan kanaikadal muLaiththanan ivanO  
+thudi idaiyAr suri kuzhal pizhinthu udharith  
+thugiluduththu ERinar sUzhpunal arangA  
+thodai oththa thuLavamum kUdaiyum polindhu  
+thOnRiya thOL thoNdaradippodi ennum adiyanai  
+aLiyan enRu aruLi un adiyArkku AtpaduththAy  
+paLLi ezhuntharuLAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+punal sUzh – surrounded by the sacred water of cauvery river  
+arangA – oh srIranganAtha who is lying down in srIrangam!  
+kadi – fragrant  
+kamalam malargaL – lotus flowers  
+malarnthana – have blossomed (fully)  
+kathiravan – the sun (who can trigger the blossoming of the lotus)  
+kanai kadal – in the ocean which is by nature making huge noise  
+muLaiththanan – appeared in the udhayagiri (eastern side)  
+thudi idaiyAr – the women who have very small waist like a udukkai (hand held small drum which has a thin middle portion with two ends)  
+suri kuzhal – (their) curly hairs  
+pizhinthu udhari – dried it fully (removing all water)  
+thugil uduththu – wearing (their) clothes  
+ERinar – climbed the bank (came out of the river)  
+thodai oththa – properly prepared  
+thuLavamum – thiruthtuzhAi (thuLasi) garland  
+kUdaiyum – flower basket  
+polindhu thOnRiya – shiningly manifesting  
+thOL – shoulder  
+thoNdaradippodi ennum – carrying the auspicious name “thoNdaradippodi”  
+adiyanai – dhAsan – servant  
+aLiyan enRu aruLi – acknowledging that I am a suitable candidate for your blessings  
+un adiyArkku – bhAgavathas who are the servants of your holiness  
+AL paduththAy – engage me in their service  
+(athaRkAga) paLLi ezhuntharuLAy – (for that purpose) kindly wake up and bless me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+oh srIranganAtha who is lying down in srIrangam which is surrounded by the holy water of the cauvery river!  The fragrant lotus flowers have blossomed seeing the rise of the sun in the ocean which by nature makes constant noise. The women who have very small waist like a udukkai (small hand-held drum) have dried their curly hairs (after completing their bathing), worn their clothes and have reached the banks of the river. (me) This servant (of your holiness) named  thoNdaradippodi (the dust of the lotus feet of the bhAgavathas) is manifesting the shining shoulders which carry the flower-basket that contains properly prepared thiruththuzhAi (thuLasi) garlands . (Thus,) you wake kindly wake up, acknowledge that I am a suitable candidate for your blessings and engage me fully in the service the bhAgavathas (your dear servants).
+
+**Highlights from the nanjIyar‘s vyAkyAnam:**
+
+- The reason for AzhwAr quoting the incident of women with thin waists and curly hairs is to remind periya perumAL about the girls of vrindhAvan where the gOpikAs would bathe in the ghats of yamunA and thus wake him up quickly. bhattar used to say “periya perumAL is kaNNan emperumAn and namperumAL is srI rAma”.
+- First periya perumAL‘s identity is revealed by saying “sUzh punal arangA!” – he is identified with srIrangam which is an island in the cauvery river and is his dearest abode. Cauvery river is so pleasant that periya perumAL forgets about virajA river (which separates srIvaikuNtam and samsAram), sarayu river (ayOdhyA) and yamunA river (mathurA/vrindhAvan).
+- Then AzhwAr reveals his own identity of having the flower basket and well prepared garlands which are quite fitting for emperumAn‘s glories. Just like iLaiya perumAL (lakshmaNa) was identified in srI rAmAyaNam as the one who was holding a spade (for working in the fields) and a basket (to carry the soil) along with his bow/arrows to guide perumAL (srI rAma), here AzhwAr is identified with the flower-basket and flowers. This sEshathvam (servitude) is the real wealth for jIvAthmAs.
+- thoNdaradippodi (dust of the lotus feet of bhAgavathas) – as the name suggests AzhwAr is situated in the ultimate position of being the servant of bhagavAn‘s devotees.
+
+**Highlights from the periyavAchchAn piLLai‘s vyAkyAnam:**
+
+- **kadi**malar – fragrant flowers – It is obvious that the flowers in this srIrangam will be most fragrant since this is the abode of srI mahAlakshmi who is identified in nammAzhwAr‘s thiruvAimozhi 10.10.2 as  “*vAsam sey pUnguzhalAL thiru*” (the abode of srI mahAlakshmi whose hair is most fragrant).
+- thiruppANAzhwAr identifies in amalanAdhipirAn 10th pAsuram “*kOvalanAy veNNey uNdA vAyan … aNi arangan*” (srIranganAthan is the same krishNa who as a cowherd boy ate butter).
+- The divine conch and disc are bhagavAn‘s identities as identified in thirumangai AzhwAr‘s periya thirumozhi 11.2.6 “*Azhiyum sangumudaiya nangaLadigaL*“. Similarly, the flower-basket is the most important identity of a bhAgavatha’s identity. **Note:** Garland making kainkaryam is glorified as the purest kainkaryam to perform for emperumAn in other places as well. Notably, periyAzhwAr, thoNdaradippodi AzhwAr, ananthAzhwAn, etc., have engaged in this pushpa (flower garlands) kainkaryam.
+- When the extraneous aspects of AthmA are removed, ultimately the AthmA is identified by his sEshathvam (servitude) towards emperumAn and his devotees only.
+- Invalid stage of sEshathvam (servitude) is towards samsAram (materialist people and aspects). First valid stage of sEshathvam (servitude) is towards emperumAn. Ultimate stage of sEshathvam (servitude) is towards bhAgavathas.
+- Why are you still sleeping even after getting a devotee like me who has understood and accepted the ultimate stage of sEshathvam? Should you not get up and bless me now?
+
+Thus ends the English translation for thiruppaLLiyezhuchchi based on the wonderful vyAkyAnams written by nanjIyar and periyavAchchAn piLLai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. In the first nine pAsurams, AzhwAr prayed to emperumAn to shower his grace on others. In this pAsuram, he is asking emperumAn to shower his grace on himself, who knows no deity other than periya perumAL.
+
+*kadi malark kamalangaL malarndhana ivaiyO  
+  kadhiravan kanai kadal muLaiththanan ivanO  
+thudi idaiyAr suri kuzhal pizhindhu udhaRith  
+  thugil uduththu ERinar sUzh punal arangA  
+thodai oththa thuLavamum kUdaiyum polindhu  
+  thOnRiya thOL thoNdaradippodi ennum  
+adiyanai aLiyan enRu aruLi un adiyArkku  
+  AtpaduththAy paLLi ezhundharuLAyE*
+
+Oh SrI rangAnAthA who is having your divine sleep in thiruvarangam which is surrounded by the sacred, divine kAviri! Fragrant lotus flowers have blossomed on looking at sun who is rising from the uproarious ocean. Women with slender waists after having their baths in the river, have dried their tresses and have reached the banks, with fresh dresses. Please accept this servitor, called as thoNdaradippodi, who is having a basket with thuLasi garlands and effulgent shoulders, as your apt servitor and subject me to be a servitor to your followers. You should wake up from your divine sleep for this alone and shower your grace on me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मुदल् ऒऩ्बदु पासुरङ्गळिल् मऱ्ऱवर्गळुक्कु अरुळ्बुरियुमाऱु वेण्डिऩार्। इप्पासुरत्तिल् पॆरिय पॆरुमाळैत् तविर वेऱॊरु तॆय्वददै अऱियाद तऩक्कु अरुळ्बुरियुमाऱु वेण्डुगिऱार्।
+
+*कडिमलर्क् कमलङ्गळ् मलर्न्दऩ इवैयो  
+      कदिरवऩ् कऩैगडल् मुळैत्तऩऩ् इवऩो  
+तुडियिडैयार् सुरि कुऴल् पिऴिन्दु उदऱित्  
+      तुगिल् उडुत्तु एऱिऩर् सूऴ् पुऩल् अरङ्गा  
+तॊडै ऒत्त तुळवमुम् कूडैयुम् पॊलिन्दु  
+      तोऩ्ऱिय तोळ् तॊण्डरडिप्पॊडि ऎऩ्ऩुम्  
+अडियऩै अळियऩ् ऎऩ्ऱु अरुळि उऩ् अडियार्क्कु  
+      आट्पडुत्ताय् पळ्ळि ऎऴुन्दरुळाये  *
+
+पुऩिदमाऩ तिरुक्काविरियाल् सूऴप्पट्टिरुक्कुम् तिरुवरङ्गत्तिल् पळ्ळिगॊण्डिरुक्कुम् श्रीरङ्गनादऩे! इयऱ्कैयागवे आर्प्परित्तुक् कॊण्डिरुक्कुम् कडलिल् कदिरवऩ् उदित्तदैक् कण्ड नऱुमणम् मिक्क तामरैगळ् मलर्न्दु विट्टऩ।  उडुक्कैयैप् पोऩ्ऱ मॆल्लिय इडैयै उडैय मादर्गळ् नदियिल् तीर्त्तमाडित् तङ्गळ् सुरुण्ड कून्दलै उलर्त्ति, वस्त्रङ्गळै उडुत्तिक् करै एऱि विट्टार्गळ्। तिरुत्तुऴाय् मालैगळैक् कॊण्ड कूडैयैयुम् विळङ्गुम् तोळ्गळैयुम् उडैय तॊण्डरडिप्पॊडि ऎऩ्ऱ पॆयरैक्कॊण्ड इन्द अडियवऩै तेवरीरुक्कुत् तगुन्द तॊण्डऩ् ऎऩ्ऱु आदरित्तु उऩ्ऩुडैय अडियार्गळुक्कु ऎऩ्ऩै आट्पडुत्तुवीराग! तेवरीर् इदऱ्कागवे तिरुप्पळ्ळि उणर्न्दु अरुळ् पुरिवीराग!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+१०.पासुरम्-कळॆद ९ पासुरगळल्लि आऴ्वार् ऎंपॆरुमानन्नु ऎल्लरन्नू अनुग्रहिसलु हेळिकॊळ्ळुत्तारॆ. ई पासुरदल्लि आऴ्वार् ऎंपॆरुमानन्नु , पॆरिय पॆरुमाळन्नु बिट्टु बेरॆ याव दैववन्नू अरियद तनगॆ अनुग्रह नीडलु बेडिकॊळ्ळुत्तारॆ.
+
+कडि मलर् कमलंगळ् मलर्न्दन इवयो  
+कदिरवन् कनैकडल् मुळैत्तनन् इवनो  
+तुडियिडयार् सुरि कुऴल् पिऴिंदु उदरित्  
+तुगिल् उडुत्तु एरिनर् सूऴ् पुनल् अरंगा  
+तॊडै ऒत्त तुळवमुम् कूडॆयुम् पॊलिंदु  
+तोन्रिय तोळ् तॊंडरडिप्पॊडि ऎन्नुम् अडियनै  
+अळियन् ऎन्रु अरुळि उन् अडियार्कु आट्पडुत्ताय्  
+पळ्ळि ऎऴुंदरुळाये!
+
+पवित्रवाद कावेरियिंद सुत्तल्पट्टु तिरुवरंगदल्लि दैविक योगनिद्रॆयल्लिरुव ओ श्री रंगनाथ!  
+परिमळयुक्तवाद तावरॆ हूवुगळु कोलाहलवाद समुद्रदिंद उगमवाद सूर्यनन्नु नोडि अरळिवॆ.  
+तॆळ्ळगिरुव सॊंट हॊंदिरुव महिळॆयरु नदियल्लि स्नान माडि, तम्म वस्त्रगळन्नु ऒणगिसि,ताजा वस्त्रगळॊंदिगॆ नदिय तीरवन्नु सेरिद्दारॆ. बुट्टियल्लि तुळसि मालॆगळन्नु इट्टुकॊंडिरुव, उज्वलवाद भुजगळु हॊंदिरुव ई तॊंडरडिप्पॊडि ऎन्नुव नन्नन्नु निन्न मत्तु निन्न भक्तर सूक्त सेवकनागि स्वीकरिसु! इदक्कागिये निन्न दैविक निद्रॆ यिंद ऎद्दु नन्नन्नु अनुग्रहिसु!“ऎंदु बेडिकॊळ्ळुत्तारॆ.  
+तॊंडरडिप्पॊडि आऴ्वार् तिरुवडिगळे शरणं!
+
+मूल- []()
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+पदव पाशुरमु. मॊदटि तॊम्मिदिपाशुरमु लो, आळ्वार् तन कृपनु इतरुलपै कुरिपिंचमनि भगवानुडिनि प्रार्थिंचारु. ई पासुरमुलो, पॆरिय पॆरुमाळ् तप्प वेरे ए इतरिनि ऎरुगनि आळ्वार् भगवानुडि कृपनु तनपै कुरिपिंचमनि विन्नपिस्तुन्नारु,  .
+
+कडिमलर् कमलंगळ् मलर् न्दनयिवयो  
+कदिरवन् कनैकडल् मुळैत्तननिवनो  
+तुडियिडै यार् शुरि कुळल् पिळिंदु उदऱि  
+तुगिल् उडुत्तु एऱिनर् शूळ् पुनल् अरंगा  
+तॊडै ऒत्त तुळवमुं कूडैयुं पॊलिन्दु  
+तोन्ऱिय तोळ् तॊंडरडिप्पॊडि यॆन्नुं  
+अडियनै। अडियनॆन्ऱु अरुळि उन्नडियार्कु  
+आळ् पडुत्ताय् पळ्ळियॆळुंदरुळाये
+
+पवित्रमैन दिव्य कावेरि चुट्टू प्रवहिस्तुन्न तिरुरंगंलो दिव्य निद्रलो उन्न ओ श्रीरंगनाथ!  महासमुद्रमु नुंडि पैकि उदयिस्तुन्न सूर्युडिनि चूस्तू सुवासनगल तामर पुव्वुलु विकसिंचायि. सन्ननि नडुमुन्न स्त्रीलु नदिलो स्नानं चेसिन तरुवात , वारि वस्त्रालनु आरबॆट्टि, नवीन वस्त्रलतो गट्टुकि चेरुकुन्नारु. तेजस्सुगल भुजालतो तुळसि दंडलु कलिगिन बुट्टनु पट्टुकॊनि उन्न तॊंडरडिप्पॊडि अनि पिलुवबडे ई सेवकुडिनि स्वीकरिंचंडि, दयचेसि मी सेवकुडिगा मरियु मी सेवकुलकु सेवकुडिगा नन्नु स्वीकरिंचंडि. ई कारणं कोसमे नीवु नी दिव्य निद्र नुंडि मेल्कॊनि नापैन नी कृपा वर्षानि कुरिपिंचालि.
 </details>
 </details>
 </details>

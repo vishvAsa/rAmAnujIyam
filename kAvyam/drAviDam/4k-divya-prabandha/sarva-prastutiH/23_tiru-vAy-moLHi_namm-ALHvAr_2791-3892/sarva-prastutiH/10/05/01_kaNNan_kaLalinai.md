@@ -1,7 +1,6 @@
 +++
 title = "०१ कण्णन् कळलिनै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२७ - ०१</summary>
 
 कण्णन् कळलिनै, नण्णुम्मनमुडैयीर्\!  
@@ -31,7 +30,7 @@ Trust in this and you will be taken to the feet to the god.
 कृष्णन ऎरडु पादकमलगळन्नु सेरबेकॆन्दु मनसुळ्ळवरे\! नीम अवन श्रीनामवाद नारायणनॆम्ब श्रीनामवन्नु ध्यानमाडि. आग अवन अडिदावरॆगळन्नु हॊन्दुमदु निश्चयवे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृष्णस्य चरण-द्वन्द्व-
 समाश्रयण-चेतसः ! ।
@@ -148,5 +147,81 @@ Of Kaṇṇaṉ, our Lord, [Who is easily accessible to the devout].
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In 1-2-10, the Āḻvār taught his fellow-beings how to pray, by giving out the substance of the eight-syllabled ‘Tirumantra’. The Subject of this ‘Mantra’ is none other than the Supreme Lord, Nārāyaṇa (used, in short form, as Nāraṇam), the abode of countless souls, of vast excellence and an inexhaustible fountain of bliss. That Nārāyaṇa is the sole Refuge unto those who are desirous of attaining Him, is now re-iterated by the Āḻvār in his valedictory address to the world, at large. No other qualification is needed than the yearning to attain the Lord’s lovely pair of feet, for chanting this holy name of His, the great Mantra. As a matter of fact, even the highest degree of attainments, one can have with the utmost exertion, will by-no-means be commensurate with the end in view, namely, enjoyment of heavenly bliss in that Eternal Land whence there is no returning. So then, the only qualification, if at all, is the earnest desire, on the part of the votary, to achieve this highest goal and the one, thus qualified, becomes eligible to chant the holy name, Nārāyaṇa, which delivers the goods, all right. Even so, the Lord is referred to, as Kṛṣṇa in this song, so as to attract the subjects by virtue of His amazing simplicity, instead of scaring them away by emphasising His Supremacy and Sovereignty over the entire universe, His overlordship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “The divine name you should meditate upon to reach the divine feet of krishNa is nArAyaNa; this is certain”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – krishNa who is easily approachable for all, his  
+kazhal iNai – divine feet which are present for his devotees  
+naNNum – to reach  
+manam – heart  
+udaiyIr – you who all have  
+eNNum – to meditate upon  
+thirunAmam – divine name  
+thiNNam – certainly  
+nAraNamE – the word nArAyaNa which is part of the primary manthra (as seen in the vishNu gAyathri)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you who all have the heart to reach the divine feet. which are present for his devotees, of krishNa who is easily approachable for all! The divine name to be meditated upon is certainly the word nArAyaNa which is part of the primary manthra. Also it can be considered as AzhwAr saying “No need to worry about praNava, namas and chathurthi \[Aya\]. Just think about the divine name”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNan kazhal iNai naNNum manam udaiyIr* – AzhwAr is repeating once more what he explained previously, to instruct what they (people) should hear. He said in thiruvAimozhi 10.4.1 “*sArvE thava neRikkuth thAmOdharan thALgaL*“; he says the same as “*kaNNan kazhaliNai*” here. Oh you who desire to reach the divine feet of krishNa!
+- *kaNNan kazhal iNai* – The divine feet of the one who is easily approachable, instead of having to go all the way to paramapadham to reach him. The divine feet which facilitate in he being the messenger, charioteer etc for his devotees.
+- *naNNum* – It looks as if reuniting after separation; as said in SrI rAmAyaNam yudhdha kANdam 17.1 “*AjagAma*” (he came).
+- *manam udaiyIr* – As said in “*nidhi udaiyIr*” (wealthy person), AzhwAr is considering the intent as something great. No need to search for qualification, everyone who has taste is qualified. To attain svargam (heaven), one requires qualification and atonement; but for the apunarAvruththi mOksham (irrevokable liberation), one does not need any such thing; this is because, one cannot earn the qualification matching the greatness of the goal attained in paramapadham.
+- *eNNum thirunAmam* – The divine name to be meditated upon; since AzhwAr is talking about bhakthimAns (those who practice bhakthi yOgam), they would think “adhu adhu” (that name, that name repeatedly). AzhwAr is saying *eNNum thirunAmam* instead of *eNNum thirumanthram*, because, for \[reciting\] the divine name, one need not have any specific qualification and limbs \[ancillary rituals\]; this is to say that it is similar to a child calling out the mother’s name.
+
+When asked “What is that divine name?” AzhwAr says,
+
+- *nAraNam* – As this is the name of the swAmy (lord), this is similar to how one would say “*ammE!*” (Oh mother!).
+
+When asked “Would something else also be required?” AzhwAr says,
+
+- *nAraNamE* – This is sufficient.
+
+When asked “For such great result, is this sufficient?” AzhwAr says,
+
+- *thiNNam* – Certainly. As said in ithihAsams/purANams “*sathyam sathyam punas sathyam …*” (I declare the truth again and again), AzhwAr is saying with certainity. With the avadhAraNam (“*nAraNam**E***” – ascertainment), AzhwAr is saying that even without praNavam, namas and chathurthi, this is complete on its own. As AzhwAr said it as “nAraNam” where he has included “m” in the end which is not in the original name \[nArAyaNa\] and also shrunk the original name \[from nArAyaNa to nAraNa\], just as a salt pan will have salt everywhere, when anything is added to this name, that will be acceptable and even when a letter or two are missing, that will not lead to becoming a brahmarakshas due to missing some part or tune \[as it happens for general vEdham recital\], thereby establishing the distinguished nature of this name, nArAyaNa.
+</details>
 </details>
 </details>

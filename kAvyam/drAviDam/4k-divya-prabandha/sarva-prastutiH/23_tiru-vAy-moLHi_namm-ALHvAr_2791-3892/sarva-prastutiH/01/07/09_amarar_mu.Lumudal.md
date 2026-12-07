@@ -1,7 +1,6 @@
 +++
 title = "०९ अमरर् मुऴुमुदल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६५ - ०९</summary>
 
 अमरर मुऴुमुद लागिय आदियै, 
@@ -35,7 +34,7 @@ surely he will not have the heart to leave me:
 सम्पूर्णवागि नित्यसूरिगळ ऎल्लक्कू कारणनागिरुव, आदियन्नु, अमररिगॆ अमृतवन्नु \(तन्दु\) कॊट्टवनन्नु, गोवळर मगुवन्नु, आशॆगॊण्ड नन्न आत्मवु परिपूर्णवागि कलकल्पट्टु इन्नू चॆन्नागि \(भद्रवागि\) आशॆपट्टु कूडिकॊण्डिदॆ. इन्नु अगलबल्लुदे?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सूरि-स्वरूप-मुख-सर्व-निदानम् [[आदि|आदिं]]
 दत्तामृतं दिविषदां व्रज-सत्-प्रधानम् ।
@@ -45,11 +44,10 @@ surely he will not have the heart to leave me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सूरीन्द्रनाथमपि चादिविभुं सुराणां  
-दिव्यामृतप्रदममुं किल गोपबालम् ।  
-आत्मा मम स्वयमुपेत्य च सम्प्रविश्य  
-स्वैरं विहृत्य मिलितोऽस्ति ! कथं त्यजेत्तम् ! |  
-प्रथमशतकम् ।
+सूरीन्द्र-नाथम् अपि चादि-विभुं सुराणां  
+दिव्यामृत-प्रदम् अमुं किल गोप-बालम् ।  
+आत्मा मम स्वयम् उपेत्य च [[नम्म विश्य|सम्प्रविश्य]]  
+[[सैरं विकृत्य मिळितो७ !|स्वैरं विहृत्य मिळितो ऽस्ति!]] कथं [[त्यजेत्तम ?!|त्यजेत् तम्?!]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -151,7 +149,7 @@ With pleasure immense; Could He from me be apart anymore?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:9. The Lord Śrīman Nārāyaṇa and Nammāḻvār became a single subject**
 
@@ -234,17 +232,103 @@ Nammāḻvār personally questions, ‘is there any reason to declare that, even
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। अमरर्-नित्यसूरिगळिगॆ, मु-स्वरूपस्थितिप्रवृत्तिगळिगॆल्ला- मुदलाकिय-कारणवागिरुव, आदि प्रधाननादवनन्नु, अमरर्‌क्कु- देवतॆगळिगॆ, अमुदु तन्न अमृतवन्नु कॊट्ट, आयर् कॊनै- गोपालकुलतिलकनन्नु, ऎण्णॆ आवि-नन्न आत्मवस्तुवु, अमर-अनन्यार्ह संश्लेषवुण्टागुवन्तॆ, अष्ट-विश्लेषसहवल्लदॆ संयुक्तवादमेलॆ, तुावि-स्वरूपादि समस्त विषयगळल्लू सञ्चरिसि, अमर-पृथक् त्यादिगळिल्लदन्तॆ, तऎवि चॆन्नागि सेरिकॊण्डमेलॆ इनि अकलु, इन्नु मेलू बिट्टु होगुव सम्भववुण्टॆ ?
+[[प्र।|प्र॥]] अमरर्-नित्यसूरिगळिगॆ, मु-स्वरूपस्थितिप्रवृत्तिगळिगॆल्ला- मुदलाकिय-कारणवागिरुव, आदि प्रधाननादवनन्नु, अमरर्‌क्कु- देवतॆगळिगॆ, अमुदु तन्न अमृतवन्नु कॊट्ट, आयर् कॊनै- गोपालकुलतिलकनन्नु, ऎण्णॆ आवि-नन्न आत्मवस्तुवु, अमर-अनन्यार्ह संश्लेषवुण्टागुवन्तॆ, अष्ट-विश्लेषसहवल्लदॆ संयुक्तवादमेलॆ, तुावि-स्वरूपादि समस्त विषयगळल्लू सञ्चरिसि, अमर-[[पृथक् त्यादिगळिल्लदन्तॆ|पृथक्त्वादिगळिल्लदन्तॆ]], तऎवि चॆन्नागि सेरिकॊण्डमेलॆ इनि अकलु, इन्नु मेलू बिट्टु होगुव सम्भववुण्टॆ?
 
-ता॥ (सर्व प्रकारगळल्लियू अवन संश्लेषवम्पडॆद नन्न आत्म वस्तुवु इन्नु अवनन्नु बिडुव प्रसङ्गवॆ इल्लवॆन्दु हेळुत्तारॆ.) नित्यसूरिगळिगू कूड प्रधानवागि, देवतॆगळिगॆ अमृतप्रदनागि, गोपा 
-11 
-82 
-प्रथम शतक, 
-लकुलतिलकनागि, हीगॆ नन्नॊडनॆ एकीभूतनागि अपृथक् स्थितियुळ्ळ ई नन्न नायकनन्नु नन्न आत्मवस्तुवु इन्तह संश्लेषवुण्टादमेलॆ इन्नू बिडुवसम्भववुण्टॆ ? आ प्रसक्तिगॆ अवकाशवे इल्लवॆन्दु तात्पर.
+ता॥ (सर्वप्रकारगळल्लियू अवन संश्लेषवम्पडॆद नन्न [[आत्म वस्तुवु|आत्मवस्तुवु]] इन्नु अवनन्नु बिडुव प्रसङ्गवॆ इल्लवॆन्दु हेळुत्तारॆ.) नित्यसूरिगळिगू कूड प्रधानवागि, देवतॆगळिगॆ अमृतप्रदनागि, गोपालकुलतिलकनागि, [[P82]] हीगॆ नन्नॊडनॆ एकीभूतनागि अपृथक् स्थितियुळ्ळ ई नन्न नायकनन्नु नन्न आत्मवस्तुवु इन्तह संश्लेषवुण्टादमेलॆ इन्नू बिडुवसम्भववुण्टॆ? आ प्रसक्तिगॆ अवकाशवे इल्लवॆन्दु [[तात्पर.|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Unto the Devas, who wanted ‘Amṛt’ (ambrosia), the mere extract from the ocean and not the Lord Himself, He gave the Amṛt; He, however, gave Himself to the Cowherds in whose midst He was born, because they wanted Him, the real ‘Amṛt’ and not that artificial stuff. The Āḻvār’s soul got steeped in Him to such an extent and in such a manner that the one couldn’t be told from the other and hence there was no question of separation, as if they were two different entities,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमरर् मुऴु मुतल् आकिय आतियै  
+अमरर्क्कु अमुतीन्त आयर् कॊऴुन्तै  
+अमरवऴुम्पत् तुऴावि ऎऩ्ऩावि  
+अमरत्तऴुविऱ्ऱु इऩि अकलुमो?  
+
+[[P199]] amarar muzhu mudal Agiya Adiyai amararkku amudu Inda Ayar kozhundai amara azhumbat tuzhAvi en Avi amarat tazhuviRRu ini agalumO?
+
+"en Avi amarar mudal Agiya Adiyai, amararkku amudu Inda Ayar kozhundai, amara azhumbat tuzhAvi amarat tazhuviRRu; ini agalumO? – My soul has embraced Him - who is the First Cause of all the deva-s, who is the Cause for all of us, who gave the nectar of long life to the deva-s, and who is the delight of the cowherds of AyarpADi – tightly with the realization that He is my soul's Soul and that I am always subservient to Him. That being the case, my soul won't leave Him, and He won't leave me either."
+
+svAmi DeSikan captures the gist of this pASuram as 'svAtma SlishTatvAt' (Slish – to embrace, to cling to or adhere to) – He who is united with us inseparably – 'azhumbat tazhuviRRu ini agalumO?' SrI Ve'nkaTeSAcArya explains this as 'oruvarAlum pirikka muDiyAda paDi oru nIrAgak kalandu niRkumavanAi'.
+
+Recall that the theme emphasized by svAmi DeSikan in this tiruvAimozhi is 'sevanam svAdu' – Worship of BhagavAn is sweet, it is supreme delight (bhajanam parama bhogyam). The idea conveyed by AzhvAr in this pASuram is that it is a delight for the prapanna who has realized his nitya dAsyatvam – the eternal servitude of the self to emperumAn, to ever be united with Him inseparably, and there is no way that the soul of the prapanna can ever separate from Him; it is mixed with Him like a body of water mixed with another body of water. After one gets the realization of the natural relationship of Sesha-SeshI bhAvam or the servant-Master relationship between the individual soul and emperumAn, it is impossible to live without performing the kai'nkarya-s that are a natural enjoyment of this eternal relationship. Thus He is sevanam svAdu.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr realizing the abundance of his communion with emperumAn, says that there is no question of separation.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “is there any reason for my AthmA to think about separation, after having communion with him in all possible ways?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – What is the reason for saying “*thAnum killAn*” (even he is not capable to leave me)? AzhwAr asks “When emperumAn and I look like a single entity, where is the question of separation?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarar – nithyasUris’  
+muzhu – (svarUpa – true nature, sthithi – existence, pravruththi – actions etc) all  
+mudhalAgiya – have it as cause  
+Adhiyai – being the primary/leader  
+amararkku – for the dhEvas  
+amudhu – nectar (which they desired for)  
+Indha – one who gave  
+Ayar – for the cow-herd boys (who were related to him)  
+kozhundhai – one who is the leader  
+en Avi – my AthmA (soul)  
+amara – becoming fit (to be only existing for emperumAn)  
+azhumba – mixing with him (to eliminate the hurdles such as svAthanthriyam (independence) etc)  
+thuzhAvi – analysed (through many aspects such as svarUpam etc)  
+amara – being together (without separation)  
+thazhuviRRu – embraced him  
+ini agalumO – is there any scope for separation?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Once my AthmA became fit to be fully existing for him after analysing many aspects and embraced emperumAn, on whom nithyasUris fully depend for their sustenance, existence, activities etc., who is the leader of such nithyasUris, who gave the nectar to the dhEvas and who is the leader of cow-herd clan, is there any question of separation?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *Ayar kozhundhai* – bhagavath gIthA 4.8 “*parithrANAya sAdhUnAm …*” (Time after time, I descend to protect my devotees…).
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amarar muzhu mudhal Agiya* – nithyasUris have bhagavAn as the reason for their svarUpam, sthithi etc.
+- *Adhiyai* – starting with this, leelA vibhUthi (material realm) is explained. bhagavAn is the one who bestows the senses, body etc to even those are not fully devoted to him.
+- *amararkku amudhu Indha* – dhEvas who accepted the senses/body which were given by him said “We don’t want you; just the salt-water (amudhu-nectar) is enough” \[since this nectar only elongates the life-span for a longer duration in this material realm\] – for such dhEvas too, he churned the milky ocean and gave the amrutham.
+- *Ayar kozhundhai* – He descended as krishNa to those who said they want emperumAn only and not the amrutham and gave himself to them.
+- *amara …* – Approached such emperumAn who is with both spiritual realm and material realm, enjoyed him in several ways and mixed with him so much that it became difficult for me to distinguish myself from him.
+- *ini agalumO* – Only when two entities are visible, could they be separated. Once prakAra (body) and prakAri (substratum) are understood as one, can they be separated? \[bhagavAn is the substratum \[that which beholds everything\] and AthmA is a body/attribute of bhagavAn\]. Just like a form and its attributes are inseparable, when an entity (jIvAthmA) becomes fully attached to another entity (bhagavAn), those also become inseparable.
+</details>
 </details>
 </details>

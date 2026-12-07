@@ -1,7 +1,6 @@
 +++
 title = "०६ नोक्किनोक्कियुन्नैक्काण्बान् यानॆनदावियुळ्ळे,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९४ - ०६</summary>
 
 नोक्कि नोक्कि उऩ्ऩैक्  
@@ -18,7 +17,7 @@ title = "०६ नोक्किनोक्कियुन्नैक्क�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[दर्श दर्श|दर्शं-दर्शं]] त्वां दिदृक्षमाणो ऽहं मम प्राणे, जिह्वां प्रसारयामि ज्ञानं नास्ति प्रति-दिनं मम । शरीरे प्राणे चान्येषु बाह्येषु च, शेषं विना सर्वत्र स्थितो ऽसि त्वां ज्ञात्वा ज्ञात्वा ॥ ६ ॥
 </details>
@@ -42,7 +41,7 @@ and my tongue does not know what to say?
 ऎल्ला कालगळल्लियू नन्न देहदल्लियू आत्मदल्लियू, अल्लदॆ, हॊरगडॆयू \(इन्द्रियगळल्लियू\) स्वल्पवू अवकाशविल्लदन्तॆ ऎल्लॆल्लियू इरुववने, ऎल्ला कडॆगळल्लू नोडुत्ता निन्नन्नु काणबेकॆन्दु नन्न मनस्सिनल्लिये हम्बलिसुत्तिद्देनॆ. ननगॆ तिळिवळिकॆयिल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विलोक्य च दिदृक्षया तव मुहुर् मनस्य् एव मे
 प्रसार्य रसनाम् अहं वि-मतिर् अस्मि मे ऽद्यान्वहम् ।
@@ -132,20 +131,20 @@ With no exception, will not unto me Your grace impart!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 "मयि सदा सन्निहितं स्थितं त्वां न प्रदर्शयसि त्वद्-इच्छा-भावाद् एव" इति ज्ञात्वापि द्रष्टुम् आशां करोमि; तत्र हेतुर् मम ज्ञान-भ्रंश एव इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[P127]] [[दर्श दर्शम्|दर्शं-दर्शम्]] - क्षणे क्षणे तद्-आगमन-योग्यां दिशम् एव पश्यामि । एवं पश्यसि कस्मै प्रयोजनाय ? इति चेत् - त्वां दिदृक्षमाणः - त्वां पश्येयम् इत्य् आशया । अहम् इत्यादि - कुत्रचिद्-विषये चपलम् - "अयम् अमुक-विषये जिह्वां प्रसारयति" इति वदन्ति; तथैव मम [[हृदय|हृदये]] आशां करोमि, वाचा वक्तुम् अशक्तः । तत्र हेतुः - ज्ञानं नास्ति एवं स्थितत्वान् मत्तुल्य-ज्ञान-भ्रष्टा न सन्ति, "एतद्-विषयं पश्येयम्" इत्य् आशा कथमज्ञानं भवेत् ? । प्रति-दिनम् इत्यादि -- सर्वस्मिन् काले त्वत्-प्राप्ति-प्रतिबन्धके मम शरीरे, [[प्राप्तु स्थित|प्राप्तुं स्थिते]] आत्मनि एतद्-भिन्नेषु प्रतिबन्धकेषु करणेषु च, अविहाय सर्वत्र स्थितो ऽसि । धन-पटे धने स्थिते एव गुल्फे स्फुलताम् इवास्य प्रकारः । त्वां ज्ञात्वा ज्ञात्वा - "एतद्-रक्षणस्य प्राप्ति-निदानं ज्ञात्वा परिहर्तुम् उपयुक्त-सर्वज्ञत्वम्, प्रारब्धं समापयितुम् उपयुक्त-सर्वशक्तित्वम्, "हन्ते" इति कृपां कर्तुम् उपयुक्त-[[स्वभाववत्वम्|स्वभाववत्त्वम्]], सदा सन्निधानम्; एतेषां सर्वेषां सत्त्वे ऽप्य् अयम् मुखं न दर्शयति, कर्तुम् इच्छाया अभावाद् एव" इति स्थातुम् अशक्तता मम मति-भ्रंश एव किल । अहं प्राप्तस् त्वम् अप्राप्त इति न तिष्ठसि अहं सर्वज्ञस् त्वम् अज्ञ इति न तिष्ठसि अहं सर्वशक्तिस् त्वम् अशक्त इति न तिष्ठसि अहं विभुस् त्वम् अणुर इति न, अस्मिन् विषये त्वं निर्घृणो न, "स्वामी सन् स्वं क्लिश्यन्तं पश्यंस् तिष्ठति कर्तुम् इच्छाभावात् खलु" इति स्वास्थ्यं प्राप्य स्थातुम् अशक्तो भवामीति मम ज्ञान-भ्रंश एव ॥ ६ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! मेरे भीतर सदा विराजमान अपने स्वरूप को आप मुझे दिखा नहीं रहे हैं, इस का कारण आप की अनिच्छा ही है; यह जानकर भी में, दर्शन की अभिलाषा कर रहा हूँ, और मेरे अविवेक का ही परिणाम है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -209,5 +208,92 @@ With no exception, will not unto me Your grace impart!
 \(i\) *Āḻvār to the Lord*: “My Lord, You don’t make yourself visible unto poor me, despite Your pervading among other things my entire being, because You are not so inclined. This is quite evident and yet, I keep looking for You in all directions, like the innocent children aspiring for things they can’t have, holding out their tongues all the time, unable to conceal their longing. Of course, as You are aware, seeing You is an end in itself, as far as I am concerned.
 
 \(ii\) Here is a juicy observation of Nampiḷḷai: Like unto a person having plenty of money, tied up in bundles and kept inside, still wandering about in search of money outside, with aching legs (swollen), the Āḻvār is not contented with the enjoyment of the Lord in His full complement inside him, and tires himself out, looking for Him outside!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram, AzhwAr says “Though I know that you are not presenting yourself in front of me, despite being present always around me, due to your not having the intention for that, I desired to see you every moment; this is due to my own ignorance”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAL thORum – everyday  
+ennudaiya – my  
+Akkai uLLum – in the heart which is inside my body  
+Avi uLLum – inside the AthmA (soul) (which is the controller of that body)  
+alla – beyond these two (and being the faculties of such AthmA)  
+puRaththin uLLum – indhriyas (senses) etc (which are outside the true self)  
+nIkkam inRi – without missing anything  
+engum – everywhere  
+ninRAy – Oh one who stood (as the antharAthmA (in-dwelling super soul))!
+
+(being omnipresent)  
+ninnai – you  
+aRindhu aRindhu- always knowing  
+unnai – you (who is having enjoyable form)  
+kANbAn – to see with my eyes  
+nOkki nOkki – looking forward constantly  
+yAn – I (who is desirous)  
+enadhu – my  
+Avi uLLE – in my heart  
+nAkku nILvan – will desire for that;  
+gyAnam – knowledge (that “antharAthmA is beyond the reach of our senses”)  
+illai – due to not having.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who stood everyday as the antharAthmA in my heart which is inside my body, inside the AthmA and beyond these two, in my indhriyas (senses) and everywhere else without missing anything! Always knowing you (as omnipresent), I will desire in my heart and look forward constantly to see you with my eyes, due to not having the knowledge (that “antharAthmA is beyond the reach of our senses”).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nOkki nOkki* – I will repeatedly look in the direction of your arrival.
+
+What is reason for his constant looking there?
+
+- *unnaik kANbAn* – Due to the desire to see you.
+- *yAn* … – When a person is desirous of something, it is said that “*ivan ivvishayaththilE nAkku nIttA ninRAn*” (Having the tongue stretched out for that matter \[keenly interested in it\]); in this manner, I desired for him in my heart.
+
+What is the reason for not revealing that desire?
+
+- *gyAnam illai* – There is no one more ignorant than I due to this desire.
+
+But why is this “desire to see emperumAn” considered as ignorance?
+
+- *nAL thORum* … – You have permeated everywhere without missing any place such as my body which is a hurdle to reach you at all times, in the AthmA which will be the recipient \[of your vision\], and the others such as the senses which too are hurdles to see you. When there is treasure in the bag, some will run around searching for it to only end up with swelling in their leg – AzhwAr is like that now.
+- *ninnai aRindhu aRindhu* – It is only my ignorance that I am not remaining peacefully without realizing that emperumAn does not have the intention to be present in front of me even after being 1) the apt protector for me, 2) one who is omniscient to know the cause of this situation and provide a remedy, 3) being omnipotent to fulfil the task which is taken up, 4) having compassion to show his mercy to me and 5) is omnipresent. It is not that I am apt (to protect myself) and you are not; it is not that I am omniscient and you are ignorant; its not that I am omnipotent and you are incapable; it is not that I am omnipresent and you are miniscule; it is not that you are cruel to let me suffer; being the owner and not caring for your belonging only implies that you don’t have the intention to do so – not being  at peace \[knowing all these\] is purely due to my ignorance only.
+</details>
 </details>
 </details>

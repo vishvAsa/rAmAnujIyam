@@ -1,7 +1,6 @@
 +++
 title = "०५ शरणमागुम् तनताळडैन्दार्क्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७६ - ०५</summary>
 
 शरणमागुम् तनताळडैन्दार्क्कॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०५ शरणमागुम् तनताळडैन्दार
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरणं भवेत् स्व-चरण-समाश्रितानां सर्वेषाम्, मरणं भवति [[चेद्र - कुण्ठप्रद|चेद् वैकुण्ठ-प्रद]] उपकारकः । रक्षा-पर्याप्त-प्राकार-परिवृत-श्रीकृष्णपुर-, धरणी-पतिः स्वस्मिन्न् अनुरक्तानाम् अनुरागो भवेत् ॥ ५ ॥
 </details>
@@ -32,7 +31,7 @@ is the god of Thirukannapuram surrounded with strong fort-like walls.
 हॆच्चु प्रियनागुवनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वेषां सन्न् अखिल-शरणं स्वाङ्घ्रि-युग्माश्रितानां
 देहान्ते सत्य् उपकृति-चणस् स्वेषु वैकुण्ठ-दाता ।
@@ -87,13 +86,13 @@ At the fall of this material body, the outer cover.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 एवम् भक्ति-योगेनाश्रयतम् अक्षमाणां स्वस्य श्री-चरणाव् एवोपायत्वेनाश्रितानां विषये तेन क्रियमाणं प्रकारम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 शरणं भवेत् स्व-चरण-समाश्रितानां सर्वेषाम् — जन्म-वृत्त-[[ज्ञानेन्यू नितया|ज्ञान-न्यूनतया]] स्थितानाम् अपि, स्व-चरणाव् एवोपायत्वेनाश्रितानां सर्वेषां रक्षको भवेत् । पूर्वं तिसृभिर् गाथाभिर् उक्तो भक्ति-योगो ऽधिकृताधिकारः । अत्रोक्ता प्रपत्तिः सर्वाधिकारेत्य् उच्यते; “समो ऽहं सर्वभूतेषु” (गी॰ ६.२६)  
 
@@ -107,7 +106,7 @@ At the fall of this material body, the outer cover.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से भक्तियोग द्वारा आश्रयण करने में असमर्थ होकर भगवान् के चरणा- रबिन्दों को ही उपाय रूप में वरण करने वाले अधिकारियों के विषय में उनके द्वारा की जाने वाली रीति का, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -165,5 +164,123 @@ At the fall of this material body, the outer cover.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As already stated in the preamble to this decad, this is the topical song of this decad. The Lord, enshrined at Tirukkaṇṇapuram, vouchsafes heavenly bliss, at the end of the current span of life, unto those that seek refuge at His lovely pair of feet. This is the unfailing path of loving surrender at the Lord’s pair of feet, as the Sole means of salvation, which is open to one and all, unlike the discipline of ‘Bhakti yoga’ indicated in the three preceding stanzas, restricted to certain categories of persons. The Lord having assured the Āḻvār that he would be granted entry into the High Heavens as soon as his body falls off, the Āḻvār complacently styles the Lord as the “Granter of Heaven, at one’s death”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr mercifully explains how emperumAn mercifully delivers those who are unable to engage in bhakthi yOgam but hold on to his divine feet as the means.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thana thAL adaindhArkku ellAm – for all those who performed prapaththi (surrender) unto his divine feet  
+saraNam Agum – himself being the means  
+maraNam AnAl – in their final moments  
+vaigundham – the abode from where there is no return  
+kodukkum – who grants  
+pirAn – being the great benefactor  
+araN amaindha – being as a protective layer  
+madhiL sUzh – fortified  
+thirukkaNNapuram – in thirukkaNNapuram  
+tharaNi ALan – one who is standing there to protect the earth  
+thanadhu anbarkku – for those who are having love towards his divine feet  
+anbu Agum – will remain as an embodiment of love \[towards them\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being the means for all those who performed prapaththi (surrender) unto his divine feet, during their final moments, he will be the great benefactor, granting them the abode from where there is no return. Such emperumAn is standing in the well-protected, fortified thirukkaNNapuram to protect the earth. For those who are having love towards his divine feet, he will remain as an embodiment of love \[towards them\]. “*saraNam Agum thana thAL*” could also mean divine feet which are the means. tharaNiyALan could also mean the beloved lord of SrI bhUmip pirAtti.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *saraNam Agum thana thAL adaindhArkku ellAm* – Even if someone is inferior by birth, activities and knowledge, if he/she holds on to emperumAn‘s divine feet as the means, emperumAn will remain his/her protector. bhakthi yOga which was explained previously (in three pAsurams) is adhikruthAdhikAram (only qualified persons can pursue), but prapaththi which is explained in this pAsuram, is sarvAdhikAram (anyone can pursue); it is said in SrI bhagavath gIthA 9.29 “*samOham sarva bhUthEshu*” (I am equally disposed towards all creatures). bhagavath vishayam (matters related to bhagavAn) is like sparSavEdhi (touch stone); in kaiSika purANam, the conversation of a brAhamaNa with chaNdALa who was a devotee of bhagavAn led to being the remedy for the shortcomings in the brAhmaNa’s ritualistic conduct; this is the principle which is explained in those incidents.
+- *maraNam AnAl vaigundham kodukkum pirAn* – The benefactor who cannot tolerate the separation of the person who performed bharanyAsam (surrender), based on the taste of the individual, waited until his body falls down and grants paramapadham to him at that time. Here the \[elongated\] tone of “*maraNamAnAl*” indicates that while emperumAn should have taken the person on the day the person surrendered at his divine feet, the time between that day of surrender and the day of death, is as said in thiruvAimozhi 10.3.1 “*oru pagal Ayiram Uzhi*” (one day feels like an eon). “*maraNamAnAl*” indicates – there is no incapability in emperumAn, the prapanna (surrendered person) has nothing more to do, yet emperumAn lets the prapanna stay in this world, based on the prapanna’s desire. The elaborate explanation given in the introductory section of this decad is based on this meaning explained for “*maraNamAnAl*“.
+- *araN amaindha* – One need not fear thinking “one who is under the care of nithyasUris is present here; what danger may befall him?” Made to be a protective layer.
+- *tharaNi ALan* – Leader of the earth. Indicating that he is the protector of the samsAris (worldly people).
+- *thanadhu anbarkku anbAgumE* – He will be greatly affectionate towards those who are devoted to him.
+- *anbAgum* – He will be an embodiment of love, instead of saying “he has love” where he and love can be individually seen.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr mercifully explains how emperumAn mercifully delivers those who are unable to engage in bhakthi yOgam but hold on to his divine feet as the means.
+
+*saraNam Agum thana thAL adaindhArkkellAm*  
+*maraNam AnAl vaigundham kodukkum pirAn*  
+*araN amaindha madhiL sUzh thirukkaNNapurath*  
+*tharaNiyALan thanadhanbarkku anbAgumE*
+
+Being the means for all those who performed prapaththi (surrender) unto his divine feet, during their final moments, he will be the great benefactor, granting them the abode from where there is no return. Such emperumAn is standing in the well-protected, fortified thirukkaNNapuram to protect the earth. For those who are having love towards his divine feet, he will remain as an embodiment of love \[towards them\]. “*saraNam Agum thana thAL*” could also mean divine feet which are the means. tharaNiyALan could also mean the beloved lord of SrI bhUmip pirAtti.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। अडियार्गळुक्कुप् परमबदत्तैक् कॊडुप्पवऩाऩ ऎम्बॆरुमाऩ्, तऩ् विषयत्तिल् तॊण्डु सॆय्युम् आसैयै उडैयवर्गळुक्कु ताऩ् अवर्गळ् विषयत्तिल् अऩ्बे वडिवॆडुत्तवऩाग इरुप्पाऩ् ऎऩ्गिऱार्।
+
+*सरणम् आगुम् तऩ ताळ् अडैन्दार्क्कॆल्लाम्*  
+*मरणम् आऩाल् वैगुन्दम् कॊडुक्कुम् पिराऩ्*  
+*अरण् अमैन्द मदिळ् सूऴ् तिरुक्कण्णबुरत्*  
+*तरणियाळऩ् तऩदऩ्बर्क्कु अऩ्बागुमे*
+
+तऩ् तिरुवडिगळैक् कुऱित्तु प्रबत्ति पण्णिऩ ऎल्लारुक्कुम् ताऩे उबायमाग इरुन्दु कॊण्डु, अवर्गळिऩ् मरण कालत्तिल् तिरुम्बि वर वेण्डाद मोक्ष तेसत्तैक् कॊडुक्कुम् महोबगारगऩाय्, पादुगाप्पुक्कु अमैन्द मदिळ् सूऴ्न्द तिरुक्कण्णबुरत्तिले पूमियैक् काप्पदऱ्काग वन्दु निऱ्पवऩ्, तऩ् तिरुवडिगळिल् अऩ्बुबूण्डवर्गळुक्कु अऩ्बे वडिवॆडुत्तवऩाग इरुप्पाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम् :  
+आळ्वाररु हेगॆ ऎंपॆरुमानरु करुणॆयिंद भक्तियोगदिंद शरणागतियागलु आगदिरुव भक्तरिगू मुक्तियन्नु कॊडुत्तारॆ मत्तु अवरिगॆ तन्न दिव्य पादगळन्नु उपायवागि (दारियागि) हिडिदुकॊळ्ळलु नीडुत्तारॆ ऎंबुदन्नु करुणॆयिंद विवरिसिद्दारॆ.  
+***शरणमागुम् तनताळ् अडैन्दार्क्कॆल्लाम्,  
+मरणमानाल् वैकुन्दम् कॊडुक्कुम् पिरान्,  
+अरणमैन्द मदिळ् शूऴ् तिरुक्कण्णपुर ,  
+त्तरणियाळन् , तनदन्बर्क्कु अन्बागुमे ॥***  
+  
+तम्म कॊनॆय क्षणगळल्लि अवन दिव्य पादगळिगॆ प्रपत्ति (शरणागति) यन्नु माडिदवरिगॆ श्रेष्ठ आश्रयदातनागि, अवरिगॆ उपायवू ताने आगि, परमपदद वासस्थानक्कॆ , ऎल्लिंद मत्तॆ हिंदिरुगि बरलु साध्यविल्लवॊ अल्लिगॆ करॆदॊय्युत्तानॆ. अंतह ऎंपॆरुमानरु भद्रवाद कोटॆयिंद सुरक्षितवाद तिरुक्कण्णपुरदल्लि भूमियन्नु रक्षिसलु निंतिद्दारॆ. यारिगॆ अंतह ऎंपॆरुमानर दिव्य पादगळ मेलॆ प्रेमविदॆयो, अवर बग्गॆयू ऎंपॆरुमानरु प्रेमद चिह्नॆयागुत्तारॆ. अवरिगॆ तम्म दिव्य पादगळन्ने आसरॆयागि, माध्यमवागि नीडुत्तारॆ.  
+शरणम् आगुम् तनत्ताळ् – दिव्य पादगळु तावे उपायवागुवुदु (माध्यमवागुवुदु).  
+तरणियाळन् – श्री भूमि पिराट्टिय प्रियनाद पति.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **भक्ति योगान्नि पाठिंचलेकुन्ना, तन दिव्य पादालने साधनंगा दृढंगा पट्टुकॊनि उन्नवारिनि दयतो भगवानुडु ऎला कटाक्षिस्तारो आळ्वारु कृपतो विवरिंचारु.
+
+शरणमागुं तन ताळ्‌ अडैंदार्कॆल्लां  
+मरणमानाल् वैगुंदं कॊडुक्कुं पिरान्‌  
+अरणमैंद मदिळ्‌ शूळ्‌  तिरुक्कण्णपुर  
+त्तरणियाळन्‌  तनदन्बर् क्कु अन्बागुमे
+
+तन दिव्य पादालकु प्रपत्ति (शरणागति) चेसिन वारंदरिकी, वारि चिवरि क्षणाललो, अतडु महा उपकारिगा मनकि मळ्ली तिरिगि रानि स्थानान्नि अनुग्रहिस्तारु. अटुवंटि भगवानुडु ई भूमि संरक्षण कॊरकैन, पटिष्टपरचबडिन अति सुरक्षित तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. तन दिव्य पादाल पट्ल प्रेम उन्नवारिकि, अतडु प्रेम स्वरूपुडु. “शरणम् आगुम् ताळ्” अनगा मोक्ष साधनमुलैन वारि दिव्य पादालु अनि कूडा चॆप्पुकोवच्चु. “तरणियाळन्” अनगा  श्री भूमि पिराट्टि यॊक्क प्रियुडु अनि कूडा अर्धमु चॆप्पुकोवच्चु.
+</details>
 </details>
 </details>

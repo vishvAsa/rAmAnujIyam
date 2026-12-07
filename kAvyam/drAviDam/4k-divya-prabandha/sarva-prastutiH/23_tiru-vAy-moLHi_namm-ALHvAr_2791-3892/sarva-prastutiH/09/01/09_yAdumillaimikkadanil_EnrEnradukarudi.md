@@ -1,7 +1,6 @@
 +++
 title = "०९ यादुमिल्लैमिक्कदनिल् ऎन्रॆन्रदुकरुदि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८१ - ०९</summary>
 
 यादुमिल्लैमिक्कदनिल् ऎन्रॆन्रदुकरुदि  
@@ -14,7 +13,7 @@ title = "०९ यादुमिल्लैमिक्कदनिल् ऎ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किमपि नास्ति श्रेष्ठं तस्माद् इत्य् एवं तस्य विचारे, कर्ण-मल-चिकीर्षोर् वैरूप्यापादनवद् अल्प-सम्बन्धेन वृद्धिर् अप्य् अपगच्छेत् । महाम्बर-ध्वज-शालि-गृहोत्तर-मथुरायां जातम्, मालावद्-भुजं कृष्णं विना नास्ति पश्यत शरणम् ॥ ९ ॥
 </details>
@@ -36,7 +35,7 @@ filled with palaces where silk-like flags fly.
 कॆलवरु बुद्धिहीनरागि कैवल्यवन्ने उत्तमपुरषार्थ. अदक्कॆ मिगिलाद पुरुषार्थवे इल्ल वॆन्दु पदेपदे नॆनॆदु ऎणिसि, अदन्नु हॊन्दुमदक्कागि आसॆपट्टु, अदक्कागि उपायगळन्नु हुडु कलु बहळ कष्टपडुवरु. इदु हेगिदॆऎन्दरॆ, ऒब्बनु कुण्डलगळन्नु धरिसबेकॆम्ब किवियन्नु चुच्चलु होगि, अदुसरिहोगदे, ऒन्दल्ल हलमबारि हागेचुच्चि, चुच्चि, कॊनॆगॆ किवियन्ने कळॆदुकॊळ्ळु वन्तॆ माडिकॊळ्ळुव ऒन्दु प्रयत्न. कैवल्यवू ऒन्दुवेळॆ सिगबहुदु. आदरॆ अदु नम्म स्वामिय अनुभवक्कॆ ईडागदु. अदक्किन्त बहळ अल्लवादुदु, अवन अनुभववो समुद्रदन्तॆ विशालवू आळवू आदुदु. कैवल्यम अदरल्लि ऒन्दुसण्ण कुळि इद्दन्तॆ. इष्टेअल्ल, कैवल्यवन्नु हॊन्दलु बयसु ववरिगॆ संसारद सुखवू होगिबिडुमदु. स्वामियन्नु काणगॊडदन्तॆ अवर कर्मवू ऒन्दु कारण. एकॆन्दरॆ, कैवल्यदॊरॆताद, अवर कर्मम पूर्ति सॆवॆदिरुमदिल्ल. आद्दरिन्द ऎत्तरद माळिगॆ मनॆगळिरुव उत्तरद मथुरॆयल्लि दॊड्डध्वजगळु हाराडुत्तिरुव ऊरिनल्लि अवतारमाडि अदरिन्द ऒन्दु हॊससौन्दर्यवन्नु हॊन्दिद कृष्णनन्ने शरण्य रक्षक ऎन्दु नम्बिरि, अवनहॊरतु बेरॆ शरण्यनू इल्ल, उपायवू इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तस्माद् अभ्यधिकं न किञ्चिद् इति तच् चित्ते ऽभिलाष्य श्रवस्-
 संस्कारे श्रवसोर् [[भिदेव|भिदैव]] विगलत्-[[प्राक्छिन|प्राक्-छिन्न]]-भोगो ऽप्य् अतः ।
@@ -85,13 +84,13 @@ Who, in North Maturai, with banners atop the castles, was born.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 एतद्-व्यतिरिक्तं कञ्चन रक्षक इत्य् आश्रिताः पूर्व-स्थितेर् अपि भ्रष्टा अनर्थं प्राप्नुयुः; तस्मात्, इमं विना शरणं नास्तीत्याह । अथवा, कैवल्य-पुरुषार्थो ऽभिधीयते ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 किमपीत्यादि — [[भगवद्वयतिरिक्तमेकमाश्रित्य|भगवद्-व्यतिरिक्तम् एकम् आश्रित्य]], "[[एतद्व्यतिरिक्त रक्षकत्वेन|एतद्-व्यतिरिक्त-रक्षकत्वेन]] विद्यमानं किमपि नास्ति" इत्य् उक्त्वा, तद्-रक्षकत्वेनानुसन्धाय। "समर्थो दृश्यते [[कश्चि १' दिति प्रतिपत्ति|कश्चिद्" इति प्रतिपत्तिं]] तत्र कृत्वा। [[कर्णमल ञ्चिकीर्षो|कर्णम् अलञ्चिकीर्षोः]] वैरूप्यापादन-वत् — कर्ण-च्छिद्रं वर्धयितुम् उद्योगेन, [[पूर्व विद्यमानाया योग्यताया|पूर्व-विद्यमानायाः योग्यतायाः]] नाश-वद् भवेत्। अल्पासम्बन्धेन [[वृद्धि्रप्यपगच्छेत्|वृद्धिर् अप्य् अपगच्छेत्]] — अति-निहीना सम्बन्ध-प्रयुक्ता या वृद्धिः — संसारे बालापत्यैः सह ससम्भ्रम-वर्तनम्, तद् अपि नश्येद् इत्य् अर्थः। आपदि तद्-रक्षकं न भवेत्; तस्मिन् न्यस्त-भरतया स्थितत्वात्, स्वेन क्रियमाणाद् अपि च्यवेत। महाम्बरेत्यादि — कंसेन विवर्धिषुणा, [[अलङ्कारार्थ|अलङ्कारार्थं]] निबद्धं ध्वजं कृष्णस्यावतारार्थम् इदम् इति जानात्य् अयम्। शिशुपालेन, पाणि-ग्रहणार्थं क्लृप्तान्य् उपकरणानि सर्वाणि स्वस्योपकरणान्य् अनुसन्धाय पाणिम् अगृह्णात् किल। मालावद् इत्यादि — वैजयन्ती-प्रभृति-मालालङ्कृत-श्री-भुजवन्तम्। अन्यत् प्रयोजनं नापेक्षितम्। "विना नास्ति पश्यत शरणम्" — तं विनाऽन्यद् रक्षकं भवितुं शक्तम् एकं वस्तु नास्ति भोः।
 
@@ -100,7 +99,7 @@ Who, in North Maturai, with banners atop the castles, was born.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर के अतिरिक्त और किसी को अपना रक्षक मानने की भूल की तो वे अपनी पूर्व स्थिति से भी भ्रष्ट होकर अनर्थ को प्राप्त करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -164,5 +163,92 @@ Who, in North Maturai, with banners atop the castles, was born.
 \(i\) The Saint warns those seeking protection in any one other than the Supreme Lord, that they are in for deterioration, instead of going up the scale and that they would, in the bargain, get dislodged even from the old order of things. These men will, therefore, do well to seek refuge in the Supreme Lord, the unfailing Protector. This position is brought home vividly by citing the example of those, with charming ear-lobes, disfiguring them in the name of decorating themselves with gold ear-rings by piercing therein elongated holes. In his unique diction, Nampiḷḷai, the great glossator, puts it that even the so-called enjoyment of family life, bristling with progeny and the resultant din and tussle, will decline, when people seek the protection of any other than the Supreme Lord who, as Lord Kṛṣṇa, was born in North Mathura; they will thus be in an unenviable position, neither here nor there.
 
 \(ii\) Yet another interpretation of this song, given in the commentary of Tirukkurukaippirāṉ Piḷḷāṉ, is as follows: Those that endeavour to attain ‘Kaivalya mokṣa ‘(i.e.) enjoyment of the Self, in its disembodied state, freed from the cycle of birth and death, treating it as the Supreme goal, instead of God-enjoyment, stand to lose even the ḷittḻe enjoyment they had in family life. The analogy of disfiguring the ear-lobes, in the name of decorating them, holds good here also.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Those who considered something other than emperumAn as rakshaka (protector) and surrendered unto that entity, will become a disaster losing their previous position too; hence, there is no refuge other than him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adhanil – more than that  
+mikku – greater benefit  
+yAdhum – any thing  
+illai – not there;  
+enRu enRu – repeatedly  
+adhu – the other benefits in the form of aiSvaryam (worldly wealth) and kaivalyam (self enjoyment)  
+karudhi – considered  
+kAdhu seyvAn – trying to pierce the ear  
+kUdhai seydhu – (even the base getting affected) becoming damaged  
+kadai muRai vAzhkkaiyum – the lowly benefits which are already present  
+pOm – will perish;
+
+(hence)  
+mA – huge  
+thugilin – made of cloth  
+kodi – flags  
+koL – having  
+mAdam – having mansions  
+vada madhurai – in northern mathurA  
+piRandha – one who incarnated  
+thAdhu sEr – decorated with garlands of thuLasi, vaijayanthi etc   
+thOL – having shoulders  
+kaNNan – krishNa  
+allAl – other than  
+saraN – refuge for the goal  
+illai – not there;  
+kaNdIr – this can be seen by those who understand it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+There is no other benefit greater than that \[kainkaryam\]; those who are repeatedly considering the other benefits in the form of aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) will perish just as one who tries to pierce his ear will end up damaging the ear itself; hence, there is no refuge for the goal other than krishNa who incarnated in northern mathurA having mansions with flags made of huge clothes and is having  shoulders decorated with garlands of thuLasi, vaijayanthi etc; this can be seen by those who understand it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam. 
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAdhum …* – Holding on to something other than bhagavAn, saying “there is no refuge other than this” and considering it as the refuge. Having the faith which is explained in “*samarthO dhruSya thE kaSchith*” (only emperumAn is capable of removing dangers and granting wealth), in worldly aspects.
+- *kAdhu seyvAn kUdhai seydhu* – Just as someone tries to pierce the ear, but ends up mutilating the whole ear.
+- *kadai muRai vAzhakkaiyum pOm* – There is a lowly life – this is the life with children, with lots of ups and downs in this samsAram; even that will be spoilt. During dangerous times, other dhEvathathAs will not be of any help; having placed the burden on those dhEvathAs, the individual will lose everything, even those aspects which could have been fulfilled by self.
+- *mA thugil …* – While kamsa is living \[a rich life\], AzhwAr is considering the flags which are hoisted by kamsa as those which are hoisted to celebrate krishNa’s birth. While SiSupAla performed all rituals meant for pANigrahaNam (marriage with rukmiNi pirAtti), krishNa considered those rituals to be for his own sake and married \[rukmiNi pirAtti\].
+- *thAdhu …* – One whose divine shoulders are decorated with garlands such as vaijayanthi etc. No other benefit is required \[this divine sight itself is sufficient\].
+- *allAl illai kaNdIr saraNE* – There is no other entity who can be our refuge.
+
+When explained in context of *kaivalya* (self enjoyment),
+
+- *yAdhum …* – Thinking “there is nothing greater than this self enjoyment”, though there is the joy of enjoying bhagavAn, the individual focusses on self enjoyment; just as a person who tries to pierce the ear, trying many times and ends up even losing the ear, the individual who is in samsAram where there is scope for surrendering unto bhagavAn, ends up even losing the option to enjoy in worldly pleasures \[by attaining kaivalyam\]; hence, krishNa, who is greater than everyone, is the ultimate goal.
+</details>
 </details>
 </details>

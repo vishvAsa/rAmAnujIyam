@@ -1,7 +1,6 @@
 +++
 title = "०५ ऊणुडैमल्लर् तदैन्दवॊलि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९० - ०५</summary>
 
 ऊणुडैमल्लर् तदैन्दवॊलि मन्नर्  
@@ -14,7 +13,7 @@ title = "०५ ऊणुडैमल्लर् तदैन्दवॊलि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आहारवतां मल्लानां [[भङ्गध्वनी|भङ्गध्वनिः]] राज्ञाम्, पुरुषवत्सेनायाः कम्प-ध्वनिर् आकाशे । गणनीयानां देवानां दृश्यमानानां ध्वनिः पितुः, दर्शनीय-भारते हस्तास्फालन-समये ॥ ५ ॥
 </details>
@@ -34,7 +33,7 @@ spread all over the world.
 लु बन्दु निन्त कलरववू एनाश्चर्य.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्पुष्टाहार-मल्लोच्चलन-मथन-सङ्घर्ष-जात-ध्वनिर् [[मा-|??]]
 पालानां पौरुषाढ्य-प्रति-बल-पृतना-कम्प-जात-[[ध्वनिच|ध्वनिश् च]] ।
@@ -89,20 +88,20 @@ Gathered in outer space, did with great wonder bubble.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 भारत-समर-वृत्तान्तम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 आहारवतां मल्लानां भंग-ध्वनिः - दिन-भृति प्राप्याहारं कुर्वाणानां बलवतां दुर्योधन-परिकराणां रथ-पदस्याधो भङ्ग-ध्वनिः । मल्ल-शब्देन बलवत्तोच्यते । मल्लान् बल-सम्पत्त्य्-अर्थं दुर्द्रव्याणि मांसानि च भोजयित्वा [[बही|बहिर्]] रङ्गे स्थापयामास बाधयितुम्; तज् ज्ञात्वा क्षुद्रान् रथ-चरणस्याधः कृत्वा बभञ्ज तदानीं ध्वनिः । बलं पूर्णम् उक्त्वा, भङ्ग-ध्वनिर् इति वदति भोः ! - आम-पात्राणीवानायासेन बभञ्जेत्य् एतद्-अभिप्रेत्य । राज्ञाम् इत्यादि -- [[राज्ञं|राज्ञाम्]] पौरुषेण युक्ता सेना, 'कृष्णः सारथ्यं कर्तुम् आरुरोहे'ति श्रुत्वा 'वयं च नष्टाः किले'ति तदानीं क्षुभित-हृदया आक्रोशन्, तत्-प्रयुक्तो ध्वनिः । पौरुष-वन्तो भीष्मादयः किल युद्धे स्थिताः । आकाशे गणनीयानां देवानां दृश्यमानानां ध्वनिः - सर्वेश्वरेण सहामुको ऽमुक इति वक्तुं योग्यता यथा स्यात् तथा स्वान् स्वान् परिपक्वान् कृत्वाऽभिमानं कृत्वैकैकं स्थानं लब्ध्वा वर्तमानानां देव-जातीनां, नेत्र-गोचरतया स्थित्वा स्तुवन्तीनां स्तोत्र-ध्वनिः । 'स ब्रह्मा स शिवः सेन्द्रः' (तै॰ ना॰ ११) इति पङ्क्ताव् एकस्यां गणना-योग्यास् तिष्ठन्ति । एतद्-अन्तर्-जातीनां स्वेन सह पाठो यथा स्यात् तथा स्वम् अधः कृत्वा तिष्ठेत् स्वस्य सौलभ्येन । पितुः - भू-भार-निर्हरणं कृतवत उपकारकस्य । दर्श[[P82]]नीय-भारते - चक्षुर्-आदि-करण-लाभस्य प्रयोजनं तत्-स्थितेर् अवलोकनं किल । सेना-धूलिना, हस्ते कण्टक-यष्टिनाऽश्व-प्रग्रहेण, अधो-लम्बमानाभ्यां चरणाभ्यां सह स्थितस्य स्थितिः किल । 'माम्' इति स्थितिः किल सा । हस्तास्फालन-समये - हस्तेन सेनां व्यूह्य तत इतश् चरित्वा सेनां योधयित्वा, "यूयम् एवम्-प्रकारेण कुरुत, वयम् एवं करवामे"ति हस्तास्फालन-समये ध्वनिः सर्वो ऽपि जातः ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में महाभारत युद्ध के वृत्तान्त का वर्णन किया जा रहा है ।
 
@@ -167,5 +166,137 @@ Gathered in outer space, did with great wonder bubble.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On seeing Lord Kṛṣṇa, the Divine Charioteer, ranged on the side of the Pāṇḍavas, Kings and Warriors of great prowess, arrayed opposite, screamed and trembled. The exalted Celestials came in their strength and watched from above, bubbling with reverent admiration, the wondrous battle down below, whose strategy was directed by the Lord at every turn, culminating in the victory of the Pāṇḍavas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – krishNa who is partial towards his followers  
+kANudai – attractive  
+bhAratham – mahAbhAratha war  
+kai – joining his hands  
+aRai – clapped \[to stimulate the war\]  
+pOzhdhu – at that time  
+Un – muscles which give strength  
+udai – having  
+mallar – great wrestlers
+
+(engaging in wrestling battles)  
+thadharndha – banging at each other and falling  
+oli – sound  
+mannar – kings’  
+AL – brave soldiers  
+udai – having  
+sEnai – armies
+
+(thinking about krishNa, becoming fearful)  
+nadungum – trembling  
+oli – sound  
+viN uL – on the sky  
+EN – their respective positions  
+udai – having  
+dhEvar – prime dhEvathAs
+
+(to see the war)  
+veLippatta – appearing and celebrating  
+oli – sound (occurred)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When krishNa who is partial towards his followers, joined his hands and clapped them to conduct the mahAbhAratha war, the following sounds were heard – a) the great wrestlers who have muscles which give strength, banging each other and falling down, b) the trembling of the kings’ armies which are having great soldiers and c) the appearance and celebration of prime dhEvathAs per their respective positions, on the sky.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *UN udai mallar thadharndha oli* – The banging sound of dhuryOdhana’s prideful soldiers who were specifically paid extra allowances to purchase and consume food to strengthen themselves.  mal – pride. Saying “prideful army”. dhuryOdhana fed them alcohol and meat to give them strength and sent them in to the battle field only to have them killed; knowing that pANdava army soldiers were destroying those evil persons by driving their chariots over them – the sound of that. After hailing their strength, AzhwAr is putting them down by saying “they were broken into pieces”, to highlight that they were destroyed effortlessly like freshly made pots.
+- *mannar …* – The army which is having greatly valorous kings. The fearful sound of those kings who became frightened thinking “we are finished” on hearing “krishNa has taken the position of charioteer \[for arjuna\]”. bhIshma, dhrONa et al are experts in warfare \[and these are the kings who became frightened\].
+- *viN uL EN udaith thEvar veLippatta oli* – The dhEvas who are counted along with sarvESvara and consider themselves to be the lords, having their own abodes. The sound of their visible hailing of emperumAn. Those who are recited together as said in nArAyaNa sUktham “*sabrahmA sa Sivas sEndhra:*” (He is \[the antharyAmi of\] brahmA, he is \[the antharyAmi of\] Siva, he is \[the antharyAmi of\] indhra). Due to his saulabhyam (simplicity), he will let these lowly dhEvathAs \[who are dwellers of sky\] along with him!
+- appan – The benefactor, who eliminated the burden of earth,
+- *kAN udai …* – The purpose of his bestowing us senses such as eyes etc is only to see his such form. The form where he is with the dust of the army, having the stick and rope in his hands \[to conduct the horses of the chariot\] and with the firmly placed divine foot. This is the form indicated by him in SrI bhagavath gIthA 18.66 “*mAm*” (me). The attractive mahAbhAratha war.
+- *kai aRai pOzhdhu* – These sounds were heard when he walked around the army waving and clapping his hands and instructing them “You have to do this! We will do this!” and so on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
+
+*UNudai mallar thadharndha oli mannar *  
+*ANudaich chEnai nadungum oli viNNuL*  
+*ENudaith thEvar veLippatta oli appan*  
+*kANudaip pAratham kaiyaRai pOzhdhE*
+
+When krishNa who is partial towards his followers, joined his hands and clapped them to conduct the mahAbhAratha war, the following sounds were heard – a) the great wrestlers who have muscles which give strength, banging each other and falling down, b) the trembling of the kings’ armies which are having great soldiers and c) the appearance and celebration of prime dhEvathAs per their respective position, on the sky.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎम्बॆरुमाऩ् महाबारद युत्तत्तै नडत्तियदै निऩैत्तुप् पार्क्किऱार्।
+
+*ऊणुडै मल्लर् तदर्न्द ऒलि मऩ्ऩर्*  
+*आणुडैच् चेऩै नडुङ्गुम् ऒलि विण्णुळ्*  
+*एणुडैत् तेवर् वॆळिप्पट्ट ऒलि अप्पऩ्*  
+*काणुडैप् पारदम् कैयऱै पोऴ्दे*
+
+अडियार्गळिडत्तिल् पक्षबादियाऩ कण्णऩ् अऴगिय महाबारद युत्तत्तै कैदट्टि एऱ्पाडु सॆय्द पोदु वलिमै वाय्न्द उडलै उडैय मल्लर्गळ् नॆरिन्दुविऴुगिऱ ओसैयुम्, राजाक्कळुडैय वीर पुरुषर्गळै उडैय सेऩैगळ् नडुङ्गुम् ओसैयुम्, आगासत्तिले तङ्गळुक्कुरिय पॆरुमैगळै उडैय तेवर्गळ् युत्तत्तैप् पार्क्क वन्दु कॊण्डाडुगिऱ ओसैयुम् केट्टदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 5:  
+आळ्वाररु महाभारतद युद्धवन्नु आनंदिसुत्तारॆ. भूमिय हॊरॆयन्नु इळिसलु ई युद्धवु नडॆदिदॆ ऎंदु हेळिद्दारॆ.  
+***ऊणुडै मल्लर् तदैन्द ऒलि, मन्नर्  
+आणुडै च्चेनै नडुङ्गुम् ऒलि, विण्णुळ्  
+एणुडै त्तेवर् वॆळिप्पट्ट ऒलि, अप्पन्  
+काणुडै प्पारदम् कैयऱैपोऴ्‍दे ॥***  
+कृष्णनु तन्न हिंबालकरिगॆ (शरणागतरिगॆ) पक्षपातवन्नु माडि, अवर जॊतॆगॆ कैमिलायिसि, अवरिगॆ तन्न बॆंबलवन्नु कॊट्टु, अवरन्नु महाभारतद युद्ध माडलु हुरिदुंबिसिदनु. आ युद्धदल्लि ई रीतिय शब्दगळु केळि बंदवु . अ) अप्रतिम मल्लयुद्धगारर देहदल्लिरुव शक्तियिंद ऒब्बरन्नॊब्बरु तागि बीळुव शब्द. आ) अनेक शूर सिपायिगळन्नु हॊंदिरुव राजर सेनॆयु माडुव शब्द. इ) आकाशदल्लि मुख्य देवतॆगळॆल्ला अवरवर जागदल्लि निंतु, काणिसिकॊंडु संभ्रमाचरणॆय शब्द.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **भूमि भारान्नि तग्गिंचडानिकि निर्वहिंचबडिन महाभारत युद्धान्नि आळ्वारु आस्वादिस्तुन्नारु.
+
+ऊणुडै मल्लर्‌ तदर् न्द ऒलि मन्नर्‌  
+आणुडै च्चेनै नडुंगुं ऒलि विण्णुळ्  
+एणुडै तेवर् वॆळि प्पट्ट ऒलि अप्पन्‌  
+काणुडै प्पारतं कैयऱै पोळ्दे
+
+पांडव पक्षपाति अयिन कृष्णुडु वारितो चेतुलु कलिपि महाभारत युद्धान्नि जरपडानिकि चेतुलतो चप्पट्लु कॊट्टिनप्पुडु अनेक द्वनुलु विनिपिंचायि. 1. बलमु शक्तिकि निदर्शनमैन कंडलु पॆरिगिन महा मल्लयोधुलु ऒकरिनॊकरु ढीकॊनि किंद पडिनपुडु वच्चिन ध्वनुलु, 2. वीर सैनिक सैन्यमुलु उन्न राजुल भयमु झंकमुतो वच्चिन ध्वनुलु, 3.  आकाशंलो देवतलु वारि वारि स्थानाललो संबरालु चेसुकुंटुन्न ध्वनुलु विनिपिंचायि.
+</details>
 </details>
 </details>

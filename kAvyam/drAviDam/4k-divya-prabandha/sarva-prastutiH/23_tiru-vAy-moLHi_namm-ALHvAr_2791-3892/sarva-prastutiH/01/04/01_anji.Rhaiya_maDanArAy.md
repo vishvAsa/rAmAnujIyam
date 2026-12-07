@@ -1,7 +1,6 @@
 +++
 title = "०१ अञ्जिऱैय मडनाराय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२४ - ०१</summary>
 
 अञ्जिऱैय मडनाराय्। अळियत्ताय्। नीयुम्निऩ्  
@@ -36,7 +35,7 @@ and you could do nothing?”
 सुन्दरवाद रॆक्कॆगळुळ्ळ मुग्ध\(तिळिमनस्सिन\) कॊक्करॆये, \(नन्नन्नु\) कनिकरिसुववळागि, नीनू अन्दवाद रॆक्कॆगळ निन्न गण्डु कॊक्करॆयू कूडि, अय्यो अय्यो ऎन्दु नन्नल्लि करुणिसि, कॆम्पनॆय \(तीक्ष्णवाद\) रॆक्कॆगळ पक्षियन्नु ध्वजवागि उळ्ळवरिगॆ नानु कळुहिसिद दूतळागि होदॆयादरॆ, अवनु \(निम्मन्नु\) कठिणवाद सॆरॆयल्लिरिसुवुदादरॆ, आ सॆरॆमासवन्नु \(नीवु\) अनुभविसुवन्तादरॆ, एनागुवुदो? एनु माडुवुदो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भव्ये ! दिव्यच्-छद-युग-युते ! नारदि ! त्वं कृपालो !
 दीव्यत्-पक्षस् तव च दयितो हेति मे सानुकम्पौ ।
@@ -46,8 +45,10 @@ and you could do nothing?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-प्रथम शतक.  
-नित्यं जोपकृतिप्रसक्त हृदया त्वं हे बलाकाह्वये ! मत्ता नायक सङ्गमाल ! कृपां त्वं हन् ! कृत्वा मयि । दूतीभूय सनाय काशद गरुडारूढं प्रभुं याहि मे, बन्ने तत्र धृतापिसि चेन्न हि भयं ! साह्यं तु मे त्वं कुरु
+नित्यं [[जोपकृतिप्रसक्त|चोपकृति-प्रसक्त-]]हृदया त्वं हे बलाकाह्वये !  
+मत्ता नायक-[[सङ्गमाल !|सङ्गमात् किल]] कृपां त्वं हन्त ! कृत्वा मयि ।  
+दूती-भूय [[सनाय काशद|सनायकाऽद्य]] गरुडारूढं प्रभुं याहि मे  
+[[बन्ने|बन्धे]] तत्र [[धृतापिसि चेन्न हि भयं|धृताऽसि चेन् न हि भयं]] ! साह्यं तु मे त्वं कुरु ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -193,7 +194,7 @@ Ye young, sympathetic Stork, with pretty plumes, taking pity on poor me, go with
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:1. The Parāṅkuśa Nāyakī sends male crane as the messenger to the Lord**
 
@@ -361,10 +362,9 @@ The Commentator, to the utterance, ‘if you reach over and if per chance He put
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ अळियत्ताय्-दयागुणवुळ्ळ, अमय - सुन्दरवाद रॆक्कॆगळुळ्ळ, मडम्-(पुरुषसङ्गमदिन्द तोरुव) मदवुळ्ळ नाराय् -नाराय्-ऎम्ब स्त्रीपक्षिये !, नीयुम् - नीनू, र्नि-निन्न, अम् शिय्-सुन्दरवाद रॆक्कॆगळुळ्ळ, शेवलु आय्-पुरुषपक्षियॊडनॆ कूडि, आवा ऎन्नु-(नन्न विरहसापवन्नु नोडि) अय्यो ! अय्यो ! ऎन्दु, ऎनक्कु अरुळि-नन्न विषयदल्लि कृपॆमाडि, वॆम्-(विरोधि निरसनदल्लि तीव्रवागि भयङ्करवाद रॆक्कॆगळुळ्ळ, पुल्-पक्षियाद गरुड नन्नु, उयाकु ध्वजवागि ऎत्तिकॊण्डिरुव सर्वेश्वरनिगॆ, ऎण्णॆ- नन्नि०द, एडु-बिडल्पट्ट, तूदु आय्-दूतियागि, शॆस्टक्लाल्-होदरॆ, अर्व आसर्वेश्वरनु, र्वशियिल् क्रूरवाद बन्मनदल्लि, वैत्ताल्- (निन्नन्नु इट्टरॆ, वैप्पु उद्घाल् - (नीनु) आ बन्ननक्कॆ ऒळपट्टिद्दरॆ, र्ऎशॆय्युमो ! अदु (निनगॆ एनु कॊरतॆयुण्टुमाडुवुदो ? (आद रिन्द निनगेनु हानियुण्टागुवुदो ? याव हानियू इल्लवॆन्दु भाववु), 
-38
+**प्र॥** अळियत्ताय्-दया-गुणवुळ्ळ, अमय-सुन्दरवाद रॆक्कॆगळुळ्ळ, मडम्-(पुरुष-सङ्गमदिन्द तोरुव) मदवुळ्ळ, नाराय्-नाराय्-ऎम्ब स्त्री-पक्षिये !, नीयुम्-नीनू, र्नि-निन्न, अम् शिय्-सुन्दरवाद रॆक्कॆगळुळ्ळ, शेवलु आय्-पुरुष-पक्षियॊडनॆ कूडि, आवा ऎन्नु-(नन्न [[विरहसापवन्नु|विरह-सन्तापवन्नु]] नोडि) अय्यो ! अय्यो ! ऎन्दु, ऎनक्कु अरुळि-नन्न विषयदल्लि कृपॆमाडि, वॆम्-(विरोधि-निरसनदल्लि) तीव्रवागि भयङ्करवाद रॆक्कॆगळुळ्ळ, पुल्-पक्षियाद गरुडनन्नु, उयाकु-ध्वजवागि ऎत्तिकॊण्डिरुव सर्वेश्वरनिगॆ, ऎण्णॆ-[[नन्नि०द|नन्निन्द]], एडु-बिडल्पट्ट, तूदु आय्-दूतियागि, शॆस्टक्लाल्-होदरॆ, अर्व-आ सर्वेश्वरनु, र्वशियिल्-क्रूरवाद [[बन्मनदल्लि|बन्धनदल्लि]], वैत्ताल्-(निन्नन्नु) इट्टरॆ, वैप्पु उद्घाल्-(नीनु) आ [[बन्ननक्कॆ|बन्धनक्कॆ]] ऒळपट्टिद्दरॆ, र्ऎशॆय्युमो !-अदु निनगॆ एनु कॊरतॆयुण्टुमाडुवुदो ? (आदरिन्द निनगॆ एनु हानियुण्टागुवुदो ? याव हानियू इल्लवॆन्दु भाववु).
 
-ता॥ (भगवन्नन विश्लेषवन्नु सहिसलारदॆ श्रीशठारियु नायिका रूपदिन्द तानु तन्न अवस्थॆयन्नु नायकनाद भगवनिगॆ तिळियपडि सुवुदक्कागि कॆलवु पक्षिगळन्नु दूतकृत्यदल्लि प्रेरिसुव भाववु इल्लि व्यक्त वागिदॆ. नन्नल्लि दयॆयुळ्ळ नाराम् ऎम्ब पक्षिये ! नीनू निन्न काननाद पुरुषपक्षियॊडनॆ कूडि, नन्न विरहसन्तापवन्नु नोडि अय्यो! ऎन्दु कृपॆमाडि, गरुडध्वजनाद सर्वॆश्वरन सन्निधिगॆ नन्न दूतियागिहोदरॆ, अल्लि निनगॆ बनवु उण्टादरॆ, आ बनदिन्द निनगेनु हानियुण्टागुवुदु ? (अदरिन्द याव भयवू इल्ल. अन्नह बन्धनवू कूड सर्वोत्तमवाद सद्धतियादुदरिन्द नीनु ननगॆ ई उपकारवन्नु माडु ऎन्दु तात्पय्य.
+**ता॥** ([[भगवन्नन|भगवन्तन]] विश्लेषवन्नु सहिसलारदॆ श्री-शठारियु नायिका-रूपदिन्द तानु तन्न अवस्थॆयन्नु नायकनाद भगवन्तनिगॆ तिळियपडिसुवुदक्कागि कॆलवु पक्षिगळन्नु दूत-कृत्यदल्लि प्रेरिसुव भाववु इल्लि व्यक्तवागिदॆ.) नन्नल्लि दयॆयुळ्ळ [[नाराम्|नाराय्]] ऎम्ब पक्षिये ! नीनू निन्न [[काननाद|कान्तनाद]] पुरुष-पक्षियॊडनॆ कूडि, नन्न विरह-सन्तापवन्नु नोडि अय्यो ! ऎन्दु कृपॆमाडि, गरुड-ध्वजनाद सर्वेश्वरन सन्निधिगॆ नन्न दूतियागि होदरॆ, अल्लि निनगॆ [[बनवु|बन्धनवु]] उण्टादरॆ, आ [[बनदिन्द|बन्धनदिन्द]] निनगॆ एनु हानियुण्टागुवुदु ? (अदरिन्द याव भयवू इल्ल. अन्तह बन्धनवू कूड सर्वोत्तमवाद [[सद्धतियादुदरिन्द|सद्-गतियादुदरिन्द]] नीनु ननगॆ ई उपकारवन्नु माडु ऎन्दु [[तात्पय्य|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -376,5 +376,103 @@ The Commentator, to the utterance, ‘if you reach over and if per chance He put
 \(ii\) It may be noted that the help of the male stork is solicited through the female, following the imperative need for seeking the Lord through the good offices of the Divine Mother, the grand Intercessor between God and man.
 
 \(iii\) Putting the birds in prison should not be taken literally and, in fact, it is most unlikely that the Lord would ever do so, It would indeed be worse than putting them in the toughest prison if He just remained cold and indifferent and would not even look at them, an experience comparable with that of the Princes not getting fed when hunger pinches them.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अञ्चिऱैय मटनाराय्! अळियत्ताय्! नीयुम् निऩ्  
+अञ्चिऱैय चेवलुमाय् आवा ऎऩ्ऱु ऎऩक्करुळि  
+वॆञ्चिऱैप्पुळ्ळुयर्त्तार्क्कु ऎऩ् विटुतूताय्च् चॆऩ्ऱक्काल्  
+वऩ्चिऱैयिल् अवऩ्वैक्किल् वैप्पुण्टाल् ऎऩ्चॆय्युमो.  
+
+a'nciRaiya maDa nArAi! aLiyattAi! nIyum nin [[P111]] a'nciRaiya SevalumAi AvA enRu enakku aruLi Ve'nciRaip puL uyarttArkku en viDu tUdAi SenRakkAl van SiRaiyil avan vaikkil vaippu uNDAl en SeyyumO.
+
+am SiRaiya maDam nArAi! aLiyattAi! nIyum nin am SiRaiya SevalumAi 'Ah' 'Ah' enRu enakku aruLi, vem SiRai puL uyarttArkku en viDu tUDAi SenRakkAl, avan vaN SiRaiyil vaikkil vaippu uNDAl en Seyyum- "Oh she-crane with beautiful wings and with the modesty to fulfil my request! You with the bent of mind to show mercy! You, together with your male counterpart who has equally beautiful wings, should show pity on me, and go as my messenger to the Lord who has the garuDa in His flag, (and convey my longing from separation from Him); if that results in your being imprisoned by Him, there is nothing wrong in your gladly accepting that also."
+
+svAmi DeSikan identifies the principal guNa of BhagavAn sung in this pASuram through the words 'trANe baddha-dhvajatvAt' - vem SiRaip puL uyarttArkku - BhagavAn has raised His flag declaring that He will protect His devotee at all costs. In His flag, BhagavAn has garuDan who is violently dedicated to eliminating anyone who is opposed to Him, thereby protecting anyone who has sought refuge in Him. The underlying guNa is that BhagavAn will forgive all the sins of a devotee who surrenders to Him unconditionally. "vem SiRai" refers to the powerful wings of garuDan that will destroy anyone opposed to the Lord. ASrita duhkha nirasaneshu krUra paksha-s - those wings that are intensely powerful in destroying the sorrow of those who have sought refuge in Him. The different finer aspects of this pASuram are very beautiful to enjoy, but they are not covered here for the sake of brevity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+This pirAtti (AzhwAr in feminine mood), seeing pairs of cranes having union in the garden, being a girl, approached a female crane and requests it to express her sufferings to emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+parAnkusa nAyaki requests the female crane which is enjoying with the male crane in the pond in the garden to go as a messenger to garudadhvajan (srIman nArAyaNan who has garuda as his flag).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In this first pAsuram, parAnkusa nAyaki tells the female crane which is enjoying with her male crane to inform her state to emperumAn.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. parAnkusa nAyaki looks at a female crane which stays nearby and knowing well “the male crane should be approached through the female crane” \[arumpadham – Just like bhagavan is approached through srI mahAlakshmi who does purushakAram, AchArya too should be approached through other srIvaishNavas – here crane is considered as the AchArya who establishes the link between AzhwAr and bhagavan\]- parAnkusa nAyaki requests the male crane through the female crane to inform her state to emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aLiyaththAy – one who has the characteristics to bless/give me  
+am siRaiya – having beautiful wings/feathers which will help fulfil my desire  
+mada nArAy – tender/shy female crane being lethargic after the union with the male crane  
+nIyum – you who are inseparable from your partner  
+nin am siRaiya sEvalumAy – your beautiful partner whose wings/feathers are shining due to the union with you  
+A A enRu – Feeling for my separation and crying out “alas! alas!”  
+enakku aruLi – blessing me  
+vem siRai – the wings which are dreaded by the enemies  
+puL – periya thiruvadi (garuda)  
+uyarththArkku – one who raised (garuda) as the flag to protect others  
+en vidu thUdhAych chenRakkAl – while going as a messenger sent by me  
+van siRaiyil – in a cruel prison (of ignoring your presence and words)  
+avan vaikkil – if he keeps you  
+vaippuNdAl – if agreed to that  
+en seyyum – what is wrong with that?  
+O – is it even possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh nArAy (female crane) who has beautiful feathers that will help fulfil my desire and who is tender/shy after the union with your partner (male crane)! You and your beautiful partner who has shining wings after your union, feeling for my separation and crying out “alas! alas!”, blessing me, go as a messenger sent by me to emperumAn who has raised garuda flag to protect others. While going there, if he imprisons you and if you agreed to be imprisoned, there is nothing wrong with that (you will be seen as a great person for doing that).
+
+Being imprisoned for others is considered as a noble attribute. “*puL uyarththAr*” is also explained as the one who is carried by garuda. dhUthu – message – the ability of the AchArya (gataka) to express the desire of jIvAthmA to bhagavan. Glorifying the wings/feathers is due to their representing gyAnam (knowledge) and prEmam (devotion). The combination of female and male crane indicates the mutual respect/servitude of gatakas (AchAryas) amongst themselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *am siRaiya* – Just like an infant will focus on the bosom of the mother (which is the source of nutrition), AzhwAr focusses on the wings which are the means to reach emperumAn. The beauty glows due to mutual bliss out of the union of the cranes. Just like sishya will focus on AchArya’s gyAnam and serve him, parAnkusa nAyaki focusses on the wings of the crane.
+- *mada* – humble; being ready to serve; due to the union, feeling lethargic and thus ready to obey the orders; nANam (shyness), madam (humility) and achcham (fear) are considered as very basic characteristics of women. parAnkusa nAyaki calls out for the help of the female crane who will understand what she is going through in separation from emperumAn.
+- *nArAy* – like calling ammA (mother), ammE!, she is calling nArai as nArAy!
+- *aLiyaththAy* – bless me, help me. Your presence is so glorious – just coming here to help me.
+- *nIyum* – As seen in srI rAmAyaNam ayOdhyA kANdam 31.12 “sa brAthus charaNau gAdam  nipIdya raghunandhana: sIthAmuvAcha” (iLaiyaperumAL/lakshmaNa held on tightly the lotus feet of his brother srI rAma, speaking at sIthA pirAtti first) – While srI rAma decided to go to the forest, lakshmaNa prayed to him to go along with him as well – at that time he approached srI rAma through sIthA pirAtt. So, parAnkusa nAyaki too first calls out for the female crane.
+- *nin am siRaiya sEvalumAy* – Like “*sriya:pathi*“, our indulgence towards bhagavan is due to his connection with srI mahAlakshmi. You both are made for each other.
+- *A A enRu* – cranes being together is to remove my suffering
+- *enakku* – Like the rishis complained to srI rAma showing their wounded bodies in srI rAmAyaNam ayOdhyA kANdam 6.16 “*Ehi pasya sarIrANi*” (You come and see our wounded bodies), parAnkusa nAyaki shows her body which is severely affected by the separation from emperumAn.
+- *aruLi* – Instead of helping me just because I asked, you should do this as your goal. In bhagavath vishayam (spiritual matters), AchAryas do not help in expectation of something in return; it is purely out of their compassion; when they help us attain bhagavan who is the owner of both spiritual/material worlds, the sishya has nothing to offer the AchArya in return which will match that. parAnkusa nAyaki glorifies the cranes greatly. Seeing that, the cranes ask “He left you like this. Is he going to listen to us? Also, when we go there (parampadham), everyone will look similar as stated in muNdaka upanishath 3.1.3 “*niranjana: paramam sAmyamupaithi*” (becoming pure, attains same qualities as bhagavan). How to distinguish bhagavan from nithyasUris and mukthas?”.
+- *vem siRaip puL uyarththArkku* – one who has the garuda dhvaja (flag) – this is the distinguishing aspect between bhagavan and others.  Here garuda’s wings are having adjective of “cruel” for two reasons – a) he is capable of eliminating our enemies and help us reach there; b) he is the one who helped emperumAn leave us by carrying him – so he himself is described as cruel – just like AkrUra was accused as cruel by the gOpis due to his taking krishNa away from them.
+- *en vidu thUdhAy* – it is actually his duty to send someone to me to protect me, but now I have to send a messenger to him. You are going on my request – I am not so strong/able like pANdavas who sent krishNa as a messenger.  I am such a helpless girl. Going as a messenger for others’ benefit is a rare opportunity.
+- *senRakkAl* – You are going to see emperumAn before I could see him. Is that not great?
+- *van siRaiyil* – bhagavan will not imprison a messenger from parAnkusa nAyaki. But ignoring the messenger itself is considered as imprisonment. Like princes need to be pampered regularly – if they are not given betel leaves on time, they will become upset.
+- *en vidu thUdhAy senRakkAl van siRaiyil avan vaikkil –* When someone goes as a messenger of emperumAn, he may be imprisoned, tortured (by setting fire on the tail etc) – like hanumAn went through. When you go as my messenger, he will embrace you as explained in srI rAmAyaNam yudhdha kANdam 1.13  “*parishvangO hanUmatha:*” (that hanumAn was embraced by me – on carrying the return message from sIthA pirAtti to srI rAma). You will be embraced by the chest I would like to embrace.
+- *avan vaikkil* – would he imprison you? As explained in srI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu manushyANAm*” (He feels the pain of the suffering of the lowest of humans), he would never trouble you. In fact, he will hold your feet on his head.
+- *vaippuNdAl en seyyumO* – Even if he imprisons you, is it not something noble? Like sIthA pirAtti who herself allowed to be imprisoned by rAvaNa to release the dhEva sthrIs (celestial women) from the prison of rAvaNa – this will be greatly glorified as a noble gesture.
+</details>
 </details>
 </details>

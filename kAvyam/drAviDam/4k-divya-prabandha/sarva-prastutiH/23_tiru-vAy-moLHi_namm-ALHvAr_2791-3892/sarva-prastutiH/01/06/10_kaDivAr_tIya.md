@@ -1,7 +1,6 @@
 +++
 title = "१० कडिवार् तीय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५५ - १०</summary>
 
 कडिवार् तीय विऩैगळ्  
@@ -32,7 +31,7 @@ Our lord the beautiful Madhavan carries high
 his banner of a cruel eagle that destroys his enemies.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निजारि-संसूदन-साक्षि-केतू
 रमा-धवो मङ्गल-विग्रह-श्रीः ।
@@ -42,7 +41,10 @@ his banner of a cruel eagle that destroys his enemies.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीमान् करोति च स एव हरिः परात्मा । नित्यं चकास्ति हि महोज्ज्वलतार्क्ष्यकेतु- इश्रीदिव्यमङ्गलशुभाश्रयदिव्यमूर्तिः ॥
+एवं महा-दुरित-वारिधि-शोषणं [[य|य-]]  
+[[श्रीर्मा|श् श्रीमान्]] करोति च स एव हरिः परात्मा ।  
+नित्यं चकास्ति हि [[महोर्ताकेतु|महोज्ज्वल-तार्क्ष्य-केतु-]]  
+[[दिव्यमङ्गळशुभाश्रयदिव्य मूर्तिः|श्श्री-दिव्य-मङ्गळ-शुभाश्रय-दिव्य-मूर्तिः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -144,7 +146,7 @@ Root out the fell sins (we dread).
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:10. The Lord Śrīman Nārāyaṇa and Śrī Lakṣmī eliminate the obstacles**
 
@@ -227,11 +229,95 @@ If asked, ‘when the Lord Śrīman Nārāyaṇa and Śrī Lakṣmī remove the 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता! ऒन्दु क्षणमात्रदल्लिये घोरवाद महापातकगळन्नॆल्ला ध्वंसमाडुव भगवनु गरुडध्वजनाद दिव्यमूर्तियुळ्ळ श्रीयः पतिये, (ई दिव्य दवतिगळ आश्रितर पापगळन्नॆल्ला क्षणमात्रदल्लिये ध्वंसमाडि अवरन्नु रक्षिसुवरॆन्दु भाववु)
+[[P71]] [[5 ॥|प्र॥]] तीयनैकळ्- [[घोरखापगळन्नु|घोरपापगळन्नु]], नॊडियारुम्-ऒन्दु [[क्षणवु|क्षणवू]] मुगियुव, अळ वैक्यण्-अष्टरल्लिये, कडिवार-छेदिसुववरु, अडु-आश्रितविरोधिगळन्नु नाशपडिसुव, पुट-गरुडनन्नु, कॊडिया- ध्वजवागि, उमर-ऎत्तिकॊण्डिरुव, वडिवु आर्-विलक्षणविग्रहयुक्तराद, माधवनार्-[[श्रीयःपतियादवरे|श्रियःपतियादवरे]].
+
+[[ता!|ता॥]] ऒन्दु क्षणमात्रदल्लिये घोरवाद महापातकगळन्नॆल्ला ध्वंसमाडुव [[भगवनु|भगवन्तनु]] गरुडध्वजनाद दिव्यमूर्तियुळ्ळ [[श्रीयः पतिये|श्रियःपतिये]]. [[(ई दिव्य दवतिगळ|(ई दिव्यदम्पतिगळ]] आश्रितर पापगळन्नॆल्ला क्षणमात्रदल्लिये ध्वंसमाडि अवरन्नु रक्षिसुवरॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 What is emphasised here is the utmost speed with which Mādhava, the Lord, in conjunction with the Divine Mother, roots out all the evils in us. And what more? The Lord extends to the Soul, reclaimed just then, the same affinity as He holds for the pre-eminent Garuḍa, the ‘Ever-free angel—Nitya Sūri’. The reclamation is put through in a trice through the instrumentality of Śrī Mahālakṣmī, who urges: “My Lord, here is the supplicant at your door-step, tossed between birth on one side, and death on the other, and smitten, in between, by maladies, both mental and physical; please bestow your grace and redeem him, turning a blind eye to all his sins; else, you may have to write off the entire ‘*Līlā Vibhūti*’ (Sportive universe)”,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटिवार् तीय विऩैकळ् नॊटियारुम् अळवैक्कण्  
+कॊटिया अटुपुळ् उयर्त्त वटिवार् मातवऩारे.  
+
+kaDivAr tIya vinaigaL noDi Arum aLavaikkaN koDiyA vaDu puL uyartta vaDivAr madhavanArE.
+
+"aDu puL koDiyA uyartta vaDivAr mAdhavanAr, noDi Arum AlavaikkaN tIya vinaigaL kaDivAr – Sriyah pati mAdhavan who has garuDan - the destroyer His devotees' enemies - as His flag, and who has a beautiful tirumEni, will remove all the bad karma-s of His devotees in a fraction of a moment." svAmi DeSikan captures the guNam sung in this pASuram through the words – kshipra kshipta ahitatvAt – He throws away or annihilates the worst karma-s of His devotee before a tiny fraction of one moment expires (kshipra – speedily, fast; kshipta – discarded, thrown away, ahitatva – bad karma-s (tIya [[P185]] vinaigaL) - koDiya tI vinaigaL noDi Arum aLavaikkaN kaDivAr. The fact that BhagavAn will remove the effect of the worst sins of His devotees when they surrender to Him has been mentioned in three different pASuram-s in this tiruvAimozhi: ninRa val vinai mALvittu azhivinRi Akkam tarumE (1.6.8), tiru magaLAr tanik kELvan irumai vinai kaDivArE (1.6.9), and kaDivAr tI vinaigaL noDi Arum aLavaikkaN (1.6.10).
+
+SrI PBA notes that there is no redundancy here – the first one stresses that He removes the negative effects of karma-s when one surrenders to Him; the next one stresses the role of PirATTi in this act; the last one stresses the speed with which this removal of the effects of karma-s takes place. The reference to periya tiruvaDi – garuDAzhvAn – in this pASuram is interpreted in more than one way: BhagavAn bestows the same level of kai'nkaryam to all the devotees who surrender to Him as He has given to garuDAzhvAr; He will raise His devotees to the high level to which He has raised periya tiruvaDi – a presence on His flag, at a higher level than even Himself. Equality with nitya sUri-s, and the speed with which He bestows this blessing on the true devotee who surrenders to Him unconditionally, are both emphasized. The aspect of sukara bhajanatvam is evident in that such a high blessing – the attainment of the utmost goal in life – is available just by the act of unconditional surrender to Him with no other benefit in mind except Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram, AzhwAr says that emperumAn will arrive with periya pirAttiyAr and quickly remove the obstacles mercifully.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says while removing the obstacles, he will do it very quickly.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – When asked “When will emperumAn and thAyAr \[mother – SrI mahAlahmi\] eliminate the obstacles?”, AzhwAr replies that they will do it as soon as one bows at the lotus feet of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIya vinaigaL – cruel karmas  
+nodi Arum – the moment that is filled by a second  
+aLaviakkaN – measurement of  
+kadivAr – one who destroys  
+adu – destroying (enemies of his devotees)  
+puL – garudAzhwAr  
+kodiyA – as flag  
+uyarththa – having  
+vadivAr – one who is with a beautiful form  
+mAdhavanAr – sriya:pathi (husband of srI mahAlakshmi)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who has garudAzhwAr (who destroys the enemies of bhagavAn’s devotees) in his flag, who is with a beautiful form, who is the husband of srI mahAlakhsmi, will destroy the cruel karmas (puNyam/pApam accumulated since time immemorial) within a second.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+periyavAchchAn piLLai says while commenting on “*kodiyA adu puL uyarththa vadivAr*” that the reason AzhwAr quoted garudAzhwAr here is to highlight that emperumAn considers the ones who surrenders now to be the same as nithyasUris.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadivAr thIya vinaigaL* – emperumAn who has the quality of removing the cruel sins which cannot be eliminated by an individual’s self-effort even when tried perpetually.
+
+In 8th pAsuram, AzhwAr says “*vazhininRa valvinai mALviththu*” – once surrendered, emperumAn will remove the sins. In 9th pAsuram, AzhwAr says “*irumai vinai kadivAr*” – since he is with srI mAhAlakshm, he will remove the sins. When asked “How long will it take for him to remove the sins?”, AzhwAr says “in a second”.
+
+- *nodiyArum aLAvaikkan* – the time measurement that lasts a second – indicates “immediately”.
+- *kodiyA adu puL uyarththa vadivAr* – vadivu is explained as svabhAvam (nature/characteristic) and rUpam (form). Evenas one sees the garuda flag from the di’/stance,  one can understand the nature of emperumAn having garudAzhwAr (who destroys the enemies) as/in his flag. *vadivAr* also means “having a beautiful form”.
+- *vadivArmA* – mA indicates srI mahAlakshmi. Here vadivAr is an adjective for thAyAr – the one who has complete form, beautiful form, suitable form.
+- mAdhavanAr – Only if pirAtti is advising him by being nearby, he will remove the sins. pirAtti says “On one side, there is birth and on the other side, there is death. In between there are diseases. How can you see his (the one who surrenders) mistakes? If you have to cite the mistakes and ignore him (to suffer in this samsAram), you have to give up on every one. Forgive him” and emperumAn says “forgiven” to satisfy her.
+</details>
 </details>
 </details>

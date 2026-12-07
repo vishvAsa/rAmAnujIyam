@@ -1,7 +1,6 @@
 +++
 title = "०३ परविवानवरेत्तनिन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०७० - ०३</summary>
 
 परवि वाऩव रेत्त निऩ्ऱ  
@@ -41,7 +40,7 @@ Praise him in your mind night and day without ceasing:
 सुत्तमुत्तलू हरडिकॊण्डु देवतॆगळु स्तुतिसुवन्तॆ सिद्धवागिरुव परमपुरुषनन्नु, परञ्ज्योति स्वरूपियन्नु, रासक्रीडॆयन्नाडिद दिव्यसुन्दरनन्नु, नीलमणिय बण्णदवनन्नु, कॊडद कुणितवाडुववनन्नु, सर्पवन्नेरि अलॆगळिन्द तुम्बिद कडलल्लि अदक्कॆ हॊन्दिकॊण्डिरुवन्तॆ पवडिसुव स्वामियन्नु, हगलू रात्रियू चॆन्नागि बिडदन्तॆ यावागलू स्तुतिसुवुदरल्लि मनस्सन्निडि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* सङ्घी-भूयामरौघैः स्थितम् अपि परमं स्तूयमानं परं तज्
 ज्योती रासाप्त-गोपी-ग्रथित-कर-तया भव्यम् इन्द्राश्म-वर्णम् ।
@@ -228,5 +227,114 @@ Of blue gem, reposing on His serpent-bed, in the surging ocean.
 Tradition has it that Mother Earth bitterly complained to Brahmā about the atrocious burden she had to carry, with demoniac forces like Kaṃsa and Śiśupāla let loose on Earth. Brahmā and other Devas then made a bee-line to the Lord who was reclining on His serpent-bed in the milky ocean and petitioned to Him. Thereupon, the Lord came down as Kṛṣṇa and His task duly done, He went back to the Milky-ocean and rested on Ādiśeṣa, as before.
 
 \(ii\) *The dance with the Gopīs*: It was a classical autumn night in the bright fortnight, the unique night of unparalleled excellence when the marvel of a dance, the immortal ‘Rāsa Krīḍā’, took place. ‘Śrī Kṛṣṇa played’ on His inimitable flute, sending out sweet strains of music in all directions with their irresistible appeal to the young damsels of the pastoral village. They all left their homes, defying obstruction from the elders and converged towaids the magic flautist. And then ensued the marvel of marvels, the wonderful wonder of wonders, the circular dance in which the ubiquitous Kṛṣṇa made Himself so very pliable as to be seen in between one Gopī and another, multiplying Himself in this fashion. Oh, how astounding that the Overlord of the Celestials in heaven should come down to Earth and mingle so freely with the shepherd-folks and be quite at home with them! And to those who missed witnessing this grand spectacle, He would exhibit His physical charm right at the cross-roads as the skilful Pot-dancer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – AzhwAr says “Permanently take shelter of the divine son of SrI nandhagOpa who is easier to approach than the divine son of dhaSaratha”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr meditating upon the simplicity of kshIrArNavaSAyi’s (one who is resting in milk ocean) krishNAvathAram and the activities he carried out for his devotees where his simplicity is more than rAmAvathAram (incarnation as SrI rAma), says “Take shelter of him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. AzhwAr says “Take shelter of krishNAvathAram when compared to which, rAmAvathAram looks like parathvam (bhagavAn’s form in paramapadham) \[i.e., krishNAvathAram is way too easy to approach in comparison with rAmAvathAram”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(to eliminate the burden of earth)  
+paravi – speaking (his collection of qualities) clearly  
+vAnavar – dhEvas (celestial beings)  
+Eththa – to be praised  
+ninRa – stood (in front of them)  
+paramanai – one who is having supremacy  
+param sOdhiyai – (In his incarnations, as said in “*dhEva dhEVESa*“) having unsurpassed radiance
+
+(for those girls who got captivated in his beauty)  
+kuravai kOththa – through the divine rAsa krIdA (romantic sport)  
+kuzhaganai – one who is being subservient to be fully at the disposal \[of the cowherd girls\]  
+maNi – Very simple like a precious gem that can be secured in one’s cloth  
+vaNNanai – having the form
+
+(to be enjoyed by the whole town, not just the girls)  
+kudak kUththanai – being the one who danced with pots
+
+(to perform such actions which are pleasing to his devotees)  
+aravam – on thiruvananthAzhwAn (Adhi SEshan)  
+ERi – climbed  
+alai – (due to his presence, being agitated) and throwing the waves up in the air,  
+kadal – in the ocean  
+amarum – fit in well (thinking about their protection)  
+thuyil – sleep  
+koNda – accepted  
+aNNalai – lord  
+nan – good (due to being used in praising)  
+iravum pagalum – without knowing the difference between day and night  
+vidAdhu – without any break  
+enRum – always  
+Eththudhal – to engage in praising  
+manam – mind  
+vaimmin – keep
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having supremacy and unsurpassed radiance, stood in front of dhEvas to be praised in speaking his glories by them (who are praying to eliminate the burden on earth). He climbed on Adhi SEshan and slept there in a fitting manner thinking about the protection of all, in the milk ocean which is having agitated waves. Such emperumAn  descends as krishNa who remained subservient to the cowherd girls by performing the divine rAsa krIdA with those girls who were captivated by his beauty, He is having a very simple form like a \[priceless\] precious gem which can be easily secured in one’s waist cloth. He also performed the dance with pots to be enjoyed by the whole town, not just the girls. You keep your mind on praising such lord, without break during day and night.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paravi vAnavar Eththa ninRa paramanai* – Being glorified by nithyasUris \[eternally free souls residing in parampadham\] without any specific order, due to which, stood lacking some one equal or greater to him. Alternative explanation – stood in such a manner that his glories cannot be comprehended even if glorified by nithyasUris.
+- *param sOdhiyai* – Shining radiantly due to their glorification; As said in vishNu sUktham “*vipanyavO jAgruvAmsasamindhathE*” (those who are wise and have the nature of praising \[him\] constantly, reach that supreme abode of vishNu), he considers their praising as his benefit and reflects that in his form. chAndhOgya upanishath “*param jyOthir upasampadhya*” (attaining bhagavAn who is known as param jyOthi) – it is the svarUpam (nature) of SEshabhUtha (servitor) to bring glories to SEshi (master).
+- *kuravai kOththa kuzhaganai* – While interacting with the cowherd girls, he would do so without any discrimination/restraint, as he would interact with nithyasUris. kuzhagan – bhavyan – subservient.
+- *maNi vaNNanai* – one who has the tool to attract them (cowherd girls). Having an invigorating blue-gem like form.
+- *kudak kUththanai* – To satisfy those who missed out in the confidential rAsa krIdA, he presented his beauty fully to be enjoyed by everyone in the four-way junction \[like a street-performer performing in a crowded place to attract everyone\].
+- *aravm ERi* – To relax from the performance of hectic dance, he went and lay down in milk ocean.
+- *alai kadal* – They ocean becomes agitated seeing his presence.
+- *amarum thuyil* – \[resting/contemplating deeply that\] even his divine consorts cannot awaken him.
+- *aNNalai* – Having the strong feeling of supremacy due to ananthaSAyithvam (lying down on the serpent bed is a unique identity of the supreme lord).
+- *iravum* … – I am asking you to enjoy bhagavAn in this material realm where time has controlling power, the same experience that is enjoyed in spiritual realm where time has no controlling power. Since it is time for praising emperumAn, AzhwAr is saying “*nal iravum, nal pagal*” (good night and good day).
+- *enRum Eththudhal* – As said in vishNu sUktham “*vipanyava:*” (have the nature of praising him constantly).
+- *manam vaimminO* – All you need to do is to place your mind/heart \[on him\]. You will naturally become immersed in his experience.  All you need to do is to set out to praise him. You would not even need to have some one instructing you on it subsequently \[it will become natural\].
+- *manam vaimminO* – Pull back the mind from worldly pleasures and try to place it on him.
+
+\[nampiLLai summarizes the whole pAsuram beautifully with a series of questions.\]
+
+- \[*vAnavar Eththa ninRa*\] I am asking you to glorify bhagavAn who is glorified by nithyasUris.
+- \[*paramanai*\] I am asking you to glorify the supreme lord who is greater than all.
+- \[*param sOdhi*\] I am asking you to glorify the one who considers your praising as his benefit and reveals the same in his form.
+- \[*kuravai kOththa kuzhaganai*\] I am asking you to glorify the one who descended to mingle with you expecting your non-rejection as the only criterion.
+- \[*maNi vaNNanai*\]* *I am asking you to glorify the one who has such divine beauty which will be pursued by whatever possible ways by everyone.
+- \[*kudak kUththanai*\] I am asking you to glorify the one who is pridefully dancing due to having united with you.
+- \[*aravam ERi alaikadal amarum thuyil aNNal*\] I am asking you to glorify the one who is lying on the serpent bed.
+- \[*aNNal*\] I am asking you to glorify the lord of all.
+- \[*iravum nan pagalum*\] Are you constrained by time limits?
+- \[*manam*\] Are you lacking the tool \[don’t you have your own mind\]?
+</details>
 </details>
 </details>

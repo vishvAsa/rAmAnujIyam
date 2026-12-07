@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎन् मिन्नु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२५ - ०६</summary>
 
 ऎऩ्मिऩ्ऩु नूल्मार्व  
@@ -18,7 +17,7 @@ title = "०६ ऎन् मिन्नु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मदीय-स्फुरत्-सूत्र-वक्षा [[मच्छचामलस्वामी|मच्छ्यामलस्वामी]] मत्-कृष्णः, स्वीय-स्थिर-दीर्घ-चरणयोर् उपरि शीतल-तुलसीम् अस्मात् विना न प्रयच्छेत् । अभ्यस्यतेति युष्मभ्यो मया शिक्षित्वा दत्तम् उत्तरम् उक्त्वा, गच्छत क्रूर-पापया मया [[वधिता|वर्धिताः]] बाल-शारिकाः ॥ ६ ॥
 </details>
@@ -41,7 +40,7 @@ When you see him ask him, ‘Is what you do fair?’”
 महापापियाद नानु बॆळॆसिद मैनाहक्किगळे, परमपुरुषनन्नु समीपिसि, नन्न हॊळॆयुव यज्ञोपवीतवन्नु ऎदॆयल्लि उळ्ळवनु, नन्नकरिय परमपुरुषनु, अत्याकर्षकनु, तन्नन्नु आश्रयिसुव विशालवाद तिरुवडिगळ मेलण तम्पाद तुलसियन्नु नमगल्लदॆ बेरॆयवरिगॆ कॊडनु ऎन्दु नानु कलिसिकॊट्ट मात्रवे हेळि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मद्-भोग्योज्ज्वल-यज्ञ-सूत्र-सद्-उरा मत्-श्याम-लेट् मामकः
 कृष्णस् स्वोच्च-पद-स्थ-शीत-तुलसीं दद्याद् ऋते ऽन्यत्र नः ।
@@ -111,13 +110,13 @@ The hymns I have taught, remembering them quite *in tact*.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 आश्रितैर् ऐकरसत्वाद् अस्मद्-अपेक्षितं कुर्यात् तस्य समीपं गत्वा "अयम् एव किम् दयावतां प्रकारः" इति वदतेति काश्चन शारिकाः प्रत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मदीय-स्फुरत्-सूत्र-वक्षाः इत्यादि - स्वस्य श्री-विग्रहे समर्पण-समये मम मनः-स्थापितम् इव [[स्थपितमिव|स्थापितम् इव]] प्रकाशमानं श्री-यज्ञोपवीतं प्रदर्श्य माम् [[मामनन्याह|अनन्यार्हं]] कृतवान् । मम वस्तु-भूतो दूरे स्थित इत्य् एतावन्-मात्रेण मद्-वस्त्व् अन्येभ्यः प्रयच्छेत् किम् ? । मदीय-स्फुरत्-सूत्र-वक्षाः - श्री-यज्ञोपवीत-सौन्दर्यं मां स्मारयित्वा मन्-मनो ऽन्धकारं छिन्नवान् । स्वस्य श्री-वक्षस्य् [[श्रीवक्षस्यपितं|अर्पितं]] सूत्रं प्रदर्श्य मां सूत्रे[^8_6_1_2] स्थापितवान् । मच्छ्यामलस्वामी - मेघे विद्युत इव तस्य [[श्रीयज्ञों- पवीतस्य|श्री-यज्ञोपवीतस्य]] परभाग-भूतं विग्रहं मह्यं कृतवान् मां दासत्वेन स्वीकृतवान् । [[मस्कृणः|मत्-कृष्णः]] - एवं प्रकारैर् [[प्रकारैम|मां]] मेलयित्वा स्वं मद्-अधीनं कृतवान् । "मत् मत् मदी"ति प्रतिपदम् अभिधानात् - [[अलंङ्कार-|अलङ्कार-]]सौन्दर्ये, [[विग्रहसौन्दर्य|विग्रह-सौन्दर्ये]], [[सौलम्ये|सौलभ्ये]] च प्रत्येकं विद्धा भवति । स्वीय-स्थिर-दीर्घ-चरणयोर् उपरि शीतल-तुलसीम् अस्मान् विना न प्रयच्छेत् - करोतु सर्वम्, तथापि "भक्तानाम्" इति स्थितम् अन्येभ्यो न कुर्यात् । एतद्-दशकस्य निदानम् इयम् गाथा किल; आश्रित-परतन्त्रत्वात्, "आश्रितानां स्वं भवति चेद् अनन्तरं ज्ञापने कृते आगच्छेत्" इति - [[ऐकरस्यमव- लम्ब्ध|ऐकरस्यम् अवलम्ब्य]] दूत-प्रेषणं क्रियते किल । स्वीय-स्थिर-दीर्घ-चरणयोर् उपरि - शीतल-तुलसीम् अस्मान् विना न प्रयच्छेत् — स्थिरेत्य् एतत् तुलसी-विशेषणम् अनुसन्धेयम् । तथा च - अपरिच्छिन्न-भोग्यताकयोः श्री-चरणयोः सुस्थिरां श्रम-हरां श्री-तुलसीं सर्वथा परेभ्यो न कुर्यात् । "मयि जीवितम् आयत्तं राघवस्य महात्मनः" (रा॰सु॰ ३७.२५) स्वं स्वीयं च मह्यं कृतवान् । इदं च स्व-स्वभावम् अवलम्ब्य न वदति, तस्य स्वभावम् अनुसन्धाय वदति। "किं पुनर् मद्-विधो जनः" (रा॰ सु॰ १४०) इत्य् अत्रोक्तैका वार्ता ऽस्ति किल - [[अरुलालप्पेरुमा लेम्बेरुमानार्|अरुलालप्पेरुमाळ् एम्पेरुमानार्]] अन्तिम-दशायाम्, "श्री-मनसि किम् वर्तते" इति पृष्टः, "एकः पक्षी[^8_6_4] स्वामिनो हृदयं सव्रणम् अकरोत्, इदम् किम् [[किमा- वर्यमित्यनुसन्दधानः|आश्चर्यम् इत्य् अनुसन्दधानः]] शये" इत्य् अवोचद् इति । अस्य तात्पर्यतया कलिवैरिदासोक्ता वार्ता - "अस्माभिः कृता शरणागतिः अतः फलेन अव्यभिचारिणी न भवेत् । अथ शरण्य-स्वभावाधिक्येन अस्माकं कापि न्यूनता नास्ती" इत्य् उच्यते इति । अस्मान् विना न प्रयच्छेत् - एकाकी, भोग्यम् आश्रितान् विना न भुञ्जीत । अभ्यस्यतेति युष्मभ्यो मया शिक्षित्वा दत्तम् - मनो-ऽवकाश-समये, [[स्वस्था|स्वस्य]] धारक-भूतं शिक्षयेत् । अस्मत्-प्रधानाः [[एकै|एके]] सन्तानेषु "लघवः, महान्तः" इत्य् अविचार्य यथा द्वयम् अभ्यासयन्ति तथा रक्ष्येभ्यो युष्मभ्यो रक्षको ऽहं शिक्षित्वा दत्तम् उत्तरम् । तच् च - "अस्मात् विना न प्रयच्छेत्" इति सर्वास्व् अवस्थासु युष्माकं मयोक्तं तत्; "अयम् किम् दयावतां प्रकारः इति वदत" इत्य् एतद् वा । उक्त्वा गच्छत - [[मार्गस्थ|मार्ग-स्थं]] पाथेयं तत् । तत्र गताश् चेद् वक्तुं विचारं कुर्वन्तो न तिष्ठथ, प्रवेश-समय एव वदन्तो गच्छत । क्रूर-पापया मया - तत् तिष्ठतु मम पाप-प्रकारं पश्यत, [[विक्रेते- वाभवम्|विक्रेता इव अभवम्]] । तेन मया च सह स्थिताभ्यां युष्माकं प्रशंसा कर्तव्या, तन् न कृतम्, युष्मान् पुरस्कृत्य कार्यस्य साधने निदानं पापम् अकरवम् । उदर-जातान् प्रेर्य अभिमताह्वानस्य सदृशं क्षुद्रं नास्ति ॥ ६ ॥ (बृ॰ ५७)
 
@@ -127,7 +126,7 @@ The hymns I have taught, remembering them quite *in tact*.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, आश्रितों के साथ एक रस होने से भगवान् हमारे मनोरथ को अवश्य पूर्ण करेंगे, उन के समीप जाकर तुम लोग बोलो कि- दयालुओं का, दया प्रदर्शित करने का क्या यही तरीका है ? यह बात, शारिकाओं से कही जा रही है ।
 
@@ -185,5 +184,95 @@ The hymns I have taught, remembering them quite *in tact*.
 
 ता॥ पापिनियाद नानु बॆळॆसिद पूवै पक्षिगळे ! विद्युत्सदृश यज्योपवीतधरनाद, नीलमेघ श्याननाद, नन्न श्रीकृष्णनु तन्न पादगळ मेलिरुव तुळसियन्नु नमगॆ अल्लदॆ इन्नु यारिगू कॊडलारनु. ई मातन्नु निमगॆ नानु हेळि कलिसि इरुत्तेनॆ. नीवु होगि ई मातन्नु अवनिगॆ तिळिसिरि ऎन्दु तात्पय्य 
 अष्टम दशक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says to some mynAs “Since emperumAn is enjoying together with his devotees, he will fulfil our desires; you go to him and inform him if this matches his mercy”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says to some mynAs which she raised “krishNan who is totally obedient will certainly give the thiruththuzhAy (thuLasi) from his lotus feet for us; you go and tell him what I have taught you”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thI – cruel (instead of my serving you, I am making you serve me)  
+vinaiyEn – I (who am having sin)  
+vaLarththa – raised  
+siRu – young  
+pUvaigaLE – Oh mynAs!  
+en minnu nUl mArvan – one who let me enjoy his divine chest which is having the divine yagyOpavIdham which is shining contrarily to his black coloured divine body  
+en karum perumAn – my lord who let me enjoy (not only the part-by-part beauty, but also) his wholly beautiful dark-coloured body and my swAmy (Lord) who made me his servitor  
+en – totally obedient to me  
+kaNNan – krishNa  
+than – his  
+nIL – which stretch up to the location of his devotees  
+kazhal – divine feet  
+mEl – on  
+mannu – fittingly present  
+thaN – invigorating  
+thuzhAy – thiruththuzhAy  
+namakku – to us  
+anRi – but  
+nalgAn – will not give joyfully (to anyone else)  
+kanmingaL – Learn now!  
+enRu – that  
+ummai – you (who are young and prideful)
+
+(forcefully)  
+yAn – I (who am ready to accept your service)  
+kaRpiyA vaiththa – taught (saying “en minnu nUl mArvan … nalgAn”)  
+mARRam – words  
+solli – saying that  
+senmingaL – go!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mynAs raised by cruel (person like) me! I have taught you saying “Learn now! krishNa, who let me enjoy his divine chest which is having the divine yagyOpavIdham which is shining contrarily to his black coloured divine body, who is my lord and made me his servitor, who let me enjoy his wholly beautiful dark-coloured body, who is totally obedient to me , will joyfully give the invigorating thiruththuzhAy which is fittingly present on his divine feet which stretch up to the location of his devotees”; now you go \[to him\] saying the words I taught you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en minnu nUl mArvan* … – One who made me fully exist for him by manifesting the divine yagyOpavIdham (sacred thread) as if it is shining in my heart. Even while my belonging (emperumAn) is separated from me, would he offer my belonging (his thiruththuzhAy) to others?
+- *en minnu nUl mArvan* – One who eradicated the darkness from my heart by manifesting the beauty of his divine yagyOpavIdham. By manifesting the nUl (thread) on his chest, he made me follow in line with the nUl (SAsthram).
+- *en karum perumAn* – He acquired me by manifesting his divine dark form which contrasts with the bright yagyOpavIdham like a lightning in a cloud.
+- *en kaNNan* – Accepting me by manifesting these aspects and then offered himself fully to me. Due to individual attachment towards the beauty of his decoration, divine form and simplicity, AzhwAr is repeatedly saying “en” in every one of these aspects.
+- *than mannu nIL kazhal mEl thaN thuzhAy namakkanRi nalgAn* – Whatever he does, he would not offer that which is said in jithanthE sthOthram “*bhakthAnAm*” (for the devotees), to others. This is the main pAsuram in this decad. Since emperumAn is ASritha parathanthran (submissive towards his devotees), parAnguSa nAyaki is sending a messenger considering his *aikarasyam* (being fully attached to his devotes), thinking “he will come to me if we inform him, after he becomes owned by his devotees).
+- *than – nIL kazhal – mannu – thaN thuzhAy namakkanRi nalgAn* – He will never offer the invigorating thiruththuzhAy which is fittingly placed on his boundlessly relishable divine feet, to others. SrI rAmAyaNam sundhara kANdam 37.57 “*mayi jIvitham Ayaththam rAghavasya mahAthmana:*” (My life is dedicated to SrI rAma, his brothers and the dynasty) – emperumAn made himself and his belongings to exist for me. She is not thinking about self and speaking like this; but she is thinking about emperumAn’s nature and speaking like this; he spoke like this in SrI rAmAyaNam yudhdha kANdam 18.25 “*kim puna: madh vidhOjana:*” (How much more should I do for those who surrender unto me) \[SrI rAma explains to sugrIva and his associates that a female pigeon gave its life to feed a hungry hunter who previously hunted its male companion\]. During the final moments of aruLALap perumAL emperumAnAr, he was asked “what are you thinking about now?”; he replied “I am thinking about how a bird hurt the feelings of perumAL (SrI rAma)”. For this, nampiLLai mercifully explains – Our act of surrender is not going to get us the result; yet, due to the great qualities of emperumAn who accepts our surrender, we have no shortcoming. (Hurting the feelings of perumAL is explained as – when SrI vibhIshaNa surrendered to perumAL, instead of accepting him at once, there was a delay and others wanted him to be killed too – this caused great hurt in emperumAn‘s divine heart where he thought “I could not even do what a pigeon who does (save the surrendered person)”.
+- *namakku anRi nalgAn* – He will not enjoy the sweet thuLasi alone.
+- *kanmingaL enRu ummai yAn kaRpiyA vaiththa* – When the heart is stable, she will teach them what sustains her. Just as our AchAryas would teach dhvayam to their children, grand children et al. I who am the protector, taught you who are the protected.
+- *mARRam* – That is – what I taught you always saying “*namakku anRi nalgAn*“, or what I taught saying that you ask him “*idhuvO thakkavARu*“.
+- *sollich chenmingaL* – This is what you have as company for your journey; don’t become dumbfounded when you reach there. Don’t wait until he starts speaking about it, you inform him as soon as you reach there.
+- *thI vinaiyEn* – forget about you going there, speaking to him, his arrival etc; see my sin – I have become like the one who lost one’s child. Instead of him and I both being together, celebrating you, I am sinful enough to get my desire fulfilled through you. There is nothing inferior to sending one’s own children to bring over the one who is very dear \[Here, the birds are considered as parAnguSa nAyaki‘s children, and emperumAn as her consort\].
+</details>
 </details>
 </details>

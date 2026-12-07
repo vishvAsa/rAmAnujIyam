@@ -1,7 +1,6 @@
 +++
 title = "०७ मडन्दैयै वण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४० - ०७</summary>
 
 मडन्दैयै वण्गम लत्तिरु मादिऩै,  
@@ -14,7 +13,7 @@ title = "०७ मडन्दैयै वण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नित्य-युवतिं सुन्दर-कमलस्थ-श्री-देवीम्, विशाल-मालावद् वक्षसि स्थापितवतश् चरणयोः । ग्रथित-विकसच्-छीतल-सुन्दर-तुलसी-कुसुमार्थम् एव इयम्, व्यामुह्यति हन्तोज्ज्वल-ललाटाः ! मम मुग्ध-लता ॥ ७ ॥
 </details>
@@ -112,13 +111,13 @@ The lady, young and lovely (when He did the ocean chum).
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अमृत-मथन-दशायां श्री-महालक्ष्मीं श्री-वक्षसि धृतवतश् चरणयोर् अर्पितां तुलसीम् इयम् अभिलषति इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[P30]] 
 
@@ -129,7 +128,7 @@ The lady, young and lovely (when He did the ocean chum).
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह मेरी पुत्री, अमृत के लिये समुद्रमथन काल में श्रीमहालक्ष्मी को श्रीवक्ष- स्थल में धारण करने वाले भगवान् के श्रीचरणों में समर्पित तुलसी की अभिलाषा कर रही है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -186,5 +185,84 @@ The lady, young and lovely (when He did the ocean chum).
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī’s mind leaps back to the churning of the Milk-ocean, when Lakṣmī emerged and got herself lodged on the Lord’s chest. Following the usual pattern, the Nāyakī is after the tuḷaci worn by the Lord on His feet at that time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – Mother says “My daughter desires for the thiruththuzhAy (thuLasi) from the divine feet of emperumAn who placed periya pirAtti (Sri mahAlakshmi) on his divine chest during the churning of the ocean to get nectar”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madandhaiyai – one who is having (eternally enjoyable) stage of womanhood \[girl between 14 and 19 years of age\]  
+vaN – attractive  
+kamalam – having the lotus flower as her seat  
+thiru – (as said in “SrIdhEvi”) having the divine name of “thiru”  
+mAdhinai – having saundharyam (beauty) etc as a result of \[perfect\] femininity  
+thadam koL – huge  
+thAr – having garland (which reveals his supremacy)  
+mArbinil – in the divine chest  
+vaiththavar – mercifully keeping it ready (for her to climb and be seated there)  
+thALin mEl – on the divine feet (offered by the dhEvas of that time)  
+vadam – strung  
+koL – having  
+pU – attractive  
+thaN – cool  
+am – fresh  
+thuzhAy malarkku – for the thiruththuzhAy (thuLasi) garland  
+vAL nudhaleer – Oh girls who are having radiant forehead!  
+en – my  
+madam – humble  
+kombu – attractive like a slender twig  
+ivaL – my daughter  
+madangum – withers (being distressed)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having huge garland in his divine chest, keeping it ready for the attractive Sri mahAlakshmi who is having the divine name of “thiru” (SrI), who is having eternally enjoyable stage of womanhood, who is having saundharyam (beauty) etc as a result of \[perfect\] femininity and is having the lotus flower as her seat; Oh girls who are having radiant forehead! my humble daughter who is attractive like a slender twig is desiring for the strung attractive cool fresh thiruththuzhAy (thuLasi) garland which is on the divine feet of such emperumAn and withers (being distressed).
+
+Implies that, mother wants to see her daughter to be radiant like them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *madandhaiyai* – being in the stage of womanhood which is always enjoyable.
+- *vaN kamalath thirumAdhinai* – Sri mahAlakshmi who is having beautiful lotus flower as her residence.
+- *thadam koL* … – emperumAn who placed SrI mahAlakshmi in his chest which is spacious to be the private quarters for her, and is having garland which is indicative of his control/wealth. As said in SrIvishNu purANam 1.9.105 “*paSyathAm sarvadhEvAnAm yayau vakshasthalam harE:*” (Amidst all the dhEvas (celestial beings) who were watching, SrI mahAlakshmi ascended the divine chest of SrI hari), during the churning of ocean to get nectar, that mahAlakshmi desires to climb his divine chest, emperumAn accepts her. My daughter \[says AzhwAr’s mother\] desired for the richly strung attractive cool fresh thuLasi flower from the divine feet of such emperumAn, and due to not getting it, she fell down and remained in a withered posture.
+- *vAL nudhaleer* – Oh girls who have forehead which has radiance! when will I see her in your splendour?
+- *en madak kombE* – Without separating from me, she remains steadfast in her goal and suffering as a result of that.
+</details>
 </details>
 </details>

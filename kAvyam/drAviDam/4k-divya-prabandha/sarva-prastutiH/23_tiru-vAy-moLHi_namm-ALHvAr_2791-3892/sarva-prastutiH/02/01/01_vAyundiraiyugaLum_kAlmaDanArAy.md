@@ -1,7 +1,6 @@
 +++
 title = "०१ वायुन्दिरैयुगळुम् काऩल्मडनाराय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०१ - ०१</summary>
 
 वायुन्दिरैयुगळुम् काऩल्मडनाराय्,  
@@ -37,7 +36,7 @@ Does Thirumāl give this suffering to you as he does to me?”
 ऎडॆबिडदॆ बरुत्तिरुव अलॆगळन्नु हाय्दु दाटुव काडिनयौवनद कॊक्करॆये आगियू सह, आशॆतुम्बिरुव लोकवॆल्लवू निद्रिसिदरू सह नीनु निद्रिसॆयाद्दरिन्द, सङ्कटवन्नू हळदिय \(कृशवाद\) देहवन्नू हॊत्तिरुव नम्म हागॆ नीनू सह लक्ष्मीनाथनिन्द निन्न मनस्सन्नु सूरॆगॊळ्ळल्पट्टिरुवॆया? लोकदल्लि कण्डुबरुव सामान्यविषयवॊन्दन्नु तॆगॆदुकॊण्डु, आळ्वाररु ई पाशुरदल्लि भगवद्विषयक्कॆ सम्बन्धिसिदन्तॆ, स्वारस्यवागि हॊन्दिसि हेळुत्तिद्दारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[वोची|वीची]]-[[प्राप्तावदधि|??]]-निलये ! [[किश्विद्|किञ्चिद्]] उड्डीयमाना
 मात्रा सुप्ते ऽप्य् अहह भवती देव-लोके ऽप्य् अनिद्रा ।
@@ -47,8 +46,10 @@ Does Thirumāl give this suffering to you as he does to me?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्थावरतिर्यगादिभिस्सह प्रलपति |  
-उद्यत्तरङ्गजलधौ बैंक ! सम्प्लवान ! क्लिष्टोऽसि किं ? किंमहहामरनिद्रयाऽपि । निर्निद्र एव हि भवान् ! किमु पीडितोऽसि ? किं पाण्डरोऽस्यहमिवाद्य हरेर्वियोगात् ? ||
+उद्यत्-तरङ्ग-जलधेर् बक! [[तीरवार्सि !|तीर-वासिन् !]]  
+मातुश् च देव-निवहस्य च निद्रयापि ।  
+निर्निद्र एव हि [[भर्वा !|भवान् !]] [[किरु|किमु]] [[पीडितोसि|पीडितो ऽसि]] ?  
+किं [[पाण्डरो७स्यहमिवाद|पाण्डरो ऽस्य् अहम् इवाद्य]] हरेर् वियोगात् ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -229,9 +230,9 @@ Like me, have you unto Tirumāl lost your heart?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति वायुम् - मेलुमेलॆ ऎद्दु बरुत्तिरुव, तिरॆ - अलॆगळु, उकळु-हायुत्तिरुव, कानल् - समुद्रतीरदल्लिरुव तोटगळल्लि मडम्-सुकुमारवाद (ऎळॆ), नाराय् साराय ऎम्ब पक्षिये (बकविशेष), आयुम् - (निन्न) तायियू, अमर् उलकुम-देव लोकवू, तुञ्जिलुम्-निद्रॆ माडिदरू, नी तुञ्जाय् - नीनु निद्रॆ माडुवुदिल्ल; आल् - आदुदरिन्द, नोयुम् - मनोव्याधियू (चिन्नॆयू), वयलैमैयुम्- ( अदरिन्द उण्टाद) देहवैवर्ण्यवू (बॆळ्ळिगॆ रक्त शोषदिन्द निस्सारवागिरोणवू), मादूर-मेलक्कॆ काणु तिरलु(काणुवुदरिन्द), ऎम्मॆपोल्-नम्मन्तॆये, नीयुम्-नीनू, तिरुमलाल्-श्रियःपतियाद भगवन्ननिन्द, नॆञ्जम् कॊळ्ळट्टाये अपहरिसल्पट्ट मनस्सुळ्ळदुदागिद्दीयो ?
+[[प्रति|प्र॥]] वायुम् - मेलुमेलॆ ऎद्दु बरुत्तिरुव, तिरॆ - अलॆगळु, उकळु - हायुत्तिरुव, कानल् - समुद्र-तीरदल्लिरुव तोटगळल्लि, मडम् - सुकुमारवाद (ऎळॆ), नाराय् - [[साराय|नाराय]] ऎम्ब पक्षिये (बक-विशेष), आयुम् - (निन्न) तायियू, अमर् उलकुम - देव-लोकवू, तुञ्जिलुम् - निद्रॆ माडिदरू, नी तुञ्जाय् - नीनु निद्रॆ माडुवुदिल्ल; आल् - आदुदरिन्द, नोयुम् - मनो-व्याधियू ([[चिन्नॆयू|चिन्तॆयू]]), वयलैमैयुम् - (अदरिन्द उण्टाद) देह-वैवर्ण्यवू (बॆळ्ळिगॆ [[रक्त शोषदिन्द|रक्त-शोषदिन्द]] निस्सारवागिरोणवू), मादूर - मेलक्कॆ [[काणु तिरलु|काणुत्तिरलु]] (काणुवुदरिन्द), ऎम्मॆपोल् - नम्मन्तॆये, नीयुम् - नीनू, तिरुमलाल् - श्रियःपतियाद [[भगवन्ननिन्द|भगवन्तनिन्द]], नॆञ्जम् कॊळ्ळट्टाये - अपहरिसल्पट्ट मनस्सुळ्ळदुदागिद्दीयो ?
 
-तागि मेलक्कॆ एळुत्तिरुव तरङ्गगळळ समुद्रदतीरदल्लि तोट दल्लिरुव नाराय् ऎम्ब (ऎइ) पक्षिये ! (नीनु निद्रॆ माडिदरू तानु निद्रॆ माडदॆ इरुव) निन्न तायिदॆ (ऎन्दिगू निद्रॆ माडदॆ इरुव) देवलोकवू निद्रॆ माडिदाग्यू नीनु निद्रॆ माडुवुदिल्ल. आदु दरिन्द निनगू नन्नन्तॆये (निरहदिन्द मनोव्याधियू ई देहद बिळी बण्णवू इरुवहागॆ तोरुत्तदॆ. नीनू नन्नन्तॆये श्रीयः पति याद भगवन्ननिन्द अपहृतचित्तवागिद्दीयो ? ( नानु भगवद्विरह सन्नष्ठॆयागि ई अवस्थॆयन्नु हॊन्दिरुवुदरिन्द नीनू नन्नन्तॆये आगिरुत्तीयो - ऎन्दु भाववु.
+[[तागि|ता॥]] मेलक्कॆ एळुत्तिरुव [[तरङ्गगळळ|तरङ्गगळुळ्ळ]] समुद्रद तीरदल्लि [[तोट दल्लिरुव|तोटदल्लिरुव]] नाराय् ऎम्ब [[(ऎइ)|(ऎळॆ)]] पक्षिये ! (नीनु निद्रॆ माडिदरू तानु निद्रॆ माडदॆ इरुव) निन्न [[तायिदॆ|तायियू]] (ऎन्दिगू निद्रॆ माडदॆ इरुव) देव-लोकवू निद्रॆ माडिदाग्यू नीनु निद्रॆ माडुवुदिल्ल. आदुदरिन्द निनगू नन्नन्तॆये ([[निरहदिन्द|विरहदिन्द]] मनो-व्याधियू ई देहद बिळी बण्णवू इरुवहागॆ तोरुत्तदॆ. नीनू नन्नन्तॆये [[श्रीयः पति याद|श्रियःपतियाद]] [[भगवन्ननिन्द|भगवन्तनिन्द]] अपहृत-चित्तवागिद्दीयो ? (नानु [[भगवद्विरह सन्नष्ठॆयागि|भगवद्-विरह-सन्तप्तॆयागि]] ई अवस्थॆयन्नु हॊन्दिरुवुदरिन्द नीनू नन्नन्तॆये आगिरुत्तीयो - ऎन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -241,5 +242,117 @@ Like me, have you unto Tirumāl lost your heart?
 \(ii\) The Āḻvār thinks that decoloration has set in throughout the body of the stork like the fast-spreading poison, and that is why it is white all over. About the decoloration of the lover due to the gloom of separation, see notes below 1-4-4.
 
 \(iii\) The soul can neither be split nor burnt, neither wetted nor dried up, and yet the Āḻvār has, in several places, referred to his getting split, burnt, wetted and dried up; the inanimate mind is raised by him to the status of an animate being and he extols it and denounces it alternately, recording to its tempo and behaviour; each sense-organ, each faculty, is made to acquire an independent stature of its own, as if it is a separate animate entity by itself and these compete with each other in the matter of God-enjoyment, exceeding and even transcending their functional limitations (3-8); God-love, engendered in the Āḻvār also acquires a similar stature and is said to thaw down like ice. And now, the Āḻvār sees the very elements, water, wind and lire, as comrades-in-distress, and weeps along with them, bespeaking the intensity of his God-thirst, not conforming to the conventional norms of thinking and behaviour, (aphorism 132 of Ācārya Hṛdayam).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वायुन्तिरैयुकळुम् काऩल् मटनाराय्  
+आयुम् अमरुलकुम् तुञ्चिलुम् नी तुञ्चायाल्  
+नोयुम् पयलैमैयुम् मीतूर ऎम्मेपोल्  
+नीयुम् तिरुमालाल् नॆञ्चम्कोट् पट्टाये.  
+
+vAyum tiraiugaLum kAnal maDa nArAi Ayum amar ulagum tu'ncilum nI tu'ncAyAl nOyum payalaimaiyum mIdUra emmE pOl nIyum tiru mAlAl ne'ncam kOT paTTAyE.
+
+vAyum tiraiugaLum kAnal maDa nArAi! Ayum amar ulagum tu'ncilum, nI tu'ncAyAl, nOyum mIdUra, [[P8]] nIyum emmE pOl tirumAlAl ne'ncam kOT paTTAyE – Oh crane standing at the backwaters of the sea where the beautiful waves are washing constantly! Even when your mother and others in this world, and the nitya-sUri-s above who don't know sleep may go to sleep, you are not sleeping because of your separation from emperumAn. I now know that your very pale color is because this great longing of separation from Him is affecting you, just as it is affecting me. The crane is standing still at the backwaters looking for food, and its natural color is white. AzhvAr in his nAyikA bhAvam laments: Oh crane! You are oblivious to the huge waves of the ocean, and you are meditating on Him intensely by standing without moving even when the waves are splashing like this on you! It is like the yogi who will continue on the yoga without being conscious of rain falling on the body while immersed in yoga. svAmi deshikan describes the gist of this pAsuram with the words 'nidrAdric-chedakatvAt' - Because the joy of association with Him is intensely blissful, the separation from Him even for a moment is unbearable, to the point that the devotee won't even be able to sleep - Ayum amar ulagum tu'ncilum nI tu'ncAyAl.
+
+shrI UV suggests an alternate pATham - nidrA vicchedakatvAt - because of interrupted sleep. If one asks how 'inducing the state of sleeplessness' can be considered a bhagavad guNam, this is one aspect of His guNam of being ati-bhogyan - One who delights the devotee by His association to the point that the devotee cannot tolerate even a moment of separation from Him, and ends up not being able to even sleep without interruption. The words 'nIyum tirumAlAl ne'ncam kOT paTTTAyE' convey that Azhvar's ne'ncam is out of control and is unable to involve in acts such as sleep because of separation from Him.
+
+shrI UV refers us to a shlokam in shrImad bhAgavatam that has the same subject as nammAzhvAr's pAsuram:
+
+कुररि विलपसि त्वं वीतनिद्रा न शेषे  
+स्वपिति जगति राÈयामीश्ववरो गुप्तबोधः।  
+वयमिव सखि कच्चिद्गाढनिर्भिन्नचेता  
+नलिननयनहासोदारलीलेक्षितेन॥  
+
+kurari vilapasi tvaM vIta nidrA na sheShe
+
+svapiti jagati rAtRyAm Ishvaro gupta bodhaH ।  
+
+vayamiva sakhi kaccit gADha nirbhinna cetA
+
+nalina nayana hAsodAra lIlekShitena ॥ ---bhAga. 10.90.15  
+[[P9]] Meaning:  
+
+My dear friend kurari (osprey bird), it is now night, and Lord shrI kR^iShNa is sleeping. You yourself are not asleep or resting but are lamenting. Should I presume that you, like us, are affected by the smiling, liberal, playful glances of lotus-eyed kR^iShNa? If so, your heart is deeply pierced. Is that why you are showing these signs of sleepless lamentation?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnkuSa nAyaki (AzhwAr in feminine mood), looking at a crane which is single-mindedly waiting for its prey, thinks that it is in distress like herself and says “Alas! you too are suffering like this”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram,  meditating upon the union of SrI mahAlakshmi with SrIman nArAyaNan which is the cause of increased enjoyableness as highlighted previously in thiruvAimozhi 1.10.10 “*maNiyai vAnavar kaNNanai*” and becoming immersed in that experience, she sees a crane in her garden which is near the seashore and asks it “Did you also lose your heart to emperumAn?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – Since those who are in separation seek out neydhal land (sea and seashore), parAnkusa nAyaki too reaches a garden on the seashore to cheer herself up while in distress of separation from emperumAn. She notices a crane there. On seeing the white/pale complexion of the crane’s body, she thinks that the crane too has become pale due to the love-sickness in separation and tells it “Oh poor thing! You too have been caught in the matter of same emperumAn like I am and lost your heart to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAyum – approaching closely  
+thirai – in the tide  
+ugaLum – carefully walking  
+kAnal – in the seashore  
+madam – majestic  
+nArAy – Oh crane!  
+Ayum – (sleepless) mother  
+amar ulagum – dhEva lOkam – celestial world (where sleep is nonexistent)  
+thunjilum – even if they sleep  
+nI – you  
+thunjAy – are not sleeping  
+Al – thus  
+nOyum – the pain/disease inside  
+payalaimaiyum – (which causes) the pale complexion due to love-sickness  
+mIdhUra – raising  
+emmE pOl – (being caught in dear one) like us  
+nIyum – you too  
+thirumAlAl – by SrIman nArAyaNan who is the consort of SrI mahAlakshmi  
+nenjam – heart  
+kOtpattAyE – have been stolen?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh crane that carefully walks on the closely approaching tides! Even if those sleepless mother, dhEvas in dhEvalOkam (where there sleep is nonexistent) sleep, you are not sleeping. It seems that this is because you are in pain inside (due to separation) as a result of which your body has become pale, due to that love-sickness like us whose hearts have been stolen by SrIman nArAyaNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAyum thirai ugaLum* – Even when great tides go over the head, the crane does not leave the seashore until its prey is caught. This is like those who are fully meditating upon bhagavAn (who do not give up in any circumstance). Just as it is said in periya thirumozhi 11.4.1, one who does not forget “*alaikadalnIr kuzhamba agadAdavOdi agalvAnurinja mudhugil malaigaLai mIdhu koNdu varumInai*” (the fish \[mathsyAvathAram\] which brings great mountains on its back in the ocean with great tides), this crane too is not forgetting the fish it preys for. As explained in srI bhAgavatham 10.20.15 “*girayO varshadhArAbhihanyamAnA na vivyathu: abhibhUyamAnA vyasanairyathAdhOkshajachEthasa:*” – even when great rains fall on a mountain, the mountain stays fixed – this is similar to those who are fixated on “sarvEsvaran is the protector” will stay strong and not become caught in miseries of this world.
+- *kAnal madanArAy* – Oh crane that carefully walks into the tides! Like the village-heads who wear auspicious pavithram (dharba grass), perform yAgam etc., and pretend to be virtuous while harming others, even if some lean fish pass by, you ignore them and wait for the best prey.
+- *Ayum* – my (parAnkusa nAyaki‘s) mother who has not slept since her birth worrying for my  well-being.
+- *amar ulagum thunjilum* – even if the nithyasUris (who never sleep) sleep, you are not sleeping. Why is her mother sleepless? Initially, she was sleepless thinking “we have to get her a fitting husband”; subsequently, on seeing her suffer in separation from emperumAn, she is sleepless. sIthA pirAtti said in srI rAmAyaNam ayOdhyA kANdam 119.36 “*pathisamyOgasulabham vayO dhrushtvA cha mE pithA \| chinthArNavagatha:*” – my father became very worried thinking “Her age is ripe that she should be married to a suitable groom and I am not finding that suitable person”. Similarly, parAnkusa nAyaki‘s parents are having sleepless nights in such worry. nithyasUris do not sleep since their eye-lids never close and are always having the divine vision of emperumAn.
+- *nOyum payalaimaiyum* – the internal suffering and the impact of such internal suffering on her body.
+- *mIdhUra* – Like poison spreading in the body, this paleness has spread all over the body.
+- *emmE pOl* – I thought I was alone in this suffering but you are there too. Like me, you are also tolerating the sorrow, insults etc., still waiting for emperumAn and having pale complexion.
+- *nIyum* – you too who are so tender for not being able to handle the suffering in separation. Are both of us unable to uphold the principle explained in srI rAmAyaNam yudhdha kANdam 9.30 “*thath thasya sadhrusam bhavEth*” (he coming over to lankA and rescuing me (without any of my efforts) is the suitable action for srI rAma’s greatness).
+- *thirumAlAl nenjam kOtpattAyE* – Are you also suffering in your heart and physically, by losing bodily complexion like me? Did you \[also\] desire for “*mainthanai malarAL maNavALanai*” (the eternally youthful husband of SrI mahAlakshmi) \[even after his being with srI mahAlakshmi who helps everyone to unite with him, how can he make us suffer like this?\].
+- *nenjam kOtpattAyE* – You also lost your heart! Not just bodily suffering – you are suffering in your heart too!
+</details>
 </details>
 </details>

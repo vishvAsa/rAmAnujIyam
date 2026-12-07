@@ -1,7 +1,6 @@
 +++
 title = "०८ शाराएदङ्गळ्, नीरार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३४ - ०८</summary>
 
 शाराएदङ्गळ्, नीरार् मुगिल्वण्णन्  
@@ -31,12 +30,18 @@ No troubles will come to them.
 रम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जल-पूर्णाभ्र-वर्णस्य
 ये नामानि पठन्ति ये ।
 ये के ऽपि ते ऽमरा एव
 पापान्य् आयान्ति नान्तिकम् ॥ ८ ॥
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नोपसर्प दुःखानि! नीला मृु दनिभ तत् ।  
+नाम ये कीर्तयते सर्वॆ सुरमरा स्वयम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -132,8 +137,82 @@ And be on a par with the redoubted Celestials.
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति एदळ्- दुःखगळु, शारा - समीपक्कॆ बरलारवु. नीर् आर्-जलभरितवाद, मुकिल्-(नील) मेघदन्तॆ, वर्ण्ण बण्णवुळ्ळवन, पेर्-नामधेयवन्नु, आरार् अनुसन्निसुव शक्तियुळ्ळवरागि, आर्-यारु, ओदुवार्-हेळुवरो, (अवरे) अमररे-नित्यसूरिगळु
+
+ता॥ याव दुःखगळू बरलारवु. नीलमेघवर्णन नामधेयवन्नु अनुसम्मिसुव शक्तियुळ्ळ महात्मरे नित्यसूरिगळु.
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 That there is no restriction whatsoever, conditioning one’s eligibility to chant the Lord’s names, is clearly brought out, in this song. Whosoever chants the holy names of the Lord, of enchanting complexion, shall not only be beyond the reach of evil of any kind but shall also be on a par with the exalted Celestials. The mere sight of the cloud-hued Lord is so exhilarating that it cannot but tempt the beholders to utter His holy names, over and over again. Irrespective of their parentage and occupation, those that recite the Lord’s glorious names acquire a stature equal to that of the Celestials who subsist solely on divine service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the eighth pAsuram, AzhwAr says “There is no qualification required; anyone who always recites the divine name, will be comparable to nithyasUris”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+EdhangaL- sorrows themselves  
+sArA – (on their own) will not come close;
+
+(as enjoyed by everyone due to helping without discriminating between land and water)  
+nIr Ar – filled with water  
+mugil vaNNan – one who is having the complexion of a dark cloud, his  
+pEr – divine name  
+ArAr – without being satiated  
+Ar – anyone (without seeing as per varNAsrama rules, those who are only having the qualification of devotion)  
+OdhuvAr – who recites
+
+(those)  
+amararE – are \[comparable to\] nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Sorrows themselves will not come close; anyone who recites the divine name of the one who is having the complexion of a dark cloud filled with water, without being satiated, is comparable to nithyasUris. ArAr also indicates those who will never get satiated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sArA EdhangaL* – No vices will come close.
+- *nIrAr mugil vaNNan* – One who has the complexion of a cloud which is filled with water.
+- *pEr Ar OdhuvAr* – Those rare few who would recite his divine name always.
+- *ArAr amararE* – Irrespective of their birth or activities, as they are, they will be comparable to nithyasUris. In such birth and state, they will remain comparable to nithyasUris.
+</details>
 </details>
 </details>

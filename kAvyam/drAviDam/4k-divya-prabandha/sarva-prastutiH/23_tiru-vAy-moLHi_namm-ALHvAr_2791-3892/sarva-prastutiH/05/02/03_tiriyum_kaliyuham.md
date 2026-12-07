@@ -1,7 +1,6 @@
 +++
 title = "०३ तिरियुम् कलियुहम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४६ - ०३</summary>
 
 तिरियुम् कलियुगम् नीङ्गित्  
@@ -18,7 +17,7 @@ title = "०३ तिरियुम् कलियुहम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विपरिवर्तयन् कलियुगो निवृत्तो देवाः स्वयम् अपि प्रविष्टाः, महाकृतयुगम् आश्रित्य महानन्दसागरः प्रवहति ।  
 नीलमेघवर्णस्य स्वामिनः समुद्रवर्णस्य भूतानि भूम्याम्, कलकलार्थं प्रविश्य रागं गीत्वा सर्व-स्थलं स्वाधीनं चक्रुः ॥ ३ ॥
@@ -38,7 +37,7 @@ sing and praise him and wander all over the earth:
 मुन्नुग्गि सञ्चरिसुव कलियुगवु \(कलिप्रभाववु\) नीगि, देवतॆगळू \(सात्त्विक स्वभावद जनरू\) भूलोकवन्नु सेरि, महत्ताद कृतयुगवु बन्दु महदानन्दद हळ्ळवु तुम्बि हरियुवन्तॆ, कार्मुगिलबण्णदवनू, कडलवण्णनू आद नम्म स्वामिय भक्तरु भूलोकदल्लि निर्भयवागि बन्दु सेरि, \(भगवद्गुण\) गानमाडि, ऎल्लॆल्लू तुम्बिकॊण्डिद्दारल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नष्टे च प्रचरत्-कलौ भुवि सुरेशेषु [[प्रविटेष्वपि|प्रविष्टेष्व् अपि]]
 प्राप्ते चापि कृते युगे [[ऽव|ऽथ]] सु-महानन्द-प्रवाहाप्तये ।
@@ -118,13 +117,13 @@ The glory of the Lord of oceanic hue, like unto water-laden cloud.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[नित्यसुरीणामपि|नित्यसूरीणाम् अपि]] प्रविश्य विनियोजनस्य योग्यः संसारः सर्वो ऽपि श्रीवैष्णवमय एव जात इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 विपरिवर्तयन् कलियुगो निवृत्तः - "भविष्यत्य्-अधरोत्तरम्" (भार॰ मो॰ ४२) [['मित्युक्तप्रकारेण|इत्य् उक्त-प्रकारेण]] पदार्थ-स्वभाव-वैपरीत्य-निदानं कलिकालो निवृत्तः । गत्वरस्वभावः काल इति वा । देवाः [[स्वमयपि|स्वयम् अपि]] प्रविष्टाः - एतद्-अर्वाचीन-कृत-केन्द्रादि-देव-विलक्षणाः, तद्-गन्धासहिष्णुतया तद्-आघ्राण-मात्रेण वमनं कुर्वन्तो [[नित्यसुरयो|नित्यसूरयो]] ऽपि "अयं प्रदेशः संसारः" इत्य् अनवलोक्य प्रविष्टाः । महाकृतयुगम् आश्रित्य - कलिकालादिभिर् व्यवधान-शून्य-निरन्तर-कृतयुगवन्ति । यद्वा, आप्पान् "आदिसृष्टौ कृतयुगो ऽत्र विवक्षितः" इत्य् अवदद् इति श्रुतम् । महानन्द-सागरः प्रवहति - अन्तशून्य-महानन्द-प्रवाहो ऽत्र जातः -  
 महाकृतयुगम् आश्रित्य महानन्दसागरः प्रवहति - आदिकृतयुगम् आश्रित्य मध्यकालदोषो यथा न ज्ञायेत तथा महानन्दसागरः प्रवहति । "प्रवाहो ऽमुम् आश्रित्य प्रवहती"त्य् उच्यते लोके । आश्रित्य - कलियुगनिवृत्तिम् आश्रित्य । महाकृतयुगप्रवेशम् आश्रित्येति वा । नीलेत्यादि - "मेघश्यामम्" (रा॰ अ॰ ८३.१८) इत्य् उक्तं विग्रहं प्रदर्श्य मां यथा लेखितवांस् तथा लेखन-निदान-श्रम-हर-विग्रह-जिताः श्रीवैष्णवाः । भूम्यां कलकलार्थं प्रविश्य - महता कोलाहलेन संचारो नित्यविभूतौ किल । संसारे कोलाहलेन प्रविश्य । रागं गीत्वा -  
@@ -133,7 +132,7 @@ The glory of the Lord of oceanic hue, like unto water-laden cloud.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नित्यसूरियों के द्वारा भी आकर कैंकर्य करने योग्य यह संसार भी, श्रीवैष्णवमय हो गया; यह बिषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -190,5 +189,91 @@ The glory of the Lord of oceanic hue, like unto water-laden cloud.
 ता॥ चेतनर शीलवन्नॆल्ला व्यत्यासपडिसुव दुष्टवाद कलियुगवु नष्टवागि, दिव्यसूरिगळू कूड ई लोकदल्लि प्रवेशिसि अविच्छिन्नवाद कृतयुगवु बॆळॆयुवन्तॆ माडि, भगवदनुभवदिन्द अपरिच्छिन्नवाद आनन्न समुद्रवु अत्युत्कटवागि प्रवहिसुवन्तॆ-नीलमेघश्यामनाद (सकल कल्याणगुणनिधिताद) नम्म स्वानिय-दासभूतराद भागव तरु ई भूमियमेलॆ अत्यन कोलाहलदिन्द गानमाडुत्त सर्व दिक्कुगळल्लू सञ्चरिसुत्तिदारॆ. आदुदरिन्द नीवॆल्लरू शीघ्रवागि बन्निरि ऎन्दु तात्प 
 512 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “the whole samsAram is filled with vaishNavas so that even *ayaravaRum amarargaL* (nithyasUris who are without any shortcoming), can enter and mingle here”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “bhAgavathas who became immersed in the saundharyam (beauty) etc of sarvESvaran who is having a divine form to satisfy his devotees, became well established in all regions to facilitate the engagement of great personalities of this material realm”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiriyum – which changes the qualities of chEthanas upside down  
+kali yugam – kali yugam  
+nIngi – to pass  
+dhEvargaL – sUris (great personalities who have unfailing knowledge etc)  
+thAmum – themselves  
+pugundhu – enter  
+periya – growing/appearing to be a single yugam (so that the yuga sandhi (break) between different yugams is not observable)  
+kidha yugam – krutha yugam  
+paRRi – arrive  
+pErinba veLLam – unlimited ocean of joy which is caused by experiencing bhagavAn  
+peruga – to increase more and more  
+kariya – blackish  
+mugil – enjoyable like a cloud  
+vaNNan – having a form  
+emmAn – being my lord  
+kadal vaNNan – in the ocean of infinite qualities of sarvEsvaran’s  
+bUdhangaL – bhAgavathas who are immersed in qualities of such bhagavAn  
+maN mEl – in this earth  
+iriya – to initiate the joyful celebrations  
+pugundhu – enter
+
+(due to such joy)  
+isai – songs  
+pAdi – singing  
+engum – all regions  
+idam koNdana – took over as their residences.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kali yugam, which changes the qualities of chEthanas upside down, passed and krutha yugam arrived without even the yuga sandhi, appearing to be a single yugam, when sUris \[dwellers of SrIvaikuNtam\] themselves enter; in such times, to increase more and more the unlimited ocean of joy which is caused by experiencing bhagavAn, bhAgavathas who are immersed in  the qualities of sarvESvaran who is having an enjoyable cloud-like blackish form, who is my lord and who is an ocean of infinite qualities, entered in this earth to initiate the joyful celebrations, singing songs and took over all regions as their residences.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiriyum kali yugam nIngi* – As said in mahAbhAratham mOksha dharmam “*na SruNvanthi pithu: puthrA na snushA na sahOdharA: na bruthyA na kaLathrANi bhavishyathi adharOththaram*” (In kali yugam, son will not obey father’s words, daughter-in-law will not obey mother-in-law’s words, younger brothers will not obey elder brother’s words, servants will not obey the master’s words), kali yugam, where the characteristics of the entities will turn around, ended. Alternative explanation – kali yugam where everything just goes and comes, ended.
+- *dhEvargaL thAmum pugundhu* – indhra et al who are the dhEvathAs of this realm; alternative explanation – nithyasUris who cannot tolerate the odour of even such dhEvas \[like indhra et al\] and would vomit \[on seeing them\]. All such sUris would enter this realm without thinking that “this is samsAram \[material realm\]”.
+- *periya kidha yugam paRRi* – As if there is one long krutha yugam only, without the impact of other yugams such as kali yugam \[In this case, dhEvas are in focus. That is, the dhEvas who are attached to this long kruth yugam\]. Alternative explanation – AppAn explains “This is talking about the krutha yugam at the beginning of \[brahmA’s\] creation \[where sUris can enter\]”.
+- *pErinba veLLam peruga* – To have the flood of joy, which is explained in thiruvAimozhi 10.9.11 “*andhamil pERinba*” (endless great joy), right here.
+- *periya kidha yugam paRRip pErinba veLLam peruga* – The flood of great joy increased starting with the first krutha yugam concealing the defects of the periods \[other yugams\] in between.
+- *paRRi* – \[The period\] arrived to end kali yugam. Or, to say that, \[the period\] arrived to start krutha yugam. \[Overall, paRRi is explained in three ways – “those who hold on to”, “starting” and “arriving”\]
+- *kariya* … – Like emperumAn captivated me with his form which is explained in SrI rAmAyaNam ayOdhyA kANdam 83.8 “*mEgaSyAmam*” (blackish cloud), those SrIvaishNavas who are captivated by his invigorating form.
+- *maN mEl iriyap pugundhu* – In nithya vibhUthi (paramapadham – spiritual realm), they \[nithyasUris\] roam around with great celebrations. \[Similarly\] entered in this samsAram with great celebrations.
+- *isai pAdi* – Singing due to the joy which came about after enjoying bhagavAn.
+- *engum idam koNdanavE* – Had all regions as their abodes. The disciples and subsequent disciples \[of such bhAgavathas\] pervaded everywhere so that there is no space for bAhyas (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas). As said in SrI rAmAyaNam yudhdha kANdam 41.97 “*prakAram vAnarIkrutham*” (The rAkshasas saw the fort which was surrendered by monkeys, to be made of monkeys).
+</details>
 </details>
 </details>

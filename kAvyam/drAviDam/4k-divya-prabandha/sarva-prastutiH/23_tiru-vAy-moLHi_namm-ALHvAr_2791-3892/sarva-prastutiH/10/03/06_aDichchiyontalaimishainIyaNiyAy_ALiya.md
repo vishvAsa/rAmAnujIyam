@@ -1,7 +1,6 @@
 +++
 title = "०६ अडिच्चियोन्तलैमिशैनीयणियाय् आळियङ्कण्णा\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१० - ०६</summary>
 
 अडिच्चियोन्तलैमिशैनीयणियाय् आळियङ्कण्णा\! उन्कोलप्पादम्  
@@ -37,7 +36,7 @@ and my life melts like wax in fire.”
 समुद्रदन्तॆ गम्भीरवाद सुन्दर कण्णुगळुळ्ळवने\! निन्न दासराद नम्म तलॆगळ मेलॆ तावरॆयन्था निन्नकैगळन्नु इट्टु अमगळन्नु अलङ्करिसु. निन्न सुन्दरवाद कण्णुगळिन्द नम्मन्नु ऒम्मॆनोडि अनुग्रहिसु. ऎन्द पराङ्कुशनायकि मत्तॆहेळुत्ताळॆ, कृष्णा नीनु हसुगळन्नु मेयिस लु काडिगॆ होगुमदु ऒन्दुनॆपवष्टे. अल्लि निन्न दिव्यपादगळन्नु ऎदुरु नोडुत्तिरुव अनेक स्त्री यरु इरुवरष्टे, अवरॊडनॆ सेरुमदक्कॆ अल्लवो नीनु काडिगॆ होगुमदु. अय्यो \! ननगॆ नन्न स्त्रीत्ववे सहिसदागिदॆ. हॆण्णागिरुमदरिन्द अल्लवे निन्न ईअगलिकॆ ननगॆ अष्टु दुःख तरुत्तिदॆ. नोडु तीक्ष्णवाद नन्नऎरडु कण्णुगळिन्दलू नीरुनिल्लदॆ हरियुत्तले इदॆ. नन्न मनस्सु ऒन्दु कडॆ निल्लदॆ चञ्चलवागिदॆ. एने आदरू नीनु हसुगळन्नु मेयिसलु काडिगॆ होगुमदु नमगॆ इष्टवागद विषय. अदरिन्द नम्म आत्मगळु बॆङ्कियल्लि हाकिद मेणदन्तॆ करगि होगुत्तिवॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासीनां शिरसि निधेहि नो ऽब्धि-रम्य-
 श्री-दृष्टे ! तव शुभ-पाद-पद्म-भाजस्
@@ -178,5 +177,124 @@ Our spirits thaw down like unto wax on fire set.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Gopīs insist that Kṛṣṇa shall not go after the cattle but stay behind, seeing that they just can’t subsist without Him. While their spirits will get burnt out like wax, set on fire, their strength of mind is next to nothing and cannot, therefore, avert the catastrophe. Whereas there may be many a girl of comely shape to attend on Him when He is away from them, He is unto the Gopīs, their sole Sustainer and without Him they cannot subsist.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says “You have many girls who are dear to you; you have no shortcoming; we cannot sustain in your separation; your leaving is undesirable for us”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – like an ocean (having the quality of immeasurability)  
+am – attractive  
+kaNNA – oh krishNa!  
+un – your  
+kOlap pAdham – well decorated divine feet  
+adichchiyOm thalaimisai –  on the head of ours, who fully exist for you  
+nI aNiyAy – you should mercifully place;
+
+(you cannot say “If I come, I will do”)  
+naduvu – in between (your going for the task)
+
+(as a hurdle)  
+adhu pidiththu – holding your divine feet  
+arivaiyarum – those (girls) who think about themselves highly  
+unakku – for you
+
+(since all the five lakh families are your subordinates)  
+palar – there are many;
+
+(are we trying to limit your greatness?)  
+adhu niRka – that aside;  
+em peNmai – our femininity  
+ARROm – unable to control by pacifying it;
+
+(Unlike you who are strong, we who are weak, due to our sorrow)  
+vadi – beautiful like a split in a baby-mango  
+thada – vast  
+kaNNiNai – in the pair of eyes (which you praise)  
+nIrum nillA – tears are not stopping;  
+manamum – heart  
+nillA – is not steady;  
+adhu thannAlE – hence
+
+(for us)  
+nin – your  
+pasu nirai mEykkap pOkku – going to tend the cows  
+vedippu – leading to destruction;  
+emadhu uyir – our AthmA  
+azhal – in fire  
+mezhugil – like wax  
+ukku – melting  
+vEm – and burning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa, you who are like an attractive ocean! You should place your well decorated divine feet on the head of ours, who fully exist for you; in between, there are many of those (girls) who think about themselves highly, remain for you, holding your divine feet; that aside, we are unable to control our femininity by pacifying it; tears are not stopping in the pair of eyes which are vast and beautiful like a split in a baby-mango; our heart is not steady; hence, your going to tend the cows, is leading to our destruction; our AthmA is melting like wax in fire and burning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adichchiyOm thalai misai nI aNiyAy Azhi am kaNNA* – Should the winner not be caring towards the loser?
+- *Azhi am kaNNA* – Attractive eyes which are like ocean which rejuvenates. Since “*nI aNiyAy*” is followed by “*Azhi am kaNNA*” – it implies he is saying – Am I not saying “You should mercifully glance at me with your divine eyes, you should touch me with your hand”? Do I have any other go? Even if I go, will I think of anything other than you? She says – Yes! Let that be! \[But we want you to glance us with your merciful eyes\]
+- *un kOlam …* – There are many who hold on to your divine feet; don’t you have great festival wherever you go?
+- *naduvu* – In between your tasks which you are going to attend.
+- *arivaiyar* – Those who can engage you with their youth.
+- *palar* – Are they just one or two? SrIvishNu purANam 5.13.18 “*shOdaSa sthrI saharsrANi*” (sixteen thousand wives), periyAzhwAr thirumozhi 4.9.4 “*padhinARAmAyiravar dhEvimAr*” (sixteen thousand wives).
+- *adhu niRka* – That aside. Are we going to stop a herd of elephants marching on us? \[We cannot stop your engagement with the girls\]
+- *em peNmai ARROm* – We are unable to suppress our sorrow with our femininity. We cannot survive if you leave.
+
+When asked “If femininity is your nature, should you not sustain yourself till I come?” she says,
+
+- *vadith thadam kaNNiNai nIrum nillA* – Can you not see us? Do we have any sign of an alive person in us? Sharp, vast eyes are not stopping to shed tears. What a sharpness where the glance clearly shoots the targeted person! See the torment faced by the eyes which you praised “The enjoyability is beyond the capability of the enjoyers!”
+- *nIrum nillA* – Even if you stop \[leaving\], the tears are not stopping. Even if I can stop you, I cannot stop the tears.
+
+When asked “Why are you not stopping it forcefully?” she says “I have to stop at the source to stop the flow of the tears”. He asks “But, why can’t you force your heart?” she says,
+
+- *manamum nillA* – Can you not see how we are suffering due to losing our courage?
+
+When asked “you should try hard to control your heart and sustain” she says,
+
+- *namakku* – You can do it; to separate and to sustain during separation, one has to be you as said in “*yAmudai Ayan than manam kal*” (the cowherd, krishNa’s heart has become very hard).
+- *adhu thannAlE* – Due this heart-broken situation.
+- *vedippu nin pasu nirai mEykkap pOkku* – Your going to tend the cows is destruction for us.
+
+When asked “Why is it destruction?” she says,
+
+- *vEm …* – Our prANa (life) is melting like wax in close proximity of fire. Hence, your going to tend the cows is destruction for us.
+</details>
 </details>
 </details>

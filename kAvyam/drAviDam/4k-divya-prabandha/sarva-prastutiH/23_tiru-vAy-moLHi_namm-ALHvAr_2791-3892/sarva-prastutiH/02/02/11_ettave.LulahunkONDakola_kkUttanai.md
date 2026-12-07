@@ -1,7 +1,6 @@
 +++
 title = "११ एत्तवेऴुलहुङ्कॊण्डकोल क्कूत्तनै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२२ - ११</summary>
 
 एत्तवेऴुलगुङ् गॊण्डगोलक्  
@@ -33,7 +32,7 @@ they will have no trouble in their life:
 स्तुतिसलु, एळु लोकगळन्नू अळॆदुकॊण्ड \(उद्धरिसिद\) सुन्दरवाद नाट्यनिपुणनन्नु कुरितु तिरुक्कूरुहूरिन शठगोपन मातुगळाद सुप्रसिद्धवाद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळिन्द स्तुतिसतक्कवरिगॆ यावॊन्दु कॊरतॆयू \(न्यूनतॆयू\) इरुवुदिल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्तुतं सप्त-लोकीं समाक्रान्तवन्तम्
 महा-चित्र-नृत्तं समुद्दिश्य क्लृप्ताम् ।
@@ -43,9 +42,10 @@ they will have no trouble in their life:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-व्यं समस्त जगतामपि मानवलं रम्याकृतिं शतरिपुः कुरुकापुरीशः ।  
-खं सहस्रमनदद्दशकं च दिव्यं  
-तदनत्र पठतां न हि दोषगः ॥
+[[व्यं|स्तुत्यं]] समस्त-जगताम् अपि मान-[[वलं|मूलं]]  
+रम्याकृतिं [[शतरिपुः|शठ-रिपुः]] कुरुका-पुरीशः ।  
+[[खं|स्तोतुं]] सहस्रम् [[अनदद्दशकं|अवदद् दशकं]] च दिव्यं  
+[[तदनत्र|तत्रेदम् अत्र]] पठतां न हि दोष-[[गः|गन्धः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -256,18 +256,11 @@ With ease, the worlds seven, drawbacks there will be none.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! एत्त- लौकिकरु, स्तोत्रमाडलु, कुम् – समस्यॆ लोकगळन्नू, कॊण्ड-अळॆदुकॊ०ड, कोलक्कू - सौक्षरवन्नू आनन्नलीलॆयन्नू उळ्ळ, सर्वॆश्वरनन्नु, कुरुकूर् कडकॊ र्प- कुरु कापुरिय श्रीशतारिमुनियु, कूल्-स्तुतिसिद वाक्ष - श्चात्यतवु वाद, आरतु-सहस्रपद्यगळॊळु, इवैपत्तु- ई वशकवन्नु, उर्ड- अर्थसहितवागि, एत्तवल्लवर्‌ु - स्तुतिरूपवागि पतनमाडबल्लवरिगॆ, ओक् ऊनव - ऒ०दु न्यूनतॆयू (यावदोष), इच्छॆये - इल्लवॆ इल्ल.
+[[P137]]
 
-ता॥ सर्वलोकगळि०दलू स्तोत्रमाडल्पडुवन्तॆ, सकल लोक गळन्नू अळॆदुकॊण्ड दिव्यसौन्दय्य लादि विशिष्टनाद भगवनन्नु स्तोत्र माडलु श्री शतारिमुनिविरचितवाद सहस्रपद्यगळॊळु अवन सर्वॆश्वर प्रतिपादकवाद ई दशकवन्नु अर्थदॊडनॆ अनुसान माडुववरिगॆ (देवतार भजनादि दोषगवू उण्टागुवुदे 
-इल्ल. 
-( 25-10-2011) 
-संस्कृष्ट दुःखशमनन्नुतः प्रसङ्ग-- तन्मूलमब्बनयनस्य महेश्वरत्वम् । आहास्वियादितरतो७सि मनुष्यभावे पौराणिकक्तनयतरजिद्वितीये ॥ 
-138 
-द्वितीय शतक. 
-( द्र- उ- ता-र ॥ ) 
-पूर्कैश्वय्यावतारं भवदुरितहरं वामन महां नाभीपद्रोत्मविश्वं तदनुगुणदृशं कल्प तकृताब्बिम्। सुप्तं गॊधपत्र जगदवनधियं रक्षणायावतीर्ण रुद्रादिस्तुत्यलीलं व्यवृणुत ललितोत्तुङ्ग भावेन नाथम् ॥ 
-(ई द्वितीयदशकद सारांश) 
-ई २नॆय दशकदल्लि श्री शतारिमुनिवररु पुण्डरीकाक्षनाद (श्रीम स्नारायणने) 'श्रीकृष्ण रूपियाद भगवने ब्रह्मरुद्रादि देवतॆ गळिगॆल्ला आश्रयनागियू स्तव्यनागियू रक्षकनागियू सकल लोक सृष्टि स्थिति लयकर्तनागियू इरुवुदरिन्द इवने सर्वॆश्वरनॆन्दु इवन परत्ववन्नु स्थापिसिरुत्तारॆ.
+[[प्र!|प्र॥]] एत्त - लौकिकरु स्तोत्रमाडलु, कुम् – [[समस्यॆ|समस्त]] लोकगळन्नू, कॊण्ड - अळॆदुकॊण्ड, कोलक्कू – [[सौक्षरवन्नू|सौन्दर्यवन्नू]] [[आनन्नलीलॆयन्नू|आनन्द-लीलॆयन्नू]] उळ्ळ सर्वेश्वरनन्नु, कुरुकूर् [[कडकॊ र्प|शडकोर्प]] - कुरुकापुरिय [[श्रीशतारिमुनियु|श्री-शठारि-मुनियु]], कूल् - स्तुतिसिद, [[वाक्ष - श्चात्यतवु वाद|??]], आरतु - सहस्र-पद्यगळॊळु, इवैपत्तु - ई [[वशकवन्नु|दशकवन्नु]], उर्ड - अर्थ-सहितवागि, एत्तवल्लवर्‌ु - स्तोत्र-रूपवागि [[पतनमाडबल्लवरिगॆ|पठनमाडबल्लवरिगॆ]], ओक् ऊनव - ऒन्दु न्यूनतॆयू (याव दोष), इच्छॆये - इल्लवे इल्ल.
+
+ता॥ सर्व-लोकगळिन्दलू स्तोत्रमाडल्पडुवन्तॆ, सकल-लोकगळन्नू अळॆदुकॊण्ड दिव्य-[[सौन्दय्य लादि|सौन्दर्यादि]]-विशिष्टनाद [[भगवनन्नु|भगवन्तन्नु]] स्तोत्रमाडलु [[श्री शतारिमुनिविरचितवाद|श्री-शठारि-मुनि-विरचितवाद]] सहस्र-पद्यगळॊळु अवन सर्वेश्वर-प्रतिपादकवाद ई दशकवन्नु अर्थदॊडनॆ [[अनुसान|अनुसन्धान]] माडुववरिगॆ ([[देवतार भजनादि दोषगवू|देवतान्तर-भजनादि दोष-गन्धवू]] उण्टागुवुदे इल्ल.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -275,5 +268,90 @@ With ease, the worlds seven, drawbacks there will be none.
 \(i\) Those, who learn these ten songs and enter into their spirit will be firm in their conviction that Mahā Viṣṇu is the Supreme Lord; they will thus be free from the drawbacks of (i) not looking upon Mahā Viṣṇu as the Supreme Lord and (ii) looking upon Deities other than Mahā Viṣṇu, as Supreme, For the matter of that, the solitary episode of Trivikrama, of charming beauty, measuring effortlessly all the worlds in just three strides, is enough to assert Mahā Viṣṇu’s Supremacy.
 
 \(ii\) The Lord’s Supremacy has been set out, in this decad, under various counts, namely, destruction of the sins of devotees and ridding them of distress, being lotuseyed, friend-in-need, achieving the impossible and blending the incompatibles, laudation by the exalted celestials, Rudra, Brahmā and others, control of all the three functions of creation, sustentation and dissolution and so on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says that those who learn this pAsuram with meanings clearly, will not have the misunderstandings such as “emperumAn is not supreme”, “other dhEvathAs are supreme” etc.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains elimination of all doubts as the result of (learning) this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwArsays that for those who know/recite this decad, they do not have the defect of considering other dhEvathAs as supreme.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Eththa – having the glorification by the residents of the world as water that helps him grow  
+Ezhulagum – all worlds  
+koNda – measured and accepted  
+kOlam – bodily beauty  
+kUththanai – measuring as a talented dancer will dance effortlessly  
+kurukUrch chatakOpan – nammAzhwAr  
+sol – mercifully spoken  
+vAyththa – rare/unexpected gain (for the universe)  
+ivai paththu – these 10 pAsurams  
+udan – accepting (the meanings)  
+Eththa – speaking in the form of praise  
+vallavarkku – those who are capable  
+Or Unam – defects (considering other dhEvathAs as great, considering them as equal to emperumAn or considering emperumAn to be lower than they)  
+illai – not present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+These 10 pAsurams are mercifully blessed by AzhwAr as most rare/unexpected gain (for the universe) in glorification of the most beautiful emperumAn who measured all worlds effortlessly like a talented dancer dances. For those who are well versed in this decad (accepting the principles) there is no defect of considering other dhEvathAs as great, considering them as equal to emperumAn or considering emperumAn to be lower than they.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Eththa Ezhulagum koNda* – Glorified as in vishNu dharmam “*sangaissurANAm …*” (groups of dhEvas from the heavenly planets, groups of humans from earth, dwellers from celstial vehicles in the sky glorified thrivikrama. Let such thrivikrama who measured the world be there for my auspiciousness), bhagavAn placed all the worlds under his feet out of happiness of being glorified like that.
+- *kOlak kUththanai* – When he measured the world, it looked so gracious like a well-talented dancer’s dance. AzhwAr does not desire for getting his kingdom back like indhra – instead, he is simply enjoying the beauty of emperumAn.
+- *kurukUrch chatakOpan sol* – for trustworthiness, it is said “spoken by so and so”.
+- *satakOpan* – In comparison to vEdhAntham (which is apaurushEyam – not created by anyone), the greatness of thiruvAimozhi in coming out of AzhwAr‘s mouth.
+- *vAyththa Ayiram* – Just like the greatness of emperumAn, this prabandham is also great; also explained as, thiruvAimozhi is greater than emperumAn. That is, this thiruvAimozhi explains emperumAn as he is – hence the greatness.
+- *ivai paththudan Eththa vallavarkku* – For those who can sing this decad, accepting its meanings fully.
+- *illai Or UnamE* – Defect for the AthmA is considering other dhEvathAs as supreme and not considering the supreme lord to be supreme. Such defects are not present for those who learn this decad.
+
+nampiLLai, gives a brief summary of the whole decad at the end.
+
+In the first pAsuram, the principle explained in this decad is briefly highlighted. From the second pAsuram, emperumAn‘s many qualities such as he being the remover of sorrows, being the one with auspicious qualities, being most tender, being lotus eyed, being the helper in danger, having great abilities to accomplish the unimaginable tasks, being the creator and sustainer, being the annihilator, being the object of praising of those who consider themselves to be supreme – thus establishing his supremacy through various examples and finally declares the result of those who learn this decad and completes the decad.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

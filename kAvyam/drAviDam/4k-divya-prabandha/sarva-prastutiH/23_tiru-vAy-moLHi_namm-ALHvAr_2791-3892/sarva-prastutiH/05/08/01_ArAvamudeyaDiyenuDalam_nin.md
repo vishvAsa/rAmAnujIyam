@@ -1,7 +1,6 @@
 +++
 title = "०१ आरावमुदेयडियेनुडलम् निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१० - ०१</summary>
 
 आरा अमुदे। अडियेऩ् उडलम् निऩ्पाल् अऩ्पाये,  
@@ -14,7 +13,7 @@ title = "०१ आरावमुदेयडियेनुडलम् नि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अतृप्तामृत ! दासस्य मम शरीरं त्वयि प्रेमरूपम्, जलं [[सच्च- ञ्चलं|सच्चञ्चलं]] द्रवीभूतं द्रावयसि दीर्घ-व्यामोहशालिन् ।  
 [[श्रीसमग्रैनवारश्चामर-|श्रीसमग्रैर् नीवारैश् चामर-]] वीज्यमाने परिपूर्ण-जले तिरुक्कुडन्दै-स्थले, सौन्दर्य-पूर्णेष्व् अलङ्कारेषु [[भास- मानेषु|भासमानेषु]] शयितवानस्य् अपश्यं स्वामिन् ॥ १ ॥
@@ -36,7 +35,7 @@ O my father, I saw you there:
 ऎन्दॆन्दिगू तृप्तितारद अमृतवे, पादसेवकनाद नन्न देहवु निन्न विषयदल्लि प्रेमवे आगि करगिरुवन्तॆ करगिसुव स्वभावद सर्वेश्वरने, सम्पत्तु तुम्बिद कॆम्बत्तवु चवरियन्तॆ बीसुव परिशुद्धवाद तीर्थगळिन्द कूडिरुव पवित्रवाद नेगिलुगळु तुम्बिरुव कुम्भकोन क्षेत्रदल्लि सुन्दरवाद तेजस्सिनिन्द इरुववने, \(पवडिसुववने\), स्वामिये कण्डॆनु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भोग्यातृप्ति-करामृत ! त्वयि [[वयुर्|वपुर्]] दासस्य मे प्रेमवत्
 तोयी-भूय चलच्-[[चलदघुत|चलद्-द्रुत]]-तरी-कुर्वाण ! सर्वेश्वर ! ।
@@ -105,13 +104,13 @@ I’ve seen you reclining, my Lord, sweet indeed are you beyond measure.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 त्वत्-सौन्दर्येण मां द्रावयन्तं त्वां निद्राणम् अपश्यम्, [[शीतलावलो - कनम्|शीतलावलोकनम्]], आलिङ्गनं कुर्वन्तं न पश्यामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 अतृप्तामृत — अनुभवे वर्तमाने ऽपि क्रम-प्राप्त्यनर्हस्य विषयस्य विश्लेषे कथम् विलम्ब-क्षमेण भवितव्यम् ? प्रथमम् दर्शनम्, अनन्तरम् उपगमनम्, अनन्तरम् स्पर्शः, एवम् एव किलानुभव-प्रकाराः; तादृश-क्रमावलोकन-विलम्ब-सहतया स्थातुम् न शक्यते । अतृप्तामृत — समुद्रे क्षार-रस-पिपासूनाम्, देव-योनौ जन्मापेक्षितम्, ब्रह्मचर्यम् अनुष्ठेयम्, एतावति कृते ऽपि सकृत्-सेव्यो भवेत्; नैवमत्र, सर्वाधिकारम्, सदा सेव्यम्, स्वयं ब्रह्मचर्यादि-वैकल्य-परिहार-क्षमम् च भवेत् । उत्तर-भूमौ लोकसारङ्ग-महामुनिर् वर्तमानः, अत्रत्यम् एकम् तत्र आगतम्, "भो ! दक्षिण-भूमौ को विशेषः" इत्य् अपृच्छत्, "तिरुवायमौली इत्य् एकः प्रबन्धो ऽवतीर्णः, शिष्टाः परिगृह्य अतीव श्लाघन्ते" इत्य् अवोचत्, "तत्र त्वया अधीतम् एकम् पद्यम् वद" इत्य् अवोचत्, " 'अतृप्तामृत' इत्य् एतावद् अहम् जानामि" इत्य् अवोचत्, "नारायणादिषु नामसु विद्यमाने —
 
@@ -130,7 +129,7 @@ I’ve seen you reclining, my Lord, sweet indeed are you beyond measure.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! अपने सौन्दर्य से मुझे द्रवित करने वाले आप को, सोते हुए देखा, किन्तु शीतल दृष्टिपात के साथ गले लगाते नहीं देखा; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -196,5 +195,158 @@ I’ve seen you reclining, my Lord, sweet indeed are you beyond measure.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ स्वामिा ! नित्यपूर्णामृत नामधेयनाद भगवन्तने ! नन्न शरीरवु निन्नल्लि उत्कटप्रीतियिन्द द्रवीभूतवागि करगिहोगु वन्तॆ नीनु ननगॆ भोग्यतमनागिरुत्तीयॆ ह्यादि सस्यभरितवाद श्री कुम्भपुरी (तिरुक्कु डन् :) क्षेत्रदल्लि शयनमाडिरुव निन्नन्नु नानु कण्डु अनुभविसिदॆनु (नन्न भाग्यवु ऎन्तहुदु !)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “I have seen you who are melting me with your beauty etc, mercifully reclining; but I have not seen you showering your merciful glance, embracing me etc”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “I have seen you reclining in thirukkudandhai, making me melt being infinitely enjoyable by me with your beauty and your unconditional relationship”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+emmAnE – one who is my unconditional lord
+
+(as a result of that relationship)  
+ArA – unquenchable (even after eternally enjoying)  
+amudhE – being eternally enjoyable  
+adiyEn – my (me who were captivated by such enjoyability)  
+udalam – body  
+ninpAl – towards you  
+anbAyE – having love as the mood/form
+
+(due to that)  
+nIrAy – losing firmness to become watery  
+alaindhu – agitated (and not being steady)  
+karaiya – to dissolve  
+urukkuginRa – making it melt  
+nedumAlE – Oh one who is having infinitely enjoyable greatness!  
+sIr – by weight  
+Ar – abundance  
+sennel – paddy crops  
+kavari vIsum – appearing like fans swaying
+
+(the cause for that being)  
+sezhu – rich  
+nIr – having water  
+thirukkudandhai – in thirukkudandhai  
+Er – beauty  
+Ar – abundance  
+kOlam – decoration  
+thigazha – shining  
+kidandhAy – resting;  
+kaNdEn – enjoyed by seeing with my own eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is my unconditional lord, where my quench is never fulfilled even after eternally enjoying him; oh one who is having infinitely enjoyable greatness**!** You are agitating me to dissolve and melt my body which is having love as the mood/form towards you, losing firmness to become watery; you are resting in thirukkudandhai which has abundance of heavy paddy crops which appear like fans swaying and having rich water; your abundant beauty and decoration are shining; I enjoyed these by seeing with my own eyes. This implies – AzhwAr has only seen emperumAn and has not interacted with him yet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ArAvamudhE* \[*ArA amudhE*\]- Even if one enjoys, how can one be relaxed when separated from an entity who cannot be simply enjoyed in order. The order of experience is – first to see, then to approach closely and then come in physical contact; emperumAn is such that one cannot wait to these in order.
+- *ArAvamudhE* – To drink the salt water \[nectar retrieved from milky ocean\], one should be born as a celestial being, should practice celibacy and even after that it will be given only once; but this \[emperumAn, the nectar\], is open for all, eternally enjoyable, even if there is shortcoming in one’s celibacy vow, it \[emperumAn, the nectar\] will eliminate the shortcomings \[and accept the person who desires for him\]. lOkasArangamunigaL was residing in the uththara bhUmi (northern part of bhAratha dhESam). A person \[devotee\] from here \[dhakshiNa bhUmi (southern part of bhAratha dhESam)\] went there. lOkasArangamunigaL enquired from him “what is special in the dhakshiNa bhUmi?”, and he replies “a prabandham named thiruvAimozhi has apppeared \[from AzhwAr\], and the elders have accepted it and are greatly celebrating it”; lOkasArangamunigaL says “why don’t you recite a verse from what you know in it?” and he replied “I can recite this decad starting with ‘*ArAvamudhE*‘”. Hearing that lOkasArangamunigaL said “While there are abundant names like nArAyaNa etc for emperumAn, how amazing that AzhwAr is presenting us this beautiful name”, felt dissatisfied with his stay there and at once left for thirukkudandhai saying “Let me go to the abode where these verses are recited”.
+- *ArAvamudhE* – \[SrI rAmAyaNam ayOdhyA kANdam 6.1 is explained here\] *sahapathnyA* – Just as one who steps into deep water will hold on to a support \[Along with sIthAp pirAtti, SrI rAma is worshipping SrIman nArAyaNan emperumAn who is his family deity\]. *pathnyA saha* – Just as a person who is stepping into a river, will take the help of an expert, perumAL (SrI rAma) is setting out to worship periya perumAL \[SrIranganAthan, SrIman nArAyaNa, who is the family deity of SrI rAma’s clan\], with the help of sIthAp pirAtti. *visAlAkshyA* – sIthAp pirAtti became blissful seeing perumAL’s great love towards periya perumAL and her eyes expanded in wonder so much, even more than his embrace of her. *nArAyaNamupAgamath* – But SrI rAma’s total control over his senses is such that he is not getting disturbed by her glance, and instead was focussed on periya perumAL. From this, it is explained – emperumAn‘s unquenchable nature is such that, even when he sets out to enjoy himself, he needs to have a companion.
+- *ArAvamudhE* – This word \[this nature of emperumAn\] is the seed \[root cause\] for AzhwAr‘s craving in this decad.
+- *adiyEn* – Here AzhwAr is not identifying himself to be a servitor due to being bestowed unblemished knowledge \[as done in thiruvAimozhi 1.1.1\] by emperumAn, but is doing this being defeated by emperumAn’s enjoyability. This is similar to lakhsmaNa who first said in SrI rAmAyaNam AraNya kANdam 15.7 “*paravAnasmi*” (I am a servant), subsequently said in SrI rAmAyaNam kishkinthA kANdam 4.12 “*guNair dhAsyamubAgatha:*” (I am his servant due to his auspicious qualities).
+- *udalam nin pAl anbAyE* – When SEshathvam (servitorship) is the nature of AthmA \[and is realised\], the body being a hurdle for such servitude, is quashed. AzhwAr who was thinking “*aham*” (the independent, I am), is now saying “*adiyEn*” due to the enjoyable nature of emperumAn; similarly, the body too, melted due to emperumAn’s nature. The body, instead of pulling the AthmA which is the abode for servitude, towards it \[body\], followed the desire of AthmA. Not just the AthmA which is an embodiment of gyAnam (knowledge) and Anandham (bliss, not just the mind which is the gateway of AthmA for the gyAnam, but even the body which is made of skin, flesh etc also melted \[out of love for emperumAn\]).
+- *nin pAl anbAyE* – Towards you who can weaken both chEthana (sentient beings) and achEthana (insentient entities) with your love, the body, instead of being the abode of love, became an embodiment of love.
+- *nIrAy alaindhu* – The body became \[an embodiment of \] love, and that love became perturbed like water. First it starts with SravaNam (hearing), then mananam (meditation), subsequently bhAvanA (deep contemplation) and finally it leads to visualisation which matches real experience; all of these happen due to emperumAn‘s enjoyability.
+- *nIrAy alaindhu karaiya* – Water will dissolve the substance which falls in it, but will not dissolve itself; here it is unlike that, water (body which became like water) itself is dissolving. If love can become water, why can’t water dissolve?
+
+If this is the state of AthmA, what is the state of bhagavAn?
+
+- *urukkuginRa* – He is set out to fully weakening AthmA. Just as a gold smith will melt the ornaments etc \[disregarding their worth, beauty etc\], emperumAn is melting and destroying AzhwAr. It is said in thiruvAimozhi 4.3.2 “*thEsamAna aNikalanum en kai kUppuch cheygaiyE*” (My salutations to him with joined palms are his ornaments).
+
+Is it just emperumAn melting AzhwAr’s body after weakening it? \[What happens to emperumAn himself?\]
+
+- *nedumAlE* – \[Greatly loving\] Only after seeing the other person’s total meltdown, emperumAn will start melting. If we consider emperumAn’s emotions, the emotions of AzhwAr will appear to be nothing. His melting cannot be explained using words as done for AzhwAr‘s melting and can only be said as “*nedumAl*“. mAl means vyAmOham (infatuation/love). nedumAl means great infatuation/love. Alternate explanation – mAl means great person, and when asked if he is like brahmA, rudhra et al, no, he is as said in thiruvAimozhi 8.4.5 “*manisarkkuth thEvar pOlath thEvarkkum thEvAvO*” (as dhEvas (celestials) exist in a higher platform for manushyas (humans), emperumAn exists for dhEvas). nedumAl means sarvESvaran (supreme lord of all). His greatness is a tool to melt AzhwAr.
+- *sIrAr* … – The fresh and heavy paddy crops, looking at the beautiful reclining posture of emperumAn, sway to the sides as if servitors are fanning him. sIr means heavy and beautiful. kavari means chAmaram (a type of fan). Alternatively, sIrmai (greatness) for the fresh paddy is that it is used in preparing food for ArAvamudhAzhwAr. In that case, it is the greatness as explained in thaiththirIya upanishath “*aham annam*” (I am the food).
+- *kavari vIsum* – As said in SrI rAmAyaNam yudhdha kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even during non-season). vIsum is a term in present tense, indicating it is already serving emperumAn \[no need to wait for harvest\]. Like those who read his mind and serve him accordingly. The master \[emperumAn\] considers all the activities of his servant as a task done to please him \[Even the paddy crop naturally swaying is considered as a service by emperumAn\].
+- *sezhu nIr* – In thirukkudandhai which has abundance of water bodies matching emperumAn’s beautiful reclining posture. *sezhu nIr* also implies *peru nIr* (huge water body).
+- *Er Ar kOlam* … – You reclined and rested to give more shine to your beautiful decorations. People of this world will have their bodily shortcomings hidden while they are roaming around; but when they settle and start sleeping, their ugliness will manifest to those who look at them; but in emperumAn‘s case, it is unlike that; as said in SrI rAmAyaNam sundhara kANdam 38.24 “*samayAbOdhithaSSrImAn*” (the prosperous lord who was sleeping, was awakened by me), even when he is in sleeping posture, he should be rid of evil eyes falling on him. He is such that one will fear “what will happen if he wakes up?” \[we will not be able to enjoy his beautiful sleeping posture\].
+- *kidandhAy kaNdEn* – as said in the same SlOkam “*sukhasuptha:*” (blissfully resting), I have seen his beautiful sleeping posture, but did not enjoy the aspects which I desired. \[Looking at me\] Standing up, being seated, walking around, asking me “what did you do?”, embracing me etc did not happen.
+- *emmAnE* – I can remain relaxed if I don’t think “emperumAn’s beauty is mine to enjoy”. Both emperumAn’s beauty and aptness \[of being my master\] are torturing me. Should you torture me showing this aptness?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “I have seen you reclining in thirukkudandhai, making me melt being infinitely enjoyable by me with your beauty and your unconditional relationship”.
+
+*ArAvamudhE adiyEn udalam ninpAl anbAyE*  
+*nIrAy alaindhu karaiya urukkuginRa nedumAlE!*  
+*sIrAr senneRkavari vIsum sezhunIrth thirukkudandhai*  
+*ErAr kOlam thigazhak kidandhAy kaNdEn emmAnE*
+
+emperumAn is my unconditional lord, where my quench is never fulfilled even after eternally enjoying him; oh one who is having infinitely enjoyable greatness**!** You are agitating me to dissolve and melt my body which is having love as the mood/form towards you, losing firmness to become watery; you are resting in thirukkudandhai which has abundance of heavy paddy crops which appear like fans swaying and having rich water; your abundant beauty and decoration are shining; I enjoyed these by seeing with my own eyes. This implies – AzhwAr has only seen emperumAn and has not interacted with him yet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। उऩ्ऩुडैय इयऱ्कैयाऩ सम्बन्दमे कारणमाग उऩ् अऴगैयुम् इऩिमैयैयुम् काट्टिक्कॊण्डु, नाऩ् सिदिलमागुम्बडि नी तिरुक्कुडन्दैयिले कण्वळर अदैक् कण्डेऩ् ऎऩ्गिऱार्।
+
+*आरावमुदे अडियेऩ् उडलम् निऩ्बाल् अऩ्बाये*  
+*नीराय् अलैन्दु करैय उरुक्कुगिऩ्ऱ नॆडुमाले!*  
+*सीरार् सॆन्नॆऱ्कवरि वीसुम् सॆऴुनीर्त् तिरुक्कुडन्दै*  
+*एरार् कोलम् तिगऴक् किडन्दाय् कण्डेऩ् ऎम्माऩे*
+
+ऎऩक्कु इयऱ्कैयाऩ तलैवऩाय्, ऎत्तऩै अऩुबवित्तालुम् त्रुप्ति पिऱवाद ऎप्पॊऴुदुम् इऩिमैयाऩवऩाय्, अडियेऩुडैय सरीरम् उऩ् विषयत्तिल् अऩ्बे वडिवाग नीरैप्पोले उरुक्कुलैन्दु वरुत्तत्तुडऩ् करैयुम्बडि उरुगप्पण्णुम् अळविडमुडियाद इऩिमैयै उडैयवऩे! कऩत्ताले विञ्जिऩ सॆन्नॆऱ्कदिर्गळ् कवरिवीसिऩाप्पोले इरुप्पदाय् अदऱ्कुक् कारणमाऩ जल सम्रुत्तियै उडैय तिरुक्कुडन्दैयिले अऴगु विञ्जिऩ ऒप्पऩै तिगऴुम्बडिक् कण्वळर्न्दरुळिऩाय्। ऎऩ् कण्णाले कण्डु अऩुबवित्तेऩ्। आऩाल् वेऱु परिमाऱ्ऱङ्गळ् किडैक्कविल्लै ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 1:**  
+आळ्वाररु हेळुत्तारॆ, “ नानु निन्नन्नु तिरुक्कुडंदैयल्लि मलगिरुवुदन्नु कंडॆ. आ सदृश्यवु निन्न सौंदर्यदिंद मत्तु अनिर्बंधित संबंधदिंद ननगॆ अपरिमित आनंदवन्नुंटु माडि नानु करगि होदॆनु.”  
+**आरावमुदे अडियेन् उडलम् निन्बाल् अन्बाये  
+नीराय् अलैन्दु करैय उरुक्कुहिन्‍ऱ नॆडुमाले  
+शीरार् शॆन्नॆल् कवरि वीशुम् शॆऴुनीर् तिरुक्कुडन्दै  
+एरार् कोलम् तिगऴ क्किडन्दाय् कण्डेन् ऎम्माने॥**  
+  
+ऎंपॆरुमानरु नन्न अनिर्बंधवाद स्वामियु. नन्न दाहवु निन्नन्नु ऎष्टु नोडिदरू तीरुवुदिल्ल. अपरिमितवागि आनंदिसल्पडुव श्रेष्ठतॆयन्नु हॊंदिरुववने, नीनु नन्नल्लि कोलाहलवुंटुमाडि, नन्न देहवन्नु निन्न बग्गॆ इरुव प्रीतियिंदले करगिसिरुवॆ. अदु ईग दृढत्ववन्नु कळॆदुकॊंडु नीरागि बिट्टिदॆ. हेरळवागि भारदिंद तॊनॆयुत्तिरुव भत्तद बॆळॆगळिंद तुंबि , पंखदंतॆ बीसुत्तिरुव तॊनॆगळिंद तुंबिरुव तिरुक्कुडंदैयल्लि नीनु विश्रमिसुत्तिरुवॆ. निन्न अगाधवाद सौंदर्‍यदिंद मत्तु अलंकारदिंद हॊळॆयुत्तिरुवॆ. नानु ई सौंदर्‍यवन्नु नन्न ई कण्णुगळिंद आनंदिसिरुवॆ.  
+इदरिंद तिळियुवुदेनॆंदरॆ , आळ्वाररु ऎंपॆरुमानरन्नु नोडिद्दारॆ. आदरॆ इन्नू मातनाडिसिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “नीतो नाकुन्न निरपेक्ष संबंधान्नि मरियु नन्नु करिगिंपजेसि नाकु अति संतोषान्नि कलिगिंचे  नी अनन्य सौंदर्यान्नि, नीवु तिरुकुडंदैलो शयनिंचि उंडगा नेनु दर्शिंचानु” अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+आरावमुदे अडियेन्‌ उडलं  निन्‌ पाल्‌ अन्बाये  
+नीराय्‌ अलैंदु करैय उरुक्कुगिन्ऱ नॆडुमाले  
+शीरार्‌ शॆन्नॆल्‌ कवरि वीशुं शॆळु नीर्‌ त्तिरुक्कुडंदै  
+एरार्‌ कोलं तिगळ क्किडंदाय्‌ कंडेन्‌ ऎम्माने
+
+निरपेक्षुडैन आ देवुडु ना भगवानुडु, नित्यमू अतडिनि आस्वादिस्तू अनुभविस्तू उन्ना कूडा नाकु तृप्ति कलगटं लेदु; ओ!  अपरित परमानंदमु उन्न भगवानुडा! नी पट्ल प्रेमंता ऒक स्वरूपमुगा रूपुदिद्दुकुन्ना ई ना शरीरान्नि करिगिंचि नीरुगा मारालनि नीवु नन्नु कलवरपरचि प्रेरेपिस्तुन्नावु; पुष्कलमैन नीटि वनरुलतो समृद्धमैन पंटलतो सुखवंतमुगा उन्न तिरुक्कुडंदैलो नीवु विश्रामिस्तुन्नावु; दिव्य अलंकरणतो नी सौंदर्यमु दिव्यंगा प्रकाशिस्तुंदि; नेनु ना स्वंत कळ्ळतो वीक्षिंचि आनंदिंचानु. अंटे – आळ्वारु भगवानुडिनि दर्शिंचारु कानी, वारितो इंका संभाषिंचलेदु अनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

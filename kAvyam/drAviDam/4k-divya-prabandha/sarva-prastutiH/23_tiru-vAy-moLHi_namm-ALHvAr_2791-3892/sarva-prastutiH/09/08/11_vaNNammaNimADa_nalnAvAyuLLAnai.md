@@ -1,7 +1,6 @@
 +++
 title = "११ वण्णम्मणिमाड नल्नावायुळ्ळानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६० - ११</summary>
 
 वण्णम्मणिमाड नल्नावायुळ्ळानै  
@@ -14,7 +13,7 @@ title = "११ वण्णम्मणिमाड नल्नावायु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वर्णवन्-मणि-गृह-समीचीन-नावाय्-आसिनम्, दृढ-प्राकार-सुन्दर-कुरुकापुरी-शठकोपस्य । गीति-पूर्ण-द्राविड-[[सहस|सहस्र]] एतद् दशकम् अभ्यस्यन्तः, [[भूमि|भूमिं]] परिपाल्य परिमलेन वासिता भवेयुर् मल्लिकायाः ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ and their fame will spread like the fragrance of jasmine.
 बीरुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 वल्ली-मध्यत्व-योगाद् अपि च सु-विदित-श्री-वचो-वाच्य-भावाद्
@@ -107,19 +106,19 @@ Imbibing the fragrance sweet of the Lord Supreme.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यन्तः, ऐहिकामुष्मिक-सकल-भोगान् भुञ्जीरन्न् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 वर्णवन्-मणि-गृह-समीचीन-नावाय्-आसिनम् - नाना-वर्णे रत्न-विरचितैर् [[रत्नविरचितैग हैर्युक्ते|गृहैर् युक्ते]], निरतिशय-भोग्ये तिरुनावायि तिष्ठन्तम् । [[ध्छेत्यादि|दृढेत्य्-आदि]] — दृढेन प्राकारेण युक्तायाः श्रीनगर्याः स्वामिनः सूरेर् उक्ति-रूपे । तिरुनावायोः रक्षा श्रीनगर्याः प्राकार इव भोः ! । सूरौ स्नेहं कुर्वति स स्नेह एव तस्य ग्रामस्य रक्षेति वा; ईश्वरस्य धनं सूरिः, अतः तद्-धनं यत्र तिष्ठति तत्र किल प्राकारो विरच्यते इति वा । गीति-पूर्ण-द्राविड - [[गोत्यधिक|गीत्य्-अधिक]] [[द्राविडेंत्यर्थः|द्राविडेत्य्-अर्थः]] । भूमिं परिपाल्य - इह लोके वैष्णव-श्रिया सम्पन्ना भूत्वा । परिमलेन वासिता भवेयुर् मल्लिकायाः - मल्लिका-परिमलेन वासिता भवेयुः । इदम् उपलक्षणम्, 'सर्व-गन्धः' (स॰ हा २) (छां॰ ३.१४) इत्य् उक्तेन विषयेण [[साम्यापत्ति|साम्यापत्तिं]] प्राप्नुयुः । अस्य मनोरथस् तेषां फलस्य निदानं स्यात् ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 ईशे समाजिगमिषत्यपि दूतवाक्यैः तावद्विलम्बमसहन् मुनिरस्य भौमम् । देवीजुषः कमपि देशविशेषमारात् यायां कदेत्यवधिमार्थयदष्टमेन ॥ ८८ ॥
@@ -133,7 +132,7 @@ Imbibing the fragrance sweet of the Lord Supreme.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, यह बता रहे हैं कि - इस दशक का अभ्यास करने वाले भक्तजन, ऐहिक और पारलौकिक समस्त भोगों का अनुभव करेंगे ।
 
@@ -207,5 +206,78 @@ Imbibing the fragrance sweet of the Lord Supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The chanters of this decad shall enjoy the best of both the worlds. The text of the song, as in the original, affirms that these persons will not only rule over this world for long but also acquire the fragrance of Jasmine which, in fact, stands for perfumes, in general. The Scriptural texts declare that the Lord is the embodiment of all kinds of fragrance and it would, therefore, follow that the chanters in question shall imbibe all that fragrance, staying in Heaven, in close proximity to the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr explains the results for those who learn this decad.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr explains that those who learn this decad will enjoy all pleasures in this world and other world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNNam – having many colours  
+maNi – made with carbuncles  
+mAdam – having mansions  
+nal – perfectly enjoyable  
+nAvAy uLLAnai – on the one who is residing in thirunAvAy  
+thiN – firm  
+am – beautiful  
+madhiL – having fort  
+thenkurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr’s  
+paN Ar – filled with tune  
+thamizh Ayiraththu – among thousand thamizh pAsurams  
+ippaththum – this decad  
+vallAr – those who can practice  
+maN – leelA vibhUthi (material realm) which is indicated by bhUmi  
+ANdu – ruling as per their desire for bhagavAn and in nithya vibhUthi (spiritual realm) with knowledge in enjoying bhagavAn  
+malligai – being very pure like jasmine  
+maNam kamazhvar – will remain famous, fragrant and be blossomed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having firm, beautiful fort composed this decad among the thousand thamizh pAsurams filled with tune on emperumAn who is residing in perfectly enjoyable thirunAvAy having mansions made with carbuncles of many colours. Those who can practice this decad will rule this leelA vibhUthi (material realm) which is indicated by bhUmi as per their desire for bhagavAn and will remain famous, fragrant and be blossomed like a very pure jasmine and in nithya vibhUthi (spiritual realm) with knowledge in enjoying bhagavAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaNNam maNi mAda nal nAvAy uLLAnai* – One who is mercifully standing in the perfectly enjoyable thirunAvAy which is having mansions which are made with precious gems of many colours.
+- *thiNNam …* – Mercifully spoken by AzhwAr who is the leader of AzhwArthirunagari which is having firm fort. It appears that thirunAvAy has its protection in the fort of AzhwArthirunagari. \[Two explanations\] Since AzhwAr is caring towards thirunAvAy, that care is the protection for the town; alternate explanation – since AzhwAr is emperumAn‘s wealth and since fort is required where the wealth is, AzhwArthirunagari is fortified and protected \[hence emperumAn is also protected since his main wealth is protected\].
+- *paN Ar thamizh* – thamizh pAsurams which have abundance of tune.
+- *maN ANdu* – Being opulent with SrIvaishNavaSrI (the wealth of kainkaryam) in this world.
+- *maNam kamazhvar malligaiyE* – Will be fragrant as jasmine. This is highlighted as a representative to indicate that they will attain sAmyApaththi (equivalence) with bhagavAn who is said to be “*sarvagandha:*” (root of all fragrance). It is said that AzhwAr‘s desire is the reason for their attainment of the ultimate goal.
+</details>
 </details>
 </details>

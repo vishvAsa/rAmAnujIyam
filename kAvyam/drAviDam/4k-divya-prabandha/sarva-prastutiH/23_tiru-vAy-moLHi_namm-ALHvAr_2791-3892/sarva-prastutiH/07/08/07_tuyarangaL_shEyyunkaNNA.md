@@ -1,7 +1,6 @@
 +++
 title = "०७ तुयरङ्गळ् शॆय्युङ्कण्णा\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३६ - ०७</summary>
 
 तुयरङ्गळ् शॆय्युङ्कण्णा\! शुडर्नीळ्मुडियाय्\! अरुळाय्  
@@ -14,7 +13,7 @@ title = "०७ तुयरङ्गळ् शॆय्युङ्कण्ण
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दुःखावह-कृष्ण ! प्रभावद्-दीर्घ-किरीटानुगृहाण, दुःखावहा माना भूत्वा मदो भूत्वा प्रीतयो भूत्वा । दुःखावहाः कामा भूत्वा तुला भूत्वा स्थिति-भूत्वा [[गतित्वा|गतिर् भूत्वा]] दुःखानि कृत्वा निहितवान् अस्य् एताः का लीलाः ॥ ७ ॥
 </details>
@@ -33,7 +32,7 @@ Is this all your play? Give us your grace.
 इदॊन्दु निन्दास्तुति, “दुःखगळन्नुण्टु माडुववने नीनु. इदेनु लीलॆ?”, ऎन्दु आऴ्वा ररु स्वामियन्नु धिक्करिसि मातनाडुत्तारॆ. कृष्णन किरीटम ऎत्तरवागियू बहळ कान्तियुळ्ळद्दू आगिदॆ. नम्म श्रीनिवासन किरीटदन्तॆ ऎष्टो दूरक्कू काणुवन्तह तेजस्सुळ्ळद्दु. “स्वामिय आ सुन्दर किरीटवे नमगॆ ऎल्लवन्नू कॊडुवन्थद्दु.” ऎन्नुत्तारॆ आऴ्वाररु. अवनन्नु काणदिरुमदे नमगॆ परम दुःख. मनुष्यरिगॆ इरुव दुरभिमानवू अहङ्कारवू प्रीति, सन्तोषगळू ऎल्लवू नीनेआगिद्दीयॆ. कृष्णा\! दुःख तरुव आसॆगळन्नु नम्मल्लि उण्टु माडुववनूनीने. इदॆल्ला निनगॆलीलॆ. आदरॆ, नमगॆ इम तडॆ यलागद दुःखमण्टुमाडुवन्थ सङ्गतिगळु.” “नीनो जगत्तिनस्वामि. जगत्तिनल्लिरुव ऎल्ल बारवाद वस्तुगळू हगुरवादवू स्थावरगळू, जङ्गमगळू, (स्थिरवागि निल्लुववू, चलिसुववू) ऎल्लवू नीने. निन्न लीलॆगळन्नु नानरियॆ. नीने तिळियपडिसु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृष्णोत्तुङ्ग-द्युति-मकुट-वन् ! दुःख-दैकं दयेथा
 दुःख-क्षेत्राभिजन-ज-मद-प्रीतयो दुःख-हेतुः ।
@@ -82,13 +81,13 @@ Pray let me know why You indulge in such sports vile.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 दुःख-हेत्व्-अभिमानप्रभृतिविचित्र-पदार्थ-विभूतिकस्य प्रकारम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 दुःखावहेत्य् आदि - दुःखानि कुर्वत् कृष्ण । प्रभावद्-दीर्घ-किरीट - विभूत्य्-अनुसन्धानम् अपि श्रीकिरीट-वद् बाधकं सत् तिष्ठति । "सर्वत्रास्यां त्रिलोक्यां व्याप्तस्य प्रभावत्-किरीटस्यै[[P155]]वौचित्यं स्वीकृतवान्" (पेरियतिरु म॰ १०.६.२) इत्य् उक्तम् अनुसरति "इति कुरुकाधिनाथः" । तं पृष्ट्वा ज्ञातव्यम् अतो बाधकं भवेत् किल । दुःखावहेत्य् आदि - "दासो ऽहम्" इत्य् अभिमानः पदे पदे स्वर्णाय भवति । तथा-विना, "सो ऽहम्" इति दुःखानि कुर्वन्तो ऽभिमाना भूत्वा । मद इत्यादि - मदः, तद्-हेतु-प्रीतयश् च भूत्वा 
 > "सङ्गात् सञ्जायते कामः ... बुद्धि-नाशात् प्रणश्यति" (गी॰ १५.१५)  
@@ -97,7 +96,7 @@ Pray let me know why You indulge in such sports vile.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दुःखके कारणभूत अभिमान प्रभृति विचित्र पदार्थ जिसकी विभूति हैं- ऐसे सर्वेश्वर के व्यापार का, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -159,5 +158,83 @@ Pray let me know why You indulge in such sports vile.
 \(i\) The Lord, proclaimed by the upaniṣads as an inexhaustible fountain of bliss, is addressed by the Saint, in this song, as the Inflictor of miseries. The fact of the matter is that, on visualising the Lord sporting the resplendent crown, the Saint’s longing for communion with Him has been intensified and he feels miserable. This is but the language of the Saints, in such moments of desolation.
 
 \(ii\) The unwholesome desires are those directed towards the enjoyment of sensual pleasures, straying away from God-head and remaining self-centred ‘Sohaṃ’ while the wholesome desires are those centred round God and His devotees (Dāsohaṃ); the former breeds miseries while the latter is blissful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventth pAsuram, AzhwAr meditates upon emperumAn having variegated aspects such as abhimAnam (pride) etc which lead to sorrow.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thuyarangaL – sorrows as per karma  
+seyyyum – while doing that  
+kaNNA – in his incarnation  
+sudar nIL mudiyAy – oh one who conducts without differentiation in your supreme state!  
+thuyaram sey – being the cause of sorrow  
+mAnangaLAy – pride caused by being born in high family heritage etc  
+madhanAgi – (as said in “*EthEmadhA:*“) arrogance which is caused by pride etc  
+ugavaigaLAy – pleasures derived from those arrogance etc  
+thuyaram – sorrows such as affection \[towards such pleasures\]  
+sey – causing  
+kAmangaLAy – lust in the form of thirst for such pleasures  
+thulaiyAy – the evolution which cause variations in such objects  
+nilaiyAy nadaiyAy – their existence and movements
+
+(for chEthanas (sentient beings), in this manner)  
+thuyarangaL – sorrows  
+seydhu – created  
+vaiththi – and placed;  
+ivai – these  
+enna suNdAyangaL – what kind of selfish acts which lead to sorrow to others?  
+aruLAy – mercifully explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who conducts without differentiation in your supreme state and in your incarnation, in giving sorrows as per karma! You have created sorrows such as pride which are caused by being born in high family heritage etc which cause sorrow, the arrogance which is caused by such pride etc, pleasures derived from those arrogance etc, lust in the form of thirst for such pleasures which cause sorrows such as affection etc, the evolutions which cause variations in such objects, their existence and movements, and placed them; what kind of selfish acts are these which lead to sorrow to others? Mercifully explain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thuyarangaL …* – Oh krishNa who causes sorrows!
+- *sudar nIL mudiyAy* – Meditating upon his wealth is also as harmful as his divine crown. piLLAn explains this as AzhwAr reminiscing what he experienced previously in thiruvAimozhi 7.7.10 “*muRRa im mU ulagum viriginRa sudar mudikkE* *oRRumaik koNdadhu*” (my heart became attached to the radiant, divine crown \[of emperumAn\] which is spreading like radiance, having the complexion of shining gems and pervading the world which has three types of chEthanas and achEthanas). Because it has to be enquired and learned from him, it is said to be tormenting.
+- *thuyaram sey …* – The pride of being “*dhAsOham*” (I am a servitor) is priceless. Unlike that, the pride which causes sorrow by thinking “*sOham*” (I am he \[supreme lord\]).
+- *madhan …* – Arrogance caused by worldly joy, and the lust which leads to destruction as said in SrI bhagavath gIthA 2.62 and SrI bhagavath gIthA 2.63 “sangAth sanjAyathE kAma: … *budhdhinASAth praNaSyathi*” (from attachment occurs lust … due to destruction of intelligence, he himself perishes). bhagavath kAmam is unlike that \[it leads to uplifting\].
+- *thulaiyAy* – as pramANam (authentic text) which measures \[one’s state/progress\].
+- *nilaiyAy nadaiyAy* – Explains sthAvara \[plants, stationary\] and jangama \[animals, mobile\]. Also explains existence and movements \[of previously explained aspects\]. You are causing sorrows in this manner!
+- *ivai enna suNdAyangaLE* – This is enjoyable sport for you. But this is causing sorrow for us.
+</details>
 </details>
 </details>

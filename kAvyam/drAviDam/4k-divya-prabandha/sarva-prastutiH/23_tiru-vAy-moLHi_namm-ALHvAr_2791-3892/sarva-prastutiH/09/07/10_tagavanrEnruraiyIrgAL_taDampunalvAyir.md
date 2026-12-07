@@ -1,7 +1,6 @@
 +++
 title = "१० तगवन्रॆन्रुरैयीर्गाळ् तडम्पुनल्वायिरैतेर्न्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४८ - १०</summary>
 
 तगवन्रॆन्रुरैयीर्गाळ् तडम्पुनल्वायिरैतेर्न्दु  
@@ -14,7 +13,7 @@ title = "१० तगवन्रॆन्रुरैयीर्गाळ् 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > दया न भवतीति वदत [[महाजलमुख|महा-जल-मुखे]] आहारं विचित्य,  
 > आनन्दोत्पादाय संश्लिष्यन्तो मृदु-गतयो हंसाः ।  
@@ -38,7 +37,7 @@ It isn’t fair that you loved her and left her.”
 विशालवाद नीरिन कॊळदल्लि आहारवन्नु हुडुकुत्ता ईजुत्तिद्दु, ऒब्बरिगॊब्बरु प्रीतियिन्द सरससल्लाप माडुत्तिरुव हंसपक्षिगळे\! निम्मल्लॊन्दु प्रार्थनॆ. नीम प्रीतियिन्दिरुवन्तॆ, ननगू नन्नस्वामियॊडनॆ इरबेकॆन्दु आसॆ. आदरॆ, अवनु नन्नन्नु उपेक्षॆ माडुत्तिद्दानॆ. अवन विरहदिन्द नानु नन्नसौन्दर्यवन्नु कळॆदुकॊण्डु अत्यन्तकृशळागिद्देनॆ. नन्न कै बळॆगळू, सॊण्टद ऒड्या णवू शिथिलवागि, उट्टबट्टॆयू सडिलवागिदॆ. इदु बाह्यशरीरद स्थितियादरॆ, नन्न अन्तरङ्गम सदा तिरुमूऴिक्कळन्नल्लिरुव स्वामियन्ने नॆनॆयुत्तिद्दु. अवनु बारदॆये इद्दरॆ, अदु दुःखदिन्द ऒडॆदुहोगुव दिनवूदूरविल्ल. हागॆन्दु स्वामियबळि नीम होगिहेळिरि.” ऎन्नुत्ताळॆ पराङ्कु शनायकि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ब्रूतेयं करुणा नहीति विपुलेष्व् अम्भस्सु भक्ष्यं विचि-
 [[னின!!!! 5h4ld ।|??]]
@@ -86,13 +85,13 @@ My body, the saree thereon and my inner soul I can retain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 [[कांश्चन हंसात् प्रति|कांश्चन हंसान् प्रति]], मम नाशात् प्राक् तस्य मम दशां ज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 दया न [[भतीति|भवतीति]] वदत - तस्य सत्ता-नाशाय दया नास्तीति वदत । तच्च - निर्दय इत्य् अभिधानम् । तस्य निरूपकत्वाद् दयायाः, तस्य मर्माभिज्ञत्वाद् अस्याः, तां नास्ती-
 
@@ -106,7 +105,7 @@ My body, the saree thereon and my inner soul I can retain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कुछ हंसों के प्रति नायिका कह रही है कि - मेरे मरने के पहले ही नायक से मेरी दशा को बता दो ।
 
@@ -172,5 +171,88 @@ My body, the saree thereon and my inner soul I can retain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The great Ācāryas, who go about delving and gathering the most delicious meanings, the scriptural texts can possibly yield, are referred to here, as the swans, endowed with the special faculty of picking up milk from a mixture of milk and water. The Nāyakī’s appeal to the Lord’s special trait of mercy is bound to go home to Him, as He cannot afford to risk His reputation, as the All-merciful, No doubt, the Lord’s infinite mercy can never be exhausted even as the oceanic waters can never go dry. And yet, what is now sought to be pointed out by the Nāyakī is that His keeping aloof of her is by-no-means consistent with His great quality of mercy and cannot be deemed to be a happy trend, in this context.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki tells some swans “Inform my state to emperumAn, before I die”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thada – vast  
+pozhilvAy – in the garden  
+irai – food  
+thErndhu – acquired  
+miga – great  
+inbam – bliss  
+pada – to attain  
+mEvum – living together  
+mel nadaiya – having gentle gait  
+annangAL – Oh swans!  
+mEni – body  
+miga – greatly  
+melivu eydhi – weakened
+
+(due to that)  
+mEgalaiyum – garment  
+Idazhindhu – losing its tightness
+
+(further)  
+en agamEni – my inherent nature  
+ozhiyAmE – to not lose  
+thirumUzhikkaLaththArkku – for the one who is standing in thirumUzhikkaLam to bless his devotees  
+thagavu anRu enRu – this is not the effect of your mercy since the purpose of standing there is not attained  
+uraiyIrgaL – inform him – says parAnguSa nAyaki.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who have acquired your food in the vast garden and are living together to attain great bliss and are having a gentle gait! My body greatly weakened and my garment lost its tightness; you go and inform the one, who is standing in thirumUzhikkaLam to bless his devotees, before I lose my inherent nature “this is not the effect of your mercy since the purpose of standing there is not attained”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thagavu anRu enRu uraiyIrgaL* – You tell him that he is not merciless to destroy his own existence. That is – he is being merciless. Since mercy is his identity and since she knows his secret, she is saying that he is merciless.
+- *thadam punalvAy irai thErndhu* – Searching for food in very flooded ponds. They are engaged in activities which only lead to union.
+- *miga inbam pada mEvum* – You are uniting to have overwhelming bliss. They are uniting so intimately to have both parties become lost.
+- *men nadaiya annangAL* – They were walking around in such a manner that we can observe their abundance of union in their steps.
+- *miga mEni melivu eydhi* – You have lost your intimate walks; you have seen my state; are you able to sustain yourself after seeing my state? My body’s weakness is in line with your abundant union.
+- *mEgalaiyum Idazhindhu* – Garment also loosened; when it hangs loosely, it needs support.
+- *en aga mEni ozhiyAmE* – Everything outside is gone; now, before the inner nature also goes; she is saying “before I die”.
+- *thirumUzhikkaLaththArkku* – One who is remaining here to protect those who cannot live without him.
+- *thirumUzhikkaLaththArkku – thagavu anRu enRu uraiyIrgaL* – Enough of pampering him and speaking with sugar-coated words; now, you inform him about his nature directly. When asked “If she did that previously”, when her venerable mother said as in thiruvAimozhi 2.4.5 “*ena thavaLa vaNNar thagavugaL*” (In what manner your qualities such as compassion etc exist?), she could not tolerate that and said as in thiruvAimozhi 2.4.6 “*thagavudaiyavanE*” (he is compassionate) and said “Oh! will he give up his mercy?”; she is speaking about that now.
+</details>
 </details>
 </details>

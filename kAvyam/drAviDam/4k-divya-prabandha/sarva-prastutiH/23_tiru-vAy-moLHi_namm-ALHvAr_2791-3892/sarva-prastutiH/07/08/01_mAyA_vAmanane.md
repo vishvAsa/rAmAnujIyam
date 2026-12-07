@@ -1,7 +1,6 @@
 +++
 title = "०१ माया\\! वामनने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३० - ०१</summary>
 
 माया\! वामनने\! मदुशूदा\! नीयरुळाय्  
@@ -14,7 +13,7 @@ title = "०१ माया\\! वामनने\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मायिन् वामन मधुसूदन ! त्वम् अनुगृहाण, अग्नि-भूत्वा जलं भूत्वा भूमि-भूत्वाऽऽकाशो भूत्वा [[वायुर्भुत्वा|वायुर् भूत्वा]] । माता-भूत्वा पिता-भूत्वा तनया-भूत्वा ऽन्यद् भूत्वा सर्वं भूत्वा त्वं भूत्वा तव तिष्ठतः प्रकारा एते के वा न्यायाः ॥ १ ॥
 </details>
@@ -34,7 +33,7 @@ Give us your grace.
 नियमगळु? हिन्दिन दशकदल्लि भगवन्तन दिव्यमङ्गळ विग्रहद वर्णनॆयन्नु अडियिन्द मुडिदुवरॆगॆ माडिदरु आऴ्वाररु. ईग अवरिगॆ ऎत्तनोडिदरू यामदन्नु नोडिदरू, अल्लॆल्ला स्वामिये काणतॊडगिद्दानॆ. माया ऎन्नुत्तारॆ. अवनु मायगारने. अवन लीलॆगळन्नॆल्ला यारिन्द अरियलु साध्य? वामनावतारवॊन्दे साकु. अवनु माडिद आश्चर्यकरवाद अवतारगळल्लि ऒन्दादद्दु ई अव तार. तायि अदितिय गर्भदिन्द जनिसिद कॆलवेघण्टॆगळल्लि बॆळॆदु वामननागि निन्तु उपनयन माडिसिकॊण्डु बलियमनॆगॆ नॆडद. अल्लि मूरुउद्धरणॆ तीर्थदिन्द मूरुअडि भूमियन्नु दान पडॆयुत्तिद्दन्तॆये ऎल्ल लोकगळन्नू आवरिसुवन्तॆ व्यापिसिद्दु ऎन्था आश्चर्य? अद्भुत? इदन्ने मत्तॆ मत्तॆ आऴ्वाररु नॆनॆदु आनन्दिसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्याश्चर्याकर ! मधुरिपो ! वामन ! त्वं दयेथा
 वह्निस् तोयं क्षितिर् अपि मरुत् खञ् च माता पिता च ।
@@ -95,13 +94,13 @@ Your Form unique and also stand in all things everywhere!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 सकल-विचित्र-कार्य-कारण-विभूतिकस्य स्थितिम् अनुसन्धाय क इमे प्रकारा इति विस्मितो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 मायिन् - मायिन्न् इत्य् एतद् अस्य दशकस्य संग्रहो भवति । वामन - मायिन्न् इति पदेनोक्तस्याश्वर्यस्य व्याप्ति-ग्रहण-भूमिः । स च उत्पन्नः सद्यो [[वृद्धि|वृद्धिं]] प्राप्य महाबलि-समीपं गत्वा [[P148]] तस्य पुरः स्थित्वा स्वेनोक्तं सर्वं स कुर्याद् यथा तथा वार्ताम् उक्त्वा, लघु-पादं प्रदर्श्य महता पादेन मितवान् एवं कृतान् व्यापारान् सर्वान् पुरतः कुर्वन् सन् - वामनेत्य् आह । मधुसूदन - आश्चर्य-चेष्टितानां सर्वेषां श्रीवामन इव, विरोधि-निरसनस्य मधुसूदनेत्य् उच्यते । मधुसूदन त्वम् अनुगृहाण - मधु-नामकमसुरं यथा निरस्तवान्, तथा मम विद्यमानं संशयं च त्वम् एव निवर्त्यानुगृहाण । अग्नि-भूत्वेत्यादि - कार्य-गतं वैचित्र्यं, कारणे ऽप्य् अस्ति किल । अथ एकस्य स्वभावो न भवत्य् अन्यस्य । एवं भिन्न-प्रकारवतां भूतानां पंचानां निर्वाहको भूत्वा । माता-भूत्वेत्यादि - कार्य-वर्गेष्व् अपि मात्रा क्रियमानं पिता न कुर्यात्, पित्रा क्रियमाणम् उपकारं पुत्रा न कुर्युः, पुत्रैः क्रियमाणम् उपकारं बन्धवो न कुर्युः, एवं सर्वविध-बन्धुर् भूत्वा । सर्वं भूत्वा - अनुक्तानां सम्बन्धितया स्थितानां सकल-चेतनाचेतनानां निर्वाहको भूत्वा । त्वं भूत्वा - जगदाकारता-मात्रं न भवति, असाधारण-दिव्य-विग्रह-युक्तस् तिष्ठति । परमपदे सूरि-भोग्यतया स्थितस्य स्थितिः, जगदाकारतया स्थितस्य स्थितिश् चास्याविशेषेण भोग्या भवति किल, अस्योत्पन्नं ज्ञान-वैशद्यम् एतादृशम् । तव तिष्ठतः प्रकाराः - एवम् एतत् सर्वं भूत्वा तिष्ठतस् तव प्रकाराः । एते के वा न्यायाः - एते कीदृशाः प्रकाराः । दशके - एतस्यैश्वर्यम् अनुभूयापि, इतः पूर्वम् अदृष्टम् अज्ञातम् इव नूतनः सन्न् अनुभवति । गुणानुभव-विषये प्रतिक्षणं नवीन-रसोत्पत्त्या तत्तत्-कालेषु ममातृप्तामृत-भूतं यथा ऽनुभवेत्, तथा विभूत्य्-अनुभव-विषये ऽपि नूतनः सन्न् अनुभवितुं शक्नोति । एते के वा न्यायाः - त्वम् अनुगृहाण - इदं वक्तव्यम् । 
 > "त्वद्-अन्यः संशयस्यास्य च्छेता [[नह्य ुपपद्यते|नह्य् उपपद्यते]]" (वि॰ पु॰ ५.२६७)  
@@ -110,7 +109,7 @@ Your Form unique and also stand in all things everywhere!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — समस्त विचित्र कार्य और कारणरूपी विभूति वाले सर्वेश्वर की स्थिति का अनु- सन्धान करके अहो ! यह कैसी रीति है ? यह कहते हुए इस गाथा से आश्चर्य प्रगट किया जा रहा है ।
 
@@ -174,5 +173,83 @@ Your Form unique and also stand in all things everywhere!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Many indeed are the wonders performed by the Lord. As Vāmana, the Midget, He went to Mahābali, as soon as He emerged, compelled his attention, got the donation of land of three strides, expanded Himself and spanned the entire universe; He crushed to death, the demons Madhu and Kaitabha under His thigh; He is at once fire and water, father and mother and their progeny as well, a unique position, none else can hold. Fire cannot be water and water cannot be fire; mother is different from father and the children are altogether separate entities. Well, all these pertain to His attribute of being all-pervading, His cosmic or universal form. And yet, the Āḻvār could enjoy, with perfect mental equanimity the Lord’s resplendent personal Form, as in Heaven, the perennial spring of nectar which the denizens over there drink deep all the time, as well as His universal Form, permeating all things, all over. This is because His immanence is a matter of superb wonder which keeps the Saint aghast.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr mediates upon emperumAn having variegated causes and effects as his wealth, and asks emperumAn “how is this!” in amazement.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyA – Oh one who has naturally amazing abilities  
+vAmananE – (matching such ability, one who requested for alms in a tiny form as the huge mEru mountain was shrunk into a small stone) being vAmana  
+madhusUdhA – Oh one who destroys (like you destroyed madhu to eliminate the doubts of those who doubted your variegated abilities)!  
+nI – yourself  
+aruLAy – should kindly explain the way you have your variegated wealth;  
+thI nIr nilan visumbu kAl – five great elements which are the cause for the spherical universe  
+thAy thandhai makkaL maRRum – mother, father, children et al (who are all residents in the universe and are unique in their own ways)  
+muRRum – all entities which are connected to mother, father, children et al  
+Ay – having them as prakAram (form) to have them at your full disposal
+
+(not limited to that)  
+nIyAy – being the one with distinguished form  
+nI – you  
+ninRa – remaining  
+ivai ARu – this manner  
+enna – what  
+niyAyangaL – are under \[what\] principles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has naturally amazing abilities! Oh vAmana! Oh destroyer of madhu! You should kindly explain the way you have your variegated wealth; under what principles, are you remaining in this manner with the five great elements which are the cause for the spherical universe, mother, Father, children et al and all entities which are connected to them, as your form and being the one with a distinguished form as well? AzhwAr is mercifully saying “since the causal entities are themselves present as effectual entities, bhagavAn who is the antharyAmi of everyone/everything, without being contaminated with the faults of those entities, should himself mercifully explain these confidential principles of vEdhAntham”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyA* – This one word is the essence of this decad.
+- *vAmananE* – The meaning of the word mAyA is well manifested here. AzhwAr is saying “born on one day, grew up on the same day, went to mahAbali and stood in front of him, mercifully spoke so convincingly that he will follow every word of it, showed small feet and measured the world with huge feet, and oh vAmana who thought about all of these ahead!”
+- *madhusUdhA* – Just as vAmanAvathAram is for amazing acts, madhusUdhanAvathAram is for eliminating hurdles.
+- *madhusUdhA nI aruLAy* – Just as you killed madhu, you should mercifully eliminate my doubts as well.
+- *thIyAy …* – The variegatedness which is seen in the effect, will be seen in cause as well. That is, each one is distinct in nature. In this manner, emperumAn is the controller of the five great elements.
+- *thAyAy …* – Even the effectual entities, what is done by mother is not done by father; the help done by father is not done by the sons; the help done by the sons is not done by the relatives; in this manner, being all types of relatives.
+- *muRRumAy* – Oh controller of all those related entities in the form of chEthanas (sentient beings) and achEthanas (insentient objects) who are not mentioned here!
+- *nIyAy* – His distinguished form is unlike \[much more glorious than\] the universal form. AzhwAr acquired great knowledge that emperumAn‘s presence in paramapadham being enjoyed by the nithyasUris and his having universal form, are equally enjoyable.
+- *nI ninRavARu* – The manner in which you remained with these variegated forms.
+- *ivai enna niyAyangaLE* – How amazing these forms are! Though in the beginning itself AzhwAr has enjoyed emperumAn‘s wealth, he is enjoying emperumAn’s wealth as if he has never experienced them, just as while experiencing emperumAn’s qualities is ever fresh as mentioned in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn is like infinitely relishable nectar).
+- *ivai enna niyAyangaLE nI aruLAy* – You should kindly explain this. Just as you cleared the doubt of arjuna as said in SrI bhagavath gIthA 6.39 “*thvadhanya: samSayasyAsya chEththA na hyupapadhyathE*” (none other than you are qualified to clear this doubt), you should clear my doubt as well.
+</details>
 </details>
 </details>

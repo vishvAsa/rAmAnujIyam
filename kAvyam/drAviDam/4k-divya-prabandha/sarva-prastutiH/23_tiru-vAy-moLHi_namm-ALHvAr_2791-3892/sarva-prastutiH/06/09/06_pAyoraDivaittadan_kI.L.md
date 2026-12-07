@@ -1,7 +1,6 @@
 +++
 title = "०६ पायोरडिवैत्तदन् कीऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३६ - ०६</summary>
 
 पायोर् अडिवैत् तदऩ्कीऴ्प् परवै निलमॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०६ पायोरडिवैत्तदन् कीऴ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रसार्येकं पादं निधाय तस्याधस्तात् समुद्र-भूमिं सर्वाम्, आक्रम्यैकेन पादेन सर्व-लोकं [[सृष्टवन्|सृष्टवान्]] । मायिन् त्वां दिदृक्षमाणः प्रयासं कृत्वा दीर्घ-कालम्, अग्निना संगतं मधूच्छिष्टं भूत्वा लोके संचरेयं किम् ॥ ६ ॥
 </details>
@@ -33,7 +32,7 @@ suffering to see you and wandering in the world:
 ऒन्दु हॆज्जॆयन्नु विस्तरिसिट्टु, अदर कॆळगडॆ कडलिनिन्द सुत्तुवरिदिरुव भूमियन्नॆल्ला अडगिसिट्टु अळॆदुकॊण्डु, मत्तॊन्दु हॆज्जॆयिन्द ऎल्ला लोकगळन्नू आक्रमिसिकॊण्ड अद्भुतकारिये, निन्नन्नु नोडबेकॆन्दु बॆङ्कियल्लिबिद्द मॆणसिन हागॆ प्रयासपडुत्ता इन्नॆष्टु काल अलॆदाडुत्तिरुवुदेयो नानु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एकं पादम् उदस्य विस्तृतम् अधस् तत्-स्थाखिलाब्धि-क्षमाम्
 आक्रम्यैक-पदेन लोकम् अखिलं विक्रम्य विक्रान्तवन् ! ।
@@ -99,7 +98,7 @@ There was a time when the Lord was after the Āḻvār, trying to reclaim the er
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 > तवापेक्षितं करिष्यामः तत्र कापि न्यूनता नास्ति; तथापि, प्रयोजनस्य [[त्वदीयत्वात्त्वयाऽपि|त्वदीयत्वात् त्वयापि]] केचन यत्नाः कर्तव्याः  
 
@@ -107,14 +106,14 @@ There was a time when the Lord was after the Āḻvār, trying to reclaim the er
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 प्रसार्यैकं पादं निधाय - चेतनानां शिरसि श्री-चरण-निधान-समये, ते [[किय- त्यासम|कियद् आसनं]] [[कुर्वन्|अकुर्वन्]] ? वसिष्ठ-चण्डाल-विभागम् अनवलोक्य केवलया तव कृपया कृतवान् एतावद् एव किल । प्रसार्यैकं पादं निधाय - एकं पादं प्रसार्य निधाय । तस्याधस्तात् समुद्रं [[भूमि|भूमिं]] सर्वाम् आक्रम्य - सागर-परिवृत-भूमि-विस्तारं सर्वम्, आक्रम्य क्रान्त्वा । संकल्पेन नाकरोत्, श्री-चरणौ प्रस्तीर्य पश्चान् मितवान् । [[विस्तृततथा|विस्तृततया]] निधाय मितवत्-पद्म-पादः किल । एकेन पादेन सर्वं लोकं [[स्पृष्टवन्|स्पृष्टवान्]] -- अन्येन श्री-चरणेन ब्रह्मलोक-पर्यन्तम् अस्पृशत् । सर्वं लोकम् - मध्ये विद्यमानाँल् लोकान् सर्वान् । [[स्पृष्टवन्|स्पृष्टवान्]] - दक्षिणानिलः सञ्चरन्न् इव । मायिन् - स्वीयं [[स्प्रष्टुं|स्प्रष्टुम्]] स्वयं व्यामोहं [[कृतवत्|कृतवान्]] । त्वां दिदृक्षमाणः प्रयासं कृत्वा मम प्रसङ्गे मां याचकं करोषि किम् ? तच्छिर एतच्छिरो जातं किम् ? | दीर्घ-कालम् - अनेक-कालम् । [[अज्ञान निवृत्तिमत्यानन्दस्य|अज्ञान-निवृत्ति-मद्-आनन्दस्य]] - प्रदानानन्तरं प्राप्ति-पर्यन्तं मध्ये विद्यमानानि चत्वारि दिनान्य् अपि तस्य सम्मुखेन परितो ऽवरोधनस्य काल इवाति-विस्तृतता भासते । [[अग्मिना|अग्निना]] संगतं मधूच्छिष्टं [[भत्वा|भूत्वा]] - अग्नौ प्रविश्य न भस्मी-भवति, दूरे स्थित्वा विनाशम् अप्राप्य न वर्तते; कदाचिद् द्रवति कदाचिद् घनी-भवति । मानसानुभवेन द्रवति घनी-भवति, बाह्य-संश्लेषालाभेन द्रवति घनी-भवति, एवं वर्तते । चापल्यं घनी-करोति, आशा द्रावयति । लोके सञ्चरेयं किम् - एकत्र जीवनम्, एकत्र नाशं [[वाडलभमानः|वाऽलभमानः]], शीतल-मार्ग-शून्ये देशे यातना-शरीर-वद् अहम् एक एव अत्र सञ्चरामि ॥ ६ ॥  (पेरियति॰ अ॰ १८) (वि॰ २.७.२७)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मुझे दर्शन के अयोग्य समझ कर भगवान मेरी उपेक्षा कर रहे हैं' ऐसा बिचार कर, श्रीसूरि कह रहे हैं कि सब के शिर में श्रीचरणों को रखने वाले आप की दृष्टि में कोई स्याज्य भी है क्या? यह भाव, इस गाथा से वर्णन किया जा रहा है ।
 + एक चरणारविन्द को फैलाकर, उसे चेतनोंके शिर पर रखकर उस के नीचे सागरपरिवृत सारी पृथिवी को नाप कर दूसरे श्रीचरण से ऊपर के लोकों का स्पर्श करने बाले हे आश्चर्य स्वरूप ! प्रभो ! आप के दर्शन की लालसा वाला मैं, प्रयास करके सुदीर्घ काल तक अग्नि के समीप रखे मोम की भाँति पिघल कर संसार में कब तक घूमता रहूं ? ॥ ६ ॥
@@ -170,5 +169,91 @@ There was a time when the Lord was after the Āḻvār, trying to reclaim the er
 प्र ओरडि – ऒन्दु पादवन्नु, पाम्-विस्तरिसि, वैत्तु - इट्टु, अर्दकी - अदर कॆळगॆ, परवै समुद्रदॊडनॆ, निलमॆल्ला - सकल भूमियन्नू, ताय् - अळॆदु, ओरडियाल् - मत्तॊन्दु पाददिन्द ऎल्लावुलकु – ऊर्ध्वलोकवन्नॆल्ला, तडवन्न-मेलॆ स्पर्शिसिद, मार्यो-आश्चरभूतने!, उन्नै-निन्नन्नु, काणा-काणबेकॆन्दु, ऎनैनाळु-ऎल्ला कालदल्लू, वरु-कोशदॊडनॆ, तीयोडु- बॆङ्कियॊडनॆ, उर्डशेर्- समीपदल्लि सेरिद मॆकाय्- मेणदन्तॆ आगि (द्रवीभूतनागि), उलकिल - लोकदल्लि, तिरिवेनो - अलॆ दाडुवनो ?
 
 ता॥ ऒन्दु पाददिन्द भूमियन्नॆल्ला आक्रमिसि, मत्तॊन्दु पाददिन्द ऊर्ध्वलोकवन्नॆल्ला कळॆदुकॊण्ड मायाचेष्टितने ! निन्नन्नु काणबेकॆन्दु अनवरत केशवुळ्ळवनागि (बॆङ्कियॊडनॆ सेरिद मेणदन्तॆ) द्रवीभूतनागि लोकदल्लि अलॆदाडुवॆनो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr thinks that emperumAn abandoned him saying “you are unqualified to see me”, and says “Is there anyone who can miss out on you who measured the whole universe without considering the qualification of anyone”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I am melting like wax near fire, desiring to see you who mingled with those who were qualified and unqualified, without any distinction”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. emperumAn says “We will fulfil your desire. There is no doubt; still, since the benefit is for you, you should also put in some effort” and AzhwAr responds “Since when you started having this practice”. Alternatively – See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Or – one  
+adi – divine foot  
+pAy – spread  
+vaiththu – kept  
+adhan kIzh – to be underneath it  
+paravai – with the ocean  
+nilam ellAm – the whole earth  
+thAy – measured  
+Or – with the other  
+adiyAl – divine foot  
+ulagu – higher world  
+ellAm – all  
+thada vandha – touched  
+mAyOn – amazing lord!  
+unnai – you  
+kANbAn – to see  
+enai nALum – at all times  
+varundhi – grieved  
+thIyOdu – with fire  
+udan – near  
+sEr – present together  
+mezhugAy – like wax  
+ulagil – in this world  
+thirivEnO – will grieve?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazing lord who spread your one divine foot to keep the whole earth which is with the ocean, to be underneath it and measured and touched all of the higher world with the other foot! Will I grieve in this world to see you at all times like wax which is present together with fire?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAy Or adi vaiththu* – Did the worldly people grieve to have your divine feet placed on their heads? Did you not do that without discriminating between vaSishta (most learned) and chaNdALa (most downtrodden), purely out of your grace?
+- *pAy Or adi vaiththu* – Spreading one divine foot.
+- *adhan kIzh* – underneath that foot.
+- *paravai nilam ellAm thAy* – All of the world which is surrounded by ocean. thAvi – scaled, measured. He did not just do it out of his sankalpam (vow/will), but physically scaled by spreading his divine feet and measured the same. He is as said in thiruchchandha viruththam 32 “*parakka vaiththu aLandhu koNda paRpapAdhan*” (the one with lotus foot who spread it to measure).
+- *Or adiyAl ellA ulagum thada vandha* – Extended the other divine foot up to brahma lOkam and touched it.
+- *ellA ulagum* – all worlds in between \[earth and brahma lOkam\].
+- *thada vandha* – like how southerly wind gently caresses.
+- *mAyOn* – One who shows great love to touch his own belongings.
+- *unnaik kANbAn varundhi* – Why are you making me pray in my case? Have we changed roles \[before you were desiring to touch everyone, now you are making me pray to be touched by you\]?
+- *enai nALum* – at all times. The short period in between the day AzhwAr was blessed with “*mayarvaRa madhi nalam*” and the day he attains the goal \[reaching paramapadham\]. This short period looks like lengthy period, the time span before emperumAn tried to catch AzhwAr as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *thIyOdu udan sEr mezhugAy* –  I am neither getting finished by entering into fire nor staying away and being safe; I am melting and grieving. Melting and grieving out of internal experience and due to lack of external (physical) experience. As the *nasai* (desire to attain) makes him grieve, *Asai* (the extreme situation caused by lack of experience which makes him unable to sustain himself) makes him melt.
+- *ulagil thirivEnO* – Unable to either be finished or survive happily, I am grieving here like a yAthanASarIram (the subtle body) which is tormenting in hell.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ ताळ् परप्पि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४५ - ११</summary>
 
 ताळ्ब रप्पिमण् वदाविय ईसऩै,  
@@ -34,7 +33,7 @@ and the world will praise them:
 तिरुवडियन्नु विस्तरिसि, भूमियन्नु अळॆदुकॊण्ड सर्वेश्वरनन्नु विस्तारवाद उपवनगळ तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) स्तुतिसिद मातुगळाद सातियिल्लद ऒन्दु साविरदल्लि ई हत्तन्नु बल्लवरु निजवाद बाळ्वॆयन्नु पडॆदुकॊण्डु, लोकवॆल्लवू हॊगळुवन्तॆ बाळुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 **विस्तीर्याङ्घ्रि-युगं** समस्त-भुवनं **सङ्क्रान्तवन्तं** प्रभुं  
 **प्रोद्दिश्य** +आयत-वृक्ष-षण्ड-कुरुका-राजच्--**छठारीरिते** ।  
@@ -44,9 +43,10 @@ and the world will praise them:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-तालपरप्पि  
-विस्तीर्य पादतलमप्यवनीं प्रमातु- श्रीवेङ्कटाचलपतेरशठकोपनाम्ना स्तोत्रा कृते विदुरिदं दशकं सहस्रे ये ते तु यान्ति पदवीं भुवनप्रशस्ताम् ॥  
-अथ तृतीयशतके
+[[विस्तीर पादतलमवनीं प्रमातु.|विस्तीर्य पाद-तलम् अप्य् अवनीं प्रमातुं]]  
+श्री-वेङ्कटाचल-पतेश् [[शृतकोपनामा|शठकोप-नाम्ना]] ।  
+स्तोत्रा कृते विदुर् इदं दशकं [[सहस्र|सहस्रे]]  
+ये ते तु [[या|यान्ति]] पदवीं भुवन-प्रशस्ताम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -256,22 +256,9 @@ World-wide fame and (everlasting) opulence.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। ताळ्-पादगळन्नु, परप्पि-विस्तरिसि, मण् - भूमियन्नु, ताविय-अळॆदुकॊण्ड, ईशनै - सर्वॆश्वरनन्नु, नी-उन्नतवाद, फोटल्-वृक्षषण्डगळुळ्ळ, कुरुकूर् – श्री कुरुका पुरिगॆ निर्वाहक राद, शडकोर्प-नमा ारु, तॊल्-हेळिद (रचिसिद), के इल् असदृशवाद, आयिरत्तु - सहस्रपद्यमालॆयॊळु, इप्पत्तुम् – ई दशकवन्नु, वल्लवर् - तिळिदवरु, वा - कैङ्कय्य साम्राज्यवन्नु, ऎय्दि-हॊन्दि, लम् - लोकवॆल्ला, पुक - स्तोत्रमाडु वन्तॆ, वार्- बाळुवरु.
+**[[प्र।|प्र॥]]** ताळ् - पादगळन्नु, परप्पि - विस्तरिसि, मण् - भूमियन्नु, ताविय - अळॆदुकॊण्ड, ईशनै - सर्वेश्वरनन्नु, नी - उन्नतवाद, फोटल् - वृक्ष-षण्डगळुळ्ळ, कुरुकूर् – श्री-कुरुकापुरिगॆ निर्वाहकराद, शडकोर्प - नम्माऴ्वारु, तॊल् - हेळिद (रचिसिद), के इल् - असदृशवाद, आयिरत्तु - सहस्र-पद्य-मालॆयॊळु, इप्पत्तुम् – ई दशकवन्नु, वल्लवर् - तिळिदवरु, वा - [[कैङ्कय्य|कैङ्कर्य]]-साम्राज्यवन्नु, ऎय्दि - हॊन्दि, लम् - लोकवॆल्ला, पुक - स्तोत्रमाडुवन्तॆ, वार् - बाळुवरु.
 
-ता॥ (ई दशकद पठनफलवन्नु सूचिसुत्तारॆ.) सकल लोक गळू उद्बविसुवन्तॆ तन्न पादगळन्नु विस्तरिसि प्रपञ्चवन्नॆल्ला अळॆद सर्वॆश्वरनाद श्री वेङ्कटाचलपतियन्नु स्तोत्रमाडुवुदक्कागि श्री शठारिमुनिवररु रचिसिद सहस्र पद्य मालॆयॊळु ई दशकवन्नु बल्लवरु भुवनप्रशस्तवाद कैङ्कर साम्राज्यवं पडॆदु बाळुवरु. 
-तृतीय दशक. 
-(3-ev-2011)- 
-सर्वत्र सर्वसमये सकलास्ववस्था- 
-स्वभ्यर्थय्र निखिलदास्यरसान्मुनीन्ह ४ । श्रीवेटाद्रिनिलय परस्य पुंसॆ निमशीलगुणमनद तीये ॥ 
-( द्र-उ-ता-र 11) 
-265 
-स्थानोत्कर्षात्तु दीपं श्रमहरवपुषं स्वा पाप्त भूषं तेजिष्ठचयोगात् प्रणमितभुवन पावनं सन्नतानाम् । प्रार्ह स्थानमं कःप्रशमनविषयं बन्धविच्छेदिपादं 
-भेजे शीघ्राभियानक्षमशुभवसतिं अमृतार्चाभिमुख्यव ॥ 
-(ई तृतीयदशकद सारांश)- 
-ई मूरनॆय दशकदल्लि श्री शठारिमुनिवररु सर्वदेश सर्व काल सर्वावस्थॆगळल्लि सकलविध कैङ्करगळन्नू श्री वेङ्कटाचल पतिय चरणारविनयुगळदल्ले माडबेकॆन्दु प्रार्थिसि, नित्यसूरिगळू कूड इल्लिये बन्दु सेविसुत्तिरुवुदरिन्द ऎल्लरू ई पर्वतद सानु प्रदेशवन्ने भजिसि कृतार्थरागिरि ऎन्दु उपदेशिसि इरुत्तारॆ. 
--94:0:56+ 
-266 
-तृतीय शतक.
+**ता॥** (ई दशकद पठन-फलवन्नु सूचिसुत्तारॆ.) सकल-लोकगळू [[उद्बविसुवन्तॆ|उद्भविसुवन्तॆ]] तन्न पादगळन्नु विस्तरिसि प्रपञ्चवन्नॆल्ला अळॆद सर्वेश्वरनाद श्री-वेङ्कटाचल-पतियन्नु स्तोत्रमाडुवुदक्कागि श्री-शठारि-मुनिवररु रचिसिद सहस्र-पद्य-मालॆयॊळु ई दशकवन्नु बल्लवरु भुवन-प्रशस्तवाद [[कैङ्कर|कैङ्कर्य]]-साम्राज्यवं पडॆदु बाळुवरु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -279,5 +266,170 @@ World-wide fame and (everlasting) opulence.
 \(i\) This decad sings the glory of the Lord at Tiruvēṅkaṭam and yet, it has been made out, in this end-stanza, that the decad extols the greatness of the Lord, Who, in His incarnate form as Trivikrama, spanned the entire universe. Our great Ācāryas hold that there is perfect identity between these two forms of the Lord. The Lord keeps standing at Tiruvēṅkaṭam to secure all His subjects under His patronising feet and so did Trivikrama, setting His feet on all and sundry, without distinction of high and low, rich and poor, Saint and debauchee. The Lord at Tiruvēṅkaṭam is also quite at home with the hunters and monkeys.
 
 \(ii\) *Everlasting opulence*: This denotes the eternal service in Heaven, both body and mind being lovingly attuned to it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr explains “those who practice this decad, will get all kinds of kainkaryams desired by me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains acquiring the wealth of kainkaryam as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr explains “those who practice this decad, will get all kinds of kainkaryams at the divine feet of thiruvEnkatamudaiyAn as desired by me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAL – divine feet  
+parappi – spread  
+maN – earth  
+thAviya – measured  
+Isanai – sarvESvaran  
+nIL – high (well-grown)  
+pozhil – having gardens  
+kurugUr – leader of AzhwArthirunagari  
+SatakOpan – nammAzhwAr  
+sol – mercifully spoken by  
+kEzh – match  
+il – not having  
+Ayiraththu – thousand pAsurams  
+ippaththum – this decad also  
+vallavar – one who can recite (along with meditating upon the meanings)  
+vAzhvu – the glorious wealth of kainkaryam (which AzhwAr prayed for)  
+eydhi – attain  
+gyAlam – the whole world  
+pugazh – praise  
+vAzhvar – live gloriously (in such servitude)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having high (well-grown) gardens mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in this thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAL parappi maN thAviya Isanai* – AzhwAr glorified sarvESvaran who measured the rough terrain of earth that has forests and mountains, with his tender divine feet, like spreading soft flowers over a rough surface. But when asked “Did he not glorify thiruvEnkatamudaiyAn \[why speak about vAmana/thrivikrama here\]?”, AzhwArs have mercifully glorified thiruvEnkatamudaiyAn as vAmanan as in periya thirumozhji 1.10.4 “*koNdAy kuRaLAy nilam IradiyAlE viN thOy sigarath thurvEnkatamEya aNdA*” (Oh God of gods thiruvEnkatamudaiyAn who is residing in thiruvEnkatam which has very tall peaks! you accepted the world by measuring them with your divine feet as a dwarf), thiruvAimozhi 6.10.6 “*maN aLandha iNaith thAmaraigaL*” (the divine lotus feet \[of thiruvEkankatamudaiyAn\] which measured the earth) and in periya thirumozhi 5.8.9 “*ulagam aLandha ponnadiyE adaindhuyndhu*” (reached the golden feet that measured the world and got uplifted); Also seeing at his posture which welcomes everyone to take shelter of his divine feet \[like thrivikrama\] and because he gives himself to forest and monkeys \[the simplicity which is a quality of vAmana\], thiruvEnkatamudaiyAn is explained as SrI vAmana.
+- *nIL pozhil* … – Mercifully composed by nammAzhwAr who is the leader of AzhwArthirunagari which has well-grown shade-giving trees like a shelter for the divine feet which mercifully measured the world.
+- *kEzhil Ayiram …* – kEzh – oppu (match). Those who can recite this matchless decad. The speciality of this decad is due to it being the decad where AzhwAr prays for the kainkaryam that is suitable for the true nature of the AthmA.
+- *vAzhvar vAzhvu eydhi* – Instead of it being just a desire/dream, AzhwAr‘s desire of the wealth of servitude will materialize \[for those who recite this decad\] and they will enjoy the same.
+- *gyAlam pugazhavE – vAzhvar* – \[They will also be glorified\] Like whole of ayOdhyA praised lakshmaNa “How special iLaiya perumAL (lakshamaNa) is! What great kainkaryam he got \[to serve SrI rAma\]!”.
+
+Also explained as,
+
+- *vAzhvu eydhi – gyAlam pugazha – vAzhvar* – Unlike glorifying a wealthy person even though his cruelty may still be in the heart, just to earn their livelihood, those who recite this decad will glorify emperumAn with great love \[after attaining great kainkaryam\], thinking “We are fortunate to glorify emperumAn! what a life we have!”. Not just the most knowledgable persons, everyone one will affectionately glorify such devotees \[who practice this decad\].
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr longed to perform all kinds of kainkaryams to the divine feet of thiruvEnkatamudaiyAn at all times in all forms.
+- In the second pAsuram, when asked “Is that not done in the special abode of paramapadham?”, he replied “Even those residents of paramapadham come here and serve him. So, we too can get that here”.
+- In the third pAsuram, he said “If he can give himself to those who are filled with good qualities (nithyasUris – eternally free souls), why would not he give himself to those who are filled with defects (samsAris – worldly people)?”.
+- In the fourth pAsuram, he said “Giving himself to those nithyasUris is nothing great for him in comparison to giving himself to me”.
+- In the fifth pAsuram,  he said “Giving himself to me is not something great, when he cannot find anyone lower than me”.
+- In the sixth pAsuram, he said “as we engage in servitude towards him, our hurdles will be naturally eliminated”.
+- In the seventh pAsuram, he said “thirumalai AzhwAr (divine hill) himself will bestow this kainkaryam to us”.
+- In the eighth pAsuram, he said “this thirumalai AzhwAr would eliminate our hurdles and also will bestow himself to us”.
+- In the ninth pAsuram,  AzhwAr said “is thirumalai AzhwAr required to do this? relationship to the one who is related to thirumalai AzhwAr (i.e., thiruvEnkatamudaiyAn) is sufficient”.
+- In the tenth pAsuram, he said “Since the lord himself desires for thirumalai, all the servants of the lord should also take shelter of thirumalai”.
+- In the end, he explains the result and concludes the decad.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr explains acquiring the wealth of kainkaryam as the result of this decad.
+
+*thAL parappi maN thAviya Isanai*  
+*nIL pozhil kurugUrch chatakOpan sol*  
+*kEzhil Ayiraththu ippaththum vallavar*  
+*vAzhvar vAzhveydhi gyAlam pugazhavE*
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having high (well-grown) gardens, mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in these thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+ग्यारहवाँ पासुरं: इस तिरुवाइमोळि(इन दस पासुरों) का फल, कैंकर्य श्री (कैंकर्य करने हेतु धन) की प्राप्ति की बात हमे यहाँ आळ्वार अनुग्रह करतें हैं। 
+
+*ताळ परप्पी मण ताविय ईसनै *  
+*नीळ पोळिल कुरुगूर चटकोपन* *सोल *  
+*केळिल आयिरत्तु इप्पत्तुम वल्लवर *  
+*वाळ्वर वाळवेइदि ज्ञालम पुगळवे *
+
+अपने दिव्यचरणकमलों से भूमि को नापने वाले सर्वेश्वर के विषय में, प्रचुर उद्यानों से भरे आळ्वारतिरुनगरी के नायक नम्माळ्वार द्वारा अनुग्रहित (दिए गए) इन अद्वितीय हजार पासुरों के अंतर्गत जो इन दस पासुरों के अर्थों को समझकर एवं उनका ध्यान करते हुए दोहराएंगे, उनको कैंकर्य श्री प्राप्त होगी (कैंकर्य करने हेतु धन जिसकी आळ्वार ने प्रार्थना की)। पूरे दुनिया में वें यशस्वी (दासत्व केलिए) हो कर जीयेंगे ।  
+
+अडियेन प्रीती रामानुज दासि
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴिक्कुप् पलमाग कैङ्गर्यश्री किडैक्कुम् ऎऩ्बदै अरुळिच्चॆय्गिऱार्।
+
+*ताळ् परप्पि मण् ताविय ईसऩै*  
+*नीळ् पॊऴिल् कुरुगूर्च् चडगोबऩ् सॊल्*  
+*केऴिल् आयिरत्तु इप्पत्तुम् वल्लवर्*  
+*वाऴ्वर् वाऴ्वॆय्दि ञालम् पुगऴवे*
+
+तिरुवडिगळैप् परप्पि पूमियै अळन्दुगॊण्ड सर्वेच्वरऩै, उयर्न्द सोलैयैयुडैय आऴ्वार्दिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द ऒप्पिल्लाद आयिरम् पासुरङ्गळुळ् इन्दप् पत्तु पासुरङ्गळैयुम् अर्त्तत्तुडऩ् सॊल्ल वल्लवर्गळ् कैङ्गर्य साम्राज्यत्तैप् पॆऱ्ऱु उलगम् पुगऴुम्बडि अडिमै सॆय्दु वाऴप्पॆऱुवार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ११- ई पासुरदल्लि आऴ्वार् कैंकर्यवन्ने ऐश्वर्यवागि पडॆयबेकु ऎंदु हेळुत्तारॆ.
+
+ताळ् परप्पी मण् ताविय ईसनै  
+नीळ् पॊऴिल् कुरुगूर्च चटकॊपन् सॊल्  
+केऴिल् आयिरत्तु इप्पत्तुम् वल्लवर्  
+वाऴ्वर् वाऴ्वेय्दी ज्ञालम् पुगऴवे॥
+
+पुष्टियागि बॆळॆद वनगळन्नु हॊंदिरुव आऴ्वार्तिरुनगरिय नायकनाद नम्माऴ्वार् करुणॆयिंद नमगॆ सर्वेश्वरन बग्गॆ हेळिद्दारॆ. तिरुवाय्मॊऴिय साविर पासुरगळल्लि ( श्लोक) ई पदिगवन्नु कूड ( decad) पठिसुवरु ( आऴ्वार् बेडिकॊंडंतॆ)महत्व कैंकर्यद ऐश्वर्यवन्नु प्राप्तिगॊंडु अद्भुतवागि ( इंतह सेवकतनदिंद) इडी जगत्तिन प्रशंसॆयन्नु पडॆदु बाळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-**  ई पदिगं फलितंगा कैंकार्य संपदनु संपादिंच गलमनि आळ्वारु विवरिस्तुन्नारु.
+
+ताळ्‌ परप्पि मण्‌ ताविय ईशनै  
+नीळ्‌ पॊळिल् कुरुगूर् च्चडगोपन् शॊल्  
+केळिल्‌ आयिरत्तु इप्पत्तुं वल्लवर्  
+वाळ्वर्  वाळ्वॆय्दि ज्ञालं पुगळवे
+
+ई वॆय्यि पासुरमुललो आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार्लु, तन दिव्य पादालतो मुल्लोकालनु कॊलिचिन सर्वेश्वरुनि वर्णिस्तुन्नारु; ई पदिगान्नि पठिंचगलिगे वाळ्ळु (अर्थालनु ध्यानिंचडंतो पाटु), अद्भुतमैन कैंकार्य संपदनु पॊंदुतारु, ई प्रपंचं मॊत्तंलो प्रशंसिंपबडुतू अद्भुतंगा जीविस्तारु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ अडिहळ् कैतॊऴुदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५१ - ०९</summary>
 
 अडिगळ् कैदॊऴु तलर्मेल्  
@@ -18,7 +17,7 @@ title = "०९ अडिहळ् कैतॊऴुदु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चरणौ कराभ्यां प्रणम्य पुष्पोपरि स्पन्दमाना हंसाः !, प्रातः शङ्ख-घोष-युक्ते तिरुवण्वण्डूरि नित्यं वसन्तम् । कठिन-मायं कृष्णं [[दीर्घव्या- मोहशालिनं|दीर्घ-व्यामोह-शालिनं]] दृष्ट्वा, उग्र-प्रबल-पापिष्ठाया मम समूहं [[ब्रत|ब्रूत]] वेषं स्वीकृत्यैव । ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ Talk to him secretly and tell him how I am suffering:”
 हूवुगळ मेलॆ सुळिदाडुव हंसगळे, अरुणोदयदल्लि शङ्खवन्नु बारिसुव तिरुवण् वण्डूरिनल्लि नॆलसिरुव अद्भुताश्चर्यगळन्नु माडुववनू, परमाकर्षककारियू इरुव भगवन्तनन्नु कण्डु, कडुपापियाद नन्नन्नु कुरितु एकान्तवागि हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हस्ताभ्यां प्रणिपत्य पाद-युगले पद्माग्र-सञ्चारिणो
 हंसाः ! प्रातर् उदार-शङ्ख-मुखर-श्री-भृङ्ग-पुर्यां स्थितम् ।
@@ -99,13 +98,13 @@ Where, at day-break, sweet strains from the conch could be heard.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन हंसान् प्रति रहसि "न कश्चिन् नापराध्यति" (रा॰ यु॰ ११६.४४) इति वदन्त्या अग्रे मम व्यापारान् ज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 चरणौ कराभ्यां प्रणम्य - तेन विस्मर्तुम् अशक्य-व्यापारं कृत्वा ऽस्य ब्रूतेत्य् अनेनान्वयः । यूयं विस्तृततया वदेत सो ऽन्यपरस् तिष्ठेत्, एवं न वक्तव्यम्; श्रवणं यथा [[प्राप्नुया- तथा|प्राप्नुयात् तथा]] कृत्वा वदत । आगमन-विलम्ब-मात्रेण, वस्तु वस्त्वन्तरं न भवेत् । आगन्तुके प्रणयित्वे किल कानिचिच् च्यवेरन्, स्वरूपान्तर्गतायाः कृपायाः च्युतिर् नास्ति किल । सा सत्ता-पर्यन्तं तिष्ठेत् किल । पुष्पोपरि स्पन्दमाना हंसाः - मयि पुष्पाद् बिभ्यत्यां स्थितायाम्, युष्माकं पुष्पे पादयोः प्रीत्या ऽवस्थितिर् अनुरूपा किम् ? मयि भूमौ शयानायाम्, युष्माकम् इदं भोगे पर्यवस्येत् किम् ? ममापि मृदु-कुसुम-शय्या यथा सुसहं स्यात् तथा कुरुत चेद् युष्माकम् इदं भोगः स्यात् । पुष्पोपरि स्पन्दमाना हंसाः - युष्माकं व्यापारेण सो [[ऽनगागत्य|ऽत्रागत्य]] स्थातुं न शक्नोति । युष्माकं मेलनाकरणे स्वरूपं न सिद्धयेत् । एवञ्च सति [[मर्मतदवस्थितेः|मम तद्-अवस्थितेः]] प्राप्तिर् अस्ति किम् ? संश्लेषेण पुष्पे स्पन्दमाना हंसाः ! । प्रातर् इत्यादि - प्रस्थाने कृते शङ्ख-ध्वनिः श्रोत्रं प्राप्नोति खलु । अत्रेव न भवति तत्र तत्राप्य् अत्रेव चेत् स नागच्छेत् किम् ? । प्रातः शङ्ख-घोष-युक्ते तिरुवण्वण्डूरि - दिवसो रात्रिश् च भूत्वा भोस् तत्र ग्रामे वर्तते । 'ऋतून् बहून्' (रा॰ आ॰ ३७.१८) इति उक्त-प्रकारेण कालं विभज्य तत्तत्-कालानुरूपोपकरणैर् हि सो ऽनुभवति; अन्यथा ऋतून् इति न ब्रूयात् । [[वत्सरानित्यमिधान|वत्सरान् इति अभिधानं]] सूचितं स्यात् । प्रातः शङ्ख-घोष-युक्ते - प्रभात-शून्य-रात्रिः किल अस्याः आश्वास-स्थाने । तिरुवण्वण्डूरि नित्यं वसन्तम् - अप्रभाते ग्रामे मां निहितवान्, सुप्रभाते ग्रामे स्वयम् अतिष्ठत् । स यत्र वास-स्थले तिष्ठेत्, तत्र सुप्रभातम् एव किल । 'दिवसम् अपश्यं नारायणम् अपश्यम् ' (द्वि॰ तिरु॰ अ॰ ८१) | कठिन-मायम् - आश्रित-विरोधि-निरसन-स्थले नेत्रेण न पश्येत् तथा [[विधाश्वर्यवन्तम्|विधाश्चर्यवन्तम्]] । कृष्णम् - आश्रितानां परतन्त्रतया स्थित्वा स्वात्मानं ददानम् । दीर्घ-व्यामोह-शालिनम् - सर्वं कृत्वापि, 'किमपि नाकरवम्' इति व्यामोह-शालिनम् । अथवा, कठिन-मायम् इति - स्व-विश्लेषं प्राप्तानां दुःखाज्ञान-हेतु-क्रौर्यवन्तम् इत्य् अर्थः । कृष्णं दीर्घ-व्यामोह-शालिनम् - भव्यत्वं कादाचित्कम्, परत्वम् एव भोः । अधिकं भवति । किञ्च सौलभ्यं च अपेक्षया न अकरोत्, किन्तु बाधितुं मां कृतं कर्म । उग्र-प्रबल-पापिष्ठाया मम - लौकिक-स्वभावाभाव-प्रयोजकं पापम् अकरवम् । अन्येषां कर्म भगवत्-प्रत्यासत्त्या अपगच्छेत्, प्रत्यासत्तेर् बाधकता-प्रयोजकं पापम् अकरवम् । समूहम् [^27_3] - एकं महाभारतं किल । ब्रूत ।
 
@@ -121,7 +120,7 @@ Where, at day-break, sweet strains from the conch could be heard.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुछ हंसों के प्रति, एकान्त में 'अपराधी कौन नहीं है?' यह कहने वाली श्रीजी के सामने उन्हें मेरी दशा को बताना, यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -188,5 +187,93 @@ When the Lord is alone with His consort, all the attendants having dispersed aft
 *At the feet*.
 
 Getting hold of the Lord’s feet is the surest way of evoking
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki tells some swans “When you reach thiruvaNvaNdUr and see him, instead of informing my state to him in public, do it in private”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends some distinguished swans towards emperumAn who is very attached to his devotees.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki tells some swans “You inform him my state in private with the presence of the one \[SrI mahAlakshmi\] who says ‘*na kaSchinnAparAdhyathi*‘ (who does not commit mistakes?)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(due to the pride of flying high)  
+alar mEl – on flower  
+asaiyum – swaying due to the blowing wind, as those who sleep on a mattress  
+annangAL – Oh swans!  
+vidivai – highlighting the sunrise  
+sangu – conch  
+olikkum – blowing  
+thiruvaNvaNdUr – in thiruvaNvaNdUr  
+uRaiyum – one who resides  
+kadiya – being firm on his interests overcoming the opponent \[devotees\]  
+mAyan thannai – having amazing activities which capture the opponent  
+kaNNanai – having great obedience towards such opponents who were captured  
+nedu mAlai – having great attachment which is the cause for his such actions  
+kaNdu – seeing him humbly instead of manifesting your supremacy  
+adigaL – towards his divine feet  
+kai thozhudhu – engaging in devotional activities  
+kodiya – very pitiable  
+val – very strong  
+vinaiyEn – I who am having sin in the form of this love \[towards him\], my  
+thiRam – in my matter  
+vERu koNdu – in a private location  
+kURumin – inform him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who are swaying on the flower due to the blowing wind, as those who sleep on a mattress! emperumAn who is firm on his interests overcoming the opponent \[devotees\], having amazing activities which capture the opponent and having great attachment which is the cause for his such actions, is in thiruvaNvaNdUr where the sunrise is highlighted by the blowing conch; on seeing him, humbly engage in devotional activities towards his divine feet instead of manifesting your supremacy, in a private location, inform him about me who am having very pitiable and strong sin in the form of this love. By this, the greatness of the birth of gatakas (AchAryas) and their pride due to the distinguished union with emperumAn are implied.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adigaL kai thozhudhu* – Worshipping his lotus feet with the hands. Performing service which he cannot refuse.
+- *adigaL kai thozhudhu – kURumin* – Inform him so that both you and him are focussed on the subject instead of looking elsewhere. So what if he delayed his arrival, he will not become someone else. He may be little bit careless due to the romantic quarrel, but there is no lacking in his natural compassion. That will remain in him forever.
+- *alar mEl asaiyum annangAL* – While I am longing for the flower \[from emperumAn\], does it fit for you to enjoy staying on the flower? While I am suffering staying on the ground, will you derive pleasure on the flower? Only if you unite me with emperumAn on his flower like soft mattress, you will have real joy.
+- *alar mEl asaiyum annangAL* – By your deed, he cannot avoid arriving here. You will not be your true self, if you don’t unite us together. This being the case, is it apt for me to suffer like this? Oh swans who are swaying due to being together on the flower!
+- *vidivai …* – As you set out to go there, you will hear the sound of the blowing conch. There in thiruvaNvaNdUr, it is unlike here \[here the night is stretching too long and hence there is no sound of conch\], and if it is similar there to here, wouldn’t he have come? vidivai – during every sunrise.
+- *vidivai sangolikkum thiruvaNvaNdUr* – In thiruvaNvaNdUr, both day and night are seen. As said in SrI rAmAyaNam bAla kANdam 77.26 “*ruthUn bahUn*” (different seasons), emperumAn is enjoying different aspects matching the different seasons with different tools fitting the grand assembly there; sage vAlmeeki could have said “vathsarAn” (years) but he said “ruthUn” to indicate the variegated enjoyment for different seasons.
+- *vidivai sangolikkum* – The abode of parAnguSa nAyaki is having dawn-less night.
+- *thiruvaNvaNdUr uRaiyum* – He placed me in the place where there is no dawn; and he remains in a place where there is dawn. Where he is, there will be dawn. It is said in iraNdAm thiruvandhAdhi 81 “*pagal kaNdEn nAraNanaik kaNdEn*” (I saw the dawn, and I saw nArAyaNan).
+- *kadiya mAyan thannai* – One who has amazing skills in destroying the enemies of his devotees.
+- *kaNNanai* – one who gives himself to his devotees by being their servitor.
+- *nedumAlai* – one who has so much love thinking “I have done nothing for my devotees” even after doing so much. Alternative explanation \[bhattar’s view\] – kadiya mAyan implies the one who is cruel not to know about the suffering of those who are in separation from him.
+- *kaNNanai nedumAlai* – Humility/obedience is present at times, but supremacy is present at all times. Now, even his assuming of humble form is not done naturally, but only done to hurt me.
+- *kodiya val vinaiyEn* – I have committed sins which no one else have committed in this world. The sin of others will be removed by getting close to bhagavAn, but I have committed such a great sin that close proximity to bhagavAn ended up tormenting me \[in separation\].
+- *thiRam* – my situation is like mahAbhAratham \[so big to explain\].
+- *kURumin vERu koNdE* – Don’t tell him in the assembly where he may not hear it, but tell him privately. That is, inform him where he and SrI mahAlakshmi, both are present. That is – AzhwAr always addresses perumAL and pirAtti together as seen in thiruvAimozhi 6.8.10 “*en thirumArvaRkkennai*” (me who is for my lord who has SrI mahAlakshmi in his chest), thiruvAimozhi 1.4.7 “*en thirumAlArkku en pizhaiththAL*” (What wrong she did towards my lord who is the lord of SrI mahAlakshmi) and in thiruvAimozhi 9.7.6 “*mAdharaith tham mArvagaththE vaiththArkku*” (for the one who has SrI mahAlakshmi in his chest).
+- *vERu koNdE – kURumin* – As said in SrI rAmAyaNam AraNya kANdam 15.6 “*sIthA samaksham kAkuthstham*” (lakhmaNa spoke to SrI rAma, in the presence of sIthA), please inform this message in the presence of the one who will make it happen. Inform him where he is along with the one \[SrI mahAlakshmi\] who will give him good advice.
+</details>
 </details>
 </details>

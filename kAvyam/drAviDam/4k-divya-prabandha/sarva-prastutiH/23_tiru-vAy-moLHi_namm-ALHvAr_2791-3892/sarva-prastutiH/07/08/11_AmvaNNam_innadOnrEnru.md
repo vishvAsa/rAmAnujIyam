@@ -1,7 +1,6 @@
 +++
 title = "११ आम्वण्णम् इन्नदॊन्रॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४० - ११</summary>
 
 आम्वण्णम् इन्नदॊन्रॆन्रु अरिवदरिय अरियै  
@@ -14,7 +13,7 @@ title = "११ आम्वण्णम् इन्नदॊन्रॆन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भवत्-स्वभावो ऽयम् इति ज्ञातुम् अशक्यं हरिम्, भवता स्वभावेन कुरुकापुरी-शठकोपेन ज्ञात्वोक्ते । उचित-स्वभाव-सुन्दर-द्राविडानाम् एतस्मिन् [[सहस्र एतद्दशकम्|सहस्रे एतद्-दशकम्]], सत्-स्वभावेन वदन्तः पर्याप्ताः स्वेषां सर्वदा ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will be always his dear devotees.
 रागुत्तारॆ. “भगवन्तनिगॆ इन्थद्दे रूप, गुण मुन्तादम निर्दिष्टवागि इरुमदॆन्दु यारिन्दलू तिळि यलु अशक्यनाद सर्वेश्वरनाद हरियन्नु कुरुहूर् नगरियल्लिरुव शटगोपनु भगवन्तनिरुव वास्तवस्थितिय रूप, गुण मुन्ताद प्रकारगळन्नु अवनिरुवन्तॆये अरितु हाडिद सुन्दरवाद साविरपद्यगळल्लि हत्तुपद्यगळ ऒन्दु गुच्छवाद ई पद्यगळन्नु तमगॆ साध्यवाद विधदल्लि शक्त्यनुसार पठिसबल्लवरु तम्म उद्धारदल्लि ऎन्दू कृतार्थरागुवरु”. ऎन्नुत्तारॆ. आऴ्वाररु. इदु ई हत्तु पद्यगळ फलश्रुति. भगवन्तन रूप, स्वभाव, गुण इवॆल्ल केवल ऒन्दे प्रका रद्दागि निर्दिष्टवागि हीगॆ ऎन्दु हेळलागदु ऎम्बुदेनो निजवे असङ्ख्यात गुणगळन्नू रूप वन्नू हॊन्दिदवनुअवनु. आदरॆ, आऴ्वाररु तम्म दिव्यदृष्टियिन्द भगवन्तन साक्षात्कार माडि कॊण्डवरु. अदू विविधरूपगळल्लि कण्डुकॊण्डवरु. नाल्कुविधवाद व्यूहगळल्लियू भगवन्तनन्नु नोडि, आनन्दपट्टवरु. परवासुदेवनागियू, क्षीराब्धिशयननागियू, विभावावतारगळल्लि, वामन, त्रिविक्रम, नारसिंह, राम, कृष्ण, मुन्तागियू, दिव्यदेशगळल्लिरुव अर्चामूर्तिगळागि यू स्वामियन्नु दर्शिसिदवरु. ताविद्द हुणसेमरद पॊटरॆयिन्दले इदन्नॆल्ल कण्डु, ई पद्य गळन्नु हाडिदवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सस्यादेवं|स स्याद् एवं]]-विध इति सुनिश्चित्य दुर्गं हरिं तं
 ज्ञात्वा तत् तादृग् इति [[कुरुकाधीशठ|??]]-द्विट्-प्रणीते ।
@@ -98,7 +97,7 @@ Will for ever enjoy undiminished, the bliss divine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, तस्यानुरूपतया सूरिणोक्ते गाथानां सहस्रे एतद्-दशकं यथा-शक्ति वक्तुं शक्ताः सर्वदा कृतकृत्या इत्य् आह ।
 
@@ -106,7 +105,7 @@ Will for ever enjoy undiminished, the bliss divine.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 '[[भवन् स्वभाव|भवत्-स्वभाव]]' इत्यादि - एतादृशैक-स्वभाववान् इति प्रकारेण केनापि [[ज्ञातुमशक्य- तया|ज्ञातुम् अशक्यतया]] स्थितं सर्वेश्वरम् उद्दिश्य काव्यं गीतम् । "यतो वाचो निवर्तन्ते" इति वेदा अपि यतो निवृत्तास् तं किलोक्तवान् । स्वभावेनेत्यादि - तस्यानुरूपं यथा स्यात् तथा सूरिणोक्ते । ज्ञातुम् अशक्यं हरिम् इत्य् उक्तं चेद् भवता स्वभावेन कथनं नाम कथम् ? व्याहतं किल् इति चेत्, ज्ञात्वोक्ते - तेनाज्ञान-निवृत्तिमत्यानन्दस्य अनुगृहीतत्वाद् अयम् उक्तवान् । स्वयत्नेन ज्ञातुं विचारे कृते हि - अशक्यम् इत्य् उक्तम् तेन दत्तेन ज्ञानेन जानतां न्यूनता नास्ति किल । [[पिधाय तं ज्ञाता स्या९ ' दित्यधिक्षिपति|पिधाय त्वां ज्ञाता स्याम्' इत्य् अधिक्षिपति]] स्वयत्नेन ज्ञातुं विचारयतः किल । उचित-स्वभाव-सुन्दर-द्राविडानाम् -- तस्यानुरूपाभिः सुन्दराभिर् वाग्भिर् इत्य् अर्थः; अनुरूपैश् छन्दोभिर् युक्तानां, सर्वाधिकारत्व-रूप-स्वभाववतां द्राविडानाम् इत्य् अर्थः । अथवा, स्वभाव-शब्देन ध्वनिर् उच्यते, समीचीन-ध्वनि-युक्तानां द्राविडानाम् इत्य् अर्थः । [[सत्स्वमावेन|सत्-स्वभावेन]] वदन्तः --- पश्चात्, एतद्-वदद्भिर् अपि अज्ञान-निवृत्तिमत्यानन्दं प्राप्तस् तस्यानुरूपाभिर् वाग्भिर् वक्तव्यं किम् ? इति चेत्, तान्य् आवश्यकानि सर्वाणि सूरेर् एव, एतेषां स्वेषां यथा-शक्त्य्-अभिधानम् अलम् । पर्याप्ताः स्वेषां सर्वदा - तेषाम् एतदात्मावस्थिति-पर्यन्तम् [[ईश्वर- प्रकोष्टजलं|ईश्वर-प्रकोष्ठ-जलं]][^8_11_2] नापेक्षितं, सूरि-परिग्रह एव अलम् । सर्वदा स्वस्य स्वस्य स्वयमेव पर्याप्तास् तिष्ठेयुः ॥ ११ ॥
 
@@ -116,7 +115,7 @@ Will for ever enjoy undiminished, the bliss divine.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 सङ्गं निवर्त्य मम संसृतिमण्डले मां संस्थापयन् कथमसीत्यनुचोदितेन । आश्र्चर्यलोकतनुतामपि दर्शयित्वा विस्मारितः किल शुचं हरिणाऽष्टमेन ॥ ६८ ॥
@@ -130,7 +129,7 @@ Will for ever enjoy undiminished, the bliss divine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, भगवान् के अनुरूप, श्रीसूरि द्वारा विरचित सहस्रगीति के अन्तर्गत इस दशक का वर्णन करने में समर्थ भक्तजन, सर्वदा कृतकृत्य हो जाते हैं, यह बताया जा रहा है ।
 
@@ -193,5 +192,86 @@ Will for ever enjoy undiminished, the bliss divine.
 \(i\) The Scriptural texts contain many apparent discrepancies, one text seeming to contradict or be at variance with another and only the devout, blessed by the Lord Himself with clarity of vision and understanding, as in the case of Saint Nāmmāḻvār, can reconcile these apparent discrepancies and get at the Spiritual truths, in their correct perspective, shorn of all doubts, deviations and discrepancies.
 
 \(ii\) Those that recite this decad will enjoy the Āḻvār’s grace and be thus assured of an unbroken enjoyment of eternal Divine bliss, without being put to the necessity of direct supplication to the Lord. As Nampiḷḷai puts it, these chanters do not have to drink water off the Lord’s sleeves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr truly knew sarvESvaran who cannot be known by anyone and in any way, and mercifully spoke in an apt way for his greatness in paramapadham, in these thousand pAsarams; AzhwAr says “Those who can recite this decad among such thousand pAsurams, to the extent possible, will be considered as kruthakruthya (one who accomplished the task that needs to be done) always”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Am – apt  
+vaNNam – mode  
+innadhu onRu – of this particular type  
+enRu aRivadhu – to know  
+ariya – one who is difficult  
+ariyai – sarvESvara  
+kurugUrch chatakOpan – AzhwAr who was granted unblemished knowledge and devotion  
+Am vaNNaththAl – truly  
+aRindhu – knew  
+uraiththa – mercifully spoke (matching SrIvaikuNtam’s greatness)  
+vaNNam – poetic meter  
+Am – having  
+oN – having goodness of being pursued by everyone  
+thamizhgaL – in thamizh  
+ivai AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+Am vaNNaththAl – to their ability  
+uraippAr – those who can recite  
+thamakku – for them  
+enRaikkum – for eternal experience  
+amaindhAr – prepared.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr who was granted unblemished knowledge and devotion truly knew sarvESvara who is difficult to be known as “he is in the apt mode of this particular type” and mercifully spoke thousand thamizh pAsurams which are having poetic meter and goodness of being pursued by everyone; those who can recite this decad among those thousand pAsurams, to their ability, will be prepared for eternal experience \[of bhagavath kainkaryam in paramapadham\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Am vaNNam* … – AzhwAr sung sarvESvara who is difficult to be known by anyone as having a particular nature. Even vEdham returned being unable to speak about him \[his qualities\] as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned).
+- *Am vaNNam …* – The pAsurams which are mercifully spoken by AzhwAr matching emperumAn‘s greatness.
+
+When it is said “*aRivadhariya ariyai*” (hari who is difficult to be known), how can it be said “*Am vaNNaththAl uraiththa*” (truly knew and spoke)? Aren’t these contradictory?
+
+- *aRindhu uraiththa* – Because emperumAn granted him unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” and AzhwAr spoke due to that. When someone tries to know emperumAn on his own efforts, emperumAn is difficult to know; but there is no shortcoming when one tries to know emperumAn through the knowledge given by him. Those who try to know emperumAn on their own are only rejected in mudhal thiruandhAdhi 4 “*neRivAsal thanE Ay ninRAnai aindhu* *poRivAsal pOrkkadhavam sAththi – aRivAnAm”* (Would one who closes the doors of five sensory organs which are difficult to close, know emperumAn who is both the path and the goal?)
+- *Am vaNNam oN thamizhgaL …* – Beautiful thamizh \[pAsurams\] which match his greatness; another explanation – thamizh pAsurams having apt poetic meter and goodness of being pursued by everyone. vaNNam – chandhas (poetic meter). Alternative explanation – vaNNam – tone. Pure thamizh pAsurams which are having nice tone.
+- *thamizhgaL ivai AyiraththuL ippaththum* – This decad among the thousand pAsurams in thamizh.
+- *Am vaNNaththAl uraippAr* – Now, would those who recite this pAsurams be also blessed by emperumAn with unblemished knowledge and devotion, and recite them in a manner matching his greatness? No – those requirements are only for AzhwAr; for the others who recite this decad, it is sufficient if they recite them to their ability.
+- *amaindhAr thamaku enRaikkumE* – For them, until eternity, they don’t need the left over water \[prasAdham – grace\] of emperumAn; it is sufficient for them to have the acceptance of AzhwAr. They will remain fully prepared always for the eternal experience.
+</details>
 </details>
 </details>

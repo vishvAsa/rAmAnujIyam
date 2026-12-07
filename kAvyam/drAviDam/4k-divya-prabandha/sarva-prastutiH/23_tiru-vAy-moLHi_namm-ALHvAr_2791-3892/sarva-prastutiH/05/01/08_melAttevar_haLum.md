@@ -1,7 +1,6 @@
 +++
 title = "०८ मेलात्तेवर् हळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४० - ०८</summary>
 
 मेलात् तेवर्गळुम् निलत्तेवरुम् मेवित्तॊऴुम्,  
@@ -14,7 +13,7 @@ title = "०८ मेलात्तेवर् हळुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[उपरितनदेवंभू देवश्चादरेण|उपरितन-देवैर् भू-देवैश् च आदरेण]] सेव्यमानः, [[व्यामोहवानागत्यै-|व्यामोहवान् आगत्यै-]][[तत्काले|तत्काले]] [[दासहृदये|दास-हृदये]] [[सुस्थिरोऽभवत्|सुस्थिरो ऽभवत्]] । [[मत्स्यसदृशनयना|मत्स्य-सदृश-नयनाः]] [[महदेश्वर्य|महद्-ऐश्वर्यं]] [[सत्पुत्राः,|सत्-पुत्राः,]] [[उपरितनमातापितरौ|उपरितन-माता-पितरौ]] च स एव इतः परं भवेत् ॥ ८ ॥
 </details>
@@ -34,7 +33,7 @@ No one else is dear to me anymore:
 मेलण लोकद देवतॆगळू, भूलोकद देवतॆगळू, आदरदिन्द ऎरगुव भगवन्तनु बन्दु ईग दासनाद नन्न अन्तरङ्गदल्लि नॆलसिद्दानॆ. मीनिनन्तॆ कण्णुळ्ळारू, महदैश्वर्यवू, ऒळ्ळॆय गुणवन्तराद मक्कळू ऒळ्ळॆय \(मेलाद\) तायितन्दॆगळू इन्नु आ भगवन्तने आगुत्तानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 महा-महिम-सूरिभिः क्षिति-सुरैश् च संसेवितः
 ममैत्य हृदि सु-स्थितस् त्रि-जगताम् इदानीं प्रभुः ।
@@ -100,13 +99,13 @@ The Lord, lovingly worshipped by vast multitudes in Heaven and the pious brahmin
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अवतारिका - उभयविभूतिनाथ मयि व्यामोहं कृत्वा मामत्यजन् हृदये प्रविश्य स्थितः; अहमपीतः परं नित्यसूरिवत् नित्यसंसारं विहाय, तमेव सर्वविधबन्धुत्वेनाश्रयितु विचारितवानित्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[उपरितन देवैः|उपरितन-देवैः]] - नित्यसूरिभिः । [[भूदेवैः|भू-देवैः]] - भूसुरैः [[श्रीवैष्णवः|श्रीवैष्णवैः]] । आदरेण सेव्यमानो व्यामोहवान् -- बालस्वामी, [[वामदक्षिणहस्तानभिज्ञाः|वाम-दक्षिण-हस्तानभिज्ञाः]] कपयश् च [[यथाऽविशे-|यथाविशेष-]][[षेण|ेण]] दास्यम् अकुर्वन्, [[तथोभयविभूतिस्था|तथोभय-विभूति-स्थाः]] [[अप्यैककंठ्य ेन|अप्य् ऐककण्ठ्येन]] संभूय यस्य दास्यं कुर्वन्ति सर्वाधिकः सः । आगत्य [[तद्वासस्थानं|तत्-वास-स्थानं]] प्रति गमनस्य मम प्राप्तत्वे ऽपि [[मद्वासस्थानं|मद्-वास-स्थानं]] [[स्वयमेवागत्य|स्वयम् एवागत्य]] | एतत्काले -- इदानीम् । पूर्वक्षणे ज्ञानाभावे ऽपि एवं प्रभातम् अपश्यम् । [[एवमागमनस्य|एवम् आगमनस्य]] हेतुः कः ? इति चेत्, [[दासहृदये|दास-हृदये]] - त्यागाशक्यतापयोजकप्राप्तिं [[दृष्ट्वाऽऽगतः|दृष्ट्वागतः]] ।
 आगत्य [[किम-|किम्]][[करोत् ?|अकरोत् ?]] इति चेत् -- हृदये [[सुस्थिरोऽभवत्|सुस्थिरो ऽभवत्]] -- 'मनःस्थो [[महासमुद्रजलस्थः|महा-समुद्र-जल-स्थः]] [[पुष्पांगनास्त-|पुष्पाङ्गना-स्त-]][[नस्थ१|नस्थः (तृतीय तिरु॰ अ॰ ३)]]' [[इत्युकप्रकारेण|इत्य् उक्त-प्रकारेण]], परमयोगिनां हृदये [[श्रीक्षीरसमुद्रे|श्री-क्षीर-समुद्रे]] श्रीमहालक्ष्म्याः स्तनतटे च स्थिति-योग्यः, नित्य-संसारिणो मम मनसि [[स्थावरप्रतिष्ठः|स्थावर-प्रतिष्ठः]] स्थितः । इतः परं भवान् किं चिकीर्षति ? इति चेत्, इतः परं मम कश्चन व्यापारो ऽस्ति [[किममुमन्तरेणेत्याह|किम् अमुम् अन्तरेण इत्य् आह]] । [[मत्स्येत्यादि|मत्स्येत्यादि]] -- स्वकटाक्षेण [[विह्वलोकंतु|विह्वलीकर्तुं]] शक्ताः स्त्रियः, निरवधिका संपत्, गुणाधिकाः पुत्राः, स्व-स्व-विनाशनेनापि प्रजानां रक्षितारो [[मातापितरौ|माता-पितरौ]] च स एव इतः परं ममेत्याश्रयितुं विचारयामीत्याह । स एव इतः परं भवेत् -- क्लेशकरैस् तैः सम्बन्धः क्लेशो न कर्तव्यः । 'माता' (सुबालोपनिषदि ६) 'पिता' 'अहं तावत्' (रा॰ अ॰ ५८.३७) ॥ ८ ॥
@@ -114,7 +113,7 @@ The Lord, lovingly worshipped by vast multitudes in Heaven and the pious brahmin
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उभयविभूतिनाथ भगवान् मुझ पर अतिशय प्रीति करके मुझे अपनाते हुए, मेरे हृदय में प्रवेश कर विराजमान हो गये; तथा मैं भी इस से आगे नित्यसूरियों की भाँति, संसार को छोड़कर, प्रभु को ही सर्वविध वन्धुरूप में स्वीकार करने का निश्चय कर चुका हूँ; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -173,5 +172,98 @@ The Lord, lovingly worshipped by vast multitudes in Heaven and the pious brahmin
 प्र मेलाम्-सर्वोत्कृष्टराद, तेवर् कळुम्-नित्यसूरिगळू, निलम्- ई भूलोकदल्लिरुव, तेवरु-भागवतर, मेवि-एकी भविसि (सेरि), तॊम्-अनुभविसुवन्तह, माला‌-सर्वाधिकनाद सर्वश्वरनु, इननाळ्-ईग, वनु बन्दु, अडियॆ-दासभूतनाद नन्न, मन-मनस्सिनल्लि, मन्निनार्-सुप्रतिष्ठितनादनु. इनि-इन्नु मेलॆ, शेले कण्णियरुम्-रमणीयनेत्रराद स्त्रीगळू पॆरुम् शॆल्वमुम्-महासम्पुत्तू, नम् मक्कुळुम्-श्चात्यराद पुत्ररू, मेलाम्-प्रियहित पररागि महोन्नतराद, तातनैुम्- मातापितृगळू, अवरे-आ सर्वॆश्वरने, आवारे-आगि निल्लुवनष्टॆ. ! 
 2 
 500
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “While emperumAn has many qualified persons to enjoy him, now he entered me; henceforth he is my all types of enjoyment”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn who is having the greatness of being the lord of both spiritual and material realms, entered my heart and allowed me to enjoy all types of relationships with him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr says “emperumAn who is the lord of spiritual and material realms pursued me with great intent and entered my heart; like nithyasUris, I too, giving up this material realm, am trying to hold on to him as all my relationships”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mElAm – superior in all manners  
+dhEvargaLum – surIs \[nithyasUris of spiritual realm\]  
+nilam – in this material realm  
+thEvarum – bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc  
+mEvi – fully focussed being ananyaprayOjana (those who are don’t seek ulterior motives)  
+thozhum – to enjoy  
+mAlAr – one who is greater than all
+
+(while having his supremacy)  
+ina nAL – now  
+vandhu – approaching me in a friendly manner  
+adiyEn – only considering my subordinate relationship with him  
+manaththE – in my heart  
+manninAr – became well settled;  
+ini – subsequently
+
+(unlike aupAdhika bandhus (those relatives who became related due to karma))  
+sElEy kaNNiyarum – damsels with beautiful eyes  
+perum – great  
+selvamum – wealth  
+nal – with very good qualities  
+makkaLum – sons  
+mElAm – considered great due to their priyam (love) and hitham (concern for the well-being)  
+thAy thandhaiyum – mother and father  
+avarE – he only  
+AvAr – becomes;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is greater than all, is enjoyed with full focus by being ananyaprayOjana by the nithyasUris of the spiritual realm, who are superior in all manners and the bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc., in this material realm; such emperumAn, now approaching me in a friendly manner and only considering my subordinate relationship with him, became well settled in my heart; subsequently, for me, he only becomes damsels with beautiful eyes, great wealth, sons with very good qualities, mother and father who are considered great due to their priyam and hitham. AzhwAr Implies, whatever joy one may get from these persons, AzhwAr will get the same joy from emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mElAth thEvargaLum* – nithyasUris.
+- *nilath thEvarum* – SrIvaishNavas who are known as bhUsuras (the celestial beings of this earth).
+- *mEvith thozhum mAlAr* – Just as iLaiya perumAL (lakshmaNa) and monkeys which do not know to distinguish between left and right hands, served emperumAn together, emperumAn, who is greater than all, is served by the residents of both spiritual and material realms together.
+- *ina nAL* – Now. While I was unaware in the previous moment, now, I see the dawn.
+
+When asked “what is the reason for his arrival?”, AzhwAr says,
+
+- *adiyEn* – He came due to the relationship which is not possible to be severed.
+
+When asked “what did he do after coming?”, AzhwAr says,
+
+- *manaththE manninAr* – As said in mUnRAm thiruvanthAdhi 3 “*manaththuLLAn mA kadal nIruLLAn malarAL thanaththuLLAn*“, emperumAn who resides in the heart of great yOgis, milky ocean and the divine bosom of periya pirAttiyAr, became well settled in my heart, me who am a nithyasamsAri (eternally suffering soul).
+
+When asked “what are you going to do now?”, AzhwAr says “Is there anything other than emperumAn for me to engage in”,
+
+- *sElEy …* – Damsels who can captivate other by their glance, unlimited wealth, well behaved sons, parents who take care of the children even at the cost of their own sufferings – I tried holding on to emperumAn as all of these persons.
+- *avarE ini AvArE* – I don’t need to worry about such relationships which cause suffering. subAla upanishath “*mAthA pithA …*” (SrIman nArAyaNa is the mother, father, brother etc). SrI rAmAyaNam ayOdhyA kANdam 58.31 “*aham thAvath …*” (lakshmaNa to sumanthra – I do not consider dhaSaratha chakravarthi as my father. I consider SrI rAma to be my brother, master, all relatives and father).
+</details>
 </details>
 </details>

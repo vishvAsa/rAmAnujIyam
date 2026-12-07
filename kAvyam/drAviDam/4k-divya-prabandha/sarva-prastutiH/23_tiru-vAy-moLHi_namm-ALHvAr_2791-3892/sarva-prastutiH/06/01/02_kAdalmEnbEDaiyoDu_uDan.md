@@ -1,7 +1,6 @@
 +++
 title = "०२ कादल्मॆन्बॆडैयोडु उडन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४४ - ०२</summary>
 
 कादल् मॆऩ्पॆडै योडुडऩ् मेयुम् करुनाराय्,  
@@ -14,7 +13,7 @@ title = "०२ कादल्मॆन्बॆडैयोडु उडन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रेम-मृदु-कान्तया सह सञ्चरन् नील-नारद, वेद-याग-घोष-घोषित-शीतल-तिरुवण्वण्डूर्- । नाथं भूमिं सर्वां भुक्तवन्तम् अस्मत्-स्वामिनं दृष्ट्वा, पादं हस्ताभ्यां प्रणम्य वद तं दास्या मम प्रकारम् || २ ||
 </details>
@@ -35,7 +34,7 @@ Bow to his feet and tell him how I suffer from his love:”
 प्रेमपूर्णवाद मृदुस्वभावद हॆण्णुकॊक्करॆयॊडनॆ ऒट्टिगे इरुव \(आहारवन्नुण्णुव\) पुट्टकॊक्करॆगळे, वेद मत्तु यज्ञगळ घोषगळु मॊळगुत्तिरुव तम्पाद तिरुवण् वण्डूरिननाथनू, ऎल्ला लोकगळन्नू नुङ्गिदवनू आद नम्म परमपुरुषनन्नु कण्डु, अवन पादगळिगॆ कैमुगिदु, पादसेवकळाद नन्न \(विरहद\) विषयवन्नु कुरितु हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रेमाकार-मृदु-प्रिया-सहचराहारं चरन् नारद !
 [[*zq।41414- warar-aq-yar-ரிளி: புரி4|??]]
@@ -100,13 +99,13 @@ Amid vedic chantings and rituals with a flourish of trumpets loud.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 आर्तरक्षणदीक्षितं ममावसादं ज्ञापयतेत्य् एकं नारद-पक्षिणं याचते ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 प्रेमेत्यादि - 'प्रथमं प्रेषिता आदायागच्छेयु' रिति निश्चित्य विलम्बं कृत्वा स्थितेर् योग्यो विषयो[^7_1] न भवति । तथा सति प्राक्कृता प्रपत्तिर् एवालम्[^1_2_1] । [[P425]] प्रेम-मृदु-कान्तया सह संचरन् नील-नारद ! - 'ऊर्ध्वं' मासान् न जीविष्ये' (रा॰ सुं॰ ३८.६७) इत्युक्तौ, 'न जीवेयं [[क्षण- मपीति|क्षणम् अपीति[^7_3] (रा॰ सुं॰ ६६.१०)]' वक्तारो ऽपि सन्ति किल । दूरे [[स्थित्वोक्तिमात्रे|स्थित्वोक्तिमात्रे[^7_4][^7_4_2]] पर्यवसानम् अन्तरा, [[तदनुष्ठान- पर्यन्तं|तद्-अनुष्ठान-पर्यन्तं]] कृत्वा पारयन्तो ऽपि सन्ति किल । सर्वज्ञैस् सह संश्लेष-करण-प्रयोजकं भाग्यं कृतवन्तौ किल युवां प्रथमम् । 'पश्चात् संश्लेषो ऽवश्यं भावी चेद् इदानीं विश्लेषे किं कर्तव्यम्' इति तिष्ठेयुस् ते[^7_5]; तावत् कार्य-व्यासंगो नास्त्य् अस्य[^7_6] । प्रेम-निरूप्यावलोक्यमाने प्रेम्णः परतः किमपि नास्तीति भवति । प्रेमैक-शरीरा । मृदु-कान्तया - संश्लेषम् अप्य् असहमानं यन्मा- देवं तद्वतीत्य् अर्थः । सह-संचरन्-नील-नारद-संश्लेषम् अप्य् असहमानानां विश्लेषो न सहनीय इति न वक्तव्यं किल । तस्मात् सह संचरति । प्रेम-मृदु-कान्तया सह संचरन् नील-नारद - पक्षिण्याः प्रेम ज्ञात्वा सह-संचरन् पक्ष्य् अपि विद्यते किल । सह-संचरन् - 'इदं मेध्यम् इदं स्वादु' (रा॰ कि॰ १८) इत्युक्त-प्रकारेण किलायं संचरति । तस्मिंश्चञ्चुपुटेनादाय ददाने [[पश्चा- दविचारं|पश्चाद् अविचारं]] गलस्याधः पातनम् अस्या व्यापारः । पक्षिण्या अभिमतं ज्ञात्वा भोजयन् [[पक्ष्य- प्यस्ति|पक्ष्य् अप्य् अस्ति]] किल । सह-संचरन्-नील-नारद - तस्यैकं दोषम् अन्विष्य वदन्त इव वदति [[स्वका- करणार्थम्|स्वकीकरणार्थम्]] । भक्ष्य-पेटिकां निरोधयन्त इव । स्वीयार्त-ध्वनौ कर्णे गते सति तयोर् [[तयोर्गल-स्याधो|गलस्याधो]] नावतरेद् इति तिष्ठति भोः । नील-नारद - सह-संचारात् पलितान्त्र-निवृत्त्या शरीरं कान्तिं प्राप । विश्लेष-शून्यानां शरीरे पाण्डुरता न स्यात् । स्वयं पाण्डुर-शरीरा तिष्ठति किल ।
 
@@ -127,7 +126,7 @@ Amid vedic chantings and rituals with a flourish of trumpets loud.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, 'आर्त जनों की रक्षा में दीक्षित श्रीप्रभु को मेरा दुख सुना दो' यह एक नारद पक्षी से प्रार्थना की जा रही है ।
 + अपनी प्यारी कोमलाङ्गी प्रियतमा के साथ संचार करने वाले है सुन्दर नारद पक्षी ! वेदा- ध्ययन और यज्ञ की ध्वनि से व्याप्त तिरुवण्वण्डूर दिव्यदेश के नाथ, समस्त भूमण्डल को निगलने . वाले हमारे स्वामी का दर्शन कर, करबद्ध श्रीचरणों में प्रणाम कर, मुझ दासी की दशा को सुना दो ॥ २ ॥
@@ -173,6 +172,96 @@ Amid vedic chantings and rituals with a flourish of trumpets loud.
 पणियीर्। - विरित्तुरैक्क वेणुम्  
   
 कादलॆऩ्बदु पॆडैक्कुम् नारैक्कुम् सेरुम्। करु ऎऩ्बदाले ऎम्बॆरुमाऩुडऩ् ऒप्पुमै निऩैक्कप्पडुगिऱदु। अवऩुम् इदं मेध्यं इदम् स्वादु “इदम् मेत्यम् इदम् स्वादु'' ऎऩ्ऱवाऱु सॊल्लि सीदैप्पिराट्टियैप् पुसिप्पित्तु उडऩ् पुसित्तवऩ्। वेदवेळ्वियॊलि। दानयज्ञविवाहेषु समाजेषु महत्सु च“ ताऩ यञ्य विवाहेषु समाजेषु महत्सु स'' ऎऩ्ऱु अयोत्तियिल् ऒव्वॊरु प्रसङ्गत्तिलुम् ताऩ् कूड इरुन्दु अङ्गुळ्ळारुक्कु ऎल्लाम् तिरुत्ति वन्दाऱ्पोले तिरुवण्वण्डूरिलुम् नडत्तुगिऩ्ऱवऩ्। इप्पडि परमैगान्दिगळाले आरादिक्कप्पडुबवऩाय् प्रळयाबत्सगऩु माऩबडियाले इवऩुक्कु मेऱ्पडप् पॆरुमाऩ् उण्डो? आगवे अञ्जलि - मट्टुम् पोदादु। तीर्क्क प्रणाममुम् वेण्डुम्। अडियेऩ् तिऱम्। नाऩ् प्रणामम् पण्णुगिऱदागवुम् पणियी रॆऩ्ऱबडि। (२)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki says to some cranes “Please inform my plight to the most compassionate lord of thiruvaNvaNdUr”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends a crane which is with its spouse towards the lord who is the companion during dangerous situations.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. parAnguSa nAyaki prays to a crane “inform my plight to emperumAn who has vowed to protect the distressed ones”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAdhal – due to great love  
+men – being tender, unable to bear the separation  
+pedaiyOdu – with the spouse  
+udan – together  
+mEyum – grazing  
+karu – having blackish complexion  
+nArAy – oh crane!  
+vEdha oli – the tumultuous sound of recital of vEdham  
+vELvi oli – the joyful vaidhika rituals  
+muzhangum – sounding  
+thaN – having coolness which will not allow the samsArathApam (heat of this material realm) to enter  
+thiruvaNvaNdUr – for thiruvaNvaNdUr  
+nAdhan – being the lord  
+gyAlam ellAm – all the universe  
+uNda – his companionship during danger of deluge by placing \[the universe\] in his stomach and protecting  
+nam – one who revealed to us  
+perumAnai – the great person  
+kaNdu – seeing him to make me see him subsequently  
+pAdham – towards his divine feet  
+kai thozhudhu – performing anjali (joined palms)  
+adiyEn – I who am his servitor, my  
+thiRam – situation  
+paNiyIr – inform him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh black coloured crane who is tender being unable to bear the separation from the spouse and is grazing with the spouse! The great emperumAn who is the lord for thiruvaNvaNdUr where the tumultuous sounds of recital of vEdham and the joyful vaiodhika rituals are resounding, revealed to us his companionship during danger of deluge by placing \[the universe\] in his stomach and protecting. You see him to make me see him subsequently, performing anjali towards his divine feet, inform him my situation,me who am his servitor. The usage of plural for the cranes implies that parAnguSa nAyaki is addressing the crane along with its spouse. paNiyIr indicates respectful ways of addressing. adiyEn (being a servitor) could also imply parAnguSa nAyaki’s servitude towards gataka (AchArya). This implies that the companionship and the beauty of AchArya are desirable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAdhal* … – emperumAn is not of the nature that one can wait thinking “those who have gone previously will bring him”; if that is the case, the prapaththi (surrender) done previously is sufficient \[i.e., we are supposed to constantly recite dhvaya mahA manthram which expresses our surrender towards him. This is due to our great affection towards emperumAn\].
+- *kAdhal men pediayOdu udan mEyum karu nArAy* – While sIthAp pirAtti said in SrI rAmAyaNam sundhara kANdam 38.68 “*Urdhvam mAsAn najIvishyE*” (I will not survive beyond a month), SrI rAma said in SrI rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I cannot even survive a moment). Unlike those who remain far away and saying for the sake of doing so, we have got those \[the crane couple\] putting it in practice \[Also, implies that the AchArya makes the union happen unlike emperumAn who just explains it\]. You are fortunate to have not joined hands with sarvagya \[my omniscient lord\]. emperumAn will say “when it is inevitable that we will be together, why can’t you handle the separation for now”; these cranes are not intelligent like that.
+- *kAdhal* – Embodiment of love and nothing beyond it \[Here the crane is explained as love itself instead of an entity which is having love\].
+- *men pedaiyOdu* – So tender hearted that it cannot even bear/handle the union.
+- *udan mEyum karu nArAy* – It is extraneous to explain that it cannot handle the separation when it is said that it cannot even handle the union. Due to that the female crane is roaming around with the male crane.
+- *kAdhal men pedaiyOdu udan mEyum karu nArAy* – There is the male crane which understands the love of the female crane and is together with it \[unlike emperumAn who is ignoring me\].
+- *udan mEyum* – They are roaming together as said in SrI rAmAyaNam kishkinthA kANdam 1.88 “*idham mEthyam idham svAdhu*” (this is pure and this is relishable). When the male crane picks up something with its beak and feeds it to the female crane, the female crane can instantly consume it without checking the same. There is a male crane which feeds the female crane, knowing its heart \[unlike emperumAn who ignores me\].
+- *udan mEyum karu nArAy* – \[bhattar‘s view point of all pAsurams in distress\] parAnguSa nAyaki is trying to find fault in the crane to have her own desire accomplished \[that is, while you are with your spouse, I am suffering in separation\]. Like stopping one from consuming food from a vessel. Hearing her distressed voice, the food will not pass through the throat for the crane.
+- *karu nArAy* – Since they are together, the crane is in dark completion without any paleness and is shining. For those who are together, they won’t become pale. Only parAnguSa nAyaki is pale.
+- *vEdha vELvi oli muzhangum thaN thiruvaNvaNdUr* – The benefit of their ignorance is explained. That is, they will not be attracted on hearing the vaidhika chants and rituals. Her lord remains attracted in such chants and rituals and is hence not coming to her. SrI rAmAyaNam ayOdhyA kANdam “*dhAna yagya vivAhEshu*” (SrI rAma would be present where righteous charity, fire sacrifices and marriages happen). emperumAn would be present in yagya (fire sacrifice) at the appropriate places and times to facilitate righteous acts. He would be present there to engage people with honestly earned wealth and to remedy any shortcomings in the rituals. *vivAhEshu* – He will be present in the places of marriage to match the bride and groom, and to reconcile their difference of opinions, and to facilitate the fire sacrifice and complete the event successfully. *samAjEshu mahathsucha* – In the great assemblies and festivals. *cha* – he will be present in all divine activities. “*nadhrakshyAma: punar jAthu*” – We are not seeing him in any of these places. He said “*dhArmikam rAmam antharA”* (We have seen the righteous SrI rAmA in these places) – What is the purpose of his presence there? He will eliminate the doubts in the righteous principles and ensure that they are practiced properly. This is SrI rAma’s nature.
+- *thiruvaNvaNdUr nAdhan* – Greatness over “SrIvaikuNtanAthan” is highlighted. The greatness of thiruvaNvaNdUr nAthan is unlike that of SrIvaikuNtanAthan who remains in paramapadham enjoying fragrant sandal paste while the strong torment the weak. The invigorating town where the chants of the hymns and the fire sacrifices are well heard.
+- *gyAlam ellAm uNda nam perumAnaik kaNdu* – When he descends with such supremacy, would he also carry along his unhelpful attitude? No, here in thiruvaNvaNdUr, he is the protector and the companion during danger.
+- *nam perumAnaik kaNdu* – Seeing the one who showed his act of protecting during danger and accepted me exclusively.
+- *pAdham kai thozhudhu* – Paying obeisances at the divine feet. parAnguSa nAyaki said “*kaigaL kUppi*” (joining the palms) in previous pAsuram. Those who are worshipping cannot simply stand \[they will fall at the divine feet at once\]. Previous AchAryas explain “Praying and not paying obeisances is like strangling one’s neck while he is eating”. nanjIyar mercifully explains “Only when I pay obeisances to a respectful SrIvaishNava, would I feel like being relieved from hunger after eating”. Alternative explanation \[bhattar’s view\] – parAnguSa nAyaki tells the crane, you go and fall at his divine feet such that your hands hit his divine feet highlighting my praNaya rOsham (romantic anger)”.
+- *paNiyIr* – She cannot say the angry words to the crane \[AchArya\] as she would say to emperumAn. So, she is addressing them respectfully.
+- *adiyEn* – I am not a servitor to the one who is going to accept me through you but a servitor to you who are going to eliminate my loss and unite me with him as said in sthOthra rathnam 2 “*nithya yadhIya charaNau SaraNam madhIyam*” (SrIman nAthamunigaL’s divine feet are always my refuge).
+- *adiyEn thiRamE* – My situation is not the same as his. You explain my situation to him, and it can last as long as mahAbhAratham.
 </details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ वैप्पाम् मरुन्दाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५८ - ०२</summary>
 
 वैप्पाम्मरुन्दा मडियरै, वल्विऩैत्  
@@ -33,7 +32,7 @@ and saves them from the desires of the five senses,
 सकलैश्वर्यनिधियागिद्दानॆ. आश्रितर क्रूरकर्मगळॆम्ब रोगक्कॆ सिद्धौषधियागिद्दानॆ. दृढवाद आधारवागिद्दानॆ. इन्द्रियगळु ऐदन्नू निद्रिसलु \(सोमारियागलु\) अवकाश कॊडुवुदिल्ल. अवनु तन्न हिरिमॆयिन्द, गुणस्वभावगळिन्द अत्यन्त उन्नतनागि ऎल्ल कडॆगळल्लू यारिगू ऎटुकदवनागिद्दानॆ. आदरू, अवनु नम्मवराद गोवळर मगुवे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[निक्षेपति|??]] स्व-भव-[[भेषजति|??]] स्वयं नो
 दद्यान् महाघ-करणेन्द्रिय-पीडने स्वान् ।
@@ -43,7 +42,10 @@ and saves them from the desires of the five senses,
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-भक्तान्न पापसरणिष्वपि चेन्द्रियाणां प्रच्यावयेदयमिहाच्युत इन्दिरेशः । दिव्यौषधं च निधिरस्ति समस्तलोका- नानन्दयन् प्रभुरहो मम गोपबालः ||
+भक्तान् न पाप-सरणिष्व् अपि [[चेयानां|चेन्द्रियाणां]]  
+[[प्रज्ञावयेदमिहाच्युत इद्दिरेशः|प्रच्यावयेद् अयम् इहाच्युत इन्दिरेशः]] ।  
+[[दिवौषधं|दिव्यौषधं]] च [[निधिर|निधिर् अस्ति]] समस्त-लोका-  
+[[नानन्दर्य प्रभुद !|नानन्दयन् प्रभुर् अहो]] मम गोप-बालः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -177,7 +179,7 @@ Beyond speech and thought and yet He’s (our Gopāla), the shepherd chief!
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:2. The Lord Śrīman Nārāyaṇa’s attitude towards His devotees**
 
@@ -287,11 +289,114 @@ The Lord Kṛṣṇa’s butter thefts etc., have shaken the city already. When 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ (अवनन्ने आश्रयिसिरुववरिगॆ अवनु सकलविरबन्नुवागियू, निधियागियू, सञ्जीवनौषधवागियू इरुवनॆन्दु इल्लि हेळुत्तारॆ.) तन्न भक्तरन्नु दुर्मार्गगळल्लि प्रवर्तिसुव पञ्चेयगळिगॆ वश्यराग दन्तॆ रक्षिसुत्त, अवरिगॆ निधियागियू दिव्यषधवागियू ताने निल्लु वनु. अवने अनादि कल्याणगुणगळिन्द ब्रह्मरुद्रादिदेवतॆगळ न्नॆल्ला मारि अत्यन महोन्नत स्थानवाद साक्षात्परमपददल्लि अवान सगोचरनागिद्दाग्यू इल्लि आवरिसि आश्रितराद नमगॆ असाधारण स्वामियागि नम्म भागक्कॆ सेरिद गोपालबालकनागियू इरुत्तानॆ. (इदरिन्द आश्रितर क्षणदल्लि अवगिरुव अत्याभिमानवु सूचिसल्पट्टिदॆ.)
+- [[प्र|प्र॥]] अडियरॆ तनगॆ शेषभूतरादवरन्नु, वल्‌नै-प्रबलवाद [[करगळॆ|कर्मगळॆ]], तुप्पाम्-मार्गगळल्लि प्रवर्तिसुव, पुलनैन्नु म्-[[प प्रियगळल्लू|पञ्चेन्द्रियगळल्लू]] (सिक्किकॊण्डु), तु र्डा-नाशहॊन्दुवन्तॆ [[कै बिडद कै इरुववनागियू|कैबिडदॆ इरुववनागियू]], वै आन-(अवरिगॆ पुरुषार्थवाद निधियागियू, मरुद्दु आम् . विरोधिनिवर्तकवाद [[औषधववागियू|औषधवू आगियू]] इरुवनु. (इन्तह ईश्वरनु यारॆन्दरॆ) अर्व-आ [[भगवन्नु|भगवन्तनु]], ऎप्पाल्-ऎल्ला कडॆगळल्लि इरुव, ऎवरु (ब्रह्म रुद्रादि) ऎल्ला चेतनरिगिन्तलू [[P75]] नलाल्-आ नन्नदिन्द, उयर्‌न्नु उय‌न्नु-मेलॆ मेलॆ व्यापिसि अत्युन्नतनागि, अप्पालर्व-[[वाक्सिगू|वाक्किगू]] मनस्सिगू गोचरवागदन्तॆ आ नित्य विभूतिगॆ सेरिदवनागिरुववने, ऎ-नम्म भागक्कॆ सेरिद, आय‌ कॊन्नु-गोपालकुलतिलकनु.
+
+ता॥ (अवनन्ने आश्रयिसिरुववरिगॆ अवनु [[सकलविरबन्नुवागियू|सकलहितबन्धुवागियू]], निधियागियू, सञ्जीवनौषधवागियू इरुवनॆन्दु इल्लि हेळुत्तारॆ.) तन्न भक्तरन्नु दुर्मार्गगळल्लि प्रवर्तिसुव [[पञ्चेयगळिगॆ|पञ्चेन्द्रियगळिगॆ]] वश्यरागदन्तॆ रक्षिसुत्त, अवरिगॆ निधियागियू [[दिव्यषधवागियू|दिव्यौषधवागियू]] ताने निल्लुवनु. अवने अनादि कल्याणगुणगळिन्द [[ब्रह्मरुद्रादिदेवतॆगळ न्नॆल्ला|ब्रह्मरुद्रादिदेवतॆगळन्नॆल्ला]] [[मारि|मीरि]] [[अत्यन|अत्यन्त]] महोन्नत स्थानवाद [[साक्षात्परमपददल्लि|साक्षात् परमपददल्लि]] [[अवान सगोचरनागिद्दाग्यू|अवाङ्मनसागोचरनागिद्दाग्यू]] इल्लि [[आवरिसि|अवतरिसि]] आश्रितराद नमगॆ असाधारण स्वामियागि नम्म भागक्कॆ सेरिद गोपालबालकनागियू इरुत्तानॆ. (इदरिन्द [[आश्रितर क्षणदल्लि|आश्रितरक्षणदल्लि]] [[अवगिरुव|अवनिगिरुव]] अत्याभिमानवु सूचिसल्पट्टिदॆ.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Having decried and detested, in the preceding stanza, the ‘*Kevalas*’ seeking from the gracious Lord the inferior stature of *Kaivalya*, the Āḻvār now depicts the Lord in relation to those who seek Him as the goal, to the exclusion of everything else. Towering above all, beyond speech and comprehension, He still condescended to come down here as Gopālakṛṣṇa, of amazing simplicity.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वैप्पाम्मरुन्ताम् अटियरै वल्विऩैत्  
+तुप्पाम् पुलऩैन्तुम् तुञ्चक्कॊटाऩ् अवऩ्  
+ऎप्पाल् यवर्क्कुम् नलत्तालुयर्न्तुयर्न्तु  
+[[P190]] अप्पालवऩ् ऎङ्कळ् आयर्क्कॊऴुन्ते.  
+
+vaippAm marundAm aDiyarai val vinait tuppAm pulan aindum tu'njak koDAn avan eppAl evarkkum nalattAl uyarndu uyarndu appAl avan e'ngaL Ayar kozhundE.
+
+nalattAl eppAl evarkkum uyarndu uyarndu appAl avan – BhagavAn, in the joy that He bestows on His devotees, is far, far above anything that is known (as described in Ananda valli – ucchritocchritan), and is also beyond our reach (vA'ng manasA agocaran – yato vAco nivartante aprApya mansA saha…). e'ngaL Ayar kozhundu – However, for the sake of the ananya prayojana-s among us (those who seek nothing except Him as the only desired goal), He has taken birth as the Chief among the cowherds.
+
+avan – That sarveSvaran, val vinait tuppAm pulan aindu tu'njak koDAn – will not let the five senses that are skilled in inducing one into bad karma-s destroy His devotee (tuppu – skill, sAmarthyam; tu'nja – naSikka, to destroy); marundAm – (Thus) He is the Medicine for the disease of samsAra (He is the upAyam – means to attain Him); vaippAm – He is also the Treasure (He is also the final goal to be attained). When BhagavAn is held in one's mind like a treasure (vaippu), He will act as the medicine (marundu) that prevents the indriya-s from going in their own uncontrolled way and sinking the person in deep karma.
+
+svAmi DeSikan describes the aspect sung in this pASuram in support of BhagavAn's 'sevanam' being 'svAdu' - "worship being sweet – a source of delight" through the words "agha Samana nidheh" – BhagavAn is the Wealth [[P191]] that removes all the blemishes in us (agha – blemish; Samana – removal, destruction; nidhi – wealth) – avan val vinait tuppAm pulan aindu tu'njak koDAn marundAm vaippAm. The detailed meaning for the pASuram given in the previous paragraph clearly provides the basis for svAmi DeSikan's choice of the guNa sung in the pASuram - "agha Samana nidhi". Because BhagavAn destroys all the effects of karma-s caused by the effect of indriya-s of His devotees, worship of BhagavAn is svAdu or the most delicious.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Further, AzhwAr explains emperumAn‘s affection towards those who have surrendered unto him and accepted his divine feet as the ultimate goal.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram, AzhwAr mercifully explains emperumAn‘s attitude towards ananyaprayOjanar (ones who expect nothing other than kainkaryam towards him).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr tells that emperumAn is very blissful towards those special individuals who accept emperumAn only as the ultimate goal and emperumAn only as the means to attain him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – In the first pAsuram, AzhwAr censured those kEvalar who surrendered to emperumAn but left after fulfilling their goal of self-enjoyment; in this pAsuram, AzhwAr explains emperumAn’s attitude towards those who are fully surrendered to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adiyarai – (bhagavAn‘s distinctive) sEshabhUthar (servitors)  
+val – popular  
+vinai – karmas  
+thuppAm – capable  
+pulan aindhum – senses (which control)  
+thunjak kodAn – one who does not let them perish  
+vaippAm – being the wealth (that is their purushArththam \[goal\])  
+marundhAm – medicine (that is the means to remove the obstacles to accomplish that goal)  
+eppAl – all places (starting from Anandham of humans up to brahmA)  
+evarkkum – all chEthanas (jIvAthmAs)  
+nalaththAl – bliss  
+uyarndhu uyarndhu – in large quantity  
+appAl avan – unreachable (for the words and mind)  
+engaL – being for us (who are fully for him) alone  
+Ayar – (ignorant) cow-herd clan  
+kozhundhu – leader
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is the wealth (that is the goal) and the medicine (that removes the obstacles in attaining the goal) for his servitors and he protects them from being perished by being caught in the powerful senses which are controlled by the popular karmas (puNyam and pApam). How is that? Though his bliss is unreachable by words/mind compared to all jIvAthmAs in all places, he became the leader of our cow-herd clan (to protect us).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+AzhwAr says emperumAn being much greater than dhEvathAs starting with brahmA et al with respect to his auspicious qualities such as Anandham (bliss) etc., took birth in the clan of his devotees, and removes their obstacles which stop them from being with him by being their wealth and medicine.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+*Ayar kozhundhu* – the main person in the cow-herd clan. Just like bhagavAn is happy to be the primary deity among the dhEvathAs starting with brahmA, he is also happy to be the primary cow-herd boy among the cow-herd clan. In indiscipline etc., he is the leader among cow-herd boys.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaippAm* – Just like having some money in a leather pouch which is prepared by taking the skin of a goat and keeping it safely in our waist, that can be used as we desire, bhagavAn too becomes submissive towards his devotees so that they can enjoy him as they please – this explains “prApyathvam” (being the goal) of emperumAn.
+- *marundhAm* – Still, emperumAn who is the greatest of all, makes himself available for the bound souls. In such a case, how can they enjoy him? bhagavAn himself removes the hurdles which stop them from enjoying him and gives them the ability to enjoy him – this explains the “prApakathvam” (being the means) of emperumAn.
+
+For whom is he the prApakam (means) and prApyam (goal)?
+
+- *adiyarai* – those who have eliminated the thought of “*na namEyam*” (I will not worship srI rAma – srI rAmAyaNam yudhdha kANdam 36.11)
+- *valvinaith thuppAm thunjak kodAn avan* – For those who approach him and exist for him alone, instead of leaving him after getting ulterior benefits; he protects them from the senses which could finish them off (by engaging them in worldly pleasures). thuppu – sAmarthyam (ability).
+
+Where did he do this?
+
+- *eppAl …* – Greatness is present based on the place of existence and the species; svargam \[heaven\] is different from bhUmi \[earth\]; dhEvas \[celestial entities\] are different from manushyas (humans); eppAl – in all these places; pAl means place in thamizh as in “appAl” (there), “ippAl” (here); evarkku – all entities; “eppAl evarkkum” means everywhere, everyone.
+- *nalaththAl uyarndhu uyarndhu* – As explained in thaiththiriya upanishath Anandha valli “*yathO vAchO nivarththanthE*” – even by increasing the bliss 100 folds at each level (humans, dhEvas … brahmA), the bliss (among other qualities) of bhagavAn cannot be comprehended. That is why he is explained in thaiththiriya upanishath as “*Anandhamaya:*” (filled with abundance of bliss).
+- *engaL Ayar kozhundhE* – supreme person taking birth as one among the cow-herd boys – is this to give up on his devotees? \[No – it is to uplift them\]. Did he experience sorrow, bewilderment etc., (in avathArams) to let his devotees go through sorrow, bewilderment etc? \[No – it is to free them from such sufferings\]. The ultimate supreme being, becoming ultimately ignorant cow-herd boy – was this to let his devotees perish? \[No – it is to help them\].
+- *engaL* – **our** – couple of explanations:
+  - AzhwAr cherishes his relationship with the residents of the place where krishNa was born (by saying “leader of **our** cow-herd clan”\].
+  - avathArams are for the devotees. Though his stealing butter etc., have already happened, AzhwAr previously said “eththiRam” and fainted. Similarly, here too, AzhwAr is saying krishNAvathAram is for him only.
+- *Ayar kozhundhu* – the primary in the cow-herd clan. Such emperumAn will protect his devotees.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ काण्कॊडुप्पानल्लन् आर्क्कुन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८२ - ०९</summary>
 
 काण्कॊडुप्पानल्लन् आर्क्कुन्तन्नै क्कैशॆयप्पालदोर्मायन्तन्नाल्  
@@ -14,7 +13,7 @@ title = "०९ काण्कॊडुप्पानल्लन् आर्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "दर्शनं प्रयच्छेन् न केषामपि स्वस्य कर-कृतम् अतिक्रान्तम् एकं मायया, ब्रह्मचारि-वामनं सुन्दरं रूपं प्रदर्श्य भूमिम् आकाशं च परिपूर्णं व्याप्तवतः । दीर्घ-कान्ति-भुजेषु बहुषु विवृद्धस्य देवोपकारकस्य मम पूर्त्या सह, लज्जाम् अदाम्, इतः परं किं दास्यामि मदीयाः समीचीन-ललाटाः पूर्णाः" ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ What else have I to lose?”
 भगवन्तनु तनगॆ ऎष्टे बेकादवरागिद्दरू अन्थ भक्तरु इतर विषयगळल्लि आसक्ति इरुवव रॆगॆ अवरिगॆ तन्नन्नु तोरिसिकॊळ्ळलार. सर्वज्ञनागियू, सर्वशक्तनागियू इद्दरू, तन्निन्द साध्य वागदुदू इदॆ ऎन्दु तोरिसलो ऎम्बन्तॆ, पुट्टवामनन रूपवन्नु तोरिसि, बलियन्नु वञ्चि सि, तन्न पुट्टपादगळिन्द मूरडिभूमियन्नु बेडि, नन्तर भूमियन्नू, आकाशवन्नू अदराचॆगिन लोकगळन्नू अळॆदु वशपडिसिकॊण्ड. हीगॆ माडिद्दु ऎन्था माया चेष्टित? आग आ त्रिविक्रमन कान्ति हेगिरबहुदु? बलियिन्द पडॆद ऎल्ल ऐश्वर्यवन्नू शक्तियन्नू कळॆदुकॊण्ड देवतॆगळिगॆ मरळिकॊट्ट आ त्रिविक्रमनाद वामन. हीगॆ देवतॆगळिगॆ उपकारकनाद. साविरारु तोळुगळुळ्ळ देवाधिदेवनिगॆ नानु नन्न स्त्रीत्वदॊन्दिगॆ नन्न लज्जॆयन्नू कॊट्टुबिट्टॆ. नन्न बळि अवनिगॆ कॊडलु इन्नेनिदॆ? ऎन्नुत्तारॆ. आऴ्वाररु. स्वामिय गुणगळिगॆ तानु मनसोतुहोद मेलॆ, तन्न सर्वस्ववन्नू कॊट्टायितु. तन्नबळि कॊडलु इन्नेनू इल्लवल्ल ऎम्ब आकिञ्चन्यवन्नु आऴ्वाररु तोरुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कस्यापि स्वं समीक्षा-विषयम् अददतो दुश्-शकं स्वस्य कर्तुं
 \*\*साश्चर्यं निस्-तुलं वामन-वटु-शुभ-रूपं प्रदर्श्य प्रपूर्य ।
@@ -87,13 +86,13 @@ Earth, Svarga and all, which He did span and pervade.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "अयम् एव अध्यवसायश् चेद् आत्मात्मीयानि साक्षात् त्यक्ष्यसि" इति वदन्तीर् मातृः प्रति, "पूर्वम् एव सर्वं न अत्यजं किम् ? इतः परं किं त्यक्ष्यामि ?" इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 "दर्शनं प्रयच्छेन् न केषामपि" स्वस्य स्वयत्नेन द्रष्टुम् इच्छतां सर्व-प्रकारेणातिशयित-ज्ञानानाम् अपि स्व-प्रदर्शन-स्वभाववान् न भवति । "करकृतम्" इत्यादि - मायया - "कर-कृतम्" अतिक्रान्तम् एकम् सुन्दरं ब्रह्मचारि-वामनं रूपं प्रदर्श्य मायया कृत्रिमेण । कृत्रिमो नाम - उभय-विभूतियुक्तस्य स्वस्य अकिंचनतयाऽऽगमनम्, श्रियः पत्युः [[स्वस्याथित्वकरणं|स्वस्यार्थित्व-करणं]], लघु-पादं प्रदर्श्य महता पादेन मानम् । "करकृतम् अतिक्रान्तम् - सुन्दरं रूपम्" - कर-कृतम् अतिक्रान्तेन सौन्दर्येण युक्तम् । अकृत्रिमं सौन्दर्यम् । "कर-कृतम्" [[करकृतमित्युक्त्वात्|इत्य् उक्तात्]] चित्र-लिखितं प्राण-विशिष्टम् इव सुन्दरं रूपम् इत्य् अर्थो वा । "ब्रह्मचारि-वामनं रूपम्" - याच्यायां संजात-किणम् अपरिच्छेद्यस्य स्वस्य वामनतया । "सुन्दर-रूपम्" — एवं नाशाय स्वीकृतं रूपं नीराजन-योग्यं भवति । "प्रदर्श्य" -- महाबलिं [[वंचयितुम|वञ्चयितुम्]] अकृत्रिम-सौन्दर्य-वद् ब्रह्मचारि-वामन-रूपं प्रदर्श्य । "भूमिम् आकाशं च परिपूर्णं व्याप्तवतः" -- करे जल-पतन-समनन्तरं समस्त-लोकेषु परिपूर्णं विवृद्धस्य । दीर्घ-कान्तिषु
 
@@ -103,7 +102,7 @@ Earth, Svarga and all, which He did span and pervade.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यही निश्चय है तो तुम, आत्मा और आत्मीय वस्तु को छोड़ दोगी ? माताओं के इस प्रकार पूछने पर इस गाथा में नायिका कहती है कि इन सबको मैं पहले ही छोड़ चुकी हूँ; अब क्या छोड़ गी ?
 ॐ
@@ -180,5 +179,107 @@ Earth, Svarga and all, which He did span and pervade.
 \(i\) The Nāyakī averred in the preceding song that the Lord would certainly grant admission to His transcendent abode, if we unreservedly gave up attachment to all things ungodly. She was hit back by the mates, who said that ail that the Nāyakī could do was to sever her connections with them and go on losing all her possessions, one by one, but she would never gain the Lord, she longed for, at such great cost. And now, the Nāyakī says that she has nothing more to lose, having already lost her feminine bearing itself, along with modesty, its essential ingredient. She has thus lost both her priceless kingdoms, whereas the Lord restored to Indra, his lost kingdom, getting it back from Mahābali. The Nāyakī and Bali sail in the same boat, both having lost their respective kingdoms, enthralled by the Lord’s exquisite charm. Even so, Bali won everlasting fame as a great donor.
 
 \(ii\) The Lord would not reveal Himself to those, who seek to gain His presence, by dint of their own efforts, however exalted they might be. So far as the Nāyakī is concerned, she has been enthralled by His bewitching beauty, which He revealed unto her and, in the process, He has stolen away her heart and all, even as He appeared before Mahābali, as the exquisite Vāmana and snatched away all his possessions. The shoulders and the entire frame of the Lord’s person went on expanding the moment Bali poured water into His right palm, betokening his gift unto the Lord of what was sought of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki‘s mothers say “If you are determined like this, will you not lose everything you have?” and she says “Already I have lost my femininity and shyness; what is there to lose anymore?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Arkkum – even for the most knowledgeable ones
+
+(by self effort)  
+thannai – him  
+kAN koduppAn allan – being the one who does not manifest himself to be seen by them
+
+(for the sake of his devotees)  
+mAyam thannAl – by his deceit  
+kai sey – to create  
+appAladhu – beyond  
+Or – unique  
+kOlam – having beauty  
+mAN – alms seeking  
+kuRaL vadivu – assuming the vAmana (dwarf) form  
+kAtti – and manifesting it
+
+(subsequently)  
+maNNum – earth  
+viNNum – higher worlds  
+niRaiya – to be filled  
+malarndha – blossomed  
+sEN – tall  
+sudar – radiant  
+pala – many  
+thOLgaL – shoulders  
+thazhaiththa – branched out  
+dhEva pirARku – to emperumAn who is the lord of brahmA, rudhra et al  
+ena – my  
+niRaivinOdu – complete femininity and  
+nAN – shyness  
+koduththEn – gave;  
+ennudai – being related to me  
+nal – radiant  
+nudhal – having forehead  
+nangaimIrgAL – oh faultless ones \[mothers\]!
+
+(after losing my intrinsic nature and quality)  
+ini – now  
+en – what  
+kodukkEn – shall I give?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn does not manifest himself to be seen by even the most knowledgeable ones; but such emperumAn, by his deceit, assumed the unique, beautiful, alms seeking vAmana form which is beyond the capacity for anyone to create, and manifested it; he then blossomed to fill the earth and the higher worlds, branched out with many tall and radiant shoulders; , I gave my complete femininity and shyness to such emperumAn who is the lord of brahmA, rudhra et al; oh faultless ones who are related to me and having radiant forehead! What shall I give to him now?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAN koduppAn allan Arkkum thannai* – He is of such nature that he will not show himself to those who try to see him with their own efforts, even if they are most knowledgeable.
+- *kai sey …* – Showing his beautiful alms seeking dwarf form which is beyond creation. mAyam thannAl – kruthrima (deceit). Here the deceit is – arriving as a mendicant while he is the lord of spiritual and material realms, making himself as a seeker of alms while he is the lord of SrI mahAlakshmi and showing small feet, but measuring the world with large feet.
+- *kai seyappAladhAna kOla vadivu* – Having a form which is having beauty beyond creation. Implying natural beauty. Alternatively, implying that it is like a beautiful art which acquired life.
+- *mAN kuRaL vadivu* – Being a prideless alms seeker with a beautiful vAmana form.
+- *kOla vadivu* – The form which was assumed by emperumAn to minimize his greatness, is in itself so great that one would seek to ward off evil eyes.
+- *kAtti* – Manifesting the natural alms seeking dwarf form to mahAbali to deceive him.
+- *maNNum viNNum niRaiya malarndha* – Grew out to fill all the worlds immediately after receiving the water in his hands.
+- *sEN sudarth thOLgaL pala thazhaiththa* – Having well grown, many shoulders which resemble well-branched kalpatharu (wish fulfilling celestial tree).
+- *dhEva pirARku* – One who became the benefactor for dhEvas (celestial entities) by redeeming the kingdom which was lost by indhra.
+- *en niRaivinOdu nAN koduththEn* – I lost two kingdoms \[femininity and shyness\]. indhra regained his kingdom. mahAbali manifested his generosity. But I lost my obedience and shyness which are my great wealth.
+- *ini en kodukkEn* – What more can I give now?
+- *ennudai nannudhal nangaimIrgAL* – Since you don’t realise my suffering, you can remain beautiful, with complete femininity and can also advice me. Previously in the fourth pAsuram she said “*ini en kodukkEn?*“; what is the difference between her statement here and there? There, she lost herself to emperumAn’s presence on periya thiruvadi and his holding the divine chakra in his hand, became attached to mAyakkUththan emperumAn and went to unite with him, but did not get that and hence felt lost there; here she is saying that she lost herself to SrI vAmana’s beauty and simplicity and lost everything like mahAbali.
+</details>
 </details>
 </details>

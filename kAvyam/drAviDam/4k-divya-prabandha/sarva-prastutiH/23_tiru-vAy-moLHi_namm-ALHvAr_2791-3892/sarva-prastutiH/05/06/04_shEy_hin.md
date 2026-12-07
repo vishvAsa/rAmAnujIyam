@@ -1,7 +1,6 @@
 +++
 title = "०४ शॆय् हिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९१ - ०४</summary>
 
 सॆय्गिऩ्ऱ किदियॆल्लाम् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०४ शॆय् हिन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 क्रियमाणा गतयः सर्वा अहम् एवेति वदति करिष्यमाणाश् चाहम् एवेति वदति, कृताः पूर्वं नष्टाश् चाहम् एवेति वदति क्रिया-फल-भोक्ता ऽप्य् अहम् एवेति वदति । [[क्रियाकत 'न्|क्रिया-कृतां]] कर्ता ऽप्य् अहम् एवेति वदति रक्त-कमल-नयन आविष्टः स्यान् ननु, ऋजु-लोक-स्थानाम् इदं किम् इति वदामि रक्त-फलाधराया बाल-मृग्या विषये ॥ ४ ॥
 </details>
@@ -42,7 +41,7 @@ What can I tell the good people of this world about my daughter?
 ईग माडुवदॆल्लवू नाने ऎन्नुत्ताळॆ. मुन्दॆ माडबहुदादवॆल्ला नाने ऎन्नुत्ताळॆ. हिन्दॆ माडियादद्दॆल्ला नाने ऎन्नुत्ताळॆ माडुव कर्मकर्मद फलवन्नुण्णुववनू नाने ऎन्नुत्ताळॆ. कर्ममाडुववरन्नु सृष्टिसिदवनू नाने ऎन्नुत्ताळॆ. कॆन्दावरॆयन्तॆ विशालवू आकर्षकवू आद कण्णुळ्ळवने आवाहनॆगॊण्डिद्दानो हेगो? कर्मदल्लि तॊडगिरुव लोकिगरिगॆ, कॆम्पगॆ हण्णिनन्तिरुव जिङ्कॆयन्तॆ चञ्चलळागिरुववळ विषयदल्लि इवुगळन्नु एनॆन्दु हेळलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[aक्ति|वक्ति]] क्रियमाणं कर्माहम् इतीयं
 वक्तीह भविष्यत्-कर्माहम् इतीयम् ।
@@ -103,13 +102,13 @@ The Lord is referred to as the enjoyer of the fruits of all actions which He con
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 काल-त्रय-भवं क्रिया-जातं सर्वं मद्-अधीनम् इति वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 क्रियमाणा इत्यादि — तत्र वर्तमान-क्रिया-समुदायः[^05_06_4_1], करिष्यमाण-क्रिया-जातम्, पूर्वम् कृतम् क्रिया-जातम् एतत्-सर्वम् मदधीनम् इति वदति । क्रिया-फल-भोक्ता अपि — "अहं हि सर्वयज्ञानां भोक्ता च" (गी॰ ९.२४) इति वदति । क्रिया-फल-भोक्तारश् च मदधीना इति वदति । क्रिया च, फल-भोक्ता च मदधीन इति वदति । [[क्रियाकतु, नित्यादि|क्रिया-कर्तॄन् इत्यादि]] — क्रिया-कर्तॄन् प्रेर्य तासाम् अनुष्ठापयिताहमेवेति वदति । यद्वा तान् एताभिः मदाश्रयण-कृतः करोम्य् अहमेवेति वदति । रक्तासितेक्षणत्वाकारो गतः, पुण्डरीकाक्ष-स्वभावो जातः । अञ्जन-नयनत्वाकारो गतः, रक्त-सुन्दर-विशाल-नयन-स्वभावो जातः । ऋजु-लोक-स्थानाम् — "वक्तुम् शक्यते न" इति च अजानन्तीनाम्, "वद वद" इति पीडयन्तीनाम् गृहीत-ग्राहिणीनाम् युष्माकम् अहम् किम् वदामि ? | रक्तफलाधरायाः — अनुकारेण संश्लेष-समय इव स्थितो अस्याः अधरो यथोत्तरोत्तरम् छविम् प्राप्नोति तथा विकृतिम् गताया [[अतिसुग्धायाः|अतिमुग्धायाः]] — स्वभावम् अहम् किम् वदामि ? | विश्लेषे वैवर्ण्यस्य प्राप्तौ सत्याम् अस्या अधरः छविम् प्राप्नोति किल अनुकार-प्रयुक्त-धृत्या । रक्त-फल-सदृशाधरायाः, मुग्ध-हरिणीवद् अज्ञाया अस्या विषये ॥ ४ ॥
 
@@ -118,7 +117,7 @@ The Lord is referred to as the enjoyer of the fruits of all actions which He con
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह मेरी पुत्त्री, 'काललय में अनुष्ठीयमान यज्ञादि कर्म, मेरे अधीन हैं' ऐसा कहती है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -150,6 +149,127 @@ The Lord is referred to as the enjoyer of the fruits of all actions which He con
 सॆय्य वुलगत्तीर्क् किवै यॆऩ् सॊल्लुगेऩ् सॆय्य कऩिवा यिळमाऩ् तिऱत्ते। (५०१)  
   
 किदि। क्रुदि - सॆयल्। सॆय्गिऩ्ऱ किदि - निगऴ् कालत्तिय सॆयल्; सॆय्वाऩ् निऩ्ऱऩगळ् सॆय्यप्पडुवदऱ्काग इरुक्कुम् सॆयल्गळ् - ऎदिर् कालत्तिय सॆयल्गळॆऩ्ऱबडि। मुऩ् सॆय्दु इऱन्द उम् - मुऩ्ऩमे सॆय्यप्पट्टु मुडिवुऱ्ऱऩवुम्; सॆय्गैप् पयऩ् उण्बेऩ् - ऎल्लाच् चॆयल्गळिऩ् पलऩ्गळै अऩुबविक्किऩ्ऱवऩुम्; सॆय्वार्गळैच् चॆय्वेऩुम्, सॆयल्गळैच् चॆय्गिऩ्ऱवर्गळाग ऎल्लोरैयुम् आक्कुगिऩ्ऱवऩुम्; सॆय्य उलगत्तीर्क्कु। सॆव्वै अऴियाद - सुगुमारमाऩ = पाडुबडाद - पुत्तिक्कु प्रयासैयळिक्क मऩम् वराद उलगत्तैच् चार्न्द उङ्गळुक्कु; सॆय्य कऩिवाय् - किळर्न्द कॊव्वैप् पऴम् पोऩ्ऱ - सॆन्दामरैक् कण्णऩुक्कु पोक्यमाऩ - तिरुप्पवळमुडैयळाय्, इळम् माऩ् तिऱत्तु - अवऩैप् पॆऱामल् माऩ् पोले अच्चमुऱ्ऱुमिरुक्कुम् ऎऩ् पॆण्णिडत्तिले इरुक्कुम् इवै इप्पेच्चुक्कळै ऎऩ् सॊल्लुगेऩ्। अवऩोडु सेर्न्दाऱ् पोऩ्ऱ तोऱ्ऱमुम् सेरामैयाऱ् पिऱन्द अच्चमुम् कलन्दु तोऱ्ऱुगिऩ्ऱऩ। आगवे इवळ् सॆय्य कऩिवायिळमाऩ्। अऩ्ऱि, अवऩागत् तऩ्ऩै निऩैक्कुमिवळ् सॆय्य कऩिवायायिरुत्तल् पॊरुन्दुम्। आगवे अवऩै विट्टुप् पिरिन्द समयत्तिले सॆय्य कऩि पोलिरुक्कुमो ऎऩ विऩव वेण्डा। इदऩै नाम् अऱिवदु ऎव्वाऱॆऩिल्, इळमाऩा यिरुन्दवळ् माऩ् पोले अच्चमुऱ्ऱ कण् उडैयळाऩवळ् इम्बोदु सॆय्य कमलक् कण्णियागक् काणप्पडुगिऩ्ऱाळ्, काणुङ्गळ्। इदु अवऩ् आवेसित्तदाल् ताऩे। आगवे वायुम् कऩि पोलिरुक्किऩ्ऱदॆऩ्ग ऎऩ्ऱबडि। (४)
+</details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति शॆय्किन-माडल्पडुव, किदियॆल्लाम्-कारवॆल्ला, याने ऎन्नुव-नाने ऎन्नुत्ताळॆ ; कॆय् वाननगळुम् - मुन्दॆ नडॆय बेकाद काव्यगळू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ ; र्मु कॆयु इन्सवुम् - मुञ्चॆ (हिन्दॆ) माडल्पट्टु अतीतवाद काव्यगळू, याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ. शॆय कै पर्य-काव्यगळ फलवन्नु, उनुम् - भुजिसुववनू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ ; कॆय्यार्‌क - काव्यगळन्नु माडुववरन्नु, शॆल्वेनु - उण्टु माडुववनू, याने ऎन्नुम् - नाने ऎन्नुत्ताळॆ; शॆय्य कमल कर्ण्ण - कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळ सर्वेश्वरनु, ए कॊलो - इवळन्नु आवेशिसिरबहुदो ? शॆय्य उलकर कु-साधु जनराद ई लोकवासिगळाद निमगॆ, शॆल्य कनिवाय्-बिम्बाधरवुळ्ळ, इळर्मा सुकुमारवा द हुल्लेकरुविनन्तिरुव इवळ, तिवत्तु प्रकारगळाद, इ-ई लीलॆगळन्नु, ऎ जॊल्लुर्के-एनॆन्दु वर्णिसलि ? 
+566 
+( सगर ॥ - 
+पञ्चम शतक. 
+कृत्यं च सर्वमहमेव हि वर्तमानं कृत्यं च भावि सकलं त्वहमेव सत्यम् । कृत्यं च भूतमखिलं त्वहमेव सत्यं कृत्यावळेश्च फलभुक् स्वयमेव चास्मि ॥ कर्तावळीं च सकलामहमेव कृत्वा वर्त किलेति तनया मम व्यक्ति मुग्गा । श्रीपुण्ण कनयनेन हि सम्प्रविष्टा वृत्तं कथं बत! वदानि च कोमलाङ्ग्या ? । 
+GOP
+
+ता॥ वर्तमानवाद कृत्यवू, भविष्यत्यवू, भूतकालद कृत्यवू नाने ऎन्दू, सरकार फलभोक्ता नाने ऎन्दू, सर्व कार कर्तृगळन्नु उण्टुमाडिदवनू नाने ऎन्दू, ई नन्न मगळु हेळुत्ताळॆ. इवळन्नु पुण्डरीकाक्षनाद भगवन्ननु आवेशिसिदन्तॆ तोरुत्तदॆ. ई कोमलाङ्गिय लीलॆगळन्नु निमगॆ एनॆन्दु वर्णिसलि ? (५) तियामल् मण्‌काक्किर्न याने यॆन्नु, तिम्रमॆल् मलैयॆडुत्तेने यॆन्नु, तिम्मामलशुररॆ कॊने यॆन्नु, तिम् काट्टि यव क्यात्तेने यॆन्नुम्, तिम्यामल् कडल्‌ कडॆनेने यॆन्नु, तिवाद कडल्‌वण्णने कॊलो, तिम्माद वुलकर्‌क्कॆ शोलुर्क्, तिम्मार्दॆ तिरुमकळॆयनवे 
+प्रति म्यामल्-आ ज्ञातिलङ्घनव माडदॆ, मण्-भूमियन्नु, काक्किर्ने-रक्षिसुववनु, याने ऎन्नुम् नाने ऎन्नुत्ताळॆ ; तिम्मा मल-चलिसदन्तॆ, मलै - पर्वतवन्नु ऎडुत्तेने ऎन्नुम्-ऎत्ति 
+అ 
+षष्ठ दशक. 
+567 
+दवनु नाने ऎन्नुत्ताळॆ ; तिम्यामल् - तप्पदन्तॆ, अशुर-राक्षस रन्नु, कॊनेने ऎन्नुम् कॊन्दवनु नाने ऎन्नुत्ताळॆ, तिम् काट्टि- उपायगळन्नु तोरिसि, अनु-आ युद्धकालदल्लि, ऐवर्-ऐदुमन्दि पाण्डवरन्नु, काने ऎन्नुम् - रक्षिसिदवनु नाने ऎन्नुत्ताळॆ ; तिम्यामल् - सङ्कल्पवु तप्पदन्तॆ, कडल कडॆने ऎन्नु म् समुद्रवन्नु कडॆदवनु नाने ऎन्नुत्ताळॆ, तिम्माद-आश्रितर क्षणदल्लि) मातिगॆ तप्पद, कडल्‌वर्ण्ण- समुद्रवर्णनाद स्वामियु, एक्कू लो- इवळन्नु आवेशिसिदानॆयो ! तिम्म्याद उलकत्ति कु-तिळिय बेकॆम्ब आशॆयुळ्ळ ई लोकद जनराद निमगॆ, ऎ९ तिरुमक-नन्न ई मगळु, तिम्माद्दु ऎन - तप्पदॆ हॊन्दिद प्रकारगळन्नु, ऎ शूल्लुर्के-एनॆन्दु नानु वर्णिसलि ? 
+(2-70-811)- 
+आज्ञां प्रचार पृथिवीं # रिष्यामि सैरं गिरिं तमचलं समधारयं प्राक्‌ । सर्वासुरावळिमहं नृहनं पुरा तां र्ता पाणवनपि च तगिरा७रक्षम् ॥ 
+सङ्कल्पसिद्धिविधये ज६ धिं प्रमथ्य स्वाभीष्ट भाग हमितीह सुता७ वक्ति । सें मनामुधिनिन हि सम्प्रविष्टा 
+किं वा७ - तनयां प्रति वो७म्मु जाम् ? ॥ 
+3 
+ता॥ ई पृथ्वियन्नु रक्षिसुववनू नाने ऎन्दू, (गोवर्धन) पर्वतवन्नु ऎत्तिदवनू नाने ऎन्दू, राक्षसरन्नॆल्ला ध्वंसमाडि दवनू नाने ऎन्दू, आ ऐदुमन्दिपाण्डवरिगॆ उपायगळन्नु तोरिसि रक्षिसिदवनू नाने ऎन्दू, समुद्रवधनवम्माडि सङ्कल्प सिद्धियं पडॆदवनू नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. समुद्रवर्ण नाद स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ ! ई नन्न मगळ प्रकारगळन्नु निमगॆ एनॆन्दु वर्णिसलि ? 
+568 
+पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki‘s mother says “My daughter is saying that all actions/rituals etc are at her disposal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seyginRa – being performed  
+kidhi – (present) karma/kriyA (actions)  
+ellAm – all  
+yAnE – at my disposal  
+ennum – she said;  
+seyvAn – to be performed  
+ninRanagaLum – actions that are waiting (in future)  
+yAnE – at my disposal  
+ennum – she said;  
+mun – previously  
+seydhu – performed  
+iRandhavum – actions that were completed (in the past)  
+yAnE – at my disposal  
+ennum – she said;  
+seygai – for these actions  
+payan – results  
+uNbEnum – enjoyer  
+yAnE – I am  
+ennum – she said;  
+seyvArgaLai – for the performers of these actions  
+seyvEnum – creator  
+yAnE – I am  
+ennum – she said;
+
+(this)  
+seyya – reddish  
+kamalam – lotus like  
+kaNNan – sarvESvaran having eyes  
+ERak kolO – is it due to his entering her?  
+seyya – you who are honest/straightforward  
+ulagaththIrkku – for the worldly people  
+seyya – reddish  
+kani – fruit like  
+vAy – having lips  
+iLam – young  
+mAn – doe  
+thiRaththu – in her matter  
+ivai – these  
+en – what  
+sollugEn – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “all karma/kriyA (actions) which are being performed are at my disposal”; she said “all actions which are waiting to be performed are at my disposal”; she said “all actions which  were previously performed and completed are at my disposal”; she said “I am the enjoyer of the results of these actions”; she said “I am the creator of the performers of these actions”; is this due to sarvESvaran who is having reddish lotus like eyes entering her? What shall I say to you who are honest/straightforward worldly people in the matter of my young doe like daughter who is having reddish fruit like lips?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *seyginRa kidhi* … – She is saying that all actions which are being performed in the present, waiting to be performed in future and completed in the past, are all at my disposal.
+- *seygaip payan uNbEnum* … – She said as in SrI bhagavath gIthA 10.25 “*aham hi sarva yagyAnAm bhOkthA cha*” (I am the enjoyer of all sacrifices). She said that the enjoyers of the results of actions are at my disposal. Alternatively she is saying that both the actions and the enjoyer of the results of such actions are at my disposal.
+- *seyvArgaLai* … – She said that I am the one who facilitates the performers of actions and will make them perform those actions. Alternative explanation – she said that I am the one who makes them perform these actions and surrender unto me.
+- *seyya kamalak kaNNan* … – She transformed from being “*asithEkshaNA*” (one with black eyes) to be “*puNdarikAksha*” (lotus like red eyes). She transformed from being “*maiya kaNNAL*” (black eyed) to be “*seyya kOlath thadam kaNNan*” (one with beautiful big reddish eyes).
+- *seyya ulagaththIrkku* – Instead of knowing whether it can be explained or not, you keep requesting me to tell about her – what shall I say to you?
+- *seyya kani vAy …* – Due to her enactment of bhagavAn, as during the time of samSlEsham (union), her lips are red; what shall I say about my daughter who is emotionally charged and very young? While the lips become pale during separation, they are red due to her sustenance by enactment. \[What shall I say about \] the matters relating to my daughter who is having reddish lips and is resembling a very young deer.
 </details>
 </details>
 </details>

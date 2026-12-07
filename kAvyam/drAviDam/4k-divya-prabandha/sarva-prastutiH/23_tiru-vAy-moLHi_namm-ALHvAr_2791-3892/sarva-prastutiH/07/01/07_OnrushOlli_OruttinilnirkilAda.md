@@ -1,7 +1,6 @@
 +++
 title = "०७ ऒन्रुशॊल्लि ऒरुत्तिनिल्निर्किलाद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५९ - ०७</summary>
 
 ऒन्रुशॊल्लि ऒरुत्तिनिल्निर्किलाद ओरैवर्वन्कयवरै  
@@ -14,7 +13,7 @@ title = "०७ ऒन्रुशॊल्लि ऒरुत्तिनिल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 एकम् उक्त्वैकस्मिन् प्रकारे ऽस्थितान् अद्वितीयान् पञ्च प्रबल-खलान्, कदाहं जेतुं शक्नुयां तव श्रीकृपा नास्ति चेत् । तदा देवेष्व् असुरेष्व् [[असुरेव्वाकर्षत्सु|आकर्षत्सु]] तरङ्ग-वति समुद्रे सर्प [[वेष्टित्वंकम्|वेष्टयित्वैकम्]], पर्वतं निहितवन् मत्-स्वामिन् पापिष्ठेन मया पीयमान-भोग्यामृत ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ the thieves that make me unstable?
 “कैचॆल्लि कुळितवरिगॆ अवरकार्यम कैगूडुवन्तॆ कृपॆतोरुववनु नीनु, अमृतदन्ति रुव निन्नन्नु सेविसदे समुद्रदल्लॆल्लो सिगुमदॆन्दु अदन्नु हुडुत्त हॊरटवरु देवतॆगळू, दानवरू, आदरॆ अवरिगॆ आ अमृतम दॊरकुवन्तॆ कष्टपट्टवनु नीनु. बन्दु सण्ण पर्वतवन्नु क्षीरसमुद्रदल्लि हाकि, अदन्नु निल्लिसलु साध्यवागदे अवरु कष्टपडुत्तिद्दाग, वासुकि ऎम्ब सर्प वन्नु आ पर्वतक्कॆसुत्ति नीने कूर्मावतारवन्नू ताळि आ बॆट्टदडियल्लि मलगि; आ पर्वतवन्नु (आतुकॊण्डु) क्षीरसमुद्रवन्ने, (नीनुमलगुव आ पाल्गडलन्ने) कडॆयलु नीनु सौकर्य माडि कॊट्टॆ.”
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उक्त्वैकं बलिनो ऽस्थितान् अनुपमान् पञ्चैक-रीतौ खलान्
 त्वत्-कारुण्यम् ऋते कदा कथम् अहं जेतुं पुनश् शक्नुयाम् ? ।
@@ -93,13 +92,13 @@ Notoriously fickle, not sticking to one thing or the other?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 त्वम् उपेक्षसे चेत्, अतिखलानीन्द्रियाणि मम जेतुम् उपायो ऽस्ति किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 एकम् उक्त्वा - "रामो द्विर् नाभिभाषते" (रा॰ अ॰ १८.३०) इत्य् उक्तवन्तम् आश्रित्य निर्भयस् तिष्ठामि किम् ? तथा सति "एतद् व्रतं मम" (रा॰ यु॰ १८.३३) इत्य् एतद् अपि नान्यथा भवेत् किल । एकम् उक्त्वैकस्मिन् प्रकारे स्थितान् - एकां वार्ताम् उक्त्वा तद्-अनुरूप-तयैकस्मिन् अर्थे ऽवर्तमानात् । एकं विषयम् उक्त्वा तद्-अनुभव-पर्यन्तम् एकत्र स्थले ऽवर्तमानान् । अद्वितीयान् पञ्च - एवंभूता अनेके । प्रबल-खलान् - परिचयाधिक्ये [[निर्वृणा|निर्घृणा]] भवेयुः । कदाहं जेतुं शक्नुयाम् - "अद्य न चेत् श्वो जेता, स्वयम् एव जित्वा ऽऽगच्छेद" इति तिष्ठति किम् ? । तव श्रीकृपा नास्ति चेत् — तस्य प्रसादो ऽस्ति चेज् जयो ऽपि सम्भवेत् । "कृपारूपं कान्तिमत्-कृपाणम् आकृष्य प्राहिणवं पञ्चेन्द्रियेष्व् (पेरियति॰ मो॰ ६.२.४) इति" इत्य् उक्तं
 [[P16]]  
@@ -108,7 +107,7 @@ Notoriously fickle, not sticking to one thing or the other?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! यदि आप उपेक्षा करेंगे तो इन दुष्ट इन्द्रियों को जोतने का मेरे पास और कोई उपाय है क्या ? यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -181,5 +180,98 @@ Notoriously fickle, not sticking to one thing or the other?
 \(i\) The churning episode reveals the extent? to which the Lord would go to help His devotees in multifarious roles, and yet, if He does not go to the rescue of the Āḻvār, how can he at all get the better of the notoriously fickle senses?
 
 \(ii\) *The Nectar grand, drunk by this sinner*: Far from being satisfied with the interior bliss with which the Lord has endowed him in super-abundance, the Āḻvār complains that this is not supplemented by external perception and experiences. Conscious of his ingratitude in not acknowledging the many favours already heaped on him by the Lord but running into a complaining mood, the Āḻvār calls himself a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “If you abandon me, would I have any means to win over the most powerful senses?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRu – on that day (when he surrendered unto you having faith in your nithyathva (eternity))  
+dhEvar – dhEvas  
+asurar – asuras (who united with them for the nectar)  
+vAnga – to pull  
+alai – having rising waves  
+kadal – in the ocean  
+aravam – snake named vAsuki  
+aLAvi – coiled around  
+Or – distinguished  
+kunRam – manthara mountain  
+vaiththa – manifesting the magnanimity of how you anchored it firmly  
+endhAy – being my master  
+kodiyEn – having the anguish (of desiring to enjoy you only) unlike them who were satisfied with getting the nectar  
+parugu – to drink  
+in amudhE – Oh one who is eternally enjoyable!  
+un – your  
+thiruvaruL – infinite mercy  
+illaiyEl – if not present  
+onRu – find something and give  
+solli – saying
+
+(until I get it and enjoy the same)  
+oruththinil – in a steady manner  
+niRkilAdha – without being focussed  
+Or – individually independent and not matching together  
+aivar – five senses  
+van – very strong  
+kayavarai – though being together \[with me\], the unknown evil entities  
+yAn – I who am weak
+
+(further, as it was not accomplished before)  
+enRu – when  
+velgiRpan – will win over?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn anchored the distinguished mountain manthara firmly in the ocean with rising waves and coiled it around with the snake named vAsuki, to be pulled by dhEvas and asuras on that day; oh my master who manifested such magnanimous act and is eternally enjoyable to drink for me who is having the anguish unlike them who were satisfied with getting the nectar! When will I who am weak, win over my very strong, five senses which are individually independent and not matching together and though being together \[with me\], they \[sense\] are the unknown evil entities, without a steady mind saying “find something and give, if not present”, .
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *onRu solli* – Am I fearful even after having surrendered to emperumAn who is said as in SrI rAmAyaNam ayOdhyA kANdam 18.30 “*rAmO dhvirnAbhibhshathE*” (SrI rAma is not double-tongued , i.e. does not change his stand)? Since it is said so (that he does not change his stand), his statement in SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham mama*” (This is my vow) will not go waste.
+- *onRu solli oruththinil niRkilAdha* – When a word is said, but even the meaning of the word is not followed. A word is said, and even before it is realised, it will not remain there. oruththu – concentration/focus.
+- *Or aivar* – There are many who are like this.
+- *van kayavarai* – Those who became cruel while getting friendly/used to them.
+- *enRu yAn velgiRpan* – Are you (emperumAn) thinking “If he (AzhwAr) does not win over them today, he will win tomorrow. He will come here, after winning over them, on his own”?
+- *un thiruvaruL illaiyEl* – If his mercy is there, we can win over them. periya thirumozhi 6.2.4 “*aruL ennum oL vAL uruvi eRindhEn aimpulangaL*” (I pulled out the shining sword of his mercy and threw out the five senses). Only when pANdavas could win dhuryOdhana et al without your help, can I win over my senses. arjuna won over his enemies by taking shelter of krishNa. mahAbhAratham dhrONa parvam “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the pANdavas, krishNa is the final goal to be attained, krishNa is their strength and krishNa is their Lord).
+- *anRu dhEvar asurar vAnga* – emperumAn \[again\] asks “Is there anyone \[else\] who became victorious after getting my mercy?” AzhwAr says “When dhurvAsa cursed dhEvas, did they not churn the ocean after having your mercy? Implies that when dhEvas and asuras gave up, he churned the ocean. Alternative explanation – vAngudhal – pulling. He facilitated them to churn the ocean.
+- *alai kadal …* – In the ocean with high waves, having a sentient snake vAsuki as the rope and an unshakable manthara mountain as the mortar, he coiled vAsuki around the manthara and made it easy for everyone to churn; \[everyone includes us too\] even we would have been able to churn it.
+- *endhAy* – Since AzhwAr is also seeking some benefit (kainkaryam), he is considering it \[such favour of emperumAn to dhEvas\] as a favour to himself.
+- *kodiyEn parugu in amudhE* – I am not satisfied with accepting what came out of the churning effort. While I should be satisfied with whatever you have done, I am having the sin to insist you as in the case of \[rudhra saying\] “*attadhu ozhiyach chuttadhu koNdu vA*” (place this flesh aside and bring what is burning in the stove) \[rudhra tested the faith of one of his devotees, to make him cook the flesh of his own son and offer as feast\].
+</details>
 </details>
 </details>

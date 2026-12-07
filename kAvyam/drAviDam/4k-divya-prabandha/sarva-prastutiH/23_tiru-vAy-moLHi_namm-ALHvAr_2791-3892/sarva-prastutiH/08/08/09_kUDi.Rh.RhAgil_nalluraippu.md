@@ -1,7 +1,6 @@
 +++
 title = "०९ कूडिऱ्ऱागिल् नल्लुरैप्पु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४८ - ०९</summary>
 
 कूडिऱ्ऱागिल् नल्लुरैप्पु कूडामैयैक्कूडिनाल्  
@@ -14,7 +13,7 @@ title = "०९ कूडिऱ्ऱागिल् नल्लुरैप्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "सम्भवति चेत् समीचीनो लाभो ऽनुपपन्नम् [[उपद्यते|उपपद्यते]] चेत्, नृत्यत्-पक्ष्य्-उन्नत-ध्वजास्मन्-मायि-भावस् तद् एव । मोक्षं कल्पयित्वैक-प्रकारम् एव भविष्यद्-वर्तमान-भूत-कालेषु, धावित्वा सञ्चरन्तो योगिनश् च सन्ति नासन्तः" ॥ ९ ॥
 </details>
@@ -36,7 +35,7 @@ Reaching god by devotion is the only moksha.
 मरणवन्नु हॊन्दिदवरु भगवन्तनिगॆ समनाद तन्न स्वरूपवन्नु मनस्सिनल्लि कल्पिसि कॊण्डु, होगबेकॆन्दु आऴ्वाररु हिन्दॆ हेळिदरल्लवे? निजवागियू मोक्षवन्नु हॊन्दिदवरु भगवन्तनन्नु सेरिदॊडनॆ अवनन्तॆये आगिबिडुमदु. ऎन्था ऒळ्ळॆय लाभ\! आदरॆ, अदु बरी कल्पनॆअष्टे. इल्लद ऒन्दु वस्तुवन्नु (उदा- मोदकॊम्बु) इदॆ ऎन्दु मनस्सिनल्लि कल्पिसिकॊण्डरॆ अमऎन्दरॆ आ वस्तुम निजवागि इद्दन्तागुत्तदो? हागॆये इद्दू जीवात्मनू मोक्षद नन्तर सर्वेश्वरनाद परमात्मने आगिबिडुवनु ऎम्बुदुअसाध्य. इरुमदू इल्लदुदू ऎरडू ऒन्दे आगिरुमदु साध्यवे? ऎन्दिगू जिवात्मनु जीवात्मनागिये इरुववनु. सर्वेश्वरनाद परमा त्मनु परमात्मनागिये इरुवनु इदेसत्य. आदरॆ, कॆलम योगिगळु मनस्सिनल्ले मोक्षवन्नु कल्पि सिकॊण्डु भूतकालवू, वर्तमानवू, भविष्यत्तू ऒन्दे आगिरुवन्तॆ ऒन्देसमने ओडि अलॆयुत्ता इरुवरु. अवरु मोक्षवन्नु हॊन्दिदरॆ, तावू भगवन्तनन्तॆये आगिबिदुवरॆम्ब भ्रमॆयल्ले इरु वरष्टे” ऎन्नुत्तारॆ आऴ्वाररु. मोक्ष हॊन्दिद चेतननु भगवन्तनन्तॆये सारूप्य, सालोक्य सामीप्यवन्नू हॊन्दि सायुज्यवन्ने हॊन्दिदरू अवनु परमात्मन समीपदल्लि इद्दु अव नन्तॆये इरुत्तानॆये विना अवने आगुमदिल्ल. ऎन्नुमदु ई पद्यद सार.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ऐक्यं गच्छेत् सु-लाभः नटद्-उरु-गरुड-प्रांशु-केत्व्-अस्मद्-अत्या-
 श्चर्यो ऽसौ तत्-तद् एव प्रभवति सकलं दुर्लभो लभ्यते चेत् ।
@@ -85,7 +84,7 @@ In family ties, with all fanciful notions of the final goal.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अन्तिम-स्मृतौ जीव-पर-भेदे प्रस्तुते, अयं भेदो ऽपरमार्थः, तत्त्व-ज्ञाने उत्पन्ने[^8_9_1] आत्मा ब्रह्म चैकम् एवेति वदतो नित्य-संसारिणं चेतनम् एव [[ब्रह्म ेति|ब्रह्मेति]] वदतो मायावादिनो निरस्यति ।
 
@@ -93,7 +92,7 @@ In family ties, with all fanciful notions of the final goal.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 सम्भवति चेत् समीचीनो लाभः - अनुभाषणम् । अनुपपन्नम् उपपद्यते चेदित्यादि - शश-विषाणो वा, गगन-कुसुमं वा, वन्ध्या-सुतो वा ऽनुपपन्नम् उपपन्नं चेत्, "सर्वेश्वरस्य वाहनम्" इति हर्ष-प्रकर्षेण नृत्यन् पक्षी - गरुत्मान् ध्वजो यस्य तादृशः, आश्चर्य-गुण-चेष्टितवान्, गरुत्मतः श्रीमति स्कन्धे पृष्ठाभरण-शोभितः संसारि-चेतनस् तिष्ठेद् इति । तद्-अर्थः - तद्-वस्तु तद्-वस्त्व् एव । वस्तु वस्त्व्-अन्तरं न भवेत् । नित्य-सूरिभ्यो ऽपि परत्वेन संसारि-चेतनान् [[P325]] वदन्तो ऽपि केचन सन्ति किम् ? "मोक्षं कल्पयित्वैक-प्रकारम् एव" - एक-प्रकारम् एव मोक्षं कल्पयित्वा । शास्त्र-मूलतां विना, अविद्या-निवृत्तिर् एव मोक्ष इति [[स्वबुद्धय कं निबद्ध|स्व-बुद्ध्या एकं निबद्ध्य]] । भविष्यद्-वर्तमान-भूत-कालेषु — भूत-भविष्यद्-वर्तमान-कालेषु । धावित्वा सञ्चरन्तो योगिनश् च सन्ति - निष्प्रयोजनं स्खलित्वा सञ्चरन्तो महायोगिनश् च सन्ति । नासन्तः - न सन्तीति नास्ति[^8_9_2] । कालो ऽनादिः कृतानां पापानाम् अवधिर् नास्ति । एवम्-भूता महा-पुरुषाः सन्तीति न सम्भवेत् किम् ? ॥ ९ ॥
 
@@ -102,7 +101,7 @@ In family ties, with all fanciful notions of the final goal.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अन्तिमस्मृति में जीवात्मा और परमात्मा का भेद प्रस्तुत होने पर, 'यह भेद अवास्तविक है, तत्त्वज्ञान होने पर आत्मा और ब्रह्म एक हो जाते हैं' यह कहते हुए नित्य संसारी चेतन को ब्रह्म बताने वाले मायावादियों का, इस गाथा में निरास किया जा रहा है ।
 
@@ -169,5 +168,97 @@ In family ties, with all fanciful notions of the final goal.
 \(i\) Meditation of the Lord during the last moments of one’s life, emphasised by the Āḻvār in the preceding song, stresses incidentally the basic difference between the two entities, namely, the ‘Jīva’ (individual soul) and ‘Paramātmā’ (īśvara, the Supreme Lord). Unfortunately, there are perverts, extant in this world at all times, who propagate fanciful notions that the individual soul, rid of nescience, becomes ‘Brahman’ and thereafter, there is but a single entity, namely, ‘Brahman’, the other entity, the ‘Jīva’ having ceased to exist, as such. The Āḻvār now condemns such heresies.
 
 \(ii\) If the impossible happens, that is, the incompatibles blending into one, as in the fanciful event of the individual soul and the Super-Soul (the Supreme Lord) blending into a single entity, the Āḻvār wonders what a grotesque and preposterous misfit it would turn out to be. The individual soul can then be the Master of Garuḍa, the Eternal Hero and fly on him. But this cannot be, flying on Garuḍa being the sole prerogative of the Lord. It is indeed a pity that there have been in the past, there are at present and there will be in the future, persons expounding such heretical doctrines according to their individual fancies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, while explaining anthima smruthi (remembrance during final moments), the presence of ISvara and AthmA is emphasised; mAyAvAdhis (those who propound the philosophy of everything other than brahmam being illusion) say “there is no such difference between these entities; this AthmA and brahmam are the same” highlighting the chEthana who is a nithya samsAri (one who has been in samsAra eternally) to be the same as brahmam, AzhwAr condemns them.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUdiRRAgil – if it is possible (that the jIvAthmA who is a nithya samsAri is the same as brahmam who is greatly distinguished)  
+nal – good  
+uRaippu – will it not be an unachievable feat that is attained?  
+kUdAmaiyai – seen as impossible to occur in this world, such as rabbit having a horn  
+kUdinAl – only if those occur  
+adhu – that jIvAthmA
+
+(being the vEdham \[having it as his (garuda’s) body\] which is faultless pramANam (source of knowledge))  
+Adal – having beautiful movements (due to close proximity to bhagavAn)  
+paRavai – periya thiruvadi (garudAzhwAr)  
+uyar kodi – having as great flag (highlighting emperumAn’s greatness)  
+em – enjoyable by his devotees  
+mAyan Avadhu – will become sarvESvara who has amazing svarUpa (nature), rUpa (form), guNa (qualities);  
+adhuvE – that jIvAthmA will remain itself;
+
+(an entity becoming another entity is unnatural, but what is the source for this?)  
+oru parisE – by the individual’s intelligence
+
+(without any authentic source)  
+vIdai – mOksham (liberation)  
+paNNi – imagined  
+edhirvum – future times  
+nigazhvum – present times  
+kazhivum – past times, without any distinction  
+Ay – being in the same state  
+Odi – running (swiftly as said in “*samsAra padhavIm vrajan*“)  
+thiriyum – those who roam around  
+yOgigaLum – yOgis  
+uLarum – are present;
+
+(in this continuous stream of samsAra caused by anAdhi karma (karma since time immemorial))  
+illai allarE – they are not absent.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If it is possible \[for AthmA to become sarvESvara\], will it not be an unachievable, good feat that is attained? Only if those which are seen as impossible to occur in this world, such as rabbit having a horn, occur, that jIvAthmA will become sarvESvara who has amazing svarUpa (nature), rUpa (form), guNa (qualities), who is enjoyable by his devotees, who is having periya thiruvadi who is having beautiful movements, as his great flag; that jIvAthmA will remain itself; yOgis who imagine such mOksham \[of AthmA becoming brahmam\] by their intelligence, who remain in the same state in future, present and past times and who run and roam around, are present; they are not absent. Implies that even such great yOgis \[who imagine AthmA to become brahmam\] exist and condemns them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdiRRAgil nal uRaippu* – Re-emphasising.
+- *kUdAmai …* – If non-existing entities such as rabbit horn, lotus on the sky, sterile woman’s son comes to existence, samsAri chEthana (bound soul) can become the one having periya thiruvadi who is dancing blissfully due to being sarvESvara’s vehicle, as his flag, having amazing qualities and activities, and one decorating the shoulders of periya thiruvadi.
+- *adhu adhuvE* – AthmA will remain itself; an entity cannot become another entity.
+
+When asked “Is there someone who speaks about samsAri chEthana to be the one \[emperumAn\] who is greater than nithyasidhdhas (eternal residents of paramapadham)?” AzhwAr says,
+
+- *vIdaip paNNi oru parisE* – Instead of basing it from SAsthram, just based on their intelligence, imagining that the elimination of ignorance is liberation \[mAyAvAdha philosophy says when the AthmA gets rid of ignorance, it becomes brahmam\].
+- *edhirvum nigazhvum kazhivumAy* – Those who are present in past. future and present times.
+- *Odith thiriyum yOgigaLum uLarum* – The great yOgis who roam around without any \[worldly\] expectation are present.
+- *illai allarE* – Their absence is inapplicable. Time is eternal; there is no end to the sins which are committed. In this should there not be such great yOgis \[AzhwAr being sarcastic\]? Is there anything impossible in samsAram?
+</details>
 </details>
 </details>

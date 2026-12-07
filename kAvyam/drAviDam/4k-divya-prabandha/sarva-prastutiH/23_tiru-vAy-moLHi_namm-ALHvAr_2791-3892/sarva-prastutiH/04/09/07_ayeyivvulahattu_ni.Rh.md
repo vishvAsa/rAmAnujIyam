@@ -1,7 +1,6 @@
 +++
 title = "०७ अयेयिव्वुलहत्तु निऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१७ - ०७</summary>
 
 आये।इव् वुलगत्तु निऱ्पऩवुम् तिरिवऩवुम्  
@@ -14,7 +13,7 @@ title = "०७ अयेयिव्वुलहत्तु निऱ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मातर् एतल्-लोके स्थावराणि जंगमानि त्वम् एवान्येन केनापि वस्तुना विना तव स्थितत्वात् । व्याधिर् जरा मरणं जन्माधिर् इत्य् एतेषाम् अभावाय, आह्वानं कुरु दासस्य क्रूर-लोकं मा प्रदर्शय । ॥ ७ ॥
 </details>
@@ -34,7 +33,7 @@ Call me, your slave, to your place and keep me with you:
 ई लोकदल्लि निन्तिरुवुवू, चलिसुवुवू नीने आगिये, मत्तॆ बेरॆ यावॊन्दु वस्तुवू इल्लदन्तॆ नीनिरुवॆयाद्दरिम्द \(व्यापिसिकॊण्डिरुवॆयाद्दरिन्द\), सङ्कट, मुप्पु, हुट्टु, सावु, बन्धन, ऎम्बिवुगळु नीगुवन्तॆ, ई क्रूरवाद लोकवन्नु तोरिसदन्तॆ, ई दासनन्नु कूगि करॆदुको. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[लोकेडिस्मन्|लोके ऽस्मिन्]] स्थिर-जङ्गमात्मक-तया भूत्वा त्वम् एकं विना ऽ-
 प्य् अन्यं ते स्थितितः पदार्थम् इह मे व्याधिर् जरा वा मृतिः ।
@@ -121,13 +120,13 @@ And lifted up to Your feet in high heavens.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अपेक्षितस्य तद् एव लाभाभावेन, "फलं स्वस्य चेत् स्वयम् एव यत्नं कृत्वाऽऽगच्छेद्" इति [[चितयतीति|चिन्तयतीति]] निश्चित्य सकल-पदार्थानां त्वदधीनतया त्वम् एव त्वद्-उपगमन-मार्गम् अवलोकयेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 मातः - "माता पिता" (जितन्ते स्तोत्रम् १.३५) इत्य् उक्त-प्रकारेण मम सर्वविध-बन्धुवर्ग-भूतेत्य् अर्थः । एतल्-लोके स्थावराणि जंगमानि त्वम् एव - मातः - एतल्-लोके स्थावर-जंगमात्मकाः सर्वे पदार्थाः, त्वद्-बोधक-शब्दे ऽन्तर्भूताः प्रकाराः, त्वम् एक एव प्रकारी । अन्येन केनापि वस्तुना विना - "नेह नानाऽस्ति" (कठोपनिषद् २.१.११) "आत्मैवाभूत् तत् केन कं [[पश्ये३|पश्येत्]]" (बृहदारण्यकोपनिषद् ४.५.१५) इत्य् उक्त-प्रकारेण, अ-ब्रह्मात्मकः स्वतन्त्रः कश्चन पदार्थो नास्तीत्य् उच्यते । तव स्थितत्वात् - एवं रूपेण तव स्थितत्वात् । व्याधिरित्यादि - शरीरस्य आगतेन शरीरी आत्मा यथा सुख-दुःखे प्राप्नोति, तथा ममागतेन सुख-दुःखेन तव भवेतां तथाविधः सम्बन्धः; एवं सति, जन्म-निबन्धनानीमानि व्यसनानि निवर्त्य ।
 
@@ -138,7 +137,7 @@ And lifted up to Your feet in high heavens.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने मनोरथ की तत्काल प्राप्ति न होने से श्रीसूरि विचार करने लगे- निश्चय ही भगवान् यह सोच रहे हैं कि 'यदि फल अपने को चाहिये तो उन्हें स्वयं ही यत्न करके मेरे पास आना चाहिए' फिर वे बोले - प्रभो ! समस्त पदार्थ आप के अधीन हैं, अत: स्वप्राप्ति के उपाय को आप ही दिखाने की कृपा करें; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -196,5 +195,86 @@ And lifted up to Your feet in high heavens.
 \(i\) *Lord to the Āḻvār*: Why don’t you try to get what you aspire for, without my interference?
 
 \(ii\) *Āḻvār to the Lord*: Sire, not a tiny twig can move without Your aid. Having segregated me from the rest, as a legitimate aspirant for entry into heaven, why don’t you release me from this world and make me a ‘Mukta’, the released soul in heaven, which You intend me to be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram, as AzhwAr‘s desire was not fulfilled immediately, he thought emperumAn remains silent thinking “you yourself try and reach me” and says to emperumAn “as the identity, existence etc of all entities are fully under your disposal, instead of showing this samsAram which is turning away from you, mercifully see that I reach your divine feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who are the antharyAmi of everyone should accept me so that I don’t see this cruel sorrow-filled world”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+i uvalagaththu – in this world  
+niRpanavum – immovable entities  
+thirivanavum – movable entities  
+nIyE Ay – you yourself  
+maRRu oru poruLum – any other entity  
+inRi – without  
+nI – you  
+ninRamaiyAl – as you exist
+
+(as the SarIrI (soul) will set out to eliminate the disease, etc of the SarIra (body))  
+nOyE – disease  
+mUppE – old-age  
+piRappE – birth  
+iRappE – death  
+piNiyE – pain (also, indicates poverty)  
+enRa – these individual aspects which are cause for sorrow  
+ivai – these  
+ozhiya – to eliminate  
+adiyEnai – me who is a servitor (of you)  
+kUyE koL – mercifully call and accept me;  
+kodu – cruel  
+ulagam – world  
+kAttEl – hide them from me (my eyes)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As you exist yourself \[i.e., the in-dwelling super soul\] as the movable and immovable entities without any other entity in this world, mercifully call and accept me who am a servitor (of you) to eliminate these disease, old-age, birth, death, pain (also poverty) which are cause for sorrow; hide the cruel world from me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AyE* – Can be considered as “thAyE” (Oh mother!), as said in sthOthra rathnam 5 “*mAthA pithA*” (Mother, Father …), Oh one who is all kinds of relationships to me! Alternative explanation,
+- *ivvulagaththu niRpanavum thiriuvanavum nIyE – AyE* – You are the prakAri (substratum) and all the movable and immovable entities of this world are the prakAram (attribute) and thus they all are indicated as “you”.
+- *maRRoru poruLum inRi* – Explaining that there is no entity which is not pervaded by brahmam (bhagavAn) and existing independently as said in katavalli upanishath 2.4.11 “*nEhanAnAsthi kinchana*” (There is no plurality of entities) and in bruhadhAraNyaka upanishath 6.5 “*AthmaivAbhUth thathkEnakampaSyEth*” (once one realises that the world is the body of paramAthmA, he can independently see that one paramAthmA).
+- *nI ninRamaiyAl* – after you exist in such manner.
+- *nOy* … – An AthmA (soul) will feel joyful or sorrowful for the occurrences on its dhEham (body); since you are having such relationship with me, you \[should\] eliminate these anguishes which are caused by birth. nOy and piNi are synonyms – here they are used to identify mental and physical diseases.
+- *kUyE koL* – You should mercifully call for and accept me instead of thinking “let him come on his own”.
+- *kodu ulagam* – This world which is engaged in worldly pleasures based on sound, touch etc, leaving you aside.
+- *kAttElE* – Like dhrushti visham (the poison which kills on seeing it), if AzhwAr sees this world, he will die. Since AzhwAr is requesting emperumAn to hide this world from his vision, it is to be understood that he is not seeing it. But when emperumAn shows the world to him just as he mercifully bestowed faultless knowledge and devotion to AzhwAr, AzhwAr will see it. But how does it match with AzhwAr saying “*ivai enna ulagiyaRkai*” (How sad are these worldly situations!) – due to “parahitham” (well-wishing for others), AzhwAr meditated upon that before; here, AzhwAr is saying “You should make sure that such worldly situations do not touch me”.
+</details>
 </details>
 </details>

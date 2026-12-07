@@ -1,7 +1,6 @@
 +++
 title = "०९ इन्रॆन्नैप्पॊरुळाक्कि त्तन्नैऎन्नुळ्वैत्तान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६८ - ०९</summary>
 
 इन्रॆन्नैप्पॊरुळाक्कि त्तन्नैऎन्नुळ्वैत्तान्  
@@ -36,7 +35,7 @@ and I understood why I was hurt by my senses.
 उद्देशिसिद्दॆनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वाद्य माम् अपि सद्-अर्थम् अधान् मयि स्वं
 मां बाह्य-गं खलु तदाधित किं चिकीर्षुः ।
@@ -186,5 +185,130 @@ Surely, it is the Lord’s spontaneous grace that is now being shed on the Āḻ
 \(ii\) Granting that the Āḻvār was not conscious of any merit in him, as such, could it be that the Lord redeemed him because of some hidden merit in him (ajñāta sukṛta) leading to vicarious reward? Well, the Āḻvār, endowed with knowledge, full and complete, clear and concise, who has thrown light on himself as well as many others through his mystic comprehension right from where he was, would certainly be conscious of the hidden merit in him, if there was any such thing at all. No doubt, the Āḻvār had a God-bent mind, soaked in God-love, but these traits of ‘Adveṣa’ (nonhatred and non-disinclination) and ‘ābhimukya’ (loving attention) towards God were not the outcome of his own merit but the work of God Himself. Did not the Āḻvār admit in II-7-8, that the Lord reconditioned his foul mind and redeemed it? Again, did he not acknowledge, in the immediately preceding song (2-7-7), that it was Vāmana, his Lord, Who ushered in him a mind, laid at His lotus feet, adoring Him all the time? It may be recalled, in this context, that Nampiḷḷai would say that it was not a case of reconditioning the Āḻvār’s mind, so as to make it God-bent, but one of providing a new mind altogether from the Lord’s strong-room, where valuables are stored up.
 
 \(iii\) If the Āḻvār, who had strayed away, far too long, veered round and said that, by his own inclination, he lodged the Lord in his mind and that both he and his mind submitted to the Lord’s loving care, it should be realised that it was through the Lord’s strenuous and unremitting endeavours that the Āḻvār could be brought round, in this manner. The mere inclination to submit oneself to the Lord’s loving protection cannot, by any means, be regarded as the means employed for attaining Him, for, on the face of it, it is ludicrous to equate things which bear no comparison to each other. The casual utterance of the words ‘Mādhava’ and ‘Tirumāliruñcōlai’ without so much as the thought crossing one’s mind that the former is the Lord’s name and the latter, the name of a pilgrim centre very dear to Him, could no doubt come in for reward at the hands of the merciful Lord, according to His extra-liberal standards of securing the vicarious redemption of His subjects. Even so, much-too-slender that these methods are, they can hardly be regarded as the means for the attainment of the Supreme Lord. As a matter of fact, there was a time when the Lord claimed the Āḻvār as His own, and the latter repelled the former, saying that he Was his own and called upon the Lord to prove His claim by adducing the relevant evidence in support thereof. The Lord was knocked down, at every turn, by the recalcitrant subject, evidence such as the ‘Vedas’ and the utterances of the sages being dubbed partisan, one-sided and so on. When all arguments failed, the Lord had to wean round the Subject, crossing swords with Him, by exhibiting His enthralling Form. It was this exquisite charm of the Lord that induced God-love in the straying subject and made him realise and repent that he had expropriated the Lord’s property, all along, that is, looked upon his soul as belonging to him whereas it actually belonged to the Lord and thus committed a grave theft (ātmāpahāra). When all is said and done, the Lord Himself constitutes the merit (Sukṛt) for the Āḻvār’s deliverance and if the Lord’s redemptive grace did not alight on the Āḻvār, so far and it materialised only now, no other explanation can be adduced except attributing this to the Lord’s sweet, spontaneous grace, alighting, at His will, on the subjects of His choice, as the Āḻvār himself has brought out now and again. Well, it is the influx of the Lord’s grace that really matters and not the why and wherefore of it. Does any one who quenches the parching thirst, by drinking the milk of the cocanut, ever pause to examine beforehand how at all the milk got inside the cocanut?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inRu – now (after the initial merciful glance occurred)  
+ennai – me (who previously remained as said in “*asannEva*“)  
+poruL Akki – made to be an entity (as said in “*santhamEnam*“)  
+thannai – him (who is distinguishedly enjoyable)  
+en uL – in my heart (which is to be given up)  
+vaiththAn – (voluntarily brought and) placed;  
+anRu – previously (before such merciful glance occurred)  
+ennai – me (who is fully at his disposal)  
+puRam pOga – to stay away, by being engaged in worldly pleasures (facing away from him)  
+puNarththadhu – vowed  
+en seyvAn – why?  
+kunRenna – to be said as a hill  
+thigazh – shining  
+mAdangaL sUzh – surrounded by mansions  
+thiruppErAn – emperumAn who is in thiruppEr  
+onRu – the reason for one (of these two scenarios)  
+enakku aruL seyya – to mercifully explain to me  
+uNarththal uRREn – was focussed (saying “you should truthfully inform me”).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Now, emperumAn made me to be an entity and placed himself in my heart; previously, why did he have the vow to let me stay away by being engaged in worldly pleasures? I was focussed on making emperumAn who is in thiruppEr which is surrounded by shining mansions which are like hills, mercifully explain the reason for either one of the scenarios. Implies that if the reason for one scenario is explained, other will be opposite to that. When the nirhEthuka vishayIkAram (pursuit without any reason) is questioned, even bhagavAn, the omniscient, does not have an answer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+AzhwAr is saying I was focussed on asking emperumAn “Why did you mercifully accept me today and ignore me previously?” Alternatively – seing sarvESvaran’s urge in carrying AzhwAr to paramapadham, asks him “While your highness are urging much more than me, why did you remain relaxed in separation of me since time immemorial?” AzhwAr says “If your urge today is true, you should not have remained relaxed previously”; as said in SrI rAmAyaNam sundhara kANdam 36.33 “*nathvAm ihasthAm jAnIthE*” (emperumAn is not aware of your presence here), some one had to mediate in between; he remained relaxed only due to not knowing where you are mercifully present, had he known the location, would he have remained relaxed even for a moment? Do you have to know this from my words? *kamala lOchanE* – Is the beauty of your eyes not sufficient to prove this? *rAma:* – Do you have to be unaware of him? SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi vinAthAm asithEkshaNAm*” (SrI rAma says – I will not survive even for a moment without seeing sIthA who has dark eyes). *rAma: kamala lOchanE* –  It is not that you are unaware of him; also it is not that you have not seen yourself in a mirror. *kamala lOchanE* – Alternatively, why is the redness in the eyes and anger?
+
+- *inRu ennaip poruL Akki* – I, who was like asath (matter), have been transformed to be an entity today. He said in thiruvAimozhi 5.7.3 “*poruL allAdha ennai*” (I who was like matter).
+- *thannai* – He who is desired by even the noblest persons.
+- *en uL vaiththAn* – He brought himself and placed inside me fully so that he is inaccessible for others.
+- *anRu* – AzhwAr is speaking about all the earlier times, before acquiring his special mercy. inRu (today) implies the time after acquiring unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“.
+- *ennaip puRam pOgap puNarththadhu en seyvAn* – AzhwAr remains “Both separation from him previously, and union with him now, are due to his desire”. Can AthmA which is parathanthram (subservient) move away or come close, on its own?
+- *kunRu …* – Such praiseworthy person is the one who is residing in thiruppEr which is surrounded by shining mansions which resemble an array of hills.
+- *onRu enakku aruL seyya* – You can give the reason for abandoning me previously or accepting me now.
+- *uNarththal uRREnE* – I stood to request him to impress upon his divine heart to give a response for this. emperumAn said “Do we have to explain this? Don’t you already know?” AzhwAr said “I don’t know; your highness, who are omniscient should mercifully explain”. emperumAn said “That is because, you accepted my entry in to your heart and to reside there”; AzhwAr asked “Is there anything like my acceptance? thiruvAimozhi 1.7.7 ‘*yAn otti ennuL iruththuvam enRilan*‘ (I did not think about keeping him inside my heart with acceptance)” emperumAn said “Even if you did not invite me, you worshipped me after my entry”; AzhwAr said “as said in thiruvAimozhi 2.7.7 ‘*maruvith thozhum manamE thandhAy’* (you bestowed the mind that made me fit well at your enjoyable lotus feet and worship), even that was done by your highness”; emperumAn said “Yes; even otherwise, at par with me, you did not desire for worldly pleasures”; AzhwAr said “as said in  thiruvAimozhi 2.7.8 ‘*ennaith thImanam keduththAy* (you reformed my evil mind), even that was done by your highness”; emperumAn said “even if you did not do any of these, you worked on increasing *‘madhinalam’* (thiruvAimozhi 1.1.1 – the knolwedge and devotion) which I bestowed on you”; AzhwAr said “as said in thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya viLaiviththa* *kAramar mEni*” (made abundant ocean like devotion to occur by your cloud-like divine form), even that was done by your highness”; in this manner, as AzhwAr kept following up with more questions, emperumAn became speechless, as being consumed by an ocean. nanjIyar asked bhattar “What was the ultimate answer given by ISvaran for this question?” bhattar mecifully said – emperumAn became shy thinking “How can I respond to AzhwAr having not acquired him all along, placing the blame on him?” and stood drawing patterns with his toe on the ground – is there any other response which can be given by him? That is – emperumAn will neither say “You did not have the desire before to reach me” nor say “You have not pursued any means previously”; but will this not lead to vaishamya (partiality \[of selecting a particular individual randomly\]), nairgruNya (cruelty \[letting AthmAs suffer without any reason\]) for ISvara and sarvamukthi prasangam (emperumAn should have liberated all, if there is no specific aspect in the AthmA to attain the goal)? No. That does not occur. Since emperumAn is working since time immemorial to create adhvEsham (no hatred) and ichchA (desire) and is waiting for an opportune time for that to mature in every AthmA. Since emperumAn did not respond any further, AzhwAr thought “We have known the answer; this must be the reason for his favours now: when we are not considering his coming into contact with us as unfavourable, and he was looking for an opportunity for such time when we don’t avoid him. Or, when we give up the pursuit of all other means and pursue emperumAn himself as the means, he will bestow the result”. Now, why did emperumAn not mercifully explain this as the answer?  emperumAn would not explain this natural attribute of a chEthana having consciousness, as a sAdhanam (means) to attain him; he is the only upAyam (means); he remained silent thinking “What can I, who blamed AzhwAr (AthmA) all along, say?” He is the one who will feel shy for what will occur in the future as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshA hi mamAthulA*” (this is immense shame for me, for not reaching out to you and helping these brAhmaNas before they came to me); emperumAn’s state is such that, he had to respond to AzhwAr’s step-by-step questions. The desire which is a natural attribute of consciousness is not contrary to the true nature of the self. emperumAn asked “Would you not be satisfied, if you acquired your desired goal?” AzhwAr responded “Yes that is sufficient for me”. Would a thirsty person drink the tender coconut water only after analysing and finding out how the water entered the coconut in first place?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “
+
+*inRennaip poruL Akkith thannai ennuL vaiththAn*  
+*anRu ennaip puRam pOgap puNarththadhu en seyvAn  
+kunRennath thigazh mAdangaL sUzh thiruppErAn  
+onRu enakkaruL seyya uNarththal uRREnE*
+
+Now, emperumAn made me to be an entity and placed himself in my heart; previously, why did he have the vow to let me stay away by being engaged in worldly pleasures? I was focussed on making emperumAn who is in thiruppEr which is surrounded by shining mansions which are like hills, mercifully explain the reason for either one of the scenarios. Implies that if the reason for one scenario is explained, other will be opposite to that. When the nirhEthuka vishayIkAram (pursuit without any reason) is questioned, even bhagavAn, the omniscient, does not have an answer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। “इऩ्ऱु कारणमेयिल्लामल् ऎऩक्कु नऩ्मै सॆय्दवऩ् मुऩ्बु ऎऩ्ऩै कैविट्टिरुन्ददऱ्कुक् कारणम् ऎऩ्ऩ?” ऎऩ्ऱु केट्कवेण्डियिरुन्ददु ऎऩ्गिऱार्।
+
+*इऩ्ऱॆऩ्ऩैप् पॊरुळ् आक्कित् तऩ्ऩै ऎऩ्ऩुळ् वैत्ताऩ्*  
+*अऩ्ऱु ऎऩ्ऩैप् पुऱम् पोगप् पुणर्त्तदु ऎऩ् सॆय्वाऩ्*  
+*कुऩ्ऱॆऩ्ऩत् तिगऴ् माडङ्गळ् सूऴ् तिरुप्पेराऩ्*  
+*ऒऩ्ऱु ऎऩक्करुळ् सॆय्य उणर्त्तल् उऱ्ऱेऩे*
+
+असत्ताग इरुन्द ऎऩ्ऩै इऩ्ऱु सत्ताऩ वस्तुवाक्कि मिगवुम् उयर्न्द इऩिमैयै उडैयवऩाऩ तऩ्ऩै ऎऩ् नॆञ्जुळ्ळे वैत्ताऩ्। मुऱ्कालत्तिल् ऎऩ्ऩै मऱ्ऱ विषयङ्गळिल् ईडुबट्टु इरुक्कुम्बडि ऎण्णियिरुन्ददु ऎदऱ्काग? कुऩ्ऱॆऩ्ऱु सॊल्लुम्बडि विळङ्गुगिऱ माडङ्गळ् सूऴ्न्द तिरुप्पेर् नगरिल् ऎऴुन्दरुळियिरुक्कुम् ऎम्बॆरुमाऩ् इवै इरण्डिल् ऒऩ्ऱुक्काऩ कारणत्तै अरुळिच्चॆय्वदऱ्काग नाऩ् ऎदिर्बार्त्तिरुक्किऱेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नन्नॊळगॆ ऒंदागि , स्थिरवागि नन्नल्लि नॆलॆसिरुव ऎंपॆरुमानरिगॆ नानु केळबेकॆंदिरुवॆ, ‘इष्टु दिन नन्नन्नु एकॆ परिगणिसलिल्ल?’ ऎंदु.”  
+***इन्‍ऱॆन्नै प्पॊरुळाक्कि त्तन्नै ऎन्नुळ् वैत्तान्,  
+अन्‍ऱॆन्नै प्पुऱम् पोग प्पुणर्तदु ऎन्‍शॆय्‍वान्,  
+कुन्‍ऱॆन्नत्तिगऴ् माडङ्गळ् शूऴ् तिरुप्पेरान्,  
+ऒन्‍ऱॆनक्करुळ् शॆय्य उणर्तल् उऱ्ऱेने ॥***  
+ऎंपॆरुमानरु नन्नन्नु ऒंदु ऒळ्ळॆय अनुकूलकरवाद वस्तुवन्नागिसि, अवरन्ने नन्न हृदयदल्लि सेरिसिदरु. आदरॆ नन्नन्नु लौकिक संतोषगळल्लि इदक्कॆ मॊदलु मुळुगुवंतॆ माडिद्दरु.एकॆ अवरिंद नन्नन्नु दूर माडिद्दरु? हॊळॆयुव पर्वतगळंतॆ इरुव दॊड्ड दॊड्ड मनॆगळन्नु हॊंदिरुव तिरुप्पेर् नगरद वासियागिरुव ऎंपॆरुमानरु ननगॆ करुणॆयिंद ई ऎरडु सन्निवेशगळन्नु विवरिसलि. इदर अर्थ ऒंदर कारणवन्नु अवरु विवरिसिदरॆ, इन्नॊंदु अदर तद्विरुद्धवागिरुत्तदॆ. आदरॆ निर्हेतुक विषयीकारम् (एनू कारणविल्लदॆये दयपालिसुव गुण) नन्नु ई प्रश्नॆ केळिदरॆ, भगवंतनादरू , ऎल्ला कडॆयू इरुववनादरू अवनिगू उत्तर हेळलु बरुवुदिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- ** ‘”ई रोजु तननु तानु नातो संबंधपरचुकॊनि, नालो स्थिरमुगा ऐक्यमैन भगवानुडिनि “इंतकालमु नन्नु ऎंदुकु पट्टिंचुकोलेदु?” अनि प्रश्निचालनुकुंटुन्नानु”, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+इन्ऱॆन्नै प्पॊरुळाक्कि  तन्नै ऎन्नुळ्‌ वैत्तान्‌  
+अन्ऱु ऎन्नै प्पुऱंबोग पुणर्तदॆन्‌ शॆय्यान्‌  
+कुन्ऱॆन्न त्तिगळ् माडंगळ्‌ शूळ्‌ तिरुप्पेरान्‌  
+ऒन्ऱु नक्करुळ्‌ शॆय्य उणर् त्तल्‌ उऱ्ऱेने
+
+इप्पुडु, भगवानुडु नन्नु ऒक अस्तित्वंगा मार्चि, तन हृदयंलो पदिलपरचुकुन्नाडु; कानि इंतकुमुंदु, नन्नु तनकु दूरंगा उंडमनि लौकिक सुखाललो ऎंदुकु उंचाडु? ऎत्तैन पर्वतालला मॆरिसे भवनालु चुट्टुपक्कल उन्न तिरुप्पेर्लो निवासुडै उन्न भगवानुडिनि नुंडि ई प्रश्नलकि जवाबु आशिस्तुन्नानु. ई दृष्टांतमुललो एदो ऒकदानिकि विवरण इस्ते अदि मरॊक दानिकि विरुद्धंगा उंटुंदनि सूचिस्तुंदि. निर्हेतुक विशयीकारान्नि (ऎटुवंटि कारणं लेनि अन्वेषण) प्रश्निंचिनप्पुडु, सर्वज्ञुडैन भगवानुडु कूडा समाधानमु इव्वलेडु.
+</details>
 </details>
 </details>

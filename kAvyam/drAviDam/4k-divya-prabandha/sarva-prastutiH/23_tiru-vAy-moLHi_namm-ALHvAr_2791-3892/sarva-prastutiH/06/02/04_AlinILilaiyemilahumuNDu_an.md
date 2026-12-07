@@ -1,7 +1,6 @@
 +++
 title = "०४ आलिनीळिलैयेमिलहुमुण्डु अन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५७ - ०४</summary>
 
 आलि ऩीळिलै येऴुलग मुण्डऩ्ऱु नीगिडन् दाय्,उऩ् मायङ्गळ्  
@@ -14,7 +13,7 @@ title = "०४ आलिनीळिलैयेमिलहुमुण्ड�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वटस्य वर्धमाने दले [[सप्तलोकों|सप्त-लोकान्]] भुक्त्वा तदा त्वं शयितवान् असि, त्वन्-मायाः उपरि दिवौकसो ऽपि न जानन्तीतः परं मम भर एव ।
 
@@ -37,7 +36,7 @@ Don’t try to play with me:”
 अन्दु एळु लोकगळन्नू उण्डु नीनु आलद ऎळॆय ऎलॆय मेलॆ पवडिसिदॆयन्तॆ. मेलण लोकगळ देवतॆगळे इदन्नुअरियदिरुवाग इन्नू नम्म पाडेनु? वेलायुधदन्तॆ हॊळॆयुव विशालवाद कण्णुळ्ळवराद महिळॆयरु आटवाडतक्क सुळिगळल्लि, अवुगळ सुत्तुमुत्तलल्लिये इद्दुकॊण्डु, दनकरुगळन्नु मेयिसबल्लवने, नमगॆ नीनु सुळ्ळु हेळबेड. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वं भुक्त्वा सप्त-लोकीं वितत-वट-दले तत्र काले ऽशयिष्ठा
 जानन्त्य् आश्चर्य-चेष्टास् तव न हि विबुधास् ते वयं के न विद्मः ।
@@ -104,13 +103,13 @@ The Lord refuted the Nāyakī’s allegation of hollowness and insincerity and p
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "अस्माभिर् उक्तेषु सर्वेष्व् एताः अन्यथा-बुद्धिं कुर्वन्ति; अस्मान् विना सत्तानुवृत्त्य्-अशक्तौ जातायाम्, अस्माकम् अर्ध-क्षण-विलम्बासहिष्णुतया किले"त्य् अवलोक्य "यूयं माम् एवम् कथं वदथ, अहं पित्रादि-परतन्त्रो न भवामि किम् ? ते मम हस्ते [[यष्ट|यष्टिं]] दत्त्वा 'त्वं गत्वा [[गाश्वारयित्वा|गाश् चारयित्वा]] ऽऽगच्छेति वदन्ति चेत् मया 'ने'ति वक्तुं शक्यते किम्" इत्य् अवदत्; पित्रादि-परतन्त्राणां सतां [[गाश्वारयतां|गाश् चारयतां]] चारण-प्रकारो ऽयं किम् ? त्वया क्रियमाणा व्यापारा अनुरूपाश् चेत् त्वयोच्यमानानि वचांस्य् अप्य् अनुरूपाणि स्युः ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 वटस्य वर्धमाने दले — सप्त-लोकीम् भुक्त्वा तदा त्वम् शयितवान् असि — एकम् वट-पत्रम्, तद् अपि वृन्तात् पृथङ् न जातम्; तत्र, सप्त-लोकीम् उदरे निधाय, एको यशोदादीनाम् —
 
@@ -130,7 +129,7 @@ The Lord refuted the Nāyakī’s allegation of hollowness and insincerity and p
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — किसी गोपी और श्रीकृष्ण के सम्बाद को इस गाथा से भी चित्रित किया जा रहा है । सुन्दरियों ! तुम लोग, मुझे क्यों कोस रही हो ? मैं पिता आदि के परतन्त्र हूं, अतएव उन की आज्ञा पर गाय चराने जाना हीं पड़ेगा । इस पर नायिका ने कहा - प्रभो! यह, गोचारणकी कौन- सी रीति है ? आप के वचन और व्यवहार - दोनों ही विचित्र हैं ।
 
@@ -188,5 +187,101 @@ The Lord refuted the Nāyakī’s allegation of hollowness and insincerity and p
 प्र एलकुम-सप्तलोकगळन्नू, उण्णु-भक्षिसि, आर्लिनीळि- ऒन्दु आलद (विशालवाद) ऎलॆयल्लि, अनु - आ दिन, नी - नीनु, किडस्टाय्-मलगिदवनल्लवे?, र्उ- निन्न, मायळ्-कृत्रिम चेष्टॆ गळन्नु, मेलॆ ऊर्ध्वलोकद (अस्पष्ट संसारगद्धराद), वानवरु -नित्यसूरिगळू, अत्रियार् तिळियलाररु. इनि-हीगिरुवल्लि, ऎम् परमे नावु वर्णिसबल्लॆवो ? नेर्लिनेर- वेलायुधदन्तॆ शत्रु नाशकवाद, तडम्-विशालवाद, कण्णिनार् कण्णुगळुळ्ळ स्त्रीयरु, विद्यॆयाडु-आट आडुव, शूलै-मरळुगुड्डॆयन्नु, शूनिने सुत्ति निन्ते, कालि-हसुगळन्नु, मेय्वल्लाय्- नीनु मेयिसबल्लव नल्लवे ?; ऎम्मॆ -नम्मन्नु, करेल्-कॆणकि मातनाडबेड,
 
 ता॥ सप्तलोकगळन्नू भक्षिसि ऒन्दु आलद ऎलॆयमेलॆ नीनु अन्दु मलगिदवनल्लवे ? निन्न कृतिमचेष्टॆगळन्नु ऊर्ध्वलोकद नित्यसूरिगळू तिळियलाररु. हीगिरुवल्लि नमगॆ वर्णिसलु अव शक्यवो ? चेतोहरवाद विशालनेत्रगळुळ्ळ स्त्री जनरु आडुव मरळु गुड्डॆयन्नु सुत्ति निन्तल्लवॆ नीनु हसुगळन्नु मेयिसुववनु ! नम्मन्नु सुम्मनॆ कॆणकबेड (निन्न रहस्यवन्नॆल्ला नावु उद्घाटिसलु शक्तरल्लवष्टॆ !-ऎन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, emperumAn angrily said “As I delayed a little bit to go to tend the cows, should you consider me to be focussed on something else?”, parAnguSa nAyaki says “For you who can make the impossible happen, what can not be said?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. emperumAn thought “They are misunderstanding whatever I am saying due to the anguish in separation and inability to tolerate my fractional delay” and said “Can you speak to me like this? Am I not obedient to my parents? Can I refuse to them if they hand over a cane to me to tend the cows?”. She replied “Is this how one who is obedient towards his parents and goes to tend the cows behaves? Only when your acts remain truthful, your words will remain truthful!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezhulagum – all worlds  
+uNdu – consuming them (to keep them in his small stomach)  
+Alin – the banyan’s (which makes one wonder “where did this spring from”)  
+nIL – stretched (having blossomed)  
+ilai – on the leaf  
+anRu – on that day (when all worlds were not present due to the total deluge)  
+nI – you (who has childishness of not knowing that you may slip and fall into the deluge)  
+kidandhAy – did you not lie down without any worries!
+
+(such)  
+un – your  
+mAyangaL – mischievous acts  
+mElai – those who are without any contact with materialistic aspects  
+vAnavarum – nithyasUris (permanent residents of paramapadham)  
+aRiyAr – will not know (as they let you go and seek out for butter as said in thiruviruththam 21 “*Or mAyaiyinAl Ittiya veNNey thoduvuNNap pOndhu*“);  
+ini – now  
+em – to speak about (this)  
+paramE – is it possible?
+
+(leave that aside)  
+vElin nEr – destroying people like a spear  
+thadam – vast  
+kaNinAr – those who are having eyes
+
+(due to not leaving their sight)  
+viLaiyAdu – playing  
+sUzhalai – sand hill  
+sUzha – surrounding  
+ninRE – standing there  
+kAli – cattle  
+mEykka vallAy – aren’t you greatly skilled to accomplish the impossible tasks such as tending the cows to their stomach’s full satisfaction?
+
+(hence)  
+emmai – we who know your mischief  
+nI – you  
+kazhaREl – don’t try to fool us (by saying “why are you blaming me for telling lies, when I had gone to tend the cattle?”)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Once upon a time, did you not lie down on the stretched banyan leaf without any worries, after consuming all the worlds! Even the nithyasUris who are without any contact with materialistic aspects will not know your mischievous acts; now, is it possible to speak about it? Aren’t you greatly skilled to accomplish the impossible tasks such as standing around the sand hills which are part of the playing arena for those who are having vast spear like eyes and tending the cows to their stomach’s full satisfaction? You don’t try to fool us who know your mischief.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Alin nIL ilai Ezhulagum uNdu anRu nI kidandhAy* – A banyan leaf, which is only stretched as much as it has blossomed; on that, you slept having the seven (all) worlds in your stomach, and rested when even yaSOdhA et al were not there for your protection. Aren’t you the one who places the whole creation inside your stomach and having a small form and resting alone during total deluge! Is it difficult to handle these matters when you can unite those aspects which cannot be united? Whatever you say \[about being obedient towards parents\] cannot work in the group of lovers; here you should mingle along as said in “*pithA nAma mUrdhnaS SirO rOga:*” (the great disease named father) and SrIvishNu purANam 5.18.22 “*kurava:kim karishyanthi*” (what would the elders do to us). You should remain as said in 5.3.6 “*annai en seyyilen? Ur en sollilen?*” (What shall we do if mother does something? What shall we do if the people of the town say something?). Will they satisfy our needs by pouring water as said in SrIvishNu purANam 5.18.22 “*dhagdhAnAm virahAgninA*” (I am burnt by this fire of separation)? You should not tell these reasons to me while you should be coming to us without their knowledge!
+- *un mAyangaL mElai vAnavarum aRiyAr* – \[vAnavar\] Not the created beings such as indhra et al, but even nithyasUris don’t know your mischief. Though it is said in “*brahmAbinivEdha nArAyaNam prabhum*” (Even brahmA does not know SrIman nArAyaNan, the sarvESvaran) to indicate that brahmA et al also have ignorance about emperumAn, since the current context is talking about emperumAn ignoring his dear ones, it is more apt to talk about nithyasUris (who are most dear to him); while they wait to worship him with the necessary paraphernalia as said in thiruviruththam 21 “*sUttu nanmAlaigaL thUyana Endhi*” (carrying the best garlands),  he went seeking for butter “*Ittiya veNNey thoduvuNNap pOndhu*“; then he gave up the butter and went seeking nappinnaip pirAtti as said in “*kOttidai AdiRRu adalAyar kombinukkE*“. The current situation is where he is discarding the older consorts and seeking newer consorts. \[He is\] like those who manifest the desire for the newly married wives.
+- *ini em paramE* – They are considering themselves on a par with nithyasUris. Is it possible for us to understand what is inconceivable by them? You tell those details to some one else other than us. He asks “Why? Are you saying that I did not tend the cows? Or are you saying that you don’t know? Or are you saying me that I am telling lies?”; \[they said\] even if we agree that you tended cows, is this how you did it?
+- *vElin nEr thadam kaNNinAr viLaiyAdu sUzhalaich chUzhavE ninRu kAli mEykka vallAy* – It appears that you are captivated by the beautiful eyes of the girls, while tending the cows! Having vast, beautiful eyes which are lot greater in capacity than those who can enjoy them. emperumAn who torments the girls who saw his beautiful eyes as said in nAchchiyAr thirumozhi 14.4 “*kArththaN kamalak kaNNennum nedum kayiRu paduththennai, Irththuk koNdu viLaiyAdum Isan thannaik kaNdIrE*” (Have you seen my lord who is binding me with the lengthy rope of his cool cloud like eyes and attracting me), is now tormented by these girls with their eyes.
+- *viLaiyAdu sUzhalaich chUzhavE ninRu kAli mEykka vallAy* – Did your parents not say “You should not return until your stomach gets filled \[with the food that is given to you\] and the stomachs of the cattle also get filled”? Did they tell you to tend the cows at a particular location? If you are to do something different from what they instructed \[that tending cows within our vision\], could you not do it here? We see not even a blade of grass, and you are tending the cows where these girls are playing with the sand hills; it is unbelievable that you could fill the stomachs of the cattle. As you filled the stomachs of the cattle where there is no opportunity to do that, this can also be considered as a special skill of yours in accomplishing impossible tasks as explained previously \[in resting on the banyan leaf\].
+- *vallAy* – She is saying – aren’t you the one who only does what you like irrespective of anyone telling you to do anything! Instead of understanding their sarcasm, he thought “they are praising my ability” and tried to speak about his own greatness; she remained “we spoke for a while to stop him from arguing; and he is speaking more”. SrI rAmAyaNam sundhara kANdam 36.31 *ithIva* – Previously hanuman spoke at length; sages \[hanuman et al\] would not understand what is going on in the minds of the lovers; he is saying “in this manner”. *dhEvI* – an outsider \[hanuman\] will not understand the exchanges between the lovers. *vachanam mahArtham* – not only for outsiders, even the visionary leaders \[SrI rAma\] will not know \[what sIthAp pirAtti is thinking\]. *tham vAnarEndhram* – There is none comparable to hanuman; though sugrIva mahAraja was crowned for his SEshathvam (servitude), hanuman was the epitome of pArathanthriyam (being totally dependent on SrI rAma). Among everyone present, even sugrIva did not have the opportunity to meet sIthAp pirAtti and speak to her. *madhurArtham* – one cannot withdraw from speaking \[due to the words being very sweet\]. *ukthvA* – she spoke to have him \[hanuman\] and his \[hanuman’s\] entourage sustain. *SrOthum punas thasya vachObirAmam* – she herself saw that “he can bring back dead people to life”; she wanted to hear hanuman speak about SrI rAma who she quashed \[by blaming him previously\]. *rAmArtha yuktham* – for the benefit of SrI rAma; knowing that only he can fulfil her desire; *virarAma* – as she spoke at length and also cannot speak overriding the words about her swAmi (SrI rAma), she stopped speaking and let him speak. *rAmA* – we are not fortunate to see SrI rAma directly witnessing this beautiful quiet moment instead of her lengthy speech. \[In this manner\] He (emperumAn) tried to argue \[with parAnguSa nAyaki\].
+- *emmai nI kazhaRElE* – Would those who tormented, try to finish us as well?
+- *emmai* – we who are suffering in separation from you,
+- *nI* – You who never separate from us, You who are not bothered by the separation.
+- *kazhaRElE* – don’t keep arguing with us; you cannot speak like this. When it is just you \[who has committed offense of discarding us\] and us \[who are suffering\], how apt is it for you to argue with us? You are speaking considering us to be chEthana (one who has knowledge)! That too you are speaking more and more. Only those who have helped in difficult times, can speak \[as you have not helped, you cannot speak like this\]!
+</details>
 </details>
 </details>

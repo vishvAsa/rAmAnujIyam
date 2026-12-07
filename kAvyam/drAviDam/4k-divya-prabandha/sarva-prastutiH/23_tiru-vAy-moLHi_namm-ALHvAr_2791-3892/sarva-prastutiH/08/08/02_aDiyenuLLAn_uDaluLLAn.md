@@ -1,7 +1,6 @@
 +++
 title = "०२ अडियेनुळ्ळान् उडलुळ्ळान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४१ - ०२</summary>
 
 अडियेनुळ्ळान् उडलुळ्ळान् अण्डत्तगत्तान् पुरत्तुळ्ळान्  
@@ -14,7 +13,7 @@ title = "०२ अडियेनुळ्ळान् उडलुळ्ळा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दासस्य ममान्तः-स्थः शरीर-वर्त्य् अण्डावसथो बहिः-स्थः सदृशम् एवेदम् इति वक्तुं योग्य-प्रकारवान् न भवति परात् परः ।  
 परिमल-युक्त-गन्धादि-रसेष्व् आनन्दस्य निवृत्तावद्यस्य सारेणाविच्छिन्नानन्द-महिमवाञ् ज्ञानोपरितन एकः ॥ २ ॥
@@ -35,7 +34,7 @@ He has undiminished fame and he is in the feelings of all.
 “ब्रह्माण्डदल्लू अदर हॊरगू इरुव ऎल्ला वस्तुगळिगू अन्तरात्मवागिरुववनू, तनगॆ सरिसाटियागियू तनगिन्त उत्तमरागियू यारू इल्लदवनू, परात्परनू, नित्यसूरिगळिगू देवतॆगळिगू नायकनादवनू हॊसदागि अरळिद हूगळल्लिरुव सुगन्धदल्लू सूक्ष्मवागिरुवव नू, मधुविनसारतमवागिरुववनू, दुःखवन्नुनाशमाडि, सुखद सूक्ष्मवाद सारदल्लिरुववनू, सुखदल्लिरुव अल्पवाद स्थिरवल्लदभागवन्नु कळॆदु निरन्तरवाद, अविच्छिन्नवाद आनन्दवागिद्दु, अत्यन्त महत्वमळ्ळवनू, ज्ञान, अनुभवदल्लि नित्यसूरिगळिगू, मुक्तरिगू मेल्पट्टवनागिद्दु, तन्न हिरिमॆयन्नु नन्नअल्पत्ववन्नु परिगणिसदवनूआद स्वामियु नन्नमनस्सिनल्लि शाश्वतवागि नॆलॆसि द्दानॆ. अष्टेअल्लदे नन्न शरीरदल्लू व्यापिसिरुव सर्वेश्वरनाद अवनिगॆ नन्नविषयदल्लि ऎष्टु प्रीति\!” ऎन्दु भामकरागुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासस्यान्तः स्थितो मे वपुषि च बहिर् अप्य् अण्डतो ऽन्तश् च वर्ती
 शक्यो वक्तुं न चेदृग्-विध इति सुतरां यः परस्मात् परश् च ।
@@ -138,5 +137,99 @@ The Āḻvār has high-lighted, in this song, ‘śeṣatva’ or exclusive serv
 Of the two principal attributes of the Individual soul, namely, ‘Jñātṛtva’ (bliss of wisdom or knowledge) and ‘śeṣatva’ (service to the Lord), why should the latter alone be taken as the essential attribute of the soul, in preference to the former? This has been examined at great length in aphorism 73 of ‘Śrīvacana Bhūṣaṇam’. It is reproduced below.
 
 If ‘Jñātṛtva’ is held to be the sole attribute of the soṇṭ, this is also the attribute of the Lord and hence it is necessary to bring out the distinguishing feature of the individual soul. If, on the other hand, ‘Śeṣatva’ is held to be the sole attribute of the soul, this attribute is applicable to ‘Acit’ (non-sentient matter), as well, and it cannot, therefore, be the distinguishing feature of the soul. And so, both the attributes of the ‘Jīva’ (soul), namely, ‘Jñātṛtva’ and ‘Śeṣatva’ are attracted. We now come back to the question, as to which of these two should be considered the essential attribute of the soul. Could it be ‘Jñātṛtva’, which stamps out the soul from the unintelligent matter or ‘Śeṣatva’ which differentiates ‘Jīva’ from ‘Īśvara’ (Lord)? ‘Śeṣatva’ or service unto the Lord, being that which sustains the individual soul and makes it thrive, this attribute naturally comes to the fore, relegating the other attribute to the back-ground. The assumption of ‘Jñātṛtva as the essential attribute of the ‘Jīva’, would place it on a par with the Lord and this smacks of ‘Advaita’ or non-difference between the two entities. This is effectively quelled by the ‘Śeṣatva’ aspect of the ‘Jīva’. When this topic came up for discussion in Saint Rāmānuja’s holy court of religious discussions, the Saint, although perfectly informed in the maṭṭer, wished to get it expounded by his Guru, Tirukkōṭṭiyūr Nampi. Kūrattāḻvāṉ, the illustrious disciple of Saint Rāmānuja, was sent, all the way to Tirukkottiyur to learn from Nampi the truth, in this regard. Even after waiting on Nampi for six long months, Āḻvān could not obtain from the great-preceptor, any hint. But, when he sought Nampi’s permist sion to return to Srīrangam, the latter condescended, at long last, to pin-point the truth admirably, by pointing out: “Son, don’t you know that Saint Nammāḻvār, inspired and endowed by the Lord Himself with perfect knowledge, has said ‘*Atiyēṉ uḷḷāṉ*’ (*the opening words of this song*)?” Grasping at once the implication of this, Āḻvāṉ exclaimed with joy, “Good Sire, I am indeed blessed, I have known the truth” and returned to his Master at Srirangam. The exact import of these two words has already been set out in sub para above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “emperumAn who is greatly distinguished, not only mercifully entered me, he also mercifully entered my body”. Since AzhwAr uses the word “*adiyEn uLLAn*” (present in me, the servitor) where he should be using “*en uLLAn*” (present in me), I and adiyEn are understood to be synonyms.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aNdaththu – for all entities inside the oval shaped universe  
+agaththAn – being the antharAthmA (indwelling soul)  
+puRaththu – outside the universe, the entities such as avyaktha (unmanifested matter), mahath (the great element), ahankAra (the ego)  
+uLLAn – being the AthmA  
+idhuvE – this itself  
+padi – form  
+enRu – as  
+uraikkalAm padiyan – one who has the form to say  
+allan – not being  
+param paran – being the one who is greater (than nithyasUris and mukthAthmAs who are greater than these entities here in samsAram)  
+kadi sEr nARRaththuLLAlai – fully immersed and enjoyed the collection of great fragrances  
+inbam – joy’s  
+thunbam – (due to being insignificant and impermanent) sorrow’s  
+kazhi – having the elimination  
+nErmai – the subtle aspect’s  
+odiyA – eternal (due to having no breaks)  
+inbam – joy’s  
+perumaiyOn – having the boundless nature  
+uNarvil – in knowledge  
+umbar – being superior (like the joy which is eternal, boundless etc)  
+oruvan – one  
+adiyEn – I (inside what is said as aham (I) which is identified exclusively by servitude)  
+uLLAn – is present as antharAthmA inside;  
+udal – in SarIram (body, which is to be rejected)  
+uLLAn – is residing in the heart too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the antharAthmA for all entities inside the oval shaped universe and the entities such as avyaktha (unmanifested matter), mahath (the great element), ahankAra (the ego) outside the universe; yet he cannot be said to be present in this form only \[not limited to few qualities/definitions\]; he is greater than all; he is having the greatness of subtle, eternal, unbounded joy, which is like the joy of being fully immersed and enjoyed the collection of great fragrances, after eliminating all the sorrow; his knowledge is greater than the superior ones’ (who have such joy as explained before); such great emperumAn is present in me, the servitor; he is also inside the heart in my body. “*padiyE idhu*” indicates the lack of similes for emperumAn. The example of joy derived from fragrance, is given to instill faith in us \[to understand that bhagavAn will be pure, without any blemish\] since there is no example for emperumAn who is with ubhayalingam \[two aspects – with auspicious qualities, without any blemish\], with great knowledge/bliss which is distinguished from all other entities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyEn uLLAn* – kUraththAzhwAn, after serving thirukkOshtiyUr nambi for six months, was about to leave \[Once in emperumAnAr‘s kAlakshEpam, a question arose on the true identity of AthmA – whether it is knowledge/bliss or servitude; emperumAnAr instructed kUraththAzhwAn to go to thirukkOshtiyUr nambi and have the doubt clarified; he had gone there and spent six months serving nambi, but nambi never asked AzhwAn why he had come; thinking of returning to SrIrangam, being unable to handle the separation from emperumAnAr, he decided to leave\]; nambi said to him “AzhwAn! ? Have you not seen AzhwAr saying ‘*adiyEn uLLAn*‘?” AzhwAn said “I am grateful for this insight”. Where AzhwAr should have said “***en** uLLAn*“, he said “***adiyEn** uLLAn*“. This is because, AthmA is not identified by gyAnam (knowledge) and Anandham (bliss); but is identified by SEshathvam (servitude). Implies that – servitude towards bhagavAn is more intrinsic than knowledge and bliss.
+- *udal uLLAn* – Just as for the chEthana (sentient being), bhagavAn’s divine auspicious form is more desirable than bhagavAn’s true nature, for ISvara, AzhwAr‘s divine form is more desirable than AzhwAr’s true nature; this is similar to prideful persons having desire for the dirt/sweat of their beloved ones. With this – the view points such are “jIva-para bhEdham (difference between jIvAthmA and paramAthmA), jIva paraspara bhEdham (difference among jIvAthmAs) and SEsha-SEShi sambandham (servant-master relationship between jIvAthmA and paramAthmA) are false principles” are negated naturally.
+
+When asked “who desires your divine form?” AzhwAr says,
+
+- *aNdaththu agaththAn puRaththuLLAn* – One who is present in the entities which are present inside the oval shaped universe and outside it. Implies that, emperumAn who is omnipresent, became captivated in an entity (AzhwAr), that too in a small part (heart) of that entity.
+- *padiyE idhu* – “Is this his nature?”  He does not have a fully matching simile. Only if there is another entity which is omnipresent and which controls every other entity, can we cite that entity as a simile.
+
+When asked “how can we explain him then?” AzhwAr says,
+
+- *param paran* – One who is superior to all superior entities. As said in bruhadhAraNyaka upanishath 4.3 “*nEthi nEthi’”*(not like this, not like this – emperumAn cannot be understood in any specific way), we can only that he is unlike anything else.
+
+When asked “Still, how can we try to understand him?” AzhwAr says,
+
+- *kadi sEr nARRaththuL Alai* – Alai – madhu (honey). Both kadi and nARRam indicate parimaLa (fragrance) – meaning “greatly fragrant”. Also, kadi could mean freshness, meaning “freshly fragrant”. Since parimaLa is not a physical substance, the nARRam (scent) of it is indicated.
+- *inbath thunbak kazhi nErmai* – There is pure enjoyment of that experience, which is the subtle joy – where all the sorrows from it are eliminated \[in this world, with every joy, there is an aspect of sorrow – eliminating that aspect\]. Since the fragrance in the flower is highlighted as the example, the sorrowful aspect \[blemish\] in that is its insignificant and temporary in nature; the subtle joy which is derived after eliminating such blemish; that is unblemished joy.
+- *odiyA inbap perumaiyOn* – The uninterrupted and great joy. One who has eternal and perfect joy; as said in thaiththirIya upanishath “*Anandhamaya:*” (one who is filled with bliss).
+- *uNarvil umbar oruvanE* – One who is superior in knowledge. Saying that emperumAn who has distinguished gyAnam and Anandham.
+- *odiyA inbap perumaiyOn uNarvil umbar oruvan – adiyEn uLLAn – udal uLLAn* – One who is greatly desirable for everyone, is the one who desires my body.
+</details>
 </details>
 </details>

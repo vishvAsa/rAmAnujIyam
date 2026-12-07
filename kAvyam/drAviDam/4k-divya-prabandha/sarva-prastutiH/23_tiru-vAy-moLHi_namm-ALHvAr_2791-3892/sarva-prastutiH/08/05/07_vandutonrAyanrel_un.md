@@ -1,7 +1,6 @@
 +++
 title = "०७ वन्दुतोन्रायन्रेल् उन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१३ - ०७</summary>
 
 वन्दुतोन्रायन्रेल् उन् वैयन्तायमलरडिक्कीळ्  
@@ -14,7 +13,7 @@ title = "०७ वन्दुतोन्रायन्रेल् उन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आगत्य प्रादुर्भव नो चेत् तव लोक-विक्रान्त-कुसुम-चरणयोर् अधः, प्रथमम् आगत्याहं यथा तिष्ठेयं तथा ऽग्र आहूय दास्यं स्वीकुरु । रक्त-शीतल-कमल-नयन-शय-चरणेन [[रक्ताधरेणकेन|रक्ताधरेणैकेन]] नील-सूर्येण, अन्तः-शून्य-किरण-विस्तारिणा विकसता सदृश ! स्वामिन् ॥ ७ ॥
 </details>
@@ -34,7 +33,7 @@ shining as it rises and spreads its endless rays.
 बन्दु कप्पादसूर्यनु नसुकॆम्पाद अन्ददकण्णुगळू, दिव्यवाद कै कालुगळिन्दलू ऎल्ला दिक्कुगळल्लू अनन्तवाद किरणगळन्नु हरडिकॊण्डु विकासगॊण्डन्तिरुव सुन्दरनाद, स्वामिये\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीताताम्र-सरोज-जिन्-नयन-पाण्य्-अङ्घ्र्य्-अब्ज-शोणाधरः
 श्यामासङ्ख्य-कर-प्रसारि-विकसत्-सूर्योपमास्मत्-प्रभो ! ।
@@ -98,13 +97,13 @@ And from this vassal service do command.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अत्रागत्य प्रादुर्भावं तस्यानभिमतत्वे तत्राहूय दास्य-स्वीकारं वा [[कुवित्याह|कुर्वित्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 आगत्य प्रादुर्भव - मम [[नयनगोचरस्थल|नयन-गोचर-स्थले]] आगत्य प्रादुर्भावः कर्तव्यः । पितृ-पाद-[[शृङ्खलायाइछेदार्थमागत्य|शृङ्खलायाश् छेदार्थम् आगत्य]] कृतो यः प्रादुर्भावः सो ऽत्रागत्य प्रादुर्भवेत्य्-अनेन विवक्षितः । नो चेत् - [[ममातिमवलोक्य|ममार्तिम् अवलोक्य]] तव कृपया ऽऽगत्य मुखं प्रदर्शयितुं न विचारयसि चेत् । तव
 
@@ -115,7 +114,7 @@ And from this vassal service do command.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे नाथ ! यहाँ आकर प्रगट होइये, अथवा यह अभिमत न हो तो वहीं बुलाकर सेवा स्वीकार करें; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,98 @@ And from this vassal service do command.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is granting the Lord the option either to come down here so that he may behold Him or if, in the light of His grandeur and the pettiness of the supplicant, He doesn’t deign to come, He would do well to take him over to that end (Heaven). There, the Āḻvār would not only behold the Lord and have his heart’s fill but he would also want the Lord to take service from him, so that he could render unstinting service at the Lord’s feet which spanned the worlds and, in the process, stepped on the heads of one and all, without distinction of high and low, Vaśiṣṭa or caṇḍāla. The Lord’s enchanting beauty has made the Āḻvār pine for Him and like the fish out of water, he can’t bear being apart from Him any longer and hence, this kind of insistence on his part.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “Either you should come here and bless me or if there is a reason for your non-arrival, you should take me there and engage me in service”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sem – reddish  
+thaN – cool  
+kamalam – like a lotus  
+kaN – eye  
+kai – hand  
+kAl – foot  
+sivandha – reddish  
+vAy – having mouth  
+Or – a  
+karu nAyiRu – dark bluish sun
+
+(not limited to thousand)  
+andham – end  
+illA – not having  
+kadhir – rays  
+parappi – spreading  
+alarndhadhu okkum – resembling well expanded  
+ammAnE – Oh lord (who has physical beauty)!  
+vandhu – coming (with that beauty)  
+thOnRAy – you should appear;  
+anREl – otherwise  
+vaiyam –  the whole universe  
+thAya – united (without any limitation)  
+malar – like a blossomed lotus  
+adik kIzh – under the divine feet  
+mundhi – coming forward  
+yAn – I  
+vandhu – come  
+niRpa – to stand (by sustaining myself)  
+un – your  
+mugappE – in divine presence  
+kUvi – calling  
+paNi – service  
+koLLAy – should mercifully engage me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who are resembling a well expanded dark bluish sun which is having reddish, cool lotus like eye, hand, foot and reddish mouth, which has endless rays which are spreading! You should come and appear in front of me; otherwise, you should call me to make me come forward and stand under your blossomed lotus like divine feet which united with the whole universe and mercifully engage me in service in your divine presence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhu thOnRAy* – You should appear in my sight. AzhwAr is calling emperumAn who is praised as in periya thirumozhi 8.5.1 “*thandhai kAlil vilangaRa vandhu thOnRiya thOnRal*” (the lord who appeared to break the shackles of his father), to come and appear in front of him.
+- *anREl* – If you don’t see my suffering and your compassion, and present yourself to me. Also explained as, if you don’t see my inferiority and your supremacy, and present yourself to me.
+- *un vaiyam thAya malar adi* – The divine feet which did not discriminate between vaSishta (great scholar) and chaNdALa (dog-eater).
+- *malar adi* – With your fresh flower like divine feet, you measured the world which has forests and rough terrains.
+- *malar adik kIzh mundhi vandhu yAn niRpa* – To make me come forward and stand in front of the infinitely enjoyable divine feet.
+- *mugappE* – in your vicinity.
+- *kUvip paNi koLLAy* – You feed me and engage me in service. As said in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done), you should mercifully engage me in service in your vicinity. I am not like SrI bharathAzhwAn who could sustain himself by meditating upon emperumAn’s qualities; you should engage me who is like iLaiya perumAL (lakshmaNa) who said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA vivOthruthau”* (if we separate from you, we will die like a fish out of the water), in service. I will not remain wherever I am placed saying as in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdum*” (I should perform continuous service) and in thiruvAimozhi 2.3.7 “*ninnalAl ilEn*” (I have no existence without you). Does AzhwAr not say as in thiruvAimozhi 8.1.9 “*nanRum anjuvan naragam nAn adaidhal*” (I am very scared in reaching the samsAram).
+- *sem thaN …* – You should appear like a dark bluish sun which is having reddish, cool lotus like eye, hand, foot and reddish mouth, which has endless rays unlike being limited by thousand rays, which are spreading.
+- *ammAnE* – Either you should see your supremacy and take me to paramapadham and engage me in service there, or if you don’t desire to be finished, you should come here and accept my service.
+</details>
 </details>
 </details>

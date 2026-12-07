@@ -1,7 +1,6 @@
 +++
 title = "०९ काक्कूमियल् विनन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२० - ०९</summary>
 
 काक्कुमियल्विऩऩ् कण्णबॆरुमाऩ्,  
@@ -34,7 +33,7 @@ Indra and the other gods and all the gods’ worlds in the sky:
 रक्षिसुव स्वभावदवनाद श्रीकृष्णपरमात्मनु ऒट्टुगूडिसिद तरुवाय. तन्न तिरुनाभियल्लिये \(सृष्टिकार्यक्कॆ\) योग्यनाद दिशामुखनन्नू इन्द्रनन्नू \(इतर\) देवतॆगळन्नू देवतॆगळ लोकगळन्नू उण्टुमाडिदनु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अयं [[रक्षणकव्रती|रक्षणैक-व्रती]] कृष्ण-मूर्तिः
 लये सर्वम् एतद् विधायोदरे स्वम् ।
@@ -46,7 +45,10 @@ Indra and the other gods and all the gods’ worlds in the sky:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-संरक्षणाय जगतां प्रभुरेष कृष्ण- स्सर्वानपि स्वजठरे कृतवान् हि लोकान् । तं नाभिसम्भवमजं चतुराननं तं देवेन्द्रमप्यमरबृन्दमुखानसूत ॥
+संरक्षणाय जगतां प्रभुर् एष कृष्णः  
+[[सर्वानपि स्वजठरे कृतर्वा हि लोर्का ।|सर्वान् अपि स्व-जठरे कृतवान् हि लोकान् ।]]  
+तं नाभि-[[सम्पवनजं|सम्भवम् अजं]] चतुराननं तं  
+[[देवेनू ममरब्बन मुखानसत|देवेन्द्रम् अप्य् अमर-बृन्द-मुखान् असूत]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -182,11 +184,11 @@ Ticaimukaṉ (Brahmā), Intiraṉ and Vāṉavar (Devas) and their worlds (holy 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति काक्कुमियर्न-रक्षणवे स्वभाववागि उळ्ळ, कण्णपॆरुर्मा- कृष्णनाद सर्वॆश्वरनु, शे‌क्कॆरॆयु - (ऎल्लवन्नू) उपसंहार माडि, र्त उज्जियुळ्ळ-तन्न नाभियल्लि, वाय्‌ (सृष्टिगॆ) सिद्धनाद, तिशैमुर्क-चतुर्मुखनू, इब्बर-इन्नूनू, वानव-देवतॆगळू, तॆल्व, उलकुकळ्-दिव्यलोकगळू, आर्ना उद्भविसुवन्तॆ माडिदनु
+[[प्रति|प्र॥]] काक्कुमियर्न - रक्षणवे स्वभाववागि उळ्ळ, कण्णपॆरुर्मा - कृष्णनाद सर्वेश्वरनु, शे‌क्कॆरॆयु - (ऎल्लवन्नू) उपसंहार माडि, र्त उज्जियुळ्ळ - तन्न नाभियल्लि, वाय्‌ - (सृष्टिगॆ) सिद्धनाद, तिशैमुर्क - चतुर्मुखनू, [[इब्बर|इन्दिर]] - [[इन्नूनू|इन्द्रनू]], वानव - देवतॆगळू, तॆल्व, उलकुकळ् - दिव्य-लोकगळू, आर्ना - उद्भविसुवन्तॆ माडिदनु
 
-तागि रक्षणवे स्वभाववागिउळ्ळ, श्री कृष्णरूपियाद परमात्मने जगदुपसंहारवन्नू माडि तन्न सालॆ नल्ल हुट्टि सष्टुन्मुखनाद चतुरुखनन्नू इद्दनन्नू देवतॆगळन्नू दिव्यलोकगळ 
-उद्द 
-विसुवन्तॆ माडिदनु (सृष्टि स्थिति लयगळिगॆल्ला कारणभूतनाद इवने? सर्वॆश्वरनॆन्दु तात्पर.
+[[P136]]
+
+[[तागि|ता॥]] रक्षणवे स्वभाववागि उळ्ळ श्री-कृष्ण-रूपियाद परमात्मने जगद्-उपसंहारवन्नु माडि तन्न [[सालॆ नल्ल|नाभियल्लि]] हुट्टि [[सष्टुन्मुखनाद|स्रष्टुमुन्मुखनाद]] [[चतुरुखनन्नू|चतुर्मुखनन्नू]] [[इद्दनन्नू|इन्द्रनन्नू]] देवतॆगळन्नू [[दिव्यलोकगळ|दिव्य-लोकगळन्नू]] [[उद्द विसुवन्तॆ|उद्भविसुवन्तॆ]] माडिदनु (सृष्टि-स्थिति-लयगळिगॆल्ला कारण-भूतनाद इवने सर्वेश्वरनॆन्दु [[तात्पर|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -194,5 +196,88 @@ Ticaimukaṉ (Brahmā), Intiraṉ and Vāṉavar (Devas) and their worlds (holy 
 \(i\) Lord Kṛṣṇa is Supreme, because He controls all the three functions of creation, sustentation and dissolution. It was to dispel the undesirable gloom and grant the coveted felicities that the Lord incarnated as Śri Kṛṣṇa.
 
 \(ii\) At the time of dissolution, one and all, without any exception, get inside Him. This is then followed by re-creation of the worlds and that way, the cyclic process goes on, epoch after epoch.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+काक्कुमियल्विऩऩ् कण्णपॆरुमाऩ्  
+चेर्क्कै चॆय्तु तऩ्ऩुन्तियुळ्ळे  
+वाय्त्त तिचैमुकऩ् इन्तिरऩ् वाऩवर्  
+आक्किऩाऩ् तॆय्व उलकुकळे.  
+
+kAkkum iyalvinan kaNNa perumAn sErkkai seidu tan undiyuLLE vAitta tisaimugan indiran vAnavar AkkinAn daiva ulagugaLE.
+
+[[P33]] kaNNa perumAn kAkkum iyalvinan serkkai seidu tan undiyuLLE vAitta tisaimugan indiran vAnavar deivam ulagugaL AkkinAn - BhagavAn who takes incarnations such as KaNNan, and has the function of protection of all as His very nature; is the same One who merges all beings within Himself at the time of praLaya, and also creates the likes of brahmA, indra, and all the other gods as part of the function of creation.
+
+SvAmi deshikan captures the gist of this pAsuram through the words 'rakShaNAya avatIrNam' - kAkkum iyalvinan kaNNa perumAn - He who takes incarnations such as KaNNan for the primary purpose of protection. Note that kaNNan says 'paritrANAya sAdhUnam vinAshAya ca duShkR^itAm' - 'For the protection of the good and the destruction of the evil'; the primary purpose of the incarnations is protection, and in order to achieve that, if He has to destroy, then He will. AzhvAr also says: 'sERkkai seidu AkkinAn' - He goes through samhAram - destruction - for the purpose of giving new bodies to the jIva-s.
+
+In the previous pAsuram, AzhvAr pointed out that BhagavAn in not only the Creator, but the Protector also - 'ellAp poruLum varuttitta mAyap pirAn' and 'kAkkum iyalvinarE'. In the current pAsuram, he points out that samhAram - destruction, is also because of Him - 'sErkkai seidu'; thus, BhagavAn is responsible for creation (AkkinAn), and samhAram or destruction (sErkkai), but He does these as an aid to Protection, which is His very nature and the primary purpose behind the creation and destruction (kAkkum iyalvinan). Because this is His nature, He protects all the jIva-s in His stomach at the time of praLaya, which is called ‘destruction’ or samhAram traditionally, but it is really protection. This ‘samhAram’ again, is a prelude to creation that is in the welfare of the jIva-s, by giving them another opportunity to attain Him by giving them a new body and all the comforts to enjoy, and is thus really protection in truth. The key point to note that it is our KaNNa PerumAn who takes different incarnations among us to offer protection to us, and He is the same One who performs the functions of destruction and creation through the agency of rudra and brahmA, but with the intent of Protection of all as the only goal. Thus, it is He who is sarveshvaran, who controls the sR^iShTi, sthiti, and samhAram of everything, with the welfare of all beings as His only interest. BhagavAn is the One who creates brahmA first from the brahmANDam that He creates from His navel, and then gives him the power to create all other things, and thus He is the true Creator through brahmA also. He is the One who creates the worlds of rudra and brahmA before they themselves are created, and He is the One who destroys the worlds of rudra and brahmA when the times of brahmA and rudra ends. Thus, it is KaNNan who is responsible for the creation, protection, and destruction of everything starting from the four-faced brahmA to the tiniest blade of grass, and no one else. Thus, He alone is sarveshvaran. shrI UV comments that through this pAsuram, AzhvAr communicates that BhagavAn is the One who is responsible for the functions of creation, protection and destruction; that His powers are [[P34]] not the least diminished in His incarnations such as KaNNan, that KaNNan is none other than shrIman nArAyaNan - 'ivvaLavAl sR^iShTi, sthiti, samhArangaL seyyum perumAn oruvanE enRum, idanAlAm sarveshvaratvamAnadu ellA avatArangaLilum siRidum kunRada paDiyE uLadu enRum, avan kaNNan mudalAna avatArangaL seyyum tirumAlE enRum teLivAga aruLap peRRadu enga' - The Supreme Deity, shrIman nArAyaNan takes incarnations amongst us for the sole purpose of Protection of all the beings in all the words - rakShaNAya avatIrNam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr says “Since emperumAn has creation, sustenance and annihilation under his full control, he is supreme”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “In addition to sustenance, creation and annihilation are also under his control”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAkkum iyalvinan – has “protecting (others)” as a natural quality  
+kaNNan – who is krishNa  
+perumAn – sarvESvaran (supreme lord)  
+sErkkai seydhu – (during annihilation, the unmanifest matter as said in “*thama EkIbhavathi*“) to merge  
+than undhi uLLE – inside his divine navel  
+vAyththa – fit (for creation)  
+thisai mugan – chathur muka (four headed) brahmA  
+indhiran – indhra  
+vAnavar – dhEvas  
+theyva ulagaugaL – their celestial worlds  
+AkkinAn – created them
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran krishNa who has “protecting others” as a natural quality, lets the matter which is in unmanifest state without names/forms during annihilation to submerge in him; he subsequently creates brahmA, indhra, other dhEvathAs, the celestial worlds which are their habitats, inside his divine navel.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *sErkkai seydhu* – “*thama EkI bhavathi*” (everything becomes unmanifest matter) is quoted.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAkkum iyalvinan* – As said in “*na sampadhAm samAhArE*”  (no one other than emperumAn has the talent to save/protect wealth), emperumAn is the one who has the action of protecting others as a natural aspect.
+- *kaNNa perumAn* – it is for this specific purpose of protecting (his devotees and earth), supreme lord  descended as krishNa
+- *sErkkai seydhu* – During annihilation, he submerges the visible material realm which is an effect (from the cause – primordial matter) into his body.
+- *than … ulagugaLE* – In the lotus flower in his divine navel, he creates brahmA and explains him the process of creation; brahmA who is most intelligent (and blessed) then creates indhra, the other dhEvathAs, their residences etc., in proper order/structure.
+</details>
 </details>
 </details>

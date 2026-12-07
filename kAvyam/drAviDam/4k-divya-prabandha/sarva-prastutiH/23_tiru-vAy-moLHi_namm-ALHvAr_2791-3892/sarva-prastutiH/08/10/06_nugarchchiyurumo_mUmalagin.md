@@ -1,7 +1,6 @@
 +++
 title = "०६ नुगर्च्चियुरुमो? मूमलगिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६७ - ०६</summary>
 
 नुगर्च्चियुरुमो? मूमलगिन् वीडुपेरुतन्केळिल्  
@@ -14,7 +13,7 @@ title = "०६ नुगर्च्चियुरुमो? मूमलग�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पानस्य सदृशी किं त्रिलोकी-संहार-सृष्टिः स्व-सदृश-रहित, कान्तिमद्-रक्त-मुखं गजं संहृतवत्-स्वर्ण-चक्र-करस्य मत्-स्वामिनः । सदृश-रक्त-केश-ज्वलन्-नेत्र-दीर्घासुराणां प्राणान् सर्वान् [[छित्वा|छित्त्वा]] भक्षित्वा संचरन्तं पक्षिणं संचारयतो महाद्वितीय-महा-कीर्तेः ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ someone can receive singing the pāsurams that praise the lord.
 साटिये इल्लद कॆम्पुमुखवन्नुळ्ळ, कुवलयापीड ऎम्ब आनॆयन्नु सुदर्शन चक्रवन्नु हिडिद कैयिन्द हॊडॆदु, कॊन्दवनु, तन्न आ सुन्दर हस्तवन्नु तोरिसि, नन्नन्नु तन्न दासनागि माडिकॊण्डवनू, सुन्दर केशमळ्ळवनू आद नन्न स्वामियु, तन्न कॆम्पाद बॆङ्कियन्नुगुळुव कण्ग ळिन्दले शत्रुगळाद नीळदेहद असुररन्नु कॊल्लबल्लवनु, अवनु असुररन्नु कॊल्लुमदे तन्न मुख्यवाद कार्यवागि तन्नवाहनवाद गरुडनन्नेरि सञ्चरिसुत्तिरुव सर्वेश्वरनु. अवन कल्याण गुणगळन्नु विशिष्टवाद महिमॆयन्नू अवनभक्तराद दासरिगॆ सन्तोषवागुवन्तॆ, तिरुवाय्मॊऴि यन्नु हाडि, सेवॆयन्नुमाडि हॊन्दुव, आनन्दक्कॆ ऒब्बनु मोक्षवन्नु हॊन्दि पडॆयुव आनन्द वू, हागू सर्वेश्वरनाद स्वामियु मूरुलोकगळन्नु सृष्टिसि, पडॆयुव आनन्दवू सेरिदरू समनागुमदो?” ऎन्दु आऴ्वाररु केळिकॊळ्ळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मोक्षावाप्तिर् भवेत् किं त्व् अनुभवन-समा स्रष्टृता वा त्रि-लोक्या
 निस्-साम्यात्मोत्थ-धामारुण-मुख-गज-संहारक-स्वामिनो मे ।
@@ -85,7 +84,7 @@ Of contemplation of the vast array of His attributes peerless?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 उक्ता ऐश्वर्यादयः, शेषी भूत्वा जगज्-जन्मादि-कारणं भूत्वा सर्वेश्वरो भूत्वा निरतिशयानन्दितया स्थितस्य स्थितिर अपि भागवत-प्रियत्व-रूपेण तिरुवायमोलि गीत्वा क्रियमाणेनानुभव-रसेन सदृशा न भवन्तीत्य् आह । पतगयन्तुर् [[महाऽसदृश र|महासदृश]][^10_6_0]-विलक्षण-कीर्ति-तिरुवायमोलि-प्रबन्धेन पिबतीति यत् तस्य, विभोर् आनन्दो ऽपि न पर्याप्त इत्य् आह ।
 
@@ -93,7 +92,7 @@ Of contemplation of the vast array of His attributes peerless?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 पानस्य सदृशी किम् - तिरुवायमोलि-प्रबन्ध-मुखेन भगवद्-गुणानाम् अनुभवेन समानी किम् ? । त्रिलोकी-संहार-सृष्टिः – स्व-संकल्पैकदेशेन जगत्-सृष्टि-संहारौ यथा स्यातां तथा स्थितस्यैश्वर्यं तेन सदृशं किम् ? तस्य किलेदम् ऐश्वर्यत्वेन भासेत; अस्येदम् अपुरुषार्थ एव; 'जगद्-व्यापार-वर्ज (ब्र॰ सू॰ ४.४.१७) म्' इत्य् उक्त-प्रकारेण । स्वरूपानुरूपं किल पुरुषार्थो भवेत् । स्व-सदृश-रहितेत्यादि -- बलेन स्व-सदृश-शून्यं, कान्तिमन्तं कोपेन रक्तं मुखं विभ्रतं गजम् - कुवलयापीडं, संहृतवता । स्वर्ण-चक्र-करस्य - स्वर्ण-चक्रवता हस्तेन । सुन्दर-श्रीमद्-अंगुलीयकेनालंकृतेन श्रीकरेण युक्तस्य । कुवलयापीडस्य कपोले प्रहार-समये, करांगुलीयकयोर् अवस्थान-प्रकारः । मत्-स्वामिनः - हस्तांगुलीयक-सौन्दर्य प्रदर्श्य मां लेखितवान् । [[अस्नेहिनों|अस्नेहिनो]] बलेनानाशयत्, स्नेहिनः सौन्दर्येणानाशयत् । सदृशेत्यादि - जाति-प्रयुक्त-रक्त-केशवताम्, अग्निवज्-ज्वल-नेत्रवतां, महा-देहानाम् असुराणां प्राणान् सर्वाश् [[छित्वा|छित्त्वा]] भुक्त्वा, एतदेकयात्रतया स्थितं पक्षिणम् अभिप्रायं ज्ञात्वा संचारयतः, अपरिच्छिन्नानाम् उपमान-रहितानां कल्याण-गुणानाम् - तिरुवाय-मोलि-मुखेनानुभूयमानेनानुभवेन सदृशी किम् ? । त्रिलोकी-संहार-सृष्टिः - तिरुवाय-मोलि - सप्तलोक्याम् (स॰ ४.५.१) द्वितीयाज्ञा-प्रवर्तनाय वैलक्षण्येन स्थितिरूपानन्दो ऽपि नालम्, [[पानरूपानन्दस्य,|पान-रूपानन्दस्य,]] इत्य् आह ॥ ६ ॥
 
@@ -102,7 +101,7 @@ Of contemplation of the vast array of His attributes peerless?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त ऐश्वर्यादि ही क्यों ? सर्वशेषी जगज्जन्मादिकारण सर्वेश्वर का निरति- शय आनन्द भी, भागवतों के लिए प्रिय सहस्रगीति के माध्यम से भगवद्गुणों के अनुभव तुल्य नहीं है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,145 @@ Of contemplation of the vast array of His attributes peerless?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This song is but a follow-up of the immediately preceding song, amplifying the idea conveyed therein. The bliss of contemplation of the Lord’s peerless glory, finding expression through such scintillating hymns, is indeed an experience so great that, before it, even the Lord’s own happiness resulting from His Sovereignty and might, cosmic wealth etc., pales into insignificance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing bhagavAn) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. AzhwAr says “To enjoy the huge, incomparable, distinguished qualities of *putpAgan* (rider of garuda) through thiruvAimozhi, even the all pervading bhagavAn‘s bliss is not a match”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+than – for him  
+kEzh – match  
+il – not having  
+pugar – having radiance  
+sem – become red (due to anger)  
+mugaththa – having face  
+Anai – elephant  
+atta – destroyed  
+pon – attractive  
+Azhi – having divine ring  
+kai – one who is having divine hands  
+en – my  
+ammAn – being the lord  
+nigar – matching its species  
+sem – reddish  
+pangi – (hanging) hairs  
+eri – like fire disc  
+vizhigaL – having eyes  
+nINda – having well built bodies  
+asurar – asuras’ (demons’)  
+uyir ellAm – all their vital airs  
+thagarththu – attacked  
+uNdu – consumed  
+uzhalum – roaming  
+puL – for periya thiruvadi (garudAzhwAr)  
+pAgan – controller, his  
+periya – unlimited  
+thani – distinguished  
+mA – greatly enjoyable  
+pugazh – collections of auspicious qualities  
+nugarchchi – enjoying through thiruvAimozhi which is pleasing to bhAgavathas  
+mU ulagin – of the three worlds  
+vIdu – ability to create  
+pERu – lordship which has  
+uRumO – is it a match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fire disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nugarchchi uRumO* – Would those match enjoying bhagavAn‘s qualities through thiruvAimozhi?
+- *mU ulagin vIdu pERu* – Would the ability to create/annihilate the universe in a fraction of one’s vow/will be a match for that \[thiruvAimozhi enjoyment\]? emperumAn considers that as aiSwaryam (wealth/ability); AzhwAr considers it is only a purushArtham (goal, that too an inferior one). As said in “*jagath vyApAra varjam*” (the liberated soul will not engage in worldly activities such as creation, annihilation etc though he will be capable of them), would only that which is matching the nature of the self, be not considered as purushArtham?
+- *than kEzhil …* – Finished the the elephant, kuvalayApIdam, which was having matchless pride, and having radiance and a red face due to anger.
+- *pon Azhik kai* – One whose divine hand is decorated with beautiful divine ring. While hitting the elephant’s temple and cheeks, this is how his divine hand with the ring appeared to be.
+- *en ammAn* – One who showed his divine form with the divine hand decorated with the ring and enslaved me. He finished the enemies with his strength and the devotees with his beauty.
+- *nigar …* – Routinely attacking and consuming the lives of the well built demons having reddish hair, eyes which appear like burning fire matching their demoniac birth. emperumAn rides such garudAzhwAr; would anything match enjoying the unlimited, matchless, auspicious qualities of such emperumAn through thiruvAimozhi?
+- *mU ulagin vIdu pERu* – AzhwAr is saying that even the joy of being seated on the throne ruling over the whole universe, will not match the joy of enjoying thiruvAimozhi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. AzhwAr says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing bhagavAn) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+
+*nugarchchi uRumO? mUvulagin vIdu pERu than kEzhil*  
+*pugarch chem mugaththa kaLiRatta pon Azhik kai en ammAn*  
+*nigarch chembangi eri vizhigaL nINda asurar uyir ellAm *  
+*thagarththuNdu uzhalum putpAgan periya thani mAp pugazhE  *
+
+emperumAn, my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fiery disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। विरोदिगळैप् पोक्कुम् सर्वेच्वरऩिऩ् कुणगणङ्गळै अडियार्गळुक्कु इऩ्बम् कॊडुक्कुम्बडित् तिरुवाय्मॊऴि मूलम् अऩुबविक्कुमदुक्कु जगत्कारण पूदऩाऩ ईच्वरऩायिरुक्कुम् इरुप्पुत्ताऩ् ऒप्पागुमो? ऎऩ्गिऱार्।
+
+*नुगर्च्चि उऱुमो? मूवुलगिऩ् वीडु पेऱु तऩ् केऴिल्*  
+*पुगर्च् चॆम् मुगत्त कळिऱट्ट पॊऩ् आऴिक् कै ऎऩ् अम्माऩ्*  
+*निगर्च् चॆम्बङ्गि ऎरि विऴिगळ् नीण्ड असुरर् उयिर् ऎल्लाम् *  
+*तगर्त्तुण्डु उऴलुम् पुट्पागऩ् पॆरिय तऩि माप् पुगऴे*
+
+तऩक्कु ऒप्पिल्लाद, ऒळियैयुडैय सीऱ्ऱत्ताले सिवन्द मुगत्तैयुडैय आऩैयै अऴित्त, विरुम्बत्तक्क तिरुवाऴिमोदिरत्तै अणिन्द तिरुक्कैयै उडैयवऩ् ऎऩ् स्वामि। जादिक्कु एऱ्ऱ सिवन्द मयिर्गळैयुम् अक्ऩिसक्रम् पोले इरुक्किऱ विऴिगळैयुम् उडैय उयरमाऩ सरीरत्तैयुडैय असुरर्गळुडैय प्राणऩ्गळैयॆल्लाम् तगर्त्तु उण्डु तिरियुम् पॆरिय तिरुवडियै आळक्कूडियवऩुडैय पॆरिय तऩित्तुवम् वाय्न्द मिगवुम् इऩिमैयाऩ कुणगणङ्गळै अडियार्गळुक्कु विरुप्पमाऩ तिरुवाय्मॊऴि मूलम् अऩुबवित्तु रसिप्पदै मूऩ्ऱु उलगङ्गळिऩ् विषयमाऩ उरुवाक्कुम् सक्तियैप् पॆऱ्ऱिरुक्कुम् ईच्वरऩाग इरुक्कुम् तऩ्मै किट्टमुडियुमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ, “ ऐश्वर्‍य (लौकिक संपत्तु) कैवल्य (तन्नल्लि ताने आनंद पडुवुदु) , भगवत् अनुभव प्रीति मत्तु भगवत् आनंदम् इवुगळन्नु मात्र साधिसिदरॆ , इवुगळु भक्तर आनंदक्कागि तिरुवाय्‍मॊऴियन्नु हाडिदक्कॆ समनागुवुदे?”  
+**नुगर्च्चि उऱुमो मूवुलगिन् वीडु पेऱु तन् केऴिल्  
+पुगर् च्चॆम्मुगत्त कळिऱट्ट पॊन् आऴिक्कै ऎन्नम्मान्  
+निगर् च्चॆम्बङ्गि ऎरि विऴिगळ् नीण्ड अशुरर् उयिरॆल्लाम्,  
+तगर्तुण्डु उऴलुम् पुट् पागन् पॆरिय तनिमा प्पुगऴे ॥**  
+ऎंपॆरुमानरु, नन्न स्वामि, अवरिगॆ दिव्य उंगुरवुळ्ळ दिव्य कैगळु इवॆ. अदु अत्यंत तेजस्सुळ्ळ मत्तु कॆंपाद मुखवुळ्ळ असुरनाद आनॆयन्नु कॊंदुहाकलु सहाय माडितु. कॆंपाद कूदलुळ्ळ मत्तु भयंकरवाद तट्टॆयंतह कण्णुगळुळ्ळ ऎत्तरद बलशालियाद असुररन्नॆल्ला नुंगि हाकुव मत्तु नभदल्लि गाळिय मेलॆ आक्रमण माडुव पॆरिय तिरुवडि ऎंदे प्रख्यातवाद गरुडळ्वाररन्ने नियंत्रिसुवरु. मूरु लोकगळन्नु सृष्टिसुव समर्थवाद स्वामित्ववु , अंतह ऎंपॆरुमानर अपरिमित , विशिष्टवाद महदानंदकरवाद कल्याण गुणगळ संकलनवन्नु हाडि हॊगळुव, भागवतरिगॆ अत्यंत प्रीति पात्रवाद तिरुवाय्‍मॊऴिगॆ साटियागुवुदे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “केवलं ऐश्वर्यमु, कैवल्यमु, भगवत् अनुभव प्रीति (भगवान् अनुभवमु), भगवत् आनंदं (भगवान् यॊक्क आनंदं) मात्रमे साधिंचिनट्लयिते, अवन्नी तिरुवाय्मॊळिनि श्रीवैष्णवुल आनंदमु कॊरकु पठिंचुटकु सरितूगुताया?” अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+नुगच्चि उऱुमो मूवुलगिन्‌  वीडु पेऱु तन्‌ केळिल्  
+पुगर्‌ च्चॆम्मुगत्त कळिऱाट्ट  पॊन्नाळिक्कै ऎन्नम्मान्‌  
+निगर्‌ च्चॆं पंगि ऎरिविळिगळ्‌ नींड अशुरर्‌ उयिर्‌ ऎल्लां  
+तगर् त्तुंडु उलिलुं पुट्पागन्‌ पॆरिय तनिमा पुगळे
+
+ना प्रभुवैन भगवानुडि दिव्य हस्तमुनु, असमानमैन शौर्यमुतो ऎर्रटि मुखं उन्न गजमुनि नाशनं चेयडानिकि उपयोगिंचारु; ऎर्रटि शिरोजालु मंडुतुन्न कळ्ळुतो कंडलु पॆंचिन राक्षसुलनु चंपे पॆरिय तिरुवडि (गरुडाळ्वार्) यॊक्क नियामकुडु इतडु; मुल्लोकालनु सृष्टिंचगल सामर्ध्यं उन्न वारि स्वामित्वमु, भागवतुलनु आह्लादपरचे तिरुवाय्मॊळि द्वारा  अतडि अपरिमित विशेष गुणाल अनुभवानिकि सरितूगुतुंदा?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१२ तामोदरनैत्तनिमुदल्वनैञूलमुण्डवनै, आमोतरमऱिय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७८ - १२</summary>
 
 तामोदरऩैत्तऩिमुदल्वऩै ञालमुण्डवऩै,  
@@ -33,7 +32,7 @@ were not able to reach the feet or head of the ocean-colored lord:”
 दामोदरनाद, साटियिल्लदवनाद, आदिकारणनाद, लोकगळन्नुण्डवनादवन गुणमट्टवन्नु यारिगादरू अरितुकॊळ्ळलु साध्यवादीते ऎन्दुकॊण्डे \(ऎन्नुत्तले\) अवनिगॆ नमस्करिसुववरु आ दामोदरन देहवे आगिरुव शिवनिगू चतुर्मुखब्रह्मनिगू \(दिशामुखनिगू\), नम्म स्वामियू कडलवण्णदवनू आगिरुववन गुणमट्टवन्नु अरितुकॊळ्ळलु साध्यवागुवुदे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तं दामोदरम् एक-कारणम् इदं सम्भुक्तवन्तं जगत्
 [[कस्यानास्ति|??]] समर्थतेति विदितुं तं [[सनुतानाम्|सन्-नुतानाम्]] अपि ।
@@ -43,10 +42,10 @@ were not able to reach the feet or head of the ocean-colored lord:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीदामोदर मादिमूलमखिलान् लोकान् स्वयं चोदरे  
-?  
-बिभ्राणं कथमप्रमेयविभवं ज्ञातुं वयं शक्नुमः ! इत्येवं हि चतुर्मुखेश्वरमुखा देवाश्च दामोदर- स्यांशास्स्तोतुमनर्हतां जगुरहो ! नाथं न मे ते विदुः ॥  
-४६
+[[श्रीदामोदरनादिमूलमखिर्ला लोर्का|श्री-दामोदरम् आदि-मूलम् अखिलान् लोकान्]] स्वयं चोदरे  
+[[बिभाणं|बिभ्राणं]] कथम् अप्रमेय-विभवं ज्ञातुं वयं [[शक्कु|शक्नुमः]]? ।  
+[[इवं|एवं]] हि [[चतुरुखेश्वरमुख|चतुर्-मुखेश्वर-मुखा]] देवाश् च दामोदरं  
+[[ब्याङ्कातुमनर्हतां|व्याख्यातुम् अनर्हतां]] जगुर् अहो! नाथं न मे ते विदुः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -189,13 +188,93 @@ And venture to think that they can His glory fathom.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। तामोदरनै-दामोदरनादवनन्नु, तनियुदल्वनै-अद्वि तीयवाद कारणवस्तुवादवनन्नु, बालमुण्णवन्य - सर्वलोक गळन्नू भक्षिसिदवनन्नु, तरम् अतिय- बेरॆ बेरॆयागि तिळियलु, ऒरुव‌रन्नु आमो-यारिगादरू ऒब्बरिगॆ साध्यवो ? ऎन्नु तॊन व‌कळ्-ऎन्दु सेविसुववरागि, तामोदर्र आ दामोदरन, उरु आकिय अवयवभूतराद, शिव-रुद्रनिगू, तिळ्ळॆ मुक चतुर्मुखनिगू, ऎनन्न आण्ण-समुद्रदन्तॆ रूपगुणादि गळुळ्ळवनाद, ऎमानॆ नम्म स्वामियन्नु, तरम् अतिय आमो अळतॆमाडि तिळियलु साध्यवो ?
+[[प्र।|प्र॥]] तामोदरनै-दामोदरनादवनन्नु, तनियुदल्वनै-अद्वितीयवाद कारण-वस्तुवादवनन्नु, बालमुण्णवन्य-सर्व-लोकगळन्नू भक्षिसिदवनन्नु, तरम् अतिय-बेरॆ बेरॆयागि तिळियलु, ऒरुव‌रन्नु आमो-यारिगादरू ऒब्बरिगॆ साध्यवो? ऎन्नु तॊन व‌कळ्-ऎन्दु सेविसुववरागि, तामोदर्र-आ दामोदरन, उरु आकिय-अवयव-भूतराद, शिव-रुद्रनिगू, तिळ्ळॆ मुक-चतुर्-मुखनिगू, ऎनन्न आण्ण-समुद्रदन्तॆ रूप-गुणादिगळुळ्ळवनाद, ऎमानॆ-नम्म स्वामियन्नु, तरम् अतिय आमो-अळतॆमाडि तिळियलु साध्यवो?
 
-ता॥ दामोदरनु, अद्वितीयवाद कारणवस्तुवु, सर्वलोक भक्षकनु-ऎन्दु (अवन कृत्यगळु नानाविधवागिद्दागू) बेरॆ बेरॆ मागि तिळिदुकॊळ्ळलु यारिगॆ ताने साध्यवादीतु? -ऎन्दु अवनन्ने सेविसुत्तिरुव ब्रह्मरुद्ररू आ दामोदरन अवयवभूतरागिरुत्ता रष्टॆ. अवरिगॆ ताने समुद्रदन्तॆ नीलवर्णनागि गम्भीरस्वभावनाद नन्न स्वामियन्नु परिच्छेदिसि तिळियलु साध्यवो ?- इह परात् रने नन्न स्वामियु) ऎन्दु भाववु
+[[P195]] ता॥ दामोदरनु, अद्वितीयवाद कारण-वस्तुवु, सर्व-लोक-भक्षकनु-ऎन्दु (अवन कृत्यगळु नाना-विधवागिद्दाग्यू) बेरॆ [[बेरॆ मागि|बेरॆयागि]] तिळिदुकॊळ्ळलु यारिगॆ तानॆ साध्यवादीतु?-ऎन्दु अवनन्ने सेविसुत्तिरुव ब्रह्म-रुद्ररू आ दामोदरन अवयव-भूतरागिरुत्तारष्टॆ. अवरिगॆ तानॆ समुद्रदन्तॆ नील-वर्णनागि गम्भीर-स्वभावनाद नन्न स्वामियन्नु परिच्छेदिसि तिळियलु साध्यवो?-([[इह परात् रने|इन्तह परात्परने]] नन्न स्वामियु) ऎन्दु भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord cannot be comprehended through one’s own effort by any one, including the exalted Brahmā and Śiva, although they stay right on His body and are inclined to be presumptuous, venturing to attempt the impossible. But He is fully comprehended by the Āḻvār and devotees like him to whom the Lord has, on His own, vouchsafed all that knowledge, clear and concise, full and complete. The Lord who is the causeless cause, the Progenitor of the entire Universe, combines in Him the triple aspects unknown to many, namely, (1) He is the vassal of His devotees, (2) He is the originator of the Universe and (3) the friend-in-need, succouring one and all, in times of distress. Even the Āḻvār cannot fully comprehend the many favours done to him by the Lord, although one so great, had disclosed to the Āḻvār, so low, the vast array of His oceanic traits, like compressing an ocean inside the tiny mustard,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the twelfth pAsuram – AzhwAr says “Even for brahmA et al who are desirous to gain true knowledge about bhagavAn, it is difficult to know emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that the favours done by emperumAn to him cannot be comprehended by even the most knowledegable persons.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Twelfth pAsuram. AzhwAr says “as said in ‘*eRparan*‘ (fully focussed on me) – only those who were favoured like me by emperumAn can see him and it is not possible to see him for those \[brahmA et al\] who think that they can know bhagavAn through their own efforts”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhAmOdharanai – having the simplicity of showing total subservience towards his devotees \[as krishNa – dhAmOdhara\]  
+thani mudhalvanai – having the greatness of being the singular cause for all worlds  
+gyAlam uNdavanai – one who has the ability to protect all during praLayam (annihilation)  
+tharam – analyse  
+aRiya – know  
+oruvarkku – for anyone  
+AmO – is it possible?  
+enRu – saying thus  
+thozhum avargaL – those who worship  
+dhAmOdharan – for such dhAmOdhara  
+uru Agiya – servitors who are the prakAram (mode/form) of emperumAn  
+sivaRkum – for rudhra  
+thisai mugaRkum – for brahmA
+
+Like storing an ocean in a mustard seed,  
+en – in me  
+Azhi vaNNan – placing his ocean of auspicious qualities  
+emmAn – my lord who accepted my service  
+tharam – measure  
+aRiya AmO – is it possible to know?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rudhra, brahmA et al , the servitors who are the prakAram (mode/form) of emperumAn, worship emperumAn saying “is it possible for any one to analyse and know bhagavAn who is having the simplicity of showing total subservience towards his devotees \[as krishNa – dhAmOdhara\], the greatness of being the singular cause for all worlds and who has the ability to protect all during praLayam (annihilation)?” For such rudhra, brahmA et al is it possible to measure and know how my lord, who accepted my service, placed his ocean of auspicious qualities in me (like storing an ocean in a mustard seed)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+brahmA et al glorify emperumAn by saying “Who can know ‘dhAmOdharan’, ‘thani mudhalvan’ and “gyAlam uNdavan’?”
+
+- *dhAmOdharanai* – Is it possible to understand as to how he stays totally subservient to his devotees \[like being bound and beaten by mother yaSOdhA\]?
+- *thani mudhalvanai* – As said in chAndhOgya upanishath “*sadhEva sOmya idhamagra AsIth …*” (Oh SvEthakEthu who is qualified to drink sOma juice! Before creation, sath only existed alone \[since there is no name/form\] without anything else to bear it), bhagavAn is the three types of causes \[upAdhAna kAraNam – material cause, nimiththa kAraNam – instrumental cause, sahakArikA kAraNam – ancillary cause\] – is it possible to understand this state of bhagavAn?
+- *gyAlam uNdavanai* – Not just creating them and leaving them alone, he also stands as the protector when everyone is in danger during annihilation. Is it possible to understand this state of bhagavAn?
+- *AmO tharam aRiya oruvarkku* … – They (brahmA et al) would think that they know everything and say “Would anyone else understand these aspects of bhagavAn?” Is it possible to understand for brahmA, rudhra et al who are subservient to bhagavAn like body is subservient to soul and who worship saying “Is it possible to understand these for any one?” Is it possible to understand bhagavAn for brahmA and rudhra who think that they are different from others and that they know bhagavAn better?
+
+When asked as to who are they trying to understand,
+
+- *emmAnai en Azhi vaNNanai* – emperumAn who revealed his nature of being filled with auspicious qualities to me like placing an ocean in a small area created by a foot step. Thus, one can understand emperumAn only when he reveals himself and those who try with their own efforts cannot understand him.
+</details>
 </details>
 </details>

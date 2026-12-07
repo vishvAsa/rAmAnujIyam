@@ -1,7 +1,6 @@
 +++
 title = "११ नेर्पट्ट निरैमूमलगुक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६१ - ११</summary>
 
 नेर्पट्ट निरैमूमलगुक्कुम् नायगन्तन्नडिमै  
@@ -14,7 +13,7 @@ title = "११ नेर्पट्ट निरैमूमलगुक्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनुरूपस्य पूर्ण-त्रिलोक्याः नायकस्य दास्य - [[दास्य - सिद्धिमहास- दासदासदासस्य|दास्य-सिद्धि-मद्-दास-दास-दास-दासस्य]] शठकोपस्य शब्देन । अनुरूपे द्रविड-माला-सहस्रे [[एतदृश- कम्|एतद्-दशकम्]], अभ्यस्तवन्तो योग्याः जाताः महा-स्वामिनो दास्यम् कर्तुम् ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will have the fortune of becoming the slaves of Neḍumal.
 लोकदल्लिरुव चेतनरिगू अचेतनरिगू नायकनागि ऒदगिद स्वामिय सेवॆगॆ ऒदगिद भक्तरिगॆ, भक्तराद, दासरिगॆ दासरादवर दासनाद शटगोपनु रचिसि, अनुग्रहिसिद लोकक्कॆ प्रचु रिसिद साविर पद्यगळल्लि ई हत्तुपद्यगळन्नु आगाग श्रद्धॆयिन्द अभ्यसिसि, हाडुववरु भगवन्तनिगॆ प्रियरागि, अवन सेवॆयन्नु माडुमदक्कॆ अर्हरागि कैङ्कर्यक्कॆ ऒदगुत्तारॆ. इदे ई दशकद फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कैङ्कर्ये परिपूर्तिमत्-त्रि-जगती-योग्याधिनेतुः पदे
 योग्यस्येशितृ-भक्त-भक्त-पद-भाग्-भाजश् शठ-द्वेषिणः ।
@@ -90,19 +89,19 @@ Will for His loving service become truly eligible.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्तवन्तः, स्वरूपानुरूपम् कैङ्कर्यम् प्राप्नुयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 अनुरूपस्य पूर्ण-त्रिलोक्याः नायकस्य - अन्यूनायास् त्रिलोक्याः अनुरूपस्य नायकस्य । 'त्रैलोक्यम् अपि नाथेन येन स्यान् नाथवत्तरम्' (रा॰ अ॰ २.१३) इति रक्ष्य-परिमाणाद् अधिका रक्षकत्व-स्फूर्तिः । अनेन - नायकस्य स्वभावः उच्यते । 'अनुरूपः स वै नाथः' (रा॰ अ॰ २.१३) इति-वत् । दास्य-सिद्धि-मद्-दास-दास-दास-दासस्य शठकोपस्य — अस्य स्वभावः उच्यते । स यथा शेषित्वस्य सीमा, तथा तथायम् शेषत्वस्य सीमा भवति । शब्देनानुरूपे [[द्रविडमालासहस्र|द्रविड-माला-सहस्रे]] - तस्य वाच्यस्यानुरूपयोक्त्या ग्रथिते द्रविड-माला-रूपे [[सहस्र|सहस्रे]] एतद्-दशकम् अभ्यस्तवन्तः । महा-स्वामिनो दास्यम् कर्तुम् - योग्याः जाताः - सर्वेश्वरस्य दास्यम् कर्तुम् योग्याः जाताः । एतद्-गाथाः उक्तवन्तो ऽस्य वृत्ताव् अन्वयम् प्राप्नुयुर् इति भावः । तथा च [[अऩया|अनया]] गाथया - सर्वेश्वरस्य स्वरूपम्, स्व-स्वरूप-प्रतिपादकस्य प्रबन्धस्य वैलक्षण्यम्, एतदभ्यस्तवताम् प्राप्यस्य वैलक्षण्यम् चोक्तम् आसीत् ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 अन्यार्हताश्रवणमप्यथ शेषतायाः सोढुं न शक्यत इति स्वदशाविशेषम् । अन्यापदेशमवलम्ब्य तथोपयुक्त नारायणैकपरधोर्न वमे
@@ -119,7 +118,7 @@ Will for His loving service become truly eligible.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले स्वरूपानुरूप कंङ्कर्य को प्राप्त करेंगे, यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -193,5 +192,78 @@ Will for His loving service become truly eligible.
 \(i\) The chanters of this decad are assured of the attainment of the final goal, namely, eternal service unto the Lord. The Āḻvār describes himself as the vassal unto him that stands last in the long chain of the Lord’s devotees, steepep [steeped?] in His loving service. Evidently, this sets the pace for the decad, that immediately follows, highlighting service unto the Lords’ devotees as the highest goal.
 
 \(ii\) It has to be noted that this song refers to the Lord, the Sovereign Master of the entire universe, the essential nature of the individual ṣoul as the humblest servant of the devout, the excellence and potentiality of the hymnal expounding the Lord’s greatness and the ultimate benefit devolving on the chanters of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learnt this decad will get to perform bhagavath kainkaryam which is the perfect goal for this AthmA”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+niRai – fully complete  
+mU ulagukkum – for three types of chEthanas (sentient beings) and achEthanas (insentient entities)  
+nErpatta – apt  
+nAyagan than – lord, sarvESvara’s  
+adimai – for kainkaryam  
+nErpatta – apt  
+thoNdar – great devotees, their  
+thoNdar thoNdar – related in any manner  
+thoNdan – servitor  
+satakOpan – AzhwAr‘s  
+sol nErpatta – having good words  
+thamizh – in dhrAvida (thamizh) language  
+mAlai – made as a garland  
+AyiraththuL – among the thousand pAsurams  
+ivai paththum – this decad  
+nErpattAravar – those who practiced and attained  
+nedumARku – for sarvESvara who is greatly attached to his devotees  
+adimai seyya – to serve  
+nErpattAr – will get
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr is a servitor of those who are related in any manner to the apt, great devotees engaged in service of sarvESvaran, the apt lord of the three types of chEthanas (sentient beings) and achEthanas (insentient entities) which are fully complete; those who practiced and attained this decad among the thousand pAsurams which are having the garland of words of AzhwAr, in thamizh language, will get to serve sarvESvara who is greatly attached to his devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nErpatta niRai mU ulagukkum nAyagan than adimai* – The apt lord for the three worlds which have no shortcoming. SrI rAmAyaNam ayOdhyA kANdam 2.13 “*thrailOkyamapi nAthEna yEna syAnnAthavaththaram*” (In SrI rAma, all the three worlds have an apt leader) – even if the three worlds are taken together, that which is to be protected will be small and his desire to protect them will be great. With this, the nature of the lord is explained as said in “*anurUpassavainAtha:*” (that SrI rAma is the apt leader).
+- *adimai nErpatta thoNdar thoNdar thoNdar thoNdan satakOpan* – AzhwAr is talking about his own nature. Just as emperumAn is the ultimate entity for lordship, AzhwAr is the ultimate entity for servitude.
+- *sol nErpatta thamizh mAlai* – Matching such emperumAn, this thamizh garland of thousand pAsurams. Among those thousand pAsurams, those who are well versed in this decad.
+- *nedumARku adimai seyya nErpattAr* – This means “those who recite these pAsurams, will get to engage in AzhwAr‘s activities \[of singing emperumAn\]”. nErpadugai – to be spoken about; implies, they are spoken about. Thus, with this pAsuram, AzhwAr explained the true nature of sarvESvara, the true nature of self, the greatness of this prabandham which reveals about these aspects and the greatness of the result which is attained by those who recite this decad.
+</details>
 </details>
 </details>

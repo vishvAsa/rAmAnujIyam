@@ -1,7 +1,6 @@
 +++
 title = "०९ कूविक्कूविक्कॊडु विनैत्तूऱ्ऱुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३२ - ०९</summary>
 
 कूविक्कूविक् कॊडुविऩैत् तूऱ्ऱुळ् निऩ्ऱु  
@@ -34,7 +33,7 @@ When will I see you, my father?
 कूगि कूगि, क्रूरपापगळ कूपदल्लि बिद्दिरुव पापियाद नानु ऎष्टे कालदिन्दलू दारि काणदॆ अलॆदाडुत्ता सङ्कटपडुत्तिद्देनॆ. अन्दु आशॆयिन्द आकळ मन्दॆगळन्नु रक्षिसिदवनू, ऎल्ला लोकगळन्नू अळॆदुकॊण्डवनू आद स्वामियन्नु इन्नु ऎल्लि \(कूगि कूगि\) बळि सारुवॆने.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[ऋन्दं|क्रन्दं]] क्रन्दम् अतीव घोर-दुरितैर् गर्ते स्थितः कल्पिते
 पापिष्ठश् चिरतः पथ-स्खलनतस् सीदामि मोहं गतः ।
@@ -44,9 +43,10 @@ When will I see you, my father?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-यं  
-घोरामाभिनिमग्न निव सुचिरं प्रभ्रष्ट मार्ग भा७हं किल मन्न भाग्य इह हि! त्वां नातो७हं तदा। गोपालं जगतां च मानविधये विक्रमप्रकमं ! कन्नन्नेवमनाथवद्भुवि कदा त्वन्निधिं प्राप्पयाम् ? ॥  
-तृतीय शतक.
+[[घोरामाभिनिमग्न निव|घोराघाब्धि-निमग्न एव]] सुचिरं [[प्रभ्रष्ट मार्ग|प्रभ्रष्ट-मार्गस् स्वयम्]]  
+[[भा७हं|भ्रान्तो ऽहं]] किल [[मन्न भाग्य|मन्द-भाग्य]] इह हि ! त्वां [[नातो७हं|नाश्रितो ऽहं]] तदा ।  
+गोपालं जगतां च मान-विधये [[विक्रमप्रकमं|त्रैविक्रम-प्रक्रमम्]] !  
+[[कन्नन्नेवमनाथवद्भुवि|क्रन्दन्न् एवम् अनाथवद् भुवि]] कदा [[त्वन्निधिं प्राप्पयाम् ?|त्वत्-सन्निधिं प्राप्नुयाम् ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -196,9 +196,11 @@ Where and how shall I get Him indeed?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति कॊडुविन्य- क्रूरवाद पापगळुळ्ळ, तूळ्-संसारपाश दल्लि सिक्कि, निन्न निन्तु, पलकालम्-अनेक कालदवरॆगॆ, तितिकैत्तु- हॊरगॆ हॊरडलु दारितिळियदॆ भ्रमिसि, अलमरुर्कि- अलॆयुत्तिरुव, पाविर्य - पापिष्टनाद नानु, अनु-आ (गोपालनागि निन्त) काल दल्लि, मेवि अत्यादरदिन्द, आनि पशुगळन्नु, काव्यव रक्षिसिदवनागि यू, उलकमॆल्ला - सकललोकगळन्नू ताविय - (त्रिविक्रमाव तारदल्लि धरिसिदवनागियू इरुव, अमानै-सर्वॆश्वरनन्नु, आ काल दल्लि सुम्मनिद्द नानु, इनि-ई कालदल्लि, कूविक्कूवि-कूगि कूगि, ऎण्णु, ऎल्ल, तलैफॆयर्व (निन्नन्नु) सेरुवॆनु ?
+**[[प्रति|प्र॥]]** कॊडुविन्य - क्रूरवाद पापगळुळ्ळ, तूळ् - संसार-पाशदल्लि, निन्न - निन्तु, पलकालम् - अनेक कालदवरॆगॆ, तितिकैत्तु - हॊरगॆ हॊरडलु दारितिळियदॆ भ्रमिसि, अलमरुर्कि - अलॆयुत्तिरुव, पाविर्य - पापिष्टनाद नानु, अनु - आ (गोपालनागि निन्त) कालदल्लि, मेवि - अत्यादरदिन्द, आनि - पशुगळन्नु, काव्यव - [[रक्षिसिदवनागि यू|रक्षिसिदवनागियू]], उलकमॆल्ला - सकल-लोकगळन्नू, ताविय - (त्रिविक्रमावतारदल्लि धरिसिदवनागियू इरुव), अमानै - सर्वेश्वरनन्नु, आ कालदल्लि सुम्मनिद्द नानु, इनि - ई कालदल्लि, कूविक्कूवि - कूगि कूगि, ऎण्णु - ऎल्लि, तलैफॆयर्व - (निन्नन्नु) सेरुवॆनु ?
 
-ता॥ (नीनु सदसद्विवेचनमाडदॆ सर्वलोकरक्षणवं माडिदा गलू निन्नन्नु नानु आश्रयिसदॆ होदॆनु; इन्नु मेलॆ निन्नन्नु हॊन्दुव सम्भववुण्टो - ऎन्दु निराशरादन्तॆ कूगुत्तारॆ. महा पापभरित वाद संसार पाशदल्लि सिक्कि हॊरगॆ बरलु दारितिळियदॆ भाननागि अलॆ युत्तिरुव नानु निन्न कृष्णावतारदल्लि त्रिविक्रमावतारदल्लू कूड निन्नन्नु आश्रयिसदॆ ईग वृधा कूगिकूगि श्राप्तनागुत्तिदेनॆ. निन्नन्नु ऎल्लि सेरुवॆनु ? (आ आशॆये इल्लवॆन्दु कॊरगुत्तारॆ.)
+[[P252]]
+
+**ता॥** (नीनु सद्-असद्-विवेचनमाडदॆ सर्व-लोक-रक्षणवं माडिदागलू निन्नन्नु नानु आश्रयिसदॆ होदॆनु; इन्नु मेलॆ निन्नन्नु हॊन्दुव सम्भववुण्टो - ऎन्दु निराशरादन्तॆ कूगुत्तारॆ.) महा-पाप-भरितवाद संसार-पाशदल्लि सिक्कि हॊरगॆ बरलु दारितिळियदॆ [[भाननागि|भ्रान्तनागि]] अलॆयुत्तिरुव नानु निन्न कृष्णावतारदल्लि त्रिविक्रमावतारदल्लू कूड निन्नन्नु आश्रयिसदॆ ईग [[वृधा|वृथा]] कूगिकूगि [[श्राप्तनागुत्तिदेनॆ|श्रान्तनागुत्तिद्देनॆ]]. निन्नन्नु ऎल्लि सेरुवॆनु ? (आ आशॆये इल्लवॆन्दु कॊरगुत्तारॆ.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -215,5 +217,86 @@ Where and how shall I get Him indeed?
 > therefore, keep on calling you. You will certainly hear me all right
 > and respond too, by stretching out your helping hand. But then, I am
 > sunk so deep that I am possibly out of your reach!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “I missed out on your great favours as bestowed in the form of krishNa and SrI vAmana; is there anything like me attaining you any more?” and becomes hopeless.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “After missing out on your favours for both the wise and the ignorant without discrimination, how will I attain the goal?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr asks “Is there anything like me attaining you any more after having missed the opportunity when you descended in incarnations that were helping everyone without discrimination?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodu – cruel  
+vinai – source for sins  
+thURRuL – being caught in the quagmire (samsAram – material realm, where one cannot escape from)  
+ninRu – staying here  
+pala kAlam – for long time  
+vazhi – way (to escape)  
+thigaiththu – being confused  
+alamaruginREn – toiled (in such situation)  
+pAviyEn – me who is very sinful  
+anRu – back when (you helped by giving sticks to the cowherd boys to herd the cows)  
+mEvi – with full heart (instead of just to accomplish the task)  
+Anirai – cows  
+kAththavan – you who protected  
+ulagamellAm – towards all worlds (unlike limiting to a single place \[like in krishNAvathAram\])  
+thAviya – you who performed the act of thraivikrama (being victorious over the three worlds)  
+ammAnai – sarva swAmy (the master of all)  
+ini – after missing out back then  
+kUvik kUvi – crying out again and again with great grief  
+engu – where  
+thalaip peyvan – will I reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being very sinful, I am being confused about the way (to escape), toiling and staying here for a long time, being caught in the quagmire (samsAram – material realm, where one cannot escape from) which is the source for cruel sins; I (who is in such situation) missed out on the grace of you back then (when you helped by giving sticks to the cowherd boys to herd the cows), when you protected the cows with full heart (instead of just to accomplish the task) and when you, who is the master of all, performed the act of thraivikrama (being victorious over the three worlds) towards all worlds (unlike limiting to a single place \[like in krishNAvathAram\]); In such case, by crying out again and again with great grief, where will I reach you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvi* – Having understood the true nature of jIvAthmA \[being fully dependent on bhagavAn‘s will\], AzhwAr would cry out for emperumAn from this material realm instead of calmly waiting for him to come and help him.
+- *kUvi* – Instead of stopping and atoning after crying out once \[for not being calm knowing one’s dependence on bhagavAn‘\], he will cry out again and again.
+- *kodu vinaith thURRuL ninRu* – Staying in the material realm, where even if emperumAn extends his hand to help on hearing AzhwAr‘s cry, the place is so deep that emperumAn needs to keep extending his hand, and crying out from such place.
+- *pAviyEn* – Did I cry out being in the proximity of vAlmeeki \[I am so sinful that I don’t have the shelter of any saintly person\]?
+- *pala kAlam vazhi thigaiththu alamaruginREn* – I who have been suffering all along, due to ignorance.
+- *mEvi* … – Am I suffering due to not having someone who would not help those who are suffering? As said in  SrIvishNu purANam 4.11.13 “*gOgOpIjanasangulam athIvArtham*” (for the suffering cows, cowherd boys and girls) the lord looked at the suffering of cows and cowherds and ensured that not a single drop of rain fell on them by lifting up the hill that was in front of him.
+- *mEvi* – When bhagavAn who is the lord of nithyasUris (eternally free souls of paramapadham) was given a stick and asked to tend cows, instead of thinking it was something ordained, he would think that it is a great fortune to be tending cows and would engage in it with great love.
+- *anRu* – what a time it was!
+- *vazhi thigaiththu alamaruginREn – mEvi anRu Anirai kAththavan* – Like the one who showed the directions for those cowherds who were lost in the forest. He is the one who showed the path in SrI bhagavath gIthA 18.66 “*mAmEkam SaraNam vraja*” (accept me as the only refuge). He will not show any other path. Standing on the chariot, he showed the path for uplifting all jIvAthmAs.
+- *ulagam …* – emperumAn who declared himself as the lord of all by keeping his divine feet on everyone/everything instead of just helping one town \[unlike in krishNAvathAram, where emperumAn only helped AyarpAdi (gOkulam), in SrI vAmanAvathAram, he helped everyone\].
+- *engu inith thalaip peyvanE* – How am I going to reach him? After having missed such “*dhULi dhAnam*” (favour in the form of the dust of his lotus feet – which is an easy way to reach him), will I be able to reach him by undergoing any test? AzhwAr is asking “After having missed out on the opportunity when he himself came and helped, how am I going to engage in any sAdhanam (karma yOgam, gyAna yOgam, bhakthi yOgam etc) and reach him?” and becoming hopeless.
+</details>
 </details>
 </details>

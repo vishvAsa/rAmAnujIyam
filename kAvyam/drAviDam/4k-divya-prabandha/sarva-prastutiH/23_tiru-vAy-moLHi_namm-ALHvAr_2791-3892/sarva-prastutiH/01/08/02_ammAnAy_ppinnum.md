@@ -1,7 +1,6 @@
 +++
 title = "०२ अम्मानाय् प्पिन्नुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६९ - ०२</summary>
 
 अम्माऩाय्प् पिऩ्ऩुम्, ऎम्माण पुमाऩाऩ, 
@@ -30,7 +29,7 @@ when he came in the form of a cruel horse:
 सर्वेश्वरनादवनू, नम्म तन्दॆयादवनू, क्रूरवाद कुदुरॆय बायन्नु सीळिदवनू कॆम्पाद विशालवाद कण्णुळ्ळ कृष्णने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरो ऽथ सौन्दर्यो-
 पेत-नानावतारवान् ।
@@ -40,7 +39,8 @@ when he came in the form of a cruel horse:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वेश्वरो७स् केशिहना कृष्णब्बलोचनः । आश्रितार्थं स्वयं जातस्सर्वमाहात्म शोभितः ॥
+[[सर्वेश्वरो७स् केशिहना कृष्णब्बलोचनः|सर्वेश्वरो ऽप्य् असौ केशि-हन्ता कृष्णो ऽब्ज-लोचनः]]  
+आश्रितार्थं स्वयं [[जातस्सर्वमाहात्म|जातस् सर्व-माहात्म्य-]]शोभितः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -139,7 +139,7 @@ Many indeed are His incarnations glorious
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:2. The Lord Śrīman Nārāyaṇa eliminates the enemies of His devotees**
 
@@ -206,13 +206,89 @@ Nammāḻvār, in this stanza explicates that, how the Lord descends from the ni
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र- अम्माना- सात्परनाद स्वामियागिद्दुकॊण्डू, वॆन्- उग्रवाद, मा-(केतियॆम्ब राक्षसरूपियाद कुदुरॆय, वाय्-वक वन्नु, किण्ण- तिळिद, तन - कम्पा मा विशालवागिरुव, कण्ण कण्णुगळुळ्ळ कृष्णनु, निन्नन आदू अल्लदॆ मत, ऎम् माल्कुम् -ऎल्ला अवतारमाहात्मनागियू, आर्ण आदनु,
+[[प्र-|प्र॥]] अम्माना- [[सात्परनाद|परात्परनाद]] स्वामियागिद्दुकॊण्डू, वॆन्- उग्रवाद, मा-[[केतियॆम्ब|(केशियॆम्ब]] राक्षसरूपियाद कुदुरॆय, वाय्-[[वक वन्नु|वक्त्रवन्नु]], किण्ण- [[तिळिद|सीळिद]], तन - [[कम्पा मा विशालवागिरुव|कमलदन्तॆ विशालवागिरुव]], कण्ण कण्णुगळुळ्ळ कृष्णनु, निन्नन आदू अल्लदॆ मत्तॆ, ऎम् माल्कुम् -ऎल्ला [[अवतारमाहात्मनागियू|अवतारमाहात्म्यनागियू]], आर्ण आदनु.
 
-ता॥ (अन्नह नित्यरीश्वरने चित्रितर क्षणार्थवागि अवतरिसि तन्न माहात्मवन्नु प्रकटपडिसिदनॆन्दु हेळुत्तारॆ. अन्नह परात्परने केशियॆम्ब कुदुरॆयवेषदिन्द बन्द असुरन बायिशीळि आश्रितरक्षणवं माडिद पुण्डरीकाक्षनाद श्रीकृष्ण रूपियागि अवतरिसि सर्वविध माहात्म सम्पन्ननागियू आदनु.
+ता॥ [[(अन्नह|(अन्तह]] [[नित्यरीश्वरने|नित्यसूरीश्वरने]] [[चित्रितर क्षणार्थवागि|आश्रितरक्षणार्थवागि]] अवतरिसि तन्न माहात्म्यवन्नु प्रकटपडिसिदनॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] [[अन्नह|अन्तह]] परात्परने केशियॆम्ब [[कुदुरॆयवेषदिन्द|कुदुरॆय वेषदिन्द]] बन्द असुरन [[बायिशीळि|बायि सीळि]] आश्रितरक्षणवं माडिद पुण्डरीकाक्षनाद श्रीकृष्णरूपियागि अवतरिसि सर्वविध [[माहात्म सम्पन्ननागियू|माहात्म्यसम्पन्ननागियू]] आदनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Although specific mention has been made here of the Lord’s incarnation as Kṛṣṇa, there is also a broad reference to all His Avatāras as well, wherein He mixes with the worldlings with remarkable transparence, even as He does with the denizens in heaven.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अम्माऩाय्प्पिऩ्ऩुम् ऎम्माण्पुम् आऩाऩ्  
+वॆम्मावाय्कीण्ट चॆम्मा कण्णऩे.  
+
+ammAnAip pinnum em mANbum AnAn vem mA vAi kINDa SemmA kaNNanE.
+
+"ammAnAi vem mA vAi kINDa SemmA kaNNan, pinnum em mANbum AnAn – This Lord of mine not only intermingled with nitya sUri-s without distinction. but also took incarnations in leelA vibhUti in such forms as the beautiful broad lotus-colored red-eyes KaNNan, to destroy the evil keSi who came in the form of a horse, and at the same time to move intimately and without distinction with the people of this world (another demonstration of His Arjavam). His aiSvaryam expressed in His many incarnations is sung here." svAmi DeSikan conveys the gist of this pASuram through the words "svayam avatarati" – He takes incarnations Himself, in which He is not born like those who are born because of karma, but with His aiSvaryam completely undiminished, through His own free will, etc., for the protection of dharma and for the destruction of evil. In these incarnations, He moves with the devotees [[P209]] of this world with Arjavam, at their level without distinction. SrI PBA comments that through incarnations such as the KRshNa incarnation where He destroyed the asura in the form of a horse by tearing open his mouth, BhagavAn revealed His Rjutvam in His incarnations. SrI TirukkuDandai ANDavan notes that His beauty in His incarnations in more notable than in His nitya vibhUti – sa u SreyAn bhavati jAyamAnah.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram, AzhwAr mercifully explains emperumAn‘s bonding with  his devotees in this samsAram (material realm).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the speciality of avathArams \[incarnations\] which are aimed at bonding with his devotees in this leelA vibhUthi (material realm).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – this pAsuram explains how emperumAn descends from nithya vibhUthi (spiritual realm) into this leelA vibhUthi (material realm), eliminates the enemies of the residents and bonds with them sincerely.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ammAnAy – being sarvasmAthaparan (supreme compared to everyone else) swAmi (master)  
+vem – harsh/fierce  
+mA – horse  
+vAy – mouth  
+kINda – tore  
+sem – reddish  
+mA – big  
+kaNNan – krishNa who has such (reddish big) eyes  
+pinnum – further, not stopping with that  
+emmANbum AnAn – became great; became beautiful in various avathArams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being the supreme master, krishNa who has reddish big eyes, tore the mouth of the harsh/fierce horse and further acquired greatness/beauty in various avathArams. mANbu – It can also be explained that in krishNAvathAram, he manifested most enjoyable activities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *mANbu* – beauty in avathArams is multifold compared to parathvam (in paramapadham) – In yajur vEdham it is seen “…*sa u srEyAn bhavathi jAyamAna:*” (…that bhagavAn takes birth. After taking birth, he acquires great radiance).
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ammAnAy* – thus being the supreme person
+- *vemmA vAy kINda semmA kaNNan pinnum emmANbum AnAn* – there was a fierce animal – kEsi the horse; the one who tore its mouth. When kEsi appeared with an open mouth in front of kaNNan emperumAn, srI nAradha bhagavAn seaw that, became frightened and fell unconscious screaming  “*jagadhasthamitham*” (the world is coming to an end). The fear nAradha bhagavAn went through at that time, AzhwAr goes through the same just by remembering that incident.
+- *semmA kaNNanE* – krishNa who is having the eyes which have blossomed big and habe become reddish on the joy of destroying the enemy.
+- *pinnum emmANbum AnAn* – Not just stopping with that avathAram, he assumed many other avathArms as explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not). *mANbu* means beauty; the beauty of manifesting supremacy in human form is glorified here.
+</details>
 </details>
 </details>

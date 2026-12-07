@@ -1,7 +1,6 @@
 +++
 title = "०६ पिरान् पॆरुनिलङ्केण्डवन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६२ - ०६</summary>
 
 पिराऩ्पॆरुनिलङ् गीण्डवऩ्, पिऩ्ऩुम्  
@@ -36,7 +35,7 @@ how can I accept that?
 सर्वेश्वरनु, विस्तारवाद भूमियन्नु हिडिदु मेलक्कॆत्तिदवनु, अल्लदॆ, चॆन्नागि अरळि बिरितिरुव \(परिमळिसुव\) तुलसिय हारवन्नु तलॆयल्लि धरिसिरुववनु. एळु ताळॆय मरगळन्नु \(सालवृक्षगळन्नु\) हॊडॆद आश्चर्यकारियु, नन्न अन्तरङ्गदल्लि इल्ल ऎन्दरॆ, आ कूडले, नानु ऒप्पुवॆने? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कुर्वन|कुर्वन्]] महावनि-समुद्धरणं सु-गन्धि-
 [[कुल्ल|फुल्ल]]-प्रबुद्ध-[[तुल सोवृति|तुलसी-वृति]]-दीप्त-मौलिः ।
@@ -46,9 +45,10 @@ how can I accept that?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्वामी रोद्धरणकृतुलसीवृतश्री- मौलिप्रभूषितशिरा मम नायकोऽसौ । मायामयो यदि भवेद्वत ! गन्तुकाम- स्सायच्छदं कथमहं तमिहानुमन्ये ! ॥  
-•. यानो टूटि येन्नुरुत्वमेनिलन्—  
-नाहं स्वयं तमिह मय्यनुमत्य कुर्वे ! सोऽयं स्वयं मम मनोऽपि च वञ्चयित्वा ॥ देहे प्रविश्य मम चात्मनि सङ्गतस्सन् किं मां च दूरमनुमन्यत एव गन्तुम् ॥
+स्वामी धरोद्धरण-कृत् [[तुलसी वृत-|तुलसी-वृत-श्री-]]  
+[[मळॆप्रभूषितशिर|मौळि-प्रभूषित-शिरा]] मम [[नायक७सौ|नायको ऽसौ]] ।  
+माया-मयो यदि [[भवेद्वत|भवेद् बत]]! [[गकाम|गन्तु-काम-]]  
+[[स्टालच्छिदं|स् साल-च्छिदं]] कथम् अहं तम् [[इहानुमने|इहानुमन्ये]]? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -172,7 +172,7 @@ Should desert me and stay not in my heart?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:6. The Lord Śrīman Nārāyaṇa won over Nammāḻvār**
 
@@ -260,15 +260,103 @@ Nammāḻvār, in his previous stanza averred, ‘now I wouldn’t leave the Lor
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र पिर्रा- उपकारकनागिद्दु, पॆरुनिलव महावृथिवियन्नु, कीण्णर्व - (कॆळगिन्द कित्तु) उद्धरिसिदवनागि, पिन्नु तोडिसल्पट्ट, एराय्-परिमळवुळ्ळ, मलर्-पुष्पगळुळ्ळ, तुराज्- तुळसीमालॆ यिन्द, वेटॆ-परिवृतवाद, मुडिर्य-किरीटवन्नु धरिसिरुव, मरा मरम् ऎय्दॆ-सप्प सालवृक्षगळन्नु (सुग्रीवमहाराजनिगॆ विश्वास वुण्टागुवुदक्कागि ऒन्दे बाणदिन्द कत रिसिद, माडर्व-आश्वर भूतनाद भगवनु,ऎन्नु नन्नॊळु (नन्न हृदयदल्लि), इर्रानि- इरुवुदिल्लवॆन्दरॆ, र्या (अवनन्नु बिट्टिरलारद नानु, ऒट्टु वेनो- (नन्नन्नु अवनु बिट्टु होगुवुदक्कॆ सम्मतिसुवॆनो ? (बिडगॊडॆनु- 
-ऎन्दु भाववु.)
+[[प्र|प्र॥]] पिर्रा- उपकारकनागिद्दु, पॆरुनिलव [[महावृथिवियन्नु|महापृथिवियन्नु]], कीण्णर्व - (कॆळगिन्द कित्तु) उद्धरिसिदवनागि, पिन्नु तोडिसल्पट्ट, एराय्-परिमळवुळ्ळ, मलर्-पुष्पगळुळ्ळ, तुराज्- तुळसीमालॆयिन्द, वेटॆ-परिवृतवाद, मुडिर्य-किरीटवन्नु धरिसिरुव, मरा मरम् ऎय्दॆ-[[सप्प सालवृक्षगळन्नु|सप्तसालवृक्षगळन्नु]] (सुग्रीवमहाराजनिगॆ विश्वास वुण्टागुवुदक्कागि ऒन्दे बाणदिन्द [[कत रिसिद|कत्तरिसिद]], [[माडर्व-आश्वर भूतनाद|मायर्व-आश्चर्यभूतनाद]] भगवनु, ऎन्नु नन्नॊळु (नन्न हृदयदल्लि), इर्रानि- इरुवुदिल्लवॆन्दरॆ, र्या (अवनन्नु बिट्टिरलारद नानु, ऒट्टु वेनो- (नन्नन्नु अवनु बिट्टु होगुवुदक्कॆ सम्मतिसुवॆनो? (बिडगॊडॆनु- ऎन्दु भाववु.)
 
-ता! (इन्तह नन्न नायकनु नन्नन्नु अगलिहोगुवॆनॆन्दरॆ नानु अदक्कॆ ऒडम्बडुवॆनो ? ऎन्दु हेळुत्तारॆ. प्रळयकालदल्लि कॆळगॆ हूतुहोगिद्द भूमियन्नु (वराहरूपियागि उद्धरिसिद, तुळसी पुष्पमालालङ्कृत किरीटधारियाद, सप्त सालच्चेदियाद, माया चेष्टितनाद नन्न नायकनु नन्नन्नु बिट्टु होगुवॆनॆन्दरॆ नानु होग गॊडुवॆनो ? 
-لی ہے
+[[P79]] ता! (इन्तह नन्न नायकनु नन्नन्नु अगलिहोगुवॆनॆन्दरॆ नानु अदक्कॆ ऒडम्बडुवॆनो? ऎन्दु हेळुत्तारॆ. प्रळयकालदल्लि कॆळगॆ हूतुहोगिद्द भूमियन्नु [[(वराहरूपियागि|(वराहरूपियागि)]] उद्धरिसिद, तुळसीपुष्पमालालङ्कृत किरीटधारियाद, [[सप्त सालच्चेदियाद|सप्तसालच्छेदियाद]], मायाचेष्टितनाद नन्न नायकनु नन्नन्नु बिट्टु होगुवॆनॆन्दरॆ नानु होगगॊडुवॆनो?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the Āḻvār’s reply to a question supposed to have been put to him as to what he would do, in case the Lord forsook him once again. The Āḻvār rules out such a contingency, seeing that the Lord is a self-less Benefactor like Sandal paste, flower, southerly breeze and the Moon, catering to the happiness of others, seeking nothing in return. Surely, the Āḻvār would not be a willing party to the separation and he just can’t survive in such an eventuality. As a matter of fact, the Āḻvār cannot bring himself to believe that the Lord would at all leave him and go without his permission. Did He not, as Śrī Rāma, go even to the extent of clearing up the misgivings in the mind of Sugrīva about His ability to vanquish Vāli and infusing the requisite confidence? Could such a one desert the Āḻvār, who has firm faith in Him?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पिराऩ् पॆरुनिलङ्कीण्टवऩ् पिऩ्ऩुम्  
+विराय् मलर्त्तुऴाय् वेय्न्तमुटियऩ्  
+मरामरम् ऎय्त मायवऩ् ऎऩ्ऩुळ्  
+इराऩॆऩिल् पिऩ्ऩैयाऩॊट्टुवेऩो.  
+
+pirAn peru nilam kINDavan pinnum virAi malart tuzhAi vEinda muDiyan marAmaram eida mAyavan ennuL irAn enil pinnai yAn oTTuvEnO.
+
+"pinnum virAi(virai) malar tuzhAi vEynda muDiyan, peru nilam kINDavan, marAmaram eida mAyavan, pirAn, ennuL irAn enil pinnai yAn oTTuvEno? – If my emperumAn - who wears the flower garland made of the fragrant tuLasi leaves on His crown, retrieved the Earth from the depth of the ocean in His VarAha incarnation, has to His credit amazing acts such as piercing the seven dense and strong trees with just one arrow, and One who is ever helpful to His devotees (pirAn) – if He does not stay in my mind always, then will I continue to live this life? There is no way that I will agree to His leaving me." svAmi DeSikan captures the gist of this pASuram through the words 'dus-tyaja [[P196]] sva anubhUteh' - One who gives us the experience of Himself such that it is impossible to give Him up after having experienced Him (anubhUti means anubhavam – experience; tyaj – to give up; dus-tyaja – impossible to give up); - ennuL irAn enil pinnai yAn oTTuvEno? "I will not let Him go, and He cannot go without my consent since He is 'pirAn' – One who is dedicated only for others". The examples that AzhvAr gives in this pASuram that support His acts that endear Him as 'pirAn' to the devotees are His retrieving the Earth that had been taken into the depth of the ocean by a demon, and the act of His 'proving' to sugrIvan that He can help sugrIvan against vAli, by piercing the seven sAla trees with one arrow. PurvAcArya-s point out that He, with His beautifully decorated tirumEni with the fragrant tuLasi garlands etc., did not mind that He would be covered with the moss etc., and went into the depths of the ocean to retrieve Earth from the ocean just because of His nature of providing help. He did not have to 'prove' anything to sugrIvan, but still proved His strength to sugrIvan to make him feel that He is 'worthy' of sugrIvan's friendship. Just as he dug out bhUmi from the deep ocean, He digs out His devotee from the ocean of samsAra. Such are His acts by which He gives the experience of Himself to His devotees and makes it impossible for them to part with Him even if they want to – dus-tyaja sva anubhUteh.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – When asked “what if he himself wants to leave?” AzhwAr replies “Will I let him (who showed his divine activities, won over me and mingled with me) leave?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that even if emperumAn tries to leave, AzhwAr will not accept that.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – In the previous pAsuram, when asked “Though you are saying you won’t leave him now, you are the same one who tried to leave him before – how can we believe you?” AzhwAr replied “being acknowledge by him, how will I leave him?” In this pAsuram, some people ask “What if he leaves you?” and AzhwAr replies “he showed his \[divine\] qualities and activities, won over me and mingled with me. How will I allow him to leave me?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pirAn – being a upakAraka (benefactor)  
+peru nilam – great earth  
+kINdavan – one who dug it up  
+pinnum – combined (prepared as a garland)  
+virAy –  mixed  
+malar – with flowers  
+thuzhAy – using thuLasi leaves  
+vEyndha – covered fully  
+mudiyan – one who has a crown  
+marAmaram eydha – shot the peepal tree (to instill confidence in sugrIva mahArAja)  
+mAyavan – amazing personality  
+en – my  
+uL – in the heart  
+irAn enil – when he would not stay  
+pinnai – subsequently  
+yAn – me (who cannot sustain without him)  
+ottuvEnO – will I allow? will I sustain (being separated)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When emperumAn, being the benefactor, who lifted the earth, whose crown is covered with thuLasi leaves mixed with flowers, who amazingly shot down the peepal tree, would not stay in my heart, subsequently, how will I allow him to leave?
+
+He is said as mAyavan (amazing person) since he shot down the 7 peepal trees together along with the mountain and pAthALam (nether world).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pirAn* – Just like moon, soft-breeze and sandalwood, emperumAn makes himself fully available for others.
+
+AzhwAr recollects his help towards everyone as well as specifically towards his devotees which will be explained further.
+
+- *peru nilam kINdavan* – this is how he helped everyone. Just like emperumAn dug up earth from the causal ocean assuming a form (boar) that does not shy away from water and mud, he picked me up from this ocean of samsAram.
+- *pinnum virAy malarth thuzhAy vEyndha mudiyan* – He jumped into the ocean \[in the form of boar\] with all decorations. Having  a crown covered with fresh thuLasi garland which is closely knit with flowers, having abundance of fragrance.
+- *marAmaram eydha mAyavan* – this is how he helped his devotee. sugrIva, observing vAli’s valour and srI rAma’s tender nature, said “you can’t kill vAli” and srI rAma at once out of great attachment (towards his devotees) drew his bow and prepared to prove his capability.
+- *ennuL irAn enil* – If he, who pursues his devotees and works for their goal, does not wish to stay in my heart. “*enil*” –  \[since AzhwAr says\] *even* if he \[emperumAn\] wants to \[leave\], there is no reason for me to leave him.
+- *pinnai yAn ottuvEnO* – When he is prepared to leave in any case, why would I agree to his wish? Just like my karma pArathanthriyam (being bound by karma), is there any imperfection in his ASritha pArathanthriyam (being bound to his devotees)? When I don’t let him leave, can he leave? piLLAn explains it  as “How can I sustain myself if I let him leave?”.
+</details>
 </details>
 </details>

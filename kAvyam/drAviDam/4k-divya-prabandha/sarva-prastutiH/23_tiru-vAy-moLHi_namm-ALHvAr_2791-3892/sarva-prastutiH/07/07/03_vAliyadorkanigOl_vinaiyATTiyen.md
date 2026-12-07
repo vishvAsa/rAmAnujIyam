@@ -1,7 +1,6 @@
 +++
 title = "०३ वालियदोर्कनिगॊल्? विनैयाट्टियेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२१ - ०३</summary>
 
 वालियदोर्कनिगॊल्? विनैयाट्टियेन् वल्विनैगॊल्?  
@@ -14,7 +13,7 @@ title = "०३ वालियदोर्कनिगॊल्? विनै�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > प्रबलैकफलं किं पापिष्ठाया मम प्रबल-पापं किम्,  
 > सौन्दर्य-सान्द्र-प्रवाल-कान्तिमत्-खण्डो वा न जाने।  
@@ -39,7 +38,7 @@ and threatens my dear life.”
 आऴ्वाररु ईग स्वामिय हवळदन्थ सुन्दरवाद तुटिगळन्नु वर्णिसुत्तारॆ. चॆन्नागि बॆळॆदु बलित कॆम्पु हवळद चूरो ऎम्बन्तॆ अम आऴ्वाररिगॆ तोरुत्तिवॆ. अथवा तॊण्डॆय हण्णो ऎम्बन्तॆयू इवॆ, आ तुटिगलु ऒम्मॆ अवर पापराशियो ऎम्बन्तॆयू भ्रमॆ उण्टागुत्तिदॆ यन्तॆ. स्वामिय दिव्यशरीरवो नीलमेघ, कप्पादमोडदन्तॆ सुन्दरवादुदु अदरल्लि तॊण्डॆ हण्णिनन्तॆ कॆम्पाद तुटिगळु, अमगळ सॊबगु नन्नन्नु ऎष्टु आकर्षिसिदॆयॆन्दरॆ, ऎत्तॆत्त नोडिदरू, अम नन्न प्राणवन्ने हीरलु बरुत्तिवॆयो ऎम्बन्तॆ बासवागुत्तिदॆ.” ऎन्नुत्तारॆ आऴ्वाररु. पराङ्कुशनायकियाद आऴ्वाररिगॆ ऎल्लॆल्लिनोडिदरू स्वामिय सुन्दरवाद कॆम्पु अधर गळे काणिसुत्तिवॆ. आदरॆ अमगळन्नु स्वर्शिसलागुत्तिल्ल. आ आकर्षणॆये तन्न प्राणवन्नु तॆगॆयलु साकेनो ऎन्नुत्तारॆ. अमगळिन्द तप्पिसिकॊण्डु ओडिहोगोण ऎन्दरू ऎल्ल दिक्कुगळल्लू अवे काणुत्तिदॆयन्तॆ. अन्तह ऒन्दु विरहद उच्चस्थितियल्लि ईग आऴ्वाररु इद्दारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[पक्कं|पक्वं]] ह्य् एकं फलं किं ? पृथु मम दुरिताम्भो-निधेर् दुष्कृतं किम् ?
 सौन्दर्यौघ-प्रवाल-द्युति-युत-शकलः किन् नु दीप्रो न जाने ।
@@ -89,13 +88,13 @@ In every direction I turn, tormenting my life sweet.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 तस्मिन् स्व-नासिका-बलं प्रदर्शयति वयं तूष्णीं तिष्ठामश् चेत्, "तावद् एव किमस्यास्य-बलम्" इति परिहसेयुर अस्मान् इति, श्रीमद्-अधर-सौन्दर्यम् आगत्य बाधते इति तत्-प्रकारम् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 प्रबलैकफलं किम् — प्रथमम् अपक्वानि, पश्चात् पक्वानि, पश्चाद् अनुभवायोग्यानि भवन्ति कानिचित् फलानि, नेदं तथा, सर्वदा एकरूपतया वर्तमानम् एकं फलं वा। तच्-छिरसि भोग्यताया मुकुलीभावाभावाद् एतच्-छिरस्य् अवसादो ऽपि न मुकुलीभवति। पापिष्ठाया मम प्रबल-पापं किम् — भोग्यं वस्तु बाधकं भवति भोक्तृभिः कृतेन पापेन किल — [[yeनामृतमेव|येनामृतम् एव]] विषं भवेत् तादृशं पापम् अकरवम्। पापं कृतवत्या मम पापं पक्वं सत् तत्र निवासं करोति किम्? तत्र स्थितं किल् अत्रानुभूयते — भगवद्-विषये निग्रह-रूपेण स्थितं सत् किल् अत्रानुभूयते। क्रिया-रूपत्वाद् अनुष्ठान-काल एव नश्येत्। अनेन कृतस्य पापस्य स्वयम् एव स्वातन्त्र्येण स्थित्वा
 
@@ -105,7 +104,7 @@ In every direction I turn, tormenting my life sweet.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभु के नासिका - सौन्दर्य के प्रदर्शित होने पर, स्पर्धापूर्वक अधर का सौन्दर्य आकर
 मुझे क्लेश पहुँचा रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
@@ -168,5 +167,95 @@ In every direction I turn, tormenting my life sweet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s red lips look like a red fruit which is ever fresh and knows no growth or decay; they also look like a chip of coral. The Nāyakī recognises on a closer look that they are but the lips of the cloud-hued Lord of bluish tint, which she would like to enjoy that very moment, but can’t do so, because of her heavy sins standing in the way. The nectarean lips are indeed oppressive to the Nāyakī, in her present state of frustration, like nectar becoming a veritable poison, in so far as a sinner is concerned, precluding him from enjoying it. Surely, the Lord’s lips would not lag behind His eyes and nose, in exhibiting to the Nāyakī their oppressive charm, making themselves distinctly visible wherever she turns, determined to end her life.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki speaks about how the beauty of his divine lips is tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “His beautiful lips which remain a contrast for the complexion of his blackish form, is seen everywhere”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. parAnguSa nAyaki mercifully speaks about how the beauty of his divine lips torment her thinking “if we keep quiet while the nose is showing its strength, others may scold us thinking if this is all the mouth is capable of”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAliyadhu – having goodness (of not taking to time fructify)  
+Or – distinguished (due to its tenderness, complexion and sweetness)  
+kanikol – is it like a fruit?  
+vinaiyAttiyEn – having sin (of not enjoying it at once), my  
+val – difficult to eliminate (by reaping the results)  
+vinaikol – has my sin assumed a form?  
+kOlam – beauty, easy approachability, tenderness, enjoyability etc  
+thiraL – together  
+pavaLam – coral  
+kozhum – pure  
+thuNdanm kolO – is it like a piece?  
+aRiyEn – unable to know (decisively);  
+neelam – blackish  
+nedu – huge  
+mugilpOl – like a cloud  
+thirumEni – having beautiful form  
+ammAn – lord’s  
+thoNdai – having complexion of thoNdai (a reddish) fruit  
+vAy – divine lips  
+Elum – wherever seen  
+thisai uL ellAm – in all directions  
+en – my  
+in – sweet  
+uyirkku – towards my soul  
+vandhu – arrive  
+thOnRum – appeared
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it like a distinguished fruit having goodness? Has my sin which is difficult to eliminate, assumed a form? Is it like a piece of pure coral which is having beauty, easy approachability, tenderness, enjoyability etc? I am unable to know. In all directions, wherever I see, the divine lips (which are having thoNdai (a reddish) fruit like complexion) of my lord who is having a huge cloud like blackish form, are arriving towards my sweet soul and appear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAliyadhu Or kani kol* – Some fruits first start out as buds, then fructify and finally become unusable; unlike that, is this a fruit which is always enjoyable? As his enjoyability is not a progressive one, the suffering here is also not progressive \[it is always present in same form\].
+- *vinaiyAttiyEn valvinaikol* – The enjoyable entity has become the tormentor due to the sins of those who are set out to enjoy it; I have performed sins which have turned even nectar into poison. Did the sins of mine, who is a sinner, assume a ripened form there? Being present there, it will make us reap the results. Being bhagavAn’s anger, it will make us suffer here. As the sins are based on actions, they will be gone once performed. For the sins committed by him \[AthmA\], they don’t have the independent ability to give the results.
+- *val vinai kol* – The sins which cannot be exhausted by enduring the results.
+- *kOlam thiraL …* – Is this a pure piece of pearl which has “accumulated beauty”? I don’t know. It is said as “piece” to highlight that there is no dirt; the broken piece will appear radiant and well shaped.
+- *neelam …* – while these (limbs) always existed, they were not tormenting previously; as they have teamed up, they have started tormenting. sarvESvara who is having a dark, enjoyable, infinite-sized cloud like form, his.
+- *thoNdai vAy* – thoNdai – kOvai fruit. The divine lips are ripened and well-shaped like kOvai fruit. They don’t see their internal differences \[body and lips are contrasting in complexion\], while tormenting her. There is no equal for both \[when two independently strong persons have enmity against another person, they will gang up and attack this other person; similarly emperumAn‘s form and lips gang up and torment parAnguSa nAyaki\].
+
+When asked “when they appear to torment, can you try to escape?”, she responds “the strength of the lips is such that, we cannot escape”.
+
+- *Elum thisaiyuL ellAm* – I too tried to find the means to escape to a place where they cannot torment; but they (lips) appeared in every such place. Wherever I saw, the lips were present.
+
+When asked “why are they appearing like that?”, she responds,
+
+- *en in uyirkkE* – To finish my good soul.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० मुडिम इवळ्तनक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७३ - १०</summary>
 
 मुडिम इवळ्तनक्कु ऒन्ररिगिलेनॆन्नुम् मूमलगाळिये\!ऎन्नुम्  
@@ -14,7 +13,7 @@ title = "१० मुडिम इवळ्तनक्कु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अवसानम् इयं [[स्वस्था|स्वस्याः]] एकं न जानामीति वदति त्रिलोकीनायकेति वदति, सुगन्ध-वासितारग्वध-जटेति वदति चतुर्मुखदेवेति वदति । विग्रहवद्-दिविषन्-निर्वाहकेति वदत्य् उदार-श्रीरङ्ग-वासिन्निति वदति, चरणाव् अनाश्रितेवेयम् उपगम्यावाप मेघवर्ण-चरणौ ॥ १० ॥
 </details>
@@ -37,7 +36,7 @@ but now she has reached the feet of the cloud-colored god.”
 तायि मत्तॆ हेळुत्ताळॆ. “नन्न मगळु तानु हीगॆ दुःखपडुमदक्किन्तलू, तन्न जीवनम मुगिदुहोगुमदे ऒळितु. आदरॆ, अदक्कॊन्दु उपायवन्नू नानरियॆ” ऎन्दु हेळुत्तिद्दाळॆ”. ऒन्दु प्रयोजनवन्नु अपेक्षिसि, निन्नन्नु आश्रयिसिरुव मूरु लोकगळिगू ऒडॆयवाद इन्द्रनिगू, परिमळ भरितवाद कक्कॆहूवन्नु जडॆयल्लि धरिसिरुव परमशिवनिगू, चतुर्मुख ब्रह्म निगू अन्तर्यामियागिद्दु, अवरु केळिद्दन्नॆल्ला कॊडुत्तिरुववने\! निन्नन्ने नन्न जीवनद परम ध्येयऎन्दु ऎणिसिद ननगॆ नानु केळुमदन्नॆल्ला नीनु कॊडबेडवे?” ऎन्नुत्तिद्दाळॆ तन्न मगळु ऎन्दु तायिय कोरिकॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वस्या दुःखान्तम् एषा कम् अपि न गणये त्रात-लोक-त्रयेति
 ब्रूते "गन्धाधिकारग्वध-जट ! चतुर्-वक्त्र-देवे"ति चाह ।
@@ -95,13 +94,13 @@ The lovely feet of the cloud-hued Lord indeed!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 इतः परं नोपगच्छेत् किम् ? इति वक्तुं योग्यता यथा स्यात् तथा ऽवसन्नेयम्, [[श्रोरङ्गनाथस्य|श्रीरङ्गनाथस्य]] चरणयोः संश्लेषम् अलभतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 अवसानम् इयं स्वस्या एकं न जानामीति वदति — [[तनयावांत|तनया-वार्तां]] श्रीमातानुवदत्य् अतः, "इयं, [[स्वस्थाः|स्वस्याः]] — अवसानम् — एकं न जानामि" इति वदतीत्य् [[आहं|आह]] । अस्य दुःख-सागरस्य पारं द्रष्टुम् उपायम् एकं न जानामीत्य् अर्थः, नशित्वा जीवनस्योपायं न जानामीति वा ।
 
@@ -128,7 +127,7 @@ The lovely feet of the cloud-hued Lord indeed!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इससे आगे अब प्रभु को प्राप्त नहीं करेगी क्या ? इस प्रकार सन्देह करने योग्य अवस्था से युक्त यह कन्या, श्रीरङ्गनाथ भगवान् के चरणारविन्दों का संश्लेष प्राप्त कर चुकी है, यह इस गाथा से वर्णन किया जा रहा है ।
 
@@ -197,5 +196,144 @@ The lovely feet of the cloud-hued Lord indeed!
 \(i\) The mother is mighty glad that her daughter, who was in a hopelessly desperate condition with no prospect of an early end to her sufferings, has, after all, attained the feet of Lord Raṅganātha Who is graciously reclining in Tiruvaraṅkam so as to be worshipped by all down below desirous of beholding and enjoying His exquisite Form, instead of being the close preserve of the denizens in Heaven.
 
 \(ii\) The Celestials in Heaven are endowed with a form like unto the Lord’s own and what is more, the continual stream of joy flowing unto them from the Lord who is an inexhaustible fountain of bliss, is reflected on their person
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki’s mother says “My daughter who became distressed to appear that she may not unite with periya perumAL, reached his divine feet and united with him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, as sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to parAnguSa nAyaki acquiring faith; seeing this her mother speaks in a satisfied manner.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – my daughter (who is visibly anguished)  
+thanakku – for her anguished state  
+mudivu – solution  
+onRu – a  
+aRigilEn – don’t know;  
+ennum – says;  
+mU ulagu ALiyE – Oh one who ruled over the worlds by being the antharAthmA of indhra who is the lord of the three worlds \[bhU:, bhUva:, suva:\]!  
+ennum – says;  
+kadi kamazh – fragrant  
+konRai – having konRai (Indian laburnum tree) garland  
+chadaiyanE – Oh one who remains the antharAthmA of rudhra who has matted hair, to be meditated upon by him!  
+ennum – says;  
+nAnmugan – (the master for these aforementioned dhEvathAs) the four-headed  
+kadavuLE – Oh one who is the antharAthmA of the dhEvathA!  
+ennum – says;
+
+(beyond the simplicity of being the antharAthmA of prayOjanAntharaparars (those who have ulterior motive, instead of kainkaryam) who consider themselves to be lords)  
+vadivu udai – having matching form  
+vAnOr – for nithyasUris  
+thalaivanE – Oh one who is the lord!  
+ennum – says;
+
+(with that supremacy)  
+vaN – having magnanimity (to present himself to those who desire)  
+thiruvaranganE – Oh one who is the controller of kOyil (SrIrangam)!  
+ennum – says;
+
+(In this manner, after meditating upon his simplicity, supremacy and magnanimity, and becoming immersed in them, now)  
+adi – his divine feet  
+adiayAdhAL pOl – who appeared to be not reaching  
+ivaL – my daughter  
+mugil – like a dark cloud which pours the rain on land and water  
+vaNNan – due to the great generosity of the one who is having the form  
+adi – his divine feet  
+aNugi – approached  
+adaindhanaL – attained
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter says “I don’t know a solution”; she says “Oh one who ruled over the worlds by being the antharAthmA of indhra who is the lord of the three worlds \[bhU:, bhUva:, suva:\]!” She says “Oh one who remains the antharAthmA of rudhra who has matted hair which is having fragrant konRai garland, to be meditated upon by him!” She says “Oh one who is the antharAthmA of the four-headed dhEvathA!” She says “Oh one who is the lord of nithyasUris who are having a matching form like yours!” She says “Oh one who is the controller of kOyil (SrIrangam) having magnanimity!” My daughter who appeared to be not reaching the divine feet of emperumAn who is having the form like a dark cloud which pours the rain on land and water, approached and attained his divine feet due to his great generosity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudivu ivaL thanakku onRu aRigilEn ennum* – As the mother is repeating her daughter’s words she is saying “I don’t know the solution for my situation”. She is saying that she does not see the bottom of this ocean of sorrow; or she is saying that she does not know the means to finish herself to escape from this situation.
+- *mU ulagu …* – thirumAlai ANdAn explains this as “*mUvulagALiyE! kadikamazh konRaich chadaiyanE! nAnmugak kadavuLE! ennum vadivudai vAnOrkkuth thalaivanE ennum!*” (Oh one who is the leader of the dhEvathAs who are in the form of indhra, rudhra and brahmA!) implying the principle of vaiyadhikaraNam (dealing with different entities – i.e. emperumAn being the lord of different dhEvathAs). emperumAnAr (bhagavath SrI rAmAnuja) mercifully heard this and mercifully explained it in the context of sAmAnAdhikaraNam (dealing with different entities which have a common base – i.e. emperumAn being the antharAthmA of all these dhEvathAs). “She is saying ‘Oh one who is the antharyAmi of indhra, the controller of the three worlds and manages his abilities!  Oh one who is the antharyAmi of rudhra, the one who is having konRai garland in his matted hair and manages his abilities! Oh one who is the antharyAmi of the four-headed brahmA who is the leader of all these dhEvathAs and others in this material realm!”
+- *vadivudai …* – She is saying “Oh one who is the lord of nithyasUris who have the form which manifests bliss of enjoying bhagavAn!” For AzhwAr, there is no difference in saying that emperumAn is the lord of nithyasUris, or is \[the antharyAmi of\] indhra, the leader of the three worlds, or rudhra, the one who is having konRai flower in his matted hair, or the four-headed brahmA; as he was bestowed unblemished knowledge and devotion by bhagavAn himself, he does not just stop at the external form; he has fully realised that emperumAn is the controller of all.
+- *vaN thiruvaranganE ennum* – You descended and mercifully reclined here in SrIrangam so that not only the nithyasUris get to enjoy you, but even the eternally bound souls will not miss out on you. She is saying “Should I not get the result of your reclining here?” vaN relates to emperumAn’s magnanimity of presenting himself to those who desire for him.
+- *adi adaiyAdhAL …* – Some explain this as “like someone who is surviving, but suddenly finishing”; but this is mercifully explained \[by emperumAnAr\] as “if she dies at this stage, this prabandham will not be completed, so it should be explained as – she appeared to be not attaining \[seeing\] divine feet, but ended up attaining them properly”. This is a type of AzhwAr‘s mAnasa anubhavam (internal experience).
+- *adi adaiyAdhAL pOl* – This is explained as “It appears that she would not reach his divine feet immediately; she will remain here for some more time; but she is becoming finished”. Alternative explanation – She who was anguished to be thought “would she ever unite with emperumAn?” reached him and united with him. It is explained that she reached the divine feet of periya perumAL who appears like dark cloud.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. As sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to parAnguSa nAyaki acquiring faith; seeing this her mother speaks in a satisfied manner.
+
+*mudivu ivaL thanakkonRaRigilEn ennum mUvulagALiyE! ennum*  
+*kadikamazh konRaich chadaiyanE! ennum nAnmugak kadavuLE! ennum*  
+*vadivudai vAnOr thalaivanE! ennum vaN thiruvaranganE! ennum*  
+*adi adaiyAdhAL pOl ivaL aNugi adaindhanaL mugil vaNNan adiyE*
+
+My daughter says “I don’t know a solution”; she says “Oh one who ruled over the worlds by being the antharAthmA of indhra who is the lord of the three worlds \[bhU:, bhUva:, suva:\]!” She says “Oh one who remains the antharAthmA of rudhra who has matted hair which is having fragrant konRai garland, to be meditated upon by him!” She says “Oh one who is the antharAthmA of the four-headed dhEvathA!” She says “Oh one who is the lord of nithyasUris who are having a matching form like yours!” She says “Oh one who is the controller of kOyil (SrIrangam) having magnanimity!” My daughter who appeared to be not reaching the divine feet of emperumAn who is having the form like a dark cloud which pours the rain on land and water, approached and attained his divine feet due to his great generosity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। ऎम्बॆरुमाऩ् पराङ्गुस नायगियुडऩ् कलक्क, अदैक् कण्ड तिरुत्तायार् तऩ् आऩन्दत्तै वॆळियिडुगिऱाळ्।
+
+*मुडिवु इवळ् तऩक्कॊऩ्ऱऱिगिलेऩ् ऎऩ्ऩुम् मूवुलगाळिये! ऎऩ्ऩुम्*  
+*कडिगमऴ् कॊऩ्ऱैच् चडैयऩे! ऎऩ्ऩुम् नाऩ्मुगक् कडवुळे! ऎऩ्ऩुम्*  
+*वडिवुडै वाऩोर् तलैवऩे! ऎऩ्ऩुम् वण् तिरुवरङ्गऩे! ऎऩ्ऩुम्*  
+*अडि अडैयादाळ् पोल् इवळ् अणुगि अडैन्दऩळ् मुगिल् वण्णऩ् अडिये*
+
+इवळ् इप्पडि इरुन्द तऩ् निलैक्कु मुडिवु ऒऩ्ऱु तॆरियविल्लै ऎऩ्बाळ्। मूऩ्ऱु लोगङ्गळैयुम् आळुम् इन्द्रऩुक्कु अन्दरात्मावाग निऩ्ऱु नडत्तुबवऩे! ऎऩ्बाळ्। नऱुमणम् मिगुन्द कॊऩ्ऱै मालैयैच् चूडिय जडैययुडैय रुत्रऩुक्कु अन्दरात्मावाग निऩ्ऱु नडत्तुबवऩे! ऎऩ्बाळ्। इवर्गळुक्कुम् तलैवऩाऩ प्रह्मा ऎऩ्ऩुम् तॆय्वत्तुक्कुम् अन्दरात्मावाग निऩ्ऱु नडत्तुबवऩे! ऎऩ्बाळ्। तऩ्ऩैप्पोऩ्ऱ वडिवैयुडैय नित्यसूरिगळुक्कुत् तलैवऩे! ऎऩ्बाळ्। वळ्ळल् तऩ्मैयुडऩ् इरुक्कुम् तिरुवरङ्गऩे! ऎऩ्बाळ्। अवऩ् तिरुवडिगळै किट्टमाट्टादाप्पोलिरुन्द इवळ् काळमेगम् पोऩ्ऱ तिरुमेऩियैयुडैयवऩ् तिरुवडिगळै किट्टि अडैन्दाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 10:  
+अंतरात्मगळिगे श्रेष्ठनाद तम्मन्नु तावु नायकरॆंदु भाविसुव देवतॆगळिगे श्रेष्ठनाद सर्वेश्वरनु , परांकुश नायकिय दुःखवन्नू, अगलिकॆयन्नू अर्थ माडिकॊंडु , अवळिगॆ तन्न प्रत्यक्ष रूपवन्नु, अगाधवागि सरळतॆयॊंदिगॆ, तन्न हॊर रूपद सौंदर्‍यवन्नु तोरिसुत्तानॆ. अवळिगॆ नंबिकॆयुंटागुत्तदॆ. अवळ तायियु तृप्ति, समाधानदिंद हेळुत्ताळॆ.  
+**मुडिविवळ् तनक्कु ऒन्‍ऱऱिगिलेन् ऎन्नुम् मूवुलगाळियेयॆन्नुम्,  
+कडिकमऴ् कॊन्‍ऱै च्चडैयनेयॆन्नुम् नान्मुगक्कडवुळे ऎन्नुम्,  
+वडिवुडै वानोर् तलैवने ऎन्नुम् वण् तिरुवरङ्गने ऎन्नुम्,  
+अडि अडैयादाळ् पोल् इवळ् अणुगि अडैन्दनळ् मुगिल्‍वण्णन् अडिये ॥**  
+नन्न मगळु हेळुत्ताळॆ, “ ननगॆ परिहार गॊत्तिल्ल, ओह्! मूरु लोकगळ (भूः , भुवः, सुवः ऎंब) नायकनॆंदु तिळिदिरुव इंद्रन अंतरात्मक्के ऒडॆयनागिरुव, कॊन्‍ऱै मालॆय सुगंधवन्नु हॊंदिरुव जटॆयन्नु धरिसिरुव रुद्रन अंतरात्मवागिरुव, रुद्र तानु जपिसुव, आराधिसुव , नाल्कु तलॆयिरुव ब्रह्मन अंतरात्मवागिरुव , निन्नदे रूपवन्नु हॊंदिरुव नित्यसूरिगळिगॆल्ला नायकनागिरुव ,ओह्! कोयिल् (श्रीरंगं) नल्लि ऎल्ला रीतिय नियंत्रणवन्नु हॊंदिरुव , अदन्नु उत्कृष्टतॆयिंद साधिसुव, सर्वेश्वरनाद ऎंपॆरुमानरु”, नन्न मगळु ऎंपॆरुमानरन्नु सेरदिरुवंतॆ अनिसिदरू, कप्पाद मेघगळंतॆ , भूमिय मेलॆ मत्तु नीरिन ताणवॆंदु भेदवॆणिसदे मळॆयन्नु सुरिसुवंतॆ, अवन धाराळतनदिंद नन्न मगळु अवर दिव्य पादवन्नु समीपिसि , सेरिकॊंडळु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **तमकु तामु प्रभुवुगा भाविंचे देवतलकु अंतरात्मगा उंडे सर्वेश्वरुडु, आमे पडुतुन्न बाधनु गमनिंचि, अतिलोक सुंदरुडु मरियु अति सौशील्युडु अयिन भगवानुडु विरहमुतो बाधपडुतुन्न आमॆकु बाह्य अनुभवान्नि प्रसादिस्तारु. दीनितो परांकुश नायकि विश्वासान्नि पॊंदुतुंदि; इदि चूसिन आमॆ तल्लि संतृप्ति चॆंदुतुंदि.
+
+मुडिवु इवळ्‌ तनक्कॊन्ऱऱिगिलेन्‌ ऎन्नुं मूवुलगाळिये!  ऎन्नुं  
+कडिकमळ्‌ कॊन्ऱै च्चडैयने ! ऎन्नुं नान्मुग क्कडवुळे! ऎन्नुं  
+वडिवुडै वानोर्‌ तलैवने ! ऎन्नुं वण्‌ तिरुवरंगने ! ऎन्नुं  
+अडि यडैयादाळ्‌ पोलिवळ्‌ अणुगि अडैंदनळ् मुगिल्वण्णन्‌ अडिये
+
+“दीनिकि परिष्कारमेमिटो नाकु तॆलियदु” अनि आमॆ अंटू, इंद्रुनि अंतरात्मगा मुल्लोकालकि (भूः, भूवः, सुवः) अधिपति अयिन ओ भगवानुडा!”, अनि नी गुरिंचे तलचुचू “रेल पूलतो अलंकरिंचबडिन जटाजूटान्नि धरिंचिन रुद्रनि अंतरात्मगा उन्नवाडा!”, “चतुर्मुख ब्रह्मलो अंतरात्मगा उन्न ओ भगवानुडा!”, “नीकु पोलिन स्वरूपमु कलिगि उन्न नित्यसूरुलकु प्रभुवुगा उन्न ई भगवानुडा!”, “कोयिल् (श्रीरंगं) वंटि महाक्षेत्रान्नि एले वाडा!” अनि निन्नु कीर्तिस्तुंदि. नेल नीळ्ळकि तेडा चूपकुंडा वर्षान्नि कुरिपिंचे नील मेघ स्वरूपुडैन भगवानुडि दिव्य पादालनु चेरुकोलेदनि अनिपिंचिन ना कूतुरु, अतडि कृपतो अतडि दिव्य पादालनु चेरुकुंदि.
+</details>
 </details>
 </details>

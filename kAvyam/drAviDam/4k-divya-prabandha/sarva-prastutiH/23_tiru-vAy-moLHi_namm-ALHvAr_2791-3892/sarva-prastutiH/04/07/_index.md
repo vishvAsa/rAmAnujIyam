@@ -1,10 +1,9 @@
 +++
 title = "+०७ शीलमिल्लाच्चिऱियनेलुम् शॆय्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (उपमालिनी)
 तद् इति गलित-[[मूच्र्छः|मूर्च्छः]] सखीरित-नामभिर्
@@ -13,9 +12,17 @@ title = "+०७ शीलमिल्लाच्चिऱियनेलुम
 जिगमिषति तद्-अम्बा वनं रघु-पुङ्गवे ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तं - विबुधप्रिया
+</details>
+
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (५१)</summary>
+
+आपद्बन्धुत्वदीप्तं निरवधिकमहानन्ददं क्रान्तलोकं  
+दुर्दर्शं देवतानां पितरमनुपधिं सर्वभूतान्तरस्थम् ।  
+पूर्णज्ञानैकमूर्तिं धृतशुभतुलसिं चक्रनाथं श्रुतीनां  
+विश्रान्तिस्थानमीशं विशदबहुगुणं प्राह खिन्नः शठारिः ॥ (4-7) 51
 </details>
 
 <details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
@@ -49,7 +56,7 @@ title = "+०७ शीलमिल्लाच्चिऱियनेलुम
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 "वर्षेण बीजं प्रतिसंजहर्ष" (रा॰ सु॰ २९.६) इति वर्षे पतति न हि स्वस्थ-ज्ञानेन बीजं परिपक्वं भवति; तथैव श्री-नाम-प्रसङ्गे संज्ञां लेभे । "उदार-द्वारवती-नायकं [[स्तुवं|स्तुवन्]]" (स॰ ३.६.१०) त्व् इति मृत-संजीवनी-रूप-श्री-नाम-प्रसङ्गे शिशिरोपचारे सति प्रज्ञा संजाता, तयोत्पन्नं फलम् - प्राङ्मोहस्यापि विनाशप्रयोजकत्वम् एव । मोहदशायामननुसन्धानेन क्लेशो नास्ति । उत्पन्ने ज्ञाने लाभ-प्रयोजकत्वाभावात् क्लेशम् उत्पादयति, क्रोशति । निद्रायां सुसहा क्षुधा, प्रबोधे ऽभुक्त्वा स्थातुं न शक्यते किल । प्रबोधानन्तरं स्वस्योत्पन्नं दुःसहालाभ-क्लेशम् अनुसन्धाय; तस्यापद्-रक्षकत्व-स्वभावतया स्थितिः; आपदां निदानं ज्ञात्वा परिहारं कर्तुं सामर्थ्यम्; आपद्-रक्षकत्वानुरूपा प्राप्तिः, विश्लेषासहत्वापादक-सौन्दर्यवत्ता, आपत्सु विरोधि-निवृत्ति-पूर्वक-रक्षणस्य अनुगुणा शक्तिः; तद्-अनुगुण-परिकर-वत्ता, [[ताररतम्यमकृत्वा|तारतम्यम् अकृत्वा]] सर्वान् अविशेषेण रक्षितुं सामर्थ्यम्, एतेषां सर्वेषां सत्त्वे ऽपि स्वावसादस्य आगत्य रक्षणकरणादर्शनात्, परमपदे स्थितो ऽपि तत्-स्थितेश् च्युतो यथा ऽऽगत्य मुखं प्रदर्शयेत् तथा ऽऽर्त्या, परिपूर्ण एकः समुद्रो हस्तम् उद्धृत्य घुष्यमाण इव, शृण्वतां सर्वेषां द्रवीभावो यथा स्यात् तथा ऽऽक्रोशति, "हा राम! हा लक्ष्मण! [[P117]] हा सुमित्रे!" (रा॰ सं॰ २८८) इतिवत्; "तथापि सूतेन" इत्यादि ।
 
@@ -58,7 +65,7 @@ title = "+०७ शीलमिल्लाच्चिऱियनेलुम
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 पूर्वदशक में श्रोशठकोपसूरि, भगवान् के विश्लेषजन्य संताप से मूर्छित हो गये थे; फिर जिस प्रकार वर्षा से भूमिस्थ बीज अंकुरित हो जाता है, उसी प्रकार श्रीसूरि को भी, सखी के कथनानुसार बन्धुजनों के द्वारा भगवन्नाम संकीर्तन करने पर, चेतना आई, अर्थात् मूर्छा हटी। भगवान् के शुभ नामों ने मृत संजीवनी का कार्य किया, और वे जाग उठे । यद्यपि मूर्च्छित अवस्था में उन्हें, चैतन्य के अभाव में दुखानुभव भी नहीं हो रहा था, परन्तु होश में आने पर अपने मनोरथ की पूर्ति न होने से वे पुनः आक्रोश करने लगे। निद्रा में क्षुधा दबी रहती है, किन्तु जागने पर उसे आहार चाहिए ही; यही दशा आल्वार की भी हो रही है। होश में आने पर भगवद्विश्लेष से उत्पन्न असह्य क्लेश का अनुभव कर श्रीसूरि विचार करने लगे कि - भगवान् अपने भक्तों का सहयोग करने वाले आपत्सखा हैं; सर्वेश्वर होने से आपत्ति के मूल कारण को जानकर उसका निवारण करने में समर्थ हैं; आश्रितों के लिये विश्लेष को असह्य बनाने वाले सौन्दर्य के वे प्रतिमूर्ति हैं, भक्तों के विरोधिनिरसन के लिए अपेक्षित शंख चक्रादि आयुधों से युक्त हैं तथा पक्षपात के विना सर्वरक्षक हैं । इन सबके रहते हुए भी अपनी रक्षा करते न देखकर, वे करुण क्रन्दन करने लगते हैं । जिस प्रकार पुत्रवियोग में श्री कौशल्याजी और प्रियतम के वियोग में श्रीसीताजी ने विलाप किया, उसी प्रकार श्रीसूरि भी, श्रीप्रभु के वियोग में विलाप करने लगे । यही इस दशक का मुख्य विषय है ।
 
@@ -70,5 +77,67 @@ title = "+०७ शीलमिल्लाच्चिऱियनेलुम
 The Āḻvār, who was insensate in the last decad, due to the poignancy of his separation from the Lord, just regained consciousness, when the holy names of the Lord, chanted by the women around, trickled down his ears. This is like a creeper, dried up and lying low, becoming green again, when rain-drops fall on it. But then, it has only made matters worse for the Āḻvār. While in a state of coma, the patient feels no pain but when he regains consciousness, the pain becomes all the more acute. Hunger pinches a person to the marrow of his bone but luckily, sleep overtakes him. Hunger does not press its claim for the duration of his sleep but when he wakes up, the pangs of hunger are even more pronounced than before.
 
 The Āḻvār keeps mulling how the Lord, who is a friend-in-need, capable of dispensing the appropriate remedies, could keep away from him. Unable to stand the separation, he cries out his heart so lustily that it melts down the hearts of his listeners too, as Sita did, during her captivity in Laṅkā.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+(seelamillA) AzhwAr who became bewildered out of infinite grief born out of separation from paramapurusha (supreme lord), awakening slightly after hearing bhagavAn’s divine names, unable to tolerate the grief of such separation, calls out for emperumAn saying “*kANa vArAy*” (come and see me, come to be seen by me).
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the seventh decad –  For AzhwAr, the awakening acquired by hearing the divine names of bhagavAn as said previously in “*Eththudhalum thozhudhAdum*” (praise, pray and dance), instead of helping him reach emperumAn and enjoy him, led to worsen his grief due to not reaching him; as a result, this AzhwAr who has great desire to attain him starts highlighting the following aspects of sarvESvaran who is most enjoyable:
+
+1.  his unique relationship with everyone which makes him protect all entities from losing their existence 2.  his audhAryam (magnanimity) which makes others to fully exist for him and to let them enjoy him 3.  his ultimate humility towards those exclusive devotees 4.  his ultimate beauty which triggers their desire towards him 5.  his acts of fulfilling the desires of his devotees even by engaging in difficult tasks 6.  his internal presence in everyone which kindles their desires towards him 7.  the enjoyable nature of such blissful presence in the hearts of everyone 8.  His being the origin of such great desire caused by his enjoyable nature 9.  His having enjoyable symbols in him to be enjoyed by those who desire to enjoy him 10. His being revealed by all of vEdham
+
+Meditating upon these aspects, AzhwAr mercifully explains the great longing which was born out his desire to enjoy such enjoyable emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+As said in SrI rAmAyaNam sundhara kANdam 29.6 “*varshENa bhIjam prathisanja harsha*” (The crop which dried out due to wind and hot weather, became green on seeing the rains, similarly she \[sIthA\] became happy), the crop will naturally regain its freshness, AzhwAr awakened by the discussion on divine names. The instruction \[by parAnkuSa nAyaki’s friend\] about divine names of “*vaNthuvarApathi mannai Eththumin*” which is amrutha sanjIvani (medicine which gives immortality) as the pampering  awakened her; the result of that – the bewilderment was eliminated. Since in unconscious/bewildered state there is no contemplation \[about emperumAn\], there is no grief; but as the awakening did not lead to attainment of the goal, it caused grief and out of that grief, AzhwAr is calling out \[for emperumAn\]. One can tolerate hunger while asleep, but when awakened, one cannot be satisfied unless he is fed to his satisfaction. Once awakened, he contemplated upon the grief of not attaining emperumAn which could not be tolerated by him; he started thinking about
+
+- emperumAn‘s nature of helping when in danger
+- his ability to know the cause and bestow the remedy
+- his having the aptness \[natural relationship\] to help during danger
+- his having divine bodily beauty which cannot be borne when in separation
+- his having the ability to eliminate the obstacles and help during danger
+- his having the tools to help in such situations
+- his willing to protect everyone without holding back
+
+This being the case, as he did not help seeing his sorrowful situation, AzhwAr cries out with great sorrow like an overflowing ocean rising and calling out, to be heard by him even if he is in paramapadham and to make him appear in front of him at once; as occurred in SrI rAmAyaNam sundhara kANdam 28.8 “*hArAma hAlakshmaNa hAsumithrE*” (sIthA calls out – Oh rAma! Oh lakshmaNa! Oh sumithrA!);
+
+SrI rAmAyaNam ayOdhyA kANdam “*thadhApi sUthEna …*” SlOkam is explained here:
+
+- *thadhApi sUthEna …* – SrI kausalyA cries out due to grief in separation of perumAL (SrI rAma), SrI sumanthra (minister/charioteer) consoled her saying “Don’t try to call him out in separation; he will himself be back”.
+- *sUthEna* – When the charioteer \[like krishNa who was the charioteer for arjuna and who assumed the role of gIthAchArya\] says something, it must be considered trustworthy.
+- *suyukthavAdhinA* – Even if one does not have full faith on the words of charioteer, he spoke very convincingly to eliminate the grief.
+- *nivAryamANA* – Though he stops them from grieving.
+- *suthaSOkakarSithA* – Her grief is so great that even his words did not convince her. When a child was born after long time, and that child got separated from the mother, how can the mother bear that? “
+- *nachaivadhEvIvirarAmakUjithAth* – Previously she eliminated others’ sufferings, and never having experienced sorrow, now she is crying out without break; she is crying out like a cuckoo, so that anyone hears that will feel pity for her. She called out saying “*priyEthi puthrEthi cha rAgavEdhi cha*” – Oh one who is so dear to me that I cannot bear your separation; Oh one who is the reliever of the suffering of those who are in separation from you; you being born in the clan of sarvarakshaka (protector of all), can you torture your own mother?. AzhwAr is now calling out for emperumAn like SrI kausalyA called out for SrI rAma.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ तॆरुळुम् मरुळुम्माय्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५० - ११</summary>
 
 तॆरुळुम् मरुळुम्माय्तु त्तन् तिरुन्दुशॆम्पॊर्कळलडिक्कीळ्  
@@ -14,7 +13,7 @@ title = "११ तॆरुळुम् मरुळुम्माय्तु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "मोहाज्ञाने निवर्त्य स्व-शिक्षक-रक्त-स्वर्ण-कटक-वच्-[[चरणयोरणधः|चरणयोर् अधः]], कृपां कृत्वा स्थापयता स्वामिना ऽजभूतेन शिव-भूतेन श्रियः पत्या । कृपा-विषयीकृतस्य शठकोपस्यैकस्मिन् सहस्र एतद्-दशकेन, कृपां कृत्वा चरणयोर् अधः स्थापयेन् मत्-स्वामी [[नोलमाणिक्यम्|नील-माणिक्यम्]]" ॥ ११ ॥
 </details>
@@ -36,7 +35,7 @@ of our dark diamond-colored lord and receive his grace.
 आऴ्वारराद शठकोपरन्नु ब्रह्मवागियू, शिवनागियू इरुव नन्नस्वामियु, लक्ष्मीपति यादवनु अनुग्रहिसिरुवनु. अज्ञानवन्नु तानु अन्दरॆ, जीवात्मनु भगवन्तनिगॆ शेषनॆन्दु तिळियद अज्ञानवन्नू, प्राकृत वस्तुगळल्लिरुव अरिवॆन्दु भाविसिरुव ज्ञानवन्नू नाशमाडि, आश्रित रन्नु तन्न विलक्षणवाद कॆम्पु हॊन्निनिन्द माडल्पट्टन्तिरुव दिव्यपादगळडियल्लि शठकोपरन्नु इरि सिकॊण्डनु. इन्थ भागवतोत्तमराद शठकोपरु रचिसिद्दु साविर पद्यगळन्नु. अमगळल्लि ई हत्तु पद्यगळन्नु भक्तियिन्द हाडुववरु इन्द्रनीलमणियन्तिरुव स्वामिय कृपॆगॆ ऒळगागुवरु. स्वामि यु अवरन्नु तन्न दिव्यपादगळ कॆळगॆ सेरिसिकॊण्डु अनुग्रहिसुवनु. इदे ई हत्तु पाशुरगळ फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* ज्ञानाज्ञाने विनाश्य स्व-विनयन-शुभ-स्वर्ण-भूषाङ्घ्रि-मूले
 कारुण्यात् स्थापयन् मत्-प्रभु-विधि-शिव-रूप्य्-अब्जजा-नायकेन ।
@@ -93,19 +92,19 @@ His devotees unto His victorious feet, with lovely anklets of gold bedecked.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः, स्वम् इव विषयीकृत्य स्व-चरणयोः स्थापयेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 "मोहाज्ञाने निवर्त्य" - ब्रह्मणो राजस-ज्ञानेन हेतुना ऽऽगतं कुदृष्टि-ज्ञानं, रुद्रस्य तामस-ज्ञानेन हेतुना ऽऽगतम् आगमादि-बाह्य-ज्ञानं चाज्ञानं निवर्त्य । स्वानुभव-विरोधि-प्राकृत-विषय-ज्ञानाज्ञाने वासनया सह निवर्त्य । "स्व-शिक्षक-रक्त-स्वर्ण-कटक-वच्-चरणयोर् अधः" - आश्रितानन्यस्य [[P327]] कस्यचित्-पादौ नन्तुम् अत्यजतोः, स्पृहणीययोः, वीर-कटक-वतोः श्री-चरणयोर् अधः । इदानीं वीर-कटकः, श्री-पुरुषकार-पुरस्कारेणाश्रितान् स्वस्य हस्ते ऽन्येषां हस्ते चानर्पण-सूचको वीर-कटकः । "कृपां कृत्वा स्थापयता" — केवल-कृपया स्थापयता । "स्वामिना ऽजभूतेन शिव-भूतेन श्रियः पत्या" — ब्रह्म-रुद्र-प्रमुखानां सर्वात्मनां निर्वाहत्रेण, सर्वेश्वरेण श्रियः पत्या । "अज्ञान-निवृत्ति-मत्य् आनन्दं दत्तवान्" इत्य् उक्त-प्रकारेण । "कृपा-विषयीकृतस्य शठकोपस्य" - अस्याः कृपायाः प्रवाह-द्वारं श्रीलक्ष्मीर् इति भावः । "एकस्मिन् सहस्रे एतद्-दशकेन" - अस्मत्-स्वामी नील-माणिक्यम् एव - कृपां कृत्वा चरणयोर् अधः स्थापयेत् - सर्व-निर्वाहकः, स्पृहणीय-विग्रह-सौन्दर्येण गुणैश् च युक्तः सर्वेश्वरः स्वयम् एव कृपां कृत्वा श्री-चरणयोर् अधः सम्मेलयेत् । एतद्-दशकम् [[अभ्यस्थतां|अभ्यस्यताम्]] स्वेन प्राप्तं फलं फलम् इत्य् आह ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 स्वायोग्यतामतिनिवर्तकलोलुपेन श्रीकौस्तुभेन कमलास्तनतोऽपि तुल्यम् । आत्मैकशेषमवबोधितमीश्वरेण स्वस्य स्वरूपमवदन्मुनिरष्टमे सः ॥ ७८ ॥
@@ -119,7 +118,7 @@ His devotees unto His victorious feet, with lovely anklets of gold bedecked.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जनों को, भगवान् मेरे समान कृपा का विषय बनाकर अपने चरणारविन्द में आश्रय प्रदान करेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -196,5 +195,85 @@ His devotees unto His victorious feet, with lovely anklets of gold bedecked.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 All knowledge that militates against God-love and God-enjoyment will be rooted out and unalloyed knowledge of the Divine infused in the chanters of this decad by the Supreme Lord who discharges the triple functions of creation, sustentation and dissolution, the first and last being got done by Brahmā and Rudra, Himself standing within them as their Internal Controller. What more? They shall be lifted by Him unto His lovely feet, without being allowed to bow unto others and fall at their feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will be pursued by emperumAn himself and be placed at his divine feet, just as he pursued me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theruLum maruLum – worldly knowledge and ignorance  
+mAyththu – eliminating  
+than – themselves accepting the devotees  
+thirundhu – having correctness  
+sem – reddish  
+pon – golden  
+kazhal – wearing anklet of bravery  
+adik kIzh – under the divine feet  
+aruLi – showering his mercy (as said in thiruvAimozhi 6.10.11 “*adik kIzh amarndhu pugundhu adiyIr vAzhmin*“)  
+iruththum – placing (me, not to move away)  
+ammAnAm – being the lord  
+ayanAm sivanAm – being the antharyAmi of brahma, rudhra et al (who are in charge of creation, annihilation etc of the universe)  
+thirumAlAl – by Sriya:pathi (SrIman nArAyaNa, divine consort of SrI mahAlakshmi)  
+aruLap patta – blessed divinely (with faultless knowledge and devotion)  
+satakOpan – AzhwAr‘s  
+Or – distinguished  
+AyiraththuL – among the thousand pAsurams  
+ippaththAl – in the context of this decad  
+nam – our  
+aNNal – being lord  
+karu mANikkam – having complexion of blue carbuncle  
+aruLi – showing his unlimited mercy  
+adik kIzh – under his divine feet  
+iruththum – will place.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is wearing reddish golden anklet of bravery on his divine feet which will eliminate the worldly knowledge and ignorance and have the greatness of themselves accepting the devotees; he is my lord who is showering his mercy to place me at his divine feet; he is Sriya:pathi, who is the antharyAmi of brahma, rudhra et al; AzhwAr who is blessed by such emperumAn, composed this decad among the distinguished thousand pAsurams; such emperumAn, our lord, who is having the complexion of blue carbuncle, showing his unlimited mercy, will place those who are connected with this decad, under his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *theruLum maruLum mAyththu* – Eliminating kudhrushti gyAnam (inapt knowledge) \[different philosophies which misinterpret vEdham\] which arose due to brahmA’s rajas (passion) and bAhya gyAnam such as Agama etc \[different philosophies which reject vEdham\] which arose due to rudhra’s thamas (ignorance); eliminating the knowledge about worldly matters which hinder self enjoyment, along with their trace.
+- *than thirundhu sem pon kazhal adik kIzh* – Under the divine feet which are attractive and which have anklets of bravery, and which don’t let his devotees bow at the feet of anyone else. The context of the bravery here is – not leading those who surrendered through pirAtti, to themselves or others.
+- *aruLi iruththum* – Will place due to his exclusive mercy.
+- *ammAnAm ayanAm sivanAm thirumAlAl* – by Sriya:pathi, sarvESvara who is the controller of all AthmAs starting with brahma, rudhra et al.
+- *aruLap patta satakOpan* – AzhwAr who became an object of emperumAn‘s mercy as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (blessed faultless knowledge and devotion). It is being said that the entry point for such mercy is pirAtti, SrI mahAlakshmi.
+- *Or AyiraththuL ippaththAl – nam aNNal karu mANikkamE – aruLi adik kIzh iruththum* – sarvESvara who is controller of all, who is having attractive physical beauty and qualities, will himself bless and accept at his divine feet. AzhwAr is saying that those who practice this decad, will get the same beneft as he got.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ एळैयरावियुण्णुम् इणैक्कूऱ्ऱङ्गॊलो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१९ - ०१</summary>
 
 एळैयरावियुण्णुम् इणैक्कूऱ्ऱङ्गॊलो? अरियेन्  
@@ -14,7 +13,7 @@ title = "०१ एळैयरावियुण्णुम् इणैक्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > अबलानां प्राणादिनाव् उभौ मृत्यू किं न जानामि,  
 > नेमिवत्-[[सु- नदरस्य|सुन्दरस्य]] कृष्णस्योपकारकस्य श्री-नयने किं न जानामि।  
@@ -41,7 +40,7 @@ what will I do? I suffer.”
 ई हिन्दिन पद्यदल्लि भगवन्तन रूपवन्ने अडियिन्द मुडियवरॆगू आऴ्वाररु मनदल्ले कण्डु अनुभविसिदरु. ईग मत्तॆमत्तॆ अदन्ने नॆनॆसुत्ता नायिकाभावदल्लि मुन्दिन पद्यगळन्नु हाडुत्तारॆ. पराङ्कुश नायकियागि माताडुत्तारॆ. “स्नेहितॆयरे\! तायन्दिरे\! नन्न स्वामिय कङ्गळु हेगिवॆ ऎन्दु निमगॆ गॊत्ते? नानु हेळुवॆकेळि. स्त्रीयरु ऎष्टादरू अबलॆयरल्लवे? अवरप्राणवन्नु हीरलु यमनुऎरडु रूपग ळन्नु तळॆदु जोडियागि बरुत्तिरुवनो ऎम्बन्तॆ आ कण्गळु नन्नन्नु हिम्बालिसुत्तले इवॆयेनो\! नानरियॆ, हिन्दॆनन्नॊडनॆ स्वामियु सन्तोषवागि इरुवाग, नन्नन्ने नोडुत्तिद्द समुद्रदन्तॆ सुन्दरवाद अवन कण्गळु अवेयो\! नानरियॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[Complwri नां! 60601 bii! 670 Gain ? jurmi woor.|??]]
 
@@ -101,13 +100,13 @@ And women-folks; how can I get over my distress indeed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 - अस्य मुखस्य नेत्र-भूता वयं किल इति प्रथमं, श्री-नयनयोः सौन्दर्यम् आगत्य स्वं बाधते इति तत्-प्रकारम् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[P132]]
 अबलानामित्यादि — एकैकस्मिन् विषये चापल्यं कृत्वा, तस्यालाभे धारणा-शक्तानाम् अबलानां प्राणान् नाशयन्ताव् उभौ मृत्यू किम्? विश्लेषं कृत्वा ऽवसादं [[वद्धितवतस्तस्य|वर्धितवतस् तस्य]] यथा न स्याताम्, "इदम् अयुक्तम्" इति हितम् उक्त्वा निवर्तयितुं विचारयन्तीनां व्यतीत-परिपाकानां मातृणां च यथा न स्यातां तथा ऽबला एवं नाशयन्ताव् उभौ मृत्यू किम्? स्व-नयन-सौन्दर्य स्वयं न जानाति हि। स्वम् अपि बाधेते चेन् नागच्छेत् किम्? आदर्शे ऽपि दृष्ट्वा न जानाति किम्?। प्राणादिनौ — राम-शर-वत्, [[अलंकारचिह्नष्वनन्यथाभूतेषु|अलङ्कार-चिह्नेष्व् अनन्यथा-भूतेषु]] तिष्ठत्सु प्राणान् नाशयतः। उभौ मृत्यू किम् — मृत्यू उभौ मिथः कृत-सङ्केताव् अवगताव् इव भोः! श्री-नेत्रयोः सौन्दर्यं बाधकं भवति। न जानामि न जानामीति किमर्थं मुच्यते? इति चेत्, मृत्यू उभौ कृत-सङ्केताव् आगताव् अपि अबलानाम् एव बाधने निर्बन्धो नास्ति हि; तत एवम् उच्यते। नेमिवत्-सुन्दरस्य कृष्णस्योपकारकस्य श्री-नयने किं न जानामि — आहोस्वित्, स्त्री-जन्मन एव बाधमाने ते एव किम्? अल्पं सन्निहिताव्[^133_1] एव बाधका भवेयुश् चेज् जीवनोपायो नास्ति किल। एवं प्रथम-सम्बन्धं कृत्वा मेलयितृणी श्री-नयने एव किम्? नेमिवद् इत्यस्य — नयन-विशेषणत्वे, समुद्र-तुल्ये नयने इत्य् अर्थः; समुद्रवच् छ्रम-हर-विग्रहवत उपकार-शीलस्य कृष्णस्य श्री-नयने इत्य् अर्थः। न जानामि — एतत्-पूर्व-विश्लेषस्य ज्ञानाभावाच् छ्री-नयने बाधके इति व्युत्पत्तिर् नास्ति। "प्राणिनः सर्वान् माता भूत्वा रक्षति शीतलतामरस-नयने" (स॰ ५.५ इति दशके) इति हि श्रुतम् — एतत्-कटाक्षेण धारकेण किल लोकः सर्वो ऽप्य् उज्जीवति। मया श्रुतं स्वभावं विना तिष्ठतीदानीं दृश्यमानः स्वभावः। तर्हि परिहियेताम् इत्य् अत्राह, परितस् इत्यादि — मूल-बल-दिने दृष्ट-स्थलेषु सर्वत्र यथा स्वाम्य् एवाभवत् तथा। राम-शरा राक्षसैः परिहर्तुं शक्यन्ते चेद् एतन्-नेत्र-सौन्दर्यस्याधः स्थिताभिर अबलाभिः परिहारः कर्तुं शक्येत। "पुण्डरीक-दीर्घ-तटाकाव् इवाधिक-सुन्दरे ऽस्माकं सर्वत्र स्थलेषु" (तिरुविरुत्तम् ३६) इत्य् उक्तं किल। सर्प-भय-वद् भवति।
@@ -121,7 +120,7 @@ And women-folks; how can I get over my distress indeed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मैं इस शिरोभाग का नेत्र स्थानीय (प्रधान) हूँ -- यह विचार कर भगवान् के नेत्र- युगल का सौन्दर्य आगे जाकर पीड़ा पहुँचाने लगा; इसका वर्णन, प्रस्तुत गाथा से किया जा रहा है ।
 
@@ -181,5 +180,96 @@ And women-folks; how can I get over my distress indeed?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Of all the limbs of the Lord, His lotus eyes, which kept the Āḻvār dumbfounded, presented themselves before him first, because it was the Lord’s bewitching eyes that attracted the Āḻvār unto Him, as confessed by him in the first of his four hymnals (*Tiruviruttam*). But then, why should he feel tormented by the vision instead of being delighted? Had the Lord’s Form, as a whole, been perceived by him, surely, he would have revelled in that glorious vision. But now, the Lord would appear to indulge in some cruel fun at the expense of the Āḻvār, by showing him His limbs, one by one, and watching his reaction thereto. The Āḻvār exclaims that these very eyes that attract the women-folks, could also prove fatal if their ardent aspirations to enjoy Him, roused by these eyes, are not fulfilled betimes. And again, being seen all round like lotus in full bloom, they oppress him without leaving him any chance to miss it by turning his attention elsewhere. Indeed the Lord’s bewitching eyes would cast their spell on the Lord Himself if only He beheld them in a mirror.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki is speaking about how emperumAn‘s divine eyes oppress her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezhaiyar – girls’ (who are desirous)  
+Avi – life  
+uNNum – consuming  
+iNai – pair (matching each other)  
+kURRam kolO – death personified?  
+aRiyEn – I am unable to determine (them as eyes due to their causing harm);
+
+(unlike that)  
+Azhi – like ocean (which has hidden gems)  
+am – being distinguished (infinite)
+
+(in the beginning, with me)  
+kaNNan – being obedient  
+pirAn – krishNa (who favoured by uniting)  
+thiru – distinguished  
+kaNgaL kolO – are they divine eyes?  
+aRiyEn – I am unable to determine (them as \[agents of\] death due to their attractive nature);  
+sUzhavum – surrounding (not to move away)  
+thAmarai – lotus’  
+nAL malar pOl – like fresh flower  
+vandhu – come  
+thOnRum – appeared;  
+kaNdIr – see;  
+thOzhiyargAL annaimIr – oh friends (who are close, but cannot see the internal anguish) and mothers (who gave birth to me, and raised me knowing my nature well), who are controlling me!  
+thuyarAttiyEn – I who am with anguish (which is only known to me)  
+en seygEn – what remedy will do (to eliminate the anguish)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am unable to determine if these are “a pair of death personified which consume the life of girls? or “the distinguished, divine eyes of obedient krishNa who resembles a distinguished ocean”. They came and appeared like fresh lotus flower which is surrounding everywhere; see them; oh friends and mothers who are controlling me! What remedy will I who am anguished, do? Implies, I will neither hide the divine eyes which appear in front of me, nor will I enjoy them by getting close.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ezhaiyar Avi …* – Are these two death personified which will finish the lives of those helpless girls who develop desire towards certain matters and are unable to sustain themselves? Will these death personified finish the helpless girls so that they can remain neither for emperumAn who caused the anguish by separating nor for the elderly mothers who try to redeem the girls by advising “this is not proper”? He is not aware of the beauty of his eyes! Would he not come, if they harmed him as well? Has he not seen them in the mirror?
+- *Avi uNNum* – Like SrI rAma’s arrows, while the decorations remain intact, they would take away the life.
+- *iNaik kURRam kolO* – The harm caused by the divine eyes is like two death personified which discussed between each other and arrived.
+- *aRiyEn* – Why is she saying arIyEn (I don’t know)? Even if two persons discuss between themselves and arrive, they need not kill helpless girls; she is doubting due to this reason.
+- *Azhi am kaNNa pirAn thirukkaNgaL kolO aRiyEn* – Alternatively – would they only torment the girls? One cannot escape thinking “only others (unfavourable ones) will torment”, were these divine eyes not the ones which established the initial relationship? This means – the ocean like eyes of krishNa, the benefactor; and also means – the divine eyes of krishNa, the benefactor who has ocean like invigorating form.
+- *aRiyEn* – Since she has not experienced separation previously, she does not realise that the eyes could torment. Have we not heard previously in periya thirumozhi 7.1.9 “*uyirkkellAm thAyAy aLikkinRa thaN thAmaraik kaN*” (the cool lotus eye which protects everyone like a mother)? The whole universe sustains by this merciful glance. Now, it is contrary to what we have heard.
+
+When asked “but, is it possible to escape?”, parAnguSa nAyaki replies
+
+- *sUzhavum …* – On the final day when SrI rAma was fighting rAvaNa, just as wherever one saw, only SrI rAma was visible, it has become similar here; is it that only when rAkshasas could escape from SrI rAma’s arrow, could the helpless girls escape from the beauty of his eyes? It is said in thiruviruththam 39 “*puNdarIka nedundhadangaLpOlap polindhemakkellA idaththavum*” (for us, everywhere it appears that his expansive lotus ponds like eyes are shining). It is similar to one’s fear for snake. Wherever she tried to move away, there too she only saw his eyes. Why is she saying “*thAmarai nAL malarpOl*” (like fresh lotus flower)? She is talking about the freshness during the union. \[Explains why they cannot be fresh, in separation\] SrI rAmAyaNam sundhara kANdam 35.44 “*mahathAjvalathA nithyamagni nEvAgni parvatha:*” (Oh sIthAp pirAtti! As SrI rAma has not seen you, he is burning like fire garland which is surrounded by great fire), SrI rAmAyaNam sundhara kANdam 36.42 “*naivathamSAn namaSakAn*” – perumAL (SrI rAma) is not aware of what crawls over him and what bites him; when asked for the reason for that, it is said in same SlOkam “*thvath gathEnAntharAthmanA*” – as perumAL \[his soul\] has moved here \[to lankA, near pirAtti\], who will realise these there?  said hanumAn. His \[emperumAn‘s\] anguish in separation is not the same as her \[AzhwAr as parAnguSa nAyaki\] anguish. She is not realising that. She only knows how he fresh he was after having fully united with her and then separated; that is what is deep-rooted in her heart; she does not know how he felt afterwards; that is why she is saying “fresh flower like eyes”.
+- *vandhu thOnRum* – Just as in real, emperumAn will arrive on his own will, even in uruvu veLippAdu (visualisation), he appears on his own will.
+- *kaNdIr* – Are you not seeing this?
+- *thOzhiyargAL annaimIr* – Her state is not such that she can reveal this to some and hide it from others. She is not at the state where she can reveal it to her friends but cannot reveal it to mothers. That is the special state she was in.
+- *en seygEn* – Should I try to escape it or try to experience it – what shall I do?
+- *thuyarAttiyEnE* – While I should remain as said in thaiththirIya upanishath “*Anandham brahmaNO vidhvAn nabhibhEthi kuthaSchana*” (One who realised bhagavAn’s bliss, will not fear anything), I started going through previous state of sorrow as said in “*avaSyam anubhOkthavyam*” (must be experienced).
+</details>
 </details>
 </details>

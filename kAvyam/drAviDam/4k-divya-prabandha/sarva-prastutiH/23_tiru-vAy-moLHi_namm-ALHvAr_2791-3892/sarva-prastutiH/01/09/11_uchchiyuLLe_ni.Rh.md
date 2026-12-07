@@ -1,7 +1,6 @@
 +++
 title = "११ उच्चियुळ्ळे निऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८९ - ११</summary>
 
 उच्चियुळ्ळेनिऱ्कुम्देव तेवऱ्कुक्कण्णबिराऱ्कु,  
@@ -34,7 +33,7 @@ he will keep them beneath his divine ankleted feet:
 उच्चियल्लि निन्तिरुववनिगू, देवदेवनिगू, श्रीकृष्णनागि अवतरिसिद भगवन्तनिगू आशॆय सेवाभावनॆयन्नु नडॆसबेकॆन्दु अरितुकॊण्डु सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु हेळिद ई ऒन्दु स्वामिगागि ऎडॆबिडदॆ \(यावागलू\) बिन्नह माडिकॊळ्ळुवाग, स्वामिय विस्तारवाद तिरुवडिगळु उच्चियन्नु बन्दु सेरुत्तवॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मूर्धन्य् एवास्मदीये स्थिति-सुखमयतो+++(=??)+++ देव-देवस्य कृष्ण-  
 स्याप्त-प्राप्तोपकर्तुर् हृदय-परिसरत्-प्रीति-**विज्ञापयित्रा** ।  
@@ -44,10 +43,10 @@ he will keep them beneath his divine ankleted feet:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-एवं मस्तकसुप्रतिष्ठितमिमं देवाधिदेवं हरि कृष्णं प्रेमभरेण शंसितुमयं भक्तश्शठारिर्मुनिः । साहस्रं कुरुकेश्वरस्समतनोद्भक्ता निवेद्य स्वयं तत्रेदं दशकं वहन्ति शिरसा तत्पादयुग्मं सदा ||  
--O'  
-૨૫  
-अथ प्रथमशतके
+एवं मस्तक-सु-प्रतिष्ठितम् इमं देवाधिदेवं हरिं  
+कृष्णं प्रेम-भरेण [[शन्तुमयं भक्तश्यतारिर्मुनिः|शंसितुम् अयं भक्तश् शठारिर् मुनिः]] ।  
+साहस्रं [[कुरुकेश्वर मतनोद्यका|कुरुकेश्वरस् समतनोद् भक्त्या]] निवेद्य स्वयं  
+[[तदं|तत्रेदं]] दशकं वहन्ति शिरसा [[तत्वादयुगं|तत्-पाद-युग्मं]] सदा ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -212,7 +211,7 @@ migrated from one limb of his to another and alighted on his crown.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:11. The Lord’s holy feet will be upon the head of the reciter of this decade**
 
@@ -329,19 +328,118 @@ The Saint Maṇavāḷamāmuni, by spiritually enjoying the inner meaning of the
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ (ई दशकवन्नु श्री भगवन्नन सन्निधियल्लि विज्ञापिसिदरॆ अन्नह भक्तर तलॆयल्लि अवन पादारविन्नद्वयवु यावागलू इरुवुदॆन्दु श्री शठारिमुनिवररु फलश्रुतियन्नु हेळुत्तारॆ), सर्वदेवाधिदेव नाद श्री कृष्णनिगॆ (तम्मल्लि अवनु माडिद प्रीतिगागि) तम्म मनो भावदल्लिरुव कृतज्ञतॆयन्नु तिळिसुवुदक्कागि नन्नारिन्द रचिसल्पट्ट सहस्रपद्यगळॊळु ई दशकनन्नु यारु अनुसस्थानमाडि श्री भगवन्न निगॆ विज्ञापिसुवरो अवर शिरस्सिनल्लि अवन पादारविनयुगळवु नित्य वागियू इरुवुदु ऎन्दु तात्पर, 
-(3 ev-do.)- 
-आत्मार्जवानुभवकौतुकिनो७स्यकौरि- रात्रोपभोगरुचिभ्यधिकं ददानः । देवादिवद्र सयिता क्रमतो७खिलाप्पा- न्याशिश्रयदवदन्नवने शठारिः ॥ 
-104 
-प्रथम शतक, 
-( द्र- उ-ता-र, 
-पठ्यने७८क्के च दृष्टं स्वविर कविमुखं डिम्मवत्पार्श्वलीनं चित्र क्रश्नॆ प्रवेशं भुजशिखरगतं तालुसिंहासनम् । शिक्षम्मध्यॆ निविष्यं स्मितमळि कतपी मस्तके तस्थिवांसं प्रत्याहारोक्त रीत्या विभुमनुबुभुज् सात्म भोगप्रदा 
-(ई नवमदशकद सारांश) 
-श्रीयःपतियाद भगवनु तन्न भोगरसवन्नु ई कारिगॆ उण्टुमाडुवुदक्कागि क्रमेण इवर परक्कू, समासक्कू बन्दु निन्तु, इवरन्नु बिट्टु होगलु इष्टविल्लदवनागि, इवर पार्श्वदल्लियू, चित्रदल्लियू, भुजगळल्लियू, नालिगॆयल्लियू कण्णुगळल्लियू, ललाट दल्लियू, शिरस्सिनल्लियू प्रवेशिसि नायिकानुभववम्माडुव नायक नन्तॆ इद्दानॆन्दु अवन अनुभव प्रकारगळन्नु वर्णिसि ई दशकवन्नु अनुसान माडुववर शिरस्सिनल्लि अवन पादारविगळु नित्यवागियू इरुवुदॆन्दु इल्लि निरूपिसिरुत्तारॆ.
+[[प्रश्नॆ|प्र॥]] उच्चियुळ्ळ निम्-शिरस्सिनल्लिरुव, तेवतेवु-देवदेवनादवनिगॆ, कण्ण पिराल्कु- (परत्व सौलभ्यगळुळ्ळ कृष्णस्वामिगॆ, इच्चॆ- [[P103]] तम्मल्लि अवनिगॆ उण्टाद प्रीतियु, उळि शॆल्ल-तम्म हृदयदॊळु प्रवेशिसलु, उणरि-अवनिगॆ अदन्नु तिळिसि, वण्-उदारवाद, कुरुकूर शडकोर्प-कुरुकापुरिय श्री शठारि मुनिवररु, तॊन्न-हेळिद (रचिसिद), इन्वायिरु. ई सहस्रपद्यगळु, इवैयुम् ओ‌ पत्तु- ई अन्यादृशवाद दतकवु, ऎम् पिराक्कु-नम्म स्वामिगॆ, विण्णप्पम् शॆय्य-विज्ञापिसि [[अनुसानमाडिदरॆ|अनुसन्धानमाडिदरॆ]], नील्(आश्रितरिरुव स्थानदवरॆगॆ बरुव) अवन दीर्घवाद पादगळु, निच्चलुव-प्रतिदिनवू (नित्यवू), कॆन्नि [[फोरुमॆ|पॊरुमॆ]]-(इवर शिरस्सिनल्ले सक्तवागिरुवुवष्टॆ).
+
+ता॥ (ई दशकवन्नु श्री [[भगवन्नन|भगवन्तन]] सन्निधियल्लि विज्ञापिसिदरॆ अन्तह भक्तर तलॆयल्लि अवन [[पादारविन्नद्वयवु|पादारविन्दद्वयवु]] यावागलू इरुवुदॆन्दु श्री शठारिमुनिवररु फलश्रुतियन्नु हेळुत्तारॆ). सर्वदेवाधिदेवनाद श्री कृष्णनिगॆ (तम्मल्लि अवनु माडिद प्रीतिगागि) तम्म मनोभावदल्लिरुव कृतज्ञतॆयन्नु तिळिसुवुदक्कागि [[नन्नारिन्द|नम्माळ्वारिन्द]] रचिसल्पट्ट सहस्रपद्यगळॊळु ई [[दशकनन्नु|दशकवन्नु]] यारु [[अनुसस्थानमाडि|अनुसन्धानमाडि]] श्री [[भगवन्न निगॆ|भगवन्तनिगॆ]] विज्ञापिसुवरो अवर शिरस्सिनल्लि अवन [[पादारविनयुगळवु|पादारविन्दयुगळवु]] नित्यवागियू इरुवुदु ऎन्दु [[तात्पर,|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Supreme Lord, adorning the heads of the exalted Devas, coveted the Āḻvār’s head so much that He got into it by stages, and there being no higher place to step into, the Lord stays on there. In other words, the Āḻvār’s head is the new abode of the Lord. This is indeed the limit for the Lord’s loving condescension (Sauśīlya)! Here then is the mystic realisation that God loves His Subjects in the same way they pine for union with Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “when one recites this decad to emperumAn, emperumAn’s lotus feet will eternally be placed on his head”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains eternal experience with bhagavAn as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uchchi uLLE niRkum – (thus) staying on my head  
+dhEva dhEvaRku – for the god of gods  
+kaNNa pirARku – maganimous krishNa who has both supremacy (pirAn) and simplicity (krishNa)  
+ichchai – (his) affection (towards AzhwAr)  
+uL – inside (AzhwAr)  
+sella – occur, having realised  
+uNarththi – informing that (to him)  
+vaN kurukUrch chatakOpan – nammAzhwAr (who is the most liberal leader of the place named AzhwArthirunagari)  
+ichchonna AyiraththuL – In the thousand pAsurams mercifully given by him  
+ivai – these (which talk about emperumAn‘s union with AzhwAr)  
+Or – distinct, incomparable  
+paththu – ten pAsurams  
+em pirARku – to emperumAn  
+viNNappam seyya – recite to him  
+nIL – those which are so long that they reach up to his devotees  
+kazhal – his divine, lotus feet  
+senni – in the heads of those (who recite)  
+nichchalum – every day, always  
+porum – will be fixed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who recite to emperumAn these ten pAsurams which are in the mood of enjoying emperumAn’s union among the thousand pAsurams, the divine, lotus feet (which reach up to his devotees) of kaNNan emperumAn who has both supremacy and simplicity, will be on their head forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+Where was bhagavAn planning to go next?
+
+- *uchchi uLLE niRkum* – He,  who is the flower that decorates the head of nithyasUris (eternally free souls), realising that there is nothing more fragrant than my head, stayed right there. It is also explained as “since he is staying in my head, he becomes dhEva dhEva (god of gods).
+- *uLLE niRkum* – there is nowhere else better than my head.
+- *dhEva dhEvaRku* – Being the lord of nithyasUris is considered insignificant by him (in comparison to staying on AzhwAr‘s head).
+- *kaNNa pirARku* – krishNa who is most helpful.
+- *ichchai uL sella uNarththi* – Informing to emperumAn that he realised how affectionate emperumAn is towards him.
+- *vaN kurukUrch chatakOpan* – the magnanimous AzhwAr, who did not stop with just informing to sarvESvaran, but also made this available even for samsAris/materialists  (by being born in AzhwArthirunagari and giving thiruvAimozhi to every one).
+- *ichchonna …* – the ten pAsurams among the thousand which were recited with this mood (of union)
+- *em pirARku …* – On reciting this to emperumAn, his divine feet will stay connected with the head forever. “*em pirAn*” indicates, emperumAn’s magnanimous act of approaching AzhwAr step-by-step and making AzhwAr forget about the lost time (until he was blessed). Unlike AzhwAr who received this mercy step-by-step, those who recite this decad, will receive the mercy immediately. There is no separate fruit for this decad as “*uchchiyuLLE niRkum*“, bhagavAn staying on the head itself is the result.
+
+Final summary from nampiLLai:
+
+- In the first pAsuram, AzhwAr said that bhagavAn arrived in his vicinity.
+- In the second pAsuram, AzhwAr said that bhagavAn approached his close proximity, after AzhwAr was able to understood the first stage.
+- In the third pAsuram, AzhwAr said that bhagavAn stayed right next to him.
+- In the fourth pAsuram, AzhwAr said that bhagavAn climbed his hip and stayed there.
+- In the fifth pAsuram, AzhwAr said that bhagavAn entered his heart.
+- In the sixth pAsuram, AzhwAr said that bhagavAn climbed his shoulders and stayed there.
+- In the seventh pAsuram, AzhwAr said that bhagavAn entered his tongue.
+- In the eighth pAsuram, AzhwAr said that bhagavAn entered his eyes and stayed there.
+- In the ninth pAsuram, AzhwAr said that bhagavAn stayed in his forehead.
+- In the tenth pAsuram, AzhwAr said that bhagavAn climbed his head.
+- Finally, he said that since emperumAn bonded with him step-by-step, he placed emperumAn on his head. He completes the decad with (that) result.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 9th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

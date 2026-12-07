@@ -1,7 +1,6 @@
 +++
 title = "०५ पवळम्बोल्कनिवाय् शिवप्पनीकाणवन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८८ - ०५</summary>
 
 पवळम्बोल्कनिवाय् शिवप्पनीकाणवन्दु निन्पल्निलामुत्तम्  
@@ -14,7 +13,7 @@ title = "०५ पवळम्बोल्कनिवाय् शिवप्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रवाल-सदृश-स्निग्धाधरे शोणे त्वं द्रष्टुम् आगत्य त्वद्-रदन-चन्द्रिका-वन्-मुक्तानाम्, सञ्चरत्-किरणं स्मितं कृत्वा त्वच्छ्री-नयन-तामरसयोर् भासमानयोः स्थित्वा कृपां कुरु । प्रवाल-समीचीन-पटल्य्-अधःस्थ-शङ्ख-युक्त-ताम्रपर्णी-शीतल-तिरुप्पुलिङ्गुडी-शायिन्, कवलवन्-महागज-दुःख-नाशाय तटाके दाहक-कोप-पक्षिणं सञ्चारितवन् ॥ ५ ॥
 </details>
@@ -37,7 +36,7 @@ when a crocodile in a pond caught him.
 बन्दु निन्तु अनुग्रहिसु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुं त्वां विद्रुमाभाधर-फल-रुचिरारुण्यम् [[ऐत्वा|एत्वा]] मद्-अन्तः
 ज्योत्स्नायुन्-मौक्तिकोद्यद्-धवल-[[भहसकृत्|??]] तिष्ठ सु-श्री-दृग्-अब्जम् ।
@@ -92,13 +91,13 @@ Your sparkling teeth, moon-like and Your lotus eyes, big and bold.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 श्री-गजेन्द्र-सूरेर् अर्थे यथा ऽऽगत्य प्रादुर्भूतस् तथा ऽऽगत्य प्रादुर्भवेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 प्रवालेत्यादि — "अवाक्यनादरः" (छां॰ ३.१४.२) इत्य्-उक्त-प्रकारेण केनाप्य् अविकृतस्य तव, अनुकूल-प्रदर्शनेनारब्धो यथा भासेत तथा विकारं प्राप्य स्मितं कृत्वा स्थितस्य प्रकारं पश्येयम् । त्वद्-रदन-चन्द्रिकावन्-मुक्तानाम् — रदन-रूपाणां ज्योत्स्नावतीनां मुक्ता-फलानां पङ्क्तेः । संचरत्-किरणं स्मितं कृत्वा — किरणानाम् अन्तरावकाशाभावेन बहिस्-सञ्चारो यथा । अधरे, रदन-ज्योत्स्ना-किरणा यथा पतेयुस् तथा किरणा यथा निस्सरेयुस् तथा स्मितं कृत्वा । त्वच्छ्री-नयन-तामरसयोर् भासमानयोः स्थित्वा कृपां कुरु — नेत्रयोः स्मितम् इदम् । अत्र भासमान-शब्देन — तत्काल-सञ्जाता कान्तिर् उच्यते[^2_5_2], समुद्रे चाञ्चल्यवन्-नेत्रयोश् चाञ्चल्यं वोच्यते । स्थित्वा कृपां कुरु — प्रथमं चत्वारि पदान्य् आदृत्य, पश्चात् तत्रासक्त्या स्तब्धो भूत्वा तिष्ठतः स्थितिं पश्येयम् ।
 
@@ -112,7 +111,7 @@ Your sparkling teeth, moon-like and Your lotus eyes, big and bold.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीगजराज के निमित्त जिस प्रकार आप आकर प्रगट हुए थे उसी प्रकार मेरे निमित्त भी प्रगट होने की कृपा कीजिये; यह प्रार्थना, श्रीसूरि प्रस्तुत गाथा से कर रहे हैं ।
 
@@ -188,5 +187,105 @@ Your sparkling teeth, moon-like and Your lotus eyes, big and bold.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār prays that the Lord be pleased to appear before him, even as He had presented Himself to Gajendra, the elephant in great distress, in response to his call for help. As the Lord paces in front of him, the Āḻvār would like to behold the Lord’s sweet smiles, playing gently on His coral lips and the lovely pair of lotus eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “You should mercifully appear in front of me as you appeared for SrI gajEndhrAzhwAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pavaLam – coral’s  
+nan – dense  
+padark kIzh – under the creeper  
+sangu – conches  
+uRai – where they are present  
+porunal – thirupporunal’s (thAmirabharaNi river)  
+thaN – invigorating  
+thiruppuLingudi – in thiruppuLingudi  
+kidandhAy – mercifully resting  
+kavaLam – one who is used to having lot of food  
+mA – huge  
+kaLiRRin – gajEndhra’s  
+idar – the sorrow of fighting for thousand dhEva (celestial) years, without any food  
+keda – to eliminate  
+thadaththu – in that pond  
+kAy – cruel (on the enemies)  
+sinam – having anger  
+paRavai – periya thiruvadi (garuda)  
+UrndhAnE – oh one who arrived by riding!  
+pavaLampOl – just as there is abundance of creeper of corals and conches in thirupporunal  
+kani – glossy  
+vAy – divine lips  
+sivappa – appearing reddish  
+nin – your  
+pal – as tooth  
+nilA – remaining  
+muththam – as we see the pearls  
+kadhir – radiance  
+thavazh – having  
+muRuvalseydhu – smiling
+
+(as you appeared in front of SrI gajEndhrAzhwAn)  
+kANa – to be seen (by me)  
+nI vandhu – you should arrive  
+nin – your  
+thiru – beautiful  
+kaN – divine eyes  
+thAmarai – lotus  
+thayanga – to shine  
+ninRaruLAy – should mercifully stand revealing your joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is mercifully resting in invigorating thiruppuLingudi which is having thirupporunal which is the abode of conches under the densely present creeper of corals and who arrived by riding greatly angry periya thiruvadi at the pond where the huge SrI gajEndhrAzhwAn who is used to having lot of food, to eliminate its sorrow of fighting for thousand dhEva (celestial) years, without any food! Just as there is abundance of creeper of corals and conches in thirupporunal, your glossy divine lips which appear reddish and the tooth remaining insided appear like pearls; you should arrive with your radiant smile to be seen by me; you should mercifully stand revealing your joy with your beautiful divine lotus like eyes shining.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pavaLam …* – You who are explained as unchangeable in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), should smile due to seeing your favourable devotee and revealing the internal connection through your smile.
+- *nin pal nilA muththam* – The teeth lining which has the \[crescent\] moon of teeth.
+- *thavazh kadhir muRuval seydhu* – “*kadhir thavazh muRuval seydhu*” – the radiance is sneaking out being uncontrollable inside. In the lips, the moon like teeth are floating. muththam – lips. Smiling to emanate radiance.
+- *nin thirukkaN thAmarai thayanga ninRu aruLAy* – This is the smile of the eyes. thayangugai – the fresh radiance or the swaying of the eyes like that of the ocean.
+- *ninRu aruLAy* – I should see how you take a few steps and after that being unable to do anything, just remain stunned.
+- *pavaLam …* – Oh one who is mercifully resting in invigorating thiruppuLingudi which is having the thAmirabharaNi river which has the conches under the creepers of corals! padar – thURu – bushes. In this town, the entities will not live in fear of harmful entities. While this is the nature of the town, why am I fearing “Will I attain you? Or not?” in this town?
+- *kavaLam …* – Elephant which is always joyful. By this, it is implied that the elephant was mad.  The elephant which had not gone through sorrows previously.
+- *idar keda* – As said by gajEndhrAzhwAn himself in siRiya thirumadal “*vArAy en Ar idarai nIkkAy*“, this is the huge nature of the sorrow it went through. emperumAn‘s heart itself became broken hearing about the great suffering the elephant went through as identified in “*Anaiyin thuyaram*” (elephant’s sorrow).
+- *thadaththu* – To eliminate the danger of being caught by a lowly crocodile, since water is not the natural habitat for the elephant. thadam – shore and pond.
+- *kAy sinap paRavai UrndhAnE* – periya thiruvadi (garuda) has great anger on enemies. Did you not carry such periya thiruvadi on yourself since you considered that he was not fast enough for you \[to remove the danger of gajEndhrAzhwAn\] and arrive \[at the pond\]? My state is the same as that of the elephant! You should mercifully appear in front of me just as you did for the elephant.
+</details>
 </details>
 </details>

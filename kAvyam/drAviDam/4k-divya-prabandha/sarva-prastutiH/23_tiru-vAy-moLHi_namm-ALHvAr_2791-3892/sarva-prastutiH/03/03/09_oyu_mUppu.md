@@ -1,7 +1,6 @@
 +++
 title = "०९ ओयु मूप्पु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४३ - ०९</summary>
 
 ओयु मूप्पुप् पिऱप्पिऱप् पुप्पिणि,  
@@ -36,7 +35,7 @@ and remove their future births:
 तिरुवॆङ्कटगिरिय ’गॊल्लनु’ अवन आगले अरळिरुव तावरॆयन्तिरुव पादगळन्नु बायल्लू, मनदल्लू इट्टुकॊण्डिरुववरिगॆ शक्तियन्नु कुन्दिसुव मुदितनवन्नू, जननवन्नू, मरणवन्नू, रोगरुजिनगळन्नू, तॊलगिहोगुवन्तॆ माडुत्तानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हान्य्-उत्पाद-करी जरा जनिर् अथो [[मृत्युश्व|मृत्युश् च]] रोगास् समे
 सन्नष्टा हि यथा तथा कलयितुं श्री-वेङ्कटं संश्रितः ।
@@ -46,10 +45,10 @@ and remove their future births:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नश्यन्ति वार्धकजराजननं मृतिश्च  
-श्रीशस्य वेङ्कटपतेश्चरणारविन्दम् ।  
-संसारतापहरणस्य वहन्ति वाचा  
-चित्तेन चापि किल ये जगतीह तेषाम् ॥
+[[नश्यवार्धकजरादि जर्निति|नश्यन्ति वार्धक-जरा-जननं मृतिश् च]]  
+श्रीशस्य [[वेटपतेश्चरणारविन्वम्|वेङ्कट-पतेश् चरणारविन्दम्]] ।  
+संसार-ताप-हरणस्य [[वश|वहन्ति]] वाचा  
+[[चितेन|चित्तेन]] चापि किल ये [[जगतीक तेषाम|जगतीह तेषाम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -192,7 +191,11 @@ Of fatiguing old age, birth, death and pestilence.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ श्री वेङ्कटाद्रिनाथन चरणारविनयुगळवे संसारताप हरणवादुदरिन्द, वाक्किनिन्दलू मनस्सिनिन्दलू ई पादारविन युगळ वन्नु भजिसिदवरिगॆ वार्धक जरा जन्म मरणादिगळॆल्लवू नष्टवागुवुवु श्री वेङ्कटेश्वरनाद (कृष्ण रूपियाद) भगवन्ननु हीगॆ अनुग्रह माडुवनॆन्दु भाववु. (ई पर्वतवन्नु भजिसिदवरिगू इन्तह फल सिद्धियॆन्दु तात्पय्य.)
+**[[।|प्र॥]]** ना मलराम् - सुकुमारवाद, अडित्तामरै - [[पादार निनगळन्नु|पादारविन्दगळन्नु]], वायुळ्ळुम् - नाक्किनल्ल, मनुळ्ळु - मनस्सिनल्ल, वैस्टार्‌कळ्ळु - इडुववरिगॆ, ओयुम् - बल-हानियन्नुण्टुमाडुव, मप्प - [[ऒरॆय|नरॆय]], पिप्पु - जन्मवू, इप्पु - मरणवू, पिणि - व्याधिगळू, (इवुगळॆल्लवन्नू), नीयुवा - नाशहॊन्दुवन्तॆ, शर्या - माडुववनु, तिरुवे डु - श्री-वेङ्कटाद्रियल्लि वासमाडुव, आर्य - कृष्णनु.
+
+[[P263]]
+
+**ता॥** श्री-वेङ्कटाद्रि-नाथन [[चरणारविनयुगळवे|चरणारविन्द-युगळवे]] संसार-ताप-हरणवादुदरिन्द, वाक्किनिन्दलू मनस्सिनिन्दलू ई [[पादारविन युगळ वन्नु|पादारविन्द-युगळवन्नु]] भजिसिदवरिगॆ वार्धक-जरा-जन्म-मरणादिगळॆल्लवू नष्टवागुवुवु श्री-वेङ्कटेश्वरनाद (कृष्ण-रूपियाद) [[भगवन्ननु|भगवन्तनु]] हीगॆ अनुग्रह माडुवनॆन्दु भाववु. (ई पर्वतवन्नु भजिसिदवरिगू इन्तह फल-सिद्धियॆन्दु [[तात्पय्य|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -200,5 +203,132 @@ Of fatiguing old age, birth, death and pestilence.
 \(i\) In the preceding song, Mount Tiruvēṅkaṭam was said to deliver the goods. And now, it is said that even a part of it, namely, Lord Śrīnivāsa, will do the job. Cf. Tirumaṅkai Āḻvār’s reference to Lord Śrinivāsa,. in Periya Tirumoḷi,........................, as the crest of the northern hill (Vaṭa māmalai ucci).
 
 \(ii\) The Lord enshrined in Tiruvēṅkaṭam derives importance from His association with the Sacred Mount (Tirumalai) and hence the latter is our destined goal (Āṟāyirappaṭi).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “To bestow us the kainkaryam and to remove our hurdles, thirumalai is not needed; thiruvEnkatamudaiyAn who is a part of thirumalai, himself is sufficient”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “the ability to remove the hurdles by thiruvEnkatamudaiyAn who is dhESikan (leader), is due to his relationship with the dhESam (divine abode), thirumalai”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr explained in the previous two pAsurams that thirumalai AzhwAr (divine hill) himself will remove his hurdles and bestow the goal. Here he asks “Is thirumalai AzhwAr required to remove my hurdles and bestow the goal? Is a part of thirumalai AzhwAr not sufficient to accomplish that?”. Here “a part” indicates “thirumalai appan” (SrInivAsan). thiruvEnkatamudaiyAn is glorified in periya thirumozhi 7.10.3 as “*vadamAmalai uchchi*” (the peak of the great northern hill).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAL malarAm – very tender (like a flower that has just blossomed today)  
+adith thAmarai – lotus feet  
+vAy uLLum – in speech  
+manaththuLLum – in the heart/mind  
+vaippArgatku – to those who place  
+Oyum – that would cause disturbance in attaining the result  
+mUppu – old age  
+piRappu – birth (the basis for the body)  
+iRappu – destruction (of such body)  
+piNi – diseases (which come along with the old age)  
+vIyumARu – to destroy  
+seyvAn – one who does  
+thiruvEnkataththu – residing in thiruvEnkatam  
+Ayan – krishNa
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who is residing in thiruvEnkatam is the one who destroys old age  that would cause disturbance in attaining the result, birth (basis for the body),  destruction (of such body) and diseases (which come along with the old age), to those who place his very tender (like a flower that has just blossomed today) lotus feet in their speech and mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *OyumUppup piRappu iRappu* – janma (birth), jarA (old age), maraNa (death) and vyAdhi (disease) will disappear. Since it is saying “Oyum” (will be gone) now, we understand that since time immemorial they have continuously troubled us without giving any break.
+- *piNi vIyumARu sevyAn thiruvEnkataththu Ayan*–  Should be read as “*piNi vIyumARu sevyAn thiruvEnkataththu Ayan*” (krishNa residing in thiruvEnkatam will remove the diseases/sufferings) \[“*piNi vIymARu seyvAn*” (one who eliminates hurdles) is an adjective for “*thiruvEnkataththu Ayan*“\]. One who is now residing in thiruvEnkatam to eliminate our sufferings, would he not have stayed in “*kalangAp perunagaram*” (unshakeable paramapadham) if were to let us continue to toil here? Here *piNi* includes all types of sufferings which arise from bodily bondage (birth, old age, disease. death). But why is it said “*piNi vIyumARu seyvAn*” (will remove all diseases” here? It is to indicate that he has descended here to eliminate the sufferings of this world. Thus, it indicates that bhagavAn‘s nature is to eliminate others’ sufferings. Unless he himself descends and removes these hurdles, for this AthmA who is *eli elumban* (very meek and incapable), there is no way to eliminate them.
+- *nAL malarAm adith thAmarai* … – On seeing his feet, “old age, birth, death, disease” will be destroyed. To eliminate the hurdles, one is asked to drink this bitter pill (sarcasm – it should be read as “the most enjoyable divine feet”). Like the ones who keep fresh flowers on their head, to carry heavy burden.
+- *vAy uLLum* … – vAy (speech) and manas (mind) is indicated as a sample for speech, mind and body. For those who pursue the divine feet through their mind, speech and body. Placing in speech means as said in mudhal thiruvandhAdhi 95 “*OvAdhuraikkum urai*” (constant recital without any break). Placing in mind means not forgetting subsequently. Thus by engaging in the natural duty of the senses, the hurdles that are contrary to the nature of the self and those that come about incidentally, will disappear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr says “the ability to remove the hurdles by thiruvEngadamudaiyAn who is dhESikan (leader), is due to his relationship with the dhESam (divine abode), thirumalai”.
+
+*Oyum mUppup piRappiRappup piNi*  
+*vIyumARu seyvAn thiruvEngadaththu*  
+*Ayan nALmalarAm adith thAmarai*  
+*vAyuLLum manaththuLLum vaippArgatkE*
+
+krishNa who is residing in thiruvEngadam is the one who destroys old age  that would cause disturbance in attaining the result, birth (basis for the body),  destruction (of such body) and diseases (which come along with the old age), to those who place his very tender (like a flower that has just blossomed then) lotus feet in their speech and mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नवाँ पासुरं: आळ्वार कहतें हैं कि, सद्गति दिखाने वाले तिरुवेंगडमुडैयान का विरोधी विनाश करना इस दिव्य देश के संबंध के कारण है।  
+
+*ओयुम मूप्पु पिरप्पिरप्पु पिणि *  
+*वीयुमारु सेइवान तिरुवेंगडत्तु *  
+*आयन नाळमलराम अडित्तामरै *  
+*वायुळ्ळुं मनत्तुळ्ळुं वैप्पार्गट्के *
+
+तभी खिले हुए फूल समान कृष्ण प रमात्मा के दिव्य चरण कमलों को जो अपने वाक् और हृदय में रखते हैं, उनको बलहीन करने वाले बुढ़ापा, जन्म, मृत्यु, रोग इत्यादियों से रक्षा करने वाले तिरुमलै के निवासी कृष्ण परमात्मा ही हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। नल्ल कदियैक् काट्टक्कूडिय तिरुवेङ्गडमुडैयाऩुक्कुम् विरोदियैप् पोक्कुम् तऩ्मै इन्द तेसत्तुडऩ् इरुक्कुम् सम्बन्दत्ताले ऎऩ्गिऱार्।
+
+*ओयुम् मूप्पुप् पिऱप्पिऱप्पुप् पिणि*  
+*वीयुमाऱु सॆय्वाऩ् तिरुवेङ्गडत्तु*  
+*आयऩ् नाळ्मलराम् अडित् तामरै*  
+*वायुळ्ळुम् मऩत्तुळ्ळुम् वैप्पार्गट्के*
+
+अप्पॊऴुदु अलर्न्द तिरुवडित्तामरैगळै वाक्कुळ्ळुम् मऩत्तुळ्ळुम् वैप्पवर्गळुक्कु पलवीऩत्तैक् कॊडुक्कुम् वयोदिगम्, पिऱप्पु, इऱप्पु, नोय्गळ् आगियवै अऴियुम्बडिच् चॆय्बवऩ् तिरुमलैयिले वाऴुम् कण्णऩ् ऎम्बॆरुमाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ९. तडॆगळन्नु निवारिसुव देशिकनाद( नायकनाद) तिरुवेंगडमुडॆयानिन सामर्थ्यक्कॆ अवरिगॆ दैविक तिरुमलै देशदॊंदिरुव संबंधवे कारण ऎंदु ई पासुरदल्लि आऴ्वार् हेळुत्तारॆ.  
+ओयुम् मूप्पुप् पिरप्पिरप्पुप् पिणि  
+वीयुमारु सैवान् तिरुवेंगडत्तु  
+आयन् नाळ्मलराम् अडित् तामरै  
+वायुळ्ळुम् मनत्तुळ्ळुम् वैप्पार्गट्के॥
+
+वार्तॆयल्लू मनदल्लू अवन ( ऎंपॆरुमानिन)मृदुवाद, ( हॊसदागि अरळिद) कमलदंतह दैविक पादगळन्नु इट्टुकॊळ्ळुववर इळिवयस्सन्नु (मुप्पु) ( परिणामवन्नु पडॆयलु तडॆयागिरुव जनन, (शरीरक्कॆ आधार, ) मुप्पिनॊंदिगॆ बरुव व्याधिगळन्नु मत्तु देहवन्ने तिरुमलैयल्लि वासिसुत्तिरुव कृष्णनु नाशमाडुत्तानॆ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** “देशिकुडु (नायकुडु) अयिन तिरुवेंगडमुडैयान् मन अड्डंकुलनु तॊलगिंचगल सामर्थ्यं अतडिकि तिरुमलतो उन्न संबंधं कारणंगा लभिंचिनदि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+ओयुं मूप्पु प्पिऱप्पिऱप्पुप्पिणि  
+वीयुमाऱु शॆय्वान्  तिरुवेंगडत्तु  
+अयन् नाळ्‌ मलरां अडि त्तामरै  
+वायुळ्ळुं मनत्तुळ्ळुं वैप्पार्गट्के
+
+तिरुमललो कॊलुवै उन्न आ कृष्णुडि लेत तामर पाद पद्मालनु तम मनस्सुलो वाक्कुलो ऎवरैते निलुपुकुंटारो, वारि जन्म, मृत्यु, जरा, व्याधुल बाधलनु आ एडु कॊंडलवाडु नाशनमु चेस्ताडु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नदाविमेलैयाय् एर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५२ - ०८</summary>
 
 ऎऩ्ऩ तावि मेलैयाय् एर्गॊळ् एऴु लगमुम्,  
@@ -14,7 +13,7 @@ title = "०८ ऎन्नदाविमेलैयाय् एर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मत्-प्राणोपरि भवन्न् अतिशयित-सप्त-लोक्याम्, निबिडः सर्वो ऽपि भूत्वा स्थित-ज्योतिर्मय-ज्ञान-मूर्ते ! । तव ममात्मा मम तवात्मा, एतत्-प्रकार एव स्थितः किं वक्तुं शक्नोमि ॥ ८ ॥
 </details>
@@ -32,7 +31,7 @@ How can I describe you and tell what your nature is?
 नन्न आत्मन मेलॆ \(ऒडॆयनागि\) इरुववने, सुन्दरवाद ऎल्ला लोकगळल्लू पूर्तियागि व्यापिसि, अवुगळल्लिन सकल चराचरवस्तुगळू आगि इरुव ज्योतिर्मयवाद ज्ञानस्वरूपियागिरुववने, निन्नदु नन्न प्राणवू नन्नदु निन्न प्राणवू आगि, ई बगॆय रीतियल्लि इरुववने, निन्नन्नु एनॆन्दु \(हेगॆ\) वर्णिसलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 व्याप्तस् सुन्दर ! सप्त-लोकम् अखिलं भूत्वा च तेजो-मय-
 ज्ञानाकार ! मद्-आत्मनि स्थित ! तदायत्तास्मदाधारक ! ।
@@ -116,13 +115,13 @@ And yours in me; how can I express this blending unique indeed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 एवं विना एकस्य धारणं यथा न स्यात् तथा सञ्जातः संश्लेषः, वाचाम् अगोचर इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 "मत्-प्राणोपरि भवन्" - मत्-सत्ता-लाभ-प्रयुक्त-प्रीति-प्रकर्षवान् सन्, मल्लाभ-विषये ऽभिनिवेशवान् इति वा । "मत्-प्राणोपरि भवन्" इति सम्बोधनम् वा । "अतिशयितेत्य् आदि" - एतत्-प्राप्तिज-प्रीत्या व्याप्तेर् नवीना कान्तिर् जाता । यद्वा, एकं लब्धुं तद्-विषयाभिनिवेशेन ग्रामम् अवरुणद्धि यथा, तथा स्वं लब्धुं व्याप्तो जात इति जानातीति वा । एतल्-लाभेन विभूतिर् नव्य-कान्तिर् जातेति वा । "अतिशयित-सप्त-लोक्याम्" - अनेन संश्लेषान्तरं जगतो जाता नवीन-रुचिः । "भोजनं शरीरं सूचयति" इतिवत् शरीरिणि पूर्णे शरीरं नव्य-रुचिर् भवति खलु ; जगच्-छरीरी किल सः । "निबिडः सर्वो ऽपि भूत्वा स्थितः" - यथा जातिः, प्रतिव्यक्ति परिसमाप्य तिष्ठति, सर्वत्रान्यूनं व्याप्य स्थितेत्य् अर्थः । "ज्योतिर्मय-ज्ञान-मूर्ते !" - ज्योतिर्मय-ज्ञानं मूर्तिः स्वरूपं यस्य तादृश ! । "तव ममात्मा मम तवात्मा" - ममात्मा तव, तवात्मा मम । मम स्वरूपं त्वद्-अधीनम्, तव स्वरूपं मद्-अधीनम् । एतत्-स्थलं यामुनाचार्ये ऽभिदधति, तत्र स्थितेषु प्रधानेषु केचन, "अस्य आत्मनः स्वरूपं तद्-अधीनम्" इति युज्यते, तस्य स्वरूपस्यैतदधीनत्वं कथम् ? इत्य् अपृच्छन्, "अनेन स्व-स्वरूपस्य तादधीन्य-करणे कर्म प्रतिबन्धकं भवेत्, सर्वेश्वरेण स्व-स्वरूपस्यैतदधीनत्व-करणे निवारको नास्ति, तस्माद् इदम् एव स्थिरं भवेत्, प्रत्युतास्य स्वरूपं तद्-अधीनं कथं स्यात् ? इति ह्य् अत्र सन्देहो भवेत्" इत्य् अवोचत् । "एतत्-प्रकार एव स्थितः किं वक्तुं शक्नोमि" - एतादृशस् तव प्रणयित्व-गुणो मया शब्दं प्रयुज्य वक्तुं शक्यते किम् इत्य् आह ॥ ८ ॥
 
@@ -131,7 +130,7 @@ And yours in me; how can I express this blending unique indeed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् और हमारे बीच इस प्रकार का संश्लेष हो गया है कि- एक को छोड़कर
 दूसरे का रहना ही दुष्कर है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
@@ -200,5 +199,82 @@ And yours in me; how can I express this blending unique indeed?
 \(b\) Very keen on getting at me, You pervaded all things in their entirety, to ensure that I don’t slip off, by any means.
 
 \(ii\) It sounds rather odd that the Lord’s Soul should be at the disposal of the Āḻvār. But the illustrious Yāmunācārya put it straight, by pointing out that there was nothing odd about this, because there is none to inhibit the Lord when, at His volition, He chooses to place Himself at the disposal of one of His subjects. When the individual Soul has to attain the Lord, the former’s ‘*Karma*’ could operate as the impediment, which has to be cut out, by His grace. In the reverse gear of the Lord subordinating Himself to the Individual, there can be no obstruction whatsoever!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – AzhwAr says “The union between emperumAn and me, by which one person’s nature, existence, actions etc are fully dependent on the other person, is beyond words”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “Can I speak about your nature when you have pervaded all the worlds for me and accepted me?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennadhu Avi mElaiyAy – intent on my AthmA
+
+(pervaded by you)  
+ErkoL – having natural radiance  
+Ezh ulagamum – all worlds which are classified into seven categories  
+thunni – completely pervading  
+muRRum – all objects  
+Agi – having them as \[your\] prakAra (attributes/modes)  
+ninRa – stood  
+sOdhi – naturally lustrous  
+gyAnam – knowledge  
+mUrththiyAy – oh one who is having as true nature!  
+ennadhu Avi – my AthmA’s nature  
+unnadhum – enjoyable for you  
+unnadhu Avi – your divine AthmA’s nature  
+ennadhum – enjoyable for me  
+inna vaNNamE – in this manner  
+ninRAy – you stood  
+enRu uraikka vallEnE – how will I sing/praise this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who is intent on my AthmA, you are completely pervading all naturally radiant worlds which are classified into seven categories, having all objects as \[your\] prakAra (attributes/modes) and having naturally lustrous knowledge as your true nature! My AthmA’s nature is enjoyable for you and your divine AthmA’s nature is enjoyable for me; how will i sing/praise this situation? Thus, the love of both emperumAn and AzhwAr is explained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennadhu Avi mElaiyAy* – Accepting my existence, and having great joy due to that; also explained as – one who is intent on attaining me. Also, “*ennadhu Avi mElaiyAy*” is *sambOdhanam* (calling out).
+- *Er koL* … – Due to the joy of acquiring AzhwAr, even his omnipresence is appearing fresh; alternative explanation – when some one \[king\] wants to capture a person \[his lady love\], he would surround the whole town, similarly, emperumAn pervades everywhere to capture AzhwAr \[Usually, this is explained with the following example – when a thief/terrorist hides in a town and the military wants to capture him, they will surround the entire town. Similarly, emperumAn pervades everywhere to capture his dear devotees\] .
+- *Er koL Ezh ulagamum* – Only after uniting with AzhwAr, the jagath (universe) appears new/fresh. As said in “*uNdi udal kAttum*” (when some one eats to his full satisfaction, his body will reflect that), when SarIri \[emperumAn who is the AthmA of all\] feels complete \[by uniting with AzhwAr\], the SarIra (body) will also reflect that; he is jagath SarIri (one who has the universe as his body).
+- *thunni muRRum Agi ninRa* – As the jAthi (the species) is all pervading in every vyakthi (a creature of that species) \[For example: humanness is all pervading in a human being, in every single part of that person\], bhagavAn is pervading all objects without any limitation.
+- *sOdhi gyAna mUrththiyAy* – Having knowledge in the form of lustre as your true nature.
+- *unnadhu ennadhu Aviyum ennadhu unnadhu Aviyum* – My AthmA is yours and your AthmA is mine. \[That is\] I am under your full control and you are under my full control. When ALavandhAr was explaining this, some SrIvaishNavas asked “It is understandable that this AthmA is under bhagavAn‘s full control; but how come he is under full control of this AthmA?”. ALavandhAr explained – When the AthmA says “Let me be under his control fully”, he may not fulfil that due to his own bondage; but when sarvESvara places himself under an AthmA‘s control, there is no possibility of violating that; thus, his vow of making himself under the control of his devotee, is that which will be long-lasting. And hence, one needs to only doubt “if the AthmA can fully be under the control of sarvESvara?”.
+- *inna vaNNamE ninRAy* – you remained in this manner.
+- *enRu uraikka vallEnE* – How can I sing such praNayithva (great love) of yours?
+</details>
 </details>
 </details>

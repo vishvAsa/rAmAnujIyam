@@ -1,7 +1,6 @@
 +++
 title = "११ काण्मिन् हळुलहीरॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७५ - ११</summary>
 
 काण्मिऩ्क ळुलगीर्। ऎऩ्ऱु  
@@ -18,7 +17,7 @@ title = "११ काण्मिन् हळुलहीरॆन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पश्यत लौकिका इति नेत्रयोर् अग्रे प्रसृत-चरण-युगलं कुरुकापुरी-शठकोपेनोक्ते । आज्ञा-सहस्रे तिरुविष्णगर-दशकम् अभ्यस्यन्तः, संकोचम् अन्तरा दिविषदां सर्वदा [[भवेयुगुरवः|भवेयुर् गुरवः]] ॥ ११ ॥
 </details>
@@ -38,7 +37,7 @@ they will become the gurus of the gods in the sky:
 मूरु लोकवासिगळे, कण्डुकॊळ्ळि \(नन्न सत्यस्वरूपवन्नु\) ऎन्दु कण्णॆदुरिगे सॆटॆदुनिन्त ऎरडु तिरुवडिगळ सर्वेश्वरनन्नु कुरितु तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हेळिद आज्ञारूपवाद ऒन्दु साविर पाशुरगळल्लि, तिरुविण्णहरक्षेत्रद स्वामियन्नु कुरित हत्तु पाशुरगळन्नु बल्लवरु याव कॊरतॆयू इल्लदन्तॆ, नेरवागि, मेलणलोकदवरिगॆ ऎन्दॆन्दिगू गौरव योग्यरे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! लोकाः ! पश्यतेति त्रि-जगति च तथा पश्यति [[प्रो वृद्ध-|??]]-
 स्वाङ्घ्रि-द्वन्द्वं ख-पुर्याः पतिम् अभि कुरुका-श्री-शठारातिनोक्ते ।
@@ -119,13 +118,13 @@ Will for unreserved admiration by the Celestials become fit
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तो नित्यसूरीणां प्रतिदिनं गौरव्या भवेयूर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 पश्यत लौकिका इति नेत्रयोर् अग्रे प्रसृत-चरण-युगलम् - "युष्माकं शिरसि पादम् अहम् निदधाम्य् आगच्छतेत्य् उक्तौ" सम्मतिं न कुर्यूर् इति विचार्य; मया दर्शयिष्यमाणं विस्मयं पश्यतेति वदन्त इवैतेषां नेत्रयोर् अग्रे प्रसृतेन चरण-कमल-युगलेन विशिष्टम् । पश्यत --- इदम् एकं विस्मयम् इति वक्तव्यम् आसीत् भोः!, "मस्तके चरण-स्पर्शस्योपक्रमे [[कांदि- शीका|कान्दिशीका]] भवेयूर्" इति । कुरुकापुरी-शठकोपेनोक्ते - अमुं सौलभ्यम् अनुभूतवतोक्तत्वात् --- आप्तम् इत्य् उच्यते । आज्ञा-सहस्रे --- ईश्वरस्य जगद्-अनुशासन-प्रतिपादकम् एतद्-दशकम् अभ्यस्यन्तः । दिविषदो ये नित्यसूरयः तेषां काल-तत्त्व-पर्यन्तम्, गुरवो भवेयुः -- गौरव्या भवेयूर् इत्य् अर्थः । अत्र, संकोचो नास्ति - अनुपपत्ति-प्रसङ्गो नास्ति । इदं स्यात्; अस्पृष्ट-दोष-गन्धानां [[नित्यसूरिणामम्|नित्यसूरीणाम्]], नित्य-संसार्य्-एतद्-अभ्यास-मात्रेण गौरव्यः कथं स्यात्? इति; तत्र स्थित्वेव तदीयत्वाकारेण लीला-विभूतिम् अनुसन्धाय हृष्टतया स्थितिर् मुक्तानाम्, अतो ऽत्र
 
@@ -135,7 +134,7 @@ Will for unreserved admiration by the Celestials become fit
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 कोपं मम प्रणयजं प्रशमय्य कृष्णः स्वाधीनतामतनुतेति सविस्मयस्सः । स्वीयां विरुद्धजगदाकृतिताश्च तेन सन्दर्शितामनुबभूव मुनिस्तृतीये ॥ ५३ ॥
@@ -149,7 +148,7 @@ Will for unreserved admiration by the Celestials become fit
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थजन, नित्यसूरियों के सदा आदरणीय बनेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -225,5 +224,79 @@ Will for unreserved admiration by the Celestials become fit
 (ई तृतीय दशकद सारांश) - 
 ई दशकदल्लि-श्री शतारिमुनिवररु नायिकारूपदिन्द ईश्वर नॊडनॆ प्रणयकलहवम्माडलु अवनु तन्नन्नु स्वीकरिसिद प्रकार वन्नू, अवन परस्परविरुद्ध धरगळिन्द सकलजगदा प्तियन्नू वर्णिसि, अवनु तिरुविण्णकर् ऎम्ब श्रीदिव्य पुरियल्लि नित्यवासमाडु दानॆन्दु अवनन्ने भजिसि कृतार्थरागि, ई दशकवन्नु पठिसुवव रॆल्लरू दिव्यसूरिगळिगू सेव्यरागुवरॆन्दु निगमनमाडिरुत्तारॆ. 
 चतुर्थ दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are well versed in this decad, will become enjoyable for *ayarvaRum amarargaL* (nithyasUris who do not have any ignorance)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the benefit as “those who can practice this decad will become eternally admired by nithyasUris”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ulagIr – Oh people of this world!  
+kANmingaL – see this  
+enRu – saying that  
+kaN mugappE – in front of those who are contrary to each other  
+nimirndha – grew  
+thALiNaiyin thannai – sarvESvaran who permeated into contrary entities in many ways, as he did during the incarnation as thrivikrama, who has the divine feet  
+kurugUr – the leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+ANai – in the form of bhagavath AgyA (bhagavAn’s commandments)  
+Ayiraththu – among the thousand pAsurams  
+thiruviNNagar – for thiruviNNagar  
+paththum – decad  
+vallAr – experts  
+kONai – difficulty  
+inRi – without  
+viNNOrkku – for nithyasUris  
+enRum – always  
+kuravargaL – admirable  
+Avar – will become
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran, permeated into contrary entities in many ways as he did during the incarnation as thrivikrama, who has the divine feet, saying “Oh people of this world! see this”, grew in front of those who are contrary to each other; nammAzhwAr, the leader of AzhwArthirunagari, mercifully spoke this decad for thiruviNNagar among the thousanda pAsurams, in the form of bhagavath AgyA; those who are experts in this decad will always be admired by nithyaSUris without any difficulty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANmingaL ulagIr enRu kaN mugappE nimirndha thALiNaiyan thannai* – thrivikraman emperumAn who is having the divine feet which grew in front of them \[people of the world\] after having tricked them as a magician since they won’t agree if he said “I am going to place my feet on your head! Come closer!”.
+- *kANmingaL* – Since they will pull back if he places his divine feet on their heads, he tricked them with the amazing act \[of growing tall suddenly\].
+- *kurugUrch chatakOpan sonna* – This is considered trustworthy since it is spoken by AzhwAr who enjoyed emperumAn‘s saulabhyam \[easily approachable\].
+- *ANai Ayiraththu* – Those who are experts in this decad which explains emperumAn’s orderly conduct of this world. *viNNOr* – nithyasUris, will admire them forever. There is no kONai – difficulty/shortcoming in it. How is this possible? How come a nithyasamsAri who learns this \[and masters it\] becomes admirable for nithyasUris who are untouched by the defects of samsAram? Even while being in paramapadham, mukthAthmAs (liberated persons) can meditate on the material realm considering it to be bhagavAn‘s wealth and become blissful. This person who is in this material realm, can experience the same feeling while being in this material realm itself. nithyasUris will eternally glorify such persons thinking “While being in material realm, how can someone have such experience!”.
+</details>
 </details>
 </details>

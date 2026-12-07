@@ -1,7 +1,6 @@
 +++
 title = "०५ नल् हित्तान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२८ - ०५</summary>
 
 नल्गित्ताऩ् कात्तळिक्कुम् पॊऴिलेऴुम् विऩैयेऱ्के,  
@@ -38,7 +37,7 @@ until you return and tell me what he said:”
 ताने सृष्टिसिद एळु लोकगळू सुट्टु हाळागदन्तॆ कापाडुववनिगॆ पापिष्ठळाद नन्नल्लि कृपॆमाडुवुदक्कॆ आगुवुदिल्लवे? तुम्बु नीरिन प्रवाहद मग्गुल प्रदेशगळल्लि आहारवन्नु हुडुकुव चिक्क बकपक्षिये. नारायणनन्नु कण्डरॆ \(कण्डाग\) नीरु तुम्बिरुव कण्णिनवळाद ननगॆ ऒन्दु वार्तॆयन्नु तन्दु कृपॆ माडु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कच्छा-क्रीडे शिशु-भृति-हितान्वेषको दार-बाल !
 स्निह्यन् सृष्ट्वा सम-जगद्-अवन् सारसालोकितश् चेत् ।
@@ -48,8 +47,10 @@ until you return and tell me what he said:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-रक्षित्वा स्वयमेव सप्त भुवनान्यास्ते जगन्नायकः किं मह्यं वत नैव भाति कृपया नारायणः पापतः । दृष्ट्वा तं बद सुन्दराकृतिधरे! क्षेत्रेषु सञ्चारिणि  
-प्रीत्या त्वं कुरुकाख्यपक्षिणि बचः किञ्चित्सबाप्पान्तु माम् !!
+रक्षित्वा स्वयम् एव सप्त भुवनान्य् [[|आस्ते]] जगन्-नायकः  
+किं मह्यं बत ! नैव भाति कृपया नारायणः पापतः ? ।  
+[[दृष्टा|दृष्ट्वा]] तं वद [[सुस्पराकृतिधरे|सुन्दराकृति-धरे]] ! [[क्षेत्रषु सरिणि|क्षेत्रेषु सञ्चारिणि]] !  
+प्रीत्या त्वं कुरुकाख्य-पक्षिणि ! वचः किञ्चित् [[कबाष्पानु|स-बाष्पान् तु]] माम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -164,7 +165,7 @@ And bring back any reply He chooses to send on?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:5. The Parāṅkuśa Nāyakī sends heron to the Lord Śrīman Nārāyaṇa**
 
@@ -296,11 +297,9 @@ The Commentator, after describing the status of the Nāyakī as such, theo-philo
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र!! नलकि-कृपॆमाडि, र्ता-तानॆ, कात्तु-अनिष्ट निवारणवं माडि, मॊलॆ व -सप्तलोकगळन्नू, अळिक्कुम् – (इष्टार्थग ळन्नु कॊट्टु) रक्षिसुवनु, एनैयेयो पापियाद ननगॆ मात्रवो, र्ता नलक आकादु तानु कृपॆमाडलागदु ?-(ऎन्दु) नारणनै- सर्वरक्षकनाद श्रीमन्नारायणनन्नु, कण्णक्काल् – कण्णाग, मल् कुर्म् - उत्कटवागि प्रवहिसुव नीर् -स्वभाववुळ्ळ, पुनल्‌ - नीरिन कालुवॆगळुळ्ळ, पडिप्पॆ - पुत्रोद्यानगळल्लि, इरैकेर् - आहारवन्नु हुडुकुत्तिरुव, वण्रिकुरुके!-रम्यवाद चिक्क कुरुकु ऎम्ब पक्षिये! मल्‌कु-पूर्णवाद, नी‌-नीरुळ्ळ, कण्णॆ - कण्णुगळुळ्ळ नन गोस्कर, ओ‌नाशकम् कॊण्णु - ऒन्दुमातन्नु तॆगॆदुकॊण्डुहोगि सर्वेश्वरनिगॆ हेळि, अरुळाय्-कृपॆमाडु. 
-6 
-42
+**प्र॥** नलकि-कृपॆमाडि, र्ता-ताने, कात्तु-अनिष्ट-निवारणवं माडि, मॊलॆ व-सप्त-लोकगळन्नू, अळिक्कुम्-(इष्टार्थगळन्नु कॊट्टु) रक्षिसुवनु, एनैयेयो-पापियाद ननगॆ मात्रवो, र्ता नलक आकादु-तानु कृपॆमाडलागदु ?-(ऎन्दु) नारणनै-सर्व-रक्षकनाद श्रीमन्-नारायणनन्नु, कण्णक्काल्-कण्णाग, मल् कुर्म्-उत्कटवागि प्रवहिसुव, नीर्-स्वभाववुळ्ळ, पुनल्-नीरिन कालुवॆगळुळ्ळ, पडिप्पॆ-[[पुत्रोद्यानगळल्लि|पुष्पोद्यानगळल्लि]], इरैकेर्-आहारवन्नु हुडुकुत्तिरुव, वण्रिकुरुके !-रम्यवाद चिक्क कुरुकु ऎम्ब पक्षिये !, मल्‌कु-पूर्णवाद, नीर्-नीरुळ्ळ, कण्णॆ-कण्णुगळुळ्ळ ननगोस्कर, ओर् नाशकम् कॊण्णु-ऒन्दु मातन्नु तॆगॆदुकॊण्डुहोगि सर्वेश्वरनिगॆ हेळि, अरुळाय्-कृपॆमाडु.
 
-ता॥ पुषोद्यानगळल्लि आहारवन्नु हुडुकुत्तिरुव चिक्क कुरु कॆम्ब सुन्दरवाद पक्षिये! “सप्तलोकगळन्नू अनिष्ट निवारणपूरैक वाद इष्टपूर्तियिन्द रक्षिसुव सर्वेश्वरनु पापियाद नन्नन्नु मात्र रक्षिसलारनो?'-ऎम्बी नन्न ऒन्दुमातन्नु, सर्वरक्षकनाद श्रीतु नारायणनन्नु कण्डाग, सबाष्पलोचनॆयाद ननगोस्कर, नीनु कृपॆमाडि हेळु.
+**ता॥** [[पुषोद्यानगळल्लि|पुष्पोद्यानगळल्लि]] आहारवन्नु हुडुकुत्तिरुव चिक्क कुरुकॆम्ब सुन्दरवाद पक्षिये ! "सप्त-लोकगळन्नू अनिष्ट-[[निवारणपूरैक वाद|निवारण-पूर्वकवाद]] इष्ट-पूर्तियिन्द रक्षिसुव सर्वेश्वरनु पापियाद नन्नन्नु मात्र रक्षिसलारनो ?"—ऎम्बी नन्न ऒन्दु मातन्नु, सर्वरक्षकनाद [[श्रीतु नारायणनन्नु|श्रीमन्-नारायणनन्नु]] कण्डाग, स-बाष्प-लोचनॆयाद ननगोस्कर, नीनु कृपॆमाडि हेळु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -310,5 +309,108 @@ The Commentator, after describing the status of the Nāyakī as such, theo-philo
 \(ii\) When a doubt was expressed as to how the Saints, soaked in God-love, could address the senseless birds to carry messages to God, the illustrious Nampiḷḷai replied: In affairs of love to God, even storks and stones can serve as messengers, albeit the party at the other end is as exalted as Sītā, the crown jewel of Janaka’s clan. On one occasion, Parāśara Bhaṭṭar was informed of the death of a low-caste devotee in such ordinary language as “he has breathed his last.” Bhaṭṭar at once admonished his informant and said that the news should have been worded as: “He bade farewell here to go and join the ranks of the celestials in Heaven.” He added that caste is of no account, when good men go to God and so also, when messengers are for God, they may be even stones and plants, not to talk of the animate birds.
 
 \(iii\) *Line* 4: ‘*a sinner He cannot throw down*’: “Having roused my appetite for Him, where there was none before, could He now give me up on account of my past sins? Could He who, as Nārāyaṇa, extends protection to one and all (universal), give up His chosen ones like me? Have I sinned to the extent of making even the oceanic water go dry as it is being pumped out?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नल्कित्ताऩ् कात्तळिक्कुम् पॊऴिलेऴुम् विऩैयेऱ्के  
+नल्कत्ताऩ् आकातो नारणऩैक् कण्टक्काल्  
+मल्कुनीर्प् पुऩऱ्पटप्पै इरैतेर्वण् चिऱुकुरुके!  
+मल्कुनीर्क् कण्णेऱ्कु ओर् वाचकङ्कॊण्टु अरुळाये.  
+
+nalgit tAn kAttu aLikkum pozhil Ezhum vinaiyERke nalgattAn AgAdO- nAraNanaik kaNDakkAl malgu nIr punal paDappai irai tEr vaN SiRu kurugE!
+
+malgu nIr kaNNERku Or vAcakam koNDu aruLAyE.
+
+pozhil Ezhum nalgik kAttu aLikkum tAn, vinaiyERku nalga AgAdu tAnO-malgu nIr punal paDappai irai tEr vaN SiRu kurugE! nAraNanaik kaNDakkAl malgu nIr kaNNERku Or vAcakam koNDu aruLAi - Is it possible that emperumAn who is a friend to all the jIva-s in all the seven worlds, and removes all their sufferings and bestows His blessings, just feels that it is not appropriate to be friendly to [[P116]] a sinner like me - Oh merciful little sArasa bird looking for food in the rich waters in the gardens! If by chance you see my Lord NArAyaNan anywhere, please bring some word of comfort from Him for me who am filled with tearful eyes.
+
+svAmi DeSikan summarises the primary guNa of BhagavAn sung in this pASuram through the words "jagad-upajanana sthApana ati-priyatvAt" - He who delights Himself in creating and protecting all the beings of the world - nalgit tAn Ezh pozhilum kAttu aLikkum. (nalgi - sa-snehamAga - By displaying extreme attachment - ati-priyatvAt; tAn - By His own free will; By His very nature - kAkkum iyalvinan. svAmi DeSikan's thoughts here are more elaborately reflected in the pASuram "kAkkum iyalvinan kaNNa perumAn". BhagavAn undertakes all the three functions - creation, protection, and destruction only for the benefit of the jIva-s, because of the attachment He has for the jIva-s who are but His children. Of special note in the context of BhagavAn's guNam of aparAdha-sahatvam at the daSakam level, is that He puts up with the inadvertent violations of His command not only by those who are inclined towards Him, but also the deliberate aparAdham-s of those who are avowed nAstika-s or non-believers. Note that AzhvAr has chosen the word NAraNan in the pASuram - nAraNanaik kaNDAl. All jIva-s without exception are covered by the word 'nAra', and He is their ayanam or final resort. Thus, He gives a new body to all at the end of current life so that they have another chance to seek Him with a new body with full vigor, and He takes their old body away when their current body becomes too old to be of use to them in trying to attain Him. And when the jIva is associated with a body in this world, BhagavAn creates all the things needed for their enjoyment and nourishment, and thus He protects the jIva-s. All this is because of His extreme aparAdha sahatvam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+parAngusa nAyagi requests a few kurugu (heron/stork/pelican) birds to relay back emperumAn‘s reply after telling him that if he does not protect her, his nArAyaNathvam which includes protecting everyone will become questionable.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAngusa nAyagi requests a young kurugu which has a small body which makes it easy to travel (far), to go to emperumAn who is sarvarakhsakan (protector of all) to inform about her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+parAngusa nAyagi says (to emperumAn) “Forget about us who are going to die any way; But you are trying to live  – Don’t you want to save yourself?” She tells (the kurugu) to inform emperumAn to preserve his title of nArAyaNathvam (being the protector of all).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pozhil Ezhum – seven worlds  
+nalgi – being desirous without their seeking out for their well-being  
+thAn – without their expecting his help  
+kAththu – removing their hurdles  
+aLikkum – fulfilling their desires  
+thAn – him  
+vinaiyERkEyO – for me who is very sinful  
+nalgal AgAdhu – being indifferent  
+nAraNanai – nArAyaNan who has exclusive relationship with everyone to protect everyone  
+kaNdakkAl – on seeing him  
+malgum – flowing abundantly  
+nIr – having the nature  
+punal – having water  
+padappai – gardens  
+irai – prey  
+thEr – searching for  
+vaN siRu kurugE – pleasing to the eyes and young kurugu  
+malgum – abundant  
+nIr – having tears  
+kaNNERku – me who is having (teary) eyes  
+Or vAsagam – a sentence (a message)  
+koNdu – taking from me  
+aruLAy – help me by informing him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh young kurugu who searches for prey in gardens which have abundance of water and who is pleasing to eyes! When you see emperumAn who has exclusive relationship with everyone to protect everyone and who with great desire himself removes the hurdles and fulfills the desires of the (people in the) worlds without their expecting so, you give him the message taken from me who is with tearful eyes. nArAyaNan indicates antharyAmithvam (being the in-dwelling super-soul of everyone) and samudhrasAyithvam (lying down in the causal ocean). As said in thiruvAimozhi 8.10.3 “siRu mA manisar” (AchAryas with small form but great characteristics), AchAryas forms being small is highlighted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+AzhwAr says to some kurugus to inform emperumAn “bhagavAn who is most merciful, forgives the offenses of all jIvAthmAs, removes what is unfavourable for them and protects them in a friendly manner. Why can’t he forgive my mistakes and accept me and mingle with me?” and requests them to get the response from him.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nalgi* – While protecting his vibhUthi (wealth), instead of doing it as a duty, he does it as a desirable result for himself. Just like I have so much attachment towards emperumAn, he has so much attachment towards his subjects.
+- *thAn* – without their expecting, he himself is going and protecting them.
+- *pozhil Ezhum* – pozhil generally means bhUmi. Here it is indicates all fourteen layers where the seventh layer from the top-down is Earth. It can also indicate Earth which has seven islands.
+- *nalgiththAn kAththaLikkum …* – *nalgi* – Since all of these worlds are considered as emperumAn‘s body, just like one will take care of his body with great desire, emperumAn too takes care of these worlds with great care. *nalgi* means snEham (with desire) as well as srushti (creation). When the entire creation was in subtle state, who requested him to transform it to gross/manifested state (these worlds etc)? It was out of his own desire he does these. “*kAththu*” and “*aLikkum*” both mean protection – these are explained in context of the two meanings of nalgi.
+  - When *nalgi* is considered as snEham – *kAththu* means anishta nivruththi (removing the unfavourable aspects) and *aLikkum* means ishta prApthi (fulfilling the favourable aspects).
+  - When *nalgi* is considered as srushti – After creating the worlds, emperumAn sustains them and also consumes them in the end to protect them safely. Here *kAththu* means samhAram (where he protects everything by absorbing them within himself) and *aLikkum* means sthithi (sustenance).
+- *vinaiyERkE nalgaththAnAgAdhO* – (*nalgi – srushti*) When the worlds were not present (they were in subtle state), you created them. But after creating, we start accumulating karma (good and bad) – should you give up on us citing such karma? (*nalgi – snEham*) Should you not protect your dependents? When you are protecting everyone, why not protect your spouse (me) as well?
+- *nAraNanaik kaNdakkAl* – He is the ultimate controller of the existence etc., of all jIvAthmAs. He is the prakAri (substratum) and everything else is prakAram (attributes/forms). Even if one AthmA is not protected, it is a loss to him. This is the meaning of the title “nArAyaNa”. Go and ask him “We thought this name referred to you as per yaugika (etymological meaning) as well as rUdi (general prevalence) meanings. But, is this like cactus having the name ‘mahAvruksha’ (great tree – when it is really neither huge nor useful)?” \[The name nArAyaNa is asAdhAraNa (most-distinct) and is only applicable for srIman nArAyaNan or vishNu – no other dhEvathA can claim that name, because only emperumAn fulfills both yaugika and rUdi principles. For example: mahEshwara indicates rudhran by rUdi (general prevalence), but srIman nArAyaNan by yaugika (etymological meaning) since he is the only supreme controller\].
+- *malgu nIr punal padappai* – garden having abundance of water. your action is for the benefit of others…
+- *irai thEr* – Searching for a prey that is suitable for the female companion. Like it is said in periya thirumozhi 5.1.2 “*puLLup piLLaikku irai thEdum*” (searching for fish to feed the hatchling) – though big fish are passing by, its waiting for small fish that will fit in the hatchling’s mouth.
+- *vaN siRu kurugE* – kurugu is vaNdAnam or koyyadinArai (types of stork). vaNmai – beauty, generosity. You are generous unlike emperumAn who is feasting (enjoying) while I am starving (suffering) here in separation. Hopefully, your are not like him.
+- *malgu nIrk kaNNERku* – My eyes are also filled with water (tears) and they look like beautiful fish (which attract storks). Teary eyes is parAngusa nAyagi‘s identity it seems. While being together, her eyes are filled with joyful tears and in separation they are filled with sorrowful tears.
+- *Or vAsagam koNdu* – Just pass my message to him. parAngusa nAyagi is fearful of emperumAn rejecting her. But she just wants a reply from him – whether it is yes or no. In siRiya thirumadal, thirumangai AzhwAr says “*thArAn tharum enRu iraNdaththil onRadhanai*” (he will say yes or no – either way). ANdAL says in nAchchiyAr thirumozhi 13.9 “*meymmai solli mugam nOkki vidaidhAn tharumEl miga nanRu*” (Even if he looks at me and says “I dont want you”, that is very much acceptable – at least at that time he will look at me and I will try to convince him in other ways). nammAzhwAr himself says in thiruvAimozhi 4.7.3 “*pAvi nI enRu onRu sollAy*” (Even if you accuse me as a sinner – just open your mouth and speak to me something).
+- *aruLAyE* – bless me – When she considers herself as sIthA pirAtti, these birds as her messenger and the result they bring is bhagavath vishayam, then she has to speak to these birds respectfully. bhattar was informed “*nambi ERuthiruvudaiyAn dhAsar thirunAttukku nadandhAr*” (nambi ERuthiruvudaiyAn dhAsar left/walked to paramapadham). He was startled and then replied “*avar srIvaishNavargaLudan parimARumpadikku, thirunAttukku ezhundharuLinAr ennavENum kAN*” (for the way he interacted with other srIvaishNavas, you should say ‘he ascended to paramapadham’ in a venerable way) \[srIvaishNavas should speak to other srIvaishNavas with great respect/reverence irrespective of their age, birth, wealth, intelligence etc\].
+</details>
 </details>
 </details>

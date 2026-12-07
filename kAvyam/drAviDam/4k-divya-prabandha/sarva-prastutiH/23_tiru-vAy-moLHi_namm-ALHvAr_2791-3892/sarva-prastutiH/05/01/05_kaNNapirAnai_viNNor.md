@@ -1,7 +1,6 @@
 +++
 title = "०५ कण्णपिरानै विण्णोर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३७ - ०५</summary>
 
 कण्णपिरानै विण्णोर् करुमाणिक्कत्तैयमुदै,  
@@ -14,7 +13,7 @@ title = "०५ कण्णपिरानै विण्णोर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[कृष्णमुपकारकं|कृष्णम् उपकारकं]] दिविषदां [[नीलमाणिक्यममृतम्|नील-माणिक्यम् अमृतम्]], [[उपगम्यापि|उपगम्यापि]] [[नोपगन्तु ं|नोपगन्तुं]] शक्नोमि [[मध्य एकस्मिन्|मध्य एकस्मिन्]] शरीरे निधाय । दृढं [[सम्यग्बध्वा|सम्यग्-बद्ध्वा]] [[बहु- कृतपापदृढरज्जुभिः|बहु-कृत-पाप-दृढ-रज्जुभिः]], [[मांसाद्यविदितमाच्छाद्य|मांसाद्य्-अविदितम् आच्छाद्य]] मां [[गमनयोग्यं|गमन-योग्यं]] स्थापितवान् बहिर् एव ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ O lord, you are the only one: Save me:
 श्रीकृष्णावतारियाद सर्वेश्वरनन्नु, नित्यसूरिगळ मत्तु देवतॆगळ माणिक्यदन्थ श्रेष्ठ अन्तरङ्ग वस्तुवन्नु, दिव्यामृतवन्नु, समीपिसियू आश्रयिसलारदवनागिद्देनॆ. नडुवॆ ऒन्दु देहदल्लि नन्नन्निट्टु, दृढवागि अद्दुवन्तॆ \(मुळुगुवन्तॆ\) कट्टि हाकि, अनेक बगॆय कर्मगळॆम्ब बलवाद हग्गदिन्द आद हुण्णन्नु, काणदॆ इरुवन्तॆ, कट्टि \(मरॆमाडि\), नन्नन्नु हॊरगिन विषयगळल्लि होराडुवन्तॆ माडिद्दी. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 न कृष्णम् उपकारकं त्रि-दश-नील-रत्नं सुधां
 गतो दृशि मनो-गतं किम् अपि वर्ष्म कृत्वान्तरा ।
@@ -99,13 +98,13 @@ But full of dirt within and in blinding ignorance rendered weak.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 त्वम् 'मलिनम्' इति किं वदसि ? [[इदमित्याह|इदम् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 दिविषदां [[नीलमाणिक्यम्|नील-माणिक्यम्]] - [[कृष्णमुपकारकम्|कृष्णम् उपकारकम्]] - अमृतम् - दिविषदां [[नील- माणिक्यमित्यारभ्य|नील-माणिक्यम् इत्य् आरभ्य]] । 'तद्विप्रासो विपण्यवो जागृवांसः समिन्धते' (शु॰ यजु॰ ३४.४४) (शु॰ यजु॰ ३४.४४)[^1_5_1] [[इत्युक्तप्रकारेण|इत्य् उक्त-प्रकारेण]], नित्य-[[सूर्यनुभाव्यविग्रह|सूर्य्-अनुभाव्य-विग्रह]]-सौन्दर्यं मम उपकर्तुं [[कृष्णरूपेणागत्यावतीर्णवन्तम्|कृष्णरूपेणागत्यावतीर्णवन्तम्]] । अमृतम् - [[एव- मवतीर्य|एवम् अवतीर्य]] [[स्वभोग्यतामिमरमन्वभावयत्|स्वभोग्यताम् इतरम् अन्व्-अभावयत्]] । [[उपगम्यापीत्यादि|उपगम्यापीत्यादि]] - [[प्राप्यवाप्राप्तानां|प्राप्याप्राप्तानां]] [[गण- नायामन्तरभवम्|गणनायाम् अन्तरभवम्]] । [[अयमुपगम्येति--जातं|अयम् उपगम्येति - जातं]] [[ज्ञानलाभमभिप्रेत्य|ज्ञान-लाभम् अभिप्रेत्य]] ; [[उपगन्तु ं|उपगन्तुं]] न शक्नोमीति वदति - [[शरीरसम्बन्धेनावस्थितिम्|शरीर-सम्बन्धेनावस्थितिम्]] । [[मध्य एकस्मिन्|मध्य एकस्मिन्]] शरीरे निधाय - आत्मनो ऽचित्-संसर्ग-स्थानादित्वे ऽपि, [[मध्य एकस्मिन्|मध्य एकस्मिन्]] शरीर [[इत्याह--|इत्य् आह -]] [[तस्योपाधिकत्वेन|तस्योपाधिकत्वेन]] भानात् । शुक्तिस्थायाः मुक्तायाः स्वर्णस्य च मल-सम्बन्धस्य प्रथमसमयं [[केऽपि|के ऽपि]] न जानन्ति, [[पश्चान्निवृत्तिदर्शनादा-|पश्चान् निवृत्ति-दर्शनाद् आ]]गन्तुकत्वं ज्ञायते ; तथैव - [[भगवत्समाश्रयणेन|भगवत्-समाश्रयणेन]] [[निवृत्तिदर्शनादस्यागन्तुकत्वं|निवृत्ति-दर्शनाद् अस्य आगन्तुकत्वं]] ज्ञायते । [[राज- पुत्रस्य|राज-पुत्रस्य]] [[मार्गगमनसमये|मार्ग-गमन-समये]] [[भिल्लाक्रान्तस्य[^1_5_3]|भिल्लाक्रान्तस्य[^1_5_3]]] [[स्वस्मिन्|स्वस्मिन्]] भिल्ल-प्रतिपत्तिं कुर्वतः स्थितिर् इव, चेतनस्य देहे ऽहं-बुद्धिं '[[देवोऽह' मिति|देवो ऽहम्’ इत्य्]] कुर्वतः स्थितिः । दृढं [[सम्यग्बधवा|सम्यग्-बद्ध्वा]] - [[अविद्यादि-|अविद्यादि-]]दृढतया [[सम्यग्बध्वा|सम्यग्-बद्ध्वा]] । [[बहुकृतपापेत्यादि|बहुकृतपापेत्यादि]] - स्वयं बहुविधैः कृतैः पाप-रूपैर् [[पापरूपैर्ह ढैः|पाप-रूपैर् दृढैः]] पाशैर् दृढं [[बध्वा|बद्ध्वा]] । [[मांसाद्यविदितमाच्छाद्य|मांसाद्य्-अविदितम् आच्छाद्य]] [[चर्मणाऽऽच्छाद्य|चर्मणाच्छाद्य]] [[समीकरणदारुणा[^1_5_4]|समीकरणदारुणा[^1_5_4]]] [[समी-|समी-]]करण-कौशल्येन [[भ्रमयोग्यताssपादिता|भ्रम-योग्यतापादिता]] एतावद् विना, [[अन्तः प्रदेशस्य|अन्तः-प्रदेशस्य]] बाह्यत्वे काकेभ्यो [[रक्षण- मेव|रक्षणम् एव]] व्यापारः स्यात् । माम् - स्व-रक्षणे ऽशक्तम् अप्राप्तं च माम् । [[गमनयोग्यं|गमन-योग्यं]] स्थापितवान् बहिर् एव - एकान्त-भोगार्थम् आगतायाः स्वामिन्याः अशोकवनिकायां स्थितिर् इव भासते, स्वरूप-ज्ञानोत्पत्त्यानन्तरं देहे स्थितिः । बहिर् एव त्वद्-गुण-संचार-रहिते संसारे - स्थापितवान् । [[गमनयोग्यं स्थापितवानिति|गमन-योग्यं स्थापितवान् इति]] - [[स कृतवानिति|स कृतवान् इति]] वदति, स्वस्य स्वरूपवद् 'कर्म अप्य् तत्-परतन्त्रम्' इति जानन् [[परमवैदिकत्वात्|परम-वैदिकत्वात्]] ॥ ५ ॥
 
@@ -120,7 +119,7 @@ But full of dirt within and in blinding ignorance rendered weak.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे सूरे ! आप यह क्या कह रहे हो ? भगवान् के यह पूछने पर, श्रीसूरि, अपने अभिप्राय को इस गाथा से व्यक्त कर रहे हैं ।
 
@@ -192,5 +191,96 @@ But full of dirt within and in blinding ignorance rendered weak.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In this song, the Āḻvār expatiates on the heinous material contacts, referred to in the previous song. In the first two lines, he draws a picture of God-head, with melting tenderness, while, in the next two lines, he speaks of his own inglorious material shackles, with great abhorrence. Neatly cloaked outside, this body is but a bundle of guts and glands, blood and bones, nerves and muscles, dirt and delivery. But for the skin outside, it would become an easy prey to the greedy crows and man’s whole occupation would then be to keep off the crows from pecking at the human flesh. This body stands as a big barrier between the Āḻvār and the Lord and therefore it is that the Āḻvār lustily pleads for its removal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr mercifully and clearly explains that his fault is prakruthi sambandham (relation to material realm).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr saying to emperumAn “You are the one who bound me into the prakruthi” and explaining that eradication of such relationship with material realm is fully at emperumAn’s disposal.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – Having incarnated as krishNa  
+pirAnai – favouring the advice with regard to the upAyam (means) (as in “*mAm Ekam SaraNam vraja*“)
+
+(those who surrendered)  
+viNNOr – that which is attractive and seen by nithyasUris (eternally free souls of paramapadham)  
+karu mANikkaththai – letting them enjoy the distinguished form  
+amudhai – you who are eternally enjoyable  
+naNNiyum – though I remain situated close to you by the knowledge given by you
+
+(due to not having the enjoyment)  
+naNNa killEn – remained like those who have not attained you;
+
+(the reason for that is)  
+naduvE – staying in between (to not have the connection with the AthmA and you who are opposite of all faults, to push away both)  
+Or – a  
+udambil – in body  
+ittu – placing and establishing the connection  
+pala – in many ways  
+sey – to be performed due to the bondage in body  
+vinai – karmas  
+val kayiRRAl – with strong ropes (bondage)  
+thiNNam – to be firm  
+azhundha – difficult to examine  
+katti – tie  
+puNNai – external faults  
+maRaiya – to conceal  
+varindhu – surrounding forever  
+ennai – me (who is incapable and unsuitable to remove this bondage)  
+puRamE – samsAram which is external to you and is filled with superficial pleasures  
+pOra – to go  
+vaiththAy – placed me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even after remaining close to you by the knowledge given by you who incarnated as krishNa, who are favouring the advice with regard to the upAyam and who are letting those who are surrendered to the eternally enjoyable you to enjoy the distinguished form which is attractive and seen by nithyasUris, I remain like those who have not attained you; (the reason for that is) you have placed me in between in a body and established the connection, tied me with strong ropes in karmas which are to be performed in many ways due to the bondage in body, to be firm in that body, are concealing the external faults, are surrounding me forever and are placing me to go into samsAram which is external to you and is filled with superficial pleasures. AzhwAr implies that “If you desire, you can release me from this bondage”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viNNOr karu mANikkaththai …* – Oh you who appeared as krishNa to present to me,  the form which is enjoyed by nithyasUris, as said in SrIvishNu sUktham “*thadhviprAsOvipanyavO jAgruvAmsasamindhathE*” (in that paramapadham, the wisest and those who are always engaged in praising you are carefully present and are shining)!
+- *amudhai* – by incarnating, he made AzhwAr enjoy his sweetness.
+- *naNNiiyum …* – Though I have attained him, I am counted among those who have not attained him. Here, AzhwAr indicates his gyAna lAbham (acquiring pure knowledge) as attainment of emperumAn; and he indicates his presence in this material body as non-attainment of him.
+- *naduvE oru udambil ittu* – As AzhwAr observes the unnatural aspect of this body, he says that he acquired it in-between, though AthmA‘s relationship with achith is since anAdhi (time immemorial, without a beginning). For the pearl and gold in its shell, no one knows when they became dirty, yet as it is seen that the dirt is removed at some point, we understand that “the dirt” is unnatural; similarly, as we see that by surrendering unto bhagavAn the connection with material realm is eradicated, the connection with material nature appears to be “unnatural” \[though AthmA and achith have been together thus far\]. As a prince who becomes lost in a forest, and found and raised by a hunter, will consider himself to be a hunter too, chEthana (AthmA – sentient being) will consider the body to be self and think himself as “*dhEvOham*” (I am dhEva) etc.
+- *thiNNam azhundhak katti* – Keeping it firmly tied by avidhyA (ignorance) etc.
+- *pala sey vinai …* – Keeping it bound to the strong ropes , that is, the karmas which are performed in many ways.
+- *puNNai maRaiya varindhu* – Like a ditch which is covered with hay, and placed with a plank on top with decoration \[similarly, the body is covered with nice layer of skin\]. Without such decoration, if that which is inside gets exposed, one will not have time to drive away the crows which come to feast on it.
+- *ennai* – me who am incapable and unsuitable to save the self.
+- *pOra vaiththAy puRamE* – Being in this \[material\] body after acquiring svarUpa gyAnam (true knowledge) appears to AzhwAr like sIthA pirAtti’s case, where she went along with SrI rAma to enjoy in seclusion with him, but ended up in aSOka vanam (in lankA) on her own.
+- *puRamE* – You placed me in samsAram where your qualities are not well known. AzhwAr being parama vaidhika (fully faithful towards vEdham), tells “emperumAn placed him in samsAram”, as he considers his karma also to be fully under emperumAn’s disposal, as his \[AzhwAr’s\] svarUpam is.
+</details>
 </details>
 </details>

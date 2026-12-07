@@ -1,7 +1,6 @@
 +++
 title = "०१ उयर्व् अऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९१ - ०१</summary>
 
 उयर्व्+++(=औन्नत्य)+++-अऱव्+++(=इल्लाद)+++ उयर्-नलम्+++(=गुणम्|आनन्द)+++ उडैयवऩ् यवऩ् अवऩ्,  
@@ -43,9 +42,10 @@ Worship his shining feet that take away all sorrows.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीमानप्रमेय निरतिशयमहान मूर्तिः प्रभावा  
-दज्ञानध्वानभानुर्मतिविनतिकरो नित्य रीन सेव्यतॆ । ज्योतिस्तं परं तत्सकलजनिजुषां सर्वसन्तापहारि श्रीशस्याव पादाम्बुजयुगळॆ महो! मानस! त्वं भजेथाः  
-वुळ्ळ
+श्रीमान् [[अप्रमेय|अप्रमेयो]] निरतिशय-महान् मूर्तिः प्रभावाद्  
+[[अज्ञानध्वानभानुर्मतिविनतिकरो नित्य रीन सेव्यतॆ|अज्ञान-ध्वान्त-भानुर् मति-विनति-करो नित्य-सूरीन्द्र-सेव्यः]] ।  
+ज्योतिस् तं परं तत् सकल-जनि-जुषां सर्व-सन्ताप-हारि  
+[[श्रीशस्याव|श्रीशस्यैव]] पादाम्बुज-[[युगळॆ|युगळं]] महो ! मानस ! त्वं भजेथाः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -656,7 +656,7 @@ My mind, lift yourself up to the dazzling, *distress-dispelling* feet of the One
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:1. The Lord Śrīman Nārāyaṇa possesses the auspicious qualities**
 
@@ -1005,14 +1005,9 @@ Finally, the crux of this verse is placed. Through it, it is authoritatively den
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ ऎ मनने-नन्न मनस्से, उयर्वु-(इतरर) उच्छायवु, अर-नशिसुवन्तॆ, उयर् - (वाक्सिगू, मनस्सिगू गोचरवागदन्तॆ) उच्छायवन्नु पडॆद, नलम् आनन्नवन्नु, उयर्व पडॆदिरुववनु, यर्व-यारो, अर्व-आ (पुराणप्रसिद्धनाद) भगवन; मयवु अज्ञानवु, अर-नशिसुवन्तॆ मदिनलमज्ञानभक्तिगळन्नु, अरुळिन- (तन्न कारुण्यदिन्द) अनुग्रहिसिदवनु यर्व-यावनो, अर्व अवन; 
-a 
-8 
-अयवु अरुम्-स्कृतियिल्लद, अवर‌ र्क-नित्यसूरिगळिगॆ, अधिपति- नायकनादवनु, यवः - यावनो, अर्व-अवन ; तुयर्-दुःख वन्नु, अरु - ध्वंसमाडतक्क, शुडर् - (नित्यवाद दिव्य तेजस्सुळ्ळ, अडि-पादगळन्नु, तॊळुदु - (मनोवाक्कायगळिन्द) भजिसि, ऎळु- उद्बविसु.
+**प्र॥** ऎ मनने-नन्न मनस्से, उयर्वु-(इतरर) [[उच्छायवु|उच्छ्रायवु]], अर-नशिसुवन्तॆ, उयर्-(वाक्सिगू, मनस्सिगू गोचरवागदन्तॆ) [[उच्छायवन्नु|उच्छ्रायवन्नु]] पडॆद, नलम्-[[आनन्नवन्नु|आनन्दवन्नु]], उयर्व-पडॆदिरुववनु, यर्व-यारो, अर्व-आ (पुराण-प्रसिद्धनाद) [[भगवन|भगवन्तनु]]; [[मयवु|मयर्वु]]-अज्ञानवु, अर-नशिसुवन्तॆ, मदिनलम्-[[अज्ञानभक्तिगळन्नु|ज्ञान-भक्तिगळन्नु]], अरुळिन-(तन्न कारुण्यदिन्द) अनुग्रहिसिदवनु, यर्व-यावनो, अर्व-अवने; [[P8]] [[अयवु अरुम्-स्कृतियिल्लद|अयर्वु अरुम् - विस्मृतियिल्लद]], [[अवर‌ र्क|अमरर्क्कु]]-नित्यसूरिगळिगॆ, अधिपति-नायकनादवनु, यवः-यावनो, अर्व-अवने; तुयर्-दुःखवन्नु, अरु-ध्वंसमाडतक्क, शुडर्-(नित्यवाद) दिव्य-तेजस्सुळ्ळ, अडि-पादगळन्नु, तॊळुदु-(मनोवाक्कायगळिन्द) भजिसि, ऎळु-[[उद्बविसु|उज्जीविसु]].
 
-(तात्सर)-ऎलै (नन्न) मनस्से ! अप्रमेयवाद माहात्म 
-निरतिशयानन्द मूर्तियागियू, अज्ञानात्मकारध्वंसकनागि दिव्य तेज प्रभावदिन्द चेतनरिगॆ ज्ञानभक्तादिगळन्नु अनुग्रहिसुव वनागियू, विस्कृति (ज्ञानसङ्कोच) लेशवू इल्लद दिव्य ज्ञानवुळ्ळ नित्यसूरिगळिगॆ नायकनागियू इरुव परन्त-परञ्ज्योति-ऎन्दु प्रसिद्धनाद श्रीयःपतियाद भगवन सर्वचेतन सापहरवाद 
-पादारविन्दगळन्ने भजिसि उल्लेखिसु.
+**([[तात्सर|तात्पर्य]])**- ऎलै (नन्न) मनस्से ! अप्रमेयवाद माहात्म्य निरतिशयानन्द-मूर्तियागियू, [[अज्ञानात्मकारध्वंसकनागि|अज्ञानान्धकार-ध्वंसकनागि]] दिव्य-तेजः-प्रभावदिन्द चेतनरिगॆ ज्ञान-भक्त्यादिगळन्नु अनुग्रहिसुववनागियू, [[विस्कृति|विस्मृति]] (ज्ञान-सङ्कोच) लेशवू इल्लद दिव्य-ज्ञानवुळ्ळ नित्य-सूरिगळिगॆ नायकनागियू इरुव [[परन्त-परञ्ज्योति|परं तत्त्व - परञ्ज्योति]]-ऎन्दु प्रसिद्धनाद श्रीयःपतियाद [[भगवन|भगवन्तन]] [[सर्वचेतन सापहरवाद|सर्व-चेतन-सन्ताप-हरवाद]] पादारविन्दगळन्ने भजिसि [[उल्लेखिसु|उज्जीविसु]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -1046,5 +1041,198 @@ a
 [^sm_01_01_1]:  “na sampadam samāhare vibhatām vinivartane, samartho dhriśyate kaścit tam vinā puruottamaṃ.”
 
 \(iv\) *Rid of ignorance*: Clear-cut knowledge, absolutely free from non-apprehension (*ajñāna*) or the error of mistaking the body for the soul, wrong apprehension (*anyatha-jñāna*) or the error of owing allegiance to other than the Supreme Lord (minor deities) and ‘*viparita-jñāna*’ (mis-apprehension or inverted apprehension), the error of thinking that the individual soul is the independent master and can enjoy itself (like the *kaivalya* class) whereas it is the sole servitor of the Lord, in whom vests the inviolable right to enjoy the former—such blemishless knowledge was dowered on the saint by the Lord’s free Grace—an act of Grace galore!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P58]] उयर्वऱ उयर् नलम् उटैयवऩ् यवऩ् अवऩ्  
+मयर्वऱ मति नलम् अरुळिऩऩ् यवऩ् अवऩ्  
+अयर्वऱुम् अमरर्कळ् अतिपति यवऩ् अवऩ्  
+तुयरऱु चुटर् अटि तॊऴुतु ऎऴु ऎऩ् मऩऩे!  
+
+urarvaRa uyar nalam uDaiyavan yavan avan mayarvaRa mati nalam aruLinan yavan avan ayarvaRum amarargaL adhipati yavan avan tuyar aRu SuDar aDi tozhudu ezhu en mananE!
+
+en mananE! uyarvaRa uyar nalam uDaiyavan yavan avan, mayarvaRa mati nalam aruLinan yavan avan, ayarvaRum amarargaL adhipati yavan avan, tuyar aRu SuDar aDi tozhudu ezhu.
+
+nis-sIma udyat guNatvAt - nis-sIma = unlimited, udyad-guNatvAt - having superior guNa-s; One Who has unlimited kalyANa guNa-s (uyarvaRa uyar nalam uDaimai). 'mayarvaRa mati nalam aruLudal' and 'amarargaL adhipatiyAi iruttal' are additional guNa-s sung in this pASuram, but the guNa that svAmi DeSikan has chosen as the principal guNa that goes to support the guNa of paratvam at the higher level is 'uyarvaRa uyar nalam uDaiyavan', or nis-sIma udyat guNavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+nammAzhwAr enjoys the most glorious bhagavAn fully and out of great devotion caused by such experience, reveals his experience to others.
+
+**Highlights from nanjIyar‘s introduction**
+
+bhagavAn srIman nArAyaNan who is opposite to all defects and the abode of all auspicious qualities, being the master of nithyasUris (in paramapadham), out of his unconditional grace, blessed nammAzhwAr with pristine knowledge and devotion towards him. Being blessed, nammAzhwAr starts engaging in service of such bhagavAn. Thus, at the beginning of the prabandham itself, (auspicious aspects such as ) the object of glorification and reverential bowing down are highlighted.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In this pAsuram, the summary of the first padhigam (decad) is explained. In this first pAsuram, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of emperumAn, are revealed. Having said so, nammAzhwAr directs his heart to always serve such emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Very similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr first highlights the 3 main favours which are done by emperumAn towards him. First emperumAn favoured AzhwAr by showing his true nature of being filled with auspicious qualities. Then, even though AzhwAr did not have anything on his side, emperumAn blessed him with divine knowledge and devotion towards him out of his causeless mercy. Then he showed that he is the master of nithyasUris. Being favoured like this, AzhwAr directs his heart to come and serve him eternally.   
+
+AzhwAr asks his heart to bow down to bhagavAn to be uplifted. When a river starts flooding nearby fields, the trees which stay still will be uprooted while the plants etc., which bend and tackle the flood, will survive. In the same way, after understanding the glories of bhagavAn, if one bows down in front of him, he will be uplifted.
+
+Just like lakshmaNa said he is overwhelmed with srI rAma’s auspicious qualities and became a servant to him, AzhwAr also reveals his attachment towards emperumAn and thus becoming a servant to him.
+
+Since, bhagavAn showed his auspicious qualities to AzhwAr to win him, over AzhwAr too engages in glorifiying bhagavAn‘s auspicious qualities right in the beginning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyarvu – greatness (as explained in thaiththirIya upanishath – Anandhavalli)  
+aRa – non-existing  
+uyar – unexplainably high  
+nalam – that bliss  
+udaiyavan – being the one who has  
+yavanavan – one who is famously explained in authentic scriptures  
+mayarvu – ignorance (samsaya – doubt, viparyaya  – error etc)  
+aRa – be destroyed  
+madhinalam – true knowledge and devotion  
+aruLinan – blessed (out of own mercy)  
+yavanavan – one who is ancient  
+ayarvu – forgetting nature  
+aRum – does not have  
+amarargaL – nithyasUris who eternally enjoy bhagavAn  
+adhipathi – infinite (unchallengable) master  
+yavan – one  
+avan – his  
+thuyaraRu – removes the sufferings (of the dependants)  
+sudar – eternal radiance  
+adi – to the divine feet  
+thozhudhu – performing the act that fits a servant (as explained in badhdhAnjali putA: – ones who are with folded hands)  
+en mananE – oh my mind!  
+ezhu – rise and be uplifted
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my mind! Bow down with folded hands at the lotus feet of emperumAn and be uplifted. emperumAn is the famous one highlighted in authentic scriptures  as one who has unexplainable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
+
+In the first line, “*nalam*” indicates the unlimited bliss or those auspicious qualities which lead to the unlimited bliss of bhagavAn . In the second line, “*nalam*” indicates devotional friendship with bhagavAn.
+
+Each line ending with “avan” in the end is joined with the last line and explained as well. i.e., Oh mind! bow down at the lotus feet of the one who is filled with auspicious qualities and be uplifted. Oh mind! bow down at the one lotus feet of the who bestowed me true knowledge and devotion and be uplifted. Oh mind! bow down at the one lotus feet of the who is the master of nithyasUris and be uplifted.
+
+Also, this pAsuram reveals the essence of thirumanthram. praNavam which reveals the master-servant relationship between paramAthmA and jIvAthmA is explained in first line as it explains bhagavAn being supreme to everyone, nama: – he being upAyam is explained by the second line as it explains bhagavAn bestowing true knowledge/devotion to AzhwAr and finally nArAyaNAya is explained in the 3rd and 4th lines – the ultimate goal of paramapadham (3rd line) and kainkaryam (4th line).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+AzhwAr instructs his mind to engage in all types of kainkaryam at all places in all ways to bhagavAn and be uplifted. bhagavAn is explained as having unlimited auspicious qualities such as bliss etc. He unconditionally and mercifully blessed AzhwAr with divine blemishless knowledge and triggered great devotion towards his lotus feet. bhagavAn is explained as the master of the infiinte divine souls in paramapadham such as Adhi sEshan, vishwaksEnar, garudAzhwAr et al who never fall from their position and already showering his mercy towards such nithyasUris.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+- *uyarvaRa uyarnalam udaiyavan* – Just like in the presence of Sun, the stars do not shine, in comparison to bhagavAn‘s glories, others’ glories do not shine at all.
+- *madhinalam* – bhakthirUpApanna gyAnam – knowledge enriched with devotion or knowledge matured into devotion.
+- *amarargaL* – usage of plural indicates that there are infinite nithyasUris.
+- *thuyaraRu sudaradi* – Is there agony for the lotus feet themselves? Yes – they consider the agony of the ones who are surrendered as their own and remove that agony.
+- Why is AzhwAr asking to worship the lotus feet instead of bhagavAn himself? Just like a nursing child will look for the mother’s bosom, adiyavan (dhAsa – servitor) will look for the lotus feet of the master.
+- Many arguments such as “brahmam is sath only without any attributes” (auspicious qualities in the first line) and “the difference between jIvAthmA and paramAthmA is artificial, on liberation they will become one” (master of nithyasUris explained in the third line) are defeated easily and AzhwAr‘s sidhdhAntham \[philosophy\] is established.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+This reflects nampiLLai‘s vyAkyAnam mostly.
+
+- *amararagaL* – ones who are immortal. For them death means separation from bhagavAn – there is no other death for them.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyaravaRa uyarnalam* – When thaiththirIya upanishath started enjoying bhagavAn‘s auspicious qualities, it could not even fully enjoy a single quality named “Anandham” (bliss) and declared “*yathO vAchO nivarthanthE*“. Each quality of emperumAn is infinitely great. ALavandhAr explains that bhagavAn‘s greatness over all other entities is clearly explained here.
+- *udaiyavan* – These qualities are natural for bhagavAn instead of being accidental (acquired). kUraththAzhwAn explains to piLLai piLLai AzhwAn that AzhwAr establishes bhagavAn‘s auspicious qualities right upfront and easily defeats the ones who claim he is nirguNam (without any qualities – according to them).
+- *yavan* – that most famous and established personality. The personality on whom these auspicious qualities are naturally and fittingly visible. This means bhagavAn by nature is great and does not depend on his qualities to prove his greatness. On the other hand, this also means that bhagavAn who is with such great auspicious qualities.
+- *mayarvaRa* – removing the agyAnam (ignorance) completely. agyAnam is of 3 categories
+  - gyAna anudhaya (no knowledge at all) –  dhEhAthma abhimAnam – considering body as the soul. This means, there is no knowledge about jIvAthmA and considering the body itself as everything.
+  - anyathA gyAnam – dhEvathAnthara sEshathvam – considering oneself as servitor of other dhEvathAs such as brahmA, rudhran, indhran et al.
+  - viparIdha gyAnam – svAthanthriyam (considering oneself as independant) and svabhOgyam (considering oneself as the enjoyer) like kEvalan (one who desires kaivalya mOksham).
+- *madhinalam* – some explain this as gyAnam and bhakthi. But bhattar explains this as gyAnam enriched with bhakthi (gyAnam matured as bhakthi). This bhakthi was blessed by bhagavAn himself and it induces kainkaryam to bhagavAn. When some ask embAr if AzhwAr was a prapanna or bhakthi yOga nishta, he replies “AzhwAr is a prapanna; but performs bhakthi to spend his time in this world”.
+- *aruLinan* – Being blessed by bhagavAn unconditionally, AzhwAr considers himself as asath (insentient) before being blessed.
+- *ayarvaRum …* – One who has a whole realm (parampadham) filled with devotees who cannot sustain themselves without bhagavAn’s mercy. nithyasUris are those who have no forgetfulness by the grace of bhagavAn; mukthAthmAs are those who were in samsAra before with forgetfulness but subsequently got relieved of the same during liberation, by the grace of bhagavAn.
+- *amarargaL* – the residents of paramapadham who cannot bear separation from bhagavAn. All of them look similar to bhagavAn – only in the grand assembly and by seeing his divine consorts and divine ornaments like srI kausthubam can bhagavAn be easily identified.
+- *adhipathi* – Though there are some similarities,  he is completely greater than they.
+- *thuyaraRu* – Previously AchAryas explained this as “*thuyaraRukkum*” (that which dispels the agony of others). emperumAnAr explained this as “*thuyaraRu sudaradi*” (the lotus feet which dispel the agony of bhagavAn). As explained in srI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu cha manushyANAm brusam bhavathi dhukkitha:*” (when his subjects suffered, srI rAma felt more agony than themselves) bhagavAn was in pain seeing AzhwAr‘s sufferings before, but seeing he has been blessed, his agony is dispelled.
+- *thozhudhu* – engaging in the devotional activity which is natural for the jIvAthmA considering the time lost in this samsAram since time immemorial.
+- *ezhu* – rise and be uplifted. From the state of “*asannEva sa bhavathi*” (thaiththirIya upanishath Anandhavalli – he is not even considered to be existing when he considers brahmam to be not existing), he became “*santhamEnam thathO vidhu:*” (thaiththirIya upanishath Anandhavalli  – others know him to be existing when he knows brahmam to be existing).
+- *en mananE* – now only AzhwAr is seeing himself. He relishes his relationship with his mind now having been blessed by bhagavAn. As explained in srIvishNu purANam 6.7.28 “*mana Eva manushyANAm kAraNam bandhamOkshayO:” (*For a man, his mind is the cause for both attachment to this world and liberation from this world).
+- Ones who claim that bhagavAn does not have guNam (qualities), vigraham (form), vibhUthi (wealth) are all defeated in this pAsuram itself. One need not explain the opponents case and defeat it. If ones own philosophy is explained clearly, that will easily defeat the opponents philosophy.
+- artha panchakam is explained in this pAsuram.
+  - prApyam – “bhagavAn” is explained by “*uyarvaRa uyarnalam udaiyavan – ayaravaRum amarargaL adhipathi*“
+  - [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) – “ignorance being dispelled” is explained by “*mayarvaRa*“
+  - sAdhanam (upAyam) – “bhagavAn is the means” is explained by “*aruLinan”*
+  - palam (upEyam) – “kainkaryam is the goal” is explained by “*thozhudhu ezhu*“
+  - jIvAthmA – “the pure soul who is the qualified person to pursue the goal” is explained by “*en mananE*“
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. In this, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of emperumAn, are revealed. Having said so, nammAzhwAr directs his heart to always serve such emperumAn.
+
+*uyarvaRa uyarnalam udaiyavan yavan avan*  
+*mayarvaRa madhinalam aruLinan yavan avan*  
+*ayarvaRum amarargaL adhipathi yavan avan*  
+*thuyaraRu sudarodi thozhudhezhu en mananE*
+
+Oh my mind! Bow down with folded hands at the lotus feet of emperumAn and be uplifted. emperumAn is the famous one highlighted in authentic scriptures  as one who has inexplicable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पहला पासुरम: इसमें असंख्येय कल्याण गुणों कि अस्तित्व, निर्हेतुक कृपा, नित्यसूरियों पर एकादिपत्यता, नित्य दिव्य मंगळ रूपों की धारणा इत्यादि एम्पेरुमान की सर्वेश्वर होनें की विषय को प्रकट करने वालि गुणों पर हैं. ऐसा कहने के बाद, नम्माळ्वार अपने हृदय को ऐसे एम्पेरुमान की हमेशा सेवा करने का निर्देश देते हैं।
+
+*उयर्वर उयर्नलं उड़ैयवन यवन अवन*
+
+*मयर्वर मदिनलं अरुळिनन यवन अवन *
+
+*अयर्वरुम अमररगळ अदिपति यवन अवन *
+
+*तुयरऱू सुडरडि तोळुदेळु एन मनने *
+
+ओह मेरे मन! एम्पेरुमान के चरण कमलों में हाथ जोड़कर प्रणाम करें और उत्थान करें। जो शास्त्रों में श्रेष्ट मानें जाने वाले अन्य विषयों को अस्तित्वहीन करनेवाले श्रेष्ठता के निवास मानें जातें हैं वें एम्पेरुमान हैं। मेरे अज्ञान को संपूर्ण रूप में अपने निर्हेतुक कृपा से मिटाकर सच्ची ज्ञान और भक्ति देनें वालें वें ही हैं। नित्यसूरिया जिन्की विस्मरण जैसे दोष न हो उनके सर्व स्वामी वें ही हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। ऎम्बॆरुमाऩिऩ् परत्वत्तैक् काट्टुम् कल्याण कुणङ्गळुडऩ् कूडियिरुप्पदैयुम्, तऩ् विषयत्तिल् कारणमिल्लामल् अवऩ् सॆय्द नऩ्मैयुम्, नित्यसूरिगळै आळ्वदैयुम्, अऴगिय तिरुमेऩियुडऩ् इरुप्पदैयुम् अऩुबवित्तु अप्पडिप्पट्ट ऎम्बॆरुमाऩिऩ् तिरुवडिगळिल् तॊण्डु सॆय् ऎऩ्ऱु तऩ् नॆञ्जुक्कुच् चॊल्लुगिऱार्।
+
+*उयर्वऱ उयर् नलम् उडैयवऩ् यवऩवऩ्*  
+*मयर्वऱ मदि नलम् अरुळिऩऩ् यवऩवऩ्*  
+*अयर्वऱुम् अमरर्गळ् अदिबदि यवऩवऩ्*  
+*तुयरऱु सुडरडि तॊऴुदॆऴॆऩ् मऩऩे।*
+
+मऱ्ऱ उयर्त्तिगळ् ऎल्लाम् ऒऩ्ऱुमिल्लामल् सॆय्युमळवुक्कु उयर्न्ददाऩ आऩन्दम् मुदलिय कल्याण कुणङ्गळैयुडैयवऩ्। सास्त्रत्तिल् परदॆय्वमागक् काट्टप्पट्ट अवऩ् ऎऩ्ऩुडैय अऱियामै मुऴुवदुम् अऴियुम्बडि इयऱ्कैयाऩ ञाऩम् मऱ्ऱुम् प्रेमत्तै ऎऩक्कु अरुळिऩाऩ्। अवऩ् मऱदि पोऩ्ऱ कुऱैगळ् इल्लाद नित्यसूरिगळुक्कुत् तलैवऩाऩवऩ्। नम् तुयर् पोगुम्बडि अवऩुडैय मिगवुम् ऒळिविडक्कूडिय तिरुवडिगळैक् कुऱित्तुत् तॊण्डु सॆय्दु, ऎऩ् मऩस्से! उज्जीवऩत्तैप् पॆऱ्ऱु ऎऴु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**१.पासुरम्- **ई पासुरदल्लि आऴ्वार् ऎंपॆरुमानिन प्राबल्यवन्नु हॊरपडिसुव ,ऎल्लॆ इल्लद अवन कल्याण गुणगळन्नु, बेषरत्तागिरुव अवन करुणॆ, नित्यसूरिगळ मेलॆ नियंत्रण, मत्तु मंगळकरवाद रूपवन्नु हॊंदिरुव ऎंपॆरुमाननिगॆ मात्रवे सेवॆयन्नु माडलु तन्न मनवन्नु(हृदयवन्नु) निर्देशिसुत्तारॆ.
+
+**उयर्वर उयर्नलम् उडयवन् ऎवन् अवन्  
+मयर्वर मदिनलम् अरुळिनन् ऎवन् अवन्  
+अयर्वरुम् अमरर्गळ् अधिपति ऎवन् अवन्  
+तुयररु सुडरडि तॊऴुदॆऴु ऎन् मनने!**  
+  
+ओ नन्न मनवे! ऎंपॆरुमानिन पादकमलगळल्लि शरणागि, उन्नतियन्नु पडॆदवनागु!  
+अविवरणीय श्रेष्ठतॆयन्नु ऎंपॆरुमान् मात्रवे हॊंदिरुववनु.अवन श्रेष्ठतॆय मुंदॆ बेरेनू श्रेष्ठवागिरलारदु ऎंदु अधिकृत धर्मग्रंथगळु हॊरपडिसुत्तवॆ. तन्न बेषरत्ताद करुणॆयिंद नन्न अज्ञानवन्नु नाशमाडि,ननगॆ निजवाद ज्ञान मत्तु भक्तियन्नु अनुग्रहिसिदवनु आ ऎंपॆरुमानने!मरवु इत्यादि दोषगळिल्लदिरुव नित्यसूरिगळिगॆ निर्विवाद नायकनु ऎंपॆरुमानने! ”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- **ई पाशुरमुलो भगवानुडि आधिपत्य गुणालनि वॆल्लडिचेसे अपरिमितमैन शुभ लक्षणालनु, अप्रतिबंतितमैन दय, नित्यसूरुल‌नु नियंत्रिंचुट मरियु नित्य मंगळ स्वरूपालनु विवरिस्तुन्नारु. अला चॆप्पिन पिदप, नम्माळ्वारुलु  तन हृदयान्नि नित्यमु अलांटि भगवानुडिनि सेविंचमनि निर्देशिस्तुन्नारु.
+
+उयर्वऱ उयर्‌ नलं  उडैयवन् यवन् अवन्  
+मयर्वऱ  मदिनलं अरुळिनन् यवनवन्  
+अयर्वऱुं अमरर्गळ्‌  अदिपति यवनवन्  
+तुयरऱु शुडरडि तॊळ्लुदॆळिन् मनने
+
+ओ ना मनसा! भगवान् पादपद्माल यंदु चेतुलु जोडिंचि नमस्करिंचि, उद्धरिंपबडु. ऊहकि अंदलेनंत गॊप्पतनमु उन्न भगवानुडि गुरिंचि प्रामाणिक ग्रंथाललो परि परि विधालुगा वर्णिंचारु. ना अज्ञानान्नि पूर्तिगा तॊलगिंचि तन अपारमैन कृपतो असलैन भक्ति ज्ञानालनु नाकु अनुग्रहिंचारु.  ए लोपालु लेनि नित्यासूरुलकि कूडा स्वामि अतडे.
+</details>
 </details>
 </details>

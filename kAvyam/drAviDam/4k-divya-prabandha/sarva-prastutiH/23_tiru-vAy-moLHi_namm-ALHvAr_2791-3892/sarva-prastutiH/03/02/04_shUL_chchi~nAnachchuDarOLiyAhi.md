@@ -1,7 +1,6 @@
 +++
 title = "०४ शूळ् च्चिञानच्चुडरॊळियाहि,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२७ - ०४</summary>
 
 सूऴ्च्चि ञाऩच् चुडरॊळि यागि,ऎऩ्ऱुम्  
@@ -33,7 +32,7 @@ and join your feet, living the good life of serving you:
 आवरिसिकॊण्डिरुव ज्ञानज्योतिय असाधारण तेजस्सागिरुववने, याव कालक्कूअभ्युदयवू नाशवू इल्लदन्तॆ ऎल्लॆडॆयल्लू तुम्बिकॊण्डिरुव नन्न तन्दॆये, बेरॆल्लियू ऎरगुवुदन्नु बिट्टु निन्न ऎरडु तिरुवडिगळ बळियल्लि बाळुवुदक्कागि नानु सेरुव बगॆयन्नु नन्न बळिगॆ बन्दु कृपॆमाडु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वावर्जन-दक्ष-[[धो|धी]]-द्युतिमय ! स्वामिन् ! सदा सर्वतः
 [[बुद्धिक्षत्ययुताभिपूर्ण|वृद्धि-क्षत्य्-अयुताभिपूर्ण]] ! भवतः प्रावण्यम् अन्यत्र मे ।
@@ -43,7 +42,10 @@ and join your feet, living the good life of serving you:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ज्ञानौज्ज्वल्य महानिधे ! मम विभो ! सर्वत्र च व्याप्तित- सम्पूर्णोऽसि सदाऽपि चाद्य दयया स्थित्वा मदग्रे वद । धन्योऽहन्तु कथं भवेयमनघस्सन्त्यक्तभावान्तर- स्त्वत्पादाम्बुजयुग्ममात्रशरणश्श्रीमन् ! मुरारे ! हरे ||
+[[ज्ञानौल्यमहानिधे|ज्ञानौज्ज्वल्य-महानिधे]] ! मम [[विभॆ|विभो]] ! सर्वत्र च व्याप्तितस्  
+[[समूर्णो७सि|सम्पूर्णो ऽसि]] सदाऽपि [[चद्य|चाद्य]] दयया [[स्थिता|स्थित्वा]] मद्-अग्रे वद ।  
+[[धन्य७सन्नु|धन्यो ऽहं तु]] कथं भवेयम् अनघस् [[सन्न भावान्तर|सन्त्यक्त-भावान्तरस्]]  
+[[तादामु जयुमात्र शरणर्म!|त्वत्-पादाम्बुज-युग्म-मात्र-शरणश् श्रीमन् !]] मुरारे ! हरे ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -189,13 +191,9 @@ And at your lovely pair of feet dwell (and revel.)
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र शू-ऎल्लवन्नू सुत्तिकॊण्डिरुव, नच्चुडर् - ज्ञान प्रभॆयुळ्ळ, ऒळ्ळॆ आकि- स्वयं प्रकाशस्वरूपनागि, ऎम्-यावागलू, ए-विकास, केडु सङ्कोचवू, इल्लि इल्लदन्तॆ ऎण- सर्वप्रदेशदल्लि निम्मन्न पूर्णवागि व्यापिसिरुव, ऎन्नाम् नन्न 
-द्वितीय दशक. 
-247 
-स्वामिये, म(निन्नन्नु हॊरतु) इतरवाद, ऎष्टु म-समस्त विषयगळल्ल, ताळ्मॆ प्रावण्यवन्नु, तवि‌नु बिट्टु, र्नि-निन्न, ताळ्-पादगळ, इ-युगळद, कि-कॆळगॆ, वाणि-बाळोणवन्नु, र्या-नानु, शेरुव-हॊन्दुव, वकै प्रकारवन्नु, वन्नु (नन्न मुन्दॆ बन्दु निन्तु, अरुळाय्-कृपॆयिन्द हेळु.
+**[[प्र|प्र॥]]** शू - ऎल्लवन्नू सुत्तिकॊण्डिरुव, नच्चुडर् - ज्ञान-प्रभॆयुळ्ळ, ऒळ्ळॆ आकि - स्वयम्-प्रकाश-स्वरूपनागि, ऎम् - यावागलू, ए - विकास, केडु - सङ्कोचवू, इल्लि - इल्लदन्तॆ, ऎण - सर्व-प्रदेशदल्लि, निम्मन्न - पूर्णवागि व्यापिसिरुव, ऎन्नाम् - नन्न [[P247]] स्वामिये, म - (निन्नन्नु हॊरतु) इतरवाद, ऎष्टु म - समस्त-विषयगळल्ल, ताळ्मॆ - प्रावण्यवन्नु, तवि‌नु - बिट्टु, र्नि - निन्न, ताळ् - पादगळ, इ - युगळद, कि - कॆळगॆ, वाणि - बाळोणवन्नु, र्या - नानु, शेरुव - हॊन्दुव, वकै - प्रकारवन्नु, वन्नु - [[(नन्न|नन्न]] मुन्दॆ बन्दु निन्तु, अरुळाय् - कृपॆयिन्द हेळु.
 
-ता॥ (निन्न अन्नरामित्ववू ननगॆ उत्तारकवागलिल्लवॆन्दु हेळि, अवतारमाडि प्रत्यक्षदल्लिये नन्नन्नु अङ्गीकरिसबेकॆन्दु प्रार्थिसु तारॆ.) सर्वत्र व्यापिसि इरुव ज्ञानप्रभॆयुळ्ळ स्वयम्प्रकाशस्वरूप नाद नीनु सङ्कोचविकासगळिल्लदॆ सर्वत्र प्रकाशिसुत्तिद्दीयॆ. इतर विषयव्यावृत्तनागि नानु निन्न पादारविनयुगळवन्ने आश्रयिसि उच्चविसुव प्रकारवन्नु ननगॆ नीनु प्रत्यक्षनागिये (अवतरिसि बन्दु) निन्तु उपदेशिसु 
-ऎ
+**ता॥** (निन्न [[अन्नरामित्ववू|अन्तर्यामित्ववू]] ननगॆ उत्तारकवागलिल्लवॆन्दु हेळि, अवतारमाडि प्रत्यक्षदल्लिये नन्नन्नु अङ्गीकरिसबेकॆन्दु [[प्रार्थिसु तारॆ|प्रार्थिसुत्तारॆ]].) सर्वत्र व्यापिसि इरुव ज्ञान-प्रभॆयुळ्ळ स्वयम्-प्रकाश-स्वरूपनाद नीनु सङ्कोच-विकासगळिल्लदॆ सर्वत्र प्रकाशिसुत्तिद्दीयॆ. इतर-विषय-व्यावृत्तनागि नानु निन्न पादारविन्द-युगळवन्ने आश्रयिसि [[उच्चविसुव|उज्जीविसुव]] प्रकारवन्नु ननगॆ नीनु प्रत्यक्षनागिये (अवतरिसि बन्दु) निन्तु उपदेशिसु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -207,5 +205,86 @@ And at your lovely pair of feet dwell (and revel.)
 > the uplift of your subject, has not delivered the goods in my case. It
 > is now up to you to devise other ways of redeeming mt, if need be,
 > through yet another incarnation, wholly for my sake.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr says “Even your omnipresence which is for the protection of all, did not help me. You have to mercifully see that I attain you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr say “You have to appear in front of me and tell me the method by which I can attain divine feet of you, who pervades everywhere to protect all”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In fourth pAsuram – AzhwAr says “Did I just miss out the opportunity during your incarnations? As said in SrI bhagavath gIthA 10.10 “*dhadhAmi budhdhiyOgam tham*” (I give them the intellect), even when you enter in my heart which is the source of the thought process, to help me, I have not reaped the benefit”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. emperumAn asks “Even if you missed the opportunity, when I myself descend (by assuming various incarnations) to wherever you are, unlike those incarnations that stay only for a specific period of time, when I am present as in-dwelling super soul in the hearts of even those who don’t like me, why don’t you be favourable towards such antharyAmi emperumAn and fulfill your desire?”, AzhwAr says “I missed out the opportunity in there too”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUzhchchi – surrounding (everything)  
+gyAnach chudar – having the rays of knowledge  
+oLiyAgi – being naturally self-effulgent  
+enRum – at all times  
+Ezhchchi – expansion  
+kEdu – contraction  
+inRi – not having  
+engaNum – everywhere  
+niRaindha – fully pervading  
+endhAy – Oh the lord who accepted me (like surrounding a town to capture a single person)!  
+maRRu – except (you)  
+engum – in all aspects  
+thAzhchchi – engagement in  
+thavirndhu – skipped  
+nin – your (apt)  
+thAL – (enjoyable) divine feet  
+iNai – two  
+kIzh – underneath  
+vAzhchchi – living such life (of being subservient to you)  
+yAn – I (who have not done this before)  
+sErum – attaining  
+vagai – method  
+vandhu – coming and standing (in front of me assuming a particular form)  
+aruLAy – mercifully tell me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the lord who accepted me (like surrounding a town to capture a single person) by fully pervading everywhere, having a self-effulgent form which is surrounded by rays of knowledge which are neither expanding nor contracting! Coming and standing (in front of me, assuming a particular form), please mercifully tell me  (who has not done this before) the method of attaining your (apt) two (enjoyable) divine feet and living such life underneath them, after skipping engagement in all aspects except you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzhchchi …* – Since he catches the chEthanas (jIvAthmAs) by his vyApthi (pervading), it is called sUzhchchi (trick). Pervading everywhere, with well expanded radiant ray of knowledge. Here it (*gyAnach chudaroLiyAgi engum Ezchchik kEdinRi engaNum niRaindha*) is explaining both the svarUpam of bhagavAn which is the abode of knowledge and the knowledge itself. In bhagavAn’s case both svarUpa vyApthi (his true nature being pervaded everywhere) and gyAna vyApthi (his knowledge being pervaded everywhere, i.e., he is cognizant of everything) can be explained \[In jIvAthmA’s case, the AthmA does not physically pervade everywhere, only its knowledge is spread over certain scope\], since both are done for the sake of (helping) others.
+- *enRum Ezhchchik kEdinRi* – At all times, no expansion and contraction. There is no expansion/contraction based on karma (bondage). Ezhchchi – expansion. kEdu – contraction.
+- *engaNum niRaindha* – Is he pervading in a single spot? No. It is everywhere. kaN – place. As said in thiruvAimozhi 1.1.10 “*idam thigazh poruLthoRum karandhu*” (hiding in all places), at all places in all entities. Like an entity will be pervaded by its category (for example, a cow has the “quality of being a cow” throughout its body), bhagavAn completely pervades  everything.
+- *endhAy* – AzhwAr considers his omnipresence is also for AzhwAr himself as it is seen in an army surrounding a whole town to catch a single person. Even after you enter my heart to protect me, I, being attached to worldly pleasures, escaped you.
+- *thAzhchchi maRRu engum thavirndhu* – Avoiding the disgrace that will be acquired by engaging in all aspects other than you. As said in thiruviruththam 95 “*yAdhAnum paRRi*” (holding on to anything), for me to be attracted, your absence is the only thing that is needed.
+- *nin thAL iNaik kIzh vAzhchchi* – Service at your apt, infinitely enjoyable lotus feet. You have to mercifully show a new path to me. Though the attachment is same in both (spiritual matters and worldly matters), AzhwAr says one as “*thAzhchchi*” (disgrace – worldly matters) and the other as “*vAzhchchi*” (glory – spiritual matters). Attachment to worldly matters is explained in “*sarvam paravaSam dhukkam*” (being subservient to others is sorrowful) and in manu smruthi 4.6 “*sEvA Svavruththi:*” (to serve others is inferior); attachment to spiritual matters is ordained in mUla samhithA “*chAyAvA sathvam anugachchEth*” (like a shadow following its owner). You have to mercifully explain me the ways to attain such glorious life for me who is born for such a life, yet have lost it so far.
+- *vandhE* – You cannot tell that without appearing in front of me; you have to come in front of me. You have to mercifully assume an incarnation specifically for me like you descended as SrI rAma, krishNa et al.
+</details>
 </details>
 </details>

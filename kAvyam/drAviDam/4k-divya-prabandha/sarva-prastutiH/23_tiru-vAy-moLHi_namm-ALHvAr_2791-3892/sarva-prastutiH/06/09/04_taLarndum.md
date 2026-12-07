@@ -1,7 +1,6 @@
 +++
 title = "०४ तळर्न्दुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३४ - ०४</summary>
 
 तळर्न्दुम् मुऱिन्दुम् सगड वसुरर् उडल्वेऱा,  
@@ -14,7 +13,7 @@ title = "०४ तळर्न्दुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शिथिलं [[सद्भग्नं|सद्-भग्नं]] [[शकटासुरशरीरं|शकटासुर-शरीरं]] द्विधा, भिन्नं यथा [[नश्ये-|नश्येत् तथा]] [[श्रीचरणं|श्री-चरणं]] [[नियमितवन्|नियमितवान्]] स्वामिन् । विवृद्धेषु [[ब्रह्मशिवेन्द्रेषु|ब्रह्म-शिवेन्द्रेषु]] दिविषत्सु परितो व्याप्तेषु विद्योतमान एकस्मिन् दिने [[द्रष्टुमागच्छाकाशस्योपरि|द्रष्टुम् आगच्छाकाशस्योपरि]] ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ so the whole world can see you:
 बण्डियू \(शकटासुरनू\) असुरनू बेरॆबेरॆयागि इभ्भागवागि, बलहीनवागि, मुरिदु पुडिपुडियागि नाशवागुवन्तॆ पवित्रवाद कालन्नु हॆम्मॆयिन्द बळसिद पुरुषोत्तमने, ब्रह्मनू शिवनू इन्द्रनू मेलणलोकगळवरू हर्षोत्साहदिन्द सुत्तुवरिदिरुवन्तॆ शोभिसलु, ऒन्दु दिन, गगनदल्लिये आदरू कण्डुबारय्य \(कण्डु बरबारदे?\)
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शैथिल्याद् अपि भङ्गतश् च शकटामर्त्य-द्विषो वक्षसः
 द्वेधा प्राप्य विदारणं विनशितुं श्रीमत्-पद-प्रेरक ! ।
@@ -97,13 +96,13 @@ The Lord’s feet afford protection not only to us all. His subjects, but to the
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 आर्तो न भविष्यसि [[तवतिं|तवार्तिं]] परिहराम, तथापि प्रतिबन्धकानि गुरूणि सन्ति भोः ! इत्य् उक्तः ओम्, तथैव, शकटासुराद् अपि प्रबलं किम् मम विरोधि ? इत्य् आह । त्वच्-चरण-दर्शन-मात्रेण न गच्छेत् किम् ? इत्य् आह । "[[पादस्पर्श|पादस्पर्शे]] किं कर्तव्यम्" इति निश्श्वासम् अकृत्वा हस्तं विहाय धावेत् किल ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 शिथिलं [[सदित्यादि|सद् इत्यादि]] - शकटासुरो [[भग्नसंधिबन्धः|भग्न-सन्धि-बन्धः]] , शिथिलः, शरीरे द्विधा भिन्नो यथा नश्येत् । "[[छिन्न भिन्न शरैर्दग्धं|छिन्न-भिन्न-शरैर् दग्धं]] [[प्रभग्नं|प्र-भग्नं]] [[शस्त्रपीडितम्|शस्त्र-पीडितम्]]" (रा॰ यु॰ ११६.४४) [[इत्युक्तप्रकारेण|इत्य् उक्त-प्रकारेण]] । [[पश्चाद्रजोऽपि|पश्चाद् रजो ऽपि]] यथा न दृश्येत तथा जातः । [[शकटासुरनिरसनं|शकटासुर-निरसनं]] [[कृतवानिति|कृतवान् इति]] [[शब्देनकेनाभि- धानस्य|शब्देनैकेनाभिधानस्य]] [[प्राप्तत्वेऽपि|प्राप्तत्वे ऽपि]] , 'शिथिलं [[सद्भग्न'|सद्भग्नम्' इति]] [[प्रत्येकमभिदधाति|प्रत्येकम् अभिदधाति]] किल - [[प्रतिपक्षनिरसन- त्वात्तासामत्रस्थानां|प्रतिपक्ष-निरसनत्वात् तासाम् अत्रस्थानाम्]] स्वस्य भोग्यत्वेन स्थितत्वात् । [[श्रीचरणं|श्री-चरणं]] [[नियमितवन्|नियमितवान्]] - पादौ नियमयति [[चेत्तावापदि|चेत् ताव् आपदि]] सहकारिणौ भवेतां किल । अयं मौग्ध्येन [[किमप्यजानन्नतिष्ठत्|किम् अप्य् अजानन्न् अतिष्ठत्]] , [[श्रीचरणौ|श्री-चरणौ]] भोः ! [[अस्मानरक्षतामित्याह|अस्मान् अरक्षताम् इत्य् आह]] । 'स्तन्यार्थी प्ररुरोद ह' (पेरियति॰ मो॰ ४.६.२) [[इत्युक्तप्रकारेण|इत्य् उक्त-प्रकारेण]] - [[स्तन्य- पानविलम्बे|स्तन्य-पान-विलम्बे]] सति तन्द्रया चरणौ ऋजू कृतवान्, तावन्मात्रे [[चूर्णोबभूव|चूर्णीबभूव]] । ' [[नश्येद्यथा|नश्येद् यथा]] शकटः स निद्रायाम् [[ऋज् कृतवानसी ३' ति|ऋजूकृतवानसि ३' इति]] - अयमपि ज्ञात्वा नाकरोत् । यदा स्वं ज्ञात्वा विनियुक्त दिव्यायुधं तस्यासहकारितादशायां करः, तस्यासहकारितादशायां [[श्रीचरणौ|श्री-चरणौ]] भवतः । [[अस्माकमापदित्येव|अस्माकम् आपद् इत्य् एव]] न [[तस्याप्यापदि|तस्याप्य् आपदि]] [[चरणावेव|चरणाव् एव]] साहाय्यकं कुरुतः । [[विग्रहस्या श्रितार्थत्वात्|विग्रहस्याश्रितार्थत्वात्]] तेषां [[विरोधीनां|विरोधिनां]] [[निवृतेरपि|निवृत्तेर् अपि]] स [[एवोद्युक्तो|एवोद्युक्तो]] भवति । स्वामिन् - तदानीं शेषिणं सन्तं [[कृतवतस्तवेदानीं|कृतवतस् तवेदानीं]] [[शेषवस्तुनः|शेष-वस्तुनः]] सत्त्वापादनं प्रयासः किम् ? तस्मिन् प्रकारिणि सति, प्रकारतया सत् [[किलेदम्|किलेदम्]] ।
 
@@ -112,7 +111,7 @@ The Lord’s feet afford protection not only to us all. His subjects, but to the
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आप की पीडा को मैं हरण कर दूंगा, परन्तु आप के प्रबल प्रति- बन्धक तो बाधा पहुँचा रहे हैं? भगवान् के इस प्रश्न पर श्रीसूरि कहते हैं कि- प्रभो ! मेरे विरोधी क्या शकटासुर से भी बढ़कर हैं, जिन्हें आप हटा नहीं सकते ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -170,5 +169,86 @@ The Lord’s feet afford protection not only to us all. His subjects, but to the
 
 ता॥ शकटासुरन शरीरवु शिथिलवागि भग्नवागि सीळिहोगि नाक हॊन्दुवन्तॆ पादप्रयोगवन्नु माडिद स्वामिये ! ब्रह्मरुद्रे नाद देवतॆगळॆल्लरू सादरवागि बन्दु निन्नन्नु सेविसुत्तिरलु, नीनु दिव्यतेजः प्रकाशदॊडनॆ आकाशमार्गदल्लि मेलॆ नम्म कण्णिगॆ तोरुवन्तॆ ऒन्दु दिन बरबेकॆन्दु प्रार्थनॆ. 
 नवम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “If there are hurdles, you should mercifully eliminate them and appear in front of me to remove my sorrow”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+emperumAn says “Don’t grieve; though I can eliminate your sorrow, the hurdles are huge”; AzhwAr responds “Oh! Is my hurdle greater than SakatAsura?” AzhwAr says “as soon as they (hurdles) see your foot, will they not run away?”. The hurdles think “What will happen if the feet touch us?”, and run away as said in periyAzhwAr thirumozhi 5.4.3 “*summenAdhE kaivittOdum*” (will run away being unable to breathe).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sakata asurar – SakatAsura’s  
+udal – body  
+thaLarndhum – losing firmness  
+muRindhum – splitting into two  
+vERA – to become different pieces  
+piLandhu – broke  
+vIya – to lose its form  
+thirukkAl – divine foot  
+ANda – engaged  
+perumAnE – Oh lord!  
+kiLarndhu – being active (with desire, giving up their ego of considering themselves as the lords)  
+biraman – brahmA  
+sivan – rudhra  
+indhiran – indhra  
+viNNavar – dhEvas  
+sUzha – surround and worship  
+viLanga – manifesting the splendour (of being their lord)
+
+(like appearing for SrI gajEndhrAzhwAn)  
+oru nAL – one day  
+viN mIdhu – on the sky  
+kANa – to be seen  
+vArAy – you should appear!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who engaged your divine foot to make SakatAsura’s body lose its form by losing firmness, splitting it into two to become different pieces and to break it! Just as you appeared manifesting the splendour to be surrounded and worshipped by brahmA, rudhra, indhra and dhEvas, you should appear on the sky one day to be seen \[by me\]!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thaLarndhum …* – To finish SakatAsura eliminating the firmness of his body, to split it and to turn it into pieces; SrI rAmAyaNam yudhdha kANdam 94.22 “*chinnam binnam Sarair dhagdham prabagnam Sasthra pIditham*” (They saw the army of rAkshasas who were cut, blown away, burnt and destroyed by the arrows of SrI rAma). Subsequently disappearing to not even be able to see the particles. While he could have simply said “SakatAsura was destroyed”, he is saying “thaLarndhum”, “muRindhum” etc individually since he relishes the destruction of the enemies and each of those steps is sweet for him.
+- *thirukkAl ANda* – If the servitors (divine feet) are engaged, they will help when in danger. AzhwAr is saying “While he \[chEthana, sentient entity\] remained silent due to his infancy, it was the divine feet which protected us!”. As said in SrIvishNu purANam 5.6.1 “*sthanyArthI brarurOdhaha*” (desiring for mother’s milk, he cried and lifted his feet), out of anger in not getting fed by his mother with her milk, he \[krishNa\] lifted his divine feet; at that time, the wheel \[came in contact with the divine feet and\] turned into pieces; as said in periya thirumozhi 10.8.3 “*uruLachchagadam adhu uRakkil nimirththIr*“, he did not do it intentionally either. While knowingly engaging \[in destroying the enemies\], his divine weapons will help; if those are not there, his own hands will help; even if his hands are not helping, at that stage, the divine feet will come to the rescue. Not only for our dangers, even for his own danger, only his feet help him. As his divine form exists for his devotees, it remains the cause to eliminate their hurdles too.
+- *perumAnE* – For you \[emperumAn’s divine feet\] who protected the lord back then, is it a huge task to protect the servitor? As he is the prakAri (entity), the attributes will survive too.
+- *kiLarndhu …* – AzhwAr is praying to emperumAn – being surrounded by ananyaprayOjanas (those who desire benefits other than emperumAn himself) who are said to be as mentioned in thiruvAimozhi 3.5.4 “*kumbidu nattam ittAdi*” (dancing up and down), being not in control of self, entities such as brahmA, rudhra, dhEvathAs et al, irrespective of superiority/inferiority, like a water body which surrounds everything, and like a lamp in darkness as said in SrIvishNu purANam 1.9.67 “*thEjasAm rASimUrjitham*” (collection of radiance); with such radiant form, like you appeared for the elephant, you should appear covering the whole sky.
+- *viLanga* – In his presence, the radiance of brahmA, rudhra et al, is like darkness.
+- *oru nAL* – Did I pray for hundred years or thousand years!
+- *kANa vArAy* – Is he thinking that I am saying “*nIL nagar nIL eri vaiththaruLAy*“!
+- *viN mIdhE* – Did I ask you to descend to earth?
+</details>
 </details>
 </details>

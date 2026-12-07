@@ -1,7 +1,6 @@
 +++
 title = "१० वैत्तनाळ् वरै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४४ - १०</summary>
 
 वैत्त नाळ्वरै ऎल्लै कुऱुगिच्चॆऩ्ऱु,  
@@ -35,7 +34,7 @@ and worship his divine feet:
 इट्टिरुव कालदवरॆगिन मितियन्नु समीपिसि, सॊरगि कृशवागुवुदक्कॆ मुञ्चॆये हॆडॆगळुळ्ळ हाविन हासुगॆयवन तिरुवॆङ्कटगिरिय दट्टवाद तोपुगळन्नू, समृद्धियाद हूगळ तटाकगळन्नू, बॆट्टद तप्पलन्नू होगि सेरिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सङ्कल्पानुगुण-स्व-जीवित-दिनस्योच्चावधेर् अन्तिक-
 प्राप्तेः प्राक् स्व-बलस्य हानि-फलिताच् चेतो-वसादाद् अपि ।
@@ -45,9 +44,10 @@ and worship his divine feet:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-द्वितीयशतकम्  
-क्लृप्तेषु हन्त ! दिवसेष्ववसानकाले  
-सर्वेन्द्रियप्रलयतश्च पुरा भजध्वम् । श्रीशेषशायिवरवेङ्कटसानुदेशं रम्यैर्विशालमिह वृक्षगणैः प्रसूनैः ॥
+[[कप्पेषु हन्न !|क्लृप्तेषु हन्त !]] [[दिवसेवसानकाले|दिवसेष्व् अवसान-काले]]  
+[[सर्वेयप्रळयतत्त्व|सर्वेन्द्रिय-प्रलयतश् च]] पुरा भजध्वम् ।  
+[[श्रीशेषकायिवरवेङ्क टसानुदेशं|श्री-शेष-शायि-वर-वेङ्कट-सानु-देशं]]  
+[[रम्यर्विशालमिह वृक्षगः|रम्यैर् विशालम् इह वृक्ष-गणैः]] प्रसूनैः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -191,13 +191,9 @@ Draws to a close and your health badly shrinks.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र पैत् - विस्त्रतवाद पणॆगळुळ्ळ, पामु - आदिशेषनन्नु, अर्या-शयनवागि उळ्ळ सर्वॆश्वरनु, तिरुवे डम् - तिरुपति यल्लि, मॊय्‌-सेरिरुव, शोलॆ-वृक्षगळ, मॊय्-रम्यवाद, पू- पुष्पगळुळ्ळ, तडम्-विशालवाद, तार्-सानुप्रदेशवन्नु, वृत्त- निमगोस्कर सङ्कल्पिसि इट्ट, नाळ्- दिवसद, वरै-अवधियाद, ऎ मॊदलु ऎल्लॆयु, कुरुकि~(निम्मन्नु) सविापिसि, ऎयु-(करणगळिगॆ) बलहानियुण्टागि, इच्छॆप्पदन्मुन्न म् – मनस्सु शिथिलवागुवुदक्कॆ मुञ्चॆ, 8न्नु होगि, अडैर्मि-आश्रयिसिरि.
+**[[प्र|प्र॥]]** पैत् - [[विस्त्रतवाद|विस्तृतवाद]] [[पणॆगळुळ्ळ|फणॆगळुळ्ळ]], पामु - आदिशेषनन्नु, अर्या - शयनवागि उळ्ळ सर्वेश्वरनु, तिरुवे डम् - तिरुपतियल्लि, मॊय्‌ - सेरिरुव, शोलॆ - वृक्षगळ, मॊय् - रम्यवाद, पू - पुष्पगळुळ्ळ, तडम् - विशालवाद, तार् - सानु-प्रदेशवन्नु, वृत्त - निमगोस्कर सङ्कल्पिसि इट्ट, नाळ् - दिवसद, वरै - अवधियाद, ऎ - मॊदलु ऎल्लॆयु, कुरुकि - (निम्मन्नु) [[सविापिसि|समीपिसि]], ऎयु - (करणगळिगॆ) बल-हानियुण्टागि, इच्छॆप्पदन्मुन्नम् – मनस्सु शिथिलवागुवुदक्कॆ मुञ्चॆ, [[8न्नु|शॆन्नु]] - होगि, अडैर्मि - आश्रयिसिरि.
 
-ता॥ (निरतिशयभोग्यवाद ई पर्वतवन्नॆ ऎल्लरू ईगले भजिसिरि ऎन्दु उपदेशिसुत्तारॆ. श्री शेषशायियाद सर्वॆश्वरनु नित्यवासमाडुत्तिरुव ई श्री वेङ्कटाद्रिय दिव्य कुसुमभरितवाद सानुप्रदेशवन्नु नीवुगळॆल्लरू निम्म आयुःपरिमितिय अन्यकालवु 
-5 
-264 
-तृतीय शतक. 
-बरुवुदक्कॆ मुञ्चॆये (सकलेय शैथिल्यवुण्टागुवुदक्कॆ मुञ्चॆ ये) होगि भजिसिरि. (इदे सकलरिगू उजीवन साधनवॆन्दु भाववु.)
+**ता॥** (निरतिशय-भोग्यवाद ई पर्वतवन्ने ऎल्लरू ईगले भजिसिरि ऎन्दु उपदेशिसुत्तारॆ.) श्री-शेष-शायियाद सर्वेश्वरनु नित्य-वासमाडुत्तिरुव ई श्री-वेङ्कटाद्रिय दिव्य-कुसुम-भरितवाद सानु-प्रदेशवन्नु नीवुगळॆल्लरू निम्म आयुः-परिमितिय [[अन्यकालवु|अन्त्य-कालवु]] [[P264]] बरुवुदक्कॆ मुञ्चॆये ([[सकलेय|सकलेन्द्रिय]]-शैथिल्यवुण्टागुवुदक्कॆ मुञ्चॆये) होगि भजिसिरि. (इदे सकलरिगू [[उजीवन|उज्जीवन]]-साधनवॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -205,5 +201,143 @@ Draws to a close and your health badly shrinks.
 \(i\) The Āḻvār exhorts us to take to the enchanting Tiruvēṅkaṭam, as the final goal. The All-Merciful Lord has indeed dowered on us life and limbs to help us move about and worship the Lord in His Iconic manifestation, in the various pilgrim centres like Tiruvēṅkaṭam and render unto Him every possible service. But, alas! we dissipate our lives and energies, in several ungodly pursuits, till, one day, old age and the attendant infirmity overtake us unawares and badly impair our mobility.
 
 \(ii\) This song also stresses the grandeur of Tiruvēṅkaṭam which has attracted the Lord despite His having Ādiśeṣa, the posh bed, highly delectable. Again, from the point of view of the devotees, it is equally attractive and if only they would care to go there ere old age catches them in its unrelenting grip, they could render service unto the Lord with great ease, absolutely free from fatigue, in that exhilarating environment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram, out of abundant joy, AzhwAr requests everyone to take shelter of the divine foot hills of thirumalai.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr tells his own people “Accept thirumalai which is perfectly enjoyable, as the ultimate goal”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In tenth pAsuram – AzhwAr says “Since thirumalai is the goal, all of you take shelter of its foot hills when your senses are functioning well”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “Since thirumai AzhwAr is the goal for everyone, all of you take shelter of the divine hill”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paiththa – having expanded hoods  
+pAmbu – ananthan (AdhiSEshan)  
+aNaiyAn – sarvESvaran who is having AdhiSEshan as his bed  
+thiruvEnkatam – in thirumalai (that is glorified for its similarity in form to AdhiSeshan)  
+moyththa – enriched  
+sOlai – garden  
+moy – beautiful  
+pU – having flowers  
+thadam – having space  
+thAzhvar – divine foot hills  
+vaiththa – determined (for you)  
+nAL – life span  
+varai – end  
+ellai – the beginning (of such end)  
+kuRugi – approach you  
+eyththu – (senses) wane  
+iLaippadhan munnam – (due to that) before (the heart) dies  
+senRu – go (as said in nAnmugan thiruvandhAdhi 44 “*pOm kumarar uLLeer purindhu*“)  
+adaimin – reach
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thirumalai is glorified due to its similarity in its form to ananthan (AdhiSEshan) who is having expanded hoods and is the bed of sarvESvaran; the spacious divine foot hills of such thirumalai is having enriched garden with beautiful flowers; before your senses wane and your heart dies (due to that) when the beginning of the end of your determined life span approaches you, go and reach such divine foot hills of thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaithth nAL varai ellai kuRugi* – It is explained that sarvESvaran gave this good body to the chEthana (sentient being) to go to thirumalai and not to go to those worldly aspects which lead him to hell. It is explained in SrI vishNu dharmam “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself and other materials, AthmA previously got connected to the amazing body with hands and legs). nampiLLai beautifully explains SrI rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (sumithrA says to lakshmaNa – “you are given birth to accompany (and serve) SrI rAma in the forest”).
+  - *srushtathvam vanavAsAya* – lakshmaNa said to sumithrA “perumAL (SrI rAma) is going to the forest to obey the orders of our father. I too will go along with him” and sumithrA replies “Did I give birth to you for you to stay in the palace while he is toiling in the forest? If you did this (go with SrI rAma), my purpose of giving birth to you is fulfilled. I gave birth to you to accompany him whenever he needs support”.
+  - *svanurakthassurujjanE* – Are you not truly devoted to saintly people? So you protect SrI rAma who is like the heart for everyone. Also explained as “*suhrujjanE – rAmE*” – as you are truly devoted to SrI rAma since time immemorial, do I even have to tell you to go along with him?
+  - *rAmE pramAdham mA kArshI:* – But I have to instruct you in one thing. Don’t ever be forgetful. When lakshmaNa asked “forgetful in what sense?”, sumithrA says
+  - *puthra bhrAthari gachchathi* – your brother would walk. By his stylish walk, he will steal our heart. By getting mesmerized in such walk, don’t forget your duty of protecting him. Similarly, this chEthana was also placed in this material realm, to make him go to thirumalai \[and serve there\].
+- *vaiththa nAL varai ellai kuRugich chenRu* – Reaching the end of the life span which is determined by ISwara.
+- *eyththu iLaippadhan munnam adaiminO* – Go to thirumalai while the desire to go there exists and before reaching the state “how pitiful! my senses are not allowing me to travel”.
+- *paiththa* … – sarvESvaran who is having thiruvananthAzhwAn (AdhiSEshan) whose hoods are expanded due to the touch of emperumAn, as his bed. The abode which is dearer to emperumAn even more than AdhiSEshan. Alternatively, thirumalai AzhwAr (the divine hill) himself is explained as thiruvananthAzhwAn (AdhiSEshan).
+- *moyththa* … – Before becoming weak, reach the divine foot hills which has enriched garden and ponds which have well blossomed flowers. Here weakness is of two types – becoming weak in heart \[losing the attachment for bhagavAn\] and becoming weak in body \[old age etc\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr tells his own people “Accept thirumalai which is perfectly enjoyable, as the ultimate goal”.
+
+*vaiththa nAL varai ellai kuRugich chenRu*  
+*eyththiLaippadhan munnam adaiminO*  
+*paiththa pAmbaNaiyAn thiruvEngadam*  
+*moyththa sOlai moy pUm thadam thAzhvarE*
+
+thirumalai is glorified due to its similarity in its form to ananthan (AdhiSEshan) who is having expanded hoods and is the bed of sarvESvaran; the spacious divine foot hills of such thirumalai is having enriched garden with beautiful flowers; before your senses wane and your heart dies (due to that) when the beginning of the end of your determined life span approaches you, go and reach such divine foot hills of thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दसवाँ पासुरं: यहाँ आळ्वार अपने बंधुओं को उपदेश देतें हैं “ऐसा अत्यंत रमणीय तिरुमलै को अपना परम लक्ष्य मानें” ।  
+
+*वैत्त नाळ वरै एल्लै कुरुगि च्चेनृ  
+एय़त्तिळैप्पदन मुन्न*म्* अड़ैमिनो  
+पैत्त पांबणैयान तिरुवेंगडं  
+मोयत्त सोलै मोय पूम तडम ताळ्वरे *
+
+तिरुमलै पर्वत अपने आकार में, फण फैलाते और सर्वेश्वर के बिस्तर बने हुए आदिसेशन जी की तरह दिखतें है और इस कारण प्रशंसनीय हैं। इनकी विशाल तलहटों में समृद्ध बगीचे सुन्दर फूलों से खिले हैं। आळ्वार अपने बंधुओं को उपदेश देते हुए कहतें हैं “इससे पहले की तुम्हारे इन्द्रियों का कमजोर पड़ कर पतन हो जाये और हृदय रुक जाये, अतः जब अपने शरीर का अंत निकट आना शुरू हो जाये और इसका महसूस हो जाये, तब जाकर शीघ्र ऐसी दिव्य तिरुमलै पहुंच जाओ।”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मिगवुम् इऩिमैयाऩ तिरुवेङ्गडत्तैप् पऱ्ऱुङ्गळ् ऎऩ्ऱु तऩ् पन्दुक्कळुक्कु उबदेसम् सॆय्गिऱार्।
+
+*वैत्त नाळ् वरै ऎल्लै कुऱुगिच् चॆऩ्ऱु*  
+*ऎय्त्तिळैप्पदऩ् मुऩ्ऩम् अडैमिऩो*  
+*पैत्त पाम्बणैयाऩ् तिरुवेङ्गडम्*  
+*मॊय्त्त सोलै मॊय् पूम् तडम् ताऴ्वरे*
+
+उङ्गळुक्कु निर्णयित्तु वैत्त नाळिऩुडैय ऎल्लैयाऩदु उङ्गळरुगिल् वन्दु पलवीऩत्तैत् तन्दु अदऩ् कारणमाग इळैप्पदऱ्कु मुऩ्ऩे, विरिगिऱ पणङ्गळैयुडैय अनन्दऩै पडुक्कैयाग उडैय सर्वेच्वरऩिऩ् तिरुमलैयिल्, सॆऱिन्द सोलैयिऩुडैय अऴगिय पुष्पङ्गळैयुडैय परन्द तिरुत्ताऴ्वरैयैच् चॆऩ्ऱु अडैयुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् १०- “संपूर्णवागि आनंदिसलु साध्यवागुव तिरुमलैयन्नु निम्म अंतिम गुरियागि स्वीकरिसिरि” ऎंदु ई पासुरदल्लि आऴ्वार् तम्म जनरिगॆ हेळुत्तारॆ.
+
+वैत्त नाळ् वरै ऎल्लै कुरुगिच् चॆन्रु  
+ऎय्तिळैप्पदन् मुन्नम् अडैमिनो  
+पैत्त पांबणैयान् तिरुवेंगडम्  
+मॊय्त्तसोलै मॊय् पूम् तडम् ताऴ्वरेे॥
+
+अनंतनिगू(आदिशेष) तिरुमलैगू इरुव होलिकॆयु तिरुमलैय वैभवक्कॆ कारणवागिदॆ. विस्तारवाद हॆडॆ हॊंदिरुव आदिशेषनु सर्वेश्वरनिगॆ सुप्पत्तिगॆयागिद्दानॆ. तिरुमलैय विस्तारवाद दिण्णॆगळु( बॆट्टद बुडद गुड्डगळु) सुंदरवाद हूवुगळिरुव वनगळिंद पुष्टीकरवागिदॆ. निम्म इंद्रियगळु तग्गि ( क्षीणिसुव) निम्म हृदय सायुव मुन्न,(कारणवागि) निम्म अयस्सिन अंत्यद प्रारंभ निम्मन्नु समीपिसुवाग , होगि अंतह तिरुमलैय गुड्डगळन्नु तलुपिरि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** “परमानंदनीयमैन तिरुमलनि तम अत्युन्नत लक्ष्यंगा स्वीकरिंचंडि” अनि आळ्वारु तन सॊंत जनुलकु चॆबुतुन्नारु.
+
+वैत्त नाळ्‌ वरै ऎल्लि कुऱुगिच्चॆन्ऱु  
+ऎय्‌त्तिळैप्पदन् मुन्नं अडैमिनो  
+पैत्त पाम्बणैयान्  तिरुवेंगडं  
+मॊय्‌त्त शोलै मॊय्‌ पूं‌ तडं ताळ्वरे
+
+तिरुमल लोनि एडु कॊंडलु, विप्पिन पडगलतो सर्वेश्वरुडिकि मॆत्तनि शय्यगा उन्न आदिशेषुनि पोलि उन्न कारणंगा तिरुमल कीर्तिंपबडुतू वस्तुंदि; अटुवंटि विशालमैन दिव्य तिरुमल कॊंडलु, अंदमैन पुव्वुलतो, तोटलतो सुसंपन्नमै  उंदि; मी इंद्रियालु मरियु हृदयं क्षीणिंचकमुंदे,  मी जीवितंलोनि अंतिम दश प्रारंभमैय्यॆलोगा वॆळ्लि तिरुमल  कॊंडकु चेरुकोंडि.
+</details>
 </details>
 </details>

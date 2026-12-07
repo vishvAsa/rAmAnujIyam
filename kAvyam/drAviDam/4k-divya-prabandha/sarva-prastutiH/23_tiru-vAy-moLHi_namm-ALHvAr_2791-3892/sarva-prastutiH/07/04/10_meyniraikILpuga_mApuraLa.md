@@ -1,7 +1,6 @@
 +++
 title = "१० मेय्निरैकीळ्पुग मापुरळ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९५ - १०</summary>
 
 मेय्निरैकीळ्पुग मापुरळ शुनै  
@@ -14,7 +13,7 @@ title = "१० मेय्निरैकीळ्पुग मापुरळ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चरन्तीषु गोष्व् अधः स्थितासु पशुषु वेष्टमानेषु [[निर्झर, मुखे|निर्झर-मुखे]] पूर्णेषु जलेषु सघोषं प्रवहत्सु [[समूहोभूत|समूहीभूत]] । गो-समूहानां व्रजस्य [[तत्रान्तर्भा वार्थ|तत्रान्तर्भावार्थं]] पिता, घोर-वर्षाद् रक्षित्वा पर्वतम् उद्धृतवान् ॥ १० ॥
 </details>
@@ -34,7 +33,7 @@ and they all hid under the mountain and were saved.
 इन्नू कृष्णावतारद गुङ्गिनल्ले इद्दारॆ, आऴ्वाररु. “गोवर्धन पर्वतवन्नु बालकनाद श्रीकृष्णनु ऎत्तिहिडिदद्दु ऒन्दु अद्भुतवे सरि. हागॆ ऎत्तिहिडिदाग अदर मेलिद्द मृगगळु हॊरळि, कॆळगॆबिद्दवन्तॆ. बॆट्टवन्नु अवनु ऎत्तिदरभसक्कॆ अदर मेलॆ हरियुत्तिद्द तॊरॆगळू, नदिगळू गट्टि यागि शब्दमाडुत्त प्रवहिसुवन्तॆ, हागॆ ऎत्तिद बॆट्टदडियल्लि गोकुलदल्लिद्द हसुगळु गुम्पु गुम्पा गि बन्दु आश्रयपडॆदवन्तॆ, हीगॆ श्रीकृष्णनु गोवर्धन पर्वतवन्ने तन्न बॆरळिनिन्द ऎत्तिद्दु ऎन्था आश्चर्य\!” ऎन्दु उद्गरिसुत्तारॆ, आऴ्वाररु. निजक्कू गोवर्धन उद्धरणम श्रीकृष्ण माडिद ऒन्दु अद्भुतलीलॆ. ८-१० वर्षद बालक बॆट्टवन्नॆत्ति मळॆयन्नु तडॆद ऎन्दरॆ नम्बलु साध्यवे? आदरू आ लीलॆ नडॆदद्दु निजवे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गो-सङ्घे ऽधो-मुखीते भवति तृण-चरे वेष्टमाने मृगौघे
 कीलालौघे स-घोषं प्रवहति परितः पूरिते निर्झराणाम् ।
@@ -87,13 +86,13 @@ And water from tankṣ, full to the brim, came gushing down.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 गोवर्धनोद्धारणं कृत्वा रक्षितवतो व्यापारान् अनुसन्दधाति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 चरन्तीषु गोष्व् अधः स्थितासु —- चरन्तीषु गोषु तृणान्य् अनुद्गीर्य [[रोमंथं|रोमन्थं]] कुर्वाणास्व् अधः प्रविशन्तीषु । पशुषु [[वैष्टमानेषु|वेष्टमानेषु]] - पर्वतम् उद्धृत्य्-अधोमुखं धृतवान् अतस् तत्र वर्तमान-मृगेषु । सर्वेषु निपत्य वेष्टमानेषु । निर्झर-मुखे पूर्णेषु जलेषु सघोषं प्रवहत्सु - निर्झरेषु [[पर्वततटा- केषु|पर्वत-तटाकेषु]] परिपूर्ण स्थितेषु जलेषु, पूर्ण-घटाद्-अधोमुखं कृताद् इव सशब्दं पतत्सु । एक-वर्ष-निवारणार्थं, तत्रानेकानि वर्षाण्य् उत्पादितवान् । समूहीभूत-गो-समूहानां व्रजस्य तत्रान्तर्भावार्थम् - गोसमूहानां श्री-व्रजस्य च तत्र प्रवेशार्थम् । पिता - आपद्-सख उपाकारकः । [[घोरवर्षा- दक्षित्वा|घोर-वर्षाद् रक्षित्वा]] --- विनाशायागतत्वाद् घोर-वर्षम् इत्य् आह । गोपा गावश्च न तदा स्वयं हि दुःखं प्राप्तवान् सूरिः । [[पर्वतमुद्ध तवान्|पर्वतम् उद्धृतवान्]] - पर्वतम् उद्धृत्य रक्षितवान् महोपकारक इत्य् आह । 'क्षुधाग्रह[^87_1]-निवृत्ति-पर्यन्तं वर्षं कृत्वा गच्छतु' इति सप्त दिनानि किल पर्वतं दधानो [[P87]] रक्षितवान् । रावणादयश् चेत् किल नाशयितुं योग्याः, इदम् [[अनुकुलस्यागतं|अनुकूलस्यागतं]] प्रातिकूल्यम् अत एतावद् एव कर्तव्यं किल । अनेनोक्तम् - आश्रितान् सापराधान् अपि स्वयं [[सोढ़वा|सोढ्वा]] रक्षेद् इति ॥ १० ॥
 
@@ -102,7 +101,7 @@ And water from tankṣ, full to the brim, came gushing down.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, गोवर्धन पर्वत को धारण कर गो- गोप-गोपियों की रक्षा करने वाले सर्वेश्वर की चेष्टाओं का वर्णन कर रहे हैं ।
 
@@ -167,5 +166,134 @@ And water from tankṣ, full to the brim, came gushing down.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here is a short and sweet picture, graphic enough, of Lord Kṛṣṇa’s mountain-lifting to protect a whole township and its cattle from the fury of Indra, which visited on them through a heavy down-pour of revengeful rains for a whole week. While the cattle grazed on undisturbed, moving a little down on the mountain slopes, the wild animals, caught unawares, tumbled down, as Śrī Kṛṣṇa held Mount Govardan upside down, like holding an umbrella. Again, the tanks on the mountain slopes, full to the brim, got inverted and the waters discharged therefrom came down with roaring noise, like unto rain-fall from numerous belts, the phenomenon of a multiplicity of rains raised in the process of shielding the township from a single rain visited by the irate Indra. How magnanimous indeed of the Lord to have patiently held aloft a mountain for a whole week and spared Indra, a votary of His (unlike the inimical Asuras), despite the wrong done by him!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr is enjoying emperumAn‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEy – grazing  
+nirai – cows  
+kIzh – underneath  
+puga – to take shelter
+
+(due to lifting the hill upside down)  
+mA – the animals residing on the hill  
+puraLa – to roll down and fall  
+sunai – ponds’  
+vAy – up to the top  
+niRai – filled  
+nIr – water  
+piLiRi – with tumultuous sound  
+soriya – to pour  
+inam – groups of  
+Ay nirai  – having cowherds and cows  
+pAdi – thiruvAyppAdi (gOkulam)  
+angE – there  
+odunga – to take shelter  
+appan – krishNa, who eliminates danger  
+thI – causing disaster  
+mazhai – rain  
+kAththu – stopped  
+kunRam – gOvardhana hill  
+eduththAn – lifted up
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa, who eliminates danger, lifted up the gOvardhana hill, stopped the disaster-causing rain, for the grazing cows to take shelter underneath it, to have the animals residing on the hill roll down and fall, to have the ponds which have water filled up to the top, pour down with a tumultuous sound, and to have the groups of cows and cowherds of thiruvAyppAdi take shelter there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEy nirai kIzh puga* – To have the grazing cows enter underneath the hill, while continuing to chew the grass which they ate, without spitting them out.
+- *mA puraLa* – Due to lifting up the hill and placing it upside down, the animals which were residing there started rolling down.
+- *sunai vAy niRai nIr piLiRich choriya* – The water filled in the pond started falling with a sound similar to that from a pot filled with water turned upside down; while trying to save from a rain, he caused many little rains to pour there.
+- *ina Anirai pAdi angE odunga* – To have the herds of cows and \[the residents of\] thiruvAyppAdi take shelter there.
+- *appan* – the benefactor, who helps during disaster.
+- *thI mazhai kAththu* – As the rain was sent down to bring upon the end, AzhwAr is saying “*thImazhai*” (fire rain). AzhwAr is considering himself to be suffering then, beyond the cowherds and cows.
+- *kunRam eduththAnE* – AzhwAr is saying “the great benefactor who lifted the hill and saved everyone”. emperumAn held the hill for seven days thinking “only until indhra’s anger out of hunger subdues, he will pour the rain” and protected everyone. Only if it were rAvaNa et al, could they have been killed? Since it is an unfavourable act by a favourable person (indhra, a devotee), emperumAn could only do this. With this, it is explained that even if a devotee commits a mistake, emperumAn will tolerate that and protect him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr is enjoying emperumAn‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
+
+*mEy nirai kIzh puga mA puraLach chunai*  
+*vAy niRai nIr piLiRich choRiya ina*  
+*Anirai pAdi angE odunga appan*  
+*thI mazhai kAththuk kunRam eduththAnE*
+
+krishNa, who eliminates danger, lifted up the gOvardhana hill, stopped the disaster-causing rain, for the grazing cows to take shelter underneath it, to have the animals residing on the hill roll down and fall, to have the ponds which have water filled up to the top, pour down with a tumultuous sound, and to have the groups of cows and cowherds of thiruvAyppAdi take shelter there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। ऎम्बॆरुमाऩ् कोवर्त्तऩ मलैयैत् तूक्कियदै निऩैत्तुप् पार्त्तु अऩुबविक्किऱार्।
+
+*मेय् निरै कीऴ् पुग मा पुरळच् चुऩै*  
+*वाय् निऱै नीर् पिळिऱिच् चॊऱिय इऩ*  
+*आनिरै पाडि अङ्गे ऒडुङ्ग अप्पऩ्*  
+*ती मऴै कात्तुक् कुऩ्ऱम् ऎडुत्ताऩे*
+
+मेय्गिऱ पसुक्कळाऩवै कीऴे ऒदुङ्गुम्बडियुम् कीऴ् मेलाग मलैयै ऎडुत्तदाल् मलैयिल् वाऴुम् याऩै मुदलिय मिरुगङ्गळ् पुरण्डु विऴुम्बडियुम् सुऩैगळिऩ् वाय्वरै निऱैन्द नीराऩदु पॆरिय कोषत्तोडु सॊरियुम्बडियुम् तऩ् इऩमाऩ आयर्गळैयुम् तऩ् पसुक्कळैयुमुडैय तिरुवाय्प्पाडि मुऴुवदुम् अङ्गे ऒडुङ्गुम्बडियुम् आबत्तैप् पोक्कुबवऩाऩ कण्णऩ् तीय मऴैयैत् तडुक्क कोवर्त्तऩम् ऎऩ्गिऱ मलैयै ऎडुत्ताऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 10:  
+आळ्वाररु ऎंपॆरुमानर गोवर्धन बॆट्टवन्नु ऎत्तिद क्रियॆयन्नू मत्तु हसुगळन्नू, दनकायुववरन्नू रक्षिसिद क्रियॆयन्नू आनंदिसुत्तारॆ.  
+***मेय् निरै कीऴ् पुग मा पुरळ , शुनै  
+वाय् निऱै नीर् पिळिऱि च्चॊरिय, इन  
+आनिरै पाडि अङ्गे ऒडुङ्ग , अप्पन्  
+तीमऴै कात्तु क्कुन्‍ऱम् ऎडुत्ताने ॥***  
+कृष्णनु अपायवन्नु तप्पिसलु , गोवर्धन बॆट्टवन्नु ऎत्ति , दुरंतक्कॆ कारणवागुवंतह मळॆयिंद रक्षिसि, हुल्लु तिन्नुव हसुगळिगॆ बॆट्टद कॆळगॆ आश्रयवन्नु कॊट्टनु. बॆट्टद मेलॆ वासिसुत्तिद्द वन्यमृगगळु जारि बिद्दरॆ अवुगळिगॆ पॆट्टागदंतॆ नीरिन मेलॆ बीळुव व्यवस्थॆयन्नू माडिदनु. तिरुवाय्‍प्पाडिय हसुगळिगॆ मत्तु दनकायुववरिगॆ ई रीतियागि आश्रय कॊट्टु रक्षिसिदनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** गोवर्धन गिरिनि ऎत्ति गोवुलु मरियु गोकुलवासुलनु रक्षिंचिन भगवानुडि आ लीलनु आळ्वारु आनंदिस्तुन्नारु.
+
+मेय्‌ निरै कीळ्‌ पुग मा पुरळ शुनै  
+वाय्‌ निऱै नीर् पिळिऱि च्चॊऱिय इन  
+आनिरै पाडि अंगे ऒडुंग अप्पन्‌  
+ती मळै कात्तु कुन्ऱं ऎडुत्ताने
+
+आपदलनि तॊलगिंचे कृष्णुडु गोवर्धन गिरिनि पैकि ऎत्ति रेपल्लॆ (तिरुवाय् प्पाडि) वासुलकि मरियु गोवुलकि विपत्तु कलिगिंचे वर्षान्नि आपाडु. वाळ्ळु आ पर्वतमु क्रिंद आश्रयं पॊंदटानिकि, कॊंडपैन उन्न पशुवुलु दॊरिलि क्रिंदकु वच्चि आ पर्वतमु क्रिंद तलदाचुकोवडानिकि, नीरु निंडिन कॊलनुलु पॊंगि घोरमैन शब्दालु चेसुकुंटू प्रवहिंचडानिकि  कृष्णुडु गोवर्धन गिरिनि पैकि ऎत्ति व्रेपल्लॆनु रक्षिंचाडु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ दॆय्वनायहन नारणन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०९ - ११</summary>
 
 तॆय्व नायगऩ् नारणऩ् तिरिविक्किरमऩ् अडियिणैमिसै,  
@@ -15,7 +14,7 @@ title = "११ दॆय्वनायहन नारणन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 देवनायकस्य नारायणस्य त्रिविक्रमस्य चरण-युगलस्योपरि,  
 अपचय-शालि-पुष्पोद्यानावृत-कुरुकापुरी-शठकोपेन ।  
@@ -39,7 +38,7 @@ they will become sweet nectar for the gods in the sky:
 देवनायकनागिरुव, श्रीमन्नारायणनाद, त्रिविक्रमनाद सर्वेश्वरन ऎरडु अडिगळ मुन्दॆ, आरिसिबिडिसिकॊळ्ळबहुदाद हूगळ उपवनगळिन्द सुत्तुवरिदिरुव तिरुक्कूरुहूरु शठगोपनु \(नम्माळ्वाररु\) रचिसिद साविरदल्लि, ई शिरीवरमङ्गैय भगवन्तन विषयवागिरुव हत्तन्नु ऎडॆबिडदन्तॆ हाडबल्लवरु मेलण लोकदवरिगॆ \(नित्यसूरिगळिगॆ\) तृप्तितारदन्थ अमृतवे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उद्दिश्य [[विक्रमस्यान्निक|??]]-युगम् अमरेशस्य नारायणस्य
 प्राप्य-श्री-पुष्प-सम्पद्-वन-वृत-कुरुका-[[मात्|??]] शठारि-प्रणीते ।
@@ -116,19 +115,19 @@ Those that enter into the spirit of these ten songs, highlighting the Lord’s b
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकं साभिप्रायम् अभ्यस्यन्तः, नित्यसूरीणां सर्वदा भोग्या भवेयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 देवनायकस्य — सर्वेश्वरस्य । नारायणस्य — स्वस्य नाशाय परित्यागम् अकुर्वाणस्य वत्सलस्य । त्रिविक्रमस्य — स्वस्माद् याचिकानां स्वं लघुं कृत्वा ऽपि कार्यं कृत्वा समाप्य ददतः । चरण-युगलस्योपरि — चरणयोः । अपचय-शालि-पुष्पोद्यान — नित्य-वसन्तोद्यानम् । सर्वदा [[तुष्पापचयाय|पुष्पापचयाय]] परिपक्वं तिष्ठेत् । कुरुकापुरी-शठकोपेन — श्रीगीताया व्यावृत्तिः । प्रणीते सहस्रे — अर्थस्य वेदार्थत्वे ऽपि वेदवत् स्वयम्भूः न भवति । परत्ववद् वेदः, अवतारवद् इतिहास-पुराणानि, अर्चावतारवच् छ्रीसूक्तिः । प्रणीतं सहस्रं किल । पिता नास्तीति दुःख-निवृत्तये यथा चक्रवर्तिकुमारो जातः । सह [[गातु|गातुं]] शक्ताः — साभिप्रायं गातुं शक्ताः । अस्योपाय-शून्यताम् अनुसन्धाय गातुं शक्ताः । सदा — दिविषदाम् अतृप्तामृतम् — कालतत्त्व-पर्यन्तं नित्यसूरीणां भोग्य-भूता भवेयुः । देव-जातिर् अमृतं लब्ध्वा यथा कृतार्था जाता, तथा नित्यसूरयः "इमान् लब्धवन्तः" इति कृतार्था भवेयुः । प्रापकान्तर-निरपेक्षा [[भगवदुचिमद्भिः|भगवद्-रुचिमद्भिः]], प्रापकान्तर-निरपेक्षे [[भगवदुचिमत्यस्मि- न्नादरकरणात्|भगवद्-रुचिमत्य् अस्मिन्न् आदर-करणात्]]; प्रापकान्तर-निरपेक्षास् सन्तः एतद्-अनुभव-शक्ता नित्यसूरीणां भोग्या भवेयुः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 एवं च सोऽनधिगताभिमतस्तदाप्तौ नारायणादितरसाधनशून्यतां स्वाम् । तस्मै निवेद्य तदुपायधियैव किश्चिदाश्वस्तवानथ मुनिः किल सप्तमेन ॥ ४७ ॥
@@ -143,7 +142,7 @@ Those that enter into the spirit of these ten songs, highlighting the Lord’s b
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक को सप्रेम अभ्यास करने वाले सज्जन, नित्यसूरियों के सर्वदा भोग्य बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -215,5 +214,147 @@ Those that enter into the spirit of these ten songs, highlighting the Lord’s b
 (ई सप्तमदशकद सारांश) 
 ई एळनॆय दशकदल्लि -श्री शरारिमुनिवररु श्री भग वन्नन संश्लेषवं पडॆयदॆ अत्यन्त विषण्णरागि श्रीमन्नारायणन चरण युगळवे तमगॆ साधनवॆन्दु निर्णयिसि, अदे प्रकार शरणमरणवं माडि, श्री वरमङ्गल नगरदल्लि सर्वसेव्यनागि बिजय माडिरुव स्वामियन्ने आश्रयिसि अवन अवतार चेष्टितगळन्नॆल्ला स्मरिसि, तम्म आकिञ्चन्यवन्नु तिळियपडिसि, तम्म भक्तिपारवश्यवन्नु प्रकाश पडिसिरुत्तारॆ. 
 अष्टम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dheyvam – leader of nithyasUris  
+nAyagan – sarvESvaran (supreme lord)  
+nAraNan – having motherly forbearance due to unconditional relationship \[this is the meaning of the term nArAyaNa\]  
+thirivikkiraman – one who measures \[and accepts\] his subordinate entities so that they don’t develop ownership  
+adi iNai misai – on the divine feet  
+koy koL – abundantly available to be plucked  
+pU – flowers  
+pozhil – gardens  
+sUzh – surrounded by  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+seydha – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+thaN – invigorating  
+sirIvaramangai – sirIvaramangai  
+mEya – aimed at  
+ivai – these  
+paththu – ten pAsurams  
+udan – agreeing with the meaning  
+pAda vallAr – those who can sing  
+vAnOrkku – for the residents of paramapadham (spiritual realm)  
+vaigal – always  
+ArA – never-satisfying  
+amudhu – eternally enjoyable like nectar
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; nammAzhwAr, leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such emperumAn, these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dheyva nAyagan* – sarvESvaran (the supreme lord)
+- *nAraNan* – vathsalan (one who has motherly affection) who will not lose his belongings.
+- *thirivikkiraman* – for those who begged him, he would fulfil their desires even at the cost of destroying his own supremacy.
+- *adi iNai misai* – on the divine feet
+- *koy koL pUm pozhil sUzh* – garden which is always pleasant. Flowers are always ready to be plucked.
+- *kurugUrch chatakOpan* – Different from SrI bhagavath gIthA. \[Recited by AzhwAr who is a servitor of emperumAn, instead of emperumAn himself reciting – so it has greater value\]
+- *seydha Ayiram* – Though the meanings are the same as in vEdham, unlike vEdham thiruvAimozhi is not authorless. vEdham is similar to \[bhagavAn‘s\] parathvam \[supreme form in paramapadham\]; ithihAsams (epics) and purANams (ancient historical texts) are like emperumAn‘s avathArams (incarnations); thiruvAimozhi is like his archAvathAram (deity forms). It is said as “*seydha Ayiram*” (thousand pAsurams which were created) – just as emperumAn became the son of dhaSarath to eliminate his worry of not having a father, here vEdham became a recital of AzhwAr to eliminate its worry of not having an author.
+- *udan – pAda vallAr* – Those who can sing with intent. Those who can contemplate on AzhwAr’s *upAyaSUnyathai* (total lack of any other upAyams) and sing.
+- *vaigalum – vAnOrkku ArA amudhE* – They will remain eternally enjoyable by nithyasUris. Just as the dhEvas (celestial beings) become satisfied while receiving amrutham (nectar), nithyasUris would become satisfied on receiving such persons. Since nithyasUris who have taste towards bhagavAn without attachment to any other means, like AzhwAr who is similar to them, those who are able to recite these pAsurams in the same mood will become enjoyable for nithyasUris.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
+
+*dheyva nAyagan nAraNan thirivikkiraman adi iNai misai*  
+*koy koL pUm pozhil sUzh kurugUrch chatakOpan*  
+*seydha AyiraththuL ivai thaN sirIvaramangai mEya paththudan*  
+*vaigal pAda vallAr vAnOrkkAravamudhE*
+
+sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; nammAzhwAr, leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such emperumAn, these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴियैप् पाडवल्लवर्गळ् नित्यसूरिगळुक्कु मिगवुम् इऩियवर्गळावार्गळ् ऎऩ्ऱु पलत्तै अरुळिच्चॆय्गिऱार्।
+
+*तॆय्व नायगऩ् नारणऩ् तिरिविक्किरमऩ् अडि इणै मिसै*  
+*कॊय् कॊळ् पूम् पॊऴिल् सूऴ् कुरुगूर्च् चडगोबऩ्*  
+*सॆय्द आयिरत्तुळ् इवै तण् सिरीवरमङ्गै मेय पत्तुडऩ्*  
+*वैगल् पाड वल्लार् वाऩोर्क्कारवमुदे*
+
+नित्यसूरिगळुक्कुत् तलैवऩाऩ सर्वेच्वरऩाय् इयऱ्कैयाऩ तायऩ्बैयुडैय नारायणऩाय्त् तऩ् सॊत्तै ताऩ् कॊळ्ळुम् त्रिविक्रमऩ् तिरुवडिगळिले, कॊय्दुगॊळ्ळुम्बडि मिगुदियाग इरुक्कुम् पूक्कळैयुडैय पॊऴिल्गळाले सूऴप्पट्ट तिरुनगरिक्कुत् तलैवराऩ आऴ्वार् अरुळिच्चॆय्द आयिरम् पासुरङ्गळिल् कुळिर्च्चियाऩ सिरीवरमङ्गैयै मेविय इन्दप् पत्तुप् पासुरङ्गळैयुम् अर्त्तत्तोडे उडऩ्बट्टुप् पाड वल्लवर्गळ् परमबदवासिगळुक्कु ऎप्पोदुम् आरावमुदम्बोले इऩिमैयाग इरुप्पार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 11**  
+आऴ्वाररु हेळुत्तारॆ “ यारु ई हत्तु पासुरगळन्नु ई उद्देशदिंद आनंदगॊंडु पठिसुत्तारो, अवरन्नु यावागलू नित्यसूरिगळु आनंदिसुत्तारॆ.  
+  
+***दॆय्‍वनायकन् नारणन् तिरिविक्किरमन् अडियिणैमिशै  
+कॊय्‍कॊळ् पूम्बॊऴिल् शूऴ् कुरुगूर् च्चडगोपन्  
+शॆय्‌द आयरत्तुळ्ळिवै तण् शिरीवरमङ्गै मेय पत्तुडन्  
+वैगल् पाडवल्लार् वानोर्क्कारावमुदे॥***
+
+सर्वेश्वरनु ऎल्ला नित्यसूरिगळिगू नायकनादवनु. अपरिमितवाद संबंधदिंद तायियंतॆ ऎल्लरन्नू ताळिकॊंडवनु. अवन कॆळगिन वर्गदवरन्नु अळतॆ माडि स्वीकरिसुत्तानॆ. अवरु ऒडॆयतनवन्नु (नायकत्ववन्नु) तॆगॆदुकॊळ्ळदंतॆ नोडिकॊळ्ळुत्तानॆ. सुत्तलू सुमधुर हूगळिंद आवरिसल्पट्ट आऴ्वार् तिरुनगरिय नायकराद नम्माऴ्वाररु , करुणॆयिंद ऎंपॆरुमानर दिव्यपादगळल्लि ई हत्तु पासुरगळन्नु ऒट्टु मॊत्तद साविर पासुरदॊळगॆ हाडिरुत्तारॆ. ई पासुरगळु उत्तेजकवाद श्रीवरमंगै दिव्यदेशद मेलॆ हाडिरुव पासुरगळागिरुत्तवॆ. यारु ई हत्तु पासुरगळन्नु, अदर अर्थगळन्नु ऒप्पिकॊंडु हाडुत्तारो, अवरु यावागलू ऎंदिगू कडिमॆयागद अमृतदंतॆ, परमपददल्लि वासिसुववरिगॆ सतत आनंदवन्नु कॊडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-** “ई पदिगान्नि भावपूरितमुगा आनंदंतो पठिंचेवारु, नित्यसूरुलचेत ऎल्लप्पुडू आनंदिंचबडतारु” अनि आळ्वारु तॆलुपुतुन्नारु. 
+
+दॆय्वनायगन् नारणन् तिरिविक्किरमन् अडि इणै मिवै  
+कॊय्‌ कॊळ्‌ पूं पॊळिल्‌ शूळ् कुरुगूर्‌ च्चडगोबन्  
+शॆय्द आयिरत्तुळ्‌ इवै तण्‌ शिरीवरमंगै मेय पत्तुडन्  
+वैगल्‌ पाड वल्लार्‌ वानोर्‌क्कारावमुदे (11)
+
+नित्यसूरुल नायकुडैन सर्वेश्वरुडु, मातृ भावमुतो निरपेक्ष संबंधंतो अतडि अधीनुलनु स्वीकरिस्तारु; विरिसिन पुष्पालतो विस्तरिंचिन उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार् पाडिन वॆय्यि पासुरमुललो, शक्तिनि कलुगजेयु सिरीवरमंगै दिव्य देशान्नि उद्देशिंचि आ ऎंबॆरुमान् यॊक्क दिव्य पादालपै कृपतो ई पदि पासुरमुलनु पाडारु. ई पदिगान्नि अर्थानुसानमुलतो  पाडगलिगेवारु, नित्यानंदान्नि अनुभविस्तारु.
+</details>
 </details>
 </details>

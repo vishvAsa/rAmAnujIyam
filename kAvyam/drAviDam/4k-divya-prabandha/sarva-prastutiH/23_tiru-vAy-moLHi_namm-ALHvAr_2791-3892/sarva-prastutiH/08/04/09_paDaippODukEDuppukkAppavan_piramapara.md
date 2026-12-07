@@ -1,7 +1,6 @@
 +++
 title = "०९ पडैप्पॊडुकॆडुप्पुक्काप्पवन् पिरमपरम्परन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०४ - ०९</summary>
 
 पडैप्पॊडुकॆडुप्पुक्काप्पवन् पिरमपरम्परन् शिवप्पिरानवने  
@@ -14,7 +13,7 @@ title = "०९ पडैप्पॊडुकॆडुप्पुक्का�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सृष्ट्या सह संहारं रक्षणं च कुर्वाणो ब्रह्मा परात्परः शिव उपकारकश् च स एव मध्ये प्रविष्ट एकं रूपम् अपि तद्-विना-भूतं न स एव स्तुतिर् न भवति यावद् अपि स एव । दानज-महा-कीर्तीनाम् अनेकेषां स्वात्म-भूतानां सूक्ष्मेच्छा-सहित, क्रिया-नित्य-प्रवृत्त-बलि-स्वभावानां तिरुच्चङ्गरि [[तिरुच्चि - तरप्रदेशे|तिरुच्चित्तातर-प्रदेशे]] नित्य-सन्निहितो नाथ एव ॥ [[१|९]] ॥
 </details>
@@ -36,7 +35,7 @@ where the people are principled and clever and perform sacrifices.
 विद्यादान मुन्ताद दानगळिन्दुण्टाद महाकीर्तियुळ्ळवनू, शिष्टरु, ज्ञानी भक्तरु, अनु ष्ठानपररिन्द नित्यवू सहजवागि पूजॆयन्नु कॊळ्ळुव सर्वेश्वरनु तिरुच्चॆङ्गन्रूरिनल्लि तिरुच्चित्तारु नदिय तीरदल्लि नॆलॆसिरुववनू, लोकगळन्नु सृष्टिसि, रक्षिसि, लयिसुववनू अवने\! अवनॊब्बने\! ब्रह्मावूअवने, परमपुरुषनू अवने, शिवनागि देवतॆगळिगॆ उपकारवन्नु माडुववनू अवने, अवने ताने\! इवरुगळ नडुवॆहॊक्कु, ऒन्दुवस्तुवन्नू बिडदन्तॆ रक्षिसुववनू अवने. प्रपञ्चदल्लिरुव ऎल्ला वस्तुगळल्लियू अवने इरुवनु. हीगॆ अवनिद्दानॆ ऎन्दु हेळुमदु बरी स्तुति यल्ल. स्तोत्रवॆम्बुदु ऒब्बन ऎल्ला गुणगळन्नु हेळुमदल्लवे? स्वामिय गुणगळो समुद्रदष्टु आळ अगलवादम. नानु हेळुमदु अमगळल्लि कॆलवन्नु मात्र. आद्दरिन्द अदु खण्डित स्तोत्रवल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सृष्टि-स्थिति-प्रलय-कारी परात्-पर-दिग्-आस्यश् शिवोपकृद् असौ
 मध्ये ऽवतीर्य स किम् अप्य् अर्थम् उज्झति न [[नस्तोत्रम्|नः स्तोत्रम्]] एतद् अखिलम् ।
@@ -89,13 +88,13 @@ And things, one and all;’tis indeed no exaggeration.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मादि-सकल-जन्तूनां सृष्ट्यादेः कर्ता तिरुच्चङ्गनूरि स्थित इत्य् अयम् अर्थवादो न भवति, सत्य एवेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[P267]] सृष्ट्या सहेत्यादि - सृष्टिः, संहारः, पालनम् एतत् सर्वं स्वाधीनं यस्य तादृशः । ब्रह्मा परात्परः - मनुष्यादिभ्य इन्द्रादीनां वैलक्षण्यम् इव तेभ्य इन्द्रादिभ्यो वैलक्षण्यं तद्वान् ब्रह्मा तद्रूपः परात्परः । शिव उपकारकः स एव - तथैव देवेषु प्राधान्येन स्थितो रुद्रः । तावप्य् एतदधीनौ । मध्ये प्रविष्ट इत्यादि - मध्ये प्रविश्यैको ऽपि पदार्थः स्वतन्त्रो न तिष्ठति; सर्वे प्रकाराः स्वयं प्रकारी [[तिष्ठति|तिष्ठन्ति]] । यावद् अपि स एव — एवं विभज्य किम् इति वक्तव्यम् ? चेतनाचेतन-विभागेन सर्वं तदधीनम् । स्तुतिर् न भवति - अत्रार्थवादो नास्ति । ब्रह्मादीनामप्य् अयम् उत्कर्षो ऽभिधीयते । स उपचारः, अत्र विषये ऽर्थवाद-शङ्कापि नास्ति । एवम्, सर्वं यस्य स्वाधीनं भवति स कः ? इति चेत्, तिरुच्चित्तार्-प्रदेशे नित्य-सन्निहितो नाथ एव इत्य् आह । दानज-महा-कीर्तीनाम् — तत्र ग्रामे विद्यमाना दानेनागतया महत्या कीर्त्या युक्ताः । शत्रून् अपि दानेन वशीकर्तुं समर्थाः । दानं सामादिष्व् एकं किल । महा-कीर्तिः - ज्ञान-दानम् । ( लोके त्रीण्य् अतिदानानि कन्या पृथ्वी सरस्वती । एतेषाम् अतिदानानाम् । ) "विद्या-दानं विशिष्यते ।" अनेकेषाम् - "अमुको ऽमुक इति प्रसिद्धतया स्थितानाम् । ते ऽनेके "विदेशेष्व् अपि विख्याताः[^267_1]" इति शत्रु-देशेष्व् अपि प्रसिद्धत्वात्, शत्रवस् तत्र गता न प्रतिनिवर्तेरन्न् इति - अत्रागमनं न स्मरेयुः । एवंभूता अनेक इत्य् अर्थः । स्वात्म-भूतानाम् – स्व-सदृशानाम् इत्य् अर्थः । तद्-अधिकृतेषु कार्येषु जयम् अलब्ध्वा न निवर्तेरन् । सूक्ष्मेच्छा-सहित-क्रिया -- सम्यग्-ज्ञानं, ज्ञानानुरूप-समाचाराश् च । अरीन् ज्ञात्वा परिहर्तुं [[समर्थैज्ञनैः|समर्थैर् ज्ञानैः]], शत्रु-प्रयुक्त-बाधावकाशाचार-वैकल्याभावेन च युक्ताः । इन्द्रेण, अदिति-गर्भ-विनाशनस्य निदानम्, आचार-वैकल्यं किल अवकाशो जातः । "शत्रु-दण्डः सुवृत्तता"[^269_1] । नित्य-प्रवृत्त-बलि -- नित्यं भगवत्-समाराधनम् । नित्यप्रवृत्तेति - निरन्तरेत्य् अर्थः । बलिः - पूजा । स्वभावानाम् -- तदेक-यात्राणाम् । तिरुच्चंगनूरीत्यादि -- तिरुच्चङ्गनूरि तिरुच्चित्तार्-प्रदेशे नित्य-वास-कृत् सर्वेश्वरः - सृष्टया सह संहारं रक्षणं च कुर्वाणः ॥ [[६|९]] ॥
 
@@ -105,7 +104,7 @@ And things, one and all;’tis indeed no exaggeration.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ब्रह्मादि सकल चेतनों के सृष्ट्यादि कार्य करने वाले सर्वेश्वर ही तिरुच्चङ्गनूर विराजमान हैं - यह कथन, अर्थवाद ( प्रशंसा) नहीं हैं, किन्तु यथार्थ है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -168,5 +167,105 @@ And things, one and all;’tis indeed no exaggeration.
 \(i\) The Āḻvār avers that the Lord, enshrined in holy Tirucceṅkuṉṟūr Tirucciṟṟāṟu is the One, who controls all creatures from Brahmā down to the tiny insect and directs them through the different stages of creation, sustenance and dissolution, like unto the Soul directing and supporting the body.
 
 \(ii\) This song also highlights the manifold glory of the Brahmins residing in this holy centre, whose attainments place them on a par with the Lord Himself. The Āḻvār, finds it really heartening that there are a good many of them, attending on the Lord unremittingly, with great devotion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “It is not an exaggeration to say that emperumAn who is mercifully standing in thiruchchengunRUr is the one who creates, sustains and annihilates all entities starting from brahmA to an ant; this is the truth”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodai – generosity (of sharing knowledge etc)  
+perum – great  
+pugazhAr – having fame  
+enaiyar – many  
+than AnAr – those who are complete in gyAna (knowledge), Sakthi (power) etc to be said as emperumAn himself  
+kUriya – subtly spread  
+vichchaiyOdu – with scholarship  
+ozhukkam – practice  
+nadai – daily routine  
+pali – bhagavath ArAdhanam (worshipping of bhagavAn)  
+iyaRkai – having as nature  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARu – in thiruchchiRRARu  
+amarndha – standing  
+nAdhan – swAmi (lord)  
+padaippodu keduppuk kAppavan – being the controller of creation, sustenance and annihilation of universe  
+param paran – as said in “*brahmAdhyavasthAbhi: aSEsha mUrthi:*“, being the one who is beyond indhra et al who are desired by humans et al, as the para:para (most supreme)  
+piraman – brahmA (who is creator)  
+sivap pirAn – rudhra, who is also known as ISwara (who is having qualities such as purity etc due to engaging in annihilation, having bhagavAn as antharAthmA)  
+avanE – to be considered as himself (due to being the prakAri (antharAthmA) \[for them\])  
+idai – in between (these two, brahma and rudhra)  
+pukku – entering (as protector)  
+Or – single  
+uruvum – entity  
+ozhivu illai avanE – remaining without leaving any
+
+(not just being the controller/performer for creation, annihilation and sustenance)  
+yAvaiyum – all entities (which are created, sustained and annihilated)  
+thAnE – being him (due to being the antharAthmA of everything, and having everything as prakAra (form))
+
+(in this)  
+pugazhvu – praising (in the form exaggeration)  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is standing in thiruchchiRRARu in thiruchchengunRUr accepting the daily thiruvArAdhanam (worship) of many of those who are as famous as emperumAn himself, who are complete in subtly spread gyAnam and Sakthi, who are having scholarship and practice, and all of these as nature; he is the controller of creation, sustenance and annihilation of universe as said in “*brahmAdhyavasthAbhir aSEsha mUrthi:*“, being brahmA who is beyond indhra et al who are desired by humans et al, as the para:para, and rudhra, who is also known as ISwara, and entering in between them as well \[as vishNu\] and remaining as every entity not leaving a single entity and all entities being himself; in this, there is no praising (exaggeration).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *padaippodu …* – emperumAn is the one who is having srushti (creation), samhAram  (annihilation) and pAlanam (sustenance) at his disposal.
+- *pirama param paran* – Just as indhra et al are greater than humans et al, brahmA, the foremost dhEva (celestial being) is greater than indhra et al.
+- *sivap pirAn* – Similarly the most capable among the dhEvas, that is rudhra. Both of them are at emperumAn’s disposal as well.
+- *idaip pukku …* – In between, there is no independent entity; everything will be prakAra (form) and he remains the prakAri (substratum).
+- *yAvaiyum thAnE* – What is the need to unnecessarily highlight the individual entities? Every chEthana (soul) and every achEthana (matter) are at his disposal.
+- *pugazhvu illai* – This is not just for arthavAdham (praising/exaggeration). Even for brahmA et al, such greatness is attributed occasionally and that is merely for upachAram (honour). But in case of bhagavAn, there is no question of exaggeration.
+
+When asked “who is that person who has everything at his disposal?” AzhwAr says “*thiruchchiRRARu amarndha nAdhan*” (the lord who is in thiruchchiRRARu).
+
+- *kodaip perum pugazhAr* – The residents of this town are famous for their generosity. They are capable of even attracting their enemies by their generosity. dhAna (charity) is also one among sAma (talks), dhAna (charity), bhEdha (tricks), dhaNda (violence) \[the means to attract/convince others\]. perum pugazh (great fame) indicates gyAna dhAnam (giving knowledge) as said in “*vidhyA dhAnam viSishyathE*“.
+- *inaiyar* – Those who are famous as in “innAr” (this person), “innAr” (that person) and so on; as said in SrI rAmAyaNam bAla kANdam 7.15 “*vidhESEshvapi vigyAthA:*” (those who are famous even in other countries), since they are famous even in enemy countries, they will think that if they come here, they cannot return safely to their place, and hence will not enter this town. When it is recited as “*Enaiyar*“, it indicates that there are many such personalities here.
+- *than AnAr* – Those who are comparable to emperumAn. Just like him, they will not return without completing the task they take up.
+- *kUriya vichchaiyOdu ozhukkam* – Good knowledge and, conduct which matches that knowledge. Knowledge to know about enemies and destroy them, and being free from bad conduct which will facilitate their enemies to win over them. To destroy the womb \[of dhithi\], indhra used her misconduct as an opportunity. “*Sathru dhaNdassuvruththathA*” (Having good conduct is in itself a punishment for enemies).
+- *nadaip pali* – Daily bhagavath samArAdhanam (worship). nadai – continuous occurrence.
+- *pali* – pUjA (worship).
+- *iyaRkai* – Having this as their daily routine.
+- *thiruchchengunRUril …* – emperumAn who is eternally residing in thiruchchiRRARu in thiruchchengunRUr is the one who performs creation, sustenance and annihilation.
+</details>
 </details>
 </details>

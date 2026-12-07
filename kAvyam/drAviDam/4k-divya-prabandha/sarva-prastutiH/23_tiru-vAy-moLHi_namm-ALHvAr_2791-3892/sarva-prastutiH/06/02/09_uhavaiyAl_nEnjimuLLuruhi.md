@@ -1,7 +1,6 @@
 +++
 title = "०९ उहवैयाल् नॆञ्जिमुळ्ळुरुहि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६२ - ०९</summary>
 
 उगवैयाल् नॆञ्जम् उळ्ळुरुगि  
@@ -16,7 +15,7 @@ title = "०९ उहवैयाल् नॆञ्जिमुळ्ळुर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रीत्या मनो ऽन्तर्द्रावयित्वा [[त्वत्तामरसविशालनयनवीक्षण,|त्वत्-तामरस-विशाल-नयन-वीक्षण-विशाल-वागुरायां]] पातयिता नाशितवान् असि त्वच्-चरणेन । दयां न कृतवान् अस्य् अस्माकम् अल्प-गृहम् अस्माभिः पच्यमानम् अल्पौदनं च दृष्ट्वा [[त्वत्, मुख- कान्तौ|त्वद्-मुख-कान्तौ]] प्रकाशमानायां स्मितं कृत्वा न स्थितवान् असि । ॥ ६ ॥
 </details>
@@ -38,7 +37,7 @@ That wasn’t right:”
 अत्यासक्तियिन्द \(मितिमीरिद प्रेमदिन्द\) मनस्सु ऒळगडॆये करगि होगि, तावरॆयन्तॆ विशालवाद निन्न कण्णुगळ सञ्ज्ञॆय बलॆयल्लि सिक्किबीळुवुदक्कागि \(नम्मन्नु\) हाळुमाडिदॆ. निन्न तिरुवडिगळिन्द करुणॆयन्नु तोरलिल्ल. नम्म आटद चिक्क ऊटदॆलॆगळन्नू, नावु बेयिसि सिद्धपडिसिद स्वल्प अन्नवन्नू कण्डु, निन्न मुखद कान्तियु हॊळॆयुवन्तॆ मुसिनक्कु निन्तुकॊळ्ळलिल्लवल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रीत्यान्तर्-हृद्-द्रवन्तीस् तव कमल-विशालाक्षि-सस्नेह-वीक्षा-
 जालान्तः पातयन् श्री-पद-हति-मृदितं ते कुलीला-गृहं नः ।
@@ -102,7 +101,7 @@ Those engaged in God-love quite often undergo the pangs of separation, when He d
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "अयं 'गन्तुं न संमन्ये' इति रुन्धानो ऽतिष्ठत्, तस्य प्रयोजनं तदा स्याद् यद् अस्य यथेच्छं विनियोगो लभ्यते चेत्; कुत्रचिद् देश-विशेषे मुक्ताः संसारिभिः सम्बन्धं त्यक्त्वा यथा तिष्ठन्ति तथा ऽस्य मुखम् अपश्यन्त्यस् तिष्ठामः" इत्य् अध्यवस्य; "तूष्णीम् अतिष्ठन्, अनन्तरम्, [[स्व३मनुसन्द- धानास्तिष्ठाम|स्वम् अनुसन्दधानास् तिष्ठाम]] इति तिष्ठेद् अयम्" इति, "अन्यपरता-प्रकाशार्थम् [[मल्पगृहं|अल्पगृहं]] निर्मिमीमहे"[^2_9_av_alpagriha] इति [[निर्माण|निर्मातुम्]] उद्युक्ता जाताः;
 
@@ -113,7 +112,7 @@ Those engaged in God-love quite often undergo the pangs of separation, when He d
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 प्रीत्या मनो ऽन्तर्द्रावयित्वा - भोः ! त्वत्-प्रवृत्तिर् व्यर्था; विश्लेषं कृत्वा मनसि क्षतकणात् तत्-प्रयुक्त-द्रवीभावम् अन्तरा, अस्माकं प्रीत्या मनो ऽन्तर्द्रावयितुं किल त्वया विचारितम्; तन् न कारयितुं शक्यम् । स्वत्-तामरसेत्यादि - दिवसे दृष्टे ऽवटे पातयित्वा स्वाधीनं चिकीर्षुः । दृष्टिबन्धेन किलानन्यार्ह-करणम् । तामरसवत्-परिमल-शैत्य-रक्तिमवतोः, भोक्तृभिरनुभवेन परिच्छेत्तुम् अयोग्य-भोग्यता-प्रकर्षवतोः श्रीनयनयोर् अवलोक-रूपायां वागुरायाम् अन्तः पातयितुम् । "नेत्र" (नाच्या॰ ति॰ मो॰ २१४१४) इत्य् उक्त-दीर्घ-पाशः खलु । नेत्रे पतितश् चेत्, ज्वर-सन्निपतितवत् प्रलपेत्; "तामरस-नयनं दिव्यैः स्तूयमानं प्रधाननायकम्" (स॰ २६.३) इत्य् उक्त-प्रकारेण । नाशितवान् असि त्वच्-चरणेन - संकल्पेन विनाश्यं [[स्वस्यात्पगृहं|स्वस्याल्पगृहं]] किल, आसामल्पगृहं स्पृष्ट्वा नाशनीयम् । त्वद्-अल्पगृह-नाश-परिकरो न पर्याप्तो ऽस्य किम् ? जगद्-उपसंहारं करोति संकल्पेन किल । शेषभूतस्य चरणौ यथोद्देश्यौ, तथा प्रणयिनीनामपि श्रीचरणाव् उद्देश्यौ भवतः किल । नाशितवान् असि - [[केवलात्पगृहं|केवलाल्पगृहं]] न त्वं नाशितवान्; अस्माकमन्तःकरणम् अपि त्वं नाशितवान् भोः !; अल्पगृहेण सहास्माकं चित्तम् अपि क्षतवान् असि भोः । पादेनाल्पगृहं विनाश्य नयनेनास्मद्-अभिसन्धिं विनाशितवान् असि भोः ! इति वदन्ति । दयां न कृतवान् असि - कृपावद्भिः कर्तव्यं न कृतवान् । विश्लेषसमय एव प्रणयित्वं गतं किल, अथ नेत्रवद्भिः कर्तव्यं न करोषि । नेत्रलाभस्य प्रयोजनं समीचीनस्यावलोकनम् एव; तव मुखे स्थिते नेत्रे न भवतः किम् ? "मया कृतो दोषः को वेत्य् अवोचत्" । अस्माकम् अल्पगृहम् इत्यादि - तव सृष्टिवद् अनुपादेया किम् अस्माकं सृष्टिः ? उपादेयतमा किल । "मम सृष्टिरनुपादेया कथम् ? युष्माकं सृष्टिरुपादेया कथम्" इत्य् अब्रवीत् सः - त्वम् इव [[नीरम-निर्वायुरातपो|नीराग्नि-वायुर् आतपो]] जलकणम् एव भूतानि कृत्वा कर्मानुगुणकृता सृष्टिः किम् इयम् ? कर्दमान्तः सूक्ष्म-सिकता विशोध्यास्माभिर् वलय-हस्तैः श्रमेण कृता किलयम् । अस्माभिः पच्यमानाल्पौदनं च दृष्ट्वा त्वया [[पच्यमानात्पादनः|पच्यमानो ऽल्पौदनः]] निर्माल्यवद् बहिर् अन्येन भोक्तव्यो न भवति, त्वयैव भोक्तव्यः, अस्माभिः पच्यमानो ऽल्पौदनः "[[ओदन सर्वाच्छादनार्थ|ओदन-सर्वाच्छादनार्थं]] घृतं मेलयित्वा हस्त-मार्गेण यथा वहेत् तथा सह स्थित्वा[^2_9_1]" भोक्तव्यः किल । दृष्ट्वा त्वन्-मुख-कान्तौ प्रकाशमानायां स्मितं कृत्वा न स्थितवान् असि - अस्माकं लीला-विनोदं दृष्ट्वा प्रीतः सन् तव मुख-कान्तौ प्रकाशमानायां मन्द-स्मितं कुर्वन् स्थातुं न शक्तो ऽभवः । एवं कृत्वोचितं न कृतवानसीत्य् उपालभन्ते । दयां न कृतवान् असि - अस्मान् अल्पगृह-निर्माण-प्रवृत्ततया भावयित्वा नेत्राञ्चलेन त्वन्-मुख-कान्तिं स्मितं च दृष्ट्वा अनुभवन्तीर् न समम् अन्यथाः । पूर्णावलोकने इतर-साम्यं स्यात्; प्रणयिदर्शनं नेत्राञ्चलेन खलु । कथम् अनवलोकयन्त्यः स्थित्वाल्पगृहं विरचितवत्यः । [[आश्र्चर्यम्|आश्चर्यम्]] ॥ ६ ॥
 
@@ -122,7 +121,7 @@ Those engaged in God-love quite often undergo the pangs of separation, when He d
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर, 'मैं जाने की अनुमति नहीं दूंगा' यह कहते हुए रास्ता रोककर बैठ गये; तथा अपने मनोरथ की सिद्धि के पहले वे छोड़ने वाले भी नहीं हैं। इधर नायिका के सहित सखियों ने भी 'इन का मुख नहीं देखेंगी' यह निश्चय करके अपनी उदासीनता को प्रकट करने के लिये छोटा-सा कृत्रिम घर बनाना आरम्भ किया; इतने में नायक ने आकर, अपने चरणों से उस कृत्रिम गृह और भोजन को नष्ट कर दिया; इस पर युवतियां नाराज हो गई और अपने संकल्प को भूलकर बोलने लग गयीं । सर्वेश्वर के भी मनोरथ सिद्धि के कारण, उन के चरण बने; इसलिये श्रीचरण का आश्रय लेने वाले, सब कुछ कर सकते हैं। इस विषय को प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -181,5 +180,94 @@ Those engaged in God-love quite often undergo the pangs of separation, when He d
 24
 
 ता॥ नम्म अन्तरङ्गवन्नु सक्रोषपडिसि मनस्सु करगुवन्तॆ माडि, निन्न दिव्य कटाक्षगळॆम्ब बलॆयॊळगॆ नम्मन्नु सिक्किसिकॊळ्ळुवुद क्कोस्कर, नम्म चिक्क आटद मनॆगळन्नू, नम्म चिक्क ऊटद अन्नवन नीनु निन्न पादगळिन्द कॆडिसिबिट्टिरुत्तीयॆ. इदु निनगॆ उचितवे ? ई नम्म आटवन्नॆल्ला नीनु कण्डु, निन्न मुखकान्तियॊडनॆ मन्दहास वन्नु माडिकॊण्डु, सुम्मनॆ नोडिकॊण्डु निन्तिरबेकष्टॆ ! नीनु हीगॆ कॆडिसुवुदु अनुचितवादुदु-- (ऎन्नु त्ताळ ) (इदरिन्द-लीलाविभूति यल्लि चेतनरिगॆ इरुव आशॆयन्नु भगवन्ननु बिडिसुत्तानॆन्दु वेदान तत्त्ववू व्यक्तवागुत्तदॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, as he blocked the way, parAnguSa nAyaki and her friends went away from him and started building a sand castle; he became angry thinking “instead of acknowledging me, they are ignoring me” and knocked their sand castle; they become upset saying “instead of letting us build the sand castles while looking at your beautiful face, you destroyed it!”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki and her friends thought “Only when we interact with him as per his desire, there is benefit for his blocking us”. They remained silent thinking “We will not look at his face” as mukthar (liberated persons) would remain unrelated to samsAris (worldly persons) in certain places (paramapadham); they further thought “if we remained like this, he would think that we are thinking about him” and said “let us engage in building a sand castle to show that we are focussed on something else” and set out to do that; he became angry thinking “Not only are you ignoring me, you have also started focussing on some other activity” and kicked and destroyed the sand castle and their food; they in turn became angry and started speaking to him forgetting their vow \[of not speaking to him\]. Even his own desires get fulfilled with the help of his divine feet only. Whoever has the divine feet can have his desires fulfilled.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ugavaiyAl – due to the internal joy  
+nenjam – heart  
+uL urugi – melted  
+un – your  
+thAmarai – lotus like  
+thada – broad  
+kaN – eye’s  
+vizhigaL – glance  
+valai – in the net  
+agappaduppAn – to capture  
+engaL – our  
+siRRilum – sandcastle  
+yAm – we  
+adugiRa – heating  
+siRu sORum – food  
+kaNdu – seeing  
+nin – your  
+mugam – in the divine face  
+oLi thigazha – to have shining glow  
+muRuval – smile  
+seydhu – doing  
+ninRilai –  instead of standing and observing  
+un – your  
+thiruvadiyAl – with the divine feet  
+azhiththAy – destroyed;  
+thagavu seydhilai – you did this mercilessly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To have our heart melt with internal joy and to be captured in the net of the glance of your broad eye, we are building the sandcastle and heating our food; instead of seeing that, standing there and smiling to show the shining glow in your divine face, you destroyed those with your divine feet mercilessly. With this, it is implied that emperumAn will destroy the attachment of devotees in the material realm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugavaiyAl nenjam uL urugi* – Come on! Your task is useless; you are really looking to create joyful melting of our heart instead of melting of our heart due to your hurting us in separation; you cannot do that.
+- *un thAmarai …* – He will capture us by trapping in the same pit which we fell in the day time \[i.e., capturing us showing the same eyes as done previously\]; it is by this bonding through his glance that he makes one exist fully for him. To capture by the net in the form of the glance of the divine eyes which have lotus like fragrance, coolness, redness and enjoyability which cannot be fully enjoyed by the enjoyers.
+- *agavalai* – Inside the net. agavalai can also be construed as agaviya valai (vast net). It is said in nAchchiyAr thirumozhi 14.4 “*kaNNennum nedum kayiRu*” (the vast net in the form of your eye). If one gets caught in such an eye, he will blabber like being affected by fever \[which causes shivers\];  as said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai maganai*” (emperumAn who is lotus-eyed, and \[hence\] being the leader, worshipped by nithyasUris (permanent residents of paramapadham)).
+- *azhiththAy un thiruvadiyAl* – His own sandcastle \[material realm\] is destroyed just by his will; but their sandcastle needs to be destroyed by his physical touch; can you not use the same tool as you do for your sandcastle? He causes deluge using his sankalpam (will) only. Just as the SEshabhUtha (servitor) desires for the divine feet, the beloved girls in separation too desire for the divine feet.
+- *azhiththAy* – You did not just destroy our sandcastle; but you destroyed our heart too; nAchchiyAr thirumozhi 2.9 “*siRRilOdu engaL sindhaiyum sidhaikka*” (will you destroy our sandcastle and heart?). They are saying – you destroyed the sandcastle with your divine feet and our objective with your eyes.
+- *thagavu seydhilai* – You did not behave like a merciful person. Did you not discard the love while separating from us? Now, you are also not behaving like one who is having kaN (eye, mercy). Isn’t it the purpose of having eye to see good things ? nAchchiyAr thirumozhi – “*un mugaththana kaNgaLallavE*” (Aren’t those \[beautiful\] eyes in your face?).
+
+He asked “What mistake did I commit?”, they said,
+
+- *engaL siRRil …* – Is our srushti (creation) unacceptable like yours? Isn’t it acceptable? He asks “How is my creation unacceptable and yours acceptable?”; Did we create this according to karma (collective deeds of the souls), using fire and air, sunshine and droplets? Isn’t this built as said in nAchchiyAr thirumozhi 2.3 “*vaNdal nuNmaNal theLLi yAm vaLaik kaigaLAl siramappattOm*” (Putting efforts with our hands having bangles, built with the sand from the sand banks).
+- *yAm adu siRu sORum kaNdu* – The food you cook \[material realm\] cannot be consumed by anyone else; it is consumable only by you as in the case of nirmAlyathvam (food remnants of other dhEvathAs); isn’t the food we cook, consumed together as said in thiruppAvai 27 “*mUda ney peydhu muzhangai vazhivArak kUdi irundhu*” (Covered with ghee which drips through the forearm, it is eaten together)?
+- *kaNdu nin muga oLi thigazha muRuval seydhu ninRilaiyE* – You are not standing with a radiantly shining, smiling face, being pleased upon seeing our amazing activity; they become grieved that he is not showing his mercy on seeing their efforts.
+- *thagavu seydhilai* – You are not allowing us to enjoy your radiantly shining face and smile with our peripheral vision, pretending to be building the sandcastle. If we looked at you straight, it will be common for everyone; doesn’t one see her beloved with her peripheral vision only? How did they even build the sandcastle without seeing!
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ कॊळ् वन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०९८ - ०९</summary>
 
 कॊळ्वऩ्नाऩ् मावलि मूवडि ता ऎऩ्ऱ  
@@ -37,7 +36,7 @@ You are strong and you ride on an eagle.
 When will the time come that I join with you?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[“कாள எகஈன!|??]]
 हं त्व् इति वदन् शठक ! [[वश्वित|वञ्चित]]-कु-कंस ! ।
@@ -225,5 +224,81 @@ When do I get unto you bound?
 Alas! all his plans were thwarted by the Divine Lad, who vanquished the formidable array of His opponents and finally slew Kaṃsa himself.
 
 \(iii\) Vāṇaṉ (Bāṇāsura), an avowed enemy of Lord Viṣṇu, was, however, an ardent votary of minor deities. The Lord, appeared before him, mounted on Garuḍa, disabused him (Bāṇāsura) of his heretical notion of God-head and revealed His supremacy, chopping off his thousand arms, like felling trees in the forest. See also detailed notes under III-10-4.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “When will I unite with you who knows how to protect his devotees and how to eliminate their hurdles?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “When will reach you who is the eliminator of all hurdles?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAvali – ‘Oh mahAbali!  
+nAn – I  
+mUvadi koLvan – will accept three feet \[of land\]  
+thA – give’  
+enRa – saying so (attracted him by his childish speech)  
+kaLvanE – being mischievous  
+kanjanai vanjiththu – cheating kamsa so that his mischievous thoughts will die with him  
+vANanai – bANa  
+uL vanmai thIra – to destroy his inner strength  
+Or thOL Ayiram – unparalleled thousand shoulders/hands  
+thuNiththa – cut off  
+puL vallAy – Oh rider of garuda!  
+unnai – you (who is able to eliminate the enemies of your devotees)  
+engyAnRu porundhuvan – when will I reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh rider of garuda who mischievously said to mahAbali “Oh mahAbali! I will accept three feet \[of land\]; give”, who was cheating kamsa so that his mischievous thoughts will die with him, who cut off the unparalleled thousand shoulders/hands of bANa to destroy his inner strength! When will reach you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLvan* – Like the intelligent ways of people of kEraLa, emperumAn (going in to that region) said “I will not leave without accepting from you”. Alternatively – Looking at vAmana’s humble appearance, mahAbali thought “It will be nice if he accepts something from me” and knowing mahAbali’s thought, vAmana said “I will accept”. Another explanation – Looking at vAmana’s appearance which manifested nairapEkshyam (disregard, not expecting anything), mahAbali thought “Would he not accept something from me?” and vAmana said “Don’t think like that. I am expecting something from you”.
+- *nAn* – Me who will not leave without accepting from you.
+- *mAvali* – Since he came to beg for alms on the same day he was born, vAmana does not know how to address benevolent kings \[so he calls out “mAvali” by name\]. Before his birth, \[since there is no one greater than him\] there is no reason for him to glorify others; after taking birth, since he immediately arrived here for alms, he did not have time to learn \[so he called the king just by his name\]. As mahAbali was only praised by others and never called by name, hearing his name, he noticed the beautiful child, and joyfully asked “What do you need?”.
+- *mUvadi* – \[three feet of land\] Since those who accept from him never asked for such insignificant gift, he remained indifferent; vAmana said “Don’t be like that. Give me now”.
+- *enRa kaLvanE* – indhra surrendered to bhagavAn. A generous person have snatched his kingdom; thinking “I cannot destroy him like I destroyed rAvaNa et al since he is having some pseudo virtue \[of being generous\]. But indhra is begging for my help; how can we solve this issue?”, he assumed the form of a needy person, and attracted mahAbali by his beautiful appearance and sweet talks, even though mahAbali advised by sukrAchArya et al saying “he has arrived to fulfil the desire of dhEvas” – AzhwAr is saying “*kaLvanE*” due to all these mischievous activities.
+- *kanjanai vanjiththu* – kamsa being krishNa’s maternal uncle, placed the kuvalayApIda elephant and the wrestlers at the gates as if they stood there by mistake, and stood there pretending to be crying for krishNa; destroying all of those and such kamsa so that his evil thoughts are buried with him.
+- *vANan* … – emperumAn who arrived for vaiyALi (a joy ride) on periya thiruvadi (garudAzhwAr) and eliminated the inner strength immediately for bANa who held on to a kshudhra dhEvathA \[petty deity – rudhra, the subordinate deity of emperumAn for annihilation\]; bANAsura remained fearless after surrendering to rudhra as pure devotees would be fearless after surrendering to bhagavAn as said in thaiththiriya upanishath “*atha sO’bhayangathO bhavathi*” (jIvAthmA remains fearless after attaining paramAthmA).
+- *Ayiram thOL thuNiththa* – Since bANa became prideful, emperumAn abandoned him \[and thereby his hands were cut off\].
+- *puL vallAy* – Like *vAL vallAy* (expert in using the sword), *thOL vallAy* (expert in using the shoulder strength) etc., puL vallAy means one who is expert in riding the garuda.
+- *unnai engyAnRu porundhuvanE* – After acquiring knowledge about the true nature of the self, it appears that we \[were once united with him and now we\] have separated from him. After acquiring true knowledge about self, being with the material body is like pirAtti (sIthA) remained in separation in aSOka vana (forest) as said in SrI rAmAyaNam sundhara kANdam 21.15 “*ananyA rAgavENAham*” (I am not different from SrI rAma, like the rays of the sun). After acquiring true knowledge, the state of being in this material world since time eternal, looks like something which occurred accidentally. One should not lose this opportunity looking at your nature of being omniscient, omnipotent and having many auspicious qualities; and my nature is such that I should not lose you; in this case, please tell me “when will I unite with you?”. While servitude is inseparably present in all AthmAs, they are categorized as nithya (eternally free), muktha (once bound, now liberated) and badhdha (bound in the material relam) – similarly there is categorization in the divine consorts of emperumAn also. “*ananyA*” (not different) can be said to all AthmAs when the true nature of self is realized.  Once, he \[nanjIyar/nampiLLai\] casually explained this – \[When SrI mahAlakshmi is explained as part of bhagavAn in some parts of SASthram, why is she identified as part of jIvAthmAs?\] When bhEdham (difference) is explained between ISvara and his consorts, it explains that like all jIvAthmAs who are different from bhagavAn, the consorts are also different; where aikyam (unity/similarity) is explained, the ultimate state of pArathanthriyam (total dependence) is explained \[i.e., their thoughts/speech/actions are perfectly harmonious with emperumAn that there is no difference between them\].
+- *Ayiram thOL* … – bANAsura was bewildered and considered himself very strong due to having thousand hands. Oh emperumAn who removed those extraneous hands and left him with just the apt (two) hands!”. He is said in thiruchchandha viruththam as “*Ayiram karam kazhiththa Aadhi mAl*” (the primordial lord who eliminated the thousand hands).
+- *unnai engyAnRu porundhuvanE* – When will I reach you who eliminated the hands of bANa and made him helpless?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎम्मिडर्कडिन्दु इङ्गॆन्नैयाळ्वाने\\!इमैयवर्तमक्कुमाङ्गनैयाय्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९० - ०७</summary>
 
 ऎम्मिडर्कडिन्दु इङ्गॆन्नैयाळ्वाने\!इमैयवर्तमक्कुमाङ्गनैयाय्\!  
@@ -14,7 +13,7 @@ title = "०७ ऎम्मिडर्कडिन्दु इङ्गॆन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अस्मद्-दुःखं निवर्त्यत्र मां नियमयन्न् अनिमिषाणाम् अपि तथा निर्वाहको भूत्वा रक्त-दल-विकसत्-तामरस-केदार-शीतल-[[तिरुप्पलिगुडिशा|तिरुप्पुलिङ्गुडी-शायिन्]] । अस्माकं दासानां कोलाहलं दृष्ट्वा प्रीतिं प्राप्यास्मासु हृष्यत्स्व् अन्तः प्रेम्णि वर्धमाने, एतन्-मुग्ध-लोकेषु पश्यत्सु त्वम् एकस्मिन् [[दिन|दिने]] उपविशास्माकं चक्षुषो ऽग्रे ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ and feel joy in their hearts as they see your devotees praise you.
 संसारदल्लि उण्टागुव नम्मदुःखगळन्नु, होगलाडिसि, ईलोकदल्लि, नन्नन्नु निन्न दास नागि माडिकॊण्डु आळुववने, ब्रह्मा मॊदलाद देवतॆगळिगू, अल्लि रक्षकनागिरुववने, कॆम्पाद, मॊग्गुगळु, अरळुवन्तॆ, तावरॆहूगळुतुम्बिद, जलप्रदेशगळिन्द समृद्धवाद, तम्पाद, तिरुप्पु ळिङ्गुडियल्लि मलगिरुववने, नन्नदासरु ऎन्दु नीनुप्रीतियिन्द करॆयुव नित्यसूरिगळु, निन्नन्नु अनुभविसुव सम्भ्रमवन्नु माडुव कोलाहलवन्नु, कण्डु, नाम सन्तोषप्पट्टु, मेलॆमेलॆ आनन्दवन्नु पडॆदु, मनदल्लि निन्नमेलिन, प्रेममहॆच्चागुवन्तॆ, ई लोकदल्लिरुव मन्दिगळु, काणुवन्तॆ, नीनु, नम्म, कण्णमुन्दॆये, ऒन्दु ऒन्दुदिन बन्दुइरबेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 धूत्वास्माकार्तिम् अस्मान् इह तु निजतयाऽऽदाय तद्-वत् सुराणां
 भूत्वा हृष्टारुणाब्जोदक-शिशिर-मही-शी(श्री)त-[[चिञ्चाकुटी !|चिञ्चा-कुटीश !]] ।
@@ -84,13 +83,13 @@ And we thereupon rejoice and the duds on Earth behold you, as well.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 दुर्बलानां प्रबलानां चाविशेषेण रक्षकस् त्वं, वयं यथा वर्धेमहि तथा नेत्रयोर् [[एकस्मिन|एकस्मिन्]] [[दिन|दिने]] उपविशेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 अस्मद्-दुःखं निवर्त्य - अस्माकं सांसारिक-सकल-दुःखानि दूरीकृत्य । अत्र मां नियमयन् - भगवत्-ज्ञानस्य [[ज्ञानस्यानहें|ज्ञानस्यानर्हे]] इह लोके मम दास्यं स्वीकर्तः । अनिमिषाणाम् अपि तथा निर्वाहको भूत्वा - अकिञ्चनानाम् अस्माकमेवेति न, "ईश्वरो ऽहम्" इति स्थितानां ब्रह्मादीनाम् अपि
 
@@ -100,7 +99,7 @@ And we thereupon rejoice and the duds on Earth behold you, as well.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दुर्बल और सबल सवकी समान रूप से रक्षा करने वाले आप, हमारी अभिवृद्धि के लिए एक दिन हमारे नयनों के सामने विराजमान होने की कृपा कीजिये; यह प्रार्थना, प्रस्तुत गाथा से की जा रही है ।
 
@@ -165,5 +164,96 @@ And we thereupon rejoice and the duds on Earth behold you, as well.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, Who is reposing in cool Tiruppuḻiṅkuṭi, is the Universal Saviour Who extends protection not only to the frail humans over here, in this land of dark nescience, but also to the hefty, head-swollen denizens of the upper worlds. The Āḻvār entreats the Lord to walk down to where he is, the tamarind tree in Āḻvār Tirunakari, or at least get up and remain seated. “Just for a day” should not be taken literally; it is like a man, in deep thirst, asking for water just to moisten his parched-up lips or a person wanting merely to have a glance of something hidden, which he longs to see. Certainly, on seeing the object longed for, he would want to embrace it and do things of that sort. In the process, the Āḻvār would also like to watch and enjoy the jubilation of the Lord’s devotees besides giving a chance to the men of the world, caught up in worldly pursuits, to behold the Lord in the altered posture and appreciate His gracious gesture, betokening his fellow-feeling.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “You who are the protector of the able and the weak, should remain in front of our eyes for one day to make us sustain ourselves”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+em – our  
+idar – all sorrows caused by avidhyA (ignorance) etc  
+kadindhu – eliminate  
+ingu – in this world  
+ennai – me  
+ALvAnE – being the one who accepts my service  
+imaiyavar thamakkum – for brahmA et al who don’t blink their eyes  
+Angu – there  
+anaiyAy – being the protector who first removes the hurdles and then fulfils their desires  
+sem – reddish  
+madal – petal  
+malarum – blossoming  
+thAmarai – having lotus  
+pazhanam – having water bodies  
+thaN – cool  
+thiruppuLingudi – in thiruppuLingudi  
+kidandhAy – oh one who is mercifully resting for your devotees!  
+nammudai – so as to say “our people”  
+adiyar – your distinguished devotees, nithyasUris  
+kavvai kaNdu – seeing the celebration (caused by experience)  
+nAm – us  
+ugandhu – being pleased  
+kaLiththu – being joyful  
+uLam – in heart  
+nalam – affection  
+kUra – to have  
+madam – ignorant  
+i – this  
+ulagar – residents of this world  
+kANa – to see  
+nI – you (who always gives joy to nithyasUris)  
+oru nAL – at least one day  
+engaL kaNmugappE – in front of our eyes  
+irundhidAy – should mercifully reside
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is mercifully resting for your devotees in the cool thiruppuLingudi which has water bodies with lotus blossoming with reddish petals, to eliminate all our sorrows caused by avidhyA and to accept our services in this world, and to protect brahmA et al who don’t blink their eyes, first by removing their hurdles and then fulfilling their desires! You should mercifully reside in front of our eyes at least one day, for us to see the celebration of nithyasUris, your distinguished devotees, to identify them as “our people”, and for us to be pleased and joyful to have affection in our heart, and for the ignorant residents of this world to see.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em idar kadindhu* – Eliminating all our worldly sorrows.
+- *ingu ennai ALvAnE* – Oh one who engages me in your service in this world which is not a place for knowledge about bhagavAn!
+- *imaiyavar thamakkum AnganaiyAy* – Not only for us who are akinchana (helpless), oh one who is the controller for brahmA et al who consider themselves to be supreme as said in SrI bhagavath gIthA 16-14 “*ISvarOham*” (I am the controller)!
+- *sem madal …* – Oh one who is mercifully resting in the invigorating thiruppuLingudi which has water bodies where blossoming lotuses with reddish petals exist! There is lotus everywhere – both inside and outside \[emperumAn himself has lotus eyes, lotus feet etc\].
+- *nammudai …* – We should become pleased seeing how your devotees enjoy you, that pleasure should reach its peak \[as joy\] and due to that the affection in our heart towards you should grow.
+- *immada ulagar kANa* – To be seen even by the ignorant residents of this world, who don’t know to differentiate between left and right hands.
+- *nI oru nAL irundhidAy engaL kaN mugappE* – You should mercifully remain in front of our eyes at least for one day. Should you, who are giving constant audience to nithyasUris, not present yourself to our eyes at least for one day? Should your audience be available for qualified persons only?
+</details>
 </details>
 </details>

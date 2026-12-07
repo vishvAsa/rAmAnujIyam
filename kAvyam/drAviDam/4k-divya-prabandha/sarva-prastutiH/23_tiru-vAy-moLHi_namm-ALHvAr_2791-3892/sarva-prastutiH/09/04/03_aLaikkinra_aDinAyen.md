@@ -1,7 +1,6 @@
 +++
 title = "०३ अळैक्किन्र अडिनायेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०८ - ०३</summary>
 
 अळैक्किन्र अडिनायेन् नाय्कूळैवालाल्  
@@ -14,7 +13,7 @@ title = "०३ अळैक्किन्र अडिनायेन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आक्रुश्यन् दासः श्वाहं श्वा अखण्डित-पुच्छेन, अभिमतं सूचयन्न् इव मम मनः शिथिलं भवति । वर्षार्थे तदा पर्वतम् उद्धृत्य गो-समूहं रक्षितवन्, असती भवति कृपेति दुःखं प्राप्नोमि ॥ ३ ॥
 </details>
@@ -33,7 +32,7 @@ worried that I may not receive your grace.
 स्वामी\! नानु अळुत्तळुत्तले निन्नन्नु कूगि करॆयुत्तिद्देनॆ. नायियॊन्दु तन्न ऒडॆयनिगॆ विश्वासवागिरुवन्तॆ नानूनिनगॆ विश्वासवागिये इद्दु, निनगॆ दासनागिये इद्देनॆ. नायियु तन्न मनदभाववन्नु ऒडॆयनिगॆ तिळिसलु तन्नडॊङ्काद बालवन्नु ऎत्तिअल्लाडिसुवन्तॆ, नानू नन्न मनदल्लिरुव आसॆगळन्नु, निन्नन्नु नोडुव आसॆयन्नु, कूगिकरॆदे तिळिसुत्तिद्देनॆ. हिन्दॊम्मॆ इन्द्र नु कोपदिन्द मळॆसुरिसिदाग ऒन्दुबॆट्टवन्ने ऎत्ति गोमगळ समूहवन्ने रक्षिसिदवने. ईग नन्न मेलेकॆ आ कृपॆयन्नु नीनु तोरुत्तिल्ल\! नन्न विषयदल्लो निन्न कृपॆयु तप्पि होगुत्तिदॆ. ऎन्दे ननगॆ तोरुत्तिदॆयाद्दरिन्द नन्नमनस्सु बहळ क्षोभॆगॊण्डिदॆ. ऎन्दु कळवळ पडुत्तारॆ आऴ्वा ररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासाधमस्याह्वयतो मनो मे
 श्वेवाल्प-पुच्छो वदति स्व-दैन्यम् ।
@@ -81,13 +80,13 @@ Me Your grace evades and this my mind does pain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 एवम् आक्रोशे कृते ऽप्य् आगमनादर्शनात्, [[आतिं|आर्तिं]] हस्त-मूल्यं कृत्वा रक्षणे दीक्षितानां तव गुणानां बहिर्भूतो जातः किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[आनुश्यन्|आक्रुश्यन्]] दासः श्वाहम् - अयोग्यः सन् क्षुद्रः सन् वर्तमानः, आक्रोशामि । रुच्या न जह्यात् । उपगमे तच्-छिरसो ऽवद्यं यथा स्यात् तथा किल स्वस्य स्थितिः । श्वा, स्वस्य स्वामिनः स्वस्याभिमते रुचिं ज्ञापयेत् [[पुच्छेत|पुच्छेन]]; तत्-पुच्छं खण्डितं चेत् ज्ञापनं दुश्शकं स्यात् किल; तद्वत् मम मनः क्लिश्यति । अनेन - स्वस्य विद्यमानः क्लेशो वाचाम् अगोचर इत्य् उक्तम् । निस्साधनः सन्न् आशां करोमीति वा । वर्षार्थ इत्यादि - इन्द्रे ऽश्म-वर्षं वर्षति, तदा पर्वतम् उद्धृत्य गोपान् [[गाश्चात्यैव|गाश् च त्रात्वैव]] निदानेन रक्षितवन् । असती भवति कृपा इति दुःखं प्राप्नोमि - "तारतम्यम् अकृत्वा रक्षतो महा-गुणस्य मम अनुपयुक्तत्वान् नाशं प्राप्स्यति" इति क्लिश्यामि इति यामुनाचार्यैर् उक्त-प्रकारः । तं भाष्यकारः श्रुत्वा "अयम् अर्थः सुन्दरः, तथापीदानीम् अस्य विद्यमानाया दशाया अनुरूपो न भवति, तस्मात्, 'गावो गोपाश् च वर्षे यथा दुःखं न प्राप्नुयुस् तथोद्धृत्य कृतस्य निरोधस्यास्य महा-गुणस्याहं बहिर्भूतः किम् ?' इति क्लिश्यामि" इति ॥ ३ ॥
 
@@ -96,7 +95,7 @@ Me Your grace evades and this my mind does pain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से आक्रोश करने पर भी जब सर्वेश्वर को आते नहीं देखा तब, आति को ही निमित्त बनाकर रक्षा करने में दीक्षित आपके गुणों से क्या मैं बहिर्भूत हो गया ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -160,5 +159,87 @@ Me Your grace evades and this my mind does pain.
 \(i\) The Āḻvār feels agitated why the Lord, who sheds His grace on all yearning votaries, should withhold it from him alone, in spite of his inordinate longing for incessant communion with Him.
 
 \(ii\) The Āḻvār submits that he is fully aware of his humble stature and yet, devoured by inordinate God-love, he keeps calling Him, like unto a dog trying hard to express its feelings to its master by twisting its tail. Pity unto the dog, with a short tail, which cannot function in this regard as effectively as a tail of better length! The Āḻvār feels that he too is in the same predicament as the dog with a dwarf tail, unable to express adequately his pangs of separation from the Lord. To a question, supposed to have been put to him by the Lord, as to why he aspires for Him without the requisite means and equipment, the Āḻvār rejoins that He has to shed on him His redemptive grace, in the same way as He shielded the cattle and shepherds from the terrific rains, unleashed by Indra, by holding aloft Mount Govardhan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, after AzhwAr called out to see emperumAn, he was with great distress and still emperumAn did not arrive; he feels pained thinking “is he not having the quality of protecting those who are without means and anguished?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+azhaikkinRa – calling out (out of great desire)  
+adi – being without refuge and having such relationship with you  
+nAyEn – me who is inferior to cause disrepute to you, my  
+en uLLam – my heart which is filled with sorrow
+
+(in your presence)  
+nAy – dog
+
+(its thought)  
+kUzhai – small  
+vAlAl – wagging its tail  
+kuzhaikkinRadhupOla – as it will reveal  
+kuzhaiyum – breaking;
+
+(indhra)  
+anRu – that day (when he caused distress through hail)  
+mazhaikku – as a remedy for that rain  
+kunRam – hill  
+eduththu – lifted  
+A – cows (which don’t even know to pray for protection)  
+nirai – herds  
+kAththAy – oh one who protected!
+
+(your)  
+aruL – boundless mercy
+
+(on me)  
+pizhaikkinRadhu – ignoring  
+enRu pEdhuRuvan – I am worried.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am calling out for you, being without refuge and having such relationship with you; I am inferior to cause disrepute to you and my heart is filled with sorrow; as a dog will reveal its thoughts by wagging its small tail, my heart is breaking; oh one who protected the herds of cows by lifting the hill as a remedy for the rain on that day! I am worried to see that your boundless mercy is ignoring me. Also implies that you are missing your mercy \[towards me\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *azhaikkinRa adi nAyEn …* – Being unqualified and inferior, I am still calling out for you due to my distress. He cannot avoid calling out for him, due to the taste towards him. But if he attains, he thinks he will cause disrepute to emperumAn. A dog will reveal its desire to its owner by its tail only; if the tail is small, it will be difficult to inform its thoughts; similarly, my heart is paining here. With this, AzhwAr is saying that his sorrow is beyond words. Also implies that though AzhwAr is not having any means, he is still desiring for emperumAn.
+- *mazhaikku …* – Oh one who protected the cowherds and the cows by seeing their distress as the reason, when indhra rained hail!
+- *pizhaikkinRadhu aruL enRu pEdhuRuvanE* – ALavandhAr mercifully explains “I am worried ‘you are going to lose your great quality of protecting everyone by not help me’ “. emperumAnAr mercifully heard that and said – the meaning is nice; but, it does not fit AzhwAr‘s current state of mind; hence AzhwAr is saying “I am worried thinking ‘Am I outside this great quality of lifting the hill to protect the cows and cowherds from getting affected by the rain?’ “
+</details>
 </details>
 </details>

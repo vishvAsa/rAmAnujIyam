@@ -1,7 +1,6 @@
 +++
 title = "०२ ऒत्तार् मिक्कारै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२४ - ०२</summary>
 
 ऒत्तार्मिक्कारै इलैयायमामाय,  
@@ -34,7 +33,7 @@ I, your slave, cannot describe all that you did for me:
 सरिसमानरन्नू मिगिलादवरन्नूइल्लदवनाद महाआश्चर्यकारकनादवने, ऎल्ला वस्तुगळिगू तक्कवनागि अवुगळिगॆल्ल प्राणभूतनागिरुववने, नन्नन्नु हडॆद साटियिल्लद तायियू तन्दॆयू आगिरुववने, अज्ञानिगॆ अरिवन्नित्त उपकारिये, निन्न उपकारगळन्नु पादसेवकनाद नानु अरियॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* [[मध गोर सैक्ष व सुधास्वाज्यानुषङ्गान्वायौ|मधु-गोरसैक्षव-सुधा-स्व्-आज्यानुषङ्गान्वयौ]] — इति पाठान्तरम् ।
 
@@ -237,5 +236,103 @@ And Preceptor, ‘tis beyond me to list out all your favours.
 \(i\) While patting on the back of his forward mind, in the preceding song, the Āḻvār realised that even such an evolved mind was but the Lord’s gift and, therefore, he passed on to sing the glory of God.
 
 \(ii\) When this song was discoursed upon, by that great preceptor, Empār, the question was raised by some one in the learned assembly as to who is the first spiritual preceptor for every Individual. Some said, “The Guru who imparts the requisite spiritual knowledge”, while some others observed “It is the Śrī Vaiṣṇava who puts us on to the spiritual preceptor for acceptance”. Empār, however, clarified: “Indeed, the Lord, seated in the region of our heart, is the first Preceptor, hidden and unseen though, for it is He who, from His vantage position inside us, granted us the impulse not to resist but to yield to the good offices of the visible preceptors outside and of the helpers who put us on to such preceptors.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऒत्तार् मिक्कारै इलैयाय मामाया  
+ऒत्तायॆप्पॊरुट्कुम् उयिराय्, ऎऩ्ऩैप् पॆऱ्ऱ  
+[[P39]] अत्तायाय्त् तन्तैयाय् अऱियातऩ अऱिवित्त  
+अत्ता! नी चॆय्तऩ अटियेऩऱियेऩे.  
+
+ottAr mikkArai ilai Aya mA mAya!
+
+ottAi ep poruTkum uyirAi, ennaip peRRa at-tAyAit tandaiyAi aRiyAdana aRivitta attA! nI seydana aDiyEn aRiyEnE.
+
+My Lord with no one equal to You or to exceed You! You are One full of great wonders! You take incarnations that are compatible with all species in this world! I cannot even comprehend the help You have given to me in the form of mother, father, and AcAryan. SvAmi deshikan presents the guNam sung in this pAsuram as 'upakR^itibhiH priyam' - He who is dear to us by all the help that He gives us (in the form of our mother, father, AcAryan, etc.) - peRRa at-tAyAit tandaiyAi aRiyAdana aRivitta attA!
+
+sAkShAt svAmi explains the gist of this pAsuram as 'sammilita svarasa sadR^isha rasattai anubhavittavar ippATTil sammilita sarva priya jana sambandha rasattai anubhavikkiRAr - AzhvAr who was enjoying the experience of the nectar of all tastes in his association with emperumAn in the previous pAsuram, is now enjoying the nectar of his association with his well-wishers in the form of his mother, father and AcAryan, for all of which emperumAn is the Sole cause by being their antaryAmi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+After praising his heart, AzhwAr relishes emperumAn’s merciful favours towards him by informing emperumAn about that.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr says to emperumAn “I cannot count the number of favours you, who are without any expectations, have done to me with much expectations towards me, reforming my heart to be favourable towards you and so on”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that such tasteful emperumAn has done countless favours towards him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. When this pAsuram was discussed once in the assembly of embAr, a question was asked “Who is the prathamaguru (first guru) for the AthmA?” Some SrIvaishNavas said “it must be the AchArya”; others said “that would be the SrIvaishNava who led the AthmA to the AchArya”; at that time embAr said “No! It is bhagavAn only; even when a SrIvaishNava invites an AthmA to approach an AchArya, it is sarvESvaran who ensures that the AthmA accepts the proposal without rejecting it. In previous pAsuram, AzhwAr praised his heart saying that it was his heart which united him with emperumAn. At that time the heart asks “Why are you praising a passer-by without knowing the root cause?” AzhwAr then says “if I contemplate deeper, I understand that emperumAn is the cause for my heart leading me to emperumAn and without realising that I simply praised my heart” and starts praising sarvESvaran.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oththAr mikkArai ilaiyAya – not having anyone equal or greater (for such tasteful nature)  
+mAmAya – being very spectacular (even if enjoyed every moment, each moment being so new and relishable)  
+oththAy epporutkum – descending in all forms to give joy  
+uyirAy – being the bearer of everything (like the AthmA bearing the body)  
+ennai – me  
+peRRa – created  
+a – having such distinct relationship  
+thAyAy – being mother who looks after the desires of the child  
+a – being the cause for such creation  
+thandhaiyAy – being father who looks after the well-being of the child  
+aRiyAdhana – those experiences which one is ignorant about  
+aRiviththu – taught  
+aththA! – Oh one who has the natural relationship (to do such favours)!  
+nI – you (who have natural relationship unlike the mother/father of this world who have a relationship due to specific reason of being born to them due to karma)  
+seydhana – favours done  
+adiyEn – being a servitor  
+aRiyEn – would not know fully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has natural relationship with me! You have none equal or greater than you (in your tasteful nature) and are most spectacular every moment; you descend in all forms to give joy to us and you are the bearer of all entities; you are the mother who cares for my desires and the father who cares for my well-being; you are the AchArya (teacher) who taught what I don’t know; Even though I am your servitor, I don’t fully know the limitless favours done by you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s v**hlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oththAr mikkArai ilaiyAya mAmAya!* – Did you accept me because you are lacking in something? Even for the master of SrI mahAlakshmi, there is one dhAridhryam (poorness/poverty) – as explained in SvEthASvathara upanishath “*na thathsamaSchyAbhyadhikaScha dhruSyathE*” (for that paramAthmA, no one equal or greater is seen) – he too is lacking in having someone equal or greater.
+- *mAmAya* – this is so spectacular!
+- *oththAy epporutkum* – You are so great, but what did you go through? One who has no one equal or greater, takes birth in different forms.
+- *epporutkum oththAy* – you descended as vishNu amidst brahmA and rudhra; you became the brother of indhra (as vAmana); you descended as humans in rAma, krishNa avathArams; you were born in animal species as mahAvarAha (great boar); you descended in plant species as kubjAmaram (dwarf mango tree). Even while taking a plant form, he assumes to be a dwarf tree so that even women and ignorant can climb (reach out easily). Why is he assuming these forms? If he takes birth maintaining his supremacy, they will leave him out of fear; if he makes himself too lowly, they will ignore him; so he assumes many different species to attract them. kUraththAzhwAn‘s athimAnusha sthavam 15th SlOkam is quoted here which reflects this meaning.
+
+What did he do by assuming such incarnations?
+
+- *uyirAy* – emperumAn will care for the jIvAthmA as the AthmA himself cares; it is also explained as emperumAn being the dhAraka (bearer).
+- *ennaip peRRa aththAyAy* – instead of just being foster mother, being real mother who longs for a child, gives birth from her own body and cares for all his desires.
+- *thandhaiyAy* – the mother is just the one who carries the child; but the father is the seed-giver and one who cares for his well-being.
+
+not only that;
+
+- *aRiyAdhana aRiviththu* – As explained in Apasthamba dharma sUthram, “*SarIramEva mAthApitharau janayatha:*” (the mother and father only give birth to the body), not just being mother/father, but also being the AchArya who nurtures knowledge; “*sa hi vidhyAstham janayathi thathSrEshtam janma*” (that AchArya triggers the (second) birth of the Sishya through knowledge). He has vowed to help jIvAthmAs as in SrI rAmAyNam “*Ethath vrathtam mama*” (this is my vow) and bhagavath gIthA “*mAmEkam SaraNam vraja*” (surrender unto me only).
+- *aththA* – Oh the one who has done great favours! Since he is the owner, he is bound to help us in these ways. AzhwAr says as said in subAla upanishath “*mAthA pithA bhrAthA nivAsaSSaraNam suhrudhgathirnArAyaNa:*” (SrIman nArAyaNan is mother, father, brother, abode, refuge, friend, goal). He himself said in periya thiruvanthAdhi 5 “*peRRa thAy nIyE piRappiththa thanthai nI maRRaiyArAvArum nI*” (you are my mother, father and every relationship).
+- *nI seydhana* – if it is one or two favours, we can list them out; since there are too many, he just says “favours done by you”. Those favours done by svAmi (master) to me who is SEshabhUtha (servitor).
+- *adiyEn aRiyEnE* – you who bestowed such favours may know what was done by you; I can only experience the bliss and be submerged into it instead of counting those favours.
+</details>
 </details>
 </details>

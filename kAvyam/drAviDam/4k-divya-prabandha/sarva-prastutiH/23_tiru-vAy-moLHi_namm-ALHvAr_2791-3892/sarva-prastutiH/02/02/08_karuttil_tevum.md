@@ -1,7 +1,6 @@
 +++
 title = "०८ करुत्तिल् तेवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१९ - ०८</summary>
 
 करुत्तिल्देवु मॆल्लाप्पॊरुळुम्,  
@@ -33,7 +32,7 @@ Is there anyone like him who can do that?
 सङ्कल्पमात्रदिन्दले देवतॆगळन्नू ऎल्ला वस्तुगळन्नू बरमाडिद \(सृष्टिसिद\) अत्याश्चर्यकारकनाद स्वामियन्नल्लदॆ, मूरु लोकगळन्नू क्रमगॊळिसि, सुभद्रवागि नॆलॆगॊळिसि, तम्म चिन्तनॆयल्लिये इरिसिकॊण्डु, रक्षिसतक्क स्वभाववन्नुळ्ळवरु बेरॆ यारिद्दारॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्व-सङ्कल्प-मात्रेण देवान् तद्-अन्यत्
 तद्-अन्यच् च निर्माय [[वृद्धि|वृद्धिं]] नयन्तम् ।
@@ -43,7 +42,12 @@ Is there anyone like him who can do that?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सङ्कल्पतस्सुरनरादि समस्तलोकान् संवर्ध्य भाति परमः प्रभुरेष मायी । एवं विना किमपरो जगतां स्थिति त- द्रक्षां च कर्तुमुचितः प्रभुरस्ति कश्चित् ॥
+[[P135]]
+
+[[सज्जल्प तस्सुरनरादिसमस्तलोर्का|सङ्कल्पतस् सुर-नरादि-समस्त-लोकान्]]  
+संवर्ध्य भाति परमः प्रभुर् एव मायी ।  
+[[एनं|एतं]] विना किम् अपरो जगतां स्थितिं त-  
+[[द्रां|द्रक्षां]] च कर्तुम् उचितः प्रभुर् अस्ति कश्चित् ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -182,13 +186,95 @@ To preserve by sheer will all the three worlds?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र करुत्तिल्-तन्न सङ्कल्पदिन्द, तेवु-देवतॆगळू, ऎल्ला पॊरुळुम-मिक्क (मनुष्यादि) सकलपदार्थगळू, वरुत्तित्त उण्टा गुवन्तॆ माडिद, मायम् आश्चरकरवाद शक्तादिगळुळ्ळ, पिरानै आ-(नम्म स्वामियन्नु बिट्टु, आर्-बेरॆ यारुताने, मूवल कुम्-मूरुलोकगळन्नू, तिण्-दृढवाद, नि-स्थितियुण्टागुवन्तॆ, तिरुत्ति-अनिष्ट निवारणादिगळिन्द परिष्करिसि, तम्मु तन्न सङ्कल्पक्कॆ वश्य वागिरुवन्तॆ, इरुत्ति- इट्टु कॊण्डु, काक्कु रक्षिसुव, इदनर्- स्वभाववुळ्ळवरु ?
+[[प्र|प्र॥]] करुत्तिल् - तन्न सङ्कल्पदिन्द, तेवु - देवतॆगळू, ऎल्ला पॊरुळुम - मिक्क (मनुष्यादि) सकल-पदार्थगळू, वरुत्तित्त - उण्टागुवन्तॆ माडिद, मायम् - [[आश्चरकरवाद|आश्चर्यकरवाद]] [[शक्तादिगळुळ्ळ|शक्त्यादिगळुळ्ळ]], पिरानै आ - (नम्म स्वामियन्नु) बिट्टु, आर् - बेरॆ यारु ताने, मूवलकुम् - मूरु-लोकगळन्नू, तिण् - दृढवाद, नि - स्थितियुण्टागुवन्तॆ, तिरुत्ति - अनिष्ट-निवारणादिगळिन्द परिष्करिसि, तम्मु - तन्न सङ्कल्पक्कॆ वश्यवागिरुवन्तॆ, इरुत्ति - इट्टुकॊण्डु, काक्कु - रक्षिसुव, इदनर् - स्वभाववुळ्ळवरु ?
 
-ता॥ तन्न सङ्कल्पदिन्द देवमनुष्यादि सकलपदार्थगळन्नू सृष्टि माडि बॆळॆसुत्तिरुव मायाचेष्टितनाद नम्म स्वामियन्नु हॊरतु इन्नु यारु ताने सर्वलोकगळन्नू स्थिरवागि निल्लिसि (अनिष्ट निवारणादि गळिन्द) रक्षिसुव स्वभाववुळ्ळवरु ? (तायियु शिशुवन्नु प्रसविसि ताने रक्षिसुवन्तॆ सकललोकगळन्नू ताने सृष्टि माडि ताने रक्षिसुत्तिदानॆन्दु तात्पर.)
+ता॥ तन्न सङ्कल्पदिन्द देव-मनुष्यादि सकल-पदार्थगळन्नू सृष्टि माडि बॆळॆसुत्तिरुव माया-चेष्टितनाद नम्म स्वामियन्नु हॊरतु इन्नु यारु ताने सर्व-लोकगळन्नू स्थिरवागि निल्लिसि (अनिष्ट-निवारणादिगळिन्द) रक्षिसुव स्वभाववुळ्ळवरु ? (तायियु शिशुवन्नु प्रसविसि ताने रक्षिसुवन्तॆ सकल-लोकगळन्नू ताने सृष्टि माडि ताने रक्षिसुत्तिदानॆन्दु [[तात्पर|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This cuts across the popular notion that Brahmā is the functional Deity for creation and Viṣṇu, the Deity for sustentation. Actually, Mahā Viṣṇu controls all the three functions of creation, preservation and dissolution, and Brahmā and Rudra are mere functionaries on His behalf.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+करुत्तिल् तेवुम् ऎल्लाप् पॊरुळुम्  
+वरुत्तित्त मायप्पिराऩैयऩ्ऱि, आरे  
+[[P32]] तिरुत्तित् तिण्णिलै मूवुलकुम्, तम्मुळ्  
+इरुत्तिक् काक्कुम् इयल्विऩरे?  
+
+karuttil dEvum ellAp poruLum varuttitta mAyap pirAnai anRi, ArE tiruttit tiN nilai mU ulagum tammuL iruttik kAkkum iyalvinarE.
+
+Who else is there other than shrIman nArAyaNan, Who, by His mere will, created all the gods including rudra, indra etc., is the antaryAmi in everyone, a well-wisher for all without exception, ensures an orderly functioning of everything in all the universes, and bestows auspiciousness on all and removes inauspiciousness for all?
+
+SvAmi deshikan presents the aspect of BhagavAn's Supreme Lordship that is sung in this pAsuram as 'jagad avana dhiyam' - He whose mind is set on protection of all things in the worlds that He created - mU ulagum tammuL iruttik kAkkum iyalvinarE. shrI PBA explains this as 'mU ulaga'ngaLaiyum kAppadaiyE eppOdum sindai seybavan' - He whose thoughts are always on protecting what He has created, which includes everything without exception in all the worlds. Just as He created everything with His mere will, He protects everything with His mere sankalpam (will) as well. He alone is sarveshvaran because His mind is always devoted to protection of all the beings that He created, even as the mind of the mother who gives birth to a child considers it her responsibility to protect the child she gave birth to. One need not be confused thinking that the Protector has to be different from the Creator, as is sometimes incorrectly believed by some. He accomplishes the function of creation of all things by being the antaryAmI of the four-faced brahmA, and by being his guide and power.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “since emperumAn performs creation, protection etc., through his mere will, he is the ISwara (supreme controller)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn is the only protector in all manners”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “Since emperumAn has creation and protection under his full control, he is the ISwara (supreme controller)“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karuththil – with his will/thoughts  
+thEvum – dhEvas (celestial beings)  
+ellAp poruLum – all beings such as manushya (humans) etc.  
+varuththiththa – created (to have their sustenance)  
+mAyam – one who is having spectacular abilities etc  
+pirAnai – ISwara  
+anRi – else  
+ArE – who is  
+mUvulagum – all worlds  
+thiN – strong  
+nilai – to have such state  
+thiruththi – reform (through eliminating undesirable aspects)  
+tham uL – in his thoughts  
+iruththi – firmly placing (them)  
+kAkkum – protecting  
+iyalvinar – (who is) having such nature?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Other than the spectacularly capable supreme emperumAn who created dhEvas and all other beings through his sankalpam, who else is having such nature to reform all worlds to such strong state and protect them by firmly placing them in his thoughts? emperumAn’s protective nature is emphasised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karuththil … kAkkum* – The spectacularly capable sarvESvaran out of his own will, creates all dhEvas and other beings; who else other than he, reforms the three worlds (sample for all worlds) to have a strong stable state, keeps them in himself (his mind) and aptly protects them? He protects as stated in SrIvishNu purANam 1.22.19 “*nahi pAlana sAmarthyam ruthE sarvESvaram harim \| …*” (No one other than hari (vishNu) has the ability to protect – this is well known fact).
+- *iyalvinarE* – Who has this as true nature?
+</details>
 </details>
 </details>

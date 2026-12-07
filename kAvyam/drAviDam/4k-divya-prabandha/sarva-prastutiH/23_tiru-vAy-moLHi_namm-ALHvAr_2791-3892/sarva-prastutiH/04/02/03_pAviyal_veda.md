@@ -1,7 +1,6 @@
 +++
 title = "०३ पावियल् वेद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३६ - ०३</summary>
 
 पावियल् वचेतनऩ् मालै पलगॊण्डु,  
@@ -14,7 +13,7 @@ title = "०३ पावियल् वेद"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 छन्दो-युक्त-वेद-समीचीन-मालाः नाना आदाय, देवानाम् महा-मुनीनाम् च स्तुत्यतया स्थितस्य ।  
 रक्त-चरणयोर् उपर्य् अलङ्कार-रक्त-स्वर्ण-तुलसीत्य् एव, आक्रोशति हा प्रबल-पापिष्ठायाः मम माला ॥ ३ ॥
@@ -38,7 +37,7 @@ What can I do?”
 गानक्कॆ हॊन्दिकॊण्डिरुव \(छन्दोबद्धवाद\) वेदगळ उत्तमवाद हलवारु मालॆगळन्नु बळसिकॊण्डु, देवतॆगळू महर्षिगळू स्तुतिसुत्तिरुववन सुन्दरवाद तिरुवडिगळ मेलॆ मुडिसिरुव अपरञ्जि चिन्नदन्थ तुलसि ऎन्तले, प्रबलपातकगळन्नु माडिदवळाद नन्न मगळु \(सुन्दरवाद तलॆगूदलुळ्ळवळु\) कूगुत्ताळल्ल, अय्यो. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अवर्धयत यूयम् अप्य् उरु-गुणाः ! सुतां कामपि
 प्रसूय किम् अहं वदान्य् अति-विमुग्ध-मत्-सम्भवाम् ।
@@ -128,13 +127,13 @@ Like unto many a garland exquisite.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 एकस्य ग्रामस्योपकारम् कृतवान् इत्य् एव न, एकस्य देशस्योपकारम् अकरोत् तस्य पार्श्वे स्थितस्य प्राप्तौ कः प्रतिबन्धक इति वदतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 छन्दो-युक्त-वेद - छन्दोभिर् अधीयमान-वेदेत्य् अर्थः । अनुष्टुप्-त्रिष्टुप्-बृहतीत्यादि छन्दो-युक्त-वेदेति यावत् । समीचीन-माला - तत्र समीचीनाः श्री-पुरुष-सूक्तादि-रूपाः मालाः । "सर्वे वेदा यत् पदम् आमनन्ति" (कठ॰ १.२) "वेदैश् च सर्वैः अहम् एव वेद्यः" (गी॰ १५.१५) इत्य् उक्त-प्रकारेण सर्वैर् वेदैस् तस्य एव प्रतिपाद्यत्वे ऽपि स्वरूप-रूप-गुणानाम् वाचक-भागान् आदाय । यद् वा, वेदम् समीचीन-मालाश् चेति आराधने विभूति-विषयत्वेन विस्तृतम् वेदम्, श्री-पुरुष-सूक्तादींश् चादायेत्य् अर्थः । देवानाम् महा-मुनीनाम् च स्तुत्यतया स्थितस्य - देवेषु सनकादिषु च "सङ्घैः सुराणाम्" (विष्णुधर्मे माङ्गल्यस्तोत्रम्) इत्य् उक्त-प्रकारेण स्तुत्वाऽऽश्रयमाणेषु लोकान् आक्रम्य स्थितस्य । रक्त-चरणयोः - "महा-मूलम् चरण-कुसुमम् एकम् अधो-मुखम् विकास्ये" (तिरुवाशिरियम् ५) इत्य् उक्त-प्रकारेण मस्तकस्य उपरि पुष्प-वत् प्रादुर्भूते उपर्य् आलोकिते ऽनुभाव्यम् भवति रक्तिमा यस्य । पादे रागः खल्विमाम् एवम् अकरोत् । यद् वा, रक्त-चरणयोर् इत्य् अनेन - चरणयोर् रागः उच्यते, रागश् च मध्यस्थतया[^2_3_1] "स्थित-स्वर्ण-सुन्दर-चरणे" (तृतीय तिरु अ॰ ८८) इति प्रकारेण, आश्रितानाश्रित-विभागम् अन्तरेण सर्वेषाम् शिरस्य् अवस्थापन-रूपम् आर्जवम् । "पल्लव-सदृश-श्रीपादौ मम मस्तके" (तिरुनेडुन्ताण्डकम् १) इति प्रावण्य-हेतुः किल चरणयोर् आर्जवम् । रक्त-चरणयोर् उपर्य् अलङ्कार-रक्त-स्वर्ण-तुलसी - तच्चरणयोस् समर्पित स्पृहणीय-श्री-तुलसीत्य् एवोक्त्वाऽऽक्रोशति । इत्य् एवाक्रोशति - भुजयोर् अर्पिताम् मालाम् दीयमानाम् अपि नाददीत ।  
 हा - आश्चर्ये ऽव्ययम् । प्रबल-पापिष्ठायाः मम - अविनाश्य् अजहत्-पापम् कृतवत्याः मम । यद् वा, अनुभवैक-विनाश्यम् पापम् इत्य् अर्थः । माला - (अत्र माला-शब्देन तद्-एक-निरूपक-केश-पाश-द्वारा नायकी लक्ष्यते) स्व-मालाम् केशाश् च पश्यद्भिर् अनुभाव्याम् अवस्थाम् इयम् अनुभवतीति ध्वनिः । एतादृश-मालावतीयम् अन्याम् मालाम् अभिलषते । वक्षोमालेय- अन्याम् एकाम् अभिलषते । वक्षस्-स्थल-मालायाः व्यामोहस्य विषयः स तस्य व्यामोहस्य विषया इयम् ॥ ३ ॥
@@ -144,7 +143,7 @@ Like unto many a garland exquisite.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — केवल एक ग्राम ही नहीं, अपितु जिन्होंने पूरे भू-लोक का उपकार करने वाले समीपस्थ वामन भगवान की प्राप्ति में क्या प्रतिबन्ध है; यह भाव, इस गाथा से व्यक्त किया जा रहा है।
 
@@ -202,5 +201,82 @@ Like unto many a garland exquisite.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī covets the tuḷaci, worn at the feet of the Lord, when He spanned the Universe long, long ago and the great Sages and Devas worshipped Him with beautiful garlands, namely, the sweet metrical compositions of the Vedas. The Mother is indeed surprised that her lovely daughter of ravishing beauty, the garland coveted by the Lord Hīmself, should cover yet another garland.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram – mother says “My daughter (parAnkuSa nAyaki) desires for the thiruththuzhAy (thuLasi) from the divine feet of emperumAn who divinely measured the worlds”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, mother says “My daughter calls out for the thiruththuzhAy from the divine feet of thrivikrama who is glorified by all worlds”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. mother says “My daughter is saying – What is the impediment in getting that which is held by the one who helped the whole world instead of the one who helped just a town?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pA – in chandhas (poetic meter)  
+iyal – existing  
+vEdham – vEdha sUkthams (sacred hymns)  
+nal – divinely  
+pal – many  
+mAlai – garlands  
+koNdu – having  
+dhEvargaL – dhEvas  
+mA munivar – eminent sages like sanaka et al  
+iRainja – to be worshipped  
+ninRa – (measured the world and) stood  
+chE adi mEl – on the reddish divine feet  
+aNi – adorned (by them)  
+sem – reddish  
+pon – desirable like gold  
+thuzhAyenRE -only that thiruththuzhAy (thuLasi)  
+kUvum – she is calling out;  
+kOL vinaiyAttiyEn – I have very strong/well-known sins, my  
+kOdhai – flower garland like daughter, or daughter who is wearing a flower garland.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn (measured the world and) stood to be worshipped by dhEvas and eminent sages like sanaka et al, who are having vEdha sUkthams which are existing in chandhas, with many divine garlands; I, a great sinner, have a daughter who is herself \[tender like\] a flower garland, and who is calling out only for the thiruththuzhAy which is desirable like reddish gold and is adorned on the reddish divine feet of such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pA iyal vEdham* – vEdham which is composed of hymns. \[Alternatively\] vEdham which is spoken with poetic meter, i.e., vEdham which has different meters such as anushtup, thrishtup, bruhathI etc. \[depending on the number of words in a line\]
+- *nal mAlai* – with the best garlands among such vEdham – that is with SrI purusha sUktham etc. \[Why specifically hymns from vEdham?\] Though bhagavAn is glorified in other places too, since his nature and qualities are clearly revealed in vEdham, using \[such vEdham which says\] katavalli upanishath 1.2.15 “*sarvE vEdhA yath padhamAmananthi*” (the vEdhams which speak about the nature of paramAthmA who is the ultimate goal) and in Sri bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (I am the object of knowledge in all vEdhams). Alternatively, reading vEdham and nanmAlai separately, it is explained as – with vEdham which speaks about worship of emperumAn and SrI purusha sUktham which speaks about his nithya vibhUthi and leelA vibhUthi.
+- *dhEvargaL mA munivar iRainja ninRa* – emperumAn standing as the refuge, after divinely measuring the world, to be worshipped by dhEvas (celestial beings) and sages like sanaka et al as said in SrIvishNu dharmam “*sankaissurANAm*” (When thrivikram measured the world with his foot, he was worshipped by dhEvas, humans and other celestial beings).
+- *sEvadi* – as said in thiruvAsiriyam 5 “*mA mudhal adip pOdhu onRu kavizhththalarththi*” (a great lotus flower, placed in an upside-down posture), when the divine foot appears like a flower on the head, AzhwAr lifts his head and sees the enjoyable reddish colour of the foot. It is the rAgam (redness indicates attachment) in the beginning/feet which changed parAnkuSa nAyaki to be in her current situation. Alternatively – it is explained as feet with sevvai (Arjava – honesty). Honesty for the foot is being neutral towards devotees and others and touching all as said in mUnRAm thirvanthAdhi 88 “*podhu ninRa ponnam kazhal*” (the attractive, beautiful divine feet which are common for everyone). The Arjavam (honesty) of his divine feet makes everyone engage in them as said in thirunedunthANdagam 1 “*thaLir puraiyum thiruvadi en thalai mElavE*” (His blossoming divine feet are on my head).
+- *sEvadi mElaNi sem pon thuzhAy* – She was calling out for the gold-like attractive thiruththuzhAy (thuLasi) on such divine feet.
+- *enRE kUvumAl* – Even if she was given the garland which he wore on his shoulders, she would not accept. Al – exclamation, additional word for poetic sound.
+- *kOL vinaiyAttiyEn* – I who have sins which will finish me surely. Alternatively – kOl – strong. Sins which can only be exhausted by experiencing the results \[of such strong\] sins.
+- *kOdhaiyE* – \[kOdhai means flower garland, lock \[hair\] and a girl who is wearing garland\] Four explanations – 1) She, who will torment those who see her garland and lock, is herself being tormented now! 2) She who is having such lock is desiring for another garland \[that is worn by emperumAn\]. 3) She herself, being a garland on \[emperumAn’s\] chest, is desiring for another garland! 4) emperumAn is crazy about the garland on his chest and she is crazy on such emperumAn.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ कुडैन्दु वण्डुण्णुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६७ - ११</summary>
 
 कुडैन्दुवण् डुण्णुम् तुऴाय्मुडि याऩै,  
@@ -35,7 +34,7 @@ any sickness they have will go away:
 दुम्बिगळु ऒळहॊक्कु मधुवन्नुण्णुवन्थ तुलसिय हारवन्नु तलॆयल्लि धरिसिरुववनन्नु पडॆदुकॊण्ड सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु ऒट्टुगूडिसिद मातिन हारवागिरुव ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळु दुःखसङ्कटगळन्नु ऒडॆदु चूरुचुरागिसि ओडिसिबिडुत्तवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अन्तर्-विशद्-भ्रमर--पीत-लसत्--तुलस्य्-  
 आपीडाङ्घ्रि--संश्रित--कनत्+++(=प्रीतिकर)+++-कुरुका-शठारेः ।  
@@ -45,7 +44,10 @@ any sickness they have will go away:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-शृङ्गावृताद्र्रतुलसीधरमौळिदीपं सुत्ता शठारिमुनिराह शुभं सहस्रम् । तत्रदमसि दशकं शुभमार्ति मालां सर्वां च हन्ति जगतां सहसैव दिव्यम् ॥
+[[शृङ्गावृताद्र्रतुलसीधरमौळिदीपं|भृङ्गावृतार्द्र-तुलसी-धर-मौळि-दीप्तं]]  
+[[सुत्ता|स्तुत्वा]] शठारि-मुनिर् आह शुभं सहस्रम् ।  
+[[तत्रदमसि|तत्रेदम् अस्ति]] दशकं [[शुभमार्ति मालां|शुभम् आर्ति-मालां]]  
+सर्वां च हन्ति जगतां सहसैव दिव्यम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -212,7 +214,7 @@ Whose honey the swarming bees partake, will all our ill disband.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:11. This decade facilitates to attain the holy feet of Śrīman Nārāyaṇa**
 
@@ -313,15 +315,108 @@ The Saint Maṇavāḻamāmuni, after throughly analyzing the subject matter of 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति वण्णु भ्रमरगळु, कुन्नु प्रवेशिसि, उण्णु-मकरन्न पानमाडुव, तुम् - तुळसीमालॆयन्नु, मुडिया किरीटदल्लि धरिसिरुव सर्वेश्वरनन्नु, अजैन - सर्वप्रकारदिन्दलू आश्रयिसिद, र्तॆ-रम्यवाद, कुरुकूर्-कुरुकापुरियल्लि अवतरिसिद, शडकोर्प श्रीशठारिय, मिडैन् सङ्गतवाद, कॊल्-सूक्तिगळिन्द, तॊडै-मालॆ यागि रचिसल्पट्ट, आयिरत्तु-सहस्रपद्य मालॆयल्लि इप्पत्तु-ई हत्तु पद्यगळु, नोट्कळ्ळि-पापरूपवाद सकलव्याधिगळन्नू उड्डॆन्नु- ध्वंसमाडि, ओडुविक्कुम-ओडुव (नष्टवागुवन्तॆ) माडुवुवु.
+[[प्रति|प्र॥]] वण्णु भ्रमरगळु, कुन्नु प्रवेशिसि, [[उण्णु-मकरन्न|उण्णु-मकरन्द]] पानमाडुव, तुम् - तुळसीमालॆयन्नु, मुडिया किरीटदल्लि धरिसिरुव सर्वेश्वरनन्नु, अजैन - सर्वप्रकारदिन्दलू आश्रयिसिद, र्तॆ-रम्यवाद, कुरुकूर्-कुरुकापुरियल्लि अवतरिसिद, शडकोर्प श्रीशठारिय, मिडैन् सङ्गतवाद, [[कॊल्-सूक्तिगळिन्द|शॊल्-सूक्तिगळिन्द]], तॊडै-मालॆयागि रचिसल्पट्ट, आयिरत्तु-सहस्रपद्यमालॆयल्लि इप्पत्तु-ई हत्तु पद्यगळु, नोट्कळ्ळि-पापरूपवाद सकलव्याधिगळन्नू उड्डॆन्नु- ध्वंसमाडि, ओडुविक्कुम-ओडुव (नष्टवागुवन्तॆ) माडुवुवु.
 
-ता॥ (कॊनॆयल्लि ई दशकवन्नु पठनमाडुववरिगॆ उण्टागुव फल वन्नु सूचिसुत्तारॆ.) दिव्य तुलसीमालालङ्कृत किरीटधारियाद श्री भगवन्ननन्नु सर्वप्रकारदल्लि आश्रयिसिद श्रीशठारिमुनिवरर सूक्ति मालॆयाद सहस्रगाधात्मक महाप्रबनदॊळु ई दशकवु पठनमाडुव वरिगॆ उण्टागुव सकलविध पापव्याधिगळन्नू निरूलमाडि नाशपडिसि अवरन्नु रक्षिसुवुदु ऎन्दु तात्पय्य, 
-पुंसयः प्रणयिनः पुरुषार्थसी निर्न्न फलारपरवद्यगात् । तद्रस्यतार्हगुणजातसमर्थनेन तत्सवनं सरसमाह स सप्तमेन ॥ 
-84 
-प्रथम शतक. 
-( द्र-उ-ता-र ॥ 
-सच्चित्ता कर्ष हेतो रघशमननिधेर्निभोग्यामृतस्य त्यागे हेतूतस्य प्रवहदुपकृ तेर्दुजस्वानुभूते । त्यागाकां हानिरोदु तहृदयपृथकारनि त्या क्षमस्य स्वातष्टस्य गायच्छमहरयशसस्सेवनं स्वाद्व वोचत् ॥ 
-(ई सप्तमदशकद सारांश) 
-ई दशकदल्लि परमपुरुषार्थवाद श्रीमन्नारायणन समा श्रयणवं बिट्टु अन्यफलापेक्षिगळादवरन्नु निन्दिसि, अवन कल्याणगुण गळन्नु निरूपिसि, अवन आराधनवु भक्तरिगॆल्ला सुखरूपवागिरुवुदॆन्दु प्रतिपादिसि, अवन आश्रयणदल्लिरुव स्वारस्यवन्नु वर्णिसि इरुत्तारॆ.
+ता॥ (कॊनॆयल्लि ई दशकवन्नु पठनमाडुववरिगॆ उण्टागुव फलवन्नु सूचिसुत्तारॆ.) दिव्य तुलसीमालालङ्कृत किरीटधारियाद [[श्री भगवन्ननन्नु|श्रीभगवन्तनन्नु]] सर्वप्रकारदल्लि आश्रयिसिद श्रीशठारिमुनिवरर सूक्तिमालॆयाद सहस्रगाथात्मक [[महाप्रबनदॊळु|महाप्रबन्धदॊळु]] ई दशकवु पठनमाडुववरिगॆ उण्टागुव सकलविध पापव्याधिगळन्नू [[निरूलमाडि|निर्मूलमाडि]] नाशपडिसि अवरन्नु रक्षिसुवुदु ऎन्दु [[तात्पय्य,|तात्पर्य.]]
+
+[[पुंसयः प्रणयिनः|पुंसः स्वयं-प्रणयिनः]] पुरुषार्थ-[[सी|सीम्नो]]  
+[[निर्न्न फलारपर|निन्दन् फलान्तर-परान्]] [[वद्यगात्|??]] ।  
+तद्-रस्यतार्ह-गुण-जात-समर्थनेन  
+[[तत्सवनं|तत्-सेवनं]] सरसम् आह स सप्तमेन ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr says that this decad will eradicate all the difficulties which are obstacles for bhakthi.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains removal of the great disease of samsAram (material life) as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the end – AzhwAr says that this decad will eradicate the attachment for ulterior benefits which are obstacles for experiencing bhagavAn.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – beetle  
+kudaindhu – submerged  
+uNNum – eating the honey  
+thuzhAy – thuLasi  
+mudiyAnai – sarvEsvaran who is having it on his head  
+adaindha – (by all means) rich  
+then – most benevolent  
+kurukUrch chatakOpan – nammAzhwAr‘s  
+midaindha – closely knit  
+sol – words  
+thodai – having poetic meter  
+Ayiraththu ippaththu – this decad among the thousand pAsurams of thiruvAimozhi  
+nOygaLai – great disease (of actions which are result of ahankAra, wealth, lust)  
+udaindhu – breaking them  
+Oduvikkum – will make them leave instantaneously
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn‘s divine head is decorated with closely placed thuLasi leaves that are filled with honey in which beetles are submerged while drinking it. The most benevolent nammAzhwAr who is from AzhwArthirunagari  glorified such emperumAn in this decad which is among the thousand pAsurams of thiruvAimozhi which are compiled with beautiful words and poetic meter. Such decad will eradicate the great disease of samsAram after breaking it into pieces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kudaindhu vaNduNNum thuzhAy mudiyAnai* – emperumAn who is wearing divine crown which is decorated with thuLasi garland – the beetles which entered the garland seeking honey (like delving into an ocean), happily consumed the honey and even after all the honey was extracted, stay there not wishing to leave. Such emperumAn is glorified here.
+- *adaindha thenkurukUrch chatakOpan* – Just like those beetles were unable to back out of the honey in thuLasi leaves, AzhwAr is unable to withdraw from enjoying bhagavAn. Such AzhwAr mercifully compiled this decad.
+- *midaindha sol thodai Ayiraththu ippaththu* – Though the pAsurams are an outpouring of overflowing emotions of AzhwAr, the words too want to participate in the service and request AzhwAr to use them in his pAsurams.  For those who can recite this decad among the thousand pAsurams, their sins which make them think aiswaryam (wealth – worldly pleasures), kaivalyam (self-enjoyment) as the goal, will scoot.
+- *nOygaLai udaindhu Oduvikkum* – Even while (the effect of) those sins leave him – they won’t leave as a whole. They will be broken into pieces and driven out as explained in periya thirumozhi 8.10.7 “*vaLLalE! un thamarkku enRum naman thamar kaLLar pOl*” (Oh most benevolent! for your devotees, yama dharmarAja’s assistants are like totally unwanted \[they won’t even approach them\]).
+
+Final summary from nampiLLai:
+
+- In the first pAsuram, AzhwAr censured the kEvalar \[those desiring for self-enjoyment\].
+- In the second pAsuram, AzhwAr explained the attitude of emperumAn towards those who are fully existing for him.
+- In the third pAsuram, when asked “Of these two categories, which one do you belong to?”, AzhwAr replied “I just enjoyed you and my obstacles got removed”.
+- In the fourth pAsuram, AzhwAr asked “What reason can I give to leave emperumAn who transformed me like this?”.
+- In the fifth pAsuram, AzhwAr said “when the gOpis of AyarpAdi leave krishNa, I will leave him”.
+- In the sixth pAsuram, when asked “What if he leaves?”, AzhwAr replied “I will not allow that”.
+- In the seventh pAsuram, when asked “What if you leave him?”, AzhwAr replied “He will not let me leave him”.
+- In the eighth pAsuram, when asked “did he not let you be separated from him in samsAram until now?”, AzhwAr replied “now that I have approached him with nappinnai pirAtti’s \[nILA dhEvi’s\] recommendation, even he himself cannot leave me”.
+- In the ninth pAsuram, AzhwAr said “why does this question \[of leaving him\] even arise? Once we have mixed together, it will be impossible to separate us”.
+- In the tenth pAsuram, AzhwAr said “I will eternally enjoy the auspicious qualities and will not become tired”.
+- Finally, he explains the result for those who practices this decad.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 7th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

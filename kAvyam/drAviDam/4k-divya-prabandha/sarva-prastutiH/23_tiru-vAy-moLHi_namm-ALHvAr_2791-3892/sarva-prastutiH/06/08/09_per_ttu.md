@@ -1,7 +1,6 @@
 +++
 title = "०९ पेर् त्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२८ - ०९</summary>
 
 पेर्त्तुमऱ् ऱोर्गळैगण्  
@@ -18,7 +17,7 @@ title = "०९ पेर् त्तु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वस्त्व्-अन्तरेणैकेनोपायेन पापिष्ठाहं [[केनचिच्छ्रन्याऽस्मि|केनचिच् छून्याऽस्मि]], जल-तरङ्गाणाम् उपरि चरित्वाऽऽहारम् अन्वेषमाणा बृहन्-नारद-संघाः। नील-संघातवन्-महामेघ-सदृशं कृष्णं दिविषन्-नायकं दृष्ट्वा, वार्ताम् आदाय कृपां कृत्वा वदत प्रतिदिनम् आगत्य स्थित्वा ॥ ६ ॥
 </details>
@@ -39,7 +38,7 @@ and then come back at dawn and tell me what he said to you:”
 नीरिन अलॆगळ मेलॆ सञ्चरिसुत्ता आहारवन्नु हुडुकुव नीरु कोळिगळ गुम्पुगळे, \(तन्न प्रियतमनिन्द\) अगलि बेरॊब्ब सॊरगिदवरन्नु पापियाद ननगॆ साटियादवरन्नु कण्डिल्ल. मळॆगालद दट्टवाद महामेघगळ हागॆ अत्याकर्षकनाद परमपदवासिगळ ऒडॆयनन्नु कण्डु, समाचारवन्नु तिळिदु, कृपॆमाडि \(नन्न बळि\) यावागलू बन्दु इरुत्ता, ननगॆ हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तं हित्वैक-सु-रक्षकान्तर-विना-भूताऽति-पापिन्य् अहं
 पाथो-वीचि-चरास् समाहत-निजाहारा ! बृहन्-नारदाः ! ।
@@ -102,13 +101,13 @@ These birds are commissioned by the Nāyakī to go and meet the Lord in Heaven, 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन बृहन्-नारद-पक्षि-समूहान् प्रति युष्मासु गतेषु स नागच्छेच् चेद् अपि तद्-वार्ताम् आदायागत्य मां नित्यम् उज्जीवयतेति वदति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 वस्त्व्-अन्तरेणैकेनोपायेन पापिष्ठाहं केनचिच् छून्याऽस्मि - स्व-परिकरेष्व् एकेन काल-क्षेपं कुर्याद् इति दशापि निवृत्ता। आकिंचन्य-पुरस्करणम् एव किल तदीय-विषयेऽपि। युष्मान् विना को ऽपि रक्षकः मम नास्ति। वस्त्व्-अन्तरेणैकेनोपायेन - स्वामिन्याः लङ्कायाम् एका त्रिजटा वा स्थिता, वने त्याग-समये [[एकाकित्वावस्थायामेको|एकाकित्वावस्थायाम् एको]] वाल्मीकिर् भगवान् वाऽतिष्ठत्; भर्त्रा त्याग-समये[^8_9_1] एकेन पित्रा वा भवितव्यं किल। पापिष्ठाहम् - नायकः स्वयम् एव रक्षको भवेत्, तादृशस्य करं त्यक्त्वा गमनस्य निदानं पापम् अकरवम्। जल-तरङ्गाणाम् उपरि चरित्वा - आवरण-जलम् विरजा, एतत्-सर्वम् अतिक्रम्य गन्तुं सामर्थ्यम्। चरित्वा - स्थले इव जले संचरण-सामर्थ्यम्। आहारम् अन्वेषमाणाः - एतेषां गतिवद् इदम् अप्य् एकं पौष्कल्यं[^8_9_2] किलास्याः। मय्युपवासकृशायां सत्याम्, युष्माकं कण्ठस्याधो न अवतरेत् किल, माम् अपि युष्मान् इव कृत्वा किल जीविता भवेत्। नील-संघातवन्-महामेघ-सदृशं कृष्णम् - सर्वो ऽपि परिश्रमः निवर्तेत तद्-विग्रह-दर्शन-लाभे। अस्याः नेत्रस्य नीलं किल वर्तते। सर्वम् अपि नीलिमं संघी-भूतम् इव स्थितो यो महा-मेघस् तत्-सदृश-विग्रह-वन्तम्। वर्षा-काले संघी-भूत-मेघ-समान-विग्रह-वन्तमिति यावत्। महा-मेघः - निरन्तरं दातुं समर्थो मेघः। कृष्णम् - तद्-विग्रहवद् अपि न भवति भो! अन्तः-कारुण्यावस्थितिः। दिविषन्-नायकं दृष्ट्वा - पिपासितेषु विद्यमानेषु मत्स्यानां जलस्य दातारम्। विश्लेष-सम्भावना-शून्यानां स्वात्म-प्रदं सन्तं दृष्ट्वा। वार्ताम् आदाय - नागच्छेद् अपि, काश्चन वार्ता वदेत् किल। दर्शनस्योपरि कासांचिद् वार्तानां श्रवणम् अपि युष्माभिर् लभ्येत किल। "पापिष्ठस् त्वम् इत्य् एकं वदे"ति वक्ता किलायम्। इदानीम् अस्य "न" इति वार्ताप्य् अलम्। वार्ता-श्रवणार्थं सर्वदा गत्वा सञ्चारः कर्तव्यः किम्? । वार्ताम् आदाय कृपां कृत्वा - आगत्य स्थित्वा प्रतिदिनं वदत - एकदा गत्वा तस्य वार्तां श्रुत्वा मयि कृपां कृत्वाऽऽगत्य स्थित्वा [[ता मह्यं|तां मह्यं]] सर्वदोक्त्वा माम् उज्जीवयत। अथवा, दिविषन्-नायकं कृष्णं दृष्ट्वा, वार्ताम् आदाय - "मा शुचः" इति फल-व्याप्तां वार्ताम् आदाय मयि कृपां कृत्वाऽऽगत्य स्थित्वा प्रतिदिनं वदतेति वा ॥ ६ ॥
 
@@ -118,7 +117,7 @@ These birds are commissioned by the Nāyakī to go and meet the Lord in Heaven, 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कुछ बड़े बगुलों के प्रति 'तुम्हारे पहुँचने पर नायक यदि न आवें तो उन का सन्देश लाकर मुझे सदा जीवन दान दो' यह बात कही जा रही है ।
 
@@ -181,5 +180,103 @@ These birds are commissioned by the Nāyakī to go and meet the Lord in Heaven, 
 96 
 षष्ठ शतक. 
 मेघ श्यामनागियू, आश्रित सुलभनाद कृष्णनागियू इरुव नित्य सूरीश्वरनन्नु कण्डु, अवन मातुगळन्नु ननगॆ तन्दु कृपॆमाडि यावागलू नन्न समाददल्लिद्दु हेळुत्तिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki says to some big cranes “When you go to emperumAn, even if he does not come here, you can bring his message from there to me and repeat that everyday to sustain me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr – water’s  
+thirai – tide
+
+(subduing it)  
+mEl – on top  
+ulAvi – moving around  
+irai – prey (which is dear to you)  
+thErum – searching  
+pudhAvinangAL – oh big cranes!  
+vinaiyAttiyEn – having sin (since the one who is supposed to help, is not helping)  
+nAn – I  
+pErththu – other than you  
+maRRu – other  
+Or – unique  
+kaLaikaN – saviour  
+onRu – one  
+ilEn – not having;
+
+(hence)  
+kAr – in rainy season  
+thiraL – gathered  
+mA mugil pOl – (beautiful) like huge clouds  
+kaNNan – very obedient to his devotees through his incarnation  
+viNNavar – letting (such beauty) to be enjoyed by the residents of paramapadham  
+kOnai – the supreme lord  
+kaNdu – on seeing  
+vArththaigaL – (his merciful) message  
+koNdu – bringing  
+aruLi – showering that mercy upon me  
+vandhu irundhu – coming and residing here  
+vaigal – for a long time (to have this as our activity)  
+uraiyIr –  speak.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh big cranes who are moving around atop the water suppressing the tide, in search of prey! I who am having sin, not having any other saviour than you the unique ones; on seeing the supreme lord who is like huge clouds gathered during rainy season, who is very obedient to his devotees through his incarnation, and who is letting (such beauty) to be enjoyed by the residents of paramapadham, bring his message and shower your mercy upon me , come and reside here, and speak for a long time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pErththu maRROr kaLaikaN vinaiyAttiyEn nAn onRilEn* – She has crossed the state of passing her time along with her associates. Even towards his devotees, one should manifest his hollowness. I have no other saviour than you.
+- *maRRu Or kaLaikaN* – For sIthAp pirAtti, even in lankA, she had thrijadA; even when she was left alone in the forest, there was vAlmIkI bhagavAn; when the husband abandons, one should at the least have a father \[she does not have any one\].
+- *vinaiyAttiyEn* – Usually the husband will be the saviour; I am so sinful to have such husband abandon me.
+- *nIrth thirai mEl ulavi* – The cranes are capable of crossing over the ocean surrounding the universe and the virajA river \[which is the boundary between spiritual realm and material realm\].
+- *ulavi* – They are moving around water as they would do on land.
+- *irai thErum* – Just like their walk, their search for prey is also complete.  While I am fasting here \[not having emperumAn\], you cannot consume your food; I will sustain only when I too have food like you.
+- *pudhA* – big crane.
+- *kArth thiraL mA mugil pOl kaNNan* – All the fatigue will be removed when his divine form is  seen! For her eyes – everything appears black. One who appears like a cluster of blackness; also said as a great cloud gathered around in rainy season.
+- mA mugil – The cloud which can give continuously.
+- *kaNNan* – His compassion inside the heart is \[white/pure\] unlike the black external form.
+- *viNNavar kOnaik kaNdu* – While there are thirsty people here \[in material realm\], he is feeding water to fishes. On seeing the emperumAn who is presenting himself to nithyasUris who have no scope for separation from him.
+- *vArththaigaL koNdu* – Even if he does not come, he would have something to say. More than seeing him, you are going to hear his words.  AzhwAr is the one who says in thiruvAimozhi 4.7.3 “*pAvi nI enRu onRu sollAy*” (you are not telling me that I am a sinner). Now AzhwAr would even hear his words of refusal.
+
+How can I wait forever to hear from you?
+
+- *vArththaigaL – koNdaruLi – vandhirundhu – vaigalum – uraiyIr* – You go to him once, hear his words, being merciful and come to me, uplift me forever by speaking about that to me! Alternative explanation – seeing krishNa, the lord of nithyasUris, hearing the words “*mA Sucha:*” (do not worry) which lead to the result, show your compassion towards me  by coming here and share with me those words forever.
+</details>
 </details>
 </details>

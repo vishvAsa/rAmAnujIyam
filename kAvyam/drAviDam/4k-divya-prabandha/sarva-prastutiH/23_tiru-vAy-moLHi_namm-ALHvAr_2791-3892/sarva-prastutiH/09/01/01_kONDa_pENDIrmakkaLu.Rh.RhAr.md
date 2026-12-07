@@ -1,7 +1,6 @@
 +++
 title = "०१ कॊण्ड पॆण्डीर्मक्कळुऱ्ऱार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७३ - ०१</summary>
 
 कॊण्ड पॆण्डीर्मक्कळुऱ्ऱार् शुऱ्ऱत्तवर्पिररुम्  
@@ -14,7 +13,7 @@ title = "०१ कॊण्ड पॆण्डीर्मक्कळुऱ्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 परिगृहीतास् स्त्री-पुत्राः सम्बन्धिनो बान्धवा अन्ये च दर्शन-समये स्नेहिन इत्य् एव प्रेमान्यदा किमपि नास्ति । अष्टौ दिशोऽध उपरि च सर्वं भुक्तवत उपकारकस्य, दासभावेनोज्जीवनं विना नास्ति पश्यत सहायः ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ and everything above and below it.
 लोकदल्लिरुववरे\! निमगॆ बन्धुगळु ऎन्दु नीम मनदल्लि नॆनॆदुकॊण्डिरुव पत्नी, पुत्र रु, बन्धुगळु मत्तु इतर ऎल्लसम्बन्धिकरू, ज्ञातिगळू, माम, चिक्कप्प, दॊड्डप्प, मुन्ताद ऎल्ल रू, स्नेहितरु, निम्मकैयल्लि हणविरुववरॆगू मात्र निम्मबळि सुळियुत्तिद्दु नन्तर निम्मिन्द दूर वागुवरु. अवरिगॆल्ल निम्मविषयदल्लि कॊञ्चवू प्रीति, अक्करॆइल्ल. आद्दरिन्द ऎण्टुदिक्कुगळल्लू हर डिरुव कॆळगिन ऎल्ललोकगळन्नू, मेलिन ऎल्ललोकगळन्नू ऒन्दन्नू बिडदन्तॆ, प्रळय कालदल्लि भक्षिसि, तन्नहॊट्टॆयल्लिट्टु रक्षिसुव स्वामिगॆ कैङ्कर्यवन्नु माडलु मुन्दॆबन्नि. हागॆ माडिदरॆ मात्र, नाम उज्जीविसबहुदु, उद्धारवागबहुदु. अदन्नुबिट्टु, अवनन्नु बिट्टु बेरॆ जॊतॆ, बेरॆ सहाय नमगिल्ल. इदे सत्य काणिरि”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* युष्मच्-चित्त-गृहीत-दार-सुत-सम्बन्धि-स्व-वंश्येतरे-
 ष्व् अर्थालोक-निबन्धनादरम् ऋते स्नेहो न रक्षा ऽन्यथा ।
@@ -91,13 +90,13 @@ Things, one and all, that lay in all the ten directions.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 "औपाधिक-बन्धुभिः दार-पुत्रादिभिर् एकं प्रयोजनं नास्ति, निरुपाधिक-बन्धुस् स एवापत्सखः, तम् एवाश्रित्योज्जीवत, अन्यः सहायो नास्ति" इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 परिगृहीतस्त्रीत्यादि - स्वयं स्व-हृदये बन्धुतया चिन्तिता भार्यादय इत्यर्थः । परिगृहीतस्त्री - निरुपाधिकत्वेन विना [[द्रव्यायुपाधिभिः|द्रव्याद्युपाधिभिः]] परिगृहीताः स्त्रियः । अथवा, माता-पितरौ काषाय-वस्त्रं परिधाप्य[^362_1], स्वयमार्जितस्य धनस्य सर्वस्य [[प्रतिपादनं|विनियोगं]][^362_2] [[कुर्या -|कुर्यात् -]] तथा प्रियतया मनसा गृहीताः स्त्रियः । आचार्यत्वेन, परदेवतात्वेन, ऐश्वर्यादित्वेन च सर्वम् इयम् एव इति स्वीकृताः स्त्रिय इति वा । अस्याः सद्भावात् खलु सर्वम् इति स्थितिः । अथवा, अस्य[^362_3] सर्वविशेषणतया, बन्धुतया स्वयं चिन्तिता भार्यादय इत्यर्थः । पुत्राः - तादृश्या तया यौवनं विनाश्य प्रसूताः प्रजाः । सम्बन्धिनः – स्वस्य सदृशो विषय [[इत्या- हताः|इत्याहताः]] सम्बन्धिनः । बान्धवाः - तेषां सम्भावनीया ज्ञातयः । अन्ये च - पूर्वोक्तानाम्, एतेभ्यो वैलक्षण्यं नास्तीति भावः । अन्ये च - मित्र-भृत्यादय इति वा । दर्शन-समये स्नेहिन इत्य् एव - सन्निधौ स्नेहं कुर्युरित्य् एतद् विनेत्य् अर्थः । अथवा[^362_4] हस्ते द्रव्य-दर्शन-समये  
 [[P362]] तल्लब्धुं स्नेहं कुर्युरित्य् एतद् विनेत्य् अर्थः । प्रेमान्यदा किमपि नास्ति - प्रयोजन-दर्शन-समये[^363_1] सहायीभवनम् अन्तरा प्रकारान्तरे एक-देशेऽपि स्नेहो नास्तीत्य् अर्थः (द्वितीये ऽपि प्रथम-योजना); अदर्शन-समये सत्य-भूतः स्नेहः कोऽपि नास्तीत्य् अर्थः[^363_3], दर्शन-समयाद् अन्यो ऽदर्शन-समयः किल[^363_4] । प्रेमान्यत् - स्नेहः तस्य प्रति-कोटि-द्वेषोऽपि नास्तीत्य् अर्थो वा स्नेहस् तन्निदानं बन्धोऽपि नास्तीत्य् अर्थो वा । अष्टौ दिश इत्यादि - दशसु दिक्षु विद्यमानान् सकल-चेतनांश् चैकस्यापि च्युतिम् अन्तरा श्रीमद्-उदरे निधाय रक्षितवतः, एतेषां [[यत्किचिदभावकाले|यत्किञ्चिद्-अभाव-काले]] रक्षेत् । प्रलयावस्थायां रक्षितुं साधनं नास्ति, [[अथित्वञ्च|अर्थित्वं च]] नास्ति किल । रक्षणाय स्व-विदिताऽऽपत्-सम्बन्धश् च अपेक्षितौ । [[तदानों|तदानीं]] निरोधस्य परिकरो नास्ति हि । उपकारकस्य - उपकार-शीलस्य । दासभावेन - तस्यास्मदीयत्वेन विद्यमानम् एकं दातुं योग्यं नास्ति - दासभावेनोज्जीवन-व्यतिरेकेणोज्जीवनं विना । शेषत्वं स्वरूपं चेद् अस्यालाभो विनाशः किल । अन्वयेन [[अन्वयेनेव५|विना[^363_5]]] व्यतिरेकेणाप्य् अमुम् अर्थं द्रढीकरोति । नास्ति पश्यत सहायः - आपदोऽन्यस्मिन्न् एकस्मिन्न् अपाश्रये विद्यमानेऽयम् आश्रयणीय इति नोच्यते इदम्, तम् आश्रित्य स्वरूपं लभेत वा नो चेन् नास्तीति वा तावद् एव ॥ १ ॥
@@ -114,7 +113,7 @@ Things, one and all, that lay in all the ten directions.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — औपाधिक बन्धु स्त्री पुत्रादियों से आप लोगों का कोई प्रयोजन सिद्ध होने वाला नहीं हैं, किन्तु निरुपाधिक बन्धु सर्वेश्वर ही आपत्काल के सखा हैं, अतः उनका ही आश्रय लेकर अपना उद्धार करो; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -186,5 +185,96 @@ Regarding the acquisition of a wife, the following story, related by an eminent 
 A brahmin youth ran about here and there, begging for money with which he could buy a wife. In the course of his wanderings, he reached a big city, where, unfortunately, he fell seriously ill. He had, no doubt, collected a few hundreds of rupees which served to boost up his hopes of soon getting a lady to his side. But the sickness gained ground and the poor fellow was on his death-bed, writhing in agony. When the sympathetic neighbours gathered round him and enquired of him what ailed him, he cried out: “What a pity! 1 have not been blessed with a beautiful young woman, draped in finery, standing by my pillow and cooling my burning brow with her sweet tears, at this dying moment.”
 
 \(ii\) That the Lord is our Eternal Relation and unfailing Protector is brought out by the manner in which He sustained, unasked and unsolicited, all things and beings, in His stomach, during the Deluge, so that they may not be swept off by the terrific waters. Our salvation, sure and certain, therefore, lies in the recognition of our essential nature, namely, being at the sole disposal of the Supreme Lord, as His exclusive vassal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Since everyone’s relationship is incidental, one should pursue emperumAn, the natural relative, and be uplifted”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNda – those who consider us as relative in their heart  
+peNdir – wife  
+makkaL – children et al  
+uRRAr – close relatives, like in-laws  
+suRRaththavar – other relatives  
+piRarum – friends, servants et al  
+kaNdadhOdu – when they see something to be received from us  
+pattadhu allAl – they will agree with us, other than that  
+maRRu – in other situations  
+yAdhum – even a little bit  
+kAdhal illai – have no love for us.
+
+(Hence)  
+eN thisaiyum – with all directions  
+kIzhum – earth and nether worlds  
+mElum – higher worlds  
+muRRavum – everything  
+uNda – mercifully consumed and protected from deluge  
+pirAn – for the great benefactor  
+thoNdarOmAy – being servitors  
+uyyal allAl – other than being uplifted
+
+(for dangers)  
+illai thuNai – no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who consider us as relative in their heart such as wife, children et al, close relatives, like in-laws and other relatives, friends, servants et al will agree with us when they see something to be received from us and in other situations, they don’t have even a little bit of love for us. Hence, other than being the servitors of the great benefactor who mercifully consumed the earth with all its directions, the nether worlds, the higher worlds and everything and protected all of them from deluge, and being uplifted, there is no refuge for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNda peNdir …* – Wife et al who are considered by the individual in his heart as relatives.
+- *koNda peNdir* – Wife et al who were accepted due to wealth etc instead of accepting naturally. \[koNda is explained as “having”\] Alternative explanation – wife who is considered as everything having offered all his wealth to her at the cost of making his parents suffer, and having her as refuge in his heart. Also explained as – having her as the AchArya, bhagavAn, aiSvaryam (wealth) etc. Considering that her presence is the cause for everything. Another explanation – koNda is applied to all entities \[wife, children et al\], implying wife et al who are considered by him as relatives.
+- *makkaL* – The children who were begotten by destroying her youth.
+- *uRRAr* – The in-laws who were appreciated as equals for self.
+- *suRRaththavar* – The blood relatives who are respected by such in-laws.
+- *piRarum* – others; there is not much difference between these and the previously explained ones.
+- *piRarum* – Also explained as friends, servants et al.
+- *kaNdadhOdu pattadhu allAl* – They will be friendly during physical presence; also explained as – will be friendly when they see our wealth.
+- *kAdhal maRRu yAdhum illai* – They will be agreeable while they see some benefit for them; otherwise they will have no friendship towards us. Also explained as – when not present physically, they will not have true friendship. \[maRRu – otherwise\] The opposite of presence is absence.
+- *kAdhal maRRu* – Saying  that there is no friendship and no enmity, which is the opposite for friendship or saying that there is no friendship and no relationship \[which causes such friendship\].
+- *eN thisaiyum …* – One who protected all the chEthanas who are present in all ten directions without missing any one of them; one who protects them even when they have nothing to offer. To protect them during deluge, they neither have the means to pursue nor the prayer to be protected; for his protection, the looming danger which he is aware of and his relationship are the requirements. They don’t have the ability to reject his protection \[so he protects\].
+- *pirAn* – One who is the benefactor.
+- *thoNdarOmAy uyyal allAl* – We need not offer anything to him from our side other than being his servitor and be uplifted. When SEshathvam (servitude) is svarUpam (true nature, for the self) losing that is vinASam (destruction).
+
+In addition to the affirmation, AzhwAr is showing the same meaning in negation as well.
+
+- *illai kaNdIr thuNaiyE* – AzhwAr is not instructing to hold on to emperumAn when there is someone else to protect during danger; one can sustain oneself by holding on to him or cease to exist.
+</details>
 </details>
 </details>

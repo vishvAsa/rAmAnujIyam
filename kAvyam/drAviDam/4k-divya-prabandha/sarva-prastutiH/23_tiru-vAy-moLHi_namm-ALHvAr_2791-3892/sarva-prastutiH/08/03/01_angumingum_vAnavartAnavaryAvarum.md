@@ -1,7 +1,6 @@
 +++
 title = "०१ अङ्गुमिङ्गुम् वानवर्तानवर्यावरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८५ - ०१</summary>
 
 अङ्गुमिङ्गुम् वानवर्तानवर्यावरुम्  
@@ -14,7 +13,7 @@ title = "०१ अङ्गुमिङ्गुम् वानवर्ता
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तत्रात्र च दिविषदो दानवाश् च यावन्तः, सर्वत्रैतादृश इति त्वां [[ज्ञातुमशक्ता|ज्ञातुम् अशक्ताः]] आक्रुश्य । [[अङ्गाश्रिता|अङ्गाश्रिताः]] पुष्पाङ्गना भूम्यङ्गना गोपाङ्गना च, शंखचक्रकर इति वदन्ति शरणम् ॥ १ ॥
 </details>
@@ -36,7 +35,7 @@ He carries a conch and a discus and is our refuge.”
 हिन्दिन हत्तुपद्यगळल्लि लौकिक आसॆगळन्नु तॊरॆदरॆमात्र स्वामियु नमगॆ काणसिगुवनु ऎन्दरु आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अत्राप्य् अमुत्र च सुरा दनुजाश् च सर्वे
 सर्वत्र चेदृग् इति ते ऽमतयस् स्तुवन्तः ।
@@ -94,13 +93,13 @@ And does on His person the triple Consorts Divine hold.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 तव [[सौकुमार्य|सौकुमार्यं]] ज्ञात्वा स्नेहं विना, स्वेषाम् इष्ट-प्राप्ति-साधनम् इति तिष्ठन्तीति ऐश्वर्यार्थिन आक्षिपति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[तत्रात्र चेत्यादि|तत्रात्र च इत्य्-आदि]] - [[उपरितनलोकेषु|उपरितन-लोकेषु]] भूम्यां च । सर्वत्र - अनुक्तेषु [[पातालादिषु|पातालादिषु]] च । दिविषदः -- अनुकूलाः । दानवाः - प्रतिकूलाः । यावन्तः – [[उभय विधा|उभय-विधाः]] [[मनुष्या- दयश्च|मनुष्यादयश् च]] । एतादृश इति त्वाम् त्वाम् एतादृश इति - [[सर्वशेषिणं|सर्व-शेषिणं]] त्वाम्, [[एतादृशस्वभाव|एतादृश-स्वभाव]] इति -
 
@@ -110,7 +109,7 @@ And does on His person the triple Consorts Divine hold.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! आपकी सुकुमारता को जानकर स्नेह किये विना, ये संसारी, आपको केवल फलप्राप्ति का साधन समझते हैं - यह कहते हुए आल्वार इस गाथा में ऐश्वर्यार्थियों को आक्षेप करते हैं ।
 
@@ -174,5 +173,93 @@ And does on His person the triple Consorts Divine hold.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The highest love to God is love rendered for God’s sake, love culminating in benediction or glorification of God. Love, so disinterestedly rendered, is love of purity and virginity and, under its influence, what is uppermost in the mind of the devotee is the Lord’s remarkable tenderness (Saukumārya) and bewitching beauty and he grows apprehensive of the Lord’s safety and seeks His well-being. This is what the Ālvār would expect of every votary of the Lord but, on a close scrutiny, he was shocked to find the votaries in all ranks, the Devas known to be friendly to God, the Asuras, inimical to the Devas and the humans falling under numerous categories, one and all of them, praying to the Lord only for making good all their deficiencies and bestowing on them the felicity they lack. None of them is found to bear any love to God for God’s sake, in the manner indicated at the outset. The glorious setting in which the Divine consorts are borne on the Lord’s winsome chest and the manner in which the white conch and the radiant discus are gracefully held in His hands should make the true God-lover enjoy them all and become, in turn, apprehensive of the Lord’s safety, ever alert to the possible danger to the Lord’s person, with a view to averting it. But these self-seekers look upon this very setting as conducive to their own well-being, to bestow choice gifts on them through the mediation of the Goddesses and protect them, with the discus and other weapons, whenever they are in trouble: The Āḻvār just abhors all such selfish persons seeking transient riches and expresses his abhorrence in this song, couched as an address to the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr is condemning the seekers of wealth saying “In this samsAram irrespective of being knowledgeable or not, instead of considering your tender nature and caring for you, they are considering you to be the means to attain their desirable goals”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+angum – in the higher worlds (heaven etc)  
+ingum – in earth  
+engum – in all regions (such as pAthALa etc)  
+vAnavar – (favourable) dhEvas (celestial beings)  
+thAnavar – (unfavourable) asuras (demoniac beings)  
+yAvarum – humans and all (in the same manner)  
+unnai – you (who are with the enjoyable consorts)  
+inaiyai – such enjoyable person  
+enRu – as  
+aRiyagilAdhu – without knowing  
+alaRRi – calling out (highlighting his omnipotence etc which are useful for his protection)  
+pUmagaL – lakshmi who is an embodiment of the fragrance of flower  
+maNmagaL – bhUmi dhEvi (who is an embodiment of enjoyment due to being fragrant)
+
+(further more)  
+AymagaL – nILA dhEvi (who has high family heritage)
+
+(being captivated by his beauty, tenderness etc)  
+angam – his divine form  
+sErum – remaining inseparable and enjoying  
+sangu chakkaram – (enjoyable) AzhwArs  
+kaiyavan – emperumAn who holds them in their hands
+
+(instead of enjoying)  
+saraNam – one who is the means for fulfilling our desires (due to having complete purushakAram (recommendation)  \[in pirAttis\])  
+enbar – will say.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In the higher worlds, the earth and all regions, the dhEvas, asuras, humans and all, without knowing that emperumAn is such an enjoyable person, would call out for him as the one who remains inseparable from lakshmi who is an embodiment of the fragrance of flower, bhUmi dhEvi and nILA dhEvi, and being enjoyed by them, who is having the AzhwArs (Sanka and chakra) in his hand, and will say “he is the means for fulfilling our desires”. Since emperumAn’s lordship is common for the unfavourable asuras also, being their refuge to fulfil their desires is also present in him. AzhwAr is upset that even those who seek other benefits from him are not thinking about his beauty, tenderness etc and caring for him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *angum ingum …* – In the higher worlds and earth.
+- *engum* – pAthALa etc which are not explicitly mentioned here.
+- *vAnavar* – favourable ones.
+- *thAnavar* – dhAnava – unfavourable ones.
+- *yAvarum* – humans who are both favourable and unfavourable.
+- *inaiyai enRu unnai* – Knowing you to be of this particular nature – you who are the lord of all, to be having perfect tenderness. AzhwAr always thinks about emperumAn‘s tenderness only. Not knowing your nature of being like a tender bluish flower.
+- *aRiyagilAdhu* – not knowing – to not know to care for you. Whether it is the favourable dhEvas or unfavourable asuras or manushyas who are both favourable and favaourable, everyone is the same when it comes to caring for emperumAn. AzhwAr thinks that everyone should care for him.
+- *alaRRi* – They would cry out highlighting those statements from SAsthram which help them in getting his protection as in muNdaka upanishath “*yassarvagya: sarvavith*” (one who knows the basic nature and basic qualities of all entities) and in SvEthASvathara upanishath “… *parAsya Sakthir vividhaiva SrUyathE SvAbhAvikI gyAna bala kriyAcha”* (that supreme bhagavAn who has full ability and natural knowledge, strength etc). They don’t know that you are to be protected and cared for.
+- *angam sErum …* – Further, his tenderness and beauty are highlighted.
+- *pUmagaL maNmagaL AymagaL … angam sErum* – They would say that they have the pirAttis’ purushakAram to attain him. They would say – the one (SrIdhEvi) who says as in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed), the one (bhUmi dhEvi) who says “What is the point in tolerating the wrongful deeds? Should you even see the wrong deed?” and the one (nILA dhEvi) who manifests her enjoyability so that he does not see anyone’s wrong deeds, are all present. But there is none who would perform mangaLASAsanam for their togetherness as seen in thiruppallANdu 1 “*vadivAy nin vala mArbinil vAzhiginRa mangaiyum pallANdu*” (Long live SrI mahAlakshmi who resides in the right side of your beautiful divine chest).
+- *sangu chakkarak kaiyavan* – There is none who is present to enjoy the divinely beautiful combination of his hand and the divine chakra. They would say “he is having the divine weapons to destroy our enemies”. AzhwArs think as in thiruppallANdu 1 “*vadivAr sOdhi valaththuRaiyum sudarAzhiyum pallANdu*” (Long live the most beautiful and radiant chakra which is in his right hand”.
+- *enbar saraNamE* – They would say that he is the means to fulfil their desires. There is none who realises that he is the desirable goal and is most tender-natured; \[instead\] they will send him to seek alms and face the arrows of the enemies.
+</details>
 </details>
 </details>

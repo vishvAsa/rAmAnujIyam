@@ -1,7 +1,6 @@
 +++
 title = "०७ मनप्परिप्पोडु अऴुक्कुमानिड"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८२ - ०७</summary>
 
 मऩप्परि पोड ऴुक्कु माऩिड  
@@ -18,7 +17,7 @@ title = "०७ मनप्परिप्पोडु अऴुक्कुम
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मनो-दुःखेन मलिन-मानुष-जातौ स्वयं जनित्वा, स्वस्याभिमतं रूपं प्रगृह्य स्वयं स्वस्य क्रोधम् उपसंहरतः । क्षेत्र-तुलसी-किरीट-माला-वक्षसो मत्-पितुस् तस्य माया एव, स्मरच्-चित्तवान् अस्मि ममेतः परं को वा सदृशो विशाल-पृथिव्याम् । ॥ ७ ॥
 </details>
@@ -39,7 +38,7 @@ Who is there as fortunate as I?
 आशॆपट्टु कॊळकु मानव जातियल्लि परमपुरुषनाद तानु हुट्टि, तनगॆ बेकाद रूपवन्नु धरिसि, तन्न कडुकोपवन्नु मुगिसिकॊळ्ळुव, परिमळतुम्बिद तुलसिय हारवन्नु तलॆयल्लियू ऎदॆयल्लियू धरिसिद नन्न तन्दॆय आश्चर्यकारक लीलॆगळ्न्ने स्मरिसुव मनस्सुळ्ळवनागिद्देनॆ. ननगॆ इन्नु ई विस्तारवाद भूमण्डलदल्लि सरिसाटि यारु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चेतो-दुःखेन साकं स्वयम् अति-मलवन्-मर्त्य-जातौ जनित्वा
 स्वाभीष्टं देहम् एत्य स्व-हृदि कृत-रुषं स्वेन संहृत्य मूर्ध्नि ।
@@ -109,13 +108,13 @@ Just to give vent to His fury and quell ungodly demons?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 प्रतिकूलैर् आश्रित-विषये क्रियमाणां बाधाम् असहमानस्यावतीर्य तान् विनाशयतश् चेष्टितानि स्मर्तुं मनो यस्यास्ति तस्य मम भूमौ सदृशो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 मनो-दुःखेन मलिन-मानुष-जातौ स्वयम् जनित्वा — लौकिकानाम् मलिन-देहस्य निवर्तकः स्वयम् भो मलिन-मानुष-जाताव् आगत्य जनितः । प्रजाम् कूपे पतिताम् उद्धर्तुम् आगता माता मनो-दुःखेनागत्य यथा उद्धरेत्, तथा "अस्य उपकारम् न अकुर्म" इति मनसि क्लेशेन
 
@@ -126,7 +125,7 @@ Just to give vent to His fury and quell ungodly demons?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भक्तों को कष्ट देने वाले असुरों का अवतार लेकर विनाश करने वाले प्रभु में मन लगाने वाले मेरे समान भू-मण्डल में और कोई नहीं है। यह विषय, इस गागासे वर्णन किया जारहा है ।
 
@@ -195,5 +194,93 @@ Just to give vent to His fury and quell ungodly demons?
 ( स-गा-र ॥ - 
 जातो दुःखयुते च मानुषकुले नानातनर्धारर्य स्वच्छातश्च रिर्पू प्रहत्यॆ नितरां कोपप्रशान्तिं वर्ह । दिव्यश्रीतुळसीं किरीटकलितां मालां च धत्ते हरि- र्वक्ष नमहं स्मरामि सततं ! कस्सा तमो मे भुवि ?॥ 
 ता॥ मनोव्यथॆय मालिन्यदॊडनॆ कूडिद मानुषजातियल्लि तानु हुट्टिदाग्यू तन्न इच्छारूपगळन्नु स्वीकरिसि, तन्न कोपवन्नु शत्रुध्वंसदिन्द नाशपडिसुव, दिव्य तुलसीमालालङ्कृत किरीटधारि याद श्रीवत्सलाञ्छननाद नन्न स्वामिय मायॆगळन्नु स्मरिसुवन्तह मनस्सुळ्ळ ननगॆ ई महापृथिवि यल्लि यारु समानरु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “For me who is having the heart which contemplates the activities of emperumAn who appeared with his divine entourage being unable to bear the sufferings of his devotees and destroyed their enemies, who is equal in this expansive world?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As said in SrI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu cha manushyANAm bruSam bhavathi dhu:khitha:*” (when his subjects suffered, SrI rAma felt more agony than they), on seeing the sufferings of samsAris (worldly people) , out of paradhu:kha asahishNuthva (unable to bear the sufferings of others))  
+manap parippOdu – with anguish in heart  
+azhukku – to be rejected  
+mAnida sAdhiyil – in human species  
+thAn – himself (who is hEya prathyanIka (opposite to any such defects, rejectable aspects))  
+piRandhu – even while born as one amongst them  
+thanakku vENdu – that which he desires  
+uru – dear forms  
+koNdu – accepting  
+thAn – he (who is caring towards his devotees)
+
+(through destroying of enemies of such devotees)  
+thana – his  
+sIRRaththinai – anger  
+mudikkum – one who brings it to an end  
+punam – having freshness as if being present in its natural place  
+thuzhAy – having thuLasi garland  
+mudi – crown  
+mAlai – that divine garland  
+mArban – being the one who has the divine chest  
+en – manifesting such beauty to me  
+appan than – benefactor’s  
+mAyangaL – amazing activities  
+ninaikkum – obedient, to contemplate  
+nenju – heart  
+udaiyEn – me who am having it in a distinguished manner  
+enakku – for me  
+ini – now  
+nIL nilaththu – in this great earth  
+nigar – match  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even while being born as one amongst the human species which is to be rejected with anguish in heart, he accepts dear forms which he desires and brings an end to his anger; he is having thuLasi garland which is having freshness as if being present in its natural place, on his crown and on his divine chest; for me who am having the amazing activities of such benefactor in my distinguished, obedient heart to contemplate, is there any match in this great earth now?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *manap parippOdu azhukku mAnida sAdhiyil thAn piRandhu* – He who eliminates this rejectable human body of the worldly people, himself took birth in such human species. When a child falls into a well, a mother will jump in with anguish and rescue the child. Similarly, he takes birth with anguish thinking “I have not helped them sufficiently”.
+- *thAn piRandhu* – emperumAn who is opposite of all defects, entered the womb along with his divine entourage; he who is free from karma, took birth in species which are hated even by those who are bound by karma \[and pushed to such births\]; the reason for this is his kAruNyam (mercy).
+- *thanakku vENduruk koNdu* – With his divine entourage. When he is born like that, would it be limited! People would wonder “dhvibhujOvA chathurbhujOvA” (Is he with two shoulders or four shoulders!). Only after he gave up his supremacy, he was given space here \[when krishNa was born, vasudhEva asks him to hide his four shouldered form and asks him to appear as a normal child, and emperumAn obliges\]. Since these forms are assumed by him for his devotees, he would like them. They are also based on his own desire.
+- *thAn thana sIRRaththinai mudikkum* – While he eliminates the enemies of his devotees, he would feel that his own anger was eliminated; just as a mother would eliminate her anger on those who harmed her child, by harming them. SrI rAmAyaNam yudhdha kANdam 50.136 “*kOpasya vaSamE ivAn*” (On seeing hanuman being severely hurt by rAvaNa, SrI rAma became engulfed with anger).
+- *punath thuzhAy mudi mAlai mArban* – emperumAn was given a sacred bath after he killed the enemies of the devotees, and was decorated with thuLasi (thiruththuzhAy) garland on his crown and chest. The thuLasi garland having come in contact with his divine body, acquired freshness as if standing in its own abode \[plant\]. And, he captured me with such decoration.
+- *than mAyangaLE ninaikkum nenjudaiyEn* – I am having a distinguished heart which is contemplating his divine activities unlike an ordinary heart which is said as in SrIvishNu purANam 6.7.28 “*mana Eva manushyANAm kAraNam bandha mOkshayO:*” (For humans, mind is the cause for bondage and liberation).
+- *enakku ini yAr nigar nIL nilaththE* – Across this expansive earth, is there anyone matching me? Here, he is not considering anyone in paramapadham; since there is no one who can sing verses in praise of emperumAn, AzhwAr is asking “for me who can serve emperumAn through my verses right in this material world, is there any match?”.
+</details>
 </details>
 </details>

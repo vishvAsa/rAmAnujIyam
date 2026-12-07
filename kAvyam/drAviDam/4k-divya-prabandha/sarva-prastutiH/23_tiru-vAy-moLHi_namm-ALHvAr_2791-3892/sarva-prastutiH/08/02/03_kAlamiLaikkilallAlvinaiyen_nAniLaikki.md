@@ -1,7 +1,6 @@
 +++
 title = "०३ कालमिळैक्किलल्लाल्विनैयेन् नानिळैक्किन्रिलन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७६ - ०३</summary>
 
 कालमिळैक्किलल्लाल्विनैयेन् नानिळैक्किन्रिलन् कण्डुकॊण्मिन्  
@@ -14,7 +13,7 @@ title = "०३ कालमिळैक्किलल्लाल्विन�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 काले शिथिली-भवत्य् अपि पापिष्ठाऽहं न श्रान्ता भवामि, पश्यत भूमौ सुप्रसिद्धम् अपवादं प्राप्तास्मि समीचीन-ललाटा इतः परं लज्जया किम् । नील-विकसद्-दीर्घ-ज्योतिः-परिवृत-दीर्घ-मेघ-वर्णेन कृष्णेनापहृताम्, सुन्दर-वलयेन सह [[कान्ति|कान्तिं]] जिघृक्षुर् अनेक-कालं सङ्गत्य्-अर्थं गत्वा ॥ ३ ॥
 </details>
@@ -40,7 +39,7 @@ How long I will suffer like this to see him?”
 इल्लि आऴ्वाररु ऒन्दु काल्पनिक संवादवन्नु तनगू तन्न सखियर मध्यॆयू हॆणॆदिद्दारॆ. सखियरु हेळुत्तारॆ “निन्न स्वामि ऎन्दु अवन मेलॆ आसॆपट्टु निन्नदागिरुव ऎल्लवन्नू मुख्यवागि स्त्रीसहजवाद लज्जॆयन्नू निन्न सडिलवाद बळॆगळन्नू नीनु कळॆदुकॊण्डु बिट्टॆयल्ल. बळकालदिन्द मत्तॆ अदन्नु मरळि पडॆयलारॆया?” ऎन्दु केळुत्तारन्तॆ. अदक्कॆ आऴ्वाररू, “ऒन्दु नीलवर्णद मोडवन्नु सुत्तुवरिदु नाल्कु दिक्कुगळल्लि हेगॆ ऒन्दु तेजोमयवाद प्रभॆ इरुमदो, हेगॆ अदु अळतॆगॆसिगदे सुन्दरवागि हरडुत्तलेइरुमदो अदरन्तॆ आ नीलबण्नद प्रभॆय नडुविनल्लि रुव कृष्णनु अपहरिसिकॊण्डुहोद नन्न सुन्दरवाद बळॆगळन्नू, देहकान्तियन्नू ऎष्टुकालवा दरू सरि, नानु मत्तॆ मरळि तन्दे तीरुवॆ. नानु हीगॆ माडुव मॊदले ऒन्दु वेळॆ कालम मुगिदुहोदरू होगबहुदु. अवनन्नु समीपिसलु साध्यविल्लदष्टु पापगळन्नु नानु माडिरु मदेनो निज. आदरॆ कळॆदुहोद नन्नकान्तियन्नू, कैबळॆयन्नू मत्तॆ पडॆयदे नानु सुम्मनि रलारॆ. इदन्नु निवे नोडुत्तीरि सखियरे\! नीने मेलॆ बिद्दु अवनन्नु आसॆपट्टरॆ, लोकद जन रॆल्ल निन्नन्नु निन्दिसुवरल्ला ऎन्नुत्तीरा? आ निन्दॆयन्नु नानु हॊत्तु ऎष्टु कालवायितो एनो? इन्नु नाचिकॆपट्टु एनु प्रयोजन?” ऎन्दु अलवत्तुकॊळ्ळुत्तारॆ. आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कालो गच्छेद् विरामं न तु विरतिम् अहं पापिनी पश्यतैष्ये;
 लोक-प्रत्यक्षम् आप्तास्म्य् अपवदनम् इतः किं हिया ? सल्-ललाटाः ! ।
@@ -92,13 +91,13 @@ This sinner will persevere and me Time can never beat.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 अस्माकं वचनेन न निवर्तसे चेल् लब्धुम् अशक्यत्वाद् विषयस्य काले व्यतीते सति स्वयम् एव निर्वार्तिष्यसे, अस्मद्-वचनेन निवृत्तेत्य् एतद् अयुक्तं किम् ? काल-तत्त्व-समाप्ताव् अप्य् अहम् तम् अनवलोक्य न जह्याम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 कालः इत्यादि -- "अनादिर् भगवान् कालो न अन्तोऽस्य" इति उक्तस्य कालस्य नाशः स्याद् अप्य् अहम् श्रान्ता न [[निवर्तय|निवर्ते]] । अहं न श्रान्ता भवामि - "न कालस् तत्र वै प्रभुः" (वि॰ पु॰ १.१.२८) इति उक्ता - कालाद् अपि परतरं विषयं कवलीकुर्वताऽभिनिवेशेन युक्ताहं [[निर्वातिष्ये|निर्वर्तिष्ये]] किम् ? । पापिष्ठाऽहम् - "दुर्लभः" इत्य् उक्ताव् अपि यतो निवृत्तिर् न सम्भवति तत्र विषये कर-निधानस्य निदानं पापम् अकरवम् इत्य् अर्थः, युष्माभिर् उक्तायाः वार्तायाः हृदये लग्नत्वाभावस्य प्रयोजकं पापम् अकरवम् इति वा । इदानीम् एवं वदन्त्य् अप्य् उपरि स्वयम् एवानुतिष्ठेर् इति चेत्, पश्यत - प्रत्यक्ष-योग्यो ऽर्थो ऽन्येभ्यः श्रुत्वा ज्ञातव्यः किम् ? तवाध्यवसाय एतादृशे सति सर्वेऽप्यविशेषेणापवदन्ति किल । भूमौ सुप्रसिद्धम् अपवादं प्राप्तास्मि - अद्य किम् अहम् अपवादं प्राप्ता ? "देशेषु क्रोशत्स्व् इति" (स॰ ५.३.१०) तदानीम् एवापवादं न प्राप्ता किम् ? "अपवादं प्राप्तास्मी" तीयं वार्ता किम् ? स्त्रीत्व-प्रयुक्ता लज्जा न रक्षणीया किम् ? । समीचीन-ललाटा इतः परं लज्जया किम् - अस्मत्-सौन्दर्यापगमात् पूर्वं किल सा रक्षणीया, जगत्-प्रसिद्धे सतीतः परं लज्जया किं प्रयोजनम् अस्ति ? ।
 
@@ -109,7 +108,7 @@ This sinner will persevere and me Time can never beat.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हमारे कहने पर इस समय नहीं लौट रही हो तो मनोरथ का विषय दुर्लभ होने से समय वीतने पर स्वयं ही लौटोगी; सखियों के इस प्रकार कहने पर, नायिका कहती है कि -- कालतत्त्व समाप्त हो जाने पर भी प्रभु को देब्रे विना मैं नहीं छोड़ सकती; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -170,5 +169,111 @@ This sinner will persevere and me Time can never beat.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apart from the crowning trait of modesty for women, as a class, the ‘Prapanna’, who pursues the path of loving surrender to the Lord’s voluntary grace, has to await the descent of such grace at the time deemed appropriate by the Lord, with absolute faith in Him, a robust confidence. It is this very plank, the mates also stand upon and so, they try to bring round the Nāyāki. But the Nāyakī says, she has become brazen, after all the notoriety and opprobrium she has earned by dint of her sending the birds and bees as emissaries (1-4) and her attempt to come into the open and arraign the Lord for His cruel unresponsiveness (5-3). She is determined to try till the end of time and get back her bangles, the external possession, and modesty, the internal decoration, stolen away from her by the Lord of exquisite charm. This is, as it were, a challenge to the mates who advised the Nāyakī to give up her futile pursuit, right now, instead of acknowledging defeat at a later date, after a long and strenuous struggle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki‘s friends say “Though you would not withdraw from the pursuit of emperumAn as per our advice, would you give up over time, becoming weak?” she says “even the eternal time may end, but I will not give up until I see him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “While trying to reach the most beautiful emperumAn and retrieve my bangles etc from him, even if you stop me saying ‘he is difficult to attain’ I will not give up even if the eternal time comes to an end”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+Third pAsuram. parAnguSa nAyaki‘s friends say “we are not saying that engagement in bhagavath vishayam is inferior; though you would not withdraw from the pursuit of emperumAn as per our advice, you would give up over time, since he is difficult to attain; in that case, why not give up based on our advice?” she says “even the eternal time may end, but I will not give up until I see him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+neelam – bluish  
+malar – well blossomed  
+nedum – endless  
+sOdhi – by radiance  
+sUzhndha – surrounded  
+nINda mugil – like a huge cloud  
+vaNNan – having complexion  
+kaNNan – krishNa  
+koNda – captured and kept  
+kOlam – attractive  
+vaLaiyodu – with the bangles  
+mAmai – my complexion  
+eththanai kAlamum – forever  
+kUdach chenRE – even going with  
+koLvAn – to get them \[back\]  
+gyAlam – world  
+aRiya – to know  
+pazhi – blame (of setting out to go on her own boldly)  
+sumandhEn – acquired;  
+nal – beautiful  
+nudhaleer – oh friends who are having forehead!  
+ini – now  
+nANiththAn – feeling shy  
+en – what benefit is there?
+
+(hence)  
+kAlam iLaikkil allAl – time will become weak and perish  
+vinaiyEn – having sin (of pursuing him even after his being difficult to attain)  
+nAn – I  
+iLaikkinRinlan – will not give up becoming weak;  
+kaNdu koNmin – see this for yourself!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who is surrounded by a bluish, well blossomed, endless radiance and having complexion of a huge cloud, captured my attractive bangles and complexion; I acquired the blame by going with him forever to get them back, to be known by the world; oh friends who are having beautiful forehead! What benefit is there in feeling shy now? I who am having sin, will not give up becoming weak, even time becomes weak and perishes; see this for yourself!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAlam* – Unless time which is said as in SrIvishNu purANam 1.2.28 “*anAdhir bhagavAn kAlOnAnthOsya*” (This time is huge and endless) ends, I will not become weak and give up.
+- *nAn iLaikkinRilan* – Will I, who consumed with great desire, emperumAn, who is beyond time as said in SrIvishNu purANam “*na kAla: thathravai prabhu:*“ (Time is not the controller in paramapadham), give up?
+- *vinaiyEn* – parAnguSa nAyaki is saying “I who am having sin to pursue emperumAn who is said to be difficult to attain”; or she is saying “I who am having sin which makes me remain deaf to your words”.
+
+When told “Though you are saying like this, you are continuing to pursue him”, she says
+
+- *kaNdu koNmin* – Should we hear from others what is perceivable by us?
+
+When told “as you have boldly set out to do this, the whole world is blaming you”, she says
+
+- *gyAlam aRiyap pazhi sumandhen* – Am I being blamed only today? Was I not blamed back when I said in thiruvAimozhi 5.3.10 “*nAdum iraikkavE*” (the whole world is angrily shouting)?
+
+When asked “Is this how you speak? Should you not care for your shyness which is an important aspect of femininity?” she says
+
+- *nannudhaleer ini nANiththAn en* – Should we not care for the beauty only until it is present? As this has become well known in the world, what is the benefit of feeling shy now?
+- *nannudhaleer* – nudhal – forehead. As you have your facial beauty, have you not seen that I have lost mine! Should you not speak after observing this difference? Let it be;
+
+Now, she is saying that his beauty will not let us act as we please.
+
+- *neela malar …* – Having bluish complexion.
+- *malar* – well blossomed
+- *nedu* – huge, endless.
+- *sOdhi sUzhndha …* – To get back the attractive bangles and complexion which mesmerizes him who is surrounded by radiance, having the complexion of a huge dark cloud, making it available for others, I went along forever and was blamed by the world. Oh friends with beautiful forehead! What is the benefit in feeling shy anymore?
+- *eththanai kAlamum kUdach chenRu* – Having pursued him for too long, to unite with him.
+</details>
 </details>
 </details>

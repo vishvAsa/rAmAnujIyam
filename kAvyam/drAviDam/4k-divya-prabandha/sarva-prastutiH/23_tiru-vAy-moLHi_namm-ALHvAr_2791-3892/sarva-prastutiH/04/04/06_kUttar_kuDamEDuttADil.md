@@ -1,7 +1,6 @@
 +++
 title = "०६ कूत्तर् कुडमॆडुत्ताडिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६१ - ०६</summary>
 
 कूत्तर् कुडमॆडुत् ताडिल्  
@@ -18,7 +17,7 @@ title = "०६ कूत्तर् कुडमॆडुत्ताडिल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नटाः कुम्भं धृत्वा नृत्यन्ति चेद् गोविन्दो भवेदिति धावति, अतिशयित-वेणुनादे श्रुते मायीति मुह्यति। गोपीनां नवनीते दृष्टे तेन भक्षितं नवनीतम् इदम् इति वदति, पिशाची-स्तनं भुक्तवति मत्-तनया-लता प्राप्तोन्मादः ॥ ६ ॥
 </details>
@@ -41,7 +40,7 @@ how could my lovely vine-like daughter be so crazy about him?”
 कॊडद कुणितवन्नाडुववरु कॊडवन्नु ऎत्ति ऎसॆदु आडिदरॆ, ’गोविन्दन सॊबगु’ ऎन्नुत्ता ओडुत्ताळॆ. नुडिसिद \(श्रेष्ठवाद\) कॊळलिन ध्वनियन्नु केळिदरॆ “आश्चर्यकारि’ ऎन्दु व्यामोहगॊळ्ळुत्ताळॆ. राक्षसिय मॊलॆयन्नुण्डवनिगॆ बळ्ळियन्तॆ कोमलळाद नन्न मगळु हच्चिकॊण्ड हुच्चु\! एनाश्चार्य\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 धृत्वा कुम्भं नटत्सु स्वक-शिरसि नटेष्व् एष गोविन्द [[एवं-|एवे-]]
 त्य् उद्धावत्य् आप्त-[[वेण|वेणु]]-श्रुत-सुख-निनदे कृष्ण [[इस्ये|इत्य् ए]]ति मोहम् ।
@@ -142,13 +141,13 @@ In love with Him that sucked (unto death) the breast of the demoness.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 स्वपुत्र्या उन्माद-निदानं तत्-प्रयुक्तम् उन्मादं चाह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 नटाः कुम्भं धृत्वा नृत्यन्ति चेत् — एतत्-प्रकृत्य्-अभिज्ञत्वात् "न भवेद् इयम्" इति नृत्यं निवारयन्ती तिष्ठन्तीव गोपैर् गर्वनिस्साणार्थं क्रियमाणो नृत्य-विशेषः — कुम्भनर्तनम् इत्य् उच्यते। उदर्कम् अजानन्तो[^4_6_1] मार्गगाः प्रविश्य नृत्येयुः, तद् दृष्ट्वा। गोविन्दो भवेदिति धावति — एतत्-कुम्भनर्तनं करोति चेद् गो-समृद्धिमान् कृष्णो भवेदिति तमवलोकितुं धावति। "भिक्षायै सञ्चरन्त इमे स कथं भवेयुर् इति वदेयुः। भवेदिति धावति स कृष्ण एवेति दर्शनाय धावति। अतिशयित-वेणुनादे श्रुते — विशेषज्ञान् [[विशेषज्ञांश्चाविशेषेण|अविशेषज्ञांश् चाविशेषेण]] सर्वान् विह्वलोकुर्वति वेणोः समीचीननादे कर्ण प्राप्ते। मायीति मुह्यति — "व्यामोहयच् छ्रवण-गानम्" (स॰ ३.४.६) इत्य् उक्तः सः। यद्वा, "[[दिवस सर्व|दिवसं सर्वं]] गवां पृष्ठतो गतवान् पित्रादीनां परवशो ऽभवम्, विश्लेषं प्राप्तवान्, च्युतः, एको दिवसः सहस्रं कल्पो हा!" इतीव वदन्न् आगत्य सांत्वनं कुर्वन्न् आविर्भवेत् स इति तेन वेणाव् अन्तर्भाव्योक्ता नीचोक्तीः[^4_6_3] स्मृत्वा [[मुह्य ेत्|मुह्येत्]]। गोपीनां नवनीते दृष्टे — "ब्राह्मणीभिः स्पृष्टं नवनीतम् इदम्" इत्य् उक्तौ न स्वीकुर्याद् अधिक-गोप-गन्धेषु नवनीतेषु दृष्टेषु। तेन भक्षितं नवनीतम् इदम् इति वदति — चौर्यं कर्तुं गत्वा मुख-हस्त-नवनीतो यदा गृहीतस् तदाऽवशिष्ट-नवनीत-सजातीयं नवनीतम् इदम् इति वदति। अस्या एवम्-क्षोभस्य निदानं किम्? इति चेत् — पिशाची-स्तनं भुक्तवति — स प्रागेवैकम् उपकारं कृत्वा स्थापितवान्, यदा तेन जिता तदाप्रभृत्य् इयम् उन्मादमवाप। मातुरप्य् असन्निधि-समये पूतनायाम् आगत्य स्तनं दत्तवत्याम्, तावता प्रबोधं प्राप्य तां विनाश्य स्वात्मानं रक्षित्वा दत्तवान् तादृशोपकार-जिता, तद् आरभ्य इयम् उन्मादम् अवाप। "पुष्पदत्त-संश्लेषः, जलदत्त-संश्लेषः, गजदत्त-संश्लेषः" इत्य् एते संश्लेष-हेतवः। एतद् उक्तं भवति — अप्राप्य-शाखायां स्थितं किंचिद् पुष्पम् अभिलषते चेत् स स्वम् अनादृत्य एतद् अभिलषितं संपादयति,
 
@@ -162,7 +161,7 @@ In love with Him that sucked (unto death) the breast of the demoness.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में माताश्री, अपनी पुत्री के उन्माद का हेतु और उस से जन्य उन्माद
 का वर्णन कर रही हैं; यह, इस गाथा से वर्णन किया जा रहा है ।
@@ -225,5 +224,101 @@ In love with Him that sucked (unto death) the breast of the demoness.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 No doubt, during the Lord’s avatāra as Kṛṣṇa, He partook of the community life and excelled in pot-dance. But that was long, long ago. But any one doing this dance as a piece of public show for eking out his livelihood, is mistaken by Parāṅkuśa Nāyakī for Kṛṣṇa and she runs after the performer, despite the clarification furnished by the people around. The sweet strain from a wayfarer’s flute electrifies the Nāyakī who sees in it Kṛṣṇa Himself, who was known to go round the Gopīs, playing on His enchanting Flute meaningful songs, meant to placate the frustrated ones among them, by vindicating His position. If a shepherdess brought butter for sale, the Nāyakī would look upon it as what remained after Kṛṣṇa had consumed. This extraordinary fascination for Kṛṣṇa, on the part of the Nāyakī, is said to be an expression of her gratitude for Him for having killed, as a mere babe, the treacherous Pūthanā, the imposter of a mother. The Nāyakī thinks that the Lord survived the ordeal, only for her sake.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – parAnkuSa nAyaki‘s mother explains the cause for her daughter’s madness.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, the mother says “Meditating upon bhagavAn‘s heart-captivating activities, she becomes bewildered on seeing similar objects”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUththar – dancers  
+kudam eduththu – lifting pots  
+Adil – if they dance  
+gOvindhan – krishNa (who dances out of pride of having abundance of cows)  
+Am – yes  
+enA – as  
+Odum – will run (to see);  
+vAyththa – that which torments the heart  
+kuzhal Osai – sound of the flute  
+kEtkil – if she hears  
+mAyavan – krishNa (who is amazing at playing the flute to console the cowherd girls from their suffering in separation)  
+enRu – as  
+maiyAkkum – will become bewildered;  
+aAychchiyar – in the hands of cowherd girls  
+veNNeygaL – butter  
+kANil – if she sees  
+avan uNda – he mercifully consumed  
+veNNey – similar butter  
+Idhu – this  
+ennum – says;  
+pEychchi – pUthanA’s \[a demoniacal woman\]  
+mulai – breast  
+suvaiththArkku – for the great benefactor who consumed along with her prANa (life) and gave himself to the world  
+kodi – having a slim form like a creeper  
+en peN – my daughter  
+ERiya – totally affected  
+piththu – madness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If the dancers dance with the pots, my daughter will say “he is krishNa” and run to see;  if she hears the sound of flute which torments the heart, she will think that to be krishNa \[playing the flute\] and become bewildered; if she sees butter in the hands of the cowherd girls, she says it is similar butter which was mercifully consumed by krishNa; my daughter who is having a slim form like a creeper is totally affected by madness towards the great benefactor who consumed \[milk\] from pUthanA’s breast along with her prANa (life) and gave himself to the world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUththar kudam eduththu Adil* – Knowing her nature, she is isolated from watching the dancers. The cowherds express their pride by engaging in dances, specifically kudak kUththu – dancing with pots. But, without knowing the result, some strangers would start dancing.
+
+Seeing that,
+
+- *gOvindhanAm enA Odum* – When she sees them dancing, she will run to see krishNa who has abundance of cows.
+
+Some will ask “How can these dancers who beg for their living, be krishNa?”, she replies
+
+- *Am enA Odum* – She will run to see them saying “it must be krishNa”.
+- *vAyththa kuzhal Osai kEtkil* – When the sweet music from the flute which mesmerizes irrespective of whether one is viSEshagyar (wise) or aviSEshagyar (ignorant) is heard.
+- *mAyavan enRu maiyAkkum* – He himself is said as in thiruvAimozhi 3.4.6 “*nudangu kELvi isai*” (songs/tunes that are having engaging sounds). She will be bewildered thinking about his lowly words \[of cribbing in separation\] which are expressed through his flute in the form of music, saying that “Since morning I was out in the forest to let the cattle gaze the grass, served the elders, was in separation from you and I cannot bear that – this day long separation felt like many eons”.
+- *Aychchiyar veNNeygaL kANil* – She will reject the butter if told “this butter was prepared by brAhmaNi (female counterpart of a brAhmaNa)”; but when seeing butter which still has the odour of cowherd girls …
+- *avan uNda veNNEy Idhu ennum* – She says that this is the butter of the same kind which remained after he went, stole and got caught red handed.
+
+Why does she get bewildered like this?
+
+- *pEychchi mulai suvaiththArkku* – He already did a favour; from the day she got captivated by such favour, she started going mad for him. Even when the mother was not looking, pUthanA (the demon which came in the disguise of a beautiful cowherd girl) tried to breast feed him, he realized the danger, finished her and saved himself for the benefit of everyone; for that favour, starting from that day, she was mad for him. For union (of a girl and her beloved boy), there are different reasons \[identified in ancient literature\] such as “*pUththaru puNarchchi*” (boy approaching the girl with a flower), “*punal tharu puNarchchi*” (boy saving the girl from drowning in a river), “*kaLiRu tharu puNarchchi*” (boy saving the girl from an elephant) etc. When a girl desires for a flower from a tall tree, boy climbing disregarding his own safety and gifting that flower for her. The girl thinks “he took all this efforts disregarding his own safety” and presenting herself to him – this is *pUththaru puNarchchi*. Presenting herself to him, for saving her while drowning in the river is called *punal tharu puNarchchi*. When saving her who was unexpectedly caught in front of an elephant, if she presents herself to him – that is *kaLiRu tharu puNarchchi*. None of these is a reason \[for parAnkuSa nAyaki presenting herself to emperumAn\]; she presents herself to him, for his saving himself from pUthanA.
+- *en peN kodi* – \[Thus\] My daughter is different from all others \[explained in the different types of unions, since the girls presented themselves to the boys for a reason\]; she has natural sthrIthvam (femininity).
+- *ERiya piththu* – the madness of her.
+</details>
 </details>
 </details>

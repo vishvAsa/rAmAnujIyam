@@ -1,7 +1,6 @@
 +++
 title = "११ शोलैत्तिरुक्कडित्तानत्तु उरैतिरु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२८ - ११</summary>
 
 शोलैत्तिरुक्कडित्तानत्तु उरैतिरु  
@@ -14,7 +13,7 @@ title = "११ शोलैत्तिरुक्कडित्तानत�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उद्यानवत्-तिरुक्कडित्ताने नित्यं वसन्तं श्री, व्यामोहवन्तं प्राकारवत्-कुरुकापुरी-शठकोपेनोक्ते । क्षीर-सहितामृत-तुल्ये सहस्रान्तर्गत तद्-दशकम् उपरि वैकुण्ठे स्थापयेद् आश्चर्येण ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will go to Vaikuṇṭam and be happy.
 हूम हण्णिन तोटगळिन्द सुत्तुवरियल्पट्ट, तिरुक्कडित्तानदल्लि नित्यवासमाडुव स्वामि यन्नु कुरितु, ऎत्तरद प्राकारगळ गोडॆगळिरुव कुरुहूरिन शटगोपनु अनुग्रहिसि हाडिद साविर पद्यगळल्लि ईहत्तु पद्यगळु, हालिनल्लि बॆरॆतअमृतदन्तॆ सिहियादमगळु. अमगळन्नु भक्ति यिन्द हाडुववरन्नु अम, “संसारदल्लिद्दरू हीगू इरबहुदो\!” ऎन्दु आश्चर्यपट्टु मेलॆ इरुव वैकुण्ठक्कॆहोगि मत्तॆमरळि बारदन्तॆ माडुमम. स्वामियू इवरन्नु बिट्टु ऒन्दु क्षणवू इरलारदवनागि अवरन्नु मत्तॆसंसारक्कॆ कळिसलारनु. इदु ईहत्तु पाशुरगळिगॆ आऴ्वाररे हेळिद फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उक्तौ शुभाराम-कटि-स्थल-श्री-
 पतिं सु-सालेट्-कुरुका-शठारेः ।
@@ -96,13 +95,13 @@ Unto the exalted Heaven with delight great.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यतः, इदमेव श्रीदिव्यलोकं नीत्वा प्रापये-
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 उद्यानवद् इत्य्-आदि - [[श्रमह र|श्रमहर]] दर्शनीयोद्यान-विशिष्ट-तिरुक्कडित्ताने नित्य-वासं कुर्वाणं श्रियः पतिम् । प्राकारवत्-[[कुरुकावुरी|कुरुकापुरी]] - सांसारिक-दुरित-दुष्प्रवेश-प्राकारवच्-छ्रीनगरी । शठ-
 
@@ -111,7 +110,7 @@ Unto the exalted Heaven with delight great.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 सद्यस्स्वसङ्गमकृतौ भविता न सात्म्या प्रीतिस्समेति हरिराप्तुमनाः शनैर्माम् । वैकुण्ठतोऽधिगतवान् मतिमित्यवन्यां स्थाने क्वचिद् बहुमत विदधे स षष्ठे ॥ ७६ ॥
@@ -125,7 +124,7 @@ Unto the exalted Heaven with delight great.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जनों को यह दशक ही श्रीवैकुण्ठ दिव्यलोक की प्राप्ति करा देगा; यह विषय इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -199,5 +198,78 @@ Unto the exalted Heaven with delight great.
 \(i\) These ten songs will, by themselves, elevate their chanters to the high Heavens, on the ground that the Lord shall not brook separation from them even for a trice. This, of course, means that the Lord will be greatly delighted to hear these songs and, in the exuberance of His joy, instantly lift the chanters up to His heavenly abode.
 
 \(ii\) The songs relate the glory of the great Lord and their author is no less than His most beloved Saint Nam-māḻvār. The text, in the original, says that these songs are delicious like the milk porridge (rice boiled in milk and neatly spiced); the Lord constitutes the milk and the Āḻvār’s songs, the other ingredients, put together—a delightful combination of diction and subject-matter and manner of expression.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “This decad, by itself, will carry those who learn it, to paramapadham”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sOlai – having gardens  
+thirukkadiththAnaththu – in thirukkadiththAnam  
+uRai – eternally residing  
+thirumAlai – to surrender unto Sriya:pathi (divine consort of SrI mahAlakshmi)  
+madhiL – having fort (which is a protection)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr‘s  
+sol – word
+
+(due to the sweetness in the union of the words and the meanings)  
+pAlOdu amudhu anna – resembling a mixture of milk and nectar  
+Ayiraththu – among thousand pAsurams  
+ippaththum – this decad  
+mElai – high abode  
+vaigundhaththu – in paramapadham
+
+(those who have connection with this decad)  
+viyandhu – being pleased  
+iruththum – will make them stay put.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad among the thousand pAsurams which resemble a mixture of milk and nectar, composed by the words of nammAzhwAr, the leader of the fortified AzhwArthirunagari, to surrender unto Sriya:pathi who is eternally residing in thirukkadiththAnam which is having gardens, will make those who have connection with this decad to stay put, being pleased, in the high abode of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sOlai …* – Sriya:pathi who is eternally residing in thirukkadiththAnam which is having invigorating, attractive gardens.
+- *madhiL kurugUr* – AzhwArthirunagari which is surrounded by fort which stops the sorrows of this samsAram from entering inside.
+- *satakOpan sol* – As said in SrI rAmAyaNam bAla kANdam “*raghuvara charitham muni praNItham*” (History of SrI rAghava (SrI rAma) spoken by the sage vAlmIkI bhagavAn \[who only speaks about SrI rAma\]). The thousand pAsurams which resemble a mixture of milk and nectar; or this decad which resemble a mixture of milk and nectar. This indicates the proper match between the words and the meanings. ALavandhAr‘s explanation – pAl (milk) indicates thirumAl (SrIman nArAyaNa) who resides in thirukkadiththAnam. amudhu (nectar) indicates nammAzhwAr‘s words.
+- *ippaththum viyandhu mElai vaigundhaththu iruththum* – This decad would think “It is amazing that in this samsAram (materialistic world) there is someone who recites this decad” and will place that person in the supreme abode, SrIvaikuNtam. It will place such person in the supreme abode where one need not go through the suffering as in previous decad “*mAyakkUththA*” and will grant eternal experience to such person.
+</details>
 </details>
 </details>

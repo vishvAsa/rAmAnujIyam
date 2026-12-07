@@ -1,7 +1,6 @@
 +++
 title = "१० यानुमेत्ति एऴुलहुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५४ - १०</summary>
 
 याऩुम् एत्ति एऴुलगुम्  
@@ -18,7 +17,7 @@ title = "१० यानुमेत्ति एऴुलहुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मयि च स्तुवति सप्तसु लोकेषु सर्वेषु च स्तुवत्सु, पुनःश् च स्वयम् अपि स्तुवति, स्वस्य स्तुतौ क्रियमाणायां क्व समाप्तिः । [[मधुक्षीरेश्व- मृतरूपेण|मधु-क्षीरेवामृत-रूपेण]] रस्ये सति, अहम् अपि मद्-उपकारकं स्तुतवान् अहम् उज्जीवितुम् । ॥ १० ॥
 </details>
@@ -37,7 +36,7 @@ milk, jaggery, and nectar for me, and I will be saved:
 नानू स्तुतिसि, एळुलोकगळ समस्तरू स्तुतुसि, अदू अल्लदॆ, आ सर्वेश्वरनू सेरि स्तुतिसिदरू, आ स्वामियन्नु स्तुतिसुवुदु ऎल्लिगॆ मुट्टुवुदु? जेनु तुप्पवन्नू हालन्नू सक्करॆयन्नू ऒट्टुगूडिसि, अमृतप्रायवागि मधुरवागिरुवन्तॆ, नानू सह नम्म स्वामियन्ने स्तुतिसुत्तेनॆ, नानु उज्जीवनगॊळ्ळुवुदक्कागिये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यावच्-छक्ति मयि स्तुवत्य् अपि तथा लोके ऽखिले ऽपि स्तुव-
 त्य् आत्मानं स्तुवति स्वयं पुनर् अपि स्तोत्रे कृते क्वावधिः ? ।
@@ -143,20 +142,20 @@ Milk and candy, subsist do I, lauding my nectarean Lord.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 मया, सर्वैर् लोकैः सर्वेश्वरेण च एक-कण्ठैः स्तुति-करणे ऽपि यो विषयः स्तोतुं न शक्यते, तं मम धारणा-सामर्थ्येनास्तोषम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 मयि स्तुवति - अज्ञान-निवृत्तिमत्य् आनन्दं दत्तं प्राप्ते मयि च स्तुवति । सप्तसु लोकेषु सर्वेषु स्तुवत्सु - विशेषज्ञेष्व् अविशेष-ज्ञेषु महत्स्व् अल्पेष्व् अविशेषेण सर्वेषु स्तुवत्सु । पुनश् च स्वयम् अपि [[स्तुवति-स्व - स्वतः|स्तुवति - स्वतः]] सर्व-ज्ञे प्रारब्धं [[कार्य|कार्यं]] पारयितुम् उपयुक्त-सर्वशक्ति-मति स्वस्मिन्न् अपि स्तुवति, एवं सर्वेष्व् अप्य् एक-कण्ठ्येन स्तुवत्स्व् अपि स्तुत-प्रदेशो ऽल्पः स्तुत्यांशो ऽधिकः स्यात् । एतादृशो ऽयं विषयः । अन्य-पराणाम् अनन्य-पराणाम्, गौरव-वतां गौरव-[[P50]]शून्यानां च तारतम्यं नास्ति विषयावध्य्-अदर्शने । तर्हि त्वं स्तोतुं किमर्थम् उद्युक्तः ? इति चेद् आह - मध्व्-इत्यादि - 'सर्व-रसः' इत्य् उक्तस्य विषयस्य रस्यतया, 'वयम् अस्मिन् विषये ऽवगाह्य स्तुमः' इति रुचिर् यथा स्यात् तथा स्व-प्रणयित्व-गुणोपकृद्-उपकारकत्वाच् च अस्तौषम् । 'भोग्य' इति, 'उपकारक' इति चाशक्तो भवान् अत्र कथम् अवगाहते ? अहम् उज्जीवितुम् - स्तुत्य-करणे यो न जीवेत् [[स्तोत्येव|स्तौत्य् एव]] ॥ १० ॥ (स॰ ८.४.६)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे, समस्त लोकों के एवं सर्वेश्वर के एक स्वर से स्तुति करने पर भी, जिसके विषय में पार पाना अशक्य है; फिर भी उस की स्तुति किये बिना मैं, जीवित नहीं रह सकता, अत एव स्तुति कर रहा हूं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -218,5 +217,91 @@ Milk and candy, subsist do I, lauding my nectarean Lord.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, blest by the Lord with divine knowledge, full and complete, sings His praise, all the worlds without distinction of high and low, knowledgeable or otherwise, extol Him and then, the Omniscient, Omnipotent Lord Himself follows suit. And yet, all of them, put together cannot exhaust His glory, even if they sang His praise for ages, notwithstanding the involvement of the Loṛd Himself in this project, because His glory is limitless. The Āḻvār, deeply conscious of the felicities showered on him by the Lord, goes on singing the glory of the Lord, sweet unto him like all things delicious put together; otherwise he just cannot subsist.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – AzhwAr says “I glorify emperumAn, who has praNayithva (love) which cannot be fully glorified by me or the whole world or emperumAn himself, out of great attachment to sustain myself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAnum – I (who was fully blessed by him with faultless knowledge and devotion)  
+Eththi – glorify  
+muRRum – without distinction between ignorant and wise  
+Ezhulagum – all the worlds  
+Eththi – glorify  
+pinnaiyum – further more  
+thAnum – he himself (who is sarvagya (omniscient) and bestows knowledge to everyone)  
+Eththilum – even if glorifies  
+thannai – him (who is incomprehensible)  
+Eththa Eththa – repeatedly glorify (without repeating the same aspect)  
+engu – where (How)  
+eydhum – can we complete?
+
+(Still, I glorify him, because)  
+thEnum – honey  
+pAlum – milk  
+kannalum – sugar  
+amudhumAgi – like nectar  
+thiththippa – relishable/sweet (in all manners)  
+em – one who bestowed me such enjoyment \[of him\]  
+pirAnaiyE – great benefactor only  
+yAn – I  
+uyvAn – for my uplifting  
+yAnum – I too  
+EththinEn – glorified
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I glorify emperumAn, even if all the \[residents of the\] worlds irrespective of ignorant or wise ones glorify him, and furthermore if he himself glorifies him repeatedly, how can we complete \[glorifying him\]? Still, I too glorified emperumAn who is great benefactor and is relishable/sweet like honey, milk, sugar and nectar, for my uplifting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAnum Eththi* –  I, who was blessed by emperumAn with pristine knowledge and devotion, glorifying
+- *Ezhulagum muRRum Eththi* – Everyone irrespective of having or not having distinguished knowledge, glorifying.
+- *pinnaiyum thAnum Eththilum …* – Being svathassarvagya (naturally omniscient), sarvaSakthi (omnipotent) to complete any task he commenced, glorifying. Even if all such persons glorify him at once, the glorified aspects remain small and the remaining aspects to be glorified remain large. There is no distinction between anyaparar (those who are devoted to bhagavAn and other matters also), ananyaparar (those who are exclusively devoted to bhagavAn), those who have limited knowledge and those who have unlimited knowledge, when it comes to seeing the boundary of emperumAn‘s qualities.
+
+When asked “But, why are you engaged in glorifying him?”,
+
+- *thEnum pAlum* … – I glorified him due to the sweet nature of emperumAn as said in “*sarvarasa:*” (the source of all taste), and due to emperumAn being the benefactor of manifesting his love towards me and making me engage in glorifying him.
+
+When asked “Just because he is sweet and the benefactor, are you capable of glorifying him?”,
+
+- *yAn uyvAnE* – If I don’t glorify him, how can I survive?
+</details>
 </details>
 </details>

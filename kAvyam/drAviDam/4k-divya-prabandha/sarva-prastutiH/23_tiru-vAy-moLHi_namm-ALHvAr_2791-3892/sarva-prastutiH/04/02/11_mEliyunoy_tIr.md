@@ -1,7 +1,6 @@
 +++
 title = "११ मॆलियुनोय् तीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४४ - ११</summary>
 
 मॆलियुनोय् तीर्क्कुम्नङ् गण्णऩ् कऴल्गळ्मेल्,  
@@ -14,9 +13,18 @@ title = "११ मॆलियुनोय् तीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आर्तिकराधि-निवर्तकास्मत्-कृष्ण-चरणयोः, अधिक-कीर्तिमद्-उदार-कुरुकापुरी-शठकोपेनोक्ते । श्लाध्य-गुणवत्-सहस्रे एतद्-दशकम् अधीयानाः, अधिक-कीर्तिमद्-दिवौकसां भवन्ति समीचीन-मालायाम् अन्विताः ॥ ११ ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
+
+(तात्पर्य-रत्नावली-श्लोकः)  
+शैत्यात् सौगन्ध्य-भूम्ना रुचि-रुचिर-तया पोषणाद् आभिरूप्यात्  
+सन्दर्भात् पुष्प-सङ्गान् महित-तुलसिका-मालया शङ्खतश् च ।  
+चक्राधीशस्य योगाद् वट-दल-शयनीयाद्य्-अर्हणीयापदानैः  
+सम्पन्नानेक-भोग्यं निरविशद् अजितं कृष्ण-[[मूर्ति|मूर्तिं]] शठारिः ॥
 </details>
 
 <details><summary>Hart - DP_३१४४</summary>
@@ -170,13 +178,13 @@ Will on a par be with the celestials in heaven, of great fame.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तो नित्य-सूरि-सदृशा भवेयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 आर्तिकराधि-निवर्तक - "कृशी भवति" इति माता हस्तम् आचकर्ष, स्वामी पुनर् हस्तं न त्यजेत् ।
 
@@ -186,7 +194,7 @@ Will on a par be with the celestials in heaven, of great fame.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 पुरुषार्थमितरार्थ रुचेनिवृत्त्या सान्द्रस्पृहासमय देश विदुरगञ्च । ईप्सुश्शुचा तदनवाप्तिभुवा द्वितीये स्त्रीभावनां समधिगम्य मुनिर्मु मोह ॥ ३२ ॥
@@ -200,7 +208,7 @@ Will on a par be with the celestials in heaven, of great fame.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले नित्यसूरियों के समान बनेंगे; यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -271,5 +279,93 @@ Will on a par be with the celestials in heaven, of great fame.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This end-stanza spells out the benefit accruing to those who are conversant with the ten preceding stanzas. The scholars will enjoy parity with the ‘Nitya Sūris’, the Ever-free angels in heaven. As the Āḻvār who pined for the tuḷaci at the feet of the Lord all along now describes those very feet as the cure for the malady of separation from Him, it is clear that the Lord has again obliged the Āḻvār with His beaming presence and regaled him, even as Lord Kṛṣṇa regaled the Gopīs, after a spell of separation from them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr says that those who are well versed in this decad, among the thousand pAsurams, mercifully spoken by him on the divine feet of krishNa, who united with him to relieve him of his unbearable anguish, will be comparable to *ayarvaRum amarargaL* (nithyasUris – eternal residents of paramapadham).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says “those who learn this decad will attain the result of uniting with nithyasUris”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eleventh pAsuram. In the end – AzhwAr says “Those who can recite this decad, will become comparable to nithyasUris”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+meliyum – the cause for such weakness  
+nOy – separation  
+thIrkkum – one who will cure  
+nam – who is easily approachable for devotees  
+kaNNan – krishNa  
+kazhalgaL mEl – on the divine feet  
+mali – well developed (persevering even in separation)  
+pugazh – having fame  
+vaN – laudable  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+oli – glorious  
+pugazh – completeness of all attributes  
+Ayiraththu – among the thousand pAsurams  
+ippaththum – this decad as well  
+vallavar – those who can understand the mood and recite/practice  
+mali – abundance  
+pugazh – having bhagavath anubhavam (experience of bhagavAn)  
+vAnavarkku – for nithyasUris  
+nal – laudable  
+kOvai Avar – become united
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of the laudable AzhwArthirunagari, mercifully spoke thousand pAsurams which have completeness of all glorious attributes on the divine feet of krishNa who is easily approachable for his devotees and who will cure the separation which causes such weakness in AzhwAr. Those who can understand the mood and recite/practice this decad as well, will become laudable and united with nithyasUris who are having abundance of bhagavath anubhavam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *meliyum nOy thIrkkum* – Mother withdraws her support thinking that it will “weaken” her daughter \[Mother’s words stop after “*meliyum*” – after that it is AzhwAr‘s words in his natural mood\], but the \[real\] owner (emperumAn) will not abandon \[his property\]. periya thirumozhi 8.9.7 “*peRRAr peRRozhindhAr*” (My parents gave birth to me and abandoned me subsequently) etc.
+- *nam kaNNan* – It is well established in sacred texts that emperumAn will come for help whenever there is danger as said in SrI bhAgavatham kANdam 10 “*thAsAmArAvirabhUch chauri:*” (krishNa arrived amidst the cowherd girls with a smiling beautiful lotus like face and yellow garment like a cupid for cupid himself). On the divine feet of krishNa who can cure the disease of separation which is the cause for her weakened state.
+- *mali pugazh …* – The glory acquired by AzhwAr due to longing for emperumAn as in “I want to experience his forms which are from distant place/time”. Mercifully spoken by such glorious AzhwAr.
+- *oli pugazh Ayiraththu ippaththum vallavar* – Those who can recite this decad which expressively explains the auspicious qualities of emperumAn who caused such longing in AzhwAr and who also drove away such longing without a trace by accepting AzhwAr.
+- *mali pugazh vAnarkku Avar naRkOvaiyE* – \[It is not that AzhwAr becomes comparable to nithyasUris, instead\] They will become comparable to AzhwAr. nithyasUris long for bhagavAn while eternally/fully enjoying him \[desiring for more such experience\]; AzhwAr longs for bhagavAn in the abode where people have no such longing in separation of bhagavAn; so, “longing for bhagavAn” is common for both nithyasUris and AzhwAr – thus they both are comparable.
+- *naR kOvai Avar* – He will be a good combination with *vAnavar* \[i.e., AzhwAr will fit in perfectly among nithyasUris\].
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

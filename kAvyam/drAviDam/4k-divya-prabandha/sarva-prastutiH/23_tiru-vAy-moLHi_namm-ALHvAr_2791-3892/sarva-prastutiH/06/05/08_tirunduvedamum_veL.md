@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुन्दुवेदमुम् वेळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९४ - ०८</summary>
 
 तिरुन्दु वेदमुम् वेळ्वि युम्दिरु  
@@ -18,7 +17,7 @@ title = "०८ तिरुन्दुवेदमुम् वेळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सुशिक्षितो वेदो यागश् च श्रीमहालक्ष्मीश् चैतत्-समृद्धिमत् [[ऋद्धिमत्ताम्रपण्यु तरतट|ऋद्धिमत्-ताम्रपर्ण्युत्तर-तटे]] उदार-तुलै-विल्लिमङ्गलम् नील-विशाल-नयना हस्ताभ्यां प्राणमत् तदा-प्रभृत्य् अद्य-पर्यन्तम् स्थित्वा स्थित्वाऽरविन्दलोचनेत्य् एवम् शिथिला व्याकुलीभवति । ॥ ८ ॥
 </details>
@@ -40,7 +39,7 @@ and her heart has melted and she suffers:”
 तायन्दिरे, कप्पगॆ विशालवाद कण्णुळ्ळवळाद ई हॆण्णु, परिशुद्धवाद वेदगळु यज्ञयागादि वेदकर्मगळू, श्रीलक्ष्मीदेवि इरुवुदाद, तुम्बि हरियुव हॊळॆयुव ताम्रपर्णि नदिय उत्तरद दडदल्लिरुव सुन्दरवाद तॊलैविल्लिमङ्गळ क्षेत्रदल्लि \(नॆलसिरुव स्वामिगॆ\) कैमुगिद आ दिनदिन्द इन्दिनवरॆगू, इद्दक्किद्दन्तॆ \(ऎडॆबिडदन्तॆ\) “तावरॆयन्तॆ कण्णुळ्ळवने “अरविन्दलोचना” ऎन्दु हेळुत्तले कृशगॊण्डु सवॆदुहोगुत्तिद्दाळल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शिक्षा-युक्-श्रुति-याग-पद्म-निलया-तद्-वास-जाद् वैभवात्
 \\* ऋद्ध-श्री-तुलविल्लिमङ्गलम् उदीच्यं ताम्रपर्ण्याश् शुभम् ।
@@ -107,13 +106,13 @@ The Nāyakī’s eyes became dark through their absorption of. and deep penetrat
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 तद्-ग्राम-प्रणाम-दिनम् आरभ्याद्य-पर्यन्तम् अस्याः संजातं शैथिल्यम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 सुशिक्षितो वेदः - वेदो व्यवस्थां प्राप तद्-ग्राम-स्थानां परिग्रहानन्तरम् । स्वरूप-ज्ञान-मात्रम् इति श्रुतीनाम्, ज्ञातृत्व-श्रुतीनाम् भेदाभेद-श्रुतीनाम्, सगुण-श्रुतीनाम्, निर्गुण-श्रुतीनां च एतासां सर्वासां विषय-विभागेन, व्यवस्थां कुर्युस् ते । यागश् च - वैदिक- समाराधनं च । अभ्यस्ता विद्या ऽनुष्ठान-शेषा भवति । श्रीमहालक्ष्मीश् चैतत् - आराधकानां पौष्कल्य-प्रकारः । श्रीमहालक्ष्मीश् च - सम्पच् च । अथवा, आराध्य - भूतौ श्रीमहालक्ष्मीः स च । प्रमाण-प्रमेय-प्रमातॄणाम् अन्यूनम् आवास-देशः । समृद्धिमत् - परम-पदे ऽन्तर्-दाहेन सह तिष्ठतीव । [[ताम्रपयुत्तरतटे|ताम्रपर्ण्य्-उत्तर-तटे]] - विरजायास् तत्-तीरम् इति-वत् । नील-विशाल-नयना - नयन-सौन्दर्येणासितेक्षणया तुल्या । विशाल-नयना - तस्या व्यावृत्तिः । तस्यानुभवेनागतं तस्याः, ततो द्विगुणम् आधिक्यम् अस्ति तन्-मिथुनानुभवाद् अस्या नयनस्य । प्रणाम-समये ऽपि विग्रह-सौन्दर्यवद्भिः प्रणामः कर्तव्य इति भवति । हस्ताभ्यां प्राणमत् तदा-प्रभृति - यदा चरणौ प्राणमत् तद्-दिनम् आरभ्य अद्य पर्यन्तम् - एतद्-दिन-पर्यन्तम् इत्य् अर्थः । यद्-वा, स्व-सत्तोत्पत्ति दिनम् आरभ्याद्य-पर्यन्तम् इत्य् अर्थः । 'असन्न् एव' (अमरकोषे) 'तदाहं नोत्पन्नः[^5_8_2]' इयं हि प्राक् स्थितिः । तस्य हस्ते ऽन्येषां हस्ते च न, किम् तु स्वस्य हस्ते ऽभूत्, कथम् इदम् ! [[स्वसत्ता | आश्रित्य|स्वसत्ताम् आश्रित्य]] वर्धस्व किल । [[स्थित्वाहरविन्दलो|स्थित्वा-स्थित्वारविन्द-लो]]-[[लोचजेत्येवम्|नेत्य् एवम्]] - एकदा 'अरविन्द-लोचने'ति कथन-समये, मध्ये दशकृत्वः पाथेय-[[पाथेयपेटिकोट्-घाटनमावश्यकम्|पेटिकोद्घाटनम् आवश्यकम्]] । इत्य् एवम् - दौर्बल्येण 'न वदेद्' इति स्थिता, उक्त्वा पारयति । सो ऽर-विन्द-लोचनः, इयं नील-विशाल-नयना, उभाव् अप्य् एक-मुखेनावरुद्धौ । शिथिला व्याकुली-भवति - शिथिला नश्यति । शरीर-पर्यन्तम् एव विना, मनो ऽपि शिथिलं भवति ॥ ८ ॥ [^5_8_3] (स॰ ६.५.१, सं॰ रा॰ ७) [^5_8_5][^5_8_6]
 
@@ -126,7 +125,7 @@ The Nāyakī’s eyes became dark through their absorption of. and deep penetrat
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तुलै विल्लिमङ्गल ग्राम को प्रणाम करने के दिन से आरम्भ कर अब तक की शिथिलता का वर्णन, इस गाथा से किया जा रहा है ।
 
@@ -186,5 +185,95 @@ The Nāyakī’s eyes became dark through their absorption of. and deep penetrat
 करु-आशॆपट्टु, तडण्णि-विशालनेत्रॆयाद इवळु, कैतोटद-अञ्जलि माडि सेविसिद, अन्नाळ तॊड-आ दिन मॊदलु, इन्ना तॊटम्- ई दिनदवरॆगॆ, इरुरन्नु मनरदॊडनॆ इद्दु, अरविलोचन - पुण्डरीकाक्षने !, ऎनॆनॆ-ऎन्दु अनेकावृत्ति हेळुत्तले, नैन शिथिलॆयागि, इरबि म्-मनस्सु करगि कॊरगुत्तिदाळॆ,
 
 ता॥ श्लाम्यवाद वेदवू, भगवदाराधन करगळू, लक्ष्मीदेवि यू नित्यवासमाडुव ताम्रपर्णिनदिय उत्तर तीरदल्लिरुव तॊलै विल्लिमङ्गलवॆम्ब पुरवन्नु आशॆ पट्टु विशालनेत्रॆयाद इवळु अञ्जलि माडि सेविसिद आ दिनमॊदलु, ई दिनदवरॆगॆ मनस्सिरदिन्द “अरविनलोचन !' ऎन्दे अनेकावृत्ति हेळुत्त, शिथिलॆयागि कॊरगुत्तिद्दाळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki‘s friend explains how parAnguSa nAyaki became weak since the day she started worshipping thiruththolaivillimangalam until today.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently,  parAnguSa nAyaki‘s friend says “since the day she started worshipping thiruththolaivillimangalam, forever, she is becoming weak, reciting the divine name aravindhalOchanan”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thirundhu – having clarity (in revealing bhagavath svarUpa (true nature) rUpa (form) guNa (qualties) vibhUthi (wealth))  
+vEdhamum – vEdham  
+vELviyum – yagya and other rituals (which are revealed in such vEdham as ways to worshipping emperumAn)  
+mA – the one who nurtures the wealth which is apt (for such yagya etc)  
+thirumagaLirum – lakshmi  
+thAm – they  
+malindhu – being abundant (due to togetherness with bhagavAn)  
+irundhu – being well established  
+vAzh – living  
+porunal vada karai – on the northern banks of the divine porunal (thAmirabharaNi) river  
+vaN tholaivillimangalam – thiruththolaivillimangalam  
+karu – blackish  
+thadam – expansive  
+kaNNi – having eyes  
+kai thozhudha annAL thodangi – from the day she started worshipping  
+i – now  
+nALthoRum – until this day  
+irundhu irundhu – (being unable to sustain in grief due to the distress) remaining  
+aravindhalOchana – Oh aravindhalOchana!  
+enRenRE – calling out repeatedly  
+naindhu – becoming weak  
+irangum – had her heart melted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruththolaivillimangalam is on the northern banks of the divine porunal river; those who are well established in vEdham which is having clarity and yagya and other rituals are living in abundance there; lakshmi who nurtures the wealth which is apt \[for those rituals\] is also living there; from the day parAnguSa nAyaki who is having blackish expansive eyes, started worshipping such dhivya dhESam until now, she remains calling out “Oh aravindhalOchana!” repeatedly, becoming weak and is having her heart melted. “*thAm*” can also imply bhagavAn himself \[i.e., bhagavAn is living along with lakshmi in thiruththolaivillimangalam\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirundhu vEdhamum* – vEdham became organized only after the residents of this town pursued it. They are the ones who analyzed vEdham in various angles such as
+  - svarUpa gyAna mAthra Sruthi – parts of vEdham which are focussed on knowledge on true nature of bhagavAn
+  - gyAthruthva Sruthi – parts of vEdham which are focussed on the expansive knowledge of bhagavAn
+  - bhEdha abEdha Sruthi – parts of vEdham which discuss duality and non-duality
+  - saguNa Sruthi – parts of vEdham which speak about bhagavAn having \[auspicious\] qualities
+  - nirguNa Sruthi – parts of vEdham which speak about bhagavAn being free from \[inauspicious\] qualities
+- *vELviyum* – The vaidhika worship of emperumAn. Putting into practice what is learned.
+- *thirumAmagaLirum thAm* – This is the completeness of the one (SrIman nArAyaNan) who is being worshipped.
+- *thirumAmagaLirum* – wealth \[provided by lakshmi\] (The abode where those who are having in abundance vEdham, yagyam and rituals, lakshmi who provides wealth for such yagyam; due to having togetherness with bhagavAn, they are well established).
+- *thirumAmagaLirum thAm* – Alternative explanation – The togetherness of SrI mahAlakshmi and SrIman nArAyaNan. thAm – thAn – him. The divine abode where pramANam (Scripture – SAsthram/vEdham), pramEya (goal – priAtti and emperumAn) and pramAthA (preceptors – SrIvaishNavas) are in abundance (The presence of pramAthA is implied).
+- *malindhirundhu* – He is remaining here without the internal grief which he was having while staying in paramapadham \[in paramapadham, some of his qualities are not revealed since everyone is pure and committed to him; so his qualities like mercy etc are not shining there; but here everything is shining\].
+- *porunal vada karai* – as it is said in “beyond virajA river” \[the river crossing which one will reach paramapadham\].
+- *karum thadam kaNNi* – For the beauty of her eyes, she is comparable to asithEkshaNA \[sIthAp pirAtti is called as asithEkshaNA (blackeyed) in SrI rAmAyaNam\].
+- *thadam kaNNi* – The difference between sIthAp pirAtti and parAnguSa nAyaki. sIthAp pirAtti acquired her beautiful eyes by worshipping him; but parAnguSa nAyaki’s beautiful eyes were acquired by the divine couple of SrI mahAlakshmi and SrIman nArAyaNan \[so its much more beautiful\]; even while being worshipped, it would be apt to be worshipped by beautiful persons.
+- *kai thozhudh annAL thodangi* – From the day she worshipped until today; another explanation – from the day she became enlightened \[in bhagavath vishayam\] until today. The previous state is explained as in thaiththirIya upanishath “*asannEva*” (AthmA as good as achith (matter) when it lacks true knowledge) and in thiruchchandha viruththam 64 “*anRu nAn piRandhilEn*” (I was not born then). It is neither in his hand, nor in others’ hand, but is in her hand – this is how she sustains \[her worshipping by performing anjali\]! It is said in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise).
+- *irundhu irundhu aravaindhalOchana enRu enRE* – By the time she completes reciting “aravindhalOchana” once, one can eat several times \[it takes so much effort for her\].
+- *enRu enRE* – While thinking “would she not complete reciting the name due to lack of strength?”, she recites the name. He is aravindhalOchanan and she is karundhadangaNNi – both are caught in the same aspect \[lotus eye\].
+- *naindhirangumE* – She became weakened. Not just bodily deterioration, even her heart is  deteriorating.
+</details>
 </details>
 </details>

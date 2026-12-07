@@ -1,7 +1,6 @@
 +++
 title = "०४ वैम्मिन् नुमानत्तॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०७१ - ०४</summary>
 
 वैम्मिऩ् नुम्मऩत् तॆऩ्ऱु याऩुरैक्  
@@ -42,7 +41,7 @@ praising and worshiping him always:
 ’निम्म मनस्सन्नु इरिसिरि’ ऎन्दु नानु हेळुव आश्चर्यकारिय सद्गुणगळन्नु नन्नन्थवरु हेळुवुदु एनु हॆच्चु? अदु हागिरलि. अनुदिनवू देवतॆगळन्नाळुववनू, नाल्मुखनू, जडॆयन्नु धरिसिरुववनू पद्धतियन्तॆ अवन पाद पङ्कजवन्नु चिन्तिसुत्ता, स्तुतिसुत्ता, \(इरुवुदन्ने\) मुख्यकॆलसवन्नागि इट्टुकॊण्डिरुववरे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कुर्वीध्वं मानसे वस् तद् इति तु यद् अहं वच्मि चित्रस्य शीलम्
 अस्मादृक्षा वदेयुः किम् उत ? भवतु तत्; सन्ततं नाकिनां सः ।
@@ -217,5 +216,88 @@ And are in the worship of His lotus feet for ever engaged.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār tells his listeners: “Apart from people of my ilk dinning into your ears the Lord’s easy accessibility and his many other auspicious traits, I want you to note how Indra, Brahmā and Śiva, worshipped by many as their God, themselves keep meditating all the time on Lord Viṣṇu’s glory and goodness and worship His lotus feet. If the supreme Lord has made Himself so pliable even to the self-seekers for facility of their worship, what more need I tell you about His easy accessibility and easy worshippability by those whose minds are rivetted on Him, as an end in itself?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr speaks about emperumAn‘s qualities (such as Seela (excellent disposition) etc) which makes him approachable for very prideful brahmA, ISAna (rudhra) et al without hesitation.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+num – your  
+manaththu – in mind/heart  
+vaimmin – keep  
+enRu – as  
+yAn – I  
+uraikkinRa – saying  
+mAyavan – one who is having amazing qualities and activities  
+sIrmaiyai – great qualities such as excellent disposition  
+emmanOrgaL – like me (who are greatly attached to him)  
+uraippadhu – saying  
+en – what is surprising about it?  
+adhu niRka – that aside;  
+vAnavar thammai – celestial beings (who have their individual positions)  
+ALum avanum – indhra who rules them  
+nAnmuganum – brahmA (who creates, teaches etc)  
+sadai mudi – due to his greatness in penance which is highlighted by his having matted hair  
+aNNalum – rudhra, who is lord of this world  
+semmaiyAl – out of honesty (understanding the master/servitor relationship between bhagavAn and themselves, after giving up their false pride)  
+avan – his (i.e., bhagavAn who is the master)  
+pangayam – unsurpassed enjoyability  
+pAdham – divine feet  
+nAL thoRum – daily/always  
+sindhiththu – meditating on  
+Eththi – praising  
+thirivar – will do (as their routine)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What is surprising in some one like me (who are greatly attached to him) saying “keep the great qualities such as excellent disposition of one who is having amazing qualities and activities in your mind/heart “? That aside; indhra who rules the celestial beings, brahmA (who creates, teaches etc), rudhra who is lord of this world due to his greatness in penance which is highlighted by his having matted hair, out of honesty are always meditating on and praising bhagavAn’s divine feet which has unsurpassed enjoyability.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaimmin* … – The Seelam (excellent disposition) of emperumAn who is having amazing qualities and activities, and who is said by me as “Keep in your heart”. Alternatively – it is explaining the supremacy of emperumAn which makes it easier as in “he is so great to be taken shelter by qualified personalities such as brahmA, rudhra et al”.
+- *emmanOrgaL uraippadhu en* – What is the point of people like us speaking about it? Even if we spoke about it, others will simply disregard our words saying they were spoken due to great devotion \[instead of real glories\].
+- *adhu niRka* – \[so\] leave that aside.
+- *nAL thoRum* … – His excellent disposition is such that even qualified personalities such as brahmA, rudhra et al, come to him as ananyaprayOjana (those who are exclusively serving emperumAn without any other expectation than such service) and accept his refuge. Alternatively – it is explaining the supremacy of emperumAn which makes it easier as in “he is so great to be taken shelter by qualified personalities such as brahmA, rudhra et al”. Further, it is to be read as “*nAL thoRum … sindhiththu Eththith thirivarE*“.
+- *vAnavar thammai ALum avanum* – indhra who counts his subordinate dhEvas on Saturdays and Wednesdays, and who enquires their complaints etc.
+- *nAnmuganum* – chathurmuka (four-headed) brahmA who is the creator of the 14 layers of the world.
+- *sadai mudi aNNalum* – rudhra, though having the form of a sAdhaka (practising devotee), considers himself to be the supreme.
+- *semmaiyAl* … – Though they have ulterior motives in their heart, they would take shelter of emperumAn like an ananyaprayOjana. Though their heart is impure with ulterior motives, they would pretend to be like those who are exclusively devoted to him – emperumAn’s nature is such that he would even let them visit him, leave and roam around \[like pure devotees would do\]! semmai – sevvai – Arjavam – honesty. That is, as they meditate  upon his divine feet like ananyaprayOjana, they would praise him to reveal that those praises are a result of such meditation, and sustain them with that and would roam around \[singing his glories\] as said in kaNNinuN chiRuth thAmbu 2 “*pAdith thirivanE*” (I \[madhurakavi AzhwAr\] roam around singing nammAzhwAr‘s glories)
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०३ ओरायिरमाय् उलगेळळिक्कुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 सु-चिर-कृत-दयस् त्वं मत्-प्रियायाऽऽस्व तिष्ठ
 प्रवद किम् अपि चेहीत्य् अर्थिनं तं शठारिम् ।
@@ -12,7 +11,7 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 क्रमत इति [[तदुक्तया|तद्-उक्त्या]] वक्ति तुष्टो ऽस्य शीलम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् – उपजातिः
 </details>
@@ -37,7 +36,7 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 "एवं त्वया ऽर्थना कर्तव्या किम्? अस्माभिः सहोदर-सम्बन्धं न जानासि किम्?" इत्य् उक्तस् तम् अनुसन्धाय प्रीतो भवति। "आह्वानम् आगमनं वा कुर्व् इति" प्रार्थितवान् पूर्वम्; "केन प्रार्थनीयं को वा प्रार्थयति, तव लाभायास्माभिः किल प्रार्थना कर्तव्या तादृशः किल भवता सहास्माकं रक्तस्पर्शः[^3_0_1], एवं सति तव सर्वापेक्षितान्य् अपि कुर्याम, त्वम् अप्रीतो मा भूर्" इति समाधानम् अकरोत्। "उन्मादं प्रापय्य भ्रामयितुं तव मुखं मायामन्त्रो वे (नाच्या॰ ति॰ मो॰ ११.२.४) त्य्" उक्तं किल; श्री-कौसल्या, "एकपुत्राहं त्वां विश्लिष्यैकाकिनी स्थातुं न शक्नोमि, सहैव गच्छेयम्" इत्य् अनुससार; परिवृत्त्यावलोक्य, "मातः! भवती माम् अनुसरत्य् इति धर्महानिर् भोः!" इति मुखम् अवलोक्यैकां वार्ताम् अवदत्; निवर्तयितुं गता सा मङ्गलाशासनं कृत्वा न्यवर्तत किल; अयम् एव हि तस्य अवलोकनानाम् उक्तीनां च स्वभावः। तस्मिन्न् एकाम् वार्ताम् अभिदधति पश्चात् तस्य मार्गेण गमनम् अवश्यं कर्तव्यं स्यात् तथा ऽखिलार्थस्थितिः। एवं, तस्य नारायणत्वेन स्थितिम् अनुसन्दधौ; तस्य नारायण-शब्दस्यार्थं निरूपयामीति तत्रावगाहने कृते, अनन्तरम् एकस्य वस्तुनो ऽपि स्वस्य लाभालाभौ प्रति प्रार्थनायाः स्वस्य प्राप्तिर् नास्तीति स्थितम्; एवं स्थितेन स्वविषये कृतस्य विशेष-कटाक्षस्य प्रकारम्, अस्य नारायण-शब्दार्थस्य सीमा-भूतांस् तस्य शीलगुणांश् चानुसन्दधौ[^3_0_3]। ततः "इदानीम् एवैवं शीलगुणवन्तं पश्येयम्" इत्य् अपेक्षोत्पन्ना; तत्र स्वस्य तदावासस्थल-पर्यन्तं पादगतिर् यथा न स्यात् तथा शैथिल्य-निदानं जाता तस्य शीलादिगुणेषु विद्धस्य म्लानिः। अथ, अनेन गतेनापि कस्यचित् करणम् अधिकं यथा स्यात् तथा वर्तमान एकः सः; अयम् अपि, एकं कृत्वा ऽनुभवितुम् अशक्तः स्थितैकः, तस्य शीलगुणेष्व् अवगाढपादत्वात्। एतादृशस्य शीलगुण-प्राचुर्यम् एवोक्त्वा समापयतीदं दशकम्।
 
@@ -50,7 +49,7 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भी उन
 
@@ -66,5 +65,52 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Āḻvār fervently prayed that the Lord be pleased to turn His sweet glances on him, grant audience to him and the denizens of all the three worlds, remaining in a seated posture, beckon him or come down to him and permit him to stroke His lovely pair of feet and so on. The Lord, however, focussed the Saint’s attention on the fundamental relationship that subsists between them, which hardly affords scope for such entreaties by him and, much less, for the grief that results from the Lord’s apparent non-compliance. The basic fact of the Lord being none other than Nārāyaṇa, in whom all things and beings inhere and who abides in all, reduces all things and beings to the abject position of mere bodies unto the Life within, that dominates, directs, and supports them. Consoled thus by the Lord, in quite a convincing manner, the Saint not only regains his composure but admires the Lord’s tender solicitude for His subjects. This decad gives expression to the Saint’s rapturous admiration of the Lord’s great concern for His creatures and loving condescension. Having set out in VIII-8, the substance of the eight-lettered, three-syllabled Tirumantra and dwelt on the deep urge for Divine Service which ‘Āya’, the dative case-ending of the word ‘Nārāyaṇāya’ in the said Mantra reveals, the Āḻvār spells out the Mantra itself, in the opening song of this decad, which declares: “Nārāyaṇaṉ is our sole Benefactor”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the third decad, previously, AzhwAr prayed for kainkaryam saying “*kUvudhal varudhal seyya vENum*” (You should invite me there or come here to accept my service) and emperumAn due to his natural relationship, said “do you even have to desire for me to do what is for my own benefit?” and manifested his nArAyaNathvam which reveals the prakAra-prakAri (attribute-form) sambandham (relationship) \[between AthmA and bhagavAn\]; having seen that AzhwAr highlighted the following aspects:
+
+1.  his wealth of divine names which reminds his protection of all worlds, as an outcome of such prakAra-prakAri sambandham 2.  his activities for the protection 3.  the way he is being revealed in all of vEdham 4.  his being enjoyed by nithyasUris 5.  the incomparable greatness of his enjoyability 6.  his relationship with SrI mahAlakshmI which is the cause for his elimination of unfavourable aspects and granting of favourable aspects 7.  his ability to break the popular unfavourable aspects 8.  his presence in his dear abode 9.  his ultimate simplicity which makes our surrender insignificant 10. the inexplainable greatness of such simplicity
+
+Meditating upon these, AzhwAr explains his state of not being to enjoy him out of overwhelming emotions on experiencing his qualities \[simplicity etc\] after trying to enjoy such sarvESvara.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+emperumAn says “Should you pray like this? Do you not know our relationship?” AzhwAr thinks about that and becomes pleased. Previously he prayed “*kUvudhal varudhal seyyAy*“; emperumAn pacified him saying “Who is doing the prayer of whom? My blood \[maternal\] relationship with you is such that I should pray for attaining you. This being the case, I will fulfil all your desires; don’t be upset”. It is said in nAchchiyAr thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram thAnkolO*” (Your face is the medicine which will drive me mad); SrI kausalyA follwed perumAL (SrI rAma) saying “I who am a mother with a single-child, cannot live without you; I too will come with you”, perumAL understood her feelings, looked at her face-to-face and mercifully told her “Mother! Your act of following me is dharmahAni (violation of dharma)” and she who went to bring him back, performed mangaLASAsanam and returned; this is how his glance and words are like. When he speaks a word, one will have no other choice than following him. Thus, AzhwAr enjoyed his being nArAyaNa; as the meaning of the word “nArAyaNa” is analysed, it is understood that no entity (AthmA) can itself pray for the great loss; on thinking about such emperumAn’s special mercy upon self, and the ultimate meaning of this word nArAyaNa, that is his quality of simplicity, AzhwAr got the desire to see such emperumAn who is simple; he became so immersed in his qualities such as simplicity, that he did not have the strength to walk up to emperumAn’s abode. Now, even if went there, emperumAn was not in a state to accept AzhwAr’s kainkaryams; AzhwAr too, was unable to do anything and enjoy him since AzhwAr was fully immersed in his simplicity. In this decad, AzhwAr speaks about such emperumAn’s simplicity and completes it.
+
+Another introduction – AzhwAr thought about the meaning of praNavam in thiruvAimozhi 8.8 “*kaNgaL sivandhu*“; in that, in the first two and half pAsurams, he mercifully explained the meaning of akAram, and in the subsequent one and half pAsurams, he mercifully explained the meanings of chathurthi (Aya which is hidden), the middle syllable (ukAram) and  the third syllable (makAram); AzhwAr did not explain them individually because – as the meaning of chathurthi and the middle syllable (ukAram) cannot sustain without a substratum (makArAm – AthmA), he mercifully explained all of them together;  in the next four pAsurams, AzhwAr mercifully explained the greatness of the one (AthmA) who is highlighted by the third syllable and in the next two pAsurams, he decimated those bhAhyas (who reject these meanings) and kudhrushtis (who misinterpret these meanings) who do not understand the meaning of praNavam in this manner. Thus, the meaning of praNavam is explained in thiruvAimozhi 8.8. Subsequently, AzhwAr mercifully explained the meaning of “*nama:*” in thiruvAimozhi 8.9 “*karumANikka malai*” and thiruvAimozhi 8.10 “*nedumARkadimai*“. nama: has two meanings, \[direct, as in namaskAram (worship/surrender)\] one based on the word and other based on the meaning. In that, the meaning based on the word is explained in “*karumANikka malai*“, the meaning based on the meaning of the word is explained in “*nedumARkadimai*“. The direct meaning for the word “*nama:*” is “I am not for me”. It is natural for a maiden to remain for one man and consider not to be owned even by herself; AzhwAr explained it in “*karumANikka malai*“. Subsequently, AzhwAr mercifully explained the meaning of the word “*nArAyaNa*” in thiruvAimozhi 9.1 “*koNda peNdir*“; the meaning for “*nArAyaNa*” word is svAmithva (lordship), vAthsalya (motherly forbearance), upAyathva (being the means), upEyathva (being the goal), vyApakathva (being all pervasive) etc; subsequently, AzhwAr explained the meaning of chathurthi in thiruvAimozhi 9.2 “*paNdai nALAlE*“; the meaning of chathurthi is kainkarya prArthanai (prayer for kainkaryam).
+
+The meaning of praNavam, nama:, his vyApakathvam (all pervasive nature) and his avyApakthvam (aspects other than all-pervasive nature) are all present in other vyApaka manthrams too (vAsudhEva manthram \[SrI dhvAdhaSAkshari\] and vishNu manthram \[SrI shadakshari\]); AzhwAr highlights in “*OrAyiram*” (this decad), that he has greater liking for SrI ashtAkshari, even more than the other vyApaka manthrams. This is as mercifully explained by naduvil thiruvIdhip piLLai bhattar.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

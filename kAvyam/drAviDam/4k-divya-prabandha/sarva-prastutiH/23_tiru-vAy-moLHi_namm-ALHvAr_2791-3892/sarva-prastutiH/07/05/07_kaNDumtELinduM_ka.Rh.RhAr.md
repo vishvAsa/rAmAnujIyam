@@ -1,7 +1,6 @@
 +++
 title = "०७ कण्डुम्तॆळिन्दुं कऱ्ऱार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०३ - ०७</summary>
 
 कण्डुम्तॆळिन्दुं कऱ्ऱार् कण्णर्काळन्रियावरो?  
@@ -14,7 +13,7 @@ title = "०७ कण्डुम्तॆळिन्दुं कऱ्ऱा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वापि विशदं ज्ञात्वाप्य् अभ्यासवन्तः कृष्णं दासा विना भवेयुः किम्, भ्रमरभुज्यमानपुष्पमालस्य मार्कण्डेयस्य जीवनकाले । [[मालावज्जटाशिरसीशे|मालावज्-जटाशिरसीशे]] सह नीत्वा भासमाने प्राप्ते, स्वीकृत्य तदा स्वसाम्यम् आपाद्य सह नयनं ज्ञात्वापि ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ they will not become the devotees of any god except Kaṇṇan.
 वरो? ई पद्यदल्लि मार्कण्डेयन कथॆयन्नू, अवनन्नु अनुग्रहिसिद श्रीमन्नारयणन महिमॆ यन्नू आऴ्वाररु कॊण्डाडुत्तारॆ. मार्कण्डेयऋषि तन्दॆ, तायियरिगॆ मुद्दिन मगनागिद्दवनु. अवनिगॆ अकालमरण ऎन्दु हेळलागित्तु. अवनु महारुद्रदेवनन्नु परिहारक्कागि आश्रयिसिद. ई समयदल्लि मार्कण्डेयनु दुम्बिगळु जेनिगागि मुत्तुव हूगळिन्दमाडिद मालॆयन्नु धरिसिद्द नन्तॆ. रुद्रदेवनू जटामकुटधारि, अन्दरॆ जटॆयेअवनिगॆ किरीट. अदे शोभॆ. मार्कण्डेय नु दीर्घायुष्यवन्नु नीडुवन्तॆ रुद्रदेवनन्नु प्रार्थिसिद. आग रुद्रदेव हेळिदनन्तॆ. “नाने श्रीमन्नारायणनन्नु शरणुहॊन्दिदवनु. नीनू अवनन्ने आश्रयिसु.” ऎन्दु हेळि अवनन्नु करॆदु कॊण्डु श्रीमन्नारायणन बळिगॆ होदनन्तॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्रष्टारश् च विवेकिनश् च विबुधाः कृष्णान्य-दासाः कथं
 स्युर् माध्वी-लिह-लेह्य-पुष्प-सर-\*मार्कण्डेय-दीर्घायुषे ।
@@ -95,13 +94,13 @@ Adore any but Kaṇṇaṉ, with their vision clear?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 श्रियः पतिं स्वात्मानम् अधः कृत्वा याचित्वाऽरक्षद् इत्य् एतन् महान् अतिशयः किम्? देवतान्तरभजनं कृतवन्तं मार्कण्डेयं विषयीकृतवान् इत्य् एतन् महागुणाद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वापि विशदं ज्ञात्वाप्य् अभ्यासवन्तः — अभ्यस्य — विशदं ज्ञात्वा — दृष्टवन्तः । एकस्माद् एकैकार्थस्य शिक्षां प्राप्य तत्र विशदवासनां कृत्वा, साक्षात्कारपर्यन्तं कृतवन्तः । श्रवणमनने दर्शनसमानाकारतापर्यन्तं गत्वा तिष्ठेतां किल । कृष्णं दासा विना भवेयुः किम् — ध्यानपराः ध्येयवस्तु विहाय बहिर् गच्छेयुः किम्? भ्रमरभुज्यमानपुष्पेत्यादि — भ्रमरा यत्र मधुपानं कुर्वते तया पुष्पमालया युक्तस्य श्रीमार्कण्डेयस्य जीवनकाल-सम्पत्त्यर्थम् इत्य् अर्थः ।
 अथवा, जीवनकाले — भासमाने प्राप्ते — इति योजना कर्तव्या । माता-पित्रोर् इमम् अलंकृत्य खेलनाय प्रेरयित्रोः, तत्राशरीरिवाक्ये, 'अस्य मृत्युः सन्निहितः' इति वदति, तच्छ्रुत्वा पित्रादिष्व् अप्रीतेषु सत्सु, 'यूयम् अस्माद् भयं मा कुरुताहं परिहरामी'ति तान् उक्त्वाऽयम्[^5_7_1] गत्वा देवम्[^5_7_2] आश्रितवान् सो ऽप्य् उपहारसमर्पणकाले सर्वस्मिन् समर्पणं कारयित्वा, एकस्मिन् दिने आगते सति, गृहम् उभयतो द्वारं पिधाय जटां वितत्य प्रदर्श्य, 'तवेव योग्यम् अयोग्यं[^5_7_3] भोः! मम कार्यम् अपि, समीपे मालाम् अनवलोक्य मस्तके जटां बुध्यस्वे'ति प्रदर्श्य, 'तथापि दीर्घकालम् उपहारं दत्त्वाऽऽश्रितवांस् त्वं निष्कलो गच्छेर् इत्य् एतद् अनुचितं किल तवैकम् आश्रयं प्रदर्शयाम्य् "आगच्छ" इति', तस्य सौलभ्यादिगुणान् मोक्षप्रदत्वादिगुणांश् च भाषमाणः सर्वेश्वर-समीपं प्राप्तः । स्वीकृत्य तदा — 'हन्त! मृत्योर् भीत आगतो ही'ति श्रीमनसि स्वीकृत्य । [[P106]] 'दुर्मानिनाऽनेन नीतः' इत्य् अनवलोक्य, श्रीलक्ष्मी-पुरुषकारं पुरस्कृत्यागतान् इवाङ्गीकृत्य । 'मनसि स्वीकृत्य[^5_7_1]' इत्य् उक्तप्रकारेण । स्वसाम्यम् आपाद्य — एतद्-आगमन-कार्यनिष्पत्त्यनन्तरं, स्वसाम्यापत्तिम् अपि दत्त्वा । सह नयनं ज्ञात्वापि — एकां [[कल्वन्कोल्लिनायकीमिवर|कल्वन्कोल्लि-नायकीम् इव]] सहैव नीतवान् इव भोः! । पश्चात् सर्वदा त्वच्चरण-विश्लेषाभाव-प्रकारं विचार्य[^5_7_3] = 'एकः पृथग्धर्मी'ति यथा न भासेत, तथा स्वेन सह जायमानं रसं भोजयितुः स्वभावं [[बुद्ध, वा-|बुद्ध्वा]] — दृष्ट्वा विशदं ज्ञात्वाऽभ्यासवन्तः कृष्णं दासा विना भवेयुः किम्? स्वम् आश्रितस्येन्द्रस्यार्थे स्वम् अधः कृतवान् इत्य् एतद् एकम् आधिक्यं किम्? "माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते" (गी॰ ७.१४) इति वक्ता; देवतान्तरभजनं कृतवन्तं तद्-उपरि तस्मिन् पुरुषकारभूते आगत्य प्रदर्शयति, "किं कुर्यात्, स्वम् आश्रितम् अविनाश्य बहिर् एवं वा नीत्वा रक्षणम् अकारयत् किल्ले" ति गुणं तस्य आपाद्य, मार्कण्डेयम् अरक्षद् इति स्वभावात् । तामसपुरुषैः सहवासः सर्वेश्वरस्य त्यागस्य हेतुः, सत्त्व-निष्ठैस् सहवासस् तस्य स्वीकारस्य हेतुर् इत्य् अर्थव्यवस्थायां सत्यां किल तत्-पुरस्कारेणागतस्य अस्यापि कार्यम् अकरोत् ॥ ७ ॥
@@ -113,7 +112,7 @@ Adore any but Kaṇṇaṉ, with their vision clear?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — देवतान्तरों के भजन करने वाले मार्कण्डेय की रक्षा करना, पूर्वोक्त गुण से महान् है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -180,5 +179,98 @@ Adore any but Kaṇṇaṉ, with their vision clear?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, Indra and other Devas who sought refuge in the Lord, were blessed by Him. But that is nothing when compared with His shedding grace on Mārkaṇṭēya, a votary of Śiva. Here then is yet another poof of the Lord’s infinite grace. As regards Mārkaṇṭēyā’s episode and the relative role of Śiva and Mahāviṣṇu in redeeming that great initial votary of Śiva, see the elaborate notes under IV-10-8.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr is meditating upon the distinguished quality of emperumAn’s acceptance of mArkaNdEya who is a devotee of dhEvathAntharam (other dhEvathA, rudhra) and is to be discarded for that, which is greater than his being Sriya:pathi yet fulfilled the desires of his devotees even by seeking alms.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – beetles  
+uN – drinking honey from  
+malar – having flower  
+thongal – due to wearing garland
+
+(who is having youth which is suitable for enjoyment)  
+mArkkaNdEyanukku – for mArkaNdEya  
+vAzhu nAL – the time of salvation  
+iNdai – garland which indicates his being the enjoyer  
+sadai mudi – having matted hair which indicates his being the upAsaka (one who is pursuing the means)  
+Isan – rudhra who considers himself to be the lord
+
+(his follower too)  
+udan – together  
+koNdu – took along  
+usA – to mingle with emperumAn who is greater than all  
+sella – went  
+angu – in that situation  
+koNdu – considering (him to be protected in his divine heart)
+
+(eliminating his engagement with the other dhEvathA)  
+thannodum – with self  
+koNdu – taking along  
+udan – not to separate, forever  
+senRadhu – the manner in which it was done  
+uNarndhumE – learning through purANa etc  
+kaNdum – visibly seeing the greatness of emperumAn over other dhEvathAs  
+theLindhum – acquiring clarity as said in “*adhikam mE nirE vishNu:*”  
+kaRRAr – those who have the knowledge acquired through distinguished personalities  
+kaNNaRku – sarvESvara who causes joy  
+anRi – other than
+
+(anyone else)  
+AL – servitor  
+AvarO – will they become?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Youthful mArkaNdEya wearing flower garland from which beetles drink honey, was a worshipper of rudhra who considers himself to be the lord, wearing garland which indicates his being the enjoyer and is having having matted hair which indicates his being the upAsaka; at the time of \[seeking\] salvation, rudhra took mArkaNdEya along with him to mingle with emperumAn who is greater than all; in that situation, emperumAn took mArkaNdEya along, not to separate from him, forever; will those who learned through purANa etc the manner in which it was done, who have visibly seen the greatness of emperumAn over other dhEvathAs, who have acquired clarity as said in “*adhikam mE nirE vishNu:*” and have the knowledge acquired through distinguished personalities, become the servitor of anyone other than sarvESvara who causes joy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdum theLindhum kaRRAr* – (kaRRu – theLindhu – kaNdAr (learn – have clarity – see)) Learning in a disciplined manner from a person (Acharya) and having clarity in that, will ensure that sAkshAthkAram (true visualisation) is attained. SravaNa (hearing), manana (meditation) will naturally lead to true visualisation.
+- *kaNNaRku AL anRi AvarO* – Will those who are intent on meditating, move away from the real target of such meditation \[i.e. emperumAn\]?
+- *vaNdu uN malar …* – Saying “For the salvation of SrI mArkaNdEya who is wearing a garland from which the beetles are drinking honey”; also, should be read as “*vAzhu nAL usAch chella*” (to spend the remaining time together). The parents of mArkaNdEya decorated him and let him play outside, at that time a voice from the sky announced “he will die soon”, and the parents became very anguished. mArkaNdEya said to his parents “Do not fear, I will take care of this” and went and surrendered to rudhra. rudhra accepted his service until the day when death arrived for mArkaNdEya. rudhra, feeling uneasy about the situation, shut the front doors and the back doors, spread out his matted hair and told mArkaNdEya “Look, I am also in the same situation as you; you saw my garland \[and considered me as a dhEvathA\], instead of seeing my matted hair \[which indicates I am also a upAsaka (one who is praying)\]” and further said “as you served for long, you cannot be left in a helpless situation; let me show you the refuge” and took him to sarvESvaran, while sharing emperumAn’s qualities such as saulabhyam (simplicity) etc with him.
+- *koNdu angu* – Feeling pity in his divine heart thinking “Alas! You came fearing for death!”, not looking down upon him thinking “was he brought along by this prideful person \[rudhra\]!”, he accepted him as he would accept those who were recommended by pirAtti. Also explained as “*nenjil koNdu*” (accepting mArkaNdEya in his heart).
+- *thannodum koNdu* – Fulfilled the purpose he came for and subsequently gave sAmyApaththi (equivalence with him).
+- *udan senRadhu uNarndhumE* – He took mArkaNdEya along with him just as he took parakAla nAyaki (thirumangai AzhwAr in feminine mood) as explained in periya thirumozhi 3.7 “*kaLvan kol*“. As said in periya thirumozhi 5.8.4 “*pinnai enRum nin thiruvadip piriyA vaNNam eNNiya*” (How you thought about keeping me at your divine feet without ever getting separated), not to consider him as a “separate person”, he let mArkaNdEya enjoy the bliss along with him – having this in the mind.
+
+Will those who have seen, have clarity and learnt about it, become servitor of anyone other than krishNa? \[a nice summary by nampiLLai\] Is it so great to lower himself for indhra who surrendered to him? While emperumAn said in SrI bhagavath gIthA 7.14 “*mAm Eva yE prapadhyanthE mAyAm EthAm tharanthi thE*” (Only those who surrender unto me will cross over this material nature/realm \[by my grace\]), mArkaNdEya worshipped other dhEvathA \[rudhra\]. Further, had rudhra as purushakAram (recommendation authority), since emperumAn had the quality of saulabhyam (easy approachability). emperumAn thought “What could he \[rudhra\] do! instead of abandoning the one who surrendered unto him, at least he showed me and protected mArkaNdEya”. Associating with those who have thamO guNam will lead to abandonment by emperumAn; associating with those who have sathva guNam will lead to acceptance by emperumAn; while this is the case, even while mArkaNdEya approached emperumAn through rudhra \[who has thamO guNam\], he was uplifted. How amazing!
+</details>
 </details>
 </details>

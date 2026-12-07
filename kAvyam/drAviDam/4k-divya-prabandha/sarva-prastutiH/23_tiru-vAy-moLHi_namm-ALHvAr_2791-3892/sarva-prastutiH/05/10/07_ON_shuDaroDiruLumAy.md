@@ -1,7 +1,6 @@
 +++
 title = "०७ ऒण् शुडरोडिरुळुमाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३८ - ०७</summary>
 
 ऒण्सुडरो टिरुळुमाय् निऩ्ऱ वाऱुम्  
@@ -16,7 +15,7 @@ title = "०७ ऒण् शुडरोडिरुळुमाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उज्ज्वल-तेजसा सहान्धकार-रूपतया स्थितस्य प्रकारस्य सता सहासद्-रूपतयाऽगत्य मत्, चक्षुर्-अगोचरतया त्वया सूक्ष्मीभूतेन मयि क्रियमाणानाम् । स्मरण-समये मनस्य् अन्तः शिथिलीभवामि मन्-नीलमाणिक्य ! मन्नेत्रयोः, दृढ-ग्रहणार्थम् एकस्मिन् दिने ऽनुगृहाण त्वच्छ्री-विग्रहम् ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ so my eyes may see you and find joy:
 नन्न करिय माणिक्यवे, नीनु सुन्दरवाद परञ्ज्योतियू आगि, कग्गत्तलॆयू आगि, इरुव रीतियन्नु यथार्थवागियू अदल्लद हागॆयू आगि, बन्दु नन्न कण्णुगळु अनुभविसद रीतियल्लि मरॆयागि निन्तु, नन्नन्नु पाडुपडिसुव लॆक्कविल्लदष्टु चिन्तॆयल्लि \(चिन्तनॆगळल्लि\) कृशगॊळिसुत्तिद्दीये. नन्न कण्णुगळिगॆ स्पष्टवागि काणुव हागॆ, ऒन्दु दिन निन्न दिव्यसुन्दररूपवन्ने कृपॆमाडु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भास्वत्-तेजस्-स्वरूपं स्थितिम् अपि तमसावस्थितं चैत्य मां त्वं
 सत्यासत्यात्मनास्मद्-[[द्ग|दृग्]]-विषयतया [[गृहितस्य|गूहितस्य]] क्रियाणाम् ।
@@ -95,13 +94,13 @@ The Āḻvār prays unto the Lord who has blest him with perpetual light inside,
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 केवल-मानसानुसन्धानवान् यथा शिथिलो न भवेयं तथा, नेत्रेण दृष्ट्वा अनुभवितुं शक्तं कृत्वाऽनुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 सता सहासद्-रूपतया -- आगत्योज्ज्वल-तेजसा सहान्धकार-रूपतया स्थितस्य प्रकारस्य - मम [[सतोज्ज्वलतेजोरूपस्तिष्ठेत्|सतः उज्ज्वल-तेजो-रूपस् तिष्ठेत्]] - [[हार्वे|हृदि]]; असद्-रूपतया ऽन्धकार-रूपतया तिष्ठेत् - बाह्यापेक्षायाम् । यद्वा, आश्रितानां स्वप्रकारेष्व् एको ऽपि न्यूनो यथा न स्यात् तथा सर्वान् प्रदर्श्य, तेषाम् 'एतावान्' इति [[परिच्छेदाईत्वेन|परिच्छेदाहर्त्वेन]] प्रकाशयतः स्थितस्य प्रकारस्य; अनाश्रितानां स्वप्रकारेष्व् एको ऽपि यथा न भासेत तथा कृत्वा तेन तेषाम् 'नास्ती' ति वक्तुं योग्यो यथा स्यात् तथा ऽन्धकारं कृत्वा स्थितस्य प्रकारः । आश्रितानाम् उज्ज्वल-तेजसा सद्रूपतया स्थित्वा, अनाश्रितानाम् अन्धकार-रूपतया सह नास्तीति वक्तुं योग्यतया स्थितस्य प्रकारश् च ।
 
@@ -112,7 +111,7 @@ The Āḻvār prays unto the Lord who has blest him with perpetual light inside,
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अब तक केवल मानसिक चिन्तन को प्राप्त करने वाला मैं जिस प्रकार शिथिल न बनूँ, उस प्रकार बाह्यदर्शन देकर अनुभव समर्थ बनाने की कृपा करें; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,99 @@ The Āḻvār prays unto the Lord who has blest him with perpetual light inside,
 623
 
 ता॥ नन्न हृदयदल्लि प्रकाशिसुत्तीयॆ ; निन्न रूपवु बहिः प्रकाश विल्लदॆ इदॆ दिव्यतेजस्सिनॊडनॆ कूडिद अन्यकारदन्तॆ नीनु निन्तिरुव प्रकारवन्नू, नन्न कण्णिगॆ गोचरवागदॆ मरॆसिकॊण्डु नीनु माडुव कारगळन्नू नन्न मनस्सिनल्लि चिन्निसबेकॆन्दु कुतूहलदिन्द नानु कृश नागुत्तिदेनॆ. नन्न नीलमणिवर्णने ! निन्न दिव्यरूपवन्ने नन्न कण्णुगळिगॆ चॆन्नागि गोचरवागुवन्तॆ ऒन्दुदिन तोरिसि कृपॆ माडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “Instead of becoming weak by only having internal experience and not seeing you physically, kindly bless me to see you to sustain myself and enjoy you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNmaiyOdu – being present with the form which is shining in my heart  
+inmaiyAy – non-existing due to not being seen physically in a shining manner  
+vandhu – came  
+oN – shining  
+sudarOdu – with radiance  
+iruLumAy – as darkness  
+ninRa – stood  
+ARum – ways
+
+(by those ways)  
+en – my  
+kaN – eyes  
+koLA vagai – to not enjoy you  
+karandhu – hiding inside  
+nI – you  
+ennai – me  
+seyginRana – these actions which you perform  
+eN – to think  
+koL – having  
+sindhaiyuL – with heart  
+naiginREn – becoming weak;  
+en – being the cause for my such weakened state  
+kariya mANikkamE – Oh one who is having a form which resembles a blue gem!  
+un – your  
+thiru – apt and enjoyable  
+uru – form
+
+(desired by)  
+en – my  
+kaNgatku – for the eyes  
+thiN – having firmness  
+koLLa – to see  
+oru nAL – once  
+aruLAy – kindly bless me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Your ways of being present with the form which is shining in my heart and being non-existing due to not being seen physically in a shining manner, you came, stood as shining radiance with darkness; I am becoming weak as my heart thinks about your actions such as your hiding inside me to make my eyes not enjoy you; oh  one who is having a form which resembles a blue gem which is the cause for my such weakened state! you should kindly bless me to have firmness in my eyes to see your apt and enjoyable form once.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNmaiyOdinmaiyAy vandhu – oNsudarOdu iruLumAy ninRa ARum* – Being truthful towards me, he would remain in my heart in a radiant manner; in my desire to see him externally, he remains non-existing and dark. Alternative explanation – he manifests all his aspects fully for his devotees and remains radiant and measurable by them; for others, he hides all his aspects and make them believe that he does not exist and remains dark to them. For the devotees he remains present with shining radiance and for the others he remains non-existing and dark.
+- *vandhu en kaN koLA vagai nI karandhu ennaich cheyginRana* – Furthermore, the distinguished interactions of yours towards me. I am neither enjoying your radiance nor seeing the dark, but suffering in the middle. He \[AzhwAr\] is neither in the group of mukthars (liberated souls in paramapadham) nor in the group of samsAris (bound souls in this material realm), he is standing outside both the groups. Your tormenting of me by entering my heart and yet hiding from my eyes.
+- *eN koL sindhaiyuL naiginREn* – I am not satisfied with what I have attained \[the internal experience\]. And I am unable to see the means to attain the remaining aspects \[physical vision\] with what I already have. I become weak as soon as I start thinking about you.
+- *en kariya mANikkamE* – You revealed your beautiful form so that I don’t waste my time using my eyes in worldly matters.
+- *en kariya mANikkamE* – Did you think that those who separated from this form of yours can survive?
+- *en kaNgatku* – You know the thirst of my eyes; my eyes won’t remain happy, even if I experienced you – they have to see for themselves. They cannot be given something else to keep them happy.
+- *thiN koLLa* – If you are saying “I have given you internal experience which is as good as physical experience”, I will not accept it.
+- *thiN koLLa* – I have to firmly see you, and cannot just accept dream-like internal experience. When emperumAn asked “is that possible?”, AzhwAr says “you remained always physically visible to some \[for nithyasUris (eternally free souls in paramapadham) and mukthAthmAs (liberated souls), as said in vishNu sUktham ‘*sadhA paSyanthi sUraya:’*\]”.
+- *oru nAL aruLAy* – He is not saying that it is sufficient to see emperumAn once, but just saying how great his thirst to see emperumAn is; just as a very thirsty person would say “let me wet my tongue with a little bit of water”. AzhwAr is saying “once I attain you, I will let you go subsequently”.
+- *un thiru uruvE* – Are these \[forms, qualities etc\] for your sake to carefully hide them! As said in jithanthE sthOthram “*na thE rUpam … bhakthAnAm*” (your form, qualities etc are not for your sake but for your devotees only).
+</details>
 </details>
 </details>

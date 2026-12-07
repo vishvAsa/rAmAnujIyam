@@ -1,7 +1,6 @@
 +++
 title = "०८ अशुरर्गळ् तलैप्पॆय्यिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१२ - ०८</summary>
 
 अशुरर्गळ् तलैप्पॆय्यिल् ऎवन्गॊल्? आङ्गुऎन्रु  
@@ -43,7 +42,7 @@ Give us a place with those you love.”
 पराङ्कुशनायकि मत्तॆ श्रीकृष्णनिगॆ हेळुत्ताळॆ नीनुहसुगळन्नु मेयिसलु होगुव स्थळ दल्लि राक्षसरु बन्दु निन्नन्नु समीपिसिदरॆ निनगेनु आगुमदो ऎन्दु निनगॆ प्रियवागिरुव नन्न आत्मवू भयवॆम्ब समुद्रदल्लि मुळुगुत्तिदॆ. आद्दरिन्द हसुगळहिन्दॆ नीनु काडिगॆ होगबेड. निन्न विषयदल्लि ननगिरुव आसॆयु निन्नन्नु बिट्टु नन्नप्राणगळन्नु धरिसलागद व्यामोहम. निन्नॊडनॆ सेरिदाग इद्द अनुभववन्नु नॆनॆदागलॆल्ल नन्नन्नु कष्टपडिसुत्तिदॆ. नन्न कैयन्नु बिट्टु होगबेड काडिगॆहोगि हसुगळन्नु मेयिसुमदु निनगॊन्दुनॆप. अल्लि इतर स्त्रीयरॊन्दिगॆ सेरि अवरिगॆ निन्न तावरॆयन्थ कण्णुगळन्नू, कॆम्पु हवळदन्त तुटिगळन्नू, कैगळन्नू, पिताम्बरवन्नू तोरिसि अवरन्नु निन्न वश माडिकॊळ्ळबेकल्लवे? अदु निनगॆ इरुव सामर्थ्य. हागॆ नन्नन्नु शान्त पडिसि ऎळॆय वयस्सिन गोपकन्यॆयरॊडनॆ निनगॆ प्रीति पात्ररादवरॊडनॆ सुगुणॆयरोडनॆ नीनु सञ्चरिसबेकु” ऎन्नुताळॆ
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तत्र स्यात् किम् अभिमुखेषु हाऽसुरेष्व् इ-
 त्यात्मा सन् मम शुचम् एति मा स्म गा गाः
@@ -187,5 +186,117 @@ Thro’ Your lotus eyes, hands and feet and Your silken robe.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Then Kṛṣṇa retorted that it was not merely a matter of His tending the cows but also His fulfilling His engagements with those other ladies, as the Gopīs had themselves hinted at. Here then is the interesting, rather impressive reply of the Gopī. She says: “All that I want is that You should be right in our presence. As a compromise, I would not even mind Your flirting with those other ladies of your heart, right here. You don’t have to go or send some one to fetch them. Your entrancing looks and Your sweet voice shall bring them unto you, your loving hands shall gather the bashful ones up and your silken robe shall obstruct those, bent down in the exhilaration of your touch and pull them upwards. Well, these constitute the messengers in question. It will suffice if you just put aside your upper garment and expose Your exquisite charm”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “I fear thinking ‘what may happen to you when you go to tend the cows?’ I am also unable to be separated from you; hence, you attract those who are dear to you and remain along with them in my sight and roam around here”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+asurargaL – demoniac entities  
+thalaippeyyil – if they attack  
+evankol Angu – whatever unexpected difficulties may occur  
+enRu – thinking this  
+en Ar uyir – my AthmA  
+Azhum – will be immersed (as in drowning in an ocean) and be anguished;
+
+(hence)  
+An pin pOgEl – don’t go beyond the cows;
+
+(further)  
+kasigaiyum – attachment (due to the love)  
+vEtkaiyum – (further) great affection  
+kalaviyum – union (matching such affection)  
+uL kalandhu – blending in my heart  
+naliyum – will torment me;  
+en – my  
+kaikazhiyEl – don’t leave;
+
+(I am not holding you with me keeping you attracted in me)  
+vasi sey – attractive  
+un – your  
+thAmarai – like lotus  
+kaNNum – divine eyes  
+vAyum – divine lips  
+kaigaLum – divine hands  
+pIdhaga udaiyum – beauty of the divine yellow clothes  
+kAtti – showing  
+osi sey – that which will cause weakness (by its nature and embrace)  
+nuN idai – those who are having slender waist  
+iLam – having youth  
+Aychchiyar – cowherd girls (born in matching clan)
+
+(we who have all of these, yet not desired by you)  
+nI ugakkum – dear to you  
+nallavarodum – with those distinguished persons  
+uzhi tharAy – roam around.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My AthmA will be immersed and be anguished thinking “whatever unexpected difficulties may occur if the demoniac entities attack you”; don’t go beyond the cows; the attachment, great affection and union will blend in my heart and will torment me; don’t leave me; showing your attractive, lotus like divine eyes, divine lips, divine hands and the beauty of the divine yellow clothes which will cause weakness to those youthful cowherd girls who are having slender waist, roam around with those distinguished persons who are dear to you, in my presence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *asurargaL …* – She is saying “Even if you return victorious, I will be dead before that; don’t you need me?”
+- *Azhum* – Will immerse.
+
+When asked “What shall I do now?” she says,
+
+- *An pin pOgEl* – Don’t go behind the cows; please follow me. Can someone say “I am going to perform sandhyAvandhanam” when the beloved girl is with him? Should one perform one’s duties abandoning one’s own people?
+
+When asked “How can I avoid my duty which is prescribed for my jAthi (birth)? Should you not be patiently waiting?” she says “Did you unite with me in such a manner that I can remain patient?”
+
+- kasigaiyum – love
+- *vEtkaiyum* – great affection to unite with you further
+- *kalaviyum* – union
+- *kasigai …* – Your love, your great affection which you show while you are near as if being far away, and the union which makes my head feel dizzy, will all hurt my heart once you leave.
+
+When asked “What needs to be done?” she say,
+
+- *en kaikazhiyEl* – You should not leave my embrace. Should you perform your duties at the cost of my life?
+
+He asked “How can I avoid going? Are there not others who are dear to me outside? Should I not interact with them?” to hear how she responds to that. She says “Do we have any such restrictions? Don’t we only expect that you don’t leave us? You can enjoy with your beloved ones in my presence”. When asked “Who will bring them here?” she says,
+
+- *vasi sey un thAmaraik kaNNum* – When you have your eyes which are hailed as in thiruvAimozhi 9.9.9 “*thUdhu sey kaNgaL*” (eyes which act as messengers), do you need any other help? The eyes which change the anger in the hearts of those who say “we won’t be with him”, the mouth which reveals the intent of the eyes, the hands which will accept those who become flattened by such sight and smile, being unable to look at you straight and the divine yellow clothes which hold up those who are won over by the touch, without letting them fall. It is said in SrI bhAgavatham 10.32.2 “*pIthAmbaradharas sragvI*” (beautifully worn clothes and garland).
+- *kAtti* – Do you need any one else to help you to bring them to you? Can you not let your upper cloth slip and show your divine form to attract them?
+- *osi sey …* – Already very slender waist which will snap when touched by others. Further, it has become weak due to the union – those who have such slender waist.
+- *iLa Aychchiyar* – Those who are matchingly youthful for you. There are many who can engage you with their beauty and youth! While you remain here, there are many who can engage you with their youth.
+- *nI ugakkum nallavar* – Even when there is beauty, there is no use; unlike us, one should also be dear to you. You can remain in my presence and roam around with those distinguished girls who are dear to you.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ तीविनैउळ्ळत्तिन् शार्वल्लवागि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६० - ०९</summary>
 
 तीविनैउळ्ळत्तिन् शार्वल्लवागि त्तॆळिविशुम्बेरलुऱ्ऱाल्  
@@ -14,7 +13,7 @@ title = "०९ तीविनैउळ्ळत्तिन् शार्व
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "दुष्कर्मणां मनसि सम्बन्धाभावे ज्ञानाकाशारोहणे प्राप्ते, जिह्वया मनसा परिपूर्ण-व्यापारेण चाभ्यस्य, यावद्भिर् आगत्य सेव्यमानम् उद्यानवत् तिरुवारन्विलै-दिव्य-देशं तं प्राप्य प्रदक्षिणं कृत्वा हस्ताभ्यां प्रणामः सिद्धयेत् किम्" इति वदति मम चेतः ॥ [[ई|९]] ॥
 </details>
@@ -35,7 +34,7 @@ circle the hill there and worship him.
 क्रूरवाद पापगळन्नु माडिदवनागियू कूड, नानु ऒन्दुवेळॆ, वैकुण्ठवन्नु हॊन्द लु आसॆपट्टरॆ, तिळियाद आकाशदन्तिरुव ज्ञानवन्नु ऒन्दुवेळॆ हॊन्दि, मनस्सिनिन्दलू, वाक्किनिन्द लू, (मातिनिन्दलू) अनुभविसिदरू, सुन्दर हूदोटगळिन्द तुम्बिरुव तिरुवाऱन्विळै ऎम्ब ग्रामवन्नु सेरि, प्रदक्षिणॆमाडि, इल्लिस्वामिगॆ कैङ्कर्य माडिकॊण्डिरबेकॆम्ब आसॆयु ऎन्दिगॆ कै गूडुमदो?” ऎम्बुदे नन्न चिन्तनॆ. आऴ्वारर मनस्सु ईग तिरुवाऱन्विळै ग्रामदल्ले नॆलॆसिद. अल्लिय स्वामियन्नु नमस्करिसि, सेवॆ सल्लिसुमदे वैकुण्ठवन्नु सेरुमदक्किन्त हॆच्चिनदु ऎन्दु आऴ्वारर चिन्तनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्रूरांहो-मुक्त-चित्तं विशद-मति-कराकाश-लाभे तु लब्धे
 वाग्-वृत्त्या चित्त-वृत्त्या तद्-अनुगुण-वपुर्-वृत्तिभिश् चानुभूय ।
@@ -85,7 +84,7 @@ In that holy centre, circumambulate and worship with joined palms.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 मम श्री-वैकुण्ठस् तिरुवारन्विलै[^10_9_0_1] उभौ लभेतां चेत्, श्री-वैकुण्ठं विहाय "तिरुवारन्त्विलै एव अलम्" इति वदेत् मन्-मन इत्य् आह।
 
@@ -93,7 +92,7 @@ In that holy centre, circumambulate and worship with joined palms.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 दुष्कर्मणाम् इत्यादि - "तिरुवा-विलै एव प्राप्यः" इत्य् अत्र स्थिति-समये विद्यमानेन संकोचेन वदसि सङ्कोचे निवृत्ते परम-पदे स्कन्ध-विनिमयं करिष्यसीत्य् उक्तौ स नापेक्षितः; संकोच-निवृत्तौ मम स्थितेः प्रकारो न श्रोतव्यः किम्? इत्य् आह। दुष्कर्मणां मनसि सम्बन्धाभावे - पूर्व-कृताविद्या-कर्म-वासना-रुचिषु, प्रत्यग्-वस्त्व्-अस्पृशत्सु। ज्ञानाकाशारोहणे प्राप्ते — परम-पदं गन्तुम् उद्योगे सति। जिह्वयेत्य्-आदि - सर्व-प्रकारेणातिशयित-ज्ञानाः परम-पदस्था अप्य् आगत्य मनो-वाक्कायैर् अभ्यस्य यथाऽऽश्रयेयुस् तथा निरतिशय-भोग्यं [[तिरुवारन्त्विले|तिरुवारन्विलै]] दिव्य-देशम्। प्राप्येत्य्-आदि - तद्-देशम् अहम् प्राप्यानुकूल-वृत्तीः कृत्वा। हस्ताभ्यां प्रणामः [[सिद्धयत्किमिति|सिध्यति किम् इति]] वदति मम चेतः — मम मनो मम विधेयं न भवति; "भावो नान्यत्र गच्छति" (रा॰ उ॰ ४०.१५) इत्य् उक्त-प्रकारेण ॥ ९ ॥
 
@@ -102,7 +101,7 @@ In that holy centre, circumambulate and worship with joined palms.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मुझे श्रीवैकुण्ठ और तिरुवारन्विलै क्षेत्र ये दोनों मिलें तो मेरा मन, 'तिरुवारविलै ही मेरे लिये पर्याप्त है' ऐसा बोलेगा; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -164,5 +163,86 @@ In that holy centre, circumambulate and worship with joined palms.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s desire to reach this pilgrim centre is so great that even the high Heaven recedes to the background. Therefore, his thoughts are wholly centred on whether he would at all be able to reach that centre, stay firmly there and go round the place with great piety. Not only that, he feels that this holy centre is so very enchanting that is is bound to attract even the denizens of Heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “If I were to get both SrIvaikuNtam (paramapadham) and thiruvARanviLai, my heart will choose thiruvARanviLai which is desired and reached by the residents of paramapdham itself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thI – cruel  
+vinai – sins  
+uLLaththin – in the heart  
+sArvu allavAgi – without fitting  
+theLi – having clarity (to cause self realisation)  
+visumbu – supreme sky  
+ERal – to climb/reach  
+uRRAl – even if got  
+en – my  
+sindhanai – heart  
+nAvin uLLum uLLaththuLLum – in mind and speech  
+amaindha – matching  
+thozhilin uLLum – in acts  
+navinRu – with harmony  
+yAvarum – residents of all realms (both spiritual and materialistic)  
+vandhu – come  
+vaNangum – to be worshipped  
+pozhil – having garden (which highlights the enjoyability)  
+thiruvARanviLai – thiruvARanviLai  
+adhanai – that abode itself  
+mEvi – reach  
+valam seydhu – by engaging in favourable acts  
+kai thozha – to worship by joined palms  
+kUdum kol – will it occur?  
+ennum – thinking
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As the cruel sins no longer fit in the heart, even if I get to reach the supreme sky which has clarity, my heart which is in harmony with the mind, speech and matching acts is thinking to  reach the abode of thiruvARanviLai which is reached and worshipped by residents of all places and which is having garden, and to worship with joined palms by engaging in favourable acts; will it occur?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIvinai* … – when asked “You are talking about thiruvARanviLai as the goal due to the shrunk knowledge while being here; when the knowledge expands, you will change paramapadham to be your goal”, AzhwAr says “it is not like that; would you like to hear how I would be when my knowledge expands?”
+- *thI vinai uLLaththin sArvallavAgi* – The previously carried out avidhyA (ignorance), karma (acts), vAsanA (impressions) and ruchi (tastes) stopped touching the AthmA.
+- *theLi visumbu ERal uRRAl* – While setting out to reach thirunAdu (paramapadham).
+- *nAvin uLLum …* – thiruvARanviLai which is eternally, perfectly enjoyable, to be desired by those most wise souls who are present in paramapadham and reach out here with their mind, speech and body.
+- *mEvi …* – I should go and reach that abode of thiruvARanviLai and engage in favourable acts.
+- *kai thozhak kUdum kol ennum en sindhanaiyE* – My heart is not obedient to me, as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (hanuman says – my mind will not focus on anyone else).
+</details>
 </details>
 </details>

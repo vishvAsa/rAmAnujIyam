@@ -1,7 +1,6 @@
 +++
 title = "०४ मायमयक्कुमयक्कान् ऎन्नैवञ्जित्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३२ - ०४</summary>
 
 मायमयक्कुमयक्कान् ऎन्नैवञ्जित्तु  
@@ -14,7 +13,7 @@ title = "०४ मायमयक्कुमयक्कान् ऎन्न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आश्चर्य-भ्रम-भ्रमं न कुर्यान् माम् वञ्चयित्वा [[गोपोऽमरहषभो|गोपो ऽमरर्षभो]] मत्स्वामी ।  
 परिशुद्ध-कान्तिमत्-तेजः स्वीयं [[मच्चिते|मच्चित्ते]] निवेशितवान्, [[देश उज्ज्वल|देशोज्ज्वल-]]स्वीय-श्रीकृपां कृत्वा ॥ ४ ॥
@@ -34,7 +33,7 @@ came to me and stayed within me.
 देवतॆगळिगे नायकनागिद्दवनु गॊल्लरल्लि ऒब्बनागि अवतारमाडि, ननगू स्वामियागिरु ववनु नन्नन्नु वञ्चिसलारनु. एकॆन्दरॆ, अवनु सौशील्यवॆम्ब गुणमळ्ळवनु. नानू अवनन्ने नम्बिरुववनु. आश्रितरन्नु अवनुऎन्दू मोसगॊळिसुमदिल्ल. अवर विरोधिगळाद दुर्योधन नन्थवरन्नल्लवो अवनु मरुळुगॊळिसुमदु? आद्दरिन्द अवन परिशुद्धवाद अप्राकृतवाद तेजो मयवाद शरीरवन्नु लोकदल्लि ऎल्लरिगू प्रकाशपडिसुवन्तॆ, नन्न मनस्सिनल्लि निजवागिये निन्तु दर्शननीडुत्तिदानॆ. ई विधवाद कृपॆयन्नु बेरारिन्दलो नीडलुसाध्यवे?” ऎन्नुत्तारॆ आऴ्वा ररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मा मां स भ्रामयतु विविधैर् मोहनैर् वञ्चयित्वा
 गोपः स्वामी मम हरि-वृषो नित्य-सूरीश्वराणाम् ।
@@ -82,13 +81,13 @@ A solid reality this is and not an illusion, as I did apprehend.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 स मां नाभ्रामयत्, ममान्तः संश्लेषम् अकरोत्; अत्र को ऽपि संशयो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 मां वञ्चयित्वा - आश्चर्य-भ्रम-भ्रमं न कुर्यात् — अनाश्रितान् दुर्योधनादीन् प्रति "आयुधं न धरामि" इत्य् उक्त्वा ऽऽयुधं धृत्वा दिवसनक्तं कृत्वा वञ्चितवान् एतावद् एव पाण्डवानां [[P303]] विषये तथा ऽकरोत् किम् ? अतः, स्वस्यैव भरं मां वञ्चयित्वा, आश्चर्य-भ्रम-साधनैर् न भ्रामयेत् । हेतुः कः ? इति चेत्, [[गोपोऽम रहयृषभो|गोपो ऽमरर्षभो]] मत्स्वामी - नित्यसूरिभ्यो ऽपि परतराधिक्यवान् सन् कृष्ण-रूपेणावतीर्य, मम शेषत्वं निरूढवानं परमाप्तः - मां वञ्चयित्वा - आश्चर्य-भ्रम-भ्रमं न कुर्यात् । [[तहदं|तर्ह्य् इदं]] फलं कथम् आगतम् ? इति चेत्, देशोज्ज्वल-स्वीय-मच्चित्ते निवेशितवान् - लोकाः सर्वे यथा स्वीय-श्रीकृपाम् — बहिः कुत्राप्य् अविद्यमानां श्रीकृपां कृत्वा - परिशुद्ध-कान्तिमत्-तेजः स्वीयं जानेयुस् तथा मद्विषये निर्हेतुक-कृपां कृत्वा ।
 
@@ -99,7 +98,7 @@ A solid reality this is and not an illusion, as I did apprehend.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर ने मुझे भ्रम में नहीं डाला, किन्तु मेरे भीतर संश्लेष कर चुके हैं; इसमें कोई सन्देह नहीं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -158,5 +157,87 @@ A solid reality this is and not an illusion, as I did apprehend.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is now quite clear in his mind, that the Lord is really regaling in his heart and avers that it is a matter beyond doubt. As a matter of fact, in His unbounded love for the Āḻvār, the immaculate Lord has set His dazzling feet, dispelling darkness and distress, inside the Āḻvār, keeping all the worlds spell-bound by this act of grace galore. Surely, He would not play ducks and drakes with His devotees and bewilder them, as He did in the case of the ungodly Duryodhana and others of his ilk.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “emperumAn, being with a form which cannot be easily seen even by the nithyasUris, being the apt lord who enslaved me as krishNa, the cowherd boy, will not bewilder me; there is no doubt that he entered in me and mercifully united with me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ayan – being obedient as one among the ignorant cowherd boys  
+amararkku – for (the knowledgeable) nithyasUris (eternal residents of paramapadham)  
+ari ERu – having unbounded supremacy  
+enadhu ammAn – my swAmy (lord, who manifested such supremacy and simplicity to me)  
+thEsam thigazhum – popular in the world  
+than – his  
+thiru – distinguished  
+aruL – mercy  
+seydhu – showering unconditionally  
+thanadhu – his distinguished  
+thUya – pure  
+sudar – very radiant  
+sOdhi – glowing divine form  
+en – in my  
+uL – inside heart  
+vaiththAn – (firmly) placed;
+
+(hence)  
+ennai – me (who does not know anyone other than him)  
+vanjiththu – deceived (as he would deceive the unfavourable ones)  
+mAya mayakku – amazing deceitful acts  
+mayakkAn – will not bewilder me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My swAmy being obedient as one among the ignorant cowherd boys and having unbounded supremacy for the nithyasUris, unconditionally showered his distinguished mercy which is popularly known in this world,  and placed his distinguished, pure, very radiantly glowing divine form inside my heart; he will not bewilder me by deceiving me with his amazing, deceitful acts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai vanjiththu mAya mayakku mayakkAn* – emperumAn as krishNa, told the unfavourable ones such as dhuryOdhana et al “I won’t take up arms” but took to arms; turned day into night and deceived them; but did he do any such thing towards pANdavas? \[No\] Hence, he will not bewilder me who fully exists for him, through his amazing, deceitful acts.
+
+When asked “What is the reason for your saying this?” AzhwAr says,
+
+- *Ayan amararkku ari ERu enadhu ammAn* – Though he is having supreme greatness over nithyasUris, he, my ultimate well-wisher, incarnated as krishNa and accepted my servitude; \[hence\] he will not bewilder me with his deceitful acts.
+
+When asked “How did you get this benefit?” AzhwAr says,
+
+- *thEsam thigazhum than thiruvaruL seydhu – thUya sudarch chOdhith thanadhu ennuL vaiththAn* – He arrived inside me and showered his mercy, to be well known all over the world.
+- *than thiruvaruL* – The distinguished mercy which is seen only in him and no one else. He placed his distinguished divine form which is opposite to all defects, having great radiance and is in pure goodness state, inside me. He manifested his divine form which manifests that he is ananyasAdhya (not attained by the effort of anyone else) as said in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*” (bhagavAn shows his true form to those who are dear to him).
+</details>
 </details>
 </details>

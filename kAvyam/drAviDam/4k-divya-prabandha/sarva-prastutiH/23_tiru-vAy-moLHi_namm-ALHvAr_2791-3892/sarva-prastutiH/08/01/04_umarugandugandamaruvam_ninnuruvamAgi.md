@@ -1,7 +1,6 @@
 +++
 title = "०४ उमरुगन्दुगन्दमरुवम् निन्नुरुवमागि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६६ - ०४</summary>
 
 उमरुगन्दुगन्दमरुवम् निन्नुरुवमागि उन्तनक्कु अन्बरानार्  
@@ -14,7 +13,7 @@ title = "०४ उमरुगन्दुगन्दमरुवम् नि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 त्वदीयानां प्रीति-विषय-भूतम् आदरास्पदं रूपं तव रूपं, त्वयि प्रीयमाणानाम्, तेषाम् आदरास्पदानि समीचीनानि कृत्यानि तव माया, ज्ञाने एकस्मिन् [[शंके|शङ्के]] पापिष्ठो ऽहम् । युद्धं तत् कृत्वा विस्तृतायां भूमौ परितो व्याप्तां बाधक-सेनां शमितवत्-स्वामिन्, [[अमराणामनृतासुराणां|अमराणाम् अमृतम् असुराणां]] विषं, मम पूर्ण-प्राण अहो ! ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ They do their deeds only through your māya.
 सन्देहपडुत्तेनॆ. अय्यो\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वद्-दासात्य्-आदरार्हं तव भवति निजं रूपम् इष्यास् त्वदीयैश्
 चेष्टाश् चित्राः क्रियास् ते त्व् अहम् अघ-निधिर् इत्य् एक-बुद्धौ स-शङ्कः ।
@@ -87,13 +86,13 @@ Whether all that is said of You is at all correct.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "त्वाम् आश्रिताधीनं कृत्वा स्थापयेर्" इति ज्ञानेनैकेनैव धृतिं प्राप्य स्थितो ऽहं, तद् अप्य् अनृतं किम् इति [[शंके|शङ्के]] इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 त्वदीयानां प्रीति-विषय-भूतम् [[आदास्पदं|आदरास्पदं]] रूपं तव रूपम् - तवासाधारणानां निरन्तर-प्रीतिविषयं विग्रहं तव विग्रहत्वेन स्वीकरोषीत्य् अर्थः, त्वयि प्रीतिमताम् आदर-विषयत्वात् तद्-आदर-विषयः तव विग्रह इत्य् अर्थो वा । "ये यथा मां प्रपद्यन्ते तांस् तथैव भजाम्य् अहम्" (गी॰ ४.११) इतिवत् । "त्वदीयानाम् आदर-विषयो यद् रूपम्" (रा॰ सु ं॰ २६.१३) इत्यादि ।  
 त्वयि [[प्रियमाणानां|प्रीयमाणानां]] तेषाम्[^1_4_ast] -  
@@ -107,7 +106,7 @@ Whether all that is said of You is at all correct.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'आप अपने को आश्रितों के अधीन कर रखेंगे' इस निश्चयात्मक ज्ञान से धैर्य धारण कर रहने वाला मैं, आज वह सब मिथ्या है क्या ? ऐसी आशङ्का कर रहा हूं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -180,5 +179,104 @@ Whether all that is said of You is at all correct.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār hitherto subsisted on the sure and certain knowledge that God subserves His devotees, ready to do their bidding and assume the Forms they devoutly long to enjoy. But his knowledge and faith, in this great trait of the Lord, are getting shaken, in his present state of dejection. The Lord is undoubtedly the repository of innumerable auspicious traits and it is the Āḻvār’s sins, as he puts it, that makes him stand apart from Him and even go to the length of suspecting this unassailable position of the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “I who sustained myself by thinking that you will be pleased by your forms and activities which are pleasing to your devotees, am doubting if my understanding is true”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adhu – world famous through his acts of going as a messenger etc  
+amar – war  
+paNNi – caused  
+agal – expansive  
+idam – earth’s  
+pudai – surroundings  
+sUzh – covered  
+adu – engaged in killing  
+padai – army  
+aviththa – destroyed (without any trace)  
+ammAnE – being the lord
+
+(not just earth)  
+amarartham –  for (favourable) dhEvas  
+amudhE – being very enjoyable  
+asurargaL – for (unfavourable) asuras  
+nanjE – being poison (which will destroy them)
+
+(due to these two states of his)  
+ennudai – for me  
+Ar uyirE – oh one who sustains me!  
+umar – your exclusive servitors  
+ugandhu ugandha – always enjoyed  
+uruvam – form  
+nin – your  
+uruvamAgi – being your form  
+unthanakku – in that form  
+anbarAnAr avar – those who have love  
+ugandhu – with the desire  
+amarndha – without any other expectation  
+seygai – to engage in service  
+un – your  
+mAyai – amazing activities  
+aRivu onRum – even this knowledge with which I know  
+sangippan – am doubting  
+vinaiyEn – I who have sin to doubt the very principle which is our refuge  
+O – alas! (highlighting his loss)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, being the lord, caused the world famous war, which had his acts of going as a messenger etc, destroyed the army which covered the surroundings of the expansive earth; he is enjoyable for dhEvas and is like poison for asuras; oh such emperumAn who sustains me! You are having as your form, the form that is always enjoyed by your exclusive devotees; your amazing activities make your exclusive devotees who love such form of yours, to desirously engage in service without any other expectation; I who have the sin to doubt the very principle of such knowledge which is our refuge, am doubting that principle now; alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *umar ugandhu ugandha uruvam nin uruvamAgi* – AzhwAr is saying “You are having the form that is desired by those who are your exclusive devotees, as your divine form”; or AzhwAr is saying “you desire a particular form since it is desired by those who are favourable towards you and that becomes your form”. As said in SrI bhagavath gIthA 4.11 “*yE yathA mAm prapadhyanthE thAms thathaiva bhajAmyaham*” (I reach those who surrender unto me, In whichever way they desire me, in the same way which they desired), mudhal thiruvandhAdhi 44 “*thamar ugandhadhu evvuruvam*” (forms desired by devotees).
+- *unthanakku anbaranAr avar* – those who are overwhelmingly affectionate towards you.
+- *ugandhu* – showing great love.
+- *amarndha seygai un mAyai* – Your amazing activities, which make them approach and serve you without any expectation.
+- *aRivu onRum sangippan vinaiyEn* – this  knowledge about emperumAn‘s qualities is that which sustains AzhwAr; now, he is having unnecessary doubt in that only.
+- *vinaiyEn* – Just because I become worried and doubt unnecessarily, it does not make his qualities non-existent; my unnecessary doubt is due to my own sin; sIthAp pirAtti too said in SrI rAmAyaNam sundhara kANdam 26.13 “*kyAtha: prAgya: kruthagyaScha sAnukrOSaScha rAghava: \| sathvruththO niranukrOSaS SankE madhbhAgya sankshayAth \|\|*” – for SrI rAma who has such great qualities, my unnecessary doubts will not mean that he does not have those qualities; it is only my misfortune, which makes me unnecessarily doubt like this \[this SlOkam is explained in detail in the introduction section of this decad\].
+- *amar adhu paNNi* – AzhwAr is showing an example to highlight that emperumAn is partial towards his devotees; making “that” war happen. It is known as “*mahAbhAratham*“; it caused discomfort for the whole earth.
+- *sUzh adu padai aviththa* – Destroyed the army which surrounded in all directions to kill him. All the evil minded persons united and rose like forest fire, and arrived shouting “sArathi! sArathi!”, and emperumAn put them out \[like putting out the fire\]. krishNa, the dark cloud as said in periyAzhwAr thirumozhi 3.4.1 “*mazhaikolO varuginRadhu*” (arriving like rain), rose and put them out.
+- *ammAnE* – Being sarvaswAmi (lord of all), due to partiality towards his devotees, he eliminated the enemies.
+- *amarar tham amudhE* – Being perfectly enjoyable for the dhEvas, since he accepted arrows on him from asuras for them.
+- *asurargaL nanjE* – Oh one who is like unbearable poison for those who are demoniac by birth and those who are demoniac by qualities!
+- *ennudai Ar uyirEyO* – Oh one who is the reason for my sustenance! emperumAn being enjoyable for dhEvas and poisonous for asuras, is that which sustains AzhwAr.
+</details>
 </details>
 </details>

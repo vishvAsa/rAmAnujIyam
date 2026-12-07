@@ -1,7 +1,6 @@
 +++
 title = "०९ नाडाद मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३२ - ०९</summary>
 
 नाडाद मलर्नाडि नाळ्दोऱुम् नारणन्दऩ्,  
@@ -35,7 +34,7 @@ Is this right? Go and tell him how I suffer:”
 हुडुकलागदिरुव हूवन्नु हुडुकि यावागलू श्रीमन्नारायणन बाडद पादकमलगळ बळियल्लि \(कॆळगॆ\) इरिसबेकॆन्तले नियमिसिकॊण्डु, बिडुगडॆयन्नु अनुभविसुत्ता विशिष्ट रीतियल्लिरुवुदु पापविल्लद्दु. एनु माडबेको? नडुवॆ बीसुव चळिगाळिये \(भगवन्तनल्लि\) दौत्यनडॆसि, नन्न देहवन्नु तम्पुगॊळिसु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दुस्सम्पादं कुसुम-निचयं प्राप्य नारायणस्या-
 [[जस्त्रं|जस्रं]] क्षेप्तुं समुचितम् अदो ऽम्लान-पुष्पोपमाङ्घ्रौ ।
@@ -45,8 +44,10 @@ Is this right? Go and tell him how I suffer:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नाबाद मलर् नाडि  
-मध्ये सञ्चरसि त्वमद्य सहसा गत्वाऽद्य भो मारुते ! श्रीशंतं वद किञ्चिदेव वचनं नारायणं मे प्रभुम् । तत्पादाब्जयुगे प्रसून रचने भाग्यं न मे पाप्मतो ! विश्लेषेऽत्र विषण्णताऽस्ति हि ततस्त्वं मे वपुर्नाशय ॥
+मध्ये सञ्चरसि त्वम् अद्य सहसा गत्वाऽद्य भो मारुत !  
+श्रीशं तं वद किञ्चिद् एव वचनं नारायणं मे प्रभुम् ।  
+तत्-पादाब्ज-युगे [[प्रसूनञ्चने|प्रसून-रचने]] भाग्यं न मे [[पातो !|पाप्मतो !]]  
+[[विश्लेषेत्र विषण्ण ताशस्त्रि हि ततं|विश्लेषे ऽत्र विषण्णता ऽस्ति हि ततस् त्वं]] मे वपुर् नाशय ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -168,7 +169,7 @@ Better (come and) split my body into twain.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:9. The Nāyakī pleads the wind to go to the Lord Śrīman Nārāyaṇa’s place**
 
@@ -276,10 +277,9 @@ As pointed out in the previous stanza, when the Parāṅkuśa Nāyakī of Nammā
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति ऊडु (अवरिगू ननगू) मध्यॆ, आडु-आडि सञ्चरिसुत्तिरुव, पनिवाडा-शीतलवाद वायुवे, नाडाद दुर्लभवाद, मलर्- पुष्पगळन्नु, नाडि-हुडुकि, नाम- प्रतिदिनवू, नारार्ण र्त-श्रीमन्नारायणन, वाडादमल‌-भोग्यवाद कमलदन्तिरुव अडिक्कि - पादारविन्दगळल्लि, वैक्यवे-समर्पिसुवुदक्कागि, वकुक्किद्दु ( इन्द्रियगळन्नु कॊट्टिरलु, नीडु-विश्लेषदल्लि, आडि इद्दुकॊण्डु एरुत्तल-एकाकियागिरोणवॆ०ब, निनैयन्दु भाग्यहीनत्ववु, ऎ शॆट्टदो - याव प्रयोजनवन्नुण्टुमाडुवुदो (ऎन्दु), उरैत्तु-(आ स्वामिगॆ) हेळि (अनुकूलवाद उत्तरवन्नु नीनु ननगॆ तरदॆहोदरॆ), ऎनदु उडल्-नन्न शरीरवन्नु ईराय्-शीळिबिडु. 
-46
+**प्रति** ऊडु-(अवरिगू ननगू) मध्यॆ, आडु-आडि सञ्चरिसुत्तिरुव, पनिवाडा-शीतलवाद वायुवे, नाडाद-दुर्लभवाद, मलर्-पुष्पगळन्नु, नाडि-हुडुकि, नाम-प्रति-दिनवू, नारार्ण र्त-श्रीमन्-नारायणन, वाडादमलर्-भोग्यवाद कमलदन्तिरुव, अडिक्कि-पादारविन्दगळल्लि, वैक्यवे-समर्पिसुवुदक्कागि, वकुक्किद्दु-(इन्द्रियगळन्नु कॊट्टिरलु), नीडु-विश्लेषदल्लि, आडि-इद्दुकॊण्डु, एरुत्तल-एकाकियागिरोणवॆम्ब, निनैयन्दु-भाग्य-हीनत्ववु, ऎ शॆट्टदो-याव प्रयोजनवन्नुण्टुमाडुवुदो (ऎन्दु), उरैत्तु-(आ स्वामिगॆ) हेळि (अनुकूलवाद उत्तरवन्नु नीनु ननगॆ तरदॆ होदरॆ), ऎनदु उडल्-नन्न शरीरवन्नु, ईराय्-शीळिबिडु.
 
-ता॥ आ भगवन्ननिगू ननगू मध्यॆ सञ्चरिसुत्तिरुव शीतलवाद वायुवे ! अवनु ननगॆ ई करणगळन्नु सद्विनियोगक्कागि कॊट्टिरु वल्लि आ श्रीमन्नारायणन पादारविन्दगळल्लि श्लान्यवाद पुष्पगळन्नु नित्यवू समर्पिसोणवॆम्ब भाग्यवु ननगॆ इल्लदॆ इरुवन्तॆ हीगॆ विश्ले षदशॆयन्नु अनुभविसुत्तिरुव नन्न पापवु ह्यागॆ परिणमिसुवुदो- ऎन्दु आ स्वामिगॆ हेळि अनुकूलवाद प्रत्युत्तरवन्नु नीनु तरदे होगुवपक्षदल्लि नन्न ई शरीरवन्नु ईगले शीळिबिडु.
+**ता॥** आ [[भगवन्ननिगू|भगवन्तनिगू]] ननगू मध्यॆ सञ्चरिसुत्तिरुव शीतलवाद वायुवे ! अवनु ननगॆ ई करणगळन्नु सद्विनियोगक्कागि कॊट्टिरुवल्लि आ श्रीमन्-नारायणन पादारविन्दगळल्लि [[श्लान्यवाद|श्लाघ्यवाद]] पुष्पगळन्नु नित्यवू समर्पिसोणवॆम्ब भाग्यवु ननगॆ इल्लदॆ इरुवन्तॆ हीगॆ विश्लेष-दशॆयन्नु अनुभविसुत्तिरुव नन्न पापवु ह्यागॆ परिणमिसुवुदो—ऎन्दु आ स्वामिगॆ हेळि अनुकूलवाद प्रत्युत्तरवन्नु नीनु तरदे होगुव पक्षदल्लि नन्न ई शरीरवन्नु ईगले शीळिबिडु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -296,5 +296,97 @@ As pointed out in the previous stanza, when the Parāṅkuśa Nāyakī of Nammā
 > an end to this insipid and futile existence”.
 
 \(ii\) The wind is the chief sustainer of life and appropriately symbolises the Ācārya (Preceptor).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाटात मलर्नाटि नाळ्तोऱुम् नारणऩ् तऩ्  
+वाटात मलरटिक्कीऴ् वैक्कवे वकुक्किऩ्ऱु  
+वीटाटि वीऱ्ऱिरुत्तल् विऩैयऱ्ऱतु ऎऩ् चॆय्वतो  
+ऊटाटु पऩिवाटाय्! उरैत्तीराय् ऎऩतुटले.  
+
+nADAda malar nADi nAL torum nAraNan tan vADAda malar aDik-kIzh vaikkavE vagukkinRu vIDADi vIRRirundu vinai aRRadu en SeivadO- UDADu pani vADAi! Uraittu IrAi en uDalE.
+
+UDu ADu pani vADAi! nAL tORum nADAda malar nADi nAraNan tan vADAda malar aDik kIzh vaikkavE vagukkiRu, vIDu Adi vIRRiruttal vinai aRRadu en SeivadO- uraittu en uDal IrAi - Oh cool breeze with a sweet fragrance who keeps roaming the space between me and my Lord! Instead of using my body and mind to worship Him through flowers such as j~nAnam, tapas, etc., I have ascended the throne of non-performance of devoted kai'nkaryam to Him because I am separated from Him; I do not know where else this sin of mine will lead me to. If your informing Him of my plight does not evoke His forgiveness for me, then you might as well shatter this body of mine into pieces. [[P123]] svAmi DeSikan stresses BhagavAn's relationship to us in multiple ways as another cause for His kshamA - nAnA bandhaih - nAraNan tan - mAtA pitA bhrAtA ityAdigaLin paDiyE sarva vidha sambandhattai uDaittAgaiyAlum - Because He is associated with us as our Mother, Father, Brother, and all else. In subAlopanishad, we have - mAtA pitA bhrAtA nivAsah SaraNam suhRt gatih nArAyaNah (subAlopanishad 6) - NArAyaNa is the Mother, Father, Brother, Abode, Refuge, Friend, and the Final goal. He puts up with our excesses just as our own father and mother put up with our mistakes. SrI UV explains this through the words - "kAraNattva, svAmittva, AdhArattva, niyantRttva, upAyattva AdigaLAna pala bandha'ngaLAl pizhai porukkum" - He who forgives our sins because He is our Cause, our Lord, our Support, our Controller, the means to attain Him, etc. SrI PBA refers us to tiruma'ngai AzhvAr's pASuram, describing the various relationships we have with the Lord - "empirAn entai ennuDai SuRRam, enakku araSu, ennuDai vANAL" (periya tirumozhi 1.1.6) - "My Lord, my Father, my relative, my king, my entire life".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr requests the cool wind: after informing emperumAn “Can you let your subservient person die down like this?” if he still ignores me, you should surely put me to my end.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkusa nAyaki looks at the cool wind which returns from emperumAn to finish her unlike previous occasions and tells it “After informing him who is naturally related to me, you can come and harm me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – When parAngusa nAyagi was thinking as in (the previous pAsuram) “*sAyalodu maNi mAmai thaLarnthEn nAn*” (I have become tired losing my colour, lustre etc), a cool wind touches her body. Seeing its nature, she thought that there is something to it, just like thArai said “sugrIva was struggling till a little while ago being beaten up by vAli – but the same sugrIva has returned with a great roar – there must be something to it (i.e., having the support of srI rAma))”. When a king sends his servants to torture those who disobey (or defame) the king, those persons may try to give some wealth etc to the servants to avoid the torture. In the same way parAngusa nAyagi tells the cool wind “you go and inform him about my plight and if he does not care about my offerings, then you can return to put me to my end”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Udu – In between (emperumAn and me)  
+Adu – occurring/travelling  
+pani vAdAy – Oh cool wind!  
+nAdAdha – rare (difficult to find)  
+malar – flowers  
+nAdi – seek out  
+nAL thORum – daily  
+nAraNan than – unto nArAyaNa (who has eternal relationship with everyone as master)  
+vAdAdha malar adik kIzh – unto the fresh lotus feet of emperumAn  
+vaikkavE – on offering  
+vagukkinRu – engaging (the senses)  
+vIdu – in separation  
+Adi – occurring  
+vIRRiruththal – being alone  
+vinai aRRadhu – unfortunate situation  
+en seyvadhO – what is the result of it?  
+uraiththu – telling him (and if he gives unfavourable answer)  
+enadhu udal – my body  
+IrAy – kill it so it does not exist
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh cool wind which is travelling in between emperumAn and me! While I should be offering rare flowers unto his lotus feet daily and engaging my senses in the same, my unfortunate situation is such that I am living alone in separation from him. After informing this to him and if you do not get positive feedback, please  finish my body. *vIdu* here means separation. From this, we can understand that if the AchArya is harmful to us due to some reason, he is still worshippable by us since he is the one who will deliver us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAdAdha malar nAdi* – Some say this (flower) relates to “*Athma pushpam*” (the flower of AthmA which has certain auspicious qualities). Instead of that, nanjIyar explains this as highlighted in thiruvAimozhi 4.7.8 “*eNdhisaiyum uLLa pUk koNdu*” (bringing flowers from eight directions) – bringing flowers which are rare to find.
+- *nAL thORum* – Without any break. For the AthmA whose true nature (of servitude) is established by kinchithkAram (a little service), break in such service is an obstacle.
+- *nAraNan* – One who is sarvaswAmy (master of all) who deserves to be served always
+- *vAdAdha malar adik kIzh* – unto the lotus feet which look like fresh flowers. Even while being separated (in suffering), the lotus feet are so relishable and thus cannot be given up.
+- *vaikkavE* – to keep*  *
+- *vagukkinRu* – present for that only. Just as it is explained in srI rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (sumithrai says to lakshmaNa – “you are created to accompany (and serve) srI rAma in the forest”. Similarly, the purpose of jIvAthmA‘s existence is to serve the most appropriate/deserving, easily approachable and ever relishable lotus feet of emperumAn.
+- *vIdu Adi vIRRiruththal vinai aRRadhu en seyvadhO* – Just like sEshabhUtha’s (jIvAthmA/servitor) true nature is established by rendering service, sEshi’s (bhagavAn/master) true nature is established by accepting such service. *vIdu* – leaving/separating. *vIRRiruththal* – being seated comfortably (in separation). *vinai aRukkai* – terminating my good fortunes.  Two explanations are given:
+  - Instead of accepting my service, he is enjoying in separation from me. What can I do seeing this act of his?
+  - Being separated from him and also being given up by my relatives (and thus separated from them too), what can I do?
+- *UdAdu pani vAdAy* – Just like a servant/messenger will convey messages between two persons, the cool wind is travelling back and forth between me and emperumAn. Also explained as: *Udu* – inside, *Adugai* – travelling. Reaching up to the inner quarters of emperumAn or you who were near us during the times we were together.
+- *uraiththu* – When you tell him “this parAngusa nAyagi (jIvAthmA) is born only to serve you eternally”, if he says “I don’t even want the kainkaryam from her”, you return and put an end to my body which cannot bear the separation from him.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ कॊळ् हैकॊळामैयिलादान्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५० - ०५</summary>
 
 कॊळ्गैगॊ ळामैयि लादाऩ्  
@@ -33,7 +32,7 @@ but helps all whether they expect something from him or not:
 बरमाडिकॊळ्ळुवुदू, स्वीकरिसदिरुवुदू इल्लदवनू, द्वेषवागलि रागवागलि इल्लदवनू \(उपेक्षॆयागि\) अगलिकॆयू \(अपेक्षियू\) अगलदिरुवुदू इल्लद, आशॆयिन्द आन्तरङ्गिकवागि तन्नन्नु कूडिकॊण्डिरुववरिगॆ साटियिल्लद अमृतस्वरूपने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 परिग्रह-त्याग-भिदा-विहीनः
 विरक्ति-र[[क्त्यो|क्त्योर्]] विषयेण [[होनः|हीनः]] ।
@@ -43,7 +42,10 @@ but helps all whether they expect something from him or not:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्वीकारधिक्कृत्तिविहीनमरागवैरं सुस्वादु चेदममृतं किल नित्यभोग्यम् । वस्तु प्रयोजनपरानपि चाप्यनन्यान् सम्यग्विविच्य सुलभं परभक्तिभाजाम् ||
+स्वीकार-धिक्कृति-विहीनम् अराग-वैरं  
+सु-स्वादु चेदम् अमृतं किल [[नित्यभोग्य|नित्य-भोग्यम्]] ।  
+वस्तु [[प्रयोजनवरानपि|प्रयोजन-परान् अपि]] [[चाप्यनर्ना|चाप्य् अनन्यान्]]  
+[[सम्यग्वि विच्च|सम्यग् विविच्य]] सुलभं पर-भक्ति-भाजाम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -138,7 +140,7 @@ Unto those that with Him do mingle, giving up all else.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:5. The Lord Śrīman Nārāyaṇa becomes the most sweet to His devotees**
 
@@ -206,13 +208,116 @@ In the above said context, if asked, ‘what is the inner meaning?’ The answer
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति कॊळ् कै -(गुणगळन्नु नोडि) स्वीकरिसोणवू, कॊळामै- (दोषगळन्नु नोडि) तिरस्करिसोणवू इलार्दा-इल्लदवनागि, ऎळ् कल्-द्वेष, इरागन्- प्रीतियू, इलार्दा इल्लदवनागि, (सर्वॆ श्वरनु) विच्‌ - (प्रयोनारपररागि, तन्नन्नु बिट्टु होगोण वन्नू, विळ्ळामै बिडदॆ इरोणवन्नू, विरुष्टु चॆन्नागि परिशीलिसि, उळिकलन्सारु - तन्नल्लि अन्नर सक्तरादवरिगॆ ओर्-अद्वितीयवाद, अमुदु-अमृतस्वरूपनागिरुववनु.
+[[P67]] [[प्रति|प्र॥]] कॊळ् कै -(गुणगळन्नु नोडि) स्वीकरिसोणवू, कॊळामै- (दोषगळन्नु नोडि) तिरस्करिसोणवू इलार्दा-इल्लदवनागि, ऎळ् कल्-द्वेष, इरागन्- प्रीतियू, इलार्दा इल्लदवनागि, [[(सर्वॆ श्वरनु)|(सर्वेश्वरनु)]] विच्‌ - [[(प्रयोनारपररागि|(प्रयोजनान्तरपररागि)]], तन्नन्नु बिट्टु होगोणवन्नू, विळ्ळामै बिडदॆ इरोणवन्नू, [[विरुष्टु|विविच्चु]] चॆन्नागि परिशीलिसि, उळिकलन्सारु - तन्नल्लि [[अन्नर सक्तरादवरिगॆ|अनन्यसक्तरादवरिगॆ]] ओर्-अद्वितीयवाद, अमुदु-अमृतस्वरूपनागिरुववनु.
 
-ता॥ भक्तर विषयदल्लि स्वीकारतिरस्कारगळू, रागद्वेषगळू इल्लदॆ इरुव सर्वॆश्वरनु प्रयोजनारपररिगॆ आया प्रयोजन गळन्नु कॊट्टु अवरु दूरहोगुवन्तॆ कळुहिसिबिडुववनागियू, तन्नल्लिये अरब्ब सक्तरादवरन्नु बिडदॆ रक्षिसि अवरिगॆ तानु अद्वितीय वाद अमृतस्वरूपनागि नित्यभोग्यनागियू इरुवनु.
+ता॥ भक्तर विषयदल्लि स्वीकारतिरस्कारगळू, रागद्वेषगळू इल्लदॆ इरुव [[सर्वॆश्वरनु|सर्वेश्वरनु]] [[प्रयोजनारपररिगॆ|प्रयोजनान्तरपररिगॆ]] आया [[प्रयोजन गळन्नु|प्रयोजनगळन्नु]] कॊट्टु अवरु दूरहोगुवन्तॆ कळुहिसिबिडुववनागियू, तन्नल्लिये [[अरब्ब सक्तरादवरन्नु|अनन्यसक्तरादवरन्नु]] बिडदॆ रक्षिसि अवरिगॆ तानु [[अद्वितीय वाद|अद्वितीयवाद]] अमृतस्वरूपनागि नित्यभोग्यनागियू इरुवनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār presented to us the Lord as One, who would welcome to His benevolent fold every one, without distinction of high and low, seeking His protection. And now, we are told that the Lord is free from likes and dislikes and is, therefore, not prone to extend preferential treatment to some and be indifferent to others on the basis of their individual attainments, while enlisting them in His service. All that He looks for is whether these devotees arc steadfast in their devotion, true to their essential nature of being the objects of His sole enjoyment (ananya bhōgyatva) or merely seek from Him the fulfilment of their own personal desires, the odds and ends. While the latter class seeking the lesser fruits get what they want and also get parted from the Lord in the bargain, to the former class who stand rivetted to, and nestled, in Him, He is a veritable nectar of incomparable excellence, ever fresh and insatiable.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कॊळ्कै कॊळामै इलाताऩ् ऎळ्कल् इराकम् इलाताऩ्  
+विळ्कै विळ्ळामै विरुम्पि उळ्कलन्तार्क्कु ओरमुते.  
+
+koLgai koLAmai ilAdAn eLgal irAgam ilAdAn viLgai viLLAmai virumbi uL kalandArkku Or amudE.
+
+"BhagavAn does not discriminate between different persons when it comes to His antara'nga kai'nkaryam; He does not have love for one and lack of love for another; He only distinguishes between those who seek Him for some benefit and then move away from Him, and those who seek Him with steadfastness and never move away from Him; He is the insatiable Nectar to those who seek Him as their only goal."
+
+svAmi DeSikan describes the sukara bhajanatvam aspect sung in this pASuram through the words "sva vishaya niyateshu AdarAt" – virumbi uL kalandArkku Or amudE – To those who seek Him as their only goal, He makes Himself available as insatiable Nectar to them. SrImad TirukkuDandai ANDavan explains this as "tannaip payanAgak karudugiRa paramaikAntigaLiDam Adaravu uLLavan" – He is One who is attached to those who seek Him as their only benefit, and who do not seek any other benefit from other deities. SrI UV notes that the more the devotee is attached to Him, the more He is also attached to them. For the others who seek trivial pleasures, He bestows those pleasures to them and then [[P177]] moves away from them.
+
+AzhvAr is reflecting BhagavAn's words from the following giTA Slokam literally in his pASuram:
+
+समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः।  
+ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम्॥  
+samo'ham sarva bhUteshu na me dveshyo'sti na priyah ।  
+ye bhajanti tu mAm bhaktyA mayi te teshu cApyaham ॥ --(9.29)  
+
+"I consider all beings equal. There is none hateful or dear to Me. But those who worship Me with devotion abide in Me, and I do abide in them". Bhagavad RAmAnuja explains that the meaning is that BhagavAn does not accept anyone based on considerations such as birth, race, etc.; the only consideration is if the person has taken refuge in Him. The sukara bhajanatvam is reflected in His becoming subservient to the devotee who unequivocally seeks Him. Another bhagavad gIta Slokam that is relevant in this context is:
+
+तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।  
+ददामि बुद्धियोगं तं येन मामुपयान्ति ते॥  
+teshAm satata yuktAnAm bhajatAm prIti pUrvakam ।  
+dadAmi buddhi yogam tam yena mAm upayAnti te ॥ (10.10)  
+
+"To those who desire to be constantly united with Me and who worship Me with immense love, I lovingly grant that mental disposition by which they come to Me".
+
+[[P178]] In this tiruvAimozhi, earlier it has been pointed out that BhagavAn does not distinguish between the items that are used for His worship, as long as they are offered with devotion. In this pASuram, it is pointed out that BhagavAn does not distinguish between the worship of people based on birth etc. SrI UV notes that still one should follow the injunctions of the SAstra-s in performing the worship, and the meaning here is that BhagavAn accepts all of these offerings as equal when they are performed with devotion, and according to the SAstric injunctions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Thus speaking about being blessed unconditionally by emperumAn with abundance (of devotion) for a while (in-between), subsequently, AzhwAr speaks towards those who consider themselves unqualified to serve emperumAn to remove their shyness and explains emperumAn‘s glorious qualities to them.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr explains that for those who are fully existing for emperumAn‘s pleasure, emperumAn is infinitely enjoyable.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – Again, AzhwAr starts engaging in his original initiative – When someone approaches sarvEsvaran, he analyses “Will they seek out ulterior benefits and leave? Will they seek out for me only?” and says that emperumAn remains infinitely enjoyable for those who seek out him alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koLgai – quality of accepting (seeing good qualities)  
+koLAmai – quality of rejecting (seeing bad qualities)  
+ilAdhAn – one who does not have  
+eLgal – emotion (that leads to rejecting)  
+irAgam – desire (that leads to accepting)  
+ilAdhAn – neutral person who does not have  
+viLgai – (accepting ulterior benefits and) leaving  
+viLLAmai – (being fully focussed on serving emperumAn and) staying together  
+virumbi – seeing that  
+uL kalandhArkku – for those (who are inseparable from him) who entered (his heart)  
+Or – distinct  
+amudhu – eternally nectarean (relishable)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn who does not accept some (seeing their good qualities) and reject others (seeing their bad qualities), who is neutral and does not have emotions and desires, sees that he is distinctly relishable for those who seek out him alone (and not for the others who seek out ulterior benefits).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation. piLLAn highlights that emperumAn gives himself to those who desire him alone and he gives ulterior benefits to those who seek out such benefits from him (thus he being neutral in providing what each individual seeks out from him).
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLgai koLAmai ilAdhAn* – bhagavAn does not engage individuals in service based on “this person is great in birth, actions, knowledge etc., so I will engage him in confidential service; this other person is not so great in birth, actions, knowledge etc., so I will engage him in insignificant external service”.
+
+Though he does not discriminate while engaging individuals in service, does he think about them like that?
+
+- *eLgal irAgam ilAdhAn* – Even in his divine heart, he does not discriminate. In “*Idum eduppumil Isan*” – his neutral nature while they approach him is explained. Here his neutrality while engaging them in service is highlighted.
+- *viLgai viLLAmai virumbi* – He only expects this aspect (explained further).
+- *viLgai* – Leaving, after achieving ulterior motives.
+- *viLLAmai* – Being together always with kainkaryam as the only motive.
+- *virumbi* – encouraging.
+- *uL kalandhArkku* – Those who approach him with serving him alone as the goal – ones who has seamlessly mixed with him.
+- *OramudhE* – he will be distinct nectar; AzhwAr himself says in thiruvAimozhi 5.8.1 “*ArAvamudhu*” (unflinching nectar).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० ताळ्गळैयॆनक्केतलैत्तलैच्चिरप्पत्तन्द पेरुदविक्कैम्मारा"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७२ - १०</summary>
 
 ताळ्गळैयॆनक्केतलैत्तलैच्चिरप्पत्तन्द पेरुदविक्कैम्मारा  
@@ -14,7 +13,7 @@ title = "१० ताळ्गळैयॆनक्केतलैत्तल�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चरणौ मह्यम् एवातीवातीव [[परिपूर्ण|परिपूर्णं]] दत्तवतो महोपकारकस्य प्रत्युपकारतया, भुजौ परिपूर्णम् आलिंग्य मम प्राणं सम्यग् व्यक्रीणाम् ज्योतिः । भुज-सहस्रवञ् शिरः सहस्रवन्-सदृश-नयन-सहस्रवन्, पाद-सहस्रवन्-नाम-सहस्रवन्न् असहायस्य मम महापितः ॥ १० ॥
 </details>
@@ -36,7 +35,7 @@ I am alone and you are my dear father.
 स्वामिये.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उच्चैर् उच्चैर् ममैव स्व-पद-वितरण-श्री-महा-स्वोपकारे
 दोषाव् आश्लिष्य सम्यक् प्रतिनिधिमद्-असून् चिक्रयं स्वात्मनस् ते ।
@@ -92,20 +91,20 @@ My Sire, I know you intend showering on poor me favours many.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स्व-मनोरथ-प्रकारेण श्री-चरणौ दत्तवतो महोपकारस्य प्रत्युपकारतयेदम् आत्म-वस्तु तुभ्यम् अदामीत्य् आह । इदानीं श्री-चरणयोः प्रदानं नाम - संसारे ऽसहिष्णुतायाः स्वं विनानिर्वाह्यतायाश् चोपयुक्तायाः स्वस्योत्पादित-दशायाः प्रकाशनम् ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 चरणौ माम् एवातीवातीव [[परिपूर्ण|परिपूर्णं]] दत्तवतः - "बहूनां दासानाम् अग्रतः कृपां कृतवतः" इत्य् उक्त-प्रकारेण - श्री-वाल्मीकौ भगवति, प्रथम-सूरि-प्रभृतिषु विद्यमानेषु मयि विशेष-कटाक्षं कृत्वा, अतीव परिपूर्णतया दत्तवतः । [[अत्यन्तपरिपूर्ण|अत्यन्त-परिपूर्णं]] यथा स्यात् तथा दत्तवतः । महोपकारकस्य — स्वीकर्तुर् मम विषये न ददतः स्वस्य विषये प्रदानम् । प्रत्युपकारतया - प्रतिकर्तव्योपकारतया । भुजौ परिपूर्णम् आलिंग्य - एकस्मै एकः कन्यां यथालिंग्य दद्यात्, [[P218]] तथात्राप्य् आलिंग्य दातव्यतयामूर्तम् आत्म-वस्तु, पाद-भुजेन शाखोपशाखं जातम् उपकार-स्मृत्या । "मदात्मात्मा च त्वम् मदात्मको ऽहं कः (तै॰ आ॰ ६) ", "मनो-वाक्-क्रिया च अहम् अपि त्वम् एव" इत्य् उक्तं व्यस्मरद् धर्षेण । मम प्राणं सम्यक् व्यक्रीणाम् - मदीयम् आत्म-वस्तु भवतो ऽनन्यार्हत्वेन सम्यग् विक्रीयादाम् । ज्योतिः - अयम् अस्वम् एकं स्वत्वेन भ्रमित्वा यथादात् तथा सो ऽप्य् अस्वीयम् एकं प्राप्तवान् इव भ्रान्त्योज्ज्वलो भवति । "विज्वरः" (मू॰ रा॰ ८५) इति प्रकारेणातिष्ठत् । भुजेत्यादि - पूर्वं क्लेशेनाक्रन्दितवान् धृतिं प्राप्य प्रत्युपकारे ऽवारोहद् इत्य् एतद् अवलोकयतः, तेन तस्य संजातं पौष्कल्यं वदति । उपकार-स्मृत्यास्यात्म-वस्तु पाद-भुजेन यथा पुष्टं जातं, तथा सदैकरूप-रूपम् अपि शत-शाखम् अभूत् । एकं संसारिणं लब्ध्वावाप्त-समस्त-काम [[एवं|एव]] हृष्टो [[भततीतीदं|भवतीतीदम्]] युज्यते किम् ? इति चेत्, सार्वभौमस्य क्षत्रियस्यैको ऽतिशयो ऽस्तीति, अभिमतायां महिष्यां चापल्यं न स्यात् किम् ? [[अवाप्तस मस्तकामत्वमपि|अवाप्त-समस्त-कामत्वम् अपि]] प्रमाण-सिद्धं भवति, आश्रित-वात्सल्यं च प्रमाण-सिद्धं भवति, तस्मात् तथैव स्वीकर्तव्यम् । मम हर्षम् उत्पाद्य, तं हर्षम् अवलोक्य तेन स्वयं विस्तृतो भवति किलेति श्लाघते । असहायस्य मम - अस्य स्वरूपे आश्रित-पारतन्त्र्ये च यदातिशङ्काम् अकरोत् [[तत्समयोयकैवल्यं|तत्-समयोचित-कैवल्यं]] स्मृत्वा वदति । महापितः - कृत उपकार एकेन परिमाणेन परिमितो न भवति । मय्य् अप्य् एकस्मिन् सामीचीन्ये संजाते नाकरोः किल, प्राप्त्याकरोः किल ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे नाथ ! मेरे मनोरथ के अनुसार अपने श्रीचरणों को प्रदान करने वाले महोप- कारक आपके लिये मैंने प्रत्युपकार रूप में इस आत्म वस्तु को दे दिया; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -170,5 +169,95 @@ My Sire, I know you intend showering on poor me favours many.
 \(i\) Although the Lord has still not obliged the Āḻvār with His presence, the latter is jubilant that he has not been contaminated by the worldlings and the Lord’s lovely feet are unto him what food and raiment are for the worldlings. This is indeed a great favour done to the Āḻvār by the great Lord, who has not only made the Āḻvār abhor and abjure the ways of the world but also look upon the Lord as his Sole Sustainer. What is even more, He has chosen the Āḻvār for singing these hymns of ‘Tiruvāymoḻi’ without giving this special assignment even to sages of the eminence of Vālmīki, Vyāsa and Parāśara or the first three Āḻvārs, a piece of special favour, a great felicity, already acknowledged by the Āḻvār in the earlier decad. For this benefaction, the Āḻvār now seeks to recompense the Lord by offering Him his soul, like unto a father putting his arms round the shoulders of his daughter and giving her away in marriage to the bridgeroom. In the exuberance of his joy, the Āḻvār seems to have coolly overlooked past history in this regard, his own earlier attempt to barter away his soul, thwarted by an almost immediate realisation that he was trying to give away the Lord’s own, under the erroneous belief that it was his own. Well, even as recently as in the eighth stanza of this very decad, the Āḻvār was conscious of the fact that he, his mind, word, and deed were all swayed by Him and that he had nothing to do with these.
 
 \(ii\) Even as the Āḻvār delightfully made a confounded gift of a thing that didn’t belong to him, the Lord received it with great jubilation, as if it did not already belong to Him, beamed with joy and expanded marvellously by way of expressing His great joy, exhibiting thousands of shoulders, crowns, eyes, feet etc. This is on a par with the Kṣatṛya Kings, in exultation over a great turn of events in their lives, sharing their joy with their favourite queens, in amorous company.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “As you have greatly favoured me by granting your divine feet, in fulfilling my desire, I am offering myself to you as gratitude”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the radiance and greatness acquired by emperumAn on seeing AzhwAr’s gratitude for emperumAn’s favour matching AzhwAr’s desire.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Granting his divine feet implies emperumAn making AzhwAr realise his incompatibility with samsAram and inability to cope in emperumAn’s separation
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as per my desire of “*aruLu nin thALgaLai enakkE*“)  
+thALgaLai – those divine feet  
+enakkE – to be there exclusively for me
+
+(as the recipient of your lordship, refuge and service to you)  
+thalaith thalai – more and more  
+siRappa – to shine  
+thandha – mercifully granted  
+pErudhavi – for the great favour  
+kaimmARA – as gratitude \[return of favour\]
+
+(the formless)  
+en – my  
+uyirai – self \[soul\]
+
+(due to the bliss of being grateful)  
+thOLgaLai – shoulders  
+Ara – to have full satisfaction  
+thazhuvi – showing great love as if embracing (as if a physical entity)
+
+(due to the similarity of sale and purchase in your favour and my gratitude)  
+aRavilai – unconditional offering  
+seydhanan – I did;  
+sOdhI – oh one who is having radiance! (As I offered myself in bewilderment due to being grateful, without retracting as in “*adhuvum maRRu Angavan thannadhu*“, you accepted it blissfully as if accepting someone else’s belonging \[while the self is already your belonging\])  
+thOLgaL AyiraththAy – (not just the radiance, as said in “*Ayiram thOLAl*“, you are having) thousand shoulders (which themselves are a favour to me)  
+mudigaL AyiraththAy – having thousand divine heads (as said in “*sahasra SIrshA*“)  
+thuNai malark kaNgaL AyiraththAy – (as said in “*sahasrAksha:*“) having thousand eyes which appear like matching flowers  
+thALgaL AyiraththAy – (as said in “*sahasrapAdh*“) having thousand divine feet  
+pErgaL AyiraththAy – (as said in “*nAma sahasravAn*“) having thousand divine names  
+thamiyanEn – for me (who started doubting even my own intelligence and became lonely)  
+periya appanE – Oh lord who favoured matching your greatness!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Showing great love as if embracing the shoulders of my own self, to have full satisfaction , I unconditionally offered it \[soul\] as a gratitude for emperumAn who greatly favoured me by granting his divine feet to exist exclusively for me, to have me shine more and more; oh one who is having radiance! You are having thousand shoulders! You are having thousand divine heads! You are having thousand eyes which appear like matching flowers! You are having thousand divine feet! You are having thousand divine names! Oh lord who favoured matching your greatness for me! Implies “Oh one who is having such radiance and greatness! You have become greatly benevolent towards me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thALgaLai enakkE thalaith thalaich chiRappath thandha* – As said in thiruvAimozhi 7.10.5 “*palar adiyAr munbaruLiya*” (granting his grace in the presence of many servitors) – even as SrI vAlmeeki bhagavAn, mudhalAzhwArgaL et al are present, you granted your special grace upon me to have me shine greatly; saying “fully granting your grace”.
+- *pEr udhavi* – Not granting according to the level of me who is accepting, but granting according to your level \[of greatness\].
+- *kaimmARA* – as prathyupakAram (return of favour).
+- *thOLgaLai Arath thazhuvi* – As one would embrace his daughter and present her to the groom, here too, the formless AthmA acquired feet, shoulders etc out of gratefulness, so that AzhwAr can embrace it and offer it. Due to the delight, AzhwAr forgot about his own words such as in thiruvAimozhi 2.3.4 “*enadhAvi yAr? yAn Ar?*” (neither the actions of the AthmA nor the doership of the AthmA that is submitting are under my control) and in thiruvAimozhi 8.1.8 “*manamum vAsagamum seygaiyum yAnum nIdhAnE*” (my mind, speech, body and self are all your attributes).
+- *en uyirai aRavilai seyydhanan* – I unconditionally gave myself to your highness to exclusively exist for you.
+- *sOdhI* – As AzhwAr submitted in bewilderment something which does not belong to him as his own belonging, he too, accepted it in bewilderment as if he received something which does not already belong too him, and became radiant; he remained as said in samkshEpa rAmAyaNam 85 “… *vijvara: …*” (having his fever removed, SrI rAma is happy).
+- *thOLgaL …* – AzhwAr is praising emperumAn after seeing his completeness which is acquired by him on seeing AzhwAr who previously called out for him due to the loss, but now engaging with him out of gratitude. Just as AzhwAr’s self grew feet and shoulders due to thinking about his favours, emperumAn’s sadhEka rUpa (immutable form) became Satha SAkam (with thousands of limbs). Is it believable that sarvESvaran who is avAptha samastha kAman (one who has no unfulfilled desires) will become blissful like this on attaining a samsAri (AzhwAr who was engaged previously in worldly activities)? Though one may be an emperor who rules over the world and may have nothing new to be attained, when it comes to his consort, will he not have desires? As avAptha samastha kAmathvam (being with no unfulfilled desires) is found in authentic scriptures, so is his ASritha vAthsalyam (motherly care towards his devotees), and hence can both not be accepted as they are? AzhwAr praises emperumAn saying “Giving joy to me and seeing that joy, he is becoming blissful!”
+- *thamiyanEn* – AzhwAr is thinking about his loneliness in doubting emperumAn‘s svarUpam \[7th pAsuram\] and ASritha pArathanthriyam \[4th pAsuram\].
+- *periya appanE* – Your favour is not limited! You did not show your mercy due to any noble quality that is present in me, but due to the prApthi (natural connection/responsibility).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ चिन्दैयालुम्शॊल्लालुम् शॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९७ - ११</summary>
 
 सिन्दै यालुंसॊल् लालुम् सॆय्गैयिऩालुम्  
@@ -18,7 +17,7 @@ title = "११ चिन्दैयालुम्शॊल्लालुम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चित्तेन वचसा कर्मणा च देव-नाथम् एव, माता पितेत्य् आश्रित-वता समीचीन-कुरुकापुरी-शठकोपेन । अनादि-सहस्र एतत् तुलंविल्लिमङ्गल-विषयम् उक्तम्, समीचीन-द्रविड-दशकम् अभ्यसितुं शक्ता दास्यं कुर्युः श्रियः पत्युः ॥ ११ ॥
 </details>
@@ -39,7 +38,7 @@ they will become the devotees of Thirumāl:
 चिन्तनॆयिन्दलू, मातिनिन्दलू, कॆलसदिन्दलू देवदेवनन्ने तन्दॆ-तायि ऎन्दु पडॆद सुन्दरवाद तिरुक्कूरुहूरिनवर शठगोपनु \(नम्माळ्वाररु\) हेळिद पुरातनवाद ऒन्दु साविर पाशुरगळल्लि तॊलैविल्लिमङ्गळ क्षेत्रवन्नु \(अल्लि नॆलसिरुव प्रभुवन्नु\) कुरित, शुद्धवाद तमिळिन ई हत्तु पाशुरगळन्नू बल्लवरु श्रियःपतियाद श्रीमन्नारायणनिगे नित्यकैङ्कर्य माडुववरागुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* "ऋद्ध-श्री-तुलविल्लिमङ्गल-पुरं श्री-[[ताम्रपर्ण्य|ताम्रपर्ण्य्]]-[[त्तरम्|उत्तरम्]] ।" इति पाठे यति-भङ्ग-गन्धो न स्यात् ॥
 
@@ -121,19 +120,19 @@ In one, will service unto Him render for ever.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशक-तात्पर्यं व्यक्तं, [[तदन्|तदनु]] एतद् अभ्यस्यन्त एतद्-अनुरूपं कैङ्कर्यं कुर्युर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 चित्तेनेत्य्-आदि - मनो-वाक्-कायास् त्रयो ऽप्य् एक-प्रकारेण तस्मिन् प्रवणा भवन्ति । 'व्याकुलीभूये'ति, 'मणिवर्ण हा' इति, 'स्वकरौ निबध्य प्रणमती'ति च, त्रिभिर् अपि अस्य विद्यमानः प्रावण्यातिशयः खल्व् एतत्-दशक-प्रतिपाद्यः । देवनाथम् इत्य्-आदि - विस्मृति-शून्या-मराधिपतिर् भूत्वैव श्रीतुले विल्लिमङ्गले सुलभतया स्थितं सर्व-विध-बन्धुतया निश्चित-प्रका-रेणाश्रयणम् अप्य् अकरोत् । समीचीन-कुरुकापुरी-शठकोपेन - स एवास्य यथा सर्व-विध-बन्धुर् जातः, तथा तद्-ग्राम-स्थाः सर्वे सूरिम् एव सर्व-विध-बन्धुत्वेन आश्रित्य तिष्ठेयुः । 'माता भूत्वा पिता भूत्वा मदीशान-स्वभावो भूत्वे'ति, 'माता पिता युवतयस् तनया विभूतिः सर्वम्' इति चोक्त-प्रकारेण तिष्ठेयुः । अनादि-सहस्रे - एतत् प्राचीन वेदार्थाभिधानात् । सर्वेश्वरो यथेतर-सजातीयो ऽवततार, तथा वेदो ऽपि द्राविड-रूपेणास्य सकाशाद् अवततार । समी-चीन-द्रविडार्थ विशदतया प्रकाशयत् । एतद्-अभ्यास-शक्ताः श्रियः पत्युर् दास्यं [[कतु|कर्तुं]] योग्या भवेयुः । स्वामिनि स्वामिन्यां च सह स्थितयोर् बाल-स्वामी यथा कैङ्कर्यम् अकरोत्, तथा विशिष्ट-वेषं दास्यं प्राप्नुयुः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गति:
 तस्यापि मानसतयाऽनुभवस्य
@@ -149,7 +148,7 @@ In one, will service unto Him render for ever.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का तात्पर्यानुसन्धान पूर्वक अभ्यास करने में समर्थ प्रेमी- जन, भगवान् के अनुरूप कैंकर्य करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -226,5 +225,83 @@ In one, will service unto Him render for ever.
 *The hoary thousand*: It might be asked how this work is claimed to be antiquated while there is the distinct reference to Āḻvār as its author. The element of antiquity comes in automatically if one considers the parity, which this Dramiḍa Veda enjoys with its Sanskrit counterpart. These thousand hymns were ordained by the Lord, just like the Sanskrit Vedas, as revealed by His own words in Bhagavad Gītā, “Śrutis smṛtir Mamaivājñā’; the veracity and blemishlessness. claimed for the Sanskrit Vedas, hold good equally for the Dramiḍa Veda (See aphorism 45 of Ācārya Hṛdayam).
 
 The chanters of this decad will be blest to render service unto the Divine couple, without break or blemish, as Lakṣmaṇa did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, explaining the purpose of this decad, AzhwAr says “Those who learned this decad will get to perform matching kainkaryam”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the end, AzhwAr explains the result as “Those who are able to practice this decad will become eternal servitors of Sriya:pathi (consort of SrImahAlakhsmi)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhEvapirAnaiyE – Only dhEvapirAn
+
+(due to looking out for my hitham (well-being) and priyam (likes))  
+thandhai – father  
+thAy – and mother  
+enRu – determined
+
+(as said in this decad)  
+sindhaiyAlum sollAlum seygaiyinAlum – with the three faculties \[mind, speech and actions\]  
+adaindha – having attained  
+vaN – those who are surrendered to self \[AzhwAr\] like SrI madhurakavigaL who said in kaNNinuN chiRuth thAmbu 4 “*annaiyAy aththanAy*”  
+kurugUravar – the leader of the residents of AzhwArthirunagari  
+chatakOpan – nammAzhwAr  
+mundhai – revealing the meanings of the ancient vEdham  
+AyiraththuL – among the thousand pAsurams  
+tholaivillimangalaththai – thiruththolaivillimangalam  
+sonna – mercifully spoke  
+sem – being honest in revealing the meanings  
+thamizh – thamizh pAsurams  
+ivai paththum – this decad  
+vallAr – those who can practice  
+thirumAlukku – for Sriya:pathi who is sarvESvara  
+adimai seyvAr – will become servitors.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Determining dhEvapirAn only as father and mother, and having attained him with the three faculties, nammAzhwAr, the leader of the residents of AzhwArthirunagari, who are surrendered to self \[AzhwAr\] like SrI madhurakavigaL who said in kaNNinuN chiRuth thAmbu 4 “*annaiyAy aththanAy*” mercifully spoke this decad in the form of thamizh pAsurams which honestly reveal the meanings and are among the thousand pAsurams, revealing the meanings of the ancient vEdham; those who can practice this decad will become servitors for Sriya:pathi who is sarvESvara.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sindhaiyAlum* … – AzhwAr’s mind, speech and body are attached to emperumAn in harmony. This decad explained AzhwAr’s great attachment as seen in “*irangi*” \[mind\], “*maNivaNNavO*” \[speech\] and “*than karangaL kUppith thozhum*” \[body\].
+- *dhEvapirAn* … – Determined that emperumAn who is said to be “*ayarvaRum amarargaL adhipathi*” (the leader of nithyasUris), has magnanimously descended to thiruththolaivillimangalam manifesting his simplicity, is also all types of relative to self, and attained him.
+- *vaN kurugUravar chatakOpan* – Just as emperumAn is every type of relative for AzhwAr, the residents of AzhwArthirunagari consider AzhwAr as every type of relative. They remain as said in kaNNinuN chiRuth thAmbu 4 “*annaiyAy aththanAy ennai ANdidum thanmaiyAn*” (one who rules me being my mother and father) and in sthOthra rathnam 4 “*mAthA pithA yuvathayasthanayA vibhUthis sarvam*” (everything – mother, father, wife, children, wealth).
+- *mundhai Ayiram* – Since it reveals the meanings of the ancient vEdham. Just as sarvESvaran appeared as a mortal being, vEdham to descended through AzhwAr in thamizh language.
+- *sem thamizh …* – Honest thamizh, fresh thamizh. Reveals the meanings elaborately. Those who can practice this will get to serve SrIya:pathi. Just as iLaiyaperumAL (lakshmaNa) served perumAL and pirAtti together, they will also get to serve emperumAn who is with pirAtti.
+</details>
 </details>
 </details>

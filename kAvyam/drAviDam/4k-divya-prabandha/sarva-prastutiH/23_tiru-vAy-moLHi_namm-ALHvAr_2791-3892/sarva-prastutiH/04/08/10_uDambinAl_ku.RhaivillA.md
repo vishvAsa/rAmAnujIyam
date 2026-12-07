@@ -1,7 +1,6 @@
 +++
 title = "१० उडम्बिनाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०९ - १०</summary>
 
 उडम्बिऩाल् कुऱैविल्ला  
@@ -18,7 +17,7 @@ title = "१० उडम्बिनाल् कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरीरेणान्यूनान् प्राण-वियुक्त-पर्वत-खण्डान्, स्थितान् इव बहु-खण्डान् असुर-निवहान् [[छित्वा|छित्त्वा]] प्रीतियुक्तेन । विशाल-जल-युक्त-जटा-शिरा यत्राद्वितीय एकत्र अंशे नित्यं वसति [[तच्छरीरवताऽनाहतेनात्मना|तच्छरीरवतानाहतेनात्मना]] न्यूना न भवामः ॥ १० ॥
 </details>
@@ -37,7 +36,7 @@ What is the use of my body if he does not desire it?
 कॊरतॆयिल्लद \(बलुदॊड्ड\) देहवुळ्ळ असुरर कूटगळन्नु प्राणविल्लद बॆट्टद भागगळु बिद्दिरुव हागॆ अनेक तुण्डुगळागि तुण्डरिसि, विस्तारवाद नदियन्नु जडॆयल्लि कट्टिहाकिदवनिगॆ प्रत्येकवागि ऒन्दु भागवागि उण्टुमाडि वासिसुवन्थ देहवन्नुळ्ळवनन्नु आशिसद आत्मनिन्द कॊरतॆयिल्लदवरागिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[वर्मणाति|वर्ष्मणाति]]-महत्तरान् [[असुहोन|असु-हीन]]-पातित-भू-भृतां
 खण्डवद् दितिजान् बहून् बहु-खण्डशो युधि भिन्दता ।
@@ -49,10 +48,7 @@ What is the use of my body if he does not desire it?
 
 ७भवन्माधव ।  
 OE  
-नित्यं ये तु शरीरपोषणषरााङ्कासुरा खण्ण र्य भित्वा पर्वतसन्नि भानपि हरिर्कृष्टो तं पार्श्व श्रीनिर्वा कर जटा गल्लादरो भक्तित सस्यायं यदि न प्रियो७स्ति तु हरेरात्मापि मै  
-- ता॥ नित्यवू शरीरपोषणपररागि महाकायराद असुरर वायितॆन्दु सन्नुष्टनादवनागियू, गङ्गाधरनाद रुद्रनू ऒन्दु सङ्घगळन्नॆल्ला पर्वतखण्डगळन्तॆ कत्तरिसिहाकि, लोकवॆल्ला निष्कण्टक  
-पार्श्वदल्लि तन्न भागवॆन्दु आश्रयिसि वासमाडुवन्तह  
-दिव्यशरीरवुळ्ळ वनागियू इरुव श्रीमन्नारायणरूपियाद स्वामिगॆ अनभिमतवाद आत्मवस्तुविनिन्द नमगेनु प्रयोजन ?
+नित्यं ये तु शरीरपोषणषरााङ्कासुरा खण्ण र्य भित्वा पर्वतसन्नि भानपि हरिर्कृष्टो तं पार्श्व श्रीनिर्वा कर जटा गल्लादरो भक्तित सस्यायं यदि न प्रियो७स्ति तु हरेरात्मापि मै
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -136,7 +132,7 @@ And complacent fed, on whose body huge does reside
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 प्रथम-गाथायाम् उक्तं शील-गुणं विरोधि-निरसनं चोक्त्वा, तेनानाहतया सत्तया किं कार्यम् अस्तीत्य् उपक्रमानुगुणम् उपसंहरति ।
 
@@ -144,14 +140,14 @@ And complacent fed, on whose body huge does reside
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 शरीरेणान्यूनान् प्राण-वियुक्त-पर्वत-खण्डान् स्थितान् इव बहु-खण्डान् असुर-निवहान् [[छित्वा|छित्त्वा]] - इत्य् अनेन - "भस्मीकर्तुं संकल्प्यायुधं स्पृशते" इत्य् एतद् उच्यते । विशाल-जल-युक्त-जटा-शिरा यत्राद्वितीय एकत्र अंशे नित्यं वसति तच्छरीरवता - इत्य् अनेन - "विभज्यानुभूयमानाद्वितीय-दिव्य-विग्रहेण" इत्य् एतद् उच्यते । शरीरेणान्यूनाः - असुर-निवहा भवन्ति । आत्मनि खलु न्यूनता ऽस्ति । आत्मानं [[घषित्वा|घर्षयित्वा]] शरीरं वर्धयन्ति [[ye|ये]] ते नित्य-संसारिणो भवेयुः । प्राणेत्यादि - सप्राणाः संचरन्तः पर्वता इन्द्र-हस्त-गत-[[वज्ज्रेण|वज्रेण]] खण्डशः छिन्नाः पतिता इव असुर-वर्गा बहुशः खण्डशः छिन्नाः, तेन प्रीतो जातः । प्राण-वियुक्त-पर्वत-खण्डान् पतितान् इव - शरीरेणान्यूनान् असुर-निवहान् । बहु-खण्डांश् छित्त्वा प्रीति-युक्तेन । "देवानां दानवानां च सामान्यम् अधिदैवतम्" (जि॰ स्तो॰ ४.२) इत्य् उक्तायाः प्राप्तेः सर्वेष्व् अविशिष्टत्वे ऽपि, आश्रित-विरोधि-त्वाकारेणैतान् निरस्य, "आश्रितान् निवृत्त-विरोधिकान् सम्यक् प्राप्ताः स्म" इति तेन प्रीतो ऽभवत् । विशाल-जलेत्यादि - श्री-विग्रहे स्थान-प्रदान-समये ऽयं गुणत्वेनोपपादनीयो जातः, तादृशः खलु तेषां दुर्मानः । [[अभिमानशून्या लिंगना|अभिमानशून्यानां लिङ्गिनां]] विग्रहे हि अभिमानिनां स्थानं दीयते । अधिक-जल-प्रवाहां गङ्गां स्व-जटैकदेशे दधानस् तत्-प्रयुक्ताभिमानवान् रुद्रः, श्री-देवी यथा श्री-वक्ष आश्रित्य "मदीयम् इदं स्थानम्" इत्य् अभिमानं कृत्वा तिष्ठति, तथा एकं [[पार्श्वमवलंव्य|पार्श्वम् अवलम्ब्य]] "इदं मदीयं स्थानम्" इत्य् अभिमानं कृत्वा तिष्ठति, एवं तदभि[[P154]]मानादरेण दत्तेन श्री-विग्रहेण युक्तेन । अनादृतेनेत्यादि - एवं [[साधारणशरीरमभिल- घन्त्या|साधारण-शरीरम् अभिलषन्त्या]] ममोपकारं न करोति चेत्, अनेनात्म-वस्तुना किं प्रयोजनम् इत्य् आह । एतत्पूर्व देहो देहानुबन्धि-पदार्थाश् च "नापेक्षिताः" इत्य् उक्तम्, ते चानित्यत्वात् स्वत एव निवर्तेरन्, अतस् ते "नापेक्षिताः" इत्य् उचितम्, तदर्थं नित्यम् आत्म-वस्तु "नापेक्षितम्" इत्य् आह । इदम् "नापेक्षितम्" इत्यत्र किं निदानम् ? इदं तिष्ठति चेत्, पुनरपि जन्म स्यात् पूर्ववद् एव सर्वम् अपि तत्रोपस्थितं भवेत्, [[स्तनोस दश्च|स्तन्य-पानं च]] स्यात्, एतत्सर्वं दुःख-निदानं भवेत् किल । किञ्च तस्य नित्येच्छया किलास्य च नित्यत्वम्, तस्येच्छाभावे ऽनेन कार्यं नास्ति खलु ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस दशक की प्रथम गाथा में वर्णित शील और विरोधि निरास रूप दो गुणों का उल्लेख कर, उन प्रभु के द्वारा उपेक्षित इस जीवन से क्या लाभ है ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -205,10 +201,84 @@ And complacent fed, on whose body huge does reside
 नित्यवास 
 वॆन्दु हॊन्दि, बरुकूलु ऒन्दु भागदल्लि, उयु माडुव, उडम्मु उडैर्या-दिव्यशरीरवुळ्ळ स्वामियु, कवरा अपेक्षिसदॆ इरुव, उयिरिनाल् (नम्म आत्मवस्तुविनिन्द, कुविलम् 
 नमगॆ यावप्रयोजनवू इल्ल.
+
+ता॥ नित्यवू शरीरपोषणपररागि महाकायराद असुरर वायितॆन्दु सन्नुष्टनादवनागियू, गङ्गाधरनाद रुद्रनू ऒन्दु सङ्घगळन्नॆल्ला पर्वतखण्डगळन्तॆ कत्तरिसिहाकि, लोकवॆल्ला निष्कण्टक  
+पार्श्वदल्लि तन्न भागवॆन्दु आश्रयिसि वासमाडुवन्तह  
+दिव्यशरीरवुळ्ळ वनागियू इरुव श्रीमन्नारायणरूपियाद स्वामिगॆ अनभिमतवाद आत्मवस्तुविनिन्द नमगेनु प्रयोजन ?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The essential nature of the Soul is to subserve the Lord but if He doesn’t like to take service from it, it just doesn’t deserve to exist. The immortality of the Soul is not to be brought in here and the point at issue confused. What is emphasised here is that things which are not linked up with God, are as good as non-existent. The Nāyakī is indeed vexed that the Lord who has allotted a portion of His body even to Śiva whose ego often times gets bloated and makes him fed that he is the Supreme, does not oblige her likewise. It is a pity that the Lord who destroyed all the evil forces out of loving condescension for the welfare of His devotees, should be indifferent to the Nāyakī, who is as good as non-existent (asat), when not sustained by His loving attention.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram, parAnkuSa nAyaki says “No matter how great the enemy force is, emperumAn is having great qualities to eliminate them; there is no use of my self which is not liked by such emperumAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki says “What is the use of my self which is not liked by sarvESvara who eliminates all the enemies without a trace?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. parAnkuSa nAyaki, highlighting the Seela guNam (simplicity) and virOdhi nirsanam (eliminating the enemies) which were explained in the first pAsuram, says “What is the use of my existence which is not desired by him?” concludes matching the initial description. By “*udambinAl kuRaivillA uyir pirindha malaith thuNdam kidandhana pOl thuNi palavA asurar kuzhAm thuNiththu*“, “*nIRAgumpadiyAga nirumiththup padai thotta*” is re-explained. “*kURALum thani udamban*” is re-explained by “*thadam punala sadai mudiyan thani oru kURamarndhuRaiyum udambudaiyAn*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+udambinAl kuRaivillA – being well built due to nurturing their bodies well  
+asurar kuzhAm – groups of asuras (evil persons)  
+uyir pirindha – (breaking into pieces) their lives taken out  
+malaith thuNdam – pieces of mountain  
+kidandhanapOl – as present  
+pala thuNiyA – to be broken into many pieces  
+thuNiththu ugandha – destroy them and (thinking that the enemy of the universe is gone) being jubilant  
+thadam punala – holding gangA which is a vast water source \[on his head\]  
+sadai mudiyan – rudhra who considers himself to be highly capable since he is having matted hair  
+thani amarndhu – accepting emperumAn as the support  
+oru kURu – on one side  
+uRaiyum – eternally residing  
+udambu udaiyAn – one who is having divine body  
+kavarAdha – not liked  
+uyirinAl – AthmA  
+kuRaivilam – there is no use.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn destroyed groups of asuras who were well built due to nurturing their bodies well, by taking their lives out of their bodies and breaking them into pieces and leaving them on the ground like pieces of mountain, and became jubilant. There is no use of my AthmA (self) which is not liked by such emperumAn who is having the divine body which is eternally occupied on one side by rudhra, holding gangA which is a vast water source, who considers himself to be greatly capable due to having matted hair.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *udambinAl kuRaivillA* – There is no shortage in both the groups of asuras and the souls \[which are bound\]; those who ignore the soul/self and nurture the body, will only end up as nithya samsAris (eternally bound souls).
+- *uyir* … emperumAn became jubilant after destroying groups of asuras by breaking them into pieces and let them lay on the ground like the movable mountains were attacked and broken into pieces by indhra’s vajrAyudha. While he is commonly related to all as said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAncha sAmAnyam*” (common to dhEvas and asuras), due to they being enemies of his devotees, he finished them and became joyful thinking “enemies of my devotees are gone”.
+- *thadam punala* – Their dhurmAna (pride) is such that, even emperumAn giving a place in his body for them is praised as a good quality. He is giving space for those egoistic persons in his body which is supposed to be the abode of those who are devoid of any ego. emperumAn who is having a divine form, where rudhra who is having gangA which has overflowing water, in his matted hair, and having pride due to that, claims a particular portion of emperumAn’s divine form as his own just as SrI mahAlakshmi has emperumAn’s divine chest as her abode.
+- *kavarAdha* … – parAnkuSa nAyaki says “Such emperumAn who makes his divine form available for everyone, does not help me; in this case what is the use of having this AthmA?”. Previously she discarded her body and other bodily belongings, all of which are anyway temporary and will leave on their own at some point – so it would mean that parAnkuSa nAyaki was just discarding the temporary aspects; to make things clear, she now says that she does not even want her eternal self here. Why is she saying “I don’t want this AthmA too”? If the AthmA remains, as time progresses, she will acquire another birth and will acquire the previously discarded belongings again, and will have her bosom well developed and cause suffering \[in separation from emperumAn\]. The eternal nature of AthmA is due to emperumAn’s eternal desire \[for such aspect\]; if he himself has no liking for my AthmA, what is the use of this AthmA then?
+</details>
 </details>
 </details>

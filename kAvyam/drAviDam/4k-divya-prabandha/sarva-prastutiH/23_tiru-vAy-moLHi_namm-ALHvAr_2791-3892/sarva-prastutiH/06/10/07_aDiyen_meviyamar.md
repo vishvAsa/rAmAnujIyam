@@ -1,7 +1,6 @@
 +++
 title = "०७ अडियेन् मेवियमर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४८ - ०७</summary>
 
 अडियेऩ् मेवि यमर्गिऩ्ऱ  
@@ -18,7 +17,7 @@ title = "०७ अडियेन् मेवियमर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दासभूतेन मया समाश्रित्य् अनुभूयमानामृतानिमिषाणाम् अधिपते, ध्वजतया हिंसकं पक्षिणं परिगृहीतवन् सुन्दरस् स्निग्धाधर-स्वामिन्। पापव्याप्तानां कर्मणां निवृत्तय औषधभूत श्रीवेंकटवासिन् अस्मत्-स्वामिन्, छोटिका-पर्याप्तं कालम् अपि त्वत्-पादं द्रष्टुम् अनुष्ठानं विना ऽवस्थानं नोत्सहे ॥ ७ ॥
 </details>
@@ -39,7 +38,7 @@ and I cannot bear it:
 पादसेवकनाद नानु आश्रयिसि अनुभविसतक्क अमृतवे, देवतॆगळ ऒडॆयने, \(निनगॆ\) तक्क पक्षियन्नु ध्वजवागि उळ्ळवने, सुन्दरवाद तॊण्डॆहण्णिनन्तॆ तुटियन्नुळ्ळवने, मरदन्तॆ तुम्बिकॊण्डिरुव पादगळु तीरुवन्थ औषधिये, तिरुवॆङ्कटगिरिय स्वामिये, ऒन्दु क्षणमात्रवादरू निन्न तिरुवडिगळन्नु काणुवुदक्कागि, याव बगॆय व्रतवन्नू आचरिसदॆ सङ्कटपडुत्तिरुवॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[வன! 4f ! ! ! shar!|??]]
 केतौ क्लृप्त-निजारि-तापि-गरुड ! श्री-पक्व-बिम्बाधर !
@@ -106,20 +105,20 @@ Although I have to my credit no special rite.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 'सत्यम् अहम् [[प्राप्येत्येतज्ज्ञानं|प्राप्स्यामीत्य् एतज्-ज्ञानं]] त्वया लब्धं किल, तत्-फल-व्याप्तिं विना न तिष्ठेत् किल, एवं सति तावत्-पर्यन्तं त्वं [[सोवा|सोढ्वा]] स्थितश् चेद् इति उक्तः, तावत्-क्रम-प्राप्तिं प्रतीक्षमाणेन स्थातुं न शक्यते तव भोग्यतैतादृशीत्य् आह । त्वम् इव विलम्बं सहमानो ऽहं स्थातुं न शक्नोमि ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 दासभूतेन मया समाश्रित्य् अनुभूयमानामृत - देवजातीनां [[लवणसार- वन|लवणसार-वद्]] भवति, एकस्य समूहस्य अनुभवयोग्या तन्न भवति, अनन्य-प्रयोजनैर् अनुभाव्यम् अमृतम्। समाश्रित्य् अनुभूयमान - सम्यग्-आश्रयणम् अनन्य-प्रयोजनम् आश्रयणम्। अनुभूयमानेति नित्यत्वम्। सम्यग्-आश्रयणम् इतर-त्याग-पूर्वकम् अनुभूयमानत्वम् - अर्चावतार-गतम्। अनिमिषाणाम् अधिपते - एतद् भोक्तुं सहायीभवन् एकः समुदायस् तत्रास्ति। ध्वजतया हिंसकं पक्षिणं परिगृहीतवन् - प्रतिपक्ष-निरसन-स्वभावं गरुत्मन्तं ध्वजतया स्वीकृतवन्। सुन्दर-स्निग्धाधर-स्वामिन् - सुन्दरस्य स्निग्धस्य श्रीमद्-अधरस्य रागं प्रदर्श्य मां दासत्वेन स्वीकृतवन्। आस्यतटे पराजितः। आश्रितान् एतत्-सौन्दर्यम् अनुभावयितुं ध्वजं बध्नन् संस्तिष्ठति। पापव्याप्तानाम् इत्यादि - [[पापोपेता|पापोपेत]] सत्कर्म-जन्य-दुःखं निवर्तयितुम् औषध-भूत। तद्-भोग-विरोधिनां निवर्तन-प्रकारः। गुल्म-वद्-दुर्गमानां कर्मणां [[निवृतेरौषधभूत|निवृत्तेर् औषध-भूत]]। तद् अमृतम् एव भोः! औषधं भवति। "औषधम् अर्थो ऽमृतं च स्वयम् एव" (तृतीय ति॰ अ॰ ४) "औषधम् अस्माकं भोग-हर्षस्य" (स॰ ६.३१४) इत्य् उक्त-प्रकारेण। तं विनैकम् औषधं नास्ति किल, भिषक्तया स्थितो महामणि-वर्णः किल। श्रीवेंकटवासिन् अस्मत्-स्वामिन् - तद् अमृतं भुञ्जानानां पर्वतस्य उपर्य् औषधं हि। तद् अमृतं, भुञ्जानानां पानकरक-वद् उन्नत-स्थाने सन्निहितस् तिष्ठति। अनिमिषाणाम् अधिपतः सन्, ध्वजतया हिंसकं पक्षिणं संगृहीतवन् - पापव्याप्तानां कर्मणां [[निवृतये|निवृत्तये]] औषध-भूतः सन्, [[P640]] श्रीवेंकटवास्य् अस्मत्-स्वामी सन् - सुन्दर-स्निग्धाधर-स्वामी सन् दासभूतेन मया समाश्रित्य् अनुभूयमानामृत इत्य् आह। भट्टार्यः, "नित्ये, निवेदन-समये स्तोत्रं विज्ञापनीयम्" इत्य् अवोचत्; "तत् किं स्तोत्रम्" इत्य् उक्तः, "दासभूतेन मया समाश्रित्य् अनुभूयमानामृत', 'हरित-महा-पर्वत-वद्-विग्रहः' (स॰ ६.३१४) इति गाथा-वत् स्थितं विज्ञापनीयम्" इत्य् अवोचत्। छोटिका-पर्याप्तं कालम् अपि - क्षण-कालम् अपीत्य् अर्थः। त्वत्-पादं द्रष्टुम् अनुष्ठानं [[विनाश्वस्थानं|विना ऽवस्थानं]] नोत्सहे - त्वच्-चरणयोर् दर्शनाय [[किंचितषाधनानुष्ठानम|किञ्चित् साधनानुष्ठानम्]] [[अकुर्बाणः|अकुर्वाणः]] स्थितो ऽपि क्षण-कालम् अपि विलम्बं सोढुं न शक्नोमि। साधनं सम्यग् अनुष्ठितवन्तः फल-विलम्ब इव क्लिश्यामि। तद्-अभावात् किल अयम् एवम् क्लिश्यति। स्वातन्त्र्येण एकं साधनम् अनुतिष्ठतः, 'तस्मिन् समाप्ते लभेय' इति वा, 'तत्र केषाञ्चिद् वैकल्यानाम् उत्पादेन फल-विलम्बो जातः' इति वा विलम्ब-सहता स्यात्; तद्-एक-साधनस्यास्य विलम्बे सति 'तस्य कृपाया अप्य् अगोचरो जातः किम्' इति भयं किलानुवर्तेत ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आप को आवश्यक ज्ञान हो चुका है. उस का फल अवश्य मिलेगा, तब तक के लिए प्रतीक्षा करिये; भगवान् के इस अभिप्राय को समझकर, 'प्रभो ! आप की भोग्यता ऐसी विलक्षण है कि अब मैं, आप के समान विलम्ब नहीं सह सकता' यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -186,5 +185,149 @@ Although I have to my credit no special rite.
 विरुमुम् 
 तिरुनेडताने, 
 मालायमयक्कि यडिय९पाल्
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “While I have not pursued any means to attain you, I cannot sustain even for a moment without experiencing your enjoyability”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. emperumAn says “You have acquired this knowledge to say ‘*meynnAneydhi*‘; that will certainly lead to the result; why not you be patient then?”, AzhwAr responds “Your enjoyability does not let me wait patiently; I cannot sustain without you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adiyEn – I (who have natural servitude towards you)  
+mEvi – approach  
+amarginRa – to experience eternally  
+amudhE – eternally enjoyable
+
+(letting the nithyasUris also enjoy him, in this manner)  
+imaiyOr – for them (nithyasUris)  
+adhipadhiyE – \[adhipathi\] having the supremacy to control them
+
+(revealing such enjoyability)  
+adu – being the one who eliminates the enemies of devotees  
+puL – periya thiruvadi (garudAzhwAn)  
+kodiyA  – as flag  
+udaiyAnE – one who is having  
+kOlam – having beauty etc which increase such enjoyability  
+kani – reddish like a ripened fruit  
+vAy – having beautiful lips  
+perumAnE – having greatness of unlimited enjoyability
+
+(the hurdles of such enjoyment)  
+sedi – like bush  
+Ar – dense  
+vinaigaL – sins  
+thIr – to eliminate  
+marundhE – being the best medicine  
+thiruvEngadaththu – residing on thirumalA  
+em – me  
+perumAnE – oh one who accepted as servitor!  
+una – your  
+pAdham – divine feet  
+kANa – to see  
+nOlAdhu – without any effort
+
+(as someone who has put in efforts being made to wait for the result)  
+nodi – a fraction  
+Ar – of  
+pozhudhu – moment  
+ARREn – cannot bear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is eternally enjoyable for me to approach and experience him; he is having the supremacy to control the nithyasUris; he is having garudAzhwAn who eliminates the enemies of devotees, as his flag; he is having beautiful lips which are like reddish ripened fruit with beauty etc which increase such enjoyability and is having greatness of such unlimited enjoyability; oh one who is residing on thirumalA, being the best medicine to eliminate the dense bush like sins of mine, and who accepted me as your servitor! While I have not put in any effort to see your divine feet, I cannot bear even a fraction of a moment \[without seeing them\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyEn mEvi amarginRa amudhE* – This \[nectar\] is unlike the salt water of dhEvas; and it is not enjoyed in groups collectively \[it is enjoyed by me\]; this is the nectar which is enjoyed by the exclusive devotees of emperumAn!
+- *imaiyOr adhipadhiyE* – There is a group waiting to accompany while enjoying this nectar there \[in paramapadham\].
+- *kodiyA adu puL udaiyAnE* – Oh one who is having periya thiruvadi who has eliminating the enemies as a natural quality, as your flag!
+- *kOlak kani vAyp perumAnE* – Oh one who mesmerized and captured me by showing the reddish complexion of your beautiful, ripened lips! AzhwAr was captured by his lips \[or just the physical beauty\]. It appears that emperumAn has hoisted the garuda flag to let his devotees enjoy his beauty.
+- *sedi Ar vinaigaL thIr marundhE* – sedi – sin; Oh one who is the medicine to remove the sorrows caused by vices which are filled with sins! Eliminating the hurdles to let one enjoy his beauty. Alternative explanation – Oh one who is the medicine for the karma (vices) which are dense and deep! The nectar itself is the medicine. There is no medicine other than him as said in mUnRAm thiruvandhAdhi 4 “*marundhum poruLum amudhamum thAnE*” (He (his divine feet) is the medicine, wealth and nectar) and in thiruvAimozhi 9.3.4 “*marundhE nangaL bOga magizhchchikku*” (He is the medicine for our enjoyment); he is as said in periyAzhwAr thirumozhi 5.3.6 as “*maruththuvanAy ninRa mAmaNivaNNan*” (The great maNivaNNan, who is a doctor).
+- *thiruvEngadaththu emperumAnE* – For those who consume that nectar, it is like a medicine from the mountain.  For those who consume that nectar, it remains like a jar (from which water is poured from the top) which is nicely placed on a high position. AzhwAr is saying “Being the lord of nithyasUris, having garuda as his flag, being the medicine for deep/dense sins, being the lord of thirumalA, being the one with reddish, beautiful, ripened lips – Oh the nectar who is approached and enjoyed by me!”. When bhattar was asked “in \[emperumAnAr‘s\] nithya grantham \[a grantham describing the home [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html) process\], when it says ‘while offering food to emperumAn, recite these sthOthrams (verses in praise), which pAsurams/SlOkams are indicated there?”, he mercifully explains “Recite pAsurams such as ‘*adiyEn mEvi amarginRa amudhE*‘, thirumAlai 2 ‘*pachchai mA malai pOl mEni*‘ etc”.
+- *nodi Ar pozhudhum* – Even the moment which can be filled with a second.
+- *una pAdham kANa nOlAdhu ARREnE* – While I have not pursued any means to see your divine feet, I cannot bear even for a moment \[not seeing them\]. I am in anguish as if I have pursued the means and am waiting for the result. AzhwAr is in agony due to not having any means on his own \[such as karma, gyAna, bhakthi yOgas\]. For a person who pursued other means \[than emperumAn himself\], he can remain patient thinking “Once I complete the process, I will get the result” or “Due to the shortcomings in the pursuit, the result is being delayed”; but for AzhwAr who considers emperumAn only as the means, when the result is delayed, he becomes frightened thinking “Am I so unfortunate that even his mercy is not flowing on me successfully!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says “While I have not pursued any means to attain you, I cannot sustain even for a moment without experiencing your enjoyability”.
+
+*adiyEn mEvi amarginRa amudhE! imaiyOr adhipadhiyE!*  
+*kodiyA adu puL udaiyAnE! kOlak kani vAyp perumAnE!*  
+*sediyAr vinaigaL thIr marundhE! thiruvEngadaththu emperumAnE!*  
+*nodiyAr pozhudhum una pAdham kANa nOlAdhARREnE.*
+
+emperumAn is eternally enjoyable for me to approach and experience him; he is having the supremacy to control the nithyasUris; he is having garudAzhwAn who eliminates the enemies of devotees, as his flag; he is having beautiful lips which are like reddish ripened fruit with beauty etc which increase such enjoyability and is having greatness of such unlimited enjoyability; oh one who is residing on thirumalA, being the best medicine to eliminate the dense bush like sins of mine, and who accepted me as your servitor! While I have not put in any effort to see your divine feet, I cannot bear even a fraction of a moment \[without seeing them\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎल्लोरुक्कुम् आऩन्दत्तैक् कॊडुक्कुम् उऩ्ऩै अऩुबविक्कु ऎन्द सादऩत्तैयुम् अऩुष्टिक्कामल् इरुन्दुम् अऩुष्टित्तुप् पलम् कालम् ताऴ्त्तिक् किडैप्पदैप्पोले ऎऩ्ऩाल् पॊऱुक्कमुडियविल्लै ऎऩ्गिऱार्।
+
+*अडियेऩ् मेवि अमर्गिऩ्ऱ अमुदे! इमैयोर् अदिबदिये!*  
+*कॊडिया अडु पुळ् उडैयाऩे! कोलक् कऩि वाय्प् पॆरुमाऩे!*  
+*सॆडिया विऩैगळ् तीर् मरुन्दे! तिरुवेङ्गडत्तु ऎम्बॆरुमाऩे!*  
+*नॊडियार् पॊऴुदुम् उऩ पादम् काण नोलादाऱ्ऱेऩे*
+
+इयऱ्कैयाऩ अडिमैत्तऩत्तैयुडैय नाऩ्, उऩ्ऩैक् किट्टि निरन्दर अऩुबवम् पण्णुम्बडियाऩ अमुदमे! नित्यसूरिगळुक्कुत् तलैवऩे!  
+अडियार्गळिऩ् विरोदिगळै अऴिप्पवऩाऩ पॆरियदिरुवडियैक् कॊडियाग उडैयवऩे! अऴगिय कऩिन्द पऴत्तैप्पोऩ्ऱ सिवन्द तिरुवदरत्तै उडैयवऩे! सॆडिबोले सॆऱिन्द पाबङ्गळै तीर्क्कुम् मरुन्दे! तिरुवेङ्गडत्तिल् इरुक्कुम् ऎऩ् स्वामिये! ऎन्द नोऩ्बैयुम् नोऱ्कामल् इरुन्दुम्, उऩ्ऩै अडैयामल् इरुक्कुम् ऒरु नॊडिप्पॊऴुदैक्कूड ऎऩ्ऩाल् ताङ्गमुडियविल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नानु निन्नन्नु सेरलु याव मार्गवन्नू हॊंदिल्ल. आदरू नानु निन्न आनंदवन्नु अनुभविसदे ऒंदु क्षण कूडा इरलारॆ”  
+***अडियेन् मेवि अमर्गिन्‍ऱ अमुदे इमैयोर् अदिपतिये,  
+कॊडिया अडु पुळ् उडैयाने कोलक्कनिवाय् प्पॆरुमाने,  
+शॆडि आर् विनैगळ् तीर् मरुन्दे तिरुवेङ्गडत्तॆम्बॆरुमाने,  
+नॊडियार् पॊऴुदुम् उनपादम् काण नोलादाट्रेने ॥***  
+ऎंपॆरुमानरु सन्निहितवागलु मत्तु अनुभव पडॆयलु शाश्वतवागि आनंदमयरागिद्दारॆ. नित्यसूरिगळिगॆल्ला अधिपतियू नियंत्रकरू आगिद्दारॆ. भागवतर वैरिगळन्नु निर्मूलनॆ माडुव गरुडाळ्वान् अन्नु ध्वजवागि पडॆदिद्दारॆ. अवर तुटिगळु कॆंपाद हण्णिनंतॆ इद्दु, आ सुंदरतॆयु अवरन्नु हॆच्चु आनंदिसल्पडुत्तदॆ. अवरु आ रीतिय अपरिमित आनंदवन्नुंटुमाडुव अनेक सौकर्‍यगळन्नु हॊंदिद्दारॆ. दट्टवाद पॊदॆय हागॆ बॆळॆदिरुव नन्न पापराशियन्नु दूरमाडलु औषधियागिरुव तिरुमलदल्लि नॆलॆसिरुववने! नीनु निन्न सेवकनागि नन्नन्नु अनुग्रहिसिरुवुदक्कॆ नानु एनू प्रयत्न माडलिल्ल. ऒंदु क्षणवू निन्न दिव्य पादकमलगळिंद दूरवागि इरलारॆ. \[नोडदे इरलारॆ\] ऎंदु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** “निन्नु चेरडानिकि ए विधमैन इतर मार्गालनु अनुसरिंचलेदु, नी परमानंदान्नि अनुभविंचकुंडा नेनु इक ऒक्क क्षणं कूडा उंडलेनु” अनि आळ्वारु अंटुन्नारु.
+
+अडियेन्‌ मेवि अमर्गिन्ऱ अमुदे! इमैयोर्‌ अदिबदिये!  
+कॊडिया अडु पुळ्‌ उडैयाने !कोल क्कनिवाय्‌ प्पॆरुमाने!  
+शॆडियार्‌ विनैगळ्‌ तीर्‌ मरुंदे ! तिरुवेंगडत्तु ऎम्पॆरुमाने!  
+नॊडियार्‌ पॊळुदुं उन पादं काण नोलादाऱ्ऱेने
+
+भगवानुडिनि चेरि अनुभविंचडं नाकु नित्यमु परमानंदकरमैनदि; अतनु नित्यसूरुलनु नियंत्रिंचे आधिपत्यान्नि कलवाडु; गरुडाळ्वान् नित्यमु भगवानुडि वद्द उंडि, ध्वज रूपमुगा भक्तुल शत्रुवुलनु पारद्रोलुताडु; ऎर्रगा पंडिन पंडुवले अंदमैन अधरमुलतो नित्यानंदान्नि कलिगिंचे गॊप्पतनमु कलिगि उन्नवाडु अतडु;  दट्टमैन पॊदलला पॆरिगिन ना पापालनु तॊलगिंचगल उत्तम औषधमुला तिरुमललो कॊलुवै उन्न ओ भगवानुडा! नन्नु दासुनिगा स्वीकरिंचगल वाडवु नीवॊक्कडिवे. नी दिव्य चरणालनु दर्शिंचुकोवालनि नेनु ऎटुवंटि प्रयत्नं चेयकपोयिना, वाटिनि चूडकुंडा ऒक्क क्षणं कूडा नेनु उंडलेकपोतुन्नानु.
+</details>
 </details>
 </details>

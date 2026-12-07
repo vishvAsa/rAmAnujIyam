@@ -1,7 +1,6 @@
 +++
 title = "०५ वरुन्दाद वरुन्दवत्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१७ - ०५</summary>
 
 वरुन्दाद अरुन्दवत्त मलर्क्गतिरिऩ् सुडरुडम्बाय्,  
@@ -34,7 +33,7 @@ How can I describe your power?
 अप्रयत्नपूर्वकवाद \(सहजवाद\) अपरूपवाद तपस्सिन परिणामवाद प्रसरिसिरुव किरणगळुळ्ळ तेजोमयवाद देहवन्नुळ्ळवने, ऎन्दॆन्दिगू कुग्ग्द ज्ञानस्वरूपिये, मितियिल्लदन्तॆ परिपूर्णवागि व्यापिसिरुववने, मुन्दिन काल ईगिन काल मत्तु कळॆद कालवू आगि लोकगळन्नु ऒट्टागि \(ऎल्ल रीतियल्लू\) रक्षिसुववने, निन्न दिव्यकल्याणगुणगळन्नु ऎत्तलिन्द मुगिसलु \(पूर्तियागि\) प्रयत्निसलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निर्यत्नं किल कृच्छ्र-क्लृप्त-[[सुत पोलभ्यं|सु-तपो-लभ्यं]] विकासोज्ज्वलं
 भा-रूपं वपुर् आप्तवन् ! स्वयम् अति-ज्ञानाकृते ! सर्वतः ।
@@ -44,7 +43,10 @@ How can I describe your power?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-विश्वं नाभिसरोजमस्तकमिदं सत्यं विशालं तव श्रीशस्याम्युजकोमले वपुषि यच्चित्तं न बद्धात्य ! । नानादुर्मतसम्प विष्य मसि यद्विश्वं तनोषि स्व यं तस्मात्वां तुलसीप्रियं कमिदं विश्वं समाराधयेत्॥
+नैसर्गं हि तपः-फलं [[ति महज्योतिः|त्व् इति महज्-ज्योतिः]] परं ते तनुर्  
+ज्ञानं चापि निसर्ग-सिद्धम् अपरिच्छिन्नं विभु श्री-हरे ! ।  
+[[लोर्का|लोकान्]] पालयसि स्वयं हि सततं [[कालत्रयस्थच्युतः|काल-त्रय-स्थो ऽच्युतः]]  
+कल्याणानीह ते [[गणा९|गुणान्]] [[कथमं|कथम् अहं]] [[कार्त्सन सर्तये?|कार्त्स्न्येन सङ्कीर्तये ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,21 +196,91 @@ And future, how can I, your attributes fully relate?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मलर्- नाभिपद्मवन्नु, तलॆ-शिरस्थानदल्लि उळ्ळ, इ मा लम्-ई महाप्रपञ्चवु, र्नि माट्टु आय निन्न स्वरूपदल्लि सेरि रुव, मलर् पुरैयुम्- पुष्पदन्तॆ सुकुमारवाद, तिरुवुरुवम् दिव्य शरीरवन्नु, मन-मनस्सिनल्लि वैक्य-इडुवुदक्कॆ माट्टादे याकिलु - (अनादिकालदिन्द) शक्तियिल्लदॆ (सम्मतिसदॆ) इद्दरू, माट्टाद अयोग्यवाद, पलशमयवु मदि-नानामतगळल्लि बुद्धि प्रवृत्तियन्नु, कॊडुत्ताय्-नीनु उण्टुमाडिरुत्तीयॆ; नी-नीने, मलताय् माट्टॆ - विकसितवाद तुळसीदळगळल्लि, मनम् वै ताम् (पा॥ वैत्ताल्) मनस्सन्नु इट्टु भोगप्रसक्तनादॆ (प्रसक्त नादरॆ, मालम्-ई महालोकवु, वरुनादे - केशपडुवु दिल्लवो ? (मनम् वैताल् ऎन्दू पातान्तर.)
+**प्र॥** वरुण्णाद - प्रयास-साध्यवल्लद (स्वभाव-सिद्धवाद), अरु - [[अत्यन|अत्यन्त]] दुर्लभवाद, तवत्त - [[तर्पफलवॆम्बन्तॆ|तपः-फलवॆम्बन्तॆ]], मल‌कदिरि - [[विस्कृत|विस्तृत]] [[P236]] वाद प्रकाशवुळ्ळ, शडर् - तेजो-निधि-रूपवन्ने, उडन्नु आय् - मूर्तियागि उळ्ळवनागि, वरुण्णाद - स्वभाव-सिद्धवाद, इनमाय् - दिव्य-ज्ञानवुळ्ळवनागि, वरन्नु इनि - ऎल्लॆ इल्लदन्तॆ (अपरिच्छिन्नवागि), मुन्दु - सकल-वस्तुगळल्लियू, इयनाय् - वासमाडुववनागि, वरुम् कालम् - भविष्यत्-कालवू, निक काल - वर्तमान-कालवू, कम्मि कालम् - भूत-कालवू, आय् - आगि, उलकै - लोकगळन्नॆल्ला, ऒरुट्टु आक - एक-प्रकारवागिरुवन्तॆ, अळिप्पाय् - संरक्षिसुववने!, शीर् - (निन्न) कल्याण-गुणगळन्नु, ऎद्दु - ऎल्लि (हेगॆ), उल - [[पूर्ण नागि|पूर्णवागि]], ओदुव - हेळुवॆनु ? (हेळलारॆनु).
 
-ता॥ निन्न नाभिपद्मदिन्द उतवाद प्रपञ्चवॆल्लवू निन्न अति कोमलवाद दिव्यशरीरवन्नु स्मरिसलारदॆ इद्दरू, नाना दुर्मत गळल्लि बुद्धियु प्रवर्तिसुवन्तॆ नीने माडिरुत्तीयॆ. तुळसीप्रिय नाद नीनु भोगप्रसक्तनादरॆ ई लोकवु क्षेशपडुवुदिल्लवो ? ( निन्न सौरातिशयवु अत्यन्न भोग्यवागिरुवुदरिन्द ई अज्ञवाद लोकवु निन्नन्नु अनुभविसलारदॆ केशपडुवुदॆन्दु अनुतप्पिसुत्तारॆ.) (५) वरुनादवरु वत्त मल‌ कदिरि ९ शुडरुडवाय, वरुनाद नमाय, वरम्पि मुन्दियन्मार्, वरुष्कालव निकटकाल शिकालवायुलकै, ऒरुब्बाक वळिप्पाय, कीरुलक्कॆ वोदुवने 
-३ బిఱ 
-प्र॥ वरुण्णाद प्रयास साध्यवल्लद (स्वभावसिद्धवाद), अरु-- अत्यन दुर्लभवाद, तवत्त-तर्पफलवॆम्बन्तॆ, मल‌कदिरि- विस्कृत 
-236 
-तृतीय शतक, 
-वाद प्रकाशवुळ्ळ, शडर्- तेजोनिधिरूपवन्ने, उडन्नु आय् मूर्तियागि उळ्ळवनागि, वरुण्णाद स्वभावसिद्धवाद, इनमाय्- दिव्यज्ञानवुळ्ळवनागि, वरन्नु इनि-ऎल्लॆ इल्लदन्तॆ (अपरिच्छिन्नवागि), मुन्दु - सकलवस्तुगळल्लियू, इयनाय् - वासमाडुववनागि वरुम् कालम्-भविष्यत्कालवू निक काल-वर्तमानकालवू, कम्मि कालम्-भूतकालवू, आय्-आगि, उलकै-लोकगळन्नॆल्ला, ऒरुट्टु आक - एकप्रकारवागिरुवन्तॆ, अळिप्पाय्-संरक्षिसुववने !, शीर्-(निन्न) कल्याणगुणगळन्नु, ऎद्दु-ऎल्लि (हेगॆ), उल-पूर्ण नागि, ओदुव-हेळुवॆनु ? (हेळलारॆनु). 
-( सगार ॥ - 
-नैसर्गं हि तपःफलं ति महज्योतिः परं ते तनु- र्ज्ञानं चापि निसर्ग सिद्धमपरिच्छिन्नं विभु श्रीहरे ! । लोर्का पालयसि स्वयं हि सततं कालत्रयस्थच्युतः कल्याणानिह ते गणा९ कथमं कार्त्सन सर्तये? ॥ 
-ता॥ स्वभावसिद्धवाद तपः फलवॆम्बन्तॆ दिव्य तेजोमूर्तिया गियू, दिव्यज्ञाननिधियागियू, सकलवस्तुगळल्लिये अपरिच्छिन्नवा वागि व्यापिसिरुववनागियू, त्रिकालगळल्लू सर्वलोक संरक्षकनागियू इरुव निन्न कल्याणगुणगळन्नु नानु हेगॆ पूर्णवागि वर्णिसबल्लॆनु ? (निरवधिकमहिमनाद निन्न गुणगळन्नु यारु ताने सम्पूक्ष्मवागि वरि सबल्लरु? देवतॆगळू नित्यसूरिगळू कूड वर्णिसलाररॆन्दु भाववु.)
+**ता॥** स्वभाव-सिद्धवाद तपः-फलवॆम्बन्तॆ दिव्य-तेजो-मूर्तियागियू, दिव्य-ज्ञान-निधियागियू, [[सकलवस्तुगळल्लिये|सकल-वस्तुगळल्लियू]] [[अपरिच्छिन्नवा वागि|अपरिच्छिन्नवागि]] व्यापिसिरुववनागियू, त्रिकालगळल्लू सर्व-लोक-संरक्षकनागियू इरुव निन्न कल्याण-गुणगळन्नु नानु हेगॆ पूर्णवागि वर्णिसबल्लॆनु ? (निरवधिक-महिमनाद निन्न गुणगळन्नु यारु तानॆ [[सम्पूक्ष्मवागि|सम्पूर्णवागि]] [[वरि सबल्लरु|वर्णिसबल्लरु]]? देवतॆगळू नित्य-सूरिगळू कूड वर्णिसलाररॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding stanza (3-1-4) stands in isolation; in the midst of his enjoyment of Lord Aḻakar, the Āḻvār’s heart leapt towards the straying humanity and deplored their failure, rather their inability to feast on the exquisite charm of Aḻakar. This song has, therefore, to be studied in continuation of the third stanza where the Āḻvār had said” Oh, Kovindā, how can I describe your attributes?” The Lord rebuts the Āḻvār’s plea of inability, despite his supreme knowledge. Here then is the Āḻvār’s elucidation of his limitations, despite all that massive knowledge, dowered on him by the Lord whose glory, however, knows no bounds and cannot, therefore, be fully comprehended and expressed by any one. As a matter of fact, complete enumeration of the Lord’s glory, His auspicious traits etc, would be possible, only if they remained encompassed by known limits.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – emperumAn mercifully says “If the ignorant world does not speak, why don’t you speak?” AzhwAr replies “I cannot speak about you, who are having endless auspicious qualities and wealth”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “How can I comprehensively explain about you who are having such distinct greatness?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. Third pAsuram and this pAsuram are directly connected; in the fourth pAsuram, the loss to worldly people was highlighted by AzhwAr since he happened to think about it. emperumAn asks “Why are you saying ‘*gOvindhA paNburaikka mAttEnE*‘? Leave aside the loss to worldly people, since you are blessed with pristine knowledge by me, you are different from them (and much wiser) ; not only are you different from worldly people, you are also different from the residents of paramapadham; why don’t you speak about me?” and AzhwAr replies “you have bestowed pristine knowledge to me, but you have not converted yourself to be ‘limited’ \[i.e., emperumAn‘s greatness is unlimited and cannot be spoken comprehensively\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+varundhAdha – not attainable without great efforts  
+aru(m) – difficult to attain  
+thavaththa – to be said as the result of (such) penances  
+malar – blossomed  
+kadhirin – having rays  
+sudar – radiant  
+udambai – having as form  
+varundhAdha – natural instead of attaining through efforts  
+gyAnamAy – being the one which (such) knowledge  
+varambu – limit  
+inRi – not having  
+muzhudhu – all entities  
+iyanRAy – one who is residing  
+varungAlam nigazhkAlam kazhikAlamAy – being present in all times (future, present and past)  
+ulagai – world  
+orungAga – to stabilize  
+aLippAy – Oh one who protects!  
+sIr – qualities (which are there due to your natural radiance, radiance in your knowledge, omnipresence and protection)  
+engu – where (how)  
+ulakka – comprehensively  
+Odhuvan – can I speak?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who has radiant light with blossomed rays as his form – a form which is the most difficult to attain even as a result of penance and cannot be attained without great efforts; emperumAn who resides in all entities without any limits and has natural knowledge instead of knowledge acquired through self-efforts; emperumAn who exists in past, present and future times; Oh such emperumAn who stabilizes and protects the world! How can I comprehensively speak about your qualities (which are there due to your natural radiance, radiance in your knowledge, omnipresence and protection)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *varundhAdha* … – Is this beauty of his divine form explainable by me?
+- *varundhAdha arum thavaththa* – natural, radiant form of well-expanded rays. thava – abundance. As soon as people see the divine form, they will think “is this the result of great penance?” but once they immerse in it, they will realize “this is not acquired by any penance; but naturally gifted strength”.
+- *malar kadhirin sudar udambAy* – Having divine radiant form with clear rays. \[Like a diamond\] having removed the dirt, i.e., instead of being mixed with rajas (passion) and thamas (ignorance), this is pure sathvam (goodness), the form of infinite splendour. bhagavAn with the divine form which reveals his internal qualities clearly – unlike those bodies which are bound by karma \[in the mixed mode of sathvam, rajas, thamas\], his divine body is acquired by him based on his ichchA (desire) and thus is very pure. Our bodies are made of karma – some are made of pApam (sins), some are made of puNyam (virtues) and some are made of both puNyam and pApam. SrIvishNu purANam 5.1.50 “*na akAraNAth kAraNAdhvA kAraNAkAraNAnna cha*” is explained here. *akAraNam* – result \[variegated forms of matter\]; *kAraNam* – mUlaprakruthi (primordial matter – cause); *kAraNAkAraNam* – mahath etc (intermediary forms of matter which are both cause (for variegated forms) and effect (of primordial matter)) \[these are worldly elements, but bhagavAn‘s divine forms are made of spiritual elements and their purpose is explained further\]; *SarIra grahaNam vyApin* – you who are omnipresent, having the world itself as your body, assume these forms. *dharmathrANAya kEvalam* – your forms are like water-shelter (A place where water is provided for the thirsty persons) for the pleasure of those who long for your vision as said in thiruvAimozhi 8.5.2 “*kANa vArAy*” (please come here to see me). This is explained in jithanthE sthOthram 5 “… *na chAkAra: bhakthAnAm …*” (your nature, forms, ornaments, weapons etc are all for the pleasure of your devotees).
+- *varundhAdha gyAnamAy* – Being naturally omniscient instead of acquiring this knowledge by great penances or acquiring it by the blessing of some one else.
+- *varambu inRi muzhudhu iyanRAy* – You control everything without any limitation. It is natural for the owner to control everything that is owned by him.
+- *iyanRAy* – iyalugai means controlling. Being the owner, instead of staying elsewhere and overseeing it, he is present everywhere and protecting each entity \[by his presence as antharyAmi\].
+- *varungAlam* … – How is it possible for me to comprehensively explain the auspicious qualities of yours, protecting all the worlds in a stable manner, being the controller at all times (past, present and future)? First two lines explain the greatness of your divine forms. Subsequently your presence as the one who can visualize everything at once and you being the protector are explained. Among these what can I speak about comprehensively?
+</details>
 </details>
 </details>

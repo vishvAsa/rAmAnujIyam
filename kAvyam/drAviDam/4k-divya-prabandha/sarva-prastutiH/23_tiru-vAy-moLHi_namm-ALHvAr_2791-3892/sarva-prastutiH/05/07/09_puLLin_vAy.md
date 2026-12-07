@@ -1,7 +1,6 @@
 +++
 title = "०९ पुळ्ळिन् वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०७ - ०९</summary>
 
 पुळ्ळिऩ्वाय् पिळन्दाय्। मरुदिडै पोयिऩाय्।  
@@ -16,7 +15,7 @@ title = "०९ पुळ्ळिन् वाय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पक्षि-मुखं भिन्नवन्न् अर्जुन-मध्ये गतवन्न् ऋषभान् सप्त हिंसितवन् मम, वञ्चक-मायि-नीलमाणिक्य-कान्ते ।  
 वैशद्यवच् छ्रीमच्-चतुर्वेद-समर्थ-पूर्ण-शीतल-श्रीवरमङ्गलस्य,  
@@ -40,7 +39,7 @@ give me your grace so I may survive:
 पक्षिय बायन्नु सीळिदवने, अर्जुन वृक्षगळ नडुवॆ नुसुळिदवने, वञ्चकनाद आश्चर्यकारिये, श्रेष्ठवाद करिय माणिक्यद ज्योतिये, परिशुद्धवाद ज्ञानिगळू, पवित्रवाड नाल्कु वेदगळन्नु बल्लवरू तुम्बिरुव तम्पाद शिरीवरमङ्गैयल्लि नॆलसिरुव नन्न स्वामिये, ननगॆ उज्जीवनगॊळ्ळुवुदक्कॆ कृपॆमाडु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[बाकास्यस्य|बकास्यस्य]] प्रभेदिन् ! हत-वृष ! गतवन् ! अर्जुन-द्वन्द्व-मध्ये
 मत्-स्वामिन् ! वञ्चकात्यद्भुत-चरित ! महा-नील-माणिक्य-कान्ते ! ।
@@ -112,13 +111,13 @@ In the preceding song, the Āḻvār laid two charges at the Lord’s door, name
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "दुस्तर-पङ्के पातयसि" इति विभ्यतस् तव मया किं कर्तव्यम्? इत्यतः; शक्तः सन्निहितस् त्वं मम विरोधी निवर्त्य, त्वच्-चरणयोः कैङ्कर्यं [[दत्वाऽनुगृहाणेत्याह|दत्त्वा ऽनुगृहाण इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 पक्षि-मुखं भिन्नवन् — क्षुधिताः प्राग्-अन्न-दान-दिनानि गणयेयुर् यथा, तथा प्राग्-उपकार-प्रकारान् वदति । पक्षीत्यादि — बकासुर-निरसनं कृतवान्, यमलार्जुनौ चूर्णीकृतवान्, ऋषभान् सप्त चैक-ग्रहेण संबाधितवान् । मम [[वांचक्रमायिन|वञ्चक-मायिन्]] — कस्याप्य् अविदिताश्चर्य-चेष्टितवन्, तत् सर्वं मां ज्ञापयित्वा मां वशीकृतवान् । नीलमाणिक्य-कान्ते — नीला-देव्याः प्रतिबन्धकान् निवर्त्य तस्यै दत्तस्य विग्रहस्य वैलक्षण्यं मम ज्ञापितवान् । वैशद्यवद् इत्यादि — "रामस्य व्यवसायज्ञा लक्ष्मणस्य च धीमतः" (रा॰ सुं॰ १६.४) इत्य् उक्त-प्रकारेण, आश्रित-विषये त्वं मार्गम् उल्लङ्घसे चेत्, त्वाम् अपि शोधितुम् उपयुक्तेन वैशद्येन युक्तानां बहूनां वासस्थान-भूतो देशः । वैशद्यवत् — स्वेषां स्वेषां कानिचित् सन्ति चेत्, तान्य् अपहाय तस्य हस्तम् अवलोकयन्तस् तिष्ठन्ति । एतेषां चैतन्य-विनियोगो ऽयं किल । अशोकवनिकायाम् असहायं तिष्ठन्त्याः स्वामिन्या वैशद्यम् इव, आश्रयण-वेलायां श्रीविभीषण-सूरेर् वैशद्यम् इव च तेषां वैशद्यम् । "सुग्रीयं तांश् च सम्प्रेक्ष्य" (रा॰ यु॰ १७.१६) इत्य् उक्त-प्रकारेण — पीडयन्त्या अपि मातुर् मुखम् अवलोक्य तिष्ठन्ती प्रजेव, "बध्यताम्" (रा॰ यु॰ १७.२७) इति वदन्तं महाराजम्, ततो ऽपि क्रूरान् प्रधानांश् च सम्यग् अवलोक्य स्थितः ।
 
@@ -127,7 +126,7 @@ In the preceding song, the Āḻvār laid two charges at the Lord’s door, name
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दुस्तर दलदल में गिरने के भय से व्याकुल आप की मैं क्या सहायता करू ? सर्वेश्वर के इस प्रश्न पर श्रीसूरि कहते हैं कि - समर्थ एवं समीप विद्यमान आप, मेरे विरोधियों को हटाकर अपने श्रीचरणों का कैंकर्य प्रदान करने का अनुग्रह करें; यह भाव, इस गाथा से व्यक्त किया जा रहा है।
 
@@ -187,5 +186,144 @@ In the preceding song, the Āḻvār laid two charges at the Lord’s door, name
 13 
 588 
 पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says to emperumAn “You who have captivated me with your divine pastimes etc and accepted my service, and who have mercifully descended to sirIvaramangala nagar, should also mercifully fulfil my remaining desires”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says to emperumAn “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. emperumAn asks “What should I do to you who are fearing thinking ‘*arunjERRil vIzththi kaNdAy’ (*you have pushed me into this mud of samsAram (material realm) which is difficult to escape*)*“, AzhwAr says “You who are capable and present here, should remove my hurdles and mercifully engage me in service at your divine feet”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puLLin vAy piLandhAy – (implying his elimination of the connection with samsAram for his devotees) killing bakAsura  
+marudhu idai pOyinAy – killing yamaLa and arjuna (to imply his removal of pairs of sufferings)
+
+(to imply his destruction of seven states of existence like foetus state, toddler state, …, death)  
+Ezh erudhu – seven bulls  
+adarththa – killed  
+kaLLam – (in this manner, to have no one understand/know) confidential aspects  
+en – revealing to me  
+mAyavanE – being amazing person
+
+(as a result of removing these hurdles)  
+karu – blackish  
+mANikka – carbuncle’s (precious gem)  
+sudarE – having beautiful form shining like  
+theLLiyAr – having clarity (in being protected by emperumAn only)
+
+(cause for such clarity)  
+thiru – having the wealth that provides access to bhagavAn’s true nature etc  
+nAl – four  
+maRaigaL – the essence of vEdhams  
+vallAr – those who have them at their disposal  
+mali – living closely together  
+thaN – invigorating, not being affected by the heat of this material realm  
+sirIvaramangai – sirIvaramangai dhivyadhESam  
+uL – inside  
+irundha – mercifully present to let me enjoy you  
+endhAy – oh benefactor!  
+enakku – for me having no other refuge  
+uyyum – to uplift by attaining your divine feet  
+ARu – means  
+aruLAy – bestow on me mercifully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You (emperumAn), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle; oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puLLin vAy piLandhAy* – As a hungry person would recollect when he was fed by someone, AzhwAr is recollecting and saying emperumAn‘s previous assistance.
+- *puL* … – You killed bakAsura, changed yamaLArjunas to pieces, strangled the seven bulls together.
+- *en kaLLa mAyavanE* – You who are having amazing activities which cannot be comprehended by anyone, and revealed all those to me and captivated me.
+- *karu mAnikkach chudarE* – Oh one who eliminated nappinnaip pirAtti’s hurdles, bestowed your divine form to her and also manifested the distinguished nature of that form to me!
+- *theLLiyAr* … – As said in SrI rAmAyaNam 16.4 “*rAmasya vyavasAyagyA lakshmaNasyA dhImatha:*” (sIthA heard the opinion of lakshamaNa who is more knowledgeable than SrI rAma, and became pacified), this dhivyadhESam has many intelligent devotees who can correct you even if you are making some mistakes.
+- *theLLiyAr* – Those who are fully dependent on him, even when they themselves are capable. This is the purpose of their consciousness \[i.e., to be dependent on him\]. Their clarity of mind is the same as that of sIthAp pirAtti even when she was captured and placed alone in aSOka vanikAm and as that of SrI vibhIshaNAzhwAn while he was surrendering to SrI rAma. \[Explanation for the clarity of SrI vibhIshaNAzhwAn\] SrI vibhishaNAzhwAn was looking at sugrIva mahArAja and his angry assistants and was joyfully speaking to them as said in SrI rAmAyaNam yudhdha kANdam 17.9 “*sugrIvam thAmScha samprekshya*” (He spoke to sugrIva beautifully), while they were saying “*vadhyathAm*” (he (vibhIshaNa) deserves to be killed); this is similar to how a child will joyfully look at her mother’s face even though she may be scolding the child.
+- *thiru nAn maRaigaL vallAr* – Those who have understood the essence instead of running behind thousands of lines \[of SAsthram\]. Those who remain as said in iraNdAm thiruvandhAdhi 39 “*mAdhavan pEr solluvadhE Oththin surukku*” (the purpose of vEdham is to reveal the name of mAdhavan (SrIman nArAyaNan)).
+- *mali thaN* … – Oh my lord who is residing along with those intelligent devotees who are in abundance in the invigorating sirIvaramangai dhivyadhESam.
+- *aruLAy uyyumARu enakkE* – Look at me \[enakkE – for me who is tormented in this samsAram\], and you have to mercifully bestow me kainkaryam at your divine feet. kainkaryam (rendering service) and ujjIvanam (uplifting) are not two separate concepts for AzhwAr. If one does not have the urge \[to leave this samsAram\], it is implied that one does not have knowledge about emperumAn‘s distinguished greatness; if one is living comfortably in this samsAram, it is implied that one has not understood the inferior nature of this samsAram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr says to emperumAn “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
+
+*puLLin vAy piLandhAy! marudhidai pOyinAy! erudhEzh adarththa en *  
+*kaLLa mAyavanE! karu mANikkach chudarE!*  
+*theLLiyAr thiru nAn maRaigaL vallAr mali thaN sirIvaramangai*  
+*uL irundha endhAy! aruLAy uyyumARenakkE*
+
+You (emperumAn), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle. Oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। अडियार्गळिऩ् विरोदिगळैप् पोक्कुवदाले मिगवुम् ऒळिविडुबवऩाग इरुक्कुम् नी, नाऩ् उज्जीविक्कुम्बडि क्रुबैबण्णि अरुळवेण्डुम् ऎऩ्गिऱार्।
+
+*पुळ्ळिऩ् वाय् पिळन्दाय्! मरुदिडै पोयिऩाय्! ऎरुदेऴ् अडर्त्त ऎऩ् *  
+*कळ्ळ मायवऩे! करुमाणिक्कच् चुडरे!*  
+*तॆळ्ळियार् तिरुनाऩ्मऱैगळ् वल्लार् मलि तण् सिरीवरमङ्गै*  
+*उळ् इरुन्द ऎन्दाय्! अरुळाय् उय्युमाऱॆऩक्के*
+
+पगासुरऩै अऴित्तवऩाय् यमळार्जुऩ मरङ्गळै वीऴ्त्तियवऩाय् एऴु ऎरुदुगळैयुम् अऴिप्पवऩाय्, इप्पडि ऒरुवरुक्कुम् पुरियाद आऴमाऩ विषयङ्गळै ऎऩक्कुक् काट्टित्तन्द आच्चर्यबूदऩे! कऱुत्त माणिक्कत्तिऩ् सुडर्बोलेयिरुक्किऱ तिरुमेऩि अऴगैयुडैयवऩे! तॆळिवै उडैयवर्गळाय् पगवत् स्वरूबत्तैक् काट्टुम् श्रीयैयुडैय नाऩ्गु वेदङ्गळिऩ् तात्पर्यङ्गळुम् ताङ्गळिट्ट वऴक्काय् इरुप्पवर्गळ् मिगुदियाग वाऴ्क्कैयाले संसार ताबम् इल्लादबडि कुळिर्च्चियाऩ सिरीवरमङ्गैयिऩ् उळ्ळे ऎऩ्ऩै अऩुबविक्कच् चॆय्वदऱ्काग ऎऴुन्दरुळियिरुन्द उबगारगऩे! ऎऩक्कु उऩ् तिरुवडिगळिल् तॊण्डु सॆय्दु उज्जीविक्कुम् वऴियै क्रुबैबण्णियरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 9**  
+आऴ्वाररु हेळुत्तारॆ “नीनु बहळवागि हॊळॆयुत्तिद्दीय! निन्न वैरिगळन्नु कॊंदु, करुणॆयिंद नन्नन्नु मेलक्कॆत्तु “ ऎंदु हेळुत्तारॆ.  
+  
+***पुळ्ळिन् वाय् पिळन्दाय्! मरुदिडै पोयिनाय्! ऎरुदेऴ् अडर्त्त , ऎन्  
+कळ्ळ मायवने! करुमाणिक्क च्चुडरे!  
+तॆळ्ळियार् तिरु नान्मरैगळ् वल्लार् मलि तण् शिरीवर मङ्गै  
+उळ्, इरुन्द ऎन्दाय्! अरुळाय् उय्युमाऱु ऎनक्के॥***
+
+ऎंपॆरुमानरे! नीवु आश्चर्‍यकरवाद स्वरूप. अत्यंत रहस्यवाद संगतिगळन्नु नीवु बकासुर मत्तु यमळनन्नु मत्तु एळु ऎत्तुगळन्नु कॊल्लुवुदर मूलक बहिरंगपडिसिद्दीरि. कप्पाद रत्नदंतह बण्णदल्लि झगमगिसुव रूपवुळ्ळवरे! करुणॆयिंद पोषकरादंतह ऎंपॆरुमानर रूपदल्लि निंतिरुववरे! नानु आनंद हॊंदलु उत्तेजकवाद श्रीवरमंगल दिव्यदेशदल्लि निंतिरुववरे! अदु नाल्कु वेदगळ सारवन्नु अर्थैसिकॊंडु पंडितरादंतह जनगळिंद कूडिदॆ. अनेक सिरिगळिंद समृद्धगॊंडु भगवंतन निज स्वरूपवन्नु पडॆयलु समर्थवागिदॆ. ननगॆ बेरॆ यावुदे आश्रयविल्ल करुणॆयिंद ननगॆ निन्न दिव्य पादकमलगळन्नु तलुपुव मार्गवन्नु दयपालिसि, नन्नन्नु मेलक्कॆत्तु ऎंदु कळकळियिंद प्रार्थिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  “शत्रुवुलनु नाशनं चेयुट वलन अनंत सूर्युल तेजस्सुतो प्रकाशिस्तुन्न नीवु, दयतो नन्नु उद्धरिंचालि” अनि आळ्वारु भगवानुडिकि विन्नपिंचुकुंटुन्नारु.
+
+पुळ्ळिन् वाय्‌ पिळंदाय्‌ !  मरुदिडै पोयिनाय्‌ ! ऎरुदेळ्‌ अडर्‌त्त ऎन्‌  
+कळ्ळ मायवने !  करु माणिक्क च्चुडरे  
+तॆळ्ळियार्‌ तिरु नान्मऱैगळ्‌ वल्लार् मलि तण्‌ शिरीवरमंगै  
+उळ्‌ इरुंद ऎंदाय्‌ !  अरुळाय्‌ उय्युमाऱॆनक्के (9)
+
+अद्भुतमैन व्यक्तित्वमुन्न ओ ऎंबॆरुमान्! बकासुरुडिनि, यमळ, अर्जुन मरियु सप्त वृषभालनु (ऎद्दुलनु) वधिंचि रहस्यांशालनु वॆल्लडि चेसिनवाडा; अंदमैन नल्लनि माणिक्यमुवले मॆरिसे स्वरूपमु उन्नवाडा! नालुगु वेदाललो स्पष्टत मरियु नैपुण्यं उन्नवारु निवसिंचे सिरीवरमंगै दिव्य देशमुलो कॊलुवै उन्नवाडा! वेरे ए आश्रयं लेनि नाकु, नी दिव्य पादालनु पॊंदे उपायान्नि अनुग्रहिंचि नन्नु नीवु उद्धरिंचुमु.
+</details>
 </details>
 </details>

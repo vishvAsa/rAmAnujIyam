@@ -1,10 +1,9 @@
 +++
 title = "+१० उलहमुण्ड पॆरुमाया"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 अपि च विलपन उरु ददति न फलं
 प्रपदनम् इह सु-दृढम् अमित-फल-दम् ।
@@ -32,7 +31,7 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 पूर्वस्मिन् दशके – प्राप्य-वेषम् अन्यूनम् अवदत् ; अत्र दशके - प्रापक-वेषम् अन्यूनम् आह । पूर्वम् उपाय-प्रसङ्गे सत्य् अपि प्राप्य-प्रधानं भवति । अत्रोपेय-प्रसङ्गे सत्य् अपि प्रापक-प्रधानं भवति ।[^10_0_star]
 
@@ -68,7 +67,7 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में श्रीशठकोप सूरि ने भगवान् के प्राप्यस्वरूप का परि- पूर्ण रूप में वर्णन किया; अब इस दशक में प्रापक या उपायस्वरूप का वर्णन कर रहे हैं । पूर्वदशक, मूलमन्त्र के समान,
 उपेय या प्राप्यस्वरूप का प्रतिपादक है । जबकि यह दशक, चरमश्लोक के समान उपायस्वरूप का प्रतिपादक है । अचिन्त्यशक्ति वाले परमात्मा में, उपायत्व और उपेयत्व-
@@ -83,5 +82,110 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Āḻvār voiced forth, in deep anguish, his inordinate longing for communion with the Lord, so as to be audible to Him, right in Heaven. And yet, there has been no response from the Lord and the Āḻvār is, therefore, in a state of extreme mental distress and physical debility. He is, however, quick to realise that the Lord stands enshrined in holy Tiruvēṅkaṭam (Andhra Pradesh), the common meeting ground of the ‘Nitya Sūrīs’ (Eternal Heroes in Heaven), the ‘Nitya Samsārīs’ (worldlings), birds and beasts. At this holy centre, the Āḻvār seeks refuge at the feet of the Lord through the good offices of the Divine Mother, inseparably poised on His winsome chest, voicing forth his sole dependence on Him. In the first nine songs of this decad, the Āḻvār dwells upon the glory and grandeur of the Lord, the Great Saviour, and, in the tenth, he surrenders at His feet, the Sole Refuge. No doubt, the Āḻvār had surrendered himself earlier also at the feet of the Lord, enshrined in other Pilgrim centres, c.f. IV-9, V-7 and V-8, but there is as much difference between those and the one currently resorted to, as between ‘Tirumantram’ and ‘Dvayam While the holy conjunction of Mahālakṣmī, the Divine Mother and the Lord is but implicit in the former, it is explicit in the latter, as in this decad, vide tenth song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the tenth decad – AzhwAr who called out out of his great attachment, due to his sorrow which was caused by the greatness of emperumAn , determined “for the attainment of the result, there is no means other than the divine feet of emperumAn who is the refuge” and highlights the following aspects:
+
+1.  his quality of protecting the entire universe, which highlights him as the refuge 2.  his being with the very radiant instruments  which are focussed on eliminating the enemies without a trace 3.  the great experience caused by his relishable form and qualities 4.  his richness in causing harm to the enemies of the universe 5.  his effortless activities in protecting the devotees 6.  his being worshippable by even the greatly wise personalities 7.  his commonly and greatly relishable nature 8.  his being the caring refuge for even those who fiercely consider themselves to be lords 9.  his very enjoyable beautiful, physical features 10. his form of being the refuge
+
+Meditating upon these aspects of thiruvEngadamudaiyAn who is the refuge, AzhwAr performs proper and complete surrender towards him and completes this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad – AzhwAr explained the nature of the goal perfectly; in this decad, he explains the nature of the means perfectly; though there is discussion about the means in previous decad, the discussion about the goal is prominent in that; though there is discussion about the goal in this decad, discussion about the means is prominent. Previous decad is like thirumanthram \[which emphasises the goal\] and this decad is like charama SlOkam \[which emphasises the means\]. But aren’t both the means and the goal present in one \[bhagavAn\] \[why highlight separately\]? Yes – that is by his potency \[he remains both the means and the goal\]. But since both are individual states, they are to be highlighted individually only.
+
+AzhwAr became very depressed since emperumAn who is the protector of all, did not arrive even after AzhwAr cried loudly to be heard in paramapadham, with great sorrow. emperumAn is Sriya:pathi (lord of SrI mahAlakshmi), with no unfulfilled desires, with both \[material and spiritual\] realms as his wealth, with all auspicious qualities. As said in linga purANam “*vaikuNtEthu parElOkE SriyA sArdham jagathpathi: AsthE vishNurachinthyAthmA bhakthai: bhAgavathaissaha’* (In the most noble abode of vaikuNtam the lord of the world is present with SrIdhEvi nAchchiyAr; such vishNu is present there with devotees and followers) – sarvESvara while being in SrIvaikuNtam giving his audience to nithyasUris, thought “We should not be staying far away so that we are unreachable by many \[in the material realm\]” and mercifully incarnated as SrI rAma, krishNa et al and manifested his qualities and activities to those people who lived in those times. He also descended to thirumalA along with his consorts, for the benefit of the samsAris who are subsequent to the times of SrI rAma, krishNa et al, as the one who creates the taste \[towards him\] in them. Seeing that there is no restrictions based on the adhikAri (individual’s nature), kAlam (krutha yuga etc) and anga (ancillary steps before worshipping), and the sauSeelyam (simplicity) which makes emperumAn accessible easily, AzhwAr approaches thiruvEngadamudaiyAn through periya pirAttiyAr, highlights his own ananyagathithvam (lack of any other refuge) and surrenders unto emperumAn‘s divine feet and informs his firm faith.
+
+Even previously AzhwAr performed prapaththi (surrender) in many places; on those occasions as per the rule of “wherever the entity is, his qualities will follow”, lakshmI’s presence was highlighted; here, AzhwAr is expressing the same explicitly. Previous acts of surrender are like thirumanthram \[where SrI mahAlakshmi’s name is not explicitly present\]; this surrender is like dhvayam \[where SrI mahAlakshmi’s name is explicitly present\]. Though emperumAn’s relationship with SrI mahAlakshmi is known through the meaning of the words in thirumanthram, it is only in dhvayam that this is explained explicitly; this decad is similar to that.
+
+\[The different types of persons who surrender are explained here\] SrIvishNu purANam “*thAvadhArthis thathA vAnchA thAvan mOhas thathAsukham*” \[SlOkam is explained here. This SlOkam is similar to SrI bhagavath gIthA 7.16\]; *thAvadhArthi*: – Only goal is to redeem lost wealth; *thathAvAnchA* – Only desire is to attain inapt objects; *thAvan mOha:* – considering body and soul to be same; *thathAsukham* – Only those pleasures which are contradictory to that which is explained in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic). “*yAvannayAthi SaraNam thvAmaSEshAganASanam*” – aiSvaryam (worldly wealth), kaivalyam (eternal self-enjoyment) and hurdles for attaining kainkaryam to bhagavAn will all remain only until bhagavAn is reached. In this manner, AzhwAr considers that all his hurdles are removed and there is no shortcoming in having all his desires fulfilled,  surrenders at the divine feet of thiruvEngadamudaiyAn who is always present.
+
+Now, for surrender to fructify, one should surrender to the one who is the true refuge \[emperumAn being the refuge is explained by “*ulagam uNda peru vAyA*” etc\]; one should also be qualified to surrender \[AzhwAr being properly qualified person to surrender is explained by “*kula thol adiyEn*” etc\]. When surrendered to an unqualified person, it would even lead to slaying of the one who surrenders \[when dhaSaratha surrendered to paraSurAma, paraSurAma’s anger did not decrease but only increased\]. This being the case, as we see the act of surrendering being successful in some cases \[like the pigeon being protected by emperor Sibi, hunter being protected by pigeon and so on\], it is obvious that AzhwAr‘s surrender is successful here. Now, for the one who surrenders, he/she should also be truly having no other refuge; while surrendering, if it is not successful, one cannot say as \[SrI rAma said\] in SrI rAmAyaNam yudhdha kANdam 21.20 “*asamartham vijAnAthi*” (This \[king of\] ocean is treating my patience as inability) \[Such persons are not qualified to perform surrender. So, persons like AzhwArs are the real adhikAris for surrender\]. As emperumAn blessed AzhwAr with unblemished knowledge and devotion, subsequently \[when his desire to reach emperumAn was not fulfilled immediately\], he performed madal \[madal is the activity of crying out in public for a person to be accepted by him\] so that emperumAn will himself fulfil the desire. When the result is delayed, if one can seek other refuges, the surrender will not work for such persons \[like AzhwArs, one has to go to emperumAn only even in case of delays\]. As seen in SrI rAmAyaNam yudhdha kANdam 21-22 “*sAgaram SOshayishyAmi padhbhyAm yAnthu plavangamA*:” (I shall dry up the ocean. The army of monkeys can walk through the ocean bed), considering the ocean king’s delay as the reason, SrI rAma said “I will destroy the entity named water and will work with the other four elements” \[such persons do not qualify to perform surrender\].
+
+SrI rAmAyaNam yudhdha kANdam 21.20 is further explained here.
+
+*kshamayA hi samA yuktham* – The \[monkey\] elders were puzzled at SrI rAma thinking “He showed patience towards kaikEyi who took away his kingdom; but here he prayed to varuNa to cross the ocean and when he did not oblige, he became angry and started launching his arrow on the bow \[started binding varuNa’s hands and legs\]. Why is it like this?” (There is place for his mercy, but in this case it is not applicable.) \[kaikEyi was simply desirous of her son ruling the kingdom and did not think SrI rAma as incapable, but ocean king considered SrI rAma to be incapable\].
+
+\[But why did SrI rAma not become angry initially and wait for three days?\]
+
+My anger was subdued by my patience  \[initially\] when he did not come just as thArA surrendered to vAli and subdued him initially from killing sugrIva.
+
+*mAm* – as said in “*supthamaththakupithAnAm svabhAva gyAnam dhrushtam*” (Subsequent to sleeping, becoming mad and being angry, one will realise his true self), after being angered, he \[SrI rAma\] realised his heritage. He (varuNa) does not know that I \[SrI rAma\] am coming from a famous lineage, which does not seek help from others; he does not know that I am the son of dhaSaratha (suptha … – those who hid their nature, will reveal the same in dream state; SrI rAma too realised his regal heritage).
+
+*ayam* – varuNa was thinking about the vastness of the ocean considering it to be a mahOdhadhi (great ocean); he does not realise who is angry at him. *makarAlaya:* – He (varuNa) is thinking himself to be on a par with the emperor of ayOdhyA, kOsalA etc; he does not realise that it is just a fish pond.
+
+*asamartham vijAnAthi* – He does not realise that “I have reformed even those who were dishonest, and engaged them in service”.
+
+What is to be done now?
+
+*dhikkshamAm* – Now I don’t need patience. Should it not be used where it is applicable? Just like anger, I would put it to use when the time is right.
+
+How can a descendant of ikshvAku dynasty not show compassion?
+
+*IdhrusEjanE* – What is the use of it? Patience is not applicable here. For this ocean, the connection with rAvaNa et al on the other side has caused it to acquire their qualities.
+
+While AzhwAr explains the qualities of emperumAn who is the SaraNya (refuge) in the first nine pAsurams, he surrenders in the tenth pAsuram.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+  - Part 1
+  - Part 2
+  - Part 3
+  - Part 4
+  - Part 5
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+While performing surrender, one should highlight emperumAn’s divine auspicious qualities, one’s own lack of any other refuge and lack of engagement in other upAyams, and should surrender at the divine feet of emperumAn with the purushakAram (recommendation) of pirAtti. Such perfect surrender is beautifully performed by AzhwAr in this decad towards thiruvEngadamudaiyAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+सरणागदि सॆय्युम् कालत्तिल् ऎम्बॆरुमाऩुडैय तिरुक्कल्याण कुणङ्गळैच् चॊल्लिक्कॊण्डुम् नमक्कु वेऱु पुगलिल्लै ऎऩ्बदैयुम् वेऱु उबायङ्गळिल् अन्वयम् इल्लै ऎऩ्बदैयुम् सॊल्लि पिराट्टि पुरुषगारमाग ऎम्बॆरुमाऩ् तिरुवडिगळै अणुगवेण्डुम्। इदै आऴ्वार् इन्दप् पदिगत्तिल् तिरुवेङ्गडमुडैयाऩ् विषयत्तिल् मिगवुम् अऴगागच् चॆय्दु काट्टुगिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+शरणागतियागुव वेळॆयल्लि, यारॊब्बरु ऎंपॆरुमानर दिव्य कल्याण गुणगळन्नु अरितुकॊंडु अवुगळिगॆ महत्ववन्नु कॊडबेकु. हागॆये, तमगॆ यार आश्रयविल्लदे, बेरॆ यावुदे उपायविल्लदे, ऎंपॆरुमानर दिव्य पादकमलगळल्लि शरणागति हॊंदबेकु – पिराट्टिय शिफारस्सिनॊंदिगॆ(पुरुषकारम्) . अंतह ऒंदु सरियाद कट्टुनिट्टुगळॊंदिगॆ आळ्वाररु तिरुवेंगडमुडैयानर हत्तिर बहु सुंदरवागि ई पदिगॆयल्लि शरणागतियन्नु आचरिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+शरणागति चेयुनपुडु, भगवानुडिकि प्राधान्यत इस्तू वारि दिव्य मंगळ गुणालनु कीर्तिस्तू नॊक्किचॆप्पालि, उपायांतरमुलनु ऎंचुकोक मरे इतर आश्रयं लेक तम निस्सहायतनि नॊक्कि चूपिस्तू  पिराट्टि यॊक्क पुरुषाकारमु (शिफार्सु) तो भगवानुडि दिव्य चरणाल यंदु शरणागति चेयालि. अटुवंटि परिपूर्णमैन शरणागति  तिरुवेंगडमुडैयानुडि यंदु आळ्वारु ई पदिगमुलो चेशारु.
+</details>
 </details>
 </details>

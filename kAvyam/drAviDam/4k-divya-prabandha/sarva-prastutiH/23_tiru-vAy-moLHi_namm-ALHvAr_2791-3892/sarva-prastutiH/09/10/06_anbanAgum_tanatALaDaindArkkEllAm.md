@@ -1,7 +1,6 @@
 +++
 title = "०६ अन्बनागुम् तनताळडैन्दार्क्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७७ - ०६</summary>
 
 अन्बनागुम् तनताळडैन्दार्क्कॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०६ अन्बनागुम् तनताळडैन्दा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनुरक्तो भवेत् स्व-चरण-समाश्रितानां सर्वेषाम्, शोण-हेम-देह-हिरण्योदर-विदारकः । समीचीन-स्वर्ण-निर्मित-प्राकार-परिवृत-श्रीकृष्णपुरे, आदरवान् नित्यं स्वस्य सत्यानां सत्यः । ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ that was as strong as pure gold.
 तन्नपादगळन्ने मोक्षक्कॆ उपायवॆन्दु आश्रयिसिदवरिगॆ स्नेहितनागियू, अवर विषयद ल्लि तानू निजवाद प्रेममळ्ळवनागियू इरुत्तानॆस्वामि. हॊन्निनिन्द अलङ्कृतवाद प्राकारग ळुळ्ळ तिरुक्कण्णपुरदल्लि नॆलॆसिरुव स्वामियु, इदे अश्रितरिगॆ रक्षणॆ नीडलु तक्कुदाद स्थळम ऎन्दु चिन्तिसि, अल्ले बन्दु विराजमाननागिरुवनु. आश्रितर विरोधिगळन्नु ऎन्दु सहिसदे अवरिन्द तन्न शरणागतरन्नु रक्षिसलु, हिन्दॆ प्रह्लादनन्नु हिरण्यकशिपुविनिन्द रक्षिसलु बङ्गारद बण्णमळ्ळ अवन शरीरवन्नु सीळिकॊन्दवनू अवने. अवनन्नु आश्रयिसि” ऎन्दु आऴ्वाररु नमगॆ भरवसॆ नीडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-भीरूणां कृते "आकाशोत्सार्यतुल-वरण-व्याप्तिमत्-कृष्ण-पुर्यां" इति पाठः ॥
 \* अत्र यति-भङ्ग-भीरूणां कृते "रक्षा-दक्षोद्वरण-वृतिमत्-श्री-लसत्-कृष्ण-पुर्यां" इति पाठः ।
@@ -89,13 +88,13 @@ Truly loves those that bear true love unto Him.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 स्वम् आश्रयतां प्रतिबन्धकानि निवर्त्य तेष्व् अतीव स्नेही भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[P517]]  
 अनुरक्तो भवेत् — स्व-श्री-चरणाव् एवोपायत्वेनाश्रितानां, “शरणागत-वत्सलः”[^10_6_1] इत्य् उक्त-प्रकारेण तेषां दोषो यथा न भासेत तथा व्यामुग्धो भवेत् ; “दोषो यद्यपि तस्य स्यात्”[^10_6_2] । अस्य विरोधी किं कुर्यात् ? इति चेत्, प्रह्लादस्य विरोधिना अनुभूतम् अनुभवेत् । हिरण्य-नामकस्यासुरस्य शरीरम् अनायासेन विदीर्णवान् । समीचीन-स्वर्ण-निर्मित-प्राकार — समीचीनेन स्वर्णेन निर्मित-प्राकारेत्य् अर्थः । “समीचीन-स्वर्णे” त्यनेन — अतिस्पृहणीयतोच्यत इति वा, तादृश-प्राकारेत्य् अर्थः । श्रीकृष्णपुर आदरवान् — “आश्रित-रक्षणस्य समुचितो देशः” इति यत्रादरं कृत्वा वर्तते । नित्यं स्वस्य सत्यानां सत्यः — स्व-विषये ऽनन्य-प्रयोजनत्वेन वर्तमानानां विषये, स्वयम् अपि सर्वदा ऽविशेषेणानन्य-प्रयोजनस् तिष्ठेत् । स्वस्मिन् मित्र-भाववतां “न त्यजेयम्” (पेरियतिरु अं॰ ३५) इति स्थाता सः ॥ ६ ॥
@@ -106,7 +105,7 @@ Truly loves those that bear true love unto Him.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर अपना आश्रय लेने वालों के विघ्नों को दूर करके उनके विषय में अत्यन्त अनुरक्त हो जाते हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -161,5 +160,125 @@ Truly loves those that bear true love unto Him.
 \(i\) Whosoever takes refuge at the Lord’s feet is tended by Him with the same loving care, without distinction of high and low.
 
 \(ii\) It was young Prahlādā’s great devotion unto the Lord, that made Him shed His enormous grace on him, despite his belonging to the Rākṣasa clan, and slay his dastardly sire, Avuṇan (Hiraṇya). The Lord loves His devotees even more dearly than they love Him and He has lovingly chosen Tirukkaṇṇapuram, as His abode, wherein He exhibits this great trait. The Āḻvār, therefore, calls upon people to worship Him at this holy centre, with unflinching devotion, devoid of selfish ends.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thana thAL adaindhArkku ellAm – for those who surrendered unto his divine feet  
+anban Agum –  being with ultimate vAthsalyam (motherly forbearance)  
+sem – reddish  
+pon – like gold  
+Agaththu – having form  
+avuNan – hiraNya, the demon’s  
+udal – body  
+kINdavan – one who effortlessly tore apart
+
+(to eliminate such enemies of devotees and accept their service)  
+nan pon – by pure gold  
+Eyndha – made  
+madhiL sUzh – surrounded by fort  
+thirukkaNNapuraththu – in thirukkaNNapuram  
+anban – one who desirously resides  
+than meyyarkku – for those who consider emperumAn as the ultimate goal  
+nALum – always  
+meyyan – (he too, towards them) will consider them as the ultimate goal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being with ultimate vAthsalyam for those who surrendered unto his divine feet, who effortlessly tore the body of hiraNya, the demon who was having reddish gold like form, is desirously residing in thirukkaNNapuram which is surrounded by fort made of pure gold. For those who consider emperumAn as the ultimate goal, he will always consider them as his ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anban …* – For those who hold his divine feet as the means, as said in SrI rAmAyaNam sundhara kANdam 21.20 “*SaraNAgatha vathsala:*” (sIthA says – SrI rAma shows motherly love towards those who surrender unto him), he will have great love towards them where he will not see their faults; SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi thasya syAth’* (Even if faults are there in him, let them be). What does he do to their hurdles? They will see the same fate as prahlAdha’s hurdles. One who effortlessly tore apart the body of the demon, hiraNya.
+- *nan pon Eyndha madhiL* – Fort made of pure gold; attractive fort.
+- *thirukkaNNapuraththu anban* – The abode where he resides thinking “this is the apt place to protect my devotees”.
+- *nALum thana meyyarkku meyyanE* – For those who are ananyaprayOjana (not having any expectation other than kainkaryam) towards him, he too remains ananyaprayOjana (not having any expecation other than being with them). For those who have friendly attitude \[even if it is superficial\], he will remain as said in SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. AzhwAr says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+
+*anbanAgum thana thAL adaindhArkkellAm*  
+*sembon Agaththu avuNan udal kINdavan*  
+*nanpon Eyndha madhiL sUzh thirukkaNNapuraththu*  
+*anban nALum thana meyyarkku meyyanE*
+
+emperumAn being with ultimate vAthsalyam for those who surrendered unto his divine feet, who effortlessly tore the body of hiraNya, the demon who was having reddish gold like form, is desirously residing in thirukkaNNapuram which is surrounded by fort made of pure gold. For those who consider emperumAn as the ultimate goal, he will always consider them as his ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। प्रह्लादऩुडैय पगवत् अऩुबवत्तुक्कुत् तडैयाग इरुन्द हिरण्यऩैप् पिळन्दवऩ्, तऩ् पक्कल् उयर्न्द प्रेमत्तै उडैयवर्गळुक्कु उयर्न्द प्रयोजऩमाग इरुप्पाऩ्।
+
+*अऩ्बऩागुम् तऩ ताळ् अडैन्दार्क्कॆल्लाम्*  
+*सॆम्बॊऩ् आगत्तु अवुणऩ् उडल् कीण्डवऩ्*  
+*नऩ्बॊऩ् एय्न्द मदिळ् सूऴ् तिरुक्कण्णबुरत्तु*  
+*अऩ्बऩ् नाळुम् तऩ मॆय्यर्क्कु मॆय्यऩे*
+
+तऩ् तिरुवडिगळै आच्रयित्तवर्गळुक्कॆल्लाम् ऎल्लैयिल्लाद वात्सल्यत्तै उडैयवऩाय् सिवन्द पॊऩ्बोलेयिरुक्किऱ वडिवैयुडैय हिरण्यासुरऩुडैय सरीरत्तैप् पिळन्दवऩाय् नल्ल पॊऩ्ऩाले सॆय्यप्पट्ट मदिळ्सूऴ्न्द तिरुक्कण्णबुरत्तिले विरुम्बि वाऴ्बवऩ् तऩ्ऩैये उयर्न्द कुऱिक्कोळाय् उडैयवर्गळुक्कु ऎप्पॊऴुदुम् अवर्गळैये उयर्न्द कुऱिक्कोळाय् उडैयवऩाय् इरुप्पाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ तिरुक्कण्णपुरदल्लिरुव ऎंपॆरुमानरु तम्मन्नु शरणागतियादवर तॊंदरॆगळन्नु निवारिसि , अवर बग्गॆ अक्करॆयन्नु हॊंदुत्तारॆ.”  
+***अन्बनागुम् तनताळ् अडैन्दार्क्कॆल्लाम्,  
+शॆम्बॊन् आगत्तु अवुणन् उडल् कीण्डवन्,  
+नन्‍पॊन् एय्‍न्द मदिळ् शूऴ् तिरुक्कण्णपुरत्तु  
+अन्बन्, नाळुम् तनमॆय्यर्क्कु मॆय्यने ॥***  
+  
+ऎंपॆरुमानरु तम्म दिव्य पादगळन्नु शरणादवर मेलॆ तावु अमित वात्सल्यकारकरागि अप्पट चिन्नदिंद कट्टिद कोटॆयल्लिरुव तिरुक्कण्णपुरदल्लि तम्म इच्छानुसारवागि वासवागिद्दारॆ. अवरु प्रयत्नवे माडदे , राक्षसनाद कॆंपाद चिन्नदंतॆ बण्णवन्नु हॊंदिद्द हिरण्यन देहवन्नु बगॆदिद्दारॆ. यारु ऎंपॆरुमानरन्ने अंतिम गुरियागि नॆनॆयुत्तारो, अवरन्नु ऎंपॆरुमानरु तम्म अंतिम गुरियागि परिगणिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** “तिरुक्कण्णपुरंलोनि भगवानुडु तनकु शरणागतुलैन वारि अड्डंकुलनु तॊलगिस्तारु मरियु वारि पट्ल आप्यायततो उंटारु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
+
+अन्बनागुं तन ताळ्‌ अडैंदार्कॆल्लां  
+शॆंपॊनागत्तु अवुणनुडल्‌ कींडवन्  
+नन्‌ पॊनेय्‌ंद मदिळ्‌ शूळ् तिरुक्कण्णपुर  
+त्तन्बन् नाळुं तन मॆय्यर्कु मॆय्यने
+
+ऎर्रटि बंगारपु वर्णमुतो उन्न ‘हिरण्य’ राक्षसुडि देहान्नि सुनायासमुगा चील्चिन भगवानुडु, तन दिव्य पादालकु शरणागति चेसिनवारि पट्ल गॊप्प वात्सल्यमुतो, मेलिमि बंगारमुतो कट्टबड्ड कोटलतो चुट्टुमुट्टबडिन उन्न तिरुक्कण्णपुरंलो ऎंतो प्रीतितो निवासुडै उन्नाडु. भगवानुडे मन अंतिम लक्ष्यंगा भाविंचेवारिकि, नित्यमू अतडु वारिनि तन अंतिम लक्ष्यंगा भाविस्तारु.
+</details>
 </details>
 </details>

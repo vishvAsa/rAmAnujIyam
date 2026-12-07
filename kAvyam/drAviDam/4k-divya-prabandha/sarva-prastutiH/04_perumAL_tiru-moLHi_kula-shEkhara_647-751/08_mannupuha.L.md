@@ -2,7 +2,28 @@
 title = "०८ मन्नुपुहऴ् क्कौसलै"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+**pravESam (Introduction)**
+
+Is it that AzhwAr had lost the enjoyment of only krishNAvathAram just like dhEvaki? \[7^(th) decad\] He feels that he had lost the enjoyment of SrI rAmAvathAram too, which SrI kayusalyA \[SrI rAma’s mother\] had enjoyed. In order to overcome that deficiency, AzhwAr enjoys the way kausalyA had sung lullaby for SrI rAma, in thirukkaNNapuram dhivyadhESam, in this decad.
+
+- pAsuram 8.1
+- pAsuram 8.2
+- pAsuram 8.3
+- pAsuram 8.4
+- pAsuram 8.5
+- pAsuram 8.6
+- pAsuram 8.7
+- pAsuram 8.8
+- pAsuram 8.9
+- pAsuram 8.10
+- pAsuram 8.11
+
+We will take up the first pAsuram of this decad, next.
+</details>
 
 ## ०१ मन्नुपुहऴ् क्कौसलै
 
@@ -122,6 +143,51 @@ mannupukazh kowsalaithan maNivayiRu vaaytthavanE thennilangai kOnmudikaL sinthuv
 कीऴ् इरण्डु तिरुमॊऴिगळिल् किरुष्णावदारत्तिल् ईडुबट्ट आऴ्वार्, उडऩे श्री रामावदारत्तिल् मऩञ्जॆल्लप् पॆऱ्‌ऱवराय्, अव्ववदारत्तिल् कौसल्यै पॆऱ्‌ऱ पेऱ्‌ऱैक् करुदि, अवळ् अव्विरामबिराऩैत् तॊट्टिलुलिट्टुत् तालाट्टुक् कूऱिऩ मुगत्ताल् इत्तिरुमॊऴि अरुळिच् चॆय्गिऱार्। इव्वनुबवम् इवर्क्कुत् तिरुक्कण्णबुरत् तॆम् पॆरुमाऩ् विषयत्तिले सॆल्लुगिऱदु। "सर्वेच्वाऩैप् पिळ्ळैयागप् पॆऱ्‌ऱाळ्" ऎऩ्ऱ निलै निऩ्ऱ पुगऴैबुडैयळाऩ कौसल्यैयिऩ् तिरुवयिऱ्‌ऱिल् तोऩ्ऱिऩवऩे! इलङ्गैक् किऱैवऩाऩ इरावणऩुडैय मुडिगळ् पत्तुम् सिदऱुम्बडि सॆय्दरुळिऩवऩे! साच्वदमाय् विलक्षणमाऩ मदिळ्गळाले सूऴप्पॆऱ्‌ऱ तिरुक्कण्णबुरत्तिल् ऎऩ् नॆञ्जैक् कवरुम्बडियाऩ वडिवऴगुडऩ् ऎऴुन्दरुळियिरुप्पवऩे तेवर्गळुडैय अम्रुदम् पोले उप्पुच्चारयिरुक्कै यऩ्ऱिये ऎऩक्कुप् परमबोक्पमाऩ अम्रुदमा यिरुप्पवऩे! रगुगुल तिलगऩे। तालेलो। इदिल्, मुदलडियाल् अवदारमुम्, इरण्डामडियाल् अवदार प्रयोजनमुम् सॊल्लप्पट्टऩ वॆऩ्ग। “सहिदेवै:॥॥सनादन:” कणबुरम् - कण्णबुरम् ऎऩ्बदऩ् तॊगुत्तल्, तिरुक्कण्णबुरम् ऎऩ्ऩुम् इत्तिव्यदेसम् सोऴनाट्टुत् तिरुप्पदिगळ् नाऱ्‌पदिल् ऒऩ्ऱु। इत्तलत्तिल् सौरिराजप्पॆरुमाळ् मिगवुम् वरप्रसादि ऎऩ्बदु प्रसित्तम्। नम्माऴ्वार्, तिरुमङ्गैयाऴ्वार्, पॆरियाऴ्वार्, आण्डाळ्, कुलसेगराऴ्वर् आगिय ऐवर्गळाल् मङ्गळासासनञ् जॆय्यप्पॆऱ्‌ऱ सिऱन्द तिव्यदेसम् इदु। तालेलो - वळर्बिळ्ळैत् तॊट्टिलिले वळर्त्तिक् कण्वळरप् पण्णुगैक्कागच् चीराट्टित् तालाट्टुदल्; ताल् - नाक्कु; तमिऴिल् तॊण्णाऱ्‌ऱाऱु वगैप् पिरबन्दङ्गळुळ् ऒऩ्ऱागिय पिळ्ळैत्तमिऴिल् इत्तालाट्टै ऎट्टाम् मादत्तिऱ्‌ कूऱुवदु कविमरबु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mannu pugazh* – having stable greatness  
+*kausalai than* – kausalai’s  
+*maNi vayiRu* – in beautiful stomach  
+*vAyththavanE* – one who divinefully incarnated as the son!  
+*then ilangaik kOn* – rAvaNa, the lord of lankA on the southern side, his  
+*mudigaL* – ten heads  
+*sindhuviththAy* – (with arrows) one who scattered!  
+*sem pon sEr* – made with pure gold  
+*kanni* – indestructible  
+*nal* – being beautiful  
+*mA* – being huge  
+*madhiL* – made with compound walls  
+*pudai sUzh­* – surrounded on all sides  
+*kaNapuraththu* – mercifully taken residence in thirukkaNNapuram  
+*en karumaNiyE* – being like the black pupil of my eye!  
+*ennudaiya innamudhE* – one who is like sweet ambrosia for me!  
+*irAgavanE*– Oh SrI rAma!  
+*thAlElO* – lullaby, to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who incarnated as the divine son of kausalyA, who has firm greatness, in her beautiful stomach! Oh one who scattered the ten heads of rAvaNa, the lord of lankA on the southern side, with your arrows! Oh one who is like the pupil of my eye, who has mercifully taken residence in thirukkaNNapuram, which is surrounded by huge compound walls, which are indestructible, beautiful and made with pure gold! Oh one who is like the sweet ambrosia for me! Oh SrI rAma! \[My\] lullaby to you \[for you to sleep well\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mannu pugazh kausalai than maNi vayiRu vAyththavanE** – kausalai had the firm greatness of having emperumAn, who is the controller of all the worlds, as her son. Oh one who was born in the beautiful stomach of such kausalai!
+
+**then ilangaikkOn mudigaL sindhuviththAy** – Oh one who scattered the ten heads of rAvaNa, who was the lord of lankA, with arrows! Since the main purpose of incarnating as SrI rAma was to annihilate rAvaNa, AzhwAr mentions destruction of rAvaNa soon after mentioning SrI rAma’s incarnation.
+
+**sem pon sEr kanni nan mAmadhiL pudai sUzh kaNapuraththu en karu maNiyE** – being made of most eminent gold, being indestructible, being beautiful, the huge compound walls surround thirukkaNNapuram, the dhivyadhESam where SrI rAma has taken residence mercifully. Oh one who is the pupil of my eye and who conducts me! *kanni* refers to the quality of being indestructible.
+
+**ennudaiya innamudhE** – Oh one who is like ambrosia for my eyes and subsistence, instead of the nectar for celestial entities which was just the essence of salty water!
+
+**irAgavanE thAlElO** – AzhwAr says that rAghavan \[SrI rAma\], who incarnated in the great clan of raghu, is his ambrosia, unlike the nectar of celestial entities which was without any essence.
+
+We will take up the 2nd pAsuram of thisdecad, next.
+</details>
+</details>
 </details>
 ## ०२ पुण्डरीक मलरतन्
 
@@ -232,6 +298,53 @@ O Raghava, thālelo: thālelo:
 तिरुनाबिक् कमलत्तिले उलगत्तै यॆल्लाम् स्रुष्टित्तवऩे! ऎऩ्ऱदु - "उय्य वुलगुबडैक्क वेण्डि उन्दियिल् तोऱ्‌ऱिऩाय् नाऩ् मुगऩै" ऎऩ्ऱबडि। ताडगै - सुगेदु वॆऩ्ऩुम् यक्षऩदु मगळ्; सुन्दऩॆऩ्बवऩदु मऩैवि; आयिरम् याऩै वलिमै कॊण्डवळ्। कणवऩ् अगस्त्य महामुऩियिऩ् कोबाक्निक्कु इलक्कागिच् चाम्बराऩदै अऱिन्द इवळ् तऩ् पुत्तिरर्गळागिय सुबाहु मारीसर्गळुडऩे अम्मुऩिवऩै ऎदिर्त्तुच् चॆऩ्ऱ पॊऴुदु अवऩिट्ट साबत्ताल् तऩ् मक्कळोडु इराक्कदत् तऩ्मै यडैन्दऩळ्: पिऩ्बु मुऩिवर्गळुडैय यागादिगळैक् कॆडुक्किऩ्ऱ इवर्गळै अऴित्तुत् तऩ् वेळ्वियैक् काक्कुम् पॊरुट्टु विच्वामित्र मुऩिवऩ् तसरद सक्रवर्त्तियिऩिडम् अनुमदि पॆऱ्‌ऱु इळम्बिरायमुडैय इरामबिराऩै लष्मणऩोडु अऴैत्तुक् कॊण्डु पोऩ पॊऴुदु अम्मुऩिवऩाच्रमत्तुक्कुच् चॆल्लुम् वऴियिडैये वन्दु ऎदिर्त्त ताडगैयै श्रीरामऩ् मुऩिवऩदु कट्टळैप्पडि पॆण्णॆऩ्ऱु पारामऱ्‌ पोर् सॆय्दु कॊऩ्ऱऩऩ्। सेविप्पवर्गळऩैवरुम् तमदु नॆञ्जैत् ताङ्गळे इसैन्दु समर्प्पिक्क वेण्डुम्बडियाऩ ऒप्पुयर्वऱ्‌ऱ अऴगुडैयवऩ् सौरिराजऩ् ऎऩ्बदु मूऩ्ऱामडियिऩ् करुत्तु। पुण्डरिगम् - वडसॊल् विगारम्, पुवऩि - पुवनम्। ताडगै - ताडगा, उरम् – उरस्। तिसै – तिसा इरागवऩ् - रागवऩ्; रगु महाराजऩदु वंसत्तिल् अवदरित्तवऩ् ऎऩ्ऱु पॊरुळ्: वडमॊऴित् तत्तिदान्दनामम्। अन्द रगुमहाराजऩ् मिक्क वीरमुम् कॊडैयु मुडैयवऩादलाल् इरामबिराऩै अवऩ् सम्बन्दमाऩ पॆयराऱ्‌ कुऱित्तारॆऩ्ग। तिलीबऩ्, सगु, अजऩ्, तसरदऩ्, इरामऩ् - ऎऩप् परम्बरै अऱिग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby in this pAsuram for emperumAn who created all the worlds in his divine lotus-like navel and who incarnated as SrI rAma and annihilated demon thAtakA.
+
+*puNdariga malar adhanmEl buvaniyellAm padaiththavanE*!  
+*thiNdiRalAL thAdagai than uram uruvach chilai vaLaiththAy*!  
+*kaNdavar tham manam vazhangum kaNapuraththen karumaNiyE*!  
+*eNdisaiyum ALudaiyAy*! *irAgavanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*puNdarigam malar adhan mEl* – (appeared on the divine navel) atop lotus flower (creating brahmA and through him)  
+*buvani ellAm padaiththavanE* – Oh one who created all the worlds!  
+*thiN thiRalAL thAdagai than* – thAtakA, (the demon woman) who had firm strength  
+*uram uruva* – to pierce her chest  
+*silai vaLaiththAy* – Oh one who shot the arrow by drawing the bow!  
+*kaNdavar* – those who worshipped  
+*tham manam vazhangum* – being appropriate for them to voluntarily give their minds  
+*kaNapuraththu en karu maNiyE* – Oh my bluish gem who has mercifully come to thirukkaNNapuram!  
+*eN dhisaiyum* – those who are in all eight directions  
+*AL udaiyAy* – Oh one who has made them as your servitors!  
+*irAghavanE* – Oh SrI rAma!  
+*thAlElO* – lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who created all the worlds through your lotus-like, divine navel! Oh one who drew the bow and shot the arrow to pierce the chest of the strong demon, thAtakA! Oh one who is my bluish gemstone and who has come mercifully to thiukkaNNapuram where those who you, willingly give up their minds to you! Oh one who has made the people in the eight directions to be your servitors! Oh SrI rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**puNdariga malar adhan mEl buvani ellAm padaiththavanE** – Oh one who created brahmA in your lotus-like, divine navel and remaining within him, one who created all the worlds!
+
+**thiN thiRalAL thAdagai than uram uruvach chilai vaLaiththAy** – AzhwAr talks about how emperumAn, instead of merely creating the world and leaving at that, removed demons such as thAtakA et al, just as a farmer, besides cultivating the crop, removes the weeds too. Reference to thAtakA holds equally for other demons such as subhAhu et al. Oh one who drew the bow and shot an arrow to pierce the firm chest of thAtakA!
+
+**kaNdavar tham manam vazhangum kaNapuraththu en karumaNiyE** – Oh one who stands in thirukkaNNapuram like a bluish gemstone such that those who come to worship you, give up voluntarily, their minds to you!
+
+**eNdhisaiyum ALudaiyAy irAgavanE thAlElO** – Oh one who stands such that even those who came after this rAmAvathAram could come from all eight directions and worship! Lullaby to you.
+
+We will consider the 3rd pAsuram of this decad, next.
+</details>
+</details>
 </details>
 ## ०३ कॊङ्गुमलि करुङ्गुऴलाळ्
 
@@ -340,6 +453,61 @@ Kannapuraththu karumaNi (Thanks: Sri Venkat of srivaishnavam.com)
 कौसलै-कौसला; कोसल तेसत्तु अरसऩदु मगळॆऩ्ऱु पॊरुळ् पडुम्: वडमॊऴित् तत्तिदान्दनामम्; [तत्तिदान्द नाममावदु - ऒरु वडसॊल् सिऱिदु माऱित् तऩ्ऩोडु सम्बन्दमुडैय पॊरुळैयावदु तऩ् पॊरुळैयेयावदु उणर्त्तुवदु।) उत्तर कोसलम् तक्षिण कोसलम् ऎऩ्ऱ इरण्डिल्, तक्षिण कोसलत्तु अरसऩ् मगळ् इवळ्। (उत्तर कोसलम् - तसरदऩ् इरुक्कुमिडम्।) इप्पाट्टिल् "कोसलैदऩ्” ऎऩ्ऱुम् पाडमाम्। कुलम् - सिऱप्पु मदलाय् - ' मदलै' ऎऩ्बदऩ् ईऱु तिरिन्दविळि: पिळ्ळाय् ऎऩ्बदु पोल। (तङ्गुबॆरुम् पुगऴ्च्चऩगऩ् ) मिदिला नगरत्तरसऩाऩ जनग महाराजऩ् याज्ञवल्क्यरिडम् वेदान्द स्रवणम् सॆय्दु कॊण्डु पोरुङ्गालत्तिल् याज्ञवल्क्यर् जऩगर् मीदु मिक्क कौरवबुत्ति पाराट्टियिरुन्ददिल् पॊऱामै कॊण्ड पल पेर्गळुक्कु जऩगरुडैय वैभवत्तै नऩ्गु विळक्कुदऱ्‌ पॊरुट्टु तमदु अन्दरङ्ग सुष्य रॊरुवर्क्कु एदो ऒरु रहस्यञ् जॊल्लि अव्वाऱु सॆय्युम्बडि कट्टळैयिड, जऩगरुम् मऱ्‌ऱुम् पल मुऩिवर्गळुम् वेदान्द च्रवणञ् जॆय्दु कॊण्डिरुक्कैयिल्, मुऱ्‌कूऱिय सिष्यर् तमदु कुरुविऩ् कट्टळैयै अनुसरित्तु 'मिदिला पुरि तीप्पऱ्‌ऱि यॆरिन्दु पोगिऩ्ऱदु' ऎऩ्ऱु कूच्चलिड, अव्विड मिरुन्दवर्गळऩैवरुम् पयप्रान्दि कॊण्डवर्गळाय् उबदेस च्रवणत्तै विट्टुच् चिदऱिप्पोग, जऩगर् मात्तिरम् सिऱिदुम् मऩञ्जलिक्कामल् निलै तळुम्बामल् ऒरु विगासमिऩ्ऱिये पण्डुबोल् वीऱ्‌ऱिरुक्क, याज्ञवल्गियर् उबदेसत्तै निऱुत्तुगैयिल्, जनगर्, "मिदिलायाम्॥॥प्रदह्यदे'' मिदिलैबऱ्‌ऱि यॆरिन्दाल् ऎऩक्कॆऩ्ऩ नष्टम्? अन्नरगत्तिऱ्‌कु इदुवरैयिल् ऎत्तऩैयरो पिरबुक्कळायिऩर्; अवर्गळिल् नाऩॊरुवऩ्; ऎऩ् मनोबुत्तिगळुक्कु हानि उण्डायिऩऩ्ऱे ऎऩक्कुच् चिन्दै उण्डाग वेण्डुम्, निराडङ्गमाय् वेदान्दत्तैप् पोदियुङ्गळ्' ऎऩ्ऱु सॊल्लि उबदेसङ् गेट्टुक् कॊण्डिरुन्दार् - ऎऩ्ऱ इदिहासत्तिऩाल् जनगर्क्कुप् परविय पॆरुम्बुगऴै इङ्गु अनुसन्दिक्कलाम्। मरुगऩ् :--मरुमगऩ्। जनगमहाराजऩ् तऩदु कुलत्तुप् पूर्विगराजऩाऩ तेवरादऩिडम् सिवबिराऩाल् वैक्कप्पट्टिरुन्द तॊरु पॆरिय वलिय विल्लै ऎडुत्तु वळैत्तवऩुक्के तऩ्मगळाऩ सीदैयै विवाहञ्जॆय्दु कॊडुप्पदॆऩ्ऱु कन्या सुल्गम् वैत्तिरुक्क, वेळ्वि मुडित्त विच्वामित्रऩुडऩ् मिदिलाक्कुच् चॆऩ्ऱ इरामबिराऩ् अव्विल्लैयॆडुत्तु वळैक्कत् तॊडङ्गुगैयिल्, मुऩ्ऩमे हरि हरयुत्तत्तिऱ्‌ सिऱिदु मुऱिबट्टिरुन्द अव्विल् इरण्डु तुण्डाग नऩ्ऱाय् मुऱिन्दु विऴुन्दिड, पिऱगु सीदैयै मणम् पुणर्न्दु जनगजामादा वायिऩऩ् ऎऩ्बदु प्रसित्तम्। तासरदि:- वडमॊऴित् तत्तिदान्दनामम्: (कङ्गैयिलुम् इत्यादि।) "सेनैर्ह॥।मुगराम्" (श्रीरङ्ग राजस्तवम्) ऎऩ्ऱाऱ्‌पोल, एदो ऒरु समयत्तिल् मात्तिरमे कङ्गैक्कु विष्णुबाद सम्बन्दमुण्डागैयाल् अक्कङ्गैयिऱ्‌काट्टिलुम् नित्यम् विष्णु सम्बन्दम् पॆऱ्‌ऱ तीर्त्तङ्गळ् सिऱक्कुमॆऩ्ग। कङ्गैयिल्- ऐन्दाम् वेऱ्‌ऱुमै। तीर्त्तम् - वडसॊल्। ऎङ्गळ् कुलत्तु इऩ्ऩमुदे=श्रीरामऩ् राजवंसत्तिऱ्‌ पिऱन्दाऱ्‌पोल इक्कुलसेगराऴ्वारुम् राजवंसत्तिऱ्‌ पिऱन्दवरादलाल् इङ्ङ्ऩ मरुळिच् चॆय्दारॆऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby to the one who was born as kausalai’s son and who became the son-in-law of janaka chakravarthi.
+
+*kongumali karunguzhalAL kausalai than kula madhalAy*!  
+*thangu perum pugazhch chanagan thirumarugA*! *dhAsaradhI*!  
+*gangaiyilum thIrththa mali kaNapuraththen karumaNiyE*!  
+*engaL kulaththu innamudhE*! *irAgavanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kongu mali* – with abundant fragrance  
+*karu kuzhalAL* – one who has black locks  
+*kausalai than* – kausalyA dhEvi’s  
+*kulam madhalAy* – Oh one who uplifted the clan!  
+*thangu perum pugazh* – having great, lasting fame  
+*sanakan* – to janaka maharAjan  
+*thirumarugA* – Oh one who is his son-in-law!  
+*dhAsaradhI*– Oh one who is the divine son of chakravarthi \[dhaSarathan\]  
+*gangaiyilum* – more than river gangai  
+*mali thIrththam* – having pious waters  
+*kaNapuraththu* – one who has mercifully taken residence in thirukkaNNapuram  
+*en karumaNiyE* – Oh one who is like a bluish gem to me!  
+*engaL kulam* – to all our royal clan  
+*in amudhE*– Oh one who is like the most enjoyable ambrosia!  
+*irAgavanE* – Oh SrI rAma!  
+*thAlElO* – lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who uplifted the clan of kausalai, who has abundantly fragrant black locks! Oh one who is the son-in-law of janaka maharAjar who had great, lasting fame! Oh one who is the divine son of dhaSaratha chakravarthi! Oh one who has taken residence mercifully in thirukkaNNapuram which has more pious waters than river gangai! Oh one who is like a bluish coloured gemstone to me! Oh one who is the most enjoyable ambrosia in our royal clan! Oh Sri rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kongu mali karum kuzhalAL kausalai than kula madhalAy** – Oh one who uplifted the clan of kausalai dhEvi, who had fragrant and dark locks!
+
+**thangu perum pugazhch chanagan thirumarugA** – Oh one who is the son-in-law of king janaka who is the repository of all that has fame!
+
+**dhAsaradhI** – Oh one who was born as the son of king dhaSaratha, appropriate to become the son-in-law of king janaka.
+
+**gangaiyilum thIrththamali kaNapuraththen karumaNiyE** – Oh one who has taken residence in thirukkaNNapuram, which has more pious waters than the river gangai, and who is the epitome of simplicity! When emperumAn took thrivikrama avathAram (incarnation), his divine foot reached sathyalOkam (the residence of brahmA). When brahmA washed his divine feet, the water which flowed from his divine feet came down as gangai. Hence, its piety can be known. Since the water bodies in thirukkaNNapuram such as nithya pushkariNi etc have constant connection with emperumAn, don’t these water bodies have more piety than gangai?
+
+**engal kulaththu innamudhE! irAgavanE! thAlElO** – Oh one who incarnated in the clan of raghu and who is sweet, like ambrosia, for all of us, who were born in the regal clan!
+
+**thAlElO** – lullaby to you.
+
+We will take up the 4th pAsuram of this decad, next.
+</details>
+</details>
 </details>
 
 ## ०४ तामरैमेलयनवनैप्पडैत्तवने, तयरतन्
@@ -434,6 +602,56 @@ O Raghava, thālelo, thālelo:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 “तामरैमेल् अयऩवऩैप् पडैत्तवऩे!” ऎऩ्ऱु सॊल्लि “तयरदऩ्ऱऩ् मामदलाय्!” ऎऩ्ऱु सॊऩ्ऩविदु - सगल विबूदिक्कुम् पिदावागिय नी इव्विबूदियिल् ऒरु पिबीलिगाप्रायऩाऩ तसरदऩैप् पिदावागक् कॊण्डु  ‘अवऩुडैय पिळ्ळै’ ऎऩ्ऩुम्बडियाग पिऱन्द अदिसयम् ऎऩ्गॊल् ऎऩ वियन्दवाऱाम्। अयऩ्---अजऩ् ; अ - विष्णु ; (अवऩिडत्तिल् निऩ्ऱुम्) जऩ्-तोऩ्ऱियवऩ्। अयऩवऩ् ” ऎऩ्ऱविडत्तु, अवऩ्- मुदल् वेऱ्‌ऱुमैच् चॊल्लुरुबु। तयरदऩ्: तसरद; (तससुदिक्षु॥यस्यस:) पत्तुत्तिक्किलुम् तडैयिऩ्ऱिच् चॆल्लुम् तेरैयुडैयवऩ् ऎऩ्ऱु पॊरुळ्; इदऩाल्, ऎङ्गुम् तडैयिऩ्ऱिच् चॆल्लवल्लवऩ् ऎऩ्ऱदायिऱ्‌ऱु: इत्तऩ्मै। इन्दिरऩै वलियऴित्त सम्बरासुरऩै वदै सॆय्युम् पॊरुट्टु अवऩ् मायैयिऩाऱ्‌ सॆऩ्ऱ इडमॆल्लाम् विडादु तॊडर्न्दु सॆऩ्ऱदऩाल् विळङ्गियदु। मैदिलि - मैदिली; मिदिलैयरसऩ् मगळ्। “एमरुवुञ्जिलै” = ए - ऎय्गैयिले, मरुवुम् - मूट्टानिऩ्ऱ, सिलै - विल् ऎऩ्ऱुम् पॊरुळागलाम्। आरेऩुम् पिडिक्किलुम् ऎय्गैयिले मूट्टुम् विल् ऎऩ्बदु करुत्तु। वॆगु सादुरियमाय् अडक्कि आळत्तक्क विल् - ऎऩ्ऱवाऱु इक्करुत्तुत् तोऩ्ऱवे पॆरियाऴ्वारुम् सार्ङ्गमॆऩ्ऩुम् विल् आण्डाऩ् ऱऩ्ऩै ऎऩ्ऱरुळिच् चॆय्दारॆऩ्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby to emperumAn who created brahmA from his lotus-like navel, who was born as the eldest son of dhaSaratha and who was the consort of mythili \[sIthAp pirAtti\].
+
+*thAmaraimEl ayanavanaip padaiththavanE*! *dhayaradhan than*  
+*mAmadhalAy*! *mythili than maNavALA*! *vaNdinangaL*  
+*kAmarangaL isai pAdum kaNapuraththu en karumaNiyE*!  
+*Emaruvenjilai valavA*! *irAgavanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thAmarai mEl* – on the divine navel, which is like a lotus  
+*ayan avanai* – brahmA  
+*padaiththavanE* – Oh one who created!  
+*dhayaradhan than* – dhaSaratha’s  
+*mA madhalAy* – Oh the eldest son!  
+*mythili than maNavALA* – Oh the consort of sIthAp pirAtti!  
+*vaNdinangaL* – swarms of beetles  
+*kAmarangaL isai pAdum* – such that they hum in a rAgam called as *kAmaram*  
+*kaNapuraththu en karumaNiyE* – Oh one who is like a bluish gemstone, residing mercifully in thirukkaNNapuram!  
+*E maru(vu)* – one which will incite (anyone who holds it) to shoot  
+*vem silai valavA* – Oh one who controls the dangerous bow called as SrI SArngam!  
+*irAgavanE*– Oh SrI rAma!  
+*thAlElO* – my lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who created brahmA on the divine lotus-like navel! Oh one who is the eldest son of dhaSaratha! Oh one who is the consort of sIthAp pirAtti! Oh one who is like a blue coloured gemstone who has taken residence mercifully in thirukkaNNapuram, where swarms of beetles are humming the kAmara tune! Oh one who controls the dangerous bow called as SrI SArngam which will incite (anyone who holds it) to shoot arrows! Oh SrI rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thAmarai mEl ayan avanaip padaiththavanE** – when queried if the role of creation \[of the worlds\] is brahmA’s as mentioned in the second pAsuram of this decad, AzhwAr says that emperumAn created even that brahmA on his divine lotus-like navel.
+
+**dhayaradhan than mAmadhalAy** – Oh one who was born as the son of dhaSaratha chakravarthi, in order to remove the deficiency of dhaSaratha who was without an heir for sixty thousand years!
+
+**mythili than maNavALA** – more than the pride of having sired brahmA and greater than the eminence of being the son of dhaSaratha chakravarthi, just as it has been mentioned in SrI rAmAyaNam AraNya kANdam 37-18 SlOkam “*apramEyam hi thatthEjO yasya sA janakAthmajA* l *na thvam samarsththas thAm harthum rAmachApASrayam vanE* ll” (\[mArIcha tells rAvaNa when the latter seeks the former’s help in abducting sIthAp pirAtti from dhaNdakAraNya forest\] that daughter of janaka \[sIthAp pirAtti\] belongs to that resplendence of SrI rAma which is inestimable. You are not capable of stealing that pirAtti, who has taken refuge under SrI rAma’s bow in the forest), oh one who has the pride of having sIthAp pirAtti, who is like the decorative ornament for the clan of women, to be born exclusively for you!
+
+**vaNdinangaL kAmarangaL isai pAdum kaNapuraththu en karumaNiyE** – Oh one who has taken residence in thirukkaNNapuram where swarms of beetles hum the notes of *kAmaram* tune, and who is simplicity personified for me!
+
+**E maru vem silai valavA irAgavanE thAlElO** – Oh Sri rAghava, who is controlling the bow SrI SArngam, which will incite anyone who holds it to shoot arrows! My lullaby to you.
+
+We will next take up the 5th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -538,6 +756,53 @@ The King of AyodhyA!
 इरामबिराऩ् वनवासयात्तिरै पुऱप्पडुम्बोदु परदाऴ्वाऩ् अयोत्तियिल् इल्लामैयालुम्, अवऩिडत्तिल् इरामऩ् राज्यसम्बत्तै अप्पोदु अरुळामैयालुम् “परदनम्बिक्केयरुळि अरुङ्गाऩ मडैन्दवऩे!" ऎऩ्ऱु ऎङ्ङऩे सॊल्लक्कूडुम्? ऎऩ्ऱु सिलर् सङ्गिप्पर्। कैगेयियिऩ् इरण्डु वरङ्गळै निऱैवेऱ्‌ऱुदऱ्‌कागवे इरामबिराऩ् वनवास यात्तिरै पुऱप्पट्टऩऩादलाल्, अव्विरण्डु वरङ्गळुळ् मुदल्वरम् 'परदऩुक्कु अरसाट्चिच् चॆल्वमळित्तल्' ऎऩ्बदादलाल्, अव्वाऱे परदऩ् अरसऩावदै इरामबिराऩ् अनुमदि पण्णिये वनवासञ् जॆऩ्ऱऩऩादलाल् 'पाराळुम् पडर् सॆल्वम् परदनम्बिक्केयरुळि॥। अरुङ्गाऩमडैन्दवऩे!’ ऎऩ्ऩक् कुऱैयिल्लै ऎऩ्ग। परदऩ् ऎऩ्ऱ पॆयर् राज्य पारत्तै निर्वहिक्क वल्लवऩॆऩ्ऱु उऱुप्पुप् पॊरुळ्बडुम्: इरामऩ् वनवासञ्जॆल्ल, तसरदऩ् सुवर्क्कम् पुग, अरसऩिल्लाददागुम् राज्यत्तै इवऩ् पादुगाक्कुम्बडि नेरिडुवदै मुऩ्ऩमे ञाऩक् कण्णिऩालऱिन्दु वसिष्ट मुऩिवर् इवऩुक्कु इत्तिरुनाममिट्टऩर् ऎऩ्ऱु उणर्ग। नऱ्‌कुण नऱ्‌सॆय्गैगळिल् इवऩ् मिगच् चिऱन्दवऩादलाल् पादनम्बि! ऎऩ्ऱार्। अत्तऩ्मैयै, “आयिरमिरामर् निऩ्गेळावसो अऱियिलम्मा" (कम्बर्) ऎऩ्ऱु कुहप् पॆरुमाळ् परदऩैक् कॊण्डाडियदु कॊण्डु उणरलाम्। वनवासञ् जॆल्लुम्बोदु इरामबिराऩ् इळैयबॆरुमाळै नोक्कि “इळैयोय् नाऩ् पोगिऱेऩ्। नी इङ्गेयिरुप्पायाग” ऎऩ्ऱबोदु, अवर् तमदु कैङ्गरिय रुसियैयुम् पिरियिल् तरियामैयैयुम् परक्कप्पेसित् तम्मैयुङ्गूट्टिक् कॊण्डु पोगुम्बडि सॆय्दऩरादलाल् आरावऩ्बिळैयवऩोडु ऎऩ्ऱार्। (अरुङ्गाऩम्) कल् निरैन्दु तीन्दु कऴैयुडैन्दु काल्सुऴऩ्ऱु पिऩ्ऩुन् दिरैवयिऱ्‌ऱुप् पेये तिरिन्दुलवाक्, कॊऩ्ऩविलुम् वॆङ्गाऩम् (पॆरिय तिरुमडल्) ऎऩ्ऱार् कलियऩुम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby to SrI rAma who handed over the reins of the kingdom to bharatha and who went to the forest, along with lakshmaNa.
+
+*pArALum padar selvam baradha nambikkE aruLi*  
+*ArA anbu iLaiyavanOdu arungAna(m) adaindhavanE*!  
+*sIrALum varai mArbA*! *thirukkaNNapuraththarasE*!  
+*thArALum nINmudi en dhAsaradhI*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAr ALlum padar selvam* – huge wealth of kingdom through which the entire earth could be ruled  
+*baradhan nambikkE* – to bharathAzhwAn who is complete in all auspicious qualities  
+*aruLi* – mercifully giving to him  
+*ArA anbu iLaiyavanOdu* – along with iLaiya perumAL \[lakshmaNan\] who has affection without any shortcoming  
+*aru kAnam adaindhavanE* – Oh one who mercifully went to forest which could not be entered by anyone!  
+*sIr ALum varai mArbA* – Oh one who has the divine chest which is the residence of *veeralakshmi* (wealth of courage)!  
+*thirukkaNNauraththu arasE* – Oh one who is the ruler of thirukkaNNapuram!  
+*thAr ALum nIN mudi* – Oh (one who has) the long crown with garland  
+*en dhAsaradhI* – my SrI rAma!  
+*thAlElO* – lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who mercifully gave the huge wealth of kingdom, through which the entire earth could be ruled, to bharathAzhwAn, who is complete in all auspicious qualities! Oh one who mercifully went, along with lakshmaNa who has affection for you without any deficiency, to the forest which is impossible to enter for anyone! Oh one who has the divine chest where the deity for courage is residing! Oh one who is the ruler of thirukkaNNapuram! Oh SrI rAma, who has the long crown with garland! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pArALum padar selvam baradha nambikkE aruLi** – emperors rule the entire earth through the wealth of their kingdom. Mercifully handing over the reins of such a kingdom to bharathan, who is full of auspicious qualities including *pArathanthryam* by which he existed solely for emperumAn obeying him fully.
+
+**ArA anbu iLaiyavanOdu arum gAnam adaindhavanE** – SrI rAmAyaNam ayOdhyA kANdam 31-24 says “*kurushva mAm anucharam vaidharmyam nEha vidhyathE* l *kruthArthO’ham bhavishyAmi thava chArtha prakalpathE* ll” (Make me as your servitor. There is nothing which is unrighteous in this. (Through this) I will be grateful. Your objective will also be accomplished). As mentioned in this, oh one who went along with iLaiya perumAL, who would always carry out acts of servility, to forest where no one goes, and which is full of wild animals!
+
+**sIrALum varai mArbA** – Oh one who has chest which is like a mountain and in which the deity of courage resides!
+
+**thirukkaNNapuraththu arasE** – Oh one who is the chief of thirukkaNNapuram!
+
+**thArALum nINmudi en dhAsadhI thAlElO** – Oh one who wears the garland, which indicates that you are the head of entire world, on your divine crown, and who is the son of emperor dhaSarathan! My lullaby to you.
+
+We will next take up the 6th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०६ शुऱ्ऱमॆल्लाम् पिन्
 
@@ -640,6 +905,53 @@ suRRamellaam pinthodara tholkaanam adaindhavanE aRRavarkatku arumarundhE ayOthth
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इरामबिराऩ् काट्टुक्कुप् पुऱप्पडुम् पोदु पिरिवाऱ्‌ऱमाट्टाद प्रजैगळॆल्लाम् कूडवे पुऱप्पट्टु, इरामऩ् ऎव्वळवु तगैन्द पोदिलुम् निल्लामल् पिऩ्दॊडर्न्दु सॆऩ्ऱु तमसाग तिक्करैयिल् इरात्तङ्गि उऱङ्गुगैयिल्, इरामऩ् अप् पौरजऩङ्गळै वञ्जित्तुविट्टुत् तेरै ओट्टिक्कॊण्डु सॆऩ्ऱ पिऱगु, पिरजैगळ् कण् विऴित्तु इरामऩैक्काणामल् पिऩ् तॊडर्न्दु पोग वऴिदॆरियामल् अऴुदु अलमन्दु मीण्डुम् अयोत्तिक्के सॆऩ्ऱु सेर्न्दऩर् ऎऩ्ऱु श्रीरामायणत्तिऱ्‌ कूऱानिऱ्‌क। इङ्गु, 'सुऱ्‌ऱमॆल्लाम् पिऩ् तॊडरत् कॊल्गाऩ मडैन्दवऩे!” ऎऩ्ऱरुळिच्चॆय्ददु सेर्व तॆङ्गऩे? ऎऩ्ऱु ऎम्बॆरुमाऩार् तिरुवोलक्कत्तिल् प्रस्तावम् निगऴ: अदऱ्‌कु ऎम्बॆरुमाऩार् अरुळिच् चॆय्ददु-‘अहम् सर्वम् करिष्यामि' ऎऩ्ऱु सॊऩ्ऩ ऎल्ला वडिमैयुम् सॆय्यु मिळैय पॆरुमाळ् कूडप्पोगैयाले ऎल्ला पन्दुक्कळुम् कूडप्पोऩार्गळाय्त्तिऱे ऎऩ्ऱाम्। इदु रसोक्तियाग अरुळिच्चॆय्दबडि; वस्तुदस्तु - सुऱ्‌ऱमॆल्लाम् पिऩ् तॊडरप् पॆरुमाळ् पुऱप्पट्ट व्रुत्तान्दमे इप्पाट्टिल् कूऱप्पट्टिरुक्किऩ्ऱ तॆऩ्बर् सिलर्। अऱ्‌ऱवर्गळ्: "सोयम्॥॥॥॥॥॥॥।पहुदावऩे” (श्रीरामा - आर - ऎ - करु) ऎऩ्ऱु सरबङ्गाच्रमत्तिल् वन्दु कदऱिऩ तण्डगारण्य वासिगळाऩ मुऩिवरैच् चॊल्लुगिऱदु। अङ्गऩम् वन्दु वेण्डिक्कॊण्ड मुऩिवर्गळै नोक्कि “अप्पडिये नाऩ् उङ्गळ् विरोदिवर्क्कङ्गळै वेरऱत् तॊलैत्तु विडुगिऱेऩ्, अञ्जेल्मिऩ्" ऎऩ्ऱु उऱुदिमॊऴि कूऱिय इरामबिराऩ् अन्दप् पिरदिज्ञैयै निऱैवेऱ्‌ऱुदऱ्‌पॊरुट्टु तण्डगारणियत्तिऱ्‌कुप् पुऱप्पडुङ्गाल्, पिराट्टि पॆरुमाळै नोक्कि, आरियरे! ताबसव्रुत्तियै अवलम्बित्तु वन्दु सेर्न्दविडत्तिल् क्षत्रियव्रुत्तियैप् पाराट्टक् करुदुवदु उमक्कुद तगुदियल्ल; उमदु विषयत्तिल् ऒरु कुऱ्‌ऱमुञ् जॆय्याद पिराणिगळै नीर् कॊल्ल मुयल्वदु अनियायमागुम्, ऎऩ्ऱु पलवाऱाग उणर्त्त, अदु केट्ट इरामबिराऩ्, “ सीदे! नाऩ् पिराणऩै विट्टालुम् विडुवेऩ्; लक्ष्मणऩैयुम् उऩ्ऩैयुम् विट्टालुम् विडुवेऩ्; यारुक्कावदु पिरदिज्ञै सॆयदु कॊडुत्तु अदिलुम् पिरमञाऩिगळुक्कुप् पिरदिज्ञैसॆय्दु कॊडुत्तु अदै मात्तिरम् निऱैवेऱ्‌ऱादु विडवेमाट्टेऩ्; रिषिगळ् ताम् ऎऩ्ऩिडम् वन्दु मुऱैयिडामऱ्‌ पोऩालुङ्गूड अवर्गळै सम्रक्षिप्पदु ऎऩदु कडमै; पिरदिज्ञैयुम् पण्णिक् कॊडुत्तु विट्ट पिऩ्ऩर् इऩि नाऩ् तवऱक्कूडुमो?” ऎऩ्ऱु सरक्कऱ वार्त्तै सॊल्लि अम्मुऩिवर्गळैक् कात्तरुळिऩवाऱु कूऱुम् "अरुमरुन्दे!" ऎऩ्ऩुम् विळि। पॆऱ्‌ऱ तायाऩ कौसल्यै ‘ऎऩ् नायऩे! उऩ्ऩैप् पिरियिल् तरियेऩ्’ ऎऩ्ऱु पिऩ् तॊडर्न्दु पुलम्बच् चॆय्देयुम् माऱ्‌ऱुत्तायाऩ कैगेयियिऩ् सॊल्लैये सिरमेऱ्‌कॊण्डु वऩञ्जॆऩ्ऱ कुणत्तैक् कुलावुवार् “सिऱ्‌ऱवै तऩ् सॊऱ्‌कॊण्ड सीरामा!'' ऎऩ्गिऱार्। सिऱु- अव्वै; सिऱिय तायार्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby in this pAsuram, to the head of ayOdhyA \[SrI rAma\] who went to the forest followed by all his relatives, and who showered his mercy on the sages dwelling in the forest.
+
+*suRRamellAm pinthodara thol kAnam adaindhavanE*!  
+*aRRavargat(ku) arumarundhE*! *ayOdhdhi nagarkk(u) adhipadhiyE*!  
+*kaRRavargaL thAm vAzhum kaNapurathth(u) en karumaNiyE*!  
+*siRRavai than soR koNda sIrAmA*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*suRRam ellAm pin thodara* – followed by all relatives  
+*thol gAnam adaindhavanE* – Oh, one who went to the ancient forest!  
+*aRRavargatku* – for your devotees who exist only for you  
+*aru marundhE* – Oh, one who is like an eminent medicine!  
+*ayOdhdhi nagarkku adhipadhiyE* – Oh, one who is the chief of divine ayOdhyA!  
+*kaRRavargaL thAm vAzhum* – inhabited by learned sagacious people  
+*kaNapuraththu en karumaNiyE* – Oh, one who is like a sweet, bluish gemstone for me, in thirukkaNNapuram!  
+*siRRavai than* – kaikEyi, your aunt, her  
+*sol koNda sIrAmA* – Oh SrI rAmapirAn who followed her words obediently!  
+*thAlElO* – lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who went to the old forest, followed by all your relatives! Oh one who is like a special medicine for your devotees who exist only for you! Oh one, who is the chief of divine ayOdhyA! Oh one, who is like an endearing bluish gemstone for me, in thirukkaNNapuram which is inhabited by learned sagacious people! Oh one, who listened to the words of your aunt, kaikEyi! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**suRRamellAm pin thodara thol gAnam adaindhavanE** – Oh one who went to the forest, followed by all the relatives! In the commentary for this pAsuram, vyAkyAthA (one who mercifully wrote the commentary) periyavAchchAn piLLai, quotes a narrative which happened during the time of SrI rAmAnujar. When the vyAkyAnam for this pAsuram was being told by rAmAnujar, those in the assembly queried him “All the relatives did not go to the forest. After going for some distance, they returned” Is this correct? rAmAnujar quoted SrI rAmAyaNam ayOdhyA kANdam SlOkam 31-25 “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE* l *aham sarvam karishyAmi jAgrathas svapathaScha thE* ll” (You, along with sIthAp pirAtti, would be enjoying on the mountain ridges. I will do all the kainkaryams (services) to you, both when you are awake and when you are sleeping). Just as it has been mentioned in this SlOkam, since iLaiya perumAL went along with SrI rAma, there is no harm in saying that all the relatives followed SrI rAma, to the forest.
+
+**aRRavargatku aru marundhE** – sages in the forest told SrI rAma as in SrI rAmAyaNam AraNya kANdam 1-21 SlOkam “*nyasthadhaNdA vayam rAjan*! *jithakrOdhA jithEndhriyA*: l *rakshithavyAsthvayA SaSvath garbhabhUthAs thapOdhanA*: ll” (Oh king! We have conquered our anger and our senses (in matters related to demons). Our thapas (penance) is our wealth. We are to be protected by you always, like the child inside the (mother’s) womb). SrI rAma, at a later point in time, told sIthAp pirAtti, as in SrI rAmAyaNam Aranya kANdam 10-19 SlOkam “*apyaham jIvitham jahyAm thvAm vA sIthE sa lakshmaNAm* l *na thu prathigyAm samSruthya brAhmaNEbhyO viSEshatha*: ll” (Oh sIthA! I may give up my life. I may give up lakshmaNa and even you. But I will never give up on my word, especially one made to brAhmaNas). Just as it has been said in these SlOkams, oh one who is like a rare medicine, protecting life!
+
+**ayOdhdhi nagarkku adhipadhiyE** – vEdhas refer to mOkshalOkam (SrI vaikuNtam) as vishNu’s paramapadham and as ayOdhyA (that which cannot be defeated in war). Oh one who rules from the place whose capital is ayOdhyA!
+
+**kaRRavargaL thAm vAzhum kaNapuraththu en karumaNiyE** – Oh one who is dear like a bluish gemstone, residing in thirukkaNNapuram which is inhabited by wise people who have learnt and understood! Those who attempt to attain emperumAn through *upAsanA* (bhakthiyOgam, or the path of devotion) have to perform devotion in one place, at one time, reach paramapadham and then enjoy him. Unlike that, oh one who is remaining in thirukkaNNapuram, where we can go and worship you in thirukkaNNapuram, which is on the southern side!
+
+**siRRavai than sol kOnda sIrAmA thAlElO** – even while SrI kausalaiyAr (kausalyA dhEvi) followed SrI rAma \[as he was preparing to go to the forest\] saying “I, who gave birth to you, will not sustain myself, if separated from you”, taking upon the words of your aunt, kaikEyi, oh one who went to the forest! My lullaby to you.
+
+We will next take up the 7th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -758,6 +1070,56 @@ aalinilai baalakanaai anRulakam uNdavanE vaaliyai konRu arasu iLaiya vaanarathth
 इरामबिराऩ् पदिऩाऩ्गु वरुषगालम् वनवासञ् जॆय्वदाग उडऩ्बट्टिरुक्किऩ्ऱमैयाल् किष्किन्दा पट्टणत्तिऩुळ्ळे ताऩ् पुगादु इळैयबॆरुमाळै नोक्कि ‘नी किष्किन्दैयिऱ्‌सॆऩ्ऱु सुक्रीवऩुक्कुप् पट्टाबिषेगञ् जॆय्दु वा' ऎऩ्ऱु नियमिक्क, अङ्ङऩमे लक्ष्मणऩ् पोय्प् पट्टाबिषेगञ् जॆय्दिरुक्क, इङ्गु, " इळैयवाऩरत्तुक्कु अरसु अळित्तवऩे!'' ऎऩ्ऱु पॆरुमाळै नोक्किक् कूऱुदल् पॊरुन्दुमाऱॆऩ्? ऎऩिल्; इरामऩ् एवुदऱ्‌करुक्ता (प्रयोजग कर्त्तावुम्,) लक्ष्मणऩ् इयऱ्‌ऱुदऱ्‌करुत्ता (प्रयोज्यगगर्त्तावुम्) आदलाल् इदिऱ्‌ कुऱैयॊऩ्ऱुमिल्लै यॆऩ्ग। सूर्प्प कैयै अङ्गबङ्गञ् जॆय्ददु इळैय पॆरुमाळायिरुक्क, "कॊल्लैयरक्कियै मूक्करिक्किट्ट कुमरऩार्' ऎऩ्ऱुम् “सूर्प्पणगावैच् चॆवियॊडु मूक्कु अवळार्क्क अरिन्दाऩ्" ऎऩ्ऱुम्, “तऩ्ऩै नयन्दाळैत् ताऩ् मुऩिन्दु मूक्करिन्दु” ऎऩ्ऱुम् इरामबिराऩे अदु सॆय्ददाग अरुळिच्चॆय्दुळ्ळ इडङ् ळिल् पूरुवर्गळ् अरुळिच् चॆय्युम् योजनै निऩैक्कत्तक्कदु: ("रामस्य तक्षिणोबाहु:” इत्यादि)। “कालिऩ् मणिगरैयलैक्कुम्” = उळ्ळुक्किडक्किऱ रत्नङ्गळैक् काऱ्‌ऱाले करैयिऱ्‌ कॊऴिक्कु मॆऩ्ऩुदल्: अऩ्ऱि, काल् ऎऩ्ऱु काल्वाय्गळैच् चॊल्लिऱ्‌ऱाय्, काल्वाय्गळिल् मणिगळैक् कॊण्डुवन्दु करैयिले एऱिडु मॆऩ्ऩुदल्। “आलिनगर्क् कदिबदिये!” ऎऩ्ऱ विडत्तिल्, “ऒरु वालियैक् कॊऩ्ऱु ऒरु वालि तऩ्ऩैत् तुणैयागक् कॊळ्ळप्पॆऱ्‌ऱदे!" ऎऩ्ऱु साडुक्ति अरुळिच् चॆय्वर् पॆरियवाच्चाऩ् पिळ्ळै।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr sings lullaby to emperumAn who lay on a banyan leaf, swallowing all the worlds, and handing over the kingdom to sugrIva, after killing vAli \[sugrIva’s elder brother\].
+
+*Alin ilaip pAlaganAy anRu ulagam uNdavanE*!  
+*vAliyaik kon(Ru) arasu iLaiya vAnaraththuk(ku) aLiththaanE*!  
+*kAlin maNi karai alaikkum kaNapurath(thu) en karumaNiyE*!  
+*Ali nagark(ku) adhipadhiyE*! *ayOdhdhimanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*anRu* – on that day when deluge took place  
+*Alin ilai* – on a tender banyan leaf  
+*bAlaganAy* – in the form of a child  
+*ulagam* – all the worlds  
+*uNdavanE* – Oh one who protected by keeping inside \[your\] stomach!  
+*vAliyaik konRu* – killing vAli  
+*iLaiya vAnaraththukku* – to his younger brother, sugrIva  
+*arasu aLiththavanE* – Oh one who handed over the kingdom!  
+*kAlin* – wind’s  
+*maNi karai alaikkum* – bringing the gemstones (from the ocean)  
+*kaNapuraththu en karumaNiyE* – Oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram!  
+*Ali nagarkku* – for the town of thiruvAli  
+*adhipadhiyE* – Oh one who is the controller!  
+*ayOdhdhimanE* – Oh the king of ayOdhdhi!  
+*thAlElO* – my lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who lay on a tender banyan leaf after protecting all the worlds, during the time of deluge, by keeping them in your stomach! Oh one who handed over the kingdom to sugrIva, the younger brother of vAli, after killing vAli! Oh my bluish gemstone, who has mercifully taken residence in thirukkaNNapuram where wind brings the gemstones (from the ocean) to its shore! Oh one who is the controller of the dhivyadhESam thiruvAli! Oh one who is the king of ayOdhdhi! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Alin ilaip pAlaganAy anRu ulagam uNdavanE** – when *pralayam* (deluge) occurred, you had swallowed all the seven worlds in your divine stomach and protected them, lying on a tender banyan leaf. Even after that, just as it has been mentioned in periya thirumozhi 11-5-3 “*EzhulagamuNdum idam udaiththu*” (even after eating the seven worlds, there was space inside (the stomach)), all the worlds were contained in a small portion inside his stomach. It could be said that the expansiveness of the protector was so huge that the area occupied by the protected was insignificant. Oh one who has the ability to carry out *agadithaghatanA* (carry out impossible) tasks!
+
+**vAliyaik konRu arasu iLaiya vAnaraththukku aLiththavanE** – vAli had tied down, to his tail, without taking support from anyone, the demon rAvaNa, who you had defeated. Since he had not protected his younger brother, sugrIva, even after he had surrendered to vAli, you killed vAli and handed over his kingdom to sugrIva, who surrendered to you!
+
+**kAlin maNi karai alaikkum kaNapuraththu en karumaNiyE** – this could be construed as: thirukkaNNapuram where wind will bring all the gemstones from nearby ocean and strew them on the shore. Here, the term *kAl* refers to wind. Alternatively, *kAl* could be considered as canal, the backwater from ocean, from within which the gemstones will be strewn across the shore. Such thirukkaNNapuram!
+
+**Ali nagarkku adhipadhiyE** – Oh the head of thiruvAli! In the vyAkyANam, periyavAchchAn piLLai, very delightfully says that he took the support of Ali after killing vAli!
+
+We will next take up the 8th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०८ मलै अदऩाल् अणै कट्टि मदिळ् इलङ्गै अऴित्तवऩे
 
@@ -839,6 +1201,54 @@ malaiyadhanaal aNaikatti mathiLilangai azhiththavanE alaikadalai kadainthu amara
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वानरसेऩैयुडऩे कडऱ्‌करैबै यडैन्द इरामबिराऩ्, कडलैक् कडक्क उबायञ् जॊल्लवेण्डुमॆऩ्ऱु कडलरसऩागिय वरुणऩै वेण्डित् तर्प्प सयऩत्तिल् पडुत्तु मूऩ्ऱु नाळळवुम् परायोबवेसमागक् किडक्क, समुत्रराजऩ् अप्पॆरुमाऩदु पॆरुमैयै मदियामल् उबेक्षैयायिरुन्दु विडवे श्रीरामऩ् अदु कण्डु कोबङ्गॊण्डु अऩैवरुम् कडन्दे सॆल्लुम्बडि कडलै वऱ्‌ऱच् चॆय्वेऩॆऩ्ऱु आक्नेयास्त्रत्तैत् तॊडुक्कत् तॊडङ्ग, अव्वळविले वरुणऩ् अञ्जि नडुङ्गि ओडिवन्दु इरामबिराऩैच् चरणमडैन्दु, कडल् वडिवमाऩ तऩ्मेल् अणैगट्टुदऱ्‌कु उडऩ्बट्टु ऒडुङ्गि निऱ्‌क, वानरप्पडैयैत् तुणैयागक् कॊण्डु सेदुबन्दञ् जॆय्दु कडलैक् कडन्दु इलङ्गै पाऴाळागप् पडै पॊरुद वरलाऱु अऱियत्तक्कदु। रामावदार तिव्य सेष्टिदङ्गळै अनुबवित्तु वारा निऩ्ऱ इव्वाऴ्वार् "अलैगडलैक् कडैन्दु अमरर्क् कमुदरुळिच् चॆय्दवऩे।" ऎऩ्ऱु वेऱोरवदारत्तिऩ् सॆयलै ऊडे उरैप्पाऩेऩ्? ऎऩिल्; कडलै अणै सॆय्ददु तिरुमामगळैप् पॆऱुदऱ्‌काऩाप्पोलवे कडलैक् कडैन्ददुम् तिरुमामगळैप् पॆऱुदऱ्‌काऩमैयाल् इच्चेर्त्तियऴगैयिट्टु समुत्र मदन वरुत्तान्दत्तैयुम् इङ्गे अ।नुबविक्किऩ्ऱार् पोलुम्: अण्णल् सॆय्दु अलैगडल् कडैन्दु अदऩुळ् कण्ऩुदल् कञ्जण्णक् कण्डवऩे!, विण्णवरमुदुण अमुदिल् वरुम् पॆण्णमुदुण्ड वॆम्बॆरुमाऩे!' ऎऩ्ऱ पॆरिय तिरुमॊऴियै अनुसन्दिक्क। सेवगऩे = सेवगम् ऎऩ्ऱु पराक्किरमत्तुक्कुप् पॆयरादलाल्, महावीरऩे ऎऩ्ऱबडि सिलैवलवा! सेवगऩे! ऎऩ्ऱ सेर्त्तियाल्, सार्ङ्गमुम् मिगै ऎऩ्ऩुम् पडियाऩ वीरप्पाडुडैयवऩ् ऎऩ्बदु पोदरुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby, in this pAsuram, to emperumAn who destroyed lankA during rAmAvathAram and who offered nectar to celestial entities when he churned the milky ocean.
+
+*malai adhanAl aNai katti madhiL ilangai azhiththavanE*!  
+*alai kadalaik kadain(dhu) amararkku amudham aruLich cheydhavanE*!  
+*kalai valavar thAm vAzhum kaNapurath(thu) en karumaNiyE*!  
+*silai valavA*! *sEvaganE*! *sIrAmA*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*malai adhanAl aNai katti* – constructing a *sEthubandhanam* (bridge) with mountains  
+*madhiL ilangai azhiththavanE* – Oh one who destroyed lankApuri which had fortified walls!  
+*alai kadalai kadaindhu* – churning the ocean which was throwing up waves  
+*amararkku* – for celestial entities  
+*amudhu aruLich cheydhavanE* – Oh one who mercifully bestowed nectar!  
+*kalai valavar thAm vAzhum* – inhabited by great people have learnt all the SAsthras (traditional texts)  
+*kaNapuraththu en karumaNiyE* – Oh my bluish gemstone, who has mercifully taken residence in thirukkaNNapuram!  
+*silai valavA* – Oh one who is an expert in drawing SrI SArngam (the divine bow)!  
+*sEvaganE* – Oh warrior!  
+*sirAmA* – Oh SrI rAma!  
+*thAlElO* – lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who constructed a bridge with mountains and destroyed lankA, which had fortified walls! Oh one who mercifully bestowed nectar to celestial entities by churning the milky ocean! Oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram which is inhabited by great people who are experts in SAsthras! Oh one who is an expert in drawing SrI SArngam! Oh warrior! Oh SrI rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**malai adhanAl aNai katti madhiL ilangai azhiththavanE** – Oh one who destroyed lankA, by building a bridge across the ocean, with mountains which have the property of sinking in water, and which was a protective fort for lankA, while lankA was further protected by its fortified walls!
+
+**alai kadalaik kadaindhu amararkku amudhu aruLich cheydhavanE** – Oh one who churned the deep ocean to take out nectar and offered it to celestial entities so that they will not face death at the hands of demons!
+
+**kalai valavar thAm vAzhum kaNapuraththu en karumaNiyE** – there are fourteen *vidhyAsthAnams* (knowledge in arts) in SAsthras, namely four vEdhas, six auxiliaries, the prologue and epilogue in *mImAmsai* (philosophy), nyAya SAsthram (treatise on justice), ithihAsa purANam and dharma SAsthram (treatise on righteousness). thirukkaNNapuram is inhabited by experts on these SAsthrams and who enjoy you in that place. Oh one who is my bluish gemstone, who has taken residence mercifully in such thirukkaNNapuram and who has the simplicity of ruling that place, by controlling such scholars!
+
+**silai valavA** – Oh one who rules over SrI SArngam, the divine bow!
+
+**sEvaganE thAlElO** – Oh one who is such a great warrior that he doesn’t need even that bow! My lullabies to you.
+
+We shall take up the 9th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -946,6 +1356,56 @@ thaLai avizhum naRungunji dhayarathan thann kulamathalaai vaLaiya oru silaiyadha
 "तळैयविऴुम्" ऎऩ्ऱदऩाल् कुऴलिऩ् परिमळत्तिऩ् मिगुदि कूऱप्पट्टदाम्: परिमळम् विञ्जिऩाल् कट्टु अविऴुमॆऩ्ग। मदलाय् = मगलै ऎऩ्बदऩ् विळि। “(वळैय वॊरुसिलै इत्यादि।) प्रहमास्त्रादिगळिल् वाय्मडियुम् ऊरै मनुष्यत्वत्तुक्कु एगान्दमाऩ विल्लाले अऴियच् चॆय्दवऩे!'' ऎऩ्ऱु वियाक्कियाऩ वाक्कियम् अच्चुप् पिरदिगळिल् काण्गिऱदु; प्रह्मास्तरादिगळिल् "ऎऩ्बदै, ॥॥॥॥कळुम् ' ऎऩ्ऱु तिरुत्तुवर् पॆरियोर्: लङ्गैयै अऴियच् चॆय्यवेणुमॆऩ्ऱु प्रह्मास्तरागिगळैप् पिरयोगित्तालुम् अन्द अस्त्रङ्गळिऩ् मुऩै मॊक्कैयागुमे यऩ्ऱि इलङ्गैक्कु ऒरु सेदमुम् विळैया तॆऩ्बदु करुत्तु। (वाय् - मुऩैयाऩदु, मडियुम् - मॊक्कैयावदऱ्‌कुक् कारणमाऩ, ऊरै - इलङ्गैयै।)। कळैगऴुनीर् इत्यादि। कळैयागप् पऱित्तुक् करैयिले पॊगडप्पट्ट सॆङ्गऴुनीर् मलर्गळ्, पॊसुट्ट इडङ्गळिले किडन्दु तऩ्निलत्तिऱ्‌पोले सॆव्वि पॆऱ्‌ऱु अलरुम् निलवळम् पॊरुन्दिय तिरुक्कण्णबुरम्। इळैयवर्गट्कु अरुळुडैयाय्!- वालियै वगैत्तु इळैयवऩाऩ सुक्रीवऩुक्कु अरुळ् पुरिन्दाऩ्; इरावणऩै वदैत्तु इऩैयवऩाऩ विबीषणऩुक्कु अरुळ् पुरिन्दाऩ् ऎऩ्ऱिऱे पॆरुमाळुक्कु प्रसित्ति। तुर्प्पलर्गळाय् इळैत् तिरुप्पवर्गळ् तिऱत्तिल् अरुळ् सॆय्बवऩ् ऎऩ्ऱुमाम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr sings lullaby to SrI rAma, who was the head of the clan of dhaSaratha and who was the archer, who destroyed lankA.
+
+*thaLai avizhum naRungunjith thayaradhan than kula madhalAy*!  
+*vaLaiya oru silai adhanAl madhiL ilangai azhiththavanE*!  
+*kaLaikazhunIr marungalarum kaNapurath(thu) en karumaNiyE*!  
+*iLaiyavargat(ku) aruLudaiyAy*! *irAgavanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thaLai avizhum naRu kunji* – Oh one whose divine hair is fragrant and is so dense that it will get loosened from its well tied state!  
+*dhayaradhan than* – dhaSaratha chakravarthi’s (emperor’s)  
+*kulam madhalAy* – Oh one who uplifted the clan!  
+*oru silai vaLaiya* – with a unique bow drawn  
+*adhanAl* – through that bow  
+*madhiL ilangai azhiththavanE* – Oh one who destroyed lankA which had fortified walls!  
+*kaLai kazhu nIr* – sengazhunIr (red water lily) flowers which were plucked as a bunch  
+*marungu alarum* – to blossom all around  
+*kaNapuraththu en karumaNiyE* – Oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram!  
+*iLaiyavargatku* – in matters related to (your) younger brothers  
+*aruL udaiyAy* – Oh one who has lot of affection!  
+*irAgavanE* – Oh SrI rAma!  
+*thAlElO* – lullaby to you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one whose divine hair is fragrant and which gets loosened despite being tied well, and who uplifted the clan of dhaSaratha chakravarthi! Oh one who destroyed lankA with a unique bow which was drawn well! Oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram where bunches of plucked red water-lilies are blossoming all around! Oh one who has deep affection towards your younger brothers! Oh SrI rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thaLai avizhum narum kunjith thayaradhan than kula madhalAy** – oh one who is having divine hair which is fragrant and which is such dense that it will get loosened and fall down despite being tied well, and being the one who uplifted the clan of dhaSaratha chakravarthi!
+
+**vaLaiya oru silai adhanAl madhiL ilangai azhiththavanE** – oh one who destroyed lankA, which was so strong that it will make even eminent weapons such as *brahmAsthra* (a powerful weapon given by brahmA) to be ineffective, with a unique bow handled by people!
+
+**kaLai kazhu nIr marungu alarum kaNapuraththu en karumaNiyE** – red water lily plant is a weed for paddy cultivation. When these plants are plucked out of the fields in thirukkaNNapuram by farmers and thrown on the sides, the flowers in them will blossom as if the plants were in their original plantation. Oh one who is mercifully residing in such thirukkaNNapuram and being the epitome of simplicity for me! The term *kaLai kazhu nIr marungu alarum* refers to the fertile nature of the soil.
+
+**iLaiyavargatku aruL udaiyAy** – Oh one who showered his affection on younger brothers and those such as guhan, sugrIvan and vibhIshaNan who were like your brothers, saying “If they are not useful to my brothers, I do not need even my sustaining airs”
+
+**irAgavanE thAlElO** – Oh SrI rAma! My lullabies to you.
+
+We shall take up next, the 10th pAsuram of this decad.
+</details>
+</details>
 </details>
 
 ## १० देअरैयुमशुररैयुम् दिशैहळैयुम्
@@ -1050,6 +1510,53 @@ dhEvaraiyum asuraraiyum dhisaikaLaiyum padaiththavanE yaavarum vandhu adi vaNang
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 सहज सत्रुक्कळाऩ तेवासुरर्गळैयुम्, अवर्गळुक्कुत् तङ्गु मिडङ्गळैयुम् स्रुष्टित्तु, स्रुष्टि प्रयोजनम् निऱैवेऱुम्बडि तिरुवरङ्गम् पॆरिय कोयिलिल् तिरुक्कण् वळर्न्दरुळुमवऩे! ऒरुवर् एऱ्‌ऱिप् पाय्च्च वेण्डादबडि, ताऩे वन्दु ऎङ्गुम् परक्कुम् कावेरियैयुडैय तिरुक्कण्णबुरत्तिले सुलबऩाऩवऩे! सार्ङ्गमॆऩ्ऩुम् विल्लैत् तऩ् करुत्तिले नडत्त वल्लवऩे! तालेलो।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr sings lullaby to emperumAn who, apart from creating all the worlds with all jIvAthmAs such as dhEvas (celestial entities) and asuras (demonic entities), is reclining at SrI rangam such that all chEthanas (those with knowledge) could come and worship his divine feet.
+
+*dhEvaraiyum asuraraiyum dhisaigaLaiyum padaiththavanE*!  
+*yAvarum van(dhu) adi vaNanga aranganagarth thuyinRavanE*!  
+*kAviri nal nadhi pAyum kaNapurath(thu) en karumaNiyE*!  
+*Evari venjilai valavA*! *irAgavanE*! *thAlElO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*dhEvaraiyum* – celestial entities  
+*asuraraiyum* – (those who were born as their enemies) demonic entities  
+*dhisaigaLaiyum padaiththavanE* – oh one who created the worlds in all the directions!  
+*yAvarum vandhu adi vaNanga* – to enable all the living creatures to come and worship at the divine feet  
+*aranga nagar* – in SrI rangam  
+*thuyinRavanE* – oh one who reclined!  
+*kAviri nal nadhi pAyum* – such that river kAviri, which gives benefits, flows  
+*kaNapuraththu en karumaNiyE* – oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram!  
+*Evari vem silai valavA* – oh one who controls the bow which implores one to shoot \[arrows\], which is beautiful and which creates fear (for enemies)  
+*irAgavanE* – oh SrI rAma!  
+*thAlElO* – lullaby to you
+
+**Simple Highlights**
+
+Oh one who created celestial entities, demonic entities and the worlds in all the directions! Oh one who reclined in SrI rangam to enable all the living creatures to come and worship at the divine feet! Oh my bluish gemstone who has mercifully taken residence in thirukkaNNapuram where kAviri, which gives lot of benefits, flows! Oh one who controls the bow which implores the holder to shoot, which is beautiful and which creates fear, in enemies! Oh SrI rAma! My lullaby to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**dhEvaraiyum asuraraiyum dhisaigaLaiyum padaiththavanE** – Oh one who created the natural enemies, celestial entities and demonic entities and who created spaces for them, to inhabit, in all the ten directions!
+
+**yAvarum vandhu adivaNanga aranga nagarth thuyinRavanE** – wasn’t the purpose of creating all of them, only for them to come and take refuge under him? Oh one who came to thiruvarangam as archAvathaAram \[incarnation as idol form\], for that purpose, and reclined!
+
+**kAviri nal nadhi pAyum kaNapuraththu en karu maNiyE** – Oh one who has come as the epitome of simplicity for all and taken residence in thirukkaNNapuram where the river kAviri, instead of having to flow through a dam where water is stored, comes on its own in full force and flows into the agricultural fields!
+
+**Evari vem silai valavA irAgavanE** – Oh one who controls, as per your wish, the bow SrI SArngam in your hands, a bow which will enable anyone, who holds it in his hands, to be an archer! It is a bow which is beautiful and which will destroy enemies by the mere stance in which it is held!
+
+**irAagavanE thAlElO** – my lullabies to you.
+
+We shall take up the last pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -1169,6 +1676,50 @@ The darling son of dasaratha at mathurantakam Thanks: Sri VCGovindarajan)
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत् तिरुमॊऴि कऱ्‌ऱार्क्कुप् पलञ्जॊल्लित् तलैक्कट्टुगिऱदु इप्पाट्टु। उरैत्त ऎऩ्बदैत् तमिऴ् मालैक्कु विसेषणमागक् कॊळ्ळामल्, पलविऩ्बाल् विऩैयालणैयुम् पॆयरागक्कॊण्डु, " उरैत्तवऱ्‌ऱै” ऎऩ उरैक्कप्पट्टदु। “तिरुक्कण्णबुरत्तिले निऩ्ऱरुळिऩ क्रुष्णऩै यऩ्ऱियिले सक्सवर्त्ति तिरुमगऩैयाय्त्तुक् कविबाडिऱ्‌ऱु” ऎऩ्ऱ वियाक्कियाऩ सूक्तिक्किणङ्ग, पाट्टिऩडैवे अरुवयित्तु उरैप्पिऩुमाम्। पाङ्गाय पक्तर्गळ् = कौसल्यै तिरुत्तायारायिरुन्दु अनुबवित्ताऱ्‌पोलवुम्, इव्वाऴ्वार् पक्तरायिरुन्दु अनुबवित्ताऱ्‌पोलवुम् पगवदनुबवत्तैप् पॆऱुवार्गळॆऩ्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr brings the decad to an end by enunciating the benefits to those who learn this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*en kAguththan thannadi mEL* – with regard to my chakravarthi’s divine son  
+*thAlElO enRu uraiththa* – pAsurams sung (by SrI kausalyai) as lullabies  
+*kol navilum vEL valavan* – one who is holding the spear which is engaged in killing  
+*kudai kulasEkaran* – kulaSEkhara AzhwAr who has the regal white umbrella  
+*kanni nan mAmadhiL pudai sUzh kaNapuraththu* – in thirukkaNNapuram which is surrounded on all four sides by the indestructible, great, beautiful, huge fortified walls  
+*sonna* – mercifully composed  
+*panniya* – being widespread  
+*nUl* – being distinguished  
+*thamizh mAlai* – hymns which are in thamizh  
+*paththum* – all ten  
+*vallAr* – those who learn  
+*pAngu Aya paththargaL* – are devotees who are qualified to enjoy emperumAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kulaSEkhara AzhwAr, who has the regal, white coloured umbrella and who holds the spear which is engaged in killing \[enemies\], mercifully composed ten pAsurams in thamizh which are lullabies sung by SrI kausalyai on the divine son of chakravarthi (dhaSarathan), SrI rAma. SrI rAma is residing in thirukkaNNapuram which is fortified with walls which are surrounding on all four sides, which are indestructible, great, beautiful and huge. Those who learn these ten pAsurams will be devotees of that SrI rAma, and are qualified to enjoy him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kanni nal mAmadhiL sUzh kaNapuraththu en kAguththan** – emperumAn who is mercifully in the standing posture in thirukkaNNapuram which is surrounded on all the sides by indestructible, great, beautiful and huge fortified walls. Even though the perumAL, who has mercifully come and taken residence in thirukkaNNapuram, is kaNNan only, AzhwAr recited these pAsurams on emperumAn assuming him to be SrI rAman only and not as kaNNan.
+
+**thannadi mEl thAlElO enRu uraiththa thamizh mAlai** – the lullabies sung by SrI kausalyA dhEvi on her son, SrI rAman, in his infant days, which AzhwAr composed as thamizh songs on thirukkaNNapuram emperumAn.
+
+**kol navilum vEl valavan kudai kulasEkaran sonna** – the manner in which AzhwAr held the spear will make people exclaim “How cruel is the spear in destroying his enemies!”, along with the regal white umbrella which indicates that he is the king of all kings. Songs composed by such kulaSEkhara AzhwAr.
+
+**panniya nUl paththum vallAr** – those who are experts in learning these pAsurams which have spread far and wide in thamizh speaking world, and which do not have any deficiency.
+
+**pAngAya paththargaLE** – they will get to enjoy emperumAn in the same manner as kausalyA dhEvi did, as a mother and kulaSEkhara AzhwAr did, as a servitor.
+
+Next, we shall take up the pravESam of the 9th decad.
 </details>
 </details>
 </details>

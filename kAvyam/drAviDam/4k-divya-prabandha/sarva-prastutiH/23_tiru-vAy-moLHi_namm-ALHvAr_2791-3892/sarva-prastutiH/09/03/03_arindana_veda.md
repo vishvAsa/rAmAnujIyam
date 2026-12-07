@@ -1,7 +1,6 @@
 +++
 title = "०३ अरिन्दन वेद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९७ - ०३</summary>
 
 अरिन्दन वेद अरुम्पॊरुळ्नूल्गळ्  
@@ -14,7 +13,7 @@ title = "०३ अरिन्दन वेद"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ज्ञातृ-त्रयी दुर्बोधार्थस्य शास्त्राणि, जानन्तीति स्वीकुर्वन्तु [[दुर्ज्ञेयपदार्थ|दुर्ज्ञेय-पदार्थं]] तस्मात्। जानन्तस् सर्वे [[हरि|हरिं]] नत्वा ज्ञातवन्तो दुःखानां क्षेत्रौषधम् ॥ ३ ॥
 </details>
@@ -33,7 +32,7 @@ He gave me the fortune of knowing him truly.
 वेदगळु अनादियादम यारिन्दलू रचिसल्पट्टवल्ल, आद्दरिन्द याव दोषगळू, तप्पु इल्लदॆ, इद्दुदन्नु इद्दन्तॆ तिळियलु साध्यवाद अर्थगळन्नु हेळुवन्थम. नारयणनन्नु ऒळ गॊण्डन्तॆ ऎल्लवन्नू तिळियपडिसुमदक्कागिये वेदवॆम्बश्रुतियू, इतर ऎल्लशास्त्रगळू, ब्रह्म सूत्रमुन्ताद ग्रन्थगळू उण्टादवॆन्दु तीर्मानिसबहुदु. अमगळन्नु अभ्यसिसि अमगळल्लिरुव अर्थगळन्नुतिळिद ज्ञानिगळु ऎल्लापापगळन्नू होगलाडिसुव हरियन्नु नमस्करिसि, संसारदल्लि रुव व्याधिगळन्नु दुःखगळन्नु नाशपडिसुव दिव्यऔषदम अवने ऎन्दु अरितरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दुर्बोध-वेद-परमार्थ-विद्-आप्त-शास्त्रं
 दुर्ज्ञेयम् एनम् अवबोधयतीह तस्मात् ।
@@ -82,13 +81,13 @@ As the fountain source of bliss supreme and on Him dote not.)
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 वेदाः, वेदार्थ-विद ऋषयश् च यावज् जानन्ति तावद् एव विना, स्वात्मानं मम पूर्णतया ज्ञापितवान् इति प्रीतो भवति।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 ज्ञात्रित्यादि — दुर्ज्ञेयार्थस्य ज्ञातारो ये वेदास् तद्-रूपाणि शास्त्राणीत्य् अर्थः; अथवा, जानत्सु वेदेषु दुर्ज्ञेयानाम् अर्थानां निष्कर्षकाणि ब्रह्मसूत्रेतिहास-पुराणानीत्य् अर्थः। जानन्तीति स्वीकुर्वन्तु दुर्ज्ञेय-पदार्थं तस्मात् — "दुर्ज्ञेय" इत्य् एतावज् जानन्तीति स्वीकारो ऽलम्, "यतो [[वाचों|वाचो]] निवर्तन्ते"[^3_3_1] "यस्यामतं तस्य मतम् — अविज्ञातं [[विजानता२|विजानताम्]]" (केनोपनिषद् २.३) इत्य् एतावज् जानन्ति। जानन्तः सर्वे — अन्ये ज्ञानवत्त्वेन प्रसिद्धाः पराशर-व्यास-वाल्मीकि-प्रभृतयो महर्षयश् च। हरिं नत्वा — सर्व-दुःख-निवर्तकम्, नत्वा — आश्रित्य। ज्ञातवन्तो दुःखानां [[छेत्रौषधमु*|छेत्त्र्-औषधम्]] — "संसार-दुरित-भैषजम्" इत्य् एतावज् ज्ञातवन्तः। "संसार-सर्प-सन्दष्ट-नष्टचेष्टक-भेषजम्"। तस्य [[भोग्यतार्या|भोग्यतायां]] नावगाहन्त, तस्य निरपेक्षोपाय-भावेन [[भावेनावागाहन्त|नावगाहन्त]]॥ ३ ॥
 
@@ -97,7 +96,7 @@ As the fountain source of bliss supreme and on Him dote not.)
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वेद और वेद्रार्थ के तत्त्ववेत्ता ऋषिगण जितना जानते हैं- उतना ही न होकर, उससे आगे भी सर्वेश्वर ने अपने विग्रह विशिष्ट स्वरूप का पूर्णरूप से मुझे ज्ञान करा दिया; यह विचार कर, इस गाथा में आल्वार प्रसन्न होते हैं ।
 
@@ -151,5 +150,78 @@ As the fountain source of bliss supreme and on Him dote not.)
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Vedas proclaimed, “Vedāha metaṃ Puruṣaṃ Mahāntaṃ....”, that is, the Supreme Lord has been comprehended by them. But what indeed did they know except that the Lord is not easy of comprehension? The ‘Itihāsas’ (Rāmāyaṇa and Mahā-Bhārata) and the ‘Purāṇas’, which serve as the key to the study of the Vedas, fare no better. And what about the great sages like Vyāsa, Parāśara and Vālmīki? They could see in the Lord, no more than the cure for all their ills and evils—“Haraṇā Deva dukkānāṃ [Haṛṛtyabhidīyate][?]”, It is a pity, they could not delve deeper than this and revel in His exquisite Form and nectarean sweetness, as the Āḻvār Saints did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr becomes pleased saying “emperumAn who is beyond the knowledge of vEdhams and rishis, revealed himself completely to me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRindhana – knowledgeable as said in “*vEdhAhamEdham*“  
+vEdham – vEdhams  
+arum – difficult be known  
+poruL – that which determines the nature of entities  
+nUlgaL – SAsthrams such as braham sUthram, ithihAsams, purANams etc
+
+(as said in “*yathO vAchO nivarthanthE*” and “*yasyAmatham thasya matham*“, as per “*avigyAtham vijAnathAm*“)  
+arum – difficult to be known  
+poruLAdhal – as an entity  
+aRindhana – as known  
+koLga – can be accepted;  
+aRindhanar – vaidhika purushas who knew as said in “*aham vEdhmi mahAthmAnam*“  
+ellAm ariyai – sarvESvara who annihilates all sins  
+vaNangi – surrender  
+nOygaL – (their) great disease of samsAra (bondage in material realm)  
+aRukkum – to sever  
+marundhE – as the great medicine  
+aRindhanar – only knew as much.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SAsthrams such as brahmasUthram, ithihAsam, purANam etc help in knowing the nature of entities which are difficult to be known through vEdhams alone, even though vEdhams are expected to be knowledgeable as mentioned in the saying *vEdhAhamEdham.* bhagavAn is an entity who is difficult to be known even through these SAsthrams (brahmasUthram etc). vaidhika purushas (followers of vEdhams), as mentioned in the saying *aham vEdhmi mahAthmAnam*, who knew sarvESvara, the annihilator of all sins, knew only that he is the great medicine to sever the great disease of samsAra. But, unlike them, we have learnt his quality of being enjoyable as well as other qualities such as *Seelam* etc as manifested by him. This has to be read along with the word *aRindhanam*, mentioned in the pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRindhana …* – vEdhams, the SAsthrams, which have knowledge about the subjects which are most difficult to know; alternate explanation – SAsthrams such as brahmasUthram, ithihAsams, purANams etc determine the meanings of entities which are difficult to understand in vEdhams.
+- *aRindhana koLga* – One can only know that “he is difficult to be known” as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned), kaushIdhakI upanishath “*yasyA matham thasya matham”* (one who thinks he does not know, knows) and kaushIdhakI upanishath “*avigyAtham vijAnathAm*” (one who thinks he knows, does not know).
+- *aRindhanar ellAm* – The greatly knowledgeable sages such as parASara, vyAsa, vAlmIki.
+- *ariyai vaNangi* – vaNangi – ASrayaNa (surrender). Surrendering unto the one who removes all sorrows.
+- *aRindhanar, nOygaL aRukkum marundhE* – They only knew that emperumAn is “*samsAra dhuritha bhEshajam*” (the quick medicine to eliminate samsAra); “*samsAra sarpa sandhashta  nashta chEshtaika bhEshajam*” (Those who are bitten by the snake of samsAra and remain unconscious, will be freed as soon as they hear the name of krishNa). They did not immerse in his enjoyability; another explanation – they did not immerse in his being the unconditional means.
+</details>
 </details>
 </details>

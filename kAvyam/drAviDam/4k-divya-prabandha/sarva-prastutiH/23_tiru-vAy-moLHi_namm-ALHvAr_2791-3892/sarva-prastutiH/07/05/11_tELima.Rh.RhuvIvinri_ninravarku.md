@@ -1,7 +1,6 @@
 +++
 title = "११ तॆळिमऱ्ऱुवीविन्रि निन्रवर्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०७ - ११</summary>
 
 तॆळिमऱ्ऱुवीविन्रि निन्रवर्कु इन्बक्कदिशॆय्युम्  
@@ -14,7 +13,7 @@ title = "११ तॆळिमऱ्ऱुवीविन्रि निन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वैशद्यं प्राप्य नाशं विना स्थितानाम् आनन्द-गतिं कुर्वन्तम्, वैशद्यं प्राप्तं कृष्णं सुन्दर-कुरुकापुरी-शठकोपेन प्रणीते ।  
 [[वंशद्यवत्सहस्र|वैशद्यवत्-सहस्रे]] एतद् दशकम् अभ्यस्यन्तस् ते, [[वैशद्यवच्चितनाः|वैशद्यवच्-चेतनाः]] पाप-प्रचुरायां त्रिलोक्याम् ॥ ११ ॥
@@ -36,7 +35,7 @@ in all the three worlds.
 भगवन्तन विषयदल्लि तिळियादुदू आदरॆ निष्कर्षवादुदू आद ज्ञानवन्नु हॊन्दिरुववरु अवनन्नु हॊन्दलु बेराव उपायगळन्नू हुडुकदे अवनन्नु शरणु हॊन्दुमदॊन्दन्ने उपा यवॆन्दु परिगणिसुवरु. अन्थाज्ञानिगळिगॆ कृष्णनू तन्न पाददडियल्लि आश्रयकॊट्टु तन्न दासरॆन्दु अवरन्नु स्वीकरिसुवनु. अदे शरणागतियु नीडुव परमसुख, आदरॆ, तन्नन्नाश्रयिसिदवरिगॆ अदक्किन्तलू हॆच्चिन सुखवन्नु नीडलागलिल्लवल्ला ऎम्ब कॊरगु. अवनिगॆ उदा. द्रौपदियु कष्टदल्लि अवन मॊरॆहोदाग अक्षय वस्त्रवन्नित्त कृष्णनिगॆ अवळु, “कृष्णा\! नन्नन्नु कापाडु.” ऎन्दु केळुव मॊदले अवळन्नु कापाडलिल्लवल्ल ऎम्ब कॊरगू कॊनॆयवरॆगू इत्तन्तॆ. इन्था कृष्णन विषयदल्लि करुहूरिन शटकोपनु हेळुव, दिव्यज्ञानवन्नीयुव साविर पद्य गळल्लि उळ्ळ ई हत्तुपद्यगळन्नु अरितु अनुभविसि, भक्तियिन्द हाडुववरु त्रिगुणगळाद सत्व रजस्सु तमस्सुगळुइरुव मूरुलोकगळल्लि ऎल्लेइद्दरू, ऒळ्ळॆय ज्ञानिगळागिरुत्तारॆ. ऎल्ला जीवराशिग ळिन्द संसारदल्लिद्दु, भगवन्तनन्नु प्रीतिसुववरागिरुत्तारॆ. इदे ई हत्तु पद्यगळ फलश्रुति.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्यग्-ज्ञानम् अवाप्य सु-स्थिर-हृदां भोग्यां गतिं कुर्वता
 ज्ञानेनाञ्चित-कृष्णम् ईड्य कुरुकाधीशः शठारेः कृतौ ।
@@ -100,13 +99,13 @@ Will clarity of mind attain even in this land of dismal distress.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यन्तः, संसारे स्थिता एव शुद्धभावा इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 वैशद्यं प्राप्येत्यादि - ' प्राप्यप्रापकावुभावपि स एवे 'त्यध्यवस्य, पश्चाल्लौकिकानां व्यापारं दृष्ट्वा वा युक्तयाभासमवलोक्य वा ततो निवृत्तिं विना स्थितानाम् । भारतसम रे स्थित्वाऽर्जुनमवलोक्य 'मयोक्तमिदं तव मनसि सुदृढं जातं वा, उत संदिग्धं वे 'ति पप्रच्छ, 'स्थितोऽस्मी (गी॰ १८.७३) 'त्यवदत्, सः 'तर्हि मम कार्यविषये किं कर्तुं विचारित' मित्यपृच्छत्, 'करिष्ये वचनं तव' = 'भवताऽऽज्ञप्तं कैङ्कर्यं कुर्यामित्यवोचत्किल । 'अर्जुनश्च स्वामिनमलभत, न वा ?" इति कलिवैरिदासो यतिमपृच्छत्, 'अनेन तव कार्य किम् ? अस्य वक्ता सर्व- साधारणश्चेदियं भगवदुक्तिरिति निश्चयश्चेत् स्वस्वकर्मानुकूलं रुच्यनुकूलं प्राप्नुवन्ति, प्राप्तान्निरूप्यावलोक्य न खलु वयमाश्रयितुं विचारयाम' इत्यवोचत् । सन्निधाने शीतलं जलं तिष्ठति चेत्, तत्पानेन निवृत्तपिपासं दृष्ट्वा न खलु तृषितो जलं पिबेत् । आनन्दगतिं कुर्वन्तम् - निरतिशयानन्दरूपं प्राप्यं ददतम् । वैशद्यं प्राप्तं कृष्णम् - अस्य वैशद्याभाव- प्रयुक्तक्लेशस्य निवृत्तिर्यथा स्यात्तथाऽस्य नित्यकैङ्कर्यस्य प्रदाने स्वयं वैशयं प्राप्यैव स्थितं कृष्णम् । अहं स्मरामिवत् । वैशद्यवत्सहस्र - सो क्षुभितं जलमेकैकस्मिन् प्रदेश आगत्य प्रसन्नं सदुपयोगयोग्यं यथा भवति, तथाऽधिकृताधिकारः[^5_11_2] तृणपनसनिर्यासद्रवव- देकस्य निष्कर्षविवेकायोग्यत्वेन स्थितो वेदार्थः, सर्वाधिकारः सर्वसंशयनिवृत्तिमान् प्रसन्नो जात एतत्पार्श्वे[^5_11_3] आगमनानन्तरम् । एतद्दशकमभ्यस्यन्तस्ते वैशद्यवच्चिन्तनाः -- एतद्दश- कस्याभ्यासे शक्ताः, अयं सूरिरिव वैशद्यवन्मनस्का भवेयुः । देशविशेषगमने सति किं तादृशवैशद्यावाप्तिः ? इति चेत्, पापप्रचुरायां त्रिलोक्याम् - पापभूयिष्ठे देश इत्यर्थः । ततः परं कुत्रचिद्देशविशेषे[^5_11_4] गतेन प्राप्यं वैशद्यं, तत्प्रतिकोटावत्र स्थित्वैव प्राप्नुयुः । सर्वे - श्वरः स्वयमेवात्रावतरति चेदपि शोकमोहोत्पादन समर्थे संसारे स्थिता एव- वैशद्यवच्चितनाः । हेय प्रत्यनीकवस्त्वपि स्वमार्गे कर्तुं शक्तायामस्यां विभूतौ स्थित्वैव शुद्धभावास्तिष्ठेयुः ॥
 
@@ -118,7 +117,7 @@ Will clarity of mind attain even in this land of dismal distress.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आत्मैकरक्षणपरानवतार हेतूनन्यादृशान् गुणगणानपहाय शौरे: । अन्यत्कथं मतिमतामवबोधनीयमित्यान्यपर्यमलुनादधिपंचमं सः ॥ ६५ ॥
@@ -133,7 +132,7 @@ Will clarity of mind attain even in this land of dismal distress.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, इस संसार में रहते हुए भी शुद्धभाव वाले अर्थात् भगवदनुभवपरायण बनेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -219,5 +218,90 @@ Will clarity of mind attain even in this land of dismal distress.
 *Nampiḷḷai*: “Sire, did Arjuna attain the Lord or not?”
 
 *Nañcīyar*: “It is immaterial whether Arjuna attained God or not and your question is hardly relevant. We have to pin our faith to Gītā as the Lord’s teachings without enquiring who are all the beneficiaries, even as the thirsty quench their thirst by drinking nice, cool water at sight, without caring to ascertain the names of those whose thirst has already been quenched by drinking water”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who practice this decad, are pure-natured even while being in samsAram”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theLivu – clarity (that emperumAn is both upAyam (means) and upEyam (goal))  
+uRRu – acquire
+
+(for that)  
+vIvu – break  
+inRi – without  
+ninRavarkku – those who remain (firm)  
+inbam – in the form of unlimited bliss  
+gathi – goal  
+seyyum – one who grants  
+theLivuRRa – (even when AthmAs are unclear in this principle) he who protects with clarity in this principle  
+kaNNanai – krishNa who is easily approachable for his followers  
+then – attractive  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoken  
+theLivuRRa – which bring clarity in those who relate to \[by learning, reciting\]  
+AyiraththuL ivai paththum – this decad among the thousand pAsurams  
+vallAravar – those who are capable of practicing  
+pA – vastness restricted by karma  
+maru – having  
+mUnRu – having differences due to the three qualities (sathva, rajas, thamas)  
+ulagaththuLLE – in the universe  
+theLivu – full expansion of knowledge, which is a result of Sudhdha sathva guNam (pure goodness)  
+uRRa – having  
+sindhaiyar – will have the heart
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having acquired the clarify, those who remain without break in that state, are granted the goal in the form of unlimited bliss by krishNa who is easily approachable for his followers and who protects with clarity in this principle of his being the means/goal; nammAzhwAr, the leader of the attractive AzhwArthirunagari, mercifully spoke this decad among the thousand pAsurams which bring clarity in those who relate to them; those who are capable of practicing this decad, will have the heart which has full expansion of knowledge, which is a result of Sudhdha sathva guNam, while being in this universe which has vastness restricted by karma and having differences due to the three qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *theLivuRRu …* –  For those who have firm faith in “Only emperumAn is the prApya (goal) and prApaka (means)”, and subsequently do not waver seeing the actions of the worldly people or superficial words \[of other philosophers\]. In mahAbhAratha war, \[after explaining the important principles in SrI bhagavath gIthA\] krishNa asked arjuna “Did you understand what I explained or not?”, arjuna replied in SrI gIthA 18.73 “*sthithO’smi*” (standing firm, with realisation of truth); emperumAn asked “So, how are you going to perform my work?”, arjuna replied “*karishyE vachanam thava*” (will act according to your instructions) – “I will act according to the orders of your highness”. nampiLLai asked nanjIyar “Did arjuna get emperumAn \[i.e. did he get liberated\]?” nanjIyar mercifully replied “How does it matter to you? As the one \[emperumAn\] who spoke this, is common to all, and as bhagavAn’s words are certain, one will get according to their acts and desire; we are not trying to surrender unto him analysing who else has got it”. When a thirsty person sees cool water, to drink it and quench his thirst, he does not wait for someone else to quench his thirst first.
+- *inbak kadhi seyyum* – he will grant the reward of unlimited bless.
+- *theLivuRRa kaNNanai* – To compensate the lack of clarity in him (AthmA), krishNa who is very clear in granting eternal kainkaryam to him. As said in varAha charama SlOkam “… *aham smarAmi …*” (When my devotee surrenders to me when he is stable, I will think about him and uplift him at the time of death when he can neither think nor say my names).
+- *theLivuRRa Ayiram* – Just as water, which is muddy in mountain, will become clear after travelling and reaching certain spots, and be usable for everyone, the principles of vEdham which are to be pursued only by qualified persons \[brAhmaNa, kshathriya and vaiSya – males\], and are mixed with chaff and sticky substances which makes it difficult to separate the real principles from the extraneous ones, became pursued by all, and cleared of all doubts, only after being revealed by AzhwAr.
+- *ivai paththum vallAravar theLivuRRa sindhaiyar* –  Those who can practice this decad, will have a clear heart/mind like this AzhwAr.
+
+When asked “Would we have such clarity once we reach paramapadham?” AzhwAr says,
+
+- *pAmaru mUvulagaththuLLE* – “pApa” is shortened to be “pA” – implies the land which has abundance of sins. The clarity one will acquire after reaching paramapadham, will be acquired in this samsAram itself, which is contrary to paramapadham; those who will acquire clarity in this samsAram itself where even when sarvESvaran descends, he is put through sorrows and bewilderment; they will become pure-natured while being in this samsAram which will bring emperumAn himself who is opposite to all defects, in line with its nature.
+</details>
 </details>
 </details>

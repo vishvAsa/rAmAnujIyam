@@ -1,7 +1,6 @@
 +++
 title = "०७ मॆय्यनागुम् विरुम्बित्तॊळुवार्क्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७८ - ०७</summary>
 
 मॆय्यनागुम् विरुम्बित्तॊळुवार्क्कॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०७ मॆय्यनागुम् विरुम्बित्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सत्यो भवेद् आदृत्याश्रयतां सर्वेषाम्, मिथ्या भवेद् बहिर् एवाश्रयतां सर्वेषाम् । केदारे यत्र मत्स्य-विशेषा उच्चलन्ति तत्र श्रीकृष्णपुरे, गुरु-हृदये निवेशयतां सन्निहित एव । ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ is near to those who embrace him in their hearts.
 तन्नन्ने नाम हॊन्दबेकाद परमगति, प्रयोजनवॆन्दु भाविसि, बेरॊन्दु उपाय वन्नु हुडुकदे इरुववरॆल्लरिगू, तानिरुवन्तॆये तन्नन्नु तोरिसिकॊळ्ळुत्तानॆ. स्वामि, बेरॆ उद्दे शगळिगागि तन्नन्नु आश्रयिसुववरिगॆ अवरु ऎष्टे दॊड्डवरादरू, तन्नन्नु तानु तोरिसिकॊळ्ळलार. तन्नन्ने बयसुववरु ऒन्देऒन्दुबारि नमस्कारवन्नु माडिदरूसाकु, अवनु हेगॆ सुलभनागु वनु ऎन्दरू, जलसमृद्धियिरुव तिरुक्कण्णपुरदल्लि, मीनुगळु हॊलगद्दॆगळल्लि उत्साहदिन्द चिम्मि कुणियुमदन्नु नोडुत्ता अल्लि नॆलॆसिरुव स्वामियु, ऎल्लरिगू बन्धुवागि सर्वेश्वरनु, अवनन्नु नम्बि आश्रयिसुव ऎल्लरिगू सुलभनु. इदरल्लि सन्देहवे इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आदृत्य स्वं शरणम् अयतां सत्य-भूतो ऽखिलानां
 मिथ्या-भूतो बहिर् अधिगत-प्रह्व-भावाखिलानाम् ।
@@ -87,13 +86,13 @@ To those that keep Him in their hearts imbedded.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अनन्य-प्रयोजनानां सुलभो भवेत् प्रयोजनान्तर-पराणां तद् दत्त्वा स्वयं दूरे तिष्ठेदित्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 सत्यो भवेदित्यादि — अनन्य-प्रयोजनतया स्थितानां ते के वा स्युर् अपेक्षितं सर्वदा प्रवर्तयेत्; बहिर् एवाश्रयणं कुर्वतां बन्धकांस् तान् पुरुषार्थान् आदृत्य ददत् स्वम् आदाय दूरे भवेत् । “कृष्णाश्रयाः कृष्ण-बलाः” (भार॰ द्रोणप॰ १८३.२४) इत्य् उक्तानां सत्यो भवेत्; सेना-सहायम् अपेक्ष्यागतस्य [[दुर्याेधनस्य|दुर्योधनस्य]] नारायण-गोपालान् सर्वान् दत्त्वा स्वयं पाण्डवानाम् अर्थे स्थित्वा  
 
@@ -103,7 +102,7 @@ To those that keep Him in their hearts imbedded.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में आल्वार यह रहस्य बता रहे हैं कि - भगवान् अनन्य प्रयोजन वाले प्रेमियों के सुलभ रहते हैं, किन्तु अन्य प्रयोजन में रुचि रखने वालों को वह वस्तु देकर स्वयं दूर हो जाते हैं ।
 
@@ -160,5 +159,117 @@ To those that keep Him in their hearts imbedded.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord stays in His worshippable from at Tirukkaṇṇapuram, revealing Himself fully, unto those that love Him disinterestedly, as an end in itself, and concealing His true nature from those who seek petty, personal favours from Him and formally propitiate Him to secure their personal ends, devoid of true love unto Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+virumbith thozhuvArkku ellAm – for those who desirously surrender unto him, having him as the goal  
+meyyan Agum – he will shine manifesting his ultimate form of being the goal;  
+puRamE thozhuvArkku ellAm – for those who surrender unto him seeking other benefits  
+poyyan Agum – will hide himself after granting those benefits;  
+seyyil – the fields, which are the natural habitat  
+vALai – vALai fish  
+ugaLum – jumping around  
+thirukkaNNapuraththu – in thirukkaNNapuram  
+aiyan – being the natural relative for both categories of persons  
+Agaththu aNaippArgatku – for those who consider him as the means, in their heart  
+aNiyanE – (while being a natural relative) he remains distinguishedly easily approachable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who desirously surrender unto him having him as the goal, he will shine manifesting his ultimate form of being the goal; for those who surrender unto him seeking other benefits, he will hide himself after granting those benefits; for those who consider him as the means, in their heart, being the natural relative for both categories of persons, he remains distinguishedly easily approachable in thirukkaNNapuram where the vALai fish are jumping around in the fields, which are their natural habitat.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *meyyan Agum …* – For those who are ananyaprayojana, whoever they may be, he will completely fulfil their desires; for those who surrender unto emperumAn seeking other benefits, he will eagerly grant those benefits which lead to bondage and keep himself away from them. For those who remain as said in mahAbhAratham dhrONa parvam “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the pANdavas, krishNa is the final goal to be attained, krishNa is their strength and krishNa is their Lord), he will remain truthful; as he gave his nArAyaNa sEnai (army of his associates) and gOpAla sEnai (army of cowherds) to dhuryOdhana who came praying for army, he remained with pANdavas and destroyed dhuryOdhana et al and hence remained untruthful to them.
+- *seyyil …* – emperumAn, the supreme relative who is standing in thirukkaNNapuram where the fish are jumping around and living joyfully in the fields. Implies that the abode is so enjoyable that even the animals are living there joyfully. For those who keep him in their hearts, he will be their servitor; for those who are ananyaprayOjana, he will remain as said in  SrI rAmAyaNam bAla kANdam 31.4 SrI rAma tells viSvAmithra “*imau sma muniSArdhUla! kinkarau sampasthithau \| AgyApaya yathEshtam vai SAsanam karavAva kim \|\|*” (Oh best among sages! We are near you to serve your highness. You can order us. What should we do?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram, AzhwAr says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
+
+*meyyan Agum virumbith thozhuvArkkellAm*  
+*poyyan Agum puRamE thozhuvArkkellAm*  
+*seyyil vALai ugaLum thirukkaNNapuraththu*  
+*aiyan AgaththaNaippArgatku aNiyanE*
+
+For those who desirously surrender unto him having him as the goal, he will shine manifesting his ultimate form of being the goal; for those who surrender unto him seeking other benefits, he will hide himself after granting those benefits; for those who consider him as the means, in their heart, being the natural relative for both categories of persons, he remains distinguishedly easily approachable in thirukkaNNapuram where the vALai fish \[scabbard\] are jumping around in the fields, which are their natural habitat.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। तऩ्ऩैये आसैप्पडुबवर्गळुक्कुत् तऩ्ऩै ऎळिमैयागक् कॊडुत्तु, वेऱु विषयङ्गळै विरुम्बुबवर्गळुक्कु अवऱ्ऱैक् कॊडुत्तु विलगि निऱ्पाऩ् ऎऩ्गिऱार्।
+
+*मॆय्यऩ् आगुम् विरुम्बित् तॊऴुवार्क्कॆल्लाम्*  
+*पॊय्यऩ् आगुम् पुऱमे तॊऴुवार्क्कॆल्लाम्*  
+*सॆय्यिल् वाळै उगळुम् तिरुक्कण्णबुरत्तु*  
+*ऐयऩ् आगत्तणैप्पार्गट्कु अणियऩे*
+
+तऩ् विषयत्तिल् प्रयोजऩ पुत्तियुडऩ् इरुप्पवर्गळुक्कुत् तऩ्ऩुडैय उयर्न्द निलैयैक् काट्टिक् कॊडुत्तु निऱ्पाऩ्। वेऱु सिल प्रयोजऩङ्गळै आसैप्पट्टु आच्रयिप्पवर्गळुक्कु अन्द प्रयोजऩङ्गळैक् कॊडुत्तु ताऩ् मऱैन्दु निऱ्पाऩ्। वयलिले वाळै मीऩ् तुळ्ळि विळैयाडुम् तिरुक्कण्णबुरत्तिले इरुक्कुम् ऎल्लोरुक्कुम् स्वामियाऩवऩ् तङ्गळ् उळ्ळत्तिले तऩ्ऩैप् पलमाग निऩैप्पवर्गळुक्कु मिगवुम् ऎळियवाऩाग इरुप्पाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ अनन्यप्रयोजनरिगॆ (कैंकर्‍यवन्नु हॊरतु एनन्नू अपेक्षिसदवरिगॆ) ऎंपॆरुमानरु सुलभवागि दॊरकुत्तारॆ. आदरॆ प्रयोजनांतरपररिगॆ (बेरॆ प्रयोजनवन्नु अपेक्षिसुववरिगॆ), अवर आसॆगळन्नु पूरैसि, अवरिंद दूरवे उळिदुबिडुत्तारॆ.”  
+  
+***मॆय्यनागुम् विरुम्बि त्तॊऴुवार्क्कॆल्लाम्,  
+पॊय्यनागुम् पुऱमे तॊऴुवार्क्कॆल्लाम्,  
+शॆय्यिल् वाळै उगळुम् तिरुक्कण्णपुरत्तु  
+ऐयन्, आगत्तणैप्पार्गट्कु अणियने ॥***  
+  
+यारु ऎंपॆरुमानरिगॆ अवनन्ने अंतिम गुरियन्नागि तिळिदु शरणु हॊंदुत्तारो, अवरिगॆ ऎंपॆरुमानरु अंतिम गुरियागि तम्म हॊळॆयुव रूपवन्नु तावे स्थापिसुत्तारॆ. अवरन्नु बिट्टु बेरॆ प्रयोजनगळिगागि शरणागतरागुत्तारो, अवरिगॆ आ वरगळन्नु कॊट्टु तम्मन्नु तावु अवरिंद मरॆ माचिकॊळ्ळुत्तारॆ. तम्म हृदयदल्लि यारु अवनन्नु दारियागि नॆनॆयुत्तारो, अवरिगॆ मत्तु स्वाभाविकवागि तम्मॊंदिगॆ संबंधवन्नु हॊंदिरुव ऎरडू पंगडद व्यक्तिगळिगॆ अवरु विशेषवागि सुलभवागि सिगुव , वाळै मीनुगळु सहजवागि वासिसुव गद्दॆगळन्नु हॊंदिरुव, तिरुक्कण्णपुरदल्लि वासवन्नु हॊंदिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** “अनन्यप्रयोजनुलकु (कैंकार्यं तप्प वेरे अपेक्ष लेनिवारु) अतडि  प्राप्ति सुलभ तरमु चेस्ताडु, अदे विधमुगा प्रयोजनान्तरपरुलकु (इतर लाभालु कोरुकुनेवारु) अतडु वारि कोरिकलनु नॆरवेरुस्ताडु कानी वारिकि दूरंगा उंटाडु”, अनि आळ्वारु विवरिसुन्नारु.
+
+मॆय्यनागुं विरुंबि त्तॊळुवार्कॆल्लां  
+पॊय्यनागुं पुऱमे तॊळुवार्कॆल्लां  
+शॆय्यिल्‌ वाळै युगळुं  तिरुक्कण्णपुरत्तु  
+ऐयन् आगत्तणैप्पार्गट्कु अणियने
+
+अतडिने लक्ष्यंगा चेसुकॊनि इष्टपूर्वकंगा शरणागतुलैन वारिकि, अतडु तन अत्युन्नत स्वरूपान्नि लक्ष्यंगा चूपिस्ताडु. इतर प्रयोजनालनु कोरुतू तननु आश्रयिंचिन वारिकि, वारि आ कोरिकलनु अनुग्रहिंचिन तरुवात वारि यॆडल तननु तानु दाचुकुंटाडु; ई रॆंडु वर्गाल वारिकि तानु, वारि सहज बंधुवुगा, चेपलु ऎगिरि गॆंति आटलाडु चेनुलु उन्न तिरुक्कण्णपुरंलो तेलिकगा चेरुकुनेटट्टु निवासुडै उन्नाडु.
+</details>
 </details>
 </details>

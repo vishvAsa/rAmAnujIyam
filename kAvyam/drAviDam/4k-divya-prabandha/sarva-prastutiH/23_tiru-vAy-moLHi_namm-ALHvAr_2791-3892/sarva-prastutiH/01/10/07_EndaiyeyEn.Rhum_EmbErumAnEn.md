@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎन्दैयेयॆन्ऱुम् ऎम्बॆरुमानॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९६ - ०७</summary>
 
 ऎन्दैयेयॆऩ्ऱु मॆम्बॆरुमाऩॆऩ्ऱुम्,  
@@ -34,7 +33,7 @@ I will keep you in my heart:”
 देवतॆगळु नित्यसूरिगळू यारन्नु “तन्दॆ, स्वामि” ऎन्दु अवरवर चिन्तनॆयल्लिट्टुकॊण्डु, मनः पूर्वकवागिहॊगळिहाडुत्तारो आ सकलैश्वर्यसम्पनन्ने पापियाद नानू सह” नन्न तन्दॆये, नन्न स्वामिये” ऎन्दु चिन्तिसुत्तेनॆ. हागॆये हेळुत्तिरुत्तेनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तातेति नायक [[समेति|ममेति]] निवेशयामि
 [[चित्रे|चित्ते]] वदामि च तथा ऽहम् अनन्त-पापः ।
@@ -44,9 +43,10 @@ I will keep you in my heart:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-( x-ra-8 ॥ )—–  
-यं सूरिवरनिवहाः परमं भज  
-स्वस्वामिनं स्वपितरं दिवि चिन्मयः । तं मानस मम कथं बतः पापशील- सृस्वामिनं स्वपितरं च वृधा७त्र मनो ? ॥
+यं [[सूरिवरनिवहाः|सूरि-वर्य-निवहाः]] परमं [[भज|भजन्ते]]  
+स्व-स्वामिनं स्व-पितरं दिवि [[चिन्मयः|चिन्तयन्तः]] ।  
+तं [[मानस|मानसे]] मम कथं [[बतः|बत]]! पाप-शील-  
+[[सृस्वामिनं|स् स्व-स्वामिनं]] स्व-पितरं च [[वृधा७त्र मनो|वृथा ऽत्र मन्ये]]? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -141,7 +141,7 @@ And call Him my Father, my Master and all that?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:7. Nammāḻvār leaves from the side of the Lord Śrīman Nārāyaṇa**
 
@@ -220,16 +220,103 @@ Nammāḻvār, as he previously feared, at present became in reality now[^1_10_4
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ वानव‌-नित्यसूरिगळु, ऎण्णॆ-ननगॆ स्थितिहेतुभूतनॆन्दू, ऎम् पॆरुमानॆन्नु-नम्म स्वामियॆन्दू, शिक्षॆयुळ्‌त्तु-मनस्सिनल्लि इट्टु (चिन्निसि), कॊल्लुम्(बायिन्द) स्तोत्र माडुव, कॆल्वनैये (उभय विभूतियॆम्ब) ऐश्ववुळ्ळवनन्नॆ, पाविर्ये - पापियाद नानु, ऎच्छॆये ऎन्नुम्-ननगॆ हितपरनाद तन्दॆये ऎन्दू, ऎम् पॆरुमानॆनुम्-ननगॆ स्वामिये ऎन्दू शिक्षॆयुळ्-मनस्सिनल्लि, वैर्स्प-इडुवॆनु, कॊल्लुव~(बायिन्दलू स्तोत्र माडुवॆनु,
+प्र॥ वानव‌-नित्यसूरिगळु, ऎण्णॆ-ननगॆ स्थितिहेतुभूतनॆन्दू, ऎम् पॆरुमानॆन्नु-नम्म स्वामियॆन्दू, शिक्षॆयुळ्‌त्तु-मनस्सिनल्लि इट्टु [[(चिन्निसि)|(चिन्तिसि)]], [[कॊल्लुम्|शॊल्लुम्]] (बायिन्द) स्तोत्र माडुव, कॆल्वनैये (उभय विभूतियॆम्ब) [[ऐश्ववुळ्ळवनन्नॆ|ऐश्वर्यवुळ्ळवनन्नॆ]], पाविर्ये - पापियाद नानु, ऎच्छॆये ऎन्नुम्-ननगॆ हितपरनाद तन्दॆये ऎन्दू, ऎम् पॆरुमानॆनुम्-ननगॆ स्वामिये ऎन्दू शिक्षॆयुळ्-मनस्सिनल्लि, वैर्स्प-इडुवॆनु, [[कॊल्लुव~|शॊल्लुवुदु]] (बायिन्दलू स्तोत्र माडुवॆनु).
 
-ता! (नित्यसूरिगळिगॆ तन्दॆयागियू स्वामियागियू इरुवव नन्नु पापियाद नानु हेगॆ नन्न तन्दॆ, नन्न स्वामियॆन्दु भाविसलि--- ऎन्दु हिञ्जरियुत्तारॆ.) नित्य सूरिगळु यारन्नु नम्म तन्दॆयॆन्दू (स्थितिहेतुभूतनॆन्दू), नम्म स्वामियॆन्दू मनस्सिनल्लि चिन्निसि बायिन्द स्तोत्रमाडुत्तारॆ, अन्नह उभयविभूतिनायकनाद सर्वॆश्वरनन्नु पापियाद नानु नन्न तन्दॆये ऎन्दू, नन्न स्वामिये 
-दशम दशक. 
-111 
-ऎन्दू मनस्सिनल्लि चिन्तिसि, बायिन्द स्तोत्रमाडुत्तिद्देनॆ -(इदु हेगॆ सङ्गतवादीतॆन्दु हिञ्जरियुत्तारॆन्दु भाववु.)
+[[ता!|ता॥]] (नित्यसूरिगळिगॆ तन्दॆयागियू स्वामियागियू इरुववनन्नु पापियाद नानु हेगॆ नन्न तन्दॆ, नन्न स्वामियॆन्दु भाविसलि--- ऎन्दु हिञ्जरियुत्तारॆ.) नित्यसूरिगळु यारन्नु नम्म तन्दॆयॆन्दू (स्थितिहेतुभूतनॆन्दू), नम्म स्वामियॆन्दू मनस्सिनल्लि [[चिन्निसि|चिन्तिसि]] बायिन्द [[स्तोत्रमाडुत्तारॆ|स्तोत्रमाडुत्तारो]], अन्तह उभयविभूतिनायकनाद सर्वेश्वरनन्नु पापियाद नानु नन्न तन्दॆये ऎन्दू, नन्न स्वामिये [[P111]] ऎन्दू मनस्सिनल्लि चिन्तिसि, बायिन्द स्तोत्रमाडुत्तिद्देनॆ -(इदु हेगॆ सङ्गतवादीतॆन्दु हिञ्जरियुत्तारॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Scriptures warn that one shall not utter anything ominous (inauspicious), Jest it should actually come to pass. In the fourth stanza of this decad, the Āḻvār, while exhorting his mind, apprehended the frightful possibility of his moving away from the Lord, haunted by his own lowliness. And here we find him suffering from that obsession again and so soon!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎन्तैये ऎऩ्ऱुम् ऎम्पॆरुमाऩॆऩ्ऱुम्,  
+[[P246]] चिन्तैयुळ् वैप्पऩ् चॊल्लुवऩ् पावियेऩ्  
+ऎन्तै ऎम्पॆरुमाऩ् ऎऩ्ऱु वाऩवर्  
+चिन्तैयुळ् वैत्तुच् चॊल्लुम् चॆल्वऩैये.  
+
+endaiyE enRum em perumAn enRum SindaiyuL vaippan Solluvan pAviyEn endai em perumAn enRu vAnavar SindaiyuL vaittuc collum SelvanaiyE.
+
+"VAnavar endai em perumAn enRu SindaiyuL vaittuc collum Selvanai, pAviyEn endaiyE enRum em perumAn enRum SindaiyuL vaippavan Solluvan - The same Lord whom the nitya sUri-s call their Father and Master and are meditate on in their minds, is being called by me as "my Father" and "my Master", and is being meditated upon by me also and sung about, though I am a lowly sinner myself." svAmi DeSikan captures the essence of this pASuram through the words - cintA stutyAdi lakshyam - He who will be visible through the thoughts and praises of the bound souls in this world at the same level that He is accessible to the nitya sUri-s of SrI vaikuNTham -. vallavarAna vAnavarin cintnaikkum stutikkum pOla nam cintA stutikkum vishayamAginRavanai. In other words, He is easily accessible to the mind and thought of the true devotee, irrespective of whether it is nitya sUri or a bound soul. SrI UV prefers the pATham - nIca stutyAdi lakshyam - He who is recognized by the praise and worship of even the lowly people, to the same extent that He is accessible to the nitya sUri-s of SrI vaikuNTham.
+
+In this pASuram, AzhvAr sings the saulabhyam (easy accessibility) of the Lord of the nitya sUri-s, towards even the lowliest of bound souls of this world. The nitya sUri-s who are equal to BhagavAn in most respects, and who can't be separated from Him even for a moment, feel free to address Him as 'Our Father', 'Our Lord', etc., and that is a reflection of His unlimited aiSvaryam - [[P247]] wealth. AzhvAr notes that this greatness of His extends to the level that He gladly gives the same level of liberty of closeness to the lowliest of the bound souls of this world as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr says “I who am most fallen, committed a mistake by trying to meditate upon and speak about emperumAn who is most distinct \[distinctly great\]” and leaves emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr, meditating upon emperumAn‘s greatness which is enjoyed by nithyasUris, and considering his own fallen nature, tries to leave emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the seventh pAsuram – AzhwAr \[previously\] glorified emperumAn as “*maNivaNNan endhai*” (my father/master who has a precious-gem-hued form) and considering his own lowly nature,  leaves emperumAn. What he feared in “*thunjum pOdhum vidAdhu thodar kaNdAy*” became reality here.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – What he feared previously, became reality now – i.e., he claims himself to be “ayOgya” (unqualified) and leaves emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar – residents of paramapadham (srIvaikuNtam)  
+endhai – one who is our sustenance etc  
+emperumAn enRu – our supreme master  
+sindhaiyuL vaiththu – contemplating thus  
+sollum – one who is said like that  
+selvanai – one who has such wealth  
+pAviyEn – sinful me  
+endhaiyE enRum – saying “Oh the one who looks after my well-being!”  
+emperumAn enRum – saying “Oh my master!”  
+sindhaiyuL – in my heart too  
+vaippan – keeping  
+solluvan – will say as well
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having the wealth of being contemplated by the nithyasUris as the one who sustains them etc., and as their supreme master. I, who am very sinful, too have kept such emperumAn as the one who looks after my well being, my master in my heart and spoken the same as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation. AzhwAr is upset on himself for thinking/speaking like nithyasUris though he himself was very sinful, thereby causing disrepute to emperumAn.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *endhaiyE enRum* – saying “Oh the one who cares \[like a father\] for me!”
+- *emperumAn enRum* – saying “Oh rightful master!”
+- *sindhaiyuL vaippan* – I am keeping this in my heart wherein I have contemplated about many \[lowly/materialistic\] things.
+
+Did I stop with just contemplating about him (which is known only to me)?
+
+- *solluvan* – I brought disrepute to him by speaking about him which becomes known to others.
+- *pAviyEn* – two explanations:
+  - I am such a sinful person who had taken birth to simply bring disrepute to the one who is enjoyed by great personalities.
+  - Just as when a sAthvika (person in the mode of goodness), out of rage sets fire in a house and when he regains his goodness, will feel distressed for his act – AzhwAr glorified emperumAn and thinks that it is not fitting for him to glorify and thus scolds himself.
+
+Why are you saying this? Are contemplating upon bhagavAn and speaking about him results from previous sins? It is like a dog touching the offerings which are kept for a yagya (ritual) – AzhwAr considers himself lowly and says that emperumAn who is to be enjoyed by nithyasUris (eternally free souls) should not be touched by him.
+
+- *endhai …* – nithyasUris who cannot sustain themselves even for a moment without thinking about bhagavAn, out of such overflowing experience say out of their heart “Oh the one who cares for us! Oh our master!” What have I done by glorifying bhagavAn with such wealth!
+</details>
 </details>
 </details>

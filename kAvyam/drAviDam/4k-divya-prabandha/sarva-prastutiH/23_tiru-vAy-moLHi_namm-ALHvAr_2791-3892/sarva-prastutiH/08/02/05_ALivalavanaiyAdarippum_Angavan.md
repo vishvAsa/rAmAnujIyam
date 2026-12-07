@@ -1,7 +1,6 @@
 +++
 title = "०५ आळिवलवनैयादरिप्पुम् आङ्गवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७८ - ०५</summary>
 
 आळिवलवनैयादरिप्पुम् आङ्गवन् नम्मिल्वरममॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०५ आळिवलवनैयादरिप्पुम् आङ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सुदर्शन-दक्षिणस्य आदरणं तदा तस्यास्मद्-गृहागमनं च सर्वम्, सख्यो ऽस्मद्-विषये सञ्जातं किम् अभिधानं किम् अत्र दुष्करम् । प्रति-कालम् एकतया सम्यग् जानताम् अपि ज्ञातुम् अशक्यस्य, उपायवतस् तेजः-शालिन आदेर् अनादि-सुन्दर-ज्योतिषो ऽनुसन्धान-काले ॥ ५ ॥
 </details>
@@ -36,7 +35,7 @@ who plays sweet music on his flute.”
 अनादियाद, जगत्तिगे हळॆयवनाद, सुन्दरवाद कान्तियिन्द कूडिद, ऎल्लदक्कू कारण नाद आदिपुपुरुषनन्नु नानुआसॆपडुमदन्नु नीवॆल्ल बल्लिरष्टे. सखियरे\! अवनु ऒन्दॊन्दु कल्प दल्लू ऒन्दॊन्दु युगदल्लू रूपगळन्नु ताळिदवनु. अवनु इन्थवने ऎन्दु अरियलु यारिन्द लू साध्यवागदु. तन्नन्नु आश्रयिसि बन्दवरन्नु तन्न वशमाडिकॊळ्ळुव उपायगळन्नु तिळिदवनु. कान्तिऎन्दरॆ तेजस्सु, वीर्य, शक्ति सौशील्य मुन्ताद अनेक सद्गुणगळुळ्ळ अवनु तन्न बलगैयल्लि चक्रवन्नु हिडिदवनु. अन्थवनन्नु नानु आसॆपडुमदु सहज. हागे अवनु ननगॊलिदु नन्नत्त बरुमदू आगाग नडॆयुत्तले इदॆ. सखियरे\! अवनन्नु आसॆपडुववरल्लि नानेनु मॊदलिनवळे? इदॆल्ल ऎष्टो जनर विषयदल्लू बहळ हिन्दिनिन्दलू नडॆयुत्तले बन्दिरुमदल्लवे? हीगिरुवाग नानु अवनन्नु आसॆपडुमदन्नु ऒप्पि नीम नन्न पक्षदल्लिरबेकल्लवे? अदुबिट्टु नानु माडुव कॆलस सरियल्ल. अवनु निनगॆ ऒलियलारनु ऎन्दु नन्नन्ने दूरुमदु सरिये?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* [[??]] स्वीकार्य
 \*\* [[az f*shc: "-" ரி 475: விகாரி:1|??]]
@@ -90,13 +89,13 @@ However much and however long they might try to find;
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 वाङ्-मनसयोर् लब्धुम् अशक्ये विषयेऽतिप्रवणा सती [[किमर्थ|किमर्थं]] क्लिश्यसीत्य् उक्ता ; तथापि तस्याश्रयणं तेन विषयीकरणं चेतीयं मर्यादाऽस्मान् अवलम्ब्य सञ्जाता किम् ? अनादिः किल इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[सुदर्शन दक्षिणस्य|श्री-सुदर्शन-दक्षिणस्य]] आदरणम् — श्री-सुदर्शनं दक्षिणे यस्य तस्य तदा - आश्रयण-दशायाम् । तस्य – परत्वेनेव सौलभ्येन युक्तस्य । सर्वम् - [[आश्रितानामस्माकं|आश्रितानाम् अस्माकं]] [[वासस्थान|वास-स्थाने]] आगत्य [[विषयीकरणं|विषयी-करणं]] चेति सर्वम् । सख्यः - अहम् इवास्मिन् [[विषयेऽवगाहितवत्यो|विषये ऽवगाहितवत्यो]] न भवत्यः । [[अस्मदिषये|मद्-विषये]] संजातं किम् -- [[अस्मदव - धिकमेव|अस्मद्-अवधिकम् एव]] किम् ? तस्य आश्रयणं तेनापेक्षित-संविधानं चेत्य् एतद् अस्मान् अवलम्ब्य नवीनतया जातैका मर्यादा किम् ? । अभिधानं किम् अत्र दुष्करम् - [[अर्थस्थितेरन्यादृशत्वे|अर्थ-स्थितेर् अन्यादृशत्वे]], उपस्थिताभिधानं [[कि|किं]] दुष्करम् ? निवारको नास्तीति प्रतिपन्नस्याभिधानम् उचितं किम् ? तस्य उपगमनाय दुर्लभतया स्थितिर् नास्ति किम् ? तद् अपि मयोच्यमानं न श्रोतव्यं किं युष्माभिः ? प्रतिकालम् इत्य्-आदि - [[सम्यग्ज्ञानवतामप्यकतेया|सम्यग्-ज्ञानवताम् अप्य् एकतया]] प्रतिकालं ज्ञातुम् अशक्यस्य - [[सर्वप्रकारेणातिशयि- तज्ञानानामपि|सर्व-प्रकारेणातिशयित-ज्ञानानाम् अपि]], सर्वेषु कालेषु [[ज्ञातुद्योगे|ज्ञातुम् उद्योगे]] कृते ऽपि [[ज्ञातुमशक्य|ज्ञातुम् अशक्यः]] एवं-विद्य इति । उपायवतः - उपागतान् अवरोद्धुम् उपयुक्तैर् उपायैर् युक्तो भवति । तेजः-शालिनः – [[तेजः-प्रभृत्यसंख्येय कल्याण गुणवतः|तेजः-प्रभृत्य्-असङ्ख्येय-कल्याण-गुणवतः]] । आदेः - जगद्-कारण-भूतस्य । अनादि-सुन्दर-ज्योतिषः - स्वाभाविकेन, [[निर- वधिकते जोरूपेण|निरवधिक-तेजो-रूपेण]], [[इतरविसजातीयेन|इतर-विसजातीयेन]] [[दिव्यविग्रहेण|दिव्य-विग्रहेण]] युक्तस्य । [[अनुसन्धानकाले|अनुसन्धान-काले]] - तस्य महत्त्वस्य [[विचारोद्योगे|विचारोद्योगे ।]] [[अनुसन्धानकाले|अनुसन्धान-काले]] - सम्यग्-ज्ञानवताम् - एकतया प्रतिकालम् - ज्ञातुम् -
 
@@ -106,7 +105,7 @@ However much and however long they might try to find;
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वाणी और मन से भी प्राप्त करने में अशक्य विषय के प्रति अनुरक्त होकर तुम इतना क्लेश क्यों उठा रही हो ? इस प्रश्न पर नायिका कहती है कि - सर्वेश्वर का भजन करना और उनकी कृपा का पात्र होना - यह मर्यादा, हमारी चलाई हुई है क्या ? यह तो अनादि काल से चली आ रही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -176,5 +175,101 @@ However much and however long they might try to find;
 \(ii\) The statement that intellectual stalwarts too cannot comprehend the Lord, even if they should engage themselves in such pursuit for ages, might seem to come into conflict with the texts, such as, ‘Vedāhametaṃ Puruṣaṃ Mahāntaṃ’, ‘Aham vedmi Mahātmānaṃ’ etc., which claim to know God. The authority to whom these texts apply is what is called the Brahma-Jñāni or ‘Tattva vith’, the knower of Brahman, the ultimate Principle or Truth. Well, all that these eminent persons could know is that the Lord cannot be fully comprehended and His ways are inscrutable. For example, the Lord Himself has declared many a time that He would act only when Mahālakṣmī plays the recommendatory role, mediating and pleading for the supplicants at the door-step. And yet, He would also say, ‘Nāsou Puruṣakāreṇa nacāpyanyena hetunā, Kevalaṃ svecchāyaivāhaṃ prekṣa kañcit Kathācana’, that is, He could not be coaxed into redeeming His subjects by any means including the mediation of the Divine Mother and that His own will was paramount, in the matter of extending His grace. Again, He has declared, in unambiguous terms His severe displeasure in regard to the transgression of the dictates of the Scriptures, which are but His commands—‘Śrutis Śmṛtir Mamaivajña yasth āmullangya vartate, āgnāccheti Mama dhrohi Madbhaktopi na vaiṣṇavaḥ’. And yet, in Chapter IX-30 of Bhagavad Gītā, this stern warning would seem to have got totally diluted, when Lord Kṛṣṇa averred, “apicet sudurācāraḥ bhajate Mām ananya bhāk, Sādhureva samantavyaḥ Samyagvyavasito hi saḥ”, that is, “Even he, who has committed grave breaches of the codes of conduct, appropriate to the different stations in life, deserves to be placed on a par with a Saint and honoured likewise, if he meditates on Me, with selffess devotion, with no other end in view.” Did not Lord Rāma wind up the heated debate on Vibhīṣaṇa’s admission into His camp, by announcing His great creed of granting asylum to any one, who sought refuge in Him and responding, without fail, to the call of a destitute, be he friendly or a foe in the guise of a friend, and whatever be the magnitude of his sins? How then can anyone, however exalted and sagacious, claim to have known fully, the Lord and His ways? The only exception could, of course, be the chosen few unto whom the Lord has revealed Himself, *in toto*, and imparted crystal-clear knowledge, shorn of all doubts, discrepancies and deviations.
 
 \(iii\) The Nāyakī’s hopes are kept alive because the Great One, Who baffles scrutiny and defies description, is also known to be amazingly simple, mixing freely with His ardent devotees. How then can the mates dissuade the Nāyakī from pinning her faith in His condescending love?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki‘s friends say “You are trying to reach the inconceivable, unreachable emperumAn and feeling anguished” and she says “Irrespective of how distinguished and inconceivable he is, is this norm of approaching him and to be accepted by him, established by me? Isn’t it ancient norm?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninaikkungAl – while seeing (with analysis)
+
+(truth)  
+nangu – well  
+uNarvArkkum – those who can understand truly  
+Uzhi thORUzhi – forever  
+oruvanAga – as someone with a particular nature  
+uNaralAgA – not to perceive and know  
+sUzhal – mischievous activities (which capture his devotees)  
+udaiya – having  
+sudar – radiance (of not being affected by the transformation in chith (sentient beings) and achith (insentient objects), being the material cause without impacting the true nature, and being the efficient cause)  
+koL – having  
+Adhi – being the cause  
+thollai – eternally distinguished  
+am – divine  
+sOdhi – having radiant form  
+Azhi valavanai – sarvESvara who has thiruvAzhi (divine chakra) in his hand  
+Adharippum – surrendering with intent  
+Angu – in that state of surrender  
+avan – he (who has supremacy and simplicity)  
+nammil – towards us (who are surrendered unto him)  
+varavum – arrival (and fulfilling our desires)  
+ellAm – these  
+nammudaiyamE thAn – happening according to our abilities?  
+thOzhiyargAL – Oh friends (who know the value of this like I do)!
+
+(while he manifests sauSeelya (simplicity), saulabhya (easy approachability) etc towards everyone)  
+solluvadhO – speaking about the difficulty to attain him which is his another aspect  
+ingu – here  
+ariyadhu thAn – is it difficult?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvara is having mischievous activities to be not perceived and known by those who can well understand him truly even if seen forever; he is having radiance; he is being the cause; he is having eternally distinguished form; he is having divine chakra in his hand; are these such as surrendering with intent unto him and his arrival towards us happening according to our abilities? Oh friends! Is it difficult to speak about the difficulty to attain him which is his another aspect, here?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Azhi valavanai Adharippum* – Surrendering unto emperumAn who has the divine chakra in his right hand.
+- *Angu* – at that time.
+- *avan* – One who has both supremacy and simplicity.
+- *nammil varavum ellAm* – These acts such as arriving where we are and accepting us.
+- *thOzhiyargAL* – Have you also not immersed in these aspects like I have done?
+- *nammudaiyamE thAn* – Is it as per our ability? Is this norm of surrendering unto him and his fulfilling the desires \[of those who surrendered\], a new one established after creating us?
+- *solluvadhO ingu ariyadhu thAn* – While the actual meaning may be different, it is difficult to speak as you understand it! Should you speak whatever you like since there is no one to stop you?
+
+When the friends ask “Is he not difficult to attain?” she says “don’t you like to hear from me about that?”
+
+- *Uzhi …* – Even when tried to understand by the group of most intelligent persons forever, he will not be understandable. Highlighting that, emperumAn is with such quality.
+- *sUzhal udaiya* – One who has the tactics to capture those who surrender unto him.
+- *sudarkoL* – Having countless auspicious qualities starting with thEjas (radiance).
+- *Adhi* – the one who is the cause of the whole world.
+- *thollai am sOdhi* – Having natural, perfectly radiant, totally distinguished, divine form which is different from other forms.
+- *ninaikkungAl* – If we set out to analyse his greatness. If the distinguished emperumAn becomes easy to approach, can I pursue him or give him up?
+</details>
 </details>
 </details>

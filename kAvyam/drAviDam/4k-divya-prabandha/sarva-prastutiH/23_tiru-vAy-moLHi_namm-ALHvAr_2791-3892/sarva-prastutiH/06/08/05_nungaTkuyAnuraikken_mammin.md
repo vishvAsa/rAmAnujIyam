@@ -1,7 +1,6 @@
 +++
 title = "०५ नुङ्गट्कुयानुरैक्केन् मम्मिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२४ - ०५</summary>
 
 नुङ्गट्कि याऩुरैक्केऩ्  
@@ -18,7 +17,7 @@ title = "०५ नुङ्गट्कुयानुरैक्केन् 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 युष्माकम् अहम् वदाम्य् आगच्छत मया वर्धिताः शुकाः, उग्र-नयनं पक्षिणं संचार्यागत्य पापिष्ठाया मम मनो ऽपहृतवन्तम् । रक्त-नयनं काल-मेघं रक्ताधरं सुन्दर-कल्पकम् कुत्र वा गत्वा दृष्ट्वा ऽयम् किं दयावतां प्रकारः इति वदत ॥ ५ ॥
 </details>
@@ -41,7 +40,7 @@ ask him, ‘Is what you do fair?’”
 नानु बॆळॆसिद गिळिगळे, बन्नि निमगॆ नानु हेळुत्तेनॆ. कॆङ्गण्णिन पक्षियन्नु वाहनवागि बन्दु विरहदुःखितळाद नन्न मनस्सन्नु अपहरिसिद कॆम्पगॆ \(विशालवाद\) कण्णिन, कार्मुगिलन्नु, चॆन्दुटिगळ सुन्दरवाद कल्पवृक्षवन्नु ऎल्लिगॆ होगियादरू कण्डु, ’इदेयो तक्क रीति?’ ऎन्निरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वाच्यं [[वम्यहमेतदत्र|??]] भवतां मद्-[[बधिन्ता|वर्धिता]] हे ! शुकाः !
 सञ्चार्येत्य खगं खराक्षम् इह मे हर्तुं हृदस् साहसः ।
@@ -113,13 +112,13 @@ Who unto me came and stole this sinner’s heart; Him do tell,
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वस्याः शुकान् प्रति, कुत्र वा गत्वा तम् अवलोक्य, "अयम् एव किम् तव कृपायाः प्रकारः" इति वदतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 युष्माकम् अहम् वदामि - स्वस्याः प्रथमम् एव अवसादेन सह किल ते तिष्ठन्ति । केषां वक्तव्या वार्ता केषाम् उच्यते ? अवसादो यत्र [[यन्त्र|यत्र]] वादयेन् न तद् अस्ति किल । युष्माकम् अहम् वदामि - युष्माकं वक्तव्यं न मया वक्तव्यं न । व्यसनस्य अभिमानिषु सत्सु, केचिद् अन्ये (रा॰ सु॰ ३८१४१) वदन्तीव । आगच्छत - "इमां जीवयामः केनोपायेन ?" इति चिन्तयतां युष्माकम् एकम् उपायं वदाम्य् आगच्छत । मया वर्धिताः शुकाः - मम उदराद् उत्पन्नानां युष्माकं तत्-परिकरस्येव गर्व-स्थितेः समयो ऽस्ति किम् ? गर्वेण स्थितयः उत्पन्नाः किं यूयम् ? | युष्माकम् - "एकं दुःखं सुखं च नौ" (रा॰ सु ं॰ ३६.४२) इति तिष्ठतां युष्माकम् अहम् - युष्माकम् उपरि मम सर्वं भरं च न्यस्य स्थिता ऽहम् । वदामि - युष्मद्-अविदितं वदामीति न, अवसादेन वदामि । आगच्छत - अग्र-हस्तः त्रि-योजनो ऽभूत् । मया वर्धिताः - घृत-प्लुतं मधुरम् ओदनं सन्ततं पयसा सह भोजयित्वा वर्धिताः । शुकाः - "वर्धनेन फलं प्राप्तास्मी" इत्य् उक्त-प्रकारेण, तस्य श्री-नामसु युष्माभिर् आधीयमानेषु शृण्वन्त्या स्थातव्यं किल; तद् एवम् "कृष्णस्य नामान्य् एव कूजित्वा ऽनाशयते" (रा॰ सु ३६.४१) इत्य् अवसादस्य अपि निदानं भवति, अतो युष्माकं तस्य पार्श्व-प्रेषणस्य विचारः । उग्र-नयनं पक्षिणम् इत्यादि - उग्रे नयने यस्य तं पक्षिणं संचार्यागत्य । आगमन-समये मार्गे प्रतिबन्धकान् दूरीकर्तुं क्रोध-युक्त-नेत्रवन्तम् इत्य् अर्थः । अथवा, विश्लेषं कारयित्वा गमन-समये चक्षुषा ऽनवलोक्य तम् आदाय गत इति तादृश-क्रौर्यं वोच्यते । "अक्रूरः क्रूर-हृदयः"[^8_5_4] इतिवत् । [[उग्रजयनं|उग्र-नयनं]] पक्षिणं [[संचार्यांगत्य|संचार्यागत्य]] - औपवाह्यं हस्तिनम् आरुह्याभिमत-विषयम् उपगच्छन् राज-पुत्र इव । "कृपा-कूपार-विहगं सञ्चारयतु तासां वीथ्याम् एकस्मिन् दिने" (स॰ ११४६) इति किल प्रथमं दूतं प्रेषितवती, तथैवागतः । पापिष्ठाया मम - तद्वन्-मनो-द्वय-लाभस्य प्रतिबन्धकं पापम् अकरवम् । संश्लेषे नाशाय, विश्लेषे [[धृत्य|धृत्या]] च मनो-द्वयं मया न लब्धम् । मनो ऽपहृतवन्तम् - अन्येषां मनो-विकास-हेतु-विषयो[^8_5_6] मम मनो नाशयितुं भवति । सार-ग्राही सन्तृजीषं[^8_5_7] विहाय गतः पुष्पं गृहीत्वा पिटकां त्यजन्त इव । अतीव सुगन्धि किल अस्य मनो भवति । "लेपनार्थं चन्दनं मन्मनः" (स॰ ४१४१२) इत्य् उक्तम् । रक्त-नयनं काल-मेघम् - नेत्रेण शीतलम् अवलोक्य, विग्रहं पूर्ण-ग्रासं कृत्वा स्थितम् । अथवा, अनया सहागत्य संश्लेष-करणानन्तरं तत्-शिरस आगतं पौष्कल्यम्[^8_5_8_2] उच्यते । यद्वा, [[विश्लेषप्रसङ्गः|विश्लेष-प्रसङ्गं]] कृत्वा नेत्रेण शीतलम् अवलोक्याफलं जलं पूरयतस् तस्य स्थितिर् उच्यते । रक्ताधरम् - चाटु-शतानि वक्तुम् उद्युक्तस्य स्मितं कुर्वतो ऽधरः । सुन्दर-कल्पकम् - विलक्षणं कल्पकम् इत्य् अर्थः ।
 
@@ -135,7 +134,7 @@ Who unto me came and stole this sinner’s heart; Him do tell,
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, अपने पालतु शुकों के प्रति, तुम लोग कहीं भी जाकर, सर्वेश्वर का दर्शन कर, 'क्या यही कृपा की रीति है ?" ऐसा पूछना - यह कहा जा रहा है ।
 
@@ -194,5 +193,104 @@ Who unto me came and stole this sinner’s heart; Him do tell,
 
 ता॥ नानु बॆळॆसिद गिणिगळे ! बन्निरि. निमगॆ नानु ऒन्दु हेळुत्तेनॆ. गरुडारूढनागि बन्दु नन्न मनस्सन्नु अपहरिसिकॊण्डु होद पद्माक्षनाद नीलमेघश्यामनाद, बिम्बाधरवुळ्ळ, कल्पवृक्ष दन्तॆ उदारस्वभावनाद स्वामियन्नु ऎल्लि होगियादरू नीवु कण्डुहिडिदु-इदु निनगॆ उचितवो ? '' ऎ०दु केळिरि. 
 92
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki tells her parrots “Wherever you go and see him, whether it is paramapadham or dhivya dhESams, ask him if this is how his compassion is”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(unlike the prideful associates of emperumAn who separated)  
+yAn – I  
+vaLarththa – grew up by my raising  
+kiLigAL – Oh parrots!  
+vammin – come (not ignoring me due to your familiarity towards me)  
+yAn – I (who am going to benefit by you who are raised by me)  
+nungatku – to you (who will live if I live)  
+uraikkEn – telling (you what you already know and do);  
+vem – staring at the enemies  
+kaN – having eye  
+puL – periya thiruvadi (garudAzhwAn)  
+Urndhu – riding him (to reveal his urge)  
+vandhu – arriving (near me)  
+vinaiyEnai – me who is having the sin to be separated from him now
+
+(even without my knowledge)  
+nenjam kavarndha – having captured my heart
+
+(the cause for such capturing)  
+sem – reddish  
+kaN – eye  
+karumugilai – having a blackish-form (contrast to that red colour, being seated in an apt way on the shoulders of periya thiruvadi as said in “*pon malaiyin mImisaik kArmugil pOlE*” (like a dark cloud on a golden mountain))  
+seyya – reddish (due to being pleased with the accomplishment of the desire)  
+vAy – having beautiful lips  
+sezhum kaRpagaththai – the great benefactor, who is like a distinguished kalpaka (desire fulfilling) tree (for letting me enjoy this beauty as a benefit for him)  
+engAgilum – any location/state such as para (paramapadham), vyUha (milky ocean), vibhava (incarnations) etc  
+senRu – go  
+kaNdu – see  
+idhuvO – this act of capturing her heart and making her feel lonely  
+thakkavARu – apt  
+enmin – ask that!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh parrots who were raised by me! I am telling you; emperumAn is riding periya thiruvadi whose eye is staring at the enemies, has arrived near me who is having the sin to be separated from him now and has captured my heart; if you go and see emperumAn, the great benefactor, who is like a distinguished kalpaka tree, who is having reddish eye, a blackish-form and very reddish lips, in any location/state such as para, vyUha, vibhava etc., you ask “is this act of capturing her heart and making her feel lonely, apt?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nugatku yAn uraikkEn* – They too are sorrowful and being ahead of her; is this something I have to tell you \[You are already working to go to emperumAn on my behalf\]? My sorrow makes me tell you this.
+- *nugatku yAn uraikkEn* – This is not to be told to you; I should not be the one saying this. While the parrots already are ready to eliminate my sorrow, I am talking as if I am someone else who doesn’t understand that.
+- *vammin* – For you who are thinking “How will we make her sustain herself?”, I will give you the means, come on.
+- *yAn vaLarththa kiLigAL* – For you who are born to me \[like my children\], is there time to be prideful like his associates? Were you born to be prideful like this!
+- *nungatku* – For you who remain as in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy).
+- *yAn* – I who have placed all my burden upon you.
+- *uraikkEn* – I am not telling something you don’t know; I am telling because of my sorrowful state.
+- *yAn vaLarththa* – You who were raised by me by feeding sweet rice with milk and ghee.
+- *kiLigAL* – As said in thirunedunthANdagam 14 “*vaLarththadhanAl payan peRREn*” (I have attained the purpose of raising you), I could listen to his divine names from your mouth; and because it leads to more sorrow as said in “*kaNNan nAmamE kuzhaRik konRIr*” (you are killing me by reciting the names of krishNa). I am looking to send you as messenger to him.
+- *vem kaN puL* … – Coming on the bird which has angry eyes. Explaining the eyes to be angry due to his eliminating the hurdles while coming; alternatively the eyes are said to be angry due to the cruel way of separating emperumAn from her and carrying him away as said in SrIvishNu purANam 5.18.30 “*akrUra: krUra hrudhaya:*” (cruel-hearted akrUra).
+- *vem kaN puL Urndhu vandhu* – Like a prince who would come riding his ceremonial elephant to capture the girl he likes. AzhwAr first sent a messenger to emperumAn saying in thiruvAimozhi 1.4.6 “*aruL Azhip puL kadavi avar vIdhi oru nAL*” (taking a stroll on the street where she lives, on garudAzhwAr who is an ocean of mercy, at least one day), and he obliged.
+- *vinaiyEnai* – I have committed sin not to have dual heart like his; I am not having one heart to be finished while in union and another to sustain while in separation.
+- *nenjam kavarndha* – emperumAn who enlightens the mind of people has now destroyed my heart! Being a sAragrAhi (one who is capable of extracting the essence) he took the essence and left behind the residue; like those who carry the garland and leave behind the container. AzhwAr’s heart is full of fragrance \[comparing it to a flower\]; he himself said in thiruvAimozhi 4.3.2 “*pUsum sAndhu en nenjamE*” (my heart is the sandalwood paste you apply).
+- *sem kaN karu mugilai* – His posture of looking with comforting eyes and presenting his divine form fully. Alternatively – explaining the completeness emperumAn acquired after uniting with parAnguSa nAyaki. Another explanation – informing that he was leaving, he stood looking with comforting eyes ready, to shed tears \[like a cloud\].
+- *seyya vAy* – The smiling mouth which spoke many hundreds of words.
+- *sezhum kaRpagaththai* – Distinguished kalpaka tree; here the distinguishing factor of emperumAn from a desire fulfilling kalpaka tree is, emperumAn himself would give, out of his own desire. kalpaka tree would neither bestow itself nor desire to help voluntarily; but he is capable of giving himself. He who gave himself in such a manner that, even when I am separated from him, he gave me the ability to bestow the two realms (spiritual and material) to whoever I desire to.
+- *enguch chenRAgilum kaNdu* – Already said “*vAnavar kOnai*” (lord of nithyasUris). Hearing that a messenger is coming, he would leave the grand assembly and enter the private quarters \[in paramapadham\]. Alternatively – you enter \[and search\] all the places where air will enter; that is para, vyUha, archAvathArams; all places where he is hiding as said in bruhadhAraNyaka upanishath “*yamAthmA na vEdha*” (The AthmA who is unaware of paramAthmA). As said in SrI rAmAyaNam sundhara kANdam 1.40 “*anEnaiva hivEgEna gamishyAmi surAlayam*” (If I don’t find sIthAp pirAtti in lankA, I will reach svarga (heaven) with the same speed). You cannot return saying “he is not seen in paramapadham”.
+- *idhuvO thakkavARu enminE* – Wherever he is, you words should be the same. Does it fit your mercy to steal the heart of others and keep yours as well? If we say that he does not have AnruSamsyam (mercy), that means he himself does not exist. As \[his\] compassion which is part of such mercy is not seen by us in us, tell him that he does not have that. For the one who is boasting of his compassion, there is nothing more damaging than this; so tell him this only.
+</details>
 </details>
 </details>

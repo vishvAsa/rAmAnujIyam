@@ -1,7 +1,6 @@
 +++
 title = "०६ करुत्ते उन्नैक्काणक्करुदिऎन्नॆञ्जत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७११ - ०६</summary>
 
 करुत्ते उन्नैक्काणक्करुदिऎन्नॆञ्जत्तु  
@@ -14,7 +13,7 @@ title = "०६ करुत्ते उन्नैक्काणक्कर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मनस् त्वाम् द्रष्टुम् अभिलष्य मन्-मनसि स्थिरं निहितवान् देवानां सर्वेषाम् । वृद्ध-भासमान-प्रभ-ज्योतिष्य् उन्नते, अद्वितीय ! त्वाम् अनुभवति मदन्तःकरणं प्रीतम् ॥ ६ ॥
 </details>
@@ -33,7 +32,7 @@ My heart thinks happily only of you.
 ईग तन्न मनस्सिनल्ले स्वामियन्नु इरिसिकॊण्डॆ ऎन्दु आऴ्वाररु हेळुत्तिद्दारॆ. अवनॊडनॆ मनस्सिनल्लि इरुवन्तॆये माताडुत्तारॆ. “नित्यसूरिगळिगिन्तलू, ब्रह्मा मॊदलाद देवतॆगळिगिं तलू हिन्दिनवनाद (वृद्धनाद) पुराणपुरुषने\! दीपदज्योतियन्तॆ प्रकाशमानवाद तेजस्सु ळ्ळवने\! उन्नतलोकवाद वैकुण्ठदल्लिरुव अद्वितीयने\! निनगारू समरागिल्ल ऎम्बन्तिरुववने\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुं ममापेक्ष्य मनोरथान्तः
 व्यधां स्थिरं त्वाम् अखिलामराणाम् ।
@@ -81,7 +80,7 @@ Ever do my thoughts in You abide, in sweet contemplation.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुम् आशा-करण-समये तस्मिन् स्वस्य हृदये प्रविशति, स्वस्य मनः प्रीतं सद् अनुभवति इति तत्-प्रकारम् आह ।
 
@@ -89,7 +88,7 @@ Ever do my thoughts in You abide, in sweet contemplation.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मनस् त्वां द्रष्टुम् अभिलष्य - मम बलं भूत्वा स्थित ! तव दर्शनस्याशा-करणसमये मुखं प्रादर्शयः । अस्य विषयस्य लाभाय रुचिर् एवालम् इत्युक्तम् । “नेत्र ! त्वां द्रष्टुम् अभिलषद्” (स॰ ६४.२) इति पूर्वम् उक्तवान् ; “मनस् त्वां द्रष्टुम् अभिलष्य” इत्य् उक्तवान् अत्र । अनुपपत्त्या अर्थापत्त्या कल्पनम् । अनुमानेन अतीन्द्रियम् इति ज्ञानं यत्र कर्तव्यं तद्-वस्तु साक्षात् कर्तव्यम् इति मनोरथं करोति । अस्य नेत्रं मनश् च स एव । मन्-मनसि स्थिरं निहितवान् — व्याकुलीभवति[^416_2] मनसि हेय-रहितम् ईश्वरं परम-पदे इव स्थापितवान् । “अस्य पार्श्वे ऽनुमतिं न अलभामही” इति स्थित एतावद् अनुमतं लभेत चेत् पश्चात् निष्कास्य कपाटे पिहिते ऽपि न गच्छेत् किल । “यदीह शरदो ऽनेकास् त्वया सार्धम् अनिन्दिते” (रा॰ अ॰ ६४.१५, रा॰ आ॰ १५.१६) । “इह वत्स्यामि सौमित्रे ! सार्धम् एतेन पक्षिणा ॥” = तातस्य नेत्र-समीपे वर्तितव्यम् इति व्यचारयाम, मध्यमाम्बायाः प्रियस्य कर्तव्यत्वात् तन् न अलभामहि, अथ अस्य पक्षस्य अधो वा वर्तितुं विचारयाम इत्य् अवोचत् किल । अथवा, स्थिरम् - मित्र-भाव एव भो मयि वर्तत इति । देवानां सर्वेषां वृद्ध - “अथ अतः परो नास्तीति वक्तुं योग्येनोच्छ्रायेण युक्तानां परतर-भूत ! । प्रधानं प्रधानां च 'वृद्धो वृद्धा' इति द्राविडा वदन्ति किल । 'भासमानेत्यादि - 'अथ यद् अतः परो दिवो [[ज्योतिर्दोप्यते|ज्योतिर् दीप्यते]]” (छान्दोग्ये ३.१३.७) इत्य् उक्त-प्रकारेण सर्वदाविशेषेण भासमाने, निरवधिक-तेजोरूपे परम-पदे वर्तमानाद्वितीय ! । प्रकारे किल नानात्वम् ; प्रकारी एक एव खलु । त्वाम् इत्यादि - झटिति मुखं प्रदर्शितवन्तं त्वां दृष्ट्वा क्षुभितं मन्-मनः प्रीतं सदेवानुभवति । “देवानां सर्वेषां वृद्ध ! भासमान-प्रभ-ज्योतिष्य् उन्नते ऽद्वितीये” इत्य् उक्तानाम् एषाम् [[P416]] विशेषाणाम् अभिप्रायः - उपरितनानाम् उपरितनः सन् परम-पदे स्थित्वा तान् अनुभावयति यथा तथा स्वम् अनुभावयत्य् अनुभवन् मनो मम प्रीतं भवतीति ॥ ६ ॥
 
@@ -98,7 +97,7 @@ Ever do my thoughts in You abide, in sweet contemplation.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दर्शन की अभिलाषा करते समय, सर्वेश्वर आकर हृदय में प्रवेश करने पर, मन प्रसन्नता के साथ उनका अनुभव कर रहा है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -145,8 +144,102 @@ Ever do my thoughts in You abide, in sweet contemplation.
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र करुत्तॆ (ननगॆ) मुख्योद्देशनादवने, उन्नै-निन्नन्नु, काण-काणबेकॆन्दु करुदि- आशॆपट्टु, ऎण्णॆ नॆट्टित्तु-नन्न मनस्सिनल्लि, इरुत्तु आक-स्थिरवागि इरुत्तिनो-(निन्नन्नु) इट्टु कॊण्डॆनु, तेवर् कळ्ळॆल्ला-नित्यसूरिगळिगॆल्ला, विरुत्ता- (वृद्धनाद) आदिभूतनाद स्वामिये, एळु म् - प्रकाशिसुव, शुडर् - प्रभॆयुळ्ळ, शोदि- तेजोमयनागि, उयरत्तु - परमपददल्लि ऒरुत्ता - अद्वितीय नादवने, ऎं उळ्ळम्-नन्न अन्तःकरणवु, उन्नै-निन्नन्नु, उकन्नु- अत्यन प्रीतियॊडनॆ, उळ्ळु-अनुभविसुत्तिदॆ. 
+(x-n-811)- 
+मत्साश्यभूत! तव दर्शनकाङ्क्षॆया त्वां चित्र ममैव सुदृढं विनिवेश्य मोदे । देवाधिदेव! महसा दिवि चाद्वितीय! 
+त्वां मे मनो७नुभवति प्रियवादि तत्त्वम् ॥ ता॥ ननगॆ प्राप्यनाद स्वामिये ! निन्नन्नु काणबेकॆन्दु आशॆ पट्टु निन्नन्नु नन्न मनस्सिनल्लि स्थिरवागि इट्टु कॊण्डॆनु. नित्यसूरि श्वरने । दिव्यतॆजोमयनागि परमपददल्लि अद्वितीयनागि प्रकाशिसु ववने ! नन्न अन्तःकरणवु निन्नन्नु अत्यन्न प्रीतियिन्द अनुभविसुत्तिदॆ. (७) उकन्नॆ यन्नॆ युळ्ळुमन्नुळ्ळत्तु, अकन्साल् 
+अकस्तानमर्‌न्द यिडण्ण वमला, 
+मिकुम तानर्व मार्वकलमिरुकूड्, नकनाद नरॆति मदाय वुरुवे, 
+प्र॥ आकम् र्ता- हृदयदल्लि, अमर्‌-हॊन्दिकॊण्डे, इडम् कॊण्ण-(तनगॆ) स्थानवन्नु माडिकॊण्डिरुव, अमला-दोषरहितने!, मिकुम्-वरबल भुजबलगळिन्द कॊब्बि इरुव, तानव-दानवनाद हिरण्यासुरन, आ कलम् विशालवाद मार्वु-वक्षस्थलवन्नु, इरु कूटु आ-ऎरडु सीळागुवन्तॆ, नकम्- उगुरुगळन्नु, ताय्-चॆन्नागि ऒळगॆ व्यापिसिहोगुवन्तॆ माडिद, नरशि मदु आय-नरसिंहवाद, उरुवे - रूपवन्नु उळ्ळवने !, ऎण्णॆ-नन्न, उळ्ळत्तु - हृदयद 
+चतुर्थ दशक, 
+423 
+अकन्साल्-अन्तरवु, उन्नै-निन्नन्नु, उकन्नॆ- प्रीतियॊडनॆये, उळ्ळुम्-अनुभविसुत्तिदॆ. 
+(x-11-011)- 
+वचितवास! विमल! प्रबलं च दैत्यं वविदारण मुखान्न खतो विनाश । त्वं नारसिंहवपुषा किल लोकपाल- 
+सं मे७रज्ञमनुभूय चकास्ति कृष्टम् ॥
+
+ता॥ नन्न हृदयदल्लि वासमाडिकॊण्डिरुव दोषरहितनाद स्वामिये ! प्रबल दानवनाद हिरण्यासुरन वक्षस्सलवन्नु नखगळिन्द सीळिद नरसिंहमूर्तिये ! नन्न अनरण्यवु निन्नन्ने प्रीतियॊडनॆ 
+अनुभविसुत्तिदॆ.
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord having entered the Āḻvār’s mind, in response to his entreaties in the five preceding songs, the Āḻvār now says that he has, for ever, impounded in his mind the Lord who is higher than the highest. He looks upon the Lord as his very thought sticking fast unto Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr mercifully explains how his heart is joyfully enjoying emperumAn who mercifully entered his heart while he was desiring to see emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karuththE – Oh strength of my heart who gives me strength and does not let me become weak!  
+unnaik kANa – to see you and enjoy you  
+karudhi – desired  
+en nenjaththu – in my heart  
+iruththAga – to not get up (and leave)  
+iruththinEn – placed;  
+dhEvargatku ellAm – for all nithyasUris  
+viruththA – being the eldest leader  
+viLangum – radiant  
+sudar – having lustre  
+sOdhi – luminous  
+uyaraththu – in paramapadham, which is the supreme abode (as said in “*viSvatha: prushtEshu saravatha: prushtEshu*“)  
+oruththA – oh one who is present as the distinguished lord!  
+en – my  
+uLLam – heart  
+unnai – you (who is the ultimate goal)  
+ugandhu – with great love  
+uLLum – enjoyed internally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh strength of my heart who gives me strength and does not let me become weak! I desired to see you and enjoy you and placed you in my heart to not let you get up and leave. Oh one who is the eldest leader of all nithyasUris, who is the luminous entity having radiant lustre and who is present as the distinguished lord in paramapadham which is the supreme abode! My heart enjoyed you internally with great love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karuththE unnaik kANak karudhi* – You manifested yourself as I desired to see you, who are my strength; AzhwAr is saying that to attain emperumAn, taste \[for him\] is the only requirement. Previously AzhwAr said “*kaNNE unnaik kANak karudhi*“; here, he is saying “*karuththE unnaik kANak karudhi*“. AzhwAr is desiring to physically see the entity \[emperumAn\] who needs to be explained through arthApaththi (inference from circumstances) due to anupapaththi (lack of conclusive proof) \[since there should be someone with amazing knowledge to create this universe. prabhAkara – philosopher who propagated arthApaththi\] or who needs to be explained as beyond our senses through anumAnam (inference) \[establishing through arguments that bhagavAn is beyond our senses\]. For AzhwAr, emperumAn is the eyes \[knowledge\] and intellect \[strength\].
+- *en nenjaththu iruththAga iruththinEn* – I placed the steady lord in my unsteady heart just as he is present in paramapadham. If emperumAn who was worried thinking “I have not got AzhwAr‘s acceptance to stay in his heart”, gets AzhwAr’s acceptance, he will not leave even if he were pushed out. perumAL (SrI rAma) said in SrI rAmAyaNam AraNya kANdam 94.15 “*yathIha Saratha: anEkAs thvayA sArdham anindhithE*” (Oh faultless sIthA! If I live with you and lakshmaNa here for many years, I won’t have any sorrow) and SrI rAmAyaNam AraNya kANdam 15.19 “*iha vathsyAmi saumithrE sArdhamEthEna pakshiNA …*” (Oh lakshmaNa! This abode is very pious; pure; has animals and birds; I will live with jatAyu here) – \[perumAL said\] we thought we will live under the care of our father; to fulfil the desire of our middle mother (kaikEyi), we could not do that; now, let us at least try to live under the care of jatAyu \[who is like our father\].
+- *iruththAga* – Alternative explanation – I only pretend to be friendly towards emperumAn as said in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna*” (even if you (rAvaNa) approach me as a friend).
+- *dhEvargatku ellAm viruththA* – Oh one who is superior to even those who are considered as the most superior! In thamizh literature, the hero and heroine are referred to as “*kizhavanum kizhaththiyum*” (viruththA – vrudhdha – elder). AzhwArs too have said as in thiruchchandha viruththam 55 “*malark kizhaththi*” (SrI mahAlakshmi who resides in the flower).
+- *viLangum sOdhi* – As said in “*atha yadhatha:parO dhivO jyOthir dhIpyathE*” (bhagavAn is shining radiantly in paramapadham which is atop the prakruthi maNdalam (material relam)), oh distinguished one who is residing in the radiant paramapadham which is always shining! prakAri (bhagavAn) is only one, but prakAram (forms/bodies) are many.
+- *unnai …* – My agitated heart joyfully enjoyed you who arrived quickly. The purpose for adjectives such as “*dhEvargatkellAm viruththA*“, “*viLangum sudarchchOdhi uyaraththoruththA*” is to explain that my heart became pleased after you let it enjoy you just as the leader of the superior ones in paramapadham you let them enjoy you.
+</details>
 </details>
 </details>

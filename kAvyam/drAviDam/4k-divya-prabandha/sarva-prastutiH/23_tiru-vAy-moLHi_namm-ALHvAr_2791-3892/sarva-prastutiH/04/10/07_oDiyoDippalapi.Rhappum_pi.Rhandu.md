@@ -1,7 +1,6 @@
 +++
 title = "०७ ओडियोडिप्पलपिऱप्पुम् पिऱन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२८ - ०७</summary>
 
 ओडि योडिप् पल्बिऱप्पुम् पिऱन्दुमऱ् ऱोर्दॆय्वम्,  
@@ -14,7 +13,7 @@ title = "०७ ओडियोडिप्पलपिऱप्पुम् प
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 धावित्वा धावित्वा बहुषु जन्मसु जनित्वा ऽन्यम् एकं देवम्, गीत्वा नर्तित्वा प्रणम्य बहुप्रकारेण मार्गम् आश्रित्यापश्यत । मिलित्वा दिवि-षद्भिः स्तूयमानतया स्थितस्य श्री-कुरुकापुर्याम्, नृत्यत्-पक्षि-ध्वजस्यादि-मूर्तेर् दास्ये प्रवेश एव ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ Go and be his slave:
 ओडुत्ता ओडुत्ता हलवारु हुट्टुगळन्नु हुट्टि, बेरॊब्ब दैव्वन्नु कुरितु हाडि नलिदाडि नमस्करिसि, अनेक हन्तगळ वंशद दारियन्नु हिडिदु, कण्डिरल्लवे? देवतॆगळु ऒट्टागि सेरि स्तुतिसल्पडुत्तिरुव आडुत्तिरुव गरुडध्वजनाद आदिकारणनाद मूर्तिगॆ शरणागुवुदु अदेयो \(उत्तम उपाय\).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 धावं धावम् अनेक-जन्मसु जनित्वाप्य् अन्य-देवं पुरा
 [[गोत्वा|गीत्वा]] नृत्य-नमोभिर् अस्य बहुधा दृष्टं भवद्भिः फलम् ।
@@ -129,7 +128,7 @@ For Devas, in their strength, to come and revere.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तत् कुर्मः, 'इतर देवतानाम् अपि केचनोत्कर्षाः [[संती 'ति|सन्तीति]] ' इति दीर्घकालम् आरभ्य तासाम् उपदाम् अर्पयामः, सा व्यर्था स्याद् अतः पुनः कानिचिद् दिनानि तासां फल-प्रकारम् अवलोक्य पश्चाद् भगवत्-समाश्रयणं कुर्मो हीत्य् उक्तवन्तः तत् सर्व[^10_7_1] कृत्वा ऽपश्यत खलु, इतः परम् अलम् इत्य् आह ।
 
@@ -137,7 +136,7 @@ For Devas, in their strength, to come and revere.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[धावित्वेयादि|धावित्वेत्यादि]] - 'गतागतं कामकामा लभन्ते' (गी॰) इत्युक्तप्रकारेण; गमनम्, [[जन्मभिरागमनमिति|जन्मभिर्-आगमनम् इति]] परिभ्रमणम् एव जातम् । बहुषु जन्मसु जनित्वा - आत्मा नित्यः, अचिदपि तथा, [[अचित्संसर्गोऽपि|अचित्-संसर्गो ऽपि]], कर्मपरम्परया[^10_7_3_a] [[जन्मप्रवाहोऽप्यप्रत्यूहं|जन्म-प्रवाहो ऽप्य् अप्रत्यूहं]] गच्छति; यूयं पूर्वं पश्चाद् अपि न जानीथ, अत एव 'इदम् एकं जन्म' इति तिष्ठथ । [[अन्यमेकमि- त्यादि|अन्यम् एकम् इत्यादि]] - एवम् अनादित्वेनागतासु [[जन्मपरम्परासु|जन्म-परम्परासु]] सर्वेषु जन्मसु [[एकमप्यपरित्यज्येतरदेवता- समाश्रयणमकुरुत|एकम् अप्य् अपरित्यज्येतर-देवता-समाश्रयणम् अकुरुत]] । [[तत्करणसमये|तत्-करण-समये]] [[त्रिविधकरणैः|त्रिविध-करणैः]] कृतवन्तः । आश्रयणन्यूनतया [[नेष्फल्यं|नैष्फल्यं]] न जातम्, तत्र न्यूनता नास्ति । [[प्रीतिप्रेरिता|प्रीति-प्रेरिताः]] अवदत, तावन्मात्रे पर्यवसानं न जातं,
 
@@ -164,7 +163,7 @@ For Devas, in their strength, to come and revere.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवत्समाश्रयण तो करेंगे; पर अन्य देवों में भी कुछ विशेषता है तथा हम ने आज तक उन की आराधना भी की है, अतः उस के फल की प्रतीक्षा करनी ही चाहिए, पश्चात् आप की आज्ञा अवश्य पालन करेंगे; यह सुनकर श्रीसूरि ने कहा- यह सब कुछ आप लोग, पहले भी कर के देख चुके हो; अब बन्द करो; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -243,5 +242,149 @@ Saint Tirumaḻicai Āḻvār (BC 4202) was sitting with his legs stretched, sti
 When Śrī Parāśara Bhaṭṭar was once reading that portion of Viṣṇu Purāṇa, dealing with the life of the meritorious King Yayāti whom Indra conspired to pull down apprehensive of the usurpation of his own position, two of the listeners, Piḻḷai Viḻupparaiyar and Appāṉ Tiruvaḷuntur Araiyar asked the learned discourser about the chief lesson to be learnt from the life-story of king Yayāti. Bhaṭṭarya elucidated: “Here is the lesson; the lesser gods, when propitiated, grant men their desires, but, side by side, envy rankles in the hearts of the former over the latter’s mounting stature and they seek an opportunity to pull the votaries down, to prevent their drawing level with those very gods. On the other hand, Lord Viṣṇu looks upon His creatures’ happiness as His own and He can never be swayed by such base passions as the lesser gods. One should not, therefore, resort to lesser gods but place all one’s faith in the Supreme Lord”.
 
 \(iv\) Bhaṭṭārya also cited the example of Lord Rāma and Lakṣmaṇa serving Sage Viśvāmitra as his humble servants. On being questioned at this stage how the Yādhavas came to grief, in spite of their close association with Lord Kṛṣṇa, Bhattārya pointed out that the Yādhavas had to share the fate they did, because of their irreclaimable ways, although Lord Kṛṣṇa did His very best for them, such as bringing from Kubera, the God of wealth, Treasures such as ‘Śaṅka nidhi’ and ‘Padma nidhi’. Further, they looked upon Kṛṣṇa, not as God but as a mere kinsman, companion and so on, an ephemeral passing relationship which automatically lapsed at the end of their lives.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram, when asked “Shall we pursue other dhEvathAs to acquire certain unseen benefits?”, AzhwAr replies “You will only get whatever you have already got praying un to them; hence, give up those aspects and surrender unto polindhu ninRa pirAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You will only get whatever you have already got from those dhEvathAs; hence, you become a servitor of emperumAn who is the cause of all and who is having garuda dhvajam (flag)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. Those who heard AzhwAr in previous pAsuram said “Alright. We will do that \[surrender unto emperumAn\]. But considering ‘these other dhEvathAs too have some greatness, we have served them; to not waste such efforts and we will wait for those efforts to fructify and finally we will surrender unto empeurumAn” and AzhwAr says “You have already seen the results of worshipping those dhEvathAs; now you do what is required”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maRRu Or dheyvam – another dhEvathA who cannot be named  
+pAdi Adi – singing and dancing (being devoted towards that dhEvathA)  
+paNindhu – worship  
+pal padigAl – in many different ways  
+vazhi – through the SAsthram (which instructs one to surrender)  
+ERi – taking shelter of that dhEvathA more and more  
+Odi Odi – (as a result, in garbha (womb), naraka (hell) etc which are results of such activities) running/moving around  
+pala piRappum piRandhu – taking different births  
+kaNdIr – you have seen in front of you;
+
+(thus)  
+vAnavar – all those dhEvathAs (whom you are surrendered to)  
+kUdi – together  
+Eththa – to be praised and to be surrendered unto (to be relieved of their dangers)  
+thirukkurugUr adhanuL – in AzhwArthirunagari  
+ninRa – one who is standing  
+Adu – swaying (due to devotion towards bhagavAn)  
+puL – periya thiruvadi (garudAzhwAr)  
+kodi – having as his flag (which highlights his supremacy)  
+Adhi mUrththikku – for the sarvESvara, who is the cause of all  
+adimai puguvadhu – become his servitor.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Singing and dancing another dhEvathA who cannot be named, worshipping him in many different ways, taking shelter of him more and more through the SAsthram, running/moving around taking different births, and seen all these in front of you. You become the servitor of sarvESvara, who is the cause of all, who is having the swaying garuda as his flag, and is standing in AzhwArthirunagari, to be praised and to be surrendered unto, by all those dhEvathAs together.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Odi Odi* … – As said in SrI bhagavath gIthA 9.21 “*gathAgatham kAmakAmA labhanthE*” (having desires in the desirable svargam etc (which are mentioned in them), they attain (the insignificant, temporary) svargam etc and again and again return \[to the material world\]), they roamed around in this samsAram assuming many births.
+- *pala piRappum piRandhu* – AthmA is eternal; achith is also eternal; the connection with achith \[for AthmA\] is also eternal, and through the continuous flow of karma, one assumes different types of births; without knowing the past and future, you are thinking “this is the only birth/life I have”.
+- *maRRu Or …* – In this countless births, in every birth, you have worshipped other dhEvathAs. While doing so, you were engaged with all your three faculties – mind, speech and body, yet due to the shortcoming of the dhEvathA, you did not get the real benefit – there is nothing surprising in it \[since they cannot bestow the real benefit\]. You were deeply engaged in those dhEvathAs as ordered in his matters by bhagavAn in SrI bhagavath gIthA 9.34 “*mAm namaskuru*” (worship me).
+- *pal padi kAl* – Did you just worship those dhEvathAs in one particular way? No, you engaged in their worship in several ways.
+- *vazhi ERik kaNdIr* – Have you yourself not seen the result of worshipping those dhEvathAs as explained in SAsthram? For “*palpadikAl vazhiyERikkaNdIr*“, how did AzhwAr know that they have not surrendered to bhagavAn in any of their births? On seeing their current state where AzhwAr had to instruct them in this way, it is obvious that they did not surrender to bhagavAn previously. As said in brahmANda purANam “*mOksham ichchEth janArdhanAth*” (those who desire mOksham should approach janArdhana (SrIman nArAyaNa), had they surrendered to bhagavAn, they would have become muktha (liberated soul). Since you had surrendered to other dhEvathAs, you are toiling in this samsAram. mahAbhAratham mOksha dharmam 169.35 “*brahmANam SithikaNtam cha yAchcha anyA: dhEvathA: smruthA: \| prathibudhdhA na sEvanthE yasmAth parimitham palam \|\|*” (Those who are desirous of liberation will not worship brahmA, Siva and other dhEvathAs who are highlighted in smruthis), those who are desirous of mOksham, will not follow inferior dhEvathAs; this is because – they can only give temporary results. It is said that “*skandha rudhra mahEndhrAdhyA: prathishidhdhAsthu pUjanE*” (worshipping of dhEvathAs such as skandha, Siva, indhra is forbidden). vaishNava dharmam “*thvayAbiprAptham …*“. ambarIsha was meditating upon bhagavAn. sarvESvaran wanted to know his faith; he assumed the form of indhra and arrived in front of ambarIsha on the airAvatha elephant and asked “What do you desire for?”; ambarIsha said “Who are you, who have appeared on a worm \[indicating the elephant as worm, due to his disregard for the same\]?”. As emperumAn assumed this form of indhra, ambarIsha did not realize that it was emperumAn himself appearing in this form of indhra along with his garuda in the form of airAvatha. ambarIsha spoke “I am performing this penance to see whoever you have taken shelter to acquire this wealth; I am not of the nature of worshipping and serving strangers; so you can leave now my lord; my salutations to you”. thirumazhisai AzhwAr, a great devotee of SrIman nArAyaNa was once stitching his cloth. At that time, rudhra and pArvathi were passing by on the aerial route. thirumazhisai AzhwAr did not care for their passing by; pArvathi became offended and told rudhra “While you are greater than all, this person is disregarding you \[and thus disrespecting you\]”. rudhra said “He appears to be a devotee of bhagavAn” and both said “Let us find out who he is” and approached him. rudhra asked “What is this? Humans when seeing the dhEvas (celestial beings), will worship them and ask for boons; on the other hand, you, on seeing us, have not respectfully folded your stretched legs, and did not render any service and did not ask for any boons”. thirumazhisai AzhwArs said “Alright. Can you give mOksham?”. rudhra replied “I have no capacity to give that. That can only be accomplished by the mercy of bhagavAn by surrendering unto him”. AzhwAr further asked “In that case, can you postpone the death of a person who is suppose to die today?”, rudhra replied “That is also not possible for me to do since it is based on one’s karma (puNya and pApa)”. AzhwAr sarcastically said “That being the case, can you mercifully make the thread go through the path of the needle?”. rudhra became very angry and opened his third eye on his forehead and AzhwAr showed many eyes on his foot in response \[which made rudhra and pArvathi understand the greatness of AzhwAr and they respectfully left that place after apologising to AzhwAr\].
+- *kUdi* … – Those dhEvathAs whom you have surrendered unto, will accept your worship and then they will go and worship emperumAn. At least, by seeing their acts, you surrender unto emperumAn; irrespective of the one who severed the head (rudhra) and the one who lost the head (brahmA), as village heads who have great enmity with each other, yet have common danger, all of those dhEvathAs will surrender unto bhagavAn only. Though they have mutual enmity, they will come together when it comes to worshipping emperumAn.
+- *Adu puL kodi* – Victorious garuda flag. Adu – victory. One who has victorious garuda as/in his flag. Also explained as – the bird (garuda) who is swaying/dancing out of joy of being the vehicle of sarvESvaran. To destroy the enemies of devotees, one need not hurt sarvESvaran; emperumAn just need to remain on the shoulders of thiruvadi (garudAzhwAr). One who is known as “garudadhvaja”, “garudavAhana” is mOkshapradha (one who can bestow mOksham).
+- *Adhi mUrththikku* – As said in chAndhOgya upanishath “*kAraNam thu dhyEya:*” (meditating upon the one who is the cause of everything). jagathkAraNavasthu (one who is the cause of universe) is the one who is to be meditated upon and worshipped. sarvESvaran who is the one who can bestow mOksham and one who controls everyone.
+- *adimai puguvadhuvE* – It is the duty of each AthmA to serve bhagavAn. You need not do anything \[additional\]; all you need to do is offer his belongings \[our self, body etc\] to him. While he considers us as “my belongings”, instead of you considering these to be “my belongings”, you should accept that these are “his belongings”. “*adimai puguvadhu*” is an order/rule to follow, and “*kaNdIr*” indicates that you have seen the result of surrendering to other dhEvathAs; so, AzhwAr says “now you try surrendering unto bhagavAn”. When bhattar explained yayAthi charithram \[yayAthi being a very pious king ascends to svarga to share the throne with indhra and he was tricked by indhra to fall from that position\], piLLai vizhupparaiyar and AppAn thiruvazhundhUr araiyar asked “Which concept of vEdham and its elaboration, is explained in this incident?”. bhattar mercifully explained “Inferior dhEvathAs, even when someone prays to them and achieves some greatness, they cannot tolerate that and only sarvESvaran considers ‘the greatness achieved by others is as good as greatness of himself’ and hence, this incident explains that the other dhEvathAs are not be surrendered unto  and only sarvESvaran is to be surrendered unto”. As said in SrI rAmAyaNam bAla kANdam 31.4 “*imausma*” (SrI rAma to viSvAmithra – we are available to execute your orders), only emperumAn can assume very humble position. \[What about yAdhavas who were surrendered to krishNa and still did not get liberated?\] On hearing that the yAdhavas \[krishNa’s clan\] killed each other using wild grass, it was asked with fear “there is nothing that krishNa has not done for them; yet, in the end, they killed each other; we think that our surrender to bhagavAn also may lead to this end” and \[nampiLLai\] mercifully explained “Do not fear; we will not meet with that end; they simply considered krishNa as ‘my friend’, ‘my in-law’ and so on and liked him only due to their bodily relationship with him and so their relationship with him ended with their current lives; but as we are knowledgeable about our true nature and surrender unto bhagavAn thinking that we should achieve the real goal, we will achieve the eternal result”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says “You will only get whatever you have already got from those dhEvathAs; hence, you become a servitor of emperumAn who is the cause of all and who is having garuda dhvajam (flag)”.
+
+*Odi Odip pala piRappum piRandhu maRROr dheyvam*  
+*pAdi Adip paNindhu pal padigAl vazhi ERik kaNdIr*  
+*kUdi vAnavar Eththa ninRa thirukkurugUr adhanuL*  
+*Adu putkodi Adhi mUrththikku adimai puguvadhuvE*
+
+Singing on and dancing for another dhEvathA who cannot be named, worshipping him in many different ways, taking shelter of him more and more through the SAsthram, running/moving around taking different births, and seeing all these in front of you. You become the servitor of sarvESvara, who is the cause of all, who is having the swaying garuda as his flag, and is standing in AzhwArthirunagari, to be praised and to be surrendered unto, by all those dhEvathAs together.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सप्तम पासुरम में, आऴ्वार् चेतावनी देते हुए कहते हैं— “तुम जिन अन्य देवताओं की शरण में जा रहे हो, उनसे तुम्हें वही फल प्राप्त होगा जो वे पहले भी तुम्हें दे चुके हैं। अतः, तुम उन सर्वेश्वर भगवान के अनन्य सेवक बन जाओ, जो समस्त चराचर जगत के आदि कारण हैं और जो गरुड़ ध्वज (गरुड़ के प्रतीक वाली पताका) को धारण करते हैं।”
+
+**सप्तम पासुरम –**
+
+*ओडि ओडिप् पल पिऱप्पुम् पिऱन्दु मट्रोर् दॆय्वम्  
+पाडि आडिप् पणिन्दु पल् पडिगाल् वऴि एऱिक् कण्डीर्  
+कूडि वानवर् एत्त निन्ऱ तिरुक्कुरुगूर् अदनुळ्  
+आडु पुट्कॊडि आदि मूर्त्तिक्कु अडिमै पुगुवदुवे ।*
+
+उन अन्य अल्प देवताओं (जिनका नाम लेना भी उचित नहीं) की वंदनाव कीर्तन करने में निमग्न होना, अनेक प्रकार से उनकी आराधना करना, शास्त्रों के माध्यम से बार-बार केवल उन्हीं की शरण लेना—इस प्रकार तुम सब युगों-युगों से भटक रहे हो और न जाने कितनी योनियों में जन्म ले-लेकर अंतहीन दुखों का भोग कर रहे हो। यह सब अपनी आँखों के सामने साक्षात् देख और अनुभव कर भी तुम सत्य को नहीं पहचान पा रहे हो ! अब समय है कि तुम सब मिलकर उस आदि कारण सर्वेश्वर के अनन्य शरणागत (सेवक) बन जाओ, जिनकी ध्वज-पताका पर साक्षात् महाबली गरुड़ देव् सदा शोभायमान् रहते हैं। वे ही परमेश्वर आज इस आऴवार् तिरुनगरी में साक्षात् विराजमान हैं, जहाँ ब्रह्मांड के समस्त देवता एक साथ एकत्रित होकर परम आनंद से उनकी स्तुति करते हैं और उनके श्रीचरणों में आत्मसमर्पण करते हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। इप्पडिये मऱ्ऱ तॆय्वङ्गळै वणङ्गि वन्दाल् इदऱ्कु मुऩ्बु पॆऱ्ऱ पलऩैये पॆऱुवीर्गळ्। आदलाल्, करुडक्कॊडियै उडैय, ऎल्लावऱ्ऱुक्कुम् कारणमाऩ ऎम्बॆरुमाऩुक्कु अडिमै आगुङ्गळ् ऎऩ्गिऱार्।
+
+*ओडि ओडिप् पल पिऱप्पुम् पिऱन्दु मऱ्ऱोर् तॆय्वम्*  
+*पाडि आडिप् पणिन्दु पल् पडिगाल् वऴि एऱिक् कण्डीर्*  
+*कूडि वाऩवर् एत्त निऩ्ऱ तिरुक्कुरुगूर् अदऩुळ्*  
+*आडु पुट्कॊडि आदि मूर्त्तिक्कु अडिमै पुगुवदुवे*
+
+वेऱु सिल पॆयर् सॊल्लवुम् तगुदियिल्लाद तेवदैयैप् पाडुवदु, आडुवदु ऎऩ्ऱु कॊण्डु वणङ्गि, पल विदत्तालुम् सास्त्र मार्गत्ताले मेलुम् मेलुम् वणङ्गि, पल पिऱविगळिल् ओडिप् पिऱन्दु, नेरे अऩुबवित्तीर्गळ्। आदलाल्, नीङ्गळ् वणङ्गुम् तेवर्गळ् ऎल्लारुम् कूडि स्तोत्रम् पण्णि अडैयुम्बडित् तिरुनगरियिले निऱ्कुम्, आडिवरुगिऱ पॆरियदिरुवडियै कॊडियागवुडैय ऎल्लारुक्कुम् कारणऩाऩ सर्वेच्वरऩुक्कु अडिमै आगुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**एळनॆय पासुरम्-**
+
+आऴ्वाररु हेळुत्तारॆ “ निनगॆ ईगागले एनेनु दॊरकिदॆयो, अदे अन्य देवतॆगळिंदलू दॊरकुत्तदॆ. आद्दरिंद नीनु गरुड ध्वजवन्नु हॊंदिरुव ऎंपॆरुमानर शरणागति हॊंदि अवर सेवकनागु”.
+
+**ओडियोडि प्पलपिऱप्पुम् पिऱन्दु मट्ट्रोर् तॆय्‍वम्  
+पाडि आडि प्पणिन्दु पल्पडिकाल् वऴियेऱि क्कण्डीर्  
+कूडि वानवर् एत्त निन्‍ऱ तिरुक्कुरुगूर् अदनुळ्  
+आडु पुळ् कॊडि आदिमूर्त्तिक्कु अडिमै पुगुवदुवे॥**  
+  
+हाडि पाडि, नृत्य माडि, हॆसरे इल्लद अन्यदेवतॆगळिगागि नाना विधदिंद पूजॆ माडि अवरल्ले शरणागति हॊंदि , शास्त्रद प्रकारवॆंदु हेळि , ओडियाडि अल्लिंदिल्लिगॆ जरुगि, पुनः पुनः बेरॆ बेरॆ रीतिय जन्मगळन्नु हॊंदि, मत्तॆ इदन्नॆल्ला पुनरावर्तिसि. इदक्कॆ बदलागि सर्वेश्वरनल्लि मॊरॆ होगु. ऎल्लदक्कू कारणनगिरुववनु अवने. गरुड ध्वजवन्नु हॊंदिरुवनु. मत्तु आऴ्वार् तिरुनगरियल्लि निंतिरुवनु. अवनन्नु शरणागति हॊंदु. अवनन्ने हाडि हॊगळु. अवनु नीनु पूजिसुव आ देवतॆगळिंदलू शरणागति माडल्पडुववनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-**  “अन्य देवतल नुंडि नीवु इप्पटि वरकु एदि पॊंदावो अदि मात्रमे पॊंदगलवु; काबट्टि, गरुड ध्वजमु कलिगि उन्न सर्वकारकुडिकि दासुडिगा मारु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+ओडियोडि प्पल पिऱप्पुं पिऱंदु मऱ्ऱोर् दॆय्वं  
+पाडियाडि पणिंदु पल्पडिगाल्‌ वळि एऱि क्कंडीर्‌  
+कूडि वानवर्‌ एत्त निन्ऱ तिरुक्कुरुगूर्‌ अदनुळ्  
+आडु पुट्कॊडि आदि मूर्‌त्तिक्कु अडिमै पुगुवदुवे
+
+इतर देवतलनु स्तुतिंचि पाडुट आडुट, वाळ्ळनि अनेक रकालुगा आराधिंचुट, शास्त्र विधंगा वाळ्ळनि मरिंतगा आश्रयिंचडं, अनेक जन्मलनॆत्ति परुगुलाडटं, इवन्नी मीरु गमनिंचि सर्वकारकुडैन सर्वेश्वरुडिकि दासुलुकंडि, समस्थ देवतलचे स्तुतिंपबडुतू गरुड ध्वजमुतो आ आळ्वार्तिरुनगरिलो कॊलुवै उन्न सर्वेश्वरुडिकि शरणु वेडुकॊंडि.
+</details>
 </details>
 </details>

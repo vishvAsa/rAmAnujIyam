@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुवुरवु किडन्दवाऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३९ - ०८</summary>
 
 तिरुवुरुवु किडन्द वाऱुम् कॊप्पूऴ्च्  
@@ -16,7 +15,7 @@ title = "०८ तिरुवुरवु किडन्दवाऱुम्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 इत्य् आह ।
 
@@ -38,7 +37,7 @@ What can this slave do?
 \(निन्न\) सुन्दरवाद देहवु पवडिसिरुव रीतियू, \(निन्न\) नाभियल्लि कॆन्दावरॆय मेलॆ नाल्मुखन गर्भदल्लि \(भ्रूणरूपदल्लि\) \(अन्तरात्मनागि\) इरुत्ता, पडॆदुकॊण्ड व्यापारगळाद अड्डियिल्लद निन्न परिपूर्ण ऒडॆतनवन्नु केळुत्तिरुवागलॆल्ला नन्न मनस्सु बन्धनवन्नु बिडिसिकॊण्डु, करगिहोगुत्तदॆ. नन्न कण्णुगळल्लि नीरु बॆट्टद झरियन्तॆ बळबळनॆ सोरुत्तिरुवुदु. पादसेवकनाद नानेनु माडबल्लॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-मूर्तेर् अधिशय्या-करणम् अपि महा-नाभि-रक्ताम्बुजोपरि-
 आशा-वक्त्रस्य चित्ते सुख-तरम् उपविश्यापि सृष्टि-प्रकारः ।
@@ -99,13 +98,13 @@ Do my eyes break; oh, how can this vassal hold up?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 त्वद्-गुण-चेष्टितादीनां प्रतिश्रवण-[[प्रतिश्रवणवेलं|वेलायां]] शिथिलीभवामि किं करवाणि
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 श्रीविग्रहेण शयानस्य प्रकारः — कान्त्यधिक-विग्रहेण निद्राणस्य प्रकारः । दर्शनीयेन विग्रहेण सहैकार्णवे शयन-प्रकारः । नाभ्यामित्यादि — एकार्णवे [[सृष्टधन्मुखः|सृष्ट्युन्मुखः]] सुप्त्वा पश्चात् तस्मिन् [[काल उपस्थित|काले उपस्थिते]] उत्थायैतत्-सर्वम् उत्पादितवान् ब्रह्म-सृष्टि-पर्यन्तम् तद्-उपरितनम् सर्वम् स्वयम् एव उत्पाद्य अनन्तरम् । श्रीनाभि-कमले विद्यमाने तामरस-कुसुमे ब्रह्मण उत्पत्तेः स्वयं आधार-भूतः पश्चात् तम् स्वस्य आधारम् कुर्वन् सन्न् इतः भवद्-कार्य-वर्गात् सर्वान् उत्पादितवान् इति तत्-प्रकारः । दिङ्मुखस्य पेश्या वैलक्षण्येन स्थित्वा — चतुर्मुख-रूपम् शरीरम् अधिष्ठाय स्थित्वा । "सृष्टि ततः करिष्यामि त्वामाविश्य" (वि॰ ध॰ ६७) इत्य् उक्त-प्रकारेण; "एतौ द्वौ विबुध-श्रेष्ठौ"[^05_10_8_2] अमुकासनवान् सन्न् इतिवत् । वैलक्षण्येन स्थित्वा — स्वैश्वर्य-प्रयुक्त-महत्त्वम् यथा भासेत तथा स्थितः, स्वर्ण-भाण्डे माणिक्यवत् । सृष्टि-कर्माणि च — कृताः सृष्टि-व्यापाराश् च । असदृशेत्यादि — उपमान-शून्याद्वितीयैश्वर्य-प्रकाशकानि तव गुण-चेष्टितानि तेषाम् प्रतिश्रवणम् मन्-मनः-पर्वतौ द्रवी-भवन्न् इव द्रवी-भूय, नयन-जल-रूप-निर्झर-रूपेण प्रवहति । [[कि क- रखाणि|किम् करवाणि]] दासो ऽहम् — परतन्त्रो ऽहम् कार्यम् कुर्याम् इति पश्यन् तिष्ठसि किम् ? अन्येन केनचित् काल-क्षेपम् कृत्वा धृतिम् प्राप्य तिष्ठेयम्, अहम् किम् करवाणि ॥ ८ ॥
 
@@ -114,7 +113,7 @@ Do my eyes break; oh, how can this vassal hold up?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! मैं, आप के गुण और चेष्टाओं के श्रवण वेला में ही शिथिल जो जाता हूँ, हाय ! मैं क्या करू ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -177,5 +176,91 @@ Do my eyes break; oh, how can this vassal hold up?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is simply overwhelmed by the Lord’s transcendent glory and, in an unsteady frame of mind charged with great emotion, he is unable to do any sustained thinking, clear and cogent.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “Everytime I hear your qualities and activities, I am becoming weakened; what shall I do?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(In the causal ocean)  
+thiru – beautiful  
+uruvu – divine form  
+kidandha ARum – the way he reclines  
+koppUzh – in the navel in such form  
+sem – reddish  
+thAmarai mEl – on lotus flower  
+thisai mugan – four headed brahmA  
+karu uL – inside the womb  
+vIRRu – being seated as the distinguished antharAthmA (super-soul)  
+irundhu – present  
+padaiththitta – (you) created (the universe to make it appear as “brahmA created it”)  
+karumangaLum – activities  
+poru – opponent  
+il – not having  
+un – your  
+thani nAyagam – highlighting your distinct supremacy  
+avai – those  
+kEtkum thORum – every time I hear (through pramANam (authentic texts))  
+en – my  
+nenjam – heart  
+ninRu – remaining focussed  
+nekku – loosened up  
+kaNNIr – tears  
+aruvi – like waterfall  
+sOrum – falling;  
+adiyEn – I (who am totally subservient to you)  
+en – what  
+seygEn – shall do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The way you are reclining with a beautiful divine form, and how four headed brahmA is seated in the lotus flower which is sprouting from your navel and how you are present inside such brahmA \[having him as the womb\] and created; every time I hear about such activities of yours, who is not having a matching opponent, and those activities which are highlighting your distinct supremacy, my heart remaining focussed, loosens up and tears are falling like waterfall; what shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiru uruvu kidandha ARum* – How he is reclining and resting in the causal ocean with a radiant/attractive form.
+- *koppUzh* … – emperumAn rested in the causal ocean with the intent to engage in creation and when the time was ripe, he created everything. He himself directly created up to the aNdams (universes) and created brahmA in the lotus in his divine navel, being the support for brahmA and subsequently he had brahmA as his support \[that is, being the antharyAmi, in-dwelling super soul of brahmA\], engaged in variegated creation \[creation of various entities such as celestial beings, humans, animals and plants, land masses, oceans etc\]. All these aspects overwhelm AzhwAr.
+- *thisai mugan karu uL vIRRu irundhu* – Assuming the form of chathurmukha (four-headed) brahmA. As said in vishNu dharmam “*srushtim thatha:karishyAmi thvAmAviSya*” (Oh brahmA! I will enter you and perform creation), and as said in nArAyaNIyam nAmanirvachana adhyAyam “*Ethau dhvau vibhuthaSrEshtau*” (these two namely brahmA and rudhra are best among dhEvathAs), as said in “having this particular throne” \[emperumAn assumed the form of brahmA to engage in creation\].
+- *vIRRu irundhu* – Being seated manifesting his greatness due to his opulence. Like a precious gem in a golden box.
+- *padaiththitta karumangaLum* – The activities which were done by emperumAn.
+- *poruvil …* – Every time I hear about the activities which reveal the opulence of yours, who are matchless and distinguished, my heart loosens like a mountain loosening and tears flow like waterfall from my eyes.
+- *en seygEn adiyEnE* – Are you letting me, a parathanthran (one who is totally existing for you) to fulfil my own desires? Or can I engage in any other activity to sustain myself? What shall I do?
+</details>
 </details>
 </details>

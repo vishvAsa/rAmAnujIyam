@@ -2,7 +2,27 @@
 title = "०४ ऊनेऱुशॆल्वत्तु उडऱ्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+After getting the knowledge about emperumAn, after giving up on worldly pursuits, after getting the desire to experience emperumAn whose auspicious qualities have no parallel, after getting the desire to experience periya perumAL who has such auspicious qualities, kulaSEkhara AzhwAr desired to experience archAvathAra perumAL (emperumAn in *vigraha rUpam* (idol form) in dhivyadhESam), just as nammAzhwAr had desired in thiruvAimozhi 2-3-10 “*adiyAr kuzhAngaLai kUduvadhu enRukolO*” (when will I get to unite with the gathering of emperumAn’s followers?) and kulaSEkhara AzhwAr himself had said in perumAL thirumozhi 2.1 “*meyyadiyArgaL tham Ittam kaNdidakkUdumEl*” (if I could see the assembly of emperumAn’s followers). Even though he had attained, without any shortcoming, the quality of being affectionate towards emperumAn and his followers as well as the quality of discarding unfavourable entities, he found that he had not overcome the hurdles to experience periya perumAL, who is an archAvathAra emperumAn, and his followers. emperumAn has the quality of looking out for a follower as brought out by SrI rAmAyaNa SlOkam in yudhdha kANdam 18-34 “*Anayainam hariSrEshta*! *dhaththamasyAbhayam mayA* l *vibhIshaNO vA sugrIva* *yadhi vA rAvaNa*: *svayam*  ll”  
+(Oh sugrIva, the eminent among monkeys! Bring him here. Whether it is vibhIshaNa or rAvaNa himself, protection has been granted by me to him) and in nAnmugan thiruvandhAdhi pAsuram 60 “*AL pArththu uzhi tharuvAy*” (one who goes out searching ‘Will I get anyone under my control?’). He is waiting to get someone so that he could fall head over heels and give him refuge. AzhwAr thinks that there is no fault in emperumAn with respect to that quality. Hence, his divine mind may be thinking differently, viz. “He could give up this body and then attain us in paramapadham. The body that he has, is that of a king’s. Hence there is no shortage for enjoying worldly pursuits. Hence, let him enjoy and then attain us through *archirAdhi mArgam* (the path of light)” Hence, emperumAn is perhaps not granting our \[AzhwAr thinks\] desire of experiencing archAvathAram. In order to manifest clearly that he cannot tolerate the delay in enjoying *bhagavatha-bhAgavatha anubhavam* (enjoying matters related to emperumAn and his followers) and as mercifully said by nammAzhwAr in thiruvAimozhi 9-3-8 “*onRiyAkkai pugAmai uyyakkoLvAn ninRa thiruvEngadam*” (emperumAn is residing at thiruvEngadam in order to uplift his followers who are firm that soul and body are different) and by thiruppANAzhwAr in amalanAdhipirAn 3 “*mandhipAy vadavEngadamAmalai vAnavargaL sandhi seyya ninRAn*” (emperumAn is residing at thiruvEngadam, where monkeys are jumping from one branch to another, in order to be worshipped by nithyasUris), he affirms that periya perumAL himself is residing at thiruvEngadam to sever the connection with samsAram and to accept *kainkaryam* (carrying out service to emperumAn) in this world itself. Hence, AzhwAr manifests his urge in falling at the divine feet of thiruvEngadamudaiyAn (emperumAn at thiruvEngadam), confirming his distaste for those who are inimical towards bhagavath-bhAgavatha anubhavam as well as taste for carrying out kainkaryam, and requests emperumAn to grant him this kainkaryam in this birth itself.
+
+- pAsuram 4.1
+- pAsuram 4.2
+- pAsuram 4.3
+- pAsuram 4.4
+- pAsuram 4.5
+- pAsuram 4.6
+- pAsuram 4.7
+- pAsuram 4.8
+- pAsuram 4.9
+- pAsuram 4.10
+- pAsuram 4.11
+
+Next, we will take up the first pAsuram of this decad.
+</details>
 
 ## ०१ ऊनेऱुशॆल्वत्तु उडऱ्
 
@@ -124,6 +144,60 @@ The choice of the stork is instructive for it indicates the Azhwar's thirst for 
 कीऴ् मूऩ्ऱु तिरुमॊऴिगळाल् तिरुवरङ्गम् पॆरिय कोयिलिल् तमक्कुळ्ळ अळविऱन्द अबिनिवेसत्तै वॆळियिट्टरुळिऩ आऴ्वार्, इत्तिरुमॊऴियाल् तिरुवेङ्गड मलैयिल् तमक्कुळ्ळ आदरादिसयत्तै वॆळियिडुगिऱार्। तिरुमलैयोडु सम्बन्दमुडैयदॊरु पिऱप्पैत्ताम् वेण्डुगिऱार् इदिल्। तिरुवेङ्गडमलैयिल् वाऴ्च्चि किडैक्कप् पॆऱ्‌ऱाल्, विवेगमऱ्‌ऱदॊरु तिर्यक् जादियागप् पिऱप्पदुम्,  अडियेऩुक्कुप् परमोत्तेच्यमागुम्।  अत्तिरुमलै वाऴ्च्चिक्कु विरोदियाऩ इम्माऩिड वुडऱ्‌पिऱवि ऎऩक्कु ऒरु नाळुम् वेण्डा, ऎऩ्गिऱार्। माऩिडप् पिऱवियैत् ताम् वेण्डामैक्कुक् कारणङ्गूऱुवार् करुत्तोडु कूडिय अडैमॊऴि कॊडुक्किऩ्ऱार्। ऊऩेऱु सॆल्वत्तु ऎऩ्ऱु। 'क्षणन् दोऱुम् मांसम् वळरुमियल्बिऩ तायुम् निलैयऱ्‌ऱ सॆल्वत्तोडु कूडियदुमाऩ' ऎऩ्ऱुम् इदऱ्‌कुप् पॊरुळागलाम्। “मांसम् वळर्वदऩाल् ऊऩ्मल्गु मोडु परुप्पार्'' ऎऩ्ऱबडि उडल् तडित्तु उयिरिऩ् विवेगत्तैक् कुलैक्किऩ्ऱदॆऩ्ऱु माऩिड जऩ्मत्तिऩ् कुऱ्‌ऱमुम्, राज्यसम्बत्तु मुदलियवै ऐहिग सुगङ्गळिल् आसैयै मूट्टि अमुष्मिग सुगत्तैप्पऱ्‌ऱिय सिन्दऩैक्कुम् मुयऱ्‌सिक्कुम् प्रदिबन्दगमाय् वीणाऩ तुरहङ्गारत्तै उण्डाक्कि आत्मोज्जीवगत्तिऱ्‌कु माऱागिऩ्ऱऩ वॆऩ्ऱु अच्चॆल्वम् निरम्बिय अरसप्पिऱप्पिऩ् कुऱ्‌ऱमुम् सॊल्लप्पट्टदागिऱदु। आऩेऱेऴ्वॆऩ्ऱ वरलाऱु: कण्णबिराऩ्, तऩ् मीदु मिक्क कादल् कॊण्डिरुन्द नप्पिऩ्ऩै यॆऩ्बवळै विवाहम् सॆय्दुगॊळ्ळुदऱ्‌काग, अवळ् तन्दै कन्यासुल्गमागक् कुऱित्तबडि, ऒरुवर्क्कुम् अडङ्गाद असुरावेसम् पॆऱ्‌ऱ एऴॆरुदुगळैयुम् एऴु तिरुवुरुक्कॊण्डु सॆऩ्ऱु वलियडक्कित् तऴुविऩऩ् ऎऩ्बदाम्। इङ्गु इव्वरलाऱ्‌ऱैक् कूऱियदु, ऎम्बॆरुमाऩ् तऩ् पक्कल् अऩ्बु कॊण्डवर्गळैत् ताऩे इडैयूऱु पोक्कि अडिमैयाक्किक्कॊळ्ळुम् इयल्बैयुम् अदऱ्‌केऱ्‌ऱ सक्तियैयु मुडैयवऩ् ऎऩ्बदु विळङ्ग। अडिमैत् तिऱमावदु - तिरुवडि तिरुवऩन्दाऴ्वाऩ् इळैय पॆरुमाळ् मुदलाऩवर्गळ् पोलप् पल पडियालुम् ऒऴिविल् कालमॆल्ला मुडऩाय् मऩ्ऩि वऴुविला वडिमैसॆय्युम् वगै। सिलर् “कूऩेऱु सङ्गमिडऱ्‌ऱाऩ् ” ऎऩप् पाडङ्गॊण्डु सङ्गुबोऩ्ऱ तिरुक्कऴुत्तैयुडैयऩ्' ऎऩवुरैप्पदु वियाक्कियाऩत्तोडु - पॊरुक्क मऱ्‌ऱदाम्। कोऩ् एरि - स्वामि पुष्करिणि।  इप्पॆयर् सर्वलॊग निर्वाहगऩाऩ ऎम्बॆरुमाऩुक्कु मिगवुम् पिरियमाऩ तडागमॆऩप् पॊरुळ्बडुम्।  अऩ्ऱि, ऎल्लात् तीर्त्तङ्गळिलुम् तलैमै पॆऱ्‌ऱ तीर्त्तमॆऩ्ऱुम् पॊरुळागलाम्।  इन्द स्वामि पुष्करिणियिऩ् सिऱप्पु। वराहबुराणम् मुदलियवऱ्‌ऱिऩ् पाक्कक् काणत्तक्कदु।  तिरुमलैयिल् सन्निदिक्कु अरुगिलुळ्ळ पिरदाऩमाग तिव्यदीर्त्तम् इदु। उडल् पिऱवि याऩ् वेण्डेऩ् ” ऎऩ्ऱु पिऱवियै इगऴ्न्दवर् तामे, ” कुरुगाय्प् पिऱप्पेऩे “ ऎऩ्ऱु पिऱवियै विरुम्बिऩमैयाल्, अङ्गे पिऱप्पदु पिऱप्पऩ्ऱु, अदु विरजानदियैच् चेर्न्दु वैगुण्डत्तिल् वाऴ्वदॊक्कुमॆऩ्ऱु करुदिऩर्  ऎऩ्बदु विळङ्गुम्।  ऊऩ्,आण्, कोऩ् ऎऩ्बवऱ्‌ऱिल्, ऩ् - सारियै,  कुरुगु ऎऩ्ऱ सॊल् - अऩ्ऩम् क्रौञ्जम् ऎऩ्ऱ नीर्वाऴ् पऱवैगळैक् कुऱिप्पदागवुम्। पऱवैप् पॊदुप् पॆयरागवुम् वऴङ्गुम्। वॆळुत्त निऱत्ताल् सत्वगुणत्तिऱ्‌कु अऱिगुऱिया यिरुप्पदुम्, अलै यॆऱिवक्कुच् चलियामल् कारियमे करुत्तुम् कण्णुमायिरुन्दु अदऩैच् चमय मऱिन्दु तप्पामल् मुडित्तुक्कॊळ्ळुन् दिऱमुम्, ऎप्पॊऴुदुम् नीर्मैयुळ्ळ इडत्तैच् चार्न्दे वाऴ्दलुम् मुदलियऩ नारैयिऩिडमुळ्ळ कुणविसेषङ्गळ्। आगवे, इदु । ऊऩेऱु सॆल्वत्तुडल् पिऱवि याऩ् वेण्डेऩ्' ऎऩ्ऱ कुलसेगरर् मुदलिल् विरुम्बक्कूडिय पिऱप्पायिऱ्‌ऱु। ऊऩ्, आऩ्, कोऩ् ऎऩ्बवऱ्‌ऱिल्, ऩ् - सारियै। कुरुगु ऎऩ्ऱ सॊल् - अऩ् ऩम् क्रौञ्जम् ऎऩ्ऱ नीर्वाऴ्बऱवैगळैक् कुऱिप्पदागवुम् पऱवैप् पॊदुप् पॆयरागवुम् वऴङ्गुगिऩ्ऱदु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says that he has taken a human birth which is capable of knowing that the body, which is a transformation of *mUlaprakruthi* (primordial matter) which in itself has no knowledge, and the body within which AthmA (soul) resides are different from each other. Despite knowing this, he says that if his role as a king, wherein he has to protect his citizens, is going to be a hurdle for carrying out kainkaryam (service) to emperumAn, he does not covet such a role. In this pAsuram, he says that he would be happy were he to be born as a crane in the divine hill of thirumalai, which creates a connection with emperumAn and his followers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*An EREzh venRAn* – (in order to marry nappinnaip pirAtti) emperumAn won over seven strong bulls  
+*adimai thiRam allAl* – instead of carrying out servitude to him  
+*Un ERu selvaththu udal piRavi* – this human birth which has the wealth of increasing the fat  
+*yAn vENdEn* – I will not desire  
+*kUn ERu sangam* – SrIpAnchajanyam (the divine conch) which is curved  
+*idaththAn than* – one who has on his divine left hand, his  
+*vEngadaththu* – in thirumalai  
+*kOnEri vAzhum* – one that lives in the swAmy pushkariNi (the divine pond in thirumalai)  
+*kurugAyp piRappEnE* – I would like to be born as, at the least, a crane.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn had defeated seven strong bulls which were a hurdle to his marrying nappinnaip pirAtti. AzhwAr says that he does not desire this human birth, which has its wealth of increasing the flesh in the body, instead of carrying out service to emperumAn. He desires to be born as, at least, a crane which lives on the banks of the pond in thirumalai, in which emperumAn, holding a curved divine conch on his left hand, resides.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Un ERu selvaththu udal piRavi yAn vENdEn** – I do not desire this human birth which has the eminence of body getting fatter since the flesh grows day by day. What is the shortcoming which AzhwAr sees in this human body? With each passing day, the flesh keeps growing, making the body fatter each day. However, AthmA (soul) does not get the kainkaryam which is its svarUpam (basic nature). Hence, he says that he does not want this birth. Even though the Athma svarUpam is permanent, just as it has been said in thaiththirIya upanishath Anandhavalli 6 “*asannEva sa bhavathi* l *asath brahmEthi vEdha chEth* l *asthi brahmEthi chEth vEtha santhamEnam thathO vidhu*: ll” (If a person does not have knowledge about brahmam (emperumAn) he or she is considered to be non-existent. (S)he is considered to be existing only if (s)he has knowledge about brahmam), due to deficiency in knowledge, soul is considered to be equivalent to *achith* (that which does not have knowledge). Since the human birth can create a deficiency in *svarUpa gyAnam* (knowledge about the basic nature of the AthmA), AzhwAr says that he does not desire this human birth.
+
+**yAn vENdEn** – there are people who will sever their own heads in order to perform sacrificial activities to satisfy lowly deities. Before performing such activities, they will even decorate their bodies with sandalwood paste \[which appears incongruent since the body is going to be sacrificed soon\]. Thus, one who does not have basic knowledge about AthmA and paramAthmA (supreme entity, emperumAn) may nurture this body. But, AzhwAr says that he does not want that since he has the knowledge to distinguish between the two. Just as nammAzhwAr has said in thiruvAImozi 1-1-1 “*mayarvaRa madhinalam aruLinan*” (emperumAn gave knowledge and devotion without any deficiency), emperumAn considers that the body a lowly entity and AthmA is dear to him, similar to the kausthuba gem which he dons on his divine chest and that the AthmA belongs to him. Since he received that knowledge from emperumAn himself, kulaSEkhara AzhwAr says that he does not want this human birth.
+
+**AnEREzh venRAn adimaith thiRam allAl** – in order to marry nappinnaip pirAtti, emperumAn won over seven strong bulls which were a hurdle to his marrying nappinnaip pirAtti. AzhwAr says that he desires only to carry out service to that emperumAn and does not desire this human birth. This is similar to a son desiring to carry out service to his father who is very affectionate towards his mother.
+
+**adimaith thiRamallAl** – the phrase *adimaith thiRam* could be construed to mean either servitude or just as it has been mercifully said in SrI rAmAyaNam ayOdhyA kANdam 31-25 “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE* l  
+*aham sarvam karishyAmi jAgrathas svapathaScha thE* ll” (your highness will be enjoying with pirAtti on the mountain ridges; this servitor would like to carry out all services when your highness is awake or asleep), or in thiruvAImozhi 3-3-1 “*ozhivil kAlam udanAy manni vazhuvilA adimai seyya vENdum*” (I would like to carry out faultless service to you without any break in time, at all stages, by being with you always), this could be construed as carrying out service at all places, at all times and in all stages, which will make emperumAn to be pleased.
+
+**kUnERu sangam idaththAn** – one who has the curved SrI pAnchajanyam (divine conch) on his left hand. This indicates that emperumAn accepts nithya kainkaryam (permanent service) from those who are keen on carrying out kainkaryam, just like SrI pAnchajanya AzhwAn.
+
+**kUnERu sangam idaththAn** – SrI rAmAyaNam ayOdhyA kANdam 4-42 says “*ithyEvamukthO mAthrEdham rAmO bhrAtharamabravIth* l *prAgyalim prahvamAsInam abhivIkshya smayanniva* ll” (after hearing his mother speak like this, SrI rAma looked at his brother lakshmaNa, who was standing with his palms cupped together \[in *anjali* posture\], and said the following with a smiling face). Just as lakshmaNa stood obediently with his palms cupped, due to the pride of carrying out kainkaryam to emperumAn, SrI pAnchajanyam too stood in a curved way, says AzhwAr.
+
+**sangam idaththAn** – since AzhwAr saw the conch on the left hand of emperumAn, he says *sangam idaththAn* (conch on the divine left hand). Just as nammAzhwAr had mercifully said, after seeing the divine disc on the right hand, as in thiruvAImozhi 6-4-9 “*valakkai Azhi idakkaichchangam*” (divine discus on the right hand and divine conch on the left hand) and periyAzhwAr had mercifully said after seeing pirAtti on the divine chest, as in thiruppallANdu 2 “*nin valamArbinil vAzhginRa mangai*” (divine pirAtti who lives on the right chest), kulaSEkhara AzhwAr too says *sangam idaththAn* after directly seeing SrI pANchajanyam.
+
+**than vEngadaththu** – since this noble abode is the apt place for accepting service, emperumAn considers thiruvEngadam as ‘mine’. Such a hill, as desired by emperumAn.
+
+**kOnEri vAzhum kurugAyp piRappEnE** – just as he desires to see *amAnava purushan* (divine entity who is unlike human), on the shores of virajai river in paramapadham, guiding those who have attained *mOksham* (SrI vaikuNtam), if one were to be involved with archAvathAram, AzhwAr desires to be born as a crane which lives in thirukkOnEri, also called as swAmy pushkariNi (the divine tank near the temple at thiruvEngadam).
+
+**vAzhum** – just as he desires to live in the huge temple in SrI rangam, AzhwAr desires to live in the kOnEri in thirumalai. Instead of using terms such as *irukkum* (remaining) etc, since he has said *vAzhum* (living), AzhwAr considers that living there itself will be prosperous.
+
+**kurugAyp piRappEnE** – AzhwAr says that he does not desire human birth, which is capable of distinguishing between body and soul, especially to be born as a king who has the responsibility of protecting his citizens. This is so because it (being born as a human, especially as a king) will be the cause for ego, and hence, will not allow the distinction to be made between body and soul. Instead, he desires to be born as a bird, even if it results because of carrying out sins in previous births, so long as it \[being born as a bird\] is within the boundaries of thirumalai. Since AzhwAr, who said “*udal piRavi yAn vEndEn*” (I will not desire human birth) says “*kurugAp piRappEnE*”(I will desire to be born as a crane), it is clear that he considers being born in a dhivyadhESam (divine abode) as not a \[worldly\] birth at all.
+
+We will take the 2nd pAsuram of this decad, next.
+</details>
+</details>
 </details>
 ## ०२ आनाद शॆल्वत्तु
 
@@ -241,6 +315,50 @@ This is similar to Vaiyatthu vaazhveergaaL of AndAL's Thiruppavai second verse. 
 कीऴ्प्पाट्टिल् ऐहिगमाऩ राज्यसम्बत्तै इवर् वॆऱुत्तदऩाल्, इदैक्काट्टिलुम् निलैनिऩ्ऱ इऩ्बमयमाऩ स्वर्क्कम् मुदलिय मेलुलगङ्गळिऱ्‌ पोगम् किडैत्ताल् इवर् ऒरुगाल् विरुम्बक्कूडुमॆऩ्ऱु सङ्गै पिऱक्कुमे; 'अन्द इन्दिरऩ् मुदलिय तेवादि तेवर्गळिऩ् पदविगळुम् इव् वुलगत्तु अरसाट्चियुमागिय इरण्डुम् ऒरुङ्गु किडैत्तालुम् वेण्डा' ऎऩ्ऱु इप्पाट्टिल् विळक्कुगिऩ्ऱार्। अरम्बैयर्गळ् - रम्बै मुदलियोर्।  इरण्डामडियिलुळ्ळ सॊऱ्‌पोक्किऩाल्, इवै ऎऩक्कु एगगालत्तिले किडैत्तालुम् वेण्डा वॆऩ्बदुम्, इवऱ्‌ऱै याऩ् वेण्डामैक्कुक् कारणम् इवै किडैयामैयऩ्ऱु,  इवऱ्‌ऱिल् ऎऩक्कु विरुप्पमिल्लामैये ऎऩ्बदुम् तोऩ्ऱुम्। मुक्तियिऩ् म्हानन्दत्तै नोक्कुङ्गाल्, इव्विरण्डुम् सिऱ्‌ऱिऩ्बमेयादलुम्, साच्वदमाऩ अन्दस्तानत्तै नोक्कुङ्गळ् इवै अऴिवुळ्ळऩवे यादलुम्, आत्मावैक्करुम पन्दङ्गळिऩिऩ्ऱु विडुविक्किऩ्ऱ अव्वीट्टु निलै पोलवऩ्ऱि इवै पन्दङ्गळै उऱुदिप्पडुत्तुदलिल् पॊऩ्विलङ्गुम् इरुप्पुविलङ्गुम् पोलत् तम्मुळ् ऒप्पऩवे यादलुम् करुदत्तक्कऩ।  तेऩ् आर् - वण्डुगळ् आरवारिक्किऩ्ऱ ऎऩ्ऱुमाम्।  सुऩै - मलैयिल् नीरूऱ्‌ऱुळ्ळ कुणम्। कीऴ्प्पाट्टिल्, तिरुमलैयिल् स्वामि पुष्करिणियिल् कुरुगाय्प् पिऱक्क विरुम्बिय आऴ्वार्, अदु किडैक्काविडिऩुम् तिरुमलैयिलुळ्ळ एदावदॊरु सुऩैयिल् पिऱवि वाय्त्ताऱ्‌पोदु मॆऩ्गिऱार् इदिल्। “कुरुगाय्प् पिऱप्पेऩे” ऎऩ्ऱवर्। अदऱ्‌कु इऱगुगळ् इरुप्पदाल् अदु अत्तिरुमलैयै विट्टुप् पऱन्दु वेऱ्‌ऱिडत्तिऱ्‌कुच् चॆऩ्ऱिडक्कूडुमॆऩक् करुदि, अङ्गऩमऩ्ऱि अत्तिरुमलैयिलेये पिऱप्पु वाऴ्च्चि इऱप्पुगळैयुडैय मीऩाय्प् पिऱप्पेऩागवॆऩ्ऱु इप्पाट्टिल् वेण्डुगिऩ्ऱार्। कुरुगाय्प् पिऱत्तलोडु अदऱ्‌कु इरैयागिऩ्ऱ मीऩाय्प् पिऱत्तलोडु इवर्क्कु वासियिल्लै; तिरुमलैयिल् एदेऩुम् ऒरु जऩ्मत्तैये अबेक्षिप्पवरादलाल्; " ऎम्बॆरुमाऩ् पॊऩ् मलै मेल् एदेऩु मावेऩे" ऎऩ्बर् पिऩ्ऩुम्। ऎम्बॆरुमाऩ् तिरुवुळ्ळ मुगन्दु कॊण्ड पल अवदारङ्गळुळ् मुदलवदारमायिरुत्तलुम्, नीर्मैयुळ्ळ विडत्ते सॆऴित्तु वाऴ्दलुम्, आदारमाऩ इडत्तैविट्टुप् पिरिन्दाल् उयिर् तरियामैयुम् मुदलियऩ मीऩिऩिडमुळ्ळ कुणविसेषङ्गळ्, इप्पॊऴुदे अङ्गु याऩ् मीऩाय्प् पिऱन्दिडाविडिऩुम्, एदेऩुम् ऒरु नल्विऩैयाल् अङ्गु अप्पिऱप्पु इऩि ऎऩ्ऱैक्केऩुम् ऎऩक्कु वरुमॆऩ्ऱ निच्चयमुण्डाऩालुम् पोदु मॆऩ्बार्, मीऩाय्प् पिऱक्कुम् विदियुडैयेऩावेऩे' ऎऩ्ऱऩर् ऎऩ्ग: आदै= आऩ्-पगुदि। अरम्बै - रम्बा ऎऩ्ऱ वडसॊल् विगारम् विदि-विदि।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the first pAsuram, AzhwAr said that he does not desire the enjoyments in this world. When asked “The pleasures in svargam (heaven, the land of celestial entities) last for a longer time than these (our earthly) pleasures and are more in quantum than these limited pleasures. What will you do if you get them?” AzhwAr responds in this pAsuram saying “If I were to get the pleasures in svargam as well as the pleasures here, I will not desire them”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*AnAdha selvaththu* – having indestructible wealth (of youth)  
+*arambaiyargaL* – celestial ladies such as rambA et al  
+*than sUzha* – as they surround a person  
+*vAn Alum selvamum* – the wealth of ruling over *svargam* (heaven)  
+*maN arasum* – ruling this earth too  
+*yAn vENdEn* – I will not desire  
+*thEn Ar pU sOlai* – in gardens having flowers dripping with honey  
+*thiruvEngadam sunaiyil* – in the reservoir present in thiruvEngadam  
+*mIn Ay piRakkum* – born, at the least, as a fish  
+*vidhi udiyEn AvEnE* – let me have the fortune
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I will not desire the wealth of ruling svargam which has indestructible (youthful) wealth of celestial ladies such as rambA et al who would surround a person; I will not desire ruling earth too. Instead, let me have the fortune of being born as a fish in the reservoir in thiruvEngadam, which has gardens having flowers dripping with honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**AnAdha selvaththu arambaiyargaL** – the term *AnAdha selvam* refers to the indestructible wealth of youthfulness. Ladies such as rambA, mEnakA et al, who have such indestructible wealth of youth.
+
+**thaRchUzha** – surrounding the person; even if the person desires to escape, they will fall head over heels over him and hold him back.
+
+**vAnALum selvamum maNNarasum yAn vENdEn** – apart from enjoying the wealth in svargam, even if I am offered the wealth of kingdom which I had rejected in the first pAsuram, I will not accept these. AzhwAr is not rejecting these because of any shortcoming in the wealth, but because these do not have the connection with bhAgavathas (followers of emperumAn) which is the benefit that he desires.
+
+When queried “What wealth did you desire?” he says
+
+**thEnar puNjOlatith thiruvEngadach chunaiyil** – the term *thEn* refers both to the honey in flowers and to beetles. Hence, *thEnar pUnjOlai* could be construed as gardens with flowers having lot of honey or gardens with flowers with lot of beetles. thiruvEngadam is surrounded by such gardens.
+
+**mInAyp piRakkum vidhiyudaiyEn AvEnE** – if as in the first pAsuram, had he been born as a crane, once it grows up a bit and gets to develop its wings, it is capable of trying to fly out of thiruvEngadam. Instead of going out of thiruvEngadam like that, if he were to be born as a fish, it has to live and perish in that same place. Hence, he desires to be born as a fish.
+
+**piRakkum vidhi udaiyEn AvEnE** – it is not necessary to be born immediately as a fish; due to the result of the virtuous deeds done by him (*puNyam*), if he gets an affirmation that in the next birth, he would be born as a fish, that is sufficient, he says. The term *vidhi* refers to the fortune that would surely result from virtuous deeds.
+</details>
+</details>
 </details>
 ## ०३ पिन्निट्ट शडैयानुम्
 
@@ -353,6 +471,52 @@ Supreme Lord Srinivasan Sri Muralidhar Rangaswamy shares His anubhavam for this 
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कीऴिरण्डु पाट्टुक्कळिल् “कुरुगाय्प् पिऱप्पेऩे" ऎऩ्ऱुम् "मीऩाय्प् पिऱक्कुम् विदियुडैयेऩावेऩे'' ऎऩ्ऱुम् अरुळिच्चॆय्ददऩाल्, नाल्वगैक् कदिगळुळ् विलङ्गुगदि वेण्डुमॆऩ्बदु वेण्डऱ्‌पाडऩ्ऱु; ऎम्बॆरुमाऩुक्कु अन्दरङ्ग कैङ्गरियम् सॆय्यप् पॆऱुवदुण्डाऩाल् मऩुष्य जऩ्ममेयागिलुम् अमैयुम् ऎऩ वेण्डुगिऩ्ऱार्।  पिरमऩ् सिवऩ् इन्दिरऩ् मुदलिय तलैमैत् तेवर्गळ् तिरुवेङ्गडमुडैयाऩैच् चेवित्तलिल् विरुप्पत्ताल् अङ्गु वन्दु अक्करुत्तिऩालेये मिगुदियागक् कूडियुळ्ळ अडियार्गळिऩ् पॆरुङ्गूट्टत्तिऩ् नडुविल् सिक्कि नॆरुक्कुण्डु उळ्ळे पुग मुडियामल् तडुमाऱप् पॆऱ्‌ऱ अत्तिरुमलैयिऩ् ” कोयिल्वायिलिल् याऩ् अप्पॆरुमाऩुक्कु अन्दरङ्ग किङ्गरऩाय् अवऩ् वाय्नीरुमिऴुम् पॊऱ्‌काळाञ्जियै एन्दिक् कॊण्डु सॆल्लुमळविल्,  इवर् अन्दरङ्ग कैङ्गरियबरर् ऎऩ्ऱु अऩैवरुम् विलगि, वऴिविड, अर्च्चग परिसारङ्गळुडऩे याऩुम् तडैयिऩ्ऱि ऎळिदिल् इऩिदु उळ्ळे पुक्कु कर्प्पक्रुहत्तिऱ्‌ सेर्न्दु अरुगिल् निऩ्ऱु कैङ्गरियम् पण्णप् पॆऱुवेऩागवॆऩ्ऱु पिरार्त्तिक्किऩ्ऱार्। पिऩ्ऩिट्ट - पिऩ्ऩिय; इडु - तुणैविऩै। पिऩ् इट्ट ऎऩ्ऱु पिरित्तु, पिऩ्ऩे तॊङ्गविट्ट सडैयैयुडैयवऩ् ऎऩ्ऱलुमाम्।  इङ्ङऩम् ‘ पिऩ्ऩिट्ट’ ऎऩ्ऱदैच् चडैक्कु विसेषणमाक्कामल् सडैयाऩुक्कु विसेषणमाक्कि। तन्दैयाऩ नाऩ्मुगऩ् मुऩ्ऩे पोगप् पिऩ्ऩे सॆल्गिऩ्ऱवऩ् पुत्तिरऩाऩ रुत्रऩ् ऎऩ्ऱु उरैत्तलु मुण्डु।  ''ताऩोङ्गि निऱ्‌किऩ्ऱाऩ् कण्णरुवि वेङ्गडमे, वाऩोर्क्कुम् मण्णोर्क्कुम् वैप्पु” ऎऩ्ऱबडि तिरुमलै ऎल्लार्क्कुम् पॊदुवादलाल् अङ्गुप् पॆरुन्दिरळ् कूडुम्। अप्पडि कूडुमिडत्तु ऒव्वॊरुवरुम् ताम् ताम् मुऩ्बु पुग वेण्डुमॆऩ्ऩुम् आवलुडैयार्दलाल् ऒरुवरोडॊरुवर् नॆरुक्कि, पलरुम् पुगुवदऱ्‌कु अरुमैप्पडुवर्; आवलोडु कूडुम् पॆरुन्दिरळिऩ् इयल्बु इदु। वैगुण्डम् ऎऩ्ऱ वडसॊल्लिऩ् विगारमागिय वैगुन्दमॆऩ्ऱ सॊल् इङ्गु इलक्कणैयाय् अत्तिरुनाडु पोऩ्ऱ महिमैयुडैय इत्तिरुप्पदिक्कु वऴङ्गप्पट्टदु। अऩ्ऱियुम् इत्तिरुमलैयै स्वेदवराहरूबियाऩ ऎम्बॆरुमाऩदु कट्टळैप्पडि श्रीवैगुण्डत्तिऩिऩ्ऱु पॆरिय तिरुवडियाऱ्‌ कॊणर्न्दु पूलोगत्तिल् नाट्टप्पट्ट तिरुमालिऩ् क्रीडाबर्वदमॆऩ्ऱु पुराणङ्गळ् कूऱुम्। “मीऩाय्प्पिऱक्कुम् विदियुडैयेऩावेऩ्” ऎऩ्ऱवर्, मीऩाऩदु नीर् निलैयैप् पऱ्‌ऱिये उयिर् तरिक्कवेण्डिय जन्दुवादलाल्, ऒरुगाल् नीर्वऱ्‌ऱिप्पोऩाल् अल्बायुस्साय् मुडिय वेण्डिवरुमे यॆऩ्ऱु ऒरु कैङ्गरियबरऩागप् पिऱक्क वेणुमॆऩ्ऱु अबेक्षित्तार्। तऩ्ऩिट्टु इडु - तुणैविऩै, वासल् - वायिल् ऎऩ्बदऩ् मरूउ। वट्टम् - व्रुत्तमॆऩ्ऱ वडसॊल्लिऩ् सिदैवु, वट्टिल् - इङ्गे। पडिक्कम्। उडऩे - सीक्किरमाग ऎऩिऩुमाम्। – ‘वासल् पुगप्पॆऱुवेऩ् ' ऎऩ्ऱु अन्वयम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr says that if he is able to carry out service in line with his *parathanthra svarUpam* (nature of being subservient to emperumAn), he would accept the human birth too, which he had rejected earlier.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pinnitta sadaiyAnum* – Sivan who has matted hair  
+*piramanum* – and brahmA  
+*indhiranum* – along with dhEvEndhiran  
+*thunnittu* – pushing each other  
+*pugal ariya* – impossible to enter  
+*vaigundham nIL vAsal* – at the courtyard of thirumalai which is called as bhUlOka (earthly) vaikuNtam  
+*min vatttam sudar Azhi* – thiruvAzhiyAzhwAn (divine disc, sudharSana) who is splendorous like a curved lightning  
+*vEngadakkOn thAn* – thiruvEngadamudaiyAn  
+*umizhum* – to spit saliva  
+*pon vattil pidiththu* – carrying a golden cup in the hand  
+*udanE puga peRuvEn AvEnE* – let me have the fortune of entering along with those who carry out loyal service to emperumAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While entities such as brahmA, rudhran, indhran et al cannot even think of entering SrI vaikuNtam, they will find it almost next to impossible, even if they keep pushing against each other, while entering bhUlOka vaikuNtam, viz. thiruvEngadam. It is such a difficult temple to enter, unless one is a loyal attendant to emperumAn there. AzhwAr desires to be one such loyal attendant, carrying the golden cup for emperumAn to spit out his saliva.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pinnitta sadaiyAnum** – one who has his matted hair braided; alternatively, one who has the matted hair hanging behind. Since son is supposed to stand behind his father, it could be construed that Sivan is standing behind his father, brahmA, with matted hair.
+
+**piramanum** – brahmA, who sired the earlier mentioned Sivan
+
+**indhiranum** – thaiththirIya upanishadh nArayaNavalli 11 says “*thasyA SikhAyA madhyE paramAthmA vyavasthitha*: l  
+*sa brahmA sa Siva sEndhra*: *sOkshara*: *paramasvarAt* ll” (In the middle of that auspicious form, called as *vanhiSikhai*, paramAthmA (supreme entity) is present in a splendorous way. He is the antharyAmi (indwelling soul) of brahmA; he is the antharyAmi of Sivan too; he is the antharyAmi of indhra too. He is the antharyAmi of the one who is superior (to brahmA et al and those who desire kaivaiya mOksham \[where AthmA enjoys itself\], one who is unaffected by karma (deeds, both virtuous and sinful) and who is indestructible, the mukthAthmA (one who has attained SrI vaikuNtam after getting liberated from samsAram)). indhra is mentioned along with brahmA and Sivan as he is next in the line when brahmA, Siva et al are referred to as emperumAn’s possessions.
+
+**thunnittup pugal ariya vaigundha nIL vAsal** – in the long courtyard of thirumalai temple, which is referred to as bhUlOka vaikuNtam (SrI vaikuNtam on earth) where they cannot easily enter, even if they push against each other. In any case they do not qualify to enter paramapadham (SrI vaikuNtam). Since thiruvEngadamudaiyAn’s sannidhi (place of residence) is mentioned next, this meaning is apt.
+
+**min vattach chudar Azhi** – one who has chakkaraththAzhwAn (sudharSana, the divine disc held by emperumAn), who is effulgent like a curved lighting streak and who revolves constantly.
+
+**vEngadakkOn thAn umizhum pon vattil pidiththu udanE pugap peRuvEn AvEnE** – when brahmA and Sivan are pushing one another to enter the temple, emperumAn will promulgate his order “Let this person alone, who is carrying out the service of holding the spittoon for me to spit out my saliva, enter”. Since this is emperumAn’s order, AzhwAr desires to be that person who is one of the loyal attendants for emperumAn so that he could enter the temple along with other loyal attendants.
+
+We will take up the 4th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -479,6 +643,49 @@ Even the bees and flowers have accrued good karma in the past for being born or 
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 जङ्गममाऩदॊरु पिऱप्पु वेण्डुमॆऩ्बदिल्लै; तिरुवेङ्गडमलैयिल् इरुप्पु सेरुम्बडियाग अङ्गु निऱ्‌पदॊरु स्तावरमागवायिऩुम् नाऩ् आग वेण्डुमॆऩ्ऱु अबेक्षिक्किऩ्ऱार्।    “वाऩवर्  वाऩवर्गोऩॆडुञ् जिन्दु पूमगिऴुम् तिरुवेङ्गडम्” ऎऩ्ऱबडि परमबदत्तिलुळ्ळार् पुष्पवर्षम् वर्षिक्किऩ्ऱ इडमादल् पऱ्‌ऱिप् पुष्पमण्डब मॆऩप्पडुगिऩ्ऱ तिरुमलैयिले ऎम्बॆरुमाऩुक्कुप् पुष्पगैङ्गरियञ् जॆय्वदु विसेषमादलाल् अक्कैङ्गरियत्तुक्कु उबयोगप्पडुवदॊरु मरमादलै वेण्डिऩरॆऩ्ग।  पलवगैप् पुष्पङ्गळुळ् सण्बगमलर् ऎम्बॆरुमाऩदु तिरुवुळ्ळत्तुक्कु मिगवुम् उगप्पादलैप् पॆरियाऴ्वार् पूच्चूट्टल् तिरुमॊऴियिल् ” तेऩिलिऩिय पिराऩे! सॆण्बगप्पूच् चूट्टवाराय् ” ऎऩ्ऱु इदऩै मुदलिऱ्‌ कूऱियदऩालुम् उणर्ग।  इदु उदयगाल पुष्पमादलालुञ् जिऱक्कुम्। काण्बदऱ्‌कुच् चॆण्बगमाय् निऱ्‌कुम् ऎऩ अन्वयम्। तिरुप्पाऱ्‌कडलिले कण् वळर्न्दरुळ्गिऩ्ऱवऩुडैय तिरुवडिगळै, अङ्गुच् चॆऩ्ऱु किट्टिक्काण वॊण्णाद अरुमै तीर इङ्गुक् काणुम्बडियाग ऎऩ्ग। “पॊऩ्वट्टिल् पिडित् तुडऩे पुगप्पॆऱुवेऩावेऩ्” ऎऩ्ऱवर्, ऒरु कैङ्गर्य परऩागुमळविल्, अऱिन्दु मऱियादुम् निगऴ्गिऩ्ऱ कुऱ्‌ऱङ्गारणमाग तेवस्तान तर्मगर्त्ताक्कळ् सिऩङ्गॊण्डु ' इऩ्ऩ कुऱ्‌ऱत्तिऱ्‌काग उऩ्ऩैक् कैङ्गरियत्तिऩिऩ्ऱुम् विलक्किविट्टोम्' ऎऩ्ऱु कडिन्दु विलक्किविडक्कूडुम्; तविरवुम् वट्टिलैगळै कळवु सॆय्य आसैदोऩ्ऱित् तॊण्डरडिप्पॊडियाऴ् वारैप् पोले) सिऱैयिरुक्क नेरिडुम् ऎऩ्ऱित्यादिगळै निऩैत्तु इक्कुऱैगळुक्कु विषयमल्लाददॊरु सण्बग मरमाय्प् पिऱक्कवेणुमॆऩ्ऱु अबेक्षित्तबडि।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “If I could carry out servitude to emperumAn, even human birth is acceptable”. In this pAsuram he says “Since human form is common to a king also, I do not desire that. If I could be of some use to thiruvEngadamudaiyAn, it is acceptable if I could be born as a *seNbaga* (champaka) tree”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*oN pavaLam vElai ulavu* – bringing splendorous coral to the shore and taking a stroll (with its waves as legs)  
+*thaN pARkadaluL* – in the cool, thiruppARkadal (milky ocean)  
+*kaN thuyilum* – closing his eyes \[in sleep\]  
+*mAyOn* – emperumAn who has amazing activities, his  
+*kazhal iNaigaL kANbadhaRku* – to prostrate before his two divine feet  
+*paN pagarum vaNdu inangaL* – swarms of beetles, which are singing  
+*paN pAdum vEngadaththu* – in thirumalai, which is apt for singing  
+*seNbagamAy niRkum* – to remain as a seNbaga (champaka) tree  
+*thiru udaiyEn AvEnE* – let me have the fortune
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Swarms of beetles are singing joyously in thirumalai hill, which is apt for singing. They are in thirumalai in order to prostrate before the two divine feet of emperumAn, who reclines \[usually\] in the milky ocean where the waves will bring shining coral gemstones to the shore and take a walk there. I will consider it to be my fortune if I could \[take birth and\] remain as a champaka tree on that hill.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**oN pavaLam vElai ulavu thaN pARkadaluL**– the waves in the milky ocean are bringing to the shore effulgent coral gemstones and taking a stroll in such a way that this will remove the ennui of those who reach that place. Since the term *vElai* denotes wave as well as shore, we can construe this to mean – milky ocean which flourishes by bringing the splendorous coral gems to the shore
+
+**kaN thuyilum mAyOn** – one who has amazing activity of displaying the beauty of his reclining posture, in the divine milky ocean, just as it has been mentioned in thirumalai 23 “*kidandhadhOr kidakkai*” (the unparalleled posture of reclining beautifully).
+
+**kazhal iNaigaL kANbadhaRku** – we cannot go to thiruppARkadal to worship his divine feet. In order to overcome this deficiency, \[he has come to thirumalai so that\] we can go to thirumalai. For AzhwAr, since thirumalai is more desirable than thiruppARkadal, we should consider this interpretation alone.
+
+**paN pagarum** – Unlike human beings who have to learn the words of the song and with the help of the one who teaches, learn to sing the words with a tune, the sound raised by beetles becomes music by itself.
+
+**vaNdinangaL paN pAdum vEngadaththu** – the music generated in thirumalai which synchronises with the music from the humming of beetles. Since AzhwAr has used the term *paN pAdudhal* (singing songs) twice as in *paN pagarum vaNdinangaL paN pAdum*, the vyAkyAthA (commentator) periyavAchchAn piLLai has said that “AzhwAr is saying that in synchronisation with the songs sung by AzhwArs like them, the beetles are singing in thirumalai”.
+
+**seNbagamAy niRkum thiruvudaiyan AvEnE** – let the wealth of remaining in thirumalai as a *seNbaga* (champaka) tree come to me. The implied meaning here is: what I desire is to be with emperumAn constantly. Should I get it, it is acceptable to me to remain like a *seNbaga* tree. I do not desire to remain as a more intelligent human being.
+
+We will next take up the 5th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -614,6 +821,53 @@ The every being in this Universe is your slave and you as the master, the Parama
 सण्बगम्, नल्ल परिमळमुडैयदादलाल् अदऩैप् पलरुम् पाराट्टुवर्गळॆऩ्ऱु अन्दच् चिऱप्पुप् पॆऱुवदऱ्‌काग अदुवागप् पिऱप्पदै वेण्डुगिऩ्ऱारिवर् ऎऩ्ऱु वेऱाग निऩैक्कप्पोगिऱार्गळे यॆऩ्ऱञ्जि, अव्वगैच् चिऱप्पॊऩ्ऱु मिऩ्ऱि वीणे तोऩ्ऱि वळर्न्दु तीन्दु पोवदॊरु पुगाागवायिऩुम् अत्तिरुमलैयिल् ऎऩक्कुप् पिऱप्पु वाय्क्कुमागिऱ्‌ पोदु मॆऩ्गिऱार्। अऩ्ऱियुम्, सॆण्बगमरमाय्प् पिऱन्दाल् तिरुमलैक्कु वरुगिऱ महाप्रबुक्कळ् यारावदु इदऩै विरुम्बित् तम् वीट्टिऱ्‌कॊण्डु पोय् नाट्टक् करुदिप् पॆयर्त्तुक् कॊण्डु पोगक्कूडुम्।  अप्पडि उण्डोवॆऩिल्, ” कऱ्‌पगक्कावुगरुदिय कादलिक्कु इप्पॊऴुदु ईवऩॆऩ्ऱु इन्दिरऩ् काविऩिल्, निऱ्‌पऩ सॆय्दु निलात्तिगऴ् मुऱ्‌ऱत्तुळ्, उय्त्तवऩ् ” ऎऩ्ऱबडि - सत्यबामैप् पिराट्टियिऩ् विरुप्पत्तिऱ्‌किणङ्गिय कण्णबिराऩ्, स्वर्क्कलोगत्तिल् इन्दिरऩदु नन्दवऩत्तिलिरुन्द कऱ्‌पगत्तरुवै सत्यबामैयिऩ माळिगैत् तिरु मुऱ्‌ऱत्तिले कॊणर्न्दु नट्टाऩे।  अव्वाऱु यारेऩुमॊरुवर् सण्बगमरत्तैयुम् पॆयर्त्तुक् कॊण्डु पोऩाल् तिरुमलैयिल् वाऴ्च्चि इऴन्ददामे ऎऩक् करुदि, अङ्ङऩम् महाप्रबुक्कळिऩ् विरुप्पत्तिऱ्‌कुक् कारणमागक् कूडाददॊरु तम्बगमाय् निऱ्‌क विरुम्बुगिऱार्  इप्पाट्टिल्। कम्बम् - वडसॊल्;  कम्बमद याऩै  (कण्डारऩै वरुम्) नडुङ्गुम्बडि मदङ्गॊण्ड याऩै।  अऩ्ऱि, मदङ्गॊण्डदादलाल् वॆळिये विड वॊण्णादबडि कम्बत्तिलेये कट्टप्पट्टु निऱ्‌किऩ्ऱ याऩै यॆऩ्ऱुम्, असैयुमियल्बैयुडैय मदयाऩै ऎऩ्ऱुम् पॊरुळाम्। तम्बगमाय् - पुल् कोरै सॆडि कॊडि मुदलियवऱ्‌ऱिऩ् पुदर् - स्तम्बम् ऎऩप्पडुम्।  अदु  पॆऱ्‌ऱु स्तम्बगम् ऎऩ निऱ्‌कुम्।  अव्वडसॊल् तम्बगम् ऎऩ विगारप्पट्टदु।  इऩि  तम्बगमावदु  इलै काय् कऩि निऴल् ऒऩ्ऱुक्कु मुदवाददॊरु पॆऩ्बारु मुळर्। इऩ्बु अमरुञ् जॆल्वमुम्, निऱ्‌कुम् तवम् ऎऩ्ऱ विडङ्गळिल्, अमरुम्, निऱ्‌कुम् ऎऩ्ऩुम् पॆयरॆच्चङ्गळ् कारियप् पॊरुळऩ: आगवे, अमर्दऱ्‌कुक् कारणमाऩ सॆल्वम्, निऱ्‌पदऱ्‌कुक् कारणमाऩ तवम् ऎऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that he would desire to be a seNbaga tree in thirumalai. There is a possibility that the temple kainkaryaparars (those carrying out service in the temple) would take the flowers from the tree to the temple \[and decorate emperumAn with the flowers\]. People may think that he had desired to be a seNbaga tree with that benefit in mind. Hence, in this pAsuram, he says that he would remain like a pillar, without expecting any benefit.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kambam* – (those who see it) to tremble  
+*madham yAnai* – an elephant which is in exult  
+*kazhuththu agaththin mEL irundhu* – sitting (with pride) on its neck  
+*inbu amarum selvamum* – having wealth with which to enjoy all pleasures  
+*ivvarasum* – this royal rule (which is a means for that)                                             
+*yAn vENdEn* – I will not desire  
+*em perumAn* – being my swAmy (lord)  
+*Isan –* and being sarvESvaran, the lord for all  
+*ezhil vEngadamail mEl* – on top of thirumalai  
+*thambagam Ay niRkum* – to remain as a pillar tree (without being useful to anyone)  
+*thavam udaiyEn AvEnE* – let me have the fortune
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I will not desire to sit on an exulting elephant which makes others to tremble in fear. I will not desire the royal rule which makes one to sit like this on an elephant and which gives wealth to enjoy all the pleasures in this world. Let me have the fortune of standing as a pillar, on top of thirumalai hills, where my lord and the lord of all stands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kamba madha yAnaik kazhuththu agaththin mEl irundhu** – the term *kambam* refers to trembling. Hence, one could construe it as an elephant which has the eminence of making all those who look at it to tremble. Or, since it is in exult, it has been tied to a pillar \[kambam also refers to a pillar\] so that it cannot escape. In the first option, the term *madham* refers to eminence while in the second, it refers to the elephant being in exult.
+
+**kazhuththagaththin mElirundhu** – such an elephant \[in exult\], while not allowing others to climb atop it, would allow a king to sit on top. The implied meaning is that the king would sit on top of such an elephant which creates fear in others and conduct the elephant the way he likes to.
+
+**inbamarum selvamum ivvarasum yAn vEndEn** – I do not desire the wealth, brought about by the pride of sitting on top of such an elephant, to enjoy all the pleasures of royalty and I do not desire ruling the kingdom which it brings.
+
+When asked as to what is it that he needs, he says
+
+**emperumAn Isan ezhil vEngadamalai mEl** – Just as rAmAnujar had said in his SaraNAgathi gadhyam “*akhila jagath swAmin*! *asmath swAmin* !” (Oh, one who is the lord of the entire world! Oh, one who is my lord!), while remaining as the lord for the entire world, emperumAn has showered distinguished mercy on me. thiruvEngadamalai where such emperumAn is mercifully residing.
+
+**thambagamAy niRkum thavam udaiyEn AvEnE** – being of no use to anyone, even if I were to sprout on that thiruvEngadamalai hill \[as a plant\] and dry up into a pillar \[over a long period of time\], that is acceptable to me. The opinion is that it is sufficient if one remains in thirumalai; there is no need to be of any benefit to anyone.
+
+**thavam udaiyEn AvEnE** – Isn’t AzhwAr thinking that even remaining as a pillar atop thirumalai without being of any use, is the result of virtuous deeds over many births!
+
+We will take up the 6th pAsuram of this decad, next.
+</details>
+</details>
 </details>
 ## ०६ मिन्ननैयनुण्णिडैयार् उरुप्पशियुम्
 
@@ -730,6 +984,24 @@ ve~NkaTAcalanilaya.m vaikuNThapuravAsa.m pa~Nkajanetra.m paramapavitra.m sha~Nka
 तम्बगमाय् - पुल् कोरै सॆडि कॊडि मुदलियवऱ्‌ऱिऩ् पुदर् - स्तम्बम् ऎऩप्पडुम्।  अदु  पॆऱ्‌ऱु स्तम्बगम् ऎऩ निऱ्‌कुम्।  अव्वडसॊल् तम्बगम् ऎऩ विगारप्पट्टदु।  इऩि  तम्बगमावदु  इलै काय् कऩि निऴल् ऒऩ्ऱुक्कु मुदवाददॊरु पॆऩ्बारु मुळर्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*min anaiya nuN idaiyAr* – having waist as slender as the thickness of lightning *uruppasiyum mEnagaiyum annavar tham* – beautiful ladies such as UrvaSi, mEnakA et al *pAdalodum Adal avai* – dancing, singing etc *AdhariyEn* – I do not desire *vaNdu inangaL* – swarms of beetles *thenna ena paN pAdum* – singing with an introductory tune such as “thena, thena” *vEngadaththuL* – inside thiruvEngadam *annanaiya pon kuvadAm* – to become an unparalleled peak *aru thavaththan AvEnE* – let me have the fortune
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not desire the dancing or singing of beautiful \[celestial\] ladies such as UrvaSi, mEnakA et al, who have slender waist similar to a streak of lightning. I would like the fortune of being a peak nonpareil within thiruvEngadam hills, where beetles are singing, with introductory tunes such as *thena* etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+– I have no desire in the singing and dancing of beautiful, celestial ladies such as UrvaSi, mEnakA et al who have slender waist like a streak of lightning. **thennavena vaNdinangaL paN pAdum vEngadaththuL** – just as nammAzhwAr had mercifully said in thiruvAimozhi 3-9-1 *thennAdhenA enRu vaNdu mural thiruvEngadaththu* (in thiruvEngadam where beetles will be singing with the introductory musical note of *thennA thennA*), thirumalai where beetles will be singing with their humming voice, saying *thennAdhenA*. **annanaiya poRkuvadAm** – it could be said that the golden peaks in thirumalai would match one another; nothing else can be said beyond that; there is no other peak elsewhere which could come anywhere near them. **arundhavaththan AvEnE** – isn’t the peak very close to thiruvEngadamudaiyAn! Hence, there is no shortcoming in AzhwAr saying that it is the result of the benefit of his earlier carried out virtuous deeds to remain as a peak in thiruvEngadam. We will take up the 7thpAsuram in this decad, next. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
+</details>
+</details>
 </details>
 ## ०७ वानाळुम् मामदिपोल्
 
@@ -835,6 +1107,24 @@ Sri Muralidhar Ranaswamy shares: In the seventh Pasuram, the Azhwar cries out "O
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कीऴ्प्पाट्टिल्, पॊऱ्‌कुवडाग वेणुमॆऩ्ऱु पारित्तार्; सिऱिदु योसित्तवाऱे, अदुदऩ्ऩिलुम् ओर् अनुबबत्ति तोऩ्ऱिऱ्‌ऱु: अदावदु - पुदिदागत् तेवालयङ्गळ्  नाट्टुबवर्गळ् सिलामियमाग मूलविक्रगम् एऱियरुळप् पण्णुवदऱ्‌काग मलै मुगडुगळिऩिऩ्ऱु पॆरुम् पॆरुम् पाऱैगळै उडैत्तुक्कॊण्डु पोगिऱ वऴक्कम् उळदादलाल् अदुवुम् एऱ्‌ऱदल्लवॆऩ्ऱु तोऩ्ऱिऱ्‌ऱु।  तोऩ्ऱवे, अङ्ङऩमिऩ्ऱि, ऒरुवरालुम् पॆयर्त्तुक्कॊण्डु पोगक् कूडाददाऩ काऩाऱागप् पिऱक्क वेणुमॆऩ्ऱु अबेषिक्किऱार् इदिल्। तिरुमलैयिल् ऒरु सिगरमाऩाल् अदु एऱवल्लार्क्कुमात्तिरम् पयऩ् पट्टु मऱ्‌ऱैयोर्क्कुप् पयऩ् पडाददाम्; अङ्ङऩमऩ्ऱि ऎल्लार्क्कुम् पयऩ् पडत् तक्कदाऩ ऒरु काट्टाऱागक्कडवेऩ् याऩ् अङ्गु ऎऩ्ऱु अबेक्षिक्किऩ्ऱार् ऎऩ्ऱु सिलर् अवदारिगै कूऱुवर्। अदु अत्तऩै पॊरुत्तमुडैत्तऩ्ऱु; तिरुमलैयिल् तम्मुडैय पिऱवि पिऱरॊरुवर्क्कुप् पयऩ्बड वेणुमॆऩ्बदु इवरुडैय तिरुवुळ्ळमल्ल; अप्पऩ् सेवै किडैक्कुमाऱु अत्तिरुमलैयिल् एदावदॊरु मूलैयिल् तमक्कु सत्तै किडैत्ताऱ्‌ पोरुमॆऩ्बदे इवरुडैय आसै ऎऩ्ऱुणर्ग। वट्ट वडिविलुम् वॆण्णिऱत्तिलुम् ऒळियिलुम् कुळिर्च्चि तरुदलिलुम् कुडैक्कुच् चन्दिरमण्डलम् उवमैयागुम्। “ वाऩाळुम् मामदिबोल् वॆण् कुडैक्कीऴ् मऩ्ऩवर् तम् कोऩागि वीऱ्‌ऱिरुन्दु” ऎऩ्ऱदु - आगायप्परप्पु मुऴुवदुम् सन्दिर ऩॊरुवऩुडैय किरणत्तिले विळङ्गुवदु पोल, पूलोगम् मुऴुवदुम् तऩदु कुडै निऴलिले ऒदुङ्गुम्बडियुम्, नक्षत्र तारागणङ्ग ळॆल्लाम् सन्दिरऩुक्कुक् कीऴ्प्पडिन्दिरुप्पदु पोल अरसर्गळॆल्लारुम् तऩक्कुक् कीऴ्प् पडिन्दिरुक्कुम्बडियुम् राजादि राजऩाय् वीऱ्‌ऱिरुन्दु ऎऩ्ऱबडियाम्। वॆण् सडै - नीदिदवऱाद अरसाट्चि, मऩ्ऩवर् तम् कोऩ् - सक्रवर्त्ति। वीऱ्‌ऱिरुत्तलावदु - वेऱॊरुवर्क्किल्लाद मिक्क सिऱप्पुडऩ् इरुत्तल्, सॆल्वु सॆल्वमॆऩ्बदऩ् विगारम्। पायुम् करुत्तु - पाय्दऱ्‌कुक् कारणमाऩ करुत्तु; पायवेणु मॆऩ्गिऱ करुत्तु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAn Alum mAmadhi pOl* – just like the full moon which has brightened the sky with its light *veN kudai kIzh* – under the shadow of the regal umbrella (a symbol of righteous ruling) *mannavar tham kOnAgi vIRRidundhu* – heading the assembly as the king of all kings *koNdAdum selvu* – wealth which is praised (by all) *aRiyEn* – I will not consider that as important *thEn  Ar pU sOlai* – having gardens with flowers dripping with honey *thiruvEngadam malai mEl* – on top of thiruvEngadam hills *kAn Aru Ay pAyum* – flowing like a jungle-river *karuththu udaiyEn AvEnE* – I will desire that
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not desire to be the king of all kings, sitting under the regal white coloured umbrella which is like a full moon spreading its brightness in the sky, being praised by all for the wealth that it brings. Instead, I desire to be a flowing river in the jungle atop thiruvEngadam hill, which has gardens with flowers full of honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+– Just as moon brightens the entire sky with its bright and cool rays, bringing the entire world under one regal, white coloured, umbrella. **mannavar tham kOnAgi** – just as the assembly of stars has taken refuge under the moon, all the kings of the world have bowed down to AzhwAr, who is the king of all kings. **vIRRirundhu koNdAdum selvaRiyEn** – the wealth of sitting (on a throne), being distinct from everyone else, does not appear to be great, to my mind. **thEnAr pUnjOlaith thiruvEngadam malai mEl** – on top of thiruvEngadam hill, with gardens having flowers which have abundance of honey. **kAnARayp pAyum karuththu udaiyEn AvEnE** – if it is a river such as kAvEri which originates in a mountain and runs down towards plain, it will keep flowing down. Instead of that, AzhwAr says he desires to be a river in the jungle, which originates at one place on the hill and dries up in some other place within the hill itself. Next, we will take up the 8th pAsuram in this decad. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
 </details>
 </details>
 </details>
@@ -971,6 +1261,24 @@ Sri Muralidhar Rangaswami writes: Kulashekara Perumal then refers to the elevate
 कीऴ्प्पाट्टिल् ” काऩाऱाय्प्पायुङ् गरुत्तुडैयेऩावेऩे ” ऎऩ्ऱु पारित्तवर् सऱ्‌ऱु आराय्न्ददिल् अदु तऩ्ऩिलुम् ओर् कुऱैयुणर्न्दार्;  आऱु ऎप्पोदुम् प्रलहिक्कक् कूडियदल्ल।  सिल कालङ्गळिल् वऱ्‌ऱिप्पोम्;  अप्पोदु तिरुमलै वाऴ्च्चि इऴन्ददाम् ऎऩ निऩैत्तार्।  अङ्ङऩमऩ्ऱि ऎप्पोदुम् ऒरु तऩ्मैयागत् तिरुवेङ्गड मुडैयाऩै सेविक्कवरुगिऩ्ऱ पागवदर्गळिऩ् श्रीबाददूळि पडुम्बडि वऴियाय्क् किडक्कुम् निलैमै तमक्कु वाय्क्क वेण्डुमॆऩ्ऱु पिरार्त्तिक्किऩ्ऱार् इदिल्। “आडिप्पाडि यरङ्ग ओ! ऎऩ्ऱऴैक्कुम् तॊण्डरडिप्पॊडियाड नाम् पॆऱिल्, कङ्गै नीर् कुडैन्दाडुम् वेट्कै ऎऩ्ऩावदे” ऎऩ्ऱार् मुऩ्ऩुम्। पिऱैयेऱु सडै ऎऩ्ऱदऩ् विवरम्:--सन्दिरऩ् तक्षमुऩिवऩदु पुत्तिरिगळागिय अच्विनि मुदलिय इरुबत्तेऴु नक्षत्तिरङ्गळैयुम् मणञ् जॆय्दु कॊण्डु अवर्गळुळ् रोहिणि ऎऩ्बवळिडत्तु मिगवुङ् गादल्गॊण्डु अवळुडऩे ऎप्पॊऴुदुङ् गूडि वाऴ्न्दिरुक्क, मऱ्‌ऱै मगळिरिऩ् वरुत्तत्तै नोक्कि मुऩिवऩ् अच्चन्दिरऩै “क्षयमडैवायाग” ऎऩ्ऱु सबिक्क, अच्चाबत्ताऱ्‌ सन्दिरऩ् पदिऩैन्दु कलैगळुङ् गुऱैन्दु मऱ्‌ऱैक् कलै यॊऩ्ऱैयुम् इऴप्पदऱ्‌कु मुऩ्ऩम् सिवबिराऩैच् चरणम्बुग, अप्पॆरुमाऩ् अरुळ् कूर्न्दु अव्वॊऱ्‌ऱैक् कलैयैत् तऩ् तलैयिल् अणिन्दु मीण्डुम् कलैगळ् वळर्न्दु वरुम्बडि अनुक्रहित्तऩऩ् ऎऩ्बर्। तिरुप्पाऱ्‌कडल् कडैगैयिल् अदऩिऩ्ऱु उण्डाऩ पल पॊरुळ्गळुडऩे विषमुम् सन्दिरऩुम् तोऩ्ऱ, तिरुमाल् अवऱ्‌ऱिल् विषत्तैच् चिवबिराऩुक्कुक् कॊडुत्तु उण्णच्चॊल्लि अदऩाल् अवऩुक्कु वॆप्प मुण्डागामल् तणिन्दिरुक्कुम् पॊरुट्टु उडऩे सन्दिरऩैयुम् कॊडुक्क, अदऩै अच्चिवऩ् सिरमेऱ्‌ कॊण्डऩ ऩॆऩ्ऱुम् वरलाऱु कूऱप्पडुम्। तेवर्गळ् तङ्गळ् तङ्गळ् सक्तिक्कु एऱ्‌ऱबडि ऎम्बॆरुमाऩै आरादिक्क अदऩाल् तिरुवुळ्ळ मुगन्द ऎम्बॆरुमाऩ् अवर्गळुक्कु अदिगार पदविगळैक् कॊडुप्पाऩ् ऎऩ्बदुम्, इव्वर्त्तम् वेदङ्गळिऱ्‌ कूऱप्पट्टुळ तॆऩ्बदुम् मुऩ्ऩडि।कळिऩ् करुत्ताम्। कुऱै मुडिप्पाऩ्-इदु इरट्टुऱ मॊऴिदलाय्, कुऱैयैत् तीर्प्पवऩ्, वेण्डुगोळैप् पूर्त्ति सॆय्बवऩ् ऎऩप् पॊरुळ् तरुम्।  अनिष्ट निव्रुत्तियुम् इष्टप्राप्तियुम् सॆय्बवऩ् ऎऩ्गै।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*piRai ERu sadaiyAnum*– Sivan, who has donned the crescent on his matted hair *piramanum* – and brahmA *indhiranum* – with dhEvEndhra \[lord of celestial entities\] too *muRaiyAya* – appropriate to their capabilities *peru vELvi* – as the benefit of huge rituals *kuRai mudippAn* – one who fulfils the desires (of each of them) *maRai AnAn* – emperumAn, who is explained by the vEdhas (spiritual texts) *veRi Ar thaN sOlai* – having cool gardens which are fragrant *thiruvEngadam malai mEl* – on top of thiruvEngadam hill *nEri Ayk kidakkum* – being the pathway (on which the divine dust from the feet of SrIvaishNavas will drop down) *nilai udaiyEn AvEnE* – let me have the determination
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is explained by the vEdhas alone, fulfils the desires of Sivan, who has crescent of the moon on his matted hair, brahmA and indhran, in line with the huge rituals \[sacrifices\] made by each of them. I would like to be the pathway leading up to the top of thiruvEngadam hill, which has cool and fragrant gardens, on which the wise people will walk, to reach the hill and I will have the fortune of having contact with the divine dust from their feet,
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+– Sivan displays through his matted hair that he is carrying out certain activities in order to reach emperumAn. At the same time, by donning the crescent on his matted hair, he also displays his penchant for worldly pursuits. **piramanum** – brahmA, who is Sivan’s father **indhiranum** – and indhran, who is next to brahmA and Sivan in terms of their wealth **muRaiyAya peru vELvik kuRai mudippAn** – appropriate to each of their positions, for the rituals which they carry out, emperumAn gives them benefits such as position etc **maRai AnAn** – vEdhas say uproariously that it is emperumAn who is apt to be attained by brahmA et al in order to get their positions **veRiyAr thaN sOlaith thiruvEngadam malai mEl neRiyAyk kidakkum nilai udaiyEn AvEnE** –  river in the jungle, which he had desired to be in the previous pAsuram, can flow during heavy rains and be of benefit to those who climb the hill, which has gardens having flowers with abundance of honey. However, during dry season, it can become dry and not be of any use to the followers of emperumAn. Unlike the river, should he come the pathway through which SrI vaishNavas would always climb up or climb down the hill, he will have continuous contact with the dust from their divine feet. He expresses his determination to be the pathway. Did he not desire in his perumAL thirumozhi 2-2 “*thoNdaradippodiyAda nAm peRil gangai nIr kudaindhAdum vEtkai ennAvadhE* “ (If we are able to engage with the fine dust particles sticking to their feet, will it not be greater than having a dip in the pious waters of river gangA?)! We will next take up the 9th pAsuram in this decad. adiyEn krishNa rAmAnuja dhAsan archived in pramEyam (goal) – pramANam (scriptures) – pramAthA (preceptors) – SrIvaishNava education/kids portal –
+</details>
+</details>
 </details>
 ## ०९ शॆडियायवल् विनैहळ्
 
@@ -1096,6 +1404,59 @@ The ninth Pasuram refers to the benefit of performing SharaNagati to Lord Naraya
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कीऴ्प्पाट्टिल् “ नॆऱियाय्क् किडक्कुम् निलैयुडैयेऩावेऩे “ ऎऩ्ऱु तिरुमलैक्कु वऴियागत् ताऩागवेणुमॆऩ्ऱु अबेक्षित्तवर् सिऱिदु आराय्न्ददिल् अदु तऩ्ऩिलुम् ओर् कुऱै कण्डार्; वऴियॆऩ्बदु अवरवर्गळुडैय सौगरियत्तुक्कुत् तक्कबडि माऱुबडुम् कीऴ्त्तिरुप्पदियिलिरुन्दु तिरुमलैक्कुप् पोगुम् वऴि मिग वरुत्तमा यिरुक्किऱ तॆऩ्ऱु यात्तिरिगळ् सन्द्रगिरि वऴियागप् पोगक्कूडुम्; ओरिडत्तिऱ्‌कु ऒऩ्ऱु ताऩ् वऴियॆऩ्ऱु सॊल्ल मुडियादागैयालुम्, वऴियाऩदु विलगि निऱ्‌पदागैयालुम्, वऴियाग वेणुमॆऩ्ऱु विरुम्बुवदिऱ्‌ काट्टिलुम् ऎम्बॆरुमाऩदु तिरुवरुळ् नोक्कम् पदियुमाऱु अवऩ् कण्मुगप्पिले मॆय्यडियारोडु पिऱरोडु वासियऱ ऎल्लारुम् इडैविडादु सञ्जरिक्कुम्बडियाऩ ओर् असेदनप् पॊरुळागि, अदिले उऩ् पवळवाय् काणुम्बडियाऩदॊरु सैदन्यत्तैयुम् पॆऱक्कडवे ऩॆऩ्ऱु तमदु विसेषमाऩ विरुप्पत्तै विण्णप्पञ् जॆय्गिऱार् इदिल्।  इप्पासुरत्तै अडियॊऱ्‌ऱिये विष्णुवालयङ्गळिऱ्‌ कोयिलिऩुळ् वासऱ्‌पडि “ कुलसेगरप्पडि “ ऎऩ्ऱु इवर् पॆयरैयिट्टु वऴङ्गप्पडुम् ऎऩ्बदु सम्ब्रदायम्। सॆडि - पुदर्। आय - उवमवुरुबु। ' कडन्दियङ्गुम्' ऎऩ्ऱ पाडम् सिऱक्कुम्; वियाक्कियाऩत्तोडुम् पॊरुन्दुम्। अडियार् - पगवदनुबवमल्लदु वेऱॊरु पयऩैक् कणिसियादवर्। वाऩवर् – “पेणलमिल्लावरक्कर्” (तिरुविरुत्तम् ऎऩ्ऱ पासुरत्तिऱ्‌पडि वेऱु वेऱु पलऩ्गळैप् पिरार्त्तिप्पवर्, अरम्बैयर् - अन्यबरर्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr desires to be a step, in front of emperumAn \[in his divine abode\], so that apart from bearing the divine feet of SrI vaishNavas, he would also be able to worship emperumAn.
+
+*sediyAya valvinaigaL thIrkkum thirumAlE*!  
+*nediyAnE*! *vEngadavA*! *nin kOyilin vAsal  
+adiyArum vAnavarum arambaiyarum kidandhiyangum  
+padiyAyk kidandhu un pavaLa vAy kANbEnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sediyAya* – result of sinful deeds  
+*valvinaigaL* – connection with cruel samsAram (materialistic realm; this earth)  
+*thIrkkum* – one who eliminates  
+*thirumAlE* – Oh emperumAn, the consort of SrI mahAlakshmi!  
+*nediyAnE* – Oh one whose boundary (for bias towards those who attain you as their refuge) is invisible!  
+*vEngadavA* – Oh thiruvEngadamudaiyAn!  
+*adiyArum* – SrIvaishNavas (who do not seek any benefit other than you)  
+*vAnavarum* – celestial entities (who always seek benefits other than you)  
+*arambaiyarum* – the celestial ladies such as rambA et al (who are servile to those others)  
+*kidandhu iyangum* – being walked upon, together  
+*padi Ayk kidandhu* – being a step \[made of stone\]  
+*un pavaLa vAy kANbEnE* – let me have the fortune of looking at your coral-like divine mouth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, emperumAn who eliminates the connection with samsAram, which is the result of sinful deeds in the past! Oh, the consort of SrI mahAlakshmi! Oh, emperumAn whose boundary for bias towards your followers is not seen at all! Oh, one who is residing in thiruvEngadam! Let me have the fortune of lying in front of you as a step, on which SrI vaishNavas, who do not desire any benefit other than you, celestial entities who desire only benefits other than you and the celestial ladies such as rambA et al who are servile to those others, walk on. I would have the fortune of looking at your coral-like divine mouth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sediyAya valvinaigaL thIrkkum** – one who severs the connection with samsAram, which results from past sinful deeds, for those who bow down to his divine feet. The term *sedi* refers to sins. The term *sediyAya valvinaigaL* refers to the connection with samsAram which results from such sinful deeds in the past and which cannot be severed other than by emperumAn.
+
+**thIrkkum thirumAlE** – emperumAn is the consort of SrI mahAlakshmi who is constantly together with him. She carries out the *purushakAram* (recommendatory role) on behalf of the *chEthanas* (those who have knowledge) to sever the connection with samsAram.
+
+**nediyAnE** – just as it has been mercifully mentioned by periyAzhwAr in periyAzhwAr thirumozhi 4-9-2 “*thannadiyAr thiRaththagaththuth thAmaraiyALAgilum sidhaguraikkumEl*” (even if SrI mahAlakshmi herself (who plays the recommendatory role on behalf of emperumAn’s followers) starts listing out the offences carried out by the followers (of emperumAn)), even if SrI mahAlakshmi says “This person has carried out offence which even I cannot tolerate”, emperumAn will say “*ennadiyAr adhu seyyAr seydhArEl nanRu seydhAr*” (My followers will not indulge in such offences; even if they do, it will be only for a good cause). He is such a great person that it is difficult to see the limit of boundary to the bias that he shows towards his followers.
+
+**vEngadavA nin kOyilin vAsal** – Oh thiruvEngadamudaiyAn! At the entrance of your sanctum sanctorum . . .
+
+**adiyArum vAnavarum arambaiyarum kidandhu iyangum padiyAyk kidandhu** – AzhwAr desires to be a step \[made of stone\] which does not have any intelligence, on which emperumAn’s followers who do not desire anything other than emperumAn himself, celestial entities \[such as brahmA, indhra et al\] who desire everything other than emperumAn himself, and the celestial ladies such as rambA et al, who are always servile only to such celestial entities, will step on \[in order to worship emperumAn\]. When they step on it, the (stone) step will not have any joy of its own (that great people are stepping on it).
+
+In that case, does he not have any knowledge or joy? He responds saying….
+
+**un pavaLa vAy kANbEnE** – being an *athyantha parathanthran* (totally subservient to emperumAn), one should not have any joy in anything; one should be like an *achEthana* entity (one without any knowledge or emotions) even when one is joyous – not displaying any emotion. If emperumAn shows his happiness towards a *chEthana*, that happiness would be the benefit of that *chEthana* entity. Hence, AzhwAr says that he desires to have the fortune to look at the divine, coral-like mouth of emperumAn. The service rendered to emperumAn for one’s own happiness \[also called in the sampradhAyam as *svArtham*\] is not a great one; service rendered for emperumAn’s happiness \[also called as *parArtham*\] is considered as a distinguished service. Following this thought of AzhwAr’s, the step which is laid at the entrance of sanctum sanctorum in all dhivyadhESams is called as *kulaSEkharan padi* (kulasEkhara AzhwAr step).
+
+We will consider the 10th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -1238,6 +1599,54 @@ MangalAsAsanam is a tradition by which a grateful devotee hails the Lord and wis
 कीऴ्प्पाट्टिल् पडियागक् किडक्क वेणुमॆऩ्ऱु पिरार्त्तित्तदु ऎम्बॆरुमाऩुडैय पवळवाय् काण्बदऱ्‌काग; अप्पुरुषार्त्तम् किडैयादॊऴियिऩु मॊऴियुम्;  एऩॆऩिल्; तिरुमलैयिल् सन्निदिक्कुळ् करुङ्गल् पडियिरुप्पदु तिरुवेङ्गड मुडैयाऩुडैय सॆल्वत्तिऱ्‌कुत् तगादु ऎऩ्ऱु महा प्रबुक्कळ् वन्दु अप्पडियै स्वर्णगवसत्ताल् आवरिक्कक् कूडुम्।  अप्पोदु नाम् अप्पऩ्  तिरुमुगमण्डल सेवैयै इऴन्दोमावोम्; आगैयाल् पडियाय्क् किडप्पदुम् पाङ्गल्ल ऎऩ्ऱु अऱुदियिट्टार्।  पिऩ्ऩै ऎन्दप् पिऱवियैप् पिरार्त्तिक्कलामॆऩ्ऱु योसित्तार्।  कीऴ् निगऴ्न्द मादिरि ऒव्वॊरु पिऱप्पिलुम् ऒव्वॊरु अनुबबत्ति तोऩ्ऱिक् कॊण्डेयिरुन्ददु।  कडैसियाग ऒरु पिऱवियैयुम् तामाग वेण्डिक् कॊळ्ळ विरुम्बादवराय् “ ऎम्बॆरुमाऩ् पॊऩ्मलैमेल् एदेऩु मावेऩे” ऎऩ्गिऱार्। इव्विडत्तिल् वियाक्याऩ श्रीसुक्ति:- “(एदेऩुमावेऩे) अऩन्दाऴ्वाऩ्, इव्विडत्तुक्कु ‘तिरुवेङ्गड मुडैयाऩ् ताऩागवुममैयुम्’ ऎऩ्ऩुम् अदुक्कु ह्रुदयमॆऩ्ऩॆऩ्ऩिल्; सेषबूदर् तिरळुक्कुप् पुऱम्बाऩ सेषियागिलुममैयुमॆऩ्गै। अङ्गऩऩ्ऱिक्के, पट्टर् अरुळिच् चॆय्युम्बडि नाऩु मऱियवेण्डा, तिरुवेङ्गडमुडैयाऩुमऱियवेण्डा; तिरुमलैयिलेयुळ्ळ तॊरुबदार्त्तमागवमैयुम्' ऎऩ्बर्।" उरुप्पसि – ऊर्वसि ऎऩ्ऱ वडसॊल्लिऩ् सिदैवु। अप्पॆयर् - तॊडैयिऩिऩ्ऱु पिऱन्दवळ् ऎऩ्ऱु पॊरुळ् पडुम्; ऊरु - तॊडै। कुरुसिष्यक्रमत्तै उलगत्तार्क्कु उणर्त्तुदऱ्‌ पॊरुट्टु विष्णुविऩ् अंसमुमाय्क् कुरुवुम् सिष्यऩुमाय्त् तिरुववदरित्त नारायणऩ् नरऩ् ऎऩ्ऱ मुऩिवर्गळ् पदरिगास मत्तिल् तवञ् जॆय्दु कॊण्डिरुक्कैयिल् इन्दिरऩुडैय एवलाल् अप्सरस् स्त्रीगळ् पलर् अङ्गुवन्दु तङ्गळुडैय मेऩि मिऩुक्किऩालुम् आडल् पाडलादि विनोदङ्गळालुम् अवर्गळुडैय तबस्सुक्कु इडैयूऱु सॆय्यत् तॊडङ्ग अदऩाऱ्‌ सिऱिदुङ् गलङ्गाद अवर्गळुळ् नारायण मुऩिवर् अम्मगळिरै अवमाऩप्पडुत्तक् करुदित् तमदु तॊडैयिऩिऩ्ऱु ऒरु कट्टऴगियै सङ्गल्बत्ताल् उण्डाक्क, अवळदु ऒप्पुयर्वऱ्‌ऱ अऴगैनोक्कि अत्तेवमादर्गळ् मिग वॆळ्गि अवऩैये तङ्गट्कुत् तलैवियागक् कॊण्डु अवळुडऩ् तमदु उलगत्तुक्कुच् चॆऩ्ऱऩर् ऎऩ्बदु वरलाऱु, अवळे ऊर्वसि।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr considers the option “You are not desiring other benefits because you are not getting them. If you get them, you would enjoy them” and says in this pAsuram that even if he gets other benefits, he will not desire them.
+
+*umbar ulagANdu oru kudaikkIzh uruppasi than  
+amboRkalai algul peRRAlum AdhariyEn  
+sembavaLa vAyAn thiruvEngadamennum  
+emperumAn ponmalai mEl EdhEnum AvEnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*umbar ulagu* – all the worlds above earth  
+*oru kudai kIzh* – under the shadow of his matchless, white coloured regal umbrella  
+*ANdu* – ruling over  
+*uruppasi than* – Urvasi’s (celestial lady)  
+*am pon kalai algul* – waist which is decorated with a beautiful golden drape  
+*peRRAlum* – even if I get  
+*AdhariyEn* – I will not desire that  
+*sem pavaLa vAyAn* – one who has his divine mouth like reddish coral gem  
+*emperumAn* – my lord’s  
+*thiruvEngadam ennum pon malai mEl* – on top of that beautiful mountain called as thiruvEngadam  
+*EdhEnum AvEnE* – I would like to be some substance \[material\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I were to rule over all the worlds above, under my regal, white coloured umbrella and even if Urvasi (a celestial beauty) whose waist is decorated with a golden drape, were to be my servitor, I will not desire that. Instead, I would desire to be some substance on top of thiruvEngadam hill, which belongs to my lord, thiruvEngadamudaiyAn, who has a reddish coloured coral-like divine mouth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**umbar ulagu ANdu oru kudai kIzh** – ruling over not only indhra’s world, but all the worlds above that too, under my white regal umbrella
+
+**uruppasi than am pon kalai algul peRRAlum AdhariyEn** – the reference to enjoying Urvasi here is representative of enjoying all the pleasures in the worlds above. Even if I get all those enjoyable pleasures, I will not desire them.
+
+**sem pavaLa vAyAn** – isn’t the reddish, coral-like divine mouth of emperumAn, who resides in thirumalai such that it will render pleasures, such as Urvasi. as nothing!
+
+**thiruvEngadam ennum emperumAn pon malai mEl** – on my lord’s distinguished thirumalai
+
+**EdhEnum AvEnE** – let me be any lowly substance. It is said that when thirumalai ananthAzhwAn (a disciple of bhagavadh rAmAnujar) explains this verse, he would say “even if I were to be thiruvEngadamudaiyAn, that is fine with me”. The opinion for this is – in the previous pAsurams, he had desired to be various substances which were servile to emperumAn. It is not an apt benefit for a follower’s (of emperumAn’s) basic nature to be the physical form of emperumAn should he not get to be one of the substances which will be servile to emperumAn. Hence, it is AzhwAr’s opinion that if he is unable to be one of the substances \[mentioned earlier\] he should be, in the least, the physical form of emperumAn. \[parASara\] bhattar \[kUraththAzhwAn’s son\] would mercifully give a different interpretation for this: “It is acceptable to me if I were to become a substance which is unknown to me, unknown to emperumAn and lowly enough such that even if someone were to know, he will not praise it”
+
+We will take up the last pAsuram of this decad, next.
+</details>
+</details>
 </details>
 ## ११ मन्निय तण्
 
@@ -1345,6 +1754,53 @@ Lord of Vitruvakkoṭṭam.
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 तिरुवेङ्गडमुडैयाऩुडैय तिरुवडिगळै सेविप्पदिऱ्‌ पॆरुङ्गादल् कॊण्ड कुलसेगरर् अरुळिच्चॆय्द इत्तिरुमॊऴियै ओदवल्लवर्गळ् (तम्मैप्पोल्, मीऩाप्पिऱक्कलामा कुरुगाय्प् पिऱक्कलामा ऎऩ्ऱु पल वाऱागत् तडुमाऱादे) ऎम्बॆरुमाऩुडैय नित्य सेवैक्कु इट्टुप् पिऱन्द अन्दरङ्ग परिसारगरागप् पॆऱुवर् ऎऩ्ऱु पलञ् जॊल्लि निगमित्ता यिऱ्‌ऱु। सारल् - ताऴ्वरै; मलैयैच् चार्न्ददागिय पक्कत्तुक्कुत् तॊऴिलागु पॆयर्, तमिऴ् नाट्टुक्कु वडक्कॆल्लै तिरुवेङ्गड मलै। इयलुम् - उवमवुरुबु। पॊऩ्ऩियलुम् - पॊऩ्ऩाबरणम् पॊरुन्दिय ऎऩिऩुयाम्; अप्पोदु, पॊऩ् करुवियागु पॆयर्। काण्बाऩ् - काण्बदऱ्‌काग। पाऩ् विगुदिबॆऱ्‌ऱ ऎदिर्गाल विऩै यॆच्च मॆऩ्ऱावदु तॊऴिऱ्‌पॆयरॆऩ्ऱावदु कॊळ्ग। कॊल्-मुदऩिलैत् तॊऴिऱ्‌पॆयर्। तमिऴ् - तमिऴिऩालागिय पदिगत्तुक्कु आगु पॆयर्। पत्तर् – पक्तर्। इत्तिरुमॊऴियै अडियॊऱ्‌ऱि “ माडागनिऴऱ्‌ऱु सॆऴुमरऩागत् तवच्चिऱिय पूडागक्कुऴैत्त नवम्बुदलाग वऴिप्पडुमो रोडागप् पॆऱुवमॆऩिलुयिर्गाळ्! नऱ्‌कदि पॆऱलाम् वीडागत् तिरुनॆऱिमाल् वीऱ्‌ऱिरुक्कुम् वेङ्गडत्ते।'' ऎऩ्ऱु तिरुवेङ्गडक् कलम्बगत्तिऱ्‌ कूऱियदु काण्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr brings this decad to an end by mentioning the benefits which will accrue to those who learn this decad.
+
+*manniya thaN sAral vadavEngadaththAn than  
+ponniyalum sEvadigaL kANbAN purindhiRainjik  
+konnavilum kUrvEl kulasEkaran sonna  
+panniya nUl thamizh vallAr pAngAya paththargaLE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kol navilum* – accomplished enough to kill (enemies)  
+*kUr vEl* – having a sharp spear  
+*kulasEkaran* – kulaSEkhara AzhwAr  
+*manniya thaN sAral* – having mountain slopes which are cool always  
+*vada vEngaththAn than* – emperumAn who has mercifully come to vEngadamalai which is in the northern direction, his  
+*pon iyalum sE adigaL* – distinguished, gold-like divine feet  
+*kANbAn* – to worship  
+*puridhu* – desiring to  
+*iRainji* – bowing down  
+*sonna* – mercifully composed  
+*panniya nUl thamizh* – thamizh songs which are spread well and are synchronous with thamizh grammar  
+*vallAr* – those who have learnt well  
+*pAngu Aya paththargaLE* – will be loving devotees (who will be dear to emperumAn’s divine mind)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kulaSEkhara AzhwAr has a sharp spear which is accomplished enough to kill enemies. He desired to bow down to and worship the distinguished, gold-like divine feet of emperumAn who has mercifully come to thirumalai, which has cool mountain slopes. Those who learn well the mercifully composed thamizh songs which are spread well and are aligned to thamizh grammar, will be dear devotees to that thiruvEngadamudaiyAn.
+
+**vyAmyAnam
+
+manniya thaN sAral vada vEngadaththAn than ponniyalum sEvadi kANbAn** – the cool slopes of the hills in thiruvEngadam are such that they will bind those who see them, making them inseparable. They will remove the ennui of the onlookers. To see the distinguished, divine feet of emperumAn who has thirumalai, which is on the northern side, as his residence.
+
+**purindhu iRainji** – having the devotion to see \[those divine feet\], to worship them with his head and sing with his mouth
+
+**konnavilum kUrvEl kulasEkaran sonna** – just as he is capable of annihilating his enemies, he is equally capable of composing pAsurams, mercifully.
+
+**panniya nUl thamizh vallAr** – spread among those who have devotion, those who are able to learn these pAsurams, which are congruent with the grammar of composing hymns
+
+**pAngAya paththargaLE** – instead of having the necessity to desire “I should be born in that place which has connection with emperumAn or in this place”, being devoted to him such that they would subjugate themselves to emperumAn’s desire.
 </details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ शीलमिल्लाच्चिऱियनेलुम् शॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८९ - ०१</summary>
 
 शीलम् इल्लाच् चिऱिय ऩेलुम् सॆय्विऩै योबॆरिदाल्,  
@@ -14,7 +13,7 @@ title = "०१ शीलमिल्लाच्चिऱियनेलुम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शील-शून्य-क्षुद्रश् चेद् अपि क्रियमाणं पापं हन्त महद् आः, [[भूमि|भूमिं]] भक्षितवन् ज्ञान-मूर्ते! नारायण इत्य् एवम् । प्रति-कालम् अहम् स्थित्वा हस्त-शिराः क्रोशामि चेत्, सुन्दर-विग्रह-दर्शनाय नागच्छस्य् आह्वानम् अपि न करोषि ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ Call me and give me your grace:
 सद्गुणवॊन्दू इल्लद चिक्कवनादरू \(अल्पनादरू\), माडिद पापवो बहळ हॆच्चु\! अय्यो\!\! लोकगळन्नुण्डवने, ज्ञानवन्ने रूपवागि \(देहवागि\) उळ्ळवने, नारायणा ऎन्दु ऎन्दु, ऎल्ला कालदल्लू नानु इरुत्ता कैयन्नु तलॆय मेलॆ जोडिसि इट्टरू, सुन्दरवाद \(निन्न\) स्वरूपदिन्द काणिसलारॆयल्ल\! कूगि करॆदरू \(नन्न बिन्नहवन्नु\) स्वीकरिसलारॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सुशीलर हितोऽल्पको|सु-शील-रहितो ऽल्पको]] ऽप्य् अति हि दुष्कृतं मे यतः
 [[fla!!!|??]]
@@ -154,13 +153,13 @@ Nor do You lift me up, unto your sweet fold.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 दीर्घ-कालम् आक्रोशे क्रियमाणे ऽपि विषयीकारो न जायते, तद्-हेतु-भूतस्य मया कृतस्य पापस्य आधिक्यं कीदृशम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[P116]] शील-शून्य इति - शीलं नाम - सामीचीन्यम् । तच् च वृत्तम् । वृत्तं शीलम् इत्य् उच्यते । इदानीं सामीचीन्याभावे, उपरि किंचित् सामीचीन्यम् [[उत्पादयतुम्|उत्पादयितुम्]] एकाश्रयो नास्ति किल इत्य् आह । क्षुद्रश् चेद् अपि - आत्मा ऽणुः, ज्ञानं विभु, अवसादेन ज्ञान-प्रभा रुद्धा, आत्म-सद्भाव-मात्रम् अभूत् । इदानीं [[किचित्|किंचित्]]-सामीचीन्य-शून्यः । उपर्य् अपि किंचित् सामीचीन्यम् आर्जयितुम् आश्रय-शून्यः क्षुद्रः स्थितो ऽपि । क्रियमाणं पापं हन्त! महद् आः - मया कृते पापे ऽवलोकिते, तच्-चिद्-अचिद्-ईश्वरात्मक-तत्त्व-त्रयम् अपि कवलीकरणार्हं महद् अतिष्ठत् । संसारिणां दोषान् सहमानस्य ईश्वरस्य गुणेभ्यः, तद्-दत्त-भक्ति-रूपापन्न-ज्ञानाच् च महद् वर्तते; तद् ज्ञानं चाकिंचित्करं जातम्, तेषु गुणेष्व् अपि वर्तमानेषु खलु पापम् अनुवर्तते । लोके महत् तत्त्व-त्रयम्, ततो ऽपि महद् अस्य ज्ञानम्, एतद् अपि कवलीकर्तुं [[समर्थ|समर्थं]] खलु पापस्य महत्त्वम् । क्रियमाणं पापम् - इदं चेश्वरस्येव संकल्प-मात्रेणागतं न भवति, इदं कात्स्न्येन कृतम् एव किल । हन्त! - आश्चर्यम् । विषादो वा । श्री-नाम-प्रसङ्गे प्रबोधार्हो जातश् चेद् अस्य पापं नाम किम्? इति चेत्, तथा सत्तया धारकस्य वस्तुनो इदानीं यथा-मनोरथम् अनुभवम् अप्राप्य [[हानेनिदानं|हानेर् निदानं]] पापम् एव किल । "ममैव दुष्कृतं किंचिन्महदस्ति न संशयः" (रा॰ सु॰ ३८.४८) इत्य् अवदत् खलु स्वामिन्य् अपि । विरोधिवर्गम् उन्मूल्य मां रक्षितुम् अनुगुण-शक्तिमन्तौ भवतः, इतः पूर्वं सर्वदा प्रतिपक्षो यथा मृदं भक्षयेत् तथा ऽभिवृद्धौ, अहं स्वयं स्वात्मानौ विनाश्यापि रक्षणम् अवश्यं कर्तव्यं स्याद् यथा तथा ऽवसन्ना तिष्ठामि एवं स्थिते तौ मयि कटाक्षम् अकृत्वा तिष्ठतः; अस्य निदानम्, तयोर् वा मयि वा स्यात्; तयोः किंचिन् न्यूनता न वक्तुं शक्यते, अतो मम पापम् एव स्यात् । किंचित् -- अहं स्वयं सर्व-ज्ञा न भवामि सर्वं ज्ञातुम्; अज्ञातं किंचिद् एकं स्यात्, [[कार्यकल्पयं|कार्य-कल्प्यं]] किल । भूमिं भक्षितवन् - पाप-प्राचुर्ये ऽनुसंहिते प्रायश्चित्तं कर्तुं यतन्ते, परम् "स्व-स्व-प्रयत्नेन लाभः" इति वर्तमानाः; अयम् "तस्य हस्ते ऽस्य परिहारः" इति निश्चित्य तिष्ठति; "सर्वदा हस्ते ऽविनाभूत-चक्रो ऽस्मासु पापं नाशयेद्" (पेरियति॰ अ॰ ८७) इति किल वदति; तच् च सुदर्शनं किल, "भगवतो बलेने" त्य् उक्त-प्रकारेण; तस्मात् तत्-स्वभावम् अनुसन्दधाति । "गजं वा वीक्ष्य सिंहं वा" (रा॰ अ॰ ६.२३) इत्यादि । भूमिं भक्षितवन् - "इतः परं परिहारो नास्ति" इति वक्तुं योग्यास्व् आपत्सु रक्षणं करोति किल । भूमिः सर्वा प्रलयाक्रान्ता चेत् किं रक्षणं कर्तव्यम्? सर्वेषां संजाता ऽऽपद् एकस्यैव जाता चेद् रक्षणं न कर्तव्यं किम्? स्व-स्वापदं ज्ञात्वा ये नाक्रोशन्ति तेषामेव किं रक्षणं कर्तव्यम्? "आपदं ज्ञात्वा ऽऽक्रोशतां रक्षणं न कर्तव्यम्" इति निर्बन्धो ऽस्ति किम्? प्रलयाक्रान्ता भूमिः, स्वयं स्वोद्धरणाय यत्नम् अकरोच् चेत् स्व-स्व-कर्मणां स्वयं परिहारं कर्तुं प्राप्तिर् भवेत्, सम्बन्धः, आपन्नत्वं च खलु तव रक्षणस्यापेक्षितम् । वयं रक्षण-स्वभावा भवेमः, प्राप्तिर् अस्माभिर् एव तथापि, फलानुगुण-ज्ञानम् अपेक्षितं रक्षणावसरे । ज्ञान-मूर्ते - मां नित्य-संसारिणं कर्तुम् अपेक्षितं ज्ञानं किल मयि वर्तते । एतन्-निवर्त्य मां सन्मार्गे प्रवर्तयितुं ज्ञानं त्वयि किल । "भावि-प्रकारम् एकं न जानाम्य् अहम्" (पेरियति॰ मो॰ २७.७) "भावि-प्रकारं जानन् उपकारकः" (पेरियति॰ मो॰ २७.७) "नैव किंचित् परोक्षं ते" (जितन्ते॰ स्तो॰) इत्यादि = मया एकम् अपि न ज्ञातम्, त्वया अज्ञातम् एकम् अपि नास्ति; मया कर्तुं शक्यम् एकम् अपि नास्ति, त्वया कर्तुम् अशक्यम् एकम् अपि नास्ति; [[तहि|तर्हि]] कस्य कार्यं कस्य भरः? एकस्य, चक्षुर् न दर्शन-क्षमं पादो न गति-क्षमः, अन्यस्य चक्षुर् दर्शन-क्षमं पादो गति-क्षमः एवं सति कं को वा मार्गं प्रदर्श्य नयेत्? निदानं ज्ञात्वा परिहर्तुम् उपयुक्तं ज्ञानं यस्य स्वरूपं भवति तादृशः । आपद्-रक्षको ऽपि भवतु, ज्ञात्वा [[परिहर्तुमुपेक्षित|परिहर्तुम् अपेक्षित]]-ज्ञानवान् अपि भवतु, प्राप्तिमत्सु विषयेषु खलु रक्षणं कर्तव्यम् । नारायण - एवम् रक्षणापेक्षित-प्राप्तिमन्! । इदं च शरीरतया शेषम् इति किलानेनोच्यते । [[तहि|तर्हि]] केवलं शरीरं वा उत शरीरी वा प्राप्त्यर्थं यतेत? स्वामी खलु स्व-प्राप्तये व्यापारं कुर्यात् । इत्य् एवम् - अस्य शब्द-द्वयस्याभिप्रायः; नारायण-शब्दस्य उपायत्वोपयोगि-वात्सल्यादीनाम् उपेयत्वोपयोगि-शेषित्वादि-गुणानां चार्थत्वात्, तद्-उभयोपादानार्थ शब्द-द्वयम् । किंच, अयं हि कस्मैचित् प्रयोजनाय एकदा उक्त्वा, "तत् लब्धम्" इति तूष्णीं न तिष्ठेत्; अस्मदुपाये वर्तमान-वद् इदं च प्रयोजनं च भवत्य् अस्य । "नमो नारायण" इति विच्छेदमन्तरा वक्तव्यं वचः (प्रथमतिरु॰ अ॰) खल्व् इदम् । प्रति-कालम् - एकदा इदम् उक्त्वा, अन्यस्मिन् काले "अन्यद् वस्तु उपास्यम्" इत्य् अस्मान् निवर्ते किम्? अहं स्थित्वा - अनुभाव्यं सर्वम् अनुभूय अपि शत-वर्ष-जीविना एव भाव्यं किम्? गुणाधिक-विषय-विश्लेषे नाशं प्रतिबध्नाति, "पुनर् अपि दर्शनं सम्भवेत् किम्" इत्य् आशा । हस्त-शिराः क्रोशामि चेत् — शिरसि हस्ते निहिते विग्रहो न प्रदर्शनीयः किम्? शिरसि हस्तं निधाय क्रोशामि चेद् इत्य् अर्थः, मस्तके ऽविच्छेदेनाञ्जलिं कृत्वा क्रोशामि चेद् इति वा । सुन्दर विग्रह - आशावतां न भवति चेत् तद्-विग्रहः कस्य? भक्तानां हि । संगृहीत-शीतल-नीरं पिपासूनाम् अलभ्यं स्थापयन्तः इव, स्नेहिनाम् अनुपयुक्तं जलं किल जातम् । "मरकत-मणि-तटाकः" (रा॰ अ॰ ६०.२०) खलु । दर्शनाय - मालती-मालां मृगयन्तः, धारणार्थम् एव मृगयेयुः, न तु भारस्याधो ऽवस्थापनार्थम् । उपगमने ऽपि सदा पश्यन्ति किल; मेघ-सदृश-विग्रह-दर्शन-पर्यन्तं खल्व् अत्र अपि "आह्वयामि श्री-वेङ्कट-स्वामिनं द्रष्टुम्" इत्य् एतावद् एव खलु । "धन्याः पश्यन्ति मे नाथम्" (स॰ ४.६.२) देशः सर्वो ऽपि लुण्ठते किल, मद्वस्त्व् इत्य् अवोचत् किल । नागच्छसि - तद्-विग्रह-दर्शनावसरे सर्वदा तेन आगतं प्राप्तुं तिष्ठतीव तथा हि सम्बन्धः । दर्शनाय इति - प्राप्यम् उक्तम्; नागच्छसि इति - प्रापक उक्तः । नागच्छसीति नावरोधनीयः किल । त्वम् अनुरूपं कर्तुं न पश्यसि चेत् - मत्-क्लेश-निवृत्तिर् एव ममापेक्षिता । आह्वानम् अपि न करोषि -- सम्बन्धानुरूपम् आहूय अपि न स्वीकरोषि । प्रति-कालम् अहम् स्थित्वा हस्त-शिराः क्रोशामि चेत् सुन्दर-विग्रह-दर्शनाय न आगच्छसि आह्वानम् अपि न करोषि; तस्य हेतुः, शील-शून्य-क्षुद्रश् चेद् अपि क्रियमाणं पापं हन्त महद् आः । नारायणेत्यनेन - प्राप्यम् उक्तम्, क्षुद्र इत्य् अनेन - प्रत्यग्-आत्म-स्वरूपम् उक्तम्, नागच्छसीत्यनेन - उपाय उक्तः, दर्शनायेत्यनेन फलम् उक्तम्, क्रियमाणं पापं महद् इत्य् अनेन - विरोध्य् उक्तम्; एवम् अर्थ-पञ्चकम् अत्रोक्तम् ॥ १ ॥ [[P120]]
 
@@ -169,7 +168,7 @@ Nor do You lift me up, unto your sweet fold.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सुदीर्घ काल तक मेरे आक्रोश करने पर भी साक्षात्कार नहीं हो रहा है, इसका कारणभूत मेरा पाप, कितना अधिक है ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -251,5 +250,102 @@ The individual Soul also possesses knowledge but that gets perverted and puts hi
 \(iii\) The Lord’s bewitching Form is intended to be seen and enjoyed by His devotees and yet, how can He stay away from the Āḻvār, like keeping a pot of nicely flavoured water out of bound, to the thirsty? The other alternative, which is only the second best, is to call him off to the heavenly abode.
 
 \(iv\) It is noteworthy that all the five topics (Artha pañcaka) have been mentioned in this song: (1) Nārāyaṇa—the Super-Soul; (2) The small self—the Individual Soul; (3) Beckoning the Lord—The Lord is at once the ‘Means’ for attaining Him; (4) Beholding the Lord—The ‘End’ or the destined goal and (5) Large volume of evil—The impediments for the influx of the Lord’s grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram, AzhwAr says “What abundance of sins committed by me which make you not accept me even after calling out for a long time?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Without any expectation, during the danger of total deluge)  
+gyAlam – all entities \[of the world\]  
+uNdAy – consumed and protected them  
+gyAnam – having distinguished knowledge to protect such world  
+mUrththI – Oh emperumAn who is an embodiment \[of such knowledge\]!  
+nArAyaNA – Oh one who is having the inseparable relationship to know the means for protection!  
+enRenRu – repeatedly speaking about your characteristics  
+kAlam thORum – at all times without any break  
+yAn – I (who will cease to exist in separation from you)  
+irundhu – staying with grief (with the desire to see you)  
+kaithalai pUsalittAl – calling out loudly with my hand on my head \[a sign of great sorrow\]  
+kOlam mEni – your physical form which is very attractive to see  
+kANa – to be seen by me  
+vArAy – you are not coming;
+
+(if that is not suitable for your greatness)  
+kUviyum koLLAy – you did not call me to your place either;
+
+(Hence, I)  
+seelam illAch chiRiyanElum – Even though I am ignorant and lowly without any good background  
+seyvinai – sins committed by physical actions (unlike you creation of the worlds by your divine vow, mine are committed by bodily engagement in sins)  
+peridhAl -they are very great.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who is an embodiment of distinguished knowledge by consuming and protecting all entities! Oh one who is having the inseparable relationship to know the means for protection! repeatedly speaking about your characteristics, at all times without any break, I am calling out loudly with my hand on my head; \[but\] you are not coming to show your physical form which is very attractive to see; you did not call me to your place either; even though I am ignorant and lowly without any good background, sins accrued by my actions are very great.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+** Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *seelam illA* – seelam means goodness. That is vruththam (good conduct). Good conduct is indicated by the word seelam. It is not that I have anything good in me now, but I have no basis for having any future goodness in me.
+- *siRiyanElum* – AthmA is miniscule in nature and its gyAnam is all-pervading \[in the bodies where the AthmA can reach out\]; due to the sorrow, having the all-pervasive nature subdued, AthmA \[AzhwAr\] merely existed \[as a miniscule entity\]. Even though I am very small without any goodness now and not having any basis to acquire goodness in the future.
+- *sey vinaiyO peridhAl* – \[But\] looking at the accrued sins, it appears that it has grown over and above the [three entities](http://ponnadi.blogspot.com/p/thathva-thrayam.html) namely chith (sentient entities), [achith](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html) (insentient entities) and ISvara (bhagavAn) and consumes all 3 of them. It appears to have become bigger than ISvara’s qualities which tolerate samsAris (materialistic people) and the knowledge in the form of devotion which was bestowed by emperumAn; \[this is because\] even that knowledge is useless and even while his qualities are manifested, my sins are accumulating. In this world thathva thrayam (the collection of three entities) is huge; greater than that is AzhwAr‘s gyAnam; the greatness of his sins is bigger than such gyAnam.
+- *sey vinai* – These were physically committed by one unlike emperumAn’s sankalapam \[which occurs just by his thinking about those\].
+- *O* – How amazing! Also explained as AzhwAr‘s great sorrow being revealed in this \[as “alas!”\]. When asked “If he can be awakened just by the discussion on divine names, what sins does he have?” – It is that \[time immemorial\] sin which causes him to miss out on the experience to his heart’s content such bhagavAn who makes him sustain himself. sIthA pirAtti too said in SrI rAmAyaNam sundhara kANdam 38.48 “*mamaiva dhushkrutham kinchith mahadhasthi …*” (My little bit abundant sins are the cause for my current situation even while SrI rAma and lakshmaNa who could protect me were present). They (SrI rAma and lakshmaNa) are capable of completely uprooting all the enemies and protecting me; they grew up strong and made their enemies bite the dust previously; and I am suffering so much that they should have protected me even at the cost of themselves; this being the case, they did not mercifully glance at me \[and protect me\]; the reason for this is due to some fault \[sins\] either in them or in me; I cannot find any fault in them; so this must be my own sins. “*kinchith*” – as we are not sarvagya (omniscient) to know everything, there should be some sin in us which we are not aware off; this must be deduced by the result \[suffering we are going through now\].
+- *gyAlam uNdAy* – When contemplating on the abundance of sins, those who depend on self efforts will start thinking about atonement for the same; but AzhwAr is firmly of the belief that “emperumAn has got the remedy for this in his hands”; AzhwAr himself said in periya thiruvanthAdhi 87 “*eppOdhum kai kazhalA nEmiyAn nam mEl vinai kadivAn*” (emperumAn who always has sudharSana chakra attached to his hand, will drive away our sins); this is  “*sudharSana*” \[the chakra which brings auspiciousness by its sight\] as said in jithanthE sthOtram “*bhagavathO balEna*” \[with bhagavAn‘s strength\]; hence AzhwAr is contemplating emperumAn’s nature. SrI rAmAyaNam ayOdhyA kANdam 62.20 “*gajamvAvIkshya*” \[sIthA pirAtti did not fear seeing elephants, tigers and lions, since she was under the protection of SrI rAma\] and so on.
+- *gyAlam uNdAy* – Is emperumAn not of the nature that he will come and help when there is great danger which has no other protection? Would he protect only if the whole word is under a deluge? Would he not help if all the dangers that envelop all the persons, fall on one person? Would be only help those who do not realise their danger and who do not call out? Is there any compulsion for him not to help those who realise their danger and call out to him? It is only on that day when the word, under deluge, makes an attempt to lift itself can one have the means to remedy one’s own sins. For you to protect, you only need a relationship and a person in danger.
+
+emperumAn says “Though my nature is to help others, since the benefit is for you, you should have the knowledge befitting such benefit”, AzhwAr replies
+
+- *gyAna mUrththI* – I have knowledge to make myself a nithya samsAri (eternally bound in this world). Don’t you have the knowledge to eliminate such thoughts from me and engage me in good path? As said in thiruvAimozhi 4.9.2 “*AmARu onRu aRiyEn nAn*” (I don’t know the path which is beneficial), periyAzhwAr thirumozhi 2.7.8 “*AmARu aRiyum pirAnE*” (Oh benefactor who knows the proper path), jithanthE sthOthram “*naiva kinchith parOkshanthE*” (there is nothing that is not known to your highness) – there is nothing that I know and there is nothing that you don’t know; if there is nothing that I can do, and nothing that you cannot do, then for whom is a task difficult to achieve? When a person \[AzhwAr\] is both blind and lame and another person \[emperumAn\] has good vision and walking ability, who will lead whom in the proper path? Oh one who is having the knowledge of one’s disease and its remedy as true nature!
+
+emperumAn says “Though I help during danger and have the knowledge to know and provide remedy, I will only help those who are aptly related to me”, AzhwAr replies
+
+- *nArAyaNA* – Oh emperumAn who is aptly related to me to protect me! By saying “*nArAyaNa*“, it implies that AthmA is subservient to bhagavAn like body to soul. But would SarIra (body) or SarIrI (soul) try to attain the benefit? only the owner will try to acquire his belongings \[bhagavAn is the owner of everything which is also indicated by the word “nArAyaNa”\].
+- *enRu enRu* – The reason for repetition of “*enRu*” – since nArAyaNa word is focussed on qualities such as vAthsalyam (motherly affection) etc which make him the upAyam (means) and qualities such as SEshithva (lordship) etc which make him the upEyam (goal). Now, AzhwAr is not of the nature that he would say something to get something and after acquiring it stopping to say so; as the present tense in upAyam \[here, it is talking about *prapadhyE* (surrendering) in dhvaya mahA manthram\], this continuous calling out in itself is the goal for him. This is explained in mudhal thiruvanthAdhi 95 “*namO nArAyaNA enRu OvAdhuraikkum urai*” (the words of “namO nArAyaNA” which is constantly recited).
+- *kAlam thORum* – Am I reciting this now and subsequently saying “there is some other worshippable aspect” and engaging in that? \[No – always engaged in emperumAn\].
+- *yAn irundhu* – Even after suffering do I have to live long for 100 years? When separated from emperumAn who is abundant with auspicious qualities, the desire will not let one die and make one think “Can we see him one more time?”.
+- *kai thalai pUsal ittAl* – Three explanations – 1) When I keep my hands \[in anjali mudhrA – joined palms\] on my head, should you not manifest yourself? 2) When I keep my hand on my head \[with sorrow\] and call you out loudly; 3) When I have my hands on my head forever and call you out.
+- *kOla mEni* – If that divine form is not presented for those who are desirous to see, what for is that form? Isn’t it said as in jithanthE sthOthram “*bhakthAnAm*” \[his forms, etc are for his devotees\]? As cool water is kept out of reach for thirsty person; this water is not useful for those who are desirous; \[is he water?\] he is said as in thiruvAimozhi 10.1.8 “*maradhaga maNith thadam*” (emerald pond).
+- *kANa* – Would those who are searching for karumugai mAlai (garland of dark coloured flowers), do so for wearing it or for keeping it as a base to carry some weight on it? Even after attaining, emperumAn is said as “*sadhA paSyanthi*” (nithyasUris are always seeing emperumAn); here also it is as said in siRiya thirumadal 69 “*kArAr thirumEni kANum aLavu*” (to see emperumAn’s cloud like divine form); he is said in nAnmugan thiruvanthAdhi 39 “*azhaippan thiruvEnkataththAnaik kANa*” (Calling thiruvEnkatamudaiyAn (SrInivAsa) to see him); as said in SrI rAmAyaNam sundhara kaNdam 25.16 “*dhanyA paSyanthi mE nAtham*” (Many pious great souls are seeing my husband); sIthA pirAtti said “The whole world is stealing my belonging”.
+- *vArAy* – When seeing such divine form, it is apt to know that only by his grace, he is coming. *kANa* (to see) – prApyam (goal); *vArAy* (come) – prApakam (means). Alternative explanation – *vArAy* – not coming; if you are not coming, we cannot force you to do so. Even if you are not willing to fulfil my desire, it is required for me to have my sorrow eliminated.
+- *kUviyum koLLAyE* – You are not accepting, even if I call you out, which is not proper \[you should have come yourself instead of me calling\].
+
+Even if I pray continuously, you are not appearing with your divine form; even if I call out, you are not accepting and coming; reason for this is, even though I am miniscule without any good qualities, my sins are great;. \[[artha panchakam](http://ponnadi.blogspot.in/2015/12/artha-panchakam.html) explanation\] By saying “*nArAyaNa*“, prApyam (bhagavAn) is explained. “*siRiyan*” explains Athma svarUpam (nature of AthmA); “*vArAy*” explains upAyam (means); “*kANa*” explains palam (goal); “*seyvinaiyO peridhu*” explains virOdhi (obstacle); thus artha panchakam is explained.
+</details>
 </details>
 </details>

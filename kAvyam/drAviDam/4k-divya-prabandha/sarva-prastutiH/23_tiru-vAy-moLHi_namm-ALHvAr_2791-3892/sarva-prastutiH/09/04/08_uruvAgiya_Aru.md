@@ -1,7 +1,6 @@
 +++
 title = "०८ उरुवागिय आरु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१३ - ०८</summary>
 
 उरुवागिय आरु शमयङ्गळ्कॆल्लाम्  
@@ -14,7 +13,7 @@ title = "०८ उरुवागिय आरु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अवयवि-भूतानां षण्णां समयानां सर्वेषाम् प्रतिभटत्वेन स्थितः स सर्वेषां पदार्थानाम् । अणु-भूतम् आदि देवानां सर्वेषाम् कारणं कृष्णं दृष्टवान् अस्मि ॥ ८ ॥
 </details>
@@ -33,7 +32,7 @@ I have found Kaṇṇan.
 आरुविधवागि चार्वाक, बौद्ध, साङ्ख्य मुन्ताद वेदविरोधि दुर्मतगळन्नु नाशमाडि, (अममतगळे अल्लदिद्दरू मेल्नोटक्कॆ मतवॆन्दुतोरुवन्थम) अमगळल्लि नानु मोस होग दन्तॆ, तडॆदॆ. ऎल्लावस्तुगळल्लू अन्तर्यमियागिद्दुकॊण्डु, सौलभ्यदिन्द कृष्णनागि अवतार माडि द नन्न स्वामियन्नु नानुनन्न कण्गळिन्द कण्डुकॊण्डॆ, साक्षात्करिसिकॊण्डॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पदार्थ-[[बुद्धया|बुद्ध्या]] अपि षट्-समय्याः
 सन्तं निरोधं तु समात्म-भूतम् ।
@@ -82,20 +81,20 @@ Of the six alien systems of philosophy.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 सकल-पदार्थानाम् अन्तरात्मानं, ब्रह्मादीनां कारण-भूतं दृष्टवान् अस्मीति प्रीतो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 अवयवि-भूतानां षण्णां समयानां सर्वेषाम् - आपात-प्रतीतौ किंचिद् वस्तुवत्-स्थितानाम्, केषांचिद् विधानं, केषाञ्चिन् निषेधः, [[निषिद्धपरिहाराऽभिधानं|निषिद्ध-परिहाराभिधानं]] [[तदवलबव्य|तद्-अवलम्ब्य]] केचिद् उपदेष्टारः केचिद् श्रोतार इत्य् एवम् प्रवर्तमानानां बाह्य-समयानां सर्वेषाम् । [[प्रतिभस्त्वेन|प्रतिभटत्वेन]] स्थितस् सः - तैस् स्वस्यासद्भावो यथा वक्तुं न शक्यते तथा अप्रतिहतत्वेन स्थितः । सर्वेषां पदार्थानाम् अणु-भूतम् आदिम् -- सकल-पदार्थानाम् अप्य् अन्तरात्म-भूतं, नियामकत्वेन प्रधान-भूतम् । देवानां सर्वेषां कारणम् – ब्रह्मादीनां देवानां सर्वेषां कारणतया स्थितम् । कृष्णम् – कार्य-मध्ये कस्यचित् स्वयं कार्य-भूतम् । दृष्टवान् अस्मि - अवतारस्य पश्चात्तनो ऽपि, “दृष्टवान् अस्मी”त्य् आह किल ; प्रेमार्द्र-चित्तैः सर्वदा द्रष्टुं योग्यः । अवतार-समकाले ऽपि द्रष्टुं न शक्यते शिशुपालादिभिः । बाह्य-समयैर् अविचाल्यं, सर्वान्तरात्मानं सन्तं सर्व-नियन्तारं ब्रह्मादीनाम् अप्य् उत्पादकम् सन्तम्, आश्रित-सुलभं दृष्टवान् अस्मीत्य् आह ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'समस्त चेतनाचेतन पदार्थों की अन्तरात्मा एवं ब्रह्मादिदेवों के भी कारणस्वरूप सर्वेश्वर का मैं दर्शन पा चुका हूँ' यह विचार कर, इस गाथा में आल्वार प्रसन्न हो रहे हैं ।
 
@@ -151,5 +150,72 @@ Of the six alien systems of philosophy.
 \(ii\) The Lord is the great Ordainer, being the first Cause of all things and the sole Sustainer of all souls, as their Internal Controller, residing in all things and beings.
 
 \(iii\) The love-intoxicated Āḻvār could envisage Lord Kṛṣṇa, a by-gone Avatāra, as if he was a contemporary of His. The impious like Śiśupāla could not, however, perceive the Lord in His true Form, even though the Lord, in His incarnate Form, was in their midst.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr becomes pleased saying “I have seen emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uru Agiya – present based on superficial appearance  
+ARu samayangatku ellAm – for six bhAhya mathams (philosophies which reject vEdham) namely chArvAka, baudhdha, kshapaNa, vaiSEshika, sAnkhya and pASupatha  
+poru Agi – as said in thiruvezhukURRirukkai “*aRuvagaich chamayamum aRivaru nilaiyinai*” (you were such that the 6 philosophies which reject vEdham, could not know about you), being the enemy  
+ninRAnavan – being unshakable  
+ellAp porutgatkum – for all entities  
+aru Agiya – being the antharAthmA (in-dwelling soul which is invisible)  
+Adhiyai – being the primordial lord  
+dhEvargatku ellAm – including dhEvas such as brahmA et al  
+karu Agiya – being the origin  
+kaNNanai – one who incarnated as krishNa to protect the devotees  
+kaNdu koNdEn – saw and enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As said in thiruvezhukURRirukkai “*aRuvagaich chamayamum aRivaru nilaiyinai*“, being the enemy, emperumAn remains unshakable and the enemy for six bhAhya mathams (philosophies which reject vEdham) namely chArvAka, baudhdha, kshapaNa, vaiSEshika, sAnkhya and pASupatha which are present in a superficial manner; he is the antharAthmA for all entities, the primordial lord and the origin for everyone including dhEvas such as brahmA et al; I saw and enjoyed such emperumAn who incarnated as krishNa to protect the devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uru Agiya ARu samayangatku ellAm* – By all of the bhAhya mathams which superficially appear to be the same, but order certain aspects, restrain certain other aspects and having some people who explain the remedy for the performance of such restrained aspects and those who listen to that.
+- *poru Agi ninRanavan* – poru – hurdle. emperumAn remained unaffected, not to be nullified by these mathams.
+- *ellAp porutkum aru Agiya Adhiyai* – Being the antharAthmA for all entities and being the controller, he is the primordial lord.
+- *dhEvargatku ellAm karu Agiya* – One who is the origin for dhEvas such as brahmA et al.
+- *kaNNanai* – Being the effect of one of his effects \[bhagavAn is the cause, all entities are born from him; he took birth as the son of vasudhEva (who is one of his own creations)\]
+- *kaNdu koNdEnE* – Though AzhwAr‘s times are subsequent to krishNAvathAram, he is saying “I have seen”; for those whose mind and vision are filled with love, emperumAn can be seen always; for SiSupAla et al, even during krishNavathAram, they could not see emperumAn \[as he is\]. AzhwAr is saying “I have seen emperumAn who is beyond the comprehension of bhAhya mathams, the antharAthmA of all, the controller of all, the origin for brahmA et al and easily approachable for the devotees”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ मणन्दपेराया\\! मायत्ताल्मुळुदुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७० - ०८</summary>
 
 मणन्दपेराया\! मायत्ताल्मुळुदुम् वल्विनैयेनैयीर्गिन्र  
@@ -14,7 +13,7 @@ title = "०८ मणन्दपेराया\\! मायत्ताल्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 संश्लिष्टवान्-महागोप मायया कात्स्न्येन प्रबल-पापिष्ठं मां बाधमानः, गुणैर् एव युक्तासुराणां क्रूर-हस्तानां क्रूर-मृत्यो, क्रूर-पक्षिणम् उत्थापितवन् ! फणा-सहस्रवन् विस्तीर्ण-नाग-शयन ! क्षीर-समुद्र-सङ्गत ! सेवनोपायं न जानामि, मनो-वाक्-क्रिया च, अहम् अपि त्वम् एव ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ My mind, words, deeds and I myself—all are you.
 स्वामिय कल्याण गुणगळन्नु अदरल्लू आश्रितरिगॆ रक्षणॆ नीडुव विषयदल्लि अक्करॆ तोरुव अवन करुणॆ ऎम्बगुणवन्नू आऴ्वाररु ईग कॊण्डाडुत्तारॆ. अवन कल्याणगुणगळिन्द, तन्न मायाचेष्टितगळिन्द तन्नआश्रितरन्नु सन्तोषपडिसुत्तानॆ. आदरॆ आगुणगळन्नु नॆनॆसुत्तिरुवन्तॆ ये आऴ्वाररिगॆ अवनन्नु काणलिल्लवल्लाऎम्ब दुःखवू हॆच्चागुत्तलेइदॆ. निन्न माया चेष्टितग ळू, कल्याणगुणगळू निन्न इतरभक्तरिगॆ सन्तोषवन्नुण्टुमाडिदरॆ, ननगॆ दुःखवन्ने उण्टुमा डुत्तवॆ” ऎन्नुत्तारॆ आऴ्वाररु. नानु बहळ पापवन्नु माडिद्देनॆ अदरिन्दले अल्लवे नीनु नन्नन्नु निन्न बळि सेरिसदे हिंसिसुत्तीयॆ ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गोपेशाश्लिष्टवन् ! अद्भुत-तर-चरितैः सङ्घशो दुर्जरांहो-
 मत्-पीडा-कृद्-गुणोच्चैर् बल-दितिज-यम ! क्रूर-[[तार्थ्या|तार्क्ष्या]]धिरूढ ! ।
@@ -98,20 +97,20 @@ And so, I know not how I can, on my own, worship You.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[यत्किचित|यत् किञ्चित्]] क्रियतां फलं त्वदीयं चेत्, तवाश्रयणस्य करणान्य् अपि सन्ति चेत्, त्वयैव यत्नो न कर्तव्यः किम् ? इत्य् उक्तः, आत्मात्मीयानां सर्वेषां त्वदधीनत्वे मया कर्तव्यं किम् अपि नास्ति, त्वयैव रक्षणं कर्तव्यम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 संश्लिष्टवन्-महागोप मायया अभिनिवेशेन नीलादेवी-भुज-संश्लेषं कृतवन्-महागोप ! | नीलादेव्या गोपत्वे कृष्णस्य विद्यमानम् आधिक्यम् । [[कात्स्र्त्स्न्येन|कात्स्न्येन]] प्रबल-पापिष्ठं मां बाधमानैर् गुणैर् एव युक्त -- [[कात्स्न्र्त्स्न्येन|कात्स्न्येन]] बाधन्ते गुणाः - केचन गुणा बाधन्ते केचन धारका भवन्तीति न, सर्वे ऽविशेषेण बाधन्ते एवंभूत-गुणवन् ! । तव गुणा भवन्तीत्य् अहं भवामीतीदम् एव बाधाया निदानम् । प्रबल-पापिष्ठं माम् - - केषुचिद् गुण-ज्ञानेन जीवत्सु, तस्य बाधकत्व-प्रयोजकं पापम् अकरवम् । बाधमानैः -- बाधित्वा न जहति । शर-वेध-ज-व्रणम् औषधेन शम[[P215]]यितुं शक्यते, गुण-वेध-जन्य-क्लेशस्य [[परिहारों|परिहारो]] नास्ति । असुराणां क्रूर-हस्तानां क्रूर-मृत्यो- अग्र-हस्ते बलवताम् असुराणाम् अन्तको जलम् इति यथा ब्रूयात् तथाविध-मृत्यो । क्रूर-पक्षिणम् उत्थापितवन् - दर्शन-काल एव प्रतिपक्षं नाशयितुं समर्थं गरुत्मन्तं ध्वजतया स्वीकृतवन् । प्रतिपक्ष-निरसनाय स्वयं नापेक्षितः, ध्वज-दर्शनम् एवालम् । फणेत्यादि - [[स्वस्पर्शन|स्व-स्पर्शेन]] विकसितैः फणैर् युक्तः, भगवद्-अनुभव-जन्य-हर्षस्य निस्सरणार्थं बहुभिर् मुखैर् युक्तः सर्वेश्वरस्य देवीनां च यथेष्ट-विनियोगस्य अनुकूलेन वैशाल्येन युक्तो हि श्रीमद्-अनन्त-सूरिस तिष्ठति [[तादृशोऽनन्तो शयनं|तादृशो ऽनन्त-शयनं]] यस्य तादृश ! । क्षीर-समुद्र-संगत - आश्रितानाम् आक्रोशस्य श्रवणाय श्री-क्षीर-समुद्रे शयितवन् । सेवनोपायं न जानामि – परम-पदं विहाय श्री-क्षीर-समुद्रे शयित्वा मम रक्षणार्थं त्वयि पुरो भवति किंचित्कारम् एकं कर्तुम् अहम् एकम् उपायं न जानामि । कुतो न जानासि ? तव मनो-वाक्-कायाः सन्ति हि तेषाम् आश्रयस् त्वम् असि, सेवायाः प्रतिरोधः को वा ? | मनः इत्यादि - ममेति विद्यमानम् एकं मनो वाग्-व्यापारो ममेति विद्यमान एको ऽहम् अप्य् अपेक्षितः किल, सर्वम् अपि त्वद्-अधीनं किल वर्तते । सेवा कर्तव्येत्य् अनुसन्धानम् अस्ति सेवा-प्रकारं न जानामि ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आल्वार ! जो कुछ भी कर्म करने का फल आपका है तथा आश्रयण करने के साधनभूत इन्द्रिय आदि भी आपके पास हैं तो स्वयं ही यत्न क्यों नहीं करते ? सर्वेश्वर के इस अभिप्राय को समझकर आल्वार कहते हैं कि - प्रभो ! मेरी आत्मा और [[अत्मीय|आत्मीय]] सब कुछ आपके अधीन हैं, अतएव मेरा कोई कर्तव्य नहीं, आपको ही रक्षा करनी है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -188,5 +187,100 @@ And so, I know not how I can, on my own, worship You.
 \(iii\) Ādi-Śeṣa, the Lord’s serpent-bed, can, on his spacious bosom, accommodate the Lord and His Consorts; his thousand hoods spread themselves out and dance with great joy because of his contact with the Lord.
 
 \(iv\) Mind, body and speech of the sentient being are the Lord’s gifts, capacitating the individual for worshipping Him and yet, the Āḻvār could not, on his own, bow unto the Lord, because he and his appendages, the mind etc., are all wholly dominated by Him. This is indeed the farthest limit of self-abnegation, totally objuring the element of self-effort, (Sādhana yogyatā), that is, employing ‘Means’ other than the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram,  emperumAn asks “Still, should you not put in some effort?” and AzhwAr responds “Since the AthmA (self) and its belongings are all yours, and I have nothing in me, I cannot do anything; you being capable of giving protection, and having the nature to protect others, should yourself come and accept me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyaththAl – by amazing activities  
+muzhudhum – all entities  
+maNandha – being close with his dear consort, and giving joy  
+pErAyA – being krishNa having greatness  
+val vinaiyEnai – me who is having powerful sins to not be united in that manner  
+IrginRa – always tormenting  
+guNangaLai – qualities (such as simplicity, easy approachability, beauty etc)  
+udaiyAy – (naturally) having  
+van kai asurar – for powerful asuras (who are enemies of devotees)  
+kURRamE – being death  
+kodiya – (on seeing, the enemies will) perish  
+puL – periya thiruvadi (garuda)  
+uyarththAy – having (as flag)
+
+(in this manner, for the protection of the universe)  
+Ayiram paNangaL – thousand hoods  
+udaiya – having  
+pai – very expansive  
+nAgam – thiruvananthAzhwAn (AdhiSEshan)  
+paLLi – mattress  
+Ay – having  
+pARkadal – in milk ocean  
+sErppA – oh one who is mercifully resting!  
+manamum vAsagamum seygaiyum – senses in the form of mind, speech and body  
+yAnum – me too (who is the abode for those senses)
+
+(being your prakAra (attribute))  
+nI thAnE – appear to be you;
+
+(hence)  
+vaNangum – to worship  
+ARu aRiyEn – don’t know any doer or faculties (senses)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa is having greatness of giving joy to all entities, by being close with his dear consort and engaging in amazing activities; he is having the qualities which are always tormenting me who is having powerful sins to not be united in that manner; he is having garudAzhwAn who is like death for powerful asuras who will perish on seeing him \[garuda\], as his flag; oh one who is resting on the mattress of AdhiSEshan who is having very expansive thousand hoods, in milk ocean! I and my senses in the form of mind, speech and body appear to be you \[your attributes\]; hence I don’t know any doer or faculties to worship you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNandha pErAyA mAyaththAl* – Oh great krishNa who embraced nappinnaip pirAtti’s shoulders with great desire! \[greatness\] Cowherd qualities are much greater in krishNa than in nappinnaip pirAtti.
+- *muzhudhum val vinaiyEnai IrginRa guNangaLai udaiyAy* – Oh one who is having all the qualities which torment me, unlike some qualities tormenting and other qualities helping me to sustain myself! The reason for the torment is due to those being your qualities and the recipient being me,
+- *val vinaiyEn* – While some \[like ANdAL who said in nAchchiyAr thirumozhi 8.3 “*en gOvindhan guNam pAdi … Avi kAththiruppEnE*” (I will sing about my gOvindha’s qualities and sustain myself)\] sustain themselves by his qualities, I am having sins to have those qualities torment me.
+- *IrginRa* – They not only harm me; wound caused by arrow can be healed by applying medicine, but there is no remedy for the disease caused by his qualities.
+- *asurar van kaiyar kURRamE* – Oh one who is like death personified for the most prideful asuras similar to most cruel persons praying for a little bit of water from someone who is more cruel than they are!
+- *kodiya puL uyarththAy* – Oh one who has garudAzhwAn who will destroy the enemies on being seen by them, as your flag! To destroy the enemies, emperumAn is not needed; mere sighting of his flag by them will lead to their destruction.
+- *paNangaL …* – thiruvananthAzhwAn is having expanded hoods due to coming in contact with emperumAn, is having many heads to release his internal bliss of enjoying emperumAn, and is having vast space to let sarvESvaran and his divine consorts to enjoy freely; oh one who is having such AdhiSEsha as your mattress!
+- *pARkadal sErppA* – Oh one who is resting in the milk ocean to hear the cries of your devotees!
+- *vaNangum ARu aRiyEn* – I don’t know any means to perform a kinchithkAram (small service) to you who are ahead in giving protection to me by descending from paramapadham to kshIrAbdhi.
+
+emperumAn asks “How can you say that you don’t know the means? You have mind, speech and body, and you who are the abode for them, are there; why can’t you worship me?” AzhwAr says
+
+- *manamum …* – There should be a heart, speech and act which exist for me; there should be an I, who exist for me; but everything is at your disposal. I have the desire to worship you, but do not know the means.
+</details>
 </details>
 </details>

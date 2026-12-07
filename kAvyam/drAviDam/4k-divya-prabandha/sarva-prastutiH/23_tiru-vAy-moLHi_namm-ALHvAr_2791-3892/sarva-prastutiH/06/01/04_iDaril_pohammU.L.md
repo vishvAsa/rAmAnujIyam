@@ -1,7 +1,6 @@
 +++
 title = "०४ इडरिल् पोहम्मूऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४६ - ०४</summary>
 
 इडरिल् पोगम् मूऴ्गि यिणैन्दाडुम् मडवऩ्ऩङ्गाळ्,  
@@ -14,7 +13,7 @@ title = "०४ इडरिल् पोहम्मूऴ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दुःख-रहित-भोगे निमज्ज्य मिलित्वा सञ्चरन्तो मुग्ध-हंसाः, विच्छेद-रहित-वेद-घोष-घोषिते शीतल-तिरुवण्वण्डूरि । समुद्र-सदृश-विग्रहम् उपकारकं कृष्णं दीर्घ-व्यामोहं दृष्ट्वा, शरीरे [[शिथिलंका|शिथिलैका]] द्रवतीति [[विज्ञाप- यतां|विज्ञापयताम्]] ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ who suffers and melts with love for him:”
 अगलिकॆय सङ्कटविल्लदॆ, नीरिनल्लि मुळुगि कूडिकॊण्डु भोगवन्नु अनुभविसुव \(आनन्दिसुव\) सुन्दरवाद हंसपक्षिगळे, ऎडॆबिडदन्तॆ वेदघोषवु मॊळगुत्तिरुव तम्पाद तिरुवण् वण्डूरिनल्लि नॆलसिरुव कडलिनन्तॆ देहकान्तियुळ्ळ अत्याकर्षकनाद सर्वेश्वरनन्नु कण्डु, देहवन्नु कृशगॊळिसि ऒब्बळु करगिहोगुत्तिद्दाळॆ ऎम्बुदन्नु ज्ञापकॊडि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हंसा ! दुःखम् ऋते युतास् सुख-चराः ! भव्याश् च भोगाम्बुधौ
 मग्नास् सन्तत-वेद-घोष-मुखर-श्री-भृङ्ग-पुर्यां स्थितम् ।
@@ -93,13 +92,13 @@ Vedic chantings and report, ‘Here’s a woman dwindling down’.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन हंसान् प्रति, श्लथत्-सन्धि-बन्ध-शरीरा शिथिली-भवतीति वदतेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 दुःख-रहित-भोगे निमज्ज्य - विश्लेष-गन्ध-शून्ये संश्लेष-रसे ऽवगाह्य । वयं कृत-प्रकारेण कुर्मः, एवं तिष्ठतो ऽपि (रा॰ यु॰ ११६.३) [^12_1_2] पश्याम्ः किल लोके । भोगोपक्रमे विश्लेषो जातः किल स्वस्याः । गृहे माता-पित्रोः पारतन्त्र्येण भवितव्यम्, देश-विचारः कर्तव्य इत्यन्यपरतायाः सर्वस्या निवृत्तये एकान्त-स्थलम् अन्विष्य भोगार्थ गमने कृते, तत्र रावण आगत्य [[प्रकटीब- भूव|प्रकटी-बभूव]] स्वस्याः; [[तन्नास्त्येतेषाम्|तन् नास्त्य् एतेषाम्]] । दुःख-रहित-भोगे निमज्ज्य - संश्लेष-मनोरथं कुर्वाणाया मम यथा विश्लेषे पर्यवसानं जातं तथा ऽत्र न जातं स किल महाँल्लाभः । निमज्ज्य - तलं न जानत्य् एतावत्-पर्यन्तम् । मिलित्वा सञ्चरन्तो मुग्ध-हंसाः - एकत्रानन्दः[^12_3], एकत्र[^12_4] क्लेश इत्यत्र नास्ति । एकस्येच्छयैकं [[पादमुद्धतुं|पादम् उद्धर्तुं]] सन्नद्धं तिष्ठति । मुग्ध-हंसाः - एकस्याभिधीयमानः स्वभाव उभयोरपि विद्यते । अत्र मौग्ध्यं स्त्रिया एव भवति, तथाप्य् उभयोर् अपि समानम् उच्यते -- संश्लेष-प्रयुक्तं शैथिल्यम् उभयोर् अपि तुल्यम् । विच्छेद-रहित-वेद-घोष-घोषिते - अविच्छिन्नाध्ययनः खल्वयं ग्रामस् तिष्ठति; जनक-कुलं किलाध्येतृ-शून्यं[^12_5] तिष्ठति । 'कर्मणैव हि' (गी॰ ३.२०) इत्युच्यते किल । घोषिते - अन्यत् [[अन्यत्किचिच्चिह्न|किञ्चिच्-चिह्नं]] वक्तव्यं किम् ? निर्गमने कृते वेद-घोषो मार्गं सूचयति किल । वेद-मार्गानुसारिणः खलु यूयम् । समुद्र-सदृश-विग्रहम् उपकारकम् -- समुद्रवच्-छ्रमहर-विग्रहवन्तम् तं विग्रहं नीचैः [[नीचैः स्थित्वाऽस्याः|स्थित्वा ऽस्याः]] पूर्ण-भोजनं कृत्वा भोजयित्वा पुनश् च 'किमपि न कृतं मये' ति व्यामोह-वन्तम् । यद्वा, शीत्लं विग्रहं भव्य-वत् स्थित्वा भोजयित्वा इदानीम् अलभ्यतया स्थितम् । तदा च स्वस्याभिलाषेण न कृतवान् किञ्चिद् एतन्नाशायाकरोत्; तदा ऽभिलाषवान् स्थितश् चेद् इदानीम् अपि नाभिलषेत किम् ? । शरीरे शिथिला - 'मनसि किञ्चिद् दुःखं जातम् इत्येतावद्-अवस्था चेत्, शरीरे किञ्चिच्छैथिल्यागमनात् प्राग् एव गत्वा स्व-वशे कुर्मः' इति न वर्तितव्यम् । शरीरे शिथिला - प्रत्येकं चैतन्य-प्राप्त्या नाश-योग्यं किल शरीरम् । तेन शरीरेण परिष्वङ्गं प्राप्य विश्लेषं प्राप्तेनानेन शरीरेण जीवनं दुर्लभम् इति स्वयमेव जानाति किल । एका 'अमुक-वने हरिणी पतिता क्लिश्यती' त्यभिहिते शरं विसृष्टवतो हस्तो विद्यात् किल । एका द्रवति -- प्रतिकोटेर् इदं नास्तीति ज्ञापयत । विज्ञापयत -- स्वेन विस्मृताम् इमां स्मारयत । ज्ञान-शून्यो ज्ञापनीयः । अज्ञानां ज्ञापनं हंसस्यैव कृत्यं किल; प्राग् अपि महान्धकारस्य वर्ण-नाशो यथा स्यात् तथा हंसो भूत्वा दुर्लभ-वेदान् उत्पादितवान् । एका द्रवतीति विज्ञापयत -- एकया ऽनुभाव्यः क्लेशः किम् इति वदत ॥ ४ ॥
 
@@ -111,7 +110,7 @@ Vedic chantings and report, ‘Here’s a woman dwindling down’.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ' एक नायिका शिथिल शरीरवाली हो गयी है' यह सन्देश, मेरे स्वामी को सुना देना; यह बात, हंसो के प्रति कही जा रही है ।
 
@@ -170,5 +169,96 @@ Vedic chantings and report, ‘Here’s a woman dwindling down’.
 Addressing the swans who always move in strength and have never, therefore, known the pangs of separation from each other, the Nāyakī asks them to go to Tiruvaṇvaṇṭūr and tell her Lord that here, at this end, is a woman languishing miserably, due to separation from Him.
 
 The swans, immersed in joy and flocking together, denote those in incessant communion with the Lord, speaking the same language (*i.e*.) the language of rapturous devotion, as the Āḻvārs did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki tells some swans “Tell emperumAn who is mercifully residing in thiruvaNvaNdUr that here is a woman who has become weakened seeing him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends some swans towards emperumAn who is very beautiful and is obedient towards his devotees.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+idar – thought/talk about separation  
+il – not having  
+bOgam – enjoyment  
+mUzhgi – immersed  
+iNaindhu – without separation  
+Adum – to roam around  
+madam – obedient towards each other  
+annagAL – Oh swans!  
+vidal – break  
+il – not having  
+vEdha oli – chants of vEdham  
+muzhangum – resounding  
+thaN – invigorating  
+thiruvaNvaNdUr – residing in thiruvaNvaNdUr  
+kadal – attractive like ocean  
+mEni – form  
+pirAn – as the one who presents me  
+kaNNanai – being obedient towards me  
+nedu – covering the limits of such obedience  
+mAlai – the very great lord  
+kaNdu – on seeing  
+oruththi – a unique woman  
+udalam – her body  
+naindhu – weakened  
+urugum – melt  
+enRu – that  
+uNarththumin – inform him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who are immersed in enjoyment without any thought/talk about separation, to roam around without separation! emperumAn is the one who is residing in the invigorating thiruvaNvaNdUr where resounding chants of vEdham are heard; he is having attractive ocean like form and presents me such form; he is obedient towards me and is the very great lord where his greatness covers the limits of such obedience; on seeing such emperumAn, inform him that a unique woman is having her body weakened and is melting \[in separation from him\]. By this, it is implied that the mutual comfort of the gatakas (AchAryas) and their mutual respectful dealings are to be desired \[by us\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idaril bOgam mUzhgi* – Immersed in the joy of union without any smell of separation. While I do what I do, I am seeing such united couples \[swans\] in this world \[she is amazed that couples remain united unlike she who is separated from her lord\]. She \[sIthA\] got separated right in the beginning of her union with emperumAn. \[sIthA’s plight\] If we remain in the palace, we should be answerable to SrI rAma’s parents; they should listen to the concerns of the citizens; so, they looked out for a secluded place in the forest to avoid all these extraneous activities and there came rAvaNa \[to separate her from him\]; no such worries exist for the swans.
+- *idaril bOgam mUzhgi* – They are not suffering my fate of seeking for union and ending up with separation.
+- *mUzhgi* – The enjoyment is still unending \[present tense\].
+- *iNaindhu Adum mada annangAL* – This is unlike the situation where one is enjoying while the other is suffering. Their hearts are so much in sync that one swan’s thought is perfectly followed by the other.
+- *mada annangAL* – The obedience/humility which is explained for one is applicable for the other too. Usually, obedience/humility is attributed to the female swan only; but here it is explained for both male and female swans, due to the involvement in the union matching for both of them.
+- *vidalil vEdha oli muzhangum* – This town \[where I am\] is not having recitals of vEdham \[unlike thiruvaNvaNdUr where there is constant recitals of vEdham happening\]. The clan of janaka is where there is no one present to recite vEdham. SrI bhagavath gIthA 3.20 “*karmaNaiva hi*” (only through karma yOga) \[Even such righteous town has become devoid of chanting of vEdham\].
+- *muzhangum* – Do we need any other landmark to identify thiruvaNvaNdUr? Would we not be guided by the resounding chants of vEdham? And aren’t you all vEdhamArga anusAri (followers of the path of vEdham)?
+- *kadal mEnip pirAn* – One who is having invigorating form like that of an ocean, fully presenting it to us for our enjoyment, and further having great love thinking “I have not done anything for them”. Alternative explanation \[bhattar‘s view\] – initially letting us enjoy his cool form like an obedient person \[manifesting simplicity\] and now being unreachable \[manifesting supremacy\]. Even back then, he did not unite with me for my pleasure, but only to capture me; had he united with me for my pleasure back then, would he not want to do it still?
+- *udalam naindhu* – Tell him – Don’t wait thinking “She may be affected emotionally; but I will help her before it affects her body”.
+- *udalam naindhu* – This body is capable of weakening part by part \[as seen in thiruvAimozhi 3.8 “*mudiyAnE*“\]. emperumAn himself will know that parAnguSa nAyaki who united with him with that body, cannot sustain in separation with that same body.
+- *oruththi* – \[not specifically named\] If informed “this doe is hurt being shot in this forest”, the hunter who shot the arrow will know \[similarly, emperumAn will know if you just tell him “a woman”\].
+- *oruththi urugum* – Just inform that he does not have the same emotions like her.
+- *uNarththuminE* – Remind him that he has forgotten her. Those who are unaware \[emperumAn\] should be made aware. It is the duty of the swan to bring awareness \[emperumAn, in hamsAvathAram awakened everyone through vEdham\]; even previously he did that as said in periya thirumozhi 5.7.3 “*piRangiruL niRam keda orunAL annamAy anRangarumaRai payandhAn*” (emperumAn bestowed the great vEdham to eliminate the darkness).
+- *oruththi urugum enRu uNarththuminE* – Inform him that this is the suffering of one woman.
+</details>
 </details>
 </details>

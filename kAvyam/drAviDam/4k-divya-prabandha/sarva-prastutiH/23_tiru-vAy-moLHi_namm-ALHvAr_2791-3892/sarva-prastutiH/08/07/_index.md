@@ -1,10 +1,9 @@
 +++
 title = "+०७ इरुत्तुं वियन्दॆन्नै"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 चित्तं स्वकीयम् इतम् आदरतः प्रयत्नात्
 स्वस्माच् च तीव्र-तरम् अस्य विभुं प्रपश्यन् ।
@@ -12,7 +11,7 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 चित्त-स्थिताव् अथ महान्तम् अवाप्य मोदम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा
 </details>
@@ -37,7 +36,7 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 एतद्दशके फलस्य कृषिकरण-प्रकारः पूर्वं सर्वम्; उपर्य् अस्य फलस्य वृत्तिर् भवति[^7_0_1] । अस्मिन् दशके क्रियते किम् ? इति चेत्, स्वेनानादिकालं बुद्धि-पूर्वकं कृतानि प्रातिकूल्यानि कार्त्स्न्येन विस्मृत्य, आनुकूल्योत्पत्त्य् अनन्तरं प्रामादिकतया जातान्य् अनवलोक्य, स्वस्य फलाय स्वयम् एव यत्नं कृत्वा, स्वस्योत्पन्नो ऽवसादो यथा निवर्तेत तथा संश्लेषं कृत्वा, इदम् अप्य् अस्योपाकरवम् इति स्थितिं विना स्वफलम् अनुसन्दधानस्य प्रकारम् अनुसन्धाय,
 > "स्वयम् एवार्थी सन् स्वफलम् इत्य् आगत्य संश्लेषं कृतवन्तं वयम् अर्थिनो भूत्वा ऽऽक्रोशाम इति किम् अकुर्म"
@@ -60,7 +59,7 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 इस दशक में श्रीशठकोप सूरि अपनी इच्छानुसार परिपूर्ण भगवदनु- भव प्राप्त कर परमानन्द के भागी बनते हैं । सहस्रगीति में अब तक किया गया सारा प्रयत्न, इस दशक में प्राप्त होने वाले फल के लिये कृषि करने का प्रकार या उपाय था । आगे के दशकों में तो इस फल की व्याप्ति या अनुवर्तन ही चलता रहता है । इस दशक में क्या किया जाता है ? इस जिज्ञासा पर व्याख्यानकर्ता बता रहे हैं । आल्वार विचार करने लगे कि - सर्वेश्वर ने मेरे द्वारा अनादि काल से बुद्धिपूर्वक अर्थात् जानकर किये हुए प्रतिकूल कर्मों को पूर्णरूप से भूलकर, तथा भग- बत्समाश्रयण के पश्चात् प्रमादवश उत्पन्न दुष्कर्मों की ओर ध्यान न देकर मेरे अभिमत फल के लिए स्वयं ही यत्न कर, मेरा दुःख जिस प्रकार दूर हो जाय उस प्रकार आकर आलिंगन किया - मुझे गले लगाया, इस पर भी 'इनका मैंने उपकार किया' ऐसा न मानकर उन्होंने इसे अपना प्रयोजन समझा । ऐसे प्रभु के स्वभाव का अनुसन्धान कर “स्वयम् अपेक्षावान् हो तथा अपना प्रयोजन मान करके आकर मुझे हृदय से लगाने वाले प्रभु को मैं याचक बनकर पुकार रहा था, यह मैंने क्या किया ?" यह विचार कर आल्वार अत्यन्त लज्जित हुए । इसके बाद "अहो ! एक संसारी चेतन के विषय में सर्वेश्वर के द्वारा किया जाने वाला कृपा- फल इस प्रकार का है' यह चिन्तन कर वे प्रभु के स्वभाव से विद्ध हो गये । यहाँ पर दो उदाहरण प्रस्तुत हैं । [१] जिस प्रकार रावण का अनुज बनकर जन्म लेने वाला मैं क्या रघुकुल में उत्पन्न श्रीराम का सेवक होकर उनकी गोष्ठी में प्रवेश पा सकूंगा ? इस प्रकार विचार सागर में निमग्न विभीषणजी को भगवान् राम ने बुलाकर जब उन्हें अभय प्रदान किया, तब 'अहो ! प्रभु ने मुझे इस प्रकार स्वीकार किया' यह अनुसन्धान कर उनका वह सन्ताप न जाने कहाँ चला गया और कटे हुए वृक्ष के समान, साथ में आये हुए चार मन्त्रियों के साथ श्रीचरणों में गिरकर नतमस्तक हो गये । [२] जिस प्रकार श्रीराम के गुणों के प्रचार से विहीन अशोक वाटिका में हनुमानजी पहुंचे और श्रीजानकीजी का जीवन रक्षक रामनाम का संकीर्तन करने लगे, तब माँ को सुनने पर भी पहले असम्भव प्रतीत हुआ । वे विचार करने लगीं क्या यह प्रत्यक्ष ध्वनि सत्य है ? या मन का मोह मात्र है ? अथवा वायु का संचार है ? या उन्माद से उत्पन्न विकार है ? अथवा केवल मृगतृष्णा है ? । इस तरह शङ्का करके 'आगे उपस्थित होकर यह बानर वचन को बोल रहा है, इसे सुनकर मुझे रोमाञ्च हो रहा है, अतः यह सत्य ही हो सकता है' इस निष्कर्ष पर पहुँच कर श्रीजनकनन्दिनी अतिशय हर्षित होती हैं । उसी प्रकार आल्वार भी ' भ्रम, स्वप्न आदि में से कोई एक होगा' ऐसी शङ्का करके 'नहीं-नहीं, यह तो सत्य है' ऐसा निश्चय होने पर, 'अहो ! यह प्रभु का कैसा आश्रितपारतन्त्र्य है ? कैसा विलक्षण स्वभाव है' इस प्रकार भगवान् के गुणों का अनुसन्धान करके प्रसन्न होते हैं ।
 
@@ -72,5 +71,54 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 The bliss enjoyed by the Āḻvār in this decad, stands on a pedestal of its own. It can even be asserted that there is no comparable decad in the whole hymnal.
 
 When one pauses and ponders which indeed is the greater of the two pulls, namely, the Lord’s effort to get at the Āḻvār and the Āḻvār’s desire to get at Him, it will be seen that the Lord exerts the greater, naturally, the stronger pull, His desire to get at the subject, His coveted belonging, being supreme. Did He not declare, in His ‘Song Celestial’, that the gnostic, who knows Him truly, is undoubtedly responsible for His very existence and that it is very hard to find a truly discerning devotee who looks upon Him as everything, the highest goal, the Sole Means, Father, Mother, Friend. Refuge, Resting place etc.? It is, therefore, abundantly clear that the Lord considers it His greatest gain to reclaim a Jīva (individual soul) and, to this end, He goes on preparing the ground, all the time. His intense longing to get at the individual Soul is virtually the copper plate, establishing His right of ownership over the subject, sought to be reclaimed. And, therefore, the Lord mingles with the Āḻvār with such an inordinate longing. Noticing this, the Āḻvār realises with a stinging sense of shame that he had tried to reverse the role by begging of the Lord for his redemption overlooking the fact that it was the Lord who was all along been the supplicant for the Āḻvār’s love unto Hirn. The Āḻvār acknowledges in this decad with great feeling the enormous love bestowed by the Lord on the individual Soul, as the indefatigable cultivator of God-love in the latter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the seventh decad, AzhwAr observed sarvESvaran who was residing in thirukkadiththAnam, entering into his divine heart to eliminate all the hurdles and mercifully reside fully there, and highlighted the following aspects:
+
+1.  his entering as a seeker 2.  his ability to eliminate the hurdles 3.  the elimination of ignorance and darkness 4.  his very radiant divine form which is the cause for such elimination 5.  his firm presence 6.  the beauty acquired due to that 7.  the great enjoyability of such beauty 8.  his unconditional favouring 9.  the thought of such great favouring 10. his eternal enjoyability
+
+AzhwAr meditated upon these aspects, and became blissful in this thinking about such sarvESvaran entering his divine heart and remaining there with great love, and started doubting “Is this hallucination? Is this a form of illusion?” and then attained clarity thinking “emperumAn would not do this to me” and then became greatly blissful thinking “What an amazing favour done by emperumAn!”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In this decad, up to here, the efforts for the result was explained and from now on, the protection/enhancement for the result is highlighted. What is being done in this decad? emperumAn forgets all the intentional, unfavourable acts of AzhwAr since time immemorial, ignores unintentional mistakes done by AzhwAr after becoming favourable towards him, puts efforts for his own benefit, united with AzhwAr to eliminate his own suffering in separation, considers that as a favour for self instead of doing it as a favour for AzhwAr; AzhwAr thinks about all of these and feels shy thinking “What did we do by seeking emperumAn who himself became the seeker and united with me as if it is for his benefit?”; AzhwAr becomes blissful thinking “What an amazing pursuit by sarvESvaran towards a samsAri chEthana (bound soul like me)!”
+
+\[some examples are cited here\]
+
+As said in SrI rAmAyaNam yudhdha kANdam 19.1 “*rAghavENAbhayE dhaththE sannathOrAvaNAnuja:*” (as SrI rAma gave his protection, rAvaNa’s brother vibhIshaNa worshipped him), SrI vibhIshaNAzhwAn who was wondering “Will I, who am born as younger brother of rAvaNa, become a servant of the descendants of raghu vamSam?” when heard about the invitation of perumAL (SrI rAma) to come in, felt “Is SrI rAma mercifully accepting me! What happened to the inferior nature of being born as the younger brother of rAvaNa?” and fell at the divine feet of SrI rAma like an uprooted tree, along with the four rAkshasas who accompanied him and became very grateful to perumAL.
+
+thiruvadi (hanuman) entered aSOka vanam where SrI rAma’s qualities were not discussed/enjoyed, and performed rAma nAma sankIrthanam to sustain sIthAp pirAtti as said in SrI rAmAyaNam sundhara kANdam 31.1 “*samSravE madhuram vAkhyam*” (words that are sweet to hear), pirAtti thought “This is not heard in this place; is this caused by bewilderment? Is this caused by the wind? Is this the hallucination which occurs for those who are in separation? Or is it a mirage?” and doubted in many ways as said in SrI rAmAyaNam sundhara kANdam 34.23 “*kinnusyAth chiththa mOhOyam bhavAth vAtha gathithviyam \| unmAdhajO vikArOvA syAdhiyam mrugathrushNikA \|\|*“; SrI janakarAja’s divine daughter then acquired clarity thinking “he is speaking to me standing in front of me; hearing this, we are also acquiring emotions; hence, this must be true”.
+
+Similar to these incidents, AzhwAr too doubted thinking “this must be my hallucination or dream” and then acquired clarity realising “no it is not hallucination or dream; it is the truth” and became pleased thinking “emperumAn caused adhvEsham (not having hatred), created Abhimukhyam (being favourable) in me, and made me unable to sustain without him and is mingling with me freely ignoring his own supremacy! What an obedience towards his devotees! What a simplicity!” and becomes blissful meditating upon his qualities.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

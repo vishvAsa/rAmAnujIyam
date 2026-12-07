@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्डोम् कण्डोम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४५ - ०२</summary>
 
 कण्डो म् कण्डो म् कण्डो म्  
@@ -18,7 +17,7 @@ title = "०२ कण्डोम् कण्डोम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अपश्यामापश्यामापश्याम नेत्रप्रियाण्य् अपश्याम, दासाः सर्वे आगच्छत प्रणम्य प्रणम्य स्थित्वा कोलाहलं कुर्मः ।  
 भ्रमर-पूर्ण-शीतल-सुन्दर-तुलसीकस्य माधवस्य भूतानि भूम्याम्, रागान् गीत्वा स्थित्वा [[नतित्वा|नर्तित्वा]] व्याप्य संचरन्ति ॥ २ ॥
@@ -38,7 +37,7 @@ O devotees, come, all of you: Worship, worship!”
 कण्डॆवु कण्डॆवु कण्डॆवु. कण्णिगॆ प्रियवादद्दन्नु कण्डॆवु. भक्तरे ऎल्लरू बन्नि. नमस्करिसि, पूजिसि, निन्तु, प्रार्थिसोण. दुम्बिगळु तुम्बिरुव तम्पाद सॊगसाद तुलसिय हारवन्नु धरिसिदवनाद माधवन भक्तरु \(भागवतरु\) भूमिय मेलॆ हाडुगळन्नु हाडि, निन्तु नलिदाडि, ऎल्लॆल्लू हरडिकॊण्डु, सञ्चरिसुत्तिद्दारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्टं दृष्टम् इहाक्षि-भोग्यम् अमितं दृष्टं च दृष्टं पुनः
 दासा ! यूयम् इहाभियात सकलाः स्थित्वा [[स्तवामानताः|??]] ।
@@ -99,13 +98,13 @@ Ye, pious men, revere them we shall and revel to our heart’s fill.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 श्रीवैष्णव-समृद्धीम् अनुभवितुम् अनुकूलाः सर्वे आगच्छतेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 अपश्यामेत्यादि - दर्शनं लब्धवन्तः । प्रीतिप्रकर्षेण - बहुवारम् आह । नेत्र-प्रियाण्य् अपश्याम - "क्रूरं लोकं मा प्रदर्शय" (स॰ ४.६.७) इत्य् अभागवत-दर्शन-ज-क्लेशो यथा निवर्तेत, तथा ऽस्मन्-नेत्रस्य भोग्यभूतं भागवत-समुदायम् अपश्याम । दासाः [[सर्व|सर्वे]] आगच्छत - भागवत-विषये चपलाः "महापुरुषस्य नामाभ्यस्यतो महतः कदापि विश्लेष्टुं न शक्नोमी" (पेरियतिरु॰ मो॰ ७.४.४) इति स्थिताः सर्वे संघीभवत । "आगच्छत" इति वदति कस्मै प्रयोजनाय ? इति चेत्, प्रणम्य प्रणम्य स्थित्वा कोलाहलं कुर्मः - प्रयोजनस्य प्रयोजनं[^2_2_3_v] मृग्यं किम् ? हस्ते किल प्रयोजनम् । वीप्सया स एव प्रयोजनम् इत्य् उच्यते । कोलाहलं कुर्मः - सहर्ष-कोलाहलं कुर्मः । भ्रमरपूर्णेत्यादि - भ्रमरैर् अविरतम् आक्रान्ता छविमती तुलसीमाला यस्य तस्य; श्रियः पतित्वेन प्रयुक्तेनोत्कर्षेण युक्तस्य तस्य श्रियः पतित्वेनालंकारेण च जिताः श्रीवैष्णवाः "उज्ज्वलाग्रहस्तवलयायां श्रियि त्वयि चैव" (स॰ ४.६.१०) इत्य् उक्ताद् देशाद् भिन्नायाम्, विरुद्धायां भूमौ परप्रेरणां विना स्वप्रीतेर् [[स्वप्रीतेनिस्सरणरूपत्वेन|निस्सरण-रूपत्वेन]], रागाधिकं स्वयमेव [[गोत्वा|गीत्वा]], तेनैकत्र स्थातुम् अशक्ता नर्तित्वा, व्याप्य संचरन्ति । अपश्यामापश्यामापश्याम नेत्रप्रियाण्य् अपश्याम दासाः सर्वे आगच्छत प्रणम्य प्रणम्य स्थित्वा कोलाहलं कुर्मः ॥ २ ॥
 
@@ -115,7 +114,7 @@ Ye, pious men, revere them we shall and revel to our heart’s fill.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे भगवद्भक्तजन ! आप लोग सभी इस श्रीवैष्णव समृद्धि को देखने के लिये आ जाओ; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,91 @@ Ye, pious men, revere them we shall and revel to our heart’s fill.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the exuberance of his joy, the Āḻvār beckons like-minded devotees to come and enjoy this grand gathering of Śrī Vaiṣṇavas. This is in dire contrast to the unsightly world from which he wanted to be removed earlier (4-9). The eyes prove their real worth, only when they behold such pious gatherings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, seeing the abundance of SrIvaishNavas, AzhwAr says “All those who are favourable! please come to enjoy this prosperity”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, seeing bhAgavathas who are enjoying sarvESvaran’s qualities such as Sriyapathithvam (being the lord of SrI mahAlakshmi) etc which highlight his supremacy, AzhwAr is calling out to the favourable ones saying “Come and perform mangaLASAsanam”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – by beetles  
+Ar – fully  
+thaN am – having freshness  
+thuzhAyAn – wearing thiruththuzhAy (thuLasi) garland  
+mA – for lakshmi who enjoys such beauty  
+dhavan – for sarvESvara who is the beloved lord  
+bUdhangaL – servitors  
+maN mEl – on this earth (which does not have anyone qualified to enjoy such aspect)
+
+(having enjoyed such experience)  
+paN thAn – to have abundance of tune  
+ninRu – stood  
+pAdi – sang  
+Adi – danced (out of overwhelming love)  
+parandhu – spreading out everywhere  
+thiriginRana – engaged.  
+kaNNukku – for our eyes  
+iniyana – pleasing prosperity \[of SrIvaishNavas and their activities\]  
+kaNdOm – we have seen;  
+kaNdOm kaNdOm kaNdOm – Not just seeing once but got to enjoy repeatedly as said thrice in “*aham annAdha:*“\[jIvAthmA imploring emperumAn in SrIvaikuNtam to enjoy him repeatedly\],  
+thozhudhu thozhudhu – being overwhelmed with love, engaging in continuous worship  
+ninRu – stood  
+Arththum – engaged in joyful celebrations;  
+thoNdIr – Oh those who are favourable towards bhagavAn and bhAgavathas!
+
+(without losing this enjoyable aspect)  
+elleerum – all of you  
+vArIr – please come
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The servitors of sarvESvaran who is the beloved lord of lakshmI, and who is wearing fresh thiruththuzhAy (thuLasi) garland which is filled with beetles, stood on this earth and sang to increase the tune, danced and engaged in such activities by spreading out everywhere. We have seen this prosperity which is pleasing to the eyes; not just seeing once but got to enjoy repeatedly as said thrice in “*aham annAdha:*“, being overwhelmed with love, engaging in continuous worship, and stood engaged in joyful celebrations. Oh those who are favourable towards bhagavAn and bhAgavathas! All of you, please come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdOm* … – We have seen. Out of overwhelming love, AzhwAr is repeating it multiple times.
+- *kaNNuku iniyana kaNdOm* – To eliminate all the pain of seeing abhAgavathas (those who are not bhAgavathas) as said in thiruvAimozhi 4.9.7 “*kodu ulagam kAttEl*” (don’t show me this cruel material realm), we have seen the assembly of bhAgavathas.
+- *thoNdIr elleerum vArIr* – All of you who are interested in bhAgavatha vishayam (matters related to bhAgavathas) who are described in periya thirumozhi 7.4.4 “*pErALan pErOdhum periyOrai orukAlum pirigilEn*” (I will never separate even for a moment, from those great persons who recite the divine names of sarvESvaran) assemble in groups here.
+
+When asked “What is the purpose of inviting them?”, AzhwAr says,
+
+- *thozhudhu thozhudhu ninRu Arththum* – Should we seek a goal for the goal? The goal is right there \[worshipping in itself is the goal\]. By repetition, it is confirmed that that \[thozhudhu – worship\] itself is the goal. Arththum – will joyfully celebrate.
+- *vaNdAr* … – emperumAn is having fresh thuLasi garland which retains the beetles always, and is having greatness due to being Sriya:pathi (lord of SrI mahAlakshmi). SrIvaishNavas who are captivated by such decoration and Sriya:pathithvam, in this material realm (which is inimical to enjoying bhagavAn) instead of in paramapadham which is said as in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE*” (only you and SrI mahAlkshmi who has thin waist), instead of being triggered by others but releasing their loving experience, themselves singing with great tunes, which make them dance and they spread out everywhere.
+</details>
 </details>
 </details>

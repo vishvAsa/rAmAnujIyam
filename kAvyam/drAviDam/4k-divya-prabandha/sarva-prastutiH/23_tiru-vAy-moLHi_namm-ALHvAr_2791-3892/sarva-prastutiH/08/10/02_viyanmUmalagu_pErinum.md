@@ -1,7 +1,6 @@
 +++
 title = "०२ वियन्मूमलगु पॆरिनुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६३ - ०२</summary>
 
 वियन्मूमलगु पॆरिनुम् पोय् तानेतानेयानालुम्  
@@ -14,7 +13,7 @@ title = "०२ वियन्मूमलगु पॆरिनुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विस्मयनीय-त्रिलोकी-लाभे ऽपि गत्वा स्वयं स्वयम् एव भवेच् चेद् अपि वर्षन्-मेघ-सदृश-श्री-विग्रहस्य स्वामिनो ग्रथित-पुष्पवद् वीर-कटकवच् चरणयोर् अधः।  
 स्वयम् एव दास्ये स्थिरं तिष्ठतां श्रीचरणौ सेवित्वाऽस्मिँल् लोके, फलं सुखम् अहं प्राप्तः सदृशः किं पापिष्ठस्य मम ॥२॥
@@ -37,7 +36,7 @@ How could I get their good fortune in this birth?
 मळॆ सुरिसुव मोडद बण्णदवनाद स्वामिय पुष्पगळिन्दलू, वीरकडगदिन्दलू, अलङ्क रिसल्पट्ट दिव्यपादगळ अडियल्लि, अमगळन्ने परिपूर्णवाद प्रयोजन, पुरुषार्थवॆन्दु भाविसि परिपूर्णवागि कैङ्कर्यवन्नु माडिकॊण्डिरुव भक्तरन्नु नमस्करिसि, ई जन्मदल्ले पापियाद नानु आनन्दवन्नु हॊन्दिद्देनॆ. ई आनन्दक्कॆ समनागि, मूरुलोकगळ ऐश्वर्यवन्नु हॊन्दु मदु, इल्ल अथवा विषय सुखगळल्लू प्रापञ्चिक ऐश्वर्यगळल्लि आसॆयन्नु बिट्टु तन्न स्वरूपवन्नु मरॆसुव सम्बन्धगळन्नू तॊरदु केवल आत्मानुभूति ऎम्ब कैवल्यवू ई भक्तर सेवॆयन्नु माडुमदक्कॆ ईडागलारदु” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्रैलोक्ये विस्तृते स्वे ऽप्य् अपगत-तमसि श्रेष्ठ-कैवल्य-सौख्ये
 वर्षाभ्र-श्री-तनोः स्रक्-सुम-कटक-युते स्वामिनः पाद-मूले ।
@@ -85,13 +84,13 @@ Unto the cloud-hued Lord bedecked with lovely flowers and anklet victorious.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 प्राग्-उक्तैश्वर्येणात्मानुभवो मेलयित्वा दत्तो ऽपि भागवत-शेषत्व-रूप-पुरुषार्थेन सदृशो न भवतीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 विस्मयनीय-त्रिलोकी-लाभे ऽपि — विस्मयनीयस्य त्रैलोक्यैश्वर्यस्य ममैकस्यैव स्वाधीनता-करणे ऽपि। गत्वा स्वयं स्वयम् एव भवेच् चेद् अपि — संसार-सम्बन्धे निवृत्ते गत्वा केवलात्मानुभव-करणस्य लाभे ऽपि। स्वयं स्वयम् एव भवेच् चेद् अपीति वीप्साया अयम् अर्थः — संसारे पुत्र-पौत्रादिभिर् जीवतीत्य् एतद् अपि विहाय, परमपदं गत्वा "अहमन्नम् अहमन्नम् अहमन्नम्" (तै॰ भृगु॰ ११) इत्य् आनन्दम् अपि विहाय, केवलं स्वयम् एव भवतीति। वर्षन्नित्यादि — वर्षुक-वलाहकवद्-अवस्थितं श्रीविग्रहं प्रदर्श्य सर्वम् अपि लोकं लेखितवतः, ग्रथित-कुसुमेन वीर-कटकेन च युक्तयोः श्री-चरणयोर् अधः।
 
@@ -103,7 +102,7 @@ Unto the cloud-hued Lord bedecked with lovely flowers and anklet victorious.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वगाथा में वर्णित ऐश्वर्य के साथ आत्मानुभवरूप कैवल्य को मिलाकर मुझे दिया जाय तो भी वह, भागवत शेषत्व के बराबर नहीं हो सकता; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + आश्चर्यमय त्रैलोक्य का ऐश्वर्य मिले, अथवा संसार-सम्बन्ध छूटने पर जाकर केवल आत्मानु- भव रूप पुरुषार्थ भी क्यों न मिले, फिर भी, बरसने वाले मेघ के समान श्रीविग्रह से युक्त सर्वेश्वर के पुष्पमाला और वीरकटक से अलंकृत पादमूल की स्वयंप्रयोजन रूप सेवा में सदा संलग्न रहने वाले भक्तों के श्रीचरणों की सेवा करके इसी लोक में सुखरूप पुरुषार्थ को मैं प्राप्त कर चुका । अतः मुझ पापी की दृष्टि में क्या पूर्वोक्त ऐश्वर्य के साथ [[कंवल्य|कैवल्य]] भी इसके समान हो सकेगा ? (सुस्थिर और अस्थिर अतएव अपुरुषार्थ में न्यूनाधिक्य बताना पड़ा, यही मेरा पाप है ) ॥ २ ॥
@@ -168,5 +167,144 @@ Unto the cloud-hued Lord bedecked with lovely flowers and anklet victorious.
 \(i\) Even the combined gift of vast wealth and the ‘Kaivalya’ state of perennial freedom from bodily ties, cannot equalise the bliss of service at the holy feet of the self-less apostles of the Lord, His hot favourites.
 
 \(ii\) The self-enjoyment, referred to, in the second line, is the ‘Kaivalya’ state, denoted by the phrase in the first line of the original text of this song, “self becoming self”. The self in family bondage, cannot enjoy itself, having to be in the midst of the family members, sharing their weal and woe. If it attained Heaven and partook of the bliss of eternal service unto the Lord, it has to be in the company of the glorious attendants over there and once again, there is no scope for solitary enjoyment of one’s own self. And so, the phrase in question could denote only the ‘Kaivalya’ experience or enjoyment of itself by the emancipated soul, in disembodied state. Although this is an eternal state, the Āḻvār would not regard it as the ultimate value (Puruṣārta) worth coveting, rather, he shuns it all along.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+viyan – huge  
+mU ulagu – the wealth of three worlds  
+peRinum – even if attained  
+pOy – going (without attachment in that)
+
+(having all karmas (puNya and pApa) eliminated)  
+thAnE – being self  
+thAnE – exclusively being self (without enjoying ISvara)  
+AnAlum – if enjoyed  
+puyal – ready to rain  
+mEgam pOl – like cloud (having the quality of being generous towards devotees)  
+thirumEni – having divine form  
+ammAn – sarvESvara’s  
+punai – worn  
+pU – flower  
+kazhal – having anklets of bravery  
+adik kIzh – under the divine feet  
+sayamE – without any other expectation  
+adimai – servitude  
+thalai – in ultimate state  
+ninRAr – those who remained  
+thiru – distinguished  
+thAL – divine feet  
+vaNangi – offering praNAmams (matching that servitude)  
+immaiyE – in this world itself  
+payanE – as result  
+yAn – I  
+peRRadhu – attained  
+inbam – for the bliss  
+pAviyEnukku – for me who has committed sins (of having to highlight the greatness of bhAgavatha SEshathvam over other results)  
+uRumO – would those aiSvarya and kaivalya results fit me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran has rain-cloud like divine form and his divine feet are decorated with flower and anklets of bravery. There are bhAgavathas \[followers of emperumAn\] who are in the ultimate state of servitude to those divine feet, without any expectation. Even If I were to get the huge wealth of three worlds and go on to enjoy exclusively such aiSvaryam and kaivalyam, will these fit me who has committed sins when I offer praNAmams (salutations) to such bhAgavathas? It implies that these \[aiSvaryam and kaivalyam\] are no match for carrying out kainkaryam to bhAgavathas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viyan mU ulagu peRinum* – Even if the astonishing wealth of the three worlds are exclusively given to me.
+- *pOyth thAnE thAnE AnAlum* – Being relieved from bondage in samsAram, and even if exclusively enjoyed the self. Repetition of *thAnE* (self) implies being freed from enjoyment in this samsAram along with the children, grandchildren et al and not enjoying in paramapadham as said in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am the food enjoyed by bhagavAn – repetition implies emphasis), and enjoying self alone.
+- *puyal …* – sarvESvaran enslaved the whole world by showing his divine form which appears like a rain cloud. His divine feet are decorated with flower and anklets of bravery. Implies that emperumAn has such strong relationship that even if he is ugly, he cannot be given up.
+- *sayamE adimai thalai ninRAr* – Those who serve him without any expectations. Alternative explanation – those who serve him in all manners, being won over by his beauty.
+- *sayam* – May mean either svayam (without expectation) or jayam (victorious).
+- *thiruththAL vaNangi* – Even more than attaining AthmA which is greater than body and eternal, a limb of those who are won over by his beauty, is sufficient – says AzhwAr.
+- *immaiyE payanE inbam* – Instead of having to shed the body here and go somewhere else to enjoy, I got the bliss of enjoying in this world itself. I got it already instead of having to perform some sAdhanam (means) and attain it in the future.
+- *uRumO* – Are they \[aiSvaryam and kaivalyam\] comparable to this?
+- *pAviyEnukkE* – I have committed the sin of having to compare the ultimate goal which is eternal and that which cannot even be considered as goal. Since it is not temporary as aiSvaryam, Athma prApthi (kaivalyam) is considered to be eternal purushArtham; but since it does not involve bhagavath vishayam (engaging in bhagavAn), it is considered as apurushArthAm (not a valid goal);.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
+
+*viyan mUvulagu peRinum pOyth thAnE thAnE AnAlum*  
+*puyal mEgam pOl thirumEni ammAn punai pUngazhal adik kIzh*  
+*sayamE adimai thalai ninRAr thiruththAL vaNangi immaiyE*  
+*payanE inbam yAn peRRadhu uRumO pAviyEnukkE?*
+
+sarvESvaran has rain-cloud like divine form and his divine feet are decorated with flower and valorous anklets. There are bhAgavathas \[followers of emperumAn\] who are in the ultimate state of servitude to those divine feet, without any expectation. Even If I were to get the huge wealth of three worlds and go on to enjoy exclusively such aiSvaryam and kaivalyam, will these fit me who has committed sins when I offer praNAmams (salutations) to such bhAgavathas? It implies that these \[aiSvaryam and kaivalyam\] are no match for carrying out kainkaryam to bhAgavathas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। मऴैमेगम्बोले अडियार्गळ् विषयत्तिल् वळ्ळल्दऩ्मैयुडैय सर्वेच्वरऩ् तिरुवडिगळिले अडिमै सॆय्गिऱ पागवदर्गळुक्कु ऐच्वर्योत्तोडु कूडिऩ आत्माऩुबवमुम् ऒप्पऩ्ऱु ऎऩ्गिऱार्।
+
+*वियऩ् मूवुलगु पॆऱिऩुम् पोय्त् ताऩे ताऩे आऩालुम्*  
+*पुयल् मेगम् पोल् तिरुमेऩि अम्माऩ् पुऩै पूङ्गऴल् अडिक् कीऴ्*  
+*सयमे अडिमै तलै निऩ्ऱार् तिरुत्ताळ् वणङ्गि इम्मैये*  
+*पयऩे इऩ्बम् याऩ् पॆऱ्ऱदु उऱुमो पावियेऩुक्के?*
+
+पॆरियदाऩ मूवुलग ऐच्वर्यत्तैप् पॆऱ्ऱालुम्, इदिल् ईडुबाडिल्लामल् तऩ्ऩैत् ताऩे अऩुबविक्कप् पॆऱ्ऱालुम्, मऴैमेगम्बोले तिरुमेऩियैयुडैय सर्वेच्वरऩुडैय पुऩैयप्पट्ट पुष्पङ्गळैयुम् वीरक्कऴलैयुमुडैय तिरुवडिगळिऩ्गीऴे स्वयम्ब्रयोजऩमाय् इरुक्किऱ तॊण्डिऩ् उयर्न्द निलैयिल् इरुप्पवर्गळुडैय उयर्न्ददाऩ तिरुवडिगळै वणङ्गि इन्द लोगत्तिलेये पलऩाग नाऩ् पॆऱ्ऱदाऩ आऩन्दत्तुक्कु इप्पडि वित्यासत्तैच् चॊल्ल वेण्डुम्बडि पाबत्तैप्पण्णिऩ ऎऩक्कु अन्द ऐच्वर्य कैवल्यङ्गळ् सेरुमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ “ ऐश्वर्‍यम्(लौकिक संपत्तु) मत्तु कैवल्यम् (तन्नल्लि ताने आनंदपडुवुदु) इवुगळन्नु जॊतॆयागि पडॆदरू, अवॆरडू भागवत शेषत्वक्कॆ ( भागवतरिगॆ दासनागुवुदु) होलिकॆ माडबहुदे? ई गुरियन्नु नानु तलुपिद्देनॆ.”  
+**वियन् मूवुलगु पॆऱिनुम् पोय् त्तानेतानेयानालुम्,  
+पुयल् मेगम् पोल् तिरुमेनि अम्मान् पुनै पूङ्कऴल् अडिक्कीऴ्,  
+शयमे अडिमै तलै निन्‍ऱार् तिरुत्ताळ् वणङ्गि, इम्मैये  
+पयने इन्बम् यान् पॆऱ्ऱदु उऱुमो पावियेनुक्के॥**  
+सर्वेश्वरनिगॆ नीरु तुंबिद मोडगळ रीतियाद दिव्य रूपविदॆ. अवर दिव्य पादगळु हूविनिंद मत्तु विजयद गॆज्जॆगळिंद अलंकृतवागिदॆ. कॊनॆय हंतवन्नु तलुपिद भागवतरु (ऎंपॆरुमानरन्ने हिंबालिसुववरु) अंतह दिव्य पादगळिगे सेवॆयन्नु सल्लिसुववरु एनू अपेक्षॆयिल्लदॆ. ननगॆ मूरू लोकद अष्टू संपत्तु सिक्करू मत्तु नानु अवुगळन्नु (ऐश्वर्‍य मत्तु कैवल्यगळन्नु) अनुभविसिदरू, नन्नंतह पापवन्नु माडिदवरु अंतह भागवतरिगॆ नमस्कारगळन्नु अर्पिसिदरॆ सूक्तवागुवुदे?  
+इदर अर्थ : ई ऐश्वर्‍य मत्तु कैवल्यगळु भागवतरिगॆ कैंकर्‍यवन्नु माडुव आनंदक्कॆ ऎणॆयागुवुदिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “ऐश्वर्यमु मरियु कैवल्यमु (आत्मानुभवमु) रॆंडिंटिनी कलिपि पॊंदिना कानी, अदि नेनु पॊंदिन भागवत शेषत्वमुतो पोल्चलेमु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
+
+वियन्‌ मूवुलगु पॆऱिनुं पोय्‌ ताने ताने आनालुं  
+पुयल्‌ मेगं पोल्‌ तिरुमेनि अम्मान्‌ पुनै पूंगळल्‌ अडिक्कीळ्  
+शयमे अडिमै तलै निन्ऱार् तिरुत्ताळ्‌ वणंगि इम्मैये  
+पयने इन्नं यान्‌ पॆऱ्ऱदु उऱुमो पावियेनुक्के?
+
+सर्वेश्वरुडु मेघ वर्णमुतो दिव्य स्वरूपान्नि कलिगि उंटाडु. अतडि दिव्य पादालु पुष्पालतो,  विलुवैन कालि अंदॆलतो, कडियालतो अलंकरिंचबडि उंटायि. कॊंदरु भागवतुलु आ दिव्य पादालकु दासुलै निष्काममैन सेव चेसुकुंटू अत्युन्नत स्थितिलो उन्नारु. नेनु मुल्लोकाल संपदनु पॊंदि  अटुवंटि ऐश्वर्यमु मरियु कैवल्यालनु अनुभविंचिना,  अलांटि भागवतुलकु प्रणमामुलु अर्पिंचिनप्पुडु नेनु चेसिन अपराधमुलकु इवि सरिपोवुना? भागवत कैंकार्यानिकि अवि (ऐश्वर्यमु, कैवल्यमु) सरितूगवु अनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

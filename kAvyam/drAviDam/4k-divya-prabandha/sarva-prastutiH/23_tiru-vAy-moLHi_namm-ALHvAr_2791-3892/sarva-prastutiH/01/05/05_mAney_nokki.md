@@ -1,7 +1,6 @@
 +++
 title = "०५ मानेय् नोक्कि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३९ - ०५</summary>
 
 मानेय् नोक्कि मडवाळै मार् विल् कॊण्डा मादवा,  
@@ -37,7 +36,7 @@ that are like flowers that drip with honey:
 जिङ्कॆयन्नु होलुव नोटवुळ्ळवळाद साध्वियन्नु ऎदॆयल्लिरिसिकॊण्डवने, लक्ष्मीपतिये, \(माधवने\) बग्गिद बिल्लिन रीतियल्लिरुववळ गूनॊन्दन्ने नाशपडिसुवन्तॆ नॆट्टगॆ माडिदवने, गोविन्दा, बानॆल्लवू तुम्बिरुव ज्योतिये, इन्द्रनीलमणिय बण्णदवने, मधुसूदना, जेनन्ने सुरिसुवन्तॆ अरळिरुव \(निन्न\) पवित्रपादगळन्नु सेरुवन्तॆ नीनु करुणिसु. नानु कडुपापियल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वक्षस्-स्थापित-मुग्ध-[[रङ्क|रङ्कु]]-नयन-श्रीक ! स्वयं माधव !
 [[त्रैवाद्भुत|??]]-[[वत्रतां|वक्रतां]] तु गुलिका-कोदण्ड-नीत्याहरः ।
@@ -47,8 +46,10 @@ that are like flowers that drip with honey:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-प्रथमशतकम् ।  
-लक्ष्मीं तो मृगलोचनां शुभगुणां धृत्वा स्वयं वक्षसिं श्रीमन् ! चापमिव स्वयं किल हरे ! कुब्जामृजूकृत्य ताम् । गोविन्दो मधुसूदनो मणिनिभस्त्वं ज्योतिषां भास्वर- स्त्वत्पादाब्जयुगं कथं बत! सुधास्यन्दि त्वधी प्राप्नुयाम्! ॥
+लक्ष्मीं तां मृग-लोचनां शुभ-गुणां धृत्वा स्वयं वक्षसि  
+[[श्रीर्म!|श्रीमन् !]] चापम् इव स्वयं किल हरे ! [[कुब्बाजूकृत्य|कुब्जाम् ऋजूकृत्य]] ताम् ।  
+[[गोविन|गोविन्दो]] मधु-सूदनो मणि-निभस् त्वं ज्योतिषां भास्वरस्  
+[[तादाब्बियुगं|त्वत्-पादाब्ज-युगं]] कथं बत ! सुधास्यन्दि [[घी|त्वधी]] प्राप्नुयाम् ! ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -172,7 +173,7 @@ Your *grace* (iii), this sinner invokes to reach your lotus feet, shedding honey
 + हरिणी के नेत्र समान नेत्र वाली आत्मगुणयुक्त महालक्ष्मी जी को वक्षस्थल पर धारण करने वाले हे माधव ! खिलौने के धनुष के समान कुब्जा के कूबर को अनायास सीधा करने वाले विरोधि-निवर्तक हे मधुसूदन ! हे गोविन्द ! परमपद में सर्वत्र व्याप्त कान्तिमय हे मणिवर्ण ! मुझ पापी को मधु प्रवाहित करने वाले अपने विकसित चरणकमल की प्राप्ति का उपाय प्रदान करने का अनुग्रह करें ॥ ५ ॥
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:5. Nammāḻvār prayed the Lord to perform the kaiṅkarya**
 
@@ -308,12 +309,12 @@ After the Āḻvār wishfully became the friendly devotee[^1_5_43] of the Lord �
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मानेट्-हुल्लॆय कण्णिगॆ सदृशवाद नोर्क्कि-कण्णुग ळुळ्ळ, मडवाळ्य-भव्ययाद नारीमणियन्नु लक्ष्मीदेवियन्नु) मार' बिल्-नक्षलदल्लि, कॊण्डाय् धरिसिदवनागियू, माधवा -आदुद रिन्द माधवनॆन्दु हॆसरुळ्ळवनागियू, कूने-कूनिय (कुट्टॆय) गूनु मात्र, शिदॆय-होगुवन्तॆ, उण्डैल् निअल्-बग्गिद धनु सृन्नु नॆट्टगॆ माडुवन्तॆ, तॆवॆत्ताय्-नॆट्टगॆ माडिदवनागियू, 
-पञ्चम दशक. 
-55 
-गोविना-पशुगळि रक्षकनागियू, र्वा आर्-परमपददल्लू व्यापिसि पूर्णवाद, शोदि-कान्तियुळ्ळ, मणिवण्णा-माणिक्य वर्णनागियू, इरुव, मदुसूदा-आश्रितविरोधियाद मधुवॆम्ब राक्षसनन्नु ध्वंस माडिदवने ! नी-नीनु, र्उ-निन्न, तेनेनलरु तिरुप्पाद मधुस्यन्दियाद पादारविन्दगळन्नु, निनैर्य-पापियाद नानु, शेरुम् आट-सेरुव प्रकारवन्नु, अरुळाय्-ननगॆ कृपॆमाडि अनु ग्रहिसु.
+(५) माने नोक्सिमडवाळ्य मार्‌बिल्‌कॊण्डाय मादवा,  
+गोविना कूनेशिय वण्डोविल् निन्त्कल् तॆलॆत्ताय्,  
+वानार्‌दि मणिवण्णा मदुसूदा नीयरु छाय,  
+र्उ तेनेमलरुरुप्पाद शेरुमाणु विद्यॆयेने ॥
 
-तागि ऎलै मधुसूदनने ! मृगनयनॆयाद लक्ष्मीदेवियन्नु निन्न वक्षस्सिनल्लि धरिसि माधवनॆन्दु प्रसिद्धनागि कुज्जियगूनन्नु निवारण माडि, पशुगळन्नु रक्षिसि गोविल्लनॆम्ब नामवुळ्ळवनागि मणिवर्णना गिरुव निन्न तेजस्सु परमपददॊळगू व्यापिसिरुत्तष्टॆ. इन्तह निन्न मधुस्यन्दियाद पादारविद्दगळन्नु पापियाद नानु हॊन्दुव प्रकार तन्नु ननगॆ अनुग्रहिसु,
+**[[तागि|ता॥]]** ऎलै मधुसूदनने ! मृग-नयनॆयाद लक्ष्मीदेवियन्नु निन्न वक्षस्सिनल्लि धरिसि माधवनॆन्दु प्रसिद्धनागि [[कुज्जियगूनन्नु|कुब्जॆय गूनन्नु]] निवारणमाडि, पशुगळन्नु रक्षिसि [[गोविल्लनॆम्ब|गोविन्दनॆम्ब]] नामवुळ्ळवनागि मणि-वर्णनागिरुव निन्न तेजस्सु परम-पददॊळगू [[व्यापिसिरुत्तष्टॆ|व्यापिसिरुत्तदष्टॆ]]. इन्तह निन्न मधु-स्यन्दियाद [[पादारविद्दगळन्नु|पादारविन्दगळन्नु]] पापियाद नानु हॊन्दुव प्रकार[[तन्नु|वन्नु]] ननगॆ अनुग्रहिसु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -325,5 +326,131 @@ The episode in Rāmāyaṇa relates to Śrī Rāma having hit, out of a boyish p
 \(ii\) ‘Matucūta’, the Sanskrit word being ‘Madhusūda’ means: Slayer of the demon called Madhu.
 
 \(iii\) The grace which could condone the sin of the Āḻvār, attempting to run away from the Lord like unto the ruthless rejection of the food served at the dining table.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+माऩेय् नोक्कि मटवाळै मार्पिल् कॊण्टाय्! मातवा!  
+कूऩे चितैय उण्टैविल् निऱत्तिल् तॆऱित्ताय्! कोविन्ता!  
+वाऩार् चोति मणिवण्णा! मतुचूता! नी अरुळाय् उऩ्  
+तेऩे मलरुम् तिरुप्पातम् चेरुमाऱु विऩैयेऩे.  
+
+mAnEi nOkki maDavALai mArbil koNDAi! mAdhavA!
+
+kUnE Sidaiya uNDai vil niRattil teRittAi! gOvindA!
+
+[[P155]] vAnOr SOdi maNi vaNNA! madusUdA! nI aruLAi un tEnE malarum tirup-pAdam SerumARu vinaiyEnE!
+
+mAdhavA! mAnei nOkki maDavALai mArbil koNDAi! gOvindA! uNDai vil niRattil kUnE Sidaiya neRittAi! VAnOr Sodi maNi vaNNA! madusUdA! vinayEn tEnE malarum un tirup-pAdam SerumARu nI aruLAi! - O Consort of MahA LakshmI! You bear MahAlakshmI, whose beautiful eyes resemble that of a deer, in Your vaksha sthalam (Divine chest). gOvindA! You were gracious enough to straighten the hunch back of trivakrai and made it straight like Your bow when it releases the arrow. Oh Lord with the beautiful hue of the dark-blue clouds that fill the whole firmament! O Destroyer of the demon by name madhu! Please bless the great sinner that I am, so that I can attain Your Lotus Feet, through Your sauSIlyam.
+
+svAmi DeSikan captures the essence of this pASuram through the words "svA'nghri sakta aikarasyAt – He who responds with the same intensity of affection and attachment to those who are attached to His divine Feet (svaa'nghri – His own Divine Feet; sakta – attached to; aika-rasyAt – with the same intensity, to the same extent – eka rasam) – nI aruLAi un tEnE malarum tirup pAdam SERumARu vinaiyEnE.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as follows: "niratiSaya bhogyamAna tan tiruvaDigaLilE anuraktarAnavargaLidattil tAnum anuraktan AgaiyAlum" – He becomes attached to the devotees who are attached to His Divine Feet that give eternal bliss to them.
+
+SrI PBA gives the explanation for svAmi DeSikan's words as "tan tiruvaDigaLil paRRuDaiyAr pakkalil tAnum paRRuDaiyAn" - He who gets attached tot hose who are devoted to His divine feet.
+
+AzhvAr has given two examples of this in this pASuram: mAnEi nOkki maDavALai mArbil koNDAi – PirATTI's pleasure is to do pAda [[P156]] sevai to PerumAL. PerumAL's attachment to Her is such that He carries Her inseparably in His vaksha sthalam. In other words, that is how BhagavAn is attached to PirATTi who rejoices in doing pAda sevai to Him. kUnE Sidaiya uNDai vil niRattil teRittAi! – A hunch-backed woman by name tri-vakrai was so attached to KRshNa that she offered sandalwood paste to Him during His KRshNa incarnation; He reciprocated that love to her by gently touching her back, and gone was the bend in her back, and she became a very beautiful woman.
+
+svAmi DeSikan beautifully captures this deep attachment that He has to His devotees through the words "svA'nghri sakta aikarasyAt" – another aspect of His sauSIlyam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – emperumAn thinks “if I suddenly show my face to AzhwAr (who is thus convinced), he may again try to leave; Let me wait to approach him until he prays for the same” and waits – AzhwAr then prays “You ensure that I serve your lotus feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr prays to emperumAn who performs many actions to please his devotees “based on our (eternal) relationship, bless me the union in the form of blissful experience”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – 2 introductions:
+
+- AzhwAr, after turning towards emperumAn, prays to him to engage him in kainkaryam as explained in srI rAmAyaNam AraNya kANdam 15.7 “kriyathAmithi mAm vadha” (lakshmaNa to srI rAma – order me in what is to be done).
+- After AzhwAr turned towards him, since emperumAn delays a little to appear. unable to bear that, AzhwAr says “Please bless me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAnEy – similar to deer  
+nOkkin – having eyes  
+madavALai – the greatest lady who is an embodiment of humility  
+mArbil – in your chest  
+koNdAy – you who are keeping/having  
+mAdhava – and thus being called as mAdhava  
+kUnE – hunch-back  
+sidhaiya – breaking  
+uNdai vil niRaththil – in the form of a bow (which is used to shoot clay-balls)  
+theRiththAy – straightened it (effortlessly)  
+gOvindhA – one who protected the ignorant cows (with great joy)  
+vAn – the land of the wise persons  
+Ar – filled  
+sOdhi – having radiance  
+maNivaNNA – having form of carbuncle  
+madhusUdhA – the destroyer of madhu (who is an enemy of devotees)  
+nI – you  
+un – your  
+thEnE – honey  
+malarum – blossoming  
+thiruppAdham – divine feet  
+vinaiyEn – I who have sins (which make me wait even after your accepting me)  
+sErumARu – to approach/surrender  
+aruLAy – bless me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn! You are called as mAdhava since you have srI mahAlakshmi, who has eyes which resemble the eyes of deer and who is the embodiment of humility and the greatest femininity,  in your chest. Oh gOvindha (who protected ignorant cows with great joy)! You straightened the hunch-back by hitting it with clay-balls shot from (playful) bow. Oh maNivaNNa! – one who has beautiful form like a carbuncle – the radiance of which (gem) reaches the land of the wise persons. Oh madhusUdhana! – who is the destroyer of the enemies (such as madhu) of your devotees! You bless me such that I, who have sins (which make me wait even after your accepting me), surrender unto your lotus feet.
+
+From this, we can understand –
+
+- the worshippable person’s (srIman nArAyaNan’s) eternal togetherness with purushakAra bhUthai (srI mahAlakshmi)
+- bhagavAn‘s honesty will remove the devotee’s crookedness
+- the desire of emperumAn to protect
+- the beauty of the ultimate destination (paramapadham)
+- removal of hurdles
+
+Hitting of hunch-back is also explained in relation to mantharA – in this case, gOvindha means protector of earth (Explained further in nampiLLai‘s vyAkyAnam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAnEy nOkki* … – Why should I (separately) pray for his blessings when the one who triggers his mercy (srI mahAlakshmi) is right next to him?
+- *mAnEy nOkki* – having eyes similar to those of deer
+- *madavALai* – srI mahAlakshmi who is endowed with all auspicious qualities. Two explanations:
+  - madappam is explained as auspicious quality – she is so ideal that the moment she glances at emperumAn, without any significance, emperumAn will fully shower his mercy on us immediately.
+  - madappam is explained as being very weak/humble – the moment he looks at her, she becomes fully withered like a flower that had its honey sucked out by bee.
+- *mArbil koNdAy mAdhavA* – bhagavAn is named mAdhava due to his eternal relationship with SrI mahAlakshmi and having her in his chest always. There are those, other than emperumAn, who are also called as SrImAn, without any connection to SrI mahAlakshmi, just like an insect that is named “mAmbazha uNNi” has no relationship with “mAmbazham” (mango).  But unlike them,  emperumAn‘s eternal relationship with thAyAr is well-established. Another explanation – Oh the one who is called mAdhava, since srI mahAlakshmi is eternally residing in your chest as explained in SrIvishNu purANam 1.9.104 “*vishNu vakshassthalasthayA*” (srI mahAlakshmi who resides in the chest of srI mahAvishNu who never fails his devotees).
+- *kUnE sidhaiya* – two explanations one with respect to srI rAma and another with respect to krishNa.
+  - Explaining srI rAma’s childhood play, where he would hit mantharA’s hunched-back without hurting any other part. It was this act of srI rAma which infuriated mantharA and led her to cause srI rAma to go to vanavAsam (forest dwelling) and to ultimately destroy rAvaNa. In this context, gOvindha means “one who protects the earth” – he protected the earth by killing rAvaNa and other demoniac persons. It can also be said that “pOm pahzhiyellAm amaNan thalaiyOdE” (whoever commits mistake, only one person is accused) – emperumAn doing mischief in whichever avathAram (in this case, srI rAmAvathAram), only krishNa (gOvindha) is accused for that. A funny story is narrated in arumpadham to explain this statement of nampiLLai. Once a robber tries to drill a hole in a brAhmaNa’s house to steal materials and in the process the wall collapses and the robber gets killed. The robber’s relatives come to the brAhmaNa and ask for compensation. The brAmaNa refuses to pay any compensation and they complain to the king. The king says the brAhmaNa needs to compensate since it was his fault in not building the wall properly. brAhmaN thinks for a moment and says “It was the builder’s fault for having too much water in the mix that led to the wall collapsing”. The king brings the builder and charges him. The builder knowing the situation, says “It was the potter who gave bigger pot than usual which caused more water to be added in the mix and thus it was his fault”. The potter is brought to the king’s court and he says “It was because I was attracted to a prostitute who was roaming here and there and I lost focus in making the pot”. The prostitute is brought to the king’s court and she says “The washerman delayed returning my saree, which is why I was roaming here and there, waiting for it”. The washerman is brought to the king’s court and he says “The place where I usually dry the saree was taken by a monk and thus it got delayed to dry the saree”. Finally the monk was brought to the court and he was charged. Since the monk had taken a vow of silence, he never refuted the charge verbally. The foolish king ordered the killing of the monk as punishment for him. Similarly, whoever commits mischief, kaNNan emperumAn gets blamed for those mischief.
+  - Explaining this as krishNa’s leelA – when kubjA (hunched-back lady) gave him pure sandalwood, krishNa became mighty pleased and straightened her back effortlessly. Here his having “*vil*” (bow) is questioned – but other pAsurams are quoted where krishNa having bow is highlighted such as periyAzhwAr thirumozhi 2.6.1 “*vElikkOl vetti viLaiyAdu **vil**lERRi*“, nAchchiyAr thirumozhi 14.6 “*tharumam aRiyAk kuRumbanaith than kaich**chArngam** adhuvE pOl*“.
+- *vAnAr sOdhi maNivaNNA* – having the forms which please your devotees! Like a precious gem in a beautiful glass box – even in paramapadham the radiance arising out of his divine form is uncontrollable.
+- *madhusUdhA* – For those who desire to enjoy your divine form, you are the remover of their hurdles. Just like how you eliminated madhu, you eliminated my hurdles too.
+- *un thEnE(y) malarum thiruppAdham* – Even if we don’t see your divine form, pastimes and qualities – your divine feet, which are so enjoyable, are enough to not give up on you. yajur vEdham – vishNu sUktham says “*vishNO: padhE paramE madhva uthsa:*” (honey is overflowing from your great lotus feet). AzhwAr desired in thiruvAimozhi 1.3.10 for “*peru nilam kadandha nalladippOdhu*” (the divine lotus feet which measured the great world). So, emperumAn showed him “*thisaigaL ellAm thiruvadiyAl thAyOn*” (thiruvAimozhi 1.5.3 – he measured all the directions with his lotus feet) and AzhwAr also requests for the same here.
+- *sErumARu vinaiyEnE* – Please bless me to be at your lotus feet – I am so sinful like someone who is served food but disallowed to eat the same. Here, AzhwAr says “*vinaiyEn*” to indicate his sinful nature which stops him from enjoying emperumAn even after approaching him.
+</details>
 </details>
 </details>

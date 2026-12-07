@@ -1,7 +1,6 @@
 +++
 title = "०३ केळ्पार्गळ् केशवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९९ - ०३</summary>
 
 केळ्पार्गळ् केशवन् कीर्तियल्लाल्मऱ्ऱुम्केळ्परो?  
@@ -14,7 +13,7 @@ title = "०३ केळ्पार्गळ् केशवन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शृण्वन्तः केशवस्य [[कीतिं|कीर्तिं]] विना किञ्चिच् छृणुयुः किम्, शृण्वतां [[कर्ण|कर्णं]] [[भिनिन्दामेव|भिर् निन्दाम् एव]] कुर्वन् । अतिशयितः स्वभावः प्राचीन-द्वेषो यस्य स शिशुपालः श्रीपतेः, चरणदेशं प्राप्त इति स्वभावं जानन्तो ज्ञात्वापि ॥ ३ ॥
 </details>
@@ -37,7 +36,7 @@ they will not want to hear the fame of any gods other than our Kesavan.
 आऴ्वाररु ईग कृष्णावतारवन्नु नॆनॆदु अनुभविसुत्तिद्दारॆ. रामावतारक्किन्त कृष्णावता रदल्लि स्वामिगॆ शत्रुगळु अधिक अदरल्लू युगयुगगळिन्द शत्रुवाद शिशुपालनु मॊदलिनिन्दलू श्रीकृष्णनन्नु द्वेषिसुत्तलेबन्दु कॊनॆगॆ कीळुतनवाद बैगुळगळिन्द अवनन्नु निन्दिसिद, अन्तहव नन्नू तन्न पाददडिगळल्लि सेरिसिकॊण्ड स्वामिय करुणॆ असाधारण स्वाभाव. इदन्नॆल्ल तिळिदु, किविगॆ इम्पागुव सौलभ्य, सौशील्य, कारुण्य, औदार्य मुन्ताद गुणगळ बग्गॆ केळुत्तले इरबेकॆ न्नुववरु केशवन, केशि ऎम्ब कुदुरॆयन्नु रूपदल्लिद्द असुरनन्नु कॊन्द कृष्णन कीर्तियन्नल्लदे बेरेनन्नादरू केळलिच्छिसुवरो?” ऎन्नुत्तारॆ आऴ्वाररु. रामावतारवन्नू कॊण्डाडुवाग अदन्ने हॆच्चॆन्दु हॊगळुमदू कृष्णावतारद कथॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रोतारः किमु केशवस्य तु परं शृण्वन्ति [[कीर्ति|कीर्तिं]] विना ?
 श्रोतृ-श्रोत्र-विदाहिनीः प्रलपतो नीचास् तु निन्दा-गिरः ।
@@ -91,13 +90,13 @@ To hear Him maligned found them unsavoury and blistering?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 शिशुपालम् अपि स्व-चरणयोर् योजितवतः परमकृपां जानन्तः, केशिहन्तुः [[कोतिं|कीर्तिं]] विना किञ्चिदेकं [[श्रृणुयुः|शृणुयुः]] किमित्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[P68]]
 शृण्वन्तः --- पूर्वम् 'अभ्यस्यन्तः' इत्युक्तम्, अभ्यासौ नाम- अनवरतं स्वहृदये स्रोतो यथा स्यात्तथा वासनाकरणम्; अथ श्रवणं नाम-वासनां कृतवतः [[कृतवत के नै कस्मिन्नर्थ|केनेचद् एकस्मिन् अर्थे]] उपपादिते, तद् ज्ञात्वा तत्र विश्वासकरणम् । मध्ये चतुर्षु दिनेषु स्वमनसि वैशद्यानुत्पादे ऽपि पर्यवसाने उभयोः फलं समानं भवेत् । अभ्यासाकरणे ऽपि श्रवणम् आवश्यकं किल - अभ्यासेन विशदं दृष्टम् अर्थं श्रुत्वा तत्र विश्वास-करणम् आवश्यकम् । अभ्यासे तत्फले कैङ्कर्ये च अन्वयम् अलब्धवान् अपि, [[आचार्य सकाश|आचार्य-सकाशे]] एकम् अर्थं केवलं शृणोत्य् अपि स्वस्य कुत्रचिदापदि सहाय्यकरणे न्यूनता नास्ति । अथ च दुःखम् - पर-प्रतिपादन-शक्त्य्-अभावेन स्व-मनसि वैशद्याभावेन च प्रयुक्तम् एव किल । शृण्वन्तः - कर्णरन्ध्रवतां भगवद्गुणानां श्रवणम् एव किल कर्णस्य प्रयोजनम् ; 'अशृण्वती श्रोत्रे श्रोत्रे [[नेत्य श्रृणुमे|नेत्य् अशृणुम]]' (पेरियति॰ मो॰ १०.७.२) इत्युक्त किल, पिपीलिका-छिद्रवत् किल । केशवस्य कीर्ति विना-- विरोधि-निरसन-शीलस्य कृष्णस्य कीर्ति विना कानिचिच् छृणुयुः किम् ? परिपाक-पूर्ताव् अभ्यासानन्तरं न विरोधि-निरसनम् अकरोत्; पूतनाप्रभृतीन् विरोधिनो डोला-परिपाके किल निरास्यत् । विरोधि-निरसनं च ज्ञातृतया न, किंतु सत्तया भवति; विषं हन्ति [[ज्ञातृसन्न|ज्ञातं सन्]] किल । 'व्यादितास्यो महारौद्रस् सो ऽसुरः कृष्णबाहुना' (वि॰ पु॰ ५.१६.१४) - केशिनि, मुखं व्यादाय, पश्यतां सर्वेषां कम्पो यथा स्यात् तथा ऽऽगत्य पुरो भवति, मुग्धा यत्र छिद्रं पश्येयुस्तत्र करं प्रसारयेयुः किल, तद्-वासनया ऽस्मिन् मुखे हस्तं प्रसारितवति, अपूर्वानुभवेन हस्तः [[वबुधे;|ववृधे;]] तदानीमशनि-हतो वृक्ष इव द्विधा भिन्नः पपात । किञ्चिच् छृणुयुः किम् - पूर्वोक्तं राम-वृत्तान्तं वा [[श्रृणुयुः|शृणुयुः]] किम् ? अस्य स्वभावः कीदृशः ? 'रामम् उपकारकं विना कञ्चिदभ्यस्येयुः किम्' (पेरुमालति॰ मो॰ १.१०.१०) इत्य् अवदत् - पूर्वम्, अत्र - ' केशवस्य [[कीतिं|कीर्तिं]] विना किञ्चिच् छृणुयुः किम्' इति वदति; अत्र हेतुः कः ? इति चेत्, तदवतारानुसन्धान-समये 'दशरथस्य सुतं तं विना ऽन्य-शरणवान् नास्मि' (स॰ ३.६.८) इत्य् अवदत्, एतद्-अवतारानुसन्धान-समये 'अस्मत्कृष्णं नेत्रं विना नास्त्य् एकं नेत्रम्' (स॰ २.२.१) इत्य् अवदत्; एवं यत्र [[यत्रावगा - हेत|यत्रावगाहेत]] घट्टे तत्र निमज्जनशक्त एकः किल । एकैकगुणानुभवे प्रवृत्तो यथा गुणान्तरे प्रवेशे न शक्तः, तथैकावतारे ऽवगाहते चेद् अवतारान्तरं गन्तुं न शक्नुयात् । शृण्वतां कर्णं [[दह- न्तीभिर्नीचनिन्दोत्तिभिर्निन्दामेव|दहन्तीभिर् नीच-निन्दोक्तिभिर् निन्दाम् एव]] कुर्वन् – इत्य् उक्तवन् न भवति, [[नीचनिन्दोक्तरेव शृवन्तः|नीच-निन्दोक्तीर् एव शृण्वन्तः]] किलात्र । भगवन्-निन्दायै जीवनं सम्पाद्य शृण्वन्तो नीचा अपि श्रोतुमशक्ताः कर्णौ पिधाय, 'एवं कठिनम् उक्तवान्, एवम् अभिधानं तवानुचितं भोः !' इति
@@ -110,7 +109,7 @@ To hear Him maligned found them unsavoury and blistering?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — शिशुपाल को भी अपने चरणारविन्दों में जाननेवाले सज्जन, उनकी कीर्ति को छोड़कर अन्य कुछ भी गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,91 @@ To hear Him maligned found them unsavoury and blistering?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 What is there to hear but the glory of the magnanimous Lord Kṛṣṇa (Keśava) who salved even the malicious Śiśupāla, His sworn enemy, whose sole occupation it was to vituperate Him in the meanest terms, from those who have already got to know about it? Even while abusing, Śiśupāla chose Lord Kṛṣṇa as his target, keeping Him in view and mentioning His name all the time, though in bad light. The felon did so not only in one birth but in every one of his many births. And what about the intensity of his hatred for the Lord? Even those, who longed to hear the Lord maligned and hired out persons for this job, could not stand the blistering invectives of Śiśupāla. The merciful Lord perhaps took this as yet another form of recital of His names, ‘Nāma Saṅkīrtana’ and salved the age-long offender! So then, even enmity to God is preferred to friendship with Satan, seeing that Śiśupāla could obtain salvation, although he was a staunch hater of Lord Kṛṣṇa, reciting His holy names by way of malicious indictment, though coming face to face with His bejewelled Person, *the great fortune of a great enemy*! And what to say of the infiniteness of His grace, much beyond the competence of we mortals to conjecture! The Lord’s grace is all the more pronounced, seeing that Śiśupāla had, on his part, not even the remotest wish (arthitva) for salvation and it is incredible that he could ever attain it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr is meditating upon emperumAn‘s acceptance of SiSupAla which is greater than bringing along those who don’t think about anything other than emperumAn himself.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains emperumAn‘s greatness of liberating SiSupAla who performs unfavourable acts, beyond just eliminating the unfavourable aspects and protecting \[the followers\].
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. AzhwAr says “Will those who have heard and known about emperumAn‘s great compassion of even accepting SiSupAla at his divine feet, hear anything other than the glories of kESi hanthA (krishNa who killed kESi)?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kEtpAr sevi – for the ears of those who are desirous to hear about defects in bhagavAn’s qualities  
+sudu – to cause burning sensation of fire  
+kIzhmai – causing lowliness  
+vasavugaLE – saying harsh words  
+vaiyum – scolding
+
+(Starting with hiraNya, rAvaNa births)  
+sEtpAl – from distant past  
+pazham pagaivan – being an age-old enemy  
+sisupAlan – SiSupAla  
+thiruvadi – the unconditional lord, krishNa, his  
+thAL pAl – at divine feet  
+adaindha – attained sAyujyam (eternal togetherness)  
+thanmai – distinguished nature  
+aRivArai – those very wise persons  
+aRindhum – even after knowing  
+kEtpArgaL – those who are supposed to be hearing (about the path for salvation)
+
+(at those wise persons)  
+kEsavan – krishNa, the killer of kESi (the demoniac horse), his  
+kIrththi – greatness (of liberating the one who kept committing offenses birth after birth)  
+allAl – other than  
+maRRum – any other entity who liberated those who did not avoid his help  
+kEtparO – will they hear?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SiSupAla, an age-old enemy from distant past kept saying lowly, harsh words and scolded krishNa, the unconditional lord, to cause burning sensation for the ears of even those who are desirous to hear about defects in bhagavAn’s qualities; \[yet\] he attained sAyujyam at the divine feet of such krishNa; even after knowing those very wise persons who know the distinguished nature of krishNa, will those who are supposed to be hearing (about salvation), hear the greatness of any other entity who liberated those who did not avoid his help, than that of krishNa, the killer of kESi?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kEtpArgaL* – Previously, AzhwAr said “*kaRparO*” (will they learn?). That is, to ensure that he is firmly placed in the heart, in the beginning, during the course and at the end; now, hearing means when someone who has him firmly placed in his heart \[AchArya\] instructs, faithfully pondering upon it and accepting it. Though one may not have full clarity in the heart during the course of time, at the end, the result will be the same for both \[the AchArya who instructs and the Sishya who hears\]. Even if one is not learned, at least he should have heard it \[kuRaL 414 reflects this same meaning\]. Being faithful upon hearing what was learnt and fully understood. Though one is not fully learned and not engaged in the kainkaryam which is the culmination of such learning, at least if one hears these principles from an AchArya, it will help when one is in danger. Now \[during the course of time here\], the loss for self is to be unable to explain these principles to others and not having full clarity in the heart.
+- *kEtpArgaL* – One who has an opening in the ear \[i.e. everyone\]. The only purpose of ears is to hear bhagavath vishayam; it is said in periya thirumozhi 11.7.2 “*kELAch chevigaL cheviyalla kEttOmE*” (we have heard that, those ears which do not hear bhagavath vishayam, are not considered as ears); it is only like a rat hole.
+- *kEsavan kIrththi allAl* – Would they hear the glories of anyone other than krishNa who is the eliminator of enemies? He did not wait until becoming a youth to eliminate the enemies; right from the toddler stage he started eliminating enemies such as pUthanA et al. He did not eliminate the enemies intentionally, but it was an act of sustaining himself. Poison kills not due to having knowledge \[it is just its nature\]. SrI vishNu purANam 5.16.14 “*vyAdhithAsyO mahAraudhras sOsura krishNabAhunA …*” (having widely open mouth, and looking very frightening, the demon horse fell down being torn apart by krishNa, like a tree felled by thunder strike) – kESi had his mouth open and appeared to instill fear on those who saw him. Toddlers usually place their hand in any hole, playfully. In that manner, krishNa stretched his hand into its mouth, and due to the new experience, the hand grew; at that time, kESi fell down in two pieces like a tree which was struck down by thunder.
+- *maRRum kEtparO* – Would they even listen to the incidents of SrI rAma’s life which was explained previously? How amazing is AzhwAr’s nature! Previously he said “*irAma pirAnai allAl maRRum kaRparO*” (would one learn anyone other than SrI rAma, the benefactor?) Here, he is saying “kEsavan kIrththi allAl maRRum kEtparO”; what is the reason for this? When AzhwAr enjoys rAmAvathAram he says in thiruvAimozhi 3.6.8 “*thayaradhaRku magan thannai anRi maRRilEn thanjamAga*” (other than such SrI rAma, who appeared as the son of dhaSarathi chakravarthi, I will not have any one, even another form of bhagavAn, as my refuge); when he enjoys krishNAvathAram he says in thiruvAimozhi 2.2.1 ” *nam kaNNan kaNNallathu illai Or kaNNE*” (krishNa is the supreme controller for the universe and there is no other controlling entity that exists); in this manner, he is the only one who is capable of immersing in the particular incarnation he enjoys. Just as when one immerses in one quality of emperumAn, he cannot pursue other qualities of same emperumAn, when one immerses in a particular incarnation, he cannot pursue other incarnations as well.
+- *kEtpAr sevi sudu kIzhmai vasavugaLE vaiyum* – Here, it is not explained in the same way as “*kEtpAr*” was explained previously \[i.e. as all those who have ears\]; here, this means, those who are interested to hear the lowly scoldings only. Speaking such harsh words that even those lowly people who would pay to accuse bhagavAn, would become disturbed, would close their ears and say “You are speaking so harshly; you cannot speak like this”.
+- *vasavugaLE vaiyum* – Even the followers of emperumAn, due to being associated with a \[material\] body and due to forgetfulness, would sometimes engage in unfavourable acts; similarly, would he sometimes, accidentally say a good word? With the “*EvakAram*” \[i.e. the long syllable *E* in *vasavugaL**E***\], it is emphasised that, there is no such possibility.
+
+The reason for this is explained further.
+
+- *sEtpAl pazham pagaivan* – Having great enmity right from his birth; not just this birth, even from previous births, he has been an enemy; there is no end to the offenses he committed in every birth; there were many such births. Due to long standing enmity, the lengthy duration of each of such births and the abundance of offenses committed in those births are considered. Even if he is speaking unknowingly, due to his vAsanA (inclination), it will end up being offensive only.  A new born calf will itself seek the udder of the mother cow, due to the inclination from previous births; similarly, his enmity in this birth is due to the inclination from previous births.
+- *thiruvadi thAL pAl adaindha* – Attained proximity to the divine feet of sarvaswAmi (lord of all). It is defining the nature of sAyujya mOksham. That is to engage in eternal kainkaryam, without any break, being in close proximity of the divine feet. sAyujya does not mean merging of AthmA and brahmam – that \[principle of merging\] is not what is explained in muNdaka upanishath 3.2 “*brahma vEdham brahmaiva bhavathi*” (one who knows brahmam, becomes similar to that), muNdaka upanishath 3.1.3 “*paramam sAmyam upaithi*” (he attains supreme equivalence), periya thirumozhi 11.3.5 “*thammaiyE nALum vaNangith thozhuvArkku thammaiyE okka aruL seyvar*” (emperumAn will bless those who worship him to become similar to him), SrI bhagavath gIthA 14.2 “*mama sAdharmyam AgathA:*” (having attained equanimity with me) and bOdhAyana vruththi “*samAnO jyOthishA*” (Similar to paramAthmA); instead it speaks about the equivalence in the resulting enjoyment between emperumAn and the AthmA; since it is said in brahma sUthram 4.4.17 “*jagath vyApAra varjam*” (they (nithyas, mukthas) have all capabilities except engaging in activities related to material realm) and brahma sUthram 4.4.21 “*bhOga mAthra sAmya lingAthcha*” (Having similar identity in enjoyment only), sAyujyam does not mean as in rAmAnusa nURRandhAdhi 58 “*avanOdu onRAm*” (becoming one with  him), but it means “serving his divine feet” as it is also said in parama samhithA “*sAyujyam prathipannAyE thIvra bhakthAsthapasvina: \| kinkarA mama thE nithyam bhavanthi nirubathravA:*” (Those great devotees, who performed upAsana and who became uplifted attaining equivalence with me, will be freed from all hurdles and will always be my servitors).
+- *thanmai aRivArai aRindhumE* – Identifies the target for those who should hear. Will those who know persons with such knowledge and hear from them, hear anything other than kESava’s glories? How did SiSupAla attain emperumAn‘s divine feet? He angrily shouted saying the divine names, and could have remembered the beautiful posture of emperumAn with his divine chakra in his hand, at the final moment \[before being killed by krishNa using his chakra\]. If we superficially analyse, we could highlight some reasons in this manner. If we try to highlight a reason for this, that will minimize the greatness of his krupA (mercy). AzhwArs, rishis and everyone would explain “SiSupAla attained sarvESvaran’s divine feet by his grace”. Even if he acquires up to parama bhakthi (ultimate state before liberation), weren’t the faculties given by ISvaran himself? As even this reason becomes irrelevant, it is not meant for us to try and highlight a non-existing reason. \[Another view point on SiSupAla’s attaining mOksham\] ALavandhAr mercifully said “SiSupAlan did not get liberated”. When asked “How do you say that?’, he mercifully replied “since he did not have the means \[i.e. desire\] to go to paramapadham; to stop him from harming the world, emperumAn picked him up and threw him into a corner \[of paramapadham, as a criminal would be banished and thrown out from the kingdom\]”. Here it is simply saying that the vastness of emperumAn’s qualities \[mainly krupA\] will become minimized, if we say that SiSupAla angrily recited emperumAn’s divine names and hence got mOksham, or kAkAsura was pardoned due to falling at his divine feet, since it is said in SrIrangarAjasthavam 3.97 “*balibhuji SiSupAlE thAdhrugAkaskarE vA guNalavasahavAsAth thvathkshamA sankuchanthI*” (Your patience which became minimised due to some good aspects in kAkAsura and SiSupAla). periyAzhwAr too said in 4.3.5 “*pala pala nAzham sollip pazhiththa sisupAlan thannai – alaivalaimai thavirththa azhagan*” (The beautiful emperumAn who eliminated the blabbering of SiSupAla who accused emperumAn in many ways). thiruchchandha viruththam 111 “*vaidhu ninnai vallavA pazhiththavarkkum*” (attainable even for the one accused you with faults). The greatness in this pAsuram – Is it great to say that SrI rAma took along those who could not live without him or is it great to say that emperumAn gave the same result to even SiSupAla who committed grave offense against him?
+</details>
 </details>
 </details>

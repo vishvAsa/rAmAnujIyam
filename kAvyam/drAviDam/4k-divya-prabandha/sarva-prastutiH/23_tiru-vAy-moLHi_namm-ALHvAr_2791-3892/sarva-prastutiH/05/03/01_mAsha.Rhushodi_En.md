@@ -1,7 +1,6 @@
 +++
 title = "०१ माशऱुशोदि ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५५ - ०१</summary>
 
 मासऱु सोदियॆऩ् सॆय्य वाय्मणिक् कुऩ्ऱत्तै  
@@ -14,7 +13,7 @@ title = "०१ माशऱुशोदि ऎन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कलङ्क-रहित-ज्योतिर्मद्-रक्ताधरं मणि-पर्वतम्, दोष-रहित-शीलम् आदि-मूर्तिं विचित्यैव । कान्ति-हानिं प्राप्य ज्ञान-च्युता कियत्कालम्, अपवाद-सन्नद्ध-ग्रामस्थानाम् अपवादः सखि ! किं कुर्यात् ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ O friend, what can I do?”
 गॆळति, ऎल्ला बगॆय कल्मषवन्नू तॊडॆदु हाकुवन्थ दिव्यतेजस्सिन, कॆन्दुटिगळ, नन्न रत्नद बॆट्टवन्नु, कळङ्कविल्लद शीलवन्तनन्नु, आदिस्वरूपियन्नु \(नानु\) हुडुकुत्तले व्यथॆयिन्द बिळिचिकॊण्डु, अरिवुगॆट्टु निन्दकराद ऊरिनवर दूषणॆय मातन्नु केळुत्ता ऎष्टु काल कळॆयबेकु? एनु माडुवुदु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ममामल-[[म हो|महो]]-[[निधि|निधिं]] मणि-गिरिं च रक्ताधरम्
 विचित्य निज-[[शोलतो|शीलतो]] ऽप्य् अनघम् [[आदिर्मात|आदि-मूर्तिं]] सखि ! ।
@@ -99,13 +98,13 @@ How then will the rebuke of slanderous folks affect me?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 "सौन्दर्येण शीलेन महत्त्वेन च निष्कलङ्कः कश्चन विषयः, त्वया ऽनुष्ठीयमानेनानेन तस्य विषयस्य कलङ्कम् आपादयिष्यसि किल" इति [[संख्याऽभिहिता|सख्या ऽभिहिता]]; "अहं तद्-विषयस्य कलङ्कं नोत्पादयिष्यामि, किन्तु कलङ्कम् अपाकरिष्यामी" इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[कलं क्ररहितज्योतिः|कलङ्क-रहित-ज्योतिः]] - संश्लेषम् प्राप्य विश्लेषम् प्राप्तावसाद-शून्या मर्यादाम् रक्षन्ती सती तिष्ठतीत्य् एतत् तस्यावद्यम् इव; विश्लेषे - एवम् अकरणम् कलङ्कः खलु सौन्दर्यस्य । अहम् मम मर्यादा उल्लङ्घ्यापि तन्-मुखावलोकनम् न जहामीत्य् आह; रूपे तस्मिन् सति कथम् अहम् [[मडलगं्रहणं|मडल-ग्रहणम्]] न कुर्याम् ? हताशे ! तद्-रूपम् हेय-प्रत्यनीकम् किल, 'अहम् मडल-ग्रहणम् न करोमीति तद्-रूपस्य हेयत्वोत्पादनम् किल । 'एतच् छरीरम् प्रीति-युक्तानाम् न दद्याद्' इत्य् अपवादम् [[अपमाटु|अपमाष्टुम्]] किलाहम् विचारयामि; 'भक्तानाम् (जितन्ते) इत्य् उक्तम् शरीरम् स्वस्येति तिष्ठतीति तच्-छरीरस्य कलङ्कः खलु । कलङ्क-रहित-ज्योतिः - 'मडल-ग्रहणम् कलङ्कः' इति जानाति सखी; 'मडल-ग्रहणान् निवृत्तिः कलङ्कः' इति जानातीयम्, व्यतिरेके एवम् अवसादम् न जनयति चेद् अस्माभिर् अवलोक्यमान-विषय इव स्यात् । विग्रहे संश्लेषम् कृतवती, अतो विग्रहे [[प्रथसं|प्रथमम्]] मज्जति । कलङ्क-रहित-ज्योतिः - अस्मासु मडल-ग्रहणाय व्यवसितासु क्रमेण कलङ्को [[निवर्तेतर|निवर्तेत,]] पश्येत्य् आह ।
 
@@ -134,7 +133,7 @@ How then will the rebuke of slanderous folks affect me?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'सौन्दर्य, शील और महत्व के द्वारा निर्दोष नायक को, तुम इस अनुचित अनुष्ठान से निश्चय ही कलंकित करने जा रही हो' सखी के ऐसा कहने पर शठकोपनायिका कहती है-हे सखि ! मैं उन्हें कलंकित नहीं, अपितु निष्कलंकित करने जा रही हूँ; यह भाव, इस गाथा से चक्त किया जा रहा है ।
 
@@ -206,5 +205,109 @@ How then will the rebuke of slanderous folks affect me?
 524
 
 ता॥ निर्मल ज्योतिर्मयनागियू, बिम्बाधरनागियू, माणिक्यादि सदृशनागियू, दोषरहित शीलनागियू इरुव आदि मूर्तियाद भगवानन्नु हुडुकि हुडुकि नानु सञ्चरिसिदुदरिन्द, नन्न शरीरद कानियू नष्टवायितु, नन्न ज्ञानवू क्षीणवायितु. हीगॆ नावु ऎष्टु कालदवरॆगॆ इरबल्लॆवु ? ऎलै सखिये ! निन्दनदल्लि सक्तराद ऊरिनवर कोलाहल शब्दवु (हरटॆयु) नमगेनु माडु वुदु ? (अदरिन्द नमगेनु उण्टागुवुदु ?-ऎन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, knowing that parAnguSa nAyaki is determined to engage in madal, her friend stops her saying “this is forbidden” and parAnguSa nAyaki says “I have reached a stage where I don’t fear being blamed, as I have been captivated by his beauty”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. When the friend says “emperumAn is having no shortcoming or blemish in his beauty and qualities. Your act will cause him disrepute” and parAnguSa nAyaki says “I am not planning to cause disrepute to him, but am planning to remove the disrespute he already has”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAsu – blemish  
+aRu – without  
+sOdhi – having thEjas (radiance)  
+seyya – reddish  
+vAy – having mouth  
+en maNik kunRaththai – one who is like an emerald mountain, who is enjoyable for me
+
+(due to the lowly aspect acquired by being praNayi (man in love))  
+Asu – defect  
+aRu – without  
+seelanai – One who is having good qualities  
+Adhi – one who first came and bestowed me the enjoyment  
+mUrththiyai – one who is the lord  
+nAdiyE – seeking out permanently  
+pAsu – freshness/complexion in my body  
+aRaveydhi – having lost  
+aRivu – wisdom  
+izhandhu – having lost  
+enai nALaiyam – for how long  
+thOzhI – Oh friend!  
+Esu – in scolding/blaming  
+aRum – fixed on  
+Uravar – the citizens’  
+kavvai – shouting  
+en – what  
+seyyum – will do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having unblemished thEjas, is having reddish mouth, is like an emerald mountain, and is enjoyable for me; he is having good qualities without any defect and is the one who first came and bestowed me the enjoyment and is my lord. Seeking such emperumAn permanently, I have lost the freshness/complexion in my body and have lost my wisdom since long time. What will the shouting that is fixed on scolding/blaming me by the citizens, do \[to me\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAsaRu sOdhi* – If one \[a woman\] who united and separated with emperumAn, remains unperturbed and abides by the limits, it is considered as a fault on the other side \[emperumAn\]; if the one who became separated does not behave like this, it is a blemish for the beauty. parAnguSa nAyaki is saying, even if I have to cross the limits, I cannot avoid seeing him; while his beauty is such, how can I not engage in madal? Oh stupid \[friend\]! His form is opposite of all blemishes; and if I don’t engage in madal, that will cause a blemish to such form. I am trying to eliminate the blemish of “emperumAn will not present his form to those who consider it to be very dear”; the form which is said in jithanthE sthOthram 5 “*bhakthAnAm*” (for my devotees), if retained for himself, that is a blemish for such form.
+- *mAsaRu sOdhi* – parAnguSa nAyaki‘s friend considers “engaging in madal” is a blemish; \[but\] parAnguSa nAyaki considers “not engaging in madal” is a blemish. If she does not go through such agitation in separation, emperumAn‘s form will also be the same as worldly forms which are seen by us. Since she has embraced emperumAn, she first becomes engrossed in his form.
+- *mAsaRu sOdhi* – She is saying “See, as soon as we announce that we will be engaging in madal, he is arriving without any blemishes”. While his unblemished qualities are explained subsequently in “*AsaRu seelanai*“, she is first speaking about physical beauty, since physical form is more attractive than the qualities.
+- *en seyya vAy* – While emperumAn who is explained in chAndhOgya upanishath 3.14 “*avAkyanAdhara:*” (does not speak, ignores \[in paramapadham\]), after uniting with me, due to the joy acquired in that union, smiled and became totally transformed \[while he is said to be unchanging\], should I remain emotionless while in separation from him? Since there is no one on a par with him to have a conversation, he ignores everyone \[in paramapadham\]. Here, if we say that “there is no transformation due to uniting with his devotees” instead of saying “there is no transformation forced by karma \[worldly action/reaction\]”, then that will imply that there is no mingling with jIvAthmAs. In fact, it was his pleasant smile which he gave during the union with me, which made me pursue this upAyam (means) of engaging in madal. His joyfully smiling state is similar to the joy acquired by a samsAri \[bound soul\] while becoming muktha (liberated).
+- *en seyya vAy* … – It is his distinguished form of smiling face due to uniting with her, which made her engage in madal. She is engaging in madal, facing his \[smiling\] lips; also, she is engaging in madal not whole-heartedly \[she is only doing it due to not having any other means to attain him\].
+- *maNik kunRaththai* – She is saying, “this made me engage in madal truthfully, not just for the sake of it”. He united with me bringing my natural complexion back and cooled me down, and made me not sustain myself even if the talk about separation came about – it is such state of his which made me engage in madal”. Enjoyable like an emerald mountain.
+- *AsaRu seelanai* – She is saying “I did not become captivated just by seeing his beautiful form, but also on seeing his internal qualities”. Asu – blemish/fault. One who is having faultless qualities. Only if he united with me as if it is a benefit for me, I too, while in separation, could do what “I” seek out for; but such a great lord, taking an ordinary position, considered uniting with me as his own benefit; in such case, while in separation, can I think “I won’t leave him if he comes and I won’t search for him if I lost him”? When he maintains the perfection of his qualities, are you asking me to not eliminate the blame?
+- *Adhi mUrththiyai* – When the friend said to her “As you are born in a high family heritage, instead of waiting for him to come, your becoming agitated is causing disrepute to yourself”, she said “I am not trying to cause disrepute; but I am trying to cause respect”; I am desiring for the entity which is singularly explained in SAsthram as in chAndhOgya upanishath “*kAraNam thu dhyEya:*” (meditate upon the origin/cause), and even if one perishes while trying to attain him, it is still respectable. Previously too, \[nampiLLai\] mercifully gave an explanation – As said in jithanthE sthOthram 1 “… *pUrvaja*” (one who puts in the initial effort for the uplifting of jIvAthmAs), while he puts in the initial effort to unite with us, should I not manifest suffering in separation before he does?
+
+Still, instead of saying “she got separated from her beloved lord, subsequently (immediately) she engaged in madal”, it looks like we have to say “she remained in grief for some time, and since she could not bear the anguish, she engaged in madal”.
+
+- *nAdiyE pAsaRavu eydhi* – Am I suffering just today? I have been suffering for a long time. Whatever efforts he put in to attain me, my suffering in separation was more than that. Forever, I have searched and not seen him and thus ended up only suffering all along; like some will be born in prison and be raised there, my union with him is only a guess based on my separation from him. Only after having searched in all the places where bhagavAn is present, and not having seen him, have I engaged in madal.
+- *pAsaRavu eydhi* – Having sorrow. *pAsaRavu* – sorrow. Also, pAsu means green colour (freshness) and *aRu* means losing, that is “I have attained different complexion (paleness) \[in separation\]; another explanation – pAsu means pAsam (attachment); i.e., she is saying “I have given up all attachments towards my relatives”.
+- *pAsaraveydhi* – I have placed all my attachment on emperumAn.
+
+When said “Whatever may be, this is not done by wise persons”,
+
+- *aRivu izhandhu enai nALaiyam* – It has been a long time since I lost my wisdom. Did I not lose my \[worldly\] wisdom when you bestowed me with “*mayarvaRa madhi nalam*” (unblemished knowledge and devotion)? When I sent a thiryak (bird) as messenger, did you think that it was “gyAna kAryam” (an action in knowledge), to come and teach me now? Did I not become bewildered back then as said in thiruvAimozhi 1.4.3 “*madhiyellAm uL kalangi*” (having the mind totally bewildered)? He is such that, when one comes in contact with them, they will not know anything else, as said in iraNdAm thiruvandhAdhi 42 “*pErinbam ellAm thuRandhAr thozhudhAraththOL*” (the shoulder which is well worshipped by those who gave up all great pleasures). Not only he would make one forget about the material realm while reaching spiritual realm as explained in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), is he not capable of making one forget everything in this world when true knowledge dawns? Is he such that, one can think about him as well as worldly matters?
+
+When said “whatever you may say, you should at least worry for the blaming by people \[around you\]”,
+
+- *EsaRum* … – Only if our engaging in madal is a fault, their blaming us will be a fault. The blame which occurs for the wise ones, will not affect us, who have lost our wisdom along with the trace of it; so we need not fear for this. Three explanations are mercifully given for this:
+  - The people who are being fearless about blaming her.
+  - The people who are anguished thinking “we have ended up blaming the one who is engaged in bhagavAn“.
+  - She who is beyond the blaming of worldly people.
+- *Uravar kavvai* – Only if those who are engaged in bhagavAn consider this as a fault, it will be a fault; would the accusations presented by worldly people matter to us?
+- *thOzhi* – Oh friend who considers my joy and sorrow as yours! only if you consider this as a fault, I will retract \[I don’t care about others’ view\].
+- *en seyyumE* – For me who is beyond these worldly accusations, what is the use of the words of such worldly people? We are situated at the stage which is beyond the praising/blaming of worldly people; are these accusations insulting to us? Don’t we sustain ourselves by these worldly accusations? It is said in kuRaL 1141 “*alar ezhil \[ezha\] Aruyir niRkum…*” (Our love gets sustained by the people’s accusations). As said in thiruvAimozhi 7.3.8 “*alar thURRiRRadhu mudhalAk koNda en kAdhal*” (my love which is sustained by the accusations of the people).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ कट्टुतैक्किल् तामरै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१४ - ०२</summary>
 
 कट्टुरैक्किल् तामरैनिऩ् कण्बादम् कैयॊव्वा,  
@@ -34,7 +33,7 @@ All the praises of you that this world utters are merely meaningless:
 सत्यवागि हेळबहुदादरॆ, निन्न कण्णुगळिगू, पादगळिगू, कैगळिगू तावरॆय हू होलुवुदिल्ल. सुट्टु करगिसिद अपरञ्जि चिन्नवु निन्न दिव्यवाद देहदकान्तिगॆ होलुवुदिल्ल. ऒप्पुवन्तॆ हेळुव ई लोकद जनरुनिन्नन्नु हॊगळि हेळुवुदॆल्लवू बहुमट्टिगॆ अर्थविल्लद मातागि, असत्यवॆन्दे व्यक्तवागुवुदु. आद्दरिन्द नीनु परञ्ज्योतिस्वरूपने\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उक्ते ते हि निरूप्य पद्मम् अयते साम्यं न [[वृक्|दृक्]]-पद्-करैस्
 तप्तं [[धृष्टम्|घृष्टम्]] अथानघं च कनकं [[श्रीवधर्म|श्री-वर्ष्म]]-धाम्नस् तथा ।
@@ -44,7 +43,10 @@ All the praises of you that this world utters are merely meaningless:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-तत्त्वं चेत्परिशील्यते तव परज्योतिर्मयस्याम्बुजं चक्षुःपादकरैस्समं न ! कनकं शुद्धं न ते वर्ष्मणा । औपम्यं जगताऽत्र कल्पितमिदं सबै च हीनोपमा बाभात्येव तव स्तवेषु बहुशस्सत्यं निकर्षाविहा ||
+तत्त्वं [[चेप्परिशीते|चेत् परिशील्यते]] तव पर-ज्योतिर्-मयस्याम्बुजं  
+चक्षुः-पाद-[[कमं|करैस् समं]] न ! कनकं शुद्धं न ते [[वर्षणा|वर्ष्मणा]] ।  
+औपम्यं [[जगतान्त्र|जगताऽत्र]] कल्पितम् इदं सर्वं च हीनोपमा  
+[[बाभाव|बाभात्य् एव]] तव स्तवेषु बहुशस् सत्यं निकर्षावहा ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -199,11 +201,109 @@ Of things worldly, will be mere words, insipid and foggy.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता ॥ यथार्थवन्नु हेळलारम्भिसिदरॆ ऎलै दिव्य तेजो मूर्तिये ! तावरॆपुष्पगळु निन्न नेत्र पाद हस्तगळिगॆ सदृशवाग लारवु ; शुद्धि माडल्पट्ट उत्तमवाद बङ्गारवु निन्न दिव्यशरीरद कानिगॆ समानवागलारदु; आदुदरिन्द ई लोकदल्लि उपमान वन्नु हेळि निन्नन्नु स्तोत्र माडुव प्रयत्नवॆल्ला प्रायण हीनो पमॆयागि उपमेयक्कॆ निकर्षवन्ने उण्टुमाडिदन्तॆ आगुवुदु. (इदरिन्द निन्न दिव्यानयुव सौरातिशयवु वर्णिसलशक्यवादुदॆन्दु तात्सर.)
+[[P233]]
+
+**[[प्र1|प्र॥]]** परंशोदि - सर्वोत्कृष्टवाद तेजो-मूर्तिये, कट्टु उरैक्किल् - निर्णयिसि हेळबेकादरॆ, तामरै - तावरॆपुष्पगळु, र्नि - निन्न, कण् पादम्कै - नेत्र-पाद-हस्तगळिगॆ, ऒब्बा - सदृशवागलारवु. शुट्टु उरैत्त - बॆङ्कियल्लि करगिसि शुद्धि माडल्पट्ट, नर्ल्‌ - [[उत्तम वाद|उत्तमवाद]] बङ्गारवु, र्उतिरुमेनि - निन्न दिव्य-मङ्गळ-विग्रहद (शरीरद), ऒळि - [[कानिगॆ|कान्तिगॆ]], ऒट्टादु - समानवागलारदु. इवुलकु - ई लोकवु, ऒट्टु उरैत्तु - उपमानवन्नु हेळि, उपु क, ऎल्लाम् - निन्नन्नु स्तोत्रमाडुवुदॆल्ला, पॆरुमालुम् – अत्यधिकवागि ([[प्राह्मण|प्रायशः]]), पट्टु उरैयाय् - मनस्सु बन्दन्तॆ मातनाडिदुदागि, [[पुष्म|??]] वस्तुविगॆ ([[उप मेयक्कॆ|उपमेयक्कॆ]]) न्यूनतॆयन्ने (निकर्षवन्नॆ), काट्टु माल् - तोरिसुवुदष्टॆ.
+
+**ता॥** यथार्थवन्नु हेळलारम्भिसिदरॆ ऎलै दिव्य-तेजो-मूर्तिये ! तावरॆपुष्पगळु निन्न नेत्र-पाद-हस्तगळिगॆ [[सदृशवाग लारवु|सदृशवागलारवु]] ; शुद्धि माडल्पट्ट उत्तमवाद बङ्गारवु निन्न दिव्य-शरीरद [[कानिगॆ|कान्तिगॆ]] समानवागलारदु; आदुदरिन्द ई लोकदल्लि [[उपमान वन्नु|उपमानवन्नु]] हेळि निन्नन्नु स्तोत्र माडुव प्रयत्नवॆल्ला [[प्रायण|प्रायशः]] [[हीनो पमॆयागि|हीनोपमॆयागि]] उपमेयक्कॆ निकर्षवन्ने उण्टुमाडिदन्तॆ आगुवुदु. (इदरिन्द निन्न [[दिव्यानयुव|दिव्यावयव]]-[[सौरातिशयवु|सौन्दर्यातिशयवु]] वर्णिसलशक्यवादुदॆन्दु [[तात्सर|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s exquisite charm can best be enjoyed only by drinking it in, with one’s eyes and mind. Words are but poor substitutes, and the comparisons, simiḷies and analogies indulged in by us, worldlings, are much too-feebḷe and faulty too, and cannot, therefore, describe the Lord’s exquisite features effectively.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr says “Since there is nothing comparable to azhagar emperumAn‘s beauty, the praises of the worldly people are not going to add more glories to emperumAn and in reality it would only cause insult to his greatness \[since his greatness cannot be fully comprehended and glorified\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the lack of examples for the beauty of emperumAn which is spoken about.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the second pAsuram – AzhwAr investigates if there are any examples for azhagar emperumAn‘s beauty; since there are no such examples, he says “it is incomparable”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paranjOdhi – Oh supreme light (bhagavAn)!  
+katturaikkil – when clearly said  
+thAmarai – lotus flower  
+nin – your  
+kaN pAdham kai – divine eyes, divine feet and divine hands  
+ovvA – does not compare to  
+suttu – molten  
+uraiththa – prepared  
+nan – good/best  
+pon – gold  
+un – your  
+thirumEni – divine (spiritual) body/form’s  
+oLi – collective radiance  
+ovvAdhu – does not compare to
+
+Thus,  
+i – indha – this  
+ulagu – world  
+ottu – as matching example  
+uraiththu – told  
+unnai – you  
+pugazhvu – glorifying  
+ellAm – all  
+perumbAlum – mostly  
+patturaiyAy – explained as seen/understood
+
+the object of the example \[i.e., bhagavAn\] is  
+puRkenRE – as something inferior  
+kAttum – will show
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh supreme light! When clearly said, lotus flower does not compare to your divine eyes, divine feet and divine hands; the best molten gold that is prepared does not compare to the collective radiance of your divine (spiritual) body/form. Thus, whatever is told in this world as matching example in glorifying you, are all  mostly explained as seen/understood \[by the individuals\] and will only lead to showing bhagavAn (the object of such examples\] in poor light \[Lotus flower, gold etc., have acquired greatness; but emperumAn has natural greatness; hence, comparing such objects to bhagavAn will make one think that emperumAn is only as great/beautiful as those examples, but in reality his greatness/beauty is too great\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *katturaikkil* – One can experience bhagavAn and only be immersed in him and cannot speak about such experience \[kattu – experience and uraikkil – if it is possible to explain\].
+- *katturaikkil* – katturai – a full/single word meaning “if it can be explained”. Even if all of the \[best\] lotus flowers are compared to your divine eyes, divine feet and divine hands collectively, they are no match. Even individually the eyes, feet and hands cannot be compared to all the lotus flowers. \[Why did AzhwAr not sing from the divine feet to hands going upwards as we are suppose to do?\] Two explanations – 1) The reason for the order eyes, feet and hands is, eyes which gave the cool \[merciful\] glance, the divine feet at which we will fall after being won over by him and the hands that will lift us up and embrace us. 2) Since it is said in “*na SAsthram naiva cha krama:*” (for those with unlimited devotion towards SrIman nArAyaNan, the rules of SAsthram do not apply), AzhwAr is just sharing his divine experiences \[which are beyond the ordinary rules of SAsthram\] through his pAsurams. His experiences in previous pAsuram lead to the words in this pAsuram, i.e., “*nin kaN*” relates to “*mudichchOdhi*“, “*pAdham*” relates to “*adichchOdhi*” and “*kai*” is a sample of his experience in between the crown and the divine feet.
+- *sutturaiththa …* – Explains this to highlight that gold is not a match for emperumAn .
+- *sutturaiththa* – The best gold which was molten and then purified further will not match the radiance of your natural divine form. Only if “gold” were explained with so many adjectives (molten, purified, best), it can at least be discarded as incomparable (without those, we cannot even start comparing the gold with emperumAn‘s radiance). His divine form is explained in manu smruthi 12.122 as “*rukmAbham*” (having the complexion of molten gold).
+- *otturaiththu* – ottu – sadhruSam – matching. They (people who compared) explained it as comparable to you.
+- *ivvulagu* – As said in “*manjA: krOSanthi*” (bed is making noise), those worldly people who do not understand anything beyond their perception. It is also explained as those people who cannot even comprehend these worldly matters properly.
+- *unnai* – One who is known from SAsthram alone and even when such SAsthram tries to glorify you, it declares its inability as in thaiththiriya upanishath “*yathO vAchO nivarthanthE*” (the words are returning from glorifying that brahmam) – such you (emperumAn).
+- *pugazhvellAm* – even if told as the true glories and additional non-existing glories
+- *perumbAlum* – greatly, mostly
+- *patturaiyAy* – what is felt in the heart, if said as it is (without thinking through). Alternative explanation – speaking casually without analysing.
+- *puRkenRE kAttumAl* – it is showing him in poor light only. If he tells something that does not match bhagavAn, how would that show bhagavAn in poor light? If someone who does not know about the structure of gems looks at a precious gem and says “this looks like a salt crystal”, the one who listens to that will believe it as a salt crystal only and due to that the gem will become worthless too. Similarly, any praising done by anyone here towards bhagavAn will only lead to such disgrace.
+
+What is the basis for the cause of such disgrace?
+
+- *paranjOdhi* – As said in nArAyaNa sUktham “*nArAyaNa parOjyOthi:*” (SrIman nArAyaNan, the supreme light), he is different from all other entities \[so, worldly praises will not be able to do justice to his greatness\].
+</details>
 </details>
 </details>

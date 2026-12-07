@@ -1,7 +1,6 @@
 +++
 title = "०१ पत्तुडैयडि यवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१३ - ०१</summary>
 
 पत्तुडै यडियवर्क् कॆळियवऩ्, पिऱर्गळुक् करिय  
@@ -34,7 +33,7 @@ but hard for others to attain:
 भक्तियुळ्ळ पादसेवकरिगॆ अत्यन्त सुलभनागियू, इतररिगॆ दुर्लभनाद आश्चर्यकारियागियू, श्रीदेवियु आशॆपडुवन्थवनागियू, पडॆदुकॊळ्ळबेकाद नम्म अपरूपवाद तिरुवडियागियू \(स्वामियागियू\), कडगोलिनिन्द चॆन्नागि कडॆद बॆण्णॆय कळविनल्लि ऎदॆयल्लि चॆन्नागि \(तुम्ब\) कट्टल्पट्टु, हेगॆ \(याव बगॆयल्लि\) ऒरळिनॊडनॆ कूडिकॊण्डु इरुत्ता अत्तद्दू अवन सौलभ्यवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासानां भक्ति-भाजाम् अतिशय-सुलभो [[ग्नाश्रितानां|ऽनाश्रितानां]] दुरापः
 [[स्वाश्वर्यः|स्वाश्चर्यः]] पद्म-जातात्यभिमत-विषयो ऽलभ्य-लाभो ऽस्मद्-ईशः ।
@@ -44,8 +43,10 @@ but hard for others to attain:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-भक्तानां सुलभोऽस्ति दुर्लभतमस्त्वन्यात्मनामद्भुत-  
-श्रीकान्तः परमः प्रभुश्च किल नः प्राप्यो न चान्यैरसौ । मन्थोद्यन्नवनीतचौर्यविधया चोलूखले बन्धभा- ग्वक्षः पार्श्वतले, भयाद्विलपतस्सौलभ्यकाष्ठाऽस्य का ? ॥
+भक्तानां सुलभो ऽस्ति ! दुर्लभ-तमस् त्व् अन्यात्मनाम् अद्भुत-  
+श्री-कान्तः परमः प्रभुश् च किल नः [[प्रा न चारसौ|प्राप्यो न चान्यैर् असौ]] ।  
+[[मनोदन्नवनीतचौरविधया चोलूखले बन्मभा|मन्थोद्यन्-नवनीत-चौर्य-विधया चोलूखले बन्ध-भाग्]]  
+[[क्षःपार्श्वतले ! भयालपतसौलभ्य काष्ठा ७स्य का?|वक्षः-पार्श्व-तले, भयाद् विलपतस् सौलभ्य-काष्ठा ऽस्य का ?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -212,7 +213,7 @@ Those who unto Him turn their minds, in utter devotion, He is easily accessible 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:1. The Lord Kṛṣṇa showed His saulabhyaguṇa**
 
@@ -415,16 +416,125 @@ The Āḻvār, graciously interprets the nature of the Lord’s simplicity. ‘W
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति सत्तु है-भक्तियुळ्ळ, आडिदवरु आश्रितरिगॆ, ऎळियर्व-सुलभ नागि, ४८ कुक्कु-इतरङ्गॆ, अन्दु-दुर्लभ (रॊन्दलशक्य) नाद, वित्तर्क-आश्चय्य भूतन- ; मलमक पदॊनॆयाद लक्ष्मि देवियु, निरुमुम्- प्रीतिसुवन्त नॆल अरुहॊन्दलशक्य नाद, नम् अडिक नम्म स्वामिय; मत्तु मत्तिनिन्द, उ प्रयत्न 
-तृतीय दशक, 
-25 
-दॊडनॆ, कडॆ -कडॆद, वॆण्णॆ-बॆण्णॆय, कळविनिल्' - चौल्यदल्लि, उरविडै- वक्षस्थलद पार्श्वदल्लि, आप्पुण्णु कट्टल्पट्टु, उरलिनोडु-ऒरळिनॊ डनॆ, इरुन्नु -निश्चलवागिद्दुकॊण्डु, एय-भयदिन्द स्वरहॊरड दन्तॆ बिक्कि बिक्कि अळुव, ऎळिवु-सौलभ्यवु, ऎम्-यावप्रकारवो !!!
+(१) पत्तु पैयडियवळियर्व पि कळुक्करिय  
+विश्वर्क, मलर्‌मकळ विरुव नरुव लडिकळ,  
+मत्तु कडॆवॆण्णॆय‌ कळविनिखरविडै याप्पुण्णु,  
+ऎत्ति- मुरलिनोडिरुडिय नॆळिवे ॥
 
-ता॥ भक्तरिगॆ सुलभनागियू, इतररिगॆ दुर्लभवागियू, आश्चय्य भूतनागि, लक्ष्मीदेवियिन्द प्रीतिसल्पडुववनागियू इरुव नम्म स्वामियाद सर्वेश्वरनु, नवनीतचौरवं माडि ऒरळिगॆ कट्टि हाकल्प ट्याग बिक्कि बिक्कि गद्दद स्वरवुळ्ळवनागि भीतियिन्द अळुवन्तॆ नटिसुत्तिद्द सौलभ्यवु ऎन्तहुदो !!! (सर्वेश्वरनु आग ई प्रकार भीतनन्तॆ नट सुत्तिद्दुदरिन्द ई सौलभ्यवु अत्याश्चर करवॆन्दु तात्सर) (२) ऎळिवरुमियल्लिन निवरल, पलपिप्पाय,
+**ता॥** भक्तरिगॆ सुलभनागियू, इतररिगॆ दुर्लभवागियू, [[आश्चय्य भूतनागि|आश्चर्य-भूतनागि]], लक्ष्मीदेवियिन्द प्रीतिसल्पडुववनागियू इरुव नम्म स्वामियाद सर्वेश्वरनु, [[नवनीतचौरवं|नवनीत-चौर्यवं]] माडि ऒरळिगॆ कट्टि [[हाकल्प ट्याग|हाकल्पट्टाग]] बिक्कि बिक्कि [[गद्दद स्वरवुळ्ळवनागि|गद्गद-स्वरवुळ्ळवनागि]] भीतियिन्द अळुवन्तॆ [[नट सुत्तिद्दुदरिन्द|नटिसुत्तिद्दुदरिन्द]] ई सौलभ्यवु [[अत्याश्चर करवॆन्दु तात्सर|अत्याश्चर्यकरवॆन्दु तात्पर्य]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is said to have gone into a trance for as many as six months, contemplating the amazing simplicity of the Supreme Lord, as brought out in this stanza.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पत्तुटै अटियवर्क्कु ऎळियवऩ्, पिऱर्कळुक्कु अरिय  
+वित्तकऩ् मलर्मकळ् विरुम्पुम् नम् अरुम्पॆऱल् अटिकळ्  
+मत्तुऱु कटैवॆण्णॆय् कळविऩिल् उरविटैयाप्पुण्टु  
+ऎत्तिऱम् उरलिऩोटु इणैन्तिरुन्तु एङ्किय ऎळिवे!  
+
+pattuDai aDiyavarkku eLiyavan, piRargaLukku ariya vittagan malar magaL virumbum nam arum peRal aDigaL mattuRu kaDai veNNai kaLavinil uraviDai yAppuNDu ettiRam uralinODu iNaindirundu E’ngiya veLivE.
+
+peRal arum, malar magaL virumbum nam aDigaL, pattuDai aDiyavarkku eLiyavan, piRargaLukku ariya vittagan, mattuRu kaDai veNNai kaLavinil uram iDai yAppuNDu uralinODu iNaindirundu E’ngiya eLivu ettiram! – It is impossible to describe the saulabhyam of emperumAn, the Consort of SrI, who is easily accessed by His true devotees, and who is beyond reach for the non-devotees, as illustrated by His act of remaining – as if helpless, tied to the mortar after stealing butter from the gopis’ houses.
+
+svAmi DeSikan identifies the guNa sung in pASuram 1.3.1 as ‘sva-bhaktaih bandanArhatvAt’ – He who lets Himself be bound by His devotees. It was not just yaSodA who was able to thus bind Him through love; all His devotees can bind Him through love – He is such a sulabhan – easy to attain through devotion. [[P93]] Paratvam alone is not sufficient in order to enable the jIva-s to surrender to Him with the full confidence that He will accept the jIva. saulabhyam is equally essential. It is this guNa of saulabhyam of emperumAn that is sung in tiruvAimozhi 1.3. BhagavAn is difficult to access only for those who do not have devotion to Him; but, for His devotees He is sulabhan. pASuram 1.3.1 sings about "pattuDai aDiyavarkku eLiyavan" - sva-bhaktaih bandhArhatvAt - He lets Himself be tied by His devotees through their devotion. YaSodA tied Him with a tiny stretch of rope, and He stood powerless, just pretending to cry - mattuRu kaDai veNNai kaLavinil uraliDai AppuNDu ettiRam uralinODu iNaindirundu E'ngiya eLivE!". Many gopi-s tied Him up with their love for Him. The guNa to be enjoyed is that He submits Himself to easy access and lets Himself be tied by their devotion.
+
+In the first tiruvAimozhi, BhagavAn's paratvam is pointed out; in the second, AzhvAr advises us to surrender to Him with devotion. The natural question that arises is: Given that He is sarvasmAt paran, is it even possible to approach Him- This is like asking someone who has lost both his hands, to climb on an elephant. In the current tiruvAimozhi, AzhvAr points out that BhagavAn is easily accessible to those who truly want to attain Him - He is like the elephant that kneels down so that the person without both hands can still climb on it.
+
+He takes incarnations so that He is available to those of us who want to access Him. He takes incarnations such as the KRshNa incarnation that are filled with saulabhyam. It is up to us to meditate on Him and attain Him. SrI KRshNa incarnation that is filled with saulabhyam [[P94]] SrImad TirukkuDandai ANDavan points out that 'pattu' in "pattu uDai" is not a reference to bhakti yoga that is very difficult to follow for even the most intense practitioners; it is a reference to 'paRRu' - 'ASA lESam' - the tiniest amount of desire to reach Him. Some even interpret the word 'pattu' to mean 'advesham - lack of hatred to Him'; in other words, He is a sulabhan to those who do not have hatred towards Him; that is all what He looks for. It is His nature to not forsake anyone who approaches Him with genuine love - "mitra bhAvena samprAptam ne tyajeyam". He is One who declared that He is the 'servant' of sage ViSvAmitra when He accompanied him to protect his yAga - imau sma muni SardUla ki'nkarau samupasthitau. He tells arjuna that it is His nature that He is easily accessed by a truly devoted one, just as the complexion of an individual (being dark, fair, etc,) is natural to that individual. BhagavAn has demonstrated this by being a messenger, by being a Charioteer, etc. Perhaps more illustrative is the fact that rAvaNa could not even as much as move LakshmaNa when he had lost conscience in the battlefield, whereas devotee HanumAn just easily carried away the same LakshmaNa with no difficulty whatsoever. He is One who let the cowherd girl YaSodA tell Him - "Now, if You are capable, release Yourself from this mortar to which You are tied" - "yadi Saknoshi gaccha tvam"; She tells this Infinite Power above all powers - "If You are capable". He just remains tied - such is His saulabhyam to His devotee. She says "Shut up!", and He just stands without crying, without moving. All we need to do is to have the faintest amount of desire to attain Him (ASA leSam, to use SrImad ANDavan's words).
+
+SrI UV points out that, consistent with AzhvAr's use of the plural - "paTTuDai aDiyavarkku", svAmi DeSikan uses the plural "bhaktaiH". He also gives another interesting meaning to the words "bhaktaih bandha arhatvAt" of svAmi DeSikan - He Who has made Himself easily available to mix with His devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+nammAzhwAr desirous to cite some examples for emperumAn‘s saulabhyam (simplicity), starts instructing based on krishNAvathAram but thinking about his act of stealing butter, AzhwAr becomes immersed in that.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paththudai – having bhakthi (devotion)  
+adiyavarkku – for devotees  
+eLiyavan – easily approachable  
+piRargaLukku – for those others (who lack devotion)  
+ariya – difficult to reach  
+viththagan – very wise  
+malarmagaL – (being joyous about the two aspects of being *eLiyavan* and *ariyavan*) one who is having the lotus flower as her residence  
+virumbum – being desired by  
+peRal – to get  
+arum – difficult  
+nam adigaL – our swAmy (master)  
+maththu – by the churning staff  
+uRu – with great effort  
+kadai – churned  
+veNNey kaLavinil – while stealing of butter  
+uravidai – in the chest  
+AppuNdu – being tied/bound  
+uralinodu  iNaindhirundhu – staying together with the mortar tirelessly  
+Engiya – crying out of fear  
+eLivu – simplicity  
+eththiRam – how is it possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is easily approachable for his devotees and most difficult to approach for others who lack devotion – because of these two aspects he is greatly liked by srI mahAlakshmi who lives in the lotus flower. This swAmy (master) of ours is the most difficult to get – yet he was caught while stealing butter which was churned with great effort using the churning staff and he was bound in the chest and was crying out of fear. How is this simplicity possible for him (who is supreme)?
+
+bhakthi is said as “paththu” by AzhwAr , viththagan means Ascharya bhUthan (most extraordinary personality).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Such devotion (explained in previous padhigam) will not develop unless we experience bhagavAn. But such experience cannot be acquired by our limited senses since he is beyond our senses as explained in *mananagam* pAsuram. So, have we lost the opportunity for being uplifted? AzhwAr starts explaining that for those who have the desire to see him, he is easily approachable and for those others he is difficult to be approached. Citing an example of his act of stealing butter, from krishNAvathAram, AzhwAr starts wondering and says “Is it not enough to have appeared as a human being so everyone can approach him? Why should he be bound to a mortar and shiver at the sight of his mother for stealing butter? Why did you he this?”.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paththu* – Is AzhwAr talking about bhakthi (devotion) or para bhakthi (the ultimate/full devotion? Here AzhwAr is talking about very basic desire or even the act of not stopping emperumAn‘s mercy. This is because, AzhwAr is talking about emperumAn‘s saulabhyam (simplicity) here and not parathvam (supremacy). As bhagavAn himself says in srI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna samprAptham na thyajEyam kathanchana…*” (When one approaches me with adhvEsham (no hatred), Abimukhyam (being friendly towards me), I will never give up such persons …). He is seeking out everyone to shower his mercy on that person- all he expects is that desire (which is a natural quality) from the jIvAthmA.
+- *udai* – having. Having such adhvEsham, Abimukhyam itself is considered as a great trait. This is the greatest wealth – emperumAn considers such persons who engage in bhagavath vishayam in this world to be greater than nithyasUris. He takes on their responsibilities as his own burden. srI vibhishaNAzhwAn was glorified as anthariksha gathas srImAn (the most wealthy person who has started his airborne journey towards srI rAma) after giving up the wealth of lankA. iLaiya perumAL (srI lakshmaNa) was glorified as “lakshmaNO lakshmI sampanna:” (lakshmaNa who has abundance of kainkarya srI).
+- *adiyavarkku* – for the devotees. this is also per emperumAn‘s consideration – he considers even those who have basic desire as equivalent to srI mahAlakshmi et al.
+- *eLiyavan* – he presents himself completely under their control. When arjuna asked krishNa “Why you are attached to your devotees even though I have heard about you as “*param brahma param dhAma…*” (supreme brahmam, the supreme abode, etc)?” kaNNan emperumAn replies “This is natural for me”. Unlike princes who give some commitments during difficult times to others but will take back their commitment when they become princely again, bhagavAn always shows his simplicity towards his devotees – he would even go as a messenger for them.
+- *piRargaLukku ariya viththagan* – viththagan in thamizh is the same as vismanIya (astonishing) in samskrutham. Here piRar (others) are those who want to use emperumAn for their personal benefits. He is uncontrollable for them. Here the astonishing aspect is that though he is totally under the control of yasOdhA et al he was uncontrollable by pUthanA et al. When krishNa was resting before the kurukshEthra battle began, arjuna and dhuryOdhana came to him – he gave himself to arjuna and gave pangaLam (his soldiers – worthless in comparison to him) to dhuryOdhana. Just like our AchAryas accepted only emperumAn as upAyam (as in the case of arjuna) and others held other achEthanams (insentient – karma, gyAna, bhakthi yOgams etc) as upAyam (as in the case of dhuryOdhana). When srI lakshmaNa got hurt and fainted in the battlefield, rAvaNa came along with his soldiers and tried to carry him – but he could not lift him due to the hatred he had. But hanuman came and lifted lakshmANa most casually since he was greatly devoted. It is not that lakshmaNa tricked rAvaNa – it was just natural that hanuman could lift him. Note: Whatever is said for lakshmaNa applies to srI rAma as well.
+- *malarmagaL virumbum* – His supremacy and simplicity are due to his connection with srI mahAlakshmi.
+- *nam arum peRal adigaL* – nam (our) highlights his established supremacy as in purusha sUktham etc. Here lakshmI sambandham (connection to srI mahAlakshmI) is also established by vEdham.  Being dear to srI mahAlakshmi is the main criterion for being the supreme lord.
+- *maththuRu kadai veNNey* – AzhwAr further explains the simplicity which was highlighted in the beginning of the pAsuram. Its the same valiant bhagavAn with great shoulders which churned the milk ocean – now being caught for stealing butter in this cow-herd community. “*kadai veNNey*” indicates past, present and future tenses. piLLAn explains that when the curd is being churned (even before butter fully forms), kaNNan emperumAn grabs it and eats it just like a hungry person would even grab half-boiled rice.
+- *uravidai* *AppuNdu* – bound in the chest area. He was bound where srI mahAlakshmi resides. Or it can also be said as “the one who is majestic like bull is bound now”. It can also be considered as “*udharam*” being said as “*uram*” – udharam means waist as one of his names is dhAmOdharan (one who is bound by rope in the waist area). When caught stealing butter, yasOdhA mAtha binds him with the mortar and threatens him “if capable you can release yourself”.
+  - That brahmam which is hailed in svEthasvathAra upanishath as “…*parAsya sakthir vividhaiva srUyathE…*” – that supreme bhagavAn’s who has full ability is being bound here.
+  - The one who is the cause for everything (being bound in samsAram, sustenance and liberation) is being bound here.
+  - The one who controls brahmA et al merely by his will is being bound by a simple cow-herd girl.
+  - As explained in bhagavath gIthA 4.10 “…*thyakthvA dhEham punar janma* *naithE mAmEthi…*” – one who said “you will reach me and never be bound in this samsAram” again is being bound here to relieve us from the samsAram.
+- *uralinOdu iNaindhirundhu* – he stood just like the mortar without any movement (out of fear).
+- *Engiya* – the stage before crying – seeing helplessly, lips quivering, etc.  This is the only difference between krishNa and the mortar now.
+- *eththiRam* – One who was said in thiruvAimozhi 1.1.1 as “*uyarvaRa uyarnalam udaiyavan*” is like this. He is glorified in thaiththiriya upanishath as “*yathO vAchO nivarththanthE*” (beyond the reach of words) for his supremacy – now we are seeing that in his simplicity. AzhwAr cannot comprehend as to how emperumAn presents himself as such helpless child even after being the most supreme lord.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ मिन् कॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५३ - ११</summary>
 
 मिऩ्कॊळ् सेर्बुरि नूल्गुऱ  
@@ -18,7 +17,7 @@ title = "११ मिन् कॊळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विद्युद्-ग्राहि-श्रित-यज्ञसूत्र-वामनो भूत्वा विस्तृत-भूमिं स्वीकृतवतः, बलवद्-वञ्चकस्य चरणयोः उपरि कुरुकापुरी-शठकोपेन उक्ते । [[गानशा- लिसहस्र|गान-शालि-सहस्रे]] एतद्-दशकं तिरुवण्वण्डूरि, माधुर्य-शालि-गाथा-रूपम् अभ्यसितुं समर्थाः मदनाः विद्युन्मध्यानाम् ॥ ११ ॥
 </details>
@@ -40,7 +39,7 @@ they will be like Kama for women with waists thin as lightning:
 मिञ्चिगॆ समनाद प्रकाशवन्नुळ्ळ देहक्कॆ तक्कन्थ यज्ञोपवीतवन्नु धरिसिद कुळ्ळ ब्रह्मचारियागि, विस्तारवाद भूमण्डलवन्ने तन्न अडियन्ने विस्तरिसि आ ऒन्दे अडियिन्द अष्टन्नू अळॆदुकॊण्ड महावञ्चकनाद भगवन्तन तिरुवडिगळन्नु कुरितु कुरुगूर् शठगोपनु \(नम्माळ्वाररु\) रचिसि हेळ्द ऒन्दु साविर पाशुरगळल्लि हत्तन्नु तिरुवण् वण्डूरन्नु कुरितद्दन्नु हितकरवागि हाडबल्लवरु मिञ्चिनन्तॆ बळुकुव नडुवुळ्ळ कामिनियरिगॆल्ला कामुकरे आगुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शम्पा-जित्-क्षम-सूत्र-वामन-वटोर् लोकान् उरून् क्रान्तवत्-
 पादस्योत्तम-वञ्चकस्य कुरुका-श्रीमत्-शठ-द्विट्-कृते ।
@@ -126,13 +125,13 @@ The chanters of this decad will be coveted by the Lord and His devotees, the Aps
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकमभ्यस्यन्तः, कामिनीनां कामुका यथा भोग्या भवेयुस् तथा सर्वेश्वरस्य [[स्पृहाविषय | भवेयुरित्याह|स्पृहा-विषयाः भवेयुर् इति आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 विद्युद्-ग्राहि-श्रित-यज्ञसूत्र-वामनो भूत्वा - सौदामिनीं विजित्य श्यामलस्य विग्रहस्य परभागार्ह-सम्बन्ध-वच्-छ्रित-यज्ञोपवीतवान् श्रीवामनो भूत्वा । इदानीम् एवम् उच्यते - तस्य [^33_1] सर्वस्व-प्रदानस्य अनुकूलेन विनीत-वेषेण सह गतवान् इति ज्ञापयितुम् । ‘दिवसम् अपश्यम् ’ (द्वि॰ तिरु॰ अ॰ ८१) इति उक्तस्य वैशद्यस्य पूर्वा सन्ध्या । दूत-प्रेषणे ऽपि अशक्तत्वं यथा भासेत तथा याचको भूत्वा [^33_3], एतद्-विश्लेषं प्राप्य आगतस्य सङ्कोचः सर्वो ऽपि विग्रहे भासते । विस्तृत-भूमि-स्वीकृतवतो बलवद्-वञ्चकस्य चरणयोः उपरि -- भूमि-विस्तारे सर्वत्र तस्य एकम् अपि यथा अवशिष्टं न स्यात् तथा अपहृतवतोः महा-वञ्चकस्य चरणयोः । 
 
@@ -146,7 +145,7 @@ The chanters of this decad will be coveted by the Lord and His devotees, the Aps
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आधे तु षष्ठशतकस्य मुनिस्तथार्तो नारीसमाधिमधिगम्य निजामवस्थाम् ।
@@ -162,7 +161,7 @@ The chanters of this decad will be coveted by the Lord and His devotees, the Aps
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, कामिनियों को कामुकों की तरह सर्वेश्वर के अतिशय प्रिय बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -234,5 +233,85 @@ The chanters of this decad will be coveted by the Lord and His devotees, the Aps
 चत्वात् स्वामिभावाद्विपदि सबितया बिट्टदृश्याधरत्वा- दब्बि क्यामात्म काना धृततुलसितया निर्जराधीशभावात् । रक्ताभासाङ्घि भावात् पृथुमकुटतया ७७श्चरचल्याविशेष्टॆ- ल०काध्वंसाच्च कृष्ण शठजिदकथयदेशिकद्वारगम् ॥ 
 (ई प्रथमदशकद सारांश)- 
 ई दशकदल्लि-श्री शठारिमुनिवररु नायिकावस्थॆयं पडॆदु तिरुवण्वर् (श्रीमधुकृतुरी)-ऎम्ब दिव्यदेशद स्वामिय सन्निधिगॆ - कुरुकु - करुनाराय् - पक्षिसमूह-हंस-कोकिलॆ-गिणि- पूवै-भ्रमर-इत्यादिगळन्नु दूतकृत्यदल्लि प्रेरिसि, तन्न पक्षवागि अवनल्लि ऒन्दु मातन्नु हेळि तन्नन्नू अवनु रक्षिसुवन्तॆ माड बेकॆन्दु प्रार्थिसि इरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by SrIvaishNavas”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by sarvESvaran”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+min – splendour  
+koL – having  
+sEr – matching his divine form and glory  
+puri nUl – having divine yagyOpavIdham (sacred thread)  
+kuRaLAy – as vAmana (dwarf)  
+agal – expansive  
+gyAlam – earth  
+koNda – having exclusively for himself  
+van – very strong, to be agreed upon by the one who gives and the people of the world  
+kaLvan – having mischief  
+adi mEl – on the divine feet  
+kurugUrch chatakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+paN – tune  
+koL – consuming the words in it  
+AyiraththuL – among the thousand pAsurams  
+thiruvaNvaNdUrkku – for thiruvaNvaNdUr  
+in – sweetness  
+koL – having  
+pAdal – song  
+ivai paththum – this decad  
+vallAr – who can practice  
+min – shining/thin like lightning  
+idaiyavarkku – those who have waist portion  
+madhanar – desirable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn as vAmana is wearing splendorous, divine yagyOpavIdham which is matching his divine form and glory, possessing the expansive earth exclusively for himself, being mischievous, to be agreed upon by the one who gives and the people of the world. nammAzhwAr mercifully spoke on the divine feet of such emperumAn these thousand pAsurams where the tune consumes the words. Among those thousand pAsurams, this sweet decad is for thiruvaNvaNdUr. Those who can practice this decad, will be desired by those who have waist portion which is shining/thin like lightning. With this – it is implied that those who are well versed in this decad will bring joy to the bhAgavathas who are radiant due to not surrendering to anyone else as explained in the middle portion of [thirumanthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *min koL sEr puri nUl kuRaLAy* – As SrI vAmana who is wearing the divine sacred thread which is having a contrast colour with his dark complexion which outshines lightning \[in its shine\]. The reason for speaking about vAmana form is to highlight his humble entry in the vicinity of AzhwAr to offer himself to AzhwAr. It is like the precursor for emperumAn‘s arrival which is said as in iraNdAm thiruvandhAdhi 81″*pagal kaNdEn*” (I saw the dawn) \[his approaching of parAnguSa nAyaki in the next decad to pacify her\]. Not having the ability to send a messenger, he himself arrives in a dwarf form feeling fully ashamed of being separated from AzhwAr.
+- *agal gyAlam koNda van kaLvan adi mEl* – On the divine feet of the greatly mischievous emperumAn who grabbed everything from mahAbali. It is like the sunrise for “minnidai madavAr” (next decad where he comes looking to be accepted by AzhwAr); that is, just as emperumAn removed the pride of mahAbali and took everything from him, he united with parAnguSa nAyaki eliminating her pride which she acquired out of romantic quarrel. But, the pride of the enemy is not the same as the pride of a lover. That can be destroyed, but this cannot be destroyed \[since these are intimate interactions\]. When some one manifests anger without any reason \[as in the case of romantic quarrel\], it only increases when the person \[who is the target of the anger\] appears in front. Her anger/pride will not decrease even in his presence.
+- *paN koL Ayiram –* As Izham (an island such as lankA) was filled with bamboo shoots, the tune is abundant \[subduing the words\].
+- *in koL pAdal vallAr* – Those who are well versed in these sweet pAsurams. There is no need for palaSruthi (result of singing the pAsurams); singing this in itself is the enjoyable result.
+- *madhanar minnidaiyavarkkE* – Just like lovers are desired by damsels, those who practice this decad are desired by SrIvaishNavas; if this is not the case \[i.e., if it is taken literally\],why would AzhwAr who said in thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*” (Are you trying to finish me showing various worldly pleasures?) and in thiruvAimozhi 6.9.8 “*puRaththittu innam keduppAyO*” (are you planning to engage me in worldly pleasures and spoil me further), will now say that they will be enjoyed by women; he is saying that just as damsels enjoy their lovers, they \[those who sing these pAsurams\] will be enjoyed by emperumAn and SrIvaishNavas; even previously, AzhwAr just said “*thAmarai*” (the example) and left out emperumAn’s divine feet \[this is explained in thamizh grammar as “*muRRuvamai*“, where the example is directly highlighted  without the object of the example as in thiruvAimozhi 6.9.9 “*thAvi vaiyam koNda thadam thAmaraigatku*” (the lotus flower which measured the world)\]; when an example is exactly matching the object of the example, the example itself can be cited \[without the object of the example\]; same principle can be explained using the words “*adhu pOla*” (like that) and “*adhu thAn*” (only that).
+</details>
 </details>
 </details>

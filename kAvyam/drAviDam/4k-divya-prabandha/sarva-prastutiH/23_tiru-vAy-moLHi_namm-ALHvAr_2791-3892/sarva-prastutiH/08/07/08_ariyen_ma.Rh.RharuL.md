@@ -1,7 +1,6 @@
 +++
 title = "०८ अरियेन् मऱ्ऱरुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३६ - ०८</summary>
 
 अरियेन् मऱ्ऱरुळ् ऎन्नैयाळुम् पिरानार्  
@@ -14,7 +13,7 @@ title = "०८ अरियेन् मऱ्ऱरुळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 न जानाम्य् अन्यां कृपां ममेशितोपकारक, अकाण्डम् एव कृपां कुर्यात् कुर्वतां प्रीतः ।  
 अल्पस्य मम चित्ते त्रिलोकीं स्वस्य, नीत्योदरे निधाय स्थित्वा निर्वृतः ॥ ८ ॥
@@ -33,7 +32,7 @@ and keeps them in his stomach has entered my heart and stays there.
 “ननगॆ अनेक उपकारगळन्नु माडि नन्नन्नु तन्न दासनागिसिकॊण्ड स्वामियु मूरु लोकगळल्लू इरुव मूरुविधवाद चेतन, अचेतनरन्नू तनगू अमगळिगू इरुव सम्बन्धक्कॆ कॊञ्चवू कुन्दुबारदन्तॆ, अम तनगॆ सेरिदवॆन्दु उक्किद प्रीतियिन्द अमगळन्नु तन्न हॊट्टॆ यल्ले इट्टुकॊण्डवनु हागे अत्यन्त अल्पनाद नन्नमनस्सिनल्लू आ मूरुलोकगळल्लिरुव ऎल्ल जीविगळॊडनॆये निन्तुबिट्टनु”. ऎन्नुत्तारॆ आऴ्वाररु. इदक्कॆ कारणवेनॆन्दु आऴ्वाररु केळलु,
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नान्यां जानाम्य् अहम् इह दयाम् ईशिता चोपकृन् मे
 हृष्टः कुर्वन् निरुपधि-कृपां तस्य पात्री-भवत्सु ।
@@ -88,13 +87,13 @@ Does His grace solely extend, out of His own accord.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 तेन स्वेन सहागत्य संश्लेष-करणस्य निदानं तस्य कृपेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 न जानाम्य् अन्यां कृपाम् - अन्यां काञ्चित् कृपां न जानामि । ममेशितोपकारकः - मम दास्यस्य स्वीकर्तोपकारकः । अकाण्डम् एव कृपां कुर्यात् — निर्हेतुकं कृपां कुर्यात् । केषाम् ? इति चेत्, कुर्वताम् — "यम् एवैष वृणुते" (क॰ १.२.२३) इति स्वयं विषयीकर्तुं यान् इच्छति तेषाम् । स्वयं स्वयं किंचित् कुर्वताम् इत्य् उक्तौ, "अकाण्डम् एव" इति न सङ्गच्छेत् किल । तथापि कश्चिद् हेतुर् नापेक्षितः किं कृपायाः ? इति चेत्, प्रीतिर् भवति हेतुः । "प्रियतम एव हि वरणीयो भवति" इति भाषितं किल । रुचिसत्त्वे ऽपि चैतन्य-रूप-वैलक्षण्यवतो ऽस्य - चैतन्य-प्रयुक्तः स्वभाव इति स्वीकर्तव्यम् । अन्यथा, फलस्य साधनम् इति न वक्तुं शक्यते किल । निर्हेतुकं कृपा कृतेत्य् एवम् क्व अपश्यः ? इति चेत्, बहिर् अन्वेषणार्थं गन्तव्यं किम् ? ।
 
@@ -103,7 +102,7 @@ Does His grace solely extend, out of His own accord.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर द्वारा आकर मेरे साथ संश्लेष करने का हेतु, केवल उनकी कृपा है, यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -166,5 +165,87 @@ Does His grace solely extend, out of His own accord.
 \(i\) The Āḻvār expatiates on the Lord’s sweet, spontaneous grace (nirhetuka kṛpā) inasmuch as the grace, with which He has now flooded him, is itself a matter of such voluntary grace. The Lord of the universe has shifted the venue of His vast governance to the heart-region of the Āḻvār. What else is this but the Lord’s spontaneous grace and is there at all any need to adduce any other example? In this song, the Āḻvār thus pin points the Lord’s spontaneous grace, extolling the Lord as one, who sheds His voluntary grace on those whom He singles out for such favours and has thus chosen to get Himself firmly lodged in the Āḻvār’s mind. While the Āḻvār looks upon himself, as the lowliest of the lowly, the Lord regards him as one far more precious than all the worlds put together.
 
 \(ii\) In the hymns of the Āḻvār where the Lord’s grace is expounded there might appear to be mutual contradictions in some places to the superficial reader, but a critical and cogent study will remove such doubts. This position has been thrashed out in aphorisms 393 and 394 of “Śrīvacana Bhūṣaṇam”; the reader is invited to study either the original text or the English rendering thereof by the author of this work.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “For emperumAn to come and unite with me in this manner, there is no reason other than his mercy”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maRRu – anything else  
+aruL – as favour  
+aRiyEn – I don’t think;  
+ennai – me  
+ALum – enslaved  
+pirAnAr – great benefactor  
+seyvArgatku – to whom he thought of helping  
+veRidhE – without any cause  
+ugandhu – happily  
+aruL – favour  
+seyvar – will do;
+
+(how)  
+siRiyEnudai – me who is very lowly  
+sindhaiyuL – in heart  
+mU ulagum – three worlds  
+neri A – without disregarding the protector-protected relationship  
+than vayiRRil – inside him  
+koNdu – having  
+ninRozhindhAr – he stood;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t think about anything as his favour; the great benefactor who enslaved me, will happily do favours without any cause, to whom he thought of helping; he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly. \[Implies – because of this great favour, I don’t consider anything else as favour\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRiyEn maRRu aruL* – I don’t know any other favour of his.
+- *ennai ALum pirAnAr* – The benefactor who accepts my service.
+- *veRidhE aruL seyvar* – Will shower his nirhEthuka krupai (causeless mercy).
+
+When asked “to whom?” AzhwAr says,
+
+- *seyvArgatku* – To those he considered to pursue as said in kata upanishath 1.2.23 “*yamEvaisha vruNuthE*” (one who is desired by the supreme lord). If he only helps those who put in some effort, then AzhwAr would not have said “*veRidhE*” (causelessly). But should there not be some reason for this mercy? (His) Happiness is the reason; it is said in SrI bhAshyam “*priya thama Eva hi varaNIyO bhavathi*” (Isn’t the one who is desired by emperumAn, pursued by emperumAn?) Even when a chEthana has ruchi (taste/intent) towards bhagavAn, that is only considered as a distinguished nature of the sentient being and not considered as means for the goal.
+
+When asked “Where did you find his causeless mercy?” AzhwAr says “should I seek outside?”
+
+- *siRiyEnudaich chindhaiyuL* – I am so lowly; still I see him in my heart.
+- *mU ulagum …* – An owner will care for his possessions due to the relationship (owner – owned). One who properly cares for his belongings, remained in my heart and interacted with me improperly. Due to considering himself as lowly, AzhwAr considers emperumAn‘s interactions with him to be improper. emperumAn considers AzhwAr to be greater than the three worlds; AzhwAr considers himself to be lower than the three worlds.
+</details>
 </details>
 </details>

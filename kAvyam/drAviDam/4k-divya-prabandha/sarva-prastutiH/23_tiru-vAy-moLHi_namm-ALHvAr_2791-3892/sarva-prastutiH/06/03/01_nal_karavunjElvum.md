@@ -1,7 +1,6 @@
 +++
 title = "०१ नल् करवुञ्जॆल्वुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६५ - ०१</summary>
 
 नल्गुरवुम् सॆल्वुम् नरगुम् सुवर्क्कमुमाय्,  
@@ -14,7 +13,7 @@ title = "०१ नल् करवुञ्जॆल्वुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[दारिद्रय'|दारिद्र्यं]] सम्पच् च नरकः स्वर्गश् च भूत्वा, जय-हेतु-द्वेषः स्नेहश् च विषम् अमृतं च भूत्वा ।  
 बहुविधत्वेन व्याप्तं स्वामिनं ममेशानम्, सम्पत्-समृद्ध-गृहे तिरुविष्णगरे ऽपश्यम् ॥ १ ॥
@@ -33,7 +32,7 @@ where families live with abundant wealth:
 दारिद्र्यवू सम्पत्तू, नरकवू स्वर्गवू आगि, गॆल्लतक्क हगॆयू स्नेहितनू, विषवू अमृतवू आगि, नानाबगॆगळागि हरडिकॊण्डिरुव परमपुरुषनन्नु, नन्नन्नु किङ्करनन्नागि उळ्ळवनागि इरुववनन्नु, सकलसम्पत्तु तुम्बिरुव सन्निधियाद तिरुविण्णहरदल्लि कण्डॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दारिद्र्यं चापि सम्पन् नरक उरु-सुखो नाक-लोकश् च जैत्र-
 द्वेषस् स्नेहो विषं चामृतम् अपि च भवन् नैकधा स्व-प्रकारैः ।
@@ -121,20 +120,20 @@ Poison and nectar and many such opposites.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 विरुद्ध-विभूतिकस्य सर्वेश्वरस्य दर्शनं तिरुविष्णगरे द्रष्टुं लब्धवान् अहम् इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 दारिद्र्यं सम्पच् च - दारिद्र्यम्, [[तत्प्रतिकोटचं श्वर्य च|तत्-प्रतिकोट्य् ऐश्वर्यं च]] । नरकः स्वर्गश् च - [[दुःखेकतानो|दुःखैकतानो]] नरकः, सुखैकतानः स्वर्गश् च । जय-हेतु-द्वेषः स्नेहश् च -- साम्ना ऽनिवर्तनीयो जयेनैव निवर्तनीयो द्वेषः, तत्-प्रतिकोटि-स्नेहश् च । विषम् अमृतं च भूत्वा - नाशक-निदानं विषम्, गतस्य प्राणस्य निवर्तन-शक्तम् अमृतं च भूत्वा । गतं प्राणं निवर्त्य स्वयम् अपि भोग्यं भवत्य् अमृतम् । अनिष्टानि दारिद्र्यादीनीष्टान्य् ऐश्वर्यादीनि च अविशेषेण तदीयत्वाकारेणास्योद्देश्यानि भवन्ति । भूत्वेति प्रतिपदं योजनीयम् । बहुविधत्वेन व्याप्तं स्वामिनम् - ज्ञानाधिकः स्वयम् अपि [[विभूति|विभूतिं]] वक्तुम् उपक्रम्य 'नास्त्य् अन्तो विस्तरस्य मे' (गी॰ १०.१६) इति श्रान्तो यतो हस्तम् आचकर्ष सः, एतावत्-प्रेमाधिक्यवता ऽनेन वक्तुं न शक्या किल । तथापि [[कासाश्चिदभिधानं|कासाञ्चिद् अभिधानं]] कर्तव्यम् । वस्तुनो विशेषणं विना प्रतीतिर् नास्ति हि 'निर्विशेषणं वस्त्व्' इति विशेषण-रहिततया मायावादं न वदति किल । तथा सति मोक्ष-शास्त्रम् अनपेक्षितं स्यात् । वस्तु-सद्भावे स्वीकृते विशेषणं व्यावर्तकं विना न तिष्ठेत् । एकस्य एकं विशेषणं भवति चेद् अन्ययोग-व्यवच्छेदम् अकृत्वा विशेषणं न भवेत्, अत्रास्य स्व-व्यतिरिक्तं सर्वं विशेषण-तया ऽन्वितम् अतः अन्ययोग-व्यवच्छेदः कर्तुं न शक्यते; [[तहि|तर्हि]] विरुद्ध-विशेषणान्य् एकस्यां व्यक्तौ सङ्गतानि कथं भवेयुः ? इति चेत्, अयोग-व्यवच्छेदं कुर्वन्ति सङ्गतानि भवेयुः । अयं तस्या-[[P40]]नुभवाय अवगाहते चेत्, विरुद्ध-विशेषणाभिधानेन अनेन अस्य किं प्रयोजनम् ? इति चेत्, तस्य यथावस्थित-प्रकारेण अनुभवः कर्तव्यः किल । राज-पुत्रस्य राज्ञो भोग-स्थाने सभायां कारागृहे च तारतम्यं विना "मम पितुर् ऐश्वर्यम्" इति तिष्ठेत् । अस्यात्र विद्यमानम् अनुसन्धानं मुक्तानां लीला-विभूत्य्-अनुसन्धानम् इव । '[[स्मरन्निदंशरीर|स्मरन्न् इदं शरीरम्]]' (छां॰ ८.१२.३) [[इत्युच्यमाना|इत्य् उच्यमानाः]] सन्त्य् एव मुक्तस्य लीला-विभूतिस् तदीयत्वाकारेणास्योद्देश्या भवति; अस्यापि तथा मुक्तानाम् इव, तदीयत्वाकारं विना ऽऽकारान्तरं यथा स्मृति-विषयो न स्यात् तथा, अत्र [[स्थितिसमय|स्थिति-समये]] एव अज्ञानं छिन्नवान् । स्व-सम्बन्धं [[पुरस्कृत्यावलोकने२|पुरस्कृत्य अवलोकने]] कृते पादम् अनाकृष्य स्थातुं यथा न शक्यते तथा त्याज्यतया भासेत; ज्ञानाज्ञान-साधारणम् इमां [[स्थिति|स्थितिं]] निवर्त्य, तस्य क्षोभ-रहितं देशं गन्तुं त्वरां कुर्यात् । बहुविधत्वेन व्याप्तं स्वामिनम् - एवं विभूति-मुखेन बहुविधतया विस्तृतम् । व्याप्तं स्वामिनं ममेशानम् - इयं व्याप्तिः सर्वा स्वस्य ग्रहणाय इति तिष्ठति, एकं ग्रहीतुम् इच्छन्तो यथा ग्रामं रुन्धन्ति तथा । सम्पत्-समृद्ध-गृहे तिरुविण्णगरे ऽपश्यम् - मरु-भूमौ तटाकं दृष्टवान् इव । सम्पत्-समृद्ध-गृहे - अधिक-सम्पद्-गृहवति तिरुविष्णगरे 'लक्ष्मणो लक्ष्मी-सम्पन्नः' (रा॰ बा॰ १.१८.२६) इति-वत् - सम्बन्धस्य अविशिष्टत्वे ऽपि दूरे स्थिताद् भरत-सूरेर् विलक्षणः । समीपे स्थित्वा दास्यं कुर्वन् बाल-स्वामी इव । तिरुविण्णगरे ऽपश्यम् - 'पश्येयम्' इत्य् आशया सह स्थित्वा देहान्तरं प्राप्य देशान्तरं गत्वा ये पश्यन्ति ततो विलक्षणतया, क्षुत्-स्थल एवौदनं लभमान इव आशा-स्थले एव अनुभवं प्राप्तः । 'अहं गत्वा ऽन्विष्य [[नरेयुर्यपश्य|नरेयुर् यद् अपश्यन्]]' (पेरिय॰ ति॰ मो॰ ६.८.१) इति-वत् ॥ १ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — परस्पर विरुद्ध विभृति के आश्रय सर्वेश्वर का मैंने तिरुविष्णगर में दर्शन पाया; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -189,5 +188,88 @@ Poison and nectar and many such opposites.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता! (सर्वव्यापकनाद भगवन्ननन्नु तिरुविण्णकर्-श्रीदिव्य पुरियल्लि कण्डॆनु - ऎन्दु हेळुत्तारॆ.) पदार्थसङ्कोच रूपवाद दारिद्रवू ऐश्वरवू, नरकवू स्वर्गवू, द्वेषवू मैत्रियू, विषवू अमृत-ई प्रकारवाद द्वगळॆल्ला ताने आगि सर्वव्यापियागि रुव नन्न स्वामियन्नु श्रीसमृद्धियुळ्ळ सज्जनभरितवाद श्रीदिव्यपुरि यल्लि नानु कण्डॆनष्टॆ !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “I have seen sarvESvaran who is having contrary entities as his wealth/form, in thiruviNNagar”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “I have seen emperumAn who is sarvavyApaka (omnipresent)  and is having contrary entities which cause pleasure/pain, as his wealth/form, in thiruviNNagar”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nalguravum – the poverty of having contracted forms  
+selvum – the wealth of having expanded forms  
+naragum – hell which is the abode of sorrow  
+suvarggamum – heaven which is the abode of joy  
+Ay – being \[having as his form/attribute\]  
+vel – knocking down the opponents  
+pagaiyum – hostility  
+natpum – friendship which is the opposite of that  
+vidamum – poison which finishes \[the one who consumes it\]  
+amudhamum – amrutham (nectar, which gives immortality) which redeems the life  
+Ay – being \[having as his form/attribute\]
+
+(in this manner)  
+pal vagaiyum – in many ways  
+parandha – one who has permeated  
+perumAn – greater than all  
+ennai – manifesting such forms to me  
+ALvAnai – the master (who accepted me as a servitor)  
+selvam – the wealth of experiencing bhagavAn  
+malgu – abundant  
+kudi – having group of virtuous people  
+thiruviNNagar – in thiruviNNagar \[oppili appan temple\]  
+kaNdEn – I have seen.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having the poverty of having contracted forms, the wealth of having expanded forms, hell which is the abode of sorrow, heaven which is the abode of joy, hostility which knocks down the opponents, friendship which is the opposite of that, poison which finishes \[the one who consumes it\] and amrutham which redeems the life, as his forms/attributes. I have seen such emperumAn who has permeated in many ways \[in all these aspects\], who is greater than all and the master who is manifesting such forms to me, in thiruviNNagar which is having abundant group of virtuous people who are having the wealth of experiencing bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nalguravum selvum* – Poverty and its opposite, wealth.
+- *naragum suvarggamum* – Hell which is the abode of sorrow, and heaven which is the abode of joy.
+- *vel pagaiyum natpum* – Hostility which eliminates any scope of truce and \[friendly\] relationship which is opposite of that.
+- *vidamum amudhamum Ay* – Poison which will kill and nectar which will bring back life in a dead person. The nectar both redeems lost life and is also enjoyable. AzhwAr likes both poverty which is undesired and wealth which is desired, considering them both to be owned by emperumAn. “*Ay*” (being) is added to every word \[i.e., nalguravumAy, selvumAy and so on\].
+- *pal vagaiyum parandha perumAn* – Even emperumAn who is most knowledgeable withdrew saying in SrI bhagavath gIthA 10.19 “*nAsthyanthO vistharasya mE* ” (there is no end to the full expansion of my wealth), while trying to explain his wealth; such wealth cannot be spoken by AzhwAr who is in the mood of loving devotion. Yet, he should speak at least a little bit. An entity is not seen without its attributes; he is not speaking mAyAvAdha philosophy which speaks about brahmam without any attributes, as in “*nirviSEsham vasthu*” (entity (brahmam) is devoid of any attributes). If that is the case \[i.e., entity is devoid of attributes\], there is no need for mOksha SAsthram (the sacred text which speaks about liberation \[which leads to eternal kainkaryam to bhagavAn\]). When accepting the existence of an entity, the attribute will only show the differentiation \[between this entity and others\]. When something becomes an attribute for an entity, the attribute cannot be explained unless it is considered as anyayOga vyavachchEdham (exclusive distinction – an attribute which is exclusively held by this entity) \[“rAma is the only archer” – this establishes the exclusive nature of archery in rAma\]; since all other entities are his \[emperumAn’s\] attributes, anyayOga vyavachchEdham is inapplicable; but, how can contrary attributes be present in a single entity? It is applicable as per ayOga vyavachchEdham (co-existing distinction) \[“rAma is archer only” – this implies, he is not the only archer, but archery is his main skill, and he will have other qualities as well\] and AzhwAr is setting out to enjoy such emperumAn. What is the purpose of his explaining such contrary attributes in him? That is to see him truly and enjoy him. For a prince, both his father’s grand assembly which is the enjoyable spot and the prison house are equally treated as “my father’s wealth”. AzhwAr’s meditation here \[in this samsAram\] is similar to that of the mukthAthmA’s (liberated souls) about the material realm. Though it is said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), for the mukthAthmA, this material realm is desirable when considered as bhagavAn’s wealth; for AzhwAr too, similar to mukthAthmAs, to have his views only based on the thinking that, this material realm is owned by bhagavAn, emperumAn removed his ignorance. When looked at it from own perspective, it is seen to be thyAjyam (given up); one will urge to give up this world where there is room for both knowledge and ignorance, and to reach the spiritual abode where there is no scope for ignorance.
+- *pal vagaiyum parandha perumAn* – emperumAn who is expanded in multifarious ways through his wealth.
+- *parandha perumAn ennai ALvAnai* – AzhwAr thinks that emperumAn has permeated everything to capture him; just as a town is rounded up to capture a single person.
+- *selvam malgu kudith thiruviNNagark kaNdEnE* – Like seeing an oasis in a desert.
+- *selvam malgu kudi* – thiruviNNagar which is having greatly opulent communities. As said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of kainkaryam), like iLaiya perumAL (lakshmaNa) who had the same relationship with SrI rAma as SrI bharathAzhwAn, he served SrI rAma, while bharathAzhwAn could not – similar to such lakshmaNa.
+- *thiruviNNagark kaNdEnE* – Just as one gets food when/where he is hungry, AzhwAr enjoyed per his desire \[of seeing emperumAn\] right here \[in thiruviNNagar\], instead of assuming a different body, reaching a different \[spiritual\] abode and seeing emperumAn there. As said in periya thirumozhi 6.8.1 “*nAn senRu naRaiyUril kaNdEnE*” (I went to thirunaRaiyUr and saw the emperumAn there).
+</details>
 </details>
 </details>

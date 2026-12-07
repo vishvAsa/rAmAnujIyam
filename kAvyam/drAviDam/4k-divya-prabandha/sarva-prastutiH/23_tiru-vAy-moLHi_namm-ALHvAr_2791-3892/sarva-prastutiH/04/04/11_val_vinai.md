@@ -1,7 +1,6 @@
 +++
 title = "११ वल् विनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६६ - ११</summary>
 
 वल्विऩै तीर्क्कुम् कण्णऩै  
@@ -18,7 +17,7 @@ title = "११ वल् विनै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रबल-पाप-निवर्तकम् कृष्णम् उदार-कुरुकापुरी-शठकोपेन, वाक-क्रिययोक्ते [[गाथासहस्र|गाथा-सहस्रे]] एतद्-दशकम् । सत्कृत्यम् इत्य् [[अभ्यस्यन्त|अभ्यस्यन्तः]] [[आनन्दवद्व - कुण्ठं|आनन्दवद्-वैकुण्ठम्]] प्राप्य, अनादि-पापे निवृत्ते सर्वेषु सेवित्वा वर्धमानेषु वैलक्षण्येन तिष्ठेयुः ॥ ११ ॥
 </details>
@@ -38,7 +37,7 @@ and all in the sky will worship them:
 क्रूरपापगळन्नु नाशपडिसुव अत्याकर्षकनन्नु \(श्रीकृष्णनन्नु\) सुन्दरवाद तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हाडिहॊगळुव उद्योगदिन्द हेळिद साविरहाडुगळल्लि ई हत्तन्नु उत्तमवाद \(पुण्यद\) कॆलसवॆन्दु कलियतक्कवरु आनन्दद नडुवण परमपदवन्नु सेरि, बहुकालद पापगळॆल्लवू तॊलगलु, अल्लियवरॆल्लरू पूजिसि उद्धारगॊळ्ळुवन्तॆ इरुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृष्णम् [[ऋराध|क्रूराघ]]-विध्वंसकम् उरु-कुरुकाधीशितुः श्री-शठारेः
 [[Jara|वाक्]]-कैङ्कर्य-प्रणीते दशकम् इदम् उदारे ऽत्र गाथा-सहस्रे ।
@@ -184,19 +183,19 @@ And attain the blissful heaven, revered by the Celestials over there.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, [[एद्दशकमभ्यस्यन्तः|एतद्-दशकम् अभ्यस्यन्तः]], निवृत्त-संसार-दुरिता भगद्-विश्लेष-गन्ध-शून्ये श्री-देशे सर्वैः शिरसोह्यमान-महत्त्वेन सह तिष्ठेयुरित्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[P66]] प्रबल-पाप-निवर्तकम् कृष्णम् - जनकास् त्यजन्ति चेत् पाणि-ग्राहिणो न त्यजेयुः किल । आश्रितानाम् विश्लेष-हेतु-महा-पाप-निवर्तक-स्वभावम् कृष्णम् । उदार-कुरुकापुरी-शठकोपेन - परमोदारेण सूरिणा । इदानीम् अस्माभिर् अप्य् एकत्र सहोपविश्य क्रियमाण-भगवद्-गुणानुभवस्य निदानम् किलौदार्यम् । वाक-क्रिययोक्ते गाथा-सहस्रे - अनुक्त्वा स्थातुम् अक्षमता-प्रयोजक-भक्ति-पारवश्येनेत्य् अर्थः, भगवद्-गुण-बलात्कारेणेति वा ; वाग्-व्यापारेणेति वा । तच् च - वाचिकम् दास्यम् । [[सहस्र|सहस्रे]] एतद्-दशकम् - सहस्र-रूप-प्रबन्धे, अनेन सदृश-पदार्थान् अवलोक्य स इति भ्रमानुगुणोन्मादम् प्राप्योक्तम् एतद्-दशकम् । एवम् उन्मादावाप्तिः सर्वेषाम् न संभवति किल । तस्मात्, सत्कृत्यम् इत्य् अभ्यस्यन्तः - इदम् परम-पावनम् इति वाऽभ्यास-क्षमाः । इदम् विलक्षण-कृत्यम् इत्य् अभ्यस्यन्त इति वा । [[आनन्दवद्वे कुण्ठं|आनन्दवद्-वैकुण्ठम्]] प्राप्य - विश्लेष-गन्ध-शून्य-परम-पदम् प्राप्य । अनादि-पापे निवृत्ते - अनादितयाऽऽगतानाम् अविद्यादीनाम् निवृत्त्या । सर्वेषु सेवित्वा वर्धमानेषु - अस्पृष्ट-संसार-गन्धेषु नित्य-सूरिष्व् अपि प्रणम्यादरम् कुर्वाणेषु । "'असेवमानानाम् अमराणाम् अपि' (स॰ ८.३.६)" "'स्थानेषु सोपचारम् चरणौ प्रक्षालितवन्तः' (स॰ १०.६.१०)" इत्य्-उक्त-प्रकारेण यथा साऽनुवर्तनम् आदरम् कुर्वीरंस् तथा भवेयुः । "'आश्रित्य वर्धस्व मन्मनः' (स॰ १.१.१)" इति यथाऽनादि-कालम् "'असन्न् एवेति'" स्थितस् तम् आश्रित्योज्जीवनम् प्राप तथाऽनेन गीतम् [[प्रवन्धमभ्यस्यन्तः|प्रबन्धम् अभ्यस्यन्तः]] प्रणम्य नित्य-सूरय उज्जीवनम् प्राप्नुयुः । वैलक्षण्येन तिष्ठेयुः - सः शेषित्वस्य मकुटम् धृत्वा तिष्ठति यथा, तथेमे शेषत्व-साम्राज्यस्य मकुटम् धृत्वा तिष्ठेयुः । "'स स्वराट् [[भवती|भवति]]'" (छां॰ ७.२५.२) इत्य् उक्तम् ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 
@@ -211,7 +210,7 @@ And attain the blissful heaven, revered by the Celestials over there.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले प्रेमीजन, अनादि संसार सम्बन्ध से छूटकर भगवद्वियोग रहित श्रीवैकुण्ठ में, नित्यमुक्तों के आदरणीय होकर उन के साथ निवास करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -281,5 +280,100 @@ And attain the blissful heaven, revered by the Celestials over there.
 \(i\) Unable to stand the sufferings of the Āḻvār any longer, the Lord came down post-haste and relieved the Āḻvār of his erstwhile distress. That is why the Āḻvār calls Him, the great Redeemer of all sins. Even if the parents give up their daughter, the husband who took her by the hand, will never give her up. The Lord’s *paragata svīkāra*’ (i.e.) wooing His devotee and taking him within His grip always endures unlike the mother who finds herself helpless and plays the role of an anxious on-looker.
 
 \(ii\) Those that learn this decad, either engrossed in its sweetness or banking on its potentiality for good, will attain the blissful Heaven, where there is no risk of separation from the Lord (viśleṣa), and have a royal reception, at the hands of the exalted band of ‘*Nitya Sūrīs*.’ (The ever-free, eternal angels).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will be relieved from the difficulties of samsAram (material realm) and will remain in thirunAdu (paramapadham, spiritual realm) where there is no question of separation from bhagavAn”, with great glories to be respected by all.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+val – hurdles which prevent devotees to be with him (emperumAn)  
+vinai – all sins  
+thIrkkum – of the nature of driving out (as said in SrI bhagavath gIthA 18.66 “sarva pApEbhyO mOkshayishyAmi”)  
+kaNNanai – krishNa  
+vaN – abundant with all wealth  
+kurugUr – leader of AzhwArthirunagari  
+SatakOpan – nammAzhwAr  
+sol vinaiyAl – service in the form of words  
+sonna – mercifully spoke  
+pAdal – verses in the form of songs  
+AyiraththuL – among the thousand  
+ivai paththum – this decad  
+nal vinai – distinguished deeds  
+enRu – considering them  
+kaRpArgaL – those who learn  
+nalan – bliss of experiencing bhagavAn  
+udai – having  
+vaikuntham – paramapadham (spiritual realm)  
+naNNi – reach  
+thol – ancient  
+vinai – faults such as ignorance etc  
+thIra – not affected  
+ellArum – all the residents of paramapadham, i.e. nithyasUris  
+thozhudhu – humbly worship (to manifest their devotion towards devotees)  
+ezha – rising very briskly  
+vIRRu iruppAr – will be seated in a distinguished manner (manifesting their SEshathva sAmrAjyam (the kingdom of servitude towards bhagavAn))
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is abundant with all wealth, engaged in service in the form of words about krishNa, who is of the nature of driving out all sins which put hurdles for the devotees to be with him, mercifully spoke this decad among the thousand verses in the form of songs; those who learn this decad considering them to be distinguished deeds, will reach paramapadham, which is having bliss of experiencing bhagavAn. Such individuals will not be affected by faults such as ignorance etc; they will be worshipped humbly by all the residents of paramapadham (nithyasUris), rising very briskly, and will be seated in a distinguished manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valvinai thIrkkum kaNNanai* – Even if the parents abandon children, those who are dear will not abandon them. krishNa who is of that nature,  removes the hurdles for his devotees which cause separation from him.
+- *vaN kurugUrch chatakOpan* – Most magnanimous AzhwAr. It is his magnanimity which is helping even us today, to enjoy bhagavAn’s qualities.
+- *sol vinaiyAl sonna pAdal* – Service by speech. Three explanations – 1) out of overflowing devotion, AzhwAr cannot just stop speaking about him, 2) AzhwAr spoke being forced by bhagavAn’s qualities, and 3) by the act of speaking.
+- *AyiraththuL ivai paththum* – Among the thousand pAsurams, this decad where AzhwAr looked at objects resembling emperumAn and became mad considering them to be him. Such madness, does not occur in everyone; that being the case,
+- *nal vinai enRu kaRpArgaL* – Those who learn/practice this only for its purifying ability \[i.e., considering it only as the means and not knowing it to be the sweetest goal\]; also explained as – those who learn this considering it to be a distinguished decad.
+- *nalanidai vaikuntham naNNi* – Reaching the paramapadham where there is no question of separation from bhagavAn.
+- *thol vinai thIra* – being relieved from sins that follow since time immemorial.
+- *ellArum thozhudhu ezha* – to be worshipped by nithyasUris who are *asprushta samsAra gandha* (those who are never touched by samsAram (bondage)). They will be served and revered by even those *paNiyA amarar* (those who do not bow infront of anyone other than bhagavAn and bhAgavathas), and be honoured as said in thiruvAimozhi 10.9.10 “*padhiyinil pAnginil pAdhangaL kazhuvinar*” (in their residences, with all the upachArams (reverences), they washed the feet of the mukthAthmA who is arriving newly). Like it is said in thiruvAimozhi 1.1.1 “*thozhudhezhen mananE*” (Oh my mind! worship him and rise), As AzhwAr who was as said in thaiththirIya upanishath “*asannEva*” (When a person does not know about God, he is as good as matter), became uplifted by worshipping him, nithyasUris uplift themselves by worshipping those who sing nammAzhwAr‘s thiruvAimozhi.
+- *vIRRiruppArE* – As bhagavAn has the throne of supremacy, these devotees have the throne of servitude. vEdham says “*sasvarAt bhavathi*” (that mukthAthmA becomes independent). *vIRRu* – distinguishing factor.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ कडिवार् तण्णन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३१ - ०९</summary>
 
 कडिवार्दण्णन्दुऴाय्क् कण्णऩ्विण्णवर्बॆरुमाऩ्,  
@@ -33,7 +32,7 @@ and I am plunged into my love for him:
 परिमळ तुम्बिरुव तम्पाद सॊबगिन तुलसिय श्रीकृष्णनॆनिसिद, नित्यसूरिगळ ऒडॆयनाद, तनगॆ समनादवरु मेलणलोकगळल्लि इल्लदवनाद, परमपुरुषनाद पवित्रन कल्याणगुणगळल्लि पापगळु तुम्बिकॊण्डिरुव व्याधिगळॆल्ल\(सङ्कटगळॆल्ल\) नाशवागुवुदक्कागि, बिद्दु, मुळुगि, आडि आनन्दिसि, पादसेवकनाड नानु बायिहच्चि कुडिदु परवशवादॆनल्ल \(उन्मत्तनादॆनल्ल\!\) 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गन्धापूरित-शीतलाङ्ग-तुलसी-रम्यस्य कृष्णस्य सत्-
 सूरीणाम् अवितुस् तुला-विरहिणः शुद्धस्य दिव्ये पदे ।
@@ -207,5 +206,97 @@ Revelling and singing profusely His traits auspicious.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that he could partake of the heavenly bliss even here, as the Lord is right with him in all His celestial grandeur, the dense sins which stood between him and the Lord having been eradicated, root and branch, by His grace. It is a case of the immaculate Lord purifying one and all falling within the purview of His sweet, spontaneous grace.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटिवार् तण्णन्तुऴाय् कण्णऩ् विण्णवर् पॆरुमाऩ्  
+पटिवाऩमिऱन्त परमऩ् पवित्तिरऩ् चीर्  
+चॆटियार् नोय्कळ् कॆटप् पटिन्तु कुटैन्ताटि  
+अटियेऩ् वाय्मटुत्तुप् परुकिक् कळिन्तेऩे.  
+
+kaDi vAr taNNam tuzhAik kaNNan viNNavar perumAn paDi vAnam iRanda paraman pavittiran sIr seDiyAr nOygaL keDap paDindu kuDaindADi aDiyEn vAi maDuttup parugik kaLittEnE.
+
+kaDi vAr taN am tuzhAi kaNNan viNNavar perumAn vAnam paDi iRanda paraman pavittiran sIr seDi Ar nOygaL keDap paDindu kuDaindu ADi vAi maDuttup parugi aDiyEn kaLittEnE – I am rejoicing by completely immersing myself in the servitude of emperumAn - who took incarnation as KaNNan with the beautiful, honey-dripping, and fragrant tuLasI garlands, who is the Lord of all the nitya sUri-s, who has no one superior to Him or equal to Him even in shrI VaikuNTham - by totally immersing myself in His infinite auspicious qualities that destroy all the multitudes of diseases such as all the materialistic desires once and for all and completely. [[P47]] SvAmi deshikan describes the guNam sung in this pAsuram as 'AsvAdya shIlam' - He who is full of auspicious qualities that are most enjoyable to the devotee (AsvAdanam - tasting, enjoying, experiencing; shIlam - disposition, nature, character) - paDindu kuDaindADi aDiyEn vAi maDuttup parugik kaLittEnE. In this pAsuram, AzhvAr specifically mentions two guNa-s that are of utmost benefit to us - He is 'pavittiran' - He purifies us from all our sins; and devotion to Him will relieve us of all the diseases associated with our bondage to this world - seDi Ar nOygaL keDa. Among His other auspicious qualities that are of immediate and immense benefit to the devotee are His saulabhyam - ease of access to any devotee irrespective of his/her level, saushIlyam - His ability to mix with anyone at their level without any distinction, His vAtsalyam - attachment to the devotee like that of a mother cow to its calf, kAruNyam - His infinite mercy and His forgiving nature even towards the worst sins when one seeks His protection unconditionally, etc. shrI UV quotes lakShmaNa's words - guNair dAsyam upAgataH (kiShkindA. 12.4) - BhagavAn's qualities (guNa-s) are such that they will endear and enslave anyone to Him. AzhvAr is singing the kalyANa guNa-s of BhagavAn that relieve all the sorrows of the devotee once and for all (seDiyAr nOygaL keDa), and that are a sheer delight to indulge in, meditate on, and enjoy wholeheartedly - kuDaindADi, vAi maDuttup parugik kaLittEn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr says that he enjoyed emperumAn‘s guNams (qualities) with great thirst and felt blissful.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – As said in thaiththirya upanishadh Anandhavalli “*sOshnuthE sarvAn kAman saha brahmaNA vipaSchithA*” (He experiences all auspicious qualities of bhagavAn who is omniscient), AzhwAr says that he experienced bhagavAn and eliminated all his difficulties and becomes delighted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadi – fragrance  
+vAr – flowing  
+thaN am thuzhAy – one who is wearing fresh thuLasi (garland)  
+kaNNan – krishNa (who is submissive towards his devotees)  
+viNNavar perumAn – for him who has supremacy (which is enjoyed by) nithyasUris who are matching in glory  
+vAnam – in paramapadham (spiritual sky)  
+padi – match  
+iRandha – since (it is) not there  
+paraman – the supreme who has no one greater than him  
+paviththiran – one who is so pure (that he purifies even those who are ignorant and don’t have this proper understanding and gives them divine experience)  
+sIr – in the qualities (which manifest his supremacy, simplicity, purity etc)  
+sediyAr – densely populated, abundant  
+nOygaL – great diseases (starting with worldly attachments)  
+keda – to destroy  
+padindhu – approached  
+kudaindhu – completely immersed  
+Adi – bathed (drenched/drowned)  
+adiyEn – I who am fully existing for bhagavAn  
+vAy maduththu – keeping my mouth (which is the desire that is the tool to enjoy) ready  
+parugi  – consumed it (like a very thirsty person drinking water) for full satisfaction  
+kaLiththtEn – attained unsurpassed bliss.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+One who is wearing fresh thuLasi which has flowing fragrance, one who is krishNa (who is submissive towards his devotees), one who is the undisputed supreme lord since he does not have a match even in paramapadham where he is the master of nithyasUris (who have matching glory), one who is so pure (that he he purifies even those who are ignorant and don’t have this proper understanding and gives them divine experience); in order to destroy the great diseases (starting with worldly attachments), I have approached emperumAn, fully submerged, bathed, prepared the mouth and fully consumed emperumAn and acquired unsurpassed joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadivAr thaNNanthuzhAyk kaNNan* – krishNa who is wearing thuLasi garland which has abundance of fragrance; krishNa who is wearing thuLasi garland which has honey flowing.
+- *viNNavar perumAn* – With this mesmerising form, he wins over nithyasUris such as anantha (AdhiSEsha), garuda et al.
+- *padi vAnam iRandha paraman* – 3 explanations:
+  - the supreme lord to whom even those nithyasUris are no match
+  - having supremacy such that even those nithyasUris who are at par with emperumAn are not a match for his true nature
+  - for his divine form (padi), even cloud (vAnam (sky) represents mEgam (cloud)) is not a match
+- *paviththiran sIr* – having purity to make such divine beautiful form available for samsAris (worldly people) too; *sIr* – such emperumAn‘s auspicious qualities;
+- *sediyAr ….* – the dense/abundant difficulties (such as avidhyA (ignorance) etc) of this material realm which block my experience of such qualities; approached such emperumAn, experienced him in all directions, deeply immersed in him; I, who am fully existing for him, fully experienced him, placed my feet on the heads of yama et al (won-over death) and became blissful. *vAy maduththup parugi* – quenched my great thirst.
+- *kaLiththEnE* – Just like worldly matters are filled with sorrow, experience of bhagavAn is fully joyful.
+</details>
 </details>
 </details>

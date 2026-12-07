@@ -1,10 +1,9 @@
 +++
 title = "+०२ पालनाय् एऴुलहुण्डु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (उपमालिनी)
 इति पर-परि-रक्षा-वचो-विकचात्म-धीः
@@ -13,7 +12,7 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 शुचम् अधि जननी-[[वाक्|वाग्]] व्यनक्ति निजां दशाम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - शार्दूलविक्रीडितम्
 </details>
@@ -57,7 +56,7 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 राम-विरहे श्रीमद्-अयोध्या-वासिन इव, स्वयम् स्व-करण-ग्रामश् चातिव्याकुलताम् प्राप्याक्रोशताम् किरीटिनि (स॰ ३.८); अमुम् आक्रोशम् अन्ये क्षुद्र-प्रयोजनार्थम् बहिर् एव कुर्वन्तीति दृष्ट्वा, "अयम् एतद्-विषये न जातो हन्त" इति दुःखितः, वयम् प्रप्रथमम् एतद्-विषये आक्रोश-योग्याः जाता इति प्रीतो जातः - "- अभिधाने विरोधे" (स॰ ३.९); तावद् एव किम्, भगवद्-अर्ह-करणो ऽपि जात इत्य् अवोचत् – "जन्मानि बहूनि बहूनि" (स॰ ३.१०) इत्य् अत्र; अन्येषाम् स्व-स्व-करणानाम् वैयर्थ्य-निदानैश्वर्य-कैवल्य-प्रावण्य-प्रयुक्तानाम् अर्थावाप्तिम् दृष्ट्वा तद्-अल्पास्थिरत्वादि-दोषान्, सर्वेश्वरस्य परम-प्राप्यताम् चोपदिश्य तानि त्यक्त्वा तम् आश्रयतेत्य् अवोचत् - "- एकनायके" (स॰ ४.१) । प्रसङ्गात् एतद् एक-नायकम् उक्तवान् एव[^2_0_1] खलु, व्याप्ताकाशे (स॰ १०.९) सङ्घी-भूत-मेघम् अवोचत्; "एतद् श्री-वैष्णवाः अङ्गीकुर्वन्तु" इति पिल्लैर् अवदत् । एतद् उक्तम् भवति - यथा एतद् साक्षात्-कुर्मस् तथैतत्-शरीर-समनन्तरम् तद् अपि द्रक्ष्यामः इति इतः परम् कियन्त्य् अहानीति । एवम् दशक-त्रयेण - एवम् परोपदेशः कृतो ऽयम् संसारिणामम् ज्ञानानुष्ठान-हेतुर् न जातः, तेन अपि स्वस्य भगवद्-विषये व्याकुलता जातेत्य् आहात्र । एतद् उक्तम् भवति --- इतर-विषयाणाम् दोषानुसन्धान-पूर्वकम् भगवद्-वैलक्षण्यम् अनुसन्धाय खलु, "तम् आश्रयतेतर-विषयान् त्यजत" इत्य् उच्यते, तत् तेषाम् कार्य-कारि न जातम् स्वस्य वैशद्य-निदानम् जातम् । श्री-विभीषण-सूरिणा रावणस्योक्तम् हितम् तस्य कार्य-कारि न जातम्, स्वस्य भगवत्-समाश्रयण-निदानम् जातम्; एवम् श्री-प्रह्लाद-सूरिणा हिरण्यस्य उक्तम् हितम् तद्-हृदये ऽलग्नम् स्वस्य भगवद्-भक्त्याधिक्यस्य निदानम् जातम् । एवम् "त्यजत सर्वे" "अभिधाने विरोधे" "एकनायके" च परान् प्रत्य् उक्तम् हितम् तेषाम् उपयोगि न जातम्, त्रिवारम् तृणानि उन्मूल्य गज-तृणेषूद्धृतेषु[^2_0_2] सस्यम् शत-शाखम् वर्धित्वा यथा फलति तथा स्वस्य तद्-विषये ऽभिनिवेशस्य शत-शाखम् वृद्धेर् निदानम् जातम् । एतेषाम् तृणम् नाम - अत्र भगवद्-व्यतिरिक्त-विषयाः, असेव्य-सेवा-करणेन सञ्चारः, ऐश्वर्य-कैवल्ययोः पुरुषार्थत्वाध्यवसायः; गजतृणम् नाम - सस्य-मध्ये जातम् अज्ञानाम् सस्य-वद् भासमानम् तद्-अनुद्धारे सस्यस्य अपि निष्फलत्वापादकम् किञ्चित्, तथैव कैवल्यम् अपि । एवम् अभिनिवेशे[^2_0_3] एवम् वर्तमाने; पूर्वम् "किरीटिनि" सञ्जाता व्याकुलता रसान्तरैर् अभिभूता[^2_0_4] स्थिता; तस्याम् व्याकुलतायाम् उन्मस्तकायाम् देश-कालाभ्याम् विप्रकृष्टांस् तत्-प्रकारान् तत्तद्-देश-काल-विशिष्टान् कृत्वेदानीम् एव प्राप्यानुभवेयम् इत्य् अभिनिवेशो जातः; तस्य तदानीम् एवालाभात् स व्याकुल-भावो ऽवस्थानन्तरम् अजनयत् । सा चावस्था — सर्वेश्वर-संश्लेषम् प्राप्य विश्लेषम् प्राप्तायाः कस्याश्चिद् देव्याः दशा; नायक्याम् मोहम् प्राप्य स्थितायाम्, तद्-दशाम् अनुसन्धाय श्री-मातुः "देश-काल-विप्रकृष्टांस् तत्-प्रकारान् तत्तद्-देश-काल-विशिष्टान् कृत्वेदानीम् एव प्राप्यानुभवेयम्" इति वदतीति वाक्येन स्व-दशाम् कथयति । श्री-मारुतिम् दृष्ट्वा — भीमसेनः, "सागरं तर्तुमुद्युक्तं रूपमप्रतिमं महत्तदहं द्रष्टुमिच्छामि"[^2_0_5] इति पूर्वम् तव समुद्र-लङ्घन-हेतु-रूपम् इदानीम् अहम् पश्येयम् इत्य् अवोचत्, "अयम् शक्तिमान्" इति भानात्; तथैवेयम् अपि भगवच्छक्तिम् जानन्ती स्व-चापल्यातिशयेनाभिनिवेशाधिक्येन च भूतकालिकान्य् अपीदानीम् एव लभेयम् इत्य् आशाम् करोतीत्य् आह ।
 
@@ -72,7 +71,7 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 सहस्रगीति के तृतीय शतक आठवें दशक में, जिस प्रकार भगवान राम के विरह में अयोध्यावासी प्रजा रोती-चिल्लाती रही, उसी प्रकार श्रीशठकोप आल्वार भी अपनी इन्द्रियों के सहित व्याकुल होकर आक्रोश करने लगे । फिर सूरि ने देखा कि — जिस प्रकार वे, श्रीप्रभु के विषय में तड़फ रहे हैं, उसी प्रकार संसारी चेतन, क्षुद्र फलों की कामना से देवतान्तर में भटक कर प्रलाप कर रहे हैं और अनर्थ को प्राप्त कर रहे हैं । यह दुर्दशा देखकर श्रीसूरि को महान् दुख हुआ, जिस से वे सुन्दर उपदेश देने लगे । किन्तु यह हितोपदेश निष्फल ही रहा । जिस प्रकार श्रीविभीषण का सदुपदेश रावण के प्रति तथा श्रीप्रह्लाद जी का हिरण्यकशिपु के प्रति निष्फल रहा। फिर संसारियों से अपनी तुलना करके अपने भाग्य की प्रशंसा करते हुए तीसरा शतक पूर्ण हुआ । चतुर्थ शतक के प्रथम दशक में भी अन्य पुरुषार्थों की क्षुद्रता और सर्वेश्वर की परम प्राप्यता का निरूपण कर, इन्हें ही आश्रय लेने का उपदेश देते रहे । परन्तु इन दशकों के बीतने पर भी उक्त आठवें दशक में उत्पन्न श्रीसूरि की व्याकुलता, प्रसङ्गवश ऐश्वर्य कैवल्यादि के वर्णन से कुछ दब तो गयी, फिर भी वह सर्वथा निर्मूल नहीं हुई थी । इन दशकों में श्रीप्रभु के गुण-लीला प्रभृति का जो वर्णन किया गया उस से श्रीसूरि की व्यथा और बढ़ गयी । उन सब का, तत्काल बाह्य अनुभव करने की अभिलाषा से आल्वार की अवस्था ही बदल गई । इसके बाद — सर्वेश्वर के संश्लेषानन्तर, विरह दशा को प्राप्त करने वाली किसी नायिका की अवस्था को प्राप्त कर, अपने दुःख को स्वयं वर्णन करने में असमर्थ होने के कारण मातृवाक्य से प्रकृत दशक का गान करने लगे ।
 
@@ -84,5 +83,50 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 In the eighth decad of the third centum, the Āḻvār and his sense-organs intensely longed for the enjoyment of Ged, in a spirit of competitive exuberance. In the three succeeding decads, this God-hunger was temporarily displaced, partly by the Āḻvār’s preoccupation with his fellow-beings and partly by his joyous recounting of the various benefits conferred on him by the bounteous Lord. And now, in this decad, the Āḻvār’s God-hunger has lifted up its head once again, the recoiling, as it were, of the Āḻvār’s advice to the worḻdlingson the Āḻvār himself. Well, this is precisely what happened when Vibhīṣaṇa advised Rāvaṇa. Vibhīṣaṇa’s advice, as we all know, fell on deaf eats but, at the same time, it led to Vibhīṣaṇa himself getting into Śrī Rāma’s camp. And then, take the case of Prahlāda. The little lad's advice to an unresponsive and uncompromising fiend of a father (Hiṟaṇya) only tended to enrich the former’s God-love. The Āḻvār’s God-love having been excited, he longs for the Lord’s vision, as during His Avatāras, in the days gone-by. So deep is his longing that the frustration resulting from its non-fulfilment renders the Āḻvār insensate, like a female forsaken by her lover after their erstwhile union. The mother steps in, once again, to describe the critical condition of her daughter, the Parāṅkuśa Nāyakī.
 
 It is worth recalling, in this context, how Bhīmasena prayed to Hanumān, when the former met the latter several thousands of years after Śrī Rāma had gone back to the Celestium, that Hanumān be pleased to exhibit the gigantic form he had assumed while flying across the ocean to get into Laṅkā. Well, Bhīmasena was nor that ludicrous sort to ask for the impossible. Actually, he was well aware cf. Hanumān’s great prowess and his ability to meet the demand in question. Likewise, the Āḻvār was also quite conscious of the Lord’s capacity to take him through back periods, cutting across even the proverbially irretrievable past. This knowledge of the Āḻvār, coupled with his irrepressible longing to enjoy the Lord’s past Avatāras, could very well form the background for this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+(bAlanAy) AzhwAr after having desired to enjoy with such emperumAn who is the ultimate goal and not having achieved the same, due to infinite agony, \[in feminine mood\] reveals her crying through the words of some one else \[her mother\]”.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second decad, AzhwAr meditates upon the defects of other goals (such as worldly pleasure, self-enjoyment) and the distinguished nature of bhagavAn, desires to unite with the ultimately enjoyable emperumAn – but becomes very sad due to not achieving the same. The longing which he had in thiruvAimozhi 3.8 “*mudiyAnE*” got subdued in other aspects, rises again in AzhwAr and as he greatly desires to enjoy emperumAn’s aspects of various times and places, yet he does not get those desires fulfilled and becomes unconscious. AzhwAr, assuming the mood of the mother of a pirAtti \[consort of emperumAn\] who is suffering in separation from emperumAn, informs emperumAn, the sadness of the relatives who observe the pathetic state of such pirAtti.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In second decad – Since AzhwAr previously instructed ISwaran‘s nature of being the ultimate goal after explaining the lowly nature of other goals, meditating upon the exclusive enjoyability of AthmA, and in that manner desiring to enjoy the various magnificent activities of sarvESvaran who has multifarious natural enjoyable aspects, speaks about the following aspects:
+
+1.  his *vata thaLa SAyithva* (reclining on the banyan leaf) 2.  his loving interactions with the gOpikAs (cowherd girls) 3.  his form of thrivikrama (being victorious over the worlds) 4.  the greatness of his supremacy 5.  his killing of the seven bulls 6.  his incarnation as SrI varAha 7.  the incident of churning the ocean to retrieve nectar 8.  destroying of lankA 9.  his unique symbols 10. his well decorated ornaments
+
+Meditating upon these, AzhwAr, explains the words of care-takers who would reveal to the on-lookers about the person whom they cared for, when such person \[whom they cared for\] has great fondness towards thiruththuzhAy (thuLasi) which reveals the enjoyable nature of the divine feet of sarvESvaran. In this case, he explains it as a mother of a consort who is in separation from emperumAn, would speak about the agony of her daughter to those who enquired about the same.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+Like the residents of thiruvayOdhyai (ayOdhyA) cried out in separation of SrI rAma, AzhwAr too cried out along with his sensory organs with great agony in thiruvAimozhi 3.8 “*mudiyAnE*“; in thiruvAimozhi 3.9 “*sonnAl virOdham*“, AzhwAr saw that others are crying out (like he does) for lowly goals and thought “Alas! they are not crying out for bhagavAn” and then felt satisfied that at least he himself was crying out for bhagavAn; in thiruvAimozhi 3.10 “*sanmam palapala*“, he felt happy thinking “Did it stop with that \[crying out\]? we also got senses which are solely existing for bhagavAn; in thiruvAimozhi 4.1 “*orunAyagamAy*“, he saw that those others are letting their senses go astray and facing a disaster due to their attachment to aiSwaryam (worldly pleasures) and kaivalyam (self-enjoyment), instructed the defects such as insignificance and impermanence of such other goals  and how emperumAn remains the ultimate goal to be achieved and thus “give up the other goals and hold on to bhagavAn”.  Incidentally \[deviating from the main topic\], nampiLLai would mercifully say “the same nammAzhwAr who spoke the ‘*oru nAyagam*‘ decad, spoke thiruvAimozhi 10.9 ‘*sUzh visumbaNi mugil*‘ decad as well. SrIvaishNavas should behold this thought in their divine heart”. That is, – just like AzhwAr was able to visualize this \[lowly nature of worldly pleasures and self-enjoyment, sitting under the divine tamarind tree without having travelled anywhere\], after shedding the body, one would see that \[*sUzh visumbaNi mugil* decad describes the journey of the soul to SrIvaikuNtam through the archirAdhi mArgam\] too. Thus AzhwAr explains here – in these three decads, the instruction of AzhwAr instead of helping reform samsAris (worldly people), helped AzhwAr himself to acquire craving for bhagavAn. That is, AzhwAr first meditated upon the defective nature of worldly pleasures and then meditated upon bhagavAn’s greatness and said “Hold on to bhagavAn; give up worldly pleasures”; such meditation instead of helping others, helped AzhwAr himself acquiring clarity on this principle; as in the case of SrI vibhIshaNAzhwAn’s good instructions to rAvaNa helped himself surrendering to perumAL (SrI rAma) instead of helping rAvaNa and in the case of SrI prahlAdhAzhwAn’s good instructions to hiraNya did not bring in any change in hiraNya’s heart but increased his own devotion towards bhagavAn, here too, AzhwAr’s good instructions towards others in “*vIdumin muRRa*“, “*sonnAl virOdham*” and “*orunAyagam*” helped AzhwAr instead of helping samsAris. That is, as the crop will grow multi-fold when the weeds are removed thrice and chaff (empty grain which resembles real paddy) is eliminated, his attachment towards bhagavAn became multi-fold. For them (devotees), kaLai (weed) is any pleasure other than bhagavAn, serving inappropriate persons and considering aiSwaryam (worldly pleasure) and kaivalyam (self-enjoyment) as goal; sangAyam (chaff) – that which exists in the crop, and for those who are unaware, it will make them think it to be paddy and when it is not removed, it will spoil the whole crop – kaivalyam works the same way too.
+
+While this attachment was previously existing in AzhwAr, the longing which he had in thiruvAimozhi 3.8 “*mudiyAnE*” got subdued in other aspects \[such as aiSwaryam, kaivalyam\]; \[subsequently\] that longing arose in AzhwAr and he further longed to enjoy emperumAn’s wondrous activities/forms of different places and times right here and right now; since that desire was not fulfilled led to a different state for AzhwAr. That is – AzhwAr revealing his state of being a pirAtti (consort of emperumAn) who separated from sarvESvaran after being together with him, becomes unconscious/bewildered; her mother sees her and speaks her state as “my daughter desires to enjoy emperumAn’s activities/forms from different places and times right here and right now”. \[How can one desire for historic events to reoccur? That is because of the greatness of the person who performed such events\] When bhImasEna saw thiruvadi (hanuman), realizing the power of hanuman, bhIma said in mahAbhAratham “*sAgaram tharthumudhyuktham rUpa prathimam mahath \| dhrashtum ichchAmi*” (I want to see your form which tried to cross over the ocean by jumping across and which is incomparable), desiring to see hanuman’s form. Similarly, since parAnkuSa nAyaki (nammAzhwAr in feminine mood) knows the power of bhagavAn, her own attachment to get the result, and due to her great love, wanted to enjoy the activities which happened in the past, immediately.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ तोळिशेर् पिन्नैपॊरुट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३८ - ०५</summary>
 
 तोळिसेर् पिऩ्ऩै पॊरुट्टॆरु तेऴ्दऴीइ क्  
@@ -14,7 +13,7 @@ title = "०५ तोळिशेर् पिन्नैपॊरुट्ट
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > भुज-शाल्य्-अनुरूप-नीलार्थम् ऋषभान् सप्तालङ्गितवतः , बल-वतो गोपालस्य कुम्भ-नर्तकस्य ।  
 > चरण-युगलालंकार शीतल-सुन्दर-तुलसीत्य् एव, प्रतिदिनम् शिथिली-भवति हा मम पुत्री ॥ ५ ॥
@@ -35,7 +34,7 @@ Bring me the beautiful fresh thulasi garland on the feet of the lord:’”
 उद्दवाद तोळुगळुळ्ळ सुन्दरियाद नप्पिन्नैदेविगोस्करवागि एळु गूळिगळन्नु अडगिसिद समर्थनादवनू, गोवळनागि अवतरिसिदवनू, कॊडद कुणितवन्नाडिदवनू आद श्रीकृष्णावतारिय ऎरडु पादगळ मेलॆ अलङ्कृतवाद तम्पाद मत्तु सुन्दरवाद तुलसि ऎन्नुत्तले दिनदिनवू नन्न मगळु कॊरगुत्ताळल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सु-गन्धि-[[मि|हिम]]-चारु-सत्-[[तुल सिका|तुलसिका]]-सुमाय [[हासौ|ह्य् असौ]]
 किम् अस्य करवे दृढं स्पृहयते गुणाढ्याः स्त्रियः ! ॥
@@ -118,13 +117,13 @@ To win the hand of Piṉṉai, the pretty bride, with shoulders fine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 सर्वस्मात् परस्य परम-पद-निलयस्य अप्राप्यस्य चरणयोर् अर्पिता तुलसी मयाऽन्वेषितुम् शक्यते किम् ? इत्य् अतः; तर्ह्य् अत्र मत्-सदृशैक-नायकी-निमित्तम् स्व-मना इत्य् ऋषभान् सप्त दमितवतः श्री-कृष्णस्य चरणयोर् अर्पित-तुलसी-प्राप्तौ को वा विरोधः ? इति वदतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 भुजशाल्य्-अनुरूप-नीला-"तुल्य-शील-वयो-वृत्ताम्" (रा॰ सु॰ १६.५) इत्य्-उक्त-प्रकारेणाभिजात्यादिभिः स्वामिना सदृशायाः । असितेक्षणेति = नेत्र-सौन्दर्ये ततो ऽप्य्-अस्या आधिक्यम्, तथा ऽन्य-सौन्दर्येण कृष्ण-सदृशायाः, अस्या भुज-सौन्दर्यं ततो ऽधिकम्, तस्या अवयव-शोभया जितस् तद्-भुजालिङ्गनार्थम् । ऋषभान् सप्तालिङ्गितवतो बलवत:-- अनन्तरम् अस्या आलिङ्गनस्य कर्तव्यत्वात्, तद्-आलिङ्गनवज् जातं सप्तभिर् वृषभैर् युद्धम् अपि । अत एव "ऋषभात् सप्तालिङ्गितवतः" इत्य्-उक्तम् । तस्याः प्राप्तेर् हेतुत्वात् तच्-छृङ्ग-युद्धम् अप्य् एतद्-यष्टि-संश्लेषवद् भोग-रूपं भवति । गोपालस्य कुम्भनर्तकस्य - तल्-लाभानुरूपेणाभिजात्येन गर्वेण च युक्तस्य । धनुषो भञ्जने ऽपि इक्ष्वाकु-वंश्यायैव कन्यां दद्याज् जनको नान्यस्मै, तथा सप्तर्षभ-दमने ऽपि गोप-कुल-न्यूनतायां कन्यां न दद्युः खलु । चरण-युगलेत्यादि - तस्याः उपकृतवतः कृष्णस्य चरणयोः समर्पित-श्री-तुलसीम् इयम् अभ्यलषत । प्रति-दिनं शिथिली-भवति हा ! - एकस्मिन् दिने शिथिली-भावाश्रयत्वानर्हत्वाद् वा, प्रति-दिवसं प्रति-दिवसं शिथिली-भवति । आश्रयम् अपि दत्त्वा शैथिल्यम् आवहेत् खलु विषयः । मम पुत्री - स्व-वत्, जनित्वा शृङ्खलां भक्त्वा गत्वा पूतना-शकट-यमलार्जुनादिभिः सह युद्धं कृत्वा, "किणवत् पादेन[^2_5_1_Star] शकटं भक्त्वा"(प्रथम॰ ति॰ अ॰ २३) इत्य्-उक्त-प्रकारेण संजात-किणा काचित् किम् ? मम पुत्री; "स्पर्श-मात्रेण म्लायमान-मध्या बाल-हरिणी" (तिरु॰ वि॰ ३७) इत्य्-आह ॥ ५ ॥
 
@@ -133,7 +132,7 @@ To win the hand of Piṉṉai, the pretty bride, with shoulders fine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — परात्पर श्रीवैकुण्ठनाथ के चरण में, समर्पित तुलसी को मैं यहाँ कैसे लाऊ ? माँ के इस प्रकार कहने पर नायिका ने कहा - तो फिर मेरे समान एक नायकी को प्राप्त करने के लिये स्वयं को संकट में डालकर भी सात वृषभों का दमन करने वाले श्रीकृष्ण के श्रीचरणों में समर्पित तुलसी की प्राप्ति में क्या प्रतिबन्ध है ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -196,5 +195,76 @@ To win the hand of Piṉṉai, the pretty bride, with shoulders fine.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī is said to be withering away, in contemplation of the tuḷaci worn by Kōvalaṉ (Gopāla Kṛṣṇa) when He tamed the seven unruly bulls to secure the hand of Nappiṉṉai, the charming niece of Queen Yaśodhā. If the gnostic mother could not get for the Nāyakī, the tuḷaci garland worn by the Lord in the heavenly abode, she would want to know why she cannot have the tuḷaci from the feet of Śrī Kṛṣṇa who encountered the seven unruly bulls for the sake of one like her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – Mother says “My daughter (parAnkuSa nAyaki) desires for the thiruththuzhAy (thuLasi) from the divine feet of krishNa who mercifully killed the seven bulls to marry nappinnaip pirAtti”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. Mother says – When asked “Is it possible to search for the thuLasi which decorated the divine feet of bhagaAn who is greater than all, who is residing in paramapadham and is impossible to attain?”, parAnkuSa nAyaki says “In that case, what is the difficulty in getting the thuLasi which decorated the divine feet of krishNa who killed the bulls disregarding safety of himself, for a girl like me?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thOLi – having shoulders (that are dear to him)  
+sEr – who is comparable to him (in her qualities such as Seelam etc)  
+pinnai poruttu – for nappinnai  
+erudhu Ezh – seven bulls  
+thazheeik kOLiyAr – embracing them (all at once)  
+kOvalanAr – belonging to the cowherd clan  
+kudak kUththanAr – one who captivates the heart through his dance with pots  
+thAL iNai mEl – on the two divine feet  
+aNi – offered (being won over by such brave act)  
+thaN – cool  
+am – beautiful  
+thuzhAy enRE – \[saying\] “thiruththuzhAy” only  
+nALum nAL – day after day  
+endhan mAdhar – my daughter  
+naiginRadhu – is becoming weak
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who belongs to the cowherd clan, who captivates the heart through his dance with pots, embraced the bulls (at once) for nappinnai who is having shoulders which are dear to him and who has qualities comparable to his; day after day, my daughter is becoming weak, only saying “thiruththuzhAy” which is cool and beautiful, and which are offered at the two divine feet of such krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thOLi sEr pinnai* – As explained in SrI rAmAyaNam sundhara kANdam 16.5 “*thulya Seela vayO vruththAm*” (SithA and SrI rAma are perfect match in qualities, age, activities etc), while sIthA is a perfect match in family heritage etc for SrI rAma, as explained in the same SlOkam “*asithEkshaNA*” (black-eyed sIthA) \[Since only sIthA’s eyes are specifically explained, it is implied that her eyes are more beautiful than SrI rAma’s\]. Similarly, while nappinnaip pirAtti’s beauty is a perfect match for krishNa’s, the beauty of her shoulders is greater than krishNa’s. This is to make him lose \[his heart\] to those shoulders and to embrace them.
+- *erudhu Ezh thazheeik kOLiyAr* – One who embraced the seven bulls. Since he subsequently wants to  embrace her, his fighting with the bulls appeared like embracing her. That is why, it is said “*erudhu Ezh thazheei*” (embracing the seven bulls). Since this is the means to get her, he fought with the bulls’ *kombu* (horn), as if he is joyfully embracing this *kombu*  (nappinnai who resembles a kombu (slender stick)
+- *kOvalanAr kudak kUththanAr* – One who is having an equivalent family heritage and pride (of being an expert in dancing with pots), in order to get nappinnai. Just like janaka who would not marry his daughter to any one other than a prince from the ikshvAku clan even if he broke the prized bow, parents of nappinnai would not marry their daughter to any one who has shortcomings in cowherd habits even if he killed the seven bulls \[dancing with the pots is also a unique aspect of cowherd clan, and krishNa was an expert in it\].
+- *thAL iNai* … – parAnkuSa nAyaki is desiring for the thuLasi which decorated the divine feet of krishNa who helped nappinnai.
+- *nALu nAL naiginRadhAl* – She, who is so tender that she cannot handle becoming weak for even a single day, is becoming weak day after day. emperumAn is the one who bestows the body and then weakens it too.
+- *endhan mAdhar* – My daughter. Is my daughter as strong as he (krishNa) who took birth \[in a prison cell\], broke the shackles and escaped from there, fought and killed pUthanA, SakatAsura, yamaLArjuna et al, having scarred feet as said in mudhal thiruvanthAdhi 21 “*thazhumbu irundha thAL sakatam sAdi*” (having a scar in the feet due to kicking the SakatAsura)? She is like a tender deer, who has a slender waist which will break simply if touched.
+</details>
 </details>
 </details>

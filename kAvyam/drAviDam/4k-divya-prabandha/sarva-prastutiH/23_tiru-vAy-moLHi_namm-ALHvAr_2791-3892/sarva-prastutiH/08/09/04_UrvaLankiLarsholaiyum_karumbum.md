@@ -1,7 +1,6 @@
 +++
 title = "०४ ऊर्वळङ्किळर्शोलैयुम् करुम्बुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५४ - ०४</summary>
 
 ऊर्वळङ्किळर्शोलैयुम् करुम्बुम् पॆरुं शॆन्नॆलुं शूळ्न्दु  
@@ -14,7 +13,7 @@ title = "०४ ऊर्वळङ्किळर्शोलैयुम् क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नगर-सौन्दर्य-[[प्रकाशकोद्यानंरिक्षुमहानीवारः|प्रकाशकोद्यानैर् इक्षु-महानीवारैः]] परिवृते, अनडुत्-समृद्धि-सुन्दर-शीतल-केदारैः कुट्टनाट्टु-तिरुप्पुलियूरि । गुण-समृद्धि-प्रकाशकं त्रिलोकीं भुक्त्वोद्गीर्णवतो देव-नायकस्य, नाम-सम्पत्-प्रकाशम् अन्तरेण व्याहारवती न भवत्य् अद्येयं धृताभरणा ॥ ४ ॥
 </details>
@@ -36,7 +35,7 @@ flourishing with good groves that increase its prosperity.”
 ऊरिन सौन्दर्यवन्नु वृद्धिसुवन्तॆ सुत्तलू तोटगळन्नु दॊड्डदाद कब्बुगळिरुव गद्दॆग ळन्नू, अवक्किन्तलू ऎत्तरवाद कॆम्पुभत्तद पैरुगळिरुव गद्दॆगळन्नू हॊन्दिद हागू सुत्तलू तम्पुनीरिन कालुवॆगळन्नू, निरावरिगळन्नू हॊन्दिरुव कुट्टनाट्टु तिरुप्पुलियूरिनल्लि नॆलॆसिरुव वनु नम्मस्वामियु. अवन कल्याणगुणगळु अवनकार्यगळल्ले ऎद्दु तोरुत्तवॆयष्टे. मूरु लोकगळन्नू नुङ्गि, हॊट्टॆयल्लिट्टु मत्तॆ हॊट्टॆयिन्द हॊरतॆगॆदवनू देवतॆगळन्नु रक्षिसि अवरिगॆ उपकारवन्नु माडिद सर्वेश्वरन श्रीनामगळन्नु हाडुत्तिरुव नन्नमगळिगॆ सर्वाभरण भूषितॆ यादवळिगॆ ईग बेरॆमाते इल्लदागिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्व-श्री-कृन्-नग-वाटिकेक्षु-पृथु-सन्-नीवार-युक्तानडुह्-
 श्री-केदार-सु-शीत-खर्व-विषय-श्री-व्याघ्र-पुर्यां सतः ।
@@ -86,7 +85,7 @@ And rich crops of sugarcane and paddy, amid fields fertile.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 केवलवीरपुरुषत्वं नालम्, आपत्-सखत्वेनापि भवितव्यमिति चेत्, तन्न्यूनता वा ऽस्ति किं तस्य ? इत्याह । जलदत्तसंश्लेषं (रा॰ सु॰ ३३.१७)[^335_1] किलेयं वाचा प्रलपति ।
 
@@ -94,7 +93,7 @@ And rich crops of sugarcane and paddy, amid fields fertile.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[P335]]
 
@@ -107,7 +106,7 @@ And rich crops of sugarcane and paddy, amid fields fertile.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — केवल वीर पुरुष होना ही पर्याप्त नहीं हैं, आपत्कालीन सखा भी बनना चाहिए; यदि ऐसा कोई कहे तो क्या हमारे प्रभु में उसकी कमी है ? कदापि नहीं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -172,5 +171,92 @@ e
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Lost in admiration of the enchanting environments of Tiruppuliyūr, the Nāyakī goes on describing its fauna and flora, the rich fields with extensive cultivation and all that with great delight. And then, she goes into raptures over the role of the Deity there, as the great Protector of the entire universe and talks about it, days on end, in a manner very much out of the ordinary run. As she speaks on with great zest, she brightens up and looks exceedingly charming, as if she is bedecked with jewels. The mate is led to conclude from the Nāyakī’s speech and comportment that she has had contacts with the Deity at Tiruppuliyūr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki‘s friend says “She is immersed in thiruppuliyUr emperumAn‘s qualities”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. When asked “Is it sufficient to have masculinity? Does he have the quality of helping in desperate times?” parAnguSa nAyaki‘s friend says “Does he have any shortcoming in that aspect?” \[No\] She is talking about “*punal tharu puNarchchi*” (a woman falling in love with a man who saved her from drowning in water).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ur – for the town  
+vaLam – being the wealth  
+kiLar – tall  
+sOlaiyum – garden  
+karumbum – sugarcane (which is comparable to the garden)  
+peru – tall (bigger than the sugarcane)  
+sennelum – great paddy crops  
+sUzhndhu – surrounded  
+Er – plough’s  
+vaLam – beauty  
+kiLar – increasing  
+thaN – cool  
+paNai – having water bodies  
+kuttanAttuth thiruppuliyUr – in kuttanAttuth thiruppuliyUr  
+sIr – qualities (which help him in protecting others)  
+vaLam – abundance  
+kiLar – to be seen  
+mU ulagu – three worlds  
+uNdu – consumed  
+umizh – spat out  
+dhEvapirAn – one who is enjoyable by nithyasUris, his  
+pEr – divine names’  
+vaLam – abundance  
+punai – decorated  
+ivvizhai – she, who is having ornaments  
+inRu – now  
+kiLarndhu anRi – without enthusiasm  
+pEchchilaL – not speaking
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is enjoyable by nithyasUris, who consumed and spat out the three worlds, remains in kuttanAttuth thiruppuliyUr which has cool water bodies with increasing beauty of the plough, which is surrounded by tall garden which reveals the wealth of the town, sugarcane and tall, great paddy crops, to let others see his qualities. parAnguSa nAyaki who is wearing ornaments of abundance of divine names of such emperumAn, is now not speaking without enthusiasm \[i.e., speaking with enthusiasm\]. “*Er vaLam kiLar*” indicates “revealing the beautifully abundant \[water bodies\]” as well; “*Ur vaLam kiLar sOlai*” indicates “the garden which reveals the town’s wealth” as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ur vaLam kiLar sOlaiyum* – The garden which reveals the wealth of the town; alternative explanation – the garden which reveals the greatness which are claimed for the towns.
+- *karumbum perum sennelum sUzhndhu* – Surrounded with fertile field which is filled with sugarcane, and the great paddy crops which give shade to sugarcane.
+- *Er vaLam kiLar* – Having the beauty acquired from the plough; alternative explanation – the collection of ploughs. Implies – the active farming in the town.
+- *thaN paNai* – marudha nilam (cropland and areas around cropland) or beautiful water bodies. By saying cropland, fertile fields are highlighted.
+- *sIr vaLam kiLar mU ulagu uNdu umizh* – The leader of the blemishless nithyasUris, who revealed the goodness of his qualities through his acts, by placing the three worlds in his stomach and subsequently spitting them out.
+- *pEr vaLam* – The beauty of his divine names; alternative explanation – the collection of his divine names.
+- *kiLarndhu anRip pEchchilaL* – She is very enthusiastically uttering the divine names which reveal his qualities and activities, just as a roaring ocean will throw up the tides. Is she uttering the divine names as we do? \[No. Her bhAvam (mood) is totally different from ours\]
+- *inRu* – This enthusiasm and goodness were not seen yesterday.
+- *ip punai izhaiyE* – Every time she utters the divine name, it looks as if she becomes decorated with one more ornament.
+</details>
 </details>
 </details>

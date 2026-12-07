@@ -1,7 +1,6 @@
 +++
 title = "०७ अदुवेवीडु वीडुपेऱ्ऱिन्बन्तानुमदुतेरि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४६ - ०७</summary>
 
 अदुवेवीडु वीडुपेऱ्ऱिन्बन्तानुमदुतेरि  
@@ -14,7 +13,7 @@ title = "०७ अदुवेवीडु वीडुपेऱ्ऱिन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स एव मोक्षो मोक्ष-प्राप्त्या सुखं च तदेव निश्चित्य, यत्र कुत्रापि सङ्गेन विना यावता ऽपि रहिता भवेयुश् चेत् । सैव मोक्षो मोक्ष-प्राप्त्या सुखम् अपि तद् एवानिश्चित्य, को वा मोक्षः किं वा सुखम् इति क्लिश्यन्तः क्लिश्यन्ति क्लिश्यन्त्य् एव ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ and that is true happiness.
 आत्माविन मरॆसिरुव स्वरूपम काणिसिकॊळ्ळुमदे मोक्षम. अदे मोक्षद नन्तर दॊरकु व आनन्दम इदन्नु विवरवागि तिळिदु (विषयगळल्लि अन्दरॆ) प्रकृतियल्लिरुव विषयगळल्लि वस्तुगळल्लि जॊतॆयल्लि इरुव सम्बन्धवन्नू अमगळल्लि उण्टागिरुव वासनॆयन्नू, आसक्तियन्नू बिडिसुमदे मोक्षम. अन्दरॆ संसारदल्लि अण्टन्नु बिडुमदे मोक्षम. इदन्नरियदे इद्दवरू ई विचारदल्लि सन्देहविरुववरू खण्डित संसारदल्लि क्लेशपट्टवरे. ऎन्नुत्तारॆ आऴ्वाररु. संसारदिन्द बिडिसि कॊळ्ळुमदु बहळकष्ट. अवक्कू स्वामिय कृपॆयेकारण. अवन कृपॆगॊळगादवरु मात्र आ बन्ध नदिन्द बिडिसिकॊण्डु मोक्षक्कॆ होगुवरु. इदन्नरियदवरु संसारदल्ले मुळुगि क्लेशक्कॊळगागु वरु. ऒन्दुवेळॆ कॆलवरिगॆ संसारदल्लि आनन्द दॊरकिदरू अदु क्षणिक.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-भीरवो “वा कस्य विज्ञाय पश्चात्” इति पठन्तु ।
 \*\* “[[दुर्दर्थम्|दुर्दर्शम्]]” इति पाठेन भवितव्यम् इति भाति ।
@@ -82,13 +81,13 @@ Will for ever remain so, “asking what is heaven and heavenly bliss?”
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 पूर्वोक्तोपाय-प्रकारेण तद्-वस्तु प्राप्तुम् अशक्नुवन्तस् तत्र संशयानुवृत्ति-मन्तः, सर्वदा क्लेशिता एव भवेयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[P322]]
 स एव मोक्षः - पूर्वोक्तम् एवात्म-प्राप्ति-लक्षणो मोक्षो भवति । मोक्ष-प्राप्त्या सुखं च तदेव - तन्-मोक्ष-प्राप्तौ सत्याम्[^8_7_2] आगच्छत्-सुखं च तदेव । निश्चित्य — एवं निश्चयं कृत्वा । यत्र कुत्रापि सङ्गेन विना - प्रकृति-प्राकृतेषु सङ्गं विना । यावता ऽपि रहिता भवेयुश् चेत् - तत्र रुचि-वासनयोर् अपि निवृत्तौ । कर्मानुष्ठानेन ज्ञान-लाभे सति, स्थितप्रज्ञाख्यावस्था-विशेषोत्पत्तौ योगे सुस्थिरे, आत्म-साक्षात्कारं कुर्युश् चेत् । सैव मोक्षः - प्रागुक्तात्म-प्राप्तिर् एव मोक्षः । मोक्ष-प्राप्त्या सुखम् अपि तदेव - मोक्ष-सिद्धौ जायमानं सुखम् अपि तद्-आत्मानुभव एव । अनिश्चित्य — एवं निश्चयं कर्तुमशक्ताः । को वा मोक्षः किं वा सुखम् इति क्लिश्यन्तः - मोक्ष-रूप-पदार्थः कः ? मोक्ष-सुखं वा कीदृशम् ? इति क्लेशं कुर्वाणाः । क्लिश्यन्ति क्लिश्यन्त्य् एव - सर्वदा क्लेशम् एव प्राप्नुयुः । निराश्रयतया (स॰ १.२.५) ऽऽत्म-स्वरूपानुसन्धानं निष्प्रयोजनम् इति भावः ॥ ७ ॥
@@ -98,7 +97,7 @@ Will for ever remain so, “asking what is heaven and heavenly bliss?”
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त उपाय से शुद्ध आत्मवस्तु को प्राप्त करने में असमर्थ होकर उसमें नाना संशय करने वाले लोग, हमेशा क्लेश के ही भागी बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 अनुभव ही मोक्ष है, तथा उस मोक्ष- निश्चय करके प्रकृति व प्राकृत पदार्थों तो वही मोक्ष है, तथा मोक्ष प्राप्ति से
@@ -160,5 +159,88 @@ Will for ever remain so, “asking what is heaven and heavenly bliss?”
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār affirms that this and this alone (the *modus operandi*, indicated in the preceding song) is the way to achieve self-realisation and the bliss resulting therefrom. Attempts made, in any other manner, will not fructify. It is only through a total abandonment of all desires passing in one’s mind, except the desire for the ‘Ātman’ (Self, forming the Lord’s attribute), with no chances of their sprouting again, one is said to be steady in the knowledge of the Self (Bhagavad Gītā II.55). With a mind steadied in this manner, the vision of the soul is acquired and such an acquisition is, however, worthless, if it does not hinge upon the service of the Lord, in keeping with the essential nature of the soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “If one can give up AthmA instead of pursuing it as said here \[previously, as an independent entity instead of considering it to be bhagavAn’s subservient entity\], that will be the liberation and the joy acquired through such liberation”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Those who don’t pursue AthmA as explained previously, will suffer in samsAram without experiencing AthmA”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr says “Those who don’t attain AthmA with the help of the means explained previously, having doubts in that, will suffer greatly”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adhuvE – the enjoyment of self (who is a form of bhagavAn, as explained previously)  
+vIdu – is mOksham (liberation);  
+vIdu pERu – attained from that liberation  
+inbam thAnum adhu – the joy itself  
+thERi – determined  
+edhuvE thAnum – all matter and material aspects  
+paRRu – attachment (in them being enjoyment, the tools for enjoyment and the abodes for enjoyment)  
+inRi – eliminating  
+yAdhum – ruchi (taste) and vAsanA (impression) (which came about from that attachment)  
+iligaL AgiRkil – when eliminated  
+adhuvE – that AthmA anubhavam (self enjoyment, which was highlighted previously)  
+vIdu – liberation  
+vIdu pERu – caused by that liberation  
+inbam thAnum – bliss  
+adhu – that is;  
+thERAdhu – without determining (the AthmA to be a form of bhagavAn)  
+‘edhu – what is  
+vIdu – liberation?  
+inbam – joy (attained from that)  
+edhu – what is?’  
+enRu – as  
+eyththAr – those who have mental weakness  
+eyththAr eyththArE – will suffer due to entering into womb and hell \[remain for ever in samsAram\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The enjoyment of self is mOksham; having determined that the joy attained from that liberation as the goal, when attachment from all matter and material aspects and ruchi and vAsana are eliminated, that is liberation and the bliss caused by such liberation; those who have mental weakness, being unable to determine “what is liberation? what is joy?” will suffer due to entering into womb and hell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adhuvE vIdu* – Whatever has been explained previously is the liberation of attaining self realisation/enjoyment.
+- *vIdu pERRu inbam thAnum adhu* – That is the joy acquired while attaining such libertaion.
+- *thERi* – having clarity in this manner
+- *edhuvE thAnum paRRu inRi* – Being detached from matter and material aspects.
+- *yAdhum iligaL AgiRRil* – When freed from ruchi and vAsanA in them. Practicing karma \[yOga\], having gyAna \[yOga\], attaining the state of “*sthitha pragya*” \[Can be seen in SrI bhagavath gIthA 2nd chapter from SlOkam 54\], being established in yOga, when one attains self realisation.
+- *adhuvE vIdu* – That Athma prApthi (attaining self) explained previously, is liberation.
+- *vIdu pERRu inbam thAnum adhu* – The joy acquired in that liberated state is also part of that self enjoyment.
+- *thERAdhu* – Not having clarity in this manner.
+- *edhuvE vIdu Edhu inbam enRu eyththAr* – Those who become weak thinking “What is mOksham? What is the joy acquired in that state of mOksham?”
+- *eyththAr eyththArE* – They will greatly suffer by repeatedly weakening; meditating upon the true nature of AthmA without the proper practice of yOga SASthram or without being supported by bhagavAn, is of no use.
+</details>
 </details>
 </details>

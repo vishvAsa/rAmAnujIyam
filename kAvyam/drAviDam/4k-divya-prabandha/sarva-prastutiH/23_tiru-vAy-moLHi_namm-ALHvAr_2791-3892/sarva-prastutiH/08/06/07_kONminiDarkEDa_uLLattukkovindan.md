@@ -1,7 +1,6 @@
 +++
 title = "०७ कॊण्मिनिडर्कॆड उळ्ळत्तुक्कोविन्दन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२४ - ०७</summary>
 
 कॊण्मिनिडर्कॆड उळ्ळत्तुक्कोविन्दन्  
@@ -14,7 +13,7 @@ title = "०७ कॊण्मिनिडर्कॆड उळ्ळत्त
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वीकुरुत दुःख-निवृत्तये मनसि गोविन्दस्य, भूमिम् आकाशं सर्वं मितवत्-कान्तिमत्-तामरसस्य । भूमिष्ठानां स्वयं [[प्रणामायं|प्रणामाय]] [[दिविर्षाद्भ- स्स्वयमागत्य|दिविषद्भिस् स्वयम् आगत्य]], आद्रियमाणं तिरुक्कडित्तान-नगरम् एव ॥ ७ ॥
 </details>
@@ -33,7 +32,7 @@ and all your troubles will go away.
 गोमगळिगू सुलभनागि इरुवन्तॆ कृष्णनागि अवतरिसिदवनु, त्रिविक्रमनागि अवतार माडिदकालदल्लि भूमि, आकाशगळन्नू ऒन्दूबिडदन्तॆ अळॆद अडितावरॆगळन्नु भूमियल्लिरुववरु पूजिसुवन्तॆयू, वैकुण्ठदल्लिरुव नित्यसूरिगळाद अनन्त, गरुड, विष्वक्सेनरू भूमिगे बन्दु पूजिसुवन्तॆ अवनु भव्यवागि नॆलॆसिरुव तिरुक्कडित्तानवन्नु नीम मनदल्ले नॆनॆदरू साकु, ऎल्ला कष्टगळू मायवागिबिडुमम. हिन्दॆ अदन्नुकुरितु स्तोत्रमाडलु हेळिदॆ. अदेनू बेड मन दल्ले नॆनॆदरू साकु. अदे फल दॊरकुत्तदॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गोविन्द-भूम्य्-अम्बर-मात्-पदाब्जं
 नमत्सु भौमेष्व् अमरैस् समेत्य ।
@@ -81,13 +80,13 @@ So that all your miseries do instantly disappear.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 युष्माकं दुःख-निवृत्तये, स्तुतिर् न कर्तव्या, तिरुक्कडित्तानस्य मनसा स्मरणम् एव अलम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[P263]]
 स्वीकुरुतेत्य्-आदि - युष्माकं समस्त-दुःखानां निवृत्तये तिरुक्कडित्तानं मनसा स्मरत । गोविन्दस्य - सर्वसुलभस्य । भूमिम् आकाशं सर्वं मितवत्-कान्तिमत्-तामरसस्य - एकेन तामरसेन किल भूमिम् अन्तरिक्षं सर्व मितवान् । भूमिष्ठानां स्वयं प्रणामाय - वाम-दक्षिण-करम् अजानतां भूमिष्ठानां प्रणामार्थम् । यथा परमपदं नित्यानाम् एव भवति, तथा [[तथाऽभिमत-|तथाभिमत-]]देशः संसारिणाम् एव भवति । दिविषद्भिर इत्य्-आदि - संसारिणां मुखं ददतः स्थितस्य स्वभावम् अनुसन्धाय नित्यसूरिभिर् आगत्योपगतं देशम् - स्वीकुरुत दुःख-निवृत्तये मनसि । अत्र-त्यास्तत्र गच्छन्ति महत्त्वानुसन्धानाय, तत्रत्या अत्रागच्छन्ति शील-गुणानुभवं कर्तुम् ॥ ७ ॥
@@ -95,7 +94,7 @@ So that all your miseries do instantly disappear.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आप लोगों के दुःख की निवृत्ति के लिए स्तुति करने की भी आवश्यकता नहीं, तिरुक्कडित्तान क्षेत्र का मन से स्मरण करना ही पर्याप्त है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -153,5 +152,80 @@ So that all your miseries do instantly disappear.
 \(i\) In the preceding song, the Āḻvār exhorted the worldlings to worship this pilgrim centre but here he says it would suffice if they just think of the place.
 
 \(ii\) Even as Heaven is the land of the Nityas (Eternal Heroes), the pilgrim centres on Earth belong to us, the earthlings, as Nampiḷḷai would put it. It should indeed be a matter of deep wonder to the exalted ‘Nityas’ in Heaven, with profound knowledge, how the Great Lord abides in the midst of the worldlings over here, steeped in dark nescience and is easily accessible to them, an act of grace galore, denoting His amazing simplicity, the very antithesis of Heavenly grandeur and majesty (Paratva or transcendent glory). And so, it is a case of the ‘Nityas’ coming down here to have a taste of His amazing simplicity, even as those over here go up to Heaven to witness and enjoy His transcendent glory.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “You think about thirukkadiththAnam in your heart to get rid of all your sorrows”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. You need not even praise thirukkadiththAnam to eliminate your sorrows; just thinking about it is sufficient – says AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+gOvindhan – emperumAn who is having the radiance of being sarvasulabha (easily approachable by all), his  
+maN – earth  
+viN – higher world  
+muzhudhum – without leaving anything  
+aLandha – measured and accepted  
+oN – greatly enjoyable  
+thAmarai – divine lotus feet  
+maNNavar – residents of earth  
+thAm – considering to be exclusively enjoyable for them  
+thozha – as they worship  
+vAnavar – the residents of paramapadham (who eternally enjoy emperumAn)  
+thAm – them too  
+vandhu – arriving here (to enjoy his great simplicity)  
+naNNu – to attain him  
+thirukkadiththAnam – thirukkadiththAnam  
+nagarai – town  
+idar – sorrows  
+keda – to eliminate  
+uLLaththu – in the heart  
+koNmin – try to keep
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The greatly enjoyable divine lotus feet of emperumAn measured and accepted his own earth and higher world without leaving anything; as the residents of this world worship them considering them to be exclusively enjoyable for them and as the residents of paramapadham too arrive here to attain him at thirukkadiththAnam, you try to keep that town in your heart to eliminate all your sorrows.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLmin …* – Think about thirukkadiththAnam in your heart; that will eliminate all your sorrows.
+- *gOvindhan* – sarvasulabhan’s.
+- *maN viN muzhudhum aLandha oN thAmarai * – emperumAn measured and accepted the earth and the sky with a lotus flower.
+- *maNNavar thAm thozha* – to be worshipped by the residents of earth, who don’t know to distinguish between left and right hands; as paramapadham remains exclusively for nithyasUris \[and mukthAthmAs\], dhivya dhESams \[which are said in thamizh as ugandharuLina nilam\] remain exclusively for samsAris (worldly people).
+- *vAnavar …* – thinking about emperumAn‘s simplicity of manifesting himself for the sake of samsAris, nithyasUris too approach thirukkadiththAnam – keep it in your heart/mind to eliminate your sorrows fully. The residents of samsAram (material realm) go to paramapadham to enjoy his supremacy; the residents of paramapadham (spiritual realm) come to samsAram to enjoy his simplicity.
+</details>
 </details>
 </details>

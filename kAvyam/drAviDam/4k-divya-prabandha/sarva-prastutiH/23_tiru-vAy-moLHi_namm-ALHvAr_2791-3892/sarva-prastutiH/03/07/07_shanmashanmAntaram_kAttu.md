@@ -1,7 +1,6 @@
 +++
 title = "०७ शन्मशन्मान्तरम् कात्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८५ - ०७</summary>
 
 सऩ्मसऩ् मान्दरङ् गात्तडि  
@@ -38,7 +37,7 @@ they are my friends who will protect me and forgive all my faults:
 प्रतियॊन्दु जन्मदल्लू रक्षिसि, आश्रितराद भक्तरन्नु उद्धरिसि, अवर सत् स्वभाववन्नु हॆच्चिसि \(वृद्धिगॊळिसि\), तन्न तिरुवडिय बळियल्लि स्वीकरिसुव तन्दॆय \(स्वामिय\) शाश्वतवाद हिरिमॆयन्नु हेळुत्तिरबल्लवरन्नु स्मरिसुत्तिरुववरु सद्गुणगळन्नु बॆळॆसि, नम्मन्नु ऎल्ल कालदल्लू उज्जीवनगॊळिसुव दैविकपुरुषरे कण्डिरा\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासान् अनुपाल्याखिल-जन्मस्व् अपि नीत्वा
 [[दत्वा|दत्त्वा]] निज-भावं निज-पाद-द्वय-दास्ये ।
@@ -228,5 +227,94 @@ Knowledge true, so to enlist them in eternal service at His feet in heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār has been spot-lighting the Lord’s magnanimity in the last two songs, and he continues to dwell on the Lord’s generosity in this song also, by extolling those lost in admiration of this great trait of the Lord. It is the Lord’s extreme generosity that cuts out an otherwise interminable cycle of births and rebirths through which one’s ethical accounts, hopelessly unbalanced as they are, have to be settled with the ever-increasing risk of losing merit faster than acquiring it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr says “Those who glorify the SrIvaishNavas who meditate emperumAn‘s great favours towards his devotees and glorify him, are my eternal masters”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sanma sanmAntharam – many births  
+kAththu – (protecting by) relieving them  
+adiyArgaLai – those who have the knowledge about servitude  
+koNdu pOy – carry them (to paramapadham)  
+thanmai peRuththi – making them realize their true nature  
+than thALiNaik kIzh – under his divine feet  
+koLLum – mercifully accepting service  
+appanai – one who is the master  
+thonmai – natural helping tendency  
+pidhaRRa vallArai – those who can praise in a disorderly manner  
+pidhaRRumavar kaNdIr – those who glorify them being overwhelmed with love  
+emmai – us  
+nanmai peRuththu – making us acquire the excellence (of being in paramapadham with devotees as said in thiruvAimozhi 10.9.11 “*andhamil pEr inbaththu adiyarOdu*“)  
+nAL – forever  
+uyyak koLginRa – one who would uplift  
+nambar – would be believed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the master who protects those who have the knowledge about servitude by relieving them of many births, carrying them (to paramapadham), making them realize their true nature and mercifully accepting their service under his divine feet; SrIvaishNavas are those who can praise his natural helping tendency in a disorderly manner; those who glorify such SrIvaishNavas being overwhelmed with love are the ones who would make us acquire the excellence and are believed to uplift us forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sanma sanmAntharam kAththu* – As explained in panchAgni vidhyai \[This is the process which facilitates the transmigration of a soul from one body to another. This is explained in detail in chAndhOgya upanishath. Here agni and Ahuthi are synonyms – the five oblations which carry through the soul are AkASa (ether), Cloud, Earth, Male and Female\], AthmA \[after leaving a body, the AthmA goes to svarga (heaven) or naraka (hell) based on the karma, after the karma is exhausted, the AthmA enters the AkASa (ether) and from there the sun picks up the AthmA and places it in a cloud\] enters a cloud, from there it falls into the earth as part of rain, enters into paddy seed from the earth, enters into a man in the form of food, from the man it reaches the fifth Ahuthi (oblation) which is the female and finally becomes part of the womb. Decimating such process of births. Making the current body as the final material birth and ensuring that the soul does not acquire another birth here in the material realm.
+
+To whom is this done?
+
+- *adiyArgaLai* – those who have placed all their burdens \[fully faithful\] at emperumAn‘s divine feet.
+- *koNdu pOy* – \[nampiLLai narrates how emperumAn carries the jIvAthmA from here to paramapadham beautifully\]
+  - As said in thiruvAimozhi 9.10.5 “*maraNamAnAl*” (when death occurs), he patiently waits until the current body falls down,
+  - without mandating *anthima smruthi* (remembering the lord at the final moments) and bhakthi (devotion) as a requirement, he himself thinks about such person as said in SrI varAha purANam, SrI varAha charama SlOkam “*aham smarAmi*” (If one surrenders to me when he/she is stable-minded, I will remember him/her when he/she lies as a log of wood or stone without any consciousness during their last moments and deliver him/her),
+  - guide him through the 101st nAdi \[sushumnA nAdi – a specific nerve/vein which reaches up to the top of the head\] and accompanying him,
+  - giving a divine experience to relieve from all the pains that occurred during death, pamper the AthmA to help facilitate the smooth journey like a mother who would pamper her child when the child is in agony,
+  - as said in nAnmugan thiruvanthAdhi 88 “*uyirkoNdu udal ozhiya OdumpOdhu Odi ayavenRa thIrppAn*”  (when the servitors of yama grab the AthmA leaving the body and start running, emperumAn will himself chase them and eliminate all the sufferings of the AthmA) emperumAn would be friendly with the AthmA,
+  - preserves the subtle body until the AthmA reaches the virajA river even though the connection with karma is eliminated \[along with the last body\] by vidhyA mAhAthmyam (the greatness of the process of liberation),
+  - instead of sending some divine messengers he himself personally accompanies him as said in SrI varAha charama SlOkam “*nayAmi*” (I will ensure they reach)
+  - taken along under his protection as said in periya thirumozhi 3.7.4 “*mAdhavan thuNaiyA nadandhAL*” (walked along under the protection of SrIman nArAyaNan), like the “kaLvankol pirAtti” \[parakAla nAyaki’s (thirumangai AzhwAr in feminine form) experience of walking with perumAL safely in late night when everyone was asleep – periya thirumozhi 3.7\] who was carefully taken along by perumAL,
+  - carrying the soul to paramapadham after eliminating all the material aspects \[at the virajA river\] to be honoured by the great souls who reside along the path that leads to paramapadham,
+  - facilitating the AthmA to realize its shining true nature as said in chAndhOgya upanishath “*svEna rUpENAbhinishpadhyathE*” (with its true form, the AthmA attained paramapadham),
+  - still not leaving the AthmA \[independently\], placing the AthmA under his divine feet supported by the divine feet themselves,
+  - the great benefactor who thinks that he has done a favour for himself even after doing so much for the AthmA. All of these is precisely explained in “*sAyujyam prathipannA yE*” (those who fully devote themselves to me and attain sAyujya mOksham (being together with bhagavAn always in paramapadham and serving him), they become my eternal servants).
+- *thanmai peRuththi* – Making the AthmA realize its true nature,
+- *appanai* – \[all these that were done to \] AthmA, since he is a chEthana (sentient), he would consider this as a favour \[done by bhagavAn\]; but in reality due to pArathanthriyam (the nature of AthmA being fully dependant on bhagavAn), bhagavAn has done this for his own sake \[Here since bhagavAn is appan (swAmy – master\], he has done all this to acquire his own property\].
+- *thonmai pidhaRRa vallArai* – those who become attracted to his natural generosity and glorify him in a disorderly manner. His natural state is to protect the AthmAs; but it is aupAdhikam (due to specific reasons) he pushes down those who are evil due to their vices as said in SrI bhagavath gIthA 16.19 “*thAnaham dhvishatha:*” (those who insult me, hate me etc, I push them into births that make it difficult for them to attain me).
+- *pidhaRRumavar kaNdIr* – Those who are attached to them (SrIvaishNavas) thinking “How they are able to understand and the most confidential aspects \[such as travelling to paramapadham etc\]” and glorify them.
+- *nanmai peRuththu* – Instilling servitude towards bhagavAn which stretches upto servitude towards bhAgavathas.
+- *emmai nAL uyyak koLginRa nambarE* – those trustworthy persons who will conduct our servitude towards his divine feet forever; it can indicate our mudhaligaL (Acharyas).
+</details>
 </details>
 </details>

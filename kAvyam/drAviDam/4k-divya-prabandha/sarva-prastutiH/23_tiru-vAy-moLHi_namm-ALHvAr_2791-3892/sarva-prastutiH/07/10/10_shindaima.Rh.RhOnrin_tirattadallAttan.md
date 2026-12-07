@@ -1,7 +1,6 @@
 +++
 title = "१० शिन्दैमऱ्ऱॊन्रिन् तिरत्तदल्लात्तन्मै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६१ - १०</summary>
 
 शिन्दैमऱ्ऱॊन्रिन् तिरत्तदल्लात्तन्मै तेवपिरानरियुम्  
@@ -14,7 +13,7 @@ title = "१० शिन्दैमऱ्ऱॊन्रिन् तिरत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चेतो ऽन्यस्यैकस्य प्रकारे ऽप्रवृत्त-स्वभावं देव-नायको वेत्ति, चिन्तया क्रियमाणेषु तेनाविदिता मायाः का अपि न सन्ति। चिन्तया वाचा व्यापारेण च सुदेव-समूहेन वन्द्यमाने, चित्ताह्लाद-जनक-तिरुवारन्विलम् दिव्य-देशे नित्यं वसते तीर्थायैव भवनानन्तरम् ॥ १० ॥
 </details>
@@ -36,7 +35,7 @@ with their minds and deeds.
 आऴ्वाररु ईग मत्तॆ शरणागतियन्ने प्रतिपादिसुत्तारॆ. भगवन्तनल्लि शरणु हॊन्दिद मेलॆ, तानु अवनॊब्बनिगेशेष, दासनेहॊरतु बेरारिगू तानुदासनल्ल ऎम्ब अरिम ईग अवरिगॆ दृढवागिदॆयन्तॆ. मनस्सिनिन्दलू कैकालु मुन्ताद करणगळिन्दलू, वाक्किनिन्दलू माडुव कैङ्कर्यगळॆल्ला तिरुवाऱन्विळै ग्रामदल्लि वासमाडुव स्वामिगे अर्पितम. “आ ऊरिनल्लि वासिसुव देवतॆगळाद भागवतरु माडुवसेवॆयु हेगॆ आ स्वामिगे अर्पितवो, हागे नन्न सेवॆयू सह अवनिगे अर्पित.” ऎन्नुत्तारॆ आऴ्वाररु.” आ स्वामियल्लवे नम्मन्थवर पापगळन्नु नीगिसुववनु? नाम ऒन्दुवेळॆ कायेन वाचा मनसा माडुवकृत्रिमगळन्नु आ स्वामि अरिय लारने?” ऎन्दू सेरिसुत्तारॆ आऴ्वाररु. ऎल्लॆल्लू इरुव स्वामियु नम्म हृदयदल्लिल्लवे? नाम चिन्तिसुव कॆट्ट विषयगळू अवनिगॆ तिळियवे? ऎष्टु निजवाद मातु?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भू-देवौघैर् मनो-वाक्-तनुभिर् अपि सदा सेव्यमानाहितात्मा-
 चित्तामोदायुतारन्विल-पद-निवसत्-तीर्थ-शेषत्व-सिद्धौ ।
@@ -89,7 +88,7 @@ Worshipped by the devout thro’ word, deed and thought.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 इदं चैकोक्तिर् एव यथा स्यात् तथा तव मनः परम-पदम् आद्रियेत किम्? "तं मम मनसो मूलं सर्वेश्वरः प्रष्टव्यः" इत्य् एवम् अवदद् यतिः। कुरुकाधिनाथस् तु त्वम् "[[तिरुवारविले|तिरुवारन्विलै]] एव प्राप्यः" इति तिष्ठसि ईश्वरः स्वतन्त्रः किल, स परम-पदं दद्याच् चेत् कथं स्यात्? "स सर्वज्ञः खलु न जानाति किम्? इति वदतीति, 'पुरुषार्थ-प्रदः किल' [[पुरु- षेणाथितं|पुरुषेणार्थितं]] किल दद्यात्।"
 
@@ -97,14 +96,14 @@ Worshipped by the devout thro’ word, deed and thought.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 चेतो ऽन्यस्यैकस्य प्रकारे ऽप्रवृत्त-स्वभावं देव-नायको [[वेति-|वेत्ति —]] मनः [[परमपदप्रसंग|परम-पद-प्रसङ्गं]] च न स्मरेत् सर्वेश्वरो जानाति। अन्यस्येति - परम-पदस्य नामाभिधानस्याप्य् असह्यत्वाद् उक्तम्। त्वयि पृष्टे सर्वेश्वरस्य साक्षित्वेनाभिधानस्य [[तात्पर्य|तात्पर्यं]] किम्? इति चेत्, चिन्तयेत्य्-आदि - तस्येच्छायाम् अस्यानन्तरम् इच्छा स्यात्, एवं सति तेनाज्ञातम् अस्ति किम्? विचारयता यम् अन्तः स्थितं सर्वं सह स्थित्वा जानीयात् किल सः। स सङ्कल्पं करोति चेद् अस्य सङ्कल्पः स्यात्। मनसा क्रियमाणेषु तेनाज्ञातानि वञ्चनानि कान्यपि न सन्ति। चिन्तयेत्य्-आदि - नित्य-सूरीणाम् इव मुमुक्षूणाम् अप्य् आगत्याश्रयणस्य योग्यो देशः। मनो-वाक्कायैस् त्रिभिर् अपि भू-सुरैः [[श्रीवैष्णवः|श्री-वैष्णवैः]] सङ्घश आगत्याश्रयणीयो देशः। [[चित्ताह्लदजनकतिरुवारन्विले|चित्ताह्लाद-जनक-तिरुवारन्विलै]] दिव्य-देशे - ये केचन प्रविष्टाश् चेत् तान् निरतिशयानन्दिनः [[कुर्वत्|कुर्वन्]] देशः। "प्राप्य-भूमिर्" इति [[भानयोग्य स्ति- ष्ठति|भान-योग्यस् तिष्ठति]]। [[तिरुवान्विलैदिव्यदेशे|तिरुवारन्विलै-दिव्य-देशे]] आगत्य वसन्तं सर्वेश्वरं पृष्ट्वा ज्ञेयम्। तवेदं वैशद्यं कदा-प्रभृत्यागतम्? इति चेत्, तीर्थायैव भवनानन्तरम् - यदा स स्वस्य भोग्यतातिशयेन मम बाह्ये विद्यमानं सङ्गं निवर्त्य [[स्वस्यैवानन्यार्ह|स्वस्यैवानन्यार्हं]] कृत्वा स्वीकृतवांस् तदा-प्रभृति। यदोदजीवयत् तदा प्रभृति। [[मध्य|मध्ये]] उज्जीवनं विना स्थितं खल्व् अनादि-कालम् ॥ १० ॥ (रा॰ उ॰ ४०.१५)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आप 'मेरे लिये तिरुवारन्विलै दिव्यदेश ही प्राप्य है' ऐसा निश्चय करके बैठे हैं, परन्तु परमात्मा स्वतन्त्र हैं, यदि वे आपको परमपद दें तो कैसा होगा ? इस प्रश्न को सुनकर आल्वार कहते हैं कि - 'भगवान् सर्वज्ञ हैं और पुरुषार्थ के दाता भी हैं, अतः पुरुष के द्वारा प्रार्थित पुरुषार्थ को ही देंगे' यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -185,5 +184,91 @@ Worshipped by the devout thro’ word, deed and thought.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This song provides the reply to the question supposed to have been put to him as to what he would do in case the Lord forced him into Heaven, which he had been demanding from Him quite often before. The Lord, being all-knowing, He is well aware that the Āḻvār’s mind now stands rivetted to Tiruvāṟaṉviḷai which has taken precedence over everything else, including the Heaven. Further, He is known to grant the boon prayed for by the subject, (Purusārta). That being the case, there is absolutely no risk of the Lord granting him anything other than that desired by him, even Heaven falling in the excluded category in this particular context. It is noteworthy that the Āḻvār does not even mouth the word. ‘Heaven’ and says, in general terms, that he does not think of anything else but the holy centre of Tiruvāṟaṉviḷai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “As one remains with thiruvARanviLai as the goal, there is nothing unknown”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “After emperumAn knows that my heart is focussed on his presence in thiruvARanviLai, he himself will know that my heart will not seek anything else”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In tenth pAsuram, when asked “You consider thiruvARanviLai as the goal; what if emperumAn gives your thirunAdu (paramapadham)?” AzhwAr says “he is sarvagya (omniscient); will he not know \[my heart\]?”
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. Some explain this as – when asked “Are you just saying this? What if your heart really desires for paramapadham?” AzhwAr explains “You should ask this question to sarvESvaran who is at the origin of my thoughts”. Alternatively, piLLAn explains – when asked “You are considering thiruvARanviLai to be the goal; but isn’t ISvaran independent? What if he grants you paramapadham?” AzhwAr says “Isn’t he omniscient? Will he not know? Does he not grant purushArtham? He would only grant that which is desired by purusha \[soul\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sindhaiyinAl sollinAl seygaiyAl – with mind, body and speech  
+nilath thEvar – bhAgavathas’, who are the worshippable entities in this world  
+kuzhu – group
+
+(to enjoy)  
+vaNangum – to worship  
+sindhai – heart (of the enjoyers)  
+magizh – bring joy  
+thiruvARanviLai – in thiruvARanviLai  
+uRai – residing  
+thIrththanukku – for the purest emperumAn  
+aRRa pin – after having dedicated (to totally exist for him)  
+sindhai – heart  
+maRRu onRin – anything else  
+thiRaththadhu allA – not considering as goal  
+thanmai – nature  
+dhEvan – master of nithyasUris  
+pirAn – the omniscient emperumAn himself  
+aRiyum – knows;  
+sindhaiyinAl – with the mind  
+seyya – done  
+mAyangaL – hidden acts  
+thAn – he  
+aRiyAdhana – unknown  
+onRum illai – there is nothing
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The purest emperumAn is residing in thiruvARanviLai to be worshipped by and to bring joy for the group of bhAgavathas, who are worshippable themselves, with their mind, body and speech; after having dedicated myself to such emperumAn, the omniscient emperumAn knows himself the nature of my heart which does not consider anything else as goal; no hidden act which is done in the mind, is unknown to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sindhai maRRu onRin thiRaththadhu allAth thanmai dhEva pirAn aRiyum* – sarvESvaran knows that my heart will not even think about paramapadham. thanmai – nature. maRRu indicates that even reciting the name “paramapadham” is undesirable.
+
+When asked “While we are asking you, why are you bringing sarvESvaran as witness?” AzhwAr says,
+
+- *sindhaiyinAl …* – While emperumAn thinks first, which is followed by AthmA’s thought, is there anything which emperumAn does not know? Is he not said in thirumAlai 34 “*uLLuvAr uLLiRRU ellAm udan irundhu aRidhi*” (being together with everyone, the thoughts of those who are thinking, are known to you)? AthmA can think only if emperumAn thinks first! Whatever is done by heart, there is nothing mischievous, which is unknown to him.
+- *sindhaiyinAl …* – Just as nithyasUris, this is the abode where mumukshus (liberation seekers) also come and take shelter. The abode where the SrIvaishNavas who are known as bhUsuras (worshippable personalities in this world) gather in group and serve through their mind, speech and body.
+- *sindhai magizh thiruvARanviLai* – The divine abode which will turn anyone entering there to be come perfectly blissful. It appears to be the “*prApya bhUmi*” (ultimate destination). It can be enquired from sarvESvaran who has arrived and is residing in thiruvARanviLai.
+
+When asked “since when do you have this clarity?” AzhwAr says,
+
+- *thIrththanukku aRRa pin* – Since the day when emperumAn manifested his great enjoyability, eliminated my attachment towards all other aspects and made me exist exclusively for him; from the day he uplifted me; \[before that special mercy of emperumAn fell upon me\] since time immemorial, I was suffering in this material realm.
+</details>
 </details>
 </details>

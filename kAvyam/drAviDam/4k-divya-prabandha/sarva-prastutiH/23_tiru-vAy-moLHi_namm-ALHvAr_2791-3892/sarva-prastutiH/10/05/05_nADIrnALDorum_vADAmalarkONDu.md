@@ -1,7 +1,6 @@
 +++
 title = "०५ नाडीर्नाळ्डोरुम्, वाडामलर्कॊण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३१ - ०५</summary>
 
 नाडीर्नाळ्डोरुम्, वाडामलर्कॊण्डु  
@@ -31,7 +30,7 @@ and you will reach moksha.
 ई लोकदल्लि इरुववरे \! अत्यन्त प्रीतियिन्द प्रतिदिनवू बाडद पुष्पगळन्नु तन्दु अवन अडिदावरिगळल्लि समर्पिसि. मुक्तरु वैकुण्ठदल्लि सामगानवन्नु माडिकॊण्डिरुवन्तॆ नीम अवन श्रीनामगळन्नु हाडि. हीगॆमाडिदरॆ संसारचक्रम पूर्तियागि नाशवागि, अवन अडिदावरॆ गळन्नु हॊन्दबहुदु. मोक्षवन्नू शाश्वतवाद अवन वैकुण्ठवॆम्ब मनॆयन्नू पडॆयबहुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रत्यहं श्रयताम्लानि
 पुष्पाण्य् आसाद्य भक्तितः ।
@@ -144,5 +143,70 @@ His holy names, set to nice tunes.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When one renders service unto the Lord, in keeping with one’s essential nature, as the exclusive vassal of the Lord, solely dependent on Him, one is sure to attain Heaven, the final emancipation from the terrific cycle of birth and death and eternal service unto the Lord in Heaven, in close proximity. The worship of the Lord has to go on, all the time, even as one satiates one’s hunger by taking food with regular frequency. It is not mere spelling out the Lord’s names that the Āḻvār speaks of here but singing the names tunefully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. AzhwAr says “With fresh flowers, recite his divine name as an outlet for the bliss; as you do that, you will acquire the activities which match your true nature”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nALdhORum – every day  
+vAdA malar koNdu – with fresh flowers  
+nAdIr – approach him (manifesting your state of seeking);
+
+(not stopping with that, with love)  
+avan nAmam – the divine name of such nArAyaNa  
+pAdIr – sing;
+
+(such worship and sAmagAnam (singing))  
+vIdE – as mOksham, the ultimate goal  
+peRalAm – can attain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Every day, approach him with flowers; sing the divine name of such nArAyaNa; you can attain the ultimate goal, mOksham (which is nothing but such worship and singing).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAdIr nALdhORum* – As one would eat whenever one is hungry \[recite his name always\].
+- *vAdA malar koNdu* – With flowers which are as fresh as your affection towards him.
+- *pAdIr avan nAmam* – As mukthAthmAs (liberated souls) would sing sAmagAnam as said in thaiththirIya upanishath “*Ethath sAma gAyannAsthE*” (The liberated soul is singing sAma gAnam), sing his divine names with love. *nAdIr* indicates the action of the mind; *vAdA malar koNdu* indicates action of the body; *pAdIr* indicates the action of the speech.
+- *vIdE peRalAmE* – As one engages in activities matching one’s true nature, one can get what is said in chAndhOgya upanishath 8.12.2 “*svEna rUpENAbhinishpadhyathE*” (attains natural realisation/blossoming of self). As one engages in sweet activities, one can get great benefit.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ तेविमारावार् तिरुमगळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६३ - ०१</summary>
 
 तेविमारावार् तिरुमगळ् बूमि एवमऱ्ऱमरराळ्चॆय्वार्  
@@ -14,7 +13,7 @@ title = "०१ तेविमारावार् तिरुमगळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 देव्यौ भवतः श्री-भूमी प्रेरिता अन्ये ऽमरा दास्यं [[कुयु:,|कुर्युः,]] आश्रितास् त्रयो लोका नियम्या अभिमतम् अभिमतं रूपं त्वद्-रूपम् । पापिष्ठस्य मम बाधक-कमल-नयनैक-प्रवालाधर ! मणे, प्राणामृत-तरङ्गित-समुद्र-मथिन् पितर् दर्शनोपायम् अनुगृहाण ॥ १ ॥
 </details>
@@ -36,7 +35,7 @@ Give me your grace—I long to see you.
 हिन्दिन हत्तु पद्यगळल्लि आऴ्वाररु, तिरुवारन्विळैग्रामदल्लि बन्दु नॆलॆसिरुव तन्न स्वामि याद कृष्णनेऎन्दु अरितरु. अल्लेनॆलॆसि, अवनन्नु सदानोडुत्ता, अवन सेवॆयन्नु माडुत्तिर बेकॆन्दु आसॆपट्टरु. आदरॆ आ आसॆ नॆरवेरलिल्ल. इन्नुमुन्दॆ, भगवन्तनन्नु अवन विविध रूपगळल्लि कण्डु अनुभविसलु तनगॆ अनुग्रहिसुवन्तॆ बेडिकॊळ्ळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देव्यौ ते श्री-भुवौ स्तस् तद्-इतर-विबुधाः किङ्करास् ते यथाज्ञं
 पाल्या लोकास् त्रयस् ते तव तु परिचिताः स्वेष्ट-रूपं च रूपम् ।
@@ -94,13 +93,13 @@ Oh, Sire, You did the surging ocean churn, pray, let me behold you.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 विश्लेषे धारणाभाव-प्रयोजक-निरतिशय-भोग्यतावांस् त्वं, त्वद्-दर्शनाय कृपां कृत्वाऽनुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 देव्यौ इत्य्-आदि - "न कश्चिन् नापराध्यति" इति वदन्त्याम् अपि समीपे तिष्ठन्त्याम्, मम क्लेशानुभवस्य हेतुः को वा ? | "मित्रम् औपयिकम्" (रा॰ सं॰ २१.१६) = रावणे स्वामिन्याः समीपे स्थित्वा [[कानि- चित्प्रलपितुमुधुंजाने;|कानिचित् प्रलपितुम् उद्युञ्जाने;]] प्रजा बाधत इति माता न क्रुध्येत् किल जननीत्व-प्रयुक्त-सम्बन्धेन, तस्यान्अर्थं दृष्ट्वा हितम् अभिदधाति । "तस्य चरणौ शरणं गच्छ" इत्य् उक्तौ स तद्-अपकर्षं ज्ञात्वा न सम्मन्येतेत्यतः - मैत्रीं [[स्वीकुवित्याह;|स्वीकुर्व् इत्य् आह;]] स "मित्रभावेन" (रा॰ यु॰ १८.३) इति वदेत्, इयं "मित्रम् औपयिक" (रा॰ सु॰ २१.१६) - म् इति वदेत् । तत्र गमने ऽपि परम-साम्यापत्तिं किल दद्यात् । मया शत्रुतया स्थितेन ।
 
@@ -111,7 +110,7 @@ Oh, Sire, You did the surging ocean churn, pray, let me behold you.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विश्लेष में जीवन धारण जिस प्रकार न हो उस प्रकार की निरतिशय भोग्यता से विशिष्ट आप, अपना दर्शन देने के लिये कृपा कर मुझे अपना लीजिये, यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -186,5 +185,123 @@ Oh, Sire, You did the surging ocean churn, pray, let me behold you.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord has revealed Himself before the Āḻvār’s mental vision in all His might and majesty in that glorious setting; the Divine Consorts and the Nitya Sūrīs, who make the supplicant’s position safe and sound by virtue of their good offices, are around; the Lord is the Sovereign Master of all the worlds and apart from the immensity of His wealth, He is omni-potent, He churned the Milk-ocean once and delivered the ‘Amrut’ (ambrosia) to the self-centred and egotistic Devas and in spite of such an extremely favourable background, it is a pity He would not grant the wish of a selfless devotee of the eminence of Saint Nammāḻvār. While this very thought is depressing enough, the dejection gets accentuated when he muses over the Lord’s lotus eyes, coral lips and radiant Form which he could not currently behold. Of course, the Āḻvār doesn’t want the Lord to take, for his sake, the trouble of churning the ocean as He did for the selfish Devas, and all that He prays for is that he might be enabled to behold the Lord’s bewitching Form, so as to sustain himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “you who are the most enjoyable such that one cannot bear your separation, should shower your mercy so that I can see you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhEvimAr – your consorts (who match your beauty and greatness)  
+thirumagaL – lakshmi (who is your great wealth)  
+bhUmi – bhUmi dhEvi (who is the presiding deity of all wealth)  
+maRRu – others (further)
+
+(you who are with all of them)  
+Eva –  as you order (as said in “*kriyathAm ithi mAm vadha*“)  
+AtcheyvAr – will perform kainkaryam (service)  
+amarar – nithyasUris (eternal residents of paramapadham);  
+mEviya – fitting well (to be inseparable from you)  
+mUnRavai – having the three folded (i.e. matter, souls and time)  
+ulagam – worlds  
+Atchi – follow your orders;  
+vENdu – as per the situations (for their protection)  
+vENdu – as per his own desire  
+uruvam – forms  
+nin – for you  
+uruvam – (distinguished) forms;
+
+(not only you manifested this ruling over of ubhaya vibhUthi (two realms))  
+pAviyEn thannai – sinful me (who could not enjoy this form)  
+aduginRa – torturing (like those who kill)  
+kamalam – (most enjoyable) lotus like  
+kaNNadhu – eye  
+Or – unique  
+pavaLam – coral like  
+vAy – having beautiful lips  
+maNiyE – attractive like a blue gem  
+AviyE – being the life (without which one cannot survive)
+
+(not only that)  
+amudhE – being the (most enjoyable) nectar (which brings back life)
+
+(even for those who desire for superficial nectar)  
+alai kadal kadaindha appanE – oh great benefactor who performed difficult tasks and helped!
+
+(to not work hard like that)  
+kANumARu – to see and enjoy  
+aruLAy – show your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nithyasUris will perform kainkaryam as you and your divine consorts SrI dhEvi, bhUmi dhEvi and others order; the three-folded worlds which are fitting well with you, follow your orders; you have distinguished forms as per the situation and your desire; oh great benefactor who performed difficult tasks and helped others! You are torturing me who is sinful, with your lotus like eyes, unique coral like lips and attractive blue gem like form; you are my life; you are the most enjoyable nectar; show your mercy to me, to see and enjoy you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dhEvimAr …* – What is the reason for me to suffer while those \[consorts\] who would say as in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed) are near you? SrI rAmAyaNam sundhara kANdam 21-19 “*mithramaupayikam karthum rAma: sthAnam parIpsathA, vadham cha anichchathA ghOram thvayA asau purusharshabha:* ” (SrI rAma  who is the best among all *purushas* (souls) is the apt person to make friends for you who would like to remain in this world and who would not like to die a horrible death) is explained here in detail.
+  - *mithram aupayikam* – As rAvaNa stood in front of sIthAp pirAtti and started uttering some foolish words, the mother would not become angry when the child torments her! Being the mother, seeing his downfall, she gives good advise to him. If she told him to surrender unto SrI rAma’s divine feet, he may consider that as an insult and will not agree to it; hence, she says “become friendly with SrI rAma”; SrI rAma said in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna*” (even if you (rAvaNa) approach me as a friend); pirAtti is saying “*mithram aupayikam*“. Even while reaching paramapadham, emperumAn grants parama sAmyApaththi (supreme equivalence in eight qualities) to AthmAs. rAvaNa asks “Why would I have friendly relationship with my enemies?”
+  - *sthAnam parIpsathA* – Too bad. Even for those who engage in robbery, they should be able to stay on some place and do it; so, if you would like to preserve your place, you have to do this. Thinking that rAvaNa is saying “I don’t need the land, I can even fly”, she continues,
+  - *vadham chAnichchathA* – Will SrI rAma’s arrows not reach the sky?
+  - *gOram* – Even if you desire to be killed in a merciful way instead of a very horrible way, you have to reach out to him.
+  - *thvayA* – What is the use of explaining so much? You need his help.
+  - *asau* – Are you not seeing him in front of you? Due to visualisation, she sees SrI rAma in front of her; and due to fear, rAvaNa sees SrI rAma in front of him. rAvaNa asks “Will he accept me who has committed so many offences?”
+  - *purusharshabha*: – He is purushOththama (best among men) – he will not consider your offences.
+- *dhEvimAr AvAr thirumagaL bhUmi* – periya pirAtti and ANdAL who are so dear to him that he will act upon the direction of their eyebrows; SrI mahAlakshmi is the teacher who teaches compassion to him as said in “*nakaSchin nAparAdhyathi*” and bhUmi dhEvi is the fertile field where that compassion grows, as she asks “what do you have to tolerate? did he even commit an offence?” While they are present, what is there for me to lose?
+- *Eva* – It is explained that just as kainkaryam is the goal, their ordering us to engage in kainkaryam is also part of the goal; SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done); his voice would be as deep as the sound of a thunderous cloud, pouring rain.
+- *maRRu amarar AtcheyvAr* – nithyasUris are the ones who remain close and serve emperumAn and his divine consorts. maRRu indicates *thulyavikalpa* (exact variation); that is whatever pleasure derived by his divine consorts when he embraces them, will be derived by the nithyasUris who serve the togetherness; as said in SrI rAmAyaNam bAla kANdam 1.31 “*ramamANA vanE thraya:*” (all 3 – SrI rAma, sIthA and lakshmaNa enjoyed together in the forest), the pleasures match the individual’s true nature; the pleasure derived by perumAL (SrI rAma) and (sIthA) pirAtti in their union, will be derived by iLaiya perumAL (lakshamaNa) by seeing their togetherness.
+- *amarar AtcheyvAr* – As said in thiruvAimozhi 4.6.8 “*vEdham vallArgaLaik koNdu*” (with the help of those who are well versed in vEdham), nithyasUris also remain as purushakArabhUthar \[those who present our case to emperumAn, like pirAtti\].
+
+Even if his consorts are present, and the nithyasUris who are comparable to his consorts are also present, we can say that he will not fulfil our desire, if he has some limitation in his wealth/control,
+
+- *mEviya …* – Indicating the three layers of worlds; or indicating the three types of chEthanas \[nithyasUris (eternal residents of paramapadham), mukthAthmAs (liberated souls), badhdhAthmAs (bound souls)\].
+- *mEviya* – Indicating that if we said he is the protector for the worlds, it will be apt; or saying his reign fits well for him. SrI rAmAyaNam ayOdhyA kANdam 2.13 “*thrailOkyamapi nAthEna yEna syAnnAthavaththaram*” (In SrI rAma, all the three worlds have an apt leader) – even if the three worlds are taken together, that which is to be protected will be small and his desire to protect them will be great.
+- *vENdu vENduruvam nin uruvam* – As necessary for the protection; or as said in SrI vishNu purANam 6.5.84 “*ichchA gruhIthAbhimathOru dhEha:*” (many forms assumed by bhagavAn out of his own desire); or it is saying that emperumAn will accept the forms which are desired by his devotees for him.
+- *pAviyEn thannai* – Me who has committed such sins to lose you even after having purushakAram, wealth, and divine forms which are under the control of his devotees; I became outside his family!
+- *aduginRa* – perishing. Oh one who is having cool eyes which give motherly protection to everyone!
+- *pavaLa vAy* – Oh one who has beautiful smile as said in SrIvishNu purANam 5.17.21 “*savilAsasmithAdhAram bibhrANam mukapankajam*” (one who has the lotus like face which has smiling, beautiful lotus-like mouth/lips)!
+- *maNiyE* – Just as one would let out cool water towards the face of a tired person, oh one who has an invigorating form! These features of yours sustain me.
+- *AviyE* – AzhwAr‘s life is not just a type of air \[prANa (vital air)\]; his life is emperumAn with his divine consorts, nithyasUris and his beautiful form with beautiful eyes and lips.
+- *amudhE* – Being the vital air which makes him sustain himself, AzhwAr also has emperumAn as the most enjoyable nectar not having to search for enjoyment elsewhere. As he is the enjoyment, emperumAn remains the upAyam (means) as well, so that AzhwAr need not put any effort to attain him.
+- *alai kadal kadaindha appanE* – Oh one who performs great task even for those who are with worldly desires!
+
+emperumAn asks “What shall I do for you?” AzhwAr says,
+
+- *kANumARu aruLAy* – You don’t need to churn the ocean for me, but it is sufficient if you show me that divine form. (kANumARu) Seeing his divine form is the prApyam (goal); (aruL) his mercy is the prApakam (means). Would you not fulfil the desire of those who feel “you are the goal and the means”?
+</details>
 </details>
 </details>

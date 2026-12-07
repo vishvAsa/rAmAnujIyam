@@ -1,7 +1,6 @@
 +++
 title = "०७ कॊण्डानेऴ् विडै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७४ - ०७</summary>
 
 कॊण्डा ऩेऴ्विडै, उण्डा ऩेऴ्वैयम्,  
@@ -30,7 +29,7 @@ and all my thoughts are only for him:
 एळु गूळिगळन्नू पळगिसिकॊण्डनु. एळु लोकगळन्नू कबळिसिबिट्टनु. तम्पाद स्थळवन्नु उण्टुमाडि, नन्न आलोचनॆये तानु आगिबिट्टनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 महोक्षान् सप्त जितवान्
 सप्त-[[लोकोञ्च|लोकांश् च]] भुक्तवान् ।
@@ -40,7 +39,8 @@ and all my thoughts are only for him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सप्तर्षभप्रहतीऽसौ सप्तलोकीं च भक्षयन् । परमे धानि च स्थित्वा मम चित्तानुगः प्रभु
+[[सप्तर्षभप्रकर्ता७स्|सप्तर्षभ-प्रहर्ता ऽसौ]] सप्त-लोकीं च [[भक्षर्य|भक्षयन्]] ।  
+[[परम धाम्मि|परमे धाम्नि]] च स्थित्वा मम चित्तानुगः प्रभुः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -136,7 +136,7 @@ He took to my body as if it were cool heaven.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:7. The Lord Śrīman Nārāyaṇa desires Nammāḻvār as that of paramapada**
 
@@ -215,9 +215,9 @@ Nammāḻvār declares that, the Lord Śrīman Nārāyaṇa made him as subservi
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ ए विद्यॆ-एळु वृषभगळन्नू, र्कॊा - (नीळादेवियन्नु हॊन्दुवुदक्कागि जयिसिदवनु; एवैयवर - सप्तलोकगळन्नू, उर्ण्णा(आपत्कालदल्लि) तन्न उदरदल्लिट्टु रक्षिसिदवनु; त-संसार तापशानिकरवाद, तानम् (धान) - परमपददल्लि तनगॆ इरुव प्रीति यन्नु, कॆयु-नन्नल्लि माडि, ऎण्णॆ-नन्न, ऎण्णॆ-मनोरथक्कॆ तक्कन्तॆ, (र्ता-ताने, आर्ना-आदनु अनुभविसलु आरम्भिसिदनु).
+प्र॥ ए विद्यॆ-एळु वृषभगळन्नू, र्कॊा - (नीळादेवियन्नु हॊन्दुवुदक्कागि जयिसिदवनु; एवैयवर - सप्तलोकगळन्नू, उर्ण्णा(आपत्कालदल्लि) तन्न उदरदल्लिट्टु रक्षिसिदवनु; त-[[संसार तापशानिकरवाद|संसारतापशान्तिकरवाद]], [[तानम् (धान)|तामम् (धाम)]] - परमपददल्लि तनगॆ इरुव प्रीतियन्नु, कॆयु-नन्नल्लि माडि, ऎण्णॆ-नन्न, ऎण्णॆ-मनोरथक्कॆ तक्कन्तॆ, (र्ता-ताने, आर्ना-आदनु (अनुभविसलु आरम्भिसिदनु).
 
-ता!! (अष्टु मात्रवे अल्लदॆ तनगॆ तन्न परमपददल्लिरुव प्रीति यन्नॆल्ला नन्नल्लिये माडिदनॆन्दु अवन आदरातिशयवन्नु हेळुत्तारॆ. सप्त वृषभगळन्नू कॊन्दवनागियू, सप्तलोकगळन्नू भक्षिसिदव नागियू इरुव सर्वॆश्वरने तनगॆ परमपददल्लिरुव प्रीत्यतिशयवन्नु नन्नल्लि माडि नन्न मनोरथक्कॆ अनुगुणवागि ताने नन्नॊडनॆ संश्लेषि सलु आरम्भिसिदळु
+[[ता!!|ता॥]] (अष्टु मात्रवे अल्लदॆ तनगॆ तन्न परमपददल्लिरुव प्रीतियन्नॆल्ला नन्नल्लिये माडिदनॆन्दु अवन आदरातिशयवन्नु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] सप्त वृषभगळन्नू कॊन्दवनागियू, सप्तलोकगळन्नू भक्षिसिदवनागियू इरुव सर्वॆश्वरने तनगॆ परमपददल्लिरुव प्रीत्यतिशयवन्नु नन्नल्लि माडि नन्न मनोरथक्कॆ अनुगुणवागि ताने नन्नॊडनॆ संश्लेषिसलु [[आरम्भिसिदळु|आरम्भिसिदनु.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -227,5 +227,89 @@ Nammāḻvār declares that, the Lord Śrīman Nārāyaṇa made him as subservi
 \(ii\) During the period of deluge, the Lord held within Himself all the worlds and sustained them and now, He could sustain Himself only by entering the Āḻvār’s soul and dissolving into it.
 
 \(iii\) The Āḻvār was pining for his ascent to Heaven, dipping in the Sacred river Vrajā, coursing on its border and chanting Sāma Veda in heaven; these very thoughts the Lord would, however, think in the reverse order, namely, pining for the Āḻvār’s body in Tirunakari, dipping in the river Tāmraparṇi and singing the hymns composed by the Sweet-tongued poet (Madhura Kavi) in adoration of the Āḻvār.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कॊण्टाऩ् एऴ्विटै उण्टाऩ् एऴ्वैयम्  
+तण्तामम् चॆय्तु ऎऩ् ऎण्ताऩ् आऩाऩे.  
+
+koNDAn Ezh viDai uNDAn Ezh vaiyam taN tAmam Seidu en eN tAn AnAnE.
+
+"Ezh viDai koNDAn, Ezh vaiyam uNDAn, taN tAmam Seidu, en eN tAn AnAn – He who slew the seven bulls for the sake of Nappinnai, and swallowed the seven worlds to protect them from the great deluge, did what I longed for, and made my mind His abode, treating it as parama padam itself."
+
+svAmi DeSikan describes the gist of this pASuram through the words – 'satcitta ananya vRttau' – en eNNam tAn AnAn - He who makes it His job to be exactly as the devotee desires. SrI Ve'nkaTeSAcArya explains this as 'ASrita manoratha sadRSa vyApArattai uDaiyanumAi'. BhagavAn made AzhvAr's mind His dwelling place (taN tAmam Seidu) exactly as AzhvAr desired (en eN tAn AnAn). He considered AzhvAr's mind the same as SrI vaikuNTham, and made it His resort. Another way to look at this is that while AzhvAr wanted to be in SrI vaikuNTham with PerumAL, He reciprocated by wanting to come to tirunagari and be with AzhvAr – 'sat citta ananya vRttau'. AzhvAr wanted to mingle with emperumAn intimately, and He took over that desire and mingled with AzhvAr, and performed feats such as killing the seven bulls for the sake of Nappinnai, swallowing the seven worlds, etc., just to captivate AzhvAr by these acts of His. AzhvAr wanted to reach parama padam, immerse himself in virajA river, and enjoy Him by singing sAma gAnam to Him; BhagavAn [[P213]] reciprocated and wanted to come to tirunagari, immerse Himself in tAmraparAaNi river, and enjoy listening to kaNNiNuN SiRuttAmbu and enjoy NammAzhvAr – en eNNam tAn AnAn – sat-citta ananya vRttau.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr says “Whatever ambitions I had towards emperumAn, he manifested the same towards me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “He held my thoughts as his own”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “Not only he established my subservience towards him, he manifested towards me the same attachment he has towards nithya vibhUthi (paramapadham – spiritual realm)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezh vidai – seven bulls (which were hurdles which stop from achieving the goal of marrying nappinnai)  
+koNdAn – one who took their vital air, i.e., killed them  
+Ezh vaiyam – all the worlds  
+uNdAn – one who protected them by keeping them in his stomach  
+thaN – that which eliminates the heat of samsAram (material realm)  
+thAmam – attachment towards paramapadham  
+seydhu – showed (towards me)  
+en – my  
+eN – ambition/desire  
+thAn – he  
+AnAn – started desiring
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn killed the seven bulls (which were stopping him from marrying nappinnai) and protected all the worlds by consuming them. Such emperumAn showed towards me the desire that he shows towards paramapadham, which is also what I desire for.
+
+Just like I like to enjoy him in paramapadham, he liked to enjoy me the same way in this samsAram itself. It is also explained that emperumAn accomplished what AzhwAr desired for.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdAn Ezh vidai* – krishNa killed the seven bulls which were stopping him from being united with nappinnaip pirAtti (sathyA, the daughter of kumba who is the brother of yasOdhA).
+- *uNdAn Ezh vaiyam* – Just as he could not bear the worlds tormenting during deluge and so consumed them to protect them, he united with me as if he could not bear the separation from me .
+
+Further more,
+
+- *thaN thAmam seydhu* – paramapadham is a place which has a pleasing coolness. Whatever attachment he has towards paramapadham, he manifested the same towards me. Also explained as, AzhwAr saying “though I am in this samsAram (material realm), he treated me as a resident of paramapadham”.
+- *en eN thAn AnAnE* – two explanations:
+  - He fulfilled my goal as I desired.
+  - He assumed my desires as his own. In other words, just like AzhwAr wants to enjoy emperumAn in paramapadham as he says in thiruvAimozhi 9.3.7 “*mAga vaikundham kANbadhaRku en manam EkameNNum*” (my heart constantly desires to see paramapadham), thiruviruththam 47 “*kaNNan viNNUr thozhavE sariginRadhu sangam*” (due to my longing to see emperumAn‘s paramapadham, I am becoming weak and my bangles are falling off as I become leaner), emperumAn too desires “Let us go to AzhwArthirunagari and enjoy AzhwAr there”.
+</details>
 </details>
 </details>

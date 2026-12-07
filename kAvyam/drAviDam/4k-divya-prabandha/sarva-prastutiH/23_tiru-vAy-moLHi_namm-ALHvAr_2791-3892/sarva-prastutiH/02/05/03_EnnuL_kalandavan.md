@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नुळ् कलन्दवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४७ - ०३</summary>
 
 ऎऩ्ऩुळ्गलन्दवऩ् सॆङ्गऩिवाय्सॆङ्गमलम्,  
@@ -34,7 +33,7 @@ and he has entered in my heart:
 नन्न अन्तरङ्गदल्लि कलॆतुकॊण्डिरुववन बायि \(तुटिगळु\) कॆम्पगॆ हण्णिनन्तॆ इवॆ. कॆन्दावरॆयन्तॆ अरळिरुवुदु. मिञ्चुव\(हॊळॆयुव\) तेजस्सिन बॆट्टक्कॆ कण्णुगळू, पादगळू, कैगळू कमलदन्तॆ इवॆ. स्थिरवाद एळु लोकगळन्नु पूर्तियागि तन्न हॊट्टॆयल्लिट्टुकॊण्ड अवनल्लि कूडिकॊण्डिरद \(सेरदिरुव\) वस्तुवॆम्बुदु इल्लवे इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मच्-चेतः-परिरम्भणं कृतवतो दिव्याधरो नीरजः
 दीप्त-श्री-गिरि-सन्निभस्य नयने पादौ करौ नीरजौ ।
@@ -203,5 +202,91 @@ There’s scarcely a thing that doesn’t in Him converge.
 \(i\) Not only Lakṣmī, Brahmā and Rudra, but whatever exists subsists in Him alone. Even so, it is now made to appear that the Lord cannot subsist except by mingling with the Āḻvār. who has, in this context, given Him yet another name (like Nārāyaṇa Vāsudēva) namely, ‘The one iṇ me mingled’.
 
 \(ii\) The Lord is in full bloom and joy only after He mingled with the Āḻvār and has acquired stability like a mountain. The Lord’s resplendent person, eyes, mouth, hands and feet, all resembling red lotus, are indeed far more attractive now, than ever before, having acquired new dimensions. Little wonder then, the Āḻvār is never tired of describing the Lord’s exquisite form and His charming features, as reoriented.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P68]] ऎऩ्ऩुळ् कलन्तवऩ् चॆङ्कऩिवाय् चॆङ्कमलम्  
+मिऩ्ऩुम् चुटर्मलैक्कुक् कण्पातम् कै कमलम्  
+मऩ्ऩुमुऴुवेऴुलकमुम् वयिऱ्ऱिऩुळ  
+तऩ्ऩुळ् कलवाततु ऎप्पॊरुळुम् ताऩिलैये.  
+
+ennuL kalandavan se'nkani vAi se'nkamalam minnum cuDar malaikkuk kaN pAdam kai kamalam mannu muzhu Ezh ulagum vayiRRinuLa tannuL kalavAdadu epporuLum tAn illaiyE.
+
+ennuL kalandavan minnum cuDar malaikku se'nkani vAi se'nkamalam kaN pAdam kai kamalamE; mannum muzhu Ezh ulagum vayiRRin uLa; tannuL kalavAdadu epporuLum tAn illaiyE – By the very act of intermingling with me, My Lord’s tirumEni (divine form) grew like an effulgent beautiful huge mountain; His beautiful mouth, His lotus eyes, His hands, His feet, all got the beauty of the freshly blossomed red lotus flower; This huge divine form that He got because of His great happiness in intermingling with me resulted in His accommodating and protecting all the seven worlds in His stomach. There was nothing left behind that did not become part of Him. SvAmi deshikan describes the bhagavad guNam reflected in this pAsuram with the words ‘visphurat tun’ga mUrtim’ – minnum cuDar malai - He who grows immensely with happiness when He associates with His devotee (visphurat – glittering; tun’ga – high, tall; mUrti – form, body). AcArya-s who have written vyAkhyAna-s for this pAsuram enjoy ‘ennuL kalandavan’ as another nAma for emperumAn, just like His other nAma-s such as nArAyaNa, vAsudeva, mukunda, etc. In other words, the nAma ‘ennuL kalandavan’, shows that it is part of His nature to redeem the jIva-s by mingling with them and drawing them to Him. Just as the rest of the world suffers by being away from Him, He suffers when He is not united with the jIva-s who have not attained Him, and feels great happiness when He gets to mingle with His devotees, and shines like a glittering mountain when He unites with them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “not just rudhra et al, emperumAn is the abode for all worlds; Such emperumAn suffered in separation from me, as all these worlds would suffer in his separation; he united with me and became very splendorous”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says ““just like no entity would exist when removed from him, he thought he did not exist while separated from me; he then united with me and became radiant”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr says “sarvESvaran who sustains all entities other than himself, sustained himself by holding on to me and united with me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en uL – inside me  
+kalandhavan – being united  
+minnum – shining (due to that bonding)  
+sudar – having radiance  
+malaikku – one who is like a mountain  
+sem kani vAy sem kamalam kaN pAdham kai kamalam – (as explained previously) all his exalted bodily features are shining radiantly  
+mannum – firmly  
+muzhu – full  
+Ezh ulagum – seven (all) worlds  
+vayiRRin – being in his stomach  
+uLa – sustaining  
+than uL – inside him  
+kalavAdhadhu – those which are not related  
+ep poruLum thAn – any object  
+illai – not present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who united inside me, who is shining radiantly like a mountain, has beautiful exalted bodily features (as previously explained – reddish fruit like mouth, lotus like eyes, feet and hand); all the worlds sustain themselves by firmly and fully being positioned in his stomach; there is no object that exists which is not related with him.
+
+It is natural for all objects to lose their existence in separation \[from emperumAn\]. The thought of “ISwara will not sustain himself in separation from AzhwAr” is an act of his magnanimity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en uL kalandhavan* – Just as it is said in samkshEpa rAmAyaNam “*agasthya brAthA*” (brother of sage agasthya – is a well-recognisable identity for his brother even over his own name) – being united with AzhwAr is the unique identity for emperumAn. Like “*nArAyaNan*” and “*vAsudhEvan*” (which highlight his supremacy), “*en uL kalandhavan*” is his name (which highlights his simplicity).
+- *sem kani vAy sem kamalam* – the reddish ripened mouth looked like a reddish/fresh lotus flower.
+- *minnum sudar malaikku* – Like a huge mountain – as said in thiruvAimozhi 2.4.11 “*vAttamil pugazh vAmanan*” (vAmana who has no worries and has auspicious qualities) – when vAmana grew, he became like a mountain and acquired radiance too; AzhwAr is identifying emperumAn as mountain due to his sustaining himself by being firmly placed in the ground and his strong nature.
+- *kaN pAdham kai kamalam* – Like pearl necklace, prepared by an expert in stringing the pearls, will sell for good price, AzhwAr too being an expert in such matters, is enjoying emperumAn feature by feature.
+- *mannu muzhu Ezh ulagum than vayiRRin uLa* – All worlds are depending fully on his sankalpam (divine will) and thus are eternally existing. Though material realm keeps changing, there is continuous existence of this realm in one form or the other, so material realm is eternal too – this is called *pravAha rUpa nithyathvam*.
+- *than uL …* – The object that does not depend on his divine will (if it exists), comes to be called as nAsthi (non-existing). But there is no object, that is abrahmAthmakam (not having bhagavAn as antharyAmi). He himself said in SrI bhagavath gIthA 10.39 “… *na thadhasthi vinA yath syAth …*” (whatever exists, if it does not depend on me, that ceases to exist).
+- *than uL kalavAdhadhu epporuLum thAn ilaiyE* – When those objects do not depend on him, they are as good as non-existing due to the true nature of all objects (being dependent on him); he feels to be non-existing when separated from AzhwAr due to their loving relationship.
+</details>
 </details>
 </details>

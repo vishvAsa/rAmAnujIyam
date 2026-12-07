@@ -1,7 +1,6 @@
 +++
 title = "०७ तिडविशुम्बॆरिवळि नीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९७ - ०७</summary>
 
 तिड+++(=दृढ)+++-विशुम्ब्+++(=ख)+++-ऎरि-वळि+++(=वायु)+++-नीर्-निलम्+++(=भू)+++ इवैमिशै,  
@@ -33,7 +32,7 @@ and is omnipresent:
 दृढवाद आकाश, अग्नि, वायु, नीरु, नॆल – इवुगळ आधारदिन्द \(नडुवॆ\) हरडिरुव वस्तुगळॆल्लवू आगि, आया वस्तुगळल्लॆल्ला ऒडनॆये \(ऒट्टिगॆ\) अनुभविसुव जीववो ऎम्बन्तॆ कलॆतु होगि \(काणिसदन्तॆ इद्दुकॊण्डु\) ऎल्लॆल्लियू व्यापिसि, अत्यन्त प्रकाशवन्तनागि, वेदगानदल्लि, इद्दानॆ. इवॆल्लवन्नू कबळिसिदवनाद देवने \(अवनु\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आकाशादि-[[मरुत्|मरुज्]]-ज्वलावनि-मयं यत् पञ्च-भूतं दृढं
 यच् चा[[त्त्र|त्र]]त्य-समस्त-भौतिक-मयं तत्-तच् च भूत्वा स्वयम् ।
@@ -43,9 +42,10 @@ and is omnipresent:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आकाशाग्य निसकावनि ततेषु विस्तारिणां वसूनां च ढस्वरूपमखिलं प्राप्यापि जन्मतः। आत्मा तेषु च वस्तुसु स्वमं गुद्दि७भितस्सर्वग सर्वाण्यति च देश एव हि परं ज्योतिस्सुतिश्लाघितः ॥ ता॥ सवेश्वर सृष्टि कालदल्लि) आकाश, अग्नि, वायु, जल, भूमि-ऎम्बी पञ्चभूतगळॊळु व्यापिसिरुव सकल पदार्थगळू ताने आगिनिन्तु, (स्थिति कारल्लि) आ वस्तुगळिगु आत्मभूतनागि अन्र्गुप्त नागि सर्वत्र व्यापिसि, (प्रळयकालदल्लि अवुगळन्नॆल्ला ताने भक्षिसि  
-प्रथम शतक.  
-तन्न उदरदल्लि रक्षिसुव सर्व देवाधिदेवनु, इवने दिव्यते प्रकाश वुळ्ळ वेदवेनादिशास्त्रगळल्लि प्रतिपादिसल्पट्टिरुववनु,
+आकाशाग्न्य्-अनिलोदकावनि-तलेष्व् एतेषु विस्तारिणां  
+वस्तूनां च दृढ-स्वरूपम् अखिलं प्राप्यापि [[जन्मतः|चान्तस्-स्थितः]] ।  
+आत्मा तेषु च वस्तुषु स्वयम् अयं [[गुद्दि७भितस्सर्वग|गुप्तो ऽभितस् सर्वगः]]  
+सर्वाण्य् अत्ति च [[देश|देव]] एव हि परं ज्योतिश् [[सुतिश्लाघितः|श्रुति-श्लाघितः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -158,7 +158,7 @@ The Supreme Lord, enshrined in the shining śruti (scriptures—Vedas) is the Ma
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:7. The Lord Śrīman Nārāyaṇa’s śarīrātmabhāva**
 
@@ -274,12 +274,189 @@ Nammāḻvār, by cheerfully thinking to deal with the śarīrātmabhāva at lat
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ तिडम् दृढवाद एरुवु-आकाशवु, ऎरि- अग्नियु, नळि- वायुवु, नीर्-ऒलवु, निम-भूमियु, 
-इ-इवुगळ मेलॆ, पड‌-विस्मृतवाद, पॊरळ् मु दुम्-वस्तुगळॆल्लवू, आर्म-आगि (निन्तु); अवै आवैरु आया वस्तुगळॊळगॆल्ला, उडल् मिश् - शरीरगळॊळु, उयिर् ऎन-आत्मा (मरॆसिकॊण्डु निन्तिरुवन्तॆ, करन्नु मरॆसिकॊण्डु (गुप्तनागिनिंरु), ऎु-ऎल्ला कडॆगळल्लि, परन्नु- (समनागि) व्यापिसि, इ-ई वस्तुगळन्नॆल्ला, उण्ण- भक्षिसि (रक्षिसि)द, शुरने- जीवनॆ, शड‌ मिकु-तेजस्सिनिन्द अतिशयितवाद शुरुवियुळ्- वेदगळल्लि, उर्ळ(सङ्कीर्तितनागि इरुववनु,
+(७) तिडविशुमॆबळि नीलमिवैनि,  
+पड” पॊरुळ् मेवॆदुमाय यनैतॆव",  
+उडयरन कैस्थॆ ट्टु परुळ,  
+हुडुकु तुरुदियुळियु कुरने ॥
+
+**ता॥** (सर्वेश्वरनु सृष्टि-कालदल्लि) आकाश, अग्नि, वायु, जल, भूमि-ऎम्बी पञ्च-भूतगळॊळु व्यापिसिरुव सकल पदार्थगळू ताने आगि निन्तु, (स्थिति-[[कारल्लि|कालदल्लि]]) आ वस्तुगळिगू आत्म-भूतनागि [[अन्र्गुप्तनागि|अन्तर्गुप्तनागि]] सर्वत्र व्यापिसि, (प्रळय-कालदल्लि अवुगळन्नॆल्ला ताने भक्षिसि [[P14]] तन्न उदरदल्लि रक्षिसुव सर्व-देवाधिदेवनु, इवने [[दिव्यते प्रकाश वुळ्ळ|दिव्य-तेजः-प्रकाशवुळ्ळ]] [[वेदवेनादिशास्त्रगळल्लि|वेद-वेदान्तादि-शास्त्रगळल्लि]] प्रतिपादिसल्पट्टिरुववनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding stanzas, which declare that God is all-in-all, might smack of monistic philosophy, making it out that God is the one and only entity from whom all things emanated, which are thus merely His manifestations. Now it is clarified that the Lord is apart from the non-sentient things and sentient beings and enters them all as ‘Antaryāmin’ (Internal Controller), like unto the soul inside the body, an enunciation based on no less than the authority of the scintillating Vedas. (*Herein lies the key to the Viśiṣṭādvaita philosophy*).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिटविचुम्पॆरिवळि नीर्निलम् इवैमिचै  
+पटर्पॊरुळ् मुऴुवतुमाय् अवै अवैतॊऱुम्  
+उटल्मिचै उयिरॆऩक् करन्तॆङ्कुम् परन्तुळऩ्  
+चुटर्मिकु चुरुतियुळ् इवैयुण्ट चुरऩे.  
+
+tiDa viSumbu eri vaLi nIr nilam ivai miSaip paDar poruL muzhuvadumAi avai avai toRum uDal misai uyir enak karandu e'ngum paranduLan SuDar migu SurutiyuL ivai uNDa SuranE.
+
+SuDar migu SurutiyuL uLan, tiDa viSumbu, eri, vaLi, nIr, nilam ivai misai paDar poruL muzhuvadumAi, avai avai toRum uDal misai uyir ena e'ngum karandu, ivai uNDa SuranE.
+
+vaiSva rUpyAt - One who has the whole Universe as His body. viSvam refers to 'world', and rUpam means 'body'. In this pASuram, AzhvAr points out that the relationship between BhagavAn and everything else is that of SarIri-SarIra bhAvam - the Soul-body relationship, with Him being the Controller. It is not one of aikyatvam or identity between Him and the rest, as the ku-dRshTi-s would like us to believe.
+
+Some people try to interpret AzhvAr's words in the previous three pASuram-s as declaring identity between Him and the jIva-s. For instance, pASuram 1.1.4 states: "nAm avan ivan uvan- Ay ninRa avarE" - All the things in this Universe are none but Him". Even though antaryAmitvam is what is indicated here, some [[P69]] ill-informed people argue that the world and BhagavAn are identical. AzhvAr clarifies in the current pASuram that all things have a body-soul relationship to Him, with BhagavAn being the soul of everything, and everything being part of His body - avai avai toRum uDal miSai uyir enak karandu e'ngum paranduLan - He is hidden as the soul in the bodies of everything, and exists everywhere inside and out. Just as the jIva-s have their own bodies, BhagavAn has everything as His body, and He is the Soul of everything.
+
+The soul controls the body, and the body is purely at the command and service of the soul. Thus, the guNa of His being viSva-rUpan and everything else being His body, goes to support His paratvam over everything.
+
+tirukkurugaip pirAn piLLAn in his ARAyirappaDi vyAkhyAnam gives close to 60 supports from the Sruti, smRti-s, purANa-s, itihAsa-s etc., that echo the thought conveyed in this pASuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Note: In this pAsuram, pancha bhUthams (five elements – AkAsam/ether, vAyu/air, agni/fire, jalam/water, bhUmi/earth) are explained as the raw-material for the variegated material manifestation. As part of srushti (creation), bhagavAn creates up to pancha bhUthams himself and subsequently gives control to brahmA and others to proceed with the variegated creation. Similarly as part of praLayam (annihilation), he lets rudhran, agni et al to do the initial annihilation and he finally consumes them as well.
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+In the previous 3 pAsurams, it is established that the svarUpam (true nature), sthithi (existence) and pravruththi (actions) of jagath (material realm) are all under the full control of bhagavAn through sAmAnAdhikaraNyam. In this pAsuram, it is explained that this sAmAnAdhikaraNyam is bound by the sarIra-Athma bhAvam of jagath and Iswara – that the entire realm (consisting of chith and achith) is the body and bhagavAn is the antharyAmi of everything.
+
+**Highlights from nanjIyar‘s introduction**
+
+After explaining the total control of bhagavAn over the nature, existence and actions through sAmAnAdhikaraNyam and vaiyadhikaraNyam in the previous pAsurams, the sarIra-sarIri bhAva sambandham (the body – soul relationship) between the material realm and bhagavAn is explained here. It is also explained that “since the material realm is totally under the control of bhagavAn, it is his body” as the body is fully controlled by the in-dwelling soul.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Next, this sAmAnAdhikaraNyam is explained as bound by the body-soul relationship between the material realm and bhagavAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously nammAzhwAr explained sAmAnAdhikaraNyam to explain it further in this pAsuram. The result of such sAmAnAdhikaraNyam is sarIra-Athma bhAvam (body-soul aspect of the material realm and bhagavAn). It can also be said that the sAmAnAdhikaraNyam is bound by the sarIra-Athma bhAvam principle.
+
+It is explained in chAndhOgya upanishath “*anEna jIvEna AthmanAnupravisya nAmarUpE vyAkaravANi*”  (I enter into all matter through jIvAthmAs to give them distinct names/forms which signify creation). Instead of being like a clay pot which is just made of clay, bhagavAn stays as the antharyAmi of all entities and controls those entities fully just like an AthmA (soul) stays as the dhAraka (protector), niyAmaka (one who controls) and sEshi (the master). It is explained that this sarIra-Athma bhAvam is the driving force for the previously explained sAmAnAdhikaraNyam. When it is is said that “dhEvadhaththa is standing on a tree”, there is no sarIra-Athma bhAvam (but when it is said that “bhagavAn is everything”, there is sarIra-Athma bhAvam – bhagavAn is the AthmA and everything is his body).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thidam – dhruda (more established – long lasting) – since AkAsa stays for a little longer than other elements in manifested state, it is explained as “established”  
+visumbu – AkAsam – ether  
+eri – agni – fire  
+vaLi – vAyu – air  
+nIr – jalam – water  
+nilam – bhUmi – earth  
+ivai misai – having them as the source  
+padar – pervaded  
+poruL muzhuvadhum – all worldly elements (matter)  
+Ay – being the upAdhAnam (raw-material)  
+udal-misai – in the body  
+uyir ena – like an AthmA pervading the body  
+karandhu – hidden/concealed  
+engum parandhu – thus being pervaded everywhere  
+sudar – radiant due to being svatha:prAmANyam (self-evident)  
+migu – abundant  
+surudhiyuL – in sruthi (which is heard)  
+uLan – being the essence  
+ivai uNda – one who consumed everything during samhAram as explained in brahma sUthram 1.2.9 “*aththA charAchara grahaNAth*”  
+suran – One who is identified by the word “dhEva” (lord) as explained in subhAla upanishath “*thama: parE dhEva EkI bhavathi*” (thamas (mUla prakruthi-matter) merges into paramAthmA)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is the supreme lord who becomes (creates) all of the material realm having first created the strong ether, fire, air, water and earth as the source and pervades all of them. He is pervading in everything similar to AthmA is pervading in the body. Not only that, he is present inside and outside of everything. He is the main object of the most radiant vEdham, Such emperumAn consumes everything during praLayam and is glorified as “sura” (God).
+
+After AkAsam, agni is listed instead of vAyu (as done normally) by nammAzhwAr. This is because in thathriya upanishath AkAsam is given importance in “*Athmana AkAsa sambhUtha:*” (From brahmam, ether came into existence) and in chAndhOgya upanishath agni is given importance in “*thaththEjOsrujatha*” (in the beginning, being alone, brahmam created fire). From this it is clear that srushti (creation), samhAram (annihilation) and antharAthmathvam (being antharAthmA) are all under the full control of bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+bhagavAn pervades everywhere and controls all entities just like the AthmA controls the body. Thus being totally distinct from achit and three types of chith (nithya – eternally free, muktha – liberated, badhdha – bound), being free from all blemishes and full of all auspiciousness, being the one who creates, sustains and annihilates the whole of material realm as a sport, being the antharAthmA of everything (other than him), being not affected by the defects of chith and achith since he is not bound by any karmA is explained as the supreme lord in detail through vEdham. vEdham is blemishless due to its not being created by any individual, is understood through smruthi, ithihAsams and purANams and is unrefuted, radiant and authentic pramANam (source of knowledge). piLLAn lists over 30 pramANams from vEdham, upanishath, bhagavath gIthA etc to establish this principle. With this, philosophies of lOkAyatha (chAruvAka), mAyAvAdha, bhAskarIya, yAdhava prakAsa etc, which are contrary to vEdham, are refuted.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thida visumbu* – thidam (dhrudam) indicates long lasting. This adjective can be given to all five elements, since they remain a little longer than the variegated material manifestation. Otherwise, it can be said only of AkAsam – which is created first even among the five elements and consumed in the end – so even among the five elements, AkAsam is more long lasting. This is also indicated to refute lOkAyatha philosophy which accepts only 4 elements (except ether).
+- *ivaimisai padar poruL muzhuvadhumAy* – Having these five elements as cause and the variegated manifestation as the effect. Here “*Ay*” (become) should be understood as “*Akki*” (created). nammAzhwAr uses the term “*Ay*” due to his familiarity in vEdham (thaiththirIya upanishath) which says “bahusyAm” (he became many). This is how vaidhikas establish their philosophy through vEdham.
+- *avai avai thoRum* – Unlike many pillars which support a ceiling (where the pillars are separate from the ceiling), bhagavAn pervades all entities like its said in “*jAthi vyakthithORum parisamApya varthikkumApOlE*” (the category of an entity pervades all through the entity – here jAthi indicates – dhEva (godly), manushya (human), thiryak (animal), sthAvara (plant). If there is a human, humanness will pervade each human fully in all the parts of the human as well. Similarly, bhagavAn pervades all entities everywhere).
+- *udalmisai uyirena* – Similar to AthmA being the protector, controller, master of the body, bhagavAn is the protector, controller, master of everything. (Note: Its important to also understand the distinction between AthmA pervading body which happens through gyAnam (knowledge) and bhagavAn pervading everything through svarUpam (himself existing in every thing)).
+- *engum karandhu* – Even though he is all pervading, the pervaded entities may not know him since he is hidden inside them. He is spread inside and outside – everywhere.
+- *uLan sudarmigu surudhiyuL* – Such emperumAn is explained in detail in vEdham which is apaurushEyam (not created by an individual) and nirdhOsham (flawless).
+- *sudarmigu* – It is so radiant and cannot be discarded through arguments as in the case of prathyaksham (perception) and anumAnam (inference).
+- *suruthi* – sruthi – that which is continually taught orally through generations. With this, all principles which are explained starting with the first pAsuram until now, are based on the flawless vEdham.
+- *ivaiyuNda suran* – one who consumed (annihilated) everything (in the material realm). Previously creation was attributed to bhagavAn. If annihilation were attributed to some one else, that will minimize the glory of bhagavAn. So, nammAzhwAr establishes that samhAram is also under the control of bhagavAn.
+- Important aspects in this pAsuram
+  - Through “*ivayiyuNda suran*“, nammAzhwAr refutes the kudhrushtis (ones who misinterpret vEdham) who say srushti/samhAram are conducted (independently) by other dhEvathAs.
+  - Through “*thida visumbu*“, nammAzhwAr refutes lOkAyathas (chAruvAka who dont accept vEdham as pramANam) who do not accept AkAsam as an element and only accept 4 elements.
+  - Through “*udal misai uyir*“, nammAzhwAr refutes adhvaithis who consider everything is one (as it is established that bhagavAn controls all different entities).
+  - Through “*sudarmigu surudhiyuL*“, nammAzhwAr acknowledges srIman nArAyaNan‘s parathvam (supremacy), lakshmIsambandham (relationship with srI mahAlakshmi) etc which are explained in purusha sUktham etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. This sAmAnAdhikaraNyam is explained as bound by the body-soul relationship between the material realm and bhagavAn.
+
+*thidavisumbu eri vaLi nIr nilam ivai misai*  
+*padarporuL muzhuvadhumAy avai avai thoRum*  
+*udanmisai uyir enak karandhengum parandhuLan*  
+*sudarmigu surudhiyuL ivai uNda suranE*
+
+bhagavAn is the supreme lord who becomes (creates) all of the material realm having first created the strong ether, fire, air, water and earth as the source and pervades all of them. He pervades everything similar to AthmA pervading the body. Not only that, he is present inside and outside of everything. He is the main object of the most radiant vEdham. Such emperumAn consumes everything during praLayam and is glorified as “sura” (God).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवाँ पासुरम :  प्रकृति और भगवान के बीच शरीर और आत्मा के रिश्ते के रूप में यह सामानाधिकरण्यम समझाया गया है।  
+
+*तिडविसुंबु एरि वळि नीर निलम इवै मिसै *
+
+*पडरपोरुळ मुळुवदुमाय अवै अवै तोरुम *
+
+*उडनमिसै उयिर एनक् करंदेंगुम परंदुळन *
+
+*सुडर्मिगु सुरुदियुळ इवै उंड सुरने *
+
+भगवान परमात्मा हैं जो प्रकृति मंडल (सृष्टिकर्ता) बन जातें हैं ; पहले अग्नि, जल, आकाश , वायु, पृथ्वी को आधार के रूप में सृष्टि कर, उन्मे व्याप्त हो जाते हैं। भगवान सर्वत्र व्याप्त होते हैं जैसे आत्मा शरीर में व्याप्त होती हैं। वें सर्वत्र के भीतर और बाहर उपस्थित हैं। वें उज्जवल वेदों के लक्ष्य हैं। ये एम्पेरुमान प्रळय काल में सर्वत्र की भोग करतें हैं, और “सुरा” (भगवान) कहलातें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। इन्द सामाऩादिगरण्यम्, सरीरात्मबाव सम्बन्दत्तै अडिप्पडैयागक् कॊण्डदु ऎऩ्गिऱार्।
+
+*तिडविसुम्बु ऎरि वळि नीर् निलम्  इवै मिसै*  
+*पडर्बॊरुळ् मुऴुवदुमाय् अवैयवै तॊऱुम्*  
+*उडल्मिसै उयिर् ऎऩक् करन्दॆङ्गुम् परन्दुळऩ्*  
+*सुडर्मिगु सुरुदियुळ्  इवै उण्ड सुरऩे*
+
+निलैयाग निऱ्कुम् आगासमुम् अक्ऩियुम् वायुवुम् नीरुम् पूमियुम्, इवैगळै इरुप्पिडमागक् कॊण्डु परन्द ऎल्लाप् पॊरुळ्गळुम् ताऩ् ऎऩ्ऱु सॊल्लुम्बडि अवैगळुक्कु उबादाऩ कारणमाय्, अवै ऎल्लावऱ्ऱिलुम् सरीरत्तिल् आत्मा व्याबित्तु इरुप्पदैप् पोले, मऱैन्दु व्याबित्तु इरुक्किऱाऩ्। ऒळि मिगुन्दु इरुक्कुम् वेदत्तिऩ् उट्पॊरुळागत् तोऱ्ऱुबवऩ् प्रळयम् वरुम्बॊऴुदु इवै ऎल्लावऱ्ऱैयुम् विऴुङ्गिय “सुरऩ्” (तेवऩ्).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**७.पासुरम्- **ई पासुरदल्लि आऴ्वार् भगवंतनिगॆ वस्तु लोकक्कू इरुव शरीरात्म संबंधदल्लि सामानाधिकरण्य बद्धवागिदॆ ऎंदु विवरिसुत्तारॆ.  
+  
+**तिड विसुंबॆरि वळि नीर् निलम् इवै मिसै  
+पडर् पॊरुळ् मुऴुवदुमाय् अवै अवै दॊरुम्  
+उडन् मिसै उयिर् ऎन करंदॆंगुम् परंदुळन्  
+सुडर् मिगु सुरुदियुळ् इवै उंड सुरने!  **
+  
+बलवाद अग्नि, वायु, जल, पृथ्वि मत्तु निर्मलवाद आकाशवन्नु सृष्टिसि ई वस्तु लोकवन्नु सृष्टिसि, आत्म हेगॆ शरीरवन्नु प्रवेशिसुत्तदॆयो, हागॆ ऎल्ला अस्तित्वगळन्नू प्रवेशिसिद्दानॆ आ सर्वोच्च नायकनाद ऎंपॆरुमान्. अवनु ऎल्ला अस्तित्वगळ ऒळगू हागु हॊरगू व्यापिसिद्दानॆ.प्रकाशमानवाद वेदगळ मूल अस्तित्व अवने! प्रळय कालदल्लि सकलवन्नू तन्नॊळगॆ कॊंडु ‘सुर’ ऎंदु वैभवीकरिसल्पडुत्तानॆ ऎंपॆरुमान्!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** भौतिक प्रपंचमु मरियु भगवान् मध्य शरीर – आत्म संबंध बंधननु सामानाधिकरण्यं अनि विवरिस्तारु.  
+
+तिड विशुम्बॆरि वळि नीर्‌ निलं इवै मिशै  
+पडर्‌ पॊरुळ्‌ मुळुवदुमाय् अवै आवै दॊऱुं  
+उडल्मिशै उयिर्‌ ऎन क्करंदॆंगुं परंदुळन्  
+शुडर्‌ मिगु शुरुदियुळ् इवै युंड शुरने
+
+महोन्नतुडैन भगवानुडु सृष्थि आरंभमुलो मूल तत्वालुगा मॊदट भूमि, आकाशमु, अग्नि, वायुवु, नीरुनि  सृष्टिंचि अंतटा व्यापिंचाडु. आत्म ई शरीरान्नि व्यापिंचि नट्लुगा अतडु अंतटा व्यापिस्तारु. अंते कादु, अतडु अन्निंटि लोपल वॆलुपल कूडा उंटाडु. अतडु दिव्य तेजोमयमैन वेदमुकि मूलाधारमु. इटुवंटि ऎंबॆरुमान् प्रळय कालमुलो अन्निंटिनी तनलोकि तीसुकॊनि “सुर” (देवुडु) गा कीर्तिंपबड्डाडु.
+</details>
 </details>
 </details>

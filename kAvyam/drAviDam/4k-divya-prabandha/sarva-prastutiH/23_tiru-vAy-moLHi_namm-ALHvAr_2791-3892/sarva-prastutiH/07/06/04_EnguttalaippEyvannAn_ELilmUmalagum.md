@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎङ्गुत्तलैप्पॆय्वन्नान्? ऎळिल्मूमलगुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५११ - ०४</summary>
 
 ऎङ्गुत्तलैप्पॆय्वन्नान्? ऎळिल्मूमलगुं नीये  
@@ -14,7 +13,7 @@ title = "०४ ऎङ्गुत्तलैप्पॆय्वन्ना�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कथं सङ्गमिष्याम्य् अहम् उज्ज्वलास् त्रयो लोकास् त्वम् एव,
 तत्रो[[तत्रो- च्छायवांस्त्रिनयन|च्छ्रायवांस् त्रिनयन]] उपकारको ब्रह्मा स्वामी च त्वम् ।
@@ -38,7 +37,7 @@ and the other gods in the sky.
 “मूरु लोकगळल्लू इरुव ऐश्वर्यम निनगॆ अधीन अमगळल्लिरुव ऎल्ला वस्तुगळू निन्न दे अधीन. ज्ञानदिन्दलू शक्तियिन्दलू श्रेष्ठनाद मुक्कण्ण रुद्रदेवन ऐश्वर्यवन्नू, अतिप्रसिद्धना गिरुवनू ऎल्ल लोकगळिगॆ प्रभुवागिरुव ब्रह्मन ऐश्वर्यवन्नू, उष्णकिरणगळन्न हॊम्मिसुव सूर्यनू वज्रायुधवन्नु कैयल्लि हिडिदिरुव इन्द्रनू हीगॆ अनेक देवतॆगळू नीने. ऎल्लवू नीने आगिरुवाग निन्नन्नु ऎल्लॆल्लि हुडुकलि? नन्न प्रीतिय गोपालने\!” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मौलौ माध्वी-सु-हिम-तुलसी-भूष ! [[मद्रोपमूर्ते|मद्-गोप-मूर्ते]] !
 दीप्यल्-लोक-त्रयम् अपि भवान् तत्र मुख्यस् त्रि-णेत्रः ।
@@ -90,20 +89,20 @@ So then, how can I attain You, on my own?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 पूर्व-गाथायाम् - तेषां स्वरूपं तद्-अधीनम् इत्य् उक्तम्, तत्-तत्-स्वरूप-गताः केचनोत्कर्षाः सन्ति किल, तेऽपि तद्-अधीना इत्याहात्र ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 कथम् संगमिष्याम्य् अहम् — एकम् दुर्बलम् प्रति "पर्वतम् वह" इत्य्ुक्तौ तेन कृत्वा पारयितुम् शक्यते किम् ? उज्ज्वलास् त्रयो लोकास् त्वम् एव — त्रिलोक्याम् विद्यमानानाम् पदार्थानाम् उत्कर्षस् त्वद्-अधीनः । तत्रोच्छ्रायवांस् त्रिनयन उपकारकः — तत्राण्डे ऽन्याभ्यो देवताभ्यो रुद्रे एकः [[P120]] उत्कर्षो ऽस्ति किल स चोच्छ्रायो ऽपि त्वद्-अधीनः । ब्रह्मा स्वामी च त्वम् — तस्यापि जनकत्वाच् च चतुर्दश-भुवनेश्वरत्वाच् चागत एक उत्कर्षो ऽस्ति किल ब्रह्मणः सो ऽपि त्वद्-अधीनः । उग्र-तेज इत्यादि — "वज्र-हस्तः पुरन्दरः" (श्रीरङ्गरा॰ उ॰ ८७) इत्य् उक्त-प्रकारेण — उग्रम् तेजो यस्य तम् वज्रम् हस्ते यस्येन्द्रस्य तत्-प्रभृतीनाम् देवतानाम् उच्छ्रायो ऽपि त्वद्-अधीनः । स-मधु-कुसुमेत्यादि — त्वद्-व्यतिरिक्त-पदार्थानाम् उत्कर्षश् च यथा त्वद्-अधीनः स्यात् तथा स्थितस् त्वम् तवोत्कर्षश् च यथा मद्-अधीनः स्यात् तथा तिष्ठसि । स-मधु-कुसुम-शीतल-सुन्दर-तुलस्य्-अलङ्कृत-केशवान्, तत्-सौन्दर्यम् मम प्रकाशितवान् आश्रित-भव्यः कृष्णः । स-मधु-कुसुम-शीतल-सुन्दर-[[तुलसीकोतमांगेत्युक्तत्वात्|तुलसी-कोत्तमाङ्गेत्य्-उक्तत्वात्]] — भोग्यता-प्रकर्ष उक्तः; मदीय-गोपालेत्य्-उक्तत्वात् — आश्रित-भव्यता उच्यते ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व गाथा में ब्रह्मादि देवों का स्वरूप, भगवान् के अधीन है - यह बताया गया; अब उन देवों के स्वरूपगत विशेषतायें भी सर्वेश्वर के अधीन हैं; यह विषय इस गाथा से बर्णन किया जा रहा है ।
 
@@ -168,5 +167,87 @@ So then, how can I attain You, on my own?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord having revealed to the Āḻvār, His grand glory, as the great ordainer, maintaining the exalted Brahmā, Śiva and Indra, their respective estates, as the best of all good things and at the same time, His inordinate love for His devotees, it is but meet that the Āḻvār calls upon Him to cut out all his impediments and lift him unto His feet. There is no question of the Āḻvār attaining Him through his own effort. Can a rat-boned weakling be expected to lift a mountain on his back?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “You are the one who granted greatness for brahmA, ISAna et al. Similarly you should fulfil my desires too as I cannot do anything on my own”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “How will I who have nothing in me, reach you who are greater than all, who are obedient to your devotees and who are greatly enjoyable?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. In the previous pAsuram, it was said that the svarUpam (true nature) is at emperumAn‘s disposal; here it is said that the glories which result from such svarUpam are also at his disposal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kongu – having honey  
+alar – blossomed  
+thaN am thuzhAy – decorated with fresh, beautiful thiruththuzhAy (thuLasi)  
+mudi – having hair  
+ennudai – manifesting to me (such beauty)  
+kOvalanE – oh obedient krishNa!  
+ezhil – having distinguished beauty  
+mU ulagum – world with three classifications  
+nIyE – at your disposal  
+angu – in that world  
+uyar – appearing to be great in gyAnam (knowledge) and Sakthi (power)  
+mukkaN pirAn – three-eyed rudhra (who considers himself to be lord)  
+piraman perumAnavan – the famous lord of such rudhra who is well known as brahmA  
+nI – at your disposal  
+vem kadhir – greatly radiant and unconquerable by enemies  
+vachchiram – vajra (thunderbolt weapon)  
+kai – having in hand  
+indhiran – indhra  
+mudhal A – starting with  
+dheyvam – group of dhEvathAs  
+nI – at your disposal;
+
+(this being the case)  
+nAn – I  
+engu – how  
+thalaippeyvan – will reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh obedient krishNa who is having hair which is decorated with fresh, blossomed, honey-laden, beautiful thiruththuzhAy and who manifested that beauty to me! You have the world with three classifications, which is having distinguished beauty, at your disposal; in that world, the three-eyed rudhra who is appearing to be great in gyAnam and Sakthi, and the famous lord of such rudhra who is well known as brahmA, are at your disposal; group of dhEvathAs starting with indhra who is having vajra which is greatly radiant and unconquerable by enemies, in his hand, are at your disposal; how will I reach you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enguth thalaippeyvan nAn* – If a weak person is told “lift the mountain”, would he able to complete that task?
+- *ezhil mU ulagum nIyE* – all the greatness in this three-fold world is at your disposal.
+- *angu uyar mukkaN pirAn* – In that universe, in comparison to other dhEvathAs, rudhra has special greatness. That greatness, is at your disposal.
+- *pirama perumAn avan nI* – brahmA has the greatness of being the father of such rudhra, and the lord of the fourteen layered universe. That greatness, is at your disposal.
+- *vem kadhir …* – As said in bruhath SauthrAmaNi “*vajra hastha: purandhara:*” (one who has vajrAyudha in his hand and is known as purandhara) – all the greatness of dhEvathAs starting with indhra who has hot, radiant vajra, are at your disposal.
+- *kongu alar …* – You who have at your disposal, the greatness of all entities other than yourself, have placed your greatness at my disposal. Oh obedient krishNa who is having hair which is decorated with fresh, blossomed, honey-laden, beautiful thiruththuzhAy and who manifested that beauty to me! By “*kongu alar thaN am thuzhAy mudi*“, the overwhelming enjoyability is explained; by “*ennudaik kOvalanE*“, obedience towards followers is explained.
+</details>
 </details>
 </details>

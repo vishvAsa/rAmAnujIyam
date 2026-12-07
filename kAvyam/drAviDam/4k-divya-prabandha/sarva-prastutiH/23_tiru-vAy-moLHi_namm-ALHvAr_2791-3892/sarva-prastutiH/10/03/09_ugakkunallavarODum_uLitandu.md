@@ -1,7 +1,6 @@
 +++
 title = "०९ उगक्कुनल्लवरॊडुम् उळितन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१३ - ०९</summary>
 
 उगक्कुनल्लवरॊडुम् उळितन्दु उन् तन्तिरुमळ्ळम् इडर्कॆडुन्दोरुम् नाङ्गळ्  
@@ -36,7 +35,7 @@ Dear one, listen to what I say.”
 नीनु प्रीतिसुव सद्गुणॆयराद स्त्रीयरॊडनॆ सेरिदागलॆल्ल निन्न दुःखम तीरि अवरूसह आनन्द पडुवागलॆल्ल नाम सन्तोषपडुवॆम. नीनु नम्मॊडनॆ इरुवाग पडुमदक्किन्तलू हॆच्चु सन्तोषवन्नु पडुवॆम. बेरॆ स्त्रीयरॊडनॆ नीनु इरुमदन्नु सहिसलारद स्त्रीत्वम नमगॆ बेड. (नमगॆ अवर विषयदल्लि) असूयॆ इल्ल. स्वामी\! नीनु हसुगळन्नु मेयिसलु काडिगॆ होगबेड. अल्लि कंसदिन्द कळिसल्पट्ट राक्षसरु अवरिगॆ बेकाद रूपगळन्नु धरिसिकॊण्डु अलॆयुत्तिरुत्तारॆ. कंसनिगॆ भयपट्टु एनु बेकादरू माडबल्लरु. अवर कैयल्लि नीनु सिक्किकॊण्डरॆ अवरिगू निन गू जगळवागुमदु. निन्नदु बॆण्णॆतिन्द मृदुवाद शरीर. आ जगळ ऎल्लिगॆ होगि मुगियुमदो? इन्नू एनेनु अनर्थगळु उण्टागुमदो? आद्दरिन्द नन्न मातुगळन्नु केळु अय्यो\! काडिगॆ होगबेड.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सञ्चार्य त्वद्-अभिमताभिर् उत्तमाभिस्
 त्वच्-चित्त-व्यसन-निवर्तने ऽखिले ऽपि
@@ -179,5 +178,126 @@ Alas! I can’t say; do not follow the cows, unto my advice do listen.
 \(i\) Kṛṣṇa was in no mood to swallow the Gopī’s statement, in the preceding song, that she would allow Him to flirt with other ladies, right in front of her. He thought it was a mere ruse to keep him back, as it was against their grain to suffer gladly Kṛṣṇa making love to other ladies, and that too, in their presence. He put it straight to the Gopī that He couldn’t bring Himself to believe their so-called tolerance and accept their statement, at its face value. The Gopī now avers that the pleasure, derived by beholding the bliss enjoyed by Him in the company of those other ladies, was indeed much greater than what they could have by their union with Him. If the Lord takes greater delight in mingling with those other ladies than with the Gopīs, the latter would also share the Lord’s delight which is paramount. In short, the Lord’s delight is theirs and they have no delight of their own. It is of course a natural failing of any woman, judged by common place standards, to be terribly intolerant of her Lord sharing the connubial love with any other lady. But here, in the case of the Gopis, their God-love transcends their feminity when the latter clashes with the Lord’s own delight which, it may be reiterated, is of paramount consideration. So then, here again is a clear enunciation of the highest moral value, in its crystallised form, vide also II-9, III-3 and VIII-10. These have been juxtaposed in aphorism 211 of Ācārya Hṛdayam.
 
 \(ii\) Kṛṣṇa, however, insisted that He went into the forests to graze the cows, purely as a matter of religious duty and that He had no love-affair with any one on the way, as they apprehended. The Gopīs were sporting enough to accept the Lord’s statement and even so, they could not but emphasise the danger to His life at the hands of Kaṃsa’s aides, as Kaṃsa deployed agents all over the place, capable of assuming, at will, any form by way of eluding Kṛṣṇa, their target. The Gopīs would want Kṛṣṇa to stay back, at least on this ground.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, emperumAn mercifully asks “Would it be palatable to you if I interact with some others, in your presence?” parAnguSa nAyaki says “It is more pleasing for us if you unite with others and have your sorrows eliminated than uniting with us; hence, you should avoid going to tend the cows in the dangerous place”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ugakkum – to make you joyful  
+nallavarodum – with those who have goodness  
+uzhi thandhu – roaming around (in our presence)
+
+(not having them)  
+undhan thiruvuLLam – in your divine heart  
+idar – sorrows  
+kedum thORum – to be eliminated and when you become pleased
+
+(more than you and them)  
+nAngaL – we too  
+viyakka – very  
+inbuRudhum – will become joyful;
+
+(the reason for that – when you get separated)  
+em peNmai – our femininity  
+ARROm – cannot tolerate;
+
+(for that)  
+emperumAn – Oh our lord!  
+pasu mEykka – to tend the cows  
+pOgEl – don’t go;
+
+(further)  
+kanjan Eva – sent by kamsa  
+pala asurargaL – many demoniac persons
+
+(due to being able to assume forms which they desire)  
+vENdu – matching your desire  
+uruvam – forms  
+koNdu – assuming  
+miga – very much  
+ninRu uzhitharuvar – will roam around;  
+agappadil – when caught (by hand)  
+avarodu – between them  
+ninnodu – and you  
+AngE – there itself  
+avaththangaL – cruel battles  
+viLaiyum – will happen;
+
+(instead of ignoring out your pride)  
+en sol – my word  
+koL – should accept  
+andhO – alas! How sad that he is not bothered to accept the words of those who are separating from him!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When you roam around with those who have goodness and who bring joy in you, and when the sorrows in your divine heart are eliminated and you become pleased, we become very joyful. We cannot tolerate our femininity in your separation. Oh our lord! Don’t go to tend the cows. Many demons will assume different forms matching your desire and will very much roam around; cruel battles will happen there itself between them and you, when you meet them; you should accept my word. Alas! How sad that he is not bothered to accept the words of those who are separating from him!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugakkum …* – Roaming around in front of us, with those who are unlike us, having goodness which is dear to you.
+- *undhan …* – The sorrows which occur in your divine heart due to thinking “We have not united with them today itself”.
+- *nAngaL …* – viyappu indicates both amazement and abundance. We became abundantly joyful since we only seek your enjoyment unlike others. When asked “more than which joy?” \[She says\] even more than the joy of uniting with us; alternatively – when you unite with them, we derive more joy than the joy acquired by you.
+
+When asked “Is your statement of becoming very joyful when I do this, apt?” she says,
+
+- *em peNmai ARROm* – We don’t need the femininity which is devoid of your joy. We are not of the type to desire you but disregard those who are dear to you; was it not mUkkaRaichchi (sUrppaNakA) who desired for you exclusively \[disregarding pirAtti\]?
+- *emperumAn …* – We are getting it in writing from you; can you not avoid going to tend the cows?
+
+When asked “Am I going? And what if I went to tend the cows as part of my duty?” she says,
+
+- miga … – Very many demons assume many different forms as desired, and roam around actively. In SrI vrindhAvanam, even the plants are possessed with demons.
+- *vENdu uruvam koNdu* – The forms which you desire; alternatively, assuming forms which are apt to destroy you.
+- *kanjan Eva* – Since they come on kamsa’s instigation, they would fiercely attack “even if we lose to krishNa and escape from here, we will not be spared by kamsa”.
+
+When asked “How does it matter on who sends or who comes? We will always remain victorious in the battles we enter”, she says,
+
+- *agappadil* – What if the unexpected happens? Is it not said that victory or loss is indeterminable in a battle?
+
+When asked “What will happen?” she says,
+
+- *avar …* – Where they and you are present, there will be evil battles.
+
+Even after saying this, he remained indifferent as if playing chess. She says,
+
+- *en sol koL* – Don’t be indifferent. Think about my words.
+- *andhO* – Even if you don’t understand us, should you not understand yourself?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० पिन्नैकॊल् निलमामहळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९६ - १०</summary>
 
 पिऩ्ऩै कॊल्निल माम कळ्गॊल्?  
@@ -18,7 +17,7 @@ title = "१० पिन्नैकॊल् निलमामहळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नीला-देवी वा भूमि-महा-देवी वा श्री-महालक्ष्मीर् वोत्पन्ना, का वा माया इयं दीर्घ-व्यामोह-शालिन्नित्य् एवं स्थित्वा ऽऽक्रन्दति हा ! | [[प्रथममा गत्य|प्रथमम् आगत्य]] तस्य स्थित्वोपविष्टस्य नित्य-वास-स्थानं तुलैविल्लिमङ्गलम्, शिरसा प्रणमति तद्-ग्राम-श्री-नाम-श्रवणं चिन्ता ॥ १०॥
 </details>
@@ -40,7 +39,7 @@ and she worships him bowing her head:”
 नप्पिन्नैदेवियो, भूदेवियो, श्रीदेवियो हुट्टिबिट्टिद्दाळॆ. इवळु’सर्वेश्वरा’ ऎन्दे इल्लिद्दु कूगुवुदन्नु कण्डरॆ, अदेनु मायॆयो\(आश्चर्यवो\) काणॆ. अवनु बन्दु मुन्दॆ निन्तिरुत्ता नित्यवास मादुव तॊलैविल्लिमङ्गळक्षेत्रवन्नु तलॆयिन्द नमस्करिसुत्ताळॆ. आ ऊरिन पवित्रवाद हॆसरन्नु केळबेकॆम्बुदे इवळ चिन्तॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नीला किं ? क्षिति-देविका किम् अथवा ? श्रीर् एव वाऽवातरत् ?
 किं वाऽऽश्चर्यम् इयं सदा "ऽऽश्रित-महा-मोहे !"ति चाऽऽक्रन्दति ।
@@ -108,13 +107,13 @@ And longs to hear the holy name of that place, by others spelt out!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 तं विना निर्वहणाभावरूपम् [[अस्या|अस्याः]] प्रावण्यातिशयम् अवलोक्य, [[देवीवेका|देवीवैका]] किम् इति शङ्कते ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[नीनादेवी|नीला-देवी]] वा-नीला[^5_11_2]देव्य् अजनि किम् ? उत, भूमि-देव्य् उत्पन्ना किम् ? आहो-स्वित्, सर्वासामेतदतिशयप्रदा श्रीमहालक्ष्मीः स्वयमुत्पन्ना वा; सर्वेश्वरस्य सम्पद्-रूपा[^5_11_1] सोत्पन्ना वा, तस्याः सम्पत्तेर् उत्पत्ति-देश-भूता[^5_10_1] सोत्पन्ना वा तद्-उत्पत्ति-भूमेः फलरूपा [[फलरूपार|वा]] सोत्पन्ना वा । अथवा, उत्पन्ना - तासाम् अस्याः प्रकाराणामभावात्ताः सदृश्यो न भवन्ति; लोकानां सर्वेषामभिवृद्धय इयम् एकोत्पन्ना किम् इति । 'विष्णुना सदृशो वीर्ये' (मू॰ रा॰ १८) इति-वत्, देवीष्वेकैकप्रकारेण सादृश्याभिधानस्य सम्भवात् उञ्छति । 'उपमानम् अशेषाणां साधूनां यः सदा ऽभवत्' (वि॰ पु॰ १.१५.१५६) इत्य् उक्त-प्रकारेण, अयम् एव सर्वेषाम् उपमानतया वक्तुं योग्यः, अस्योपमानं को ऽपि नास्ति भोः ! । का वा मायाः - भगवद्-विभूतौ किं दुर्घटम् ? किम् इदम् आश्चर्यम् ? | इयं दीर्घ-व्यामोह-शालिन्नित्य् एवं स्थित्वा क्रन्दति - स्वस्था उन्मादम् उपेक्ष्य, तस्योन्मादम् आक्रोशति । हेत्याश्चर्ये, अव्ययम् । प्रथमम् इत्यादि - स्वस्या व्यामोहाय स कृषिम् अकरोत् । प्राग् एव स आगत्य [[तिष्ठन्तुपविशन्नित्यवासं|तिष्ठन्न् उपविशन् नित्य-वासं]] करोति तत्र ग्रामे क्षुधितः, ओदन-विलम्बे यथा [[व्याकुलीवेद्युत्|व्याकुलीभवेत्]]। शिरसा प्रणमति - स्वस्था अञ्जलिं [[बध्वा|बद्ध्वा]] प्रणामो यथा प्रार्थनीयः स्यात् तथा । स्थित-स्थल एव स्थित्वा शिरो-नमन-योग्या जाता । तद्-ग्रामेत्यादि - तद्-ग्रामस्य श्री-नाम्नः श्रवणाय कर्णावधाने ऽस्याः मनोरथः । इयम्[^5_11_5] तद्-ग्रामेति वदति - नायक्य् अभिहित-शब्द-वद्-अवस्थित्य् अभावात् । तथाप्य् एकदा ऽवदद् हि ? इति चेत्, तत्र 'पाक-दाहात् खलु पश्चाज् जहाव्' इति वदेत् ॥ १० ॥
 
@@ -126,7 +125,7 @@ And longs to hear the holy name of that place, by others spelt out!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् के बिना, निर्वाह न होने लायक इसके अपार प्रेम को देखकर, क्या यह, तीन महिषियों में कोई एक तो नहीं है ? यह सम्भावना, इस गाथा से की जा रही है ।
 
@@ -186,5 +185,95 @@ And longs to hear the holy name of that place, by others spelt out!
 तॊलै वन्नु, शॆन्नि याल् - तलॆयिन्द वणण्णु - नमस्करिसुत्तिदाळॆ. अम्रर् - आ ऊरिन तिरुनाम - नामधेयवन्नु, केळ्ळदे - केळोणवे, शिक्षॆ- इवळिगॆ प्रियवाद नित्यस्मरणवागिदॆ.
 
 ता॥ नीळादेवियो भूदेविये श्रीदेवियो- हीगॆ हुट्टि दाळॆ, इदु एनुवा यॆयो ? इवळु अवन व्यामोहातिशयवन्ने केळि कूगुत्तिद्दाळॆ! मत्तु अवनु बन्दु निन्तु वासमाडुत्तिरुव वरधमङ्गलपुरवन्ने शिरसा नमस्करिसुत्तिदाळॆ आ ऊरिन नाम धेयवन्नु केळोणवे अवळिगॆ प्रियवाद स्मरणवागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki‘s friend sees parAnguSa nAyaki‘s great attachment towards emperumAn and how she cannot sustain herself without him, and sees that there is no one comparable to her; doubts if she is one among emperumAn’s divine consorts.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pinnaikol – is she nappinnaip pirAtti who is infinitely enjoyable?  
+nilam – being the controller of earth  
+mA – laudable  
+magaLkol – is she bhUmip pirAtti?  
+thirumagaLkol – Is she lakshmi who is the infinite wealth for emperumAn?  
+piRandhittAL – one who is born in this manner.
+
+(this)  
+enna – how  
+mAyangolO – amazing!  
+ivaL – she  
+nedumAl enRE – speaking about his great love  
+ninRu – remaining  
+kUvum – she is calling out \[for him\];
+
+(not just that, due to that great love)  
+avan – he  
+munni – before/first  
+vandhu – arriving  
+ninRirundhu – standing and sitting  
+uRaiyum – eternally residing  
+tholaivillimangalam – thiruththolaivillimangalam  
+senniyAl – with the head  
+vaNangum – bows;
+
+(more than herself reciting)  
+avvUrth thirunAmam – the divine name of that town  
+kEtpadhE – hearing from others  
+sindhai – focussed on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is parAnguSa nAyaki who is born in this manner, nappinnaip pirAtti who is infinitely enjoyable? Is she the laudable bhUmip pirAtti who is the controller of the earth? Is she lakshmi who is the infinite wealth for emperumAn? How amazing! She remains speaking about his great love and calling out for him. emperumAn himself arrived first and is eternally residing in thiruththolaivillimangalam and is sitting and standing there; she is bowing with her head towards such town and is focussed on hearing the divine name of that town from others.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pinnaikol …* – Did nappinnai take birth? Or did SrI bhUmip pirAtti take birth? Or did SrI mahAlakshmi who gives such greatness to everyone take birth herself? \[Another explanation\] Did SrI mahAlakshmi who is the wealth of sarvESvaran take birth? Did SrI bhUmip pirAtti who is the fertile ground for the growth of such wealth take birth? Did nappinnaip  pirAtti who is the harvest of such fertile land take birth?
+
+Alternative explanation,
+
+- *piRandhittALO?* – Since none of them is like parAnguSa nAyaki, they are no match for her; has she taken birth to uplift the entire world? As said in SrI rAmAyaNam bAla kANdam 1.18 “*vishNunA sadhrusO viryE*” (SrI rAma is as good as vishNu in valour), since each consort of emperumAn has some comparable aspects with parAnguSa nAyaki, her friend is highlighting such match with each of them. As said in SrIvishNu purANam 1.15.156 “*upamAnam aSEshANAm sAdhUnAm yassadhA bhavath*” (prahlAdha is the best representative for the devotees of bhagavAn), AzhwAr can be compared to many personalities and yet no one is as good as AzhwAr.
+- *enna mAyangolO* – In bhagavAn’s wealth nothing is impossible! How amazing!
+- *ivaL nedumAl enRE ninRu kUvum* – Ignoring her own love \[towards him\], she is calling him out citing his love \[towards her\].
+- *Al* – Sound made due to amazement; also present to fill the necessary letter count in the verse.
+- *munni* … – This is how he worked to nurture her great love. He arrived there long before her and is eternally residing there with his standing and sitting postures. Just as a hungry person will sit and wait, if the food preparation takes longer than expected.
+- *senniyAl vaNangum* – Even “*than karangaL kUppith thozhugai*” (joining her palms to worship) is also becoming difficult; now, she can only bow her head signalling her worship.
+- *avvUr* … – She only desires to hear the divine name of the town, thiruththolaivillimangalam. Now, the friend is saying “avvUr”, because the actual name itself does not sound as good as it was said by parAnguSa nAyaki. Then why did she say before? Yes, she said once, but then realised that it did not sound well, so she avoided subsequently.
+</details>
 </details>
 </details>

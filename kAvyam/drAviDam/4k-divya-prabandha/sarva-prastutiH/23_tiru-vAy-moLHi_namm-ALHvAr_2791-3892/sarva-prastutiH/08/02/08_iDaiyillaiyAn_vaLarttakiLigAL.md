@@ -1,7 +1,6 @@
 +++
 title = "०८ इडैयिल्लैयान् वळर्त्तकिळिगाळ्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८१ - ०८</summary>
 
 इडैयिल्लैयान् वळर्त्तकिळिगाळ्\! पूवैगळ्गाळ्\! कुयिल्गाळ्\! मयिल्गाळ्\!  
@@ -14,7 +13,7 @@ title = "०८ इडैयिल्लैयान् वळर्त्तक
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "अवकाशो नास्ति मया [[वद्धिताः|वर्धिताः]] शुकाः शारिकाः पिका मयूराः मम कान्तिं वलयानि मनश् चैकम् अप्य् अविहायापहृतवतः । प्राप्यो वैकुण्ठः क्षीराब्धिर् [[रंजनाचलश्चैतेषु|अञ्जनाचलश् चैतेषु]] सन्निहितेषु, वासना-निवृत्ति-पाश-निवृत्तेर् अनन्तर-कालेन विना स तान् न प्रदर्शयेत्" ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ where he stays and see him until all our desires have left us.”
 आऴ्वाररु इन्नू पराङ्कुशनायकियागिये तम्म अळलन्नु तोडिक्कॊळ्ळुत्तिद्दारॆ. भग वन्तन ई प्रेयसि तन्नमनॆय अङ्गळद तोटदल्लि गिळि, मैना, कोगिलॆ, नविलु मुन्ताद पक्षिगळन्नु साकिद्दाळॆ. अमगळमेलॆ अवळिगॆ तुम्बा प्रीति, आदरॆ ऎल्ला लौकिक पाश बन्धगळन्नू तॊरॆद हॊरतु स्वामियु तन्नन्नु सेरलार ऎम्बुदु अवळिगॆ ईग चॆन्नागि तिळिदिदॆ. ईग ई साकु पक्षिगळजॊतॆ माताडुत्तिद्दाळॆ. “नन्न प्रीतियगिळिगळे, मैनागळे, कोगिलॆगळे हागू नविलु गळे\! नानु प्रीतिसिरुव स्वामियु नन्नमैकान्तियन्नू, कैबळॆगळन्नू ऒन्दन्नू बिडदन्तॆ तॆगॆदु कॊण्डु होगिबिट्टिद्दानॆ. इतर लौकिकआसॆगळन्नू बन्धगळन्नू तॊरॆदहॊरतु नानु अवन वास स्थानवाद वैकुण्ठवन्नो अथवा अवन शयनस्थानवाद क्षीरसमुद्रवन्नो अथवा इल्ले इरुव अञ्जनाद्रि ऎनिसिरुव तिरुमलवन्नो समीपिसुवन्तॆये इल्ल. अवन्नु ननगॆ तोरिसुमदू इल्ल. अवनु ईगागले नन्न मैकान्तियन्नू कैबळॆगळन्नू मनस्सन्नू अपहरिसिकॊण्डु होगिबिट्टिद्दानॆ. इन्नुळिदिरुमदु गॆळॆयराद निम्मॊडनॆ ननगिरुव स्नेहबन्ध. निवेनो नन्न प्रीतिय गॆळॆयरे निम्मगळ सहवासवन्नु नानुबहळ इष्टपडुत्तेनादरू, निम्म मेलिन प्रीतिऎम्ब पाश इरुवव रॆगू नन्नन्नु नन्नस्वामियु तन्नबळि करॆदॊय्यलार. नानु आदष्टुबेग अवनन्नु सेरबेकु. आद्दरिन्द निवॆल्ल इन्नुमेलॆ इल्लिरबेडि. बेरॆल्लादरू होगि, ऎन्नुत्तारॆ पराङ्कुशनायकियाद आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*यति-भङ्ग-कातराणाम् अयं वा पाठो ऽस्य श्लोकस्य —
 व्यामुग्धः केशवस् स्वे हरिर् उदधि-सुता-कान्त-वैकुण्ठ एवं
@@ -98,13 +97,13 @@ Of attachment unto things in the domain outside.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 शुक-प्रभृतिषु लीलोपकरणेषु [[स्वस्था|स्वस्याः]] विद्यमानम् अनादरम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 "अवकाशो नास्ति" - मम समीपे युष्माकम् एको ऽवकाशो नास्ति । "मया वर्धिताः शुकाः" - प्राचीन-परिचयम् आदायानुसरथ किल यूयमपि । "शारिका इत्यादि" - पूर्वम् अनयाऽऽदृताः तस्य लीलोपकरणेभ्यो ऽधिकाः किल; तेषु सर्वेष्व् आशा नष्टा । "ममेत्यादि" - सर्वेष्व् आशा-नाशस्य हेतुरभिधीयते । अस्मदीयां कान्तिम्, वलयानि, मनश् च बाह्यान्य् आन्तरीयाणि च अविशेषेणास्माकं पार्श्व एकम् अपि यथावशिष्टं न स्यात् तथा स्वीकृतवान् । "प्राप्यो वैकुण्ठः" - वास-स्थानं परम-पदम् । अस्या विद्यमानं सर्वं साक्षाद् अपहृत्य, अलभ्ये स्थाने प्रविश्य वितत्य विजयं श्लाघमानः स्थित इत्य् अर्थः । "क्षीराब्धिः" - तेन समान-स्कन्धः क्षीराब्धिश् च । "अञ्जनाचलः" – श्री-वेङ्कटाचलः । परम-पदेन सहाभिधातुं योग्यः । "तेषु सन्निहितेषु" - प्राप्य-भूमयः, सन्निहिता जाताः । तर्ह्य् अनुभवे कः प्रतिबन्धः ? स मानी, बहिर् एकत्र विषयाशायां सत्यां स्वानुभवं न दद्यात् । "वासनेत्यादि" - पुनरङ्कुरं यथा न स्यात् तथा स-वासनं बाह्य-रुचेर् निवृत्तिम् अन्तरा भोग-स्थानानि न प्रदर्शयेत् । पूर्वम् "सेवनोपायं न जानामि" (स॰ ८.१.८) इति प्रापकाभासान् अत्यजत्, अत्र प्राप्याभासांस् त्यजति ॥ ८ ॥
 
@@ -113,7 +112,7 @@ Of attachment unto things in the domain outside.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तोता-मैना आदि क्रीडा साधनों के प्रति विद्यमान अपनी अनास्था को इस गाथा से प्रस्तुत किया जा रहा है ।
 
@@ -189,5 +188,101 @@ Of attachment unto things in the domain outside.
 \(ii\) The pets were reared up by the Nāyakī merely as ancillary to her God-enjoyment, by way of heightening the enjoyment and now, in her present state of separation from her beloved Lord, all these birds are of no avail and the Nāyakī doesn’t hesitate to sever her connection with these unwanted pets, in the same way as she stands apart from her mates and the elders who tempt her the wrong way. A doubt might, however, arise, at this stage, how these birds, which are said to denote the great preceptors (Ācāryas), as elucidated earlier, could at all be discarded notwithstanding their exalted position as the sure Guides to Heaven. As a matter of fact, in Saint Rāmānuja’s swan-song, ‘Śaraṇāgati gadya’, he specifically includes even the preceptors in the category of persons, dear and near, excluded by him, ‘Gurūn santyajya’. The idea behind this is that one’s parents, wife, sons, relations, friends and preceptor, loved and adored, as belonging to the Lord, have also to be eschewed, if they turned out to be inimical to God-enjoyment. Vide also aphorism 153 of ‘Ācārya Hṛdayam
 
 \(iii\) The Lord having forsaken the Nāyakī after His erstwhile union with her, He has simultaneously deprived her of her fair complexion, bangles, mind and all, which He has taken with Him to the yonder Heaven, thinking that it is much beyond the Nāyakī’s reach. But the Nāyakī is well aware that the Heaven is not that remote and unattainable, being, as a matter of fact, the destined Land, the ultimate destination of every one, which the Supersensitive Lord shall, however, make available only when the earthly desires and sensual pleasures are given up in toto and one loves Him exclusively. Mount Añcaṉam, mentioned in this song, is Mount Tiruvēṅkaṭam. This holy centre and the Milk-ocean are held on a par with Heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki highlights her detachment towards her playmates such as parrot, mynah etc.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, as emperumAn will not be easily approachable for anyone other than those who are fully detached, parAnguSa nAyaki after previously highlighting her detachment towards her relatives, is now speaking about her detachment towards her toys such as parrot, mynah etc.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAn – I  
+vaLarththa – raised  
+kiLigAL – oh parrots!  
+pUvaigaLgAL – Oh mynahs!  
+kuyilgAL – Oh cuckoos!  
+mayilgAL – Oh peacocks!
+
+(for you, near me)  
+idai – space/posture  
+illai – not there;  
+nammudaiya – our  
+mAmaiyum – complexion  
+sangum – bangles  
+nenjam – heart  
+onRum – a  
+ozhiya – to remain  
+ottAdhu – to not fit  
+koNdAn – one who captured  
+adaiyum – being present in the unreachable  
+vaigundhamum – paramapadham  
+pARkadalum – thiruppARkadal (milk ocean)  
+anjana veRpum – thirumalai (thiruvEngadam)  
+avai – those desirable, apt abodes  
+naNiya – there is no shortcoming in reaching and enjoying;  
+pAsangaL – worldly attachments (in other aspects)  
+kadaiyaRa – with the trace  
+vitta – leaving  
+pinnnai – after  
+anRi – otherwise  
+avan – the apt lord  
+avai – those enjoyable abodes  
+kAN kodAn – will not show us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh parrots who were raised by me! Oh mynahs! Oh cuckoos! Oh peacocks! There is no space for you near me! emperumAn who captured our complexion, bangles and heart to not fit with us and remain here, is present in the unreachable paramapadham, thiruppARkadal and thirumalai; there is no shortcoming in reaching and enjoying him in those desirable, apt abodes; if we don’t leave the worldly attachments without a trace, he, the apt lord, won’t show us those enjoyable abodes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *idai illai* – You have no space with me.
+- *yAn vaLarththa kiLigAL* – Showing your familiarity with me, you are trying to get close to me.
+- *pUvaigaL …* – These birds etc which were desirable for her previously, will become part of his playmates as well; yet, she became detached from all of them as well.
+- *udaiya …* – She is highlighting the reason for her detachment towards everything else; he captured everything from us without leaving a trace, both external aspects such as complexion, bangles and internal aspects such as heart.
+- *adaiyum vaigundhamum* – paramapadham which is the abode he reaches. She is saying “having captured everything from me, he is reaching the abode which is unreachable for us and is celebrating his victory there”.
+- *pARkadalum* – thiruppARkadal (kshIrAbdhi, the milk ocean) which is \[relatively\] closer to such paramapadham.
+- *anjana veRpum* – thirumalai is also said to be comparable to paramapadham.
+- *avai naNiya* – I have attained the desirable abodes.
+
+When asked “What stops you from enjoying it?” She responds “He is very possessive; when one has attachment towards other aspects as well, he will not grant his enjoyment”.
+
+- *kadai* … – Unless one’s worldly attachments are completely given up without the trace, he will not manifest the enjoyable abodes. Previously she gave up *prApaka AbhAsangaL* (false means) by saying “*vaNangum ARu aRiyEn*“; he she is giving up *prApya AbhAsangaL* (false goals).
+</details>
 </details>
 </details>

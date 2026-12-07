@@ -1,7 +1,6 @@
 +++
 title = "०४ आळ्वानाळिनीर्, कोळ्वायरवणैयान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३० - ०४</summary>
 
 आळ्वानाळिनीर्, कोळ्वायरवणैयान्  
@@ -31,7 +30,7 @@ and worship him every day.
 न्नु आश्रयिसिरि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रिरक्षिषोर् जले ऽम्भोधेः
 कान्तिमत्-फणि-तल्पिनः ।
@@ -147,5 +146,67 @@ Placing at His lovely feet flowers fine.
 ‘Āya’, the dative ending of the last word of Tirumantra, that is, ‘Nārāyaṇāya’ reveals the deep urge of the subject to render service unto the Lord in every conceivable manner, like that of ‘Ādiśesa’ (first servant), rather the factotum who serves the Lord in a number of ways, as umbrella, throne, footwear, bed etc., etc. Therefore it is, that the Āḻvār calls upon the worldlings to render service unto the Lord, in keeping with the above elucidation of the meaning of the word ‘Nārāyaṇāya’.
 
 The Lord reclines on Ādiśesa, in the Milk ocean, the seat of His creative activity, well within the ear-shot of the appeal of ardent devotees, so as to fulfil His role, as the Universal Protector. He is also easily worshippable, with whatever flowers the votary can get hold of.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “There is an explanation for this \[ashtAkshara manthram/nAmam\] as said in SrIvishNu purANam 1.4.6 ‘*ApO nArA ithi prOkthA:’* (Water originated from paramapurusha, hence it is called nAra); understand the thirumanthram in this manner, recite it and approach him with flowers and anjali (joined palms)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi nIr – the huge causal ocean  
+kOL vAy – one who has the mouth which is prideful and always praising emperumAn  
+aravu aNaiyAn – having the divine serpent as mattress  
+ALvAn – the lord who is the controller of the world, his  
+thAL vAy – at the divine feet  
+malar ittu – offering flowers  
+nAL vAy nAdIr – always desirously approach him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The lord who is the controller of the world, has as his mattress, the divine serpent who has the mouth which is prideful and always praising him, in the huge causal ocean; offering flowers at the divine feet, always desirously approach him. *kOL vAy* could mean the strong mouth, which is the place of strength as said in sthOthra rathnam 39 “*prakrushta vigyAna balaika dhAmani*” (AdhiSEshan who is the abode of great knowledge and ability); alternatively, *kOL* means radiance as said in the same SlOkam “*paNAmaNivrAtha mayUkha maNdala*” (shining brightly as a result of the light emitted from the precious stones in his hoods).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ALvAn* – One who accepts the service of everyone.
+- *Azhi nIr ALvAn* – This is how he accepts the service. Mercifully reclining on the causal ocean with the intent to engage in creation, and protecting all the chEthanas (sentient beings) at that time.
+- *kOL vAy* – Prideful mouth; also said as the mouth which is like death for enemies.
+- *aravu aNaiyAn thAL vAy malar ittu* – AzhwAr is saying that emperumAn is easily worshippable. Offering fresh flowers at the divine feet of ananthaSAyi (one who is resting on AdhiSEshan).
+- *nAL vAy nAdIrE* – Approach him everyday; you will also get the same benefit as that thiruvananthAzhwAn (AdhiSEshan).
+</details>
 </details>
 </details>

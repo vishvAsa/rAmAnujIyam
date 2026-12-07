@@ -1,7 +1,6 @@
 +++
 title = "०७ मालरिकेशवन्नारणन् शीमादवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८० - ०७</summary>
 
 मालरिकेशवन्नारणन् शीमादवन् कोविन्दन् वैगुन्दनॆन्रॆन्रु  
@@ -14,7 +13,7 @@ title = "०७ मालरिकेशवन्नारणन् शीमा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "व्यामुग्ध हरे केशव नारायण श्रीमाधव गोविन्द वैकुण्ठ" इत्य् एवम्, आक्रोशकारिणीं मां [[कृत्योज्झित्येकमपि|कृत्वोज्झित्य् एकम् अपि]] रूपं चिह्नं च न प्रदर्शयेत् । सुगन्धि-कुसुम-केशिन्यो मातरो मदीय-सख्यः किं कुर्याम्, कालेषु बहुषु व्यतीतेष्व् अपि पश्येयं शपे [[युष्माभिर्ममावकाशो|युष्माभिर् ममावकाशो]] नास्ति ॥ ७ ॥
 </details>
@@ -37,7 +36,7 @@ because you don’t want me to wait to see him.”
 सम्बन्धवू इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*व्यामुग्धस् स्वे हरिः केशव इति स हि नारायणो माधवो वै-
 कुण्ठो गोविन्द इत्य् उद्गिरम् अपि जहद् आरच्य रूपं च चिह्नम् ।
@@ -95,13 +94,13 @@ There’s indeed no link ‘tween you and me I am sure.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्य दर्शन-निर्वर्तनं दुष्करम् "त्यक्तुं न शक्नुयाः किम् ?" इति सम्बन्धिषु व्याकुलयत्सु, तस्य गुणेष्व् अवरुद्धाऽहं सर्वेषु कालेषु वा तम् अदृष्ट्वा न त्यजामि, तद्-विरोधिभिर् युष्माभिस् सह सम्बन्धो मम मास्त्व् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 "व्यामुग्ध" - आश्रित-विषय-व्यामोहैक-स्वभावः । असत्ये स्थितं [[ज्ञान १मारभ्यैतत्प- र्यन्तमाक्रोशयन्|ज्ञानम् आरभ्यैतत्-पर्यन्तम् आक्रोशयन्]] व्यामोहः । "हरे" - विरोधि-निरसन-शील ! । "केशव" – सर्व-कालम् अनुभवे वर्तमानेऽपि [[निवृत्यशक्तयापादक|निवृत्य्-अशक्त्यापादक]]-प्रशस्त-केशवन् । "नारायण" - आश्रित-वत्सल ! । "श्रीमाधव" - तन्-निदान-श्रीपतित्व-वत् । "गोविन्द" – [[तथा|तया]] सह सम्बन्धेनाश्रितानां परतन्त्रतया स्थित ! "वैकुण्ठ" - एतस्य सर्वस्य निदानेन महत्त्वेन युक्त ! । इत्य् एवम् — नैरन्तर्येण । "आक्रोश-कारिणीम्" - प्रयोजनानपेक्षम् आक्रोश-कारिणीम् । "मां कृत्वा" - "सृष्टस् त्वं वनवासाय" (रा॰ अ॰ ४०.१५) इत्य् उक्त-प्रकारेण एतद्-एक-यात्रं कृत्वा । "उज्झित्य" - मां स्व-सकाशात् पृथक्कृत्य । "हित्वा" — अचेतन-वद् विहाय । "एकमपि रूपं चिह्नं च न प्रदर्शयेत्" — केनापि प्रकारेण स्वस्य रूपं न दर्शयति । स्व-वास-स्थानस्यैकं चिह्नं न प्रदर्शयति । "तासाम् आविर्भूद्" (भाग॰ १०.३२.२) इत्य् उक्त-प्रकारेण विग्रह-प्रदर्शनम्, रामाश्रमे श्रीभरत-सूरेर् धूमादीनि चिह्नानीव, स्व-वास-स्थानस्य सूचकं यच् चिह्नं तत्-प्रदर्शनं च न कारयति । "सुगन्धिकुसुम केशिन्यो मातरः" - यूयं पूर्वं यथाऽतिष्ठत तथाऽहं युष्मान् कदा वा द्रक्ष्यामि । "सुगन्धिकुसुम" - परिमल-द्रव्य-वत् सुगन्ध-युक्त-कुसुमं तद्-वद् इत्य् अर्थः । "मदीयसख्यः" -- युष्माकं हितम् उक्त्वा निवर्तनं नास्ति, मत्-प्रियम् एव किल युष्माकम् उद्देश्यम् । "किं कुर्याम्" — एकं चिह्नम् अप्य् अपश्यन्त्य् अहम् इतः परं किं कुर्याम् ? अस्मान् पृच्छसि चेत् त्याग उचितः । "कालेषु बहुषु व्यतीतेष्वपि पश्येयम्" - सर्वेषु कालेष्व् अप्य् अनवलोक्य न निवर्तेय । तत् कृत्वा पारयितुं शक्यम् एकं न भवति भोः ! । "शपे" - त्याज्यैर् न शपेत किल, [[प्राप्येन|प्राप्येण]] शपते । एवम् अध्यवसाय-कालेऽपि हितम् अभिधातुं प्रारभन्त । "युष्माभिः" इत्यादि - युष्माभिर् ममैकः सम्बन्धो नास्ति, मम युष्माभिर् हितं न वक्तव्यम् ॥ ७ ॥
 
@@ -110,7 +109,7 @@ There’s indeed no link ‘tween you and me I am sure.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उनका दर्शन मिलना दुष्कर है, क्या तुम उन्हें छोड़ नहीं सकती ? इस प्रकार से सम्बन्धि जनों के द्वारा व्याकुल कराने पर नायिका कहती है कि-नायक के गुणों से बँधी हुई मैं अनन्त काल तक भी उन्हें देखे विना छोड़ नहीं सकती, उनसे विरोध रखने वाले आप लोगों से भले ही सम्बन्ध टूट जाय; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -180,5 +179,134 @@ There’s indeed no link ‘tween you and me I am sure.
 \(i\) Even when the Lord keeps aloof, the subject cannot help pining for Him and uttering His sweet names, expressive of His auspicious attributes and wondrous deeds, as the sole means of subsistence. That is why Parāṅkuśa Nāyakī resent the advice tendered by her mates, not to attempt the unattainable but stay quiet. She would rather cut away from her kith and kin who can’t see eye to eye with her. (See the concluding para of the preamble to this decad) The Lord (Tirumāl) known to possess boundless love for His devotees, cannot keep away from them for long; He is Ari (Hari) the destroyer of all our sins which impede our union with Him; He is Keśava, whose dark, curly locks entrance the devotees and He should be fully aware that the Nāyakī would be musing over this sheer beauty, all the time; and then, He is Nārāyaṇā, of tender solicitude for the devotees, ‘Aśṛtavatsala’ and also ‘Mādhava’ (Cirīmātavaṉ) Who, by reason of His conjunction with the Divine Mother (Śrī), would never give up the devotees; He is Kōvintaṉ (Govinda) Who subserves those that take refuge in Him and all these qualities only go to embellish His transcendent glory as ‘Vaikuntaṉ’ residing in that super-eminent abode, known as Heaven.
 
 \(ii\) Although the Nāyakī called out the Lord’s names lustily, yet, He was nowhere in sight. When Bharata went to the forest to meet Śrī Rāma, the former could locate the latter’s residence with the aid of the smoke that shot up in the sky from the ritual-fire. But, in the Nāyakī’, case, currently there is no trace whatever of the Lord nor any clue regarding His whereabouts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki’s relatives condemn her saying “It is difficult to see him, you should give up this thought” and she says “Even if it takes forever, I who am captivated in his beauty etc, will not give up seeing him; if you pose hurdles for that, I will sever my relationship with all of you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAl – one who is affectionate towards his devotees
+
+(due to that affection)  
+ari – having the nature of taking their sins away
+
+(to be the eternally enjoyable companion for those whose sins were eliminated)  
+kEsavan – having beautiful locks  
+nAraNan – having natural relationship (which is the foundation for the previously explained qualities)  
+sImAdhavan – the lord of SrI mahAlakshmi (who nurtures such qualities)
+
+(to have his qualities such as Sriya:pathithva (being the lord of SrI mahAlakshmi)m nArAyaNathva (being eternally related to everyone) shine, incarnating as)  
+gOvindhan – being obedient towards his devotees  
+vaigundhan – one who has the perfect abode to grant (to those who surrendered unto him seeing his obedience)  
+enRu enRu – repeatedly saying these aspects
+
+(not having the desire fulfilled)  
+Olam ida – to call out in great sorrow
+
+(to have this as the routine)  
+ennai – me  
+paNNi – doing  
+vittu – pushing aside  
+ittu – leaving  
+onRum – in any way  
+uruvum – his form  
+suvadum – any trace of reaching him  
+kAttAn – not showing;
+
+(setting out to reject me)  
+Elam – having invigorating fragrance like cardamom  
+malar – having flower  
+kuzhal – having locks  
+annaimIrgAL – oh mothers!
+
+(in this manner)  
+ennudai – my distinguished  
+thOzhiyargAL – oh friends!
+
+(even if he does not show his face after engaging me in him)  
+en seygEn – he said “what can I do?”
+
+(even if you say “leave it for now”)  
+pala kAlum – forever  
+senRum – even if it goes on  
+ANai – vow  
+kANbadhu – I will see him;  
+ungaLOdu – with you (who are trying to weaken my determination)  
+engaL – for me  
+idai – any relationship  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn has made me repeatedly say “emperumAn who is affectionate towards his devotees, is having the nature of taking their sins away, is having beautiful locks, is having natural relationship, is the lord of SrI mahAlakshmi, is obedient towards his devotees and has the perfect abode to grant \[to his devotees\]” and call him out in great sorrow; he pushed me aside and left me, without showing his form in any way and any trace of reaching him. Oh mothers having locks with flower which is having invigorating fragrance like cardamom! Oh my distinguished friends! He said “what can I do?” Even if it goes on forever, I will vow to see him; there is no relationship for me with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAl* – One who is an embodiment of affection towards his devotes. His affection of favouring AzhwAr to arrive up to this stage of calling out to him, starting from thiruviruththam 1 “*poyn ninRa gyAnam*“.
+- *ari* –  One who is capable of eliminating the enemies.
+- *kEsavan* – He has such beautiful locks that even if one enjoyed him forever, one will not feel contented.
+- *nAraNan* – One who has motherly care towards his devotees.
+- *sImAdhavan* – Being the lord of SrI mahAlakshmi which is the  cause for such motherly care towards his devotees.
+- *gOvindhan* – Due to his togetherness with her, he is subservient towards his devotees.
+- *vaigundhan* – One who has the supremacy for all of these aforementioned qualities.
+- *enRu enRu* – forever.
+- *Olam ida* – Calling out loudly to get his attention.
+- *ennaip paNNi* – As said in SrI rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (the purpose of your birth is to send you (lakshmaNa) to the forest \[along with SrI rAma\]), making this to be my routine.
+- *vittu* – separating me from him.
+- *ittu* – discarding me like an insentient object.
+- *onRum uruvum suvadum kAttAn* – He is neither showing his form nor the hint for his location; showing his form as said in SrI bhAgavatham 10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls like the cupid for cupids); when SrI bharathAzhwAn went to see SrI rAma, he identified the hermitage of SrI rAma from a distance, by the smoke coming of the fire sacrifice etc. He is neither showing his form nor his location as seen in these examples.
+- *Ela malark kuzhal annaimIrgAL* – When will I see you as you were \[favourable towards me\] before?
+- *Ela malar* – Flower which has fragrance similar to that of cardamom.
+- *ennudaith thOzhiyargAL* – Your duty is not to give me advice and withdraw me from him but to speak what is pleasing to me.
+- *en seygEn* – What will I do now since I don’t see any hint?
+
+They say “you can ask us” and she says
+
+- *kAlam pal senRum kANbadhu* – Even if this goes on forever, I will not come back without seeing him.
+
+They say “That is impossible” and she says
+
+- *ANai* – One who is going to give up will not vow. She is vowing on him.
+
+Still they continued to advice her and hence she says
+
+- *ungaLOdu …* – I have no relationship with all of you and hence you need not advice me.
+</details>
 </details>
 </details>

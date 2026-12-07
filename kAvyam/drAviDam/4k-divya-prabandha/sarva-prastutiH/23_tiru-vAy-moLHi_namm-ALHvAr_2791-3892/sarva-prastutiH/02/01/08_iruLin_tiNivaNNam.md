@@ -1,7 +1,6 @@
 +++
 title = "०८ इरुळिन् तिणिवण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०८ - ०८</summary>
 
 इरुळिऩ्तिणिवण्णम् मानीर्क्कऴिये,पोय्,  
@@ -35,7 +34,7 @@ will give his grace to you?”
 रात्रिय कग्गत्तलल्लि ऎल्लि नॆल, ऎल्लि नीरु ऎन्दु तिळियलारद समयदल्लि, आळवू विस्तारवू आगिरुव नीर्नॆलॆयन्नु \(नीरिन दॊड्ड गुण्डियन्नु\) कण्ड आळ्वाररु भ्रमॆगॊण्डु हेळुत्तिद्दारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्राप्याज्ञानं निबिडित-तमस्-सार-वर्णाति-विस्ता-
 रौघात्यन्तं जल-निधि-परीवाह ! रात्री-दिनेषु ।
@@ -45,11 +44,10 @@ will give his grace to you?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-कुष्ये! निशेव सततं बहुनीलवर्णे  
-निद्रासि नैवहि दिवानिशमुद्रमान्धा ।  
-देवस्य तस्य शकटासुरमर्दनस्य  
-त्वं किं कृपागुणजिता हृदि कर्शिताऽसि ॥  
-T३०.
+[[कु !|कुल्ये !]] निशेव सततं बहु-नील-वर्णा  
+[[निद्रिसि|निद्रासि]] नैव हि दिवानिशम् [[उद्र मान्या|उद्भ्रमान्धा]] ।  
+देवस्य तस्य शकटासुर-मर्दनस्य  
+त्वं किं कृपा-गुण-जिता हृदि [[कर्शितारिसि|कर्शितासि]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -196,13 +194,109 @@ Of the Lord who the (demon in the) rolling wheel shattered?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ इरुर्ळि- अन्धकारद, तिणिवण्ण-निबिडवाद (कप्पु बण्ण वुळ्ळ, मा- दॊड्डदाद, नी‌-नीरु, कये-कन्दकवे ! पोय्- अधिकवागि, मरळ् उ-भायम्पडॆदु, इराष्ऱ्ऱकल् -रात्रिय हगलू, तुलुम्-मुगिदाग्यू नीत-नीनु निद्रॆ माडुवु दिल्ल आल्-आदुदरिन्द उरुळु - सुत्तितिरुगुत्तिरुव शकट- गाडियन्नु (शकटासुरनन्नु ), उदैत्त-(कालिनिन्द ऒद्दु चूर माडिद, पॆरुमानार्-स्वामिय, अरुर्ळि-कृपागुणदल्लि उण्टाद, पॆरुन याट्-अपारवाद आशॆयि०द, आन्नु (अदरल्लि मग्ननागि, नोन्साय -नोवु (व्यसन) पट्टॆयो ?
+प्र॥ इरुर्ळि - अन्धकारद, तिणिवण्ण - निबिडवाद (कप्पु बण्णवुळ्ळ), मा - दॊड्डदाद, नी‌ - [[नीरु कये|नीर् कऴिये]] - कन्दकवे ! पोय् - अधिकवागि, मरळ् उ - [[भायम्पडॆदु|भ्रमम्पडॆदु]], इराष्ऱ्ऱकल् - रात्रियू हगलू, तुलुम् - मुगिदाग्यू, [[नीत|नी तुञ्जायाल्]] - नीनु निद्रॆ माडुवुदिल्ल; आल् - आदुदरिन्द, उरुळु - सुत्तितिरुगुत्तिरुव, शकट - गाडियन्नु (शकटासुरनन्नु), उदैत्त - (कालिनिन्द ऒद्दु [[चूर|चूरु]] माडिद), पॆरुमानार् - स्वामिय, अरुर्ळि - कृपा-गुणदल्लि उण्टाद, पॆरुन याट् - अपारवाद [[आशॆयि०द|आशॆयिन्द]], आन्नु - (अदरल्लि मग्ननागि), नोन्साय - नोवु (व्यसन) पट्टॆयो ?
 
-ता। ऎळ्ळॆ कन्नकवे ! । कालुवॆये 1) नीनु इरुळिनन्तॆ अत्यन निलवागि काइ रात्रि. ह निद्रॆयिल्लदॆ हरियुत्तले ह इद्दीयॆ. ई निन्नॆ भानन्नु नोडिदरॆ नीनू कूड (नन्नन्तॆये) शकटासुरमर्दननाद नरन कृपागुणदल्लि उण्टाद आशासमुद्र दल्लि मुळुगि वुट्टिरुवन्तॆये काणुत्तदॆयल्लवॆ ऎन्दु
+[[P125]]
+
+[[ता।|ता॥]] [[ऎळ्ळॆ|ऎलै]] [[कन्नकवे ! । कालुवॆये 1)|कन्दकवे ! (कालुवॆये !)]] नीनु इरुळिनन्तॆ [[अत्यन निलवागि|अत्यन्त नीलवागि]] [[काइ|??]] रात्रि-हगलु निद्रॆयिल्लदॆ हरियुत्तले इद्दीयॆ. ई [[निन्नॆ भानन्नु|निन्न भाववन्नु]] नोडिदरॆ नीनू कूड (नन्नन्तॆये) शकटासुर-मर्दननाद नरन कृपा-गुणदल्लि उण्टाद आशा-समुद्रदल्लि मुळुगि [[वुट्टिरुवन्तॆये|??]] काणुत्तदॆयल्लवॆ ऎन्दु [[भारवु.|भाववु.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī gropes her way through, in darkness, and not being able to distinguish land from water, comes to a channel discharging lots of water and making plenty of noise in the process. She thinks that the channel is also lamenting its separation from Lord Kṛṣṇa, who destroyed Śakaṭāsura and whose grace it pines for.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इरुळिऩ् तिणिवण्णम् मानीर्क्कऴिये! पोय्  
+मरुळुऱ्ऱिराप्पकल् तुञ्चिलुम् नी तुञ्चायाल्  
+उरुळुम् चकटमुतैत्त पॆरुमाऩार्  
+अरुळिऩ् पॆरुनचैयाल् आऴान्तु नॊन्ताये.  
+
+iruLin tiNi vaNNam mA nIr kazhiyE! pOi maruLuRRu irAp pagal tu'ncilum nI tu'ncAyAl uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE.
+
+iruLin tiNi vaNNam mA nIr kazhiyE! irAp pagal tu'ncilum pOi maruL uRRu nI tu'ncAyAl, uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE – Oh deep backwaters of the Ocean that look even darker and deeper than the dark black night! Even though days and nights are rolling by, you are completely disoriented, and you are not able to sleep. I think you are deeply hurt because of your unfructified desire for union with Him who destroyed the asura in the form of the wheel when the asura came to destroy Him, by just kicking the asura. svAmi deshikan describes the gist of this pAsuram through the words 'vi-saMj~nI karaNAt' - depriving the devotee of the ability to continue with subsequent activities (saMj~nA - consciousness, knowledge, understanding; vi-saMj~nI karaNam - depriving the person of the knowledge or understanding to function in a coordinated way) - maruLuRRu irAp pagal tu'njilum nI tu'ncAyAl.
+
+shrI Ve'nkaTeshAcArya explains this as 'onRum teriyAda paDi madi mayakkattai uNDAkkugaiyAlum' - He causes a state where the mind is totally disoriented and can't understand anything (like that of a mad person).
+
+Imagine the backwaters being constantly bombarded by the flowing waters back and forth from the ocean, and never being able to settle down in peace for even a moment! That is the state of [[P18]] the mind of the devotee when separated from BhagavAn, as conveyed by AzhvAr in this pAsuram - vi-saMj~nI karaNam - leading to a state of complete disorientation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, not knowing the difference between land and water due to darkness, parAnkusa nAyaki reaches a salt-pan (where sea-salt is prepared) and asks it “did you also become flattened and are suffering for showing attachment towards emperumAn like me?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkusa nAyaki sorrowfully asks a salt-pan “did you become attached towards emperumAn‘s compassion?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – Retracting from the darkness, parAnkusa nAyaki walked aimlessly and reached a salt-pan, which too is dark and walked in to it. Seeing it overflowing like those who cross the boundaries and send messages to their beloved, she asks “Oh poor thing! Did you get captivated in krishNa’s act of killing sakatAsura?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iruLin – of the darkness  
+thiNi – dense  
+vaNNam – having the color  
+mA – big  
+nIr – having water  
+kazhiyE – Oh salt-pan!  
+pOy – very  
+maruL uRRu – bewildered  
+irAp pagal – during night and day  
+thunjilum – even if \[they\] end  
+nI – you  
+thunjAy – not sleeping  
+Al – thus  
+uruLum – rolling  
+sagadam – wheel  
+udhaiththa – kicked (with his lotus feet)  
+perumAnAr – great person’s  
+aruLin – quality of compassion  
+peru – big  
+nasaiyAl – attachment/desire  
+AzhAndhu – immersed  
+nondhAyE – feeling pain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh salt-pan that has huge water which resembles dense darkness! You look bewildered and are not sleeping even if night and day end (change). Thus, did you become captivated with the compassion of the great person (krishNa), who kicked the rolling wheel (sakatAsura) with his lotus feet, and did you feel pained?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- iruLin thiNi vaNNam – fearsome darkness; not darkness mixed with some light – after extracting all light and making it as dense as a diamond. It is also explained as – Oh salt-pan that has the color of dense darkness and lots of water!
+- *pOy maruL uRRu* – greatly bewildered. Your bewilderment matches that of those \[AzhwAr et al\] who are blessed with unblemished knowledge/devotion.
+- *irAp pagal* … –  Even time which is endless may end; but we are not sighting an end for your suffering.
+- *uruLum sagadam udhaiththa* – The wheel of  the same cart which was kept as protection for krishNa, being possessed by an asura, started rolling towards krishNa. Even his own mother was not there to protect him; angered by not having been nursed (out of such anger), krishNa kicked the wheel and killed the asura and thus gave the lord to the universe \[by protecting himself, he gave himself to us\]. Hoping that such upakAraka (great saviour), will also help his beloved.
+- *aruLin peru nasaiyAl* – \[our\] attachment is correspondingly greater with respect to \[his\] compassion.
+- *AzhAndhu nondhAyE* – did you become flattened by his compassion and thus feel pained \[due to separation from such compassionate emperumAn\]?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ ऊळिमुदल्वन् ऒरुवनेयॆन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५७ - ०९</summary>
 
 ऊळिमुदल्वन् ऒरुवनेयॆन्नुम् ऒरुवनुलगॆल्लाम्  
@@ -35,7 +34,7 @@ Do not forget him. He is in your body and soul.
 काल मॊदलाद ऎल्ला वस्तुगळिगू कारणनाद आदिदेवरु हिन्दॆ ऒब्बनेइद्दनॆन्दु वेदगळु हेळुत्तवॆ. (पतिरेकआसीत्) अवनिगॆ सरिसमरे इल्लदवनु. ऒन्दॊन्दु कल्पदल्लू लोकगळन्नु सृष्टिसि, रक्षिसि, कॊनॆगॆसंहरिसि, इदन्ने तन्नलीलॆयागि माडुत्तिरुववनु, समुद्रदन्तॆ गम्भीर वागिरुववनु नन्नॊडनॆ हीगॆ सेरिरुववनूआद स्वामिगॆकूड प्रियवागियू सुन्दरवागियू तम्पागियू इरुव तिरुमालिरुंशोलॆयन्नु नन्न मनवे, ऒन्दुघळिगॆयू कैबिडबेड. ई समृद्धि ऎल्लवू ननगॆ अदरिन्दले दॊरकिरुमदु. अदन्नु यावागलू नीनु अनुभविसुत्तिरु. ई अशाश्वतनाद शरीरदल्लिरुवागलू, नीनु निन्न आसॆयन्नु बिट्टुबिडु. आ शरीरदॊन्दिगॆ नन्नन्नु वैकुण्ठक्कॆ करॆदॊय्यबेड . अदू (शरीरद)प्राणम नाशवागि होगलि. तडॆयबेड हीगादरॆ मात्र नीनु चॆन्नागि बाळुत्तीय.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कालादेर् एक एवादिम इति विदितस् त्व् एक उत्पाद्य लोकान्
 सङ्कल्पाद् एव कल्पं प्रति दधद् अखिलान् संहरन् क्रीडतो मे ।
@@ -163,5 +162,135 @@ For my body and life and see that quickly they do wither.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the seventh song of this decad, the Āḻvār adored Mount Māliruñcōlai itself, as the one from which all that bliss, currently experienced by him, flows. For that very reason, the Āḻvār now advises his mind not to relax its grip on this mascot of a mountain. On hearing the Āḻvār’s address to his mind, the Lord would appear to have addressed Himself not to give up the Āḻvār’s body, as it was in this body, out of the vast succession of bodies occupied by him, down the ages, He was able to get hold of the Āḻvār. This naturally frightens the Āḻvār who is terribly keen on the quick dissipation and disseverence of his material body. The Āḻvār, therefore, prays unto the Lord that He should no longer desire his foul body but despise it, so as to bring about the early extinction of his body and the current span of life over here. One thing is quite clear from this, namely, the Āḻvār’s prolonged existence in this abode is not due to his sins (Prārabda Karma) but due to the Lord’s overwhelming love for the Āḻvār’s physical frame, making the Āḻvār plead, as above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Uzhi – all entities which are under the control of time  
+mudhalvan oruvanE – being the singular cause  
+ennum – as said in kAraNa vAkyams (statements which emphasise emperumAn being the cause) such as “*EkamEva*”  
+oruvan – being distinguished  
+ulagu ellAm – all worlds  
+Uzhi thORum – all times which are favourable for creation etc  
+than uLLE – in a small portion of his divine will  
+padaiththu – create  
+kAththu – protect  
+keduththu – annihilate  
+uzhalum – conducting these, having as routine  
+Azhi vaNNan – one who is unlimited  
+en ammAn – being my lord due to this apt relationship  
+am – being beautiful  
+thaN – invigorating  
+thirumAlirunjOlai – thirumAlirunjOlai  
+manamE – Oh heart!  
+udalum uyirum – our body, vital air etc are to be given up by us  
+manga – to be destroyed  
+ottu – go close and try to surrender unto;  
+kai vidEl – do not give it up until our task is accomplished;  
+vAzhi – you should live long by this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! To have our body, vital air etc, which are to be given up by us, destroyed, go close and surrender unto the beautiful, invigorating thirumAlirunjOlai which is the abode of my lord due to this apt relationship. He is the distinguished, singular cause for all entities which are under the control of time as said in kAraNa vAkyams such as “*EkamEva*“, who is unlimited and who routinely conducts creation, protection and annihilation of all worlds at all times which are favourable for creation etc, in a small portion of his divine will. Do not give it up until our task is accomplished. You should live long by this \[act of being surrendered unto the divine hill\]. Azhi vaNNan also indicates “he is the one with a divine form which is infinitely enjoyable”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Uzhi mudhalvan oruvanE ennum oruvan* – The one who is known as the cause of all the entities which are under the control of time, as said in thaiththirIya upanishath “*sadhEva sOmya idham agra AsIth*” (dear child! There was only sath in the beginning \[during *srushti*, creation\]). One who takes and places all the effectual entities, when all of those were annihilated, on himself, is now coming and residing in my body. In the causal state, he remains the reason for the existence of all chith and achith; such emperumAn is depending upon me for his existence.
+
+When asked “If he ensures their existence in the causal state, will those entities manage themselves subsequently?” AzhwAr says,
+
+- *ulagu ellAm …* – After giving name and form \[for these entities, as part of creation\], will they manage themselves? With this, it is explained that \[similarly\] emperumAn cannot sustain himself without AzhwAr at all times. Just as all the entities cannot sustain themselves during dangers such as deluge etc, emperumAn cannot sustain himself without AzhwAr.
+- *Azhi vaNNan* – Implies that he is profound by nature; also explained as, one who rescued me from the deluge of samsAram, by showing his ocean-like invigorating form.
+- *am thaN thirumAlirunjOlai* – The abode which is beautiful and invigorating even for such emperumAn.
+- *vAzhi manamE kai vidEl* – Oh heart! Let this opulence remain forever for you. This thirumalai is the cause for his overwhelming desire towards us. AzhwAr tells his divine heart not to give up thirumAlirunjOlai, ever. emperumAn tells his divine heart “We got AzhwAr in this divine body of his; so you also don’t give it up”; AzhwAr is forcing emperumAn “Oh benefactor! You cannot say that; you should give it \[my body\] up”.
+- *udalum uyirum mangavottu* – You should agree for my body and vital air to be destroyed. This is not to be pursued as this thirumalai; this should be verily given up; you should agree for them to be destroyed. As AzhwAr is saying “mangavottu”, it appears that AzhwAr’s presence in samsAram is not due to the remainder of prArabdha karma (the accumulated karma which has to be exhausted before ascending to paramapadham), but is due to bhagavath abhiprAyam (bhagavAn’s wish). It highlights that AzhwAr remained here since ISvara held on to AzhwAr’s body without leaving it; he said in thiruvAimozhi 10.7.4 “*udalam kaividAn*” (he is not abandoning my body).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
+
+*Uzhi mudhalvan oruvanE ennum oruvan ulagellAm*  
+*Uzhi thORum than uLLE padaiththuk kAththuk keduththuzhalum  
+Azhi vaNNan en ammAn andhaN thirumAlirunjOlai  
+vAzhi manamE! kai vidEl udalum uyirum mangavottE*
+
+Oh heart! To have our body, vital air etc, which are to be given up by us, destroyed, go close and surrender unto the beautiful, invigorating thirumAlirunjOlai which is the abode of my lord due to this apt relationship. He is the distinguished, singular cause for all entities which are under the control of time as said in kAraNa vAkyams such as “*EkamEva*“, who is unlimited and who routinely conducts creation, protection and annihilation of all worlds at all times which are favourable for creation etc, in a small portion of his divine will. Do not give it up until our task is accomplished. You should live long by this \[act of being surrendered unto the divine hill\]. Azhi vaNNan also indicates “he is the one with a divine form which is infinitely enjoyable”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। जगत् स्रुष्टि मुदलियवऱ्ऱुक्कुक् कारणमाऩ सर्वेच्वरऩ् तम्मुडैय सरीरम् मुदलियवऱ्ऱै विरुम्बियदैक् कण्डु, अत्तै अवऩ् विडुम्बडिक्कु, तऩ् तिरुवुळ्ळत्तैक् कुऱित्तु “अवऩ् ऎऴुन्दरुळि इरुक्कुम् तिरुमलैयै विडामल् वणङ्गु” ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
+
+*ऊऴि मुदल्वऩ् ऒरुवऩे ऎऩ्ऩुम् ऒरुवऩ् उलगॆल्लाम्*  
+*ऊऴि तोऱुम् तऩ् उळ्ळे पडैत्तुक् कात्तुक् कॆडुत्तुऴलुम्*  
+*आऴि वण्णऩ् ऎऩ् अम्माऩ् अन्दण् तिरुमालिरुञ्जोलै*  
+*वाऴि मऩमे! कै विडेल् उडलुम् उयिरुम् मङ्गवॊट्टे*
+
+कालत्तुक्कु उट्पट्ट ऎल्लाप् पॊरुळ्गळुक्कुम् तऩिक् कारणऩ् ऎऩ्ऱु सॊल्लप्पट्ट, तऩित्तुवम् वाय्न्दवऩाय्, ऎल्ला लोगङ्गळैयुम् ऎल्लाक् कालत्तिलुम् तऩ् सङ्गल्बत्तिऩ् सिऱु पगुदिक्कुळ् पडैत्तु, कात्तु, अऴित्तु, इदुवे तॊऴिलागच् चॆय्युम् ऎल्लैगाणमुडियाद तऩ्मैयै उडैयवऩाय् इन्द उऱवाले ऎऩक्कु स्वामियाऩवऩिऩ् अऴगिय कुळिर्न्द तिरुमालिरुञ्जोलैयै, मऩमे! नमक्कु त्याज्यमाऩ तेहम् प्राणऩ् मुदलियवै मङ्गुम्बडि, नॆरुङ्गि अडैयप्पाराय्। इदै अवऩ् नम् कार्यम् सॆय्दु मुडिक्कुंवरै कैविडादे। इत्ताले नी वाऴ्च्चियडैय वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम्-  
+आळ्वाररु तम्म दिव्य हृदयक्कॆ हेळुत्तारॆ, “नमगॆ ऎल्ला रीतिय संपत्तू तिरुमलैनिंद दॊरकिदॆ. आद्दरिंद इल्लिंद होगुवुदु बेड.” ऎंदु मत्तु ऎंपॆरुमानर तम्मन्नु देह समेतवागि तिरुनाडिगॆ(परमपदक्कॆ) करॆदॊय्यलु इरुव आसॆयन्नु तिळिदु ऎंपॆरुमानरिगॆ हेळुत्तारॆ, “नीनु ई देहवन्नु इल्लिये विसर्जिसि अदन्नु तॊरॆदु नन्नन्नु परमपदक्कॆ करॆदॊय्यबेकु” ऎंदु हेळुत्तारॆ.  
+  
+**ऊऴि मुदल्वनॊरुवने ऎन्नुम् ऒरुवन् उलगॆल्लाम्,  
+ऊऴिदोऱुम् तन्नुळ्ळे पडैत्तु क्कात्तु क्कॆडुत्तुऴलुम्,  
+आऴिवण्णन् ऎन्नम्मान् अन्दण् तिरुमालिरुञ्जोलै ,  
+वाऴि मनमे कैविडेल् उडलुम् उयिरुम् मङ्ग ऒट्टे ॥**  
+  
+ओह्! हृदयवे ! नम्म देह, प्राण वायु मुंतादुवुगळु नश्वरवाद वस्तुगळु. अवुगळन्नु बिट्टु, उत्साह भरितवाद सुंदर तिरुमालिरुंचोलैगॆ बंदु सेरबेकु. अदु नन्न स्वामिय सरियाद संबंध हॊंदिरुव नॆलॆयागिदॆ. अवनु विशिष्टवाद एकमेव कारणनु ई कालद नियंत्रणदल्लिरुव समस्त सृष्टिगॆ. अदन्नु ‘कारण वाक्यम्’ नल्लि हेळिरुव हागॆ अवनु ‘एकमेव’ नागिरुवनु. अवनु अपरिमितनागि, ऎल्ला लोकगळन्नु दैनंदिन सृष्टिकर्तनु, रक्षकनु, पोषकनु मत्तु नाशमाडुववनु. अवनु तन्न दिव्य इच्छॆय ऒंदु सण्ण भागदिंद इदन्नु पूरैसुवनु. निन्न आसॆयु तीरुववरॆगॆ बिडबेड. इंतह दिव्यवाद बॆट्टक्कॆ शरणुहॊंदि अनेक वर्षगळ काल बदुकु. ‘आऴि वण्णन् ‘ ऎंदरॆ ‘अवन दिव्य रूप अपरिमितवागि आनंदभरितवादुदु’ ऎंदु अर्थ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** “तिरुमल द्वारा मनकि ई संपद अंता फलिंचिनदि; अंदुवल्ल, ई तिरुमलनि वदलकूडदु” अनि आळ्वारु तम दिव्य हृदयंतो चॆप्पुकुंटुन्नारु; आळ्वारिनि तन देहमुतो सहा परमपदानिकि तीसुकॆळ्लालने भगवानुडि कोरिकनु चूसिन आळ्वारु “त्यजिंच बडवलसिन ई शरीरान्नि तॊलगिंचि नन्नु परमपदानिकि नीवु तीसुकु वॆळ्लालि”, अनि आळ्वारु भगवानुडि प्रार्थिस्तुन्नारु.
+
+ऊळि मुदल्वन्‌ ऒरुवने ऎन्नुं ऒरुवन्‌ उलगॆल्लां  
+ऊळि दोऱुं तन्नुळ्ळे पडैत्तु  कात्तु क्कॆडुत्तुळलुं  
+आळि वण्णन्‌ ऎन्‌ अम्मान्‌  अंदण्‌ तिरुमालिरुंजोलै  
+वाळि मनमे! कै विडेल्‌ उडलुं उयिरुं मंगवॊट्टे
+
+ओ हृदयमा! मनमु ऒकनाडु वदलिवेसे मन ई शरीरमु, प्राणाधार वायुवु नश्वरमैय्ये लोपल, शक्तिनि कलुगजेयु. अंदमैन तिरुमालिरुंजोलैलो निवासुडै उंटुन्न मन नित्य संबंधि अयिन भगवानुडिकि दग्गरगा वॆळ्लि शरणागतुलै पोवालि.  “ऎकमेवा” अन्न कारण वाक्यमुललो चॆप्पिनट्लुगा, समय नियंत्रणलो उन्न अन्नि तत्वालकु अशिष्थ एकैक कारणभूतुडु अतडु; अनंतुडैन अतडु तन नित्यकृत्यमुगा तन दिव्य संकल्पमुतो  अन्नि कालाललो समस्थ लोकाल सृष्टि, लय, स्थितुलनु निर्वहिस्तू उंटारु. मन कार्यमु संपूर्णमैय्ये वरकु आतडिनि वदिपॆट्टवद्दु. मीरु ई दिव्य कॊंडकु शरणागति चेयुट द्वारा दीर्घ कालं जीविंचालि. “‘आळि वण्णन्’ कूडा  अनंतमैन परमानंदान्नि कलुगजेयुनदि अतडि दिव्य स्वरूपमु” अनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

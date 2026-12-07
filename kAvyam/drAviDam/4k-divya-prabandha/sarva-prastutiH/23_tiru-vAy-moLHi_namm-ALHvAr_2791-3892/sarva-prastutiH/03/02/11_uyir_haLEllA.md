@@ -1,7 +1,6 @@
 +++
 title = "११ उयिर् हळॆल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३४ - ११</summary>
 
 उयिर्ग ळॆल्ला उलगमु मुडैयवऩै,  
@@ -35,7 +34,7 @@ because that will remove the suffering that the senses give:
 ऎल्ला जीवरुगळन्नू लोकगळन्नू उळ्ळवनन्नु, कोगिलॆगळु तुम्बिरुव उपवनगळुळ्ळ सुन्दरवाद कुरुहूरिन शठगोपनु \(नम्माळ्वाररु\) दोषरहितवाद मातुगळिन्दलू गानमाधुर्यदिन्दलू कूडिद साविरपाशुरमालॆयल्लि ई हत्तु पाशुरगळु जीवद मेलणमांसदिन्द कूडिद देहवन्नु नाशगॊळिसुत्तदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वात्माखिल-लोक-शेषि-विषये **व्याप्तैः** परं कोकिलैः  
 आरामैर् **निबिडां** सु-रम्य-कुरुकां +++(←)+++ **शास्त्रा** शठारातिना ।  
@@ -45,9 +44,10 @@ because that will remove the suffering that the senses give:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-लोकानामपि चात्मनामधिपतिं श्रीशं हरिं कोकिलै- राक्रान्ते कुरुकापुरे तरुगणैश्चेतोहरे संवसन् । स्तोतुं चाह सहस्रसूक्तिसरणिं गेयां शठारिर्मुनि- स्तत्रेदं दशकं तनोति जगतां मुक्तिं वपुः पाशतः ॥  
-द्वितीयशतकम्  
-अथ तृतीयशतके
+लोकानाम् अपि चात्मनाम् अधिपतिं श्रीशं हरिं [[कोकि|कोकिलैर्]]  
+[[राकान करकापुरे तरुगतॊहरे संवर्स|आक्रान्ते कुरुकापुरे तरु-गणैश् चेतो-हरे संवसन्]] ।  
+[[सोतुं|स्तोतुं]] चाह सहस्र-सूक्ति-सरणिं गेयां [[तठारिर्मुनि|शठारिर् मुनिस्]]  
+[[सदं|तत्रेदं]] दशकं तनोति जगतां मुक्तिं वपुः-पाशतः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -260,25 +260,11 @@ Will rid (the chanters) of their fleshy shackles.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति ऎल्ला उयिक – सकलात्मवर्षगळन्नू, ऎल्ला उलक मुम्-सकललोकगळन्नू, उडैयवनै पडॆदिरुव सर्वॆश्वरनन्नु कुरितु, कुयिकॊळ्-कोकिलॆगळुळ्ळ, शोलॆ-वनगळिन्द कूडिद, र्तॆ- रम्यवाद, कुरुकूर् - कुरुकापुरिय निर्वाहकराद, शडकॊर्प नमा 
+**[[प्रति|प्र॥]]** ऎल्ला उयिक – [[सकलात्मवर्षगळन्नू|सकलात्म-वर्गगळन्नू]], ऎल्ला उलकमुम् - सकल-लोकगळन्नू, उडैयवनै - पडॆदिरुव सर्वेश्वरनन्नु कुरितु, कुयिकॊळ् - कोकिलॆगळुळ्ळ, शोलॆ - वनगळिन्द कूडिद, र्तॆ - रम्यवाद, कुरुकूर् - कुरुकापुरिय निर्वाहकराद, [[शडकॊर्प नमा रिन्द|शडकोर्प-नम्माऴ्वारिन्द]] रचितवाद, शॆयिरिल् - शब्द-दोषविल्लद, रॊल् - सूक्तिगळुळ्ळ, इश्चि मालै - गान-मालॆयाद, आयिरत्तु - सहस्र-पद्य-मालॆयॊळु, इप्पत्तुम् - ई दशकवु, उयिर्रिमेलॆ – आत्मनिगॆ उण्टाद बन्ध-रूपवाद, ऊ९ आक्कॆ इडै - मांसादि-मयवाद शरीरद दॆसॆयिन्द, ऒऎक्कुम् - ([[बन्न|बन्ध]]) निवृत्तियन्नुण्टुमाडुवुदु.
 
-रिन्द रचितवाद, शॆयिरिल्-शब्ददोषविल्लद, रॊल् - सूक्ति गळुळ्ळ, इश्चि मालै-गान मालॆयाद, आयिरत्तु- सहस्र पद्यमालॆ यॊळु, इप्पत्तु म् ई दशकवु, उयिर्रिमेलॆ – आत्मनिगॆ उण्टाद बन्धरूपवाद, ऊ९ आक्कॆ इडै-मांसादिमयवाद शरीरद दॆसॆ यिन्द, ऒऎक्कुम्-(बन्न) निवृत्तियन्नुण्टुमाडुवुदु. 
--(11ρ-24-x) 
-लोकानामपि चात्मनामधिपतिं श्रीशं हरिं कोकि राकान करकापुरे तरुगतॊहरे संवर्स । सोतुं चाह सहस्रसूक्ति सरणिं गेयां तठारिर्मुनि सदं दशकं तनोति जगतां मुक्तिं वपुःपाशतः ॥ 
-254 
-तृतीय शतक,
+[[P254]]
 
-ता॥ (ई दशकद पठनफलवन्नु सूचिसुत्तारॆ.) सकलात्मवर्ग गळन्नू सकललोकगळन्नू सृष्टिमाडिद सर्वॆश्वरनन्नु स्तुतिसुवुद क्कागि श्री कुरुकापुरीश्वरराद श्री शठारिमुनिवररिन्द विरचितवाद दिव्यगानरूपवाद सहस्रपद्यमालॆयॊळु ई दशकवु जीवात्मनिगॆ शरीरसमृ'दिन्द उण्टाद बण्णवन्नु निवारणमाडुवुदु ऎन्दु फलश्रुति. 
-( द्र-उ-सं ॥)- 
-सङ्खचित करणस्स हरिं यथेष्टं 
-भु न चाहविति भिन्नमति शृरारिः । आश्वासितश्च हरिणा स्वमहत्तव भोगेश्व क्तिरिति तत्कथितं द्वितीये ॥ 
-( द्र--ता-र 11) 
-भ्रष्ट काना च लोर्का हृतधरणिभरो 
-७नन्य भोगं 
-युग्य 
-द्यलरूपो निरवधिरसदस्वाङ्घिरध्यक्ष मूर्ति8 । नित्योपास्यपादो निखिलवसुमतीगोपनसाङ्घि वृत्ति- र्मुष्णनर्ति प्रतीत्या यनुपरवशतां प्रक्षि लोकैकनाथः॥ (ई द्वितीयदशकद सारांश.)- 
-ई ऎरडनॆय दशकदल्लि-श्री शतारिमुनिवररु तम्म करणशैथिल्य दिन्द भगवदनुभवयोग्यतॆयु इल्लवॆन्दु चिन्नाक्रान्यरागि, याव अवतारगळल्लियू हिन्दॆ तावु आश्रयिसलिल्लवॆन्दु बिन्नरागि निराशरादु दन्नु नोडि, शेषाद्रियल्लि इवरिगॆ तानु सेवनॆन्दु भगवननु तिळि सलु, इवरु कण्णिनिन्द दर्शन माडि सन्नुष्टरागुत्तारॆन्दु तात्परवु सूचिसल्पट्टिदॆ. 
-तृतीय दशक.
+**ता॥** (ई दशकद पठन-फलवन्नु सूचिसुत्तारॆ.) [[सकलात्मवर्ग गळन्नू|सकलात्म-वर्गगळन्नू]] सकल-लोकगळन्नू सृष्टि-माडिद सर्वेश्वरनन्नु स्तुतिसुवुदक्कागि श्री-कुरुकापुरीश्वरराद श्री-[[शठारिमुनिवररिन्द|शठारि-मुनिवररिन्द]] विरचितवाद दिव्य-गान-रूपवाद सहस्र-पद्य-मालॆयॊळु ई दशकवु जीवात्मनिगॆ [[शरीरसमृ'दिन्द|शरीर-सम्बन्धदिन्द]] उण्टाद [[बण्णवन्नु|बन्धवन्नु]] निवारणमाडुवुदु ऎन्दु फल-श्रुति.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -286,5 +272,105 @@ Will rid (the chanters) of their fleshy shackles.
 \(i\) The Āḻvār invests the Lord and the surroundings with his own feelings. Now that he has been put back on his feet, he sees in the Lord a special aura, and His ownership of all things and souls now becomes more pronounced, with the resuscitation of the Āḻvār himself.
 
 \(ii\) Kurukūr is described, in this song, as a lovely place abounding in orchards, where koels sing merrily. When the Āḻvār was sunk in dejection due to separation from the Lord, the Koels had also lapsed into silence. Now that the Āḻvār is happy, these birds also sing sweet strains, as before.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says that those who learn this decad would not suffer like him and would be freed from bondage.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the elimination of bodily connection that he desired for, as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says that this decad will cut off the bodily connection for those who practice it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ellA uyirgaL – all living beings  
+ellA ulagamum – all worlds  
+udaiyavanai – one who owns  
+kuyil koL – having cuckoos  
+sOlai – having gardens  
+then – beautiful  
+kurugUrch chatakOpan – mercifully spoken by nammAzhwAr who is the leader of AzhwArthirunagari  
+seyir – poetic defects  
+il – without  
+sol – having words  
+isai – with music/tune  
+mAlai – having garland  
+AyiraththuL – among the thousand  
+ippaththum – this decad  
+uyirin mEl – that which is unnatural and cause of bondage for the AthmA  
+Un Akkai idai – from the body which is made of flesh etc  
+ozhivikkum – will free
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwArthirunagari is the place that has gardens that have cuckoos in them; nammAzhwAr who is the leader of such AzhwArthirunagari mercifully spoke about the one who owns all living beings and worlds, with words that have no poetic defects and music/tune in a garland of thousand pAsurams; among such thousand pAsurams, this decad will free the AthmA from the \[material\] body which is unnatural, cause of bondage for the AthmA and made of flesh etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+AzhwAr said “*nilaip peRRu en nenjam peRRadhu nIduyir*” (My broken heart became stable and my AthmA became permanent) when emperumAn appeared in front of him to relieve him from all his sorrows; But looking at emperumAn’s face, it looked like, it was his AthmA that became permanent \[after satisfying nammAzhwAr\].
+
+- *uyirgaL* … – Only after AzhwAr sustaining himself, emperumAn became the owner of all worlds and living beings; emperumAn would have only lost AzhwAr; but AzhwAr would have lost emperumAn who is the owner of both spiritual and material realms. Even if one part is lost, he becomes incomplete. Thus, only after having AzhwAr, his lordship/supremacy acquired completeness.
+- *kuyil* … – After the prakAri (bhagavAn – object) survives, nammAzhwAr who is the prakArabhUthar (AthmA – a form, mode, attribute) survives, Azhwarthirunagari too survives, the gardens that are present there also survive,  the joyful sounds of the birds that live in those gardens are heard. It happened as said in SrI rAmAyaNam yudhdha kANdam 127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (SrI rAma requests bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on our way, let the trees blossom even during non-season and give us fruits and honey-giving-flowers).
+- *seyir il sol* … – A literary garland made of words and tunes without any defect. These words are not focussed on suggesting us to tactfully work with the bodily connection or continue to lead the life conveniently even when don’t achieve bhagavAn. If the actions don’t match “*engu inith thalaip peyvan*“, that will be a defect.
+
+When asked “What does this decad do?”,
+
+- *uyirin mE Unidai Akkai ozhivikkumE* – Like a prince and hunter were placed together \[when a prince gets lost in the forest and a hunter picks him up and raises him, they develop a bondage, though it is unnatural and when the king finds out about the prince, he will someday reinstate him as the prince, breaking the bondage between the hunter and prince\], AthmA which is eternal, having gyAnam (knowledge) and Anandham (bliss) as its identity and being subservient to Iswara and achith which constantly changes are together bonded by avidhyA (ignorance) etc; Such ignorance will be eradicated along with its traces. It is not that, AzhwAr still has igorance and it will be removed now. When he says “*pollA Akkaiyin puNarvinai aRukkalaRA*“, it is due to the repeated remembrance of the dangers of this material realm; when AzhwAr said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*“, Iswaran decided to remove all his hurdles. Still, there should be some result for his crying out; for that, it is explained that the hurdles of those who are related to AzhwAr will be removed.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr said “How will I reach you after using the senses you gave me in causing disaster to myself?”.
+- In the second pAsuram, he said “When will I reach your highness after eliminating these sins that have surrounded me?”.
+- In the third pAsuram, he said “It is not possible to eliminate the sins myself after myself surrounding me with those sins with the senses you have given me. So, you have to find a means that I dont’t know, but you know and tell me that”.
+- In the fourth pAsuram, he said “You have to eliminate my attachment towards lowly aspects which are different from you and you have to bring me glories by being attached to your divine feet”.
+- In the fifth pAsuram,  he said “if you were not going to do that \[uplift me\], why did you reveal your greatness to me?”.
+- In the sixth pAsuram, he said “what is so great about creating the AthmA \[i.e., giving it body and senses\]? now, you have to bestow the qualities \[that are required to reach you\]”.
+- In the seventh pAsuram, he said “What is the use of blaming him without knowing our own position?”.
+- In the eighth pAsuram, he said “Have I engaged in any great means to cry out for you like this?”.
+- In the ninth pAsuram,  AzhwAr said “How am I going to achieve him after missing him during thraivikrama incident \[where he touched everyone’s head with his divine feet\]?”.
+- In the tenth pAsuram, at that stage, emperumAn manifests himself in front of AzhwAr and sustains him.
+- In the end, he explains the result and concludes the decad.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ कॊळुन्दुवानवर्गळ्कु\\! ऎन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७१ - ०८</summary>
 
 कॊळुन्दुवानवर्गळ्कु\! ऎन्नुम् कुन्रेन्दि क्कोनिरैकात्तवन् \!  
@@ -17,7 +16,7 @@ title = "०८ कॊळुन्दुवानवर्गळ्कु\\! ऎ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पल्लव ! दिविषदाम् इति वदति पर्वतं धृत्वा गोसमूहं रक्षितव- निति वदति, रोदिति प्रणमति प्राणो यथा ऽनलः स्यात् तथा दीर्घं निःश्वसित्य् अञ्जनवर्णेति वदति । उत्थायोपर्य् अवलोक्य निर्निमेषा तिष्ठति कथं [[वाडवलोकयामीति|वा ऽवलोकयामीति]] वदति सुन्दर-विस्तृत-जल-परिवृत-श्रीरङ्ग-वासिन् किं कुर्या मम लक्ष्म्याः ॥ ८ ॥
 </details>
@@ -43,7 +42,7 @@ what should I do for my lovely daughter?”
 “वैकुण्ठदल्लिद्दु, अल्लिरुववरिगॆ नायकनन्तॆ किरीटप्रायनागि अवरिगॆ बेकादुदन्नॆल्ला कॊडुववनागि इरुव नीनु गोपगोपियर वंशदल्लि अवतरिसि, इन्द्रन कोपदिन्द सुरिद धारा कार मळॆयिन्द गोपगोपियरन्नू, अवर गो समूहवन्नू गोवर्धनऎम्ब ऒन्दु बॆट्टवन्नु ऎत्तिहिडिदु रक्षिसिदॆयल्लवे? इदरिन्द निनगेनादरू प्रयोजनवागुमदॆन्दु माडिदॆया? करुणॆ यिन्दल्लवे नीनिदन्नु माडिदॆ? आ करुणॆ ईग ऎल्लि होयितु? आ करुणॆगॆ नानु पात्रळल्लवे? ऎन्दुकेळुत्ताळॆ. नन्नमगळु. नीनु बारदिरुमदरिन्द मत्तॆ अळुत्ताळॆ. ऒळगिरुव आत्मनु बॆन्दु होगुवन्तॆ बिसियाद निट्टुसिरुबिडुत्तिद्दाळॆ. काडिगॆयन्थ श्यामलवर्णद निन्न दिव्यरूपवन्नु तोरि अनुग्रहिसु.” ऎन्नुत्तिद्दाळॆ. हीगॆ दुःखदिन्द इवळु निन्नन्नु करॆयुमदन्नु केळियू, नीनु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सूरि-श्रेष्ठेति वक्ति क्षिति-धर-धरणाद् गो-गण-त्रेति [[वक्त-|वक्त्य् आ-]]
 [[यारोदित्यानम्य|रोदित्य् आनम्य]] सोष्णं श्वसिति दव-समात्माञ्जनाभेति वक्ति ।
@@ -101,13 +100,13 @@ How and where indeed she could for you look.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अस्या उपर्युपर्य् आगच्छतां व्याधीनां निवृत्तये ऽहं किं कुर्याम् इत्य् आह !
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 पल्लव-दिविषदाम् इति वदति — नित्यसूरीणां शिरोभूतेति वदति । अथवा, तेषां मूलभूतानां [^2_8_1] स्वयं पल्लवभूतेति वदति ।
 
@@ -146,7 +145,7 @@ How and where indeed she could for you look.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे नाथ ! इस पुत्री की उत्तरोत्तर बढ़ने वाली व्याधियों को हटाने के लिये मैं क्या करूँ ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -220,5 +219,158 @@ How and where indeed she could for you look.
 \(ii\) The mother suggests that the Lord should be inseparably attached to her daughter even as Tirumakaḷ (Mahālakṣmī) inheres in His chest always, brooking no separation;
 
 \(iii\) Not sighting the Lord in the direction she looks up, the Nāyakī would turn behind in the fond hope that He might take her by surpirse, and embrace her from behind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki’s mother says “How will I remedy the sufferings which keep coming at my daughter?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavargatku – for the nithyasUris  
+kozhundhu – being the head  
+ennum – says;
+
+(appearing with that supremacy for the protection of his devotees)  
+kunRu – hill  
+Endhi – effortlessly lifted  
+kOnirai – cows  
+kAththavan – Oh one who performed the super-human task and protected!  
+ennum – says;
+
+(as such protection did not materialise for self)  
+azhum – remains with teary eyes like those who are immersed in devotion;  
+thozhum – performs anjali like a surrendered person;
+
+(as both acts do not lead to success)  
+Avi – the soul which cannot be burnt  
+anal – to be burnt  
+vev – hot  
+uyirkkum – breathes;  
+anjana vaNNanE – Oh one who is having dark-coloured form which caused anguish!  
+ennum – says;
+
+(thinking that he will arrive hearing this voice)  
+mEl – up  
+ezhundhu – rise  
+nOkki – see  
+imaippilaL – without blinking the eyes  
+irukkum – remains;  
+enganE – how  
+nOkkugEn – will I see?  
+ennum – says;  
+sezhu – beautiful  
+thadam – vast  
+punal – water  
+sUzh – surrounded  
+thiruvarangaththAy – Oh one who is residing in kOyil (SrIrangam)!  
+en – my  
+thirumagatku – daughter who is comparable to lakshmi  
+en – what  
+seygEn – shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter says “he is the head of nithyasUris”; she says “Oh one who performed the super-human task to protect the cows by lifting the hill!” She remains with teary eyes like those who are immersed in devotion; she  performs anjali like a surrendered person; she breathes hot to burn the soul which cannot be burnt; she says “Oh one who is having dark-coloured form which caused anguish!” She rises up to see \[him\] and remains without blinking; she says “How will I see?” Oh one who is residing in kOyil (SrIrangam) which is surrounded by the beautiful, vast water body! What shall I do to my daughter who is comparable to lakshmi? Can I control her love which causes the suffering? Or can I make you who are not arriving, to arrive? Implies that both are impossible.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kozhundhu vAnavaragatku ennum* – She says “Oh one who is the head of nithyasUris!”. Alternative explanation – She says “nithyasUris are the root and he is the shoot” (i.e. sustaining himself by them).
+- *kunREndhi* – Do we have to search for his activities in other worlds? Did he not help the cows and the cowherd men who are like cows? She says “Am I losing him due to his lack of supremacy or simplicity?”
+- *azhum* – Can you who lifted the hill to stop the rain, not stop this rain \[of tears\]? Can you not stop these tears, as explained as in sthOthra rathnam 49 “*bahudhA santhatha dhu:khavarshiNi*” (pouring down sorrows continuously in many ways)?
+- *azhum* – she is doing what children would do; also, she is doing what friends would do.
+- *thozhum* – she is doing what is done by those who have no other refuge; also, she is doing what is done by those who have knowledge in vEdhAntha.
+- *Avi anala vevvuyirkkum* – As emperumAn did not arrive even after performing anjali, she thinks “my ultimate weapon also failed” and starts breathing heavily to burn the AthmA which cannot be burnt as said in SrI bhagavath gIthA 2.24 “*adhAhya*“; as said in SrI rAmAyaNam yudhdha kANdam 117.6 “*dhIrgam ushNam cha niSvasya*” (she breathed hot and heavy).
+- *anjana vaNNanE ennum* – She is saying “You are not appearing with your cool form, just as water is poured on fire”. His form is as said in SrI rAmAyaNam yudhdha kANdam 83.8 “*mEga SyAmam*” (having dark bluish complexion like cloud); did they \[residents of ayOdhyA who came to see SrI rAma in the forest\] not say that after going through the anguish in hearing the words of kaikEyi, only by seeing SrI rAma’s form, will they be relieved from the stress?
+- *ezhundhu …* – Rising up on thinking about his divine form, and starts seeing the direction from which he may arrive. She remains without blinking the eyes seeing there thinking “I should see him from the time he enters”;
+- *enganE nOkkugEn ennum* – As he did not arrive in the direction where she looked, she turns around thinking “he may come from behind and embrace me”.
+- *ezhundhu mEl nOkki* – On thinking about his divine form, she will rise even with the fatigue, and look up thinking “he will descend from the sky as he did for the elephant”; and will remain without blinking the eye thinking “I should see him from the time he enters”;
+- *engagnE nOkkugEn ennum* – As he did not appear still, she asks “What means can I pursue to see you?”
+- *sezhum thadam punal sUzh thiruvarangaththAy* – Oh one who is having this kOyil (SrIrangam) which is surrounded by beautiful, vast water body! Did you not arrive and recline in this invigorating abode looking for her? Have the roles reversed? \[i.e. instead of you looking for her, she is looking for you now\]
+- *en seygEn* – Whatever she needs to do, she has done them. Now, what shall I do? Is your dharSanam (arrival and vision) achievable through other means?
+- *en thirumagatkE* – Can you lose her? Doesn’t she \[SrI mahAlakshmi\] only have the greatness of exclusively desiring for you? Isn’t my daughter the only one who has the greatness of desiring for both of you together? She can be compared exactly with lakshmi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. parAnguSa nAyaki’s mother says “How will I remedy the sufferings which keep coming at my daughter?”
+
+*kozhundhu vAnavaragatku! ennum kunREndhik kOnirai kAththavan! ennum*  
+*azhum thozhum Avi anala vevvuyirkkum anjana vaNNanE! ennum*  
+*ezhundhu mEl nOkki imaippilaL irukkum enganE nOkkugEn? ennum*  
+*sezhum thadam punal sUzh thiruvarangaththAy! en seygEn en thirumagatkE*
+
+My daughter says “he is the head of nithyasUris”; she says “Oh one who performed the super-human task to protect the cows by lifting the hill!” She remains with teary eyes like those who are immersed in devotion; she  performs anjali like a surrendered person; she breathes hot to burn the soul which cannot be burnt; she says “Oh one who is having dark-coloured form which caused anguish!” She rises up to see \[him\] and remains without blinking; she says “How will I see?” Oh one who is residing in kOyil (SrIrangam) which is surrounded by the beautiful, vast water body! What shall I do to my daughter who is comparable to lakshmi? Can I control her love which causes the suffering? Or can I make you who are not arriving, to arrive? Implies that both are impossible.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। उऩ्ऩुडैय अदिमाऩुष सेष्टिदङ्गळिल् ईडुबट्टु मेऩ्मेलुम् तुऩ्बुऱुगिऱ इवळुक्कु नाऩ् ऎऩ्ऩ सॆय्वेऩ्? ऎऩ्गिऱाळ्।
+
+*कॊऴुन्दु वाऩवर्गट्कु! ऎऩ्ऩुम् कुऩ्ऱेन्दिक् कोनिरै कात्तवऩ्! ऎऩ्ऩुम्*  
+*अऴुम् तॊऴुम् आवि अऩल वॆव्वुयिर्क्कुम् अञ्जऩ वण्णऩे! ऎऩ्ऩुम्*  
+*ऎऴुन्दु मेल् नोक्कि इमैप्पिलळ् इरुक्कुम् ऎङ्ङऩे नोक्कुगेऩ्? ऎऩ्ऩुम्*  
+*सॆऴुम् तडम् पुऩल् सूऴ् तिरुवरङ्गत्ताय्! ऎऩ् सॆय्गेऩ् ऎऩ् तिरुमगट्के*
+
+नित्यसूरिगळुक्कुत् तलैयाऩवऩ् ऎऩ्बाळ्। कोवर्त्तऩ मलैयै ऎळिदिल् एन्दिप् पसुक्कळैक् कात्तवऩे ऎऩ्बाळ्। पक्ति परवसरैप् पोले अऴुवाळ्। प्रबऩ्ऩरैप् पोले तॊऴुवाळ्। आत्म वस्तु वॆन्दुबोगुम्बडि वॆप्पमाग मूच्चुविडुवाळ्। इप्पडि तुक्कत्तैक् कॊडुत्त करिय तिरुमेऩियै उडैयवऩे! ऎऩ्बाळ्। मेले तलैयॆडुत्तुप् पार्त्तु कण्णै इमैक्कामल् इरुप्पाळ्। ऎप्पडि उऩ्ऩैक् काण्बेऩ्? ऎऩ्बाळ्। अऴगिय पॆरुत्त नीर् सूऴ्न्द तिरुवरङ्गत्तिल् सयऩित्तिरुप्पवऩे! लक्ष्मियैप्पोऩ्ऱ ऎऩ् पॆण्बिळ्ळैक्कु नाऩ् ऎऩ्ऩ सॆय्वेऩ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 8:  
+परांकुश नायकिय तायियु हेळुत्ताळॆ ,” नानु नन्न मगळल्लि मत्तॆ मत्तॆ बरुव नरळाटक्कॆ एनु मद्दु माडलि?” ऎंदु.  
+**कॊऴुन्दु वानवर्गट्कॆन्नुम् कुन्‍ऱेन्दि क्कोनिरै कात्तवन् ऎन्नुम्,  
+अऴुम् तॊऴुम् आवि अनल वॆव्वुयिर्क्कुम् अञ्जनवण्णने ऎन्नुम्,  
+ऎऴुन्दु मेल् नोक्कि इमैप्पिलळ् इरुक्कुम् ऎङ्गने नोक्कुगेन् ऎन्नुम्,  
+शॆऴुमे तडम् पुनल् शूऴ् तिरुवरङ्गत्ताय् ऎन्‍शॆय्‍हेन् ऎन् तिरुमगट्के॥**  
+नन्न मगळु हेळुत्ताळॆ, अवरु नित्यसूरिगळिगॆल्ला नायकरादवरु. पर्वतवन्ने तन्न किरुबॆरळल्लि ऎत्ति अमानुषवाद कार्यवन्नु माडि हसुगळन्नू, गॊल्लरन्नू रक्षिसिदरु. अवळु तन्न कंबनिभरित कण्णुगळिंद भक्तियल्लि मुळुगि होगुत्ताळॆ. अवळु तन्न कैगळन्नु अंजलिय रूपदल्लि हिडिदु, शरणागति हॊंदुवंतॆ तोरिसुत्ताळॆ. तन्न सुडद आत्मवन्नु सुट्टु करगिसुवंतॆ बिसियाद निट्टुसिरु बिडुत्ताळॆ. आसॆयन्नु हॆच्चिसुवॆ कप्पाद रूपवन्नु हॊंदिरुववने ! ऎंदु अवळु ऎंपॆरुमानरन्नु नोडुवंतॆ ऎद्दु निल्लुत्ताळॆ. मत्तु कण्णुगळन्नु मिटुकिसदे हागॆये निल्लुत्ताळॆ. अवळु हेळुत्ताळॆ, “ नानु हेगॆ निन्नन्नु नोडलि?” ओह्! कोयिल्‍नल्लि नॆलॆसिरुववने! आ श्रीरंगम् सुंदरवाद विशाल नीरिन ताणगळिंद सुत्तुवरॆयल्पट्टिदॆ. नानु लक्ष्मिगॆ होलिसुव रूपवन्नु हॊंदिरुव मगळिगॆ एनु माडलि? नानु अवळ नरळाटक्कॆ, दुःखक्कॆ कारणवाद अमितवाद प्रीतियन्ने नियंत्रण माडले? अथवा बरदिरुव निन्नन्नु बरुवंतॆ माडले?  
+=\> इदर अर्थ ऎरडू असाध्य ऎंदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “ना कूतुरिपैकि वच्चिन ई आपदकि परिष्कारमु नेनॆला तीसेदि?” अनि परांकुश नायकि यॊक्क तल्लि अंटुंदि.
+
+कॊळुंदु वानवर्गट्कु!  ऎन्नुं कुन्ऱेंदि क्कोनिरै कात्तवन्‌ । ऎन्नुं  
+अळुं तॊळुं आवि अनल वॆव्वुयिर्कुं अंजन वण्णने! ऎन्नुं  
+ऎळुंदु मेल्‌ नोक्कि इमैप्पीलळ्‌ इरुक्कुं ऎंगने नोक्कुगेन्?‌ ऎन्नुं  
+शॆळुं‌ तडं पुनल्‌ शूळ्‌ तिरुवरंगत्ताय् ! ऎन्‌ शॆय्गेन्‌ ऎन्‌ तिरुमगट्के
+
+“अतडु नित्यसूरुलकु अधिपति” अनि ना बिड्ड वर्णिस्तुंदि; ” गोवुलनु रक्षिंचडानिकि पर्वतान्नि ऎत्ति अतिमानुषमैन पनुलु चेसिनवाडा!” अनि भक्तिलो मुनिगिपोयिन वारिला आमॆ कन्नीटि कळ्ळतो अला उंडिपोतुंदि; आमॆ शरणागतुलवले चेतुलु जोडिंचि नमस्करिस्तुंदि; वेडि ऊपिरिनि पील्चुकॊनि आमॆ दहिंचलेनि आत्मनु दहिंचिवेयालने प्रयत्नमु चेस्तुंदि. “ओ नन्नु वेदिस्तुन्न नल्लनिवाडा!” अनि अंटू लेचि निलबडुतुंदि, एमी तोचक अला कळ्ळ रॆप्प वार्चकुंडा चूस्तू निलुचुंटुंदि!”; “नेनु ऎला चूस्तानु?” अनि अंटुंदि.  ओह्, विशाल मनोहरमैन नीटि सरस्सुलतो चुट्टुमुट्टबडि उन्न कोयिल् (श्रीरंगं) वासा! लक्ष्मितो पोल्चदगिन ना कुमार्तॆनि नेनु एमि चेयालि? तनकि बाध कलिगिंचे आमॆ प्रेमनु नेनु नियंत्रिंचगलना? लेदा रानि निन्नु वच्चेला चेयगलना? रॆंडू असाध्यमनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

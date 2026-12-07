@@ -1,7 +1,6 @@
 +++
 title = "१० मिक्कवुलहुहळ् तोऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५३ - १०</summary>
 
 मिक्क वुलगुगळ् तोऱुम्  
@@ -18,7 +17,7 @@ title = "१० मिक्कवुलहुहळ् तोऱुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रत्यतिशयित-लोकम् आहत्य कृष्णस्य श्री-मूर्तिम्, नग्नोपकारकेणाजेन्द्र-प्रभृतयः । निबिडीभूताः अमर-समुदायाः सर्वत्र व्याप्ताः दासाः, तुल्यतया सेवितुं समर्थाश् चेत् कलियुगं किमपि नास्ति ॥ १० ॥
 </details>
@@ -38,7 +37,7 @@ and there will be no suffering in this Kaliyuga:
 श्रेष्ठवाद \(मेलण\) लोकगळल्लॆल्ला अत्याकर्षकनाद दिव्यस्वरूपियन्नु आश्रयिसि नन्न देवरू, अजनू, इन्द्रनू मॊदलागि ऒट्टागि देवतॆगळ कूटगळु ऎल्लॆल्लियू हरडिकॊण्डिद्दारॆ. भक्तरे, अवर हागॆये नीवू पूजिसुववरादरॆ, कलियुगवु स्वल्पवू इल्लवागुत्तदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नग्नेशेन सहाज-वासव-मुखाः पुञ्जी-भवद्-देवता-
 सङ्घाः कृष्ण-मनोज्ञ-विग्रहम् उपाश्रित्याति-सम्पत्तिषु ।
@@ -107,13 +106,13 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 युष्माभिर् आश्रिताभिर् देवताभिः क्रियमाणानि यूयम् अपि कुरुत चेत्, युग-प्रयुक्ताः दोषाः निवर्तेरन्न् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 प्रत्यतिशयित-लोकम् इत्य् इत्यादि — विस्तृतेषु लोकेषु सर्वत्र कृष्णस्यासाधारण-विग्रहं शुभाश्रयम् आश्रित्य । नग्नेत्य् इत्यादि — रुद्रेण सह ब्रह्मा इन्द्रश् चैतत्-प्रभृतयः सङ्घीभूताः देव-समूहाः सर्वत्राविशेषेण व्याप्त-विभूति-विस्तार-वन्तो जाताः । अप्राप्त-विषये दास्यं स्वीकृत्य सञ्चरन्तो यूयं त इव सर्वेश्वर-समाश्रयणं प्राप्नुत चेत्, युष्माकं दोषो नश्येद् इत्य् एव न, युग-प्रयुक्त-दोषो ऽपि नश्येद् इत्य् आह ॥ १० ॥
 
@@ -122,7 +121,7 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यदि आप लोगों के आराध्य देवताओं के द्वारा किये जाने वाले कैंकर्य को, आप लोग भी करोगे तो कलियुग के सम्बन्ध से आने वाले समस्त दोष निवृत्त हो जायेंगे; यह विषय: इस गाथा से वर्णन किया जा रहा है ।
 
@@ -184,5 +183,79 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 ऒन्दू इल्ल. (निमगॆ देवकार भजनदोषवॆल्ला होगि श्रीकृष्ण भक्तिये सर्वसमृमृद्धियन्नू उण्टुमाडुवुदॆन्दु भाववु.)
 
 ता॥ नग्ननाद रुद्रन ब्रह्मन इद्दरू, इतर देवतॆगळू गुम्पु गुम्पागि सेरि श्रीकृष्णन दिव्यमङ्गळ विग्रहवन्ने आश्रयिसि सेविसि, सर्वलोकगळल्लि सकल समृमृद्धियुळ्ळवरागिद्दारॆ. आदुद रिन्द इतरॆ विषयचपलराद नीवुगळॆल्लरू (निम्म चापल्यवन्नु बिट्टु) अवरॊडनॆ सेरि अवनन्ने सेविसलु सन्नद्दरादरॆ निमगॆ कलियुग दोषवु निश्लेषनष्टवागि होगुवुदु, नीवू भगवदनुग्रहदिन्द अवरन्तॆ सर्व समृमृद्धिय ० पडॆ युविरि ऎन्दु तात्पर.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “The dhEvathAs whom you worship, attained their positions by surrendering unto emperumAn; so you too surrender unto emperumAn and be saved”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, after explaining the greatness of bhAgavathas who are servitors of sarvESvara, who is greater than all, AzhwAr says to those who take shelter of other dhEvathAs for worldly benefits “if you surrender unto emperumAn as done by the dhEvathAs to fulfil their desires, the defects of this \[kali\] yugam which cause bewilderment of your intelligence will be rid of”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “If you do what the dhEvathAs,you have surrendered to, do, your defects coming from many ages will be rid of”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nakkan pirAnOdu – With ISvara (rudhra) who is nagna (naked)  
+ayanum – brahmA  
+indhiranum – indhra  
+mudhalAga – et al  
+thokka – together  
+amarar kuzhAngaL – groups of dhEvathAs  
+kaNNan – krishNa who is the shelter for all, his  
+thiru – divine  
+mUrththi – form  
+mEvi – taking shelter  
+mikka – having abundance of tools for enjoyment  
+ulagugaL thORum – in all worlds  
+engum – everywhere  
+parandhana – became possessed with great wealth;  
+thoNdIr – Oh ones who are desirous of worldly goals!  
+okka – if you too like them  
+thozha – worship  
+kiRRirAgil – are able to  
+kali yugam – the defect of kali yugam (which is the cause for such lowliness of attachment towards other dhEvathAs)  
+onRum – anything  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Groups of dhEvathAs together with ISvara (rudhra) who is nagna (naked), brahmA, indhra et al, having taken shelter of the divine form of krishNa who is the shelter for all, became possessed with great wealth everywhere in all the worlds which are having abundance of tools for enjoyment; oh ones who are desirous of worldly goals! if you too are able to worship \[emperumAn\] like them \[those dhEvathAs\], none of the defects of kali yugam will be present. Implies that, in this kali yugam, the general public will be averse to worshipping bhagavAn and will mostly be following false doctrines.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mikka* … – Having krishNa’s distinguished form as the auspicious shelter in all the vast worlds.
+- *nakkan* … – Having taken shelter of such emperumAn, all the groups of dhEvathAs starting with rudhra, brahmA, indhra et al became located everywhere with great wealth.
+- *thoNdIr* … – Oh you all who are serving unsuitable \[worldly\] aspects! if you too take shelter of sarvESvara like them, not only will your defects be gone but also the defects which are induced by the \[kali\] yugam will be gone.
+</details>
 </details>
 </details>

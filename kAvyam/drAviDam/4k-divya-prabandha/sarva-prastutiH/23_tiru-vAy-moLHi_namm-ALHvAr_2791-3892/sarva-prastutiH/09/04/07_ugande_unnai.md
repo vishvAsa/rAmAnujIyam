@@ -1,7 +1,6 @@
 +++
 title = "०७ उगन्दे उन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१२ - ०७</summary>
 
 उगन्दे उन्नै उळ्ळुम् ऎन्नुळ्ळत्तु अगम्बाल्  
@@ -14,7 +13,7 @@ title = "०७ उगन्दे उन्नै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रीत्यैव त्वाम् अनुभवतो मम मनसो ऽन्तः प्रदेशस्य, अन्तः प्रतिष्ठितो भूत्वा स्थल-पर्याप्तामल । अधिक-दानवस्य वक्षो विशालं द्विधा कुर्वन्, नख नरसिंह-भूत-विग्रह ॥ ७ ॥
 </details>
@@ -32,7 +31,7 @@ You desired me, came to me and have stayed in my heart.
 निर्दोषने\! “स्वामी\! नन्नॊळगॆ हॊक्कु, निन्न सौन्दर्यवन्नू आश्रितरिगॆ विरोधवन्नू उण्टुमाडुत्तिद्द हिरण्यकशिपुविन विशालवाद ऎदॆयन्नु निन्न उगुरुगळिन्दले सीळिद निन्न अद्भुतवाद कार्यवन्नु नन्न मनम यावागलू अनुभविसुत्तले इरुत्तदॆ. अदन्ने कारणवागिट्टुकॊण्डु आ मनस्सिनल्लि नन्नप्रीतिगॆ ऒलिदु, ऒन्दुदिनवू इदन्नु बिट्टुइरलारॆ, ऎम्बन्तॆ अल्लि स्थिरवागि नॆलॆसि, नन्न मन वन्नु आक्रमिसिकॊण्ड निर्दोषने\! निन्न इरुविकॆयन्नु नन्न मनम/अन्तरङ्गम सन्तोषदिन्द अनुभविसुत्तिदॆ.” ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नृसिंह-रूपातिबलासुरोरस्-
 तटं द्विधा-कृन्-नखराङ्कुशाढ्य ! ।
@@ -79,13 +78,13 @@ In the enjoyment of You, my Lord, so sweet.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 स्तम्भे प्रादुर्भूय [[प्रह्लादस्यातिं|प्रह्लादस्यार्तिं]] यथा न्यवर्तयत् तथा [[स्वस्यातिं|स्वस्यार्तिं]] न्यवर्तयद् इति तत्-प्रकारम् अनुसन्धाय स्तौति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 प्रीत्यैव त्वाम् अनुभवतः - विश्लेष-क्लेशेन पर्यवसितां प्रीतिं विना, एक-रूपेण त्वाम् अनुभवतः । मम मनसः -- संख्या-ग्राहि-चिन्तावतो मम मनसः । अन्तः प्रदेशस्य अन्तः मनसो यो ऽन्तः प्रदेशस् तस्याप्य् अन्तः प्रदेशे । “अन्तः प्राणः” (स॰ २४७) इत्य् उक्त-प्रकारेण दलित-स्थले[^420_2] सर्वत्राप्लुत-चिह्नम् । प्रतिष्ठितो भूत्वा – स्व-फलत्वेनात्य्-अभिनिवेशं कृत्वा । स्थल-पर्याप्त - अवकाशे सर्वत्र स्वयम् एव यथा स्यात् तथा परिपूर्णः । अमल - तादृश-स्थितेः परम् एकम् प्रयोजनम् अनुद्दिश्य, एकम् हेतुम् अप्य् [[अनवलंव्यावस्थितिरुच्यते|अनवलम्ब्यावस्थितिर् उच्यते]] । 'संख्या-ग्राहि-चिन्तावद् इत्य् उक्तम् साधनम् अनुसन्धाय न तिष्ठति । अधिक-दानवस्य - प्रातिकूल्य एकेन परिमाणेन शून्यस्य । स्वयं नास्तीत्य् उक्ति-मात्रेण विना, स्वस्य प्राण-स्थाने[^420_3] बाधां कृतवान् ; “ज्ञानी त्वात्मैव” (गी॰ ७.१८) इत्य् उक्तम् किल । वक्षो विशालं द्विधा कुर्वन्-नख - विशालं वक्षो द्वि-खण्डं यथा स्यात् तथा कर्तुं शक्तैर् नखैर् युक्त ! । नरसिंह-भूत-विग्रह - “सदैकरूपरूपाय” (वि॰ पु॰ १२.१) इत्य् उच्यमानं विग्रहम् एवम्-प्रकारं स्वीकृतवान् ; द्वि-रूपं स्वीकृतवान् खलु । अनेन किम् उक्तम् ? इति चेत्, आश्रित-प्रतिज्ञा-समकालम् आगत्य प्रादुर्भवेत्, तादृशत्वात् स्तम्भे यथा प्रादुर्भूतस् तथा आगत्य प्रादुर्भूय, हृदयावकाशे सर्वत्र प्रविश्य, दलित-स्थले सर्वत्र जलं पूरयन्त इव परिपूर्णं माम् अन्वभावयद् इत्य् आह ॥ ७ ॥ [[P420]]
 
@@ -95,7 +94,7 @@ In the enjoyment of You, my Lord, so sweet.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — स्तम्भ से प्रगट होकर प्रह्लाद के दुःख को मिटाने के समान, आकर मेरे दुख को भी प्रभु ने दूर किया, ऐसे दुःख निवर्तक स्वभाव का स्मरण करके इस गाथा से उनकी स्तुति करते हैं ।
 
@@ -154,5 +153,83 @@ In the enjoyment of You, my Lord, so sweet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels gratified that the Lord has responded to his call even as He did, in the case of Prahlādā to cater to whose ardent wish, He emerged as Man-Lion, right from inside a pillar and cleaved the haughty Hiraṇya’s body into parts. In his present state of exultation, the Āḻvār drowns all his past miseries due to separation from the Lord, nor is he apprehensive of the dreadful prospect of yet another spell of separation from Him. The present enjoyment is so full and complete that it does not admit of brooding over the past desolation or dreading a gloomy future.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr is praising emperumAn, being pleased with his merciful act of eliminating AzhwAr’s distress just as he mercifully eliminated SrI prahlAdhAzhwAn’s distress.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agam thAn – in the heart  
+amarndhu – fitting well  
+idam koNda – remained there considering it as your abode (and that is the goal)  
+amalA – being luminous
+
+(to highlight the destruction of strong pride)  
+migum – very strong boons, strength and arms  
+dhAnavan – hiraNya, the asura, his  
+mArvu – in the chest  
+agalam – the vast space  
+iru kURA – to become two parts  
+nagam – nail  
+thAy – made to jump  
+narasingam adhAya – narasimha  
+uruvE – oh one who has the form!  
+en uLLaththu – in my heart  
+agampAl – inside  
+unnai ugandhE – being pleased with you  
+uLLum – enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You remained luminous in my heart fitting well and considering it as your abode.  Oh one who has the form of narasimha who made your nail to jump in the vast space of the chest of hiraNya, the asura who has very strong boons and arms, and tore it to become two parts! My heart being pleased with you, enjoyed you inside.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugandhE unnai uLLum* – Instead of the joy which will end in sorrow of separation, my heart will enjoy you with singular focus.
+- *en uLLaththu* – My heart which is said as in thiruvAimozhi 9.4.2 “*eNNE koNda sindhaiyadhAy*” (desiring in many ways).
+- *agam pAl agam thAn* – Inside the heart. As said in thiruvAimozhi 2.4.7 “*uLLuL Avi*” (the soul which is inside the heart), the dried soul to become wet again.
+- *amarndhE* – Showing great desire as if it is his goal.
+- *idam koNda* – He fully pervaded in all the space available.
+- *amalA* – Not only seeking for any goal other than the presence in AzhwAr‘s heart, but also not being present for any particular reason. “*eNNE koNda sindhaiyadhAy*” is not considered as means.
+- *migum dhAnavan* – The dhAnava who is unfavourable without any limit. Not only he negated the existence of emperumAn, he also hurt emperumAn’s life line \[SrI prahlAdhAzhwAn\]; it is said in SrI bhagavath gIthA 7.18 “… *gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but the gyAni is the one who sustains (me) – this is my principle) .
+- *mArvu agalam iru kURA nagandhAy* – Oh one who has the nail which can tear apart the vast-chested hiraNya into two pieces! nagaththAy is written as nagandhAy.
+- *narasingam adhAya uruvE* – You are having the form which is described as in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form), in this manner! You are having two forms \[lion and human\]! With this, it is explained that since emperumAn will arrive immediately on the vow of his devotees, just as he appeared from within a pillar, he pervaded everywhere in my (AzhwAr‘s) heart, and similar to watering the dry lands, you fully allowed me to enjoy you.
+</details>
 </details>
 </details>

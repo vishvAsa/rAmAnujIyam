@@ -2,7 +2,28 @@
 title = "०७ आलै नीळ्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+**pravESam**
+
+While sIthAppirAtti was in aSOka vanam, when she saw hanuman there, she expresses her anger, born out of deep affection for SrI rAma, to hanuman “Why is SrI rAmapirAn not exercising his power and redeeming me from lankA?” through the SrI rAmAyaNam sundhara kANdam 36-29 SlOkam “*dharmApadhESAth thyajathaScha rAjyam mAm chApyaraNyam nayatha*: *padhAthim* l *nAsIth vyathA thyasya nabhIr na SOka*: *kachchith sa dhairyam hrudhayE karOthi* ll ” (rAma left the kingdom as an indication of his righteousness. He did not have any trouble or fear or sorrow, even when he took me to the forest by foot. I hope that the same rAma is with boldness in his heart (after leaving me)). She tells hanuman, due to anger arising out of overflowing love for SrI rAma “All of you think that he came to the forest in order to fulfil the words of his father. It appears that he did not come for that. He has come only to let go of me, who held his hand with utmost faith”. In SrI rAmAyaNam sundhara kANdam 35-10 SlOkam hanuman tells sIthAppirAtti “*rakshithA jIva lOkasya sva janasya cha rakshithA*” (SrI rAma protects all the worlds; he protects his own people). sIthAppirAtti tells him that SrI rAma has given up this pride too. Just like sIthAppirAtti engaged in love-quarrel with SrI rAma, kulaSEkhara AzhwAr too attained the mental make-up of a cowherd girl and engaged in love-quarrel with krishNa, in the previous decad. All the jIvas (entities with knowledge) have the same relationship as pirAtti, with emperumAn. Knowing that everyone is a consort to emperumAn, he engaged with emperumAn in the paradigm of love-quarrel, in the previous decad. He realised that he had the deficiency, for a very long time, of not engaging in *bhagavadh vishayam* (matters relating to emperumAn) where he had the right to engage in love-quarrel. Hence, he attains the pathos of dhEvaki \[biological mother of krishNa\], who complains about her losses to krishNa \[after krishNa had killed kamsa and arrived at the jail to set her and vasudhEvar free\]. This decad expresses AzhwAr’s wailing on what he had lost all along, while recounting in the pathos of dhEvaki, on what she had lost. Even though she had given birth to krishNa, she had to send him off to thiruvAyppAdi (SrI gOkulam) on the same the night that he has born. She had lost out on all the playful activities which krishNa had engaged in, as a child, in thiruvAyppAdi. Until the time when krishNa \[after returning to madhurA\] killed kamsa, removing all the hurdles which were present to prevent his reunion with his mother dhEvaki and appeared in front of dhEvaki, has dhEvaki not missed out on his childish pranks and truant acts! This decad recollects her wailing on what she had missed out.
+
+- pAsuram 7.1
+- pAsuram 7.2
+- pAsuram 7.3
+- pAsuram 7.4
+- pAsuram 7.5
+- pAsuram 7.6
+- pAsuram 7.7
+- pAsuram 7.8
+- pAsuram 7.9
+- pAsuram 7.10
+- pAsuram 7.11
+
+We will take up the first pAsuram of this decad, next.
+</details>
 
 ## ०१ आलै नीळ्
 
@@ -131,6 +152,60 @@ What an unfortunate mother I am that I could not sing the lullabies for my own d
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 तिरुवाय्प्पाडियिल् इडैप्पॆण्गळ् कण्णबिराऩोडु ऊडल् कॊण्डु उरैत्त पेच्चुक्कळाल् निगऴ्न्ददु कीऴ्त् तिरुमॊऴि; कण्णबिराऩुडैय कुऴन्दैत् तिरुविळैयाडल्गळै यसोदै कण्डु कळित्ताऱ्‌पोलत् ताऩ् कण्डु कळिक्कप्पॆऱामल् इऴन्द तेवगियार् पिऩ्बु कण्णऩैक् कण्डबॊऴुदु कऴि विरक्कत्तोडु पेसिऩ पेच्चुक्कळाऱ्‌ सॆल्लुगिऱदु, इत्किरुमॊऴि। पऩ्ऩिरॆण्डु मादम् उऩ्ऩै वयिऱ्‌ऱिऱ्‌ सुमन्दु पॆऱ्‌ऱ नाऩ् उडऩे तिरुवाय्प्पडिक्कुप् पोक्किविट्टेऩादलाल्, उऩ्ऩैत् तॊट्टिलिलिट्टुत् तालाट्टुदल् मुदलिय आनन्दा नुबवङ्गळै यसोदै पॆऱ्‌ऱाळेयऩ्ऱि नाऩ् पॆऱादॊऴिन्देऩ्, पाविये ऩिऴन्देऩ् पिळ्ळैयैप् पॆऱ्‌ऱु आनन्दानुबवम् पण्णप्पॆऱाद तुरत्रुष्टालिनिगाळाऩ ताय्मारिल् अन्दो! नाऩ् कडैगॆट्ट तायागिविट्टेऩे! ऎऩ्ऱु तेवगि तऩ् वयिऱ्‌ऱॆरिच्चलैक् कण्णप्पिराऩै नोक्किक् कूऱुगिऩ्ऱऩ ळॆऩ्ग। “आलै नीळ् करुम्बऩ्ऩवऩ् “ ऎऩ्ऱु तॊडङ्गि “ एलवार् कुऴलॆऩ्मगऩ्” ऎऩ्ऱळवु मुळ्ळ ऐन्दु विळिगळुम् अण्मै विळि। कुऴन्दैयैत् तॊट्टिलिलिट्टुत् तालाट्टुम् पोदु ताय्मार् मुदलियोर् पाराट्टिच्चॊल्लुम् पासुरम् इवै। आलैयिलिट्टु आडत्तगुन्द करुम्बु ऎऩ्ऱदु - नऩ्ऱाग मुऱ्‌ऱि रसम् निरम्बिय करुम्बु ऎऩ्ऱवाऱु; अदुबोऩ्ऱवऩे! ऎऩ्ऱदु - “रसोवैस:“ ऎऩ्ऱु उबनिषत्तिल् ओदियुळ्ळबडि - इऩ्सुवैये उरुवॆडुत्तु वन्दाऱ्‌पोलुळ्ळवऩे! ऎऩ्ऱबडि। ''कऩियैक् करुम्बिऩिऩ् साऱ्‌ऱै” “अमुदम् पॊदि इऩ्सुवैक् करुम्बिऩै” ऎऩ्ऱार् माऱऩुम् कलियऩुम्। अम्बुयम् = अम्बुज मॆऩ्ऱ वडसॊल् तिरिबु; तण्णीरिल् तोऩ्ऱुवदु ऎऩ्बदु पॊरुळ्; इच्चॊल् योगरूडियाल् तामरैबै उणर्त्तुम्। वेऴप्पोदगम्="' पोदगन् दडियमक्यमुऩिगऩ्ऱाम्” ऎऩ्ऱ तिवागर निगण्डिऩ्बडि, पोदगम् ऎऩ्ऱ सॊल्दाऩे याऩैक्कुट्टियै उणर्त्तवऱ्‌ऱायिरुक्क, " वेऴप् पोदगम्" ऎऩ्ऱदु - "'करिगलब:'' ऎऩ्ऩुम् वड नूलार् व्यवहारत्तै अडियॊऱ्‌ऱियदामॆऩ्ब: अऩ्ऱि, “पोद: सिसु: (अमरम्) ऎऩ्ऱ निगण्डिऩ्बडि कुट्टियिऩ् पॊदुप् पॆयरागिय पोदमॆऩ्ऱ वडसॊल् कप्रत्ययमेऱ्‌ऱुप् पोदग मॆऩ्ऱाय् वेऴत्तिऩ् कुट्टि ऎऩ्ऱु पॊरुळ् तरुगिऩ्ऱ तॆऩ्ऱलुम् सेरुम्। तालो= ताल् - नाक्कु; कुऴन्दैगळै उऱङ्गप्पण्णुवदऱ्‌कागप् पॆण्गळ् नावै असैत्तुच् चॊल्लुम् सॊलवु। तिरुविऩै= तिरु इऩ् ऐ= तिरु - पाक्कियम्; इऩ् - सारियै, ऐ - इरण्डऩुरुबु। अऩ्ऱि, तिरु विऩै, ऎऩ्ऱु पिरित्तुम् सुक्रुदमॆऩ्ऱु पॊरुळ् कॊळ्ळलाम्। “(तायरिल् कडैयायिऩ ताये।) पॆऱुगैक्कु नोऩ्बु नोऱ्‌ऱुप् पॆऱ्‌ऱु वैत्तु अनुबवत्तिल् कुऱैय निऱ्‌कैयाले, पिळ्ळैगळैप् पॆऱ्‌ऱु अऩुबविक्कुम् ताय्मारॆल्लारिलुम् कडैयाऩेऩिऱे नाऩ् ” ऎऩ्ऱ वियाक्कियाऩ सूक्ति अऱियत्तक्कदु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+When you were an infant, I did not have the fortune to sing lullaby to put you to sleep, says dhEvaki, in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Alai neeL karumbu annavan* – Oh one who is like a long sugar cane fit to be squeezed in a sugarcane mill!  
+*thAlO* – lullaby for you  
+*ambuyam* – like a lotus flower  
+*thadam kaNNinan* – Oh one who has expansive eyes!  
+*thAlO*– lullaby for you  
+*vElai nIr niRaththu annavan* – Oh one who has the complexion of ocean!  
+*thAlO* – lullaby for you  
+*vEzham pOdhagam annavan* – Oh one who has the activities like an elephant calf!  
+*thAlO* – lullaby for you  
+*Elam vAr kuzhal* – one who has long hair which is fragrant  
+*en magan* – my son  
+*thAlO* – lullaby for you  
+*enRu enRu* – saying like this many times  
+*en vAyidai niRaiya* – for my mouth to feel happy  
+*unnai* – you  
+*thAl oliththidum thiruvinai illA* – one who does not have the wealth of singing lullaby  
+*thAyaril*– among mothers  
+*kadiyAyina thAy* – I am the lowliest mother
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am the lowliest among all mothers since I do not have the wealth of singing lullaby for you while putting you to sleep. I did not sing lullaby with which my mouth would have felt happy, by saying several times lullabies such as – Oh one who is like a long sugar cane fit enough to be squeezed in a sugarcane mill! Oh one who has wide eyes which look like lotus! Oh one who has the complexion of ocean! Oh one who has the activities of a baby elephant! Oh one who has long and fragrant hair! Oh my son!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Alai nIr karumbu annavan thAlO** – Oh one who is sweet to the tongue like the long sugarcane which is appropriate to be fed into a sugar mill!
+
+**ambuyaththadam kaNNinan thAlO** – Oh one whose eyes are like the lotus flower which has just blossomed, and has freshness, coolness and softness, and with which you shower me with your grace! Through this, AzhwAr says that kaNNan is sweet to the sense of vision.
+
+**vElai nIr niRaththu annavanthAlO** – Should one describe the sweetness of each of the limbs? With the divine form which has all those limbs, don’t you remove the ennui of the beholder, like the ocean!
+
+**vEzhappOdhagam annavan thAlO** – Oh one who does activities like an elephant calf such that one will keep on looking at, forever!
+
+**Ela vAr kuzhal en magan thAlO** – Since dhEvaki feels that even with many more such allegories, she cannot describe fully his activities, she calls him out saying “Oh one who has long locks which are fragrant”!
+
+**enRu enRu unnai en vAyidai niRaiyath thAl oliththidum thiruvinai illA** – one who has lost the fortune of singing lullaby for you like this
+
+**thAyaril kadai Ayina thAyE** – she laments that among all the mothers who observe various rituals to beget a child, and enjoy that child after birth, she has become the lowliest.
+
+We will next take up the 2nd pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -271,6 +346,67 @@ Sharp, collyrium laid (mayittu), red lotus like most beautiful eyes; and with th
 तायायिरुन्दु तालाट्टुम् पाक्कियत्तै मात्तिरमेयो नाऩिऴन्ददु? नी तॊट्टिलिऱ्‌ साय्न्दिरुक्कुमऴगै ऊर्प्पॆण्गळॆल्लारुम् तिरण्डु वन्दु कण्डु कळित्तुप् पोवर्गळे; अवर्गळिल् ऒरुत्तिया यिरुन्दागिलुम् नाऩ् अव्वऴगैक् काणप्पॆऱ्‌ऱेऩो? अक्केडुमिल्लैये! ऎऩ्गिऱाळ्। कुऴन्दैगळ् तॊट्टिलिल् किडक्कुम्बोदु इरुक्कक्कूडिय इयल्वैच् चॊल्वऩ मूवडिगळुम्। कुऴन्दैगळ् तॊट्टिलिल् अण्णान्दु पार्त्तुक्कॊण्डु किडक्कुमादलाल् वेऱु निऩैविऩ्ऱि मेले उऱ्‌ऱुनोक्कुत्तऱ्‌कागत् तॊट्टिलिऩ् मीदु किळिच्चट्टम् तॊङ्गविट्टु वैप्पर्गळ्; अदिल् मिग अऴगाऩ ऒरु वस्तुवै  उऱ्‌ऱुनोक्किक् कॊण्डु कळित्तिरुत्तल् कुऴन्दैगळिऩ् इयल्बु; अदऩैक् कूऱुवदु मुदलडि। कूर्मै पॊरुन्दियदायुम् मैयिडप् पॆऱ्‌ऱदायुम् सॆन्दामरै पोऩ्ऱ तायुमुळ्ळ कण्णाले मेऱ्‌कट्टियिलुळ्ळ तॊरु वस्तुवै इऩिदागप् पार्त्तुक्कॊण्डु ऎऩ्ग। तॊट्टिलिल् किडक्कुम् विदम् सॊल्लुगिऱदु मेल्। मेल्बुऱम् कऱुत्तु उट्पुऱम् सिवन्दुळ्ळ तिरुवडिगळै मुडक्किक्कॊण्डुम्, कैविरल्गळै मुडक्किक्कॊण्डुम्, ‘मेगक्कुट्टि किडक्किऱदो! आऩैक्कुट्टि किडक्किऱदो!’ ऎऩ्ऱु विगऱ्‌पिक्कलाम्बडियाग नी तॊट्टिलिल् साय्न्दिरुक्कुम् पोदै यऴगै अनुबविक्कप् पॆऱादु इऴन्देऩे। ! “मुऩ्बु मलडु निऩ्ऱु इऴन्देऩ्, पिऩ्बु पॆऱ्‌ऱु वैत्ते अनुबविक्कप् पॆऱादे इऴन्देऩ्। इरण्डालुम् महा पाबियिऱे नाऩ्'' ऎऩ्ऱ वियाक्कियाऩ सूक्ति नोक्कत्तक्कदु। “वडिक्कॊळञ्जऩम्'' ऎऩ्ऱ विडत्तिऱ्‌कु, तिरुक्कण्णुक् कीडाग वडिक्कप्पट्ट अञ्जऩमॆऩ्ऱुम् पॊरुळ् कूऱु। अञ्जऩम् - वडसॊल्, कण् - मूऩ्ऱाम् वेऱ्‌ऱुमैत् कॊगै। इऩि तॊऩ्ऱिऩै - अऴगाऩ ऒरु वस्तुवै ऎऩ्ऱु मुरैक्कलाम्। आऩैबिऱ्‌किडन्द= इऩ् - उवमवुरुबु; आऩै पोल।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that he had sinned so much that he could not see emperumAn as an infant \[in the pathos of dhEvaki\]
+
+*vadikkoL anjanam ezhudhu semmalarkkaN maruvi mEl inidhu onRinai nOkki*  
+*mudakkich chEvadi malarchchiRu karundhAL poliyum nIr mugil kuzhaviyE pOla*  
+*adakki Arach chenjiruviral anaiththum angaiyOdaNaindh(u) AnaiyiRkidandha*  
+*kidakkaik kaNidilap peRRilEn andhO kEsavA*! *keduvEn keduvEnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vadikkoL* – being sharp  
+*anjanam ezhudhu* – applied with black pigment  
+*sem malark kaN* – with divine eyes matching a reddish lotus  
+*mEl onRinai* – a play-item which is hanging from above \[in the cradle\]  
+*inidhu* – sweetly  
+*maruvi nOkki* – looking at, constantly  
+*karu thAL* – dark outer foot  
+*malarch chiRu sE adi* – divine feet which have lotus like reddish small sole  
+*mudakki* – folding them  
+*nIr poliyum* – shining like a cloud which has taken water till its neck  
+*mugil kuzhavi pOla* – like a baby cloud  
+*sem siRu viral anaiththum* – all the beautiful, small toes  
+*am kaiyOdu* – inside the palm  
+*adakki Ara* – to be held well  
+*aNaindhu* – holding them  
+*Anaiyil kidandha kidakkai* – the way you were reclining like an elephant calf  
+*kaNditap peRRilEn* – I was not fortunate to see and enjoy  
+*andhO* – alas!  
+*kEsavA* – Oh one with beautiful locks!  
+*keduvEn keduvEnE* – how I became such a great sinner that I could not enjoy anything
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the one with beautiful locks! I became such a great sinner that I could not  enjoy any of your activities as a child such as – looking constantly at dolls hanging from the top of the cradle, with your divine, lotus like and sharp eyes which have been applied with black pigment; lying like an elephant calf, folding your outer black coloured feet and the  little inner feet with reddish soles; folding all your little toes such that they are held within the palm; looking like a little cloud which has drunk water up to its neck.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vadikkoL anjanam ezhudhu semmalarkkaN** – divine, reddish lotus-like eyes which are sharp and which have been applied with decorating black coloured pigment. *vadi* – sharpness. Alternatively, we could construe this verse to mean divine eyes which have been applied with black coloured pigment so that they do not cause any burning sensation. *semmalarkkaN* – reddish lotus-like eyes.
+
+**maruvi mEl inidhu onRinai nOkki** – when keeping infants in a cradle, its mother would tie a few dolls so that the infant would keep looking at it sweetly, with a smile on its face. AzhwAr is referring to this as *maruvi mEl inidhu onRinai nOkki*.
+
+**mudakkich chEvadi malarch chiRu karundhAL** – the pAsuram now elaborates on the beauty of the infant kaNNan. Folding the leg where the inner part (sole) is reddish in colour and the outer, black in colour.
+
+**poliyum nIr mugil kuzhaviyE pOla** – just like a baby cloud (small cloud) which has imbibed water fully.
+
+**adakki Arach chenjiRu viral anaiththum angaiyOdu aNaiththu** – clasping the beautiful toes, which are together, inside the beautiful palm
+
+**Anaiyil kidandha kidakkai kaNdidap peRRilEn andhO** – dhEvaki expresses her sorrow of not enjoying the way he was lying in the cradle, just like an elephant which stretches its limbs and lies with total independence, without any control.
+
+**kEsavA keduvEn keduvEnE** – since the term *kEsavan* refers to the beauty of the divine locks, it implies that she had not enjoyed the beauty of the divine locks which kaNNan had, as a child. Since she says *keduvEn keduvEnE*, repeating the term *keduvEn*, she says that she had lost twice, first time before kaNNan was born by losing out on the enjoyment of earlier born children at the time of their birth itself \[since kamsan killed them as soon as they were born\] and second time, after kaNNan was born, by sending him off to AyppAdi (SrI gOkulam) soon after he was born. She says that on both occasions, she had lost out \[on not having enjoyed the childhood activities of her children\] due to the heinous sins committed by her.
+
+We will next take up the 3rd pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०३ मुन्दैनन् मुऱैयन्
 
@@ -400,6 +536,62 @@ It has been the tradition that the ladies in the family take the child turn by t
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ऒरु वीट्टिल् ऒरु कुऴन्दै पिऱन्ददॆऩ्ऱाल् उऱविऩरॆल्लारुम् वरिसै वरिसैयाग वन्दु कुऴन्दैयै ऎडुत्तुत् तम् तम् तुडै मीदु इट्टुक्कॊण्डु, ‘ऎऩ् नायऩे! ऎऩ् कुलविळक्के! ऎऩ् कण्मणिये! ऎऩ्ऱिप्पडि पलवाऱागप् पुगऴ्न्दु कूऱि ऎऩ् सॆल्वमे! उऩ् तगप्पऩार् यार्? काट्टु पार्प्पोम्! ऎऩ्ऱु केट्कुमळविल् कुऴन्दै तऩ् विरलालुम् तऩ् कडैक्कण्णालुम् तऩ् तन्दैयैक् काट्टुवदु वऴक्कम्; अव्वाऱु श्री क्रुष्णवै केट्कुम्बोदु पॆऱ्‌ऱ तगप्पऩागिय वसुदेवऩैक् काट्टवेण्डियदु प्राप्तामायिरुक्कवुम् पिऱन्ददु मुदलाग नन्दगोबर् माळिगैयिलेये वळर्न्ददु पऱ्‌ऱि अन्द नन्नगोबरैयऩ्ऱि वेऱॊरुवरैत् तन्दैयॆऩ्ऱऱियामैयाल् अवरैये तऩक्कु तन्दैयाग काट्टिऩाऩाग वडुक्कुम् ऎऩ्ऱॆण्णिय तेवगि अन्दो! परम पाक्यसालिनियाऩ यसोदैयैक् कैबिडित्त पाक्यत्ताले! “इवऩ् ऎऩ् तगप्पऩ्” ऎऩ्ऱु विरलालुम् कण्णालुम् काट्टुम्बडियाऩ अत्रुष्टत्तै नन्दगोबालऩ् पॆऱ्‌ऱाऩ् पॆरुम् पावियाऩ ऎऩ्ऩैक् कैबिडित्त कॊडुमैयाले वसुदेवऩ् इऴन्दाऩ्। ऎऩ्ऱु सॊल्लि वयिऱॆरिगिऱाळ्। मुन्दै नल्मुऱै - अनादि परम्बरैयाग वरुगिऱ उऱवु मुऱै। मुऱै मुऱै - ऒव्वॊरुत्तियाग ऎऩ्ऱबडि। कुऱङ्गु - तुडै। ऎन्दै, उन्दै: ऎऩ् तन्दै, उऩ् तन्दै; मरूउ मॊऴि। ऎऴुमुगिल् - ऎऴु वगैप्पट्ट मेगम् ऎऩ्ऱु मुरैक्कलाम्; ऎऴु मेगवगैयिऩ् पॆयर् – “पुट्कलावर्त्तम् - सङ्गारित्तम्, आवर्त्तम्, सम् - वर्त्तम् तुरोणम्, काळमुगियोडु नीलवरुण मॆऩ, ऎऴु मुगिलिऩ् पॆयरागुम्मे" ऎऩ्ऱ तिवागरत्तालऱिग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEvaki says in this pAsuram that it is not only that she had lost, but even vasudhEvar lost because he married her.
+
+*mundhai nanmuRai anbudai magaLir muRai muRai thandham kuRangidai iruththi*  
+*endhaiyE*!*endhan kulapperunjudarE*!*ezhil mugil gaNaththu ezhil kavarERE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*anbudai* – being affectionate  
+*mundhai nal muRai magaLir* – ladies who have been hereditarily having good relationships  
+*tham tham kuRangidai*– in their respective lap  
+*muRai muRai* – in turns  
+*iruththi* – keeping  
+*“endhaiyE* – Oh my swAmy!  
+*endhan kulapperum sudarE* – Oh one who is like a splendorous light in our clan!  
+*ezhu mugil gaNaththu* – seven different types of clouds’  
+*ezhil kavar* – attracting the beauty  
+*ERE* – Oh one who is like a lion! “(praising like this)  
+*undhai yAvan enRuuraippa* – as soon as being asked “Who is your father?”  
+*nin* – your  
+*sem kEzh viralinum* – with the reddish coloured fingers  
+*kaNNinum* – with the corners of the eye  
+*kAtta* – as you showed (that fortune)  
+*nandhan peRRanan* – nandhagOpar had  
+*nalvinai illA nangaL kOn* – my husband, who is without that fortune  
+*vasudhEvan* – vasudhEvar  
+*peRRilan* – did not have
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Women, who are affectionate and who have good relationship through their clans, kept you on their laps, in turns. They praised you in different ways saying “Oh one who is like our lord! Oh one who is like a splendorous light to our clan! Oh one who is a like a lion, having taken in the beauty from seven different types of clouds!” When they asked you “Who is your father?” you showed them with the reddish coloured fingers and through the corners of your eyes. nandhagOpar (who was indicated by you as your father) was very fortunate. My husband, vasudhEvar, did not have that fortune.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mundhai nanmuRai anbudai magaLir** – being affectionate, women who have been related such as aunts, their mothers, their grandmothers et al
+
+**muRai muRai tham tham kuRangidai kidaththi** – keeping (you) in turns, in their laps
+
+**endhaiyE endhan kulap perum sudarE ezhu mugil gaNaththu ezhil kavar ERE**– Oh my swAmy! Oh one who became a radiant light to our clan! Oh one who is like a lion which has won over the beauty of seven different types of cloud!
+
+**undhai yAvan enRu uraippa** – praising like this \[as mentioned above\], when queried “Who is your father?”
+
+**nin sengEzh viralinum kadaik kaNNinum kAtta nandhan peRRanan** – nandhagOpar attained the pride of being shown \[as your father\] through your reddish fingers and the corners of your eye
+
+**nalvinai illA nangaL kOn vasudhEvan peRRilan** – SrI vasudhEvar, because he married me \[who is without any fortune\], lost that fortune\[of being identified by you as your father\]
+
+We will take up the 4th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -545,6 +737,66 @@ tamadhbhutham baalakam ambhujEkshaNam chathurbhujam sankha gadhAryudhAyudham I S
 कण्णबिराऩे! सॆऱिन्द निलावैयुडैय पूर्ण सन्दिरऩ् पोऩ्ऱ तिरुमुगमुम् तिण्णिदाऩ तिरुक्कैयुम् तिरुमार्वुम् तिरुत्तोळुम् तिरुक्कुऴलुम् तिरुनॆऱ्‌ऱियुम् तिरुक्कण्गळुमागिय इव्वयवङ्गळिऩ् सोबैगळाल् विळाङ्गा निऩ्ऱुळ्ळ उऩदु यौवन परुवत्तिलऴगै इप्पोदु नाऩ् कण्णारक् कण्डनुबविया निऩ्ऱेऩागिलुम्, तायारॊरुत्तियैयेयऩ्ऱि वेऱॊरुत्तरैयु मऱियाद इळम् परुव (सैसव)त्तै अनुबविक्क पॆऱामऱ्‌पोऩेऩे! ऎऩ्गिऱ अनुदाबमे ऎऩ् नॆञ्जैक् कॊळ्ळै कॊण्डिरुप्पदऩाल् इप्पोदु अनुबविक्कप् पॆऱ्‌ऱदु ऒरु पॊरुळागत् तोऩ्ऱामल् कऴिविरिक्कमे पुण्बडुत्ता निऩ्ऱ तॆऩ्गिऱाळ्। मदिबुरै-पुरै - उवमवुरुबु। इळमै यिऩ्बम् - यौवन रसम्। कण्णबिराऩ् यौवनबरुव मडैन्द पिऩ्बु तेवगियिऩ् कण्णुक्कु विषयमाग, अप्पोदु अवऩै नोक्कित् तेवगि तऩ् अनुदाबत्तैक् कूऱुम् पासुरम् इत्तिरुमॊऴि - ऎऩ्बदु इप्पाट्टिऩाल् नऩ्गु वॆळिया मॆऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEAvaki says in this pAsuram that she cannot sustain her life since she is a sinner, who lost the joy of enjoying her child.
+
+*kaLi nilA ezhil madhi purai mugamum kaNNanE*! *thiN kai mArvum thiN thOLum*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaNNanE*– Oh kaNNapirAn! \[krishNa\]  
+*kaLi nilA* – having moon which creates happiness  
+*ezhil madhi purai* – matching a full moon  
+*mugamum* – divine face  
+*thiN kai* – divine hands which have strength  
+*mArbum* – divine chest  
+*thiN thOLum* – divine shoulders which have strength  
+*thaLir malar karu kuzhal* – shining brightly below the dark, divine locks, which have been decorated with tender leaves and flowers  
+*piRai adhuvum* – the divine forehead which is like the crescent of the moon on the third day \[after new moon day\]  
+*thadangoL* – being broad  
+*thAmarai kaNgaLum* – divine eyes which are like lotus flower (all these)  
+*polindha iLamai inbaththai* – the beauty of youthfulness which is shining beautifully  
+*inRu* – now  
+*endhan kaNNAl* – with my eyes  
+*paruguvERku* – to me who is imbibing  
+*ivaL thAy ena ninaindha* – knowing only ‘She is my mother’  
+*aLavu il piLLaimai* – happening in infancy  
+*inbaththai* – the happiness  
+*izhandha* – one who lost (without enjoying)  
+*pAviyEn enadhu* – the sinner, my  
+*Avi* – life  
+*nillAdhu* – will not sustain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh kaNNapirAn! I am now imbibing the beauty of youthfulness which is shining beautifully, with various limbs of your divine form, such as the divine face which looks like a full moon which gives happiness to the beholders, the strong arms, the divine chest and the strong shoulders, the divine forehead which appears like the crescent of the moon, below the dark and radiant hair which is decked with tender leaves and flowers, the broad, divine eyes which are like lotus flower. I, who had committed lot of sins, lost out on looking at your beauty when you were an infant, when you would have known only me, your mother, and no one else. My life will not sustain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kaLi nilA ezhil madhi purai mugamum** – the divine face which is like a full moon, which is brimming with the brightness of moon enjoyed by everyone.
+
+**kaNNanE thiN kai mArvum thiN thOLum** – *kaNNanE* – dhEvaki calls out to krishNa. hanuman tells SrI rAma when they meet for the first time, as in SrI rAmAyaNam kishkindhA kANdam 3-15 SlOkam “*AyathAScha suvruthAscha bhAhava*: *parighOpamA*: l *sarva bhUshaNa bhUshArhA*: *kimartham na vibhUshithA*: \|\|” (Why are the divine shoulders \[of SrI rAma\] which are long and well rounded, worthy of being decorated with ornaments, not decorated?) kaNNan has firm, divine hands, divine chest and divine shoulders which are great to be praised.
+
+**thaLir malark karunguzhal piRai adhuvum** – divine forehead which appears below the dark, divine hair which has been decked up with tender leaves and flowers, making people to exclaim whether it is a crescent of moon.
+
+**thadam koL thAmaraik kaNgaLum** – just as a huge lotus flower fills up an entire pond, kaNNan’s divine eyes were so wide that it made wonder whether the divine form was made of only his eyes.
+
+**polindha iLamai inbaththai inRu endhan kaNNAl paruguvERku** – to me \[his mother\] who is imbibing through my eyes, the shining youthfulness which is brightened by the beauty of the divine limbs.
+
+**ivaL thAyena ninaindha aLavil piLLaimai inbaththai izhandha pAviyEn** – as an infant, he would have known only me and no one else. At that time, I would have enjoyed his beauty. But I have sinned so much that even after seeing his youthful state and enjoying it, only sorrowfulness remains within me.
+
+**enadhu Avi nillAdhE** – I cannot sustain my life.
+
+Next, we will take up the 5th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०५ मरुवुनिन् तिरुनॆऱ्ऱियिल्
 
@@ -664,6 +916,61 @@ Exasperated in her efforts, and realizing the futility of her endeavor, Yashoda 
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 तिरुनॆऱ्‌ऱिले कूडप्पिऱन्दाऱ्‌पोल अमैन्दु विळङ्गुम् सुट्टियाऩदु असैयुम्बडि नी मुत्तङ्गॊडुप्पदैयुम् इऴन्देऩ्; नम् कुऴन्दैयिऩ् मुगम् तगप्पऩारिऩ् मुगम् पोलवे इरुक्किऱदु! “ऎऩ्ऱु सॊल्लिक् कॊण्डु उऩदु मुगत्तैच् चन्दोषमाग पार्त्तु निऱ्‌कुम् पोदु नी विरल्गळै वायिऩुळ्ळे वैत्तुक्कॊण्डु पाल्योसिदमाग सीऱ्‌ऱम् तोऱ्‌ऱच्चॊल्लुम् मऴलैच् चॊऱ्‌कळैयुम् नाऩ् केट्कप्पॆऱामल् इऴन्देऩ्। इऴप्पदऱ्‌कु नाऩॊरुत्ति एऱ्‌पट्टाऱ्‌पोले अनुबविप्पदऱ्‌कु यसोदैप् पिराट्टि यॆऩ्बाळॊरुत्ति एऱ्‌पट्टाळ्, उऩ् लीला रसङ्गळॆल्लावऱ्‌ऱैयुम् अवळे पॆऱ्‌ऱऩळ् ऎऩ्गिऱाळ्। “मुत्तम् तरुदलुम्, उरैक्कु मव्वुरैयुम् ऒऩ्ऱुम् पॆऱ्‌ऱिलेऩ् “ऎऩ्ऱु अन्वयम् वॆगुळियाय् निऩ्ऱु -सीऱुबाऱॆऩ्ऱु पेसुदल् कुऴन्दैगळिऩ् इयल्वाम्। यसोदै ऒरुविद नोऩ्बुम् नोऱ्‌कादे यात्रुच्चिगमागवे कण्णबिराऩुडैय अदिमानुषसीलव्रुत्त वेषङ्गळैऩैत्तयुङ् गाणप्पॆऱ्‌ऱमै पऱ्‌ऱित् तॆय्वनङ्गै ऎऩप्पट्टाळ्। कुऴलिऩिदियाऴिऩिदॆऩ्बर् तम्मक्कळ्, मऴलैच् चॊऱ्‌केळादवर्।" (कुऱळ्।)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+She says in this pAsuram that she did not have the fortune that the most fortunate yaSOdhA had.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nin thiru neRRIyil* – on your divine forehead  
+*maruvum* – fitting brightly  
+*chutti* – the ornament worn on forehead  
+*asai thara* – to sway  
+*maNi vAyidai* – with your beautiful mouth  
+*muththam tharudhalum* – planting kisses  
+*undhan thAdhaiyaip pOlum* – like your father  
+*vadivu* – (your) form  
+*kaNdu koNdu* – enjoying it  
+*uLLam uL kuLira* – to make the mind feel happy  
+*sem siRu vAyidai* – in the reddish, divine mouth  
+*viralaich chErththu* – putting the divine fingers inside  
+*veguLiyAy ninRu* – standing with anger  
+*urailkkum avvuraiyum* – the gibberish that you utter, all these  
+*onRaiyum* – even one  
+*thiru iLen* – one without fortune, I  
+*peRRIlEn* – have not enjoyed  
+*dheiva nangai yaSOdhai* – yaSOdhAp pirAtti who could be considered as a celestial person  
+*ellAm peRRALE* – (all those childish activities) she enjoyed completely
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have not had the fortune to enjoy any of your childhood activities such as planting kisses with your mouth even as the ornament *chutti* worn on your divine forehead; having a beautiful form similar to your father’s which would make my mind feel happy; putting your divine fingers inside your reddish mouth and speaking gibberish, while you stand with anger. yaSOdhAp pirAtti, who could be considered as a celestial lady, had the fortune to enjoy all these, completely.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maruvu nin thiru neRRiyil chutti asai thara** – the ornament *chuttii* worn on the forehead was fitting so well with the forehead that it made one to wonder “Was it born along with the divine forehead?” As it swayed . . .
+
+**maNi vAyidai muththam tharudhalum** – planting kisses with your beautiful mouth
+
+**un thAdhaiyaip pOlum** – like your father, vasudhEvar
+
+**vadivu kaNdu koNdu uLLam uL kuLira** – looking at your \[beautiful\] form, my mind felt completely happy.
+
+**viralaich chenjiRu vAyidaich chErththu veguLiyAy ninRu uraikkum avvuraiyum** – putting your divine fingers inside your reddish, little mouth, standing with anger and speaking gibberish; the implied meaning is that the words spoken by kaNNan even in anger have a beauty.
+
+**thiruvilEn onRum peRRilEn** – I am such an unfortunate person that I even lost the experience of enjoying the childhood activities \[of my son\].
+
+**ellAm dheiva nangai yaSOdhai peRRALE** – just as I was born to lose everything, yaSOdhA was born to enjoy everything. Such a celestial person, yaSOdhA, experienced all your childhood activities, without missing even one.
+
+We will take up the 6th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -811,6 +1118,68 @@ kevalAnubhavAnanda svarUpaH sarvabuddhidRRik ॥
 कुळिर्न्दु अऴगिय तामरैप्पूप्पोले अलर्न्द तिरुक्कण्गळैयुडैय कण्णबिराऩे! नी सॆम्मण्णिले पुऴुदियळैन्दु विळैयाडुम्बोदु तवऴ्न्दु सॆल्वदऩालुम् तट्टुत्तडुमाऱित् तरैयिल् कालूऩ्ऱियु मूऩ्ऱादुम् नडप्पदऩालुम् पुऴुदि मण्णै अळैन्द अक्कोलत्तोडे वन्दु ऎऩ् मार्विले कट्टिक् कॊण्डु किडक्कप्पॆऱ्‌ऱिलेऩे!; ऎल्लात् तिरुविरल्गळालुम् प्रसादत्तै वारि अमुदु सॆय्युम् पॊदु वायदु कैयदाग मिगुन्द प्रासदत्रैयु मुण्णप् पॆऱ्‌ऱिऩलेऩे!; आट्टिऩ् कऴुत्तिल् मुलै (अदर्) पोले ऎऩ्ऩै ऎऩ् ताय् वीणागवेयऩ्ऱो पॆऱ्‌ऱाळॆऩ्गिऱाळ्।         “सॆम्मण् पॊडियिल् तवऴ्न्दु  आडि, ऎऴुन्दु तळर्न्ददोर्  नडैयाल् वन्दु ऎऩ्ऱऩ् मार्विल् मऩ्ऩिडप् पॆऱ्‌ऱिलेऩ्” ऎऩ्ऱु अन्वयित्तुप्पॊरुळ् कॊळ्ळुदल् सालच्चिऱक्कुम् इप्पाट्टिऩ् मुऩ्ऩडिगट्कु “ मक्कण् मॆय्दीण्डलुडऱ्‌किऩ्बम् “ ऎऩ्ऩुङ् गुऱळैयुम् पिऩ्ऩडिगट्कु “अमिऴ्दिऩु माऱ्‌ऱ विऩिदे तम् मक्कळ् सिऱुगैयळाविय कूऴ्”  ऎऩ्ऩुङ् गुऱळैयुम् निऩैक्क।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEvaki is lamenting in this pAsuram as to why her mother gave birth to her.
+
+*thaNNam thAmaraik kaNNanE*! *kaNNA*! *thavazhndhu ezhundhu thaLarndhadhOr nadaiyAl  
+maNNil sembodi Adi vandh(u) endhan mArvil mannidap peRRilEn andhO*!  
+*vaNNach chenjiRu kaiviral anaiththum vAri vAykkoNda adisilin michchil  
+uNNap peRRilEn O*! *koduvinaiyEn ennai enseyyap peRRadhu emmOyE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thaN am thAmaraik kaNNanE* – Oh one with divine eyes which appear like a cool, beautiful lotus flower!  
+*kaNNA* – Oh kaNNapirAn! (krishNa)  
+*thavanzhndhu* – crawling \[on all fours\] (you)  
+*ezhundhu* – getting up  
+*thaLarndhadhOr nadaiyAl* – with a tottering walk, which was unsteady  
+*semmaN podiyil* – in reddish soil  
+*Adi* – playing  
+*vandhu* – coming (in that state)  
+*endhan mArvil*– on my chest  
+*mannidap peRRilEn* – I did not have the fortune of your hugging me!  
+*andhO* – What a misfortune that I have had!  
+*vaNNam sem siRu* – beautiful, red and small  
+*kai viral anaiththum* – with all the divine fingers  
+*vAykkoNda* – eaten  
+*adisilin* – the food’s  
+*michchil* – remnants  
+*uNNap peRRilEn* – I did not have the fortune to eat  
+*O* – Alas!  
+*koduvinaiyEn* – I have become a great sinner!  
+*emmOy* – my mother  
+*ennai* – me  
+*en seyya* – for what purpose  
+*peRRadhu* – gave birth to?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh kaNNapirAn, with divine eyes which appear like a cool, beautiful lotus flower! I did not have the fortune when as a small child, you would crawl on all fours, get up, walk unsteadily in your tottering style, play in reddish soil and embrace me in that state. I did not have the fortune of eating the remnants of food sticking to your mouth after you had eaten the food with all your divine, beautiful, red and small fingers. I have become a great sinner. Why did my mother give birth to me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thaNNam thAmaraik kaNNanE kaNNA** – Oh krishNa, who has divine eyes which look like a blossomed cool, beautiful lotus flower!
+
+**thavazhndhu ezhundhu thaLarndhadhOr nadaiyAl** – with the tottering walk in which you would crawl, then try to get up, begin to walk
+
+**maNNil sembodi Adi vandhu endhan mArvil mannidap peRRilEn andhO** – since the place had reddish soil, you would apply that soil on your body, and in that state, you would have come and hugged me. Alas! I missed that.
+
+**vaNNam sem siRu kaiviral anaiththum vAri vAykkoNda adisilin michchil uNNappeRRilEn O! koduvinaiyEn** – Alas! I did not have the fortune of eating the remnants of food \[which remained on your mouth\] after you had eaten the food with all your beautiful, reddish, divine fingers.
+
+**ennai enseyyap peRRadhu emmOyE** – Did my mother give birth to me only so that I would remain the reigning queen to the king and to not have the fortune of eating the remnants of food from her child?
+
+Was it not said in thirukkuRaL 64 “*amizhdhinum ARRa inidhE tham makkAL siRu kai aLAviya kUzh*” (the remnants of food in which the little hand of their children has dabbled will be far sweeter (to the parent) than ambrosia) and in thirukkuRaL 65 “*makkaL meythINdal udaRkinbam maRRu avar soRkEttal inbam sevikku*” (children’s touch gives happiness to the body and hearing their words gives happiness to the ears)?
+
+Next, we will consider the 7th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०७ कुऴकनेयॆन् तन्
 
@@ -925,6 +1294,63 @@ I don’t have the fortune of feeding you milk like that:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ऒरु मुलैयै वाय्मडुत्तु ऒरु मुलैयै नॆरुडिक्कॊण्डु इरुमुलैयुम् मुऱैमुऱैया येङ्गि यिरुन्दुणाये“ (पॆरियाऴ्वार् तिरुमॊऴि २-२-८) ऎऩ्ऱु यसोदै कण्णऩै वेण्डिक्कॊण्डु अव्वाऱे पॆऱ्‌ऱऩळ् ऎऩ्बदै अऱिन्द तेवगि, अप्पाक्कियम् तऩक्कु नेरामऱ्‌ पोऩदु पऱ्‌ऱि वरुन्दुगिऩ्ऱाळ्। नी ऎऩ् कुडङ्गैयिल् साय्न्दुगॊण्डु ऒरुगैयाले (ऎऩदु) ऒरु मुलैक्काम्बै नॆरुडिक्कॊण्डुम् मऱ्‌ऱॊरु मुलैयैत् तिरुप्पवळत्तिल् वैत्तुक्कॊण्डुम् नडुनडुवे ऎऩ्ऩै इऩिदाग नोक्कुम् नोक्कत्तै अनियायमाय् इऴन्दॊऴिन्देऩे! ऎऩ्गिऱाळ्। कुऴगऩ् - ऎल्लारोडुम् कलन्दु परिमाऱुवदैये इयल्वाग वुडैयवऩ् कोमळम्-सुगुमारम्। कुडङ्गै ऎऩ्बदऱ्‌कु “ उळ्ळङ्गै” ऎऩ्ऱु सिलर् पॊरुळ् कूऱुवर्; अप्पॊरुळ् उण्डायिऩुम्  इव्विडत्तिऱ्‌कु अदु पॊरुळल्ल; पॆण् पिळ्ळैगळ् कुऴन्दैगट्कु मुलै कॊडुक्कुम्बोदु तमदु मुऴङ्गैयिले कुऴन्दैयै वैत्तुक्कॊण्डु मुलै कॊडुप्पदु वऴक्कमादलाल् इङ्गुक् कुडङ्गै ऎऩ्बदऱ्‌कु “मुऴङ्गै” ऎऩ्ऱु पॊरुळ् कॊळ्ळुवदऱ्‌कु तगुदि “ऎट्टुणैप्पोदु ऎऩ् कुडङ्गालिरुक्क किल्लाळ्” इत्यादि इडङ्गळिल् कुडङ्गाल् ऎऩ्बदऱ्‌कु ‘मुऴङ्गाल्’ ऎऩ्ऱु पॊरुळ् कॊळ्ळ वेण्डुमाऱ्‌ऱिक् “कुडङ्गैयिल् मण् कॊण्डळन्दु” इत्यादि स्तलङ्गळिल् ‘उळ्ळङ्गै’ ऎऩ्ऱ पॊरुट्कुप् पादगमिल्लै यॆऩ्ग। नॆरुडा, अरुळा - ‘सॆय्या’ ऎऩ्ऩुम् वाय्प्पाट्टु विऩैयॆच्चम्; नॆरुडि, अरुळि ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, dhEvaki laments about the pleasures which she had not enjoyed when krishNa was a child.
+
+*kuzhaganE*! *endhan kOmaLap piLLAy*! *gOvindhA*! *en kudangaiyil manni  
+ozhugu pErezhil iLam siRu thaLir pOl oru kaiyAl oru mulai mugam nerudA  
+mazhalai mennagai idai idai aruLA vAyilE mulai irukka en mugaththE  
+ezhil koL nin thiruk kaNNinai nOkkam thannaiyum izhandhEn izhandhEnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kuzhaganE* – Oh one who has the nature of mingling with everyone!  
+*endhan kOmaLap piLLAy* – Oh my child who has distinguished beauty!  
+*gOvindhA* – Oh gOvindha! \[one who looks after cows\]  
+*en* – my  
+*kudangaiyil manni* – fitting well in the hand  
+*ozhugu pEr ezhil* – beauty flooding in  
+*iLa siRu thaLir pOl* – being very soft and like a tender leaf  
+*oru kaiyAl* – with one divine hand  
+*oru mulai mugam* – one bosom  
+*nerudA* – feeling with the hand  
+*mulai* – the other bosom  
+*vAyilE irukka* – as it is in (your) divine mouth  
+*en mugaththu* – looking at my face  
+*mazhalai mel nagai aruLA* – smiling mercifully  
+*nin thiru kaN iNai ezhil koL nOkkam thannaiyum* – the beautiful glance of your divine eyes with which you shower your mercy  
+*izhandhEn izhandhEnE* – Alas! I have lost.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who mixes easily with everyone! Oh my child who has distinguished beauty! Oh one who looks after cows! I have lost the fortune of having you in my arms as I was nursing you, playing with one bosom with your soft, tender like hand and having the other bosom in your mouth, looking at me and smiling mercifully. I have also lost the beautiful glance with which you look at me and shower your mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kuzhaganE endhan kOmaLap piLLAy** – The word *kuzhagan* refers to a child who mingles with everyone. The implied meaning is that when one is engaged with daily routines such as churning curd to get butter etc, without looking at the child, the child will indulge in activities due to which one will forget the work in which one is involved and look only at the child.
+
+**kOmaLap piLLAy** – one who has such a soft form that merely looking at him will make his body to become reddish.
+
+**gOvindhA** – one who had plenty of cows and calves even at the time of birth. This indicates the engagement which dhEvaki had with krishNa in his infant days.
+
+**en kudangaiyil manni** – being in my hand
+
+**ozhugu pErezhil iLam siRu thaLir pOl oru kaiyAl oru mulai mugam nerudA** – with your divine hand, in which beauty is flooding, and which is like a tender leaf, stroking the bosom so that she will give milk wholeheartedly.
+
+**mazhalai mennagai aruLA vAyilE mulai irukka in mugaththE** – smiling, now and then, with the infant face even as the other bosom was inside his mouth, making her to give milk.
+
+**ezhilkoL nin thirukkaNNiNai nOkkam thannaiyum izhandhEn izhandhEnE** – Your divine eyes are so beautiful that they will even make those who are not involved in this to get involved. I have lost that glance too. By letting you to go soon after you were born, I have lost the enjoyment of your childish activities.
+
+We will next take up the 8th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -1074,6 +1500,74 @@ Devaki continues with her salutations and reveals His avathAra rahasyam this way
 "तारार् तडन्दोळ्गळुळ्ळ ळवुङ्गै नीट्टि, आराद वॆण्णॆय् विऴुङ्गि” ऎऩ्ऱबडि - वॆण्णॆयि लुण्डाऩ आदरादिसयत्ताले कैमुऴुदुम् वॆण्णॆय्क् कुडत्तिले पुगविट्टु अळैवऩादलाल् “आऴव मुक्कि मुगक्किऩु माऴ्गडल् नीर्, नाऴिमुगवादु नाऩाऴि” ऎऩ्गिऱ सामान्यमाऩ सॆय्दियैयुम् अऱियादे अविवेगन् दोऱ्‌ऱच् चॆय्द कारियङ्गळैक् काणप् पॆऱ्‌ऱिलेऩ्, ऎऩ्गिऱाळ् मुदलडियिल्। “हस्तुम् कुम्बे॥।विच्व कोप्ता" [कोबालविंसदि-तेसिगऩ्) ऎऩ्ऩुम्बडियाऩ निलैयैक् काणप्पॆऱ्‌ऱिलेऩे यॆऩ्गिऱाळ् इरण्डामडियिऩ् मुऱ्‌पगुदियिल्। 'अडिप्पदऱ्‌कु = अडिप्प, अदऱ्‌कु ऎऩप् पिरिन्दुरैत् तलुमाम्; तॊगुत्तल्। कण्णऩ् तयिरैक् कळवाडि उण्णुम्बोदु यसोगै कण्डु तडियुम् ताम्बु मॆडुत्तवाऱे ''तायॆडुत्त सिऱु कोलुक् कुळैन्दोडित्, तयिरुण्ड वाय् तुडैत्त मैन्दऩ्' ऎऩ्ऱबडि अन्दत् तयिरै मऱैप्पदागत् तुडैत्तुक्कॊळ्ळ आरम्बित्तु वाय्निऱैयच् चुऱ्‌ऱिलुम् पूसिक्कॊळ्वऩ्; पिऱगु यसोदैयाल् अडिबट्टु अऴुवऩ्, अञ्जिऩाऱ्‌पोल् नोक्कुवऩ्, वाय् तुडिक्कुम्बडि विक्कि विक्कि अऴुवऩ्, कडैसियाग अञ्जलि पण्णुवऩ्; आग इक्कोलङ्गळै यॆल्लाम् कण्डु आगन्दत्तिऩ् ऎल्लैयिले निऱ्‌कुम्बडियाऩ पाक्कियम् यसोदैक्कुक् किडैत्तदेयऩ्ऱिच् चुमन्दु पॆऱ्‌ऱ ऎऩक्कुक् किडैक्कामऱ्‌ पोयिऱ्‌ऱे! ऎऩ्ऱु वरुन्दुगिऩ्ऱाळ्। (तॊल्लैयिऩ्बत्तिऱुदि कण्डाळे।) “आनन्दोप्रम्हेदु व्यजानात्'' ऎऩ्ऱ उबनिषत्तिऩ्बडि – तॊल्लैयिऩ्बम् ऎऩ्ऱु ऎम्बॆरुमाऩागिय कण्णऩैये सॊल्लिऱ्‌ऱाय्, अबरिच्चिन्दऩाऩ अवऩै यसोदै परिच्चिन्नऩाक्कि विट्टाळे! ऎऩ्ऱुरैप्पदु मॊऩ्ऱु: अऴुगैयुम् तॊऴुगैयुम् परिच्चिन्नर्गळुडैय क्रुत्यमिऱे। (परिच्चिन्नर् - ऒरळवु पट्टवर्।)
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEvaki says in this pAsuram that it is only yaSOdhAp pirAtti, who had enjoyed all the activities of krishNa in his childhood days, which she could not see and enjoy, and who is the most fortunate one.
+
+*muzhudhum veNNey aLaindhu thottuNNum mugizh iLam siRuththAmaraik kaiyum  
+ezhil koL thAmbu koNdadippadhaRk(u) eLgu nilaiyum veN thayir thOyndha sevvAyum  
+azhugaiyum anji nOkkum annOkkum aNikoL senjiRu vAy nELippadhuvum  
+thozhugaiyum ivai kaNda asOdhai thollai inbaththiRudhi kaNdALE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*veNNey* – butter  
+*muzhudhum* – whatever was inside the pot  
+*aLaindhu* – playing (with hand)  
+*thottu uNNum* – stealing and eating  
+*iLa mugizh thAmarai siRu kaiyum* – small divine hands which were like tender leaves and like lotus flower  
+*ezhil koL thAmbu koNdu* – with a beautiful rope  
+*adippadhaRku* – to beat (for that)  
+*eLgum nilaiyum* – standing in a scared manner  
+*veN thayir thOyndha* – together with white curd  
+*sem vAyum* – and reddish mouth  
+*azhugaiyum* – crying  
+*anji nOkkum annOkkum* – that scared look  
+*aNi koL sem siRu vAy neLippadhuvum* – twisting the beautiful reddish mouth  
+*thozhugaiyum* – performing anjali (cupping the palms together) (all these)  
+*kaNda asOdhai* – yaSOdhAp pirAtti, who saw and enjoyed  
+*thollai inbaththu* – unbounded pleasures  
+*iRudhi kaNdAL* – saw the boundary
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+yaSOdhAp pirAtti saw and enjoyed the boundary of unbounded pleasures when you \[krishNa\], as a child, played with your small, divine hands which were like tender leaves as well as a lotus flower, inside the pot containing butter, stealing and eating it; when she beat you with a beautiful rope (for stealing that butter), you stood in a scared manner; when you were crying after being caught, with your reddish mouth smeared with white curd; when you twisted your beautiful reddish mouth, performed anjali with your hands and stood with that scared look on your face.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**muzhudhum veNNey aLaindhu** – this refers to his act of putting in his entire hand instead of only the forehand inside the pot of butter, in order to take out the butter due to his desire for it; he was playing with the butter with his hand, before taking it.
+
+**thottu uNNum** – he probably thought that since he was going to steal the butter, only if he inserted his entire hand, would he be able to take out the butter. Just as poygai AzhwAr, the first among the first three AzhwArs, had said in his mudhal thiruvandhAdhi pAsuram 24 “*viralodu vAy thOyndha veNNey kaNdu Aychchi uralOdu uRappiNiththa nAnRu kural OvAdhu Engi ninaindhu ayalAr kANa irundhilaiyE OngOdhavaNNA urai*” (Oh one with the complexion of ocean with rising waves! Please tell the truth yourself. Were others not looking at you in amusement when \[your mother\] yaSOdhAp pirAtti tied you securely to a mortar after seeing butter on your divine fingers and divine mouth? Did you not cry out without stopping, even as you were yearning to steal butter, even then?), did he not cry with a loud voice so that everyone would know that he had stolen and eaten butter!
+
+**mugizh iLam siRu thAmaraik kaiyum** – in the previous pAsuram, AzhwAr had cited a tender leaf as an allegory for the complexion of his hand “*iLanjiRu thaLir pOl oru kaiyAl*”. Here, he cites a lotus flower which has just blossomed as an allegory for the beauty of his hand which appeared blossomed.
+
+**ezhil koL thAmbu** – AzhwAr describes the rope in a distinguished manner as “*ezhil koL thAmbu*” (beautiful rope) since it is touching the divine form of emperumAn which he desires to touch. In the fourth decad of this prabandham, did he not say “Even this status of a king is not needed; if we could get the feel of emperumAn’s divine form, we could even be an *achEthana* entity (one without knowledge)”!
+
+**koNdu adippadhaRku eLgu nilaiyum** – AzhwAr had said “*ezhil koL thAmbu*” considering that it was touching the divine form of emperumAn. Yet, when she \[yaSOdhA\] beat kaNNan with a rope which she could lay her hand on, AzhwAr is involved with that status of kaNNan too, as he stood, trembling in fear of that rope.
+
+**veN thayir thOyndha sevvAyum** – once yaSOdhA tells him “You have stolen curd” and attempts to beat him for that, he will smear the curd on his face in order to hide the curd that he had stolen. AzhwAr engages with the white curd and reddish mouth in that stage.
+
+**azhugaiyum** – he cried because despite telling her that he had not stolen, she had caught him for stealing.
+
+**anji nOkkum annOkkum** – as soon as he started crying, would she not tell him “Shut your mouth”? Fearing that, manifesting that fear on his face, he would look at her.
+
+**aNi koL senjiRu vAy neLippadhuvum** – he could not help crying since she accused him of stealing. He could not cry too, since she threatened him not to cry. Hence, he twists his beautiful, reddish small mouth. AzhwAr experiences that and says this.
+
+**thozhugaiyum** – in order to prevent her from beating him, he did what anyone would when they had no other option – performing anjali (cupping the palms together). Since he knows that the way to remove the offence of someone who has committed an offence is to perform an anjali, in order to get rid of his offence \[of stealing\], he performs an anjali towards yaSOdhAp pirAtti.
+
+**ivai kaNda asOdhai** – yaSOdhAp pirAtti, who saw all these, in person
+
+**thollai inbaththu iRudhi kaNdALE** – she experienced the boundary of experiencing paramapadham which is without any boundary. paramapadham is cited as without any boundary in authentic texts; in the ecstasy experienced by nithyars \[permanent dwellers of paramapadham\] and mukthars \[those who attained paramapadham after being liberated from samsAram\] in paramapadham, since they would not be able to see his acts of crying and performing anjali, the opinion here is that even that paramapadham appeared to have a boundary. There is no shortcoming in saying that while everyone goes there to worship him, he has come here to perform the act of worshipping here itself and hence, there was a boundary to that experience too.
+
+Next, we will consider the 9th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०९ कुन्ऱिनाल् कुडैकवित्तदुम्
 
@@ -1203,6 +1697,68 @@ if you can do it again:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इडैयर्गळ् तेवेन्दिरऩुक्कॆऩ्ऱु समैत्त सोऱ्‌ऱैक् कण्णबिराऩ् कोवर्त्तऩ मलैक्कु इडुवित्तवाऱे इन्दिरऩ् पसियिऩ् कॊडुमैयाल् ऎऴुनाळ् विडामऴै पॆय्वित्तुप् पसुक्कळुक्कुम् कऩ्ऱुगळुक्कुम् इडैयर्क्कुम् पॆरुङ्गष्टत्तै विळैप्पदागत् तॊडङ्गिऩवळविल् कोवर्त्तग किरियैक् कुडैयाग ऎडुत्तुत् ताङ्गि निऩ्ऱु ऒरुवर् मेल् ऒरु तुळि मऴै विऴादबडि कात्तरुळिय अऱ्‌पुग सेष्टिदत्तैयुम्, "क।म नामे न। नागरासायवम्" ऎऩ्ऱबडि ऒव्वॊरु आय्च्चियिऩ् पक्कत्तिलुम् ऒव्वॊरु कण्णऩागप् पल्लायिरम् रूबङ्गळॆडुत्तु निऩ्ऱु सॆय्द रासक्रीडैयैयुम्, तलैयिले अडुक्कुक्कुडमिरुक्क, इरुदोळ्गळिलुम् इरुगुडङ्गळिरुक्क इरुगैयिलुम् कुडङ्गळै एन्दि आगासत्तिले ऎऱिन्दु आडुवदॊरु कूत्तागिय कुडक्कूत्तु आडिऩबडियैयुम्, "कऩ्ऱिऩै वालोलै कट्टिक् कऩिगळुगिर वॆऱिन्दु" ऎऩ्ऱबडि वत्सासुरऩैक् कॊण्डु कबित्तासुरऩै मुडित्त तिव्य सेष्टिदत्तैयुम्, “नञ्जुमिऴ् नागङ्गिडन्द नऱ्‌पॊय्गै पुक्कु, अञ्जप्पणत्तिऩ् मेऱ्‌ पाय्न्दिट्टरुळ् सॆय्द” ऎऩ्ऱबडि पॊय्गै कलङ्गक् काळियनागत्तिऩ् मेऱ्‌ पाय्न्दिट्टु अवऩ् नीण्मुडि यैन्दिलुम् निऩ्ऱु नडञ्जॆय्दवाऱ्‌ऱैयुम्, इवैबोल्वऩ मऱ्‌ऱुम् पल विजय सेष्टैगळैयुम् यसोदैक्कुक् काट्टिऩैये यऩ्ऱिप् पावियेऩ् कण्णुक्कु नी ऒऩ्ऱैयुङ् गाट्टविल्लै; कीऴ् नडन्दवऱ्‌ऱै यॆल्लाम् ऎऩक्काग मऱुबडियुम् ऒरुदडवै सॆय्दु काट्टक्कूडुमा ऎऩ् अप्पऩे! ऎऩ्गिऱाळ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEvaki tells krishNa, in this pAsuram, that he should show all the activities which he had done in his younger days so that she could rid herself of the shortcoming of not having seen all these earlier.
+
+*kunRinAl kudai kaviththadhum kOlak kuravai kOththadhuvum kudamAttum  
+kanRinAl viLaveRindhadhuvum kAlAl kALiyan thalai midhiththadhum mudhalA  
+venRi sEr piLLai nal viLaiyAttam anaiththilum angu ennuL uLLam kuLira  
+onRum kaNdidap peRRilEn adiyEn kANumARu ini uNdenil aruLE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kunRinAl* – gOvardhana mountain  
+*kudai kaviththadhum* – standing, holding it as an umbrella  
+*kOlam* – beautifully  
+*kuravai kOththadhuvum* – dancing with gOpikAs (cowherd girls)  
+*kudamAttum* – dancing with pots  
+*kanRinAl viLavu eRIndhadhuvum* – killing a demon, who was in the form of wood apple, with another demon, who was in the form of calf  
+*kAlAl* – with the divine feet  
+*kALiyan thalai* – on the head of a snake, kALiyan  
+*midhiththadhum mudhalA* – trampling him, all these  
+*venRi sEra* – with victory  
+*nal piLLai viLaiyAttam ananiththilum* – in all the playful activities of distinguished children  
+*onRum* – even one  
+*en uLLam uL kuLira* – such that my mind becomes happy and cool  
+*adiyEn* – this servitor, I  
+*angu kaNdidap peRRilEn* – have not seen from thiruvAyppAdi (SrI gOkulam)  
+*ini* – now  
+*kANum Aru* – the way to see it  
+*uNdu enil* – if it is possible  
+*aruL* – please shower your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The servitor that I am, have not seen any of the activities of yours in thiruvAyppAdi, which you have performed, which are typical, playful, victorious activities of distinguished children – holding gOvardhana mountain like an umbrella, dancing with cowherd girls, dancing with pots, killing a demon in the form of wood apple with another demon in the form of a calf, trampling the head of snake kALiyan with your divine feet – as a result of not seeing any of these, my mind is not happy and cool. If there is a way out to perform these activities, now, would you mercifully show me these?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kunRinAl kudai kaviththadhum** – the act of protecting cows and cowherds when indhra, upset at having been denied the annual feast on the orders of krishNa and seeing the feast being offered to gOvardhana mountain, created a hailstorm to hurt the cows and cowherds. krishNa held the gOvardhana mountain as an umbrella and protected them.
+
+**kOlak kuravai kOththadhum** – kuravaikkUthu, also called as rAsaleelA, is a beautiful type of dance in which krishNa manifested himself as many, with each \[form of krishNa\] dancing with one gOpikA.
+
+**kudamAttum** – dancing with pots
+
+**kanRinAl viLavu eRindhadhum** – when one demon pervaded a calf and another demon pervaded a wood-apple in order to kill kaNNa, he threw the calf on the wood-apple, killing both the demons.
+
+**kAlAl kALiyan thalai midhiththadhum mudhalA** – with the divine feet, which I desired but could not attain, dancing atop the snake kALiyan who had the nature of a demon. All such activities.
+
+**venRi sEr piLLai nal viLaiyAttam** – activities which are appropriate to one’s courage and childhood stage**,** attracting everyone’s heart.
+
+**anaiththilum angu en uLLam uL kuLira onRum kaNdidap peRRilEn adiyEn** – I, who had considered seeing these as my greatest benefits, did not see even one.
+
+**kANumARu ini uNdenil aruLE** – if you decide, there is nothing which is impossible. AzhwAr is requesting emperumAn to shower his mercy on him so that he could see them \[in the pathos of dhEvaki\].
+
+We will take up the 10th pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -1342,6 +1898,66 @@ PRAANASTHANANDHAYAMIVAIMI PARAM PUMAAMSAM II
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 तेवगिक्कु उडऩ् पिऱन्दवऩाय्क् कण्णऩुक्कु मामऩागिय कंसऩ्, तऩ्ऩैक् कॊल्लप्पिऱन्द तेवबुत्तिरऩ् ऒळित्तु वळर्दलै अऱिन्दु अक्कुऴन्दैयै नाडि युणर्न्दु कॊल्लुम् पॊरुट्टुप् पल असुरर्गळै एव, अवर्गळिल् ऒरुत्तियाऩ पूदऩै यॆऩ्ऩुम् राक्षसि नल्ल पॆण्णुरुवत्तोडु इरविले तिरुवाय्प्पाडिक्कु वन्दु, अङ्गुत् तूङ्गिक्कॊण्डिरुन्द कण्णऩागिय कुऴन्दैयै ऎडुत्तुत् तऩदु विषम् तडविय मुलैयैक् कॊडुत्तुक् कॊल्ल मुयल, पगवाऩाऩ कुऴन्दै अन्द राक्षसियिऩ् तऩङ्गळैक् कैगळाल् इऱुगप् पिडित्तुप् पालुण्गिऱ पावऩैयिले अवळुयिरैयुम् उऱिञ्जि अवळैप् पेरिऩैच्च लिट्टुक् कदऱि उडम्बु नरम्बुगळिऩ् कट्टॆल्लाम् नीङ्गि विऴुन्दु इऱक्कुम्बडि सॆय्दऩऩ् ऎऩ्ऱ वरलाऱु अऱियत्तक्कदु। (कडैप्पट्टेऩ् वॆऱिदे मुलैसुमन्दु) मुलै नॆऱित्तबोदु पालुण्बदऱ्‌कु उऩ्ऩैप् पिळ्ळैयागप् पॆऱ्‌ऱुवैत्तुम् नी वेऱु मुलैयैत्तेडि ओडिऩमैयाल् ऎऩ्मुलै पयऩऱ्‌ऱॊऴिगैयाले इम्मुलै ऎऩक्कुप् पुरैगुऴल् पोले वीणाण सुमैयायिऱ्‌ऱॆऩ्गिऱाळ्। (तञ्जमेल् इत्यादि) नाऩ् मुऩ्ऩमे उयिर्दुऱन्दिरुक्क वेण्डुमायिऩुम् ऎप्पोदायिऩुम् उऩ्ऩैक् काणप्पॆऱवेणुमॆऩ्ऩु मासैयाल् पिराणऩै वलियप्पिडित्तु वैत्तुक्कॊण्डिरुक्किऱेऩॆऩ्ऱु करुत्तु। (तक्कदे इत्यादि) उऩक्कु मुलैप्पाल् वेण्डुम्बोदु ऎऩ्ऩैयुम् विट्टु यसोदैयैयुम् विट्टुप् पूदऩैयैप् पऱ्‌ऱिऩाये! इदुवो तगुदि? ऎऩ्ऱवाऱु
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+dhEvaki blames herself in this pAsuram and tells kaNNan that he has got her as his mother, who is useless for any purpose and is just holding on to life.
+
+*vanjamEviya nenjudaip pEychchi varaNdu nAr narambu ezhak karindhukka  
+nanjamAr tharu suzhi mulai andhO*! *suvaiththu nI aruL seydhu vaLarndhAy  
+kanjan nAL kavar karumugil endhAy*! *kadaippattEn veRidhE mulai sumandhu  
+thanjamEl onRilEn uyndhirundhEn thakkadhE nalla thAyaip peRRAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vanjam mEviya* – being deceitful  
+*nenju udai*– having heart  
+*pEychchi* – pUthanA, the demon  
+*varaNdu ezha* – (flesh and blood) to come out copiously  
+*nAr narambu karindhu ukka* – with the nerves getting burnt and withering  
+*nanjam Ar tharu* – heavily poisoned  
+*suzhi mulai* – bosom which would be under its (poison’s) control  
+*nI suvaiththu aruL seydhu* – you took in, mercifully  
+*vaLarndhAy* – you grew up  
+*andhO* – how cruel!  
+*kanjan nAL kavar* – one who stole the longevity of kamsan  
+*karumugil endhAy* – one who is like a dark cloud!  
+*veRidhE mulai sumandhu* – (I) carried the bosom without any purpose  
+*kadaippattEn* – became the lowliest among the lowly  
+*thanjam onRu ilEn* – (apart from you, I am) without any refuge  
+*uyndhirundhEn* – (to see you) I held on to my life  
+*thakkadhu*– appropriate for you  
+*nalla thAyai* – a good mother  
+*peRRAy* – have attained
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+pUthanA, the demon, came with a deceitful heart, with heavily poisoned milk in her bosom. You took her bosom in, mercifully, in such a way that her blood and flesh came out copiously and her nerves got blackened and withered. How cruel (was this event) that you had to face these and grow up like this! Oh one who reduced the longevity of kamsan! Oh one who is like a dark cloud! I carried my bosom without any purpose and became the lowliest among lowly people \[since I could not feed you when you were an infant\]. I have no refuge (apart from you) and I held on to my life (just to see you). What an appropriate mother have you attained! \[said in sarcasm\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vanjam mEviya nenjudaip pEychchi** – those who see kaNNan should only be honest. Despite seeing him, pUthanA, the demon, was full of deceit.
+
+**varaNdu nAr narambu ezhak karindhu ukka** – her flesh and blood to come out copiously along with her milk and the rest of the body with nerves and skin to become burnt out and withering
+
+**nanjam Ar tharu suzhi mulai andhO suvaiththu nI aruL seydhu vaLarndhAy** – you grew up by drinking the milk, which was poisoned, from her bosom; the poison was such that it could destroy even the bosom which was holding it. You drank the milk as if it had been ambrosia which will sustain you. How cruel! AzhwAr is transposing pUthanA’s anger on her bosom. *suzhi*– anger.
+
+**kanjan nAL kavar karu mugil endhAy** – you destroyed kamsan’s longevity and got the complexion of your divine form through that \[darkness refers to magnanimity like a cloud\]. Through that act and the beauty of your divine form, you enslaved me.
+
+**kadaippattEn veRidhE mulai sumandhu** – when my bosom was tingling with pain, despite having a child, I could not nurse; my bosom got wasted and I became the lowliest among lowly people.
+
+**thanjamEl onRilEn uyndhirundhEn** – since there was no refuge for me to sustain myself, I managed to hold on to my life.
+
+**thakkadhE nalla thAyaip peRRAyE** – you attained a good mother, yaSOdhAp pirAtti, who could nurse you whenever you needed milk. Alternatively, as seen in the *avathArikai*, this could be construed as dhEvaki blaming herself for bringing this state to kaNNan when he was an infant.
+
+Next, we will take up the last pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -1489,6 +2105,67 @@ Thanks to Sri TS Sundararajan swami.
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत्तिरुमॊऴि कऱ्‌ऱार्क्कुप् पलञ्जॊल्लित् तलैक्कट्टुगिऱदु। इप्पाट्टु। पोर्क्कळत्तिले मरणमडैबवऩुक्कु वीरस्वर्क्कम् किडैप्पदाग नूऱ्‌कॊळ्गैयादलाल्, वाऩ् सॆलुत्ति ऎऩ्ऱार्। "ईङ्ङऩ मायत्तु” ऎऩ्ऱ अत्याबग पाडत्तिऱ्‌कु आदारमऱियोम्। तॆय्वत्तेवगि - कण्णबिराऩुडैय सेष्टिदङ्गळै अनुबविक्कप् पॆऱादॊऴियिऩुम् अवऩैप् पिळ्ळैयागप् पॆऱ्‌ऱ पाक्कियमुडैयळादलाल् तॆय्वत्तेवगि ऎऩप्पट्टाळ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr mercifully gives the benefits to those who recite this padhigam and brings the padhigam to an end.
+
+*mallai mAnagarkku iRaiyavan thannai vAn seluththi vandhu Inganam mAyaththu  
+ellaiyil piLLai seyvana kANAth theyvath thEvagi pulambiya pulambal  
+kolli kAvalan mAladi mudi mEl kOlamAm kulasEkaran sonna  
+nallisaith thamizh mAlai vallArgaL naNNuvAr ollai nAraNan ulagE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mallai –* having plenty of opulence  
+*mAnagarkku* – for the big town of SrI madhurai (present day mathurA)  
+*iRaiyavan thannai* – kamsan, the king  
+*vAn seluththi* – sending him off to *svargam* (heaven)  
+*vandhu* – coming to thiruvAyppAdi (SrI gOkulam)  
+*Inganam* – like these  
+*ellaiyil mAyaththu piLLai* – krishNa, who carried out unlimited amazing activities, his  
+*seyvana kANA* – one who could not see his activities  
+*dheyvath thEvagi* – dhEvaki who has divine qualities  
+*pulambiya pulambal* – the pAsurams which she composed with her lament  
+*kolli kAvalan* – controller of kolli nagar  
+*mAl adi mudimEl kOlamAm* – one who has kept the divine feet of emperumAn on his crown  
+*kulasEkaran* – kulaSEkhara AzhwAr  
+*sonna* – mercifully told  
+*nallisai* – having sweet music  
+*thamizh mAlai* – thamizh pAsurams  
+*vallArgaL* – those who can recite  
+*ollai* – very soon  
+*nAraNan ulagu* – paramapadham  
+*naNNuvArgaL* – will attain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvaki did not get to see the unlimited, amazing activities of krishNa, who had sent to heaven, kamsan, the king of madhurai, which has plenty of opulence. She composed these pAsurams through her lament, which were told by kulaSEkhara AzhwAr, the controller of kolli nagar, who has kept the divine feet of emperumAn on his crown. Those who recite these thamizh pAsurams which are set to sweet music, will attain paramapadham (SrI vaikuNtam) soon.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mallai mAnagarkku iRaiyavan thanni vAn seluththi** – by killing kamsan, the king of north madhurai, which has plenty of opulence, with his own hands, emperumAn sent him to svargam.
+
+**vandhu Inganam mAyaththu ellaiyil piLLai seyvana kANA** – not having seen the unlimited activities like these which kaNNan performed as a child, after killing kamsan and coming to thiruvAyppAdi.
+
+**dheyvath thEvagi pulambiya pulambal** – the words spoken by dhEvaki who has divine qualities. Though she did not see the amazing activities of kaNNan, since she gave birth to him, it could be said that she had divine qualities. In the 5^(th) pAsuram of this decad, AzhwAr had referred to yaSOdhAp pirAtti as *dheyva nangai* (divine lady) since she had seen and enjoyed the activities of kaNNan as a child; Since dhEvaki had the fortune of giving birth to him, he is calling her as *dheyvath thEvagi.* In pAsuram 25 of thiruppAvai, did not ANdAL too call these two ladies as nonpareil “*oruththi maganAyp piRandhu Oriravil oruththi maganAy oLiththu vaLara*” (born to one divine lady as her son and within a night, brought up by another divine lady, through hiding).
+
+**kolli kAvalan** – one who ruled from kolli, the capital city of chEra nAdu.
+
+**mAladi mudimEl kOlamAm kulasEkaran** – since he is greater than everyone, emperumAn is called as *mAl*. kulaSEkharap perumAL had the divine feet of emperumAn on his crown as a garland.
+
+**sonna nal isaith thamizh mAlai vallArgaL** – those who learn this decad which has been composed as thamizh pAsuram by kulaSEkharap perumAL with sweet music
+
+**naNNuvAr ollai nAraNan ulagE** – they will very soon attain paramapadham, the divine abode of SrIman nArAyaNan, the lord of both vibhUthis, instead of lamenting like me, kulaSEkharan, who desired to enjoy the avathAram of kaNNan in this samsAram, but couldn’t.
+
+Next, we will take up the 8th decad of this prabandham.
 </details>
 </details>
 </details>

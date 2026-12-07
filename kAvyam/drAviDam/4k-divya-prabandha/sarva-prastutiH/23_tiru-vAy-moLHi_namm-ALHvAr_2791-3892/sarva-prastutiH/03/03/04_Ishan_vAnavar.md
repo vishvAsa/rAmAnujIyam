@@ -1,7 +1,6 @@
 +++
 title = "०४ ईशन् वानवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३८ - ०४</summary>
 
 ईसऩ् वाऩवर्क् कॆऩ्पऩॆऩ् ऱाल्,अदु  
@@ -33,7 +32,7 @@ I have given nothing back to him, the divine shining light:
 नानु नीच. नन्नल्लि याव गुणवू पूर्णगॊण्डिल्ल. इन्थ नन्न विषयदल्लि आशापाशवन्नु तॊडिसिद परञ्ज्योतिस्वरूपनिगॆ, नानु अवनन्नु ’नित्यसूरिगळ ऒडॆय’ ऎन्द मात्रक्के अदॊन्दु हिरिमॆये? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सूरीणाम् अधिपो ऽयम् इत्य् अयम् अहो वक्तास्मि तत् किं भवेत्
 श्री-मद्-वेङ्कट-भू-धरे निवसतस् तेजस्करं [[किश्वन|किञ्चन]] ? ।
@@ -43,9 +42,10 @@ I have given nothing back to him, the divine shining light:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ईशन् वानवकु  
-देवाधिदेव इति चेद्रहमद्य वच्मि श्रीशस्य किं तदुचितं महिमातिसीनः ॥ तेजोनिधेर्मयि च वेङ्कटनायकस्य. प्रेम्णाऽतिमोहितमतेरतिनीचवृत्ते ! ||  
-ઘરે
+देवाधिदेव इति चेद् अहम् अद्य [[व|वच्मि]]  
+श्रीशस्य किं तद् उचितं [[महिमातिम्म|महिमातिसीम्नः]] ।  
+तेजो-निधेर् मयि च [[वे टनायकस्य|वेङ्कट-नायकस्य]]  
+[[प्रेमा७तिमोहितमतेरतिनीचवृ|प्रेम्णाऽतिमोहित-मतेर् अतिनीच-वृत्तेः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,11 +194,164 @@ And fondles me, the lowliest of the lowly?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ नानवर् कु-नित्यसूरिगळिगॆ ईर्श स्वामियादवनु, ऎर्स्ट ऎन्नु हेळुत्तिरुवॆनु, ऎनाल् ऎन्दु हेळिदरॆ, नीशर्ने- (नानु) नीच नागिरुवुदरिन्द, नितृव, गुणपूर्तियु, ऒनुमि'- यावुदू इल्लदॆ इरुवुदरिन्द, ऎकणॆ” - नन्न कडॆयल्लि, पाठव वृत्त - अत्यनप्रीति यन्नु इट्टिरुव, परंशुड-निरतिरल्यवुळ्ळ शोदिक्कु तिरुवे बडत्तानु क्कु- ज्योतिरूपनाद श्रीवेङ्कटाचलाधिपतिगॆ, अदु (आ नित्यसूरिगळिगॆ ईश्वरनागिरोणवॆम्ब अदु तेरमॊ.तेजस्को ? (यशस्करवो ?)
+**प्र॥** नानवर् कु - नित्य-सूरिगळिगॆ, ईर्श - स्वामियादवनु, ऎर्स्ट - ऎन्नु हेळुत्तिरुवॆनु, ऎनाल् - ऎन्दु हेळिदरॆ, नीशर्ने - (नानु) नीचनागिरुवुदरिन्द, [[नितृव|??]], गुण-पूर्तियु, ऒनुमि' - यावुदू इल्लदॆ इरुवुदरिन्द, ऎकणॆ” - नन्न कडॆयल्लि, पाठव वृत्त - [[अत्यनप्रीति यन्नु|अत्यन्त-प्रीतियन्नु]] इट्टिरुव, [[परंशुड-निरतिरल्यवुळ्ळ|परंशुडर् - निरतिशयवुळ्ळ]] शोदिक्कु, तिरुवे बडत्तानु क्कु - ज्योति-रूपनाद श्री-वेङ्कटाचलाधिपतिगॆ, अदु - (आ नित्य-सूरिगळिगॆ ईश्वरनागिरोणवॆम्ब अदु), [[तेरमॊ.तेजस्को|तेशमो - तेजस्को]] ? (यशस्करवो ?)
+
+**ता॥** नानु अत्यन्त-नीचनागियू गुणगळिल्लदवनागियू इरुवुदरिन्द इन्तह नन्नल्लि कूड इष्टु प्रीतियन्नु इट्टिरुव “परञ्ज्योतिः' ऎम्ब दिव्य-तेजो-मूर्तियाद श्री-वेङ्कटाद्रीश्वरनिगॆ - "इवनु [[नित्य सूरिगळिगॆल्ला|नित्य-सूरिगळिगॆल्ला]] अधिपति - सर्व-देवाधिदेवनु" - ऎन्दु स्तोत्र माडिदरॆ [[एनादरू|एनादरू]] [[ऒ०दु|ऒन्दु]] अतिशयवुण्टो ? (नीचनाद नन्नन्नु परिग्रहिसिदुदरिन्दले इवन [[माहात्मवु|माहात्म्यवु]] सर्वातिशायियॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 ḷn the preceding song, the Lord was referred to as the Chief of the Celestials, granting audience to them at Tiruvēṅkaṭam. And now, the Āḻvār feels that it would be a gross understatement of His real greatness which lies in the condescending grace with which He mixes with the monkeys and hunters in Tirumalai Hills and what is even more, the profusion of love extended to one, as low as the Āḻvār. This self-abnegation assuming the lowest depths of humility (c.f. Aḷavantār’s self—denunciation in śloka 62 of Stotra-Ratna) only heightens the glory of the Lord. As a matter of fact, if He were merely the Lord of the Celestials in Heaven, His glory stands circumscribed, that is, confined to that region alone. It is only here, against the background of the darkness and nescience we present, that His glory can shine in all its splendour. Not by His might and majesty, surrounded by the Angels in Heaven and unapproachable to us, is He great but by His loving grace and great concern for us, deep down here, sunk in sorrow. Thus and thus alone can He be God indeed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr asks “For emperumAn who has united with me who is very downtrodden, is there anything great in saying ‘he gave himself to nithyasUris who have pristine knowledge’?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavarkku – of nithyaSUris  
+Isan – controller, leader  
+enban – will say  
+enRal – if I say so  
+nIsanEn – downtrodden (being filled with inauspicious qualities)  
+niRaivu – completeness (acquired through auspicious qualities)  
+onRum ilEn – due to having none  
+en kaN – towards me (who is directly opposite to him being the abode of auspicious qualities only and being opposite of all blemishes)  
+pAsam – infinite attachment  
+vaiththa – placed  
+param sudar – (due to that) being with perfect radiance  
+sOdhikku – having fully radiant form  
+thiruvEnkaththAnukku – one who is firmly staying in thirumalai (where his simplicity is revealed)  
+adhu – that (being the leader of nithyasUris)  
+thEsamO – thEjas? – Is that anything great?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I will say “emperumAn is the controller/leader of nithyasUris”. If I say so, is that anything great? \[No. Because \] He has placed his infinite attachment towards me (who is directly opposite to him being the abode of auspicious qualities only and being opposite of all blemishes) who is downtrodden (being filled with inauspicious qualities)  and having no completeness (acquired through auspicious qualities). (Due to that) one who is firmly staying in thirumalai (where his simplicity is revealed) acquired perfect radiance and is having fully radiant form \[Blessing me who is downtrodden, brings him so much more glories than blessing nithyasUris who are already pure\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Isan vAnavarkku enban* – I said “He is the controller of nithyasUris”.
+- *enRAl* – if I said so
+- *adhu thEsamO thiruvEnkataththAnukku* – For the one who has descended to thirumalai, and standing here manifesting his simplicity, is “being the leader of nithyasUris” something great? I became confused and started glorifying SrIvaikuNtanAthan since that (being the controller of nithyasUris) is great for SrIvaikuNtanAthan and not thiruvEnkatamudaiyAn \[he has some other greatness\]. For the one who left paramapadham to be identified with this divine hill, who is presenting himself for the forest, monkeys and hunters, giving his presence for nithyasUris is not something admirable. While bringing out the glories of an emperor, he cannot be glorified citing his visits to jail \[to supervise etc\] \[So, SrIvaikuNtanAthan cannot be glorified citing his presence in thirumalai\].
+
+When asked “What were you thinking to glorify thiruvEntaththAn as?”, AzhwAr says,
+
+- Should I not be saying “*nIsanEn niRai onRum ilEn enkaN pAsam vaiththa param sudarch chOdhi*“? Instead of saying this, should I be saying that \[that, he is the controller of nithyasUris\]?
+- *nIsanEn niRai onRum ilEn* – AzhwAr is saying that if a form is made with “inferiority and not having any good qualities”, that will be him. nampiLLai beautifully brings out AzhwAr‘s divine emotions through sthOthra rathnam 62nd SlOkam.
+  - *amaryAdha:* *nrupaSu:* – As a *nrupaSu:* (animal in the form of human) that would not distinguish between the mother that gave birth and other beings \[when it comes to having physical relationship, (some) animals don’t distinguish\].  (amaryAdha:) I practiced those activities that were forbidden in SAsthram and became immersed in such activities.
+  - *kshudhra:* – When some one says “you cannot ignore SAsthram maryAdhai (the orders of SAsthram)”, I don’t have the heart to accept that.
+  - *chalamathi:* – If there was some one to advice and even if that advice is understood by the heart at that time, my heart would lose faith in it soon as said in periya thirumozhi 1.1.4 “*ninRavA nillA nenju*” (heart without firm conviction),
+  - *asUyA prasavabhU:* – I cannot even tolerate the person who advised for my well-being.
+  - *kruthagna:* – For such persons who helped me, instead of being grateful, I caused them suffering.
+  - *dhurmAnI* – Not only I caused them suffering, I also considered myself greater than them.
+  - *smara paravaSa:* – While I considered myself greater than the wise people, I also considered myself subservient to lusty women.
+  - *vanchanapara:* – I would steal from others and bring that to a woman; once a lump sum is accumulated at the woman’s place, I would steal that too.
+  - *nruSamsa:* – Not even feeling bad thinking “I have cheated those who trusted me”.
+  - *pApishta:* – I would repeatedly do this. I would be immersed in sins.
+- *nIsanEn niRai onRum ilEn* – ananthAzhwAn would say “Though this SlOkam was blessed by ALavandhAr, I would not dare saying it \[since I may accidentally come to think that a tiny little bit of these blemishes may be present in ALavandhAr\].
+- *nIsanEn niRai onRum ilEn* – Two explanations.
+  - I only have anAthmaguNams (bodily/inferior qualities) and no AthmaguNams (natural/superior qualities) \[so being my lord, adds to his glories of accepting even the most downtrodden\] \[This explanation focusses on “For thiruvEnkataththAn who is paranjudarchchOdhi who placed his attachment on me who is inferior and has no good qualities – if I said ‘*vAnavarkku Isanenban*‘ (he is the lord of nithyasUris) – is there anything great in that?”\].
+  - piLLai thirunaRaiyUr araiyar would say that AzhwAr is explaining this as “It is because of my inferior nature and not having any good qualities, I am saying this \[*Isan vAnavarkkenban* (he is lord of nithyasUris)” \[since it is better to be the lord of nithyasUris than me\]. \[This explanation focusses on “Because I am inferior and have no good qualities, I proclaim him to be the lord of nithyasUris. For thiruvEnkataththAn who is the paranjudarchchOdhi who placed his attachment towards me, is there any glory in me saying that?”\].
+- *en kaN pAsam vaiththa* – One who placed his love towards me. He placed his control over nithyasUris. But he had his attachment towards me.  He united with them to sustain them. He united with me to sustain himself. They are like the first wife (crowned-queen) – who is given priority \[in official circles\], given some wealth etc., to avoid being blamed if she wears saffron robes and goes for begging. But I am like his dear wife in whom he has placed his heart, body. Alternatively, it is also explained by some as AzhwAr saying that emperumAn triggered my attachment towards him. That is, “*enkaN* (in me) *pAsam* (attachment towards him) *vaiththa* (placed)”.
+- *param chudarch chOdhikkE* – His bodily radiance shows that he did not unite with me without real interest in his heart just to convince others, he engaged with me with all his heart. He was shining. After uniting with me, he acquired new radiance. He stood shining like he would after uniting with SrI mahAlakshmi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr asks “For emperumAn who has united with me who is very downtrodden, is there anything great in saying ‘he gave himself to nithyasUris who have pristine knowledge’?”
+
+*Isan vAnavarkku enban enRAl adhu*  
+*thEsamO thiruvEngadaththAnukku*  
+*nIsanEn niRai onRum ilEn en kaN *  
+*pAsam vaiththa paranjudarch chOdhikkE*
+
+I will say “emperumAn is the controller/leader of nithyasUris”. If I say so, is that anything great? \[No. Because \] He has placed his infinite attachment towards me (who is directly opposite to him who  is the abode of auspicious qualities only and being the opposite of all blemishes) who is downtrodden (being filled with inauspicious qualities)  and having no completeness (acquired through auspicious qualities). (Due to that) one who is firmly staying in thirumalai (where his simplicity is revealed) acquired perfect radiance and is having fully radiant form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चौथा पासुरं : यहाँ आळ्वार विचार करतें हैं कि, “एम्पेरुमान के अत्यंत सौलभ्यता (जिस गुण से मुझ जैसे नीच को भी उन्होंने अपना लिए) की तुलना मे नित्यसूरियों के पूजनीय होना भी कोई गौरव की बात हैं क्या ?” 
+
+*ईसन वानवर्कु एन्बन् एन् राल अदु  
+देसमो तिरुवेंगडत्तानुक्कु  
+नीसनेन निरै ओन् रुम* *इलेन एन् कन्  
+पासम वैत्त* परंजुडर च्चोदिक्के
+
+नित्यसूरियों के स्वामी बुला सकता हूँ!  किंतु ऐसे बुलाने से, नीच एवं अच्छे गुणों से रहित मुझ पर भी अत्यंत प्रेम दिखाने वाले परम तेजस्वी तिरुवेंगड़त्तान का क्या यश होगा ? (जो ऐसी सरलता/सादगी दर्शाते हुए तिरुमला मे स्थिर एवं प्रकाशमान हैं)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎऩ्ऩैप् पोऩ्ऱ ताऴ्न्दवऩै एऱ्ऱुक्कॊण्ड ऎम्बॆरुमाऩिऩ् ऎळिमैक्कु मुऩ्बु नित्यसूरिगळाल् वणङ्गप्पडुवदु ऒरु पॆरुमैयो ऎऩ्गिऱार्।
+
+*ईसऩ् वाऩवर्क्कु ऎऩ्बऩ् ऎऩ्ऱाल् अदु*  
+*तेसमो तिरुवेङ्गडत्ताऩुक्कु*  
+*नीसऩेऩ् निऱै ऒऩ्ऱुम् इलेऩ् ऎऩ् कण् *  
+*पासम् वैत्त परञ्जुडर्च् चोदिक्के*
+
+नित्यसूरिगळुक्कुत् तलैवऩ् ऎऩ्ऱु सॊल्लुवेऩ्। इप्पडिच् चॊऩ्ऩाल्, मिगवुम् ताऴ्न्दवऩाय्, नल्ल कुण पूर्त्ति इल्लामल् इरुक्कुम् ऎऩ्ऩिडत्तिल् अऩ्बैवैत्तु अदऩाले मिगवुम् ऒळिबडैत्त तिरुमेऩियैयुडैयवऩाऩ तिरुवेङ्गडत्ताऩुक्कु अदु ऒरु पॆरुमैयो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ४-  
+नन्नंतह दीननाद, यावुदे अर्हतॆयिल्लदवन जॊतॆ ऎंपॆरुमानरु कूडियिरुवाग अवरु प्राचीन , निष्कळंक ज्ञानवन्नु हॊंदिरुव नित्यसूरिगळिगॆ तम्मन्नु तावु कॊट्टिरुवुदर बग्गॆ हॆच्चळिकॆ एनु? ऎंदु आऴ्वाररु तिरुवेंगडमुडैयानर श्रेष्ठतॆय बग्गॆ हेळुत्तारॆ.
+
+ईसन् वानवर्क्कु ऎन्बन् ऎन्राल्, अदु  
+तेसमो तिरुवेंगडत्तानुक्कु  
+नीसनेन् निऱै ऒन्रुम् इलेन्, ऎन् कण्  
+पासम् वैत्त परञ्जुडर् सोदिक्के॥
+
+ऎंपॆरुमानरु नित्यसूरिगळिगॆल्ला नायकरु ऎंदु हेळिदरॆ इदरल्लि हॆच्चळिकॆ एनू इल्ल. अवरु नन्नंतहवन मेलॆये मितियिल्लद प्रीतियन्नु इट्टिद्दारॆ. नानु अवर गुणगळिगॆ तद्विरुद्धवाद गुणवुळ्ळवनु. नन्नल्लि याव हॆच्चिन दिव्य गुणगळू इल्ल. आदरॆ अवनु निष्कळंकवाद दिव्य कल्याण गुणगळ वासस्थानवागिरुववनु. नानु दीननादवनु. दिव्यगुणगळ अभावदिंद अपूर्णनादवनु.  
+तिरुमलैयल्लिरुव तिरुवेंगडमुडैयानर सरळ स्वभावदिंद, दिव्यगुणगळिंद , यारु तिरुमलैयल्लि वासवागिरुवरो अवरिगू पॆरुमाळिन दिव्यरूपवु प्राप्तवागि, अवरू प्रकाशिसुवरु ऎंदु नम्माऴ्वाररु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  “अति अल्पुडनैन नालो ऐक्यमैन ऎंबॆरुमान्, परम ज्ञानुलैन नित्यसूरुल‌कु तननु तानु अर्पिंचाडनि अनडंलो आश्चर्यमुंदा?” अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+ईशन् वानवर्‌क्कु ऎन्बन् ऎन्ऱाल्‌ अदु  
+तेशमो तिरुवेंगड त्तानुक्कु  
+नीशनेन् निऱै  ऒन्ऱुं इलेन् ऎन्‌ कण्  
+पाशं वैत्त परंजुडर्‌ च्चोदिक्के
+
+“नित्यसूरुलनु नियंत्रिंचुवाडु भगवान्” अनि नेनंटानु. नेनला अनडंलो एमैन गॊप्पदनं उंदा? लेदु. ऎंदुकंटे, असंपूर्णुडु अति अल्पुडैन नातो, परिपूर्णुडु अनंतकोटि मंगळ गुणालुन्न तानु नित्य संबंधान्नि पॆट्टुकुन्नाडु. तिरुमललो स्थिरनिवासुडै उन्न (अतनि सरळत तॆलुस्तुंदि) कारणंगा अतडु परिपूर्णमैन, प्रकाशवंतमैन रूपान्नि पॊंदाडु.
+</details>
 </details>
 </details>

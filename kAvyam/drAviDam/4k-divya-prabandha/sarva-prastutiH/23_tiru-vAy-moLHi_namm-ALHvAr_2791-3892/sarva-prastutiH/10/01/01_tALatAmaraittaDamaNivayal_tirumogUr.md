@@ -1,7 +1,6 @@
 +++
 title = "०१ ताळतामरैत्तडमणिवयल् तिरुमोगूर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८३ - ०१</summary>
 
 ताळतामरैत्तडमणिवयल् तिरुमोगूर्  
@@ -35,7 +34,7 @@ I have no refuge but the dark cloud-colored god.
 गतियिल्लदवरु नामगळु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सन्नालाब्ज-तटाक-भूषित-धरे श्री-मोहनाख्ये पुरे
 रत्या साध्व् अनिशं स्थितं सुर-रिपु-च्छिद्भिश् चतुर्भिर् भुजैः ।
@@ -184,5 +183,137 @@ In Tirumōkūr with strong-petalled lotus ponds and rich paddy fields.
 \(iii\) The Lord resides in this sportive universe, with greater delight than in Heaven, because it is here that His auspicious traits of easy accessibility, tender solicitude etc., shine with greater splendour, like unto a lamp lit at night, as distinguished from one commissioned in broad day-light.
 
 \(iv\) Even in His Area or Iconic manifestation at Tirumōkūr, the Lord’s sinewy shoulders proclaim the valorous deeds performed by them during His Avatāras (Incarnations), like unto the ear lobes, though not decorated with earrings at present, telling the tale of their erstwhile decoration.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thALa – having the strength of the stem  
+thAmarai – lotus flowers  
+thadam – ponds  
+aNi – decorating  
+vayal – having fields  
+thirumOgUr – in thirumOgUr  
+nALum mEvi – eternally residing  
+nangu – very  
+amarndhu ninRu – standing firmly with joy of self satisfaction  
+asurarai – demoniac persons, who are enemies  
+thagarkkum – to torment
+
+(like an iron beam, resembling a shade giving branch of a kalpaka tree (a celestial tree))  
+nAngu thOLudai – one who is having four divine shoulders  
+suri kuzhal – (pacifying our sufferings, and being qualified to be the companion) having curly, dense hair
+
+(to understand and bless me who is following him)  
+kamalak kaN – one who is having lotus like eyes
+
+(that which speaks with a smile, to relax me)  
+kani vAy – one who is having friendly coral like divine lips  
+kALamEgaththai anRi – other than the one who is having a magnanimous form resembling a dark cloud  
+maRRu onRu gadhi – any other refuge which is our destination  
+ilam – we do not have.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To torment the demoniac persons who are the enemies, kALamEgam emperumAn is eternally residing and standing very firmly with the joy of self satisfaction, in thirumOgUr which is having fields decorated with ponds with lotus flowers having strong stem. He is having four divine shoulders, curly, dense hair, lotus like eyes and friendly coral like divine lips. Other than such emperumAn who is having a magnanimous form resembling a dark cloud, we do not have any other refuge which is our destination.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thALa thAmarai* – Lotus where the stem is carrying the greatness of the flower with great difficulty as if carrying a mountain. It is said in periyAzhwAr thirumozhi 4.9.8 “*uram peRRa malark kamalam ulagaLandha sEvadipOl uyarndhu kAtta*” (the strongly stemmed lotus appearing tall like emperumAn’s divine feet which measured the world). Lotus which is having strong stem due to the nature of the mud.
+- *thadam aNi* – The pond appears to be decorated with such flowers; when recited as “*uram peRRa malark kamalam ulagaLandha sEvadipOl uyarndhu kAtta*“, it implies that the strongly stemmed lotus, due to the nature of the mud, grew tall and blossomed, appearing like the divine feet which mercifully measured the world. \[For the fields\] When it is recited as “*varambuRRa …*“, it implies that the well stretched paddy crops resemble dhEvas stretching their feet, bowing their head and offering obeisances to emperumAn’s divine feet as said in SrIvishNu dharmam “*sankaissurANAm*” (When thrivikrama measured the world with his foot, he was worshipped by dhEvas, humans and other celestial beings). thirumOgUr which is having such rich ponds and fields. The enjoyability of the town is seen in the fields.
+- *nALum mEvi* – Having great desire everyday. Every dawn in that town, he feels as said in SrIvishNu purANam 5.17.3 “*suprabAthA mE niSA*” (Today is a good day for me).
+- *nangamarndhu ninRu* – He is standing there without considering any other goal than residing in this dhivya dhESam.
+- *asurar …* – One who is having four divine shoulders which show that he can conduct himself well by winning over the demoniac persons and eliminate the hurdles. nampiLLai asked \[nanjIyar\] “How would AzhwAr know this \[that emperumAn can eliminate the enemies\]?” and nanjIyar mercifully answered “Though one may not have earring now, it can be seen that he was wearing them before, based on the scars”.
+- *suri kuzhal* – emperumAn’s hair will eliminate the long-term suffering one went through in this samsAram. As emperumAn who is walking ahead,  gently sways his divine hair and as the one who follows looks at it, he will feel “*kESava: klESa nASana:*” (the one with beautiful hair, will eliminate our sorrows).
+- *kamalam* … – AzhwAr is talking about the relief one gets after seeing the true glance and true smile, after having been tormented by the glance and smile of inferior entities \[since time immemorial\].
+- *kALa mEgaththai* – Just as water is sprinkled on the path which is taken by the kings, as kALamEgam emperumAn walks ahead sprinkling the nectar of his beauty, one can follow him, enjoying such coolness.
+- *anRi maRRu onRu ilam gadhiyE* – There is no companion other than kALamEgam for our journey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
+
+*thALa thAmaraith thada maNi vayal thirumOgUr*  
+*nALum mEvi nangamarndhu ninRu asuraraith thagarkkum*  
+*thOLum nAngudaich churi kuzhal kamalak kaN kani vAy*  
+*kALamEgaththai anRi maRRonRilam gadhiyE*
+
+To torment the demoniac persons who are the enemies, kALamEgam emperumAn is eternally residing and standing very firmly with the joy of self satisfaction, in thirumOgUr which is having fields decorated with ponds with lotus flowers having strong stem. He is having four divine shoulders, curly, dense hair, lotus like eyes and friendly coral like divine lips. Other than such emperumAn who is having a magnanimous form resembling a dark cloud, we do not have any other refuge which is our destination.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। ऎदिरिगळै अऴिक्कुम् तऩ्मैयैयुडैय मिगवुम् इऩियवऩाऩ काळमेगत्तैत् तविर वेऱु पुगलिल्लै ऎऩ्गिऱार्।
+
+*ताळ तामरैत् तड मणि वयल् तिरुमोगूर्*  
+*नाळुम् मेवि नऩ्गमर्न्दु निऩ्ऱु असुररैत् तगर्क्कुम्*  
+*तोळुम् नाऩ्गुडैच् चुरि कुऴल् कमलक् कण् कऩि वाय्*  
+*काळमेगत्तै अऩ्ऱि मऱ्ऱॊऩ्ऱिलम् कदिये*
+
+वलिमैयाऩ ताळैयुडैय तामरैगळ् तडागङ्गळै अलङ्गरिक्कुम् वयलैयुडैय तिरुमोगूरिले ऎप्पॊऴुदुम् वसित्तु मिगवुम् उगप्पुडऩ् पॊरुन्दियिरुप्पवऩाय् विरोदिगळाऩ असुरर्गळै तुऩ्बुऱुत्ति अऴिक्कुम्बडि नाऩ्गु तिरुत्तोळ्गळैयुमुडैय सुरिन्दिरुक्कुम् कुऴलैयुडैयवऩाय् अऩ्बाऩ तिरुवदरङ्गळैयुडैयवऩाय् काळमेगम्बोले वळ्ळल् तऩ्मैयैयुडैय ऎम्बॆरुमाऩैत् तविर वेऱु नमक्कुत् तुणैयाग इरुक्कुम् पुगलिडत्तै उडैयोमल्लोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नमगॆ तॊंदरॆगळन्नु निवारिसुव गुणविरुव काळमेग ऎंपॆरुमानरन्नु बिट्टरॆ याव आश्रयवू इल्ल “  
+  
+***ताळ तामरै त्तडमणि वयल् तिरुमोगूर्,  
+नाळुम् मेवि नन्गमर्न्दु निन्‍ऱु अशुररै त्तगर्क्कुम्,  
+तोळु नान्गुडै च्चुरि कुऴल् कमलक्कण् कनि वाय्,  
+काळमेगत्तै यॆन्‍ऱि मऱ्ऱॊन्‍ऱिलम् गदिये ॥  ***
+  
+वैरिगळाद राक्षसरन्नु हत्यॆगॊळिसलु काळमेगम् ऎंपॆरुमानरु तिरुमोगूर्‌नल्लि , अतीव आत्मतृप्तिय आनंददॊंदिगॆ ,बलवागि निंतु, शाश्वतवागि नॆलॆसिद्दारॆ. अल्लि रैतर गद्दॆगळु, बलवाद कांडगळन्नु हॊंदिद, तावरॆ हूगळुळ्ळ कॆरॆगळॊंदिगॆ अलंकृतवागिदॆ. ऎंपॆरुमानरिगॆ नाल्कु दिव्य कैगळु, सुरुळिकॊंडिरुव मुंगुरुळु, दट्टवाद कूदलु, तावरॆयंतह दिव्य कण्णुगळु , हवळदंतह स्नेहभरितवाद दिव्य तुटिगळिवॆ. अंतह भव्यवाद, कप्पु मेघदंतिरुव, नमगॆ निर्दिष्ट गुरियागिरुव ऎंपॆरुमानरन्नु बिट्टु बेरॆ याव आश्रयवू नमगिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- ** “अड्डंकुलनु नाशनं चेसे स्वभावं उन्न कालमेग भगवानुडु तप्पा इंकेक्कडा मनकि आश्रयमु लेदु”, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+ताळ तामरै तडमणि वयल्‌ तिरुमोगूर्‌  
+नाळुं मेवि नन्गमर् न्दु निन्ऱु अशुररै त्तगर्कुं  
+तोळुं नान्गुडै शुरि कुळल्‌ कमल क्कण्‌ कनिवाय्‌  
+काळ मेगत्तॆ अन्ऱि मऱ्ऱॊन्ऱिलं कदिये
+
+दुष्ट शिक्षणकै कालमेघ पॆरुमाळ्ळु परमानंदमुतो ऎंतो तृप्तितो  बलमैन कांडं कलिगि उन्न तामर पुव्वुल सरस्सुल तो  उन्न तिरुमोगूर्लो नित्य निवासुडै  उन्नाडु. अतडु चतुर्भुजालतो दट्टमैन उंगराल शिरोजालतो, कमलमु वंटि नेत्रमुलतो, पगडमु वंटि दिव्य अधर सौंदर्यमुतो उन्नाडु. नल्लनि मेघमु वंटि गॊप्प स्वरूपान्नि कलिगि उन्न अतडु तप्पा मनकु इतर आश्रयमु, गम्यमु लेदु.
+</details>
 </details>
 </details>

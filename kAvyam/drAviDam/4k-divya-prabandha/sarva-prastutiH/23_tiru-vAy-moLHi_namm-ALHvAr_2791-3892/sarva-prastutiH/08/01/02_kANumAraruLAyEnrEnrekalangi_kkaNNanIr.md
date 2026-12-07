@@ -1,7 +1,6 @@
 +++
 title = "०२ काणुमाररुळायॆन्रॆन्रेकलङ्गि क्कण्णनीरलमर"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६४ - ०२</summary>
 
 काणुमाररुळायॆन्रॆन्रेकलङ्गि क्कण्णनीरलमर  
@@ -14,7 +13,7 @@ title = "०२ काणुमाररुळायॆन्रॆन्रे�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दर्शनोपायम् अनुगृहाणेत्य् एव च क्षुभितस्य नयनजले प्रवहति पापिष्ठस्य मम, अभिलषणीय-प्रकारान् सर्वान् अभिलप्य तव नामैव प्रलपितुम् उपायम् अनुगृहीतवान् मम हन्त । दर्शनोपायम् अनुगृहाण काकुत्स्थ कृष्ण भक्तस्य मम कल्पक-फल, आशावताम् अमृत महाशीतल-जल-परिवृतां महापृथिवीं [[धृत- वन्महापुरुष|धृतवन् महापुरुष]] ॥ २ ॥
 </details>
@@ -39,7 +38,7 @@ O Kakutstha, give me your grace—I long to see you.
 आऴ्वाररिगॆ स्वामियन्नु काणुव आसॆ बहळ तीव्रवागिदॆ. “पदे पदे नन्न मेलॆ कृपॆमाडि दर्शननीडु” ऎन्दु स्वामियन्नु केळुत्तले इद्दारॆ. आदरॆ, इल्लियवरगू स्वामि सुम्मनिद्दानॆ. इत्त आऴ्वाररु अत्तूअत्तू अवर मुखदल्लॆल्ला कण्णीरुहरिदु मलिनवागिदॆ. ईग मत्तॆ आऴ्वाररु हेळु त्तारॆ. “स्वामी नानुपापि आद्दरिन्दले नीनुननगॆ दर्शन नीडुत्तिल्लवेनो अदु सालदॆम्बन्तॆ नानु निन्नश्रीनामगळन्नु गट्टियागि हाडिकॊण्डु तिरुगुवन्तॆ माडिरुवॆ. आदरू निन्नन्नु याव याव रीतियल्लि काणबहुदो अदेरीतियल्लि काणबेकॆन्दु आसॆपट्टिद्देनॆ. अय्यो\! ककुत्स्थन वंशदल्लि अवतरिसिद श्रीरामने, कृष्णने, नानु चपलनू हौदु. मनस्सु ईगिद्दन्तॆ इन्नॊम्मॆ इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 द्रष्टुं [[मार्ग|मार्गं]] दयेथा इति चिरम् अहम् आक्रुश्य मोहात् [[समुद्यत्|समुद्यद्]]-
 बाष्पाशास्याखिलाशो बत ! मयि तु कृपा किं तवाख्याभिलापः ? ।
@@ -99,13 +98,13 @@ The big Earth from deep waters, cool, may You be visible unto me.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 दर्शनं कर्तव्यम् इत्य् अतीव-[[क्लेशानुभवेन|क्लेशानुभवेन]] स्थितिम् एव किं मद्विषये [[कर्तु|कर्तुं]] मनोरथं कृतवानसि ? एवम् अहं यथा क्लेशम् अप्राप्य त्वां पश्येयं तथा कृपां [[कुवित्याह|कुर्व् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 दर्शनोपायम् अनुगृहाण – एकवारं "दर्शनोपायम् अनुगृहाणे"त्य् उक्तौ तदानीम् एवाकरणे, "स्वयम् एव प्रवृत्त्य लभामहे" इति स्थाता न भवेद् हि । वर्षधारां विना केनचिद् धर्तुम् अशक्तश् चातक इव तस्य कृपाम् एव पश्यंस् तिष्ठति, यतः पुनर् अपि "दर्शनोपायम् अनुगृहाण" इत्य् आह । इत्य् एव - बहुवारं वार्तेयम् एव । "बहिः कश्चन् आश्रयो ऽस्ती" ति तिष्ठति चेत् किल तम् आश्रयेत् । क्षुभितस्य - क्षोभ एव वर्धते; "जटिलं चीरवसनम्" (रा॰ अ॰ १००.१) । नयनजले प्रवहति - परिपूर्णानां तटाकानां परीवाहवत्, क्षोभो ऽन्तरावकाशाभावेनाश्रुरूपेण प्रवहति । पापिष्ठस्य मम - इतः पूर्वम् एतद्-वस्तु द्रष्टुम् आशावत्सु क्षोभेण नयनजलं प्रवहितवन्तो नासन् भोः । "पश्येयम्" इति आशा-ले शवतां स्वं प्रदर्श्य तेषाम् [[अश्रुपरिमार्जन्तमभिलष्यालाभेन|अश्रु-परिमार्जयन्तम् अभिलष्यालाभेन]], नेत्र-जल-विशिष्टतया स्थितेर् निदानं पापम् अकरवम् । [[अमिलषणीयप्रकारान्सर्वानभिलष्य|अभिलषणीय-प्रकारान् सर्वान् अभिलष्य]] - अभिलाषः आशा । प्रथमम् अयोग्य इति दूरे भूत्वा, "तेनानादृतो ऽहं मदीयं च नापेक्षितम्" इत्य् उक्त्वाऽवसादेन [[मडलग्रहणे|मण्डल-ग्रहणे]] हस्तं निधाय, बहुधा प्रपत्तिं कृत्वा, प्रणय-रोषेणोद्रिक्तेन प्रणय-कलहे कृते ऽपि । तव नामैव प्रलपितुम् उपायम् अनुगृहीतवान् मम - त्वया मम अनुगृहीतं विचारित-प्रकारस् त्वन्-नाम प्रलपन-प्रकार एव जातः । त्वद्-अलाभ-व्यसनेन तव श्री-नामान्य् उक्त्वाऽक्रमेणाक्रोश-प्रकार एव किं त्वया मयि क्रियमाणा कृपा ? नीच-विषयाणाम् आशयाऽऽक्रोशं निवर्त्यास्मन्-नामोक्त्वाऽऽक्रोशस्य योग्यम् अकुर्म चेत्, इतः परं किम् इति तिष्ठसि ? संसारिभ्यो व्यावृत्तिः किं ममापेक्षिता ?  
 [[P205]]  
@@ -119,7 +118,7 @@ The big Earth from deep waters, cool, may You be visible unto me.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! दर्शन करना चाहिये, इस विचार से अत्यन्त क्लेश का अनुभव करके रहने की स्थिति को ही मेरे विषय में बनाये रखना चाहते हैं क्या ? इस प्रकार क्लेश को पाये विना आपका दर्शन कर सकूँ -- ऐसी आप कृपा कीजिये ।
 
@@ -184,5 +183,123 @@ The big Earth from deep waters, cool, may You be visible unto me.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 No doubt, it is the Lord’s grace that makes the Āḻvār cry out for it all the time, till it actually descends on him, without indulging in any kind of aberration, egging him on to self-effort to induce His grace. An irrepressible longing for quick consummation, resulting from inordinate God-love, made an impatient Āḻvār attempt quite a few methods, aimed at acceleration of his union with the Lord but all these proved ineffective. And now, he does nothing more than mentioning the Lord’s names which again is, of course, due tot he Lord’s grace and stamps him out as one apart from the worldlings. But this is not enough and the Āḻvār pines for beholding the Lord’s bewitching Form and he invites Him to appear before him, even as He had come down as Rāma and Kṛṣṇa, in His incarnate Forms, making Himself visible to sages and shepherdesses and the inhabitants of the remote forests. Actually, the Lord has never been apart from Himself nor is He aware of those separated from Him; while the ‘Nitya Sūrīs’ (Ever-free angles) in Heaven, His proximate attendants know no separation from the Lord, the ‘Nitya Samsarīs’, wallowing in worldly life, are totally oblivious of Him and are, therefore, not conscious of their separation from Him. The Āḻvār is the solitary soul, at this end pining for the Lord, unable to bear the pangs of separation from Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Did you mercifully wait to see me saying ‘when will I see you?’ in suffering? Alas! Instead of making me suffer like that, you should mercifully let me see you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr thinks about the enjoyability of emperumAn‘s forms in “*vENduvENduruvam ninnuruvam*” and requests emperumAn to show mercy upon him to stop his suffering.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kANumARu – to be able to see you  
+aruLAy – show your mercy  
+enRu enRu – saying this repeatedly  
+kalangi – (being unable to see him) becoming bewildered  
+kaNNa nIr – tears  
+alamara – as it spreads  
+vinaiyEn – me who is sinful to not see you
+
+(even after you not supporting me while I desired for you)  
+pENum – engaging in (even after losing self and belongings of self, by surrendering many times, becoming bewildered etc)  
+ARu – methods  
+ellAm – all  
+pENi – engaged
+
+(since, having not acquired)  
+nin – your  
+peyarE – divine names only  
+pidhaRRumARu – to recite incohesively and call out  
+enakku – (doing this) for me  
+aruL – mercy;  
+andhO – alas!
+
+(even those who have very little desire for you are enjoying you always! But I am suffering like this! This being the case)  
+kAguththA – Being born as a descendant of kakthstha (raghu vamSam, and presented yourself to those who were in forest and city)  
+kaNNA – being born as krishNa (and made yourself easily approachable and enjoyable to the cowherd girls)
+
+(instead)  
+thoNdanEn – for me who is desirous  
+kaRpagam – you are generous (to manifest yourself to me)  
+kaniyE – being a ripened fruit (which is to be consumed immediately)  
+pENuvAr – for those who are desirous  
+amudhE – the eternally enjoyable nectar which helps one sustain the self  
+periya – boundless  
+thaN – cool  
+punal – water of the deluge  
+sUzh – drowned  
+perunilam – the huge earth  
+eduththa – dug out  
+pErALA – oh great personality!
+
+(you need not jump into the water and rescue me)  
+kANumARu – to be seen and enjoyed (by me)  
+aruLAy – shower your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Alas! You have shown your mercy upon me to recite your divine names incohesively and call out for you after repeatedly saying “show your mercy upon me to be able to see you”, having tears spread in my eyes and engaging in all methods which are to be engaged; oh great personality who dug out the huge earth which was drowned in the cool, boundless water of the deluge! You are generous;  you are a ripened fruit; you are the eternally enjoyable nectar which helps one sustain the self, for those who are desirous; you shower your mercy upon me to see you and enjoy you;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANumARu aruLAy* – AzhwAr is not of the type to say “let me try on my own to attain him” when he asks emperumAn to appear infront of him and emperumAn does not do so. Like the chAthaka bird which sustains itself only with direct rain water, AzhwAr looks for emperumAn’s mercy only. Hence, he again says “*kANumARu aruLAy*“.
+- *enRu enRE* – These are his words always. Only if there is another refuge, he can take shelter of that.
+- *kalangi* – bewilderment only increases; SrI rAmAyaNam ayOdhyA kANdam 100.1 “*jatilam chIravasanam prAnjalim pathitham bhuvi\| dhadharSa rAmO dhurdharSam yugAnthE bhAskaram yathA \|\|*” (Having matted hair, wearing tree-bark-robes, having joint palms, lying flat on the earth. SrI rAma unable to bear that vision that is like the radiant sun during dissolution).
+- *kaNNa nIr alamara* – Just as a filled lake will overflow, the internal torment comes overflowing as tears.
+- *vinaiyEn* – Until now, there has been no one who has desired for emperumAn but ended with tears! I am so sinful that I have desired to see him who wipes the tears of even those who have a little desire to see him, and ended up with tearful eyes.
+- *pENumARu ellAm pENi* – pENugai – desiring. First considered self to be unqualified to be with him and left him; then said that there is no use of self and belongings of self, when not desired by him; then with great sorrow, performed madal; surrendered in many ways; showed romantic anger and so on.
+- *nin peyarE pidhaRRumARu aruL enakku* – as you tried to shower your mercy upon me, I have ended up incohesively reciting your names; is this what your mercy is – to make me call out your divine names in sorrow of not attaining you? Are you remaining silent thinking “as I have made AzhwAr to call out for me instead of hankering for worldly pleasures”? Am I desiring to just be different from samsAris (worldly people)? Should I not have my goal attained?
+- *vinaiyEn pENumARu ellAm pENi* – pENudhal – desiring. Desiring in all manner. Are there many ways to desire? Yes; \[two types of desires\] desiring for apt aspect and desiring for aspect which we like. For AzhwAr, both apt aspect and desirable aspect are the same. In case of apt aspect, the desire will be in proper order, and in desirable aspect, the desire will be without any boundary. For the apt aspect, one needs to surrender unto emperumAn to get it; he did that too in thiruvAimozhi 5.7 “*nORRa nOnbu*“, thiruvAimozhi 5.8 “*ArAvamudhu*“, thiruvAimozhi 5.9 “*mAnEnOkku*“, thiruvAimozhi 5.10 “*piRandhavARu*” and thiruvAimozhi 6.10 “*ulagamuNda peruvAyan*“. For the desire in desirable aspect, one needs to do starting with sending a messenger and ending with performing madal (public display of dejection); he did that too starting with thiruvAimozhi 1.4 “*anjiRaiya mada nArAy*” up to thiruvAimozhi 5.3 “*mAsaRu sOdhi*“, thiruvAimozhi 6.1 “*vaigal pUngazhivAy*“, thiruvAimozhi 6.8 “*ponnalagALIr*“. AzhwAr is saying “in this manner, after pursuing all types of desires towards you, your mercy has only landed me into reciting your name incohesively”.
+- *andhO* – You have not tasted separation from yourself, and you have not seen those who are separated from you. nithyasUris never separate from you, and samsAris don’t realize that they are separated from you; hence I am the only one who is having such sorrow.
+- *kANumARu aruLAy* – Either you bring thiruvARanviLai near me or give me the strength to go there.
+
+emperumAn asks “Why are you forcing me like this? Where did you see me show my mercy?”, AzhwAr says
+
+- *kAguththA* – SrI vishNu purANam 4.2.77 “*kakuthstha vamSE vimukA:prayAnthi*” (Are you not born in kakuthstha vamSam?) SrI rAmAyaNam AraNya kANdam 1.13 is explained here – *rUpa samhananam* – your physical beauty, *lakshmIm* – your collective beauty, *saukumAryam* – even favourable persons cannot stare at you \[your body cannot tolerate that\]. *suvEshathAm –* this ascetic appearance, *dhadhruSUr vismithAkArA:* – the internal senses of those who saw you, became astonished. Who are they? *vanavAsina:* – The forest-dwellers who survived by eating dry leaves saw this amazing form of yours, which was not even seen by the residents of ayOdhyA, the capital city.
+
+emperumAn says “That was long back. Just because I did it back then, are you forcing me now?” AzhwAr says,
+
+- *kaNNA* – Not just for rishis (sages), but did you not manifest yourself even for cowherd girls and boys as said in SrI bhAgavatham 10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls like the cupid for cupids).
+
+Further, Why should you search outside?
+
+- *thoNdanEn kaRpagak kaniyE* – Oh one who fully gave yourself to me who was engaged in worldly matters and was only searching for them, by eliminating those desires from me!
+- *pENuvAr amudhE* – Oh one who is perfectly enjoyable for those who don’t push you aside when you come and help them!
+- *periya …* – Who prayed to you to make you rescue the universe from the deluge and protect it? Oh great personality who uplifted the great earth which was surrounded by the water during the deluge! Did you not protect the universe which neither desired you nor requested you to do so? Would you not protect as soon as you come to know about the danger?
+- *pErALA* – emperumAn‘s desire to protect is much greater than that which is to be protected.
+</details>
 </details>
 </details>

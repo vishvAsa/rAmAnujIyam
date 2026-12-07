@@ -1,7 +1,6 @@
 +++
 title = "०६ मैयल्चॆय्दु ऎन्नैमनङ्कवर्न्दाने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६९ - ०६</summary>
 
 मैयल्चॆय्दु ऎन्नैमनङ्कवर्न्दाने \!  
@@ -20,7 +19,7 @@ title = "०६ मैयल्चॆय्दु ऎन्नैमनङ्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मोहयित्वा मन्मनो ऽपहृतवन्न् इति (वि॰ ५.१७.२१) वदति महामायिन्न् इति वदति, रक्ताधर-मणे ! इति वदति शीतल-जल-परिवृत-श्रीरङ्गे स्थितेति वदति । उग्रासि-गदा-शङ्ख-चक्र-चाप-धर ! दिविषन्-मूलेति वदति, वैशाल्य-शाल्य् उरग-शयानास्या विषये कृपां न करोषि [[पापिष्ठाया|पापिष्ठाया[^2_6_2_2]]] मम कर्मेव ॥ ६ ॥
 
@@ -46,7 +45,7 @@ This is the only thing I ask you.”
 हिन्दॆ, रामावतारदल्लि (चक्रवर्ति दशरथन सुपुत्रनागि, अवतरिसिदाग) निन्न पत्नियाद सीतॆय विषयदल्लि हुच्चु हिडिदष्टु प्रेम उळ्ळवनाद्दरिन्द तीरा अल्पनाद कागॆय मेलॆ अत्यन्त प्रबलवाद ब्रह्मास्त्रवन्नु बिट्टॆ. अदन्नुकण्डु, स्त्रीयर विषयदल्लि नीनु प्रेममळ्ळवनु ऎन्दु नन्न न्नु नम्बिसिदवने\! ऎन्दु नन्नमगळु निन्नन्नु केळुत्तिद्दाळॆ.” ऎन्दु तायिय भावदल्लि आऴ्वाररु केळुत्तिद्दारॆ. “निन्न अद्भुतवाद सौन्दर्यवन्नुनोडि, महामायगारने\! ऎन्दू निन्नन्नु सम्बोधिसुत्तिद्दाळॆ. ऒन्दु नीलरत्नदल्लि कॆम्पु तावरॆयॊन्दु अरळिदन्तॆ, निन्न नीलबर्णद सुन्दर दिव्यरूपवन्नू अदरल्लिरुव कॆम्पु हवळदन्था बायन्नू उळ्ळवने\!” ऎन्दु निन्न रूपवन्नु इन्थद्दे ऎन्दू अनुभविसुत्तिद्दाळॆ. अवळॊडनॆ नीनिद्द कालदल्लि “नानु निन्न सॊत्तु”. ऎन्दु नीनु हेळिदाग निन्न मुखदल्लि अर ळिद मन्दहासवन्नू, आ सुन्दर तावरॆयिन्द मुखदल्लि कॆम्पु हवळदन्तॆ बिरिद सुन्दर अधर गळन्नू निन्न सुन्दर देहकान्तियन्नू मनदल्ले नॆनॆदु, हीगॆ हेळुत्तले इद्दाळॆ. “ननगॆ निन्नन्नु कॊडुमदक्कागिये अल्लवे नीनु तम्पाद कावेरियिन्द सुत्तुवरिद श्रीरङ्गदल्लि बन्दु मलगिरुवॆ\!” ऎन्दू केळुत्तिद्दाळॆ. भयङ्करवाद ऐदु आयुधगळन्नु धरिसिरुववने\! आश्रितर शत्रुगळन्नु नाश पडिसलल्लवो नीनु आयुधगळन्नु धरिसिरुमदु? अमगळन्नु तोरिसि, नीनु हॆङ्गळॆयरन्नु अळिस बहुदे? नित्यसूरिगळिगॆ (मात्र) अवरु केळुमदन्नल्ला कॊडुव सर्वशक्तनागि इरुवॆयल्लवे?” ऎन्दु केळुत्तिद्दाळॆ.” “आदिशेषन मेलॆ हायागि मलगिरुववने\! इवळु हीगॆ अत्तु अवान्तर माडुत्तिरुवाग, नीनुमात्र हीगॆ सुखवागि मलगिरबहुदे? अवळु पाप\! नॆलदल्लि मलगि कष्टडुत्तिद्दाळॆ.” ऎन्दु ईग तायि केळुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा व्यामुग्ध-कृत्यं मम हृदय-हराहो ! महाश्चर्य-चेष्टेत्-
 याहाताम्राधर-श्रीमणि-निभ ! हिम-तोयाढ्य-रङ्गेशयेति ।
@@ -102,13 +101,13 @@ And so on, Oh, Lord, reclining on the hooded serpent,
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 अस्याम् एतावदापन्नायाम्, अस्या आर्तिम् अनिवर्त्य स्थितेः कारणं मम कर्म-विपाक इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मोहयित्वेत्य्-आदि -- स्मृतौ विद्यमानायाम् अपहृत-मनस्का न भवेद् भोः ! । शत्रूणाम् अनवधानम् अवलोकयन्तस् तेषां दुर्गम् आच्छिन्द्युर् यथा । मत् - सागरस्य तलम् अपश्यद् इति-वत् । मनो ऽपहृतवान् – [[जं|जलं]] त्यजन्त इव । मोहयित्वेत्य्-आदि - हत्वा धन-वस्त्रं गृह्णन्तः इव । [[महामाचिन्निति|महामायिन्निति]] वदति - मोहन-प्रकाराः । संश्लेष-समये ऽधः स्थित्वा हस्तौ पादौ गृहीत्वा विनियुक्तवतो विनियोग-प्रकाराः भोः ! अस्या मनसि तिष्ठन्ति । स्वतः-सिद्ध-परत्व-वन् न भवति प्रणयित्वेनाधः स्थितस्य स्थितिः । संश्लेष-दशायाम् [[आचर्य|आश्चर्य]]-चेष्टित-युक्त इति वदति । रक्ताधर-मणे इति वदति - इदमपि तन्-मायास्व् एकम् । भग्न-धैर्येण 'अहं त्वदीयं वस्तु न किम्' इति कथन-समये ऽधरस्य रागः । 'सविलास-स्मिताधरम्' (वि॰ १.१६.८५) इत्य् उक्तं किल । मणेः - पुष्पस्य विकास-समये यथा सर्वत्रैका कान्तिर् उत्पद्यते, तथा स्मित-करण-समये विग्रहे सर्वत्राविशेषेणैका कान्तिर् उत्पन्ना । [[शीतलजल — स्त्रिते|शीतल-जल-स्मिते]] शीतलतेव भवति ग्रामे शीतलतापि । तन्-मुखे शीतलतेवैतन्-मुखे शीतलतापि । [[प्रथा|यथा]] दिव्यायुधानि शत्रूणां विनाशस्य हेतवो भवन्ति, तथा कामिनीनां विनाशाय हेतवो भवन्ति किल । स्नेहिनो ऽस्नेहिनश् चाविशेषेण पराजयन्ते । पूर्व हस्तोपरि दृष्टं खल्व् इदम् । यस्य दर्शन-मात्रेण विरोधिनो मृदं भक्षयेयुस् तादृश-दिव्यायुधान् धृतवांस् त्वं मद्-विरोधि निवर्त्य मुखं न दर्शयसि । 'दिविषन्-मूले'ति वदति - दिव्यायुध-सम्बन्ध-सौघट्य-प्रयुक्त-सौन्दर्यं प्रदर्श्य निर्वहति, तदेक-जीवनः स देशस् तिष्ठति । अन्यथा, तत्र युद्धार्थं धृत्वा न तिष्ठति किल । वैशाल्य-शालीत्य्-आदि - स्मितम्, दिव्यायुधानि नित्य-विभूति-वैशिष्ट्यम्, श्रीमदनन्त-सूरौ शयनम् इति सर्वम् अप्य् अविशेषेणोद्देश्यं भवति । भगवद्-विग्रह-स्पर्श-ज-हर्षेण विकसितैः फणैर् युक्तः श्रीमदनन्त-सूरिः शयनं यस्य तादृश इत्य्-अर्थः । असहाय-शयने शेषे किल त्वम् अस्याम् (रा॰ सुं॰ ३६.३०) धरण्यां शयानायाम् । [[अस्या|अस्याः]] विषये कृपां न करोषि - शय्यायां शयनं न प्राप्नुयाच् चेत्, लोके क्रियमाणया कृपया ऽपि हीयेत किम् ? । [[अस्या|अस्याः]] विषये - [[दुःखिताया|दुःखितायाः]] [[अस्या|अस्याः]] विषये । कृपां न करोषि - कृपा-ग्राहिणो ऽन्वेषणीयास् तादृशस् त्वं, कृपा-करणे जीवन्तीम् इमाम् एवम् धरण्यां स्थापयित्वा त्यजसि किल । [[पापिष्ठाया|पापिष्ठायाः]] मम - त्वं कृपम् अकुर्वाणो न भवसि इयं तद्-अप्राप्तौ जीवेद् इति न, अत्र
 निदानं मया कृतं पापं किल ।
@@ -119,7 +118,7 @@ And so on, Oh, Lord, reclining on the hooded serpent,
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पुत्री के इस प्रकार दुःखी होने पर भी इसके दुःख को दूर न करने का कारण, मेरा पापकर्म ही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -193,5 +192,156 @@ And so on, Oh, Lord, reclining on the hooded serpent,
 The mother says unto Lord Raṅganāthā;
 
 “My daughter keeps wondering how you stole her heart, by engendering in her enormous love, how, during your union with her, you worked many wonders such as exhibiting your loving condescension of amazing magnitude, how you enthralled her by your exquisite physical charm, your red lips and sapphire hue, how you don’t come unto her, although so very near in Tiruvaraṅkam, how your mighty weapons do not cut out her sins, if at all, they do stand between you and her and so on. Should you not be inseparable from my daughter even as you cling to your serpent-bed? How is it you relax yourself on this cosy bed, when my daughter is struggling hard, panting for you, as above? Please say what this sinner (self) witnessing the sad spectacle, can at all do to relieve my daughter’s distress”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki’s mother says “She is suffering like this and you are not eliminating her suffering; the reason for this  is my karma (virtues/vices)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently,  parAnguSa nAyaki’s mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(with your obedience)  
+ennai – me  
+maiyal seydhu – causing bewilderment  
+manam – heart  
+kavarndhAnE – oh one who stole!  
+ennum – says;  
+mAmAyanE – having infinite, amazing activities in order to cause bewilderment in me  
+ennum – says
+
+(manifestation of such obedience in)  
+seyya – reddish  
+vAy – having beautiful lips  
+maNiyE – oh one who is easy to handle like a precious gemstone!  
+ennum – says;  
+thaN – (to reach you and eliminating my suffering, being) cool  
+punal – water  
+sUzh – surrounded  
+thiruvarangaththu – in kOyil (SrIrangam)  
+uLLAy – oh one who is residing!  
+ennum – says;  
+veyya – very angry towards enemies  
+vAL thaNdu sangu chakkaram vil – the five divine weapons  
+Endhum – carrying them always as someone who cannot delay the protection of the surrendered ones
+
+(that beauty)  
+viNNOr – letting the nithyasUris enjoy  
+mudhal – oh one who is the cause for their existence etc!  
+ennum – says;  
+pai – expanded hoods, due to being in contact with you  
+koL – having  
+pAmbu – thiruvananthAzhwAn (who is having infinite enjoyability due to its natural tenderness, coolness, fragrance)  
+aNaiyAy – oh one who is having as mattress!  
+ivaL thiRaththu – towards her (who is suffering due to lying on the ground, while you are comfortably resting on the mattress)  
+pAviyEn – I who am having sins which made me witness her such pathetic state  
+seyaRpAladhu – the act  
+aruLAy – mercifully say.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter says “oh one who stole my heart, causing bewilderment!”; she says ” oh one who is easy to handle like a precious gemstone and is having reddish beautiful lips!”; she says “oh one who is residing in kOyil (SrIrangam) which is surrounded by beautiful water bodies”; she says “oh you are carrying the five divine weapons always as someone who cannot delay the protection of the surrendered ones”; she says “oh one who is the cause for the existence etc of nithyasUris! and oh one who is having thiruvananthAzhwAn as his mattress!” I am having sins which made me witness her such pathetic state. Mercifully tell me “What is your act towards her?”
+
+Implies “When you disregard me, even you cannot tell me a suggestion”. *maiyal seydhu* also implies “pretending to be a mentally challenged person”; she says “oh one who is residing in kOyil (SrIrangam) which is surrounded by cool water!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maiyal seydhu* – If she is in the awakened state, she will feel the loss in her heart \[so he bewildered her\]. Just as one will wait for a lax moment in the enemy camp to enter and capture their fort \[emperumAn entered her and captured her\].
+- *ennai* – She is saying “me” as one would say “he has reached the ocean bed”.
+- *manam kavarndhAnE* – As the scent extracted from civet \[a type of cat\] is used and the container is thrown out.
+- *maiyal …* – As someone would kill and rob the wallet.
+- *mA mAyanE ennum* – The way he bewildered and captured her. She is thinking about the amazing acts done by emperumAn during their union such as remaining obediently towards her, massaging her hands and feet etc. His obedient postures during romance is appearing to be similar to his natural supremacy. She would say “Oh one who performed amazing acts during our union!”.
+- *seyya vAya maNiyE ennum* – This is one of the amazing aspects. Giving up his pride, he said “I am yours” and the lips manifested redness at that time. It is said in SrIvishNu purANam 5.17.21 “*savilAsasmithAdhAram*” (one who has the smiling, beautiful lotus-like mouth/lips).
+- *maNiyE* – Just as a flower will appear fresh when it blossoms, the whole of his divine form appears fresh when he smiles.
+- *thaN punal* – Just as the coolness in his smile, the town is cool as well. Just as the coolness of the mouth, the dhivya dhESam is cool as well.
+- *veyya vAL …* – Just as the divine weapons are used to destroy the enemies, they are also used to destroy the romantic damsels. They are winning over the favourable and the unfavourable ones equally. He has placed them in his front side to be seen by others. You who are holding up the divine weapons which defeat the enemies who see them, are not manifesting yourself after eliminating my enemies.
+- *viNNOr mudhal ennum* – As emperumAn manifests his divine beauty of his carrying his divine weapons, the whole of paramapadham sustains with that vision. Otherwise, there is no reason for him to carry the divine weapons there as enemies are not present in paramapadham.
+- *pai koL …* – His smile, his divine weapons, his being together with nithya vibhUthi (paramapadham), his reclining on thiruvananthAzhwAn (AdhiSEshan) etc are all desirable. Oh one who is having AdhiSEshan who has expanded hoods due to being in constant contact with bhagavAn’s divine form, as your mattress! While she is lying on the ground, why are you reclining alone on AdhiSEshan?
+- *ivaL thiRaththaruLAy* – Even if you don’t accept her on your bed, should you not at least shower the mercy which is common for everyone?
+- *ivaL thiRaththu* – On my daughter who is in sorrow.
+- *aruLAy* – You who are seeking those who are expecting your mercy, are letting her who cannot survive without your mercy, to suffer on the ground!
+- *pAviyEn* – Neither are you not showering your mercy, nor will she survive without your mercy; this is all due to my sin. As said in SrI rAmAyaNam ayOdhyA kANdam “*mathpApamEvAthra nimiththam AsIth*” (the reason for the current situation is my sin only).
+- *seyaRpAladhu* – It is my acts which caused you not to bestow your mercy upon her. There is no fault either on my daughter or on you, it is the sin of me who desires to see your togetherness, which is the cause for this situation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. parAnguSa nAyaki’s mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
+
+*maiyal seydhu ennai manam kavarndhAnE! ennum mAmAyanE! ennum*  
+*seyya vAy maNiyE! ennum thaN punal sUzh thiruvarangaththuLLAy ennum*  
+*veyya vAL thaNdu sangu chakkaram vil Endhum viNNOr mudhal! ennum*  
+*pai koL pAmbaNaiyAy! ivaL thiRaththaruLAy pAviyEn seyaRpAladhuvE*
+
+My daughter says “oh one who stole my heart, causing bewilderment!”; she says ” oh one who is easy to handle like a precious gemstone and is having reddish beautiful lips!”; she says “oh one who is residing in kOyil (SrIrangam) which is surrounded by beautiful water bodies”; she says “oh you are carrying the five divine weapons always as someone who cannot delay the protection of the surrendered ones”; she says “oh one who is the cause for the existence etc of nithyasUris! and oh one who is having thiruvananthAzhwAn as his mattress!” I am having sins which made me witness her such pathetic state. Mercifully tell me “What is your act towards her?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। अडियार्गळै रक्षिक्कत् तेवैयाऩ आयुदङ्गळैप् पूर्त्तियाग उडैय नी, इवळ् इप्पडि अलऱ्ऱुम्बडिच् चॆय्दुळ्ळाय्, इन्निलैयिल् नाऩ् ऎऩ्ऩ सॆय्वदु ऎऩ्बदै अरुळिच्चॆय्य वेण्डुम् ऎऩ्गिऱाळ्।
+
+*मैयल् सॆय्दु ऎऩ्ऩै मऩम् कवर्न्दाऩे! ऎऩ्ऩुम् मामायऩे! ऎऩ्ऩुम्*  
+*सॆय्यवाय् मणिये! ऎऩ्ऩुम् तण्बुऩल् सूऴ् तिरुवरङ्गत्तुळ्ळाय् ऎऩ्ऩुम्*  
+*वॆय्य वाळ् तण्डु सङ्गु सक्करम् विल् एन्दुम् विण्णोर् मुदल्! ऎऩ्ऩुम्*  
+*पैगॊळ् पाम्बणैयाय्! इवळ् तिऱत्तरुळाय् पावियेऩ् सॆयऱ्पालदुवे*
+
+ऎऩ्ऩै मैयल् कॊळ्ळुम्बडि पण्णि नॆञ्जै अबहरित्तवऩे! ऎऩ्बाळ्। ऎल्लै इल्लाद आच्चर्यच् चॆयल्गळै उडैयवऩे! ऎऩ्बाळ्। सिवन्द तिरुवदरङ्गळैयुडैय मणिबोऩ्ऱु ऎळिमैयाऩवऩे! ऎऩ्बाळ्। कुळिर्न्द नीर् सूऴ्न्द तिरुवरङ्गत्तिल् सयऩित्तिरुप्पवऩे ! ऎऩ्बाळ्। विरोदिगळ् विषयत्तिल् वॆप्पमे वडिवाऩ श्रीबञ्जायुदङ्गळैयुम् ऎप्पॊऴुदुम् एन्दियिरुन्दु, नित्यसूरिगळुक्कुक् कारणऩे! ऎऩ्बाळ्। उऩ्ऩुडैय स्पर्सत्ताले विरिगिऱ पणङ्गळै उडैयवऩाय्, तिरुवनन्दाऴ्वाऩैप् पडुक्कैयाग उडैयवऩे! इवळ् विषयत्तिल्, इवळै इप्पडि पार्क्क वेण्डिय पाबत्तै उडैय नाऩ् सॆय्युम् सॆयलै अरुळिच्चॆय्य वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 6:  
+परांकुश नायकिय तायियु हेळुत्ताळॆ. “निन्न हत्तिर अवश्यकवागिरुव ऎल्ला आयुधगळिवॆ. (तन्न भक्तरन्नु आपत्तुगळिंद रक्षिसलु) आदरू नन्न मगळन्नु दुःख पडुवंतॆ माडिद्दीय. ईग हेळु नानु अवळिगागि एनन्नु माडबेकु?”  
+**मैयल् शॆय्‍दॆन्नै मनम् कवर्न्दाने ऎन्नुम् मामायने ऎन्नुम्,  
+शॆय्य वाय् मणिये ऎन्नुम् तण् पुनल् शूऴ् त्तिरुवरङ्गत्तुळ्ळाय् ऎन्नुम्,  
+नॆय्य वाळ् तण्डु शङ्गु शक्करम् विल् एन्दुम् विण्णोर्‌मुदल् ऎन्नुम्,  
+पैकॊळ् पाम्बणैयाय् इवळ् तिऱत्तरुळाय् पावियेन् शॆयऱ्‍ पालदुवे॥**  
+नन्न मगळु हेळुत्ताळॆ “ओह्! नन्न हृदयवन्नु कद्दवने! नन्नन्नु आश्चर्‍यचकितळन्नागि माडिरुवॆ. ओह्! ऒंदु अत्यमूल्यवाद माणिक्यवे! निन्नन्नु बहळ सुलभवागि पडॆयबहुदु. कॆंपाद सुंदर दिव्य तुटिगळन्नु हॊंदिरुववने! ओह्! कोयिल्‍(श्रीरंगं)नल्लि नॆलॆसिरुववने , अदु नीरिन प्रदेशदिंद सुत्तुवरॆदिदॆ. ओह्! नीनु ऐदु विधवाद आयुधगळन्नु हिडिदुकॊंडु निन्न शरणागतियादवरन्नु विळंबमाडदे रक्षिसलु बरुत्तीय. नित्य सूरिगळ अस्तित्वक्कॆ कारणनादवने! तिरुवनंताळ्वान् रन्नु हासिगॆयागि हॊंदिरुववने! नन्न मगळ करुणाजनक स्थितियन्नु नोडलु पापगळन्नु नानु माडिरुवॆ. अवळ ई स्थितिगॆ निन्न उत्तरवेनॆंदु करुणॆयिंदलि हेळु”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “मी भक्तुलनु रक्षिंचडानिकि अवसरमैन आयुधालु नी वद्द उन्नप्पटिकी  ना कुतुरिनि बाधपॆट्टावु, नेनु आमॆ कोसं एमि चेयालो नीवे चॆप्पुमु”. अनि परांकुश नायकि यॊक्क तल्लि प्रार्थिस्तुंदि.
+
+मैयल्‌ शॆय्दुन्नै मनं कवर् न्दाने ! ऎन्नुं मामायने ! ऎन्नुं  
+शॆय्य वाय्‌ मणिये! ऎन्नुं तण्‌ पुनल्‌ शूळ् ‌तिरुवरंगत्तुळ्ळाय्‌ ऎन्नुं  
+वॆय्य वाळ्‌ तंडु शंगु चक्करं विल् ‌एंदुं विण्णोर्‌ मुदल्‌! ऎन्नुं  
+पै कॊळ्‌ पांबणैयाय्‌ ! इवळ्‌ तिऱत्तरुळाय्‌  पावियेन्‌ शॆयऱ्पालदुवे
+
+“ना हृदयान्नि दोचि नन्नु पिच्चिदानिनि चेसिन ओ भगवानुडा!”, “ऎर्रटि पंडु वंटि अधरमुलु कलिगिनवाडा! विलुवैन रत्नमु वले सुलुवुगा चेतिलोकि तीसुकोगलिगेवाडा!”,”अंदमैन नीटि वनरुलतो चुट्टुमुट्टबडिन श्रीरंगंलो निवासमुन्न ई भगवानुडा!”; आमॆ “शरणागतुल रक्षण कॊरकु क्षणं कूडा आलस्यमु काकूडदनि सर्वदा नी पंच दिव्यायुधालनु धरिंचि उंडुवाडा!”;  “नित्यसूरुल उनिकिकि कारणमैन वाडा!”, “तिरु अनंतुडु तन शय्यगा उन्नवाडा!” अनि निन्नु कीर्तिस्तुंदि. “नेनु चेसुकुन्न पापाल कारणंगा ना बिड्ड यॊक्क ई दारुणमैन स्थितिनि नेनु चूडाल्सिवस्तुंदि”. “दयचेसि  आमॆ गुरिंचि नीवु एमनुकुंटुन्नावो तॆलुपुमु” अनि आ तल्लि प्रार्थिस्तुंदि.
+</details>
 </details>
 </details>

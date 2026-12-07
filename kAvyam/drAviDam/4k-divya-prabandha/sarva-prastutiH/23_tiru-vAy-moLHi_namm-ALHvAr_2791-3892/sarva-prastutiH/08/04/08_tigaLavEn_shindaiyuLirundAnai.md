@@ -1,7 +1,6 @@
 +++
 title = "०८ तिगळवॆन् शिन्दैयुळिरुन्दानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०३ - ०८</summary>
 
 तिगळवॆन् शिन्दैयुळिरुन्दानै च्चॆळुनिलत्तेवर्नान्मरैयोर्  
@@ -14,7 +13,7 @@ title = "०८ तिगळवॆन् शिन्दैयुळिरुन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उज्ज्वलतया मन्-मनस्य् अन्तः स्थितं [[महात्मभिर्भ सुरंश्चतुर्वेद-|महात्मभिर् भू-सुरैश् चतुर्वेद-विद्भिः,]] दिक्ष्व् अञ्जलिं बद्ध्वा स्तूयमाने तिरुच्चंगनूरि तिरुच्चित्तातर-वासिनम् । तेजः-शालि-दिविषदां शरण-स्थानम् असुराणां प्रबल-हस्तानां क्रूरान्तकम्, स्तोतुम् उपायं न जानामि स्वाश्रित-त्रिलोक्याः सृष्ट्या सह स्थिति-संहार-कारिन् ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ I do not know how to praise him.
 नाल्कु वेदगळन्नु अरितवरू, स्वामिय पदकमलगळल्लि आसॆयुळ्ळवरू आद भूमिय मेलिरुव ज्ञानीभक्तरु ऎल्लादिक्कुगळिगू कैमुगिदु स्तोत्रमाडुव तिरुच्चॆङ्गन्रूरिनल्लिरुव तिरु च्चित्तारुनदिय तीरदल्लिरुववनु नन्नमनदल्लि चॆन्नागि प्रकाशिसुत्तिद्दानॆ. अवनु तन्नविषयदल्लि आसॆ युळ्ळवरागलु तक्कुदाद मूरुलोकगळन्नू सृष्टिसि, रक्षिसि, नाशमाडि लीलॆयन्ननुभविसुत्तानॆ. तन्नविषयदल्लि भक्तियॆम्ब कान्तियुळ्ळ ब्रह्ममॊदलाद देवतॆगळू बन्दुसेरुव आश्रयस्थानवागि यू इरुत्तानॆ. बलशालिगळाद असुररिगॆ क्रूरनाद यमनन्तॆयू इरुत्तानॆ. इन्था नन्न स्वामि यन्नु नानु हेगॆ स्तोत्र माडुवॆ? अवन सौन्दर्यक्कॆ, सौशील्य ऎम्ब गुणक्कू मितियुण्टे?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातराणां
 “श्री-शोण-शैल-पुरि स्वल्पाल्प-शैवलिनि दृष्टस् स शेष्य् अनुकलम् ।” इति पाठः ।
@@ -90,13 +89,13 @@ Him I hardly know how unto my heart’s fill I can laud.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 एवं परिपूर्णम् अनुभूतस्य गुणशालि-शित्तायस्य विलक्षणेषु गुणेषु सौन्दर्ये च मग्नः, तस्य स्तोत्र-प्रकारं न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 उज्ज्वलतया मन्-मनस्य् अन्तः स्थितम् -- इदमप्य् अस्यैको भय-निवृत्ति-हेतुः । स्वस्य मनसि स्थितत्वाद् एकस्मिन् दुर्गे स्थित इव भवति । अस्नेहि-मनो ऽवस्थिति-प्रयुक्तं भयम् अपगतम् । "इतः परं गत्वा ऽन्यस्य कस्यचित् कठिन-मनसि प्रविश्य स्थितिं न सम्मन्ये ऽवरुद्ध्य स्थापितवा" (पेरियति॰ मो॰ ७.२७, १, रा॰ आ॰ ३८.१५) न् इति वक्तारः किल । [[महात्मभिभू सुरैरित्यादि|महात्मभिर् भू-सुरैर् इत्यादि]] -- चत्वारो वेदाश् च येषां हस्त-गतास् तैर् [[विलक्षणैभू सुरैर्वैष्णवैः|विलक्षणैर् भू-सुरैर् वैष्णवैः]], प्रतिदिशं स्थित्वा ऽञ्जलिं बद्ध्वा स्तूयमाने [[तिरुच्चंगनरि|तिरुच्चंगनूरि]]
 [[P266]] तिरुच्चित्तार्-नदी-तीरे वर्तमानम् । अस्नेहिनाम् उपगन्तुम् अशक्ये दुर्गमे ग्रामे तिष्ठतीत्य् अर्थः । | तेजः-शालीत्यादि -- स्वेभ्यो व्यतिरिक्तानां सर्वेषाम् आश्रयणीयत्वेनागतं यत् तेजस् तद्वतां ब्रह्मादीनाम् आपद्य् आगतायां शरण-स्थान-भूतम् । असुराणां प्रबल-हस्तानां क्रूरान्तकम् - अग्रहस्त-बलानाम् असुर-वर्गाणाम्, अन्तकश् च "जलम्" इति वक्तुं योग्यं क्रूर-मृत्युतया स्थितम् । स्तोतुम् उपायं न जानामि - तस्य कापि न्यूनता नास्ति, मन्-न्यूनता-निवृत्तये स्तोतुम् एकं प्रकारं न जानामि । स्तोत्रम् अकृत्वा स्थातुं च न शक्नोमि । [[तहि|तर्हि]] कर्तुम् उचितं किम् ? इति चेत्, स्वाश्रितेत्यादि - स्वस्य विधेयस्य सर्वस्य जगतः सृष्ट्यादिकं कर्तेति समुदाय-रूपेण वक्तुं शक्यम्, भिन्न-भिन्नत्वेन विभज्य वक्तुम् उद्योगे कृते उक्त्वा समापयितुं न शक्यते । [[प्रयोजक- रूपेण १|प्रयोजक-रूपेण]] वक्तव्यम् ॥ ८ ॥
@@ -104,7 +103,7 @@ Him I hardly know how unto my heart’s fill I can laud.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से परिपूर्ण अनुभव किये हुए गुणवान् बालगोपाल के विलक्षण गुणों में निमग्न मैं, उनके स्तोत्र की विधि नहीं जानता; यह विषय प्रस्तुत गाथा से वर्णन किया जारहा है ।
 
@@ -170,5 +169,93 @@ Him I hardly know how unto my heart’s fill I can laud.
 \(i\) The exaltation of the Devas results from their ability to grant the boons, sought by their respective votaries. Even these luminaries seek refuge in the Supreme Lord in times of dire need and danger. Did not the Lord save Prajāpati (Brahmā) from a calamity like the spoliation of the vedas and Paśupati (Śiva) from the sin of patricide and molestation by demons, besides conferring on them several other benefits? At the same time, the Lord is worse than deadly to the ungodly Asuras, who give endless trouble to Devas.
 
 \(ii\) The Āḻvār cannot resist the urge to praise the Lord of such great glory but, at the same time, he does not know how to laud Him, the precise manner in which he could sing the Lord’s praise. At best, he can only say, in general terms, that the Lord controls the triple functions of creation, sustentation and dissolution of the three worlds and so on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “In this manner having immersed in the beauty and qualities of the young cowherd I enjoyed, I don’t know how to praise him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thigazha – to be radiant  
+en sindhai uL – in my heart  
+irundhAnai – one who resides  
+sezhu – distinguished  
+nilath thEvar – being the divine personalities of this material world  
+nAnmaRaiyOr – experts in four vEdhams  
+thisai – in every direction  
+kai kUppi – with joined palms  
+Eththum – to praise  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARRangaraiyAnai – residing on the banks of thiruchchiRRARu river
+
+(due to being the refuge of others)  
+pugar – glow  
+koL – having  
+vAnavargaL – for dhEvas (celestial beings)  
+pugal idam thannai – being the refuge
+
+(their enemies)  
+vankaiyar – very strong  
+asurar – for demons  
+vem – cruel  
+kURRai – being death personified  
+porundhu – inseparable (from him)  
+mU ulagum – three worlds  
+padaippodu – with creation  
+keduppuk kAppavanE – having annihilation and protection  
+pugazhum ARu – to praise (in a particular manner)  
+aRiyEn – I don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is residing in my heart to be radiant and is residing on the banks of thiruchchiRRARu in thiruchchengunRUr, to be praised by the distinguished, divine personalities of this material world in every direction, who are experts in four vEdhams; he is the refuge for dhEvas who are having glow; he is cruel death personified for the strong demons; I don’t know how to praise such emperumAn who is inseparable from the three worlds which are created, annihilated and protected by him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thigazha en sindhai uL irundhAnai* – This is also a reason for AzhwAr’s eradication of fear. The presence of emperumAn in his heart is like being present in a well fortified area. Fear of emperumAn being inside the heart of unfavourable ones is also eradicated; AzhwArs are of the nature to say as in periya thirumozhi 7.2.7 “*inip pOyp piRar oruvar vannenjam pukkirukka ottEn vaLaiththu vaiththEn*” (I have completely surrounded you so that you cannot go to the hard heart of anyone else now).
+- *sezhu nilath thEvar …* – Distinguished vaishNavas who are experts in four vEdhams, and who are divine personalities in this material world. emnperumAn is residing on the banks of thiruchchiRRARu in thiruchchengunRUr, where such vaishNavas are standing in every direction and praising him by joining their palms. Residing in the fortified town which is not accessible for the unfavourable ones.
+- *pugar koL …* – Being the refuge for dhEvas such as brahmA et al, who have the radiance of being the refuge for everyone else, when they are in danger themselves.
+- *asurar vankaiyar vem kURRai* – For the demons who have strong arms, he is like cruel death personified, as in *andhagan thaNNIr* (he is so cruel that he makes a cruel destroyer feel like cool water).
+- *pugazhum ARu aRiyEn* – There is no shortcoming in him and I don’t know the way in which I can praise him and feel fulfilled; at the same time, I cannot desist from praising him as well;
+
+When asked “so what can be done?” AzhwAr says
+
+- *porundhu …* – I can only say collectively that he is the one who engages in creation etc of the universe which is subservient to him; I cannot individually highlight each aspect completely. I can only briefly explain about him.
+</details>
 </details>
 </details>

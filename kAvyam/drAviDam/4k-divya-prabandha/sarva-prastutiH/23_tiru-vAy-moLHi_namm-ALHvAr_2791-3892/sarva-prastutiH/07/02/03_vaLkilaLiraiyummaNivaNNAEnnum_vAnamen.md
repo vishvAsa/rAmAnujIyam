@@ -1,7 +1,6 @@
 +++
 title = "०३ वळ्किलळिरैयुम्मणिवण्णा\\!ऎन्नुम् वानमेनोक्कुम्मैयाक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६६ - ०३</summary>
 
 वळ्किलळिरैयुम्मणिवण्णा\!ऎन्नुम् वानमेनोक्कुम्मैयाक्कुम्  
@@ -19,7 +18,7 @@ title = "०३ वळ्किलळिरैयुम्मणिवण्ण�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > [[शून्येवदपि|'लज्जया शून्येव' तद् अपि]], 'मणिवर्णे'ति वदत्य् आकाशम् एव पश्यति, मुह्यति, 'बलवताम् असुराणां प्राणान् सर्वान् भुक्तवन्न् अद्वितीये'ति [[वदत्यन्तद्रवति|वदत्य् अन्तर्द्रवति]] । 'नेत्रागोचर ! त्वां द्रष्टुम् उपायम् अनुगृहाण काकुत्स्थ ! कृष्णे'ति वदति, दृढ-ध्वज-प्राकार-परिवृत-श्री-रङ्ग-वासिन्न् अस्याः विषये किम् अकरोः ॥ ३ ॥
 </details>
@@ -45,7 +44,7 @@ what did you do to fascinate her?”
 त्ताळॆ. मणिवण्णा\! ऎन्नुत्ताळॆ पराङ्कुशनायकि, मणियन्तॆयू, रत्नदन्तॆयू फळफळ ऎन्दु हॊळॆयुत्तिरुववने\! ऎन्दू मणियन्नु कैय्यल्लि सुलभवागि हिडिदु अवर अन्द चन्दवन्नू नोडि सन्तोषपडुवन्तॆ, श्रीरङ्गनाथनू बहळ सुन्दरनागिद्दु भक्तरिगॆ सुलभनन्तॆ, मणिय शान्ति यन्तॆ इन्नू तेजोमयवाद रूपउळ्ळवनु निन्नल्लि अवळु मोहगॊण्डिद्दाळॆ. आकाशवन्ने नोडुत्तिद्दालॆ, एकॆ गॊत्ते? हिन्दॆ गजेन्द्रनन्नु मॊसळॆय बायिन्द बिडिसलु, गरुडनन्नेरि श्री महाविष्णुम आकाशमार्गदल्लि बन्दन्तॆ, ईग तन्नन्नु नोडलु नीनू हागे बरु वियेनो ऎन्दु आकाशदल्ले कण्णुनॆट्टिद्दाळॆ. सदा निन्नन्नेध्यानिसुव अवळिगॆ हॆण्णुमक्कळिगॆ सहज वागिरुव लज्जये इल्लवागिदॆ. तायियाद नन्नबळिये तन्न प्रियकरनाद निन्न गुणगळ गान माडुत्तिद्दाळॆ, निन्न देह सौन्दर्यवन्नु वर्णिसुत्तिद्दाळॆ. निन्न विषयदल्लि विपरीत मोहगॊण्डिरुमदरिन्द अवळु निन्न हॊरतागि बेरेनन्नू नॆनॆयुत्तिलल्. यावागलो ऒम्मॆ आ मोहतिळियादरॆ, “इन्द्रादि देवतॆगळन्नु जयिसबल्ल बल शालि दैत्यरन्नु संहरिसिदवने\! निनगॆ यारूसाटियिल्ल. आदरॆ निन्नआश्रितॆयाद नन्नन्नु कापा डलु, अदक्किरुव तडॆगळन्नु नीने निवारिसबेकु” ऎन्दु अङ्गलाचुत्ताळॆ, मरुगळिगॆ मननॊन्दु कुसियुत्ताळॆ. “ई प्राकृतकण्णुगळिगॆ काणिसिकॊळ्ळबारदॆन्दु निन्नसङ्कल्पवो\! निर्बन्धवो\! ननगो स्कर, निन्न नियमवन्नु सडिलिसि, ननगॆ काणिसिकॊळ्ळबारदे?” ऎन्दु गोगरॆयुत्तिद्दाळॆ. इदु तायिय अळलु. मुन्दुवरॆदु, हिन्दॆ काकुत्स्थनागि रामचन्द्रवॆन्दु अवतरिसि, दशरथन मगनादॆ. ऎल्लरि गू दर्शनकॊट्टॆ, मुन्दॆ कृष्णावतारदल्लि गोपियरिगल्ला सुलभवागि अवरन्नु सन्तोषपडिसिदॆ यल्लवो\! ईग दृढवाद गोडॆगळिन्द, ध्वज, पताकॆगळिन्द अलङ्कारगॊण्ड प्राकारगळ मध्यॆ नीनु आदिशेषन, हासिगॆयमेलॆ मलगिद्दीयॆ. हिन्दिन अवतारगळल्लि यारन्नू उद्धरिसलिल्ल ऎन्दु योचिसुत्ता मलगिद्दीया? अदिरलि निन्न मगळ विषयदल्लि नीनेकॆ इन्नू एनू तीर्मानिसिल्ला? अवळन्नु हीगे उदासीन माडुत्तीयो इल्लवे अनुग्रहिसुत्तीयो हेळिबिडु” ऎन्नुत्ताळॆ, आऴ्वारर तायि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नाल्पापि ह्रीर् अमुष्या वदति मणि-निभेतीक्षते खञ् च [[मुह्यत्य|मुह्यत्य्]]
 अद्वैतीयीक-शूरामर-भिद्-असु-हरेत्य् एव वक्ति द्रुतान्तः ।
@@ -101,14 +100,14 @@ The walled city strong, what’s it you have unto this girl done?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 अस्याः एतद्-अवस्था-प्राप्तये ऽस्याः विषये त्वया कृतं किम् इत्य् आह ।  
 [[P31]]
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 लज्जया शून्येषद् अपि - अस्य - यतिभिर् उक्तो ऽर्थः - "इयं नष्टेति" ।  
 लज्जया किल स्त्रीत्वं ज्ञायते । स्वरूप-प्रयुक्तो गुणो नष्टश् चेत् स्वरूपम् अपि नष्टम् एव किल, निरूपकम् अन्तरा निरूप्य-सिद्धिर् नास्ति किल । अस्या लज्जा नष्टेत्य् अस्य सूचकं किम् ? इति चेत्, मणिवर्णेति वदति - भर्तुर् नाम गृह्णाति । जनन्या अग्रे [[बिग्रहसौन्दर्य|विग्रह-सौन्दर्यं]] वदति । मयि पृच्छन्त्याम् अपि गोपनीयं स्वयं प्रकाशयति । [[कानिन्याशाविषयो|कानीन्या आशा-विषयो]] विग्रह-सौन्दर्यं किल; स्वयं यत्रावरुद्धा तं [[घट्ट|घट्टं]] वदति । विग्रहम् एव स्मृत्वा विग्रहम् एवोक्त्वा, विग्रहम् एवानुभवतीत्य् अस्येयम् प्रकृतिर् अभूत्; "तव [[चिह्न|चिह्नं]] च श्रीमूर्तिं च विचिन्त्य स्तुत्वा हस्ताभ्यां प्रणामं कुर्वाणं कर्तुं कृपां कुरु मयीति" (स॰ ७.१.८) तस्य सकाशे ऽनया प्रार्थनीयम् अपीदम् एव किल । मणिवर्णेति वदति - विग्रह-सौन्दर्यं वदति, सौलभ्यं वदति ।  
@@ -133,7 +132,7 @@ The walled city strong, what’s it you have unto this girl done?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे प्रभो ! इस कुमारी को ऐसी दशा में पहुँचाने के लिए आपने क्या कर डाला ? यह विषय, इस गाथा से पूछा जा रहा है ।
 
@@ -208,5 +207,186 @@ The walled city strong, what’s it you have unto this girl done?
 \(iii\) The upaniṣads state that the Lord will exhibit His exquisite Form and splendour to the subjects of His choice. It is this that emboldens the Nāyakī to call upon Him to appear before her. The Incarnate Forms like Rāma and Kṛṣṇa could, of course, not be seen at all times, they having already gone back to the Celestium. So then, the Āḻvār wants the Lord at Tiruvaraṅkam to appear before him in His iconic Form. Actually, the tough walls of the holy place would seem to extend an invitataion to the devout to come and enjoy the Lord reclining there in His worshippable form all the time, unlike the Lord’s incarnations, the irretrievable past.
 
 \(iv\) The mother wants to know what exactly the Lord had done to bring about this kind of infatuation in her daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki’s mother says “What did you do to her, to have her reach this state?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently,  parAnguSa nAyaki’s mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iRaiyum – even a little bit  
+vatku – shyness which is her identity  
+ilaL – she is not having;
+
+(as a result, without considering that I am present there)  
+maNivaNNA – Oh one who is obedient to me like a blue gem which can be placed in the pocket!  
+ennum – says;
+
+(thinking that he will arrive hearing the sorrowful cry)  
+vAnamE – sky  
+nOkkum – looks up;
+
+(due to not seeing him there)  
+maiyAkkum – becomes unconscious;
+
+(not to think that the delay is due to hurdles)  
+utku – pride  
+udai – having  
+asurar – demoniac person’s  
+uyir – life  
+ellAm – without any remainder  
+uNda – swallowed  
+oruvanE – oh independently valorous person!  
+ennum – says;
+
+(thinking about such quality of eliminating the enemies)  
+uL – inside  
+urugum – breaks down;
+
+(as said in “*na chakshushA paSyathi*“)  
+katku – by the eye  
+ilee – oh one who is difficult to be seen!  
+unnai – you (who cannot be missed to be seen for my survival)  
+kANumARu – to be seen  
+aruLAy – kindly be merciful;
+
+(when you desired to show yourself)  
+kAguththA – as the divine son of dhaSaratha who manifested himself to those belonging to cities and forests as said in “*pumsAm dhrushti chiththApahAriNAm*” and “*dhadhruSu: vismithAkArA:*” respectively  
+kaNNanE – did you not incarnate as krishNa who manifested your beauty to cowherd girls as said in “*thAsAm AvirabhUth*“?  
+ennum – says;
+
+(to ensure that those from subsequent times do not miss out)  
+thiN – firm  
+kodi – having flag  
+madhiL – fort  
+sUzh – surrounded  
+thiruvarangaththAy – oh one who is residing in kOyil (SrIrangam)!  
+ivaL thiRaththu – to put her in sorrow  
+en seythittAy – what did you do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter is not having shyness which is her identity, even a little bit; she says “Oh one who is obedient to me like a blue gem which can be placed in the pocket!” She looks up the sky and becomes unconscious; she says “Oh independently valorous person who swallowed the life of the prideful, demoniac persons without any remainder!” She breaks down inside her; she says “Oh one who is difficult to be seen by the eye! kindly be merciful to be seen by me”; she says – did you not incarnate as the divine son of dhaSaratha who manifested himself to those belonging to cities and forests as said in “*pumsAm dhrushti chiththApahAriNAm*” and “*dhadhruSu: vismithAkArA:*” respectively and krishNa manifesting your beauty to cowherd girls as said in “*thAsAm AvirabhUth*“? \[mother says\] Oh one who is residing in kOyil (SrIrangam) which is having the firm flag on the surrounding fort! What did you do to her to put her in such sorrow?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vatkilaL iRaiyum* – nanjIyar mercifully explains this as “she is finished”. vatku – lajjA (shyness). A woman will be known by her shyness. If a quality which is close to the identity is lost, the entity itself will also be lost. Without the quality which identifies an entity, the entity will not exist.
+
+What is the clue for her loss of shyness?
+
+- *maNivaNNA ennum* – She is saying the name of her husband. She is describing the beauty of her husband in the presence of her mother. She is revealing those matters which she would hide even if I enquired her about the same. A girl who is in love, will obviously like his physical beauty; she is describing the feature in which she became captivated. She has now acquired the nature of thinking about his form, speaking about his form and enjoying his form! She prays towards him for the same thing as said in thiruvAimozhi 7.1.8 “*un chinnamum thirumUrththiyum sindhiththEththik kai thozhavE aruL enakku*”  (Bless me to worship your divine form which is decorated with distinguished symbols such as Sanka, chakra etc).
+- *maNivaNNA ennum* – She kept highlighting his beautiful form and simplicity. His form and qualities cannot be spoken about whatever may be one’s state as said in SrI rAmAyaNam ayOdhyA kANdam 58.35 “*adhrushta pUrva vyasanA mrudhuSeelA manasvinI \| thEna dhu:kEna rudhathI naivamAkinchith abhravIth \|\|*” (sIthAp pirAtti who is tender, grave and in great sorrow which was never seen by her previously, was crying due to that sorrow and could not speak to me).
+- *vAnamE nOkkum* – He is incapable to remain there after hearing the cry “*maNivaNNA!*“. As he appeared through that sound \[sky/ether which is the element which carries sound\] for SrI gajEndhrAzhwAn, she is looking up at the sky to see his arrival. She is in an even more dangerous state than SrI gajEndhrAzhwAn’s state which is said in vishNu dharmam “*paramApadham Apanna:*” (one who was caught in great danger).
+
+As she is not seeing his arrival there,
+
+- *maiyAkkum* – becoming unconscious; becoming bewildered.
+
+Would becoming unconscious help in eliminating the hurdles? \[No\]
+
+- *utkudai …* – When I try to come to you, the hurdles appear too. But if you come to me, who will be able to stop that? utku – pride. For him to destroy the enemies, they should be prideful and many.
+- *uNda* – As said in SrIvishNu purANam 1.19.24 “*babau janArdhana: kruththa:*” (bhagavAn, with anger, consumed the wind named athichOshaNam).
+- *oruvanE ennum* – Even if there is comparison for his beauty, there is nothing comparable to his valour.
+- *utkudai …* – She is speaking like a vIrapathni (wife of a valorous person). She is the one who said in SrI rAmAyaNam sundhara kANdam 22.16 “*thvam nIcha SaSavath smrutha:*” (You are like an inferior rabbit in front of SrI rAma).
+- *uL urugum* – She would become broken thinking “Why am I losing emperumAn while there is no shortcoming?” As there is no reason for the delay, she will melt like ice due to not attaining emperumAn. Others \[such as mother et al\] will question “just because she melts, would he who is beyond the senses, become visible?”; but she remains “is there any such rule for the one who gets him by his mercy?” What is said in thaiththirIya upanishath as “*na chakshushA paSyathi*” is for those who try to see him with their own effort; it is not difficult when emperumAn himself shows him as said in upanishath “*thasyaisha AthmA vivruNuthE thanUm svAm*” (paramAthmA shows his form to those who are blessed by him). Did he not bestow divine eyes and show himself to arjuna et al?
+- *katkilee* –  Oh one who is not visible for the eyes!
+- *unnaik kANumARu aruLAy* – It is difficult to see you for those who try to see you on their own; is it difficult to see you even for those who get to see you by your mercy?
+
+emperumAn asks “Who did I show myself to with my mercy?”
+
+- *kAguththA* – Did you not show yourself to the residents of the city and the forest as said in SrI rAmAyaNam ayOdhyA kANdam 3.29 “*rUpaudhAryaguNai:*” (his form, magnanimity and simplicity) and SrI rAmAyaNam AraNya kaNdam 1.1 “*rUpam samhananam lakshmIm*” (his form, beauty and tenderness)?
+
+emperumAn asks “Are you just saying this based on my one-off act?”
+
+- *kaNNanE* – Did you not show your form to those girls who were born in the same clan? SrI bhAgavatham 10.32.2 is explained.
+  - *thAsAm AvirabhUth* – Like a heavy down pour on the crop in a drought-hit field.
+  - *smayamAna mukhAmbuhuja:* – On appearing in front of them, his face acquired new freshness.
+  - *pIthAmbaradharas sragvI* – He changes the minds of the girls by showing off his well-worn clothes and the garland on the shoulder.
+  - *sAkshAth manmadha manmadha:* – Whatever the world goes through with cupid, cupid goes through with emperumAn!
+  - *thitkodi …* – When asked “You did not help me during your incarnations!” emperumAn says “Have I not mercifully reclined here (SrIrangam) for those who missed out during my incarnations?” I have hoisted the flag and am waiting to show myself to those who are favourable towards me. The firmness could be an adjective for both the fort and flag; thitkodi also means that which is never replaced. The flag which is hoisted to indicate “whoever desires to come is welcome”.
+  - *ivaL thiRaththu en seydhittAyE* – What did you do to her to have her go mad at you in this manner? He would apply a medicine without her knowledge. The medicine is his face only as said in nAchchiyAr thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram thAnkolO*” (Your face is the medicine which will drive me mad). When asked “what does she need now?” she says that, as a retaliation, parAnguSa nAyaki who is like pirAtti as said in sundhara kANdam 16.14 “*thrailOkya rAjyam sakalam sIthAyA nApnuyAth kalAm*” (the three worlds, emperumAn who is indicated by the term world, and everything else is no match for sIthA), should be placed in front of emperumAn, and make him go through the same torment she went through.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. parAnguSa nAyaki’s mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “
+
+*vatkilaL iRaiyum maNivaNNA! ennum vAnamE nOkkum maiyAkkum*  
+*utkudai asurar uyir ellAm uNda oruvanE! ennum uLLurugum*  
+*katkilee unnaik kANumARaruLAy kAguththA*!* kaNNanE! ennum*  
+*thitkodi madhiL sUzh thiruvarangaththAy! ivaL thiRaththen seydhittAyE?*
+
+My daughter is not having shyness which is her identity, even a little bit; she says “Oh one who is obedient to me like a blue gem which can be placed in the pocket!” She looks up the sky and becomes unconscious; she says “Oh independently valorous person who swallowed the life of the prideful, demoniac persons without any remainder!” She breaks down inside her; she says “Oh one who is difficult to be seen by the eye! kindly be merciful to be seen by me”; she says – did you not incarnate as the divine son of dhaSaratha who manifested himself to those belonging to cities and forests as said in “pumsAm dhrushti chiththApahAriNAm” and “dhadhruSu: vismithAkArA:” respectively and krishNa manifesting your beauty to cowherd girls as said in “thAsAm AvirabhUth“? \[mother says\] Oh one who is residing in kOyil (SrIrangam) which is having the firm flag on the surrounding fort! What did you do to her to put her in such sorrow?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। अडियार्गळिऩ् विरोदिगळैप् पोक्कुम् पल अवदारङ्गळैच् चॆय्द नी, इवळ् इप्पडित् तुऩ्बप्पडुवदऱ्कु ऎऩ्ऩ सॆय्दाय् ऎऩ्गिऱाळ्।
+
+*वट्किलळ् इऱैयुम् मणिवण्णा! ऎऩ्ऩुम् वाऩमे नोक्कुम् मैयाक्कुम्*  
+*उट्कुडै असुरर् उयिर् ऎल्लाम् उण्ड ऒरुवऩे! ऎऩ्ऩुम् उळ्ळुरुगुम्*  
+*कट्किली उऩ्ऩैक् काणुमाऱरुळाय् कागुत्ता! कण्णऩे! ऎऩ्ऩुम्*  
+*तिट्कॊडि मदिळ् सूऴ् तिरुवरङ्गत्ताय्! इवळ् तिऱत्तॆऩ् सॆय्दिट्टाये?*
+
+सिऱिदुम् वॆट्कम् इल्लादवळाग इरुक्किऱाळ्। मणियैप्पोऩ्ऱु ऎळिमैयाग इरुप्पवऩे ऎऩ्बाळ्। इदैक् केट्टु वरुगिऱाऩा ऎऩ्ऱु वाऩत्तैप् पार्प्पाळ्। वाराददाले मयङ्गुवाळ्। वलिमैयै उडैय असुरर्गळुडैय उयिर्गळै सिऱिदुम् मिच्चम् वैक्कामल् उण्ड तऩित्तुवम् वाय्न्द वीरऩे ऎऩ्बाळ्। अदै निऩैत्तु उळ्ळम् उरुगुवाळ्। कण्णुक्कुक् काण अरिय नी उऩ्ऩै नाऩ् काणुम्बडि क्रुबै पण्ण वेण्डुम्। ऎल्लोरुक्कुम् तरिसऩम् कॊडुत्त श्रीरामऩायुम् क्रुष्णऩायुम् अवदरित्ताये ऎऩ्बाळ्। तिण्णियदाय्, कॊडियैयुडैय मदिळ् सूऴ्न्द तिरुवरङ्गत्तिले वाऴ्बवऩे! इवळिप्पडित् तुऩ्बत्तुडऩ् इरुप्पदऱ्कु नी सॆय्ददु ऎऩ्ऩ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 3:  
+तायियु हेळुत्ताळॆ “ निन्न भक्तरन्नु कापाडलु असंख्येय वैरिगळन्नु निर्मूलनॆ माडुवुदक्कागि अनेक अवतारगळन्नु ऎत्तिरुववने! नीनु नन्न मगळु ई स्थितिगॆ तलुपलु एनु माडिरुवॆ? “ ऎंदु केळुत्ताळॆ.  
+**वट्किलळ् इऱैयुम् मणिवण्णा ऎन्नुम् वानमे नोक्कुम् मैयाक्कुम्  
+उट्कुडै अशुरर् उयिरॆल्लाम् उण्ड ऒरुवने ऎन्नुम् उळ्ळुरुगुम्  
+कट्किली उन्नै काणुमाऱु अरुळाय् काकुत्ता कण्णने ऎन्नुम्  
+तिट्कॊळि मदिळ् शूऴ् तिरुवरङ्गत्ताय् इवळ् तिऱत्तॆन् शॆय्‍दिट्टाये॥**  
+नन्न मगळिगॆ अवळ गुरुतागिरुव मत्तु सहज स्वरूपवागिरुव नाचिकॆयु संपूर्णवागि बिट्टु होगिदॆ. अवळु हेळुत्ताळॆ “ननगॆ अत्यंत विधेयनागिरुव माणिक्यवे! निन्नन्नु सुलभवागि नन्न अंग वस्त्रदल्लिडबहुदु” ऎंदु हेळुत्ताळॆ. अवळु मेलॆ आकाशवन्नु नोडि मूर्छॆ होगुत्ताळॆ. अवळु हेळुत्ताळॆ “ओह्! स्वातंत्र्यवागिरुव वीरने! नीनु अत्यंत दुरहंकारद दैत्यरन्नु स्वल्पवू मिगिसदे संपूर्णवागि अवर जीववन्नु कुडिदिरुवॆ. “ अवळु तन्न मनदल्ले अळलु प्रारंभिसुत्ताळॆ. “ओह्! बरी कण्णुगळिंद काणलु अशक्तनागिरुववने! नन्न कण्णुगळिगॆ काणिसिकॊळ्ळु” ऎंदु केळिकॊळ्ळुत्ताळॆ. “नीनु दशरथनिगॆ दिव्य मगनागि अवतार पडॆदिल्लवे? आग नीनु निन्नन्नु नगरगळल्लि मत्तु काडुगळल्लि स्थापिसलिल्लवे?” मत्तु “ पुंसाम् दृष्टि चित्तापहारिणाम्” मत्तु “धदृशुः विस्मिताकाराः” ऎंदु वर्णिसिकॊळ्ळलिल्लवे? मत्तु कृष्णनागि नीनु अवतारवन्नॆत्तिद्दाग निन्न वर्चस्सु मत्तु रूपवन्नु गोपिकॆयर “दासाम् आविरभूत्” ऎंदु स्थापिसलिल्लवे?” ऎंदु केळुत्ताळॆ. तायियु हेळुत्ताळॆ “ ओह्! श्रीरंगद कोयिल्‍नल्लि नॆलॆसिरुववने ! अदु बलवाद ध्वजवन्नु तन्न कोटॆयल्लि हॊंदिदॆ. नन्न मगळु इंतह शोकदल्लि मुळुगलु नीनु एनु माडिरुवॆ?” ऎंदु केळुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- ** “नी भक्तुल शत्रुवुलनु नाशनमु चेयुटकु ऎन्नो अवतारालु ऎत्तिन  भक्त वत्सलुडुवनि कीर्तिस्तारु निन्नु, आमॆ ई स्थितिकि रावडानिकि नीवु आमॆनु एमि चेशावु?” अनि परांकुश नायकि यॊक्क तल्लि अडुगुतुंदि.
+
+वट्किलळ्‌ इऱैयुं मणिवण्णा ऎन्नुं वानमे नोक्कुं मैयाक्कुं  
+उट्कुडै अशुरर्‌ उयिर्‌ ऎल्लां उंड ऒरुवने ! ऎन्नुं उळ्ळुरुगुं  
+कट्किली  उन्नै क्काणुमाऱरुळाय्‌ कागुत्ता कण्णने! ऎन्नुं  
+तिट्कॊडि मदिळ्‌ शूळ्‌ तिरुवरंगत्ताय्‌ इवळ् तिऱत्तॆन्‌ शॆय्दिट्टाये?
+
+ना कूतुरु तन ई स्थितिकि कॊंचॆं कूडा सिग्गु पडट्लेदु; आमॆ “आकाशं वैपु चूस्तू  अकस्मात्तुगा मूर्चपोतुंदि”, “अहंकारंतो निंडिन राक्षसुल प्राणालनु मिंगिन ओ भगवानुडा! ” अंटू आमॆ तनलो तानु क्रुंगिपोयिंदि; “ई कळ्ळकि कनबडुट कष्टमैन ओ भगवानुडा! दयतो नीवु नाकु कनिपिंचेला चेयि”; “पुंसां दृष्ठि चित्तापहारिणं”, “दद्रुशुः विस्मिताकाराः” अनि चॆप्पिनट्लुगा, दशरथ पुत्रुनिगा अवतरिंचि नगर अरण्य वासुलकु दर्शनमीयलेदा?”, “तासां अविरभूत्“? अनि चॆप्पिनट्लुगा कृष्णुडिगा नी सौंदर्यान्नि गोपिकलकि प्रदर्शिंचलेदा?”.  बलमैन ध्वजालतो उन्न कोटलु चुट्टू व्यापिंचि उन्न कोयिल् (श्रीरंगं) लो वासमुन्न ओ भगवानुडा! नीवु आमॆनु एमिचेशावु, आमॆ इंत बाधनु अनुभविस्तुंदि?” अनि आमॆ तल्लि प्रश्निस्तुंदि.
+</details>
 </details>
 </details>

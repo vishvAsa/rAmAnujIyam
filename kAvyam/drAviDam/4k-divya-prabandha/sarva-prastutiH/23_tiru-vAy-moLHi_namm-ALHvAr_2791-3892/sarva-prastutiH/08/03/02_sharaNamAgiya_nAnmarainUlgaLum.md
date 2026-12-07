@@ -1,7 +1,6 @@
 +++
 title = "०२ शरणमागिय नान्मरैनूल्गळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८६ - ०२</summary>
 
 शरणमागिय नान्मरैनूल्गळुं शारादे  
@@ -14,7 +13,7 @@ title = "०२ शरणमागिय नान्मरैनूल्गळ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरणभूतेषु चतुर्वेद-शास्त्रेष्व् अप्रविश्य, मरणं जन्म महाव्याधिर् जरेत्य् उक्तान्य् एतानि न्यवर्तयाम । करणवन् नाना सैन्यानि निश्शेषं यथा धावेयुस् तथा ज्वलत्सुदर्शनम्, रक्षकं दृढायुधं [[धतु रीशस्य|धर्तुर् ईशस्य]] दासा भूत्वैव ॥ २ ॥
 </details>
@@ -34,7 +33,7 @@ who carries a fiery discus that destroys all his enemies and protects dharma.
 हिन्दिन पद्यदल्लि आऴ्वाररु लौकिक आसॆ, भोगगळिगागि भगवन्तनन्नु शरणुहॊन्ददवरु, अवन महिमॆयन्नु तिळियदवरु ऎन्दु निर्धरिसि, अवर सहवासवे तनगॆ बेडवॆन्दरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मुक्त्वापि कारण-चतुश्-श्रुति-शास्त्र-जालं
 मृत्युं जरां जननम् आमयम् अत्यजाम ।
@@ -93,13 +92,13 @@ Of the Lord who the grand galaxy of protective weapons wields.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "ऐश्वर्यवद् अस्थिरं न भवति किलेदम्, नित्यतया स्थितम् एकं किल" इत्य् आत्मलाभायोпасनां कुर्वाणेषु केवलेषु प्रत्यवस्थितेषु तान् प्रतिक्षिपति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 शरणेत्य्-आदि - '[[त्रैगुण्यविषया|त्रैगुण्य-विषया]] वेदाः' (गी॰ २.४५) [[इत्युक्तप्रकारेणैश्वर्यतत्साधन प्रतिपादके|इत्य् उक्त-प्रकारेणैश्वर्य-तत्-साधन-प्रतिपादके]] [[पूर्वभागेऽनवगाह्य|पूर्व-भागे ऽनवगाह्य]] तं विहाय [[मोक्षमुपदिशति|मोक्षम् उपदिशति]] [[वेदान्तभागेऽवगाह्य|वेदान्त-भागे ऽवगाह्य]] स्थित्वा, [[सर्वेश्वरमा- श्रित्य|सर्वेश्वरम् आश्रित्य]] [[शरीरसम्बन्धं|शरीर-सम्बन्धं]] किल न्यवर्तयाम, एतावद् एव [[खल्वस्माभिः|खल्व् अस्माभिः]] [[कृतमित्याक्षिप्यन्ते|कृतम् इत्य् आक्षिप्यन्ते ।]] [[शरणभूतेषु|शरण-भूतेषु]] - [[ऐश्वर्यतत्साधन विषयज्ञानसाधनेषु|ऐश्वर्य-तत्-साधन-विषय-ज्ञान-साधनेषु ।]] [[चतुर्वेदशास्त्रेषु|चतुर्वेद-शास्त्रेषु]] [[चतुर्वेदरूपेषु|चतुर्वेद-रूपेषु]] शास्त्रेषु । [[शास्त्रशब्देनागमादयो|शास्त्र-शब्देनागमादयो]] [[वोच्यन्ते|वोच्यन्ते ।]] [[चतुर्वेदरूपशास्त्रेष्वित्येव|चतुर्वेद-रूप-शास्त्रेष्व् इत्य्-एव]] वदेत् । '[[वेदशास्त्राविरोधिना|वेद-शास्त्राविरोधिना (मनु॰ १२.१०६)]' इत्य् उच्यते किल । मरणं [[जन्म-जन्ममरणे|जन्म-जन्म-मरणे]], [[प्रबलव्याधिः|प्रबल-व्याधिः]], जरा एतत्-प्रभृतीन् [[षड्भावविका- रान|षड्-भाव-विकारान्]] [[अपुनरंकुरं|अपुनरङ्कुरं]] न्यवर्तयाम, एतावद् एव किल अस्माभिः कृतम्, [[पूजावचनं|पूजा-वचनं]][^3_2_3] क्षेपे । [[करणवाना- सैन्यानीत्यादि|करण-वाहिनी-सैन्यानीत्य्-आदि]] - [[उपकरणवत्यो|उपकरण-वत्यो]] [[नानाविधाः|नाना-विधाः]] [[शत्रुसेना|शत्रु-सेना]] यथा [[निश्शेवं|निःशेषं]] [[धावेयुस्तथा|धावेयुस् तथा]] [[ज्वल- च्छ्री सुदर्शनमित्यर्थो|ज्वलच्-छ्री-सुदर्शनम् इत्य्-अर्थो]] वा, [[करणग्रामा|करण-ग्रामाः]] विषयेभ्यो [[निश्शेषं|निःशेषं]] सम्बन्धं त्यक्त्वा, यथा [[धावेयु- स्तथा|धावेयुस् तथा]] [[ज्वलच्छ्री सुदर्शनमिति|ज्वलच्-छ्री-सुदर्शनमिति]] वा । रक्षकं [[दृढायुधम्|दृढायुधम्]] - आश्रितानां रक्षकं, [[शत्रूणामभेद्यम्|शत्रूणाम् अभेद्यम् ।]] [[दृढायुधम्|दृढायुधम्]] - ईश्वरे [[त्यजत्यप्याश्रितान्न|त्यजत्य् अप्य् आश्रितान् न]] [[त्यजेदिति|त्यजेद् इति]] [[दाढचं|दाढ्यम्]] उच्यते । [[धर्तु रीशस्य|धर्तुर् ईशस्य]] - [[श्री सुदर्शन-धारणेन|श्री-सुदर्शन-धारणेन]] सर्वेश्वरस्य सतः । [[दासा|दासाः]] [[भूत्वैव|भूत्वैव]] तेषां [[दासभावः|दास-भावः]] कथम् ? इति चेत्, [[भगव- त्प्राप्तिकामस्येव|भगवत्-प्राप्ति-कामस्येव]] [[भगवद्भजनान्तिमस्मृत्योः|भगवद्-भजनान्तिम-स्मृत्योः]] सत्त्वाद् एवम् उच्यते । [[दासा|दासाः]] भूत्वैव मरण-जन्म-महा-[[व्याधिर्जरेन्युक्तान्येतानि|व्याधि-जरेत्य् उक्तान् एतान्]] न्यवर्तयाम ॥ २ ॥
 
@@ -108,7 +107,7 @@ Of the Lord who the grand galaxy of protective weapons wields.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आत्मलाभरूपी कैवल्य की प्राप्ति के लिए ईश्वरोपासना करने वालों पर आल्वार इस गाथा में अप्रसन्नता व्यक्त करते हैं ।
 
@@ -175,5 +174,98 @@ Of the Lord who the grand galaxy of protective weapons wields.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Saint condemned those who hanker after the transient riches, instead of getting soley absorbed in God-love. And now, he speaks disparagingly of the ‘Kevalas’, those whose final goal is limited to mere emancipation from the terrific cycle of birth and death and remain-ling thereafter in disembodied state, lost for ever in that stupid self-enjoyment, thereby denying themselves the Supreme bliss of serving the Lord in Heaven in that glorious setting. It is a great pity, these persons are not alive to their essential nature (Svarūpa), as the exclusive vassals of the Lord, bound to serve Him exclusively. And so, the Āḻvār can hardly muster strength for the service of the Lord either from the ranks of the seekers of the so-called ‘riches’ or those of the ‘Kevalas’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr condemns the seekers of kaivalyam (enjoying the self eternally).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr considering the seekers of kaivalyam also to be subservient to emperumAn, condemns them as they simply try to eliminate their old age, death etc through emperumAn who is capable of destroying the enemies.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+The seekers of kaivalyam say “Unlike material wealth, this (kaivalyam) is not temporary; isn’t this permanent?” AzhwAr condemns them here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(For those men who have three types of qualities viz sathva, rajas, thamas)  
+saraNamAgiya – refuge
+
+(that which reveals the means to earn wealth)  
+nAl – having four divisions  
+maRai – vEdhas  
+nUlgaLum – SAsthras  
+sArAdhE – instead of depending upon (in the superficial meanings as said in SrI bhagavath gIthA 2.42 “*vEdha vAdha rathA: pArtha nAnyadhasthIthi vAdhina:*“)
+
+(being mumukshus (seekers of liberation) and having overcome the three qualities)  
+karaNam – harmful tools  
+pal – many types  
+padai – enemy armies  
+paRRu – faith  
+aRa – to lose  
+Odum – to flee  
+kanal – fiery  
+Azhi – thiruvAzhi AzhwAn (SudharSana chakra)  
+araNam – protection  
+thiN – firm  
+padai – weapon  
+Endhiya – one who is holding  
+IsaRku – for sarvESvara  
+ALAy – being the servitor
+
+(instead of bringing glories to him and caring for him, which match the servitude)  
+maraNam – death  
+thORRam – birth  
+vAn – great  
+piNi – disease  
+mUppu – old age  
+enRu – as said  
+ivai – the six types of changes  
+mAyththOm – we have got rid of them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of depending upon the SAsthras i.e. vEdhas having four divisions, which are said to be the refuge, we have got rid of the six types of changes as said in death, birth, great disease, old age etc by being the servitor of sarvESvara who is holding the fiery, firm weapon SudharSana chakra which makes the enemy armies having many harmful tools to lose faith and flee. Implies “while the AthmA should exist fully for emperumAn, is it matching its nature to be selfish?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *saraNam* … – AzhwAr is condemning saying – instead of engaging in pUrvabAgam (karma kANdam) which explains the means to attain wealth as said in SrI bhagavath gIthA 2.45 “*thraiguNya vishayA vEdhA:*” (vEdhams which are focussed on the well-being of the ones having the three qualities), pursuing vEdhAntha (gyAna kANda) which focusses on  liberation, surrendering unto sarvESvaran, we have eliminated our bodily connection!
+- *saraNamAgiya* – The knowledge which shows wealth and the means to attain such wealth.
+- *nAnmaRai nUlgaL* – SAsthram in the form of four vEdhams. nUl – SAsthram. It can also be considered as explaining Agamas etc separately by the word “*nUl*“. It is usually said in this manner as SAsthram in the form of vEdham. It is seen in Arsham “*vEdha SAsthrA virOdhinA*“.
+- *maraNam thORRam* – All we have done is to have attained the state of not having six types of changes such as birth, death, strong/well-known diseases, old age etc. This praising is in the mood of condemnation.
+- *karaNap pal padai …* – Explained as shining, fiery SudharSana chakra which remains to make the enemy armies which have have many divisions and harmful weapons flee without a trace; alternatively explained as shining, fiery SudharSana chakra which remains to make the groups of sense organs flee from the worldly pleasures without a trace.
+- *araNath thiN padai* – Being the protection for devotees, and being invincible by the enemies.
+- *thiN padai* – Even if ISvara fails his devotees, SudharSana chakra will not fail emperumAn‘s devotees.
+- *Endhiya IsaRku* – Because of holding SudharSana chakra, he has become sarvESvaran. For such emperumAn.
+- *ALAyE* – Why are they considered as servitors? Just as those who desire to serve bhagavAn, they too had *bhagavath bhajanam* (worshipping him) and they too had *anthima smruthi* (thoughts in the final moments before death).
+</details>
 </details>
 </details>

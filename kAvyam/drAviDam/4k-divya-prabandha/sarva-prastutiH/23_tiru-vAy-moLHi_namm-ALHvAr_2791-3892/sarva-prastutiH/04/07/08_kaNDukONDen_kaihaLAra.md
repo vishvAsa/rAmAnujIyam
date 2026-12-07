@@ -1,7 +1,6 @@
 +++
 title = "०८ कण्डुकॊण्डेन् कैहळार"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९६ - ०८</summary>
 
 कण्डु कॊण्डॆऩ् कैग ळार  
@@ -18,7 +17,7 @@ title = "०८ कण्डुकॊण्डेन् कैहळार"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 साक्षात्कृत्य मम हस्ताभ्यां [[परिपूर्ण|परिपूर्णं]] त्वच्छ्री-पादयोः, अष्टासु दिक्षु विद्यमानानि पुष्पाण्य् आदाय स्तुत्वा प्रहृष्य प्रहृष्य । दासा वयं गीत्वा नृत्येम यथा समुद्रावृत-भूम्याम् [[उदारतुलसीमालस्वामिन्|उदार-तुलसी-माला-स्वामिन्]] नागच्छसि ॥ ८ ॥
 </details>
@@ -38,7 +37,7 @@ Come so that I may see you:
 सुन्दरवाद तुलसिय हारद स्वामिये, निन्नन्नु अरितु कण्डुकॊण्डु, नन्न कैगळ आशॆ तीरुवन्तॆ, निन्न पवित्रवाद पादगळ मेलॆ ऎण्टुदिक्कुगळल्लू इरुव हूगळन्नु तन्दु, स्तुतिसि, तुम्ब आनन्दिसि, भक्तरॊडनॆ कूडि हाडुत्ता कुणिदाडुत्ता सुत्तुवरिद कडलुळ्ळ \(ई\) भूलोकदल्लि बन्दु बिडलारॆयल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विलोक्य च यथा-कर-द्वय-बलं [[तब|तव]] श्री-पदे
 [[समप्यं|समर्प्य]] रचितुं स्तवान् अखिल-[[विश्य|विश्व]]-पुष्पैर् वयम् ।
@@ -130,13 +129,13 @@ Singing and dancing with delight immense?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 प्राप्तांशम् अवदत् अप्राप्तांशम् आहात्र ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[P130]] साक्षात्कृत्य - "द्रष्टुमभिलषेते मम नेत्रे" (तिरुवि॰ १, स॰ ३८४) इत्युक्तप्रकारेण दर्शनालाभेन [[क्षुधित- योनॅत्रयोः|क्षुधितयोर्नेत्रयोः]] क्षुधा-निवृत्तिर्यथा स्यात् तथा साक्षात्कृत्य । "अरविन्दसदृश-दीर्घनेत्रवन्तं नेत्र-पूर्तिं [[दृष्ट्वे|दृष्ट्वा]]"[^130_2] इत्युक्तप्रकारेण, अनयोर् [[अनयोर्तेतयोरुदरस्य|नेत्रयोरुदरस्य]] पूर्तिर्यथा स्यात् तथा साक्षात्कृत्य । मम हस्ताभ्याम् परिपूर्णम् - "मातरिति परामृशतो मम [[हस्ता|हस्तौ]]" (सं॰ ३८३) इत्युक्तयोर् हस्तयोर् [[हस्तयोविषादस्य|विषादस्य]] निवृत्तिर्यथा स्यात् तथा । क्षुधिता यथा "उदरपूर्तिपर्यन्तं भोक्तव्यम्" इति वदेयुः । त्वच्छ्री-पादयोः - तव धारकयोर् भोग्ययोश् चरणयोः । "गृहीत्वा ऽऽस्वाद्य भुज्यमानपादकमलम्" खलु । धारकः स्वयम् एव भूत्वा स्थितः खलु । यद्-वा मम प्राप्तयोर् भोग्ययोस् तव चरणयोः । मधुस्यन्दि-विकसच्-छ्री-पादयोः । प्राग् अनुवर्तनं कृतं किल विषयेषु; तद्-विलक्षणयोः प्राप्तस्य तव चरणयोः । "त्वत्-पाद-पङ्कज-परिग्रह-धन्य-जन्मा भूयासम्" (मालती-माधव-नाटके) इत्यस्य यामुनाचार्यः - "वचः-सुन्दरम् प्राप्तविषये न जातम्" इत्यवोचत् । अष्टासु दिवित्यादि - विषयानुरूपं मदाभिनिवेशानुरूपम् । स्वस्याशानुरूपम् "आशायां स्थितं सर्वम् अपेक्षितम्" इत्याह । साशा काष्ठाम् अवलम्ब्य वर्तते । तथैव किल कैङ्कर्ये रुचिमतां वार्ता भवति, क्षुधिता "गोणी-तण्डुलोदनो भोक्तव्यः" इति यथा वदन्ति । "अहं सर्वं करिष्यामि" (रा॰ अ॰ ३१.२५) इति हि स्थितिः । प्रहृष्य प्रहृष्य - यथा प्रीतिर् अविच्छिन्ना गच्छेत् तथा । दासा वयम् - अस्मिन् कैङ्कर्ये रसविदो वयम् । केशवीयानन्तरम् असहायो न भवति किल । गीत्वा नृत्येम यथा-प्रीतिप्रेरिता यथा गायेम, नृत्येम । इदं चेत् प्राग् एव मया कर्तुं निश्चितम् एकं किल, "[[एतच्छ- रोरसम्बन्धे|एतच्छरीरसम्बन्धे]] निवृत्ते एकं [[देशंविशेषं|देश-विशेषं]] नीत्वा, एतत्साम गायन्नास्ते" इत्युक्तप्रकारं कर्तास्मः[^130_6] । तत् किम् मया ऽपेक्षितम् ? समुद्रावृत-भूम्याम् - कुत्रापि क्षुधितानां कुत्रापि क्षुधा-निवृत्तिर् युक्ता किम् ? समुद्रावृत-भूम्याम् अहं पश्येयम् । [[उदारतुलसीमान|उदार-तुलसी-माल]] स्वामिन् - तुलसी-माल-स्वामिन् - संसारस्यान्तर्दर्शन-दानसमये ऽपि तत्रत्यानाम् इव दर्शनं देयम् । नित्यसूरीणां दर्शन-दान-समये यो ऽलङ्कारस् तेन सह दर्शनं देयम् । नागच्छसि "आह्वानम् अपि न करोषि" इत्येतन् नालम् इत्याह । नागच्छसि - अयं मया प्राप्तो ऽशः । इदं च कीदृशम्; प्रकृति-सम्बन्धो न निवृत्तः, कैङ्कर्यं च न लब्धम्, एवं सति "अयम् अंशो लब्धः, अयम् अंशो न लब्धः" इति कथं वदति ? इति चेत्, एकम् उद्देश्यम्, अन्यत् तदर्थं भवेत् । वयम् अपि प्रथमम् "एतादृशम् अवद्यम् इतः परं न प्राप्नुमः" (तिरुवि॰ १) इत्यवदाम; सो ऽपि "शक्तश् चेत् स निवृत्त एव" इति तम् अंशं प्राप्तवान् इति निश्चितवान्, कैङ्कर्यम् अलब्ध्वा स्थातुम् अशक्यत्वात्, एतद्-अलाभेन न लब्धवान् इत्याह ॥ ८ ॥
 
@@ -146,7 +145,7 @@ Singing and dancing with delight immense?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीसूरि ने अपने लिए प्राप्त बिषय की चर्चा पूर्व गाथा में की, अप्राप्त विषय का उल्लेख, इस गाथा में कर रहे हैं ।
 
@@ -215,5 +214,89 @@ Singing and dancing with delight immense?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Having enumerated in the preceding song, the favours already received by him from the Lord, the Āḻvār now lists out what he stills needs from Him. The eyes, hitherto starved, must feast on His nectarean charm, the hands which remained idle so far, should be fully engaged in gathering flowers from all the eight directions and offering them at the feet of the Lord to his heart’s content; seeing the Lord’s delight, he and his fellow-devotees should give vent to their joy, singing and dancing. Without deferring all this enjoyment till he reaches heaven, he should be enabled to have it all, right here. When one feels enormously thirsty, the thirst needs to be quenched there and then; there is hardly any point in extending a promise to relieve the thirst some time later, at some other place. The Lord is required to present Himself before the Āḻvār, right here, in all that heavenly splendour, which is precisely what the Celestials drink deep all the time. This, he has been praying for, since long, and yet, the Lord hasn’t responded. This sums up the present plight of the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram, emperumAn asks “Now, what is that I have not done for you?” and AzhwAr replies “You have not arrived for us to see your highness in this samsAram (material realm), to render all services and be uplifted”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr, out of attachment towards the enjoyable nature of emperumAn, desires to see emperumAn, enjoy him and serve him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. As AzhwAr explained \[in the previous pAsuram\] the aspect which he attained, in this pAsuram, he explains what is not yet attained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNdu koNdu – fully seeing and enjoying (with the eyes and not just in the heart as said in “*nAn unnaik kaNdu koNdu*” (I seeing you))  
+en kaigaL – my hands (which are as said in “*thAyavanE enRu thadavum*” (searching for the one who measured the worlds))  
+Ara – to the full satisfaction  
+nin – (the apt) your  
+thiruppAdhangaL mEl – on your divine feet
+
+(to fulfil his great attachment)  
+eN thisaiyum – in all directions  
+uLLa – present  
+pUkkoNdu – bringing the flowers  
+Eththi – offering with praises  
+ugandhu ugandhu – being joyful in each of those activities  
+thoNdarOngaL – us who are having great devotion in the form of affection towards you  
+pAdi Ada – singing and dancing (to reveal our love)  
+kadal sUzh gyAlaththuLLE – in this material realm, which is the earth surrounded by the ocean
+
+(that which was revealed in my heart)  
+vaL – distinguished  
+thuzhAyk kaNNi – wearing thiruththuzhAy (thuLasi) garland  
+vEndhE – Oh my lord!  
+vandhida killAy – you are not coming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is wearing distinguished thiruththuzhAy garland! You are not coming here to be fully seen and enjoyed \[by me\], to bring the flowers from all directions and offer them on your divine feet with my hands to their full satisfaction, being joyful in each of those activities, to sing and dance for us who are having great devotion in the form of affection, in this material realm, which is the earth surrounded by the ocean.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdu koNdu* – To see you to satisfy the hunger of my eyes which were left to starve as said in thiruvAimozhi 3.8.4 “*kANa virumbum en kaNgaL*” (my eyes desire to see). As said in periya thirumozhi 2.5.8 “*aravindham pOnRu nINda kaNNAnaik kaNNArak kaNdu koNdu*” (to the full satisfaction of my eyes to see the one whose eyes resemble lotus flower).
+- *en kaigaL Ara* – As said in thiruvAimozhi 3.8.3 “*thAyavanE enRu thadavum en kaigaL*” (Oh hands will seek out for him saying “Oh one who measured the world!”), to satisfy the need of my hands; as a hungry person would say “*vayiRAra uNdu*” (eat to the full satisfaction of the stomach).
+- *nin thiruppAdhangaL mEl* – On the divine feet which sustain you and give pleasure to you. It is said in periyAzhwAr thirumozhi 1.2.1 as “*pidiththuch chuvaiththuNNum pAdhak kamalam*” (the divine lotus feet you behold and suck on – as a toddler krishNa), they also sustain you. Alternative explanation –  On your divine feet which are apt and enjoyable for me. On your divine feet which is said in thiruvAimozhi 1.5.5 as “*un thEnE malarum thiruppAdham*” (Your divine feet which is the origin of honey). Previously too, I was engaged like this in worldly matters; instead of that, to be engaged in the divine feet of you who is the apt lord. For the words from mAlathI mAdhava drama “*thvath pAdha pankaja parigrahadhanya janmAbhUyAsam*” (By reaching your lotus like feet, my purpose of life is fulfilled), ALavandhAr mercifully explained “The words are nice; but it is not in the proper/apt matter” \[as the context was not in relation to emperumAn and was in worldly dealings\].
+- *eN thisaiyum* … – Matching the greatness of bhagavAn who is the target and matching my own desire. Matching his own desire, AzhwAr says “I want to bring everything I desire \[for emperumAn\]”. His desire spreads in all directions \[Asai means both desire and direction in thamizh\]. This is how the words of those who are desirous to serve, will be; like a hungry person would say “want to eat a whole pot of rice”. Devotees would be as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (lakshmaNa says – I will carry out all kainkaryams).
+- *ugandhu ugandhu* – To go on without diminishing the love.
+- *thoNdarOngaL* – We, who know the intricacies of this kainkaryam (service). After thiruvAimozhi 2.7 “*kEsavan thamar*“, AzhwAr is not alone.
+- *pAdi Ada* – To be singing and dancing out of love.
+
+emperumAn says “This is what I was also planning to do. Once you shed this body, I will bring you to paramapadham and get you engaged in that as said in thaiththirIya upanishath “*Ethath sAmagAyannAsthE*” (the mukthAthmA is singing the sAma gAnam which is explained subsequently)”, AzhwAr replies “That is not what I want”.
+
+- *sUzh kadal gyAlaththuLLE* – If some one is thirsty in one place, should that person’s thirst be quenched in some other place? I want you to come in to this world surrounded by ocean, to be seen by me, right here.
+- *vaN thuzhAyin kaNNi vEndhE* – While appearing in this samsAram (material realm), you should bless me with that same form which is seen by the residents of paramapadham; you should appear with the same decorations that is shown to nithyasUris.
+- *vandhidagillAyE* – AzhwAr is saying that it is not sufficient to just say “*kUviyum koLLAy*” (even after calling, you have not accepted me). You are not coming. This is the aspect I have not attained yet. What is the nature of this? Neither has AzhwAr been freed from this material world; nor has he attained \[eternal\] kainkaryam \[in paramapadham\]; this being the case, how can he say “I have attained this aspect; I am yet to attain this other aspect”? Here, one \[kainkaryam\] is the goal, and the other \[being freed from material bondage\] is ancillary to that goal.  AzhwAr considers to have attained freedom from bondage thinking “As I have said in the beginning itself in thiruviruththam 1 ‘*inninRa nIrmai iniyAmuRAmai’* (I cannot bear this existence in this lowly samsArm) and as he is fully capable \[of liberating me\], this bondage must have been extinguished \[by him\]”; and since AzhwAr cannot sustain himself without being engaged in kainkaryam, and since he has not achieved it \[in paramapadham\] yet, he is longing for that.
+</details>
 </details>
 </details>

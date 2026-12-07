@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎम्बिरानै ऎन्दै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९२ - ०३</summary>
 
 ऎम्बिराऩैयॆन्दै तन्दैदन्दैक्कुम्  
@@ -31,7 +30,7 @@ the beloved of Lakshmi with a waist as thin as a vine who stays on his chest:
 सरळवाद, एनू अरियद मनस्से, नम्म ऒडॆयनन्नु, नन्न तन्दॆगू अवर तन्दॆगू ऒडॆयनन्नु, तम्पाद तावरॆयन्तॆ कण्णुळ्ळवनन्नु, बॆत्तदहागॆ, सर्पद हागॆ नुणुपुळ्ळ नडुवन्नुळ्ळवळन्नु ऎदॆयल्लि उळ्ळवनन्नु, नम्म स्वामियाद भगवन्तनन्नु ऎरगि, पूजिसि, सेवॆमाडु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्-तात-तत्-पितृ-तदीय-पितृ-प्रमुख्य-
 मुख्योपकारकम् इतो ऽप्य् उपकारकं मे ।
@@ -41,9 +40,10 @@ the beloved of Lakshmi with a waist as thin as a vine who stays on his chest:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारावली 1  
-हे ! भव्य ! मानस ! भजाद्य मम प्रभुं तं नाथं च मत्पितृपितामहतत्पितॄणाम् । पद्माक्षमेव मयि दिव्यकटाक्षयुक्तं  
-लक्ष्मीञ्च वक्षसि दुधानमुदात्तरूपाम् ॥
+हे! भव्य! मानस! भजाद्य मम प्रभुं तं  
+नाथं च [[मतृ-पितामह-तत्पत्यणाम|मत्-पितृ-पितामह-तत्-पितॄणाम्]] ।  
+पद्माक्षम् एव मयि दिव्य-कटाक्ष-युक्तं  
+लक्ष्मीं दधानम् अपि वक्षसि [[सूक्ष्म मध्याम् ।|सूक्ष्म-मध्याम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -138,7 +138,7 @@ The Mother Divine, lovely and thin-waisted.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:3. Nammāḻvār instructs his heart to behave as such of its svarūpa**
 
@@ -233,16 +233,110 @@ Usually, the Lord, by pushing into the cruel samsāra punishes the bad people. I
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मडम्-हेळुवन्तॆ केळुव(विधेयवाद), नॆट्ट मनस्से, ऎम् पिरान्य-नमगॆ उपकारकनागियू, ऎण्णॆ-नन्न तन्दॆ, तनैतनैक्कु म्-नन्न पितामह-प्रपितामहरे मॊदलाद ऎल्लरिगू, तब्बरानै-नाथनागियू, तण्-प्रसन्नवाद वीक्षणवुळ्ळ, तामरैक्कण्ण नै-पुरीकाक्षनागियू, कॊय्दु-वम्बिगिन्तलू अरावु-सर्व क्किन्तलू, नुण्-नुणुपाद, ने-रम्यवाद, इडै-कटप्रदेशवुळ्ळ लक्ष्मीदेवियन्नु, मार्‌ - नक्षलदल्लि धरिसिरुववनागियू (इरुव) ऎम् पिरानॆ-नन्न स्वामियन्नु, -सेविसु (1)
+[[प्र|प्र॥]] मडम्-हेळुवन्तॆ केळुव (विधेयवाद), नॆट्ट मनस्से, ऎम् पिरान्य-नमगॆ उपकारकनागियू, ऎण्णॆ-(नन्न) तन्दॆ, तनैतनैक्कुम्-नन्न पितामह-प्रपितामहरे मॊदलाद ऎल्लरिगू, तब्बरानै-नाथनागियू, तण्-प्रसन्नवाद वीक्षणवुळ्ळ, तामरैक्कण्ण नै-[[पुरीकाक्षनागियू|पुण्डरीकाक्षनागियू]], [[कॊय्दु-वम्बिगिन्तलू|कॊम्बु-बळ्ळिगिन्तलू]] अरावु-सर्वक्किन्तलू, नुण्-नुणुपाद, ने-रम्यवाद, इडै-कटिप्रदेशवुळ्ळ लक्ष्मीदेवियन्नु, मार्‌ - [[नक्षलदल्लि|वक्षःस्थलदल्लि]] धरिसिरुववनागियू (इरुव) ऎम् पिरानॆ-नन्न स्वामियन्नु, तॊೞा-सेविसु.
 
-ता॥ (त्रियःपतित्वादिगळिन्द भोग्यवनागि नम्म कुलक्कॆल्ला नाथनागिरुव अवनन्नु नीनु भजिसॆन्दु तम्म मनस्सिगॆ उपदेशिसु त्तारॆ.) ऎलै विधेयवाद मनस्से ! नमगॆ महोपकारकनागि, नम्म कुलक्कॆल्ला नायकनागि, सुप्रसन्नवाद दिव्य कटाक्षवुळ्ळ पुण्य काक नागि, वक्षस्कृलदल्लि लक्ष्मीदेवियन्नु धरिसिरुववनागि प्रकाशिसुव 
-नम्म 
-स्वामियन्नु नीनु प्रणामादिगळिन्द भजिसु, (ननगॆ नीनू सहायवागिद्दु भजिसु ऎन्दु तात्पर. 
-मे
+ता॥ [[(त्रियःपतित्वादिगळिन्द|(श्रियःपतित्वादिगळिन्द]] [[भोग्यवनागि|भोग्यतमनागि]] नम्म कुलक्कॆल्ला नाथनागिरुव अवनन्नु नीनु भजिसॆन्दु तम्म मनस्सिगॆ उपदेशिसुत्तारॆ.) ऎलै विधेयवाद मनस्से! नमगॆ महोपकारकनागि, नम्म कुलक्कॆल्ला नायकनागि, सुप्रसन्नवाद दिव्यकटाक्षवुळ्ळ [[पुण्य काक नागि|पुण्डरीकाक्षनागि]], [[वक्षस्कृलदल्लि|वक्षःस्थलदल्लि]] लक्ष्मीदेवियन्नु धरिसिरुववनागि प्रकाशिसुव नम्म स्वामियन्नु नीनु प्रणामादिगळिन्द भजिसु. (ननगॆ नीनू सहायवागिद्दु भजिसु ऎन्दु [[तात्पर.|तात्पर्य.)]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s tender solicitude for the devotees, overlooking their countless transgressions, springs from His close contact with the Divine Mother who is the very personification of grace.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎम्पिराऩै ऎन्तै तन्तै तन्तैक्कुम्  
+तम्पिराऩै तण् तामरैक् कण्णऩै,  
+कॊम्परावु नुण्णेरिटै मार्वऩै,  
+ऎम्पिराऩैत् तॊऴाय् मटनॆञ्चमे.  
+
+empirAnai endai tandai tandaikkum tam pirAnait taN tAmaraik kaNNanai kombarAvu nuN nEr iDai mArbanai empirAnit tozhAi maDa ne'njamE.
+
+"maDa ne'njamE! empirAnai, endai tandai tandaikkum tam pirAnai, taN tAmaraik kaNNanai, kombu arAvu nuN nEr iDai mArbanai, empirAnait tozhAi! - Oh my mind that is under my control! Continue to worship that empirAn who is my Lord, the Lord of all my ancestors, has beautiful lotus-like reddish eyes, and has PirATTi with the slender waist on His chest."
+
+svAmi DeSikan captures the gist of this pASuram through the words - vyakta pUrvopakAram - endai tandai tandaikkum tam pirAn - He who is known to have been One who has provided help and sustenance to all our ancestors from time immemorial. Note the mention of PirATTi by AzhvAr in this pASuram where he [[P239]] sings the praise of BhagavAn's guNam of being a paropakAran - always helping His devotees. AzhvAr meditates on the cause for this Mercy of His, and sings about PirATTi who is the cause of this mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr contemplates emperumAn‘s relationship with srI mahAlakshmi which is the cause of his easy approachable nature towards his devotees and instructs his mind “Oh humble heart! worship him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr instructs his heart to enjoy emperumAn who has most enjoyable qualities such as being the master of srI mahAlakshmi etc.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr tells his heart “You have seen his nature \[of being equal towards all in helping them\]; you too should behave according to your nature \[of servitude towards him\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madam – having humility to obey the instructions  
+nenjamE – Oh heart!  
+em – my  
+pirAnai – One who favours (by bestowing adhvEsham (not having hatred), Abhimukyam (friendliness) etc)  
+endhai thandhai thandhaikkum – for our clan (instead of stopping with just us)  
+tham pirAnai – being the master  
+thaN – cool vision (due to this relationship between us)  
+thAmaraik kaNNanai – having lotus eyes  
+kombu – a type of wind instrument (like a horn)  
+arAvu – snake  
+nuN – leaner than  
+nEr – honest/straight  
+idai – srI mahAlakshmi who is having such waist  
+mArbanai – having in the chest  
+em pirAnai – master  
+thozhAy – worship him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh humble/obedient heart! Please attempt to worship emperumAn who favours us with adhvEsham, Abhimukyam etc., towards him, who is the master of our entire clan, one who is having lotus-like eyes which shed coolness towards all, who has in his chest srI mahAlakhmi who has very thin straight waist (which is leaner than a kombu and snake).
+
+sriya:pathithvam (being master of srI mahAlakshmi) is the reason for all his auspicious qualities indicated here. arAvu – aravu (in expanded form). arAvu also means reducing, i.e., even if the kombu is reduced to be very thin, still her waist is thinner in comparison.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em pirAnai* – contemplating on the simplicity of emperumAn which was highlighted in the previous pAsuram, AzhwAr says “my master”.
+- *endhai thandhai thandhaikkum tham pirAnai* – AzhwAr says “Not only emperumAn helped me with causeless grace, but he is the master for my entire clan”.
+
+On hearing AzhwAr‘s praises, emperumAn who knows the distinction of the praising of prayOjanAntharapara (one who desires for ulterior goals) and ananyaprayOjana (one who is fully situated in servitude only), blessed him with his merciful glance.
+
+- *thaN thAmaraik kaNNanai* – cool lotus-eyed bhagavAn.
+
+AzhwAr wondered, why is emperumAn blessing him (since he considers himself as not having done anything favourable towards emperumAn), when emperumAn himself said in srI bhagavath gIthA 16.19 “*thAnaham dhvishatha: krUrAn samsArEshu narAdhamAn \| kshipAmi …* ” (Those who offend me, who hate me, who are cruel in nature, who are dirty, who are lowest among mankind, I place such persons repeatedly in this ocean of birth and in demoniac births which are unfavourable to attain me) and realised the one who triggers such blessing is seated in close proximity of emperumAn.
+
+- *kombarAvu nuN nEridai mArbanai* – emperumAn having srI mahAlakshmi in his chest. two explanations for thAyAr‘s waist:
+  - thAyAr‘s waist looking like kombu and aravu, yet leaner than those.  aravu is expanded as arAvu.
+  - arAvu also means reducing/sharpening. Here it means, her waist appears to be even reduced in size in comparison to kombu.
+- *em pirAnai* – AzhwAr saying “*em pirAnai*” once specifically to glorify the togetherness of perumAL and thAyAr.
+- *thozhAy* – The worshippable object is a divine couple \[so, you worship\].
+- *mada nenjamE* – My heart is so obedient/qualified to receive the instruction “*thozhudhu ezhu*” (worship and arise)
+</details>
 </details>
 </details>

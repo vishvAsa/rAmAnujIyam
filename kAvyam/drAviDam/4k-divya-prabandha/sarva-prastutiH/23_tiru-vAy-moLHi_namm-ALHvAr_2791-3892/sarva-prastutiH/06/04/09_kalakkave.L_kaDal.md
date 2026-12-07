@@ -1,7 +1,6 @@
 +++
 title = "०९ कलक्कवेऴ् कडल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८४ - ०९</summary>
 
 कलक्क वेऴ्गड लेऴ्मलै युलगे  
@@ -18,7 +17,7 @@ title = "०९ कलक्कवेऴ् कडल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मिश्रितं सप्त सागरान् सप्त पर्वतान् लोकान् सप्त [[सप्तातिक्रम- यितु'|सप्तातिक्रमयितुं]] गमयित्वा सर्वत्र रथेन सह गतवतो माया एतत्-प्रभृतीन्य् अन्यानि बहूनि । दक्षिणकरे चक्रवन्तं वामकरे [[शंखवन्तं|शङ्खवन्तं]] श्यामलवर्णम्, विकृतं [[कतु|कर्तुं]] क्षमया जिह्वया युक्तस्य मम तुल्यो ऽस्ति किम् एतद्-भूमेर् उपरि [[॥ ६॥|॥ ९ ॥]]
 </details>
@@ -38,7 +37,7 @@ and that is all I want to do:
 एळु कडलुगळू, एळु पर्वतगळू, एळु लोकगळू अस्तव्यस्तवागलु, ऎल्लवन्नू दाटि होगि, पूर्तियागि तेरन्नु नडॆसि, होगि, आश्चर्यवन्नु नडॆसिद्दन्नू, अन्थवन्नॊळगॊण्ड इन्नू हलवारु प्रसङ्गगळन्नु नडॆसिद, बलगैयल्लि चक्रायुधवन्नू ऎडगैयल्लि शङ्खवन्नू धरिसिरुव नीलवर्णनन्नु, स्वाधीनदल्लिरिसिकॊण्डिरुव नालगॆयुळ्ळवरिगॆ ई भूमण्डलदल्लिये साटियिदॆये? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्षुब्धेष्व् अम्भोधिषूच्चैर् गिरिषु च भुवनेष्व् एषु सप्तस्व् अतीत्य
 प्रापय्य स्यन्दनेनाखिलम् अपि गमनाश्चर्य-मुख्यैर् अनेकैः ।
@@ -108,13 +107,13 @@ Elephant, Saint Nammāḻvār, rather Parāṅkuśa, in this context, claims to 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 वैदिक-पुत्रानयनाद्य्-अपदानानि यस्य तं सर्वेश्वरं विवशं कर्तुं क्षम-जिह्वा-[[वैलण्यवता|वैलक्षण्यवता]] मया सह सदृशो ऽस्ति किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 मिश्रितं सप्त सागरान् सप्त [[पर्वतांल्लोकान्|पर्वताँल् लोकान्]] [[सप्तातिक्रमयित,|सप्तातिक्रमयितुं]] गमयित्वा - सप्त सागरान् सप्त [[पर्वतांल्लोकान्|पर्वताँल् लोकान्]] सप्तातिक्रमयितुम् - गमयित्वा । मिश्रितम् - तुल्यतया । रथ-नयन-समये नीरे पर्वते स्थले च विशेषम् अन्तरा तुल्यं गमितवान् । अथवा, मिश्रितम् इत्य् अध्याहृतस्य स्थितान् इत्यस्य विशेषणम्, क्षोभं प्राप्तान् सागरान् इति । यद्वा, सप्त सागरान् सप्त [[पर्वतांल्लोकान्|पर्वताँल् लोकान्]] सप्त च अतिक्रम्य नयन-समये मिथः सङ्घट्टनं यथा स्यात् तथा गमयित्वा इत्य् अर्थः । सर्वत्र रथेन सह गतवतो मायाः - कार्यस्य रथस्य कारणे मूल-प्रकृतौ नयन-समये ऽविनाशं नीतवत आश्चर्यम् । एतत्-प्रभृतीन्य् अन्यानि बहूनि - वैदिक-पुत्राणां तस्माद् देशाद् आनयनं च गमन-कालिक-कान्त्या सह प्रत्यानीय प्रदानं च प्रातः-सवनानन्तरं माध्यन्दिन-सवनात् प्राग् एतेषां सर्वेषां करणं च । दक्षिणकर इत्यादि - [[भट्टायें|भट्टार्यः]] - एतत्-स्थलम् अभिदधति [[कञ्जनू रिवण्डुवर पेरुमाल|कञ्जनूर् इवण्डुवर पेरुमाळ्]][^4_9_1] इति स्थितः, "श्यामलवर्णं विकृतं कर्तुं क्षमया जिह्वया युक्तस्य ममेति नालं किम् ? 'दक्षिणकरे चक्रवन्तं वामकरे शङ्खवन्तम्' इत्यस्य किं तात्पर्यम्" इत्य् अपृच्छत्; "चोलेन्द्र-[[सिहं|सिंहं]] सुखारोहं करोमी"त्य् आह इत्य् अवोचत् । सर्वाधिक-वस्तुनो लक्षणं किल शङ्ख-चक्रे । "अवाक्यानादरः" (पेरि॰ तिरु॰ अ॰ २८) इत्य् उक्तं सर्वाधिकं वस्तु विकृतं कर्तुं समर्थं यज्-जिह्वा-वैलक्षण्यं तद्वान् अहम् इति वदति ३ । श्यामलवर्णम् - नील-वर्ण-वन्तं सर्वेश्वरम् । विकृतं कर्तुं क्षमया जिह्वया युक्तस्य - अस्योक्त्या क्षुभ्येत सः । अयं क्षुभितः सन् वक्तुं यथा परिपक्वो जातस्तथा सो ऽपि क्षुभितः सन् श्रोतुं परिपक्वो जातः । तुल्यो ऽस्ति किम् एतद्-भूमेर् उपरि - परम-पदे ऽनुभवस्य अस्य [[स्पशिजलत्वात्त- मेकं|स्पर्श-जलत्वात् तम् एकं]] नानुसन्दधाति । एतद्-भूमेर् उपरि तुल्यो ऽस्ति किम् - "तुल्यो ऽस्ति न" इत्य् अतिशङ्का-योग्यो विषयो ऽस्ति चेत् परम-पदे हि [[॥ ६ ॥|॥ ९ ॥]]
 
@@ -123,7 +122,7 @@ Elephant, Saint Nammāḻvār, rather Parāṅkuśa, in this context, claims to 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वैदिक ब्राह्मण के पुत्रों को लेकर आना - इत्यादि पूर्ववृत्तान्त वाले सर्वेश्वर को विवश करने में समर्थ जिह्वा वाले मेरे सदृश कोई है क्या ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,95 @@ Elephant, Saint Nammāḻvār, rather Parāṅkuśa, in this context, claims to 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ सप्त समुद्रगळन्नू सप्तपर्वतगळन्नू सप्तलोकगळन्नू सेरुवन्तॆ माडि अण्ण कपालदिन्द आचॆगॆ होगुवन्तॆ रथवन्नु बहु दूर नडॆसिद आश्चरवे मॊदलाद अनेक व्यापारगळुळ्ळ शङ्ख चक्र धरनाद श्यामळमूर्तियन्नू कूड भ्रमिसुवन्तॆ माडुव वागित्व वुळ्ळ ननगॆ समानरु ई भूमियमेलॆ यारादरू उण्टो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “For me who is having a power of speech which will even cause bewilderment to sarvESvara, is there any match on this earth?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For me who is having the tongue to praise the superhuman activities of krishNa who is having distinguished symbols of supremacy, such as bringing back the children of vaidhika, is there any match on this earth?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezh – seven  
+kadal – oceans  
+Ezh – seven  
+malai – mountains  
+Ezh – seven  
+ulagum – worlds  
+kalakka – to be fitting well (so that there is no difference between land and water)  
+kazhiya – to reach beyond the top of the oval shaped universe  
+kadAy – bring over
+
+(upto avyakatha (unmanifest)  which is the cause)  
+thEr – chariot which is a part of the resulting material world  
+kodu – using  
+ulakka – upto the end  
+senRa – went  
+mAyamum – amazing act  
+utpada – including  
+maRRum – other  
+pala – many other activities (such as bringing back the sons of vaidhika without any delay etc)
+
+(the symbols of supremacy)  
+valakkai Azhi idakkaich changam ivai – these distinguished symbols of the chakra (disc) in the right hand and Sanka (conch) in the left hand  
+udai – having  
+mAl vaNNanai – one who is with dark form  
+malakkum – bewildering him out of bliss  
+nA – powerful tongue  
+udaiyERku – for me who is having  
+i – this  
+maNNin – earth  
+misai – on  
+mARu – opposition  
+uLadhO – is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn used the chariot which is a part of the resulting material realm to reach beyond the top of the oval shaped universe which has seven oceans, seven mountains and seven worlds fitting well in it, and reaching up to the end and performed many other such amazing activities. For me who is having the powerful tongue which can bring bliss and bewilderment to emperumAn who is having a dark form and having these distinguished symbols of the chakra (disc) in the right hand and Sanka (conch) in the left hand, is there any opposition on this earth? Implies that there is no one who has the speech which steals the heart of ISvara.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kalakka Ezh kadal Ezh malai ulagu Ezhum kazhiyak kadAy* – To cross over the seven oceans, seven mountains and the seven worlds. kalakka – in the same manner. That is, while riding the chariot, he rode it without any distinction on water, mountain or land. Alternative explanation – if kalakka is considered as an attribute for the seven oceans, it is explained as ocean with tides. Another explanation – while crossing over the seven oceans, seven mountains and seven worlds, he agitated them very much.
+- *ulakkath thEr kodu senRa mAyamum* – His amazing of skill of riding the chariot which is an effect into the layer of mUla prakruthi (primordial matter) which is the cause, without losing its form. ulakka – end.
+- *utpada maRRum pala* – The amazing acts of how the infant children of the vaidhika \[brAhmaNa\] were carried from here \[to paramapadham\], and how they were brought back in the same manner \[without aging etc\] and how he completed all of these between the morning session and noon session.
+- *valakkai …* – When bhattar was mercifully explaining this, a SrIvaishNava named vaN thuvaraip perumAL from kanjanUr asked “Is it not sufficient to say ‘*mAl vaNNanai malakku nAvudaiyEn*‘? What is the hidden reason for AzhwAr using the adjective ‘*valakkai Azhi idakkaich changam ivai udai*‘? bhattar mercifully replied “AzhwAr is saying ‘I am going to shake chOLEndhra singan (the elephant on which emperumAn rides)’!”. Sanka and chakra are the identities for the supreme lord. AzhwAr is saying “I am having the powerful tongue to emotionally charge the supreme lord who is said as in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\])”.
+- *mAl vaNNanai* – The sarvESvara who is dark in complexion.
+- *malakku nA udaiyERku* – emperumAn is of the nature to be bewildered on hearing AzhwAr‘s words. Just as AzhwAr is apt to be bewildered speaking about emperumAn, emperumAn is apt to be bewildered hearing his words.
+- *mARuLadhO immaNNin misaiyE* – AzhwAr would not consider the experience in paramapadham as significant since it is natural there \[everyone will be able to enjoy emperumAn anywhere at all times\].
+- *immaNNin misai – mARuLadhO* – To even hypothetically say that there is some one to compare or not, it is possible only in nithya vibhUthi (paramapadham) \[So, there is none to compare in this realm\]!
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ कळ्ळवेडत्तैक्कॊण्डुपोय् प्पुरम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३५ - ०४</summary>
 
 कळ्ळ वेडत्तैक् कॊण्डुबोय्प् पुऱम्बुक्क  
@@ -16,7 +15,7 @@ title = "०४ कळ्ळवेडत्तैक्कॊण्डुपो�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कपट-वेषं प्रगृह्य गत्वा पुरे प्रवेश-प्रकारो मिलित्वाऽसुराणाम्, अन्तर्-भेदं कृत्वा प्राण-भक्षणोपायाः । प्रवाह-जल-जटस्य त्वद्-अपृथक्-स्थिति-प्रकाशं स्थितिश्च, मनस्य् अन्तः प्रविश्यालोड्य मम प्राणं द्रावयित्वा भक्षयन्ति ॥ ४ ॥
 </details>
@@ -36,7 +35,7 @@ they enter my heart and make my life melt:
 वञ्चक वेषवन्नु धरिसि, होगि, पुरवन्नु हॊक्क रीतियू, असुररन्नु कूडिकॊण्डु, अवर मनस्सिनल्लि भेदवन्नु तन्दिट्टु, अवर प्राणगळन्नु नाशपडिसिद उपायगळू, गङ्गाप्रवाहद नीरन्नु जडॆयल्लुळ्ळवन्नू निन्नॊडनॆ बेरॆयल्लदन्तॆ बॆळगुत्ता निन्तद्दू, नन्न अन्तरङ्गदल्लि कॊरॆयुत्ता, नन्न जीववन्नु करगिसि, उण्णुत्तिदॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 माया-वेषं गृहीत्वा त्रि-पुर-विहतये तत्-प्रवेश-प्रकारः
 कृत्वा भेदं रिपूणां हृदि तद्-असु-हृतेः क्लृप्त-सिद्धो ऽप्य् उपायः ।
@@ -113,13 +112,13 @@ The authoritative texts (Mahā Bhārata, Karṇa parva) declare ‘Viṣṇurāt
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 बौद्धावतार-वृत्तान्तो ऽतीव मां [[बाधत|बाधते]] इत्य् आह । अनुकूल-विषये चौर्यम् उक्तम् - प्रथम-गाथायाम्, प्रतिकूल-विषये कृतस्य चौर्यस्य प्रकार उच्यते - अस्यां गाथायाम् ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 कपट-वेषं प्रगृह्य - 'यथा हि चोरस् स तथा हि बुद्धः' (रा॰ आ॰ १०६.३४) इत्य् उक्त-प्रकारेण, कृत्रिम-वेषं प्रगृह्य । 'वेदैश् च सर्वैर् अहम् एव वेद्यः' (गी॰ १५.१५) इति वेदार्थ-तत्त्वज्ञो वेदाप्रामाणिक-वेषं प्रगृह्य पश्यतां मनांसि कात्स्न्र्त्स्न्येन यथाऽपहृतानि स्युः, तथा श्याम-स्निग्ध-शरीरस्य प्रलम्बि-कर्णस्य धृत-पुस्तकस्य च स्थितिर् भो ऽत्र स्मर्यते । 'अनेनोक्ताद् उपर्य् अर्थो नास्ति किल्' इति श्रुतवतां हृदयं विश्वस्तं यथा स्यात् तथा भ्रामकं रूपं गृहीत्वाऽमोहयत् । गत्वा - अयम् अर्थः - 'पादान्तर-गत-क्षुद्र-पदार्थानां बाधा स्याद्' इति भय-प्रकाशं मन्दं मन्दं पादं निदधत् गत्वा तादृश-रूप-व्यापारो विवक्षितः । तेषु शास्त्र-विरुद्धेषु प्रवर्तमानेष्व् अपि अग्रे किंचिद् इव भाने ऽपि, 'पर-हिंसा न कर्तव्या निषिद्ध-द्रव्य-सेवा न कर्तव्या, कृत्रिम-भाषणं न कर्तव्यं, विषय-प्रावण्यम् अनुचितम्' इतीव कानिचिद् वदेयुः तत्-सर्वं यथा भासेत तथा गतः । स्वामिनि, 'वनं गमिष्यामि' इति निर्गच्छति, जाबालिको निवृत्त्य गन्तुम् अनुकूलतया कानिचिद् अवदत्, स्वामी कोपेन कर्णौ पिधाय 'अहो मद्याग्रे स्थित्वा धर्म-रुचि-विनाश-हेतु-नास्तिक-वादं करोषि ? त्वय्य् उपालम्भः किम् इति कर्तव्यः ? त्वया कार्यं स्वीकृतवान् पिता किलोपालभ्यः' इत्य् अवदत् ;
 
@@ -143,7 +142,7 @@ The authoritative texts (Mahā Bhārata, Karṇa parva) declare ‘Viṣṇurāt
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, बौद्धावतार का वृत्तान्त, मुझे अत्यन्त बाधा पहुँचा रहा है, यह कह रहे हैं। पूर्व गाथा में अनुकूल स्वजनों के विषय में की गयी चोरी का वर्णन हुआ; अब इस गाथा में प्रतिकूल जनों के विषय में की गयी चोरी को बता रहे हैं ।
 
@@ -206,5 +205,95 @@ The authoritative texts (Mahā Bhārata, Karṇa parva) declare ‘Viṣṇurāt
 17 
 620 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “emperumAn‘s incarnation as budhdha is tormenting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “His act of destroying the demons who were residing in thripuram (three towns), is breaking my AthmA”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Previously AzhwAr explained his stealing from favourable ones; here he is explaining the stealing from unfavourable ones.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being known through vEdham)  
+kaLLa vEdaththai – deceptive form (of budhdha who is outside the tenets of vEdham)  
+koNdu – assuming  
+pOy – going (to become trustworthy by his beauty and maturity)  
+puram – in thripura  
+pukka – enter  
+ARum – way;  
+asurarai – the demoniac residents there  
+kalandhu – mingling inside  
+uLLam bEdham – confusion in mind  
+seydhittu – created
+
+(by rudhra who is worshipped by them)  
+uyir – their life  
+uNda – taking away  
+upAyangaLum – ways  
+veLLam – abundant  
+nIr – gangA water  
+sadaiyAnum – rudhra who is having in his matted hair  
+ninnidai – in you  
+vERalAmai – being inseparable (by SarIra SarIri bhAvam – body soul relationship)  
+viLanga – well known through SAsthram  
+ninRadhum – stood  
+uLLam – in my heart  
+uL – all my intellectual acts (thoughts)  
+kudaindhu – engrossed  
+en – my  
+uyirai – AthmA  
+urukki – melting it into fluid state  
+uNNum – consumed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The way in which you assumed the deceptive form \[of budhdha\] going to thripura and entered there, the way you mingled with the demoniac residents of the town and created confusion in their minds and taking their lives away; the way you remain inseparable from rudhra who is having abundant gangA water in his matted hair to be well known through SAsthram; these aspects engrossed in my intellectual thoughts in my heart and is melting my AthmA into a fluid state.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaLLa vEdaththaik koNdu* – As said in SrI rAmAyaNam ayOdhyA kANdam 109.34 “*yathAhi chOras sathathAhibudhdha:*” (Just as a thief should be driven out, one who rejects vEdham should also be driven out), assuming a mischievous form. emperumAn who is said as in SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (the whole of vEdham speaks about me), assuming a form which rejects vEdham. Here AzhwAr is thinking the attractive form of budhdha which captures the hearts of those who see him, form which is dark, well built, stretched ears and holding a book. He captures them by his beauty to make them think that there is no other truth beyond what is explained by him.
+- *pOy* – That is – walking very carefully fearing “whatever I step on will suffer”. While they (followers of budhdha) preach what is contradictory to \[vEdha\] SAsthram, to make it appear similar to vEdham, they will say “one cannot hurt others; one should not serve lowly entities; one should not speak mischievously; worldly attachment is not good etc”; these words match their deceptive form. perumAL (SrI rAma) mercifully set out to go in exile to the forest, jAbAlika spoke a few words \[contradictory to vEdham\] convincing him to return to the kingdom; perumAL angrily closed his ears and said “come on! you are arguing in favour of atheism in front of me to eliminate my faith in righteousness! what is the point in blaming you, when I should really be blaming my father who engaged you in his court”; jAbAli responded “my lord! when you return and accept the throne, to have the tears removed from SrI bharathAzhwAn’s eyes, you can see that I change from an atheist to a theist”; at that time everyone hailed as in SrI rAmAyaNam ayOdhyA kANdam 108.1 “*jAbAlir brAhmaNOththama:*” (jAbAli is best among brAhmaNas); \[they further said\] since we are wearing yagyOpavIdham, we are known as brAhmaNas; as said in “*brahma sambandhI brAhmaNa:*” (one who is related to brahmam, is known as brAhmaNa) – and only he is truly having that quality of being related to you. In this manner, jAbAli explained lOkAyatha (baudhdha) philosophy.
+- *puram pukka ARum* – AzhwAr is thinking about the acts of budhdha after reaching the town. That is – since emperumAn is set out to equate vaidhika himsA \[hurting which is allowed in vEdham for higher purpose\] to sAmAnya himsA \[hurting which is done without the sanction of vEdham\], he walks carefully even while stepping over grass, not to hurt it.
+- *kalandhu* – He mingled as one amongst them and preached to them. To gain their trust, he mingled with them completely.
+- *asurarai uLLam bEdham seydhittu* – He preached them avaidhika \[contrary to vEdham\] philosophy and eliminated their faith in vEdham. Did they have faith in vEdham? It is said in SrI rAmAyaNam “*agnihOthrAScha vEdhAScha rAkshasAnAm gruhEgruhE*” (fire sacrifices and reciting of vEdham is seen in every rAkshasa’s house). Everyone has some good aspects. emperumAn caused confusion in their minds and eliminated whatever faith they had in righteousness \[only after faith in vEdham is eliminated, they can be easily defeated\].
+- *uyir uNda upAyangaLum* – The ways through which he finished them. Eliminating their faith in vEdham, he made them to be as good as dead bodies and can be easily defeated even by a bikshuka (beggar) and can have him glorified saying “I killed them”. Though emperumAn did all of these, he ensured that he is not glorified for it! mahAbhAratham karNa parvam “vishNurAthmA bhagavathO bhavasya amithathEjasa: thasmAth dhanurjyA samsparSam savishEhE mahESvara:” (The omnipresent vishNu is the antharyAmi for Siva who is infinitely valourous and worshippable; due to this fact, Siva was able to launch the arrow on the bow during the destruction of the three towns). For sarvESvaran, there is no difference in getting things done through a chEthana \[rudhra\] or achEthana \[bow and arrow\]. For emperumAn, there is no difference between rudhra and the bow in his hands. This is similar to how emperumAn has chith and achith as the material cause in subtle state to effect their gross state \[during creation, the souls and matter from subtle state are transformed to gross state by emperumAn\]. Previously, rudhra tried to accomplish this himself; but he could not do it, and then emperumAn as antharyAmi helped him accomplish it. Once a king had “rudhra is supreme” written in a palm leaf and ordered the scholars to accept it and sign it. While many obliged, one scholar \[kUraththAzhwAn\] said “come on! can you establish rudhra’s supremacy by preserving the palm leaf! SAsthram is explaining that the greatness of your dhEvathA is due to sarvESvaran’s will; that being the case, I may write and agree what you say; but long after our time, a scholar may see this and will say ‘who is this fool to have written and signed this?’ and I don’t want to be laughed at; so you can do whatever you want”.
+- *upAyangaLum* – AzhwAr is thinking about emperumAn‘s different thoughts from back then.
+- *veLLa nIr* … – thirumAlai ANdAn explained as heard from ALavandhAr – this is explaining emperumAn’s mischievous act of being present amidst brahmA and rudhra. That is, emperumAn appearing to be at par with brahmA and rudhra. emperumAnAr mercifully heard this and said – that is nice; but do we have to go back in time so far? just see his great favour while destroying the three towns – is there any limit for such favours? is this not sufficient?
+- *veLLa nIr* … – Your being present appearing inseparable from rudhra who is having gangA water in his matted hair. That is – rudhra being SarIram (body/form) for emperumAn. Why should it be explained like this? Why can’t rudhra be explained as the same as vishNu? If we did that, the statement “*vishNurAthmA*” will become useless. periyAzhwAr thirumozhi 4.7.2 “*nalam thigazh sadaiyAn mudik konRai malarum nAraNan pAdhath thuzhAyum kalandhizhi punalAl pugar padu gangai*” (the gangA river which is shining with the water flowing down carrying konRai flower from the pious rudhra who is having matted hair and the thuLasi from the divine feet of SrIman nArAyaNan). AzhwAr is saying “this flooding gangA river is the proof for rudhra’s servitorship and emperumAn’s lordship”. The konRai flower from the matted hair of rudhra and thuLasi from the divine feet of sarvESvaran are coming together.
+- *uLLam uL kudaindhu* – Entering into my heart and overwhelming it, and tormenting the AthmA which is said in SrI bhagavath gIthA 2.24 “*achchEdhya: … adhAhya*:” (cannot be cut, burnt). Entering through the mind which is the gateway for knowledge and melting the AthmA into fluid and finishing it.
+</details>
 </details>
 </details>

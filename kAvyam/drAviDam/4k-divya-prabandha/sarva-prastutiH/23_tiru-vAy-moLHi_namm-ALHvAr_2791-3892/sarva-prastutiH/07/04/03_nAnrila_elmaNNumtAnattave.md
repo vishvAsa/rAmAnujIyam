@@ -1,7 +1,6 @@
 +++
 title = "०३ नान्रिल एल्मण्णुम्तानत्तवे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८८ - ०३</summary>
 
 नान्रिल एल्मण्णुम्तानत्तवे पिन्नुम्  
@@ -14,7 +13,7 @@ title = "०३ नान्रिल एल्मण्णुम्तानत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चलन-रहिताः सप्तभूमयश्च स्थाने एव पुनश्च चलन-रहिताः सप्त पर्वताः स्थाने एव पुनश्च । चलन-रहिताः सप्त सागराश्च स्थान एव पित्रा, सम्यक् प्रवेश्योद्धृत्य दंष्ट्रायां कृत-धारण-दिवसे ॥ ३ ॥
 </details>
@@ -33,7 +32,7 @@ and the seven oceans did not rise and were still.
 इदु वराहावतारद वर्णनॆयन्नु माडुवपद्य. अन्दु वराहअवतारवन्नु सवेश्वरनाद श्रीमहाविष्णुम ऎत्तिद सन्दर्भवन्नु आऴ्वाररु तम्म ऒळगण्णिन्द कण्डु अनुभविसुत्तारॆ. “आग प्रळयकाल भूदेवियु हिरण्याक्षन दुष्टतनदिन्द समुद्रद आळदल्लि मुळुगि, हुदुगि होगिद्दळु. मैमेलॆल्ल पाचिबेरॆ. अवळन्नु ऎत्तबेकॆन्दु वराहावतारि प्रयत्निसिदरू, अवळु मत्तॆ जारिहोगि नीरिनल्लि बीळुव सम्भववे हॆच्चु. हीगिरुवाग, स्वामियु वराहनागि रूप तळॆदु, ऒन्देबारिगॆ तन्न कोरॆदाडॆगळिन्द भूमियन्नु समुद्रदाळदिन्द मीटितॆगॆदु तन्न आ कोरॆदाडॆगळ मेलॆ अलुगाडदन्तॆ इरिसिकॊण्ड. अदॆन्था जाण्मॆ\! भूदेविगॆ अवनु हागॆ तन्न कॊरॆदाडॆगळिन्द मीटिदागलू इनितू नोवागलिल्लवन्तॆ. अष्टेअल्ल. इन्नॊन्दु अद्भुत आग कण्डि द्दु. भूमियमेलिद्द सप्तद्वीपगळू, एळुगिरि, शिखरगळू, एळुसमुद्रगळू आ मॊदलु ऎल्लिद्दवो, अल्लल्ले अलुगाडदन्तिद्दवन्तॆ. इन्था अद्भुत, आश्चर्यकर कृत्य स्वामियिन्द मात्रवे साध्य.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शैलास् सप्ताप्य् अभूवन् विगत-विचलनास् स्थानतो हन्त ! किञ्च
 द्वीपास् सप्ताप्य् अभूवन् विगत-विचलनास् स्थानतो हन्त ! किञ्च ।
@@ -84,13 +83,13 @@ And again, the oceans seven didn’t burst and were *in tact*.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 महा-वराह-वृत्तान्तम् अनुसन्दधाति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 चलन-रहिताः सप्तभूमयश्च स्थाने एव - भूमिर्यथा न चलेत् तथोदधरत् । सप्त-द्वीपवत्या भूम्या [[उद्घणरसमये|उद्धरण-समये]], एकम् अपि न च्यवेत सर्वम् अपि प्राग्वत् स्वस्थाने तिष्ठेत् । अनेन महतो ऽतिमानुष-चेष्टितस्य करणे ऽपि पूर्ववद् एकां न्यूनतां विना, भुञ्जानाः परिदधानाश्च तिष्ठेयुः । आधारभूतस्य सहैव वर्तमानत्वादस्य[^4_3_1] कापि न्यूनता नागच्छेत् किल । सप्त [[द्वीपाच|द्वीपाश् च]] नाचलन, स्वस्थाने तिष्ठेयुः । पुनश्च चलन-रहिताः सप्त-पर्वताः स्थाने एव - भूमेः संघटितानि कीलानीव स्थिताः कुल-पर्वताश् च सप्त किञ्चिच्-चलन-रहिताः स्व-स्व-स्थाने तिष्ठेयुः । एकस्यापि गोत्रस्य स्खलनं न जातम् । पुनश्च पुनश्चेत्य् उच्यते ऽस्य तात्पर्यम् - एतेषु व्यापारेष्व् एक एवालम् भोः !, तद्-उपर्य् अमुम् अप्य् अकरोद् इति ज्ञापयितुम् । चलन-रहिताः सप्त सागराश् च स्थाने एव -- ते काठिन्येन चलन-रहिता अप्रच्युता अतिष्ठन्न् इत्य् अपि वक्तुं शक्यते, तदपि नास्त्य् अस्य; द्रव-द्रव्यं किल जलम् । तदपि स्वस्थाने यथा तिष्ठेत् तथा कृतवान् । तत्काठिन्यम् एतद्-भवत्वं चाप्रयोजकम्; अस्यान्तरभिप्रायो यस् स एव कार्यकरो भवेदिति भवति । एते एवं तिष्ठन्ति सो ऽवहितः सन् रक्षेच् चेत् किम् ? इत्य् उक्ते, सम्यक्-प्रवेश्योद्धृत्य दंष्ट्रायां कृत-धारण-दिवसे- पृष्ठभागे निस्सृतं यथा स्यात्तथा सम्यक् दंष्ट्रां प्रवेश्य, अण्ड-लग्नां कृत्वोद्धृत्य दंष्ट्रायां निदधानो व्यापारं कृतवान् यदा । 'भूमि सर्वाम् अलग्नां कृत्वोद्धृत्य मदान् कृत्वेत्य्-उक्त-प्रकारेण' (पेरियति॰ मो॰ ३.४.३) । एवम् एवायम् मुख्यं रक्षणं कर्तुम् उद्युक्तश् चेत् ते चलेयुः किम् ? अचलाश् चलाश् चाविशेषेण स्व-स्थाने ऽतिष्ठन् ॥ ३ ॥
 
@@ -99,7 +98,7 @@ And again, the oceans seven didn’t burst and were *in tact*.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रस्तुत गाथा में, महावराह के वृत्तान्त का अनुसन्धान करते हैं ।
 
@@ -156,5 +155,132 @@ And again, the oceans seven didn’t burst and were *in tact*.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord incarnated as the Great Boar, slew the demon Hiraṇyākṣa (the golden-eyed) in a pitched battle, and forked the Earth, hidden by him under the waters, with His unique tooth, long and portruding. When the Lord put the Earth back in position, all its contents, namely, the seven islands, the seven mountains and seven oceans were quite *in tact*, without undergoing any change whatever. This is indeed characteristic of the Omnipotent Lord. The inhabitants also continued to jog on as before, running after food and raiment, unmindful of the herculean tasks performed by the Lord. This is yet another wonder indeed!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr is reminiscing the incarnation of mahAvarAha (great boar).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – the great benefactor (who transformed himself as a wild boar which does not shy away from \[muddy\] water)
+
+(earth, which became submerged in the deluge)  
+UnRi – pushed it into the shell of universe  
+idandhu – dug it  
+eyiRRil – on the tusk  
+koNda – kept  
+nAL – at that time  
+Ezh – in the form of seven islands  
+maNNum – different regions of land  
+nAnRila – without slipping  
+thAnaththa – became established in their original locations;  
+pinnum – further
+
+(the support for the land)  
+Ezh malai – the seven main mountains  
+nAnRila – without shaking  
+thAnaththa – became rooted in their original locations;  
+pinnum – further  
+Ezh kadal – the seven oceans  
+nAnRila – without breaching their shores  
+thAnaththa – became situated in their original locations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+At the time when earth was submerged in the deluge, emperumAn, the great benefactor, pushed it into the shell of universe, dug it out and kept it on his tusk; the different regions of land in the form of seven islands became established in their original locations, without slipping; further, the seven main mountains, became rooted in their original locations, without shaking; further, the seven oceans, became situated in their original locations, without breaching their shores.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAnRila Ezh maNNum thAnaththavE* – Picking up the seven lands without shaking. While picking up mother earth, who has seven islands within her, he picks them up without shaking and places them in their original location. While performing great tasks, he does it without any deficiency as before, with everything continuing to happen as usual. As the one who is the support is present, they will not have any worries. The seven islands did not shake, and went back to their location.
+- *pinnum* – Further.
+- *nAnRila Ezh malai thAnaththavE* – The seven main mountains which appear to be nailed on earth, went back to their original location. There was not even a small damage for the mountains. The reason for repeatedly saying “pinnum” with each situation, is to imply “emperumAn could have just any one of those! But he did all of these”.
+- *nAnRila Ezh kadal thAnaththavE* – We could say due to their hard nature, the mountains remained in tact; but these \[oceans\] do not have that hardness; water is a fluid matter; he placed them in such a manner that even the oceans went back to their exact previous location. It is implied “The hardness in the mountain and the fluid nature of the water are irrelevant; whatever he wills, that is what will happen”.
+
+When asked “Do they all remain in tact in this manner, when he protects them carefully?”, he says,
+
+- *UnRi idhandhu eyiRRil koNda nALE* – Piercing the earth with his tusk fully, taking it out of the wall of the universe and lifting it up, and while lifting it up with his tusk \[these entities were not disturbed even a little bit\]. When he sets out to protect them properly as said in periya thirumozhi 3.4.3 “*maNNellAm idandheduththu madhangaL seydhu*” (digging out the earth and lifting it up and performing wild acts), would they miss out \[on his protection\]? Both immovable objects and movable objects went back to their original positions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr is reminiscing the incarnation of mahAvarAha (great boar).
+
+*nAnRila Ezh maNNum thAnaththavE pinnum*  
+*nAnRila Ezh malai thAnaththavE pinnum*  
+*nAnRila Ezh kadal thAnaththavE appan*  
+*UnRi idandhu eyiRRil koNda nALE*
+
+At the time when earth was submerged in the deluge, emperumAn, the great benefactor, pushed it into the shell of universe, dug it out and kept it on his tusk; the different regions of land in the form of seven islands became established in their original locations, without slipping; further, the seven main mountains, became rooted in their original locations, without shaking; further, the seven oceans, became established in their original locations, without breaching their shores.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎम्बॆरुमाऩ् पूमियै इडन्दॆडुत्त सरित्रत्तै निऩैत्तुप्पार्त्तु आऩन्दम् अडैगिऱार् आऴ्वार्।
+
+*नाऩ्ऱिल एऴ् मण्णुम् ताऩत्तवे पिऩ्ऩुम्*  
+*नाऩ्ऱिल एऴ् मलै ताऩत्तवे पिऩ्ऩुम्*  
+*नाऩ्ऱिल एऴ् कडल् ताऩत्तवे अप्पऩ्*  
+*ऊऩ्ऱि इडन्दु ऎयिऱ्ऱिल् कॊण्ड नाळे*
+
+पॆरिय उबगारगऩाऩ ऎम्बॆरुमाऩ् पूमियै अण्ड कबालत्तिल् इरुन्द ऒट्टु विडुम्बडिक् कुत्ति इडन्दु, ऎयिऱ्ऱिल् कॊण्ड कालत्तिल् एऴु तीवुगळैक् कॊण्ड पूमियुम् नऴुवामल् तङ्गळ् इडत्तिल् इरुन्दऩ। मेलुम् पूमियैत् ताङ्गि निऱ्कुम् एऴु मलैगळुम् असैयामल् तङ्गळ् इडत्तिल् इरुन्दऩ। मेलुम्, एऴ कडल्गळुम् उडैन्दॊऴुगामल् तङ्गळ् इडत्तिल् इरुन्दऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 3:  
+आळ्वाररु ऎंपॆरुमानर महावराह (दॊड्ड हंदि) अवतारवॆत्तिद्दन्नु मॆलुकु हाकुत्तारॆ.  
+***नान्‍ऱिल एऴ् मण्णुम् तानत्तवे, पिन्नुम्  
+नान्‍ऱिल एऴ् मलै तानत्तवे, पिन्नुम्  
+नान्‍ऱिल एऴ्‍कडल् तानत्तवे, अप्पन्  
+ऊन्‍ऱि इडन्दु ऎयित्तिल् कॊण्ड नाळे ॥***  
+ई पृथ्वियु प्रळयद कालदल्लि नीरिनल्लि संपूर्णवागि मुळुगिहोदाग , श्रेष्ठ पोषकनाद ऎंपॆरुमानरु , अदन्नु तन्न कोरॆहल्लुगळिंद अगॆदु तॆगॆदु रक्षिसि, अदन्नु विश्वदल्लिरुव तन्न कक्षॆयल्लि मत्तॆ दूडुत्तानॆ. बेरॆ बेरॆ नॆलद प्रदेशगळु एळु रीतिय द्वीपगळागि, तम्म तम्म मूल जागक्कॆ जारदंतॆ स्थापितवादवु. एळु मुख्य पर्वतगळु तम्म मूल प्रदेशदल्ले अल्लाडदे बेरु बिट्टवु. मत्तॆ मुंदॆ एळु समुद्रगळु तम्म मूल स्थानदल्लिये समुद्रतीरगळन्नु उल्लंघिसदे स्थापितवादवु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** महावराह अवतारान्नि आळ्वारु गुर्तुचेसुकुंटुन्नारु.
+
+नान्ऱिल एळ् मण्णुं तानत्तवे पिन्नुं  
+नान्ऱिल एळ् मलै तानत्तवे, पिन्नुं  
+नान्ऱिल एळ् कडल्‌ तानत्तवे अप्पन्‌  
+ऊन्ऱि यिडंदु ऎयिऱ्ऱिल्‌ कॊंड नाळे
+
+भूमि जल मयमु अयिन समयंलो, महोपकारि अयिन भगवानुडु वराह अवतारान्नि धरिंचि तन कॊरलतो भूमिनि वॆलिकि तीसि तन दंतमुलपैन ऎत्ति उंचुकुन्नारु; एडु द्वीपाल रूपंलो भूमिपै उन्न विविध प्रांतालु जारकुंडा, वाटि वाटि असलु स्थानमुललो स्थापिंचबड्डायि; इंका, एडु प्रधान पर्वतालु, वाटि असलु स्थानमुललो कदलकुंडा पाति उंचारु; इंका, सप्त महासमुद्रालु, वाटि तीरालनु अतिक्रमिंचकुंडा, वाटि असलु स्थानमुललो स्थापिंचबड्डायि.
+</details>
 </details>
 </details>

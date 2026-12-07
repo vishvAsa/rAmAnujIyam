@@ -1,7 +1,6 @@
 +++
 title = "०९ तिरुमाल्\\! नान्मुगन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९३ - ०९</summary>
 
 तिरुमाल्\! नान्मुगन् शॆञ्जडैयानॆन्रिवर्गळ् ऎम्  
@@ -14,7 +13,7 @@ title = "०९ तिरुमाल्\\! नान्मुगन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्रीमन् ! चतुर्मुखो रक्तजट इत्य् एते, स्वामिनः स्वभावं के वा ज्ञातुं [[शक्नुवंत्युक्त्या|शक्नुवन्त्य् उक्त्या]] किम् । एक-महाकारण ! काल-स्वामिन् मया दासवत्, श्यामलमहाविग्रहेति वदामि मत्-प्रेम-क्षुभितः सन् ॥ [[६|९]] ॥
 </details>
@@ -34,7 +33,7 @@ the lord of the eon with a dark body.”
 वॆनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमन् ! चतुर्-वदन-रक्त-जटाव् इतीमौ
 सर्वेश-तत्त्व-मननाशकनौ किम् उक्त्वा ? ।
@@ -90,20 +89,20 @@ And so on, by Your exquisite Form of bluish tint enthralled.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अस्मासु स्नेहं कर्तुं ब्रह्मादिषु विद्यमानेषु त्वम् एवम् बिभेषि किमर्थम् ? इत्य् उक्तः ; ते तव [[सौकुमार्य|सौकुमार्यं]] जानन्ति किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 श्रीमन् — श्रीमन्न् इति निष्कर्षं कृत्वा सम्बोधयति । तव लक्ष्म्याश् च सहावस्थानस्य मङ्गलाशासनं कुर्युः किं ते ? चतुर्मुखः - सृष्टेरनुकूलतया बहुमुखैर्युक्तः सन् तत्रान्यपरः । रक्तजटः - साधक-वेषो यथा प्रकाशेत तथा स्थितो रुद्रः, स्वाभिमतलाभे ऽन्यपरः । स्वामिनः स्वभावम् — सर्वेश्वरस्य तव सौकुमार्यम् । के वा [[ज्ञातु|ज्ञातुं]] शक्नुवन्ति — कैश्चिज् ज्ञातुं योग्यताया स्थितं किम् ? अन्यपरत्वेन वर्तमानास् तव सौकुमार्यं ज्ञातुं समर्थाः किम् ? अनन्य-पराश् चेद् अपि भवतः सौकुमार्यं [[कैश्विज्ज्ञातुं|कैश्चिज् ज्ञातुं]] शक्यं किम् ? । उक्त्या किम् - एतदभिधानेन किं प्रयोजनं स्यात् ? तेषां स्नेहित्वम् उत्पादनीयं वा ? तव सौकुमार्यं परिच्छिन्नं वा कर्तव्यम् ? ते मां न जानन्ति चेज् ज्ञातवांस् त्वं वद ; मया वा वक्तुं योग्यं भवेत् किम् ? इत्य् आह । एक-महाकारण --- विलक्षण-परमकारणभूत ! । काल-स्वामिन् — कालोपलक्षितानां सकल-[[पदार्थोनां|पदार्थानां]] स्वामिन् । मयेत्य् आदि - बहिरन्यपरेण मया [[दासवन्|दासवत्]] ! अनन्य-परो यथा स्यां तथा कृतवता विग्रहेण युक्त ! । इति वदामि - एतावत्किल मम परिमाणम् । सर्व-निर्वाहकः [[P251]] सन् मां विग्रह-सौन्दर्ये मेलितवान् इतीदं किल माम् अक्षोभयत् । मत्-प्रेम-क्षुभितः सन् - मम प्रेमणि माम् अहं यथा भीतः स्यां तथा क्षोभयति, तव विग्रह-सौन्दर्ये महत्त्वे च क्षुभितो ऽवदम् -- एतावद् एव, न तु तव सौकुमार्यस्य सीमां दृष्ट्वा ऽवदम् । प्रेमान्धः [[सन्नवदमित्येतावदेव|सन्न् अवदम् इत्य् एतावद् एव]], [[मनो- sवधानेन|मनो ऽवधानेन]] नावदम् । प्रयोजनान्तर-पराणां ब्रह्मादीनां स्नेहश् च तवानुरूपो न भवति, प्रेमान्धस्य मम स्नेहो ऽपि तव सदृशो न भवतीत्य् उक्तम् ॥ [[६|९]] ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मुझ में प्रेम करने वाले ब्रह्मादि देवों के रहते हुए आप क्यों इस प्रकार से भयभीत ? भगवान् के इस अभिप्राय को समझकर इस गाथा में आल्वार कहते हैं कि क्या वे लोग भी आपकी सुकुमारता को यथावत् जान सकते हैं ? |
 
@@ -161,5 +160,93 @@ And so on, by Your exquisite Form of bluish tint enthralled.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On the Āḻvār being told by the Lord that there is hardly any room for the fears entertained by him regarding His safety, when the four-headed Brahmā and a host of other Devas were there to attend on Him, the Āḻvār rebuts this position. He points out that they are not the persons to appreciate Him, in terms of His remarkable tenderness and bewitching Form, being mere self-centred boon-seekers. Even he (Āḻvār), soaked in God-love, could only touch a fringe of the Lord's tenderness of Form and keep on uttering a few things over and over again, in the exuberance of love for Him and do nothing more. Neither the self-seeking Devas nor the love-intoxicated Āḻvār is, therefore, up to the mark in the matter of expressing solicitude for the Lord’s well-being.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, emperumAn mercifully says “When brahmA et al, dhaksha et al are all present, why are you fearing” AzhwAr says “They don’t know about your saukumAryam (tenderness) etc; due to my affection towards you, I have become bewildered and am crying out”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiru – for periya pirAttiyAr (SrI mahAlakshmi)  
+mAl – Oh lord who is distinguished to be loved!  
+nAnmugan – brahmA (who is engaged in multifaceted creation)  
+sem sadaiyAn – rudhra (who is engaged in penance)  
+enRu – well known in this manner  
+ivaragaL – these personalities  
+emperumAn – you who are my lord and greater than all  
+thanmaiyai – distinguished aspects such as beauty, tenderness etc  
+aRigiRpAr – those who are capable of knowing  
+Ar – who?  
+en – my  
+kAdhal – love  
+kalakka – bewilder (my heart)  
+oru – distinguished  
+mA mudhalvA – Oh supreme cause!
+
+(for the AthmAs who are created \[given names and forms\])  
+Uzhi – as per the time  
+pirAn – oh benefactor!  
+ennai – me  
+ALudai – engaged in service  
+karu – dark  
+mA mEniyan – Oh one with distinguished form!  
+enban – I keep saying;
+
+(I fear for your tenderness since you, without considering your tenderness, engage in creation to cause fear in pirAtti to make her think “mAdhuryamE!” (oh tender lord!), engage in protecting those created AthmAs whenever they are in danger, descend with beautiful form to accept persons like me; for this tenderness which is inconceivable by mind and speech)  
+pEsi en – How can I explain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I keep saying “Oh lord who is distinguished to be loved by periya pirAttiyAr! Who among the well-known, great personalities such as brahmA, rudhra et al know the distinguished aspects of you, who are my lord and greater than all? Oh distinguished, supreme cause! I am bewildered by the love towards you. Oh benefactor as per the occasion! Oh one with a distinguished dark form who engaged me in service!” How can I explain your tenderness!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAl* – AzhwAr is calling out with determination \[that SrIman nArAyaNan is the supreme\] saying “thirumAl”. Would they perform mangaLASAsanam \[wishing well\] for your togetherness with pirAtti?
+- *nAnmugan* – One who has multiple faces to engage in creation, and is fully focussed on creation.
+- *sem sadaiyAn* – rudhra who has the form of one who is pursuing some means; he too is focussed on getting what he desires.
+- *emperumAn thanmaiyai* – Tenderness of you who is sarvESvara.
+- *Ar aRigiRpAr* – Can it be known by some people? Will those who are focussed on other aspects know your tenderness? Can your tenderness be known by those who are focussed on other aspects?
+- *pEsi en* –  What is the use of speaking about this? Can we make them care for you? \[No\] Can we make your tenderness to be limited? \[No\] When asked “If they are focussed elsewhere and do not know about me, why don’t you speak about me?” AzhwAr says “Am I able to do it now?” \[No\]
+- *oru mA mudhalvA* – Oh distinguished supreme cause!
+- *Uzhip pirAn* – Oh one who is the lord of all entities including time!
+- *ennai …* – Oh one who is having the form which made me exclusively exist for you, while I was focussed on other aspects previously!
+- *enban* – I too can only say this. You being the controller of all and accepting me by manifesting your physical beauty, have bewildered me.
+- *en kAdhal kalakkavE* – My love makes me worry and fear for you, and I spoke out of such bewilderment caused by your beauty and greatness; I did not speak, having seen the ultimate level of your tenderness. I have spoken being blinded by love and not with heart’s intent. Neither the care of prayajOnAntharaparas (those who seek other benefits) such as brahmA et al, is a match for you nor the care of me who is blinded by love.
+</details>
 </details>
 </details>

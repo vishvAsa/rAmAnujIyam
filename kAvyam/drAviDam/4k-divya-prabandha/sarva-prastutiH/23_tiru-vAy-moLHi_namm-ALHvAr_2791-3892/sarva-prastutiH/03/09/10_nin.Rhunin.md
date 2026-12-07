@@ -1,7 +1,6 @@
 +++
 title = "१० निन्ऱुनिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३११० - १०</summary>
 
 निऩ्ऱुनिऩ् ऱुबल नाळुय्क्कुम् इव्वुडल् नीङ्गिप्पोय्,  
@@ -32,7 +31,7 @@ will he accept poems composed by anyone but me?
 हीगॆये इरुत्ता, अनेक काल जीविसुव ई देहवन्नु नीगि होगि, हलवारु जन्मगळन्नादरू अनुभविसि, जन्मगळन्नु कळॆयुवुदागि भाविसि, मत्तॆमत्तॆ लोकगळन्नु सृष्टिसिदवन कवियाद ननगॆ ऎन्दॆन्दिगू बेरॊब्बर कवियागुवुदु तक्कद्दे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थायं-स्थायम् अनेक-कालम् उदित-[[स्वातन्त्यम्|स्वातन्त्र्यम्]] एतद् वपुस्
 [[त्यवत्त्यापि|त्यक्त्वा ??]] बहून् अतीत्य दिवसान् ज्ञात्वापि मोक्तुं जनिम् ।
@@ -205,5 +204,83 @@ Sang the glory of any one else, any more?
 \(i\) At a time when the individual soul was lying defunct, just as inert as the non-sentient matter, devoid of the capacity to lament or enjoy, it was the Lord’s boundless grace that put the Souls back on their feet, by endowing them with body, limbsand sense-organs, foreking out their progress. Against this background, the Āḻvār queries how the limbs, designed for the Lord’s service, can be put to any other use.
 
 \(ii\) In the ancient farm of ‘Saṃsārā’, the Lord, as an indefatigable and time-honoured Cultivator, has been raising crop after crop (world after world) hoping for a richer harvest of ‘Bhakti’ (devotion) every time. There are four different routes taken by the Souls when they depart from the material bodies, namely, (1) garbhagathi, (2) yāmyagathi, (3) Dhūmagathi and (4) Arcirādi gathi. Although the Lord looks forward to the subjects attaining Him through the last-mentioned ascent of ‘Arcirādi gathi’, they ate mostly moving away from Him, through the other routes. But that does not deter Him and He gets on with His work of creation, hoping for better results, some day, sooner or later. The Āḻvār says that the Lord’s unremitting labour has yielded the desired fruit, at least in his case, inasmuch as he has become the Lord’s poet, singing exclusively His glory.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – AzhwAr says “For me who is sarvESvaran kavi (poet who exclusively glorifies the supreme lord), it does not fit to praise others”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pala nAL – forever  
+ninRu ninRu – remaining steadfast without any break  
+uykkum – will make (the chEthana (sentient being) exist for)  
+iv udal – this body  
+nIngip pOy – leaving  
+senRu senRu Agilum – even if a long period of time had elapsed  
+kaNdu – seeing (this chEthana) in front  
+sanmam kazhippAn – to eliminate worldly birth  
+eNNi – having his divine will  
+onRi onRi – in every srushti (creation), carefully with his full heart  
+ulagam padaiththAn – of the one who created the world  
+kavi AyinERku – for me (AzhwAr) who is the poet  
+ini – further  
+enRum enRum – ever  
+maRRu oruvar kavi – praising any one else  
+ERkumO? – would it be suitable?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the one who carefully created the world in every srushti (creation), with his full heart, having his divine will to eliminate worldly birth, seeing this (this chEthana) in front, even if a long period of time had elapsed after leaving the body which will remain steadfast without any break in making the chEthana exist for the body forever. Would it suitable for me (AzhwAr) who is the poet of such emperumAn, to praise any one else ever?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninRu ninRu* … – since time eternal without any break.
+- *uykkum* – will conduct. \[The body\] will cause hindrance for the AthmA \[in it’s spiritual progress\].
+- *iv vudal* – \[this body\] AzhwAr feels great fear in seeing the body like seeing death. This body and the previous bodies which are all same in category \[that they are all made of worldly matter\]. For AzhwAr, even the previous bodies \[births\] feel connected with the current body \[like a train which has many compartments which are all connected\] and appear like present.
+- *nIngip pOy* – leaving/shedding it
+- *senRu senRu Agilum* – if not in one birth at least in some future birth
+- *kaNdu* – this chEthana will see me (bhagavAn) \[as thought by bhagavAn “this chEthana will realize me some day”\]
+- *sanmam kazhippAn eNNi* – emperumAn desiring “let him be relieved from the bondage in this world \[by realizing me\]”. Alternative explanation – considering “*senRu senRAgilum kaNdu*” as a single connected phrase – he contemplates “even if it takes a very long time, I should make sure that these souls do not take birth again”.
+- *onRi onRi ulagam padaiththAn* – As said in periya thiruvanthAdhi 18 “*sOmbAdhu ippal uruvai ellAm padarviththa viththA*” (Oh the primordial lord who expanded the variegated manifestation without any lethargy repeatedly), instead of giving up if there is no result in one creation, emperumAn who is putting his full heart engages in creation; as a farmer would plant the seeds and if it does not give a proper yield, do it over and over again until he gets the result, emperumAn too creates with the thought that “if not today, some one will reach me some day”; this material realm is as said in nAnmugan thiruvanthAdhi 23 “*paththi uzhavan perum punam*” (the great field of bhagavAn who is the farmer who plants the seed of devotion in the heart of jIvAthmAs). \[summarizing, \] emperumAn carefully creates the world (again and again) to free the AthmAs from the bodies which keep hindering the AthmAs by making them realize about bhagavAn.
+- *ulagam padaiththAn kavi AyinERku* – For me who became a poet of him by his efforts as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *enRum enRum* … – Can I praise anyone else ever (until eternity)? It is his sauhArdham (kind heart) which made this happen \[for me\]. If that is the case, should it not happen for everyone? His sankalpam (divine will) will take effect over a period of time and it will not happen \[for everyone\] at once; thus, he will keep seeing (blessing) as jIvAthmAs are uplifted.
+- *enRum enRum* … – From now on, this \[praising of emperumAn\] is my routine forever in this body. Subsequently, for me who is going to praise him \[in paramapadham\] as said in thaiththiriya upanishath “*Ethath sAma gAyan nAsthE*” (they are singing the sAma gAnam) and in same upanishath “*aham annam aham annam aham annam*” (I am the food enjoyed by bhagavAn (repeated three times for emphasis)).
+- *maRRu oruvar kavi ERkumE* – After being like this, can I praise anyone other than bhagavAn? Also explained as – Am I fit to being the poet who praise others? Another explanation – Will I engage in hearing the praises of other poets?
+</details>
 </details>
 </details>

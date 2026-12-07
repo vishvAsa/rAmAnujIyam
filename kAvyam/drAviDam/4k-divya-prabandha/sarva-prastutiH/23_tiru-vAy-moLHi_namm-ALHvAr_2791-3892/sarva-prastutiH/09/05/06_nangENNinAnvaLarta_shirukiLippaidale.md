@@ -1,7 +1,6 @@
 +++
 title = "०६ नन्गॆण्णिनान्वळर्त शिरुकिळिप्पैदले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२२ - ०६</summary>
 
 नन्गॆण्णिनान्वळर्त शिरुकिळिप्पैदले  
@@ -14,7 +13,7 @@ title = "०६ नन्गॆण्णिनान्वळर्त शिर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 समीचीनं विचार्य मया वर्धित-बाल-शुक-शाव !, मधुर-शब्दं त्वम् अव्यक्तं मा कृथाः मम पूर्ण-प्राणः काकुत्स्थः । त्वद्-रक्तास्य-सदृशाधर-नयन-कर-चरणवान् त्वत्-स्निग्ध-श्यामल-रूपवान् संश्लेषं कृत्वा विश्लिष्टो जातः ॥ ६ ॥
 </details>
@@ -36,7 +35,7 @@ He embraced me and left me.”
 “नन्नप्रीतिय पुट्टगिणिमरिये\! नन्नस्वामियॊडनॆ नानु सेरिरुव हॊत्तिनल्लि अवन अद्भुत वाद लीलॆगळन्नु, अवनगुणगळन्नु हेळलू, अवनु नन्नन्नुबिट्टु होद हॊत्तिनल्लि अवन श्रीनाम गळन्नु हेळलू अल्लवे नानु निन्नन्नु तरबेति कॊट्टुबॆळॆसिद्दु? निन्नकॊक्किनन्तॆ कॆम्पाद बायुळ्ळ वनू, निन्न मैय्य बण्णदन्तॆ हच्चहसुरिन श्यामबण्णदवनु नन्नस्वामि काकुत्स्थनाद श्रीरामनु नन्नॊडनॆसेरि इद्दु अनुभविसि, ईगनन्नन्नु बिट्टुहोदनु. ईग अवनिल्लदे नानु दुःखपडुत्तिरु वाग नीनु हाडबहुदो? बेड. ईग नीनु हाडबेड. ऎन्नुत्ता गिणियन्नु मुद्दिसुत्ताळॆ पराङ्कु श नायकि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्वा श्रेयो मया वर्धित ! शुक ! सु-तरां मुञ्च बाल-ध्वनिं त्वं
 भोग्याव्यक्तं कृथा मा मद्-अखिल-दयित-प्राण-काकुत्स्थ-देवः ।
@@ -86,13 +85,13 @@ But has now from me fled, oh, how wicked!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 स्वदशाम् अज्ञात्वा श्री-नाम वदन्तं शुकपोतं प्रति ममासह्यायां दशायां वक्तुं किं त्वाम् अवर्धयम् इति तं निवर्तयति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 समीचीनं विचार्य - यत्र दशायां श्री-नाम-सहन-योग्यं स्यात् तदा कथनार्थम्, असह्यता-दशायां तद्-अभाव-अर्थं च खलु त्वाम् अवर्धयम् । मया [[बर्धित|वर्धित]] - एकपुत्रेव हि वर्धितवती । ममादर एवैकस्यालम् अन्यथा भावाय; सो ऽपि, शुक इव भव्यः किल भवेत् । बाल-शुक-शाव - बाल्यं वधः परिपाकः । शावशब्देन वयोऽनुगुणपरिपाकाभाव उच्यते । तव बाल्यं किल [[बाधाया|बाधायाः]] निदानम् । मधुरशब्दम् - "तीक्ष्ण-कुन्तम्" इतिवत् । [[त्वमव्यवतं|त्वम् अव्यक्तं]] मा कृथाः - [[अपू- र्णोक्तचा|अपूर्णोक्त्या]] मां मा नाशय । मातृवधे ऽपि प्रवर्तमानाः सन्ति किम् ? । मम पूर्ण-प्राणः काकुत्स्थः - व्यतिरेके धारणं यथा दुष्करं स्यात् तथा किल संश्लेषसमये विनियोगं कृतवान् ।  
 [[P433]]  
@@ -101,7 +100,7 @@ But has now from me fled, oh, how wicked!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, नायिका की अवस्था को न समझकर रामनाम का उच्चारण करने वाले बाल तोते के प्रति, 'मेरी असह्य दशा का वर्णन करने लिये तुम्हें बढ़ाया था क्या ?" यह कहती हुई वह उसे रोक रही है ।
 
@@ -157,5 +156,89 @@ But has now from me fled, oh, how wicked!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The young parrot, lovingly tended by the Nāyakī and taught by her to spell out the Lord’s names, prattles the Lord’s names in the Nāyakī’s hearing. Poor little thing, it does not know that it hardly suits her, in her present state of mental agony due to her separation from the Lord. Actually, the Lord’s names, mouthed by the faithful parrot, just pierce the Nāyakī, like sharp spears, as Nampiḷḷai would put it. The Nāyakī chicks the parrot for inflicting such agony on her, like unto the young one attempting to kill the mother. It would, of course, be a different story altogether if the parrot performed likewise when the saint is in the blessed state of communion with the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki stops her pet parrot which tells the divine names without understanding her state saying “I raised you to please me by reciting the divine names, when I am in stable condition. Don’t tell the divine names, when I am in this unmanageable state!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en Ar uyir – being my prANa (life) who cannot be sustained in separation  
+kAguththan – chakravarthith thirumagan (SrI rAma, son of the emperor) who is said as “*maRRilEn thanjamAgavE*” (cannot sustain without your refuge)  
+nin – your  
+seyya – reddish  
+vAy – mouth  
+okkum vAyan – having matching mouth  
+kaNNan – having matching eyes  
+kai kAlinan – having matching hands and feet  
+nin – your  
+pasum sAmam – fresh black colour like  
+niRaththan – having dark complexion  
+kUttuNdu – united (with me)  
+nInginAn – separated;  
+nangu – having goodness (of helping me during dangers)  
+eNNi – thinking  
+nAn vaLarththa – I raised  
+siRu – having small form  
+paidhal – young  
+kiLiyE – oh parrot!  
+in – attracting me with the sweetness  
+kural – voice  
+nI – you (who are tormenting me by reminding me of his form)  
+mizhaRREl – don’t make beautiful sounds with deep meanings!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+chakravarthith thirumagan (SrI rAma, son of the emperor) who is said as “*maRRilEn thanjamAgavE*“, who is my prANa, who cannot be sustained in separation, who is having fresh black colour like dark complexion, and having reddish mouth, eyes hands and feet, matching yours, united with me and separated; oh young parrot with a small form whom I raised to have the goodness of helping me during dangers! Don’t make beautiful sounds with deep meanings, with your attractive sweet voice!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nangeNNi* – Did I not raise you to recite the divine names when I can handle them and refrain while I cannot handle them?
+- *nAn vaLarththa* – I raised you as a mother, who raises a single child, would care so much for that child; it seems that if I show love towards something, it will move away from me! Even he is obedient to me like the parrot \[only to leave me\].
+- *siRu kiLip paidhalE* – siRumai – age. paidhal – not having the right growth for that age as well. It is due to your childish nature that you are tormenting me.
+- *in kural* – It is like saying “*kUriya vEl*” (sharp spear).
+- *nI mizhaRREl* – Don’t finish me off with your soft words with deep meanings! Is there any one who tries to kill one’s own mother?
+- *en Ar uyirk kAguththan* – He united with me so intimately that I am unable to sustain myself in separation. He remains thinking as said in thiruvAimozhi 3.6.8 “*thayarathaRku magan thannai anRi maRRilEn*” (I won’t exist for any one other than the son of dhaSaratha).
+- *nin seyya vAy okkum vAyan* – He has a mouth similar to that of yours. We can highlight a simile to his limbs but cannot fully comprehend the greatness of his limbs.
+- *kaNNan kai kAlinan* – One who has reddish eyes, hands and divine feet.
+- *nin pasum sAma niRaththan* – He has your cool blackish complexion.
+- *pasum sAmam* – Instead of being very dark (hard on the eyes), it is cool black complexion. Why is he having so many enemies for me in his divine form \[every limb is tormenting her\]?
+- *kUttuNdu nInginAn* – He united with me, and separated knowing my nature quite well; aren’t your ways/acts enjoyable only when he is with me? Wouldn’t only rAvaNa et al torment those who are separated? Would the favourable ones torment too?
+</details>
 </details>
 </details>

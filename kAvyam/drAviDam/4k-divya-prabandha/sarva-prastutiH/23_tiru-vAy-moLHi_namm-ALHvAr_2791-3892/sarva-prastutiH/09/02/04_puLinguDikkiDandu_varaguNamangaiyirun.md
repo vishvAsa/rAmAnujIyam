@@ -1,7 +1,6 @@
 +++
 title = "०४ पुळिङ्गुडिक्किडन्दु वरगुणमङ्गैयिरुन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८७ - ०४</summary>
 
 पुळिङ्गुडिक्किडन्दु वरगुणमङ्गैयिरुन्दु वैगुन्दत्तुळ्निन्रु  
@@ -14,7 +13,7 @@ title = "०४ पुळिङ्गुडिक्किडन्दु वर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पुलिङ्गुडौ शयित्वा [[वरगुणसंगें|वरगुणमङ्गै]] उपविश्य वैकुण्ठे स्थित्वा, स्वच्छ-मच्चित्त-मध्यम् अविहाय मां नियमयन् मयि कृपां कृत्वा । शीतल-गुण-लोक-त्रये सङ्घीभूय विस्मयमाने ऽस्मासु नर्तित्वा स्थित्वा कोलाहलं कुर्वत्सु, स्फटिक-जल-मेघे प्रवाल-वत्-स्निग्धाधरे शोणे त्वं द्रष्टुम् आगच्छ ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ as all the three worlds look on in awe and wonder.
 तिरुप्पुळिङ्गुडि क्षेत्रदल्लि मलगि, वरगुणमङ्गै ऎम्बक्षेत्रदल्लि कुळितु, श्रीवैकुण्ठवॆम्ब दिव्यदेशदल्लि निन्तु, ननगॆ दर्शन नीडुत्तिद्दीयॆ. नानु निनगॆ तक्कवनल्लवागिद्दरू नन्न मनस्सिनल्लि ऎडॆबिडदे वासमाडुत्तिद्दीयॆ. इष्टॆल्ला उपकारगळन्नु माडिद्दरू, नीनु कृपॆयिन्द इन्नॊन्दु उपकारवन्नु ननगॆ माडबेकु. नन्नन्नु निन्नदासनागि माडिकॊण्डवने\! नाम निन्न कल्याण गुण गळन्नु हाडुत्तिरलु, अदन्नु केळि आनन्दवन्नु अनुभविसुत्ता, निधानवागि गम्भीरवागि नडॆदु बर बेकु. अदन्नुकण्डु नाम सन्तोषदिन्द घोषमाडुत्तिरबेकु. निन्न कॆम्पाद तुटिगळु इन्नू कॆम्पागि, सुन्दरवागि एनो हेळुवन्तॆ तुडियुत्तिरलु, नीलमेघदन्तॆ दिव्यशरीरमळ्ळ नीनु, नाम निन्नन्नु अनुभविसुमदक्कॆन्दे गम्भीरवागि नडॆदु बा”. ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चिञ्चा-कुट्यां शयानो वरगुण-वनितासीन ! वैकुण्ठ-सुस्थ !
 स्वच्छं मच्-चित्त-मध्यं त्व् अजहद् अपि निजं मा ऽन्वगृह्णाः कृपां मे ।
@@ -80,13 +79,13 @@ That entwines the dark cloud, laden with limpid water.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 श्री-दिव्य-देशेषु सन्निहितः सन् मां यथैतावन्तं कृतवान् असि तथा उपर्य् अपि मदापेक्षितं कृत्वा ऽनुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 पुलिङ्गुडाव् इत्यादि - मयि प्रार्थयति किम् एतत् सर्वं त्वं कृतवान् ? भट्टार्थः, तिरुनारायणपुरे ऽप्रीत्या "भवान् स्वातन्त्र्यं सर्वं प्रदर्शयति चेद् अपि पश्चाद् अपि पूर्व-कृते विश्वासे शैथिल्यं यथा न स्यात् तथा शक्तिमतां श्रीभाष्यकृत्-सदृशानां विषये कृतम् अल्प-शक्तिकस्य दासस्य मम विषये ऽपि करोषि किम् ? 'महाविश्वास-पूर्वकम्' इत्य् उक्त-प्रकारेण यस्मिन् कस्मिश्चिद् एकस्मिन्न् उपस्थिते ऽपि 'अस्यैकेन भवितव्यम्' इति न आगतम्, 'एतन्-निदानम् अस्माकं पापम्' इति कृतस्य विश्वासस्य शैथिल्यं येषां न स्यात् तेषां विषये क्रियमाणम्, अनेन एव हेतुना मनसः शैथिल्यं यथा स्यात् तथा क्षुद्र-मनसां विषये ऽपि कुर्याः किम्" इत्य् अवोचद् इति श्रुतम् । तिरुप्पुलिङ्गुडि-दिव्य-देशे - "शयानस्यैकं शयनम्" (तिरुमाल २३) इत्य् उक्त-सौन्दर्यं प्रदर्श्य च, वरगुणमङ्गै-दिव्य-देशे[^384_star]
 
@@ -100,7 +99,7 @@ That entwines the dark cloud, laden with limpid water.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! पावन दिव्यदेशों में विराजमान होकर आपने जिस प्रकार मेरा इतना : उपकार किया, उसी प्रकार आगे भी मेरे अभीष्ट की पूर्ति करने की कृपा करेंगे; यह निवेदन, इस गाथा
 से कर रहे हैं ।
@@ -161,6 +160,45 @@ That entwines the dark cloud, laden with limpid water.
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। पुळिुडि - श्री पुळिङ्गुडि क्षेत्रदल्लि, किडन्नु - शयनमाडि, वरगुणम 
+वरगुणमयॆम्बक्षेत्रदल्लि इरुनु - कुळितु, वैकुवत्तुळ्-श्री वैकुण्णवॆम्ब क्षेत्रदल्लि, निनु-निन्तु, तॆळिन-निर्मल वाद, ऎण्णॆ - नन्न, शिकम् – मनस्सिनल्लि कयादे-बिडदे, ऎ-नन्नन्नु, आळ्वा दासनन्नागि माडिकॊण्डवने !, ऎनक्कु- ननगॆ, अरुळॆ- कृपॆमाडि, नळिर्‌ न्न - शीतळवाद (शास्त्रवाद), शीर्- (निन्न) कल्याणगुणगळन्नु, उलकम् मूनु - मूरु लोकगळू, उर्ड - एककणवागि, वियप्प - विस्मयपडुवन्तॆ, नाळ् - नावु, कूत्ताडि - नर्तनमाडि, निनु अर्प्प-निन्तु आडमरॆमाडलु, पळि - निर्मलवाद, नीर्-जलवुळ्ळ, मुकिर्लि-मेघदल्लि, पवळम् पोल्- हवळदन्तॆ, कनिवाय्- बिम्बफलसदृशवाद अधरवु, शिवप्प-कॆम्पागि प्रकाशिसुवन्तॆ, काण-नावु कण्डु अनुभविसुवुदक्कॆ नीवाराय्- नीनु बा. 
+33 
+998 
+(-811)- 
+शय्यां प्राप्तः पुळिट्टु भिहितनगरे यासि मुच्चित्तवा... ! नित्यं चासीन एव त्वमिह वरगुणश्रीपुरे श्रीसमेतः । निर्ष्ठ वैकुण्यपुरां मयि च करुणया! विस्मिता वीक्ष शीलं भावत्कं नृत्यसा वयमिह जलदाभ्हि माधर ! त्वम् ॥
+
+ता॥ श्री पुळिङ्गुडिक्षेत्रदल्लि शयनमाडि वरगुणमयॆम्ब क्षेत्रदल्लि कुळितु, श्री वैकुण्णवॆम्ब क्षेत्रदल्लि निन्तु, निर्मलवाद नन्न मनस्सिनल्लि अविच्छिन्नवागि वासमाडुत्त नन्नन्नु दासनन्नागि माडि कॊण्डवने ! निन्न कल्याणगुणगळन्नु अनुभविसि मूरु लोकगळू विस्मयपडुवन्तॆ, नावु नर्तनमाडि निन्तु आडमृरमाडलु, नीनु नीलमेघदन्तॆ प्रकाशिसुत्त निन्न बिम्बाधरवु हवळदन्तॆ कम्पागि प्रका शिसुत्तिरलु, नावु कण्डु अनुभविसुवुदक्कॆ नीनु नम्म सविापक्कॆ बा. (५) पवळम्‌पोल् कनिवाय शिवप्प नीकाणवन्नु 
+र्नि पलामुत्त, तवकदिरि मुलुवल्‌शॆयु नितिरुक्कण् 
+तामरै,तयण्ण निन्नरुळा 
+पवळ र्न पडक्कीट् च्चत्तु टैपॊरुनल् तण् 
+तिरुप्पुळिच्चु डिक्किडाय्, 
+कवळमाकळिगॆ शिनिड‌ कॆडडत्तु क्याम् शिन 
+प्पटवै यूर्‌नाने 
+प्रगि पवळ - हवळद नपड‌की - चॆन्नागि हरडिकॊण्डिरुव लतॆगळ कॆळगॆ, शब्दु उ-शब्दगळु सेरिकॊण्डिरुव, पॊरुनल्-ताम्र पर्णी नदियुळ्ळ, तण्-शीतळवाद, तिरुप्पुळिच्चु डि-श्री पुळिद्दु डिक्षेत्र दल्लि, किडनाय्-शयनमाडिदवनागि, कवळम्(मॊसळॆगॆ) कबळवागि रुव, माकळिर्चि-महागजेनन, इड‌ कड-दुःखवु तीरुवन्तॆ, तडत्तु आ तटाकदल्लि, काय्शिनम्-(विरोधि निरसनदल्लि) तीव्रकोप वुळ्ळ, पु वै-गरुडनन्नु, ऊर् स्टाने-हत्ति नडॆसिदवने!, पवळम् 
+द्वितीय दशक, 
+
+399 
+पोल्-हवळदन्तॆ इरुव, कनिवार्य – बिम्बाधरवु, शिवप्प-कम्पागि तोरलु, र्नि-निन्न, पल्‌ला-हल्लुगळ कान्नि चन्निकॆयु, मुत्तम् अङ्गळक्किन्त कदिर्-प्रकाशवन्नु, तव उळ्ळदुदागि तोरुवन्तॆ, मुटुवल्‌ कॆय्दु-मन्नहासवन्नु माडि, काण(नानु) काणुवन्तॆ, नीवन्नु - नीनु बन्दु, र्नि तिरुक्कण् - निन्न रम्यवाद नेत्रगळॆम्ब तामरै-तावरॆपुष्पगळु, तयल्लि - प्रकाशिसुवन्तॆ, निनरुळाय् - (प्रीतियॊडनॆ) निन्तिरु, 
+( स-ग-र ॥ - 
+रम्यताम्रपर्णीतटभुवि च पुळिज् ड्यभिख्यॆ शयान! 
+श्रीश! त्वं तार्क्षवाहपदि करुणया७भूर्गजार्तिहा । ज्योत्सा मुक्ताभमनस्मित! शुचिरदन! त्वं प्रवाळाधरो७सि ! प्रेमा मामभ्युपैहि स्वनयनसुगळावजभास्वद्वि कास्टॆ ॥ 
+ता- हवळद लतॆगळकॆळगॆ शब्बगळु सेरिकॊण्डिरुव ताम्रपर्णि नदियुळ्ळ श्री पुळिङ्गुडिक्षेत्रदल्लि शयनमाडिदवने! गजीनन दुःख वन्नु गरुडारूढनागि होगि परिहरिसिदवने! हवळदन्तॆ इरुव निन्न बिम्बाधरवू चन्निकॆयन्तॆ इरुव निन्न मन्दहासवू चॆन्नागि काणति वन्तॆ नीनु बन्दु निन्न नेत्रारविगळिन्द नम्मन्नु कटाक्षिसुत्त निन्तिरु. (६) काय' शिनप्पवै यर्‌न्नु पॊन्मर्यि 
+मामि कारु किल् पोल, मातिनमालि मालिमान्स्‌न्नु वर् पडक्कनन्नु मुट् निन्न, काग्रॆ‌नवेन्द्र कदि‌मुडियाने 
+कलिवयल्लि तिरुप्पुळिद्दु डियाम्, 
+का‌नवागि शब्दुवाळ् विल्‌ प्र 
+यॆम्मिड‌ कडिवने, 
+प्रति पोमलैर्यि मामिशै-सुवर्णमयवाद मेरुपर्वतद मेलॆ इरुव, कार्‌मुकिल् पोल- काळमेघदन्तॆ काय्दन-तीव्र कोपवुळ्ळ, पावै-गरुडनन्नु, ऊ‌न्नु-नडॆसिकॊण्डु, काशिन- तीव्र कोपवुळ्ळ, आथि शब्दु वाळ् विल्कण्णु-चक्र-शङ्ख-खड्ग- 
+400 
+नवम शतक. 
+धनुर्गदॆगळन्नु, एधरिसिकॊण्डु, मान-महाकोपवुळ्ळ, मालि- मालि, र्मा मालि-दॊड्डवनाद सुमालि, ऎनु-ऎन्दु प्रसिद्धराद, अवर्-आ असुररु, अण्णु- आ युद्धभूमियल्लि, पड-नाशहॊन्दुवन्तॆ, कननु कोपाविष्टनागि, र्मु निन-(शत्रुगळ) मुन्दॆ निन्त, काय् 'शिन-उग्रकोपवुळ्ळ, वे-स्वामिये!, कदिर्-तेजोमयवाद, मुडियाने-किरीटवुळ्ळवने!, कलि-समृद्धवाद, वयल्-सस्यक्षेत्र गळुळ्ळ तिरुप्पुळाडियाय् - श्री पुळिङ्गुडियॆम्ब दिव्यदेशदल्लि इरुववने!, ऎम् इड‌ कडिवाने-नम्म दुःखवन्नु ध्वंसमाडुववने! 
+(n-011)- 
+सौवर्णादौ महावैधरवदयमभूसं हि 
+र्ताधिरूढः स्वामि श्रीशङ्गचक्रासि-सहित गदा कार्ङ्गधारी सुमाळिः । करं माली सुमालीत्यभिहित सुरद्वनमाज् निहत्य ध्वंसी रोषाद्रिपूणा१! विपदुपशमन नः पुळिष्टु ड्यधीशः॥ 
+ता॥ स्वर्णमयवाद मेरुपर्वतद मेलॆ इरुव काळमेघ दन्तॆ प्रकाशिसुत्त, गरुडारूढनागि, शङ्ख चक्र गदा खड्ग शार्ङ्गधर नागि, मालि सुमालियॆम्ब असुररन्नु युद्धदल्लि रोषाविष्टनागि कॊन्द तेजोमय किरीटधारियाद स्वामिये ! समृद्धवाद सस्य क्षेत्रगळुळ्ळ तिरुप्पुळिङ्गुडियल्लि इरुववने ! नम्म दुःखवन्नु ध्वंस माडुववने ! (निन्न कृपाकटाक्षवु नमगॆ उण्टागलि!)
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 \(i\) In His iconic manifestation, the Lord assumes different postures; in certain pilgrim centres, He reposes, in some, He is seen seated, while, in others, He keeps standing. These can be adored individually as well as collectively, as in this song. As Saint Nammāḻvār contemplated on the manifestations of the Lord, in His worshippable Forms, at the various pilgrim centres, certain special aspects and attributes of the Lord presented themselves to him, forming the subject-matter of his meditation, in each centre. Thus, these three holy places, jointly mentioned here, throw light, according to the illuminating author of “Ācārya Hṛdayam”, on the three progressive stages of God-love, known as “Para Bhakti” “Para Jñāna”, and ‘Parama Bhakti’.
@@ -168,5 +206,100 @@ That entwines the dark cloud, laden with limpid water.
 Having endowed the Āḻvār with clarity of thought, shorn of doubt, discrepancy and deviation (8-8) and kindled in him God-love of rare magnitude, the Lord is now nestling round him in various postures, eager to get hold of him at the pinnacle of his devotion (parama Bhakti). The Lord is in the same predicament, as one, with pinching hunger, moving impatiently, in and around the kitchen where food is being cooked, vide aphorism 177 of ‘Ācārya Hṛdayam’.
 
 \(ii\) It will certainly astound the denizens of the three worlds when they see that the Lord has responded to the entreaties of the Āḻvār and come out of His repose; the Āḻvār and the fellow-devotees will bubble with joy and dance, on seeing the Lord’s bewitching smiles from His radiant, red lips.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “Just as you have presented yourself in dhivyadhESams starting with thiruppuLingudi, kindly fulfil my other desires too”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puLingudi – in thiruppuLingudi  
+kidandhu – resting  
+varaguNamangai – in thiruvaraguNamangai  
+irundhu – sitting  
+vaigundhaththuL – in SrIvaikuNtam  
+ninRu – standing  
+theLindha – having clarity (that these are done for us)  
+en – my  
+sindhai agam – standing in my heart  
+kazhiyAdhE – without leaving
+
+(manifesting your qualities such as Seela (simplicity) etc)  
+ennai – me  
+ALvAy – oh one who enslaved!  
+enakku – for me  
+aruLi – granting special mercy
+
+(your)  
+naLirndha – cool  
+sIr – qualities such as Seela etc  
+ulagam mUnRu – the three worlds  
+udan – with a single voice  
+viyappa – to the amazement saying “what a partiality towards his devotees!”  
+nAngaL – us (who are going to see you, being an ananya prayOjana (without any expectation))  
+kUththAdi – dancing out of joy  
+ninRu – stand  
+Arppa – to make huge noise of celebration  
+paLingu – pure  
+nIr – filled with water  
+mugilin – in dark cloud  
+pavaLampOl – like a coral creeper which is spread out  
+kani – having friendly colour  
+vAy – divine lips  
+sivappa – to manifest the reddishness  
+kANa – to be seen and enjoyed by us  
+nI vArAy – you should mercifully walk towards us
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who enslaved me by mercifully resting in thiruppuLingudi, sitting in thiruvaraguNamangai and standing in SrIvaikuNtam, and standing in my heart which is having clarity! Granting your special mercy to me, to the amazement of the three worlds which glorify your qualities such as cool Seela etc, with a single voice saying “what a partiality towards his devotees!” and to have us dancing out of joy and stand to make huge noise of celebration, you should mercifully walk towards us to be seen and enjoyed by us, by manifesting the reddishness in your friendly lips which appear like a coral creeper which is spread out in a dark cloud filled with pure water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puLingudi …* – Did you do all of these after I requested you to do so? \[No – he did these out of his own free will\] parASara bhattar was very upset in \[thottiyam\] thirunArAyaNapuram \[after emperumAn‘s divine form was attacked by miscreants, and piLLai thirunaRaiyUr araiyar gave up his life saving emperumAn’s divine form\] and said in anger “You could do \[unpleasant\] activities out of your freewill towards strong personalities such as emperumAnAr who can bear your such activities and they still remained faithful towards you; how can you do such activities towards me who is very weak-hearted? Whatever is done towards most faithful personalities who remain firm as said in “*mahAviSvAsa pUrvakam*” (with unflinching faith), they will think ‘even if we have to suffer, it is not because of anything other than our own previous sins’, could you do the same towards weak-hearted persons who would become weaker in their faith?” \[AzhwAr says\] Did you not sustain me by showing the beauty of your reclining posture in thiruppuLingudi as said in thirumAlai 23 “*kidandhadhOr kidakkai*” (the beautiful resting posture), the beauty of your sitting posture in varaguNamangai as said in thiruvAimozhi 6.7.6 “*pirAn irundhamai kAttinIr*” (you showed the merciful presence of our benefactor) and the beauty of your standing posture in SrIvaikuNtam as said in periya thirumozhi 6.9.8 “*nilaiyAra ninRAn*” (he stood firmly)?
+- *theLindha en sindha agam kazhiyAdhE* – To not move away saying “ayOgya” (unqualified). After bringing clarity in my mind in thiruvAimozhi 8.8 “*kaNgaL sivandhu*“, you remained eternally with me to retain that clarity in me.
+- *ennai ALvAy* – You made me survive by thinking upon your qualities instead of letting me leave saying “I am unqualified” or finishing myself in sorrow of separation.
+- *enakku aruLi* – After stopping me from moving away, if you also did not give me life, how can I sustain myself?
+- *naLirndha …* – The quality of Seela which cools down the one who meditated upon such quality. The auspicious quality of “fulfilling the desire of AzhwAr“.
+- *ulagam mUnRu udan viyappa* – To the enjoyment and amazement of everyone who is ignorant and who is intelligent.
+- *nAngaL …* – Not only we are amazed, but to have us emotionally charged. AzhwAr does not have time for amazement \[he is emotionally charged to dance already\]
+- *paLingu nIr mugilin pavaLampOl kanivAy sivappa* – The reddishness in his divine lips resemble a coral creeper spreading out on an attractive cloud filled with pure water. This is emperumAn‘s smile on seeing AzhwAr’s dance.
+- *nI kANavArAyE* – You should come in front of me to let me see you. This is how his dance is. The way he walks placing step by step, resembles the dance of an expert dancer. Once namperumAL (SrIranganAtha) invited piLLai azhagiya maNavALa araiyar and told him “I will walk here; you dance matching my steps” and araiyar replied to that saying “thampirAnE (Oh lord)! Can I dance matching your steps? periyAzhwAr thirumozhi 3.6.4 ‘*kAnagam padi ulAvi ulAvi*‘ (walking around the forest) … – as they heard your highness’ divine flute music, they stopped their songs; they stopped their expert dance on seeing your natural walk; can I compete with you in dance with these inferior limbs?”
+</details>
 </details>
 </details>

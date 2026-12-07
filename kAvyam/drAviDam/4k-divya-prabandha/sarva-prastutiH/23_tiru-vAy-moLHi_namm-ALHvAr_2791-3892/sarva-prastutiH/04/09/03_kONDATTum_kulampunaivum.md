@@ -1,7 +1,6 @@
 +++
 title = "०३ कॊण्डाट्टुम् कुलम्पुनैवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१३ - ०३</summary>
 
 कॊण्डाट्टुम् कुलम्बुऩैवुम्  
@@ -18,7 +17,7 @@ title = "०३ कॊण्डाट्टुम् कुलम्पुनै
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्लाध्यतां कुलारोपं ज्ञातीन् बन्धून् प्राप्तनिधिम्, षट्पद-व्याप्त-पुष्प-केशां गृहं हित्वा प्राण-त्यागम् । दृष्ट्वा न [[मषितुं|मर्षितुं]] शक्नोमि लोक-स्वभावं समुद्र-वर्ण ! दासम्, प्राग् इव अविचार्य त्वच्चरण-समीपम् आहूय दास्यं स्वीकुरु ॥ ३ ॥
 </details>
@@ -39,7 +38,7 @@ Call me and make me join your feet so I may serve you:
 हब्बहुण्णिमॆगळन्नु नडॆसि, मनॆ तुम्ब्क जनर जॊतॆयल्लि सन्तोषदिन्द कालकळॆयुवुदु, कुलवु नडॆसुव जम्बद कूटगळन्नु एर्पडिसुवुदु, दायादिगळु, बन्धुगळु, अपारवाद ऐश्वर्य, दुम्बिगळु तुम्बिरुव हूविन तलॆगूदलिनवळु, मनॆ, नाशवागुवुदु, असुनीगुवुदु – ई लोकद स्वभाववन्नु कण्डु सहिसलारॆ, कडलवण्णने, ई दासनन्नुइष्टु दिनगळ हागॆ कडॆगणिसदॆ, करॆसिकॊण्डु, सेवॆयन्नु स्वीकरिसु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लाघां श्लाध्य-कुलाभिमानम् अधिकं ज्ञात्याप्त-[[वगं|वर्गं]] धनं
 [[भङ्गापूर्ण माढ्य|??]]-केश-युवतीः सद्-धाम हित्वा [[मूर्तिम्|मृतिम्]] ।
@@ -138,13 +137,13 @@ But leaving them all behind, life suddenly departs.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 आभिजात्यादिषु सर्वेषु सत्सु, अस्य नाश-प्रकारं दृष्ट्वा न [[मषितु|मर्षितुं]] शक्नोमि दुःख-गन्ध-रहितयोस् त्वच्चरणयोर् दास्यं [[स्वीकुवित्याह|स्वीकुर्व् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 श्लाध्यताम् - पूर्वम् "अमुकः" इति ज्ञातुम् अशक्यो ऽवस्तु-भूतः कश्चनात्पं जीवनं प्राप्तश् चेत्, "प्रधानः" इतिवद् वदेयुः । "अभ्यसितु भाग्यवन्तः[^9_3_1]" इति खलु स्वेषां श्लाघ्यो विषयः । कुलारोपम् - यदा जीवनं प्राप्तस् तदा प्रभृति अस्यैक कुलवत्त्वम् आरोप्य वदेयुः । ज्ञातीन् - "तदीयाः" (रा॰ आ॰ ६.१६) इत्य् एतेषां बन्धवो बहिर् एव । पूर्वम् "अनेन सह अस्माकं किंचित्-सम्बन्धाभिधानम् अतीव लाघवम्" इति [[जो|ये]] गताः, अस्य जीवन-प्राप्त्यनन्तरं सम्बन्धं वदन्त आगत्योपगच्छेयुः । बन्धून् - पूर्वम् "अनेन सम्बन्ध-करणं नानुरूपम्, स्वरूप-हानिः" इति स्थिताः, इदानीम् "कश्चन सम्बन्धो ऽनेन कर्तुं शक्यः किम्" इत्यादरेणोपरि पतेयुः । प्राप्तनिधिम् - चिताभावे ऽपि शुष्क-पत्राणि संघी-भूतानीव श्रेष्ठ-निधिर् आगतः, स्वाधीनो भवेत्, तस्य व्ययोपायादर्शनात् किं कर्तव्यतामूढस् तस्य व्ययेन एकाम् स्त्रियं स्वीकुर्यात् । सा च - षट्पद-व्याप्त-पुष्प-केशा जाता । अस्या रुचि भृङ्ग[^9_3_3] एव भुञ्जीत स्वयं भोक्तुं न शक्नोति । भोग-योग्यता-शून्ये वयसि किल स्वीकुर्यात् । "मत्स्य-सदृश-नयना महती सम्पद् समीचीन-पुत्रा उत्कृष्टा माता पितरश् चैतत् सर्वम् एक विषयः किल स्वस्य । गृहं हित्वा - तस्याः स्वस्य चैकान्ते भोगार्थम्, स्व-शक्त्य्-अनुगुणं सर्वं स्थलं क्रीत्वा बहु-स्थलतया गृहं [[विरयेत्|विरचयेत्]] । प्राण-त्यागम् - एतेषु सर्वेष्व् अनन्यथा-भूत-लक्ष्मसु एतां कात्स्न्येन दत्त्वा, एवं मनोरथं कृतवान् स्वयं नश्येत् । दृष्ट्वा न मर्षितुं शक्नोमि लोक-स्वभावम् - एतादृशी लोक-यात्रा मया न सह्यते । समुद्र-वर्ण - एतल्-लोक-यात्रा-प्रकारम् अन्तरानुभव-योग्यो ऽपि कश्चन प्रकारो ऽस्ति । एतद्-दुःखानुसन्धान-जन्य-क्लेश-निवृत्तये श्रम-हरं तव विग्रहं प्रदर्शय । दासं प्राग् इव अविचार्य - "असत्ये स्थिते ज्ञाने" (तिरुवि॰ १) "एतादृशम् अवद्यम् इतः परं वयं न प्राप्नुमः" इत्य् एतावान्-मात्रं मां न [[चिंतय|चिन्तय]] । इतर-विषयाणां दोष-दर्शनं कृत्वोक्तितुल्या न, किन्तु भगवद्-विषये ऽवगाह्योच्यते । चित्ताल्कोण्डान् "अस्य त्व् इदं स्थिर-मुसलीवत् ५ कार्यं खलु" इति न स्थातव्यम् इत्य् अवदद् इति श्रुतम् । यद्-वा पूर्वं त्वाम् अहम् विश्लिष्याक्रोशं कृतवान् इत्य् एतावन्-मात्रं न विचारणीयं परानर्थम् अवलोक्य क्रियमाणम् आक्रोशम् । त्वद्-इत्यादि - त्वच्चरणयोर् आहूय
 
@@ -162,7 +161,7 @@ But leaving them all behind, life suddenly departs.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सत्कुलीनता आदि के रहते हुए भी, लोगों के नाश होते देखकर मैं सहन नहीं कर सकता; अतः आप अपने दुःखलेश रहित अपने श्रीचरणों की सेवा स्वीकार करें; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -227,5 +226,90 @@ But leaving them all behind, life suddenly departs.
 \(i\) The Ācāryas who have delved deep into the śāstras and acquired a keen insight of Vedanta, the spiritual domain, are no less keen in their observation of the mechanics of the mundane world, as revealed by the commentary on this song. A fellow who was nobody till yesterday, suddenly comes by a few chips and gets boosted by people around, waiting for a suitable opportunity to grab from him. The fellow of obscure origin and humble parentage, having risen to fortune, becomes vain and starts masquerading as one of high descent, under the cloak of his new-found wealth. Relations who would not acknowledge him earlier, throng round him now and openly parade their kinship with him. Fathers who would not even look at him and much less consider him as eligible for the hand of their daughters, now vie with each other in netting him. Our hero who has now amassed money which generally accumulates like the dried leaves dropped from the trees during autumn, also thinks it worthwhile to marry, although he is well beyond the borders of youth. The poor girl, his partner, still in her teens, falls an easy prey to the prying eyes of the greedy youngsters around. The home is jolly well there, built by our hero for him and his wife to live in privacy, but, leaving all these behind, he gives up his ghost one day all of a sudden. Oh, how pathetic! The Āḻvār doesn’t want to stay in this abode any more, watching such harrowing scenes.
 
 \(ii\) *Think not of this vassal as before*. As one Ciṟṟāḷkoṇṭār would put it, the Saint wants the Lord to note that his present appeal is not on a par with his earlier ones, being the offshoot of his mental agony over the calamitous ways of the world and the Lord should not, therefore, ignore his call even as people are prone to ignore the continual tittle-tattles of the newt (wall-lizard).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram, AzhwAr says “Even while entities are having high birth etc, I am unable to tolerate seeing their death; please accept me at your divine feet and engage me in your service so that I won’t have to meditate upon these sufferings”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNdAttum – due to having wealth, the praises done by the \[people of the\] world  
+kulam punaivum – pride of being born in high family heritage (which was not there, but assumed)  
+thamar – the paternal relatives (who arrived seeing the wealth)  
+uRRAr – other relatives
+
+(and the cause for that)  
+vizhu nidhiyum – the glorious wealth
+
+(acquired, due to having such wealth)  
+vaNdu Ar pU kuzhalALum – the enjoyable damsel who is having hair-locks, filled with beetles.  
+manai – the distinguished residence which is where the damsel is enjoyed  
+ozhiya – while all these remain  
+uyir mAydhal – losing one’s life  
+ulagiyaRkai – this worldly nature  
+kaNdu – seeing  
+ARREn – I am unable to tolerate;  
+kadal vaNNA – Oh one who is having ocean-like boundless physical beauty!  
+adiyEnai – me who became enslaved to you (losing to your beauty)  
+paNdE pOl – like previously (when I called for you in separation)  
+karudhAdhu – instead of thinking  
+un adikkE – to exist exclusively for your divine feet  
+kUvi – invite  
+paNi koL – mercifully accept my service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While \[worldly people have\] glorious wealth, and due to having such wealth, are praised by the world,the pride of being born in high family heritage, the enjoyable damsel who is having hair-locks filled with beetles \[coming to drink the honey in hair-locks\], the distinguished residence which is where the damsel is enjoyed etc, remain, one loses one’s life – such is the nature of this world and I am unable to tolerate seeing it. Oh one who is having ocean-like boundless physical beauty! Instead of thinking about me like previously, you invite me to exist exclusively for your divine feet and mercifully accept my service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdAttum* – Previously one would be a nobody, but after acquiring little bit of wealth, he would be known as “*mudhaliyAr*” (master). AzhwArs only glorify as said in thiruvAimozhi 3.7.1 “*payilum thiruvadaiyAr*” (those who have the wealth of being together with emperumAn eternally).
+- *kulam punaivum* – Once he acquired some wealth, others will praise him as if he was born in a great family heritage.
+- *thamar* – For such people, their blood relatives would be others \[not those who are interested in bhagavAn\]. Previously \[before acquiring wealth\], those who considered identifying him to be a relative as lowly, would now claim close relationship.
+- *uRRAr* – Previously those who said as in “It is not worthy to have a relationship \[like marital engagement between sons/daughters\] with him; it will be an insult for us” are now saying “It would be nice to have some relationship with him” and are eagerly approaching him.
+- *vizhu nidhiyum …* – Just like dry leaves will accumulate without anyone realising, he will acquire some great wealth; not knowing how to spend such wealth, he will use that to attract a damsel towards him without knowing what he is doing. She is explained as – *vaNdAr pUm kuzhalAL*. Her \[hair’s\] freshness will be enjoyed by the beetles and not him. He accepts at an \[old\] age when he is no longer fit to enjoy her. \[But\] for AzhwAr, every enjoyment is emperumAn only as said in thiruvAimozhi 5.1.8 “*sElEy kaNNiyarum perum selvamum nan makkaLum mElAth thAy thandhaiyarum*” (beautiful fish-eyed girls, great wealth, good children, praiseworthy parents).
+- *manai ozhiya* – To enjoy along with her, he will build with great efforts, multi-storeyed building in his land.
+- *uyir mAydhal* – While all of these remain, and eagerly waiting to enjoy her, he will suddenly die.
+- *kaNdu ARREn ulagiyaRkai* – I cannot tolerate such activities of the world.
+- *kadal vaNNA* – There is a form which can be enjoyed which is different from this worldly sufferings. Mercifully show your invigorating form to eliminate the stress of meditating upon their suffering.
+- *adiyEnaip paNdE pOl karudhAdhu* – Don’t consider about me in your divine heart as seen before in thiruviruththam 1 “*poyn ninRa gyAnam*” – there I only looked at the faults of myself in this samsAram (material realm) and said “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly nature anymore). But now, I am saying this after being fully engaged in bhagavath vishayam (matters related to emperumAn). siRRAL koNdAr (a SrIvaishNava) said “emperumAn cannot remain indifferent towards AzhwAr who keeps repeating the same thing \[requesting to accept him in paramapadham\] like a lizard which keeps making the same noise”. Alternative explanation – Previously I requested to be freed from this samsAram only seeing my own suffering and now I am requesting based on the suffering of others.
+- *un* … – You should invite me at your divine feet and engage me in kainkaryam. Even after reaching your divine feet, only if I am engaged in kainkaryam, will I remain there without returning; this being the case, you should engage me in eternal service.
+- *kUyp paNi koLLE* – Like saying “Give some food and engage in work” \[AzhwAr is saying “invite me and engage me in kainkaryam”\].
+</details>
 </details>
 </details>

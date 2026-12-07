@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎनदावियुळ् कलन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२६ - ०४</summary>
 
 ऎऩतावियुळ्गलन्दबॆरु नल्लुदविक्कैम्माऱु,  
@@ -34,7 +33,7 @@ You gave me life and you took it as your own:
 नन्न आत्मद ऒळगॆ सेरिकॊण्डिरुव महोपकारक्कॆ प्रत्युपकारवागि, नन्न आत्मवन्ने निनगॆ अर्पण मादि मुगिसुत्तेनॆ. इन्नु नन्निन्द हिन्दक्कॆ पडॆदुकॊळ्ळबेकु ऎन्नुवुदु बेरॆ एनादरू इदॆये? नन्न आत्मनु नीने. एळुलोकगळन्नुण्डवनाद नन्न स्वामिये, नन्न आत्म यारु? नानु यारु? सृष्टिसिद नीने स्वीकरिसिकॊण्डवनल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आत्माश्लेष-महोपकार-विषये तुभ्यं चिकीर्षुः प्रति
 प्रादां मे भवते तम् एव तद् इदं भूयात् पुनर् नान्यथा ।
@@ -239,5 +238,116 @@ You are the Giver great, the Soul of my soul.
 For all the good done to him by the Lord, the Āḻvār wanted to recompense Him and so, he offered his soul to the Lord, adding, with extra gusto, that it was a firm offer from which he would not recant. A little introspection, however, made him realise that there is hardly anything which does not belong to God and there is, therefore, no question of surrendering the soul to the Lord to whom it rightly belongs. What is it that is being surrendered and whose was it before the surrender? To surrender to the Lord that which already belongs to Him would be tantamount to the assumption of an ill-conceived right of ownership of the thing surrendered, in derogation of the divine right of ownership.
 
 These very sentiments were echoed by Saint Yāmuna in ślokas 52 and 53 of ‘Stotra Ratna’ (hymnal gems). Well, the dilemma in which Saint Nammāḻvār and Saint Yāmunācārya were caught up, is bound to present itself to every one of us, as long as we live in this abode. Scared by the horrors of earthly existence, one is tempted to surrender one’s soul to the Lord, as if it is one’s own and could be bartered away in this manner, and. then the correction follows, based on the realisation of one’s essential nature and the inter-relationship between Man and God. Surrendering oneself unto the keeping of the Lord, with the full awareness and awakening of one’s essential nature (svarūpa), as the Lord’s own, solely dependent on Him, stands, however, on a different footing.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩतावियुळ् कलन्त पॆरुनल्लुतविक् कैम्माऱु  
+ऎऩतावितन्तॊऴिन्तेऩ् इऩिमीळ्वतॆऩ्पतुण्टे  
+ऎऩतावि यावियुम् नी पॊऴिलेऴुमुण्ट ऎन्ताय्  
+ऎऩतावि यार्? याऩार्? तन्त नी कॊण्टाक्किऩैये.  
+
+enadu AviyuL kalanda peru nal udavik kaimmARu enadu Avi tandu ozhindEn ini mILvadu enbadu uNDE?
+
+enadu Avi Aviyum nI pozhil Ezhum uNDa endAi!
+
+enadu Avi yAr? yAnAr? tanda nI koNDu AkkinaiyE.
+
+pozhil Ezhum uNDa endAi! enadu AviyuL kalanda peru nal udavik kaimmARu enadu Avi tandu ozhindEn; ini mILvadu enbadu uNDE? enadu Avi Aviyum nI; enadu Avi yAr? yAn Ar? tanda nI koNDu AkkinaiyE – Oh Lord, who swallowed all the seven worlds and kept them in Your stomach! To reciprocate for the great help You rendered to me by mixing with my soul, I have surrendered my soul to You. Now that this has happened, there is no question of its ever returning back to its original state. You are the Soul of my soul also. But then again, who am I to surrender Your belonging to You? What is the true nature of this soul that has been surrendered to You, and what is the true [[P41]] nature of me who is surrendering it to You? You are making me give Your property back to You now with the realization of 'aham te' - 'This AtmA belong to You', compared to what I have been thinking erroneously all along - 'aham me' - This AtmA belongs to me. SvAmi deshikan summarises the gist of this pAsuram as 'sva Atma nyAsa arha kR^ityam' - enadu Avi tandu ozhindEn - He develops us to a stage where we offer our souls to Him for eternal kai'nkaryam. He makes us realize He is our Master and we are His eternal servants, creates a desire in us for eternal kai'nkaryam to Him, and develops us to the stage where we surrender ourselves to Him unconditionally with the desire to do nitya kai'nkaryam (eternal service) to Him. The 'mixing' with the soul that AzhvAr is referring to the state where one does not have to be born again in this world and go through the cycle of birth and death. Note the use of the words 'peru nal udavi' - extremely great help. 'enadu Avi tandu ozhindEn' is bhara samarpaNam - surrender of the self - sharaNAgati; in other words, realizing the eternal state of servitutde to Him as long as this soul exists, and offering it as such to Him - which is forever. shrImad ANDavan gives the brief summary - 'Atma samarpaNam seidu, AtmA ennuDaiyadalla, avanuDaiya vastuvai avan koDutta buddhiyAl avanE koDukkum paDi seidu avanE svIkarittuk koNDAn enRu ninaikka vENum. idudAn seiyya aDuppadu' - One should do bhara samarpaNam - surrender the soul to His eternal kainkaryam - with the full realization that BhagavAn Himself is making us surrender the soul that belongs to Him, by giving us the ability to realize that, and making us offer it to Him, and He is accepting the offering of His own property. This is the only proper thing to do."
+
+PiLLAn also gives the same interpretation - "paNDE unakku sheShamAi irrukiRa ivvAtmAvai nI koNDaruLinAi ittainai" - (By making me offer my soul to You), You are just accepting the soul that has always been subservient to You.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram – AzhwAr being unable to return emperumAn‘s favour, becomes perplexed.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says he cannot return emperumAn‘s favours.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr recollects emperumAn‘s favour which he mentioned in “*vaiththAyAl*” and becomes perplexed. When asked “Can you not submit something you own and be satisfied?” he agrees and submits his own self but then repents for doing so.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pozhil Ezhum – all worlds  
+uNda – (while being destroyed during praLayam (annihilation)) placed in your stomach and protected them  
+endhAy – Oh lord/master!  
+enadhAvi uL – inside my AthmA (which is to be rejected due its fallen nature)  
+kalandha – mixed seamlessly (like water mixing with water)  
+peru – (considering that as his benefit) huge  
+nal – good (since its nirhEthukam – without any effort from AzhwAr)  
+udhavi – for the favour  
+kaimmARu – as return of favour  
+enadhAvi – my AthmA  
+thandhu ozhindhEn – submitted (to you)  
+ini – now  
+mILvadhu – (for that) return  
+uNdE – is not there
+
+When analysing deeper,  
+enadhu Aviyum – for my AthmA (soul)  
+Avi – AthmA  
+nI – you
+
+Thus,  
+enadhu Avi Ar? – the actions of AthmA (which is submitted) are not under my control  
+yAn Ar – the doership of mine (who is submitting) is not under my control  
+thandha – one who created (the existence of this AthmA which has the ability to give, act etc)  
+nI – you only  
+koNdAkkinAy – subsequently accepted
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who placed all worlds (while being destroyed during praLayam (annihilation)) in your stomach and protected them! You mixed seamlessly inside my AthmA (which is to be rejected due to its fallen nature) and did huge good favour; as a return for such favour, I submitted my self unto you which cannot be revoked; on analysing deeper, you are my soul (AthmA‘s AthmA), neither the actions of the AthmA (that is submitted) and nor the doership of the AthmA that is submitting is under my control; (really) you (who) created (the existence of this AthmA which has the ability to give, act etc) have subsequently accepted this AthmA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enadhu Avi uL kalandha* – You have entered into me (AthmA) who has toiled in this samsAram since time immemorial.
+- *enadhu Avi* – (like saying “my AthmA” with much shame) showing an example – Like vaSishta (great sage) entering chaNdALa’s (outcast) place. AzhwAr always considers himself as highlighted in thiruvAimozhi 3.3.4 “*nIchanEn*” (I am the most fallen).
+- *uL kalandha* – Not just bestowing enjoyment and liberation for my AthmA; as highlighted in first pAsuram “*ellAm thanuLLE kalandhozhindhOm*“, uniting/bonding fully with me.
+- *udhavi*, *nal udhavi*, *peru nal udhavi* – udhavi – favouring; nal udhavi – favouring without any effort from AzhwAr, peru nal udhavi – favouring others as if it is a favour for oneself. *kaimmARu* – *prathyupakAram* – in return for such huge favour.
+- *enadhu Avi thandhu ozhindhEn* – I submitted my self under the lotus feet of your highness.
+
+bhagavAn asks “For how many baths (days), this will last?”
+
+- *ini mILvadhu enbadhu uNdE* – Given it as *sadhyO dhaSAham* – those 10 days completed too; When selling goods, the seller would say you can return the product within 10 days from the date of purchase, but not after that. AzhwAr saying even those 10 days are gone now – so there is no option for revoking his submission.
+
+bhagavAn says “Good! Now, you analyse and see whose you have submitted and to whom”. When AzhwAr analyses it, he realises that he has submitted something to bhagavAn, which is already owned by bhagavAn.
+
+- *enadhu Aviyum nI* – you are the in-dwelling super soul of my soul too. We have considered the AthmA as ours for long (since time immemorial), though it is already owned by bhagavAn. Today, we submitted that to him. What would emperumAn, who is omniscient, think about this act of ours? Once realising emperumAn‘s reaction, AzhwAr feels ashamed of his submission. If we don’t perform AthmasamarpaNam (submitting oneself), that will lead to *sarva mukthi prasangam* (everyone irrespective of surrendering or not, should have become liberated); but if we submit ourselves to him, that would mean that we offered something which is already owned by him; so, what is to done? When perplexed one should submit oneself; but when one acquires clarity, one cannot be satisfied that “I have offered myself”; ALavandhAr too said in sthOthra rathnam SlOkams 52 and 53 “… *mayA samarpitha: , … athavA kinnu samarpayAmi thE*” (I have offered myself, (After knowing that everything is yours) what can I offer to you?) \[In arumpadham, there is detailed explanation for this section, since this is a very in-depth principle to understand\].
+- *pozhil Ezhum uNda endhAy* – should we have to say this based on your natural lordship over everyone? Is it not sufficient to say you are the lord of everyone since you have protected everyone by placing everyone in your stomach during annihilation?
+- *endhAy* – Just like you protected the world during annihilation, you bonded with me and protected me from destruction due to separation from you
+- *enadhu Avi Ar? yAn Ar?* – Who owns the entity that is being submitted? Who owns the submitter?  How can I say “I have submitted my AthmA (when it is really not owned by me)”?
+- *thandha nI koNdu AkkinaiyE* – you who first created the AthmA, accepted it too. How can AthmA be created when it is eternal? It is because of his eternal desire that the AthmAs are eternally existing as explained by kUraththAzhwAn in SrIvaikuNta sthavam 36 “*ichchAtha Eva viSvapadhArthasaththA…*” (the creation of all entities is based on your vow/desire).
+</details>
 </details>
 </details>

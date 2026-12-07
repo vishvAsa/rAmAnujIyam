@@ -1,10 +1,38 @@
 +++
 title = "+०१ उयर् वऱ - परत्वम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं - प्रवेशः) (यान्त्रिक-पाठः)</summary>
+
+[[श्रीर्मा कर्नसिंहार-|श्रीमान् कल्कि-नृसिंहार्यः]] [[प्रतिवादि भय ।|प्रतिवादि-भयङ्करः]]  
+[[सहस्राधाव्याख्यानं|सहस्र-गाथा-व्याख्यानं]] [[कुर्व कर्णाटभाषॆया|कुर्वे कर्णाट-भाषया]] ॥
+
+[[चित्र|तत्र]] प्रतिपदार्थस् तु  
+प्रथमं प्रतिपाद्यते ।  
+[[सहस्रगाधारत्ना वाख्या|सहस्र-गाथा-रत्नावल्या]]  
+व्याख्या ततः परम् ॥
+
+[[अनरं|अनन्तरं]] च [[कर्णाटा|कर्णाट-??]]  
+[[तात्सर मुच्यते|तात्पर्यम् उच्यते]] ।  
+एवं त्रि-विधम् [[अप्प|अप्य् एतल्]]  
+लोकानाम् उपकारकम् ॥
+
+[[कर्णाटमण्णले७ाद|कर्णाट-मण्डले ??]]  
+द्राविडज्ञा विशेषतः ।  
+दुर्लभा एव ! सर्वेषां  
+व्याख्येयम् उपकारिणी ॥
+
+[[सन्न सृहृदयास्क प्ररुषा रमणी गणा|सन्तु सुहृदयाश् चात्र पुरुषा रमणी-गणाः]] ।  
+गुणज्ञा [[मनु|ननु]] भक्ता इत्य्  
+उद्यमो ऽयं हरेर् [[मनु|मम]] ॥
+
+[[शठारेर्नयिकां हि नम्मग|शठारेर् नायिका-??]] प्रकाश्यते ।  
+शृङ्गार-रस-सारज्ञाः  
+[[सन्नु लोका नुम प्रिया|सन्तु लोका मम प्रियाः]] ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 श्रियः पतिं श्री-शठ-जित् स्व-योगाद्  
 यथा-तथत्वाद् **अनुभूय** चास्य ।  
@@ -12,7 +40,7 @@ title = "+०१ उयर् वऱ - परत्वम्"
 [[प्रेण्णाऽस्य|प्रेम्णाऽस्य]] दास्ये स्व-मनो **ऽनुशास्ति** ॥ १
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - अनुष्टुप्
 </details>
@@ -23,6 +51,41 @@ title = "+०१ उयर् वऱ - परत्वम्"
 स्वायत्ताशेष-सत्ता-स्थिति-यतन-भिदा-वैभवाद् वैश्व-रूप्यात् ।  
 त्र्य्-अक्ष--ब्रह्मात्म-**भावात्**, सद्--अ-सद्-अवगतेः सर्व-तत्त्वेषु **पूर्तेः**  
 **पश्यन्** योगी परं तत्-पद-कमल-नताव् **अन्वशाद्** आत्म-चित्तम् ॥ (1-1) 11
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P55]] TiruvAimozhi 1.1 Having completed the avatArikA in the first ten Sloka-s, svAmi DeSikan now starts the description of the guNa-s sung by NammAzhvAr in each pASuram of tiruvAimozhi.
+
+It may be recalled that the emphasis of the first Satakam (group of 100) is the guNa of sevyatvam – One who is worthy of being surrendered to. Sloka-s 11 to 22 are devoted to describing the hundred guNa-s that are contained in the 100 pASuram-s of this first Satakam. Sloka 11 contains the description of the ten guNa-s that are the principal subject of the first tiruvAimozhi (tiruvAimozhi 1.1), of the first Satakam, consisting of the first ten pASuram-s. Similarly, Sloka 12 describes the ten guNa-s sung in the ten pASuram-s of tiruvAimozhi 1.2, and so on. In general, one Slokam is dedicated to each tiruvAimozhi; however, there are exceptions, and in some cases, svAmi DeSikan dedicates more than one Slokam to a given tiruvAimozhi. In the case of the first Satakam, there are 12 Sloka-s dedicated for describing the guNa-s sung in the ten tiruvAimozhi-s.
+
+[[P56]] 'He is worthy of being surrendered to'
+
+[[P57]] tiruvAimozhi 1.1 - uyarvaRa uyarnalam
+
+निस्-सीम-उद्यद्-गुणत्वात् (1.1.1) अमित-रसतया (1.1.2)  
+अनन्त-लीलास्पदत्वात् (1.1.3)  
+स्वायत्ताशेष-सत्ता-स्थिति-यतनभिदावैभवात् (1.1.4 to 1.1.6) वैश्व-रूप्यात् (1.1.7) ।  
+त्रयक्ष-ब्रह्मात्व-भावात् (1.1.8) सदसदवगतेः (1.1.9) सर्व-तत्त्वेषु-पूर्तेः (1.1.10)  
+पश्यन् योगी परं (1.1.) तत्-पद-कमलनतौ अन्वशात्-आत्म-चित्तम्॥  
+
+nis-sIma-udyad-guNatvAt (1.1.1) amita-rasatayA (1.1.2)
+
+ananata-leelAspadatvAt (1.1.3)
+
+svayattAsesha-sattA-sthiti-yatanabhidAvaibhavAt (1.1.4 to 1.1.6)
+
+vaiSva-rUpyAt । (1.1.7)  
+
+tRyaksha-brahmAtva-bhAvAt (1.1.8) sadsadavagateh (1.1.9)
+
+sarva-tattveshu-pUrteh (1.1.10)
+
+paSyan yogi param (1.1) tat-pada-kamalanatau anvaSat-Atma-cittam ॥  
+
+paratvam is the guNa chosen at the daSakam level for tiruvAimozhi 1.1 by svAmi DeSikan. This is found in the 4th pAda (last line) of Slokam 11 (paSyan yogi param tat) The ten guNa-s identified for pASuram-s 1.1.1 to 1.1.10, that are the subject of the current Sloka, are those that are identified by svAmi DeSikan as supporting the guNa of paratvam at the daSakam level.
+
+This concludes the ten guNa-s of the first tiruvAimozhi 1.1, and these ten guNa-s go to support and illustrate His parattvam or Supremacy, that is the guNa sung in this first tiruvAimozhi.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -40,7 +103,7 @@ title = "+०१ उयर् वऱ - परत्वम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P212]]
 
@@ -260,5 +323,104 @@ And in the above context, Lakṣmaṇa merely adduced yet another consideration 
 The philosophy of ‘Tattva’ (truth), ‘Hita’ (Path) and ‘Puruṣārtha’(goal), elucidated in this work, is presented in a summarised form, in the opening stanza itself, by indicating that ‘Tirumāl’ (Mahāviṣṇu) is the Supreme Lord, worshipping His lustrous feet, the Supreme path, and attainment of those very feet, through His redemptive grace, the highest goal. What a grand start, going straight to the subject on hand! Of the five-fold manifestations of God, namely, ‘Para’, Vyūha’, ‘Vibhava’, ‘Antaryāmi’ and Arcā this decad deals with the ‘Para’ or the transcendental Form of the Lord and the cognate activities.[^sm_01_01_4]
 
 [^sm_01_01_4]:  Actually, the first two decads of this great work embrace all that has been said in all the four cantos of the ‘Brahma Sūtras’, (the Mīmāṃsaka Śāstra [mīmāṃsāśāstra], already referred to in the Introduction), elucidated in Śrī Rāmānuja’s Śrī Bhāṣya. The first six songs of the first decad cover the first Adhyāya of the Brahma sūtras, the next five songs of that decad convey the contents of the second Adhyāya of the Sūtras, the first eight songs of the second decad (Viṭumiṉ) embrace the third Adhyāya of the sūtras and the next three songs of that decad summarise the fourth and the last canto of the Sūtras. Again, decads three to hundred of Tiruvāymoḻi only elaborate what is already set out in the first two decads.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srIman nArAyaNan and nammAzhwAr
+
+**Highlights from nanjIyar‘s introduction**
+
+Note: This section is seen at the end of nanjIyar‘s overall introduction.
+
+In the first thiruvAimozhi (decad), nammAzhwAr by the divine mercy of emperumAn fully visualizes bhagavAn as the complete personality (in svarUpam (true nature), rUpam (forms), guNam (auspicious qualities), vibhUthi (wealth)), sarvEswaran (the controller of every one), sriya:pathi (the divine consort of srI mahAlakshmi) and the one who is revealed through vEdham which is glorified as apaurushEyam (not written by an individual) and most authentic scripture. Having experienced that, being overwhelmed with bliss out of that experience, he speaks about the same and instructs his heart/mind to serve the lotus feet of such glorious bhagavAn.
+
+Just like a person who first sees (researches) an ocean will subsequently analyse each wave, gem that is found in the ocean etc which are found in the ocean, AzhwAr enjoys those qualities which are collectively mentioned in the first decad in a more detailed manner in the subsequent decads. AzhwAr is not the first one to follow this method – vAlmIki, vyAsa et al, who are the authors of srI rAmAyaNam, mahAbhAratham, etc., respectively have also pursued this approach of first explaining something in short and subsequently in great detail.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Note: This section is seen at the end of vAdhi kEsari azhagiya maNavALa jIyar‘s overall introduction.
+
+nammAzhwAr highlights the supremacy of bhagavAn in this first thiruvAimozhi (decad).
+
+- In the 1st pAsuram (verse), bhagavAn’s vilakshaNa guNam (unique qualities), vibhUthi (wealth) and vigraha yOgam (divine forms) are explained.
+- In the 2nd pAsuram, bhagavAn‘s vilakshaNa svarUpam (unique nature) on which the previously explained aspects are anchored/resting is explained.
+- In the 3nd pAsuram, his endless relationship with this material world is explained.
+- In the next 3 pAsurams  it is explained that – all sentients and insentients which are within this material world, wholly depend on bhagavAn for their nature, existence, actions etc.
+- In the 4th  pAsuram it is explained that all entities are by nature dependent on bhagavAn per sAmAnAdhikaraNyam (sarIra/sarIri bhAvam – everything having bhagavAn as the common substratum).
+- In the 5th pAsuram, it is because of vaiyadhikaraNyam (being distinct from everything else) he protects everyone by supporting existence of each entity is explained.
+- In the 6th pAsuram, again per sAmAnAdhikaraNyam he controls all actions of all entities.
+- In the 7th pAsuram, the sarIra-Athma sambhandham is explained.
+- In the 8th pAsuram, it is explained that there is no other Iswara (controller) than bhagavAn himself.
+- In the 9th pAsuram, concepts which are explained by avaidhikas (ones who do not accept vEdham as authority) are refuted clearly.
+- In the 10th pAsuram, bhagavAn‘s vyApakathvam (omnipresence) is explained.
+- In the 11th pAsuram, bhagavAn being the master of everyone/everything is explained to establish his supremacy over everything else.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Note: This section is seen at the end of periyavAchchAn piLLai‘s overall introduction.
+
+In addition to what is explained by nanjIyar, periyavAchchAn piLLai also highlights some beautiful aspects.
+
+He highlights the meaning of the first pAsuram of thiruvAimozhi nicely. That is “bhagavAn who is opposite to all defects and the abode of all auspicious qualities, having divine form which manifests such divine qualities, being the master of srI mahAlakshmi, being the master of nithyasUris who enjoy these wonderful aspects of his in paramapadham, out of his unlimited mercy, ignoring my defects, out of unconditional grace and great attachment towards me, dispelled my ignorance completely and blessed me with great knowledge and devotion towards him. Thus, I shall now serve his lotus feet and be uplifted”. Saying this, nammAzhwAr attempts to engage in the loving service to emperumAn. From this we can see that, in the beginning of the prabandham itself, the establishment of the object of the glorification (*sudaradi – the glowing lotus feet of emperumAn*) as well as bowing down reverentially (*thozhudhu ezhu*) are present.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+sarvESvaran who is Sriya:pathi is greater than all, the abode of all auspicious qualities, has divine forms, is the leader of the two worlds SrIvaikuNtam and samsAram, is fully revealed by vEdham, is pervading everywhere, is controlling everyone, is the antharyAmi of all sentient beings  and insentient objects and rules over them. AzhwAr explains these aspects about emperumAn and becomes blissful thinking about emperumAn granting him divine knowledge and devotion in this decad.
+
+This decad is the summary of thiruvAimozhi. First three pAsurams are the summary of this decad. First pAsuram is the summary of the first three pAsurams. First line is the summary of the first pAsuram. This is explained by elders.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सर्वेश्वर जो श्रिय:पति हैं सबसें सर्वश्रेष्ठ हैं, सारें कल्याण गुणों के निवास स्थान हैं, दिव्य रूप के हैं, श्रीवैकुण्ट और संसारम दोनों के नेता हैं, वेदों से प्रकाशित हैं, सर्वव्यापी हैं, सर्व नियन्ता हैं, सारें चेतनों औरअचित वस्तुओँ के अंतर्यामी हैं और उन्पर शासन करतें हैं। आलवार एम्पेरुमान के बारे में इन पहलुओं की व्याख्या करते हैं और इस दशक में उन्हें दिव्य ज्ञान और भक्ति प्रदान करने के बारे में सोचकर आनंदित हो जाते हैं।  
+
+हमारें पूर्वाचार्यों
+
+द्वारा समझाया गया है: यह पदिगम तिरुवाय्मोळी की सारांश है।  इस्की पहली ३ पासुरम इस पदिगम की सारांश हैं, और पहला पासुरम पहले तीन पासुरमो का सारांश हैं। पहले पासुरम का सारांश उसकी पहली पंक्ति है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+च्रिय:पदियाऩ सर्वेच्वरऩ् ऎल्लारैयुम् विड उयर्न्दवऩ्, अऩैत्तुक् कल्याण कुणङ्गळैयुम् उडैयवऩ्, तिरुमेऩियै उडैयवऩ्, श्रीवैगुण्डम् मऱ्ऱुम् संसारम् आगिय इरु उलगङ्गळुक्कुम् तलैवऩ्, वेदत्ताले मुऴुवदुमागक् काट्टप्पट्टवऩ्, ऎल्लाविडत्तिलुम् व्याबित्तिरुप्पवऩ्, ऎल्लारैयुम् नियमिप्पवऩ्, सेदऩर्गळुक्कुम् असेदऩप् पॊरुळ्गळुक्कुम् अन्दर्यामियाय् इरुन्दु अवर्गळै मुऴुवदुमाग आळ्बवऩ् आगिय विषयङ्गळै ऎडुत्तुच् चॊल्लि अप्पडिप्पट्ट ऎम्बॆरुमाऩ् तऩक्कु मयर्वऱ मदिनलम् अरुळियदै निऩैत्तु मगिऴ्गिऱार् इप्पदिगत्तिल्।
+
+तिरुवाय्मॊऴिक्कु इन्दप् पदिगम् सुरुक्कम्। इन्दप् पदिगत्तुक्कु मुदल् मूऩ्ऱु पासुरङ्गळ् सुरुक्कम्। मुदल् मूऩ्ऱु पासुरङ्गळुक्कु मुदल् पासुरम् सुरुक्कम्। मुदल् पासुरत्तुक्कु मुदल् वरि सुरुक्कम् ऎऩ्बर् पॆरियोर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीयः पतियाद सर्वेश्वरने ऎल्लादिक्कू मेलादवनु, सकल कल्याण गुणगळन्नु हॊंदिरुववनु, दैविक रूपगळन्नु हॊंदिरुववनु, वेदगळ मूलक संपूर्णवागि हॊरपडुववनु, ऎल्लॆल्लियू व्यापिसुववनु, ऎल्लरन्नू नियंत्रिसुववनु , ऎल्लदरल्लू( चित् अचित्तुगळल्लि) अंतर्यामियागिद्दुकॊंडु अवुगळन्नु आळुववनु.  
+ई प्रबंधदल्लि आऴ्वार् ऎंपॆरुमानिन ई अंशगळन्नु विवरिसुत्ता, सर्वेश्वरनु तनगॆ दैविक ज्ञान मत्तु भक्तियन्नु अनुग्रहिसिरुवुदन्नु नॆनॆदु आनंदमयवागुत्तारॆ.  
+ई १० पासुरगळु इडी तिरुवाय्मॊऴिय सारांश  
+मॊदल ३ पासुरगळु ई १० पासररगळ सारांश  
+१ने पासुरम् मॊदल मूरु पासुरगळ सारांश  
+१ने पासुरद मॊदल सालु पासुरद सारांश ऎंदु हिरियरु तिळिसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तनियन्लु
+
+अनंत शुभ गुणालकु निलयुडु, दिव्य स्वरूपुडु, उभय विभूतुलकु नायकुडु, वेदमुलचे वॆल्लडि चेयबडिनवाडु, अंतटा व्यापिंचि उन्नवाडु, प्रति ऒक्करिनी नियंत्रिंचुवाडु, चिदचित्तुललो अंत्यरामिगा उंडि वारिनि पालिंचु श्रियः पति अयिन सर्वेश्वरुडु अंदरि कंटे गॊप्पवाडु. ऎंबॆरुमान् गुरिंचिन ई गुणालनु नम्माळ्वारुलु ई पदिगमुलो विवरिस्तू, भगवान् तनकि अनुग्रहिंचिन दिव्यमैन ज्ञान भक्तुलनु तलचुकुंटू आनंदपडुतुन्नानु.
+
+तिरुवाय्मॊळि अंतटिकी सारांशमु वंटिदि ई दशाब्दं. मॊदटि मूडु पाशुरमुलु ई दशाब्दं यॊक्क सारांशं. ई पदिगमुलोनि मॊदटि पाशुरमु मॊदटि मूडु पाशुरमुलकु सारांशमनि, ई पदिगमुलोनि मॊदटि पंक्ति मॊदटि पाशुरमु यॊक्क सारांशमनि मन पॆद्दलचे विवरिंचबडिंदि.
+</details>
 </details>
 </details>

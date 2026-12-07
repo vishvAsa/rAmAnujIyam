@@ -1,7 +1,6 @@
 +++
 title = "११ कुन्रमॆडुत्तपिरान् अडियारॊडुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९६ - ११</summary>
 
 कुन्रमॆडुत्तपिरान् अडियारॊडुम्  
@@ -14,7 +13,7 @@ title = "११ कुन्रमॆडुत्तपिरान् अडि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पर्वतम् उद्धृतवत उपकारकस्य दास्येषु, अन्तर्भूतस्य शठकोपस्य वाग्वृत्तौ । समीचीन-सन्दर्भ एकस्मिन् [[सहस्र े|सहस्रे]] एतत्, जय-प्रदं दशकम् आदृत्याभ्यस्यताम् ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will be successful in all their endeavors.
 वन्नू, तन्दु कॊडुवम. इदु ई हत्तु पद्यगळ फलश्रुतियन्नु हेळुव पद्य. गोवर्धन पर्वतवन्नु ऎत्ति हिडिदु तन्न आश्रितरन्नु रक्षिसिद श्री कृष्ण. आ आश्रितरॊडनॆ ऒन्दागि, भगवद्भत्तर दासरागि निन्त शठगोपनु तन्न मातुगळिन्दले भगवन्तन कैङ्कर्यरूपनागि माडिद हागू अवन लीलॆगळन्नू महिमॆ यन्नू हाडिमालॆयन्तॆ पोणिसिद ऒन्दु साविरपद्यदल्लि ऒन्दाद ई हत्तु पद्यगळ मालिकॆयन्नु अर्थ तिळिदु, कलितु, मत्तॆमत्तॆ हाडुववरिगॆ विजयवू, ऐश्वर्यवू, तनागि ऒलिदु अवरु श्रीमन्त रागुत्तारॆ. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अद्वयुद्धर्तुः|अद्र्य्-उद्धर्तुः]] [[प्रभाश्|प्रभोश्]] श्री-चरण-युग-रतैस् साकम् ऐक्येन नित्यं
 दास्यं प्राप्य स्थितस्य प्रथित-शठजितो वाक्-प्रवृत्ति-स्वरूपे ।
@@ -93,13 +92,13 @@ Of the Benefactor great, Who aloft did mount Govardan hold.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यताम् इदम् एव विजयं दद्याद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 पर्वतम् उद्धृतवत इत्यादि - गोवर्धनोद्धरण-स्वभावे तदानीन्तन-सौन्दर्ये च प्रवण-मिलित्वा स्थितेन स्वयम् अपि प्रीतेन, प्रीति-निस्सरणार्थम् उक्ता इमा गाथाः । समीचीन-सन्दर्भे एकस्मिन् [[सहस्र|सहस्रे]] - सर्वेश्वरस्य परत्व-सौलभ्ये विभज्य ग्रथिते [[सहस्र|सहस्रे]] । सामीचीन्यं नाम - संसारि-चेतनान् प्रति, अयम् एव सर्वस्मात् परः, सर्व-सुलभ इति, सर्व-समाश्रयणीय इति च प्रतिपादनं किल । तद् एव किल - प्रथम-दशकम् आरभ्याभिहितम् । एतज् जय-प्रदं दशकम् - स्वामिनो विजयान् ग्रथित्वोक्तम् एतद् दशकम् । आहत्याभ्यस्यताम् - जय-प्रदम् — सादरम् अभ्यस्यन्ति ये केचन, तेषां विजयं दद्यात् । ऐश्वर्यार्थिभ्य ऐश्वर्य-विरोधीनि जित्वा दद्यात्, केवलानां विरोधि-[[निवृत्ति|निवृत्तिं]] कृत्वा दद्यात्, भगवच्-चरणार्थिषु उपासकस्येन्द्रिय-जयादीनि कृत्वा दद्यात्; प्रपन्नस्य कैङ्कर्य-विरोधीनि निवर्तयेत् ॥ ११ ॥
 
@@ -109,7 +108,7 @@ Of the Benefactor great, Who aloft did mount Govardan hold.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 हितमथात्मदशानुरूपमाविष्कृताननुपमात् पुरुषोत्तमेन ।
@@ -125,7 +124,7 @@ Of the Benefactor great, Who aloft did mount Govardan hold.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जनों को यह दशक ही विजय प्रदान करेगा, यह बताया जा रहा है ।
 
@@ -196,5 +195,122 @@ Of the Benefactor great, Who aloft did mount Govardan hold.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels as if he is one of those who took shelter under mount Govardan, when Lord Kṛṣṇa held it aloft. It could also be interpreted as his joining the rank and file of the Śrī Vaiṣṇavas, who have sought refuge at the Lord’s feet, scared of the worldly life, like unto those in the pastoral village, who took shelter under Govardan. As Nampiḷḷai puts it, the Āḻvār feels drawn towards the Lord’s remarkable simplicity in holding aloft Govardan for a whole week and His exquisite charm in that position. And so, he gives vent to his Joy by mentally mingling with those who were then under the Lord’s protective umbrella. Surely, the chanters of this decad which sets out, one by one, the Lord’s victorious achievements, will be crowned with success in all their undertakings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kunRam eduththa – one who lifted gOvardhana  
+pirAn – for krishNa, the great benefactor  
+adiyArodum – bhAgavathas who are distinguished servitors  
+onRi – united  
+ninRa – having the nature  
+satakOpan – AzhwAr’s  
+urai seyal – the act through speech  
+Or – unique  
+AyiraththuL – among the thousand pAsurams  
+nanRi – the goodness of revealing the victories of sarvESvaran  
+punaindha – having  
+ivai paththum – this decad  
+mEvi – with the meanings  
+kaRpArkku – those who practice  
+venRi – victory in every aspect  
+tharum – will grant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr remained united with and having the same nature as the bhAgavathas who are distinguished servitors for krishNa, the great benefactor, who lifted gOvardhana; those who practice with the meanings, such AzhwAr’s this decad among the thousand pAsurams, which is having the goodness of revealing the victories of sarvESvaran, will be granted victory in every aspect, by this decad itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kunRam eduththa …* – AzhwAr becoming pleased being together with the bhAgavathas who are engaged in emperumAn’s quality of lifting up the gOvardhana hill, and the beauty at that time, recited this pAsuram as an outlet for that joy.
+- *nanRi punaindha Or Ayiram* – The thousand pAsurams which classified sarvESvaran’s parathvam (supremacy) and saulabhyam (simplicity). nanmai (goodness) means telling the samsAri (materialistic person) that emperumAn is the sarvESvaran, he is easily approachable by all and he is the refuge for all; this is what has been mercifully explained by AzhwAr from the first decad. This decad which enlists the victories of sarvESvaran.
+- *mEvik kaRpArkku – venRi tharum* – This decad will grant victories to those who learn this with great attachment. For aiSvaryArthi (those who seek wealth), it will eliminate the hurdles for acquiring wealth; for kaivalyArthi (the one who seeks self-enjoyment), it will eliminate the hurdles \[in that pursuit\]; for bhagavath charaNArthi (those who seek bhagavAn’s divine feet) – for upAsanka (one who pursues karma, gyAna or bhakthi yOgam), it will grant control over senses; for prapanna, it will grant victory over hurdles in performing kainkaryam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
+
+*kunRam eduththa pirAn adiyArodum*  
+*onRi ninRa satakOpan urai seyal*  
+*nanRi punaindha Or AyiraththuL ivai*  
+*venRi tharum paththum mEvik kaRpArkkE*
+
+AzhwAr remained united with and had the same nature as the bhAgavathas who are distinguished servitors for krishNa, the great benefactor, who lifted gOvardhana; those who practice with the meanings, such AzhwAr’s this decad among the thousand pAsurams, which is having the goodness of revealing the victories of sarvESvaran, will be granted victory in every aspect, by this decad itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴियैक् कऱ्ऱवर्गळुक्कु इदु ऎल्लाविदत्तिलुम् वॆऱ्ऱियैक्कॊडुक्कुम् ऎऩ्ऱु पलत्तै अरुळिच्चॆय्गिऱार्।
+
+*कुऩ्ऱम् ऎडुत्त पिराऩ् अडियारॊडुम्*  
+*ऒऩ्ऱि निऩ्ऱ सडगोबऩ् उरै सॆयल्*  
+*नऩ्ऱि पुऩैन्द ओर् आयिरत्तुळ् इवै*  
+*वॆऩ्ऱि तरुम् पत्तुम् मेविक् कऱ्पार्क्के*
+
+कोवर्त्तऩत्तैत् तूक्किय महोबगारऩाऩ कण्णऩुक्कु अडियार्गळाऩ पागवदर्गळोडे ऒऩ्ऱागक्कूडि निऩ्ऱ आऴ्वारुडैय आयिरम् पासुरङ्गळुक्कुळ् सर्वेच्वरऩुडैय वॆऱ्ऱिच्चरित्रङ्गळैक् काट्टुम् नऩ्मैयै उडैय इन्द पदिगत्तै अर्त्तत्तुडऩ् कऱ्पवर्गळुक्कु ऎल्लाविदमाऩ वॆऱ्ऱियैयुम् इदु तरुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 11:  
+आळ्वाररु हेळुत्तारॆ “ यारु ई हत्तु पासुरगळन्नु , ऎंपॆरुमानर विजय साधिसिद अमितवाद पट्टियन्नु कलियुत्तारो, अवरिगॆ विजयवन्नु ई पदिगॆयु नीडुत्तदॆ.  
+***कुन्‍ऱमॆडुत्त पिरान् अडियारॊडुम् ,  
+ऒन्‍ऱिनिन्‍ऱ शडगोपन् उरैशॆयल् ,  
+नन्‍ऱिपुनैन्द ओर् आयिरत्तुळ् इवै,  
+वॆन्‍ऱितरुम् पत्तुम् मेवि क्कऱ्पार्क्के ॥***  
+आळ्वाररु गोवर्धन बॆट्टवन्नु ऎत्तिद परमपोषकनाद कृष्णन , विशिष्टवाद सेवकरुगळाद भागवतर अदे स्वरूप (गुण) गळन्नु हॊंदि , अदे भागवतर जॊतगॆ समागमवागिद्दरु. यारु ई पासुरगळन्नु सरियाद अर्थदॊंदिगॆ पठिसि, इदन्नु कलियुत्तारो, अवरिगॆ ई पासुगळल्लिरुवंतॆ विजय स्थापिसिद भगवंतन हागे , अवरिगू ई हत्तु पासुरगळु . आळ्वारर साविर पासुरदॊंदिगॆ विजयवन्नु प्राप्ति माडुत्तदॆ.  
+नम्माळ्वार् तिरुवडिगळे शरणम्
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-**  “भगवानुडि विजयालनु गॊप्पगा कीर्तिंचि चॆप्पे ई  पदिगान्नि हृदयपूर्वकंगा नेर्चुकुने वारिकि ई पदिगमु द्वाराने विजयालु लभिस्तायि”, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+कुन्ऱ ऎडुत्त पिरान्‌ अडियारॊडुं  
+ऒन्ऱि निन्ऱ शडगोपन्‌ उरै शॆयल्‌  
+नन्ऱि पुनैंद ओर्‌ आयिरत्तुळ्‌ इवै  
+वॆन्ऱि तरुं पत्तुं मेवि क्कऱ्पार्के
+
+अत्युन्नत संरक्षकुडु गोवर्धन गिरिनि ऎत्तिन कृष्णडि विशेष भक्तुलगा उन्न भागवतुललो आळ्वारु उन्नारु; आळ्वारु पाडिन वेयि पाशुरमुललो सर्वेश्वरुनि विजयालनु वॆल्लडिचेसे ई पदिगान्नि अर्धालतो अनुसंधानमु चेसेवारिकि अन्नि अंशाललो विजयमु संभविस्तुंदि.
+</details>
 </details>
 </details>

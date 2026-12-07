@@ -1,7 +1,6 @@
 +++
 title = "०३ आमुदल्वन् इवनॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४३ - ०३</summary>
 
 आमुदल्वन् इवनॆन्रु तन्तेऱ्ऱि ऎन्  
@@ -14,7 +13,7 @@ title = "०३ आमुदल्वन् इवनॆन्रु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भवेत् प्रथमो ऽयम् इति स्वस्मिन् विश्वासम् उत्पाद्य मम, जिह्वायां प्रथमम् आगत्य प्रविश्य समीचीन-भोग्यं काव्यम् । परिशुद्ध प्रथम-भक्तानां स्वयं स्वम् उक्तवन्तं मम, सुसम्पन्न-कारणं पितरं कदा [[विस्मरि- व्यामि|विस्मरिष्यामि]] ॥ ३ ॥
 </details>
@@ -32,7 +31,7 @@ He is my father. How could I forget him?
 “श्रीमन्नारायणने जगत्तिगॆल्ला कारणनादवनु ऎन्दु तन्नन्नु तिळियपडिसिदवनू अवने, हीगॆ तन्नन्नु तिळियपडिसिदवनू अवने. हीगॆ तन्नबगॆगिन ज्ञानवन्नु ननगित्तवनु नन्न नालिगॆयल्ले बन्दिळिदु तन्न परवाद स्तोत्रगळन्नु नन्निन्दले हाडिसिद. ब्रह्मन अप्पणॆय मेरॆगॆ, सरस्वतिये बन्दु वाल्मीकिय नालिगॆयमेलॆ कुळितु रामायणवन्नु हाडिसिदळन्तॆ. आदरीग नन्न स्वामिये बन्दु नन्ननालिगॆयल्लि निन्तु अवन कुरिताद ई हाडुगळन्नु नन्निन्द हाडिसिद. आ पद्यगळु अवन भक्तराद नित्यसूरिगळिगॆ इम्पादद्दू, अनुभव तरुवन्थद्दू आगिरुमदु अवन कृपॆयिन्दले. हीगॆ नन्नवाक्किगॆ बन्दु महत्ववन्नु कॊट्टु. कारणीभूतनागि, ननगॆ उपकार माडिद तन्दॆयाद नन्न स्वामियन्नु नानुऎन्दिगादरू मरॆवॆने? छे\! खण्डित ऎन्दिगू मरॆयलारॆनु.” ऎन्नुत्तारॆ
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भवेद् अखिल-कारणं [[हायमिति|ह्य् अयम् इति]] स्व-विस्रम्भ-कृत्
 पुरैत्य रसनां विशन् मम सु-भोग्य-गाथा मुदे ।
@@ -85,13 +84,13 @@ The Benefactor great, Who unto me the gift of speech endowed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 प्रत्य्-उपकारम् अकृत्वा निवृत्तिर् अपि सम्भवेत् तदा यदा ऽहं विस्मृत्य जीवनं प्राप्नुयाम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[भवेत्प्रथमो ऽमिति|भवेत् प्रथमो ऽयम् इति]] स्वस्मिन् विश्वासम् उत्पाद्य — प्रथमो भवेद् अयम् इति स्वस्मिन् मम वैशद्यम् उत्पाद्य — कारण-वाक्येषूपास्यतयोच्यमानः [[स्वयमेवति|स्वयम् एवेति]] स्वविषये मम वैशद्यम् उत्पाद्य; यद्वा, परमपदम् इव संसारम् अपि शोधयितुं व्यचारयामः, तस्यायम् प्रथमो भवेत् — निदानं भवेद् अयम् इति, स्वस्मिन्, विश्वासम् उत्पाद्य — मयि स्वस्य स्वरूपादीनां वैशद्यम् उत्पाद्येत्य् अर्थः । अत्रोच्यमाना वार्ता — "श्रीवल्मीकस्य प्राच्यां करियमाणिकाल्वार-पुरतः सोपाने श्री-यामुनाचार्ये स्थिते, भाष्यकारं श्रीवल्मीकस्य पूर्वदिशायां स्थितं दृष्ट्वा, 'भवेत् प्रथमो ऽयम्' [[मित्युक्तवा" निति|इत्य् उक्तवान् इति]] श्रुतम्" । मम जिह्वायां प्रथमम् आगत्य प्रविश्य — सर्वेश्वरे ब्रह्मणि कटाक्षं कृतवति, स पश्चात् "मच्छन्दाद् एव ते ब्रह्मन् ! प्रवृत्तेयम् सरस्वती" (रा॰ बा॰ २.३०) इत्य्-उक्त-प्रकारेण सरस्वतीं प्रेरयत्, एवं चतुर्षु द्वयोस् स्थानेषु स्थित्वा किल श्रीवाल्मीकिनं [[भगवन्तंमवाचयत्;|भगवन्तम् अवाचयत्;]] तथैकं व्यवधानम् अन्तरा, मम जिह्वायां स्वयम् एव प्रथमम् आगत्य प्रविश्येत्य् अर्थः । अथवा, मम जिह्वायां प्रथमं
 
@@ -100,7 +99,7 @@ The Benefactor great, Who unto me the gift of speech endowed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर के उपकार के बदले प्रत्युपकार किये विना ही निवृत्ति, तब सम्भव है जब मैं उसे भूलकर जीवित रह सकूँ; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -160,5 +159,85 @@ The Benefactor great, Who unto me the gift of speech endowed?
 \(i\) The Āḻvār gratefully acknowledges the Lord’s assignment to him of the role of redeeming the worldlings, sunk in sorrow and despair, by instilling in him, as a preparatory measure, clarity of knowledge and understanding that He is the Supreme Lord of the Universe, the Sole Refuge of all His subjects. Bent upon redeeming the subjects in the ‘Līlā Vibhūti’ (Sportive Universe) and bringing them on a par with the denizens of Heaven, the Lord inspires His chosen few, His messengers. Tradition has it that, during his sojourn at Śrī Kāñci, the great Āḷavandār (Saint Yāmunācārya) spotted out, by mere insight, young Rāmānuja, seen in the company of Yādavaprakāśa, at the holy shrine of Lord Varadarāja, as the great religious reformer, the Chief Personage, who would, in the coming days, spread the gospel of Viśiṣṭādvaita actually known as ‘Emperumāṉār Darśana’. Āḷavandār had no acquaintance with Rāmānuja nor did the latter know the former.
 
 \(ii\) In the very manner of its birth, this hymnal (Tiruvāymoḻi) scores over Rāmāyaṇa. While the Lord stepped on to the Āḻvār’s tongue and straightaway produced this great hymnal, Rāmāyaṇa had to pass through a number of intermediaries in succession, namely, Lord to Brahmā Brahmā to Sarasvatī and from her to Vālmīki, in the sense that she entered Vālmīki’s tongue to enable the latter to sing the great epic.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the th pAsuram, AzhwAr says “There is no means to forget the great benefactor who used me as a tool and sang about himself”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mudhalvan – he, the causal lord  
+ivan Am – to be sung by him  
+enRu – saying  
+than – him  
+thERRi – determined in his mind (upon me)
+
+(for that)  
+mudhal – first  
+en nA – in my tongue  
+vandhu pugundhu – entered  
+nal – having no shortcoming in the meanings and the words  
+in – being very relishable  
+kavi – poem  
+thU – having sathva Sudhdhi (purity of goodness)  
+mudhal – etc  
+paththarkku – to be enjoyed by those who have bhakthi  
+thAn – he himself  
+thannai – about himself  
+sonna – spoke  
+en vAy – for my speech  
+mudhal – cause  
+appanai – benefactor  
+enRu maRappan – will I forget?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the causal lord said “I should be sung by him \[AzhwAr\]” and determined in his mind. He first entered my tongue and spoke \[sang\] about himself the most relishable poem which is having no shortcoming in the meanings and the words, which is having sathva Sudhdhi etc, and is to be enjoyed by those who have bhakthi. How will I forget the benefactor who is the cause for my speech? Implies that only if his benefactorship is not shining ever \[which will not happen – it will always be shining\], could he be forgotten. Also this can be construed as making me understand that he is the apt one to be praised. vAy mudhal could also mean the apt cause. thU mudhal paththar could also mean the main bhakthas (devotees) who are ananya prayOjanas (those who don’t expect anything other than kainkaryam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Amudhalvan ivan enRu than thERRi* – Bringing in clarity in me that he is the primordial lord; bringing clarity in me to know that he is the one who is spoken about as the upAsyan (target of meditation/worship) in kAraNa vAkyams (portions of vEdham which establish the cause of everything); alternatively – emperumAn bringing clarity about his svarUpam etc in me saying “we are trying to reform samsAram to become like paramapadham; and you are the chosen one”. \[An incident from ALavandhAr’s life is highlighted, contextually\] An explanation is mercifully given here – when ALavandhAr was mercifully present near the kariya mANikkAzhwAr (kariya mANikkap perumAL sannidhi in kAnchIpuram), he noticed udaiyavar (iLaiyAzhwAr then) arriving at the eastern side of the sannidhi, and he mercifully said ‘*Amudhalvan ivan*‘ (he is the leader who will bring glories to our sampradhAyam)”.
+- *en nA mudhal vandhu pugundhu* – Unlike in the case of SrI vAlmeeki bhagavAn authoring SrI rAmAyaNam where first sarvESvaran blessed brahmA who in turn ordered sarasvathi as said in SrI rAmAyaNam bAla kANdam 2.31 “*machchandhAdhEva thE brahman pravruththEyam sarasvathI*” (Oh sage! sarasvathI has arrived by my grace! You shall write the history of SrI rAma now) to bless SrI vAlmeeki bhagavAn and made him author SrI rAmAyaNam, without any intermediaries, he himself entered my tongue directly. Alternatively, it is saying, he became the root for my tongue.
+- *nal in kavi* – While all the expected qualities are present in the poem, the words in the poem themselves are so attractive.
+- *thU mudhal paththarkku* – For the nithyasUris, who are untouched by the defects of samsAram ever, as said in thiruvAimozhi 10.7.11 “*kEttu ArAr vAnavargaL*“, AzhwAr spoke to be praised by such nithyasUris. Alternatively – it is for the mumukshus (liberation seekers) who are primary in this samsAram.
+- *thAn thannaich chonna* – Instead of him directly authoring it and instead of me authoring it on my own, he entered my tongue and spoke about himself.
+- *en vAy mudhal appanai* – Saying “my apt benefactor who is the causal lord”; also it could be considered as AzhwAr repeating what he said in “*en nA mudhal*” and saying that emperumAn being the cause for his speech.
+- *enRu maRappanO* – Since I had previously forgotten him from time immemorial, would I forget even if the future which is available for me to think about him is changed to make me forget him? As it was difficult for me to think about him previously, now it is difficult for me to forget him; now, will I be able to forget him ever?
+</details>
 </details>
 </details>

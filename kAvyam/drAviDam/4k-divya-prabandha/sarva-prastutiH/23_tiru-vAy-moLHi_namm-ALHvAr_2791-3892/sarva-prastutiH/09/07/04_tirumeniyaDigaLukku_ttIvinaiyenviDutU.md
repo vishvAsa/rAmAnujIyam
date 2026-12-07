@@ -1,7 +1,6 @@
 +++
 title = "०४ तिरुमेनियडिगळुक्कु त्तीविनैयेन्विडुतूदाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४२ - ०४</summary>
 
 तिरुमेनियडिगळुक्कु त्तीविनैयेन्विडुतूदाय्  
@@ -14,7 +13,7 @@ title = "०४ तिरुमेनियडिगळुक्कु त्त
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > श्री-विग्रहवतः स्वामिनः क्रूर-पापया मया विसृष्टा दूता भूत्वा,  
 > तिरुमूलिक्कलाभिध-वृद्धिमन्नगर-द्वारि स्थिताः सुन्दर-मेघाः ॥  
@@ -38,7 +37,7 @@ and chase you away from the clear sky?”
 तडॆयुवनो? तिरुमूऴिक्कळं ऎम्ब सुन्दरनगरिय मेलॆ चलिसुत्तिरुव दट्टमोडगळे\! नानु पाप वन्नु माडिरुमदरिन्द आ ऊरिनल्लि वासमाडुत्तिरुव स्वामियु नन्नन्नु बिट्टु अगलिदूरविद्दानॆ. नीम नन्नदूतरागि अवन बळि होगि “निन्न दिव्य शरीरवन्नु कृपॆयिन्द अवळिगॆ कॊडबेकु.” ऎन्दु हेळबेकु. हागॆ हेळिदरॆ निमगॆ अवनु कॊट्टिरुव कान्तियन्नु निम्मिन्द कित्तुकॊण्डु निम्मन्नु वैकुण्ठक्कॆ बारदन्तॆ तडॆयुवनो? खण्डित हागॆमाडलारनु. एकॆन्दरॆ, ईग अवनु निमगॆ कॊट्टिरुमदु तन्न दिव्यशरीरद बण्णद स्पल्पकान्ति मात्र. स्पल्प साम्य अन्दरॆ होलिकॆयन्नु मात्र.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दिव्य-श्री-वपुषो मया प्रहित-[[सत्ये|??]] कठोराघया
 [[नाथस्योज्वल|नाथस्योज्ज्वल]]-मूळि-धाम-नगर-द्वारे ऽलम् अम्भोधराः ! ।
@@ -96,20 +95,20 @@ Put you off colour and out of the clear sky push?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 कांश्चिन् मेघान् अवलोक्य मम वार्तां तस्य वदथ चेद् युष्मान् दण्डयेत् किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 श्री-विग्रहवतः स्वामिनः - स्वरूप-गुण-विभूतीर् विना विग्रह-सौन्दर्येण सर्व-स्वामीति यथा भासेत तथा स्थितस्य; विग्रह-सौन्दर्येण जगत्-कृत्स्नम् विजित्य दास्यं स्वीकृत्य स्थितस्येति वा । "अवशाः प्रतिपेदिरे" (भारते सभापर्वणि) इत्य् उक्त-प्रकारेण प्रतिकूलानाम् अप्य् आकर्षकः किल विग्रहो भवति । क्रूर-पापया मया [[विसृस्ता|विसृष्टा]] दूताः भूत्वा - सर्व-साधारणस्य विग्रहस्य विश्लेषं प्राप्य युष्माकं पादे पतन-हेतुं पापं कृतवत्या मम दूत-कृत्ये ऽधिकृत्य । तिरुमूलिक्कलाभिधः - आर्त-रक्षणायागत्य तिष्ठतः स्थानम् इति प्रसिद्धो देशः । वृद्धिमन्-नगर - परम-पदापेक्षया ऽस्य विद्यमानम् आधिक्यम् । समृद्धिमन्-नगर-द्वारि वर्तमानाः सुन्दर-मेघाः इत्यर्थः; समृद्धिमन्-नगरे वर्तमानस्य स्वामिनो वदतेति वा । श्री-विग्रहं तस्या अनुगृहाण -- परार्थस्य विग्रहस्य, आशा-वद्भयः प्रदानम् अनुचितम् ? "भक्तानाम्" इत्य् उक्त-प्रकारेण, अयं विग्रहे आशावतां किल इति वदत । कामिनीनां स्वरूपादिभ्यो विग्रहे किलापेक्षा । अनुगृहाण - प्रणयित्वं किल निश्शेषं गतम् ; कृपा ऽप्य् अशुष्यत् किम् ? । इति वदत चेत् — "वाचा धर्मम् अवाप्नुही" (रा॰ सुं॰ ३६.१०) इति युष्माभिर् एकस्या वार्ताया एव किल व्ययः कर्तव्यः । युष्माकम् - एवम् उपकारकाणां युष्माकम् । स्व-श्री-विग्रह-कान्तिं दूरीकृत्य विशदाकाशं निराकुर्यात् किम् - युष्माकं शरीरे कान्तिं च [[P462]] दूरीकृत्य निर्मलादाकाशाद् युष्मान् अपाकुर्यात् किम् ? युष्माकं पूर्वम् अविद्यमानम् आधिक्यम् उत्पादयेत् न त्व् अन्यथा, पूर्व-विद्यमानम् अपि दूरीकृत्य युष्मान् दण्डयेत् किम् ? अल्प-सादृश्यं निवर्त्य, "परमं साम्यम् उपैती" (भारते सभापर्वणि) इत्य् उक्त-प्रकारेण सर्वथा सादृश्यं च दत्त्वा, आकाश-मात्र-स्थितिं विना परम्-आकाशम् अपि न दद्यात् किम् ? युष्माकम् उक्ति-मात्रेण मम युष्माकं च प्रयोजने तुल्ये सति, विलम्बं कृत्वा स्थातुं योग्याः किम् ? ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में नायिका कतिपय मेत्रों को देखकर कह रही है क्यगर मेरे सन्देश को उनसे कह दोगे तो क्या वे तुम्हें दण्ड दे देंगे ? |
 
@@ -171,5 +170,80 @@ Put you off colour and out of the clear sky push?
 \(i\) *My Master of form grand*: His auspicious traits and wondrous deeds apart, the Lord’s enchanting Form is such as to enthral one and all, including the ungodly. Duryodhan [Duryodhana] and his men were studiously determined not to get up from their seats and extend any courtesy whatsoever to Lord Kṛṣṇa when He arrived at the royal court, as the errand boy of the Pāṇḍavās. But, as soon as the Lord entered the court, all of them, including the deadly Duryodhan, stood up automatically, entranced by the unique halo and splendour of His enchanting Form.
 
 \(ii\) Sinner though, the Nāyakī deems it her great good fortune to fall at the feet of these birds, the Lord’s devotees and to beg of them to tell the Lord in Tirumūḻikkaḷam, “Here is the Nāyakī languishing for you inside the hollow of the holy tamarind tree at Āḻvār Tirunakari.” She exhorts the clouds not to apprehend any punishment for this, at the hands of the Lord, by way of pushing them out of the clear sky and depriving them of their lovely hue. On the other hand, the Lord will impart to them still greater lustre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says to some clouds “Will he punish you if you inform my words to him?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aNi – having an attractive form  
+mugilgAL – Oh clouds!  
+thirumUzhikkaLam ennum – thirumUzhikkaLam which is popularly known as said in thirunedundhANdagam 10 “*pinnAnAr vaNangum sOdhi”*  
+sezhu nagarvAy – residing in distinguished abode  
+thirumEni adigaLukku – one whose form reveals his lordship over everyone as said in “*rUpamEva asya EthanmahimAnam vyAchashtE*”  
+thIvinaiyEn – I who am having cruel sin (to have a relationship with him, yet being unable to enjoy him)  
+vidu – sending  
+thUdhAy – going as messenger  
+‘avatku – for her  
+thirumEni – your perfectly enjoyable divine form  
+aruLIr – mercifully grant her’  
+enRakkAl – when you make a statement  
+ummai – all of you (who spoke for my sake)  
+than thirumEni oLi – radiance of his divine form (which he previously gave)  
+agaRRi – eliminating it  
+theLi visumbu kadiyumE – will he reject your stay in the distinguished sky \[paramapadham\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh clouds which are having attractive form! emperumAn whose form reveals his lordship over everyone as said in “*rUpamEva asya EthanmahimAnam vyAchashtE*“, is residing in thirumUzhikkaLam which is popularly known as said in thirunedundhANdagam 10 *“pinnAnAr vaNangum sOdhi”.* When you go to him since I, who am having cruel sin, am sending you as my messenger and when you make a statement “mercifully grant her your perfectly enjoyable divine form”, will he eliminate the radiance of his divine form which he previously gave to you and reject your stay in the distinguished sky? She is saying “for emperumAn who bestows this favour to those who request it for themselves, eliminating sArUpyam (having similar form as bhagavAn) and vishNupadhASrayathvam (residing in paramapadham) for requesting on my behalf, does not fit”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumEni adigaLukku* – One who is manifesting his lordship in his physical beauty itself, other than the same which is seen in his svarUpa (nature), rUpa (form), guNa (qualities) and vibhUthi (wealth); also said as one who won over the whole universe with his physical beauty. His form is attractive even for unfavourable ones as said in mahAbhAratham sabhA parvam “… *avaSA prathipEdhirE*” (On seeing krishNa, they offered respects etc without realising it).
+- *thIvinaiyEn vidu thUdhAy* – Engaging as my messenger, where I am so sinful to have lost emperumAn‘s form which is available for everyone, and to fall at your feet.
+- *thirumUzhikkaLam ennum* – The abode which is popularly known to be the place where emperumAn is standing to protect the suffering ones.
+- *sezhu nagar* – Greatness \[of thirumUzhikkaLam\] over paramapadham. Three meanings explained – a) Oh beautiful clouds present in the distinguished abode! b) Inform the lord who is in the distinguished abode c) Go to the distinguished abode and inform.
+- *thirumEni avatkaruLIr* – You tell him “Can you not present your divine form which is existing for the sake of others, to those who desire for it?” You tell him that his divine form belongs to those who desired for it as said in jithanthE sthOthram “*bhakthAnAm*” (for the devotees); for a kAmini (lady in love with a man), there is more desire for her man’s form than his true nature etc.
+- *aruLIr* – After losing your love for me, have you lost your krupai (mercy) also?
+- *enRakkAl* – As said in SrI rAmAyaNam sundhara kANdam 39.10 “*vAchA dharmam avApnuhi*”  (become righteous through your speech), don’t you just need to speak a word?
+- *ummai* – All of you who are my benefactors.
+- *than thirumEni oLi agaRRith theLivisumbu kadiyumE* – Would he eliminate the radiance in your form and drive you away from the pure sky? Instead of giving you that which you don’t have, would he take away what you already have and punish you? Would he not give full equivalence as said in muNdaka upanishath 3.1.3 “*paramam sAmyam upaithi*” (he attains supreme equivalence) instead of minimal equivalence and presence in supreme sky (SrIvaikuNtam) other than the \[material\] sky? How can you be relaxed while your words will lead to same result for both you and me?
+</details>
 </details>
 </details>

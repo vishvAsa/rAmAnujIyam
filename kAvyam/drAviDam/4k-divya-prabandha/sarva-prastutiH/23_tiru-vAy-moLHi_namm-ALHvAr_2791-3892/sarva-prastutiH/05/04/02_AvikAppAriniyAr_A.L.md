@@ -1,7 +1,6 @@
 +++
 title = "०२ आविकाप्पारिनियार्? आऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६७ - ०२</summary>
 
 आविगाप् पारिऩियार्? आऴ्गडल्मण् विण्मूडि,  
@@ -14,7 +13,7 @@ title = "०२ आविकाप्पारिनियार्? आऴ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्राणं [[रोदितः|रोद्धुम् इतः]] परं को वागाध-समुद्रं भूमिम् आकाशं चावृत्य, महा-विकारक-प्रबल-रात्रितया दीर्घीभूता ।  
 इन्दीवर-सदृश-वर्णो मत्-कृष्णो ऽपि नायाति, पापिष्ठाया मे मनः ! त्वमपि न अनुकूलं वर्तसे ॥ २ ॥
@@ -34,7 +33,7 @@ O my heart, you don’t help me either:”
 इन्नु नन्न प्राणवन्नु रक्षिसुववरु यारु? आळवाद कडलन्नू, नॆलवन्नू, आकाशवन्नू मुच्चि आवरिसिकॊण्डु, अगाधवाद विकारवागि, अपरूपवादॊन्दु बलवाद रात्रियागि \(अदु\) बलु दीर्घवादद्दायितु, अय्यो, कन्नैदिलॆयन्तॆ बण्णदवनाद नन्न आकर्षकनु बारनु, पापियादवळ मनस्से, नीनू सह ननगॆ अनुकूलवागिल्लवल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्राणानाम् इह रक्षकः परम् इतः कस् स्याद् गभी[[र/ब्धि|राब्धि]]-भू-
 खान्य् आवृत्य महा-विकारम् अतुला ऽभूत् काल-रात्री निशा ।
@@ -104,13 +103,13 @@ In the middle of the famous ‘Rāsa Krīḍa’, when Kṛṣṇa danced with t
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 अस्यां दशायां कृष्णो ऽपि नायाति; मत्-सम्बन्धेन तद्वन् मनः ! त्वम् अननुकूलम् असि इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 प्राणम् रक्षेद् इतः परम् को वा — उपकार-शीलो न उपकरोति, मनः अननुकूलम् निवृत्तम्, इतः परम् रक्षकः को वा ? कृष्णो ऽपि न आयाति — हे मनस् त्वम् अपि अनुकूलम् न वर्तसे — प्राण-रक्षक इतः परम् को वा ? । अगाध-समुद्रम् इत्यादि — व्यापक-पदार्थान् [[व्याप्येष्वेक|व्याप्येष्व् एकः]][^05_04_2_3] आवृणोत् । अपरिच्छेद्यः समुद्रः, सर्वेषाम् पदार्थानाम् अवकाश-प्रदा भूमिः, तस्या अव्यवकाश-प्रदानम् कुर्वन्न् आकाशः, एतान् सर्वान् कात्स्न्येनावृणोत् । महा-विकारा —
 
@@ -123,7 +122,7 @@ In the middle of the famous ‘Rāsa Krīḍa’, when Kṛṣṇa danced with t
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी इस दशा में प्यारे श्रीकृष्ण भी नहीं आ रहे हैं, हे मेरे मन ! तू भी, मातृप्रभृ- तियों के समान, प्रतिकूल हो गया है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -178,5 +177,94 @@ In the middle of the famous ‘Rāsa Krīḍa’, when Kṛṣṇa danced with t
 प्रति आ-आगाधवाद, कडल्-मुद्रवन्नू, मण्-भूमियन्नू विण्-आकाशवन्नू, मूडि-मरॆसि, मा-महा, विकारमाय्-विकार वुळ्ळ, वल् - प्रबलवाद, ओ‌ इरवाय् - ऒन्दु तमोमयवाद रात्रिये आगि, नीदु-(दीर्घवागि बॆळॆदु इदॆ. काविशेर्-क दिलॆयन्तॆ इरुव, वर्ण्ण-शरीरकान्तियुळ्ळवनाद, ऎकण्णनुम्-नन्न श्रीकृष्णनू, वारा- बरुवुदिल्ल. पाविर्ये-इन्नह पापवुळ्ळ नन्न, नॆ मे-मनस्से ! (अवनहागॆ) नीरुम्-नीनू, पालै-(ननगॆ) अनुकूलवागि इल्ल. इनि-हीगादरॆ, आवि-प्राणवन्नु, काप्पार्- रक्षिसुववरु, आर्-यारु ?
 
 ता॥ समुद्रवन्नू, भूमियन्नू, आकाशवन्नू व्यापिसि ऒन्दु गाढान कारवुळ्ळ रात्रिये अति दीर्घवागि बॆळॆदु इदॆ हीगिरुवल्लि नीलवर्णनाद नम्म कृष्णनू बन्दु रक्षिसुवुदिल्ल, ऎलै नन्न मनस्से! नीनू (अवनिगॆ वश्यवागिरुवुदरिन्द) ननगॆ अनुकूलवागिल्ल. इन्नह पापिनियाद नन्न प्राणवन्नु रक्षिसुववरु इन्नु यारु इदारॆ ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki says “In such state of mine, even krishNa is not coming, and due to being related to I who am a great sinner, oh heart! you too are not obedient towards me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says to her heart “krishNa who revealed his beautiful form and became obedient, is not coming; oh heart! you too are not obedient towards me, now who will save my life?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azh – deep  
+kadal – ocean  
+maN – earth  
+viN – sky  
+mUdi – covering
+
+(not stopping with that, to cover the whole world)  
+mA – huge  
+vikAramAy – having a well developed state  
+val – dense (even many suns cannot break the darkness)  
+Or iravAy – lengthy night filled with darkness  
+nINdadhu – extended without an end;  
+kAvi – with neydhal (blue nelumbo) flower  
+sEr – matching  
+vaNNan – having complexion  
+en – obedient to have such complexion as my wealth  
+kaNNanum – krishNa  
+vArAn – have not come so far;  
+pAviyEn – one who is having sins (which makes the obedient krishNa to disobey me), my  
+nenjamE – oh heart!
+
+(like him)  
+nIyum – you too  
+pAngallai – are not favourable;  
+ini – when krishNa, the protector is not helping and you, the companion are not helping,  
+Avi – my life  
+kAppAr – protector  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The lengthy night filled with darkness which is covering the deep ocean, the earth, the sky and which is having a well developed state and is very dense, extended without an end; krishNa who is having a complexion which matches neydhal flower and who is obedient to have such complexion as my wealth, have not come so far; oh heart of a sinner (me)! you are not favourable; when krishNa, the protector is not helping and you, the companion are not helping, who is the protector for my life?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Avi kAppAr iniyAr* – One who is supposed to help, has not helped; the heart too became unfavourable; now who is the protector/saviour? krishNa has not come, and oh heart! you too are not favourable – who will save my life?
+- *Azh kadal* … – The objects which are pervading (i.e., the five great elements) are covered by one of those objects which is pervaded (thamas – darkness). The immeasurable ocean, the earth which supports all objects, the ether which gives space to earth – covering all of these.
+- *mA vikAramAy* – (the darkness) Subsequently, not stopping with that, having great growth, appeared to be aiming to cover even the nithya vibhUthi (spiritual realm). It is attempting do what is done by the omnipotent emperumAn while manifesting the viSvarUpam (universal form).
+- *Or val iravAy* – Since she is unable to have the intelligence to distinguish between the night and darkness, she is highlighting darkness as night.
+- *Or val iravAy* – It is so densely dark that, even emperumAn sends his divine sudharSana chakra to cut the darkness, it cannot be broken.
+- *nINdadhAl* – unable to see the end.
+- *kAvi sEr vaNNan* – Having the complexion as explained in SrIvishNu purANam 5.3.8 “*pullEndhIvarapathrApam*” (one who is having the complexion of blossomed blue nelumbo flower). He is said to be having a divine form with dark complexion as in periya thiruvanthAdhi 26 “*iruL anna mA mEni*“. He can come like those who wear dark clothes to conceal their identity and comes.
+- *en kaNNan* – One who came in the dark and helped, where kamsa had his evil assistants \[waiting for him\]. periya thirumozhi 7.5.1 “*naL irutkaN vandha endhai perumAnAr*” (my father and great lord who arrived in the midnight darkness).
+- *vArAnAl* – Would it not be good if emperumAn who comes to destroy thAmasa prakruthi (demoniac persons), come and destroy thamas (darkness) itself? If he arrives, that will lead to her dawn at once. It is said in iraNdAm thiruvanthAdhi 81 “*pagal kaNdEn nAraNanaik kaNdEn*” (I saw the day (brightness) which implies seeing SrIman nArAyaNa).
+- *pAviyEn nenjamE* – You too are similar to him. He did not help me not because of lacking the ability to help, but due to being related to me and being embraced by me – you too have both the qualifications \[so you are also not going to help me\].
+- *nIyum pAngallaiyE* – Though you both have some similarity, would it not be nice if you there were some differences \[i.e., even if he did not help, at least you could help\]? Should you who are naturally dependent behave like emperumAn who is independent but assume dependency \[due to romantic mood\]? If he gives up his romantic mood, he will be left with fully independent attitude only, but that is not the case for you \[because you are naturally dependent\]. When there are two obedient entities \[emperumAn and the heart\], if one \[emperumAn\] becomes disobedient, should the other entity \[my heart\] too become disobedient? Here, emperumAn and her heart are mentioned \[and to be recited\] in the same tone in “*en kaNNanum vArAnAl*” and “*en nenjamE*“.
+</details>
 </details>
 </details>

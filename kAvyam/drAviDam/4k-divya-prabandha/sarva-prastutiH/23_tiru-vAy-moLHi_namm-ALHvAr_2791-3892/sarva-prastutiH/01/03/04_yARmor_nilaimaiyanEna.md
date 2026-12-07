@@ -1,7 +1,6 @@
 +++
 title = "०४ याऋमोर् निलैमैयनॆन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१६ - ०४</summary>
 
 यारुमोर् निलैमैय ऩॆऩवऱि वरिय वॆम्बॆरुमाऩ्,  
@@ -35,7 +34,7 @@ No one knows who he is or what his nature is: Is he not a mystery!
 ऎन्थवनिगादरू नम्म स्वामियु इन्थाद्दे ऒन्दु गॊत्ताद स्थितियल्लिरतक्कवनु ऎन्दु अरियलु असाध्यनु, ऎन्थवनिगादरू नम्म स्वामियु ऒन्दु गॊत्ताद स्वभावदवनु ऎन्दु अरियलु साध्यनादवनु \(सुलभनु\), नम्म स्वामिगॆ ऒन्दु साविर हॆसरुगळु, हुट्टुगळन्तु अनेकवादवु, नम्म स्वामिगॆ एनॊन्दु हॆसरागलि, रूपवागलि इल्ल, अवु इल्लदॆ इल्ल – ऎम्बुदॆल्ल विवाद विषयवे \(परस्पर हॆणॆदुकॊण्डिरुव विषयवे\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यैः [[कैश्चिद्भिर्|??]] एवं-विध इति गदितुं दुश्-शको ऽस्माकम् ईशः
 [[भक्तैनचैर्|भक्तैर् नीचैर्]] अपीत्थं-विध इति सु-शको ज्ञातुम् अस्माकम् ईशः ।
@@ -45,8 +44,10 @@ No one knows who he is or what his nature is: Is he not a mystery!
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-नाथोऽयं मम नामरूपशतसाहस्रावली भृत्स्वयं भात्येकस्सुविलक्षणस्त्विति विदुर्नैवं बुधा नास्तिकाः । जानन्त्येव किला स्तिकास्तु तमिमं विद्याविहीना अहो ! रूपं नाम च नास्य माति किल भातीत्येव वादो महान् ॥  
-२१०
+नाथो ऽयं मम नाम-रूप-शत-[[साहस्रावळीकृयं|साहस्रावळी-भृत् स्वयं]]  
+[[भाकस्सु विलक्षणति ऐदुर्नैवं|भात्य् एकस् सुविलक्षणस् त्व् इति विदुर् नैवं]] बुधा नास्तिकाः ।  
+[[जान व किलास्तिकास्तु|जानन्त्य् एव किलास्तिकास् तु]] तम् इमं विद्या-विहीना अहो !  
+रूपं नाम च नास्य भाति किल भातीत्य् एव वादो [[मर्हा|महान्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -160,7 +161,7 @@ Our Sire, bearing a thousand (innumerable) names and (the) forms (appropriate th
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:4. The Lord Śrīman Nārāyaṇa’s avatāras shall be comprehensible**
 
@@ -254,12 +255,103 @@ Nammāḻvār glorified the Lord’s avatāra in the previous verse as, ‘who i
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति सेरुव सावुगळन्नू, सि- (नामवाच्यनागि) तदितर नाद रूपगळन्नू, फलवायिरमु अनेक सहस्रसङ्ख्याकवागि, उद्यॆय - पडॆ बरुव, ऎम् पॆरुर्मा- नन्न स्वामियु (गवनु); यारु ऎष्टु ज्ञानायकरागिद्दरू ( असाश्रितरागिद्दरॆ), ओ‌सि वैर्य- ऒन्दु स्थितियुळ्ळवनु, ऎन- ऎन्दु, अवु अरिय-तिळियलु शक्तरल्लदॆ इरुवन्तॆ तोरुव, ऎन्न” पॆरुर्मा-नन्न स्वामियु; यारु ऎष्टु ज्ञान हीनरागिद्दरू (आश्रितरागिद्दु, ओ० निलैमैर्य ऒन्दु व्यवस्थितवाद 
-28 
-प्रथम शतक. 
-स्वभाववुळ्ळवन्नु ऎन-ऎन्दु, अवु ऎळिय-तिळियलु शक्तरागिरुवन्तॆ तोरुव, ऎन् पॆरुर्मा-नन्न स्वामियु; (इन्नह भगवन्गनिगॆ) ओर् पॆरुम्-ऒन्दु नामधेयवू ओर् उरुवम् ऒन्दु रूपवू, उळ 
-दि उण्टागिल्ल (ऎन्दु प्रतिकूलराद नास्तिकरिगू), इल्लदिल्लॆ उण्टागिल्लदॆ इल्ल-इद्दे इरुवुदु ऎन्दु अनुकूलराद आस्तिकरिगू), पिणक्कॆ-एवादवु (नित्यवागि इद्दे इदॆ).
+(४) यारुमो निवॆनॆन मरिय वॆम्मॆगुर्मा,  
+ारवॆर् निम्मॆ यनॆन वळिय नॆट्टिरुमातॆ,  
+पेरुहोगायिगं पि पलविय नॆरुर्मा,  
+पेरुहोगुरुवनु नुळदि यरिदिलै पिणक्के ॥
 
-ता॥ नम्म स्वामियाद भगवनु अनेकसहस्रनाम रूपगळुळ्ळ वनु, इवनन्नु अनाश्रितराद नास्तिकरु (भक्तियिल्लदवरु) ऎष्टु शास गळन्नु ओदि ज्ञानाधिकरागिद्दरू वस्तुतः तिळियलाररु; आश्रितराद आस्तिकरु (भक्तियुळ्ळवरु) ऎन्तह शास्त्रज्ञानरहितरागिद्दरू तिळिय बल्लरु, आदुदरिन्द भगवननिगॆ नामरूपगळिल्लवे इल्लवॆन्दु हेळुव नास्तिकरिगू, नामरूपगळिद्दे इवॆयॆन्दु हेळुव आस्ति करिगू परस्पर विवादवु नित्यवागि इद्दे इदॆ.
+**ता॥** नम्म स्वामियाद भगवनु अनेक-सहस्र-नाम-रूपगळुळ्ळवनु, इवनन्नु अनाश्रितराद नास्तिकरु (भक्तियिल्लदवरु) ऎष्टु [[शास गळन्नु|शास्त्रगळन्नु]] ओदि ज्ञानाधिकरागिद्दरू वस्तुतः तिळियलाररु; आश्रितराद आस्तिकरु (भक्तियुळ्ळवरु) ऎन्तह शास्त्र-ज्ञान-रहितरागिद्दरू तिळियबल्लरु, आदुदरिन्द [[भगवननिगॆ|भगवन्तनिगॆ]] नाम-रूपगळिल्लवे इल्लवॆन्दु हेळुव नास्तिकरिगू, नाम-रूपगळिद्दे इवॆयॆन्दु हेळुव आस्तिकरिगू परस्पर-विवादवु नित्यवागि इद्दे इदॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+यारुम् ओर् निलैमैयऩॆऩ अऱिवरिय ऎम्पॆरुमाऩ्  
+यारुम् ओर् निलैमैयऩॆऩ अऱिवॆळिय ऎम्पॆरुमाऩ्  
+पेरुम् ओरायिरम् पिऱपल उटैय ऎम्पॆरुमाऩ्  
+पेरुम् ओर् उरुवमुम् उळतिल्लै इलतिल्लै पिणक्के.  
+
+[[P99]] yArum Or nilaimaiyan ena aRivariya emperumAn yArum Or nilaimaiyan ena aRiveLiya emperumAn pErum Or Ayiram piRa pala uDaiya emperumAn pErum Or uruvamum uLadillai iladillai piNakkE.
+
+"He is One whose greatness is beyond realization by those who are opposed to Him, and He is also One whose greatness is easily realized by His devotees; for those devoid of devotion to Him, it is a matter of constant argument whether our emperumAn has in fact infinite guNa-s and nAma-s to be praised, or He is One who is devoid of forms and names".
+
+svAmi DeSikan captures the main guNa from this pASuram through the phrase "nata su-gamatayA" - He who is easily accessed by those who prostrate to Him - yArum Or nilaimaiyan ena aRiveLiya emperumAn. "Or nilaimaiyan" emphasizes that He gives the unique ease of accessibility to all His devotees without any distinction. His svarUpam and nature could be easily understood by a monkey (HanumAn), a cowherd woman (YaSodA), a huntress ( SabarI), etc. This same idea is conveyed by ALavandAr - "namo namo vA'ng-manasAtiIbhUmaye namo namo vA'ngmanasaika bhUmaye"- You are not accessible either through words or through thought to those who try to comprehend You by their own efforts, while You are easily accessible through words and through thought to those to whom You wish to reveal Yourself". What is it that the devotee easily realizes - It is the realization that BhagavAn is One who is endowed with infinite kalyANa guNa-s, and who takes countless incarnations each with its own divine form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In this 4th pAsuram, when asked if these incarnations of bhagavAn are comprehensible by any one, nammAzhwAr replies that they can be easily comprehended by the devotees and very difficult to comprehend for those who are not devotees.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr says bhagavAn who has many forms and names through these incarnations, is not comprehensible to those who are unfavourable towards him and comprehensible to the favourable ones – this will continue forever.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pErum – names which highlight the divine forms  
+piRa – the many other forms which are highlighted by those names  
+pala Ayiram – many thousands  
+udaiya – being visible having such names/forms  
+yArum – those unfavourable ones even though they may be greatly knowledegable  
+Or nilaimaiyan – having a state  
+ena – thus  
+aRivariya – difficult to know/understand  
+emperumAn – the one who is my master accepting service from me  
+yArum – those devotees even though they may be very ignorant  
+Or nilaimaiyan – having a state  
+ena – thus  
+aRiveLiya – easy to know/understand  
+emperumAn – to the one who is my master accepting service from me  
+Or pErum – a name  
+Or uruvamum – a form  
+uLadhillai – not present for such unfavourable persons  
+iladhillai – not absent for such favourable persons  
+piNakku – eternal argument/doubt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn has many names which highlight his divine forms and many other forms which are highlighted by those names. He is visible through such many thousands of those forms. Such emperumAn is having a state that is not understandable by those who are not devoted to him and is understandable by those devotees even though they may be very ignorant. For such unfavourable ones, he is never present with a form and name. For such favourable ones, he is never absent (implying always present) with a form and name.  Thus, there will be constant debate about his existence and non-existence. Here, AzhwAr blissfully says emperumAn many times in this pAsuram, realising the favours bhagavAn has done to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+No matter how great one may be, if one is unfavourable towards bhagavAn, they cannot understand “He is like this”. No matter how meek/ignorant one may be, if one is favourable towards bhagavAn, they can understand “He is like this”. Knowing “He is like this” implies – bhagavAn who has unlimited auspicious qualities assumes unlimited forms to protect his devotees. For the unfavourable ones, since they don’t understand this nature of his in a name and form, “He does not exist”. For the favourable ones, since they understand his nature properly, “He does exist”. Thus, there will always be this confusion about his existence.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yArum…* – The first “yArum” (whoever) indicates the unfavourable ones – no matter how intelligent (most intelligent) they are, because they will try to understand emperumAn (my master) with their self-efforts, they will fail to understand him. In arumpadham some pAsurams are shown to explain this – mudhal thiruvandhAdhi 56 “*nErE kadikkamalaththuL irundhum kANgilAn*” (despite being in the lotus flower from bhagavAn‘s navel, he \[brahmA\] does not see bhagavAn), thiruvAimozhi 7.7.11 “*katkariya piraman sivan indhiran enRivarkkum katkariya kaNNan*” (krishNa is difficult to be seen/understood by brahmA, rudhra, indhra who are difficult to be seen by us)
+- *yArum… –* The second “*yArum*” (whoever) indicates the favourable ones – no matter how ignorant (most ignorant) they are, because they understand his glories as revealed by him. We saw this in the lives of monkey (sugrIva), hunter girl (sabari), cow-herd girl (yasOdhA).
+- *emperumAn* – Being amazed by this great quality of being understandable and not-understandable at the same time, AzhwAr declares him to be emperumAn (my master). ALavandhAr too glorifies emperumAn in sthOthra rathnam 21 “*namO namO vAngmanasAthi bhUma yE namO namO vAngmanasaikabhUmayE…*” (I offer my obeisances to you who are beyond the mind and words; I offer my obeisances to you who are in reach of mind and words).
+- *pErum Or Ayiram* – In mahAbhAratham bhIshma declares “…*dhEvo nAma sahasravAn*” (that radiant worshippable bhagavAn has thousands of names). There is no limit for the words (names) which explain his guNams (auspicious qualities) and svarUpam (true nature).
+- *piRa palavudaiya* – having many divine forms. How can “*piRa*” (other) refer to forms? This is based on precedence seen in sAsthram where nAma (name) is followed by rUpa (form). In vishNu purANam 1.5.6, it is said that “*nAma  rUpancha bhUthAnAm…*” (brahmA created names, forms and activities for entities such as dhEvas et al). In chAndhOgya upanishath 6.3.178, it is said that “*…anEna jIvEna AthmanAnupravisya nAma rUpE vyAkaravANI…*” (I (brahmam) enter through these jIvAthmAs as antharyAmi and give them names and forms). Not only that, he himself says subsequently in this pAsuram itself “*pErum Or uruvamum*” (name and form).
+- *pErum oR uruvamum* – auspicious name and divine form
+- *uLadhillai* – For those who are unfavourable, it will be difficult to understand even at a gross level (since they are not seeing any of the auspicious qualities and the divine forms as they are).
+- *iladhillai* – For those who are favourable, since they see him with his qualities and form, he cannot be made non-existent ever.
+- *piNakkE* – Since the devotees see everything, they will constantly be performing mangaLAsAsanam. Since the others do not see anything, they will not even approach him. In between these, AzhwAr is happy to see the emperumAn eternally.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ पडि मन्नु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३१ - ०९</summary>
 
 पडि मन्नु पल् कलन् पऱ्ऱॊडऱुत्तु ऐम्बुलन् वॆन्ऱु,  
@@ -14,7 +13,7 @@ title = "०९ पडि मन्नु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 क्रमागतानि नानाभरणानि वासनया सह छित्त्वा पञ्चेन्द्रियाणि जित्वा वन-निविष्ट-कायं त्यक्तवन्तो ऽपि तदा तच्-छून्याः । कुल-नित्याश्रित-भोग्य-स्वर्गं प्राप्यापि निवर्तेरन् - निवृत्तिर् नास्ति, ध्वज-स्थित-पतगस्य स्वामिनश् चरणाव् उपगच्छत ॥ ९ ॥
 </details>
@@ -36,7 +35,7 @@ and you will reach his heaven, Vaikuṇṭam:
 भूमियल्लिरुव अनेक सम्पत्तन्नॆल्ला बेरुसहित कडिदुहाकि, पञ्चेन्द्रियगळन्नु जयिसि, कष्टसङ्कटगलु नॆलसिरुव देहवन्नु दण्डिसि सत्तवरु, अल्लि \(अवरु बदुकिरुवाग\) अवनन्नु इल्लदवरु रॆप्पॆबडियद बॆळगुव स्वर्गवन्नु सेरिदरू हिन्तिरुगुत्तार्. \(अवरिगॆ\) बिडुगडॆयिल्ल. ध्वजदल्लि बॆळगुव पक्षियन्नुळ्ळ सर्वेश्वरन पादगळन्नु आश्रयिसि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[पारम्पयं|पारम्पर्यं]] पणम् अखिलम् उत्सृज्य निस्सङ्गम् अक्षान्
 जित्वा पञ्चावृत-तरु-वपुस्-त्यागिनो ऽतत्-कृपाश् चेत् ।
@@ -132,13 +131,13 @@ And enjoy the bliss that forever lasts.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 पूर्वम् अष्टभिर् गाथाभिः ऐहिक-भोगो ऽस्थिर इत्य् अवोचत्; अत्र काय-क्लेशात्मकं तपः कृत्वा तद्-तपः-फलत्वेन स्वर्गम् आश्रित्य स्वर्गे प्राप्तव्ये भगवत्-प्रसादावश्यकः, तेन तत्-प्राप्तौ जातायाम् अपि स स्व-स्वभावेन स्थिरो न भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 तत्र क्रमेति - अस्य तपस्य्-अन्वय-काले त्याज्यम् उच्यते । क्रमेत्यादि - भूमौ क्रमागतम् आभरण-जातम् । यद्वा, क्रमागतानि नानाभरणानि - स्व-वंश-स्थानां परम्परा-क्रमेणागतानि धृतान्य् आभरणानि । वासनया सह छित्त्वा तेषां त्याग-मात्रम् अन्तरा वासनाया अपि त्यागः । पञ्चेन्द्रियाणि जित्वा तत्र रुचि-हेतु-भूतानि श्रोत्रादीनि यथा शब्दादि-विषयेषु न संचरेयुस् तथा तानि जित्वा । "इन्द्रियाणि पुरा जित्वा" (रा॰ यु॰ ११०.१८) । वन-निविष्ट-कायं त्यक्तवन्तो ऽपि - तपोऽर्थं चिर-कालम् एकैकस्मिन् आसने निश्चलं स्थित्वा गुल्माक्रान्तं शरीरं विशोष्य तपः कृतवन्तः । 
 
@@ -150,7 +149,7 @@ And enjoy the bliss that forever lasts.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व आठ गाथाओं से ऐहिक सुख भोग अस्थिर है - यह बताया गया । इस गाथा में शारीरिक क्लेशरूप तप करके उसके फलरूप में स्वर्ग की प्राप्ति के समय भगवदनुग्रह आव- श्यक है, श्रीभगवत्कृपा से उस भोग की प्राप्ति होने पर भी वह स्वभावतः अस्थिर है; यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -214,5 +213,165 @@ And enjoy the bliss that forever lasts.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding stanzas, the Āḻvār deprecated the earthly pleasures. And now, he points out that the ‘Svarga’, the fairy land known for its unmixed pleasures attained through rigorous penance., abjuring the wealth and bodily pleasures over here, is not hospitable enough to provide these men asylum for all time. They are literally hurled down to Earth at the end of the allotted tenure of their stay in Svarga (Bhagavad Gītā-IX 21). If only these practicants had sought the Lord’s grace instead, they would have been better off, enjoying the bliss of eternal service unto Him in the same way as Garuḍa. the Lord’s proximate attendant, does.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “Not just earthly kingdom etc, even the wealth of ascending to heaven etc which are acquired through bodily penance, are also temporary”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Since the other-worldly joy in heaven etc are temporary, you take shelter of ISwara who will establish the goal which is ever-lasting”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. In the previous eight pAsurams, AzhwAr explained that the earthly joy is temporary; in this, he says “after performing difficult penance by troubling one’s body, when that penance leads to heaven, bhagavAn‘s mercy is required to sanction that; even if such heavenly life is attained by the mercy of bhagavAn, due to its nature, such joy will not last long”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+padi – lands/properties  
+mannu – wearing always (without removing)  
+pal – many types of  
+kalan – ornaments  
+paRROdu – with the attachment  
+aRuththu – giving up  
+aim pulan – the five sensory organs (which are attached to worldly pleasures)  
+venRu – winning over (to have full control over them)  
+sedi mannu – (due to lengthy penance) bushes formed around them  
+kAyam – body  
+seRRArgaLum – troubled (through fasting etc)  
+mannum – permanent (existing for a long time, as a result of their penance)  
+kudi – having settlements  
+in – very enjoyable  
+suvargam – svarga (heaven)  
+eydhiyum – even if they attained
+
+(for such stable joy)  
+avanai – bhagavAn (who is the benefactor)  
+Angu – staying there  
+illAr – those who don’t take shelter of him  
+mILvargaL – will lose such heavenly life;  
+mILvillai – to acquire ever-lasting result  
+kodi – in the dhvaja (flag)  
+mannu – staying eternally  
+puL – periya thiruvadi (garudAzhwAr)  
+udai – one who has  
+aNNal – sarvESvaran’s (supreme lord’s)  
+kazhalgaL – divine feet  
+kuRugumin – try to reach
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if they attained the svarga which is having very enjoyable settlements and  is \[seemingly\] permanent (due to their existence for a long time) by giving up lands/properties and the many types of ornaments which are always worn, by winning over the sensory organs and by troubling the bodies \[in penance\] and having bushes formed around them, if they don’t take shelter of bhagavAn while staying there, they will lose such heavenly life; to acquire ever-lasting result, you should try to reach out to the divine feet of sarvESvaran who has periya thiruvadi staying eternally in his dhvaja (flag). “*padi mannu*” also indicates “Those \[ornaments\] which are well fitting with the body”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *padi* – Talking about what he gives up while engaging in penance. padi – bhUmi (land).
+- *mannu palkalan* – The ornaments which were acquired properly.
+
+Alternatively,
+
+- *padi mannu palkalan* – The ornaments which were passed along in a heriditary manner from the ancestors. Here padi is considered as paramparA.
+- *paRROdu aRuththu* – Not just living without them, but also giving up the attachment towards them.
+- *aim pulan venRu* – Winning over the sensory organs such as ears which are the source for such attachment, so that they don’t go behind the sensual pleasures. SrI rAmAyaNam yudhdha kANdam 114.18 “*indhriyANi purAjithvA*” (maNdOdhari tells rAvaNa “you were able to rule over the worlds, since you had full control over your senses”).
+- *sedi mannu kAyam seRRArgaLum* – Those who troubled their body by staying in penance in a particular Asana for a long time, so that bushes grow around them. iraNdAm thiruvanthAdhi 53 “*neRiyAr kuzhaRkaRRai munninRu pin thAzhndhu aRiyAdhu iLangiri enReNNip piRiyAdhu, pUngodigaL vaigum*” (The flowers would remain permanently, after growing in the front portion of the hair and hanging in the back side, of people, thinking that their heads are like a little hillock, without knowing that they are fully focussed on the path to thirumalA).
+- *Angu avanai illAr* – Without his mercy, it will not materialize. If his mercy is there,
+- *kudi mannum in suvarggam eydhiyum* – bhattar would say “there are people who are pursuing this goal too”. Even if he attains svarga, which is having closely knit communities, having joy, which is different from what is observed in naraka” \[it will not last long\].
+- *mILvargaL* – Once their virtues are exhausted, they will be pushed out \[of svarga\] saying “*dhvamsa*” (you fall down).
+- *mILvillai* – Such fall is not present \[in this eternal goal\]. There is no decrease for bhagavAn‘s virtues. periyAzhwAr thirumozhi 4.5.2 “*puNaikkodukkilum pOga ottArE*” (In paramapadham, even if the nithyasUris (eternally free souls) give surety to bring back the mukthas (liberated persons), emperumAn will not allow them to go to the material realm again).
+- *kodi mannu puL* – garudAzhwAr eternally staying as the flag. emperumAn is so magnanimous that he will have those who take shelter of him \[in this case, garudAzhwAr\], as his identity or distinguishing factor from others. Why should he have garudAzhwAr as his identity instead of having others? It is because of his beak strength and having wings \[both of which will facilitate quick elimination of hurdles of his devotees\].
+- *puLLudaiya aNNal* – Like “*Sriya:pathi*” (lord of SrI mahAlakshmi), he (garudAzhwar) also uniquely identifies ISwara.
+- *aNNal* – SEshi – lord.
+- *kazhalgaL kuRuguminO* – To be freed from worldly bondage, approach bhagavAn‘s divine feet. In the first pAsuram, AzhwAr said “*thirunAraNan thAL kAlam peRach chindhiththuymminO*” (Quickly meditate upon the divine feet of SrIman narAyaNan) and here he says “*puLLudai aNNal kazhalgaL kuRuguminO*” (Reach out to the divine feet of the lord who has garudAzhwAr as his vehicle) – this implies that just like SrI mahAlakshmi being his unique identity, garudAzhwAr is also his unique identity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr says “Since the other-worldly joy in heaven etc are temporary, you take shelter of ISwara who will establish the goal which is ever-lasting”.
+
+*padi mannu palkalan paRROdaRuththu aimpulan venRu*  
+*sedi mannu kAyam seRRArgaLum Angavanai illAr*  
+*kudi mannum in suvargam eydhiyum mILvargaL mILvillai*  
+*kodi mannu puLLudai aNNal kazhalgaL kuRuguminO*
+
+Even if they attained the svarga which is having very enjoyable settlements and is \[seemingly\] permanent (due to its existence for a long time) by giving up lands/properties and the many types of ornaments which are always worn, by winning over the sensory organs and by troubling the bodies \[in penance\] and having bushes formed around them, if they don’t take shelter of bhagavAn while staying there, they will lose such heavenly life; to acquire ever-lasting result, you should try to reach out to the divine feet of sarvESvaran who has periya thiruvadi \[garuda\] staying eternally in his dhvaja (flag). “padi mannu” also indicates “Those \[ornaments\] which are well fitting with the body”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नौवे पाशुरम में आऴ्वार् कहते हैं कि “चूँकि स्वर्ग आदि का पारलौकिक सुख भी अस्थायी (क्षणभंगुर) है, इसलिए आप सभी उस ईश्वर (सर्वेश्वर) की शरण लें जो आपको उस लक्ष्य (कैङ्कर्यं) को स्थापित करेंगे जो सदैव स्थिर है।”
+
+**नौंवाँ पाशुरम –**
+
+*पडि मन्नु पल्कलन् पट्रोडऱुत्तु  ऐम्पुलन् वॆन्ऱु  
+चॆडि मन्नु कायम् चॆट्रार्गळुम्  आङ्गवनै इल्लार्  
+कुडि मन्नुम् इन् सुवर्गम् ऎय्दियुम् मीळ्वर्गळ् मीळ्विल्लै  
+कॊडि मन्नु पुळ्ळुडै अण्णल् कऴल्गळ्  कुऱुगुमिनो।*
+
+भले ही किसी ने सदा पहने आभूषणों, भू और संपत्तियों के मोह को पूरी तरह से त्याग दिया हो, अपनी पाँचों इंद्रियों को जीत लिया हो, और घोर तपस्या में अपने शरीर को सुखाकर उस पर झाड़-झंखाड़ (झाड़ियाँ) तक उगने दी हों; ऐसे लोग यदि इन कठिन साधनों के बल पर बहुत ही आनंदमयी और (लंबे समय तक टिकने के कारण) स्थायी से प्रतीत होने वाले स्वर्ग लोक को पा भी लें, किंतु वहाँ रहते हुए भी यदि वे भगवान का आश्रय नहीं लेते, तो वे उस स्वर्ग के सुख को भी खो देंगे और उन्हें वापस नीचे गिरना पड़ेगा। इसलिए, एक कभी न नष्ट होने वाले शाश्वत फल (मोक्ष) को पाने के लिए, आप सभी, अपने ध्वज (झंडे) पर नित्य विराजमान रहने वाले *पॆरिय् तिरुवडी* (गरुड़ जी) को धारण करने वाले, सुंदर सर्वेश्वर के दिव्य चरणों के समीप पहुँचने का प्रयास करें। *“पडि मन्नु”* का अर्थ यह भी है कि “वे \[आभूषण\] जो शरीर के अंग पर बिल्कुल सही आकार में बैठता हो” \|
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। मेलुलगत्तिल् इरुक्कुम् स्वर्क्काऩुबवमुम् निलैयऱ्ऱदागैयाले निलैनिऩ्ऱ कैङ्गर्यत्तैक् कॊडुक्कुम् ईच्वरऩै अडैयुङ्गळ् ऎऩ्गिऱार्।
+
+*पडि मऩ्ऩु पल्गलऩ् पऱ्ऱोडऱुत्तु ऐम्बुलऩ् वॆऩ्ऱु*  
+*सॆडि मऩ्ऩु कायम् सॆऱ्ऱार्गळुम् आङ्गवऩै इल्लार्*  
+*कुडि मऩ्ऩुम् इऩ् सुवर्क्कम् ऎय्दियुम् मीळ्वर्गळ् मीळ्विल्लै*  
+*कॊडि मऩ्ऩु पुळ्ळुडै अण्णल् कऴल्गळ् कुऱुगुमिऩो*
+
+निलत्तैयुम् ऎप्पॊऴुदुम् अणिन्दिरुन्द पलवगैप्पट्ट आबरणङ्गळैयुम् पऱ्ऱोडु अऱुत्तु, ऐम्बुलऩ्गळैयुम् वॆऩ्ऱु, तूऱुमण्डिक्किडक्किऱ सरीरत्तै जयित्तवर्गळुम्, इन्द तवत्तिऩ् पलऩाल् पॊरुन्दि इरुक्कुम् कुडियिरुप्पैयुडैय उयर्न्द इऩिमैयैयुडैय स्वर्क्कत्तै पॆऱ्ऱालुम्, अन्द इऩ्बत्तुक्काग, अङ्गुम् ऎम्बॆरुमाऩै वणङ्गादवर्गळ् अदै इऴन्दु तिरुम्बुवार्गळ्। मीळाद इऩ्बत्तै अडैय कॊडियिले ऎप्पॊऴुदुम् इरुक्कुम् पॆरियदिरुवडियैयुडैय सर्वेच्वरऩुडैय तिरुवडिगळै अडैयप्पारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+९.पासुरम्- लौकिक मत्तु स्वर्ग सुख भोगगळु तात्कालिकवागिरुवुदरिंद, शाश्वतवाद गुरियन्नु स्थापिसि कॊडुव आ सर्वेश्वरन दैविक पादगळल्लि आश्रय पडॆयिरि ऎंदु आऴ्वार् हेळुत्तारॆ.
+
+पडि मन्नु पल्कलन् पट्ट्रोडरुत्तु ऐम्पुलन् वॆन्रु  
+सॆडि मन्नु कायम् सॆट्ट्रार्गळुम् आंगवनै इल्लार्  
+कुडि मन्नुम् इन् सुवर्गम् एय्दियुम् मीळ्वर्गळ् मीळ्विल्लै  
+कॊडि मन्नु पुळ्ळुडै अण्णल् कऴल्गळ् कुरुगुमिनो ॥
+
+गिडगळ पॊदॆगळु तम्म सुत्तलू बॆळॆयुवंतॆ कुळितु देहवन्नु श्रमपडिसिकॊंडु, कठिणवाद तपस्सन्नु माडि ऐदु इंद्रियगळन्नु गॆद्दु, भूमि, स्वत्तु, सदा धरिसिकॊंडिरुव ऒडवॆगळन्नु दान माडि, निरंतरवागि काणिसुव ( स्वर्गद जीवन दीर्घ काल इरुवुदरिंद शाश्वत ऎंदु अन्निसुत्तदॆ)आनंदमयवाद स्वर्गवन्नु पडॆदवरु भगवंतन दैविक पादगळल्लि आश्रय पडॆयदिद्दरॆ, आ स्वर्गलोकद जीवनवन्नू कळॆदुकॊळ्ळुत्तारॆ.  
+शाश्वतवाद परिणामवन्नु पडॆयलु,’ पॆरिय तिरुवडि’यन्नु(गरुडनन्नु) सदा तन्न ध्वजदल्लि हॊंदिरुव सर्वेश्वरन दैविक पादगळल्लि शरणरागि. ‘पडि मन्नु’ ऎन्नुव पदगळु देहक्कॆ चन्नागि हॊंदुव ऒडवॆगळु ऎंदु सूचिसुत्तदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  “इतर दिव्य लोकालतो पाटु स्वर्ग लोक सुखालु मॊदलैनवि  कूडा  तात्कालिकमैनवि काबट्टि, मीकु शाश्वत लक्ष्यान्नि एर्परचे आ ईश्वरुडिनि आश्रयिंचंडि”. अनि आळ्वारु विवरिस्तुन्नारु..
+
+पडि मन्नु पल्कलन् पऱ्ऱ ओडऱुत्तु ऐम्पुलन् वॆन्ऱु  
+शॆडि मन्नु कायं शॆऱ्ऱ आर्गळुं आंगवनै इल्लार्‌  
+कुडि मन्नुं इन् शुवर्गं ऎय्दियुं मीळ्वर्गळ् मीळ्विल्लै  
+कॊडि मन्नु पुळ्ळुडै अण्णल्‌ कळल्गल्  कुऱुगुमिनो
+
+ऎन्नो त्यागालु चेसि,  नित्यमु अलंकरिंचुकुने तम आभरणालु, आस्तुलु दानमुचेसि, कष्थपडि इंद्रिय नियंत्रणलु चेसि, कठोर तपस्सुलु चेसि स्वर्गानिकि वेळ्ळिना, अक्कड उन्नप्पुडु भगवानुडिनि शरणु वेडुकोकपोते, वाळ्ळु आ स्वर्ग जीवितान्नि कोल्पोतारु; शाश्वत फलितान्नि पॊंदडानिकि, पॆरिय तिरुवडि गरुडनु तन ध्वजलो नित्यमु उंचुकुने सर्वेश्वरुनि दिव्य पादालनु चेरुकोवडानिकि मीरु प्रयत्निंचालि. “पडि मन्नु” अनगा शरीरानिकि बागा सरिपोये आभरणालनु सूचिस्तुंदि.
+</details>
 </details>
 </details>

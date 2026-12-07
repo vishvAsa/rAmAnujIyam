@@ -1,7 +1,6 @@
 +++
 title = "०४ अप्पनै ऎन्रुमरप्पन्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४४ - ०४</summary>
 
 अप्पनै ऎन्रुमरप्पन्? ऎन्नागिये  
@@ -14,7 +13,7 @@ title = "०४ अप्पनै ऎन्रुमरप्पन्?"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पितरं कदा विस्मरिष्याम्य् अहं भूत्वैव, अवद्यं विना स्वं काव्यं स्वयम् उक्त्वा । अनुपम-दुष्कर्माणं माम् उज्जीव्य, आर्जवम् एव कृत्वा संचरतो गुणान् दृष्ट्वा ॥ ४ ॥
 </details>
@@ -34,7 +33,7 @@ How could I forget my father?
 आऴ्वाररु, तन्निन्द स्वामियु बहळ दॊड्ड कैङ्कर्यवन्नु माडिसिकॊण्डिद्दानॆन्दु बहळ सन्तोषगॊण्डिद्दारॆ, तृप्तरागिद्दारॆ, आ अनुभूतियन्ने ई हत्तू पद्यगळल्लि हञ्चिकॊळ्ळुत्तिद्दारॆ. “नन्नन्नु तन्न सनिहदल्ले इट्टुकॊण्डु तिद्दि, तिद्दि तन्न उपकरणवन्नागि माडिकॊण्ड नन्न स्वामिये\! तन्न कवित्वदल्लि ऒन्दू तप्पिल्लदन्तॆ निन्नन्नुकुरितु, नन्निन्द हाडिसिदॆ, नन्नष्टु पापमाडि, ननगॆ समरारू पापिगळु इल्लदन्था नन्नन्नुउद्धरिसलु नीनेस्वीकरिसि, निन्न दासनागि माडि कॊण्डॆ, नन्नन्नु मत्तष्टु, इन्नष्टु पक्वमाडि, नन्नन्तॆये इरुव अनेकरन्नु उद्धरिसलो ऎम्बन्तॆ, अल्लू अन्दरॆ वैकण्ठदल्लू, इल्लू ई भूलोकदल्लू, एळु लोकगळल्लू सञ्चरिसुत्तिद्दीयॆ. नीनु माडिद इन्थ दॊड्ड उपकारवन्नु ऎन्दिगादरू नानु मरॆयुवॆने?” ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अहं त्वम् इदम् एत्य च स्व-विषयं प्रपञ्चं स्वयं
 [[ह्यदीर्य|ह्य् उदीर्य]] निरवद्यम् अप्य् अनुपमोग्र-पापञ् च माम् ।
@@ -81,13 +80,13 @@ Thro’ me, taking care to see no blemish creeps in, at that?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्वयम् एव [[स्वस्थ|स्वस्य]] काव्यम् अगायच् चेत् किम् अप्य् आश्चर्यं नास्ति, तस्यायोग्येन मया ऽशुद्धम् अन्तरा काव्यम् अगायद् इत्य् एतम् उपकारम् इतः परं विस्मर्तुम् उपायो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 पितरं कदा विस्मरिष्यामि – उपकारकं तम् अहं कदा विस्मरिष्यामि । इतः परं
 
@@ -96,7 +95,7 @@ Thro’ me, taking care to see no blemish creeps in, at that?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यदि सर्वेश्वर स्वयं ही अपना काव्यगान करें तो कुछ भी आश्चर्य नहीं, किन्तु उनके लिये अयोग्य मेरे द्वारा काव्यगान कराया; इस उपकार को आगे भी भूलने का कोई उपाय नहीं है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -155,5 +154,86 @@ Thro’ me, taking care to see no blemish creeps in, at that?
 \(ii\) Empār would reinforce the purport of this song, by saying: “when the Lord preaches directly, as He did, in His Song Celestial (Bhagavad Gītā), such gospel is indeed absolutely free from blemishes. On the other hand, when our human ingenuity is called into play, in bringing out laudatory hymns, it is laboured out, bearing the mark of our limitations. But when God chooses us as His select instrument for the propagation of His message to the world at large, He Himself speaks, untainted by the imperfections of His medium. As a matter of fact, He rids the medium of all imperfections and it is this that the Āḻvār gratefully acknowledges in this song”.
 
 [c.f. Milton’s exclamation in his swan-song:—“Give me now my lyre, I feel the stirrings of a gift divine, within my bosom blows unearthly fire, Lit by no skill of mine”.]
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “There is nothing amazing if he sings his glories himself; but he got me who is unqualified, to do it; I have no means to forget this favour”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en AgiyE – in me  
+thappudhal inRi – without missing  
+thanai – him  
+thAn – himself  
+kavi solli – singing praises  
+oppu ilA – matchless  
+thI – cruel  
+vinaiyEnai – me, the sinner  
+uyya – to be uplifted  
+koNdu – accepted
+
+(like interacting with nithyasUris, who are unaffected by the defects of samsAram)  
+seppamE – honestly  
+seydhu thiriginRa – acting and interacting  
+sIr – quality (simplicity)  
+kaNdu – on seeing  
+appanai – one who is benefactor in this manner  
+enRu – even if he becomes harmful  
+maRappan – will I forget?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn accepted me, the matchless cruel sinner; being within me, he sang praises on him, without missing \[anything\], and uplifted me. On seeing his quality of having honest actions and interactions, even if such benefactor becomes harmful, will I forget him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *appanai enRu maRappan* – When will I forget the benefactor? \[Never\]
+
+When asked “Now, will you be able to forget him even if he causes harm to you? And, what favour did he do which makes you never forget him?”, AzhwAr says,
+
+- *en AgiyE thappudhal inRith thanaik kavi thAn solli* – When having me as a tool to sing, he sang in such a manner that he is unaffected by my defects.
+- *en AgiyE* – Being with me; embAr mercifully gives an explanation for this – if he himself sings, it will be excellent; if I sang too, I will try hard and somehow complete it. But, even while having me as a tool and singing, he completed it without getting affected by my defects.
+- *thanaik kavi thAn solli* – he sang matching the object \[himself\] of praise.
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – For having me as a tool and making me sing this, how much did I change from my previous \[materialistic\] state? Have I progressed even a little bit since then?
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – AzhwAr is saying “I am comparable to him”. Just as there is no match for his omniscience and omnipotence, there is no match for my ignorance and incapability.
+- *uyyak koNdu* – Accepting me to uplift me as said in thaiththirIya upanishath “*santhamEnam*” (the learned people accept him to exist).
+- *seppamE seydhu thiriginRa* – AzhwAr is saying “with me who has a mischievous heart, emperumAn interacted honestly just as he would interact with nithyasUris who are unaffected by the defects of samsAram”; or he is saying “emperumAn who protects me”.
+- *sIr kaNdE* – On meditating upon such qualities such as seelam (simplicity) etc, when will I forget my benefactor?
+</details>
 </details>
 </details>

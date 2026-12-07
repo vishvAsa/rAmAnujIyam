@@ -1,7 +1,6 @@
 +++
 title = "०९ इडहिलेनॊन्ऱट्टहिल्लेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९७ - ०९</summary>
 
 इडगि लेऩोऩ् ऱट्ट  
@@ -18,7 +17,7 @@ title = "०९ इडहिलेनॊन्ऱट्टहिल्लेन�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दातुं न शक्नोमि एकं [[क्षन्तु|क्षन्तुं]] न शक्नोमि पञ्चेन्द्रियाणि जेतुम् अशक्तः, नियतः सन् प्रतिकालं पुष्पाण्य् अपचीय स्तोतुं न शक्नोमि । चपले क्रूरे मन्मनसि स्नेहे वर्धमाने [[क्ररपापोऽहमज्ञानं|क्रूरपापो ऽहम् अज्ञानं]] प्राप्य, परिमृशामि क्व वा द्रक्ष्यामि चक्र-स्वामिनम् ॥ [[८|९]] ॥
 </details>
@@ -39,7 +38,7 @@ where can I find you with a discus in your hand?
 अन्नवन्निडलिल्ल \(भिक्षॆयिडलिल्ल\). स्वल्पवू \(ऒन्दु सलवू\) नीरु नीडलिल्ल. पञ्चेन्द्रियगळन्नु जयिसलिल्ल. कर्मनिरतनागि अनुदिनवू हूगळन्नु शेखरिसि पूजिसि स्तुतिसलिल्ल. हटमारियू बलिष्ठवू आद मनस्सु आशिसलु कडुपापियागिद्देनॆ. चक्रायुधद स्वामियन्ने मरॆतवनागि तडकाडुत्तिद्देनॆ. \(अवनन्नु\) नानॆल्लि काणलि\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ददे ऽन्नम् उदकं किम् अप्य् अहम् अजय्य-पञ्चेन्द्रियः
 न नैव नियतः सदा[[प्य' पचितौ|प्य् अपचितौ]] च शक्तस् सुमैः ।
@@ -141,13 +140,13 @@ Of the Lord, wielding the discus; Him where shall I behold?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[P131]] स्वामि-दर्शनोपयोगि-कर्म-योगाद्य्-उपायेषु केनापि शून्यो ऽहं द्रष्टुम् आशां करोमि चेद् दर्शनोपायो ऽस्ति किम् इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 दातुं न शक्नोमि - आर्त-विषये दृष्टे "हा हन्त!" इति कृपया किञ्चिद् दत्तं चेत्, तत् सर्वेश्वर-हृदयस्यातीव-प्रीतिकरं भवेत्, तथा किञ्चिद् अपि नाकरवम् । एकं क्षन्तुं न शक्नोमि - हस्तगत-द्रव्यस्य व्ययाकरणे ऽपि देह-परिश्रमं कृत्वा जलम् आनीय दातुम् उचितं किल; तद् अपि नाकरवम् । पञ्चेन्द्रियाणि जेतुम् अशक्तः - अन्येषाम् अपेक्षित-संविधानाकरणे ऽपि, मदर्थ-निवृत्तिं[^131_1] वा प्राप्तः किम् ? श्रोत्रादीनां विषयेषु नाशो यथा स्यात् तथा वा परिहारं नाकरवम् । नियतः सन् - [[शास्त्रेषुक्तप्रकारेण|शास्त्रेषूक्त-प्रकारेण]], उचित-कालेषु पुष्पाद्य्-उपकरणान्य् आदाय भवतश् चरणयोः समाराधनं नाकरवम् । अयं समाराधनं नाकरोत् किम् ? सूत्रं धृत्वेव शास्त्रेषु साधनतयोक्ते समाराधने ऽन्वयो नास्ति, देह-यात्रार्थं कृतम् । एतद्-सत्त्वे ऽपि भक्ति-शरीरे निवेशयितुं युज्यते, तद् अपि नास्तीत्य्-आह । एतेषां स्वरूपं न निषिध्यते, उपायत्त्वं तु निषिध्यते । चपले क्रूरे मन्मनसि चापल्येन मार्दवं स्मर्यते । तच् च - भगवद्-विषय-प्रसङ्गे ऽतिशीघ्रं तत्र प्रवणतया ऽवस्थानम् । क्रौर्यं नाम - प्रावण्ये सति पुनस् ततो निवर्तनाशक्यत्वम् ।
 
@@ -158,7 +157,7 @@ Of the Lord, wielding the discus; Him where shall I behold?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीप्रभु के दर्शन के उपयोगी कर्म, ज्ञान और भक्तियोग के मध्य, एक से भी शून्य मैं, दर्शन की अभिलाषा करूँ तो वह सम्भव है क्या ? यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -221,5 +220,90 @@ Of the Lord, wielding the discus; Him where shall I behold?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār puts himself the question whether he, who did not pursue the disciplines of ‘Karma-yoga’ etc, had at all the ‘Means’ to get at the Lord. All the above-mentioned omissions and transgressions notwithstanding, the Āḻvār fondly hopes to get hold of the Lord, gripping the discus even as Queen Yaśodhā caught hold of Śrī Kṛṣṇa red handed while gripping (stealing) butter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram, AzhwAr says “If I who don’t have the means such as karma yOga etc to see emperumAn, desire to see him, is there any means to see him?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “How will I being empty handed, yet desirous of seeing my lord who is carrying the enjoyable divine chakra, see him?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In ninth pAsuram, AzhwAr says “Having nothing in me, if I desirously call him out to see him, is there any means for me to see him?”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+onRu idagilEn onRu attagillEn – I will not give a handful of food or a glass of water for some one who is hungry or thirsty, respectively;
+
+(since I am devoid of karma yOgam in the absence of dhAnam (charity), I am, as part of gyAna yOgam)  
+aimpulan – the five senses  
+vellagillEn – unable to control them (from straying away into worldly pleasures);  
+kadavanAgi – (based on these, to be engaged in bhakthi yOgam) being an obedient person \[devotee\]  
+kAlam thORum – at appropriate times (suitable for worship)  
+pUppaRiththu – gathering flowers  
+EththagillEn – not worshipping and praising \[emperumAn\];
+
+(even while being empty-handed like these)  
+madam – being desirous (of the goal)  
+val – very firm attachment which cannot be shaken by any one  
+nenjam – heart  
+kAdhal kUra – with overflowing affection  
+val vinaiyEn – I who am having strong sins (which stop me from having enjoyment which matches such desire)  
+ayarppAy – being ignorant  
+chakkaram – having enjoyable divine chakra  
+aNNalai – lord  
+thadavuginREn – searched (to see him);  
+enguk kANban – where will I see him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I will not give a handful of food or a glass of water for some one who is hungry or thirsty, respectively; I am unable to control my five senses; I am not being an obedient person who gathers flowers at appropriate times for worshipping and praising emperumAn; \[Still\]  having a heart with desire, very firm attachment which cannot be shaken by any one and with overflowing affection, I who am having strong sins, being ignorant, searched to see the lord who is having enjoyable divine chakra; where will I see him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idagilEn* – When one sees a person who is suffering and offers him something after feeling bad for his state, that will very much please sarvESvara‘s divine heart; I have not done anything like that.
+- *onRu attagillEn* – Even if one does not desire to spend any wealth for others, at least one can physically work by carrying water and offer that \[to a thirsty person\]; I did not do that as well.
+- *aimpulan vellagillEn* – Even if one does not engage in helping others, should not one at least avoid what is hazardous for one’s own self? I did not restrain my senses from engaging in worldly pleasures.
+- *kadavanAgi* … – I did not gather flowers and other materials matching the times, and worshipped the divine feet of your highness, as ordained in SAsthram. But, has AzhwAr not engaged in worshipping emperumAn? He has never engaged in sAdhana bhakthi (bhakthi yOga as a means to attain emperumAn) which is explained in SASthram; but he is only engaged in bhakthi which is the only way for him to spend his life. If these were present, they can be counted as part of bhakthi yOga; but AzhwAr is saying, he has none of these. Here, AzhwAr is not rejecting the activity itself \[like karma, gyAna, bhakthi\], but the upAyathva (considering those acts as means) \[It is explained in mumukshuppadi sUthram 271 that, for a prapanna (surrendered person), karma becomes part of kainkaryam, gyAna becomes part of svarUpa prakASa (realising the true nature clearly), bhakthi becomes part of prApya ruchi (taste for attaining the goal) and prapaththi (surrender) becomes part of svarUpa yAdhAthmya gyAna (knowing the ultimate nature of the self)\].
+- *mada val nenjam* – madappam indicates the tender nature of the heart – that is, when hearing “*bhagavath vishayam*” (matters about bhagavAn), becoming engrossed in it at once. vanmai indicates that once a person becomes engrossed, it is difficult to take the heart away from it.
+- kAdhalkUra – with such a heart, full of love
+- *valvinaiyEn* … – I have sins which stop me from seeing him befitting my eagerness. I did not have my love fulfilled. Neither am I able to control my love towards him nor have I totally lost him since he will manifest himself to even those who slightly desire for him.
+
+What was the nature of my sins?
+
+- *ayarppAy* – Me who is foolish, ignorant.
+- *thadavuginREn* – I am searching for him even if he appears in front of me. As said in SrI rAmAyaNam ayOdhyA kANdam 42.24 “… *na thvA paSyAmi kausalyE! …*” (my eyes went behind rAma and have not returned till now. Oh kausalyE! Touch me with your hands).
+- *enguk kANban* – How can I who is empty handed, see him?
+- *chakkaraththaNNalaiyE* – How can I see sarvESvara who is holding the divine chakra in his hand? Like mother yaSOdhA held krishNa with butter in his hands, AzhwAr desires to see emperumAn with the sharp chakra in his hands.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ तलैमेल्पुनैन्देन् शरणङ्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१९ - ०४</summary>
 
 तलैमेल्पुनैन्देन् शरणङ्गळ् आलिन्  
@@ -35,7 +34,7 @@ and I am sure that no trouble will come to me.
 अवन दिव्यपादगळन्नु नन्न तलॆयमेलॆ अत्यन्त हितकरवागियू सुखवागियू इरुवन्तॆ धरिसिद्देनॆ. ई लाभवन्नु पडॆयलु नानेनु प्रयत्नपट्टॆ? प्रळयकालदल्लि ज्ञानविल्लदन्तिद्द नम्म न्नॆल्ल रक्षिसि तन्नहॊट्टॆयल्लिट्टु, नमगॆ देहवन्नू, इन्द्रियगळन्नू, कॊडुमदक्कागि बन्दु आलदॆलॆ यमेलॆ मलगिकॊण्डु बहुकालतपस्सुमाडिदवनु, नित्यसूरिगळू, देवतॆगळू, मुक्त रू, भक्तियिन्द तन्नन्नु नमस्करिसुवन्तॆ (जगत्तन्नु सृष्टिसिद नन्तर मनुष्यरू ) तिरुमलॆयल्लि ताने बन्दु निन्तु मत्तॆ तपस्सु माडुत्तिद्दानॆ. अन्तये अदे रूपदल्ले नन्न मनस्सिनल्लू बन्दु नॆलॆयागि निन्तिद्दानॆ. अवनन्नु नन्न मनस्सिनिन्द कदलिसलु यारिन्दलू साध्यविल्ल. इदन्नु चॆन्नागि अरितिरुमदरिन्दले नानु कृतकृत्यनागिद्देनॆ ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मूर्ध्नि व्यधां सुम-समौ चरणौ वटाल्प-
 पत्राधिशाय्य्-अनिमिषेषु समानतेषु ।
@@ -165,5 +164,80 @@ Where I am sure He now remains firmly enshrined.
 As a matter of fact, the Lord’s attachment to the Gnostic’s (Jñāni’s) physical form even surpasses His love for the pilgrim centres where He has condescended to shed His grace on His votaries, in ‘Arca’ (worshippable, iconic Form). This is quite understandable, seeing that the very purpose of His manifestation in ‘Arca’ Form is only to get hold of His subjects, by some means or the other. And when He gets His catch all right and it is a big haul at that, as in the case of the Āḻvār, His gratification knows no bounds. The Lord’s stay in the pilgrim centres is, therefore, not an end in itself but only a means for the reclamation of His subjects, His ultimate destination being the heart-centre of the spiritually regenerated subjects. Once the destination is reached, the means employed for reaching it get relegated to a position of secondary importance. It is then the turn of a devotee like Pēyāḻvār to request the Lord not to relax His interest in the pilgrim centres, which operate as the spring-board whence the Lord could reach His devotees, His ultimate destination. It is now a case of the Lord loving the pilgrim centres, firstly, as places adored by His devotees and secondly, out of gratitude to those centres for helping Him to reclaim His subjects, by turning them God-ward.
 
 \(ii\) It is with such a deep yearning that the Lord is firmly ensconced in the heart-centre of the Saint. There is no question of His getting out on His own. Of course, the Āḻvār, endowed with a mind soaked in God-love, will do nothing to unsettle the Lord from His coveted position inside his heart and dislodge Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “I remain contented having determined that no one can separate sarvESvaran who is residing in my heart, from me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+saraNangaL – his divine feet  
+thalai mEl – on my head  
+punaindhEn – have placed;
+
+(being agadithagatanA sAmarthyan (capable of accomplishing impossible tasks))  
+Alin ilai mEl – on a banyan leaf  
+thuyinRAn – the protector of all, who is mercifully resting  
+imaiyOr – nithyasUris  
+vaNanga – to follow him and worship him  
+malai mEl – on thirumalai (thiruvEngadam)  
+thAn – without any other expectation  
+ninRu – mercifully stood  
+en manaththuL – entering my heart  
+irundhAnai – remained firm  
+nilai – the firmness in such presence  
+pErkkal AgAmai – unable to break  
+nichchiththu – determined  
+irundhEn – (due to that) remained contented.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have placed his divine feet on my head; the protector of all who is mercifully resting on a banyan leaf, mercifully stood on thirumalai without any expectation, to have the nithyasUris follow him and worship him; I remained contented having determined that such emperumAn has entered my heart, remained firmly there and that his firmness in such presence is unbreakable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thalai mEl punaindhEn saraNangaL* – I got to decorate my head with those divine feet which are said in thirukkuRundhAndagam 6 as “*amarar sennippUvinai*” (the divine feet borne by nithyasUris on their heads). Instead of just praying to have them, I got to keep those divine feet on my head.
+
+Now, AzhwAr is explaining the efforts of emperumAn to facilitate AzhwAr getting this result; emperumAn performed penance staying in the beautiful pond \[deluge\] as said in periya thirumadal “*vaN thadaththin uL kidandhum*” to facilitate the AzhwAr getting this result.
+
+- *Alin ilai mEl thuyinRAn* – He did not see many who would pursue bhagavAn to attain the result; he thought of engaging in an activity which will become famous; we have not seen anyone who would reject this. After becoming satisfied with such stay on the banyan leaf, he descended along with the nithyasUris to thirumalai and stood there; after becoming satisfied with that also, he arrived and entered AzhwAr’s heart; since there is no one to reject him here, he stood there like a plant/tree. emperumAn entered AzhwAr’s heart as said in mUnRAm thiruvandhAdhi 76 “*poruppidaiyE ninRum punal kuLiththum*” (standing on the hilltop and taking bath in the river). He did as said in periyAzhwAr thirumozhi 5.4.9 “*panikkadalil paLLi kOLaip pazhaga vittu Odi vandhu en manak kadalil vAzha valla*” (giving up the reclining posture on the AdhiSEsha in kshIrAbdhi, he came running to the ocean of my heart). Such emperumAn.
+- *nilai pErkkal AgAmai* – I tried in many ways to drive him out, but he did not listen to that.
+- *nichchiththirundhEn* – I remained as said in thaiththirIya upanishath “*na bibhEthi*” (need not be afraid). When emperumAn’s nature is known, there is nothing wrong for the AthmA to remain fearless. thaiththirIya upanishath says “*Anandham brahmaNO vidhvAn nabibhEthi kuthaSchana ithi*” – After knowing that one’s sorrow will be drowned in his bliss, there is nothing wrong in saying that one’s sorrow will be eliminated. *kuthaSchana* – one need not fear for mistakes committed knowingly \[Though such surrendered person will not commit mistakes knowingly\].
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०९ नीराय् निलनाय्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 इति खग-कुलम् अधि निज-शुचम् अखिलां
 कथयति विलपति विभुर् अवदद् "अहम् ।
@@ -31,7 +30,7 @@ title = "+०९ नीराय् निलनाय्"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "कुत्र वा गत्वा दृष्ट्वे" (स॰ ६८.५-४) ति, "दिविषन्-नायकं दृष्ट्वे" (स॰ ६८.५-४) ति च दूतं गन्तुम् अवोचत्; ते यथा गन्तुं न शक्नुयुस् तथा स्वस्यार्त-ध्वनिना ऽनाशायात्, "तरवो ऽपि यथा कृपां कुर्युस् तथे" (स॰ ६५.६) ति - अचेतनानाम् अवसादे, [[किचिच्चैतन्यवन्तः|किञ्चिच्-चैतन्यवन्तः]] पक्षिणः शिथिली-भवन्तीत्य् अत्र प्रष्टव्यं नास्ति [[किलं|किल]]; "स्रोतो-मुख-सूक्ष्म-वालुकावद् द्रवी-भवेयुर् जली-भूताः" इत्य् उक्तम् - दूत-व्यतिरिक्त-विषये न भवति किल । स्वपरिसरे [[पादर्गात|पादगतिं]] लब्ध्वा गन्तारो न सन्ति ।
 
@@ -42,7 +41,7 @@ title = "+०९ नीराय् निलनाय्"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 - पूर्व दशक में, भगवद्विरह से दुखी आल्वार ने कई लोगों को, भगवान् के पास दूत बनाकर भेजा । उस प्रसंग में, 'कहीं भी जाकर उन से मिल कर' तथा 'परमपदनाथ से मिलकर अपना दुख निवेदन करने को कहा गया। परन्तु इस दशक में आकर श्रीसूरि, भगवान् से मिलने के लिए इतना रोये कि उन दूतों को भी चलना असम्भव हो गया। उन के इस दुख को देखकर अचेतन वृक्ष का भी हृदय पिघल गया; फिर पक्षी तो चेतन हैं । अत एव आल्वार ने विचार किया कि -- जब अचेतनों की भी मुझ पर इतनी करुणा है तब भगवान् तो परमचेतन (सर्वज्ञ) मेरी आर्त पुकार को सुनकर वे अवश्य दर्शन देगे । अपनी आर्तध्वनि के रहते हुए अन्य किसी को दूत बनाने की क्या आवश्यकता है ? यह विचार कर वे आर्तपुकार करने लगते हैं ।
 
@@ -55,5 +54,49 @@ title = "+०९ नीराय् निलनाय्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The Lord did not present Himself before the Āḻvār in spite of the errands run by his emissaries, as in the last decad. The Āḻvār, therefore, decided to raise his own clarion call of deep yearning, reaching the very Heavens, with robst faith in the fruition of his full-throated call for deliverance. It would indeed be well-nigh impossible for the Lord to stay in Heaven, once the Āḻvār’s voice is heard by Him, over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad – Seeing AzhwAr‘s great urge to unite with emperumAn through a messenger, emperumAn tries to pacify AzhwAr with his sarvAthma bhAvam (omnipresence); but since that is not visible to AzhwAr, desiring to see emperumAn with his distinguished form like arjuna who desired to see the viSvarUpam (universal form), he highlights the following aspects:
+
+1.  his being with enjoyable symbols, which is the cause for AzhwAr’s desire to see him  
+2.  his great ability to manifest his beauty and make one exist totally for him 3.  his absolute protectiveness 4.  his ability to eliminate even the strongest enemies 5.  his five different states starting with param (supreme form in paramapadham) 6.  his union with all entities 7.  his all pervading nature 8.  his having divine form 9.  his ability to control the enemies 10. his greatly distinguished nature
+
+Meditating upon these aspects, AzhwAr, due to great desire, calls out with great urge “You who have such qualities, should mercifully manifest your form so that I can see it”. For one who is set out to surrender \[to emperumAn\], this urge triggered by the desire in the goal, is the qualification.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr requested the birds to go as his messenger in “*enguch chenRAgilum kaNdu*” (wherever you see him) and in “*vAnavar kOnaik kaNdu*” (seeing the leader of residents of paramapadham); he made them melt and not go (as messenger) by his sorrowful cry; when it is said that the achEthanas (insentient entities) will feel sorry as in thiruvAimozhi 6.5.9 “*marangaLum irangum*“, there is no question of birds who have a little bit of consciousness, not melting; when AzhwAr said in thiruvAimozhi 6.8.11 “*URRinkaN nuN maNal pOl urugA niRpar nIrAyE*“, that did not exclude the birds who were ready to go as messengers. Now, there is no one to carry his message in his close proximity. Seeing “as the achEthanas are also melting, would paramachEthanan (supreme lord) not melt?’, AzhwAr tries to bring emperumAn by crying out loud. While he has the sorrowful cry, does he need anyone else to go as messenger? He is crying out so loud that emperumAn cannot sustain himself in paramapadham which is said as “*kalangAp perunagaram*” (the great town where there is disturbance) and will rush towards him. For the messengers, there are limitations in their feet or wings; but there is no limitation for his throat! Just as sIthAp pirAtti’s prison time \[in lankA\] cannot be cited a reason, AzhwAr’s suffering also cannot be cited with a reason. Just as sIthAp pirAtti’s stay in lankA is for the benefit of others, his suffering is also for the benefit of others. As SrI vAlmIkI bhagavAn documented sIthAp pirAtti’s prison time in lankA for the uplifting of the world today, though AzhwAr suffered, his prabandhams are like a water-booth in summer time for the world. Just as krishNa tormented the gOpikAs of gOkulam  with music from his divine flute, AzhwAr torments emperumAn with his voice.
+
+emperumAn feels in his divine heart “Come on! Why are you troubling me such that I cannot remain peacefully here! Did I move away from you? I have manifested my jagathAkarathai (having universe as my body) which means that whatever you hold on implies that you are holding on to me”; AzhwAr says “What is surprising about that? Do I not have the knowledge that you have the universe as your body? It is only this knowledge which makes me desire to see your distinguished form”; AzhwAr says when there is one which is apt for me, if you show me something else, it is useless. Since that (universe, universal form) is also not outside the purview of your wealth, I will accept that; by that, my bewilderment of considering your wealth as mine, is eliminated. arjuna too, after seeing the viSvarUpam, requested krishNa to manifest his distinguished form as in SrI bhagavath gIthA 11.46 “*thEnaiva rUpENa chathurbhujEna*” (please assume your four shouldered form as before). AzhwAr says “even if you don’t come taking pity on hearing my sorrowful cry, you should come here so that your wealth does not melt away”. AzhwAr’s sorrowful cry makes it difficult for emperumAn to remain peacefully in both spiritual and material realms.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

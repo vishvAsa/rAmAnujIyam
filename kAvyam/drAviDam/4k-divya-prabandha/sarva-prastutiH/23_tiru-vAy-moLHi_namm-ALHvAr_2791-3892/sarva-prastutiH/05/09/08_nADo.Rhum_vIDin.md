@@ -1,7 +1,6 @@
 +++
 title = "०८ नाडोऱुम् वीडिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२८ - ०८</summary>
 
 नाडॊऱुम् वीडिऩ्ऱिये तॊऴक्कूडुङ्गॊल् नऩ्ऩुदलीर्,  
@@ -14,7 +13,7 @@ title = "०८ नाडोऱुम् वीडिन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > प्रतिदिनं विच्छेदम् अन्तरा सेवा सम्भवेद् वा सु-ललाटाः,  
 > यन्त्र-योग्य-मधुरेक्षुभिः फलित-नीवारैर् व्याप्ते सर्वत्र ।  
@@ -38,7 +37,7 @@ that grow everywhere and wave in the breeze:”
 सुन्दरवाद मुखवन्नुळ्ळवरे, गाणवाडुवुदक्कॆ योग्यवाद, सिहियाद कब्बन्नू, हुलुसागि बॆळॆद कॆम्बत्तवन्नू, ऎल्लॆल्लू अक्कपक्कगळल्लि दट्टवाद हूविन तटाकगळन्नू उळ्ळ गद्दॆबयलुगळिन्द सुत्तुवरिदिरुव तिरुवल्लवाळिनल्लि नित्यवास माडुव स्वामिय भूमण्डलवन्नॆल्ला अळॆदुकॊण्ड तिरुवडिगळन्ने ऎडॆबिडदन्तॆ, मोक्षविल्लदन्तॆये, सेवॆ माडलु साध्यवागुवुदे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 केदार-[[बीयुजि|??]] सुम-सरस्-शीतले [[बल्लवाळवी-|वल्लवाळ्-श्री-]]
 क्षेत्रे यत्रोचित-सु-मधुरैर् इक्षुभिः पक्व-धान्यैः ।
@@ -105,13 +104,13 @@ Ponds packed with flowers lovely and rich paddy fields alongside?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 सर्वसुलभस्य तस्य चरणयोः सर्वकालं विच्छेदम् अन्तरा दास्यम् कर्तुम् उपपद्यते किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[P362]] प्रतिदिनम् इत्य् आदि - प्रतिदिनम् इति दर्श-पूर्णमासादि-व्यावृत्तिः । विच्छेदम् अन्तरेत्य् अनेन - नित्याग्निहोत्र-व्यावृत्तिः । "अवधिशून्यकालं सर्व" (स॰ ३.३.१) इत्य् उक्त-प्रकारेण किलायम् प्रार्थयेत् । आचार्योपदेशम् विश्वस्य प्रार्थयमाना वयम् इव न भवत्य् अयम्, दास्य-रस्यतया रागेणापेक्षाते किल । सु-ललाटाः - तद्-आगमनोपकारेण तस्य [[चरणयोनिपत्य|चरणयोर् निपत्य]] प्रणाम-पांसुल-परार्ध्य ललाटतया वर्तमाना युष्मान् द्रष्टुम् शक्नुयाम् किम् ? । "शिरसा प्रणामो भविता किम् (स॰ ५३.७)?" इति प्रणमेत् किलेयम्, तद् इमा अपि प्रणमेयुः कैङ्कर्ये प्रीतिमती इयम् इव, अस्याः प्रीतिम् स्वकीय-प्रीतित्वेनाध्यवस्य तिष्ठन्त्यः । यन्त्र-योग्य-मधुरेक्षुभिः - इक्षु-दण्डाः सर्वदा यन्त्र-पीडन-योग्यास् तिष्ठन्ति । [[नोवाराश्च|नीवाराश् च]] सर्वदा लवन-योग्याः परिपक्वास् तिष्ठन्ति । तत्रत्यम् सर्वम् पक्व-फलं भूत्वा तिष्ठेत् । समीपे मिथः [[संगतपुप्पेत्यादि|सङ्गत-पुष्पेत्य् आदि]] - प्रान्ते मिथः सङ्गम्य वर्तमानैः पुष्पवद्भिस् तटाकैर् युक्तः केदारैः परिवृते श्रमहरे तिरुवल्लवाल्-दिव्य-देशे । ग्रामम् तटाका आवृण्वन्ति, तटाकान् केदारा आवृण्वन्ति, अनेन प्रकारेण शीतलो भवति ग्रामः । [[जित्य|नित्य]] सन्निहितेत्य् आदि - गुणागुण-निरूपणम् विना सर्वेषाम् शिरस्सु योजनार्हतया सुलभाभ्याम् श्रीचरणाभ्याम्, अवतारवद् अवभृथम् अदत्त्वा नित्यवासम् कुर्वतः उपकारकस्योपकार एवात्राधिक्यम् असाधारणम् । भूमिम् आक्रान्तवतोर् दीर्घ-चरणयोः - प्रतिदिनम् विच्छेदम् अन्तरा सेवा सम्भवेद् वा ॥ ८ ॥ [^9_8_1]
 
@@ -120,7 +119,7 @@ Ponds packed with flowers lovely and rich paddy fields alongside?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वसुलभ श्री प्रभु के पादारविन्दों में सर्वदा अविच्छिन्न रूप से सेवा करने का हमें सौभाग्य मिलेगा क्या ? यह मनोरथ, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -178,5 +177,88 @@ Ponds packed with flowers lovely and rich paddy fields alongside?
 16 
 612 
 पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “Will it be possible to serve him eternally?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “Will it be possible to eternally enjoy the divine feet of emperumAn who is eternally residing in thiruvallavAzh which is surrounded by fertile fields?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engum – everywhere  
+Adu – swaying  
+uRu – having  
+thI – sweet  
+karumbum – sugarcane  
+viLai – well grown  
+sennelum – fresh paddy  
+Agi – becoming  
+mAdu – proximity  
+uRu – having  
+pUm thadam – ponds with blossomed flowers  
+sEr – together  
+vayal – fields  
+sUzh – surrounded  
+thaN – cool  
+thiruvallavAzh – in thiruvallavAzh  
+nIduRaiginRa – eternally residing  
+pirAn – great benefactor’s  
+nilam – earth  
+thAviya – measured and accepted  
+nIL – growing to reach everyone’s head  
+kazhal – divine feet  
+nal – being attractive due to such worship  
+nudhaleer – having forehead!  
+nAL thoRum – everyday  
+vIdu – a momentary break  
+inRiyE – without  
+thozhak kUdum kol – will it be possible to worship?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The cool thiruvallavAzh is surrounded by fertile fields which are filled with swaying sweet sugar canes and fresh paddy and are having ponds with blossomed flowers in close proximity. emperumAn, the great benefactor who is eternally residing in such thiruvallavAzh, measured and accepted the earth with his divine feet which grew to reach everyone’s head.  Oh friends who are having attractive forehead due to worshipping such emperumAn! Will it be possible for me to worship him everyday without even a momentary break?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAL thoRum* … – “*nAL thoRum*” (always) differentiates it from “*dharSa pUrNa mAsa …*” (in every paksham (fortnight)) etc. “*vIdu inRiyE*” (without a break) differentiates it from nithya agni hOthram (agni hOthram which is performed everyday \[but only at certain times of the day\]). AzhwAr is praying as said in thiruvAimozhi 3.3.1 “*ozhivil kAlam ellAm*” (At all times). AzhwAr is desiring for this continuous service to emperumAn due to his attachment as a result of his taste in servitorship unlike us who desire for service based on the faith in our AchArya’s instructions.
+- *nal nudhaleer* – Will I see you with the dust particles on your forehead due to having paid obeisances to emperumAn who has arrived? parAnguSa nAyaki will worship emperumAn as said in thiruvAimozhi 5.3.7 “*thalaiyil vaNangavumAngolO*” (can we bow to him with our head?), and they too will follow; just as she is happy in performing kainkaryam, they (her friends) are happy to see her desires fulfilled.
+- *AduRu thIm karumbum* – The sugar canes are always engaged in swaying. thI – sweetness. The fresh paddy is also ready to be harvested at all times. Everything there is ripened \[in devotion\].
+- *mAduRu pU …* – In invigorating thiruvallavAzh which is surrounded by fields which are close to ponds having flowers. The town is surrounded by ponds which are surrounded by fields – this is how the town remains cool.
+- *nIdu …* – The greatness of this abode is – unlike the incarnations, specifically thrivikrama avathAram where emperumAn placed his easily approachable divine feet on everyone’s end without checking their qualities or the lack of them, here in this dhivyadhESam, he is eternally residing and favouring everyone.
+</details>
 </details>
 </details>

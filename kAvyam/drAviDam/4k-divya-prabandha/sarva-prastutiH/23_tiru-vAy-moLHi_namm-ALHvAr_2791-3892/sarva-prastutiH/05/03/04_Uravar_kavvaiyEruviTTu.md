@@ -1,7 +1,6 @@
 +++
 title = "०४ ऊरवर् कव्वैयॆरुविट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५८ - ०४</summary>
 
 ऊरवर् कव्वै यॆरुविट्टऩ्ऩैसॊल् नीर्मडुत्तु,  
@@ -14,7 +13,7 @@ title = "०४ ऊरवर् कव्वैयॆरुविट्टु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ग्राम्याणाम् अपवादं क्षारं विकीर्य मातृ-वाक्य-जलेनाप्लाव्य, सङ्ग-[[ब्रीहिमुप्त्वाऽङ्कुरितं|व्रीहिम् उप्त्वा ऽङ्कुरितं]] मनसि महति केदारे । महानुरागं समुद्र-तुल्यतया वर्धितवान्, [[विग्रहशात्यस्मदीयः|मेघ-सदृश-विग्रह-शाल्य्-अस्मदीयः]] कृष्णः सखि ! कठिनो वा ॥ ४ ॥
 </details>
@@ -33,7 +32,7 @@ placed in my heart has grown as large as the sea:”
 ऊरवर अपवादवॆम्ब ऎरुवन्निट्टु, ताय हितवचनवॆम्ब नीरन्नु हरिसि, प्रेम\(ज्ञान\)वॆम्ब \(ऒद्दॆय\) बत्तवन्नु बित्ति, मॆळॆयिसिद मनस्सॆम्ब विस्तारवाद गद्दॆ बयलल्लि बलवागि बेरुबिट्टु, प्रेम \(भक्ति\) ऎम्ब पयिरन्नु कडलिनन्तॆ एकाकारवागि बॆळॆयिसिद कार्मुगिलन्नु होलुव देहकान्तियन्नुळ्ल नम्म अत्याकर्षकनु \(नम्म कण्णनॆम्ब रैतनु\), गॆळति, कठिणने? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विकीर्य जन-गर्हण-प्रचुर-गोमयं मातृ-वाक्-
 जलं बहु निषिच्य सङ्गमन-काम-बीजं वपन् ।
@@ -110,7 +109,7 @@ Could such a one, my mate, be dubbed cruel devoid of compassion!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "किं करिष्यति ग्राम्याणाम् अपवादः" इत्य् अवोचत्; ग्राम्योक्तापवाद-मात्रम्, स च अस्मद्-अधीनो जात इत्य् अस्ति किम् ? ग्राम्योक्तापवादं कथं मर्षयामः ? तथा च स कठिन इत्य् आह यत्किञ्चिद् एकम् उक्त्वा वा व्यावर्तनं कार्यं तस्याः, "स निर्घृणः खलु" इत्य् अवोचत्; "हताशे ! त्वया वक्तव्या वार्तेयम्, सो ऽस्माकं कां न्यूनताम् अकरोत्" इत्य् उक्ते, "ग्राम्येष्व् अपवदत्स्व् अप्य् अनिवार्ये प्रावण्ये सञ्जाते ऽप्य् एतद्-दशायाम् आगत्य [[सुखं|मुखं]] न प्रादर्शयत्, न पश्यसि" इत्य् उक्ता[^3_4_1], स इदानीम् आगत्य मुखं न प्रदर्शयति चेद् अपि, स्वेन मुखाप्रदर्शन-समये ऽपि स्वं विना ऽस्माकं केन अपि स्वास्थ्यं न स्यात् तथा ऽस्मान् अकरोत्; तेन कृतम् असमीचीनं किम् इत्य् आह ।
 
@@ -118,7 +117,7 @@ Could such a one, my mate, be dubbed cruel devoid of compassion!
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 ॥
 
@@ -133,7 +132,7 @@ Could such a one, my mate, be dubbed cruel devoid of compassion!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नायक की ओर से नायिकाके मन को लौटाने के उद्देश्य से उसकी सखी ने कहा- हे नायिके ! निश्चय ही वे, कठोर और निर्दयी हैं । इस पर नायिका ने कहा- हे निराश सखि ! यह तुम्हारी वात है, किन्तु उन्होंने हमारा क्या बिगाड़ा ? सखी - देखो न, लोकापवाद और अपने प्रति अतिशय प्रीति होने के बावजूद भी, वे आकर दर्शन नहीं दे रहे हैं । नायिका - वे भले ही नहीं आ रहे हैं, पर हमें अन्यत्र से हटाकर, अपने में अनुरक्त तो किया ही है; फिर क्या बुरा किया ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -194,5 +193,91 @@ Could such a one, my mate, be dubbed cruel devoid of compassion!
 प्रति ऊरवर – ऊरिनवर, कप्पॆ - निन्दोक्तियॆम्ब, ऎरुवु- गॊब्बरवन्नु, इट्टु हाकि, अशोल् - मातृवचनवॆम्ब, नीर्- नीरन्नु, पडुत्ति-(गद्दॆगळल्लि तुम्बि) निल्लिसि, ईरम्-आशॆयॆम्ब, नॆल् बत्तवन्नु, ऎत्ति बित्ति, मुलै - (मॊळकॆबिट्टु) बॆळॆद, नॆम्-मन सैम्ब, वॆरु शॆय्युळ - महाक्षेत्रदल्लि, वेर् अमर् – महा लोकवादवुळ्ळ, कादल्-अभिनिवेशवन्नु, कडुरैय-समुद्रदन्तॆ समृद्धवागि, विळ्ळॆवित्त - बॆळॆसिद कार् - नीलमेघ स्वभाववन्नु, अमर्- हॊन्दिरुव, मेनि-दिव्यशरीरवुळ्ळ, नमकर्ण्ण- नम्म कृष्णनु, तोरि-ऎलै सखिये !, कडियने-कूरहृदयनो ? (लुब्दनो ?) (इह महोदारनन्नु निन्दिसबहुदो ?-ऎन्दु भाववु.)
 
 ता॥ ऊरिनवर निन्दोक्तियॆम्ब गॊब्बरवन्नु हाकि, मातृवचन वॆम्ब नीरन्नु तुम्बि, आशॆयॆम्ब बत्तवन्नु बित्ति, मनस्सॆम्ब क्षेत्रदल्लि नानाविधवाद आशॆयन्नु बॆळॆसिद (सफलमाडिद) नीलमेघदन्तॆ (उदार स्वभावनागि) दिव्य शरीर कान्तियुळ्ळ नम्म कृष्णनन्नु लुब्ध नॆन्दु निन्दिसबहुदे ? ऎलै सखिये ! (नीने हेळु-ऎन्दु तात्प
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, when parAnguSa nAyaki‘s friend asks her “What are you planning to do to this cruel emperumAn who is not coming even after you are suffering in separation?”, parAnguSa nAyaki censures her friend saying “How can you say that he who nurtured great attachment in me towards him, is cruel?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. parAnguSa nAyaki said “*en seyyum Uravar kavvai*“; her friend says – even if the people are hurling accusations, at least if he shows up, we can tolerate their accusations; this being the case, he is a cruel person; she is thinking to stop parAnguSa nAyaki somehow and says “he is merciless”; parAnguSa nAyaki says “Alas! How can you say this? What bad did he do to us?”; her friend says “See, he has not showed up even in this dire situation when the people are blaming you”; parAnguSa nAyaki says “though he has not come now, he has made me to not focus on anyone else even when he is not present in front of me! Is this bad? \[No, it is good\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+UrAvar – people  
+kavvai – accusations  
+eru – manure  
+ittu – using  
+annai – mother’s  
+sol – constant advise  
+nIr – water  
+paduththu – using  
+Iram – desire  
+nel – paddy seeds  
+viththi – sowing  
+muLaiththa – sprout  
+nenjam – heart  
+perum – big  
+sey uL – in the fertile field  
+pEr – huge  
+amar – having noisy accusations of people  
+kAdhal – devotion  
+kadal puraiya – abundant like ocean  
+viLaiviththa – made to occur  
+kAr – cloud like nature  
+amar – having  
+mEni – having divine form  
+nam – our obedient  
+kaNNan – krishNa  
+thOzhi – Oh friend (who praised his qualities before and engaged me in him)!  
+kadiyanE – (now, to be blamed) has he become cruel?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Our obedient krishNa, who is having cloud like divine form, used the accusations of people as manure and mother’s constant advise as water, sowed the paddy seeds of desire and let it sprout in the fertile field of my big heart and made (abundant ocean like) devotion to occur in there amidst huge noisy accusations of people. Oh friend! has such emperumAn become cruel?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Uravar* … – Did you do all of these \[emperumAn‘s actions which are described in “*Uravar … viLaiviththa*“\]? As soon as inimical aspects were removed, people started blaming me. \[Example\] SrI rAmAyaNam AraNya kANdam “*vibhIshaNasthu dharmAthmA*” (sUrpaNakA says – vibhIshaNa is a noble/righteous soul) – they said that even before he left lankA \[i.e. he only started thinking about giving up the relatives\]; he is not having the nature of those belonging to that clan and has some differences; that distinction is highlighted by the word “*dharmAthmA*“. \[Is saying dharmAthmA, an accusation?\] As generally “*maRakkudi aRam seyyak kedum*” (in an evil society, being good is condemned); same SlOkam “*nathu rAkshasa chEstitha:*” (He does carry out demoniac activities) – he only has demoniac birth \[beyond that, there is no such demoniac qualities/activities\]. emperumAn used the accusations of people as manure. Had they not blamed her, she would have withdrawn from him; even when she was trying to forget him, the people kept reminding her about him.
+- *annai* … – The mother too, previously was thinking “she is a \[little\] daughter”, and only after hearing the accusations of the people, she came to know about it. Mother’s words – advise for her well-being. Using that as the water. Manure is done once \[or twice\], but the crop needs to be watered daily; people may hurl accusations once and stop, but the mother would be present inside the home always and be giving advise.
+- *Ira nel …* – Sowing the seeds of attachment. Her attachment is such that, even whatever she knows, it is about emperumAn only; she does not know anything other than emperumAn right from her childhood as said in thiruviruththam 60 “*mulaiyO muzhu muRRum pOndhila .. perumAn malaiyO ivaL thiruvEnkatam enRu kaRkinRa vAsagam ivaL paramE*” (Right from the age when her bosoms were not well developed \[i.e., in her childhood itself\], she was only talking about thiruvEnkatam). She did not have to develop detachment towards other aspects after initially having attachment towards them. emperumAn is the *mUlasukrutham* (original virtue) which bestowed her the knowledge about him.
+- *muLaiththa* – Even after applying manure and watering the crop, he needs to create, when it is time to sprout and acquire the strength to come out \[i.e., though the raw materials may exist, only by his sanction, subsequent transformation happens\]; \[a proof for the aforementioned statement\] SrIvishNu purANam 1.9.125 “*SarIrArOgyam aiSvaryam …*” (indhra to SrI mahAlakshmi – body, health, wealth etc occur are difficult to attain without your merciful glance) – the tools for enjoyment is first explained followed by separately highlighting the enjoyment that is derived and it is explained that his mercy is required for both. emperumAn‘s mercy is required to ensure that the result of one’s virtue is not enjoyed by another, just as a weak entity is overcome by a stronger entity.
+- *nenjap perum sey uL* – By impacting her heart with repeated samSlEsham (togetherness) and viSlEsham (separation), he expanded her heart to be like nithya vibhUthi (the vast spiritual realm, SrIvaikuNtam). In the field of heart. Adding the accusations of people as manure, having the mother’s constant advise as water, sowing the paddy seeds as desire, all of which were nurtured in the vast field of heart.
+- *pEr amar …* – It has grown in to huge love which cannot be shaken by the accusations of the people and the advise of the mother. Here “*kadal puraiya*” (abundant as ocean) is explained further in thiruvAimozhi 7.3.6 “*kadalin migap peridhAl*” (greater than ocean) and in thiruvAimozhi 10.10.10 “*adhanil periya en avA*” (my love which is greater than emperumAn) – it grew to consume ISvara himself; thus, it was AzhwAr‘s loving devotion which was nurtured by emperumAn starting from thiruviruththam 1 “*poynninRa gyAnam*” and ending with thiruvAimozhi 10.10.10. parama bhakthi \[the third and final state in para bhakthi, para gyAnam and parama bhakthi\] occurs just at the exact previous moment before the commencement of kainkaryam \[in paramapadham (spiritual realm)\]; while entering paramapadham, he must have parama bhakthi, and while entering there, he cannot be any different from those who are already present there \[with parama bhakthi\]. It is the same devotion which was bestowed by him first in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*” (unblemished knowledge and devotion), which is nurtured to this state. The huge love. The love which matches the dharmi (entity – AthmA). Another explanation – the love which can cause very noisy situation. It has caused people of the town to accuse and fight with her. amar – battle. periya thirumadal “*kAmavEL mannum silaivAy malarvALi kOththeygiRa kAdhal*” (the cupid is aiming with his flower arrow/bow). What is the difference between *Iram* (attachment) and *kAdhal* (love)? They are all different stages of love as said in SrI bhagavath gIthA 2.62 “*sangAth sanjAyathE kAma:*” (attachment leads to love); when looking at one stage, the other stage identifies the object as a different one.
+- *kAr amar mEni* – Though one may apply manure and also water the crop, unless there is rain water, the crop will not become cool; emperumAn poured down with his form. Invigorating form like a pregnant cloud.
+- *nam kaNNan* – She is not of the nature who just gets captivated by the pleasing form, but will look for mercy inside the heart. It is well known that “krishNa is a servitor for women”. krishNa who gave his form and himself to us.
+- *thOzhi* – Who are you talking like? What will he do after you, who first connected me with him, are unable to withdraw me from him as I have developed such deep attachment with him? Do you do both! You are the one who united him with me saying “he is merciful” and you are the one who is trying to take me away from him saying “he is merciless”! Has he who was identified by you as merciful, become merciless now?
+</details>
 </details>
 </details>

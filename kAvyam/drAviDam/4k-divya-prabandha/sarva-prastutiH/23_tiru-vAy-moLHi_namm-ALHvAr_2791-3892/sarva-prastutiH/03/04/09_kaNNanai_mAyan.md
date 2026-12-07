@@ -1,7 +1,6 @@
 +++
 title = "०९ कण्णनै मायन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५४ - ०९</summary>
 
 कण्णऩै मायऩ् ऱऩ्ऩैक्  
@@ -39,7 +38,7 @@ He is all things and he is everyone in the world:
 श्रीकृष्णनागि अवतरिसिद अत्याकर्षकनन्नु, अत्याश्चर्यकरवाद गुणिश्वर्यगळुळ्ळवनन्नु, पाल्गडलन्नु कडॆदु अमृतवन्नुपडॆद सर्वेश्वरनन्नु, नाशरहितनन्नु \(अच्युतनन्नु\), कॊनॆयिल्लदवनन्नु \(अनन्तनन्नु\), अनन्तन मेलॆ चॆन्नागि हॊन्दिकॊण्डु योग निद्दॆयल्लिरुववनन्नु, लोकगळन्नु उण्टु मत्तॆ हॊरहाकिद स्वामियन्नु, \(अवनु इन्थिन्थ गुणस्वभावगळवनॆन्दु\) ऎणिसुव बगॆयन्नु अरितुकॊळ्ळलारॆ. अवने ऎल्ला अचेतन वस्तुगळु ऎल्ला चेतनवस्तुगळु आगिद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वाचेतन-सर्व-चेतन-तया स्वेनैव भूत्वा स्थितं
 कृष्णं त्व् अद्भुतम् अम्बुधेर् मथनतः प्राप्तामृतं स्वामिनम् ।
@@ -49,7 +48,10 @@ He is all things and he is everyone in the world:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वाचेतनचेतनात्मकमिमं कृष्णन्तु मायामयं हृत्वाऽम्भोनिधिमन्थनादमृतमेवास्मद्विभुं चाच्युतम् । स्तुत्वाऽनन्तमनन्तशायिनमहं लोकान् गिलन्तं पुन- वात्सल्यादपि चोद्गिरन्तमधुना मातुं न वै
+[[सर्वाचेतनचेतनात्मक विमं|सर्वाचेतन-चेतनात्मकम् इमं]] [[कृष्णन्तु|कृष्णं तु]] माया-मयं  
+हृत्वाऽम्भो-निधि-मन्थनाद् अमृतम् एवास्मद्-विभुं चाच्युतम् ।  
+स्तुत्वाऽनन्तम् अनन्त-शायिनम् अहं [[लोर्का|लोकान्]] गिलन्तं पुनर्  
+वात्सल्याद् अपि [[चोरमधुना|चोद्गिरन्तम् अधुना]] मातुं न वै [[कक्कु याम्|शक्नुयाम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -198,13 +200,9 @@ Indeed all things and beings He does Himself constitute.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति अळि - रक्षणोपकारनिमित्तवागि, मक्रिन्नु-सन्नुष्टनागि, उलकमॆल्ला - सकललोकगळन्नू, पडॆत्तु-सृष्टि माडि, अवै- अवुगळु, एत्त (तन्नन्नु) स्तोत्र माडुवुदक्कागि, निन्न- निन्तिरुव, कळि मल‌-मधुसन्नियागियू एकसित पुष्पयुक्तवागियू इरुव, तुळ र्व-तुळसी मालॆयन्नु धरिसिरुव, ऎर्मा-नन्न स्वामियाद, माय नै-नवनीतचौराद्याश्चर चेष्टितवुळ्ळ, कण्णन्य-श्रीकृष्णनन्नु, मणि- माणिक्यदन्तॆ, ऒळि - कान्तियुळ्ळ, वण्णनन्नो – बण्णवुळ्ळवनॆन्दु हेळलो; ऒरुवननु - आद्वितीयनॆन्दु एनिन-आश्रितर; स्तोत्र माडुवन्तॆ निन्तिरुव, नळिर्‌मदि-शीतळचन्न कलाधारियाद, शडॆय नॆन्नॊ-जटाधारियाद रुद्रनु ऎन्नलो, नान्मुकक्कडवुळ् ऎन्नॊ- चतुरुखनाद ब्रह्मदेवनु ऎन्नलो ? (एनॆन्दु वर्णिसलि ?) 
-274
+**[[प्र|प्र॥]]** यावैयु - सकल-विधवाद अचेतन-वर्गवू, यवरु - सकल-विध-चेतन-वर्गवू, ताने - तानेयागि, कण्ण - आश्रितरिगॆ सुलभनागिरुव (कृष्ण-रूपियाद), मार्य तन्नै - [[आश्चर|आश्चर्य]]-गुण-चेष्टितनन्नु, कडल् कजैनु - समुद्र-मथनवम्माडि, अमुदम् कॊण्ण - अमृतवन्नु स्वीकरिसिद, अण्ण लै - स्वामियन्नु, अच्चु दनै - आश्रितरन्नु कैबिडदवनाद, अननै - अपरिच्छिन्न-स्वरूपादि-वैभववुळ्ळवनन्नु, अनर्तमेल् - आदिशेषन मेलॆ, नण्णि - चॆन्नागि हॊन्दिकॊण्डु, नन्नु उद्य किन्तानॆ - आदरदॊडनॆ निद्रॆ माडुत्तिरुववनन्नु, फल उण्णु - सकल-लोकगळन्नू उदरदल्लिट्टु रक्षिसि, उमि - ईचॆगॆ बरुवन्तॆ ([[P275]] उद्भविसुवन्तॆ) माडिद, मालॆ - आश्रित-वत्सलनन्नु, ऎण्णुम् आडु - निर्णयिसि [[चिन्निसुव|चिन्तिसुव]] प्रकारवन्नु, अतियर्मा - तिळियलारॆनु.
 
-ता॥ (लोकप्रधानराद ब्रह्म रुद्रादिगळू अवन विभूतिरूप ऎन्दु हेळुत्तारॆ. सकललोकगळ सृष्टियं माडि अवुगळिन्द स्तव्य नागि निन्तिरुव दिव्यतुळसीमालाधरनाद नन्न स्वामियाद (माया मयनाद, श्रीकृष्णनन्नु नानु एनॆन्दु वर्णिसलि ? दिव्य माणिक्य वर्णनॆन्नलो, आश्रितरिन्द अद्वितीयनॆन्दु स्तोत्रमाडल्पडुव चन्द्रकलाधरनाद जटाधर (रुद्रनॆन्नलो, चतुर्मुखनाद ब्रह्म देवनॆन्नलो ? (इवरिगू आप्तरात्मनु अवने ऎन्दु भाववु) (९) कण्णनै मार्यतन्नॆडल् कडॆ मुदम् 
-कॊण्म, 
-मुण्णु मिटिद्द मालॆ, 
-अलै यच्चु दनै यनननै यनर्नतु, नण्ण नन्नु पैकिन्य ऎण्णु मातॆ यर्मा यावैयुव'
+**ता॥** ([[कार कारणरूपवाद|कार्य-कारण-रूपवाद]] सकल-चेतनाचेतनगळू अवने यादुदरिन्द परिच्छेद-प्रकारवु ननगॆ तिळियदॆन्दु हेळुत्तारॆ.) सकल-विध-चेतनाचेतन-वर्गगळू ताने आगि, आश्रितरिगॆ सुलभनागियू, [[आश्चर|आश्चर्य]]-गुण-चेष्टितनागियू, समुद्र-मथन माडि अमृतवन्नु स्वीकरिसिदवनागियू, आश्रितरन्नु कैबिडदवनागियू, अपरिच्छिन्न-स्वरूप-स्वभावनागियू, शेष-शायियागियू, सकल-लोक-सृष्टि-स्थिति-लय-कर्तनागियू, आश्रित-वत्सलनागियू इरुव स्वामियन्नु परिच्छेदिसि भाविसुव प्रकारवन्नु नानु तिळियलारॆनु. (इन्तह अपरिच्छिन्न-स्वरूप-स्वभावनन्नु निर्णयिसि तिळियोणवु साध्यवल्लवॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -212,5 +210,88 @@ Indeed all things and beings He does Himself constitute.
 The Āḻvār who attempted earlier an enumeration of the Lord’s cosmic wealth, has now given it up as impossible and rests contented with a summary statement that He is the aggregate of all non-sentient things and sentient beings.
 
 Cf. the Lord’s own declaration, in Bhagavad Gītā X-19, that there is no end to the details of things and beings under His control (the vibhūtīs).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says “His vast wealth cannot be individually spoken about; we can only briefly speak about his wealth as chEthana (sentient) and achEthana (insentient) in the form of cause and effect respectively”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Not just those which have been spoken thus far, I am unable to comprehend bhagavAn‘s nature of being all sentient and insentient beings”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAvaiyum – all achEthana (insentient objects)  
+yavarum – all chEthana (sentient entities)  
+thAn – being himself  
+kaNNanai – being easily approachable for his devotees  
+mAyan thannai – one who is identified by his amazing qualities and activities
+
+(for those who are looking for ulterior favours)  
+kadal – ocean  
+kadaindhu – churned  
+amudham koNda – work for them  
+aNNalai – being sarvaswAmy (lord of all)  
+achchudhanai – being the one who never leaves his devotees  
+ananthanai – being the one with unlimited glories in his true nature etc  
+ananthan thanmEl – on thiruvananthAzhwAn (AdhiSEshan) (who is capable of securing everything inside him)  
+naNNi – fitting well  
+nangu – happily  
+uRaiginRAnai – one who is resting  
+gyAlam – when there is danger for the world that is protected by him  
+uNdu – protecting by placing it in his stomach  
+umizhndha – and then let it out free \[when safe to do so\]  
+mAlai – one who is having vAthsalyam (motherly affection)  
+eNNumARu – to (comprehensively) think  
+aRiya mAttEn – I don’t know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t know how to (comprehensively) think about emperumAn who is himself being all achEthana (insentient objects) and chEthana (sentient entities), being easily approachable for his devotees, being the one who is identified by his amazing qualities and activities, being the sarvaswAmy (lord of all) who churned the ocean and worked (even for those  who are looking for ulterior goals), being the one who never leaves his devotees, being the one with unlimited glories in his true nature etc and the the one who is happily fitting well on thiruvananthAzhwAn (AdhiSEshan) (who is capable of securing everything inside him) and resting there, who would with motherly affection, protect the world when there is danger by placing it in his stomach and would then let it out free \[when safe to do so\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNanai mAyan thannai* – krishNa whose qualities and activities amaze everyone as said in thiruvAimozhi 1.3.1 “*eththiRam*” (how is it possible?).
+- *kadal …* – emperumAn, who is the lord of all, who would take pains in churning the ocean even for those who have ulterior goals \[the goal of dhEvas is not to serve emperumAn, but immortality to enjoy worldly pleasures\].
+- *achchudhanai* – emperumAn who has the natural quality of protecting those who are surrendered to him, always without fail.
+- *ananthan* … – emperumAn rests on AdhiSEshan comfortably, not waking up even when his divine consorts engage with him by pressing their breasts on him. \[Would there be two entities with the quality of anantha (unlimited)? emperumAn and AdhiSEsha both are called anantha\] Since AdhiSEshan is situated in ultimate servitude, he even secures the supreme lord within him out of great love.
+- *gyAlam uNdu umizhndha mAlai* – \[He is of such kind nature that \] When there are people in danger, he cannot comfortably rest in there \[he would immediately rush to their help\].
+- *eNNumARu aRiya mAttEn* – Even he (krishNa) when elaborating his vibhUthi yOga (his great wealth), said in SrI bhagavath gIthA 10.19 “*nAsthyanthO vistharasya mE*” (there is no limit to my wealth); similarly, AzhwAr too is saying “I don’t know how to speak about him” after highlighting certain aspects previously.
+
+When asked “can that be explained briefly?”, AzhwAr says,
+
+- *yAvaiyum yavarum thAnE* – bhagavAn is the prakAri (underlying entity) and all chEthana and achEthana (sentient and insentient objects) are his prakAram (form/attribute).
+</details>
 </details>
 </details>

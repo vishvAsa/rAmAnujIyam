@@ -1,7 +1,6 @@
 +++
 title = "१० पिरियादाळ्चॆय्यॆन्रु पिरप्परुत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४७ - १०</summary>
 
 पिरियादाळ्चॆय्यॆन्रु पिरप्परुत्तु आळरक्कॊण्डान्  
@@ -39,7 +38,7 @@ he will have a reward that no one can obtain.
 हिन्दॊम्मॆ नरसिंहावतारवन्नु माडि, हिरण्यकशिपुविन शरीरवन्नु सीळिदवनु स्वामि. तन्नन्नु बिट्टु ऒन्दु क्षणवू अगलदन्तॆ नन्नन्नु माडि, "ननगे शेषनागि कैङ्कर्यगळन्नु माडु." ऎन्दुहेळि नन्नजन्मगळन्नु नीगि, तनगे दासनागिरुवन्तॆ नन्नन्नु इरिसिकॊण्डनु. दॊड्डवरिगॆ दास रागि, सेवॆमाडिदरॆ, असाध्यवाद प्रयोजनगळू नमगॆ सिगुववॆन्दु तोरिसि, आ कष्टवाद दारि यन्नु मैमेलॆरेखॆगळुळ्ळ, अनेक बायिगळुळ्ळ आदिशेषन मेलॆ तिरुवाट्टारिनल्लि मलगिरुव स्वामियु तोरिसिदनु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कुर्वश्लेषमृते|??]] स्व-दास्यम् इति माम् अत्यन्त-दासं व्यधाज्
 जन्मापोह्य तदा हिरण्य-वपुर्-उद्भेदी नृसिंही-भवन् ।
@@ -173,5 +172,83 @@ Unto those that remain as vassals of the great ones.
 \(i\) The Āḻvār’s great gains, far exceeding even the dreamiest of his expectations are: The Lord’s own utterance from His coral lips, inviting the Āḻvār to render unto Him unremitting service in close proximity and actually taking service from him; He has also halted the dreadful cycle of birth and death. Gains of this magnitude cannot be secured by one’s own efforts, however long and strenuous and only the Lord’s spontaneous grace, totally unrelated to one’s merit, can shower such immense benefits which the text of the song, as in the original, terms as the *attainment of unattainable gains*. And now, the Āḻvār even goes to the length of bringing within the purview cf this special category of gains, each one of the Lord’s past incarnations, as Ari [Naraśiṅga (Man-Lion) etc.] as if they were all directed towards salving the Āḻvār and catering to his exclusive enjoyment.
 
 \(ii\) It has been clearly elucidated in the episode of Kṣatrabandhu, occurring in ‘Viṣṇudharma’, how those blest by the ‘Mahātmās’, the great ones, are doled out rich benefits of rare magnitude. These mighty donors are not weighed down by considerations of either the pettiness of their recipients or the greatness of the benefits granted to them. In other words, these great souls do not shrink back and withhold their bounty, looking at the rich, intrinsic value of their gifts vis-a-vis the poor stature of the donees. As a matter of fact, even Prahlāda did not enjoy the proud privilege, conferred by the Lord on the Āḻvār, of singing ‘Tiruvāymoḻi’. Little wonder then, the Āḻvār deems it an unattainable gain attained by him, a rare piece of service, graciously assigned to him by the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “Great personalities when approached, will grant based on their standards instead of that of those who are requesting; this principle is manifested by the nAyanAr (lord) in thiruvAttARu towards me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+piriyAdhu – without separating forever  
+Atchey – perform kainkaryam  
+enRu – saying  
+piRappu – connection with birth, which is a hurdle for that (such kainkaryam)  
+aRuththu – eliminate  
+aRa – fully  
+AtkoNdAn – accepting my kainkaryam  
+anRu – long ago (when prahlAdha was tormented by his own father)  
+ariyAgi – incarnated as narasimha  
+iraNiyanai – hiraNya’s  
+Agam – body  
+kINdAn – one who tore  
+vari – stripes  
+vAL – having radiance  
+vAy – having many faces  
+aravu aNai mEl – on the divine serpent mattress  
+vAttARRAn – one who mercifully rests in thiruvAttARu  
+periyArkku – for great personalities  
+AtpattakkAl – when became servant  
+peRAdha – difficult to attain  
+payan – results  
+peRum ARu – the means to get  
+kAttinAn – showed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who incarnated as narasimha and tore hiraNya’s body long ago, who is mercifully resting in thiruvAttARu on the divine serpent mattress which is having stripes and many radiant faces, said “Perform kainkaryam forever without separating”, fully eliminated my connection with birth, which is a hurdle for such kainkaryam and accepted my kainkaryam. He also showed the means to get results which are difficult to attain and which are attained when one becomes servant of great personalities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *piriyAdhu …* – Mercifully saying “Serve me without separating”, eliminating my hurdles, he accepted my eternal service; he fulfilled our prayer which was in thiruvAimozhi 2.9 “emmA vIdu” where we asked him to say in thiruvAimozhi 2.9.4 “*enakkE Atchey*” (serve me only). He eliminated my birth as we prayed in thiruviruththam 1 “*poynninRa gyAnam*“, where we said “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly life anymore). He fully accepted our service as we prayed in thiruvAimozhi 2.9 “emmA vIdu” saying in thiruvAimozhi 2.9.4 “*thanakkEyAga*” (exclusively for him).
+- *ariyAgi …* – AzhwAr is recollecting emperumAn’s previous favour for him. \[AzhwArs think about favours done to other devotees as favours done to them\]
+- *ariyAgi* – As SrI narasimha, he effortlessly tore apart hiraNya’s rough body.
+- *anRu* – He did it that way back then; now he is doing it this way. As said in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done), eliminating my hurdles, he accepted my eternal service. He also prayed saying in thiruvAimozhi 8.5.7 “*mugappE kUvip paNi koLLAy*” (you should call me and mercifully engage me in service in your divine presence).
+- *periyAr …* – The principle that one will get results which are difficult to attain by surrendering unto great personalities, was manifested towards me by vAttARRAn (emperumAn in thiruvAttARu) who is mercifully resting on striped, radiant, many faced serpent mattress. vishNu purANam kshathrabandhu upAkyAnam “*mahAthmanAm samSrayam abhyupEthO naivAvasIdhathyathi dhurgathOpi*” (Oh vishNu! I have endured great suffering; show your mercy upon me; one who is ignorant and who has reached great personalities will not have any worries) – it is seen in the world that, after surrendering unto great personalities, such great personalities will not act seeing the lowliness of those who accept and the greatness of themselves who are granting; he manifested that towards me. Did he make prahlAdha et al to sing his glories? \[That opportunity was only granted to me\]
+</details>
 </details>
 </details>

@@ -2,7 +2,31 @@
 title = "०६ एर् मलर्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+**pravESam**
+
+AzhwAr had enjoyed, in the previous decads, the dhivyadhEsams SrI rangam, thirumalai and thiruviththuvakkOdu on which emperumAn had mercifully showered his grace. That experience created a desire in him to enjoy krishNAvathAram, which was in very close proximity to this kaliyugam. Thus, similar to nammAzhwAr’s “*minnidai madavar*” (thiruvAimozhi 6.2) padhigam, he enjoys kaNNan (krishNa) in this padhigam. In the previous (5^(th)) padhigam, he had said that he does not have anyone else to go to and felt sad that emperumAn had not showered his mercy on him. Due to that, the urge to experience emperumAn multiplied several folds in him, leading to his attaining the pathos of a pirAtti (consort of emperumAn) and he speaks in the way of cowherd girls who join with kaNNan initially and then separate from him due to love-quarrel.
+
+In “*minnidai madavAr*” padhigam, nammAzhwAr had attained the state of cowherd girls who were engaging in love-quarrel with kaNNan and composed the pAsurams in that padhigam. thirumangai AzhwAr too, in his periya thirumozhi 10.8 padhigam “*kAdhil kadippu*” had attained a similar state and composed the pAsurams in that padhigam. In this padhigam, kulaSEkhara AzhwAr has mercifully composed the pAsurams after attaining a similar state \[to nammAzhwAr and thirumangai AzhwAr\]. nammAzhwAr in 6.2 padhigam “*minnidai madavAr*” had clearly manifested his involvement with kaNNan and composed pAsurams such as thiruvAimozhi 6.2.1 “*pOgu nambi*” (Oh my benefactor! Go out of my sight), 6.2.5 “*kazhaREl nambi*” (Oh my benefactor! Do not use false words with us), 6.2.7 “*oru nAnRu thadi piNakkE*” (it is possible that we could hit you with a stick), using harsh words. thirumangai AzhwAr, in his 10.8 padhigam, had composed the pAsurams to clearly manifest the softness in his mind and gently asked “*idhuven idhuven idhuvennO*” (Why do you have to decorate yourself with all these ornaments and rich clothes and come so late here to see us?) kulaSEkhara AzhwAr, to clearly manifest that he is born in a regal clan, says “*vAsudhEvA*! *un varavu pArththE*” (Oh the son of vasudhEva! I was expecting your arrival).
+
+This AzhwAr was born at the beginning of kaliyugam. krishNAvathAram, which occurred towards the end of dhvApara yugam, happened very close to AzhwAr’s incarnation. AzhwAr was distressed that “I had not been born a bit earlier” or “I lost the opportunity to experience krishNAvathAram just like food hitting the teeth \[while eating\] and falling to the ground”. That distress caused a huge affection in him towards kaNNan, matching the love which all the five lakh girls in thiruvAyppAdi (SrI gOkulam) had towards kaNNan. As a result, he speaks in the style of the cowherd girls, in this padhigam.
+
+- pAsuram 6.1
+- pAsuram 6.2
+- pAsuram 6.3
+- pAsuram 6.4
+- pAsuram 6.5
+- pAsuram 6.6
+- pAsuram 6.7
+- pAsuram 6.8
+- pAsuram 6.9
+- pAsuram 6.10
+
+We will take up the first pAsuram of this decad, next.
+</details>
 
 ## ०१ एर् मलर्
 
@@ -136,6 +160,69 @@ yErmalar poonguzhal aayar maadhar yenai palaruLLa ivvooril,unthan maarvu thazhuv
 कीऴ्-तिरुवरङ्गत् तिरुप्पदि विषयमाग मुदल् मूऩ्ऱु तिरुमॊऴियुम्, तिरुवेङ्गडमुडैयाऩ् विषयमाग नाऩ्गान् दिरुमॊऴियुम्, मलैनाट्टिल् तिरुवित्तुवक्कोडु विषयमाग ऐन्दान् दिरुमॊऴियुम् अरुळिच्चॆय्दु इप्पडि अर्च्चावदारङ्गळिले अवगाहित्तु निऩ्ऱ आऴ्वार्, अवऱ्‌ऱिऱ्‌पोलवे विबवावदारङ्गळुळ्ळुम् इरामावदारत्तिलुम् किरुष्णावदारत्तिलुम् मिक्क ईडुबाडुडैयरादलाल् अवऱ्‌ऱिल् तिरुवुळ्ळत्तैच् चॆलुत्ति, अवऱ्‌ऱुळ्ळुम् तमक्कुच् चिलगालमे मुन्दिऩ तादलाल् समीबत्तदाऩ किरुष्णावदारत्तै निऩैत्तु अदिल् अप्पॆरुमाऩैत् ताम् अनुबविक्कप् पॆऱामऱ्‌पोऩमैक्कु इरङ्गि, अव्विरक्कत्तै अव्ववदारत्तिले आय्प्पॆण्गळ् कण्णबिराऩोडु ऊडल् कॊण्डु उरैत्त पेच्चुक्कळाल् अरुळिच्चॆय्वदु इत्तिरुमॊऴि। तिरुवाय्मॊऴियिल् “मिऩ्ऩिडै मडवार्गळ्" ऎऩ्ऱ तिरुवाय्मॊऴियुम्, पॆरिय तिरुमॊऴियिल् “कादिल् कडिप्पु” ऎऩ्ऱ तिरुमॊऴियुम् ऒक्कुम् इत् तिरुमॊऴि। नम्माऴ्वार् पगवत्विषयत्तिल् निऩ्ऱ ऊऱ्‌ऱमॆल्लाम्दोऱ्‌ऱ वऩ्मै युडैत्तायिरुक्कुम्-मिऩ्ऩिडै मडवार्; तिरुमङ्गैयाऴ्वार् तम् मार्दव मॆल्लान्दोऱ्‌ऱ मॆऩ्मैयुडैत्तायिरुक्कुम्-कादिल् कडिप्पु; इवर् तम्मुडैय राजगुलमॆल्लाम् तोऱ्‌ऱविरुक्कुम् इत्तिरुमॊऴि। क्रुष्णावदारम् तोळ् तीण्डियागैयाले ' ऒरु सॆव्वाय्क्किऴमै मुऱ्‌पडप् पॆऱ्‌ऱिलोम्, पल्लिले पट्टुत्तॆऱित्तदु!" ऎऩ्ऱु - पञ्जलक्षङ् गुडियिऱ्‌ पॆण्गळुक्कु क्रुष्णऩ् पक्कलुळ्ळ विडायॆल्लाम् तमक्कॊरुवर्क्कु मुण्डागैयाले तिरुवाय्प्पाडियिऱ्‌ पॆण्गळ् पेच्चाले पेसुगिऱार्” ऎऩ्ऱ वियाक्कियाऩ श्रीसूक्ति इङ्गु पोक्यमाग सेविक्कत्तक्कदु। कण्णबिराऩ् ऒरु पॆण् पिळ्ळैयै नोक्कि ‘नी यमुऩैयाऱ्‌ऱिऩ् मणऱ्‌कुऩ्ऱिले पोय् निल्लु, नाऩ् अङ्गे वरुगिऱेऩ्’ ऎऩ्ऱु सॊल्लि विड, अप्पडिये अवळ् अङ्गे पोय् विडियुमळवुम् निऩ्ऱु अवऩ् वरक्काणामल् वरुत्तत्तॊडु मीण्डु वन्दु, मऱ्‌ऱॊरु नाळ् अवऩैक् कण्ड पोदु प्रणय रोषन् दोऱ्‌ऱच् चॊल्लुगिऱ पासुरमायिरुक्किऱदु इप्पाट्टु। अनियायमाय् उऩ् पॊय्यैक् केट्टु मोसम् पोऩे ऩॆऩ्गिऱाळ्। इत्तिरुवाय्प्पाडियिल् ‘नाऩ् ऒरुत्तियेया यिरुक्कुम् पक्षत्तिल् इवऩुक्कु नामॊऴिय वेऱॊरुत्तियुम् पुगलिल्लै' ऎऩ्ऱु नाऩ् निऩैक्क इडमुण्डाम्: “तक्कार् पलर् तेविमार् साल वुडैयीर्" ऎऩ्ऱबडि उऩक्कुप् पत्तिऩियागप् पोरुम् पॆरुमैवाय्न्द अऴगिऱ्‌ सिऱन्द आय्प्पॆण्गळ् इव्वूरिल् (इत्तिरुवाय्प्पाडियिल्) लक्षक्कणक्काग इरुक्किऱार्गळॆऩ्बदैयुम्, अवर्गळिरुक्कुम्बोदु नाऩ् उऩ्ऩै अणैक्क आसैप्पडुदल् वीण् ऎऩ्बदैयुम् नाऩ् नॆडुनाळाग नऩ्ऱाय्त् तॆरिन्दु कॊण्डिरुन्दुम्, ' ऐयो! ऎऩक्कु नी तविर वेऱु पुगल् उण्डो? उऩ्ऩैत् तविर नाऩऱिवेऩो?" ऎऩ्ऱाऱ्‌पोलत् ताऴ्च्चि तोऩ्ऱ नी सॊऩ्ऩ वञ्जगप् पेच्चुक्कळै मॆय्यॆऩ मयङ्गि नम्बि, मिक्क मऴैबोले पॆय्गिऱ पऩियालुण्डागिय कुळिरिले अगप्पट्टु “आर् नम्मैप् पार्त्तुविडुगिऱार्गळो?" ऎऩ्ऱु कूसि, अच्चत्तिऩालुम् कुळिरिऩालुम् नडुङ्गि, कण्डवर्गळुम् वरक्कूडिय इडमागिय यमुऩै याऱ्‌ऱिऩ् मणऱ्‌कुऩ्ऱिले पॊऴुदु विडियुन्दऩैयुम् कात्तु निऩ्ऱु परिबवप्पट्टेऩॆऩ्गिऱाळ्। (वासु तेवा!) कऩविलुम् पॊय् सॊल्लियऱियाद वसुदेवर् वयिऱ्‌ऱिऱ्‌ पिऱन्द नीयुम् तन्दैयै ऒत्तिरुप्पायॆऩ्ऱु नम्बिक् केट्टेऩ् काण्! ऎऩ्ऱ कुऱिप्पु - पुलर्दल् - पॊऴुदु विडिदल्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+kaNNan had told a gOpikA (cowherd girl) to wait for him on the mound in the river yamunA. Despite waiting for him through the night, he had not come there. When he came in the early hours of the morning, she got *praNaya rOsham* (anger arising out of affection). This pAsuram describes her love-quarrel towards him.
+
+*Er malarp pUnguzhal Ayar mAdhar enaippalaruLLa ivvUril unRan*  
+*mArvu thazhuvdhaR(ku) Asaiyinmai aRIndhaRindhE unRan poyyaik kEttu*  
+*kUrmazhaipOl panikkUdhal eydhik kUsi nadungi yamunaiyARRil*  
+*vArmaNaRkunRil pularaninREn vAsudhEvA*! *un varavu pArththE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAsudhEvA* – Oh the son of vasudhEvar!  
+*Er malar pU kuzhal Ayar mAdhar –* cowherd women with beautiful flowers and fragrant hair  
+*enai palar uLLa* – many such persons living  
+*i Uril* – in this thiruvAyppAdi  
+*un than mArvu thazhuvudhaRku* – to hug your divine chest  
+*Asai inmai aRIndhu aRindhE* – knowing fully well the lack of such desire  
+*un than poyyaik kEttu* – listening to your false words  
+*kUr mazhai pOl pani kUdhal eydhi* – getting caught in the cool dew which is pouring like heavy rain  
+*kUsi* – feeling shy (about being seen by others)  
+*nadungi* – trembling (with fear and cold)  
+*yamunai ARRil* – in yamunA river  
+*vAr maNal kunRil* – on a huge mound  
+*un varavu pArththu* – expecting your arrival  
+*pulara ninREn* – I was standing until dawn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the son of vasudhEva! There are many women in this AyarppAdi with beautiful flowers and fragrant hair. Knowing fully well that I do not have the desire to hug your divine chest, listening to your false words, I came to this huge mound in the middle of river yamunA, waiting for your arrival in the dew which is pouring like heavy rain, feeling shy, trembling with fear and shyness, until the early hours of the morning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Ermalarp pUnguzhal Ayar mAdhar** – cowherd girls, with beautiful flowers, with their hair giving fragrance to the flowers
+
+**enaip palar uLLa ivvUril** – in this thiruvAyppAdi, where many such people have gathered
+
+**undhan mArvu thazhuvudhaRku Asaiyinmai aRindhu aRIndhE** – Knowing fully well that “This town has many women. You are a person common to all the women. Hence, it is not proper on my part to desire that only I should hug you”
+
+**un than poyyaik kEttu** – one false word which you said made me not to understand your svarUpam (basic nature) that you are common to everyone. What is that false word? “Do I have a refuge other than you? Do I know a girl other than you?” Hearing your words which you said as if you were obedient to me…
+
+**kUr mazhai pOl panik kUdhal eydhi** – getting caught in the chillness of dew which was pouring like heavy rains
+
+**kUsi** – feeling ashamed, thinking “Will anyone see me waiting like this, for you?”
+
+**nadungi** – trembling, out of fear and the chillness
+
+**yamunaiyARRil** – did I stand in a secluded place which no one knows? Did I not stand in the yamunA river, which everyone frequents?
+
+**vAr maNal kunRil pulara ninREn** – it is accepted that I had to stand. Did I stand in a narrow street where I could stand alone? Did I not stand on a huge mound on the shore of river yamunA where people gather together, play and make merry? Since it is a place frequented by many, instead of people thinking that I have also come here to play, did I not make it obvious to them that I have come here to unite with kaNNan and be happy?
+
+**vAsudhEvA** – Oh the son of vasudhEva! I did not stand here with faith in you, a habitual liar, when someone would ask me “Why are you standing here?” Since you are the son of vasudhEvar, who does not know lies, and who always speaks truth, I believed you would also speak only the truth.
+
+**un varavu pArththE** – I stood like this, with the desire of seeing your beauty.
+
+We will next take up the 2nd pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०२ कॆण्डैयॊण् कण्
 
@@ -261,6 +348,71 @@ In the sixth decad, Kulasekara AzhwAr assumes the role of different milk maids (
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वेऱॊरु आय्च्चियिऩ् वार्त्तै इदु।  ऎऩ् अगत्तिऱ्‌कुक् कीऴण्डै अगत्तिलिरुप्पाळॊरु पॆण्  पिळ्ळैयाऩवळ् तऩिये यिरुन्दु तयिर् कडैया निऱ्‌कैयिल् अदु कण्ड नी अवळरुगिल् ओडिच् चॆऩ्ऱु पुगुन्दु ”अम्मा! नी तऩियागत् तयिर् कडैन्दाल् ऒरु कालुम् वॆण्णॆय् पुऱप्पडमाट्टादु नाऩुम् ऒरुदलैप् पऱ्‌ऱिक् कडैन्दाल् ताऩ् विरैविल् वॆण्णॆय् काणुम् ” ऎऩ्ऱु वायाऱ्‌ सॊल्लि, उळ्ळे वेऱ्‌ऱु निऩैवु इरुक्कुम् पडि तोऩ्ऱत् तिरुट्टु विऴि विऴित्तु, मयिर् मुडि अविऴ्न्दु अलैयुम् पडियागवुम्, तामरैयिले मुत्तुप् पडिन्दाऱ्‌ पोले ऒळि पॊरुन्दिय मुगम् वेर्क्कुम् पडियागवुम्, अदरम् तुडिक्कुम् पडियागवुम् अवळोडे कूडि नी तयिर्गडैन्द वरलाऱु ऎऩक्कुत् तॆरियुमप्पा! ऎऩ्गिऱाळ्।  ‘इऩ्ऩमुम् अङ्गेये तयिर् कडैयप्पो; इङ्गे उऩक्कॆऩ्ऩ पणि!’ ऎऩ्ऱ ऊडल् उळ्ळुऱै। ' कॆण्डै यॊण्गण्” ऎऩ्ऱु तॊडङ्गित् ' तण्डयिर् नी कडैन्दिट्टवण्णम्" ऎऩ्ऩुमळवुम् इवळ् सॊऩ्ऩवुडऩे, कण्णऩ्, ' ऎदु? यार् सॊऩ्ऩदु? इप्पडिप्पट्ट सङ्गदिगळ् ऎऩ्बक्कल् ऒऩ्ऱुङ्गिडैयादु; मुऴुप् पॊय् ऎऩ्ऩ; तामोदरा! ऎऩ्गिऱाळ्। उऩ् उडम्बिल् तऴुम्बै मऱैक्कला मागिलऩ्ऱो उऩ् सॆयल्गळै मऱैक्कलावदु ऎऩ्ऱ करुत्तुत् तोऩ्ऱ।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr speaks in the voice of another gOpi (cowherd girl).
+
+*keNdai oN kaNmadavAL oruththi kIzhaiyagaththuth thayir kadaiyak*  
+*kaN(du) ollai nAnum kadaivan enRu kaLLa vizhiyai vizhiththup pukku                    *  
+*vaNdamar pUnguzhal thAzhndhulAva vANmugam vErppach chevvAy thudippath*  
+*thaNdayir nI kadaindhitta vaNNam dhAmOdharA*! *meyyaRivan nAnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*dhAmOdharA* – Oh dhAmOdharA!  
+*kIzhai agaththu* – on the house, to the east (of my house)  
+*keNdai oN kaN* – one who has eyes similar to a shining kayal (carp) fish  
+*madavAL oruththi* – a beautiful girl  
+*thayir kadaiya kaNdu* – seeing her, churning curd (alone)  
+*nAnum* – I too (along with you)  
+*ollai kadaivan enRu* – will churn immediately, saying so  
+*kaLLam vizhiyai vizhiththu* – with deceptive look  
+*pukku* – approaching and entering her place  
+*vaNdu amar pU kuzhal* – the hair, with flowers, on which beetles are sitting  
+*thAzhndhu ulAva* – swaying, in a lowered position  
+*vAL mugam vErppa* – with the radiant face perspiring  
+*sem vAy thudippa* – with the red lips quivering  
+*thaN thayir* – cold curd  
+*nI kadaindhitta vaNNam* – the way you churned  
+*nAn mey aRivan* – I know the truth, fully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh dhAmOdharA! There is a beautiful girl, with eyes matching shining carp fish, who lives to the east of my house. You saw her churning curd, all alone. Approaching and entering her house, with a deceptive look, you told her that you will help her immediately, to churn the curd. I really know \[what you are up to\] from the way you churned, with your radiant face perspiring, your reddish lips quivering and your hair, with beetles sitting on the flowers, swaying and lowering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**keNdai oN kaN madavAL oruththi** – a cowherd girl having beautiful eyes, similar to carp, and having an ignorance which will make her believe whatever her beloved told her
+
+**kIzhaiyagaththu** – AzhwAr speaks imagining himself to be a cowherd girl, thinking that he has a house in AyppAdi, and narrating an incident happening in a house located to the east of his (her) house. He says “Did you not shamelessly loiter near my house!” He describes now that event.
+
+**thayir kadaiyak kaNdu** – in order to carry out a mischievous act, would not kaNNan seek out girls who are churning curd, all alone? Locating such a girl, he ran towards that house, as if he had attained a most unattainable benefit.
+
+**ollai nAnum kadaivan enRu** – He entered saying “If you churn the curd alone, butter will not gather. To get the butter faster, I will also churn, along with you”. Just as nammAzhwAr had mercifully said in thiruvAimozhi 7-1-7 “*anRu dhEvar asurar vAnga alai kadal aravamaLAvi*” (once upon a time, with the celestial and demon entities churning, in the ocean with rising waves, using vAsuki, the snake, as the rope for churning), on that day, since it was someone else’s interest, emperumAn had allowed the celestial and demonic entities to churn the ocean until they became tired; then, he stood on both sides of the churning staff and churned the ocean himself. Here, since he was churning in order to enjoy the beauty of the cowherd girl, he churned the curd with the girl standing on one side, and himself, on the other side.
+
+**kaLLa vizhiyai vizhiththup pukku** – since she is an innocent girl, her vision, activity and thought will be focussed on churning the curd. Since he is one with deceptive eyes, his vision, activity and thought will be on enjoying her beauty, with churning of curd, as an excuse. Since she is an innocent girl, looking at his deceptive eyes and vision, she believed that he had really come to help her to churn the curd.
+
+**vaNdamar pUnguzhal thAzhndhulAva vAn mugam vErppach cheyya vAy thudippa** – while churning the curd, in order to attract her attention, he carried out activities due to which his hair, on which he had donned flowers, got lowered and swayed in the air; his radiant face started perspiring; his reddish lips quivered. If all his activities were to be described, they will be as huge as a mahAbhAratha collection of verses.
+
+**vaNdamar pUnguzhal thAzhndhulAva** – what suffering did the beetles undergo, when they came believing that your hair will be a safe place for them?
+
+**vAL mugam vErppa** – just as how pearls will appear on a lotus petal, drops of perspiration settled on his lotus-like face.
+
+**chevvAy thudippa** – his lips were quivering. Aren’t all these, symbolic of what happens when a beloved is enjoying his lady! In thamizh literature, such an exchange of emotions between a man and woman is termed as ‘*sunaiyAdal*’. The implied meaning is that such an exchange took place here.
+
+**thaN thayrl nI kadaindhitta vaNNam** – all those activities which you indulged in desirously, when you entered to churn curd. When the cowherd girl \[AzhwAr\] said this, kaNNan said “You are unnecessarily blaming me! I did not do anything like this”
+
+**dhAmOdharA! meyyaRivan nAnE** – she says that if he could hide the scars on his stomach caused by the rope when his mother tied him just as it has been mentioned in the famous pAsuram *kaNNinuN siRuththAmbinAl* (with short ropes tied together), he could hide these activities too. *dhAmOdharan* – one tied with rope on his stomach.
+
+We will take up pAsuram 6,3, next.
 </details>
 </details>
 </details>
@@ -391,6 +543,68 @@ as you grow, your magic grows with you:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वेऱॊरु आय्च्चियिऩ् पेच्चु इदु। नॆय्त्तु इरुण्डु पूवणिन्द मयिर्मुडियै युडैयाळॊरु पॆण्बिळ्ळैयै अवळुडैय मयिर् मुडियिले ताऩ् तोऱ्‌ऱमै तोऱ्‌ऱ सागूदमाग नोक्कि, इप्पडि इवळिडत्ते कण् सॆल्ला निऱ्‌क वेऱॊरुत्ति पक्कलिले नॆञ्जैच् चॆल्लवैत्तु, इप्पडि मऩस्सु अवळ् पक्कलिले इरुक्क, अवळैयुम् विट्टु वेऱॊरुत्तिक्कु “उऩक्कु नाऩ् अडियेऩ्” ऎऩ्ऱु सॊल्लि, पिऩ्ऩै अवळैयुम् विट्टु मऱ्‌ऱॊरुत्तिक्कु “ नी इऩ्ऩविडत्तिले पोय् निल्लु; नाऩ् अङ्गे वरुगिऱेऩ्” ऎऩ्ऱु ऒरु पॊय् पेसि, आग इन्नाल्वरुम् उऩ्ऩै नम्बि मोसम् पोगुम्बडि अवर्गळै वञ्जित्तुत् तुडिक्कविट्टु वेऱॊरु पॆण् पक्कल् पोय् सम्च्लेषित्ताय्; अदु वागिलुम् मॆय्दाऩो वॆऩ्ऱु पार्त्ताल् (अवळुक्कुम् मॆय्यऩल्लै) अन्दरङ्गमाग अल्लामल् पुऱम्बे तऴुविऩायत्तऩै। नी पिरायम् पुगुन्दु वळरवळर उऩ् मायैयुम् कूडवे वळर्न्दु वारानिऩ्ऱदी! अवर्गळ् पट्टबाडु नाऩुम् पडवेण्डा; इदुवरैयिल् उऩ् मायैक्कु नाऩ् इलक्काऩदु पोदुम्; अप्पाल् पोवायाग, ऎऩ्बदु उळ्ळुऱै। मरुदिऱुत्त वरलाऱु: कण्णऩ् कुऴन्दैया यिरुक्कुङ्गालत्तिल् तुऩ्ब विळैयाडल्गळ् पलवऱ्‌ऱैच् चॆय्यक्कण्डु कोबित्त यसोदै किरुष्णऩैत् तिरुवयिऱ्‌ऱिल् कयिऱ्‌ऱिऩाऱ्‌कट्टि, ओरुरलिले पिणित्तुविड, कण्णऩ् अव्वुरलै इऴुत्तुक्कॊण्डु तवऴ्न्दु अङ्गिरुन्द इरट्टै मरुगमरत्तिऩ् नडुवे ऎऴुन्दरुळिय पॊऴुदु, अव्वुरल् कुऱुक्काय् निऩ्ऱु इऴुक्कप्पट्ट पडियिऩाले अम्मरङ्गळिरण्डुम् मुऱिन्दु विऴुन्दवळविल्, मुऩ् नारदर् साबत्ताल् अम्मरङ्गळाय्क्किडन्द नळगूबरऩ् मणिक्किरीवऩ् ऎऩ्ऩुम् कुबेरबुत्तिरर्गळिरुवरुम् साबङ् तीर्न्दु सॆऩ्ऱऩरॆऩ्बदाम्। इङ्गे "मरुदिऱुत्ताय्!" ऎऩविळित्तदऩाल्। नी परुवम् निरम्बुवदऱ्‌कु मुऩ्ऩमे तीण्डिऩारैक् कॊऩ्ऱवऩादलाल् उऩ्ऩैत् तीण्ड नाऩ् अञ्जानिऩ्ऱेऩ् काण् ऎऩ्ऱु कुऱिप्पिट्टवाऱु मॆऩ्ब।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Words of another cowherd girl are mentioned in this pAsuram.
+
+*karumalark kUndhal oruththi thannaik kadaikkaNithth(u) AngE oruththi thanpAl*  
+*maruvi manam vaiththu maRRoththikk(u) uraiththoru pEdhaikkup poy kuRIththu*  
+*puri kuzhal mangai oruththi thannaip puNardhi avaLukkum meyyanallai*  
+*marudhiRUththAy*! *un vaLarththiyUdE vaLarginRadhAl unRan mAyaidhAnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*malar* – being with flowers  
+*karu kUndhal* – one having dark locks  
+*oruththi thannai* – a girl  
+*kadaik kaNiththu* – glancing at her  
+*AngE* – when such is the situation  
+*oruththi than pAl* – to another girl  
+*manam maruvi vaiththu* – keeping the mind on her firmly  
+*maRRoruththikku* – to another girl  
+*uraiththu*– telling her “I am your servitor”  
+*oru pEdhaikku* – to another girl who is ignorant  
+*poy kuRiththu* – indicating a false place (to await him there)  
+*puri kuzhal mangai oruththi thannai* – with a young girl having beautiful hair  
+*puNardhi* – you united  
+*avaLukkum* – to that girl too  
+*meyyan allai* – you said only lies  
+*marudhu iRuththAy*– Oh one who pulled down two marudha trees (during earlier days)!  
+*un valarththiyUdE* – along with your growing years  
+*un than mAyai* – your deceptiveness too  
+*vaLarginRadhu Al* – Alas! It is growing
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You were glancing at a girl with dark locks and flowers. You kept your mind firmly on another girl. To an ignorant girl you said “I am your servitor”. To a fourth girl, you indicated a place, asking her to wait for you there. You united with a young girl having beautiful hair, but to her too, you spoke only lies. Oh one who pulled down two marudha trees while being very young! Along with your growing years, your deceptiveness is growing too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**karumalarkkUndhal oruththi thannai kadaik kaNiththu** – glancing at a girl who had dark, smooth hair, decked up with flowers, making it clear that he had been won over by her hair. Had he looked at her directly, it would have been a normal event. But glancing at her brings in a sense of deception.
+
+**AngE oruththi than pAl maruvi manam vaiththu** – even as he was glancing at this girl, he was thinking firmly of another girl, making it appear that he does not know of anyone other than her. His action and mind were not in synchronisation.
+
+**maRRoruththikku uraiththu** – of the three faculties of mind, activity and word, the third one, word, was not aligned to either of the first two girls, but it was towards a third girl, telling her “I am your servitor”.
+
+**oru pEdhaikkup poy kuRiththu** – to another girl who had already known him and believed his words, he said “You go to this place and wait for me there”, indicating a place where he would meet her.
+
+**puri kuzhal mangai oruththi thannai puNardhi** – you were embracing another girl who had dishevelled hair, since she did not bother much about her hair, but was appropriate for enjoyment.
+
+**avaLukkum meyyan allai** – even embracing her was an act of falsehood.
+
+**marUdhiRuththAy** – aren’t you the one who, even as a little boy, touched two marudha trees and snapped them? The implied meaning here is that it was his wont to harass those who he had touched, right from his childhood days.
+
+**un vaLarththiyUdE vaLarginRadhAl undhan mAyaidhAnE** – along with your growing years, aren’t your deceptive activities too growing? It is important to note here that emperumAn is supreme and common to everyone. All the others are in the status of his consort and like to be touched by him. pAsurams such as these would superficially appear to be blasphemy but in truth, they are words of praise.
+
+We will take up the 4th pAsuram of the 6th decad, next.
 </details>
 </details>
 </details>
@@ -527,6 +741,63 @@ thaaymulai paalil amudhirukka thavazhndhu thaLar nadai ittuchchenRu pEymulai vaa
 वेऱॊरु आय्च्चियिऩ् पेच्चु इदु। पूर्णमाऩ परिवै युडैय तायागिय यसोदैयिऩ् मुलैयिले पोक्यमाऩ पालमुदु इरुक्कच् चॆय्देयुम् अदऩै उबेक्षित्तु, ऒरु पेय्च्चि विषम् तडविवन्द मुलैयिले वायैवैत्त पैत्तियक्कारप् पयल् इवऩ्! ऎऩ्ऱु पलरुम् एसुम्बडियाग विवेगमऱ्‌ऱ कारियत्तैच् चॆय्दवऩे! उऩ्ऩै अणैक्क वेणुमॆऩ्ऱु नाऩ् अळवऱ्‌ऱ आसैयोडु कात्तिरुक्क नाऩ् उऩ्ऩिडमऩुप्पिय ऒरुवेलैक्कारि यिडत्तिले नी पोगासत्तै उगन्दाये! उऩ् अविवेगत्तै ऎऩ्ऩ सॊल्वेऩ्? ऎऩ्ऱवाऱु। तायैविट्टुप् पेयैप्पऱ्‌ऱिऩदु पोल् इदुवुम् ऒरु अविवेगमे ऎऩ्बदु तोऩ्ऱ मुऩ्ऩडिगळिल् विळित्तबडि। (ताय् मुलैप् पालिल्) ' पालिल् ' ऎऩ्ऱविडत् तुळ्ळ एऴऩुरुबु पिरित्तु मुलै योडु कूट्टप्पट्टदु। तळर्नडै= तरैयिले कालूऩ्ऱि नडक्कुम् परुवमऩ्ऱादलाल् तट्टुत् तडुमाऱि नडत्तल्। “नञ्जै उण्ड" ऎऩ्ऱ पाडमुञ् जिऱक्कुम्। तूदि-तूदि ऎऩ्ऱवड सॊल् विगासम् पोगम्-पोगम्। आय् - मिगुदियैक् कूऱुम् ओर् इडैच्चॊल् ऎऩ्बर् सिलर्। अऩ्ऱि, आय् ऎऩ्ऱु वरुत्तत्तिऱ्‌कुम् पॆयरादलाल्, वरुत्तम् मिगुन्द कादलोडु ऎऩ्ऱुरैत्तलुमाम्। इव्विडत्तु वियाक्कियाऩ पङ्ग्ति अच्चुप्पिऴै युडैत्तॆऩ्ब।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+This pAsuram is yet another cowherd girl’s words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thAy* – the mother, yaSOdhaip pirAtti’s  
+*mulaiyil* – in (her) bosom  
+*pAl amudhu irukka* – even while nectar like milk was available (not drinking that)  
+*thavazhndhu* – crawling  
+*thaLar nadai ittuch chenRu* – walking unsteadily  
+*pEy mulai vAy vaiththu* – nursing from the bosom of demon pUthanA  
+*nanjai uNdu* – drinking milk mixed with poison  
+*piththan enRE* – called as mad  
+*piRar Esa ninRAy* – oh one who stood to be reviled by the people of the town  
+*yAn* – I  
+*Ay migu kAdhalOdu iruppa* – remaining with lot of affection  
+*nI* – you  
+*yAn vida vandha* – one who came as my (messenger)  
+*en thUdhiyOdE* – with my servant  
+*migu bOgaththai* – lot of pleasure  
+*nangu ugandhAy* – experienced well  
+*adhuvum* – even that  
+*un kOrambukku* – for your mischief  
+*ERkum anRE*– is it not appropriate?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While your mother had nectar like milk in her bosom, (not drinking it) you went crawling and with unsteady walk, to the demon pUthanA to drink her milk which was mixed with poison, to be reviled by the people of the town as being mad. While I was waiting with deep affection for you, you enjoyed with my servant who I had sent to you as my messenger. Isn’t that too appropriate, for your mischievous nature?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thAy mulaippAlil amudhu irukka** – your mother observed various rituals in order to conceive you, carried you in her womb for ten months, sustained herself when you were nursing and felt sorrowful and was unable to sustain when you weren’t nursing. When she was having nectar like milk in her bosom in order to nurture you . . . .
+
+**thavazhndhu thaLar nadai ittuch chenRu** – initially you crawled and later, when that became difficult, you walked on unsteady feet to \[where pUthanA was\]
+
+**pEy mulai vAy vaiththu nanjai uNdu** – kept your mouth on the bosom of the demon pUthanA who had no affection for you and drank her milk which was capable of killing you
+
+**piththan enRE piRar Esa ninRAy** – you stood to be reviled by the common people who said that you are incapable of distinguishing between good, which is to be accepted, and bad, which is to be rejected.
+
+Those things were done when I was a child. Now, I am grown up. What is the foolish act which I indulged in now, if you ask …
+
+**Ay migu kAdhalodu yAn iruppa yAn ida vandha en thUdhiyOdE nI migu bOgaththai nangu ugandhAy** – I was waiting for you with lot of love. I had sent my servant as my messenger to bring you to me. Did you not enjoy pleasure with her? The word *Ay* refers to *Ayam* which means gold. *Ay migu kAdhalodu* thus means a person who is waiting with desire to attain you, having love for you which will change the colour \[of the person\] like gold.
+
+**yAn iruppa nangu ugandhAy** – while I was waiting for you, with love, with my colour drained out \[due to separation from you\] you desired her, sent by me to you as my messenger, since she was my messenger. Even though you were thinking of enjoying her, she did not have any thought of embracing you. Hence, she would have become unsteady in her thoughts. Despite that, you wanted to hug her. What should I think of you!
+
+**adhuvum un kOrambukku ERkumanRE** – the word *kOrambu* refers to mischief. The meaning here is that you will get a bad name of doing mischief; there is no benefit for you.
+
+We will next take up pAsuram 6.5
+</details>
+</details>
 </details>
 ## ०५ मिन्नॊत्त नुण्णिडैयाळैक्कॊण्डु
 
@@ -646,6 +917,74 @@ Dear one, go back to them now:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वेऱॊरुत्तियिऩ् पासुरम् इदु।  मिऩ्ऩल् पोले नुण्णिय इडैयैयुडैया ळॊरुत्तियै अव्विडै नुडङ्गादबडि अणैत्तुक्कॊण्डु नळ्ळिरुळिल् पीदाम्बरत्ताले तऩ्ऩै मऱैत्तुक् कॊळ्वाऩ् पोल मुट्टाक् किट्टुक्कॊण्डु ऎऩ् वीदिवऴिये अवळुम् नीयुमागप् पोगुम् पोक्कै नाऩ् पारामऱ्‌ पोगविल्लै; नऩ्ऱाय्प् पार्त्तुक्कॊण्डे यिरुन्देऩ्। पिऩ्ऩै अवळॊरुत्तियळविलेदाऩ् मऩम् पॊरुन्दि निऩ्ऱायो; अवळै अणैत्तुक्कॊण्डु पोगैयिल् मऱ्‌ऱॊरुत्ति तॆऩ्बट्टवाऱे अवळ् उऩक्के अऱ्‌ऱुत् तीरुम्बडि अवळैक् कडैक्कणित्तु ऒरु कैयाले अवळै इऩ्ऩ विडत्ते वावॆऩ्ऱु सङ्गेदम् पण्णिऩबडियैयुम् पार्त्तेऩप्पा!, अप्पावि उऩ् स्वरूब मऱियादवळागैयाले मॆय्यॆऩ्ऱिरुक्किऱाळ्; ऐयो! पावम्!! अवळ् वॆऱुक्कुम्बडि अवळै विट्टु इङ्गे ऎदुक्कु वन्दाय्? ऎऩ्ऱवाऱे, अवऩ् "अन्दो! अङ्गऩे सिल उण्डो ऎऩक्कु? उऩ्ऩ पऩ्ऱि मऱ्‌ऱॊरुत्तियै नाऩ् अऱिवेऩो?” ऎऩ्ऱु अवऩ् सॊल्ल, स्वामिन्! कुऱैवाळरैप् पोले सिलवार्त्तैगळ् सॊल्लक्कडवीरो? नीर् पूर्णरल्लीरो? अङ्गे नडवीर् ऎऩ्गिऱाळ्। नळ्ळिरुळिल् ऒरुवर्क्कुत् तॆरियामल् पोगवेणुमॆऩ्ऱु पोगिऱवऩ् इरुळऩ्ऩ मामेऩियैत् तिऱन्दु कॊण्डे पोगलाम्; अल्लदु कऱुत्त तोर् आडैयैप् पोर्त्तुक्कॊण्डु पोगलाम्। नीयो इरुळै अगऱ्‌ऱिप् पळबळवॆऩ्ऱु प्रगासिक्कुम्बडियाऩ पीदाम्बात्तै मुट्टाक्किट्टुक् कॊण्डु पोऩाय् ; पोवदु ताऩुम् वेऱुवऴियायो? नाऩ् कण्डु वयिऱॆरियवेणु मॆऩ्ऱे ऎऩ् तॆरुवऴिये पोऩाय्, ऎऩ्ऱ करुत्तुक्कळै विरित्तुक्कॊळ्ग। (कुक्कूडल् -  मुट्टाक्कु)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Another cowherd girl pushes away kaNNan, due to love-quarrel, and tells him “Do not come here” in this pAsuram.
+
+*minnoththa nuNNidaiyALaik koNdu vIngiruLvAy enRan vIdhiyOdE*  
+*ponnoththa Adai kukkUdalittu pOginRa pOdhu nAn kaNdu ninREn*  
+*kaNNuRRavaLai nI kaNNAlittuk kaiviLikkinRadhum kaNdE ninREn*  
+*ennukk(u) avaLai vittingu vandhAy innam angE nada nambi*! *nIyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*minnoththa* – like lightning  
+*nuNNidaiyALai* – a girl with slender waist  
+*koNdu* – hugging \[her\]  
+*vIngu iruL vAy* – in pitch darkness  
+*pon oththa Adai* – with golden coloured dress  
+*kukkUdal ittu* – covering the head  
+*en than vIdhi UdE* – through my street  
+*pOginRa pOdhu* – when you were going (with her)  
+*nAn kaNdu ninREn* – I was looking at you  
+*kaNNuRRavaLai* – (further) another girl whom you saw  
+*kaNNAl ittu* – when you were glancing (at her, to be your servitor)  
+*kai viLikkinRadhum* – gesticulating with your hand (to tell her to come to a place)  
+*kaNdE ninREn* – I was looking at you only  
+*avaLaivittu*– leaving that (innocent) girl  
+*ingu* – to my place  
+*ennukku vandhAy* – why did you come?  
+*nambi* – Oh one, who is complete in all qualities!  
+*innam* – further  
+*nI angE nada* – you go back to her
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I was looking at you when you were going through my street, hugging a girl who had a slender waist, like lightning, covering your head with gold coloured dress, in pitch darkness. Even as you were going with her, you saw another girl there and signalled to her to meet you in a particular place. Oh the one, with completeness in all qualities! Why did you leave that innocent girl and come here? You may go back to her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**min oththa nuN idaiyALaik koNdu** – going with a girl with a very slender waist, as thin as lightning, and hugging her waist without hurting it.
+
+**vIngiruL vAy** – darkness was helping you such that you could not be spotted taking steps in it.
+
+**endhan vIdhiyUdE** – while going with her, couldn’t you have gone through some other street? Whose street did you think it was? Without any fear, did you not go through my street?
+
+**pon oththa Adai kukkUdalittup pOginRa pOdhu** – even as you were going, hiding yourself, did you not go with a golden dress which would have given brightness even to that darkness? Did you not go without any fear of “We are going with such and such girl. We are going through a street where a girl, who has deep affection for me, is living. We are going in pitch darkness”?
+
+**pOginRa 0pOdhu nAn kaNdu ninREn** – Unlike you, I am not one who thinks of others. Since I know “Where you are going, what you are doing” etc, I was watching as to what all you were doing.
+
+She says further that he was not true to that girl too…
+
+**kaNNuRRavaLai** – Even as you were going, hugging this girl, you spotted another girl going that way.
+
+**nI kaNNAl ittu** – you glanced at her and signalled to her to be your servitor.
+
+**kai viLikkinRadhum kaNdE ninREn** – hugging this girl, you gesticulated to that other girl with your hands “Come to that place” I saw all these.
+
+**ennukku avaLai vittu ingu vandhAy** – not knowing your nature, that innocent girl believed that you are a truthful person. Why did you leave her, making her hate you, and come here?  As soon as he heard this, kaNNan told her “Are there other people for me? Am I not one who does not have anyone other than you?” . . . .
+
+**innam angE nada nambi nIyE** – She tells him “Are you not one who is complete with all good qualities? Could you speak such words as if you were one with some shortcoming? You may go back to that place itself”
+
+We will consider pAsuram 6.6, next.
 </details>
 </details>
 </details>
@@ -771,6 +1110,66 @@ O dear one, get up and go to them:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वेऱॊरु पॆण्मणियिऩ् पेच्चु इदु।  मल्लर्गळोडु युत्तञ् जॆय्यक् कऱ्‌ऱायेयऩ्ऱि ऎऩ्ऩोडु च्रुङ्गार रसानुबवम् पण्णक् कऱ्‌ऱिलैगाण्! ऎऩ्ऱ उबालम्बम् तोऩ्ऱ ” मऱ्‌ऱॊरु तोळुडै वासुदेवा!” ऎऩ विळिक्किऩ्ऱऩळ्। अऩ्ऱॊरु नाळिरविल् नी ऎऩ्ऩोडु रमिप्पदाग वन्दु नाऩ् पडुक्कैयिल् साय्न्दवाऱे ऎऩ्ऩै उऱङ्गविट्टु नडुच्चामत्तिले मॆदुवाय् नॆगिऴ्न्दु पोय् अऩ्ऱिरवुम् मऱुनाळिरवुम् मऱ्‌ऱुळ्ळ पॆण्गळॆल्लारोडुम् सम्च्लेषित्तु इऩ्ऱु इङ्गु वन्दाय् ऎऩ्ऱु इवळ् सॊऩ्ऩवाऱे – “इप्पोदु इवळैक् कट्टियणैत्ताल् इवळदु सीऱ्‌ऱम् आऱिविडुम्” ऎऩ्ऱु निऩैत्तुक् कण्णबिराऩ् नॆरुङ्गिवर, नी यार्यारैक् तीण्डिवन्दायॆऩ्ऱदु तॆरियादु, ऎऩ्ऩैत् तीण्डादे कडक्क निल् ऎऩ्गिऱाळ्। (ऎम्बॆरुमाऩ्! नी ऎऴुन्दरुळे।) पूर्व वासऩैयाले* वन्दाय्' ऎऩ्ऱु वाय् तवऱिच् चॊल्लिविट्टेऩ्; अत्तै क्षमित्तरुळवेणुम्; तेवरीर्गळ् पॆरियमुदलिगळ्; अप्पाल् ऎऴुन्दरुळवेणुम् ऎऩ्गिऱाळ्। मल्लरोडु पॊरुदवरलाऱु: कंसऩाल् वलिय अऴैक्कप्पट्टु श्रीक्रुष्ण पलरामर्गळ् अवऩदु सबैयिऱ्‌ सॆल्लुगैयिल् इवर्गळै ऎदिर्त्तुप् पॊरुदु कॊल्लुम्बडि कंसऩाल् एवप्पट्ट साणूरऩ् मुष्टिगऩ् मुदलिय पॆरुमल्लर्गळ् सिलर् वन्दु ऎदिर्त्तु उक्किरमागप् पॆरुम्बोर् सॆय्य, अवर्गळै यॆल्लाम् अव्यादववीरर् इरुवरुम् मऱ्‌पोरिऩालेये कॊऩ्ऱु वॆऩ्ऱिट्टऩर् ऎऩ्बदाम्। अऩ्ऱि, कण्णऩ् पाण्डव तूदऩाय्त् तुरियोदऩऩिडञ् जॆऩ्ऱबॊऴुदु तुरियोदऩऩ् रहस्यमागत् तऩदु सबा मण्डबत्तिल् मिगप् पॆरिय निलवऱै यॊऩ्ऱैत् तोण्डुवित्तु अदिल् अऩेग मल्लर्गळै आयुदबाणिगळाय् उळ्ळे यिरुक्कवैत्तु अप्पडुगुऴियैप् पिऱर् अऱियवॊण्णादबडि मूङ्गिऱ्‌ पिळप्पुक्कळाल् मेलेमूडि अदऩ् मेऱ्‌ सिऱन्द इरत्तिऩासऩ मॊऩ्ऱै अमैत्तु अव्वासऩत्तिऱ्‌ कण्णऩै वीऱ्‌ऱिरुक्कससॊल्ल, अङ्गऩमे श्रीगिरुष्णऩ् अदऩ् मेल् एऱिऩमात्तिरत्तिले मूङ्गिऱ्‌ पिळप्पुक्कळ् मुऱिबट्टु आसऩम् उळ्ळिऱङ्गिप् पिलवऱैयिऱ्‌ सॆल्लुमळविल् अप्पॆरुमाऩ् मिगप्पॆरिदाग विसुवरूब मॆडुत्तुप् पल कैगळैयुम् काल्गळैयुङ् गॊण्डु ऎदिर्क्कवे, अप्पिलवऱैयिलिरुन्द मल्लर्गळ् अऴिन्दऩरॆऩ्ऱ कदैयैयुम् कॊळ्ळलाम्। वल्विऩैयेऩ् - नी ऎऩ्ऩै ऒरुत्तियैये विरुम्बि मऱ्‌ऱैयोरैक् कण्णॆडुत्तुप् पारामलिरुप्पदऱ्‌ कुऱुप्पाऩ पाक्कियमऱ्‌ऱ नाऩ्, ऎऩ्बदु करुत्तु।  इरण्डामडियिल्, ” इऱ्‌ऱैयिरविडै ” ऎऩ्ऱे पाडम् निगऴिऩुम् ” अऱ्‌ऱै यिरविडै ” ऎऩ्ऱ पाडमे वियाक्कियाऩत्तिऱ्‌कुम् पॊरुट् चेर्त्तिक्कुम् तगुम् ऎऩ्बर् पॆरियोर्। मोऩैयिऩ्बत्तिऩ् मिगुदियैक्करुदि इऱ्‌ऱैयॆऩ माऱ्‌ऱिऩर्बोलुम् पिऩ्बुळ्ळार्। अऱ्‌ऱै ऎऩ्ऱ पाडत्तिलुम् मोऩैक्कुक् कुऱैयिल्लै यॆऩ्ग ; अगऩ्ऱु' ऎऩ्ऱ सीरै नोक्कुग। इऩ्ऱु + इरवु, इऱ्‌ऱै यिरवु, अरिवै - सिऱुबॆण् ; अर् - पलर्बाल्विगुदि।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+This pAsuram reflects the angry words of a girl directed at krishNan who returns to her after leaving her and embracing a few other girls.
+
+*maRporu thOLudai vAsudhEvA*! *valvinaiyEn thuyil koNdavARE*  
+*iRRai iravidai Emathth(u) ennai innaNai mElittu aganRu nI pOy*  
+*aRRai iravum Or piRRai nALum arivaiyarOdum aNaindhu vandhAy*  
+*eRRukku nI en marungil vandhAy*? *emperumAn*! *nI ezhundharuLE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mal poru* – one who fought with wrestlers  
+*thOL udai vAsudhEvA* – Oh one who has the shoulders and who is the son of vasudhEvar!  
+*valvinaiyEn* – I, who had carried out lot of sinful deeds  
+*thuyil koNdavARE* – as soon as I slept off  
+*iRRai iravu idai Emaththu* – during the middle jAmam of that night \[a jAmam is a period of 4 hours\]  
+*in aNai mEl* – on a mattress appropriate for union  
+*ennai ittu* – making me to lie down  
+*nI aganRu pOy* – you left me  
+*aRRai iravum* – that night  
+*Or piRRai nALum* – and the subsequent day  
+*arivaiyarOdum*­ – with (all the five lakh) girls  
+*aNaindhu vandhAy* – you came after uniting with them  
+*nI* – you, who are like this,  
+*en marungil* – near me  
+*eRRukku vandhAy* – why did you come?  
+*emperumAn* – On my swAmy (lord)!  
+*nI ezhundharuL* – you may move out
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the son of vasudhEvar, and who has the shoulders with which you fought against the wrestlers! I am a cowherd girl who has carried out plenty of sinful deeds. You had put me down on an appropriate bed for union, and after I slept off, you left me. You spent that night and the subsequent day with the (five lakh cowherd) girls. Why did you come near me, after uniting with them? Oh my lord! You may move out \[from here\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maRporu thOLudai vAsudhEvA** – since you are the son of vasudhEvar, even if you behave in an unrestrained way, you cannot be stopped. The implied meaning is that since he is an uncontrollable person, his activities do not cause any surprise.
+
+**valvinaiyEn thuyil koNdavARE** – when you were near me, I did not tie you down. Alas! I had committed such sins that even my sleep became my enemy since I came to know of your activities only after you had left.
+
+**iRRai iravidai Emaththu ennai** – did you not leave me and go in the middle of the night when I should have hugged you?
+
+**innaNai mElittu nI pOy** – Since it was a comfortable mattress, you would have thought “She would sleep when I am embracing her. Once she sleeps, I could go”. You had planned well and left me.
+
+**aRRai iravum Or piRRai nALum** – that night as well as the next morning. You could not have managed to do there, what you did to me, an ignoramus. Hence, you had to stay the rest of the night as well as the whole of the next day.
+
+**arivaiyarOdum aNaindhu vandhAy** – you came, after hugging all the girls in AyppAdi (SrI gOkulam). Once she said this, he thought “The best way to pacify her is to embrace her” and went near her to embrace her.
+
+**eRRukku nI en marungil vandhAy** – I do not know as to which girl, who was not fit to be embraced, you had hugged. Don’t touch me. Stay at a distance.
+
+**emperumAn! nI ezhundharuLE** – since you had behaved in an intimate manner earlier, due to that habit, I had told you “You have come close to me”. I should not have said that. You must forgive me. Are you not a great person? I should have told you “Mercifully, you should leave”
+
+We will consdier pAsuram 6.7, next.
 </details>
 </details>
 </details>
@@ -899,6 +1298,68 @@ O young one, please go away:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 मऱ्‌ऱॊरु पॆण्णिऩ् पासुरम् इदु। कण्णबिराऩ् इवळिडत्ते मिक्क मयल् कॊण्डवऩ् पोलच् चिलवार्त्तैगळैच् चॊल्लिक्कॊण्डु वन्दवाऱे, अप्पा! उऩ् सङ्गदि ऎऩक्कुत् तॆरियुम्; पाम्बुडऩे नी नॆरुङ्गिऩ सहवा सम्बण्णि अदु पोलवे नीयुम् इरण्डु नाक्कुप्पडैत्ताय् ऎऩ्बदै नाऩ् नऩ्गु अऱिवेऩ्; कीऴुळ्ळ कालमॆल्लाम् उऩ्मायमन्दिरप् पेच्चुक्कळिल् मयङ्गि मोसम् पोऩदु पोल् इऩिमेलुम् मोसम् पोगुम्बडि अत्तऩै अऱिवुगॆट्टवळाग इप्पोदुम् नाऩिरुक्कविल्लै; आदलाल् - इवळ् इऩ्ऩुम् पऴैयबडिये यिरुक्किऱाळ्, इवळ एमात्तिविडलाम् ऎऩ्ऱु निऩैक्कादेगॊळ् ऎऩ्ऱु इवळ् सॊल्ल, अदऱ्‌कुक् कण्णबिराऩ् “नी पऴैयवळल्लैयागिलुम् नाऩ् पऴैयवऩागैयाले उऩ्ऩै उगप्पेऩ्” ऎऩ्ऩ; अदऱ्‌कु इवळ् 'ओ! नी प्रमित्तुवन्दाऱ्‌ पोलिरुक्किऱदु; नी उगक्किऱ अऴगिगळ् नाङ्गळल्लोम्; अवर्गळ् वेऱेयिरुक्किऱार्गळ्, अवर्गळिरुप्पिडङ् तेडि योडुवायाग; ऎङ्गळिरुप्पिडत्तिल् वारादेगॊळ् ऎऩ्ऱाळ्। वैगि ऎऩ्ऱदऩ् करुत्तु यादॆऩिल्, ‘उङ्गळिरुप्पिडत्तिऱ्‌कु मऱ्‌ऱुम् ऎत्तऩैयो पेर् वरुगिऱाप्पोले नाऩुमॊरुवऩ् वन्दालॆऩ्ऩ?  ऎऩ्ऩैयेऩ् पोगच् चॊल्लुगिऱाय्? ऎऩ्ऱु कण्णबिराऩ् केट्क: ऎल्लारुम् वरुम् पोदिल् उऩ्ऩै नाऩ् वरवेण्डावॆऩ्ऱु सॊल्लविल्लै; पिऱर्क्कु अदिसङ्गै उण्डाम्बडि अगालत्तिले वरुवदैत् ताऩ् मऱुक्किऱेऩ्” ऎऩ्गिऱाळ् ऎऩ्ग।  पिऱगु कण्णबिराऩ् ” नङ्गाय्! इदऱ्‌कु मुऩ् सॊल्लाद वार्त्तैगळै इऩ्ऱु पुदिदागच् चॊल्लुगिऱाये! ऎऩ्ऩै वेऱ्‌ऱुमऩिसऩाग निऩैत्तु विट्टाये!” ऎऩ्ऩ, उऩ् कळ्ळच् चॆयल्गळैयुम्  क्रुत्रिमबाषणङ्गळैयुम् मुऩ्बु नम्बिप् पट्टदु पोदुम्; इऩि वेण्डा ऎऩ्गिऱाळ्।  पुळ्ळुवम् - वञ्जगम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+These are the words of another cowherd girl spoken in the mood of love-quarrel.
+
+*paiyaravinaNaip paLLiyinAy*! *paNdaiyOm allOm nAm nI ugakkum*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pai aravin aNaip paLLiyinAy* – Oh one who sleeps on the mattress of thiruvananthAzhwAn (AdhiSEshan) who has spread out hoods!  
+*nambI –*  Oh, one who is complete!  
+*nAm* – we  
+*paNdaiyOm allOm* – are not the earlier type of people (to be caught in your deceptive talk)  
+*nI ugakkum* – being desired by you  
+*mai* – applying the black pigment \[to decorate the eyes\]  
+*ari oN* – radiant like a black coloured beetle  
+*kaNNinArum allOm* – we are not the girls with such eyes  
+*vaigi* – at unreasonable time  
+*em chEri* – to our residential place  
+*varavu ozhi nI* – you do not come  
+*seyya udaiyum* – with beautiful dress  
+*thiru mugamum* – with divine face  
+*sem kani vAyum* – with reddish lips resembling *kOvai* fruit (a type of fruit from common creeper of the hedges)  
+*kuzhalum* – with beautiful locks  
+*kaNdu* – seeing \[these\]  
+*poy* – believing your false words as true  
+*oru nAL pattadhE amaiyum* – what we had suffered on one day is more than enough  
+*puLLuvam* – deceptive words  
+*pEsAdhE pOgu* – leave this place, without saying (again)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who sleeps on the mattress of thiruvanthAzhwAn! Oh one who is complete in all qualities! We are not the girls of earlier times, to be caught in the web of your deceptive words. We are not the ones desired by you, applying black decorative pigment to our radiant eyes which look like black coloured beetles. You do not come at unreasonable times to our neighbourhood. We have suffered enough believing your false words as true, looking at your beautiful dress, divine face, reddish lips, beautiful locks etc. Leave this place, without saying those deceptive words, again.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pai aravin aNaip paLLiyinAy** – kaNNan (krishNa), looking at her mood of love-quarrel, tells her “Even if you do not like me, I like you. Am I not the one who is reclining on thiruvananthAzhwAn, thinking about protecting the entire worlds?” Referring to this, she calls him as one who is reclining on the mattress of AdhiSEshan.
+
+**paNdaiyOm allOm nAm** – Since we now know the activities which you indulge in, to subjugate us to you, do not think of us as the earlier ones. She says that they have gone away from their old thought of “*nAgaNai misai nambirAn charaNE SaraN namakku*” as said in thiruvAImozhi 5-10-11 (The divine feet of the one who is reclining on thirvnanthAzhwAn are the refuge for us). The fact that she, who has been believing that the reclining position of emperumAn on AdhiSEshan is her refuge, is now doubting him because he has delayed in coming to her, shows her involvement with kaNNan.
+
+When he said “Even though you are not the earlier ones, I am always of the old type only, enjoying you always”, she says . . . .
+
+**nI ugakkum mai ari oN kaNNinArum allOm** – she says “We are not the old type that you enjoy”. Since the description is about the eyes, the implied meaning is that “We are not the type to make you bewildered with our beautiful eyes and act in an unrestrained manner”.  The meaning for the term *mai ari oN kaN* could be considered as either ‘beautiful eyes which will win over the black pigment applied to it’ or as ‘beautiful eyes which are like the black decorative pigment and like the black beetle’. The word *ari* refers to both defeating an enemy and beetles. When he asks “What do you want me to do?” she says ….
+
+**em chEri varavozhi nI** – it is enough if you do not come to our neighbourhood where our orders alone will be carried out. He says “It is a common place for everyone. Why do you say that only I should not come?” She responds saying “I am only saying not to come when I am alone lest others think ‘Why is he coming when there is no one else? Possibly there is some connection between them’. I am not telling you not to come when others are also going around this place”. He started using certain weapons during the times when she tells him not to come. Since he becomes submissive when she speaks, he starts carrying out certain activities such that she cannot speak. Pointing out to these, she says further …
+
+**seyya udaiyum thirumugamum sengani vAyum kuzhalum kaNdu** – he indulged in activities such as adjusting his dress, showing his face by going in front of her, smiling at her, decorating his hair etc. These are the weapons available to him to subjugate her to his wishes. As soon as he did all these, she denied. In other words, she closed her eyes. When he asks “Why are closing you closing your eyes, foregoing the benefit of having your eyes?” she says ….
+
+**poyyoru nAL pattadhE amaiyum** – She says “Is my suffering not enough when I had believed all that you had said in the past?” When he tried to speak a few words implying whether he would say such words, she says …
+
+**puLLuvam pEsAdhE pOgu** – We can hear you only if we see you. When we do not want to even see you, where is the question of hearing your words? We have suffered enough, hearing your words. There is no purpose in your trying to speak, when we do not even wish to see you. The word *puLLuvam* refers to deception. She says “Do not use again your deceptive tactics with us when we already know about those.” kaNNan now says “You are asking me to go. Is there any refuge for me other than you?” She says …
+
+**nambI** – when you are complete with all your qualities, should you talk like someone who is deficient in anything? We have understood that you are complete in all respects, not expecting anything from anyone, and that there is no congruence between what you speak and how you act. There is no purpose in speaking a few words as if you are deficient in something which you expect to set right through us. Leave this place.
+
+We will take up pAsuram 6.8, next.
 </details>
 </details>
 </details>
@@ -1036,6 +1497,65 @@ yennai varugavena kuRiththittu inamalar mullaiyin pandhar neezhal manni avaLai p
 मऱ्‌ऱॊरु पेदैयिऩ् पेच्चु इदु। ऎऩक्कु मुऩ्ऩमे ऒरुत्तियै ऒरु मुल्लैप् पन्दलिले वन्दु निऱ्‌कुम्बडि सङ्गेदम् सॆय्दु विट्टुप् पिऱगु ताक्षिण्यत्तिऱ्‌काग ऎऩ्ऩैयुम् ओरिडत्ते वरुमाऱु कुऱिप्पिट्टु वैत्ताय्; अवळ् अङ्गे कुडिल्गट्टि नॆडुम्बोदागक् कात्तिरुन्दाळ्, अवळोडे अणैवदऱ्‌काग नी पोऩवाऱे उऩ्ऩै अडियॊऱ्‌ऱिप् पिऩ्ऩे वन्द ऎऩ्ऩैक् कण्डु कलङ्गि यॆऴुन्दु, कीऴे पोट्टिरुन्द पीदगवाडैयैयुम् कैयिले ऎडुत्तुक्कॊण्डु ऎऩ्ऩिडत्तिल् अञ्जिऩवऩ् पोल नडित्तु ऒडिप्पोऩाय्। इच्चमयम् तप्पिक्कॊण्डु पोऩालुम् मऱ्‌ऱॊरुसमयम् नी ऎऩ् कैयिल् अगप्पडामऱ्‌पोगाय्, अप्पोदु नाऩ् ऎऩ् कोबत्तैत् तणित्तुक्कॊळ्ळुम् वऴि तेडुवेऩ् किडाय् ऎऩ्गिऱाळ्। [ऎऩ्सिऩम् तीर्वऩ् नाऩे] ऎऩ्गिऱविडत्तैक् कोयिलिल् तिरुवत्ययनोत्सवदत्तिल् “उय्न्द पिळ्ळै” ऎऩ्बारॊरु अरैयर् अबिनयिक्कुम्बोदु, कैयाले अडिप्पदुम् कालाले तुवैप्पदुमाय् अबिनयित्तार्।  अदावदु, - मऱुबडियुम् नी ऎऩ् कैयिल् अगप्पडुम्बोदु उऩ्ऩै नाऩ् कैयालडित्तुम् कालाल् तुगैत्तुम्  ऎऩ् कोबत्तैत् तणित्तुक् कॊळ्वेऩ् ऎऩ्बदागक् करुत्तै विरित्तार्।  अप्पोदु कोष्टियिल् ऎऴुन्दरुळियिरुन्द ऎम्बार् इङ्ङऩे अरैयर्गाट्टिय अबिनयत्तैक् कडाक्षित्तु अरैयर्क्कु रासिक्यम् पोरादॆऩ्ऱु तिरुवुळ्ळम् पऱ्‌ऱि, ” कॆडुवाय्! अप्पडि अवळ् सॆय्दाळागिल् “ममसिरसिमण्डऩम् कोबिगादाडऩम्” ऎऩ्ऱिरुक्किऱ कण्णऩुक्कु अदु वरुत्तमो! वेप्पिलैयुरुण्डैयो? इदु अवऩुक्कु अलप्यलाबमागुमऩ्ऱो आगैयाल् अदुवऩ्ऱु करुत्तु; मुगङ्गॊडुक्कामल् मुगत्तै माऱवैत्तु ऎऩ् कोबत्तैत् तणित्तुक् कॊळ्वेऩ् ऎऩ्ऩुङ् गरुत्तुत् तोऩ्ऱ, कैयिट्टु मुगत्तै मऱैत्तुत् तिरियवैत्तरुळिक् काट्ट वेणुमॆऩ्ऱु ताम् अव्वाऱाग अबिनयित्तुक् काट्टिऩार् ऎऩ्ऱु प्रसित्तम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+This pAsuram is the words spoken by another cowherd girl, in the pathos of love-quarrel.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ennai varuga ena* – calling me (to a particular place)  
+*kuRiththittu* – notifying the place  
+*inam malar mullaiyin pandhar nIzhal* – in the shadow of the jasmine shed, having plenty of flowers  
+*manniyavaLai* – one who had taken residence there, awaiting him  
+*puNarappukku* – to unite with her  
+*maRRu ennaik kaNdu* – later, looking at me  
+*uzhaRA negizhndhAy* – moved away, distressed  
+*pon niRa Adaiyai* – the divine dress  
+*kaiyil thAngi* – holding in your hand  
+*poy* – falseness  
+*achcham kAtti* – acting as if you were scared of me  
+*nI pOdhiyElum* – even if you escaped (from me)  
+*innam* – hereafter  
+*Ingu* – here  
+*en kai agaththu* – to my place  
+*oru nAL varudhiyEl* – if you come on a day  
+*nAn en sinam thIrvan* – I will get rid of my anger
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You had told me to come to a particular place. \[When I reached that place\] I found that you were waiting to unite with a girl who had taken residence under the jasmine shed, which had plenty of flowers. After looking at me, you went away from the place, in distress, holding your divine dress in your hand. Even though you acted as if you were scared of me and escaped from me, if you come to my place one day, in future, I will take my revenge on you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ennai varuga enak kuRiththittu** – you had told me, your servitor, to come to a particular place.
+
+**ina malar mullaiyin pandhar nIzhal manniyavaLai** – you were hugging a girl, who you had earlier told to come to the place which was in the shadow of a jasmine shed, which had abundance of blossomed flowers. Through the term *manniyavaLai* it is clear that he had specified that place to that other girl a long time back and that she had taken residence under the jasmine shed, awaiting him.
+
+**manniyavaLaip puNarappukku** – he started hugging that girl, who had taken residence there.
+
+**maRRu ennaik kaNdu uzhaRA negizhndhAy** – you had planned in your mind to hug her for a long time and during the time that you were with her, after seeing me, you went away from the place, in a distressed manner. Since he had asked both the girls to come to that place, it is clear that he had planned to make both of them to long for him.
+
+**ponniRa Adaiyaik kaiyil thAngi** – holding in the hand, the golden coloured dress worn on the upper part of the body
+
+**poy achcham kAtti nI pOdhiyElum** – even if you go away from me, putting on an act of being fearful of me. That he feigned that he was scared after looking at her and left the place is clear from his smiling at her from his hiding place. He feigned fear only to scare these two girls. If he had really been fearful, would he have told both of them to come to the same place? Only to prove that he was really not truthful to either of them, he had feigned fear.
+
+**pOdhiyElum** – his desire at that point of time was just to escape from her. He did that exactly.
+
+**innam en kaiyagaththu Ingu oru nAL varudhiyEl** – since you do not have an integral nature, it is certain that one day you are going to get caught by me. If you get caught like that ….
+
+**en sinam thIrvan nAnE** – I am going to take revenge for the anger which you have created now in me.
+
+periyavAchchAn piLLai, the commentator for this prabandham, has narrated an incident which occurred in SrI rangam, during the time of bhagavadh rAmAnujar. An araiyar (araiyars are kainkaryaparars (servitors) in the temple, who are experts in describing the meanings of pAsurams through dance movements), uyndhapiLLai, was giving explanation to this pAsuram through dance movements. At that time, the divine brother of emperumAnAr (rAmAnujar), and his disciple, embAr, was mercifully present in that gathering. When the araiyar was showing the movements for this specific verse “*en sinam thIrvan nAnE*” (I will take revenge on you), he made a movement with his leg, as if he was kicking kaNNan. embAr, the colossal aficionado, to make it evident that this is what kaNNan expected since that would tantamount to “Isn’t it his luck that she is kicking him? Isn’t he expecting contact with her physical form? Hence kicking him would not be appropriate for taking revenge”, showed the araiyar the apt movement by covering his face with his fingers and turning the face away. In other words, the real way to show her despise towards him, is to turn the face away from kaNNan in hatred. The araiyar understood this and showed this movement in the next turn.
+
+We will take up pAsuram 6.9, next.
+</details>
+</details>
 </details>
 ## ०९ मङ्गलनल् वनमालै
 
@@ -1167,6 +1687,66 @@ Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses-- 9th verse of the s
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 वेरॊरु आय्च्चियिऩ् पेच्चु इदु। कण्णबिराऩे! उऩदु तिरुमेऩिक्कु इयऱ्‌कैयाऩ अऴगे पोदुमायिरुक्क अदऱ्‌कुमेल् सॆयऱ्‌कैयाऩ अऴगैयुम् अमैत्तुक्कॊण्डु अव्वऴगिऩाल् पल पॆण्गळैत् तोऱ्‌पित्तु अवर्गळुडऩ् कलवि सॆय्दु अक्कलविया लुण्डाऩ कळिप्पुक्कुप् पोक्कु वीडागवुम्, अङ्द सन्दोषत्तै ऎऩक्कुक् काट्टि ऎऩ् वयिऱ्‌ऱॆरिच्चलैक् किळप्पुवदऱ्‌कागवुम् पुल्लाङ्गुऴलै ऊदिक्कॊण्डु इङ्गऩे वारानिऩ्ऱाय्; इप्पडि अवर्गळुक्कॆऩ्ऱु ऊदुगिऱ कुऴलिऩ् ओसै ऎऩक्काग ऒरुनाळागिलुम् उण्डागुमो! ऎऩ्ऱु नाऩुम् कॆडुनाळागप् पारित्तुक्कॊण्डिरुक्किऱेऩ्; अदु मात्तिरम् किडैयादु ऎऩ्ऱु तऩ् वरुत्तन् दोऱ्‌ऱच् चॊल्लुगिऱाळ्। इङ्गे वियाक्कियाऩ श्रीसूक्ति "कुऴलोसै यॆऩ्ऱुम् सम्च्लेष मॆऩ्ऱुम् पर्यायमिऱे; ऎङ्गळोडु सम्च्लेषम् उऩक्कुप् पॊरुन्दा तॆऩ्गिऱार्गळ्।”
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Though the cowherd girls were engaging in love-quarrel with kaNNan, they all admit their defeat and say it explicitly, in this pAsuram.
+
+*mangala nanvanamAlai mArvil ilanga mayil thazhai peeli*  
+*pongiLa Adai araiyil sAththip pUngoththuk kAdhil puNarappeydhu*  
+*kongu naRunguzhalArgaLOdu kuzhaindhu kuzhal inidhu Udhi* vandhAy  
+*engaLukkE orunAL vandhu Udha un kuzhalin isai pOdharAdhE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mangalam* – being auspicious  
+*nal* – being beautiful  
+*vanamAlai* – the vanamAlai (a divine garland on emperumAn’s divine chest)  
+*mArvil* – on the divine chest  
+*ilanga* – as it shines  
+*mayil thazhai peeli* – lush feathers of peacock  
+*sUdi* – donning (on the divine crown)  
+*pongu iLa Adai* – very light dress  
+*araiyil sAththi* – wearing it on the divine waist  
+*pU koththu* – cluster of flowers  
+*kAdhil* – in the ear  
+*puNarap peydhum*– decking them up fittingly  
+*kongu naRum kuzhalArgaLOdu* – with girls who have honey and fragrance in their locks  
+*kuzhaindhu* – mixing well (as an outlet for the resulting happiness)  
+*kuzhal* – flute  
+*inidhu Udhi vandhAy* – you came, playing on it beautifully  
+*oru nAL* – just for a day  
+*engaLukkE* – only for us  
+*vandhu Udha* – to come and play \[the flute\] for us  
+*un kuzhalin isai* – the music from your flute  
+*pOdharAdhE* – will not come
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The auspicious and beautiful divine garland is shining on your divine chest. You have donned the lush feathers of peacock on your divine crown. You have donned a light dress on your divine waist. You have decorated your ears with a cluster of flowers, fittingly. You mingled well with girls, whose hair was full of honey and fragrance. As an outlet for your happiness, you played on your flute, beautifully. We, the cowherd girls, desire that you should come only for us, one day, and play the flute for us. But, the music from your flute will not come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mangala nal vanamAlai mArvil ilanga** – vanamAlai, the divine garland has, within it, all that is auspicious in the world, and it is beautiful, too. It shines brightly on your divine chest, just as pEyAzhwAr had said in mUnRAm thiruvandhAdhi 59 “*maipOl neduvaraivAy thAzhum aruvipOl thAr kidappa sUzhum thirumAmaNivaNNan*” (Just as streams flow down from both sides of a dark mountain, garlands come down from the divine shoulders towards the feet, surrounding his divine chest. pirAtti is surrounding emperumAn, being unable to let go of this beautiful form of emperumAn)
+
+**mayil thazhaip peeli sUdi** – donning the rich feathers of peacock on the divine crown.
+
+**pongiLa Adai araiyil sAththi** – wearing a very light dress on the divine waist
+
+**pUngoththuk kAdhil puNarappeydhu kongu naRum kuzhalArgaLOdu kuzhaindhu** – wearing a cluster of flowers appropriately on the ears and mingling with cowherd girls who have locks which are smelling sweet and fragrant, like honey.
+
+**kuzhal inidhu Udhi vandhAy** – mingling with all of us, the cowherd girls, who were engaging in love-quarrel with you and who were thinking of separating from you. As an outlet for the ecstasy which resulted from such mingling, you came playing sweetly on your flute.
+
+**engalukkE orunAL vandhu Udha un kuzhal innisai pOdharAdhE** – you are common to all. Your music from the flute is meant for all to hear and enjoy. When such is the case, we desire that you should come to us in every place that we go to and play the flute only for us. Even if you wish to play the flute, the music from the flute will not come out. Such is the character of your flute. The meaning of this is – the reference to music from flute is only being together with kaNNan. The meaning for the phrase “music from your flute will not come out” is – mingling with all of us is not proper for you. You are greater than all of us. This being the case, being together with us, who are all ignorant, is not appropriate for you. The cowherd girls admit their defeat, in this pAsuram.
+
+We will next take up the last pAsuram, 6.10, of this decad.
 </details>
 </details>
 </details>
@@ -1327,6 +1907,58 @@ Now let us enjoy Kulasekara AzhwAr’s nayaki bhaava verses- 10th verse of the s
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत्तिरुमॊऴि कऱ्‌ऱार्क्कुप् पलञ्जॊल्लित् तलैक्कट्टुगिऱदु इप्पासुरम्। तिरुवाय्प्पाडियिलुळ्ळ इळम्बॆण्गळ् च्रिय:पदियाऩ कण्णबिराऩै आसैप्पट्टु अव्वासैक्किणङ्ग मनोरदम् निऱैवेऱप्पॆऱामैयाले प्रणयरोषम् तलैयॆडुत्तुच् चॊऩ्ऩ सॊऱ्‌कळैक् कुलसेगराऴ्वार् तम् पासुरमाग अरुळिच्चॆय्द इत्तिरुमॊऴियैक् कऱ्‌पवर्गळ् विच्चेदमऱ्‌ऱ पगवदनुबवत्तैप् पॆऱ्‌ऱु मगिऴ्वार् ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+By giving the benefits to those who learn this decad, AzhwAr brings the decad to an end.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*iLa AychchimArgaL* – youthful cowherd girls  
+*alli malar thirumangai kELvan thanni nayandhu* – desiring the consort of periyapirAtti, who was born in a lotus flower  
+*elli Emap pozhudhinilE* – in the middle of the night  
+*Udi* – having love-quarrel  
+*eLgi* – (due to that) being involved  
+*uraiththa* – spoken  
+*urai adhanai* – the pAsurams  
+*kolli nagarkku iRai* – the king of kolli nagar  
+*kUdal kOmAn* – the chief of madhurai  
+*kulasEkaran* – kulaSEkhara AzhwAr  
+*in isaiyil mEvi* – to fit well with sweet music  
+*in thamizh* – in sweet thamizh language  
+*mAlai* – like a garland  
+*paththum* – these ten pAsurams  
+*solla vallArrku* – those who are capable of learning  
+*thunbandhAn illai* – (as a hurdle to *bhagavadh anubhavam* (experiencing matters relating to emperumAn)) no sorrow will entail
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Youthful cowherd girls, in the middle of the night, had a love-quarrel with kaNNan, the consort of periya pirAtti, who was born in a lotus flower. Due to their involvement with kaNNan, they spoke some words. kulaSEkhara AzhwaAr, the king of chEra and pANdiya kingdoms, composed those words as a garland, set to music in sweet thamizh language. Those who are capable of learning these ten pAsurams will not experience any sorrow which could be a hurdle to their *bhagavadh anubhavam*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**allimalarth thirumangai kELvan thannai nayandhu** – desiring kaNNan, who is the consort of periya pirAttiyar, who was born in a lotus flower. Once he has been identified as “*alli malarth thirumangai kELvan*” it is clear that he has huge affection towards cowherd girls who show affection towards him.
+
+**iLa AychchimArgaL** – unlike kaNNan who has matured well, they are so youthful that they will not be able to sustain themselves should they separate from him.
+
+**ellip popzhudhinil Emaththu**– in the middle of the night when there is no one to separate them should they unite.
+
+**Udi eLgi uraiththa urai adhanai** – having love quarrel initially, subsequently engaging with each other due to that, and that engagement manifesting as words; such a pAsuram.
+
+**kolli nagarkku iRai kUdal kOmAn** – *kolli* refers to thiruvanjikkaLam, the capital city of chEra kingdom. *kUdal* refers to madhurai, the capital city of pANdiya kingdom. Earlier (in the pAsuram 2.10) he had referred to himself as *kOzhikkOn*. *kOzhi* refers to uRaiyUr, the capital city of chOzha kingdom. Thus, this refers to kulaSEkharap perumAL being the king of chEra, chOzha and pANdiya kingdoms. It appears that just as the cowherd girls left the esteem of their femininity, AzhwAr left the esteem of being the head of the three kingdoms.
+
+**innisaiyil mEvich chonna inthamizh mAlai paththum** – SrI rAmAyaNam bAlakANdam 4.8 says “*pAtyE gEyE cha madhuram pramANais thribhiranvitham* l *jAthibhis sapthabhir badhdham thanthreelayasamanvitham* \|\|” ((kuSa and lava sang) SrI rAma kAviyam (SrI rAma’s narrative) which is sweet to read or to sing, having three meters (namely *dhrutham, madhyam* and *viLambitham*), having seven notes (namely shatjam, nishAdham, dhaivatham, panchamam, madhyamam, ghAndhAram, rishabham), in synchronisation with the strings of vINA and rhythm). Similar to this, the sweet thamizh garland of ten pAsurams which were mercifully composed sweetly, fitting well with musical notes.
+
+**solla vallArkku illai thubam thane** – even if one does not have the pathos of AzhwAr’s nAyaki (consort of emperumAn) mental make-up, will there be any hurdle for anyone who learns these ten pAsurams in experiencing emperumAn? Those who learn the ten pAsurams will always engage with matters relating to emperumAn, without having such doubts. Unlike the love-quarrel which happened \[to the cowherd girls, as a hurdle\] while experiencing emperumAn, they will have *bhagavadh anubhavam* as their routine.
+
+We will, next, take up the 7th decad of this prabandham.
 </details>
 </details>
 </details>

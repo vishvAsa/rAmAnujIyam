@@ -1,7 +1,6 @@
 +++
 title = "०४ कॊल्लैयॆन्बर् कॊलो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१२ - ०४</summary>
 
 कॊल्लै यॆऩ्पर्गॊ लोकुणम्  
@@ -18,7 +17,7 @@ title = "०४ कॊल्लैयॆन्बर् कॊलो?"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गुण-हीनेति वदेयुर् गुणाधिकेति वदेयुर् वा, बहु-जल्पाकाः स्त्रियः पार्श्व-ग्राम-स्थाश् चाहो । सम्पत्-पूर्णस्य तस्य शयन-स्थानं तिरुक्कोलूरम् एव, मृदु-मध्ये म्लायति बाल-मृगी गन्तुम् अयुनक् ॥ ४ ॥
 </details>
@@ -39,7 +38,7 @@ or will they say she is good because she goes to see the god?”
 इतररन्नु ऎत्ति आडुव बायुळ्ळ हॆङ्गसरू, बेरॆ बीदिगळल्लिरुववरू \(हॆङ्गसरू\) ’इवळु हद्दु मीरिदवळु’ ऎन्नुत्तारो बलु हॆच्चिन विलक्षण गुणवति’ ऎन्नुत्तारो? अय्यो\! सॊबगु तुम्बि, अवनु पवडिसिरुव तिरुक्कोळूरिगे, सण्ण नडुवुअदुरि नोयुवन्तॆ, ऎळॆय जिङ्कॆयन्तॆ, होगलु यत्निसिदळल्ल\! \(उत्साहगॊण्डळल्ल\!\).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* श्रीमत्-पितामह-हस्त-लिखित-मातृकायाम् एवम् एव दृश्यते ।
 परन्तु "श्री-कोलूराख्यम् एव प्रविशति नगरं मुग्ध-मृग्या ! ध्रुवं मे ॥" इति पाठ उपपन्न इति भाति ।
@@ -110,13 +109,13 @@ There are two ways of looking at the Nāyakī’s behaviour. Those who have unfl
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 इमां पश्यन्तो लौकिकाः, गुण-हीनेति वदेयुः ? उत गुणाधिकेति श्लाघेरन्न् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 गुण-हीनेति वदेयुः - इयं द्वारम् उल्लंघ्य न गन्तव्यम् इति मर्यादां भग्नवती । इयं निषिद्धानुष्ठानम् अकरोत् । इयं मर्यादा-भञ्जक-व्यापारान् अकरोद् इति वदेयुर् वा । गुण-हीनेत्य् अत्र गुण-शब्देन - मर्यादा ऽभिधीयते मर्यादा-शून्येत्य् अर्थः । गुणाधिकेति [[वदेर्वा|वदेयुर् वा]] - गुणाधिक-विषयस्यानुरूपम् अकरोद् इति वदेयुर् [[वदेयुर्दा|वा]] [[गुणहीजेति वदेयः|गुण-हीनेति वदेयुः]], गुणाधिकेति वदेयुर् वा - इयं विध्य्-अतिक्रमम् अकरोद् इति वदेयुः यद् वा, सिद्धान्तम् एव वदेयुः । एकस्याम् अवस्थायां स्थित्वा निषेधम् अवलोक्य, इदम् अप्राप्तम् इति वदेयुः; रुचि-स्वभावेन विषय-स्वभावेन चेदं प्राप्तम् इति वदेयुर् वा । साधन-विधि-पर्यन्तं स्थित्वा क्षुभ्येयुः । स्व-स्वरूपम् अवलोक्य प्रसीदेयुर् वा । उपायांशम् अवलम्ब्य स्थित्वा इदम् अनुचितम् इति वदेयुः प्राप्तुः स्वरूपं प्राप्य-स्वरूपं चावलोक्य, इदम् उचितम् इति वदेयुर् वा । अन्य-निषेध-पूर्वक-स्वरूप-ज्ञाने जाते, बहिर्-निगमनस्य प्राप्तिर् नास्ति; स्वरूपानुरूप-प्राप्यानुसन्धाने कृते, गत्वा प्रवेशम् अन्तरा स्थातुं न शक्यते । विधिम् अवलोक्य गर्हेरन्; काम-वचनम् अवलोक्य समीचीनम् इति वदेयुः । "न काम-तन्त्रे तव बुद्धिर् अस्ति" (रा॰ कि॰ ३३.५४) = विरक्तस् त्वं काम-परवशान् अस्मान् किम्-अर्थं क्लेशयसीत्य् अवदत् तारा बाल-स्वामिनम् । बहु-जल्पाकाः स्त्रियः - गर्ह्य-वाचं वदन्त्यः स्त्रियः । विषयाधीनतयागतम् अपि "वचन-सिद्धिम्" इति तिष्ठन्त्यः । उपाय-बुद्ध्यागते किल विधि-विषयता, गुण-प्रेरित-तयागमन-स्थले विधि-गोचरता नास्ति । पार्श्व-ग्राम-स्थाश् च - एतद्-वास-स्थान-भूत-ग्राम-वैलक्षण्येनापि रहिताः । अहो -- प्राग्-उक्तानां सम्बोधनं वा, केवलम् आश्चर्यार्थं वा । सम्पद्-इत्यादि -- तस्यागमनम् असत्-समम् अकरोत् । प्रथमम् आगतं तम्, स्वयं चत्वारि पदानि निधाय पश्चाद्-भवम् अकरोत् । तस्य स्वरूपम् अनाशयत् । पर-व्यूहादिकं विहायात्रागत्य शयनम् अस्याः पुरो भूत्वोपकर्तुं किल । सम्पत्-पूर्णस्य तस्य शयन-स्थानं तिरुक्कोलूरम् एव -- उत्कूल-निरवधिक-सम्पत्तयागत्य निद्राणस्य स्थानं [[तिरुक्कोलूग्रम|तिरुक्कोलूरम्]] एव । रक्ष्य-वर्गस्य रक्षणे ऽन्वये सत्य् एव किल नियन्तुर् ऐश्वर्यं प्रकाशेत । तस्य शयन-स्थानम् -- तस्यागमनं प्रतीक्षमाणेयम् नातिष्ठद् अस्या आगमनं प्रतीक्षमाणो ऽवसर-प्रतीक्षः स शेते । मृदु-मध्ये म्लायति -- तत्-स्वरूप-ज्ञानाभावे ऽपि, स्व-स्वरूप-ज्ञानं वा अस्याः अस्ति किम् ? अस्याः पर्यवसानानभिज्ञता सर्वत्र समाना । [[स्वस्था|स्वस्याः]] मध्यं जानाति चेत् स्वयं निर्गम्य गच्छेत् किम् ? मध्ये ज्ञानाभावेन आगतो[^7_4_2] दोषः किल । मृदु-मध्ये म्लायति -- मृदाव् अवलग्ने ग्लानिर् यथा स्यात् तथा । इदम् अवलग्नम् आदायास्यां गन्तुम् उद्युक्तायाम् अभिमुखम् आगमनं न कर्तव्यं किम् ? | बाल-मृगी - गन्तव्य-मार्ग-क्लेशम्, [[स्वप्रकृति|स्व-प्रकृतिं]] च ज्ञात्वा निवृत्ति-योग्यावस्था न भवति । गन्तुम् अयुनक् -- गमनायोद्युक्ता जाता । अस्याः करे एतासां करे च न खलु प्राप्तिस् तिष्ठति सा तस्य करे हि; अत्राध्यवसाय एव किल वर्तते । पूर्वम् -- "गते" त्य् अवदत्, अत्र - "गन्तुम् उद्युक्ते" त्य् अवदत्; अनयोः कथं सङ्गतिः ? इति चेत्, यदेयम् गमनाय उद्योगम् अकरोत् तद् एव गत्वा प्रविष्टैवेत्य् आह । बाल-मृगी गन्तुम् अयुनक् -- गुण-हीनेति वदेयुर् गुणाधिकेति वदेयुर् वा, सा हस्ताद् वरं गतैव इतः परं स्थिता वयं किं वा शृणुमः ? अत्र स्थिति-समये ऽस्मद्-हित-वचनम् अशृणोच् चेन् मार्ग-स्थानामपवादं शृणुयाद् इयम् । इयं मार्गे भवति चेत् समीचीन-मार्ग-स्थानां[^7_4_30] वार्तां शृणुयात्, महा-मार्ग-गानां[^7_4_4] वार्तां न शृणुयात् ॥ ४ ॥
 
@@ -127,7 +126,7 @@ There are two ways of looking at the Nāyakī’s behaviour. Those who have unfl
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस बालिका को देखने वाले लोग, इसे गुणहीन कहेंगे या गुणवती मान कर प्रशंसा करेंगे ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -180,5 +179,92 @@ There are two ways of looking at the Nāyakī’s behaviour. Those who have unfl
 प्र। शॆल्वम् मल् कि-समृत्समृद्धियॊडनॆ, अर्व-अवनु, किड शयन माडिरुव, तिरुक्कोळूर -तिरुक्कोळूरिगे, मॆल्लिडै- कृशवाद मध्यवु, नुडङ्ग -बग्गि होगुवन्तॆ इरुव, इळर्मा- ऎळे हुल्लेकरुविगॆ समानॆयाद इवळु, कॆल्ल मेविन-होगलु सम्मतिसि होदळु, शिवाय् - दूषणवे स्वभाववाद बायियुळ्ळ, पॆण्णु कळ स्त्रीयरू, अयरि उळ्ळारुम्-पक्कद बीदियल्लिरुववरू, कॊ (इवळु) ऎल्लॆ यन्नु मारिहोदवळु, ऎस्टर्‌लो ऎन्दु दूषिसु वरो ? कुणम् मिक्कनळ् - गुणातिशयवुळ्ळवळु, ऎन्सर् कॊलो ऎन्दु स्तोत्रमाडुवरो ? ऎल्ले-अय्यो ! इदेनागुवुदो ? (ऎन्दु तायियु चिन्नाक्यानॆयागिदाळॆ.)
 
 ता॥ समृमृद्धियॊडनॆ अवनु शयनमाडिरुव तिरुक्कोळू रिगे नन्न कृश मध्यॆयाद कनैयु होगलु सम्मतिसि होगिदाळॆ, दूषिसुव स्वभाववुळ्ळ स्त्रीयरू पक्कद बीदियल्लि वासवागिरुववरू इवळु ऎल्लॆयन्नु मारिहोदवळु ऎन्दु निन्दिसुवरो, अथवा इवळु गुणातिशयवुळ्ळवळॆन्दु श्लाघिसुवरो ? अय्यो ! इदेनागुवुदो ? (ऎन्दु तायियु चिन्नाकानॆयागुत्ताळॆ).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki‘s mother says “Seeing my daughter’s activities, will the quarrel-mouthed residents of our town and the near-by town and the other women condemn her by saying that she is lacking good qualities or praise her by saying that she is having auspicious qualities?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “She has decided to go to thirukkOLUr which is the abode of emperumAn who has unsurpassed opulence; what would the residents of the town speak of her?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+selvam malgi – being the one who is having great wealth  
+avan – emperumAn  
+kidandha – mercifully resting  
+thiukkOLUrkkE – to thirukkOLUr  
+mel – slender  
+idai – waist  
+nudanga – to sway  
+iLa – young  
+mAn – my daughter who appears like a deer
+
+(ignoring her lack of strength and age)  
+sella – to go  
+mEvinaL – has her heart fixated;  
+sillai – being naturally quarrel-mouthed  
+vAy – having mouth  
+peNdugaL – women who are in close proximity  
+ayaRchEri – in the near-by town  
+uLLArum – the residents  
+kollai – crossed the limits  
+enbarkolO – would they condemn?  
+guNam mikkanaL – having great qualities (which induce us to greatly like her)  
+enbarkolO – would they praise?  
+ellE – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My young deer like daughter has her heart fixated, with her slender waist swaying, to go to thirukkOLUr where emperumAn who is having great wealth is mercifully resting; Would the naturally quarrel-mouthed women who are in close proximity and the residents of the near-by town condemn my daughter saying she crossed the limits or praise her saying she is having great qualities? Alas! \[Crying out in sorrow\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kollai enbarkolO* – Would they say that she crossed the limits stepping out of the home, she performed a forbidden act, she acted crossing the limits? kollai means acts which cross the limits.
+- *guNam mikkanaL enbarkolO* – Would they praise her saying she acted like someone who is of great qualities?
+- *kollai enbarkolO guNam mikkanaL enbarkolO* – Would they say she ignored the rules; or would they understand the truth and say that? Would they say that her act is inapt based on certain rules and regulations; or would they say that it is apt based on her taste and the greatness of emperumAn? Would they stumble upon thinking about the rules of sAdhana (bhagavAn as the only upAyam); or would they be clear understanding one’s true nature? Would they see the nature of the upAyam and say this is not correct; or would they see nature of the one who is attaining and what one is attaining and say this is correct? When one thinks about one’s nature of being totally dependent on bhagavAn, one cannot step out; but if one meditates upon the goal which matches the true nature, one cannot stop from going there. Would they censure her citing the rules; or would they praise her seeing the statements which support divine love? thArA \[wife of vAli\] said to iLaiya perumAL (lakshmaNa) “Why are you who is detached, tormenting us who are attached to love?” as in SrI rAmAyaNam kishkinthA kANdam 33.55 “*na kAma thanthrE thava budhdhirasthi*“.
+- *sillai vAyp peNdugaL* – The women who keeps chattering. Those women who consider that which happens due to the greatness of emperumAn also as ordained rules. Only when something is done considering such act as upAyam (means), it is bound by rules; when one is driven by the qualities of emperumAn, rules will not apply.
+- *ayal chEri uLLArum* – (The chattering women from our town and other women from nearby town) Those who who are totally different from the residents of her town.
+- *ellE* – Indicates calling out those who were mentioned previously or being amazed by the situation.
+- *selvam* … – She made his arrival as good as the insentient wealth. She took a few steps and made the one who arrived before to become insignificant when compared to her. She destroyed his nature. He gave up paramapadham, vyUham (kshIrAbdhi – milky ocean) etc and is resting here, only to help her \[but he has not done that so far\].
+- *selvam malgi avan kidandha thirukkOLUrkkE* – To thirukkOLUr where he arrived to make it  abundantly opulent. Only when the leader engages in protecting those who are to be protected, his opulence will shine brightly.
+- *avan kidandha* – Instead of she waiting for his arrival, he is waiting for her arrival – such is his nature.
+- *mel idai nudanga* – Does she at least know about her own nature well even if she does not know about his nature? Her ignorance is common \[both in her own case and his case\]! Had she known about her own waist, would she even have started? Her mistake is due to her not knowing about her own middle portion (waist) \[also indicates, her lack of knowledge in nama: – that he is the means and we should not try to reach him on our own\].
+- *mel idai nudanga* – To trouble her slender waist. If she sets out to walk with such waist, should he not have arrived right across her?
+- *iLa mAn* – She is not matured enough to understand the dangers enroute and her own nature!
+- *sella mEvinaLE* – Set out to go there. The attaining of the result is neither in her hands nor in their \[mothers\] hands; it is in his hands; in her side, she only has firm faith. Previously the mother said “*pOnAL*” (she left) and here  she is saying “*pOkkilE oruppattAL*” (set out to leave); how does this match? The mother says “she has left” as soon as “she sets out to leave”.
+- *iLa mAn sella mEvinaL – kollai enbarkolO, guNam mikkanaL enbarkolO?* – She has made up her mind; what do we achieve by questioning? Only if she heard our good advice while she was here, she will bother about the blame while going there. When she goes, she would only hear the praises and will ignore the blames.
+</details>
 </details>
 </details>

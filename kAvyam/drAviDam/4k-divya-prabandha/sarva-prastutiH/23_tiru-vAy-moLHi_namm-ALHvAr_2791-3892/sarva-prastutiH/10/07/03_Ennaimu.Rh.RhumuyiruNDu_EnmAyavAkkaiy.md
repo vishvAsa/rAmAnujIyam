@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नैमुऱ्ऱुमुयिरुण्डु ऎन्मायवाक्कैयिदनुळ्पुक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५१ - ०३</summary>
 
 ऎन्नैमुऱ्ऱुमुयिरुण्डु ऎन्मायवाक्कैयिदनुळ्पुक्कु  
@@ -35,7 +34,7 @@ Do I need to go somewhere to receive his divine grace?
 अज्ञान मुन्तादम उण्टागुमदक्कॆ मुख्यवाद कारणवे प्रकृतियिन्द उण्टाद ई शरी रम. शरीरवे नानु, नन्नदु ई शरीर ऎन्दु भाविसिरुव नन्नन्नू, नन्नदॆन्दु भाविसिरुव ऎल्लव न्नू सेरिसि, ऒट्टागिये अनुभविसि, तनगिन्तलू अमबेरॆ ऎम्बुदन्नु ननगॆ मनगाणिसिदवनु ताने अमगळागियू ननगॆ तोरिदनु. अन्दरॆ, प्रकृतियल्लिरुव ऎल्ला वस्तुगळल्लू ताने इरु मदागि ननगॆ काणिसिकॊण्डनु. हीगॆनन्नल्लि अवनु सेरुमदक्कॆ कारणवेनॆन्दरॆ, दक्षिणदेशक्कॆ भूष णवागिरुव समृद्धियुळ्ळ तिरुमालिरुशोल्कॆ बॆट्टद मेलिरुव दिक्किगॆकैमुगिदु नमस्करिसिदॆ, बेरे नन्नू नानु माडलिल्ल, अष्टक्के अवनु नन्नल्लि बन्दु सेरि, परिपूर्णवागि नानु अनुभविसुवन्तॆ ननगॆ तृप्तिनीडिद. नाने हीगॆ सन्तोषवागिरुवाग, अवनु इन्नू अनुभविसलु आसॆ पडुत्तिरु वनु’ ऎन्दु आऴ्वाररु तन्नन्ने केळिकॊळ्ळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भुक्त्वात्मानं प्रियं मे निखिलम् अपि वपुः प्राकृतं मे प्रविश्या-
 प्य् आत्मीयं मां च सर्वं स्वयम् अभिमत-कृत्-स्वद्भुत-स्वामिनाऽऽप्तम् ।
@@ -181,5 +180,144 @@ What indeed is the extent of His grace supreme?
 \(i\) The Āḻvār re-iterates that the Lord consumed him, in full, heart and Soul, deeming it a matter of great privilege and supreme joy, as if He had attained something unattainable. Nampiḷḷai has it that the Lord’s greatness and grandeur got heightened by His contact with the Āḻvār, even as His excellence shot up, while in conjunction with Goddess Mahālakṣmī, c.f. “Yasya sā janakātmajā, aprameyaṃ hi tat tejaḥ” (Vālmīki Rāmāyaṇa) which says that Lord Rāma’s prowess grew up to unlimited dimensions after His union with Sītā, the daughter of King Janaka.
 
 \(ii\) The Lord at Tirumāliruñcōlai bestowed on the Āḻvār’s physical frame boundless love, although the Āḻvār was disgustingly aware of its drawbacks and was keen, as ever, on giving it up. The Āḻvār admired the Lord whose love for him shot up to such incredible lengths, the pilgrim centre where He lovingly resided and the very direction in which it was located. Would he, therefore, think of looking beyond this favourite centre of the Lord whose hot favourite he is? It is indeed bewildering that the Lord’s love for the Āḻvār has not reached the limits of satiety, even after His mingling with him so thoroughly, displacing him, as it were, and nullifying his separate entity. The Āḻvār is aghast with wonder, at the influx of the Lord’s grace, defying description and baffling his imagination.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr mercifully explains emperumAn’s endless affection which keeps increasing towards him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+muRRum – in all ways  
+uyir uNdu – enjoying my AthmA
+
+(not stopping with that)  
+en – my  
+mAyam – being the cause for ignorance etc  
+Akkai idhanuL – in this body (which is a product of prakruthi (matter), which is having defects which are perceivable by senses and which binds)  
+pukku – entered  
+ennai – me (who is the controlling AthmA for this body)  
+muRRum – on body etc which are connected  
+thAnE Ay – being the controller (to eliminate the ahanthA (ego) and mamathA (possessiveness))  
+ninRa – one who stood (as kruthakruthya (one who accomplished the duties))  
+mAyam – one who has amazing qualities and acts  
+ammAn – one who is the unconditional lord  
+sEr – the abode where he firmly resides  
+then – for the southern direction  
+nan – praiseworthy  
+thirumAlirunjOlai – standing on thirumalai (divine hill) which is known as thirumAlirunjOlai  
+thisai – towards the direction  
+kai kUppi – performing an act of servitude  
+sErndha yAn – I who reached
+
+(not just that, not just up to his abode)  
+innam – after acquiring the state (of worshipping that direction too)  
+pOvEnEkolO – will I go anywhere else thinking that there is a destination for me?  
+ammAn – the unconditional lord’s  
+thiruvaruL – affection  
+enkol – how \[amazing\] is it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Enjoying my AthmA in all ways, emperumAn entered my body which is the cause for ignorance etc, being the controller of me and my body etc which are connected, who has amazing qualities and acts, and who is the unconditional lord, is standing and firmly residing on the praiseworthy thirumalai which is in the southern direction; performing an act of servitude, I reached that dhivyadhESam;  after acquiring the state, will I go anywhere else thinking that there is a place to go for me? How \[amazing\] is the affection of my unconditional lord? Implies that emperumAn is standing as if there is some other benefits and he is granting them. thennan could also indicate the king of that region.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai muRRum uyir uNdu* – The greatness acquired by fully enjoying AzhwAr is even greater than the greatness acquired as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka).
+- *en mAya Akkai* – Did he stop with enjoying my AthmA (self)? AzhwAr himself hated his body so much saying “this must be given up” as in thiruviruththam 1 “*azhukkudambu*” (dirty body), thiruvAimozhi 3.2.3 “*pollA Akkai*” (disastrous body) and thiruvAimozhi 5.1.5 “*puNNai maRaiya varindhu*” (concealing the external faults, surrounding me forever) and started walking away from it; while AzhwAr was despising his body, emperumAn was pursuing it himself considering it to be his goal.
+- *uL pukku* – AzhwAr hated it wholeheartedly and started walking away from it. That is – AzhwAr is remaining there until emperumAn remains there and nods in agreement with AzhwAr. emperumAn entered there since he cannot leave from there until AzhwAr says in thiruvAimozhi 10.7.10 “*mangavottu*” (Agree to eliminate/destroy).
+- *idhan uL pukku* – AthmA is used to achith (matter) since time immemorial; bhagavAn too remains in achith through chEthana; such emperumAn eagerly pursued AzhwAr’s body. This body is a prakAra (inseparable attribute) for the AthmA which is a prakAra for emperumAn. It is said in chAndhOgya upanishath 6.3 “*anEna jIvEna AthmanAnupraviSya nAma rUpE vyAkaravANi*” (all names and forms are created by my entry into achith through AthmAs).
+- *ennai muRRum thAnE Ay* – Since emperumAn is pervaded everywhere both in AthmAs and achith, there is nothing wrong in saying “*thAnE*” (only him). emperumAn accepted what is claimed by AzhwAr as “*nAn*” (I, AthmA) and his mamakAra vishayam (body which was considered by AzhwAr as his belonging). AzhwAr became so great that even ISvara (lord) cannot consume him fully and enjoy him.
+- *ninRa* – \[Being present with a divine form inside AzhwAr\] Unlike the common state which is explained in nArAyaNa sUktham “*antharbahiScha thath sarvam vyAypya nArAyaNa sthitha:*” (nArAyaNa is all pervading, both inside and outside).
+- *mAyam …* – The divine abode where even the sarvESvaran, who has amazing qualities and activities, reaches with great eagerness like a thirsty person saying “water! water!” \[uncontrollable longing for something\]
+- *thennan thirumAlirunjOlai* – thennan indicates the king, and the land belongs to him; alternatively – the good abode in the southern direction.
+- *thisai kaikUppich chErndha yAn* – AzhwAr desired the direction which was desired by emperumAn. AzhwAr likes to reach a particular direction. That is – desiring emperumAn, through that, desiring the abode which he desired, and desiring the direction related to that dhivyadhESam, and in this manner, I have reached the state of desiring all that are related to him. This is similar to emperumAn desiring for AzhwAr, and the body which is related to AzhwAr; AzhwAr himself said previously in thiruvAimozhi 1.8.7 “*en eNthAn AnAn*” (he started desiring for what I desire for).
+- *innam pOvEnEkolO* – Is there any other destination for me beyond this direction? Will I, who have reached this direction, go anywhere beyond that, while he is restless for me in this manner? Now, going beyond here means giving up the connection with thirumalai.
+- *enkol ammAn thiruvaruLE* – \[*ammAn thiruvaruL enkol*\] \[AzhwAr thinks – How amazing is his love? He is not going to abandon us since we are in our final days, yet we become bewildered thinking that he may do so\] On sarvESvaran, would we not become bewildered without any reason? Alternatively – Why is he restless for me as if he has not done anything? Even after doing everything for AzhwAr, he is remaining “what shall we do for him?” as if he has not done anything.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr mercifully explains emperumAn’s endless affection which keeps increasing towards him.
+
+*ennai muRRum uyir uNdu en mAya Akkai idhanuL pukku*  
+*ennai muRRum thAnEyAy ninRa mAya ammAn sEr  
+thennan thirumAlirunjOlaith thisai kai kUppich chErndha yAn  
+innum pOvEnEkolO? enkol ammAn thiruvaruLE*
+
+Enjoying my AthmA in all ways, emperumAn entered my body which is the cause for ignorance etc, being the controller of me and my body etc which are connected, who has amazing qualities and acts, and who is the unconditional lord, who is standing and firmly residing on the praiseworthy thirumalai which is in the southern direction; performing an act of servitude, I reached that dhivyadhESam;  after acquiring the state, will I go anywhere else thinking that there is a place to go for me? How \[amazing\] is the affection of my unconditional lord? Implies that emperumAn is standing as if there are some other benefits and he is granting them. thennan could also indicate the king of that region.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎऩ्ऩळविल्लामल् ऎऩ् सरीरत्तिलुम् आसै कॊण्डु, अदऩाले आऩन्दत्तुडऩ् निलैत्तु निऱ्किऱाऩ् ऎऩ्गिऱार्।
+
+*ऎऩ्ऩै मुऱ्ऱुम् उयिर् उण्डु ऎऩ् माय आक्कै इदऩुळ् पुक्कु*  
+*ऎऩ्ऩै मुऱ्ऱुम् ताऩेयाय् निऩ्ऱ माय अम्माऩ् सेर्*  
+*तॆऩ्ऩऩ् तिरुमालिरुञ्जोलैत् तिसै कै कूप्पिच् चेर्न्द याऩ्*  
+*इऩ्ऩुम् पोवेऩेगॊलो? ऎऩ्गॊल् अम्माऩ् तिरुवरुळे*
+
+ऎऩ्ऩै ऎल्ला विदत्तिलुम् अऩुबवित्तु अत्तुडऩ् निल्लामल् ऎऩ्ऩुडैय अज्ञाऩम् आगियवऱ्ऱुक्कुक् कारणमाऩ सरीरत्तुक्कुळ्ळे पुगुन्दु ऎऩ्ऩैयुम् सरीरत्तैयुम् ताऩे अबिमाऩियागि निऩ्ऱ आच्चर्य कुण सेष्टिदङ्गळैयुडैय इयऱ्कैयाऩ स्वामियाऩवऩ् पॊरुन्दि वाऴुम् तेसमाय् तॆऱ्कुत् तिसैयिल् सिऱन्ददाय् इरुक्कुम् तिरुमालिरुन्सोलैयिल् निऱ्किऱ तिसैयै नोक्कि कै कूप्पि अडैन्द नाऩ् अन्दत् तिसैयिलुम् आसै पिऱन्दवऩाय्, वेऱु ऒरु पोग वेण्डिय इडम् इरुप्पदाग निऩैत्तुप् पोवेऩो? इयऱ्कैयाऩ तलैवऩिऩ् आसैगळ् ऎप्पडि इरुक्किऱदु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+आळ्वाररु करणॆयिंद ऎंपॆरुमानर कॊनॆयिल्लद प्रीतियन्नु मत्तु अदु तम्म मेलॆ दिने दिने हॆच्चुत्तिरुव बग्गॆ विवरिसिद्दारॆ.  
+  
+**ऎन्नै मुऱ्ऱुम् उयिर् उण्डु ऎन् मायवाक्कै इदनुळ् पुक्कु,  
+ऎन्नै मुऱ्ऱुम् तानेयाय् निन्‍ऱ माय अम्मान् शेर्,  
+तॆन्नन् तिरुमालिरुञ्जोलै त्तिशै कैकूप्पि च्चेर्न्दयान्,  
+इन्नुम् पोवेने कॊलो ऎन्गॊल् अम्मान् तिरुवरुळे ॥  **
+  
+नन्न आत्मवन्नु ऎल्ला रीतियल्लू आनंदिसिद मेलॆ , ऎंपॆरुमानरु ऎल्ला रीतियल्लू अज्ञानवन्नु हॊंदिरुव नन्न देहदॊळगॆ हॊक्कु , नन्नन्नु मत्तु अदक्कॆ जोडणॆयागिरुव नन्न देहवन्नु परिपूर्णवागि तम्म वशक्कॆ तॆगॆदुकॊंडरु. अवरिगॆ अनेक कल्याण गुणगळु मत्तु अद्भुतवाद क्रियॆगळू इवॆ. अवरु बेरॆ साटियिल्लद प्रभुवागिद्दारॆ. अवरु स्थिरवागि हॊगळलु योग्यवाद दक्षिण दिक्किनल्लिरुव तिरुमलैनल्लि नॆलॆसिद्दारॆ. अवरिगॆ सेवॆ सल्लिसलु नानु आ दिव्य देशवन्नु तलुपिद्देनॆ. ई स्थितियन्नु तलुपिद नंतर बेरॆ ऎल्लादरू ननगॆ होगलु स्थळविदॆये? ऎल्लादरू होगलु साध्यवे? इंतह बेषरत्ताद प्रितियन्नु हॊंदिरुव स्वामियु ऎंतह अद्भुतवादवरु. इदर अर्थ : ऎंपॆरुमानरु बेरॆ अनेक प्रयोजनगळन्नु , वरगळन्नु कॊडलु इल्लि निंतिद्दारॆ. तॆन्नन् ऎंबुदु आ क्षेत्रद राजनू आगिरबहुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** प्रति निमिषमु तन पट्ल पॆरुगुतुन्न अंतुलेनि भगवानुडि आप्यायतनु आळ्वारु विवरिस्तुन्नारु.
+
+ऎन्नै मुऱ्ऱुं उयिरुंडु ऎन्‌ माय आक्कै इदनुळ्‌ पुक्कु  
+ऎन्नै मुऱ्ऱुं  तानेयाय्‌ निन्ऱ माय अम्मान्‌ शेर्‌  
+तॆन्नन्‌ तिरुमालिरुंजोलै तिशै कै कूप्पि च्चेर् न्द यान्  
+इन्नुं पोवेनेकॊलो? ऎन्गॊल्‌ अम्मान्‌ तिरुवरुळे*  *
+
+अन्नि विधालुगा ना आत्मनु आस्वादिस्तू, अज्ञानमु मॊदलैन वाटिकि कारणमैन ना शरीरंलोकि भगवानुडु प्रवेशिंचि, नन्नु मरियु ना शरीरान्निनियंत्रिस्तू,  अद्भुतमैन गुणालु मरियु अद्भुतमैन लीललु चेयु निरहेतुक भगवानुडिगा दक्षिण दिशलो उन्न प्रशंसनीयमैन तिरुमलपै निवासुडै उन्नाडु; दासुडिगा नेनु आ दिव्यदेशानिकि चेरुकुन्नानु; आ स्थितिनि पॊंदिन तरुवात, समुचितमैन प्रदेशमु इंकेदो उंदनि इंकॆक्कडिकैन वॆळतामा? निरपेक्षुडैन ना भगवानुडि प्रेम ऎंत गॊप्पदि? ऎन्नो अनुग्रहालुन्नट्लु, तानु अनुग्रहिस्तुन्नट्लु निलबडि उन्नाडनि सूचिस्तुंदि. ‘तॆन्नन्’ –  आ प्रांतपु राजु अनि अर्थमु.
+</details>
 </details>
 </details>

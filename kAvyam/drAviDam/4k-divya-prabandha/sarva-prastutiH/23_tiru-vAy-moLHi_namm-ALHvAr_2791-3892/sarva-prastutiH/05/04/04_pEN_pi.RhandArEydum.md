@@ -1,7 +1,6 @@
 +++
 title = "०४ पॆण् पिऱन्दारॆय्दुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६९ - ०४</summary>
 
 पॆण्बिऱन्दार् ऎय्दुम् पॆरुन्दुयर्गाण् किलेऩॆऩ्ऱु,  
@@ -14,7 +13,7 @@ title = "०४ पॆण् पिऱन्दारॆय्दुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्त्री-जन्मभिर् अनुभूयमानं महा-दुःखं द्रष्टुं न शक्नोमीति,  
 उज्ज्वल-किरणो ऽनागत्य[[अन्तहित|अन्तर्हित]] इमां भूमिं मितवान् ।  
@@ -38,7 +37,7 @@ Who can take the sorrow and love sickness from my mind?”
 हॆण्णागि हुट्टिदवरु अनुभविसुव अगाधवाद दुःकवन्नु काणलारॆ ऎन्दु सूर्यनु मरॆयादनु. ई भूमियन्नु अळॆदुकॊण्डवनू, विशालवाद कण्णुगळुळ्ळवनू, कॆम्पाद तुटिगळुळ्ळवनू आद नम्मकरिय \(कार्मुगिलिन हागिरुव\) वृषभनु\(भगवन्तनु\) बारनु, अय्यो नन्न ऎणिसलारदश्टु बलवाद मनोव्याधियन्नु तीरिसुववरु यारु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्त्री-[[जात्याश्वनुभूयमान|??]]-सु-महा-दुःखं न द्रष्टुं त्व् अहं
 शक्नोमीति रविः प्रकाश-किरणो नागत्य चान्तर्-हितः ।
@@ -106,13 +105,13 @@ The sun’s diurnal course is put through, regularly, at the Lord’s command an
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 पश्यताम् अस्या व्यसने वर्तमाने, तारतम्यम् अनवलोक्य गोप्ता श्रीवामनो ऽपि नायाति; मच्चित्ताव्यसनं निवर्तयेत् को वेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्त्री-जन्मभिर् इत्य् आदि — [[परतन्त्रजन्म त्वाम्मतुं मशक्ताभिः मृदुस्वभावत्वाद्वि- -- परतन्त्रजन्मत्वान्मर्तुमशक्ताभिः|परतन्त्र-जन्मत्वान् मर्तुम् अशक्ताभिः]], श्लेषासहाभिः स्त्रीभिर् अनुभूयमानं महा-दुःखम् अवलोकितुम् अशक्त इति । उज्ज्वल-किरणो ऽनागत्यान्तर्हितः — सर्व-रक्षकः सहेत, न तु रक्षणैकदेशे ऽन्विताः[^281_1] सहेरन् । पुरुषोत्तमः सहेत तावद् एव, पुरुषाः सहेरन् किम् ? स्वाविर्भावेण सकल-क्लेशापह-प्रकाशो ऽप्य् अनागत्यान्तर्हितः । न आगत इत्य् अनुक्त्वा, अन्तर्हित इत्य् उक्तम् — अस्यायम् आशयः — "भीषास्माद् वातः पवते" (तै॰ आ॰ ८) इत्यादिना भगवद्-आज्ञया [[त्रिशद्वार|त्रिंशद्-वारम्]][^281_3] आगमनम् आवश्यकम् ; एवंभूतस्य "ईश्वराज्ञा-तिलङ्घने[^281_4]" इच्छति चेच् छिरश् छिद्यात्, इदं क्रौर्यं मया चक्षुषा द्रष्टुं न शक्यते" इतीवर-भटैर् अन्वेषणार्थम् आगतैर् (पेरियति॰ मो॰ ८.५.२) [[P281]] अप्य् अदृश्यतया ऽन्तर्हित इति । "भास्वत आकाशे संचरन् रथो ऽपि गतः" (पेरियति॰ मो॰ ८.५.२) इत्य् उक्तं किल । आगमनस्य सूचकम् अपि द्रष्टुम् अशक्यम् अन्तर्हितम् ; "सो ऽपि रेणुर् न लक्ष्यते" (वि॰ पु॰ ५.१८.३१) परिभ्रमन् प्रकाशमानोष्ण-किरणो रथेन सह गत्वा ऽन्तर्हितः (पेरियति॰ मो॰ ६.४.६) : इतिवत् । इमां भूमिं मितवान् — [[अस्या|अस्याः]] भूमेः किं दुःखं जातम् इति मितवान् ? भूमेर् महा-बलिना यावद्-दुःखं जनितं तावद् एव किं मम रात्रिणा उत्पादितं दुःखम् ? वैषम्यं विना सर्वेषां रक्षकः । नेत्रयोर् [[महात्रक्ताधर|महा-रक्ताधर]] इत्य् आदि — कृपया महान् भूमिं मित्वा भूमि-स्थानां श्रमो यथा निवर्तेत, तथा शीतल-कटाक्षं कृत्वा, तत्-प्रयुक्त-प्रीति-प्रकर्ष-प्रकाशं [[स्मित्तकरणाद्रक्ताधरवान्|स्मित-करणाद् रक्ताधरवान्]] । अस्मत् — सर्व-विषये क्रियमाण-रक्षणैक-स्वभावः । नील — एतद्-रक्षणेन लब्ध-स्वीय-रूपः । ऋषभः — तद् अपि "स्वस्य लाभः" इति यथा ज्ञायेत, तथा गर्वितस् तिष्ठन् सो ऽपि नायाति । अस्मद् इति — सर्व-रक्षकस्य रक्ष्य-वर्गे स्वस्य अपि अन्यतमत्वाद् आह । मद् इति पाठश् चेत् — प्राङ् मया सह मिलित्वा तेन स्वरूपं प्राप्य गर्वितः स्थित इत्य् अर्थः । नायाति चेत् — याच्ञा न कर्तव्या, मानं न कर्तव्यम्, विग्रह-प्रदर्शनम् एव अलम् । संख्याधिकं मनो-व्याधिम्[^281_comm] — "यस्यामतं तस्य मतम्" (के॰ उ॰ २.३) इत्य् उक्त-प्रकारेण — वेदान्ता अभूमिर् इति यतो निवृत्तास् तं भगवद्-विषयम्, एतावत्-कालम् अवदत् ; स्वस्य चिन्ता-व्यथा "अज्ञान-निवृत्ति-[[निवृतिमत्यानन्दं|मत्यानन्दं]] [[दतवान्|दत्तवान्]]" इत्य् उक्तस्य ज्ञानस्य अप्य् अविषयो भवति । "संख्याधिकम्" इत्य् एतावद् उच्यते । "एतावद्" इति वक्तुं न शक्यते । विश्लिष्ट-विषयस्य अनुरूपा खलु चिन्ता-व्यथा स्यात् । तस्य एको ऽवधिर् नास्ति । तद्-अप्राप्ति-महा-दुःखम् (वि॰ पु॰ ५.१३.२१) । मनो-व्याधिं निवर्तयेत् को वा — चिन्ता-व्यथा-[[निवृतिर्|निवृत्तिर्]] एव अपेक्षिता, तद्-विस्मृतिर् अपि स्यात् । "कस्मिन् कृते विस्मृतिः स्यात्[^281_6]" इति वक्तारः खल्व् एते, तस्य विस्मृतिर् वा स्यात्, स्मृतिर् वा स्यात्, व्यसन-निवृत्तिर् एव अपेक्षिता । इदानीं विस्मृतिर् अपि स्याद् इति — विस्मृतेर् उद्देश्यत्वाद् उक्ता वार्ता न भवति ; प्रस्तुत-व्यसनातिशय उक्तः । अलाभ-दशायां स्मृतिर् अत्यन्तावसादस्य कारणं किल, "कृष्णस्य नामान्य् एव अव्यक्तम् उक्त्वा ऽनाशयत" (स॰ ५.८, स॰ ६.५.७) "मा दर्शयत युष्माकं रूपं मम प्राणस्य तत्-कालम्" इत्य् उक्तं किल । मदीयम् एव — अस्याः व्यक्तेर् एकस्या एव विद्यमानम् एकं व्यसनम् इदम् । लौकिकाः स्मृत्वा दुःख-निवृत्तिं कुर्वन्तः स्थिताः, तत् कर्तुं युक्तं साधन-बुद्ध्या प्रविष्टानाम्, "निदिध्यासितव्यः" (बृ॰ ४.४, पेरियति॰ मो॰ ६.३.३) इति स्मृतिम् एव विदधाति ; तस्य प्रकारे प्रविष्टानां किल इदम् अस्ति ॥ ४ ॥
 
@@ -127,7 +126,7 @@ The sun’s diurnal course is put through, regularly, at the Lord’s command an
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — देखने वालों को भी असह्य दुख उपस्थित होने पर, समान रूप से सब की रक्षा करने वाले श्रीवामन भगवान् भो नहीं पधारे; फिर मेरी चिन्तारूपी दुख को कौन दूर करेगा ? यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -185,5 +184,98 @@ The sun’s diurnal course is put through, regularly, at the Lord’s command an
 द्रष्टु नैव सहे७ दुःखममितं नारीजनानामिति क्यापि श्रीदिनकृष्ण लीन इह मे दृश्य न नीलामृुदः । पद्माक्षॆ हरिरच्युतो ७ष्यवनिजिम्याधरो वामनः को वा हन ! मनो७तिगां च महतीं चिन्तारुजं मे
 
 ता। हॆण्णागि हुट्टिदवर महादुःखवन्नु नानु नोडलारॆनॆन्दु सूरनू कूड बारदॆ ऎल्लियो मरॆसिकॊण्डिद्दानॆ. ई भूमियन्नु अळॆद (पद्माक्षनागि बिम्बाधरवुळ्ळ) नीलमेघश्यामनाद वृषभदन्तॆ वीरवुळ्ळ त्रिविक्रमनाद स्वामियू बन्दु नन्नन्नु रक्षिसुवुदिल्ल. ई नन्न चिन्ना महाव्याधियन्नु परिहरिसुववरु यारु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says “While I am suffering so much that it cannot be tolerated by anyone who sees that, emperumAn who divinely measured the worlds to remove the dangers of everyone, has not arrived. Who will eliminate my endless mental suffering?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “thrivikraman emperumAn looks prideful with beautiful features due to the joy of having measured the earth which he desired to; who will remove my endless mental suffering now?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being dependent, and having a tender nature)  
+peN – as a female  
+piRandhAr – born  
+eydhum – gets  
+perum thuyar – unbearable great sorrow  
+kANgilEn – unable to witness  
+enRu – saying so  
+oN – attractive during the time of dawn  
+sudarOn – radiant sun
+
+(even during the time of following the orders of ISvara as said in thaiththirIya upanishath “*bhIshOdhEthi sUrya:*“)  
+vArAdhu – not coming  
+oLiththAn – hid himself (so that he is not found, even if searched for);  
+i – this  
+maN – earth  
+aLandha – as a result of joy due to measuring it to keep it for himself  
+periya – vast  
+kaN – divine eyes  
+sem – reddish  
+vAy – having divine lips  
+em – (like that earth, with his beautiful features) making us exist exclusively for him
+
+(with that)  
+kAr – having cloud like blackish form  
+ERu – thrivikrama who appears like a prideful bull (having accomplished his desired task)  
+vArAn – has not come;  
+eN -for the thoughts  
+periya – great (to be out of reach, not conceivable through speech and mind)  
+sindhai nOy – mental anguish  
+ennai – me  
+thIrppAr – will eliminate  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The radiant sun which is attractive during the time of dawn is not coming and hid himself saying that he cannot witness the unbearable great sorrow one gets being born as female; thrivikrama who appears like a prideful bull, who is having vast divine eyes and reddish divine lips as a result of the joy of measuring the earth to keep it for himself, who is having cloud like blackish form, has not come; who will eliminate the great mental anguish of mine which is beyond the conception of thoughts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *peN piRandhAr* … – Saying that I cannot witness the great sorrow experienced by women who are naturally dependent and hence unable to kill themselves, and being tender natured and hence unable to bear the separation.
+- *oN sudarOn vArAdhu oLiththAn* – While sarvarakshaka (protector of all) can witness \[tolerate\] such sufferings, can one (sun) who is engaged in a small act of protection, witness that? While purushOththaman (supreme lord) can witness that, can a purusha (sun, a mortal being) witness that? Even the sun who can dispel sorrows just by his arrival, hid himself and did not show up. Instead of saying “vandhilan” (has not come), it is said “*oLiththAn*” (hid himself) – this is because, as said in thaiththirIya upanishath “*bhIshAsmAth vAtha:pavathE*” (fearing bhagavAn‘s orders, wind is blowing), due to bhagavAn’s orders, he should be circling every day \[present every day\]; such sun too thinks “If I violate bhagavAn’s orders, they may cut my head, which is even alright in comparison to seeing this suffering of the women in separation” and hides himself from the servitors of bhagvAn when they come searching for him. periya thirumozhi 8.5.2 “*oLiyavan visumbiyangum thErum pOyiRRu*”  (the chariot of the sun which travels in the sky, disappeared). It disappeared in such a manner that it’s arrival is not to be guessed; as said in SrIvishNu purANam 5.18.31 “*sObhirENur na lakshyathE*” (even the dust (of the chariot) is not visible) and in periya thirumozhi 9.4.6 “*suzhanRilangu vem kathirOn thErodum pOy maRaindhAn*” (the revolving hot sun disappeared with his chariot).
+- *im maN aLandha* – What suffering engulfed the earth, which made him measure it and accept it? Is the suffering caused by mahAbali to the earth a match for the suffering caused by the night to me? emperumAn who protects without discriminating any one.
+- *kaN periya sevvAy …* – Out of his mercy, assuming a huge form and measuring the earth, mercifully showering his cool glance to eliminate the anguish of the dwellers of the earth, and smiling out of joy due to such acts – and thus manifesting his reddish lips.
+- *em* – One who is having as his nature, the protection given for all.
+- *kAr* – Having his natural complexion, due to protecting them.
+- *ERu* – emperumAn who pridefully thinks that “doing all of this, is a benefit for me”, has not come. She is saying “*em*” (our) to indicate that she is also part of the protected persons by the sarvarakshaka (protector of all). When it is recited as “*en*” (my), it implies – one who has acquired his natural complexion as a resulting of being united with me previously.
+- *vArAnAl* – He need not beg from me; he need not measure the world, he just needs to manifest his form in front of me.
+- *eN periya sindhai nOy* – Until now, AzhwAr spoke about bhagavath vishayam (matters about bhagavAn) which is given up to be impossible to speak about by vEdhAntham as said in kEnOpanishath “*yasyAmatham thasya matham*” (one who thinks he knows does not know); but his own mental anguish (suffering in separation) is difficult to conceive even with the unblemished knowledge acquired by the blessings of bhagavAn. It can only be said as “*eN periyadhu*” (difficult to conceive in the mind) and cannot be said “how much”. The mental anguish will match the entity \[bhagavAn\] from whom she is separated. Since bhagavAn has no boundary, the anguish acquired in separation from him also has no boundary. SrIvishNu purANam 5.13.21 and 5.13.22 “*thathaprApthi mahAdhu:kha*” (Having acquired great sorrow due to not attaining krishNa, chithayanthI was relieved of all her sins).
+- *sindhai nOy thIrppAr Ar* – All I need is to have this mental anguish eliminated, even if it means forgetting emperumAn, it is fine. These \[AzhwArs\] are of the nature to say as in periya thirumozhi 9.3.3 “*Edhu seydhAl maRakkEn*” (What can I do to forget him?); it does no matter we remember him or forget him, we need to get the anguish eliminated. Here, saying “forget him” is not done with desire, but only to highlight the great anguish. In separation, the remembrance of emperumAn will increase the suffering as seen in thiruvAimozhi 9.5.8 “*kaNNan nAmamE kuzhaRik konRIr*” (you recited krishNa’s name and killed me) and in thiruvAimozhi 9.5.7 “*kAttEnmin num uru em uyirkkadhu kAlan*” (Do not show your form, as that is death to my life).
+- *ennaiyE* – This anguish is unique to this AthmA (me) alone. People (bhakthi yOga followers) can meditate upon him and eliminate their anguish; it is possible for those who engage in bhakthi considering it as the means \[to attain him\], since such smruthi (remembrance) is ordained in SAsthram as in bruhadhAraNyaka upanishath “*nidhidhyAsithavya:*” (to be constantly meditated upon); but for those who are fully immersed in his nature/form, this situation \[suffering in separation\] is present.
+</details>
 </details>
 </details>

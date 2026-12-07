@@ -1,7 +1,6 @@
 +++
 title = "०६ नागत्तणैयानै नाळ्दोरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२१ - ०६</summary>
 
 नागत्तणैयानै नाळ्दोरुं ज्ञानत्ताल्  
@@ -36,7 +35,7 @@ he gives his grace to them
 “ विशालवाद आकाशदल्लि सञ्चरिसुव ऎळॆय चन्द्रनन्नु (शुक्लपक्षद बिदिगॆ तदिगॆ चन्द्रनन्नु ) तन्न जटॆयल्लि धरिसिरुव परमशिवनन्नु स्वामियु तन्न दिव्य शरीरद ऒन्दु भागदल्ले स्थान कॊट्टु हत्तिरदल्ले इट्टुकॊण्डिद्दानॆ. आश्रितरन्नु दॊड्डवरु चिक्कवरॆन्नदे अवर बळि सेरिरुमदन्ने तन्न स्वभाववन्नागि भाविसिरुवनु. भक्तियिन्दलू ज्ञानदिन्दलू अवनन्न अरितु ध्यानिसुववरिगॆ स्वामि यु अष्टे प्रीतियिन्द अनुग्रहिसुववनु. अवनन्नु ऎडॆबिडदॆ मनदल्लि ध्यानिसुववरन्नु,तन्न हासिगॆयन्नागि माडिकॊण्ड आदिशेषनष्टे प्रीतियिन्द कण्डु अवरन्नु रक्षिसुवनु. इन्तह स्वामिय पादगळन्ने नानु आश्रयिसिरुवॆनु” ऎन्दु धन्यरागि हेळुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ज्ञानेन चेतसि निवेशयतां सदैव
 नाथस्य नाग-शयनस्य कृपा-करस्य ।
@@ -159,5 +158,73 @@ In their hearts, Him that does on serpent-bed repose.
 \(i\) What is emphasised here by the Āḻvār is the need for transforming one’s knowledge of God into love for Him. Knowledge of God is wisdom’s root while love of God is its ripest fruit. In His Song Celestial also, Lord Kṛṣṇa insists on loving meditation. Of-course, He sedulously nurtures the God-love of the devotees to the point of fruition. It would be futile to expect our wandering minds to get fixed on the Lord, all the time, unless His grace alights on us at His sweet volition.
 
 \(ii\) The tender solicitude of the Lord is indicated here, by pointing out how He has assigned a part of His body to Śiva, who is donning the crescent Moon on malted locks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “I got to surrender unto the divine feet of sarvESvaran who is of the nature that he will accept those who surrender today without checking their qualities, as he would accept nithyasUris”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAgam – thiruvananthAzhwAn who is eternal servitor  
+aNaiyAnai – one who is having as mattress  
+nALdhORum – always  
+gyAnaththAl – through gyAna in the form of bhakthi  
+Agaththu – in the heart  
+aNaippArkku – for the mumukshus (liberation seekers) who place and enjoy  
+aruL seyyum – doing favours, being ultimately enjoyable  
+ammAnai – being the lord  
+mAgaththu – dwelling in the sky  
+iLa madhiyam – young crescent moon  
+sErum – uniting  
+sadaiyAnai – due to having in his matted hair (and hence being enjoyer (due to having the moon) as well as being engaged in penance (due to having matted hair))  
+pAgaththu – on one side \[of his divine form\]  
+vaiththAn than – the ultimately simple one who placed, his  
+pAdham paNindhEn – I got to surrender unto the divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having thiruvananthAzhwAn who is an eternal servitor, as his mattress; he is the ultimately enjoyable lord who is doing favours for the mumukshus who place him in their hearts and always pursue him through gyAna in the form of bhakthi, and who enjoy him; he is ultimately simple due to placing rudhra who is having the young crescent moon, which usually dwells in the sky, in his matted hair, on one side of his divine form; I got to surrender unto the divine feet of such emperumAn. The “*ai*” in the end of “*aNaiyAnai, ammAnai*” is just for sound and has no specific meaning. Alternative recital – “*pAgaththu vaiththAnaip pAdham paNindhEnE*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAgaththu aNaiyAnai* – He would accept those who are favourable towards him, as his mattress.
+- *nALdhORum …* – For those who embrace him in their hearts, with their gyAna, he will always shower his mercy. The mumukshu cannot always think about emperumAn! To eliminate such shortcoming, emperumAn who is in a singular form/state will always shower his mercy upon such mumukshu.
+- *mAgam …* – emperumAn gave place to rudhra, who is wearing the moon on his hair to pretend as an enjoyer and is having matted hair which reveals that he is a pursuer of some means, on one side of his divine form; I have surrendered unto the divine feet of such emperumAn; is there anything to worry for me now?
+</details>
 </details>
 </details>

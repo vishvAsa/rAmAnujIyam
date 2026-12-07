@@ -1,7 +1,6 @@
 +++
 title = "०२ पूशुञ्चान्दॆन्नॆञ्जमे पुनैयुङ्कण्णियॆनदुडैय,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४६ - ०२</summary>
 
 पूसुम् सान्दॆऩ् ऩॆञ्जमे  
@@ -18,7 +17,7 @@ title = "०२ पूशुञ्चान्दॆन्नॆञ्जमे 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[लेपनाह|लेपनार्ह]] चन्दनं [[मन्मन|मन्-मनः]] एव धारणा-माला मम, वाक्-कृता मालैव दीर्घ-पीताम्बरम् अपि [[संव|सैव]] । तेजो-मय-श्रीमद्-आभरणं च ममाञ्जलिकरणम् एव, ईशस्य पृथिवीं निगीर्योद्गीर्णवतो मत्-पितुर् एक-मूर्तेः ॥ २ ॥
 </details>
@@ -41,7 +40,7 @@ who swallowed the earth and spit it out
 सर्वेश्वरनू, लोकगळन्नु उण्डु उगुळिद नन्न एकैक मूर्तिगॆ पूसुव चन्दनवु नन्नमनसे, धरिसुव हारवु नन्नमातुगळिन्दाद मालॆये \(मातिनसरवे\), श्रेष्ठवाद पीताम्बरवू अदे, तेजोमयवाद सुन्दरवाद आभरणगळु नन्न कैमुगियुव कार्यवॆ \(आगुत्तदॆ\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नाथस्योद्गरतो [[निगीयं|निगीर्य]] जगदीशस्यैक-मूर्तेर् ममा-
 लेपार्हो मन एव सत्-परिमलो दिव्याङ्ग-रागो ऽस्तु मे ।
@@ -155,13 +154,13 @@ Decorates Him with many a jewel that gleams.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 मम करण-कार्याणि स्मृत्य्-आदीन्येव परिपूर्णस्य भोगोपकरणानि सर्वाणि जातानीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[लेपनाह'|लेपनार्ह]] चन्दनं [[मन्मन|मन्-मनः]] एव - एतच् छ्री-विग्रह-वैलक्षण्यम्, तस्य स्वस्मिन् विद्यमानम् आदरं चानुसन्धाय पूर्वोक्तं पुनर् अप्य् आह । धारणा-माला - दातव्यां मालां विना धारण-योग्या माला । मम वाक्-कृता मालैव - अनेन 'तस्ये'ति न वक्तव्यम्, अस्य स्वं [[चेत्तस्मा|चेत् तस्मै]] एव स्यात् । वाक्-कृता मालैव - अस्य [[हृद्याद्वाचि|हृदयाद् वाचि]] परिमलो ऽधिक इव । नाना-पुष्प-भावनया खलु चन्दनस्य परिमलः संपाद्यते । दीर्घ-पीताम्बरम् अपि
 
@@ -172,7 +171,7 @@ Decorates Him with many a jewel that gleams.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे वागादि इन्द्रियों के अञ्जलिबन्धन प्रभृति व्यापार ही, सर्वथा परिपूर्ण के निमित्त, भोग के साधन हो गये हैं; यह विषय इस गाथा से प्रतिपादित किया जा
 भगवान् रहा है ।
@@ -231,5 +230,99 @@ Decorates Him with many a jewel that gleams.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār keeps meditating on the Lord’s resplendent Form and His extraordinary love for him. All the three faculties of the Āḻvār-word, deed and thought-are extremely delectable to Him and loom large in His eyes. If the Āḻvār’s mind is unto Him as aromatic as the sandal paste, his hymns are like unto the colourful garlands made of choice flowers of special fragrance. These very hymns of the Āḻvār also serve as the silken robes donned by the Lord with great pleasure. It is said that the apparel oft proclaims the man, and here, the Āḻvār’s hymns, proclaiming the Lord’s glory, serve as His apparel. And then, a single salutation made by the Āḻvār to the Lord by joining his palms, makes Him feel as though He has been fully decorated with jewels of extra-radiance. The Āḻvār is simply amazed at the astounding love of the Lord for him, as above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – AzhwAr becomes pleased thinking “my remembrance etc are his angarAga (scented cosmetic) etc”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For the lord who is sarvaniyanthA (controller of all) and sarvarakshaka (protector of all), my karaNathrayam (three faculties – mind, speech, body) became enjoyable”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+My remembrance etc which are the effects of faculties became enjoyable tools for emperumAn who is paripUrNa (complete).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Isan – being natural controller  
+gyAlam uNdu umizhndha – being the protector of all since he consumes everything and spits  them out again (during the danger of praLayam (deluge))  
+endhai – being my lord (enslaving me by manifesting this activity)  
+Ekam – matchless  
+mUrththikku – for the one who has form  
+pUsum – suitable (as given by kUni \[vendor of sandal paste\])  
+sAndhu – sAththuppadi (sandalwood paste)  
+en nenjam – my heart;  
+punaiyum – adorning (as joyfully offered by SrImAlAkArar \[vendor of garlands\])  
+kaNNi – divine garland  
+enadhudaiya – my  
+vAsagam – the words which are the result of my speech  
+sey – strung  
+mAlai – garland;
+
+(As said in mudhal thiruvanthAdhi 53 “*pUmpattAm*“, as given by thiruvananthAzhwAn (AdhiSEsha)  
+vAn – best  
+pattAdaiyum – garment  
+ahdhE – those words only;  
+thEsamAna – adding thEjas (radiance)  
+aNi – worn  
+kalanum – AbharaNams (ornaments)  
+en – my  
+kai kUppuch cheygaiyE – the anjali (salutation with joined palms)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For the emperumAn who is the natural controller, the protector of all since he consumes everything and spits  them out again, and hence my lord, and who has matchless form, my heart is the suitable sandalwood paste; the garland strung with the words which are the result of my speech is the divine garland; only those words make the best garment; my anjali is the ornaments worn by him adding radiance to him.
+
+My words becoming silk garment for him implies that they bring completeness to him. My anjali becoming ornaments for him implies that the anjali performed by AzhwAr by placing his hands on top of his head, becomes radiance to emperumAn as done by the divine crown on his head.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pUsum sAndhu en nenjamE* – After meditating upon the distinguished nature of emperumAn‘s divine form, and emperumAn’s attachment towards him, AzhwAr repeats this sequence \[these were the last few words of previous pAsuram\].
+- *punaiyum kaNNi* – Not some inferior garland, but the best garland.
+- *enadhudaiya vAsagam sey mAlaiyE* – He need not specifically say “*vAsagam sey avar \[emperumAn’s\] mAlaiyE*“; whatever belongs to AzhwAr naturally belongs to emperumAn.
+- *vAsagam sey mAlaiyE* – Seems that his words are more fragrant than his heart. sandalwood paste’s fragrance is increased by the presence of fragrant garlands.
+- *vAn pattAdaiyum ahdhE* – The same words are the garments which manifest his supreme masculinity. Since his pA (poems) are of best nUl (double meaning in thamizh – thread as well as SAsthram), they make the best silk garment. He prayed in the beginning itself that his poems should come out as best.
+- *thEsamAna aNikalanum* – the ornaments which bring about radiance to him.
+- *en kai kUppuch cheygaiyE* – His anjali (joined palms) brought about radiance as done by the ornament named chEra pANdiyan \[namperumAL’s unique ornament\].
+
+Does emperumAn who has acquired great radiance through these, have any limitations?
+
+- *Isan* – sarvEsvaran.
+
+Since he is the rakshaka (protector), would he let his belongings suffer?
+
+- *gyAlam uNdumizhndha* – he is the protector in all ways for the jagath (worlds).
+- *endhai* – one who enslaved me by showing such protection.
+- *Eka mUrththikku* – for the one who has matchless divine form.
+- *Eka mUrththikku – pUsum sAndhu en nenjamE* – For his divine form which is known as in chAndhOgya upanishath “*sarvagandha:*” (source of all fragrances), would my heart be suitable?
+</details>
 </details>
 </details>

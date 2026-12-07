@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नैनिहिऴ् क्किलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६४ - ०८</summary>
 
 ऎऩ्ऩै नॆगिऴ्क्किलुम् ऎऩ्ऩुडै नऩ्ऩॆञ्जन् 
@@ -34,7 +33,7 @@ he cannot leave my faultless heart:
 नप्पिन्नैदेविय \(नीळादेविय\) उद्दनाद सरळवाद तोळुगळ आनन्दवन्नू मार्दववन्नुळ्ळवनाद, पुरातनकालद \(आदिकालद\) नित्यसूरिगळ आदिकारणने, नन्नन्नु अगलिदरू, नन्न ऒळ्ळॆय मनस्सन्नु अगलिसुवुदक्कॆ सर्वसमर्थनाद तानू सह इन्नु समर्थनागलार. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मां [[मोचये|मोचयेद्]] यदि तथाप्य् अथ मे सु-[[चितं|चित्तं]]
 स्वस्मात् स्वयं श्लथयितुं न समर्थ एषः ।
@@ -44,8 +43,10 @@ he cannot leave my faultless heart:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मां दूरतस्स्वयमसौ यदि सन्त्यजेन्मे  
-चित्तं तथाऽपि न वियोजयितुं क्षमस्स्यात् । नीलां सुदीर्घशुभवृत्तभुजां प्रहृष्ट- स्संश्चिप्य भाति यदसौ दिवि सूरिनाथः ॥
+मां [[दूरतयमसौ|दूरतस् स्वयम् असौ]] यदि [[सन्य जेने|सन्त्यजेन् मे]]  
+चित्तं तथापि न वियोजयितुं [[क्षमस्थात्|क्षमस् स्यात्]] ।  
+[[निळां|नीळां]] सु-दीर्घ-शुभ-वृत्त-भुजां [[प्रकृष्ट-|प्रहृष्ट-]]  
+[[सृंशिष्य तत्वशग|संश्लिष्य तद्-वशग]] एव हि सूरि-नाथः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -144,7 +145,7 @@ His grip on me, loosens and makes me stay apart.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:8. Nammāḻvār will never leave the Lord Śrīman Nārāyaṇa**
 
@@ -235,16 +236,114 @@ The Commentator, for the proclamation, ‘My heart is so good He has not the pow
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! ऎ-नन्नन्नु, नॆक्किलु . अवनु दूरमाडिदाग्यू, ऎन्नुडॆ -नन्न नलनॆ तन्नॆ-ऒळ्ळॆ (अवन कल्याणगुणगळल्लि नग्नवाद) मनस्सन्नु, तानुम्-सर्वशक्तनाद अवनू कूड, इनि-इन्नु मेलॆ, अकल्‌ विश्व- बेरॆ माडि (तन्नन्नु तानु) बिडिसिकॊळ्ळलु, किर्ल्ला, समर्थनल्ल. (अवनु) पि-नप्पियॆ०ब गोपिय, नॆडु-दीर्घ वाद, पणॆ-पुष्ट (दप्प)वाद तोळ- तोळुगळल्लि (आलिङ्गनवेळॆयल्लि) सिक्किकॊळ्ळुव, मकि-भाग्यनॆम्ब पीडु - महिमॆयुळ्ळ, मु पूर्विकराद (नित्यराद) अवर दिव्यसरिगळिगॆ, मुधारकादि समस्त वस्तुगळिगू, मुदलाने ताने कारणभूतनादवनल्लवे ?
+प्र! ऎ-नन्नन्नु, नॆक्किलु . अवनु दूरमाडिदाग्यू, ऎन्नुडॆ -नन्न नलनॆ तन्नॆ-ऒळ्ळॆ (अवन कल्याणगुणगळल्लि नग्नवाद) मनस्सन्नु, तानुम्-सर्वशक्तनाद अवनू कूड, इनि-इन्नु मेलॆ, अकल्‌ विश्व- बेरॆ माडि (तन्नन्नु तानु) बिडिसिकॊळ्ळलु, किर्ल्ला, समर्थनल्ल. (अवनु) [[पि-नप्पियॆ०ब|पिन्नै-नप्पिन्नॆयॆम्ब]] गोपिय, नॆडु-दीर्घवाद, पणॆ-पुष्ट (दप्प)वाद तोळ- तोळुगळल्लि (आलिङ्गनवेळॆयल्लि) सिक्किकॊळ्ळुव, [[मकि-भाग्यनॆम्ब|मकि-भाग्यवॆम्ब]] पीडु - महिमॆयुळ्ळ, मु पूर्विकराद (नित्यराद) अवर [[दिव्यसरिगळिगॆ|दिव्यसूरिगळिगॆ]], [[मुधारकादि|धारकादि]] समस्त वस्तुगळिगू, मुदलाने ताने कारणभूतनादवनल्लवे?
 
-ता॥ (ऒन्दुवेळॆ अवनॆ बिडिसिकॊळ्ळलु यत्न पट्टरू नन्न मनस्सि निन्द हॊरगॆ हॊरडलु अवनिगू सामर्थ्यविल्लवॆन्दु हेळुत्तारॆ.) नन्नन्नु दूर बिट्टरू सर्वशक्तनाद अवनू नन्न मनस्सिनिन्द दूर 
-सप्तम दशक. 
-81 
-होगलु प्रयत्निसिदरू, अदु साध्यवागलारदु. हेगॆन्दरॆ, दिव्य सूरिगळिगू धारकपोषकादिभूतनागि आदिकारणवस्तुवाद आ परात्प रने अल्लवे नप्पिन्नॆयॆम्ब नीळादेविय दीर्घवागियू पुष्टवागियू इरुव तोळुगळल्लि (आलिङ्गनवेळॆयल्लि सिक्किकॊण्डु बिडिसिकॊळ्ळलारदॆ होद महाभाग्यशालियु !!! (अवळ तोळुगळि०द बिडिसिकॊळ्ळलारदॆ होदवनु नन्न मनस्सिनिन्द हॊरगॆ होगबल्लनो ? -होगलारनु ऎन्दु तात्सर.
+ता॥ (ऒन्दुवेळॆ अवनॆ बिडिसिकॊळ्ळलु यत्नपट्टरू नन्न मनस्सिनिन्द हॊरगॆ हॊरडलु अवनिगू सामर्थ्यविल्लवॆन्दु हेळुत्तारॆ.) नन्नन्नु दूर बिट्टरू सर्वशक्तनाद अवनू नन्न मनस्सिनिन्द दूर [[P81]] होगलु प्रयत्निसिदरू, अदु साध्यवागलारदु. हेगॆन्दरॆ, दिव्यसूरिगळिगू धारकपोषकादिभूतनागि आदिकारणवस्तुवाद आ [[परात्प रने|परात्परने]] अल्लवे नप्पिन्नॆयॆम्ब नीळादेविय दीर्घवागियू पुष्टवागियू इरुव तोळुगळल्लि (आलिङ्गनवेळॆयल्लि सिक्किकॊण्डु बिडिसिकॊळ्ळलारदॆ होद महाभाग्यशालियु! (अवळ [[तोळुगळि०द|तोळुगळिन्द]] बिडिसिकॊळ्ळलारदॆ होदवनु नन्न मनस्सिनिन्द हॊरगॆ होगबल्लनो? -होगलारनु ऎन्दु [[तात्सर.|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār avers that history will not repeat itself. Even if the Almighty Lord, in His unbridled independence, tried His utmost to keep the Āḻvār away, He wouldn’t succeed in putting aside his chastened mind, inseparably steeped in Him. This robust confidence has indeed the solid backing of Piṉṉai (Goddess Nappinna) the unfailing Intercessor through whose good offices the Āḻvār courted the Lord.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैनॆकिऴ्क्किलुम् ऎऩ्ऩुटै नऩ्ऩॆञ्चम्  
+तऩ्ऩै अकल्विक्कत् ताऩुम्किल्लाऩ् इऩि  
+पिऩ्ऩैनॆटुम्पणैत् तोळ् मकिऴ्पीटुटै  
+मुऩ्ऩै अमरर् मुऴुमुतलाऩे.  
+
+ennai negizhkkilum ennuDai nan'ne'njam tannai agalvikkat tAnum killAn inip pinnai neDum paNait tOL magizh pIDuDai [[P198]] munnai amarar muzhu mudal tAnE.
+
+"pinnai neDum paNait tOL magizh pIDu uDai, munnai amarar muzhu mudal, tAnE ennai negizhkkilum, ennuDaiya nal ne'njam tannai agalvikka ini tAnum killAn – Even if empeumAn who has the greatness attained by the joy of the embrace of the broad shoulders of Nappinnai, and who is the First Cause of all the eternal nitya sUri-s, wants to keep Himself away from me, even though He is sarva Saktan, He is Himself not capable of keeping my mind which is deeply dedicated to Him, away from Him after He has thus subjugated it to Him." svAmi DeSikan summarizes the gist of this pASuram with the words 'Srita hRdaya pRthak-kAra nitya akshamasya' (kshama – able, akshama – unable) BhagavAn Himself is never capable of separating Himself from the minds of those who have surrendered to Him) – nal ne'njam tannai agalvikkat tAnum killAn.
+
+The reason why even BhagavAn who is sarva Saktan is incapable of separating Himself from the minds of those who have surrendered to Him, is because the prapanna-s have surrendered to Him through Nappinnai's purushakAratvam, and He can't displease Nappinnai.
+
+In the previous pASuram, AzhvAr pointed that BhagavAn won't want to leave him. In the current pASuram, he points out that BhagavAn does not have the power to leave his mind even if He wants to, because that mind has surrendered to Nappinnai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, When asked “What if such emperumAn leaves you?”, AzhwAr replies “Even if he wants to separate from me, he cannot separate my heart from him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – Why should we say “I will leave him, he will leave me”? No, even if he wants to leave me, more than me, my heart which is fully captured by his auspicious qualities, cannot be separated from him, even if he himself tried.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who was bestowed with gyAnam (knowledge), prEmam (love) by bhagavAn himself and one who cannot look at anyone else)  
+negizhkkilum – push me aside  
+nal – well-wishing (captured by emperumAn to be partial towards him)  
+ennudai nenjam thannai – my heart  
+agalvikka – to separate from him  
+thAnum – himself (who is sarvasakthi (omnipotent))  
+ini killAn – will not do it  
+pinnai – (he is) nappinnai pirAtti’s \[nappinnai is an incarnation of nILA dhEvi and is one of the foremost wives of krishNa\]  
+nedum – wide  
+paNai – well-rounded  
+thOL – being embraced with such shoulder  
+magizh – joyful  
+pIdu udai – having the greatness  
+munnai – ancient  
+amarar – nithyasUris  
+muzhu – for their sustenance etc.,  
+mudhalAnE – isn’t he the only primary person?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I can be convinced to leave him, it will be impossible for he himself to separate from my heart which has become partial towards him. Isn’t he the leader of nithyasUris, being the one who has the greatness of enjoying the embracing of the wide, well-rounded shoulder of nappinnai?
+
+This indicates – if he can leave nithyasUris (which is not possible), he can leave me and my heart as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *pinnai nedum paNaith thOL magizh pIdu udai* – Similar to srI rAmAyaNam AraNya kANdam 37.38 “apramEyam hi thaththEja: yasya sA janakAthmajA” (srI rAma who is with unbelievable radiance due to having janaka’s daughter on his side).
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai negizhkkilum* – It is very difficult to separate me (who has been bestowed with faultless knowledge/bhakthi by emperumAn himself); even if he can do that,
+- *ennudai nal nenjam thannai agalvikka* – How can he separate my heart which was immersed in him as explained in periya thiruvanthAdhi 1 “*nenjE! iyaRRuvAy emmodu nI kUdi*” (Oh heart! being together with me, work with me) and in thiruvAimozhi 1.1.1 “*thozhudhu ezhu en mananE*” (Oh mind! worship and be uplifted)?
+- *thAnum killAn* – He is sarvasakthi (omnipotent), would he not be able to dispose of your heart? No, he cannot.
+
+Did he not keep you in samsAram until now? Why would not he do that again?
+
+- *ini* – No, he will not do that any more.
+
+What is the reason for AzhwAr saying “*ini*” confidently?
+
+- *pinnai …* – How can emperumAn dispose of those who surrender unto him with the purushakAram (recommendation) of nappinnai in the assembly of nithyasUris (eternally liberated souls)?
+- *pinnai nedum paNaith thOL magizh pIdu udai* – One whose glories are celebrated for embracing the wide, well-rounded and fresh bamboo like shoulder.
+- *amarar muzhu mudhalAnE* – As explained in yajur vEdham achchithram “*yathrarshaya: prathamajA yE purANA:*” (those nithyasUris – the residents of paramapadham, ones who can visualize everything, ones who have no beginning and ones who have most enjoyable fresh forms though they are ancient), emperumAn is the sustenance, activities etc for nithyasUris.
+- *thAnum killAn* – srI rAmAyaNam sundhara kANdam 51.32 “…*haryarukhsagaNa sannidhau…*” (srI rAma vowed in the assembly of vAnaras (monkeys) that he will destroy those who kidnapped sIthA). When nappinnai’s purushakAram is there, why would he dispose me of? \[Just like srI rAma protected sIthA per his vow, he will protect me too\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ केयत्तीङ्गुऴलूदिऱ्ऱुम् निरैमेय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७७ - ०२</summary>
 
 केयत् तीङ्गुऴ लूदिऱ्ऱुम् निरैमेय्त्त  
@@ -18,7 +17,7 @@ title = "०२ केयत्तीङ्गुऴलूदिऱ्ऱुम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गान-मधुर-वेणु-नादनं गो-गण-चारणं च मत्स्य-श्रीमन्-नयनायाः, परिमल-कुसुम-केशिन्या नीलाया भुज-संश्लेषणम् अन्यानि च बहूनि। [[माया- लङ्कारस्योपकारकस्य|मायालङ्कारस्योपकारकस्य]] तस्य चेष्टितानि स्मृत्वा मनसि द्रवीभूतस्य, स्नेहेन कालो व्यतीतो मम को वा लोकस् तुल्यः ॥ २ ॥
 </details>
@@ -28,7 +27,7 @@ title = "०२ केयत्तीङ्गुऴलूदिऱ्ऱुम�
 अत्यन्त मनोहरवाद \(गानमयवाद\) मधुरवाद कॊळलन्नु नुडिसिद्दन्नू, दनकरुगळ मन्दॆयन्नु मेयिसिद्दन्नू, कॆण्डॆमीनिनन्तॆ सुन्दरवाद कण्णुगळुळ्ळ, परिमळ तुम्बिद हूवन्नु तलॆगॆ मुडिदिरुव नप्पिन्नैदेविय \(सत्यॆय\) कैहिडिदिद्दन्नू, इन्नू अनेक आश्चर्यकारकवाद, दिव्यसुन्दरनाद प्रभुविन कार्यगळन्नु नॆनॆनॆनॆदु, मनस्सुकरगिसि, प्रेमपूर्णवागि कळॆयुत्तिरुवाग, ननगॆ याव लोकवादरू सरिसाटिये? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गानं गेयेन वेणोर् मधुरम् अपि गवां चारणं मीन-दृष्टेर्
 नीलायाः पुष्प-गन्ध-प्रचुर-कच-युजस् स्कन्ध-संश्लेषणं च ।
@@ -96,13 +95,13 @@ Are with fragrant flowers bedecked and myriads of such miracles?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "अनादिकृपा-सत्कर्मणा कीर्तनं [[संभवेत्किम्पू|संभवेत् किम्]]" (स॰ ५.८.१०) इति प्रार्थना-प्रकारेण लाभाद् दिव्यलोके वा मया समानाः सन्ति किम् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 मान-मधुर-वेणु-नादनम् — स्वेष्ट-वनितानाम् नाम-घटित-सन्दर्भम् कल्पित्वा रस-गानेन वेणोर् वादनम् । [[गोमणचारणं|गो-गण-चारणम्]] च — योषिताम् आह्वानस्य गो-चारणस्यैक एव परिकरः । वेणौ नादिते गवाम् उदरम् पूर्येत । [[चक्रवतिश्रीकुमारस्य|चक्रवर्ति-श्रीकुमारस्य]] धनुः यथा कर-गतम् भवति तथा कृष्णस्य वेणुः कर-गतो भवेत् । मत्स्येत्यादि — खर-वध-दिने स्वामिनी [[परिष- स्वजे|"भर्तारं परिषष्वजे"]] (रा॰ आ॰ ३०.३४) इति [[पर्यस्वजत|पर्यष्वजत]], तथा गाश् चारयित्वा आगतस्य सकल-श्रम-निवृत्तये नीलादेव्या मुग्धेन सुन्दरेण नयनेन सुशीतम् अवलोक्य सुन्दर-केश-पाश-परिमलेन श्रीविग्रहम् वासितम् कृत्वा स्व-भुजाभ्याम् कृतः परिष्वङ्गश् च । मत्स्य-श्रीमन्-नयनायाः — मत्स्यवद् अतिमुग्धे अमृत-वृष्टि-सदृश-शीतलावलोकनवन्-नयने यस्याः । परिमल-कुसुम-केशिन्याः — वासनाकर-सुन्दर-केशापेक्षया समृद्धिमत्-स्ववैलक्षण्य-विशिष्ट-केशवत्याः । नीलायाः भुज-संश्लेषणम् — तस्या भुजाभ्याम् संश्लेषणम् । "भुजशालिनी" (स॰ ४.२१५) इत्य् उक्त-प्रकारेण अस्याः सौन्दर्यम् हस्ताधिकम्[^4_2_2_2] | अन्यानि च बहूनि — [[अन्याभिर्देदीभिः|अन्याभिः देवीभिः]] संश्लेषणम् । [[चक्रवतश्रीकुमारस्याध्ययनम्|चक्रवर्ति-श्रीकुमारस्य अध्ययनम्]], आचार्य-सेवा, अस्त्र-शस्त्राभ्यासाः सर्वे सन्ति, तथा अस्य सर्वम् इदम् एव किल । मायालङ्कारस्योपकारकस्य श्रीनीलादेवी-संश्लेष-संक्रान्त-हरिद्राभूतात्याश्चर्यालङ्कारवत उपकारकस्य । मायालङ्कारस्य उपकारकस्य — नीलादेवी-संश्लेषवत्, [[अन्यदेवोभिः|अन्य-देवीभिः]], "स्तनोपरि काश्मीरद्रवो यथा च्यवेत तथा प्रविश्यैकदिनं तिष्ठेच्चेन्मम प्राणस्तिष्ठेत्" (नाच्या॰ ति॰ मो॰) इति तिष्ठन्तीभिः धृतेन संश्लेष-समये श्रीस्तन-तटे काश्मीर-द्रवेण मन्दिर-चन्दनेन कृतो ऽलङ्कारो वोच्यते । तस्य चेष्टितानि स्मृत्वा मनसि द्रवी-भूतस्य स्नेहेन कालो व्यतीतः, तस्य चेष्टितस्य स्मरणानन्तरम् मनो ऽस्ववशम् नश्येत् । "प्रतिस्मृति-मनो भिदुरं सद्भवती" (स॰ ६६२) इति हि तिष्ठेद् अयम् । स्नेहेन कालो व्यतीतः — स्मर्तव्य-विषय-रस्यतया स्मरणम् भोग्यम् भवति, कालो व्यतीतः । मम को वा लोकस् तुल्यः — एकस्मिन् देश-मात्रे तिष्ठन्तीति भावः । विशेषे वा मम समानो ऽस्ति किम्? [[अनुभव वेलेव|अनुभव-वेलेव]] स्मृति-वेलापि भोग्यतया गच्छेच् चेन् मम कुत्र [[सदृश:|सदृशः?]] आकाशालया मम सदृशाः किम्? परमाकाश-शब्द-वाच्य-परमपदे विद्यमाना वा मम समानाः किम्? लोक-शब्देन महान् अभिधीयते, तथा च सूरय इत्य् अर्थः ॥ २ ॥
 
@@ -111,7 +110,7 @@ Are with fragrant flowers bedecked and myriads of such miracles?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विगत ( ५।८।१० ) गाथा में की गई प्रार्थना के अनुसार लाभ मिलने से परमपद में भी मेरे समान भाग्यवान् हैं क्या ? यह विषय, इस गाथा में वर्णन किया जा रहा है ।
 
@@ -170,5 +169,96 @@ Are with fragrant flowers bedecked and myriads of such miracles?
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ गानस्वरगळन्नु एर्पडिसिकॊण्डु मधुरवागि कॊळलूदि दुदू, पशुगळन्नु मेयिसिदुदू मानलोचनॆयाद सुगपुष्पा लङ्कृत केशवुळ्ळ नीळा (नप्पि) देविय तोळुगळॊडनॆ संश्लेषवं माडिदुदू मत्तू अनेक विधवाद माया रूपियाद श्री कृष्णन चेष्टितगळन्नु स्मरिसि मनस्सु शिथिलवागि नन्न कालवु (अवनल्लि) स्नेह दिन्द कळॆयुत्तिदॆ. ननगॆ यावलोकवु तानॆ समानवागिरुवुदु ? (यावलोकदल्लू ननगॆ समानरिल्लवॆन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Is there anyone who is comparable to me in thirunAdu (paramapadham)?” since his desire was fulfilled as he prayed in thriuvAimozhi 5.9.10 “*thollaruL nal vinaiyAl solak kUdungol*” (Will we be able to praise him by his virtuous deeds out of his mercy?).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “My time is spent in lovingly meditating upon the heart-melting activities of krishNa who is having an amazing form; are the residents of distinguished paramapadham, where there is constant enjoyment of bhagavAn, a match to me?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(To capture the hearts of the cowherd girls)  
+kEyam – using songs (which appear humble)  
+thIm – to be sweet  
+kuzhal – flute  
+UdhiRRum – played
+
+(playing the flute to attract the cowherd girls and cows)  
+nirai – cattle  
+mEyththadhum – herded  
+keNdai – like keNdai \[a dark coloured fish\]  
+oN – youthful/tender  
+kuzhal – having divine lock (hair on the head)  
+pinnai thOLgaL – with the divine shoulders of nappinnaip pirAtti  
+maNandhadhum – embraced  
+maRRum – further  
+pala – many pleasant aspects  
+mAyam kOlam – having amazing form  
+pirAn than – krishNa’s  
+seygai – eternally enjoyable activities  
+ninaindhu – thinking  
+manam – heart  
+kuzhaindhu – having melted  
+nEyaththOdu – with love  
+pOdhu – time  
+kazhindhu – spent;  
+enakku – for me  
+e – which  
+ulagam – world  
+oppu – match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kaNNan emperumAn played sweet songs with his flute; he herded the cattle; he embraced the divine shoulders of nappinnaip pirAtti who is having divine lock which resembles youthful/tender keNdai fish; thinking about the eternally enjoyable activities of krishNa who is having an amazing form and many such enjoyable aspects, having a melted heart, I spent my time with love towards him; for me \[who is having such experiences\], which world will be a match? Implies that even paramapadham is not a match. \[Note; kaN (eyes) and vAsam (fragrance) are missing in the word-by-word translation\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kEyath thIm kuzhal UdhiRRum* – kEyam (gEyam) – song; thIm – sweetness; sweet songs. He would play songs in the flute which rhyme with the names of the cowherd girls he desires to invite.
+- *nirai mEyththadhum* – He uses the same tool (flute music) to invite the cowherd girls and to herd the cows; as he plays his flute, the cows will feel their hunger is satisfied. Just as chakravarthith thirumagan (SrI rAma, son of dhaSaratha chakravarthi) had mastered the bow in his hand, krishNa has mastered the flute.
+- *keNdai …* –  sIthAp pirAtti embraced SrI rAma to heal his wounds after he defeated kara, as said in SrI rAmAyaNam AraNya kANdam 30.39 and 30.40  “*bharthAram parishasvajE*“ (embraced her husband); similarly here nappinnaip pirAtti glanced at him with her beautiful eyes to relieve him of the fatigue of herding cows, adding fragrance to his divine form with the fragrance from her divine lock and embraced him.
+- *keNdai oN kaN* – Cool glance of her very youthful/tender eyes like keNdai \[fish\], which feels like flow of nectar.
+- *vAsap pUm kuzhal* – One who has specially great lock which is even greater than what is explained in thiruvAimozhi 10.10.2 “.*.. vAsam sey pUm kuzhalAL*” (SrI mahAlakshmi who has fragrant lock and who resides in the chest of emperumAn).
+- *pinnai thOLgaL maNandhadhum* – The manner in which emperumAn embraced her shoulders. She is known as “*thOLi*“, one who has overwhelmingly beautiful shoulders.
+- *maRRum pala* – The manner in which he embraced his other consorts. Just as chakravarathith thirumagan (SrI rAma) has adhyayanam (education), AchArya sEvai (serving the preceptors), asthra Sasthra abhyAsa (learning weaponry and military science) , krishNa is always engaged in enjoying his consorts and cowherd girls.
+- *mAyak kOlap pirAn* – The amazing decoration of the benefactor who is anointed with the turmeric paste which was passed on from nappinnaip pirAtti’s divine body when he embraced her.
+- *mAyak kOlap pirAn* – It can also imply his beautiful posture of being anointed with the turmeric paste and sandalwood paste from the bosoms of his other consorts who are explained in nAchchiyAr thirumozhi 10.8.7 “*kongai mEl kungumaththin kuzhambazhiyap pugundhu orunAL thangumEl ennAvi thangum*” (I will sustain myself the day on which he comes and embraces me \[so tightly\] to erase the vermillion paste on my bosoms).
+- *than seygai ninaindhu manam kuzhaindhu nEyaththOdu kazhindha pOdhu* – As I start thinking about his activities, my heart will start melting uncontrollably. The state of AzhwArs is as said in thiruvAimozhi 9.6.2 “*ninai thoRum sollum thoRum nenjidindhugum*” (my thoughts, words and mind will tremble).
+- *nEyaththOdu kazhindhapOdhu* – When the time was spent in a sweet manner due to the sweetness of the one who was thought about.
+- *enakku evvulagam nigarE* – Is there anyone comparable to me even in a dhESa viSEsham (paramapadham, the divine abode)? Who is a match for me who has sweet bliss during the time of meditation itself as it happens during the actual experience? Are those residents of the spiritual sky a match for me? Since ulagam (lOkam) indicates the noble personalities of the world, here it indicates “nithyasUris”.
+</details>
 </details>
 </details>

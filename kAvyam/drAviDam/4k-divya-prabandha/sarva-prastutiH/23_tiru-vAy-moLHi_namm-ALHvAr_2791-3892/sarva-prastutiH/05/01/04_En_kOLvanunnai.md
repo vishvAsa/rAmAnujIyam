@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎन् कॊळ्वनुन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३६ - ०४</summary>
 
 ऎऩ्कॊळ्व ऩुऩ्ऩैविट्टॆऩ्  
@@ -18,7 +17,7 @@ title = "०४ ऎन् कॊळ्वनुन्नै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 'किं स्वीकुर्यां त्वां विहायेति' वाचकान्य् उक्त्वापि, [[क्रूरचो रोऽहं|क्रूर-चोरो ऽहं]] मन आकृष्य नेत्र-जलं प्रमृज्य, त्वद्-विषये निबिडम् अवस्थाप्य मत्-प्राणं न मोचयितुं समर्थः; मयि मलं छित्त्वा मामाहूयानुगृहाण कृष्ण!॥ ४ ॥
 </details>
@@ -40,7 +39,7 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 ’निन्नन्नु बिट्टु एनन्नु कैगॊळ्ळबल्लॆ’ ऎम्ब मातुगळन्नुआडियू सह, बलु कॆट्ट कपटि नानु. मनस्सन्नु बलगॊळिसि, कण्णीरु सुरिसि, निन्नल्लि दृढवागि इरिसिये नन्न प्राणवन्नु नीगलारॆ. नन्नल्लिन कॊळॆयन्नु तॊडॆदुहाकि, नन्नन्नु कूगि करॆदु कृपॆमाडु अत्याकर्षकने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लभेय किम् अहं त्यजन्न् इति वचो वदंस् त्वाम् अपि
 छले दृढ इदं मनो मम [[निरुद्धच|निरुध्य]] मुक्त्वाश्रु च ।
@@ -49,6 +48,13 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 
 2. "[[स्वामहं|त्वाम् अहं]] शठो दृढम् इदं" ।
 3. "[[हित्याश्रु|हित्वाश्रु]] च"
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+किं काङ्क्षे७द्य विना भवनमिति च स्तोत्रं मृषा ते स्वयं कुर्व्र वक आसमस्यॆ मनसि सैण चाश्रु स्तवैः । नात्मानं हि निवारयामि विषयान्मदृष्टि मालिन्य हा त्वं मामा.य कृष्ण ! नान्यशरणो७व सत्यं ब्रुवे 
+496 
+पञ्चम शतक.
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -112,7 +118,7 @@ It is indeed a very difficult task to wean the mind away from its escapades and 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 'असत्यम् एव कृत्रिमम् उक्त्वा' इति, '[[कानिचिन्नाट्यानि|कानिचिन् नाट्यानि]] वदति' इति, 'अन्तर् अन्येषु सत्सु बहिर् एव काश्चन माया उक्त्वा' इति च - भगवद्-विषये मिथ्या ऽभिहितवान् इत्य् अवेदत्; 'एवम् अनृतवादित्वस्य निबन्धनं किम्' इत्य् अपश्यत्; प्रकृति-संसर्ग इति स्थितम्; 'सत्यम् एव प्राप्तवान्, 'दृष्ट्वोज्जीवनं प्राप्तवान्' इत्य् उक्तं विस्मृतवान्; अनेन प्रकृति-सम्बन्धेन इतर-विषय-प्रवणं मनस् ततो [[निवत्यं|निवर्त्य]] त्वयि प्रवणं कृत्वा, देहाद् आत्मानं विविच्य अनुसन्धातुं न शक्नोमि, त्वम् एव [[मन्द्विरोध|मद्-विरोधं]] निवर्त्य त्वच्चरणयोर् आह्वय इत्य् आह इति भट्टार्थः। (रा॰ यु॰ १८.३)
 
@@ -120,7 +126,7 @@ It is indeed a very difficult task to wean the mind away from its escapades and 
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 किं [[स्वीकुर्यां त्वां विहायेति|स्वीकुर्यां त्वां विहायेति]] - परमेकान्तिवत् त्वां विहायाहं किं [[स्वी- कुर्यामित्येवं|स्वीकुर्याम् इत्य् एवं]] वाचा वदन्नपि । क्रूरचोरो ऽहम् - चौर्यम् - परद्रव्यापहारः । क्रूरचौर्यं नाम - '[[चोरेणात्मापहारिणार|चोरेणात्मापहारिणा]]' इत्युक्तप्रकारेण, [[भगवदीयमात्मवस्तु|भगवदीयम् आत्म-वस्तु]] किल 'अहं, मदीयम्' [[मित्य- पहृतवान्|इत्य् अपहृतवान्]] । काष्ठापहारिणां [[तावान्न|तावान् न]] भवति दोषो [[पावान्|यावान्]] रत्नापहारिणाम्, [[द्रव्याणामु- पादानावसरे|द्रव्याणाम् उपादानावसरे]] आत्मवस्तु [[प्रधानतयाऽवदन्|प्रधानतयावदन्]][^1_4_3] किल । द्रव्यं विलक्षणं, स्वामी सर्वेश्वरः, अत्र किं वक्तव्यम् ? । मन आकृष्य - इतरविषयेषु प्रवणं मनस्ततो निवर्त्य । 'मनो निवर्त्य' इत्यनुक्त्वा, 'मन आकृष्य' इत्यभिधानम् - तत्र मनसो लग्नताया दाढर्यम् अभिप्रेत्य । मये-[[P214]]न्द्रियजयस्य विचारो नाम - तैर्ममाक्रमणं किल । 'इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ।' नेत्रजलं प्रमृज्य - तदलाभेन निस्सृतं नेत्रजलं प्रमृज्य । त्वद्विषये निबिडम् अवस्थाप्य - तन्मनस्त्वयि प्रवेश्य निरन्तरम् अनुसन्धाय । मत्प्राणं न मोचयितुं समर्थः - अस्माद्देहाद् आत्मानं विविच्यानुसन्धातुं क्षमो न भवामि । मयि मलं छित्त्वा - अत्र निदानं मयि विद्यमानं मालिन्यं किल । स च - प्रकृतिसम्बन्धः । तथा [[सत्यवान्नष्टोऽ- हमित्याह|सति नष्टो ऽहम् इत्य् आह]] । तच् छित्त्वा [[त्वच्चरणयोर्मामाह्वयेत्याह|त्वच्-चरणयोर् माम् आह्वय इत्य् आह]] । कृष्ण ! - शोक-निवर्तकः खलु त्वम् । मम[^1_4_1] कर्तव्यम् - सुन्दरं विग्रहं प्रदर्श्य 'मा शुचः[^1_4_2]' इत्येतावद् एव । तद्विग्रहं पश्यति चेत्, 'अन्यदेकं न पश्यतः' (भार॰ उद्यो॰ ४१.३४) इति किल स्थितिर् भवेत् । अथवा, किं [[स्वीकुर्यामित्यादि|स्वीकुर्याम् इत्यादि]] - स्वरूपानुरूपां वाचं वदन्नपि । क्रूरचोरो ऽहम् - उद्देश्यवस्तुनो झटित्य् अलाभेन क्षोभेण 'महापापी' इति वदन्त इवाह । मन आकृष्येत्यादि - भक्ति-पारवश्येण शिथिलं मनो दृढं कृत्वा '[[स्वीयासदृशसुन्दर नेत्रयोर्जलं बिभर्ती ४' त्युक्तं|स्वीयासदृश-सुन्दर-नेत्रयोर् जलं बिभर्ति' (स॰ २.४.१०) इत्य् उक्तं]] नेत्रजलं च प्रमृज्य । त्वद्विषये निबिडम् अवस्थाप्य - 'पादः स्तब्धो भवति मनः शिथिलं [[भवती५' त्युक्तप्रकारेण|भवती' (पेरियतिरु॰ अ ३४) इत्य् उक्त-प्रकारेण]] त्वद्-उपसर्पणानन्तरं शिथिलीभवन्मनः सन्धार्य स्थित्वा त्वां [[यथाsनुसन्दध्यां|यथानुसन्दध्यां]] तथा कृत्वा, अनेन शरीरेणात्मानं विविच्यानुसन्धातुम् अक्षमो ऽहम् । 'अयं स्वयं स्वविरोधि निवर्त्य [[क्रमेणा- गत्योपगच्छतीति|क्रमेणागत्योपगच्छतीति]] विलम्बम् अकृत्वा, अभिमतं कार्यं समापयितुं शक्तस्त्वम् एव मद्विरोधि निवर्त्य माम् आह्वय । कृष्ण ! - 'भक्तिर् उपायो न भवती' इति शोचतः[^1_4_6] समीचीनोपायं[^1_4_7] दत्तवान् खलु त्वम् ॥ ४॥
 
@@ -133,7 +139,7 @@ It is indeed a very difficult task to wean the mind away from its escapades and 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'प्रभो ! आप का दर्शन कर के उज्जीवन प्राप्त किया' यह पूर्वगाथा में कहा गया; ज्ञान का चिन्तनरूप दर्शन स्थिर रहा; इस के बाद आल्वार को बाह्य संश्लेष की अभिलाषा हुई, इस के लिये हाथ फैलाया, पर मनोरथ पूर्ण न हुआ । फिर शिथिल होकर 'इस प्राप्ति के अभाव का कारण देह सम्बन्ध ही है, किन्तु भक्तिपरवश होने से, इस सम्बन्ध की निवृत्ति के अनुरूप कुछ
 भी साधनानुष्ठान करने में असमर्थ हूं; अतः आप ही मेरे विरोधी को हटाकर अपने श्रीचरणों की सन्निधि में बुला लीजिये ' यह प्रार्थना करने लगते हैं। क्योंकि - ज्ञान और कर्म से सहकृत भक्ति, अपने में है - यह चिन्तन सूरि को नहीं है, अतएव उक्त निवेदन कर रहे हैं । यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
@@ -189,6 +195,155 @@ It is indeed a very difficult task to wean the mind away from its escapades and 
   
 मुऩ् पासुरत्तिले तमक्कुक् कळ्ळमऩम् तविर्न्दु माऩससाक्षात्कारम् पिऱन्ददै आऴ्वार् अरुळिच्चॆय्दिरुप्पदाल् अदऱ्किणङ्ग अदऩ्मेल् तसैयैप् पॆऱ विरुम्बि अवऩ् क्रुबैयैये ऎदिर्बार्त्तिरुप्पदु इङ्गे कूऱप्पडुगिऱदॆऩ्ऱु आगरत्तिऩ् करुत्तिऱ्किणङ्गप् पदवुरैयाम् इदु। वासगङ्गळ् सॊल्लि ऎऩ्ऱदाले उळ्ळे पऱ्ऱिल्लै ऎऩ्ऱदागादु; सॊल्लियुम् ऎऩ्ऱ उम्मैयाल् पऱ्ऱुडऩ् सॊऩ्ऩ सॊल् ऎऩ विळङ्गुमे। सॊल्, मऩम्, कण् ऎऩ्ऱु मुक्करणङ्गळैक् करुत्तिऱ् कॊण्डबडियाल् उऩ्ऩैप् पॆऱ आवलिरुन्दुम् ऎऩ्ऱदोडु निऱ्कामल् वासगमाय् सॊल्लियुमॆऩ्ऱदु। एदो सिल वासगङ्गळ् सॊऩ्ऩालुम् मुऴुमैयुम् सॊल्लुमाऱु वाक्कु तिडप्पडविल्लै ऎऩ्ऱबडि।  
 इप्पडि पक्तियिऩ् पॆरुक्किऩाल् ऒरुविद योगम् सॆय्यवागादॆऩ प्रबऩ्ऩर् आगिऱमै तोऱ्ऱ उरै सॆय्यप्पॆऱ्ऱदु। अज्ञाऩत्तैक् कारणमाक्किये प्रबत्ति सॆय्वदु तोऱ्ऱुम्बडि पट्टर् उरैयरुळिऩाराम्। मुऩ्बासुरङ्गळिले अज्ञाऩमुम् मायमुम् सॊल्लप्पट्टिरुप्पदाल् इङ्गुम् अव्वाऱे कूडुमॆऩ्ऱु अवर् तिरुवुळ्ळम्। आग उरै इव्वाऱु - शुत्त परमैगान्दिगळ् सॊल्लुम् वासगङ्गळैये सॊल्लियुम् नाऩ् वऩ् कळ्वऩागवे इरुप्पदाल् मऩम् विषयङ्गळिले पुगुमाऩबडियाले मऩत्तै विषयङ्गळिऩिऩ्ऱु पलात्करित्तुत् तिरुप्पि, 'ऐयो विषयङ्गळैप् पॆऱविल्लैये' ऎऩ्ऱु पॆरुगा निऱ्कुम् कण्णीरैयुम् निऱुत्ति, उऩ्ऩैप् पऱ्ऱुम्बडियाक्कगिल्लेऩ्; प्रक्रुदि सम्बन्दम् इरुप्पदाल् अदिऩिऩ्ऱु नीक्कि ऎऩ्ऩैक् कॊळ् ऎऩ्ऱबडि। मऩम् तॆळिन्दिरुप्पदाग मुऩ्ऩे मॊऴिन्दवरुक्कु विषयप्पऱ्ऱु इङ्गु ऎव्वाऱु सॊल्लत्तगुमॆऩ्ऩिल् - इप्पोदु तॆळिन्दिरुन्दालुम् इङ्ङऩमे पिऱ्कालमॆल्लाम् नडक्कुमॆऩ्ऩवॊण्णादु। प्रक्रुदि सम्बन्दम् पॊल्लाददु। अऩादि आत्माबहारवासऩै मेलुम् वादिक्कुम्। परमैगान्दियैप् पोले तत्कालम् सॊऩ्ऩालुम् कडैवरै परमैगान्दियाय् इरुप्पेऩॆऩ्ऱु मुडिवु कट्टलागादु - ऎऩ्ऱु निऩैत्तु इव्वाऱु सॊऩ्ऩदॆऩ्ग। पट्टरुक्कुम् आऴ्वार् तऱ्समयम् तॆळिवुडऩिरुत्तल् मुऩ्बासुरप्पडि सम्मदमागैयाले ऎल्ला उरैगळिलुम् पट्टर् योजऩैयै मुदलिऱ् कूऱिऩालुम् आगरवुरैये मुडिवागप् पिऩ्बऱ्ऱप्पॆऱ्ऱदु। अऱिवु इरुन्दुम् पॆऱमाट्टिलेऩ् ऎऩ्ऱु मेऱ्पासुरत्तिलुम् मॊऴिवर्। (४)
+</details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+(४) ऎ९कॊळ्वनविट्टॆन्नुम्, वाशकङ्गळ 
+शूल्लियु, र्वकळ्ळने मन, वलित्तु कण्णनिर् करन्नु, र्निकण् नॆरुङ्ग वै यॆनदावि नीक्ककिल्ल, र्ऎकण् मलिनमयुत्तॆ 8 क्यूवियरुळाय् 
+कण्णने.
+
+ता॥ “निन्नन्नु बिट्टु नानु इन्नु याव वस्तुवन्नु अपेक्षिसु वॆनु ?”-ऎम्ब उक्तिगळन्नु हेळियू, महा कृत्रिमबुद्धियुळ्ळ नानु नन्न मनस्सन्नु वशीकरिसि, कण्णु नीरन्नु सद्विषयदल्लि सुरिदु, निन्नल्ले नन्न मनस्सन्नु स्थिरवागि निल्लिसि, नन्न आजीवनवन्नु पडॆयुवुदिल्ल. इदक्कॆ कारणभूतवाद नन्न आविद्यादि दोषवन्नु नीने छेदिसि, ऎलै श्रीकृष्णने ! नन्नन्नु निन्न बळिगॆ करॆदुको, (५) कण्णपिरान्य विष्ण‌ करुमाणिकतॆ यमुद्रॆ. 
+नयुम् नकिर्ल्ले नडुवेयोरुडलिद्दु, तिण्ण मुन्न कट्टि फलशॆविनै र्वकॆयि हाल्, पुण्यवरिन्द प्पोर वैत्ताय पुट 
+प्र कर्ण्ण-कृष्णनागि (अवतरिसि), पिरानै-(मामेकं शरणं व्रज-ऎन्दु हेळि) उपकरिसिद स्वामियन्नु, विक्टोर्-नित्य सूरिगळिगॆ, करुमाणिक्क-नीलमणिवर्णनागि दर्शनीयनादवनन्नु, अमुद्दॆ, अमृतस्वरूपनादवनन्नु, नण्णियुम् - सविापिसि आश्रयिसियू, नण्णर्कि~ (भोगालाभदिन्द) आश्रयिसदॆ इरुववरन्तॆये आदॆनु. (इदक्कॆ कारणवेनॆन्दरॆ- नडुवे-जीवात्म-परमात्मर मध्यॆ, ओर् उडमैल् - - ऒन्दु शरीरदल्लि इट्टु नन्नन्नु इट्टु, पलशॆय विन्य- अनेक विधवागि माडल्पट्ट करगळॆम्ब, वलयिहाल्-महा पाश गळिन्द, तिण्ण-दृढवागि, अन्न कट्टि-तप्पिसिकॊळ्ळदन्तॆ कट्टि, पुणॆ मय - आनरदोषवन्नु काणदन्तॆ वरिनु- सुत्तलू बन्निसि ऎन्नॆ-नन्नन्नु, पुमे-ब ह्यविषयदल्लि (संसारदल्ले), पोर वैत्ताय् मग्नवागुवन्तॆ इट्टिरुत्तीयॆ. (निनगॆ इष्टवादरॆ नन्नन्नु नीनु ई बण्णदिन्द बिडिसबहुदु ऎन्दु भाववु ) 
+( 2-ma-8 ॥ )— 
+
+कृष्णं त्वां प्रभुमच्युतं दिवि महासरीन सेव्यं शुभं माणिक्यं मधुरातं च मनसा प्रात्यापि न प्राश्च याम् । मध्यॆ मामिह देहबन्ध कलितं कृत्वा महापात 
+पाशॆर्मा० प्रणपीडितं च परिर्त बहिर्मां धाः । 
+प्रथम दशक. 
+497 
+ता॥ कृष्ण रूपियाद स्वामियागियू, दिव्यसूरि संसेव्य नागियू, नीलमणिवर्णनागियू अमृतस्वरूपनागियू इरुव निन्नन्नु नानु आश्रयिसिदरू आश्रयिसलिल्लवॆन्दे हेळबेकागिदॆ. इदक्कॆ कारणवेनॆन्दरॆ निनगू ननगू नडुवॆ प्रतिबद्धकवागि ई नन्न शरीरवन्नु कल्पिसि इदरल्लि नन्नन्नु इट्टु, नाना करपाशगळिन्द दृढवागि कट्टि, आनरदोषवु तिळियदन्तॆ मुच्चि इट्टु, नन्नन्नु ई संसारामृुधियल्ले मग्ननागुवन्तॆ इट्टिरुत्तीयॆ. (निनगॆ कृपॆ युण्टादरॆ नन्नन्नु ई बण्णदिन्द बिडिसबहुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “Previously I pretended \[to love you\] due to my relationship with this prakruthi (material realm); hence you have to mercifully eliminate my relationship with this prakruthi”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. Two introductions.
+
+- Introduction as explained by bhattar – AzhwAr says – I lied even towards bhagavAn as said in “*poyyE kaimmai solli*“, “*sila kUththuch cholla*” and “*uLLana maRRuLavAyp puRamE sila mAyam solli*“; he thought “what is the reason for telling lies to emperumAn?”; he realized it is due to the relationship with prakruthi; he forgot about saying “*meyyE peRRozhindhEn*” and “*kaNdu koNduyndhozhindhEn*“; I am unable to withdraw my mind which is attached to worldly pleasures from them, have it engaged in you and to meditate upon the body being different from the soul; you have to yourself eliminate my hurdles and accept me at your divine feet.
+- Introduction as explained by other pUrvAchAryas – AzhwAr said “*kaNdu koNduyndhozhindhEn*“; that was a vision seen through his knowledge in his mind; subsequently, he desired to have physical contact with emperumAn and stretched his hand to reach out to emperumAn but did not see him there and so he became weak; the cause for such lack of physical experience is – the connection with the \[material\] body; due to bhakthi pAravaSyam (being drenched in devotion), AzhwAr is unable to engage in any sAdhanam (process) to eliminate the body; this being the case, AzhwAr requests emperumAn “you yourself should eliminate my hurdle and accept me at your divine feet”. AzhwAr does not consider himself to have the devotion which is acquired in due course by following the instructions of SAsthram \[as he was blessed by bhagavAn with pristine knowledge and devotion\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+**First Explanation**
+
+(As said by ananyaprayOjanars (those who serve without ulterior motives))  
+unnai – you (who is the ultimate benefit/goal)  
+vittu – leaving aside  
+en – which benefit/goal  
+koLvan – will I have?  
+ennum – that  
+vAsagangaL – verses of praises  
+solliyum – saying in many ways  
+val – since time immemorial, stealing the AthmA  
+kaLvanEn – I, the mischievous  
+manaththai – heart/mind (which went behind worldly pleasures)  
+valiththu – pulling  
+kaNNa nIr – the tears (which come out due to not having attained such pleasures)  
+karandhu – changed (by eliminating the scent)  
+manaththai – that heart  
+nin kaN – in you (who is perfectly enjoyable)  
+nerunga vaiththu – bring it closer  
+enadhu Aviyai – my AthmA  
+nIkka killEn – I am unable to release from the samsAram (material realm);
+
+(the cause for such state)  
+en kaN – my  
+malinam – defects such as ignorance  
+aRuththu – removing  
+ennai – I, who am incapable  
+kaNNanE – Oh krishNa who says “*mA sucha:*” to those who are in sorrow!  
+kUvi aruLAy –  accept me (close to you).
+
+**Second Explanation**
+
+van – since time immemorial  
+kaLvanEn – I, who am mischievous  
+unnai – you  
+vittu – leaving aside  
+en – which other benefit?  
+koLvan – will have  
+ennum – that  
+vAsagangaL solliyum – speaking unable to sustain myself  
+manaththai – my heart which is broken due to not having attained you  
+valiththu – prepare it well to be united with you  
+kaNNa nIr – tears due to not experiencing \[you\]  
+karandhu – changing
+
+(by sustaining etc)  
+nin kaN – in you  
+nerunga – to be fully subdued in you  
+vaiththu – placing  
+enadhu Aviyai – my AthmA  
+nIkka – to liberate through upAsana (bhakthi yOgam)  
+killEn – I am unable;  
+en kaN malinam aRuththu ennaik kUvi aruLAy – you only can mercifully do that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**First explanation**
+
+I, the mischievous, saying the verses of praises such as “leaving aside you, which benefit/goal will I have?”, who stole the AthmA since time immemorial, pulled my heart back and changed the tears and brought that heart closer to you; yet I am unable to release my AthmA from the samsAram; Oh krishNa who says “*mA sucha:*” to those who are in sorrow! Removing my defects such as ignorance, accept me who is incapable.
+
+**Second Explanation**
+
+I am unable to sustain myself, speaking “which benefit will I, who am mischievous since time  immemorial, have leaving you aside?”, well preparing my heart which is broken due to not having attained you, to be united with you and changing the tears due to not experiencing \[you\] and placing my AthmA in you to be fully subdued in you and liberate the self through upAsana; I am unable \[to bring myself to you\] and only you can mercifully do that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai  
+
+First Explanation**
+
+- *en koLvan unnai vittu ennum* – Though I am speaking like paramaikAnthis (those who are fully surrendered to emperumAn), that is, my lips saying “What else other than you, will I have?”,
+- *van kaLvanEn* – kaLavu mean para dhravya apahAram (stealing others’ belongings). valiya kaLavu (great robbery) means, as said in “*chOrENa AthmApahAriNA*” (stealing the AthmA is the biggest theft), considering the AthmA, which is a property of bhagavAn, to be “I, mine”. The severity of stealing a diamond is different from that of stealing wood. \[Is AthmA a dhravya (object)?\] While \[sages like vyAsa were\] explaining different types of objects, AthmA was explained as the first one. The object \[AthmA\] is distinguished, and the owner is sarvESvara himself, what more needs to be said about the theft?
+- *manaththai valiththu* – Withdrawing the mind which is attached to worldly pleasures from them. The term “*valiththu*” (pulling back strongly) is used to highlight the nature of the mind’s strong attachment towards those pleasures. While I try to overcome them, they end up winning over me. SrI bhagavath gIthA 2.60 “*indhriyANi pramAthIni haranthi prasabham mana:”* (his strong senses pull his mind forcefully \[towards them\]).
+- *kaNNa nIr karandhu* – Changing/stopping the tears which were flowing due to not getting those pleasures.
+- *nin kaN nerunga vaiththE* – Turning that mind towards you and bringing closer to you.
+- *enadhu Aviyai nIkka killEn* – I am unable to consider the AthmA (soul) to be separate from the body.
+- *en kaN malinam aRuththu* – The reason for my inability is due to the defects in me. That is being connected to this material realm \[specifically the physical body\]. I am suffering due to my connection with my “*mey*” (body). AzhwAr is praying to emperumAn “Please eliminate that \[body\] and mercifully accept me at your divine feet”.
+- *kaNNanE* – Aren’t you the one who removes others’ sorrows? All you need to do for me is to show your beautiful form and tell me “*mA sucha:*” (do not feel sad). Once I see that form, I would be as said in amalanAdhipirAn 10 “*maRRonRinaik kANAvE*” (I will not see anything else).
+
+**Second Explanation**
+
+- *en koLvan* … – Though I am reciting the words which match my svarUpam (true nature).
+- *van kaLvanEn* – As some one who did not acquire the suitable object would become upset and say “I am a great sinner”, AzhwAr is saying this.
+- *manaththai valiththu* … – Redeeming the mind which is broken due to bhakthi pAravaSyam (overwhelming devotion) and making it strong; and stopping the tears which were explained in thiruvAimozhi 2.4.10 “*thana kEzhil oN kaNNa nIr koNdAL*” (her beautiful matchless eyes became tearful).
+- *nin kaN nerunga vaiththE* – I am unable to a) make the mind which becomes broken on approaching you closely as said in periya thiruvanthAdhi 34 “*kAlAzhum nenjazhiyum*” (my legs become weak and my heart becomes weak), to be strong and meditating upon you and b) consider that the AthmA is different from body. Instead of being relaxed thinking “Let him eliminate his hurdles, and reach me in due course of time”, you who can accomplish whatever you think, should eliminate my hurdles and mercifully accept me.
+- *kaNNanE* – Are you \[as krishNa\] not the one who gave good advice \[as part of gIthA charama SlOkam\] to the one who considered “bhakthi is not upAyam”?
 </details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० उळरुमिल्लैयल्लराय् उळरायिल्लैयागिये"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४९ - १०</summary>
 
 उळरुमिल्लैयल्लराय् उळरायिल्लैयागिये  
@@ -14,7 +13,7 @@ title = "१० उळरुमिल्लैयल्लराय् उळर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "संश् च असन् न सन् सन् न सन्न् एव, सन्न् अस्माकम् एकस् स आगत्य मम मनस्य् अन्तः प्रतितिष्ठति । वर्धमान-कलावत् क्षीयमाण-कलावत् सङ्कोच-विकासौ, [[तमोवद्व शद्यमोहौ|वर्धमानांशुमत्-तमो-वद् वैशद्य-मोहौ]] नाशितवन्तो वयम्" ॥ १० ॥
 </details>
@@ -36,7 +35,7 @@ that come and go like the shining day and the night.
 ई हिन्दिन पद्यगळल्लि अन्दरॆ ऐदनॆय पद्यद नन्तरद नाल्कु पद्यगळल्लि आत्मस्वरूपवन्नु अरियुमदु असाध्य ऎन्दरु आऴ्वाररु. मूरनॆय हागू नाल्कनॆय पद्यगळल्लि, आत्मम भगवन्त निगॆ शेषनु ऎम्बुमदू अदु अत्यन्त भोग्यवागिरुमदू, अनुभविसलु बहळ हितवागियू इरु मदागियू हेळिदरु आऴ्वाररु. हीगिरुव तन्न आत्मस्वरूपवन्ने नोडि, आत्मवे परमसत्य, अदक्कॆ मेल्पट्ट सत्यवाद परमात्मनॆम्बुदॊन्दु इल्लवॆम्ब साङ्ख्यमतदल्लू, भगवन्तनिद्दानॆ ऎन्दुऒप्पिकॊण्डु, आदरॆ अवनिगॆ जगत्तिनल्लिरुव ऎल्लरन्नू निर्देशिसुव, नियन्त्रण माडुव हिरिमॆ यू शक्तियू इल्लवॆन्दु हेळुव योगमार्गदल्लू नानु सेरदन्तॆ, नन्न स्वामियु तन्न ऎणॆ यिल्लद सौन्दर्यवन्नू, सुगन्धभरितवाद मृदुवागियू इरुव तन्न दिव्यशरीरदॊडनॆयू, असङ्ख्य अगणित कल्याणगुणगळन्नू अप्राकृतवाद दिव्य आभूषण, आभरण आयुधगळन्नू धरिसि कॊण्डु, तन्न निजस्वरूपवन्नु ननगॆ तोरिसिदनु. ई सम्बन्धम नन्न मत्तु अवन पवित्र जोडि यु शाश्वतवागिरुमदक्कागि, ताने कृपॆयिन्द नन्न मनस्सिनल्लि बन्दु नॆलॆसिरुवनु. इन्नु मेलॆ ननगॆ शुक्लपक्षद चन्द्रनन्तॆ वृद्धिसुमदू, क्षीणिसुमदू मुन्ताद विकारगळिल्लदॆ, सूर्यनन्तॆ ऒन्दे दिनदल्लि प्रकाशामानवागियू कान्ति इल्लदॆयू इरुमदू मुन्ताद बदलावणॆगळिल्लदे, अथवा नानु भगवन्तनिगॆ दासनागलु अर्हनल्लऎम्ब किळरिमॆयू इल्लदॆ, नानु ईग भगवन्त नाद स्वामिगॆ शेष ऎम्ब भाववॊन्दन्ने दृढवागि हॊन्दिरुवॆ. इतर ऎल्ला अनवश्यकवाद भावनॆ गळन्नू नानु मनस्सिनिन्द तॊलगिसिदॆ ऎन्दु आऴ्वाररु हेळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*सन् वै स्यान् नैव सन् स्यान् न च भवति तु नो सो ऽयम् इत्य् आदि-पक्षेष्-
 व् अस्मत्-स्वामी स्थितो ऽयं निरुपम इह [[में|मे]] प्राप्य चित्तं स्थिरो ऽत्र ।
@@ -93,13 +92,13 @@ Like the Moon waxing and waning, darkness and sunshine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 साङ्ख्यादि-कुदृष्टिषु यथा ऽहं न प्राविशं तथा स्वयम् एव स्वयं-वरं कृत्वा, चिन्ताया मुख-भूते मनसि नित्य-वासं करोति, अतः मम सकल-[[दुरिताति|दुरितानि]] निवृत्तानीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[P326]]
 "संश् च असन् न सन्" - आश्रितानाश्रित-विषयो ऽयं भागः । "असन् न सन्" - सन्न् आश्रितानां भवेत्; असन्न् एव सम्भवेद् अनाश्रितानाम् । "सन्न् अस्माकम् एकः" -- गुण-विभूत्य्-आदिभिः परिपूर्णः सन् भूत्वा तत् प्रदर्श्य मां विषयीकृतवान् अद्वितीयः । "स आगत्य मम मनस्य् अन्तः प्रतितिष्ठति" — गुणाधिकः स मत्-पर्यन्तम् आगत्य, अज्ञान-निवृत्ति-मत्य् आनन्दं दत्त्वा स्वेन शिक्षिते मनसि नित्य-वासं करोति । "वर्धमान" इत्यादि - दीप-सन्निधाव् अन्धकारो न तिष्ठेद् यथा, तथा तेन मम हृदये नित्य-वास-करणात्, चन्द्रस्य इव पर्यायेणागन्तुं योग्यौ वृद्धि-क्षयौ, आदित्यान्धकार-वद् आगन्तुं योग्ये ज्ञानाज्ञाने च नाशयितुं योग्या जाता वयम् ॥ १० ॥
@@ -107,7 +106,7 @@ Like the Moon waxing and waning, darkness and sunshine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मैं जिस प्रकार सांख्य आदि कुदृष्टि मतों का अनुयायी न बन जाऊँ, उस प्रकार मुझे अपनाकर परमात्मा मेरे मन में नित्य निवास कर रहे हैं; अतः मेरे सभी पाप दूर हो गये; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -167,5 +166,84 @@ Like the Moon waxing and waning, darkness and sunshine.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that the Lord, who enthralled him by exhibiting His auspicious traits, exquisite beauty and cosmic wealth, has now entered his heart, dispelling all doubts and discrepancies to which the perverts succumb and infusing in him knowledge, steady and sound, unlike the fluctuating fortunes of the Sun and the Moon. The solar day is followed by the dark night while the Moon waxes for some time and then wanes. The Āḻvār’s knowledge of the Divine is, however, not subject to such fluctuations, rise and fall.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “As emperumAn who is my lord, saved me from entering in to kudhrushti mathams (philosophies which misinterpret vEdham) such as sAnkhya etc, and eternally united with me, all my sorrows were eliminated”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+illai – for the word “No” in matters relating to his devotees  
+allarAy – not being applicable  
+uLarum – always being present  
+illai AgiyE – as absent (for those who are not devoted towards him)  
+uLarAy – being present  
+em – for us (with his true nature, form and qualities)  
+oruvar – being distinguished  
+uLar – revealed;  
+avar – he  
+vandhu – arrived (with intent)  
+en – my  
+uLLaththuLLE – in heart  
+uRaiginRAr – is eternally residing;
+
+(due to this)  
+vaLarum piRai pOla – like waxing moon  
+Akkamum – creation  
+thEy piRaiyum pOla – like waning moon  
+asaivum – annihilation  
+vaLarum sudarum pOl – like sun with growing radiance  
+theruLum – gyAnam (knowledge)  
+iruLum pOl – like darkness  
+maruLum – ignorance  
+mAyththOm – we destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn revealed his distinguished nature of being always present for his devotees and not being applicable for the word “No” for them, and being always absent for others; he arrived in my heart and is eternally residing there; (due to that) I destroyed the creation which is like a waxing moon and annihilation which is like a waning moon, and gyAnam which is like a sun with growing radiance and ignorance which is like darkness. Implies that the incidental growth and decay, knowledge and ignorance were eliminated, and saw the AthmA which is in a singular nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uLarum illai allarAy* – sESvara sAnkhya matham \[the sAnkhya matham which accepts the existence of god) explains “ISvara is present. He simply exists so that he cannot be nullified”; it says – just as a bharthA (husband) who lacks the ability to order/refrain \[the members of family\], ISvara merely exists without the ability to control the universe.
+- *uLarAy illai AgiyE* – nirISvara sAnkhya matham \[the sAnkhya matham which rejects the existence of god) says “The truth of ISvara is that he does not exist”; AzhwAr is rejecting these view points. Alternative explanation in the context of devotees and others – for devotees, he will be present, and will not remain as non-existent; and for others he will be present but remain non-existent.
+- *uLar em oruvar* – Being the distinguished, complete one with qualities, wealth etc, who pursued me showing them.
+- *avar vandhu en uLLaththuLLE uRaiginRAr* – emperumAn who is great in qualities, arrived at me and eternally resided in my heart which was reformed by him as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (one who bestowed faultless knowledge and devotion).
+- *vaLarum …* – Just as darkness will not remain in the presence of light, as he eternally resides in my heart, the growth and decay which are similar to the waxing and waning of the moon, and the worldly knowledge and ignorance which are similar to the repeated occurrence of sun and darkness, were destroyed for me.
+</details>
 </details>
 </details>

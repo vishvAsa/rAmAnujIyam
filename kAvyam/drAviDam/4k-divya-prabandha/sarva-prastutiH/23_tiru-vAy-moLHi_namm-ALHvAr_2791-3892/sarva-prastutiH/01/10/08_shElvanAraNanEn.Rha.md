@@ -1,7 +1,6 @@
 +++
 title = "०८ शॆल्वनारणनॆन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९७ - ०८</summary>
 
 सॆल्वनारण ऩॆऩ्ऱसॊल्गेट्टलुम्,  
@@ -33,7 +32,7 @@ and will not leave me night or day: He is always with me:
 सम्पद्युक्तनाद नारायण \(श्रीमन्नारायण, चॆलुवनारायण\) ऎम्ब मातन्नु केळिद कूडले कण्णीरु तुम्बुवुदु \(उक्कि बरुवुदु\). आ स्वामियन्नु हुडुकुत्तेनॆ. इदेनाश्चर्यवो? रात्रिगू ऒळ्ळॆय हगलिगू स्वल्पवू अवकाशविल्लदन्तॆ कृपॆदोरि, परिपूर्णनाद सर्वेश्वरनु नन्न कैबिडनु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नारायणेति वचने तु निशम्यमाने
 श्री-पूर्वके वहति नेत्र-जलं चिनोमि ।
@@ -43,8 +42,10 @@ and will not leave me night or day: He is always with me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-प्रथमशतकम् ।  
-बाष्पावलिर्मम किल प्रवहत्यहो ! श्री. - नारायणेति वचनं तु निशम्य नेत्रात् । चित्रं ! कथं न्विदमसौ मयि सादरोऽस्ति श्रीमान् दिवानिशमतो न निअं त्यजेन्माम् ॥
+बाष्पावळिर् मम किल [[प्रवह ! श्री|प्रवहत्य् अहो! श्री-]]  
+नारायणेति वचनं तु [[निशम्म|निशम्य]] नेत्रात् ।  
+चित्रं! तम् एव विचिनोमि च [[सादरो७यं|सादरो ऽयं]]  
+[[श्रीर्मा|श्रीमान्]] दिवानिशम् अतो न निजं [[त्यजेनाम्|त्यजेन् माम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -149,7 +150,7 @@ My love and elects with me ever to remain.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:8. Nammāḻvār, by hearing the name, ‘Śrīman Nārāyaṇa’, mesmerized**
 
@@ -238,14 +239,107 @@ Within the above stated situation, if asked, ‘what the Lord did after spiritua
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ शिल्पनारणनॆ-श्रीमन्नारायणनॆम्ब, शोल - नामधेय वन्नु, केट्टलु – केळिदक्षणदल्लिये, कण्- कण्णु, पनि-नीरन्नु, मलकुव सुरिसुवुदु. नाडु(नानू अवनन्ने) हुडुकुत्तिरुवनु. मायवॆ-इदॊन्दु आश्चरवे सरि. नम्मि-कल्याणगुणपरिपूर्णनाद अवनु, नल-ऒळ्ळॆयदाद (अवन संश्लेषक्कॆ अनुकूलवाद), अल्लु म् -रात्रियू, पकलुम् - हगलू, इडैवीडि-विच्छेदविल्लदॆ (सन्नत वागि), नलकि-कृपॆमाडि, ऎ-नन्नन्नु, नम्मि-स्वकीयवस्तुवॆन्दु भाविसि) नम्बि, विर्डा बिडदॆ इरुत्तानॆ.
+प्र॥ शिल्पनारणनॆ-श्रीमन्नारायणनॆम्ब, शोल - नामधेयवन्नु, केट्टलु – केळिदक्षणदल्लिये, कण्- कण्णु, पनि-नीरन्नु, मलकुव सुरिसुवुदु. [[नाडु(नानू|नाडुम्-(नानू]] अवनन्ने) [[हुडुकुत्तिरुवनु|हुडुकुत्तिरुवॆनु]]. [[मायवॆ-इदॊन्दु आश्चरवे|मायमॆ-इदॊन्दु आश्चर्यवे]] सरि. नम्मि-कल्याणगुणपरिपूर्णनाद अवनु, नल-ऒळ्ळॆयदाद (अवन संश्लेषक्कॆ अनुकूलवाद), अल्लुम् -रात्रियू, पकलुम् - हगलू, इडैवीडि-विच्छेदविल्लदॆ [[(सन्नत वागि)|(सन्ततवागि)]], नलकि-कृपॆमाडि, ऎ-नन्नन्नु, नम्मि-(स्वकीयवस्तुवॆन्दु भाविसि) नम्बि, विर्डा बिडदॆ इरुत्तानॆ.
 
-ता! (हागॆ हिञ्जरियुत्तिद्द श्री शठारि मुनिवररु हठात्तागि श्री मन्नारायणन नामश्रवणदिन्द आनन्द बाष्पवुळ्ळवरागि तम्म अनु भववन्नु हेळि विस्मितरागुत्तारॆ.) कल्पनारनॆम्ब नामधेयवन्नु केळिद क्षणदल्लिये नन्न कण्णिनिन्द नीरु प्रवहिसुत्तिदॆ. नानो अन नन्नॆ हुडुकुत्तिद्देनॆ. इदॊन्दु आश्चरवेसरि, सकलकल्याणगुण परिपूर्णनाद अवनु दिवारात्र सन्नतवागि नन्नल्लि कृपॆमाडि नन्नन्ने नम्बि (नन्नन्नु बिडदॆ इरुत्तानॆ. 
-112
+[[ता!|ता॥]] (हागॆ हिञ्जरियुत्तिद्द श्री शठारि मुनिवररु हठात्तागि [[श्री मन्नारायणन|श्रीमन्नारायणन]] नामश्रवणदिन्द आनन्दबाष्पवुळ्ळवरागि तम्म अनुभववन्नु हेळि विस्मितरागुत्तारॆ.) [[कल्पनारनॆम्ब|शॆल्पनारणनॆम्ब]] नामधेयवन्नु केळिद क्षणदल्लिये नन्न कण्णिनिन्द नीरु प्रवहिसुत्तिदॆ. नानो अवनन्ने हुडुकुत्तिद्देनॆ. [[इदॊन्दु आश्चरवेसरि,|इदॊन्दु आश्चर्यवे सरि.]] सकलकल्याणगुणपरिपूर्णनाद अवनु दिवारात्र [[सन्नतवागि|सन्ततवागि]] नन्नल्लि कृपॆमाडि नन्नन्ने नम्बि [[(नन्नन्नु बिडदॆ इरुत्तानॆ.|(नन्नन्नु) बिडदॆ इरुत्तानॆ.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “How unworthy and unbecoming,” the Āḻvār rattled, “would be the union of one so vile and abject like me and the Supreme Lord, pure and exalted beyond words!” And so, he fled away and hid himself behind a ruined wall, in a remote corner, with little or no scope of hearing and talking about God-head. Thus he would forget all about God and, as a further precaution against possible detection and intrusion on his privacy, he even put a veil over his head. But what happened? A wayfarer, with a heavy headload, rested a while there, after unburdening himself. While discharging the load, he ejaculated ‘Śrīman Nārāyaṉa [Nārāyaṇa]’! in a relaxing mood. The moment this magic word struck the ears of the Āḻvār, he got himself transformed into the ecstatic state, described in this stanza, as above. The Saint was indeed most agreeably surprised that the Lord should shed on him His grace and affection in such super-abundance and reclaim him despite his determination to forget all about Him, for fear of tainting Him. Oh, what a grip the Lord has over His chosen subjects!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चॆल्व नारणऩॆऩ्ऱ चॊल् केट्टलुम्  
+मल्कुम् कण्पऩि नाटुवऩ् मायमे  
+अल्लुम् नऩ्पकलुम् इटैवीटिऩ्ऱि  
+नल्कि ऎऩ्ऩै विटाऩ् नम्पि नम्पिये.  
+
+Selva nAraNan enRa Sol kETTalum malgum kaN paNi nADuvan mAyamE allum nan pagalum iDai vIDinRi algi ennai viDAn nambi nambiyE.
+
+"Selva nAraNan enRa Sol kETTalum kaN pani malgum; nADuvan; mAyamE. nambi nal allum pagalum iDai vIDu inRi nambi nalgi ennai viDAn - My eyes fill with tears of joy the moment I hear the name SrIman nArAyaNan, and I keep seeking Him. BhagavAn who is overflowing with infinite kalyANa guNa-s is trying day and night without stopping, with great attachment to me, and with full confidence, to get me under His control."
+
+The word nambi occurs twice in the pASuram. The first nambi means 'paripUrNan' - One who is full in all respects; the second - 'nambiyE' means 'trusting'. Even when a devotee feels that he is too flawed and inferior to aspire for BhagavAn's feet, BhagavAn won't rest, and will ceaselessly hold on to that devotee and take Him to His feet.
+
+svAmi DeSikan captures the principal bhagavad guNam sung in this pASuram as 'nata jana satata SleshINam' - BhagavAn seeks His devotees and holds on to [[P248]] them without any let-up (nata jana - those who have bowed to Him, who have surrendered to Him; Slesha - clinging to, adhering to; satata - always, without interruption - allum naR-pagalum). SrI UV suggests the alternate pATham - pravaNa jana bhRSa SleshiNam' - (pravaNa - favorably disposed; bhRSa - intensely), which seems to give the same meaning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “When I left emperumAn. considering \[me\] to be unqualified, I accidentally heard bhagavAn‘s names and hence I am incapable of moving away from him; He too is attached to me and hence not leaving me. How amazing!”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Even as I was thus thinking to leave him, bhagavAn who is complete, made me fall head over heels on hearing his names; such emperumAn will not leave me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “I committed a mistake by contemplating upon him and speaking about him. I need to avoid that” and “I need to go to a place where his qualities are not discussed and stay there” and goes to a secluded location and stays there with his head covered with a cloth to conceal his identity. A passer-by who carries heavy weight, being unable to bear that weight, unloaded that there and sighed saying “sriman nArAyaNan“. AzhwAr becomes astonished that his senses have become mesmerized on hearing those words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+selva(n) nAraNan enRa – “srIman nArAyaNan”  
+sol – divine name  
+kEttalum – on hearing  
+kaN – eye  
+pani – tears  
+malgum – flowing  
+nAduvan – started searching (from where is this coming)  
+mAyamE – this is amazing  
+nambi – bhagavAn who is complete  
+nal – having goodness (to be approached)  
+allum – in the night  
+pagalum – in the day  
+idai vIdinRi – without any break  
+nalgi – being friendly  
+ennai – me  
+nambi – considering me as his property  
+vidAn – will not leave me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As soon as I heard the name “srIman nArAyaNan”, tears started flowing from my eyes and I started searching for him.  How amazing is this! The complete bhagavAn who has the goodness (to be approached by all), being friendly during day and night without any break, considers me as his own, would not leave me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *selva(n) nAraNan enRa sol kEttalum* – Due to AzhwAr‘s influence over others, no one talks about brahmachAri nArAyaNan in his proximity but only talks about “srIman nArAyaNan” \[literal translation of selva nAraNan\]. He does not even need to analyze the meaning of this word – just hearing that word will bring out great distress for him \[thinking about separation from such emperumAn\]. Is that possible? Yes, just like some manthrams have an effect in removing the poison from one’s body just on hearing them, AzhwAr becomes distressed just on hearing emperumAn‘s name.
+- *malgum kaNpani nAduvan* – His eyes spontaneously shed tears and his heart too spontaneously searches for emperumAn.
+- *mAyamE* – This is astonishing; To leave emperumAn I \[my consent\] was required, but to unite with emperumAn, I am \[my consent is\] not required.
+
+What did emperumAn do after that?
+
+- *allum nal pagalum …* –  Since this is the time when emperumAn himself made AzhwAr captivated towards him, AzhwAr says “*nalla allum nalla pagalum*” (the good night and the good day). emperumAn being friendly towards AzhwAr day and night, being complete and pursuing/accepting me, will not give up on me. AzhwAr says “As soon as I heard his name, my eyes were filled with tears and my heart started searching for him. How amazing is this!”.
+- *idai vIdinRi* – I searched for him and gave up. But he continuously pursued me in a friendly manner.
+- *ennai vidAn nambi nambiyE* – Since I am incomplete,  the complete emperumAn will not leave me knowing my abilities.
+- *nambi* – he will consider me as worthy and hence will not give up on me.
+- *nambiyE* – AzhwAr says “For acquiring a samsAri chEthana (bound soul who is imperfect) and yet considering as if its a great achievement, only bhagavAn is called paripUrNa (most complete) by all”.
+</details>
 </details>
 </details>

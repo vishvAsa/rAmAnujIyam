@@ -1,7 +1,6 @@
 +++
 title = "०३ अमैवुडैयऱनॆऱि मुऴुवदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१५ - ०३</summary>
 
 अमैवुडै यऱनॆऱि मुऴुवदु मुयर्वऱ वुयर्न्द,  
@@ -39,7 +38,7 @@ whose nature is excellent?
 ऒप्पुवन्थ \(तृप्तिकरवाद\) धर्ममार्गवन्नॆल्लवन्नू उन्नतियन्नू सम्पूर्तियागि बॆळॆदु \(पडॆदु\), पूर्णतॆयिन्द कूडि, हुट्टन्नू, अन्त्यवन्नू नडुवणनाशवन्नू नीगिरुव आ स्थळदवराद शान्ति तृप्तिगळिन्द कूडिरुव देवतॆगळू, ऎल्ला अचेतन वस्तुगळू, ऎल्ला चेतन वस्तुगळु ताने आगिरुव परिपूर्णनागि अडगिकॊण्डिरुव श्रीमन्नारायणन मायॆयन्नु अरितुकॊळ्ळतक्कवरु यारिद्दारॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[धर्मागैर्|धर्म-मार्गैर्]] अनन्तैः परम् अतिशयितान् अप्य् अतीत्यातिशायि-
 प्रोद्यत्-सृष्ट्य्-अन्त-मध्य-प्रलय-विहृतयः सौख्य-लीला हि येषाम् ।
@@ -49,8 +48,10 @@ whose nature is excellent?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-पूर्ण धर्ममवाप्तुमुत्तमगतिं प्राप्ताश्च सर्ग लयं कर्तुं च प्रभवोऽमरास्तदितरे ये चेतनाचेतनाः ।  
-सर्वेऽपि स एव भाति भगवान्नारायण श्रीधरः पूर्णस्सिद्ध इहास्य जन्मचरिते मायान्तु को बेति वा ? ॥
+[[पूर्ण० धरमवाप्पुमुत्त मग तिं|पूर्णं धर्मम् अवाप्तुम् उत्तम-गतिं]] प्राप्ताश् च सर्गं लयं  
+कर्तुं च [[प्रभवोवरादितरे|प्रभवो ऽमरास् तद्-इतरे]] ये [[चेशनाचेतना|चेतनाचेतनाः]] ।  
+ते सर्वे ऽपि स एव भाति भगवान् [[नारायणधरः|नारायण-श्रीधरः]]  
+[[पूर्णद्द|पूर्णस् सिद्ध]] इहास्य जन्म-चरिते [[मायान्नु को वे वा|मायां तु को वेत्ति वा]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -151,7 +152,7 @@ Who indeed can comprehend the wonderful secret of the descents (*Avatāras*) of 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:3. The Lord Śrīman Nārāyaṇa’s avatāras are beyond comprehension**
 
@@ -254,16 +255,120 @@ In the line of Nammāḻvār’s thinking, there is another way of commenting th
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! अवु - औचित्यवन्नु (पूर्तियन्नु), उडै – हॊन्दिरुव, आम्-धरद, नॆमुऎवदु-उत्तमवादमार्गदल्लि, उदर्व उयर्‌न - अत्युन्नतस्थितियन्नु पडॆदिरुव ; अमैवु - औचित्यवन्नु, उड्डॆ पडॆदिरुव, मुदुडल्-सृष्टिसंहारगळू, इष्टॆ ऒडिवु-अवा 
-तृतीय दशक. 
-27 
-नर प्रळयवू, अ-अधिकवागि, निलमदु आम्- तम्म अधिकारस्थान गळागियुळ्ळ ; अवु - पूर्तियन्नु, उडै पडॆदिरुव, अमररु ब्रह्मादिदेवतॆगळू, यात्रॆयम्-ऎल्ला अचेतनवस्तुगळू, याव रुम्- ऎल्ला चेतनरू, र्ता आन्-ताने आगुवन्तॆ, अमैवु-पूर्ति यन्नु, उडै-हॊन्दिरुव, नारर्ण-नारायणन, माय्कॆ-अवता रद आश्चरवन्नु, आपवर्-तिळियलु शक्तरादवरु, यार्यारु ?
+(३) अमैवुडैय नटि मुुवदु मुयर्व वुयर्‌न्नु  
+अमैवुड् मुदल्डडिविद्यॆयल्लि निलमदुवा  
+अवु यमररुव यावैयु ावरुव  
+अमैवुड् नारर्ण माय्कॆ यति निवर्‌यारे ॥
 
-ता॥ सम्पूर्णवाद धवन्नु हॊन्दलु उत्तमवाद मार्गवन्नु पडॆदवरागियू, सृष्टि प्रळ मगळिगॆ अधिकारियागियू इरुव (ब्रह्म रुद्रादि देवतॆगळू, इतर आतनाजॆ तनवस्तुग- इवॆल्ल ताने? आगिरुवन्तॆ सम्पूर्णवैभवनागिरुव श्रीमन्नारायणन दिव्यावतारद आश्चश्यवन्नु रहस्यवन्नु) मरुने तिळियबल्लरु ?
+**ता॥** सम्पूर्णवाद [[धवन्नु|धर्मवन्नु]] हॊन्दलु उत्तमवाद मार्गवन्नु पडॆदवरागियू, सृष्टि-प्रळयगळिगॆ अधिकारियागियू इरुव ब्रह्म-रुद्रादि-देवतॆगळू, इतर [[आतनाजॆ तनवस्तुग-|चेतनाचेतन-वस्तुगळू]] इवॆल्ल ताने आगिरुवन्तॆ सम्पूर्ण-वैभवनागिरुव श्रीमन्-नारायणन दिव्यावतारद [[आश्चश्यवन्नु|आश्चर्यवन्नु]] रहस्यवन्नु [[मरुने|यारु तानॆ]] तिळियबल्लरु ?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 None can indeed comprehend this divine secret, neither the ever-free, eternal angels (*Nitya Sūrīs*) in the yonder Heaven, totally immersed in the enjoyment of the Lord, in that transcendent setting nor the worldlings, engrossed in their pursuit after food and raiment nor even the *Āḻvārs*, although blest by the Lord with perfect knowledge, as they just get entranced by the mere contemplation of the Lord’s astounding simplicity and thaw down.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमैवुटै अऱनॆऱि मुऴुवतुम् उयर्वऱ उयर्न्त  
+अमैवुटै मुतल्कॆटल् ऒटिविटैयऱ निलमतुवाम्  
+अमैवुटै अमररुम् यावैयुम् यावरुम् ताऩाम्  
+[[P97]] अमैवुटै नारणऩ् मायैयै अऱिपवर् यारे.  
+
+amaivuDai aRa neRi muzhuvadum uyarvaRa uyarnda amaivuDai mudal keDal oDiviDai aRa nilam aduvAm amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan mAyaiyai aRibavar yArE.
+
+amaivuDai muzhuvadum aRam neRi uyarvaRa uyarnda amaivuDai mudal keDal iDai oDivu aRa nilam aduvAm amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan mAyaiyai yAr aribavar- - Lord SrIman NArAyaNan is the antaryAmI (Inner Controller) of all the cetana-s (sentient) and acetana-s (insentient) in all the worlds; This includes all the deva-s including brahmA and rudra, who have attained their superior positions of creation and destruction respectively through their superior dharma-s, to the point that one sometimes wonders whether they themselves are the supreme beings. BhagavAn has all of them as His body. Who will ever be able to comprehend the avatAra rahasyam of Lord NArAyaNan?
+
+SrI UV points to two versions for svAmi DeSikan's description of the primary guNa to be enjoyed in pASuram 1.3.3 - "sarveshu AsattimatvAt" and "sarveshu AsaktimatvAt", and prefers the first version. SrI Ve'nkaTeSAcArya has used the second pATham. Asatti means "intimate union, close contact"; and "Asakti" means "attachment, devotion, fondness". The first version - sarveshu AsattimatvAt, is interpreted in terms of His being the AtmA of everything starting from brahmA and rudra, extending all the way to all the cetana-s and acetana-s. The second version is interpreted in terms of His being attached with fondness to all the souls starting from brahmA and rudra, all the way to all the other cetana-s and acetana-s.
+
+The phrase in the pASuram that corresponds to either of these interpretations is "amaivuDai amararum yAvaiyum yAvarum tAnAm" - tAnAm - He Who is all these things Himself, in the sense that they are all His body. If we interpret [[P98]] the phrase as "tAn amararum yAvaiyum yAvarum Am", then it can mean that He is the antaryAmI of everything - Asatti.
+
+Given that the guNa at the daSakam level is BhagavAn's ananta-saulabhyam, His being attached with fondness and with the same affection to all, no matter whether it is the deva-s or the lowliest of acetana-s, is more appealing than His being the AtmA and guiding force of all the deva-s as well as all the other cetana-s and acetana-s. SrImad TirukkuDandai ANDavan summarizes the essence of the pASuram 1.3.3 and says that it the nature of NArAyaNan to consider that everything starting from brahmA, rudra etc., all the way down to all the other cetana-s and acetana-s, are part of His body, and He is their AtmA. They are all very dear to Him, and He loves all equally. amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan - He is ananta-sulabhan because He is the AtmA or the Guiding Soul for everything from the more accomplished souls such as the deva-s, to the less evolved souls including the acetana-s etc., without distinction, and they are all part of His body. It is significant that NammAzhvAr uses the nAma 'NArAyaNan' in the pASuram to describe this guNa. SrI UV points out that the meaning for the NArAyaNa Sabdam that is brought out here is that He is One who is the Cause for all sentient and insentient objects, and One who is worshipped by all including the likes of bramA, rudra etc. - nArAj-jAtAni tattvAni nArAnIti vidur budhAh nArANAm ayanam yena tena nArAyaNah Srutah
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In this 3rd pAsuram, nammAzhwAr says that the glories of the confidential nature of the birth/appearance of srIman nArAyaNan, who is the supreme lord, are incomprehensible even for brahmA et al, who are greatly knowledegable.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr says that the avathAra rahasyam (the confidentiality of bhagavAn‘s births) cannot be understood by anyone.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the first pAsuram, AzhwAr said bhagavAn is eLiyan (very simple). In the next pAsuram, his simplicity was elaborated.  In this pAsuram, AzhwAr says that his avathAra rahasyam cannot be comprehended by any one.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amaivu – leading to result  
+udai – having  
+aRam – dharmam (virtuous path)  
+neRi – history  
+muzhuvadhum – fully, in all  
+uyarvaRa uyarndha – top most  
+amaivu – position  
+udai – having  
+mudhal kedal – srushti (creation) and samhAram (dissolution)  
+idai odivu – avAnthara samhAram (annihilation that happens in-between)  
+aRa – abundance  
+nilam adhuvAm – being able  
+amaivu – intelligent  
+udai – having  
+amararum – dhEvas starting with brahmA  
+yAvaiyum – all achEthanas (insentients)  
+yAvarum – all chEthanas (sentients)  
+thAnAm – being himself  
+amaivu – position  
+udai – having  
+nAraNan – srIman nArAyaNan’s  
+mAyaiyai – the magnificent aspect of his avathArams  
+yAr aRibavar – who knows?  
+amaivu – apt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvas such as brahmA et al have dharmam (virtuous path) that leads to proper result, have attained high position to be engaged in creation, annihilation etc and are very capable/intelligent. Even such dhEvas starting with brahmA cannot comprehend the magnificent nature of the incarnations of the most apt (for being the supreme lord) srIman nArAyaNan who sustains all chEthanas (sentients) and achEthanas (insentients).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s vyAkyAnam (simple translation).  
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amaivudai aRaneRi…* – The path of dharmam which leads to the result surely like dhasaratha chakravarthy performing yAgam and soon benefiting with 4 gems (4 children). Like bhagavAn is complete in auspicious qualities, brahmA et al are complete in virtues.
+- *amaivudai mudhal kedal…* – When brahmA creates, everyone wonders if creation was done by bhagavAn himself – he is so meticulous. Similar is the case with samhAram etc. This also includes avAnthara samhAram etc (intermediate annihilation, creation etc). **Note**: brahmA lives for 100 years of 360 days each. There are innumerable brahmAs. Under each brahmA, 14 lOkams exist. In each day of brahmA \[12 hours\], there are 1000 chathur yugams. At the end of brahmA’s day, viz. during the night \[12 hours\], there is no activity. At the end of brahmA’s life, there is mahA praLayam (everything is consumed by bhagavAn). The 1000 yugams are divided into 14 manvantharams (about 70 chathur yugams approximately) – each manvantharam has one indhra, one manu, saptha rishis (seven rishis) etc. At the end of each manvatharam, 10 lOkas, up to svarga lOka (5th lOkam coming down from brahma lOka) are dissolved and a new set of 10 lOkas get created again. This could be called as avAnthara praLayam and avAnthara srushti. At the end of each chathur yugam also, lots of annihilation occurs at various locations and dharma will be re-established through fresh progeny. This could also be called as avAnthara praLayam and avAnthara srushti.
+- *aRa nilam adhuvAm* – top-most virtue. brahmA et al are so capable that they need not hear the instructions from bhagavAn even for a second time. They become very obedient and submissive on learning their tasks from bhagavAn.
+- *yAvaiyum yAvarum* – All achEthanas (insentient entities) and chEthanas (sentient entities)
+- *thAnAm amaivudai nAraNan* – being the antharyAmi for all chith and achith – bhagavAn is the prakAri (object or substrate) and they are all his prakAra (forms/attributes).
+- *mAyaiyai aRibavar yArE* – It is so difficult to comprehend because he chose to be born as the son of nandhagOpa who is one of his prakAram (form) and made him consider that “this is my son”.
+- *aRibavar yArE* – Who can comprehend this greatness? No one can.
+  - nithyasUris cannot comprehend this since they are fully engaged in enjoying emperumAn in paramapadham.
+  - samsAris cannot comprehend this since they don’t have faith in emperumAn.
+  - brahmA et al are depending on self-effort, so they cannot comprehend this unlimited greatness of emperumAn.
+  - AzhwArs who are blessed by emperumAn himself, cannot comprehend this since they are immersed in enjoying such emperumAn in these incarnations and they cannot come out of it to comprehend it.
+  - The omniscient lord himself cannot comprehend this since he himself says in bhagavath gIthA 4.9 “*janma karma cha mE dhivyam*” (my birth and activities are so divine that I myself am bewildered thinking about them).
+</details>
 </details>
 </details>

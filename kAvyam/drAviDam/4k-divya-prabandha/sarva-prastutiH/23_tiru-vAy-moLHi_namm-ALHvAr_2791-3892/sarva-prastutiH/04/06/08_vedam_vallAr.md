@@ -1,7 +1,6 @@
 +++
 title = "०८ वेदम् वल्लार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८५ - ०८</summary>
 
 वेदंवल् लार्गळैक् कॊण्डुविण्णोर्बॆरु माऩ्तिरुप्  
@@ -14,7 +13,7 @@ title = "०८ वेदम् वल्लार्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वेद-विदः पुरस्कृत्य दिविषत्-स्वामि-श्रीपादाव् आश्रित्य अस्याः [[रोग मममनिवर्त्य|रोगम् इमम् अनिवर्त्य]] गत्वा । अवाच्यं [[बहूक्त्वाऽकृत्यं|बहूक्त्वा ऽकृत्यं]] कृत्वा मद्यम् अन्तर्-मेलयित्वा विकीर्य, गीतं वाद्यं प्रवर्त्य यूयं देवाविष्टा नृत्यथेति नैच्यम् एव ॥ ८ ॥
 </details>
@@ -112,13 +111,13 @@ To cure the sickness of this young lady, the remedy sure.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 श्रीवैष्णव-पुरुषकार-पुरस्सरं सर्वेश्वर-चरणौ शरणम् आश्रित्या[[अस्या|स्याः]] रोगम् अपरिहार्यम्, क्षुद्र-देवता-समाश्रयणं युष्माभिः क्रियमाणं युष्माकम् अवद्यम् आवहेद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 वेद-विदः पुरस्कृत्य - 'सर्वेश्वर एव प्राप्य-प्रापकाव् इति' वेद-तात्पर्य-निर्णयवतः पुरस्कृत्य (वि॰ पु॰ १.१४.२३) । 'व्यावृत्ततया स्तुत्वा स्थितान् जयेत् तान् आश्रित्य तिष्ठतां तपः' (चतुर्थ ति॰ अ॰ १८) इत्य् उक्त-प्रकारेण, तेषां चरणयोः प्रपतने प्राप्ते, आसन्नो रोगः परिहियेत । तन् न उपपद्यते, सजातीय-प्रतिपत्त्या तेषु रुचि-विश्वासौ सम्यङ् न उपपद्येते किल; तस्मात् तान् पुरस्कृत्य तम् आश्रयितुं विचारयत । अत्र वर्तमानकाले पुरुषकारतया मुमुक्षवः सन्ति, तत्र नित्यसूरयः सन्ति
 
@@ -127,7 +126,7 @@ To cure the sickness of this young lady, the remedy sure.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवैष्णवों के पुरुषकार पूर्वक सर्वेश्वर का आश्रयण कर, इस कुमारी का रोग हटना छोड़कर, क्षुद्र देवताओं का आश्रय लेना आप लोगों के स्वरूप विरुद्ध कार्य है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -203,5 +202,88 @@ The direct approach to the Lord is hazardous like mounting an elephant in the ab
 \(ii\) In the preceding song (4-6-7), the holy men were required to be worshipped, while in this song, the Lord is required to be worshipped through the mediation of the holy men. This apparent discrepancy is reconciled by Nampiḷḷai, as follows: “There is, of course, no need to worship anyone other than the pious Śrī Vaiṣṇavas. And yet, it is extremely difficult to shake off the complex of fellowship and look upon other humans, like ourselves, as the Supreme and revere them with unflinching devotion. Hence, the next best, namely, looking upon them as efficient mediators for presenting us to the Lord, is recommended”.
 
 \(iii\) The unseemly words are those uttered by the priest or other oracle of the inferior deity, getting into a trance, possessed by the deity. The mate warns the elders that the wrong tactics adopted by them will be a slur on their progeny as well and pull them down.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram, parAnkuSa nAyaki‘s friend says “Instead of having SrIvaishNavas as purushakAram (recommendation), surrendering unto the divine feet of sarvESvaran and curing her disease, taking shelter of kshudhra dhEvathAs (petty deities) will lead to your being considered inferior”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEdham vallArgaLai – bhAgavathas who are experts in the essence of all vEdhams  
+koNdu – having them (as purushakAram (recommendation))  
+viNNOr perumAn – sarvESvaran who is worshipped by nithyasUris, his  
+thiru pAdham – divine feet which are most enjoyable  
+paNindhu – surrendering  
+ivaL – (greatly distinguished) parAnkuSa nAyaki‘s  
+idhu nOy – this disease which is different \[from other diseases\] in this world  
+thIrththuk koLLAdhu – instead of curing it  
+pOy – going (towards other dhEvathAs as their devotees)  
+Edham – the words indicating other dhEvathAs (which hurt the true nature of self)  
+paRaindhu – speaking  
+alla seydhu – engaging in forbidden activities towards them  
+Udu – in between
+
+(with the tools for worship)  
+kaL – surA (alcohol)  
+kalAy – mix  
+thUy – throwing/offering  
+gIdham – matching the songs (glorifying them)  
+muzhavu ittu – making noises with musical instruments  
+nIr – you (who are related to her)  
+aNangu Adudhal – dancing, being possessed by those dhEvathAs  
+kIzhmaiyE – is an insult (for your family heritage)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of curing parAnkuSa nAyaki‘s disease which is different in this world, by having bhAgavathas who are experts in the essence of all vEdhams as purushakAram and surrendering unto the divine feet of sarvESvaran, you are going towards other dhEvathAs as their devotees, speaking the words indicating other dhEvathAs and engaging in forbidden activities towards them; in between, you are also throwing/offering the mix of alcohol and making noises with musical instruments matching the songs (glorifying them) and are dancing being possessed by those dhEvathAs – these acts of yours are an insult (for your family heritage).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEdham vallArgaLaik koNdu* – Pursuing those who have mastered the essence of vEdham that is “sarvESvara is the prApya (goal) and prApaka (means)”. As said in nAnumugan thiruvanthAdhi 18 “*vERAga Eththi iruppArai vellumE maRRavaraich chArththi iruppAr thavam*” (those (group A) who are surrendered to the vaishNavas (group B) who constantly praise emperumAn in a distinguished manner – the stature of group A will be greater than that of group B), if one falls at the divine feet of such SrivasihNavas, the disease will be cured. But it is difficult to acquire that faith \[to be fully surrendered to SrIvaishNavas\]; since we consider them to be equal mortals like ourselves, great attachment and faith towards them are difficult to achieve; hence, you consider them \[at least\] as purushakAram (recommendation) and surrender unto emperumAn. For the days we are in this material realm, mumukshus \[those who are desirous of mOksham\] are present for purushakAram; in the spiritual realm, nithyasUris are present for purushakAram. As said in chAndhOgya upanishath 4.15 “*sa EnAn brahma gamayathi*” (That amAnava brings the mukthAthmAs to bhagavAn), with their help only one enters the divine assembly \[in parampadham\]. With the help of those who have understood \[and practice\] the essence of vEdham.
+- *viNNOr perumAn thiruppAdham paNindhu* – Bowing at the divine feet of emperumAn who is the lord of nithyasUris, who is said in thiruvAimozhi 1.1.1 as “*ayarvaRum amarargaL adhipathi*” (the singular lord of the nithyasUris who have no faults).
+- *ivaL nOy idhu thIrththuk koLLAdhu* – She (parAnkuSa nAyaki) is the one who is having the disease and the disease is this \[suffering in separation due to deep devotion\]; instead of engaging in a remedy which is suitable for these.
+- *pOy* – Venturing into a remedy which is too distant for our nature and unsuitable for our stature.
+- *Edham paRaindhu* – Speaking those words which cause you blemish.
+- *alla seydhu* – Engaging in activities which are forbidden.
+- *kaL Udu kalAyth thUy* – Spreading the lowly/forbidden alcohol everywhere in the home. dhEvathAnthara sparSam (coming in contact with other dhEvathAs) is like coming in contact \[or consuming\] forbidden foods or beverages. Since it is saying “*viNNOr perumAn thiruppAdham paNindhu ivaL nOy idhu thIrththuk koLLAdhu*” (Instead of surrendering unto the lord of nithyasUris and curing her disease) here, even trying to attain him using the means which includes ahankAram (ego) and mamakAram (doer-ship), instead of attaining emperumAn through himself, is considered to be the same as worshipping dhEvathAntharams \[or consuming forbidden foods/beverages\]. parAnkuSa nAyaki is suggesting the top-most medicine and that is what is ignored by the relatives of parAnkuSa nAyaki .
+- *gIdham …* – Playing musical instruments with forbidden songs.
+- *nIr* … –  You who have to say as in thiruvAimozhi 10.8.7 “*uNdu kaLiththERkumbar en kuRai*” (For us who have enjoyed this, is there anything left to be enjoyed in paramapadham?) after enjoying bhagavAn’s qualities, are now engaged in worshipping these \[lowly\] dhEvathAs.
+- *kIzhmaiyE* – This is very lowly/insulting. This insult would not stop at you but would also harm the reputation of your descendants.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ कैयुळ् नन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८४ - ०८</summary>
 
 कैयुळ्नऩ् मुगंवैक्कुम् नैयुमॆऩ्ऱु  
@@ -18,7 +17,7 @@ title = "०८ कैयुळ् नन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 करे समीचीनं मुखं निदधाति शिथिलीभवतीति मातरश् च कुप्यथ, अञ्जन-ग्राहि-गेह-श्री-कुरङ्ग-नगर-पूर्णस्य मया दर्शनानन्तरम् । रक्त-तामरस-नयने जघनं सूक्ष्मं मध्यं विग्रहश् च निबिड-दीर्घ-केशा लम्बमान-भुजाश् च पापिष्ठाया ममाग्रे तिष्ठन्ति ॥ ८॥
 </details>
@@ -39,7 +38,7 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 ई हॆण्णु तन्न सुन्दरवाद मुखवन्नु तन्न कैगळिन्द मुच्चिकॊळ्ळुत्ताळॆ, कॊरगुत्ताळॆ’ ऎन्दु तायन्दिरु मुनिदिरि. मोड मुच्चिरुव महडि मनॆगळ तिरुक्कूरुङ्गुडिय परमपुरुषनन्नु नानु कण्ड बळिक, अवन कॆन्दावरॆय कण्णू, कटिप्रदेशवू, सण्ण नडुवू, रूपवुळ्ळ देहवू, दट्टवाद, उद्दनाद कूदलन्नु तुम्बिकॊण्डिरुव तोळुगळू पापियाद नन्न मुन्दॆ इरुवुदल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अम्बाः कुप्यथ हस्त-क्लृप्त-सु-मुखा सन्नेति माम् अञ्जन-
 श्री-सद्-वेश्म-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -103,13 +102,13 @@ With the locks playing thereon, stay firm before this sinner.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 सार्वत्रिक्य् अङ्ग-शोभा मद्-अग्रतः स्थित्वा [[बाधत|बाधते]] इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 करे समीचीनं मुखं निदधाति - तद्-विश्लेष-कृत-शैथिल्येन हस्ते मुखं निदधाति । एतावति साहस आरूढा खल्व् इयम् । स्वयं स्व-मुख-वैलक्षण्यानभिज्ञयापि भवितव्यं किम् ? 'भुजम् अन्यस्य कस्यचिद्' (रा॰ सं॰ २०१६) इत्य् उक्तम् । कान्त-कर-स्पर्शम् एव सहेत । अनेन - स्वेन स्वस्यान्वयाभाव-रूपं पारतन्त्र्यम् उच्यते । स हि - नमः शब्दार्थः । अस्य संग्रह उकारे चैतत्-सत्त्वे ऽत्रापि तदभिधाने - अयम् एवार्थो भवेत् । शिथिलीभवति - स्वहस्तस्याप्यक्षमत्वाच् छिथिलीभवतीति । मातरश् च कुप्यथ - ग्राम्याणाम् अपवादस्याहम् किम् इति खिद्यामि ? | [[अज्जन|अञ्जन]]-ग्राहि-गेह-पुराणत्वाद् वा, [[अतर|अत्रा]]वस्थितस्य छायायाः पतनेन वा । '[[शओभयन्|शोभयन्]] दण्डकारण्यम्' (रा॰ आ॰ ३८.१४) इतिवत् । मया दर्शनानन्तरम् - तद्-गृहवच् छैथिल्यस्य पुरातन-तया मया दर्शनानन्तरम् । 'शैथिल्य-रूपा वयम् इव ' (स॰ २.१६) इत्य् उक्तं किल । रक्त-तामरस-नयने - अनन्या कुर्वतो नेत्रे । जघनम् - तन्-नेत्र-जितानां धृतिं प्राप्य श्रम-निवृत्ति-स्थानं जघनम् । सूक्ष्मं मध्यम् — उभयो[^5_8_3]र् एक-सन्दर्भत्वाद् उन्नेयं मध्यं च । विग्रहश् च - मम निवृत्ति-विरोधि-[[विग्रहश्व|विग्रहश् च]] । विग्रह एव निवृत्ति प्रतिबध्नात्य् अस्याः । निबिडेत्य् आदि - दर्शनीयाः, अवलोकितवतां कदापि विस्मरणस्यायोग्याः केशा लम्बमानाः, आलिङ्गन-योग्याः श्री-भुजाश् च । पापिष्ठाया ममाग्रे तिष्ठन्ति - अनुभवायोग्यानां पुरतो ऽवस्थितिः क्लेशातिशय-निदानम् एकं खलु । 'अग्रे तिष्ठन्ती'ति कथनसमये किल 'पापिष्ठायाः' इत्य् उच्यते । नेत्र-विषयस् सन् गजस्याश्वम्[^5_8_4] निदधाति ॥ ८ ॥
 
@@ -119,7 +118,7 @@ With the locks playing thereon, stay firm before this sinner.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, सर्वाङ्गव्याप्त, अवयव शोभा, मेरे सामने भासित होकर मुझे पीड़ित कर रही है; यह विषय, प्रतिपादित किया जा रहा है ।
 मेरे
@@ -174,5 +173,162 @@ With the locks playing thereon, stay firm before this sinner.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ इवळु कैयल्लि तन्न मुखवन्नु इट्टु चिन्मा क्यानॆयागि कृशॆयागुत्तिदाळॆ ऎन्दु जननियराद नीवु वृधा नन्न मेलॆ कोप माडुत्तीरि, तिरुक्कुरज्जुडिय नम्बियन्नु नानु कण्डमेलॆ आ स्वामिय कॆन्दावरॆयन्तिरुव कण्णुगळू, रम्यवाद नितम्मवू, सूक्ष्म वाद मध्यवू, दिव्यशरीरवू, दीर्घकेशगळू, निम्म वाद भुजशिरस्सु गळू पापिनियाद नन्न कण्णिनमुन्दॆ निन्तिवॆ. (नानेनु माडलि - ऎन्दु भाववु )
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. parAnguSa nAyaki says “His wholesome physical beauty appears in front of me and hurts me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Due to suffering in separation)
+
+kaiyuL – in the hand  
+nal – beautiful  
+mugam – face  
+vaikkum – placing  
+naiyum – (moreover) becomes weakened  
+enRu – saying that  
+annaiyarum – you mothers who put in the efforts initially leading to this weakness in me  
+munidhir – showing your anger;
+
+(due to the falling of nambi’s shadow)  
+mai – blackish complexion  
+koL – having  
+mAdam – having mansions  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
+nAn – I (who am naturally weak)  
+kaNda pin – after seeing  
+seyya – reddish  
+thAmarai – lotus like  
+kaNNum – divine eyes  
+alkulum – (enjoyable) hip  
+siRu – thin (to be contained in a fist)  
+idaiyum – waist  
+vadivum – the form (which is the abode for these beautiful aspects)  
+moy – density  
+koL – having  
+nIL – lengthy  
+kuzhal – hair  
+thAzhndha – lowering  
+thOLgaLum – shoulders  
+pAviyEn – I who am having sin (which stops me from enjoying those desirable aspects)  
+mun – in front of me  
+niRkum – stood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers who put in the efforts initially leading to this weakness in me are showing your anger; after seeing nambi of thirukkuRungudi which is having black coloured mansions, his reddish lotus like divine eyes, hip, thin waist, his form, his dense lengthy hair which are lowering on his shoulders are all standing in front of me who is a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kai uL nan mugam vaikkum* – Due to the suffering in separation from him, she placed her face in her hand (palm). She has become so adventurous. Should she not know the distinguished nature of her own face? SrI rAmAyaNam sundhara kANdam 21.19 “*bhujam anyasya kasyachith*” (This arm was given as pillow-rest for the lord of the universe SrI rAma. How can I present this arm as pillow-rest for anyone else?). My face can only tolerate the touch of my beloved lord’s hand. By this, the pArathanthriyam (ultimate subservience) which excludes self also, is explained. This is the exact meaning of the word “*nama:*” (not for me – only for emperumAn). Since the *ukAram* (“*u*” in praNavam) which is the shortened version of this “*nama:*” explains this pArathanthriyam, the same principle is applicable here in “*nama:*” too \[ukAram explains exclusive servitude/subservience for emperumAn, and “*nama:”* extends it to further eliminate servitude/subservience to self\].
+- *naiyum* – She becomes weakened since she cannot tolerate her own enjoyment.
+- *enRu annaiyarum munidhir* – Why am I hating the accusations of the people of the town? \[mother is showing that first of all I should not be enjoying my own face\].
+- *mai koL mAdam* – \[Dark coloured mansions\] Due to the ancient nature and also due to nambi’s shadow falling on them as said in SrI rAmAyaNam AraNya kANdam 38.15 “*Sobayan dhaNdakAraNyam*” (SrI rAma’s divine form’s radiance spread through the forest and lit up the whole forest).
+- *nAn kaNda pin* – After I, who am similar to those ancient mansions to become weakened, have seen him. She is said as in thiruvAimozhi 2.1.6 “*naivAya emmE pOl*” (You are also weak like me).
+- *seyya thAmaraik kaNNum* – The eyes which make one exist exclusively for emperumAn.
+- *alkulum* – The lap where those who are captivated will rest and sustain themselves.
+- *siRRidaiyum* – The waist portion which is so thin that it is assumed to exist as a connecting point between the upper and lower parts of the body.
+- *vadivum* – His form which does not allow restraining myself. It is his form which does not allow her to restrain herself.
+- *moyya* … – The divine attractive hair which is attractive and lowers itself into the shoulders which deserve to be embraced.
+- *pAviyEn munniRkumE* – When that which cannot be enjoyed appears in front, it leads to more anguish. As she is saying “*munniRkum*” (standing in front), she is also saying “*pAviyEn*” (sinner \[who cannot enjoy it\]). It appears like a horse for an elephant, which runs just in reach of the elephant, yet can never be reached.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. parAnguSa nAyaki says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
+
+*kaiyuL nanmugam vaikkum naiyum enRu annaiyarum munidhir*  
+*mai koL mAdath thirukkuRungudi nambiyai nAn kaNda pin*  
+*seyya thAmaraik kaNNum algulum siRRidaiyum vadivum*  
+*moyya nIL kuzhal thAzhndha thOLgaLum pAviyEn mun niRkumE*
+
+Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers, who put in the efforts initially leading to this weakness in me, are showing your anger; after seeing nambi of thirukkuRungudi which is having black coloured mansions, his reddish lotus like divine eyes, hip, slender waist, his form, his dense lengthy tresses which are lowering on his shoulders are all standing in front of me who is a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+अष्टम पासुरम में, पराङ्कुश नायिका कहती हैं कि —’हमारे प्राणप्रिय प्रभु ‘नम्बि’ के वे अलौकिक, प्रतापी विशाल कंधे—जिन्हें उनके घुंघराले, सघन और अत्यंत सुंदर केश-पाश (बाल) मंद-मंद स्पर्श कर रहे हैं—तथा उनके विग्रह के अन्य सभी चित्ताकर्षक दिव्य अंग, साक्षात मेरी आँखों के सम्मुख आकर खड़े हो जाते हैं और मुझे अपनी अनुपम माधुरी से निरंतर व्याकुल (उद्वेलित) करते हैं।’
+
+**अष्टम पासुरम**
+*कैयुळ् नन्मुगम् वैक्कुम् नैयुम् ऎन्ऱु अन्नैयरुम् मुनिदिर्  
+मै कॊळ् माडत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+सॆय्य तामरैक् कण्णुम् अल्गुलुम् सिट्रिडैयुम् वडिवुम्  
+मॊय्य नीळ् कुऴल् ताऴ्न्द तोळ्गळुम् पावियेन् मुन् निऱ्-कुमे*
+
+हे मेरी माताओं! आप सब मुझ पर कुपित होकर यह उलाहना दे रही हैं कि ‘यह हर समय अपने दोनों हाथों में अपना मुख छिपाए बैठी रहती है और भीतर ही भीतर क्षीण (कमज़ोर) होती जा रही है।’ किंतु आप यह भूल रही हैं कि आदि में मुझे इस अनुराग के मार्ग पर अग्रसर करने वाली और मेरे भीतर इस विरह-व्याकुलता का बीजारोपण करने वाली भी स्वयं आप ही थीं! जब से मैंने गगनचुंबी श्यामल (काले) मेघों को छूते ऊँचे वह भव्य प्रासादों (महलों) से सुशोभित उस पावन धाम ‘तिरुक्कुऱुङ्गुडि’ के परम सुंदर प्रभु ‘नम्बि’ का दर्शन किया है, उनके वे रक्त-कमल (लाल कमल) के समान सम्मोहक करुणामयी नयन्, उनकी सुंदर कटि, उनकी पतली सुडौल कमर, उनका वह अनुपम दिव्य स्वरूप, और उनके कंधों पर लहराते सघन, लंबे व घुंघराले केश-पाश… यह सब अलौकिक दृश्य मुझ जैसी अल्पभागिनी के सम्मुख साक्षात आकर खड़े हो गए हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। नम्बियिऩुडैय ऎल्ला अवयङ्गळिऩ् अऴगुम् ऎऩ् मुऩ्ऩे निऱ्किऩ्ऱऩ ऎऩ्गिऱाळ्।
+
+*कैयुळ् नऩ्मुगम् वैक्कुम् नैयुम् ऎऩ्ऱु अऩ्ऩैयरुम् मुऩिदिर्*  
+*मै कॊळ् माडत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*सॆय्य तामरैक् कण्णुम् अल्गुलुम् सिऱ्ऱिडैयुम् वडिवुम्*  
+*मॊय्य नीळ् कुऴल् ताऴ्न्द तोळ्गळुम् पावियेऩ् मुऩ् निऱ्कुमे*
+
+कैयुळ् अऴगिय मुगत्तै वैक्कुम्, सिदिलैयागुम् ऎऩ्ऱु इदऱ्कुक् कारणमाऩ ताय्मार्गळाऩ नीङ्गळुम् कोबिक्किऱीर्गळ्। करिय निऱत्तैयुडैय माडङ्गळैयुडैय तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् कण्डबिऩ् सिवन्द तामरै पोऩ्ऱ तिरुक्कण्गळुम्, अरै प्रदेसमुम्, सिऱुत्त इडैयुम्, अऴगिय तिरुमेऩियुम्, सॆऱिवैयुडैय नीण्ड तिरुक्कुऴल्गळ् (कून्दल्) ताऴ्न्द तिरुत्तोळ्गळुम् आसैप्पडि अऩुबविक्कमुडियाद पाबत्तैयुडैय ऎऩ् मुऩ्ऩे निऱ्किऩ्ऱऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 8:**  
+परांकुश नायकियु हेळुत्ताळॆ, “ अवर भुजगळल्लि अवर कूदलिन ऎळॆगळु बंदु मुट्टुत्तिरुत्तवॆ. अवर विशिष्टवाद मुख लक्षणगळु नन्न मुंदॆ काणिसिकॊंडु नन्नन्नु नोयिसुत्तिवॆ.”  
+  
+***कैयुळ् नन् मुगम् वैक्कुम् नैयुम् ऎन्‍ऱु अन्नैयरुम् मुनिदिर्  
+मैकॊळ् माड त्तिरुक्कुरुङ्गुडि नम्बियै नान् कण्डपिन्  
+शॆय्य तामरै क्कण्णुम् अल्‍कुलुम् शित्तिदैयुम् वडिवुम्  
+मॊय्य नीळ् कुऴल् ताऴ्‌न्द तोळ्गळुम् पावियेन् मुन् निऱ्‍कुमे॥***  
+  
+नानु नन्न सुंदर मुखवन्नु नन्न कैय्यल्लि हिडिदु नानु अशक्तगॊंडिद्देनॆ. नीवु नन्न तायंदिरु नन्नन्नु ई अशक्ततॆगॆ प्रयत्निसि तळ्ळि ईग नीवु नन्न मेलॆ कोपवन्नु तोरिसुत्तिद्दीरि. तिरुक्कुरुंगुडिय नंबियन्नु नोडिदमेलॆ अवर कॆंपु तावरॆयंतह दिव्य कण्णुगळु , सण्णदाद निडिदाद नडुवु, अवर दिव्य रूप, अवर दट्टवाद नीळवाद कूदलिन ऎळॆगळु मृदुवागि अवर भुजगळन्नु तट्टुत्तिरुव रीति , ई पापियाद नन्न मुंदॆ काणिसिकॊळ्ळुत्तिवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “विशालमैन भुजालवरकु ताकुतुन्न अतडि अंदमैन शिरोजालु, अतडि मुख सौंदर्यमु ना कळ्ळ मुंदु कट्टिनट्टुगा कनिपिंचि नन्नु दहिंचिवेस्तुन्नायि” अनि परांगुश नायकि तॆलुपुतुंदि.
+
+कैयुळ्‌ नन्मुगं वैक्कुं नैयुं ऎन्ऱु अन्नैयरुं मुनिदिर्‌  
+मै कॊळ्‌ माड त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+शॆय्य तामरै क्कण्णुं अल्गुलुं शिऱ्ऱिडैयुं वडिवुं  
+मॊय्य नीळ्‌ कुळल्‌ ताळ्ंद तोळ्गळुं पावियेन् मुन्निऱ्कुमे (8)
+
+ऎत्तैन भवनालु उन्न तिरुक्कुरुंगुडि नंबि यॊक्क ऎर्रटि दिव्य कमल नयनालु, सन्ननि नडुमु, अतडि स्वरूपमु, अतनि भुजालपै जालुवारे दट्टमैन शिरोजालु चूसिन तरुवात, अतडि स्वरूपमु ना मुंदु निलबडि उंडि नन्नु बलहीनमु चेस्तुंडगा,  ई बलहीनतकु दारितीसे यत्नाललो नन्नु तोसिन तल्लुलु, इप्पुडु कोपगिस्तुन्नारु.
+</details>
 </details>
 </details>

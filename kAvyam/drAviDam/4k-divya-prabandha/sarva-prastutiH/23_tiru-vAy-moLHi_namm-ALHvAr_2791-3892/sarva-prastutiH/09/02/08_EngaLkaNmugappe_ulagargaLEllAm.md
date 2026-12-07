@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎङ्गळ्कण्मुगप्पे उलगर्गळॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९१ - ०८</summary>
 
 ऎङ्गळ्कण्मुगप्पे उलगर्गळॆल्लाम् इणैयडितॊळुदॆळुदिरैञ्जि  
@@ -14,7 +13,7 @@ title = "०८ ऎङ्गळ्कण्मुगप्पे उलगर्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अस्माकं नेत्रयोर् अग्रतो लोकाः सर्वे चरण-युगलं नत्वा [[वधि- त्वाऽऽश्रित्य|वर्धित्वाऽऽश्रित्य]] स्व-प्रेम-पर्याप्तिं स्वोक्ति-बलेनोपर्युपरि पतित्वा पूजयेरंस् तथा । [[चन्द्रपशिगृह|चन्द्र-स्पशि-गृह]]-तिरुप्पुलिङ्गुडी-मन् [[तिरुप्पूलिंगुडिमञ्श्रीवं कुण्ठस्थदेव|श्रीवैकुण्ठ-स्थ देव]], अस्यां प्रदेश-युक्त-महा-पृथिव्याम् अत्राप्य् एकस्मिन् [[दिन|दिने]] उपविश वैलक्षण्येन स्थलं स्वीकृत्य ॥ ८ ॥
 </details>
@@ -36,7 +35,7 @@ and stay here so that we can all see you.
 चन्द्रनन्नु इन्नेनु मुट्टि बिडुववेनो ऎम्बन्तॆ ऎत्तवागि कट्टल्पट्ट माळिगॆ मनॆगळिरुव तिरुप्पुळिङ्गुडियल्लि इरुववने\! श्रीवैकुण्ठं ऎम्ब ऊरिनल्लि नॆलॆसिरुववने\! सौशील्य ऎम्ब निन्न ऒन्दु विशिष्टवाद गुणदिन्द निन्न मूलस्थानवाद वैकुण्ठक्किन्तलू हॆच्चु तेजस्सिनिन्द इल्लि बॆळगु त्तिरुववने\! लोकदल्लिरुववरॆल्ला नम्म कण्णमुन्दॆये निन्न अडिदावरॆगळन्नु, ऒन्दक्कॊन्दु हॊन्दि कॊण्डु सुन्दरवागिरुव आपादगळन्नु पूजिसि, नमस्करिसि, तम्म चातुर्यदिन्द कूडिद मातुग ळिन्द निन्नन्नु स्तोत्र माडुवाग नामुन्दॆ, तानुमुन्दॆ, ऎन्दु निन्न दर्शनमाडलु मुन्दॆ बरु त्तारॆ. एकॆन्दरॆ नीने अवर रक्षकनॆन्दु अवरु तीर्मानिसिद्दारॆ. निन्नल्लि प्रेमम इन्नू बॆळॆयु वन्तॆ, निन्नन्नु अवरॆल्ल स्तोत्र माडुत्तल्ले इद्दारॆ. ई विशालवाद भूमियल्लि ऎल्लॆल्लू नीनिरुवं तॆ, ई तिरुप्पुळिङ्गुडि क्षेत्रदल्लू नीनु ऒन्दु दिन बन्दु बिजमाडिसबेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चन्द्र-स्पृग्-गेह-चिञ्चा-कुटि-पुर-वसते ! देव ! वैकुण्ठ-वासिन् !
 प्रत्यक्षं नस् समस्ते चरण-युगलके प्रीतिम् एत्यात्र लोके ।
@@ -79,13 +78,13 @@ And prostrate with love intensified, vying with each other.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 परमपदे किलोपवेश-सौन्दर्यं प्रदर्शनीयम् इत्य् उक्तौ, तया स्थित्या तिरुप्पुलिङ्गुडाव् एकस्मिन् [[दिन|दिने]] उपविश्यानुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 अस्माकम् इत्यादि - अस्माकं चक्षुषो ऽग्रे - उपवेशः कर्तव्यः ।
 तत्-करण-समये ऽपि लोके विद्यमानाः सर्वे ऽपि, श्री-चरणयोः विद्यमानं परस्पर-सन्निधान-प्रयुक्तं सौन्दर्यं दृष्ट्वा श्री-चरणयोः निपत्य वृद्धिं प्राप्याश्रित्य । स्व-प्रेम-पर्याप्तिः - स्व-प्रेम यथाधिकं स्यात् तथा । स्वोक्ति-बलेन - शक्त्य्-अनुरूपाभिर् वाग्भिर् इत्य् अर्थः; स्वेन स्वेन वक्तुं शक्येन परिमाणेन ।
@@ -100,7 +99,7 @@ And prostrate with love intensified, vying with each other.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे बैठने का सौन्दर्य श्रीवैकुण्ठ में ही दिखाना चाहिए ? इस पर आल्वार कहते हैं कि - प्रभो ! उसी स्थिति से तिरुप्पुलिगुडि में भी बैठने की कृपा करें; यह प्रार्थना, इस गाथा से की जा रही है ।
 
@@ -179,5 +178,100 @@ And prostrate with love intensified, vying with each other.
 What really moves the Lord and what He looks for in us, are neither the matter comprised in the hymns we sing in His praise nor even the manner in which we sing them but cordiality and humility in our hearts. Whereas the high class brahmins, swelling with pride over their stature and learning, address the Deity, in their usual accents, high-sounding Sankrit phrases, “Victory unto You” and so on, the so-called low class people praise the Lord, in their simple, unsophisticated, rustic tongue, as follows:
 
 “Dear Lord, do Thou drink milk! do Thou eat Fruit! do Thou wear warm clothes!” and so on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, emperumAn says “I can only fulfil your desire in thirunAdu (paramapadham)” and AzhwAr says “You should mercifully rest here at least for one day manifesting your greatness in front of our eyes, to be praised by all worlds”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thingaL – moon (who resides at the upper boundary of dhEvalOka)  
+sEr – very tall to make contact  
+mAdam – having mansions  
+thiruppuLingudiyAy – one who resides in thiruppuLingudi  
+thiruvaigundhaththu – in SrIvaikuNtam  
+uLLAy – one mercifully resides  
+dhEvA – Oh one who is having this radiance of easy approachability!  
+engaL kaNmugappE – in front of us  
+ulagargaL – residents of this world  
+ellAm – everyone  
+adi – your divine feet  
+iNai – both  
+thozhudhu – worship  
+ezhudhu – and rise  
+iRainji – bewildered in manifesting their dependence towards you  
+thangaL – their  
+anbu – bhakthi (devotion)  
+Ara – while present
+
+(due to that)  
+thamadhu – their  
+sol valaththAl – with the strength of their speech  
+thalaith thalaich chiRandhu – competing with each other in reaching emperumAn  
+pUsippa – to praise in many ways  
+i – this  
+kaN – vast  
+mA – praiseworthy (matching your arrival)
+
+(opulent)  
+gyAlaththu – in earth  
+idhanuLum – in this thiruppuLingudi  
+vIRRu (vIRu) idam koNdu – to have your supremacy well manifested  
+oru nAL irundhidAy – you should mercifully remain for one day.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having the radiance of easy approachability of residing in thiruppuLingudi which has tall mansions which reach to the moon and who resides in SrIvaikuNtam! You should mercifully remain for one day in front of us in this thiruppuLingudi in the vast, praiseworthy earth, to have your supremacy well manifested, for all the residents of this world to worship your divine feet, rise, be bewildered in manifesting their dependence towards you and to have their bhakthi towards you, and to compete with each other in reaching emperumAn and praising him in many ways with the strength of their speech.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engaL* … – You should be in front of our eyes. At that time, everyone in this world should see the beauty of the togetherness of your divine feet, bow to them and rise, and surrender unto you.
+- *thangaL anbu Ara* – To increase their love.
+- *thamadhu sol valaththAl* – The words matching their strength; or, as best as they can say; it is said in SrI nArAyaNIyam “*yathA gyAnam thu vakshyAmi purushantham sanAthanam*” (I am telling about the ancient lord as much as I know). That is, saying as in “Let you live for hundred years, let you wear golden sacred thread”. When vangippuraththu nambi said “viyayasva” (Let you be victorious), recollect ANdAn’s words \[Once during a puRappAdu, nambi stood along with the cowherd girls and worshipped namperumAL. ANdAn asked him “why are you standing there?” and nambi replied “emperumAn‘s merciful glance will fall upon them directly. That is why I stood with them”. ANdAn asked “What did they say and what did you say?” nambi said “they said ‘Let you drink lot of milk; let you eat lot of fruits; let you live for hundred years, Let you wear golden sacred thread” and I said “vijayasva”. Hearing that ANdAn said “when you are in their group, you should speak like them only”\].
+- *thalaith thalaich chiRandhu pUsippa* – Competing with each other, surrendering unto you and praising you.
+- *thingaL …* – The mansions are so tall that the moon can rest on them after roaming around; one who is present there.
+- *thiruvaigundhaththu uLLAy* – Further, you are also mercifully standing in SrIvaikuNtam.
+- *dhEvA* – The radiance acquired due to remaining in this samsAram, which is greater than that in paramapadham.
+- *ingaN mA gyAlaththu idhanuLum oru nAL irundhidAy* – In this great earth, you should mercifully remain for one day in thiruppuLingudi.
+
+While remaining here,
+
+- *vIRRu idam koNdu* – You should remain here similar to being in paramapadham, manifesting your greatness. What is the intent of AzhwAr saying “*idhanuLum*” (in here, as well)? For AzhwArs, when they see emperumAn‘s beautiful resting posture, they will think “how will he look, if he sits?”, “how will he look, if he stands?” In this manner they will acquire new desires; for us these will be in a different way. We have the same desire in aspects which lead to hell; we won’t experience them in bhagavath vishayam. Being unsatisfied with whatever is acquired, and seeking further experience will occur in worldly matters for us. We can only know that such experience is available in bhagavath vishayam \[as we cannot fully experience it\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ कोमळवान् कन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६० - ०५</summary>
 
 कोमळ वाऩ्कऩ्ऱैप् पुल्गिक्  
@@ -18,7 +17,7 @@ title = "०५ कोमळवान् कन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सुकुमार-महावत्सान् स्पृष्ट्वा गोविन्दचारिता एत इति वदति, गच्छतो बालनागस्य पृष्ठतो गत्वा तस्य शयनम् इदम् इति वदति । [[कि|किं]] भवेत् किम् अपि न जानामि दुश्शक-कर्मवत्या प्रसूताम्, मृदुलतां मायिना व्यामोहयित्वा क्रियमाणं नाटनम् ॥ ५ ॥
 </details>
@@ -40,7 +39,7 @@ The mischievous Māyon has fascinated my beautiful daughter—what can I do?”
 कोमलवागि बॆळॆदिरुव सुन्दरवाद ऎळॆगरुवन्नुतडवि, ’गोविन्दनु मेयिसिदवु’ ऎन्नुत्ताळॆ. हरिदुहोगुव ऎळॆयनागद हिन्दॆ होगि ’अवनु \(तन्न नायकनु\) पवडिसुवुदु इदु’ ऎन्नुत्ताळॆ. आगुव रीतियन्नु स्वल्पवू अरियॆनु. क्रूरपापगळन्नु माडिदवळाद नानु हडॆद बळ्ळियन्तॆ कोमलवागि बॆळॆदवळन्नु मायगारन मोहगॊळिसुव कुणिदाटवन्ने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[गोविन्देनंष|गोविन्देनैष]] सञ्चारित इति वदति स्थूलम् [[आलिङ्गय|आलिङ्ग्य]] वत्सं
 [[माणिक्काङ्गं|माणिक्याङ्गं]] प्रयान्तं शिशुम् अहिम् अनुगम्यास्य शय्येति वक्ति ।
@@ -137,13 +136,13 @@ To do with her, I, the incurable sinner, know nothing.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 अस्या अयम् अवसादः कियत्-पर्यन्तः पर्यवस्येद् इति न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[सुकुपारमहावत्सान्|सुकुमारमहावत्सान्]] स्पृष्ट्वा — वयसा सुकुमारान् रूपेण महतो वत्सानालिंग्य, माणिक्यवद् अतिविलक्षणान् स्थूलान् वत्सान् स्पृष्ट्वेत्य् अर्थो वा। सुकुमारशब्देन माणिक्यम् उच्यते। एवम् दर्शनीयान् सुकुमारान् वत्सानालिंग्येत्य् अर्थः। कृष्णस्य परिपाकवद् एतेषां परिपाको भवति, उपागतानां साम्यापत्तिः खलु फलम्। गोविन्दचारिता एत इति वदति — "वत्समध्यगतं बालम् ३", "वत्सांश् चारयित्वा ऽतीव प्रीतिमान् कुमारः" (तिरुने॰ १६) इत्युक्तप्रकारेण [[द्रक्षणे|रक्षणे]] मूर्धाभिषिक्तेन रक्षिता इति वदति। "प्राप्तेन स्वयं ज्ञात्वा रक्षिता एते" इति ज्ञापयति — एतेषां शरीरे पौष्कल्यम्। वत्साः कण्ठे आलिंगिता[^4_5_5] उत्प्लुत्य
 
@@ -157,7 +156,7 @@ To do with her, I, the incurable sinner, know nothing.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस पुत्री का यह विषाद, किस रूप में परिणत होगा - यह में नहीं जान सकती; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -221,5 +220,97 @@ To do with her, I, the incurable sinner, know nothing.
 \(i\) More than tending the cows, Śrī Kṛṣṇa was fond of looking after the calves, the young ones, unable to look after themselves. This only indicates the special care, bestowed by the Lord on the weaker subjects.
 
 \(ii\) Least afraid of the poisonous cobra, Parāṅkuśa Nāyakī would run after it, with the alluring affinity that it is the Lord’s bed. The Mother stands perplexed, not knowing to what lengths such things might go.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – parAnkuSa nAyaki‘s mother says “I do not know when my daughter’s suffering will come to an end”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, the mother says “My daughter thinks about his actions of protection \[for others\], sees calves and a serpent and says ‘these \[calves\] are the ones he protected and this \[serpent\] is his bed while he protects'”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOmaLam – young  
+vAn – big  
+kanRai – calves  
+pulgi – embracing  
+gOvindhan – gOvindha (who was crowned for herding the cows)  
+mEyththana – herded (with great love)  
+ennum – says;  
+pOm – moving  
+iLam nAgaththin – young serpent  
+pin – behind  
+pOy – going (thinking that “wherever it goes, we can see emperumAn there”)  
+avan kidakkai – the bed where he rests  
+Idhu – this  
+ennum – says;  
+aru – difficult (to fully exhaust by experiencing the results)  
+vinaiyAttiyEn – me who is having sins  
+peRRa – gave birth (to suffer like this)  
+kOmaLam – tender natured  
+valliyai – creeper which spreads on the ground (due to not having a supporting stick)  
+mAyOn – one who is having amazing qualities and activities  
+mAl seydhu – made her go mad  
+seyginRa – doing  
+kUththu – dramas  
+Am aLavu – to what extent  
+onRum – anything  
+aRiyEn – I don’t know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter, embracing the young \[but\] big calves says “these cows were herded by gOvindha”; going behind the young serpent which is moving, she says “this is the bed where he rests”; tender-natured creeper like parAnkuSa nAyaki who is born to me, having sins which are difficult to exhaust by experiencing the results, is driven mad by emperumAn who is having amazing qualities and activities; I don’t know up to what extent his dramas will go on!
+
+It is implied that if she gets killed by being bitten by the snake, he along with his worlds will also be finished. “*vAn kanRai*” is also recited as “*AN kanRai*” (male calves).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOmaLa vAn kanRaip pulgi* – By age they are young, but physically they are well built – embracing such calves; calves which are shining in a distinguished manner like a ruby – embracing such calves; kOmaLa indicates mANikka (ruby) and youthfulness. Thus, embracing such attractive and tender calves. Their age matches krishNa’s age; for those who reached him, they get sAmyApaththi (equality) \[since the calves took shelter of krishNa, they too became like him\].
+- *gOvindhan mEyththana ennum* – Crowned for protecting the calves with great desire as said in SrIvishNu purANam 5.17.19 “*vathsamadhyagathambAlam*” (krishNa who is amidst the calves and looking youthful) and in thirunedunthANdagam 16 “*kanRu mEyththu inidhuguandha kALAy*” (the bull like krishNa who lovingly herded the calves). Their well-nourished state is physically visible indicating that they were lovingly cared by the apt-lord. When she embraces the calf’s neck, it will jump and run – she will say “the calf is as active and youthful as krishNa”.
+
+At that time, a serpent goes by; she starts following it. That is the bhOga prAvaNayam (bhOga means enjoyment and serpent; desire for enjoyment, desire for serpent) for her.
+
+- *iLa nAgam* – mukthAthmAs will always remain 25 years old, due to constant engagement with bhagavAn; she considers that youthful state to be present in the serpent too. Is she thinking properly to embrace the calves and go behind serpent? since the calves remain in one place, she embraces them and since the serpent keeps moving, she chases it. Since she thinks “wherever it goes, he will come there”, she went behind it. He is known to be paramabhOgi (most enjoyable; the supreme person on the serpent).
+- *avan kidakkai Idhu ennum* – It will go inside ant-hill, its resting place; she will keep looking at that ant-hill, in order to see him when he comes there.
+- *Am aLavu onRum aRiyEn* – Is the world going to end? I don’t know; she is not withdrawing realizing it to be a serpent; what will happen now? For the divine mother, it appears that her daughter is residing with a serpent \[which is very dangerous\]. If she dies, emperumAn, who is the cause of whole universe, will also be gone; if the cause \[bhagavAn\] is gone, the effect \[universe\] will also be gone.
+- *aru vinai AttiyEn peRRa* – My sins are the cause for her thoughts and sufferings. Alternatively – it is explained as – my tender daughter who is born to me due to my endless puNyas (virtues) as said in thiruviruththam 37 “*nedungAlamum kaNNan nIL malarppAdham paravip peRRa*” (acquired by worshipping krishNa’s big lotus feet for a long time).
+- *peRRa* – Though she is born to her, she is beyond her reach/control as she became completely belonging to bhagavAn‘s spiritual world.
+- *kOmaLa valliyai* – Not just any creeper, but very young creeper. She is in a childish stage where she needs the support of bhagavAn.
+- *mAyOn* – One who is having amazing praNayithva (greatly loving) guNam which can make one forget oneself on seeing him.
+- *mAl seydhu* – driving her mad.
+- *seyginRa kUththu* – dramas he plays.
+</details>
 </details>
 </details>

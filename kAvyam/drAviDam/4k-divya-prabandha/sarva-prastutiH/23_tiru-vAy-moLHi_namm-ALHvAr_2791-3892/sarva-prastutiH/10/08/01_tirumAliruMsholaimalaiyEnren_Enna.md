@@ -1,7 +1,6 @@
 +++
 title = "०१ तिरुमालिरुंशोलैमलैयॆन्रेन्, ऎन्न"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६० - ०१</summary>
 
 तिरुमालिरुंशोलैमलैयॆन्रेन्, ऎन्न  
@@ -32,7 +31,7 @@ brings large precious stones and leaves them on its banks.
 सुन्दरवाद तिरुप्पेर् नगरिये
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्-वनाद्रिर् इति गाम् अवदं तदैव
 श्रीशो ममैत्य हृदि पूर्ण-तया प्रविष्टः ।
@@ -175,5 +174,128 @@ The name of Tirumāliruñcōlai, the holy Mount.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār brings into focus, the Lord’s redemptive grace, shed on the subjects with sweet spontaniety, on the slightest pretext. There is the vicarious reward from the Lord Who treats even the casual mention, by some one, of His names and those of the pilgrim centres, without any religious fervour behind it, as a genuine exercise in chanting these names, with due reverence. The Āḻvār’s lips casually uttered the name of Mount Tirumāliruñcōlai, least aware of its special sanctity and yet, the Lord took his utterance at its face value and entered the Āḻvār’s heart. Even as water finds a small aperture enough to pass through and fill the entire area within, the cloud-hued Lord entered the Āḻvār’s body, mind and soul. So full of the Āḻvār is He now that He has literally become the Āḻvār. The Lord, who coveted the Āḻvār, to such an extent, is the One residing with Śrī Mahālakṣmī, the Divine Mother, at Tiruppēr (Appa Kuṭattāṉ) on the South bank of the river Kāvēri (also known as Poṉṉi). It is this holy conjunction of the Lord and the Divine Mother, that induced the Lord to shed His grace on the Āḻvār, in such super-abundance, overlooking the fact that his mention of the name of Mount Tirumāliruñcōlai was much-too-casual, lip-deep and no more than that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Incidentally I said thirumAlirunjOlai malai; having said that, emperumAn, who is fully without any expectation, arrived along with pirAtti and mercifully entered me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as a colloquial term)  
+thirumAlirunjOlai malai enREn enna – as I said thirumAlirunjOlai  
+thirumAl – emperumAn who is Sriya:pathi (consort of SrI mahAlakshmi) and who is very complete  
+vandhu – (like someone with an expectation) arrived  
+en nenjam – in my heart (which does not co-operate with the words which are spoken)
+
+(emperumAn, having the opinion “manas (mind) is the origin for the speech”, along with pirAtti)  
+niRaiya – fully  
+pugundhAn – entered;  
+thirumAl – (to arrive in my heart) one who is residing in the divine abode of paramapadham, along with her as said in “*SriyAsArdham jagathpathi:*”  
+senRu sErvidam – the abode where he reached and mercifully rested  
+kuru mA maNi – very best precious gems  
+undhu – pushing  
+punal – having water  
+ponni – on river ponni’s (cauvery’s)  
+thenpAl – on the southern bank  
+then thiruppEr – beautiful thiruppEr
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As I said thirumAlirunjOlai, emperumAn who is Sriya:pathi and very complete, arrived in my heart and fully entered it. The abode where he, who is residing in the divine abode \[of paramapadham\] along with her as said in “*SriyAsArdham jagathpathi:*“, reached and mercifully rested is the beautiful thiruppEr which is on the southern bank of river ponni, which is having water which pushes very best precious gems.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAlirunjOlai …* – AzhwAr is explaining the reason for ISvaran’s acceptance of AzhwAr now, while ISvaran did not accept AzhwAr since time immemorial. When hills in a town are identified, it is common to highlight the specific attribute of the hill; similarly I said “*thirumAlirunjOlai malai*“.
+- *enna* – Even my mind did not co-operate; I only spoke the words. empeumAn remains thinking “As he is a SEshabhUtha (servitor), as I am the means \[for his goal\], as his benefit is my benefit, and as it is sufficient to say a few words which highlight that he is a chEthana (conscious person), what more is expected?” For emperumAn, this is a distinguished hill. The words cannot be negated; he is not of the nature to analyse the root of the words. He who said to vibhIshaNa, the brother of rAvaNa “a friendly attitude is sufficient” will not expect anything more than this. emperumAn thinks “While there are many hills, AzhwAr specifically named this hill due to his great attachment towards it”. Thus this \[speech\] makes it look like there is nothing \[no reason\] in AzhwAr \[from AzhwAr’s point of view\] and there is something for emperumAn \[from emperumAn’s point of view\].
+- *thirumAl* – AzhwAr is saying that pirAtti, who would change the words which were said without heart’s approval to heart-felt speech, is present in close proximity.
+- *vandhu* – AzhwAr becomes amazed thinking “He has himself come!” and his words reflect “Isn’t it natural that a thirsty person will come to the place where there is water?” emperumAn remained thinking “It is natural for a needy person to come to the best/resourceful person”. I have become approachable to the one who is approachable by all! As said in samkshEpa rAmAyaNam 38 “*sObhyagachchath – SabarIm*” (SrI rAma reached Sabari).
+- *en nenjam* – In my heart which is with those words.
+- *niRaiyap pugundhAn* – He entered so that there is no space for other \[worldly\] matters, just as SrI rAma stood humbly in athri bhagavAn ASramam saying “I am rAma; this is mythili; this is lakshmaNa”, offering obeisances. Just as the vacuum was eliminated in the forest, he entered my heart and eliminated the vacuum.
+- *kuru …* – AzhwAr is saying that while emperumAn desirously reached the great abode thiruppEr, he entered my heart. One who is the goal of everyone is having me as his goal. On the southern bank of ponni (cauvery) which is having water which pushes very expensive, beautiful gems. Implies that it is a praiseworthy abode. As said in SrI rangarAja sthavam pUrva Sathakam 21 “*dhugdhAbhdhir janaka: …*” (Milky ocean is the father, I am the mother, lakshmi is daughter and SrIranganAtha is the lord).
+- *punal* – One who has an invigorating abode (thiruppEr), is entering my heart. \[This can also be seen as – one who has an invigorating abode (paramapadham), is entering thiruppEr\]
+- *thirumAl senRu sErvidam* – emperumAn, who has rich tastes, reached thiruppEr desirously, along with pirAtti. As soon as I uttered the words “thirumAlirunjOlai malai” even without heart’s co-operation, he left his divine abode \[of thiruppEr\] and entered my heart. In the first instance when the term “*thirumAl*” is mentioned, pirAtti’s purushakAra bhAvam (being the one who recommends) is explained \[this is explained in the first half of dhvaya mahA manthram\]; the “*thirumAl*” in the end implies the connection of lakshmi with emperumAn in the second half \[of dhvaya mahA manthram, which explains that pirAtti is coexisting with emperumAn to be the recipient of our kainkaryam\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “Incidentally I said thirumAlirunjOlai malai; having said that, emperumAn, who is fully without any expectation, arrived along with pirAtti and mercifully entered me”.
+
+*thirumAlirunjOlai malai enREn ennath*  
+*thirumAl vandhu en nenju niRaiyap pugundhAn  
+kurumA maNi undhu punal ponnith thenpAl  
+thirumAl senRu sErvidam thenthiruppErE*
+
+As I said thirumAlirunjOlai, emperumAn who is Sriya:pathi and very complete, arrived in my heart and fully entered it. The abode where he, who is residing in the divine abode \[of paramapadham\] along with her as said in “*SriyAsArdham jagathpathi:*“, reached and mercifully rested is the beautiful thiruppEr which is on the southern bank of river ponni, which is having water which pushes very best precious gems.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। तऱ्सॆयलाग नाऩ् तिरुमालिरुञ्जोलै मलैयै अडैयुम्बोदु ऎम्बॆरुमाऩ् पिराट्टियुडऩ् ऎऩ् नॆञ्जिले वन्दु पुगुन्दाऩ् ऎऩ्गिऱार्।
+
+*तिरुमालिरुञ्जोलै मलै ऎऩ्ऱेऩ् ऎऩ्ऩत्*  
+*तिरुमाल् वन्दु ऎऩ् नॆञ्जु निऱैयप् पुगुन्दाऩ्*  
+*कुरुमा मणि उन्दु पुऩल् पॊऩ्ऩित् तॆऩ्बाल्*  
+*तिरुमाल् सॆऩ्ऱु सेर्विडम् तॆऩ्दिरुप्पेरे*
+
+नाट्टिल् वार्त्तै सॊल्वदैप् पोले नाऩ् तिरुमालिरुञ्जोलै मलै ऎऩ्ऱेऩ्। अप्पडिच् चॊऩ्ऩ अळविले च्रिय:पदियाय् परिबूर्णऩाऩ ताऩ् वन्दु ऎऩ् नॆञ्जुक्कुळ्ळे पूर्णमागप् पुगुन्दाऩ्। अन्दत् तिरुमाल् सॆऩ्ऱु सयऩित्तरुळिऩ इडम् मिगवुम् उयर्न्द माणिक्कङ्गळै उन्दित् तळ्ळुगिऱ नीरैयुडैय काविरियिऩ् तॆऩ्बक्कत्तिल् इरुक्कुम् अऴगिय तिरुप्पेर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “आकस्मिकवागि नानु ‘तिरुमालिरुंचोलै मलै’ ऎंदु हेळिदॆ. अदन्नु हेळिद कूडले ऎंपॆरुमानरु एनन्नू अपेक्षिसदे , पिराट्टियॊंदिगॆ आगमिसि, करुणॆयिंद नन्नल्लि सेरिकॊंडरु.”  
+***तिरुमालिरुञ्जोलै मलैयॆन्‌ऱेनॆन्न,  
+तिरुमाल् वन्दु ऎन्नॆञ्जु निऱैय प्पुगुन्दान्,  
+कुरु मामणि उन्दु पुनल् पॊन्नित्तॆन्बाल्,  
+तिरुमाल् शॆन्‍ऱु शेर्विडम् तॆन् तिरुप्पेरे ॥***  
+नानु तिरुमालिरुंचोलै ऎंदु हेळिद कूडले, ऎंपॆरुमानरु , यारु श्रीयःपतियागिरुवरो मत्तु परिपूर्णवागिरुवरो, अवरु नन्न हृदयदल्लि आगमिसि, नन्नन्नु पूर्तियागि आवरिसिकॊंडरु. ‘श्रियासार्दम् जगत्पतिः’ नल्लि हेळिरुव हागॆ दिव्य स्थळदल्लि (परमपददल्लि) पिराट्टियॊंदिगॆ नॆलॆसिरुव ऎंपॆरुमानरु , सुंदरवाद , अमूल्यवाद रत्नगळिरुव पॊन्नि नदिय दक्षिण तीरदल्लिरुव , तिरुप्पेर् गॆ बंदु करुणॆयिंद अल्लि नॆलॆसिदरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊडटि पाशुरमु-** “एदो यादृच्छिकंगा नेनु तिरुमालिरुंजोलै अनि अन्नानु; अणुमात्रमु कूडा अपेक्ष लेनि भगवानुडु पिराट्टितो पाटु दयतो वच्चि नालोकि प्रवेशिंचाडु”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+तिरुमालिरुंजोलै मलै ऎन्ऱेन्‌ ऎन्न  
+तिरुमाल्‌ वंदु ऎन्‌ नॆंजु निऱैय पुगुंदान्‌  
+कुरुमा मणियुंदु पुनल्‌ पॊन्नि त्तॆन्पाल्‌  
+तिरुमाल्‌ शॆन्ऱु शेर्विडं तॆन्‌ तिरुप्पेरे
+
+तिरुमालिरुंजोलै अनि पलिकिन वॆंटने, श्रियःपति अयिन भगवानुडु वच्चि ना हृदयंलोकि पूर्णमुगा प्रवेशिंचाडु. “श्रियासार्धं जगत्पतिः” अनि चॆप्पिनट्लुगा, दिव्य दाममैन परमपदंलो पिराट्टितो पाटु उंटुन्न भगवानुडु, अति विलुवैन, उत्तममैन रत्नालनु तन प्रवाहमुतो कॊट्टुकु तीसुकॊनि वॆळ्ळे ‘पॊन्नि’ नदि यॊक्क दक्षिण ऒड्डुन उन्न अंदमैन तिरुप्पेर् लोकि दयतो दिगिवच्चि निवासमुंटुन्नाडु.
+</details>
 </details>
 </details>

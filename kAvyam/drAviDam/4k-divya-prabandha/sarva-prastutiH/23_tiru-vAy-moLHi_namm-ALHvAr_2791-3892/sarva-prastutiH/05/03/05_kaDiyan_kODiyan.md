@@ -1,7 +1,6 @@
 +++
 title = "०५ कडियन् कॊडियन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५९ - ०५</summary>
 
 कडियऩ् कॊडियऩ् नॆडियमालुल कङ्गॊण्ड  
@@ -14,7 +13,7 @@ title = "०५ कडियन् कॊडियन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कठिन उग्रो महा-स्वामी लोक-ग्राहि-चरणो दुर्ज्ञान-शरीरो मायावी तथापि । उग्रं मन्-मनः स एव इति तिष्ठत्य् अहो, डमरु-सदृश-मध्ये मुग्धे सखि माता किं करिष्यति ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ if she knows about my love?”
 सर्वेश्वरनु कठिणनु, क्रूरि लोकगळन्नॆल्ला वशपडिसिकॊण्ड तिरुवडिगळुळ्ळवनु, तिळिवळिकॆगॆ अरिदाद सम्मोहगॊळिसुव रूपवुळ्ळवनु. आदरू, नन्न कॆट्ट मनस्सु अवनल्ले दृढवागि नॆलसिदॆयल्ल\! एनाश्चर्य\! ऎलऎला\!\) बलु सण्ण नडुविनवळे, मृदुस्वभावदवळे, गॆळति \(नन्न\) तायि एनु माडुत्ताळॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वशी-कृत-जगत्-पदः कठिन-निर्घृणो दूर-गः
 परो मति-विवेचनातिग-विचित्र-सद्-विग्रहः ।
@@ -109,13 +108,13 @@ How can mother over me prevail [if you can’t]?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 त्वम्, 'तस्य कृपा नास्ति निर्घृणः' इति वदसि चेद् अपि, तस्य वचनस्य किञ्चित् प्रयोजनं नास्ति, तव तस्य गुणहान्य्-अभिधानं मां ततो निवर्तयितुं किल, तद् अपि मम तदाश्रयणोपयोगितया ऽवोचः, एतावद् एवेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 कठिन इत्यादि - तस्य गुणहानिर् वक्तव्या चेत् तदा मयैव वक्तव्या, त्वम् उपगमय्य दूरे स्थिता, तेन मिलित्वा ऽन्तः-प्रविष्टा ऽहं यथा जानामि तथा जानासि किं तम् एवं च सति ताम् अपि मयोच्यमानां शृण्व् इत्य् आह । कठिनः - तीक्ष्णः । काठिन्यम् अत्र - तैक्ष्ण्यम् । स्वकार्य-परः । स्वस्यैकं कार्य प्रसक्तं [[चेतु|चेत्]], प्रतियोगि-योग्यता[^258_2] म् अनवलोक्य आग्रहेणागत्य संश्लेषं कुर्यात् । उग्रः - यदा स्वयम् आग्रहेणागत्य संश्लेषं करोति तदा 'न विश्लिष्यामी' ति वक्तुं शक्तः । संश्लेष-मध्ये विश्लेषं चिन्तितवान्, इतः परं तस्य कर्तुम् अशक्यम् अस्ति किम् ? । 'मुग्धां त्वां न विश्लिष्यामी' तः परम् इति विश्लेषम् अकरोत्[^258_3_5_3]' संश्लेष-समये ऽन्यद् एकम् अनुसन्दधत इतः परं कर्तुम् अशक्यम् एकम् अस्ति किम् ? । महा-स्वामी - स्वामि-शब्देन परत्वम् उच्यते । महच्-छब्देन तत्राधिक्यम् उच्यते । तथा च अतीव पर इत्य् उक्तम् । एतेन - हस्त-गतता-दशायाम् अपि परिमातुम् अशक्यस् तिष्ठतीत्य् उच्यते । 'विश्लिक्ष्यती' ति ज्ञाने सत्य् अपि '[[ज्ञाने सत्यपि 'उnn- तशिखरं|उन्नत-शिखरं]] गत्वा ऽर्थ-लिप्सुना ऽभ्यस्तं सामर्थ्यम्'[^258_3_5_4] इति वक्तुम् अयोग्यत्वेनावस्थानम् । आग्रहेणागत्य[^258_3_5_5] यदा संश्लेषम् अकरोत् तदा विश्लेषम् ऐच्छत्, तस्य ज्ञाने सत्य् अपि, 'त्वं विश्लेषम् इच्छसी' ति वस्त्रे[^258_3_5_6] गृहीत्वा पादौ गृहीत्वा [[प्रतिरोधुमशक्यत्वम्|प्रतिरोद्धुम् अशक्यत्वम्]] । लोक-ग्राहि-चरणः - अन्य-स्वं स्वीयं कर्तुम् इच्छति चेत्, पश्चात् तेषां नैक-पादावशेषं कुर्यात् । तान् पुनः पाताले पातयेत् । 'पातालं वासनगरं दद्यात्' (पेरियति॰ मो॰ ४.६७) । एकं ग्रहीतुम् इच्छति चेत्, तेषां यथा किञ्चिद् अपि नावशिष्येत तथा स्वीकर्तृत्व-चरणवान् । दुर्ज्ञान-शरीरः - प्राप्नोति चेत्, 'अस्य सर्वस्वं दातुम् इच्छति, उत सर्वस्वम् अपहर्तुम् इच्छती' ति ज्ञातुम् अशक्यता-वह-विग्रहवान् । '[[ममाऽऽत्मा- त्मीयं|ममात्मात्मीयं]] सर्व त्वदधीनम्' इति वादिन् इवोक्त्वा ऽस्या [[आत्माऽऽत्मीयं|आत्मात्मीयं]] सर्वम् अपहरेत् । आत्मानम् आत्मीयं च एतद्-अधीनम् कृत्वा ततः परम् इमां स्वस्मै अकरोत् । मायावी - 'अहं मदीयं च [[P258]] लौकिकानां त्वदधीनम्' इतीमाम् उक्तिम् अनुसन्धाय तत्र हृदये ऽपहृते, तदानीं नेत्रयोर् रजो विकीर्य गन्तुं शक्तः । तथापि - [[त्वयोक्ताननुक्तान्|त्वयोक्तानुक्तान्]] शिशुपालादिभिर् अनुक्तांश् च सर्वान् अहं वक्तुं शक्नोमि खलु त्यागोपयुक्ताश् चेत् । उग्रं मन्-मनः -- उल्लोकं लोक-विसजातीयं मनः । गुणः, आश्रयणस्यावलम्बनम्, दोषस् त्यागस्य हेतुर् भवति; तथा न, अत्र गुण-हानिर् एवाश्रयणस्य निदानं जातम्, तादृशं मन्-मनः । स एव इति तिष्ठति - अत्र कुरुकाधिनाथ-स्यार्थः - 'एते दोषास् तदीयाः[^258_3_5_1] खल्व् इति'; 'स कठिनः' इत्य् उक्तौ तत्-काठिन्यम् इदानीम् एव पश्येयम्; 'उग्रः' इत्य् उक्तौ तस्योग्र-भावम् इदानीम् एव पश्येयम्; 'स दुष्प्रापः' इत्य् उक्तौ तस्य दुष्प्रापत्वम् इदानीम् एव पश्येयम्; 'स सर्वस्वापहारी' इत्य् उक्तौ तस्मिन् [[सर्वस्वां वारणं|सर्वस्वापहरणं]] कुर्वाणे, मां हृत-सर्वस्वां पश्येयम्; 'स दुर्ज्ञेयः' इत्य् उक्तौ तस्य दुर्ज्ञेयत्वम् इदानीम् एव जानीयाम् इति तिष्ठतीति । यद्वा स एव इति तिष्ठति - मम मनसो मायावाद-रुचिर् जाता (भ॰ गी॰ २.६२) किम् ? न जानामि । एतद् उक्तं भवति - विशेषणांशे तात्पर्यं विना विशेष्यात् परं न जानातीति । अनेन - तदीय-गुण-निबन्धनो न भवति तत्-सम्बन्धः, सत्ता-प्रयुक्त इत्य् उक्तम् । अहो - [[किमि- दमाश्वर्याम्|किम् इदम् आश्चर्यम्]] । यद्वा 'त्वां व्यावर्तयितुम् उद्युक्ताया ममोक्ति-मार्गे नागच्छसि इतः परं त्वं यथेच्छं विचारये'ति गन्तुम् उद्युक्तां सखीम्, अत्रागच्छेति तां हस्तं गृहीत्वा ऽऽह्वयतीत्य् अर्थः । अस्याम् एवं वदन्त्याम्, 'अयम् एकः प्रेम-स्वभावः कीदृग्विधः' इति तस्याः कश्चन विकारो ऽजनी; तम् अवलोक्य, डमरु-सदृश-मध्ये ! मुग्धे सखि - इत्य् आह । डमरुर् मध्ये सूक्ष्मो वाद्य-विशेषः । तेन सदृशो मध्य-देशो यस्यास् तथाविधे !, आत्मगुण-वति सखि ! । तव रूपस्यात्म-गुणस्य मयि विद्यमानस्य भाव-बन्धस्य चानुरूपां वार्तां [[वक्तं|वक्तुं]] विचारय । अहं तद् अजानन्ती भाव-बन्ध-शून्या वदामि किम् ? मातृ-वचन-भयेन किलाहम् एवं वदामि[^258_3_5_3_3] इत्य् उक्ता, माता किं करिष्यति - त्वद्-वचनम् अशृण्वत्य् अहम् इतः परं मातुर् वचनं श्रोष्यामि किम् ? वाक्यार्थानन्तरम् अनुसन्धेयम् - अनसूया स्वामिनीम् अवलोक्य 'स्त्रीणां देवता भर्तेव' इत्य् अवदत्, अनन्तरं स्वामिनी लज्जिता नम्रशीर्षा ऽतिष्ठत्; 'ममास्मिन् प्रावण्येन [[स्थितेनिदानम्|स्थितेर् निदानम्]] - स्वामिनि विद्यमानो गुणः, इति लौकिका जानन्ति; दैवयोगेन तस्य गुणः संजातः, गुण-हीनो विरूपो ऽपि यदि स्यात् तदापि तम् अहं त्यक्तुम् अशक्ता, ममेयं स्थितिस् तदा दर्शयितुं शक्यते यदि स गुणेभ्यः पृथक् कृत्वा स्थापयितुं [[शक्येतेत्य' वोचत्|शक्येत' इत्य् अवोचत्]] । एकस्मिन् विषये ऊर्जित-भाव-बन्धानां वार्तेयम् । '[[निबकुमिनिम्बं|निम्ब-कृमिर् निम्बं]] विना [[नाभ्यवहरे|नाभ्यवहरेत्]]'[^258_3_5_2_2] इति - गुणाधिक-विषये उच्यमाना वार्ता चेत्, '[[इक्षुकृमिरिक्षु|इक्षु-कृमिर् इक्षुं]] विना न भक्षयेत्' इति किल वक्तव्यम् इति चेत्, 'तस्यैतत्-सामीचीन्यानाम् अभावे ऽपि तम् अहं न त्यक्तुं शक्नोमी' ति भाव-बन्धम् ऊर्जितं ज्ञापयितुं व्यतिरेकेणोच्यते नान्यथा, गुणाधिक-विषये एतत्-सद्भावात् । मत्-स्वरूपे ऽवलोकिते ऽहं त्वां [[त्यवतुं|त्यक्तुं]] न शक्नोमि त्वं त्वं (पेरियति॰ मो॰ ६.३.३) न भवसि चेद् अपि मया त्यक्तुं न शक्यसे ॥ ५ ॥
 
@@ -133,7 +132,7 @@ How can mother over me prevail [if you can’t]?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे सखि ! तुम ने मेरे नाथ को 'निर्दयी हैं' ऐसा कहा तो भी कोई फरक नहीं; तुम्हारा यह कथन, मुझे उधर से लौटाने के लिये ही था; परन्तु मुझे वह भी, आश्रयण के ही उप- योगी (सिद्ध) हुआ; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -195,5 +194,104 @@ How can mother over me prevail [if you can’t]?
 
 ता॥ अवनु क्षिप्रकारियु, करिनहृदयनु, अपारमहिमनु, सर्वलोक वशीकरणमाडिदवनु, अचिन्नस्वभावनाद माया मोहननु. हीगिद्दरू नन्न ई मनस्सु अवनन्ने शरणवन्नागिहॊन्दि अऎनल्ले स्थिरवागि निन्तुबिट्टिदॆ. हीगिरुवल्लि - तायियु नन्नन्नु एनुमाडबल्लळु ? ऎलै तनुमध्यॆयाद प्रियसखिये ! नीने हेळु- 
 ऎन्दु भाववु
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki tells her friend “Even if emperumAn is not having noble qualities  as I said and is having many faults like being cruel, my heart will not know anyone other than him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. parAnguSa nAyaki tells her friend “Even if you say ‘he has no good qualities, he is cruel’, there is no use for such statements, and even if you highlight his defects to withdraw me from him, it will only help in me pursuing him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadiyan – having cruelty (ignoring others while quickly engaging in his activities)  
+kodiyan – being evil (walking away once such activity is completed)  
+nediya – (while leaving, difficult to stay away) great  
+mAl – having supremacy  
+ulagam – the whole world  
+koNda – accepting it for himself, without leaving anything for the others  
+adiyan – being the deceptive one, who is having it for himself  
+aRivu – to conceive  
+aru – difficult  
+mEni – captivating by his beauty  
+mAyaththan Agilum – though he is amazing  
+kodiya – bad (disregarding the worldly limits, unable to withdraw by highlighting the defects)  
+en – my  
+nenjam – heart  
+avanE – he (who is having the qualities explained here) is the only refuge  
+enRu – as  
+kidakkum – will remain  
+ellE – ellE (wonder struck thinking about having these qualities – since emperumAn pursues first, since he eliminates our attachment in external matters, since he has great attachment, since he places us at his divine feet exclusively, since he is an amazing entity who is having an inconceivable form after having helped us) – what amazing qualities does he have!  
+thudi – slender  
+koL – having  
+idai – waist  
+madam – having humility  
+thOzhi – Oh friend!
+
+(Though you have the matching qualities such as beauty to know this situation of separation, you stopped me fearing my mother’s order)  
+annai – she (mother)  
+en – what  
+seyyum – will do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Though emperumAn is cruel, evil and is having great supremacy in accepting the whole world for himself, without leaving anything for the others and is being deceptive in having it for himself, and though he is amazing in captivating us by his inconceivable beauty, my heart will remain considering “he is the only refuge”; what amazing qualities does he have! Oh friend who is having a slender waist and having humility! what will my mother do? ellE indicates her being wonder-struck as well as calling out to her friend. mAl indicates greatness and love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadiyan* … – Even to highlight his faults, only I am qualified to do so; you have only seen him from distance unlike I who have fully understood him by being together with him; this being the case, parAnguSa nAyaki tells “just listen to me”.
+- *kadiyan* – Harsh. Very selfish. If we wants to get something done, he will disregard the other person’s interest and pursue forcefully.
+- *kodiyan* – While he pursues and enjoys with us, he cannot guarantee that “I will not leave you”. What can he not do when he thinks about separation while being together? Is there anything  impossible for him to do when he thinks about something else while being together as said in periya thirumozhi 9.3.3 “*pEdhai ninnaip piriyEn ini enRu aganRAn*” (saying “Oh ignorant girl! I won’t separate from you” and separated).
+- *nediya mAl* – mAl – greatness. By “nedumai”, the abundance of such greatness is indicated. By this, it indicates that while emperumAn is right inside the reach of our hands, he is also immeasurable. Though knowing well that “he is planning to leave”, his nature is as explained in thiruviruththam 8 “*sENkunRam senRu poruL padaippAn kaRRa thiNNanavu*” (an act of going to the mountain with high peaks to earn new wealth). Even when he himself pursues and unites, if he thinks about leaving, we would be unable to question him strongly “why are you planning to leave?”.
+- *ulagam koNda adiyan* – If he wishes to take over some one else’s belongings, he would do so without leaving anything for them. He will push them into pAthALam (lower planetary layer) \[as in the case of mahAbali\]. He bestows them the assembly of pAthALam. He is the one who is having the divine feet \[adi explained as feet\] to capture everything which he desires to grab from someone.
+- *aRivaru mEni* – He is having a form which makes one wonder when approached, “is he thinking to give us all his wealth or is he thinking to capture all our wealth?”. He captures oneself and the belongings by approaching and saying “my self and all my belongings are at your disposal”. First, he made himself and his belongings to be at her disposal and then captured her.
+- *mAyaththan* – While she has lost her heart thinking about his words “I and my belongings are yours”, he would disappear in thin air – he is having such amazing capability.
+- *Agilum* – I am capable of highlighting many of his faults which cannot be revealed by you or demoniac persons like SisupAla et al, if I plan on giving him up.
+- *kodiya en nenjam* – My heart which is of different nature from the worldly hearts and is of different species. For worldly people, good qualities lead them to pursue some one and bad qualities lead them to give up some one; but here, my heart is such that, his bad qualities are the reason for its attraction towards him.
+- *avan enRE kidakkum* – For this piLLAn explains “even these bad qualities belong to \[my dear\] emperumAn \[So, I will enjoy them\]”; \[that is\] if he is cruel, I want to see his cruely right now; if he is evil, I want to see his evil nature right now; if he is difficult to attain, I want to see that difficulty right now; if he is robber of all my belongings, I want to see him rob me and be robbed of everything; if he is difficult to be conceived, I want to understand the difficulty of conceiving him.
+- *avan enRE kidakkum* – Another explanation – even if my heart becomes attached to mAyAvAdha philosophy, it is alright. That is – ignoring the viSEshaNams (qualities) and just focussing on the viSEshyam (brahmam, the supreme entity) is sufficient. From this, it is understood that – our relationship with him is not based on his qualities, but it is based on the existence of both the entities \[paramAthmA and jIvAthmA\].
+- *ellE* – How amazing! Alternative explanation – The friend started leaving parAnguSa nAyaki saying “You have not listened to my words of trying to withdraw you. You be the way you want to be”; it can be said that parAnguSa nAyaki holds her friend’s hand, stopping her from leaving and calling her out.
+
+Hearing that, the friend feels “what a great affection she has towards me” and became emotional; seeing that, parAnguSa nAyaki tells,
+
+- *thudi koL idai madath thOzhi* – She says “*thudi koL idai madath thOzhi*“. Oh friend who is having a slender waist and who is having noble quality of humility! You should speak matching your form, quality and our relationship. Her friend says “I am not speaking without knowing \[your heart\] and useless words. I am speaking like this fearing your mother”.
+- *annai en seyyumE* – Since I did not even obey your words, will I obey my mother’s words?
+
+Beyond the simple meaning, the following needs to be thought through.
+
+anasUyA told sIthAp pirAtti “For women, their husbands are their Gods” and hearing this, sIthA out of shyness, put her head down; she then said “the people of this world think that I have SrI rAma very dear to me due to his auspicious qualities; while by divine arrangement, he has auspicious qualities, I will remain faithful for him even if he is devoid of auspicious qualities and a beautiful form; but I can only prove this if I can separate his auspicious qualities from him \[which is not possible\]”. These are the words of the one who truly understands the relationship with bhagavAn. In periya thirumozhi 11.8.7, it is said “*vEmbin puzhu vEmbanRi uNNAdhu*” (a worm originated in neem, will not eat anything other than that neem) \[to indicate that he is always dependent on emperumAn only\]. If this is expressed in the matters of emperumAn who is filled with auspicious qualities, should it not have been said as “*karumbin puzhu karumbanRi uNNAdhu*” (a worm originated in sugarcane, will not eat anything other than sugarcane)? The neem is highlighted here, to emphasise “even if he does not have any good qualities, I will not give him up”; naturally in emperumAn who is filled with all auspicious qualities, this will be true. If we look at my nature, I cannot leave you and even if you don’t behave like yourself, I cannot leave you.
+</details>
 </details>
 </details>

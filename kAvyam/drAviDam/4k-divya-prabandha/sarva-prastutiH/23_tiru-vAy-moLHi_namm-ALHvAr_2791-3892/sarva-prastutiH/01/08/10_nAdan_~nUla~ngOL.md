@@ -1,7 +1,6 @@
 +++
 title = "१० नादन् ञूलञ्गॊळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७७ - १०</summary>
 
 नादऩ्ञालङ्गॊळ् - पादऩ्, ऎऩ्ऩम्माऩ्,  
@@ -29,7 +28,7 @@ my father who measured the world with his feet:
 सर्वलोकनाथनागि, ऎल्ला लोकगळन्नू अळॆदुकॊळ्ळुवन्थ पादगळन्नुळ्ळवनागि, कडलिन हागॆ घोषिसुव वेदगळिन्द तिळियतक्कवनागिरुव सहजसद्गुणगळन्नुळ्ळवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लोक-विक्रान्त-पादो [[sस्मत्|ऽस्मत्]]-
 स्वामी शेषी समुद्र-वत् ।
@@ -39,7 +38,8 @@ my father who measured the world with his feet:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ईश्वरस्सर्वलोकांश्च पादेनाक्रम्य रक्षिता । सुशीलो भाति मन्नाथो वेदसागरकीर्तितः ॥
+[[ईश्वरस्सर्वलोकांश|ईश्वरस् सर्व-लोकांश् च]] पादेनाक्रम्य रक्षिता ।  
+सु-शीलो भाति [[मन्नाथ|मन्-नाथो]] वेद-सागर-कीर्तितः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -129,7 +129,7 @@ For the Vedas (vociferous like the ocean) to talk about.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:10. The Veda gratefully glorifies the Lord Śrīman Nārāyaṇa**
 
@@ -200,16 +200,94 @@ There is another commentation for the statement, ‘my Lord, the master has the 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र- नार्द-सर्वलोकनाथनाद, कालम्-समस्त प्रपञ्चवन्नू कॊळ्-अळॆदु आक्रमिसिद, पार्द-पादगळुळ्ळवनाद, ऎण्णॆ अर्म्मा - 
-1290 
-प्रथम शतक. 
-नन्न स्वामिये, ओदम् पोल्-समुद्रदन्तॆ, किळर्-उद्योषिसुव, वेद-वेदगळिन्द स्तोत्रमाडल्पट्ट, नीर्र-सौशील्यादि गुणगळु ळ्ळवनु.
+[[प्र-|प्र॥]] नार्द-सर्वलोकनाथनाद, कालम्-समस्त प्रपञ्चवन्नू कॊळ्-अळॆदु आक्रमिसिद, पार्द-पादगळुळ्ळवनाद, ऎण्णॆ अर्म्मा - [[P90]] नन्न स्वामिये, ओदम् पोल्-समुद्रदन्तॆ, किळर्-[[उद्योषिसुव|उद्घोषिसुव]], वेद-वेदगळिन्द स्तोत्रमाडल्पट्ट, नीर्र-सौशील्यादि गुणगळुळ्ळवनु.
 
-ता॥ सर्वलोकेश्वरनागि, समस्त प्रपञ्चवन्नू तन्न पादगळिन्द अळॆदु आक्रमिसिद नन्न स्वामिये समुद्रदन्तॆ उद्योषिसुव वेद गळिन्द श्लाघिसल्पट्ट कल्याणगुणगळुळ्ळवनु. (अवन आश्रितवात्सल्य सौशी ल्यादि गुणगळन्नु वर्णिसलु नमगॆ साध्यवे? साक्षाद्वेदगळे समुद्र दन्तॆ उद्योषिसुत्त अवन गुणगळन्नु वर्णिसबेकागिदॆ ऎन्दु तात्पर)
+ता॥ सर्वलोकेश्वरनागि, समस्त प्रपञ्चवन्नू तन्न पादगळिन्द अळॆदु आक्रमिसिद नन्न स्वामिये समुद्रदन्तॆ [[उद्योषिसुव|उद्घोषिसुव]] वेदगळिन्द श्लाघिसल्पट्ट कल्याणगुणगळुळ्ळवनु. (अवन आश्रितवात्सल्यसौशील्यादि गुणगळन्नु वर्णिसलु नमगॆ साध्यवे? साक्षाद्वेदगळे समुद्रदन्तॆ [[उद्योषिसुत्त|उद्घोषिसुत्त]] अवन गुणगळन्नु वर्णिसबेकागिदॆ ऎन्दु [[तात्पर|तात्पर्य.]])
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, who was all along maintaining that the Supreme Lord’s numerous incarnations were all for his sake, now says: “Who am I to voice forth the loving tenderness of the Lord, His uprightness which induced Him to incarnate so many times and iṇ so many ways? None is more competent to talk about Him Who, as Tṛivikrama, set His feet on one and all without distinction of high and low, than the Vedas, vociferous like the oceanic waters, in singing His glorious traits”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नातऩ् ञालङ्कॊळ् पातऩ् ऎऩ्ऩम्माऩ्  
+ओतम् पोल्किळर् वेतनीरऩे.  
+
+nAthan j~nAlam koL pAdan en ammAn Odam pOl kiLar veda nIranE.
+
+"My Lord is the Lord of all nitya sUri-s, as also One whose divine feet are worshiped by all in this world as well. His infinite auspicious qualities are sung by all the veda-s that extensively praise His greatness."
+
+The phrase 'j~nalam koL pAdan' in the above pASuram is interpreted as a reference to BhagavAn's Trivikrama incarnation – One whose divine feet were extended throughout all the three worlds. svAmi DeSikan captures this as the [[P215]] guNam emphasized in this pASuram – 'nIcocca grAhya pAde' – He whose divine feet extended to the reach of all without distinction of high and low level beings. Many vyAkhyAna-s stress the important message from this pASuram as 'One who is sung in all the veda-s'; however, SrI UV points out that svAmi DeSikan selected 'j~nAlam koL pAdan' as the primary guNam since it conveys His Arjava guNam more directly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – AzhwAr says that such emperumAn‘s greatness is only (to be) revealed through vEdham.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – AzhwAr started talking about emperumAn‘s nIrmai (Arjavam/sincerity in this case) and said “Am I qualified to speak about that? Should it not be spoken by vEdham fiercely like great tides rising out of an ocean?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAdhan – being unconditional master for all  
+gyAlam – (to sustain his lordship over) all worlds  
+koL – accepted/spread-over (without discriminating)  
+pAdhan – one with the divine feet  
+ennammAn – (due to that)  being my distinct master  
+Odham pOl – like an ocean  
+kiLar – rising high (glorifying and revealing its heart)  
+vEdham – one who is spoken by vEdham  
+nIran – one who has the quality of nIrmai (Arjavam – sincerity in this case)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, being the lord of all, having the divine feet which spread over all worlds without discrimination to establish his lordship over them, the one who is my master due to that, is the most sincere one who is spoken by vEdham like the rising tides of an ocean.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAdhan* – Controller of all.
+- *gyAlam koL pAdhan* – One who spread his lotus feet over the heads of all, irrespective of their being vasishta (most learned/disciplined) or chaNdALa (most ignorant/indisciplined).
+- *ennammAn* – one who transformed me to be totally existing for him by manifesting these two qualities of supremacy and simplicity.
+
+Another explanation:
+
+- *nAdhan* – The one who has mEnmai (supremacy/lordship) over all as explained in the first pAsuram.
+- *gyAlam koL pAdhan* – The one who has nIrmai (simplicity/easy -approachability) in his avathArams as explained in the second pAsuram.
+- *ennammAn* – One who is present in thirumalai so that I too can approach him. AzhwAr is thinking about third pAsuram where he said “*kaNNAvAn*” (one who is visible).
+- *Odham pOl kiLar vEdha nIranE* – While speaking about his glories such as these, one should depend on vEdham which speaks about his nIrmai (Arjavam) just like a fierce ocean with rising tides \[i.e., vEdham establishing the glories most clearly and loudly\]. nIrmai – Arjavam – honesty/sincerity.
+</details>
 </details>
 </details>

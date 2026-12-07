@@ -1,7 +1,6 @@
 +++
 title = "११ कलियुहमॊन्ऱुमिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५४ - ११</summary>
 
 कलियुग मॊऩ्ऱुमिऩ् ऱिक्के  
@@ -18,7 +17,7 @@ title = "११ कलियुहमॊन्ऱुमिन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कलियुगं किमपि यथा न स्यात् तथा स्व-दासेषु कृपां कुर्वाणम्, परिपूर्ण-कान्तिमत्-तेजो-मूर्तिं मायिनम् उपकारकं कृष्णम् । समृद्ध-केदार-दक्षिण-विलक्षण-कुरुकापुर्याः कारिमारेण शठकोपेन, (उक्ते) घुष्यमाण-गुणे सहस्रे एतद्-दशकम् अन्तर्-मालिन्यं छिद्यात् ॥ ११ ॥
 </details>
@@ -39,7 +38,7 @@ the faults in their minds will go away:
 तन्न पादसेवकरिगॆ \(भक्तरिगॆ\) कलियुगवु स्वल्पवू इल्लदन्तॆ कृपॆमाडुव गाढवाद तेजोमूर्तियाद, आश्चर्यकर स्वामियाद, सर्वेश्वरनन्नु कुरितु समृद्धियागि बॆळॆयुव बयलुगळुळ्ळ सुन्दरवाद ऒळ्ळॆय तिरुक्कूरुहूरिन कारिमारर मगनाद शठगोपनु \(नम्मळ्वाररु\) कृपॆयन्नु प्रार्थिसुव ऒन्दु साविरदल्लि ई हत्तु मनस्सिनल्लि न कश्मलवन्नु कडिदु हाकुवुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[दासनां|दासानां]] कलि-दोष-वर्जम् [[अनद्यां|अनघां]] कुर्वन्तम् ईशं कृपां
 पूर्णं भास्वर-तेजसा स्व-वपुषा कृष्णं चरित्राद्भुतम् ।
@@ -116,13 +115,13 @@ This Tiruvāymoḻi will cleanse the minds of its chanters thoroughly and fix th
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकाभ्यासवतां देवतान्तर-विषये परत्व-शङ्का-रूपः, स्वामि-विषये प्रयोजनान्तर-परता-रूपश् च मानस-दोषो निवर्तेतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[P237]] कलियुगं किमपि यथा न स्यात् तथा — "कलौ कृत-युगं तस्य [^2_33_1]" इत्य् उक्त-प्रकारेण, कलि-दोषः को ऽपि यथा न सङ्गच्छेत् तथा स्व-दासेषु कृपां कुर्वाणम् । लोकाय [[दत्तोऽ- थ|दत्तो ऽर्थो]][^2_11_2] नान्तःपुराय दीयते । परिपूर्ण-कान्तिमत्-तेजो-मूर्तिम् — कृपाकरणे ऽपि न हातुं योग्यं विग्रह-सौन्दर्यम् । कान्तिर् इति, तेज इति च — पर्यायौ, उभाभ्याम् आधिक्यम् उच्यते । तथा च — अधिक-तेजः-पूर्ण-मूर्तिर् इत्य् अर्थः । मायिनम् इत्य् आदि — आश्चर्य-गुण-चेष्टित-वन्तं कृष्णम् उद्दिश्य काव्यं गीतम् । समृद्ध-केदारेत्य् आदि — अत्र समृद्ध-शब्देन भूसार-प्रयुक्त-केदार-समृद्धिर् वा; क्वचिद् आरोप्यते, क्वचित् कृष्यते, क्वचिल् लूयते इत्य् एवम् समृद्धिर् वोच्यते । [[एता- शकेदारयुक्ताया|एतादृश-केदार-युक्तायाः]] दक्षिण-दिशायाः श्लाघ्य-भूतायाः श्री-नगर्या निर्वाहकेण सूरिणोक्ते, [[प्रसिद्ध- कीत|प्रसिद्ध-कीर्ति-सहस्रे]] एतद्-दशकम्; देवतान्तरेषु परत्व-शङ्का-करणम्, श्रीवैष्णवेषु सजातीयत्व-बुद्धि-करणम्, "अभागवत-सहवासः समीचीनः" इत्य् अवस्थानम्, प्रयोजनान्तरापेक्षणम् इत्य् एतान् मानस-दोषान् निवर्तयेत् ॥ ११ ॥
 
@@ -131,7 +130,7 @@ This Tiruvāymoḻi will cleanse the minds of its chanters thoroughly and fix th
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आत्मोपदेशविभवैश्शमिताघवृन्दमारब्धवैष्णवसमृद्धिसमिध्यमानम्
@@ -146,7 +145,7 @@ This Tiruvāymoḻi will cleanse the minds of its chanters thoroughly and fix th
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वालों को, देवतान्तर के विषय में परत्व की शंका तथा भगवान् के विषय में कैंकर्यातिरिक्त प्रयोजन की अपेक्षारूप मानसिक दोष निवृत्त हो जायेगा, यह विषय, इस गाथा से वर्णन किया जा रहा है।
 
@@ -227,5 +226,99 @@ This Tiruvāymoḻi will cleanse the minds of its chanters thoroughly and fix th
 ई ऎरडनॆय दशकदल्लि श्री शठारिमुनिवररु ई जगत्तिनल्लि सर्वत्र भागवतरु गुम्पुगुम्पागि सेरि भगवत्सङ्कीर्तनवं माडि नर्तनमाड्तिदारॆन्दु भाविसि तम्म भावनॆयु क्षेत्रवागिये सत्यवागि फलिसुवुदरिन्द कलियुगवु नष्टवागि दिव्यवागि अनुस्फूतवाद महा कृतयुगवे बरुवुदॆन्दु श्री भगवधाविर्भाववन्ने सूचिसुत्त (पुरा होक्तवाद श्री कल्किरूपियाद भगवन्तन अवतारवन्नॆ) परमान समृद्धि परीवाहजनकवागुवुदॆन्दु दिव्य दृष्टियिन्द तिळिदु तम्म भविष्य ज्ञानवन्नु प्रकाशपडिसि इरुत्तारॆ 
 [ई दशकवु ई प्रकार भगवन्नन श्री कवतार वैभववन्ने सूचिसुत्तदॆयॆन्दु श्री शठारिप्रकृति दिव्यसूरिगळिन्द प्रेरितनागिरुव श्री कल्किनारसिंहनाद नाने साक्षात्तागि प्रतिज्ञापुरस्सरवागि हेळु वुदरिन्द ऎल्लरू विश्वासवं माडि कृतार्थरागबेकु-श्री कः] 
 तृतीय दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “For those who learned this decad, the defect of considering dhEvathAntharams to be supreme and the defect in mind of seeking out ulterior motives from emperumAn, will be gone”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the result of this decad which is the removal of all impurities in the heart.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+than – his  
+adiyArkku – for distinguished servitors  
+kali yugam – the defects of kali yugam  
+onRum – anything  
+inRikkE – to be affected
+
+(knowledge, devotion etc in his matters)  
+aruL – out of his grace  
+seyyum – due to bestowing  
+maliyum – abundant  
+sudar – having radiance  
+oLi mUrththi – having splendorous form  
+mAyam – having amazing qualities and activities  
+pirAn – one who lets them \[those servitors\] enjoy him  
+kaNNan thannai – on krishNa  
+kali – abundant  
+vayal – having fertile farm lands  
+then – for south direction  
+nan – worthy  
+kurugUr – leader of AzhwArthirunagari  
+kAri – distinguished birth  
+mARan – having distinguished family heritage  
+satakOpan – nammAzhwAr‘s  
+oli – very famous  
+pugazh – speaking about bhagavAn’s qualities  
+Ayiraththu – among the thousand pAsurams  
+ippaththu – this decad  
+uLLaththai – the heart of those who meditate upon  
+mAsu – dirt (considering bhAgavathas to be equal to oneself, doubt in greatness of bhagavAn, considering dhEvathAntharams to be supreme and attachment towards worldly pleasures)  
+aRukkum – will eliminate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Due to emperumAn‘s bestowing \[of his grace\] for his distinguished servitors, for them to be not affected by the defects of kali yugam, nammAzhwAr, the leader of AzhwArthirunagari which is having fertile farm lands and is a worthy town for the south direction, \[such nammAzhwAr\] who is having distinguished birth and family heritage, compiled this very famous  decad among the thousand pAsurams which are speaking about bhagavAn’s qualities, and are on krishNa, who is having radiant splendorous form, amazing qualities and activities. For those who meditate upon such decad, the dirt in their heart will be eliminated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kali yugam onRum inRikkE* – As said in “*kalau krutha yugam thasya*” (For the one who has gOvindha in his heart, kali yugam feels like krutha yugam), emperumAn will grace his servitors so that they are not affected by the defects of kali yugam. The wealth allocated for the kingdom will not be the same as what is allocated for the queen’s private quarters \[even if the kingdom is struggling, the king will ensure proper care for his queen; similarly even though worldly people may be suffering in kali yugam, devotees of emperumAn will not suffer\].
+- *maliyum sudar oLi mUrththi* – His bodily beauty is such that, even if does not show his mercy, we will not leave him \[just for his beauty\]. Since sudar and oLi are synonymous, the abundant nature of his radiance is highlighted by those two words. malidhal means abundance, indicating, emperumAn‘s form is filled with great radiance.
+- *mAyam* … – AzhwAr has sung the glories of krishNa who is having amazing qualities and activities.
+- *kali vayal* … – kali means midukku (pride) and AravAram (joyful noise). This implies a) pUchAram (growth); also implies the noise while planting seeds, cutting the crop, ploughing the field etc. This decad, among the thousand pAsurams which have well known fame, which is mercifully compiled by nammAzhwAr, who is residing in AzhwArthirunagari which has such fertile fields; such decad will eliminate the defects of heart/mind such as having doubt that dhEvathAntharams are supreme; considering other SrIvaishNavas to be equal to oneself, considering “relationship with abhAgavathas” is good and desiring for worldly pleasures.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

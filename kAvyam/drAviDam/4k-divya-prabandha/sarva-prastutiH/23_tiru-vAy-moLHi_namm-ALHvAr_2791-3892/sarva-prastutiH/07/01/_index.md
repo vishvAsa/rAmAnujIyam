@@ -1,10 +1,9 @@
 +++
 title = "+०१ उण्णिलावियऐवराल्कुमैतीऱ्ऱि"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 "शरणम् उपगतो ऽहं श्री-पुरो वेङ्कटेशं
@@ -13,7 +12,7 @@ title = "+०१ उण्णिलावियऐवराल्कुमैत
 कपट-[[धिषणयेतं|धिषणयैतं]] तं विशङ्क्याथ रौति ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा ।
 </details>
@@ -38,7 +37,7 @@ title = "+०१ उण्णिलावियऐवराल्कुमैत
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 “अन्तर्भूय प्राविशम्” (स॰ ६.१०.१०) इति यावत् स्व-शक्त्या प्राविशद् अयम्, अनन्तरं तं प्रविशन्तं नापश्यत्, “अथ हस्तं त्यक्तुं व्यचारयत्” इति निपत्य स्थित्वाऽऽक्रोशति। विलम्ब-हेतु-शून्यं साधनं परिगृहीतवान्, तेन फल-प्रदान-पर्यन्तं स्थित्वाऽक्रोशेत् किल। अनेन कृतम् इदं प्राक् [[श्रीवेङ्कटस्व (मीनश्र्चरणौ|श्रीवेङ्कटस्वामिनश् चरणौ]] [[महालक्ष्मी पुरुषकारसमक्षं|महालक्ष्मी-पुरुषकार-समक्षं]] स्वस्य आकिंचन्यं [[विज्ञापयञ्शरणम गच्छदिति|विज्ञापयञ् शरणम् अगच्छद् इति]] किल भवति; ताम् —
 
@@ -76,7 +75,7 @@ title = "+०१ उण्णिलावियऐवराल्कुमैत
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 विगत छठे शतक के दसवें दशक की दसवीं गाथा में श्रीशठकोपसूरि ने श्रीमहालक्ष्मीजी को पुरुषकार बनाकर श्रीवेङ्कटेश भगवान् की सविधि शरणागति की । आल्वार में, शरणागत के लिए अपेक्षित - आकिंचन्य, अनन्यगतित्व प्रभृति सभी गुण विद्यमान थे, तथा भगवान् में शरण्य के सभी गुण परिपूर्ण हैं । यह सब रहते हुए भी, 'मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते” (जो मेरी ही शरणागति करते हैं वे इस माया को पार करते हैं) इस भगवद्वचन के अनुसार शरणागति का फल उन्हें तत्काल नहीं मिला । अर्थात् आल्वार के लिये अपेक्षित परमपद तत्काल नहीं मिला, किन्तु शरणागति के बाद भी पूर्ववत् संसार में ही रहना पड़ा । 'शरणागति ब्रह्मास्त्र के समान अमोघ उपाय है, पर आश्चर्य है कि आज वह कुण्ठित धारवाला हो गया' यह विचार कर आल्वार आक्रोश करने लगते हैं । प्रतिकूल और अनुकूल के लिये निग्रह और अनुग्रह — ये दो रास्ते हैं, जिन्हें सर्वेश्वर ने 'क्षिपामि' और 'ददामि' इन वाक्यों से दिखाया है । इन दोनों में 'क्षिपामि' इस निग्रह (दण्ड) का ही पात्र मैं बन रहा हूँ — यह सोचकर आल्वार दुःखी हो रहे हैं । यद्यपि भगवान् ने आल्वार को भक्तिरूपी ज्ञान देकर 'ददामि' इस अनुग्रह का ही विषय बनाया है, तथापि वह ज्ञान भी क्लेश का कारण बना है, इसलिये वे अपने को निग्रह का ही विषय मान रहे हैं । आल्वार अपनी शक्ति के बल पर उपरोक्त फल को पाने की चेष्टा नहीं करते, तथा भगवान् में देने का सामर्थ्य नहीं है - यह भी कह नहीं सकते, क्योंकि वे सर्वशक्तिमान् हैं । आल्वार अपने मनोरथ की सिद्धि के लिए प्रपत्ति का अनुष्ठान पहले ही कर चुके हैं, अतएव उक्त फल के अधिकारी भी बन गये हैं । पर भगवान् का दृष्टिकोण यह है कि - जब ये महानुभाव, मेरे लिए समर्पित हैं तब कहीं भी रहें क्या हर्ज है ? मैंने उन्हें भक्तिरूपापन्न ज्ञान प्रदान किया है, जिससे वे मेरा पर्याप्त अनुभव कर सकते हैं; क्रमशः उन्हें फल दे देंगे। अभी तो इनसे इस 'सहस्रगीति' को पूरा कराना है; बीच में ही इन्हें परमपद भेज देने पर, यह कार्य अधूरा ही रह जायेगा । दूसरा कारण यह भी है कि- आल्वार का यह अन्तिम शरीर है, ज्ञान भक्ति और वैराग्य से सुशोभित इस शरीर में प्रभु की अतिशय [[आशक्ति है|आसक्ति है]], इस कारण भी तत्काल मोक्ष नहीं दे रहे हैं । अतएव सहस्रगीति के १०/७/१० में आल्वार द्वारा शरीर छोड़ने की इच्छा व्यक्त करने पर भी अनुमति देने में संकोच करते हैं, यही सच्चे प्रेम का परिचायक है । आल्वार का दृष्टिकोण भिन्न है । वे सोचते हैं कि - भगवान् जो कार्य मुझ से कराना चाहते हैं वह तो इस संसार में निवास करने में समर्थ श्रीभक्तिसार प्रभृति महानुभावों से भी करा सकते हैं। मैं तो तत्काल परमपद जाना, तथा वहाँ विराजमान परवासुदेव भगवान् के दिव्यमङ्गल विग्रह का दर्शन करना चाहता हूँ । इस लीलाविभूति में तदीयत्वाकार (जगत्शरीरकत्व रूप) के रहने पर भी उससे मेरी तृप्ति नहीं हो सकती । 'भगवान् मुझे विषयों में अनुरक्त इन इन्द्रियों के पराधीन बनाकर, मेरा परित्याग करना चाहते हैं । नित्यविभूति में नित्यमुक्तों की सभा में भगवान् का जो निवास है वह भी मेरे द्वारा अनुभूयमान क्लेश को देखकर, उन लोगों के साथ मिलकर मेरा परिहास करने के लिए है; तथा लीलाविभूति की प्राप्ति भी मुझे कारागृह में डालने के लिए ही है, एवं भक्तिरूपी ज्ञान देने का उद्देश्य भी मुझे क्लेश पहुँचाना ही है' ऐसा निश्चय कर आल्वार श्रीशठकोपसूरि भगवान् के युगल चरणों में मस्तक झुकाकर, सुनने वालों को भी द्रवित कर देने वाले स्वर में पड़े-पड़े करुणक्रन्दन करने लगते हैं । यही इस दशक का मुख्य प्रतिपाद्य विषय है ।
 
@@ -92,5 +91,64 @@ Who indeed can question the love and integrity of Bharata who did ‘Prapatti’
 And so, it is clear that the Lord deliberately delayed the consummation of the Āḻvār’s ‘Prapatti’ so as to get all the 1102 hymns from his sweet lips, the full length of this splendid treatise which would have otherwise remained truncated.
 
 In this decad, the Āḻvār follows up the trend of thought as in VI-9-9 where he dreaded the mischief of the senses and the frightful possibility of his going astray in the event of the prolongation of his stay in this abode. It might, however, be questioned why the Āḻvār, who was well beyond the mischief of the senses, having taken a deep plunge into the ocean of divine consciousness, should dread in this manner. For this, the Āḻvār has himself provided the answer. This land is notorious for its corrupting influence, bringing within its dirty pale even the ‘Nitya Sūrīs’, the Attendants in close proximity to the Lord in Heaven, should they ever happen to come on to this soil. Further, when a person sees the houses ail around, on fire, he has got to apprehend the danger of his own house catching fire and safeguard it. A rope lying by the side of an anti-hill, the hide-out of serpents, is easily mistaken for a serpent. So also, the Āḻvār possessing a body like unto that of the worldlings, grows apprehensive about himself, finding those other persons dominated by the wayward senses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first decad – AzhwAr surrendered unto emperumAn previously with an eye on the goal; emperumAn manifested the severity of the hurdles in order to eliminate them; AzhwAr who was already frightened as in thiruvAimozhi 6.9.9 “*kAttip paduppAyO*” (are you planning to finish me by revealing varieties of pleasures?), thiruvAimozhi 6.9.8 “*innam keduppAyO*” (will you torment me further?), on seeing the severity of the hurdles such as body, senses etc as said in “*samsAra Srama parithApa thaptha chEthA:*“, becomes even more sorrowful and highlights the following aspects:
+
+1.  the completeness of the relationship with emperumAn who is the eliminator of the hurdles and emperumAn’s other qualities 2.  his great enjoyability 3.  his acts for the protection \[of others\] 4.  his ability to accomplish impossible tasks 5.  eliminating hurdles as his nature 6.  his presence in all forms 7.  his engagement in great tasks to fulfil the needs of his devotees 8.  his being with distinguished symbols 9.  his being the creator, etc of all worlds 10. his ability to absorb everything
+
+Meditating upon these aspects, AzhwAr calls out with great sorrow due to his relationship with emperumAn saying  “You who are of such nature, even after seeing the torture given by the senses etc which are at your disposal, are not eliminating them”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr pursued emperumAn as much as it was possible for him  \[i.e. properly surrendered to him\] saying “*amarndhu pugundhEn*“.  But he did not see that the hurdles were eliminated and the goal was attained. He thinks “he is planning to abandon me”. falling on the ground and staying there, calls out for him. When one pursues the means (emperumAn) where there is no scope for delay, he would call out until the goal is attained. What he did previously was – he highlighted his own Akinchanyam (lack of anything in self), surrendered unto the divine feet of thiruvEngadamudaiyAn in the presence of periya pirAttiyAr. But, he did not see that surrender leading him to the result as said in SrI bhagavath gIthA 7.14 “*mAm Eva yE prapadhyanthE mAyAm EthAm tharanthi thE*” (Only those who surrender unto me, will cross over this material nature/realm \[by my grace\]). Now, he becomes upset thinking “he may be planning to abandon me”. After pondering upon the nature of samsAram (material realm) and feeling helpless, and even after surrendering unto the divine feet of emperumAn, as his desire was not fulfilled, AzhwAr, being scared, considers emperumAn as a cruel person who would send his armed servants to torture those who surrender unto him.  To have ISvara bestowing his mercy, one needs to have a) realisation of the defects of the samsAram (material realm) and b) meditation of the distinguished nature of emperumAn. There is nothing further needed than surrendering unto him. Since even after doing all of these, his desire is not accomplished, AzhwAr calls out thinking “even my best option is exhausted”. Now there are only two options as said in SrI bhagavath gIthA 16.19 “*kshipAmi*” (I push them \[in demoniac births\]) and SrI bhagavath gIthA 10.10 “*dhadhAmi*” (I bestow \[the knowledge\]); AzhwAr thought “let us not become the target of kshipAmi”. Why is this? Hasn’t emperumAn already given him the budhdhi yOgam (knowledge) which is \[part of\] “*dhadhAmi*“? AzhwAr is feeling “emperumAn gave me such knowledge only to torment me”. He is neither aiming to fulfil his desire based on his own strength; nor is he willing to lose it based on the lack of strength in emperumAn; whatever is required for the goal, was already performed by him; so, there is no reason for him to lose it. But why has he not attained the goal? emperumAn thought “Only if there is some fault in AzhwAr, the ultimate goal is said to be not attained; as he exists for my sake, it is better if he remains here for now”. emperumAn had something in his mind to have it accomplished by AzhwAr. Further, since this is AzhwAr‘s final body \[birth in this material realm\], though he has surrendered, due to his great love for AzhwAr’s divine form, he has not liberated it. It is his attachment towards AzhwAr’s divine form, which made AzhwAr fall at his feet and say in thiruvAimozhi 10.7.10 “*mangavottu*” (you should agree to relieve me). With true love \[of emperumAn towards AzhwAr\], there cannot be any other reason. Isn’t this \[AzhwAr’s body\] his body too; but AzhwAr is thinking “if he has something to be accomplished through me, could he not get it done by those who would comfortably live here”. emperumAn thought that the knowledge he bestowed will help AzhwAr sustain himself; but the same knowledge became the reason for his urge towards emperumAn. emperumAn thought “let me act in proper order”; AzhwAr considered “he is planning to abandon me” due to emperumAn‘s such attitude. For AzhwAr who has visualised nithya vibhUthi (paramapadham) and emperumAn’s auspicious divine form and who is having the urge to go and enjoy emperumAn there, it is impossible to sustain with the knowledge “samsAram is also a form of his wealth”. He remains as said in thiruvAimozhi 8.1.9 “*yAnum nIdhAnAyth theLithoRum nanRum anjuvan naragam nAnadaidhal*” (As I realise my servitude towards you, I become fearful about reaching the hellish material realm). AzhwAr meditated upon his own state as mentioned here, emperumAn having many persons to protect, being a protector being his nature, self having the aptness to be protected, self’s own lack of interest in these \[protecting self, and worldly matters\], the qualities such as sathvam (goodness), rajas (passion) and thamas (ignorance) and the cause for these qualities viz virtues, body, senses etc, and the cause for these such as mUla prakruthi (primordial matter), mahAn, ahankAram etc and the result of which such as avidhyA (ignorance), karma (deeds), vAsanA (impressions), ruchi (inclination) etc all of these being at the disposal of emperumAn; he then determined “He placed me in this samsAram where sensual pleasures and senses are present, only to abandon me after I become a prey for them; now we have entered the group which is the target of ‘*kshipAmi*‘. In this his instruments were seen, to abandon me. In that, his presence in the grand assembly in paramapadham is to laugh along with the residents there, at my sufferings. He has the samsAram as a prison for me. He bestowed unblemished knowledge/devotion to make me tremble and suffer unlike others \[who joyfully live in ignorance\]”, placed his head at emperumAn’s divine feet, and wailed from there to be shown pity by all those who heard him.
+
+In thiruvAimozhi 6.2 “*minnidai madavAr*” – AzhwAr assumed a feminine form and spoke in romantic anger. But since it felt like speaking through someone else’s mouth, AzhwAr in his own mood, attained a state where he was upset. He is totally comparable to sIthAp pirAtti, the divine daughter of SrI janakarAja. That is, instead of blaming anyone else, he would say “My own sin is the cause for all of these”. But why is such a person, blaming emperumAn now? When one realises the aptness \[of the relationship\], one can ascertain the aspects which are on himself to be on emperumAn. When a child falls in a well, it can be said “the mother pushed him in”. The reason for that is “If the mother carefully looked after the child, would he fall into the well? It is her carelessness which caused the disaster” and hence the mother could be blamed. udhanga came to krishNa and told him “When both the groups are related to you in the same manner, why did you protect pANdavas and let dhuryOdhana et al to be destroyed; can you act like this with partiality?”, krishNa highlighted their faults and said “they didn’t have the inclination towards dharma (virtues)”. And udhanga asked “Why didn’t you instill that inclination in them?”.
+
+But, AzhwAr hates the worldly pleasures so much to as say in thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*” (are you planning to finish me by revealing varieties of pleasures?), thiruvAimozhi 6.9.8 “*kiRi seydhennaip puRaththittu innam keduppAyO*” (will you trick me into placing me away and torment me further?) and even without his knowledge his senses are attracted towards bhagavAn as seen in thiruvAimozhi 3.8 “*mudiyAnE*“. Wouldn’t it be contrary to say such AzhwAr is under the clutches of his own senses? When the neighbouring house is on fire, one would naturally fear for one’s own house; when one sees a rope near an anthill, one would confuse it with a snake naturally. AzhwAr saw that the worldly people and self are having similar bodies; he saw that everyone is under the clutches of his/her senses and is suffering; he becomes frightened thinking “what if we also suffer?” and calls out.
+
+\[Three examples are cited for surrendering in distress\]
+
+\[Example 1 – SrI rAmAyaNam yudhdha kANdam 59.45 is explained here – Monkey warriors surrendered to SrI rAma on seeing rAvaNa’s valour\]
+
+- *SAkAmrugA:* – Even after entering the battle, not having the focus there. Aren’t they just jumping from one branch to another?
+- *rAvaNa sAya kArthA:* – The arrows in the hands of rAvaNa who even frightened the protectors of various directions.
+- *jagmuS SaraNyam SaraNam smarAmam* – They surrendered to the one who can relieve them from their danger.
+
+\[Example 2\] As seen in SrI rAmAyaNam yudhdha kANdam 94.17 “*rAkshasair vadhyamAnAnAm vAnarANAm mahachamU: \| SaraNyam SaraNam yAthA rAmam dhaSarathAthmajam \|\|*” (The great army of monkey warriors who were tormented by the army of demons, surrendered unto SrI rAma, the son of dhaSaratha), just as the monkey elders who were tormented by the demons, surrendered unto perumAL, AzhwAr too feared his senses which are explained in periya thiruvandhAdhi 51 “*manamALum Or aivar van kuRumbar*” (the cruel, five senses which dominate the mind), and is calling out to emperumAn.
+
+\[Example 3\] She is going through the same suffering as sIthAp pirAtti, the divine daughter of SrI janakarAja as said in SrI rAmAyaNam sundhara kANdam 15.24 “*priyam janam apaSyanthIm paSyanthIm rAkshasIgaNam svagaNEna mrugIm hInAm SvagaNai: AvruthAmiva*” (One who is not seeing any of her dear ones, and who is seeing the demoniac people, and one who resembles a baby deer who was caught in a herd of wolves).
+
+piLLai thirunaRaiyUr araiyar used to explain “in these ten pAsurams, the first half indicates how a child who was caught by a tiger \[in the dream\] would suffer when woken up in the hands of the mother”. As said in SrIvishNu purANam “thAvadhArthi” SlOkam \[explained already in thiruvAimozhi 6.10 pravESam\], after surrendering one cannot be upset with self; one can only be upset with emperumAn. Even surrendering unto emperumAn in thirumalA caused him to cry out instead of getting him the goal accomplished.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

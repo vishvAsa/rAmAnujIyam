@@ -1,7 +1,6 @@
 +++
 title = "०९ नम्बियैत्तॆन् कुऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९८ - ०९</summary>
 
 नम्बियैत्तॆऩ् कुऱुङ्गुडिनिऩ्ऱ, अच्  
@@ -32,7 +31,7 @@ How can I describe my dear one or forget him?
 सकल कल्याणगुणपरिपूर्णनन्नु, दिव्यवाद तिरुक्कूरुङ्गुडि क्षेत्रदल्लि नॆलसिरुववनन्नु, आ शुद्धवाद कॆम्पुचिन्नक्कॆ मिगिलागि हॊळॆयुव सुन्दर स्वरूपियन्नु, मेलण लोकदवर नित्यसूरिगळ आदिकारणनू, सुन्दरवाद ज्योतिस्वरूपनन्नु, एनॆन्दु हेळि \(याव कारणकॊट्टु\) मरॆयुवॆनो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[पूर्ण|पूर्णं]] वसन्तम् अति-रम्य-कुरङ्ग-पुर्यां
 रम्याति-पीत-कनकोज्ज्वल-दिव्य-मूर्तिम् ।
@@ -42,7 +41,10 @@ How can I describe my dear one or forget him?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीमत्कुरङ्गनगर स्थितमच्युतं तं सम्पूर्ण वैभवमुदारसुवर्णमूर्तिम् । सूरीन्द्रनाथमपि चादि परं च तेजः किं वा वदन्मम विभुं बत विस्मरेयम् ॥
+[[श्रीमत्तुरङ्गनगर तमच्युतं|श्रीमत्-कुरङ्ग-नगर-स्थितम् अच्युतं]] तं  
+[[सवर्णवैभवमुदार सुवर्णमूर्ति|सम्पूर्ण-वैभवम् उदार-सुवर्ण-मूर्तिम्]] ।  
+[[सूरीनाथमपि|सूरीन्द्र-नाथम् अपि]] चादि परं च [[तेज|तेजः]]  
+किं वा वदन् मम विभुं बत! विस्मरेयम्? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -135,7 +137,7 @@ With an exquisite Form that does like red gold gleam?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:9. Nammāḻvār has no reason to forget the Lord Śrīman Nārāyaṇa**
 
@@ -218,9 +220,9 @@ When asked Nammāḻvār, ‘instead of being with the Lord Śrīman Nārāyaṇ
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र र्तॆकु- डि - तिरुक्कुडि यॆम्ब दिव्य देशदल्लि, निन -निन्तिरुव, नम्मिय-पूर्णनाद स्वामियन्नु, अत्रि, कॆमॊनॆ-कॆम्पु भङ्गारदन्तॆ, तिकव-प्रकाशिसुत्तिरुव, तिरुमूर्तिय्य-दिव्य मूर्ति युळ्ळवनन्नु, उम्मर्-ऊर्ध्वलोकस्थराद, वानव‌-नित्यसूरिगळिगॆ, अदि-कारणभूतनाद अम्-रमणीयवाद, शोदि-परञ्ज्योति- ऎम्ब तेजोमूर्तियन्नु, ऎम्‌पिरान्य-इन्तह नन्न स्वामियन्नु, र्ऎ-एनन्नु केळि अवनल्लि यावननतॆयन्नु हेळि महिप्प (नानु) मरॆयुवॆनु ?
+[[प्र|प्र॥]] र्तॆकु- डि - तिरुक्कुडि यॆम्ब दिव्यदेशदल्लि, निन -निन्तिरुव, नम्मिय-पूर्णनाद स्वामियन्नु, अत्रि, कॆमॊनॆ-कॆम्पु भङ्गारदन्तॆ, तिकव-प्रकाशिसुत्तिरुव, तिरुमूर्तिय्य-दिव्यमूर्तियुळ्ळवनन्नु, उम्मर्-ऊर्ध्वलोकस्थराद, वानव‌-नित्यसूरिगळिगॆ, [[अदि|आदि]]-कारणभूतनाद अम्-रमणीयवाद, शोदि-परञ्ज्योति- ऎम्ब तेजोमूर्तियन्नु, ऎम्‌पिरान्य-इन्तह नन्न स्वामियन्नु, र्ऎ-एनन्नु केळि अवनल्लि [[यावननतॆयन्नु|याव न्यूनतॆयन्नु]] हेळि महिप्प (नानु) [[मरॆयुवॆनु|मरॆयुवॆनो]]?
 
-ता॥ (इन्तह महोपकारकनन्नु नानु हेगॆ मरॆयुवॆनु ? - ऎन्दु हेळुत्तारॆ. नित्यसूरिगळिगू कारणभूतनाद दिव्य तेजो मूर्तियु तिक्कुरडियल्लि बन्दु निन्तु तन्न सौन्दय्यदिन्द नन्नन्नु वशीकरिसि ननगॆ स्वामियागि हीगॆ उपकारकनागिरुवल्लि नानु यावन्यूनतॆयन्नु हेळि इवनन्नु मरॆयलादीतु ? (ऎन्दिगू मरॆयलारॆनु ऎन्दु तात्पर).
+ता॥ (इन्तह महोपकारकनन्नु नानु हेगॆ मरॆयुवॆनु?- ऎन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] नित्यसूरिगळिगू कारणभूतनाद दिव्य तेजोमूर्तियु [[तिक्कुरडियल्लि|तिरुक्कुरङ्गुडियल्लि]] बन्दु निन्तु तन्न [[सौन्दय्यदिन्द|सौन्दर्यदिन्द]] नन्नन्नु वशीकरिसि ननगॆ स्वामियागि हीगॆ उपकारकनागिरुवल्लि नानु याव न्यूनतॆयन्नु हेळि इवनन्नु मरॆयलादीतु? (ऎन्दिगू मरॆयलारॆनु ऎन्दु [[तात्पर|तात्पर्य]]).
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -228,5 +230,107 @@ When asked Nammāḻvār, ‘instead of being with the Lord Śrīman Nārāyaṇ
 \(i\) Asked whether he would not forget the Lord like the worldlings and go in pursuit of food and raiment, the Āḻvār says, he just does not know how and on what grounds he can forget the Lord. By exhibiting His exquisite charm in His Arcā form at Tirukkuṟuṅkuṭi (deep down, in Tamil Nadu), He enthralled the Āḻvār. How then could he forget Him? Could it be on the ground that He is not perfect, that He is not near at hand, that His form is not attractive, that He is not exalted, that He does not extend any benefits? No, none of these grounds will hold good, as could be seen from this stanza.
 
 \(ii\) The Lord, in His Arcā (Iconic) form in Tirukkuṟuṅkuṭi, is referred to as the perfect one in whom all the auspicious qualities converge in a perfect measure. No doubt, the qualities of saulabhya (easy accessibility), Sauśīlya (condescension), Vātsalya (tender solicitude) etc. are also displayed by the Lord in His ‘Para’ or transcendent form in the High Heavens. But, in that land of perfect bliss and perpetual splendour, these qualities can be hardly perceptible in such a marked degree as they are in this land of darkness, delusion and despair. There is all the difference between a light burning in broad day light and the one shining forth in a dark room. (Iṭu)
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नम्पियैत् तॆऩ् कुऱुङ्कुटिनिऩ्ऱ, अच्  
+चॆम्पॊऩे तिकऴुम् तिरुमुमूर्त्तियै  
+उम्पर् वाऩवर् आतियञ्चोतियै  
+ऎम्पिराऩै ऎऩ् चॊल्लि मऱप्पऩो?  
+
+nambiyai ten-kuRu'nkuDi ninRa ac- SemponE tigazhum tiru mUrtiyai umbar vAnavar Adi am-SOdiyai empirAnai en Solli maRappanO?
+
+"ten-kuRu'nkuDi ninRa nambiyai, ac-SemponE tigazhum tiru mUrtiyai, umbar vAnavar Adi am-SOdiyai, empirAnai, en Solli maRappan? - What flaw can I attribute to forget that great nambi (paripUrNan - One who is full in all respects) who resides in ten-kuRu'nkuDi, shines with the tirumEni that shines like freshly molten pure gold, is the cause of eternal joy for the nitya sUri-s, and keeps helping me always? None."
+
+One cannot find any excuse to forget Him - One cannot say that He is not full in all auspicious qualities - because He is; one cannot say that His tirumEni is not beautiful - because It is; one cannot say that He is too far away to access - because He stands right here in tirukkuRu'nkuDi and other places; one cannot say that He does not help His devotee - because He always does. So there is no justifiable reason one can conjure up to keep away from Him. [[P249]] ten kuRu'nkuDi ninRa tirumUrti (thanks: SrI Senthil)
+
+249 [[P250]] svAmi DeSikan expresses the gist of this pASuram with the words 'darSita arcam' - He who displays all His attributes to the people of this world by taking the arcA tirumEni such as in ten-kuRu'nkuDi - ten-kuRu'nkuDi ninRa ac- SemponE tigazhum tiru mUrtiyai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – When asked “Though he would not leave you, what if you forget him being focussed elsewhere?”, AzhwAr replies “After seeing nambi who is mercifully stationed in thirukkuRungudi, how can I forget him?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “How can we forget his helping nature?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – When asked “Instead of feeling like this for emperumAn, would you not forget him and just eat, dress-up, and roam around along with samsAris?”, AzhwAr replies “What reason can I cite to forget him?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+then kuRungudi – In thirukkuRungudi \[then – south/beautiful\]  
+ninRa – due to him standing there  
+nambiyai – one who is filled with all auspicious qualities  
+a – such (even more beautiful than in paramapadham)  
+chempon – like molten-red gold  
+thigazhum – radiant  
+thirumUrththiyai – having divine form  
+umbar – great  
+vAnavar – for nithyasUris  
+Adhi – being the cause for their sustenance, etc  
+am – most beautiful that makes others see him always  
+sOdhiyai – one who is known by the term “paramjyOthi” (supremely effulgent)  
+em pirAnai – one who accepted my servitude after making me experience (such wonderful form)  
+en solli – what will I say  
+maRappan – to forget
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What reason can I say to forget emperumAn who is complete due to his standing in thirukkuRungudi, who has a molten-reddish golden form (in thirukkuRungudi) which is even more radiant than his form in paramapadham, who is the cause for the sustenance etc of the great nithyasUris, who is always a feast to the vision of all, who is known by the term “paramjyOthi” and who made me his servant by showing such divine form?
+
+Can I forget him saying he is:
+
+- apUrNa – incomplete \[he is nambi – complete\]
+- asulabhan – difficult to approach \[he is right in thirukkuRungudi – easy to approach\]
+- anujjvala vigrahan – one who has a non-radiant form \[he has molten-reddish golden radiant form\]
+- avilakshaNa bhOgyan – one who is enjoyed by ordinary persons \[he is enjoyed by eternally free souls in paramapadham\]
+- not a suseelan – not some one who is easy to mix with \[he is my lord who accepted my service\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nambiyai* – One who is complete in auspicious qualities. In paramapdham (spiritual realm), he has all qualities, but it is only here, in samsAram (material realm), that they are manifested and visible fully.
+- *then kuRungudi ninRa* – One who has paramapadham which is highlighted as in mUnrAm thiruvanthAdhi 51 “*kalangAp perunagaram*” (the land where there is no confusion), gave that up and descended to thirukkuRungudi to capture me waiting for an opportune time in this stationary form.
+- *nambiyaith then kuRungudi ninRa* – I can forget him if he is incomplete in qualities or staying in a far-away place \[but he is not\].
+- *ach chemponE thigazhum thirumUrththiyai* – If there is some defect/limitation in his form, I can forget him \[but it is not so\].
+- *ach chempon* – One who has a divine auspicious form which cannot be comprehended by mind, speech, having an unlimited radiant form, which is like incomparably shining molten-reddish gold.
+- *umbar vAnavar Adhi am sOdhiyai* – nithyasUris who exist simply to enjoy such beauty. emperumAn is having his divine form purely for the enjoyment of nithyasUris who are having emperumAn as the cause for their sustenance unlike the dhEvas of this material realm.
+- *em pirAnai* – One who has presented such divine form (which was enjoyed by nithyasUris) to me.
+- *en solli maRappanO* – what reason will I cite to forget him?
+  - *apUrnan enRu maRakkavO* – Can I forget him saying he is incomplete? \[No – he is nambi – complete\]
+  - *asannihithan enRu maRakkavO* – Can I forget him saying he is staying far-away? \[No – he is right here in thirukkuRungudi\]
+  - *vadivazhagu illai enRu maRakkavO* – Can I forget him saying he has no physical beauty? \[No – he is the most beautiful with molten-reddish golden radiant form\]
+  - *mEnmai illai enRu maRakkavO* – Can I forget him saying he has no supremacy? \[No – he is even worshipped/enjoyed by nithyasUris\]
+  - *enakku upakArakan anRu enRu maRappanO* – Can I forget him saying he has not favoured me? \[No – he is my lord who favoured such beautiful form to me\]
+</details>
 </details>
 </details>

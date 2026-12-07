@@ -1,7 +1,6 @@
 +++
 title = "०३ तॊळुदन उलगर्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७३ - ०३</summary>
 
 तॊळुदन उलगर्गळ् तूपनल्मलर्मळै  
@@ -34,7 +33,7 @@ of him who measured the world and say,
 हिन्दॊन्दु कालदल्लि भूमियन्नुअळॆद, स्वामियन्नु प्रीतिसुव अवन भक्तरिगॆ अतिवाहिकरु इरुव, लोकदल्लिरुवजनरु कैमुगिदु स्वागतिसिदरु. ध्यानमाडुत्ता तपस्सिनल्लिद्द ऋषिगळु मुनि वरु ईभक्तरिगॆ कैमुगिदु वैकुण्ठक्कॆ इदेदारि हीगॆबन्नि इत्त दयमाडिसि ऎन्दु प्रीतियिन्द ऎरडू कडॆगळल्लिनिन्तु स्वागतिसि, दारितोरिसुववरु (अवरु ई दारियन्नु बल्लवरु)धूपवन्नु समर्पिसि सुगन्धभरितवाद पुष्पगळ वृष्टियन्नु सुरिसुवरु. तम्म मौनव्रतवॆम्ब नियमवन्नु मुरिदु मधुरवाद मातुगळिन्द इवरन्नु स्वागतिसुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नेमुर् लोका नभसि मुमुचुर् धूप-सत्-पुष्प-वृष्टिं
 दासानां धुर्य् उपरि च पुरा पाद-विक्रान्त-भूमेः ।
@@ -158,5 +157,125 @@ On both sides, they did these dignitaries duly escort.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There are certain upper worlds, charged with the special responsibility of guiding and conducting the released souls in their onward march to heaven. Those denizens are shown here as revering the new-comers by burning incense before them and showering on them choice flowers of outstanding fragrance. Even the sages came forward, breaking their normal vow of silence, to welcome these Heaven-bound souls and escort them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRu – when mahAbali claimed as “mine”  
+bUmi aLandhavan – one who measured the earth to remain exclusively for him, his  
+thamar – devotees’  
+munnE – in the presence  
+dhUbam – starting with incense  
+nal malar mazhai – rain of good flowers  
+pozhivanar – showering  
+ulagargaL – the residents of those \[higher\] worlds  
+thozhudhanar – performed anjali (joined palms in reverence) matching their servitude  
+munivargaL – those munivars who restrain their speech
+
+(giving up such restraint)  
+vaigundharkku – to those who are ascending to SrIvaikuNtam  
+vazhi idhu enRu – saying “this is the path”  
+edhirE vandhu – coming towards them  
+ezhumin enRu – saying “could you mercifully come?”  
+iru marungu – standing on both sides  
+isaiththanar – eagerly said
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The munivars who restrain their speech and are residents of those higher worlds, in the presence of the devotees of the one who measured the earth to remain exclusively for him when mahAbali claimed it as “mine”, offered incense etc, showered rain of good flowers and performed anjali (joined palms in reverence) matching their servitude; coming towards those who are ascending to SrIvaikuNtam, saying “this is the path to SrIvaikuNtam”, they eagerly said “could you mercifully come?” standing on both sides of the path.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thozhudhanar ulagargaL* – The residents of AdhivAhika lOkams (worlds of those who guide the AthmA in the path leading to paramapadham), performed anjali considering “the purpose of having hands is fulfilled now”. They worshipped with the help of incense and rain of good flowers.
+- *bUmi anRu aLandhavan thamar munnE* – They are showing great respect considering these SrIvaishNavas have become the devotees of SrI vAmana being won over by his act of mercifully measuring the world. There are those who say as in periya thirumozhi 9.4.2 “*mUvadi maN koNdaLandha mannan saridhaikkE mAlAgip pon payandhEn*” (I became pale being infatuated by the incident of the king (emperumAn) who measured and accepted the three worlds). They (AdhivAhikas) show great respect due to the fact that these SrIvaishNavas (who are ascending to paramapadham) fructified emperumAn’s thought of mercifully measuring the world.
+- *ezhumin enRu iru marungu isaiththanar* – They stood on both sides of the path and said “Kindly come here”. munivar \[derived from mounam\] indicates restraining of speech; they considered that their silence should be maintained elsewhere only \[and not here\].
+- *vazhi idhu vaigundharkku enRu vandhu edhirE* – They came forward \[from the opposite direction\] and said “this is the path for those who are going to paramapadham”. As said in SrI bhagavath gIthA 8.26 “*jagatha: SASvathE*” (permanently ordained (in Sruthi/vEdham) for gyAnis and pious persons), this path which is traversed by those who are intending to go to paramapadham, is not created today \[by them saying “this is the path”\]. They showed reverence by crossing their own boundaries and coming forward thinking “we should engage in a few kainkaryams for the bhAgavathas and sustain ourselves”.
+- *vaigundharkku* – Just as a king who returns to his own kingdom after being away in other places, \[the *munivars* are identified as residents of SrIvaikuNtam saying vaigundharkku\] it appeared \[seeing their glory\] as if they left SrIvaikuNtam and are just returning there. \[The pAsuram should be arranged in the following sequence to acquire simple meaning\] “*bUmi anRaLandhavan thamar munnE – dhUba nal malar mazhai pozhivanarAyk koNdu – munivarAna – ulagargaL – thozhudhanar; vaigundharkku – vazhi idhu – enRu – edhirE – vandhu – ezhuimin enRu irumarungu isaiththanar*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
+
+*thozhudhanar ulagargaL dhUba nal malar mazhai*  
+*pozhivanar bUmi anRaLandhavan thamar munnE  
+ezhumin enRu iru marungisaiththanar munivargaL  
+vazhiyidhu vaigundhaRku enRu vandhedhirE*
+
+The munivars who restrain their speech and are residents of those higher worlds, in the presence of the devotees of the one who measured the earth to remain exclusively for him when mahAbali claimed it as “mine”, offered incense etc, showered rain of good flowers and performed anjali (joined palms in reverence) matching their servitude; coming towards those who are ascending to SrIvaikuNtam, saying “this is the path to SrIvaikuNtam”, they eagerly said “could you mercifully come?” standing on both sides of the path.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। त्रिविक्रमऩ् ऎम्बॆरुमाऩिऩ् अडियार्गळ् मुऩ्ऩिलैयिल् आदिवाहिग लोगत्तिलुळ्ळवर्गळ् वन्दु वरवेऱ्ऱ विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*तॊऴुदऩर् उलगर्गळ् तूब नल् मलर् मऴै*  
+*पॊऴिवऩर् पूमि अऩ्ऱळन्दवऩ् तमर् मुऩ्ऩे*  
+*ऎऴुमिऩ् ऎऩ्ऱु इरु मरुङ्गिसैत्तऩर् मुऩिवर्गळ्*  
+*वऴियिदु वैगुन्दऱ्कु ऎऩ्ऱु वन्दॆदिरे*
+
+महाबलि “ऎऩ्ऩदु” ऎऩ्ऱु अबिमाऩित्त अऩ्ऱु पूमियै तऩक्के आक्किक् कॊळ्ळुम्बडि अळन्दवऩिऩ् अडियार्गळुडैय मुऩ्ऩिलैयिल् तूबत्तै समर्प्पित्तु, नल्ल पुष्प मऴैगळै पॊऴिन्दु, अव्वो उलगङ्गळिल् उळ्ळवर्गळुडैयवर्गळ् अञ्जलि सॆय्दवर्गळ्। अन्द उलगङ्गळिल् उळ्ळ नावडक्कम् उडैय मुऩिवर्गळ् श्रीवैगुण्डत्तुक्कुप् पोगुमवर्गळुक्कु वऴि इदु ऎऩ्ऱु सॊल्लि ऎदिरे वन्दु “ऎऴुन्दरुळलामे” ऎऩ्ऱु इरण्डु पक्कत्तिलुम् निऩ्ऱुगॊण्डु आसैयागच् चॊऩ्ऩार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+आळ्वाररु ,आधिवाहिक लोक (आत्मगळन्नु परमपदक्कॆ करॆदॊय्यलु दारि तोरिसुव स्थळ) गळल्लि नॆलॆसिरुव जनरु , तिरुनाडिगॆ (परमपदक्कॆ) एरुव श्रीवैष्णवरन्नु हेगॆ हूगळन्नु सुरिसि, प्रशंसिसि , स्वागतिसलु मुंदागुत्तारॆ ऎंदु करुणॆयिंद विवरिसिद्दारॆ.  
+***तॊऴुदनर् उलगर्‌गळ् तूबनल् मलर् मऴै  
+पॊऴिवनर्, पूमि अन्‍ऱु अळन्दवन् तमर् मुन्ने,  
+ऎऴुमिन् ऎन्‍ऱु इरुमरुङ्गिसैत्तनर् मुनिवर्गळ्,  
+वऴि इदु वैकुन्दर्क्कॆन्‍ऱु वन्दॆदिरे ॥***  
+तम्म मातुगळन्नु निग्रहिसिरुव मुनिगळु मत्तु ऋषिगळु आ मेलिन लोकद निवासिगळु. महाबलियु तन्नदे ऎंदु परिगणिसिद पूर्ति भूमियन्नु ऒंदे पाददल्लि अळॆदवनिगॆ, निन्नन्नु मात्रवे शरणु हॊंदुवॆ ऎंदु, धूपवन्नु हच्चि, हूमळॆयन्नु सुरिसि, तम्म सेवकत्वक्कॆ सरिसाटियाद शैलियल्लि अंजलि(तम्म ऎरडू कैगळन्नु जोडिसि) यन्नु अर्पिसि शरणाद भक्तरु श्रीवैकुंठक्कॆ एरुवाग “इदेना श्रीवैकुंठक्कॆ दारि?” ऎंदु केळिदाग , आ मुनिगळु मेलिन लोकद निवासिगळु कातुरदिंद “हौदु , दयमाडिसि” ऎंदु अवर दारिय ऎरडू पक्कदल्लि निंतु स्वागतिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- **आदिवाहिक (परमपद मार्गंलो आत्मकि दारि चूपिंचे वारि निवासं) लोक वासुलु परमपदान्नि अधिरोहिस्तुन्न श्रीवैष्णवुलनु स्वागतिंचडानिकि ऎदुरु वच्चि वारिपै पुव्वुलु कुरिपिंचि वारिनि ऎला कीर्तिस्तारो आळ्वारु दयतो विवरिस्तुन्नारु.
+
+तॊळुदनर्‌ उलगर्गळ्‌ तूबनल्‌ मलर्‌ मळै  
+पॊळिवनर्‌ बूमि अन्ऱळंदवन्‌ तमर्‌ मुन्ने  
+ऎळुमिन्‌ ऎन्ऱु इरु मरुंगिशैत्तनर्‌ मुनिवर्गळ्‌  
+वळियिदु वैगुंदऱ्कु ऎन्ऱु  वंदॆदिरे
+
+ई भूलोकान्नि महाबलि “नादि” अनि चॆप्पिन्नप्पुडु, ई भूमिनि कॊलिचिन आ भगवानुडि महा भक्तुल समक्षमुलो मुनिवरुलंदरू मौनमुगा निलुचॊनि पुष्प वर्षान्नि कुरिपिंचि, धूप दीपालु चूपिंचि, वारि दास्य स्वभावान्नि प्रदर्शिस्तू चेतुलु जोडिंचि अंजलि घटिंचारु; परमपदान्नि अधिरोहिस्तुन्न श्रीवैष्णवुलनु स्वागतिंचडानिकि मार्गमु इरुवैपुला निलुचॊनि “इदि श्रीवैकुंठ मार्गमु” अनि चॆप्पि, वारु आसक्तिगा “दयतो मीरु वस्तारा?” अनि आह्वानिस्तारु.
+</details>
 </details>
 </details>

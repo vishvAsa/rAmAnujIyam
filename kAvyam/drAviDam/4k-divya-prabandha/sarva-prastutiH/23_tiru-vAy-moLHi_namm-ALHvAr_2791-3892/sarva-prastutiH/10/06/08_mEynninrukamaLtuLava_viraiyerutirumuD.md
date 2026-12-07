@@ -1,7 +1,6 @@
 +++
 title = "०८ मॆय्न्निन्रुकमळ्तुळव विरैयेरुतिरुमुडियन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४५ - ०८</summary>
 
 मॆय्न्निन्रुकमळ्तुळव विरैयेरुतिरुमुडियन्  
@@ -37,7 +36,7 @@ He shines and remains in my heart.
 प्रकाशिसुत्तिद्दानो \!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्-विग्रह-सत्-सुगन्धि-तुलसी-गन्धाढ्य-मौलेर् यथा
 स्वेष्टं संयुग-दक्ष-चक्र-विलसत्-पाणेर् जल-श्री-भृतः ।
@@ -180,5 +179,88 @@ At the target the Lord intends and gets back as victor smart?
 It is indeed interesting that the Lord’s discus performs its job with push-button precision; when the thought of punishing an adversary just crosses the Lord’s mind, it is as good as pressing the button, signalling to the discus the target in question. The discus darts with lightning speed, hits the target, all right and gets back to the Lord.
 
 \(iii\) Unable to discover any good in him even by extra-liberal standards, not even anything bearing the semblance thereof, the Āḻvār is aghast with wonder at the Lord’s great gesture.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram, AzhwAr says “The most distinguished emperumAn arrived in thiruvAttARu as a very easily approachable person, and arrived and entered in my heart and shone; what virtuous deed did I do, to get this?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mey ninRu – remaining fully on the divine form  
+kamazh thuLavam – thiruththuzhAy which is spreading the fragrance, its  
+virai – pleasing smell  
+ERu – rising  
+thirumudiyan – having crown  
+karudhum idam – going where his divine heart desires  
+porudhu – attack  
+kai ninRa – (returning as said in “*rAma pArSvam jagAma*“) and staying on the divine hand  
+chakkaraththan – being the one with the divine chakra  
+punal – like ocean water  
+ninRa – firm  
+mai – having blackish complexion  
+varai pOlum – like mountain  
+thiru uruva – being with beautiful divine form  
+vAttARRARku – one who is easily approachable in thiruvAttARu
+
+(Like periya udaiyAr (jatAyu) who served SrI rAma by giving up his own life as said in “*rAvaNEnObhayam hrutham*” and thiruvadi (hanumAn) who said in “*dhrustA sIthA*“)  
+en nanRi – what virtuous deed  
+seydhEnO – as I did to him  
+en nenjil thigazhvadhu – entering in my heart and shining there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruththuzhAy which is spreading the fragrance by remaining fully on his divine form, is rising up to his crown; he is having the divine chakra which goes where his divine heart desires, attacks the target and returns to stay on his divine hand; he is having a beautiful divine form which resembles a mountain having firm blackish complexion like dark ocean water; what virtuous deed did I do to the easily approachable emperumAn at thiruvAttARu, for him to enter and shine in my heart?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mey …* – One who is having divine crown where the fragrance of the thiruththuzhAy on his divine form, rises and reaches. Just as ocean water will climb up the mountain, the fragrance of the thiruththuzhAy on the divine feet covers the whole body and climbs up over his divine head.
+- *kai …* – Since sudharSana chakram is bhAvagya (one who understands the mood), he will understand the divine heart of sarvESvaran, enter into battle, destroy the enemies, will be victorious, and will return to emperumAn’s hand as said in SrI rAmAyaNam yudhdha kANdam 111.20 “*svathUNIm punarAviSath*” (arrow re-entered its own quiver). As said in SrI rAmAyaNam yudhdha kANdam 40.29 “*rAma pArSvam jagAma*” (he came back and stood next to SrI rAma). SrI rAmAyaNam yudhdha kANdam 40.29 is explained here \[sugrIva went to attack rAvaNa even before SrI rAma did\].
+  - *atha hari vara nAtha:* – As the evil rAvaNa was standing under a pearl umbrella \[highlighting his opulence\] against perumAL (SrI rAma), sugrIva mahArAja being unable to tolerate that, charged at rAvaNa, attacked him for a long time and made him lose all his energy, and as he started engaging in mAyA yudhdham (illusory warfare), and thought “We will also be forced to fight in the same way; but that is not apt for us; we cannot cause harm to perumAL’s vow” and returned. \[Did perumAL make a vow?\] SrI rAmAyaNam sundhara kANdam 51.32 “*rAmENa hi prathigyAtham”* – perumAL who is sathya sankalpa (one with unfailing vow) is vowing. “*haryrakshaNa sannidhau*” – he vowed amidst great warriors. Hence, sugrIva mahArAja thought that he should not cause harm to that vow.
+  - *hari vara nAtha:* – He did not do this since there is no one capable in his army to do so; he did it out of envy only \[he wanted to serve rAma in a distinguished manner\].
+  - *prApya sangrAma kIrthim* – There is a separate glory in battle; he has such fame.
+  - *niSichara pathim* – The evil one who is the shelter for those who engage in mischievous warfare. He separated the princes (SrI rAma and laskmaNa) from sIthA and kept her in a separate place.
+  - *Ajau* – In the righteous warfare which is not their field of interest.
+  - *yOjayithvA SramENa* – he gave fatigue to rAvaNa; and he himself acquired fame.
+  - *gaganam athiviSAlam lankayithvA* – He effortlessly crossed over the space in-between.
+  - *arkkasUnu:* – He manifested that he was “arkkasUnu:” (son of sUrya). When sun appears in udhayagiri (the mountain of dawn), it won’t stop moving until dusk.
+  - *rAma pArSvam jagAma* – After leaving perumAL, as he thought that he did not do anything worthy there, instead of standing in front of perumAL, he stood on the side of perumAL.  He stood on the side thinking “Having not plucked the head of the evil rAvaNa and placed at the divine feet of perumAL, how can I stand in front of him?”
+- *punal …* – His form which resembles ocean, black pigment and firm mountain. Or form which resembles a mountain which does not lose its black complexion. It is not vAttARRArkku (for the respectable emperumAn in thiruvAttARu) – which indicates respect. It is vAttARRAnukku (for emperumAn in thiruvAttARu) \[which is recited as vAttARRARku\].
+- *en nanRi seydhEnO* – What virtuous deed did I do? Did I die in trying to protect sIthA as done by periya udaiyAr (jatAyu)? Or did I come back as done by thiruvadi (hanumAn) who said in SrI rAmAyaNam sundhara kANdam 65.10 “*dhrusthA sIthA*” (sIthA was seen)? Or, did I observe all the ordained karma for me to say that I have followed your orders? Considering which virtuous deed of mine, has he entered my heart and is shining as if attaining impossible benefit? emperumAn who is great in every aspect such as wearing thiruththuzhAy garland which highlights his opulence, having the weapon which will complete the tasks thought of by him, and having physical beauty, has entered and is remaining in my heart as if he has attained an impossible benefit.
+</details>
 </details>
 </details>

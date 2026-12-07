@@ -1,7 +1,6 @@
 +++
 title = "११ इन्बन्तलैप्पॆय्दु ऎङ्गुन्तळैत्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२७ - ११</summary>
 
 इन्बन्तलैप्पॆय्दु ऎङ्गुन्तळैत्त पल्लूळिक्कु  
@@ -14,7 +13,7 @@ title = "११ इन्बन्तलैप्पॆय्दु ऎङ्ग
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आनन्दं प्राप्य सर्वत्र प्रवृद्धम् अनेक-कल्पम्, स्वस्य गुणं स्तोतुं स्वस्य कृपां कृतवन्तं मायिनम् । सुन्दर-कुरुकापुरी-शठकोपोक्ते [[सहस्र एतस्य|सहस्रे एतस्य]], नवभिर् एकस्य त्रयो लोकाश् च द्रवेयुः ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ they will melt in devotion for the lord.
 सुखवन्नुण्टु माडुवन्तॆ इरुव ऎल्लॆल्लू हरडिरुव तन्न कीर्तियन्नु कॊण्डाडुवन्तॆ तनगॆ अनुग्रह माडिद्दानॆ. आ स्वामि ऎन्नुत्तारॆ आऴ्वाररु. अद्भुतवाद लीलॆगळन्नु माडि मा यावि ऎनिसिद अवनकुरितु दक्षिणद कुरुहूर् नगरदल्लिरुव शठगोपनॆम्ब दासनाद नानु हाडिद साविरपद्यगळल्लि बहळदुःखदिन्द हाडिद ईहत्तु पद्यगळन्नु, अमगळल्लिरुव रसवन्नु अनु भविसि आनन्दिसुववरू, हागे अमगळन्नु आस्वादिसदॆये सुम्मने पठिसुववरू आद मूरु लोकगळल्लिरुव जनरु प्रेमदिन्द करगिहोगुवरु.” ऎन्दु फलश्रुति हाडुत्तारॆ, आऴ्वाररु. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 प्राणत्वाद् अद्भुतत्वाद् अपि च सु-विदितत्वेन भव्यत्व-योगाद्
@@ -102,7 +101,7 @@ Will surely thaw down, however hard-hearted they might be.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशके गाथा हृदय-लग्ना भवति चेत्, [[स्युर्धृति|के वा[^5_11_0_1] स्युर् धृतिं]] न विन्देयुर् इत्य् आह ।
 
@@ -110,7 +109,7 @@ Will surely thaw down, however hard-hearted they might be.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[P438]]  
 आनन्दं प्राप्य सर्वत्र प्रवृद्धम् - सर्वत्र प्रवृद्धम् आनन्दं प्राप्य लोके सर्वत्र प्रवहन्तीं निरतिशयां प्रीति प्राप्तः । अनेककल्पं स्वस्य गुणं स्तोतुम् - कालतत्त्व-स्थिति-पर्यन्तं गुणानां स्तुतये । स्वस्य कृपां कृतवन्तम् - संसारिष्व् अन्यतमस्यापि, अज्ञान-निवृत्ति-मत्यानन्दं प्रसादितवान् । मायिनम् - संसारिणां मध्ये मय्य् एकस्मिन्नेव विशेषकटाक्षं कृतवन्तम् आश्चर्य-भूतम् । अथवा, [ आनन्दं प्राप्य सर्वत्र प्रवृद्धम् - स्वस्य गुणं स्तोतुम् - अनेककल्पम् - स्तोतुं स्वस्य कृपां कृतवन्तं मायिनम् ] अनुभवितॄणां निरतिशयानन्दस्योत्पादकान् सर्वत्राविशेषेण व्याप्ति कर्तुं विस्तृतान् स्वस्य कल्याण-गुणान् कालतत्त्व-पर्यन्तं यथा ऽहम् अनुभवेयं तथा ऽकरोद् इति वा । अयं "गुण-ज्ञानेन धृतिं प्राप्तः" इत्य् उच्यते, "स्वस्य गुणं स्तोतुं स्वस्य कृपां कृतवन्तम्" इत्य् उक्तम् एतद् आदाय किल । नित्यसूरिणाम् अनुभवं स्वस्य तत्तुल्य-प्राप्तिं चानुसन्धायावासीदत्; सर्वदा तुल्यतया प्राप्ति विना स्थितानां संसारिणां प्रकारे दृष्टे, अयं क्लेश एव लाभो ऽभासत । "शठकोपोक्ते" इति परोक्षनिर्देशेन, "स्वस्य कृपां कृतवन्तम्" इत्य् अभिधानम् उचितं किल; [["वाल्मीकिर्भगवानृषि[^5_11_1]' रितिवत्"|"वाल्मीकिर् भगवान् ऋषिः"[^5_11_1] (रा॰ बा॰ ४.१) इतिवत्]] । नवभिर् एकस्य - "पूर्वम् - नवसु गाथासु विद्यमानं व्यसनं सुखम्" इति वक्तुं योग्यं स्यात् तथा व्यसनम् अधिकं यत्र तादृश्या दशम्या गाथया युक्तम् इदम् । स्मारक-पदार्थैर् जीवनाशया सह क्लेशानुभवो यत्र तादृशीभिर् नवभिर् गाथाभिः सह, जीवने आशा यत्र छिन्ना तस्या एकस्या गाथायाः । त्रयो लोकाश् च द्रवेयुः - [[के वार स्युर्धृतिं|के वा[^5_11_2] स्युर् धृतिं]] न विन्देयुः । ममार्तनादेन लोको मा नश्यत्त्व् इत्य् उक्तवतः, पश्चाद् अपि लौकिकानां शैथिल्यम् एव फलितम् । सर्वत्र प्रवृद्धम् आनन्दं प्राप्यानेककल्पं स्वस्य गुणं स्तोतुम् - सुन्दरकुरुकापुरीशठकोपस्य स्वस्य कृपां कृतवन्तं मायिनम् - उक्ते सहस्रे एतस्य नवभिर् एकस्य त्रयो लोकाश् च द्रवेयुः ॥ ११ ॥
@@ -120,7 +119,7 @@ Will surely thaw down, however hard-hearted they might be.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 
@@ -134,7 +133,7 @@ Will surely thaw down, however hard-hearted they might be.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, यह बता रहे हैं कि इस दशक में दशवीं गाथा यदि हृदय में लग जाये तो कोई भी धर्य नहीं रख सकेंगे ।
 
@@ -207,5 +206,77 @@ Will surely thaw down, however hard-hearted they might be.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It may be recalled that, in the end song of VI-8 also, the benefit accrued by dint of chanting that decad was said to be the acquisition of the rare virtue of melting tenderness of heart, making it thaw down like the minute sands in water springs. It is indeed the Lord’s grace galore that enables His devotees to sing His inexhaustible glory for aḷl time. Even among these ten songs, the tenth stands on a special footing and is of unique grandeur. That is why the text of this song refers to the ten stanzas, in this decad, as the sum of nine and one, bringing out the grandeur of one stanza *vis-a-vis* the other nine. In the first nine songs, we saw the Nāyakī struggling to sustain herself through her association with things and creatures bearing the Lord’s likeness, while in the tenth, she felt as though life was extinct and what remained was the mere body, ready to fall off.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Whosoever understands the goodness in this decad, will not be able to sustain”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inbam thalaippeydhu – causing joy  
+engum thazhaiththa – spread everywhere  
+than pugazh – his glorious qualities  
+pal Uzhikku – forever  
+Eththa – to praise  
+thanakku – for AzhwAr  
+aruL seydha – showered infinite grace  
+mAyanai – amazing lord  
+then – organised  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan sol – mercifully spoken by AzhwAr  
+AyiraththuL – among thousand pAsurams  
+ivai onbadhOdu onRukku – for the first nine pAsurams filled with one level of sorrow and the tenth pAsuram which is filled with greater level of sorrow  
+mU ulagum – three worlds  
+urugum – will become fluid due to the love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr, the leader of AzhwArthirunagari, was showered with the amazing lord’s infinite grace, to praise forever, his glorious qualities which are spread everywhere causing joy; the three worlds will become fluid due to the love in this decad, among the thousand pAsurams, where the first nine pAsurams are filled with one level of sorrow and the tenth pAsuram is filled with greater level of sorrow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inbam thalaippeydhu engum thazhaiththa* – *engum thazhaiththa inbam thalaippeydhu* – Having unlimited love which is spread all over the world.
+- *pal Uzhikkuth than pugazh Eththa* – To praise his qualities forever.
+- *thanakku aruL seydha* – For AzhwAr who was one among the samsAris \[worldly people\], bestowing “*mayarvaRa madhinalam*” (blemishless knowledge and devotion).
+- *mAyanai* – The amazing lord who specially blessed only me among all of the samsAris.
+- *inbam thalaippeydhu engum thazhaiththa – than pugazh Eththa – pal Uzhikku – thanakkaruL seydha mAyanai –* Alternative explanation – He made me enjoy forever his auspicious qualities which are spread everywhere and which give infinite joy to those who enjoy them. It is said that AzhwAr sustained himself with this “*than pugazh Eththa thanakkaruL seydha*” only. AzhwAr considered the experience of nithyasUris and his own similarity with them in attaining the goal, and became anguished; but looking at samsAris who have lost this opportunity forever, he consoled himself saying “even this anguish is as good as the ultimate result”. As AzhwAr speaks about himself in third person as in “*satakOpan sol*“, he could address himself as “*thanakku aruL seydha*” (emperumAn who blessed AzhwAr) \[instead of *enakku aruL seydha*\]; this is similar to what is said \[by vAlmIki bhagavAn himself\] in SrI rAmAyaNam “*vAlmIki bhagavAn rishi:*” (Sage vAlmIki bhagavAn).
+- *onbadhOdu onRukkum* – This decad where the first nine pAsurams which are considered to be filled with sorrow, appear to be filled with joy in comparison to the tenth pAsuram which is filled with great sorrow. In the first nine pAsurams, AzhwAr felt great anguish while being alive, due to being reminded by the entities which are similar to emperumAn; but in the tenth pAsuram, he lost all interest in living itself.
+- *mU ulagum urugumE* – No one will be able to sustain. After AzhwAr said “this world should not be destroyed hearing my cry”, the residents of this world ended up breaking down \[seeing his anguish\].
+</details>
 </details>
 </details>

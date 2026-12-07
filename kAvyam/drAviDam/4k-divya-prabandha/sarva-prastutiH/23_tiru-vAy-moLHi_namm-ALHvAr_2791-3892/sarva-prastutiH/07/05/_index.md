@@ -1,10 +1,9 @@
 +++
 title = "+०५ कर्पार् इरामपिरानैयल्लाल्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 प्रिय-विजय-कथायाम् एतद्-अर्थे स्वम् एवं
@@ -13,7 +12,7 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 अपवरक-हिरण्याज्ञातृतां चास्य वक्ति ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - मन्दाक्रान्ता
 </details>
@@ -38,7 +37,7 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 पूर्वस्मिन् दशके - स्वामिनो विजयादीन्य् अन्वभवत्; तान्याश् आश्रितार्थानि किल भवन्ति, "तस्मिन् स्वात्मानम् एतदर्थं कुर्वति सति एते बाह्यविषयेष्व् अन्यपरा भवन्ति किलेति" विस्मितो भवति । "[[यस्वास्नी|यस्यास्मी]] (यजुषि ३७) ति" - यस्यैकस्य [[सतामारभ्य र|सत्ताम् आरभ्य]] तस्यैवायं भवति, स स्वयम् उत्पत्तिम् आरभ्यैतदर्थं कृत्वा[^5_0_3] स्थापयति किल । रक्षणस्यैकान्तेषु जन्मस्वागत्योत्पत्तिप्रकारम्, स्वस्वरूप-रूप-गुणादीनां सर्वेषामन्यार्थत्वापादन-प्रकारं [[तन्निदान कृपैकनिरूपकत्वेनावस्थिति प्रकार|तन्निदान-कृपैकनिरूपकत्वेनावस्थिति-प्रकारं]], कृपा-कार्याणि चेष्टितानि चानुसन्धाय, "अपवरके हिरण्यनिधि निधायोपरि संचरन्तो यथा न द्रक्ष्यन्ति" इत्युक्त-प्रकारेण - अजिरे, हिरण्यनिधि [[खनित्या|खनित्वा]] स्थापितम् तम् अजानन्त उपरि संचरन्तः सञ्जात-श्वयथु-पादा इव, अस्यां सम्पदि[^5_0_4] [[स्वार्थ|स्वार्थे]] तिष्ठन्त्यां संसारिणो बहिर् एव काल-क्षेपं कुर्वन्तीति विस्मितो भवति ।
 
@@ -55,7 +54,7 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में, श्रीशठकोपसूरि ने भगवान् के विजयादि चरित्रोंका अनुसन्धान किया, अब इस दशक में प्रभु के कतिपय अन्य चरित्रों का अनुसन्धान करते हैं; तथा 'भगवान् के द्वारा स्वयं को व इन सब चरित्रों को संसारि चेतनोंके हित के लिये ही करने पर भी ये लोग, बाह्य विषय में ही आसक्त रहते हैं' यह विचार कर विस्मित होते हैं । जैसे अपने आंगन में गड़े हुए सुवर्णादि-निधि के ऊपर चलते हुए भी उसे नहीं देख पाते हैं, उसी प्रकार ईश्वररूपी यह सम्पति अपने निमित्त विद्यमान रहने पर भी उसे न जानकर ये संसारि चेतन, बाह्य विषयों में ही व्यर्थ समय बिताते हैं; यह विचार करते हुए प्रस्तुत दशक का गान कर रहें हैं ।
 
@@ -65,5 +64,50 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The Āḻvār, who revelled in the last decad, recounting some of the Lord’s glorious deeds, cites some more achievements of the Lord’s glorious deeds, cites some more achievements of the Lord in this decad, much to his own delectation. At the same time, he could not help wondering how the worldlings, whose birthright it is to share this enjoyment, kept aloof and he even felt vexed with them for their callous indifference. What a pity! Oblivious of the huge treasure of gold, buried within inches right in the centre courtyard of their houses, these folks struggle elsewhere with swollen feet in search of fleeting wealth of no consequence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fifth decad – previously AzhwAr meditated upon the great power of sarvESvaran who has many victories, and determined that he is the only one capable of eliminating the hurdles; to reveal the principle “there is no protector other than him”, and highlights the following aspects:
+
+1.  his ability to grant the ultimate results, just with his own will 2.  his protection, along with eliminating the hurdles 3.  his liberation of SiSupAla 4.  his engagement in creation 5.  the history of SrI varAha 6.  his ability to be the seeker for the sake of his followers 7.  his protection of mArkaNdEya 8.  his killing of hiraNya as a favour for his followers 9.  his eliminating of the enemies of pANdavas 10. his eliminating of samsAra (bondage)
+
+Meditating upon these aspects, AzhwAr says that it is agreeable to all that emperumAn with such qualities and having distinguished incarnations which reveal his ultimate simplicity, is the only refuge for one’s removal of unfavourable aspects and attaining of favourable aspects.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr enjoyed emperumAn’s victories; these are for the sake of the followers. AzhwAr becomes amused thinking “while emperumAn is presenting himself for the people \[of this world\], these people are still attached to other matters”. As said in yajur brAhmaNam 3.7 “*yasyAsmi na thamantharEmi*” (For whomsoever I am a servitor, I will not leave him and go to anyone else), the one whose presence sustains everyone, he presents himself to everyone starting from the time of his birth. Meditating upon emperumAn incarnating in many births for the protection of everyone, his act of placing his svarUpa (true nature), rUpa (form), guNa (qualities) etc for the sake of others, his being the embodiment of the compassion which is the cause for aforementioned aspects, and the acts resulting out of that compassion, AzhwAr becomes amused at  these samsAris (materialistic people) who, while having this great treasure (emperumAn), are seeking worldly wealth similar to what is said in “*apavarakE hiraNya nidhim nidhAya upari sancharanthO yathA na dhrakshayanthi*“; while there is treasure buried underneath the centre of the home, walking over it several times to acquire knee pain, without knowing the presence of such treasure.
+
+It was said that, kUraththAzhwAn, once explained this whole decad in the context of SrI rAmAvathAram. The reason for that is, as said in “one among thousand” and “a small pit in the ocean”, each avathAram has a few qualities from the many wonderful qualities of perumAL (SrI rAma). After meditating upon SrI rAma’s life as said in thiruvAimozhi 7.3.7 “*pEr eyil sUzh kadal then ilangai seRRa pirAn*” and thiruvAimozhi 7.4.7 “*mARu niraiththu iraikkum sarangaL*“, which were previously mentioned, through this, other avathArams of emperumAn are thought about. Even those who are immersed in other avathArams, will praise SrI rAma as in thiruppAvai 12 “*manaththukku iniyAnai*” (one who is pleasing to the mind), when they incidentally think about him.
+
+siRiyAththAn knowing well “bhattar is partial towards SrI rAmAvathAram”, and desiring to find out how bhattar would mercifully clarify his doubt, asked bhattar “While perumAL has all good qualities, he does not have the nIrmai (saulabhyam, being easily approachable) of krishNa who went as a messenger with the message tied to his neck when the pANdavas said ‘you go as a messenger on our behalf “; bhattar mercifully explained “it is not like that; he did not go as a messenger since no one requested him to do so \[had anyone asked him to do that, he would have done that too\]”. There was no other emperor \[superior to SrI rAma, at that time\]. Since he was born in the dynasty of emperors, there was no one who could ask him to do that. One who could give up his throne and walk to the forest with matted hair, would not have refused to be a messenger too. Now, siRiyAththAn asks again “One may go to the forest; but isn’t it more difficult to enter the assembly of dhuryOdhana?” mahAbhAratham udhyOga parvam 95 ‘*yathra sUktham dhuruktham vA samam syAn madhusUdhana’* (vidhura says – Oh madhusUdhana! Where good words and bad words have no difference, learned person will not speak there).  He entered the assembly of dhuryOdhana which did not understand the difference between krishNa’s firm statement “you should at least give five towns to pANdavas” and dhuryOdhana’s reply “I will not give them even the land required to place a small pin”. bhattar says – As SrI rAma realised the greatness of thiruvadi (hanuman) for going as a messenger, he himself went as a messenger in krishNAvathAram as said in periya thirumozhi 2.2.3 “*pinnOr thUdhu Adhi mannarkkAgip peru nilaththAr innAr thUdhan ena ninRAn*” (SrI rAma, subsequently in krishNAvathAram, went as a messenger for the pANdavas, to be wondered by the people of the world “emperumAn has lowered himself to be called as the messenger for pANdavas”).
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

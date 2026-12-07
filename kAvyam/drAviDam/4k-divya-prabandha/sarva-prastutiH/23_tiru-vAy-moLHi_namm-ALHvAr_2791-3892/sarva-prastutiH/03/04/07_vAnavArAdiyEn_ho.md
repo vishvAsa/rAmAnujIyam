@@ -1,7 +1,6 @@
 +++
 title = "०७ वानवारादियॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५२ - ०७</summary>
 
 वाऩवर् आदि ऎऩ्को।  
@@ -38,7 +37,7 @@ Should I say you, colored like a bright sapphire, are faultless moksha?
 मेलणलोकदवर ऒडॆय ऎन्नले, आ देवतॆगळु आश्रयिसुव देवरु ऎन्नले, आ देवतॆगळु अनुभविसि आनन्दिसुव वस्तु ऎन्नले, आ देवतॆगळ सर्वस्व ऎन्नले, याव बगॆय कॊरतॆयू इल्लद सौन्दर्य मत्तु सम्पत्तु ऎन्नले, शाश्वतवाद \(नाशविल्लद\) स्वर्ग \(परमपद\) ऎन्नले, शाश्वतवाद मोक्ष ऎन्नले दिव्यकान्तियिन्द बॆळगुव माणिक्यद बण्णदवनन्ने.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गीर्वाणादिर् इति ब्रुवाणि किमु तं किं देव-देवं सुरा-
 नन्दास्वाद इति ब्रुवाणि दिविषत्-सर्व-स्व-भूतेति वा ।
@@ -48,8 +47,10 @@ Should I say you, colored like a bright sapphire, are faultless moksha?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-चतुर्थ दशक.  
-देवानामपि मूलमेव किमिमं तेषां च पूज्यं ब्रुवे ? किं तेषामपि भोगमेव च फलं? तेषां च किं रक्षणम? किं वैश्वरमनश्वरु च कलये ? किं स्वर्गलोकु स्थिरं ? नित्यासङ्कुचितं च मोक्षमथवा माणिक्यवर्णं ब्रुवे ? ॥
+देवानाम् अपि मूलम् एव किम् इमं तेषां च पूज्यं ब्रुवे ?  
+किं तेषाम् अपि भोगम् एव च फलं ? तेषां च किं [[रक्षणम?|रक्षणम् ?]]  
+किं [[वैश्वरमनश्वरं|वैश्वर्यम् अनश्वरं]] च कलये ? किं [[स्वर्गलोकु|स्वर्ग-लोकं]] स्थिरं ?  
+नित्यासङ्कुचितं च मोक्षम् अथवा माणिक्य-वर्णं ब्रुवे ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -188,9 +189,11 @@ Of *Suvarkkam* (Svarga) or *mōkkam* (mokṣa), the bliss eternal?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र ऒळ-प्रकाशवुळ्ळ, मणि-माणिक्यदन्तॆ इरुव, वण्ण-दिव्य मङ्गळविग्रहवुळ्ळवनन्नु, वानव‌-देवतॆगळिगॆ, आदियॆल्लॊ-कारण भूतनॆन्नलो, वानवर् आ देवतॆगळिगॆ दॆय्दमॆल्लॊ-आराध्यवाद दैववॆन्न लो, वानवर् अवरिगॆ, पोकमॆनॆ - (आराधनफलवाद) भोगवॆन्नलो, वानव‌-आ देवतॆगळ, मुख मॆस्कॊ-सर्वविध रक्षणवॆन्न लो, ऊनमिल्-नाशविल्लद, शॆल्वमॆल्लॊ-ऐश्वरवन्न लो, ऊनमिल्-कानस्थायियाद, शुवर्‌क्क मॆन्यू - स्वर्गवॆन्नलो, ऊनमिल्-नित्यासङ्कुचितवाद, मोक्कमॆनॆ-मोक्षानन्नवॆन्नलो (एनॆन्दु वर्णिसलि ?)
+**[[प्र|प्र॥]]** ऒळ - प्रकाशवुळ्ळ, मणि - माणिक्यदन्तॆ इरुव, वण्ण - दिव्य-मङ्गळ-विग्रहवुळ्ळवनन्नु, वानव‌ - देवतॆगळिगॆ, आदियॆल्लॊ - कारण-भूतनॆन्नलो, वानवर् - आ देवतॆगळिगॆ, दॆय्दमॆल्लॊ - आराध्यवाद दैववॆन्नलो, वानवर् - अवरिगॆ, पोकमॆनॆ - (आराधन-फलवाद) भोगवॆन्नलो, वानव‌ - आ देवतॆगळ, मुखमॆस्कॊ - सर्व-विध-रक्षणवॆन्नलो, ऊनमिल् - नाशविल्लद, शॆल्वमॆल्लॊ - ऐश्वर्यवन्नलो, ऊनमिल् - [[कानस्थायियाद|कल्पान्त-स्थायियाद]], शुवर्‌क्क मॆन्यू - स्वर्गवॆन्नलो, ऊनमिल् - नित्यासङ्कुचितवाद, [[मोक्कमॆनॆ-मोक्षानन्नवॆन्नलो|मोक्कमॆन्नो - मोक्षानन्दवॆन्नलो]] ? (एनॆन्दु वर्णिसलि ?)
 
-ता ॥ (ऐश्वय्यादिभोगवू स्वर्गवू मोक्षवू अवन विभूति रूपवॆन्दु हेळुत्तारॆ) दिव्य माणिक्य वर्णनाद नन्न स्वामियन्नु देवतॆगळिगॆ कारणभूतनॆन्नलो, देवतॆगळिगॆ आराध्यनॆन्नलो, अवर आराधनफलवाद भोगवॆन्नलो, अवर सर्वविध रक्षणवॆन्न लो, अन श्वरवाद ऐश्वरवॆन्नलो, कल्पान स्थायियाद स्वर्गवॆन्नलो, नित्या सङ्कुचितवाद मोक्षवॆन्नलो-एनॆन्दु वर्णिसलि ? (इवुगळिगॆल्ला आत्मभूतनु अवने ऎन्दु भाववु.)
+[[P273]]
+
+**ता॥** ([[ऐश्वय्यादिभोगवू|ऐश्वर्यादि-भोगवू]] स्वर्गवू मोक्षवू अवन विभूति-रूपवॆन्दु हेळुत्तारॆ.) दिव्य-माणिक्य-वर्णनाद नन्न स्वामियन्नु देवतॆगळिगॆ कारण-भूतनॆन्नलो, देवतॆगळिगॆ आराध्यनॆन्नलो, अवर आराधन-फलवाद भोगवॆन्नलो, अवर सर्व-विध-रक्षणवॆन्नलो, अनश्वरवाद ऐश्वर्यवॆन्नलो, [[कल्पान स्थायियाद|कल्पान्त-स्थायियाद]] स्वर्गवॆन्नलो, [[नित्या सङ्कुचितवाद|नित्यासङ्कुचितवाद]] मोक्षवॆन्नलो - एनॆन्दु वर्णिसलि ? (इवुगळिगॆल्ला आत्म-भूतनु अवने ऎन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -200,5 +203,82 @@ Of *Suvarkkam* (Svarga) or *mōkkam* (mokṣa), the bliss eternal?
 \(ii\) *Bliss eternal*: Heaven, the Eternal Land, with its perennial scope for eternal service unto the Lord, as distinguished from the ‘Kaivalya’ type of Mokṣa or emancipation where the liberated (dis-embodied) Soul denies itself the bliss of Divine Service and gets lost in self-enjoyment.
 
 \(iii\) While the pleasures of Svarga too, are of a limited tenure at the end of which the individual is hurled down to the Earth, the Lord is referred to in this context, as the everlasting pleasure, not time-bound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr speaks about emperumAn being the owner of purushArthams (goals) such as aiSwaryam etc.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains bhagavAn‘s wealth of worldly enjoyment and liberation.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oLi – radiant  
+maNi – like a ruby  
+vaNNanai – having form  
+vAnavar – dhEvas (who are engaged in enjoyment)  
+Adhi – creator  
+vAnavar – their  
+dheyvam – worshippable god  
+vAnavar – their  
+bOgam – enjoyment (which is the result of their worship)  
+vAnavar – their  
+muRRum – all types of protection  
+Unamil – perennial  
+selvam – wealth  
+Unamil – that which lasts till the end of world  
+suvarggam – heavenly abode  
+Unamil – vast (unlike kaivalyam which is limited)  
+mOkkam – blissful mOksham (liberation)  
+enkO – should I say/call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What should I call that emperumAn who has a radiant ruby like form? Should I call him the creator of dhEvas (who are engaged in enjoyment)? Should I call him their worshippable god? Should I call him their enjoyment (which is the result of their worship)? Should I call him their all types of protection? Should I call him the perennial wealth? Should I call him the heavenly abode which lasts till the end of world? Should I call him the vast (unlike kaivalyam which is limited) blissful mOksham (liberation)? Some explain vAnavar as nithyasUris also.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAnavar Adhi enkO* – In previous pAsuram, “*vAnavar Adhi*” was explained as creator of brahmA et al; here it is explained as the controller of nithyasUris (eternally free souls of paramapadham) and bhagavAn being the cause of their existence etc. While the words are same, why is it explained differently in the two pAsurams? For brahmA et al, he helps them during their creation and subsequently lets them go and do their activities; but for nithyasUris, as said in thiruvAimozhi 6.7.1 “*ellAm kaNNan*” (everything is krishNa), he remains everything for them. They too consider krishNa as everything as said in SrI bhagavath gIthA 7.19 “*vAsudhEvassarvam*” (vAsudhEva is everything).
+- *vAnavar Adhi enkO* – Should I call him the saththAhEthu (cause for the existence) of nithyasUris? What does it mean to be the cause for their existence? Are they not eternal already? Whether they are eternal or not, it is only his eternal desire that makes them eternal; if that desire changes, even those nithyasUris’ eternity will be lost. As said in nAnmugan thiruvanthAdhi 38 “*eththEvar vAlAttum evvARu seygaiyum appodhu ozhiyum*” (any dhEva’s pride or existence will be destroyed when he ignores them), if he changes his desire, then their existence will also be in jeopardy.
+- *vAnavar dheyvam enkO* – Should I call him as the refuge for them?
+- *vAnavar bOgam enkO* – Should I call him as \[as in thiruvAimozhi 6.7.1\] “*uNNum sORu parugunIr thinnum veRRilai ellAm \[Anavan\]*” (one who is food (which gives nutrition), water (which sustains) and betel leaves (which give enjoyment))?
+- *vAnavar muRRum enkO* – Is he everything that are not identified here so far, for them?
+- *Unamil selvam enkO* – Should I call him as perennial wealth instead of temporary wealth which disappears after a while?
+- *Unamil suvarggam enkO* – Should I call him as eternal heavenly abode unlike the worldly heaven where a person will be kicked out once his accumulated pious karma is exhausted? Are these defective heaven etc also not his wealth? Why is he specifically spelling out real heaven that has no defects here? It is similar to krishNa specifically highlighting in SrI bhagavath gIthA 10.41 “*SrImadhUrjithamEva vA*” (anything that is auspicious, they are a miniscule part of my radiance).
+- *Unamil mOkkam enkO* – Should I call him as parama purushArtha lakshaNa mOksham (ultimate liberation of engaging in loving devotional service in paramapadham) which is going upto the prakAri (bhagavAn – entity) instead of stopping at AthmAnubhavam (enjoying oneself) which is at the level of prakAram (jIvAthmA – attribute, aspect)?
+- *oLi maNivaNNanaiyE* – The aforementioned aspects look similar to the distinguished form of bhagavAn.
+</details>
 </details>
 </details>

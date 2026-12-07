@@ -1,7 +1,6 @@
 +++
 title = "११ मादवन् पाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५६ - ११</summary>
 
 मादवऩ् पाल्सड कोबऩ्  
@@ -32,7 +31,7 @@ they will not be born again on this earth:
 लक्ष्मीनाथनन्नु कुरितु शठगोपनु कॆट्टद्दू कॆलसक्कॆ बारद्दू इल्लदन्तॆ हेळिद तप्पु \(नाश\)विल्लद ऒन्दु साविरदल्लि ई हत्तन्नु अरितुकॊळ्ळबल्लवरु \(मत्तॆ\) हुट्टुवुदे इल्लदवरागुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शठारिणा ऽवद्य-युगो+++(=??)+++ विहीनं  
 रमा-धवं **प्रत्युदिते** सहस्रे ।  
@@ -42,10 +41,10 @@ they will not be born again on this earth:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-श्रीमाधवस्तुतिपरं किल दोषहीनं साहस्रमाह शुभमेव शठारिसूरिः । तत्रापि दिव्यदशकं तदिदं तु भक्तया ये ये पठन्ति ननु ते भवबन्धमुक्ताः ॥  
-:0:  
-प्रथमशतकम् ।  
-प्रथमशतके
+श्री-माधव-स्तुति-परं किल [[दोष नं|दोष-हीनं]]  
+[[साहसमाह|साहस्रम् आह]] शुभम् एव [[शारिसरिः|शठारि-सूरिः]] ।  
+तत्रापि दिव्य-दशकं [[तदिय तु भक्ता,|तद् इदं तु भक्त्या]]  
+ये ये [[पठ|पठन्ति]] ननु ते भव-बन्ध-मुक्ताः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -218,7 +217,7 @@ Adoring Mātavaṉ as One above the twin faults
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:11. Those who learns and practices this decade will not get rebirth**
 
@@ -309,26 +308,107 @@ The Saint [[Maṇavālamāmuni|Maṇavāḷamāmuni]], by realizing the spiritua
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ शकोर्प-श्रीशतारि मुनिवररु, माधवपाल-श्रीयः पति याद सर्वॆश्वरनल्लि, तीदु तन्न परत्ववन्नु नोडि उदासीननागि दूर 
-72 
-प्रथम शतक, 
-निल्लोणवॆम्ब दोषवू, अवन आश्रितर दोषगळ०नोडि अवरन्नु कै बिडोणवॆम्ब न्यूनतॆयू (वैर्यवू), इ-इल्लदन्तॆ, उरैत- हेळिद, एदम् इल् स्टोव्याकरणादि दोषगळिल्लद, आरत्तु- सहस्र पद्यमालॆयॊळु, इप्पत्तु - ई हत्तु पद्यगळन्नु, ओदवल्लार्- गुरूपदेशदिन्द कलितु पतनमाडुववरु, वार्- सर्जन्मविल्लदव 
-रागुत्तारॆ मोक्षं पडॆयुत्तारॆ).
+प्र॥ शकोर्प-[[श्रीशतारि मुनिवररु|श्रीशठारिमुनिवररु]], माधवपाल-[[श्रीयः पति याद|श्रियःपतियाद]] [[सर्वॆश्वरनल्लि|सर्वेश्वरनल्लि]], तीदु तन्न परत्ववन्नु नोडि उदासीननागि दूर [[P72]] निल्लोणवॆम्ब दोषवू, अवन आश्रितर [[दोषगळ०नोडि|दोषगळन्नु नोडि]] अवरन्नु कैबिडोणवॆम्ब न्यूनतॆयू [[(वैर्यवू)|??]], इ-इल्लदन्तॆ, उरैत- हेळिद, एदम् इल् [[स्टोव्याकरणादि|छन्दोव्याकरणादि]] दोषगळिल्लद, आरत्तु- सहस्रपद्यमालॆयॊळु, इप्पत्तु - ई हत्तु पद्यगळन्नु, ओदवल्लार्- गुरूपदेशदिन्द कलितु [[पतनमाडुववरु|पठनमाडुववरु]], वार्- [[सर्जन्मविल्लदव रागुत्तारॆ|पुनर्जन्मविल्लदवरागुत्तारॆ]] [[मोक्षं पडॆयुत्तारॆ).|(मोक्षं पडॆयुत्तारॆ).]]
 
-ता॥ श्रियःपतियाद भगवन्ननल्लि यावदोषवू इल्लदन्तॆ अवन कल्याणगुणगळन्ने सङ्कीर्तनमाडलु श्रीशरारि सुनिवररु रचिसिरुव सहस्रगाधात्मक प्रबन्मदॊळु ई दरकवन्नु गुरुमुखदिन्द कलितु अभ्यसिसुववरु पुनर्जन्मविल्लदॆ नो साम्राज्यवं पडॆयुवरॆन्दु तात्पय्य, 
-(Berto.)- 
-दासोपु देशसमया कलापर्क- द्रव्यादिना न नियमः पुरुषोत्तमस्य । भक्तिः परं बहुमता तत एन सो७यं स्वाराध इत्युपदिदेश मुनिस्सु सष्टे ॥ 
-( द्र-उ ता-र } 
-अक्रीत्सॆरर्च्यभावादनिय विविधाभ्यर्चनाद तुष्क प्रह्वावर्जैशभावात्‌स्वविषयनियतॆ स्वादरा स्वादुभून्या। पादासक्त प्रसकृदुपसदनॆ मोक्ष ण सौख्या‌ 
-क्षिप्रक्षिप्रान्तत्वात् सुकरभजनतां माधवस्याज्यदत्त ॥ 
-षष्ठ दशक. 
-(ई षष्टदशकद सारांश.) 
-78 
-ई दशकदल्लि, भगवान भजनक्कॆ देशसमयाङ्ग कलाप कर्तृ द्रव्यादि नियमविल्ल; नीवु सुलभवाद तीर्थ पुष्प धूपादिगळन्नु भक्ति यॊडनॆ समर्पिसिदरॆ साकु. हीगॆ अनन्य प्रयोजनरागि नीवु अवनन्ने आराधिसिदरॆ लक्ष्मीसमेतनाद अवनु तन्न सौलभ्यादि गुणगळिन्द निम्म सकल पापगळन्नू ध्वंस माडि निमगॆ निरतिश यानवन्नु कॊट्टु रक्षिसु वनु ऎन्दु श्री शता‌युनिवररु तम्म कारुण्यदिन्द चेतनरिगॆ उपदेशिसिरुत्तारॆ.
+ता॥ श्रियःपतियाद [[भगवन्ननल्लि|भगवन्तनल्लि]] याव दोषवू इल्लदन्तॆ अवन कल्याणगुणगळन्ने सङ्कीर्तनमाडलु [[श्रीशरारि सुनिवररु|श्रीशठारिमुनिवररु]] रचिसिरुव [[सहस्रगाधात्मक प्रबन्मदॊळु|सहस्रगाथात्मकप्रबन्धदॊळु]] ई [[दरकवन्नु|दशकवन्नु]] गुरुमुखदिन्द कलितु अभ्यसिसुववरु पुनर्जन्मविल्लदॆ [[नो साम्राज्यवं|मोक्षसाम्राज्यवं]] पडॆयुवरॆन्दु [[तात्पय्य,|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It might be apprehended that the Lord is open to the twin faults of (1) Keeping Himself aloof from us with an air of indifference because of His exaltation, and (2) abandoning us, looking to our truck-loads of vices. The Āḻvār avers, in this decad, that the Lord is above these faults, thereby emphasising His easy worshippability.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr mercifully highlights the result for those who learn this decad.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the result of this decad as elimination of birth (in this material realm).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the end, AzhwAr says that those who learn this decad will not be born in this samsAram where it is an up-hill task to experience bhagavAn.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says that those who are capable of practicing (the principles explained in) this decad will not be born in samsAram (material realm).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+satakOpan – nammAzhwAr  
+mAdhavan pAl – towards sarvEsvaran srIman nArAyaNan  
+thIdhu – defect (of hesitating on seeing his own greatness)  
+avam – defect (of failing the devotees seeing their faults)  
+inRi – not having  
+uraiththa – told  
+Edham – defects (of poetic structure etc)  
+il – not having  
+Ayiraththu – among the 1000 pAsurams  
+ippaththu – this decad (which explains the easily worshipable nature of emperumAn)  
+Odha vallAr – those who are capable of learning/reciting (through an AchAryan)  
+piRavAr – won’t be born (in this samsAram)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad is explained by AzhwAr in the pristine manner (without any defect) about emperumAn who does not have the defects of hesitating (to bless the devotees)  on seeing his own greatness and failing them on seeing their faults. Those who can learn this decad among the thousand pAsurams from thiruvAimozhi will not be born in material realm.
+
+\[thIdhu, avam, Edham are all synonyms for defect\] These are also explained as: thIdhu – defect in emperumAn who consumes \[enjoys\] these pAsurams, avam – defect in the compiler of these pAsurams, Edham – defect in the pAsurams. None of these exists.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *piRavAr* – This samsAram is such that we have to say “approaching emperumAn is easy” like “serving one’s mother is nice”.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAdhavan* … – While thIdhu, avam and Edham are explained by some AchAryas in the context of prathipAdhyan (object of the pAsurams), vakthA (speaker of the pAsurams) and prabandham (pAsurams) respectively, bhattar explained it differently. “*Edhamil Ayiram*” (faultless 1000) itself is sufficient to explain that there is no defect in all three – pramEyam, pramAtha and pramANam. So, what is the purpose of thIdhu and avam? It is based on “satakOpan mAdhavanpAl thIdhu avam inRi uraiththa” (satakOpan recited these pAsurams explaining that bhagavAn does not have thIdhu and avam). thIdhu – considering his own greatness of “I am the husband of srI mahAlakshmi” and staying away from his devotees; avam – Looking at the lowly nature – “The one who is surrendering unto me is nithya samsAri (who has been perpetually bound in this material realm)” and failing the devotee. These two defects are not present in emperumAn.
+- *piRavAr* – This samsAram is such that we have to say “approaching emperumAn is easy” like “being protected by mother is nice” \[i.e., even the most obvious principle is difficult to understand due to the high level of ignorance\]. Those who understand this decad, will give up the connection in this material realm and will enjoy bhagavAn in the assembly of nithyasUris (eternally free) and mukthas (liberated) who fully spend their time in experiencing bhagavAn only.
+
+Final summary from nampiLLai:
+
+- In the first pAsuram, AzhwAr says that for the one who approaches emperumAn, there is no specific restriction on the offerings.
+- In the second pAsuram, he says that there is no specific qualification required for the one who approaches emperumAn.
+- In the third pAsuram, he says that all his three faculties (mind, speech and body) are engaged in bhagavath vishayam.
+- In the fourth pAsuram, he says that such engagement in bhagavath vishayam became his activity always, like that of nithyasUris.
+- In the fifth pAsuram, he says that for those who approach emperumAn for emperumAn’s pleasure only, emperumAn becomes most enjoyable.
+- In the sixth pAsuram, he becomes angry at the materialistic persons saying “why they are missing out on this most-enjoyable emperumAn and running behind worldly pleasures?”.
+- In the seventh pAsuram,  he explains the activities for those who are fully existing for the pleasure of emperumAn.
+- In the eighth pAsuram, he  explains that bhagavAn himself will eliminate the hurdles which stop the result from being acquired.
+- In the ninth pAsuram, when a doubt is raised on him removing the obstacles, he says “Don’t just see his nature, see the nature of his divine consort”.
+- In the tenth pAsuram, when asked “How long will the divine couple take to remove the obstacles?”, he says “at once”.
+- Finally, he says that those who practice this decad will no longer be connected to the material realm after this life.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 6th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

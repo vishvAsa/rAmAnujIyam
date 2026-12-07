@@ -1,7 +1,6 @@
 +++
 title = "०५ पण्बुडै वेदम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०२ - ०५</summary>
 
 पण्बुडै वेदम् पयन्द परऩुक्कु,  
@@ -14,7 +13,7 @@ title = "०५ पण्बुडै वेदम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्वभाववद् वेदम् उपदिष्टवते परस्मै, मृत्-प्रचुर-भूमिम् [[उद्धतवते|उद्धृतवते]] वराहाय । स्वच्छ-जल-शयानाय मद्-देव-नायकाय मम चक्षुर्-आभरण-क-केशा त्यक्तवती विद्याम् ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ because she loves the highest god of gods
 अत्युत्तम ज्ञानकर्मगळन्नुळ्ळ वेदगळन्नु नीडि उपकरिसिद परमपुरुषनिगॆ, मण्णिनिन्द मुच्चिरुव भूमियन्नु हिडिदु उद्धरिसिद महावराहनिगॆ, तिळियाद नीरिन प्रवाहदल्लिपवडिसिरुव नम्म देवदेवनिगॆ, \(इतरर\) कण्णुगळन्नुआकर्षिसुवन्तॆ अलङ्करिसिरुव तलॆगूदलिन नन्न मगळु बडवादद्दु अवळ पातिव्रत्यवे \(श्रेष्ठज्ञानवे\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यथार्थ-वेदान् सृजते परस्मै
 मृत्स्ना-मय-क्ष्मोद्धृति-कृत्-किटीशे ।
@@ -102,13 +101,13 @@ The Śāstras have brought out the Lord's remarkable attention for His devotees�
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 वेद-प्रप्रधान-प्रभृतीन् उपकारान् कृतवते मम दुहिता ज्ञानं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वभाववद् वेदम् - ईश्वरं यथार्थत्वेन प्रकाशयत्-स्वभाव-वन्तं वेदम् । उपदिष्टवते - सुप्रबुद्ध-न्यायेन ब्रह्माणम् अध्यापितवते । परस्मै - "यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश् च प्रहिणोति तस्मै" (श्वे॰ उ॰ ६.१८) इत्य् उक्त-प्रकारेण - ब्रह्मणो वेद-चक्षुः-प्रदानेन वेदैक-समधिगम्यतया च सर्वस्मात् परस्मै । भ्रष्ट-ज्ञानानां ज्ञान-प्रदः स किलास्याः ज्ञानम् अनाशयत् । मृत्-प्रचुर-भूमिम् । [[उद्धतवते|उद्धृतवते]] वराहाय - भूमिम् आकाशं च अविशेषेण, स्व-मुखेन रक्षितवान् । अन्येषां स्व-रूप-सिद्धये स्वं विनाशयेत् । नाशाय स्वीकृतस्य शरीरस्य नीराजनं कर्तव्यं भवति । "मान-शून्य-वराहो [[भवनतेजः|भुवन-तेजः]][^55_6_5_3]" इत्य् उक्तं किल । मृत्-प्रचुरोक्तिः -- उद्धरणे प्रयासाधिक्य-सूचनाय । वराहाय -- अन्य-रक्षण-वन् न भवति मुख्यं रक्षणं किल इदं सर्वेषाम् आरोहणाय । "दंष्ट्रोपरि भूमिं धृतवान् स्वामी रात्रि-दिवसम् अध्याप्य माम् अनुष्ठान-[[पर्यवसायिनों|पर्यवसायिनीं]] कृत्वा दास्यं कारयित्वा स्वीकृतवान्" (भार॰) इत्य् एतत्-सदृशानां (श्वे॰ उ॰ ६.१८) ज्ञान-प्रदानं कृतवान् अस्याः ज्ञानं नाशितवान् । स्वच्छ-जल-शयानाय - स्वच्छ-जल-वान् एकार्णवः शयनं शय्या तस्य तस्मै । नष्टं जगत् सृष्ट्वा सृष्टानां चेतनानां ज्ञानं दातुं शयानाय । सत्ताम् आरभ्योत्पाद्य ज्ञान-प्रदः किल जातं ज्ञानम् आदत्ते । मद्-देव-नायकाय - [[ब्रह्मशादीनामप्युपकारकाय|ब्रह्मेशादीनाम् अप्य् उपकारकाय]] । "ईश्वरो ऽहम्" इत्य् अतिष्ठच् चेत् ज्ञान-नाशो न स्यात् । मम चक्षुर्-आभरण-क-केशा - पश्यतां नेत्राणां निरोधनात्, तद्-आभरण-क-केश-पाशा । तच् च तत्र लग्नं नेत्रं नाक्रष्टुं शक्यते । नेत्राणां विषयः उत्तमाङ्गं जातम् । त्यक्तवती विद्याम् - सर्वेषां ज्ञान-प्रदस्य स्वस्य अपि ज्ञान-प्रदायाः अस्याः किल ज्ञानं नष्टम् । "अभिज्ञा राजधर्माणां[^55_6_5_4]" विद्या - शास्त्रम् । तच् च - ज्ञानम् ॥ ५ ॥
 
@@ -118,7 +117,7 @@ The Śāstras have brought out the Lord's remarkable attention for His devotees�
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वेद प्रदान इत्यादि उपकार करने वाले सर्वेश्वर की आशा में, यह मेरी कुमारी, अपने ज्ञान को खो चुकी है; यह इस गाथा से कहा जा रहा है ।
 
@@ -171,5 +170,86 @@ The Śāstras have brought out the Lord's remarkable attention for His devotees�
 
 ता॥ वेदप्रकाशकनाद परमपुरुषनागियू, भूम्युद्वारवं माडिद वराहमूर्तियागियू, समुद्रशायियागियू इरुव देवाधिदेवनिगॆ नन्न दिव्यमालालङ्कृतॆयाद ई कनैयु तन्न ज्ञान वन्ने (बुद्धि कौशलवन्नॆ) सोतु इदाळॆ,70 
 षष्ठ शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her knowledge for emperumAn who did favours such as revealing vEdham”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paNbu – the noble quality of revealing bhagavAn’s svarUpam etc as is  
+udai – having  
+vEdham – vEdham  
+payandha – providing it to brahmA et al  
+paranukku – the supreme lord who is revealed by it  
+maN – land mass  
+purai – having abundance  
+vaiyam – earth  
+idandha – lifted up  
+varAgaRku – one who is in the form of a varAha (wild boar)  
+theN – clear  
+punal – in the causal ocean containing water  
+paLLi – resting with the thoughts to protect the universe
+
+(due to such thoughts)  
+em – for us  
+dhEvar – and brahmA et al, without any distinction  
+pirAnukku – for the one who is the benefactor  
+en kaN punai kOdhai – my daughter who is wearing a garland which captivates the eyes of those who see her  
+izhandhadhu – lost  
+kaRpu – her knowledge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The supreme lord who revealed the vEdham which is having the noble quality of revealing bhagavAn’s svarUpam etc as is, who lifted up the earth which is having abundant land mass, is resting with the thoughts to protect the universe, in the causal ocean containing clear water. My daughter who is wearing a garland which captivates the eyes of those who see her, lost her intelligence for such emperumAn who is the benefactor for us and brahmA et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNbudai vEdham* – vEdham which is having the quality of revealing ISvara truly.
+- *payandha* – Teaching brahmA as per *suptha prabudhdha nyAyam* (logic where a person waking up from sleep will remember everything naturally) \[This is to indicate that the vEdham was never created and was only remembered/recollected from previous times\].
+- *paranukku* – The one who is supreme due to bestowing brahmA the eyes to understand vEdham and due to being known from vEdham only as said in SvEthASvathara upanishath “*yO brahmANam vidhadhAthi pUrvam yOvai vEdhAmScha prahiNOthi thasmai*” (bhagavAn, before creating the universe, created brahmA and instructed vEdham to him). One who bestows knowledge to the ignorant, has destroyed her knowledge now.
+- *maN purai vaiyam* – Earth which has abundant land mass.
+- *idandha varAgaRku* – Without distinguishing between earth and sky, he protected everything on his own. To redeem the true nature of others, he minimizes his own nature. Even the form he assumes to minimize his nature, is so attractive. It is said in nAchchiyAr thirumozhi 11.8 “*mAnamilAp panRiyAm thEsu*” (the radiance of having the most humble pig form). The abundance of land mass is indicated to highlight the difficulty in lifting it up.
+- *varAgaRku* – Unlike his other acts of protection, this act is most important for everyone; as said in periyAzhwAr thirumozhi 5.2.3 “*eyiRRidai maN koNda endhai irAp pagal Odhuviththu ennaip payiRRip paNi seyyak koNdAn*” (My lord who lifted up earth on his tusk, instructed me day and night and engaged me in his service), the one who bestowed knowledge to some one similar to my daughter \[bhUmip pirAtti\], has now destroyed her knowledge.
+- *theN punal paLLi* – One who has the causal ocean which is having clear water, as his mattress. For the one who is resting on the ocean to create the universe which was destroyed previously, and is about to bestow knowledge to the entities who are created. One who is engaged in redeeming the existence and bestowing knowledge is himself taking back the knowledge that was bestowed by him!
+- *em dhEva pirAnukku* – One who is the benefactor for brahmA, ISAna (rudhra, Siva) et al. If one remains “ISvarOham” (I am supreme) \[like the dhEvathAs\], one need not lose the knowledge \[only those who are fully subservient lose their knowledge and become bewildered like this\].
+- *en kaN punai kOdhai* – Since her lock \[of hair\] binds the eyes of those who see it, she is having those eyes as the decoration for her lock. That is – those who see her lock, cannot take their eyes off it. The target of the eyes is her head.
+- *izhandhadhu kaRpE* – parAnguSa nAyaki is so knowledgeable that she can bestow knowledge to emperumAn who bestows knowledge to all; such parAnguSa nAyaki lost her knowledge! SrI rAmAyaNam ayodhAya kANdam 26.4 “*abhigyArAjadharmANAm*” (One who knows the identities of kings). kaRpu – kalvi (education), that is knowledge.
+</details>
 </details>
 </details>

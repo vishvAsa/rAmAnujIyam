@@ -1,7 +1,6 @@
 +++
 title = "०८ पाशऱुवॆय् दियिन्ने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२७ - ०८</summary>
 
 पासऱ वॆय्दियिऩ्ऩे  
@@ -18,7 +17,7 @@ title = "०८ पाशऱुवॆय् दियिन्ने"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नित्यसूरि-वद् भवन्तं विना निर्वाह-शून्या भवद्-विश्लेषं प्राप्य [[वैवर्ण्य|वैवर्ण्यं]] प्राप्येवम् पापिष्ठाहं कति कल्पान् क्लिश्यामि, निर्दोष-पक्ष-श्वेत-सारस ! कृपां कृत्वैकस्मिन् दिने । कलङ्क-रहित-नील-ज्योतिः-केश-बन्धं दिविषन्-नायकं दृष्ट्वा, क्लिश्यति त्वां विना ऽन्यावलोकनवती न भवति वस्त्व्-अन्तरे ॥ ८ ॥
 </details>
@@ -41,7 +40,7 @@ She is waiting for you to give her your grace:’”
 कॊळॆयिल्लद बिळिय रॆक्कॆगळ कॊक्करॆगळे, देहद बण्णवन्नु कळॆदुकॊण्डु ई रीतियल्लि इन्नॆष्टु काल \(युगगळन्नु\) कळॆयुत्तिरलि? \(नीवु\) कृपॆमाडि ऒन्दुदिन परिशुद्धवाद नीलकान्तिय किरीटवन्नु धरिसिरुव परमपदवासिगळ ऒडॆयनन्नु कण्डु, दूषणॆगॆ स्वल्पवू अवकाशविल्लद तम्मन्नल्लदॆ बेरॆ दृष्टि \(नोट\)वन्नु, अगलिद बळिक, इल्लदवळागिद्दाळॆ \(ऎन्दु बिन्नविसि\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निर्दोष-च्छद ! शुद्ध-सारस-पते ! विश्लेषम् एत्येदृशी
 पापिष्ठाऽहम् अनेक-कल्प-निचयं शोचामि कृत्वा दयाम् ।
@@ -106,13 +105,13 @@ The Nāyakī prays to the stork, near at hand, to carry her message to the Lord 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अग्रे स्थितं सारसं प्रति क्लिश्यतीति वदेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 वैवर्ण्यम् इत्यादि - "इतः परमपि कतिचित्-काला गच्छन्तु पश्चाज्ज्ञापयाम" इति कथनार्हा किं मम दशा? वैवर्ण्यं प्राप्य। एवम् कीदृशं वैवर्ण्यं प्राप्ता? इत्युक्तौ, मां पश्यताम् युष्माकं न वक्तव्यं किल। विषयः सावधिश्चेद् इदं परिमितं स्यात्, अस्यैकः वाचक-शब्दः वक्तुं न शक्यते, शरीरं दर्शनीयम्। वाचा वक्तुम् अशक्यत्वात्, शरीरं दर्शयति। पापिष्ठाहं कति कल्पान् क्लिश्यामि - संश्लेषम् इव विश्लेषम् अपि नालभे। स कादाचित्कः, अयम् नित्यः। पापिष्ठाहम् - संश्लेषस्य दुर्लभत्वे [[निवृत्य|निवृत्त्य]] कराकर्षणस्य [[प्रेतिबन्धकं|प्रतिबन्धकं]] पापम् अकरवम्। कति-कल्पान् क्लिश्यामि - शैथिल्येन सह कति कल्पा व्यतीताः। पूर्वम् विश्लिष्टाः चतुर्दश-संवत्सरान् दश-मासांश् च। निर्दोष-पक्ष-श्वेत-सारस! - मालिन्य-रहित-पक्ष-विशिष्टः। पर-दुःखासहिष्णुता-निदान-[[मनोनर्मत्य|मनोनैर्मल्य]]-विशिष्टश् च तिष्ठति। श्वेत-सारस! - स विश्लेषं कर्तुं बहिर इव अन्तर अपि नीलः, तथा यूयं मेलयितुम् अन्तर्-बहिश् च निर्मलाः तिष्ठथ। कृपां कृत्वैकस्मिन् दिने - एकस्मिन् समये कृपां कृत्वा। एतद्-दशायां मुख-प्रदर्शनं कृपां विना न सम्भवति किल, केवलं युष्माकं कृपया कृतवन्तः खलु।
 
@@ -121,7 +120,7 @@ The Nāyakī prays to the stork, near at hand, to carry her message to the Lord 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, सामने उपस्थित सारस के प्रति 'नित्यसूरियों के समान, आप को ही सर्वस्व मानने वाली एक नायिका, आप के वियोग से दुखी है - ऐसा बोलना; यह कहा जा रहा है।
 
@@ -184,5 +183,102 @@ The Nāyakī prays to the stork, near at hand, to carry her message to the Lord 
 
 ता॥ निस्समवेगवुळ्ळ बिळि कुरुकुपक्षिये ! पापिनि याद नानु शरीर काय नाशवं हॊन्दि, हीगॆये अनेक कल्पगळवरॆगॆ शिथिलॆ यागुत्तिरुवॆनु, निर्मलवाद नीलकेश पाशवुळ्ळ नित्य सरीश्वरनन्नु कण्डु-नीनु ऒन्दु मातु हेळु. “निम्मन्नु बिट्टरॆ मत्तॊ०दु वस्तुवन्नू इवळु कण्णिनिन्द नोडुववळल्ल” ऎन्दु ई मातन्नु अवनिगॆ ऒन्दुदिन हेळि नन्नल्लि कृपॆ माड 
 अष्टम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki mercifully says to a heron which is in front of her “Tell him that there is a girl who cannot sustain herself without you, like nithyasUris (eternal residents of paramapadham) and is suffering due to not having attained you”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki prays to a heron “Tell him that there is a girl who does not look for anything other than you, the supreme lord who is served by nithyasUris and hence you should bestow your mercy upon her for a day”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Asu – any shortcoming in flying  
+aRu – not having  
+thUvi – having wings  
+veLLai – having white colour which reflects the internal purity  
+kurugE – Oh heron!  
+vinaiyEn – I who am sinful not seeing the end of this suffering in separation  
+pAsaRavu eydhi – losing my complexion  
+innE – in this manner  
+enai Uzhi – many kalpa (day of brahmA)  
+naivEn – will remain broken;
+
+(in such case)  
+mAsu – fault  
+aRu – not having  
+neelach chudar – having blue radiance  
+mudi – having hair  
+vAnavar – for nithyasUris  
+kOnai – the supreme lord, who is the leader  
+kaNdu – on seeing  
+Esu – blemish  
+aRum – not having  
+nummai – you  
+allAl – other than  
+pErththu – further  
+maRRu – other  
+maRu nOkkilaL – not having the option to see;
+
+(saying that)  
+oru nAL – one day  
+aruL sey – give your mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heron which is having wings which have no shortcoming in flying and are white in colour reflecting the internal purity! I who am sinful in not seeing the end of this suffering in separation, will remain broken for many kalpa, losing my complexion in this manner; on seeing the supreme lord, who is having faultless hair with blue radiance and who is the leader of nithyasUris, you should give your mercy one day by saying to him “\[for parAnguSa nAyaki\] there is no option to see, other than you who are free from any blemish”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAsaRavu* … – Am I in a state where it can be thought “let us wait for some more time to inform him”?
+- *pAsaRavu eydhi* – pAsu means freshness; which implies nIrmai (good complexion), losing that means, becoming pale.
+- *innE* – When asked “how did you acquire this pale complexion?”, she says – I don’t need to explain to you who are already seeing me. Only if an object is of limited nature, this \[suffering\] will be limited. I cannot explain my suffering in words; I can only show my body. Being unable to explain it through words, she is pointing to her body.
+- *vinaiyEn* – My viSlEsham (separation) from him is not the same as the samSlEsham (union) with him; that (samSlEsham) is occasional; this (viSlEsham) is perpetual.
+- *vinaiyEn* – I am sinful not to withdraw from him when there is no opportunity to be with him.
+- *enai Uzhi naivEn* – How many kalpa can I spend in this broken state? Those who separated previously only had to wait for fourteen years \[bharathAzhwAn\], ten months \[sIthAp pirAtti\] etc.
+- *AsaRu thUvi veLLaik kurugE* – Having unblemished wings, and pure mind/heart which will not let you bear others’ sufferings.
+- *veLLaik kurugE* – Just like he is dark inside and outside \[i.e., having cruel heart\] to separate from me, you are white inside and outside to unite me with him.
+- *aruL seydhu oru nAL* – Shower your mercy once. There is no greater mercy that showing your presence here; you did this purely out of your mercy.
+- *mAsaRu* … –  Seeing him who is having blemishless, shining hair cared for / enjoyed by nithyasUris \[she is saying this with grief\]. This is similar to a cloud which is pouring rain on the ocean while there is a \[dry\] lake \[which would feed many\].
+- *EsaRum* – She is suffering; also implies that she has gone beyond the state of worrying for people’s accusations.  Also implies – show your form. That is, you assume my pale complexion on your form and show it to him.
+- *nummai allAl maRu nOkkilaL* – There is no other cooler eyes than yours. Even to share my story, there is none other than you \[for her\]; even the state explained in “*sakIbissukamAsva*” (be happy with your friends) has been crossed.
+- *nummai allAl* – She cannot bear even if someone is sent in advance saying emperumAn is coming as in the case of SrI bharathAzhwAn \[hanuman came ahead to announce the arrival of SrI rAma\].
+- *nummai allAl* – She cannot sustain herself by meditating about the qualities of your true nature \[She can only sustain herself when she sees your divine form\].
+- *maRu nOkkilaL* – She has even crossed the state of being cared by the relatives \[she has given up all of them\] and only you can do it.
+
+There is no verb \[action word/phrase\] in this pAsuram \[for the heron\]. It should be assumed from previous pAsuram or next pAsuram. thamizh scholars explain this as “vinai echcham”. That is, “*maRu nOkkilaL pERththu maRRE*” should be suffixed with “enRu sollungOL” (you tell him).
+</details>
 </details>
 </details>

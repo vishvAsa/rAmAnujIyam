@@ -1,7 +1,6 @@
 +++
 title = "०६ कालम्बॆर ऎन्नैक्काट्टुमिन्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८० - ०६</summary>
 
 कालम्बॆर ऎन्नैक्काट्टुमिन्गळ् कादल्कडलिन् मिगप्पॆरिदाल्  
@@ -14,7 +13,7 @@ title = "०६ कालम्बॆर ऎन्नैक्काट्टु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शीघ्रं मां प्रदर्शयतानुरागः सागराद् अतिमहान्, नीलमेघवर्णो मत्स्वामी तिष्ठत्य् अग्र आगत्य मद्-हस्तस्यापि लभ्यो न भवति । भूम्यां स आगत्य वैलक्षण्येनोपविष्टो यत्र [[चतुर्वेदविद्भिर्यागंश्चाविना|चतुर्वेद-विद्भिर् यागैश् चाविना]] भूते, सुन्दर-नीवार-चामरैर् वीज्यमाने सम्मिश्र-जल-तिरुप्पेर-स्थल एव ॥ ६॥
 </details>
@@ -38,7 +37,7 @@ while paddy plants flourish waving in the wind.”
 पराङ्कुशनायकियागिये आऴ्वाररु मुन्दुवरॆसुत्तारॆ. “तायन्दिरे\! सखियरे\! निन्न प्रियकर बेटिगॆ तानेहोगिद्दानॆ? ताने मरळिबरुत्तानॆ. एकॆ अवसर पडुत्तीयॆ?” ऎन्नुविरा\! ननगॆ अवनमेलिरुव प्रेमद, आळ, अगल निमगॆ तिळियदु. अदु कडलिगिन्त, सागरक्किन्त बहळ दॊड्डदु. आद्दरिन्द अवनु बरुववरॆगू नानुकायलु साध्यवे? नीवेनो सुलभवागि हेळिबिडु त्तीरि,” नीनु अवनन्नु सेरुव आसॆयन्नु स्पल्प तडॆदुको.” ऎन्दु. अय्यो\! नीलमेघश्यामनाद अवनु नन्नकण्णमुन्दॆ बन्दुनिन्तिद्दानल्ल\! तन्न सौन्दर्यवन्नु ननगॆ तोरिसुत्तिद्दानल्ल\! अवनु हीगॆ माडदिद्दरॆ, नानु नीम हेळिदन्तॆ केळुत्तिद्दॆ, “सरि, अवने बन्दु निन्त ऎन्नुत्तीयल्ल\! निनगॆ बेकादद्दु सिक्कितल्लिवे? इन्नेनु? ऎन्नुत्तीरा? अवनु नन्नकण्ण मुन्दॆ निन्तिद्दानये हॊरतु कै गळिगॆ ऎटुकुत्तिल्ल. नाल्कु वेदगळन्नू निरन्तरवागि, बिडुविल्लदे पारायण माडुत्तिरुववरु इरुव स्थळवू, सुन्दरवाद कॆम्पुभत्तम तन्नतॆनॆगळन्नु चामरदन्तॆ बीसुत्तिरुव सॊबगू कूडिद सुन्दरवाद ऊरु ऒन्दिदॆ. अदेतिरुप्पेरै. अदु समृद्धवाद नदीतीरद सुन्दरऊरु. हीगॆ चेतनरू, अचेतनरू सदा सेवॆ माडुत्तिरुव नन्न स्वामियु तन्न महिमॆयन्नु सारुवन्तॆ तिरुप्पेरैयल्लि नॆलॆसिद्दानॆ. ऎल्लरिगू तन्न सुन्दर अर्चामूर्तिय दिव्यदर्शनवन्नु नीडुत्तिद्दानॆ. नीवॆल्ल नन्नन्नु अल्लिगॆ करॆदॊय्यिरि. तडमाडबेडि, निधानिसिदरॆ, नानिन्नु तडॆयलारॆ.” ऎन्नुत्तारॆ आऴ्वाररु भग वन्तन विरह अवरिगॆ सहिसलसाध्यवागिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीघ्रं सन्दर्शयध्वं पृथुर् इह जलधेर् अप्य् अतीवानुरागः
 नीलाभ्र-श्रीर् मदीशो धुरि भवति ममागत्य नो हस्त-गृह्णः ।
@@ -87,20 +86,20 @@ Where vedic scholars zealously perform sacred rites.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 युष्माकम् "नयामो, न वे" इति विचारस्य योग्या दशा न भवति, ममाभिनिवेशो ऽतीवाधिको जातः; ममात्र धृतिर् दुर्लभा इदानीम् एव मां [[तेत्तिरुप्पेरैस्थले|तत्तिरुप्पेरै-स्थले]] नीत्वा [[मंकरदीर्घपत्रकर्ण|मकर-दीर्घ-पत्र-कर्णं]] प्रदर्शयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[शीघ्र|शीघ्रं]] मां प्रदर्शयत — कुलस्य परिहारो न भवति चेद् अपि मम परिहारो ऽतो ऽन्यो नास्ति । इतः परं ममापराधो नास्ति । किमर्थम् एवं त्वरा कर्तव्या ? इति चेत्, अनुरागः सागराद् अतिमहान् -- अयम् अनुरागः किं परिमितो वर्तते ? प्रथमोक्तां वार्तां भो यूयं स्मृत्वा तिष्ठथ । समुद्र-तुल्यतयेत्य् अवदत् किल । किंचित्-कार्य-वशेन वर्धितवन् न भवति प्रीत्या विवृद्धः । तथाप्य् अनुरागं परिमितं कृत्वा, अस्माभिर् उच्यमानां वार्तां श्रुत्वा ऽस्माभिर् ऐकरस्यं न कर्तव्यं किम् ? । नीलमेघवर्णो मत्स्वामी - अहं युष्माकं मार्गेण गच्छेयं वा ? अस्य [[P64]] मार्गेण गच्छेयं वा ? मां तत्-प्रकारेण मेलयितुम् आगत्याग्रे तिष्ठति, मम निवृत्ति-प्रकारः कः ? तेन प्रकारेण तस्मिन् म्लाययति, युष्माकं वार्तां कथं [[श्रृणुयाम्|शृणुयाम्]] ? [[सहाने|सहाग्रे]] स्थित्वानुरागस्य वर्धको भवति । इमम् अनुरागम् एकेन प्रकारेणैव वर्धयति किल । समुद्र-तुल्यतया [[वद्धितवांश्च|वर्धितवांश् च]] मेघ-सदृश-विग्रहः किल । तिष्ठत्य् अग्र आगत्य - अयं समीपे नागतश् चेद् अहम् युष्माकं वार्तां श्रुत्वा न निवर्तेय किम् ? । [[तहि|तर्हि]] तवासमीचीनः किम् ? [[मद- स्तस्यापि|मद्-हस्तस्यापि]] लभ्यो न भवति - सुन्दरं यदि मम हस्तेन ग्राह्यो भवेच् चेत् । स्वयं वार्तां न वदति, आलिंगनं न करोतीत्य् एव नः मम हस्तेनापि लभ्यो न भवति । इतः परं त्वं किं कर्तुं पश्यसि ? इति चेत्, प्रकाश-वैशद्य-मात्रेण विना नेत्रेणावलोक्यानुभवस्य संभवो यत्र तत्र गन्तुं विचारयामीत्य् आह । भूम्यां स आगत्य [[वैक्षण्येनोपविष्टो|वैलक्षण्येनोपविष्टो]] यत्र -- दूरं गत्वा दर्शनं यथा कर्तव्यं न भवति तथा, [[परमपदैश्वर्य|परमपदैश्वर्यं]] सर्वं यथा भासेतात्र तथोपविष्टो यत्र । चतुर्वेद-विद्भिर् यागैश् चाविनाभूते - वेदार्थविदश् च समाराधने निरन्तर-प्रवृत्ता भवन्ति । मम सजातीयाश् च [[स्वस्थ|स्वस्य]] स्वस्य प्राप्तं कैङ्कर्यं लब्ध्वा वर्तन्ते । सुन्दर-नीवारेत्यादि - [[वृष्टय - न्नादिविषये|वृष्ट्य् अन्नादि-विषये]] तत्र वर्तमानैर् यत्नो न कर्तव्यः । तान्य् आनुषङ्गिक-फलत्वेन भवेयुः । "दीर्घ-संपदम् उपेक्षमाणम् एव स्वयम् अपेक्षते" इति, "तत्र तत्र तान्य् आगच्छेयुर्" इति चोक्तं किल । दर्शनीया नीवारास् तस्य वीज्यमानानि चामराणीव स्पन्दन्ते । संमिश्र-जल-तिरुप्पेरै-स्थले — नदी-जल-स्रोतोजल-वर्ष-जलानां मिश्राणां त्रयाणां सत्त्वात् जल-समृद्धिमद् भवति तत्-स्थलम् । तिरुप्पेरै-स्थल एव - शीघ्रं मां प्रदर्शयत - मम [[श्रान्तेनिवृत्तिर्यथा|श्रान्तेर् निवृत्तिर् यथा]] स्यात् तथा श्रमहरे देशे नीत्वा प्रवेशयितुं विचारयत । तत्रत्यानां नीवाराणां जलं यथा धारकं भवति तथा ऽस्यास् तद्-ग्रामे दर्शनं धारकं भवति ॥ ६ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे माताओं ! आप लोगों के द्वारा 'इसे ले जायें या नहीं इस प्रकार विचारने योग्य दशा नहीं है, मेरा अभिनिवेश अत्यन्त बढ़ चुका है; अब धैर्य दुर्लभ हो गया है, अतः इसी समय मुझे तिरुप्पेरै दिव्यदेश ले जाकर मकरदीर्घपत्र कर्णभूषण वाले भगवान् का दर्शन करा दीजिये, यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,114 @@ Where vedic scholars zealously perform sacred rites.
 \(i\) The elders point out that the Lord had just left on a hunting expedition with her consent and that the Nāyakī should not be so very impatient and that too, so soon. But then the Nāyakī’s consuming passion is such that she can’t brook separation from her Lord even for a short while. Her love is even more expansive than the ocean. That it is fast gathering momentum can be seen from the fact that her God-love, as set out in V-3-4, was of the size of the ocean and now it has grown bigger than the ocean. A little later, that is, in the eighth song of this decad itself, we find it surpassing the Earth, the seven peripheral oceans and the ultramundane regions, far beyond as well. In X-10-10, it swells up to such astounding dimensions as to encompass the Supreme Lord Himself, the very object of love.
 
 \(ii\) How could the Nāyakī contain the on-rush of God-love with such rapid strides, and keep it under restraint, as advised by the elders, the more so, when the glorious vision of the blue-hued Lord is right in front, and yet baffles external perception and sensibility? The only way this love could be nurtured is to take her to Tiruppēreyil, where the Lord is in His worshippable form, in all His heavenly splendour, surrounded by profound Vedic scholars, fertile fields and lovely gardens. Even as the paddy crops are sustained by the standing columns of water, the entire landscape of that holy centre sustains the Nāyakī.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says “I am not at the stage where you can enquire ‘should we take her there or not’; my desire has crossed the limits; I cannot sustain myself here; take me to thenthiruppEreyil at once”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+neela mugil – like a dark cloud  
+vaNNam – manifesting the beautiful form which is magnanimous by nature  
+em – one who enslaved me  
+perumAn – lord  
+munnE – in front of me  
+vandhu – arrived  
+niRkum – stood as visualised \[by me\];
+
+(instead of himself embracing me after arriving)  
+en – my  
+kaikkum – for hand  
+eydhAn – beyond my reach (like such cloud);
+
+(hence)  
+kAdhal – love  
+kadalil – more than the ocean  
+miga – much  
+peridhu – became larger;
+
+(hence)  
+gyAlaththu – in the world  
+vandhu – arriving (with that physical beauty)  
+avan – he  
+vIRRu – manifesting his generosity  
+irundha – abode
+
+(those who reside there)  
+nAn maRaiyALarum – distinguished persons who are experts in four vEdhams  
+vELvi – in vaidhika practices which are a form of worship of emperumAn  
+OvA – occurring continuously  
+kOlam – beautiful  
+senneRkaL – paddy crops  
+kavari – like fan  
+vIsum – swaying  
+kUdu – matching that  
+punal – having abundance of water bodies  
+thiruppEreyiRkE – to thiruppEreyil  
+ennai – me (who cannot tolerate any further delay)  
+kAlampeRa – at once  
+kAttumingaL – take me and show me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My lord who enslaved me by manifesting the dark cloud like beautiful form which is magnanimous by nature, arrived in front of me and stood as visualised \[by me\]; yet he was beyond the reach of my hand; my love became much larger than the ocean; take me at once to thiruppEreyil where he has arrived and is manifesting his generosity in this world, and where vaidhika practices which are a form of worship of emperumAn are occurring continuously  in the presence of distinguished persons who are experts in four vEdhams, and which is having beautiful paddy crops which are swaying like fans and abundant water bodies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAlampeRa ennaik kAttumingaL* – Though this is not the solution for the family, there is no other solution for me. There is no fault in me any more.
+
+When asked “Why do you want to go immediately?”, she says,
+
+- *kAdhal kadalin migap peridhAl* – Is my love bounded? You see the word which I used \[kadal – ocean\]. You are thinking “previously she said in thiruvAimozhi 5.3.4 ‘kadal puraiya’ (ocean like)”. But, this love did not occur to fulfil a particular purpose, it has occurred naturally in me \[so, there is no boundary, it keeps growing\].
+
+They said “still, should you not restrain your love, listen to us and follow us?” She says,
+
+- *neela mugil vaNNaththu emperumAn* – Should I follow you? Or should I follow him? When he appears in front of me to accept me, how can I withdraw myself from him? When he engages me with his divine form, will I listen to your advice? He appeared in front of me with an invigorating form and increased my love. It is his form, which nurtures my love. As seen in thiruvAimozhi 5.3.4, my love grew to the size of an ocean due to his dark coloured form only.
+- *niRkum munnE vandhu* – Had he not arrived near me, would I not have withdrawn myself listening to your advice?
+
+They asked “Is he reachable for you?”, she says,
+
+- *en kaikkum eydhAn* – Nice, it will be good if I get him. Not just he is not talking and embracing, he is not even reachable to my hand; they asked “what are you doing now?”, she says “instead of enjoying him through visualisation, I desired to go to the abode where I can physically enjoy him”.
+- *gyAlaththavan vandhu vIRRirundha* – Instead of having to travel far and seeing him, he is manifesting all the opulence of paramapadham here in thenthiruppEreyil.
+- *nAnmaRaiyALarum vELvi OvA* – Even the experts in the principles of vEdham are engaged in worshipping him perpetually. Those who are similar to me, will be engaged in kainkaryam (service) which fit them \[instead of doing the worship for other benefits, they will do it as kainkaryam\].
+- *kOlach chennel …* – The abode is such that they need not put in any effort to get rain, food etc. They will get them consequentially; it is said in perumAL thirumozhi 5.9. “*nIL selvam vENdAdhAn thannaiyE thAn vENdum*” (Like the wealth that will desire to reach the one who does not desire for the wealth and desiring for you only) and in periyAzhwAr thirumozhi 5.1.4 “*angangE avai pOdharum*” (they will get food, clothes etc naturally). Beautiful paddy crop will sway like a fan for that abode.
+- *kUdu punal thiuppEyiRkE* – Having abundance of water due to the confluence of river water, ground water and rain water.
+- *thiruppEreyiRkE* – Please take me to the invigorating abode and leave me there to eliminate my fatigue. Just as the paddy crop is sustained by water there, she will be sustained by the sight of that abode.
+</details>
 </details>
 </details>

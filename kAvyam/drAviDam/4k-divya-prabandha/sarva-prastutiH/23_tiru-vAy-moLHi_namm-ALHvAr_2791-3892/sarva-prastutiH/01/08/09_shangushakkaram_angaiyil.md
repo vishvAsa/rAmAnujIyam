@@ -1,7 +1,6 @@
 +++
 title = "०९ शङ्गुशक्करम्, अङ्गैयिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७६ - ०९</summary>
 
 सङ्गु सक्करम्, अङ्गैयिल् कॊण्डाऩ्,  
@@ -29,7 +28,7 @@ in his beautiful hands:
 ऎल्लॆडॆयल्लियू ताने आगिरुववनु नम्म रक्षकनाद नम्म स्वामिये\! अवनु तन्न सुन्दरवाद कैगळल्लि शङ्ख चक्रगळन्नु धरिसिद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सौन्दर्य-युक्तयो[[|र्]] बिभ्रत्
 शङ्खं चक्रं च हस्तयोः ।
@@ -39,7 +38,8 @@ in his beautiful hands:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-शङ्खचक्रधरो भाति रम्ये मुजयुगे स्वयम् । मम प्रभुरसौ दीप्रस्सर्वतोऽप्यवतारतः ॥
+[[शब्दचक्रधरो|शङ्ख-चक्र-धरो]] भाति [[रम्य भुजयुगे|रम्ये भुज-युगे]] स्वयम् ।  
+मम प्रभुर् असौ [[दीप्रर्वतो ७स्यवतारतः|दीप्रस् सर्वतो ऽप्य् अवतारतः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -134,7 +134,7 @@ No matter where and in what form He descends.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:9. The Lord Śrīman Nārāyaṇa manifests with the distinct symbols**
 
@@ -208,14 +208,87 @@ Nammāḻvār in this stanza says, ‘when the Lord Śrīman Nārāyaṇa takes 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! ऎष्टु म् - ऎल्ला प्रदेशगळल्लि, र्ता आय-अवतारद्वारा ताने प्रकाशिसिद, नळ-नम्म, नादने-स्वामिये, अम्-रम्यवाद, कैयिल् - हस्तगळल्लि, शब्द शक्करम् - शङ्खचक्रगळन्नु, कॊण्णा 
-धरिसिदनु.
+[[प्र!|प्र॥]] ऎष्टु म् - ऎल्ला प्रदेशगळल्लि, र्ता आय-अवतारद्वारा ताने प्रकाशिसिद, नळ-नम्म, नादने-स्वामिये, अम्-रम्यवाद, कैयिल् - हस्तगळल्लि, शब्द शक्करम् - शङ्खचक्रगळन्नु, कॊण्णा धरिसिदनु.
 
-ता॥ (हीगॆ अवतरिसुवाग तन्न ईश्वरत्वसूचकवाद शब्बचक्र गळन्नु धरिसिकॊण्डे अवतरिसुत्तानॆन्दु हेळुत्तारॆ. अवतारगळमूलक ताने ऎल्ला प्रदेशगळल्लू प्रकाशिसुत्त, नम्म स्वामियाद भगवन्ननु रमणीयवाद तन्न हस्तगळल्लि शङ्खचक्रगळन्नु धरिसिकॊण्डे अवतरिसु तानॆन्दु भाववु.
+ता॥ (हीगॆ अवतरिसुवाग तन्न ईश्वरत्वसूचकवाद [[शब्बचक्र गळन्नु|शङ्खचक्रगळन्नु]] धरिसिकॊण्डे अवतरिसुत्तानॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] अवतारगळमूलक ताने ऎल्ला प्रदेशगळल्लू प्रकाशिसुत्त, नम्म स्वामियाद [[भगवन्ननु|भगवन्तनु]] रमणीयवाद तन्न हस्तगळल्लि शङ्खचक्रगळन्नु धरिसिकॊण्डे [[अवतरिसु तानॆन्दु|अवतरिसुत्तानॆन्दु]] भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord who thus incarnates, for my sake, through different gates of birth, always bears the inseparable Conch and Discus, like unto the potion carried by some to entice people. These may, however, be visible only to some Godly souls and not all. The Lord’s descent could be likened to the Earthly Kings moving round their cities during nights, disguised in black clothes, to study men and matters at first hand, and locate miscreants operating under cover of darkness. The security forces or bodyguards also keep stirring about during those occasions, suitably masked, ready at hand, in an emergency call from the King. The Conch and Discus and other intimate attendants of the Lord, likewise, keep Him company during the Avatāras.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चङ्कुचक्करम् अङ्कैयिल्कॊण्टाऩ्  
+ऎङ्कुम् ताऩायनङ्कळ् नातऩे.  
+
+Sa'ngu cakkaram am kaiyil koNDAn [[P214]] e'ngum tAnAya na'ngaL nAthanE.
+
+"e'ngum tAnAya na'ngaL nAthan am kaiyil Sa'ngu cakkaram koNDAn – Our Lord takes incarnations among all kinds of species, and His prowess is always part of Him, as evidenced by the Sa'nkha and cakra in His hands in all these incarnations."
+
+svAmi DeSikan describes the bhagavad guNam sung in this pASuram with the words 'svAyudhArUDha hasteh' – He who has the Sa'nkha and cakra in His hands always ready for the protection of the devotees'. SrI UV brings out the Arjava guNam sung here by pointing out that BhagavAn has the conch and the cakra in His hands, just because protection is what the devotees expect from Him – He acts consistent with the devotees' wishes. Ideally, He does not need any weapons for anything, since He can achieve all that He wants by His mere sa'nkalpam or wish. SrI UV also points out alternate pATham-s for svAmi DeSikan's description here – sva AyudhArUdha haste' or 'su-AyudhArUDha haste' – His own weapons in His divine hands, or beautiful weapons in His divine hands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – AzhwAr says that when bhagavAn descends at various places to engage with his devotees, he would do so manifesting his distinct symbols which show his wealth/control over everyone else.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engum – in all places  
+thAnAya – (through his incarnations) manifesting himself  
+nangaL – our  
+nAdhan – master  
+am – (naturally) beautiful  
+kaiyil – divine hands  
+sangu chakkaram – disc and conch (which are enjoyed by his devotees)  
+koNdAn – having them
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While manifesting himself (through his incarnations), our master has disc and conch (which are enjoyed by his devotees) in his divine hands (which are naturally beautiful on their own).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sangu chakkaram am kaiyil koNdAn* – Just like those who try to attract someone carry some medicines/substances (which will mesmerise or cast a spell”) in their hand, emperumAn carries his divine weapons while incarnating. Does he carry his ornaments in all incarnations? Yes. When kings go on disguise to check on the state of their kingdom secretly, his confidantes too will follow him from distance; similarly, the weapons too, sometimes will be visible and other times be hidden – but they are always there. For AzhwArs, these fierce weapons appear as ornaments as said in thiruvAimozhi 6.9.1 “*kUrArAzhi veN sangEndhi vArAy*” (Appear in front of me holding your sharp disc and white conch).
+- *sangu chakkaram* – In those divine hands which looks most enchanting on their own, he placed the weapons.
+- *engum thAnAya* – One who appeared in many species such as dhEva (celestial), manushya (human) etc. It is also explained as emperumAn‘s omnipresence – just like an army rounds up a whole town to capture a thief/criminal, emperumAn is existing everywhere to capture AzhwAr.
+- *nangaL nAdhanE* – his whole aim is to accept us as his servitors.
+</details>
 </details>
 </details>

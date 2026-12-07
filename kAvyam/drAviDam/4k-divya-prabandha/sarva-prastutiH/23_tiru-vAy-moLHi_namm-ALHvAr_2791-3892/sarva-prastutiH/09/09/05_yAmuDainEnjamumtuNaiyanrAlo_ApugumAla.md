@@ -1,7 +1,6 @@
 +++
 title = "०५ यामुडैनॆञ्जमुम्तुणैयन्रालो आपुगुमालैयुमागिन्रालो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६५ - ०५</summary>
 
 यामुडैनॆञ्जमुम्तुणैयन्रालो आपुगुमालैयुमागिन्रालो\!  
@@ -14,7 +13,7 @@ title = "०५ यामुडैनॆञ्जमुम्तुणैयन�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अस्माकं मनो ऽपि सहायो न हां ! गो-प्रवेशवत् सन्ध्या च भवति हा, अस्माकं गोपस्य स्व-हृदयं पाषाणो हा तस्य मधुरो वेणुर् बाधते हा । अस्माकं सहाया इत्य् उच्यमानाः सख्यश् च अस्मत्-पूर्वं तस्य मुह्यन्ति हा, अस्माकं पूर्ण-प्राणस्य रक्षणस्योपायः कस् तस्य कृपा-लाभ-कालो [[दुलभ|दुर्लभ]] एव ॥ ५ ॥
 </details>
@@ -37,7 +36,7 @@ but that is be the only thing that will save me.”
 सुव दारि यामदु? ननगॆ स्वन्तवाद नन्नमनस्सु ईग नन्न जॊतॆयल्लिल्लदे ऒन्दु कालदल्लि ननगॆ वशवागिद्द कृष्णनबळिगे होगिबिट्टितु. अदु ऎन्दिगू नन्न जॊतॆयल्लि यावागलू इरुत्तदॆ ऎन्दु नम्बिद्दे तप्पायितेनो. इदु होगलि ऎन्दरॆ, गोमगळु काडिनल्लि हुल्लन्नु मेय्दु मनॆगॆ मरळि बरुव सायङ्कालम बन्दुबिट्टितु. अमगळ जॊतॆगे गोपालकनाद कृष्णनू नन्नमेलॆ कृपॆमाडि बर बारदे? ऒन्दु वेळॆ नन्नन्नु बिट्टिरलु कष्टपडुत्तिद्द कृष्णन मनस्सु ईग वज्रदन्तॆ कल्लागिबिट्टितो? नन्नन्नु बिट्टु इद्दू गट्टियाद मनस्सु ईग नन्न विरहतापम हॆच्चुवन्तॆ माडुव तङ्गाळि, चन्द्र मुन्तादुमगळन्नु कण्डरू करगदन्तॆ आगिबिट्टितो? होगलि. नन्न गॆळतियरिगॆ हेळियादरू अवनन्नु बरमाडि कॊळ्ळोणवॆन्दरॆ, अवरॆल्ल ननगॆ मुञ्चॆये अवन वशवागिबिट्टिद्दारॆ. अय्यो\! नन्न देहदल्लि व्यापिसिरुव नन्न आत्मावन्नु नाशवागदन्तॆ रक्षिसुमदु हेगॆ? अदक्केनु उपाय? ऎम्बुदे तिळियुत्तिल्ल\!” ऎन्दु आऴ्वाररु अळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्मच्-चेतो ऽप्य् अहह ! समये ऽत्राऽसहायं बभूवा-
 याता सन्ध्याप्य् अथ बत ! पुरो गो-प्रवेशानुकूला ।
@@ -95,13 +94,13 @@ When His grace unto me is so dear?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 सकल-पदार्था अपि स्व-स्वभावात् विहायान्यथा ऽभवन्, तदानीम् अपि तस्य प्रसादो दुर्लभो भवति चेद् धृतेर् उपायो ऽस्ति किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 अस्माकम् इत्यादि — 'मदीय' मित्य् अभिमान-विषयत्वम् अलम्‌ सहायत्व-निवृत्त्यै । गवाम् आगत्य प्रवेशस्य योग्या सन्ध्या च भवति; मनसः सहायता-निवृत्ताव् एक-पदं विलम्ब्य नागन्तव्यं किम् अनया सन्ध्यया ? । अस्माकम् इत्यादि - मनः सहायो न [[भर्वात|भवति]] सन्ध्या ऽप्य् आगच्छति इदं तस्य हृदये लग्नं न भवति; पदार्थानां सर्वेषां स्वभावो यथा भिन्नो ऽभवत्, तथा मृदु-स्वभावस्य तस्य हृदयम् अपि पाषाणो ऽभूत् । मनसो ऽपि सन्निहितस्य तस्य मनसा द्रवीभूतेन न भवितव्यं किम् ? एकं पाषाणं स्त्रियं[^9_5_1] कृतवतो हृदयं पाषाणं भवेच् चेत् तद् द्रुतं कर्तुम्[[P466]]समर्थो नास्ति किल । तस्य इत्यादि - तस्य भोग्यो [[वेर्णोर्|वेणोर्]] नादः 'तस्य हृदयम् अश्म' इति करम् आक्रष्टुं न सम्मन्यते । 'अहं दिवसं सर्वं विश्लेषं प्राप्तः आगमने विलम्बम् अकरवम्, सोढुं न शक्नोमि परतन्त्रः सन् भ्रष्टो जातः' एवम्-प्रकारेषु काश्चन वार्ता अन्तर्भाव्य किल वेणुं वादयेत् । ' तद् अश्मेति करं मा कर्षय भो, नीरं भो' इति वदति; एवं वार्ताभिस् तस्य मधुरो वेणुनादो बाधते । अस्माकम् इत्यादि - मनसो ऽपि सहायत्वाभावे तस्मिन्न् अप्य् उपकारम् अकुर्वति, सहायीभूताः सख्यश् च मद्-व्यसनम् अवलोक्य मत्तः पूर्वम्- 'अस्याः सो ऽपेक्षित' इति क्लिश्यन्ति । सहाया इत्य् उच्यमानाः - [[आम्रफलकलीलवधूयं|आम्रफलक-लीला-वधूर् इयं]] [[सख्योऽभवत|सख्यो ऽभवन्]][^9_5_2] । सर्वावस्थायाम् अपि धृतिं प्राप्य रक्षणं न कर्तव्यं किम् ? अस्माभिः । तथा विना, 'एकं दुःखं सुखं नौ' (रा॰ कि॰ ५.१८) इति स्थितत्वात् अस्याः क्लेशम् असहमानाः क्लिश्यन्ति किल । आसां तेन सह सम्बन्ध एतद्-द्वारकः किल । अस्माकं पूर्ण-प्राणस्य रक्षणस्योपायः कः - [[अस्यामसहाय - तादशायामात्मधारणं|अस्याम् असहायता-दशायाम् आत्म-धारणं]] कर्तुम् उपायः को वा ? अन्येषां प्राणश् चेद् रक्षणम् अपि सम्भवेत् । तस्य कृपा-लाभ-कालो दुर्लभ एव तस्य प्रसादस्य लाभो दुर्लभो जातः । तस्य लाभे ऽस्माकं प्राणस्य अपि रक्षणं सम्भवेत् किल ॥ ५ ॥
 
@@ -111,7 +110,7 @@ When His grace unto me is so dear?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सभी पदार्थ अपने-अपने स्वभाव को छोड़कर बदल गये; फिर भी प्रभु की प्रसन्नता यदि दुर्लभ हो तब धैर्य रखने का क्या उपाय है ? यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -178,5 +177,102 @@ When His grace unto me is so dear?
 \(i\) If, as the Nāyakī puts it, her beloved Lord has become stonyhearted, she could as well take due note of it and give up pining for Him. But she couldn’t, having been attracted by the sweet strains from His magic flute, conveying, as it were, His pleadings. As Nampiḷḷai would have it, Kṛṣṇa, the Divine shepherd was trotting out excuses, such as, “I am sorry, I had to go after the cattle and even so. I am late in coming home; pity, 1 have been unavoidably detained and so on”. All these were conveyed by Him through the flute, which naturally put the Nāyakī back into the picture.
 
 \(ii\) The Nāyakī’s frightful loneliness, making her despair of her survival, is vividly brought out in this song; her mind is of no avail and she lacks the soothing company of her mates who have broken down already, unable to witness her dire distress.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki says “My friends who are supposed to be my companions even when my heart fails me, are suffering ahead of me on seeing my suffering in separation from emperumAn; it has become difficult to get his mercy; I don’t find any means to sustain myself!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(just as the one who is obedient towards us, is not a companion)  
+yAmudai nenjamum – our heart  
+thuNai anRu – is not being a companion (to share our grief);
+
+(not only that)  
+A pugum – cows coming through the entrance  
+mAlaiyum – evening time  
+AginRu – has arrived;
+
+(since he is not entering along with them)  
+yAmudai Ayan than – krishNa who is obedient to be our servitor, his  
+manam – tender heart  
+kal – has become hard like a rock;
+
+(to not determine like that)  
+avanudai – his humble playing of  
+thIm kuzhal – sweet flute  
+eerum – is piercing me (reminding me of his tender heart);
+
+(while being engaged in this manner)  
+yAmudai – those who are fully subservient to us  
+thuNai ennum – to be said as companions  
+thOzhimArum – friends too  
+emmil mun – ahead of us (who are immersed in him)
+
+(thinking “he is not going to help her”)  
+avanukku – for him  
+mAyvar – will be engaged in him;
+
+(at this stage)  
+avanudai aruL – his mercy, which is the protection  
+peRum – to get  
+pOdhu – state  
+aridhu – is difficult to attain;
+
+(hence)  
+yAmudai – our  
+Ar uyir – our \[here, our refers to AzhwAr alone\] AthmA (which is controlled exclusively by your mercy)  
+kAkkum ARu – means to protect  
+en – which?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Our heart is not being a companion; the evening time when the cows come through the entrance has arrived; the tender heart of krishNa who is obedient to be our servitor, has become hard like a rock; his humble playing of his sweet flute is piercing me; our friends who are fully subservient to us, to be said as companions, will be engaged in him; it is difficult to attain the state of being in his mercy, which is our protection; which is the means to protect our AthmA (self)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAm …* – As I considered my heart to be mine, it ceased to be my companion. The evening time has arrived for the cows to return; if the heart is also not being a companion, should the evening not delay its arrival a little bit?
+- *yAmudai …* – He is not feeling in his heart that my heart is not my companion anymore and that the evening has come; just as all the nature of all the entities have changed \[heart not being my companion, his flute’s sweet sound is piercing me\], he who is soft-hearted has also become hard-hearted. Should he who is closer to me than my heart, not have his heart melting for me? If the one who turned a stone to a woman \[ahalyA was relieved from curse by SrI rAma\] has become hard-hearted, who can soften his heart!
+- *avan …* – His flute’s sweet sound, does not let me withdraw thinking that he is hard-hearted now. He plays his flute as if saying “I was away from you throughout the day; I have delayed my arrival now; I cannot bear it; being subservient \[to my parents etc to perform my duty\], I have lost”. It was saying “don’t withdraw yourself thinking that his heart is like stone; it is really like water”; with these words, his flute’s sweet music is piercing me.
+- *yAmudai …* – As the heart is not being a companion, and he is also not helping, the friends who are my companions saw my suffering and they started suffering before me saying “she needs him”.
+- *thuNai ennum* – Your being friends to me is like an insect named mAmbazhauNNi (mango-eater) \[which is unrelated to mango\]. As they remain as said in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham sukanchanau*” (we share joy and sorrow), they are suffering since they cannot bear her suffering. Their relationship with him is through her only.
+- *yAmudai Ar uyir kAkkum ARu en* – In this loneliness \[without anyone else\], what is the means to sustain my self? If it is someone else’s \[emperumAn‘s\] life, we can save it.
+- *avanudai aruL peRum pOdhu aridhE* – It is difficult to get his mercy. If we get that, we can protect our own life as well.
+</details>
 </details>
 </details>

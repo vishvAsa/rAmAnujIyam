@@ -1,7 +1,6 @@
 +++
 title = "०८ अरुळादॊळिवाय् अरुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५७ - ०८</summary>
 
 अरुळादॊळिवाय् अरुळ् शॆय्दु अडियेनै  
@@ -14,7 +13,7 @@ title = "०८ अरुळादॊळिवाय् अरुळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 - कृपां मा कुरु वा कृपां कृत्वा दासं माम्, पदार्थं कृत्वा त्वत्-स्वर्ण-चरणयोर् अधः प्रवेशाय स्थापय वा । ज्ञानं विना तव मन्मनसि स्थापनानुगुणम्, वैशद्यम् एव प्रयच्छ सुन्दर तिरुनावायि मदीय-देव ॥ ८ ॥
 </details>
@@ -39,7 +38,7 @@ how can we go and see the god? It is a pity!
 बिट्टुबिडु. अज्ञानमस्पल्पवू इल्लदन्तॆ नन्नमनस्सन्नु स्पच्छगॊळिसि, अल्लि नीने सदा इरुवन्तॆ, माडि, बेरॆय विषयगळन्नु नानु चिन्तिसलू, नोडलू आगदन्तॆ निन्नन्ने सदामनदल्ले काणुत्तिरुवन्तॆ कृपॆयन्नु नन्नमेलॆ माडिद्दीयॆ. सुन्दरवाद तिरुनावाय् ऊरिनल्लिनॆलॆसि, ननगॆप्राप्य (अन्दरॆ हॊन्दबेकाद वस्तुवू) प्रापकवू(हॊन्दुवउपायवू) आगिरुव दैववे\! कृपॆमाडि, निनगॆ सदा दासनागिरुव नन्नन्नु हुल्लिनन्तॆ अलक्ष्य माडदे ऒन्दु वस्तुवन्नागि माडि, निन्न सुन्दरवाद अडिदावरॆगळल्लि सेरिसिको. हागिल्लवादरॆ, नन्नन्नु हीगेबिट्टु बिडु. निनगिष्ट बन्दन्तॆ माडु.’ ऎन्दु स्पल्प धार्ष्ट्यदिन्दले हेळुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मां वा दयेथा दययार्पय स्वं
 पदार्थयन् स्वे शुभ-पाद-मूले ।
@@ -85,13 +84,13 @@ Nor deign to shelter me under Your feet lovely.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 तदानीम् एवापेक्षित-लाभाभावेन, "कृपां कुरु वा, मा कुरु वा, अज्ञान-गन्धो यथा न स्यात् तथा त्वां मम मनसि स्थापयितुं वैशद्यं दातव्यम्" इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 कृपां मा कुरु वा - मयि कृपाम् अकृत्वा ऽयम् अनुभूयमानम् अनुभवत्व् इति तिष्ठसि चेत् तिष्ठ । कृपां कृत्वा - अथवा, मम दुर्गतिं दृष्ट्वा कृपां कृत्वा । दासं माम् इत्यादि - असत्कल्पं मां 'सन्तम् एनम्'[^8_8_1] इत्य् उक्त-प्रकारेण एकं वस्तु कृत्वा, निरतिशय-भोग्ययोस् तव श्री-चरणयोर् अधः स्थापयसि चेत् स्थापय । पदार्थ-भूतानाम् अवस्थापनस्य स्थानं स्वर्ण-चरणयोर् अधः प्रदेश इव भोः ! । अज्ञानं विनेत्य्-आदि — आदौ - अज्ञान-निवृत्ति-मत्या आनन्द-प्रदान-प्रकारेण अज्ञान-गन्धो यथा न स्यात् तथा त्वां मम मनसि सर्वदा यथाऽवस्थापयेयं तथा, '[[स्वीकुविदमेवे|स्वीकुरु इदम् एव]]' (वि॰ पु॰ ५.७.७०) इत्य् उक्तं वैशद्यं दातव्यम् । 'सुन्दर तिरुनावायि मदीय-देव - वैशद्यम् एव प्रयच्छ' इति क्रिया; तिरुनावायि स्थितस् त्वम् एवाश्रयणीय इतीमम् अर्थं मां [[ज्ञापितवन्|ज्ञापितवान्]] ! कृपां मा [[कुवि|कुरु]] इत्य् आरभ्य प्रवेशाय स्थापय वा स्थापयसि चेत् स्थापय, अज्ञानं विना तव मम मनसि स्थापनानुगुणं वैशद्यम् एव प्रयच्छ । अथवा, 'अज्ञानं विना तव मम मनसि [[स्थापनागुणं|स्थापनानुगुणं]] वैशद्यम् एव ददान सुन्दर तिरुनावायि मदीय-देव - कृपां मा कुरु वा, कृपां कृत्वा दासं मां [[पदार्थ|पदार्थं]] कृत्वा त्वत्-स्वर्ण-चरणयोर् अधः प्रवेशाय स्थापय वा, यथेच्छं कुरु' इति कुरुकाधिनाथो ऽवदद् इति श्रुतम् ॥ ८ ॥
 
@@ -100,7 +99,7 @@ Nor deign to shelter me under Your feet lovely.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तत्काल अभिलषित फल न मिलने पर, आल्वार इस गाथा में निवेदन कर रहे हैं किं- प्रभो ! आप मुझ पर कृपा करें, या न करें; तथापि अज्ञान लेशमात्र भी न रहे - इसके निमित्त आपको मेरे मन में विराजमान कराने योग्य ज्ञान को मुझे प्रदान करें ।
 
@@ -162,5 +161,75 @@ Nor deign to shelter me under Your feet lovely.
 Right at the beginning of this hymnal, it was elucidated that the Āḻvār was endowed by the Lord Himself, with clear-cut knowledge, full and complete, shorn of all discrepancies and deviations, doubt and despair. What is now prayed for is preservation of the clarity, already endowed, rather its stabilisation. Be he near or far from Him physically, mental proximity with the Lord, at all times and under all circumstances, is prayed for by the Āḻvār. While this is the interpretation of this song, by all the other glossators, Piḷḷāṉ has held this song to mean:
 
 “My Lord, in the exercise of your sweet, spontaneous grace, you rid me of nescience, *in toto*, and dowered on me full and complete knowledge about your greatness and grandeur. It is, again, purely a matter of your grace, either way, whether or not you shelter me under your lovely feet, in due recognition of the fact that here I am, your vassal, intent upon rendering self-less service unto you”,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr became anguished since he did not attain the result as desired; hence he prays saying “It does not matter whether you wish to shower your mercy or  you wish to avoid me; now mercifully allow me to think about you without getting bewildered”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aruLAdhu ozhivAy – you may not shower your mercy (thinking let him do whatever he likes);  
+adiyEnai – me (who has no other refuge, and who remains for you)  
+aruL seydhu – showering your infinite mercy  
+poruL Akki – making me have an existence  
+un pon adik kIzh – under your attractive divine feet  
+puga – to enter  
+vaippAy – you may place me;  
+then – well-organised  
+thirunAvAy – in thirunAvAy  
+en dhEvE – Oh my ultimate goal!  
+maruLE inRi – without a trace of ignorance  
+unnai – you (who are complete and enjoyable in all manner)  
+en nenjaththu – in my heart (greatly desirous me)  
+iruththum – to place and enjoy  
+theruLE – clear knowledge  
+tharu – you should mercifully give me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You may not shower your mercy; or you may shower your infinite mercy upon me, making me have an existence by placing me under your attractive divine feet. Oh my ultimate goal who is present in the well-organised thirunAvAy! You should mercifully give me clear knowledge to place you in my heart and enjoy you, without a trace of ignorance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aruLAdhu ozhivAy* – You can remain without showering your mercy upon me considering “let him suffer”.
+- *aruL seydhu* – Or, you can see my pitiful state and bless me.
+- *adiyEnai …* – To turn me who is as good as asath \[achith (insentient) matter\] to become a vasthu \[chith (sentient matter)\] as said in thaiththirIya upanishath “*santhamEnam*” (to exist), and place me under your perfectly enjoyable divine feet, if you desire so.
+- *maruLE inRi …* – Just as you gave unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (blessed unblemished knowledge and devotion), to have you in my mind always without a trace of ignorance, you should give me the clarity which is explained in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake). *then thirunAvAy en dhEvE – theruLE tharu* – is the operational phrase; alternatively – piLLAn explains this as “*maruLE inRi unnai en nenjaththu iruththum theruLE tharu then thirunAvAy en dhEvE! aruLAdhu ozhivAy, aruL seydhu adiyEnaip poruLAkki un ponnadik kIzhp pugavaippAy*; (Oh my lord in the well-organized thirunAvAy! Without a trace of ignorance, give me the clarity to place you in my heart; whether you bless me by making me an entity and placing me at your divine feet or not bless me, do it as per your divine heart’s wish”.
+</details>
 </details>
 </details>

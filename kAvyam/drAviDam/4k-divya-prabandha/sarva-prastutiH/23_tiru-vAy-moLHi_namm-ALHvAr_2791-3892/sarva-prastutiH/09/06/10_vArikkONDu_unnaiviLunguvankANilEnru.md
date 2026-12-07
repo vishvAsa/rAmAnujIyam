@@ -1,7 +1,6 @@
 +++
 title = "१० वारिक्कॊण्डु उन्नैविळुङ्गुवन्काणिलॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३७ - १०</summary>
 
 वारिक्कॊण्डु उन्नैविळुङ्गुवन्काणिलॆन्रु  
@@ -14,7 +13,7 @@ title = "१० वारिक्कॊण्डु उन्नैविळु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > समूह्यं त्वां गिलामि पश्यामि चेद् इति,  
 > आदरं प्राप्तं मां विना मत्तः पूर्वम् ।  
@@ -37,7 +36,7 @@ The god of Thirukāṭkarai is not easy to see.
 आऴ्वाररिगॆ स्वामिय सेवॆयन्नु माडुमदरल्लि तीव्रवाद हम्बल. अदन्ने ई पद्यदल्लि हेळुत्तारॆ. “नानु अवनन्नु मॊदलुनोडिदाग.” अनन्त, गरुड मॊदलाद नित्यसूरिगळु माडु व ऎल्लाकैङ्कर्यगळन्नू अवरिगू स्पल्पवू मिगिसदे ऎल्ला सेवॆगळन्नू ताने माडबेकॆन्दु हम्बलिसुत्तिद्दॆ. आदरॆ, अदक्कूमुञ्चॆ, अवसरदिन्द नन्नन्ने अवनु इडियागि (नुङ्गि) आवरिसिकॊण्डु अनुभविसिबिट्टनु. नन्नआसॆयन्नु तीरिसि, अनुभविसलु, अवनु ननगॆ अवकाशवन्ने कॊडलिल्ल. अवनु ऎल्लॆल्लू इरुववनु. नानो ऒन्दुअणु. अवनु स्वतन्त्रनु. नानो परतन्त्रनु नानेनु माडलि? तिरुक्काट्करैयल्लि मळॆतुम्बिद मोडदन्तॆ सुन्दरवागि दर्शनवीयुत्तिरुववनु. अवनु त्वरॆ यिन्द कॆलसमाडुववनु. अदरल्लू तन्नभक्तर विषयदल्लि यामदन्नू विळम्बमाडदे बेग माडि बिडुववनु. आद्दरिन्दले नानु अवन सेवॆयन्नु माडलु आसॆपट्टॊडने अवने नन्नन्नु आसॆयिन्द पान माडुवन्तॆ अनुभविसिबिट्टनु. इन्नेनु मळॆ सुरिसलु सिद्धवागिरुव मोडदन्तॆ कप्पागिरुव अवनु तिरुक्काट्करैयल्लि बिजमडिसिद्दानॆ. पैरुगळन्नु आसॆयिन्द नोडि, अमगळिगॆ ऎष्टु बेको अष्टुमात्र मळॆसुरिसुव मोडदन्तॆ अवनु नन्नमेलॆ आगाग नानु तडॆदुकॊळ्ळलु साध्यवागु वष्टु प्रीतियन्नु मात्र तोरिसुत्तिरुत्तानॆ. अवन करुणॆयन्नु एनॆन्दु हेळलि?” ऎन्नुत्तारॆ आऴ्वा ररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्या दृष्टे त्वयि ! तु कबली त्वा गृहीत्वा करोमी-
 त्य् उत्कान् मत्तः प्रथमम् अपहायैव माम् उत्सुकस् सन् ।
@@ -88,13 +87,13 @@ Did consume me, in full, going we'l ahead.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स्वेन सह संश्लेषं कृतवतः स्वामिनः स्वापेक्षया ऽभिनिवेशाधिक्यम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 समूह्य - "अस्मिन् वस्तुन्य् अन्येषाम् किम् अप्य् अवशिष्टं न स्यात् तथा भुञ्जीये"ति ह्य् अतिष्ठत् । तच्च - "अप्रच्युति-कैङ्कर्यं कर्तुं [[वांछामो|वाञ्छामो]] वयम् [^454_2] इति" कृतो मनोरथः । "अनन्त-वैनतेयादीनाम् अप्य् दास्यं कर्तुम् अवकाशं न दास्यामी"त्य् अतिष्ठत्; "अहं सर्वं करिष्यामि" (रा॰ अ॰ ३१.२५) इत्य् उक्त-प्रकारेण । त्वाम् — सर्व-शेषिणं त्वाम् । गिलामि - शेष-भूतस्य कैङ्कर्यम् एव किल धारकम् । पश्यामि चेत् - तव दर्शनं लभेय चेत् । इत्य् आदरं प्राप्तम् — एवम् अभिनिवेशं प्राप्तम् - आदरं प्राप्तम् । मां विना - मम परिमाणम् अनवलोक्य । मत्तः पूर्वं मनोरथं कृत्वा - मम मनोरथ-परिमाणेन विना मम मनोरथ-कालात् प्राग् एव मनोरथं कृत्वा । आचार्य-विषयीकाराद् अनन्तरं किलास्य मनोरथः; सम्बन्ध-तिरस्कार-हेतोर् अभावात् तस्य मनोरथः सत्ता-प्रयुक्तः किल । स्वयं माम् - विभुः स्वतन्त्रः स्वयम्, अणुपरिमाणं पर-तन्त्रं माम् । [[कात्स्र्त्स्न्येनापिबत्|कात्स्न्येनापिबत्]] - स्व-गुण-चेष्टितानि प्रदर्श्य मां जलं कृत्वा निश्शेषम् अपिबत् । (तस्य तद्वचनं श्रुत्वा रामो वचनम् अब्रवीत्) । "वचसा सांत्वयित्वेनं लोचनाभ्यां पिबन्न् इव" (रा॰ अ॰ १६.१०) इत्य् उक्त-प्रकारेण एतच्-छिरो विनाश्य विनियोगं कृतवान् इत्य् अर्थः । भोजन-प्रकारम् अवदत् पूर्वम्; भुक्तवतो नीरम् अप्य् अपेक्षितं किल; अतः, जलपान-प्रकारं वदति । तस्य भुज्यमानम् अन्नं पीयमानं जलम् एतादृशं किल । मेघ-सदृशः काटकरै-पिता - परमोदारः सन् सन्निहितः । त्वरावान् एव - भोग-दशायां त्वरां कुर्यात् । द्वयोः शिरसोर् विनियोगावसरे प्रति-शिरसो ऽवकाशं न प्रयच्छेत् ॥ १० ॥
 
@@ -103,7 +102,7 @@ Did consume me, in full, going we'l ahead.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे साथ संश्लेष करने वाले स्वामी की आतुरता, मुझ से भी बढ़कर है; यह विषय, इस गाथा से बताया जा रहा है ।
 
@@ -161,5 +160,82 @@ Did consume me, in full, going we'l ahead.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It can be firmly asserted that this song is indeed the very cream of the entire hymnal, yielding, as it does, the grand thesis that attainment of the individual soul is the Lord’s great gain. This incidentally sets at naught the oft-debated concept of the individual gaining the Lord and striving to that end. In the ‘Song Celestial’, Lord Kṛṣṇa said, in a tone of frustration, that the Saint who looked upon Him, as All-in-one, the great Redeemer and Sole Sustainer, was scarce indeed. The Lord was looking for one such but couldn’t get hold of any. Barely six weeks after He went to the Celestium. Nammāḻvār, answering to this description, came into this world. The Āḻvār was consumed by God-love, too deep for words. But the Lord forestalled him, being ever alert and consumed him with His all-conquering love, proving more than a match for the Āḻvār. The Lord had indeed made herculean efforts to reclaim the Āḻvār and little wonder then, that He literally pounced upon him, after having kindled in him God-love of such great magnitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr is mercifully explaining that emperumAn who united with AzhwAr has more desire than AzhwAr himself.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unnaik kANil – if I see you  
+vArik koNdu – without leaving anything such as your svarUpam (true nature), rUpam (form), guNa (qualities), vibhUthi (wealth), behind  
+vizhunguvan enRu – vowing to swallow completely  
+ArvuRRa – desired  
+ennai ozhiya – more than me  
+ennil munnam – before me (from the time of my existence)  
+pAriththu – being eager  
+thAn – he (who is beyond limits)  
+ennai – me (who is insignificant)
+
+(unlike me who is similar to a hungry person seeing food, he is like a thirsty person drinking water with great eagerness)  
+muRRa – fully  
+paruginAn – drank;  
+kAr okkum – like a dark cloud (which drinks ocean)  
+kAtkarai appan – the benefactor who is standing in thirukkAkarai  
+kadiyan – is very quick (in not allowing others to enjoy).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I desired and vowed to swallow you fully without leaving anything such as your svarUpam (true nature), rUpam (form), guNa (qualities), vibhUthi (wealth), behind, if I see you; being more eager than I, he fully drank me before me; the benefactor who is standing like a dark cloud in thirukkAkarai, is very quick.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vArik koNdu* – AzhwAr thought “Let me fully consume emperumAn so that there is no remainder of him for others”. That is he was eager as per his prayer in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdunAm*” (We should serve continuously). He thought “I will not let anantha, vainadhEya et al serve him”; as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (I will serve you both (perumAL and pirAtti) in all ways).
+- *unnai* – You who is sarvaSEshi (lord of all).
+- *vizhunguvan* – For a SEshabhUtha (servitor), kainkaryam (service) is the sustainer.
+- *kANil* – If I see you.
+- *enRu ArvuRRa* – Desired in this manner, i.e. had desire.
+- *ennai ozhiya* – Instead of seeing my insignificance.
+- *ennil munnam pAriththu* – Having more eagerness than I, and desiring for me even before I desired for you. AzhwAr‘s eagerness \[to consume emperumAn\] was only after he was accepted by AchArya \[in AzhwAr’s case, emperumAn himself is the AchArya\]; since there is no hurdle for the relationship \[between bhagavAn and AthmA\], his eagerness is natural.
+- *thAn ennai* – He who is vibhu (omnipresent) and independent, \[consumed\] me who is aNu (atomic) and dependent.
+- *muRRap paruginAn* – He melted me by manifesting his qualities and activities, and drank me without any remainder; as said in SrI rAmAyaNam yudhdha kANdam 16.65 “*vachasA sAnthvayithvainam lOchanAbhyAm pibanniva*” (SrI rAma pacified vibhIshaNa by speaking and seeing as if swallowing vibhIshaNa through the eyes); implies that emperumAn interacted with AzhwAr consuming him fully. Previously AzhwAr explained how emperumAn ate him \[8th pAsuram – muRRavum thAn uNdAn\]; after eating, one will desire for water; so, AzhwAr explains how emperumAn drank him. This is emperumAn’s “*uNNum sORu pargu nIr*” (food that is eaten and water that is drunk).
+- *kAr okkum kAtkarai appan* – One who appeared in close proximity as a greatly magnanimous personality.
+- *kadiyanE* – He will be quick to enjoy. When both try to enjoy each other, he will not leave any opportunity for the other person.
+</details>
 </details>
 </details>

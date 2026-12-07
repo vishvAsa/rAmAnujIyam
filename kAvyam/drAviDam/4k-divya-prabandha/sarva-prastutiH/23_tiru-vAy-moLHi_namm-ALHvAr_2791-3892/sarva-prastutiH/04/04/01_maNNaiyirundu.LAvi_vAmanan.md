@@ -1,7 +1,6 @@
 +++
 title = "०१ मण्णैयिरुन्दुऴावि वामनन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५६ - ०१</summary>
 
 मण्णै यिरुन्दु तुऴावि  
@@ -18,7 +17,7 @@ title = "०१ मण्णैयिरुन्दुऴावि वामन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भूमिं स्थित्वाऽऽलोड्य वामनस्य भूमिर् इयम् इति वदति, दिवं प्रणम्य तस्य नित्यवासस्थानं वैकुण्ठ इति हस्तेन दर्शयति । नेत्राभ्यां जलं प्रस्राव्य स्थित्वा समुद्रवर्ण इति वदति [[मातम|मातः]], पुत्रीम् अधिक-व्यामोहां कृतवतः किं कुर्यां धृतवलयाः । ॥१॥
 </details>
@@ -42,7 +41,7 @@ O girls ornamented with bangles! What can I do?”
 बग्गि भूमियन्नु कैयिन्द सवरि, ’इदु वामनन भूमि’ ऎन्नुत्ताळॆ, आकाशक्कॆ कैमुगिद, अत्त कडॆ कैमाडि तोरिसुत्ता, ’अवनु नित्यवास माडुव वैकुण्ठ’ ऎन्नुत्ताळॆ. कण्णल्लि उक्किहरियुवन्तॆ नीरु निन्तिरलु, ’कडल् वण्ण’ ऎन्नुत्ताळॆ. कैयल्लि बळॆयन्नु धरिसिरुववरे, नन्न मगळिगॆ दॊड्ड हुच्चु हिडिसिदवरिगॆ एनु माडलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा सम्मार्ज्य भूमौ कथयति मृद् इयं वामनस्येति नत्वा
 नाकं हस्ताग्रतो निर्दिशति तद्-[[अधिकादर्य|??]]-वैकुण्ठ-बुद्ध्या ।
@@ -163,13 +162,13 @@ Unto Him who has my daughter thus entranced, what to do?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 प्रष्टुम् आगताः स्वपुत्री-वृत्तान्तं ज्ञापयन्ती, एवं स्वाम्य् उन्मत्ताम् अकरोत् अस्याहं [[कि|किं]] कुर्याम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 भूमिम् स्थित्वा आलोड्य — "भूमिम् सर्वाम् स्वाधीनाम् कृत्वा स्थितो मत्-स्वामी" (तिरुनेडुन्तां॰ ५) इत्य् उक्त-प्रकारेण तच्-चरणान्तर्गत-भू-विस्तारम् सर्वम् स्थित्वा आलोडयति । तत्-सम्बन्धेनैवेयम् आद्रियते । स च न प्रादेशिकः । "मया तु भक्त्या तस्यैव वामनस्योपभुज्यते" (रा॰ बा॰ २६.२२) । "अग्रे दृश्यमानो वृक्ष-समुदायः कः" इति स्वामिनि पृच्छति, "पूर्वः सिद्धाश्रमः" इति श्रीवामनावास-देशः, तस्य गमनानन्तरम् तस्मिन् भक्त्या अमुम् त्यक्तुम् अशक्तस् तन्-मृदम् जिघ्रन् तिष्ठामि इत्य् अवदत् खलु विश्वामित्रः । "विष्णुर् मानुष-रूपेण चचार वसुधातले" (भार॰ वनपर्वणि) इति तस्मिन् रुचिमन्तस् त्यक्तुम् न शक्नुवन्ति किल । स्थित्वा — एतत्-स्थितेः पूर्व-क्षणे स्थिति-गमन-शयनादिषु काम् अपि नियतिम् विना क्लेश-प्राप्तिर् ज्ञायते । आलोड्य — एतत्-त्यागाशक्तिश् च ज्ञायते, पित्तोपहतो यथा चन्दन-पङ्काद् हस्तम् आक्रष्टुम् न शक्नोति तथा हस्ताकर्षणे विरहाग्निना [[दो- तेव|दह्यत इव]] । स्वयम् वैशद्य-युक्ताः [[संत्यः|सत्यः]] "इयम् भ्रान्तवत् किम् करोति" इति वदेयुः, "ताः यूयम् भ्रान्ताः" इति वदति इयम् । "वामनस्य भूमिर् इयम्" इति वदति — वामनस्य भूमिः खलु इयम् इति वदति । "पादोत्पन्न-गन्धवती खलु इयम्" इति वदति । "गन्धवती पृथिवी"[^04_04_1_4] इति किल लोके प्रसिद्धिः । "सर्वगन्धः" इत्य् उक्त-विषयेण सम्बन्धम् एव इयम् जानाति । तेन याचित्वा स्वाधीनत्वम् प्रापिता खलु इयम् इति वदति । तस्य चेद् इन्द्राय इव न दातव्यास्यै, तस्य यदि, अस्या भवत्य् एव । तस्येयम् न भवति इति निवर्तयितुम् न शक्या । "इयम्" इति वदति — प्रत्यक्षे ऽपि युष्माकम् संशयो ऽनुवर्तते किम् ? इति वदति । भूत-कालिकम् अप्य् अस्याः वर्तमान-कालिकम् इव भासते, भूमिम् आक्रान्तवान् न इदानीम् द्रष्टुम् शक्यते । दिवम् प्रणम्य — अतीत-कालिकम् अपि यथा वर्तमान-कालिकम् इव भासते, तथा लोकान्तर-स्थम् अप्य् अत्र भासते । "तत्तीरम् एतत्तीरम्" (पेरिय॰ ति॰ मो॰ ५.३.२ (परमपदम् )) इति प्रकारेण तेषाम् एतद्-दशापेक्षया स देशः सन्निहितो भासते किल, अस्माकम् तु तद्-देशापेक्षया अयम् देशो तथा सन्निकृष्टो भवति । आष्टिषेणाश्रमे[^04_04_1_6] स्थित्वा परम-पदम् अपश्यत् खलु केचन । नाम-साम्येन ऊर्ध्वाकारेण च, इमम् आकाशम् परम-पदम् इति प्रणमति । तस्य नित्य-वास-स्थानम् वैकुण्ठः — यत्र मया संश्लिष्य विश्लेषः कृतस् तद्-वद् विश्लेष-व्याप्तो
 
@@ -181,7 +180,7 @@ Unto Him who has my daughter thus entranced, what to do?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पुत्री के विषय में पूछने आयी हुई सखियों के प्रति उस के वृत्तान्त को सुनाती हुई नायिका की माताश्री कहती हैं कि- 'इस के स्वामी ने इसे उन्मत्त बना दिया है; अब में, इस के निमित्त क्या करू ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -267,5 +266,107 @@ Viśvāmitra: When Rāma and Lakṣmaṉa accompanied the sage to help him throu
 \(iii\) Parāṅkuśa Nāyakī, pointing to the sky, says that ‘Vaikuṇṭa’, the permanent abode of the Lord is over there. This has a parallel in Śloka 16 of chapter 160 of Vanaparva in Mahā Bhārata, where a few people are said to have had a glimpse of the Heaven, right from the hermitage of Ārṣṭiṣeṇa, the Rāja ṛṣi.
 
 Unable to visualise the actual setting in Heaven, tears come to Parāṅkuśa Nāyakī’s eyes and musing on the Lord’s blue complexion, she says her Lord is of oceanic hue. The mother just doesn’t know how to deal with the situation, whether to ask her daughter to await His arrival patiently or to request Him to come quick and meet her daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – The divine mother (of parAnkuSa nAyaki) feels sorrowful saying “emperumAn has made her go mad; what shall I do?” while explaining her daughter’s situation to those who came to enquire about her daughter.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In first pAsuram, the mother says to those neighbours who came to enquire about her daughter “My daughter became disturbed meditating upon bhagavAn‘s relationship with spiritual realm and material realm and on seeing the earth and the sky”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNai – earth  
+irundhu – sitting  
+thuzhAvi – searching with the hands  
+idhu – this  
+vAmanan – as vAmana who begged, measured and accepted (so others cannot claim ownership)  
+maN – earth  
+ennum – says;  
+viNNai – sky (which is high up)  
+thozhudhu – performing anjali (joined palms)  
+avan – he (bhagavAn)  
+mEvu – eternally residing  
+vaikuntham – SrIvaikuNtam (which indicates paramavyOma – supreme/spiritual sky)  
+enRu – saying so  
+kai – indicating with her hand  
+kAttum – will show (to others);  
+uL – inside (her heart)  
+nIr – tears  
+kaNNai – beyond eyes  
+malga – to flow  
+ninRu – staying
+
+(in this manner, manifesting to me, these two vibhUthis (spiritual and material realms) which are related to him)  
+kadal – invigorating like ocean  
+vaNNan – emperumAn showing, with unlimited aspects, his beautiful form, making me experience him  
+ennum – says;  
+annE – Oh mother!  
+en – my  
+peNNai – (young) daughter  
+peru – in this amazing way  
+mayal – madness  
+seydhArkku – one who caused  
+pey vaLaiyIrE – Oh ones with fitting bangles!  (unlike my daughter’s bangles which keep slipping)  
+en – what  
+seygEn – shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+\[my daughter\] sitting down, searching for with the hands on earth, says “this is the earth which was begged, measured and accepted by vAmana”; performing anjali towards the sky, she is saying “that is SrIvaikuNtam, where bhagavAn is residing eternally” and indicating with her hand, shows it to others; with the tears from inside flowing beyond her eyes, she says “emperumAn with unlimited aspects, who made me experience his beautiful invigorating form, (manifesting his two vibhUthis)”; Oh mother! Oh ones with fitting bangles! What shall I do to the one who caused madness to my young daughter in this amazing way?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNNai irundhu thuzhAvi* – She will search with her hands, for all the vastness of earth which was under his divine feet as said in thirunedunthANdagam 5 “*maN muzhudhum agappaduththu ninRa endhai*” (my father who stood having all earth under his divine feet). She likes the earth only due to its relationship with bhagavAn; but his relationship is not specific to single entity/object. \[Was there anyone who was attached to places related to bhagavAn?\] SrI rAmAyaNam bAla kANdam 29.22 “*mayAthu bhakthyA thasyaiva vAmanasya upabhujyathE*” (Due to my devotion to vAmana, I have an attachment to this land). SrI rAma asked sage viSvAmithra “What is this beautiful hermitage which is in front of us?” and sage viSvAmithra replied “Previously, this place known as sidhdhASrama, was inhabited by SrI vAmana; after he arrived here, out of devotion towards him, I would often just stay here with great attachment to this land”. Those who have attachment towards bhagavAn will not let go \[of such objects that are related to him\] as said in mahAbhAratham AraNya parvam “*vishNur mAnusha rUpENa chachAra vasudhAthalE*” (vishNu assumed the human form of chakravarthi thirumagan (son of dhaSaratha chakravarthi) and wandered on this earth).
+- *irundhu* – It appears that, before this state \[of being seated\], she was going through agony and was standing, walking etc in a disorderly manner.
+- *thuzhAvi* – It appears that she cannot let go of the earth; Like a person with piththa (a type of imbalance in bile fluid) cannot take his hands off sandalwood paste \[which gives coolness to the body\]; if takes his hands off, he will be affected with over-heating of his body.
+
+While they are looking at her and thinking “she looks confused”, she is looking at them and saying “are you confused?” \[she is properly engaged thinking about vAmana and has become bewildered, while they are not thinking about emperumAn and being clear\].
+
+- *vAmanan maN idhu ennum* – She says “Isn’t this vAmana’s earth?”. She says “isn’t this gandha (fragrance) from the divine feet \[of vAmana\]?”. Earth is famously known as “*gandhavathi pruthivI*” (Earth has fragrance); but she (parAnkuSa nAyaki) knows that it is due to the relationship with bhagavAn who is known as “*sarvagandha:*” (source of all fragrance). She says “He begged and made it his own”. When it is his, he need not give it to her as he gave it to indhra; when it is his, it naturally belongs to her too. It is not possible to get her away from searching the earth saying “It does not belong to him”.
+- *idhu ennum* – When it is prathayaksham (perceivable by the eyes), do you still have doubt about the ownership of the earth? While she can perceive now, what happened in the past \[vAmana measuring the world\], she cannot \[physically\] see emperumAn, who measured it, now.
+- *viNNaith thozhudhu* – As she was able to perceive now, what happened in the past, she is also able to perceive the interactions of the other \[spiritual\] world right here. As said in “akkarai, ikkarai” (there, here), for them \[AzhwArs\], even here \[in this material realm\], the other \[spiritual\] world will be visible clearly; just like, for us, even there \[spiritual realm\], this material realm will be clearly visible. Some (dharmaputhra/yudhishtra and others) saw paramapadham when they were in the ASramam of sage ArshtishENa. Due to having same name \[vyOma (sky), paramavyOma (spiritual sky)\] and UrdhvAkAram (being in higher position), parAnkuSa nAyaki worships this sky as paramapadham.
+- *avan mEvu vaikuntham* – Unlike this place where he united with me and separated, SrIvaikuNtam is an abode where he never leaves. Highlights the difference between avathArams \[which have specific time frame\] and his presence in paramapadham \[which is eternal\]; and her not wanting to lose him \[like he is always in paramapadham\].
+- *kai kAttum* – Thinking about his singular form there and her state of not being to enjoy him there, becoming weak, unable to speak, she will simply point to that direction. Thinking about the presence of nithyasUris \[eternally free souls\] in paramapadham and about her own nature to be like them, yet not having that, becoming weak, becomes incapable of speaking further \[and just shows by sign language\].
+- *kaNNai uNNIr malga ninRu* – Tears start flowing from her eyes when she thinks about not being able to enjoy him eternally in paramapadham unlike avathArams \[which are time bound\].
+- *kadal vaNNan ennum* – He made her go mad by manifesting his \[beautiful\] form; she too highlights how he made her go crazy. His presence there resembles the embodiment of a dark sea properly – she talks about that.
+- *annE* – She is crying out “Oh mother!” out of great agony. It can also be “mannE”.
+- *en peNNai* – As said in “*yuvathiSchakumAriNi*” (one who is both a youth and child – the transition stage), she is not yet matured to be united with emperumAn.
+- *peru mayal seydhArkku* – He gave more agony to her than the agony of those who are in separation from him. She only looked at objects similar to him and grieved \[Here, the distinction between AzhwAr and other nAchchiyArs like sIthA, ANdAL is highlighted. They did not suffer as much as AzhwAr did in separation\].
+- *en seygEn* – Shall I bring him to her to relieve her from her agony? Shall I make her realize that she should wait until he arrives?
+- *pey vaLaiyIrE* – Oh ones with bangles! Like those who remain without wetting their feet even in great flood, you are remaining firmly with your bangles! Can you tell me how you retain your bangles? I will also try to apply that to my daughter \[In traditional literature, it is shown that when in sorrow of separation, one becomes weak and the bangles will slip from the hands\].
+</details>
 </details>
 </details>

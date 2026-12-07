@@ -1,10 +1,9 @@
 +++
 title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळियेन्दि"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 अथ भगवति तत्-संश्लेषम् अस्यै प्रदाय
@@ -13,7 +12,7 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 जिगमिषति कान्तं वार्यमाणाऽम्बयाऽऽल्या ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - स्रग्धरा ।
 </details>
@@ -38,7 +37,7 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 तृतीयदशके - पूर्वम् 'न्यस्तपादा न्यस्तहस्ते' (स॰ ७.२.४) इत्य् उक्त-प्रकारेणास्यां मोहं प्राप्य शयानायाम्, अस्याः पूर्वं सखीष्वपि भूमिं गतासु, [[श्रीमातेकाऽस्या|श्रीमातैका ऽस्याः]] दशामनुसन्धाय समीपे स्थित्वा ऽऽक्रोशद् इतीदं निवृत्तम्, इयं [[नायको|नायकी]] स्वयम् एवोत्थाय पाद-गतिम् आसाद्य [[गमनर्योग्यां|गमन-योग्यां]] दशां प्राप । तस्य निदानम् - 'आश्रय-शून्यानाम् [[आश्रयणायें|आश्रयणाय]] [[स्थितवर 'न्निति|स्थितवन्न् इति]]' (स॰ ७.२.७) - श्री-रङ्गनाथस्य स्वामिनो ऽशरण्य-शरण्यत्व-प्रभृतीनाम् अस्या अवलम्बन-भूतानां गुणानां सौन्दर्यादि-विग्रह-गुणानां च स्वयं वाचा प्रलपनं मात्रोक्तानां श्रवणं च तेन धृतिमवाप । गतान् प्राणान् निवर्तयितुं शक्तः खलु गुण-स्वभावो भवति । पूर्वोत्पन्नो मोहो निवृत्तः, विश्लेष-व्यसनानुसन्धान-क्षमा च जाता, पश्चात् 'तम् अप्राप्य न तिष्ठामी'त्य् अवसादो जातः, तद्-अलाभेनावसन्ना, अस्याः क्षुधाया अनुरूपतया समीपे तेन्तिरुप्पेरै-दिव्य-देशे विराजमानस्य मकर-दीर्घ-पत्र-कर्णस्यावेक्षितादिष्व् अपहृत-चित्ता सती, 'तद्-आवास-स्थानं गच्छेयम्' इत्य् उदयुनक्, पूर्ववत् सख्यो माता चेमां परिवार्य स्थित्वा 'तवैतावद् अतिमात्र-प्रावण्यम् अनुचितम्, अस्माकम् इदम् अपवादे पर्यवस्येद्' इत्य् अवदन्, 'युष्माभिरुच्यमानेनानेन किंचित्-प्रयोजनं न सिद्धयेत्, अहं तस्मिन्न् अपहृत-चित्ता ऽभवम्, तस्माद् अहम् एव
 
@@ -58,7 +57,7 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में यह बताया गया कि - श्रीशठकोप नायिका के विश्लेष दुःख
 को प्राप्तकर मूर्छित होने पर उसकी सखियाँ भी मूर्छित हो गईं; तब माताश्री, समीप में बैठकर पुत्री के दुःख का वर्णन कर रही थी; किन्तु इस दशक में नायिका को स्वयं उठकर चलने का सामर्थ्य प्राप्त है; यही पूर्व दशक से इस दशक की विशेषता है। इसका कारण यह है कि — उस मोहदशा में श्रीरङ्गनाथ भगवान् के शुभगुणों का अनुसन्धान और शुभनामों का स्वयं उच्चारण, माता के मुख से निकले हुए शुभ नामों का श्रवण भी चलता रहा। इससेनायिका को कुछ धैर्य हुआ । भगवान् के गुणों की यह महिमा है कि वे निकले हुए प्राणों को भी लौटा सकते हैं । विरह दुःख को सहने का सामर्थ्य तो मिला, पर प्रियमिलन की आतुरता बढ़ती गई । फिर उसे शान्त करने के लिये यह नायिका, आल्वार तिरुनगरी के पास में रहने वाले “तेन्तिरुप्पेरै" दिव्यदेश में विराजमान मकरकुण्डल धारी भगवान् की सन्निधि में जाने लगी । यह देखकर माता, सखी और पास-पड़ोस की स्त्रियाँ मिलकर नायिका को समझाने लगीं कि - उत्तम कुल में उत्पन्न तुम्हें इस प्रकार अतिमात्र प्रेम करना और स्वयं नायक के पास जाना उचित नहीं है, इससे हमारे कुल में कलङ्क लगेगा । इस पर नायिका ने कहा- माता व सखियों ! आप लोगों के इस प्रकार समझाने से कोई लाभ नहीं, मेरा मन उधर आकृष्ट हो चुका है, अत: 'मैं अकेले चली गई', यह अपवाद न आने पावे इसके लिये आप लोग सहायक बनकर, मुझे वहाँ पहुँचाने का विचार करो। इस प्रकार नायिका अपने दृढ़ निश्चय को इस दशक के माध्यम से अभिव्यक्त कर रही है ।
@@ -71,5 +70,62 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The bliss of the union of the Nāyaki and Lord Raṅganātha having overflown its continents, the Lord hit upon a method whereby the enjoyment could be stabilised instead of the Nāyaki being swept off by its exuberance. He went to Tentiruppēreyil, near the Āḻvār’s birth-place, game-hunting by way of relieving the distress of the people over there from the depredations of wild animals. The Nāyaki herself equipped Him with weapons, went with Him straight to the outer gate and bid Him farewell, wishing Him success. The Lord, mounted on Garuḍa, threw a bewitching parting glance at her. But then, she couldn’t bear the separation and insisted that she would also go to Tentiruppēreyil to join her Lord, in the face of opposition from her mother, mates and other, kinsmen. The Nāyakī, bent upon going, suggests a via-media namely, if they are against her going alone, they could as well escort her to the place and leave her there with her Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the third decad – previously, AzhwAr became pacified mediating upon the qualities of periya perumAL; still he desired for external experience and became very distressed; considering emperumAn‘s merciful presence in close proximity in thiruppErai to subdue that distress,  highlights the following aspects:
+
+1.  his being with distinguished weapons etc which are externally enjoyable 2.  his great supremacy and simplicity 3.  his attractive, beautiful limbs etc 4.  his being with amazing qualities which are enjoyable 5.  his eliminating unfavourable aspects 6.  his great magnanimity 7.  his destruction of great enemies 8.  the manifestation of great devotion towards him 9.  his protection during deluge 10. his crushing of enemies of his devotees
+
+Meditating upon these aspects, AzhwAr had great urge to reach the dhivyadhESam where such emperumAn is residing. AzhwAr informs about this desire to those caring relatives and friends who are in his close proximity. This scenario is explained as, AzhwAr assuming a feminine mood and desiring to go to his divine consort makara nedunguzhaik kAdhar emperumAn who is residing in thenthiruppErai (thenthiruppEreyil). At that time, her friends and mothers try to stop her saying “this is not proper etiquette \[you have to wait for his arrival to accept you\]”; she tells them “I cannot avoid going there; either you all take me there or else I will go myself” and mercifully reveals her determination through these pAsurams.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+Previously, as said in thiruvAimozhi 7.2.4 “*itta kAl itta kai*” (foot and hand, remained wherever they were placed), parAnguSa nAyaki remained unconscious; her friends were down even before her; her mother alone called out considering her state, but gave up in the end; finally she regained consciousness and started walking. The reason for her regaining consciousness is, she sustained herself by constantly uttering the qualities of periya perumAL such as aSaraNya SaraNyathva (being the refuge for those without a refuge) etc which she seeks and the qualities of his divine form such as beauty etc, and hearing the same from her mother. The qualities are such that they will bring back life in a dead person.
+
+After regaining consciousness, being able to think about the suffering of separation, she reached the state of not sustaining without attaining him, and due to not having that desire fulfilled , she became distressed. Her heart became captivated by makara nedunguazhaik kAdhan emperumAn who resided in close proximity in thenthiruppEreyil to subdue her anxiety, she decided “I will go to his divine abode”. As before, her friends and mothers surrounded her and said “You should not have so much love; this will lead to disrepute to us”; she replies “there is no use of your advice; my heart is captivated by him; hence, you help me go there to avoid the blame of me leaving without your consent” and informs her determination to them.
+
+Alternatively, piLLAn explains it in this manner.
+
+As it is said in thiruvAimozhi 7.2.11 “*mugilvaNNan adiyE – ivaL aNugi adaindhanaL*” (she reached the divine feet of periya perumAL only), as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham*” (I enjoyed blissfully with SrI rama for twelve years), parAnguSa nAyaki enjoyed overwhelming bliss with periya perumAL for a long time, both their individual identities will perish due to that overwhelming union unless there is a separation in between; as they are now interacting as a single \[different\] entity due to the union, without the separation their individual identities will be lost; at this time, emperumAn who always looks out for the survival of both the entities, proposes to separate, and as parAnguSa nAyaki does not know about separation \[she has such overwhelming experience in union that she has forgotten about previous separation\], she thinks “Oh! may be this is one aspect of our enjoyment together” and allows him to separate; emperumAn, leaves citing his going for hunting as the reason and she bids farewell by accompanying him up to the gate – now, the separation will show its real impact certainly; subsequently, she started anguishing; seeing this, her friends and mothers asked her “what are you thinking about?” She said “As the divine daughter of SrI janakarAja accompanied SrI rAma and enjoyed the places where he sat, stood and roamed around, I too desire to be with him where he is”. They said “that does not fit your nature of being a modest wife; your words are invalid”. She said “What is the point in your stopping me? I cannot remain here; it is better if you took me over there”. They said “We won’t agree to do that”. So she said “I will go alone if I have to”.
+
+\[SrI rAmAyaNam sundhara kANdam 33.17 is explained here\]
+
+- *samA dhvAdhaSa thathrAham* – I who cannot even get momentary audience of him, enjoyed with him for a long time previously!
+- *rAghavasya nivESanE* – In the mansion of my father-in-law, as he eliminated all the hurdles, I enjoyed his company for a long time.
+- *bhunjAnAmAnushAn bhOgAn sarva kAma samrudhdhinI* – I enjoyed all pleasures as said in thaiththirIya upanishath “*sarvAn kAmAn*” (all pleasures). \[Are all qualities fully present in SrI rAmAvathAram?\] Here it is unlike that; as said in SrI rAmAyaNam ayOdhyA kANdam 2.26 “*bahavO nrupa kalyANa guNA: puthrasya santhithE*” (Oh emperor! You son (SrI rAma) has many auspicious qualities), the qualities are doubled here.
+
+With this, it is explained that as we cannot withdraw our senses from worldly pleasures, AzhwAr cannot be withdrawn from bhagavath vishayam. Our attachment to worldly pleasures arises from karma; his attachment to bhagavAn arises from his mercy.
+
+The words which are seen here as spoken by the mother \[of parAnguSa nAyaki\] are a special mood/state of AzhwAr; speaking as the divine consort of emperumAn is also a special mood/state of AzhwAr; among these when AzhwAr speaks as the mother who stops her daughter – he emphasises “what if the prAvaNyam (great love towards emperumAn) which is a natural quality of AthmA, becomes the upAyam (means) to attain him?” When he speaks as the daughter – he emphasises “as the upAyam is emperumAn only, isn’t it just natural to have prAvaNyam \[great love to reach him immediately\]?” Hence in these two different moods, AzhwAr himself reveals these two principles. This decad is great since parAnguSa nAyaki regained her composure and gained the ability to call emperumAn herself.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

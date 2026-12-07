@@ -1,7 +1,6 @@
 +++
 title = "०३ करुळप्पुट् कॊडिचक्करप्पडैवाननाड\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०१ - ०३</summary>
 
 करुळ पुट्कॊडि सक्क रप्पडै  
@@ -17,7 +16,7 @@ title = "०३ करुळप्पुट् कॊडिचक्करप्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[गरुडविध्वज|गरुड-ध्वज]] ! चक्रायुधाकाश-जनपद ! मन्-नील-जलद-वर्ण, अवस्तु मां वस्तु कृत्वा दास्यं स्वीकृतवान् । वैशद्य-शालि-[[चतुर्वेदाध्ये तबहुपुरुष-|चतुर्वेदाध्येतृ-बहुपुरुष-]]वृद्धि-स्थान-श्रीवरमङ्गल-नगरे, कृपां कृत्वा तत्र स्थितो न जानाम्य् एकं प्रत्य्-उपकारकम् ॥ ३ ॥
 </details>
@@ -38,7 +37,7 @@ I do not know what I can give to repay you:
 गरुडपक्षियन्नु ध्वजवागियू चक्रायुधवन्नुळ्ळवनागियू, परमपदवन्ने तन्न नाडन्नागियू, उळ्ळवने, नन्न कार्मुगिलवण्णने, शाश्वतवाद वस्तुवे अल्लद नन्नन्नु नित्यवस्तुवन्नागि माडि, नन्न दास्यवन्नु कॊण्डवने, परिष्कारवागि अरितुकॊळ्ळुवन्थ ज्ञानभण्डारद नाल्कुवेदगळन्नु बल्लवरु अनेकरु बाळुवन्थ तिरुशिरीवर मङ्गळ नगरक्कॆ कृपॆमाडि, अल्लिये, अर्चावतारियागि नॆलसिरुववने, निनगॆ प्रतियादवनन्नु \(हॆच्चिनवनन्नु\) बेरॆ यारन्नू काणॆनु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वैकुण्ठ-स्थान ! चक्रायुध ! [[नम|मम]] गरुड-[[व्यङ्क|??]] ! [[कालाकान्ते|कालाभ्र-कान्ते]] !
 कृत्वा [[सा पदार्थ|??]] [[स्वमसि|त्वम् असि]] च [[कृतवत्|कृतवन्]] किङ्करत्वेन युक्तम् ।
@@ -115,13 +114,13 @@ In between the preceding stanza and this one, there would appear to have ensued 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 "कृपां [[कुवित्यवदः|कुर्वित्य् अवदः]]", कृपां कुर्मः, तत्र को ऽपि प्रतिबन्धको नास्ति; तथापि, "शास्त्रफलं प्रयोक्तरि" (पूर्वमीमांसायाम् ३.७) "कर्ता शास्त्रार्थवत्त्वात्" (ब्र॰ सू॰ २.३.२३) इति हि मर्यादा, कृपा-प्रेप्सुष्व् अपि कैश्चिद् भवितव्यम् ? इति चेत्, इयम् उपरितनस्य कल्पिता मर्यादा ? प्रागपि काचनास्ति ? तस्मात्, अत्र किञ्चित्-कारं विहाय तव कृपया [[कुवित्याह|कुर्वित्य् आह]] । [[एतावपर्यन्तमितः|एतावत्-पर्यन्तम् इतः]] पूर्वं त्वं निर्हेतुकं विषयीकृतवान्, अत उपर्य् अपि त्वया कृत्वाऽनुग्राह्य इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[गरुडविश्वज|गरुडध्वज]] - त्वं पूर्वं कृपां कृतवान् त्वां ज्ञात्वा वा ? मां ज्ञात्वा वा ? | [[गरु विध्वज|गरुडध्वज]] - - अन्यस्य अपि कस्यचिद् अपेक्षायोग्यं किं तवौन्नत्यम् ? गरुत्मान् ध्वजो यस्य तादृशी स्थितिः । कृपा-कूपार-विहगः खलु । चक्रायुध - तस्यागमनम् अप्य् अपेक्षते किम् अस्य स्थितिः ? [[कृपापूर्ण|कृपापूर्णं]] श्रीचक्रं किल । आकाश-जनपद - एकस्योद्वहनम् एकस्य धारणं[^7_3_1] च अपेक्षितं किम् ? निवासस्थानम् एव नालं किम् ? गरुत्मन्तं ध्वजत्वेन, श्रीचक्रमायुधत्वेन, परमपदं वासस्थानत्वेन युक्त ! । गरुत्मत उपरि धारणं, श्रीचक्रस्याविचलनं धारणं वा, परमपद-निवासस्थानकत्वं वा, इदं जातं सर्वाधिकस्य वस्तुनो लक्षणम् ; अस्यैकैकस्यैव पर्याप्तत्वे ऽपि, सर्व-प्रकार-परिपूर्णत्वेन स्थितिः । गरुडवि - विः = पक्षि-सामान्यम्, गरुड-रूपो विर् इति विशिष्यते । यद् वा, वि-शब्दः सामान्य-वाचको गरुड-रूप-विशेषं वदति, गरुड-शब्दो ऽपि गरुडस्य नित्य-नियत-स्वभावं प्रतिपक्षोपरि क्रोधं वदति । [[महत्तवौ- न्नत्यं|महत्त्वौन्नत्यं]] न पश्यसि चेत्, वृष्टि-स्थलं[^7_3_2] वा पश्येः । [[मद्विषय|मद्-विषये]] [[औदार्य|औदार्यं]] [[कृतवन्|कृतवान् ।]] मम [[योग्यता- मनवलोक्य|योग्यताम् अनवलोक्य]] प्रयोजन-निरपेक्षम् अकरोः । कृतम् औदार्यं किम् ? । अवस्त्व् इत्य् आदि - पूर्व विद्यमानस्य वस्तुनः एकम् उत्कर्षं कृतवान् किम् ? 'असन्न् एव स भवति' किल विषयीकारात् प्राक्, इदानीम् एकं वस्तु कृत्वा, 'सन्तम् एनम्' इत्य् [[उज्जीवनाई|उज्जीवनाहं]][^7_3_3] कृतवान् । दास्यं [[स्वी- कृतवान्|स्वीकृतवान्]] - 'महा-पुरुषाणां सत्ताम्' (स॰ ३७५) इत्य् उक्त-प्रकारेण नित्य-सिद्धः कर्तव्यं [[कंङ्कर्य|कैङ्कर्यं]] किल मया कृतं स्वीकृतम् । उत्पादन-मात्रं किम् ? जीवन-प्रदानम् अपि कृतम् । [['नोलजलदे 'ति|'नीलजलदे'ति]] फलन-प्रकारः किल । दास्यं स्वीकृतवान् इत्य् अनेन - 'चरणाव् आश्रित्य वर्धस्व' इत्य् उक्ति-योग्यता-करणमात्रम् उच्यते । [[अज्ञाननिवृत्तिमत्यानन्दं|अज्ञान-निवृत्तिमत्य् आनन्दं]] प्राप्तेनैवम् उक्तत्वात् [[स्वविकर्षोत्ति ज्ञनिकार्या|स्वविकर्षोक्तिर् ज्ञानिकार्या]] ; 'ईश्वरो ऽहम्' इति स्थितिर् अज्ञानकार्या । [[वैशद्यशालि-चतुर्वेदाध्येतु-|वैशद्यशालि-चतुर्वेदाध्येतारः]] - [[सम्यगबगत बेवता- त्पर्यकाः|सम्यगवगत-देवता-तात्पर्यकाः]] । ज्ञानातिशयवन्तः, [[चतुविधवेदांश्च|चतुर्विध-वेदांश् च]] यथेष्टं निर्वोढुं शक्ताः । बहु-पुरुष - एको द्वौ वा न, श्रीवैकुण्ठ इव सङ्घशः सङ्घशस् तथाविधा वर्तन्ते । वृद्धि-स्थान - वेदार्थ-भूतं[^7_3_5] दृष्ट्वा ऽनुभवन्ति । तीर्थेषु वर्तमानानां सत्त्वानां पाप-निवृत्तिर् न स्यात् ज्ञानाभावात् ; अत्र ज्ञान-सहित-वृत्तिमन्तो भवन्ति । [[श्रीवरमंगल नगरे|श्रीवरमङ्गल-नगरे]] कृपां कृत्वा तत्र स्थितः - तत्रत्यानां स्वात्मानं दत्त्वा स्थितस्य स्थितिः स्व-लाभ इति जानाति । श्रीवरमङ्गल-नगर-स्थानां प्रार्थनां विना, तेषु कृपया ऽऽगत्य स्थितः । मम दास्यं स्वीकर्तुं तत्रागत्य स्थित इति वा । 'कैङ्कर्य-पर्यन्तां स्थितिम् अकुर्म, इतः परं तस्य विच्छेदो मा भूद् इति तत्रागत्य स्थितः । न जानाम्य् एकं प्रत्य्-उपकारम् - [[स्वयैतत्पर्यन्तं|त्वयैतत्पर्यन्तं]] कृतस्योपकारस्य, अहम् एकं कर्तुं न जानामि । इतः पूर्वं कृतस्योपकारस्य[^7_3_6] कश्चन हेतुर् मय्य् अस्तीति वद वा उपर्य् अपि त्वम् एव निर्वाहं कुरु वा । तव सद्भावाद् अकुर्मेति न वक्तुं शक्यते त्वया, अवस्तु मां वस्तु कृत्वा किल दास्यं स्वीकृतवान् ॥ ३ ॥
 
@@ -134,7 +133,7 @@ In between the preceding stanza and this one, there would appear to have ensued 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! आपने आज तक मुझ पर निर्हेतुक कृपा की, अब आगे भी उसी प्रकार अनुग्रह करें; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -194,5 +193,164 @@ In between the preceding stanza and this one, there would appear to have ensued 
 1
 
 ता। ऎलै गरुडध्वजनाद स्वामिये ! चक्रपाणिये ! परमपद नाधने ! नीलमेघवर्णने! असत्कायनाद नन्नन्नू कूड ऒन्दु (गण्यवाद) वस्तुवॆन्नुवन्तॆ माडि नन्न (वाचिक) कैङ्करवन्नु अङ्गीकरिसि इरुत्तीयॆ. ज्ञानातिशयवुळ्ळ चतुर्वेद विद्वररु अनेकरु बाळुव श्री वरमब्बलनगरदल्लि कृपॆयिन्द वासमाडि इरुव स्वामिये ! नानु (अकिञ्चननादुदरिन्द) ऒन्दु साधनवन्नू पडॆद वनल्ल, याव प्रत्युपकारवन्नू तिळिदवनल्ल. (नीने नन्नन्नु रक्षिस बेकॆन्दु भाववु )
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, emperumAn asks “What is the gain for me to accept you?”, and AzhwAr replies “I cannot see any gain for you who are complete in all manner, in accepting me who am very inferior; you did only out of your mercy. In the same manner, please fulfil my desires too”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I have not done any favour in return for the your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsruam. emperumAn says “You said ‘show me mercy’; Alright, we will do; nothing to worry there; but as said in pUrva mImAmsA “*SAsthrapalam prayOkthari*” (When AthmA becomes karthA (doer), SAsthram is of use) and in brahma sUthram “*karthA SAsthrArthavathvAth*” (If SAsthram is of use, AthmA should be the doer), those who receive the mercy should also have something in them”, and AzhwAr replies “is this a rule only for what is to come? did I have anything previously \[when you blessed me originally\]? hence, give up the expectation of even a little bit from me and just do it out of your mercy”. AzhwAr says “Just as you have acknowledged me out of your causeless mercy to get me thus far, you have to mercifully do the rest as well”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karuLan – garuda  
+puL – bird  
+kodi – as flag  
+chakkaram – divine chakra (disc)  
+padai – as weapon  
+vAnam – paramapadham (spiritual realm)  
+nAda – have as kingdom
+
+(you who are ultimately apt in this manner)  
+kAr mugil – like a dark cloud (which does not expect anything from the recipient of its rain)  
+em – bestowed for me  
+vaNNA – having a form
+
+(with that beautiful form)  
+poruL – as an entity  
+allAdha – cannot be considered, as said in “*asannEva*” (non-existent)  
+ennai – me  
+poruL – to realize my nature  
+Akki – acknowledge
+
+(furthermore)  
+adimai – vAchika kainkaryam (service by speech)  
+koNdAy – being the one who accepted
+
+(to conduct that fully)  
+theruL – great knowledge  
+koL – having  
+nAl – four types  
+maRai – vEdhams \[sacred texts\]  
+vallavar – who have mastered (at their will)  
+palar – many  
+vAzh – living (endowed with bhagavath anubhavam (experience of lord))  
+sirIvaramangala nagarkku – to SrIvaramangala nagar  
+aruL – infinite mercy  
+seydhu – showed  
+angu – there  
+irundhAy – oh one who is residing!
+
+(in this manner, for the favours you have done previously)  
+oru – a  
+kaimmARu – gratitude, return of favour  
+aRiyEn – do not know that I have done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realize my nature; he acknowledged and accepted my vAchika kainkaryam; Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
+
+The remainder of the sentence \[which is to be assumed\] is – this being the case, please show your mercy to fulfil the rest of the aspects too and to be recited along with previous pAsuram’s ending “*thamiyEnukku aruLAy*” (bless me who is lonely). “*karuLap puL*” also means dark-nosed garuda. “*theruL koL nAnmaRai*” – “*theruL koL*” (having clarity) can be seen as an adjective to vEdham itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karuLap putkodi* – did you bestow your mercy earlier upon me knowing you \[your greatness\] or me \[my lowliness\]!
+- *karuLap putkodi* – Is your supremacy such that, it needs anything more? Your supremacy is such that you have periya thiruvadi (garudAzhwAr) as your flag. garudAzhwAr is known as said in thiruvAimozhi 1.4.6 “*aruL Azhip puL*” (garudAzhwAr who is an ocean of mercy).
+- *chakkarap padai* – Is the chakra present such that, there is need for garudAzhwAr to appear \[No, chakra itself is sufficient to prove his supremacy\]? sudharSana chakra is said as in thiruviruththam 33 “*aruLAr thiruchchakkaraththAl*” (the chakra which is filled with mercy).
+- *vAna nAda* – Should he be carried by something (garudAzhwAr) or hold something (chakra)? Is his residence itself not sufficient? He is having periya thiruvadi as flag, divine chakra as weapon and paramapadham as residence. Riding on periya thiruvadi, holding chakra without getting tired and having paramapadham as his residence – these are the identification marks of the supreme lord; though just one of these is sufficient for him, it is explained here that he is complete in all aspects here.
+- *karuLap puL* – puL indicates bird species, and it is specifically highlighted as garuda bird. As “IdE” is written as “ILE” in thamizh, garuda is written as karuLa. Alternative explanation – karuL indicates black, which means anger and hence saying “garuda who is angry on the enemies”. It is said in periyAzhwAr thirumozhi 4.9.3 “*karuLudaiya pozhil marudhu*” (the two angry marudha trees appearing like a garden).
+- *em kAr mugil vaNNA* – Did you see your supremacy or the entity \[me\] on which you are showering your mercy! Oh one who manifested your magnanimity all the way down to me! You did this without any expectation, without seeing my \[lowly\] nature.
+
+When asked “What is the favour done by emperumAn?”, AzhwAr says,
+
+- *poruL allAdha …* – Did you elevate a pre-existing entity? Prior to your acceptance, I was as said in thaiththirIya upanishath “*asannEva sa bhavathi*” (one who is ignorant of God, is considered to be non-existent) and you uplifted such me as said in the same passage “*santhamEnam*” (the learned people accept him to exist).
+- *adimai koNdAy* – You engaged me in service which is performed by nithyasidhdhars (eternally free souls) as said in thiruvAimozhi 3.7.5 “*peru makkaL uLLavar*” (for the nithyasUris who have greatness of having parama sAmyApaththi (having similar qualities to those of bhagavAn‘s)). Not only you created me, you also helped me live. This is how \[by accepting my service\] what he said in “*kArmugil*” (dark cloud), materialized \[like a cloud will give life to the crops etc\]. AzhwAr indicates what is said in thiruvAimozhi 1.1.1 “*adi thozhudhezhu*” (worship his divine feet and rise) by the term “*adimai koNdAy*“. As AzhwAr who was divinely blessed by emperumAn with knowledge and devotion speaks in this manner \[i.e., very lowly of himself\], it is to be understood that the result of true knowledge will make one highlight his/her own faults; being egotistic as said in “*ISvarOham*” (I am God) is the result of ignorance.
+- *theruL koL nAnmaRai vallavar* – Those who have understood the essence of vEdham clearly. Those who are having great wisdom, and are able to excel in vEdham which is divided into four categories (namely rig, yajur, sAma, atharvaNa).
+- *palar –* Not just one or two, but many groups as seen in SrIvaikuNtam (the spiritual realm).
+- *vAzh* – Those who visualise and enjoy emperumAn who is the essence of vEdham. Though many creatures live in holy rivers, their sins do not get washed up since they lack knowledge \[about self, bhagavAn, the sacred nature of the river they live etc\]; unlike these creatures, the residents of this dhivyadhESam have both knowledge and adequate practice.
+- *sirIvaramangala nagarkku aruL seydhu angu irundhAy* – He is residing there giving himself to the residents there and considering such act of his as his own gain. It was not that the residents of sirIvaramangala nagar requested emperumAn to come and stay there, but out of his own natural compassion, he descended there.  Also explained as – you descended there to accept my \[AzhwAr‘s\] service. You thought “We have brought AzhwAr up to kainkaryam, and hence there should not be any break” and descended there.
+- *aRiyEn oru kaimmARE* – For all that you have done, I do not know if I have done anything \[in return\]. If you say that I have done something to trigger your mercy \[since I do not know what I have done\], still you have to fulfil the subsequent aspects. You cannot say “I helped you since you existed”, since I have already mentioned “*poruL allAdha ennaip poruLAkki adimai koNdAy*” (You made me exist as an entity, when I remained like a non-existent entity, and then accepted my service).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr says “I have not done any favour in return for your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
+
+*karuLap putkodi chakkarappadai vAna nAda em kAr mugil vaNNA*  
+*poruL allAdha ennaip poruL Akki adimai koNdAy*  
+*theruL koL nAn maRai vallavar palar vAzh sirIvaramangala nagarkku*  
+*aruL seydhangirundhAy! aRiyEn oru kaimmARE*
+
+emperumAn is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realise my nature; he acknowledged and accepted my vAchika kainkaryam. Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। परत्वत्तै वॆळियिडुम् सिऱन्द तिरुमेऩिगळैक् कॊण्डु, ऎऩ्ऩै एऱ्ऱुक्कॊण्डु ऎऩ् तॊण्डैयुम् एऱ्ऱुक्कॊण्ड उबगारत्तुक्कु नाऩ् ऎऩ्ऩ कैम्माऱु सॆय्देऩ् ऎऩ्गिऱार्।
+
+*करुळप् पुट्कॊडि सक्करप्पडै वाऩ नाड ऎम् कार् मुगिल् वण्णा*  
+*पॊरुळ् अल्लाद ऎऩ्ऩैप् पॊरुळ् आक्कि अडिमै कॊण्डाय्*  
+*तॆरुळ् कॊळ् नाऩ्मऱै वल्लवर् पलर् वाऴ् सिरीवरमङ्गल नगर्क्कु*  
+*अरुळ् सॆय्दु अङ्गिरुन्दाय्! अऱियेऩ् ऒरु कैम्माऱे*
+
+करुडऩागिऱ पऱवैयैक् कॊडियागवुम् तिरुवाऴियै आयुदमागवुम् परमबदत्तै नाडागवुमुडैय काळमेगम् पोले ऎऩक्कागक्कॊडुत्त तिरुमेऩियै उडैयवऩाय् ऒरु वस्तु ऎऩ्ऱु निऩैक्कमुडियादबडि इरुन्द ऎऩ्ऩै स्वरूबत्तै उणर्न्दवऩाग आक्कि, वासिग कैङ्गर्यत्तैयुम् एऱ्ऱुक्कॊण्डाय्। उयर्न्द ञाऩत्तै उडैयवराय्क्कॊण्डु नाऩ्गु वेदङ्गळैयुम् नडत्तवल्लवर्गळ् पलरुम् वाऴुम् सिरीवरमङ्गलनगरुक्कु अरुळैप्पण्णि अङ्गे इरुक्किऱवऩे! नी सॆय्द उबगारत्तुक्कु ऒरु कैम्माऱु नाऩ् सॆय्ददागत् तॆरियविल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 3**  
+आऴ्वाररु हेळुत्तारॆ , “ नानु निनगागि एनन्नू माडलिल्ल. नीनु ननगॆ माडिद ऒळितिगागि मत्तु नन्नन्नु निन्न सेवकनागि ऒप्पिकॊंडिरुवुदक्कॆ बदलागि नानु एनू माडलु साध्यविल्ल .
+
+***करुळ प्पुट्कॊडि शक्करप्पडै वाननाड ऎन् कार्मुगिल्‍वण्णा  
+पॊरुळल्लाद ऎन्नै प्पॊरुळाक्कि अडिमैकॊण्डाय्  
+तॆरुळ्‍कॊळ् नान्मऱै वल्लवर् पलर् वाऴ् शिरीवरमङ्गलनगर्कु  
+अरुळ्‍शॆय्दङ्गु इरुन्दाय् अऱियेन् ऒरुक्कैम्माऱे॥***
+
+ऎंपॆरुमानरु गरुडपक्षियन्नु ध्वजवागियू , दिव्यचक्रवन्नु अवर आयुधवागियू मत्तु परमपदवन्नु तन्न राज्यवागियू हॊंदिद्दारॆ. अवरु तन्न कप्पुबण्णद तिरुमेनियिंद ननगॆ आशीर्वदिसुत्तारॆ. आ रूपदल्लिये नन्नन्नु ऒंदु असन्नेव (अचित्) वस्तुविनिंद नन्न निज स्वरूपवन्नु अरियलु परिवर्तनॆ माडुत्तारॆ. अवरु नन्न वाचिक कैंकर्‍यवन्नु ऒप्पिकॊंडु स्वीकरिसुत्तारॆ. श्रीवरमंगल नगरदल्लि वासवागिरुव नाल्कु वेदगळल्लि पंडितरागिरुव श्रेष्ठवाद ज्ञानवन्नु पडॆदिरुव जनगळे! नीवु अल्लिंद ननगॆ अपारवाद करुणॆयन्नु तोरिसिद्दीरि . ननगॆ नीवु माडिद उपकारक्कॆ हेगॆ कृतङ्ञतॆ तोरिसुवुदॆंदु ननगॆ तिळिदिल्ल ऎंदु आऴ्वाररु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** “नी आधिपत्यान्नि व्यक्तपरिचे विशिष्ठमैन चिह्नालुन्न नीवु नन्नु स्वीकरिंचि नी सेवलो  निमग्नुडनु चेसिन नीकु प्रतिफलमुगा नेनु ऎटुवंटि सहायं चेयलेनु” अनि आळ्वारु चॆबुतुन्नारु.
+
+करुळ पुट्कॊडि शक्कर प्पडै वान नाड! ऎन् कार्मुगिल्‌ वण्णा  
+पारुळ्‌ अल्लाद ऎन्नै प्पॊरुळाक्कि  अडिमै कॊंडाय्  
+तॆरुळ्‌ कॊळ्‌ नान्मऱै वल्लवर्‌ पलर्‌ वाळ् शिरीवर मंगलनगर्‌क्कु  
+अरुळ्‌ शॆय्दंगिरुंदाय्‌ ! अऱियेन् ऒरु कैम्माऱे (3)
+
+‌गरुड पक्षिनि तन ध्वजंगा, दिव्य सुदर्शन चक्रमु तन आयुधंगा, परमपदमु तन साम्राज्यंगा कलिगि उन्नवाडु ऎंबॆरुमान्; नन्नु अनुग्रहिंचिन नल्लनि मेघ वर्णमु कलिगि उन्नवाडु अतडु; आ रूपंतो, “असन्नेव” (अचित्) लो चॆप्पिनट्लुगा ऒक अचित् गा कूडा परिगणिंचबडनि नन्नु मार्चि ना स्वरूपान्नि नेनु ग्रहिंचेला चेसि, ना वाचिक कैंकर्यमुनु स्वीकरिंचाडु. नालुगु वेदाललो प्रावीण्यं उन्न गॊप्प ज्ञानुलु निवसिंचे श्रीवरमंगळ नगर्लो नित्य निवासुडवै उन्न नीकु प्रतिफलंगा कृतज्ञततो नेनु एमी चेयलेनु.
+</details>
 </details>
 </details>

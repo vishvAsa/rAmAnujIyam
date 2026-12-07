@@ -1,7 +1,6 @@
 +++
 title = "०५ वळिपट्टोडवरुळ्पॆऱ्ऱु मायन्कोलमलरडिक्कीळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६६ - ०५</summary>
 
 वळिपट्टोडवरुळ्पॆऱ्ऱु मायन्कोलमलरडिक्कीळ्  
@@ -14,7 +13,7 @@ title = "०५ वळिपट्टोडवरुळ्पॆऱ्ऱु म
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मार्गम् आश्रित्य धावितुं कृपां लब्ध्वा मायिनः सुन्दर-कुसुम-चरणयोर् अधः, सावर्तं धावत्-प्रभ-ज्योतिः समुद्र आनन्दं प्राप्य स्थितावपि।  
 [[नंच्यं|नश्यं]] प्राप्य संचरति शरीरे जनित्वा स्वगुणान् मयाऽभ्यस्य, सूक्ति-रूपतां प्राप्य संचरतः काव्यामृतस्य पानस्य सदृशं किं कृत्स्नम् ॥५॥
@@ -36,7 +35,7 @@ even though his body is not pure enough to sing those pāsurams?
 “भगवन्तन शेष, दासनॆम्ब नन्न स्वरूपक्कॆ हॊन्दुवन्था, कैङ्कर्यवन्नु पडॆदु, अदन्नु निरन्तरवागि माडुत्तले इरुवन्तॆ, भगवन्तन कृपॆयन्नु हॊन्दि, नदिगळल्लि उण्टागुव सुळिग ळन्तॆ, अल्लल्ले सुत्तुत्तिद्दु, प्रकाशमानवाद दीपद ज्योतियन्तिरुव प्रवाहदन्तिरुव वैकुण्ठक्कॆ होगि, स्वामिय सुन्दरवाद पुष्पदन्तिरुव पादगळ अडियल्लि अनुभविसुव आनन्दम, अदु अल्प पुरुषार्थगळाद ऐश्वर्य, कैवल्यक्कॆ ईडागुमदो? अथवा ई नश्वर शरीरदल्लि जनिसि, अवन कल्याणगुणगळन्नु अवनल्लिरुव प्रितियिन्द नीनु हाडुव कवितॆगळ रसपानक्कॆ समनागुमदो? स्वामिय विषयदल्लि प्रीतियुण्टागुमदक्कॆ संसारम विरोधियादुदे. आ विरोधवन्नु होगि सुमदु अवन कृपॆयॊन्दे,. तिरुवाय्मॊऴियन्नु हाडुमदू संसारदल्लिन भगवद् विरोधवन्नु होगलाडिसलॆन्दे. आगले नमगॆ भागवतर विषयदल्लू प्रीतियुण्टागुमदु. आद्दरिन्दले तिरुवाय्मॊऴिगॆ समनादुदु यामदू इल्ल. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लब्ध्वा कैङ्कर्य-मार्ग-स्थिति-जनक-कृपां मञ्जु-पुष्पाङ्घ्रि-मूले
 सावर्त-ज्योतिर्-ओघ-द्युति-सरिद्-उदितानन्द-लाभे ऽद्भुतस्य ।
@@ -86,7 +85,7 @@ Albeit possession of the meanest of bodies is my lot?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 एवम्-भूता भगवत्-प्राप्तिः, पूर्वोक्त-पुरुषार्थाश् च सर्वे समुदिता अपि, "दासानामृतभोजनाय वाङ्-माला अवोचम्" (स॰ ६.४.६) [[मयुक्त्तप्रकारेण|इत्य् उक्त-प्रकारेण]] भागवतानां प्रीतये तिरुवाय्मोलि गीत्वा दास्यं क्रियते इत्य् अनेन सदृशाः [^10_5_2] किम्? इत्य् आह।
 
@@ -94,14 +93,14 @@ Albeit possession of the meanest of bodies is my lot?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[मार्गमाश्रित्य|मार्गम् आश्रित्य]] धावितुं कृपां लब्ध्वा — कैङ्कर्ये नीतिं प्राप्य गन्तुं तस्य प्रसादं लब्ध्वा । नित्य-कैङ्कर्यं कर्तुम् । मायिनः — [[सौन्दर्यशीलादिभिराश्चर्यभूतस्य|सौन्दर्य-शीलादिभिर् आश्चर्य-भूतस्य]] । [[सुन्दरकुसुम- चरणयोरधः|सुन्दर-कुसुम-चरणयोर् अधः]] — दर्शनीय-कुसुम-वत् स्थितयोः [[श्रीचरणयोरधः|श्री-चरणयोर् अधः]] । [[सावर्तं|सावर्तं]] [[धावत्प्रभज्योतिः समुद्र|धावत्-प्रभ-ज्योतिः-समुद्रे]] — [[नदीप्रवाहवत्सावर्त|नदी-प्रवाहवत् सावर्तं]] [[गच्छत्तेजस्तरङ्गत्रति|गच्छत्-तेजस्-तरङ्गवति]] परम-पदे । "अत्यर्कानल-दीप्तं तत् स्थानम्" (भारते वनपर्वणि) इत्य् उच्यते किल । आनन्दं प्राप्य स्थितावपि — "[[’एष वानन्दयाति’|एष ह्येवानन्दयाति]]" इति [[तस्मि- नानन्दयति|तस्मिन् आनन्दयति]], आनन्द-निर्भरो भूत्वा स्थितावपि । कृत्स्नम् — [[पूर्वोक्तैश्वर्यादीनामप्यनेन|पूर्वोक्तैश्वर्यादीनाम् अप्य् अनेन]] सम्मेलने ऽपि । नैच्यं प्राप्य सञ्चरति शरीरे जनित्वा नैच्यस्यावधिभूतेनातिनिकृष्टेन शरीरेण जनित्वा । स्व-गुणान् — [[नित्यसूरीनपि|नित्यसूरीन् अपि]] मज्जयतः कल्याण-गुणान् । मया ऽभ्यस्य — नित्य-संसारिणा, तेषां गुणानां प्राप्ति-शून्येन मया ज्ञात्वा । सञ्चरतः — [[अन्तरवकाशाभावात्सूक्तिरूपेण|अन्तरावकाशाभावात् सूक्ति-रूपेण]] प्रवहेयुः । काव्यामृतस्य पानस्य सदृशं किम् — [[तिरुवा - यमोलिरूपामृतस्यानुभवेन|तिरुवाय्मोलि-रूपामृतस्यानुभवेन]] सदृशं किम् — धावत्-प्रभ-ज्योतिः-समुद्रे आनन्दं प्राप्य स्थितावपि — [[कृत्स्तम्|कृत्स्नम्]] । "तद्-दासेषु [[लघुमहामनुष्येषु|लघु-महा-मनुष्येषु]] मम [[नियन्तृष्वत्र|नियन्तृष्व् अत्र]] सञ्चरत्सु — [[समीचीनमहापरिमल- कुसुमचरणयोरधः|समीचीन-महापरिमल-कुसुम-चरणयोर् अधः]] प्रवेशः — सदृशः किम्" [[किमित्यवोचत्किल|किम् इत्य् अवोचत् किल]] पूर्वम् , तद् विहाय "[[काव्यामृतपानस्य|काव्यामृत-पानस्य]] सदृशं किं कृत्स्नम्" इत्य् आह । [[तदत्यजदिति|तद् अत्यजद् इति]] जातं किम् ? नात्यजत् । "[[’दासानाममृत- भोजनाय|दासानाम् अमृत-भोजनाय]] वाङ्-मालाः" इत्य् अभिधानात् तेषां [[दास्यकरणप्रकारोऽयम्|दास्य-करण-प्रकारो ऽयम्]] ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त ऐश्वर्यादि पुरुषार्थं तथा उनसे विलक्षण भगवत्प्राप्ति – ये सब मिलकर भी, भागवतों की प्रीति के लिए सहस्रगीति का गानरूप कैङ्कर्य के समान हो सकते हैं क्या ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -166,5 +165,146 @@ Albeit possession of the meanest of bodies is my lot?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is gradually working up the unique bliss of service unto the Lord’s apostles and Saints and holding a rapport with them, before which even the bliss of eternal service in the yonder Heaven, resplendent with the stream of whirling radiance at the lotus feet of the Lord of transcendent glory, pales into insignificance. In the earlier songs, possession of the wealth of all the three worlds and self-enjoyment in a disembodied state after final emancipation from bodily bondage, have been discarded as insignificant nothing, in comparison with the glory of service unto the Lord’s devotees. The Āḻvār does not mind acquiring the meanest of bodies if that would not hamper the joy of his experiencing the Lord’s glory and transmitting it in the form of sweet songs to be sung in the company of the holy men over here. Feeding the devotees with such songs, providing real nourishment to them, is an important facet of service unṭo the devotees. It is, therefore, very appropriate that this aspect finds mention in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(In eternal kainkaryam)  
+vazhipattu – being engaged properly  
+Oda – to go on  
+aruL – his mercy  
+peRRu – attained  
+mAyan – sarvESvara who has amazing nature, form, qualities and wealth, his  
+kOlam malar – ultimately enjoyable  
+adik kIzh – under the divine feet  
+suzhipattu – whirling  
+Odum – continuously running  
+sudar – having radiance  
+sOdhi veLLaththu – in paramapadham which is in the form of clusters of splendour  
+inbuRRu – being very blissful  
+irundhAlum – even if I remained  
+muzhudhum – even if I acquired previously explained aiSwaryam, kaivalyam etc  
+izhipattu – in inferiority  
+Odum – very lowly  
+udalinil – in body  
+piRandhu – taking birth  
+than – (most enjoyable) his  
+sIr – qualities  
+yAn – I (who am very distant for them)  
+kaRRu – learn  
+mozhipattu – as words (caused by the joy of such experience)  
+Odum – flowing  
+kavi – poem  
+amudham – amrutham (nectar)
+
+(as said in “*thoNdarkkamudhuNNa*” (to be the nectar for the devotees), “*adiyArkkinba mAri*” (blissful rain for the devotees), “*kEttArAr vanavargaL*” (the nithyasUris will not be satisfied hearing))  
+nugarchchi – to enjoy (along with the devotees)  
+uRumO – will it match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvara has amazing nature, form, qualities and wealth; even if I attained such sarvESvara’s mercy to be engaged properly and go on to remain very blissfully under his ultimately enjoyable divine feet in paramapadham which has whirling and continuously running radiance, and even if I acquired the previously explained aiSwaryam, kaivalyam etc, would those be a match for taking birth in this inferior, lowly body, learning his qualities and singing nectarean poems as flowing sequence of words and enjoying them?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vazhipattu Oda aruL peRRu* – Acquiring his mercy to engage in nithya kainkaryam (eternal service) in the proper manner.
+- *mAyan* – One who is amazing due to his beauty, simplicity etc.
+- *kOlam malar adik kIzh* – Under the divine feet which appear like attractive flower.
+- *suzhipattu Odum sudarch chOdhi veLLaththu* – In paramapadham which has waves of radiance which whirls around like a flood. It is said in mahAbhAratham AraNya parvam “*athyarkAnaladhIptham thath sthAnam*” (SrIman nArAyaNan’s divine abode parampadham is many thousands of times more radiant than the sun and moon).
+- *inbuRRu irundhAlum* – As said in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic), even if he gives joy and I become the enjoyer.
+- *muzhudhum* – Even if the previously explained aiSwaryam etc are included along.
+- *izhipattu Odum udalinil piRandhu* – Taking birth in this body which is considered as the most lowly.
+- *than sIr* – The auspicious qualities which will even drown the nithyasUris.
+- *yAn kaRRu* – I who am a nithyasamsAri (eternally bound in this material world), who am not qualified to learn them, learn and know them.
+- *mozhipattu Odum* – As they cannot be held inside, they overflow as words.
+- *kavi amudham nugarchchi uRumO* – Would all of those match enjoying this nectar of thiruvAimozhi?
+- *sudarch chOdhi veLLaththu inbuRRu irundhAlum muzhudhum* – He himself said “*avan adiyAr siRu mA manisarAy ennai ANdAr ingE thiriya – naRu mA virai nANmalar adik kIzh pugudhal uRumO*” (when his great devotees are present here, would it be apt to go under the divine feet of emperumAn); leaving even that, he is saying “*kavi amudham nugarchchi uRumO muzhudhum*” (would all of those match enjoying thiruvAimozhi?). Is AzhwAr leaving that (serving devotees)? No. Since he has said in thiruvAimozhi 9.4.9 “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I recited these garlands of words, to have the devotees drink them as nectar), this is how AzhwAr is serving them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
+
+*vazhipattOda aruL peRRu mAyan kOla malar adik kIzh*  
+*suzhipattOdum sudarch chOdhi veLLaththu inbuRRirundhAlum*  
+*izhipattOdum udalinil piRandhu than sIr yAn kaRRu*  
+*mozhipattOdum kavi amudham nugarchchi uRumO? muzhudhumE*
+
+sarvESvara has amazing nature, form, qualities and wealth; even if I attained such sarvESvara’s mercy to be engaged properly and go on to remain very blissfully under his ultimately enjoyable divine feet in paramapadham which has whirling and continuously running radiance, and even if I acquired the previously explained aiSwaryam, kaivalyam etc, would those be a match for taking birth in this inferior, lowly body, learning his qualities and singing nectarean poems as flowing sequence of words and enjoying them?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। परमबदत्तिले आऩन्दत्तुडऩ् इरुन्दालुम् अत्तुडऩ् इव्वुलगत्तु सॆल्वङ्गळुम् कूडिऩालुम्, इङ्गे ऒरु सरीरत्तिल् इरुन्दु कॊण्डु अडियार्गळुक्कु उगप्पागत् तिरुवाय्मॊऴि पाडि अऩुबविप्पदऱ्कु ऒप्पागुमा ऎऩ्गिऱार्।
+
+*वऴिबट्टोड अरुळ् पॆऱ्ऱु मायऩ् कोल मलर् अडिक् कीऴ्*  
+*सुऴिबट्टोडुम् सुडर्च् चोदि वॆळ्ळत्तु इऩ्बुऱ्ऱिरुन्दालुम्*  
+*इऴिबट्टोडुम् उडलिऩिल् पिऱन्दु तऩ् सीर् याऩ् कऱ्ऱु*  
+*मॊऴिबट्टोडुम् कवि अमुदम् नुगर्च्चि उऱुमो? मुऴुदुमे*
+
+नित्यगैङ्गर्यत्तिले नॆऱिबट्टुच् चॆल्लुम्बडि अवऩ् अरुळैप् पॆऱ्ऱु आच्चर्य कुण सेष्टिदङ्गळै उडैय सर्वेच्वरऩुडैय मिगवुम् इऩिमैयाऩ तिरुवडिगळिऩ्गीऴे सुऴित्तु ओडुगिऱ प्रबैयै उडैय ऒळिक्कऱ्ऱैयैप्पोऩ्ऱ परमबदत्तिले मिगवुम् आऩन्दत्तुडऩ् इरुन्दालुम् कीऴे सॊऩ्ऩ ऐच्वर्य कैवल्यङ्गळ् किडैत्तालुम्, मिगवुम् ताऴ्न्द सरीरत्तिले पिऱन्दु अवऩुडैय कुणङ्गळै याऩ् कऱ्ऱु सॊल्लाय्प् पॆरुगुम् कवियागिऱ अमुदमाऩ तिरुवाय्मॊऴियै अडियार्गळुडऩ् कूडियिरुन्दु अऩुबवित्तु रसिक्कैक्कुच् चेरुमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ “ ऒंदु वेळॆ नानु तिरुनाडिगॆ (परमपदक्कॆ) होदरू मत्तु परम गुरियाद ऎंपॆरुमानरिगॆ सेवॆ कैंकर्‍यगळन्नु माडिदरू मत्तु ऎल्ला वैभवगळन्नू ऐश्वर्‍यगळन्नू हॊंदिदरू, अवुगळु ई संसारदल्लि हुट्टि , श्रीवैष्णवर संतोषक्कागि तिरुवाय्‍मॊऴियन्नु हाडुवुदक्कॆ समनागुवुदे?”  
+**वऴि पट्टोड अरुळ् पॆट्रु मायन् कोलमलर् अडिक्कीऴ्,  
+शुऴिपट्टोडुम् शुडर् च्चोदि वॆळ्ळत्तु इन्बुट्ट्रिरुन्दालुम् ,  
+इऴि पट्टोडुम् उडलिनिल् पिऱन्दु तन् शीर् यान् कट्रु  
+मॊऴिपट्टोडुम् कवियमुदम् नुगर्च्चि उऱुमो मुऴुदुमे ॥**  
+सर्वेश्वरनिगॆ आश्चर्‍य पडुव रीतियल्लि कल्याण गुणगळु, दिव्य रूप, मत्तु ऐश्वर्‍यगळु इवॆ. नानु अंतह सर्वेश्वरन कृपॆयिंद अल्लि सेरि, अत्यंत प्रभॆयन्नु हॊंदिरुव , सततवागि सुत्तुत्तिरुव परमपदक्कॆ अवन करुणॆयिंद अवन दिव्य पादगळन्नु सेरि, अत्यंत आनंददिंद अवन कैंकर्‍यवन्नु माडिदरू, अथवा ऐश्वर्‍यवन्नू , कैवल्यवन्नू ई भूलोकदल्लि अनुभविसिदरू, इंतह कॆळमट्टद देहदल्लि जनिसि, अवन उत्तम गुणगळन्नु कलितुकॊंडु , अमृतदंतिरुव अवन गुणगानवन्नु माडुव पद्यगळन्नु, पदगळ सुरिमळॆयन्नू हाडि आनंदिसुवुदक्कॆ समनागुवुदे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **“ऒकवेळ नेनु तिरुनाडु (परमपदमु) कि वॆळ्लि अक्कड भगवानुडिनि सेविंचे अत्युन्नत लक्ष्यान्नि साधिंचिना, इंतकुमुंदु चॆप्पिनट्लु ऐश्वर्यमु मॊदलैनवन्नी नाकु अक्कड लभिंचिना, ई संसारंलो पुट्टि श्रीवैष्णवुल आनंदमु कॊरकु तिरुवाय्मॊळिनि सेविंचुटकु अवन्नी सरितूगुताया?” अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+वळि पट्टोड अरुळ्‌ पॆऱ्ऱु मायन्‌ कोल मलर्‌ अडिक्कीळ्  
+शुळि पट्टोडुं शुडर् च्चोदि वॆळ्ळत्तु  इन्बुऱ्ऱिरुंदालुं  
+इळि पट्टोडुं उडलिनिल्‌ पिऱंदु तन्‌ शीर्‌ यान्‌ कऱ्ऱु  
+मॊळि पट्टोडुं कवियमुदं नुगर्चि उऱुमो? मुळुदुमे
+
+सर्वेश्वरुडु अद्भुतमैन स्वभावं, स्वरूपं, गुणालु मरियु ऐश्वर्यमु कलिगि उंटाडु; सर्वेश्वरुडि कृपतो सरैन नडवडिनि अलवर्चुकॊनि नित्यमू प्रकाशमु वॆदजल्ले आतडि दिव्य तिरुवडिनि यंदु आनंदमुगा उंडिपोयिनप्पटिकी, इंतकु मुंदु विवरिंचिन ऐश्वर्यमु  कैवल्यमु मॊदलैनवि साधिंचिनप्पटिकी, ई क्षुद्र अणगारिन शरीरंलो जन्मिंचि अतडि गुणालनु नेर्चुकॊनि अतडिनि कीर्तिस्तू तेनॆल कवितलनु पाडुतू आनंदिंचडानिकि सरितूगुतुंदा?
+</details>
 </details>
 </details>

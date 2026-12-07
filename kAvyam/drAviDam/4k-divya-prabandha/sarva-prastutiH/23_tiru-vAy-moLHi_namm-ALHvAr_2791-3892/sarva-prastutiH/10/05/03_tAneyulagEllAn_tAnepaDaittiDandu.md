@@ -1,7 +1,6 @@
 +++
 title = "०३ तानेयुलगॆल्लान्, तानेपडैत्तिडन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२९ - ०३</summary>
 
 तानेयुलगॆल्लान्, तानेपडैत्तिडन्दु  
@@ -31,7 +30,7 @@ swallowed it and spat it out.
 ऎल्ला लोकगळन्नू आळि नियन्त्रिसुववनू, अमगळन्नु सृष्टिसिदवनू, प्रळयकालदल्लि मुळुगिद्द भूमियन्नु मेलॆक्कॆत्तिदवनू, इन्नॊन्दु प्रळयकालदल्लि अदन्नु नुङ्गि हॊट्टॆयल्लिट्टु कॊण्डवनू, मत्तॆ सृष्टिकालदल्लि अदन्नु हॊरतॆगॆदु ऎल्लरिगू तोरिदवनू आगि हीगॆ ऎल्ला विध दल्लू रक्षिसुववनू आगि ताने आ लोकगळन्नु आळुत्तानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वयम् एव स लोकात्मा
 [[सृष्ऱ्ऱोद्धृत्य|सृष्ट्वोद्धृत्य]] स्वयं जगत् ।
@@ -141,5 +140,80 @@ Lift the Earth from deep waters, everything He does ordain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The meaning of the word, ‘Nārāyaṇa’, is expounded further, particularly, the role of the Lord, as the Protector of one and all. The entire universe constitutes His very body and as such, He is bound to sustain His body. He is the sole Architect of the Universe, combining in Himself the triple causes of creation, the *Material*, the *Operative* and the *Instrumental* causes. Creation of the Universe, dowering myriads of souls with the appropriate bodies, the vehicles of expression or the media of evolution, is by itself the Lord’s act of grace galore. On the top of that, He sustains all the worlds, with their massive contents of things and beings, inside His stomach during the deluge and thus saves them all from being swept off and dismembered by the whirling waters of terrific depth and width. And then, He spits them back into their erstwhile positions, quite *in tact*. The several facets of the Lord’s universal protection are thus indicated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the third pAsuram, AzhwAr explains how emperumAn is protecting in all ways matching his lordship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAnE – He (who is known by the name nArAyaNa)  
+ulagu ellAm – one who can be said as the singular substratum for the entire cosmos as per sAmAnAdhikaraNyam (multiple entities having singular base) as said in “*sarvam kalvidham brahma*”
+
+(in creation etc which are done as per sAmAnAdhikaraNyam)  
+thAnE – He (without any assistance from anyone)  
+padaiththu – created  
+idandhu – digging it out from praLayam (deluge)
+
+(during praLayam)  
+thAnE – without anyone requesting  
+uNdu – placed in his stomach and protected  
+umizhndhu – spat it out subsequently
+
+(to eliminate any question of presence of other SEshis (lords))  
+thAnE – He (who is greater than all)  
+ALvAn – will rule.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+He is the one who can be said as the singular substratum for the entire cosmos as per sAmAnAdhikaraNyam (multiple entities having singular base) as said in “*sarvam kalvidham brahma*“, who created the world, dug it out from praLayam, who placed it in his stomach without anyone requesting and protected it, who spat it out subsequently, and will rule the world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAnE ulagu ellAm* – It is said in chAndhOgya upanishath 3-14-1 “*sarvam kalvidham brahma* ” (all these are brahmam), chAndhOgya upanishath “*thathvamasi*” (that is you). Since he is the one who created the world, dug it out from deluge and who controls/rules the world, he is referred to as the world; this is said in chAndhOgya upanishath 3-14-1 “*thajjalAn*” (due to being created, sustained and ended in that brahmam). The sameness of nature identified here is not speaking about svarUpENa aikyam (brahmam and jIvAthmA being the same by nature); it is speaking about sameness by SarIrAthma bhAvam (brahmam being AthmA and all entities being his body \[just as AthmA and body are identified together, brahmam and AthmA are identified together\]). While talking about kAraNathvam (emperumAn being the cause), a doubt arises about how brahmam could have vikAram (change) and that doubt is clarified by explaining the changes through SarIrAthma bhAvam \[changes are for body only i.e. chith and achith, not for brahmam\]. This is being explained here to highlight that just as childhood, adolescence, youth and old age which occur on the body will not affect the AthmA, the changes which occur on the entities, will not affect him \[emperum An\] and hence he is free from defects.
+- *thAnE padaiththu* – As said in subhAla upanishath 2 “*thama: parE dhEva EkI bhavathi*” (the primordial matter mixes with paramAthmA), ISvara who has chith and achith in subtle form (during deluge), himself created all the worlds. Since even AthmAs are in the state of achith (insentient), there is no one to request him for creation, and hence out of great mercy in his heart, he himself created.
+- *thAnE  idandhu* – The earth which was consumed by the deluge did not pray to emperumAn to be rescued; yet he rescued it on his own desire.
+- *thAnE uNdu* – No one knows before the arrival of the deluge \[yet he himself consumed them \[all the chith and achith entities in all the worlds\] and placed in his stomach before deluge consumes them all\].
+- *umizhndhu* – While they will be anguished inside the stomach, they would not know to pray “please let us go out”. He himself spat them out.
+
+Since he engages in many ways of protection in this manner, he is
+
+- *thAnE ulagu ellAm* – *sarvam kalvidham brahma* (all these are brahmam).
+</details>
 </details>
 </details>

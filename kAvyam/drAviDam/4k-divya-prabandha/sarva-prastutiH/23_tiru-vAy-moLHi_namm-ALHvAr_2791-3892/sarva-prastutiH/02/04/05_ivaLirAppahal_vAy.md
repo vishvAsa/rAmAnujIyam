@@ -1,7 +1,6 @@
 +++
 title = "०५ इवळिराप्पहल् वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३८ - ०५</summary>
 
 इवळिराप्पगल् वाय्वॆरीइ, तऩ  
@@ -34,7 +33,7 @@ How can I believe your devotees when they say you are kind?”
 इवळु हगलू रात्रियू बायिन्द ऒदरुत्ता कन्नैदिलॆयन्तिरुव तन्न कण्णुगळल्लि नीरन्नु तुम्बिकॊळ्ळुत्ताळॆ. दुम्बिगळु मुसरुव तम्पाद सॊबगिन तुलसिय हारवन्नु नीवु निराकरिसुविरि. बिळिय बण्नदवर \(परिशुद्धवाद गुणगळुळ्ळवर\) हिरिमॆये इदु ऎन्द हागॆ\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सेयं नक्तम् अथाह्नि जल्पतितरां; [[नोलोत्पल|नीलोत्पल]]-श्यामल-
 स्वाक्ष्णोर् बाष्प-चयं [[बिर्भात|बिभर्ति]] नितरां; षट्-पाद्-[[गणौरचिताम्|गणैर् अर्चिताम्]] ।
@@ -218,5 +217,99 @@ To you of disposition pure and your qualify of mercy.
 
 > “Well, if there were a few persons like you the girls would indeed
 > prosper very well!”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इवळिराप्पकल्वाय् वॆरीइ, तऩ्  
+कुवळैयॊण् कण्णनीर् कॊण्टाळ्, वण्टु  
+तिवळुम् तण्णन्तुऴाय् कॊटीर्, ऎऩ  
+तवळवण्णर् तकवुकळे.  
+
+ivaL irAp pagal vAi verI, tan kuvaLai oN kaNNa nIr koNDAL, vaNDu tivaLum taNNam tuzhAi koDIr, ena tavaLa vaNNar tagavugaLE.
+
+Because she has not succeeded in having Your sight, she is incoherent in her talk day and night, and is full of tears welling in her beautiful eyes constantly. You decorate Your tirumEni with the cool and fragrant tuLasI garlands that attract a large crowd of bees, but You are not giving Your tuLasI garland to her, which is all what she asks for. Is this the type of behavior that speaks for Your impartial and unbounded Mercy towards Your devotees?
+
+The attribute or guNam of emperumAn that is to be enjoyed in this pAsuram is the very beauty of His tirumEni, further enhanced by the beautiful, cool, and fragrant tuLasI garland that He wears the very meditation on which will remove all sins of the devotee. SvAmi deshikan captures this thought through the words 'shrama hara tulasI mAlinam' - One who wears the tulasI garlands that remove the devotee's distress. That the very sight of His tirumEni destroys all our sins and purifies us is well known.
+
+The above guNam identified by svAmi deshikan is a reflection of AzhvAr’s words - 'vaNDu tuvaLum taNNamtuzhAi koDIr'. AzhvAr in the nAyaki's role longs for the tulasI grland that has come in contact with His tirumEni, since even the contact with the tuLasI garland will help remove the distress that AzhvAr is undergoing when separated from Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – parAnkuSa nAyaki‘s mother censures emperumAn saying “You are not showing your mercy for this girl who is in such grief; is this the nature of your mercy?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki‘s mother is saying “You are so pure, yet you are like this!”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – parAnkuSa nAyaki‘s mother says that emperumAn is merciless since he is not coming  even after seeing her suffering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – (such distinct) she  
+irAp pagal – without distinguishing between day and night  
+vAy vereei – blabbering (to get thuLasi)
+
+Since she did not get that,  
+thana – her  
+kuvaLai – water-lily like  
+oN – beautiful  
+kaN – eyes  
+nIr – sad tears  
+koNdAL – had  
+vaNdu – bees  
+thivaLum – (having drunk honey and) shining (like someone who applied chemicals)  
+thaN am thuzhAy – divine thuLasi  
+kodIr – not giving  
+thavaLa vaNNar – you who is pure natured (towards your devotees)  
+thagavugaL – qualities such as compassion etc  
+ena – In what manner they exist?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My distinct daughter without distinguishing between day and night was blabbering (to get thuLasi); when she did not get that, her water-lily like beautiful eyes became filled with tears; you, who are pure natured (towards your devotees), are not giving your divinely shining thuLasi which has shining bees; In what manner your qualities such as compassion etc exist?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ivaL irAp pagal vAy vereei* – As said in SrI rAmAyaNam sundhara kANdam 36.44 “*anidhras sathatham rAma: supthOpicha narOththama: \| sIthEthi madhurAm vANIm vyAharan prathibudhyathE \|\|*” (SrI rAma never sleeps, and even if he sleeps he blabbers the sweet word “sIthA” and wakes up), emperumAn should be the one blabbering your name. nampiLLai gives further explanation of this SlOkam beautifully. *anidhras sathatham rAma:* – SrI rAma who is having the wealth of being always engaged in nidhrA (deep meditation – yOga nidhrA – thinking about his own beauty since he is so attractive to all others), became sleepless. *supthOpi cha* – First saying “*sathatham anidhra:*” (always sleepless) and then saying “*supthOpi cha*” (if he sleeps) indicates that whether sleeping or awake, he is always thinking about sIthA. *narOththama:* – best among men means being very attached to his dear lover.
+- *irAp pagal* – Speaking like this since he \[AzhwAr\] first spoke in thiruviruththam 1 “*poynninRa gyAnamum*” (first prabandham first pAsuram).
+- *vAy vereei* – Not cogent speech (just blabbering); her impressions are from her teacher and she simply repeats the teacher’s words.
+- *thana kuvaLai oN kaNNa nIr koNdAL* – the eyes which are supposed to have tears of joy are now having tears of sorrow. She is having tears which would normally be seen in the eyes of those who are caught in her glance. Having tears in her water-lily like beautiful eyes.
+
+What should I do? (asks emperumAn)
+
+- *vaNdu thivaLum thaN am thuzhAy kodIr* – you are not giving the fresh thuLasi garland from your chest after accepting the dry garland from her who is suffering in separation (you should give). Did you accept the tears of the bees to give them your garland? “*thivaLum*” means being there, moving around, shining.
+- *ena* – what are these qualities?
+- *thavaLa vaNNar thagavugaLE* – embAr explains it as parAnkuSa nAyaki saying “You who are pure! Where did your compassion etc go?” bhattar explains it as parAnkuSa nAyaki saying (censuring emperumAn on his lack of compassion) “A few persons like you will be sufficient for weak women to perish”.
+</details>
 </details>
 </details>

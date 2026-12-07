@@ -1,7 +1,6 @@
 +++
 title = "०९ नाम् उमक्करियच्चॊन्ननाळ्गळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०२ - ०९</summary>
 
 नाम् उमक्करियच्चॊन्ननाळ्गळुम् नणियवान  
@@ -38,7 +37,7 @@ there is only a little time left.
 ट्टम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्माभिर् भवतां स्फुटं प्रकथितः कालो ऽप्य् उपेतो ऽन्तिके
 [[संयक्क्षेमयुतं|सम्यक्-क्षेम-युतं]] पुरं च निबिडोद्यानं ह्य् अनन्ताभिधम् ।
@@ -169,5 +168,86 @@ By themselves, I am quite sure.
 The Āḻvār has already stated, vide IX-10-5, that he will reach the Heaven, the destined Land, at the end of the current span of life, as vouchsafed to him by the Lord at Tirukkaṇṇapuram. He now reverts to that and says that the crucial day of his departure from this world is drawing near and invites the worldlings to listen to his advice and prosper. Once he departs from this world, who else is there to tender such wholesome advice and even if there be yet another, who will listen to him? This is precisely how Lord Kṛṣṇa advised Yudhiṣṭira to go and receive instructions in the intricacies of morality and ethical values, at the feet of Bhīṣmācār, who lay on his death-bed made up of arrows, awaiting the dawn of Uttarāyaṇa for giving up his mortal coil.
 
 Lord Kṛṣṇa, though an Avatāra Himself, exhorted Yudhiṣṭira to learn all truths from Bhīsma. The Lord is Truth itself and yet. He would go unheard by the commonalty; at any rate, He may not be heard as well as they listen to the Truth-seers (Tatva Darśīs). That is why He told Arjuna, vide Bhagavad Gītā, IV-34, “By prostrations, by fair questioning and by reverential service to Truth-seeing Saints, learn, for they shall teach you wisdom”. As a matter of fact, all spiritual teaching has value only when it proceeds from recognised authority. One Pariñai Appar used to quote Parāśara Bhaṭṭar’s observation in this regard, as follows: “Unless the custodian of an article is a person of worth, the article loses value, both in the hands of the giver and the taker.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “The time which was identified as in thiruvAimozhi 9.8.4 ‘*nALEl aRiyEn enakkuLLana’* (I don’t know the date fixed for me) and thiruvAimozhi 9.10.5 ‘*maraNam AnAl’* (at the end of this body), has arrived; as we quickly reach thiruvananthapuram and engage in service, the karmas which are hurdles for our service will be eliminated”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as said in thiruvAimozhi 3.3.10 “*vaiththa nAL varai*” (the end of your determined life span))  
+nAm – us
+
+(previously)  
+umakku – for you  
+aRiyach chonna nALgaLum – the days of the end of the body, which were informed  
+naNiya Ana – are coming close  
+seRi pozhil – having dense garden  
+ananthapuram – thiruvananthapuram  
+nangu – good  
+sEmam – protection  
+udaiththuk kaNdIr – is having!
+
+(thus, there)  
+thUmam – fragrant smoke, which is an aide in the worship  
+nal – good  
+virai – having fragrance  
+malargaL – flowers  
+thuvaL aRa – to be without defect  
+Ayndhu koNdu – preparing  
+vAmanan adikku enRu – vowing them to be for the divine feet of SrI vAmana who is naturally inclined towards union with his devotees  
+Eththa – (for such acceptance) praising his qualities such as Seelam (simplicity) etc  
+vinaigaL – karmas which are hurdles for kainkarayam  
+thAnE – on their own  
+mAyndhu aRum – will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The days of the end of the body, which were informed for you by us are coming close; thiruvananthapuram which is having dense garden, is having good protection! As we engage in preparing fragrant smoke which is an aide in the worship, flowers which are having good fragrance and vowing them to be for the divine feet of SrI vAmana who is naturally inclined towards union with his devotees, and praise his qualities such as Seelam etc, our karmas which are hurdles for kainkarayam, will be destroyed on their own.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAm umakku* – The days I said in thiruvAimozhi 9.8.4 “*nALEl aRiyEn enakkuLLana*” (I don’t know the date fixed for me) and thiruvAimozhi 9.10.5 “*maraNam AnAl*” (at the end of this body), have arrived near. Did he advice others in this manner? Yes. In thiruvAimozhi 9.10 “*mAlai naNNi*“, AzhwAr found out ISvara’s opinion in “*maraNam AnAl*” and instructed the same to others. Here also, AzhwAr is instructing others. mahAbhAratham “*thasmin athamithE …*” \[krishNa tells this SlOkam to yudhishtra\] – bhIshma is dying and he mercifully started explaining these since there won’t be anyone who will hear these words subsequently – AzhwAr is mercifully repeating the same advice now. *asthamithE* – There are two suns, viz the sun who illuminates the eyes and the sun who illuminates the heart; thiruchchandha viruththam 114 “*gyAnamAgi gyAyiRAgi*” (being the knowledge and sun). *gyAnAnyalpI bhavishyathi* – just as svarUpam (the self, which is also known as dharmi gyAnam), dharma bhUtha gyAnam (knowledge which helps understand other aspects) is also eternal \[but it is considered insignificant due to depending upon the mind\]; now, the dawn and dusk for this depend on the tool which receives such knowledge. If bhIshma dies, there won’t be anyone to give and receive this knowledge. parigyai appar (a SrIvaishNava) highlights what is mercifully explained by bhattar “unless a respectable person has this and teaches this, teachers and students will cease to exist and such knowledge will become worthless”. *thasmAth thvAm chOdhayAmyaham* – This is why I am urging to go to bhIshma and hear from him.
+- *sEmam nangudaiththuk kaNdIr seRi pozhil ananthapuram* – This perfectly enjoyable abode is the protection for our final moments.
+- *thUma nal virai malargaL* – Nicely fragrant smoke, fragrant and good flowers.
+- *thuvaL aRa …* – Making them distinguished to be apt for us and him.
+- *vAmanan …* – Praising the divine feet of emperumAn who became a mendicant to get back his own property, and offering to such divine feet.
+- *mAyndhu aRum vinaigaL thAnE* – As the AthmA engages in activity which is apt for his true nature, all the hurdles will be eliminated \[i.e. the kainkaryam is not a means, but is a natural activity\]
+</details>
 </details>
 </details>

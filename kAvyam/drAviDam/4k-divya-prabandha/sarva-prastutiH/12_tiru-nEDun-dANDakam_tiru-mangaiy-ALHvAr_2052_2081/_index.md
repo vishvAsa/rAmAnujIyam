@@ -1,7 +1,6 @@
 +++
 title = "+१२ तिरुनॆडुन्थाण्डगम्-तिरुमङ्गैयाळ्ःवार् २०५२ २०८१"
 +++
-
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS103, English).*
@@ -597,4 +596,257 @@ viNNavar_tham perumaanE! aruLaay, enRu, annamaay munivarO damara rEttha arumaRai
 In the magnificent verses of ThirunedunthaaNdakam, Thirumangai begs for the Raksha of the Lord with Maha Viswasam and hints that one has to ask for the protection and grace (RakshaapEkshaam Prathikshatheh). Such request for help and intervention would destroy all the obstacles for reaching the highest purushaartham (Moksham) and land the requestors in the land of Sri Vaikuntam to enjoy the eternal bliss of Kainkaryam to Sriya: Pathi.
 
 Thirumangai Aazhwaar ThiruvadigaLE Saranam Daasan, Oppiliappan KOil VaradAchAri SaThakOpan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - तनियन् (en)</summary>
+
+**First thaniyan**
+
+This thaniyan is divined by ***thirukkOshtiyUr nambi**.*
+
+*kalayAmi kalidhvamsam kavim lOka dhivAkaram*  
+*yasya gObi: prakASAbir Avidhyam nihatham thama:*
+
+**Word-by-word meaning**
+
+*kalayAmi –* I meditate upon him,  
+*yasya –* by whose  
+*prakASAbi: –* shining  
+*gObi: –* rays of light (words)  
+*Avidhyam –* the ignorance  
+*thama:  –* that is darkness  
+*nihatham: –* was removed,  
+(*tham* – He being of such stature),  
+*kali dhvamsam –* being one who destroys the blemishes of kali yugam  
+*lOka dhivAkaram –* being the sun for the people of the world (who shines light on the meanings)  
+*kavim* – that is, the poet, *parakAlan (thirumangai AzhvAr).*
+
+**vyAkyAnam (divined by piLLai lOkam jeeyar)
+
+*Introduction to vyAkyAnam of thaniyan  ***
+
+*kalayAmi kalidhdhvamsam, …* *–* It asks to prostrate at the divine feet of thirumangai AzhvAr for his help of (bestowing) thirumozhi and other prabandhams.
+
+***vyAkyAnam of thaniyan**  *
+
+***kalayAmi kalidhdhvamsam*** – It is asking to worship the poet parakAlan, one having his  identity as *kali kanRi* (remover of kali’s effects).
+
+***kavim lOka dhivAkaram –*** The sun would remove the darkness of outside. This AzhvAr would remove both the inner and outer darkness of the people of the world.
+
+***yasyagObi –*** Whose (such AzhvAr‘s) thousand *maRai (*vEdham) as said by *yathgOsahasram*,
+
+they would be  
+***prakASabi: –*** would be of beautiful garland of thamizh poems, and would be a light that removes darkness of the mind;
+
+by such words that shine,  
+***Avidhyam thama nihatham –*** the ignorance that is darkness got removed.  
+So worship him, says the thaniyan.
+
+**Second thaniyan**
+
+piLLai lOkam jIyar’s vyAkyanam of this thaniyan in maNipravALam (a writing style in which thamizh and samskrutham are mixed) is being translated here.
+
+This thaniyan sings pallANdu (mangaLAsAsanam/well-wishes) to thirumangai AzhwAr who sang the six prabandhams that provide protective walls to emperumAn, like the compound walls that protect our temples.
+
+[Acharyas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/) are to be praised directly in front of them. AzhvAr is present in archA thirumEni (in the form of divine deity) in many dhivya dhEsasms. This thaniyan sings pallANdu to such an AzhvAr.
+
+*thUyOn sudar mAna vEl*
+
+emperumAnAr
+
+**thaniyan blessed by emperumAnAr**
+
+*vAzhi parakAlan vAzhi kalikanRi*  
+*vAzhi kuRaiyalUr vAzh vEndhan*  
+*vAzhiyarO* *mAyOnai vAL valiyAl mandhiram koL mangaiyarkOn*  
+*thUyOn sudarmAna vEl*
+
+**Word-by-word meaning**
+
+vAzhi – long live (pallANdu to)  
+parakAlan – thirumangai AzhwAr who is like yama for people of other mathams (philosophies);  
+vAzhi – long live  
+kali kanRi – thirumangai AzhwAr who destroyed (the illness of) kali yuga;  
+vAzhi – long live  
+vEndhan – the king thirumangai AzhwAr  
+kuRaiyalUr – (of) thirukkuRaiyalUr,  
+vAzh – the place that flourished (because of him);  
+vAzhi – long live  
+sudar – the bright  
+mAnam – and great  
+vEl – spear  
+mangaiyarkOn – (of) thirumangai AzhwAr,  
+thUyOn – the one who has both inner and outer purity  
+vAL valiyAl – and who with the strength of his sword  
+mandhiram koL – received [thirumanthra rahasyam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)  
+mAyOnai – from emperumAn.  
+(vazhiy)*arO* – ‘asai’ as part of thamizh grammar).
+
+**vyAkyAnam (meanings)  
+
+*vAzhi parakAlan*** – pallANdu to AzhwAr who got the name of parakAlan. ‘para\[r\]’ (others) refers to those who deny emperumAn.  AzhwAr is a strong force like yama for such people. So AzhwAr is parakAlan.
+
+***vAzhi kali kanRi –*** pallANdu to AzhwAr known as kali kanRi (one who can rid of illness of kali yuga).
+
+***kuRaiyalUr vAzh vEndhan vAzhi –*** pallANdu to the king of, the one who was born in, and the one who protected, the town of thiruk kuRaiyalUr.
+
+Now emperumAnAr sings pallANdu to both AzhwAr and his spear by saying
+
+***mAyOnai vAL valiyAl mandhiram koL mangaiyar kOn thUyOn sudarmAna vEl***.
+
+**mAyOnai** – AzhwAr got the thirumanthram by threatening emperumAn using the strength of his sword, the ‘mAyon’ who is in thiruvarangam (SrIrangam) reclining on the Adhi sEshan.
+
+As it says ‘mAyOn’ in “*kadi arangathu aravANaiyil paLLi koLLum* ***mAyOnai*”** \[perumAL thirumozhi 1-2\], and as it says “*vAzhi suzhi poriththa nIr ponnith then arangan thannai vazhi pariththa vALan vali*”, it was arangan from whom AzhwAr got thirumanthram using the strength of his sword.
+
+AzhwAr stole thirumanthram from the mAyOn who steals all the belongings of those devotees who love Him!! (*kai poruLgaL munnamE kaikkoNdAr kAviri nIr sey puraLa Odum thiruvarangach chelvanAr*’ \[nAchchiyAr thirumozhi 11-6\])
+
+AzhvAr got thirumanthram from the emperumAn who is mandhiram (manthram), like it is said in ‘*andhaNar mAttu andhi vaiththa **mandhiram***’ \[thirunedunthANdakam 4\].
+
+**mangaiyar kOn –** AzhwAr is king of thirumangai, isn’t it?
+
+**thUyOn –** AzhwAr is having both inner and outer purity.
+
+ananyArha SEshathvam (no subservience to anyone else), ananya SaraNathvam (not using anything other than emperumAn as the means to attain Him), ananya bhOgyathvam (not considering anything other than emperumAn as enjoyable, not being enjoyed by anyone other than emperumAn) are some of the inner purities of AzhwAr.
+
+Having undergone [pancha samskAram](http://ponnadi.blogspot.com/2015/12/simple-guide-to-srivaishnavam-pancha-samskaram.html), etc., are part of his outer purity.
+
+AzhwAr also gave all of his names in one pAsuram, and those names also show us his inner and outer purity: *angamalath thada vayal sUzh Ali nAdan, aruL mAri, arattamukki, adaiyAr seeyam kongu malar kuzhaliyar vEL mangai vEndhan, kORRavEl parakAlan, kaliyan* **\[**periya thirumozhi 3-4-10**\]**.
+
+**sudar mAna vEl *–*** *big* spear that is made of brightness; well qualified to be held by thirumangai mannan who is bright and great.
+
+**thUyOn vEl vAzhiyarO –** thaniyan says that like AzhwAr his spear is also worthy of being sung pallaNdu. Didn’t ANdAL also sing in [thiruppAvai \[24\]]( "thiruppAvai – 24 – anRu ivvulagam"), ‘*nin kaiyil vEl pORRi*’? When singing pallANdu to kaNNan, they too sang pallANdu to his spear also. AzhwAr also says ‘*koRRa vEl‘* \[periya thirumozhi 3-4-10\] about his spear – so unlike other spears which see losses, the one he carries always sees victory; but still because of his \[AzhwAr’s, or the one who wrote the thaniyan, that is, emperumAnAr’s\] love towards AzhwAr’s spear, pallANdu is being sung for it also.
+
+Translation by raghuram SrInivAsa dAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+SrI paramapadhanAthan in paramapadham (spiritual realm)
+
+thirunedunthaNdakam is written by thirumangai AzhvAr . It is said to be his last prabandham before he ascended to paramapadham but is considered as one of the most important ones among dhivya prabandhams.
+
+*thirumangai AzhvAr with kumudhavalli nAchchiyAr at thiruvAli thirunagari*
+
+thirumangai AzhvAr’s avathAra thirunakshathram is ‘kArththigaiyil kArththigai’, and he was born in thirukkuraiyalUr.
+
+thirunedunthANdakam is mentioned in the glorious vaibhavam of SrI parAsara bhattar and nanjeeyar, as the topic that started the wonder in nanjeeyar about who this bhattar might be.
+
+periyavAchchAn piLLai has written vyAkyAnam (commentary) for this prabandham of *thirunedunthANdakam.*
+
+‘*thANdakam’* is a type of thamizh poetry in which this prabandham is set.
+
+‘*nedum’* indicates longer one (as opposed to *thirukkurunthANdakam* which is a shorter one).
+
+**vaibhavam (Glories)**
+
+- thirumangai AzhvAr’s vaibhavam is available at the following page:
+- vaibhavam of SrI parAsara bhattar is available at the following page:
+- vaibhavam of nanjeeyar is available at the following page:
+- vaibhavam of periyavAchchAn piLLai is available at the following page:
+
+**About the translation**
+
+An attempt is made here to translate in English the vyAkyAnam of thirunedunthANdakam – or *at least parts of vyAkyAnam of each pAsuram*.
+
+**For this translation, adiyOngaL (we) will be perusing the following invaluable sources.**
+
+1.  periyavAchchAn piLLai‘s vyAkyAnam in maNipravALam style, and puththUr swami’s explanations of it. 2.  kAlakshEpam recordings of great scholars, on this prabandham.
+
+With the blessings of asmadhAchAryan, AzhwAr, emperumAnAr, and jIyar we shall proceed with the translation. We invite you to come in and immerse yourself in the divine meanings of this wonderful and essential prabandham.
+
+- avathArikai (introduction)
+- thaniyans
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+  - Part 1
+  - Part 2
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+  - Part 1
+  - Part 2
+- pAsuram 10
+  - Part 1
+  - Part 2
+- pAsuram 11
+  - Part 1
+  - Part 2
+  - Part 3 and conclusion
+- pAsuram 12
+  - Part 1
+  - Part 2
+- pAsuram 13
+  - Part 1
+  - Part 2
+- pAsuram 14
+- pAsuram 15
+- pAsuram 16
+- pAsuram 17
+- pAsuram 18
+  - Part 1
+  - Part 2
+- pAsuram 19
+- pAsuram 20
+- pAsuram 21
+  - Part 1
+  - Part 2
+- pAsuram 22
+- pAsuram 23
+- pAsuram 24
+- pAsuram 25
+- pAsuram 26
+- pAsuram 27
+- pAsuram 28
+- pAsuram 29
+- pAsuram 30 (Conclusion)
+
+Translation by raghuram SrInivAsa dAsan
+
+---
+
+(*vakthru vailakShaNyam* – about the greatness of the Author)
+
+AzhvAr, thirumangai AzhvAr is – As said in ‘*venRiyE vENdi veezh porutku irangi  vERkaNAr kalaviyE karudhi* \[periya thirumozhi – 1.1.4\]’ (going after victories, and longing for perishable things, and wishing for union with women of spear-like-eyes),  he was of extreme haughtiness that one had to wonder whether everything including the worlds of sarvESvaran are under his thighs, and having the *dhEhAthmAbhimAnam* (considering body to be non-different from soul) as the reason for it, and so due to that, as said in ‘*sAndhEndhu menmulaiyAr thandanthOL puNarinba veLLathAzhndhEn* \[periya thirumozhi – 6.3.4\]’ (I got immersed in the ocean that is ecstasy of embracing the big shoulders of women wearing kumkum (red powder) who are having tender bosoms), he was being a *vishaya pravaNar* (interest in worldly pleasures) such that he was not eligible to gain any knowledge about AthmA or any knowledge about emperumAn.
+
+emperumAn seeing his association to such matters, looking for a way to uplift him from this situation, thought – we cannot get him by showing him SAsthram since he is interested in other matters, so we should get by him by showing him our beauty – He considered his interest in those matters itself as the means and showed His beauty to him; seeing this, AzhvAr, as said in ‘*vEmbin puzhu vEmbanRi uNNAdhu, adiyEn nAn pinnum un sEvadi anRi nayavEn* \[periya thirumozhi – 11.8.7\]’ (the worm living in margo tree would not eat anything other than enjoying the leaves etc., from the margo tree; I who am subservient to you, even if you reject me, would not like anything other than your reddish divine feet), became involved in emperumAn considering it as result of His distinguished beauty;
+
+emperumAn seeing him getting immersed towards Him, thought ‘the love that he got towards me should not be like his interest towards worldly matters (where it is not ever-present and changes constantly), but instead it should be with the understanding of the relationship between us’, and so like how one would give money along with the bag holding it, He showed him thirumanthram that highlights all the meanings, and His qualities like sauSeelyam, and the divine abodes of His temples that are ultimate for the meaning of thirumanthram;
+
+seeing this, AzhvAr, starting from ‘*vAdinEn vAdi* \[periya thirumozhi – 1^(st) centum\]’ through ‘*oru nal suRRam* \[periya thirumozhi – 10^(th) centum\]’, got immersed in the divine abodes of emperumAn, considering them as ones to be surrendered to, as the means, and as ones to be enjoyed.
+
+Seeing AzhvAr being set at all times in the divine abodes, emperumAn thought – We should take AzhvAr to the special abode where this experience would continue uninterrupted for him; so we should first show him the cruelty of this material world’, and so showed him that;
+
+Seeing this, he became extremely terrified of it, and in *‘mARRamuLa* \[periya thirumozhi – 11.8\]’, he called emperumAn saying ‘*iru pAd*u*Ru koLLiyin uL eRumbE pOl* \[periya thirumozhi – 11.8.4\]’ (like the ant suffering, being caught between two ends of fire), and ‘*ARRankarai vAzh maram pOl*  \[periya thirumozhi – 11.8.1\]’ (like the tree near the shore of a river, am always fearful of what might happen in the future), and, ‘*pAmbodoru kUraiyilE payinRAR pOl*  \[periya thirumozhi – 11.8.3\]’ (like living and associating with a snake under one roof), and show such many situations as examples about his fear;
+
+even when he called emperumAn in these ways, like how a mother hearing her child cry would not feed till its indigestion is resolved and there is hunger, emperumAn did not show up till AzhvAr gets the longing that is apt for enjoying emperumAn;  AzhvAr could not tolerate this even for a moment and so suffered so much;
+
+like how an extremely thirsty one might jump into the water, pour water on himself, etc., AzhvAr thought of sustaining himself by talking about Him by mouth, prostrating Him by his head, thinking about Him by his mind,  and so got into doing that – that was in thirukkurunthANdakam.
+
+Like how water that is drunk for quenching great thirst would itself create thirst due to hurrying, that singing became an instigator for the existing love towards Him, and so in *thiruvezhukURRirukkai* , he, with great love, surrendered to him, as in ‘*nin adiyiNai paNivan varum idar agala mARRO vinaiyE* \[thiruvezhukURRirukkai\]’ (am surrendering to your two divine feet  for the removal of hurdles that may come in the way (of reaching You);  please remove those hurdles by your mercy).
+
+After that, since he did not get what he wanted, he with scared eyes, like how when perumAL surrendered to the ocean and when the ocean-king did not show up, as perumAL said in ‘*chApAmAnaya saumithrE* \[SrI rAmAyaNam – yudhdha kANdam – 21.21\]’ (bring the bow, Oh lakshmaNa! (I shall drain the ocean of its water)),  like saying bring the one that would work, AzhvAr went in not-so-apt ways,  he performed *madal* (going around town announcing about one’s love to her man), thinking that somehow we should get Him to show up even if it meant going against the true nature of either of them;
+
+Out of that, in *siRiya thirumadal,* he said he would destroy emperumAn’s supremacy, destroy the *neermai* (staunchness, simplicity), that is, He considering His form of incarnations as Himself, which is as said in ‘*thEvum thannaiyum* \[thiruvAimozhi – 2.7.4\]’ (supremacy (which is the cause for simplicity), and his special aspect of simplicity);
+
+He did not show up even for that; AzhvAr thought that emperumAn is thinking that there are these temples which stand for the ultimate level of neermai which are as if that is the real abode of emperumAn; and so AzhvAr said the he would destroy that *neermai* that is in the temples which are the desired abodes for both of them – this was in *periya thirumadal.*
+
+emperumAn thought that if He does not show up even then, then the world would be considered as not having any eeSvaran  (controller),  (as AzhvAr might try to erase that if He does not show up), and so showed Himself to him like He did for *prahlAdhan* et al, and so made Himself, AzhvAr and the world to be truly existing (per nature).
+
+(prathipAdhya vailakShaNyam – greatness of what is talked about in this prabandham)
+
+Saints like *sukhar* and *mudhal AzhvArs* would be immersed in emperumAn’s *parathvam* (supremacy).  Those like *sanakar* and *thirumazhisaip pirAn* would be immersed in the nature of His being *antharAthmA* (being present in side our AthmAs); those like *parASara, pArASarya (vyAsa)* and *nammAzhvAr, [periyAzhvAr](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-periyazhwar.html), ANdAL* would be immersed in *krishNa avathAram* (incarnation);  those like *nAradha* and *SrI thoNdaradippodi AzhvAr, thiruppANAzhvAr* would be immersed in *kOyil* (SrI rangam) (It is included along with others that show his supremacy since emperumAn’s status got formed by itself, and since this abode is the root for every other *abode); SrI Saunaka bhagavAn* and this thirumangai AzhvAr would be immersed in *archAvathAram* (emperumAn in the form of deity – ultimate form of emperumAn’s quality of simplicity);
+
+Unlike the other AzhvArs, and unlike the divine daughter of king janaka (seethai), this AzhvAr would be having intolerable delicateness (of mind) when having separation from emperumAn;  that is, when separated,  as said in ‘*um adiyAr ellArOdum okka eNNi irundheer adiyEnai*  \[periya thirumozhi – 4.9.6\]’ (You are considering me to be at the same level as your other devotees), can you consider me who cannot tolerate separation for even one moment, along with other AzhvArs who can enjoy like *malaiyALar Uttu* (those in the place of malayALam (kEraLA) can eat food of four days, and can also stay without food for four days), and can tolerate for some days  when separated, and along with divine daughter of king janakar who was separated from Him for ten months?
+
+and, during the time of union with Him, as said in ‘*Azhiyodum ponnAr sArngam udaiya adigaLai innAr enRu aRiyEn* \[periya thirumozhi – 10.10.9\]’ (I do not clearly see who it is that is with divine conch and disc), due to the taste of experience of being together, this AzhvAr is not able to see clearly, and so even when He is present with His extra-ordinary aspect of identifications, AzhvAr is not sure, due to the experience;
+
+So,  he enjoyed as emperumAn showed him the aspects of chith, achith, and eeSvaran, and as said in ‘*adhanil periyavennavA* \[thiruvAimozhi – 10.10.10\]’ (my love which is greater than chith (sentient beings), achith (insentient beings) and eeSwara (supreme lord)), not getting enough of it to match his devotion, he calls with a great desire, and then, he concludes by talking about him getting satisfied by attaining SrIvaikuNtam as said in ‘*avAvaRRu veedu peRRa* \[thiruvAimozhi – 10.10.11\]’ – in this prabandham.
+
+========
+
+Translation: raghuram srInivAsa dhAsan
 </details>

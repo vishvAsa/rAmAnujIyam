@@ -1,7 +1,6 @@
 +++
 title = "१० तुयक्कऱु मदियिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२२ - १०</summary>
 
 तुयक्कऱु मदियिल् नन् ञानत्तुळ् अमररैत्तुयक्कूम्,  
@@ -35,7 +34,7 @@ I will embrace and bow to him:
 संशय भ्रान्तिगळिल्लद मनदल्लि मूडिबन्द शुद्धवाद \(उत्तमवाद\) ज्ञानवुळ्ळवराद अमररन्नू भ्रान्तिगॊळिसुव परवशगॊळिसुव, अवतारद आश्चर्यगळन्नुगगनक्किन्तलू दॊड्डवागि माडबल्लवनाद कार्मुगिलिन करिय बण्णदवन, विस्तारवाद भूमियन्नु अळॆदुकॊण्ड दिव्यवाद पादकमलगळन्नु मरॆवु इल्लदवनागि ऒदरुत्तिरुवॆनु, अप्पिकॊळ्ळुवॆनु, ऎरगुवॆनु, \(अवुगळन्नु\) पट्टागि हिडिदे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निस्सन्देहं स्व-चित्त-स्फुरित-शुभ-धियां ब्रह्म-रुद्रादि-[[मानां|कानां]]
 मोहे शक्तासु मायास्व् अपि ख-सु-महतीष्व् आप्त-शक्त्या युतस्य ।
@@ -45,8 +44,10 @@ I will embrace and bow to him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-तुयकरुमतियिल नजानतल  
-1. दिव्यज्ञानयुतान् सुरानपि च यस्सम्मोहयत्यञ्जसा मायाभिर्दिवि चासिताम्बुदनिभस्त्रैलोक्यमानप्रभुः । तस्यैवाङ्घ्रिसरोजयुग्ममनिशं भक्तया स्मरन्ः कीर्तयन् संश्लिष्यापि नमेयमित्यहह! में वाञ्छा स्वयं वर्धते ॥
+दिव्य-ज्ञान-[[युर्ता|युतान्]] सुरान् अपि च यस् सम्मोहयत्य् अञ्जसा  
+मायाभिर् दिवि [[चासिता दनि भलोक्यमानप्रभुः|चासिताम्बुद-निभस् त्रैलोक्य-मान-प्रभुः]] ।  
+तस्यैवाङ्घ्रि-[[सरोजयुग्यमनिशं|सरोज-युग्मम् अनिशं]] [[भक्ता|भक्त्या]] [[स्मरण कीर्तय्र|स्मरन् कीर्तयन्]]  
+[[संस्थॆष्यापि नमेयमित्यहह! मे वा स्वयं वर्धते|संश्लिष्यापि नमेयम् इत्य् अहह ! मे वाञ्छा स्वयं वर्धते]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -156,7 +157,7 @@ If aberrations are noticeable (now and then) in the mental attitudes of even tho
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:10. The enjoyment of the Lord Śrīman Nārāyaṇa’s holy feet**
 
@@ -254,9 +255,9 @@ After elucidating the immeasurable glories of the Lord, Nammāḻvār invites th
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति तुयक्कु अ-(संशयादि जनित) कोभविल्लद, मदियिल्- मनस्सिनल्लि (हुट्टिद), नल्नुळ् - समाचीनवाद ज्ञानवुळ्ळ, अमर-देवतॆगळन्नू, तुयकुम-भ्रमिसुवन्तॆ माडुव, मयक्कु - मोहजनक शक्तियन्नु, उडै-पडॆदिरुव, माकळ-तन्न अद्भुत कृत्यगळु, वानिलुम्-ऎल्लॆयिल्लद आकाशक्किन्त, पॆरियनवर्ल्ल- दॊड्ड दागुवन्तॆ माडबल्ल, कुयल्-नीलमेघदन्तॆ, करुनिर्न-श्यामल वर्णनाद स्वामिय पॆरुनिलम्-महापृथिवियन्नु, कड-अनायास दिन्द अळॆद, नल्-विलक्षणनाद, अडिप्पोदु - चरणारविन्दगळन्नु, अमरन्नु-(प्रयोजनारगळन्नु बिट्टु) आश्रयिसि, अयर्पु इर्ल- विस्कृतियिल्लदवनागि, आलर्व - अक्रमवागि (अवन गुणगळन्नु ) बायिनिन्द हेळुवॆनु, तुवुव-कैगळिन्द आलिङ्गनमाडुवॆनु, वण र्व-शिरस्सिनिन्द नमस्कारमाडुवॆनु,
+**प्रति** तुयक्कु अ-(संशयादि-जनित) [[कोभविल्लद|क्षोभविल्लद]], मदियिल्-मनस्सिनल्लि (हुट्टिद), नल्नुळ्-समीचीनवाद ज्ञानवुळ्ळ, अमर-देवतॆगळन्नू, तुयकुम-भ्रमिसुवन्तॆ माडुव, मयक्कु-मोह-जनक-शक्तियन्नु, उडै-पडॆदिरुव, माय्कॆकळ्-तन्न अद्भुत-कृत्यगळु, वानिलुम्-ऎल्लॆयिल्लद आकाशक्किन्त, पॆरियनवर्ल्ल-दॊड्डदागुवन्तॆ माडबल्ल, कुयल्-नील-मेघदन्तॆ, करुनिर्न-श्यामल-वर्णनाद स्वामिय, पॆरुनिलम्-महा-पृथिवियन्नु, कड-अनायासदिन्द अळॆद, नल्-विलक्षणनाद, अडिप्पोदु-चरणारविन्दगळन्नु, अमरन्नु-([[प्रयोजनारगळन्नु|प्रयोजनान्तरगळन्नु]] बिट्टु) आश्रयिसि, अयर्पु इर्ल-विस्मृतियिल्लदवनागि, आलर्व-अक्रमवागि (अवन गुणगळन्नु) बायिनिन्द हेळुवॆनु, तुवुव-कैगळिन्द आलिङ्गनमाडुवॆनु, वणर्व-शिरस्सिनिन्द नमस्कारमाडुवॆनु.
 
-ता॥ असङ्कुचितवाद दिव्यज्ञानवुळ्ळ देवतॆगळन्नू कूड भ्रमिसु वन्तॆ माडुव अत्यद्भुतवाद मायाकृत्यगळुळ्ळ नीलमेघ श्यामनाद भगवन्नन, विस्तीर्णवाद भूमियन्नु अळॆद सुन्दरवाद पादारविन गळन्ने भजिसि अनवरत स्मरणवन्नू, कीर्तनवन्नू, आलिङ्गनवन्नू, नमस्कारवन्नू माडुवॆनु.
+**ता॥** असङ्कुचितवाद दिव्य-ज्ञानवुळ्ळ देवतॆगळन्नू कूड भ्रमिसुवन्तॆ माडुव अत्यद्भुतवाद माया-कृत्यगळुळ्ळ नील-मेघ-श्यामनाद [[भगवन्नन|भगवन्तन]], विस्तीर्णवाद भूमियन्नु अळॆद सुन्दरवाद [[पादारविन गळन्ने|पादारविन्दगळन्ने]] भजिसि अनवरत-स्मरणवन्नू, कीर्तनवन्नू, आलिङ्गनवन्नू, नमस्कारवन्नू माडुवॆनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -264,5 +265,97 @@ After elucidating the immeasurable glories of the Lord, Nammāḻvār invites th
 \(i\) Speaking about the mental aberrations of even those exalted personages, here are two typical anecdotes: There was a time when the Devas were uprooted from their homes and their women folks were kidnapped by the Asuras. During His Avatāra, as Lord Kṛṣṇa, the Lord fought out the demons and restored the home and hearth to the Devas. While returning from that expedition, Śrī Kṛṣṇa took with Him a flower plant, plucked out from Indra’s garden, to be planted in His palace down below. The ungrateful Indra would, however, not tolerate it and, armed with his mace, he went in hot pursuit of the Lord to snatch the plant from Him.
 
 \(ii\) And then, during the same Kṛṣṇāvatāra, Garuḍā came down to Earth in pursuit of a snake which, however, sought asylum in Lord Kṛṣṇa. Naturally, the Lord refused to release the snake when demanded by *Garuḍa*, and the latter made no secret of his resentment and uttered such harsh words as: “Is this the reward for my having carried you and your consorts on my shoulders all these years?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तुयक्कऱु मतियिल्नल् ञाऩत्तुळ् अमररैत् तुयक्कुम्  
+मयक्कुटै मायैकळ् वाऩिलुम् पॆरियऩ वल्लऩ्  
+[[P107]] पुयऱ्करु निऱत्तऩऩ् पॆरुनिलम् कटन्त नल् अटिप्पोतु  
+अयर्प्पिलऩ् अलऱ्ऱुवऩ् तऴुवुवऩ् वणङ्कुवऩ् अमर्न्ते.  
+
+tuyakkaRu madi-il nal j~nAnattuL amararait tuyakkum mayakkuDai mAyaigaL vAnilim periyana vallan puyal karu niRattanan peru nilam kaDanda nal aDip pOdu ayarppilan, alaRRuvan, tazhuvuvan, vaNa'nguvan amarndE.
+
+tuyakkaRu madi il nal j~nAnattuL amararai tuyakkum mayakkuDai vAnilum periyana mAyaigaL vallan, puyal karu niRattanan, peru nilam kaDanda nallaDip pOdu amarndu, ayarppilan, alaRRuvan, tazhuvuvan, vaNa'nguvan. - I will stay put at the Lotus Feet of that dark-hued emperumAn who measured the three worlds, and who can control the minds of even the likes of rudra and brahmA who are endowed with superior knowledge and with clear minds beyond confusion, through His leelA-s that are more huge even than the sky itself, and I will not be distracted from my enjoyment of the greatness of those Lotus Feet, I will brag about their greatness incessantly, I will embrace them, and I will prostrate to them.
+
+svAmi DeSikan captures the most noteworthy guNa of BhagavAn from this pASuram through the words "prahita padatayA" - Because He gave the shelter of His extended Feet to all (during His trivikrama incarnation) - peru nilam kaDanda nal aDi. The word 'prahita' means 'Placed, extended, stretched out, dispatched, directed'. One derivation given by SrI UV for the word prahita is 'prakRshTam hitam pra-hitam', stressing that it is for the hitam or good of all. It is not just those who are not devoted to Him that have difficulty realizing His true nature; even the likes of brahmA and rudra, who know that He is the Supreme Deity, get distracted by their desires, and get confused about His true nature. If this is the case with the likes of brahmA and rudra, there is nothing to wonder about the state of confusion in which ordinary people find themselves in, when it comes to realizing who the Supreme Deity is, and in [[P108]] following the sure and correct path to redeem themselves from the bondage of samsAra. To redeem these countless jIva-s, BhagavAn in His Infinite Mercy, decided to take the tri-vikrama incarnation, decided to extend His Feet to reach all these jIva-s and became accessible to them without any effort on their part. Those Lotus Feet are the resort that NammAzhvAr reveals to us in this pASuram. Through this act, BhagavAn who is the utmost sulabhan (recall the guNa at the daSakam level) shows His deep attachment to all the jIva-s who are His possessions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+AzhwAr desires to enjoy the lotus feet of thrivikraman emperumAn (which do not discriminate  between any one, which were easily attained by him, which were most enjoyable) through mind, words and deeds.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, leaving aside emperumAn‘s unlimited deceitful aspects, AzhwAr desires to enjoy his beauty.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+10th pAsuram. Leave aside his attitude towards the ones who are not turning towards him. AzhwAr desires to enjoy emperumAn‘s lotus feet (which  measured the three worlds to pacify us) through mind, words and deeds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thuyakkaRu – without any anxiety due to not having doubtful/erroneous understanding  
+madhiyil – in the mind/intellect  
+nal gyAnaththuL – those who are having good knowledge  
+amararai – dhEvas  
+thuyakkum – make them anxious/bewildered  
+mayakku – ability to cheat/deceive  
+udai – having  
+mAyaigaL – amazing aspects  
+vAnilum – even in the boundless sky  
+periyana vallan – one who is more capable than  
+puyal – like a dark cloud  
+karu niRaththanan – having blackish hue  
+peru nilam – vast earth  
+kadandha – easily measured/stretched over  
+nal – distinct/beautiful  
+adippOdhu – lotus feet  
+amarndhu – being situated firmly without expecting any other results  
+ayarppilan – not being forgetful  
+alaRRuvan – blabbering his qualities with my mouth  
+thazhuvuvan – embrace with great love  
+vaNanguvan – offer obeisances bowing down my head
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn has amazing capabilities to bewilder dhEvas who have pristine knowledge due to not having any doubtful/erroneous understanding and can easily cheat/deceive them. Such emperumAn who has a blackish hue which resembles dark clouds, casually measured the earth with his beautiful lotus feet. I will be firmly situated at his lotus feet, not forgetting him (meditating upon him constantly), blabber his glories with my mouth, embrace him with great love and offer obeisances bowing down my head – thus engaging all my three types of faculties (mind, speech and body) in his service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation. His incarnations can even bewilder brahmA, rudhran et al who have pristine knowledge.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nal gyAnaththuL amarar* – uL can mean manam (mind), idam (place), mElum (great/better). In this case, it can be said to be “*mElAna amarar*” (dhEvas – celestial being who are better than manushya – human). amarar refers to indhra et al.
+- *thuyakkum mayakkudai mAyaigaL* – those incarnations with auspicious qualities and actions which bewilder dhEvas.
+- *vAnilum periyana vallan* – Even if one can measure the size of sky, no one can measure his auspicious qualities.
+- *nal gyAnaththuL amarar* – When the dhEvas are in trouble, they will beg for his help – but the moment they regain their power they will start fighting with him. After losing his wealth, his women-folk being captured and himself insulted completely, indhra requests emperumAn to help him. krishNa goes and wins over narakAsura, rescues the women-folk and brings back the lost glory to indhra, On his visit to dhEva lOka, sathyabAmA (krishNa’s wife) wants the pArijAtha tree from indhra’s garden – indhra’s wife refuses to give that, so krishNa forcefully brings along the tree with him. Seeing this, indhra forgetting all the help done by emperumAn, shamelessly chases him with his vajrAyudha (and eventually gets taught a lesson by krishNa). Here, amarar can mean nithyasUris also. periya thiruvadi (garudAzhwAr) once argued with krishNa (when sumuka (a snake he was chasing) went under krishNa’s protection) and told him “I am the one who carried you and your consorts” similar to someone who carries the palanquin will argue for wages – so even nithyasUris can be bewildered by emperumAn‘s actions. We cannot understand his amazing activities. Let us leave that aside.
+- *perunilam kadandha…* – piLLAn explains this as “AzhwAr is enjoying through mind, words and deeds”. nanjIyar explains this as “AzhwAr desiring to enjoy him through these ways”.
+- *perunilam kadandha* – placed  his lotus feet everywhere – be it on vasishta (most advanced) or on chaNdALa (most down-trodden). Instead of looking for the purity in them, he ensured that his purity benefited them.
+- nalladippOdhu – most desirable lotus feet. ALavandhAr too prays in sthOthra rathnam 31 “*kadhApuna:…*” (thrivikrama! when will your beautiful lotus feet decorate my head?). This is similar to one who desires to decorate his head with fresh flowers.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ उळ् उळ् आवि उलर्न्दु उलर्न्दु ऎऩ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४० - ०७</summary>
 
 उळ् उळ् आवि उलर्न्दु उलर्न्दु ऎऩ  
@@ -29,7 +28,7 @@ She hides her love from me
 and doesn’t tell me how you cheated her.”  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्या [[मदुहितुस्स्म|मद्-दुहितुः स्म]] शुष्यतितमाम् आत्मा महोदार ! हे-
 त्य् आचष्टे ऽथ च कृष्ण ! दुग्ध-जलधेर् अन्तश्-शयानेति च ।
@@ -189,5 +188,94 @@ LL
 \(iv\) Śrī Rāma had exclaimed that he couldn’t be away from Sītā, the dark-eyed, even for a trice.
 
 The Lord’s position vis-a-vis Parāṅkuśa Nāyakī should also be just the same and yet, the mother witnesses things happening in the reverse Order here and she, therefore, calls it a mere treachery.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळुलावि उलर्न्तुलर्न्तु, ऎऩ  
+वळ्ळले कण्णऩे यॆऩ्ऩुम्, पिऩ्ऩुम्  
+वॆळ्ळ नीर्क् किटन्तायॆऩ्ऩुम्, ऎऩ  
+कळ्विताऩ् पट्ट वञ्चऩैये.  
+
+uL uL Avi ularndu ularndu, ena vaLLalE kaNNanE ennum, pinnum veLLa nIrk kiDandAi ennum, ena kaLvi tAn paTTa van'canaiyE.
+
+uL uL Avi ularndu ularndu en vaLLalE! en kaNNanE ennum pinnum veLLam nIr kiDandAi ennum en kaLvi tAn paTTa van'canaiyE – My daughter’s inner soul that is more delicate than the mind is all dried up; (and yet, she is hiding all this suffering from me, and) she is calling Your names with affection – 'My most merciful One! My own dear lovely KR^iShNa!', and continues on: 'Oh My Lord [[P58]] reclining in the overflowing Milk Ocean!' It is astounding that she who manages to cheat me by hiding her sorrow from me, is being squarely cheated by You! Or, alternately, My daughter who is capable of attracting You to herself, is now caught in the dragnet of Your guNa-s, and is suffering because You are cheating her by not showing Yourself to her. svAmi deshikan captures the guNam that stands out in this pAsuram through the words 'trANe dattAvadhAnam' – (trANe – in/for protection; avadhAnam – attention; datta – He who gives; He who devotes His attention to the protection of His devotees) - veLLa nIrk kiDandAi ennum - BhagavAn has His abode in tirup pArkkaDal – the Milky Ocean, only so that He is easily accessible to the likes of the deva-s when they need His protection.
+
+sAkShAt svAmi brings out another aspect of BhagavAn’s dedication for the protection of the devotees from this pAsuram. He gives the interpretation for the word 'vaLLal' as 'One who gives His own AtmA to us' – He protects us all by being our antaryAmI – the Soul of our souls. AzhvAr himself reminds us of BhagavAn’s utmost concern for the protection of all the jIva-s in several places – e.g., 'kAkkum iyalvinan kaNNa perumAn' (2.2.9).
+
+shrI UV has suggested an alternate pATham for svAmi deshikan’s description of the guNam for this pAsuram – dAne dattAvadhAnam – He who devotes great attention to giving or bestowing His blessings to the devotees. Beyond giving this alternate pATham, he does not discuss the reason for his alternate choice. One wonders whether the motivation for the alternate pATham is sAkShAt svAmi’s interpretation given above for the word 'vaLLal' from the pAsuram, with its emphasis on BhagavAn giving His own AtmA for the protection of all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – parAnkuSa nAyaki‘s mother speaks about her daughter’s exhaustion and how emperumAn showed his qualities and cheated her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki‘s mother quotes her daughter saying “Oh one who is readily available to help those who request such help!”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – parAnkuSa nAyaki‘s mother says “By showing his qualities, emperumAn cheated my daughter who conceals her heart from everyone and made her call out for him loudly”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ena kaLvi – she who has deceit (of concealing the changes of her heart)  
+thAn patta – the acts of emperumAn which trapped her  
+vanjanai – the deceptive actions  
+uL uL – that which is staying inside the heart  
+Avi – in-dwelling soul (which cannot be dried)  
+ularndhu ularndhu – became very dry  
+ena – for me to whom you have given yourself fully  
+vaLLalE – Oh most generous person!  
+kaNNanE – Oh krishNa (who is epitome of easily accessibility)  
+ennum – says  
+pinnum – further  
+veLLa nIr – (to readily incarnate) in the ocean filled with water  
+kidandhAy – Oh one who rested!  
+ennum – says
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+parAnkuSa nAyaki who is deceptive in hiding the acts of emperumAn which trapped her through his deceitful actions and her AthmA which resides inside her heart became very dry; she calls out “Oh most generous person who has given yourself fully to me! Oh krishNa who is epitome of easily accessibility” and further says “Oh one who rested in the ocean filled with water”. She is saying that emperumAn‘s bed (where he is resting) belongs to her (as his beloved).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uLLuL Avi* – AtmA which bears/holds the heart which is an internal part; Such AthmA (parAnkuSa nAyaki) dried up like a leaf in separation from emperumAn. It is said in bhagavath gIthA 2.24 “*achchEdhyOyam adhAhyOyam aklEdhya: aSOshya Eva cha*” (AthmA cannot be cut, cannot be burnt, cannot be soaked in water, cannot be dried) – parAnkuSa nAyaki says that even such quality of AthmA is lost (since she (herself) has dried up in separation). Does it mean that her body dried first and then her soul dried later? No – since this is based on intrinsic love for emperumAn and separation from him, first AthmA became dry which reflected in her body later.
+
+Like a thirsty person, swallows camphor block to quench the thirst (parAnkuSa nAyaki, speaks about emperumAn‘s qualities to subdue her suffering),
+
+- *ena vaLLalE kaNNanE ennum* – She says “in such condition, you (krishNa) who will present yourself at my disposal (since krishNa presented himself to the cowherd boys and girls)”.
+- *pinnum veLLa nIrk kidandhAy ennum* – Further, as said  in SrI vishNu dharmam 40th adhyAyam “…*thApArthO jalaSAyanam…*” (those who are trapped in difficulties, will be relieved from miseries by meditating upon kshIrAbdhi nAthan – one who is resting in the ocean) – you have arrived and mercifully rested in kshIrAbdhi to help me. This posture makes her think that they are in bed together (out of great attachment).
+- *ena kaLvi* – She is going through much distress by hiding what is happening in her heart!
+- *thAn patta* – One who said in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi*” (I cannot even survive for a moment in separation from sIthA) is without any emotional change and she (parAnkuSa nAyaki) has become so emotionally affected!
+- *vanjanai* – Big army (kaurava army) loses to small army (pANdava army) by mischief only. Just like he (krishNa) changed day into night, declared “I won’t touch any weapons” and used it (during mahAbhAratha battle), here he deceived parAnkuSa nAyaki.
+</details>
 </details>
 </details>

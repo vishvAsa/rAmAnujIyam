@@ -1,7 +1,6 @@
 +++
 title = "०६ पोळ्दुमॆलिन्द पुन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९१ - ०६</summary>
 
 पोळ्दुमॆलिन्द पुन् शॆक्करिल् वान्तिशै  
@@ -14,7 +13,7 @@ title = "०६ पोळ्दुमॆलिन्द पुन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दिवसे जीर्णे प्रथम-सन्ध्यायाम् आकाशं दिशश्च परितो व्याप्य वर्धमानं रक्त-जलं यथा स्यात् तथा पर्वतम् । विदार्य भिन्नवता सिंहेन सदृशेन पित्रा, अगाध-दुःखानि कृत्वाऽसुराणां हिंसन-प्रकारः ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ that had split apart.
 सिंहदन्तॆ आश्चर्यवागि तोरितु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्षीणे घस्रे \* च सन्ध्या-समय अरुणिते दिक्षु सर्वासु चाभ्रे
 व्याप्तोद्यद्-रक्त-तोयं त्व् अधरित-महित-क्षोणि-भृद्-दारणेन ।
@@ -92,13 +91,13 @@ And high up in the sky, turning it all crimson.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 हिरण्य-वध-वृत्तान्तम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 दिवसे जीर्णे - 'फलित-प्रायो वासरः' इतिवत्, दिवसास्तमन-समये । प्रथम-सन्ध्यायाम् -- सन्ध्या-प्रारम्भ-समये तस्य वरे ऽनन्तर्गते सन्ध्या-समये । 'रात्रौ न म्रियेय, दिवसे न म्रियेयेत्य् उक्त्वा वरम् अवाप हि । आकाशं दिशश्च परितो व्याप्य वर्धमानं रक्त-जलं यथा स्यात् तथा - वैशाल्यवत्य् आकाशे, दिक्षु च सर्वत्र, नीच-स्थले सर्वत्र प्रवाहो विशेत् यथा तथा रुधिरं निर्गम्य व्याप्तं भवेत् तथा । पर्वतं विदार्य भिन्नवता सिंहेन सदृशेन – एकं पर्वतम् अधः कृत्वा विदीर्णवता सिंहेन सदृशेन । अथवा, विदार्य भिन्नवता सिंहेन । प्रीति-पूर्वकं विदीर्णवता सिंहेन । 'द्विधा कृत्वा प्रीतः सिंहः' (तिरुचं॰ वि॰ ६२) इत्युक्तं किल । समं विदीर्णवता सिंहेन सदृशेन । पित्राऽगाध-दुःखानि कृत्वा - नरसिंहस्य गुल्म-वत्-स्थितस्य मुखस्य दर्शन-समये एव, उपरि गत्वाऽनुभाव्यं सर्वं तदानीम् एवानुभूतवान् । अनादि-कालं भगवद्-भागवत-विषये कृतं प्रातिकूल्यं कृत्स्नम् अर्ध-क्षणे ऽन्व् अभवत् । अति-दुःखम् उत्पाद्य । असुराणां[^83_1] हिंसन-[[P83]]प्रकारः -- असुरस्य हिंसन-प्रकारः । अनेनोक्तं भवति - [[सर्वसाधारणों|सर्वसाधारणी]] स्थितिं विनापि, पित्रादि-द्वारा प्रजा-विषये वत्सलतया स्थितिरप्येकाऽस्ति किल; तस्या निवृत्तौ स शत्रुर्भूत्वा तिष्ठेत् किल, तदाऽयं स्वयमग्रे स्थित्वा रक्षेदिति । अनेन चोक्तं भवति - आपद्य् यावद्-अधिका भवति तावच् छीघ्रम् आगत्य रक्षेदिति । पितरि शत्रौ सति रक्षन् सः, ततो ऽपि सन्निहिते स्वस्मिन् स्वस्य शत्रौ सति रक्षेद् इत्य् अत्र किं वक्तव्यम् ? 'आत्मैव रिपुर् आत्मनः' (गी॰ ६.५) इत्युक्त-प्रकारेण स्वस्य स्वयम् एव किल शत्रुः ॥ ६ ॥
 
@@ -107,7 +106,7 @@ And high up in the sky, turning it all crimson.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, हिरण्यकशिपु के वध का वृत्तान्त प्रस्तुत किया जा रहा है ।
 
@@ -165,5 +164,129 @@ And high up in the sky, turning it all crimson.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Oh, what a thrilling spectacle it was, the way Narasiṃham slew Hiraṇya, like unto one mountain cleaving another lain, down below, blood flooding all over, high and low! Isn’t it strange that the blood should flow, in all directions, including the sky, like water flooding low-lying areas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pOzhdhu – day  
+melindha – when ended  
+pun – young  
+sekkaril – reddish, during dusk  
+vAn – sky  
+thisai – directions  
+sUzhum – surrounded  
+ezhundhu – rise  
+udhirap punal – pool of blood  
+A – to create  
+appan – emperumAn in the form of narasimha, who helps his followers  
+Azh thuyar – great sorrow  
+seydhu – caused  
+asurarai – hiraNya, the demon  
+kollum – killing  
+ARu – method  
+malai – mountain  
+kIzhdhu – to put down  
+piLandha – tore  
+singam – lion  
+oththadhu – similar
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When the day was ending, emperumAn rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pOzhdhu melindha* – As the day was coming to an end as said in “*palitha prAyO vAsara:*” (Most part of the day was gone).
+- *pun sekkaril* – While the sky is reaching the point of dusk. The time between the day and the dusk which was discounted in the boon which hiraNya got from brahmA. He got a boon saying “I cannot be killed in the day and in the night”.
+- *vAn thisai sUzhum ezhundhu udhirap punalA* – The expansive sky and all the directions became filled with a pool of blood, just as all low-lying regions will be filled with flood waters.
+- *malai kIzhdhu piLandha singam oththadhAl* – Saying “a lion placing a mountain underneath it and tearing it apart”; alternatively saying “lion which tore it apart, a lion which joyfully tore it apart”. It is said in thiruchchandha viruththam 62 “*iraNdu kURu seydhugandha singam*” (narasimha, the lion god, who tore hiraNya into two pieces and became joyful). Like a lion which tore apart a mountain in to two equal pieces.
+- *appan Azh thuyar seydhu* – Looking at the rough face of narasimha, hiraNya experienced everything which he will experience after his death. That is, within a fraction of moment, he experienced the great suffering,  matching all the unfavourable actions he did with regard to bhagavAn and bhAgavathas. Causing great sorrow.
+- *asuraraik kollum ARE* – This is how emperumAn killed the demon. The following principle is explained with this incident. Apart from his common disposition towards all, he would also be the vathsala (one with motherly affection), through the father, mother et al towards the children; if that motherly affection is not present, the same father will become an enemy; even at that stage, only emperumAn will remain the saviour. With this, it is explained that empeurmAn will come and protect immediately as the danger becomes greater. If emperumAn protects when the father himself turns to be an enemy, should we have to explicitly say that he will protect when one becomes an enemy for self? As said in SrI bhagavath gIthA 6.5 “*Athmaiva ripurAthmana:*” (mind alone is one’s enemy), one is an enemy to oneself \[when attached to worldly pleasures\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. AzhwAr  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+
+*pOzhdhu melindha pun sekkaril vAn thisai*  
+*sUzhum ezhundhu udhirap punalA malai*  
+*kIzhdhu piLandha singam oththadhAl appan*  
+*Azh thuyar seydhu asuraraik kollumARE*
+
+When the day was ending, emperumAn rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। ऎम्बॆरुमाऩ् हिरण्यऩै अऴित्तदै निऩैत्तुप् पार्क्किऱार्।
+
+*पोऴ्दु मॆलिन्द पुऩ् सॆक्करिल् वाऩ् तिसै*  
+*सूऴुम् ऎऴुन्दु उदिरप् पुऩला मलै*  
+*कीऴ्दु पिळन्द सिङ्गम् ऒत्तदाल् अप्पऩ्*  
+*आऴ् तुयर् सॆय्दु असुररैक् कॊल्लुमाऱे*
+
+नाळ् कऴियुम् वेळैयिल् इळम् सॆक्कर्बोले आगासमुम् तिसैगळुम् सूऴ ऎऴुन्दु रत्त नीरागुम्बडि अडियार्गळुक्कु उदवुबवऩाऩ नरसिम्हऩ् ऎम्बॆरुमाऩ् पॆरिय तुक्कत्तै विळैत्तु असुरऩाऩ हिरण्यऩैक् कॊल्लुम् विदम् मलै किऴियुम्बडि पिळन्द सिङ्गत्तै ऒत्तिरुन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 6:  
+आळ्वाररु करुणॆयिंद हिरण्यन वधॆयन्नु विवरिसिद्दारॆ. भक्तनन्नु सलहुव उद्देशदिंद हिरण्यनन्नु कॊल्ललागिदॆ ऎंदु.  
+***पोऴ्‍न्दु मॆलिन्द पुन्‍शॆक्करिल् , वान् तिशै  
+शूऴुम् ऎऴुन्दु उदिरप्पुनला, मलै  
+कीऴ्‍न्दु पिळन्द शिङ्ग मॊत्तदाल्, अप्पन्  
+आऴ्‍तुयर् शॆय्‍दु अशुररै क्कॊल्लुमाऱे ॥***  
+दिनवु पूर्णगॊंडाग , ऎंपॆरुमानरु नरसिंहनागि मेलॆद्दु, ऎळॆय कॆंपागिरुव आकाशदल्लि , संजॆय वेळॆयल्लि , आकाशद ऎल्ला दिक्किनल्लियू कॆंपाद रक्तद हॊळॆयन्ने हरिसि, हिरण्यनॆंब राक्षसनन्नु कॊंदरु. ऒंदु दॊड्ड सिंहवु महापर्वतवन्नु ऒडॆदंतॆ , राक्षसनन्नु कॊंद रीति इत्तु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **भक्तुल अभ्युन्नतिकि कारणमैन हिरण्य वध घट्टान्नि आळ्वारु दयतो विवरिस्तुन्नारु.
+
+पोळ्दु  मॆलिंद पुन्‌ शॆक्करिल् वान्‌ तिशै  
+शूळुं ऎळुंदु उदिरप्पुनला मलै  
+कीळ्दु पिळंद शिंगं ऒत्तदाल् अप्पन्‌  
+आळ्‌ तुयर्‌ शॆय्दु अशुररै क्कॊल्लुमाऱे
+
+सायं संध्यावेळलो भगवानुडु तन भक्तुडिनि रक्षिंचुटकु नरसिंह रूपान्नि धरिंचाडु. नलु दिशललो विस्तरिंचिन ऎर्रटि आकाशमु क्रिंद संध्या समयंलो   हिरण्यकषिपुनि चील्चि रक्तपु मडुगुलो आ राक्षसुडिनि वधिंचाडु; आतडु आ राक्षसुडिनि चंपिन विधि ऎला उंडिंदंटे, ऒक सिंहमु पर्वतान्नि चील्चि नट्लुगा अनिपिंचिंदि.
+</details>
 </details>
 </details>

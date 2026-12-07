@@ -1,7 +1,6 @@
 +++
 title = "०८ अल्ललिलिन्बमळविऱन्दॆङ्गुम् अऴहमर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३११९ - ०८</summary>
 
 अल्ललिल् इऩ्पम् अळविऱन् दॆङ्गुम्  
@@ -38,7 +37,7 @@ I worship his feet and I will never know any trouble:
 दुःखवॆम्बुदे इल्लद आनन्दवन्नू अळतॆगॆ मीरिरिउव मत्तु ऎल्लॆल्लू तुम्बि व्यापिसिरुव सौन्दर्य मत्तु तेजस्सिन मूर्तियागि, तावरॆहूविनल्लि हुट्टिदवळाद लक्ष्मीदेवियॊडनॆ नानाभोगगळन्नू व्यामोहवन्नू अनुभविसुत्तिरुव स्वामियागि, ऎल्लॆयिल्लद ज्ञानस्वरूपियागि, अज्ञानवन्ने बळसिकॊण्डु ऎल्ला कर्मगळन्नू उण्टुमाडुववनू, मितियिल्लद आश्चर्यकारियागिरुव श्रीकृष्ण स्वरूपिय पादगळन्नु आश्रयिसि, नानु यावॊन्दु दुःखवू इल्लदवनागिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निर्दुःखानन्द-भूम्ना निरवधिर् अखिल-व्याप्त-तेजोमयः श्री-
 सौन्दर्येणापि भूत्वा सरसिज-निलयाभोग-मुग्धस्य नेतुः ।
@@ -209,5 +208,102 @@ Who did as wondrous Kaṇṇaṉ of glory unlimited incarnate.
 \(i\) *Bliss unalloyed*: This obtains only in Heaven. Even Svarga, the seat of enjoyment of the reward for one’s good acts, known to be pleasurable, does not provide unalloyed happiness, as the inmates are haunted by the fear of being thrown out at the end of the prescribed tenure of their stay there. This fear gathers momentum every time a fellow-being is hurled down.
 
 \(ii\) The Lord is, no doubt, the natural embodiment of bliss (Ānanda) but it is only His conjunction with Lakṣmī of ravishing beauty that confers on Him, the bliss supreme (Paramānanda). It is this blissful conjunction, *par excellence*, that provides the necessary incentive for His creation of the Sportive Universe (Līlā Vibhūti). Although He could create the entire Universe by a mere resolve (Saṅkalpa), He came down as Kṛṣṇa, and enthralled every one by His entrancing beauty. As an ardent worshipper of Lord Kṛṣṇa, the Āḻvār confidently asserts that he has absolutely nothing to worry about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – AzhwAr enjoys speaking about emperumAn‘s experience in nithya vibhUthi (paramapadham – spiritual realm).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I who have taken refuge at the divine feet of emperumAn who is greater than all, divine master of SrI mahAlakshmi and who controls everything just by his divine will, have no sorrow”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction. Also explained as AzhwAr saying “I who have taken refuge of krishNa who said ‘*mAmEkam*‘ (me only) with pirAtti’s purushakAram (recommendation), have no sorrow”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr says “I who enjoyed emperumAn‘s quality (simplicity) of protecting everyone in the world even after having the supremacy of enjoying the nithya vibhUthi (paramapadham), have no sorrow”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+allal – without any sorrow  
+inbam – quality of bliss  
+aLavu iRandhu – without end  
+engum amar – pervaded everywhere  
+azhagu – with beauty in all parts \[of his divine body\]  
+sUzh – with  
+oLiyan – being with overall beauty
+
+(with this bliss and beauty)  
+alli malar magaL – with SrI mahAlakshmi, the best among women, who is infinitely enjoyable due to having lotus flower as her abode  
+bOgam – due to the union  
+mayakkukkaLAgiyum – (unable to distinguish between the two) being with blissful joyful form  
+niRkum – standing  
+ammAn – greater than all  
+ellai il – (like previously explained bliss, beauty and joy) boundless  
+gyAnaththan – having great knowledge  
+ahdhu – that (which does not expect anything else)  
+gyAnamE – knowledge  
+koNdu – having  
+ellAk karumangaLum – all worlds which are part of the effect  
+sey – (just with his divine will) being the controller  
+ellai il – boundless  
+mAyanai – having amazing activities  
+kaNNanai – krishNa  
+thAL paRRi – holding on to his divine feet tightly  
+yAn – I  
+Or dhukkam – any sorrow  
+ilan – not having.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is with the overall physical beauty with the quality of bliss without a trace of sorrow and endless beauty which is pervaded in all his \[divine body\] parts; he is greater than all, standing with blissful joyful form due to union with SrI mahAlakshmi, the best among women,  who is infinitely enjoyable due to having lotus flower as her abode; he is having boundless great knowledge with which he controls all of the worlds (which are part of effect); for me who is holding on tightly to the divine feet of krishNa who is having boundless amazing activities, there is no sorrow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *allal* … – Unlike svarga where there is joy mixed with sorrow and there is a limit to the enjoyment, emperumAn has sorrow-less joy, complete happiness and unlimited bliss.
+- *engum azhagamar* – his lustre spreads all over the thripAdh vibhUthi (paramapadham  – spiritual realm).
+- *sUzhoLiyan* – azhagu explains avayava SObhA (individual part-by-part beauty) and sUzhoLi explains samudhAya SObhA (collective beauty).
+
+Alternative explanation,
+
+- *engum azhagamar* – If we analyse from his divine feet to head individually, each part will be without any defect as one would say “Oh this part is nice! Oh this other part is nice!” and so on.
+- *sUzhoLiyan* – the whole of thripAdh vibhUthi is flooded with his lustre. lAvaNyam means pervading everywhere and visible everywhere.
+- *alli malar magaL* … – Instead of this beauty being wasted like moon shining in forest, AzhwAr explains how his beauty is deeply enjoyed by SrI mahAlakshmi who remains right in his chest. sarvESvaran who is having amazing bliss due to union with infinitely enjoyable SrI mahAlakshmi, like flower and its fragrance together. mayakku – Anandham – bliss. mayakku also means union.
+- *Agiyum niRkum* – On top of the self-evident bliss, he would also have the bliss that is acquired due to being SrIya:pathi (the master of SrI mahAlakshmi).
+- *ammAn* – sarvESvaran is embodiment of bliss and the master of SrI mahAlakshmi.
+- *ellaiyil gyAnaththan* – As said in SrI rAmAyaNam bAla kANdam “*manasvI*” (One who has his heart on her), in romantic aspects, his knowledge is much greater than her knowledge as a horse is much faster when compared to an elephant.
+- *gyAnam ahdhE koNdu …* – emperumAn will create these worlds in the material realm having gyAnam (knowledge) that arises out of the union with SrI mahAlakshmi as the only means without expecting anything else. kUraththAzhwAn too explained this in SrI sthavam 1 “*yasyA vIkshya mukham thadhingitha parAdhInO vidhaththE’kilam*” (emperumAn who looks at the facial reactions of SrI mahAlakshmi and engages in creation based on such reactions). It is by this, thaiththirIya upanishath’s “*bahu syAm*” (let me be many) happens. For everyone else, union with worldly matters will lead to loss of knowledge, strength and form. But the union of emperumAn and pirAtti leads to the opposite \[i.e., leads to the well-being of entire creation\].
+- *ellaiyil mAyanai* – The amazing person who can perform srushti (creation) etc just by his knowledge in the form of divine will.
+
+Who is such person?
+
+- *kaNNanai* – krishNa. mahAbhAratham rAjasUya parvam “*krishNa Evahi lOkAnAm*” (krishNa is the cause for creation etc).
+- *kaNNanaith thAL paRRi yAn Or dhukkam ilanE* – With pirAtti’s presence, emperumAn who would take care off our requirements with her recommendation and without assistance of anyone else, one who is filled with bliss as said in thaiththirIya upanishath “*Esha hyEvAnandhayAthi*” (this paramAthmA bestows bliss) – for me who is surrendered to such emperumAn, there is no sorrow.
+</details>
 </details>
 </details>

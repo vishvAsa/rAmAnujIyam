@@ -1,7 +1,6 @@
 +++
 title = "०७ आहं शेर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०१ - ०७</summary>
 
 आहं शेर् नरशिङ्गमदागि ओर्  
@@ -14,7 +13,7 @@ title = "०७ आहं शेर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरीराश्रित-नरत्व-सिंहत्ववान् [[भूत्वकम्,|भूत्वैकम्,]] शरीरं [[तीक्ष्णनखं-|तीक्ष्ण-नखैर्]] [[विदीर्णवाननित्यं|विदीर्णवान् नित्यं]] वसति यत्र। महा-काशं वैकुण्ठं द्रष्टुं मन्मनः, एक-प्रकारेण चिन्तयति नक्तं दिवं च ॥ ७ ॥
 </details>
@@ -32,7 +31,7 @@ the god of the sky in Vaikuṇṭam.
 आसॆपडुत्तदॆ. मनुष्यन रूपवन्नु, सिंहद रूपवन्नु ऒन्दे शरीरदल्लि जोडिसिकॊण्डु विलक्षणवाद रूपमळ्ळवनागि अवतरिसि, नरसिंह अवतारवन्नु ताळि, बायल्लि वर्णिसलागदष्टु काठिण्यहॊन्दिद उक्किनन्थ शरीरवन्नु हॊन्दिद हिरण्यकशिपुवन्नु तन्नगट्टियाद चूपाद उगुरुगळिन्दले सीळि दवनाद श्रीमहाविष्णुम नित्यवासमाडुव वैकुण्ठवन्नु हॊन्दबेकॆन्दु नन्नमनम हगलू रात्रि ऎन्नदे ऎणिसुत्तदॆ. ननगॆ बेरॆ योचनॆयू इल्लदे इदॊन्दे मनदल्लि सदा द्यानवागिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वैक-देह-ज-नरत्व-हरित्व-युक्तो
 [[देहन्तम्|देहं तम्]] एकम् अभिवृद्ध-नखैर् बिभेत्तुः ।
@@ -83,7 +82,7 @@ With nails sharp, yet another form (of Iraṇiyaṉ)
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 स यत्र नित्य-वासं करोति तत् परमपदं पश्येयम् इति वदति मन्मनः।
 स० १०।१०।२,
@@ -91,14 +90,14 @@ With nails sharp, yet another form (of Iraṇiyaṉ)
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 शरीराश्रितेत्यादि - नरत्व-सिंहत्वे, सम्यक्-तप्तं दुग्धं शर्करा च तद्वत् सुघटित-नरसिंहो भूत्वेत्य् अर्थः; नरसिंहस्याकारो ऽस्य मनः सम्यग्-आश्रित इति वा "स्मरता राघव-बाणानाम्" (रा॰ सु॰ ३८.२९) इत्य् उक्त-प्रकारेण विस्मरणं यथा न [[स्तात्तथा|स्यात् तथा]] श्री-हृदये लग्ने इत्य् उच्यते इति वा; उभावाकारौ एकीकृत्यागत्य यदा प्रादुर्बभूव तदा ऽस्य मनसो ऽतिभोग्यतया लग्ने इत्य् उच्यते। एकं शरीरम् — अद्वितीयं कठिनं शरीरम्। तीक्ष्ण-नखैः — तत्-विदारण-क्षमता-[[क्षमतैक्ष्ण्य|तैक्ष्ण्यवद्भिर्]] नखैः। अथवा, तीक्ष्ण-शब्देन वृद्धिर् उच्यते। विदीर्णवान् नित्यं वसति यत्र — अनायासेन द्विधा छिन्नवान् नित्य-वासं करोति यत्र। महा-काशं वैकुण्ठम् — तस्य नरसिंहस्य वासस्थान-भूतां गुहां द्रष्टुम् आशास्ते। "परमाकाश" इत्य् उच्यते किल। मम हृदयं, सर्वदा ऽविशेषेण मध्य-विरतिम् अन्तरात्रैव मनोरथं करोति। नक्तं दिवं च — रात्रावेकं कार्यं, दिवस एकं कार्यं किल लौकिकानां भवति; अस्य सर्वस्मिन् काले ऽप्य् इदम् एव। "समा द्वादश तत्राहं राघवस्य निवेशने" (रा॰ सु॰ ३३.१७) इति श्री-स्वामिनी श्रीमद्-अयोध्याम् अस्मरत्, तथा ऽस्य मनसः परम-पदं स्वदेशो भवति ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वे प्रभु जहाँ नित्य निवास करते हैं, उस परमपद का, मेरा मन दर्शन करना चाहता
 है, यह विषय, इस गाथा से वर्णन किया जा रहा है ।
@@ -164,5 +163,79 @@ With nails sharp, yet another form (of Iraṇiyaṉ)
 \(i\) The Āḻvār says that his mind, which revelled in the contemplation of the Lord’s wondrous deeds, now longs to see the Lord in His transcendent glory, in the High Heavens.
 
 \(ii\) It is indeed a very odd combination, outside the realm of possibility, the conjunction of Man and Lion, in a single frame. And yet, the Omnipotent Lord assumed such a Form, in His unbounded zeal for the welfare of Prahlāda, the young devotee, *par excellence*. Deeply implanted in the Āḻvār’s chastened mind, even at that distance of time, was the strange but highly delectable form of the Man-Lion (*Narasiṃha*)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “My heart desires to go to paramapadham which is unreachable for anyone, and where such emperumAn with many qualities, is residing. What shall I do for its desire?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Agam – in a form  
+sEr – placed  
+narasingam adhu Agi – having both narathva (human’s aspects) and simhathva (lion’s aspects)
+
+(hiraNya’s)  
+Or – unparalleled  
+Agam – chest  
+vaL – bent  
+ugirAl – with nail  
+piLandhAn – one who tore apart  
+uRai – residing  
+mAga vaigundham – SrIvaikuNtam  
+kANbadhaRku – to see  
+en manam – my heart  
+irAp pagal – night and day  
+inRi – without any difference  
+Egam – in a singular manner  
+eNNum – desired.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn having placed both human’s aspects and lion’s aspects in a form, tore apart hiraNya’s unparalleled chest with his bent nail; my heart without any difference between night and day desired in a singular manner to see SrIvaikuNtam which is the residence of such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Agam sEr …* – AzhwAr is saying most aptly joined narasimha form with human’s aspects and lion’s aspects just as an appropriate mixture of milk and sugar; also explained as, AzhwAr saying, how narasimha’s form has been placed in his heart; as said in SrI rAmAyaNam yudhdha kANdam 60.1 “*smaran rAghava bANAnAm*” (thinking about rAghava’s arrows), how emperumAn was placed in his heart without any scope for forgetting him; or AzhwAr saying when emperumAn appeared with a combined human form and lion form, how pleasing that was for his heart.
+- *Or Agam* – Unparalleled strong body.
+- *vaL ugirAl* – Sharp nail; or bent nail.
+- *piLandhAn uRai* – The eternal abode of the one who effortlessly tore apart hiraNya.
+- *mAga vaigundham* – AzhwAr‘s heart desired to see the cave where such narasimham is residing. It is said as “*paramAkASam*” (supreme sky) \[mA kam – great sky\]. My heart, without any break, is constantly desiring for this.
+- *irAp pagal inRiyE* – For worldly people, there are different tasks for night and day; for AzhwAr, this is the only activity at all times; as sIthAp pirAtti thought about SrI ayOdhyA as her own residence as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham rAghavasya nivESanE*” (I enjoyed all pleasures in SrI rAma’s residence for twelve years), AzhwAr’s heart considers paramapadham to be its own residence.
+</details>
 </details>
 </details>

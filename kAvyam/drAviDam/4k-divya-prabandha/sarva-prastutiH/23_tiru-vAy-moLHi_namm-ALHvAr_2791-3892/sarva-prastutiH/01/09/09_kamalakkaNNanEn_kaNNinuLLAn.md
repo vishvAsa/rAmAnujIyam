@@ -1,7 +1,6 @@
 +++
 title = "०९ कमलक्कण्णनॆन् कण्णिनुळ्ळान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८७ - ०९</summary>
 
 कमलक्कण्णऩॆऩ्कण्णिऩुळ्ळाऩ्काण्बऩ् अवऩ्कण्गळाले,  
@@ -40,7 +39,7 @@ through which I see everything:
 कमलदन्तॆ कण्णुळ्ळवनु नन्न कण्णिनल्लिद्दानॆ. नानु अवनन्नु काणुत्तिद्देनॆ. अवन \(कृपा\)दृष्टियिन्द \(ऎल्लवू\) परिशुद्धवागि कण्डुबरुत्तिवॆ. पञ्चेन्द्रियगळु अवन देह. परिपूर्णनाद अवनु \(भगवन्तनु\) कमलद अजनन्नू हणॆगण्णनन्नू सृष्टिसिदनु. परिशुद्धराद देवतॆगळिन्द कूडिद लोकगळन्नु उण्टुमाडिदनु. अवनु नन्न नॆत्तियल्लिद्दानल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अब्जाक्षो ऽस्मद्-दृशो ऽध्वन्य् अहम् अपि कलये चक्षुषादोष-शान्त्यै
 चक्षुर्भ्यां सो ऽपि पश्यत्य् अथ तद्-अनु[[विधायोनि|विधायीनि]] पञ्चेन्द्रियाणि ।
@@ -50,7 +49,10 @@ through which I see everything:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-पद्माक्षो मम नेत्रगोचरतया भाति स्वयं ! यश्च मां कृत्वा दिव्यकटाक्षपात्रमपि में पचेन्द्रियाणां प्रभुः । आविर्भाव्य सरोजसम्भवमजं फालाक्षयुक्तं विधिं देवानप्यमलांश्च लोकसरणि सृष्ट्वा ललाटेऽस्ति मे |
+[[पद्माक्ष|पद्माक्षो]] मम नेत्र-गोचरतया भाति स्वयं! [[यक्षमां|यश् च मां]]  
+कृत्वा दिव्य-कटाक्ष-पात्रम् [[असि मे र्पयाणं|अपि मे पञ्चेन्द्रियाणां]] प्रभुः ।  
+आविर्भाव्य सरोज-सम्भवम् अजं फालाक्ष-युक्तं विधिं  
+[[देवानस्यमलांश लोकसरं कृष्का ललाटे७ मे|देवान् अप्य् अमलांश् च लोक-सरणिं सृष्ट्वा ललाटे ऽस्ति मे]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -154,7 +156,7 @@ Is an extra eye, other Devas and rest of the worlds,
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:9. The Lord Śrīman Nārāyaṇa has raised over Nammāḻvār’s forehead**
 
@@ -247,16 +249,112 @@ Nammāḻvār, in this stanza asseverates, ‘after being satisfied the presence
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र कमलक्कण्ण - तावरॆ सूविनन्तॆ नेत्रगळुळ्ळवनु, ऎङ्कण्णि नुर्ळ्ळा-नन्न कण्णिनॊळगॆ इदानॆ कार्ण – (अदृश्यनॆन्दु वेदादि शास्त्र गळल्लि हेळल्पडुववनन्नु) नानु ईग कण्णिनिन्द साक्षात्तागिये नोडु तिदेनॆ. (अदक्कॆ कारणवेनॆन्दरॆ- अर्व-आ कमलनयननु, कण् कळाले तन्न कण्णुगळिन्द, अमल ळाक-अज्ञानादि दोषगळु हॊ गुवन्तॆ, विक्कु-कक्षिसुत्तिरुवनु; (अदरिन्द) ऐम् पुलनुम्- - 
-नवम दशक. 
-101 
-(नन्न) ऐदु इन्द्रियगळू(चक्षुरियदन्तॆयॆ), अर्वमूर्ति-अव निग 3 सभूतवागिवॆ (अवनु यारॆन्दरॆ... कमलत्तु – कमलदिन्द उद्भविसि, अर्य-अज (अयोनिज) नॆन्दु हॆसरुळ्ळ ब्रह्मनॆम्ब, नम्मि तन्नै-ज्ञानादिपूर्णनादवनन्नु, कण्णु दलानॊडु - ऒन्दु कण्णन्नु ललाटदल्लियू उळ्ळ रुद्रनॊडनॆ, तोरि-प्रकाशपडिसि (सृष्टिसि), (अवरे मॊदलाद) अमलन-निर्मलचित्तराद, तॆय्यतॊडु-देवतॆ गळॊडनॆ, उलकमाक्कि-लोकगळन्नॆल्ला सृष्टिसिदवने, ऎ-नन्न, नॆ युर्ळा- हणॆयल्लि (ललाटदल्लि) इनॆ.
+[[प्र|प्र॥]] कमलक्कण्ण - तावरॆ [[सूविनन्तॆ|हूविनन्तॆ]] नेत्रगळुळ्ळवनु, ऎङ्कण्णिनुर्ळ्ळा-नन्न कण्णिनॊळगॆ इदानॆ कार्ण – (अदृश्यनॆन्दु वेदादि शास्त्रगळल्लि हेळल्पडुववनन्नु) नानु ईग कण्णिनिन्द साक्षात्तागिये [[नोडु तिदेनॆ.|नोडुत्तिद्देनॆ.]] (अदक्कॆ कारणवेनॆन्दरॆ- अर्व-आ कमलनयननु, कण् कळाले तन्न कण्णुगळिन्द, अमल ळाक-अज्ञानादि दोषगळु [[हॊ गुवन्तॆ|होगुवन्तॆ]], विक्कु-[[कक्षिसुत्तिरुवनु|कटाक्षिसुत्तिरुवनु]]; (अदरिन्द) ऐम् पुलनुम्- [[P101]] (नन्न) ऐदु इन्द्रियगळू (चक्षुरिन्द्रियदन्तॆयॆ), अर्वमूर्ति-[[अवनिग 3 सभूतवागिवॆ|अवनिगॆ वशभूतवागिवॆ]] [[(अवनु यारॆन्दरॆ...|((अवनु यारॆन्दरॆ)]] कमलत्तु – कमलदिन्द उद्भविसि, अर्य-अज (अयोनिज)नॆन्दु हॆसरुळ्ळ ब्रह्मनॆम्ब, नम्मि तन्नै-ज्ञानादिपूर्णनादवनन्नु, कण्णु दलानॊडु - ऒन्दु कण्णन्नु ललाटदल्लियू उळ्ळ रुद्रनॊडनॆ, तोरि-प्रकाशपडिसि (सृष्टिसि), (अवरे मॊदलाद) अमलन-निर्मलचित्तराद, तॆय्यतॊडु-देवतॆगळॊडनॆ, उलकमाक्कि-लोकगळन्नॆल्ला सृष्टिसिदवने, ऎ-नन्न, नॆ युर्ळा- हणॆयल्लि (ललाटदल्लि) [[इनॆ.|इद्दानॆ.]]
 
-तागि (नन्न कण्णुगळल्लि निन्तिद्दवनु ईग नन्न हणॆयल्लि बन्दु प्रका शिसुत्तिद्दानॆन्दु हेळुत्तारॆ. आ कमलनेत्रने ननगॆ चुर्गॊचर नागि नन्न अज्ञानादि दोषगळु होगुवन्तॆ नन्नन्नु कटाक्षिसुत्त नन्न पञ्चेयगळन्नू वरीकरिसि इरुत्तानॆ. पूर्वदल्लि ब्रह्म रुद्रादिदेवतॆगळन्नू सकल लोकगळन्नू सृष्टिसिद आ सर्वॆश्वरने ईग नन्न ललाटस्थलदल्लि बन्दु सेरि इवानॆ.
+[[तागि|ता॥]] (नन्न कण्णुगळल्लि निन्तिद्दवनु ईग नन्न हणॆयल्लि बन्दु प्रकाशिसुत्तिद्दानॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] आ कमलनेत्रने ननगॆ [[चुर्गॊचर नागि|चक्षुर्गोचरनागि]] नन्न अज्ञानादि दोषगळु होगुवन्तॆ नन्नन्नु कटाक्षिसुत्त नन्न [[पञ्चेयगळन्नू|पञ्चेन्द्रियगळन्नू]] [[वरीकरिसि|वशीकरिसि]] इरुत्तानॆ. पूर्वदल्लि ब्रह्मरुद्रादिदेवतॆगळन्नू सकल लोकगळन्नू सृष्टिसिद आ सर्वेश्वरने ईग नन्न ललाटस्थलदल्लि बन्दु सेरि [[इवानॆ.|इद्दानॆ.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, hitherto not visible, could now be seen in all His grandeur and enjoyed by the Āḻvār, not only through his eyes but all his other senses as well. This was possible only due to the Lord’s redemptive grace, shed in super-abundance through His benevolent looks. Finding that the Āḻvār could assimilate this grand experience, the Lord next passed on to the Āḻvār’s forehead on the penultimate lap of His Journey to the Āḻvār’s crown.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कमलक्कण्णऩ् ऎऩ् कण्णिऩुळ्ळाऩ् काण्पऩ् अवऩ्कण्कळाले  
+अमलङ्कळाक विऴिक्कुम् ऐम्पुलऩुम् अवऩ् मुमूर्त्ति  
+कमलत्तयऩ् नम्पि तऩ्ऩैक् कण्णुतलाऩॊटुम्तोऱ्ऱि  
+अमलत् तॆय्वत्तोटु उलकमाक्कि ऎऩ्नॆऱ्ऱियुळाऩे.  
+
+kamalak kaNNan en kaNNiNuLLAn kANban avan kaNgaLAlE amala'ngaLAga vizhikkum aim-pulanum avan mUrti kamalattu ayan nambi tannait kaNNudalAnODum tORRi [[P229]] amalat daivattODu ulagamAkki en neRRiyuLAnE.
+
+"en neRRiyuLAnE - BhagavAn has now reached my forehead - He who created Sivan and brahmA and all the other deva-s entered into my eyes, and I see Him. By His divine sight on me, I have become completely pure, and all my indriya-s - all the senses - are now subservient to Him. And now He has taken residence in my forehead."
+
+svAmi DeSikan describes the union of BhagavAn with AzhvAr described in this pASuram as 'sthitam alika taTe' - (alikam - the forehead) - He who has taken residence in the forehead. Though in this pASuram, BhagavAn occupying AzhvAr's forehead is the union of BhagavAn with AzhvAr that is sung, there is mention again about BhagavAn entering AzhvAr's eyes (kamalak kaNNan en kaNNiNuLLAn - the subject of the previous pASuram), His giving AzhvAr the ability to see Him in person (kANban), and BhagavAn blessing AzhvAr with His kaTAksham (amala'ngaLAga vizhikkum). There is discussion about whether AzhvAr is having a yogic experience of seeing BhagavAn's tirumEni here, or whether he is actually seeing bhahavAn's tirumEni. The veda-s declare that He is beyond perception by human eyes - 'na mAmsa cakshubhir vIkshate tam', 'na cakshushA paSyati', etc. SrImad TirukkuDandai ANDavan comments that the veda-s just took an exception here - similar to BhagavAn giving the divine vision to arjuna that enabled him to see BhagavAn's viSva rUpam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr says “emperumAn who is the creator of all, arrived on my forehead”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Even while shining in my eyes, he who is the creator of all, became seated in the middle of my forehead”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the ninth pAsuram – AzhwAr says “emperumAn who created everything by a fraction (small portion) of his will, became seated in one of my body parts (forehead) and sustained himself”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – AzhwAr says “After feeling satisfied with being present in the eyes, emperumAn arrived at my forehead”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kamalak kaNNan – one who is lotus-eyed  
+en kaNNin uLLAn – becomes the object of my vision  
+kANban – (With that, after eliminating the state of “*na chakshushA pasyathi*” (cannot be seen by the eyes),) I saw him  
+avan – (that is because) that lotus-eyed emperumAn  
+than kaNgaLAlE – with his eyes  
+amalangaLAga – eliminating the dirt such as ignorance etc  
+vizhikkum – glance at me  
+aim pulanum – (with that,) eyes and all other senses (totally five – eyes, ears nose, skin, tongue)  
+avan mUrththi – became forms of his (he is the substratum) and his servitors  
+kamalaththu – (Who is the one who did this to me?) being born in lotus flower  
+ayan – brahmA who is known as aja  
+nambi thannai – Being complete to fulfil his tasks such as creation etc  
+kaN nudhalAnOdum – along with visibly powerful rudhra due to having the third eye in his forehead  
+thORRi – creating them  
+amalam – (starting with them) having abundant goodness  
+theyvaththOdu – along with the dhEvathAs  
+ulagam – universes  
+Akki – one who naturally creates  
+en – (preserving these qualities,) in one of my body parts  
+neRRi uLAn – became placed in my forehead
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is lotus-eyed, became visible to me and I saw him because he glanced at me mercifully eliminating my ignorance, etc and thus my senses became subservient to him. This is the same emperumAn who is the creator of the most complete brahmA who is born in the lotus flower (from the navel of bhagavAn), the most capable rudhra who has the third eye, many other dhEvathAs who are filled with goodness and the universes. With all these qualities, he became seated in my forehead.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kamalak kaNNan en kaNNin uLLAn* – puNdarikAkshan (lotus-eyed lord) became visible to my eyes. This destroys the view point of bruhadhAraNyaka upanishath 4.6.62 “*na chakshushA gruhyathE*” (not graspable by eyes).
+
+When he manifested his form to your eyes, what did you do?
+
+- *kANban* – I saw and enjoyed that.
+
+How were you able to see and enjoy his form?
+
+- *avan kaNgaLAlE amangaLAga vizhikkum* – He mercifully glanced over me with his divine eyes and removed my blemishes (which are obstacles to see him) and facilitated me to see him.
+
+But don’t your senses stop you from seeing him (being attached to worldly pleasures)?
+
+- *aim pulanum avan mUrththi* – Even those senses became completely subservient to him like a body to the soul.
+- *kamalaththu ayan* … – brahmA who was born directly from the navel of emperumAn, one who is having such distinct birth from all others (generally everyone is born from a woman), one never goes back to emperumAn with any doubts etc., while creating other beings, created rudhra who has the third eye in his forehead, other dhEvathAs with abundance of goodness and other universes. “*Akki*” indicates that emperumAn is the natural creator of all.
+- *en neRRi uLAnE* – He created the universe according to the karma and let it take care of itself. But he arrived at my forehead, without any expectation to stay here permanently.
+</details>
 </details>
 </details>

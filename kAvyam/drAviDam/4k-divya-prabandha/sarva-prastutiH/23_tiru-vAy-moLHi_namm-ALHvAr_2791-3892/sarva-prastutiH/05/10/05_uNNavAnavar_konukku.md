@@ -1,7 +1,6 @@
 +++
 title = "०५ उण्णवानवर् कोनुक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३६ - ०५</summary>
 
 उण्ण वाऩवर् कोऩुक् कायर्  
@@ -17,7 +16,7 @@ title = "०५ उण्णवानवर् कोनुक्कु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भक्षणार्थं देवराजस्य गोपैः कल्पितस्यौदनस्य भक्षणम्, वर्णवन्-महा-पर्वतम् उद्धत्य वर्षा-निवारणम् । पृथिवीं पूर्व सृष्ट्वा निगीर्योद्गीर्य क्रान्त्वोद्धृत्य संश्लेषण-मायाश् च प्रतिचितनं मन्-मनो ऽग्नि-मुखे मधूच्छिष्ट-सदृशं स्थित्वैव ॥ ५ ॥
 </details>
@@ -37,7 +36,7 @@ When I think of all your magical deeds my heart melts like wax in fire:
 देवतॆगळ ऒडॆयनिगॆ उण्णुवुदक्कागि सिद्धपडिसिद अन्नवन्नुण्डदन्नू, सुन्दरवाद दॊड्ड बॆट्टवन्नु ऎत्ति हिडिदु, मळॆयन्नु तडॆदद्दन्नू हिन्दॆ ऒन्दु कालदल्लि भूमियन्नु, सृष्टिसि, उण्डु, हॊरहाकि, हिडिदु ऎत्ति, अळॆदु, बॆळगिद आश्चर्यकार्यगळन्नू चिन्तिसुवागलॆल्ला नन्न मनस्सु बॆङ्कियल्लि इरुव मॆणसिन हागॆ आगुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवेन्द्राराधनार्थं व्रज-गण-विहितस्योदनस्यापि जग्धिर्
 नाना-वर्णोच्च-गोवर्धन-विधरणतो रक्षणं वर्ष-भीतेः ।
@@ -105,13 +104,13 @@ The Āḻvār says that his mind thaws down in contemplation of the Lord’s won
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 आश्रित-विषये सर्व-विषये च कृतानां चेष्टितानां प्रत्य् अनुसन्धानं मम मनो ऽतीव नश्यतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 भक्षणार्थम् इत्यादि -- देवराजस्य भोजनार्थं गोपालैः कल्पितस्यौदनस्य भक्षणम् । स्वयं यत्र जनित्वा वर्धते तद्-ग्रामे कैश्चिद् वर्षार्थम् इन्द्रम् उद्दिश्य कल्पितम् ओदनं स्वयं प्रविश्य भुक्तवान् इत्य् एतत् । 'अस्मद्-उत्पत्ति-वृद्धयोः स्थाने ग्रामे ऽन्यद् अप्य् एकम् आश्रयणीयं वस्तु जायेत किम्' इत्य् असहिष्णुतया; 'भो ! इन्द्रः को वा ?, अनवलोकित एकः किम् अस्माकम् उपकुर्यात् ? । एवं च सति, मेघानाम् आगत्य स्थितेर् अनुरूपः, तृणशीतजलवान्, पशूनां स्थलं दत्त्वा स्थितः पर्वतः - खल्व् अस्माकं सर्वं निर्वहेद्' इत्य् अवदत्; गोपजातित्वाद् उक्तं स्वीकुर्वाणाः केचित् किं च अनेनोक्तम् अपि [[नोल्लंघनार्ह|नोल्लंघनार्हं]] स्यात्; 'एतत्-पर्वतस्याग्रतः कल्पयते'त्य् अवोचत्, तत्रानीय राशिम् अकुर्वन्; तत् स्वयं प्रविश्य स्थित्वा भक्षितवान् । स्वस्यासाधारणतया स्थितानां द्रव्यस्य अन्येषां केषांचित् प्रदानम्, स्व-महिषी-स्वेदस्यान्यस्मै दानम् इव किल । तस्मिन् स्व-परिकरेण सहेदं स्वीकृत्य तृप्तो भवितुं तिष्ठति, स्वम् इदं स्वाधीनम् अकरोत् । स क्रोधेन वर्षयितुं प्रारभे ।
 
@@ -129,7 +128,7 @@ The Āḻvār says that his mind thaws down in contemplation of the Lord’s won
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने आश्रित जनों व सर्वसाधारण लोगों के विषय में की गई चेष्टाओं में प्रत्येक का अनुसन्धान, मेरे मन को अत्यन्त क्लेश पहुंचा रहा है, यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -197,5 +196,92 @@ The Āḻvār says that his mind thaws down in contemplation of the Lord’s won
 दशम दशक 
 621 
 भक्षिसि पुनसृष्टि माडि, (वामनावतारदल्लि अळॆदु, (वराहरूपि यागि) उद्धरिसि, आ भूदेवियन्नु विवाहमाडिकॊण्ड इवुगळॆल्ला निन्न आश्चर गुणचेष्टितगळु-इवुगळन्नु स्मरिसुव कालदल्लॆल्ला नन्न मनस्सु अग्नियल्लि मेणदन्तॆ करगिहोगुवुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Whenever I think about your activities which are done for the sake of your devotees, my mind melts”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar kOnukku – for indhra who is with his assistants  
+uNNa – to eat  
+Ayar – cowherd people (who are engaged in herding cows)  
+oruppaduththa – prepared with intent  
+adisil – food  
+uNdadhum – consuming it (assuming the form of gOvardhana hill)  
+vaNNam – colourful due to the presence of different minerals  
+mAl – huge  
+varaiyai – hill  
+eduththu – lift  
+mazhai – rain (caused by indhra having lost his worship)  
+kAththadhum – protected
+
+(unlike these specific cases)  
+maNNai – universe (which is indicated by earth)  
+mun – initially  
+padaiththu – created  
+uNdu – protecting it by placing it in his stomach during deluge  
+umizhndhu – (subsequently) spitting it out  
+kadandhu – scaling it (to eliminate the ownership claim by others)  
+idhandhu – rescuing it (during intermediary deluge, with the form of varAha)  
+maNandha – united with mother earth who was rescued from the deluge  
+mAyangaL – these amazing qualities and activities  
+eNNum thORum – every time I meditate upon  
+en – my  
+nenju – heart  
+ninRu – in a singular manner  
+erivAy – in fire  
+mezhugokkum – melting like wax
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You consumed the food which was prepared with intent by the cowherd people for indhra to eat; you lifted the huge gOvardhana hill which is colourful due to the presence of different minerals and protected \[everyone\] from rain; you initially created the universe, protected it by placing it in your stomach during deluge, spat it out, scaled it, rescued it and united with mother earth who was rescued from the deluge; every time I meditate upon these amazing qualities and activities, my heart is melting like wax in fire in a singular manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNNa* … – The event where in his birth-place, some people were preparing food to offer to indhra praying for rains, and he ate them. It is due to the jealousy of krishNa thinking “who else can be worshippable in the town where I was born?”; krishNa said “come on! who is indhra! Is one who is not seen by anyone, going to favour us? This being the case, this \[gOvardhana\] hill which is the shelter for the clouds, having grass and water, and giving place for the cows, should be our worshippable deity”. Since they are cowherds, they would listen to others, and whatever he said could not be refuted; he said “place all your food offerings in front of the hill” and they mounted everything there; he then entered there and ate them all. Giving one’s exclusive belongings to others is similar to a king letting others enjoy the queen’s sweat. indhra along with assistants, was waiting to consume the offering and be satisfied, but emperumAn consumed them all, in between. Out of rage, he started the heavy rains.
+- *vaNNa mAl varai* … – emperumAn is not someone who gives false promise for protection and shies away from doing that. The act of protecting the cows and the cowherds without even a drop of rain touching them for seven days by lifting up the inconceivable, huge mountain which appears colourful due to many minerals and holding it up, instead of going away after having his desire fulfilled \[that is, eating all the offerings\]. He also manifested compassion towards indhra thinking “I cannot punish this celestial person indhra; he acted like this due to his anger in losing his food; he himself will give up after a little while; until then let me protect my dependents”. indhra was appointed as the administrator of the earth by krishNa thinking that he is merciful and will protect them; but he became merciless \[being blinded by his ego\] and ended up committing this mistake.
+- *maNNai* … – Now, AzhwAr is talking about the favours done by emperumAn towards the whole universe instead of just a town where the residents set out to worshipping indhra. Creating the universe without anyone asking for it, protecting the AthmAs by keeping them in his stomach during the imminent danger of deluge, releasing them thinking “they cannot vanish being inside”, redeeming the universe by scaling it when persons like mahAbali claim ownership, rescuing the earth during intermediary deluge assuming the form of mahA varAha (great wild-boar) and since the earth is the abode of bhUmip pirAtti, doing what is dear to her and uniting with her – such amazing activities.
+- *maNandha* – enjoying together.
+- *eNNum thORum* – AzhwAr‘s eagerness to enjoy these activities is greater than emperumAn‘s protection. AzhwAr will neither think about him \[since he is totally weakened thinking about him\] nor avoid thinking about him \[as he cannot sustain himself without thinking about him\]. Just as emperumAn is naturally set out for protecting others, AzhwAr is set out to become finished.
+- *en nenju* – Worldly people should have also constantly meditated upon these activities and spent their time \[but they did not do, only AzhwAr‘s heart was constantly thinking about it\].
+- *erivAy mezhugu okkum* – Melted like wax placed near fire.
+- *ninRE* – It is not that it melts sometimes and becomes steady other times, it is constantly melting.
+</details>
 </details>
 </details>

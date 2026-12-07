@@ -1,7 +1,6 @@
 +++
 title = "११ तीर्न्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०६७ - ११</summary>
 
 तीर्न्द अडियवर् तम्मैत्तिरुत्तिप् पणिगॊळ्ळ वल्ल,  
@@ -36,7 +35,7 @@ their bad karma will go away:
 परिपक्वगॊण्ड भक्तरन्नु सरिपडिसि, \(अवरिन्द\) नित्यकैङ्कर्यवन्नु स्वीकरिसबल्ल पारविल्लद \(तुम्बिद\) कीर्तियुळ्ळ नाशरहितनन्नु, देवदेवनन्नु, नम्म स्वामियन्नु कुरितु सुप्रसिद्धवाद गद्दॆ बयलुगळिन्द सुत्तुवरिदु तम्पन्नु बॆळगिसुव तिरुक्कूरु हूरिन शठगोपनु हेळिद ऒन्दु साविरदल्लि ई हत्तु कडुक्रूरवाद पापगळन्नु भस्मगॊळिसुत्तवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 "प्राप्यत्व-प्रापकत्वे भगवत" इति दृढान् **सम्परिष्कृत्य** दासान्  
 +++(इदं→)+++ **शक्तं नेतुं** स्व-दास्यं प्रति सुर-गण-पं मे ऽच्युतं सद्-गुणाढ्यम् ।  
@@ -275,5 +274,97 @@ Will to ashes reduce all sins, however cruel.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Failure to go into raptures, in contemplation of the Lord’s auspicious traits and wondrous deeds, sing and dance, literally dissolved in Him, would, ṇo doubt, fall under the category of ‘irredeemable’ sins. These ten songs win, however, destroy even this type of sin and keep the chanters beyond its mischief.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “For those who learn this decad, this decad itself will completely eradicate the great sin of not being emotionally charged by thinking about bhagavAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the eradication of the hurdles for enjoying bhagavAn as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIrndha – determined (in ISwara being the upAya (means) and upEya (goal))  
+adiyavar thammai – devotees  
+thiruththi – reform them (first by eliminating their hurdles and bestowing them parabhakthi, paragyAnam etc)  
+paNi – eternal service  
+koLLavalla – one who is able to engage  
+Arndha – being complete (since he is omnipotent)  
+pugazh – having groups of qualities  
+achchudhanai – being the one who never leaves his devotees  
+amarar pirAnai – one who accepts their service as he would accept the service of nithyasUris  
+ammAnai – sarvESvara  
+vAyndha – good  
+vaLam – having richness  
+vayal – crop-fields  
+sUzh – surrounded  
+thaN – invigorating  
+vaLam – having abundant wealth  
+kurugUr – being the controller of AzhwArthirunagari  
+SatakOpan – nammAzhwAr  
+nErndha – spoke (about the greatness of the ones who have overwhelming devotion and condemnation of ones who lack that)  
+Or – distinguished  
+Ayiraththu – in the thousand pAsurams  
+i – this  
+paththu – decad  
+aruvinai – great  sins (which stop one from getting emotionally charged while meditating upon the qualities of bhagavAn)  
+nIRu seyyum – will burn them into ashes
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn reforms those devotees of him who are determined (in ISwara being the upAya (means) and upEya (goal), first by eliminating their hurdles and bestowing them parabhakthi, paragyAnam etc) and is able to engage them in eternal service; he is complete (since he is omnipotent); he is having groups of qualities; he is the one who never leaves his devotees; he is the one who accepts their service as he would accept the service of nithyasUris; nammAzhwAr who is the controller of AzhwArthirunagari which is having abundant wealth and is surrounded by good rich invigorating crop-fields, spoke (about the greatness of the ones who have overwhelming devotion and condemnation of ones who lack that) such emperumAn in this decad as part of the distinguished thousand pAsurams; such decad will burn the great  sins (which stop one from getting emotionally charged while meditating upon the qualities of bhagavAn) into ashes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIrndha adiyavar thammai* – “*thIrndha adiyavar*” (determined devotees) are those who considers bhagavAn to be the prApakam (means) and prApyam (goal).
+- *thiruththip paNi koLLa valla* – Reforming them means eliminating their hurdles in their \[pursuing of the\] prApakam and prApyam. Though one is in the state as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (Let me serve you in all ways), one should be as said in AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done) \[emperumAn should engage them in service when requested\].
+- *Arndha pugazh achchudanai* – Being with abundant auspicious qualities, one who has never heard the words “he abandoned the ones who surrendered unto him”.
+- *amarar pirAnai emmAnai* – Accepting service from me who has no attachment towards him, as he would accept service from nithyasUris who are never touched by samsAram (material realm). AzhwAr is speaking based on his own experience of bhagavAn‘s achyuthathvam (quality of not abandoning his devotees) instead of speaking based on what he heard from others.
+- *vAyndha* – vAygai – attaining. Not just thinking about bhagavAn’s qualities and being unable to sustain without such meditation, AzhwAr spoke being immersed in bhagavAn’s qualities that he condemned those who are indifferent when hearing about bhagavAn‘s qualities and praised those who are emotionally charged when hearing about bhagavAn’s qualities.
+- *vaLa vayal* … – Mercifully spoken by nammAzhwAr who is the controller of AzhwArthirunagari which has the greatness of crop-fields (countryside) and cities. thaN – coolness. nErndha – spoken. The decad among the thousand pAsurams which were spoken by AzhwAr being emotionally charged due to meditating upon bhagavAn‘s qualities.
+- *aruvinai nIRu seyyum* – The great sins which make one remain hard and indifferent when hearing about the qualities of bhagavAn, will be burnt to ashes.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

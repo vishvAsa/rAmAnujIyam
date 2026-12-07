@@ -1,7 +1,6 @@
 +++
 title = "०५ उय्न्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६० - ०५</summary>
 
 उय्न्दुबोन्दॆऩ्ऩुलप्पिलादवॆन्दीविऩैगळैनासञ्जॆय्दुउऩ्  
@@ -34,7 +33,7 @@ how could I ever want anything else?
 निन्नन्नु कुरितु नानु ऎडॆबिडदॆ चिन्तनॆयन्नु माडि, निन्न विस्तारवाद परमपवित्रवाद साहित्यवन्नु गानरूपदल्लि हाडि, नलिदाडिद्दरिन्द, नन्न हिन्दण क्रूरपापगळॆल्लवू बेरुसहितवागि कित्तुहोदवु. निन्न चिन्तनॆयन्ने अलक्षिसिद हिरण्यकशिपुविन अगलवाद ऎदॆयन्नु सीळिद बलिष्ठनाद नरसिंहने, ननगॆ साध्यवागद्दु एनिदॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्प्राप्योज्जीवनं मे निरवधिक-महा-घोर-पापान्य् अपोह्य
 प्राप्तो ऽहं नित्य-दास्यं तव मम भगवन् ! त्वां कथं वा विजह्याम् ।
@@ -44,7 +43,10 @@ how could I ever want anything else?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-क्षीराब्धौ शयितोऽसि शेषशयने तां योगनिद्रां भजन् मन्नाथ ! त्वदुदाररूपगुणभूत्यादिस्मृतेर्धन्यताम् । लब्ध्वाऽहं सकलाघसन्ततिहतिं कृत्वाऽधुना श्रीहरे ! त्वद्दास्यं परमं शुभं निरवधि प्राप्तस्त्यजाम्येव किम् ॥
+[[श्रीराज्य शयि७३|क्षीराब्धि-??]] [[शेषशयने|शेष-शयने]] तां योग-निद्रां भजन्  
+मन्नाथ! त्वद्-उदार-रूप-गुण-[[भूत्यादि र्धन्यताम्|भूत्यादि-?? धन्यताम्]] ।  
+[[लब्धाऽहं|लब्ध्वा ऽहं]] [[सकलाघस्तनतिहतिं|सकलाघ-सन्तति-हतिं]] [[कृत्याधुना|कृत्वा ऽधुना]] श्री-हरे!  
+[[त्वद्दारि|त्वद्-दास्यं]] परमं शुभं निरवधि प्राप्तस् [[त जाव किम|?? किम्]]? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -195,12 +197,9 @@ Will I from you ever try to get severed?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति पाल्‌ कडल्-क्षीरसमुद्रदल्लि, इन्नु ऐदु फणॆगळुळ्ळ शिरस्सुगळॊडनॆ कूडिद, आडु आडुत्तिरुव, अरवु-आदिशेषनॆम्ब, अण्ण- हासिगॆयन्नु, मेवि-हॊन्दि, योगनि-योगनिद्रॆयल्लि शिक्षॆ शब्द-लोकरक्षण चिन्नॆ माडिद ऎन्साय्-नन्न स्वामियॆ, उन्न 
-176 
-द्वितीय, शतक. 
-निन्नन्नु तिन्नॆरॆयुतॆयु -अनवरत ध्यानमाडि, उयन्नु उद्बविसि, पोन्नु-संसारिगळन्नु बिट्टु बन्दु, ऎ-नन्न, उलप्पु इलाद-अन्न विल्लद, वॆम्-क्रूरवाद, तीविनैकळ्-आग्नि ज्वालॆगळन्तिरुव पापगळन्नु, नाशम्‌शॆयु -नाशपडिसि, उनदु-निन्न, अन्न मिल्-कॊनॆयिल्लद (अपा रवाद), अडिमै कैङ्कररूपवाद भोगवन्नु, अडैर्न्स-पडॆद नानु पिडुवेनो (इन्नु मेलॆ) बिडुवॆनो ?
+[[प्रति|प्र॥]] पाल्‌ कडल्-क्षीर-समुद्रदल्लि, इन्नु-ऐदु फणॆगळुळ्ळ शिरस्सुगळॊडनॆ कूडिद, आडु-आडुत्तिरुव, अरवु-आदिशेषनॆम्ब, अण्ण-हासिगॆयन्नु, मेवि-हॊन्दि, योगनि-योग-निद्रॆयल्लि, शिक्षॆ शब्द-लोक-रक्षण-[[चिन्नॆ|चिन्तॆ]] माडिद, ऎन्साय्-नन्न स्वामियॆ, उन्न [[P176]] निन्नन्नु, तिन्नॆरॆयुतॆयु-अनवरत ध्यानमाडि, उयन्नु-[[उद्बविसि|उद्भविसि]], पोन्नु-संसारिगळन्नु बिट्टु बन्दु, ऎ-नन्न, उलप्पु इलाद-[[अन्न विल्लद|अन्तविल्लद]], वॆम्-क्रूरवाद, तीविनैकळ्-[[आग्नि|अग्नि-]]ज्वालॆगळन्तिरुव पापगळन्नु, नाशम्‌शॆयु-नाशपडिसि, उनदु-निन्न, [[अन्न मिल्|अन्तम् इल्]]-कॊनॆयिल्लद (अपारवाद), अडिमै-[[कैङ्कररूपवाद|कैङ्कर्य-रूपवाद]] भोगवन्नु, अडैर्न्स-पडॆद नानु, [[पिडुवेनो|बिडुवेनो]]-(इन्नु मेलॆ) बिडुवॆनो?
 
-ता॥ क्षीरसमुद्रदल्लि ऐदु हॆडॆगळॊडनॆ आडुत्तिरुव आदिशेषनॆम्ब हासिगॆयल्लि योगनिद्रॆ माडुत्त गद्रक्षणचियल्लिरुव नन्न स्वामिये निन्नन्ने अनवरत ध्यानमाडि उद्बविसि नानु सकलपापध्वंसकनागि निन्न नित्यकैङ्कय्य साम्राज्य भोगवं पडॆदिरुवल्लि इन्नु मेलॆ निन्नन्नु बिडुवॆनो ?
+ता॥ क्षीर-समुद्रदल्लि ऐदु हॆडॆगळॊडनॆ आडुत्तिरुव आदिशेषनॆम्ब हासिगॆयल्लि योग-निद्रॆ माडुत्त [[गद्रक्षणचियल्लिरुव|जगद्रक्षण-चिन्तॆयल्लिरुव]] नन्न स्वामियॆ! निन्नन्ने अनवरत ध्यानमाडि [[उद्बविसि|उद्भविसि]] नानु [[सकलपापध्वंसकनागि|सकल-पाप-ध्वंसकनागि]] निन्न [[नित्यकैङ्कय्य|नित्य-कैङ्कर्य-]]साम्राज्य-भोगवं पडॆदिरुवल्लि इन्नु मेलॆ निन्नन्नु बिडुवॆनो?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -208,6 +207,91 @@ Will I from you ever try to get severed?
 \(i\) Totally absorbed, that he is, in the daily service of the Lord, the Āḻvār avers that there is no question of his giving Him up.
 
 \(ii\) Adīśeṣa (First servant) on whom the Lord rests in ‘Yoga Nidrā’, the highest form of psychic activity or self-activisation, is steeped in the enjoyment of perennial service unto the Lord, in many ways. Through each of his five heads, he gives vent to his joy, like the river in spate branching off into canals. Even as those under the influence of liquor dance about, Ādi-Śeṣa, intoxicated with God-love, gives expression to it by making his heads (hoods) dance with joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram – AzhwAr asks emperumAn “Having achieved eternal kainkaryam to you, is there any reason to leave you?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks emperumAn “Having achieved eternal joyful kainkaryam to you after experiencing you, why would I leave you?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pARkadal – in the milk ocean  
+aindhu – in five types  
+pai – expanded  
+thalai – having hoods  
+Adu – with mild rhythmic rocking movements  
+aravaNai – in the divine serpent bed  
+mEvi – fitting nicely in the serpent bed and resting  
+yOgam – meditating for the welfare of the universe  
+niththirai – like sleeping  
+sindhai seydhu – thinking (about the protection of all)  
+endhAy – my lord!  
+unnai – you (who manifested this quality of protecting others)  
+sindhai seydhu seydhu – by constantly meditating upon  
+uyndhu – having achieved the goal  
+pOndhu – being different from materialistic people who are focused on other worldly matters  
+en – my (which are caused by me)  
+ulappilAdha – countless  
+vem – cruel  
+thI – having the nature of fire  
+vinaigaLai – sins  
+nAsam seydhu – destroyed  
+unadhu – (the apt) you  
+andham il – boundless  
+adimai – the joy of serving  
+adaindhEn – I, who attained it  
+viduvEnO – there is no reason for me to leave it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord and master who is firmly resting in the milk ocean in the five-hooded AdhiSEshan (serpent bed), pretending to be sleeping but really thinking about protection of all entities of the universe! On constantly meditating upon you and having attained the goal, being different from samsAris (materialistic people), you have destroyed the countless cruel fire-like sins which I myself have accumulated; after acquiring boundless joyful servitude towards you, there is no reason to leave you.
+
+This implies \[every point identified in the pAsuram is highlighted here as a reason for AzhwAr not leaving emperumAn\] – Am I leaving you since you are a misfit with your devotees? Am I leaving you because you are not thinking about their protection? Am I leaving you because I don’t think about you continuously? Am I leaving you because I have not realised my true nature? Am I leaving you because I am fitting nicely amidst materialistic people? Am I leaving you because there are sins which stop me from being with you? Am I leaving you since I don’t understand the appropriate servitude towards you? I, who am desirous of this goal – will I leave you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyndhu pOndhu* – having come to exist, being different from samsAris.
+- *en ulappilAdha* … – (you) having eliminated my endless cruel sins without a trace and I, engaging in selfless servitude at your lotus feet, is there any reason for me to leave you?
+- *viduvEnO* – Would I leave you because I am interested in worldly matters? Would I leave you because I don’t understand my true nature? Would I leave you because I don’t relish the fragrance of servitude towards you? Would I leave you because I am dissatisfied with serving you?
+- *aindhu …* – Only if thiruvananthAzhwAn (AdhiSEshan) who is well-aware of servitude towards you, leaves you, will I leave you. Just like a great flood will seep out through many exits, AdhiSEshan has many hoods to express his great joy of serving you; his head would rock like being drunk with honey; oh my master, who is resting in the milk ocean, on such AdhiSEshan, who is cool, tender and fragrant and meditating on “how to uplift all living entities”!
+- *yOga niththirai* – deep trance – as said in SrIvishNu purANam 6.4.6 “…*AthmAnam vAsudhEvAkyam chinthayan…*” (bhagavAn started meditating upon vAsudhEva who is himself and attained divine trance of yOga nidhrA), he is meditating on himself.
+- *endhAy* – you made me completely exist for you by manifesting your simplicity.
+- *unnaich chindhai seydhu seydhu* – on meditating upon you, who worked hard to make me think about you, is there any reason for me to leave you?
+</details>
 </details>
 </details>
 

@@ -1,7 +1,6 @@
 +++
 title = "११ इरैक्कुम् करुङ्गडल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६५ - ११</summary>
 
 इरैक्कुम् करुङ्गडल् वण्णऩ् कण्णबिराऩ्तऩ्ऩै,  
@@ -14,7 +13,7 @@ title = "११ इरैक्कुम् करुङ्गडल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 घोष-नीलार्ण-वर्णं कृष्णम् उपकारकं तम्, परिमल-शाल्य्-उद्यान-कुरुकापुरी-शठकोपेनोक्ते । पंक्ति-शालिन्य्-अन्तादावेकस्मिन् सहस्र एतद्-दशकम्, [[अनुसन्धातु|अनुसन्धातुं]] शक्तानां वैकुण्ठो भवन्ति स्वग्रामाः सर्वे ॥ ११ ॥
 </details>
@@ -34,7 +33,7 @@ they will truly reach divine Vaikuṇṭam:
 घोषिसुव कप्पनॆय कडलवण्णनाद अत्याकर्षकनाद स्वामियन्नु कुरितु परिमळ तुम्बिद उपवनगळ तिरुक्कुरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हेळिद ओरणवाद अन्तादिय ऒन्दु साविर पाशुरगळल्लि ई हत्तन्नु कलितु हेळबल्लवरिगॆ तम्म ऊरुगळॆल्लवू वैकुण्ठवॆ आगुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स-घोष-शिति-वारिधि-श्रियम् उदार-कृष्णं विभुं
 सु-गन्ध-पवनोज्ज्वलत्-सु-कुरुका-शठ-द्विट्-कृते ।
@@ -107,19 +106,19 @@ Will heavenly bliss enjoy right at their residence.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकाभ्याससमर्थानाम् आवास-देशं स स्वयम् एवागत्य नित्य-संश्लेषं कुर्याद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 ! - अस्य
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 घोषन्नीलार्णववर्णम् - अनन्तसूर्युक्तमिति वेदान्ती आगत्य भट्टायं प्रति- 'चापमानये (रा॰ यु॰ २१.२२) 'त्युक्तिसमये समुद्रो यथाऽधरोत्तरमृद्विनिमयं चुक्षुभे, तथाऽस्या मडलसश्चा- राध्यवसायं श्रुत्वा तस्य सर्वाधिकत्वं चुक्षुभे[^3_99_2]' इत्यवोचत् । वर्णशब्दस्य स्वभावपरत्वेऽय- मर्थः । अर्णववर्णम् - मडलसञ्चारं कृत्वापि प्राप्तव्यविग्रह सौन्दर्यमुच्यते । भङ्गाभि- वृद्धिसमुद्रवच्छ्रमहरविग्रहवन्तम् । कृष्णमुपकारकं तम्-तद्विग्रहम् अवतीर्य ममोप- कृतवन्तं कृष्णम् । विग्रहसौन्दर्यमिदम्, स्वभावोऽयम्[^3_99_3] । परिमल शाल्युद्यान- मडलहस्तस्य निर्गमनानन्तरं पुरी, संजातपरिमला जाता, 'तस्यागमनं सन्निहित' मिति । पंक्तिशालिन्यन्तादौ - अयमभातपुरः पदो[^3_99_4] यदा मडलं गृहीत्वा सञ्चरति तदापि, प्रवन्धे वर्णवाक्यार्थसङ्गतिसन्दर्भतालस्वरान्तादयः सम्यक्सञ्जाताः । 'शोकः श्लोकत्व- मागतः' (रा॰ बा॰ २४०) इति = शोकवेगेनाभिहितमपि ब्रह्मणः प्रसादेन यथा सर्वलक्षणोपेतमभूत्तथा; अनेनाभातपुरः पदेन क्षुब्धेनाभिहितमपि भगवत्प्रसादेन निदानेन सञ्जातत्वात् सम्पन्नलक्ष- णमित्युक्तौ विरोधो नास्ति । अनुसन्धातुं शक्तानाम् - मडल ग्रहणं न कर्तव्यम्,
 
@@ -142,7 +141,7 @@ Will heavenly bliss enjoy right at their residence.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थ सज्जनों को, उन के आवास स्थल में प्रभु स्वयं पधारकर नित्य संश्लेष करेंगे; यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -215,5 +214,96 @@ Will heavenly bliss enjoy right at their residence.
 चतुर्थ दशक. 
 535 
 रॆल्ला निन्दिसुवन्तॆ माडियादरू अवनॊडनॆ संश्लेषवन्नु हेगादरू पडॆयबेकॆन्दु प्रयत्निसि, ई तन्न प्रयत्नगळन्नॆल्ला तन्न अनुभव गळॊडनॆ ई नायकियु तन्न प्रियसखिगॆ हेळुवन्तॆ तम्म दशॆयन्नु वर्णिसि इरुत्तारॆ
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In  the end, AzhwAr says “In the abodes where there are those who are well versed in reciting this decad, emperumAn will himself descend and be eternally together \[with such devotees\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr declares the result as “the abode where those who are well versed in reciting this decad, will become paramapadham (spiritual realm)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iraikkum – noisy due to rising tides  
+karum kadal – abundant like blackish sea  
+vaNNan – one who is having beautiful form  
+pirAn – one who is of the nature of letting his devotees enjoy such beauty  
+kaNNan thannai – krishNa  
+viraik koL – greatly fragrant  
+pozhil – having garden  
+kurugUravar – leader of those who dwell in [\[AzhwAr\]thirunagari](  
+satakOpan – AzhwAr  
+sonna – mercifully spoke  
+nirai – Poetic aspects such ezhuththu, asai, sIr, thaLai, adi, thodai, pA, isai, thALam and other decorative aspects  
+koL – having  
+andhAdhi – being in andhAdhi \[antham + Adhi, a type of poem where the last word of one pAsuram is used as the first word in the next pAsuram\]  
+Or – distinguished  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+uraikka vallArkku – for those who can recite just the pAsurams (without understanding anything more)  
+tham – where they are located  
+Ur ellAm – the towns/abodes  
+vaigundham – to be said as paramapadham  
+Agum – have bliss.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr, the leader of those who dwell in [\[AzhwAr\]thirunagari]( which is having greatly fragrant garden, mercifully spoke about krishNa who is having beautiful form, abundant like blackish sea which is noisy due to rising tides, in this distinguished decad which is having poetic aspects such as ezhuththu, asai, sIr, thaLai, adi, thodai, pA, isai, thALam and other decorative aspects and is in andhAdhi meter, among the thousand pAsurams; for those who can recite just the pAsurams (without understanding anything more) of this decad, the towns/abodes where they are located are to be said to have the bliss of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *iraikkum karum kadal vaNNan* – nanjIyar came \[from thirunArAyaNapuram\] and mercifully mentioned to bhattar saying that he heard this from ananthAzhwAn – As the ocean heard SrI rAma’s \[angry\] words in SrI rAmAyaNam yudhdha kANdam 21.22 “*chApamAnaya*” (Oh lakshmaNa! bring my arrows), it became greatly agitated; in the same way emperumAn‘s supremacy got agitated on hearing her firm decision to engage in madal.  vaNNan implies one who has such nature.
+- *kadal vaNNan* – His great beauty which is to pursued even by engaging in madal, is explained here. One who is having an invigorating form like that of an ocean with rising tides.
+- *kaNNa pirAn thannai* – krishNa, who gave that form as a favour to me. Thus his beautiful form and his nature are explained.
+- *viraik koL pozhil* – As she set out to engage in madal, the town became filled with fragrance of freshly blossomed flowers, expecting his arrival.
+- *niraik koL andhAdhi* – Though he engages in madal without any specific plan, the various poetic aspects fell in place in the prabandham naturally. As said in SrI rAmAyaNam bAla kANdam 2.40 “*SOkaSSlOkathvamAgatha:*” (as the SlOkam followed the SOkam (sorrow)), though SrI rAmAyaNam was started out of sorrow, by brahmA’s grace, all aspects fell in place for it; similarly, though AzhwAr was grieved and could not even start the prabandham, the prabandham started flowing by bhagavAn‘s grace and thus there is nothing wrong in saying that every poetic aspect fell in place naturally.
+- *uraikka vallArkku* – One need not engage in madal, it is sufficient to recite this pAsuram.
+- *vaigundham Agum tham UrellAm* – Their target abode is paramapadham. Alternative explanation – not to have them set out to engage in madal to be known by everyone, he himself descends to wherever they are and remains together with them eternally; hence, their abodes can be called as paramapadham. There is nothing wrong in saying that wherever his presence is, that abode is SrIvaikuNtam. One cannot doubt “Is it possible to attain this just for \[reciting\] this pAsuram?”; if we consider the qualities of bhagavAn explained in this decad, one can understand that he is of the nature where even this singing is extraneous \[to get his mercy\]; and if he will not show his mercy for reciting this pAsuram, it can be said that there is no use of paripUrNa AsrayaNa \[complete surrender – paramabhakthi stage\] too; if this is not the case, even purushOththama can be considered as any other mortal being.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

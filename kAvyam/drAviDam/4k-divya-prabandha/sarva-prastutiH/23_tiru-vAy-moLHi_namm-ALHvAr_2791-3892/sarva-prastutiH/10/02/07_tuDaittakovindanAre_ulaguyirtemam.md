@@ -1,7 +1,6 @@
 +++
 title = "०७ तुडैत्तकोविन्दनारे उलगुयिर्तेमम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०० - ०७</summary>
 
 तुडैत्तकोविन्दनारे उलगुयिर्तेमम् मऱ्ऱुम्  
@@ -36,7 +35,7 @@ all our bad karma will go away.
 कळॆदुकॊळ्ळबहुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गोविन्दस्य हृतांहसो ऽखिल-जगत्-प्राण्य्-आदितेयान् परान्
 सर्वान् सृष्टवतः फणीन्द्र-शयने स्वप्तुर् मम स्वामिनः ।
@@ -172,5 +171,86 @@ And then put them back into the respective folds.
 \(i\) The Āḻvār affirms that those, who render service unto the Lord reclining at Tiru-Aṉantapuram, will get rid of their age-long sins, however deadly they might be. Of the several kinds of service, prominence is given to cleaning up the temple gates and keeping the temple front, bright and tidy.
 
 \(ii\) The wiping off of the worlds, that is, the Lord’s act of dissolution or destruction of the Sportive Universe, ‘Līlā Vibhūti’ is mentioned first and then the creation. This is because Vedāntas speak of dissolution first. As a matter of fact, the ‘Saṃsāra’ or the cycle of birth and rebirth is much-too-old and its beginning is just not known. The dissolution is but eating up all the worlds, with their contents and sustaining them all, inside the Lord’s stomach, from being swept off by the whirling waters of the Deluge. Creation is but spitting them out, at the end of the Deluge and putting things back in their respective folds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “As one goes and serves sarvESvaran who is mercifully resting in thiruvananthapuram, our sorrow of not serving him previously will be eliminated immediately”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ulagu – worlds  
+uyir – creatures (such as humans)  
+dhEvum – dhEvathAs (celestial beings)  
+maRRum – and other entities such as mahath (the great element) etc  
+thudaiththa – one who created them all and annihilated them too  
+gOvindhanArE – (as said in “*thama: parEdhEva EkI bhavathi*“, as he has a shining form in that stage) one who is known as gOvindha, himself
+
+(created all those entities which were annihilated)  
+padaiththa – one who created  
+em – one who revealed this kAraNathvam (his being the cause)  
+parama mUrththi – lord who is greater than all
+
+(to protect the created world)  
+pAmbu aNai – in the serpent mattress  
+paLLi koNdAn – one who is mercifully resting, his
+
+(due to abundance of water)  
+madaith thalai – in the entrance of the canals  
+vALai pAyum – the (schools of fish) jumping around joyfully  
+vayal aNi – having the field as decoration  
+ananthapuram – in thiruvananthapuram  
+kadaiththalai – in the divine entrance   sIykkap peRRAl – if we engage in sweeping the floor etc  
+kadu vinai – great sorrow (of not attaining opportunity to do kainkaryam)  
+kaLaiyalAm – can be eliminated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is known as gOvindha, himself created the worlds, the creatures, dhEvathAs and other entities such as mahath and annihilated them too; being the creator, lord who is greater than all, who revealed this kAraNathvam, is mercifully resting on the serpent mattress. If we engage in sweeping the floor etc at the divine entrance of his thiruvananthapuram which is having farm-field as decoration with (the schools of) fish jumping around joyfully in the entrance of the canals, our great sorrow, of not doing kainkaryam until now, can be eliminated. gOvindha could also indicate krishNa as said in “*krishNa Evahi lOkAnAm uthpaththirapi chAbyaya:*” .
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thudaiththa gOvindhanArE …* – thudaikkai – annihilating. Annihilation precedes creation. mahAbhAratham sabhA parvam 38.23 “*krishNa Eva hi lOkAnAm uthpaththirapichAbyaya:*” (krishNa is the cause for all worlds), periyAzhwAr thirumozhi 1.1.6 “*vaiyam Ezhum kaNdAL piLLai vAyuLE*” (mother yaSOdhA saw the whole creation in krishNa’s mouth).
+- *ulagu uyir …* – One who created the world, celestial beings and other sentient beings. When they started violating their limits, he annihilated them, and subsequently he gave them the senses/bodies which are necessary to attain the purushArtham (goal), and protected them.
+- *em parama mUrththi* – sarvESvaran who is humble towards his devotees.
+- *pAmbaNaip paLLi koNdAn* – One who mercifully reclined on thiruvananthAzhwAn (AdhiSEsha) in the created world, for the protection of the residents of the world. His,
+- *madaiththalai …* – In the abode which is decorated with fields where the (schools of) fish joyfully jump around and reside in the entrance of the canals, due to the abundant availability of water; just as mukthAthmAs reside in paramapadham singing sAma gAnam, even the animals reside joyfully in this abode.
+- *kadaiththalai sIykkap peRRAl* – If we get to perform divine sweeping kainkaryam at the sannidhi entrance.
+- *kadu vinai kaLaiyalAmE* – All the sorrows due to not performing service will be eliminated. After acquiring SEshathva gyAnam (knowledge of being a servitor), the sorrow of not having done service cannot be eliminated by prAyaSchiththam (atonement) \[it will only go by engaging in kainkaryam fully\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ निच्चलुम् तोऴिमीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२४ - ०४</summary>
 
 निच्चलुम् तोऴिमीर्गाळ्। ऎम्मैनीर्नलिन् दॆऩ्सॆय्दीरो?  
@@ -14,7 +13,7 @@ title = "०४ निच्चलुम् तोऴिमीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नित्यं च सख्यो मां यूयं बाधित्वा किम् अकुरुत, हरित-पत्राः दीर्घाः क्रमुकाः पनसा नारिकेलाः कदल्यश् च । सौधालङ्कार-गृहोपरि स्पृशन्ति शीतल-तिरुवल्लवालि, विषोरग-भोग्य-शयनीये ऽस्मद्-उपकारकस्य तत् सु-समीचीनम् एव ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ My life is with that dear god:”
 गॆळतियरे, नम्मन्नु यावागलू हिंसिसि एनु प्रयोजन पडॆदिरो? हसुराद ऎलॆगळुळ्ळ ऎत्तरवाद अडकॆय मरगळू, हलसिन मरगळू, तॆङ्गिन मरगळू, बाळॆय मरगळू, बिसिलुमच्चिनिन्द सिद्धवाद \(सुन्दरवाद\) महडिमनॆगळ मेलॆ हॊन्दिकॊण्डिरुव तिरुवल्लवाळ् क्षेत्रदल्लि, विषद हाविन मेलॆ नम्म स्वामिय श्रेष्ठवाद स्वभाववे \(नम्मन्नु रक्षिसुवुदु\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मां बाधित्वा कुरुत सततं किं नु यूयं वयस्याः !
 [[हयघालङ्कृत|??]]-मणि-गृहाग्रेष्व् अभिव्याप्ति-युक्ते ।
@@ -95,14 +94,14 @@ The Nāyakī tells her mates point-blank that she belongs to the Lord in Tiruval
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 "एवं मनोरथ-करणम् अननुरूपम्" इति निषेधं कुर्वतीः सखीः प्रति;  
 मम सम्यग्-जीवनं तत्पार्श्व-गतम्, युष्माकं जल्पो व्यर्थ इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 नित्यम् च सख्यः — "सख्यः ! तव एतावद् अनुचितम्" इति वदेयुः किल, तस्य फलाभावे ऽपि अस्याः [[परित्योगो|परित्यागो]] ऽनुचित इत्य् अवलोक्य पुनश् च वक्तुम् प्रारभन्त; यूयम् बाधाम् न त्यजेत चेत्, मम आवास-स्थानम् गत्वा बाधध्वम् इत्य् आह । मम समीचीन-जीवस् तत्-पार्श्वम् गतः, तस्माद् युष्माभिः उक्तेन अनेन किम् प्रयोजनम् स्यात् ? मम तद्-दर्शनाशा यथा नित्यम् गच्छति, तथा युष्माकम् "अहम् निवर्तनीया" इत्य् अभिसन्धिर् नित्यम् अविरता वर्तते । सख्यः — यूयम्, यूयम् भवन्त्यो वदथ, उत मातरो भवन्त्यो वदथ ? एतावत् स्वरूप-ज्ञान-विधुरा विद्यन्ते किल । एकम् अभिदधतः स्वात्मानम् जानन्तः किल वदेयुः । माम् [[यूमन|यूयम्]] — स्वम् स्वम् विनाश्यापि मम जीवने चिन्ताम् कर्तुम् योग्या यूयम्, युष्मद्-हित-वचने मनसि लग्ने जीवितुम् अयोग्याम् माम् । बाधित्वा किम् अकुरुत — अहम् जीवेयम् इति वा युष्माकम् स्वरूपस्य अनुरूपम् इति वा । नित्यम् च सख्य इत्यादि — [[कलंक र हितज्योति|"कलङ्क-रहित-ज्योतिः"]] (स॰ ५.३) आरभ्यैतावत्-पर्यन्तम् हितम् अभिदधत्यो यूयम् किम् प्रयोजनम् अलभध्वम् इति कुरुकाधिनाथः । सख्यः माम् यूयम् बाधित्वा किम् अकुरुत — स्वयम् बाधाम् प्राप्य अन्यान् रक्षन्तः, स्वयम् एव अन्यान् बाधितुम् विचारयेयुः किम् ? | किम् अकुरुत — एकम् कुर्वन्त्य् एक-प्रयोजन-पर्यन्तम् किल लाभालाभ-ज्ञाने जाते ऽपि कराकर्षणम् न कर्तव्यम् किम् ? | माम् यूयम् बाधित्वा किम् अकुरुत — प्रावण्यस्य पुरोगा भवथ चेत् प्राप्तेः पुरोगा न भवेत कथम् ? । हरितपत्रेत्यादि — तत्र भूमाव् अवरुद्धान् अपि केचिन् निवर्तयितुम् इच्छेयुः किम् ? हिताभिधानो ऽपि यत्र हरितता अस्ति तत्र किल हितम् वदेयुः, अत्र वैवर्ण्यम् खलु वर्तते । विश्लेष-शून्यानाम् हरितता नोपरमेत किल । "दीर्घाः क्रमुकाः" इतिवत्, पनसा नारिकेलाः [[कद पश्चेत्यत्रापि|कदम्बश् च इत्य् अत्रापि]] हरित-पत्रा दीर्घा इत्य् अमुम् — "[[उयुन्दपिल्लैयजये'|उय्यवन्द-पिल्लै अजयेत्]]" इति यतिर् अवदत् । सौधालङ्कार-गृह — बहु-स्थल-वस्त्वलङ्कृत-गृह इत्य् अर्थः । उपरि स्पृशन्ति सम्पत्-कुमाराणाम् धृतानि छत्राणि इव भो आच्छादयन्तस् तिष्ठन्ति । शीतल-तिरुवल्लवालि — श्रम-हरम् [[निमितोद्याने|निर्मितोद्याने]] ग्रामे । विषोरग-भोग्य-शयनीये — उपरि परितश् च उद्यान-सत्त्वे अधश् च उद्यानेन
 
@@ -119,7 +118,7 @@ The Nāyakī tells her mates point-blank that she belongs to the Lord in Tiruval
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'तुम्हारा इस प्रकार मनोरथ करना स्वरूपानुरूप नहीं हैं' यह कहते हुए निषेध करने वाली सखियों के प्रति, मेरा प्राण उन के पास चला गया है; अब तुम्हारा बकवास व्यर्थ है; यह भाव, इस गाथा से व्यक्त किया जारहा है ।
 
@@ -180,5 +179,106 @@ The Nāyakī tells her mates point-blank that she belongs to the Lord in Tiruval
 तोमार् काळ्-सखियरे, ऎम्मॆ-नम्मन्नु (नन्नन्नु), नीर्-नीवु, निच्चलुम्-निरन्नरवागि, नलिन्नु - (निषेधिसि पीडिसि ऎ शॆझारो- एनुमाडिदिरि ? पच्चिलै-हशि ऎलॆगळुळ्ळ, नीळ्- उन्नत, वाद, कमुकुम् - अडिकेमरगळू, पलवु - हलसिनमरगळू, तॆद्दु म्-तॆङ्गिनमरगळू, व्याज्यकळु - बाळेगिडगळू, मच्चणि- महडिगळॊडनॆ कूडिद, माडबळ् मादु-भवनगळमेलॆ, अणवु- नॆरळुगळन्नु कॊट्टु अलङ्करिसुव, तण्- शीतळवाद, तिरुवल्लवा श्री संवृद्धिपुरदल्लि, नच्चरर्वि अमेल् - विषवुळ्ळ सर्पवाद आदिशेषनाद शयनद मेलॆ मलगिरुव, नम्‌ पिरानदु-नम्म स्वामि य, नल्‌नलमे – ऒळ्ळॆ शीलवे (ननगॆ रक्षकवु (नानु आ शीलक्कॆ वश्यवागिद्देनॆ)
 
 ता॥ सखियरे ! हीगॆ खिन्नॆयाद नन्नन्नु निवारण माडि नीवु एनु साधिसिदिरि ? क्रमक-पनस-नारिकेळ कदळीवृक्षादिगळिन्द भरित वाद उप्परिगॆगळुळ्ळ श्री संवृद्धिपुरदल्लि शेषशायियागिरुव नम्म स्वामिय ऒळ्ळॆ सौशील्यवे ननगॆ रक्षकवु (नानु आ गुणक्कॆ वश्ययागिदेनॆ )
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the 4th pAsuram, to her friends who stop her saying “desiring like this is not good”, parAnguSa nAyaki says “my AthmA is with him, your blabbering is useless”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “While I am affectionate towards emperumAn who is the benefactor for being with his eternal devotees in thiruvallavAzh which has gardens and mansions, what is the use of your tormenting?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thOzhimIrgAL – Oh friends (who always care for my likes)!  
+emmai – us (who have not fulfilled your desire)  
+nIr – you  
+nichchalum – always  
+nalindhu – stopping me and torturing me  
+en – what actions  
+seydhIr – are you doing?  
+pasu – green  
+ilai – having leaves  
+nIL – tall  
+kamugum – areca tree  
+pachchilai nIL – similar  
+palavum – jack fruit tree  
+thengum – coconut tree  
+vAzhaigaLum – plantain trees  
+machchu – upper storeys  
+aNi – being complete  
+mAdangaL – on the mansions  
+mIdhu – on top of  
+aNavum – spread (giving shade for those lands)  
+thaN – cool  
+thiruvallavAzh – in thiruvallavAzh  
+nanju – spitting poison (to stop the non-devotees)  
+aravin aNai mEl – reclining on the divine serpent bed  
+nam – revealed for us  
+pirAnadhu – the great benefactor’s
+
+(my)  
+nal – abundance  
+nalam – goodness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friends! What actions are you doing by always stopping me and torturing me? My abundant goodness (also explained as, good AthmA) belongs to emperumAn who manifested to me his reclining on the divine serpent bed which is splitting poison in cool thiruvallavAzh which has tall areca trees with green leaves, jack fruit trees, coconut trees, plantain trees which are spread over mansions which are complete with upper storeys.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *nichchalum thOzhimIrgAL* – The friends would repeatedly say “you are not supposed to be like this”, still will have no result; but considering that they cannot lose her, they started saying the same thing again; parAnguSa nAyaki said “if you are not going to stop tormenting me, please go and torment me where I am”. As my AthmA belongs to him, what is the use of your advice to me? Just as I have the desire to see him always, you have this desire to redeem me.
+- *thOzhimIrgAL* – Are you speaking as yourself or are you speaking as mothers \[usually mothers advice their daughters to restrain them from reaching out to their beloved ones\]? There are such people who don’t have knowledge about their own nature. When some people tell something they should know who they are first.
+- *emmai nIr* – You who will think about my well being even at the cost of your own loss, and me who cannot survive on hearing your advice.
+- *nalindhu en seydhIrO* – Will I survive! Would that match your nature!
+- *nichchalum thOzhimIr …* – piLLAn would explain “What did you gain by advising me from thiruvAimozhi 5.3 ‘*mASaRu sOdhi*‘ up until now?”.
+- *thOzhimIrgAL emmai nIr nalindhu en seydhIrO* – These friends would care for her even at their own expense, would they torment others?
+- *en seydhIrO* – An act is done for a particular result. Once the gain/loss is understood, should you not withdraw from your actions?
+- *emmai nIr nalindhu en seydhIrO* – Should those who instigated the love initially \[in me\], not work for the result too?
+- *pachchilai …* – Would any one try to redeem me who is caught in emperumAn‘s abode? Those who give advice should only do it where everything is green \[happy\]. Here everything is pale \[due to sorrow in separation\]. For those who have not separated, they will have their fresh \[natural\] colour \[Since the trees are present in the abode where emperumAn is present, they are green\].
+- *palavum* – Jack fruit tree. nanjIyar would mercifully explain “as said in ‘*nIL kamugum’,* uyndha piLLai would add the adjective ‘*pachchilai nIL*‘ (with fresh leaves and tall) to palavu, thengu and vAzhaigaL too”.
+- *machchu aNi mAdangaL* – Mansions which appear well decorated due to having multiple storeys.
+- *mIdhu aNavum* – As pampered children would have umbrella protection, these mansions have tall trees as protection.
+- *thaN thiruvallavAzh* – The town which is invigorating due to having gardens. In cool thiruvallavAzh where the complete multi-storeyed mansions are protected by the shades of the tall areca trees, jack fruit trees, coconut trees and plantain trees.
+- *nachchu aravin aNai mEl* – As there are gardens above and in the surroundings, is it necessary to have them underneath too? \[Already, AdhiSEshan is present as the mattress\] Here too, there is no shortcoming in coolness, fragrance and tenderness.
+- *nachchu aravu* – He is both the mattress and the protector \[as he spits poison on seeing the enemies\]. For the beautiful gardens, \[this is\] the town where bhOgis (those who are of enjoying nature, one who is lying on serpent) can reside constantly.
+- *nachchu aravu* – Just as perumAL (SrI rAma) and pirAtti (sIthA) enjoyed in the forest while iLaiya perumAL (lakshmaNa) protected them with the bow in his hands, here too he is protecting them as said in samkshEpa rAmAyaNam “*ramamANA vanE thraya:*“. This is multi-faceted protection \[since AdhiSEshan has thousand hoods\]. When perumAL, iLaiya perumAL and pirAtti mercifully arrived at srungibhErapuram, SrI guhap perumAL told iLaiya perumAL “perumAL and pirAtti are resting; I have prepared a bed for you so that you can place your head at their divine feet; since we are forest dwellers and roaming around, we will not be able to sleep; since you are a prince, you are tender; don’t fear that bharatha et al may come; you can rest peacefully; I am present along with my soldiers \[for your protection\]”; iLaiya perumAL replied to him as in SrI rAmAyaNam ayOdhyA kANdam 51.9 “*kathA dhAsarathau bhUmau SayAnE sahasIthayA*” (how can I rest, when SrI rAma is resting along with sIthA on the ground?) – Come on! How can I sleep when the tender SrI rAma who was begot by emperor dhaSaratha after sixty thousand years is resting on the ground? He had not even stayed under sage vaSishta et al (those who were his teachers) \[due to his being the prince\], and that too he is resting there along with pirAtti; this being the case, I am not consciously avoiding sleep; I am unable to do so \[due to being so heart-broken\]. \[All of these are explained to highlight how AdhiSEshan constantly protects emperumAn\]
+- *nam pirAnadhu nannalamE* – If it is as said in SrI rAmAyaNam sundhara kANdam 15.52 “*asyAthEvyAmanas thasmin thasyachAsyAmprathishtitham*” (the mind of sIthA is with SrI rAma and SrI rAma’s mind is with sIthA), will I not be relaxed? How can I be relaxed when my mind and AthmA both are with him?
+- *nam pirAnadhu nannalamE* – My good self reached the emperumAn who made me exclusively exist for him by showing his beautiful reclining form on AdhiSEshan. It can also be said as – he made me exist exclusively for him as AdhiSEshan is. When my good self is there with him, what is the point in giving advice just to my body? If you want, go to him and give your advice.
+</details>
 </details>
 </details>

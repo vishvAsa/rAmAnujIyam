@@ -1,7 +1,6 @@
 +++
 title = "०४ नामवनिवनुवन् अवळिवळुवळॆवळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९४ - ०४</summary>
 
 नामवनिवनुवन् अवळिवळुवळॆवळ्,  
@@ -35,7 +34,7 @@ The god who is good and evil is our own:
 नानु, अवनु, इवनु, बेरॊब्ब, अवळु इवळु बेरॊब्बळु यारो ऒब्बळु, तावु, इवरु अवरु बेरॆयवरु, अदु इदु बेरॊन्दु यावुदो ऒन्दु, अळियुव \(नाशहॊन्दुव\) अदु इदु बेरॆयवु, ऒळ्ळॆयवस्तुगळु, कॆट्ट वस्तुगळु मुन्दॆ हुट्टुवुवु, गतिसि होदवु ऎल्लवू आगि इरुववनु आ सर्वेश्वरने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यो **भूत्वा** "ऽस्ति", "वयं", सु-दूर-निलयो, दूर-स्थितो, मध्य-गस्,
 दूर-स्थ+अत्क-गतान्तर-स्थिति-युताप्रष्टव्य-कोटि-स्थिताः ।
@@ -45,8 +44,10 @@ The god who is good and evil is our own:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-प्रथम दशक,  
-सर्व० भाति स एव यद्वयमावेशो७यं सा स्वयं चैषेयं किल का७पि च स्वयमा ते७पीति चेमे तथा । तच्छेदं यदद किञ्च सकलं यस्मश्वराणप्य हो ! तानीमानि तथा७मनि सदस सनि भावागतम् ॥
+सर्वं भाति स एव यद् वयम् असाव् एषो ऽप्य् अयं सा स्वयं  
+चैषेयं किल काऽपि च स्वयम् अमी ते ऽपीति चेमे तथा ।  
+तच् चेदं यद् अदश् च किञ्च सकलं [[यस्मश्वराणप्य हो|यन् नश्वराण्य् अप्य् अहो]] !  
+तानीमानि [[तथा७मनि|तथाऽप्य् अमूनि]] [[सदस सनि|सद्-असद्-वस्तूनि]] भावागतम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -167,7 +168,7 @@ We, the masculine beings over here, as well as those at a distance, near at hand
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:4. The Lord Śrīman Nārāyaṇa controls the objects of the [[līlavibhūti|līlāvibhūti]]**
 
@@ -287,8 +288,187 @@ Nammāḻvār, in the first verse[^1_1_110], graciously puts forward the message
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ नाम्-नावु अर्व-दूरदल्लिरुववनु, इर्व समीपदल्लिरुव वनु, उर्व - मध्यदल्लिरुववनु, अवळ् दूरदल्लिरुववळु, इव समासदल्लिरुववळु, उवळ-मध्यदल्लिरुववळु, ऎवर्-प्रश्नॆगॆ आस्पद वादवळु, ता-तावु, अवर-दूरदल्लिरुववरु, इव‌-सविापदल्लिरु ववरु, उवर्-मध्यदल्लिरुववरु, अदु- दूरदल्लिरुव वस्तुवु इदु- समासदल्लिरुव वस्तुवु, उदु- मध्यदल्लिरुव वस्तुवु ऎदु-प्रश्नास्पद वस्तुवु, नीम् अवै-नाशहॊन्दुव वस्तुगळु, इवॆ ई वस्तुगळु, उवै-मध्यदल्लिरुव वस्तुगळु, अवै - आ वस्तुगळु, सलम्-ऒळ्ळॆय वस्तुगळु, ति अवै-कॆट्ट वस्तुगळु, आम् अवै-भविष्यद्वस्तुगळु, आयवै-भूतकाल वस्तुगळु, (ई ऎल्ला वस्तुगळू); आम् निन्न-ई ऎल्लावस्तुगळन्नू पडॆदु अवुगळॊळगॆ निन्तिरुव अवरे-आसर्वेश्वरने!
+(४) नामवनिवनुवनळिवळुवळॆवळो,  
+ताववरिवरुवरदु विदु वुदु नॆदु  
+विमयियु यनल, आमवैयायवैयाय् निन्नववरे ॥
 
-ता॥ (सकल चेतनाचेतन प्रपञ्चात्मक सर्वेश्वरने ऎन्दु शरीर शरिभावदिन्द इल्लि प्रतिपादिसल्पडुत्तदॆ.) नावु, अवनु, इवनु, मध्यदल्लिरुववनु; अवळु, इवळु, मध्यदल्लिरुववळु; यावळु, तावु, अवरु, इवरु, मध्यदल्लिरुववरु ; अदु, इदु, मध्यदल्लिरुवुदु यावुदु, विनाशिवस्तुगळु, ई वस्तुगळु, मध्यवस्तुगळु, आ वस्तुगळु, ऒळ्ळॆय वस्तुगळु, कॆट्टवस्तुगळु, बरुवुवु, अतीतवु-इत्यादि सर्ववन्नु गळन्नू पडॆदु अवुगळु निन्तिरुववनु आ सर्वेश्वरने !
+[[P11]]
+
+**ता॥** (सकल-चेतनाचेतन-प्रपञ्चात्मक सर्वेश्वरने ऎन्दु [[शरीर शरिभावदिन्द|शरीर-शरीरि-भावदिन्द]] इल्लि प्रतिपादिसल्पडुत्तदॆ.) नावु, अवनु, इवनु, मध्यदल्लिरुववनु; अवळु, इवळु, मध्यदल्लिरुववळु; यावळु, तावु, अवरु, इवरु, मध्यदल्लिरुववरु; अदु, इदु, मध्यदल्लिरुवुदु, यावुदु, विनाशि-वस्तुगळु, ई वस्तुगळु, मध्य-वस्तुगळु, आ वस्तुगळु, ऒळ्ळॆय वस्तुगळु, कॆट्ट वस्तुगळु, बरुवुवु, अतीतवु-इत्यादि [[सर्ववन्नु गळन्नू|सर्व-वस्तुगळन्नू]] पडॆदु अवुगळॊळगॆ निन्तिरुववनु आ सर्वेश्वरने !
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram starting with "nAm avan ivan uvan": vividha nirdeSa nirdiSyamAna samasta vastu svarUpam bhagavad adhInam. What this means is that BhagavAn is the antaryAmI in everything, and they function because He is present in them as their antaryAmI; without Him they do not have an existence. This is the main guNa extolled in this pASuram - (yAvaiyum yAvarumAi) ninRa avarE. The term svarUpam here can be understood as 'amaippu' - the way the things are, with their unique attributes that identify them as they are; all this is as per His will, and under His total control. SrImad tirukkuDandai ANDavan explains that if He is not present in everything as their antaryAmI, then they cannot even have an existence - "avan uL nuzhindirAviDil avai irukkavE irukkAdu. AgaiyAl ellAm avan adhIna'nkaL enRa paDi".
+
+SrI UV gives the following supports -
+
+[[P65]] सर्वं खल्विदं ब्रह्म sarvam khalvidam brahma (Sruti) - Everything is but Brahman.  
+ज्योती‡षि विष्णुर्भुवनानि विष्णुर्वनानि विष्णुर्गिरयो दिशश्च।  
+नद्यः समुद्राश्च स एव सर्वं यदस्ति यन्नास्ति च विप्रवर्य॥  
+
+jyotIgmshi VishNuh bhuvanAni VishNuh
+
+vanAni VishNuh girayo diSaSca ।  
+
+nadyah samudrASca sa eva sarvam
+
+yadasti yannAsti sa vipravarya ॥ (V.P. 2.12.38)  
+
+'The stars are VishNu; the worlds are VishNu; forests, mountains, regions, rivers, oceans are VishNu; He is all that is and that is not". Lest someone jump to the conclusion that the above quote is a support for the advaita philosophy, note that this is just saying that it is their nature - svarUpam that they do not exist even for a moment without Him, and thus the quote from SrI VishNu purANam just declares their total dependence on Him for their essential nature. SrI UV notes that this supports the Sruti statement - bahu syAm prajAyeya - 'Let me become many'.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Starting with this pAsuram, the previous pAsuram is explained in detail.
+
+**Highlights from nanjIyar‘s introduction**
+
+It is explained that the svarUpam (true nature) and svabhAvam (characteristics) of different entities which are identified through different words are completely under the control of bhagavAn according to sAmAnAdhikaraNyam.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the next 3 pAsurams (starting with this one), the svarUpam (true nature), sthithi (existence), pravruththi (actions) etc of the entities in this leelA vibhUthi are explained as being totally controlled by bhagavAn. In this pAsuram, nammAzhwAr explains that the svarUpam of all the entities are explained as being totally controlled by bhagavAn through sAmAnAdhikaraNyam.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Very similar to vAdhi kEsari azhagiya maNavALa jIyar**‘**s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the previous pAsuram, AzhwAr enjoyed bhagavAn‘s wealth of leelA vibhUthi. While only few pAsurams explained nithya vibhUthi, why are there many pAsurams explaining leelA vibhUthi? nithya vibhUthi (paramapadham) fully follows bhagavAn‘s heart as explained in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilAniRpa*” (Only srImahAlakshmi and you are visible in parampadham – meaning others are so submissive and subdued in service to the two of you). So there is nothing special in saying that everything is under his full control there. But in this leelA vibhUthi, jIvAthmAs acquire bodies according to their karmA and follow the will of bhagavAn according to the circumstances here. Only in this vibhUthi we see anya sEshathvam (being dependant on other dhEvathAs), sva svAthanthriyam (being fully independent) etc . Thus it is more important to establish that leelA vibhUthi is under full control of bhagavAn.
+
+In the next 3 pAsurams (starting with this),  the nature, characteristics and actions are established as being fully controlled by bhagavAn. In the subsequent (7th) pAsuram the sarIra – Athma (sarIri) bhAvam between the universe and Iswara is explained. In the subsequent (8th) pAsuram kudhrushtis (those who dont accept vEdham as authority) are defeated. In the 9th pAsuram, sUnyavAdhi (philosopher of voidness) is defeated. In the 10th pAsuram, his all-pervading nature is explained. In the 11th pAsuram, the fruits of reciting the decad are explained.
+
+In this pAsuram, srushti (creation), aNu pravEsam (all-pervading nature) etc are explained as fully dependent on bhagavAn both in subtle (cause) and gross (effect) states.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAm – self (which is going to be the context for the other words to follow)  
+avan – a male who is far away  
+ivan – a male who is nearby  
+uvan – a male who is neither far away nor nearby  
+avaL – a female who is far away  
+ivaL – a female who is nearby  
+uvaL – a female who is neither far away nor nearby  
+evaL – (being questioned as) which female?  
+thAm – respectable person (first person – in front of us)  
+avar – a respectable person who is far away  
+ivar – a respectable person who is nearby  
+uvar – a respectable person who is neither far away nor nearby  
+adhu – an animal/bird/insentient that is far away  
+idhu – an animal/bird/insentient that is neaby  
+udhu – an animal/bird/insentient that is neither far away nor nearby  
+edhu – (being questioned as) which animal/bird/insentient?  
+vImavai – temporary objects that are subject to change  
+ivai uvai avai – such temporary objects which are nearby, neither far away nor nearby, far away  
+nalam thIngu avai – those virtuous and lowly actions/aspects  
+Amavai – future aspects  
+Ayavai – all such (past) objects  
+Ay ninRa avar – one has become such objects
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is the one who has become (is the antharyAmi of) all entities (male, female, insentient, temporary ones) which are identified by different words to indicate their proximity (nearby, faraway, in-between etc) which are good or bad and which existed in the past, exist now or will come to existence in the future.
+
+In short, all words point to bhagavAn only. Whatever words missed are also to be included here. This means all objects of all times are under the full control of bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+This pAsuram explains that bhagavAn controls all entities that are referred by different words.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Very similar to vAdhi kEsari azhagiya maNavALa jIyar‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Very similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Amavai Ayavai* – all past and future aspects. When past and future are explained, that includes present as well.
+- *AyninRa* – those entities that exist. When these entities are considered as they are, aikyam (sameness/oneness) can not be explained (since each entity is distinct naturally).
+- Any word (relating to matter) represents three aspects – the achith (insentient/body), jIvAthmA who is the abhimAni of that achith (the jIvAthmA who controls that achith) and paramAthmA who is the antharyAmi (in-dwelling soul) of that jIvathmA. (For example, when we say “sheep” – that indicates the sheep’s body, the jIvAthmA inside the sheep’s body which control’s the body and finally the paramAthmA which controls that jIvAthmA. It is explained by emperumAnAr in vEdhArththa sangraham that one who is not learned in vEdhAntham will only see the sheep’s body but the learned ones will see all 3 entities through that word).
+- This pAsuram reflects the same meaning of chAndhOgya upanishath vAkyam (statement) “*idham sarvam brahma kalu*” (isn’t this all brahmam?) and “*thathvamasi*” (that brahmam which has the entire universe as its body is the same brahmam that has you (AthmA) as its body as well). Here the real meaning of thathvamasi is beautifully explained. In the first pAsuram, bhagavAn‘s auspicious qualities, being in the spiritual realm and having divine form were explained. In the second pAsuram, his glorious nature was explained. “*thath*” in “*thathvamasi*” refers to previously explained brahmam with such great qualities which is explained by the “*avar*” (respectable him) at the end of this pAsuram. “*Ay ninRa*” explains paramAthmA which exists along with the jIvAthmAs and achith (matter). Thus, oneness of brahmam and chith/achith is explained through sAmAnadhikaraNyam – that the same brahmam is the substratum for all chith and achith.
+- Thus, by expressly identifying all types of entities in relation to bhagavAn, their true nature being fully controlled by bhagavAn is established in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. nammAzhwAr explains that the svarUpam basic nature) of all the entities is explained as being totally controlled by bhagavAn through sAmAnAdhikaraNyam.
+
+Note: sAmAnAdhikaraNyam means more than one aspect/attribute having one common substratum. It also means two or more words focussed on explaining a single entity.
+
+*nAm avan ivan uvan avaL ivaL uvaL evaL*  
+*thAm avar ivar uvar adhu idhu udhu edhu*  
+*vIm avai ivai uvai avai nalam thIngu avai*  
+*Am avai Ay avai Ay ninRa avarE*
+
+bhagavAn is the one who has become (who is the antharyAmi of) all entities (male, female, insentient, temporary ones) which are identified by different words to indicate their proximity (nearby, faraway, in-between etc) which are good or bad and which existed in the past, exist now or will come into existence in the future. In short, all words point to bhagavAn only. Whatever words missed are also to be included here. This means all objects at all times are under the full control of bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चौथा पासुरम: नम्माळ्वार यह स्पष्ट करतें हैं कि,सारे वस्तुओँ के सवरूप ( मूल गुण) को भगवान के नियंत्रण में होने को सामानाधिकरण्यम के द्वारा समझाया गया है।
+
+ध्यान: सामानाधिकरण्यम का अर्थ है एक सेअधिक गुणों में समन्वय होना. इसका और एक अर्थ : एक वस्तु को समझाने वालें दो या अधिक शब्द।
+
+* नाम अवन इवन उवन अवळ् इवळ् उवळ् एवळ्*
+
+*ताम अवर इवर उवर अदु इदु उदु एदु*
+
+*वीम अवै इवै उवै अवै नलं तींगु अवै*
+
+*आम अवै आय अवै आय नींर अवरे*
+
+भगवान ही (जो अन्तर्यामी हैं ) सारे तत्व (पुल्लिंग, स्त्रीलिंग , चित, अचित, अनित्य) बने गए हैं जिन्हें अलग-अलग शब्दों से उनकी निकटता को इंगित करने के लिए पहचाना जाता है। जो कि अच्छे हैं या बुरे और जो अतीत में मौजूद थे, अब मौजूद हैं या भविष्य में अस्तित्व में आएंगे। सारे शब्द भगवान को ही संकेत करते हैं, और अन्य सारे शब्द भी उन्हीं को संकेत करतें हैं। अर्थात सारे वस्तु सारे समय पर भगवान के संपूर्ण अधिकार में हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎल्लाप् पॊरुळ्गळिऩुडैय स्वरूबम् ऎम्बॆरुमाऩिऩ् अदीऩत्तिल् उळ्ळदु ऎऩ्ऱु सामानादिगरण्यत्ताले अरुळिच्चॆय्गिऱार्।
+
+कुऱिप्पु – सामानादिगरण्यम् ऎऩ्बदु वेऱुबट्ट पल तऩ्मैगळ् ऒरे पॊरुळै आदारमागक् कॊण्डु इरुप्पदु। ऒरे पॊरुळैक् कुऱिक्कुम् इरण्डु अल्लदु अदऱ्कु मेऱ्पट्ट सॊऱ्कळ् ऎऩ्ऱुम् विळक्कप्पडुम्।
+
+*नाम् अवऩ् इवऩ् उवऩ् अवळ् इवळ् उवळ् ऎवळ्*  
+*ताम् अवर् इवर् उवर् अदु इदु उदु ऎदु*  
+*वीम् अवै इवै उवै अवै नलम् तीङ्गु इवै*  
+*आम् अवै आय् अवै आय् निऩ्ऱ अवरे*
+
+(मेले काट्टप्पडुम् पल विदमाऩ वस्तुक्कळैप् पार्क्कुम्) तामुम्, तूरत्तिल् इरुप्पवऩुम्, अरुगिल् इरुप्पवऩुम्, नडुविल् इरुप्पवऩुम्, तूरत्तिल् इरुप्पवळुम्, अरुगिल् इरुप्पवळुम्, नडुविल् इरुप्पवळुम्, ऎवळ् ऎऩ्ऱु केट्कप्पडुबवळुम्, कौरवम् उडैयवरुम्, अवर्गळिल् तूरत्तिल् इरुप्पवरुम्, अरुगिल् इरुप्पवरुम्, नडुविल् इरुप्पवरुम्, तूरत्तिल्, अरुगिल् मऱ्ऱुम् नडुविल् इरुक्कुम् अह्ऱिणैप् पॊरुळुम्, ऎदु ऎऩ्ऱु केट्कप्पडुम् पॊरुळुम्, अऴियक्कूडिय ताऴ्न्द पॊरुळ्गळुम्, तूरत्तिल्, अरुगिल्, नडुविल् इरुक्कुम् पॊरुळ्गळुम्, उयर्न्द मऱ्ऱुम् ताऴ्न्द तर्मङ्गळुम्, वरप्पोगुम् मऱ्ऱुम् वन्दिरुक्कुम् ऎल्लाप् पॊरुळ्गळुमाय् तामेयाय् निऩ्ऱ ऎम्बॆरुमाऩ् इवऱ्ऱै ऎल्लाम् तऩ् अदीऩत्तिल् वैत्तुळ्ळाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+४.पासुरम्- ई पासुरदल्लि आऴ्वार् ऎल्ला अस्तित्वगळ मूल स्वभाववन्नु भगवान् सामानाधिकरण्यद मूलक नियंत्रिसुत्तानॆ. (सामानाधिकरण्य ऎंदरॆ ऒंदिक्किंत हॆच्चागिरुव अंश अथव गुणगळिगॆ ऒंदु सामान्य तळ इरुवुदु हागु ऎरडु अथव हॆच्चु पदगळु ऒंदु अस्तित्ववन्ने विवरिसुवुदु)
+
+**नाम् अवन् इवन् उवन् अवळ् इवळ् उवळ् ऎवळ्  
+ताम् अवर् इवर् उवर् अदु इदु उदु ऎदु  
+वीम् अवै इवै उवै अवै नलम् तींगु अवै  
+आय् अवै आम् अवै आय् निन्र अवरे!  **
+  
+सामीप्यवन्नु ( हत्तिर, दूर, मध्य इत्यादि) सूचिसुव विवध पदगळिंद गुरुतिसल्पडुव ऎल्ला अस्तित्वगळल्लू( चित्, अचित् तात्कालिक वस्तुगळु), ऒळ्ळॆयदल्लि ,कॆट्टदल्लि , भूतकालदल्लिद्दिदरल्लि, ईग इरुवुदरल्लि, भविष्यदल्लि बरुवंतहदरल्लि कूड आ भगवंतने अंतर्यामियागिरुववनु. संक्षिप्तवागि हेळुवुदादरॆ, ऎल्लवू भगवंतन कडॆगे सूचिसुत्तदॆ. बिट्टुहोगिरुव पदगळन्नु कूड सेरिसिकॊळ्ळबेकु. हागॆंदरॆ, ऎल्ला वस्तुगळू ऎल्ला कालगळल्लू भगवंतन नियंत्रण ऒळगॆ इरुत्तवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नाल्गव पाशुरमु-** अन्नि तत्वस्वरूपालनु भगवानुडु सामानाधिकरण्यंतो  नियंत्रिस्तारनि नम्माळ्वार् विवरिस्तुन्नारु..
+
+**गमनिक-** सामानाधिकरण्यं अंटे ऒकटि कंटे ऎक्कुव गुणालनु ऒके आधारमुतो  कलिगि उंडटं. अंटे ऒकटि कंटे ऎक्कुव पदालु वाडि ऒक तत्वान्नि विवरिंचडं अनि अर्थं.
+
+नां अवन् इवन् उवन् अवळ्‌ इवळ्‌ उवळ्‌ ऎवळ्  
+तां अवर्‌ इवर्‌ उवर् अदु विदु वुदु वॆदु  
+वीं अवै इवै उवै अवै नलं तींगवै  
+आं अवै आय् अवै आय्‌ निन्ऱ अवरे
+
+‌अन्नि तत्वाललो (मग, आड, चेतनाचेतनुललो) भगवान् अंतर्यामि रूपमुलो उंडगा, अतडितो तम सान्निहित्यान्नि (दग्गरगा, दूरंगा, मध्यगा) बट्टि वर्तमान भूत भविष्यत्कालमुललो मंचिवैन चडुवैन अनेक पदालतो गुर्तिंचारु. संक्षिप्तंगा चॆप्पालंटे अन्नि पदालु भगवान्ने सूचिस्तायि. दीन्नि बट्टि अन्नि समयाल्लो अन्नि तत्वालु भगवान् पूर्ति नियंत्रणलो उंटायनि मनं अर्थं चेसुकोवालि.
+</details>
 </details>
 </details>

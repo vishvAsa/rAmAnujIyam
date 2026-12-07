@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन् शॆय्युमूर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५६ - ०२</summary>
 
 ऎऩ्सॆय्यु मूरवर् कव्वै तोऴी। इऩिनम्मै,  
@@ -14,7 +13,7 @@ title = "०२ ऎन् शॆय्युमूर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किम् कुर्याद् ग्राम्याणाम् अपवादः [[सरिख|सखि]] ! इतः परम् अस्मान्, मम रक्त-तामरस-नयनो मम पूर्तिम् अपाहरत् ।  
 प्रथमम् रक्त-रूपम् नष्टम् शरीरम् कायम् प्राप्तम्, मम रक्ताधरे नील-नयनयोश् च वैवर्ण्यम् प्राविशत् ॥ २ ॥
@@ -34,7 +33,7 @@ and my red mouth and dark eyes have become pale:”
 गॆळति, इन्नु मेलॆ नम्म विषयदल्लि ऊरिनवर हास्यदूषणॆगळु एनु माडुवुवु? नन्न कॆन्दावरॆयन्तॆ कण्णुळ्ळ नायकनु नन्नन्नू आशापूर्णवागि स्वाधीनपडिसिकॊण्डिद्दानॆ. नन्न मुञ्चिन सुन्दरवाद कॆम्पनॆय देहकान्ति अळिदुहोगि, देहवु कृशवागि, नन्न चॆन्दुटिगळू करिय कण्णुगळू हळदियागिवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 करिष्यति [[सखोह|सखीह]] किं पुर-जनापवादस् तु नः
 ममारुण-पयोज-दृक् त्व् अपजहार मत्-प्रज्ञताम् ।
@@ -91,7 +90,7 @@ What indeed is the reproof of these folks unto me?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 “पूर्व-दशकाद् एतद्-दशक-प्रवेशस्य द्वौ मार्गौ[^3_2_av_2], '[[शोलशून्यक्षुद्रे|शील-शून्य-क्षुद्रे]]' (स॰ ४१७) आक्रोशम् अकरोत्; आक्रोशे कृते ऽपि, आगत्य मुखस्याप्रदर्शनात्, [[अतदर्थान्यात्माऽऽत्मोयानि|अतद्-अर्थान्य् आत्मात्मीयानि]] मम नापेक्षितानीत्य् अवदत्; एवम् विना बहिर् एव लाभालाभौ येषाम् तेषाम् संसारिणाम् स्वभावम् अवलोक्य दुःखितो ऽभूत्; ईश्वरेणापि परित्यक्तान् एतान् अहम् शिक्ष इति, भगवत्-परत्वम् उपपाद्याशिक्षत; एतेष्व् अन्यतमस्य [[ममैतदुद्वैलक्षण्यं|ममैतद् वैलक्षण्यम्]] जातम् किलेति भगवत्-कृपाम् प्रशशंस (५.१ दशके); स्व-शिक्षया शिक्षितानाम् श्रीवैष्णवानाम् समृद्धम् मङ्गलाशासनम् अकरोत्; प्रारब्धे कार्ये[^3_2_av_5] समाप्ते प्राचीनावसाद एवोद्रिक्तो जातः, तेन स्वावसादेन मडल-सञ्चारम् कृत्वापि लब्धुम् विचारयति । यद्वा, प्राक् '[[परिपूर्णकान्तिमत्तेजोमूर्ति|परिपूर्ण-कान्तिमत्-तेजोमूर्तिम्]]' (स॰ ५.२.११, [[P248]]) [[म|इ]]ति विग्रह-सौन्दर्यम् अनुसन्दधौ, अनन्तरम् बाह्य-संश्लेषापेक्षायाम् जातायाम् तदानीम् एव लाभाभावेन, अमार्गेणापि मडल-सञ्चारेणापि [[प्राप्तु|प्राप्तुम्]] विचारयति ।
 
@@ -103,7 +102,7 @@ What indeed is the reproof of these folks unto me?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 किं कुर्याद् ग्राम्याणाम् अपवादः सखि ! इतः परम् अस्मान् इति - स्वं रूपं दर्शयति । अस्येतः परमः - अभिप्राय उच्यते [[गाथाशेवेण|गाथाशेषेण]] । मम रक्त-तामरस-नयन इत्य् आरभ्य, मम रक्ताधरे नील-नयनयोश् च वैवर्ण्यं प्राविशत् - किं कुर्याद् ग्राम्याणाम् अपवादः सखीतः परम् अस्मान् इत्य् अन्वयः । इतः परं माम् इत्य् अनुक्त्वा ऽस्मान् इत्य् आह -- वाचा "[[मडलग्रहणं|मण्डलग्रहणं]] न कर्तव्यम्" इति प्रतिषेधन्त्या अपि, शरीरे पाण्डुर-भावस्य तस्यास् तुल्यत्वात् । सख्यो ऽपि मत्तः [[P248]] प्रथमं तदर्थं मुह्यन्ति (स॰ ६६१५) इत्य् उक्तं किल । "ममापेक्षितः सः" "अस्या अपेक्षितः सः" इत्य् एतावान् भेदः । अस्या[^3_2_2] अपि सखीनाम् अवसादो ऽधिकः; तत्र निदानम् इदम् - नायक-विश्लेष-जावसाद एव ह्य् अस्या अस्ति, एतत्-क्लेश-दर्शनेन, अस्यास् तस्य च सहावस्थानस्य दर्शनालाभेन च सख्या द्विगुणो भवति खलु । "तद् आसीद्" (रा॰ सु॰ ३५.३६) इत्यादि -- "स्वामिनः स्वामिन्याश् च सहावस्थितयोर् विश्लेषो जातः" इति बाल-स्वामिनि महाराजं ज्ञापयति, तद्-वार्तायां श्रोत्रं प्राप्तायां स्वामिनः श्री-विग्रह-वैवर्ण्यम् अस्य[^3_2_4] देहे संक्रान्तम् । अत्यर्थ-निष्प्रभ[^3_2_5] इति = स्वामिनी-[[स्वामिनीविश्ले- जोऽवसाद|विश्लेषो ऽवसाद]] एव खलु स्वामिनः, एतद्-अवसाद-दर्शनात्, स्वामिन्याः स्वामिनश् च सहावस्थानस्य दर्शनालाभाच् चास्य ततो ऽधिको भवति खलु । अभिधेय-वचनः - अर्थ-शब्दः । "अत्यर्थम्" इत्य् अनेनाभिधेयं नेत्य् उच्यते । सखि ! इतः परम् अस्मान् - इत्य् आह -- "एकं दुःखं सुखं च नौ" (रा॰ कि॰ ५.१८) इत्य् उक्तां [[प्राप्ति|प्राप्तिं]] पुरस्कृत्य । "अपवादः" इति परिहारे उद्युक्ताया अप्य् अपवादम् आह किल; "एकं दुःखं सुखं च नौ" इत्यस्य तस्याम् अपि सत्त्वात् । अपवादाद् भयाभावस्य अस्माकं किं जातम् ? मम रक्त-तामरस-नयनो मम पूर्तिम् अपाहरत् - "ममात्मा ऽऽत्मीयानि सर्वाणि त्वदधीनानि" इत्य् अन्तरार्द्रता यथा प्रकाशेत तथा वात्सल्येनोल्बणाभ्यां रक्त-तामरस-सदृशाभ्यां श्रीमन्-नेत्राभ्यां सुशीतलम् अवलोक्य, "अहं मदीयं च त्वदीयम्" इति वदन्त इवागत्य सर्वस्वापहारं कृत्वा गतः । ममोपकारक इव स्थित्वा ऽवलोक्य मम वस्त्रम् आकृष्य[^3_2_7] गतः । वचनम् एकं कृत्यम् एकम्; "दौत्यकारि-नेत्राभ्याम् एकम् अभिधाय"[^3_2_8] [[तुच्यते|इत्य् उच्यते]] किल । मम पूर्तिम् अपाहरत् — तस्य पुरुषोत्तमत्वस्य पुण्डरीकाक्षत्वं यथा [[सीमाह|सीमा]] भवति तथा ऽस्याः स्त्रीत्वस्य पूर्तिः सीमा[^3_2_2_2] । यथा स पुरुषोत्तमः, तथेयं नारीणाम् उत्तमा । मम - विश्लिष्य स्थित्वा [[मडलग्रहणं|मण्डलग्रहणं]] कृत्वा ऽपवादम् उत्पादयन्त्य् अपि "ममे" ति वदति, तादृशी खलु संश्लेष-समये तस्यावस्थितिः । मम पूर्तिम् अपाहरत् - "शत-सहस्रं पुरुषोत्तमाः [[संघोभूता|सङ्घीभूताः]] अपि पराजिता भवेयुः [^3_2_10] एतद्-उपरि कर्तव्यं नास्ति" इति भवत्य् अस्याः स्त्रीत्वाभिमानम् । मम रक्त-तामरस-नयनो मम पूर्तिम् अपाहरत् - स्वस्य पुंस्त्वं सर्वं विनाश्य मम स्त्रीत्वम् अपहृतवान् । स्वस्य पराजय इव अस्याः पराजय-हेतुः । मम पूर्तिम् अपाहरत् - समुद्रस्य अधः-प्रदेशम् अपश्यत्[^3_2_1_3] ।
 
@@ -127,7 +126,7 @@ What indeed is the reproof of these folks unto me?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'यह तुम क्या कह रही हो? सब प्रकार से निन्दा का परिहार तो करना ही होगा' सखी के इस वचन को सुनकर, नायिका कहती है- मैं अपवाद के परिहार का निषेध नहीं कर रही हूँ, किन्तु उस की सीमा को अब पार कर चुकी हूं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -193,5 +192,117 @@ What indeed is the reproof of these folks unto me?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Queried by her mates as to how she could afford to ignore public opinion and be indifferent to it, the Nāyakī says that she is well past that stage, having lost all sense of awareness of the world long ago, when the Supreme Lord of exquisite charm stole away her heart. Pining for Him, she has thinned down alarmingly and is terribly off-colour. When she recounts these disquieting changes, it is not by way of stating her own loss; these were the things which had once attracted the Lord and the loss is, therefore, His and not hers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, when the friend tells parAnguSa nAyaki “even in dire situations, one should not do this \[engaging in madal\]” parAnguSa nAyaki reveals how she has become mentally and physically weak to sustain herself.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki tells “While he stole everything of mine by manifesting his beautiful eyes and as my greatness is gone, what can the townspeople do?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the second pAsuram, when the friend says “at all times, we should be careful about the accusations of people”  parAnguSa nAyaki says “See, I have crossed those stages of accusations” and shows her \[weakened\] body.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+(After nampiLLai explained the meanings of the first pAsuram, a SrIvaishNava arrives and requests him to explain the pravESam (introduction of the decad) and the first pAsuram” and nampiLLai mercifully obliges) There are two entry points from the previous decad into this decad; AzhwAr called out for emperumAn in thiruvAimozhi 4.7 “*seelam illAch chiRiyEn*“; since emperumAn did not show up even after such calling out, he said \[in thiruvAimozhi 4.8 “*ERALum iRaiyOnum*” that\] “I do not need my self and belongings which are not useful for emperumAn”; he then looked at the samsAris who did not bother about such great loss and felt bad \[in thiruvAimozhi 4.9\]; vowing that “I will reform these people who have been given up even by ISvara” and reformed them by instructing about bhagavAn \[in thiruvAimozhi 4.10\]; he then glorified bhagavAn’s mercy thinking “though I am amidst them, there is so much difference about them and I” \[in thiruvAimozhi 5.1\]; he performed mangaLASAsanam to the abundance of SrIvaishNavas who came about after being reformed by him \[in thiruvAimozhi 5.2\]; as his task was accomplished, his previous sorrow dawned again and due to great anguish, he is trying to attain emperumAn even by engaging in madal. Alternative explanation – previously, AzhwAr meditated upon emperumAn’s physical beauty in “*maliyum sudar oLi mUrththi*” (very radiant lord), subsequently, acquiring desire for physical togetherness with emperumAn and not having attained it, AzhwAr is trying to attain emperumAn even by engaging in madal which is forbidden.
+
+\[Brief recollection of previous pAsuram\]
+
+- *mAsaRu sOdhi* – One who is having unblemished physical beauty which must be attained even by engaging in madal, smiled out of joy acquired in uniting with me, having a form which is transformed due to that union, who united with me as a benefit for him, and has the greatness where even if one dies without attaining him even after engaging in madal and can be said at that time “I engaged in madal desiring for such great emperumAn“.
+- Should be recited as “*en seyya vAy – mAsaRu sOdhi – maNik kunRaththai”.* It is mercifully explained that “we explained in such a way that each adjective should be followed by an object \[i.e., “*seyya*” (reddish) *vAy* (mouth)*,* “*mAsaRu*” (unblemished) *sOdhi* (radiance), “*maNi*” (emerald) *kunRam* (mountain)).
+- *nAdiyE* … – Searching for many days and being anguished and engaged in activity that is done by unwise persons – how long will we do this? The people who are determined to accuse the one who is engaged in this \[bhagavAn\] matter.
+
+In previous pAsuram, parAnguSa nAyaki said “what will the accusations of the people do?”; second pAsuram – when the friend said “what are you saying? whatever it may be, we should be careful about the accusations of people” parAnguSa nAyaki says “I am not saying we should ignore the accusations, but, see, I have crossed those stages of accusations”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seyya – reddish  
+thAmarai – lotus like  
+kaNNan – having beautiful eyes  
+en – one who is obedient towards me  
+ennai – me  
+niRai koNdAn – fully captured;
+
+(having lost my completeness of femininity)  
+mun – appearing visibly  
+seyya – distinguished  
+mAmai – shining complexion  
+izhandhu – having lost  
+mEni – the body (which is the abode for such complexion)  
+melivu eydhi – becoming weak
+
+(while his reddish mouth and fresh lotus like eyes still remain the same)  
+en – my  
+seyya vAyum – reddish mouth  
+karum kaNNum – blackish eyes  
+payappu – a pale complexion  
+Urndha – acquired;  
+thOzhi – Oh friend!  
+ini – now  
+nammai – us  
+Uravar kavvai – accusations of the people  
+en seyyum – what will they do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having reddish lotus like beautiful eyes and is obedient towards me, fully captured me; I have lost my visibly appearing distinguished shining complexion and my body has become weak; my reddish mouth and blackish eyes have acquired a pale complexion; Oh friend! now, what will the accusations of the people do to us? By saying “*nammai*” (us), parAnguSa nAyaki is also including her friend who shares her pain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- Saying “*en seyyum Uravar kavvai thOzhi ini nammai”, *parAnguSa nAyaki shows her form. The remaining pAsuram elaborates the word “*ini*“. The pAsuram should be recited (to get the free flow meaning) as “*en seyya thAmaraik kaNNan en seyya vAyaum karum kaNNum payappUrndha – en seyyum Uravar kavvai thOzhi ini nammai*“. Here, parAnguSa nAyaki is saying “*nammai*” (us) instead of “*ennai*” (me) – this is because, even though her friend is saying “we should not engage in madal” and stops her from doing so, she is also affected by the body becoming pale. It is said “Even my my friends will die before me for him”. The only difference is parAnguSa nAyaki thinks “I want him” and the friend thinks “she wants him”. Her friends are more anguished over her; the reason for this is – for parAnguSa nAyaki, the anguish is only due to being separated from her beloved lord; but for her friend the anguish is double – first, for seeing parAnguSa nAyaki suffer in separation and for not seeing the togetherness of parAnguSa nAyaki and emperumAn. SrI rAmAyaNam sundhara kANdam 35.36 “*thadhASIth* …” – iLaiya perumAL (lakshmaNa) informed (sugrIva) mahArAja “perumAL (SrI rAma) and pirAtti (sIthA) got separated”. As soon as he heard that, the pale complexion \[indicating suffering in separation\] of SrI rAma’s divine body got transferred into sugrIva’s body. As said in the same SlOkam “*athyartham – nishprabha:*” – perumAL only has the sorrow of being separated from pirAtti. But sugrIva’s suffering is lot more due to seeing the suffering of SrI rAma and also due to not seeing the togetherness of sIthA and SrI rAma. artham means that which can be substantiated, athyartham means that which cannot be substantiated \[i.e. SrI rAma’s sorrow can be substantiated but sugrIva’s sorrow cannot be substantiated; same is applicable for parAnguSa nAyaki and her friend\].
+- *thOzhi ini nammai* – says parAnguSa nAyaki. Considering the aptness as said in SrI rAmAyaNam kishkinthA kANdam 5.35 “*Ekam dhu:kham sukham cha nau*” (sugrIva says – Our joy and sorrow are shared). parAnguSa nAyaki is accusing her friend who is trying to stop her citing the accusations, since she too needs to abide by the principle of “*Ekam dhu:kham sukham cha nau*“.
+
+When asked “Why should we not fear for accusations?”, parAnguSa nAyaki says
+
+- *en seyya thAmaraik kaNNan ennai niRai koNdAn* – By glancing mercifully with his cool lotus like divine eyes which are reddish due to vAthsalyam (motherly affection) saying “I and my belongings are all at your total disposal” and arriving like those who say “I and belongings are yours”, captured everything from me and left. Pretending to help me, he stole me along with the clothes I was wearing. His actions were different from his words. It is said in thiruvAimozhi 9.9.9 “*thUdhu sey kaNgaL koNdu onRu pEsi*” (speaking through his eyes which send messages).
+- *ennai niRai koNdAn* – As puNdarIkAkshathvam (having lotus eyes) is the ultimate identity of his supremacy, her completeness is the ultimate identity of her femininity. As he is the purushOththama (best among male), she is nArINAmuththamai (best among female).
+- *en* – Even while engaging in madal while in separation, his nature is such that when approached, we will say “he is mine”.
+- *ennai niRai koNdAn* – Her pride in her completeness of femininity is such that, “Even if hundred thousand purushOththamas unite together, they can only lose to her”.
+- *en seyya thAmaraik kaNNan ennai niRai koNdAn* – He captured her femininity by tricking her with changing his own masculinity. He pretended to lose and captured her.
+- *ennai niRai koNdAn* – \[As parAnguSa nAyaki, who never reveals her heart, revealed such sorrow, it can be understood as truth\] emperumAn‘s action made parAnguSa nAyaki tell her friend “he captured me”. parAnguSa nAyaki’s completeness in femininity is such that her friend will find out about this just by observing the change in her body \[paleness, weakness etc\] as said in thiruvAimozhi 4.6.1 “*uRRa nal nOy idhu thERinOm*” (we understood your good \[love\] disease), and she herself will not explicitly explain that even to her friend. It is said in SrI rAmAyaNam ayOdhyA kANdam 58.35 “*naiva mAm kinchith abhravIth*” (sumanthra to dhaSaratha – sIthA was unable to even speak and was just weeping).
+- *niRai koNdAn* – niRai – adakkam (humility). It is the concealment of internal feelings from others. He has made me to even real such internal feelings explicitly to you. Subsequent portion of the pAsuram is an explanation for “*niRai koNdAn*” (captured me).
+
+When asked “what did he capture from you?”, she is accounting them here.
+
+- *mun seyya mAmai izhandhu mEni meliveydhi en seyya vAyum karum kaNNum payppUrndha – en seyyum Uravar kavvai thOzhi ini nammai* – Even if you shut my mouth from saying “I will engage in madal”, you cannot hide my form revealing the intent to engage in madal.
+- *mun* … – three explanations are mercifully given here:
+  - even before emperumAn placing his hand on me, I lost the complexion which I had from the time I was born.
+  - before losing other aspects, I first lost the complexion; \[like a robber\] first they will grab what is visible upfront and then they will grab the money pouch; moreover, he first liked my complexion \[so he captured it first\].
+  - as I was seeing – I lost my complexion.
+- *seyya mAmai* – Her complexion is said as “*seyya mAmai*” (reddish) as well as “*maNi mAmai*” (blackish) – here the focus is not on the colour but on the attractive nature of the complextion.
+- *izhandhu* – Having lost – since she considered the complexion which was acquired by uniting with him as a treasure, she is saying “having lost \[such treasure\]”.
+- *mEni meliveydhi* – Now, even if he arrives or I get back the complexion, there is no abode for them to stay; only if there is a substratum, they can exist on it. As we see, it \[the body\] melted like ice and lost its stability.
+- *en seyya vAy* … – Am I searching like an avayavi (the whole body which contains various parts) – are you not seeing that each of my limbs is withering?
+- *en seyya vAyum karum kaNNum* – She is not praising her own limbs; but when he approaches, these limbs are the objects of his SrIsahasranAmam \[thousand names of glorification – a term here used to indicate that emperumAn praises her limbs/features\]. She would have heard those and hence she is repeating those. As she realises what she has lost, she also gets reminded what he considers dear in her.
+- *en* … – Since he considered her body and limbs as his wealth, she too is taking ownership of them. Even svasvarUpam (true nature of self) is acceptable as part of prApyam (goal). If that is not the case, she would not be pursuing emperumAn since it is said in bhagavath SAsthram (SrI pAncharAthram) “*dhvayaksharasthu bhavEnmruthyu:*” (the two syllable word “*mama*” is the cause for death and the three syllable word  “*namama*” is the cause for liberation).
+- *en seyya vAyum karum kaNNum payppUrndha* – She is saying “his enjoyable food \[her limbs\] is being taken away”. It is said in periya thirumozhi 3.7.2 “*sengani vAy nugarndhAn*” (he consumed her reddish fruit like mouth) and in periya thirumozhi 8.10.1 “*maNa nOkkam uNdAn*” (he consumed her glance).
+- *seyya vAyum karum kaNNum payappUrndhE* – As the ocean, mountains, cities etc will transform to single water body during total deluge, her whole body became pale. As poison spreads in the body, while seeing, in front of the eyes, the paleness spread abundantly.
+</details>
 </details>
 </details>

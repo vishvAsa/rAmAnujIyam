@@ -1,7 +1,6 @@
 +++
 title = "०३ मायोनिहळाय् नडैकऱ्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३७ - ०३</summary>
 
 मायो ऩिगळाय् नडैगऱ्ऱ  
@@ -40,7 +39,7 @@ He is the mother of all lives but no one knows his form:
 उत्तमवाद हुट्टन्नुळ्ळवरागि, श्रेष्ठवाद स्वभाववन्नू नडतॆयन्नू कलितवराद अनेक देवतॆगळन्नू महर्षिगळन्नू इतर ऎल्ला जीविगळन्नू नीनु सृष्टिसु ऎन्दु ज्ञानपूर्णनाद नाल्मुखनन्नु सृष्टिसिदवनू, ऎल्ला बगॆय ज्ञानक्कू \(तिळिवळिकॆगू\), ऎटुकदवनू, तिरुवडियिन्द ऎल्ला दिक्कुगळन्नू अळॆदु \(पडॆदु\)कॊण्डवनू, ऎल्ला बगॆय \(आशॆ, द्वेष, दुःखगळ\) जीवगळिगू तायियागिरुववनू आद भगवन्तनु साटियिल्लद रूपवुळ्ळवने \(स्वभाववुळ्ळवने\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उत्कृष्टात्म-जनीन् बहून् सुर-मुनीन् सृष्ट्याद्य्-अभिज्ञान् भवान्
 प्राजापत्य-युतान् सृजत्व् इति गुणैः [[पूर्ण|पूर्णं]] [[विधि|विधिं]] सृष्टवान् ।
@@ -50,7 +49,10 @@ He is the mother of all lives but no one knows his form:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-देवादींश्च मुनीन् बहूनपि सृजः त्वं सर्वजन्तूनपी त्येवं तं चतुराननं प्रथमतस्सृष्ट्वाऽप्यगम्यो मतेः । लोकानप्यखिलान् स्वपादतलतस्सृष्ट्वा स्वयं मातृव- द्वारसल्याम्बुधिरेव सर्वजगतामत्यद्भुतस्वाकृतिः ॥
+देवादींश् च [[मुर्नि|मुनीन्]] बहून् अपि सृज त्वं [[सत्वजन्तनपी|सर्व-जन्तून् अपी-]]  
+[[तेवं|त्य् एवं]] तं चतुराननं प्रथमतस् [[सृष्टा७प्पग|सृष्ट्वाऽप्य् अगम्यो]] मतेः ।  
+लोकान् [[अखिर्ला|अप्य् अखिलान्]] स्व-पाद-तलतस् [[काना|सृष्ट्वा]] स्वयं मातृ-वद्  
+वात्सल्याम्बुधिर् एव सर्व-जगताम् [[अत्यद्भुताकृतिः|अत्यद्भुत-स्वाकृतिः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -164,7 +166,7 @@ Is our unique Lord (as condescending as He is great).
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:3. Nammāḻvār stunned upon the Lord Śrīman Nārāyaṇa’s simplicity**
 
@@ -297,16 +299,109 @@ Nammāḻvār, in the first stanza of this decade expressed, ‘I, by thinking, 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मायोनिकळा - विलक्षणवाद जन्मवुळ्ळवरागि, नडॆ - सृष्टादिव्यापारवन्नु, क - तिळिदिरुव, पलरुम् – बहुविधवाद, वानोर्-देवतॆगळन्नू, मुनिवरु – ऋषिगळन्नू, योनिक- इन्नू अनेक जन्तुगळन्नू, नीपडैयॆद्दु-नीनु सृष्टिसु ऎन्दु, नित्य- सृष्टिगॆ बेकाद ज्ञानादिगळिन्द पूर्णनाद, नानु कनै-चतुरुखनन्नु पड्डॆत्तर्व-सृष्टिसिदवनागि, ऎल्ला अवुक्कुम्-सकलचेतनर ज्ञान गळिगू, शेर्यो-दूरस्थनागुवन्तॆ अपारमहिमॆयुळ्ळवनागि, दि कळॆल्ला- सर्व दिक्कुगळल्लि इरुव सकल लोकगळन्नू, तिरुवडियाल् (सुकुमारवाद) तन्न पादगळिन्द, तार्यो - अळॆदवनागि, ऎल्ला ऎप्पु यिरुम्-सकलविधवाद सर्वप्राणिगळिगू, तार्यो-तायियन्तॆ वत्सलनाद, र्ता- तानु, ओरुरुवने - ऒन्दे रूपवुळ्ळवनागिदानष्टॆ,
+[[P52]]
 
-ता॥ विलक्षणवाद उत्कृष्ट जन्मगळुळ्ळवरागि सृष्णादि व्यापार वन्नु चॆन्नागि तिळिदिरुव देवतॆगळन्नू, ऋषिगळन्नू मत्तु अनेक 
-पञ्चम दशक. 
-53 
-जन्तुगळन्नू नीनु सृष्टि सॆन्दु ज्ञानादिपूर्णनाद चतुर्मुखनन्नु ताने सृष्टिसि आज्ञापिसि दवनागियू, आब्रह्मादि सकल चेतनर ज्ञानादि गळू गोचरवागदन्तिरुव अपार महिमॆयुळ्ळवनागियू, सकल लोक गळन्नू तन्न पादगळिन्द अळॆदु सकल प्राणिगळिगू तायियन्तॆ वत्सल नागि पोषकनागियू इरुव तानु एकरूपनागिरुत्तानष्टॆ ?
+(३) मायोनिकळा नडैक 5 वानो‌ पलरुम् मुनिवरुम्,  
+नी योनिक प्पडैयॆन्नु निनान्नु कनै स्पर्व,  
+शेयोनॆल्लाव वुक्कुम् दि कळॆल्लानिरुवडि तार्यो,  
+ऎल्ला वॆच्छुयिरु तार्यो याल् तानोरुरुवने ॥
+
+**ता॥** विलक्षणवाद उत्कृष्ट-जन्मगळुळ्ळवरागि [[सृष्णादि|सृष्ट्यादि]]-व्यापारवन्नु चॆन्नागि तिळिदिरुव देवतॆगळन्नू, ऋषिगळन्नू मत्तु अनेक [[P53]] जन्तुगळन्नू नीनु सृष्टिसॆन्दु ज्ञानादि-पूर्णनाद चतुर्मुखनन्नु ताने सृष्टिसि आज्ञापिसिदवनागियू, आ-ब्रह्मादि-सकल-चेतनर ज्ञानादिगळिगू गोचरवागदन्तिरुव अपार-महिमॆयुळ्ळवनागियू, सकल-लोकगळन्नू तन्न पादगळिन्द अळॆदु सकल-प्राणिगळिगू तायियन्तॆ वत्सलनागि पोषकनागियू इरुव तानु एक-रूपनागिरुत्तानष्टॆ ?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Finding the Āḻvār in a state of unparalleled humility, shrinking back, the Lord draws his attention to the other mellowing aspect, namely, His loving condescension. Did He not span the entire universe with utter impartiality and set His tender feet over hill and dale, and one and all, without distinction of high and low? Contemplating this episode, the Āḻvār got into a mid-condition in which he would neither approach the Lord nor get away from Him but keep talking of the unique combination in the Lord, of exaltation and condescension, which cannot be found in any one else.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मायोऩिकळाय् नटैकऱ्ऱ वाऩोर् पलरुम् मुऩिवरुम्  
+नीयोऩिकळैप् पटै ऎऩ्ऱु निऱैनाऩ् मुकऩैप् पटैत्तवऩ्  
+[[P152]] चेयोऩ् ऎल्ला अऱिवुक्कुम्, तिचैकळ् ऎल्लाम् तिरुवटियाल्  
+तायोऩ् ऎल्ला ऎव्वुयिर्क्कुम् तायोऩ् ताऩोर् उरुवऩे.  
+
+mA-yOnigaLAi naDai kaRRa vAnOr palarum munivarum nI yOnigaLaip paDai enRu niRai nAn-muganaip paDaittavan SeyOn ellA aRivukkum tiSaigaL ellAm tiru aDiyAl tAyOn ellA ev-vuyirkkum tAyOn tAn Or uruvanE.
+
+mA-yOnigaLAi naDai kaRRa vAnOr palarum munivarum yOnigaLai nI paDai enRu niRai nAnmuganaip paDaittavan ellA aRivukkum SeyOn tAn tiruvaDiyAl tAyOn, ellA ev-vuyirkkum tAyOn Or uruvanE – emperumAn who created the four-faced brahmA, and told him to go ahead and create the great deva-s and gods, is beyond anyone's reach through sheer knowledge; He is the same One who is like the Mother to all, and who, in His Tri-vikrama incarnation, measured everything in all directions including the up and down directions (and thus purified everything without exception by the touch of His Feet). This is another case of His sauSIlyam. svAmi DeSikan describes this aspect of His sauSIlyam sung in this pASuram through the words "sarvatra api a'nghridAnAt" – "tiSaigaL ellAm tiruvaDiyAl tAyOn, ellA evvuyirkkum tAyOn" - Because He blessed everything and everyone by bestowing the touch of His Divine Feet to all.
+
+SrI UV points out that this is like the mother who may kick the child, but whose feet alone the child will go and embrace. BhagavAn protects us by the touch of His Feet, just as the fish feed their offspring through their sight, the turtle by their thought, and the birds by the touch of their wings. BhagavAn's vAtsalyam towards us all is like that of the cow towards its calf. SrImad TirukkuDandai ANDavan points out that His vAtsalyam is such that even though His Feet are so delicate that they become reddish even by the delicate touch of His PirATTi-s, they pierced through all rough objects through [[P153]] the netherworlds and the upper worlds to bless all without distinction and without exception.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's SrI sookti as "guNa aguNa nirUpaNam paNNAdE ellAr talaiyilum tiruvaDiyai vaikkaiyAl" – BhagavAn does not distinguish between those with 'good' conduct vs. those who are not of good deeds, and bestows the contact of His Feet to all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the 3rd pAsuram – When AzhwAr declared that he was unqualified to even say that he has no qualification and moved too far away from serving bhagavAn, AzhwAr says that emperumAn showed him the measuring (winning over) of three worlds which highlights bhagavAn’s sauseelyam (mixing with everyone freely), vAthsalyam (motherly forbearance) etc., and mercifully attracts AzhwAr towards him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr becomes astonished when emperumAn says “Not just unlimited greatness, I also have the simplicity which lets me freely mingle with everyone without discimination” and shows him the thrivikrama avathAram where he touched everyone with his lotus feet.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – in the first pAsuram AzhwAr said “I did a mistake by thinking, speaking and becoming depleted”; He said in the second pAsuram “I did a mistake in saying that I did a mistake”; At this time, emperumAn says “Don’t see my supremacy and shy away from me. For once, see my simplicity in mixing freely with everyone” and shows his act of measuring the three worlds (and touching everyone’s head with his lotus feet). Meditating upon this, AzhwAr stays stunned, neither coming close nor moving far. When asked “Can AzhwAr spend his time like this without approaching him?” it is explained that as highlighted in periya thiruvanthAdhi 86 “*sIr kalandha sol ninaindhu pOkkuvar ippOdhu*” (those devotees spend their time meditating on the pAsurams which glorify the auspicious qualities of emperumAn), AzhwAr could meditate on emperumAn’s quality of simplicity and spend his time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyOnigaLAy – having distinguished birth  
+nadai – suitable actions  
+kaRRa – learned  
+palarum – many different  
+vAnOr – dhEvathAs (celestial beings)  
+munivarum – rishis (sages)  
+yOnigaLai – living beings  
+nI padai enRu – saying “you create”  
+niRai – having completeness (in gyAnAm (knowledge) etc., that is required for vyashti srushti (variegated creation))  
+nAnmuganai – chathur muka brahmA  
+padaiththavan – one who created  
+ellA aRivukkum – the knowledge of all jIvAthmAs starting with brahmA  
+sEyOn – having greatness which is beyond the reach of  
+thisaigaL ellAm – all worlds indicated by dhik (directions)  
+thiruvadiyAl – with the tender divine feet  
+thAyOn – who touched  
+ellA evvuyirkkum – all beings of different species  
+thAyOn – having motherly affection  
+thAn – him (bhagavAn)  
+Or uruvanE – his qualities are so enjoyable!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+srIman nArAyaNan created brahmA who is complete (as necessary to perform vyashti srushti) and tells him “you create the great dhEvas, rishis et al who have learned their suitably great actions”. emperumAn who is beyond the reach of the intelligence of such great persons, who measured all directions (which indicate all worlds) with his tender divine feet, who is having motherly affection towards all entities – such emperumAn‘s qualities are so enjoyable. The essence is – Just like his supremacy, his simplicity (of touching everyone with his lotus feet etc) is also unbounded.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyOnigaLAy …* – Persons having distinct birth. When it comes to srushti (creation) etc., which are their responsibilities, these dhEvathAs, rishis et al  are so intelligent that in whatever they were taught by emperumAn, they will not have any doubt and will not go back to emperumAn for clarification again. These include – saptha rishis (the seven primary sages), dhasa prajApathis (the ten progenitors), EkAdhasa rudhras (the eleven rudhras), dhvAdhasa Adhithyas (the twelve sons of adhithi – the main dhEvas), astha vasus (the eight dhEvathAs who assist indhra) et al. bhagavAn creates brahmA, imparts him the vEdhas and orders him to engage in vyashti srushti (variegated creation). As explained in svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“, emperumAn imparts vEdham unto brahmA initially. brahmA is so complete that, after learning once, he would never return to bhagavAn for any clarification and would function perfectly.
+- *sEyOn ellA aRivukkum* – bhagavAn is beyond comprehension for even brahmA who is born directly from him and learned vEdham directly from him (what to speak of others who were created by brahmA?).
+- *thisaigaL ellAm thiruvadiyAl thAyOn* – Though he is beyond the reach of the most intelligent beings, when he desires to reveal himself, he effortlessly does it. He measured the bhUmi (earth) which has different directions with his divine feet. AzhwAr is being amazed at bhagavAn‘s gesture since he touched the forests, water bodies etc with his lotus feet which  are so tender that even his divine consorts would touch them as if they were touching a flower.
+- *ellA evvuyirkkum thAyOn* – Why did he touch everyone without discrimination based on their quality etc? That is because he has motherly affection towards all beings.
+- *thAn Or uruvanE* – In the first two lines AzhwAr enjoyed bhagavAn‘s ultimate supremacy and in the next two lines AzhwAr enjoyed bhagavAn’s ultimate simplicity – in both cases AzhwAr becomes amazed. AzhwAr who was walking away fast from emperumAn slows down a bit thinking about his simplicity.
+</details>
 </details>
 </details>

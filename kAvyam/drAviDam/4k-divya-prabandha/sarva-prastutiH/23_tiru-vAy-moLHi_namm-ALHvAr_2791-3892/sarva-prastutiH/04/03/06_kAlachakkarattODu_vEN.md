@@ -1,7 +1,6 @@
 +++
 title = "०६ कालचक्करत्तॊडु वॆण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५० - ०६</summary>
 
 काल सक्क रत्तोडु वॆण्सङ् गम्गै येन्दिऩाय्,  
@@ -14,7 +13,7 @@ title = "०६ कालचक्करत्तॊडु वॆण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 काल-चक्रेण साकं शुभ्रं [[शंखं|शङ्खं]] हस्ते धृतवान् असि भूमिं सर्वां निगीर्योद्गीर्णवन् नारायण इत्य् एवम् । आक्रन्दनं कृत्वा अहम् आह्वयामि चेद् अपि किञ्चित-प्रसङ्गेनापि नागच्छसि चेद् अपि, भूषणं भवेतां मन्-मस्तकस्य त्वत्-[[कम- लसदृश|कमल-सदृश]]-शब्दायमान-चरणौ ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ as an ornament on my head:
 कालस्वरूपवाद चक्रायुधवन्नू, धवळशङ्खवन्नू सुन्दरवाद कैगळल्लि धरिसिरुववने, ऎल्ला लोकगळन्नू ऒट्टागि कबळिसि हॊरहाकुवन्थ श्रीमन्नारायणने, ऎन्दु हलवारु सल बहुकाल निन्नन्नु नानु कूगि करॆदरू नीनु स्वल्पवू बारॆयादरू सह, निन्न सुन्दरवाद कमुदहागिरुव सद्दु माडुव वीरकाल्गडगगळे नन्न नडुनॆत्तिगॆ भूषणवादवु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चक्रेणारि-गणान्तकेन धृतवन् ! [[शङ्ख|शङ्खं]] करे पाण्डरं
 सर्वं चापि जगन् निगीर्य विसृजन् नारायणेतीत्य् अहम् ।
@@ -125,7 +124,7 @@ With the victorious anklets on, shall my head decorate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 एवं प्रणयी त्वं मां नोपसर्पसि चेदपि त्वत्-सत्तैव मम धारकादीनीत्य् आह । तवाहम् उपकार-कृन् नाभवम्, तथापि मम सत्ता तव धारकादीनि जातानि[^3_6_1] । एवम्, त्वं नागच्छसि चेदपि त्वत्-सत्तैव मम धारकादीनीत्य् आह । तत्-प्रणयित्वाभिधान-प्रकरणे, मध्ये स्वस्य प्रणयित्वं किमर्थं वदति ? इति चेत्, द्वौ चेतनौ मिथः संश्लिष्य भुञ्जाते चेत्, जायमाना रसा उभाभ्याम् एव भवेयुः । तत्र, पूर्वं सर्वत्र - तत्-प्रणयित्वम् अभिदधानः, इदानीम् - तत्-प्रणयित्वातिशयः स्वात्मानम् अपि प्रणयिनम् अकरोद् इति वक्तुम् ।
 
@@ -133,7 +132,7 @@ With the victorious anklets on, shall my head decorate.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 काल-चक्रेणेत्य् आदि - अयम् अस्याक्रन्दन-शब्दः । प्रतिपक्ष-मृत्युना श्री-सुदर्शनेन सह, श्यामस्य श्री-विग्रहस्य परभाग-भूतं धावल्य-युक्तं श्री-पाञ्चजन्यम्, कैवल्ये ऽप्य् आरातियोग्ये[^3_6_2] सुन्दरे श्री-हस्ते पुष्पम् इव धृतवान् असि । श्री-पाञ्चजन्यस्य धावल्यं यथा निरूपकम्, तथा श्री-सुदर्शनस्य प्रतिकूल-निरसनं निरूपकं भवति । "भूमिं सर्वाम्" इत्य् आदि - एतम् आभरणत्वेनाङ्गीकृत्य अलङ्कृत्य, विभूतेः क्लेशे सत्य् अजहद्-अलङ्कारो न तिष्ठति, किन्त्व् आपत्-सखो भवति ।
 
@@ -147,7 +146,7 @@ With the victorious anklets on, shall my head decorate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — परम प्रेमास्पद आप यदि मेरे समीप न पधारें तो भी आप की सत्ता ही मेरे निमित्त, धारक पोषक और भोग्य बन गये हैं । अथवा, यद्यपि में, आप का कोई उपकार न कर सका, फिर भी मेरी सत्ता ही आप के लिये धारक आदि बन गई है; यह भाव, प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -210,5 +209,93 @@ With the victorious anklets on, shall my head decorate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the pieceding songs of this decad, the Lord’s love for the Āḻvār was expatiated on, and now, the Āḻvār’s reciprocal love for the Lord is being talked about. The Āḻvār avers that, even if the Lord studiously kept Himself away without responding to the repeated calls from him, His feet shall always adorn his head. It might be asked how the Lord’s feet could adorn the Āḻvār’s head, even when He is away. The Āḻvār subsists only on the sweet contemplation of the Lord’s feet and when he says, as above, he is only dwelling in his thoughts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – AzhwAr says “Oh emperumAn who has such love towards me! even if you don’t unite with me, your existence itself is my sustenance etc”. Why is AzhwAr now talking about his own love towards emperumAn \[as this decad is about emperumAn’s love towards AzhwAr\]? It is to indicate that the great love of emperumAn towards AzhwAr, caught on to AzhwAr and made AzhwAr also reciprocate such love towards emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr says “even if you, who has such love towards me, do not come to me, your existence only is my sustenance etc”. AzhwAr says “Though I did not help you, just as my existence is your sustenance etc, even if you don’t come, your existence is my sustenance etc”. While, AzhwAr is talking about emperumAn‘s love, why did he mention about his own love here? When two people unite and enjoy, the joy which is derived is common for both; in this, previously AzhwAr spoke about emperumAn’s love; now, he is saying that emperumAn’s overflowing love made him to manifest such love towards emperumAn as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAlan – having the nature of becoming kAla (the destroyer) (to destroy the enemies)  
+chakkaraththodu – with thiruvAzhi (divine chakra, disc)  
+veL sangu – SrI pAnchajanya conch which has (contrasting) white colour  
+am – beautiful (adding grace to them)  
+kai – in the divine hand  
+EndhinAy – one who held
+
+(while having the tools for protection in this manner)  
+gyAlam – for the world (which is protected)
+
+(when faced with danger, to avoid it being consumed by the deluge)  
+muRRum – without a trace  
+uNdu – placing it in his stomach and protecting it  
+umizhndha – (after the deluge) spitting it out to let it see the outside  
+nArAyaNanE – Oh nArAyaNa (who has natural relationship)!  
+enRu enRu – saying these aspects repeatedly  
+Olamittu – crying out  
+nAn – I (who is not worthy of your arrival)  
+azhaiththAl – even if I called  
+onRum – without any indication (of your arrival, as said in periya thiruvanthAdhi 8 “*arugum suvadum therivuNarOm*” (we don’t have the ability to approach you or know the means to approach you))  
+vArAy Agilum – even if you don’t arrive  
+en sennikku – for my head (for me who cannot sustain without you)  
+un – your (the master)  
+kamalam anna – infinitely enjoyable like a lotus flower  
+kurai – making sounds of bravery (which highlight the protection for your devotees)  
+kazhal – divine feet  
+kOlam Am – shining radiantly as decoration.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I said “Oh nArAyaNa who is holding in the beautiful divine hands, the thiruvAzhi which is having the nature of becoming kAla (the destroyer) and SrI pAnchajanya conch which has (contrasting) white colour, and who places the world in your stomach, protecting it and then spitting it out to let it see the outside!” repeatedly, cried out and I called you, and if you don’t arrive or don’t show any indication of your arrival, your infinitely enjoyable lotus flower like divine feet which make sounds of bravery are the shining radiant decoration for my head.
+
+AzhwAr indicates “Love at your divine feet is that which sustains me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAla chakkaram* … – This is how AzhwAr calls out. Oh one who gently holds \[like holding a flower\] the divine chakra which is an enemy for the opponents and white Sanka which is a contrast for your dark complexion, in your beautiful hand, which should be checked for evil-eyes even when there is nothing on them \[what to speak, when the conch and disc are present in them?\]! Like pristine whiteness is the identity for pAnchajanya, destroying the enemies is the identity for thiruvAzhi (sudharSana chakra).
+- *gyAla muRRum …* – When he is decorated with these weapons as ornaments, instead of remaining indifferent when his vibhUthi (belongings) is suffering, he would help when needed. During total deluge, he would place the world in his stomach and protect it, and when the deluge is over, he would let it out – in this manner he will completely protect all.
+- *nArAyaNanE* – Protecting fully in this manner, and the protected ones not having to feel “He protected me, how am I going to payback?”, he is naturally related. One does not feel “My mother cared for me when I was in her stomach, what can I do for her in return?” – that is due to natural relationship; emperumAn is also similar to mother as said in periya thirumozhi 11.6.6 “*thAy irukkum vaNNam ummaith than vayiRRiruththi uyyak koNdavan*” (Like a mother, he kept you \[all\] in his stomach and protected you).
+- *enRu enRu* – Speaking about the combination of the divine hand and the AzhwArs (weapons, Sanka and chakra, who are indicated as SangaththAzhwAr and chakkaraththAzhwAr), his protection as required at specific times, the natural relationship even if such beauty and helping tendency was there. By repetition, AzhwAr‘s individual engagement in each aspect is highlighted.
+- *Olamittu nAn azhaiththAl* – When I who is powerless, call out for you. When I call out in high pitch so that you hear my cry and are shaken so much that you have to come, even when you are in paramapadham.
+- *OnRum vArAy Agilum* – As said in mahAbhAratham udhyOga parvam “… *kuSasthalE nivasathi sa cha prAtharihaishyathi*” (Oh vidhura! krishNa who came from upaplAvya, is now staying in kuSasthalam. In the morning, he will arrive here), even if there is no scope for “he had left from his abode and have arrived here”. “*nAmagrAhancha nAthasya SIthala: kAhaLadhvani:*” (The trumpet sound which resembles the name of krishNa, will have a cooling effect).
+- *kOlamAm en sennikku* – For my head which considers as said in SrI rAmAyaNam ayOdhyA kANdam 98.8 “*yAvanna SaraNau bhrAthu: pArthivavyanjanAnvithau \| SirasA dhArayishyAmi  na mE SAnthirbhavishyathi \|\|*” (Until I behold the divine feet of my brother SrI rAma who has all qualities of being a king, I will not have peace), \[your divine feet as\] decoration.
+- *un kamalam anna* – As people would desire to wear fresh flowers \[AzhwAr is desiring the lotus like divine feet of emperumAn\].
+- *kurai kazhalE* – kurai can mean vastness, which indicates enjoyable nature of the divine feet; it can also mean the sound of ornaments \[decorating the feet\]. Why is AzhwAr saying “*vArAyAgilum kOlamAm*” (even if you don’t come, your divine feet are my decoration)? AzhwAr says “You should not avoid coming here. But if that happened \[you did not arrive\], this is my thinking”. AzhwAr is saying “you have pushed me to such a state \[of deep attachment towards you\]”. Naturally, AzhwAr would say “*ninnalAl ilEn kAN*” (I won’t exist without you).
+</details>
 </details>
 </details>

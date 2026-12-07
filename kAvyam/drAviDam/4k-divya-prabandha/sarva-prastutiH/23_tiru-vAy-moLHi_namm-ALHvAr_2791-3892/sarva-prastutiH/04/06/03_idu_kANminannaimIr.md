@@ -1,7 +1,6 @@
 +++
 title = "०३ इदु काण्मिनन्नैमीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८० - ०३</summary>
 
 इदुगाण्मिऩ् अऩ्ऩैमीर्। इक्कट्टु  
@@ -18,7 +17,7 @@ title = "०३ इदु काण्मिनन्नैमीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 इदं पश्यत मातरः ! एतच्-छाकुनिका-वचो ऽवलम्ब्य यूयम्, [[यत्किचित्|यत्किञ्चित्]] कृत्वा [[तत्त्रकं|तत्रकं]] मद्यं [[मासं|मांसं]] च न कल्पयत । मधु-पूर्ण-तुलसीक-किरीटस्य मायिन उपकारकस्य चरणयोर् मङ्गलाशासने कृते, तदेवानया प्राप्तस्य रोगस्य दुर्लभम् औषधं भवेत् ।  
 ॥ ३ ॥
@@ -41,7 +40,7 @@ that will be the best remedy for her sickness:’”
 इदन्नु कण्डुकॊळ्ळि, तायन्दिरे, ई कॊरवञ्जियु हेळिद मातिनन्तॆ नीवु एनन्नादरू माडि, अल्लि अपरूपवाद मद्यवन्नू मांसवन्नू पूजॆगागि इरिसबेडिरि. जेनु तुम्बिरुव तुलसिय हारवन्नु किरीटदल्लि मुडिदिरुव आश्चर्यकारियाद सर्वेश्वरन तिरुवडिगळन्नु स्तुतिसिदरॆ, अदेये ई अतिशयवाद यातनॆगू अपरूपवाद ऒन्दु औषधियागुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एतत् पश्यत मातरो ऽनुपदम् एतच्-[[छाकु निवया|??]] गिरा
 कृत्वा तत्र किम् अप्य् असङ्गत-सुरा-मांसादि [[नासिश्वत|नासिञ्चत]] ।
@@ -141,13 +140,13 @@ It will be for this young lady’s unique malady.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 अयुक्तान् अकृत्वा तच्चरणौ स्तुवत, तदेवास्या रोगस्य [[भेषज- मित्याह|भेषजम् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 इदं पश्यत मातरः - उदराद् उत्पन्ना इत्य् एतावतोक्तं हितं न श्रोतव्यं किम् ? नियामिका इत्य् एतावद् एव किम् अपेक्षितम् ? उदराद् उत्पन्नैर् अप्य् उक्ता वार्ता समीचीना चेन् न स्वीकर्तव्या किम् ? "लक्ष्मीनाथं गायति श्रुत्वा वर्धनेन फलं प्राप्तवती आगच्छेति मुग्ध-शुकम् अञ्जलिं कृत्वा ननाम" (ति॰ चं॰ वि॰ १०५) युष्मास्वेका खलु । तत् तिष्ठतु, "पुत्रका इति होवाच" (रा॰ सुं॰ ६६.१५) नास्ति किम् ? यः कश्चन वदतु वार्ता समीचीना चेत् स्वीकर्तव्या न किम् ? एतच्-छाकुनिका-दर्शने ऽपि क्रूररूपा । वचो ऽवलम्ब्य - [[श्रोत्रकटुकोर्तयः|श्रोत्रकटूक्तयः]] । [[एतच्छाकुनिकावचोड- वलम्ब्य|एतच्-छाकुनिका-वचो ऽवलम्ब्य]] - परिहारं वदत्या अस्याः प्रकारम् अपश्यत किल, अस्या वार्ताम् अशृणुत, इयम् एव आद्रीयते । मद्-उक्ता वार्ता अनयोक्ता चेच् छ्रोतव्या स्यात्, अनयोक्तां वार्ताम् अहम् अवदं चेद् अहम् अपि त्याज्या स्याम्, एतादृशं खलु वार्ताया दौष्ट्यम् । यूयम् - "पिशाची-स्तन-विषं भोज्यतया भक्षितवतो रूपेण नाम विना न पश्येन् नेत्रम्, न शृणुयाच् छ्रोत्रम्[^6_3_3] इति" स्थितियोग्या यूयम् । नास्तिका बौद्धार्हतादयो ऽपि "पर-हिंसा नोचिता, मद्यं नोचितम्" इति वदन्ति खलु; तन्-मार्गेण स्वीकर्तारः किं वयम्, "न हिंस्यात् सर्वा भूतानि" इतिवत् [[वैधहसाऽपि|वैधहिंसा ऽपि]] न स्वीकार्या किम् ? एतच्-छाकुनिकेत्य्-आदि - "ज्ञानिनस् तत्त्व-दर्शिनः" (स॰ ७.३१) इत्य् उक्ताः खलु भवतीनाम् उपदेष्टारः । यत्-किञ्चित् कृत्वा - तद् अप्य् उचितं स्यात् यदि युष्माकम् आचारस्यानुरूपं भवेत् । यत्-किञ्चित् - असङ्गतानि कृत्वा । "अननुष्ठितानि न कुर्मः" (तिरुप्पावै २) "पूर्वैः कृतान्य् अपेक्षितानीति" (तिरुप्पा॰ २६) खलु युष्माकं निष्ठा । तत्रैकम् इत्य्-आदि - निषिद्ध-द्रव्यैर् वैष्णव-गृहं न दूषयत । तत्रेति - मुखं परिवृत्य वदति । तर्हि जह्याम, परिहारं वद । मधु-पूर्णेत्य्-आदि - "परिमल-मधु-युक्त-कुसुम-शीतल-तुलसीति वदतीति" (स॰ २१४१६) युष्माभिरुक्तं खल्व् अहम् अशृणवम् । श्री-केश-स्पर्शेन मधु-स्यन्दि-श्री-[[तुलसीक किरीटस्य|तुलसी-किरीटस्य]], [[सौन्दर्यशोलादिभिराश्चर्यभूतस्य|सौन्दर्य-शीलादिभिर् आश्चर्य-भूतस्य]] तत्-सौन्दर्यादीन्य् आश्रितार्थानि कुर्वत उपकारकस्य चरणयोर् मङ्गलाशासने कृते । एताः श्री-नामानि वदन्ति मङ्गलाशासन-मुखेन, "[[रक्तिमतवर्जु|रक्तिम-तव-वपुर्]] चरण-कान्तेः श्री-रक्षेति" (तिरुप्प॰ १) हि मङ्गलाशासनं कुर्वन्ति । "मत्स्य-सदृश-कान्तिमन्-नेत्रं स्वपिति" निद्रां विना स्थातुम् अशक्तं मुग्धं सुकुमार-नेत्रं निद्राति । मम वर्णः [[P103]] पूर्व-पूर्व-वद् भवति । एतद् उक्तं भवति - संश्लेषात् पूर्व-वद् भवति । संश्लेषो नाम - अवसादस्योपक्रम-करणं किल । कुत्रचिद् विषये वैलक्षण्यानभिज्ञा निरपेक्षाः किल । नेत्रयोर् निद्रा, वर्णस्य पूर्व-वद् भवनं च किं कृतम् ? इति चेत्, अधिक-कीर्ति-भक्तार्पित-स्पृहणीय-तुलसी-वासनां भ्रमर आदायागत्य धमति चेत् = [[अनन्यप्रयोजनंः|अनन्यप्रयोजनाः]] श्रीवैष्णवैः समर्पितायास् तुलस्याः परिमलं भ्रमर आदायागत्य धमति चेत् । एवं [[यताश्वभिहितवति|यताव् एवम् अभिहितवति]], "तुलसी-परिमलम् इति नालं किम् ? 'अधिक-कीर्ति-भक्ते'त्य् अस्य विशेषणस्य को वा ऽभिप्रायः ?" इत्य् अहम् अपृच्छम् (प्रथमतिरु॰ अ॰); "इयम् अवसीदति तस्य मङ्गलाशासनकृतो न सन्ती" ति, "तत्रानन्य-प्रयोजनाः कैंकर्यं कुर्वन्ती" त्य् अभिहिते निद्रा-शून्यं नेत्रं निद्राति, पूर्व-वर्णश् चागच्छेद् इत्य् अवोचत् (गो॰ ४.३४) । तदेव प्राप्यं भोग्यं च तदेव । अनया प्राप्तस्य रोगस्य दुर्लभम् औषधं भवेत् - अस्याः पृष्ठ-भागे निस्सृतस्य रोगस्य प्राप्तुं दुर्लभम् औषधं भवेत् । पश्चिम-पवन-सम्बन्धे सति परिहारो भवेत् ॥ ३ ॥
 
@@ -156,7 +155,7 @@ It will be for this young lady’s unique malady.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आप लोग, अनुचित उपचार छोड़कर भगवच्चरणारविन्दों का स्तवन करो, वही इस नायिका के रोग की औषधि है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -218,5 +217,100 @@ It will be for this young lady’s unique malady.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mate appeals to the good sense of the elderly ladies, not to be led astray by the queer nostrums of the gipsy, the votary of a deity of a very low order, and defile the sacred precincts of Parāṅkuśa Nāyakī with such unsavoury things like meat and liquor, totally repugnant to her breeding. She also stresses the importance of singing the Lord’s praise, as a sure and certain remedy for curing the Nāyakī of her malady, induced by the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram, parAnkuSa nAyaki‘s friend says “Instead of doing unsuitable acts, just praise emperumAn‘s divine feet; by doing that, her sorrows will go away”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki‘s friend says “Instead of pleasing other dhEvathAs with the forbidden alcohol and meat, if you praise the infinitely enjoyable emperumAn’s divine feet, that itself will be the medicine and enjoyable aspect for her disease”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – Oh mother!
+
+(Due to considering yourself superior, having given birth to parAnkuSa nAyaki and raised her, instead of ignoring my suggestion)  
+idhu – doing the remedy (I suggested)  
+kANmin – see (the results for yourself);  
+i – this lowly  
+kattuvichchi – psychic reader’s  
+sol – (inferior) words  
+koNdu – accepting them  
+nIr – instead of seeing your own nature  
+edhuvAnum – any act (for the appeasement of the dhEvathAs who are to be rejected)  
+seydhu – engaging in  
+angu – there  
+Or – a (forbidden)  
+kaLLum – alcohol  
+iRaichchiyum – meat  
+thUvEnmin – do not offer them;
+
+(so, what is the remedy? as said in “*pAlumAy marundhumAy*” (milk being the medicine and enjoyable drink))  
+madhuvAr – with flowing honey  
+thuzhAy – decorated with thiruththuzhAy (thuLasi)  
+mudi – having divine crown  
+mAyam – amazing qualities and activities  
+pirAn – The great benefactor who lets those who desire for him, to enjoy him  
+kazhal – for the divine feet  
+vAzhthinAl – if mangaLASAsanams (well-wishing praises) are done  
+adhuvE – not only such praising is befitting your true nature  
+ivaL uRRa – she is affected with  
+nOykku – for the disease  
+aru – difficult to attain  
+marundhumAgum – be the medicine as well as the enjoyable aspect, and be the relief for you who are suffering seeing her disease.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mother! By doing the remedy (I suggested), see (the results for yourself); accepting this lowly psychic reader’s words, instead of seeing your own nature, there, do not engage in any act (for the appeasement of the dhEvathAs who are to be rejected) and do not offer the dhEvathAs any forbidden things such as alcohol and meat; emperumAn who is having divine crown which is decorated with thiruththuzhAy (thuLasi) with flowing honey, is the great benefactor who lets those who desire for him, to enjoy him; if mangaLASAsanams are done for such emperumAn’s divine feet, not only would such praising be befitting your true nature; it would also be the medicine as well as the enjoyable aspect, and be the relief for you who are suffering seeing the disease she is affected with.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idhu kANmin annaimIr* – Just because we are born to you, that does not warranty that you should not listen to our advice. Do you want some one older/superior to give advice? Even if it is one’s own child, if the advice is good, one should accept it. As said in thirunedunthANdagam 14 “*thirumAlaip pAdak kEttu ‘vaLarththadhanAl payan peRREn varuga’ enRu madakkiLiyaik kai kUppi vaNanginALE*” (On hearing my daughter sing about SrIman nArAyaNa, I said “I feel accomplished having raised you, come here” and saluted her who was like a humble parrot), don’t you belong to the group of those \[AzhwArs\] who saluted their own children? \[Not only in your AzhwArs group, even among rishis, this is seen\] Further, isn’t it said “*puthrakA ithihOvAcha*” “Did they not say ‘Oh children!’ \[When brahmA condemned pidhira et al, they went to SukrAchArya, and he welcomed them all\]?” – Whoever may have said it, if the advice is good, should we not accept it?
+- *ik kattuvichchi* – thiruchchandha viruththam 64 “*kANilum uruppolAr*” (not even qualified to be seen).
+- *sol koNdu* – thiruchchandha viruththam 64 “*sevikkinAdha kIrththiyAr*” (unpleasant to hear about).
+- *ik kattuvichchi sol koNdu* – This psychic reader who is suggesting you the remedy – you have seen her form and you have heard her speech, are you accepting her? Even if she says the same words as I, are they acceptable? And, if I say the same words she uttered, I should be given up – such is the evil nature of her words.
+- *nIr* –  You who remain as said in mudhal thiruvanthAdhi 11 “*pEy mulai nanjUNAga uNdAn uruvodu pEr allAl kANA kaN kELA sevi*” (emperumAn who consumed the poison from the demoniac pUthanA’s breast – my eyes will not see any form other than his, my ears will not hear any name other than his). Even baudhdhas, Arhathas (jainas) would say “we should not hurt others; alcohol is forbidden”; are we going to accept these teachings? \[If we are to follow the aforementioned teachings\] while it is said in “*nahimsAth sarvabhUthAni*” (no creature should be hurt), vEdham also ordains certain sacrifices etc – should we not pursue such sacrifices following these others’ teachings?
+- *ikkattuvichchi …* – As said in SrI bhagavath gIthA 4.33 “*gyAninas thathvadharSina:*” (those gyAnis who have realized the knowledge about self), should you not be instructed by such great gyAnis?
+- *edhuvAnum seydhu* – Only those activities which match your practice. Another explanation – Doing any activity. Your nishtai (faith/stature) is as explained in thiruppAvai 2 “*seyyAdhana seyyOm*” (Will not do what is not done by our elders) and in thiruppAvai 26 “*mElaiyAr seyvanagaL*” (as done by the elders).
+- *angu Or* … – Do not spoil this vaishNava residence with forbidden items. She is saying “angu” (there), turning her face away from there \[not wanting to see those items\].
+
+Alright, we will stop. Why don’t you give us the remedy?
+
+- *madhuvAr* … – I have heard in thiruvAimozhi 2.4.9 “*virai mattalar thaN thuzhAy*” (fresh thuLasi with well spread fragrance and honey) from you only. \[Full meaning of the sentence\] Due to coming in contact with the divine hair of emperumAn, thiruththuzhAy is having overflowing honey; such honey laden thuLasi is decorating his divine crown; he is being an amazing personality due to such saundharyam (beauty), Seelam (simplicity) etc; the benefactor, who is manifesting such qualities for his devotees; if we praised such emperumAn’s divine feet. They \[AzhwArs\] recite the divine names through mangaLASAsanam \[Thus, we can understand that thirunAma sankIrthanam is thus contained in dhivya prabandham recital itself\]. They praise him saying as in thiruppallANdu 1 “*un sEvadi sevvi thirukkAppu*” (let the reddish fresh beauty of your divine feet be protected). periya thirumozhi 11.1.9 is explained here. “*keNdaiyoN kaNum thyilum*” – The young tender eyes will sleep, unable to do anything other than sleeping. “*enniRam paNdu paNdu pOl okkum*” – that is, my bodily complexion will resemble that of the time before our union \[*paNdu paNdu* – First paNdu indicates the time before separation, and second paNdu indicates the time even before that, when she was a child without any of these awareness, with normal complexion\]. Union always leads to unbearable separation. When a person does not know about something, one would be free from desire for that thing \[But once it is acquired, it makes one desire for it repeatedly\]. What makes her sleep and get back to previous bodily complexion? “*mikkasIr thoNdar itta pUndhaLavin vAsamE vaNdu koNdu vandhu UdhumAgilE*” – When the bumble bee brings and softly blows the fragrance of the thuLasi that was offered by SrIvaishNavas who are ananya prayOjanas (exclusively serving for emperumAn‘s happiness). When nanjIyar mercifully explained this pAsuram in this manner, I (nampiLLai) asked “Is saying ‘*thuLavin vAsam*‘ (the fragrance of thuLasi) not sufficient? What is the need for the adjective ‘*mikka sIrth thoNdar*‘ (SrIvaishNavas who are ananya prayOjanas)?”. nanjIyar mercifully replied “She is grieving due to thinking that there is no one to care for him; but if she knows that there are ananya prayOjanas who are serving there, even those sleepless eyes \[feeling relieved\] will start sleeping and she will regain her previous bodily complexion”.
+- *adhuvE* – this is the aptly enjoyable aspect as well.
+- *ivaL uRRa nOykkum aru marundhAgum* – It is the rare medicine too for her disease. Just by bringing it closer, she will be cured.
+</details>
 </details>
 </details>

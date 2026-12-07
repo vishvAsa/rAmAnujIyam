@@ -1,7 +1,6 @@
 +++
 title = "११ पाडुशाराविनै पऱ्ऱरवेण्डुवीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८२ - ११</summary>
 
 पाडुशाराविनै पऱ्ऱरवेण्डुवीर्\!  
@@ -14,7 +13,7 @@ title = "११ पाडुशाराविनै पऱ्ऱरवेण्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[अस्वनिकटाश्रयणं|अस्मन्-निकटाश्रयणं]] पापानां सङ्ग-निवृत्तिम् अपेक्षमाणाः, [[गृहद- र्ध्य वत्कुरुकापुरीशठकोपोक्ते|गृह-दार्ढ्यवत्-कुरुकापुरी-शठकोपोक्ते]] । गान-रूप-द्राविड-सहस्रे एतद्-दशकम्, गीत्वा नतित्वा प्रणमत तस्य चरणौ ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ Pattām Pathu
 जनरे\! भगवद्भक्तरे, शरीरक्कॆ दुःखवो, कष्टवो इल्लदन्तॆ हगुरवाद उपायदिन्द निम्म कर्मगळॊडनिरुव, सम्बन्धम निम्मन्नु बिट्टु शाश्वतवागि होगुवन्तॆ हम्बलिसुविरादरॆ, तिरुक्कुरुहूर् ऎम्ब ऎत्तरदमनॆगळिरुव ऊरिनल्लि नॆलॆसिरुव शडगोपरुहाडिद साविर पद्य गळल्लि ई हत्तुपद्यगळन्नु हाडि, अदरिन्द सन्तोषपट्टु, कुणिदुनर्तिसि, स्वामिय पादगळिगॆ प्रीति यिन्द (भक्तियिन्द) नमस्करिसिरि, हीगॆ माडिदरॆ निमगॆ मोक्षवन्नु हॊन्दलु इरुव ऎल्ला तडॆगळू होगुमम. स्वामियन्नु आग नीम परिपूर्णवागि अनुभविसबहुदु.” ऎन्दु फलश्रुति हाडुत्तारॆ. आऴ्वाररु. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 सर्व-श्रेष्ठ्यात् स्वकीयैर् अपि जगद्-अवनाद् अण्ड-षण्डाधिपत्यान्
@@ -117,20 +116,20 @@ Of Kurukūr, with castles tall and the Lord’s holy feet attain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, प्रतिबन्धकानां सवासन-निवृत्तिर् अपेक्षिता चेत्, एतद्-दशकं प्रीति-पूर्वकं वदन्तस् तस्य श्री-चरणाव् आश्रयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[P521]]
 अस्वनिकटाश्रयणं पापानां संग-निवृत्तिम अपेक्षमाणाः - पापानि युष्माकं समीपे यथा नागच्छेयुस् तथा स-वासनं निवर्तनीयानीति निष्ठथ चेत् । गृह-दैर्ध्येत्यादि — नित्य-गृह-विशिष्ट-श्रीनगरी-स्वामिना श्री-सूरिणोक्ते । आप्तोपदेश-रूपत्वात्, तिरुवायमोलि-प्रबन्धे उत्पन्ने ऽर्थवादो नास्ति । गान-रूपेत्यादि - अनाप्तैर् अभिहितत्वे ऽपि त्यागायोग्यता-प्रयोजक-भोग्यता-विशिष्टम् एतद् दशकम् । पुष्पं परिमलेन सह यथा विकसेत्, तथा स्वरेण सह गीतम् । गीत्वा नर्तित्वा प्रणमत तस्य चरणौ - प्रीति-पूर्वकं गीत्वा, स्थित-स्थले स्थितिम् अकृत्वा [[नतित्वा|नर्तित्वा]] प्रीति-प्रेरिताः सन्तस् तस्य श्री-चरणयोर् निपतत । इदं किल यूयं पिबतेति मया [[मयोक्त|मयोक्तं]] निम्ब-स्वरस-नीरम् । मधु-स्यन्दि-विकस्वर-श्री-पादौ किलाश्रयतेति वदामि ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 इति श्रीमद्-भगवद्विषये षट्-त्रिंशत्-सहस्रात्मके श्री-सहस्र-गीति-व्याख्याने श्री-कृष्ण-पाद-सूरिभिर् मणि-प्रवाल-विरचिते गोवर्धन-श्रीरङ्ग-देशिक-सूरिभिः संस्कृतानुवादिते नवम-शतकम् समाप्तम् ॥ ६ ॥
 
@@ -154,7 +153,7 @@ Of Kurukūr, with castles tall and the Lord’s holy feet attain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — [[उपसहार|उपसंहार]] में यह बता रहे हैं कि आप लोग अपने समस्त प्रतिबन्धकों की वासना सहित यदि निवृत्ति चाहते हो तो इस दशक का सप्रेम पाठ करते हुए भगवान् के श्रीचरणों का आश्रय लो ।
 
@@ -282,5 +281,126 @@ Of Kurukūr, with castles tall and the Lord’s holy feet attain.
 (9-9): It is evening when the cool, southerly breeze wafts the sweet fragrance of the jasmine, in full bloom and the lovely Moon is up in the sky. And then, there is the roaring of the sea, the tuneful cooing of the warbling birds, the distant sound of the bugle and a host of other things, which make that part of the day highly delectable. But all these normal instruments of happiness affect the frustrated Āḻvār adversely, as he could not gain access to Tirunāvāy, much as he longed for. And so, *in the ninth decad*, the Āḻvār experiences the pangs of separation, undergone by the Gopīs (Shepherd damsels), during those evenings, when Kṛṣṇa was a little late in returning home after tending the grazing cattle, by day. On certain evenings, Kṛṣṇa would retum at the head of the cattle, sounding the bugle, while, on other days, he would allow the cattle to go ahead and then walk behind them. Even that little prolongation of Kṛṣṇa’s absence, in the latter case, upset the Gopīs who suffered the anguish of an age. The Āḻvār is found, in this decad, experiencing singly all those pangs of Gopīs in the above context;
 
 (9-10): Seeing the Āḻvār in dire distress, the Lord placated him by saying that He has come all the way from Heaven to near-by Tirukkaṇṇa-puram only for his sake and that He will surely accomplish his desire, at the end of his current span of life. Thus placated, the Āḻvār gives vent to his joy, *in the concluding decad oj this centum*. With his characteristic compassion for the sorrowing mankind, sunk deep in the ocean of Saṃsāra, he preaches unto them the path of loving surrender to the Lord who is easily accessible to one and all at the holy Tirukkaṇṇapuram, bent upon retrieving the votaries and assures them that even the mere mention of the name of that holy centre shall rid them of all, their sins and miseries.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “You who are all interested in eliminating all your hurdles, recite this decad with love and surrender unto him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vinai – all worldly sorrows  
+pAdu sArA – not in your proximity  
+paRRu aRa vENduvIr – if you desire to get rid of them  
+mAdam – mansions  
+nIdu – tall  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoken by  
+pAdalAna – in musical form  
+thamizh – in dhrAvida (thamizh) language  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad too  
+pAdi – singing due to the joy  
+Adi – dancing due to the bliss  
+avan thALgaL – the divine feet of sarvESvaran who is easily approachable  
+paNimin – try to worship and enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which has tall mansions, mercifully spoke thousand pAsurams; if you desire to get rid of all worldly sorrows and not have them in your proximity, due to joy, sing this decad too which is among those thousand pAsurams, which is in musical form and in dhrAvida language. Dance due to the bliss, try to worship the divine feet of sarvESvaran who is easily approachable, and enjoy them. Implies that as one enjoys bhagavAn through this decad, one’s sorrows will be eliminated without a trace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAdu sArA vinai paRRu aRa vENduvIr* – If you desire to have all the sorrows eliminated from your proximity completely without a trace.
+- *mAda nIdu …* – Mercifully spoken by AzhwAr who is the leader of thirunagari which is having eternal mansions. Since this is the advice of trustworthy person, there is no arthavAdham (exaggeration) in what is explained in thiruvAimozhi.
+- *pAdal …* – This decad is so enjoyable, even if an untrustworthy person tells this. As a flower blossoms with fragrance, this decad is sung with music.
+- *pAdi Adip paNimin avan thALgaLE* – Sing with joy, dance being unable to stay firm, being triggered by love, bow at his divine feet. This is the neem drink which I am asking you to drink! AzhwAr is asking us to reach his divine feet which is said in thiruvAimozhi 1-5-8 “*thEnE malarum thiruppAdham*” (the divine feet from which honey will drip),
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “You who are all interested in eliminating all your hurdles, recite this decad with love and surrender unto him”.
+
+*pAdu sArA vinai paRRaRa vENduvIr!*  
+*mAda nIdu kurugUrch chatakOpan sol*  
+*pAdalAna thamizh AyiraththuL ippaththum*  
+*pAdi Adip paNimin avan thALgaLE*
+
+nammAzhwAr, the leader of AzhwArthirunagari which has tall mansions, mercifully spoke thousand pAsurams; if you desire to get rid of all worldly sorrows and not have them in your proximity, due to joy, sing this decad too which is among those thousand pAsurams, which are in musical form and in dhrAvida language. Dance due to the bliss, try to worship the divine feet of sarvESvaran who is easily approachable, and enjoy them. Implies that as one enjoys bhagavAn through this decad, one’s sorrows will be eliminated without a trace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴिक्कुप् पलमाग पगवदऩुबवत्तै अरुळिच्चॆय्गिऱार्।
+
+*पाडु सारा विऩै पऱ्ऱऱ वेण्डुवीर्!*  
+*माड नीडु कुरुगूर्च् चडगोबऩ् सॊल्*  
+*पाडलाऩ तमिऴ् आयिरत्तुळ् इप्पत्तुम्*  
+*पाडि आडिप् पणिमिऩ् अवऩ् ताळ्गळे*
+
+संसारत्तिल् इरुक्कुम् ऎल्ला तुक्कङ्गळुम् उङ्गळ् अरुगिल् इल्लादवाऱु मुऴुवदुमाग नीङ्गवेण्डियिरुन्दीर्गळागिल्, माडङ्गळ् उयर्न्द तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्ददाय् काऩरूबमाऩ तमिऴ् पासुरङ्गळ् आयिरत्तुळ्ळुम् इप्पत्तैयुम् अऩ्बिऩाले पाडि, आऩन्दत्ताले आडि अन्द ऎम्बॆरुमाऩिऩ् तिरुवडिगळै वणङ्गि अऩुबविक्कप् पारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हन्नॊंदनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ यारु तम्म तॊंदरॆगळन्नु निवारिसबेकॆंदु आशिसुत्तारो, ई पदिगॆयन्नु अवन मेलिन प्रेमदिंद हाडि मत्तु शरणागतियन्नु हॊंदि.”  
+  
+***पाडुशारा विनै पट्ऱऱ वेण्डुवीर्,  
+माडनीडु कुरुगूर् च्चडगोपन्, शॊल्  
+पाडलान तमिऴ् आयिरत्तुळ् इप्पत्तुम्  
+पाडि आडि , पणिमिन् अवन्‍ ताळ्‍गळे॥***  
+  
+ऎत्तरद अरमनॆगळन्नु हॊंदिरुव आळ्वार् तिरुनगरिगे नायकराद नम्माळ्वाररु करुणॆयिंद साविर पासुरगळन्नु हेळिद्दारॆ. नीवु लौकिक दुःखगळन्नु दूरमाडिकॊळ्ळबेकॆंदु आशिसिद्दरॆ, मत्तु अवुगळु मत्तॆ निम्म समीपक्कॆ बरबारदॆंदु बयसिदरॆ, आनंददिंद ई हत्तु पासुरगळन्नु, संगीतदॊंदिगॆ , द्राविड भाषॆयाद तमिऴिनल्लिरुव साविर पासुरद जॊतॆगॆ हाडि. परमानंददिंद नलिदाडि. सुलभवागि दक्कुव सर्वेश्वरन दिव्य पादगळिगॆ पूजिसि मत्तु अवुगळन्नु आनंदिसि. भगवंतनन्नु ई पदिगॆयल्लि आनंदिसुववरिगॆ, अवर कष्टगळु निश्शेषवागि निर्मूलनवागुत्तदॆ.  
+  
+नम्माळ्वार् तिरुवडिगळे शरणम्
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु- **“मी अवरोधालन्निंटिनी तॊलगिंचुकोवालनि आसक्ति उन्न वारु, ई पदिगान्नि प्रेमतो पठिंचि अतडिकि शरणागति चेयंडि” अनि आळ्वारु विवरिस्तुन्नारु.
+
+पाडु शारा विनै पऱ्ऱऱ वेंडुवीर्‌!  
+माडनीडु  कुरुगूर् च्चडगोबन्‌  शॊल्‌  
+पाडलान तमिळ् आयिरत्तुळ्‌ इप्पत्तुं  
+पाडियाडि पणिमिन्‌ अवन्‌ ताळ्गळे
+
+ऎत्तैन भवनालतो नुन्न आळ्वार्तिरुनगरिकि प्रभुवैन नम्माळ्वार्लु ऎंतो कृपतो वॆय्यि पाशुरमुलनु पाडारु; मीरु ई संसार दुःखालनु वदिलिंचुकॊनि, अवि तम दग्गरकु कूडा राकुंडा आनंदंगा उंडालनि आशिस्ते, द्रविड भाषलो संगीत रूपमुलो उन्न आ वॆय्यि पाशुरमुललो ई पदिगान्नि कूडा सेविंचंडि. परमानंदमुतो नाट्यमु चेयंडि, अति सुलभुडु सुलुवुगा चेरुकोगल सर्वेश्वरुनि दिव्य पादालनु पूजिंचडानिकि प्रयत्निंचंडि, वाटिनि अनुभविंचंडि. ई पदिगमु द्वारा भगवानुडिनि अनुभविंचिन वारिकि दुःखालु जाड लेकुंडा तॊलगिंचबडतायि.
+</details>
 </details>
 </details>

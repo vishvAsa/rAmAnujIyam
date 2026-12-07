@@ -1,7 +1,6 @@
 +++
 title = "०७ परञ्जुडरुडम्बाय् अऴुक्कूप्पदित्तवुडम्बाय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७१ - ०७</summary>
 
 परञ्जुडर् उडम्बाय्  
@@ -18,7 +17,7 @@ title = "०७ परञ्जुडरुडम्बाय् अऴुक्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 परं-ज्योतिर्-विग्रहो भूत्वा मालिन्याक्रान्त-विग्रहो भूत्वा, [[सूक्ष्मीभ याप्याविभय|सूक्ष्मीभूयाप् आविर्भूय]] च स्थित्वा कैतवानि कुर्वन् दिव्यैः । शिरोभिः सेव्यमानं तिरुविष्णगरम् आश्रित उपकारकस् तस्य, वरत्व-शालि-पादं विना नास्ति कस्यापि दृढ-शरणम् ॥ [[६|७]] ॥
 </details>
@@ -39,7 +38,7 @@ who give boons to all:
 परञ्ज्योतिस्वरूपियागियू, कॊळॆ तुम्बिद जगद्रूपद शरीरवुळ्ळवनागियू, कण्णीगॆ काणिसदवनागियू, कण्णिगॆ काणिसुववनागियू, नॆलॆनिन्तिवनागियू, वञ्चनॆगळन्नु माडिदवनागियू, मेलण लोकगळवरु तलॆब्गि नमस्करिसुवन्थ तिरुविण्णहर क्षेत्रदल्लि नॆलसिरुव स्वामिय श्रेष्ठवाद तिरुवडिगळल्लदॆ यारिगू दृढवाद शरण्यवस्तुवे \(स्थळवे\) इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वा निस्सीम-तेजो-मय-शुभतर-सद्-विग्रहो हेय-रूपी
 दृश्यो ऽदृश्यश् च तिष्ठन्न् अरिषु कृतवतः कैतवं स्वोत्तमाङ्गैः ।
@@ -111,20 +110,20 @@ He sustains all things and beings, hidden inside them as their Internal Controll
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 सर्वप्रकारेण प्रभाववताम् अपि बलवान् उपायस् तं विना नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 परं-ज्योतिर्-विग्रहो भूत्वा - शुद्ध-सत्त्व-मयासाधारण-दिव्य-मङ्गल-विग्रह-विशिष्टः । "तेजसां [[राशिमूजितम्|राशिम् मूर्जितम्]]" (वि॰ पु॰ १०६.६७) । मालिन्याक्रान्त-विग्रहो भूत्वा - गुणत्रय-वश्य-जगच्-छरीरकः । सूक्ष्मीभूयापि - अस्यान्तरात्मतया प्रविश्य स्थित्वापि, "यम् आत्मा न वेद" (बृ॰ मा॰) इत्य् उक्त-प्रकारेण तेनाविदिततया स्थित्वा अस्य सत्तां रक्षित्वापि । आविर्भूय च - "द्रष्टुम् आगच्छे"त्य् एवं [[नेत्राधरयोम्लनि|नेत्राधरयोर् म्लानिं]] प्राप्य स्थितानां दर्शनयोग्यतया रामकृष्णाद्य्-अवतारान् कृत्वापि । स्थित्वा - शतं वर्षाण्य् एकादश-सहस्राणि वर्षाणि च स्थित्वा । तत्र स्थलेषु । कैतवानि कुर्वन् - कृत्रिम-व्यापारान् कुर्वन् । ते च - अवतीर्य स्थितस्यापि स्वस्य प्रकाराणां शिशुपालादीनाम् अगोचरीकरणम्, आश्रितानां गोचरीकरणम् । दिव्यैर् इत्यादि - ब्रह्मादिभिः "शिरसः प्रयोजनं लब्धम्" इति प्रीत्या सेव्यमाने तिरुविष्णगरे स्थितस्योपकारकस्य । वरत्व-शालि-पादं विना नास्ति --- सर्वप्रकारेण निकृष्टैर् अपि सुगम्यता यथा स्यात् तथा श्रेष्ठ्य-शालिनौ श्रीचरणौ विना । कस्यापीत्य् आदि --- सर्वप्रकारेण महताम् अपि तं विना दृढ-शरणं नास्ति । तद्-व्यतिरिक्ताः शरण्याः सर्वे ऽपीमं गृहीत्वा मज्जेयुः; अमुं गृहीत्वा तीरम् आरोहयितुं समर्थं दृढं शरणं तच्-चरण-व्यतिरिक्तं नास्ति । चरणौ गृहीत्वा जीवतां भवति जीवनम् ॥ ७ ॥ (स॰ ६.२११०)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सब प्रकार से प्रभावशाली महानुभावों के लिये भी, प्रभु को छोड़कर श्रेष्ठ उपाय नहीं है, यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,91 @@ He sustains all things and beings, hidden inside them as their Internal Controll
 34
 
 ता॥ अप्राकृतवाद जोतिर्मूति्रयागियू, प्राकृत जगद्रूपि यागि, प्रकाशरहितनागियू प्रकाशमाननागियू, स्थिरनागियू अस्थिरनागि, ई प्रकार नानारूपियागि देवतॆगळि०द सेव्यवाद श्रीदिव्यपुरियल्लि वासमाडुत्तिरुव सर्वॆश्वरन श्रेष्ठवाद पादगळन्नु बिट्टरॆ इन्नु यावुदू रक्षकवाद वस्तुवु यारिगू इल्लवष्टॆ !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “Even for the greatest persons, there is no other firm refuge than him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “The divine feet of sarvESvaran who has distinct forms for his devotees and others, are the popular refuge for everyone”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+param sudar udambu Ay – Divine form which is enjoyed by his devotees
+
+(the form which is enjoyed by others who are not his devotees)  
+azhukku – to be rejected  
+padhiththa – complete  
+udambu Ay – having the form of this material universe  
+karandhum – (for the non-devotees) not shining  
+thOnRiyum – (for the devotees) shining  
+ninRum – being firm (where he is shining)  
+kaidhavangaL seydhum – being uncertain (in other places)  
+Ay – being  
+viNNOr – brahmA rudhra et al
+
+(to fulfil their desire)  
+sirangaLAl – with their heads  
+vaNangum – to bow down  
+thiruviNNagar –  in thiruviNNagar  
+sErndha – descended  
+pirAn – sarvESvaran’s  
+varam – greatness of not having any thing equal or greater  
+koL – having  
+pAdham – divine feet  
+allAl – other than  
+yAvarkkum – for every sentient being  
+van – very strong, to give protection  
+saraN – refuge  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having a divine form which is enjoyed by his devotees and a form of this material universe, which are shining and not shining, firm and uncertain; such emperumAn descended to be bowed down by brahmA rudhra et al with their heads in thiruviNNagar; for every sentient being, there is no other refuge than such emperumAn’s very strong, divine feet, which are having the greatness of not having any thing equal or greater.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *param sudar udambAy* – Having distinguished, divine form which is made of sudhdha sathvam (pure goodness). SrIvishNu purANam 1.9.67 “*thEjasAm rASimUrjitham*” (collection of radiance).
+- *azhukkup padhiththa udambAy* – Having the material realm which is bound by the three qualities (sathvam (goodness), rajas (passion) and thamas (ignorance)), as his body.
+- *karandhum* – Though he is present as antharAthmA (in-dwelling super soul) for the material realm, he is protecting them, being unnoticed by them as said in bruhadhAraNyaka upanishath “*yamAthmA na vEdha*” (The AthmA who is unaware of paramAthmA).
+- *thOnRiyum* – To be seen by those who remain as said in thiruvAimozhi 8.5.2 “*kANa vArAy enRu enRu kaNNum vAyum thuvarndhu*” (those who have their eyes and mouth dried up, pleading for emperumAn‘s arrival to see them), incarnating as SrI rAma, krishNa et al.
+- *ninRum* – remaining for hundred years, ten thousand years etc during such incarnations.
+- *kaidhavangaL seydhum* – Engaging in mischief. That is, while having incarnated, not making SisupAla et al realise his divinity and to let his devotees realise his divinity.
+- *viNNOr* … – The benefactor who is standing in thiruviNNagar who is bowed down upon by brahmA et al thinking “we have fulfilled the purpose of having head”.
+- *varam koL pAdham allAl illai* – the great divine feet  which can be approached by even the most inferior persons.
+- *yAvarkkum* … – Even for the greatest of the greats, there is no stronger refuge than those divine feet. All saviours other than emperumAn, will drown along with the bound soul; other than emperumAn’s divine feet, there is no stronger refuge. Only those who take shelter of his divine feet, will survive.
+</details>
 </details>
 </details>

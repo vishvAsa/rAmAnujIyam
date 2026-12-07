@@ -1,7 +1,6 @@
 +++
 title = "०६ तिरुप्पेर् नगरान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६५ - ०६</summary>
 
 तिरुप्पेर् नगरान् तिरुमालिरुंशोलै  
@@ -33,7 +32,7 @@ I received his love and am blissful, as if I had drunk nectar.
 तनगॆ वासस्थानवाद ऎल्लक्किन्तलू, श्रेष्ठवाद तिरुप्पेर् ऎम्बऊरन्नु नॆनॆदु, अदक्किन्त लू श्रेष्ठवादुदु तिरुमालिरुंशोलै ऎम्बबॆट्टम ऎन्दॆणिसि, अदरल्लि नित्यवास माडुव स्वामि यु तनगॆ वासमाडलु स्थळवे इल्लवॆम्बन्तॆ, ” आऴ्वाररे\! नानु निम्ममनस्सिनल्लि इरुत्तेनॆ, जाग कॊडुविरा?” ऎन्दु याचिसुत्ता, अदरल्लिहॊक्कु पूर्णवागि व्यापिसिदनु, मत्तॆमत्तॆ नन्नन्नु आसॆ पडुवन्तॆ तोरि, अवन कल्याणगुणगळॆम्ब अमृतवन्नु दानमाडिदॆ. नन्न भाग्य ऎन्थद्दु\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-नाम-पुर्य्-अधिपतिस् स वनाद्रि-सञ्ज्ञ-
 शैलेन्द्र एव [[निवसन्|निवसन्न्]] उपकार्य् उपेत्य ।
@@ -165,5 +164,126 @@ In His love, drinking deep of that nectar insatiable.
 \(ii\) “*Has this day got inside me*”: Why this day only and not yesterday or the day before? It only shows the dawn of the Lord’s redemptive grace in having designed to come to the Āḻvār and get inside his heart, declaring that He will stay on, for ever, even as the exiled Rāma told Lakṣmaṇa in Pañcavaṭi that they would do well to set up their camp there under cover of the patronising wings of their most beloved Jaṭāyu, the vulture-king.—“Iha vatsyāmi Soumitre! sārdha methena pakṣiṇā.”
 
 \(iii\) “*My heart, He does fill*”: No doubt, the Lord stays inside the heart of every one, as the Internal Controller of one and all, including the demoniac Kaṃsa and Śiśupāla, but His stay inside the Āḻvār’s heart makes aḷḷ the difference. The Lord’s stay inside the Āḻvār is not as a matter of routine duty, as in the case of the generality of His subjects but one bursting with joy and it is this exuberance of God’s love for him that the Āḻvār refers to here and revels in.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr becomes pleased thinking “while emperumAn has many merciful abodes, just like someone who has no place to stay, he arrived with the request ‘let me stay here’ and entered  my heart without any reason”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(To attain me)  
+thiruppEr nagarAn – in thiruppEr nagar
+
+(subsequently, in close proximity)  
+thirumAlirunjOlai poruppE – in the divine hill named thirumAlirunjOlai  
+uRaiginRa – one who is eternally residing  
+pirAn – the great benefactor  
+inRu – today (while there is no reason)  
+vandhu – himself arrived  
+iruppEn enRu – vowing “let me stay here”  
+en nenju – my heart  
+niRaiya – to become complete  
+pugundhAn – entered;  
+viruppE peRRu – receiving (his perfect) gift  
+amudham uNdu – drinking the nectar (enjoying his qualities)  
+kaLiththEn – I became joyful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the great benefactor who is residing eternally in thiruppEr nagar and in the divine hill named thirumAlirunjOlai, arrived today vowing “let me stay here” and entered my heart to make it complete; receiving this gift, I became joyful, drinking the nectar.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruppEr nagarAn* – This dhivyadhESam is as great as thiruvayOdhyai (SrI ayOdhyA).
+- *thirumAlirunjOlai poruppE uRaiginRa pirAn* – \[the presence in thirumAlirunjOlai is greater than thiruppEr nagar\] As said in SrI rAmAyaNam ayOdhyA kANdam 95.12 “*adhikam puravAsAchcha*” (residing in this chithrakUtam is greater than residing in ayOdhyA); SrI rAmAyaNam ayOdhyA kANdam 57.38 “*jahau cha dhu:kam puravi pravAsAth*” (SrI rAma’s became joyful in seeing the river mAlyavathi and even forgot the sorrow of coming to the forest leaving ayOdhyA). This is similar to what happened in thiruchthithrakUtam \[where SrI rAma became more joyful than in ayOdhyA\]. SrI rAmAyaNam ayOdhyA kANdam 99.12 “*kubhEra iva nandhanE*” (like kubhEra strolling around in a garden) – this is similar to a worry-less person strolling around in a garden. Only for a person who has no worries in all manner, is there scope for enjoyment in playful aspects. \[Similarly emperumAn is enjoying in thirumAlirunjOlai\]
+- *inRu vandhu* – While there was no such thought, yesterday, to arrive in this manner, we have seen him arriving today.
+- *iruppEn enRu* – emperumAn kept repeating “I will stay here”. SrI rAmAyaNam ayOdhyA kANdam 94.15 “*ihaiva SarathA anEkA: thvayA sArdham anindhithE*” (Oh unblemished one! I will live here with you for many years) and SrI rAmAyaNam AraNya kANdam 15.19 “*iha vathsyAm saumithrE sArdham EthEna pakshiNA:*” (Oh lakshmaNa! I am going to live here along with jatAyu mahArAja) – SrI rAma said “We desired to live under the sceptre/order of our father, dhaSaratha; but since that was not to the liking of kaikEyi, the second mother, we left ayOdhyA; for the rest of our time in the forest, let us live under the shade of jatAyu mahArAja’s wings”.
+- *en nenju niRaiyap pugundhAn* – He entered my heart to fill it, which does not fully remain for such emperumAn who desires to remain there.
+- *viruppE peRRu* – Not residing due to the hatred of not fulfilling the commandments. There is a presence as said in SrI bhagavath gIthA 16.19 “*thAnaham dhvishatha: krUrAn*” (I push those evil persons into demoniac births)**;** unlike that, being desirable by him.
+- *amudham uNdu kaLiththEnE* – Unlike the enjoyment en route to the hell due to consuming poisonous food, I drank the nectar and became blissful (Implies enjoying by drinking the nectar of praising him; enjoying his nectarean qualities). Being inclined towards lowly pleasures, sowing the seeds for hellish after-life, and enjoying in between \[in this world\]. That is as said in thiruvAimozhi 4.1.5 “*aNi men kuzhalAr inbak kalavi amudhuNdAr*” (They enjoyed the nectar of blissful union of damsels who have tender hairs with decorations).
+- *kaLiththEnE* – This bliss is the prideful bliss explained in thirumAlai 1 “*nAvalittu uzhitharuginROm*” (we keep walking with a victorious war-cry). I became blissful having placed my feet on the head of yama et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. AzhwAr becomes pleased thinking “while emperumAn has many merciful abodes, just like someone who has no place to stay, he arrived with the request ‘let me stay here’ and entered  my heart without any reason”.
+
+*thiruppEr nagarAn thirumAlirunjOlaip*  
+*poruppE uRaiginRa pirAn inRu vandhu  
+iruppEn enRu en nenju niRaiyap pugundhAn  
+viruppE peRRu amudham uNdu kaLiththEnE*
+
+emperumAn, the great benefactor who is residing eternally in thiruppEr nagar and in the divine hill named thirumAlirunjOlai, arrived today vowing “let me stay here” and entered my heart to make it complete; receiving this gift, I became joyful, drinking the nectar.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। मऱ्ऱै उगन्दरुळिऩ (ऎम्बॆरुमाऩ् आसैप्पट्टु वाऴुम्) तेसङ्गळै विड ऎऩ् नॆञ्जिल् अदिगम् आसै कॊण्डु इङ्गे पुगुन्दु अवऩ् अऩुबविक्क अदैक् कण्डु आऩन्दि आऩेऩ् ऎऩ्गिऱार्।
+
+*तिरुप्पेर् नगराऩ् तिरुमालिरुञ्जोलैप्*  
+*पॊरुप्पे उऱैगिऩ्ऱ पिराऩ् इऩ्ऱु वन्दु*  
+*इरुप्पेऩ् ऎऩ्ऱु ऎऩ् नॆञ्जु निऱैयप् पुगुन्दाऩ्*  
+*विरुप्पे पॆऱ्ऱु अमुदम् उण्डु कळित्तेऩे*
+
+ऎऩ्ऩै अडैवदऱ्काग तिरुप्पेर् नगरिलेयुम् पिऩ्बु इऩ्ऩुम् अरुगिल् उळ्ळ तिरुमालिरुञ्जोलै मलैयिलुम् निरन्दरमाग वाऴुम् महोबगारगऩ् इऩ्ऱु ताऩे वन्दु “इङ्गेये इरुप्पेऩ्” ऎऩ्ऱु ऎण्णि ऎऩ् नॆञ्जु निऱैयुम्बडिप् पुगुन्दाऩ्। अवऩुडैय पॆरिय आसैयैप् पॆऱ्ऱु कुणाऩुबवम् ऎऩ्ऩुम् अमुदत्तैप् परुगि आऩन्दित्तेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+आळ्वाररु इदन्नु योचिसि हर्षिसुत्तारॆ, “ ऎंपॆरुमानरिगॆ अनेक करुणामयवाद वासस्थानगळिवॆ. ऎल्लू जागविल्लदवन हागॆ नानु करॆद तक्षण करुणामयनागि बंदु ‘नानु इल्लि नॆलॆसुत्तेनॆ ‘ ऎंदु ताने नन्न हृदयदॊळगॆ याव अपेक्षॆ मत्तु कारणगळिल्लदे ताने बंदु नॆलॆसिद्दानॆ.”  
+***तिरुप्पेर् नगरान् तिरुमालिरुञ्जोलै,  
+पॊरुप्पे उऱैगिन्‍ऱ पिरान् इन्‍ऱुवन्दु,  
+इरुप्पेनॆन्‍ऱु ऎन्नॆञ्जु निऱैय प्पुगुन्दान्,  
+विरुप्पेपॆऱ्ऱु अमुदमुण्डु कळित्तेने ॥***  
+ऎंपॆरुमानरु अत्यंत श्रेष्ठ पोषकरु. अवरु तिरुप्पेर् नगरदल्लि निरंतरवागि नॆलॆसिरुववरु. दिव्यवाद पर्वतवाद तिरुमालिरुंचोलैगॆ इंदु आगमिसि, ‘नानु इल्लि नॆलॆसुत्तेनॆ’ ऎंदु निर्धरिसि, नन्न हृदयदल्लि प्रवेशिसि, अदन्नु परिपूर्णवन्नागि माडिद्दारॆ. ई अत्युत्तमवाद पारितोषवन्नु हॊंदि, अमृतवन्नु सविदु, नानु परम संतोषनागिद्देनॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** “भगवानुडु तानु उंडटानिकि ऎन्नो  निवासालु उन्नवाडु.  उंडटानिकि ऎक्कडा स्थलं लेनिवाडिला अतडु ‘नन्नु इक्कड उंडनिव्वु’ अनि विन्नपमुतो वच्चि अकारणंगा ना हृदयंलोकि प्रवेशिंचाडु”, अनि आळ्वारु ध्यानिस्तू संतोषिस्तुन्नारु.
+
+तिरुप्पेर्‌ नगरान्‌ तिरुमालिरुंजोलै  
+पॊरुप्पे उऱैगिन्ऱ पिरान्‌  इन्ऱु वंदु  
+इरुप्पेन्‌ ऎन्ऱु ऎन्‌ नॆंजु निऱैय प्पुगुंदान्‌  
+विरुप्पे पॆऱ्ऱु अमुदं उंडु कळित्तेने
+
+तिरुप्पेर् नगरमुलो मरियु तिरुमालिरुंजोलै अने दिव्य कॊंडलो नित्य निवासमुंटुन्न गॊप्प महोपकारि अयिन भगवानुडु, “नन्नु इक्कड उंडनिव्वु” अनि अभ्यर्थनतो वच्चि ई रोजु ना हृदयंलोकि प्रवेशिंचि संपूर्णतनु प्रसादिंचारु; ई बहुमतिनि अंदुकुनि आ अमृतान्नि आस्वादिस्तू आनंदिस्तुन्नानु.
+</details>
 </details>
 </details>

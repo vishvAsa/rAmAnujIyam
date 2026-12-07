@@ -1,7 +1,6 @@
 +++
 title = "०९ शिरी इदरन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७५ - ०९</summary>
 
 सिरीइतरऩ्सॆय्यदामरैक्कण्णऩॆऩ्ऱॆऩ्ऱिराप्पगल्वाय्  
@@ -35,7 +34,7 @@ and my joy will always increase:
 श्रीधरने, कॆन्दावरॆयन्तॆ कण्णुळ्ळवने, ऎन्नुत्त ऎन्नुत्ता, रात्रि हगलू बायिन्द ऒदरुत्ता, व्यथॆपट्टु \(दुःखिसुत्ता\), कण्णुगळल्लि नीरु तुम्बि, बिसिउसिरुबिडुत्ता, कूडिकॊण्डिरुव क्रूरपापगळु नाशवागुवन्तॆयू भक्तियु \(आनन्दवु\) बॆळॆयुवन्तॆयू, क्षणक्षणक्कू, नन्नल्लि निन्नन्नु इरिसिट्टुकॊण्डवने, नन्न हृषीकेशने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! हे ! श्री-धर ! रक्त-[[पद्य|पद्म]]-नयनेत्य् आलप्य नक्तन्-दिवं
 सन्तप्योष्ण-तमाति-निश्वसित-वद्-बाष्पेक्षणं विह्वलम् ।
@@ -45,8 +44,10 @@ and my joy will always increase:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वत्र सन्निहित एवं हरिः किलेति प्राप्ते सुतेऽपि च रुषा स हिरण्यनामा । स्तम्भे न हीत्यवददस्य वधाय तत्रो-  
-द्भूतं नृसियमसमं बत ! वेत्ति कोवा ! |
+[[स्वार्मि|स्वामिन्]]! श्री-धर! रम्य-पद्म-[[नयनेवं|नयनेत्य् एवं]] [[हि नवं जल्प|??]]  
+[[भान इवाशु|भ्रान्त इवाश्रु-]]पूर्ण-नयनः [[स्सुचि ७भव|?? ऽभवम्]] ।  
+ताम् आर्तिं मम [[नाशर्य|नाशयन्]] प्रमुदितं कुर्वन् सदा मां हरे!  
+त्वं मे भासि हृदि स्वयं किल [[हृषिकेश|हृषीकेश]]! प्रतिष्ठापितः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,10 +195,9 @@ I kept crying, Oh. Cirītaraṉ, Oh, lotus-eyed,
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र ॥ शिरि- इदर्र-लक्ष्मीदेवियन्नु वक्षस्थलदल्लि धरिसिरुववन्नु, शल्यतामरैक्कर्ण्ण - कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळवनु, ऎन्नु ऎनु- ऎन्दु हेळि हेळि, इराष्ऱ्ऱकल् - रात्रियू हगलू, वाय्‌वॆरिइ बायिन्द कनवरिसुत्त, अलवन्नु भ्रमिसि, कण् क‌मलकि-कण्णु गळल्लि नीरु तुम्बिकॊण्डु, वॆम् उयि‌त्तुयि‌त्तु-उष्णवागि उसु रुबिट्टु उसुरुबिट्टु सप्तनाद नन्नन्नु, मरी इय सेरिद, तीएनै - दुष्ट कृत्यगळु (पापगळु), माळ-नाशहॊन्दुवन्तॆ, इन्नवळर आ नन्नवु वृद्धिहॊन्दुवन्तॆ, वैकल् वैकल्- प्रतिदिनवू, उ निन्नन्नु, ऎन्नुळ् नन्न मनस्सिनल्लि, इरि इवैत्त इरिसि इरुत्तीयॆ; र्ऎ इरुडी केशने- नन्न हृषीकेशने ! 
-192
+प्र॥ शिरि-इदर्र-लक्ष्मीदेवियन्नु वक्षःस्थलदल्लि धरिसिरुववन्नु, शल्यतामरैक्कर्ण्ण-कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळवनु, ऎन्नु ऎनु-ऎन्दु हेळि हेळि, इराष्ऱ्ऱकल्-रात्रियू हगलू, वाय्‌वॆरिइ-बायिन्द कनवरिसुत्त, अलवन्नु-भ्रमिसि, कण् क‌मलकि-कण्णुगळल्लि नीरु तुम्बिकॊण्डु, वॆम् उयि‌त्तुयि‌त्तु-उष्णवागि उसुरुबिट्टु उसुरुबिट्टु [[सप्तनाद|सन्तप्तनाद]] नन्नन्नु, मरी इय-सेरिद, तीएनै-दुष्ट कृत्यगळु (पापगळु), माळ-नाशहॊन्दुवन्तॆ, इन्नवळर-[[आ नन्नवु|आनन्दवु]] वृद्धिहॊन्दुवन्तॆ, वैकल् वैकल्-प्रतिदिनवू, उ-निन्नन्नु, ऎन्नुळ्-नन्न मनस्सिनल्लि, इरि इवैत्त-इरिसि इरुत्तीयॆ; र्ऎ इरुडी केशने-नन्न [[हृषीकेशने|हृषीकेशने]]!
 
-ता॥ श्रीधरनॆन्दू पद्माक्षनॆन्दू अनेकावृत्ति हेळि, रात्रियू हगलू बायिन्द कनवरिसुत्त, भ्रात्रनागियू अश्रुपूर्णनागियू उष्णवागि निट्टुसिरुबिडुत्त अत्यन् सक्तप्तनाद नन्न महापाप गळॆल्ला नाशहॊन्दुवन्तॆयू, आनन्नवु वृद्धि हॊन्दुवन्तॆयू, प्रति दिनवू नन्न मनस्सिनल्लि निन्नन्नु दृढवागि इरिसि इरुत्तियॆयल्लवॆ नन्न हृषिकेशने! ऎन्दु कृतज्ञतॆयिन्द कॊण्डाडुत्तारॆ.
+ता॥ श्रीधरनॆन्दू पद्माक्षनॆन्दू अनेकावृत्ति हेळि, रात्रियू हगलू बायिन्द कनवरिसुत्त, [[भ्रात्रनागियू|भ्रान्तनागियू]] अश्रु-पूर्णनागियू उष्णवागि निट्टुसिरुबिडुत्त [[अत्यन् सक्तप्तनाद|अत्यन्त-सन्तप्तनाद]] नन्न महा-पापगळॆल्ला नाश-हॊन्दुवन्तॆयू, [[आनन्नवु|आनन्दवु]] वृद्धि हॊन्दुवन्तॆयू, प्रति-दिनवू नन्न मनस्सिनल्लि निन्नन्नु दृढवागि इरिसि इरुत्तियॆयल्लवॆ नन्न [[हृषिकेशने|हृषीकेशने]]! ऎन्दु कृतज्ञतॆयिन्द कॊण्डाडुत्तारॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -210,5 +210,88 @@ I kept crying, Oh. Cirītaraṉ, Oh, lotus-eyed,
 > bounds every moment”.
 
 Well, this is the interpretation, current from the days of Śrī Parāśara Bhaṭṭar who gave out this meaning. The earlier preceptors held that the Lord cut out the dense sins of the Āḻvār and made him cry out in ecstasy the Lord’s names with tearful eyes, day and night, breathing hot, besides promoting this God-love of his every moment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr becomes pleased saying “You mercifully entered into me and stayed firmly and removed my sufferings which were highlighted in *AdiyAdi*, made me devoted to you and took charge of my senses fully”. It is also explained as AzhwAr becoming pleased saying “After I enjoyed you with devotion, you eliminated my hurdles, bestowing on me unsurpassed joy by placing yourself in me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+\[Translator’s note: In all the four lines of this pAsuram, there is a short syllable immediately after the long syllable (for example, sireeidharan, vereei alamandhu etc). The purpose of this is to pronounce these syllables for a short moment longer than the regular time. We have used ‘ee’ to denote the longer syllable instead of the usual connotation of ‘I’ so that thee reader does not confuse with the alphabet ‘l’ (el)\].
+
+sireeidharan – one who is Sriya:pathi (husband of SrI mahAlakshmi)  
+seyya – fresh (due to the joy acquired after uniting with her)  
+thAmarai – like a lotus flower  
+kaNNan – one who has eyes  
+enRu enRu – saying so
+
+(as said in thiruvAimozhi 2.4.5 “*ivaL irAp pagal vAy vereei*“),  
+irAp pagal – night and day  
+vAy vereei – repeatedly saying/blabbering  
+alamandhu – (as said in thiruvAimozhi 2.4.1 “*engum nAdi nAdi*“) looking blank and confused  
+kaNgaL nIr malgi – (as said in thiruvAimozhi 2.4.5 “*kuvaLai oN kaNNa nIr koNdAL*” and thiruvAimozhi 2.4.10 “*kEzhil oN kaNNa nIr koNdAL*“) shedding tears  
+vevvuyirththu uyirththu – (as said in thiruvAimozhi 2.4.4 “*uLLam malanga vevvuyirkkum*” and thiruvAimozhi 2.4.8 “*nenjam vEva nedithuyirkkum*“) breathing hot and long, continuously  
+mareeiya – suffered (as in thiruvAimozhi 2.4 “*AdiyAdi*“)  
+thIvinai – vices  
+mALa – to eradicate  
+inbam vaLara – to increase the joy (starting from thiruvAimozhi 2.5 “*andhAmaththanbu*“)  
+vaigal vaigal – always  
+en irudIkESanE – since you are the controller of my senses  
+en uL – in my heart (which is submissive towards you)  
+unnai – you (who are the controller, enjoyer)  
+ireei – (as said in thiruvAimozhi 2.6.2 “*pakka nOkkaRiyAn*“) keeping  
+vaiththanai – placed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You made me repeatedly say “SrIdhara” and “*seyya thAmaraik kaNNan*” (one with fresh lotus flower like eyes (due to the joy acquired after uniting with her)) night and day and blabber that,  looking blank and confused, shedding tears, breathing hot and long, continuously and suffered; to eradicate such vices and to increase the joy always, you placed yourself by keeping you in my heart since you are the controller of my senses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sireeidharan* – one who has periya pirAttiyAr in his chest.
+- *seyya thAmaraik kaNNan* – Like crops which look fresh when watered, having cool beautiful eyes due to her presence in his chest. This is explained in vishNu dharamam – mangalyasthavam “… *vakshasthalEna Sriyamudhvahan vibhu: \| visthAri padhmOthpala pathralOchana: …*” (one who is having SrI mahAlakshmi in his chest, who is sarvESvara and whose divine eyes resemble lotus leaf or waterlily flower).
+- *enRu enRu* – saying thus
+- *irAp pagal* … – Previous AchAryas explained this as “Since he is overwhelmed with devotion, this is how his activities would be \[constantly crying, longing for bhagavAn etc\]”. But, bhattar explained it as “upto ‘*mareeiya thIvinai mALa*‘ as the state of AzhwAr which was elaborated in ‘*AdiyAdi*‘ decad and ‘*inbam vaLara*‘ explains the loving devotion which flourished in AzhwAr starting from ‘*andhAmaththanbu*‘ decad up to ‘*kESavan thamar*‘ decad”. “*irAp pagal vAy vereei*” indicates thiruvAimozhi 2.4.5 “*ivaL irAp pagal vAy vereei*“. “*alamandhu*” indicates thiruvAimozhi 2.4.1 “*engum nAdi nAdi*“. “*kaNgaL nIr malgi*” indicates thiruvAimozhi 2.4.5 “*thana kuvaLai oN kaNNa nIr koNdAL*“. “*vevvuyirththuyirththu*” indicates thiruvAimozhi 2.4.4 “*uLLam malanga vevvuyirkkum*“.
+- *mareeiya thIvinai mALa* – His suffering in “*AdiyAdi*” was like the suffering of gajEndhrAzhwAn (elephant) due to the crocodile. To eradicate such well established sufferings.
+- *inbam vaLara* – the joyful love which started from “*andhAmaththanbu*“.
+- vaigal vaigal – every moment that has passed
+- *unnai en uL irIi vaiththanai* – you placed yourself within me.
+- *en irudIkESanE* – Those senses which were mine and did harm to me by opposing me, gave up their arms (surrendered to you). Would the ones (senses) which have seen parama SEshi (ultimate master – bhagavAn) stop at dhvAra SEshi (local master – jIvAthmA)? \[No – they will become subservient to bhagavAn.\]
+</details>
 </details>
 </details>

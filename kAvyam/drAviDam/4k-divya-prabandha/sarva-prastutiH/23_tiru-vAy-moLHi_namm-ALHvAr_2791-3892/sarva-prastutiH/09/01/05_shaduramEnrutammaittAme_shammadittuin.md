@@ -1,7 +1,6 @@
 +++
 title = "०५ शदुरमॆन्रुतम्मैत्तामे शम्मदित्तुइन्मॊळियार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७७ - ०५</summary>
 
 शदुरमॆन्रुतम्मैत्तामे शम्मदित्तुइन्मॊळियार्  
@@ -14,7 +13,7 @@ title = "०५ शदुरमॆन्रुतम्मैत्तामे 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चतुरा इति स्वान् स्वयम् एव संमन्यमानाः मधुरालापानाम्, मधुर-भोगं भुक्तवन्त एव कालान्तरे ऽन्यद् एकं प्राप्नुयुः । कम्प-शालि-कृत्यानाम् असुराणां नाशायोत्तर-मथुरायां जातस्य, अभिगमन-शालि-दास-भावेनोज्जीवनम् अन्तरा नास्ति पश्यत सुखम् ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ and fought and destroyed the cruel Asurans.
 यौवनविद्दाग, तानिष्टपट्ट स्त्रीगळन्नॆल्ला वशमाडिकॊळ्ळुव सामर्थउळ्ळवरॆन्दु तम्मन्नु तावे हॊगळिकॊण्डु आस्त्रीयरन्नु, मधुरभाषिणियरन्नु, चॆन्नागि अनुभविसुववरू कालक्रमदल्लि यौवनम कळॆदुहोदमेलॆ, अवमानादि दुःखगळन्नु हॊन्दुवरु. हिन्दॆ सिहियाद मातुगळ न्नाडिद स्त्रीयरे नन्तर कटुवाद मातुगळिन्द निन्दिसुवरु. भयङ्करवाद कृत्यगळन्नु माडुव राक्षसरु नष्टवागुवन्तॆ उत्तरदमथुरॆयल्लि जनिसिद कृष्णनन्नु ऎदुरुगॊळ्ळुवन्तॆ अवनिगॆ अभिमु खरागि इरुव भक्तरिगॆ दासरागि नाम जीविसबेके हॊरतु, नमगॆ बेरॆ आनन्दवे इल्ल. तिळियिरि.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वेनैव स्वम् अतीव कार्य-चतुरम्मन्यास् स-माधुर्य-वाक्-
 स्त्रीणाम् ईप्सित-भोग-पूरित-हृदो गच्छन्त्य् अतो ऽन्यत् क्रमात् ।
@@ -84,13 +83,13 @@ The fell Asuras who did perpetrate deeds abominable.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वेषाम् अलाभे धृतिर् यथा न स्यात् तथा स्निग्धाभिः स्त्रीभिर् आपद्यागतायां निन्दनीया भवेयुः तस्मात्, एक-प्रकारेण स्निग्धस्य आश्रयणं विना ऽन्यत् सुखं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[P368]]
 "चतुरा" इति – चातुर्येण वर्धामह इति । "वयं चतुराः, वयं चतुराः" इति स्थितिमन्तः सर्वे ऽपि स्वं स्वम् अनुसन्दधानास् तिष्ठेयुः । स्वान् स्वयम् एव संमन्यमानाः - स्वेषां स्वयम् एव सम्मतिं कुर्वाणाः । अल्पोत्कर्ष-वत्तया स्थितः, "तत्राहम् 'चतुरः' इति निश्चित्य लिखित्वाऽऽनय, तत्रोपरि हस्ताक्षराणि कर्तव्यानि" इति वदेत्; एतद्-असभ्य-प्रवृत्तेर् अन्यस्य सहकारिणो ऽभावात् स्वयम् एव किलास्ति । मधुरालापानाम् - भोग्यालापवत्तया स्थितानाम् । अन्तःकरणे क्षुररूपे तिष्ठत्यपि, प्रणय-सरसया वार्तया वशीकर्तुं समर्थाः । मधुर-भोगं भुक्तवन्त एव --- मधुरं भोगम्, ताभिस् सहाव्यवधानेन भुक्तवन्त एव । कालान्तरे ऽन्यद् एकं प्राप्नुयुः - भोगानुकूलं यौवनं तस्य हस्तमूल्यं [^1_5_1_2] द्रव्यं च गच्छेत् किल; पश्चाद् अप्य् आशा न निवर्तेत; तत्तत्-स्थलेषु [^1_5_2] गत्वा तिष्ठेयुर् हि आगच्छताम् अपि [^1_5_3] विरोधिनो भूत्वा । प्रथमम्, बहुमानेन द्वि-चतुः-पर्यायम्, "गमनम् अयुक्तं किम्" इति वदेयुः ; "गच्छामो गच्छामः" इति वदेयुर् अगच्छन्त एव; पश्चाद् दासीं प्रेर्य परिभवेयुः ततो ऽपि न गच्छेत्, पश्चाच् छपथं कृत्वोत्थापयितुं विचारयेयुः, ततो ऽपि नोत्तिष्ठेयुः पश्चात् पादं गृहीत्वाऽऽकर्षयेयुः, एते स्तम्भम् अवलम्बेरन्; एवम्-प्रकारेण ताभिः परिभूतानाम् । विपाके परिभवम् अनुसन्धाय अप्रीतः सन् तत् स्ववाचा वक्तुम् अशक्तः "अन्यद् एकम्" इत्य् आह । एवं विना, विपाके सामीचीन्येन पर्यवस्यन्तं विषयम् आश्रित्योज्जीवितुं विचारयत इत्य् आह । कम्पेत्यादि -- चेतनानां मनसि कम्पो यथा स्यात् तथा-विध-प्रवृत्तिमताम् असुराणां वर्गो यथा नश्येत् तथोत्तर-मथुरायाम् आगत्यावतीर्णस्य । अभिगमन-शालि-दास-भावेनोज्जीवनम् अन्तरा - आभिमुख्य-करण-योग्य-दास-भावेनोज्जीवनं तस्य [[तस्यास्नाभिः|तस्यास्माभिः]] कर्तव्यम् इदम् - स स्वयम् एव उपरि पतति चेत् [^1_5_4], विमुखेन भवितव्यम् एतावद् एवापेक्षितम् । "अन्यत् पूर्णाद् अपां कुम्भात्" (भार॰ उ॰ ८६) = पाण्डव-पक्षपाती कृष्ण आगच्छति, तस्मै देशम् अपि दत्त्वा, स्वर्णम् अपि दत्त्वा तम् अस्मत्-पक्षपातिनं कुर्म इतीव, कानिचिद् वदति [[धृतराष्ट्र;|धृतराष्ट्रः;]] तस्य अभिप्रायः - एतेन तं स्ववशे कुर्याम् इति । स च मनसैकं ध्यायेत्, एकं वाचा वदेत्; एवं किल तस्य स्थितिः, इदं ज्ञाता सञ्जयः [^1_5_6], आगन्ता तादृशो न भवति भोः !, तस्य अपेक्षितम् एतावद् एवेत्य् आह; स्वपानार्थं जलं सुशीतलम् अवस्थापयेत् किल, तस्य तदागमनमार्गे द्वार्यवस्थापनम् अलम् । स्वस्य गृहे अतिथिर् आगत्य प्रविशेच् चेत् पाद-प्रक्षालनं कुर्याद् इति सामान्यशास्त्रं विदधाति किल, तद्-उपरि तद्-असाधारण-वैलक्षण्यानुगुणं विशिष्य कर्तव्यं नास्ति । अन्यत् पादावनेजनात् = तत्-कुम्भ-गत-जलेन तस्य श्री-चरणयोः प्रक्षालनम् अलम्, अन्यन् नापेक्षितम् । अन्यत् कुशल-सम्प्रश्नात् = बहु-दूराद् आगतं प्रति "आगतस्य चरणौ व्यथितौ [^1_5_1]" इति कथनं प्राप्तं किल । न चेच्छति = भुक्तवता भोक्तुं न शक्यते किल; तथैवास्योद्योगेन तस्योदरः पूर्णो भवेत्; अथानेन क्रियमाणं सर्वम् अधिकं भवेत् । नास्ति पश्यत सुखम् - दुःखेषु केषुचित् सुखत्व-भ्रान्ति-मात्रम्, इदं विना सुखरूप-तया वर्तमानं किमपि नास्ति । शूले आरोपितस्य तत्र तिष्ठतः पिपासायां जातायां, जल-पानेन दाह-शमने सति जायमानं सुखम् इव वर्तमानम् एकं किलेदं सांसारिक-भोगेन जायमानं सुखम् । नृत्यतः फणिनश् छायायाम् उपविश्य, "स दशेत्" इत्य् अजानन्तः "आतपाद् रक्षां प्राप्ताः किले"ति यथा हृष्टास् तिष्ठन्ति तथा किल विषयानुभवैः सुखित्वेन तिष्ठतः स्थितिर् अस्य ॥ ५ ॥
@@ -105,7 +104,7 @@ The fell Asuras who did perpetrate deeds abominable.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'आपके बिना मैं रह ही नहीं सकती' इस प्रकार प्रेम प्रगट करने वाली स्त्रियों के द्वारा भी आपत्ति आने पर निन्दा के पात्र बन जाते हैं; इसलिए एक रूप से ही स्नेह करने वाले सर्वेश्वर का आश्रय लेना छोड़कर अन्य कोई सुख नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + अपने को स्वयं ही चतुर मानने वाले, एवं मधुरभाषिणी सुन्दरियों के साथ मधुर भोग का अनुभव करने वाले वे ही लोग, कालान्तर में ( बुढ़ापा या निर्धन दशा में ) दूसरा ही कुछ प्राप्त करेंगे; अर्थात् उन्हीं स्त्रियों के अपमान या अनादर के पात्र बन जायेंगे । भयङ्कर कार्य करने वाले असुरों का नाश करने के लिए उत्तर मथुरापुरी में [[अवत्तीर्ण|अवतीर्ण]] भगवान् कृष्ण के अभिमुख होने योग्य स्वयं दास बनकर आत्मकल्याण किये बिना, सुख नहीं है; विचारकर देखो ॥ ५ ॥
@@ -169,5 +168,96 @@ The fell Asuras who did perpetrate deeds abominable.
 \(ii\) As Nampiḷḷai puts it, all that we have to do to win the love of God is not to repel the influx of His sweet grace, as and when it descends on us. On hearing that Śrī Kṛṣṇa would be visiting Hastinapur [Hastinapura] shortly, as an emissary of the Pāṇḍavas, King Dhṛtarāṣṭra did some loud thinking, as follows: “Kṛṣṇa, the partisan of the Pāṇḍavas will be going over here shortly, to mediate on their behalf. Let us try to square him up, by giving him land and gold.” The pious Sañjaya, however, cut to size the hapless old king and disabused him of his wrong notions about Lord Kṛṣṇa, by saying: “All that Kṛṣṇa would need and care for is the simple courtesy normally extended to an ordinary sojourner, namely, cool water for washing the weary feet and kind words of enquiry. Anything else, you might like to offer Him. should be out of an innate love for Him and not by way of winning Him over; in the latter case, He would just spurn it all”.
 
 \(iii\) The so-called earthly pleasures are always tinged with sorrow, like unto a man right on the gallows, about to be hanged, quenching his thirst and feeling satisfied or like shelter from the gruelling heat of the Sun, in the shade cast by the outstretched hood of an infuriated cobra. On the other hand, the bliss enjoyed, in the service of the Supreme Lord, is unalloyed, an end in itself, fraught with felicity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “The friendly women who cannot survive without being with them, will insult them during dangerous times; hence, you surrender unto emperumAn who is always friendly”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sadhuram – (to attract the beloved person) having sadhir (ability)  
+enRu – as  
+thammai – self  
+thAmE – oneself  
+sammadhiththu – speaking to  
+in – pleasant  
+mozhiyAr – women who have speech, their  
+madhuram – sweet  
+bOgam – enjoyability  
+thuRRavarE – those who enjoyed  
+vaigi – in other times
+
+(they)  
+maRRu onRu – contrary results such as insult etc  
+uRuvar – will get;
+
+(for the world)  
+adhir koL – causing great torment  
+seyrai – having as nature  
+asurar – demons  
+manga – to be annihilated  
+vada madhurai – in northern mathurA  
+piRandhARku – to krishNa, who incarnated  
+edhir koL – persons who go towards  
+ALAy – being servitors  
+uyyal allAl – other than being uplifted
+
+(other)  
+inbam – ultimate joy  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those peope who enjoyed the sweet enjoyability of women who have pleasant speech, who speak within themselves saying “we are capable”, will be insulted at other times; other than being uplifted by being servitors who go towards krishNa, who incarnated in northern mathurA to annihilate demons who were causing great torment, there is no other ultimate joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sadhuram enRu* – As living smartly. They would consider themselves to be capable as they are saying “We are capable, we are capable”.
+- *thammaith thAmE sammadhiththu* – Agreeing among themselves. Even one who has little bit of wealth will tell the women “I will make everyone in public think about me as capable; you can second that”; there is no one else ready to help for such acts; they have to do it themselves.
+- *inmozhiyAr* – Of those who have pleasant speech. While inside their heart they may be like a sharp knife, they can attract others with loving speech.
+- *madhura bOgam thuRRavarE* – Intimately experienced sweet enjoyments with them.
+- *vaigi maRRonRu uRuvar* – The youthful state which is apt for enjoyment and the wealth which is the principal for such enjoyment will go; still the desire will not change; while going to the same women, being a hurdle for their enjoyment with other \[youthful\] persons, and those women will tell him respectfully “can you go away for sometime?”; this person will say “I am going” but will remain there; then they will send their servant maid and insult him; he will still not go; subsequently, they will order him to leave; he will still not go; then they will pull his legs and try to pull him away from their residence; he will hold on to the pillar and remain there; in this manner he will be insulted by them; thinking about the insult which is attained and feeling disgusted about it, AzhwAr says “*maRRu onRu*” (another one), not willing to explicitly speak about those.
+
+AzhwAr says “Instead, hold on to the one who will lead to good result and be uplifted”.
+
+- *adhir …* – To the one who incarnated in northern mathurA to destroy the demoniac clan which has activities causing torment to the hearts of chEthanas (sentient beings).
+- *edhir koL ALAy uyyal allAl* – Instead of being devotees who acknowledge him and be uplifted; this is what we need to do to him – when he pursues us, we should not turn our face away from him. mahAbhAratham udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” – when dhrutharAshtra said a few words indicating “krishNa who is partial towards pANdavas is coming; let us give some land and gold to him and make him become favourable towards us”; he implied “by this, we can take him in our side”. But he lacks harmony since he thinks one thing but speaks something else; knowing this sanjaya \[his charioteer and friend\] said “the one who is coming is not of that nature; all he needs is a little bit; he is the one who gives coolness to water which he drinks; just placing such water in a pot in the route he comes, is sufficient”. When a guest comes to our home, sAmAnya SAsthram (basic rules) ordains that he should be offered water to wash his feet; there is nothing more needed matching his greatness. *anyath pAdhAvanE janAth* – Placing water in a pot is sufficient to wash his feet. Nothing more is needed. *anyath kuSala sampraSnAth* – For the one who has arrived travelling so far, it is apt to enquire as in thiruchchandha viruththam 61 “*nadandha kAlgaL nondhavO*” (Are your feet hurting due to the long walk?) *nachEchchathi* – For one who has already eaten, it is not possible to eat more; in this manner, emperumAn will become satisfied on seeing the individual’s efforts and become full; whatever done by the individual subsequently will be extraneous.
+- *illai kaNdIr inbamE* – While there are some sorrows which appear like joy, there is nothing which is true joy. The joy derived by samsAris (materialistic persons) here is similar to the joy of a person facing death sentence becoming thirsty, drinking water and feeling satisfied. The joy for such samsAri is like resting under the hood of a swaying snake and being joyful thinking that it will give shade instead of knowing that it will swallow him.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ अरुळ्तानिनियानरियेन् अवनॆन्नुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३१ - ०३</summary>
 
 अरुळ्तानिनियानरियेन् अवनॆन्नुळ्  
@@ -14,7 +13,7 @@ title = "०३ अरुळ्तानिनियानरियेन् अ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कृपाम् इतः परम् अहम् न जानामि स मम मनसि अज्ञान-निवृत्तये वैलक्षण्येनातिष्ठद् एतद् विना ।  
 अर्थः को वेति चेत् त्रयो लोकाश् चार्थो न भवति, भ्रमो वेदम् आश्चर्य-भ्रम-भ्रम एव ॥ ३ ॥
@@ -36,7 +35,7 @@ Or is it just that I am confused to be in an illusory world?
 मरुळो?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जाने नेतः परम् अपि कृपां ताम् अहं सो ऽस्मद्-अन्तः
 सर्वाज्ञान-क्षय-कृद् उपविष्टो ऽस्त्य् अतो ऽन्यः पुमर्थः ।
@@ -91,13 +90,13 @@ Is it yet another mystery of His or a mere illusion?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 अवाप्त-समस्त-कामः सर्वेश्वरः, [[स्वस्किन्नेवं|स्वस्मिन्न् एवम्]] व्यामोहं करोतीत्य् एतन् न सम्भवतीति शङ्कित्वा, अयम् अनुभवो भ्रमादिभिर् जातः किम् ? इति शङ्कते ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 [[P302]]
 कृपाम् इतः परम् अहम् न जानामि - मदीयम् इन्द्रिय-वश्यत्वं न्यवर्तयद् इतीदम् अपीदानीम् एकं न जानामि । किमपेक्षया ? इति चेत्, स इत्यादि - स, मम मनस्य् अज्ञानान्धकाराः सर्वे यथा निवर्तेरंस् तथा ऽलभ्यं लब्धवान् इव, वैलक्षण्य-प्रकाशम् अतिष्ठत्; इतः परं ममान्यद् एकं भासेत किम् ? । [[एतदिना|एतद् विना]] - अस्य श्रीमालाकारेणोक्तः प्रकारः -
@@ -113,7 +112,7 @@ Is it yet another mystery of His or a mere illusion?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'समस्त कामनाओं से परिपूर्ण सर्वेश्वर, मुझ पर इस प्रकार प्रेम करें - यह तो संभव नहीं है' यह आशङ्का करके फिर क्या यह प्रत्यक्ष अनुभव, भ्रम आदिसे उत्पन्न हुआ है? यह आशङ्का, आल्वार इस गाथा से व्यक्त कर रहे हैं ।
 
@@ -174,5 +173,92 @@ Is it yet another mystery of His or a mere illusion?
 Overwhelmed by the immensity of the Lord’s love unto him, the Āḻvār feels it to be too good to be true and even suspects that it might be just an illusion.
 
 In the preceding song, the Āḻvār deemed it an incomparable act of grace galore, on the part of the Lord to have subjugated his unrelenting senses and destroyed them. But now, he says even that dwindles down before the loving condescension with which He has got Himself lodged in the Āḻvār’s heart, dispelling its erstwhile darkness. What is more, the Lord’s condescension is full and complete, seeing that, in His boundless love for the Āḻvār, He has relegated even His overlordship of the Universe to a secondary place. In his unique diction, Nampiḻḷai puts it, that the Āḻvār says here “Alas! the Lord had kept me in a state of bewilderment all along, caught up in the vortex of ‘Prakṛti’ (Māyā) and now again. He keeps me bewildered by His extra-ordinary love unto me.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr doubts thinking “sarvESvaran showing unsurpassed affection in this manner is impossible to attain; hence, is this experience my hallucination?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avan – one who is greatly attached to me  
+en uL – in my heart  
+iruL thAn – darkness (of ignorance etc)  
+aRa – to be gone  
+vIRRu – with greatness  
+irundhAn – was seated;
+
+(for him)  
+idhu – this presence  
+allAl – other than  
+poruL thAn – other goals  
+enil – if attained  
+mU ulagum – three types of subservient chith (sentient beings) and achith (insentient objects)  
+poruLalla – are not considered as benefit;
+
+(since this is not likely to happen)  
+ini – now
+
+(this)  
+aruL thAn – as a favour  
+yAn – I  
+aRiyEn – do not consider;  
+Idhu thAn – this  
+maruLO – is this hallucination
+
+(he is)  
+mAyam – amazing  
+mayakku – deceitful activities  
+mayakkE – is he causing bewilderment?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is greatly attached to me, became seated with greatness in my heart to have my darkness eliminated; other than this presence, even if other goals such as the three types of subservient chith (sentient beings) and achith (insentient objects) are attained, he does not consider them as benefits; now, I do not consider this as a favour. Is this hallucination? Or is he causing bewilderment with his amazing deceitful activities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aruL thAn ini yAn aRiyEn* – I did not consider his act of eliminating my attachment towards my senses, as something worthy.
+
+When asked “Why so?” AzhwAr says,
+
+- *avan …* – emperumAn remained in my heart in a distinguished manner having attained an impossible benefit, to eliminate all my ignorance; will anything else be visible to me?
+- *idhu allAl …* – thirumAlai ANdAn‘s explanation – Worldly people identify the wealth of owning the three worlds as the best among all available wealth; AzhwAr says “even that is not considered worthy by me”; emperumAnAr‘s merciful explanation – other than being present in my heart, if we see emperumAn would consider his presence as mentioned in thiruvAimozhi 4.5.1 “*vIRRirundhu Ezhulagum thanikkOl sella*” (controlling all the worlds by sitting in paramapadham itself) as opulence, he would not consider even that as worthy. emperumAnAr’s explanation is the one which matches the context of this pAsuram.
+- *maruL thAn IdhO* – It does not fit well to say that sarvESvaran will blissfully remain in this manner after attaining a samsAri chEthana (bound soul); am I saying this due to my confused mind?
+- *mAya mayakku mayakkE* – Or, did he manifest his amazing deceitful acts and bewilder me? For a long time he bewildered me with this prakruthi (worldly matter) and now he is bewildering me with his love.
+</details>
 </details>
 </details>

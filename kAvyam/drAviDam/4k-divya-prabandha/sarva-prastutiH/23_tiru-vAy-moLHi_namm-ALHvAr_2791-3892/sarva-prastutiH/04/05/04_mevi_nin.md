@@ -1,7 +1,6 @@
 +++
 title = "०४ मेवि निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७० - ०४</summary>
 
 मेवि निऩ्ऱु तॊऴुवार् विऩैबोग मेवुम्बिराऩ्,  
@@ -14,7 +13,7 @@ title = "०४ मेवि निन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आश्रित्य स्थित्वा सेवमानानां पाप-निवृत्तये संश्लिष्यन्तम् उपकारिणम्, पक्ष-सुन्दर-विहङ्गम-स्वामिनं बलवच्-चक्र-स्वामिनम् । [[वाकप्रवृत्त्या|वाक्-प्रवृत्त्या]] स्वर-मालाभिः स्तुत्वाश्रयितुं प्राप्तवान् प्राणो मत्-प्राणम् अहम् न जानामि कृतवान् यत्-प्रकारम् ॥ ४ ॥
 </details>
@@ -37,7 +36,7 @@ guides me in my life:
 आशॆयिन्द निन्तु भजिसुववर पापगळन्नु नीगिसुवुदक्कॆ \(अवर\) कूड इरुव महोपकारियन्नु, सुन्दरवाद रॆक्कॆगळ पक्षियन्नु वाहनवागि उळ्ळवनन्नु, होराडतक्क चक्रायुधवुळ्ळ सर्वेश्वरनन्नु नालगॆ स्वभाववाद हाडिन हारगळिन्द स्तुतिसि, परमात्मनन्नु नन्न आत्मनॊन्दिगॆ सेरिरुवन्तॆ आगिदॆ. \(इदन्नु\) आग माडिद रीतियन्ने नानरियॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वाश्रित्य च सेवमान-दुरित-च्छित्यै प्रभुं सादरं
 नाथं सुन्दर-पक्षि-वाहनम् इत-प्राबल्य-चक्रोज्ज्वलम् ।
@@ -127,13 +126,13 @@ And He holds in His hands, the discus valiant.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 अनन्य-प्रयोजनाः, प्रथमम् एव प्रयोजनान्तर-प्रसक्ति-शून्या नित्य-सूरयश् च यस्य सन्ति तादृशः सन् नित्य-सूरीभ्यो ऽपि परः स्वयम् नित्य-संसारिणि मयि यं महोपकारम् अकरोत् स मया परिच्छेत्तुं न शक्यत इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 आश्रित्य स्थित्वा सेवमानानाम् — उपसृत्य “देहि मे ददामि ते” (यजुर्वेदे ३८.५०) इति प्रयोजनान्तराय वस्त्राञ्चलं प्रसार्यादाय गमनम् अकृत्वा, च्युत्य्-अभाव-प्रकारं विचार्य सदाश्रयमाणा” (प्रथम तिरु॰ अं॰ २६) इत्य्ुक्त-प्रकारेण तमेव प्रयोजनत्वेनाध्यवस्य सेवमानानाम् । “अद्यागत्यैतावद् अभ्यवहरसि चेत्” (नाच्यारति॰ मो॰ ६७) इति सेवमानानाम् । पाप-निवृत्तये — तेषां पुनः पापम् अस्ति किम् ? प्रयोजनान्तरे मनसः प्रसक्तेर् हेतु-पाप-निवृत्तये । संश्लिष्यन्तम् उपकारिणम् — अयम् अनन्य-प्रयोजनः सन्न् उपगच्छति चेत् सो ऽप्य् अनन्य-प्रयोजन उपगच्छेत्; मध्ये पापस्य स्थातुं छाया-भावान् नश्येत्; “प्रबल-पापानां वस्त्र-संकोचेन स्थितेर् दीर्घ-पादोच्चलनम् एव सुन्दरम्” (पेरियतिरु वं॰ ३०) इत्य्-अवोचत् खलु । उपकारिणम् — उपकारैक-शीलम् । पूर्व किञ्चित्-कालं प्रयोजनान्तर-पराणां पश्चात् स्वस्मिन् एव प्रयोजनतयादरं कुर्वाणानां विषये उपकार-प्रकार उक्तः; प्रथमं प्रयोजनान्तरे मनः-प्रसक्ति-शून्यानन्त-वैनतेयादि-मत्त्वम् उच्यते । पक्षेत्य्-आदि — अनेन — [[चितित-|चिन्तित-]]स्थलं प्रति, आदाय धावितुं निदानं परिकरो ऽस्तीत्य्-उच्यते । सुन्दर-विहङ्गमम् — “त्वदङ्घि-सम्मर्द-किणाङ्क-शोभिना” (स्तो॰ २०.४२) इत्य्ुक्त-सौन्दर्यवत्ता-प्रयुक्तम् आधिक्यम् उच्यते । बलवच्-चक्र — अस्थाने भय-शङ्कित्वात् सर्वदा युद्धोन्मुख एव तिष्ठति । स्वामिनम् — गरुत्मतो ऽंशे निरन्तर-स्थितिम् श्री-सुदर्शनस्यालस्यम् अन्तरा धारणं कर्तुं शक्तः खलु सर्वाधिको भवेत् । वाक्-प्रवृत्त्या स्वर-मालाभिः स्तुत्वा — मनो विना, वाक्-प्रवृत्ति-मात्रम् एव स्वर-माला जाताः । रसना-परिवर्तनानि सर्वाणि शब्द-स्वरूपाणि भवन्ति । स्तुत्वाश्रयितुं [[P76]] प्राप्तवान् — अयम्, आश्रित्य न स्तुतवान्; स्तुत्वाश्रितः । प्राणो मत्-प्राणं कृतवान् यत्-प्रकारम् अहम् न जानामि — प्राणः — निरुपाधिकः सर्वात्मा । “लोकानां सर्वेषाम् एक-प्राणः” (स॰ ८.१.५), “आत्मन आकाशः” (तै॰ आनं॰ १), “सर्वात्मा” (यजु॰ आ॰ प्र॰ ३) । मत्-प्राणम् — अत्यन्त-निहीनं माम्, यत्-प्रकारं कृतवान् न जानामि । विभुः स्वयम् अणुं माम् “एष ह्य् एव आनन्दयाति”, “अनवधिकानन्द-परमावधौ स्थितो ऽहम्” इति स्व-तुल्यानन्दवन्तम् अकरोत् । सर्व-शरीरी स्व-शरीर एकम् अलभ्यं लब्धवान् इव स्व-शिरसा वहति किल । अहम् न जानामि — अनुभूय निमग्नो भवामि, न तद् वाचो गोचर इत्य्-आह । उपकार-स्मृतिश् च तस्यैवेति वा ॥ ४ ॥
 
@@ -142,7 +141,7 @@ And He holds in His hands, the discus valiant.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रयोजनान्तर रहित नित्यमुक्तों के निर्वाहक भगवान् ने नित्यसंसारी मेरे ऊपर जो महोपकार किया, उस का वर्णम, में नहीं कर सकता; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -203,5 +202,99 @@ And He holds in His hands, the discus valiant.
 \(i\) The Lord gives Himself to those who long for Him exclusively, cutting out all other desires. All other desires gone, the sins also vanish. Oh, what a wonder, the Lord of the Eternal Heroes lavishes His bounty on a worldling like the Āḻvār, and the latter, a mere speck enjoys the bliss and beatitude, on a par with the infinite Lord, if not more!
 
 \(ii\) The hymns come off effortlessly; the Āḻvār has only to set his tongue in motion, and there we have the mellifluous songs, sending the listeners, in all ages and climes, into raptures.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram, AzhwAr meditates upon emperumAn being the leader of nithyasUris (eternally free souls of paramapadham) yet accepted AzhwAr who is very lowly and becomes emotional thinking about emperumAn’s great favour.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I praised emperumAn who has the vehicle, weapons etc to protect/nurture those who are exclusively focussed on him, and attained him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “emperrumAn who is having ananya prayOjanars (who exist for exclusive enjoyment of emperumAn) and nithyasUris who never engage in any act of ulterior benefits, and who is beyond the reach of nithyasUris, performed great favour towards me who is a nithya samsAri (fully materialistic). I cannot comprehend such great favour of his”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEvi – (being ananya prayOjana) united  
+ninRu – staying firmly  
+thozhuvAr – those who enjoy  
+vinai – sins (which are hurdles for such enjoyment)  
+pOga – to be destroyed (naturally)  
+mEvum – (he) uniting (with them)  
+pirAn – great benefactor  
+thUvi – wings (to bring him to where they were as said in periya thirumozhi 9.2.8 “*anjiRaip puLLum onRu ERi vandhAr*“)  
+am – having beauty  
+puL – periya thiruvadi (garudAzhwAr)  
+udaiyAn – having as vehicle  
+adal – for battle (as said in periya thiruvanthAdhi 87 “*kaikazhalA nEmiyAn nam mEl vinai kadivAn*” (one who has the sudharSana chakra in his hands to eliminate our sins), having it for destruction of the enemies of the devotees)  
+Azhi – having thiruvAzhi (divine chakra)  
+ammAn thannai – sarvESvara  
+nA – for the tongue  
+iyalAl – action  
+isai – in the form of a song  
+mAlaigaL – with collections (garlands)  
+Eththi – glorifying  
+naNNa – activity  
+peRREn – I got;  
+Avi – my antharyAmi (indwelling super soul), who sustains me  
+en – my (body’s)  
+Aviyai – AthmA (soul – me)  
+seydha ARRai – manner in which he made me praise him, made me enjoy that and desire for that  
+yAn – I  
+aRiyEn – (as “*Evam vidham*” (in this manner)) cannot examine and know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn , a great benefactor unites with those who are united and are firmly staying and enjoying him, to have their sins destroyed; he is having beautiful winged periya thiruvadi as vehicle, having the thiruvAzhi to help him in battle; I got to engaging in glorifying through my mouth by offering the collections of the words which come out in the form of songs from my tongue; I cannot examine and know his being my antharyAmi and sustaining me and favouring me in making me praise him, making me enjoy that and desire for that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEvi ninRu thozhuvAr* – After approaching him, instead of begging for ulterior results and leaving as said in “*dhEhimE dhadhAmi thE*” (You fulfil my desires, I will give you this \[in return\]), these are the ones who worship emperumAn, having him as the result/goal exclusively as said in mudhal thiruvanthAdhi 26 “*vazhuvA vagai ninaindhu vaigal thozhuvAr*” (continuously thinking about him and worshipping him every day). Those who worship him saying as in nAchchiyAr thirumozhi 9.7 “*inRu vandhu iththanaiyum seydhidap peRil …*” (If I am able to serve you in this manner, I will desire for more such service).
+- *vinai pOga* – Would they still have sin \[after approaching emperumAn\]? Yes, to be freed from sins that lead their heart to ulterior benefits.
+- *mEvum pirAn* – Just as the AthmA pursued emperumAn without any other expectation, emperumAn too pursued the AthmA without any other expectation; in the mean time, since there is no place to rest for the sins, they will naturally vanish. AzhwAr himself said in periya thiruvanthAdhi 30 “*valvinaiyAr thAm – madi adakki niRpadhanil – mINdu adi eduppadhanRO azhagu*” (Those sins – instead of staying here where there is no space – isn’t it better for them to leave this place?).
+- *pirAn* – One who is having such helping of others as his natural quality.
+
+Previously, AzhwAr explained about those who were initially focussed on ulterior benefits and then became focussed on bhagavAn himself; now, he explains about those who never focussed on anything other than emperumAn; he is talking about emperumAn having anantha \[AdhiSEshan\] , vainathEya \[garudan\] et al \[as his servitors\].
+
+- *thUvi* – Wings. This implies that emperumAn has the means which will carry him, wherever he desires.
+- *am puL* – Having the greatness of being beautiful as explained in sthOthra rathnam 41 “*thvadhanghrisammardhagiNAngaSObhinA*” (shining due to being identified by the scars caused by pressing of your divine feet).
+- *adal Azhi* – Since his devotees have always unnecessary fear (for emperumAn‘s safety), he always carry his weapons. adal – midukku – pride.
+- *ammAn thannai* – As he is sarvAdhika (greater than all), he is expert in remaining seated on periya thiruvadi (garudAzhwAr) always and in holding the thiruvAzhi AzhwAn (sudharSana chakra) always.
+- *nA iyalAl isai mAlaigaL Eththi* – Without the engagement of the mind, his actions of speech themselves became a garland of words. Whenever he twists his tongue, it will result in beautiful poem and tune.
+- *Eththi naNNap peRREn* – He did not perform something and sing his praises; his praises were the activities.
+- *Avi en Aviyai seydha ARRai yAn aRiyEn* – Avi – nirUpAdhika sarvAthmA (unconditionally present in every entity as antharyAmi). thiruvAimozhi 8.1.5 “*ulagangetkellAm Oruyir*” (he is the soul of entire world), thaiththirIya upanishath “*Athmana AkASa: sambhutha:*” (ether appears from paramAthmA), “*sarvAthmA*” (AthmA of all).
+- *en Aviyai* – Me who is very lowly.
+- *seydha ARRai aRiyEn* – He who is vibhu (omnipresent), made that me who is aNu (miniscule) attain bliss which matches his, as said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (He only gives pleasure to jIvAthmA) and thiruvAimozhi 4.5.3 “*vIvil inbam miga ellai nigazhndhanan*” (endless bliss of continuous \[joyful\] aspects occurred). How amazing that emperumAn who is sarvaSarIrI (soul of all), selects one of his forms/bodies and blesses great results to him.
+- *yAn aRiyEn* – We can only get drowned in the experience and cannot speak about it. Even upakAra smruthi (remembering the favour with gratitude) is his.
+</details>
 </details>
 </details>

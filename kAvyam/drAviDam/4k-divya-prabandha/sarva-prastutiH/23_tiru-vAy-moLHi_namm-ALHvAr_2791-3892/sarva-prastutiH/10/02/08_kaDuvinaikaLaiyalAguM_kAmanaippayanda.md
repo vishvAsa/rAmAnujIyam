@@ -1,7 +1,6 @@
 +++
 title = "०८ कडुविनैकळैयलागुं कामनैप्पयन्दकाळै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०१ - ०८</summary>
 
 कडुविनैकळैयलागुं कामनैप्पयन्दकाळै  
@@ -35,7 +34,7 @@ and your bad karma will go away.
 दॆम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 क्रूरांहस्-सुख-नाश्यम् अस्तु जनितुः कामस्य यूनो ऽनिशं
 स्वात्मोत्सर्ग-धिया गृहीतम् उज्ज्वलम् अनन्ताख्यं पुरं चक्षते ।
@@ -172,5 +171,91 @@ L
 \(i\) Saint Nammāḻvār exhorts the pious Vaiṣṇavas around, to proceed to holy Aṉantapuram and behold the lovely feet of the Lord, reclining there on serpent-couch. The form, this exhortation assumes, is noteworthy; even as people are proceeding towards the holy centre, their deadly sins fall off, this is how the Āḻvār puts it.
 
 \(ii\) Here is an interesting anecdote; Maṇakkāl Nampi, the preceptor of Āḷavantār (Yāmunācārya) had taught the distinguished disciple all but Yoga Śastra, which was deliberately left over, to be taught by a great Yogi, by name Kurukaikkāvalappaṉ. When Āḷavantār approached the Yogi in question for learning from him the Yogic secrets, the latter fixed up a date on which Āḷavantār was to meet the preceptor again and start receiving instructions in Yoga. The appointed date was duly noted in a small scrap of paper and it was kept by Āḷavantār in safe custody. But then, the ‘Tirumoḷi’ and ‘Tiruvāymoḻi’ festivals, each of ten days’ duration, went on at a stretch in Śrīraṅgam, with the special service of the Arayar, the temple minstrel, in the holy presence of Lord Raṅganātha. Āḻavantār was an active participant, being at the head of the distinguished gathering of listeners. When this particular song was recited with great emphasis by the Arayar, facing Āḻavantār, the latter reacted so well that he at once set out for Aṉantapuram along with his disciples. As Nampiḷḷai would put it, Āḷavantār reacted, as above, because that was the surest way of securing contact, rather, becoming associated with Nammāḻvār, within the meaning of the phrase “My men” (Namarkaḷ), occurring in this song. Well, one of those days, when he was staying in holy Aṉantapuram worshipping Lord Padmanābha, Āḷavantār recollected that he was to meet Kurukaikkāvalappaṉ, the Yoga instructor and looked up the chit, in his custody. It so happened that it was the very day on which he had to meet the Yogi and Āḷavantār heaved a sigh of grief, saying, “What a pity! I have not got a special vehicle to transport me just now!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr invites SrIvaishNavas saying “Please go to thiruvananthapuram to see the divine feet of sarvESvaran who is mercifully resting there”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadu vinai – cruel sins (which are the reasons for delay in attaining the result)  
+kaLaiyal Agum – can be eliminated  
+kAmanai – kAma (cupid, who is famous for his beauty)  
+payandha – one who created  
+kALai – krishNa who did not lose his youth (even after that)  
+ida vagai – as his abode  
+koNdadhu – had  
+ezhil – beauty  
+aNi – having  
+ananthapuram – thiruvananthapuram  
+enbar – is said;
+
+(there)  
+padam udai – having hoods (which are expanded due to being in contact with emperumAn)  
+aravil – in the divine serpent mattress  
+paLLi – in mercifully resting  
+payinRavan – of the one who is very involved  
+pAdham – divine feet  
+kANa – to see and enjoy  
+namargaL uLLIr – oh our people  
+nadaminO – start walking;
+
+(not having to think that no one informed)  
+nAm – we (who know the greatness of emperumAn)  
+umakku – for you  
+aRiya – to know  
+sonnOm – have told.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Cruel sins can be eliminated. It is said that krishNa who did not lose his youth even after creating kAma, is having beautiful thiruvananthapuram as his abode. Oh our people! Start walking towards such thiruvananthapuram to see and enjoy the divine feet of the one who is very involved in mercifully resting on the divine serpent mattress with hoods. We have told this for you to know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadu vinai kaLaiyal Agum* – We can get rid of the cruel sins which cannot be eliminated by our own efforts.
+- *kAmanaip payandha kALai* – I have to instruct you only until you see him! He is the one who created kAma who bewilders the whole world with his beauty. When both (krishNa and kAma) are seen together, one will think “kAma is mistakenly identified as beautiful”. Even what is said in “*prasavAnthancha yauvanam*” (youth remains only until one becomes pregnant), is not applicable here.
+- *ida vagai koNdadhu enbar* – All the learned ones say that he has taken this place as his abode and will remain blissful; “*padhmanAbham vidhurbudhA:*” (Learned ones know about padhmanAnAbha).
+- *ezhil aNi ananthapuram* – Nothing new can be done in paramapadham; this is the unique greatness here over there \[here, the town can be newly decorated\].
+- *padam udai aravil* – The blossoming which happens when sarvESvaran reclines on him, is highlighted here in “*padam udai aravu*“.
+- *paLLi payinRavan* – The mattress is so cozy that even the naturally omniscient lord will become unconscious while resting on it.
+- *pAdham …* – All of you who are my brethren in thinking to see his divine feet as said in thiruvAimozhi 9.4.5 “*vari vAL aravinaNaip paLLi koLginRa kariyAn kazhalE kANak karudhum karuththu*” (Dark-hued emperumAn is mercifully resting on the serpent mattress which has stripes and radiance; my intellect is thinking to see the divine feet of such emperumAn). During an adhyayana uthsavam, when araiyar recited this pAsuram, ALavandhAr heard it and thought “We should have a connection with AzhwAr \[by following his instructions\]” and immediately gathered SrIvaishNavas who are his disciples, and mercifully went to thiruvananthapuram.
+- *nAm* – We who know the nature of his merciful resting posture and say as in thiruvAimozhi 3.7.1 “*yavarElum avar – emmai ALum paramar*” (anyone who has the wealth of worshipping emperumAn, is my lord).
+- *umakku aRiyach chonnOm* – We have told you, who are having the desire to see such form of emperumAn, to know about it.
+</details>
 </details>
 </details>

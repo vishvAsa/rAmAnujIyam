@@ -1,7 +1,6 @@
 +++
 title = "११ अवनैविट्टगन्रुयिराऱ्ऱगिल्ला अणियिळैयाय्चियर्मालैप्पूशल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७१ - ११</summary>
 
 अवनैविट्टगन्रुयिराऱ्ऱगिल्ला अणियिळैयाय्चियर्मालैप्पूशल्  
@@ -14,7 +13,7 @@ title = "११ अवनैविट्टगन्रुयिराऱ्ऱ�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तं विहाय दूरे भूत्वा प्राणं [[धतुमसमर्थानां|धर्तुम् असमर्थानां]] धृताभरणानां गोपीनां सन्ध्याक्रोशम्, तं विहाय विश्लेषस्यैव क्लेशं प्राप्य सुन्दर कुरुका-पुरी-शठकोपेन मारेण । अवनिं भुक्त्वोद्गीर्णवत उपर्य् उक्ते सहस्र एतद्-दशकम् आदाय, अवन्याम् आक्रुश्य स्थित्वोज्जीवत दासास् तम् उक्तं व्यामोहवन्तम् उपगम्याश्रय ॥ ११ ॥
 </details>
@@ -37,7 +36,7 @@ and worship him and you will be saved.
 गोपियरु कृष्णनन्नु बिट्टिरलारदे तम्म प्राणवन्नु धरिसलु शक्तियिल्लदवरागि अवन्नन्ने कायुत्ता, आभरणगळन्नु धरिसि, अलङ्कारगॊण्डु सायङ्कालदल्लि अवनु गोमगळन्नु मेयिसि कॊण्डु काडिनिन्द बरुमदन्ने ऎदुरु नोडुत्तिद्दरष्टे. अवनु बरुमदु तडवायितॆन्दु अवरु अत्तुकरॆदु रम्पाट माडिदन्तॆ सुन्दरवाद कुरुहूरिन मारनाद शटगोपरु तानू स्वामिय न्नु बिट्टगलि जीविसलु शक्ति इल्लदवरागि, सॊरगि, अवन विषयदल्लि हाडिद ई हत्तु पद्यगळन्नु कलितु अवन कृपॆगॆ पात्ररागि, अवन विषयदल्लि प्रेममळ्ळ भक्तरे\! भूमियन्नु उण्डु, प्रळयदल्लि मत्तॆ सृष्टिसि, तन्न आश्रितर विषयदल्लि प्रीति उळ्ळवनाद अवनन्नु सेरि, नमस्करिसि, भक्तियिन्द ई हाडु गळन्नु हाडि. हागॆ माडिदरॆ, नीम ई भूमियल्लि चॆन्नागि बाळुविरि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 पद्माक्षत्व-प्रसिद्ध्या जगद्-अवन-तया भव्यताद्यैश् च सार-
@@ -110,13 +109,13 @@ Worshipping Tirumāl, [the Lord] mentioned therein
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, [[तस्मिश्चापल्यवन्तः|तस्मिंश् चापल्यवन्तः]], एतद् [[दशकम|दशकम्]] उक्त्वा तं लभध्वम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 तं विहायेत्य्-आदि - तं विश्लिष्य स्व-स्व-प्राणम् आदाय धारण-क्षमतां विना, तस्यागमनस्य निदानत्वेनालंकृताभरणानां गोपाङ्गनानाम् । "कुचयोर् उपरि कुंकुमोदस्य निवृत्तिर् यथा स्यात् तथा प्रविश्य" (नाच्यार् ति॰ मो॰ १.८.७) इत्य् उक्त-प्रकारेण तस्यागमनस्य निदानतया स्वा अलंकृत्य, आगमन-योग्ये काल आगमनादर्शनेन, श्री-गोप-व्रजे पंच-लक्ष-गृहेषु वनितानां कृष्ण-विरह एकस्यां सन्ध्यायां
 
@@ -128,7 +127,7 @@ Worshipping Tirumāl, [the Lord] mentioned therein
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 स्वप्राप्तिकालम विभावयतीन्दिरेशे कृष्णे गवामवनधर्मिणि गोपिकानाम् । सायंसमागमविलम्बिनि योऽवसाद आसीत्स एव नवमे स्फुरितश्शठारेः ॥ ८६ ॥
@@ -143,7 +142,7 @@ Worshipping Tirumāl, [the Lord] mentioned therein
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में यह बता रहे हैं कि सर्वेश्वर के विषय में अति आतुर हे भक्तजन ! आप लोग इस दशक का गानकर प्रभु को प्राप्त कीजिये ।
 
@@ -209,5 +208,80 @@ Worshipping Tirumāl, [the Lord] mentioned therein
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This end-song reveals the benefit of chanting this decad, wherein the Āḻvār suffers the pangs of separation like unto those gone through by the Gopīs (damsels of Virundāvan [Vṛndāvana]) at dusk, unable to put up with the delayed appearance of Kṛṣṇa. The chanters of this decad are assured of salvation, namely, eternal service at the feet of the Lord, without their suffering the pangs of separation from the Lord, as in the case of the Gopīs and the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who desire him, recite this decad and attain him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanai vittu aganRu – being separated from krishNa who is greatly enjoyable  
+uyir ARRagillA – those who cannot sustain themselves  
+aNi izhai – wearing ornaments, expecting his arrival  
+Aychchiyar – gOpikAs  
+mAlai – in the evening time  
+pUsal – the way they called out, having not seen his arrival  
+avanai vittu agalvadhaRkE – due to being separated from him  
+irangi – anguished  
+aNi kurugUr – being the controller of beautiful AzhwArthirunagari  
+satakOpan mARan – nammAzhwAr  
+avani – earth  
+uNdu – consumed so that the deluge does not consume it  
+umizhndhavan mEl – on the one who spat it out  
+uraiththa – mercifully spoke  
+AyiraththuL ivai paththum koNdu – pursuing this decad among the thousand pAsurams  
+avani uL – in the earth  
+alaRRi ninRu – calling out in group, out of love  
+thoNdIr – Oh those who are desirous of enjoying \[emperumAn\]!  
+achchonna mAlai – krishNa who is attached to his devotees, who is explained there  
+naNNith thozhudhu – reaching and worshipping him  
+uymmin – uplift!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+gOpikAs who cannot sustain themselves being separated from the greatly enjoyable krishNa, were wearing ornaments, expecting his arrival and called out for him having not seen his arrival in the evening time; nammAzhwAr, the controller of AzhwArthirunagari, anguished due to being separated from him, mercifully spoke about this on him who consumed the earth so that the deluge does not consume it and spat it out. Oh those who are desirous of enjoying him! Pursuing this decad among the thousand pAsurams, in the earth, calling out in group, out of love for krishNa who is attached to his devotees, who is explained there, reach him, worship him and uplift yourself. This decad reflects the gOpikAs individually calling out for krishNa as well as one gOpikA joining a group of gOpikAs and calling out for him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanai vittu aganRu uyir ARRagillA aNi izhai Aychchiyar* – The gOpikAs who separated from him and are unable to sustain themselves, have decorated themselves eagerly expecting his arrival. As said in in nAchchiyAr thirumozhi 8.7 “*kongaimEl kungumaththin kuzhambazhiyap pugundhu*” (enter to have the kumkum decorations on bosoms to fade away), decorating themselves expecting krishNa’s arrival, and as he did not arrive at the expected time, the gOpikAs of the five lakh families of thiruvAyppAdi (gOkulam), due to their sorrow in separation from krishNa, called out.
+- *avanai vittu agalvadhaRkE irangi* – AzhwAr alone suffered the collective suffering of all those girls.
+- *avani uNdu umizhndhavan mEl uraiththa* – AzhwAr mercifully spoke this about the divine feet of sarvESvara who protected everyone during the danger of deluge and created them again! This pAsuram should be read us “thoNdIr – aNi kurugUrch chatakOpan mARan, avani uNdumizhndhavan mEl uraiththa AyiraththuL – avanai vittagalvadhaRkE irangi – avanai vittaganRuyir ARRagillA aNi izhai Aychchiyar mAlaip pUsal – sonna – ippaththum koNdu – ammAlai naNNith thozhudhu – avani uL alaRRi ninRuymmin”. AzhwAr is saying this to get emperumAn to lift him up from the deluge of separation.
+- *achchonna mAlai naNNith thozhudhu – avani uL alaRRi ninRu uymmin thoNdIr* – Reaching emperumAn who can create such great desire in us for him, worshipping him, oh those who are desirous towards him! Call out incoherently, standing on this earth and seek to be uplifted. Those who recite these pAsurams need not call out like me; there is no shortcoming for the result unlike me who desired saying “*en solli uyvan*” (how will I be saved?)
+</details>
 </details>
 </details>

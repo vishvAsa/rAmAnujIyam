@@ -1,7 +1,6 @@
 +++
 title = "१० विदिवगै पुगुन्दनरॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८० - १०</summary>
 
 विदिवगै पुगुन्दनरॆन्रु नल्वेदियर्  
@@ -33,7 +32,7 @@ and shining pots with water to welcome them .
 बॆळगि, उपचरिसिदरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्मद्-भाग्यात् परमम् [[अविशन्तेति|अविशन्न् इति]] सद्वेद-वेद्याः
 स्वीये स्थाने क्रमम् अजहतः क्षालयामासुर् अङ्घ्रिम् ।
@@ -169,5 +168,126 @@ Vessels, full of water with coconut lids, and lamps auspicious.
 \(i\) The ‘Nitya Sūrīs’, the Eternal Angels, who never passed through the gruelling mill of Saṃsāra and are, therefore, known as⁴ aspriṣṭa Samsārīs’, honour the ‘Released Souls’ just entering Heaven on such a grand scale, without the slightest tinge of superiority complex. What makes them admire the new entrants and honour them, by enthroning them and washing their feet, is the fact that these men come from the land of dark nescience, affording very little scope for God-love and yet they are steeped in selfless love of God, too deep for words, and thus have an edge over the ‘Nityās’ themselves. If the ‘Nityās’ are pure and uncontaminated, it is by-no-means surprising for there is hardly any risk of contamination in Heaven, where they have been all along. On the other hand, it is indeed praiseworthy that those on Earth, situated as they are, should ever be able to turn their attention God-ward and, much less, love Him solely for His sake, with no strings attached.
 
 \(ii\) The faces of the damsels in Heaven brighten up, all the more, due to sheer joy at the sight of these new-comers, like unto the jubilant mother, regaled by the home-coming of the way-Ward son who had strayed, for long, in distant lands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr mercifully explains the way the nithasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vidhi vagai – by the order of ISvara, in the form of our fortune  
+pugundhanar – the SrIvaishNavas arrived and entered;  
+enRu – being pleased  
+nal vEdhiyar – the nithyasUris who are well versed in vEdham (as said in purusha sUktham “*sAdhyAssandhi dhEvA:*“) and having distinguished nature  
+padhiyinil – in their respective abode  
+pAnginil – in an honourable manner  
+pAdhangaL kazhuvinar – cleansed the divine feet (of such SrIvaishNavas);  
+nidhiyum – bhagavAn’s pAdhukA which are said as the wealth for devotees as said in sthOthra rathnam “*dhanam madhIyam*”  
+nal suNNamum – distinguished thiruchchUrNam (fragrance powder, which acquired its greatness due to the contact with the divine form of bhagavAn)  
+niRai kudam – pUrNa kumbam (sacred pot filled with water)  
+viLakkam – mangaLa dhIpams (auspicious lamps)
+
+(due to the sighting of the SrIvaishNavas)  
+madhi – shining like a full moon  
+mugam – having face  
+madandhaiyar – divine damsels who have the humility revealing their subservience  
+vandhu – coming forward  
+Endhinar – carried.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The SrIvaishNavas arrived and entered paramapadham by the order of ISvara, in the form of our fortune; being pleased, the nithyasUris who are well versed in vEdham and having distinguished nature cleansed the divine feet of such SrIvaishNavas, in an honourable manner, in their respective abode; divine damsels who have the humility revealing their subservience and face shining like a full moon, came forward to welcome the SrIvaishNavas, carrying bhagavAn’s pAdhukA which are said as the wealth for devotees as said in sthOthra rathnam “*dhanam madhIyam*“, distinguished thiruchchUrNam, pUrNa kumbams  and mangaLa dhIpams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vidhi vagai pugundhanar enRu* – Some consider that the words uttered by these nithyasUris, that is “*vaigundham puguvadhu maNNavar vidhiyE!*” (What a bhAgyam (fortune) for these SrIvaishNavas to arrive here!) as not apt, and say “What fortune did we have for them to arrive here?” They would say “Isn’t it our fortune that these great personalities who remained as ananya prayOjanar (those who have no expectation other than kainkaryam) and enjoyed bhagavAn’s qualities even while being in samsAram where worldly pleasures are abundant, and who are hailed as in thiruviruththam 79 ‘*viNNuLArilum sIriyar*‘ (those who are greater than the residents of paramapadham)?” There, in the previous pAsuram, they (nithyasUris) said “*vaigundham puguvadhu \[maNNavar vidhi\]*” \[Focus is on the bhAgyam of SrIvaishNavas to enter paramapadham\]; here, they are saying “*vidhi vagai\] pugundhanar*“; as “*pugundhanar*” (entered) is in past tense, it is focussed on the bhAgyam of the nithyasUris.
+- *nal vEdhiyar* – Those who are revealed in vEdhams as in yajur vEdham “*yathrarshya:prathamajAyE purANA:*” (those seers who are born in the beginning and are ancient), purusha sUktham “*pUrvE sAdhyA: santhi dhEvA:*” (the dhEvAs (divine personalities) who are present everywhere and are the refuge) and rig vEdham – vishNu sUktham “*thadhviprAsO vipanyavO jAgruvAgumsa: samindhathE*” (The best, vast abode of vishNu, paramapadham, which is reached by nithyasUris who are filled with wisdom, are always engaged in devotion and are careful).
+- *padhiyinil* – anantha, vainathEya et al taking the SrIvaishNavas to their divine abodes.
+- *pAngu …* – Without showing any discrimination thinking “he was a samsAri chEthana (bound soul); we are asprushta samsAra gandhar (those who are untouched with the defects of samsAra)”, seating the SrIvaishNavas on the throne, they would remain below aptly and clean their divine feet.
+- *nidhi …* – At that time, the divine damsels who serve bhagavAn would come forward to welcome the SrIvaishNavas. They will be carrying the pAdhukAs which are the wealth for SrIvaishNavas, thiruchchuNNa prasAdham (divine fragrant powder remnants), pUrNa kumbams (divine pots filled with water) and mangaLA dhIpams (auspicious lamps).
+- *madhi muga madandhaiyar* – The damsels whose faces are shining like a full moon due to the joy of seeing them just as the face of a mother will become on seeing her child returning from far away land.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr mercifully explains the way the nithyasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
+
+*vidhi vagai pugundhanar enRu nal vEdhiyar*  
+*padhiyinil pAnginil pAdhangaL kazhuvinar  
+nidhiyum naRchuNNamum niRai kuda viLakkamum  
+madhi muga madandhaiyar Endhinar vandhE*
+
+The SrIvaishNavas arrived and entered paramapadham by the order of ISvara, in the form of our fortune; being pleased, the nithyasUris who are well versed in vEdham and having distinguished nature cleansed the divine feet of such SrIvaishNavas, in an honourable manner, in their respective abode; divine damsels who have the humility revealing their subservience and face shining like a full moon, came forward to welcome the SrIvaishNavas, carrying bhagavAn’s pAdhukA which are said as the wealth for devotees as said in sthOthra rathnam “*dhanam madhIyam*“, distinguished thiruchchUrNam, pUrNa kumbams  and mangaLa dhIpams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। श्रीवैगुण्डनादऩिऩ् आणैयिऩ् पेरिल् नित्यसूरिगळुम् तिव्याप्सरस्सुक्कळुम् अडियार्गळै आदरित्त विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*विदि वगै पुगुन्दऩर् ऎऩ्ऱु नल् वेदियर्*  
+*पदियिऩिल् पाङ्गिऩिल् पादङ्गळ् कऴुविऩर्*  
+*निदियुम् नऱ्सुण्णमुम् निऱै कुड विळक्कमुम्*  
+*मदि मुग मडन्दैयर् एन्दिऩर् वन्दे*
+
+“नम्मुडैय पाक्यम् अडियाग ईच्वरऩिऩ् आणैयिऩ् पेरिल् इन्द अडियार्गळ् वन्दु पुगुन्दार्गळ्” ऎऩ्ऱु सिऱन्दवर्गळाग वेदान्दत्तिल् काट्टप्पट्ट नित्यसूरिगळ् तङ्गळ् इरुप्पिडङ्गळिल् उबसारङ्गळुडऩ् अडियार्गळुडैय तिरुवडिगळै विळक्किऩार्गळ्। अडियार्गळुक्कु मिगच् चिऱन्द तऩमाऩ ऎम्बॆरुमाऩिऩ् तिरुवडि निलैगळैयुम् ऎम्बॆरुमाऩ् तिरुमेऩि सम्बन्दम् पॆऱ्ऱदाल् सिऱन्ददाऩ तिरुच्चूर्णत्तैयुम् पूर्ण कुम्बङ्गळैयुम् मङ्गळदीबङ्गळैयुम् पूर्णसन्द्रऩैप् पोऩ्ऱ मुगत्तैयुम् मडप्पत्तैयुम् उडैय तिव्य अप्सरस्सुक्कळ् एन्दिक्कॊण्डु वन्दार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम्-  
+आळ्वाररु नित्यसूरिगळु हेगॆ संसारदिंद श्रीवैकुंठक्कॆ प्रयाणिसिद श्रीवैष्णवरन्नु प्रशंसिसुत्तारॆ ऎंदु करुणॆयिंद विवरिसुत्तारॆ.  
+***विदिवगै पुगुन्दनर् ऎन्‍ऱु नल् वेदियर्,  
+पदियिनल् पाङ्गिनिल् पादङ्गळ् कऴुविनर् ,  
+निदियुम् नल् शुण्णमुम् निऱैकुडविळक्कमुम्,  
+मदिमुग मडन्दैयर् एन्दिनर् वन्दे ॥***  
+श्रीवैष्णवरु ईश्वरन आज्ञॆय मेरॆगॆ नम्म अदृष्टद रूपदल्लि परमपदक्कॆ आगमिसि, प्रवेशिसिदरु. ऎंदु अत्यंत आनंदभरितवाद वेदगळल्लि निपुणराद मत्तु विशिष्टवाद गुणवुळ्ळ नित्यसूरिगळु अंतह श्रीवैष्णवर पादगळन्नु मर्यादॆय रूपदल्लि तम्म तम्म वासस्थानगळल्लि तॊळॆदरु. तम्म सेवकत्ववन्नु प्रतिबिंबिसुवंतॆ विनम्रवागिरुव , पूर्ण चंद्रनंतॆ हॊळॆयुत्तिरुव मुखवन्नु हॊंदिरुव दिव्य कन्यॆयरु मुंदॆ बंदु श्रीवैष्णवरन्नु बरमाडिकॊंडरु. स्तोत्ररत्नम् नल्लि हेळिरुव हागॆ “धनम् मदीयम्” ऎंदु अवरु भक्तरिगॆ ऐश्वर्‍यवागिरुव भगवंतन पादुकॆगळन्नु , विशिष्टवाद तिरुच्चूर्णम्, पूर्ण कुंभम् मत्तु मंगळ दीपगळन्नु हिडिदिद्दरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** ई संसारं नुंडि श्रीवैकुंठानिकि चेरुकुन्न श्रीवैष्णवुलनु नित्यसूरुलु प्रशंसिंचिन तीरुनु दयतो आळ्वारु विवरिस्तुन्नारु.
+
+विदिवगै पुगुंदनर्‌ ऎन्ऱु नल्‌ वेदियर्‌  
+पदियिनिल्‌ पांगिनिल्‌ पादंगळ्‌ कळुविनर्‌  
+निदियुं नऱ्चुण्णमुं निऱै कुड विळक्कमुं  
+मदि मुग मडंदैयर्‌ एंदिनर्‌ वंदे
+
+एनाटि अदृष्टमो  ईश्वर संकल्पमुतो श्रीवैष्णवुलु परमपदान्नि चेरुकॊनि लोनिकि  प्रवेशिंचारु; वेद प्रावीण्यं उन्न नित्यसूरुलु संतोषिंचि गौरवप्रदंगा श्रीवैष्णवुल दिव्य पादालनु कडुगुतारु;  स्तोत्र रत्नंलो “धनं ​​मदीयं” – भगवानुडि पादुकलु भक्तुलकु गॊप्प संपद अनि चॆप्पबडिनट्लुगा, भगवानुडि पादुकलतो, तिरुचूर्णमु, पूर्ण कुंबमुलु मरियु मंगळ दीपमुलतो दिव्य मुख तेजमुतो मॆरुस्तुन्न दिव्य अप्सरसलु अति विनय गौरवालतो श्रीवैष्णवुलनु स्वागतिंचडानिकि मुंदुकु वस्तारु.
+</details>
 </details>
 </details>

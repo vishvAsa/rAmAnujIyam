@@ -1,7 +1,6 @@
 +++
 title = "११ कॊण्डमूर्त्ति ओर्मूवराय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६३ - ११</summary>
 
 कॊण्डमूर्त्ति ओर्मूवराय् कुणङ्गळ्पडैत्तळित्तुक्कॆडुक्कुम्  
@@ -14,7 +13,7 @@ title = "११ कॊण्डमूर्त्ति ओर्मूवरा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[गृहीतमूर्तयोऽद्वितीयास्त्रयो|गृहीत-मूर्तयो ऽद्वितीयास् त्रयो]] भूत्वा गुणानां सृष्ट्वा रक्षित्वा संहरत् तत्, [[पुण्डरीकनाभेर्जलशायिनः|पुण्डरीक-नाभेर् जल-शायिनः]] [[पितुरेव|पितुर् एव]] दास । [[दासदासदासेन|दास-दास-दासेन]] [[शठको- पेन|शठकोपेन]] प्रणीते [[सहस्र|सहस्रे]] [[एतद्दशकम्|एतद्-दशकम्]] दृष्ट्वा गातुं शक्तानां पापं निवर्तेत [[रात्रि- दिवसम्|रात्रि-दिवसम्]] ॥ ११ ॥
 </details>
@@ -36,7 +35,7 @@ they will have no results of their karma, day or night.
 इदु ई हत्तु पाशुरगळ फलश्रुति. ई हत्तु पाशुरगळन्नु अर्थतिळिदु हाडबल्लवरिगॆ इन्द्रि यगळिन्द हिंसॆ पडुव कष्ट इरदु. अवर पापगळू तॊलगि होगुवम ऎन्दु फलश्रुति हाडिद्दारॆ आऴ्वाररु. मूरु गुणगळु अन्दरॆ त्रिगुणगळाद सत्व, रजस्सु, तमस्सु ऎम्ब मुरक्कू ऒप्पुवन्तॆ मूरु रूपगळन्नू धरिसिदवनु श्रीमहाविष्णु. सत्वगुण हॊन्दिदवनु ताने आद श्रीमन्नारा यण, रजोगुण हॊन्दिदवनु चतुर्मुखब्रह्म. अवनिगॆ जगत् सृष्टिय कार्यवन्नु वहिसिद. तमोगुण उळ्ळवनुपरमशिव. अवनु ब्रह्मनपुत्र, विष्णुविनमॊम्मग अवनिगॆ जगत्तिन लयव्यापार वन्नु महाविष्णु वहिसिद जगत्तिन रक्षणॆयन्नु ताने हॊत्तुकॊण्ड. जगत्तिन आदिपुरुष श्रीमहाविष्णु ऎम्बुदु अवन नाभीकमलवन्नु नोडिदरे तिळियुत्तदॆ, क्षीर समुद्रदल्लि मलगिकॊण्डे अवनु प्रपञ्चद ऎल्ल आगुहोगुगळन्नू गमनिसुत्तिद्दानॆ. जगद्व्या पारवन्नु नडॆसुत्तिद्दानॆ. अन्था जगदॊडॆयनिगॆ, कोटिलॆख्कदष्टु सेवकरु. आ सेवकर, दासर, दासर, दासर दास नानु ऎन्दु नम्रतॆयिन्द हेळुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निस्तुल्यास् त्रि-गुणावहाकृति-धरा भूत्वा त्रयस् ते जगत्
 सृष्ट्वाऽऽरक्ष्य च हिंसतः \* कमल-नाभेस् तोय-शायीशितुः ।
@@ -93,19 +92,19 @@ And who, during deluge, did on the vast expanse of water recline.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, [[एतद्दशकमभ्यस्यतां|एतद् दशकम् अभ्यस्यताम्]] [[निरन्तरमिन्द्रियैरात्मनः|निरन्तरम् इन्द्रियैर् आत्मनः]] प्रयुज्यमाना बाधा [[निवर्तेतेत्याह|निवर्तेतेत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[गृहीतमूर्तयोऽदितीयास्त्रयो|गृहीत-मूर्तयो ऽद्वितीयास् त्रयो]] भूत्वा गुणानाम् — गुणानां ग्रहीत्र्यो मूर्तयो येषां ते, [[अद्वितीयास्त्रयो|अद्वितीयास् त्रयो]] भूत्वा । [[सत्त्वादिगुणानुरूपविग्रहविशिष्टास्त्रयो|सत्त्वादि-गुणानुरूप-विग्रह-विशिष्टास् त्रयो]] भूत्वा । [[गुणानुगुणानि|गुणानुगुणानि]] [[सृष्टया - दीनि|सृष्ट्य्-आदीनि]] तत्र [[प्रतिव्यक्ति|प्रति-व्यक्ति]] [[पर्यवस्थेयुः|पर्यवस्येयुः]] किल । [[द्वयोर्जीवव्यवधानेन|द्वयोर् जीव-व्यवधानेन]] तिष्ठति, एकत्र स्वरूपेण तिष्ठति । [[सृष्ट्वेत्यादि|सृष्ट्वेत्यादि]] - [[रजोगुणविशिष्टः|रजो-गुण-विशिष्टः]] सन् सृष्टिं कृत्वा [[तमोगुणविशिष्टः|तमो-गुण-विशिष्टः]] सन् संहारं कृत्वा, [[सत्वगुणविशिष्टः|सत्त्व-गुण-विशिष्टः]] [[सन्नेतत्सर्वं|सन्न् एतत् सर्वं]] [[रक्षस्तिष्ठति|रक्षन् तिष्ठति]] । [[तत्पुण्डरीकेत्यादि|तत्-पुण्डरीकेत्यादि]] - [[एतत्सर्वमुत्पा-|एतत्-सर्वम् उत्पादितुम्]] [[P21]] [[दयितुमेकार्णव|एकार्णव]] आगत्य शयितवतः प्रकार उच्यते । [[जगदुत्पत्तिकारणतया|जगद्-उत्पत्ति-कारणतया]] प्रसिद्धेन [[श्रीनाभिकमलेन|श्री-नाभि-कमलेन]] युक्तस्य सतः [[सृष्ट्युन्मुखस्यैकार्णव|सृष्ट्युन्मुखस्यैकार्णव]] आगत्य शयितवत उपकारकस्यैव । [[तत्पु - ण्डरीकनाभेरित्युक्तत्वात्|तत्-पुण्डरीक-नाभेर् इत्य् उक्तत्वात्]] - ब्रह्मादयः कार्यम् इत्यर्थः स कारण-भूत [[इत्यर्थवोक्तः|इत्यर्थ उक्तः]] । [[एकस्यो - त्पत्तिः|एकस्योत्पत्तिः]] किल वक्तव्या, "ब्रह्मणः पुत्राय ज्येष्ठाय श्रेष्ठाय" (छान्दोग्ये) [[श्रेष्ठाये' त्यन्यस्योत्पत्तिः|इत्य् अन्यस्योत्पत्तिः]] [[स्वत एव|स्वत एव]] [[सिद्धयेत्किल|सिध्येत् किल]] । "चतुर्मुखं [[नारायणोऽसृज|नारायणो ऽसृजत्]]" (चतुर्थ ति॰ अं १) [[दित्युक्तौ|इत्य् उक्तौ]], [[अन्यस्योत्पत्तिरनन्तरमुच्यते|अन्यस्योत्पत्तिर् अनन्तरम् उच्यते]] किल । एवं [[वेदवैदिकैरुच्यते|वेद-वैदिकैर् उच्यते]] किल । [[दासेत्यादि|दासेत्यादि]] - विषयाणामिन्द्रियाणां [[चानुसन्धानेन|चानुसन्धानेन]] संजातस्य मनो-दुःखस्य निवृत्तये, शेषत्वस्य सीमायां गत्वा तिष्ठति; यथा [[तापार्तो ह्रदेऽन्तः|तापार्तो ह्रदे ऽन्तः]] प्रविशेत् । दृष्ट्वा [[गातु|गातुं]] शक्तानाम् - अस्य दशाया अनुसन्धाने गानं दुष्करं किल । दृष्ट्वा - अस्माकम् उपाय इत्यनुसन्धाय । पापं निवर्तेत [[रात्रिदिवसम्|रात्रि-दिवसम्]] — [[रात्रिदिवसं|रात्रि-दिवसं]] पापं [[निवर्तत|निवर्तते]] । [[नक्त' दिवं|नक्तन्दिवं]] बाधयित्वा (स॰ ७.१.२) इत्युक्तं पापं निवर्तेत ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 आद्ये मुनिस्स शतकस्य तु सप्तमस्य तस्मिन्नपि प्रपदने विफले विषण्णः । ईशेन पातितमिव स्वमवेक्ष्य गर्ते तस्मै स्वभीतिमवदद्विषयेन्द्रियेभ्यः ॥ ६१ ॥
@@ -119,7 +118,7 @@ And who, during deluge, did on the vast expanse of water recline.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वाले सज्जनों की, इन्द्रियों के द्वारा आत्मा को निरन्तर पहुँचायी जाने वाली बाधा दूर हो जायेगी; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -208,5 +207,90 @@ And who, during deluge, did on the vast expanse of water recline.
 \(i\) Lord Nārāyaṇa, on whose navel emerged the lotus flower on which Brahmā appeared, carries out the triple functions of creation, sustentation and dissolution, the middle one by Himself and the other two as the Internal Controller of Brahmā and Śiva.
 
 \(ii\) The Āḻvār seeks to assuage his mental agony in talking about the senses and sensuality, by going the whole hog out in the service of the devout, like unto a parched-up soul diving fast into the deep pockets of water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who practice this decad will be freed from the eternal torment of senses to the AthmA“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For those who sing this decad joyfully with its meaning, all sins will be eliminated”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+guNangaL – qualities (in the form of sathva (goodness), rajas (passion) and thamas (ignorance))  
+koNda – having  
+mUrththi – having forms (of brahmA, vishNu and rudhra)  
+Or – distinguished  
+mUvar – three (causal) individuals  
+Ay – being  
+padaiththu – creates (as antharyAmi of brahmA)  
+aLiththu – protects (as vishnU who is an incarnation of SrIman nArAyaNa)  
+kedukkum – one who annihilates (as antharyAmi of rudhra)  
+a – being the root for all of these, as known in scriptures  
+puNdarIgam – having puNdarIka (lotus)  
+koppUzh – having divine navel  
+punal – in the causal ocean  
+paLLi – resting  
+appanukku – for the great benefactor  
+thoNdar – those who became related  
+thoNdar – those who got related  
+thoNdar – those who related  
+thoNdan – servitor  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+kaNdu – seeing the meanings  
+pAda vallAr – those who can sing being triggered by love  
+kangulum pagal – at all times whether day or night  
+vinai – sin which puts hurdle for experiencing bhagavAn  
+pOm – will be freed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is manifesting himself as three distinguished individuals with the forms having adequate qualities to perform creation, sustenance and annihilation; being the root of all these, as known in scriptures, he is resting in the causal ocean with the lotus flower on his divine navel; nammAzhwAr is the servitor of those who are related to in a chain of servitors of such emperumAn; he spoke this decad among the thousand pAsurams; those who can sing this decad with the meanings, being triggered by love, at all times whether day or night, will be freed from sin which puts hurdle for experiencing bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNda mUrththi Or mUvarAyk kuNangaL* – “*guNangaL koNda mUrththi Or mUvarAy”* – being the three individuals having the form matching the qualities such as sathva, rajas and thamas. Creation etc which match the particular quality will manifest in each of those forms. Among the three forms, in two forms \[brahma and rudhra\], he pervades through other jIvAthmAs.
+- *padaiththu* … – Engaged in creation with rajO guNam, annihilation with thamO guNam and protecting all of these with sathva guNam.
+- *appuNdarIgam …* – AzhwAr is speaking about emperumAn‘s lying on the causal ocean to do all of these. Only for the benefactor who reclined himself on the causal ocean to engage in the creation of the universe, with the lotus flower in his divine navel which is well known \[as the source of creation\]. By “*appuNdarIgak koppUzh*“, emperumAn being the cause and brahmA and rudhra being the effect is explained. The creation of one individual \[brahmA\] only needs to be proven; as said in vEdham “*brahmaNa:puthrAya jyEshtAya SrEshtAya*” (rudhra, who is the eldest son and the best), the creation of other person will be naturally explained. After saying in nAnmugan thiruvandhAdhi 1 “*nAnmuganai nArAyaNan padaiththAn*” (SrIman nArAyaNa created brahmA), thirumazhisai AzhwAr would further explain the creation of others. In this manner, this is explained by vEdham as well as vaidhikas.
+- *thoNdar …* – To overcome the anguish of meditating upon the sensual pleasures and the senses, AzhwAr is focussing on the ultimate state of SEshathvam (servitude) \[i.e. servitude towards the devotees of emperumAn and their devotees\]; just as someone who experienced heat will delve deep into a pond to refresh himself.
+- *kaNdu pAda vallAr* – Can those who meditate upon AzhwAr‘s state, sing? \[No – they will also melt\].
+- *kaNdu* – Considering these pAsurams to be our refuge.
+- *vinai pOm kangulum pagalE* – Sins \[which cause attachment to senses\] will be eliminated from day and night. Difficulties explained in thiruvAimozhi 7.1.2 “*irAp pagal mOdhuviththittu*” will be eliminated.
+</details>
 </details>
 </details>

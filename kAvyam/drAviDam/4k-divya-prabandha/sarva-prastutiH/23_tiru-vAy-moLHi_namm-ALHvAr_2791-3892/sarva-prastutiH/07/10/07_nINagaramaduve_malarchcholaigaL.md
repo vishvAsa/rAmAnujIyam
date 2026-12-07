@@ -1,7 +1,6 @@
 +++
 title = "०७ नीणगरमदुवे मलर्च्चोलैगळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५८ - ०७</summary>
 
 नीणगरमदुवे मलर्च्चोलैगळ् शूळ् तिरुवारन् विळै  
@@ -14,7 +13,7 @@ title = "०७ नीणगरमदुवे मलर्च्चोलैग
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "दीर्घ-नगरं तद् एव पुष्पितोद्यान-परिवृतं तिरुवारन्विलै-दीर्घ-नगरे नित्यं वसन्न् उपकारको दीर्घ-व्यामोहः कृष्णो दिविषदां नायकः। बाण-पुरं प्रविश्य त्रिनयनस्योपकारकस्य भङ्गार्थं घोर-युद्धानि कृत्वा, बाणस्य सहस्र-भुजांश् छिन्नवान्, शरणम् अन्यथा किञ्चिद् वदन्तो न भवामः" ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ surrounded by groves blooming with flowers.
 हूदोटगळिन्द सुत्तुवरियल्पट्टु तिरुवाऱन्विळै नगरवे वैकुण्ठवॆन्दु प्रसिद्धवाद नगरम. नावॆल्लरू कॊनॆगॆ होगिसेरबेकाद स्थानम अदे तिरुवाऱन्विळै. आ नगरदल्लिये अर्चामूर्तियागि नित्यवासमाडुत्तिरुव स्वामियु आश्रितर विषयदल्लि अत्यन्त प्रीतियुळ्ळवनाद कृष्णनु. अवने हिन्दॆ बाणासुरुनॊडनॆ युद्धमाडिदाग, अवन पट्टणवन्नु प्रवेशिसि, अवनन्नु रक्षिसुत्तिद्द परमशिवनन्नु. “इन्नु इवनन्नु तानु रक्षिसलारॆ” ऎन्दु अरियुवन्तॆ माडि, अल्लिन्द हिम्मॆट्टिसिदनन्तर घोरयुद्धवन्नु माडि, बाणासुरन साविर तोळुगळन्नु कत्तरिसिद. आ कृष्णन ल्लदे शरणुहॊन्दलु नमगॆ बेरारिद्दारॆ? आ दिव्यदेशक्कॆ होगि, अवनन्नु शरणु हॊन्ददे बेरेनु उपाय?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्वा नित्यां पुरीं तां स-सुम-वन-वृत-श्रीमद्-आरन्विलाख्यां
 श्रेष्ठ-श्री-पुर्य्-उपेतात्य्-उपकृद्-उपगतासक्त-कृष्णो ऽमरेशः ।
@@ -87,20 +86,20 @@ Waging the battle fierce in his citadel, putting the tripled Rudra askance.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 "[[तिरुवार विदेश|तिरुवारन्विलै-देश]] एव प्राप्यः" इति वदसि, स किल प्राप्य इत्य् उक्तः; "न" इति वक्तुं शक्नोमि किम्? मम सिद्धान्तो ऽयं, तं शृणुतेत्य् आह। उपासन-फलत्वेनागच्छत् सर्वं प्राप्यान्तर्गतं भवेत्, साध्य-विवृद्धेर् अनुकूलं सर्वं फलस्यानुकूलं भवेत्; अतः प्राप्य-भूमिः स देश एव, तं नीत्वा प्रापयन् घटकः स इति मम सिद्धान्त-प्रकार इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 दीर्घ-नगरं तदेव - अक्षुभ्यन्-महा-नगरं सत्, प्रविष्टानां 'न च पुनर् आवर्तते' (छां॰ ८.१५) इत्य् उक्त-प्रकारेण कदापि यतो निवृत्तिर् नास्ति नित्यानुभव-योग्यः प्राप्य-देशः स एव । पुष्पितेत्य्-आदि - 'तस्यापि प्राप्य-भूमिः' इति भान-योग्यो भवति । नित्य-वसन्तेनोद्यानेन परिवृते तिरुवारन्विळै-महा-नगर आगत्य वसन्न् उपकारकः । दीर्घ-व्यामोह इत्य्-आदि - विस्मृति-शून्या-मराधिपतिः सन्, संसारे स्वस्मिन् रुचिमत्सु विद्यमानेन व्यामोहेन कृष्ण-रूपेणावतीर्य, एकस्मात् सागराद् एकस्मिन् सागरे सन्नह्यन्, ईश्वराभिमानेन 'अस्य कार्यस्य सर्वस्य निर्वाहको ऽहम् एवे'ति स्थितस्य अभिमानं सर्वं [[सर्व|सर्वं]] विनाश्य, 'अहम् अप्य् एका देवता सती कस्य-चिद् कार्यस्याभिमानी सन् न तिष्ठेयम्' इति यथा ब्रूयात् तथा क्रूराणि युद्धानि कृत्वा । 'कृष्ण ! कृष्ण ! महाबाहो' (वि॰ पु॰ ५.३३.४१) | 'गजस्य अपि स्वानुरूपो वात-रोगः' इति-वत्, देवतानाम् अप्य् अस्मद्-अपेक्षया ज्ञान-भ्रंशो ऽधिको भवति । एकस्य धनुषो भङ्गे कृते 'अधिकं मेनिरे विष्णु' (रा॰ बा॰ ७५.१६) इति वदेद् देव-जातिः सर्वापि । बाणस्य सहस्र-भुजांश् छिन्नवान् - '[[ऊषा|उषा]] पितृ-हीना मा भूद् इति विचार्य, प्राणे तिष्ठति भुजान् लूत्वा व्यसर्जयत् । शरणम् - स घटकः [[तिरुवा रविले दिव्यदेश एव|तिरुवारन्विळै-दिव्य-देश एव]] प्राप्यः । प्राप्येनागत्य सन्निधि-करणात्, अत्र देशे तत्-सम्बन्धेन स देशः प्राप्य इत्य् उक्तौ विरोधो नास्ति । एकेन सर्वाधिकेनोपाय-भूतेन फल-प्रदेन भवितव्यम्; तस्मात् स उपायः, स देशः प्राप्यः । अन्यथा [[किंचिददन्तो|किञ्चिद् वदन्तो]] न भवामः - - एतद्-व्यतिरेकेण प्राप्य-प्रापकयोर् वैपरीत्यं न कुर्मः ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — तिरुवा रविले दिव्यदेश प्राप्य है और उसको प्राप्त कराने वाले सर्वेश्वर घटक या प्रापक हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -165,5 +164,88 @@ Waging the battle fierce in his citadel, putting the tripled Rudra askance.
 \(i\) The Āḻvār considers this pilgrim centre, as his ultimate destination, even the High Heavens being relegated to a lower status and the Lord enshrined here, who vanquished the formidable foes, as his Sole Refuge. For details of Lord Kṛṣṇa’s encounter with Bāṇāsura and his great allies, see notes under III-10-4.
 
 \(ii\) No doubt, the heaven is the land of eternal bliss, the land whence there is no returning. And yet, Tiruvāṟanviḷai is so enchanting that even the Lord looks upon it on a par with heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, when asked “Isn’t thirunAdu (paramapadham) our goal?” AzhwAr says “thiruvARanviLai is our goal and emperumAn who is present there, is our means”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “krishNa who eliminated anirudhdha’s enemy bANa amd severed his shoulders, is the apt means for us”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. When asked “You said thiruvARanviLai is the goal; but isn’t emperumAn the goal?”; AzhwAr says “Am I capable to say no? Can you not listen to my philosophy?” and elaborates the same as “Whatever is attained as a result of upAsanam (means) becomes part of the result \[example – the path leading to paramapadham, reaching dhivyadhESam etc\]; whatever helps to enhance the result, is also part of the result \[example – kainkaryam to bhagavAn, kainkaryam in dhivyadhESam etc\]; hence, that dhivyadhESam itself is the goal; bhagavAn is the means who brings us there; this is my philosophy”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nINagaram (nIL nagaram) – the great city (which is famously known in Sruthi (vEdham) as ayOdhyA, aparAjithA)  
+adhuvE – to be that (archAvathAra sthalam)  
+malar – having flowers  
+sOlaigaL – gardens  
+sUzh – surrounded  
+thiruvARanviLai – thiruvARanviLai  
+nINagaraththu – in the great city  
+uRaiginRa – eternally residing  
+pirAn – being great benefactor  
+nedumAl – being greatly attached towards his devotees  
+kaNNan – one who incarnated as krishNa  
+viNNavar kOn – the master of nithyasUris  
+vANapuram – into bANa’s town (where anirudhdha was confined)  
+pukku – entered  
+mukkaN pirAnai – rudhra (who has the third eye which indicates his power and who pridefully considers himself as the lord)  
+tholaiya – to stop him (from protecting his devotee)  
+vem – greatly valorous  
+pOrgaL – battles  
+seydhu – performed  
+vANanai – bANa’s  
+Ayiram thOL – thousand shoulders  
+thuNiththA – one who severed  
+saraN – means (to attain the dhivyadhESam)  
+anRi – than him  
+maRRu – other than him  
+onRu – means  
+ilam – we are not having.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvARanviLai, the great city which is surrounded by flower-filled gardens, can be said as the great city, paramapadham; emperumAn, the great benefactor who is eternally residing in this dhivyadhESam, who is greatly attached towards his devotees, who incarnated as krishNa, the master of nithyasUris, entered bANa’s town, stopped rudhra, performed greatly valorous battles, and severed the thousand shoulders of bANa; other than such emperumAn, we are not having any means (to attain the dhivyadhESam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIL nagaram adhuvE* – This is the ultimate destination which is eternal residence for those who entered there and where there is no bewilderment as said in mUnRAm thiruvandhAdhi 51 “*kalangAp perunagar*” (paramapadham which is without any bewilderment), and from where there is no return as said in chAndhOgya upanishath 8.15 “*na cha punarAvarthathE*” (there is no return).
+- *malar …* – It appears as the ultimate destination for emperumAn himself too. The benefactor who resides in the great city of thiruvARanviLai which is surrounded by evergreen gardens.
+- *nedumAl …* – Being the lord of nithyasUris, incarnating as krishNa due to the affection towards those who have inclination towards him in this samsAram, travelling from one ocean \[west coast – dhvArakA\] to another ocean \[east coast – chONithapuram\], eliminating the pride of rudhra who considered himself to be the lord and who vowed to protect bANa fully, and engaged in valorous battles to make rudhra think “I will never consider myself as a dhEvathA to vouch for the protection of anyone”. SrI vishNu purANam 5-33-41 “*krishNa krishNa mahAbAhO jAnEthvAm purushOththamam* ” (rudhra says – Oh krishNa, with mighty arms! I know that you are the greatest among all souls). As said in “*Anaikkum thanakkuth thakka vAdham*” (elephant has problems matching its size), dhEvathAs are more ignorant than us \[humans\]. \[Are they ignorant?\] When emperumAn broke a weak bow, the dhEvas thought him to be great as said in SrI rAmAyaNam bAla kANdam 75.19 “*adhikam mE nirE vishNum*” (they thought vishNu to be superior to rudhra).
+- *vANanai Ayiram thOL thuNiththAn* – He eliminated the shoulders and let bANa live thinking “ushA cannot become fatherless”.
+- *saraN* – He is the gataka (connector – means) and thiruvARanviLai is the prApyam (goal). As emperumAn who is the prApyan (goal) himself arrived and remained in that dhivyadhESam, there is nothing wrong in highlighting the abode to be the goal. A sarvAdhika (supreme entity) should be the means and the one who grants the result; hence he is the means, and the result is that dhivyadhESam.
+- *anRi maRRu onRu ilamE* – We will not consider anything else as the means and goal.
+</details>
 </details>
 </details>

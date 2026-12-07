@@ -1,7 +1,6 @@
 +++
 title = "०३ शूडुमलर् क्कूऴलीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२३ - ०३</summary>
 
 सूडुम् मलर्क्कुऴलीर्। तुयराट्टिये ऩैमॆलिय,  
@@ -14,7 +13,7 @@ title = "०३ शूडुमलर् क्कूऴलीर्\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ध्रियमाण-पुष्प-केशिन्यो दुःखितां मां बाधितुम्, गीयमान-समीचीन-वेद-ध्वनौ सागर-तरङ्ग-वद् घोषति । पार्श्व [[उच्चहोंमधूमः|उच्चैर्होम-धूमः]] परिमलयति शीतल-तिरुवल्लवालि, नित्यं वसत उपकारकस्य चरणौ द्रक्ष्यामः किं नित्यम् ॥ ३ ॥
 </details>
@@ -36,7 +35,7 @@ I grow weak longing to see him:”
 हूगळन्नु तलॆयल्लि मुडिदिरुव तलॆगूदलुळ्ळवरे, दुःखितळाद नानु कृशळागुत्तिरलु, हाडुव श्रेष्ठवाद वेदद \(सामवेदद\) घोषवु, कडलिन अलॆगळ घोषद हागॆ मॊळगुत्तिरुव, अक्कपक्कगळल्लि ऎत्तरवागि होमद हॊगॆयु परिमळिसुत्तिरुव तम्पाद तिरुवल्लवाळ् क्षेत्रदल्लि, बहळ ऎत्तरक्कॆ शाश्वतवागि नॆलसिरुव सर्वेश्वरन तिरुवडिगळन्नु ऎडॆबिडदन्तॆ काणलागुवुदे?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्राप्तुं बाधां धृत-सुम-कचाः ! भूयसा दुःखिताहं
 [[गोति|गीति]]-श्लाघ्य-श्रुतिषु मुखरास्व् अब्धि-[[बीची|वीची]]-समासु ।
@@ -96,13 +95,13 @@ The mates, happily bedecked with flowers on their long locks, would expect the P
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 सखीर् अवलोक्य, अहम् तस्य नित्यानुभवं प्राप्स्यामि कदेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 ध्रियमाण-पुष्प-केशिन्यः — "युष्मान् ध्रियमाण-पुष्प-केशिनीर् अहं पश्यामि कदा" इति कुरुकाधिनाथः । अयमर्थः — अस्यां पुष्पाद् बिभ्यत्याम्, ताः पुष्पं धृत्वा न तिष्ठेयुरि" ति — अयम् एवाभिप्रायः । यद्वा स आगत्यास्यां भाव-बन्धं प्रकाशयितुं प्रकाशयितुं[^9_3_fn1] [[श्लाघेतेमाः|श्लाघेरन्न् इमाः]], अतो महोत्सवं सेवितवन्तो द्वि-पट्टान् मलिनान् अप्य् अनन्यथा-भूतान् यथा स्थापयेयुः, तथेमा अपि तद्-दत्तां मालाम् अपगत-च्छविम् अपि निरन्तरं धरेरन्; सा ऽस्याः स्मारिका बाधते । दक्षिणानिलाज् जीवन-सम्भवे ऽप्य् आसां दर्शनाज् जीवन-सम्भावना नास्ति । अनिल एकं हस्तं केश एकं हस्तं गृहीत्वा बाधते किल । स आगतो ऽपि प्रथमम् अस्या आद्रियेत तद्-सम्बन्ध-वतीः किल । "तत्र काषायिनः" (रा॰ अ॰ ६५.८) = स्वं स्वं नालङ्कुर्युरतो ऽतो मलिन-वस्त्रेण संवीता तिष्ठन्ति । वृद्धान् = पञ्चनवत्यधिक-वयस्कान् वीत-रागात् किलान्तःपुरेषु स्थापयेयुः । वेत्र-पाणीन् = स्वामी धनुर् दधान इवैते वेत्रं बिभ्रति । [[धनुगृहीत्वा|धनुर् गृहीत्वा]] रक्षन्ति केचित् केचिद् वेत्रं गृहीत्वा रक्षन्ति । स्वलङ्कृतान् = अशोधित-वस्त्रा वृद्धाश् च तिष्ठन्ति चेद् एतेषाम् अलङ्कारः को वा ? इति चेत्, स्वामिनि [[चक्रवतिगृहं|चक्रवर्ति-गृहं]] गत्वा स्नात्वा भुक्त्वा [[पुनर्दव्यान्तःपुरमागच्छति|पुनर् देव्या अन्तःपुरम् आगच्छति]], चक्रवर्ति-वत्, प्राचीनत्वात् स्व-प्रीत्या [[चामुमंके|चामुम् अङ्के]] [[निधायालिंग्य|निधायालिङ्ग्य]] शिरस्य् आघ्राय प्रेषयेयुः तेन [[काश्मीरपङ्क- मलयागरुचचितास्तिष्ठेयुः|काश्मीर-पङ्क-मलयागुरु-चर्चितास् तिष्ठेयुः]] । स्वामिनः स्वामिन्याश् चालङ्कार-वन् न भवत्य् एतेषाम् अलङ्कारः । तथैवेमा अपि "ध्रियमाण-पुष्प-केशिन्यः" इति वक्तुं योग्याः स्थिताः । दुःखितां मां बाधितुं गीयमान-समीचीन-वेद-ध्वनौ — मम दुःखं वर्धयितुम् एव कुर्वन्ति, ब्राह्मणा अपेक्षया न कुर्वन्ति । ब्राह्मणाश् चेद् धार्मिका न तिष्ठेयुः किम् ? स्त्री-वधः कर्तुं योग्यः किम् ? दुःखितां माम् — बाधमानानाम् आश्रयो नापेक्षितः किम् ? बाधाायै [[बाधायें|बाधायै]] दक्षिणानिल एव नालं किम् ? मारुतौ मध्य-रात्रौ गत्वा स्वामिनीम् अवलोक्य काचिद् वार्ता विज्ञापयति, सेमम् "अमुक" इति निश्चेतुम् अशक्ताः पूर्वं संन्यासि-वेषं गृहीत्वा तस्मात् पृथक् कृतवान्, इदानीं वानर-वेषं गृहीत्वा काश्चन वार्ता अभिधाय बाधसे, एतत् सर्वं तवानुचितम् ' । "सन्तापस् तन् न शोभनम्" (रा॰ सु॰ ३४.१६) = ननु, त्वम् अपि त्वयि स्नेहिनीनां विश्लेषं प्राप्य दुःखं प्राप्नुयाः बाधितुं गीयमान — कर्तव्यं चेद् अपि केषांचिद् बाधा भवेच् चेत् त्याज्यं न किम् ? । सर्वास्व् अवस्थास्व् अप्य् अस्य वेदे विद्यमानं प्रावण्यं पश्य, प्रथम-वार्ता "स्थितस्तेजो ऽधिकः श्रुतौ" (रा॰ अ॰ १६.३) किल । अयमर्थः — "सर्वे वेदा यत् पदम् आमनन्ति" (कठ॰ १.२.१५) "सर्वे वेदा यत्रैकं भवन्ति" (यजु॰ आ॰ ३.२१) "वेदैश् च सर्वैर् अहम् एव वेद्यः" (गी॰ १५.१५) इति किल प्रमाणानि । बाधितुं गीयमान — ते सर्व-निष्पत्तौ गुरुकुलान् न निवर्तेरन्; अस्यास् तु, वेद-घोष-श्रवणानन्तरम्, नायक-नामान्तर्भाव्य सम्मेलित-सन्निवेशः श्रुत इवासह्यो भवति । उभाभ्यां सहोपविष्टाभ्यां श्रोतव्यं प्रत्येकं स्थित्वा श्रूयते चेद् असह्यं भवेत् किल । तस्य नामान्तर्भाव्य सम्मेलितम् अपि "सीतायाश् चरितं महत्" (रा॰ बा॰ ४.७) इति खलु संनिवेशो भवति । अथ, "ह्रीश् च ते लक्ष्मीश् च पत्न्यौ" (पुरुषसूक्ते) "ईश्वरीं सर्व-भूतानाम्" (श्रीसूक्ते) "अस्येशाना जगतो विष्णुपत्नी" (कृ॰ यजुषि ४.४.३७) इदं किल स आहत्य शृणोति । गीयमान-समीचीन-वेद-ध्वनौ — ईश्वरं गायत्-प्राचीन-वेद-ध्वनौ, गान-वत् साम-वेद-ध्वनौ । समीचीन-वेद — "स्थितस्तेजो ऽधिकः श्रुतौ" (रा॰ अ॰ १६.३) इति, प्रमाणान्तरेभ्य उत्कर्षो वा; "वेदानां सामवेदो ऽस्मि" (गी॰ १०.२२) इत्य् उक्तोत्कर्षो वा । स्वरे वैकल्यं वा, "वेदानां सामवेदो ऽस्मि" (गी॰ १०.२२) इत्य् उक्त-प्रकारेणान्तरङ्ग-वेदान्यो वा यदि स्यात् तदा, अहं सहमाना तिष्ठेयं किल । वेद-ध्वनौ [[सागरतरङ्गवद्द्घोषत्ति|सागर-तरङ्ग-वद् घोषति]] — तरङ्गाभिवृद्धि-मत्-समुद्र इव भोः साम-वेद-ध्वनिर् वर्तते । घोषति — तत्र पर्व-व्यतिरिक्त-दिनेषु दिवसे च विरामो भवेत् किल । पार्श्वे [[उच्चहोंमधूमः|उच्चैर्होम-धूमः]] परिमलयति — वेदाध्ययन-शून्य-देशे सर्वत्र वैदिक-क्रिया एव भवन्ति । पार्श्वः — पर्यन्त-देशः । पार्श्वे [[उच्चहोंमधूमः|उच्चैर्होम-धूमः]] परिमलयति — आकाशावकाशं सर्वम् आवृत्य, वैमानिकानां मुखावलोकनानुभव-विरोधी सन् वर्धते । पार्श्वे [[उच्चहोंमधूमः|उच्चैर्होम-धूमः]] परिमलयति — "कर्मणैव हि संसिद्धिम् आस्थिता जनकादयः" (गी॰ ३.२०) इत्य् उक्त-प्रकारेण, ज्ञाने प्रधान-भूताः किल; अथ फलाभिसन्धिनानुष्ठाय फल-व्याप्तौ न निवर्तेरन् किल । परिमलयति — होम-धूमः, हविः-स्वीकारार्थम् आगतस्य भगवतो मन्दिर-चन्दनं च परिमलयति । तिरुवल्लवालि नित्यं वसत उपकारकस्य — [[अवतारववद्|अवतार-वद्]] अवभृथम् अकृत्वा [[पश्चात्त- नानामुपकर्तुं|पश्चात्तनानाम् उपकर्तुं]] श्रम-हरे तिरुवल्लवालि-नित्य-वासं कुर्वतः । उपकारकस्य । द्रक्ष्यामः किं नित्यम् — तस्मिन्न् अत्र नित्य-वासं कुर्वति, अस्माभिर् नित्य-वास-करण-योग्य-देशे गत्वा प्राप्तव्यं फलं प्राप्तुं शक्नुमः किम् ? तत्र गमने "सदा पश्यन्ति" किल ॥ ३ ॥
 
@@ -111,7 +110,7 @@ The mates, happily bedecked with flowers on their long locks, would expect the P
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सखियों को देखकर मैं, प्रभु का अनुभव कब प्राप्त करूंगी ? यह भाव, आल्वार नायिका इस गाथा से व्यक्त कर रही हैं ।
 
@@ -174,5 +173,90 @@ The mates, happily bedecked with flowers on their long locks, would expect the P
 नवम दशक. 
 607 
 ता॥ पुष्पभरितवाद केशपाशगळुळ्ळ सखियरे । सामवेद घोषगळिन्दलू, होमधूमगळिन्दलू परिमळितवाद श्री संवृद्धि पुरदल्लि नित्यवासमाडुव स्वामिय पादगळन्नु विश्लेषदुःखतॆयागि कृपॆयाद नानु ऎन्दिगॆ नित्यवू काणबल्लॆनो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki asks her friends “When will I see the divine feet of emperumAn who is mercifully standing in thiruvallavAzh?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki asks “Will I be able to eternally enjoy the divine feet of emperumAn who is doing the eternal favour of permanently residing in thiruvallavAzh where the chants of vEdham and vaidhika activities are conducted constantly?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. parAnguSa nAyaki asks her friends “When will we get to enjoy him eternally?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUdu – worn  
+malar – having flower  
+kuzhaleer – oh those who are having hair!  
+thuyarAttiyEnai – me who is suffering in separation  
+meliya – to weaken  
+pAdu – being sung  
+nal – noble (as said in “*sAmavEdhOsmi*“, similar to the divine form for sarvESvavan who is residing there)  
+vEdha oli – the sound of the sAma vEdham chanting  
+paravai – the ocean’s  
+thirai pOl – like the rising of the tides  
+muzhanga – tumultous  
+mAdu – in the close vicinity  
+uyarndhu – rising from the yAgam (sacrificial fire)  
+Omap pugai – the smoke from the hOmam (sacrificial altar)  
+kamazhum – spreading the fragrance of the sacrificial offerings  
+thaN – invigorating  
+thiruvallavAzh – in thiruvallavAzh  
+nIduRaiginRa – eternally residing  
+pirAn – great benefactor  
+kazhal – divine feet  
+nichchalum kANdum kol – will I be able to eternally enjoy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh those who are having hair which is decorated with flowers! In thiruvallavAzh the tumultous sound of the noble sAma vEdham is heard like the sound of rising tides in the ocean and in the close vicinity, the smoke from the hOmam in the yAgam is spreading the fragrance of the sacrificial offerings, both of which are occurring to weaken me; will I be able to eternally enjoy the divine feet of the great benefactor who is eternally residing in such invigorating thiruvallavAzh?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUdu malark kuzhaleer* – piLLAn explains this as \[parAnguSa nAyaki asking her friends\] “When will I see you all with your hair decorated with flowers?”. That is, when she is longing for the flowers, they would not be wearing flowers \[so it should be seen as something in future\]. Alternative explanation – since emperumAn celebrates his relationship with her by celebrating with her friends, they would be retaining those flowers which were given by him long ago \[when emperumAn and parAnguSa nAyaki were together\] even though they have lost their freshness. This is similar to those SrIvaishNavas who would fold their lower/upper garments (dhoties and angavasthrams) which were worn during periya thirunAL (adhyayana uthsavam) and hang them on the cloth liner without washing them even if they were dirty and cherish them for a long time; seeing those flowers, she became tormented being reminded with his memories. Even if she escapes the torture of the southerly breeze, she cannot escape the torture of this sight. She is being tormented by the breeze on one side and the hair on the other side. Even if he comes, he desires for those who are dear to her more than desiring for her. SrI rAmAyaNam ayOdhyA kANdam 16.3. *thathra kAshAyina:* – since they don’t care for themselves, they remain with dirty body and clothes. *vruththAn* – In the antha:puram (private quarters), those who are older than ninety five years and are free from likes/dislikes will be employed. *vEthra pANIn* – Just as perumAL (SrI rAma) is holding the bow, they are holding the stick. See the one who guards using his bow and the others who guard using their stick. *svalankruthAn* – If they are not caring for their own clothes and are elderly, what is their decoration? perumAL goes to the palace of dhaSaratha to bathe and eat and will return to the private quarters. At that time, since these elderly guards are as old as dhaSaratha and have same affection towards perumAL, they will place him on their laps and affectionately smell his head; due to that their clothes will always be stained with the saffron paste and sandalwood paste which were applied on perumAL. Their decoration is unlike the \[fresh\] decoration of perumAL and pirAtti. In this manner, they \[her friends\] remain as said in “*sUdu malark kuzhaleer*“.
+- *thuyarAttiyEnai meliyap pAdu nal vEdha oli* – The brAhmaNas are not doing these yAgams for any purpose other than to cause anguish to me. If they are brAmhaNas, should they not be righteous? Why are they torturing the women?
+- *thuyarAttiyEnai* – For those who torture others, don’t they need some target? Is the breeze not sufficient to torture \[me\]?  When thiruvadi (hanuman) met sIthAp pirAtti in the middle of the night and spoke a few words to her, without realizing who he is \[and assuming that it was rAvaNa who has come as a monkey\], she said “previously you assumed the form of an ascetic and separated me from SrI rAma; now you are torturing me by assuming the form of a monkey and tormenting me with your words; this is not good for you”. SrI rAmAyaNam sundhara kANdam 34.15 and 34.16. “*santhApam thanna SObhanam*” (it is not fair to torment me) – Come on! you will also suffer in separation from those who are dear to you.
+- *meliyap pAdum* – Even if it is karthavyam (ordained duty \[for brAhmaNas to engage in yAgam etc\]), should they not avoid it if it hurts others? In all the states \[whether singing as self, or with the mood of a pirAtti\] AzhwAr has the same attachment for vEdham. Right in the beginning he said in thiruvAimozhi 1.1.7 “*uLan sudarmigu surudhiyuL*” (bhagavAn is present in the radiant vEdham). That is \[irrespective of karma kANdam (vEdham) or gyAna kANdam (vEdhAntham), everywhere only emperumAn is mentioned\] – “*sarvE vEdha yath padhamAmananthi*” (the one whose nature is spoken about in all of vEdham), “*sarvE vEdha yathraikam bhavanthi*” (the one on whom all the vEdham is singularly focussed upon), SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (I am known from all of vEdham).
+- *meliyap pAdum* – \[The present tense in pAdum is explained\] Unless they \[the students\] complete their studies, they wont leave their gurukulam (traditional resident school) \[so the chanting is going on\]; for her, when she hears the loud chants of vEdham, it is undesirable since it speaks about the glories of her lord. When this should be heard in their togetherness, hearing them when being in separation is undesirable. Even if he is glorified, the epic is glorified as “*sIthAyAm charitham mahath*” (this \[SrI rAmAyaNam\] is the glorious history of sIthA). And he joyfully hears those passages of vEdham which glorify her as in purusha sUktham “*hrISchathE lakshmIScha pathnyau*” (he is having SrI mahAlakshmi and SrI bhUmi dhEvi as his consorts), SrI sUktham “*ISvarIm sarvabhUthAnAm*” (she is the lord of all creatures) and yajur vEdham 4.4.37 “*asyESAnAjagathO vishNu pathnI*” (she is the lord of the universe and the consort of vishNu).
+- *nal vEdham* – As said in thiruvAimozhi 1.1.7 “*uLan **sudarmigu** surudhiyuL*” (bhagavAn is present in the radiant vEdham), the greatness of vEdham over other pramANams (authentic texts); or it is the greatness explained in SrI bhagavath gIthA 10.22 “*vEdhAnAm sAma vEdhOsmi*” (I am sAma vEdham amongst the four vEdhams). Unless the svaram (tone) is not good, or not singing sAma vEdham which is sweetest, she may remain relaxed.
+- *vEdha oli paravaith thirai pOl muzhanga* – The loud chant of the sAma vEdham resembles the tumultous sound of rising tides.
+- *muzhanga* – On days other than amAvAsyai, paurNami etc or in the morning, she can remain relaxed \[that is, on the days of amAvAsyai, paurNami etc and in the nights the tides will be louder\].
+- *mAdu uyarndhu Omap pugai kamazhum* – Where there is no loud chants of vEdham, they will be engaged in vaidhika rituals.
+- *uyarndhu Omap pugai kamazhum* – The smoke rose up to the sky, filling it and made it difficult to enjoy the faces of those travelling in celestial vehicles in the sky.
+- *uyarndhu Omap pugai kamazhum* – These persons are the best among those who have knowledge in vaidhika principles as said in SrI bhagavath gIthA 3.20 “*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:”* (Have janaka et al not attained the result of self-realization through karma yOga (and not gyAna yOga) only?); so, they will not practice these acts to attain a result and will stop on attaining the result \[present tense in kamazhum is explained\].
+- *kamazhum* – The fragrance of the smoke from the hOmam and the sandalwood paste which is applied by emperumAn who has arrived to accept the havis (sacrifice).
+- *thiruvallavAzh nIduRaiginRa pirAn* – Unlike incarnations where emperumAn returns to paramapadham after a while, archAvathAra emperumAn who is the benefactor eternally residing in the invigorating thiruvallavAzh.
+- *kazhal kANdum kol nichchalumE* – If he is eternally residing here, we too can attain the same result \[right here in thiruvallavAzh\] which is attained in paramapadham where he is eternally residing. There too, the result is explained as in vishNu sUktham “*sadhA paSyanthi*” (always seeing him).
+</details>
 </details>
 </details>

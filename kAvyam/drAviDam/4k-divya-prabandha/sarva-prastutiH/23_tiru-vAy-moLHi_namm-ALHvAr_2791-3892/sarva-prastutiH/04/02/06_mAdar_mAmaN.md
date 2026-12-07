@@ -1,7 +1,6 @@
 +++
 title = "०६ मादर् मामण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३९ - ०६</summary>
 
 माधर्मा मण्मडन् दैबॊरुट् टेऩमाय्,  
@@ -14,7 +13,7 @@ title = "०६ मादर् मामण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्त्र्युत्तम-महा-भूमि-देव्य्-अर्थे वराहो भूत्वा, आदि-सुकाले विस्तृत-स्थलम् उद्धृतवतः । चरणयोर् अलङ्कार-विकसत्-स्वर्ण-तुलसी इत्य् एव, अध्ययन-व्यामोहं प्राप्ता मम मुग्धा ॥ ६ ॥
 </details>
@@ -116,13 +115,13 @@ From deep waters to placate Mother Earth of charm exquisite.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 पौरुष-भङ्गम् अन्तरा नीला-देव्याः उपकृतवान् इत्य् एतत् तिष्ठतु, श्री-भूमि-देवी-निमित्तं स्वात्मानं विनाश्य उपकृतवतः चरणयोः तुलसीम् अभिलषत्-इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 
 स्त्र्युत्तमा — सौन्दर्येण स्त्रीषूत्तमा । निरुपाधिक-स्त्रीत्ववती इति वा; स्नेहयुक्ता इति वा । महा-भूमि-देव्यर्थे — इलाध्यायाः श्रीभूमिदेव्या अर्थे । वराहो भूत्वा — "मालिन्याक्रान्त-भूम्यङ्गने" (नाच्या॰ ति॰ मो॰ २.१.८) इत्य् उक्त-प्रकारेण प्रणयिन्याम् शरीरम् असंस्कुर्वन्त्याम्, प्रणयी शरीरम् संस्कुर्वन् तिष्ठति चेत् प्रणयित्वस्य हानिः स्यात्; "मलिन-देहे जल-सम्बन्ध-शून्य-मान-शून्य[^2_6_1]वराह-भावम् प्राप्तस्य तेजः"(नाच्या॰ ति॰ मो॰ २.१.८) इत्य् उक्त-प्रकारेण जल-कर्दमाभ्याम् अविभ्यद्-रूपवान् भूत्वा । आदि — वराह-कल्पादि । सुकाले — सुन्दर-काले । रक्षकेण स्व-विभूति-रक्षणाय स्वीकृतस्यालङ्कारस्य अनुभवस्यानुकूल-कालत्वात् — "सुन्दर-कालः" इत्य् उक्तम् । विस्तृत-स्थलम् उद्धृतवतः — महापृथिवीम् अण्ड-भित्तेर् विभज्य आदाय आरूढस्य । चरणयोः — "रोमान्तरस्था मुनयः स्तुवन्ति" (वि॰ पु॰ १.४.२९) इत्य् उक्त-प्रकारेण सनकादिभिः समर्पिताम् तुलसीम् इयम् अभिलषते । अध्ययन-व्यामोहम् प्राप्ता — एतत् एव सर्वदा वक्तुम् निदानम् उन्मादम् प्राप्ता । मम मुग्धा — ( एकोनविंशति-वयस्का पुत्री ) "तेन किल उन्मत्तेन भवितव्यम्" इति जानाति । एतत्-परिपाकम् पश्यद्भिर् अनुभाव्याम् दशाम् एतत्-परिपाकवतीयम् अनुभवति हन्त ! ॥ ६ ॥
@@ -132,7 +131,7 @@ From deep waters to placate Mother Earth of charm exquisite.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह मेरी पुत्री श्रीभूदेवी के निमित्त अपने स्वरूप को बदलकर उपकार करने वाले वराह भगवान् के श्रीचरणों में समर्पित तुलसी की अभिलाषा कर रही है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -188,5 +187,81 @@ From deep waters to placate Mother Earth of charm exquisite.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Mother says that her daughter goes into raptures over the tuḷaci worn at the feet of the Lord who assumed even the form of a beast and reclaimed the earth from beneath the deep waters for the sake of just another lady, namely, Dame Earth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram – Mother explains how her daughter (parAnkuSa nAyaki) desires for the thiruththuzhAy (thuLasi) from the divine feet of emperumAn when he mercifully rescued bhUmi (earth) from the causal ocean as SrI varAha.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. Mother says – My daughter desires for the thiruththuzhAy from the divine feet of SrI varAha who reduced his stature to help SrI bhUmip pirAtti, unlike krishNa who helped nappinnaip pirAtti, without reducing his human stature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAdhar – being best among women  
+mA – laudable  
+maN madandhai poruttu – for SrI bhUmip pirAtti  
+Enam Ay – assuming the form of SrI varAha (a pig, which does not shy away from water and mud)  
+Adhi – beginning of kalpa (brahmA’s day)  
+am – having goodness  
+kAlaththu – at that time  
+agal idam – the vast earth  
+kINdavar – emperumAn who separated (from the wall of the 14 layered aNdam \[deep in the causal ocean\]) and rose  
+pAdhangaL mEl – on the divine feet  
+aNi – decorated (by sages such as sanaka et al)  
+pai – greenish  
+pon – attractive  
+thuzhAy enRE – “thiruththuzhAy” only  
+Odhum – (always) reciting  
+mAl – bewilderment  
+eydhinaL – acquired  
+endhan madandhai – my daughter who has distinguished humility
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+At that good time during the beginning of kalpa (brahmA’s day), emperumAn assuming the form of SrI varAha for the laudable SrI bhUmip pirAtti who is best among women, separated the vast earth (from the wall of the 14 layered aNdam \[deep in the causal ocean\]) and rose; my daughter who has distinguished humility,  (always) reciting only the greenish attractive “thiruththuzhAy” which was decorated by sages such as sanaka et al – the divine feet of such varAha bhagavAn and she acquired bewilderment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAdhar* – Having beauty, nirupAdhika sthrIthvam (unconditional quality of being a lady); mAdhar indicates being loving and friendly.
+- *mA maN madandhai poruttu* – for the sake of the laudable SrI bhUmip pirAtti.
+- *EnamAy* – As said in nAchchiyAr thirumozhi 11.8 “*pAsi thUrththuk kidandha pArmagaL*” (bhUmi dhEvi who was covered with moss), when the beloved girl is in physically dirty situation, the beloved boy looking clean and nice, does not fit their loving relationship; as said in the same pAsuram “*mAsudambil nIr vArA mAnamilAp panRiyAm thEsu*” (the radiance of being a humble pig with muddy water all over it’s body), having a form which does not shy away from mud and water.
+- *Adhi* – at the beginning of \[SvEtha\] varAha kalpa (the day of brahmA which is known by that name\].
+- *am kAlaththu* – Beautiful time. AzhwAr celebrates this as beautiful time, since it is time where one could enjoy the beautiful form assumed, by emperumAn who is the protector, in order to protect his possession (earth).
+- *agalidam kINdavar* … – On the divine feet of emperumAn who rescued the great earth which got stuck to the wall of the aNdam \[deep in the ocean of 14 layered sphere\] and rose \[above the water level\], the thiruththuzhAy (thuLasi) which was offered by sages such as sanaka et al as said in SrIvishNu purANam 1.4.29 “*rOmAntharasthA munayas sthuvanthi*” (the rishis (sages) who are at the pores of the root of the hairs, are singing his praises) – she desired for such thuLasi.
+- *Odhum mAl eydhinaL* – She became mad to recite this always.
+- *endhan madandhaiyE* – My daughter \[is so innocent that she\] thinks “he should be becoming mad \[thinking about me\]”. The torment one who goes through when looking at her stage, she is going through the same torment now \[In thamizh literature, seven stages of womanhood are explained – among those, madandhai indicates the age from 14 to 19\].
+</details>
 </details>
 </details>

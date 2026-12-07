@@ -1,7 +1,6 @@
 +++
 title = "०७ वरुवार्शॆल्वार् वण्परिशारत्तिरुन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९१ - ०७</summary>
 
 वरुवार्शॆल्वार् वण्परिशारत्तिरुन्द ऎन्  
@@ -14,7 +13,7 @@ title = "०७ वरुवार्शॆल्वार् वण्परि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आगच्छन्तो गच्छन्तो वण्परिसारे स्थितस्य, मत्तिरुवाल्-मार्व-संज्ञस्य मत्-प्रकारं न वदन्ति कर्तव्यं किम् । रूपव्याप्त-चक्र-शङ्खौ [[घृत्वाऽत्र|धृत्वा ऽत्र]] भवता सह, एकपार्श्वे संचारेच्छुर् एको दासो ऽस्तीत्य् एव ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ and wants to join you.”
 नन्नन्थ दासनॊब्बनिद्दानॆ ऎन्दु भगवन्तनिगॆ तिळिसुववरु समाचारवन्नु मुट्टिसुववरु यारू इल्लवल्ला ऎन्दु आऴ्वाररु दुःखपडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-[[स्वश्च|स्वच्छ]]-चार-वसतेस् तु ममोपयान्तो
 यान्तो [[रमोक|रमौक]] उरसो न वदन्ति मे ऽर्थम् ।
@@ -90,7 +89,7 @@ Carrying His discus and conch lovely, keeping one end.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अत्रागत्य तिरुप्परिसारे तस्मिंस् तिष्ठत्य् अहम् उपकारम् अप्राप्यावसीदामि चेत्, एको दासो ऽस्तीति तं ज्ञापयतो ऽपि न लभे इत्य् आह ।
 
@@ -98,7 +97,7 @@ Carrying His discus and conch lovely, keeping one end.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[आगछन्तो|आगच्छन्तो]] गच्छन्तः — श्रीनगर्यास् तिरुप्परिसारे महापथेन गच्छेयुः स्वकार्येण त्वरया गच्छन्तः स्वदशां ज्ञापयितुं गच्छन्तीति, तत आगच्छन्तः स्वस्याह्वानायागच्छन्तीति च तिष्ठति । मार्ग-संचार-शून्यो न भवति भोः । तिरुप्परिसारे — स्थिते मङ्गलाशासनं कर्तव्यम् । तदुपरि श्रीमहालक्ष्म्या सह स्थितेर् मङ्गलाशासनं [[कर्तव्यन्|कर्तव्यम्]] । "भवांस् तु सह वैदेह्या" (रा॰ अ॰ ३१.२५) इत्युक्तप्रकारेण बालस्वामिवद् अनुगम्य कैङ्कर्यम् अवश्यं कर्तव्यं तादृशी किल तत्र स्थितिः । मत्-प्रकारं न वदन्ति – उक्तवार्तां [[श्रावयित्रभावान्न|श्रावयितुर् अभावाद् न]] वदन्तीति न भोः । [[मत्तिवमाल्मार्व-|मत्तिरुवाल्मार्व-]]संज्ञस्य[^3_7_2] --- मत्-स्वामिनी-सन्निधेर् उक्ता वार्ता श्लाघ्या भवेत् । कर्तव्यं किम् - अस्य मया कर्तव्यं किम् ? स्वकार्यपरतया गच्छन्ति चेत्, तैस् तत्र गतैर् वक्तव्या वार्ता का वा ? | रूपव्याप्तचक्रेत्यादि — अधिक-सौन्दर्यवन्तौ सूरी सादरं धृत्वा, श्रीविग्रहस्य [[सर्वस्यान्ैका - भरणानपेक्षं|सर्वस्यान्यैकाभरणानपेक्षं]] स्वयम् एव पर्याप्ताभरणभूतौ सूरी धृत्वेति वा । अत्र - स्नेहिशून्ये संसारे । भवता सहैकपार्श्वे संचारेच्छुः – निरन्तरम् एकं पार्श्वम् अवलम्ब्य संचारं कर्तुम् इच्छन् । एकस्य पार्श्वस्य [[बालस्वास्यस्ति|बालस्वाम्य् अस्ति]] किल । एको दासो ऽस्तीत्य् एव -- अनन्यप्रयोजनतया वर्तमान एको ऽस्तीत्य् एव । "स महात्मा सुदुर्लभः" (गी॰ ७.१६) इत्युक्तप्रकारेणैको नास्तीति करम् आकृष्य तिष्ठेत्; तथा न कर्तव्यम्, एको ऽस्तीति मद्-विषये न वदन्ति, कर्तव्यं किम् ? ॥ ७ ॥
 
@@ -109,7 +108,7 @@ Carrying His discus and conch lovely, keeping one end.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यहाँ आकर तिरुवण्परिसार क्षेत्र में भगवान् के रहने पर भी उपकृत हुए विना मैं दुःख पा रहा हूँ, पर 'यहाँ एक दास है' यह सन्देश प्रभु से बताने वाला कोई नहीं मिल रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -172,5 +171,95 @@ Carrying His discus and conch lovely, keeping one end.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, seated inside of the hollow of the sacred tamarind tree in Tirunakari, pines for the service of the Lord in nearby Tiruvaṇparicāram. He fancies that the passersby are all moving to and from Tiruvaṇparicāram, only to tell the Lord over there about him and his ardour to serve Him, looking upon Him as his all (Vāsudevassarvamiti), and bring him back the message from that end. But, unfortunately, none goes near him and he concludes, with a galling sense of disappointment, that none of these persons has functioned in the manner he expected. By offering to keep up one end, the Āḻvār is only filling up a gap, the other end being always kept up by Lakṣmaṇa, ever in the Lord’s service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “I am unable to help him there \[in his incarnations\] and becoming anguished due to that; further there is no one like me who travels along with emperumAn, to inform the presence  of me, the servitor, in the presence of periya pirAttiyAr, my female lord (*swAmini*) in thirupparisAram (thiruvaNparisAram) and help me attain emperumAn”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+varuvAr – those who come (from there)  
+selvAr – those who go (from here)  
+vaN – having distinguished wealth  
+parisAraththu – in thirupparisAram  
+en – to accept my service  
+irundha – mercifully present  
+thiruvAzhmArvaRku – for SrImAn (the lord of SrI mahAlakshmi)  
+uru – by physical beauty  
+Ar – matching  
+chakkaram – thiruvAzhi (divine chakra)  
+sangum – thiruchchangu (divine conch)  
+sumandhu – carrying  
+ingu – in this material realm  
+ummOdu – with you  
+orupAdu – remaining in close proximity to you  
+uzhalvAn – travel along  
+Or – (unparalleled) one  
+adiyAnum – servitor  
+uLan – is available  
+enRu – as  
+en – my  
+thiRam – matters  
+sollAr – not informing.
+
+Since those who come do not bring him and those who go do not hear any response, AzhwAr thinks that they come and go for his own sake and hence says that they are not informing.
+
+(when they don’t inform, for his acceptance)  
+seyvadhu – can be done  
+en – (becoming upset) how?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To accept my service, SrImAn (the lord of SrI mahAlakshmi) is mercifully present in thirupparisAram which has distinguished wealth; though many devotees come and go, there is no one present to inform my matters to such emperumAn that there is a servitor (me) who is available to carry your divine chakra and divine conch which match your physical beauty and travel along with you in this material realm, remaining in close proximity to you. Since those who come do not bring him and those who go do not hear any response, AzhwAr thinks that they come and go for their own sake and hence says that they are not informing. AzhwAr is becoming upset thinking “what can be done?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *varuvAr selvAr* – People walk from AzhwArthirunagari to thirupparisAram considering it to be a lengthy/great route. AzhwAr thinks about those who are going there for their own purpose to be going there to inform his state and those who are arriving from there to be coming to invite him. He is not remaining inactive \[instead he is waiting for them\]. \[AzhwAr thinks\] We should care for thirupparisAram; further, we should care for emperumAn’s togetherness with pirAtti there. AzhwAr’s state of mind here is that he desires to serve both emperumAn and pirAtti, following them everywhere as iLaiya perumAL (lakshmaNa) said/did in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE*” (While you enjoy with sIthA in the foothills of the mountain, I will serve you both in all ways).
+- *en thiRam sollAr* – They are not informing my state due to the absence of the one \[pirAtti\] who makes him listen to our requests! \[there is some other reason\]
+- *en thiruvAzh mArvaRku* – Because it is the abode where my female lord (*swAmini*) is present, whatever is informed will have value.
+- *seyvadhu en* – What shall I do in this situation?
+
+When asked “If they are going for their own sake, what would they say there?” AzhwAr says
+
+- *uru Ar chakkaram …* – They are saying 1) One who is desirously carrying the beautiful AzhwArs (Sanka and chakra), 2) One who is carrying the AzhwArs who appear like ornaments and who negate the need for any other ornament.
+- *ingu* – In this samsAram where there is none to care for you.
+- *ummOdu oru pAdu uzhalvAn* – Following you on one side without ever leaving you. There is already iLaiya perumAL for one side.
+- *Or adiyAnum uLan enRE* – Saying that there is a person (me) who is ananyaprayOjana (one who does not expect anything but kainkaryam). They would remain resigned thinking that there is none as said in SrI bhagavath gIthA 7.19 “*sa mahAthmA sa dhurlabha:*” (Such large-hearted souls are rare to attain); there is no one to inform my matters saying “don’t think like that, there is one person (AzhwAr)”; what shall I do?
+</details>
 </details>
 </details>

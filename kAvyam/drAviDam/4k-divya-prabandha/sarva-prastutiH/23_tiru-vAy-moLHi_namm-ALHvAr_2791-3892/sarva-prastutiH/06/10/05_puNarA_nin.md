@@ -1,7 +1,6 @@
 +++
 title = "०५ पुणरा निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४६ - ०५</summary>
 
 पुणरा निऩ्ऱ मरमेऴऩ्  
@@ -18,7 +17,7 @@ title = "०५ पुणरा निन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 संश्लिष्टतया स्थितान् वृक्षान् सप्त च तदा वृक्णवन्न् एक-धनुष्काहो!, संश्लिष्टतया स्थितयोर् वृक्षयोर् उभयोर् मध्ये गतवन् बीज-भूताहो ! | [[दाढर्च|दाढर्य]]-पूर्ण-मेघ-सदृश-गजाश्रित-श्रीवेङ्कटवासिन्, [[दाढय पूर्णाङ्गस्य|दाढर्य-पूर्ण-शार्ङ्गस्य]] प्राप्नुयां दासो ऽहं कदा ॥ ५ ॥
 </details>
@@ -40,7 +39,7 @@ When will I, your devotee, truly join your feet?
 अन्दु, ऒन्दक्कॊन्दु हॊन्दिकॆ इल्लदन्तॆ निन्तिद्द एळु मरगळन्नु रन्ध्रगॊळिसिद ओ साटियिल्लद बिल्लुगारने, ऒन्दक्कॊन्दु हॆणॆदु निन्तिद्द ऎरडु मरगळ नडुवॆ नुसुळिहोद ओ आदिपुरुषा, दट्टवागि तुम्बिकॊण्डिरुव मेघगळो ऎन्नुवन्तॆ आनॆगळु कूडिकॊण्डिरुव तिरुवॆङ्कटगिरिय स्वामिये, प्रबल शक्तियुळ्ळ शार्ङ्गधनुस्सन्नुळ्ळ निन्न तिरुवडिगळन्नु पादसेवकनु सेरुवुदु अदॆन्दिगो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आश्लिष्ट-स्थित-सप्त-साल-तरु-भित्-चापैक-वीरैकदा
 [[हाश्लिष्ट|आश्लिष्ट]]-स्थितयोर् द्वयोश् च गतवन् ! मध्ये ऽगयोः कारण ! ।
@@ -111,13 +110,13 @@ When shall this vassal reach Thy feet doughty?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 त्वम् एवं त्वरसे किम् ? त्वद्-अपेक्षितं कुर्याम" किले" त्य् उक्तः, तत् "कदे" त्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 तव पादं
 संश्लिष्टतयेत्यादि - क्षत्रियाणां चाप-ग्रहणम् आर्त-ध्वन्य्-अश्रवणार्थं किल । "क्षत्रियैर् धार्यते चापो नार्त-शब्दो भवेद्" इति (रा॰ आ॰ १०.३) | लक्ष्यीकरणं यथा न सम्भवति तथा परस्परं संश्लिष्ट-तया स्थितान् सप्त साल-वृक्षान् [[मुष्टिनार स्थित्या|मुष्टिनार-स्थित्या]][^10_5_3] [[चर्जूकृत्य|ऋजूकृत्य]] वृक्णवन्न् एक-वीर । अहो ! इति विषादातिशयसूचकम् । रक्षणे ऽतिशङ्कां कुर्वाणान् अपी विश्वास्य कार्य-स्वीकर्ता त्वम्, आशां कुर्वतो ममोपकाराय नागच्छसि किल । "[[शंकितचासी|शङ्कितश् चासीद्]]" (मू॰ रा॰ ६३) इत्यादि = स्वामि-दर्शन-दिनम् आरभ्य शाल-वृक्ष-भञ्जन-पर्यन्तं सदा शङ्कमान एव अतिष्ठत् । तां शङ्कां निराकृत्य रक्षितवांस् त्वं, निःशङ्कम् आश्रितं मां न रक्षेः किम् ? । संश्लिष्टतयेत्यादि - एक-व्यक्तिवन् मिथः संश्लिष्टतया स्थिताव् अर्जुन-वृक्षौ मध्ये छित्वा, एकस्मिन्न् अवकाशम् अन्विष्य गच्छन्न् इव गत्वा, जगतो बीज-भूतं त्वां दत्तवन् । प्रलय-काले जगद्-उत्पादनम् इदानीं जातम् । तदानीम् अस्य सद्भावाद् उत्पादनं सम्भवेत्, अत्र निरन्वय-विनाशः किल जनिष्यति । बीज-भूताहो - जगदुत्पादक ! जगतो मूलभूतं स्वात्मानं किल [[रक्षित्वादात्|रक्षित्वा ऽदात्]] । "सदेव सोम्येदमग्र आसीद्" (छां॰ ६.२.१) इत्य् उक्त-प्रकारेण । स्वस्मिन् सति जगद् उत्पद्येत किल । एवं स्थितस्य स्वस्था-
@@ -131,7 +130,7 @@ When shall this vassal reach Thy feet doughty?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आप इस प्रकार क्यों आतुर हो रहे हो ? आप का मनोरथ पूर्ण होगा; इस पर श्रीसूरि ने कहा - प्रभो ! वह दिन कब आयेगा ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -193,5 +192,141 @@ When shall this vassal reach Thy feet doughty?
 प्र। पुणरानिन चॆन्नागि ऒन्दक्कॊन्दु (गुरिगॆ लक्षवागदन्तॆ) सेरिरुव, मरमेऎ-मरगळु एळन्नू, अनु-(सुग्रीवनु सहपट्ट) आ कालदल्लि, ऎल्ल - (अवनिगॆ विश्वासवुण्टागुवन्तॆ) छेदिसिद, ऒरु अद्वितीयनाद, वि लवावो-धनुर्धारिये !, पुणरेय् निन - हॊन्दिकॊण्डु (ऒन्दे मरवागिरुवन्तॆ) निन्तिरुव, मरम् इरणि- मरगळॆरडर (यमळार्जुन वृक्षगळ), नडुवॆ-मध्यदल्लि, पोन-नुग्गि होद, मुदल्वा-जगत्कारणभूतने !, तिणर् आर्- अतिघनतॆयॊडनॆ कूडिद, मेकमन-मेघगळो ऎम्बन्तॆ, कळु-आनॆगळु, शेुम्- सेरुव, तिरुवेडत्ताने - श्री वेदाद्रिगॆ स्वामियादवने तिणरार्-महामहिमॆयुळ्ळ, शार्ङ्गु-धनुस्सन्नु धरिसिरुव, उन- निन्न, पादम्- पादगळन्नु, अडिर्ये- दासनाद नानु, शेर्वदु-सेरु वुदु, ऎन्ना- यावाग ? ओ! ओ -अय्यो ! अय्यो !
 
 ता॥ सप्त सालदनं माडिद धनुर्धारिये !, यमळार्जुन भञ्जनवं माडिद जगत्कारणभूतने !, नीलमेघगळन्तॆ इरुव आनॆ गळु गुम्पागि सेरुव श्री वे टाद्रियल्लि वासमाडुव स्वामिये । महा धनुर्धारियाद निन्न पादगळन्नु दासभूतनाद नानु सेरु वुदु यावाग ? (अय्यो ! अय्यो !- ऎन्दु मनस्सन्तापवन्नु सूचिसुत्तारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, emperumAn mercifully says “I will fulfil all your desires” and AzhwAr asks “When will that happen?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “When will I reach your divine feet which carry out effortless functions for the protection of the devotees?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(To not aim properly, considering their straightness)  
+puNarA ninRa – standing as a collection  
+maram – marAmarams (ebony trees)  
+Ezh – seven  
+anRu – on that day (when sugrIva mahArAja doubted SrI rAma’s ability)  
+eydha – shot (to instill faith in him)  
+oru vil valavA – being the unique archer  
+puNar – togetherness  
+Ey – to fit well  
+ninRa – standing  
+maram iraNdin – two trees  
+naduvE – in between  
+pOna – crawled  
+mudhalvA – being the primary cause of the universe  
+thiNar – density  
+Ar – abundance  
+mEgam – clouds  
+ena – to say  
+kaLiRu – elephants  
+sErum – residing together  
+thiruvEngadaththAnE – one who is present in thirumalA!  
+thiNar – greatness (of filling the hands which hold on)  
+Ar – having  
+sArngam – SrI sArnga bow  
+una – your  
+pAdham – divine feet  
+adiyEn – I who am a servitor (being captivated by your valorous history)  
+sErvadhu – reaching  
+ennAL – when?  
+O – revealing the agony of not uniting yet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being the unique archer, shot the seven marAmarams on that day; being the primary cause for the universe, he crawled between the two trees which were standing together, fitting well; Oh one who is present in thirumalA where the elephants, which are said to be like dense clouds, reside together! When am I, a servitor, will reach the divine feet of you who is having the great SrI sArnga bow!?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puNarA* … – Don’t the kshathriyas (warriors) uphold the bow to not hear the sorrowful cries? SrI rAmAyaNam AraNya kANdam 10.3 “*kshathriyair dhAryathE chApam nArthaSabdhObavEdhithi*” (A warrior upholds the bow so that crying sound is not heard). Oh brave one who straightened the seven crowded trees by your strength and stance and shot at them!
+- O – O highlights the great sorrow. You who proved your abilities to those who doubted your protection, are not helping me who is desirous of you! samkshEpa rAmAyaNam 63 “*sugrIvaS SankithaSchAsIth …*” – From the day he saw perumAL (SrI rAma) and until he shot down the seven ebony trees, sugrIva kept doubting perumAL’s abilities. Should you who protected him after eliminating his doubt, not protect me who is holding on to you without any doubt?
+- *puNarA …* –  Piercing through the seven ebony trees which stood together, like someone who could casually go through a door, Oh you who protected yourself who is the root of the universe! He did not create the universe after the deluge; only today. He was present then, so he could easily create the universe; but here his existence was threatened \[had he been destroyed, the universe which sustains on him would have also been destroyed\].
+- *mudhalvA O!* – Oh one who created the universe! Here he protected himself who is the root of the universe; as said in chAndhOgya upanishath 6.2.1 “*sadhEva sOmya idham agra AsIth*” (Only sath existed before creation, there was nothing else). Only when he exists, the universe will also exist. Would he only save himself from such danger! \[Implies – would he not save me from such danger!\]
+- *thiNar …* – Oh one who is mercifully standing in thirumalA where elephants which resemble dense clouds are residing together! Since clouds and elephants are totally similar, clouds can be considered as elephants and elephants can be considered as clouds. nAchchiyAr thirumozhi 8.9 “*madha yAnai pOl ezhundha mAmugilgAL*” (Oh great clouds which rise like mad elephants). AzhwAr is not talking about anyathA gyAnam (misunderstanding an object to be something else) in that abode, but everything is enjoyable for him there.
+- *thiNar Ar sArngaththu una pAdham* – The divine feet of you who are having the great SrI sArnga bow. The divine feet which are the refuge as said in SrI rAmAyaNam yudhdha kANdam 94.17 “*SaraNyam SaraNam yAthA rAmam dhaSarathAthmajam*” (reached the divine feet of the son of dhaSaratha, which are the apt refuge). Whatever is picked up by the sons of emperor dhaSaratha, that turns into bow.
+- *thiNar Ar sArngam* – Capturing the enemies in his curved bow.
+- *una pAdham* – Those who are not captured by the bow \[i.e. the favourable ones\], will be captured by his feet.
+- *sErvadhu adiyEn en nALE* – Since you have the bow in your hands, we won’t lose you fearing for the hurdles; now, you just need to inform when I will attain you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. AzhwAr says “When will I reach your divine feet which carry out effortless functions for the protection of the devotees?”
+
+*puNarA ninRa maram Ezh anReydha oru vil valavAvO!*  
+*puNarEy ninRa maram iraNdin naduvE pOna mudhalvAvO!*  
+*thiNarAr mEgam enak kaLiRu sErum thiruvEngadaththAnE!*  
+*thiNarAr sArngaththuna pAdham sErvadhu adiyEn ennALE?*
+
+emperumAn being the unique archer, shot the seven marAmarams on that day; being the primary cause for the universe, he crawled between the two trees which were standing together, fitting well; Oh one who is present in thirumalA where the elephants, which are said to be like dense clouds, reside together! When will I, a servitor, reach the divine feet of you who are having the great SrI sArnga bow!?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। अडियार्गळैक् काप्पदऱ्काग अनायासमाऩ सॆयल्गळैयुडैय उऩ् तिरुवडिगळैच् चेर्वदु ऎन्नाळ् ऎऩ्गिऱार्।
+
+*पुणरा निऩ्ऱ मरम् एऴ् अऩ्ऱॆय्द ऒरु विल् वलवावो!*  
+*पुणरेय् निऩ्ऱ मरम् इरण्डिऩ् नडुवे पोऩ मुदल्वावो!*  
+*तिणरार् मेगम् ऎऩक् कळिऱु सेरुम् तिरुवेङ्गडत्ताऩे!*  
+*तिणरार् सार्ङ्गत्तुऩ पादम् सेर्वदु अडियेऩ् ऎन्नाळे?*
+
+कूट्टमाग निऩ्ऱ एऴु मरामरङ्गळैयुम् सुक्रीव महाराजरुक्कु ऎम्बॆरुमाऩ् सक्तियिले तेवैयिल्लाद सन्देहम् वन्द अक्कालत्तिले अवरुक्कु नम्बिक्कै पिऱक्कुम्बडियाग ऎय्द ऒरु विल्लै उडैयवऩे! पॊरुन्दि निऩ्ऱ इरण्डु मरङ्गळिऩ् नडुवे पोऩ जगत्तुक्कुक् कारणऩाऩवऩे! कदिप्पु विञ्जिऩ मेगङ्गळ् ऎऩ्ऱु सॊल्लुम्बडि याऩैगळ् सेर्न्दु वाऴुम् तिरुमलैयिले वाऴ्बवऩे! पॆरुमैयैयुडैय श्रीसार्ङ्गत्तैयुडैयवऩाऩ उऩ् तिरुवडिगळै अडियेऩ् सेरुवदु ऎन्नाळ्? ओ ऎऩ्ऱु वरुत्तत्तिऩ् मिगुदियै ऒव्वॊरु वरियिलुम् वॆळियिडुगिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नानु यावाग अप्रयत्नपूर्वकवागि भक्तरन्नु सलहुव निन्न दिव्य पादवन्नु सेरुत्तेनॆ? “  
+***पुणरा निन्‍ऱ मरमेऴ् अन्‍ऱॆय्‍द ऒरुविल् वलवावो,  
+पुणर् एय् निन्‍ऱ मरमिरण्डिन् नडुवे पोन मुदल्वावो,  
+तिणरार् मेगमॆन क्कळिऱु शेरुम् तिरुवेङ्गडत्ताने,  
+तिणरार् शार्ङ्गत्तुनपादम् शेर्वदु अडियेन् ऎन्नाळे॥***  
+ऎंपॆरुमानरु अप्रतिम बिल्लुगारनागिद्दरिंद एळु मरगळन्नु ऒंदे सारि हॊडॆदु उरुळिसिद्दरु. ई भूमंडलक्कॆल्ला मूल कारणवागिरुव ऎंपॆरुमानरु ऎरडु मरगळ मध्यॆ अंबॆगालिडुत्त होगि बलशालियागि, ऒंदक्कॊंदु अंटिकॊंडु निंतिरुव आ ऎरडु मरगळन्नु उरुळिसिदरु. कप्पाद दट्टवाद मेघगळंतॆ इरुव आनॆगळु जॊतॆयल्लि वासिसुव तिरुमलदल्लि नीनु वासवागिरुवॆ. निन्न दासनागिरुव नानु, श्रेष्ठवाद श्री शार्ङ्गवन्नु हिडिदिरुव निन्नल्लिगॆ यावाग तलुपुवॆनु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** “भक्तुल रक्षण सुनायासमुगा निर्वर्तिंचे नी दिव्य पादालनु नेनु ऎप्पुडु चेरुकुंटानु?”, अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+पुणरा निन्ऱ मरमेळ् अन्ऱॆय्द ऒरुविल्‌ वलवावो!  
+पुणरेय्‌ निन्ऱ मरमिरंडिन् नडुवे पोन मुदल्वावो!  
+तिणरार्‌ मेगमॆन क्कळिऱु शेरुं तिरुवेंगडत्ताने!  
+तिणरार्‌ शार्ङ्गत्तुन पादं शेर्वदडियेन्‌ ऎन्नाळे?
+
+सर्व श्रेष्ठ धनुर्धारि अयिन भगवानुडु आ रोजु एडु मारामरमुलनु वधिंचाडु; विश्व कारकुडैन अतडु चिन्न पसिवाडिगा रॆंडु महावृक्षमुल मध्यनुंडि प्राकि वॆळ्ळाडु;  दट्टमैन मेघाल मादिरिगा एनुगुल समूहालुन्न तिरुमललो विराजिल्लि उन्न ओ भगवानुडा! दिव्य श्री सारङ्गमु धनुस्सुनि धरिंचि उन्न निन्नु नी दिव्य पादालनु ई सेवकुडु ऎप्पुडु चेरुकुंटाडो?
+</details>
 </details>
 </details>

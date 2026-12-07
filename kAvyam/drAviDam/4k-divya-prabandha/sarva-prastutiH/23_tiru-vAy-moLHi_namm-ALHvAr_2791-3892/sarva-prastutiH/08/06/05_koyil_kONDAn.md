@@ -1,7 +1,6 @@
 +++
 title = "०५ कोयिल् कॊण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२२ - ०५</summary>
 
 कोयिल् कॊण्डान् तन्तिरुक्कडित्तानत्तै  
@@ -14,7 +13,7 @@ title = "०५ कोयिल् कॊण्डान्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मन्दिरत्वेन स्वीकृतवान् स्व-तिरुक्कडित्तानम्, मन्दिरत्वेन स्वीकृतवांस् तेन सह मन्-मनः । मन्दिरशालिषु देवेषु सर्वेषु प्रणमत्सु वैकुण्ठम्, मन्दिरत्वेन स्वीकृतवान् कुम्भ-नर्तकः स्वामी ॥ ५ ॥
 </details>
@@ -32,7 +31,7 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 “ ऎल्ल देवतॆगळिगू ऒन्दॊन्दु प्रत्येक देवस्थानगळिवॆ. आदरॆ आ ऎल्ल देवतॆगळू तनगॆ सेवॆमाडुवन्तॆ आ ऎल्ल देवतॆगळिगू अल्ले स्थळवन्नू कॊट्टु वैकुण्ठवन्ने तन्न वासस्थानवन्नागि माडिकॊण्डनु, इन्थास्वामियु कृष्णावतारवन्नु माडिदाग, बॆण्णॆ, मॊसरुगळुळ्ळ गडिगॆयन्निट्टु कॊण्डे नवनीतचोर ऎम्ब बिरुदन्नुहॊत्तु अनेक लीलॆगळन्नु माडिदवनु, ईग ई तिरुक्कडि त्तानवॆम्ब दिव्यदेशवन्नु तन्नवासस्थानवन्नागि माडिकॊण्ड. अदर जॊतॆगे नन्नमनस्सन्नू तन्नदे मनॆयॆन्दु भाविसि, वासस्थानवन्नागियू देवस्थानवागियू माडिकॊण्ड” ऎन्दु आऴ्वाररु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*स-सालयामर्त्य-गणेड्य-भू-वै-
 कुण्ठालय-स्थो घट-नर्तकेशः ।
@@ -86,13 +85,13 @@ Making it His new habitat.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 मयि प्रेमातिशयेन तिरुक्कडित्तानेन सहागत्य मन्-मनसि प्राविशद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 मन्दिरत्वेन स्वीकृतवान् इत्य्-आदि - तिरुक्कडित्तानं स्वस्यासाधारण-मन्दिरत्वेन स्वीकृतवान् । मन्दिरत्वेनेत्य्-आदि - "उपानहं निधाय श्रीचरणौ सेवमाना इव न भवाम" इति, तिरुक्कडित्तानेन सहागत्य मन्-मनसि प्राविशत् । मन्दिर-शालिष्व् इत्य्-आदि - एकैकं मन्दिरम् अस्ति किल, [[गरुत्मदनं|गरुत्मद्-अनन्त-]]सूरि-सेनानी-प्रभृतीनाम्; तेषु प्रणमत्सु श्री-वैकुण्ठं स्वस्य मन्दिर-त्वेन स्वीकृतवान् सर्वेश्वरः, कृष्ण-रूपेणागत्यावतीर्य कुम्भ-नर्तनं कृत्वा तच्-छ्रम-निवृत्तये तिरुक्कडित्तानम् - मन्दिरत्वेन स्वीकृतवान्; तेन सह मम हृदयम् - स्वस्य मन्दिरत्वेन स्वीकृतवान्; "सुन्दर-क्षीरसागरेण[^6_16_1]" इत्य् उक्त-प्रकारेण । [[स्थितेत्प्राप्त्यर्थत्वात्|स्थितेर्-प्राप्त्यर्थत्वात्]], साध्यस्य लाभे साधने नावगाहन्ते, तथापि "मल्-लाभस् तद्-देश-स्थित्ये"ति तद्देशेन सहागत्य प्राविशत् ॥ ५ ॥
 
@@ -101,7 +100,7 @@ Making it His new habitat.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मुझ में अतिशय प्रेम होने से सर्वेश्वर अपने तिरुक्कडित्तान निवास स्थान के सहित आकर मेरे मनमें प्रवेश कर गये हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -160,5 +159,76 @@ Making it His new habitat.
 \(i\) As already elucidated, Tirukkaṭittāṉam was but the stepping stone, the spring-board whence the Lord could get into the Āḻvār‘s heart. The Lord initially thought of entering the Āḻvār’s heart, all alone, without His retinue and all that. But then, He changed His mind and entered the Alvar’s heart along with that pilgrim centre itself c.f. Periyāḻvār Tirumoḻi V-2-10, where Peryāḻvār says that the Lord resorted unto his body with His entire retinue, the serpent-bed, the Milk-ocean and the Divine Consort and rested on the cool crest of the ocean, to grant him the necessary protection.
 
 \(ii\) The Lord incarnated as Kṛṣṇa, among the cowherds and performed the pot-dance; to get over the resultant fatigue, He released Himself at Tirukkaṭittāṉam and thence shifted to the Āḻvār’s heart, along with that pilgrim centre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “due to the great love towards me, emperumAn mercifully entered my heart too, along with being present in thirukkadiththAnam”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOyil koL – having distinguished tower  
+dheyvam ellAm – nithyasUris  
+thozha – to worship  
+vaigundham – paramapadham (the ultimate destination)  
+kOyil – as abode  
+koNda – one who has
+
+(incarnating for the sake of his devotees)  
+kudak kUththa – (having the heart-captivating activity) of kUdak kUththu (dancing with pots)  
+ammAn – (krishNa, the) swAmy (lord)  
+thirukkadiththAnaththai – thirukkadiththAnam  
+than kOyil – as his distinguished abode  
+koNdAn – accepting it  
+adhanOdum – along with that  
+en – my  
+nenjam – heart too  
+kOyil – as (his) abode  
+koNdAn – accepted
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is in paramapadham where nithyasUris who have distinguished towers worship him, who is the lord having kudak kUththu, accepted thirukkadiththAnam as his distinguished abode; along with that, he accepted my heart too as his abode.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOyil koNdAn …* – He accepted thirukkadiththAnam as his distinguished abode.
+- *kOyil …* – Thinking “*seruppu vaiththuth thiruvadi thozhuvAraip pOlE Aga oNNAdhu*” (one cannot peacefully worship emperumAn, having his / her sandals outside the temple), along with thirukkadiththAnam, he mercifully entered my heart too \[here it implies that emperumAn cannot remain peaceful by just staying in thirukkadiththAnam as he is looking to enter AzhwAr‘s heart mainly\].
+- *kOyil koL …* – Every one of them \[nithyasUris\] will have his/her own abodes/temples – thiruvadi (garudAzhwAr), thiruvananthAzhwAn (AdhiSEsha), sEnai mudhaliyAr (vishvasEnar) and so on; sarvESvara who has SrIvaikuNta as his abode/temple to be worshipped by all of them. Such sarvESvaran incarnated as krishNa and danced with pots; to eliminate that fatigue, he accepted thirukkadiththAnam as his abode; along with that, he accepted my heart as his abode; as said in periyAzhwAr thirumozhi 5.2.10 “*azhagiya pARkadalOdum*” (along with the milk ocean), since his presence in thirukkadiththAnam was to attain me; just as one discards the means after attaining the goal, since emperumAn attained me by being in that abode, he entered in my heart along with that abode.
+</details>
 </details>
 </details>

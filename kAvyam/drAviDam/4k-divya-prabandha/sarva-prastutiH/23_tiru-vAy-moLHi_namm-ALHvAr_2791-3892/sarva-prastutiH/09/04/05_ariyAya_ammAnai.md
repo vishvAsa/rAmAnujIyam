@@ -1,7 +1,6 @@
 +++
 title = "०५ अरियाय अम्मानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१० - ०५</summary>
 
 अरियाय अम्मानै अमरर्पिरानै  
@@ -14,7 +13,7 @@ title = "०५ अरियाय अम्मानै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सिंह-भूतस्य स्वामिनो ऽमरोपकारकस्य महतो ब्रह्माणं पूर्वं सृष्टवतः । रेखा-कान्तिमद्-उरग-शयने शयानस्य, श्यामलस्य चरणौ द्रष्टुम् अभिलषति मनः ॥ ५ ॥
 </details>
@@ -33,7 +32,7 @@ My only desire is to see the ornamented feet of the dark lord.
 “लय, सृष्टि, इवॆरडक्कू मुञ्चॆये ब्रह्मावन्नु सृष्टिमाडिद्दरिन्द सर्वेश्वरनादवनू, देवतॆगळिगॆ उपकार माडुववनू, ऎल्लरमनवन्नू अपहरिसुवन्तॆ सुन्दरवाद नरसिंहन रूपवन्नु ताळिदवनू, तन्न सौन्दर्यदिन्दले नन्नन्नु वशपडिसिकॊण्ड स्वामियू, नीने. क्षीर समुद्रदल्लि, मैमेलॆ रेखॆगळू, अपरूपद तेजस्सूउळ्ळ आदिशेषन मेलॆ मलगिरुववनू, आद नीलवर्णद दिव्यशरीरमळ्ळ स्वामिये\! निन्न दिव्यपादगळन्नु काणलु नन्नमनम आसॆ पडुत्तिदॆ. इदॊन्दे ननगॆ बेकागिरुमदु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नृसिंहरूपेशम् अमर्त्य-नाथं
 ब्रह्माणम् आदौ किल सृष्टवन्तम् ।
@@ -84,20 +83,20 @@ Piramaṉ (Brahmā, the four-headed), first and foremost.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 वयं सौलभ्यवन्तो येषां तत्-कोटौ खलु त्वम्, तव लाभे सिद्धे सति त्वम् एवं किम् इति व्याकुलीभवसि ? इत्य् उक्तौ, मन्-मनो दर्शने त्वरयतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वामिनः - सर्वेश्वरस्य । अमरोपकारकस्य - नित्य-सूरीन् स्वं प्रदर्श्य दत्त्वा अनुभावयत उपकारकस्य । महतः - स्वाधीन-तत्-स्वरूप-स्थित्यादिकस्य, तैः परिच्छेत्तुम् अयोग्यस्य । ब्रह्माणं पूर्वं सृष्टवतः - चतुर्मुखस्य जनकत्वेन स्थितस्य । सिंह-भूतस्य - इति पूर्वेणान्वयः । सृष्टे जगति, आश्रितस्यार्थे तत्-प्रतिज्ञा-समकालं स्वं विनाश्यागत्यावतीर्णस्य । रेखा-कान्तिमद् इत्यादि - आश्रितानाम् उपकारकत्वेन विना, तत्-संश्लेषैक-स्वभाववतः । रेखा-कान्तिमद्-उरग - रेखया कान्त्या च युक्तः सर्पः । रेखा-शब्देन - सौन्दर्य लक्ष्यते । श्यामलस्य - अवदात-श्रीवर्णस्य श्रीमद्-अनन्त-सूरेर् उपर्य् एकः काल-मेघः शयान इव शेते । द्रष्टुम् अभिलषति मनः - दर्शने त्वरां करोति मम मनः । शयनीयस्य परभागं विग्रहं तस्य परभाग-भूतौ चरणौ चैतान् किल द्रष्टुम् अभिलषति ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हम जिनके लिए सुलभ हैं उस कोटि के ही आप हैं, फिर इस तरह क्यों व्याकुल हो रहे हैं ? भगवान् के द्वारा इस प्रकार आश्वस्त करने पर, आल्वार कह रहे हैं कि - प्रभो ! मेरा मन दर्शन के लिए आतुर हो रहा है ।
 
@@ -154,5 +153,84 @@ Piramaṉ (Brahmā, the four-headed), first and foremost.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 That the Lord is most easily accessible to the devout and much beyond the reach of others has been highlighted by the Āḻvār himself, in I-3. This has now been pointed out to the Āḻvār by the Lord, who confesses to His easy-accessibility and enquires of the Āḻvār what precisely he wanted from Him. The Āḻvār wants nothing more than beholding the Lord’s lovely pair of feet, against the exquisite background of His serpent-bed and his enticing Form, like unto a dark emerald in sweet repose.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “My heart desires to see the divine feet of sarvESvara who is naturally inclined towards being with his devotees”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ari Aya – one who destroys the enemies  
+ammAnai – being the lord  
+amarar – nithyasUris who have no enemies  
+pirAnai – being the one who gives joy  
+periyAnai – having the glory of not being able to be enjoyed by them too, by estimating the limits
+
+(to create universe to create mumukshus (liberation-seekers))  
+mun – even before, first  
+piramanai – brahmA  
+padaiththAnai – who created
+
+(to protect the created universe)  
+vari – stripes  
+vAL – radiance  
+aravin aNai – in the divine serpent mattress  
+paLLi koLginRa – mercifully resting  
+kariyAn – (contrasting the mattress’s complexion) having black form  
+kazhal – on the divine feet  
+kANa – to see  
+karuththu – my budhdhi (intellect)  
+karudhum – is thinking.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being the lord who destroys the enemies and who gives joy to nithyasUris who have no enemies, who first created brahmA, is mercifully resting on the serpernt mattress which has stripes and radiance; my intellect is thinking to see the divine feet of such emperumAn. kariyAnai is shortened as kariyAn. kariyAnthanai is also an accepted way of reciting \[in place of kariyAn kazhal\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ammAnai* – sarvESvara.
+- *amarar pirAnai* – The benefactor who reveals himself to nithyasUris and lets them to enjoy him.
+- *periyAnai* – Their svarUpa (nature), sthithi (existence) are at his disposal and he cannot be conceived by them \[fully\].
+- *piramanai mun padaiththAnai* – One who is the father of chathurmukha (brahmA), “*ari Aya”* (as narasimha) should be recited after these. In the created world, when prahlAdhAzhwAn vowed \[for the presence of emperumAn in the pillar\], immediately, emperumAn incarnated, transforming himself \[into a lion-human form\]
+- *vari vAL …* – Not only he helps his devotees, he is also naturally inclined towards being together with them.
+- *vari vAL aravu* – The serpent which has beauty and radiance. vari – beauty.
+- *kariyAn* – emperumAn mercifully rests just as a dark cloud is resting on whitish complexioned thiruvananthAzhwAn.
+- *kANak karudhum karuththE* – My mind was eager to see. It is desiring to see his divine feet which are having contrasting complexion \[red colour\] to his divine form \[black colour\] which in turn is having contrasting complexion \[white colour\] of the mattress.
+</details>
 </details>
 </details>

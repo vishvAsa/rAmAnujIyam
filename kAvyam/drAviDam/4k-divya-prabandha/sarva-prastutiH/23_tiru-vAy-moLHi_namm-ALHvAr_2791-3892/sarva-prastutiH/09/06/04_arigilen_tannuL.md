@@ -1,7 +1,6 @@
 +++
 title = "०४ अरिगिलेन् तन्नुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३१ - ०४</summary>
 
 अरिगिलेन् तन्नुळ् अनैत्तुलगुं निर्क  
@@ -14,7 +13,7 @@ title = "०४ अरिगिलेन् तन्नुळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > "ज्ञातुं न शक्नोमि स्वस्यान्तः सर्वेषु लोकेषु तिष्ठत्सु,  
 > मार्गेण स्वयम् अपि तत्र तिष्ठत उपकारकस्य ।  
@@ -37,7 +36,7 @@ that has taken over my tiny life.
 “परिमळवन्नु बीरुव तोटगळिन्द कूडिद तिरुक्काट्करैयल्लि नित्यवास माडुत्तिरुव नन्न स्वामियु ऎल्लालोकगळन्नू तन्न सङ्कल्पदिन्दले तन्न अधीनदल्लिरिसिकॊण्डु, अमगळल्लिरुव ऎल्ला वस्तुगळल्लू तानेहॊक्कु अन्तर्यामियागियू इद्दु, तन्न नियमवू तप्पदन्तॆ, इद्दु, अत्यन्त अल्पनाद नन्नआत्मावन्नु श्रेष्ठवाद वस्तुवॆन्दॆणिसि अदन्नु अनुभविसिदनल्ला\! अवनु नन्नल्लिट्टिरुव प्रीतियन्नु नानॆन्तु वर्णिसलि? अवन कृपॆयन्नु अळॆयुव शक्तियू ननगिल्लवल्ला\!” ऎन्दु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्वस्मिन् तिष्ठत्स्व् अखिल-भुवनेष्व् आत्त-मर्यादम् एतन्-
 मध्ये स्थातुस् स्वयम् अपि तथा [[स्वोपकर्तुर्न|स्वोपकर्तुं न]] शक्ष्ये ।
@@ -96,20 +95,20 @@ Should on this petty soul deign to lavish His affections.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 स्व-शेषित्व-रूप-सम्बन्धम् अनतिक्रम्य सर्वैः संश्लेषं कुर्वता, अतिक्षुद्रे मयि कृतो व्यामोहो मम ज्ञानस्य भूमिर् न भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 ज्ञातुं न शक्नोमि - प्रीत्या ऽकरोद् वा, उतैतद् वस्तु नाशयितुम् अकरोद् वा, न जानामि । स्वस्यान्तः सर्वेषु लोकेषु तिष्ठत्सु - मत्तो व्यतिरिक्ते विषये स उपकारम् एव भोः ! कुर्वन् वर्तते । सर्वेषु लोकेषु स्वस्य संकल्पस्यैकदेशम् आश्रित्य तिष्ठत्सु, स्वयं तस्यान्तः स्वस्य शेषित्व-सम्बन्धेन वर्तमानः सः, अस्मिन्न् एकस्मिन्न् एव किलैवं वैपरीत्येन विनियोगम् अकरोत् । "त्रिलोकीं स्वस्य नित्योदरे निधाय - अल्पस्य मम चित्ते स्थित्वा निर्वृत्तः " (स॰ ८७१३, स॰ .८७८) इत्युक्तं वदति । प्रलयापदि जगत्सर्वं रक्षितवान्, माम् एकम् एव व्यनाशयत् । प्रतिकूलान् शरेण नाशयेत्, अनुकूलान् गुणेन नाशयेत्, मध्यस्थान् इव भोः ! अयं रक्षेत् । शरवेध-कृतं व्रणम् [[P447]] औषधेन निवर्तयितुं शक्यं, गुणवेधज-व्रणस्य परिहारो नास्ति किल । परिमलेत्यादि - तद्-ग्राम-स्वामिन एकं वस्तुद्देश्यं भवति हि । परिमलो यत्र तरङ्गयति [[तादृशोद्यान|तादृशोद्याने]] मत्-पितुर् उत्पादको भोः ! अनाशयत् । क्षुद्र-मत्-पूर्ण-प्राण-भोजन - क्षुद्रस्य मम समीचीन-प्राणः - अतिक्षुद्रो मदात्मा । तस्य महत्त्वस्यावधिर् यथा द्रष्टुं न शक्यते, तथा स्वस्य क्षुद्रताया अपीति जानाति । मत्-पूर्ण-प्राण-भोजन - अयं स्वं क्षुद्रम् अनुसन्दधाति स इमं नित्यसिद्धेभ्यः परतरम् अनुसन्दधाति । "अयं स्वं क्षुद्रम् अनुसन्दधाति चेत् तेन प्रयोजनं किम् ? अयं स्वं जानाति किम् ?" इत्य् उपरि पतति । [[श्रीकृपाम्|श्रीकृपां]] [[ज्ञातु ं|ज्ञातुं]] न शक्नोमि - इयं पूर्वं स्वरूप-ज्ञानेन कृतैका न भवति; स्वरूप-ज्ञानेनाद्रियते चेत् किल स्वरूप-प्रमाणा तिष्ठेत्, व्यामोहः, क्रमं नाशयेत् किल ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने सर्वशेषित्व रूप सम्वन्ध के अनुरूप सबके साथ संश्लेष करने वाले सर्वेश्वर के द्वारा अतिक्षुद्र मुझ पर किया गया भक्तव्यामोह, मेरे ज्ञान का विषय नहीं बन रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -170,5 +169,79 @@ Should on this petty soul deign to lavish His affections.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is indeed incredible that the Lord, higher than whom there is none, should pounce upon a frail being like the Āḻvār, with such avidity. As Nampiḷḷai would put it, the Āḻvār is at a loss to know whether the Lord did so out of love or He was out to kill him with His overwhelming kindness. The Lord just grabbed at the Āḻvār, saying that the latter, in his native humility, was not conscious of his greatness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “It is impossible for me to understand the love shown towards me who is very lowly by emperumAn who mingles with everyone properly even as he is the lord and all the entities in the entire world are his servitors”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thannuL – in a fraction of his vow  
+anaiththulagum – all entities of all worlds  
+niRka – to remain firmly  
+thAnum – he too  
+neRimaiyAl – in proper manner (of servitor-master which is a result of body-soul relationship)  
+avaRRuL – in them  
+niRkum – remaining  
+pirAn – being the benefactor  
+veRi kamazh – spreading distinguished fragrance  
+sOlai – having garden  
+then kAkarai – standing in thirukkAtkarai  
+en appan – my lord  
+siRiya en – very lowly me, my  
+Ar uyir – AthmA (soul)  
+uNda – intently enjoyed  
+thiru aruL – favour of sauSeelyam (simplicity)  
+aRigilEn – I am unable to precisely understand.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn supports all entities of all the worlds to remain firmly in a fraction of his vow and remains in them firmly as well; my lord, being the benefactor, is standing in thirukkAtkarai which is having garden spreading distinguished fragrance; I, who am very lowly, am unable to precisely understand his favour of sauSeelyam with which he intently enjoyed my AthmA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRigilEn* – I don’t understand if he \[emperumAn\] did it out of joy or to destroy me.
+- *thannuL anaiththulagum niRka* – He is only doing favours for everything other than me! While all the worlds depend on a fraction of his vow, he is remaining in all of them due to his being the lord; such emperumAn interacted only with AzhwAr in this improper manner \[where he served AzhwAr\]! AzhwAr is speaking about what is said in thiruvAimozhi 8.7.8 “*mUvulgum than* *neRiyA vayiRRil koNdu – siRiyEnudaich chindhaiyuL – ninRozhindhArE*” (he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly). One who protected the whole universe during the danger of deluge, destroyed only me. He will destroy the enemies with arrow and his followers with his qualities. He is protecting in a neutral manner! Wound caused by arrow can be healed; but there is no remedy for the wound caused by his qualities.
+- *verRi …* – There is something \[myself\] desired by one who is having such beautiful town! Garden which has rising fragrance.
+- *en appan* – My creator himself destroyed me!
+- *siRiya en Ar uyir uNda* – The good soul of this lowly person – my self, where I am very lowly. AzhwAr is thinking that just as there is no limit for emperumAn‘s supremacy, there is no limit for his own inferiority.
+- *en Ar uyir uNda* – He is thinking himself to be very small \[*siRiyEn*\]; emperumAn is thinking AzhwAr to be greater than nithyasidhdhas (nithyasUris) \[*Ar uyir*\]. emperumAn thinks “What is the use if he thinks himself to be small? Does he know about himself?” and pursues AzhwAr with great intent.
+- *thiru aruL aRigilEn* – This is not an act in true knowledge; would one not stop at proper limit when acting per true knowledge? Love will destroy all rules.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ नीर् पुरैवण्णन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७८ - ११</summary>
 
 नीर् पुरैवण्णन्, शीर् शटहोपन्,  
@@ -31,7 +30,7 @@ they will become his matchless devotees.
 कडलिन हागॆ बण्णवुळ्ळवनन्नु कुरितु, भक्तिसम्पत्तन्नुळ्ळ शठगोपनु सहजवागि \(प्रामाणिकवागि\) नुडिद ऒन्दु साविरदल्लि परिशीलिसि तिळियतक्कवु इवुगळे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जलोपम-स्व-भावस्य  
 गुणासक्त्या शठारिणा ।  
@@ -41,10 +40,8 @@ they will become his matchless devotees.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-रक्षितुर्निम्नगान् विष्णोरार्जवं कीर्तयन्मुनिः । शठारिराह साहस्रं ! तत्रेदं दशकं शुभम् ॥  
-प्रथमशतकम् ।  
-प्रथमशतके  
-:
+[[रक्षि तुर्निम्म र्गा विक्टोरार्जवं|रक्षितुर् निम्न-गान् विष्णोर् आर्जवं]] कीर्तयन् मुनिः ।  
+शठारिर् आह साहस्रं! [[तत्रदं|तत्रेदं]] दशकं शुभम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -210,7 +207,7 @@ Is like water, pliable and transparent.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:11. This decade sings the glories of ārjavaguṇa of Lord Śrīman Nārāyaṇa**
 
@@ -299,23 +296,100 @@ The Saint Maṇavāḷamāmuni thought provokingly evaluates this decade and com
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। नी‌ सुरै - समुद्रनन्तॆ, वण्ण-वर्णवुळ्ळ (गाम्भीरादि स्वभाववुळ्ळ), शिर् - आर्जवगुणवन्नु, सडकोर्प - श्री शठारिय्यु नेर्‌दल्-साक्षात्तागि (प्रीतियिन्द) हेळिद, आयिरत्तु-सहस्रपद, गळॊळु, इवै-ई (हत्तु) पद्यगळु, ओर्‌दल्-क्लाम्यवादुवुगळु,
+[[प्र।|प्र॥]] नी‌ सुरै - समुद्रनन्तॆ, वण्ण-वर्णवुळ्ळ ([[गाम्भीरादि|गाम्भीर्यादि]] स्वभाववुळ्ळ), शिर् - आर्जवगुणवन्नु, सडकोर्प - श्री [[शठारिय्यु|शठारियु]] नेर्‌दल्-साक्षात्तागि (प्रीतियिन्द) हेळिद, आयिरत्तु-[[सहस्रपद, गळॊळु|सहस्रपद्यगळॊळु]], इवै-ई (हत्तु) पद्यगळु, [[ओर्‌दल्-क्लाम्यवादुवुगळु|ओर्‌दल्-श्लाघ्यवादुवुगळु]].
 
-ता॥ आश्रितवात्सल्यवुळ्ळ भगवन्नन आर्जवगुणवन्नु ई दशकदल्लि श्री शठारिमुनियु वर्णिसिरुवुदरिन्द राधासहस्रदॊळु इदु श्लाघि वादुदॆन्दु भाववु. (इदे फलश्रुति) 
-(3-er-40!! 
-कौटिल्यवन्नु करणतये७सि जनु स्वायमेव करणत्रितय्य करूपन । सन्मर्त्य तानपि हरिसृवशीकरोति- 
-त्याचष्ट नानकरु 
-मुनिरष्टमेन ॥ 
-नवम दशक. 
---(1-ev-a-8 ॥)-- 
-91 
-सूरीणां स्वरसेव्य स्वयमवतरति कुद्रदिव्य कनेत्र गोपाद्यर्थं धृतादौ श्रिततनुरसिके वामनीभावदृश्य । सच्चित्तानन्य विभवसमन् स्यायुधारूढह नीचोच्च ग्राह्यपादे निरुपधिमृ जुतां नीरवर्णॆ जगाद ॥ 
-(ई अष्टमदशकद सारांश) 
-ई दशकदल्लि, नित्यसूरि संसेव्यनाद परमपुरुषनु अवतार गळन्नू कूड संसारिचेतनोद्धारक्कागिये माडि इवरॊडनॆ तन्न करणत्रयदिन्द संश्लेषमाडि, इवरन्नू कूड वशीकरिसुत्तानॆन्दु स्वानुभवदिन्द श्री शठारिमुनिवररु भगवस्त्रन आटवगुणवन्नु वर्णि सिरुत्तारॆ.
+ता॥ आश्रितवात्सल्यवुळ्ळ [[भगवन्नन|भगवन्तन]] आर्जवगुणवन्नु ई दशकदल्लि श्री शठारिमुनियु वर्णिसिरुवुदरिन्द [[राधासहस्रदॊळु|गाथासहस्रदॊळु]] इदु [[श्लाघि वादुदॆन्दु|श्लाघ्यवादुदॆन्दु]] भाववु. (इदे फलश्रुति)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The terminal stanza in each of the preceding decads set forth the good results flowing from the study or recital of the stanzas in that decad. This end-song is, however, silent in this regard; instead, it says that, in this decad, the Āḻvār has expressed his considered view, the one that is crystal-clear to him from the entire hymnal, namely, the Lord is transparent, progressive and pliable like water whose complexion He bears.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says that this decad is spoken after analysing all decads.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that the purpose of this decad is to prove bhagavAn‘s Arjavam (honesty/sincerity).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr purai –  Like water in honesty/sincerity (as it will flow where it is directed)  
+vaNNan – one who is having such nature  
+sIr – Arjava guNam (quality of honesty/sincerity)  
+satakOpan – nammAzhwAr  
+nErdhal – analysed and mercifully revealed  
+Ayiraththu – among the 1000 pAsurams  
+ivai – these (10 pAsurams)  
+Ordhal – to be learned/understood
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr analysed emperumAn‘s water-like Arjavam (sincerity) in all of thiruvAimozhi and mercifully revealed in this decad, what is to be understood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIr purai vaNNan* – Thus, sarvEsvaran’s Arjava guNam (honesty/sincerity) is explained in this decad. It talks about the sincerity of the one who is similar to water in quality. Here Arjavam means – when samsAris (materially bound souls) avoid emperumAn, his following them (without giving up on them).
+- *satakOpan nErdhal* – Sung by nammAzhwAr. Instead of some one disconnected from this singing, nammAzhwAr who became the target of bhagavAn‘s Arjavam mercifully revealed this.
+- *Ayiraththu Orthal ivaiyE* – analysed the whole of thiruvAimozhi and mercifully explained by AzhwAr, i.e., on meditating upon the insincere nature of samsAris (bound souls) and thus the possibility of losing out on bhagavAn, AzhwAr analysed bhagavAn’s sincere nature and revealed that. It is also explained as – that which is to be analysed and understood by samsAris.
+
+Final summary from nampiLLai:
+
+- In the first pAsuram, AzhwAr mercifully explained bhagavAn‘s sincere engagement with the residents of nithya vibhUthi (spiritual realm).
+- In the second pAsuram, AzhwAr mercifully explained bhagavAn‘s sincere engagement with the residents of leelA vibhUthi (material realm).
+- In the third pAsuram, AzhwAr mercifully explained bhagavAn‘s presence in thiruvEnkatam thirumalA to present himself for the residents of both nithya and leelA vibhUthis.
+- In the fourth pAsuram, AzhwAr mercifully explained bhagavAn‘s sincerity manifesting on him personally.
+- In the fifth pAsuram, AzhwAr said “Just like I like his qualities, bhagavAn likes my body”.
+- In the sixth pAsuram, AzhwAr said “Not stopping with my body, bhagavAn also accepted my self (soul)”.
+- In the seventh pAsuram, AzhwAr said “Not stopping with that, bhagavAn also showed great attachments towards as he shows towards paramapadham”.
+- In the eighth pAsuram, AzhwAr said “there is no limit for the incarnations bhagavAn took to convince me”.
+- In the ninth pAsuram, AzhwAr said “While incarnating as such, bhagavAn descends with the symbols of his greatness over everyone else”.
+- In the tenth pAsuram, AzhwAr said “vEdham should speak about bhagavAn‘s Arjavam (sincerity)”.
+- Finally, he said that this decad is to be meditated upon by bound souls always.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 8th decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
 </details>
 </details>

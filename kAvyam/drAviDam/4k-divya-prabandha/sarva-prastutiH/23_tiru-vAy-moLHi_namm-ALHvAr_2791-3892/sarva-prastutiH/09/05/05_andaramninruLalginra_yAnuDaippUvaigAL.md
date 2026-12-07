@@ -1,7 +1,6 @@
 +++
 title = "०५ अन्दरम्निन्रुळल्गिन्र यानुडैप्पूवैगाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२१ - ०५</summary>
 
 अन्दरम्निन्रुळल्गिन्र यानुडैप्पूवैगाळ्  
@@ -14,7 +13,7 @@ title = "०५ अन्दरम्निन्रुळल्गिन्र 
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मध्ये स्थित्वा परिभ्रमन्त्यो मदीयशारिकाः !, युष्मत्-स्वभावे को ऽप्य् अवकाशो नास्ति मा कूजत । इन्द्रजालानि प्रदर्श्य मां सप्त-लोकीं स्वीकृतवान्, [[अस्मल्लक्मीवक्षा|अस्मत्-लक्ष्मी-वक्षाः]] अस्मत्-प्राणं भक्षितुं सम्यग् व्यवसितः । ॥५॥
 </details>
@@ -37,7 +36,7 @@ Does he think this is something good?”
 “पूवै पक्षिगळे\! निमगॆ नानु एनुकॆडुकन्नु माडिदॆ? नीम गुम्पुगुम्पागि बन्दु प्रया सप्पट्टु नन्नन्नु क्लेशपडिसलु निमगॆ इन्नुमेलॆ याव अवकाशवूइल्ल. नन्नबळि स्थळवूइल्ल. आद्द रिन्द नीम नन्न स्वामिय श्रीनामगळन्नु हेळुत्ता मनस्सु बन्दन्तॆ हेळबेडि.” ऎन्दु हेळुत्तले
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मध्ये स्थित्वा भ्रमन्त्यो मम दयिततराः ! शारिका ! [[हारिकायः|??]]
 युष्मत्-सङ्गे ऽवकाशो न हि किम् अपि ततः [[काष्र्ष्ट|कार्ष्ट]] माऽव्यक्त-शब्दम् ।
@@ -92,13 +91,13 @@ Playing many a wily trick (on Mahābali).
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वकीया भूत्वा स्थित्वा बाधमानाः शारिकाः प्रति, स च मां नाशयितुं समीचीनोपायम् अपश्यत् इतः परं युष्माकम् अत्र विषयो नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 मध्ये स्थित्वा परिभ्रमन्त्यः - युष्माकम् अत्र बाधायाः विषये ऽसत्य् अपि, मध्ये स्थित्वा व्यर्थम् एव क्लिश्यथ । मदीयशारिकाः - मत्सम्बन्धिन्यः शारिकाः । सर्वसाधारण्येन स्थितैः क्रियमाणम्, केषाञ्चित्-स्वभूताः कुर्युः किम् ? मम मदीयत्वोक्तिर् एवालम् इव बाधायै; सो ऽपि, मदीयत्वाद् एव किलाबाधत । युष्मत्-स्वभावे को ऽप्य् अवकाशो नास्ति - युष्माकं, मम [[बाधायें|बाधायै]] को ऽप्य् अवकाशो नास्ति; युष्माकम् उद्योग-विस्तारस्य मत्-समीपे एको ऽवकाशो नास्तीति वा । मा कूजत - अनक्षर-रसं वचः प्रदर्श्य मा नाशयत । सो ऽधिकृत-कार्ये ऽनवधानस् तिष्ठेच् चेत् किल, युष्माभिर् एवम् [[दाढर्चेन|दार्ढ्येन]] स्थातव्यम्; तस्य[^5_5_1] [[युस्माकमवकाशमददा- टिकम्|युष्माकम् अवकाशम् अददातिकम्]] ? । इन्द्रजालानि प्रदर्श्य - पश्यतां त्यागायोग्यं विग्रहं शीलं चेष्टितं च प्रदर्श्य । एषां स्थैर्याभावात्, "मिथ्या" इत्याह । इन्द्रजालम् इति, मिथ्येति, पर्यायम् । सप्तलोकीं स्वीकृतवान् - अन्येषां वस्त्व् अपहर्तुम् उद्युक्तो भवति चेत्, तेषाम् एकम् अपि यथा नावशिष्येत तथा ऽपहर्ता सः । अस्मल्-लक्ष्मी-वक्षाः - प्रणयित्व-प्रयुक्तां प्रसिद्धि मम प्रदर्श्य, श्रीलक्ष्म्या सह परिचयो ऽपि प्रणयित्वेन न भवति; किन्तं प्रदर्श्य पश्यतः स्ववशे कर्तुम् । कानिचिद् अनृतानि प्रदर्श्य यथा भूमि स्वीकृतवान्, तथा संश्लेषं कृत्वा विनियोगं स्वीकरोतीति  
 [[P432]]  
@@ -109,7 +108,7 @@ Playing many a wily trick (on Mahābali).
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, अपनी बनकर वहाँ रहकर भी दुःख पहुँचाने वाली शारिकाओं के प्रति, नायिका कह रही है कि वे मुझे नाश करने के लिए अच्छा उपाय देख चुके हैं; इससे आगे तुम लोगों के लिए यहाँ कोई विषय नहीं है ।
 
@@ -168,5 +167,80 @@ Playing many a wily trick (on Mahābali).
 
 The Nāyakī points out to her pet birds, the futility of their attempts to torment her, as she already stands tormented by her beloved Lord, well set on the path of ending her altogether. In her present state of discomfiture, the  
 Nāyakī puts some strange construction on the Lord bearing Mahālakṣmī, His principal Spouse, on His broad chest. This was just to lull the Nāyakī into a sense of false security, by an outward display of His connubial affections. Likewise, she lashes at the Lord, as a downright strategist who seized all the worlds from Mahābali, on the sly. Did He not extend false hopes to her of ever-lasting companionship, during His erstwhile union with her? If this was the ruse, set up by no less than the omnipotent Lord to finish off the Nāyakī, should He need the help of any one else and much less, the help of these tiny birds, to accomplish His task?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki tells her own mynAs which torment her “He is looking for a good means to finish me off; it is not apt for you to do the same”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(while there is nothing to torment)  
+andharam ninRu – standing in between  
+uzhalginRa – being agitated needlessly  
+yAnudaip pUvaigAL – Oh mynAs whom I considered to be mine!  
+num thiRaththu – in your matters
+
+(to torment me)  
+Edhum idai illai – there is no reason;  
+kuzhaREnmin – don’t make incoherent sounds!  
+indhira gyAlangaL kAtti – showing his clairvoyant qualities, form and activities to make us think them to be true  
+i Ezh ulagum – these seven worlds  
+koNda – having it (as his own for them to exist without claim of ownership by others and self)  
+nam thirumArvan – captivated us by showing his love towards pirAtti who is on his divine chest  
+nam – our  
+Avi – prANa (life)  
+uNNa – to consume  
+nangu eNNinAn – planned clearly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mynAs whom I considered to be mine, who are standing in between and needlessly being agitated! There is no reason for you to torment me; don’t make incoherent sounds! emperumAn who is showing his clairvoyant qualities, form and activities to make us think them to be true, is having these seven worlds, has captivated us by showing his love towards pirAtti who is on his divine chest and as planned clearly, to consume our life.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andharam ninRu uzhalginRa* – While you have nothing to torment here, you are feeling agitated needlessly here.
+- *yAnudaip pUvaigAL* – Oh my mynAs! Can you, who are my belonging, do what is done by common persons? It appears that whenever I claim something as mine, that is sufficient to be tormented \[by that\]! Even he remained mine and tormented me!
+- *num thiRaththu Edhum idai illai* – on your side, there is no reason to torment me; also implies her saying “there is nothing left in me for your enthusiasm”.
+- *kuzhaREnmin* – Don’t finish me off with your incoherent sounds! Only if he remains relaxed in his efforts, you should be trying hard in this manner! Did he leave any opportunity for you!
+- *indhira gyAlangaL kAtti* – Showing his beautiful form which cannot be ignored by anyone, his qualities (simplicity) and activities. Since these are ever changing, she is saying “*poygaL*” (illusion). indhiragyAlam and poy (false) are synonyms.
+- *Ezh ulagum koNda* – While setting out to take away others’ belongings, he will completely take them away without leaving anything for them.
+- *nam thirumArvan* – Showing me the fame he acquired by his love. He did not engage with pirAtti due to his love; it is only to attract others by showing that relationship. Also explained as her saying – just as he told a few lies to \[re\]claim the earth, he pretended to engage with me and separate from me, as a means to finish me off.
+- *nam Avi uNNa nangu eNNinAn* – He looked out for a good means to finish us off. You have nothing to do here. Are you thinking that there is some shortcoming in the acts of emperumAn who is sarvaSakthi (omnipotent) and trying to help him! Also said as – she is feeling distressed and saying “he gave a deadly glance to finish me off”.
+</details>
 </details>
 </details>

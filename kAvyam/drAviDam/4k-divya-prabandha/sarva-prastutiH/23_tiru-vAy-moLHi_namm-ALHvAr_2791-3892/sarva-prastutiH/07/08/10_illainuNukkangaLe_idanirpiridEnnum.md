@@ -1,7 +1,6 @@
 +++
 title = "१० इल्लैनुणुक्कङ्गळे इदनिर्पिरिदॆन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३९ - १०</summary>
 
 इल्लैनुणुक्कङ्गळे इदनिर्पिरिदॆन्नुं वण्णम्  
@@ -14,7 +13,7 @@ title = "१० इल्लैनुणुक्कङ्गळे इदनि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 - न सन्ति सूक्ष्माण्य् एतस्माद् इति प्रकारेण, [[अनादिसमीचीन- शास्त्र उक्त|अनादि-समीचीन-शास्त्रे उक्तं]] रूपवद्-अरूपं च त्वमेव । [[कुमुदवत्तुलसीमांलालङ्काकारवक्षो|कुमुदवत्-तुलसी-मालालङ्कार-वक्षो]] [[मदच्युत|मद्-अच्युत]], [[यथाशक्त्येकस्मिन्|यथा-शक्त्य् एकस्मिन्]] [[प्रकार उक्त|प्रकारे उक्ते]] स एव तव भवेत् प्रकारः ॥ १० ॥
 </details>
@@ -34,7 +33,7 @@ the nature they describe is only yours.
 आऴ्वाररु ई पद्यदल्लि स्वामिय सौलभ्यवन्नु वर्णिसुत्तारॆ. जगत्तिन ऎल्ल सूक्ष्मवस्तुगळल्लू अवनिद्दानॆ. ऎम्बन्तॆये अवनिल्लदे इरुव याव सूक्ष्मवस्तुगळू इल्लवॆम्बुदे सत्य. “जगत्तिनल्लि रुव रूपमळ्ळ, आकारमळ्ळ ऎल्ला वस्तुगळू, रूपविल्लद जीवात्मरू नीने आगिद्दीयॆ. अन्दरॆ चित्, अचित्तू नीनु आगिरुव ईश्वरनूनीने, अणुविनल्लि अणुवू, दॊड्डदाद वस्तुगळल्लि अति दॊड्डदू नीने आगिद्दीयॆ.” ऎन्नुत्तारॆ. “तुळसी पुष्पगळिन्दाद हारवन्नु ऎदॆयल्लि धरिसिरुव अच्चुतने\! याव कुन्दू इल्लद वने\! हीगॆ ऒन्दुनिर्दिष्ट रूपविल्लद निन्नन्नु वेदगळु यामदोऒन्दु रूपदल्लि नीनिद्दीयॆ ऎन्दु वर्णिसिदरू (नीनु अदे ऒन्दु रूपदल्लि मात्र इल्लदिद्दरू) आ रूपदल्ले इरुवन्तॆ तोरिसिकॊळ्ळुत्तीयॆ. अदे निन्न सौलभ्य”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सूक्ष्माण्य् अस्मान् न हि परम् इति पुनः सद्-वेद-शास्त्रे
 प्रोक्तं रूपं त्वम् असि [[तमसोप्यात्मनोऽरूपिणोऽपि|तमसो ऽप्य् आत्मनो ऽरूपिणो ऽपि]] ।
@@ -83,7 +82,7 @@ Yet You are just what Your devotees comprehend of You and contemplate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 वेदैक-समधिगम्यानि कारणान्य् अति-सूक्ष्माणि चेतनाचेतनानि विभूतिर् यस्य तस्य प्रकारम् आह ।
 
@@ -91,14 +90,14 @@ Yet You are just what Your devotees comprehend of You and contemplate.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 न सन्ति सूक्ष्माणीत्यादि - एतस्माद् अति-सूक्ष्मतया विद्यमानं नास्तीति प्रकारेण । अयमर्थः - अस्य 'स्वस्येति' असाधारणयोर् नाम-रूपयोर् अभावेन, ब्रह्मणो नाम-रूपाभ्यां व्यवहर्तव्यानि कारणावस्थानि चेतनाचेतनानि त्वद्-अधीनानीति । [[अनादिसमीचीनशास्त्र उक्तम्|अनादि-समीचीन-शास्त्रे उक्तम्]] - "सदेव सोम्येदम् अग्र आसीद्" (छा॰ ६.२) इत्य् अवदत् किल । एवं जगद्-आकारतया स्थितस्य स्थितिर् उक्ता । [[कुमुदवत्तु लसीत्यादि|कुमुदवत्-तुलसीत्यादि]] - नित्य-विभूति-युक्तस्य प्रकार उच्यते । कुमुदवत्या श्री-तुलसी-मालया ऽलंकृतं श्री-वक्षो यस्य तादृश-तत्स्थितेः कदापि च्युतिर् न स्याद् यथा तथा परम-पदे स्थितस्य [[स्थिति मम|स्थितिं मम]] [[प्रकाशितवन्|प्रकाशितवान्]] । यथा-शक्त्य् एकस्मिन्नित्यादि - अस्य द्विधा ऽर्थं वदन्ति । अस्य विद्यमानाभिर् यावतीभिश् शक्तिभिर् वदति चेत्, त्वयि कानिचिद् उक्तानि स्युः, तथा विना, तवैकेयत्ता नास्तीति; तदानीं स एव तव भवेत् प्रकारः - स न भवेद् इत्य् अर्थः । अन्यो ऽर्थः - त्वयि स्नेहिनः सर्वथा शक्ति-शून्या अपि त एकं वदन्ति चेत् श्री-वैकुण्ठे नित्य-सूरीणां मध्ये तेषामपि वाचाम् अगोचरतया स्थितान् अस्मान्, संसारेति क्षुद्रतया स्थितो ऽयं जानन्न् इव वदति किलेति कोपम् अकृत्वा, अनेनोक्तम् एव स्वस्यातिशयम् अनुसन्धाय तिष्ठेद् इति ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — वेद-शास्त्र से ही ज्ञातव्य, कारणभूत सूक्ष्म चेतनाचेतन पदार्थ जिनकी विभूति हैं, उन सर्वेश्वर के स्वभाव को प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -164,5 +163,88 @@ Yet You are just what Your devotees comprehend of You and contemplate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Both in the unmanifest (subtle) state and the manifest (gross) state, the Lord is in conjunction with the formless individual souls and the shapely non-sentient things. This is revealed by the Vedas, hoary and authentic. He is also visualised by the Saint, in His unique Form, bedecked with flowers and bejewelled, wielding conch and discus. Even the wisest sages and the most exalted Devas can touch only a fringe of His glory, attributes and cosmic wealth. And yet, the Lord thinks, He is no more than what His devotees comprehend of Him and meditate upon, for He loves them so well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr is meditating upon emperumAn being known through vEdham only, being the cause and having the subtle chEthana (sentient) and achEthana (insentient) entities as his wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+idhanil – than this  
+piRidhu – other  
+nuNukkangaL – subtler  
+illai – not present  
+ennum vaNNam – to say  
+thollai – being anAdhi (beginningless)  
+nal – having qualities such as apaurushEyathvam (not authored by any one) etc  
+nUlil – in vEdha SAsthram
+
+(subtler than the states of avyaktha, akshara etc)  
+sonna – mentioned by the term “*thamas*” (primordial matter)  
+uruvum – achith (insentient objects)  
+aruvum – chith (sentient beings)  
+nIyE – you became them \[i.e. their antharyAmi\] as mentioned in “*sadhEva*”
+
+(in this manner, after being the soul of chith and achith)  
+alli – having flower string  
+thuzhAy alangal – thiruththuzhAy (thuLasi) garland  
+aNi – having as decoration  
+thirumArba – having the divine chest  
+en – my  
+achchudhanE – oh one who is having divine form, and who never lets your devotees fail!
+
+(the great all encompassing glories of yours, as mentioned here)  
+valladhOr vaNNam – the great way  
+sonnAl – even if said by vEdham etc  
+unakku – for you  
+adhuvE vaNNam – the manner  
+Am – it is (you remain obedient towards your devotes)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To say that there is nothing subtler than these \[achith and chith in subtle state\], you became the achith and chith which are mentioned by the term thamas as mentioned in “*sadhEva*“, in the vEdha SAsthram which is anAdhi and having qualities such as apaurushEyathvam (not authored by any one) etc; oh my lord who is having divine form with thiruththuzhAy garland (strung with flowers) decorated divine chest, and who never lets your devotees fail! Even if vEdham etc explain your great ways, that is the way it is for you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illai nuNukkam …* – That there is no subtler entity than these. That is, chEthanas (sentient) and achEthanas (insentient) entities, which are not having any name and form on their own and are indicated only by brahmam’s name and form, which are in causal form, are at your disposal.
+- *thollai nannUlil sonna* – thaiththirIya upanishath \[which is part of ancient vEdha SAsthram\] said “*sadhEva sOmya idham agra AsIth*” (dear child! there was only sath in the beginning \[during *srushti*, creation\]). Thus, his being the cause of jagath (universe) is explained.
+- *allith thuzhAy …* – bhagavAn being with nithya vibhUthi (paramapadham) is explained. Having divine chest which is decorated with thiruththuzhAy garland which has flowers in them; oh one who manifests such permanent presence in paramapadham, to me!
+- *valladhOr …* – This is explained in two ways. When an AthmA talks about bhagavAn with all his capability, that will still mean that only a few aspects of yours are spoken, since you cannot be defined in a certain way; at that time, would that \[explained by the AthmA\] be your nature? AzhwAr says that it is not so \[not limited to the AthmA’s understanding/explanation\]. Another explanation – those who are friendly \[affectionate\] towards you, though they may not be intelligent, if they say something about emperumAn, instead of thinking “I cannot be comprehended and spoken about by nithyasUris amidst whom I reside in SrIvaikuNtam. How can a very lowly bound soul in samsAram speak about me as if he knows me well?” and becoming angry, emperumAn would \[mercifully\] think that whatever that AthmA spoke about, is his nature.
+</details>
 </details>
 </details>

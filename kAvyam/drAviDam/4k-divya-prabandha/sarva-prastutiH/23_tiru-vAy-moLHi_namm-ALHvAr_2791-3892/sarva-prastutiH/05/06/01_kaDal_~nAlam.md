@@ -1,7 +1,6 @@
 +++
 title = "०१ कडल् ञालम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८८ - ०१</summary>
 
 कडल्ञालम् सॆय्देऩुम् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०१ कडल् ञालम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[समुद्रभूमि|समुद्र-भूमिं]] सृष्टवान् अहम् एवेति वदति समुद्र-भूमिर् भवाम्य् अहम् एवेति वदति, [[समुद्रभूमि|समुद्र-भूमिं]] स्वीकृतवान् अहम् एवेति वदति समुद्र-भूमिम् उद्धृतवान् अहम् एवेति वदति । समुद्र-भूमिं भक्षितवान् अहम् एवेति वदति समुद्र-भूमीश आगत्याविष्टः स्यान् ननु, समुद्र-भूमि-स्थानाम् इदं किम् इति वदामि समुद्र-भूमौ मत्-सुतया ऽभ्यस्यमानम् ॥ १ ॥
 </details>
@@ -41,7 +40,7 @@ I do not understand all that she learned in this world:
 कडलिन भूमण्डलवन्नु सृष्टिसिदवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु ऒळहॊक्कुवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु याचिसि पडॆदुकॊण्डवळू नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु हिडिदु ऎत्तिदवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु उण्डवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमिय ऒडॆयने बन्दु अवळल्लि आवाहनॆगॊण्डिद्दानो हेगो\! कडलिन भूमियल्लि वासिसुवरिगॆ युक्तवागि एनु हेळलि? कडलिन भूमिय नन्न मगळु कलितिरुवुदे इदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ब्रूते ऽब्धि-वृत-क्ष्मा-स्रष्टाहम् इतीयं
 ब्रूते ऽब्धि-[[युक्ष्म|युत-क्ष्मा]]-रूपो ऽहम् इतीयम् ।
@@ -124,13 +123,13 @@ She is by the Lord Supreme possessed, perhaps.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 मम तनया, जगत्-सृष्ट्यादि-व्यापारान् सर्वान् अकरवम् अहम् इति वदति; स्वामिनः स्वस्मिन्न् आवेशेन वदतीव दृश्यत इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 सर्वान्तर्यामी सर्वापत्सखः सर्वेश्वर आगत्याविशत् किम् ? न जानामि । "त्वाम् अवलम्ब्य निश्चेतुम् आगता वयम् त्वम् अपि तुल्यतया विचारयसि, अस्माकं पुनर्-निर्णयः केन प्रकारेण स्यात्, वयं कथं जानीम अस्माकं वैशद्य-निदानं त्वम् एव वदे"त्य् अपृच्छन् । आह - समुद्र-भूमि-स्थानाम् - "[[वैकुण्ठामरा|वैकुण्ठामराः]] -[^6_1_1]" इति-वत् नित्य-संसारिणीनां भगवद्-विषय-नूतन-भोजनम् अज्ञात्वा[^6_1_2] संचरन्तीनां युष्माकम् अहं किं वदामि ? । नन्व् इति संशयोक्तिर् न भवति, पश्यतेति निश्चित्य वदतीति सूचयति । [[समुदेत्यादि|समुद्रेत्यादि]] - इयं च नित्य-सूरिभिर् वक्तव्या वार्ता; एवं नित्य-सूरिभिर् वक्तव्यां वार्तां संसारे स्थित्वा मम सुता वदति, अस्याहं किं वदानि ॥ १ ॥
 
@@ -143,7 +142,7 @@ She is by the Lord Supreme possessed, perhaps.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रथम गाथा में 'यह मेरी पुत्री जगत् की सृष्टि आदि समस्त व्यापारों को मैंने ही किया' ऐसा कहती है; सर्वेश्वर का अपने में आवेश होने से बोल रही है - ऐसा प्रतीत होता है; यह विषय, शठकोपनायिका की माता पूछने वालों से कह रही हैं ।
 से
@@ -224,5 +223,104 @@ She is by the Lord Supreme possessed, perhaps.
 Apart from the Lord combining in Himself the triple causes of creation, yet another unique feature is that He is not apart from the things created. He resides in all things and beings, having name and form. The different names denoting them all, refer to Him as well, He being the Inner Soul of all. This is indeed unique, as, in the work-a-day world, the names of the creator and the things created are distinct. In the terse language of Vedanta, this special feature is known as ‘aparyavasāna vṛtti’ and this is what the Nāyakī emphasises. Having created the world, she also becomes the world, the thing created) by permeating the whole of it.
 
 \(ii\) The mother wonders how her daughter, a staunch exponent of ‘Viśiṣṭādvaita the triune monism, says things smacking of absolute monism (advaita) and apprehends that the Nāyakī, perhaps, stands possessed by the Lord Himself and, therefore, speaks in this strain, The kinsmen who expected the mother to be more specific in her diagnosis of the Nāyakī’s malady, are cut to size, when she says that her daughter is in such a highly evolved state of God-love, on a par with the exalted ever-free angels of Heaven, that her actions and utterances are much beyond the grasp of the worldlings who were utter strangers to such ennobling experience of God-love and God-enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki‘s mother says “My daughter is saying that she is engaged in activities such as creation etc of earth; it appears that she has been possessed by emperumAn and speaking due to that”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadal – surrounded by ocean  
+gyAlam – earth
+
+(without expecting anyone’s assistance)  
+seydhEnum – one who created  
+yAnE – I am  
+ennum – she said;  
+kadal gyAlam AvEnum – (after creating, entering into, and as said in thaiththirIya upanishath “*sachchathyachchA bhavath*“) being the antharyAmi of every entity which is named  
+yAnE – I am  
+ennum – she said;  
+kadal gyAlam – this earth  
+koNdEnum – (when mahAbali considers it to be his own, went and begged, ) measured and accepted  
+yAnE – I am  
+ennum – she said;
+
+(during avAnthara praLayam (intermediary deluge), assuming the form of varAha (wild boar))  
+kadal gyAlam – this earth  
+kINdEnum – dug it out  
+yAnE – I am  
+ennum – she said;
+
+(during mahA praLayam (total deluge))  
+kadal gyAlam – this earth  
+uNdEnum – annihilated \[and consumed\]  
+yAnE – I am  
+ennum – she said;  
+kadal gyAlaththu Isan – sarvESvaran, the controller of all worlds  
+vandhu – came  
+ERa – entered her  
+kolO – is it possible?  
+kadal gyAlaththIrkku – you all who are ignorant and engaged in worldly pursuits  
+kadal gyAlaththu – being present in this world itself  
+en magaL – my daughter (who has a divine nature)  
+kaRkinRa – practicing  
+ivai – these amazing aspects  
+en – how  
+solluvEn – can explain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “I am the one who created this earth which is surrounded by ocean”; she said “I am the one who measured the earth”; she said “I dug the earth out”; she said “I annihilated this earth”; is it possible that sarvESvaran, the controller of all worlds, has come and entered in to her? Oh you all who are ignorant and engaged in worldly pursuits! How can I explain these amazing aspects which are practiced by my daughter? uNdEn can also imply the bAlakrishNa (child krishNa) form on banyan leaf during deluge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadal gyAlam seydhEnum* … – She said as in SrI bhagavath gIthA 7.6 “*aham kruthsnasya jagatha: prabhava:*” (I am the origin for all these worlds). She said “I created this world, when all the objects of world were annihilated and had no name/form as said in chAndhOgya upanishath ‘*sadhEva’* (sath (brahmam, the supreme lord) alone existed)”. brahmam which is together with sUkshma chith achith (sentient beings and insentient entities in subtle form) is the kAraNam (cause); when the subtle form transforms into gross form, it becomes the effect. Since bhagavAn alone is the cause along with his own subtle chith and achith, and since there is no other cause, he himself is all three types of causes which are explained viz upAdhAna kAraNam (raw material cause), nimiththa kAraNam (efficient cause) and sahAkAri kAraNam (instrumental/ancillary cause). My daughter said she herself remained all the three causes and created this world. By the usage of avadhAraNam (certainty, “E” in *yAnE*), the existence of other causes is nullified.
+- *kadal gyAlam AvEnum* … – As said in thaiththirIya upanishath “*thathsrushtvA thadhEvAnuprAviSath thadhanupraviSya sachchathyachchAbhavath*” (He created everything and entered in them; by pervading them, he became the sentient and insentient entities), she said “I created them, I entered them to have them recognised by a name and form, and I became them so that every time they are named, it points to me who is the in-dwelling super soul”. Whether it is vAchakam \[collective indication of all three entities namely body, soul and super-soul, as per our own philosophy\] or bOdhakam \[first explaining the body, then extending up to the soul and further extending up to the super-soul, as per prAbhAkara philosophy\], \[all words\] will point to him only; first the word will indicate the object that is visible and subsequently it will go up to the invisible bhagavAn \[who is inside the insentient body and further, the sentient soul\]; alternatively – the word will also indicate the togetherness of insentient body, sentient soul and the lord \[For example, if we say “goat”, it identifies the body of the goat, the soul which is inside the body and the antharyAmi which is inside the soul\]. In “*sachchathyachchA bhavath*” (He became chith and achith), by saying “*thath anupraviSya*” (he entered), it is established that – this is not svarUpa aikyam (that, brahmam has literally become something else), but its merely talking about the effect of anu pravESam \[the presence of bhagavAn as antharyAmi\].
+- *kadal gyAlam koNdEnum* … – After creating the worlds, instead of leaving them on their own, he carefully follows them and protects them. She said “when persons like mahAbali claim ownership of them as an eagle would grab a helpless animal, I will do whatever it takes to reclaim them”.
+- *yAnE* – indhra only requested emperumAn “please reclaim my kingdom” knowing well that the demoniac persons cannot win over him; but it was only emperumAn who knew the tactics to make himself a seeker to satisfy mahAbali’s generosity and reclaimed the world.
+- *kadal gyAlam kINdEnum* … – She said “Instead of the demoniac persons destroying this world, when the ocean which was placed as a protective layer for the earth, itself consumed the world, I was the one who immersed into the water, reached up to the world which was stuck in the wall of the ocean and brought it out”. The earth which drowned in the ocean did not request him to be protected, but he rescued it on his own desire.
+- *uNdEnum* … – She said “Instead of leaving some but consuming others, irrespective of creators, annihilators or common objects, everything was under threat of extinction during total deluge; at that time, I placed them all in my stomach and protected”. At that time, no one else existed to even claim that they protected these entities.
+- *Isan* – I am not sure “if sarvESvaran who is the creator of all, the omnipresent, the protector of all, has entered her and she has become possessed of him”.
+
+While we have come to enquire you about her, you are asking us this question? How can we determine her situation now?
+
+- *kadal gyAlaththIrkku …* – Like it is said in “*vaikunthaththamarar*” (nithyasUris of paramapadham) \[here they (enquirers) are addressed as *kadal gyAlaththIr*“\], how can I explain it to you who are nithya samsAris (eternally bound in this material world) who have no idea about bhagavath vishayam? kolO should not be considered as a doubt \[that emperumAn may or may not have entered her\], but it is certainty \[surely, emperumAn has entered her\].
+- *kadal* … – These words \[which are spoken by parAnuSa nAyaki\] are spoken by nithyasUris; when my daughter who is in this material world recites the words of nithyasUris, what can I do!
+</details>
 </details>
 </details>

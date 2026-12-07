@@ -1,7 +1,6 @@
 +++
 title = "०५ उणर् त्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४७ - ०५</summary>
 
 उणर्त्त लूड लुणर्न्दुडऩ् मेयुम् मडवऩ्ऩङ्गाळ्,  
@@ -14,7 +13,7 @@ title = "०५ उणर् त्त"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विज्ञापनं प्रणय-रोषं ज्ञात्वा सह-चरन्तो मुग्ध-हंसाः, [[निबि डकर्दमोपरि|निबिड-कर्दमोपरि]] शङ्खाक्रान्ते तिरुवण्वण्डूरि । प्रथित-स्पृहणीय-शीतल-तुलसीक-किरीटं मत्-स्वामिनं दृष्ट्वा निबद्ध-हस्ता भूत्वा दास्या ममार्थे ऽपि स्तुत ॥ ५ ॥
 </details>
@@ -36,7 +35,7 @@ Go and bow to him, fold your hands and praise him for me also:”
 निद्दॆयिन्द ऎच्चरगॊळ्ळुवुदु, नडुवॆ उण्टाद प्रेमकलहगळन्नु बगॆहरिसिकॊळ्ळुवुदु मत्तॆ कूडि मेयुवुदु \(इरुवुदु\) आद शुद्धमनस्सिन हंसगळे, जालिसिद दडक्कॆ बडियुव अलॆगळ मेलॆ शङ्खगळु सेरुव तिरुवण् वण्डूरिनल्लि हूगळिन्दलू, तम्पाद तुलसियिन्दलू हॆणॆद किरीटवन्नुळ्ळ नम्मपरमपुरुषनन्नु कण्डु, कैगळन्नु जोडिसि, पादसेवकळाद नन्न परवागियू प्रार्थिसि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हंसाः ! प्रेम-रुषं प्रसादनम् अपि ज्ञात्वा प्रियाभिस् समं
 भुञ्जाना [[निबिढे|निबिडे]] स-कर्दम-सरित्-तीरोप्त-शङ्खाकुले ।
@@ -95,13 +94,13 @@ Conches converge and worship Him, on my behalf also, with folded hands.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 पुनरपि काञ्चन हंसान् प्रति, स देशः प्रविष्टान् विस्मारयेत्, यूयं प्रविशेयुश् चेन् मां स्मरतेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 विज्ञापनम् इत्यादि — विज्ञापन-क्रमं प्रणय-रोष-क्रमं च ज्ञात्वा सहैव सञ्चरन्तो हंसाः! | विश्लेषे आगमिष्यन्ति दुःखानि सर्वाण्य्-अनुसन्धाय सहैव संचरन्ति । अथ, भोग-प्रकारस् त्रिधा भवति । "प्रणय-रोषो विज्ञापनं संश्लेषश् चेति एते त्रयो ऽपि कामेन लब्धं फलम्" इति प्रयोजनतयैतत्-त्रितयम् अपि द्रविडा अवदन् । अत्र प्रणय-रोषो नाम — प्रतियोगिना सम्मेलने हेतुकं जायमानः [[कचित्|क्वचित्]] । स च "अयं मां विना स्नातवान्, मां विना पुष्पम् अपश्यः, तव देहे परिमलो भासते" इतीव भवन् । विज्ञापनं नाम — "त्वदर्थम् एव स्नातवान्, 'तव भवतु' इत्य् अपश्यम्, त्वदागमनाद् अलंकृतो ऽस्मी" इतीवाभिधानम् । एतद्-उभयोर् अनन्तरं भवन् संश्लेषः । एतत्-सर्वम् अस्ति किल अस्याः स्वामिनश् च । विज्ञापनं प्रणय-रोषं ज्ञात्वा संचरन्तः — विश्लेषे शक्ताः के? अनन्तरं क्लेशानुभवे शक्ताः के? अनन्तरं घृते[^1_5_1] हस्त-निधाने शक्ताः के? इति सह सञ्चरन्ति । "कृतागोभिः[^1_5_1_2] किल पश्चात्-क्षमापणं कर्तव्यम्" (रा॰ अ॰ ६६.२) इति भोः! एतेषां सिद्धान्तः । सहचरन्तः — "इदं मेध्यम् इदं [[स्वादुर|स्वादु]]" इति वदन्ति । प्रणयरोष-विज्ञापन-संश्लेषेषु त्रिषु एतेषां संश्लेष एव वर्तते । एकस्यां स्थाल्यां सह भुक्त्वा सञ्चरताम् इव । अन्योऽन्यं विश्लेषेणोभयोर् अप्य् उपवासम् अन्तरा स्थितिर् भवति । उपरितन-कार्यानुरोधेन ज्ञानम् अलब्ध्वा नष्टाः स्म इति आह । तच् चैवम् — "संश्लेष-वर्धको ऽयं विश्लेषः" इत्य् उक्तौ, "तावत्-पर्यन्तं [[सोढ़वा|सोढ्वा]] स्थातुं शक्तानां किल पश्चाद् भोग-समृद्धिर् [[अपेक्षिते 'ति|अपेक्षिता" इति]] नावदम् । विवेक-शून्या एते विवेक-फलम् [[अलभंत|अलभन्त]], तद्वत्य् अहं नालाभे । मुग्ध-हंसाः — भोगेनागतं शैथिल्यं सर्वं यथा शरीरे भासेत तथा तिष्ठति । विज्ञापनम् इत्यादि — भविष्यज् ज्ञात्वा परिहारं कृत्वा स्थिताः, उत्तर-कार्याज्ञानेनावरुद्धानां कार्यं कृत्वा न पारयेयुः किम्? अनेन निर्देशेनापि — एतद्-दशकं कृत्स्नं प्रणयरोष-[[गभितमिति|गर्भितम् इति]] ज्ञायते । निबिडेत्यादि — आगमनान् निवृत्त इत्य् एतत् तस्यापराधो न भवति भोः। निबिड-कर्दमोपरि मालिन्याद् [[विभ्यतः|बिभ्यतः]] शङ्खा नीर-काठिन्य-सम्पर्कानन्तरं निबिडीभूतेषु कर्दमेषु विशन्ति । शङ्खाक्रान्ते — अचेतनानाम् अपि पादाकर्षणानर्हो देशः खलु । आक्रान्ते — अन्यद् गन्तव्य-स्थलं नास्ति । "न च पुनर् आवर्तते" (छां॰ ८.११.१) इत्य् उक्त-प्रकारेण [[निवृत्ति|निवृत्तिं]] विना तिष्ठन्ति । मार्दवेन शीतलतया चान्यस्य कस्यापि स्मरणं प्रतिबध्नाति । शङ्खाक्रान्त-प्रमाण-परतन्त्रान्येषाम्[^1_5_5] अपि निवृत्तिं रुन्धन् देशः[^1_5_4] । धवलानाम् अपि पादं रुणद्धि मृत्-स्वभावः । ग्रथितेत्यादि — युष्माभिर् गत्वा ज्ञापनं कर्तव्यम् एतावद् एवापेक्षितम् । अत्रागमनायालंकृत एव तिष्ठेत् । अथवा, एतत्-पराजय-प्रयुक्तं महत्त्वं यथा भासेत तथा मालां दधान आधिक्यं श्लाघमानस् तिष्ठति । [[ग्रथित|ग्रथितं]] मिथो योजित! स्पृहणीय-शीतल-तुलसीक-किरीटं मत्-स्वामिनं दृष्ट्वा — स्वस्यालङ्कारम् आधिक्यं चास्माकं दर्शयित्वा स्थितं दृष्ट्वा । निबद्ध-हस्ता भूत्वा — तत्र गत्वा प्रणामं कर्तुं विचारम् अकृत्वा, निबद्ध-हस्ता गच्छत । मार्गम् आरभ्य नमस्यन्तो गच्छत; अन्यथा "अवशाः प्रतिपेदिरे" (भार॰ स॰) इत्य् अन्यथा-सिद्धिं लिखेन् ननु । दास्या ममार्थे ऽपि स्तुत — [[यूयपि|यूयम् अपि]] तद्वन् मा कुरुत, तत्र गतैर् अहम् अपि स्मर्तव्या । एतद् उक्तं भवति — तत्र प्रविष्टान् सर्वान् स्व-प्रयोजन-[[प्रवणात्|प्रवणान्]] कर्तुं समर्थो देशः, तस्माद् एतत्-स्मरणस्योपायो नास्ति [[किला|किल]] । "नोपजनं स्मरत्" इति किल वर्तते । दास्या ममार्थे ऽपि स्तुत — दास्या मम च कार्यं तं ज्ञापयत ॥ ५ ॥
 
@@ -113,7 +112,7 @@ Conches converge and worship Him, on my behalf also, with folded hands.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — "वह प्रदेश अपने यहाँ आये हुए लोगों की स्मरणशक्ति को हर लेता है, इसलिये तुमलोग यदि उस क्षेत्र में प्रवेश करोगे तो मेरा स्मरण अवश्य करना" यह बात, हंसों के प्रति कही जा रही है ।
 
@@ -164,6 +163,93 @@ Conches converge and worship Him, on my behalf also, with folded hands.
   
 ऊडल् उणर्दल् पुणर्दल् इवै मूऩ्ऱुम् कामप्पयऩ् ऎऩ्बर् तमिऴर्। ऊडलावदु कादलि तऩ् पिरियऩैक् कूडिऩबोदु ऎऩ्ऩै विट्टिरुन्दुम् स्ऩाऩम् पुष्पम् मुदलियवऱ्ऱिले नोक्कु उडैयऩायिरुन्दाये' ऎऩ्ऱु किलाय्त्तुक् कूऱुदल्। उणर्दलावदु उणर्त्तल्। ‘उऩ्ऩुडऩ् कूडुवदऱ्के नाऩ् अवऱ्ऱै विरुम्बिऩेऩ्' ऎऩ्ऱवाऱु अवऩ् उणर्त्तुवदाम्। पिऱगु इरुवरुक्कुम् पुणर्दल् कलवियाम्। पिरिन्दवर्गळिडम् ऊडलुक्कुम् उणर्त्तलुक्कुमे पोदु अदिगमागच् चॆल्लुम्। पुणर्दलिऩ् कालम् कुऱैयुम्। आगवे पिरियलागादॆऩ्ऱु - मूऩ्ऱुक्कुमाम् कालत्तै पुणर्दलुक्कुक् कॊळ्ळुम् पाक्यम् सिलर्क्के वाय्क्कुम्। इङ्गुच् चॊऩ्ऩ अऩ्ऩङ्गळ् ऎप्पोदुम् उडऩ् मेयुमवैयॆऩ्ऩलाम्। अऩ्ऱि, सेर्न्देयिरुक्कुम् सिल अऩ्ऩङ्गळै विट्टु, ऊडलुम् उणर्त्तलुम् सॆय्दु समरसमागि निलैमैयै उणर्न्दु इऩिप् पिरियलागादॆऩ्ऱु सेर्न्द अऩ्ऩङ्गळै नेरिऱ् कण्डु, इवऱ्ऱोडे सॊल्वदु नलमॆऩ निऩैत्तुच् चॊल्वदुमाम्। कुविन्द वण्डल्गळिले सङ्गुगळ् पिरियामऱ् सेरुगिऩ्ऱ वण्णम् नीङ्गळुम् सेर्न्दु विळङ्गुगिऩ्ऱीर्गळ्। नीङ्गळ् पुणर्त्त पून्दण् तुऴाय् मुडियऩाऩ पॆरुमाऩैक् काणुम् पोदु, नायगियै विट्टुप् पिरिन्द निलैयिले इव्वण्णम् ऒप्पित्तिरुप्पवऩ् नायगियिऩ् इडरै नोक्कुवाऩो ऎऩ्ऱु निऩैक्कवेण्डा। अवऩ् नम्बॆरुमाऩ्। ऎऩक्काग ऒप्पऩै सॆय्दु कॊण्डु वरुन्दरुणत्तिल् इरुप्पवऩ्। इदै नीङ्गळ् उणर्न्दीर्गळागिल् अवऩदु कल्याण कुणत्तिल् ईडुबट्टु उङ्गळुक्कागवे नीङ्गळ् पुणर्त्त कैयिऩरावीर्गळ्। अन्दप् परबरप्पिले मऱक्कामल् ऎऩक्कागवुम् प्रणामम् - सॆय्दु, ‘ऊडलुणर्त्तल्गळुक्कु इडमळिक्कुम् मऩैवियैप् पोलल्लेऩ् नाऩ्' ऎऩ्बदै अवऩ् अऱियुमाऱु पोऱ्ऱुङ्गोळ् ऎऩ्ऱबडि।  
 पत्ताम् पाट्टैप्पोल् इत् तिरुवाय्मॊऴियिऩ् पाट्टुक्कळॆल्लाम्, अवऩ् तऩ्ऩैप् पिरिन्दु मऱन्दाऩे ऎऩ्ऱ इऩ्ऩाप्पाले सॊल्लुम् सॊऱ्कळागवे यामॆऩ्ऱु पट्टर् निर्वहिप्पराम्। इङ्गे पुणर्त्त पून्दुऴाय् मुडि ऎऩ्ऱदु तऩ्ऩै विट्टिरुन्दु ऒप्पित्तिरुक्किऱाऩे ऎऩ्ऱु करुत्तिऩालागुम्। इप्पडि इत्तुऴाय् मुडियिऩालल्लवो नाम् ऎल्लोरैयुम् वसीगरिप्पदॆऩ्ऱु पॆरुमैयुडऩ् इरुक्कुमवऩै नीङ्गळ् अङ्गे वणङ्गिऩाल्, पगैवरुम् अवशाः प्रतिपेदिरे ‘अवसा: प्रदिबेदिरे' ऎऩ्ऱु ऎऴुन्दु मरियादै पण्णुम् पडियाऩ निलैमैयिऩाले इव्वऩ्ऩङ्गळ् वणङ्गिऩ वल्लदु नम्मिडत्तिल् पक्तियिऩालल्ल ऎऩ्ऱु अवऩ् निऩैत्तुविडुवाऩ्। आगवे नीङ्गळ् इङ्गिरुन्दे (पुणर्त्त कैयिऩरागच् चॆऩ्ऱु कण्डु पोऱ्ऱुमिऩ्, ऎऩ्गिऱाळॆऩ्ऱु पाट्टुक्कु विरिवागक् करुत्तुरैप्पर्। इऩ्ऩाप्पिऩ्ऱिये पासुरङ्गळुक्कुप् पॊरुळ् कॊळ्वदु पूर्वर्गळिऩ् निर्वाहम्। पल विबूदिगळैयुडैयवऩ् पिऱ कार्यङ्गळिलिऴिवदु अवसियमावदाल् अप्पोदु अन्दप्पुरत्तै मऱन्दिरुक्कवागुम्। अप्पोदु, स्मारये त्वां न शिक्षये 'स्मारये त्वाम् न सिक्षये' ऎऩ्ऱु निऩैप्पूट्ट वेण्डुम्। अवऩ् नम्मिडत्तिल् तिरस्कारमाय् वेऱिडत्तिल् नोक्कुडऩ् इरुप्पाऩॆऩ्ऩवागादु ऎऩ्ऱु कॊण्डु नायगि नविलुम् पासुरङ्गळ् इवै एदेऩुम् कारणम् कूऱि विलगप् पार्क्कुमिवै नामुम् अवऩिडम् कुऱ्ऱम् कूऱिऩाल् तूदु सॆल्ला ऎऩ्ऱ करुत्तालुम् अवऩिडम् तोऱ्ऱुमवऱ्ऱै यॆल्लाम् कुणमागक् काट्टि अवऩै वसप्पडुत्त मुयल्गिऱाळ् ऎऩवुम् पूर्वर्गळ् करुदिऩर् पोलुम्। इदऩ्बडि पॊऴिप्पुरै वरैन्दोम्। ऒव्वॊऩ्ऱिलुम् रसमुण्डु। (५)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki tells some swans “thiruvaNvaNdUr will make those who enter there forget everything else, and so, while you enter there, remember me too”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends some more swans towards the supreme lord who is complete in enjoyability and lordship.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNarththal – the difficulty in communicating to the spouse \[after a quarrel\]  
+Udal – the suffering in romantic quarrel  
+uNarndhu – realising  
+udan – without separating  
+mEyum – grazing  
+madam – having attachment towards each other  
+annangAL – oh swans!  
+thiNarththa – well grown  
+vaNdalgaL mEl – on the sand banks  
+sangu – conches  
+sErum – reaching  
+thiruvaNvaNdUr – in thiruvaNvaNdUr  
+puNarththa – strung  
+pU – beautiful  
+thaN thuzhAy – having fresh divine thuLasi  
+mudi – one who is wearing divine crown  
+nam – our  
+perumAnai – lord  
+kaNdu – on seeing  
+puNarththa – performing anjali (joining the palms)  
+kaiyinarAy – having hands  
+adiyEnukkum – on behalf of me who am servitor for you  
+pORRumin – offer some words in praise of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who are having attachment towards each other, grazing without separating, after realising the difficulty in communicating to the spouse and the suffering in romantic quarrel! Our lord is the one who is wearing divine crown having beautiful fresh divine thuLAsi strung around it and is residing in thiruvaNvaNdUr where the conches reach the well grown sand banks. On seeing such emperumAn, performing anjali with your hands, on behalf of me who am servitor for you, offer some words in praise of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNarththal* … – Realising well the nature of communication between them and romantic quarrels, the swans are roaming together. They are roaming together knowing well the sufferings in separation. Now, the way of enjoyment is in three forms. They are: thamizh scholars explained three results in love as said in thirukkuRaL 1109 “*Udal uNardhal puNardhal ivai kAmam kUdiyAr peRRa payan*” (romantic quarrel, compromising by sweet talks and reunion are the results obtained in love). In this Udal is – incidental fights when being united with the spouse. That is as seen in “You bathed without me, you looked at the flower without me, your body is having nice fragrance \[may be due to uniting with some one else\] and so on”. uNarththal is – sweet talks to resolve the quarrel such as “I bathed just for you”, “I looked at the flower to pick it up for you”, “I decorated myself just for you” and so on. Subsequent to these too is kalavi (puNardhal, reunion). These are seen in her lord too.
+- *uNarththal Udal uNarndhu udan mEyum* – thinking “who can separate, who can suffer in separation and who can try to compromise”, they roam around without separating. Their philosophy is “Only if one commits a mistake, one needs to try and correct it”.
+- *udan mEyum* – They said as in SrI rAmAyaNam kishkindhA kANdam 1.88 “*idham mEthyam idham svAdhu*” (this is pure and this is relishable). Among the three viz Udal, uNarththal and puNardhal, these swans are only engaged in puNardhal.  They are so close that they eat from the same vessel and will never eat in separation from each other. I did not realise what is coming. That is – when emperumAn said “this separation will improve our union”, I did not stop him saying “only for those who are capable of handling separation, such desire for enhanced enjoyment can exist”. These swans who lack intelligence are acting smartly, but I who have intelligence \[being blessed by emperumAn himself with unblemished knowledge\] did not act smartly.
+- *mada annangAL* – Their forms reveal the fatigue which came about due to enjoyment in union.
+- *uNarththal* … – Should those who are knowledgeable about the future and avoid the separation, not help those who are not knowledgeable and get caught in separation. By this, it is understood that Udal (romantic quarrel) is present in a subdued manner.
+- *thiNarththal* … – His not coming is not his fault. On raised sand banks. The conches reach the sand banks when the water bothers them.
+- *sangu sErum* – This town is so enjoyable that even achEthana (nonsentient) objects are so attached to it.
+- *sErum* – Not having any other refuge. Reaching the state of no return as said in chAndhOgya upanishath “*na cha punar AvarthathE*” (there is no return). The tenderness and coolness make one not to think about anything else.
+- *sangu sErum* – The town which retains even those who are not bound by SAsthrams \[conches don’t have any knowledge to understand and abide by SAsthram\]. The nature of the town which attracts even the veLLai \[veLLai, white which means both conch and detached persons\].
+- *puNarththa …* – On seeing emperumAn who is wearing the crown which has the attractive, invigorating thuLasi which is strung as a garland, and who made me exist exclusively for him. All you need to do is to go and inform me, he has already decorated and is ready to come to me. Alternative explanation \[bhattar‘s view\] – one who manifests his supremacy of captivating me by wearing garland on his crown.
+- *pUm thaN thuzhAy mudi nam perumAnaik kaNdu* – On seeing the one who manifests his decoration and supremacy to us.
+- *puNarththa kaiyinarAy* – \[In line with bhattar‘s view\] Instead of waiting to worship him after reaching there, start performing anjali (joining your palms) before reaching there. Perform anjali even while being on the way; otherwise, as said in mAhAbhAratham sabhA parvam “*avaSA: prathibEthirE*” (being emotionally charged, without their knowledge, they performed anjali etc \[persons in the court of dhritharAshtra, worshipped krishNa even after dhuryOdhana stops them from doing so\]), he will consider you also to be like them.
+- *adiyEnukkum pORRuminE* – Don’t forget me like he did; after reaching there, do remember me. That is – since that town will captivate all who enter there and engage them in it, there is no reason for you to think about me. It remains as explained in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm).
+- *adiyEnukkum pORRuminE* – You should inform about my purpose too to him.
 </details>
 </details>
 </details>

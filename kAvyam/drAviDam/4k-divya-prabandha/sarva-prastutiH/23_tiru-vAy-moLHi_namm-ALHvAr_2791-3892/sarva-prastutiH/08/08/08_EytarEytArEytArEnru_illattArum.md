@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎय्तरॆय्तारॆय्तारॆन्रु इल्लत्तारुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४७ - ०८</summary>
 
 ऎय्तरॆय्तारॆय्तारॆन्रु इल्लत्तारुम् पुरत्तारुम्  
@@ -14,7 +13,7 @@ title = "०८ ऎय्तरॆय्तारॆय्तारॆन्र�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "अक्लिश्यन्न् अक्लिश्यन्न् अक्लिश्यन्न् इति गृह-जनेषु [[बाह्यषु|बाह्येषु]] च, सङ्घी-भूय तत्राक्रुश्याश्लिष्यत्सु स्वस्य [[गमनसमय|गमन-समये]] उन्मत्तवत् । उन्मादं प्राप्तस्यानुरागाभिवृद्धि-समये मत्-स्वामिना, सदृशो गत्वा तत्र मनो लग्नं करोतीति सम्भवति चेत् समीचीनो लाभः" ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ that is the good way to obtain moksha.
 आत्मस्वरूपवन्नु उपासनॆ माडिदरॆ मात्र अदु नमगॆ तोरुमदु ऎन्दु आऴ्वाररु हिन्दॆहेळिदरु. ईगहेळुत्तारॆ, अदु मात्र सालदु, ऒब्बनु शरीरवन्नु बिट्टु होगुव समयदल्लि कॊनॆयघळिगॆयल्लि स्वामियन्तॆये इरुव तन्न आत्मस्वरूपदल्लि मनस्सन्निट्टु, अदन्ने नॆनॆसिकॊण्डु होगबेकु. हीगॆमाडिदरॆ मात्र आत्मस्वरूपम अन्तिमक्षणदल्लि काणिसिकॊळ्ळुव लाभम दॊरकु मदु. आदरॆ इदन्नु माडुमदु बहळ कष्ट. इदु भक्तियोगद विषय. एकॆन्दरॆ, ऒब्बनु सायुव समयदल्लि बन्धुगळू, दूरदसम्बन्धिगळू ऎल्लरू हत्तिर सुत्तुवरिदु, इन्नेनु इवसत्त ऎन्दो, ऎल्लामुगियितु ऎन्दो हेळुत्तिरुवरे हॊरतु, “निन्न आत्मस्वरूपवन्नु नॆनॆ” ऎन्दु हेळुववरु यारू इरुमदिल्ल. कॆलवरु अवन मैमेले बिद्दु हॊरळुत्तारॆये विना आत्मस्वरूपवन्नु नॆनॆपि सुमदिल्ल. सायुववनिगॆ तन्न हॆण्डति मक्कळ विषयदल्लि इन्नू आसॆ अधिकवागि, नन्न नन्तर इवरु हेगिरुवरो ऎन्दे चिन्तिसुवनु. ऒन्दुवेळॆ आ समयदल्लि ज्ञानमण्टागि, तन्नस्वरूपवू तिळिदु स्वामियॊडनॆ समानवागि होगि सेरुव मनस्सादरॆ अदु बहळ उत्तमवाद अवकाशवे सरि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्वा मोक्षश् च मोक्षाभ्युदित-पर-सुखं तत् स एवेति सम्यक्
 सर्वस्मिन् त्यक्त-सङ्गा अपि यदि रुचिमद्-वासना-त्याग-शक्ताः ।
@@ -89,13 +88,13 @@ With their minds agitated, like unto madmen.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 एवं दुस्सम्पादनं ज्ञानं सिद्ध्यति चेद् अपि, अन्तिम-स्मृत्य्-अभावे कृतं सर्वं व्यर्थं स्याद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 "अक्लिश्यन्न् अक्लिश्यन्न् अविनश्यन्न् इति" -- अस्योत्क्रमण-दशोत्पत्तेः प्राग् अस्य विनाश-[^8_8_1]-फल-विश्वास-रहिततया शास्त्रावलम्बनं विना वा, [[P323]] अस्येष्टत्वात्, "मृतो, मृतो, मृतः" इति बहु-वारं वदेयुः । अस्य क्षोभ-दशायां मनः क्षोभ-रहितं कृत्वोद्देश्य-वस्तुनो यथा ऽनुसन्धाने शक्तः स्थात् तथा ऽकृत्वा, "मृतो मृतो मृत" इत्य् एतद् एव वदन्तस् तिष्ठेयुः । गृह-जनेषु बाह्येषु च - अनेन स्वस्य जीवन-काले एतेषां कस्याप्य् अदानात्, "अयम् अप्य् अत्र मध्ये ग्रामणीर् इति किं नाशे ऽस्य सति विद्यमानं द्रव्यं वयम् एव स्वीकुर्मः?" इति तिष्ठेयुर् भार्यादयः । बाह्येषु च - बाह्यास् तस्यैतेषां च सहावस्थिताः समुदायम् असहमानाः अतः "अस्य नाश उचितः" इति तिष्ठेयुः । सङ्घी-भूय - शुभका आहूता अपि ये नागच्छेयुः, ते दुःखे संजाते स्वत एव आगत्य उपरि पतेयुः । [[तत्राक्रश्यं|तत्राक्रुश्यम्]] - अस्य विद्यमानं ज्ञानम् अपि यथा भ्रंशेत् तथा क्रोशं कुर्युः । निवृत्ति-शङ्का-दशायां[^8_8_1] भयेन प्राणो यथा निगच्छेत् तथा क्रोशं कुर्युः । आश्लिषत्सु - आक्रोशेन प्राणे गते ऽगता अवशिष्टाः प्राणा अपि यथा गच्छेयुस् तथा, स्नेहिन इव उपरि निपत्याश्लिष्येयुः । स्वस्य गमन-समये - "इमान् एतद्-ऐश्वर्यं च विहाय गच्छामः किल" इति मनस्य् अत्राकर्षति, स्वस्य निवर्त्तन-सामर्थ्याभावात्, शरीरं विहाय स्वयम् एव गच्छेत् । "स्वस्य गमन-समये" इति वदति भोस् तदानीं क्लेशम् अवलोक्य । उन्मत्तवद् इत्यादि - वीतरागस्य अपि, उन्मत्तवज्-ज्ञान-भ्रंशेन । वैशद्योत्पत्त्या स्वात्मनस् सर्वेश्वरस्यानुसन्धानस्यावश्यकता-दशायां क्षोभं प्राप्तस्य । अनुरागाभिवृद्धि-समये - अवरां भार्यां स्वर्णेनालंकृत्यानीयाग्रे स्थापयेयुः । पुत्रादौ पूर्वं स्नेहाभाव-कालस्य अपि स्नेहं कर्तुं प्रारभेत । जीवन-काले, लोभेनैतेषां किमपि न कुर्यात्, इदानीम् "निक्षिप्त-धनम् आभरणं कृत्वा धारयित्वा नापश्यामे" इति स्नेह-मार्गम् उद्घाट्य स्नेहं कुर्यात् । मत्-स्वामिना सदृशो गत्वेत्यादि - एवं क्षोभ-समये, संजात-वैशद्यस्य, स्वस्य तस्य चानुसन्धानेन, "तेन [[सदृशा|सदृशी]] शुद्धिश् च अस्यास्तीत्य् अनुसन्धान-रूपो ऽयम् अर्थः सम्भवति चेत् । तद्-वस्तु ज्ञानानन्द-लक्षणं भवति, इदम् अपि वस्तु ज्ञानानन्द-लक्षणं भवति" इत्य् अनुसन्धानं यथा स्यात् तथा तद्-आत्म-वस्तुनि हृदय-लग्नता-रूपो ऽयम् अर्थः सम्भवेच्चेत् । [[लाभ्रः|लाभः]] - समीचीना सिद्धिः । आत्म-प्राप्तिः सिद्धयेत् । तद्-अभाव-दशायां कृतं सर्वं व्यर्थम् । उन्मत्तवद् उन्मादस्यैव प्राप्तौ अभिमतं न सिद्धयेत्; अनुरागाभिवृद्धाव् आदि-भरतवद् हरिणः स्यात् । आण्डान्-उक्तः प्रकारः - "स्थितम् एकं ज्ञातवत" इति गाथाम् आरभ्य, निष्कृष्टात्मानुसन्धानम् एव न भवति, भगवच्छेषत्व-पर्यन्तम् अनुसन्धीयते; अस्यां गाथायाम् - "मत्-स्वामिना सदृशो गत्वा तत्र मनो लग्नं करोतीति सम्भवति चेत्" इत्य् अन्तिम-स्मृतिर् अपि स्वामी स्वस्य शेष इतीमम् आत्मानं यथा ऽनुसन्दधाति तथा ऽयम् अपि तेन [[P324]] सदृशस् तद्-अनुसन्धान-सदृशानुसन्धानवांस् तद्-दशायां शेषत्वानुसन्धानं करोतीति सम्भवति चेत् समीचीना सिद्धिः" इति । भगवद्-गुणेषु विद्धो ऽयम् एतत् सर्वं किम् अर्थम् अनुसन्दधाति ? इति चेत्, "एवं दुर्लभतया वर्तमानम् एतद् भो ! मम प्रादर्शयत्" इति तद्-विषये उपकार-स्मृत्या ॥ ८ ॥
 
@@ -104,7 +103,7 @@ With their minds agitated, like unto madmen.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इतने क्लेश से आत्मविषयक दुर्लभ ज्ञान के प्राप्त होने पर भी, अन्तिम स्मृति न तो किया हुआ सब कुछ निष्फल हो जायेगा; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -165,5 +164,94 @@ With their minds agitated, like unto madmen.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār stresses here the importance of meditation on the Lord, with absolute calm and clarity, during the last moments of one’s life, when the whole scene is so tense and bewildering, what with the wanton wailing of the relatives and friends and the terrible off-chance of a sudden spurt of all suppressed desires and unrealised ambitions. It is noteworthy that even stanzas four to eight of this decad, which deal with the characteristics of the ‘Jīva’ (Individual Soul) are rooted in the ‘Śeṣatva’ (servanthood) aspect of the soul. The Āḻvār is indeed grateful to the Lord for such revelation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “Even if one becomes an expert in the hard-earned knowledge, without anthimasmruthi (remembrance at the final moments), all the difficulties one went through to earn that knowledge will go in vain”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+eyththAr – became weak (to not have their limbs engage in activities)  
+eyththAr – became weak (to have the senses lose the ability to grasp matters)  
+eyththAr – became weak (to even stop breathing)  
+enRu – as  
+illaththArum – the wife, children et al in the house  
+puRaththArum – and other relatives  
+moyththu – gathered  
+Angu – in that stage  
+alaRi – wailing and crying out  
+muyanga – as they approach
+
+(as said in “*tham puthra paSu mithrArtha vyAsaktha manasam naram*“, placing heart on them and having the servitors of yama as companions)  
+thAm – they  
+pOgumbOdhu – in that final moments  
+unmaththar pOlE – like an intoxicated person  
+piththE ERi – being bewildered
+
+(as said in “*EthEgatham bhavishyanthi*“, due to ownership of such aspects)  
+anurAgam – attachment  
+pozhiyumpOdhu – when it pours out
+
+(attaining clarity, being freed from confusion)  
+em pemmAnOdu oththE senRu – as ISvara, my lord considers him \[the soul\] to be a servitor, the soul too should meditate that he is servitor to emperumAn  
+angu – towards emperumAn  
+uLLam – (his) heart  
+kUdak kUdiRRAgil – if it went and united  
+nal – good  
+uRaippu – stability.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As the wife, children et al in the house and the other relatives gather around saying “he has become weak in his limbs, senses and breath” and wailed, crying out and approached the ailing persons, they remained like an intoxicated person in the final moments, being bewildered; when attachment pours out to those family members and relatives in those final moments, if the AthmA places its heart towards emperumAn, meditating upon him considering him as the lord, as ISvara, and considers himself \[AthmA\] to be emperumAn’s servitor, and goes and unites with emperumAn, that is good stability. One will attain the self which is a prakAra (form) of bhagavAn. Implies AzhwAr saying “emperumAn easily revealed such state of self realisation which is difficult to attain”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *eyththAr eyththAr eyththAr enRu* – Since many people would like for him \[the person highlighted here\] to die even before his time is up, they would repeatedly say “he has become weak”. Instead of bringing clarity in his mind during his bewildered state so that he can meditate upon the apt aspect, they would keep saying “he has become weak” \[to bewilder him further\].
+- *illaththArum puRaththArum* – His wife et al would think “Why is he still alive with his great paraphernalia? Can we not share his wealth after he dies quickly?” since he did not give them anything while he was alive.
+- *puRaththArum* – Other relatives would think “it would be nice if he dies” since they cannot bear seeing his presence along with his family.
+- *moyththu* – They will gather around during difficult times \[even without invitation, to see his suffering\] while they never attended any auspicious occassions even after being invited.
+- *Angu alaRi* – They will cry out so hard that he loses whatever clarity he has; when there is hope for his survival, they will cry out so hard that he will die out of fear.
+- *muyanga* – To embrace. To eliminate his remaining life which did not leave even after such crying out, they will embrace just as friends would do.
+- *thAm pOgumbOdhu* – While the heart pulls toward them thinking “Why do I have to leave them \[family, relatives\] and this wealth?” they will leave their body themselves since there is no way to stop death. AzhwAr says “*thAm pOgumpOdhu*“, thinking about the great suffering at that last moment.
+- *unmaththar …* – Even those who are free from attachment, will become bewildered as if in an intoxicated state; being bewildered in that state when one should acquire clarity and think about self and sarvESvara.
+- *anurAgam pozhiyumpOdhu* – They will dress up the younger wife with golden ornaments and make her stand in front of him. He will start showing great affection towards his children, for the days he missed on showing his affection towards them. While living comfortably, due to his greed, he will not do anything for them; but now, he will show overwhelming affection thinking “I should have brought all the buried wealth out and decorated them with the ornaments”.
+- *em pemmAnOdu oththE senRu …* – If one understands the principle of meditaing upon the self to be as pure as emperumAn himself, at this bewildering time, with clarity. To think “emperumAn is identified with his gyAnam (knowledge) and Anandham (bliss); this AthmA is also identified with gyAnam and Anandham”. If one understands the principle of having the heart focussed on the AthmA.
+- *nal uRaippu* – Good opportunity. Otherwise, whatever was done thus far, will go in vain. If one become bewiledered like an intoxicated person, their desired result will not be attained; if one shows overwhelming attachment towards family, relatives and wealth, one will become like a deer as it occurred to Adhibharatha \[a great gyAna yOgi, who took birth as a deer, since he remembered the deer which he raised, at his final moments\]. mudhaliyANdAn’s explanation – from “*ninRa onRai uNarndhEnukku*” pAsuram, AzhwAr is highlighting not just the AthmA exclusively, but AthmA as a servitor of bhagavAn; in this pAsuram, anthima smruthi (remembrance during final moments) as said in “*em pemmAnOdu oththE senRu anguLLam kUdak kUdiRRAgil”* and “just as emperumAn considers this AthmA to be his servitor, the AthmA should reciprocate emperumAn’s thought and meditate upon his servitude towards emperumAn, to have a good chance to unite with him”. Why is AzhwAr who is overwhelmingly immersed in bhagavAn’s qualities thinking/speaking about these aspects? This is due to his gratitude towards emperumAn thinking “emperumAn revealed me such AthmA which is so difficult to attain”.
+</details>
 </details>
 </details>

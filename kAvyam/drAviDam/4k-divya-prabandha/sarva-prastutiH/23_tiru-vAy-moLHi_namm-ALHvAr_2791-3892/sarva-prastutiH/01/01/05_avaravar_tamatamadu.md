@@ -1,7 +1,6 @@
 +++
 title = "०५ अवरवर् तमतमदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९५ - ०५</summary>
 
 अवरवर् तमदम तऱिवऱि वगैवगै  
@@ -32,7 +31,7 @@ and he will give them all things that they want:
 अवरवरु तम्मतम्म तिळिवळिकॆगॆ तक्कन्तॆ अरितुकॊण्डु, बगॆबगॆयागि अवरवर दैवगळु \(देवरुगळु\) ऎन्दु आश्रयिसुत्तारॆ. अवरवर आ देवरुगळु कॊरतॆयिल्लद \(परिपूर्णनाद\) स्वामिये\! अवरवर विधियन्तॆ \(अदृष्टक्कॆ तक्कन्तॆ\) फलवन्नु पडॆयुत्तिरुववरे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ते ते हि त्रि-गुणात्मकाः स्व-शरणं स्व-स्वोपलब्धि-क्रमात्
 तांस् तान् स्वामिन इत्य् अयन्ति पदयोस् तेषां तद्-ईशा अपि ।
@@ -42,8 +41,10 @@ and he will give them all things that they want:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-प्रथम शतक.  
-ते ते स्वस्वमहि स्वभावननुसृत्य वेदेवानुग नाना साधनसंयुताः किल ! तथा देवाश्च ते७पीश्वराः । तेषामश्वर एव सर्वजगतानर्निया स्वयं विष्णु र्भाति फलप्रदो७ सततं कल्मानुसारेण च ॥ ता॥ आया जनरु (अधिकारिगळु) तम्म तम्म ज्ञानक्कॆ अनुगुण वाद साधनगळिन्द आया इष्टदेवतॆगळन्नु (आदरॆन्दु भाविसि) भजिसुत्तारॆ. आया देवतॆगळू कूड सवॆश्वरन अनुग्रहदि०द कॊरतॆयिल्लदवरागिये इरुत्तारॆ. सर्व लोकेश्वरनाद भगवनु सकल चेतनरिगू अवरवर कल्मानुगुणवागि फलप्रदान माडलु आया देवतॆगळिगॆ अन्नरामियागि निन्तिरुवनु
+ते ते [[स्वस्वमहि स्वभावननुसृत्य वेदेवानुग|स्व-स्व-मति-स्वभावम् अनुसृत्यैवेष्ट-देवानुगा]]  
+नाना-साधन-संयुताः किल ! तथा देवाश् च ते ऽपीश्वराः ।  
+तेषाम् ईश्वर एव सर्व-जगताम् [[अन्तर्निया|अन्तर्-नियन्ता]] स्वयं  
+विष्णुर् भाति फल-प्रदो ऽत्र सततं [[कल्मानुसारेण|कर्मानुसारेण]] च ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -176,7 +177,7 @@ Different grades of people, with varying degrees of spiritual knowledge and cali
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:5. The Lord Śrīman Nārāyaṇa is the [[antrātma|antarātma]] to the līlāvibhūti**
 
@@ -291,6 +292,13 @@ The above statement of the verse shall be commented in a different direction. As
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+**प्र।** अवरवर्-आया अधिकारिगळु, तमतमदु-तम्म तम्म अतिवु-अति-ज्ञानदिन्द तिळिद, वकैवक्कॆ-नाना प्रकारगळिन्द, अवर् अवर्-आया देवतॆगळन्नु, इ यवर् ऎन-(फल-प्रदराद) स्वामिगळॆन्दु (भाविसि), अडि अवर्न्-(आया देवतॆगळ पादगळन्नु) आश्रयिसुवरु; अवर अवर-आया अधिकारिगळ, इवर्-स्वामिगळाद आ देवतॆगळु, कुणिवु इर्-कॊरतॆयिल्लदवरु, श्री यवर्-सर्वेश्वरनु, अवरवर्-आया अधिकारिगळु, विदिगळ्-[[कल्मानुसारवागि|कर्मानुसारवागि]], अड्डॆय-फलवन्नु हॊन्दुवन्तॆ, [[निनै|निन्तु]]-(आया देवतॆगळिगॆ [[अन्न क्यामियागि|अन्तर्यामियागि]]) निन्तिरुववनु.
+
+**ता॥** आया जनरु (अधिकारिगळु) तम्म तम्म ज्ञानक्कॆ अनुगुणवाद साधनगळिन्द आया इष्ट-देवतॆगळन्नु (आप्तरेन्दु भाविसि) भजिसुत्तारॆ. आया देवतॆगळू कूड [[सवॆश्वरन|सर्वेश्वरन]] [[अनुग्रहदि०द|अनुग्रहदिन्द]] कॊरतॆयिल्लदवरागिये इरुत्तारॆ. सर्व-लोकेश्वरनाद [[भगवनु|भगवन्तनु]] सकल-चेतनरिगू अवरवर [[कल्मानुगुणवागि|कर्मानुगुणवागि]] फल-प्रदान माडलु आया देवतॆगळिगॆ [[अन्नरामियागि|अन्तर्यामियागि]] निन्तिरुवनु.
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 \(i\) The śāstras proclaim that the Supreme Lord (puruṣōttama) alone is the granter of all felicities and destroyer of all evils.[^sm_01_01_1]
@@ -298,5 +306,179 @@ The above statement of the verse shall be commented in a different direction. As
 [^sm_01_01_1]:  “na sampadam samāhare vibhatām vinivartane, samartho dhriśyate kaścit tam vinā puruottamaṃ.”
 
 \(ii\) But for the influx of the requisite power from the Supreme Lord, which maintains the minor deities in their respective positions of authority, the minor deities, by themselves, would be incapable of extending favours to their votaries and vouch-safing protection to them; if they did, all by themselves, it would indeed be just as miraculous as the earthen elephants and horses, stationed in battle array, in the precincts of the petty pagodas of demi-gods (*Śāsthā*), on the outskirts of villages and towns, actually going to battle—a veritable impossibility!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram staring with "avar avar tama tamadu aRivu aRi vagai": sakala devatAntara AtmatayA ArAdhyanAi sakala phala pradan AgaiyinAlE rakshaNamum tad-adhInam. The guNa that is chosen by svAmi DeSikan for this pASuram is sthiti - protection. One has to understand the meaning of the full pASuram to appreciate how this guNa is derived. Very briefly, the idea reflected here is BhagavAn has established several devatA-s (such as varuNa, agni, vAyu etc.), and has given them powers to bestow the necessities for the people of the world, such as rain, air, heat, etc. All these are needed for the [[P66]] protection of the beings in this world. Some may be tempted to think that it is these gods who are performing at least some part of the act of our protection. AzhvAr reminds us in this pASuram that these gods have indeed the power of offering the protection in their respective areas, but it is only because BhagavAn has given them these powers, and they are able to perform these functions only because He is their antaryAmI. In other words, all these gods are also bhagavad-adhInam - in other words, they and their powers do not exist without Him, which is another guNa that supports the guNa of paratvam. 'avar avar vidi vazhi aDaiya, ninRanarE" - BhagavAn stands as the Supreme One who bestows the powers to these gods (such as indra, rudra, brahmA etc.), based on their karma phalans.
+
+SrI Ve'nkaTeSAcArya captures this idea in the following explanation for svAmi DeSikan's choice of sthiti (protection) as the guNa here: emperumAn sakala devatAntara AtmatayA ArAdhyanAi sakala phala pradan AgaiyAlE rakshaNamum tad- adhInam. SrImad TirukkuDandai ANDavan explains the idea conveyed as follows: antaryAmIyAna nArAyaNan tAn phalan koDukkiRAn enbadAl devarkaLAl Seyyap paDukiRa rakshaNamum (kAppARRutalum) SrIman NArAyaNan tAn SeikiRAn - aham hi sarva yaj~nAnAm bhoktA ca prabhureva ca. The concept that the function of sthiti - protection, is assigned to the gods by BhagavAn, is found in the following Slokam from the gItA:
+
+देवान् भावयतानेन ते देवा भावयन्तु वः।  
+परस्परं भावयन्तः श्रेयः परमवाप्स्यथ॥  
+devAn bhAvayatAnena te devA bhAvayantu vah ।  
+parasparam bhAvayantah Sreyah param avApsyatha ॥ ---gItA 3.11  
+
+"By this (by this sacrifice), you propitiate the gods who form My Body and have Me as their self. Worshiped by sacrifices, may these gods, who have Me as [[P67]] their self, nourish you with food, drink etc. Thus supporting each other, may you attain the highest good called moksha!"
+
+The key concept relevant for us here is that BhagavAn has established the gods such as varuNa, vAyu etc. to give us the necessities for our living. Thus, in a sense they are performing the act of rakshaNam - protection. But this should not be taken to mean that these gods are doing the actual act of rakshaNatvam of us. It is He who is giving them this power, based on their karma phalan and their rigorous worship of Him, and they are purely subservient to Him - they are His adhInam - under His control. BhagavAn is the Ultimate Enjoyer and Recipient of all our offers to these gods:
+
+aham hi sarva yaj~nAnAm bhoktA ca prabhureva ca । (gItA 9.24)  
+
+"I am the only Enjoyer and the only Lord of all sacrifices". Bhagavad RAmAnuja explains that "I am the only Lord" here means that He is the only One who bestows the benefits or the rewards everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+It is explained that bhagavAn is the object of all worshippable aspects.
+
+**Highlights from nanjIyar‘s introduction**
+
+It is explained that everything is sustained by emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, emperumAn sustaining everything in the form of protection is explained through vaiyadhikaraNyam (that he is the one who is related to all different entities).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Sustenance (of everything) is also under the disposal of bhagavAn through vaiyadhikaraNyam.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr says sthithi (sustenance) is also under emperumAn‘s disposal Just like the true nature is (explained in previous pAsuram). A person may control a house. Another person may control a village. Another may control a crowd. Another person (indhra) may control 3 worlds (bhUr, bhUva:, suva:). Another person (brahmA) may control 14 worlds (from brahma lOkam to pAthALa lOkam). Irrespective of the person protecting a house or the 14 worlds, it is because of bhagavAn being the antharAthmA (in-dwelling soul) that they are able to protect and they get protected. Without his presence, no one will have the independant ability to control/protect anything. This is explained in vishNu purANam “*nahi pAlanasAmarthyam ruthE sarvEswaram harim*”  (Other than the supreme lord hari, no one has the (natural) ability to protect others).
+
+As explained in thaiththirIya upanishath “*yadhvEdhAdhau svara: prOkthO vEdhAnthE cha prathishtitha:*” – whatever is created from bhagavAn during srushti (creation) will settle back into bhagavAn himself during layam (devolution), just like jewels are taken out of a jewel box, worn and then placed back in the jewel box. That praNavam, which has akAram as the first letter indicates bhagavAn as the rakshaka (protector). That bhagavAn is the sarvEswaran – supreme lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avaravar – those adhikAris (qualified persons who are interested in certain goals)  
+thamadhamadhu – their  
+aRivaRi vagaivagai – different levels/varieties of knowledge  
+avaravar – those dhEvathAs according to their desire  
+iRaiyavar ena – assumed as the master who will fulfil their desires  
+adi adaivargaL – approach, take shelter  
+avaravar – those dhEvathAs  
+iRaiyavar – being the master who fulfils such desires  
+kuRaivilar – appropriate  
+iRaiyavar – being sarva swAmy (supreme lord)  
+avaravar – such adhikAris  
+vidhi vazhi – per vidhi (karmA/fate)  
+adaiya – attaining the goal  
+ninRanar – situated as the antharAthmA
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is bhagavAn who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensures that such persons who desire for certain goals get their goals fulfilled according to their karmA.
+
+*avaravar vidhivazhi adaiya ninRanar* is also explained as follows. emperumAn is present as the antharAthmA of those dhEvathAs who can take shelter of emperumAn (as explained in sAsthram) to fulfill the desires of their devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Persons worship indhra et al through jyOthishtOmam etc, according to their gyAnam considering them as their benefactor. Those dhEvathAs are quite capable of fulfilling the desires of such persons who worship them as applicable for such worship. How is this possible? By following the principles of sAsthram, if a dhEvathA is worshiped, bhagavAn being the antharyAmi of that dhEvathA, facilitates the fulfillment of such results as he is the real object of worship.
+
+Many pramANams  from bhagavath gIthA etc., are highlighted to establish this principle. Since emperumAn, being the antharAthmA of everything, is the true object of worship and the true benefactor of all fruits, protecting everything is also under his full disposal.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Very similar to nampiLLai‘s vyAkyAnam.
+
+*avaravar* is explained as individuals who are different based on their guNam (quality) of sathvam (goodness), rajas (passion) and thamas (ignorance).
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Very similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avaravar* – In thamizh “*avaravar*” when casually said indicates “someone” (that means, not so important persons). nampiLLai explains that AzhwAr does not give much importance to such worshippers of other dhEvathAs. It also indicates different types of persons.
+- *thamadhamadhu* – their goals which are different based on their quality (sathvam, rajas, thamas).
+- *aRivaRi* – the gyAnam (knowledge) which leads to such goals.
+- *vagaivagai* – due to the different types of desires, they may pursue different types of means to attain the goal
+- Based on the guNam, one has ruchi (taste/desire) for the goals and such desire will lead to the particular means to attain such goals. An individual may be filled with rajO guNam (passion) or with thamO guNam (ignorance, lethargy, etc) or misra sathvam (tainted sathvam – since sudhdha sathvam is very rare to see) – so their gyAnam will also be in the same mode.
+- *avaravar iRaiyavar ena adi adivargaL* – Those dhEvathAs are very difficult to worship and please. In some cases, they (rudhra) insisted to their devotees to kill their own son and bring the flesh, (skandhan) insisted his devotee to bring the flesh of a goat etc. But to please bhagavAn, just an anjali (namaskAram – folded hands) is sufficient as explained in bharathwAja samhithai “*anjali: paramA mudhrA kshipiram dhEvaprasAdhinI*” (anjali is the ultimate act which induces the blessings of bhagavAn). nammAzhwAr says “*adi adaivargaL*” (will take shelter of lotus feet) as he is used to that in his group (of AzhwArs). When sugrIva did not help srI rAma and lakshmaNa as promised, lakshmaNa came and gave a huge roar and created fear in the hearts of sugrIva. On hearing that sugrIva asked hanumAn what to do and hanumAn said just perform an anjali and that will please lakshmaNa (and srI rAma too).
+- *avaravar iRaiyavar kuRaivilar* – the ones who are worshiping are doing according to their nature and the ones who are worshiped are being the benefactor according to their nature – everything is appropriate according to their situation.
+- *iRaiyavar* – Since bhagavAn is the supreme god for the worshippers, the dhEvathAs and nammAzhwAr himself as explained in nArAyaNa sUktham “*pathim visvasya*” (master of everyone).
+- As explained in bhagavath gIthA by bhagavAn himself, whoever worships other dhEvathAs with bhakthi will reach such dhEvathA and get his/her desires fulfilled.
+- When a son gets angry with his mother and leaves home, the mother will try to help him through others. Similarly, when jIvAthmAs are not mature enough to worship srIman nArAyaNan directly, emperumAn will help them through the dhEvathAs whom he has himself appointed. It is because of his existence that jIvAthmAs are able to approach such dhEvathAs and such dhEvathAs are able to protect them. If he does not allow that, these dhEvathAs are as good as a scarecrow which stands protecting the fields.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. Subsequently, emperumAn sustaining everything in the form of protection is explained through vaiyadhikaraNyam.
+
+Note: vaiyadhikaraNyam means two or more aspects having different substrata. It also means two or more words which are focussed on explaining different entities.
+
+*avaravar thamadhamadhu aRivaRi vagai vagai*  
+*avaravar iRaiyavar enavadi adaivargaL*  
+*avaravar iRaiyavar kuRaivilar iRaiyavar*  
+*avaravar vidhi vazhi adaiya ninRanarE*
+
+Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is bhagavAn who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensuring that such persons who desire for certain goals get their goals fulfilled according to their karma.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पाँचवा पासुरम: रक्षा के रूप में एम्पेरुमान का सबको सहारा देना वैयाधिकरण्यं से समझाया गया है।  
+
+ध्यान दे: वैयाधिकरण्यं अर्थात, दो या और अवस्थाओं का भिन्न अध:स्तर होना। इसका और एक अर्थ है दो या और शब्दों जो भिन्न तत्वों को समझाते हैं।  
+
+*अवरवर तमदमदु अरिवरि वगै वगै *
+
+*अवरवर इरैयवर एनवडि अड़ैवरगळ *
+
+*अवरवर इरैयवर कुरैविलर इरैयवर *
+
+*अवरवर विदि वळि अड़ैय निँरनरे *
+
+भिन्न-भिन्न अधिकारि (योग्य व्यक्ति) अपने ज्ञान और इच्छा के अनुसार भिन्न-भिन्न देवताओँ से शरण लेते हैं। उन्हीं देवताओँ का उन शरणागतों की  इच्छाओँ की पूर्ती करना उचित होगा। लेकिन भगवान ही हैं  जो सबके स्वामी हैं, जो उन देवताओं में अंतर्यामी के रूप में रहते हैं, और निश्चित करतें हैं कि कर्मानुसार इन व्यक्तियों कि इच्छाएं सफल हो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। रक्षण रूबत्तिल् इरुक्कुम् स्तिदि ऎम्बॆरुमाऩिऩ् अदीऩत्तिल् उळ्ळदु ऎऩ्ऱु वैयदिगरण्यत्ताले अरुळिच्चॆय्गिऱार्।
+
+कुऱिप्पु – वैयदिगरण्यम् ऎऩ्बदु इरण्डु मऱ्ऱुम् अदऱ्कु मेऱ्पट्ट पॊरुळ्गळ् वेऱुबट्ट आदारङ्गळैक्कॊण्डु इरुप्पदु। इरण्डु मऱ्ऱुम् अदऱ्कु मेऱ्पट्ट सॊऱ्कळ् वेऱुबट्ट पॊरुळ्गळैक् कुऱिक्कुम् ऎऩ्ऱुम् विळक्कप्पडुम्।
+
+*अवरवर् तमदमदु अऱिवऱि वगै वगै*  
+*अवरवर् इऱैयवर् ऎऩवडि अडैवर्गळ्*  
+*अवरवर् इऱैयवर् कुऱैविलर् इऱैयवर्*  
+*अवरवर् विदि वऴि अडैय निऩ्ऱऩरे*
+
+वेऱु वेऱु प्रयोजऩङ्गळुक्काग अदिगारिगळ् (वेऱु वेऱु तगुदियुडैयवर्गळ्) तङ्गळ् अऱिविऩ् वगैयाले तङ्गळुडैय रुसिक्कु एऱ्ऱ तेवदैगळैप् पलऩैक् कॊडुक्कुम् तलैवर्गळागक् करुदि अडैवार्गळ्। अन्द तेवदैगळ् पलम् कॊडुक्कुम् तलैवराग ऎन्दत् तडैयुमिल्लै। ऎल्लारुक्कुम् स्वामियाऩ ऎम्बॆरुमाऩ् अन्द अन्द अदिगारिगळ् तङ्गळिऩ् विदिप्पडि पलऩै अडैयुम्बडि अन्द तेवदैगळुक्कु अन्दर्यामियाग निऩ्ऱाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**५.पासुरम्-** ई पासुरदल्लि आऴ्वार् ऎंपॆरुमान् ऎल्लवन्नू तन्नॊळगॆ उळिसिकॊंडु रक्षिसुव कल्याण गुणवन्नु वैयधकरण्यद मूलक विवरिसुत्तारॆ.  
+‘वैयधकरण्य’ ऎंदरॆ, ऎरडु अथव हॆच्चु अंशगळु विविध तळवन्नु हॊंदिरुवुदु हागु ऎरडु अथव हॆच्चु पदगळु विविध अस्तित्वगळन्नु विवरिसुवुदु.  
+  
+**अवरवर् तमतमदु अरिवरि वगैवगै  
+अवरवर् इरैयवर् ऎनवडि अडैवर्गळ्  
+अवरवर् इरैयवर् कुरैविलर् इरैयवर्  
+अवरवर् विधिवऴि अडॆय निन्रनरे!**  
+  
+अवरवर ज्ञानक्कॆ तक्कंतॆ अधिकारिगळु ( अर्हतॆयुळ्ळ जनरु) तम्म तम्म आसॆगळन्नु बेरॆ देवतांतररु पूरैसुत्तारॆ ऎंदु नंबि अवरल्लि आश्रयगॊळ्ळुत्तारॆ. आदरॆ, आ देवतॆगळल्लि कूड अंतर्यामियागिद्दुकॊंडु जनर बेडिकॆगळन्नॆल्ला अवरवर कर्मद प्रकार पूरैसुत्तानॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** अन्निंटिनी भरिंचुवाडिगा ऎंबॆरुमान् मनल्नि संरक्षिंचुटनु वैयधिकारण्यंतो विवरिंचबडिंदि.
+
+**गमनिक-** वैयधिकारण्यं अंटे रॆंडु लेदा अंतकंटे ऎक्कुव अंशालकु वेर्वेरु आधारमुलु कलिगि उंडुट. रॆंडु लेदा ऎक्कुव पदालतो वेर्वेरु तत्वालनु विवरिंचुट अनि कूडा अर्थमु चेसुकोवच्चु.
+
+अवरवर्‌ तमदमदु अऱिवऱि वगैवगै  
+अवरवर्‌ इऱैयवर्‌ ऎन अडि अडैवर्गळ्  
+अवरवर्‌ इऱैयवर् कुऱैविलर्‌ इऱैयवर्  
+अवरवर्‌ विदिवळि अडैय निन्ऱनरे
+
+‌विभिन्न अधिकारुलु (अर्हतगल व्यक्तुलु) वाळ्ळ ज्ञानस्थायिनि बट्टि वारि कोरिकल प्रकारं वरालिच्चु देवतलगा भाविंचि अयादेवतलनु आश्रयिस्तारु. आ कोरिकलु नॆरवेर्चुट आया देवतलकि तगुनु कूडा. कानी, सर्वाधिकारि अयिन भगवान् आ देवतललो अंतरात्म (अंतर्यामि) गा उंडि, वाळ्ळ कर्मानुसारंगा  आ अधिकारुलनु वाळ्ळ लक्ष्यालकि चेरुस्ताडु.
+</details>
 </details>
 </details>

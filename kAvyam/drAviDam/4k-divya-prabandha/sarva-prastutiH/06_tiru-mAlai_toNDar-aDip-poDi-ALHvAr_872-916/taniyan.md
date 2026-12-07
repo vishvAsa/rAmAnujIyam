@@ -2,7 +2,6 @@
 title = "तनियन् श्रीः श्रियै"
 
 +++
-
 श्रीः
 
 श्रियै नमः
@@ -12,6 +11,71 @@ title = "तनियन् श्रीः श्रियै"
 \(तॊण्डरडिप्पॊडियऴ्वार् ऎम्ब विप्रनारायणर विरचित\)
 
 तनि-
+
+<details><summary>तोताद्रि-सारथिः - तनियन् (en)</summary>
+
+The thaniyan for thirumAlai has been composed by thiruvarangapperumAL araiyar, a disciple of ALavandhAr and one of the five *AchAryas* (teachers) of rAmAnujar.
+
+*maRRonRum vENdA manamE mathiLarangar*  
+*kaRRinam mEyththa kazhaliNaikkIzh – uRRa*  
+*thirumAlai pAdum sIrth thoNdaradip podi em*  
+*perumAnai eppozhudhum pEsu*
+
+**Word-by-word meanings**
+manamE – Oh! my mind!
+
+mathiL arangar – the one who is residing in thiruvarangam (SrIrangam) with seven prAkArams (circumambulations)
+
+kaRRinam (kanRu+inam) – herds of cattle
+
+mEyththa – emperumAn who grazed the cattle
+
+kazhal iNai kIzh – under the two exalted feet
+
+uRRa – one who has deep devotion
+
+sIr – and with auspicious qualities
+
+thoNdaradippodi – and who goes by the name of thoNdaradippodi
+
+em perumAnai – our swAmi (lord)
+
+eppozhudhum – at all times
+
+pEsu – keep talking about
+
+maRRu onRum –  other *purushArththam* (goal)
+
+vEndA – is not needed
+
+**Concise meaning:**
+
+thiruvarangapperumAL araiyar instructs his mind to keep talking about thoNdaradippodi AzhwAr all the time. “Why should I?” asks the mind. araiyar says that this AzhwAr, who has composed thirumAlai,  is bestowed with auspicious qualities. And what he is doing with these qualities? He is completely devoted to the two exalted feet of thiruvarangan. And who is thiruvarangan? He takes supreme pleasure in looking after cattle, when he assumed the incarnation of krishNa. Do not look for any other benefit, the araiyar tells his mind.
+
+**vyAkhyAnam (Explanatory note):**
+
+The vyAkhyAnam for this thaniyan has been written by piLLai lOkam jIyar. Let us enjoy the vyAkhyAnam:
+
+**maRRonRum vENdA manamE** – what is thiruvarangapperumAL araiyar indicating by the word “maRRonRu”? Is it other *dEvathAs* (celestial beings) such as Siva, brahma, indhra? No, he is not referring to these people. araiyar tells his mind not to speak even about the five states of emperumAn (para, vyUha, vibhava, antharyAmi and archai). Another meaning is: do not recite the names of emperumAn (*thirunAma sankIrththanam* – singing the revered names of emperumAn). He tells his mind not to consider what is likeable and what is good. Here “likeable” refers to carrying out kainkaryam (service) to bhagavAn and “good” refers to reciting bhagavAn’s revered names. Reciting bhagavAn’s names and carrying out kainkaryam to bhagavAn are considered as being in *prathama parva nishtai* (being in the primary stage of devotion) while doing the same to bhagavAn’s devotee (*bhAgavatha*) is considered as being in *charama parva nishtai* (being in ultimate stage of devotion). araiyar, by inference, is in the ultimate stage of devotion.
+
+**manamE** – the mind is the cause for both attachment (to worldly matters) and liberation from the same. araiyar tells his mind to discard being attached and enjoy being liberated. How do I do this, asks his mind….
+
+**mathiLarangar** – thiruvarangar who is residing inside the temple whose compound wall was built by thirumangai AzhwAr.
+
+**kaRRinam mEyththa kazhaliNaikkIzh uRRa thirumAlai pAdum** – araiyar says that thiruvaranganAthan (SrI ranganAthan – the lord of SrIrangam) grazed cattle. But it was krishNa who did this. When did thiruvarangan look after cattle? In thirumAlai, thoNdaradippodi AzhwAr refers to thiruvarangan as kaNNan (another name of krishNa) in the beginning (9^(th) pAsuram), in the middle (36^(th) pAsuram) and in the end (45^(th) pAsuram).  Since he has referred to thiruvarangan as kaNNan  at these three places, one can emphatically state that thiruvarangan is indeed kaNNan.
+
+**kazhal iNaik kIzh** – here the reference to the *thiruvadi* (exalted feet) of thiruvarangan is to be taken as representative of his thirumEni (entire physical form).
+
+**kazhal iNaik kIzh uRRa thirumAlai pAdum** – thoNdaradippodi AzhwAr devotedly engages with the exalted feet of emperumAn, who, as krishNa, had taken care of cattle while grazing with the same feet that the AzhwAr is now worshipping. AzhwAr decides to decorate such exalted feet b y stringing a garland of hymns (thirumAlai), similar to what nammAzhwAr had said in thiruvAimozhi 2.4.11 (*adi sUttal Agum andhAmam* – the exalted feet should be decorated with beautiful flowers).
+
+**pAdum sIr** – singing (composing hymns) is thoNdaradippodi AzhwAr’s SrI (wealth) or kainkaryam.
+
+**sIrth thoNdaradippodi** – being thoNdardippodi is his sIr (wealth), as he himself states in the 45^(th) pAsuram (*thuLabath thoNdAya sIrth thoNdaradippodI* – thoNdaradippodi for whom carrying out stringing of flowers is kainkaryam )
+
+**thoNdaradippodi emperumAnai** – for thoNdaradippodi AzhwAr, namperumAL (thiruvaranganAthan) is emperumAn. For thiruvarangapperumAL araiyar (who composed the thaniyan), AzhwAr himself is emperumAn. Is it apt to refer to AzhwAr as emperumAn? It is certainly correct as we should consider someone, who considered emperumAn as everything to him, as emperumAn. Moreover, for SrIvaishNavas, one who is SEshan (servitor) to emperumAn is the nAthan (lord) and hence thiruvarangapperumAL araiyar refers to AzhwAr as emperumAn. About such a swAmi…..
+
+**eppOdhum pEsu –** Oh! my mind! Keep talking about him at all times. Mind asks “why should I talk about him all the time?”. This is because it is said in prapanchasAram, “gurOrnAma sadhA japEth” – keep reciting *guru*’s (*AchAryan*’s or teacher’s) name all the time.
+</details>
 
 ## ०१ मऱ्ऱॊन्ऱुम् वेण्डा
 

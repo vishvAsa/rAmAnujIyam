@@ -1,7 +1,6 @@
 +++
 title = "०२ उय् म्मिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२४ - ०२</summary>
 
 उय्म्मिऩ् तिऱैगॊणर्न् दॆऩ्ऱुलगाण्डवर्, इम्मैये  
@@ -221,5 +220,125 @@ And eke out miserable existence in the formidable forest yonder.
 \(ii\) The Paṇḍavas who celebrated the ‘Rājasūya Yāga’ with great pomp and eclat, had to retire into the forest and their wife, Draupadi, was badly handled under their very nose.
 
 \(iii\) Unto those who seek Him, the Lord is there to part with His very crown; there are His consorts to plead for us and get from the Lord His choicest favours and yet, the default lies on our past, in not hastening.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – AzhwAr says “they (these emperors) will even lose their queens to those who defeated them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of emperumAn, the lord of SrI mahAlakshmi, who is the supreme lord of all”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr says “These kings will not only lose their kingdom, but their enemies will even grab their queens with whom they enjoyed while ruling over everyone and will thus be in a pathetic state”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those kings who rule over the world saying \[to regional kings and others\] “you survive by bringing along the tribute”, in the same life, would abandon their exclusive, dear, pleasure giving wives to be grabbed by others; unable to stay in their kingdom, they would go into the forest where there is very hot sunshine, only to be tortured (by other kings, there too). Thus, you quickly with goodness, surrender unto the divine feet of the divine husband of SrImahAlakshmi, who is having unstoppably radiant crown.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uymmin thiRai koNarndhu* – Instead of taking over kingdoms of their enemies by battling in wars, these emperors would tell other kings “if you want to save yourself, bring all your wealth and surrender that to me” and take over others’ kingdom. These great rulers need not fight battles, but can win over others just by their warning message of asking for tribute.
+- *immaiyE* – in the same life where they ruled over others like this
+- *tham in suvai madavAraip piRar koLLa* – During his regime, such emperor would bring the women folks and wealth of other kingdoms and keep them; as he collected them, some one else would take over later; we have seen this when the town of narakAsura was destroyed \[krishNa came and rescued all the women folks and eventually married them all too\]; proof for this is dhraupathi’s insult in the great assembly, though pANdavas had performed rAjasUya yagya and were prideful before. To have their infinitely enjoyable women grabbed by their enemies.
+- *thAm vittu* – To save their own life, they will themselves carry the luggage of their women-folks and leave them willingly \[at the enemies’ place\].  As said in “*Apadhartham dhanam rakshEth …*” (One should save wealth for emergency situations; even by spending such wealth, one should protect his wives; even at the cost of such wealth and wives, one should save oneself).
+- *vem min* … – Thinking that “The enemy will torture me if I still remain in this place”, one would go to the forest which lacks water and human habitat. He will go to a forest where there is only mirage and hot sunshine. Alternative explanation – He will go to a forest where there is very hot sunshine.
+- *kumai thinbargaL* – When one is wealthy, he will have assistants to finish any task; the current kings’ servants would say “we will go and destroy them wherever they are; give us the orders” and the kings too will order them to do that and fulfil their needs; so, even in such forests, they will not be spared.
+- *kumaithinbargaL* – will be tortured. They started suffering with dog-bites first.
+
+This being the case,
+
+- *sem min* … – Quickly surrender unto the divine husband of SrI mahAlakshmi who is adorning reddish shining crown. He has the crown which signifies his ability to fulfil the desires of those who surrender unto him; right next to him, the one who makes him give \[SrI mahAlakshmi\] is also present; the loss \[for the AthmA\] is only due to not reaching there quickly.
+- *ai sErminO* – Though he wants to give his crown to you, you seek out only his divine feet. You expect/accept what is apt for you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of emperumAn, the lord of SrI mahAlakshmi, who is the supreme lord of all”.
+
+*uymmin thiRai koNarndhu enRulagANdavar immaiyE*  
+*thammin suvai madavAraip piRar koLLath thAm vittu*  
+*vemmin oLi veyil kAnagam pOyk kumai thinbargaL*  
+*semmin mudith thirumAlai viraindhadi sErminO*
+
+Those kings who rule over the world saying \[to regional kings and others\] “you survive by bringing along the tribute”, in the same life, would abandon their exclusive, dear, pleasure giving wives to be grabbed by others; unable to stay in their kingdom, they would go into the forest where there is very hot sunshine, only to be tortured (by other kings, there too). Thus, you quickly with goodness, surrender unto the divine feet of the divine husband of SrImahAlakshmi, who is having unstoppably radiant crown.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+द्वितीय पाशुरम् में आऴ्वार् कहते हैं, “चूंकि धन-सम्पत्ति खोने के साथ-साथ आप अपनी पत्नी (और प्रियजनों) को भी खो सकते हैं, इसलिए आप उस एम्पेरुमान (भगवान) की शरण लें, जो श्री महालक्ष्मी के स्वामी हैं और जो सभी के परमेश्वर (सर्वोच्च भगवान) हैं।”
+
+**द्वितीय पाशुरम –**
+
+*उय्म्मिन् तिऱै कॊणर्न्दु ऎन्ऱुलगाण्डवर् इम्मैये  
+तम्मिन् सुवै मडवारैप् पिऱर् कॊळ्ळत् ताम् विट्टु  
+वॆम्मिन् ऒळि वॆयिल् कानगम् पोय्क् कुमै तिन्बर्गळ्  
+चॆम्मिन् मुडित् तिरुमालै विरैन्दडि चेर्मिनो।*
+
+जो राजा \[क्षेत्रीय राजाओं और अन्य लोगों से\] यह कहते हुए जगत पर राज करते हैं कि “तुम हमें कर देकर ही जीवित रह सकते हो”, वे इसी जीवन में अपनी उन प्रिय और आनंद देने वाली पत्नियों को दूसरों के द्वारा छीने जाने के लिए छोड़ देते हैं; अपने राज्य में रहने में असमर्थ होकर, वे उस जंगल में चले जाते हैं जहाँ बहुत तेज़ धूप होती है, केवल (वहाँ भी अन्य राजाओं द्वारा) प्रताड़ित होने के लिए। इसलिए, आप सभी शीघ्र ही पूरी श्रद्धा के साथ, अदम्य और चमकते हुए मुकुट को धारण करने वाले, श्री महालक्ष्मी के दिव्य पति (भगवान श्रीमन नारायण) के दिव्य चरणों में आत्मसमर्पण कर दें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। ऐच्वर्यत्तै इऴप्पदु मट्टुमल्लामल् विरुम्बिय विषयत्तैयुम् पिरिय नेरिडुम् आदलाल् ऎल्लारुक्कुम् तलैवऩाऩ च्रिय:पदियै अडैयुङ्गळ् ऎऩ्गिऱार्।
+
+*उय्म्मिऩ् तिऱै कॊणर्न्दु ऎऩ्ऱु उलगाण्डवर् इम्मैये*  
+*तम् इऩ् सुवै मडवारैप् पिऱर् कॊळ्ळत् ताम् विट्टु*  
+*वॆम्मिऩ् ऒळि वॆयिल् काऩगम् पोय्क् कुमै तिऩ्बर्गळ्*  
+*सॆम्मिऩ् मुडित् तिरुमालै विरैन्दडि सेर्मिऩो*
+
+तिऱैयैक् कॊण्डुवन्दु पिऴैत्तुक्कॊळ्ळुङ्गळ् ऎऩ्ऱु इन्द वार्त्तैयैक् कॊण्डे उलगत्तै आण्डवर्गळ् इप्पडि वाऴ्न्द पिऱवियिलेये तङ्गळुक्कु ऎऩ्ऱु तऩित्तुवमाय् मिगवुम् पिडित्तवर्गळाय् इऩ्बत्तैयुडैयवर्गळाय् इरुक्कुम् स्त्रीगळै, मऱ्ऱवर्गळ् पऱित्तुक्कॊळ्ळुम्बडि, ताङ्गळे कैविट्टु, वॆप्पम् मिगुन्द, पार्त्तवर् कण्गळिल् मिऩ्ऩॊळि परक्कुम्, वॆयिलैयुडैय काट्टुक्कुळ्ळे पोय् अङ्गुम् वेऱु राजाक्कळाल् तुऩ्बुऱुवार्गळ्। आदलाल् विरैन्दु सॆऩ्ऱु तडुक्कप्पडाद ऒळिमिगुन्द किरीडत्तैयुडैय तिरुमालिऩ् तिरुवडिगळिल् सेरुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+२.पासुरम्- ई पासुरदल्लि आऴ्वार् “ऐश्वर्यवन्नु कळॆदुकॊंड नंतर निम्म भार्यळन्नु कूड कळॆदुकॊळ्ळुविरी! आदुदरिंद श्रियःपतियाद (श्री महालक्ष्मिय पति) मत्तु ऎल्लरिगू देवराद ऎंपॆरुमानिन दैविक पादकमलदल्लि आश्रयगॊळ्ळिरि ऎंदु हेळुत्तारॆ.
+
+उय्मिन् तिऱै कॊणर्नदु ऎन्रुलगांडवर्  
+इम्मये तम् इन् सुवै मडवारैप् पिऱर् कॊळ्ळ ताम् विट्टु  
+वॆम्मिन् ऒळि वॆयिल् कानगम् पोय्क् कुमै तिन्बर्गळ्  
+सॆम्मिन् मुडित् तिरुमालै विरैन्दडि सेर्मिनो॥
+
+गौरव तंदुकॊंडु बाळबेकु ऎंदु बेरॆयवरिगॆ ( प्रादेशिक राजरिगॆ मत्तु इतररिगॆ)हेळुत्ता राज्यवन्नु आळुत्तिद्द राजरु तमगॆ अत्यंत प्रीतियाद, ऎल्ला सुखगळन्नुू कॊडुत्तिद्द पत्नियरन्नु बेरॆयवरु कित्तुकॊळ्ळुवंतॆ अवरन्नु त्यजिसि, राज्यदल्लि इरलारदॆ, बिसिलु सुडुत्तिरुव काडुगळिगॆ होगि अल्लू कूड बेरॆ राजरिंद चित्रहिंसॆ अनुभविसुत्तारॆ. आदुदरिंद नीवु ऒळ्ळॆयतनदिंद त्वरितवागि, निल्लिसलारद प्रकाशदिंद हॊळॆयुव किरीटवन्नु धरिसिरुव, श्री महालक्ष्मिय पतियाद श्रीमन् नारायणन पादकमलगळल्लि शरणागति सल्लिसि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “मी संपदनु पोगॊट्टुकॊनुटतो पाटु, मीरु मी भार्यनु कूडा कोल्पोये समयमु कूडा रावच्चु. काबट्टि, मनंदरिकी प्रभुवु अयिन श्रीलक्ष्मी पति श्रीमन्नारायणुडिनि शरणु वेडुकोवडं अति अवसरमु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+उय् मिन् तिऱै कॊणर्‌ंदु ऎन्जुलगांडवर्‌  इम्मैये  
+तम्मिन् शुवै मडवारै प्पिऱर्‌ कॊळ्ळु त्तां विट्टु  
+वॆम्मिनॊळि वॆयिल् कानगं पोय्‌ क्कुमै तिन्बर्गळ्  
+शॆम्मिन् मुडि त्तिरुमालै विरैंदडि शेर्मिनो
+
+प्रपंचान्नि एले राजुलु, “मी निवाळुलतो मनुगड सागुतुंदि अनि सामंत राजुलतो अंटारु”, कानी अदे जीवितंलो, वारि प्रियमैन तम भार्यलनु इतर राजुलचेत हिंसिंचबडेंदुकु वदिलिपॆट्टि, वारि राज्यंलो उंडलेक, मंडे ऎंडलो अडवुललोकि वॆळ्लवलसि वस्तुंदि. अंदुकनि, मीरु त्वरगा श्रीमहालक्ष्मिकि पति अयिन अनंत कोटि सूर्युल तेजस्सुगल किरीटान्नि धरिंचिन भगवानुडि पादालकु शरणागति चेयंडि.
+</details>
 </details>
 </details>

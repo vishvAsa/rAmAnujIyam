@@ -1,7 +1,6 @@
 +++
 title = "०३ कात्तऎङ्कूत्तावो\\! मलैयेन्दिक्कल्मारितन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१० - ०३</summary>
 
 कात्तऎङ्कूत्तावो\! मलैयेन्दिक्कल्मारितन्नै  
@@ -14,7 +13,7 @@ title = "०३ कात्तऎङ्कूत्तावो\\! मलैय
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 रक्षितवन् मम नटाहो पर्वतं धृत्वाऽश्म-वर्षात्,
 पुष्पवच्-छीतल-तुलसीक-किरीट-ग्रथितारग्वध-सुन्दर-रक्त-जट ।
@@ -36,7 +35,7 @@ When can I join you whose unlimited fame is praised by all.
 “कॊन्नै हूवन्नु” जडॆयल्लि धरिसिद रुद्रनिगू, निनगॆ मगनागि बन्द ब्रह्मनिगू आत्मनागि, अन्तर्यामियागिरुववने\! नन्नस्वरूपवन्नू नानुहीगिरुवन्तॆ अन्दरॆ निन्नल्लि अपरिमित प्रीति युळ्ळवनागि इरुवन्तॆ, नियमविट्टवनू नीने\! असङ्ख्यात गुणगळिद्दु, अमगळन्नु ऎणिसि, ऎणिसि, निन्नन्नु स्तोत्रमाडलागदन्तॆ इरुववने\! (अपरिमित गुणगणिये\!) नीनु कृष्णनागि अवतरिसिदा ग, गोवर्धन गिरियन्नु ऎत्तिहिडिदु, अतिघोरवाद मळॆयन्नु तडॆद आश्चर्यवन्नु आग गोपरु, हूमगळिन्दलू तुळसियिन्दलू निन्नन्नु पूजिसि, अर्चिसिद विधवो, अदरिन्द नीनु सुन्दरनागि शोभिसिद परियो\! अवन्नॆल्ला नानुयावाग नोडुवॆनो? नन्निन्द एनुताने माडलागुमदु? नीनादरॆ, ऎल्लवन्नू माडबल्ल सर्वशक्तनु निन्नकरुणॆयॆ हॊरतु ननगॆ बेराव उपायमण्टु? नीनेनिन्नन्नु सेरुव उपायवन्नू ननगॆतिळिसबेकु.” ऎन्नुत्तारॆ आऴ्वाररु. इदे आकिञ्चन्य. निन्न न्नु सेरुव बगॆयन्नू नीने ननगॆ तोरिसु. ऎन्नुमद शरणागतिय परमोच्च हन्त.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उद्धृत्याद्रिं मम [[हदपहृत्चेष्ट|हृद्-अपहृच्-चेष्ट]] ! हन्ताश्म-वर्षात्
 स्वाबद्धारग्वध-जट ! हिमोत्पुष्प-तौलस्य-मौले ! ।
@@ -88,13 +87,13 @@ And Yet I know not where You I shall attain?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मादीनाम् अपि कारण-भूतस् त्वं, निर्हेतुकम् आगत्य त्वद्-एक-धारकं मां कृतवान्; अतः, पश्चाद् अवशिष्टम् अपि त्वम् एव कृत्वानुगृहाणेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 रक्षितवन् मम नटाहो - पूर्वम् - [[कृष्णा-वृत्तान्तः|कृष्ण-वृत्तान्तः]] प्रस्तुततः किल; '[[गोसमूहं|गो-समूहं]] चारयित्वा तं [[रक्षितवन्मम नटाहो'|रक्षितवन् मम नटाहो']] इति । 'कीदृश' मित्युक्तौ पुनश् च '[[कोदृश'|कीदृश']] मिति तत्रैव गच्छेत् । पूर्वोक्तेन दण्डेनोत्थापितः पुनरपि [[रक्षितवन्मम नटाहो'|रक्षितवन् मम नटाहो']] इत्याह । पर्वतं धृत्वाऽश्म-वर्षात् — अश्मना वर्षणात् पर्वतम् उद्धृत्य पर्यहरत्; जलेन वर्षेच् चेत् सागरम् उद्धृत्य रक्षेद् भोः ! | गावः स्व-रक्षणार्थं पर्वतम् उदधरन् किम् ? । [[पुष्पवच्छीतलतुलसीत्यादि|पुष्पवच्-छीतल-तुलसीत्यादि]] - तत्-तत्-स्वरूपाणाम् असाधारणं लक्षणम् उच्यते । [[पुष्पवच्छीतलतुलसीककिरीट|पुष्पवच्-छीतल-तुलसीक-किरीट]] - [[स्वस्यासाधारण्यैश्वर्यसूचि- केयं|स्वस्यासाधारण्यैश्वर्य-सूचिकेयं]] माला | स्वाधीन-स्वसत्ताकस्य वस्तुनो लक्षणं भवतीयं माला । एतेनानेन प्राप्तत्वेन निश्चितं किम् ? इति चेत्, तव सत्ता यथा त्वदधीना तथा मम सत्तापि त्वदधीना, एवं सत्य् अहं कथं त्वां प्राप्तुं साधनानुष्ठानं कुर्याम् इति । ग्रथितारग्वध-सुन्दर-रक्त-जट — अन्येषं सत्ता वा किं त्वदधीना न भवति ? गवां सत्ता यथा त्वदधीनाऽभवत्, [[तथेश्वराभिमा- नितया|तथेश्वराभिमानितया]] स्थितानाम् अपि सत्ता त्वदधीना किल भवति । ग्रथितेत्यादि — [[प्रथितान्यारग्बधकुसु- मानि|प्रथितान्य् आरग्वध-कुसुमानि]] यत्र तादृशी सुन्दर-रक्ता जटा यस्य तादृशो रुद्रस् त्वदधीनः । सुसम्पन्न-मच्चतुर्मुख- पूर्वं द्वाभ्यां पदाभ्याम् उक्ते माले यथा तस्य तस्यासाधारण्यौ भवतः, तथाऽस्यापि स्व-निर्वाह्यत्वेन दत्तस्य कार्यस्यानुकूलानि चत्वारि मुखानि चासाधारणानि । इतः परम् ईश्वरेणाप्य् एवं सृष्टि-सङ्कल्पे कृतेऽपि न पार्येत तथा-विद्यं किल ब्रह्म-सृष्टौ विद्यमानं [[सौघटयम् ।|सौघट्यम् ।]] 'मत्' इत्यस्य विशेष्य-सम्बन्धे तात्पर्यम् । वैयधिकरण्येनाभिधानं सम्बन्ध-च्छेदनस्यापि निदानं स्यात्, केवल-भेद एव अभिधीयत इति भ्रमस्यापि निदानं भवेत्; सामानाधिकरण्येनाभिधाने शेष-शेषि-भावात्मक-विभागोऽपि भासेत; एवं सामानाधिकरण्य-वैयधिकरण्ययोर् उभयोरपि फलं निखिल-नियमनं किल, तथापि, सामानाधिकरण्येनाभिधानस्यैतावान् विशेषो [[१- स्ति ।|अस्ति ।]] स्वम् उद्दिश्य (श्रीरङ्गरा॰ उ॰ ८७) = स्वार्थं किलेदम् उपादत्ते । उपादत्ते सत्ता-स्थिति-नियमनाद्यैश् [[चि-|चिद्-]]
 
@@ -107,7 +106,7 @@ And Yet I know not where You I shall attain?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ब्रह्मादिकों के भी कारणभूत आप, निर्हेतुक कृपापूर्वक आकर मेरे प्राणधारक बने हैं, इसलिये आगे भी इसी प्रकार अनुग्रह करते रहेंगे; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -168,5 +167,96 @@ And Yet I know not where You I shall attain?
 \(i\) Indra visited his fury in the shape of a hail storm, raining stones and Lord Kṛṣṇa warded it off by holding mount Govardhan aloft like an umbrella. As Nampiḷḷai puts it in his unique way, the Lord would have lifted the ocean itself instead of the mountain and shielded the subjects, had Indra sent down watery rain instead of the stony one! The Āḻvār now asks whether the Lord will shield only a whole township and that against the fury of the elements instead of a single individual like him, pelted by the rain of sorrow, visited on him by his very existence in this world. Actually, his affliction is much more intense than the combined intensity of the sufferings of a whole township. And yet, the Āḻvār does not want the Lord to lift yet another mountain for his sake but pines only for the sight of the sinewy arms of the Lord, the lifter of Govardhan.
 
 \(ii\) Says the Āḻvār “Oh, Lord, You are the Soul iunto me, Your body. Where is the question of the body attaining the Soul? As one exclusively dependent on You, I know of no Means but You, to attain you. Does it not follow, therefore, that You have to pick me up?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “You who are the cause for brahmA et al, came to me without any reason, and made me fully sustain by you only; now, you should fulfil the remaining task as well”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “When will I reach you, while I cannot sustain without you who are easily approachable by all and greater than all?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the previous two pAsurams, his being the cause of the universe and his attractive nature are explained; previously, his being the goal is explained; now his being the means is explained. See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malai – mountain  
+Endhi – holding  
+kal mAri thannai – hailstorm  
+kAththa – while protecting  
+em kUththA – one who has the attractive posture of an expert dancer  
+pU – wearing blossomed flower garland, which reveals supremacy  
+thaN – invigorating  
+thuzhAy – thiruththuzhAy (thuLasi) garland  
+mudiyAy – one who is having on your divine crown  
+punai – (similarly, considering to be like that) wearing  
+konRai – konRai flower garland  
+am – having acquired beauty due to that  
+sem – (revealing his penance to become such lord) reddish  
+sadaiyAy – one who is having rudhra who has matted hair, as your prakAra (form)  
+vAyththa – (being the father of such rudhra) born (from emperumAn himself)  
+en nAnmuganE – one who revealed the state of having brahmA as his prakAra (form)  
+Eththa – to praise (seeing the ultimate state of parathva (supremacy) and saulabhya (simplicity))  
+arum – difficult  
+kIrththiyinAy – oh one who is having glories!
+
+(without my desire, you voluntarily came)  
+en – for me  
+Ar uyir – complete sustainer  
+AnAl – due to being  
+unnai – you (who are greater than all and easily approachable to all)  
+engu – how  
+thalaippeyvan – will reach and enjoy!  
+O – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has the attractive posture of an expert dancer, who held the mountain and protected \[everyone\] from hailstorm, who is wearing blossomed flower garland, which reveals supremacy and who is having invigorating thuLasi garland on his divine crown! Oh one who is having rudhra who is wearing konRai flower garland, who is having acquired beauty due to that and who has matted hair, as your prakAra! Oh one who revealed the state of having brahmA who is born from you, as your prakAra! Oh one who is having such glories which are difficult to be praised even by rudhra and brahmA! As you sustain me fully, how will I reach you and enjoy you! Alas! Implies “you who were attained by those who consider themselves to be lords and by those who are ignorant, are difficult to reach by me who is fully sustained by you and calling out for you!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAththa em kUththAvO* – previously, AzhwAr spoke about krishNa’s activities “*Anirai mEyththu avai kAththa em kUththAvO*“; after saying “*eththiRam*“, he would repeatedly say “*eththiRam*” and be immersed in it; being reminded by what he said previously, he is saying “*kAththa em kUththAvO*“.
+- *malai Endhik kal mArithannai* – As it was a hailstorm (raining stones/rocks), he lifted the mountain \[stone\] and protected; had he \[indhra\] rained with water, he would have lifted up the ocean and protected. Did the cows lift up the mountain to protect themselves? \[Np\]
+- *pUth thaNduzhAy …* – AzhwAr is explaining the specific identity for each entity.
+- *pUth thaN thuzhAy mudiyAy* – this thuLasi garland is the most revealing aspect of his opulence; this garland is the identity for the entity \[emperumAn\] who has full control over its existence \[and does not depend on anyone else\]. What did he get by highlighting this point? AzhwAr is implying “Just as you have full control of your existence, my existence is also under your full control; hence, why should I engage in pursuing other means to reach you?”
+- *punai konRai am sem sadaiyAy* – Are the existence of others, free from your control? Just as the existence of the cows is under your control, isn’t the existence of those who consider themselves to be lords, under your control as well?
+- *punai …* – rudhra, who has beautiful, reddish matted hair which is decorated with konRai garland, is at your disposal.
+- *vAyththa en nAnmuganE* – Just as the garlands are distinguished identities for the respective entity, as explained in the previous phrases \[for emperumAn and rudhra\], for brahmA, his four faces are specifically given for the task he is set out for \[i.e. creation\]. Further, even if ISwara vows “let me create this way”, it will be impossible to do, looking at brahmA’s apt creation \[vAyththa nAnmugan – brahmA, the apt person for creation\].
+- *en* – for this, the focus is on viSEshya (emperumAn who is the object who has the viSEshaNa (attribute)). While speaking in context of vaiyadhikaraNam (dealing with different entities – i.e. emperumAn being the lord of different dhEvathAs), it will lead to bewilderment to separate him from the dhEvathAs and also to consider it to be talking about kEvala bEdham (simple difference) only; but when explained in context of sAmAnAdhikaraNam (dealing with different entities which have a common base – i.e. emperumAn being the antharAthmA of all these dhEvathAs), it will highlight the lord/servant relationship. So, the result of both vaiyadhikaraNam and sAmAnAdhikaraNam, is his total control over others; yet, there is special reason in explaining this in the context of sAmAnAdhikaraNam. As said in SrIrangarAja sthavam 2.87 “*svam udhdhiSya*“, emperumAn did all these for his own sake only. As said in this SlOkam “*upAththE saththA sthithi niyamana Adhyai: chidhachithau svam udhdhiSya*” (upanishaths are saying that SrIman nArAyaNan accepts the existence, protection and control of all chith (sentient beings) and achith (insentient entities), for his own sake), since starting from existence to everything else is at his disposal, one’s total dependence on emperumAn is such that one cannot engage in pursuing other means separately.
+- *vandhu en Ar uyir* – Should I speak about your favours towards others? Is it not sufficient to see the favours you have done for me? By revealing your form/nature to me, you brought me to the state where I cannot exist without you, whereas previously I was totally engaged in worldly activities and had not even see you in my dream.
+- *AnAl* – after this being the situation
+- *Eththa arum kIrththiyinAy* – When I who was made to exist by you, set out to praise you, would it be possible for me to praise you?
+- *AnAl* – That is your \[superior\] nature and this is my \[inferior\] nature; now
+- *unnai enguth thalaippeyvanE* – How will I pursue some means and reach you? Is there even anything like that \[myself pursuing and reaching you\]?
+</details>
 </details>
 </details>

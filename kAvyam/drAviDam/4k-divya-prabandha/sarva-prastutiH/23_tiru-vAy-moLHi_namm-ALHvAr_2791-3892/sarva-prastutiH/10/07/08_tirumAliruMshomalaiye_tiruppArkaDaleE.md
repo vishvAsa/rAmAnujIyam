@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुमालिरुंशोमलैये तिरुप्पार्कडलेऎन्रलैये"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५६ - ०८</summary>
 
 तिरुमालिरुंशोमलैये तिरुप्पार्कडलेऎन्रलैये  
@@ -37,7 +36,7 @@ the unique one, the ancient one of the eon.
 युग, कल्प मॊदलादवन्नू नियमिसि अळुव ब्रह्ममॊदलाद ऎल्ला देवतॆगळन्नू सृष्टि माडिद स्वामियु, तिरुमालिरंशोलॆयन्नू, क्षीराब्धियन्नू, बिट्टिरलारदन्तॆ नन्न तलॆयन्नु ऒन्दुक्षणवू बिट्टिरलारनु. नानु लक्ष्मीदेवियॊडनॆ वासिसुत्तिरुव वैकुण्ठवन्नु, संसार ताप वन्नु होगलाडिसुव तम्पाद तिरुमलॆयन्नु बिडलारदवनन्तॆ नन्न शरीरवन्नू ऒन्दुक्षणवू बिट्टिरलारनु. अत्यन्त विशालवाद प्रकृतिमण्डलवॆम्ब जगत्तिनल्लि बिद्दु तॊळलाडुत्तिरुव नन्न आत्मवस्तुवन्नु मनस्सन्नु, माताडुव शक्तियन्नु, नानुमाडुव कार्यगळन्नु, ऒन्दु घळिगॆयू बिट्टिरलारनु. नन्नल्लि अवनिगॆ ऎष्टुप्रीति नन्नन्नु उण्टु माडिदवनु इडिय जगत्तन्नु कल्पगळॆम्ब कालवन्नु सृष्टि माडिदवनु, ऒब्बने आद आ स्वामियु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीशावासं वनाद्रिं कलश-जलनिधिं मामकं [[चोत्तमाङ्ग|चोत्तमाङ्गं]]
 वैकुण्ठं श्रीश-हृद्यं शिशिर-तट-भुवं वेङ्कटं मच्-छरीरम् ।
@@ -154,5 +153,136 @@ My soul, badly mixed up with matter, my thought, word and deed.
 \(ii\) The text of the song, as in the original, makes it out that the Lord, who lavished all His affections on each of the holy centres, referred to above, bestowed all that love on each one of the Āḻvār’s limbs exclusively. This is precisely how sage Saubhari enjoyed marital bliss with each one of his fifty wives, all at once, assuming as many forms. Each one of the fifty spouses could thus assert that her husband was in her exclusive possession and enjoyment and had nothing to do with any one else.
 
 \(iii\) All things and beings subsist in Him, both in the primordial or the unevolved, unmanifest state as well as in the evolved, manifested condition, not being viable by themselves, otherwise than in conjunction with Him. And now, that very Lord cannot brook even a moment’s separation from the Āḻvār, as if the former subsists in the latter and cannot claim viability, on His own.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+Eighth pAsuram. AzhwAr says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thirumAlirunjOlai malaiyE – thirumAlirunjOlai hill  
+thiruppARkadalE – thiruppARkadal (divine milky ocean)
+
+(like them)  
+en thalaiyE – my head  
+thirumAl – being Sriya:pathi as said in “*SriyAsArdham*“, residing in  
+vaigundhamE – paramapadham (spiritual realm)  
+thaN – invigorating  
+thiruvEngadamE – periya thirumalai (main divine hill)
+
+(in this manner)  
+enadhu udalE – my body  
+aru – insurmountable  
+mA – great  
+mAyaththu – united with the amazing prakruthi (matter)  
+enadhuyirE – my AthmA (self)  
+manamE – mind  
+vAkkE – speech  
+karumamE – action  
+oru mA nodiyum – even a fraction of a moment  
+piriyAn – he is not separating  
+en Uzhi mudhalvan – being the cause for all entities which are controlled by time, to acquire me  
+oruvanE – he is the distinguished one!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, being the cause for all entities which are controlled by time, to acquire me, is not separating even for a fraction of a moment from thirumAlirunjOlai hill, thiruppARkadal , my head, paramapadham where he is residing as Sriya:pathi as said in “*SriyAsArdham*“, invigorating periya thirumalai, my body, my AthmA which is united with the insurmountable, great, amazing prakruthi, my mind ,speech and action. What a distinguished one he is! The **E**kArams (long syllables, E in the end), indicate count or how he exclusively likes each of the aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAlirunjOlai malai …* – emperumAn desired equally for thirumalai in southern direction, thiruppARkadal and AzhwAr’s top-most limb; he desired equally for SrIvaikuNtam, thirumalai in northern direction and AzhwAr’s divine form.
+- *thirumAl vaigundham* – As said in Siva \[linga\] purANam “*vaikuNtE thu parE lOkE SriyAsArdham jagath pathE*” (In the divine world of vaikuNtam, vishNu is present with SrI mahAlakshmi, being served by nithyasUris), the divine abode which matches the divine couple. Thus, emperumAn showed all the desire he showed on the two thirumalais, para (paramapadham) and vyUha (kshIrAbdhi) on AzhwAr’s divine form itself.
+- *aru …* – emperumAn desired equally for AzhwAr’s AthmA and mind, speech and body. By the avadhAraNam (exclusivity in “E” in the end of each word), it is explained that even in such desire/enjoyment, emperumAn is enjoying continuously without any break, in no particular sequence, assuming many forms like saubhari did.
+- *aru …* – AthmA is remaining as sentient for namesake, but since time immemorial being united with achith (insentient, matter), he remained as achith only. Since it is said as “aru”, on AthmA which is united with achith which is difficult to cross over by anyone as said in SrI bhagavath gIthA 7-14 ‘*mama mAyA dhurathyayA’* (it is difficult to crossover my primordial matter).
+- *manamE vAkkE karumamE* – Previously, AzhwAr explained how emperumAn desired for the whole body together; here AzhwAr is explaining how emperumAn is desiring equally in each of the faculties.
+- *oru mA nodiyum piriyAn* – He will not separate even for a fraction of a moment. He is not taking himself off from one limb to other and enjoying it \[he is enjoying all of them at once\].
+- *en Uzhi mudhalvan oruvanE* – To enter me, he is remaining the distinguished, cause of all entities which are under the control of time. Just as during samhAram (annihilation) all the entities cannot sustain without emperumAn, here emperumAn is unable to sustain without AzhwAr’s divine body. sarvESvaran who has all chith and achith, both in causal and effectual states, to be under his control, is now having his sustenance under the control of my body.
+- *en Uzhi mudhalvan oruvanE!* – “This desirous person is known as ISvaran! What a distinguished one!” says AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
+
+*thirumAlirunjOlai malaiyE thiruppARkadalE en thalaiyE*  
+*thirumAl vaigundhamE thaN thiruvEngadamE enadhudalE  
+arumA mAyaththenadhuyirE manamE vAkkE karumamE  
+orumA nodiyum piriyAn en Uzhi mudhalvan oruvanE*
+
+emperumAn, being the cause for all entities which are controlled by time, to acquire me, is not separating even for a fraction of a moment from thirumAlirunjOlai hill, thiruppARkadal , my head, paramapadham where he is residing as Sriya:pathi as said in “*SriyAsArdham*“, invigorating periya thirumalai, my body, my AthmA which is united with the insurmountable, great, amazing prakruthi, my mind ,speech and action. What a distinguished one he is! The **E**kArams (long syllables, E in the end), indicate count or how he exclusively likes each of the aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। तिरुमलै तॊडक्कमाऩ तिव्यदेसङ्गळैप्पोले ऎऩ्ऩुडैय ऎल्ला अवयवङ्गळैयुम् विरुम्बि ऒरु नॊडियुम् पिरियामल् इरुक्किऱाऩ्। इप्पडियुम् ऒरुवऩा! ऎऩ्ऱु आच्चर्यप्पडुगिऱार्।
+
+*तिरुमालिरुञ्जोलै मलैये तिरुप्पाऱ्कडले ऎऩ् तलैये*  
+*तिरुमाल् वैगुन्दमे तण् तिरुवेङ्गडमे ऎऩदुडले*  
+*अरुमा मायत्तॆऩदुयिरे मऩमे वाक्के करुममे*  
+*ऒरुमा नॊडियुम् पिरियाऩ् ऎऩ् ऊऴि मुदल्वऩ् ऒरुवऩे*
+
+तिरुमालिरुञ्जोलै मलैयैयुम् तिरुप्पाऱ्कडलैयुम् ऎऩ् तलैयैयुम्, तिरुमगळ् केळ्वऩाऩवऩिऩ् परमबदत्तैयुम् कुळिर्न्द तिरुवेङ्गडम् ऎऩ्गिऱ पॆरिय तिरुमलैयैयुम् ऎऩ् सरीरत्तैयुम् कडत्तऱ्करियदाय् मिगप् पॆरियदाय् आच्चर्यमाऩ प्रक्रुदियोडे सेर्न्दु पडैक्कप्पट्ट ऎऩ् आत्मावैयुम् मऩस्सैयुम् वाक्कैयुम् सॆयल्गळैयुम् ऒरु क्षणत्तिल् ऒरु सिऱु पगुदियुम् पिरियामल् इरुक्किऱाऩ्। ऎऩ्ऩैप् पॆऱुवदऱ्काग कालत्तुक्कु उट्पट्ट ऎल्ला पॊरुळ्गळुक्कुम् कारणऩाऩ ऒरुवऩायिरुक्किऱाऩे!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ गुडिगळ मेलॆ अवनिगिरुव आसॆयन्नु नन्न अंगगळ मूलक व्यक्तपडिसुत्तानॆ. तिरुमलैनन्नु मॊदलुगॊंडु. अवनु नन्नन्नु बिट्टु ऒंदु निमिषवू अगललार. ऎंतह अद्भुतवाद स्थिति इदु.”  
+  
+**तिरुमालिरुञ्जोलै मलैये तिरुप्पाऱ्कडले ऎन्‍तलैये,  
+तिरुमाल् वैकुन्दमे तण् तिरुवेंङ्गडमे ऎनदुडले,  
+अरु मामयत्तॆनदुयिरे मनमे वाक्के करुममे,  
+ऒरुमानॊडियुम् पिरियान् ऎन्नूऴिमुदल्वनॊरुवने ॥**  
+  
+ऎंपॆरुमानरु ऎल्लदक्कू कारणकर्तरागिरुवरु. अवुगळु कालद अधीनदल्लिरुवुदु. नन्नन्नु हॊंदलु अवरु ऒंदु घळिगॆयू तिरुमालिरुंचोलै बॆट्टवु , तिरुप्पार्कडल् ,नन्न तलॆयु , अदरिंद अगललाररु. अदु परमपदम् अल्लि अवरु श्रीयःपतियागि , श्रियासार्दम् नल्लि हेळिरुव हागॆ शाश्वतवागि नॆलॆसिद्दारॆ. उत्तेजकवाद , पॆरिय तिरुमलै , नन्न देहवु, अल्लि नन्न आत्मवु कैगॆटुकद श्रेष्ठवाद अद्भुतवाद प्रकृतियॊंदिगॆ, नन्न मनस्सु , नन्न मातुगळु मत्तु नन्न क्रियॆयु मिलनवागिदॆ. ऎंतह विशिष्ठवादवनु अवनु. प्रतियॊंदु वाक्यद अंत्यदल्लिरुव ‘ए’ कारम् अवनिगॆ नन्न प्रतियॊंदु संगतियू ऎंतह प्रियवागिदॆ ऎंदु सूचिसुत्तदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “तिरुमलतो मॊदलु पॆट्टि मिगिलिन देवालयाल पट्ल उन्न कोरिकलन्नी ना अवयवाल वैपु भगवानुडिचे चूपिंचबडुतुन्नायि, ऒक्क क्षणं कूडा ना नुंडि वेरु कावडं लेदु; ऎंतटि अद्भुतमैन स्थिति इदि!”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+तिरुमालिरुंजोलै मलैये तिरुप्पाऱ्कडले ऎन्‌ तलैये  
+तिरुमाल्‌ वैगुंदमे  तण्‌ तिरुवेंगडमे ऎनदुडले  
+अरुमा मायत्तॆनदुयिरे मनमे वाक्के करुममे  
+ऒरुमा नॊडियुं पिरियान्‌ ऎन्‌ ऊळि मुदल्वन्‌ ऒरुवने
+
+कालमुचेत नियंत्रिंचबडे अन्नि तत्वालकु कारणभूतुडैन भगवानुडु, नन्नु पॊंदालने कारणंतो, तिरुमालिरुंजोलै कॊंड, क्षीरसागरमु, ना शिरस्सु,   “श्रियासार्धं” अनि चॆप्पिनट्लुगा श्रियः पतिगा निवसिस्तुन्न परमपदमु,   उत्तेजिंपजेसे पॆरिय तिरुमल, ना देहमु, ना आत्म, अद्भुतमैन प्रकृति, ना मनस्सु, वाक्कु, क्रियलनु ऒक्क अणु क्षणमु कूडा विडुवडंलेदु. ऎंतटि वैशिस्ट्यं कलवाडु अतडु!  ‘ए कारमुलु’ (चिवरिकि ‘ए’ उन्न पॊडवैन अक्षरालु), गणननु सूचिस्तायि. लेदा प्रति दानिनी अतडु ऎंतगा इष्टपडुतुन्नाडो सूचिस्तुंदि.
+</details>
 </details>
 </details>

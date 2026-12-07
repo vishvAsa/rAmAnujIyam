@@ -1,7 +1,6 @@
 +++
 title = "११ सेर्त्तडत् तॆऩ् कुरु कूर्च् चडगोबऩ् सॊल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१२ - ११</summary>
 
 सेर्त्तडत् तॆऩ् कुरु कूर्च् चडगोबऩ् सॊल्  
@@ -25,7 +24,7 @@ composed a thousand pāsurams
 and these are ten wonderful pāsurams among those.  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 समीप-स्थ-तटाक-श्री-  
 कुरुका-शठ-जित्-कृतौ ।  
@@ -35,10 +34,9 @@ and these are ten wonderful pāsurams among those.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-रम्ये तटाकभूयिष्ठे कुरुकानगरे प्रभोः । शठकोपस्य दिव्योतिसाहस्रे दशकं त्विदम् ||  
-"  
-प्रथमेशतकम् ।  
-अथ प्रथमशतके
+[[रवॆ|रम्ये]] तटाक-भूयिष्ठे कुरुका-नगरे प्रभोः ।  
+[[कठ कोपस्य दिवोक्ति|शठकोपस्य दिव्योक्ति-]]  
+साहस्रे दशकं त्व् इदम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -164,7 +162,7 @@ _(संसारिणोप्यनुजिक्३रुक्षुरस
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:11. This decade is for the goodness and the well being of the ātma**
 
@@ -257,19 +255,154 @@ The Saint Maṇavāḷamāmuni through his Tiruvāymoḻi Nūṟṟantāti prais
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। श्री पूर्णवाद, तडॆ - तराकगळुळ्ळ र्तॆ-रम्यवाद, कुरु कूर-कुरुकुरिगॆ स्वामियाद शरर्प-श्रीशारिमुनिवररु शो८ हेळिद, २० – रार्थनॆगळुळ्ळ, आयिरतु-सहस्र पद्यमालॆयल्लि इप्पत्तु ई दरकत्र, ओ चॆन्नागि (प्रपत्तिपरवागि निरूपिसल्पट्टितु. (2-12-31!)-- 
-रवॆ तटाकभूयिष्टॆ कुरुकानगरे प्रभो ।
+(११) शे‌र्डकरु कर्‌ चडकॆ र्पशोल्,  
+तीर' तॊडैयायिरत ओल्ल निप्प ॥
 
-ता॥ रमणियवाद तपाकपरिपर्णवागियू इरुव कुरुका पुरिगॆ निर्वाहकराद श्री शारिदनिगॆ दिव्यगाधा सहस्त्रदॊळु ई दश कवु (प्रपत्तिनिषरुवागि) रचिसल्पट्टितु 
-24 
-प्रथम शतक. 
-(--) 
-संसारिणो नजि कुरन दयाळरारेतर सुर्भरुचि सिरर्स्म । तागर्नहरिभक्ति सुधां बाना मुद्दिन गदिनेश र्मुतीये 
-(3-3) 
-स्वामि, स्थिरास्ति ऎलरु निस्वात्मविद्याभा - तावृक्षर्वानुकॊलाक्ष्यवननदित राज्य वैषम्य पात् । सर्वतापराततु भविभवत ना मानसा 
-भाव 
-त चूनॆचत्यागद यनत सार्वयोव ॥ 
-द्वितीयदशकद सारांश, 
-ई ऎरडनॆयदशकदल्लि संसारिचेतनरन्नु कुरितु-इतर पुरुषार्थ गळन्नु बिट्टु परमपुरुषार्थवन्ने हॊन्दलु श्री भगवच्चरणगळल्लि प्रसक्तियन्नु माडिरि-ऎन्दु उपदेशिसिरुत्तारॆ,
+**ता॥** [[रमणियवाद तपाकपरिपर्णवागियू|रमणीयवाद तटाक-परिपूर्णवागियू]] इरुव कुरुकापुरिगॆ निर्वाहकराद [[श्री शारिदनिगॆ|श्री-शठारि-मुनिगॆ]] [[दिव्यगाधा सहस्त्रदॊळु|दिव्य-गाथा-सहस्रदॊळु]] ई दशकवु ([[प्रपत्तिनिषरुवागि|प्रपत्ति-विषयवागि]]) रचिसल्पट्टितु.
+
+[[P24]]
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, nammAzhwAr says that these 10 pAsurams are told by him after analysing the 1000 pAsurams in thiruvAimozhi which reveal the auspicious qualities of bhagavAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to piLLAn‘s introduction
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+- In the first pAsuram, nammAzhwAr said that one should agree to submit oneself unto emperumAn after giving up attachments to other aspects.
+- In the second pAsuram, nammAzhwAr said that after understanding the defects of other (worldly) aspects, one can easily give them up.
+- In the third pAsuram, nammAzhwAr highlighted the nature of what is to be given up briefly.
+- In the fourth pAsuram, nammAzhwAr highlighted the glories of emperumAn who is to be pursued.
+- In the fifth pAsuram, nammAzhwAr highlighted the remedy for the internal hurdle which can occur while pursuing emperumAn.
+- In the sixth pAsuram, nammAzhwAr explained that emperumAn naturally likes to mix with others.
+- In the seventh pAsuram, nammAzhwAr said that once we have true knowledge about the relationship with emperumAn, one can easily bond with him.
+- In the eighth pAsuram, nammAzhwAr explained that we need not seek out for separate tools to pursue him and we can simply use our body and senses which are given to us by him.
+- In the ninth pAsuram, nammAzhwAr explained that by engaging body and senses for him, the hurdles for devotion towards him will vanish.
+- In the tenth pAsuram, nammAzhwAr highlighted the manthram that is used to worship him.
+- In this pAsuram, he says that these have not been said without analysing; they are said after analysing the well-being of the jIvAthmA thoroughly. Alternatively, it is explained as something which is constantly meditated upon since it is for the well-being of the jIvAthmA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sEr – abundance  
+thadam – ponds (water-bodies)  
+then – beautiful  
+kurukUr – in AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – word blessed by (AzhwAr)  
+sIr – words/phrases which have nice form and meanings  
+thodai – poetic meter  
+Ayiraththu – in these 1000 pAsurams  
+ippaththu – this decad which instructs those who surrender  
+Orththa – well-analysed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams. It is also explained as “*Orththa ippaththai sEr*” – pursue this well-analysed decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+This decad is well-thought-out about emperumAn in these1000 pAsurams which reveal bhagavAn‘s auspicious qualities.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sErththadam* – It is explained in 3 different ways
+  - *sEr thadam* – ponds which are together
+  - Since sErththadam is followed by thenkurukUr, it is explained as an adjective to the town, i.e., beautiful thirunagari which has many ponds
+  - *sEr* is explained as a verb which indicates approach, bond with etc.
+- *thenkurukUrch chatakOpan sol* – It is the word of the most-trustworthy person (nammAzhwAr)
+- *sIrththodai Ayiram* – poetic aspects such as words, tune etc. It is also explained as pAsurams which reveal collection (*thodai*) of auspicious qualities (*sIr*).
+- *Ayiraththu Orththa ippaththE* – Among the 1000 pAsurams, the most well-wishing decad. Also, it is explained as the decad which analyses what is best for the jIvAthmA. Also, it is explained as the decad that is to be constantly meditated upon due to its revealing the best instructions for the jIvAthmA among the 1000 pAsurams.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 2nd decad.
+
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. nammAzhwAr says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
+
+*sErth thadath then kurukUrch chatakOpan sol*  
+*sIrth thodai Ayiraththu Orththa ip paththE*
+
+nammAzhwAr of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**ग्यारहवाँ पासुरम** : इस दशक की फलश्रुति करते हुये नम्माळ्वार कहते हैं कि इस तिरुवाय्मोळि के हज़ार पासुरमो में वीशेष इन दस पासुरमो के अद्भुत ज्ञान को समझना ही फल हैं।  
+
+*सेर्त् तडत् तेन् कुरुकूर्च् चटकोपन् सोल्  
+सीर्त् तोडै आयिरत्तु ओर्त्त इप् पत्ते*
+
+अति सुन्दर उपवन और तालाबों से घिरे सुन्दर आळ्वारतिरुनगरी के सेत नम्माळ्वार, कृपा कर , १००० पासुरम के भावपुर्ण अर्थो को सुन्दर छंद रुप में प्रसादित कीये है।
+
+अडियेन प्रीती रामानुज दासी
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इन्दप् पदिगम् ऎव्वळवु मुक्यमागक् कैक्कॊळ्ळत्तक्कदु ऎऩ्बदै पलमाग अरुळिच्चॆय्गिऱार्।
+
+*सेर्त् तडत् तॆऩ् कुरुगूर्च् चडगोबऩ् सॊल्*  
+*सीर्त् तॊडै आयिरत्तु ओर्त्त इप् पत्ते*
+
+सेर्न्दिरुक्कुम् तडागङ्गळैयुडैय अऴगिय तिरुनगरियिल् नम्माऴ्वार् अरुळिच्चॆय्द मुऱैयाऩ सीर्गळिऩ् (पा)मालैयैयुडैय आयिरम् पासुरङ्गळिलुम्, इत्तिरुवाय्मॊऴि उयर्न्ददाग निरूबिक्कप्पट्टऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 11:**  
+हन्नॊंदनॆय पासुरदल्लि नम्माऴ्वाररु ई हत्तु पासुरगळु इडी प्रबंधदल्लि अत्यंत प्रशंसनीय पासुरगळागिवॆ ऎंदु हेळुत्तारॆ.  
+  
+**शेर्‍‌त्तड त्तॆन् कुरुहूर् च्चडगोपन् शॊल्  
+शीर्‌त्तॊडै आयिरत्तु ओर्‌त्त इप्पत्ते ॥**  
+  
+नम्माऴ्वाररु अत्यंत हेरळवागिरुव कॊळगळिंद तुंबिद सुंदर आऴ्वार्‌तिरुनगरियल्लि आशीर्वाद सहित उच्छरिसिद ई सॊगसाद हत्तु पासुरगळन्न्नु ऒट्टु साविर पासुरगळन्नु हॊंदिद तिरुवाय्मॊऴियु ऒळगॊंडिदॆ ऎंदु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-**  मॊत्तं प्रबंधंलो ई तिरुवाय्मॊळि (पदिगं) यॊक्क अति अद्भुत स्वरूपान्नि अर्थं चेसुकोवडमे फलितं अनि नम्माळ्वार् तॆलुपुतुन्नारु.
+
+शेर्‌त्तड तॆन्कुरुगूर्‌ च्चडगोबन् शॊल्  
+शीर्‌ त्तॊडै आयिरत्तु ओर्‌त्त इप्पत्ते
+
+सुंदरमैन सरोवरालतो अलंकरिंचबडि उन्न आळ्वार्तिरुनगरि यॊक्क नम्माळ्वार्ल मनकि चक्कटि ई वेयि पाशुरमुल प्रबंध रूपमुलो अंदमैन भावार्थमुलतो ई पदिगान्नि मनकि अनुग्रहिंचिंदि.
+</details>
 </details>
 </details>

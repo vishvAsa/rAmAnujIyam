@@ -1,7 +1,6 @@
 +++
 title = "०५ नन्नलत्तोऴि मीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२५ - ०५</summary>
 
 नऩ्ऩलत् तोऴिमीर्गाळ्। नल्लवन्दणर् वेळ्विप्पुगै,  
@@ -14,7 +13,7 @@ title = "०५ नन्नलत्तोऴि मीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सुसमीचीन-सख्यः समीचीन-ब्राह्मण-याग-धूमः, [[अञ्जनसामी- चीन्यापहार्य ताकाशमाच्छादयति|अञ्जन-सामीचीन्यापहारि तद् आकाशम् आच्छादयति]] शीतल-तिरुवल्लवालि । इक्षु-समीचीन-खण्डं फलं भोग्यामृतम्, मत्-सामीचीन्यापहारि-तेजः कदा वा नेत्रे द्रक्ष्यतः ॥ ५ ॥
 </details>
@@ -34,7 +33,7 @@ When will my eyes see him?”
 ऒळ्ळॆय गुणस्वभावगळ गॆळतियरे, श्रेश्ठवैदिक ब्राह्मणर यज्ञगळ् हॊगॆयु काडिगॆय उत्तमवाद स्वभाववन्नु \(बण्णवन्नु\) स्वीकरिसि, ऎत्तरवाद आकाशवन्नु मुच्चिबिडुवन्तॆ तम्पाद तिरुवल्लवाळ् क्षेत्रदल्लि रुचिकरवाद कल्लुसक्करॆय गट्टियन्नु, हण्णन्नु, इनिदाद अमृतवन्नु, नन्न सत् स्वभाववन्नु\(सर्वस्ववन्नु\) कॊळ्ळॆहॊडॆद ज्योतियन्नु कण्णुगळु काणुवुदु अदॆन्दिगो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[साध्व्यरसख्यः|साध्व्यस् सख्यः]] ! वृत-नभसि स-ब्रह्म-विद्-याग-धूमैर्
 ऊर्ध्वं शीते ऽञ्जन-चय-[[निर्भः|निभे]] [[बल्लवाविव्यदेशे|वल्लवाळ्-दिव्य-देशे]] ।
@@ -102,13 +101,13 @@ Unlike the Mother and other elders who cannot see eye to eye with the Nāyakī, 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 अहं यथेष्टं करोमि, एतन्-नयनयोः श्रमो यथा निवर्तेत तथा दर्शन-लाभः कदेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 सुसमीचीन-सख्यः — अत्र [[सुसामोचीन्यं|सुसामीचीन्यं]] नाम — अस्यां तासां विद्यमानेन स्नेहेन, स्वकार्य-निर्वर्तनाभावः । तथा च "मातरो ऽपवादं वदेयुर् इति भयेन मन्-मार्गे युष्माकम् अनन्तर्भाव उचितः किम् ?" "वानराणां नराणां च कथम् आसीत् समागमः" (रा॰ सु॰ ३५.२) — वसिष्ठ-शिष्याणां राजपुत्राणां च [[चायमेकः|चायम् एकः]] समागमः कथमभूत्; शास्त्र-वश्याः किल गुरुकुल-वास-योग्याः । उपर््य् अस्य मूलम् आह — 'राम-सुग्रीवयोर् ऐक्यं देव्य् एवं समजायत' (रा॰ सु॰ ३५.५२) ताभ्याम् अविदितम् अस्माभिर् अप्य् अविदितम् एव संजातम् अपश्याम् । तथा हि — बाल-स्वामिना चाप-पाणिना जागरूकेण रक्षणीयाया अन्तःपुर-कार्याय दासो ऽहम् आगतः किल, एवं हि तौ संगतौ । बाल-स्वामिनो दास्ये भ्रंशस्य[^9_5_fn3] मारुतिं पुरस्कृत्य तन्तु-पूरणं[^9_5_ast] कर्तव्यं जातम् । तथा हि — स देशिको[^9_5_fn4] जातः, बाल-स्वामिनो विप्रकृष्ट-स्थित्या किल विश्लेष आवश्यको जातः । एवं समजायत [[स्वैर्यादप्यभिवृद्धमपश्याम|स्वैश्वर्याद् अप्य् अभिवृद्धम् अपश्यन्]], ऐश्वर्यं तस्य वन-गतं यथा स्यात् तथा खल्व् अपश्यत् । एवं खलु सख्यं तिष्ठति; एता अपि सख्यः किल । समीचीन-ब्राह्मण — अनन्य-प्रयोजन-ब्राह्मण । तान् अपश्यत किल, तस्या अनुरूपं विनियुञ्जते; तस्मात्, युष्माभिर् अपि तथा स्थातव्यं न किम् ? अनन्य-प्रयोजनानां ब्राह्मणानां यागेषु संजातो होम-धूमः, असारांशं परिहृत्योन्नताकाशां आच्छादयति । अतिनीला वर्धमाना धूमाः, अत्रानपायं पुण्यान्य् अनुष्ठाय संसारौष्ण्या स्पर्शं गत्वा ऽप्सरोभिर् अनुभवतां वैमानिकानां मिथो मुख-दर्शनं यथा न स्यात् तथा ऽऽच्छादयन्ति । मिथो ऽन्यो ऽन्यं मुखावलोकन-प्रतिरोधस् तद्-भूमि-स्थानां स्वभाव इव भोः । तेषां धूम्रता तादृशी । शीतल-तिरुवल्लवालि इक्षु-समीचीन-खण्डम् — "अमुक-पर्वत-खण्डः" इतीव । इक्षोर् असारांश-रहित-खण्डम् । फलम् — तत्-पर्यन्तावलोकनानपेक्षं पक्वं फलम् । भोग्यामृतम् — शरीरं दृढ-लोह-बन्धं कृत्वा दातुं शक्तम् । भोक्तृत्व-शक्ति-प्रदम् इति यावत् । भोग्यामृतम् — देवानां क्षार-रसाद् [[विलक्ष-|विलक्षणम्]] आत्मोज्जीवन-करण-समर्थम् । मत्-सामीचीन्यापहारि-तेजः — मम सर्वस्वम् अपहृत्य, तेनोज्ज्वलतया स्थितम् । मल्-लेखन-कृत्-सौन्दर्य-वन्तम् इति वा । अस्य सर्वस्वापहारः कृतः स्व-लाभ इति यथा स्व-विग्रहे भासेत तथा स्थितम् । कदा वा नेत्रे द्रक्ष्यतः — "अहं कथमपि स्याम्, प्रजाया जीवनम् अस्त्वि" ति वदन्त इव मम नेत्रयोर् श्रमो निवर्तेत कदेत्याह । [[किरीटिन करणवान्|किरीटिनं कृतवान्]] किल । इन्द्रियाणि स्वयम् अपपि प्रत्येकं चेतन-समाधिना [[परिश्राम्यति|परिश्राम्यन्ति]] किल । "[[गात्रैः शोकाभिकषितैः|गात्रैः शोकाभिकर्षितैः]] संस्पृशेयम्[^9_5_fn5]" प्रजासु जीवनं प्राप्तासु क्षुधा-निवृत्तिर् अभिमानिनां किल ॥ ५ ॥
 
@@ -120,7 +119,7 @@ Unlike the Mother and other elders who cannot see eye to eye with the Nāyakī, 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मैं, अपनी इच्छानुसार करूँगी; इन नेत्रों की प्यास बुझाने वाला शुभदर्शन, कब
 मिलेगा ? यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
@@ -177,5 +176,92 @@ Unlike the Mother and other elders who cannot see eye to eye with the Nāyakī, 
 प्र नन्नल-ननगॆ ननगिन्त प्रियतमराद तो मा‌काळ्- सखियरे, नल्ल-अतन भक्तियुळ्ळ, अन्सणर्-वैदिकर, वेप्पकै- अग्नि होत्रादि करगळ धूमवु, मैनलम' कॊट्टु-काडिगॆयन्तॆ कप्पु बण्णवन्नु धरिसि, उयर्-उन्नतवाद, विण् - आकाशवन्नु, मत्तु कुम्-मरॆसुव, तण्-शीतळवाद, तिरुवल्लवा-श्री संवृद्धिपुरदल्लि, कन्नल् अम् कट्टि तन्नै-कब्बिन ऒळ्ळॆ घनरसदन्तॆ इरुववनन्नु, कनिक्कि-पक्वफलदन्तॆ मधुरवागिरुववनन्नु, इ९ अमुदम् तन्नॆ - भोग्यवाद अमृतस्वरूपनन्नु, ऎ नलम कॊळ् - नन्न आत्मगुण रूपगुणयुक्तवाद, शुड-दिव्य तेजोरूपनन्नु, कण्कळ्(नन्न) कण्णुगळु, काण्णदु-काणुवुदु, ऎनुकॊल् -यावागलो ?
 
 ता!! नन्न प्रियसखियरे । वैदिकर अग्नि होत्रादिकरगळ धूम दिन्द भरितवागि कप्पागिरुव आकाशवन्नु मरॆसुवन्तॆ इरुव श्री संवृद्धिपुरदल्लि इक्षुरसघनदन्तॆ मधुरवागि अमृतप्रायनाद दिव्य तेजोनिधियाद नन्न स्वामियन्नु नानु काणुवुदु ऎन्दिगो ? (६) कादॆनुकॊलो विद्यॆर्ये कनिवाय मडवीर् पाणकुरल् मण्णिनोडु पशुमलुमाकि यॆण्णु म, शेण्‌नैयो मर ह्यानल् तिरुवल्लवाणि, माण्‌कुरळ् कोलप्पिर्रा मलर्‌त्तामक्कॆ प्रादळे
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki says “Whatever I may be doing, when will my eyes see emperumAn to have their fatigue removed?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “When will our eyes see the infinitely enjoyable emperumAn who is in thiruvallavAzh where the best among the vaidhikas (followers of vEdham) are engaged in agnihOthra (fire sacrifice), the smoke from which is covering the sky?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nannalam –  more caring towards me than myself  
+thOzhimIrgAL – Oh friends!  
+nalla – being exclusively devoted without any expectations and greatly attached \[to emperumAn\]  
+andhaNar – vaidhika (follower of vEdham)  
+vELvi – karmas (rituals) such as agnihOthram etc which are part of worshipping bhagavAn  
+pugai – smoke  
+mai – dark pigment  
+nalam – good colour  
+koNdu – taking  
+uyar – rise  
+viN – sky  
+maRaikkum – covers and makes it appear dark, providing shade  
+thaN – cool  
+thiruvallavAzh – residing in thiruvallavAzh  
+kannal – sugarcane  
+am – without pulp  
+katti thannai – like a block \[of sugar\] which is sweet inside and outside  
+kaniyai – sweet like a ripened fruit which is to be enjoyed immediately  
+in – on top of that sweetness  
+amudham thannai – being the nectar which gives back the lost life
+
+(while he was together with me)  
+en – my  
+nalam – qualities of AthmA (self) and rUpam (form)  
+koL – consumed \[enjoyed\]  
+sudarai – one who is having a form which acquired radiance due to that  
+kaNgaL – my eyes which are suffering more than me  
+kANbadhu – enjoy to its full satisfaction  
+enRu kol – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friends who are more caring towards me than myself! In thiruvallavAzh, vaidhikas who are exclusively devoted without any expectations and greatly attached \[to emperumAn\], are performing karmas (rituals) such as agnihOthram etc which are part of worshipping bhagavAn; the smoke from such rituals, taking the good colour of dark pigment rises up to the sky, covers it and makes it appear dark, providing shade and giving coolness. emperumAn is residing in such thiruvallavAzh and is like a pulpless block of sugar of the cane which is sweet inside and outside and on top of that sweetness, he is also like the nectar which gives back the lost life. When will my eyes which are suffering more than me, enjoy to their full satisfaction, such emperumAn who enjoyed the qualities of my AthmA (self) and rUpam (form)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nannalath thOzhimIrgAL* – nannalam is the care they \[friends\] have towards her. That is, not being focussed on having their own desires fulfilled. This being the case, should you all not take my side instead of fearing that the mothers will blame them. \[Questioning her friendship with her friends through an example, explaining How SrI rAma and sugrIva are helping each other\] SrI rAmAyaNam sundhara kANdam 35.2 sIthA asks hanuman “*vAnarANAm narANAm cha katham AsIth samAgama:*” – How come the monkeys who have no gurukula vAsam (formal education under a teacher) and the princes who are disciples of vaSishta are together! only those who are bound by SAsthram are qualified for formal education \[so monkeys are excluded from that\]. hanuman explains further – “*rAma sugrIvayOr aikyam thEvyEvam samajAyatha*” – SrI rAma forgot himself and us and we are now at this current situation. \[Three explanations given here\] 1) That is, they have become so close to each other that, while iLaiya perumAL (lakshmaNa) is caring for SrI rAma constantly with the bow in his hand, \[instead of him\] I was sent for this most confidential service \[of being a messenger between SrI rAma and you\]. 2) When iLaiya perumAL committed a mistake, hanuman became so confident that he helped to reunite sIthA with SrI rAma. \[Did iLaiya perumAL commit a mistake?\] It was because of his leaving sIthA alone, they ended up getting separated from each other. 3) “*Evam samajAyatha”* – They were trying to increase each others wealth. SrI rAma ensured that sugrIva became the ruler of the forest. Such was their friendship; so too are \[her\] friends.
+- *nalla andhaNar* – brAhmaNas who are ananyaprayOjanars (who have no ulterior motives except kainkaryam); only these brAhamaNas can serve matching emperumAn‘s greatness; this being the case, should you (friends) also be not like them? The smoke from the yAgams of the ananyaprayOjana brAhmaNas, leaving behind the residue, reaches up to the sky and covers it. The rising dark smoke reaches up and covers the sky and does not let those who accumulated virtuous deeds and ended up in the sky in celestial vehicles, to see and enjoy each other’s face. It appears that the residents of that abode are having the quality of not letting couples enjoy each other’s face. This is how they cause smoke \[also can be said as their jealousy\].
+- *thaN thiruvallavAzh kannal katti thannai* – The block of sugar cane without any residue as said in “a block of this hill”.
+- *kaniyai* – Already ripened instead of having to wait for it to ripe.
+- *in amudham thannai* – That which is capable of building up the body. That is, giving strength to enjoy.
+- *in amudham* – Unlike the salt water \[nectar\] consumed by dhEvas, this is a nectar which can uplift the soul.
+- *en nalam koL sudarai* – One who fully captured me and is radiant due to that.  Also explained as – one who is having the beauty which captivated me to be his servant. He is having a form which reveals that it was his gain to fully capture AzhwAr.
+- *enRu kol kaNgaL kANbadhuvE* – As a mother would say “Let me suffer anyway, let my child live”, AzhwAr is saying “when will my eyes be relieved of their suffering?”. AzhwAr is the one who had his faculties fully desiring to enjoy emperumAn in thiruvAimozhi 3.8 “*mudhiyAnE*“. Both his senses and himself will long for emperumAn. SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiS SOkAbhikarSitha: samspruSEyam*” (I should be blessed to touch SrI rAma with my weakened limbs). When children live, those who are dear to them will be relieved \[similarly, if AzhwAr‘s eyes enjoy emperumAn, that will relieve AzhwAr from stress too\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ कुलमुदलडुं तीविनैक्कॊडुवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६१ - ०९</summary>
 
 कुलमुदलडुं तीविनैक्कॊडुवन् कुळियिनिल्वीळ्कुं ऐवरै  
@@ -14,7 +13,7 @@ title = "०९ कुलमुदलडुं तीविनैक्कॊड
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[कुलभूलनाशकदुष्कर्मघोरे|कुलमूल-नाशक-दुष्कर्म-घोरे]] [[प्रबलावडे|प्रबलावटे]] पातयतां पञ्चानाम्, बल-मूल-नाशकं वरम् एव [[दत्त्वाऽनुगृहाण|दत्त्वा ऽनुगृहाण]] । भू-प्रभृतिष्व् अन्येषु सर्व-लोकेषु [[स्थाव- राञ्जङ्गमान्|स्थावरान् जङ्गमान्]] पदार्थान्, नाना प्रथमं [[सृष्टवन्मत्कृष्ण|सृष्टवान् मत्-कृष्ण]] [[मत्परंज्योतिः|मत्-परञ्ज्योतिः]] ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ that can destroy everyone in a family.
 हिसि नीडबेकु. “यार वंशदल्लू (कुलदल्लू) हिन्दॆन्दो यारोमाडिद पापम अवरॊन्दिगॆ मुगियु मदिल्ल. अदरफलवन्नु आ वंशद मुन्दिन ऎष्टो तलॆमारिनवरू अनुभविसुत्तारॆ. अन्थद्दरल्लि, आ कुलद पूर्वजरन्ने विषयसुखगळॆम्ब आळवाद हळ्ळदल्लि बीळिसिद्दन्थम बलवाद ई ऐदू इन्द्रि यगळु. हागॆ क्रूरवागि तळ्ळि हिंसिसुवन्थवू कूड, इमगळन्नु मूलबेरॊडनॆ नाश माडुव सामर्थ्यमळ्ळ निन्न अनुग्रहवन्ने वरवागि बेडुत्तेनॆ.” ऎन्नुत्तारॆ आऴ्वाररु. अवरु हीगॆ बेडुमदु यारन्नु? भूमियन्नु मॊदल्गॊण्डु, ऎल्ला लोकगळन्नू, ऎल्ला स्थावर, जङ्गम, (अचल हागू चलिसुव) ऎल्ला वस्तुगळन्नू, तन्न सङ्कल्पदिन्दले सृष्टिसिदवनन्नु हागू प्रळयकालदल्लि अमगळन्नॆल्ला तन्नहॊट्टॆयॊळगॆ इट्टुकॊण्डु जगत्ते इल्लदन्तॆ माडुवव नन्नु सृष्टिकर्तनू, लयकर्तनू आद आ भगवन्तनन्नु, अन्थ सर्वशक्तनिगॆ आऴ्वाररन्नु हिंसिसुत्ति रुव ई पञ्चेन्द्रियगळन्नू अळिसुमदु असाध्यवे? अदक्के अवनल्लि आऴ्वारर ई प्रार्थनॆ. आ इन्द्रियगळु माडिसुव कर्मगळन्नु अळिसुमदु? सह. नन्न कृष्णा\! ऎन्नुत्तारॆ आऴ्वाररु. कृष्णावतारदल्लि अवनिगॆ शत्रुगळुहॆच्चु. अवरन्नॆल्ला निग्रहि सिदवनिगॆ, ई इन्द्रियगळन्नु अडगिसुमदु असाध्यवे ऎम्बुदे आऴ्वारर भावनॆ. ऎन् परंशुडरे ऎन्नुत्तारॆ आऴ्वाररु प्रीतियिन्द. परञ्ज्योतिये ऎन्दु करॆयुत्तारॆ. पापगळिरुमदु कत्तलिरुवॆडॆये परञ्ज्योति स्वरूपनाद भगवन्तनिरुवॆडॆयल्लि कत्तलिगॆल्लि अव काश? पापगळिगॆल्ल जाग? इदे आऴ्वारर सन्देश.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आ-मूलात् कुल-हृत्-खराघ-द-महा-गर्ते क्षिपत्-पञ्चक-
 स्थैर्य-ध्वंसम् अभीष्टम् एव नियतं [[दत्वा|दत्त्वा]] दयेथा इतः ।
@@ -83,13 +82,13 @@ The senses five, breeding sins which would the entire clan uproot.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 विषयेष्व् आत्मानं पातयन्तीन्द्रियाणि मम बाधाया निवर्तन्तां तथा कर्तव्यम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 कुलमूलेत्यादि - एकेन कृतं पापं [[तन्मात्रे|तत्-मात्रे]] न पर्यवस्येत् कुलं सर्वं समूलं [[नाशयेत्ता- दृशानि|नाशयेत् तादृशानि]] पापानि उत्पादयितुं समर्थे, घोरे - अनुभवाविनाश्ये, [[प्रबलावडे|प्रबलावटे]] - बलवति [[पादाकर्षण- स्यायोग्ये|पादाकर्षणस्यायोग्ये]], [[शब्दादिविषयरूपेऽवटे|शब्दादि-विषय-रूपे ऽवटे]], [[जात्येकवचनं|जात्य्-एकवचनं]], तादृशावटेषु, [[पातयतामिन्द्रियाणाम्|पातयताम् इन्द्रियाणाम्]] ।  
 
@@ -103,7 +102,7 @@ The senses five, breeding sins which would the entire clan uproot.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! विषय की ओर आत्मा को खींचने वाली इन्द्रियाँ, मुझे बाधा देना छोड़ दें- ऐसी कृपा कीजिये, यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा
 
@@ -169,5 +168,90 @@ e
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The sins committed by the sense-buried affect generations, back and forth, c.f. Hanumān’s advice to Rāvaṇa, that one of the latter’s calibre and wisdom should desist from committing sins which shall destroy the entire race. The Āḻvār wants the Lord to dower on him the strength which will make him tougher than this tough fountain-source of all sins, so as to demolish it effectively.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “Mercifully see that I am not tormented by the senses which lead me to sins which will destroy me along with others who are related to me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nilam – earth  
+mudhal – starting with  
+ini – further  
+evvulagukkum – for all worlds  
+niRpana selvana ena – immovable and movable  
+poruL – objects  
+pala – many  
+mudhal – in the beginning  
+padaiththAy – being the creator  
+en kaNNA – manifesting simplicity of appearing as krishNa (for the protection of the world) to me  
+en – being enjoyable to me  
+param sudarE – oh one who is having infinitely radiant form!  
+kulam – clan  
+mudhal – with the primary ancestor  
+adum – capable of destroying fully  
+thI – burning  
+vinai – nurturing sins  
+kodu – cruel  
+van – strong sensual pleasures
+
+(unable to get out)  
+kuzhiyinil – deep pit  
+vIzhkkum – able to push  
+aivarai – five senses  
+vala mudhal – with the evil inclination which is the cause for one’s strength  
+kedukkum – finishing  
+valamE – strength only  
+thandhu aruL kaNdAy – kindly bestow
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn created all worlds starting with the earth, and many immovable and movable objects in those world in the beginning; oh one who is manifesting simplicity of appearing as krishNa to me, who is enjoyable by me and who is having infinitely radiant form! The five senses are capable of pushing one into the deep pit of strong sensual pleasures which are having the cruelty of burning sins which will destroy one along with his whole clan starting with the primary ancestor; you should kindly bestow the strength to finish those senses along with the evil inclination which is the cause for one’s strength \[for such sins\]. Here valam indicates his mercy which is very strong.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kula mudhal* … – Nurturing sins which not only cause harm to self but also to the whole clan, being cruel where there is no end to the experience, being a very strong pit – the senses which are strong, and which will push us into the pit of worldly pleasures from which it is impossible to come out. mAlyavAn advised rAvaNa in SrI rAmAyaNam yudhdha kANdam “*nahi dharma virudhdhEShu bahvapAyEshu karmasu \| mUlakAdhishu sajjanthE budhdhimanthO bhavadhvidhA: \|\|*” – Wise men like you would not engage in acts which are forbidden, which are having danger which is beyond what is explained as the result, which will uproot the whole clan!
+- *valamudhal kedukkum varamE thandhu aruL kaNdAy* – You should bestow your mercy which will eliminate their strength in the early stages itself.
+
+emperumAn asks “Can I do all of that by myself?” and AzhwAr replies
+
+- *nilamudhal …* – Who assisted you when you created the universe etc? \[No one\]. Isn’t the liberation \[of souls\] the purpose of creation? Would you not want to have that purpose accomplished? You created the immovable and movable entities in the earth and other worlds in the beginning.
+- *(ini maRRum) en kaNNA, en param sudarE!* – Not only being common protector for all, you specifically incarnated as krishNa as an obedient person towards me and oh one who manifested your beautiful form to me! Oh one who let me enjoy the beautiful form which is enjoyed by all the residents of paramapadham! For you who created what was destroyed \[previously in deluge\], is it difficult to manifest your auspicious qualities to me who is already existing?
+</details>
 </details>
 </details>

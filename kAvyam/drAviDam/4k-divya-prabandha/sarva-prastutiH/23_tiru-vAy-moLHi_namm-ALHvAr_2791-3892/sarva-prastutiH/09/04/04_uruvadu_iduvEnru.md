@@ -1,7 +1,6 @@
 +++
 title = "०४ उरुवदु इदुवॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०९ - ०४</summary>
 
 उरुवदु इदुवॆन्रु उनक्काळ्पट्टुनिन्कण्  
@@ -14,7 +13,7 @@ title = "०४ उरुवदु इदुवॆन्रु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उत्कृष्टम् इदम् इति तव दास्यं लब्ध्वा त्वल्-लभ्यः को वेति मुग्धं मन्-मनः । व्याकुलं भवति दिविषद्-दानवानां सर्वदा, ज्ञातुम् अशक्य सिंह-भूत-स्वामिन् ॥ ४ ॥
 </details>
@@ -33,7 +32,7 @@ how it will come to be in your presence.
 गागिदॆ. “हे स्वामी\! नीनु प्रह्लादनिगागि नरसिंहनागि अवतारताळिदॆ. आद्दरिन्द आश्रितरिगॆ नीनु सुलभनादवनु ऎन्दु नानुतिळिदॆ. आदरॆ देवतॆगळिगू, असुररिगू नीनु इन्नू निन्नस्वरूपवन्नु व्यक्त पडिसिदवनागिद्दीयॆ. अन्दरॆ अवरु इन्नू निन्नन्नु अरियदवरागिये इद्दारॆ. निनगॆ शेषनागि दासनागिरुमदे नन्नस्वरूपक्कॆ तक्कुदादुदु ऎन्दुनिश्चयिसि, निन्न दास्यवन्नु ऒप्पिकॊण्डिद्देनॆ. आद रीग नानु निन्न दासनागिरुमदरिन्द एनन्नु पडॆयुवॆ ऎम्बुदे तिळियदागिदॆ. प्रह्लादनन्तॆ ननगॆ निन्नस्वरूपम पूर्तियागि तिळियुमदो इल्लवे देवतॆगळन्तॆ राक्षसरन्तॆ, अरियदॆये इद्दु बिडुवॆनो ऎन्दे नन्नमनस्सु गॊन्दलक्कॊळगागिदॆ” ऎन्दु आऴ्वाररु चिन्तॆगॊळगागिद्दारॆ. भग वन्तनन्नु अरियुमदु ऎल्लरिन्दलू, एकॆ देवतॆगळिन्दलू असाध्यवे. आदरॆ अवन भक्तरिगॆ अवनु सुलभवागि अर्थवागुवन्थवनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 युक्तं न्व् इदं हीति तवैत्य दास्यं
 त्वत्तस् तु लभ्यः क इवेति नित्यम् ।
@@ -88,13 +87,13 @@ My ignorant mind is indeed in a state of strife.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 त्वम् एवं किमर्थं बिभेषि ? इत्य् उक्तः, "देवादीनां दुर्ज्ञेयत्वान् ममापि दुर्ज्ञेयो भवेः किम्" इति मम मनः क्षुभ्नातीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 उत्कृष्टम् इदम् इति - श्रीमद्-दास्य-करणम् इति । तव दास्यं लब्ध्वा तव कैङ्कर्ये प्रविश्य । "स्वरूपं भगवत्-पारतन्त्र्यम्" इति ज्ञाने, श्रीमत्-प्रयोजनं[^4_4_1] कैङ्कर्यम् एव किल । त्वल्-लभ्यः को वेति - तव समीपे प्राप्यं किं वेति । स्वरूपस्य ज्ञानानन्तरं, "कैङ्कर्यम् एव श्रीमद्" इति च ज्ञानानन्तरम् "ईश्वरो ऽनन्य-प्रयोजनानाम् अन्यद् एकं दत्त्वा हाता न भवति" इति ज्ञातायम्, "त्वत्-सकाशे प्राप्यं किम् ?" इति शङ्कते, तादृश-शङ्कायां हेतुः कः ? इति चेत्, "क्रमेण कुर्मः" इति संसारे स्थितिम् एव अवशेषयेः ? उत मम त्वरां ज्ञात्वा झटिति मुखं प्रदर्शयेर् इत्य् अर्थः । मुग्धं मन्-मनो व्याकुलं भवति - "अस्मद्-अभिसन्धि-प्रकारेण फलं स्याद्" इति ज्ञानं विना वर्तमानं मम मनः क्षुभितं भवति । एवं क्षोभस्य निदानं किम् ? इति चेत्, मनसो विवेक-शून्यतैव किलात्र निदानम् । त्वं चास्य निदानम् । दिविषद् इत्यादि - देवानां दानवानां स्वामी सन् सर्वेश्वरः सन् देवानां दानवानां च सर्वदाविशेषेण ज्ञातुम् अशक्यो भूत्वा तस्यां स्थितौ एवैकस्य बालकस्य[^4_4_2] तव यथावस्थित-स्वरूपेण ज्ञातुं योग्यो ऽतिष्ठः, तत्राहं कुत्र कोटौ भवेयम् इति ज्ञानाभावः । देवासुर-विभाग-करणानन्तरम्, अर्जुनः "अहं कुत्र कोटौ भवामि" इति यथाबिभ्यत् । पश्चात् तेनास्य कृतः परिहारः कः ? इति चेत्,
 
@@ -107,7 +106,7 @@ My ignorant mind is indeed in a state of strife.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आप इस प्रकार क्यों डर रहे हो ? इस प्रश्न पर आल्वार कहते हैं कि 'देवादियों के द्वारा भी दुर्ज्ञेय आप, मेरे भी ज्ञान के परे हो जायेंगे क्या ?" इस विचार से ही मेरा मन क्षुब्ध हो रहा है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -165,5 +164,85 @@ My ignorant mind is indeed in a state of strife.
 \(i\) When one submits to the Lord’s protection, true to one’s essential nature of exclusive dependence on the Lord one has indeed to resign oneself to His good grace and benign will, without casting doubts of any kind on His dispensation. It should indeed be left to the Lord’s sweet will and discretion to deal with us in any manner He deems fit and feasible. And yet, the Āḻvār feels agitated whether the Lord would at all be pleased to bless him with eternal service unto Him in close proximity or still keep him on, in the bondage of ‘Saṃsāra’. The Āḻvār’s misery is all the more poignant, he being right in the vanguard of ‘Prapannas’, whose firm conviction it is, that the Lord is their Sole Sustainer on whom they are totally dependent. It is the exuberance of God-love, which induces such frightful misgivings in the Āḻvār, despite his firm faith in the Lord and his awareness of this *prima facie* contradiction, between conviction and conduct, only goes to augment his misery.
 
 \(ii\) When questioned by the Lord as to why he allowed himself to be haunted by such fears, the Āḻvār observes that neither he Devas nor the Asuras could comprehend His true nature and manner of dispensation and it was just possible that the Lord had put bin also on the same footing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “Seeing that you are difficult to be attained by dhEvas and asuras, my heart is becoming agitated”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(while there is same relationship)  
+vAnavar – dhEvas, celestial beings who are favourable  
+thAnavarkku – and dhAnavas, demoniac beings who are unfavourable, without any difference
+
+(in easy approachability for the devotees and supremacy)  
+enRum – always  
+aRivadhu – to know  
+ariya – being difficult  
+ari Aya – being narasimha  
+ammAnE – Oh lord!  
+idhu – this state of SEshathvam (servitude)  
+uRuvadhu – apt  
+enRu – establishing well  
+unakku –  for you (who is the recipient of such servitude)  
+Atpattu – allowing me to be a servitor  
+nin kaN – towards you (who is the lord)  
+peRuvadhu – to get the result  
+edhu kol – which one (kainkaryam matching my nature or being in this samsAra)?  
+enRu – as  
+pEdhaiyEn – ignorant me (who cannot accept that whatever you grant is apt), my  
+nenjam – heart  
+maRugal seyyum – is becoming agitated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord narasimha who is always difficult to know for dhEvas, celestial beings who are favourable and dhAnavas, demoniac beings who are unfavourable, without any difference! Establishing well that this state of SEshathvam is apt, allowing me to be a servitor for you, being an ignorant person, my heart is becoming agitated thinking “which result will I get towards you?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uRuvadhu idhu enRu* – Considering that this servitude is best.
+- *unakku Atpattu* – Engaging in service to you. If one knows “our true nature is to be subservient to bhagavAn”, the natural result is service to such bhagavAn.
+- *nin kaN peRuvadhu edhu kol enRu* – Wondering what I am going to get from you. What is the reason for AzhwAr who has full understanding about his own nature, who knows that kainkaryam (service to bhagavAn) is the best, who knows “ISvara will not give anything else \[other than kainkaryam\] for ananyaprayOjana (one who does not seek any other benefit)”, to say “what will I get from you?” ? AzhwAr is really wondering “Will emperumAn let me remain in this samsAram saying ‘I will liberate you when the time is ripe’ or will he manifest himself quickly understanding my great desire?”
+- *pEdhaiyEn nenjam maRugal seyyum* – My heart which does not have the knowledge “I will get the result that was desired by me”, became agitated.
+
+When asked “What is the reason for such agitation?” AzhwAr says “Heart’s lack of knowledge is the reason; and you (emperumAn) too are a reason”
+
+- *vAnavar …* – As said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAm*” (for the celestials and the demoniac people), being the lord for both of them, he is difficult to be known by both dhEvas and asuras, but still, in that same state, you revealed yourself to a small child (prahlAdhAzhwAn); not knowing, which group am I part of? This is similar to arjuna asking krishNa “Which group am I part of?” after krishNa explained the difference between dhEvas and asuras in SrI bhagavath gIthA. What was the remedy  given by emperumAn for this? He manifested his saulabhyam (easy approachability). emperumAn says – as you say that I am easily approachable for my devotees, and if you are in that group of devotees, is it not clear that you can easily attain me?
+</details>
 </details>
 </details>

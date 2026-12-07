@@ -1,7 +1,6 @@
 +++
 title = "११ ऊळिदोरूळि उरुमम्पेरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८५ - ११</summary>
 
 ऊळिदोरूळि उरुमम्पेरुं शॆय्गैयुम्वेरवन् वैयम्काक्कुम्  
@@ -14,7 +13,7 @@ title = "११ ऊळिदोरूळि उरुमम्पेरुम्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रतिकल्पं रूपाणि नामानि कृत्यानि च विभिन्नानि यस्य तं भूमि-रक्षकम्, सागर-जल-वर्णम् अच्युतम् आभरण-कुरुकापुरी-शठकोपेन प्रणीते । अनुपमान्ताद्य्-एक-सहस्रे [[ऽन्तर्गतेनंतेन|ऽन्तर्गतेनैतेन]] [[तिरुप्पेरंस्थल|तिरुप्पेरै-स्थल]]-विषय-दशकेन, सुदर्शन-सुन्दर-हस्तं स्तोतुं शक्तास् ते [[दास्यविषषे|दास्य-विषये]] निमज्जेयुः ॥ ११ ॥
 </details>
@@ -37,7 +36,7 @@ they will become his slaves.
 इदु ई हत्तु पद्यगळ फलश्रुति. ऒन्दॊन्दु कल्पदल्लू ऒन्दॊन्दु रूपदल्लि अवतरिसिदवने तिरुप्पेरैनगरदल्लि नॆलॆसिद्दानॆ ऎन्नुत्तारॆ आऴ्वाररु. अवनिगॆ ऒन्दॊन्दु अवतारदल्लू ऒन्दॊं दु श्रीनाम. ऒन्दॊन्दुबारियू बेरॆबेरॆ लीलॆगळन्नु माडुव अद्भुतवाद शक्ति उळ्ळवनु. ऎल्ला लोकगळन्नू रक्षिसुत्तिरुव समुद्रदबण्णदवनू आद तिरुप्पेरैनगरद स्वामियमेलॆ तिरुक्कुरु हूर् नल्लिरुव शटगोपन् ऎम्बुवनु रचिसिद साविरदल्लि हत्ताद ईपद्यगळन्नु हाडि, सोत्र माडुवशक्ति इल्लदवरु सुदर्शनचक्रवन्नु धरिसिरुववन सेवॆमाडि, आ चक्रदन्तॆये शक्तिशालिगळा गुत्तारॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कल्पे कल्पे विभिन्नं दधतम् अपि वपुर् नाम-कर्माच्युतं क्ष्मां
 रक्षन्तं वार्द्धिकाभं प्रति शुभ-कुरुकेट्-श्री-शठारि-प्रणीते ।
@@ -96,13 +95,13 @@ Will in His eternal service be blessed to remain.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्तवन्तो [[भगवत्कैर्ये|भगवत्-कैङ्कर्ये]] अतीवावगाहेरन्न् इति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 प्रतिकल्पम् इत्यादि - - [[आश्रितरक्षणार्थ|आश्रित-रक्षणार्थं]] प्रतिकल्पं, श्री-विग्रहाञ् श्री-नामानि चेष्टितानि च विलक्षणानि स्वीकुर्यात् सः । अस्य प्रयोजनं किम् ? इति चेत्, [[मूमिरक्षकम्|भूमि-रक्षकम्]] - जगद्-रक्षणार्थम् । प्रतिकल्पम् इत्यादि - तथा न रक्षेच् चेद् एवम् विश्वास-कृतो न स्युर् अयम् "रक्षकः" इति । सागर-जल-वर्णम् - अरक्षित्वा पातयेद् अपि हातुम् अशक्यो विग्रहः । विभेदमन्तरा तत्रत्यानां दर्शनस्य विषयी-[[क्रियमाणोऽसाधारणविग्रह|क्रियमाणो ऽसाधारण-विग्रहः]] उच्यते । अच्युतम् - तस्य विग्रहस्य कदापि नाशो नास्तीत्य् उच्यते, आश्रितान् कदापि न जह्याद् इति उच्यते वा । आभरण-कुरुकापुरी । अनुपमान्तादि - सदृश-रहितान्तादि । स्वेनान्यैश् च निवर्तयितुम् अयोग्यस्य भगवद्-विषये विद्यमानस्य व्यवसायस्याभिधानाद् अत्र दशकं सदृश-रहितं भवति । [[सदृशरहितसहस्र|सदृश-रहित-सहस्र-]][[तिरुप्पेरैस्थल|तिरुप्पेरै-स्थल]]-विषयकेणैतद्-दशकेन । सुदर्शन-सुन्दर-हस्तं स्तोतुं शक्ताः - [[एतैस्स वैरुक्तम्|एतैस् सर्वैर् उक्तम्]] - सुदर्शन-हस्तता-प्रयुक्त-[[सौन्दर्येऽयमवरुद्ध|सौन्दर्ये ऽयम् अवरुद्धः]] इति । अन्यानि सौन्दर्याण्य् एकत्र इदम् एकत्र भवति; इदं हस्तोपर्य् अनुभूय द्रष्टुं शक्यते । ते दास्य-विषये निमज्जेयुः - दास्य-वर्गे श्री-सुदर्शनवत्, अन्येन केनापि निवर्तयितुमशक्या अवगाहेरन् ॥ ११ ॥
 
@@ -110,7 +109,7 @@ Will in His eternal service be blessed to remain.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 श्रीरङ्गभर्तुरशरण्यशरण्यभाव - प्रस्तावलब्धधृतिरस्य गतौ स भूयः । स्वस्मिन् हितप्रियपरेतर निविशेषमासीदवार्य बहुलाभिरुचिस्तृतीये
@@ -126,7 +125,7 @@ Will in His eternal service be blessed to remain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले जन, भगवान् के कैकर्य में अतिशय प्रीतियुक्त होंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -204,5 +203,91 @@ g
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The end-stanza brings out that those well-versed in these ten songs, will be blessed with the great good fortune of rendering eternal service unto the Lord, like unto His discus, ever alert and dutiful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will be immersed in servitude”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Uzhi Uzhi thORu – every kalpa (a day of brahmA)  
+pErum uruvum seygaiyum – activities relating to name and form  
+vERavan – being the origin  
+vaiyam – universe  
+kAkkum – being the protector  
+Azhi nIr – greenish colour like that of the ocean water  
+vaNNanai – being the one who has distinguished form  
+achchudhanai – achyutha, who never abandons those who are to be protected  
+aNi – as an ornament for the universe  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sonna – mercifully spoke  
+kEzh – match  
+il – not having  
+Or andhAdhi AyiraththuL – the thousand distinguished pAsurams in the form of andhAdhi (having connection between the ending of one pAsuram and the beginning of the next pAsuram)  
+thiruppEreyil – thenthiruppEreyil  
+mEya – for  
+ivai paththum – this decad  
+koNdu – having  
+Azhi am kaiyanai – sarvESvara who has beautiful chakra in his hands  
+Eththa – praise  
+vallAr avar – experts  
+adimaith thiRaththu – in activities related to servitude \[towards him\]  
+AzhiyArE – immersed in.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+achyutha, who never abandons those who are to be protected, is the origin for all activities relating to name and form during every kalpa; he is the protector of the universe and has a distinguished form with greenish colour like that of the ocean water; nammAzhwAr, the controller of AzhwArthirunagari, an ornament for the universe, mercifully spoke the matchless, distinguished thousand pAsurams in the form of andhAdhi; among these, this decad is for thenthiruppEreyil; those who are experts in praising sarvESvara who has beautiful chakra in his hands, with this decad, will be immersed in activities related to servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Uzhi* … – In every kalpa, for the protection of his followers, emperumAn assumes variety of divine forms, divine names and activities.
+
+What is the result of it?
+
+- *vaiyam kAkkum* – To protect the universe. \[It can be understood that the explanation for this point is in the previous point. i.e. protecting the universe means protecting his followers in the universe\]
+- *UzhithORu Uzhi …* – Unless he protects the universe like this, nobody will consider him as rakshaka (protector).
+- *Azhi nIr vaNNanai* – Even if he does not protect and engages in torture, he is so beautiful that one cannot leave him. Here AzhwAr is talking about emperumAn having a distinguished form in paramapadham to be worshipped by the residents of paramapadham constantly.
+- *achchudhanai* – Indicating that his form is imperishable; also indicates that he does not abandon those who surrender unto him.
+- *aNi kurugUr* – AzhwArthirunagari which is an ornament.
+- *kEzhil andhAdhi* – Matchless andhAdhi \[antha + Adhi – a type of poem where last word/letter of one pAsuram is connected with the first word/letter of the next pAsuram\]. This decad is matchless since it reveals AzhwAr‘s great faith in bhagavath vishayam where he could not be withdrawn by either self or others. Also explained as – with this decad which is meant for thiruppEreyil among the matchless thousand pAsurams.
+- *Azhi am kaiyanai Eththa vallAr* – With all of these, it is explained how he became captivated by his beautiful hand and divine chakra combination. While all other beauty is one level, this beauty is on a different \[higher\] level. It can be seen and enjoyed on \[his\] hand \[visibly\].
+- *avar adimaith thiRaththu AzhiyArE* – Implies that they will have the nature of divine chakra while engaging in service \[will serve based on emperumAn‘s will\]; also implies – they will become so immersed in servitude that no one can withdraw them from that.
+</details>
 </details>
 </details>

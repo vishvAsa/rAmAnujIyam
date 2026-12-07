@@ -1,7 +1,6 @@
 +++
 title = "०९ कॊळ्गिन्रकोळिरुळै च्चुगिन्र्दिट्टकॊळुंशुरुळिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२७ - ०९</summary>
 
 कॊळ्गिन्रकोळिरुळै च्चुगिन्र्दिट्टकॊळुंशुरुळिन्  
@@ -14,7 +13,7 @@ title = "०९ कॊळ्गिन्रकोळिरुळै च्चु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ग्रहीतृ-प्रबलान्धकारं विशोध्योद्धृते दीप्तमण्डले, अन्तः-प्रदेशाद् गृहीतो नील-समीचीन-तन्तु-संघातो वा [[नवं|नैवं]] मायिनः केश एव । विकस्वर-पुष्प-शीतल-तुलसी-परिमले भासमाने आगत्य मम प्राणम्, [[अपहति|अपहरति]] तत्-प्रकारं न जानीत मातरः, अधिक्षिपथ — ॥ ९ ॥
 </details>
@@ -36,7 +35,7 @@ you just stand there and scold me.”
 दे) नन्नन्नु निन्दिसुत्तिद्दीरि. ईग कृष्णन केश सौन्दर्यवन्नु वर्णिसुत्तारॆ. आऴ्वररु जगत्तिनल्लिरुव कत्तलॆय कप्पन्नॆल्ला सुत्ति उण्डॆमाडिदन्तॆ इरुमदो इदु. अथवा कृष्णनॆम्ब मयगारन सुन्दर तलॆगूदलो, अन्तू अदु नन्नमनस्सन्नु अपहरिसुत्तिदॆ. अदरल्लि मुडिदिरुव तुळसी पुष्पद तम्पाद परिमळवू, ऎल्लॆल्लू हरिडिकॊण्डु नन्न मनस्सन्नु पीडिसुत्तिदॆ. तायन्दिरे\! नन्न ई अवस्थॆयन्नु नीम अरिय लारिरि. नन्नन्नु सुम्मने निन्दिसुत्तिद्दीरि ऎन्नुत्तारॆ. कृष्णन केश अष्टु सुन्दर. आद्दरिन्दले अवनिगॆ केशव ऎन्दू ऒन्दु हॆसरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लोक-व्यापिन्य् उदूढे तमसि परिहतासारम् [[उत्पृष्टवत्या|??]]
 मध्योत्था नील-तन्तु-प्रवर-चय इमे नो कचा अद्भुतस्य ।
@@ -86,13 +85,13 @@ And saying one thing or another, me you just chide.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 "एतदवस्थायै किलास्माकं कुसुमं सुगन्धं च [[दत्वा|दत्त्वा]] शिरसोढवान्" इति श्रीकेशपाश-सौन्दर्यम् आगत्य बाधत इत्याह —
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 ग्रहीत्रित्यादि — श्रीकेशपाश-सौन्दर्यस्यैकम् उपमानं वक्तुम् उद्यम्य तस्य साक्षात्-केवलस्योपमानत्वासम्भवात् तत्-स्वरूपं शिक्षयति । प्रलय-काले दिवारात्र-विभागम् अन्तरा सर्वत्र स्वयम् एव यथा स्यात् तथा, गृह्णाति — व्याप्तो भवति; यो व्यापन-शीलः सौन्दर्यवान् [[सौन्दर्यवान्नन्धकारः|अन्धकारः]]; अथवा, बल-शब्देन बलम् एव उच्यते, सर्व-व्याप्ति-प्रयोजकं यद् बलं तद्वान् । तत्, द्रावयित्वा तत्र
 
@@ -102,7 +101,7 @@ And saying one thing or another, me you just chide.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर के केशपाश का सौन्दर्य आकर मुझे पीड़ा पहुँचा रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -165,5 +164,90 @@ And saying one thing or another, me you just chide.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is indeed a grand poetic imagery, the comparison of the peerless beauty of the Lord’s locks. If the unwholesome part of the grim darkness, that gripped the entire universe, during the great deluge, were weeded out, the rest could be compressed into nice, dark-blue rolls, like unto cotton strands from which yarn is spun. Attempting a comparison like this unto the Lord’s lovely locks, the Saint realises that comparisons, as a rule, are much-too-feeble when it is a matter of describing the Lord’s beauty galore, defying description and he would, therefore, simply call them the locks of the wondrous Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki explains how the beauty of his divine hair which is beyond this world, is tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki explains how the matchless, divine hair of krishNa who has an amazing form, is tormenting her.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki is explaining how the beauty of his divine hair is tormenting her saying “It is for this purpose \[to torment her\] that we are decorated with flowers and fragrant substances”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koLginRa – to contain (the whole world)  
+kOL – having pride  
+iruLai – darkness  
+sugirndhitta – (to eliminate all blemishes) reformed  
+kozhum – dense  
+suruLin – collection’s
+
+(without being touched by hands)  
+uL – inside  
+koNda – (spun and) kept  
+neelam – having dark complexion  
+nal – beautiful  
+nUl thazhaikol – is it a bunch of thread?  
+anRu – it is not like that (due to krishNa’s hair being curly);  
+mAyan – krishNa who is having amazing form, his  
+kuzhal – (matchless) divine hair  
+viLginRa – blossomed  
+pU – having flower  
+thaN – having freshness  
+thuzhAy – thiruththuzhAy’s (thuLasi)  
+virai – fragrance  
+nARa – to spread  
+vandhu – come  
+en – my  
+uyirai – soul  
+kaLginRa – stealing  
+ARu – means  
+aRiyIr – you don’t know;  
+annaimIr – being the mothers  
+kazhaRA niRRIr – you are ordering me (without knowing my state)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is krishNa’s hair a bunch of beautiful thread, which is having prideful darkness to contain the whole world, which is reformed and is a dense, internal collection of such darkness kept with dark complexion? it is not like that. The divine hair of krishNa who is having an amazing form, which is having blossomed flowers and having fresh thuLasi, which is spreading its fragrance, has come to steal my heart; you don’t know the means by which it does this; being my mothers, you are ordering me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLginRa* … – Starting to give an example for his divine hair, and since the example does not match his hair, the example is getting decorated \[to make it a match\]. The darkness which consumed everything and pervaded everything, during praLayam (deluge) where there is no difference between day and night; kOL means pride, implying prideful darkness. sugirdhal means reforming it. After extracting the reformed, dense portion, and eliminating the extraneous aspect (the internal diamond-like strong dark pigment is extracted) – is this such a bunch of dark coloured thread?
+- *anRu mAyan kuzhal* – She saw his beautiful hair in her heart. Only after decorating the example, it can be compared. Still, she is saying that it is the divine hair of krishNa who has an amazing form. Will these extraneous decorations bring any comparability to his naturally divine hair?
+- *viLginRa …* – The fragrance from the blossoming, fresh and cool thuLasi is appearing to hit her face. For the beauty of his divine hair, the fragrance of the thuLasi becomes the army and is causing harm.
+- *en uyiraik kaLginRavARu aRiyIr* – kaLginRa – stealing. While you all remain happy, you will not know how it is specifically coming to me and stealing my soul. What does it mean by stealing? Taking it away without the acceptance of the soul. It is emperumAn who is stealing. The roles have reversed \[i.e. usually, AthmA claims ownership of self, which is considered as stealing of emperumAn’s property\]. One can stop if an inapt person steals, but if emperumAn who is apt \[to have our soul\] steals, there is no stopping. Once he gets a hold of the soul, he will then start talking with authentic texts to justify his act.
+- *annaimIr kazhaRA niRRirE* – You, being angry, are scolding me thinking that I am assisting in his theft. \[Instead\] Can you help me by stopping this uruveLippAdu (visualisation)? Does being my mother where you can control me, give you rights to scold me? kazhaRal – hurting by words.
+</details>
 </details>
 </details>

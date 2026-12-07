@@ -1,7 +1,6 @@
 +++
 title = "०७ मल्हुनीर् क्कण्णॊडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१५ - ०७</summary>
 
 मल्गुनीर् कण्णोडु मैयलुऱ्ऱ मऩत्तऩळाय्,  
@@ -14,7 +13,7 @@ title = "०७ मल्हुनीर् क्कण्णॊडु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[त्रवज्जलनेत्रेण|स्रवज्-जल-नेत्रेण]] [[मुन्मनस्का|उन्मनस्का]] भूत्वा, [[रात्रि|रात्रिं]] समीचीन-दिवसं च दीर्घ-व्यामोह-शालिनि [[नित्याश्येतः|तत्याजेतः]] परं "गत्वा" । विवृद्ध-सम्पत्-तच्-छयन-स्थले तिरुक्कोलूरि, नम्रीभूय [[नत्रीभूय|नम्रीभूय]] गत्वा कथं प्रविशेद् आर्ता ॥ ७ ॥
 </details>
@@ -36,7 +35,7 @@ and be able to enter his temple?”
 नीरु सुरिसुव कण्णुगळिन्दलू, अत्यन्त अतिशयआद व्यामोहद मनदवळागि, ऒळ्ळॆय हगलू रात्रियू ’सर्वेश्वर’ \(श्रीमन्नारायण\) ऎन्दु कूगि करॆदु, इन्नु होगि सौन्दर्यतुम्बिरुव अवनु पवडिसिरुव तिरुक्कोळूरिगॆन्दे सॊरगि सॊरगि नडॆदु, कृशगॊण्डु हेगॆ सेरुवळो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 बाष्पाऽऽपूर्णाक्षि-[[युग्मां|युग्मा]] भगवति च महा-मोह-युक्तात्म-चित्ता
 रात्र्यां श्लाघ्ये दिने चाश्रित-कृत-सु-महा-मोह ! हे ! इत्य् उदीर्य ।
@@ -95,13 +94,13 @@ The mother has now begun to suspect whether her daughter, weighed down by God-lo
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 अस्याः प्रकृति-मार्दवं विश्लेष-ज-शैथिल्यं चानुसन्धाय, एतत् सर्वं सदा स्याद् यदीयं तावत्-पर्यन्तं गन्तुं शक्नुयाद् इत्य् आह । वयं विस्तीर्णां [[पत्रावल१|पत्रावलीं]] वितन्महे इत्य् एतावद् एव, इयं गत्वा तावत्-पर्यन्तं प्रविशेत् किम् ?
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 स्रवज्जल-नेत्रेण [[मुद्यन्मनस्का|मुह्यन्-मनस्का]] भूत्वा — 
 
@@ -121,7 +120,7 @@ The mother has now begun to suspect whether her daughter, weighed down by God-lo
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कुमारी की सुकुमारता और विश्लेष से उत्पन्न शिथिलता का अनुसन्धान करके माँ कह रही हैं कि- पूर्व में वर्णित मेरी कल्पना तब साकार होगी, यदि यह उस क्षेत्र तक जाने में समर्थ हो ।
 + आँखों से आंसू बहाने के साथ - २ मन से भी शिथिल होकर, सुन्दर दिन-रात 'हे दीर्घव्या- मोहशालिन् प्रभो !' इस प्रकार पुकारने वाली यह कुमारी, यहाँ से निकलकर, भगवान् का शयन- स्थल, ऐश्वर्य सम्पन्न तिरुक्कोलूर दिव्यक्षेत्र की ओर प्रस्थान करें, धीरे-धीरे चलती हुई, अत्यन्त विह्वल होने से वहाँ कैसे पहुचेगी ? ॥ ७ ॥
@@ -184,5 +183,95 @@ The mother has now begun to suspect whether her daughter, weighed down by God-lo
 चलिसुत्त, नडन्नु नडॆदु, ऒशिनु- श्रानॆयागि, पोय्-होगि, शॆल्वम् मल्कि-ऐश्वर परिपूर्णनागि, अर्वकिडन्न- अवनु शयनमाडि रुव तिरुक्कोळू‌ कै-तिरुकॊळूरिगे, ऎल्लने-हेगॆ, पुकुख्ल् प्रवेशिसुवळो ।
 
 ता॥ कण्णु नीरु तुम्बिदवळागि भ्रमवश्चियागि इवळु रात्रियू हगलू अवनन्ने स्मरिसि कूगुत्त, अल्लल्लि चलिसुत्त श्राप्तियागि नडॆदु होगि, अवनु शयनमाडुव तिरुक्कोळूरिगॆ हेगॆ प्रवेशिसुवळो !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki‘s mother thinking about her daughter’s tender nature and her weakened state due to the separation from emperumAn, says “we need to think about what she will go through on entering there, only if she can reach there”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malgu – overflowing (due to separation)  
+nIr – having tears  
+kaNNodu – with the eyes  
+maiyal – confusion  
+uRRa – attained  
+manaththanaL Ay – one who is having the heart
+
+(having such uncontrollable internal and external senses, due to great attachment)  
+nan – having goodness (to speak about him)  
+allum – night  
+pagalum – day  
+nedumAl – Oh one who has great love!  
+enRu – saying that  
+azhaiththu – calling out  
+ini – further to such longing  
+olgi – contracting  
+olgi – swaying  
+nadandhu – walking  
+osindhu – weakening  
+pOy – left  
+selvam malgi – having abundance of wealth  
+avan – he  
+kidandha – resting  
+thirukkOLUrkkE – to thirukkOLUr only  
+enganE – how  
+pugum kol – will she reach there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who is having eyes with overflowing tears, confused heart, is calling out “Oh one who has great love!” during night and day which are having goodness; further to such longing, she is contracting, swaying, walking and weakening, and left for thirukkOLUr where he is resting and is having abundance of wealth; how will she reach there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *malgu nIrk kaNNodu maiyal uRRa manaththanaLAy* – While both the senses which, as said in periya thiruvandhAdhi 23 “*enREnum katkaNNARkANAdha avvuruvai nejennum ut kaNNERkANum*” (The form which cannot be seen by the external eyes, can be seen by the heart which is the internal eye), are unstable, how will she reach there? Eyes became abundantly teary; heart became confused. If both the internal vision and external vision become covered in darkness, how will she go there? Due to the tears in the eyes, she cannot see with her eyes; due to being blinded by love, she cannot see with her heart.
+- *malgu nIrk kaNNodu maiyal uRRa manaththanaLAy* – The tears identify the eyes and the confusion identifies the heart.
+- *maiyal uRRa manaththanaLAy nedumAl enRu azhaiththu* – She called out even without the help of the heart.
+- *allum nan pagalum* – Since this is the time when she calls out for bhagavAn, being engaged in his matters, she calls it good night and good day. While the worldly people are engaged in lowly sensual pleasures and call out for such pleasures, this is the time when she calls out saying “*ellAm kaNNan*” (everything is krishNa).
+- *nedumAl enRu azhaiththu* – Calling him out highlighting his great love towards her.
+- *inip pOy* – After calling him out highlighting his great love towards her, now she is going there to highlight her great love towards him. At this stage of being with eyes which don’t see and heart which is captivated \[by him\], is she going to enjoy anything else going there?
+- *selvam malgi avan kidandha thirukkOLUrkkE* – It is due to his arrogance of being very wealthy, he did not come half way across, glance at her and embrace her! If he did not have such arrogance, would he not have come all the way towards her? She is saying that he could have enjoyed her even during the journey but lost the opportunity due to his arrogance.
+- *selvam malgi avan kidandha* – As said in SrI rAmAyaNam sundhara kANdam 3.24 “*samayA bOdhitha: SrImAn …*” (SrI rAma, who was blissfully sleeping, was awakened by me), where he is very beautifully resting.
+- *avan kidandha* – She went to see his beautiful resting posture which is said in the same SlOkam “*sukasuptha:*” (blissfully sleeping); it is said in thirumAlai 23 “*kidandhadhOr kidakkai*” (beautiful resting posture).
+- *avan kidandha* – How amazing! Instead of her waiting for his arrival, he is awaiting her arrival!
+- *olgi olgi nadandhu* – It appears that she has to walk ten steps to cross distance of one sep.
+- *osindhu* – becoming weakened.
+- *olgi olgi nadandhu – osindhu – enganE pugum kol* – Walking with great difficulty, becoming weakened even being unable to walk in that manner, how will she reach there?
+- *nadandhu* *enganE pugum kol* – The mother is thinking that even if her daughter walks, she will not reach. \[Why?\] She is thinking that since her daughter walks like a swan as said in periya thirumozhi 11.2.5 “*annamennadaip pUnguzhali*” (one who gracefully walks like a swan and has beautiful hair), she will not reach there.
+</details>
 </details>
 </details>

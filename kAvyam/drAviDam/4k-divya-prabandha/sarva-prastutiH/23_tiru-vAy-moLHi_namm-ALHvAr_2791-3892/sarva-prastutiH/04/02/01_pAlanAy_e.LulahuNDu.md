@@ -1,7 +1,6 @@
 +++
 title = "०१ पालनाय् एऴुलहुण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३४ - ०१</summary>
 
 पालऩा येऴुल कुण्डु परिविऩ्ऱि,  
@@ -14,7 +13,7 @@ title = "०१ पालनाय् एऴुलहुण्डु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 बालो भूत्वा सप्त लोकान् भुक्त्वा यत्नम् विना, वट-पत्रे ऽन्न-वशम् कुर्वतः स्वामिनः ।  
 चरण-युगलोपरि समर्पित-शीतल-सुन्दर-तुलसीत्य् एव, व्यामुह्यति प्रबल-पापायाः मुग्ध-वल्ली ॥ १ ॥
@@ -38,7 +37,7 @@ What can I do to make my daughter happy?”
 अय्यो युवकळाद मगळु, हसुगूसागि एळु लोकगळन्नु कबळिसि, याव बगॆय कष्टवू इल्लदन्तॆ आलद ऎलॆय मेलॆ योगनिद्दॆयन्नु माडुत्तिरुव स्वामिय ऎरडु पादगळ मेलॆ मुडिसिद तम्पाद सॊबगिन तुलसि ऎन्तले व्यामोहगॊण्डिद्दाळॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विहार-शिशुकस् सुखं वि-निगिरन् जगत्-सप्तकं
 शुभं शयनम् एयुषो वट-दले ऽखिल-स्वामिनः ।
@@ -134,13 +133,13 @@ With no effort, reposing on a fig-leaf thin.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 वट-दल-शायिनश् चरणयोर् अर्पिताम् तुलसीम् कान्त्या सहेदानीम् एव लभेयम् इत्य् आशाम् करोतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 बालो भूत्वा - परिपाक[^2_1_1] पूर्त्य्-अनन्तरम् लोकम् उदरे ऽवस्थाप्य वट-पत्रे ऽशेत चेन् मम पुत्र्य् एताम् अवस्थाम् न प्राप्नुयात्, "सः कुत्रचिद् दशायाम् रक्षकः भवति" इति निवर्तयितुम् शक्यते । भूत्वा - "आत्मानम् मानुषम् मन्ये" (रा॰ यु॰ १२०.११) इत्य् उक्त-प्रकारेणैतद्-अवस्था-व्यतिरिक्तायाः पूर्वावस्थायाः मनस्य् अनवभासः; "सदृशेन केनापि शून्यस्य शिशु-भाववतः" (स॰ ३.७.१०) इत्य् उक्तम् किल । असङ्कर-शैशववान् । सप्त-लोकान् भुक्त्वा - "इदम् सात्म्यम् इदम् असात्म्यम्" इति विचारम् अन्तरा, यत्-किञ्चिद् अपि पुरतः उपस्थितम् उदरे प्रक्षेप्तुम् योग्यः परिपाकः । रक्षक-वस्तुनः व्यापारत्वाद् अयम् रक्षणे पर्यवसन्नः । स योग्यत्वेन निरूपणार्ह-व्यापारम् अकरोच् चेत्, इयम् अप्य् आशा-योग्यम् इति निरूपणार्ह-वस्त्व् अभिलषेत । सप्त-लोकान् भुक्त्वा - आपदि सत्याम् तारतम्यम् विचार्य रक्षतीति नास्ति । यत्नम् विना - कञ्चिद् आयासम् विना । लोकान् उद्धृत्योदरे स्थापनावसरे तत्-प्रयुक्तायाशम् विना ।
 
@@ -156,7 +155,7 @@ With no effort, reposing on a fig-leaf thin.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — शठकोपनायिका की माँ कह रही हैं— मेरी पुत्री 'वटपत्त्रशायी भगवान् के चरणों में समर्पित दिव्य तुलसी को मुरझाये बिना इसी समय प्राप्त करू" ऐसी आशा कर रही है; यह भाव, प्रथम गाथा से व्यक्त किया जा रहा है ।
 
@@ -219,5 +218,92 @@ With no effort, reposing on a fig-leaf thin.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “It is amazing”, the Mother exclaims, “that my daughter should pine, at this distance of time, for the tuḷaci garland worn on the Lord’s feet when He contained, in His stomach, all the worlds and reposed, as a tender babe, on a fig-leaf, floating on the vast expanse of water. Had the Lord gulped down the worlds as an adult, it might not agitate my daughter’s mind so much. She is indeed worried that He should have done it, as a mere babe, even as children are generally prone to gulp down the mouth whatever comes handy. And then, I can understand her mouth constantly uttering the words, tuḷaci, cool and lovely, at the feet of the Lord’ confounded that she is with deep love but she longs to have it, right now. If a person comprehends as fire the lustre shed by a gem, should the heat of this imaginary fire be also felt? How strange is my daughter’s stance indeed!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – parAnkuSa nAyaki‘s mother is agonised that her daughter desires to immediately get the thiruththuzhAy (thuLasi) which is decorating the divine feet of sarvESvaran who is in the form of vata thaLa SAyi (one who is resting on the banyan leaf).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+bAlanAy – having a very infant-like form  
+Ezh ulagu – all worlds  
+uNdu – consumed
+
+(aththAl – as a result of that)  
+parivu inRi – without any discomfort  
+Al ilai – on a tender banyan leaf  
+anna vasam seyyum – resting after consumption of \[heavy\] food  
+aNNalAr – the lord’s  
+thAL iNai mEl – on the two divine feet  
+aNi – decorated (by the nithyasUris who were captivated by this act of emperumAn)  
+thaN – cool  
+am – having freshness  
+thuzhAy – (desiring to get the) thiruththuzhAy (thuLasi)  
+enRE – only that  
+mAlum – bewildered without realising (that the incident happened way back in time and she cannot get the thuLasi from that time)  
+valvinaiyEn – for me who has the sins to witness such agony \[of my daughter\]  
+madam – exhaustion due to not giving up on the desire  
+valli – she \[my daughter\] who resembles a creeper which needs support
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran, having a very infant-like form, is resting on a tender banyan leaf after consuming all the worlds (without any discomfort after consuming such heavy food); his two divine feet are decorated with cool fresh thuLasi; my daughter desires to get that thuLasi only, remains bewildered without realising (that the incident happened way back in time and she cannot get the thuLasi from that time) and is exhausted due to not giving up on the desire, resembles a creeper which needs support; I have the sins to witness such agony \[of my daughter\].
+
+She (parAnkuSa nAyaki) is confident that nothing is impossible for sarvESvaran who is able to complete impossible tasks \[like resting on a banyan leaf after consuming the worlds\]. Some people say it as “*kAliNai mElaNi thaNNanthuzhAy*” (same meaning as *thALiNai …*) too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- bAlanAy – My daughter won’t be as worried, if emperumAn consumed the worlds and rested on the banyan leaf, after becoming a youth \[but since he is a toddler, she is worried\]; I can console her, if he is at least grown up saying “at this particular age, he has the duty to protect the worlds when they are in danger”.
+- *Ay* – As said in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam mAnusham manyE*” (SrI rAma – I consider myself as a human only), other than his toddler state, his previous \[supreme\] states are not visible; it is said as in thiruvAimozhi 3.10.10 “*padiyAdhumil kuzhavippadi*” (incomparable toddle form); having pure infancy.
+- *EzhulaguNdu* – His age is such that, without thinking whether something will digest or not, \[toddlers\] will pick up something they can lay their hands on and put in their mouth. \[Does eating of a toddler count as protecting?\] Since it is the act of the protector, it ends up being an act of protection. If empersumAn performs an act which is acceptable, she too will desire for reasonable aspects \[Since emperumAn performed an impossible task, parAnkuSa nAyaki too desires now for the impossible aspect of getting the thuLasi from that time\].
+- *EzhulaguNdu* – When there is a danger, he does not discriminate and consumes all the worlds and protects them.
+- *parivu inRi* – without any discomfort; when placing the worlds in his stomach, he does not have any discomfort.
+- *Alilai* – on a banyan leaf; the pure leaf given by a banyan tree.
+- *anna vasam seyyum* – Instead of having control over self, he became overwhelmed by food which is explained in thatiththirIya upanishath “*aham annam*” (I am the enjoyed). He reclined on his right side, to preserve what he consumed instead of digesting them.
+- *aNNalAr* – Like emperumAn’s nature is to carefully protect everyone even when he is a toddler, she remembers his lordship even when she is bewildered/unconscious.
+- *aNNalAr* – He is the sarvarakshaka (protector of all) and sarva swAmy (lord of all). She \[parAnkuSa nAyaki\] is asking “Since you are the protector of all, is there any trouble for you to fulfil the desire of helpless me \[to attain you\]?”.
+- *aNNalAr thALiNai* – SEsha bhUtha (servitor) will naturally hold on to the divine feet of SEshi (lord).
+- *thALiNai mEl aNi thaN am thuzhAy* – She first offered thiruththuzhAy (also explained as – she offered thiruththuzhAy (thuLasi) at his divine feet) which resulted in such desire \[of desiring to have that thuLasi\]. As a brAhmaNa would constantly recite vEdham even if he becomes mad, she will repeat the same thing which she previously learned/said as in thiruvAimozhi 2.1.2 “*thAL patta thaN thuzhAy dhAmam kAmuRRAyE*” (you have the great desire to have the thuLasi which was crushed by the divine feet of emperumAn).
+- *thuzhAy enRE* – She will constantly repeat the same thing. Even if I told her “Oh poor thing! It is impossible. The incident happened in the past \[and we cannot get the thuLasi from that past incident now\]”, she will not hear.
+- *mAlum* – becomes bewildered. She is not just blabbering these words, even inside her she has become very weak/bewildered. When some one thinks that the rays of a shining gem is fire, should that also burn him \[when touched\]? \[When she realized that it is difficult to get the thuLasi from the past, should she also become bewildered?\].
+- *valvinaiyEn* – For her \[parAnkuSa nAyaki\], who is bewildered/unconscious, there is no agony, but for me who is well aware of the situation, there is agony due to my own sins.
+- *mada valliyE* – \[two meanings\] stubborn, humble. Her age is such that, she should be supported by bhagavAn like a creeper is supported by a stick.
+- *valli* – She is in the state as said in SrI rAmAyaNam ayOdhyA kANdam 119.36 “*pathi samyOga sulabham vaya:*” (janaka, the father of sIthA, drowned in an ocean of sorrow thinking about his daughter ready to be married \[and yet not finding the right groom for her\]).
+</details>
 </details>
 </details>

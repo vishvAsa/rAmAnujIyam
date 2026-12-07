@@ -1,7 +1,6 @@
 +++
 title = "१० मालैयुम्वन्ददु मायन्वारान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७० - १०</summary>
 
 मालैयुम्वन्ददु मायन्वारान् मामणिपुलम्ब वल्लेरणैन्द  
@@ -14,7 +13,7 @@ title = "१० मालैयुम्वन्ददु मायन्वा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सन्ध्याप्य् आगता मायी नायाति महाघण्टासु ध्वनिं कुर्वन्तीषु प्रबल-वृषभ-संश्लिष्टाः, सुन्दर-समीचीन-बाल-गावः ससंभ्रमं संचरन्ति हा! घोरा [[वैणवोऽव्यक्त'|वैणवा अव्यक्तं]] शब्दायन्ते हा। अधिक-कान्ति-वृद्धिमतीषु यूथिकासु जातिषु मल्लिकास्व् अवगाह्य भृङ्गाः शब्दायन्ते हा समुद्रो ऽप्य् आकाशे स्थित्वा ऽऽक्रोशति हा! किम् उक्त्त्वोज्जीवाम्य् अत्र तं विहाय॥ १० ॥
 </details>
@@ -36,7 +35,7 @@ What can I say to survive now that he has left me?”
 कृष्णनु तानु बरुवॆनॆन्दु हेळिद कालम, बन्दुबिट्टितु. आदरॆ तनगॆ विरोधवागिरुमद न्नॆल्ला अनुकूलवागि माडुवन्था अद्भुत मायगार कृष्णमात्र बरले इल्ल. अवनू बारदे, अवनु बरुवनॆन्दु हेळिद हगलू कळॆदु, रात्रियू आयितु. नानिन्नु हेगॆ सहिसलि? हित्तलल्लि, कट्टिद बलिष्ठवाद ऎत्तुगळु तम्म कॊरळल्लिन गण्टॆगळन्नु गट्टियागि शब्द माडुत्तिवॆ. अमगळन्नु नोडि गोमगळु सन्तोषदिन्द ऎद्दु कुणिदाडुत्तिवॆ. कृष्णन गॆळॆयराद गोपबालरु तम्म कॊळलुगळन्नूदुत्ता मनॆगॆ हिन्तिरुगिद्दारॆ, तोटगळल्लि अच्च बिळुपाद मल्लिगॆ, मॊल्लॆ मुन्ताद हूगळू अरळि (सञ्जॆयादॊडनॆ) परिमळ बीरुत्तिवॆ. अमगळल्लिरुव मधुवन्नु हीरि, दुम्बिगळू मत्तरागि झेङ्कार माडुत्तिवॆ. समुद्रवू तन्न अलॆगळ मूलक आकाशदॊडनॆ माताडुत्तिदॆयो ऎम्बन्तॆ गट्टियागि शब्दमाडुत्तिदॆ इवॆल्लाहीगॆ सन्तोष पडुत्तिरुवाग, नानु मात्रवे कष्टपड बेको? ई स्थितियल्लि अवनन्नगलि एनन्नु हेळि जीविसिरलि’ ऎन्दु विरहदिन्द कष्टपडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आयातैषा स्व-समय-निशाऽऽयाति [[नाऽऽश्चार्यचेष्टः|नाश्चर्य-चेष्टः]]
 सोच्चैर्-घण्टा-ध्वनि-बलि-बलीवर्द-संश्लेष-वत्यः ।
@@ -91,13 +90,13 @@ And now, how can I survive these that against me do conspire?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 [[आगमिष्यामीयुक्ते|आगमिष्यामीत्य् उक्ते]] काल आगते सति स नायाति बाधकानां सन्निधौ तं विना धृतिः कथं स्याद् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 ॥
 
@@ -111,7 +110,7 @@ And now, how can I survive these that against me do conspire?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मैं आऊँगा' इस प्रकार कहकर अपने निर्धारित समय के आने पर भी
 प्रभु नहीं आ रहे हैं, अब उनके बिना प्राण-रक्षा कैसे हो ? यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
@@ -182,5 +181,98 @@ And now, how can I survive these that against me do conspire?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Kṛṣṇa has not returned home at the appointed time; meanwhile quite a number of things oppress the Gopīs to such an extent that their mere survival becomes a problem.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki says “Even the night has arrived, great sorrow is occurring and we are still not seeing him; now we cannot sustain in the presence of these harmful entities, without him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAlaiyum vandhadhu – the evening time, when he told that he will return, has arrived;  
+mAyan – the amazing person whose presence would turn everything \[even those unfavourable ones in his separation\] favourable  
+vArAn – is not coming;  
+mAmaNi – huge bells  
+pulamba – to make sound  
+val – very prideful  
+ERu – bulls  
+aNaindha – joined  
+kOlam – having attractive forms  
+nal – having the joy of uniting with the bulls  
+nAgugaL – mother cows  
+ugaLum – roaming around joyfully due to the bliss;  
+kuzhalgaLum – flutes (played in many places, to gather the cows)
+
+(reminding me of his music from flute)  
+kodiyana – to be unbearable  
+kuzhaRum – making sounds which are unclear;  
+vAl – bright  
+oLi – having radiance  
+vaLar – with growing creepers  
+mullai – wild jasmine  
+karumugai – malabar jasmine  
+malligaigaL – jasmine flowers  
+alambi – immersing  
+vaNdu – beetles  
+Alum – making noise;  
+vElaiyum – ocean too  
+visumbil – reaching the sky  
+viNdu alaRum – cries out;  
+ingu – at this stage  
+avanai vittu – without him  
+en solli – saying what  
+uyvan – will I sustain myself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The evening time, when he told that he will return, has arrived; the amazing person whose presence would turn everything favourable, is not coming; the mother cows having attractive form and having the joy of uniting with the very prideful bulls, joined with the bulls having huge bells which make sounds, and are roaming around joyfully due to the bliss; flutes are making unclear sounds which are unbearable for us; beetles are making noise after immersing in the wild jasmine, malabar jasmine and jasmine flowers which have bright radiance and growing creepers; ocean too is reaching the sky and is crying out; at this stage, without him, what will I say to sustain myself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAlai …* – It looks like she has connected mAlai (garland) and mAl (emperumAn). The time he marked for his return has arrived, but he has not. When we see him, all the unfavourable aspects will feel like favourable aspects.
+- *mA maNi pulamba* – To have the huge bells making sounds.
+- *val ERu …* – The bull will not return without uniting with the cow. The attractive, friendly cows which united with the bulls which will not return without fulfilling their desire \[of uniting with the cow\], due to the bliss of the union, were roaming around joyfully. While I am anguishing here, they are enjoying.
+
+When asked “Now, what did he do now?” she says “he is still working on his arrival”.
+
+- *kodiyana …* – To gather the cows which are scattered everywhere, all the cowherds will take their flutes and play them in the evening time to inform their arrival in the town, to eliminate the anger from the heart of the cowherd girls, in a manner that the letters, words and the meanings of their music cannot be understood; that \[music\] is being harmful for her.
+- *vAl oLi …* – The wild jasmine which is having great brightness and which is present everywhere, similar malabar jasmine and jasmine flowers – the beetles which entered them, drank the honey in them and made sound, are also dancing around; the insects, were expressing their joy of union and were dancing.
+- *vElaiyum* –  Even the ocean, reached up to the sky and called out. It reminded me of losing the courage during union and calling out, and tormented me.
+- *ingu avanai vittu en solli uyvan* – Amidst the harmful entities, what will I say and survive, in his absence? They are tormenting me further; he has not come; is there anything called survival for me? I am finished.
+</details>
 </details>
 </details>

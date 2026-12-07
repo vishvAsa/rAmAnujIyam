@@ -1,7 +1,6 @@
 +++
 title = "०९ माण्बमै कोलत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०६ - ०९</summary>
 
 माण्बमै कोलत्तॆम् मायक् कुऱळऱ्कु,  
@@ -14,7 +13,7 @@ title = "०९ माण्बमै कोलत्तु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[P549]] - सौन्दर्य-पूर्णालङ्काराय मन्-माया-वामनाय उन्नत-कान्तिमत्-पर्वत-सदृश-रक्त-कान्तिमन्-मूर्तये । दर्शनीयापरिच्छिन्नाविर्भावाय मत्-काकुत्स्थाय पूर्णाय मम, आभरणालङ्कृत-मृदु-स्तनी त्यक्तवती सौन्दर्यम् ॥ ९ ॥
 </details>
@@ -88,20 +87,20 @@ Says the mother, in a fit of depression: “Although born to entice the Lord by 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 श्री-वामनाद्य्-अनेकावतारेष्व् अवरुद्धेयम् स्व-सौन्दर्यं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 सौन्दर्येत्यादि - सौन्दर्येण सम्यग्-उपपन्नैर् अलङ्कारैर् युक्ताय, आश्चर्य-वेषवते श्री-वामनाय । माया - वञ्चना वा । उन्नत-कान्तीत्यादि - पादे जले दत्ते ववृधे । अत्युन्नत-कान्तिमत्-पर्वत-वत् सुन्दर-कान्तिमद्-विग्रहाय । दर्शनीयापरिच्छिन्नाविर्भावाय - आविर्भाव-शब्देन - सौन्दर्य विवक्षितम् । नेत्रस्य भोग्य-भूतो ऽपरिच्छिन्नः सन्निवेशस् तद्वते । अथवा, आविर्भावो ऽवतारः "जन्म रामस्य सुमहद्" (स॰ ६६.४) इत्य् उक्त-प्रकारेणावतार-महत्त्वं वोच्यते । मत्-काकुत्स्थाय पूर्णाय - गुण-पूर्णाय श्री-चक्रवर्ति-कुमाराय । "दशरथस्य सुतं तं विना अन्य-शरण-वान् नास्मि" (छा॰ ३.१४) इति वदति किल अयम् । "गुणानाम् आकरो महान्" । मम आभरणालङ्कृत-मृदु-स्तनी - आभरणेन अलङ्कृतौ, [[विरहासही|विरहासहौ]] स्तनौ यस्याः सा । त्यक्तवती सौन्दर्यम् - "[[मृदुस्तानी|मृदुस्तनी]]" इत्य् उक्त्या, अलङ्कार-कृत-सौन्दर्य त्यक्तवती । "कुसुमाङ्गना-स्तन-स्थ" इत्य् उक्त-प्रकारेण तं स्व-स्तन-सौन्दर्येणाविदित-स्वान्यं कृत्वा भुञ्जाना किल हारितवती ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवामन प्रभृति अवतारों में आविष्टचित्त यह कुमारी, अपना सौन्दर्य खो चुकी है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 + अति सुन्दर अलङ्कारों से विभूषित, सर्वोच्च तेजोमय पर्बत सदृश सुन्दर बिग्रहशाली आश्चर्यवेष वामनावतार तथा दर्शनीय गुणपूर्ण मेरे स्वामी चक्रवर्तिकुमार श्रीराम के निमित्त, आभरण- युक्त कोमलाङ्गी मेरी यह कुमारी, अपना सौन्दर्य खो चुकी है ॥ ९ ॥
@@ -159,5 +158,83 @@ Says the mother, in a fit of depression: “Although born to entice the Lord by 
 प्र॥ माणु-सन्सरवु, अमै सेरिरुव, कोलत्तु. अल०कार वुळ्ळ, ऎम् मायक्कुळु-नम्म मायावामनमूर्तिगॆ शेण्- उन्नतवाद, शुडुकु नन्न - तेजोमयवाद पर्वतक्कॆ सदृशवाद, शॆम्‌ शुडर् मूर्तिक्कु - रम्य कानियुक्तवाद मूर्तिगॆ, काण्- सर्वलोकदृश्यवागि, पॆरुम् - अपरिच्छिन्नमाहात्मयुक्तवाद, तो हत्तु-आविर्भाववुळ्ळ, ऎम् काकुत्त नक्कु- नम्म काकु नाद श्रीरामचन्ननॆम्ब पूर्णमूर्तिगॆ, ऎण्णॆ- नन्न, पूण् पुनै- आभरणोचितवाद, मन्मुलै-सुकुमारवाद स्तनगळुळ्ळ ई मगळु, तोन्दु सोतुदु, पोस्ट्- (तन्न) रम्यवाद रूपवे
 
 ता॥ सौन्स र विशिष्टवाद अलङ्कारवुळ्ळ वामनमूर्तियागियू, दिव्य तेजोमयोन्नत किरीटधारियागियू, श्रीरामावतारवं माडि काकुनॆन्दु प्रसिद्धनागि महा माहात्मभरितनागियू इरुव स्वामिगॆ मृदुसनियाद ई नन्न कनैयु तन्न रम्यवाद रूपवन्नॆ सोतु इदाळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her beauty being captivated by the divine beauty of emperumAn who incarnated as SrI vAmana et al”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mANbu – beauty  
+amai – present  
+kOlam – having form
+
+(with that)  
+em mAyam – one who deceived mahAbali and us to fulfil his desire  
+kuRaLaRku – being vAmana  
+sEN – lofty due to having his desire fulfilled  
+sudar – radiant  
+kunRanna – like a mountain  
+sem – reddish  
+sudar – having splendour  
+mUrththikku – one who is having the form  
+kAN – attractive for everyone  
+peru – having unlimited greatness  
+thORRam – having the appearance  
+em – to be enjoyed by us  
+kAguththan – chakravarthi thirumagan (SrI rAma, son of emperor dhaSaratha)  
+nambikku – one who is complete  
+en pUN punai men mulai – my daughter whose bosoms are tender to bear the separation and are decorated with ornaments  
+thORRadhu – lost  
+poRpu – her beauty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having a beautiful form, who being vAmana deceived mahAbali and us to fulfil his desire; he is having the form which is lofty due to having his desire fulfilled like a radiant mountain and is having reddish splendour; he is having the appearance which is attractive for everyone and is having unlimited greatness, to be enjoyed by us; my daughter whose bosoms are tender to bear the separation and are decorated with ornaments, lost her beauty for  such emperumAn who is complete as chakravarthi thirumagan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mANbu* … – For SrI vAmana who has beautiful decoration and amazing form. mANbu – azhagu – beauty. mAyam can also mean mischief.
+- *sEN sudar* … – As he was given water \[by mahAbali\], he grew. For the one who has a form which is having beautiful splendour like a lofty, radiant mountain.
+- *kAN perum thORRaththu* – thORRam – azhagu – beauty. Said to be having a form which is pleasing to the eyes and infinitely enjoyable. It can also imply the greatness of the incarnation as said in SrI rAmAyaNam bAla kANdam 3.10 “*janma rAmasya sumahath*” (The great incarnation of SrI rAma).
+- *em kAguththa nambikku* – chakravarththith thirumagan who is complete in all qualities. AzhwAr is the one who says as in thiruvAimozhi 3.6.8 “*thayarathaRku magan thannai anRi maRRilEn*” (I won’t exist for any one other than the son of dhaSaratha). SrI rAmAyaNam kishkinthA kANdam 15.21 “*guNAnAm AkarO mahAn*” (the abode of all good qualities).
+- *en pUN punai men mulai* – One who is having bosoms which are decorated with ornaments and which cannot bear the separation \[of emperumAn\].
+- *thORRadhu poRpE* – poRpu means azhagu (beauty). Since it is said “*pUN punai men mulai*“, she lost the beauty which was acquired by the decoration. My daughter who will give joy to him by making him not think about anyone else due to her beautiful bosoms as said in mUnRAm thiruvandhAdhi 3 “*malarAL thanaththuLLAn*” (one who resides in the bosom of SrI mahAlakshmi who resides in the flower), has now been defeated here.
+</details>
 </details>
 </details>

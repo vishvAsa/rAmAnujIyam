@@ -1,10 +1,9 @@
 +++
 title = "+०४ आळियॆळच्चङ्गुम्विल्लुमॆळ तिशै"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 विजयिनि मृगयातस् तावतास्मिन् निवृत्ते
@@ -13,7 +12,7 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 समर-विजय-गानं कुर्वती मोदमाना ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - शार्दूलविक्रीडितम्
 </details>
@@ -38,7 +37,7 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 पूर्वदशके - अयं भगवद्विषये ऽपहृत-चित्तो ऽभवद् इत्य् उक्तम् पूर्वम् अस्योत्पन्नो ऽवसादः, एकस्य कस्यचिद् दानेन दूरीकर्तुं केनापि परिहर्तुं च शक्यो न भवति किल; 'अथास्य विषये कर्तव्यं किम्' इति विचार्य, 'कस्यचित्-प्रदानम् अस्माद् उपरि नास्तीत्य् अवलोक्य स्वस्य विजयपरंपरा दश-दशैव प्रादर्शयत् ता दृष्ट्वा ऽनुभूय हृष्टो भवति । तदर्थता-दशायां स्वयम् अप्य् अपेक्षितः, अतदर्थता-दशायां स्वयम् अपि नापेक्षित इति स्थाता - माहात्म्य-विशिष्ट-सलोक्यां सूरिः किलायम्; स्वं विनाश्यापि तस्य समीचीनं गवेषयिता किल; एवम् एतत्-प्रकृतिज्ञत्वात्, [[स्वस्यापदानानि|स्वस्यापदानानि]][^4_0_1] [[प्रदर्थ्यास्यावसादः|प्रदर्श्यास्यावसादः]] सर्वो ऽपि यथा निवर्तेत तथा समाधानमकरोत् अनुभूय समापयति । भूतकालिकानि सर्वाणि समकालवर्तीनीव प्रत्यक्ष-विषयान् अकारयत् । प्रथमम् इमं साक्षात्कार-समर्थम् अकरोत् किल । अज्ञान-निवृत्तिमत्य् आनन्दस्य प्रदानानन्तरम् एतत्-पर्यन्तं वासनाम् अकारयद् हि, तस्माद् अस्य [[काश्वन|काश्चन]] न्यूनता न सन्ति हि । अथवा, पूर्वम् 'महाप्राकारां परिवृतां समुद्रेण दक्षिणलङ्कां संहृतवान् उपकारक' (स॰ ७.३.७) इति - रामावतार-विजयस्य प्रस्तुतत्वात्, तन्मार्गेण सर्वेष्व् अवतारेषु सञ्जातान् विजयान् अनुसन्धाय, रामावतारे विजयान् अवलोक्य प्रियमाणश् चक्रवर्तीव कृष्णावतारे विजयान् अवलोक्य प्रियमाणो श्रीवसुदेव इव चायम् अपि प्रियमाणो वदतीति वा ।
 
@@ -50,7 +49,7 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 विगत दशक में, श्रीशठकोपसूरि, भगवान् के विषय में आकृष्ट चित्त वाले हो गये थे - यह बताया गया; पूर्व में उत्पन्न यह दुःख, अन्य कोई वस्तु देकर या किसी व्यक्ति के प्रयास से दूर होने वाला नहीं है । फिर इन महानुभाव के विषय में कर्तव्य क्या है ? ऐसा विचार करके भगवान् ने अपने कतिपय विजय चरित्रों का पूर्णरूप से दर्शन कराया; तब इन चरित्रों का दर्शन कर आल्वार प्रसन्नता पूर्वक इस दशक का गान करने लगे । आल्वार का स्वभाव है कि- अपने को मिटाकर भी वे अपने प्रभु का मुखोल्लास चाहते हैं । सूरि के स्वभाव को समझने वाले सर्वेश्वर ने भी अपने विजय वृत्तान्तों का अनुभव कराकर इनके दुःख का समाधान किया । इसके बाद आल्वार सानन्द इस दशक को पूर्ण करते हैं । भगवत्कृपा से श्रीसूरि को प्रारम्भ से ही भक्तिरूपापन्न ज्ञान प्राप्त था, इसी कारण वे भूतकालिक उन चरित्रों को वर्तमान की भाँति प्रत्यक्ष दर्शन कर सके । यही इस दशक का मुख्य प्रतिपाद्य विषय है ।
 
@@ -62,5 +61,86 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 Just when the Nāyakī was attempting to go to Tiruppēreyil where the Lord had gone for game-hunting, He returned victorious, like Śrī Rāma back home from exile, after vanquishing Rāvaṇa and his formidable horde of Rākṣasas. It may be recalled that Sītā locked Śrī Rāma in her sweet embrace by way of nursing wounds on His person after His remarkable victory over Kara, Dhūṣaṇa, Triśiras and the fourteen thousand Rākṣasas under them, singlehanded and in an amazingly short space of time. Even so, Parāṅkuśa Nāyakī, exceedingly jubilant over the Lord’s quick return from His victorious hunting expedition, gets locked up in His sweet embrace, by way of relieving His fatigue. In her festive mood, she also goes on recounting the Lord’s wondrous deeds and benefaction, vast and varied, as set out in this decad, exclaiming, “What a marvel!” “what a wonder!” and so on.
 
 (Āṟāyirappaṭi Commentary)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fourth decad – AzhwAr who was having the urge to attain emperumAn due to the suffering in separation, determines that there is none other than sarvESvara who is sarvaSakthi (omnipotent), is capable to eliminate the popular hurdles which cause such suffering for him, and highlights the following aspects:
+
+1.  his activity of winning over the worlds as thrivikrama 2.  his churning of the ocean for nectar 3.  his lifting up the earth from the causal water 4.  his act of consuming the universe 5.  his act of conducting the mahAbhAratha war 6.  his killing of hiraNya 7.  his act of burning down lankA 8.  his war with bANAsura 9.  his way of performing creation 10. his lifting up of gOvardhana hill
+
+Meditating upon these aspects, AzhwAr mercifully considers the victorious sarvESvaran’s ability to eliminate enemies.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, how his heart became captivated in bhagavath vishayam was mentioned; his sorrowful state cannot be changed by giving something else \[materialistic\] or be remedied by someone \[other than emperumAn\]; emperumAn mercifully thinks “what shall I give to him?” and decides to manifest his victorious acts fully \[in the ten pAsurams\] thinking “If I have to give him something, there is nothing more than this”, and AzhwAr becomes blissful seeing that. AzhwAr remains as seen in thiruvAimozhi 1.5 “*vaLavEzh ulagu*“, where he desires to exist for the sake of emperumAn and dislikes self when not existing for his purpose! He would seek out for emperumAn’s well-being even at the cost of losing himself! As emperumAn knows about AzhwAr’s nature very well, he pacifies AzhwAr by manifesting all of his victorious acts to eliminate all of AzhwAr’s suffering, and AzhwAr enjoys them all. emperumAn manifests historical events to AzhwAr as if they are happening currently to be witnessed by AzhwAr. At first, it was emperumAn who bestowed AzhwAr the ability to see everything. Even after blessing unblemished knowledge/devotion, emperumAn presented expansive knowledge to AzhwAr to make him see everything at once! Hence, AzhwAr has no worries.
+
+Alternative explanation – as the SrI rAma’s victory came up previously in thiruvAimozhi 7.3.7 “*pEreyil sUzh then ilangai seRRa pirAn*” (the benefactor who destroyed hugely fortified, well organized lankA), AzhwAr meditates upon all such incarnations through that incident and is feeling blissful as dhaSaratha chakravarthi felt joyful seeing SrI rAma’s victories and SrI vasudhEva felt joyful seeing krishNa’s victories.
+
+SrI rAmAyaNam ayOdhyA kANdam 12.105 is beautifully explained here \[While this SlOkam explains SrI rAma’s enjoyability, it implies the enjoyability of his victorious acts too\].
+
+- *aham puna:* – You who knew my nature and followed me, told me that I will survive if you tell me “perumAL (SrI rAma) should go to the forest”.
+- *dhEva kumAra rUpam* – let that be \[i.e. while you were seeking my well-being previously\]; are you the one who is telling him to go to the forest? siRiyAththAn asked “Is SrI rAma only as beautiful as subrahmaNya?” and nampiLLai explained “vAlmeeki rishi is warding off evil eyes by giving an example who is no match to SrI rAma”
+- *alankrutham* – Even by such vague comparison, is subrahmaNya a match for SrI rAma? Only if he was \[greatly\] decorated, he could at least be cited as a vague example for SrI rAma.
+- *tham sutham* – Due to both reasons, i.e. his beauty and being the son, he is desired by dhaSaratha.
+- *Avrajantham* – As a flower blossoms, it spreads the radiance everywhere, and specifically towards the beetles. Similarly, SrI rAma is present for the joy of his enjoyers.
+- *nandhAmi …* – While he remains the same, one becomes blissful every moment, every day, as if something new is seen.
+- *dharSanEna* – He need not embrace, speak etc; just seeing him is sufficient. The benefit is the same as in the abode where there is endless joy; vishNu sUktham “*sadhA paSyanthi*” (They are always seeing emperumAn in paramapadham).
+- *bhavAmi dhrushtvA cha punar yuvEva* – dhaSaratha chakravarthi, the 60000 year old man, after seeing perumAL, became youthful and identical with perumAL. thiruvAimozhi 10.2.8 “*kAmanaip payandha kALai*” (one who gave birth to cupid). emperumAn will make one who enjoys him to become like him and uplift him too. Even SrI vasudhEva became youthful as said in “*yuvE vasudhEvO’bhUth vihAya abyAgathAm jarAm*” (Seeing the cheerful faces of his children, SrI vasudhEva lost his old age and became youthful). piLLai thirunaRaiyUr aRaiyar explains this as – considering AzhwAr‘s words in thiruvAimozhi 7.3.5 “*kaNNa pirAnukku en peNmai thORREn*” (I lost my femininity to krishNa, the benefactor), here AzhwAr is meditating upon the victories of emperumAn which is the opposite of his own loss.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr went through great sorrow in separation from emperumAn and sang two decads with great anguish in a feminine mood. Seeing this, emperumAn considered to pacify AzhwAr and manifested all his victorious feats to AzhwAr. Deeply experiencing that, with the magnanimous thought of making the same experience available to all, AzhwAr mercifully sang in this decad starting with Azhiyezha.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎम्बॆरुमाऩैप् पिरिन्दु तुक्कप्पट्ट आऴ्वार् इरण्डु पदिगङ्गळिल् पॆण् पावऩैयिल् मिगवुम् वरुत्तत्तुडऩ् पासुरङ्गळै अरुळिच्चॆय्दार्। आऴ्वारै तेऱ्ऱवेण्डुम् ऎऩ्ऱु पार्त्त ऎम्बॆरुमाऩ् तऩ्ऩुडैय वॆऱ्ऱिच् चरित्रङ्गळै ऎल्लाम् आऴ्वारुक्कु नऩ्ऱागक् काट्टिक्कॊडुक्क अवऱ्ऱै मिगवुम् ईडुबट्टु अऩुबवित्त आऴ्वार् अदै मऱ्ऱवर्गळुम् अऩुबविक्क वेण्डुम् ऎऩ्ऱ उयर्न्द ऎण्णत्ताले आऴियॆऴ ऎऩ्ऱु तॊडङ्गि इप्पदिगत्तिल् अरुळिच्चॆय्गिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+ऎंपॆरुमानर अगलिकॆयिंद अतीव दुःखगॊंडु ऎरडु पदिगॆगळल्लि अत्यंत यातनॆ, बेगुदियिंद आळ्वाररु हाडिद्दरु. इदन्नु नोडिद ऎंपॆरुमानरु आळ्वाररन्नु समाधान पडिसलु तन्न ऎल्ला विजयद चिह्नॆगळन्नु आळ्वाररिगॆ तोरिसिदरु. अदन्नु आळवागि अनुभविसिद आळ्वाररु , ऎल्लरिगू आ अनुभव सिगुवंतॆ करुणॆयिंद ई हत्तु पासुरगळन्नु ‘आऴियॆऴ’ ऎंब पासुरदिंद आरंभिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+भगवानुडि नुंडि विरहवेदनतो ऎंतो बाधनु अनुभविंचिन आळ्वारु नायिका भावमुलो रॆंडु पदिगालु पाडाडु. इदि चूसिन भगवानुडु आळ्वारुनि शांतिंपजेयालनि भाविंचि, तन विजयालन्निंटिनी आळ्वारुकि व्यक्तमु चेस्तारु. आ अनुभवान्नि लोतुगा अनुभविंचिन आळ्वारु, अदे अनुभवान्नि अंदरिकी अनुभविंपजेयालने गॊप्प संकल्पमुतो ‘आळियॆळ’ अनि प्रारंभिंचि ई पदिगान्नि ऎंतो कृपतो आळ्वारु पाडारु.
+</details>
 </details>
 </details>

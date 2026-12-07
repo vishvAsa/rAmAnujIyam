@@ -1,7 +1,6 @@
 +++
 title = "०१ पुहऴुनल्लॊरुवनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४६ - ०१</summary>
 
 पुगऴुनल् ऒरुवऩ् ऎऩ्को।  
@@ -40,7 +39,7 @@ or that you are the everlasting one? What can I call you?
 अनन्तकल्याणगुणगळुळ्ळ, कॆन्दावरॆयन्तॆ कण्णुळ्ळ अत्याकर्षकनाद \(श्रीकृष्णनॆम्ब\) नम्म स्वामियन्नु कूगि करॆयुव रीतियन्नु अरियॆनल्ल\! ’ऎल्ला बॆट्टगळू’ ऎन्नले, ’आशिसुवन्थ गुणसम्पत्तन्नुळ्ळ ’मळॆ’ ऎन्नले, बॆळगुव ’तारकॆगळु’ ऎन्नले, नालगॆगॆ तक्क \(हितवाद\) कलॆगळु \(नाना शास्त्र साहित्यादिगळु\) ऎन्नले, ज्ञानपूर्णवाद उत्तम ’आत्म’ ऎन्नले एनॆन्नलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लाघ्यो दिव्य-गुणो ऽद्वितीय इति वातुल्या गुणैः क्ष्मेति वा
 [[भास्वच्छोत|भास्वच्-छीत]]-पयोधिर् इत्य् अनल इत्याहो नभस्वान् इति ।
@@ -50,9 +49,10 @@ or that you are the everlasting one? What can I call you?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-चतुर्थ दशक.  
-सवो७यं परमो७द्वितीय इति किं वच्च ? स्वयं धारिणी सेयं निस्समवैभवेति किमहो ! वारान्निधितलः ।  
-किं वा७यं दहनो७निल... ? किवु नभस्सर्वत्रं ? किं दिवि ज्योर्तिनमुताखिलं च तदिदं किं वेति कृष्णं ब्रुवे?॥
+[[सवो७यं|स्तव्यो ऽयं]] परमो ऽद्वितीय इति किं [[वच्च|वच्मि]] ? स्वयं धारिणी  
+सेयं निस्सम-वैभवेति किम् अहो ! [[वारान्निधितलः|वारान्-निधिश् शीतलः]] ।  
+किं वाऽयं दहनो [[७निल... ?|ऽनिलः ?]] [[किवु|किमु]] [[नभस्सर्वत्रं ?|नभस् सर्वत्र-गं ?]] किं दिवि  
+[[ज्योर्तिनमुताखिलं|ज्योतिर्-द्वन्द्वम् उताखिलं]] च तद् इदं किं वेति कृष्णं ब्रुवे ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -234,15 +234,98 @@ Or the Sun and the Moon, rather their aggregate?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति कण्णनै-कृष्णनन्नु, कूवुमा-स्तोत्र माडुव प्रकारवु, पुकम्-(वेदगळिन्दलू वैदिकरिन्दलू) स्तोत्रमाडल्पट्ट, नल्- विलक्षणगुणविग्रहविभूतियुक्तनाद, ऒरुर्व-आद्वितीयनु, ऎन्नॊ- ऎन्दु हेळुवॆनो ? पॊरुवु इल्ल-समानविल्लद, शीर्-गुणपूर्ति युळ्ळ, भूमियॆनॆ-भूमियॆन्दु हेळुवनो ? तिक-प्रकाशि सुव, तण्-शीतळवाद, परवैयॆन्नॊ-नीरु ऎन्दु हेळुवॆनो ? तीयॆन्यू-अग्नियॆन्दु हेळुवॆनो ? वायवॆन्नो-वायुवॆन्दु हेळुवनो ? निकम्-समीपदल्लिरुव, आकाशमॆन्यू आकाशवॆन्दु हेळुवॆनो ? नी-(किरणगळिन्द) सर्वत्रप्रकाशिसुव, शुडर्‌ इरणु मॆनॆ-चा दित्यरॆम्ब ऎरडु तेजोद्रव्यगळॆन्दु हेळुवॆनो ? इकल् ऒन्दन्नू बिडदॆ, इव्वनैत्तु मॆस्कॊ-इवु ऎल्लवू ऎन्दु हेळुवॆनो ? 
-4
+**[[प्रति|प्र॥]]** कण्णनै - कृष्णनन्नु, कूवुमा - स्तोत्र माडुव प्रकारवु, पुकम् - (वेदगळिन्दलू वैदिकरिन्दलू) स्तोत्रमाडल्पट्ट, नल् - विलक्षण-गुण-विग्रह-विभूति-युक्तनाद, ऒरुर्व - [[आद्वितीयनु|अद्वितीयनु]], ऎन्नॊ - ऎन्दु हेळुवॆनो ? पॊरुवु इल्ल - समानविल्लद, शीर् - गुण-पूर्तियुळ्ळ, भूमियॆनॆ - भूमियॆन्दु हेळुवनो ? तिक - प्रकाशिसुव, तण् - शीतळवाद, परवैयॆन्नॊ - नीरु ऎन्दु हेळुवॆनो ? तीयॆन्यू - अग्नियॆन्दु हेळुवॆनो ? [[वायवॆन्नो|वायुवॆन्नो]] - वायुवॆन्दु हेळुवनो ? निकम् - समीपदल्लिरुव, आकाशमॆन्यू - आकाशवॆन्दु हेळुवॆनो ? नी - (किरणगळिन्द) सर्वत्र प्रकाशिसुव, शुडर्‌ इरणु मॆनॆ - [[चा दित्यरॆम्ब|चन्द्रादित्यरॆम्ब]] ऎरडु तेजो-द्रव्यगळॆन्दु हेळुवॆनो ? इकल् - ऒन्दन्नू बिडदॆ, इव्वनैत्तु मॆस्कॊ - इवु ऎल्लवू ऎन्दु हेळुवॆनो ?
 
-ता! (श्री भगवद्दु णानुभववन्नु माडलुपक्रमिसि अवन शरीरा वयवरूपवाद पञ्चभूतगळॊडनॆयू भौतिकवस्तुगळॊडनॆयू सेरिसि अभेदानुसन्मानवं माडुत्तारॆ. श्रीकृष्णनन्नु स्तोत्रमा डुवप्रकारवु ईदृशवागिरुवुदु. सकल वेदवेद्यनाद दिव्यविग्रहवि शिष्टनाद अद्वितीयनु ऎन्दु हेळले? अथवा असदृशगुणपूर्णवाद पृथिव्यप्तजोवाय्ताकाशगळल्लि ऒन्दॊन्दू ऎन्दु हेळले? चा दित्यरॆन्दु हेळले ? इवॆल्लवू ऎन्दु हेळले ? एनॆन्दु वर्णि सलि ? (इवुगळिगॆल्ला अन्तरात्मनु इवने-ऎन्दु तात्पर)
+[[P267]]
+
+**[[ता!|ता॥]]** (श्री-[[भगवद्दु णानुभववन्नु|भगवद्-गुणानुभववन्नु]] माडलुपक्रमिसि अवन शरीरावयव-रूपवाद पञ्च-भूतगळॊडनॆयू भौतिक-वस्तुगळॊडनॆयू सेरिसि [[अभेदानुसन्मानवं|अभेदानुसन्धानवन्नु]] माडुत्तारॆ.) श्री-कृष्णनन्नु स्तोत्रमाडुव प्रकारवु ईदृशवागिरुवुदु. सकल-वेद-वेद्यनाद दिव्य-विग्रह-विशिष्टनाद अद्वितीयनु ऎन्दु हेळले? अथवा असदृश-गुण-पूर्णवाद [[पृथिव्यप्तजोवाय्ताकाशगळल्लि|पृथिव्य्-अप्-तेजो-वाय्व्-आकाशगळल्लि]] ऒन्दॊन्दू ऎन्दु हेळले? [[चा दित्यरॆन्दु|चन्द्रादित्यरॆन्दु]] हेळले ? इवॆल्लवू ऎन्दु हेळले ? एनॆन्दु वर्णिसलि ? (इवुगळिगॆल्ला अन्तरात्मनु इवने ऎन्दु [[तात्पर|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār looks on, in bewildering amazement, when the Lord presents Himself as an embodiment of the elements that have gone into the making of the universe and its multifarious contents, His auspicious qualities also shining forth, side by side. Unlike others who could see everything in its outer form only, the Āḻvār discerns the Lord in each and everything, and nothing can, therefore, be eschewed by him as being disagreeable. He sees the Lord in every thing, individually and in the aggregate. What would seem despicable in the light of one’s own association, becomes wholly agreeable, viewed in the light of their conjunction with the Lord, (aphorism 149, Acārya Hṛdayam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – AzhwAr briefly and mercifully explains the principles that are explained in this decad.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In first pAsuram – AzhwAr briefly and mercifully explains emperumAn being the prakAri (AthmA) of the great elements and their variegated forms.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In first pAsuram – AzhwAr captures bhagavAn‘s qualities and pancha bhUthams which are the cause for the material realm and briefly and mercifully explains the principles that are explained in detail in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNanai – krishNa  
+kUvumARu – the method of explaining him  
+pugazhum – praised by (vEdhams and vaidhikas)  
+nal – having distinguished forms and wealth  
+oruvan – adhvithIya – unparalleled one  
+enkO – should I say?  
+poru – match  
+il – not having  
+sIr – having completeness in all qualities (such as bearing everything etc)  
+bhUmi enkO – should I say earth?  
+thigazhum – radiant (due to its purity)  
+thaN – naturally cool  
+paravai enkO – should I say water forms?  
+thI enkO – should I say fire (that removes coolness)?  
+vAyu enkO – should I say air (which is the cause for prANa (vital air) etc)?  
+nigazhum – proximate (surrounding all those that were born out of it)  
+AkAsam enkO – should I say ether?  
+nIL – (through the rays) reaching radiantly everywhere  
+sudar iraNdum enkO – should I say the two luminous objects (moon and sun)  
+igazhvil – without leaving out anything  
+ivai – these  
+anaiththum enkO – should I say all?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While speaking about the method of explaining the unparalleled krishNa who is praised (by vEdhams and vaidhikas) and is having distinguished forms and wealth – should I say he is the matchless one who is having completeness in all qualities (such as bearing everything etc)? should I say he is the radiant (due to its purity) naturally cool water forms? should I say he is fire (that removes coolness)? should I say he is air (which is the cause for prANa (vital air) etc)? Should I say he is proximate ether (surrounding all those that were born out of it)? should I say he is the two luminous objects (moon and sun) which are reaching radiantly everywhere (through the rays)? should I say he is all of these without leaving out anything?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pugazhum nal oruvan enkO* – AzhwAr mercifully explains the meanings that were propounded from thiruvAimozhi 1.1.1 “*uyarvaRa uyar nalam*” until now, in a single phrase. Should I say that he is the unique person who has distinguished qualities and is praised by Sruthi (vEdham), smruthi, ithihAsa etc? enkO means “should I say?”. First AzhwAr explains the glories of emperumAn due to being with auspicious qualities and further explains his wealth.
+- *pugazhum nal oruvan enkO* – *nal* – Anandham (bliss) – Should I say one who is having auspicious qualities such as bliss etc? *oruvan* – unique – Should I say one who has none equal or greater?
+- *poruvil …* – Like AzhwAr enjoyed the beauty of his divine face and divine crown as in thiruvAimozhi 3.1.1 “*mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO*“, since there is match between his auspicious qualities and wealth, after enjoying his qualities, he is enjoying emperumAn‘s wealth. *poru* – *oppu* – match. *il* – not present. Should I say he is the matchless earth which has qualities such as patience etc? Since it is said in “*padhbhyAm bhUmi:*” (Earth was created from the divine feet of bhagavAn), AzhwAr is saying it to be matchless.
+- *thigazhum* … – bhUmi which was explained before is hard by nature. To use it effectively, it should be loosened up. So, water which will loosen up earth is explained. Should I call him as water which has the radiance of being the cause and also being the one which removes fatigue?
+- *thI enkO* – If that loosened up earth is still not usable, fire will help prepare it better. Should I call him as fire which has flames that rise up?
+- *vAyu enkO* – If that is too hot, we need air to dry it. Should I call him as air which dries?
+- *nigazhum* – To breathe, everyone needs space. nigazhum – present. Two explanations – 1) even when the four elements (earth, water, fire, air) are destroyed, ether exists (consuming all other elements); 2) alternatively, ether is present such that all other elements rest on it. Thus, the pancha bhUthams (five great elements) which are cause, are explained.
+- *nIL sudara iraNdum enkO* – Now, as a sample to the effect \[of the five great elements\], moon and sun are explained. Sun is present to extract the water from everything \[sucks the water and evaporates\] and moon is present to eliminate the fatigue for everyone \[pleasant\].
+- *igazhvil* – Should I say bhagavAn is everything without leaving anything? krishNa himself said in SrI bhagavath gIthA 10.39 “… *mayA vinA yathasyAth na thadhasthi …*” (I am the seed for everything, movable/immovable does not exist without me). Alternatively – Since all these appear as his wealth instead of just some objects, should I say all of these are acceptable instead of being dismissible?
+- *kaNNanaik kUvumARE* – For AzhwAr, saying “*poruvil bhUmi*” \[etc\] is not different from arjuna saying “*hE krishNa*” (Oh krishNa!).
+</details>
 </details>
 </details>
 

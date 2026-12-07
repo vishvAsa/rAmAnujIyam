@@ -1,7 +1,6 @@
 +++
 title = "०९ तायप्पदिगळ् तलैच्चिरन्दॆङ्गॆङ्गुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२६ - ०९</summary>
 
 तायप्पदिगळ् तलैच्चिरन्दॆङ्गॆङ्गुम्  
@@ -14,7 +13,7 @@ title = "०९ तायप्पदिगळ् तलैच्चिरन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > दाय-स्थानेषु श्लाध्येषु सर्वत्र, मायया ऽऽहत्य वैलक्षण्येनासीनो नित्यं वसति । तेजस्व्य्-अमर-तिरुक्कडित्ताने, गोप-परिवृढो ऽद्भुत एव ॥ ९ ॥
 </details>
@@ -33,7 +32,7 @@ and stays there where the shining gods come and worship him.
 चरितनु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लाघ्य-स्व-दायाखिल-दिव्य-देशेष्व्
 आदृत्य रागान् निवसन् प्रकृष्टात् ।
@@ -86,7 +85,7 @@ Of the pilgrim centres that do all over exist.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अन्ये दिव्य-देशाः सर्वे तस्य तथा न भवन्ति किम् ? इति चेत्,
 
@@ -95,14 +94,14 @@ Of the pilgrim centres that do all over exist.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 दाय-स्थानेष्व् इत्यादि — श्लाघ्येषु — दाय-स्थानेषु सर्वत्र — अति-विलक्षणेषु प्राचीनतया ऽऽगतेषु स्थानेषु सर्वत्र । मायया — अभिनिवेशेनेत्य् अर्थः, इच्छयेति वा । 'माया वयुनं ज्ञानम्' (वेदनिघण्टौ) । आहत्य वैलक्षण्येनासीनः — आहत्य, स्वस्यैश्वर्यं यथा भासेत तथा ऽऽसीनः । ऐश्वर्य-प्रयुक्त-वैलक्षण्यं यथा भासेत तथा ऽऽसीन इति वा । नित्यं वसति — नित्य-वासं करोति । तेजस्व्य्-अमर — तेजस्विनां नित्य-सूरीणां प्राप्य-भूमौ तिरुक्कडित्ताने । गोप-परिवृढः — गोप-सजातीयः सन्न् अवतीर्य, तेषु प्रधानतया स्थितः । अद्भुतः — आश्चर्य-प्रकारवान् । अभिमत-देशेषु सर्वेष्व् आदर-सत्त्वे ऽपि मम लाभाय तिरुक्कडित्ताने, स्वस्य परत्वं सौलभ्यं सर्वं यथा प्रकाशेत तथा तिष्ठतीत्य् अर्थः ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यद्यपि सर्वेश्वर के सभी दिव्यदेश श्रेष्ठ हैं, तथापि 'मेरे साथ मिलने के लिए यह अनुकूल स्थान है' इस विचार से तिरुक्कडित्तान में वे अधिक अनुरक्त हो गये हैं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -157,5 +156,78 @@ Of the pilgrim centres that do all over exist.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 All pilgrim centers, without distinction of big and small are sacred indeed, and yet, the Lord covets Tirukkaṭittāṉam most, being the centre which enabled Him to gain access to the Āḻvār by exhibiting to the latter His grandeur as well as grace galore, His amazing simplicity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, when asked “Aren’t all these abodes mentioned in previous pAsuram, hereditary for him?” AzhwAr says “he is attached to thirukkadiththAnam since it facilitates his union with me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEsam – radiant  
+amarar – ultimate destination for nithyasUris  
+thirukkadiththAnaththuL – in thirukkadiththAnam  
+uRai – residing  
+Ayarkku – for cowherd boys  
+adhipadhi – ultimate lord  
+aRupudhan thAn – one who has amazing qualities and activities  
+thAyam – distinguished  
+padhigaL – archAvathara sthalams (many dhivya dhESams / divine abodes)  
+engu engum – everywhere  
+thalai – great  
+siRandhu – having qualities such as Seelam (simplicity) etc  
+mAyaththinAl – with amazing physical qualities such as beauty etc,  
+manni – fitting well  
+vIRRu – in a distinguished manner (different from other forms such as para (paramapadham), vyUha (milk ocean) etc)  
+irundhAn – remains
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The ultimate lord of the cowherd boys, the lord who has amazing qualities and activities, remains in thirukkadiththAnam which is the ultimate destination for the radiant nithyasUris; he is fitting well in a distinguished manner having great qualities such as Seelam (simplicity) etc, and with amazing physical qualities such as beauty etc, and is the one who is present in distinguished archAvathara sthalams everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAyap padhigaL …* – In all the greatly distinguished, ancient abodes.
+- *mAyaththinAl* – With attachment, with desires. As said in dictionary “*mAyA vayunam gyAnam*” (mAyA is synonymous with knowledge, desire etc).
+- *manni vIRRirundhAn* – He mercifully remained in this dhivaydhESam manifesting all his opulence, desirously. Alternative meaning – one who remained there with the greatness of his opulence.
+- *uRai* – eternally residing.
+- *thEsaththu amarar …* – In thirukkadiththAnam which is the ultimate destination for the radiant nithyasUris.
+- *Ayarkku adhipadhi* – One who incarnated in the cowherd clan and became their leader.
+- *aRpudhan* – One who has amazing forms/qualities. AzhwAr is saying “though emperumAn has desire for all dhivyadhESams, he mercifully remained in thirukkadiththAnam manifesting his supremacy and simplicity, to attain me”.
+</details>
 </details>
 </details>

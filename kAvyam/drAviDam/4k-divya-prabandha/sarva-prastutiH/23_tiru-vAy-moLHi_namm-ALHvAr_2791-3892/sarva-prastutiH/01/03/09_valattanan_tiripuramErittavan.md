@@ -1,7 +1,6 @@
 +++
 title = "०९ वलत्तनन् तिरिपुरमॆरित्तवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२१ - ०९</summary>
 
 वलत्तऩऩ् तिरिबुर मॆरित्तव ऩिडम्बॆऱत् तुन्दित्  
@@ -36,7 +35,7 @@ This is how he loves to confuse you:
 बलगडॆयल्लिरुववनु त्रिपुरगळन्नुरिसिदवनु. हुट्टिद नाल्मुखनु पडॆद ऒळ्ळॆय लोकगळु तानू सह कण्णिगॆ काणिसुवन्तॆ स्थळवन्नु पडॆदद्दु नाभियल्लि, मेलागि, तन्न लोकदल्लि ताने अन्तर्यामियागिरुववनु. हेळहोदरॆ, इवॆल्लवू कडॆयल्लि अवन हॊट्टॆय ऒळगे\! इवॆल्ल अवन सम्मोहक व्यापारवे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आस्ते दग्धा पुराणां वपुषि सह-गणैर् दक्षिणे नाभि-पद्म-
 [[वृद्धयाढ्यो|वृद्ध्याढ्यो]] दिङ्-मुखस् तज्-जनित-विविध-[[वैविव्य|वैविध्य]]-युक्ताश् च लोकाः ।
@@ -46,9 +45,10 @@ This is how he loves to confuse you:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-ब्रह्मा चापि चतुर्मुखस्स्वजगता नाभीपुढे वर्तते रुद्रश्च त्रिपुरान्तकः किल हरेः पार्श्व श्रितो दक्षिणम् । प्रत्यक्षोऽपि भवेन्निजे तु जगति स्वस्यावतारादसौ ! यद्युच्येत हरेः प्रभावजलधिर्भूयानगाधोऽद्भुतः ॥  
-!  
-प्रथमशतकम् ।
+ब्रह्मा चापि [[चतुर्मुखजगता|चतुर्मुखस् स्व-जगता]] नाभी-पुटे वर्तते,  
+[[रुद्र, त्रिपुरा कः|रुद्रश् च त्रिपुरान्तकः]] किल हरेः पार्श्वं श्रितो दक्षिणम् ।  
+[[प्रत्यक्षॆ७पि भवेजे तु|प्रत्यक्षो ऽपि भवेन् निजे तु]] जगति स्वस्यावताराद् असौ !  
+[[यद्युच्यत|यद्य् उच्येत]] हरेः प्रभाव-जलधिर् [[भयानगाधो७द्भुतः|भूयान् अगाधो ऽद्भुतः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -174,7 +174,7 @@ In a manner of talking, these (great qualities of the Lord are innumerable, but)
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:9. The Lord’s avatāras are for the annihilation and the reestablishment**
 
@@ -293,10 +293,104 @@ In this context, if somebody, out of doubt stated, ‘if the meaning is describe
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र!! ऎ-(चतुर्दशलोकाधिपत्यदिन्द) उच्छायवन्नु पडॆदि रुव, दिशै मुर्क-चतुर्मुखनु, पडैत्र- सृष्टिसिद, नल् उलकमुम् विलक्षणवाद प्रपञ्चवू, तानु तानू तुलत्तु-नाभितलदल्लि, इदर्म स्थलवन्नु पडॆदिरुवल्लि; तिरिपुरम् ऎरित्तव-त्रिपुरदहन नन्नु माडिरुववनु (रुवनु), वलत्तर्न - बलगडॆयल्लिरुववनु; पिन्नु म्-मत्तू, अर्व-आ सर्वेश्वरनु, पुलप्पड-कण्णिगॆ दृश्यनागु वन्तॆ, ताने-तानॆ, र्त उलकल् – तन्न लोकदल्लि अकर्न 
-- (अवतरिसि) ऒळगॆ इरुववनु, शैलप्पुकिल्-हीगॆ हेळलु नावु उद्देशि सिदरॆ, इवै-ई गुणगळु, पिन्नु इन्नू, वरिसउळ ऒळगॆ ऒळगॆ अगाधवागि काणुवुवु. इवॆ अर्व तुयन्नु इवुगळॆल्ला अवन मायॆ 
-ये (अवनु माडुव अद्भुत कृत्यगळ).
+(९) वलत्तर्न तिरिपुरमरित्तवॆनिडं पॆ तु  
+तलत्तु, ऎदिमुर्क पडॆ नल्लुलकमुम्  
+तानु, पुलप्पड प्पिन्नु तन्नु लकलकत्तर्न ताने  
+लप्पुकलि पिन्नु वबखुळ विद्यॆयर्व तुयक्कॆ ॥
 
-ता॥ चतुर्दशलोकगळिगू अधिपतियागि उन्नत पदवियल्लिरुव चतुर्मुखनु तानु सृष्टिसिद लोकगळॊडनॆ सर्वॆश्वरनाद श्रीमन्ना रायणन नाभिपुटदल्लि अडगि इरुत्तानॆ; त्रिपुरदहनवम्माडिद रुद्रनु अवन बलपार्श्वदल्लि सेरिकॊण्डिरुत्तानॆ. मत्तु आ सर्वेश्वरनु आश्रितर कण्णिगॆ दृश्यनागुवन्तॆ ताने तन्न प्रपञ्चदल्लि अवतारगळन्नू माडि वासमाडुत्तानॆ. हीगॆ नावु अवन मायाचेष्टितगळन्नु हेळलुपक्रमिसिदरॆ, अवन गुणगळु अत्यद्भुतवागियू अगाधवागियू इन्नू ऒळगॆ ऒळगॆ गुप्तवागिये काणुवुवु. इवुगळॆल्ला अवन अत्य मृुतवाद मायाचेष्टितगळागि लोकगळन्नॆल्ला भ्रमिसुवन्तॆ माडुत्तवॆ.
+[[P34]]
+
+**ता॥** चतुर्दश-लोकगळिगू अधिपतियागि उन्नत-पदवियल्लिरुव चतुर्मुखनु तानु सृष्टिसिद लोकगळॊडनॆ सर्वेश्वरनाद श्रीमन्-नारायणन नाभि-पुटदल्लि अडगि इरुत्तानॆ; त्रिपुर-[[दहनवम्माडिद|दहनव माडिद]] रुद्रनु अवन बल-पार्श्वदल्लि सेरिकॊण्डिरुत्तानॆ. मत्तु आ सर्वेश्वरनु आश्रितर कण्णिगॆ दृश्यनागुवन्तॆ ताने तन्न प्रपञ्चदल्लि अवतारगळन्नू माडि वास माडुत्तानॆ. हीगॆ नावु अवन माया-चेष्टितगळन्नु हेळलुपक्रमिसिदरॆ, अवन गुणगळु अत्यद्भुतवागियू अगाधवागियू इन्नू ऒळगॆ ऒळगॆ गुप्तवागिये काणुवुवु. इवुगळॆल्ला अवन [[अत्य मृुतवाद|अत्यद्भुतवाद]] माया-चेष्टितगळागि लोकगळन्नॆल्ला भ्रमिसुवन्तॆ माडुत्तवॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वलत्तऩऩ् तिरिपुरम् ऎरित्तवऩ्, इटम्पॆऱत् तुन्तित्  
+तलत्तु ऎऴु तिचैमुकऩ् पटैत्त नल्लुलकमुम् ताऩुम्  
+पुलप्पटप् पिऩ्ऩुम् तऩ्ऩुलकत्तिल् अकत्तऩऩ् ताऩे  
+चॊलप्पुकिल्, इवैपिऩ्ऩुम् वयिऱ्ऱुळ इवै अवऩ् तुयक्के.  
+
+valattanan tiri-puram erittavan iDam peRat tundittalattu ezhu tiSai-mukan paDaitta nal ulagamum tAnum pulappaDap pinnum tan ulagattil agattanan tAnE Solap pugil ivai pinnum vayiRRuLa ivai avan tuyakkE.
+
+[[P106]] tundit-talattu ezhu tiSai mukan paDaitta nal ulagamum tAnum tundit talattu iDam peRa, tiri-puram erittavan valattanan; pinnum tan ulagattil pulappaDa tAnE agattanan; Solap pugil, pinnum ivai vayiRRuLa; ivai avan tuyakkE. - The fourfaced brahmA who was born from the navel of BhagavAn has a place of sustenance at that same lotus navel, along with the worlds that he created; rudran who is credited with destroying the three cities in the form of the three asura-s, has a place of protection on the right side of emperumAn. While He is thus Supreme above all else, still He takes incarnations and presents Himself in that same world for all of us to see. If we are to list His kalyANa guNa-s, there are infinite such guNa-s that we don't even realize. Our inability to realize Him fully is just another of His mAyA-s.
+
+svAmi DeSikan captures the essence of this pASuram through the words "SarvAdeh svA'nga dAnAt" - Because He has offered a place of protection for rudra etc. in His body. SrImad TirukkuDandai ANDavan refers us to the following from moksha dharma, which conveys the same message: paSya ekAdaSa me rudrAn dakshiNam pArSvam ASritAn (moksha dharma 36.11). Even when BhagavAn shows His extreme saulabhyam by offering places of protection to rudra and brahmA in His own tirumEni, and even though He has given them the same treatment as He has given to PirATTi by offering a place in His tirumeni to them (refer to NammAzhvAr's pASuram ERALum iRaiyOnum tiSai muganum tirumagaLum kURALum tani uDamban - tiruvAi. 4.8.1), and even when He has revealed His superiority over all through His incarnations, still there are those who are confused about who the Supreme Deity is (ivai avan tuyakkE). The fact that BhagavAn is a sulabhan in not only revealed by His offering a place of protection to brahmA and rudra in His body, but also by His taking incarnations in the world in which even the likes of brahmA and rudra don't set foot, just to be accessible to His devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram, AzhwAr explains that sarvEsvaran incarnates into this world (which is part of his wealth) for the pleasure of his devotees.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that while brahmA, rudhran et al become established due to their dependence on emperumAn, he descends into this world like a common man and makes them bewildered by his actions.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+ninth pAsuram – In previous pAsuram(s), AzhwAr explained the inferior nature of brahmA, rudhran et al and supremacy of sarvEsvaran (srIman nArAyaNan). In this pAsuram, he explains that brahmA, rudhran et al depend on sarvEsvaran and become successful in their tasks.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to periyavAchchAn piLLai‘s introduction. Though srIman nArAyaNan is the cause for brahmA, rudhran et al, he appears in this world where even those dhEvathAs will not step in. The reason for this is explained by himself as in bhagavath gIthA 4.8 “*parithrANAya sAdhUnAm…*” (to protect my devotees, to annihilate the miscreants and to establish dharmam, I take birth again and again). He appears mainly to cultivate the devotion of his devotees and to create devotion in others; destroying the miscreants is just a side effect \[In arumpatham, it is explained further – This is based on emperumAnAr‘s explanation in gIthA bhAshyam for this slOkam where he says “*Anushangikasthu dhushkruthAm vinAsa:*” (destroying of miscreants is secondary, that which follows the primary aspect)\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ezhu thisaimukan – brahmA (who has four faces for each of the four directions) who has greatness (of controlling fourteen layers of the universe)  
+padaiththa – created by  
+nallulagamum thAnum – the beautiful universe and himself  
+thundhiththalaththu idam peRa – having in the broad naval  
+thiripuram eriththavan – rudhran who performed thripura dhahanam (burning of the three towns)  
+valaththanan – one who is present on the right side of the body as mentioned in mOksha dharmam 167.51 “*pasyaikAdhasa mE rudhrAn dhakshiNam pArsvamAsrithAn*” (See the eleven rudhras who are situated on my right side)  
+pinnum – even after giving a place in his body for those who consider themselves as supreme and protecting them  
+pulappada – to be visible for those who long for him by saying as in thiruvAimozhi 8.5.2 “*kANavArAy*” (please come in front of me so that I can see you)  
+thAnE – himself who is not bound by any karmA etc  
+than ulagaththil – in his own world  
+agaththanan – having descended/incarnated  
+solappugil – trying to highlight these  
+ivai – these many different qualities  
+pinnum – subsequently  
+vayiRRuLa – there are many other different qualities which are still hidden (yet to be revealed)  
+ivai avan thuyakku – he makes everyone become bewildered
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+brahmA who has the greatness of being the controller of fourteen layers of this universe is given a place in sarvEsvaran‘s broad naval along with his universe. rudhran who is the destroyer of the three towns is given a place on the right side of sarvEsvaran‘s body. Even after giving space to such dhEvathAs who at times consider themselves to be supreme, he also descends into this world which is his own property even though he is not bound by any karmA (to take birth). When we try to explain these qualities, we realise that there are still lot more qualities of him which are hidden. Such is his nature that he makes everyone become bewildered.
+
+*vayiRRuLa* can also be considered as keeping everything inside his stomach during praLayam. *thundhi* is the thamizh word for *nAbhi* (naval).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation. Why is it difficult to understand and surrender to him then? Those who are not friendly to him cannot understand his nature. emperumAn keeps them chained in this samsAram due to their having no interest in him.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valaththanan thiripuram eriththavan* – AzhwAr is elaborating the points explained in pAsuram 6 and pAsuram 7 in this pAsuram. Being proud after destroying the three towns, rudhran realises his true nature after becoming a part on the right side of srIman nArAyaNan‘s body as mentioned in mOksha dharmam 167.51 “*pasyaikAdhasa mE rudhrAn dhakshiNam pArsvamAsrithAn*” (See the eleven rudhras who are situated on my right side).
+- *idampeRath thundhiththalaththu ezhuthisaimukan padaiththa nallulagamum thAnum* –  having the great brahmA in the vast naval as explained in gIthA 11.15 “*brahmANamIsam kamalAsanastham*” (rudhran who is under the control of brahmA, who is sitting on a lotus flower).
+- These are representative of emperumAn protecting them in all manner. *ezhuchchi* means having the capability to control the universe containing fourteen layers . *nallulagam* – good world – since emperumAn himself descends here.
+- As explained in thiruvAimozhi 4.8.1 “*ERALum iRaiyOnum thisaimukanum thirumagaLum kURALum thaniyudamban*” (emperumAn gives different parts of his body to rudhran – one who rides the bull, brahmA – who has four faces, srI mahAlakshmi et al). Instead of giving the same place, i.e., his private quarters (srI mahAlakshmi‘s residence) to every one, he allocates different places to each person. His divine form is the abode of everyone.
+- Are these dhEvathAs (brahmA, rudhran et al) present in the specific parts of the body of emperumAn all the time (like srI mahAlakshmi always staying in his chest)? When there is a danger, emperumAn gives his body as a safe-haven to these dhEvathAs. Since this is a great quality of emperumAn, AzhwArs enjoy this quality always in him (as if they are there always). Small-town kings, ministers etc., may have their own palaces etc., but will always like to be honored in the emperor’s palace. Similarly, these dhEvathAs like their place on emperumAn‘s divine body. Just as when there is flood/danger in srIrangam, everyone would move inside the adaiyavaLainthAn (seventh prAkAram which is like a fort) and when the floods drain (or the dangers disappear) they will return to their location, these dhEvathAs would reside in emperumAn‘s divine body sometimes and at other times they will be back in their places.
+- *thannulagaththil agaththanan* – The one who has given place for brahmA, rudhran et al in his body, will descend into this world, where even they don’t want to step in.
+- *pulappada* – to be seen by his dear devotees as explained in thiruvAimozhi 8.5.2 “*kANavArAyay enRenRu kaNNum vAyum thuvarndhu*” (my eyes/mouth are dried up craving to see you). For such persons he cannot show his vision by just his sankalpam, he has to be physically present in front of them to satisfy their desires. This is explained in thiruvAimozhi 3.1.9 “*mazhungAdha gyAnamE padaiyAga malarulagil thozhumbAyArkkaLiththAl un sudarchchOdhi maRaiyum*” (if you just present your divine vision in their minds and not physically be present in front of such devotees, your radiance will decrease).
+- *solappugil ivai pinnum vayiRRuLa* – He is so great that he becomes the child of dhaSaratha, nandhagOpa et al, who were created by brahmA. Not only that, when dhaSaratha said “I am giving you my kingdom” and later said “no kingdom, you have to go to the forest”, he accepted that. Similarly when nandhagOpa gave him a stick and said “go, herd the cattle”, he happily accepted that too. Such are his unfathomable qualities. It can also be said as “his protecting everyone during praLayam by keeping everyone inside his stomach/body”.
+- *ivai avan thuyakkE* – As explained in gIthA 7.14 “*mama mAyA dhurathyayA*” (my material world is difficult to cross over) – for those who are unfortunate, he does not allow them close to him and when they try to move away from him, he lets them do that. Since he is indifferent towards you, you cannot understand his glories.
+</details>
 </details>
 </details>

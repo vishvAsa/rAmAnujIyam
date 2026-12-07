@@ -1,7 +1,6 @@
 +++
 title = "०८ पेय् मुलैयुण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६२ - ०८</summary>
 
 पेय्मुलै युण्डु सगडम् पाय्न्दु मरुदिडैप्  
@@ -14,7 +13,7 @@ title = "०८ पेय् मुलैयुण्डु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पिशाची-स्तनं पीत्वा शकं प्रहत्य् अर्जुन-मध्ये, गत्वा समूलं पातयित्वा पक्षि-मुखं विदार्य गर्ज संहृतवन्तम्। शुद्ध-स्मितं बिम्बाधरम् उपकारकं कदा वा वयं प्राप्नुमः सखि! यथा मातरो [[लज्जेरन्। ॥ ८ ॥|लज्जेरन् ॥ ८ ॥]]
 </details>
@@ -35,7 +34,7 @@ O friend, when will we join him and make our mother ashamed?”
 गॆळति, राक्षसिय मॊलॆयन्नुण्डु, बण्डियन्नॊदॆदु, अर्जुन वृक्षगळ नडुवॆ होगि अवुगळन्नु बेरु सहित बीळिसि, पक्षिय बायन्नु सीळि, मदगजवन्नु कॊन्द शुद्धवाद मन्दहासद कॆन्दुटिय स्वामियन्नु नावु सेरुवुदु अदॆन्दिगो? तायन्दिरु नाचुवन्तॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निपीय पृथु-पूतना-स्तनम् उदस्य [[चानोऽर्जुनौ|??]]
 प्रविश्य च निपात्य पाटित-बकास्य-[[मस्तद्विपम्|मत्त-द्विपम्]] ।
@@ -106,13 +105,13 @@ The Nāyakī enumerates the deeds of Lord Kṛṣṇa, directed towards the anni
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 महोपकारकम्, ‘गुण-हीनः’ इति वदन्त्यो मातरः, ‘इमं किल वयं गुण-हीन इत्य् अवदाम इति यथा लज्जिता भवेयुः तथा वयं तं पश्येम’ इत्य् आह। स स्व-सत्तां सम्पाद्य, अस्मत्सत्ताम् अदात्; वयं तत्-सत्ता-प्रयुक्तं फलं प्राप्नुमः कदेत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 पिशाची-स्तनम् इत्यादि - पूतनयागताम् आपदं तीर्त्वा, ज्ञात्वा [[रक्षणमनाव- श्यकं|रक्षणम् अ-नावश्यकम्]] यथा स्यात् तथा, रक्षणाय स्थापिते [[शकट असुरावेशेनोपागच्छति|शकटे ऽसुरावेशेनोपागच्छति]], तम् अनायासेन भक्त्वा; रिखन्, मार्गे निर्विवरं स्थितयोर् यमलार्जुनयोर् मध्ये गत्वा। [[समलं|समूलं]] पातयित्वा - स्वयं ताभ्यां निर्मुक्तो गत इत्य् एव न, किंतु तौ मूलेन सह भक्त्वा पातयित्वा गतः; यद्वा, मालतीम् अपचीयापातयत्। बकासुरस्य मुखं विदार्य, कुवलयापीडं [[भक्तवन्तम्|भङ्क्तवन्तम्]]। शुद्ध-स्मितं [[बिम्बाधर मुपकारक्रम्|बिम्बाधरम् उपकारकम्]] - प्रतिबन्धकतयागतानां प्रबलत्वे ऽपि स्व-वीरत्वस्यापर्याप्त-पात्रत्वात् स्मितं कुर्वन् स्थितः। परिशुद्ध-दन्त-पंक्तिम्, बिम्ब-समानाधरवन्तम्। अवदात-स्मितम्, रक्ताधरम् उपकारकम्। इदानीं तं नाशयितुं विचार्य [[मडलं|मण्डलम्]] गृह्णाति चेत् तत्-कृतम् उपकारं किमर्थं वदति? इति चेत्, अयं खल्व् अस्यास् तन्-नाशन-विचार-प्रकारः - भयम् उत्पाद्य मुखं प्रदर्शयितुं विचारयति न तु तन्-नाशम् उद्दिश्य करोति। उपकारकम् - ‘एतान् उपकारान् सर्वान् स्वार्थे कृतवान्’ इति जानाति। कश्चन द्राविड-संकेतः, स च एवम् - “पुष्प-दत्त-संश्लेषः, जल-दत्त-संश्लेषः, गज-दत्त-संश्लेष इति। तत्र प्रथमः -- अस्याम् उद्याने पुष्पम् अपचेतुं निर्गत्य पुष्पम् अपचिन्वानायाम्, एकस्यां शाखायाम् औन्नत्येनालभ्यतया स्थितं पुष्पम् अभिलषमाणायाम्, तत्, स्वात्मानम् अनाहत्यारुह्यापचित्य ददाति चेत्, ‘अयं स्वम् अनाहत्य अस्मद्-अभीष्टं निर्वर्तितवान्’ इति तद्-अर्थं स्वात्म-प्रदानम्। द्वितीयस्तु - नूतन-जल-क्रीडां गत्वा जले ऽवगाह्य क्रीडन्ती तदा, मज्जन्तीम् उद्धरति चेत्, तद्-अर्थं स्वात्म-प्रदानम्। तृतीयस्तु --
 
@@ -122,7 +121,7 @@ The Nāyakī enumerates the deeds of Lord Kṛṣṇa, directed towards the anni
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — महोपकारक प्रभु को 'गुणहीन' बताने वाली मातायें अपने कथन पर, जिस प्रकार लज्जित हों उस प्रकार क्या मैं, उन का दर्शन पा सकूँगी ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -178,5 +177,93 @@ The Nāyakī enumerates the deeds of Lord Kṛṣṇa, directed towards the anni
 
 प्रति वेट्‌ मुलै उण्णु - पूतनॆयस्तनवन्नु हीरि, शकटम् पाय्सन्नु - शकटवन्नु मर्दनमाडि, मरुदु इडैफोम् - यमळा र्जुन वृक्षगळनडुवॆ होगि, मुदल् शाय्तु-बेरु कित्तु बीळुवन्तॆ माडि, पुळ् वाय् पिळन्नु - बकपक्षिय बायन्नु सीळि, कळॆदु अट्ट- (कुवलयापीडनॆम्ब) गजवन्नु ध्वंसमाडिद, तूमुुवल् – शुचि स्मितवुळ्ळ, तॊण्णॆवाय्-बिम्बाधरवुळ्ळ, पिरान्य - उपकारकनाद स्वामियन्नु, तोरि- ऎलै सखिये!, 
 अयर् (अवनन्नु निन्दिसुव) जननियरु, नाण-लज्जॆ पडुवन्तॆ, याम् उलुकिनदु-नावु आश्रयि सोणवु, ऎन्नालो~यावागलो ? (नावु अवनन्नु आश्रयिसि दरॆ इवरिगॆ लज्जॆयागुवुदॆन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “Should we not have the vision of him in such a manner that the mothers who say emperumAn, who is a great benefactor, as guNahIna (one who is lacking good qualities), should feel ashamed of themselves that we have said such emperumAn to be lacking in good qualities?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “When will I attain emperumAn who effortlessly eliminates all hurdles?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. parAnguSa nAyaki says “He saved himself and thus saves us too; when will we reap the result of having him surviving?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pEy – the demon’s  
+mulai – bosom  
+uNdu – consumed  
+sagadam – Sakata \[wheel possessed by a demon\]  
+pAyndhu – jumped on  
+marudhu – arjuna tree  
+idai – in between  
+pOy – went  
+mudhal – along with the root  
+sAyththu – knocking down  
+puL – bakAsura, the bird \[demon in the form of a crane\]  
+vAy – mouth  
+piLandhu – tore  
+kaLiRu – kuvalayApIda, the wild elephant  
+atta – killed
+
+(smiling with disdain due to eliminating the confidence of the enemies)  
+thU – white  
+muRuval – shining smile  
+thoNdai – reddish like thoNdai (tindora) fruit  
+vAy – beautiful lips  
+pirAnai – the benefactor who enjoyed the gOpikAs, his devotees  
+thOzhi – Oh friend!  
+annaiyar – mothers (who blamed him)  
+nANa – to feel ashamed  
+yAm – we  
+uRuginRadhu – will attain  
+ennAL kolO – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the benefactor who enjoyed gOpikAs who are his devotees, has shining white smile and reddish thoNdai fruit like beautiful lips; after having consumed the milk from the demon’s bosom, jumped on the Sakata, knocking down along with the root while going in between the arjuna tree\[s\], tore the mouth of bakAsura and killed kuvalayApIda. Oh friend! when will we attain him to have the mothers feel ashamed?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pEy mulai* … – Escaping the danger which came through pUthanA; effortlessly breaking the Sakata (wheel) which rolled towards him, after being possessed by a demon and not giving enough time to avert the danger; while crawling casually, entering through the twin arjuna trees.
+- *mudhal sAyththu* – Not only he escaped from them, he destroyed them along with their roots;  alternative explanation – saying that he uprooted the arjuna trees. One who tore the mouth of bakAsura and who finished kuvalayApIdam.
+- *thU muRuval thoNdai vAyp pirAnai* – Though those inimical entities where very strong, they were not a real match for his chivalry and hence he stood there smiling. One who is having pure white teeth and thoNdai fruit like reddish lips. The benefactor who has white \[bright\] smile and reddish lips. Why is parAnguSa nAyaki listing his favours if she sets out to engage in madal to destroy him \[his reputation\]? This is how she plans to destroy \[this is the maximum she can do\] – she is trying frighten him and make him appear and is not really focussed on destroying him \[his reputation\].
+- *pirAnai* – She considers that emperumAn did all of those favours for herself. In thamizh culture, there is a particular \[romantic\] tradition, that is “*pUththaru puNarchchi, punal tharu puNarchchi, kaLiRu tharu puNarchchi*” (union of man and woman facilitated by the man presenting the flower she desires, union of man and woman facilitated by the man saving the woman from drowning in the river, union of man and woman facilitated by the man saving her from an enraged elephant). *pUththaru puNarchchi* – As the woman goes to the garden to pluck some flowers, the flowers are out of her reach in a tall branch. The man, ignoring his safety, climbs up the tree and gets her the flowers she desired. Being amazed by his commitment, she gives herself to him. *punal tharu puNarchchi* – As the woman goes into a newly flooded river to bathe and as she plays in the water, she starts drowning. The man, saves from from drowning and the woman gives herself to him. *kaLiRu tharu puNarchchi* – As the woman plays in the street, and gets caught by an \[enraged\] elephant, the man saves her and the woman gives herself to him. This tradition is explained by thamizh scholars; \[in this pAsuram\] it is explaining that he did all of these to protect \[attract\] her and she too obliged and gave herself to him; alternative explanation – this is parAnguSa nAyaki‘s greatness. She offers herself exclusively to him for helping her. There (in the different types of unions), different woman will become captivated for different man \[for different favours\] – here, since emperumAn did all the activities, she cannot refuse to become his.
+- *en nAL kolO yAm uRuginRadhu thOzhi* – He made us survive; now when will we attain him?
+- *thOzhi* – The friend is as described in SrI rAmAyaNam sundhara kANdam 37.5 “*SOkasyAsya kadhA pAram rAghavaOdhigamishyathi*” (When will SrI rAma cross over to the end of this sorrow?).
+
+Now we are not desiring to get in touch with him for our own sake, but
+
+- *annaiyar nANavE* – Right in front of the mothers who blame both of us as in “After being separated, she is not being patient for him to come on his own, and he too delayed his arrival”; they should be ashamed and put their heads down seeing emperumAn feeling shameful thinking “I have delayed so much that she even set out to engage in madal” as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshAhi mamAthulA*” (I am feeling immensely ashamed) and they should say “How could we have blamed such emperumAn?”.
+</details>
 </details>
 </details>

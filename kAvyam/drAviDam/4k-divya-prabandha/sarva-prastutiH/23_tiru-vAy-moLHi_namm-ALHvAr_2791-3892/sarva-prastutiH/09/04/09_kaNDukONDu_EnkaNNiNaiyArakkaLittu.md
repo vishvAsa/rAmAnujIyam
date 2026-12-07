@@ -1,7 +1,6 @@
 +++
 title = "०९ कण्डुकॊण्डु ऎन्कण्णिणैयारक्कळित्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१४ - ०९</summary>
 
 कण्डुकॊण्डु ऎन्कण्णिणैयारक्कळित्तु  
@@ -14,7 +13,7 @@ title = "०९ कण्डुकॊण्डु ऎन्कण्णिणै
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[P421]] दृष्टवान् अस्मि मन्-नेत्र-युगलस्यापर्याप्तिं हृष्टः सन्, प्राचीन-पापानि समूलं छित्त्वा । दासानाममृत-भोजनाय वाङ्माला अवदम्, अण्ड-स्थामर-स्वामि-दासो ऽहम् ॥ ९ ॥
 </details>
@@ -34,7 +33,7 @@ that are like nectar for his devotees.
 मॊदल पद्यदल्लि “निन्नन्नु काणबयसुत्तवॆ नन्नकण्गळु” ऎन्दु हेळिदआऴ्वाररु ईग स्वामि यन्नु साक्षात्करिसिकॊण्डमेलॆ, तन्न ऎरडूकण्गळु तृप्तियागुवन्तॆ अवनन्नु नोडिदम ऎन्नुत्तारॆ. अदरिन्द बहळ सन्तोषपट्ट अवरु, अवन दर्शनदिन्द तानु “बहळ हिन्दिनिन्दलू माडिद पाप, कर्मगळॆल्लवू, स्पल्पवू वासनॆयू मिगदमतॆ नाशवागि होदवॆन्नुत्तारॆ. हीगॆ वैकुण्ठदल्लिरुव देवतॆगळिगॆ स्वामियादवनिगॆ दासनादनानु, अवनविषयदल्लि आसॆयुळ्ळवरिगॆ अमृतदन्तॆ भोग्यवागुव स्तोत्रगळ मालिकॆयन्नु रचिसिद्देनॆ.” ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आतृप्ति वीक्ष्याक्षि-युगस्य हृष्टश्
 [[छित्वा|छित्त्वा]] पुरा-कर्म स-वासनं च ।
@@ -82,13 +81,13 @@ Blessed am I to feed the devout with this nectarean hymnal.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 स्वस्य अनुभवं प्राप्य तद् उपरि, श्री-वैष्णवानां भोग्यं तिरुवाय्-मोलि-प्रबन्धं गीतवान् अस्मीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 दृष्टवान् अस्मि - “अहमाह्वयामी”त्य् उक्ता श्रान्तिः सर्वापि यथा निवर्तेत तथा दर्शनं लब्धवान् । मन्-नेत्र-युगलस्यापर्याप्ति - “द्रष्टुम् अभिलषति मन्-नेत्रम्” इत्य् उक्त-नेत्र-श्रम-निवृत्तये [^421_1] । [[नेत्रयुगलस्याऽऽपर्याप्ति-दृष्टवानस्मि|नेत्र-युगलस्यापर्याप्ति-दृष्टवान् अस्मि]] - क्षुधिताः “उदरस्यापर्याप्तिं” भुक्तवान् इति यथा [[वदेयुस्थथा|वदेयुस् तथा]] । हृष्टः सन् - व्याकुलं मनो यथा हृष्टं स्यात् तथा । प्राचीन-पापानि समूलं [[छित्वा|छित्त्वा]] - तस्याः प्रीतेर् मध्य-भित्ति-रूपाणि प्राक्तन-कर्माणि सवासनं निवर्त्य । दासानाममृत-भोजनाय [[वाङ माला|वाङ्माला]] अवदम् - मत्-पर्यन्तम् एव न अभवं वैष्णवानामपि उपकारं कर्तुं भाग्यवान् अभवम् । “अहमपि भुक्त्वा, मम परिकरमपि जीवयित्वा मम वधूनामप्य् आतिथ्यं कर्तुं समर्थो जातः” इति वदन्त इव । [[वाङ माला|वाङ्माला]] अवदम् - तदीय-शेषत्व-पर्यन्तं फलं लब्धवान् । लब्धस्य फलस्य गौरवस्यैतादृशत्वात् इदं च स्वयंभुवा साधनेनागतम् एकं न भवति । अण्ड-स्थामर-स्वामि-दासो ऽहम् - सर्वेश्वरेण विषयीकृतो ऽभवम् ॥ ९ ॥
 
@@ -97,7 +96,7 @@ Blessed am I to feed the devout with this nectarean hymnal.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मैंने प्रभु का अनुभव प्राप्त कर उससे आगे श्रीवैष्णवों का भोग्य ( प्रिय) प्रबन्ध 'सहस्रगीति' का गान किया; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -157,5 +156,85 @@ Blessed am I to feed the devout with this nectarean hymnal.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Not stopping with enjoying the Lord himself, the Āḻvār extends the delight to others around and to posterity through generations. Indeed, this confers on him a greater joy than that resulting from the severance of his age-long sins and the glorious vision of the Lord. Many indeed are the poets of this world but none has declared the intention in composing the poems, in the manner the Āḻvār has done, in this song. Tiruvāymoḻi has been graciously composed by the Saint in order to nourish the Lord’s devotees with the nectarean sweetness of its contents. The opening word “Bhaktāmṛtam”, the ambrosia for God-lovers, in the opening invocatory śloka, composed by Śrīman Nāthamuni, is derived from this song, based on the Āḻvār’s intention, as set out, in this song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr becomes pleased saying “I got to enjoy emperumAn and got to sing thiruvAimozhi to be enjoyed by SrIvaishNavas”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en kaNgaL – my eyes (which are with gyAnam (knowledge) and prEmam (love))  
+iNai – pair  
+Ara – to be fully satisfied  
+kaNdu koNdu kaLiththu – saw and felt joyful
+
+(due to this svarUpa gyAnam (knowledge about the true nature))  
+paNdai – ancient  
+vinai Ayina – all hurdles such as ahankAra, mamakAra etc  
+paRROdu – with the trace  
+aRuththu – eliminated  
+aNdaththu – in paramapadham  
+amarar perumAn – the apt lord who is the leader of nithyasUris  
+adiyEn – I (who am an eternal servitor)  
+thoNdarkku – for his servitors  
+amudhu uNNa – to joyfully experience  
+sol mAlaigaL – the vAchika kainkaryam (service in the form of speech), in the form of a garland of words  
+sonnEn – I did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I saw and felt joyful to have my pair of eyes to be fully satisfied; all my ancient hurdles such as ahankAra, mamakAra etc with the trace, were eliminated; I did vAchika kainkarayam in the form of a garland of words for the joyful experience of the servitors of the apt lord who is the leader of nithyasUris in paramapadham. In this pAsuram, the following aspects are explained:
+
+- the svarUpa gyAnam (knowledge about the true self) which is revealed in first word of thirumanthram \[Om\]
+- the elimination of hurdles which is highlighted in the middle word \[nama:\]
+- bhagavAn being the recipient of kainkaryam \[nArAyaNa\] and the way kainkaryam is performed \[Aya\], both of which are explained in the final word, and
+- the essence of thirumanthram which is servitude towards emperumAn‘s devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdu koNdu* – Saw \[emperumAn\] to have all my suffering, which was said in thiruvAimozhi 9.4.2 “*nAn azhaippan*” (I call out), eliminated.
+- *en kaN iNai Ara* – To have the suffering of my eyes, which was said in thiruvAimozhi 9.4.1 “*karudhum en kaNNE*” (My eyes desire), removed
+- *kaN iNai Ara – kaNdu koNdu* – Like a hungry person would say “*vayiRAra uNdu*” (eating to the full satisfaction of the stomach).
+- *kaLiththu* – Bringing joy in the heart which was agitated.
+- *paNdai vinai Ayina paRROdu aRuththu* – Eliminating, along with the trace, the previously accumulated karma which was the hurdle for this joy.
+- *thoNdarkku amudhu uNNach chol mAlaigaL sonnEn* – Not just enjoying myself, but also became a benefactor for vaishNavas, similar to those who would say “I ate, my limbs lived and became capable to feed my relatives as well”.
+- *sol mAlaigaL sonnEn* – I got the benefit of serving your devotees. Looking at the result which is attained, this could not have been achieved by my own efforts.
+- *aNdaththu amarar perumAn adiyEnE* – I was accepted by sarvESvaran.
+</details>
 </details>
 </details>

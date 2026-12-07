@@ -1,7 +1,6 @@
 +++
 title = "०९ तेवर्मुनिवर्क्कु ऎन्रुम्काण्डर्करियन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५८ - ०९</summary>
 
 तेवर्मुनिवर्क्कु ऎन्रुम्काण्डर्करियन्  
@@ -14,7 +13,7 @@ title = "०९ तेवर्मुनिवर्क्कु ऎन्रु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 देवानां मुनीनां सर्वदा द्रष्टुम् अशक्यस्य, त्रयाणाम् आदेर् एक-त्रिलोकी-निर्वाहकस्य । देवस्य सादर-नित्य-वास-स्थानस्य [[निरुनावायः|तिरुनावायः]], के वोपगमनं प्राप्नुयुर् इतः परं हन्त !! ॥ [[६|९]] ॥
 </details>
@@ -34,7 +33,7 @@ How can we go and see the god?
 It is a pity!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सुरर्षि-दुर्दर्श-तनोस् सदैक-
 स्यादेस् त्रयाणाम् अवितुस् त्रि-लोक्याः ।
@@ -87,21 +86,21 @@ Whom the sages and Celestials cannot without His grace attain?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 एवम् उक्ताव् अप्य् एक-विशेष-कटाक्षाकरणात्, 'अहम् अनया ऽऽशया सह [[नक्ष्यामि|नङ्क्ष्यामि]], मद्-अभिमतं प्राप्स्यन्ति के वा भाग्याधिकाः'  
 इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 देवानां मुनीनां सर्वदा द्रष्टुम् अशक्यस्य — ब्रह्मादीनां सनकादीनां च स्वयत्नेन सर्वदा-विशेषेण द्रष्टुम् अशक्यतया स्थितस्य । त्रयाणाम् आदेः - ब्रह्म-रुद्रयोर् मध्ये आगत्य अवतीर्य तयोर् निर्वाहक-भूतस्य; ब्रह्म-रुद्रेन्द्रादीनां निर्वाहक-भूतस्येति वा । एक-त्रिलोकी-निर्वाहकस्य - इन्द्र-मुखेन स्थित्वा त्रिलोकीं रक्षतीत्य् एतद् उच्यते; अथवा, अधः उपरि मध्ये च विद्यमानानां सर्वेषां लोकानाम् अद्वितीय-नायक इत्य् उच्यते । देवस्य – सर्व-विसजातीयस्य । सादर-नित्य-वास-स्थानस्य तिरुनावायः - एवं सर्व-निर्वाहकः, स्वस्येत्य् एक-निकेतन-शून्य एको निकेतनं प्राप्त इव, 'आश्रित-रक्षणस्य अनुकूलः देशः' इत्य् अत्यादरं कृत्वा वर्तते यत्र तस्य देशस्य । के वोपगमनं प्राप्नुयुर् इतः परम् अहं नश्यामि इतः परं प्राप्तुं तिष्ठन्ति के वा ? 'न ते मनुष्याः' (तै॰ आ॰ ६) इत्य् उक्त-प्रकारेण, ते मनुष्यान्तरङ्गत्वेन वा मनुष्यान्तर्गता न [[भवंति|भवन्ति]] । 'इतः परम्' इति पदेन - अहं नष्ट इत्य् उच्यते इति सूच्यते । 'हन्त' इति पदेन मम विद्यमानं (स॰ २६१४) तस्य विद्यते इति तु न लब्धम् । न ते मनुष्याः = ते मृत्वा जनिष्यत्सु अन्तर्गता न भवन्ति । देवाः = ते नित्यानुभवं कुर्वत्स्व् अन्तर्गताः । य इत्य्-आदि = चतुर्दश-संवत्सरान् मृत्योर् अगोचराः स्थित्वा तस्मिन् प्रत्यागते तद्-अलंकृतं मुखं द्रष्टुं योग्या भाग्याधिकाः के वा ? अत्र, कादाचित्कानुभवं कुर्वन्तः, नित्यानुभवं [[कुर्वद्भूयोऽपि|कुर्वद्भ्यो ऽपि]] श्रीमन्त एव; 'आकाशस्थेभ्यो ऽपि श्रीमन्त एव' (तिरुवि॰ ७६) । वर्षे पञ्चदशे पुनः = चतुर्दशसु वर्षेषु व्यतीतेषु पञ्चदशे वर्षे वर्तिष्यमाणाः किल दर्शनं प्राप्नुयुः । कालो नष्ट इति तिष्ठति चक्रवर्ती ॥ [[६|९]] ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से प्रार्थना करने पर भी जब विशेष कृपा-कटाक्ष न मिला, तब 'मैं इस आगा के साथ ही नष्ट हो जाऊँगा, न जाने मेरे अभीष्ट फल को कौन भाग्यशाली जन प्राप्त करेंगे' यह हार्दिक दुःख, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -159,5 +158,79 @@ Whom the sages and Celestials cannot without His grace attain?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār wonders who indeed shall be lucky to achieve his ambition of enjoying, at close quarters, the lovely Lord at Tirunāvāy, once he gave up his body without realising it. Going to Tirunāvāy should not be taken literally and it should not be questioned what precludes one from reaching it. What the Saint actually aspires for is the Eternal Land (Heaven), the transcendent abode of the Lord, enshrined in Tirunāvāy, the first and foremost, the great ordainer of the worlds and the exalted Celestials.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “I am perishing here  in not seeing thirunAvAy. Now, who are those fortunate ones who enjoy thirunAvAy?” as dhaSaratha chakravarthi said in “*nathEmanushyA: dhEvA:*“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhEvar munivarkku – for all dhEvathAs and for sages such as sanaka et al
+
+(by their own effort)  
+enRum – at all times  
+kANdaRku – to see  
+ariyan – difficult  
+mUvar – brahma, rudhra et al  
+mudhalvan – one who is the cause for sustenance  
+oru – distinguished  
+mU ulagau – three worlds  
+ALi – being the controller (with his sankalpam (vow))  
+dhEvan – ISvara who is the abode of all auspicious qualities  
+virumbi – with great affection  
+uRaiyum – residing  
+thirunAvAy – thirunAvAy  
+andhO – alas!  
+ini – now  
+aNugap peRuvAr yAvar – who will reach there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+ISwara who is difficult to be seen for all dhEvathAs and for sages such as sanaka et al, who is the cause for sustenance of brahmA, rudhra et al, who is the controller of distinguished three worlds, is residing in thirunAvAy with great affection. Alas! Who will reach there now? Implies that when it is not attainable with such great love and intent, is it possible to attain it ever?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dhEvar munivarkku enRum kANdaRku ariyan* – One who is difficult to be seen for brahmA et al \[dhEvas\] and for sanaka et al \[sages\] always, by their own efforts.
+- *mUvar mudhalvan* – Incarnating amidst brahmA and rudhra \[as vishNu\] and controlling them; or being the controller of brahmA, rudhra and indhra.
+- *oru mU ulagu ALi* – Ruling over the three worlds \[bhU:, bhuva: and svarga\] through indhra; or being the distinguished leader of the three layered universe.
+- *dhEvan* – One who is different from all entities.
+- *virumbi uRaiyum thirunAvAy* – The abode where such emperumAn who is the controller of all, greatly relishes and stays in the abode as if he has no place to stay, thinking “This is the apt abode to protect my devotees”.
+- *yAvar aNugap peRuvAr ini* – I am perishing here; now who will get this! As said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathEmanushyA:*” (they are not humans), they cannot be counted along with humans. With “*ini*“, it is highlighted that “I am finished”. With “*andhO*“, it is implied that “Why is he not going through my state?”. “*nathEmanushyA:*” – they can not be counted along the mortal beings. “*dhEvA:”* – They have to be counted along with those who can eternally enjoy bhagavAn. “*yE chAru Subha kuNdalam …*” – Who is that most fortunate person who will get to see the decorated face of emperumAn after surviving for fourteen years \[bharathAzhwAn waiting for SrI rAma\]? Those who enjoy emperumAn here at a particular time are greater than nithyasUris who enjoy him constantly; thiruviruththam 79 “*viNNuLArilum sIriyarE*” (those who constantly worship emperumAn here in this word are greater than nithyasUris\]. “*varshE pancha dhaSE puna:*” – Only those who remain in the fifteenth year from now, after spending fourteen years, will get to see SrI rAma. dhaSaratha chakravarthi thinks that his time is up.
+</details>
 </details>
 </details>

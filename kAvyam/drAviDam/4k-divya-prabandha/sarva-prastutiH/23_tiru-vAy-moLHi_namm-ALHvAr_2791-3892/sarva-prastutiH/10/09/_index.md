@@ -1,10 +1,9 @@
 +++
 title = "+०९ शूळ्विशुम्बणिमुगिल्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 ([[ayafaa|वसन्ततिलका]])
 एवं मुनिस् स्व-पर-भक्ति-दशानुभूतिर्
@@ -13,7 +12,7 @@ title = "+०९ शूळ्विशुम्बणिमुगिल्"
 मां कुम्भघोण इति भावनयेति गोपम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् — शार्दूल-विक्रीडितम्
 </details>
@@ -64,5 +63,74 @@ title = "+०९ शूळ्विशुम्बणिमुगिल्"
 In the last decad, the Āḻvār had put the Lord, a very inconvenient question and thereby put Him in quite an embarrassing predicament. Shorn of all quibblings, the Lord would have had to say, in reply, that it was in the exercise of His unbridled independence that He had kept the Āḻvār, deep down in the mire of Saṃsāra for ages, and now, invoking the self-same trait of His, He has been pleased to extend all the favours, currently enjoyed by the Āḻvār. It would, however, be hardly appropriate for Him to say so, especially at this crucial juncture. For Him, it was now a veritable battle of wits and He skilfully tried to tide over this unenviable situation, rather, cover it up by calling upon the clouds and the oceans to roar like an orchestra, heralding the Āḻvār’s ascent to Heaven and the inhabitants of all the seven islands to bestow on him their choicest offerings. This is how the errant priest, officiating at marriage ceremonies, covers up his inadvertent mistakes in regard to the recital of the Mantras, that is, mixing up the wrong texts pertaining to the funeral obsequies, in between. On such occasions, which might, of course, be few and far between, the clever priest covers his awkwardness by vociferously commanding the piper and the drummer to play their notes in a crescendo, thereby drowning his egregious blunder in that babel.
 
 The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras, the Gandharvas and the Garuḍas in the upper regions, hailing the Āḻvār’s ascent to Heaven, are made to fall on the ears of the Āḻvār; the chanks and bugles sound all over, beautiful damsels with spear-shaped eyes sing in chorus the Āḻvār’s glory and the ‘Maruth Gaṇas’ and the ‘Aṣṭa Vasus’ keep chanting the ‘Stotras’, the laudatory hymns continually. The upward journey of the Āḻvār to Heaven through the famous “Arcirādi Mārga”, the propitiation of the Āḻvār by the Angels, *en route*, the Āḻvār’s entry into Heaven and the grand ovation accorded to him by the denizens on the yonder side, his access to the gem-set hall where Lord Mahāviṣṇu holds His ceremonial Durbar, duly conducted by the guides nominated for the purpose, and attainment of the Lord’s lotus feet—the whole panorama is brought by the Lord within the Āḻvār’s mental comprehension. The Āḻvār voices forth his experience, in this decad, in an esoteric manner, making it appear that the devotees of the Supreme Lord Śrīman Nārāyaṇa, Who ascended Heaven through this exalted route exclusively earmarked for them, were greeted all along the route and received with special honours by the denizens of the upper regions, showering praises on the new-comers, so on and so forth. It could also be deduced that the Āḻvār thereby intended to infuse confidence in the Śrī Vaiṣṇavas, the ardent devotees of Lord Mahā-Viṣṇu, that they too shall surely attain the bliss, currently experienced by the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad, AzhwAr mercifully explained how he was in the state of parabhakthi which is in the form of great desire to enjoy bhagavath vishayam, up to the end of previous decad; for such AzhwAr who is engaged in such experience, sarvESvaran thought “let us instill great desire in him to experience the full enjoyment” and thought to grant him the vision of travelling through archirAdhi mArgam (the path which leads to paramapadham) and attaining the ultimate goal and to make it part of his paragyAnam \[which is the state of having clear internal vision of bhagavAn as if seeing with external eyes\]. AzhwAr highlights the following aspects of such sarvESvaran:
+
+1.  his completeness in auspicious qualities which are enjoyable 2.  his natural lordship 3.  his ability to make us exist fully for him 4.  his completeness in enjoyability 5.  his being the lord of SrI mahAlakshmi which is the cause for such enjoyability 6.  his symbols which show his lordship 7.  his being greater than all due to reclining on \[milky\] ocean etc 8.  his easy approachability for his devotees 9.  his residing in paramapadham 10. his welcoming in paramapadham
+
+Such sarvESvaran grants the vision of archirAdhi mArgam which is the path taken by bhAgavathas who are liberated, the welcoming/guidance of AdhivAhikas who are present there, the reaching of the special abode named paramapadham and becoming part of the assembly of nithyasUris. Becoming greatly blissful, AzhwAr mercifully explains such vision of how a bhAgavatha who is liberated, is welcomed in paramapadham.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+AzhwAr acquired parabhakthi which occurs in paramayOgis (great sages) and experienced the various aspects of such parabhakthi until the end of previous decad; now, as he realised that there is nothing left for him to enjoy here, he desired “let us ascend to paramapadham”; ISvara who is more eager than AzhwAr himself, to carry AzhwAr to paramapadham quickly, to cause great thirst in AzhwAr to match the enjoyment which is present in paramapadham, granted the vision of of his true nature, forms, qualities and wealth in a shining manner as if AzhwAr is seeing them with his external eyes. That is – archirAdhi mArgam which is well-known in vEdhAnthams, how emperumAn himself grants his presence to eliminate the sorrows at the time of AzhwAr shedding his body, the welcoming of the personalities who are present en route to paramapadham, the paramapadham which is reached by travelling through that route, how the nithyasUris would come and welcome AzhwAr, how the divine consorts along with their lord SrIvaikuNtanAthan come forward and welcome AzhwAr, the manner in which emperumAn is mercifully seated along with his divine consorts, to be worshipped by the nithyasUris and how AzhwAr joyfully remains without any worries amidst the nithyasUris who are the ultimate goal, are all mercifully revealed to AzhwAr; AzhwAr becomes pleased, and is mercifully explaining through anyApadhESam (speaking generally as the journey of an AthmA who is being liberated). AzhwAr speaks about this great favour done to self by emperumAn as if it was done to all vaishNavas (devotees) – that is what is termed as anyApadhEsam; the purpose of this is to make those who remain in this material realm think “We will also certainly attain the same result as AzhwAr”.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr desires to reach paramapadham quickly and emperumAn desires to carry AzhwAr to paramapadham even more quickly. But before that, emperumAn desires to increase AzhwAr’s desire to reach paramapadham and hence shows the archirAdhi gathi (the path leading to paramapadham) which is explained in vEdhAntham. AzhwAr enjoys that and reveals how all the SrIvaishNavas travel in this archirAdhi gathi and unite with nithyasUris (eternal residents of paramapadham) there, in this decad, to instill faith in the SrIvaishNavas that all of them will achieve the same feat.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+परमबदत्तुक्कु विरैन्दु सॆल्लवेण्डुम् ऎऩ्ऱ ऎण्णम् आऴ्वारुक्कु एऱ्पड, ऎम्बॆरुमाऩुक्कुम् इवरैप् परमबदत्तुक्कु अऴैत्तु पोगुम् आसै मिगवुम् अदिगमाग, अदऱ्कु मुऩ् आऴ्वारुक्कुप् परमबदत्तै अडैवदिल् आसैयै मेलुम् अदिगमाक्क वेण्डुम् ऎऩ्ऱु ऎण्णि वेदान्दत्तिल् सॊल्लप्पट्ट अर्च्चिरादि कदियैक् काट्टिक्कॊडुत्ताऩ्। आऴ्वार् अदै अऩुबवित्तु अन्द अर्च्चिरादि मार्क्कत्तिल् श्रीवैष्णवर्गळ् ऎल्लोरुम् पोगुम्बडियैयुम् परमबदत्तै अडैन्दु अङ्गे नित्यसूरिगळुडऩ् इरुप्पदैयुम् इन्दप् पदिगत्तिल् वॆळियिडुगिऱार्, ताऩ् पॆऱ्ऱ पेऱु ऎल्ला श्रीवैष्णवर्गळुक्कुम् किडैक्कुम् ऎऩ्ऱु अवर्गळ् विच्वसिप्पदऱ्काग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः
+
+  
+आळ्वाररु परमपदक्कॆ वेगवागि सेरलु बयसुत्तारॆ. ऎंपॆरुमानरु आळ्वाररन्नु इन्नू वेगवागि तलुपिसलु बयसुत्तारॆ. आदरॆ अदक्कू मुन्न ऎंपॆरुमानरु आळ्वारर परमपदद आसॆयन्नु इन्नू हॆच्चिसलु इच्छिसुत्तारॆ. आद्दरिंद अर्चिरादि गति (परमपदक्कॆ तलुपुव दारि)यन्नु तोरिसुत्तारॆ. इदु वेदांतदल्लि विवरिसलागिदॆ. आळ्वाररु इदन्नु आनंदिसुत्तारॆ मत्तु हेगॆ ऎल्ला श्रीवैष्णवरू ई अर्चिरादि गतियल्लि प्रयाणिसि, नित्यसूरिगळ (निरंतरवागि परमपददल्लि वासिसुववरु) जॊतॆगॆ सम्मिलनवागुत्तारॆ ऎंदु बहिरंग पडिसुत्तारॆ. ई पदिगॆयल्लि श्रीवैष्णवरिगॆ नंबिकॆयन्नु बलपडिसलु ऎल्लरू साधनॆय बळिक अदन्ने हॊंदुत्तारॆ ऎंदु दृढपडिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+आळ्वारु त्वरगा परमपदमु चेरुकोवालनि कोरुकुंटुन्नारु, भगवानुडु  आळ्वारुनि अंतकंटे त्वरगा परमपदानिकि तीसुकु वॆळ्लालनि आशिस्तुन्नाडु. कानी दीनिकि मुंदु, परमपदमु चेरुकोवालने आळ्वारु कोरिकनु मरिंत पॆंचालनि भगवानुडु वारिकि वेदांतमुलो विवरिंचबडिन अर्चरादि गतिनि (परमपदानिकि वॆळ्ळे दारि) चूपिस्तारु. अर्चरादि मार्गान्नि आळ्वारु दर्शिंचि तृप्ति चॆंदि, श्रीवैष्णवालंदरू ई गॊप्प घनतनु पॊंदुतारु अन्न विश्वासमु कलिगिंचडानिकि,  श्रीवैष्णवुलु ई अर्चरादि मार्गमुलो प्रयाणिंचि ऎला नित्यसूरुलतो (परमपद नित्य निवासितुलु) एकं अवुतारो ई पदिगमुलो आळ्वारु विवरिस्तुन्नारु.
+</details>
 </details>
 </details>

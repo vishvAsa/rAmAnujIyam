@@ -1,7 +1,6 @@
 +++
 title = "०८ कोळिळैत्तामरैयुम् कॊडियुम्पवळमुम्विल्लुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२६ - ०८</summary>
 
 कोळिळैत्तामरैयुम् कॊडियुम्पवळमुम्विल्लुम्  
@@ -14,7 +13,7 @@ title = "०८ कोळिळैत्तामरैयुम् कॊडि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 हरणोद्युक्तं तामरसं लता-प्रवालं चापः स्यूताः सूत्रेण शीतल-मुक्ता-पल्लवः शीतल-वर्धमान-चन्द्रमाः । कान्त्याभरणवद्-वर्धमान-ज्योतिर्-मण्डलो वा कृष्णस्य, कान्त्याभरण-सुन्दर-मुखं भूत्वा पापिष्ठाया मम प्राणं गृह्णाति ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ I have done bad karma.”
 ईवरॆगू आऴ्वाररु कृष्णन मुखदल्लिरुव ऒन्दॊन्दे अवयवगळ सौन्दर्यवन्नु वर्णिसि, अम ऒन्दॊन्दु तन्नमनस्सन्नु अपहरिसि, हिंसिसुत्तिवॆ ऎन्दरु. ईग आऎल्ला अङ्गगळू ऒट्टागि ऒन्दु कडॆसेरि, ऒन्दु ज्योतिर्मण्डलदन्तॆ प्रकाशमानवागि हॊळॆयुत्ता तन्न मनस्सन्नु कॊळ्ळॆ हॊडॆयुत्तिवॆ ऎन्दु हेळुत्तिद्दारॆ. भगवन्तनिगॆ अवन कान्तियुळ्ळ सौन्दर्यवे आभरण. ऎरडु तावरॆ हूगळन्तिरुव अवन कण्णळू, सुन्दरवाद बळ्ळिय चिगुरिनन्तह किविगळू मुत्तुगळन्नु जोडिसिट्टन्तह दन्तपङ्क्तियू, हवळद चूरिनन्तह तुटिगळू, बिल्लिनन्थाहुब्बुगळू ऎल्लवू ऒट्टागि सेरिद चन्द्रनन्तॆ प्रकाश वागि हॊळॆयुत्तिरुव अवन सुन्दरवाद गुण्डुमुखवू पापियाद नन्नप्राणवन्नु अपहरिसि, हिंसिसुत्तिदॆ.” ऎन्नुत्तारॆ, आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्व-श्री-भूषं सरोज-द्वयम् अपि च लता विद्रुमं चाप-युग्मं
 स्व-श्री-भूषाश् च मुक्ताः किसलय-युगली शीतलो वाऽर्ध-चन्द्रः ।
@@ -86,13 +85,13 @@ And His beaming face peeps out to sap this sinner’s life alas!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 "शिरोभूतस्य मुखस्थाने ऽव स्थाप्य प्रदर्शनम् अनुचितम्" इति पूर्वं बाधितवन्ति सर्वाणि मिलित्वैकमुखान्य् आगत्य बाधन्त इत्य् उच्यते । इतस्ततः शिथिलीभूय वर्तमान-सेना, शत्रुषु सन्नद्धेषु समूह्यैकदैव प्रेषितेव प्रत्येकं बाधितवन्ति सौन्दर्याणि सर्वाणि संघीभूयागत्य बाधन्त इति तत्-प्रकार उच्यते —
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 हरणोद्युक्तं तामरसम् — तामरस-जातेर् एकत्वे ऽपि तत्रावान्तर-भेदो ऽस्ति; [[यज्जातीय- मतिमनोहरं|यज्-जातीयम् अति-मनोहरं]] तद् अत्र विवक्षितम् । अथवा, [[मनसोऽपहरे|मनसो ऽपहरणे]] उद्युक्तं तामरसम् इत्य् अर्थः; स्वसौन्दर्येण तेजसा च चित्तापहारीति यावत् । अनेन नयनम् उक्तम् । लता — नासिका । प्रबालः — श्रीमद्-अधरः । चापः — श्रीभ्रूः । स्यूताः सूत्रेण शीतला मुक्ताः — स्वकान्त्या शोभमानाः ।
 
@@ -103,7 +102,7 @@ And His beaming face peeps out to sap this sinner’s life alas!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — शत्रु के प्रति एक साथ भेजी गई सेना के आक्रमण सदृश, पूर्वोक्त सभी सौन्दर्य एक साथ आकर मुझे पीड़ा पहुँचा रहे हैं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -163,5 +162,96 @@ And His beaming face peeps out to sap this sinner’s life alas!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The aggregate charm of the various limbs of the Lord, detailed in the seven preceding songs, each one of which is a decoration by itself, is reflected in Kaṇṇaṉ’s beaming face, a veritable region of radiance galore, which has, however, a devastating effect on the Saint in his present disconsolate state. If he sinks down instead of being boosted up by the glowing vision of the Lord’s superlative charm, it is because of his sins which preclude the external perception of the Lord’s charm as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki explains how the beauty of his face starting with his divine eyes along with all the previously explained limbs, is tormenting her.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. “Thinking ‘We cannot leave everything to the forehead’, all the previously explained limbs are tormenting me together” says AzhwAr. When the enemies arrive, as one would gather all the scattered armies and push forward at the enemies, AzhwAr is explaining how all the limbs which individually tormented are now coming together to torment him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOL – (its own) radiance  
+izhai – having as ornament (for itself)  
+thAmaraiyum – lotus flowers \[divine eyes\]  
+kodiyum – creeper \[divine nose\]  
+pavaLamum – coral \[divine lips\]  
+villum – bow \[divine eye brows\]  
+kOL – (its own) radiance  
+izhai – having as ornament (for itself)  
+thaN – cool  
+muththamum – pearl \[divine teeth\]  
+thaLirum – sprouts \[divine ears\]  
+kuLir – cool  
+vAn – beautiful  
+piRaiyum – crescent \[divine forehead\]
+
+(these)  
+kOL – to have  
+izhaiyA – as ornament (for self)  
+udaiya – having  
+kozhum – complete  
+sOdhi vattangol – is it a jyOthirmaNdalam (a sphere of radiance)?  
+kaNNan – krishNa’s
+
+(having the limbs which are explained through the examples, such as divine eyes, divine nose, divine lips, divine eyebrows, divine smile, divine ears and divine forehead)  
+kOL – radiance  
+izhai – to be the ornament  
+vAL – radiant  
+mugamAy – as the divine face  
+kodiyEn – me who is having cruel sin (of being tormented by his beauty), my  
+uyir – life  
+koLginRadhu – is stealing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it a complete jyOthirmaNdalam with lotus flowers, creeper, coral, bow, cool pearl, sprouts, cool beautiful crescent having its own radiance as ornament? krishNa’s radiant divine face which is itself an ornament, is stealing the life out of me, who is having cruel sin.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOL izhaith thAmaraiyum* – Though the species of all lotus is the same, there are different internal varieties such as poRkAl thAmarai, nURkAl thAmarai etc; here it is talking about nURkAl thAmarai (izhai – nUl – string/thread); alternatively, saying “lotus which is focussed on stealing”; another explanation – lotus which is having its beauty itself as an ornament; another explanation – lotus which is having its radiance as an ornament. Divine eyes.
+- *kodiyum* – divine nose.
+- *pavaLamum* – divine lips.
+- *villum* – divine eyebrows.
+- *kOL izhaith thaN muththamum* – The cool divine teeth which are having their radiance as an ornament. Alternative explanation – The cool divine teeth which appear like pearls strung on a thread.
+- *thaLirum* – divine ears.
+- *kuLir vAn piRaiyum* – divine forehead. The eyes, the one who said “I am the strong nose”, the one \[lips\] who spoke about the mouth, the eyebrows which bent saying “did the lips become great?”, the one remained at the forefront \[teeth/smile\], the ears which stood up on hearing the name, the forehead which thought itself as the leader of all, together tormented.
+- *kOL izhaiyA …* – Is it a jyOthirmaNdalam which is having many ornaments? Allegorical. Alternative explanation – Is it a jyOthirmaNdalam which is having its own beauty as an ornament?
+- *kaNNan kOL izhai …* – Having krishNa’s beauty itself as an ornament and having radiant face, as the reason.
+- *kodiyEn uyir koLginRadhE* – It is so tragic that I have performed sin to make me lose my life when I should get it \[by seeing his beauty\]. The radiant sphere of light which is decorated, is stealing the life out of me who is having the sin which makes me perish while I should be living.
+</details>
 </details>
 </details>

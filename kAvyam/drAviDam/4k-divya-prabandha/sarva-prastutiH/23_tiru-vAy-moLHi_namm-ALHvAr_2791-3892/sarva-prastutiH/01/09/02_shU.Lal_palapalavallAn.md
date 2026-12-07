@@ -1,7 +1,6 @@
 +++
 title = "०२ शूऴल् पलपलवल्लान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८० - ०२</summary>
 
 सूऴल पलबल वल्लाऩ् तॊल्लैयङ् गालत् तुलगै 
@@ -34,7 +33,7 @@ and rests on the vast ocean, he is near me:
 हलवारु अवतारगळन्नु बल्लवनू, पुरातनवाद सॊगसाद कालदल्लि ऒन्दु वराहनागि \(अवतरिसि\) भूलोकवन्नु हिडिदॆत्तिदवनू, केशवनू, नन्न स्वामियू, आनॆय कोरॆ हल्लन्नु \(दन्तवन्नु\) मुरिदु नाशपडिसिदवनू, देवतॆगळ योचनॆगॆ मीरिदवनू, आळवाद मत्तु विस्तारवाद कडलन्नु होलुववनू \(कडलल्लि कूडिकॊण्डवनू\) आद आ सर्वेश्वरनु नन्न मग्गुलल्लिये इद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नाना-कापट्य-शक्तः श्रित-सु-जन-वशीकार-हेतोः पुरा तत्-
 काले भूत्वाद्वितीयः किटिर् अवनिम् इमाम् उद्धरन् केशवो मे ।
@@ -44,7 +43,10 @@ and rests on the vast ocean, he is near me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-कुर्वंस्तामवतारसन्ततिमपि स्वेच्छाबलात्प्राक्तने काले दिव्यवराहमूर्तिरवनीमुद्धृत्य यः केशवः । मन्नाथः किल हैंस्तिगृङ्गभिदसौ देवैरवेद्यस्स्वयं गंम्भीरामृतवारिधौ महति यश्शेते स पार्श्वेऽस्ति मे ॥
+[[कुर्वंामवशालॆ सतिपि स्वच्छाबलात्मारने|कुर्वंस् ताम् अवतार-सन्ततिम् अपि स्वेच्छा-बलात् प्राक्तने]]  
+काले दिव्य-वराह-मूर्तिर् अवनीम् [[उद्र|उद्धृत्य]] यः केशवः ।  
+मन्-नाथः किल [[हस्तिदसौ|हस्ति-शृङ्ग-भिद् असौ]] देवैर् अवेद्यस् स्वयं  
+[[गम्यारामृतवारिधे|गम्भीरामृत-वारिधौ]] महति [[ते स पाश्व९ ७ मे|यश् शेते स पार्श्वे ऽस्ति मे]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -156,7 +158,7 @@ Of Viṇṇavar (Devas), He reclined on the deep and vast ocean.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:2. The Lord Śrīman Nārāyaṇa came nearer to Nammāḻvār**
 
@@ -254,14 +256,9 @@ Nammāḻvār in this stanza says, ‘the Lord whose presence was into my vicini
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! शूल्- अवतारगळु, पलसल अनेकाक, ऎल्ला- माडबल्लवनु, तॊ वर्दकदॆ, अनु कत्तु..यकालदल्लि (वराहकल्पादियल्लि), उलकै – भूमियन्नु, इन्नु - आद्वितीयवाद, केल्-वराहरूपियागि, आ-आगि, इदन - तर मलक्कॆ ऎत्तिद केशर्व - (प्रळयजलवल्ल सिक्तवाद कूदलुगळु) करारु, ऎन्नु डै अर्मा-नन्न स्वामियु, न कुवलयादव आनॆ, मरु * ऒशिता – कॊम्बन्नु मुरिदवनागि, एण्णर्व देवतिगळिगू, ऎण्णल् - चिन्निसलु, अरिर्या - अशकनागि, आ न” - गाढवाद, नॆडुम्-एशालवाद, कडल्-समुद्रदल्ल, शेर् न - शयनमाडिदव नागि, अवने – आ सर्वॆश्वरने, ऎ अरक - नन्न पारदल्लि 
-– आ ऎ 
-रुववनु,
+[[P93]] [[प्र!|प्र॥]] शूल्- अवतारगळु, पलसल [[अनेकाक|अनेकविध]], ऎल्ला- माडबल्लवनु, तॊ वर्दकदॆ, अनु कत्तु..यकालदल्लि (वराहकल्पादियल्लि), उलकै – भूमियन्नु, इन्नु - अद्वितीयवाद, केल्-वराहरूपियागि, आ-आगि, इदन - तर मलक्कॆ ऎत्तिद केशर्व - [[(प्रळयजलवल्ल|(प्रळयजलदल्लि]] सिक्तवाद कूदलुगळु) करारु, ऎन्नु डै अर्मा-नन्न स्वामियु, न कुवलयादव आनॆ, [[मरु * ऒशिता|मरुप्पै ऒशित्त]] – कॊम्बन्नु मुरिदवनागि, एण्णर्व [[देवतिगळिगू|देवतॆगळिगू]], ऎण्णल् - [[चिन्निसलु|चिन्तिसलु]], अरिर्या - [[अशकनागि|अशक्यनागि]], आ न” - गाढवाद, नॆडुम्-[[एशालवाद|विशालवाद]], कडल्-[[समुद्रदल्ल|समुद्रदल्लि]], शेर् न - शयनमाडिदवनागि, अवने – आ सर्वेश्वरने, ऎ अरक - [[नन्न पारदल्लि|नन्न पार्श्वदल्लि]] इरुववनु.
 
-ता॥ (हीगॆ समापवर्तियागिद्दवनु ईग नन्न पक्कदल्लिये बन्दु निन्तिदानॆन्दु हेळुत्तारॆ.) अनेकानेरावतारगळन्नु माडबल्लवनाद सर्वेश्वरनु वराहरूपियागि पूर्व कल्पदल्लि आवरिसि भूमियन्नु उद्धरिसि, कृष्णावतारदल्लि कुवलयापीठवॆम्ब आनॆय कॊम्बन्नु मुरि दु, देवतॆगळिगू अचिन वाद सहिमॆयुळ्ळवनागि, रार्णवशायि यागियू इरुव अवने नन्न स्वामियागि ईग नन्न पार्श्वदल्लि नि०तिदानॆ. 
-94 
-प्रथम दशक. 
-E
+ता॥ (हीगॆ [[समापवर्तियागिद्दवनु|समीपवर्तियागिद्दवनु]] ईग नन्न पक्कदल्लिये बन्दु निन्तिदानॆन्दु हेळुत्तारॆ.) [[अनेकानेरावतारगळन्नु|अनेकानेकावतारगळन्नु]] माडबल्लवनाद सर्वेश्वरनु वराहरूपियागि पूर्व कल्पदल्लि [[आवरिसि|अवतरिसि]] भूमियन्नु उद्धरिसि, कृष्णावतारदल्लि [[कुवलयापीठवॆम्ब|कुवलयापीडवॆम्ब]] आनॆय कॊम्बन्नु मुरिदु, देवतॆगळिगू [[अचिन वाद सहिमॆयुळ्ळवनागि|अचिन्त्यवाद महिमॆयुळ्ळवनागि]], [[रार्णवशायि यागियू|क्षीरार्णवशायियागियू]] इरुव अवने नन्न स्वामियागि ईग नन्न पार्श्वदल्लि [[नि०तिदानॆ.|निन्तिद्दानॆ.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -271,5 +268,110 @@ There are two different episodes about the Earth having been picked out of the o
 \(a\) Hiraṇyākṣa, the demon with golden eyes, had rolled up the Earth like a mat, tucked under his arm-pit and then hid himself inside the oceanic waters. Lord Viṣṇu, at the request of the Devas, incarnated as a Boar with a gigantic tusk, bent and protruding, chased the demon under the waters and forked the Earth out on the unique tusk.
 
 \(b\) At the end of the last epoch, Known as ‘Pādma Kalpa’ (the current one is Śveta Varāha Kalpa) Lord Śrīman Nārāyaṇa assumed the form of the Primordial Boar with the unique tusk, long and bent, and retrieved the Earth which had gone inside the watery expanse of the deluge.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P220]] चूऴल् पलपल वल्लाऩ् तॊल्लैयङ्कालत्तु उलकै  
+केऴल् ऒऩ्ऱाकियिटन्त केचवऩ् ऎऩ्ऩुटैय अम्माऩ्  
+वेऴमरुप्पै यॊचित्ताऩ् विण्णवर्क्कु ऎण्णलरियाऩ्  
+आऴनॆटुङ्कटल् चेर्न्ताऩ् अवऩॆऩ्ऩरुकलिलाऩे.  
+
+cUzhal pala pala vallAn tollai am kAllattu ulagaik kEzhal onRAgi iDanda kESavan ennuDai ammAn vEzha maruppai oSittAn viNNavarkku eNNal ariyAn Azha neDum kaDal SErndAn avan en arugalilAnE.
+
+"avan en arugalilAnE - He who is far, far away is getting closer to me - He is the same Lord who takes many different incarnations in the forms of different species with the aim of attracting His devotees, the same KeSavan who took the incarnation as the Great Boar to retrieve the Earth from below the seas, My own Lord KaNNan, the same One who broke the tusk of the elephant kuvalayApIDam, One who is beyond the comprehension of even the deva-s, and One who is reclining in the Milky Ocean - is getting closer to me after having shown all His kalyANa guNa-s and His divya ceshTita-s (His wonderful acts) to me and thus having attracted me to Him".
+
+AzhvAr's anubhavam is that BhagavAn takes different beautiful incarnations in which He performs many incomprehensible acts - such as retrieving the Earth from the depth of the ocean, easily breaking the tusk of the powerful elephant by name kuvalayApIDam, etc., just to attract the devotees. He shows His infinite kalyANa guNa-s to AzhvAr and attracts him first, and then gets even closer to AzhvAr.
+
+svAmi DeSikan describes AzhvAr's experience in this pASuram through the words 'atke ca dRshTam' - avan en arugal ilAnE - He is getting closer to me, [[P221]] after attracting me with his wonderful acts and His infinite kalyAna guNa-s - after these experiences have been digested. (One interpretation that SrI UV involves his use of the pATham 'arugal il' - il meaning 'dwelling' - One who has His dwelling place closer to me). Note that the word 'cUzhal' was used in the previous pASuram to indicate 'surroundings', and in this pASuram it is used to denote 'incarnations' - taken to 'surround' or attract the devotee to Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr feels satisfied that bhagavAn, beyond comprehension through the faculties of speech and mind of dhEvathAs such as brahmA, rudhra et al, descended into the milk ocean for them. Such emperumAn mesmerised AzhwAr by his incarnations, qualities and activities and transformed him to be his servitor. Such emperumAn arrived at his close proximity to give him the joy of his companionship.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that emperumAn who performed great favours for his devotees through his incarnations arrived at his close proximity.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – AzhwAr says “once I grasped emperumAn‘s presence in the vicinity and digested the impact of that, he arrived closer to me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUzhal – deceitful incarnations (for the purpose of attracting his devotees)  
+pala pala – many  
+vallAn – capable of assuming (out of his will)  
+thollai – ancient  
+am – beautiful (due to its assisting in incarnations)  
+kAlaththu – in the beginning of varAha kalpam  
+ulagai – the universe (submerged in the causal ocean)  
+kEzhal onRu Agi – becoming a unique boar  
+idandha – dug out  
+kEsavan – having beautiful kEsam (hair) (that has become wet due to contact with the causal water)  
+ennudai ammAn – being my master  
+vEzham – (having incarnated as krishNa), elephant named kuvalayApIdam (which was an obstacle)  
+maruppai osiththAn – one who broke its tusks  
+viNNavarkku – dhEvathAs (who are most knowledgeable)  
+eNNil – to comprehend  
+ariyAn – being very difficult  
+Azham – (again to help his devotees) being very deep  
+nedum – wide  
+kadal – kshIrArNavam – ocean of milk  
+sErndhAn avan – lying down there mercifully  
+en arugalilAn – arrived at a place which is close to me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is capable, purely out of his will, of assuming deceitful incarnations which will attract his devotees, who assumed the form of a wild boar with beautiful locks during the ancient beautiful time to rescue the universe from the causal ocean, who broke the tusk of kuvalayApIdam elephant, who is mercifully lying down in the deep and wide kshIrArNavam to help the  most knowledgeable  dhEvathAs (those who cannot comprehend such acts of emperumAn) arrived at a place which is close to me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzhal pala pala vallAn* – Here the term sUzhal (surrounding/deceit) indicates avathAram. Why is avathAram indicated as surrounding/deceit? Because he captures the jIvAthmAs by surrounding them through his incarnations.
+- *pala pala* – Indicates jAthi bhEdham (distinct species) and avAnthara bhEdham (different categories within the species).
+- *vallAn* – He is capable of assuming forms which cannot even be assumed by jIvAthmAs who acquire different forms based on their karma. \[jIvAthmAs’\] karmam is limited but \[bhagavAn‘s\] is capable of doing anything.
+
+Here, AzhwAr is explaining one such avathAram.
+
+- *thollai* – ancient. In the beginning of varAha kalpam \[kalpam is a day in brahmA containing 1000 chathur (kritha, thrEthA, dhvApara and kali) yugas. The current kalpa is named as svEthavarAha kalpa which is highlighted as part of sankalpams we perform during vaidhika karmAnushtAnam\].
+- *am kAlaththu* – the time when he manifested his form to all – that is why AzhwAr says “beautiful time”.
+- *ulagai* – Did he do this for thiruvadi (garudAzhwAr) or thiruvananthAzhwAn (Adhi sEshan)? No, he did it for the earth which is not at all qualified to even be thought about.
+- *kEzhal onRu Agi* – Should he not have assumed a form which fits his greatness? \[No, he assumed the form of a boar\].
+- *onRu Agi* – The form is so unique that, even if he (who is supreme) wants to assume the form again, he will not be able to do that. He assumed a form that would not shy away from water and mud. Since it was a form assumed by him, even if it seems lowly, it becomes radiant because of him. nAchchiyAr thirumozhi 11.8 “*panRiyAm thEsu*” (boar with radiance).
+- *idandha* – boars are naturally prideful. Since srIman nArAyaNan (husband of srI mahAlakshmi) assumed that form, the pride in that form is most explicit. He dug out the earth from the wall of the aNdam \[oval shaped universe that contains 14 layers starting from pAthALam up to brahma lOkam\].
+- *kEsavan* – prasastha kEsan (one who has beautiful locks). The beautiful form with nicely flowing hair.
+- *ennudai ammAn* – one who rescued me from this samsAram (which itself is annihilation).
+- *vEzha maruppai osiththAn* – One who effortlessly broke the tusk of the elephant named kuvalayApIdam. Similarly he who destroyed my senses (which are like elephants). This indicates that he is the destroyer of obstacles.
+- *viNNavarkku eNNal ariyAn* – The one who fought the elephant alone, is beyond the comprehension of brahmA, rudhran, etc.
+- *Azha nedum kadam sErndhAn* – Arrived in the milk ocean and lay down there to hear the complaints of such brahmA, rudhra et al.
+- *avan en arugalilAnE* – Unlike staying in-between \[kshIrAbdhi is not as far as paramapadham, but it is not very close either\], emperumAn came very close to me.
+</details>
 </details>
 </details>

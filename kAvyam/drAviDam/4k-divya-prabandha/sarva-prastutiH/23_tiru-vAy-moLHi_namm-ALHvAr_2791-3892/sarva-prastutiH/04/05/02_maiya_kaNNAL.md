@@ -1,7 +1,6 @@
 +++
 title = "०२ मैय कण्णाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६८ - ०२</summary>
 
 मैय कण्णाळ् मलर्मेलुऱैवा ळुऱैमार्बिऩऩ्,  
@@ -14,7 +13,7 @@ title = "०२ मैय कण्णाळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अञ्जन-नयन-पुष्पवासिन्य्-अधिष्ठित-वक्षस्कम्, रक्त-सुन्दर-विशाल-नयनं दिविषन्-नायकम् । पूर्ण-वाक्-स्वर-मालाभिः [[स्तुत्वाऽनुसन्धातु|स्तुत्वानुसन्धातुं]] प्राप्तवान्, उग्र-दुरितानि सर्वाणि विशाल-भूमौ यथा निवर्तेरन् ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ will not come to me:
 कप्पनॆय कण्णुळ्ळवळू, \(तावरॆ\) हूविन मेलॆ वासिसुववळू आदवळु नित्यवासमाडुव वक्षवुळ्ळवनू, कॆम्बण्णद सुन्दरवाद मत्तु विशालवाद कण्णुळ्ळवनू, परमपदवासिगळ स्वामियू आद सर्वेश्वरनन्नु सत्यपूर्णवाद मातुगळ हाडिन हारगळ मूलक, विस्तारवाद भूमियल्लि क्रूरवाद दुःखसङ्कटगळु नाशवागुवन्तॆ स्तुतिसि, अन्तरङ्गदल्लि पडॆदुकॊण्डिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नीलाक्ताञ्जन-दृक्-सरोज-निलया-वास्तव्य-[[वक्षस्थलं|वक्षःस्थलं]]
 [[विस्ताराण|विस्तारारुण]]-सुन्दराम्बुज-दृशं [[स्थगकसां|स्वर्गौकसां]] स्वामिनम् ।
@@ -137,7 +136,7 @@ And get all dire ills and evils rooted out.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 एतन्-महैश्वर्यस्य निदानं श्रियःपतित्वम् आह । सर्वेश्वर-प्रसादेन तद्-अभिप्रायं ज्ञात्वा वर्तयतो ब्रह्मणः प्रसादेन हेतुना, नारदादि-समक्षं हि श्रीरामायणं प्रस्तुतम् अभूत्; एतादृशाच् छ्रीरामायणात् स्वोक्त-प्रबन्धस्य आधिक्यम् आह । "लक्ष्मीकान्तेनानुगृहीत-शठकोपस्य" (भारते) इत्युक्त-प्रकारेण - तयोर् उभयोः प्रसादेन हेतुना किल् एते प्रबन्धाः जाताः । "सीतायाश् चरितं महत्" (रा॰ बा॰ ४.७) इत्य् उभयोस् तुल्यम्; "लक्ष्मीकान्त-कविर् यत्किञ्चिद् अहम् अभ्यस्तवान्" (भारते मोक्षप॰ १६४.४०) इत्य् अवदत् खल््व् अयम् अपि । स[^5_2_4] गीत्वा तम् एकम् एव आश्रयत्, तया साकं श्रावयित्वा तन्-मिथुनस्य मङ्गलाशासनं कर्तुं भाग्यवाञ् जातो ऽयम्[^5_2_5]; "अञ्जन-नयन-पुष्पवासिन्य्-अधिष्ठित-वक्षस्कं" किल काव्येन गीतवान् ।
 
@@ -146,7 +145,7 @@ And get all dire ills and evils rooted out.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 अञ्जन-नयना - "असितेक्षणे" (बोधायन-धर्मे) इत्य् उच्यते । श्रीमहालक्ष्मीः श्री-नेत्राभ्याम् एकदा ऽवलोकयति चेत्, एकेन वर्षेण इव सर्वेश्वरस्य श्री-विग्रहः शीतलो भवेत्; "वर्ष-नेत्र-युवतिः" (तिरुवि॰ ५२) खलु । अस्याः कटाक्षाभावाद एव अन्ये विरूपाक्षाः भवन्ति । [[श्रीरङ्गनायक्यं यद्- श्रविभ्रमभेदतः|नमः श्रीरङ्गनायक्यै यद्-भ्रूविभ्रम-भेदतः]] । ईशेशितव्य-वैषम्य-निम्नोन्नतम् इदं जगत्" (रङ्गरा॰ स्त॰ पू॰ ८ , तिरुप्प॰ १२) ॥ एकः सुन्दर-जामातृ-स्वामी भवति, एको भिक्षुको भवति च अस्याः सद्भावासद्भावः खलु । पुष्पवासिनी - छविमत्-तामरस-कुसुमे परिमलोपादानकेव जनिता । अवयव-शोभा सा, सौकुमार्यम् इदम् । अधिष्ठित-वक्षस्कम् - कुसुमे ऽपि काठिन्य-भयेन मन्दं मन्दं चरणं निक्षिपन्ती सा [[P74]] [[P75]] यत्र आदरेण वर्तते तादृश-वक्षस्कम् । श्री-जनक-राजकुमारी स्वामि-हस्त-ग्रहणानन्तरं श्री-मिथिलां नास्मरत्; तथा इयम् अप्य् अस्य वक्षो-रस-ज्ञानानन्तरं तामरसं न स्मरेत् । [[स्मर-त्रिदं|नोपजनं स्मरन्न् इदं]] शरीरम्" (छाँ॰ ८.१२.३) इति मुक्तः संसार-यात्रां न स्मरति, तथा इयं कुसुमं न स्मरति । रक्त-सुन्दर-विशाल-नयनम् — एकस्मिन् प्रदेशे मेघो वर्षति चेत् स शीतलो भवेत्, तथा अस्याः श्री-नेत्रे तस्य विग्रह-वर्ण-प्रवेशेन इयम् अञ्जन-नयना वर्तते; "अञ्जन-स्वभाव-विग्रहः" (तिरुवि॰ ६४) खलु । तम् एकाकारेण पश्यन्ती तिष्ठेद् इयम् । ताम् एकाकारेण पश्यन् तिष्ठति इति तस्या विग्रहस्य रक्तिम-प्रवेशेन स पुण्डरीकाक्षो वर्तते । "रक्ताङ्गनया वक्षस्य् आश्रितः श्रियः पतिः" (स॰ २.६.३) खलु । उभयोः प्रकारः [[उभयोर्तेत्रे|उभयोर् नेत्रे]] द्रष्टुं योग्यः । तस्य विग्रहो ऽस्याः नेत्रे दृश्यः, अस्याः विग्रहस् तस्य नेत्रे दृश्यः । [[अनयोर्ने|अनयोर् हि]] संश्लेष एतादृशः । रक्ते दर्शनीये विशाले नयने यस्य तम् । अस्मिन् कविः विज्ञापयति, श्रुत्वा तत्-प्रयुक्त-प्रीति-स्रोतसा स श्रियं पश्येत्, "सा अन्यपरताम् अकृत्वा [[तच्छृण्वि|तच् छृणु]]" इति प्रेरयेत् - एवं खलु श्रूयते । दिविषन्-नायकम् - एतन्-नेत्रावर्तस्य अधो वर्धमानो देश उच्यते । एतन्-नेत्र-सौन्दर्यापादितोन्मादाः, एतन्-नेत्र-सौन्दर्यम्, एतन्-मिथुन-सौन्दर्यं च कानन-चन्द्रिका न स्याद् यथा तथा अनुभवस्य भोक्तारो यस्य सन्ति तम् । "तामरस-नयनं दिविषत्-स्तुत्यं प्रधान-नाथम्" (स॰ ७.६.३) इत्युक्त-प्रकारेण । श्रीमहालक्ष्म्यां तस्मिंश् च सह-स्थितयोः, नित्यसूरिषु सङ्घीभूय पङ्क्तिशः स्थितेषु खलु काव्यम् अश्रावयत् । पूर्ण-वाक् - विषय-वैलक्षण्यम् अनुसन्धाय कविः गातुं निश्चित्य, "यतो वाचो निवर्तन्ते" इति निवृत्तिं विना, विषयस्य अनुरूपाणि वचांसि प्रयुज्य काव्यं गातुं भाग्यं प्राप्तवान् । पूर्ण-शब्देन - [[नंबिडयम्|नम्बियम्]], महत्त्वं चोच्यते, श्लथ-बन्धत्वं विना पदानां मिथः सुघटनावत्त्वं वा, विषयस्य सर्वतः कवलीकरणं वा । स्वर-मालाभिः - परिमल-प्रचुर-मालावत् शृण्वतां व्यामोहो यथा स्यात् तथा स्वराधिक्यम् उच्यते । स्तुत्वा ऽनुसन्धातुं प्राप्तवान् - "मनः पूर्वो वागुत्तरः" (कृ॰ यजुषि कां॰ ७ प्र॰ ५ अनु॰ ३) इति नियतिर् नास्त्य् अस्य । स्मृत्वा न कृतेव स्तुतिः । तस्य स्मृतेर् अनपायात् समीचीन-क्रमा भवतीयम् । "ममाग्रे वदन्तम्" (रा॰ सु॰ १६६) इत्य् अवोचत् खलु । "जिह्वायां प्रथमम् आगत्य प्रविश्य समीचीन-भोग्य-काव्यं परिशुद्ध-प्रथम-भक्तानां स्वयं [[स्वमुक्तवान्|स्वयम् उक्तवान्]]" (तिरुवि॰ ५२) अतः सुक्रमो भवेत् । [[किरीटिनिट|किरीटिनि इव]] विह्वलानि करणानीव, अत्रापि प्रत्येकम् अनुभवति । स्वयम् अपि करणानीव अन्वितवान् । "लिखितवान् मां तव प्रथमं भक्तत्वेन" (स॰ ६.४.११ [स॰ दादा ११]) दास्य-रसानभिज्ञं माम्, "अयम् अस्मदीयः" इति "तत्र लिख" इति स्थापितवान् त्वद्-अङ्गीकारम् अवलम्ब्य मदीय-प्राक्तन-कर्माणि वासनया सह दूरीकृतवान् । "गीतेन" इत्यादि[^5_2_16] गीत-काव्य-मार्गेण सर्वज्ञः सर्वशक्तिस् त्वं मम हृदये स्थितिं प्रकाशितवान् । कृष्णपुरवासि-स्वामिन् श्री-कृष्णपुरम् अगापयत् । गायन-विनायक-स्थलम् एतादृशम्[^5_2_17] । तथैवास्य वाक्-काव्यम् अगायत, अयम् वयम् इव अनुसन्दधौ केवलम् । उग्र-दुरितानि सर्वाणि - "अवश्यम् अनुभोक्तव्यम्" इत्युक्त-प्रकारेणानुभवेन विनाश्यानि कर्माणि कार्त्स्न्येन नष्टानि । विशाल-भूमौ यथा निवर्तेरन् - एतद्-विभूतौ स्थिति-दशायाम् एव एतत्-सर्वाणि गतानि इति वादयति [[भगदवनु- भवजन्यवैशद्यम्|भगवद्-अनुभव-जन्य-वैशद्यम्]] । [[P76]] ताल-च्छायम् इव माम् एकम् एव न आरक्षत्, "ग्रामो देशो लोकश् च स्वात्मेव" यथा स्यात्, तथा मद्-आवास-विभूतौ विद्यमानानि कर्माणि सर्वाणि नेशुः इति वा । अथवा, "विशाल-भूमौ" इत्य् अत्र - विशाल-पदेन विस्मयनीयत्वाभिधानात् अन्यत्र वर्तमानस्य अन्यत्र विस्मयनीयता-भानात्, अयम् वैलक्षण्येन स्थित्वा सप्तसु लोकेषु उक्तवान् परमपदे तिष्ठन्न् इव" इति वदेत् । भावना-प्रकर्षेण तत्रत्यतया भासते, मनसस् तत्र स्थितत्वात् ॥ २ ॥
 
@@ -156,7 +155,7 @@ And get all dire ills and evils rooted out.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त ऐश्वर्य का मुख्य कारण लक्ष्मीपतित्व का वर्णन, इस गाथा से किया जा रहा है। सर्वेश्वर की कृपा से उनके अभिप्राय को जानने वाले ब्रह्माजी के आशीर्वाद से श्रीनारद के समक्ष महर्षि वाल्मीकि से प्रकट होने वाले श्रीरामायण की अपेक्षा, अपने प्रबन्ध की विशेषता का प्रतिपादन, प्रस्तुत गाथा से कर रहे हैं ।
 
@@ -220,5 +219,89 @@ And get all dire ills and evils rooted out.
 \(i\) It is lakṣmī, the Goddess of plenty and riches, who adds lustre to the Lord’s glory by making His chest, her permanent abode. This glorious conjunction, which the Āḻvār praises, cures all ills and evils. If the Divine Mother looked at the Lord full in the face just once, the latter would feel exhilarated, cool and pleasant, as at the end of a heavy downpour. It is indeed a matter of reciprocity that Lakṣmī’s eyes are dark and the Lord’s eyes are red, the red complexion of the former having got transplanted in the eyes of the latter and the latter’s dark complexion having likewise been transposed, when they gazed at each other.
 
 \(ii\) It is significant that there is no mention in the text, as to whose ills have been rooted out by the Āḻvār’s hymns. Evidently, it is intended to be of universal application and not parochial, benefiting the Āḻvār only, like the poor shade, thin and small, cast by the palmyrah tree.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram, AzhwAr mercifully explains emperumAn‘s lakshmInAthathva (being the divine lord of SrI mahAlakshmi) which is the cause for this great wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I sang the praises of emperumAn who is having the relationship with SrI mahAlakshmi which is the cause for this greatness, to remove all troubles which are related to this material realm”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr mercifully explains emperumAn‘s Sriya:pathithva (being the lord of SrI mahAlakshmi) which is the cause for this great wealth. By the grace of brahmA who conducts the world by the grace of emperumAn as per emperumAn’s desire, through nAradha et al, SrImath rAmAyaNam came about; here, AzhwAr mercifully highlights the greatness of his prabandham over such great SrI rAmAyaNam. As said in thiruvAimozhi 8.8.11 “*thirumAlAl aruLappatta SatakOpan*” (nammAzhwAr, who was blessed by SrIman nArAyaNa), these prabandhams of AzhwAr came about as a result the mercy of the divine couple. “*sIthAyAScharitham mahath*” (the epic which narrates sIthA’s greatness) is equally applicable for both (SrI rAmAyaNam and thiruvAimozhi); AzhwAr too said in thiruviruththam 48 “*thirumAlavan kavi yAdhu kaRREn*” (In what way will I know SrIman nArAyaNa’s glories?). vAlmIki composed \[SrI rAmAyaNam\] and made SrI rAma listen to it alone \[without the presence of sIthA\]; AzhwAr made him listen along with SrI mahAlakshmi and performed mangaLASAsanam to the couple \[praising them\]; AzhwAr glorified “*maiya kaNNAL malar mEl uRaivAL uRai mArbinan*” (one who who is having on his chest, the dark-eyed SrI mahAlakshmi, seated on a lotus flower).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maiya – (as she is always residing in his chest \[and looking at him\] his black complexion got transferred to her eyes and being naturally known as asithEkshaNA (black-eyed), beyond all of these) as if applied with black pigment  
+kaNNAL – having eyes  
+(more than this matching beautiful form)  
+malar mEl uRaivAL – most enjoyable lakshmi having been born in and residing in the lotus flower, and having high heritage and a form which is embodiment of the fragrance of the flower  
+uRai – most enjoyable abode where she eternally resides  
+mArbinan – having the chest  
+seyya – (by constantly enjoying the lotus coloured mahAlakshmi through his eyes, acquiring more redness on top of the naturally) reddish  
+kOlam – having beauty  
+thadam – expansive (out of great excitement in love)  
+kaNNan – having divine eyes  
+viNNOr – letting nithyasUris (eternally free souls of paramapadham) experience (such mutual and enjoyable togetherness)  
+perumAn thannai – sarvESvara, who is their lord  
+moyya – collected together (like when they recite sAma gAnam \[that part of vEdha which is sung as hymns\])  
+sollAl – made with words  
+isai – having tune  
+mAlaigaL – with garlands  
+viyal – vast  
+gyAlaththu – while being in this world  
+veyya – (as said in “*na thathra sancharishyanthi*“) that which causes grief  
+nOygaL muzhudhum – all sorrows (such as avidhyA (ignorance), karma (actions), vAsanA (impressions), ruchi (taste), prakruthi sambandham (bondage))  
+vIya – to be destroyed (so they don’t ever occur)  
+Eththi – praise  
+uLLa – experience in my heart (his happiness revealed in his face, the one who is known as sthavapriya (one who likes to be praised))  
+peRREn – got
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Most enjoyable lakshmi who is born in and residing in the lotus flower, and since having high heritage and a form which is embodiment of the fragrance of the flower, who is having eyes which look as if they are applied with black pigment; sarvESvara is having the chest which is the most enjoyable abode where she eternally resides and having reddish, beautiful, expansive, divine eyes and who is the lord of nithyasUris, is letting them experience \[such mutual and enjoyable togetherness of him and SrI mahAlakshmi\]; I got to praise such emperumAn to destroy all sorrows which cause grief, with garlands of words collected together, while being in this vast world, and experience in my heart, his happiness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maiya kaNNAL* – She is said as SrI rAmAyaNam sundhara kANdam 16.5 “*asithEkshaNA”* (black-eyed). If periya pirAttiyAr glances at sarvESvaran with her divine eyes once, he will cool down as if drenched in heavy rain; she is said in thiruviruththam 52 as “*mazhaik kaN madandhai*” (lady having cool rain like eyes). Those who are not seen by her become virUpaksha (having deformed-eyes like rudhra). SrIrangarAja sthavam “*nama: SrIranganAyakyai yath bhrU vibhrama bhEthatha: \|* *IsEsithavya vaishamya nimnOnnatham idham jagath \|\|”* (I worship SrI ranganAchchiyAr whose eyebrow movements (her desire and reaction revealed through that) determine the fate of jIvAthmAs (whether one is rich or poor, learned or illiterate, etc).); one being azhagiya maNavALap perumAL (SrI ranganAthan) and another being bikshuka (rudhra, who begs for alms) \[are based on her divine glance\].
+- *malar mEl uRaivAL* – One who is born in the fresh lotus flower, having the buds/fragrance of the flower as the raw material. Previously (maiya kaNNAL) explains her beautiful features; here her tenderness is explained.
+- *uRai mArbinan* – One who has the chest which is the permanent residence of SrI mahAlakshmi, for whom even residing on a flower is difficult to handle \[she is so tender\]. Just as SrI janaka rAja’s divine daughter (sIthA) never once thought about \[going to\] mithilA after marrying perumAL \[SrI rAma\], she never thought about the lotus flower after realizing the nature of his chest; as said in as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), she would not think about the lotus flower as mukthAthmAs would not think about their \[previous\] lives in the material realm.
+- *seyya kOlath thadam kaNNan* – When heavy rains fall on a particular region, the whole region will cool down; similarly, her eyes become drenched in his black-coloured form, and she becomes black-eyed; his form is known, as in thiruviruththam 94 “*maippadi mEni*” (black-coloured form). She is constantly seeing that form. \[In the same way\] emperumAn is constantly glancing at her reddish form and that reddish complexion gets transferred to his eyes and he becomes puNdarikAksha (\[red\] lotus-eyed); she is known, as in thiruvAimozhi 9.4.1 “*seyyAL thirumArbinil sEr thirumAl*” (SrIman nArAyaNan who is united in his chest with the reddish SrI mahAlakshmi). In this manner, in both their eyes, the form of each other can be seen; his form/complexion can be seen in her eyes and vice versa. This is their eye-body contact. One who is having reddish, attractive, wide divine eyes. AzhwAr recites his poems in praise of emperumAn, to express his great joy, emperumAn looks at pirAtti and pirAtti tells “Why don’t you hear AzhwAr‘s pAsuram without getting diverted?” – they both heard AzhwAr’s pAsurams in this manner.
+- *viNNOr perumAn thannai* – The abode which is nurtured under the protection of these eyes is explained here. Having those who enjoy these beautiful eyes and their \[divine couple’s\] togetherness instead of these being wasted like a moon shining in the forest; as said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai maganai*” (Lotus-eyed lord, the leader who is worshipped by nithyasUris). emperumAn, periya pirAttiyAr and the assembly of nithyasUris heard AzhwAr‘s pAsurams together.
+- *moyya sollAl* – Being amazed by the distinct nature of bhagavAn, vEdham set out to praise but returned unable to do so saying as in thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend emperumAn‘s quality of bliss); unlike such vEdham, I got to sing emperumAn’s glories. moy indicates collection/abundance and greatness; the poem which is with tightly connected words instead of loosely connected words and the poem which is strong enough to consume \[glorify\] bhagavAn.
+- *isai mAlaigaL* – Like garlands with abundant fragrance, having tune/music which will mesmerize those who listen to the pAsurams.
+- *Eththi uLLap peRREn –* The rule of “*mana:pUrva: vAguththara:*” (first conceptualize in the mind and then speak through the mouth) does not apply in AzhwAr‘s case. He does not need to think for the words of praise; since bhagavAn‘s thoughts control AzhwAr, the words will naturally fit in well; AzhwAr himself said in thiruvAimozhi 7.9.2 “*en mun sollum*” (bhagavAn who remains inside me and teaches me the words first, as an AchArya would do \[which I will repeat\]). Since these pAsurams are explained in thiruvAimozhi 7.9.3 “*nA mudhal vandhu pugundhu nal in kavi thU mudhal paththarkkuth thAn thannaich chonna*” (Entering my tongue, he sings beautiful pAsurams about himself for the enjoyment of mumukshus (those who are focussed on liberation)), the words will naturally form nice pAsurams. As happened in thiruvAimozhi 3.8 “*mudiyAnE*” decad where the different faculties of AzhwAr craved for emperumAn individually, here AzhwAr enjoys emperumAn individually. \[Explaining AzhwAr‘s state through this pAsuram\] periya thirumozhi 8.10.9 “*nAttinAy ennai unakku mun thoNdAga*” (you placed me in front you as your servitor), you engaged me who had no experience / interest in servitude and said “He is mine”; with your acknowledgement, I drove away may accumulated sins, along with their traces. “*pAttinAl …*” – through those pAsurams, you revealed your presence in my heart as sarvagya (omniscient), sarvaSaktha (omnipotent). “*kaNNapuraththuRai ammAnE*” – the dhivya dhESam which made me sing is thirukkaNNapuram. This is “*mukkOttai*” of thirumangai AzhwAr \[mukkOttai is a temple of a dhEvathAntharam, where anyone who goes and prays sincerely will be blessed with great knowledge and ability such as singing etc. Similar to that, thirumAlirunchOlai is said to be the mukkOttai of nammAzhwAr\]. In this way, as his mouth sings the glories, just like us, AzhwAr too meditated upon those pAsurams.
+- *veyya nOygaL muzhudhum* – “*avaSyam anubhOkthavyam*” (one must experience the effects of one’s karma), even those karmas are destroyed.
+- *viyan gyAlaththu vIyavE* – The clarity acquired through the bhagavath anubhavam (experience of bhagavAn) made AzhwAr say that even while being in this material realm, all my sins are eradicated. Another explanation – unlike the shadow of palm tree which is only useful for itself, all the karmas of everyone in this material realm where I live are destroyed. Yet another explanation – since AzhwAr says “*viyal gyAlam*” (vast world) as if it is a different place, some say that “AzhwAr mercifully recites ‘*vIRRindhu Ezhulagu*‘ as if he is speaking from paramapadham (spiritual realm)”. Due to his mood, it appears that he is one among those residents of paramapadham as his divine heart is always attached there. *viyal gyAlam* means wonderful world and vast world.
+</details>
 </details>
 </details>

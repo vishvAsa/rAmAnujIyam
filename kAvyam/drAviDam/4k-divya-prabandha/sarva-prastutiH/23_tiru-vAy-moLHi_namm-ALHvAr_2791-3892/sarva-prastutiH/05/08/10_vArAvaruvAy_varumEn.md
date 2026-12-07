@@ -1,7 +1,6 @@
 +++
 title = "१० वारावरुवाय् वरुमॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१९ - १०</summary>
 
 वारा वरुवाय् वरुमॆऩ् माया। माया मूर्त्तियाय्,  
@@ -14,7 +13,7 @@ title = "१० वारावरुवाय् वरुमॆन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनागच्छद्-अरूपी सन्न् आगच्छन् [[सन्नागच्छन्mन्मायिन्नाशरहितमूर्ते|मन्-मायिन् नाश-रहित-मूर्ते]], अतृप्तामृतस् सन् दासस्य मे प्राणस्यान्तर्-मधुर-भूत ! अविनाश्य-पापानां विनाशाय मां शिष्टवञ् श्रीकुम्भकोण ! ग्रामे तव दास्यं प्राप्यापि दासो ऽहम् इतः [[पर मपि|परम् अपि]] भ्रमामि किम् ॥ १० ॥
 </details>
@@ -34,7 +33,7 @@ How can I suffer any more in this world?
 सरूपियागि बरदॆ इद्दरू, अरूपियागि बरुव नन्न मायाविये, आश्चर्यकारकवाद मूर्तियादवने, तृप्तितारद अमृतवे आदवने, पादसेवकनाद नन्न प्राणद मनॆयन्ने मधुरवन्नागि माडिदवने, पवित्रवाद कुम्भकोण क्षेत्रदल्लि नॆलसिरुववने, कॊनॆगाणद पापगळु कॊनॆगाणुवन्तॆ नन्नन्नु आळिदवने \(रक्षिसिदवने\) निनगॆ दासनागियू, पादसेवकनाद नानु इन्नू मुन्दॆयू क्लेशपडुवॆनो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नागच्छन्न् अपि चित्र-चेष्टित ! ममागच्छन्न् अरूपो ऽद्भुता-
 कारातृप्ति-करामृतास्य मम हृन्-मध्ये ऽति-माधुर्यवन् ! ।
@@ -107,13 +106,13 @@ Even as Your vassal, suffer still should I?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 "कुम्भकोण-प्रवेशे ऽस्मन्-मनोरथः सर्वो ऽपि सिद्धयेद्" इति सम्यङ्-मनोरथ-प्रकारेण स्वस्य लाभाभावेन, इतः परं कति द्वारेषु स्खलन् भ्रमामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 अनागच्छद्-अरूपी सन् - बाह्य-संश्लेषार्थम् अनागच्छद्-अरूपि द्रव्यं सत् । आगच्छन्-मन्-मायिन्-अरूपी सन्न् आगच्छन् [[सन्नागच्छन्mन्मायिन्निति|-मन्-मायिन्न् इति]] - अरूपीति पदम् अत्रापि योजनीयम् । विस्मरणेन जीवनम् अपि यथा ऽशक्यं स्यात् तथा ऽन्तस्-सूक्ष्मीभूय प्रकाशमानाश्चर्य-भूत ! | नाशरहितमूर्ते - नित्य-दिव्य-मङ्गल-विग्रहवन् ! । अन्येषां विग्रहाः [[सर्व|सर्वे]] उत्पत्ति-विनाश-शालिनः किल । अतृप्तामृतं सन् - निरतिशय-भोग्यः सन् मया विस्मर्तुम् [[विस्मर्तु मयोग्यतया|अयोग्यतया]] वर्तमानः । दासस्य मे प्राणस्यान्तर्-मधुर-भूत - सदा तव स्वभूतस्य मम मनस्य् अन्तस् तव भोग्यताम् आविष्कृत्यानुभावितवान् ।
 
@@ -122,7 +121,7 @@ Even as Your vassal, suffer still should I?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'श्री कुम्भकोण दिव्य क्षेत्र में प्रवेश करने पर हमारा सब मनोरथ पूर्ण होगा' इस अभिलाषा से वहाँ उपस्थित होने पर भी सूरि को, वह लाभ नहीं मिला, तब प्रभो ! आगे मुझे और कितने द्वारों पर भटकना होगा ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -179,5 +178,143 @@ Even as Your vassal, suffer still should I?
 पट्टु म्- दासभूतनागिद्दु कॊण्डू, अडिर्ये-अनन्य शरणनाद नानु, इन्न इन्नू, उल्वेनो (निन्न अनुभवविल्लदॆ) अलॆदाडुत्तिरुवॆनो ?
 
 ता॥ नीनु अदृश्यनागिद्दाग्यू नन्न ऎदुरिगॆ बरुव माया मूर्तियागियू, अपराप्तामृत स्वरूपनागियू, नन्न हृदय दल्लि मधुर रसाश्रयभूतनागियू इरुत्तीयॆ. नन्न अपारवाद पापगळन्नु नाशपडिसुवन्तॆ नन्न वाचिक कैङ्करवन्नु स्वीकरिसिद नीनु श्री कुम्भपुरियल्लि वासमाडुत्तिरुवुदरिन्द, निनगॆ दासभूतनागि अनन्य शरणनाद नानु इन्नू हीगॆ अलॆदाडुत्तिरुवुदु उचितवो ? (नीने परिशीलिसि नोडु-नीनु हीगॆ नन्नन्नु कैबिडदॆ स्वीकरिस बेकु ऎन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr reached thirukkudandhai thinking that all the sorrows will be removed and all his desires will be fulfilled; but that did not happen. So, he says “where else do I have to go and knock the doors?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vArA – instead of walking towards us with your  beautiful form to be seen by the eyes and enjoyed  
+aruvAy – without a \[physical\] form  
+varum – appearing inside me  
+en mAyA – revealing your amazing qualities
+
+(not just antharAthmA, indwelling soul)  
+mAyA – free from decay and destruction  
+mUrththiyAy – having eternal auspicious form  
+ArA – unsatiated even after enjoying  
+amudhAy – being enjoyable like nectar  
+adiyEn – me who am your servitor, my  
+Avi – the abode of my soul  
+agam – inside the heart  
+thiththippAy – one who triggers great taste
+
+(the beginningless hurdles which are impediments for such internal experience)  
+thIrA – inexhaustible  
+vinaigaL – sins  
+thIra – to destroy  
+ennai – me  
+ANdAy – who accepted my service by speech
+
+(not stopping with that, and to see and enjoy)  
+thirukkudandhai – thirukkudandhai  
+UrAy – one who is having it as your distinguished abode and being present there  
+unakku – for you (who has such saulabhyam (easy accessibility) and saundharyam (beauty))  
+AL pattum – though being your servant  
+adiyEn – I who am existing exclusively for you and have no other refuge  
+innam – still, in future  
+uzhalvEnO – should I suffer with no interaction with you as desired?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of walking towards us with your  beautiful form to be seen by the eyes and enjoyed, you are appearing inside me without a \[physical\] form revealing your amazing qualities; \[on top of that\] you are also triggering great taste inside the heart of me who am your servitor, the heart which is the abode of my soul, with an eternal auspicious form which is free from decay and destruction; you accepted my service by speech to destroy my inexhaustible sins; oh one who is having thirukkudandhai as your distinguished abode and being present there! Though being your servant, should I, who am existing exclusively for you and have no other refuge, still suffer with no interaction with you as desired?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vArA aruvAy* – The formless lord \[that is, in the form that can not be perceived by our eyes\] who is not coming. emperumAn who is appearing in a form that is not perceivable by our eyes, but is not appearing for external/physical experience.
+- *varum en mAyA –* “*aruvAy”* should be recited with *“varum en mAyA”* \[to indicate that he has come and made himself present internally as antharAthmA which is not perceivable by our eyes\]. Oh amazing lord who is shining brightly in my heart to not let me forget and survive \[remembering emperumAn but not seeing is unsustainable for AzhwAr\].
+- *mAyA mUrththiyAy* – One who is having eternal divine auspicious form. Every other entity’s (AthmA’s) body goes through different stages such as birth, death etc \[but emperumAn’s forms do not go through such transformations\].
+- *ArA amudhAy* – Being infinitely enjoyable and hence cannot be forgotten by me.
+- *adiyEn Avi agamE thiththippAy* – You who have me as your belonging always and who manifested your enjoyable nature in my heart and let me enjoy that.
+- *thIrA vinaigaL thIra ennai ANdAy* – Oh one who eliminated those sins which are impediments to enjoy you and which can only be exhausted either by experiencing their effects or by your mercy, and made me say “*adiyEn Avi agamE thtiththippAy*“. Another explanation – You who eliminated my hurdles which are explained in thiruvAimozhi 4.6 “*thIrppAraiyAmini*” etc as said in thiruvAimozhi 4.6.6 “*piNiyum ozhiginRadhillaip perugum idhuvallAl*” (her disease is only worsening and she is not getting cured), and engaged me in your service.
+- *thirukkudandhai UrAy* – You who descended to thirukkudandhai to engage me in your service. Here it is highlighting the greatness of [archAvathAram](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) in comparison to parathvam (his form in paramapadham), vyUham (his form in kshIrAbdhi) etc. While I have not come to you, you have come here and are resting for me. Have I surrendered to someone who does not even have a naththam (a town, as his belonging)? \[No – emperumAn has thirukkudandhai\].
+- *unakku AL pattum* – Even after being captured by you who have descended to make the worldly people enjoy you.
+- *adiyEn* – Whose belonging is suffering like this? \[I am your servant/belonging\].
+- *innam uzhalvEnO* – I who have placed all my responsibilities at your divine feet and am considering that you would take care of those; how many dhivyadhESams should I go and knock at the door \[for your mercy\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. AzhwAr says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”
+
+*vArA aruvAy varumen mAyA mAyA mUrththiyAy*  
+*ArA amudhAy adiyEn Avi agamE thiththippAy*  
+*thIrA vinaigaL thIra ennai ANdAy thirukkudandhai*  
+*UrA unakkAtpattum adiyEn innam uzhalvEnO*
+
+Instead of walking towards us with your  beautiful form to be seen by the eyes and enjoyed, you are appearing inside me without a \[physical\] form revealing your amazing qualities; \[on top of that\] you are also triggering great taste inside the heart of mine who am your servitor, the heart which is the abode of my soul, with an eternal auspicious form which is free from decay and destruction; you accepted my service by speech to destroy my inexhaustible sins; oh one who is having thirukkudandhai as your distinguished abode and being present there! Though being your servant, should I, who am existing exclusively for you and having no other refuge, still suffer with no interaction with you as desired?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मऩदिले नी इरुन्दु आऩन्दत्तैक् कॊडुत्तालुम् वॆळियिले नाऩ् कण्डु अऩुबविक्कमुडियादबडि इरुक्किऱ उऩ्ऩै, ऎत्तऩै तिव्यदेसङ्गळिले तेडित् तिरिवदु ऎऩ्गिऱार्।
+
+*वारा अरुवाय् वरुमॆऩ् माया माया मूर्त्तियाय्*  
+*आरा अमुदाय् अडियेऩ् आवि अगमे तित्तिप्पाय्*  
+*तीरा विऩैगळ् तीर ऎऩ्ऩै आण्डाय् तिरुक्कुडन्दै*  
+*ऊरा उऩक्काट्पट्टुम् अडियेऩ् इऩ्ऩम् उऴल्वेऩो*
+
+कण्णाले अऩुबविक्कलाम्बडि तिरुमेऩियऴगोडु नडन्दु वारामल्, उरुवमिल्लादवऩाय् ऎऩ् मऩदिले तोऩ्ऱि उऩ् आच्चर्य कुणङ्गळै ऎऩक्कुक् काट्टुबवऩाय्, अऴिविल्लाद तिरुमेऩियोडु ऎत्तऩै अऩुबवित्तालुम् त्रुप्ति पिऱवाद अम्रुदम्बोले इऩियवऩाय् उऩक्कु अडिमैयाऩ ऎऩ् प्राणऩिऩ् इरुप्पिडमाऩ नॆञ्जुक्कुळ्ळे मिगवुम् आऩन्दत्तै विळैक्किऱाय्। तीराद विऩैगळ् तीरुम्बडि ऎऩ्ऩै वासिग कैङ्गर्यम् कॊण्डवऩाय्, कण्डु अऩुबविक्कुम्बडि तिरुक्कुडन्दैयै तऩित्तुवम् वाय्न्द इरुप्पिडमाय्क्कॊण्डु इरुप्पवऩे! उऩक्कु अडिमैप्पट्टिरुन्दुम् वेऱु कदियिल्लाद अडियेऩ् इऩ्ऩुम् मेलुण्डाऩ कालत्तिलुम् निऩैत्तबडि अऩुबविक्कमुडियामल् वरुन्दुवेऩो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् -10:**  
+आळ्वाररु हेळुत्तारॆ, “नीनु नन्न अंतरंगदल्लिरुवॆ, आद्दरिंद बहळ रुचियागिरुवॆ. आदरॆ नानु निन्नन्नु बहिरंगवागि नोडलु कादिरुवॆ”.  
+**वारा अरुवाय् वरुम् ऎन् माया माया मूर्तियाय्,  
+आरावमुदाय् अडियेन् आवि अहमे तित्तिप्पाय्,  
+तीरा विनैगळ् तीर ऎन्नै आण्डाय् तिरुक्कुडन्दै  
+ऊरा उनक्कु आळ् पट्टुम् अडियेन् इन्नम् उऴल्वेनो॥**  
+  
+नन्न बळि निन्न निज स्वरूपवन्नु हॊंदि, नीनु नडॆदु बंदु ई कण्णुगळिगॆ आनंदवन्नु नीडुवुदक्कॆ बदलागि, नीनु नन्न मनस्सिनल्लि यावुदे रूपवन्नु हॊंददे, श्रेष्ठ गुणगळन्नु धरिसि निंतिद्दीय. आदरॆ जॊतॆगॆ नीनु नन्न हृदयदॊळगॆ निन्न सेवकनागिरुव , निन्निंद पोषिसल्पडुववनॊळगॆ, बहळ सवियाद रुचियन्नु प्रचोदिसिद्दीय. नन्न हृदय, नन्न आत्मक्कॆ नॆलॆयागिरुव हृदयदॊळगॆ निरंतर शुभवाद रूपवन्नु हॊंदि, अदु कॆडदंतॆ, कल्मशवागदंतॆ, नॆलॆसिद्दीय. नीनु नन्न शब्दद मूलकवाद सेवॆयन्नु स्वीकरिसि, नन्न अनंतवाद पापगळन्नु निवारिसिद्दीय. ओह्! तिरुक्कुडंधैयल्लि विशिष्टवागि नॆलॆसिरुववने! नानु निन्न सेवकने इरबहुदु. आदरॆ निनगागिये अस्तित्वदल्लि इरुवॆ मत्तु बेरॆ याव आश्रयविल्लदॆ, निन्नन्ने आश्रयिसि, बंदिरुवॆ. आदरॆ आसॆ पडुव रीतियल्लि निन्न जॊतॆ संपर्कविल्लदॆ नानु नरळुत्तिरुवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-**  “नीवु नालो उन्नावु, अति रुचिगा उन्नावु, कानी नेनु निन्नु शारीरकंगा चूडलेकपोतुन्नानु; नीवु अतिसुलभुनिगा उन्न अर्चावतारमुनकु नेनु शरणागति चेस्तुन्नानु, नेनु इंका ऎंत कालं ई दुःखमुतो बाधपडाल्सि उंदि?”, अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+वारावरुवाय्‌ वरुमॆन्‌ माया  माया मूर्तियाय्  
+आरावमुदाय्‌ अडियेन्‌ आवि अगमे तित्तिप्पाय्  
+तीरा विनैगळ्‌ तीर ऎन्नै आंडाय्‌ तिरुक्कुडंदै  
+ऊरा उनक्काट्‌ पट्टुं अडियेन्‌ इन्नं उळल्वेनो
+
+नी अति सुंदरमैन रूपं तो मा वैपु वस्ते  कळ्ळु चूसि आनंदिंचडानिकि  बदुलुगा, नी ई स्वरूपान्नि दाटि  नी अद्भुत गूणालतो ना लोपल दर्शनमिस्तुन्नावु; ना आत्म यॊक्क निवासमैन ना हृदयंलो क्षीणिंचनि नशिंचनि नी नित्य मंगळ स्वरूपंतो  ई दासुनि मनस्सुलो ऎंतो रुचिनि कलिगिस्तुन्नावु! तरगनि ना पापालनु नाशनं चेयडानिकि ना स्वरसेवनु स्वीकरिंचावु; विशिष्ट दिव्य देशमैन तिरुक्कुडंदैलो कॊलुवुन्न ओ ना भगवानुडा! वेरे ए आश्रयमु लेकुंडा केवलमु नी कोसमे उन्न नेनु, नी दासुडनु अयिप्पटिकी, मन मध्य परस्परमु ऎटुवंटि दूरालु उंडकुंडा, इंका नेनिला बाधपडुट अवसरमा?
+</details>
 </details>
 </details>

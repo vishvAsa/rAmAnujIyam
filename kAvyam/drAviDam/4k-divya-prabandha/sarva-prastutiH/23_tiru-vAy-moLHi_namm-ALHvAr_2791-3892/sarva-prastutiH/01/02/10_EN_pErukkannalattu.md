@@ -1,7 +1,6 @@
 +++
 title = "१० ऎण् पॆरुक्कन्नलत्तु,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८११ - १०</summary>
 
 ऎण्+++(=गणना)+++पॆरुक्क्+++(=वर्धयत्)+++ +++(ज्ञाननानन्दादि-)+++ अन्-नलत्तु+++(=गुण)+++  
@@ -36,7 +35,7 @@ of the famous Nāraṇan:
 तुम्बिद तटाकगळिन्द शोभिसुव सुन्दरवाद तिरुक्कूरु हूरिन शठगोपन मातुगळु श्रेष्ठवाद पुष्पमालॆयॆनिसिद \(कवितासम्पत्तिन\) ऒन्दु साविर पाशुरगळल्लि, केळि, योचिसि, अरियतक्क ई हत्तु पाशुरगळु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 असङ्ख्य-तच्-छुभ-गुण-
 स्व-प्रकाश-स्थिरात्मनः ।
@@ -46,7 +45,8 @@ of the famous Nāraṇan:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-अमितानन्द–सद्वस्तु-कल्याणगुणवारिधेः । श्रीमन्नारायणस्यैव पादाब्जं दृढमाश्रय ॥
+अमितानन्द-सद्-वस्तु-कल्याण-गुण-वारिधेः ।  
+[[श्रीमन्नारायणन|श्रीमन्-नारायणस्यैव]] [[पादाब्बं|पादाब्जं]] दृढम् आश्रय ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -153,7 +153,7 @@ Seek ye, the mighty feet (the sure haven of all) of Nāraṇaṉ, who is, at onc
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:10. The Tirumantra is the appropriate mantra to worship the Lord**
 
@@ -256,9 +256,12 @@ For better understanding of the commentary, the Tamiḻ phrase, ’īṟu ila’
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति ऎस् चिन्निसलु, पॆरुक प्रवहिसुव, अनलम्-आ आ नादि गुणगळुळ्ळ, ऒळपॊरुळ् - गणीयवाद चेतनवर्गगळन्नु, कलु इलअसङ्ख्यातनादॆ, वसुक - उदारवाद कल्याणगुणगळन्नु तन्नल्लि पडॆदिरुव, नारर्ण श्रीमन्नारायणन, ति-भद्रवाद (आश्रित रन्नु कैबिडदन्तॆ रक्षिसुवुदक्कॆ स्थिरवागिरुव), कल्- चरणगळन्नु, शेर्- क०दु,
+[[P23]]
 
-ता! आनदिस्वरूनन्नळ, चिद्धगगळन्नू कल्याणगुणगळन्नू असङ्ख्यॆरनागि तन्न टु कॆडिसि श्रीमन्नारायणन दृढवाद पादगळन्नॆ आश्रयिसु,
+(१०) ऎण्‌पॆरुक्कन्नलत्तु-ऒप्पोरुळियल्ल,  
+वषपक नारर्ण-तिणुक रे ॥
+
+**[[ता!|ता॥]]** [[आनदिस्वरूनन्नळ|अमितानन्द-स्वरूपवाद]], [[चिद्धगगळन्नू|चिद्-वस्तुगळन्नू]] कल्याण-गुणगळन्नू [[असङ्ख्यॆरनागि|असङ्ख्येयवागि]] [[तन्न टु कॆडिसि|तन्नल्लि पडॆदिरुव]] श्रीमन्-नारायणन दृढवाद पादगळन्नॆ आश्रयिसु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -276,5 +279,149 @@ For better understanding of the commentary, the Tamiḻ phrase, ’īṟu ila’
 > on ‘Tirumantra’. This only goes to emphasize that not a moment should
 > be lost in learning the Science that will lead us to God, the more so,
 > when human life is precarious and uncertain.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎण्पॆरुक्कु अन्नलत्तु ऒण्पॊरुळ् ईऱिल  
+वण्पुकऴ् नारणऩ् तिण्कऴल् चेरे.  
+
+eN perukku an'nalattu oN poruL IRla vaN pugazh nAraNan tiN kazhal SerE.
+
+"eN perukku an'nalattu oNporuL Iru ila; eN perukku vaN pugazh IRu ila; Iru ila vaN pugazh nAraNan tiN kazhal SEr" - Surrender at the never-failing Feet of NArAyaNan, who has as His possession the infinite collection of jIvAtmA-s whose nature is one of infinite bliss and knowledge, and who Himself in full of Infinite auspicious qualities.
+
+For ease of understanding the meaning of this pASuram, it is useful to remember the following words: IRu – antam, end; IRu ila – uncountable, immeasurable, infinite. The phrase 'IRu ila' is to be taken with 'eN poruL an'nalattu oN poruL IRu ila', 'vaN pugazh IRu ila', and 'IRu ila vaN pugazh nAraNan'. 'nalam' refers to auspicious qualities – recall 'uyarvara uyar nalam uDaiyavan', in the very first pASuram of tiruvAimozhi. vaN = strong, [[P89]] bounteous, liberal; oN = bright, beautiful, abundant.
+
+svAmi DeSikan captures the essence of this pASuram through the words "jagad avanan" - (nAraNan tiN kazhal SEr) - The Protector of everything in all the Universes. An alternate pATham is "jagad ayanan", a direct reference to NArAyaNan, the name that has the word "ayana" embedded in it. ayanam means 'abode'. Since He is the final resting place for all the beings, the NArAyaNa nAma uniquely applies only to emperumAn. AzhvAr's instruction to us in this pASuram is - "vaN pagazh nAraNan tiN kazhal SErE" - "Resort to the divine Feet of Lord SrIman NArAyaNa who is endowed with infinite kalyANa guNa-s, and whose divine Feet will never ever forsake anyone who surrenders to them". There are several interpretations for the NArAyaNa nAmam. The one that AzhvAr specifically picks in this pASuram is He who is the Lord of the countless jIva-s who by nature are j~nAna Ananda svarUpa-s" - eN perukku an'nalattu eRu ila oNporUL; Has infinite kalyANa guNa-s Iru ila vaNpugazh nAraNan Has the auspicious and never-failing Lotus Feet available to those who surrender to Him As the Lord and owner of all the jIva-s, He is the Protector of all - jagad avanan, the guNa described by svAmi DeSikan. His infinite kalyANa guNa-s are there solely for the protection of the jIva-s - "na tE rUpam na cAkAro nAyudhAni na cAspadam tatA'pi purushAkAro bhaktanAm tvam prakASase" - (jitante - 1-5) - His AtmasvarUpa, His ma'ngala vigraha, His divine weapons, His dwelling SrI vaikunTham, none of these are for His benefit; they are all for the benefit of His devotees, and He Himself belongs to His devotees. His Lotus Feet never fail anyone who seeks their protection -
+
+सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतम् मम॥  
+sakRdeva prapannAya tavAsmIti ca yAcate ।  
+[[P90]] abhayam sarva bhUtebhyo dadAmyetad vratam mama ॥  
+
+AzhvAr himself declares that it is BhagavAn's nature to protect - kAkkum iyalbinan kaNNa perumAn" (tiruvAimozhi 2.2.9). All these are captured by svAmi DeSikan in the phrase "jagad avanan".
+
+SrI Ve'nkaTeSAcArya uses the version "jagad ayanatayA", and gives the explanation - "Sine He is the AdhAra or Support for all the worlds, the antaryAmI in everything, and the sole means to attain Him". He is sarva ArAdhyan because of these attributes or guNa-s.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+When asked who is this Iswara who is explained as approachable by everyone?
+
+**Highlights from nanjIyar‘s introduction**
+
+In this 10th pAsuram, nammAzhwAr explains thirumanthram with its meaning and thus instructs everyone to approach emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr explains the complete nature of emperumAn being the most apt goal.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In this 10th pAsuram, nammAzhwAr explains that while approaching emperumAn, meditate upon thirumanthram with its meanings.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+10th pAsuram – Nice. We agree with your suggestions. What is the manthram that anchors our devotion? nammAzhwAr explains that thirumanthram (asthAksharam) is the manthram and instructs that one should meditate on the meaning of that manthram. Others (other than prapannas) use this manthram in japam, hOmam etc to attain their objectives. Our AchAryas knowing that “the meaning of this manthram reminds one’s true nature and leads such persons who meditate on the true meanings to mOksham”, themselves meditate upon the meanings of the same and also instruct/teach the same to the ones who approach them (for such true knowledge).
+
+Both vEdham and AzhwArs(s) realize this manthram, sometimes they explain the manthram and then its meaning; other times they explain the meaning of the manthram first and then the manthram itself. This is because meditating on the meaning always accompanies remembering/realising/reciting the manthram. nammAzhwAr says in thiruvAimozhi 1.3.3 “*yAvarum yAvaiyum thAnAm amaivudai **nAraNan***” (nArAyaNan is such that everyone and everything is a manifestation of his – i.e., everything is his body)  and in thiruvAimozhi 2.7.2 “***nAraNan** muzhu Ezhu ulagukkum nAdhan*” (nArAyaNan is the lord of all the universes). vEdham too explains similarly as in nArAyaNa sUktham “*anthar bahis cha thath sarvam vyApya **nArAyaNas** sthitha:*” (inside, outside and everywhere nArAyaNan is pervaded) and “***nArAyaNa** parOjyOthi:*” (nArAyaNan is the supreme light).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+eN – (As explained in thaiththirIya upanishath – Anandhavalli about the bliss of bhagavAn) for count  
+perukku – grown infinitely  
+an nalaththu – those auspicious qualities such as bliss etc which match that brahmAnandham (bliss of brahmam explained in Anandhavalli)  
+oN poruL – the distinct group of all jIvAthmAs explained by the phrase (in Anandhavalli) “*akAmahatha srOthriya*” (unaffected by desire and most knowledgable)  
+IRila – innumerable and unlimited  
+vaN pugazh – auspicious qualities, having thus  
+nAraNan – the master who is known as nArAyaNan  
+thiN – firm (stable), such that those who approach him are fully protected  
+kazhal – lotus feet  
+sEr – approach, surrender
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nArAyaNan is the owner of infinite jIvAthmAs, who has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as nArAyaNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Iswara is the one who owns infinite jIvAthmAs (who have auspicious qualities such as Anandham etc) and who has most auspicious qualities himself.  Surrender unto his lotus feet which continuously protect those who surrender.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- nammAzhwAr explains thirumanthram with its meaning through this pAsuram.
+- When kUraththAzhwAn was explaining thiruvAimozhi, for this pAsuram, AzhwAn tells his two sons parAsara bhattar and srI rAma piLLai (vEdha vyAsa bhattar) “You hear the meaning of this pAsuram from your AchAryan” (as thirumanthram is traditionally explained by one’s own samAsrayaNa AchArya – both bhattars are direct sishyas of embAr). When bhattars get ready to leave, AzhwAn changes his mind and tells them “We never know who will survive even for a moment. So, while you are here you listen to the meaning”, explains the meaning of thirumanthram and tells them “Remember this pAsuram as explaining thirumanthram”.
+- *eN perukku* – infinite number of jIvAthmAs
+- *nalaththu* – jIvAthmAs are abode of gyAnam (knowledge). In the 3rd letter of praNavam (makAram), jIvAthmAs are explained as the abode of gyAnam and knower,
+- *oN poruL* – distinct object (knowledgable object) – unlike achith (matter) which does not have knowledge, jIvAthmA (chith) knows himself through dharmi gyAnam (consciousness) and other objects through dharma bhUtha gyAnam (perceptive knowledge).
+- *IRila vaNpugazh nAraNan* – countless. IRila is explained with both “*oNporuL*” and “*vaNpuguzh*“, i.e., bhagavAn having countless jIvAthmAs and countless great qualities. And this combination is the distinct quality of nArAyaNan. Having infinite eternal jIvAthmAs who are of three kinds (nithya – ever-liberated \[and not having any connection with materialistic realm\], muktha – liberated \[from materialistic realm\] and badhdha – bound souls) and eternal auspicious qualities is the main identity for nArAyaNan.
+- *thiN kazhal sErE* – Knowing that the relationship is eternal between bhagavAn and jIvAthmAs, he will never let go of the ones who have clear knowledge about this eternal relationship. His lotus feet are explained as “*thiN kazhal*” (firm feet) to indicate that they will always protect the ones who surrender.
+- *sEr* – You surrender unto him. After knowing that he is your own master, surrender immediately. This is “*nama:*” in thirumanthram (which explains emperumAn is the means to attain him).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. nammAzhwAr explains the complete nature of emperumAn being the most apt goal.
+
+*eN perukku annalaththu oN poruL IRila*  
+*vaN pugazh nAraNan thiN kazhal sErE*
+
+nArAyaNan is the owner of infinite jIvAthmAs and has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as nArAyaNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**दसवाँ पासुरम** : नम्माळ्वार भगवान के गुण स्वभाव बतला रहे है, भगवान को प्राप्त करना ही परम ध्येय होना चाहीये।
+
+*एण् पेरुक्कु अन्नलत्तु ओण् पोरुळ् ईऱिल  
+वण् पुगळ् नारणन् तिण् कळल् सेरे*
+
+इस संसार की अनन्त कोटि जीवात्माओं के र्सवस्व स्वामी नारायण ही है।  
+अनन्त गुणों से सम्पन्न आनन्द प्रदायक भगवान नारायण के श्रीचरणकमलों में शरणागती करें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। ऎम्बॆरुमाऩिऩ् प्राप्यत्व पूर्त्तियै अरुळिच्चॆय्गिऱार्।
+
+*ऎण् पॆरुक्कु अन्नलत्तु ऒण् पॊरुळ् ईऱिल*  
+*वण् पुगऴ् नारणऩ् तिण् कऴल् सेरे*
+
+कणक्कऱ्ऱदाय् आऩन्दम् मुदलिय कुणङ्गळैयुडैय आत्माक्कळ् मऱ्ऱुम्, ऎल्लैयिल्लाद कल्याण कुणङ्गळैयुडैय नारायणऩिऩ् उऱुदियाऩ तिरुवडिगळैच् चॆऩ्ऱु सेर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 10:**  
+हत्तनॆय पासुरदल्लि, नम्माऴ्वाररु ऎंपॆरुमानर परिपूर्ण व्यक्तित्व मत्तु अवरे परमगुरि ऎंदु विवरिसिद्दारॆ.  
+  
+**ऎण् पॆरुक्कु अन्नलत्तु ऒण् पॊरुळ् ईऱिल  
+वण् पुगऴ् नारणन् तिण् कऴल् शेरे॥**  
+  
+श्रीमन्नारायणरु अगणित (लॆक्कविल्लदष्टु) जीवात्मगळिगॆ ऒडॆयरादवरु. अवरु अनंत मंगळकरवाद गुणगळन्नु हॊंदिरुववरु. अंतह नारायणर स्थिरवाद पादकमलगळल्लि नावु शरणागतियन्नु हॊंदबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** नम्माळ्वार् मनकि परम लक्ष्यमैन ऎंबॆरुमान् यॊक्क संपूर्ण स्वरूपान्नि गुरिंचि विवरिस्तुन्नारु.
+
+ऎण्‌ पॆरु क्कन्न लत्तु ऒण्‌ पारुळ्‌ ईऱिल  
+वण्‌ पुगळ्‌ नारणन् तिण्‌ कळल्‌ शेरे
+
+अनंत कोटि जीवात्मलकि अधिपति नारायणुडु, शुद्द मंगळ गुणालु कलिगि उन्न आनंद स्वरूपुडु. अतडिकि लॆक्कलेनन्नि मंगळ गुणालु उन्नायि. नारायण अनि पिलुवबडे आ स्वामि पाद पद्माल यंदु शरणागति चेयंडि.
+</details>
 </details>
 </details>

@@ -1,14 +1,13 @@
 +++
 title = "+०४ श्रीः श्रीयैनमः"
 +++
-
 श्रीः
 
 श्रीयैनमः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 सौलभ्य-चिन्ता-कबली-कृतात्मा  
 वियोग-योगान् निज-मन्तु-शान्त्यै ।  
@@ -16,9 +15,61 @@ title = "+०४ श्रीः श्रीयैनमः"
 पत्युः **प्रिया-भाव-गतो** गुरून् स्वान् ॥ ४
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तं शार्दूलविक्रीडितम्
+</details>
+
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (१४)</summary>
+
+त्राणे बद्ध-ध्वजत्वात् शुभ-नयनतया स्वार्थ-लाभे ऽर्थिभावात्  
+तिम्यन्+++(=क्लिद्यन्)+++-मेघ-स्वभावाज् जगद्-उपजनन-स्थापनाति-प्रियत्वात् ।  
+कारुण्याप्तत्व-योगाद् अनुगत-महिषी-सन्निधेः सङ्ग-दैर्घ्यान्  
+नाना-बन्धैः स्व-रक्षा-वहिततमतया **क्षाम्यतीत्य् आह** कृष्णम् ॥ (1-4) 14
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P109]] tiruvAimozhi 1.4 - a'nciRaiya maDa nArAi
+
+त्राणे-बद्ध-ध्वजत्वात् (1.4.1) शुभ नयनतया (1.4.2) स्वार्थ लाभे अर्थिभावात् (1.4.3)  
+तिम्यन्-मेघ-स्वभावात् (1.4.4) जगद्-उपजनन स्थापना अति-प्रियत्वात् (1.4.5)।  
+कारुण्य आप्तत्व योगात् (1.4.6) अनुगत महिषी सन्निधेः (1.4.7) सङ्गदैर्घ्यात् (1.4.8)  
+नाना बन्धैः (1.4.9) स्व-रक्षावहिततमतया (1.4.10) क्षाम्यति (1.4) इति आह कृष्णम् ॥  
+
+trANe-baddha-dhvajatvAt (1.4.1) Subha nayanatayA (1.4.2)
+
+svArtha lAbhe arthibhAvAt (1.4.3)
+
+timyan-megha-svabhAvAt (1.4.4) jagad-upajanana sthApanA
+
+ati-priyatvAt (1.4.5) ।  
+
+kAruNya Aptatva yogAt (1.4.6) anugata mahishI sannidheh (1.4.7) sa'ngadairghyAt (1.4.8)
+
+nAnA bandhaih (1.4.9) sva-rakshAvahitatamatayA (1.4.10) kshAmyati (1.4)
+
+iti Aha kRshNam ॥  
+
+svAmi DeSikan describes the main guNam that is sung in this tiruvAimozhi as 'kshamA' - the forgiving nature of emperumAn, His aparAdha sahatvam - His tolerance to our infinite sins. Note that svAmi DeSikan has indicated this through the last phrase in the Slokam dedicated to tiruvAimozhi 1.4 above - kshAmayati - forgives.
+
+[[P110]] This tiruvAimozhi is in the form of outpouring of NammAzhvAr in nAyikA bhAvam. Readers may recall that svAmi DeSikan has devoted a Slokam for the significance of the nAyikA bhAvam felt by AzhvAr in one of the Introductory verses (Slokam 3 of avatArikA). In the first three tiruvAimozhi-s, AzhvAr has sung BhagavAn's greatness by having His anubhavam in his mind. Now he feels the intense desire to see Him in His form in front of him, and to embrace Him tightly. Since BhagavAn has not appeared in front of Him physically, AzhvAr is scorched by viraha tApam - the pain of separation, and feels the same intense pain of separation that PirATTi felt when She was separated from Him in His RAma incarnation. The pASuram-s of the tiruvAimozhi are in the form of sending the different birds as messengers to Him because AzhvAr wants to be united with emperumAn without any delay.
+
+The different birds represent the intermediary role of the AcAryan in our tradition. This is the key aspect of this particular tiruvAimozhi - namely, that it reveals the need for us to seek an AcAryan in order to attain Him. While each pASuram of this tiruvAimozhi sings emperumAn's guNa-s that support His guNa of kshamA at the daSakam level, the inner meaning of each of these pASuram-s is that each reveals the greatness of AcAryan's role in attaining Him, and the guNa-s of AcArya-s that facilitate our reaching Him. svAmi DeSikan has brought out this svApadeSam (inner meaning) by dedicating an additional Slokam (Slokam 15) for this tiruvAimozhi, which we will cover after going through the current Slokam 14.
+
+To summarize, the ten pASuram-s of this tiruvAimozhi sing the guNa of kshamA and aparAdha sahatvam of emperumAn: 1.4.1: He has as His flag garuDan who is very powerful in eliminating anyone who is opposed to His devotees.
+
+1.4.2: He is endowed with auspicious eyes that bestow His blessings on us. 1.4.3: He stoops to the level of begging for His own wealth even from someone like mahAbali, to whom the wealth did not belong in the first instance. [[P125]] 1.4.4: He is of the nature of the water-laden clouds - He showers His Mercy on one and all without distinction.
+
+1.4.5: He delights Himself in creating and protecting all the beings of the world.
+
+1.4.6: He is a relative and a friend to everyone out of His sheer mercy. 1.4.7: He is endowed with an ever-forgiving nature because of His inseparable association with PirATTi.
+
+1.4.8: He has extreme attachment to all of us.
+
+1.4.9: He is associated with us as our Mother, Father, Brother, and all else. 1.4.10: He is the best among those who is always intent on protecting all that is His.
+
+All the above aspects of His guNa reveal to us that it is the Nature of BhagavAn to forgive our mistakes once we seek His protection. (The intent of AzhvAr is to persuade those among us who are unsure of the value of surrender to seek His Divine feet, to desist from seeking protection from anya-devatA-s, and to realize the unquestionable Supremacy of Lord SrIman NArAyaNa).
 </details>
 
 <details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
@@ -27,6 +78,169 @@ title = "+०४ श्रीः श्रीयैनमः"
 स्व्-आहारोदार-शीलान् तनु-धृत--भगवल्-लक्ष्मणो बाल्य-गुप्तान् ।  
 छात्र-च्छन्द-स्व-वृत्तीन् अभिगत-शिशिरान्+++(→तापहरान्)+++ अन्तरङ्गोक्ति-योग्यान्  
 आचार्यान् कृष्ण-लब्धाव् **अवृणुत** शठजित् प्रेयसी-दूत-नीत्या ॥ (1-4) 15 +++(5)+++
+</details>
+
+<details><summary>Krishnamachari (en - स्वापदेशः) (यान्त्रिक-पाठः)</summary>
+
+[[P126]] (svApadeSam of tiruvAimozhi 1.4).
+
+सध्री भव्यान् (1.4.1) सुवाचः (1.4.2) सु-चरित सुभगान् (1.4.3)  
+कृष्ण सारूप्य सौम्यान् (1.4.4)  
+स्व-आहार उदार शीलान् (1.4.5) तनुधृत भगवन् लक्ष्मणो (1.4.6)  
+बाल्य गुप्तान् (1.4.7) ।  
+छात्र स्वच्-छन्द वृत्तीन् (1.4 .8) अभिगत शिशिरान् (1.4.9)  
+अन्तरङ्ग उक्ति योग्यान् (1.4.10)  
+आचार्यान् कृष्ण लब्धौ आवृणुत शठजित् प्रेयसी दूत नीत्या ॥ (1.4)  
+
+sadhrI bhavyAn (1.4.1) suvAcah (1.4.2) su-carita subhagAn (1.4.3) kRshNa sArUpya saumyAn (1.4.4)
+
+sva-AhAra udAra SIlAn (1.4.5) tanudhRta bhagavan lakshmaNo (1.4.6)
+
+bAlya guptAn (1.4.7) ।  
+
+chAtra svac-chanda vRttIn (1.4.8) abhigata SiSirAn (1.4.9) antara'nga ukti yogyAn (1.4.10)
+
+AcAryAn kRshNa labdhau AvRNuta SaThajit preyasI dUta nItyA ॥  
+
+[[P127]] This is the first tiruvAimozhi for which svAmi DeSikan has composed a Slokam to bring out the inner meaning of the tiruvAimozhi. We saw that, in his nAyikA bhAvam, AzhvAr sends several birds as messengers to emperumAn to convey his longing for Him. The inner meaning is that all these messengers represent the AcAryan - in other words, AzhvAr stresses the importance of the intermediary role of the AcAryan in our attaining the Lotus feet of emperumAn. While every pASuram of this tiruvAimozhi sings a different aspect of the guNam of aparAdha sahattvam of emperumAn, it also simultaneously reveals to us a corresponding guNam of our AcAryan that enables us to attain Him easily through the blessings of the Lotus feet of our AcAryan. Slokam 15 brings out the different guNa-s of our AcAryan that help us to attain the feet of emperumAn. SrImad TirukkuDandai ANDavan points out that in these pASuram-s, the prayer is to the AcAryan to communicate to emperumAn our deep love to be united with Him. The two wings of the bird represent j~nAnam and anushThAnam - the correct understanding of SAstric knowledge and its strict observance in their lives.
+
+svApadeSam for pASuram 1.4.1: "am-SiRaiya maDa nArAi" pASuram: In this pASuram, AzhvAr seeks the 'am-SiRaiya maDa nArAi!' - the female crane with its beautiful wings, to intercede with BhagavAn so that BhagavAn grants His Mercy on the jIvan. svAmi DeSikan captures the AcArya guNam conveyed here through the words "sadhrI bhavyAn". SrI UV suggests that the pATham may be more appropriately "sadhra para bhavyAn", and gives the literal meaning as "sahAyattODu SErndavarAi SubharAna", or "SErnda vastukkaLAL anukUlarAna" - "One who is associated with those that endow him with the guNam of being auspicious or being able to assist in our best interests". The different interpretations reflect the different aspects of this association that the AcAryan has, that enable him to guide and assist us in our best interests - such as the inseparable association with emperumAn, being associated with the lineage of prAcArya-s or pUrvAcArya-s, being equipped with j~nAnam and [[P128]] anushThAnam as the two wings of a bird, being assisted by the AcArya patni who treats the disciple as her own child, being endowed with auspicious qualities such as infinite and selfless mercy towards the disciple, being associated with easy accessibility, etc. We will see these interpretations below. SrImad TirukkuDandai ANDavan gives the explanation as 'eLidAgak kiTTum paDi bhavyarkaLai iruppavargaL' - those who are so simple that they are easily accessible, those who are endowed with the quality of saulabhyam or easy accessibility (sadhri means 'along with, together with'; bhavyam means eLiyan, sulabhan, one who can be easily approached).
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's phrase through the words - "PurushakAra sAhityattAlE eLidAgak kiTTalAi irukkiRa AcAryargaLai, sarvadA pEDaiyODE sa'ncarikkaiyAlE bhavya'nkaLAi irukkiRa nAraikaLAga nirUpittAr" - Our AcArya-s perform the role of being advocates for us with emperumAn, and represent us to emperumAn and PirATTi, and they are easily accessible to us. They are also simultaneously ever associated with emperumAn, the parama purushan. Here, AzhvAr compares this role of our AcArya-s to the female crane with modesty as one of her attributes, and who is always together with her nAthan - the male crane. In addition, AzhvAr identifies another guNam of AcArya-s here by comparing them to the she-crane - aLiyattAi - one who is endowed with great mercy - kAruNyam or dayA. Note AzhvAr's words - Ah Ah enRu enakku aruLi - "Feeling extremely compassionate about my pitiable state, shower your mercy on me, Oh my Great AcAryan!"
+
+SrI PBA gives the interpretation for the guNa "sadhrI bhavyAn:" as "SevalODu kUDiyirukkum nAraigaL pOlE emperumAnODu iNai piriyAdu irukkum AcAryargaL" - AcArya-s who are ever inseparably associated with emperumAn like the she-crane that is always together with its purushan - nIyum nin SEvalumAi. (sadhRi - together with, bhavyam - existence).
+
+SrI UV brings out some additional finer points. He notes that "nIyum nin SEvalumAi" can be understood as a reference the duality of AcAryan and [[P129]] AcArya patni. He points out that AcArya patni can also equally advocate the case for the disciple to emperumAn. He gives the example from SrImad RAmAyaNam (reference from IDu vyAkhyAnam) - sa bhrAtuS-caraNo gADham
+
+nipIDya raghu nandanah । sItAm uvAca ati-yaSA rAghavam ca mahA vratam ॥  
+
+(ayodhyA. 31.2) - While firmly holding the Feet of his Brother RAma, LakshmaNa addressed his words to SItA and to RAma. He notes that samaprAdhAnyam or equal efficacy - primary role, is what is denoted here, irrespective of to whom the request is made. It is explicit here that upAyatvam is equally in the domain of PirATTi as well as emperumAn. Another interpretation for 'nIyum nin SevalumAi' is a reference to AcAryan and to the prAcArya-s (the AcArya lineage going back above the current AcAryan) - in other words, a reference to the AcArya paramparA of the lineage of AcArya-s.
+
+The word maDa in 'maDa nArAi' refers to the quality of AcAryan forgiving the faults of the disciple, and showering his vAtsalyam (kindness akin to that of the cow towards the calf) on the disciple. 'aLiyattAi' refers to the mercy to remove the sorrow of the disciple. The reference to 'am-SiRai' or the beautiful wings is a reference to the j~nAnam and anushThAnam, as pointed out earlier - "ubhAbhyAm eva pakshAbhyAm yathA ke pakshiNAm gatih, tathaiva j~nAna karmabhyAm prApyate purushottamah". The white color of the crane refers to the sattva guNam of AcAryan.
+
+In the context of singing the glory of emperumAn, the words 'Ve'nciRaip puL uyartArkku' was interpreted as One Who has garuDan who will not spare any enemy of BhagavAn's devotee' - stressing BhagavAn's guNam of protecting His devotee at all costs. When the same phrase is looked at another way, it sings the glory of AcAryan. garuDan is the form of all the veda-s. AcAryan is one who has veda as his pramANa or support for all his j~nAna and karma anushThAna-s that will burn away even the worst sin of his disciple. 'van SiRaiyil avan vaikkil' - Even if emperumAn is angry at the enormous sins of the jIva and refuses to as much as look at the sinful jIva, the prayer to the [[P130]] AcAryan is to take mercy and forgive the sins and protect the jIva. 'van SiRaiyil avan vaikkil vaippuNDAl en SeiyyumO' - 'What difference does it make even if He punishes you in the process by putting you in prison?" - SrI UV gives an example that illustrates the meaning of these words. When Bhagavad RAmAnuja learned the significance of tiru mantra from tirukkOTTiyUr nambi after great effort, he imparted the knowledge right away to all his disciples without testing them much for their fitness to receive the instructions. When his AcAryan questioned his action, Bhagavad RAmAnuja said that he could not bear to see the suffering of his disciples, and had to uplift them right away without delay, and that he himself was willing to undergo any punishment as a consequence. Such is the extent of mercy of the AcAryan towards his disciples.
+
+All of these guNa-s of AcAryan that are conveyed in this pASuram by AzhvAr are condensed by svAmi DeSikan in two words - sadhrI bhavyAn. Now we will look at some pATha bheda-s - alternate versions of svAmi DeSikan's Slokam 15 for the phrase 'sadhrI bhavyAn'. These different versions are found in SrI UV's commentary for tAtparya ratnAvaLi. In the commentary on tiruvAimozhi by SrI Periya ParakAla svAmi (padineTTAyirappaDi), he uses the words 'prApta upAyAn" instead of 'sadhrI bhavyAn'. The meaning is: "One who is equipped with the upAya-s or means for attaining Him". The reference is to the AcAryan's infinite Grace (aLiyattAi!), his two wings of j~nAnam and anushThAnam (am-ciRaiya maDa nArAi!), and his association with his prAcArya-s and pUrvAcArya-s (nIyum nin SevalumAi). Another version given is 'sad hRI bhavyAn' - He who is endowed with modesty. A pATham - "sad-dhI bhavyAn", is also found. This means one who is endowed with the right kind of knowledge. The right kind of knowledge is a key attribute of an AcAryan. This 'appropriate' knowledge finds use in AcAryan's role as purushakAra bhUtan of emperumAn - His representative as [[P131]] intermediary in helping the jIva to attain Him. In onpadinAyirappaDi (na'njIyar), this knowledge is referred to as "purusha kArattva upayogi j~nana sampat" - the wealth of knowledge that is of use in enabling the role of purushakArattvam, or intermediary pleading the case of the jIva to emperumAn. "sad-dhI" here is explained by SrI UV as "sad-dhI ya vidye veditavye" - The possession of the right kind of knowledge, and the ability to communicate this knowledge to others who are in need of it. The sheer size of the write-up for this first AcArya guNam in svApadeSam far exceeds the corresponding write-up of BhagavAn's guNam reflected in this pASuram that we saw earlier. This makes me feel that NammAzhvAr primarily sings the glory of AcAryan in this tiruvAimozhi, and BhagavAns' guNam becomes only secondary. Such is the importance of AcAryan in our sampradAyam - the pratyaksha daivam or Living God for us, who guides us in our journey to attain Him.
+
+svApadeSam for pASuram 1.4.2: "en Seyya tAmaraik kaN perumAnArkku..": In this pASuram, AzhvAr sends the sweet-voiced cuckoo as his messenger to emperumAn. svAmi DeSikan describes the AcArya guNam reflected in this pASuram as "su-vAcah" - kuyilgAL - those who always instruct their disciples through sweet words. SrI UV refers us to the SrImad RAmAyaNa dhyAna
+
+Slokam "kUjantam rAma rAmeti madhuram madhurAksharam । Aruhya kavitA  
+sAkhAm vande vAlmIki kokilam ॥", where vAlmIki is compared to the kokilam  
+
+bird for his sweet words through SrImad RAmAyaNam. SrI Ve'nkaTeSAcArya comments: "samSrave madhuram vAkyam' enkiRa paDi SobhanaiyAna SrI sUktikaLai uDaiya AcAryarkaLai madhura vacassukkaLana kokila'ngaLaga nirdeSittAr" - where reference is given to Hanuman's sweet words spoken to SItA PirATTi, and AcAryan's SrI sUkti's are compared to the sweet words of kokilam, and to Hanuman's words to sItA - extremely comforting, revealing truth, conferring benefit to the listener.
+
+[[P132]] In the previous pASuram, the j~nAnam was praised, and in the current pASuram, AcAryan's skill in communicating that j~nAnam in a way that appeals to the disciple is being brought out.
+
+SrI UV comments that AcArya-s are re-incarnations of Lord HayagrIva, and resemble VAlmIki in their skills of expression. He points out that in one onpadAyirappaDi vyAkhyAnam, the pATham given for this guNa is sad-AptAn. One meaning for the word Aptan is "received, accomplished, abundant, full". Sad-Aptan would mean those who are abundant in the necessary good attributes. The attributes of relevance here are: the realization of the dharma-s as laid down in the SAstra-s, the magnanimity and compassion to share these truthfully as they have realized them, and the propagation of these accordingly.
+
+SrImad TirukkuDandai ANDavan points out that in the first pASuram of this tiruvAimozhi, AzhvAr in his nAyikA bhAvam only asked the crane to go to Him as a messenger, but in this pASuram he is giving his message - mun Seida muzhu vinaiyAl etc. (See the previous write-up for this pASuram under Slokam 14). Enjoy the thread - the connectivity in the pASuram-s, which is also the purpose of tAtparya ratnAvaLi.
+
+svApadeSam for pASuram 1.4.3: "vidiyinAl peDai maNakkum.." pASuram: In this pASuram, AzhvAr calls on 'men'naDaiya anna'ngAL" - the swans with their gentle gait, to be the messenger to emperumAn. svAmi DeSikan characterizes the AcArya guNam expounded in this pASuram through the words "su-carita subhagAn" - explained by SrImad TirukkuDandai ANDavan as "sAra asAra vivekamuLLa naDattaiyai uLLavargaL" - those whose conduct is based on a careful analysis of the desirable and undesirable aspects in everything they undertake". SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as follows: sAra asAra vivekam paNNi sAra-taramAna naDavaDiyai uDaiyarAi irukkiRa AcAryarkaLai nIra kshIra vibhAga kshama'nkaLAi [[P133]] manohara'nkaLAi sa'ncariA ninRa hamsa'nkaLAga aruLic ceidAr - those who analyse the aspects of interest and those not of interest in everything, and implement those that are worthy of implementing; those who can separate the good from the bad like the hamsa birds that can separate the milk from a mixture of milk and water; and those that lead a dharmic way of life that resembles the beautiful gait that thrills the mind of the observer. SrI UV comments that in their intellect, the AcArya-s are like the hamsa bird that is able to separate milk from a mixture of milk and water - they can separate the good from a mixture of good and bad, they are pure like the pure white color of the hamsa pakshi, and they conduct their life with sadAcAram - exemplary conduct according to dharma and SAstra-s, by treading their path carefully like the gentle walk of the swan.
+
+svApadeSam for pASuram 1.4.4: 'en nIrmai kaNDu ira'ngi' pASuram: In this pASuram, AzhvAr is sending the blue-colored krau'nca bird as the messenger. In the pASuram, NammAzhvAr describes BhagavAn with the words "en nIla mugil vaNNarkku" - My Lord whose hue is that of the dark-blue waterladen clouds, a reference to His guNa of showering His Mercy on all without discrimination; AzhvAr is sending as the messenger the "nan'nIla maganRilkAL" - the dark-blue hued krau'nca birds. As in previous pASuram-s, the messenger here is a reference to AcAryan, and the dark-blue hue of the krau'nca bird is to bring out the resemblance of the AcAryan to the dark-hued emperumAn. It is this aspect that svAmi DeSikan chooses to bring out as the svApadeSam in this pASuram, and the AcArya guNam he describes is "kRshNa sArUpya saumayAn" - AcAryan who resembles emperumAn in all respects, and who is gentle, pleasing, agreeable (saumya - handsome, pleasing, agreeable, gentle, soft, mild). svAmi DeSikan reveals to us in his nyAsa vimSati Slokam 2, that AcAryan should be worshipped the same way as we worship BhagavAn, and he gives the reasons for this:
+
+[[P134]] अज्ञान ध्वान्त रोधादघ परिहरणादात्म साम्यावहत्वात्  
+जन्म प्रध्वंसि जन्म प्रद गरिमतया दिव्य दृष्टि प्रभावात्।  
+निष्प्रत्यूहानृशंस्यान्नियत रसतया नित्य शेषित्व योगात्  
+आचार्यः सद्भिरप्रत्युपकरण धिया देववत् स्यादुपास्यः॥  
+
+aj~nAna-dhvAnta-rodhAt agha-pariharaNAt Atma-sAmya-AvahatvAt
+
+janma-pradhvamsi-janma-prada-garimatayA divya-dRshTi-prabhAvAt ।  
+
+nishpratyUha-AnRSamsyAt niyata-rasatayA nitya-Seshitva-yogAt
+
+AcAryah sadbhir-apratyupakAraNa-dhiyA deva-vat syAt-upAsyah ॥  
+
+---(nyAsa vimSati 2)
+
+The AcArya removes the darkness of ignorance in us, leads us in the right path and thus removes our sins, helps us lead a life like him by helping us adopt the life that is conducive to realizing Him, gives us a new birth that will lead us to moksham by imparting the right kind of knowledge, bestows his kaTaksham on us no matter how sinful a life we have led before, and redeems us, is unlimited in bestowing his kindness to his Sishya-s no matter how undeserving they may be for this, is the non-satiating sweet nectar for those who surrender to him, and has [[P135]] the natural relation to the Sishya as Seshi to a Sesha.
+
+All these are no different from the role of emperumAn with respect to His devotee. BhagavAn Himself has taken the form of AcAryan, and thus he is 'kRshNa sA-rUpya saumyan', and should be respected and surrendered to as such. This point is repeatedly stressed by SrImad NammANDavan (AcAryan of SrImad TirukkuDandai ANDavan) in his pAdukA sahasram commentary also. The commentaries for the AcArya guNam described by svAmi DeSikan through the words 'kRshNa sA-rUpamya saumayam' emphasize this resemblance between BhagavAn and AcAryan. As an example, SrI UV's description is: avan mugil pOlE tApa'nkaLaip pOkkukiRavan; AcAryarkaLum tApam nI'nga dayaiyinAlE nanmaiyai varshippar (UV) - emperumAn removes our sorrows by drenching us with His unbounded mercy, and the AcAryan also removes our sorrows by soaking us with his mercy.
+
+svApadeSam for tiruvAimozhi 1.4.5: "nalgittAn kAttaruLi" pASuram: In this pASuram, AzhvAr sends the magnanimous little crane as a messenger. The crane is described in the pASuram with the words -malgu nIrp punal paDappai irai tEr vaN SiRu kurugE!-. paDappai refers to the gardens. The beautiful and magnanimous little crane is being described as one that is searching for the 'appropriate' food for its little ones in the clean and clear waters running flawlessly in the gardens. The inner meaning is that the AcAryan very meticulously searches the available pramANa-s and chooses the ones that are appropriate for each given Sishya, and generously and selflessly imparts instructions to the disciple that are appropriate for the level of the disciple, and give the disciple the correct interpretation of the SAstra-s as well the enjoyment of bhagavad anubhavam.
+
+svAmi DeSikan captures the inner meaning conveyed in this pASuram through the phrase "sva-AhAra udAra SIlAn" - AcArya-s who are magnanimous in [[P136]] presenting to the Sishya-s the level of detail appropriate for the disciple, with supports from authentic works etc. SrI Ve'nkaTeSAcArya gives a more elaborate interpretation for this AcArya guNam than for any other guNam described so far in all the previous Sloka-s. His interpretation is: uNNum SORu, parugu nIr, tinnum veRRilai, ellAm kaNNan enkiRa paDiyE vaN tuvaraip perumAnaiyE dhAraka poshaka bhogyamAga anubhavittu ta'ngaLuDaiya nishThaiyai ASrita jana'ngaLukkum vazhan'ngikkoNDirukkiRa mahAtmAkkaLAna AcAryarkaLai samRddhamAi salila pravAha madhyattil SuddhamAna AhArattait tEDi adai svAnubandhikaLukkum vazha'ngik koNDu udAra'ngaLai irukkiRa sArasa'ngaLAga sambhAvittu aruLinAr - AcAraya-s are ones for whom kaNNan alone is the food, water, and all else that sustains them, grows them, and gives them all the joy that they derive; the great AcArya-s impart this disciplined way of life to those who seek their guidance. svAmi DeSikan compares the magnanimity of these AcArya-s to the generous little cranes that selflessly look for good and pure food for their young ones in the nicely flowing pure waters and generously share it with all their dear ones.
+
+SrI PBA gives the explanation - "kuTTikaLukku uNavu tEDit taruginRa kurugukaL pOlE SishyarkaLukku SAstrArtha'ngaLaiyum bhagavad anubhava'ngaLaiyum koDuppavargaL" - AcArya-s who give the proper interpretation of SAstra-s and bring the experience of PerumAL to their disciples, just like the cranes that select good and appropriate food for their young ones and feed them.
+
+svApadeSam for pASuram 1.4.6: "aruLAda nIr aruLi avar Avi tuvarA mun" pASuram: In this pASuram, AzhvAr sends the "Azhi vari vaNDu" - the merrily circling bee that has the marks of circles (cakra) on its body as his messenger. svAmi DeSikan captures the AcArya guNam reflected in this pASuram through the phrase "tanu-dhRta bhagavan lakshmaNah" - AcArya-s who bear the marks of BhagavAn - the Sa'nkha and cakra marks on their divine body. SrI UV gives [[P137]] the meanings: Azhi - cakra, vari - Sa'nkham. Thus, "Azhi vari vaNDu", in svApadeSam, refers to AcAryan who bears the marks of Sa'nkha and cakra on his tirumEni. The other marks such as the Urdhva puNDram, the tulasI garland, the lotus bead garland, etc., are all to be understood. One meaning for the word "lakshmaNa" is "having marks, possessed of good or auspicious marks". This is the meaning in which the term "tanu-dhRta bhagavad lakshmaNah" seems to be used here by svAmi DeSikan. SrI UV notes that there is an alternate pATham " tanu dhRata bhagavad lakshaNAn" - which essentially gives the same meaning. The interpretation is same as given above - AcAryan bears the marks of BhagavAn such as the Sa'nkha and cakra, the UrdhvapuNDram etc., and this compares to the beautiful marks on the body of the bee. Azhi also means depth (ocean), gAmbhIryam, etc. Azhi vaNDu in svApadeSam refers to AcAryan-s depth of knowledge, depth of anushThAnam or rigorous practice of the SAstra-s, etc., of the AcAryan as well. The analogy between the "vaNDu" and AcAryan is extended further in pUrvAcAryas' anubhavam. "vanDu" has six legs. When "vaNDu" is interpreted as a reference to AcAryan, the "six legs" are interpreted in several ways: The most direct comparison of the six-legged bee to a "man of wisdom" (AcAryan) is found in SrImad bhAgavatam:
+
+अणुभ्यश्च महद्भ्यश्च शास्त्रेभ्यः कुशलो नरः।  
+सर्वतः सारमादद्यात्पुष्पेभ्य इव षट्पदः॥  
+aNubhyaSca mahadbhyaSca SAstrebhyah kuSalo narah ।  
+sarvatah sAram AdadyAt pushpebhya iva shaTpadah ॥  
+
+---bhAgavatam. 11.8.10 "Just as a bee (shaTpada) gathers honey from small and big flowers, a wise man [[P138]] (kuSalo narah, a reference to AcAryan in our context) extracts knowledge of good essence from all sources including the minor as well as the major SAstra-s (and imparts it to the disciple who seeks guidance from him)" AcArya-s are firmly established in the dvaya mantra, which can be looked at as consisting of six phrases that bring out its meaning - SrIman NArAyaNa caranau, SaraNam, prapadye, SrImate, nArAyaNAya, namah. AcArya-s live their lives firmly established in the dvaya mantra, and impart this SaraNAgati mantra to the disciple who seeks it, and show the path for moksham at the end of this birth.
+
+Acarya-s live their life firmly established in dvaya mantraramanuja desika - pomona temple AcArya-s are firmly established in the six aspects of SaraNAgati, as declared in ahirbudhnya samhitA - 37.28. They are rigorous practitioners of all the six aspects of SaraNAgati, and in addition, out of their infinite mercy, they guide the devotees in the path of surrender selflessly.
+
+आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम्।  
+[[P139]] रक्षिष्यतीति विश्ववासो गोप्तृत्ववरणं तथा॥  
+आत्मनिक्षेप कार्पण्ये षड्विधा शरणागतिः॥  
+AnukUlyasya sa'nkalpah prAtikUlyasya varjanam ।  
+rakshishyati iti viSvAsah goptRtva varaNam tathA ॥  
+Atma nikshepa kArpaNye shaD-vidhA SaraNAgatih ॥  
+
+(bhara samarpaNam involves surrendering the responsibility for our protection to the Lord by observing the following five a'nga-s of prapatti: performing only those acts that will be pleasing to the Lord (AnukUlya sa'nkalpam), desisting from any act that will be displeasing to Him (prAtikUlya varjanam), recognizing that one is incapable of observing any other means for prapatti and with humility surrendering to Him (kArpaNyam), having the firm faith that He will definitely protect us (mahA viSvAsam), and praying to Him with this firm faith to protect us (goptRtva varaNam).
+
+AcArya-s are ones who rigorously practice the six actions prescribed for brAhmaNa-s - yajanam, yAjanam, adhyayana, adhyApana, dAna and pratigraha (the act of performing sacrifice, the act of leading in conduct of sacrifice, study of the veda-s, teaching and instructing of the veda-s, giving dAnam to others, and receiving or accepting alms that are offered).
+
+यजनं याजनं दानं विशिष्टश्च प्रतिग्रहः।  
+अध्यापनं च अध्ययनं विप्रकर्म प्रकीर्तितम्॥  
+yajanam yAjanam dAnam viSishTaSca pratigrahah ।  
+adhyApanam ca adhyayanam viprakarma prakIrtitam ॥  
+
+[[P140]] AcArya-s are ones who strictly observe the following six activities prescribed for a brAhmaNa:
+
+स्नानं संध्याजपो होमो देवतानां च पूजनम्।  
+आतिथ्यं वैश्वदेवं च षट्कर्मणि दिने दिने।  
+जाति मात्रोपजीवी तु विप्रः स्यात् ब्राह्मण बृवः॥  
+snAnam sandhyAjapo homo devatAnAm ca pUjanam ।  
+Atithyam vaiSvadevam ca shaT karmANi dine dine ।  
+jAti mAtropajIvI tu viprah syAt brAhmaNa bruvah ॥  
+
+According to our ancient religious scripture, these six actions are prescribed for discharging the three types of obligations relating to gods, ancestors and society.
+
+In AcArya hRdayam, the comparison is made that just as a bee will not consume anything other than sweet and delicious honey, the AcAryan will also turn his interest only on bhagavad vishayam that sings His sweet and magnanimous glory. SrI PBA gives this analogy in his explanation of the svApadeSam for pASuram 1.4.6. SrI PBA also gives reference to AlavandAr's stotra ratnam (27), that expresses the same thought:
+
+तवामृतस्यन्दिनि पादपङ्कजे निवेशितात्मा कथमन्यदिच्छति।  
+स्थितेऽरविन्दे मकरन्दनिभ›रे मधुव्रतो नेक्षुरकं हि वीक्षते॥  
+
+tavAmRtasyandini pAda pa'nkaje
+
+niveSitAtmA katham anyat icchati ।  
+
+[[P141]] sthite aravinde makaranda nirbhare
+
+madhuvrato na ikshrakam hi vIkshate ॥  
+
+ALavandAr declares that with his soul having tasted the nectar of BhagavAn's Lotus Feet, it will not be interested in anything else, just as a bee that has tasted the delicious nectar from a lotus flower will not go anywhere near a scorched thistle flower. In our current context, AcAryan is one who is firmly fixed on BhagavAn's Lotus Feet, analogous to the bee that is fixed on the honey-bearing lotus flower.
+
+svApadeSam for pASuram 1.4.7: "enbu izhai kOppadu pOla": AzhvAr addresses the "young parrot" (iLam kiLi) as the messenger in this pASuram. svAmi DeSikan captures the AcArya guNam conveyed as the inner meaning in this pASuram through the words "bAlya guptAn" - those who hide their greatness and present theselves as if they were just young children. SrI Ve'nkaTeSAcAya explains the phrase as "sva-mAhAtmya gopana, pradarSita bAla bhAvarAna AcArya-s" which conveys the meaning explained earlier. In the phrase "yAn vaLartta iLam kiLiyE", SrI UV interprets the word "yAn" as referring to the disciple, and "iLam kiLi" as a reference to the AcAryan; in other words, the AcAryan is sustained and grown by the affection and dedication of the disciples, and they reciprocate by being dedicated to the welfare of the disciples, hiding their greatness, and behaving like young children by being simple and easily accessible to the disciples. The upanishad declares: "tasmAt brAhmaNah pANDityam nirvidya bAlyena tishThAset" (bRha. 3.5.1, subAlo. 13) - "Therefore, a knower of the veda-s must wish to lead an innocent and childlike life". In his vyAkhyAnam for nAma 35 of SrI DeSikan sahasra nAmam, nAvalpAkkam SrI VAsudevAcArya explains that even after mastering all the four aspects of learning (learning the SAstra-s, understanding their deep inner meanings, leading a life consistent with that knowledge, and [[P142]] imparting the knowledge to others interested in learning), svAmi DeSikan lived the life of an innocent child, without displaying his pANDityam. That is the AcArya lakshaNam that is brought out in this tiruvAimozhi through the words (iLam kiLi - bAlya guptAn). AcArya-s present themselves with the ease of accessibility of children, ready to perform whatever they are asked to do by the Sishya-s.
+
+SrI UV notes that the term "iLam" - bAlya, also refers to the attribute of the AcArya-s, that even though they may be young by age, because of their pANDityam and anushThAnam, even their elders go and surrender to them seeking guidance. Manu smRti declares that one who imparts the knowledge of the veda-s, though young in age, is to be respected like a father even by those who are older than him:
+
+ब्राह्मणस्य जन्मनः कर्ता स्वधर्मस्य शासिता।  
+बालोऽपि विप्रो वृद्धस्य पिता भवति धर्मतः॥  
+brAhmaNasya janmanaH kartA svadharmasya SAsitA ।  
+bAlo'pi vipro vRddhasya pitA bhavati dharmataH ॥  
+
+---manu. 2.150 SrI PBA comments that "bAlya gupta" is like "neeRu pUtta neruppu" - like redhot coal that is coated outside by white ash that hides the red-hot fire underneath. Their pANDityam is concealed by their simplicity. svApadeSam for pASuram 1.4.8: "nI alaiyE Siru pUvAi" pASuram: In this pASuram, AzhvAr sends the SarikA bird as the messenger. svAmi DeSikan captures the svApadeSam conveyed in this pASuram through the [[P143]] words "chAtra svac-chanda vRttIn" according to SrI Ve'nkaTeSAcArya's pATham, and as "chAtrac-chanda-sva vRttIn" (AcArya-s who live according to the wishes of their disciples) according to SrI UV's pATham. The meaning given by both is the same. "chAtra" means "disciple"; vRtti is way of life; sva means self; and chandah means "pleasure, desire, will" etc. SrImad TirukkuDandai ANDavan conveys the meaning through the words "Sishya jana'ngaLukku vaSam Agum paDiyAga vyApAram SeibavargaL" - AcArya-s who lead a life that subjects them to their disciples' wills. SrI UV explains this idea by pointing out that AcArya-s just sustain themselves with whatever their Sishya-s offer them on a day-to-day basis, without worrying about their sustenance for the following day; they don't accumulate or gather anything for their sustenance in the future. This is conveyed by AzhvAr's words 'ini unadu vAi alagil in aDiSil vaippArai nADAyE' - the life of dependence on the Sishya-s, without caring for themselves because of their vairAgyam. At the same time, it should be understood that they are not 'expecting' or dependent on the Sishya-s either - their vRtti or life is one of utter lack of concern about their own welfare and survival.
+
+SrI UV notes that in the previous pASuram, AzhvAr refers to 'iLam kiLi', and in the current pASuram, the reference is to 'SiRu pUvAi', and points out that 'SiRu' conveys the same meaning as 'iLam' - 'bAlya guptAn' explained earlier. svApadeSam for pASuram 1.4.9: "nADAda malar nADi" pASuram: AzhvAr invokes the "UDADu pani vADAi" - the cool breeze that is moving back and forth between him and PerumAL, as his messenger in this pASuram. svAmi DeSikan captures the AcArya guNam conveyed as the inner meaning in this pASuram through the words "abhigata SiSirAn" - AcArya-s act like a cool soothing breeze to anyone who approaches them and seeks their guidance. This is conveyed through the words "ASrayitta pErgaLukku atyanta SIta svabhAvarAna AcAryagaL" by SrI Ve'nkaTeSAcArya, and through the words [[P144]] "kuLircci porundiya vADaik kARRu pOlE aDiyAr tirattil kuLirnda (irakkam pUNDa) cintai uDaiyAr" by SrI PBA.
+
+SrI UV captures the significance of the words "UDADu" in "UDADu pani vADAi" by pointing out that the AcAryan graces the disciples by "coming to them" - "SishyarkaLik kuRittu ezhundaruLiyavarAi", or, alternately, "having been approached by the Sishya-s" - "SishyarkaLAl ASrayikkap paTTavar". Or, the word can be enjoyed as referring to the AcAryan coming back and forth to greet the many Sishya-s repeatedly. SrI UV gives another interpretation also - AcArya-s interact with PerumAL through their offering of worship beautifully - uDADi.
+
+svApadSeSam for pASuram 1.4.10: "uDal Azhip piRappu" pASuram: In this pASuram, AzhvAr addresses his mind which is the most intimate thing he can communicate with - "Azhi maDa ne'njE!", unlike in the previous pASuram-s where external entities were being asked to convey messages to emperumAn. svAmi DeSikan identifies the AcArya guNam conveyed in this pASuram as "antara'nga ukti yogyAn" - AcArya-s with whom intimate secrets can be shared very freely. As for the words "UDADi" in the previous pASuram, this aspect of sharing of intimacy applies to both the relationship between PerumAL and AcAryan, and the relationship between AcAryan and the Sishyan. SrImad TirukkuDandai ANDavan summarises the AcArya guNam in this pASuram by noting that the AcAryan is one with whom intimate thoughts can be shared - antara'ngamAna Sollukku ucitarAna AcAryargaL. This covers the relation between PerumAL and AcAryan, and also between AcAryan and disciple. Just as our mind is intimate to us, AcAryan is intimate both to BhagavAn and to the disciple. AcAryan communicated to Tirukkacci nambi the answers to the six questions raised by Bhagavad RAmAnuja because of this intimacy. AcAryan instructs the disciple on rahasya-s (secret meanings of SAstra-s), and shows the path to surrender to emperumAn to the disciple. The disciple also feels free to share his intimate questions, doubts, issues, etc., with the AcAryan because the AcAryan is a [[P145]] sulabhan. Azhi means "deep", and maDam refers to innocence, tenderness etc. Just as the mind keeps information without letting it out indiscriminately, AcAryan also will not divulge the faults (dosham) of his disciple to others - Azhi maDa ne'nju -antara'nga ukti yogyan.
+
+Thus, the following ten guNa-s of AcArya-s have been conveyed as svApadeSam in tiruvAimozhi 1.4. The AcAryan: is easily accessible to the disciple -(maDa nArai)
+
+is endowed with sweet and kind words to instruct the disciple - (kuyil) clearly distinguishes between way of life that follows SAstra-s and that does not, and leads a way of life consistent with the SAstra-s - (annam) resembles Lord KRshNa Himself in guNa-s such as infinite mercy etc. (kRshNa sArUpa saumyam)
+
+considers KaNNan as his sustenance in all ways (uNNum SORu, parugum nIr, tinnum veRRilai ellAm KaNNan) - those who are pure in what they eat for sustenance has the marks of SrIman NArAyaNan on his tirumEni (Sa'nkha, cakra etc.) - Azhi vari vaNDu displays the innocence of a child by hiding his greatness (iLam kiLi) becomes subservient to the will of his disciples (pUvai bird, SarikA) has a cool and comforting nature - pani vADai has the disposition that makes him suited for intimate exchange of thoughts (Azhi maDa ne'nju).
+
+Having thus described ten guNa-s of AcAryan that make him ideally suited to convey our message of surrender to BhagavAn and to make Him accept our surrender, svAmi DeSikan summarizes the glory of the AcAryan in the last line of the Slokam - AcAryAn kRshNa labdhau AvRNuta SaThajit preyasI dUta nItyA - SaThakopa muni who is deeply intoxicated in love with Lord KRshNa is [[P146]] approaching the AcAryan to serve as the messenger to facilitate his surrender to emperumAn, just as the nAyaki in deep love with her separated nAyakan will send all the birds around her as her messenger to him - avarkaLai SaraNam pukku dUtyattilE niyOgittu aruLinAr.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -111,7 +325,7 @@ title = "+०४ श्रीः श्रीयैनमः"
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P425]]
 
@@ -227,5 +441,79 @@ The listener in question appreciated these and observed:
 > bound to listen to it, as a sensible man ought to”.
 
 But, as soon as the Saint changed the Divine discourse into the form of love to God, love treated by analogies taken from the experience of mankind in this world, specially in its relation as Lover and the Beloved, Mistress and Spouse and so on, the disciple turned away from it, thinking that this kind of treatment was a shock to good taste, outrage to his wisdom and a violence to his common-sense. Nañcīyar couldn’t but deplore the failure of this unfortunate listener to see, in it, the explanation of the mysterious Divine Love (Bhakti), contained in the Commandment of the *Bṛhadāraṇyaka upaniṣad* (*Maitreyi Brāhmaṇa*, 44) to the effect that the Lord is to be lovingly, intensely meditated upon.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+parAnkusa nAyaki (nammAzhwAr in feminine mood) sends messenger to paramapadhanAthan
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+After enjoying emperumAn through divine vision, AzhwAr developed the desire to experience and enjoy physically in front of him but that did not happen. Being distressed, AzhwAr meditates on emperumAn‘s qualities such as sarvAparaAdhasahathvam (forgiving all mistakes) etc., and consoling himself that emperumAn would never give up on him, he expresses his desire to emperumAn through a dhUtha (messenger). Here AzhwAr assumes a feminine mood and expresses his desires to emperumAn .
+
+**Highlights from nanjIyar‘s introduction**
+
+emperumAn, desiring to cultivate AzhwAr‘s devotion fully to have the ability to enjoy him, delays fulfilling AzhwAr’s desires, just like a doctor would make a patient fast to develop hunger. Unable to handle that, AzhwAr becomes very distressed due to his ananyArha sEshathvam (being fully dependent on emperumAn only), having developed the taste for the experience of emperumAn‘s divine consorts. Due to AzhwAr being at par with emperumAn‘s divine consorts, since he was desirous of enjoying emperumAn only (being enjoyed by emperumAn only) and being unable to sustain oneself during separation from emperumAn, AzhwAr reveals her pains of separation in the mood of a beloved of emperumAn.
+
+parAnkusa nAyaki (AzhwAr considering herself as a girl), while playing in her garden with her friends, due to divine intervention, gets separated from her friends, meets emperumAn and enjoys his union and becomes separated from emperumAn too which leads to great suffering. She starts thinking “emperumAn left me and is not returning to me due to some defects in my side and if I indicate his quality of aparAdha sahathvam, he will return to me”. Just like srI rAma and sIthA were sending birds as messengers to express their sufferings in separation of each other without comprehending that birds cannot really communicate their feelings, parAnkusa nAyaki too sends some birds as messengers to emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In this 4th decade – AzhwAr starts enjoying emperumAn who is easily approachable, beautiful and the master – through mind, words and deeds. But since he did not respond immediately, AzhwAr becomes distressed.
+
+AzhwAr sees many qualities in emperumAn such as
+
+- emperumAn’s greatness in accepting/protecting everyone after removing his/her previously committed offenses.
+- his puNdarIkAkshathvam (lotus eyed nature) which can purify everyone
+- his nature of stealing everyone’s heart and making everyone fully dependent on him
+- the divine beauty which helps him steal everyone’s heart
+- friendly attitude towards protecting every one in all the worlds
+- having the entourage to quickly protect everyone
+- his limitless mercy which will destroy the defects of those who surrender unto him
+- the unlimited vAthsalyam (motherly forbearance) – considering the defects (of those who surrender) as enjoyable aspects
+- his eternal relationship with everyone which is the cause for the vAthsalyam
+- Being close to every one
+
+Considering all of these qualities of emperumAn, AzhwAr thinks emperumAn delays the experience due to not knowing AzhwAr‘s intentions/state and tries to send a messenger. Here AzhwAr assumes a feminine mood (parAnkusa nAyaki) and sends a messenger to Iswara who is the nAyaka (husband/master).
+
+AzhwAr‘s nature is ananyArha sEsham (being dependent on emperumAn only), ananya rakshyam (being protected by emperumAn only) and ananya bhOgyam (being enjoyed by emperumAn only) – just like a wife who is totally dependent on her husband. Based on Iswara‘s svAmithva (being the master), Athmathva (being the controlling soul), sEshithva (being the lord/primary), pumsathva (being the man), the chEthana has dhAsathva (being the servant), dhEhathva (being the controlled body), sEshathva (being subservient/secondary) and sthrIthva (being the woman) qualities. Due to the beloved girl having discord arising out of love with her man is matching in the case of AzhwAr with Iswara, there is nothing wrong in AzhwAr assuming a feminine mood to express his feelings. Since this is the mood of a beloved girl in separation, this is treated as *kaikkiLai* (a thamizh poetic style to reveal one-sided love).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decads, AzhwAr became delighted after enjoying emperumAn‘s parathvam (supremacy), bhajanIyathai (being worshippable) and saulabhyam (easily approachable) as himself. In this decad, AzhwAr transforms into a  beloved girl and speaks in desperation instead of delight. As explained in “*ayam apara: kArakaniyama:*” – this action (decad) is in a different norm and is most enjoyable.
+
+Once, a (dry) scholar came to thiruvAimozhi lecture series (of nampiLLai) after hearing that “most detached and stable-minded persons pursue this thiruvAimozhi – it should be revealing great philosophy”. But when this decad was started, he said this looks like “romantic blabbering” and left the lecture. Since he was an unfortunate person, he did not understand that this is bhagavath kAmam (divine dealings of AthmA with bhagavan) as explained in bruhadhAraNyaka upanishath 4.5 “…nidhidhyAsithavya:” (to be constantly meditated upon).
+
+AzhwAr delightfully said that he wanted to enjoy the lotus feet of thrivikraman (in the end of previous decad). But he realized that thrivikrama avathAram was in a different era and he can no more physically enjoy that and immediately assumes feminine mood and her delight becomes desperation in this decad.
+
+Though AzhwAr clearly understands that emperumAn will protect him, the reason for his desperation here is – since food during indigestion is not good, learned doctor will make the patient fast to cultivate hunger so that the food can be consumed satisfactorily, emperumAn being “*maruththuvanAi ninRa mAmaNivaNNan*” (emperumAn who is the real doctor – periyAzhwAr thirumozhi 5.3.6), delays the experience by disappearing for a little while from AzhwAr’s vision so that he can mature and fully experience the anubhavams which are to follow in the rest of thiruvAimozhi.
+
+Subsequently, AzhwAr becomes disturbed. One who was blessed with “mayarvaRa madhinalam” (blemishless knowledge) becomes disturbed. emperumAn‘s greatness is such that, even the knowledge blessed by him will not be useful in separation.  Even sIthA pirAtti who said in srI rAmAyaNam yudhdha kANdam 9.30 “*thath thasya sadhrusam bhavEth*” (his coming over to lankA and rescuing me (without any of my efforts) is the suitable action for srI rAma’s greatness), attempted to kill herself moments earlier (before meeting hanumAn) – that is because of the unbearable pain in separation from such great emperumAn – sIthA pirAtti who knows everything herself acted like that in pain of separation. Both srI rAma and sIthA pirAtti also requested birds to convey their feelings to each other \[Note: Our pUrvAchAryas often quote from srI rAmAyaNam and other sAsthrams to prove the validity of AzhwArs’ actions/expressions to vaidhikas who accepted vaidhika sAsthram faithfully in those days\].
+
+nampiLLai establishes that AzhwAr is like pirAtti (divine consort of emperumAn) – this can be seen in the last para of vAdhi kEsari azhagiya maNavALa jIyar’s introduction. Just like emperumAn‘s feet are at times said as lotus (due to the close similarity), here AzhwAr too is spoken as pirAtti herself. This is called “*muRRuvamai*” (fully matching example) in thamizh grammar. bhagavAn’s beauty/manliness is such that even other men would give up their (bodily) manliness and be attracted towards him.
+
+nampiLLai explains the principle of parAnkusa nAyaki meeting emperumAn in the garden (as explained in nanjIyar’s introduction). He further explains it here. parAnkusa nAyaki looks around to send a messenger to emperumAn to reveal her feelings. She understands that her friends are in even-more non-consolable state. So, she observes the birds (considered as AchArya who would link the jIvAthmA with paramAthmA) which have wings (gyAnam and anushtAnam) and sends them as messengers to emperumAn. bhattar often said that just like the monkey clan became glorified after srI rAma’s birth, the birds became glorified after the birth of AzhwArs.
+
+Here, samslEsham (union) for AzhwAr is – emperumAn blessing him “mayarvaRa mathinalam” (blemishless knowledge) at a particular time when he did not show any hatred towards emperumAn. vislEsham (separation) for AzhwAr is – having realised fully, not reaching emperumAn immediately. The reason for sending messenger is – emperumAn did not see his greatness and instead accepted me seeing my insignificance. But on coming near me, he saw the defects in me and gave up on me considering such defects. AzhwAr wanted to inform/remind emperumAn that he \[emperumAn\] has a quality called “aparAdha sahathvam”. AzhwAr (in feminine mood) sends a messenger to remind him about that quality so that he will come and accept AzhwAr again.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

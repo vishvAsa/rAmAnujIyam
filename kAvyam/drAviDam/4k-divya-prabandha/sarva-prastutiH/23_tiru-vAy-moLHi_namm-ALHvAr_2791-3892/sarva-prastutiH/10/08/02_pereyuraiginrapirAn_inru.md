@@ -1,7 +1,6 @@
 +++
 title = "०२ पेरेयुरैगिन्रपिरान् इन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६१ - ०२</summary>
 
 पेरेयुरैगिन्रपिरान् इन्रु वन्दु  
@@ -34,7 +33,7 @@ I have caught him tightly in my heart and he stays there.
 “सुन्दरवाद तिरुपॆर् नगरदल्लि नित्यवास माडुत्तिरुव स्वामियु नन्नमनदल्लि परिपूर्ण वागि हॊक्कु, इदन्ने तनगॆलाभवागि ऎणिसिकॊण्डु “इदन्नु बिट्टु अगललारॆ“ ऎम्बन्तॆ नन्नमनदल्लि नॆलॆयागिद्दानॆ. सर्वेश्वरनाद अवनु इदक्कॆमुञ्चॆ एळुमेघगळन्नू, एळुसमुद्रगळन्नू, एळु दॊड्डपर्वतगळन्नू, ऎल्ला लोकगळन्नू, प्रळयकालदल्लि रक्षिसि, तन्नहॊट्टॆयल्लिट्टुकॊण्डरु हॊट्टॆ तुम्बदवनन्तॆ तृप्तिहॊन्ददवनु, ईग नन्नमनदल्लि प्रवेशिसिद नन्तरवे कॊरतॆयन्नु नीगि, परि पूर्ण तृप्तिहॊन्दिदवनु, हीगॆ आगुवन्तॆ अवनन्नु नानु हिडिदुकॊण्डिद्देनॆ”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आख्या-स्थितो ऽत्र समुपेत्य महोपकारी
 मा गाम् इति स्व-हृदि पूर्ण-तया प्रविष्टः ।
@@ -164,5 +163,128 @@ But now He feels full, spreading Himself out inside me.
 \(ii\) Even as Lakṣmī, the lotus-born, gave up the lotus flower, the seat of her birth and got Herself implanted on the Lord’s chest, repeatedly saying, “I won’t from Him be apart, even for a trice”, the Lord. Who got inside the Āḻvār’s heart, went on saying, “I won’t depart from here”, as if some one had asked Him whether He intended to stay on there or go away after a while.
 
 \(iii\) The Lord’s entry into the Āḻvār’s body, heart and soul, gives one the impression of His full and complete pervasion of the Āḻvār but the fulness actually pertains to the Lord and it is He that has now become full.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcomings, and after entering my heart without any reason, he became complete”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pErE – in thiruppEr  
+uRaiginRa – one who is eternally residing  
+pirAn – sarvESvaran  
+inRu vandhu – (as if he were incomplete before) today (without any reason, as if he were with expectation) came  
+pErEn enRu – saying “I will not leave” (even if we ask him to leave)  
+en nenju – in my heart  
+niRaiya – to make it very complete  
+pugundhAn – entered;
+
+(Hence)  
+kAr Ezh – seven types of clouds (such as pushkalAvarthakam etc)  
+kadal Ezh – seven oceans  
+malai Ezh – having the seven kulaparvathams (anchoring mountains)  
+ulagu uNdum – even after consuming all the worlds
+
+(due to eagerness in protecting)  
+ArA vayiRRAnai – one who has unfilled stomach  
+adanga – entering in me and becoming complete in all ways  
+pidiththEn – got to enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is eternally residing in thiruppEr came today saying “I will not leave” and entered my heart to make it very complete; even after consuming all the worlds, having seven types of clouds, seven oceans and seven anchoring mountains, he remained with unfilled stomach; I got to enjoy him who entered in me and became complete in all ways.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pErE uRaiginRa pirAn* – sarvESvaran who has arrived in thiruppEr and eternally residing there.
+- *inRu vandhu* – AzhwAr would have known previously that this will happen, had he performed any sAdhanAnushtAnam (pursuit of means).
+- *pErEn enRu* – He kept repeating “I won’t leave”, though there was no one to ask him “Will you leave or stay?” He is saying the words which are said by pirAtti about him, towards me \[pirAtti’s words as in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I won’t leave even for a moment from his chest)\] Though there is no one to raise unnecessary doubts about his leaving, he keeps vowing saying “I won’t leave”; SrI rAmAyaNam yudhdha kANdam 19.21 “*thribhisthai: bhrAthrubhi: SapE*” (I take oath on my three brothers).
+- *en nenju* – My heart which remains “It does not matter whether he leaves or stays”.
+- *niRaiyap pugundhAn* – Entered to become complete.
+- *kAr …* – Placing all the worlds containing seven types of clouds such as pushkalAvarthakam etc, seven oceans, seven mountains, in his divine stomach and still remained “What \[good\] have I done?” just as one who stole from a person who faithfully resided with him. One who remains “I have not done anything \[good for you\]” even after performing all types of protection starting from srushti (creation) to mOksham (liberation) for the protected ones.
+- *adangap pidiththEnE* – I held him well to make him feel satisfied that “We have done everything good for him”. Rescuing the worlds from the deluge implies again engaging in samsAram deeply; he was feeling incomplete since he did not carry the AthmAs to paramapadham; as I have become ready to be carried by him all the way to paramapadham, his desire has become fulfilled. I have become the target of his very complete acceptance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. AzhwAr says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcoming, and after entering my heart without any reason, he became complete”.
+
+*pErE uRaiginRa pirAn inRu vandhu*  
+*pEREn enRu en nenju niRaiyap pugundhAn  
+kArEzh kadalEzh malai EzhulaguNdum  
+ArA vayiRRAnai adangap pidiththEnE*
+
+sarvESvaran who is eternally residing in thiruppEr came today saying “I will not leave” and entered my heart to make it very complete; even after consuming all the worlds, having seven types of clouds, seven oceans and seven anchoring mountains, he remained with unfilled stomach; I got to enjoy him who entered in me and became complete in all ways.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। मुऩ्बु कुऱैवाळरैप् पोले इऩ्ऱु इङ्गिरुन्दु पोगेऩ् ऎऩ्ऱु सॊल्लिक्कॊण्डु ऎऩ् नॆञ्जिले पूर्णऩाय्प् पुगुन्दाऩ् ऎऩ्गिऱार्।
+
+*पेरे उऱैगिऩ्ऱ पिराऩ् इऩ्ऱु वन्दु*  
+*पेरेऩ् ऎऩ्ऱु ऎऩ् नॆञ्जु निऱैयप् पुगुन्दाऩ्*  
+*कारेऴ् कडलेऴ् मलै एऴुलगुण्डुम्*  
+*आरा वयिऱ्ऱाऩै अडङ्गप् पिडित्तेऩे*
+
+तिरुप्पेरिले निरन्दरमाग वाऴुम् सर्वेच्वरऩ् मुऩ्बु कुऱैवाळऩाय् इरुन्दाऱ्पोले इऩ्ऱु वन्दु पोगेऩ् ऎऩ्ऱु ऎऩ् नॆञ्जिले परिबूर्णमाम्बडिप् पुगुन्दाऩ्। मेगङ्गळ् एऴैयुम्, समुत्रङ्गळ् एऴैयुम्, कुल पर्वदङ्गळ् एऴैयुम् लोगङ्गळै ऎल्लाम् अमुदुसॆय्दुम् निऱैयाद वयिऱ्ऱै उडैयाऩै ऎऩ्ऩुळ्ळे ऎल्लाविदत्तिलुम् परिबूर्णमाय् अऩुबविक्कप् पॆऱ्ऱेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ अवनु इदक्कॆ मॊदलु सर्वेश्वरनादरू, नन्नॊंदिगॆ समागमवागिल्लद कारण अवनिगॆ कॊरतॆयित्तु. एनू कारणविल्लदॆ (अपेक्षॆयिल्लदॆ) नन्न हृदयदल्लि बंदु निंताग, अवनु परिपूर्णनादनु.”  
+***पेरे उऱैगिन्‍ऱ पिरान् इन्‍ऱुवन्दु,  
+पेरेनॆन्‍ऱु ऎन्नॆञ्जु निऱैय प्पुगुन्दान्,  
+काऱेऴ् कडलेऴ् मलैयेऴ् उलगुण्डुम्,  
+आरावयिऱ्ऱानै अडङ्ग पिडित्तेने ॥***  
+तिरुप्पेर्‌नल्लि शाश्वतवागि नॆलॆसिरुव सर्वेश्वरनु ईदिन बंदु हेळुत्तानॆ, “नानु इल्लिंद होगुवुदिल्ल” मत्तु नन्न हृदयदल्लि बंदु अदन्नु परिपूर्णगॊळिसुत्तानॆ. ऎल्ला लोकगळन्नू नुंगिद मेलू , एळु रीतिय मेघगळन्नु , एळु रीतिय समुद्रगळन्नु, एळु रीतिय प्रतिध्वनिसुव पर्वतगळन्नु हॊंदिद मेलू, अवनु अपूर्णवाद हॊट्टॆयॊंदिगॆ इद्दनु. नन्नल्लि आगमिसिद अवनन्नु नानु आनंदिसिद मेलॆ ऎल्ला रीतियल्लियू परिपूर्णनादनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-** “आतडु मुनुपु कूडा सर्वेश्वरुडे, अयिनप्पटिकी, नातो समॆౖक्यमु कानंत वरकु, आतडिलो लोपं उंडिंदि. ए कारणं लेकुंडा ना हृदयंलोकि प्रवेशिंचिन तरुवात, आतडु संपूर्णुडु अय्याडु”. अनि आळ्वारु विवरिस्तुन्नारु.
+
+पेरे उऱैगिन्ऱ पिरान्‌ इन्ऱु वंदु  
+पेरेन्‌ ऎन्ऱु ऎन्‌ नॆंजु निजैय प्पुगुंदान्‌  
+कारेळ् कडलेळ् मलै एळुलगुंडुं  
+आरा वयिऱ्ऱानै अडंग प्पिडित्तेने
+
+तिरुप्पेर्लो नित्य निवासमुंटुन्न सर्वेश्वरुडु, “निन्नु नेनु वदलनु” अनि चॆप्पि ना हृदयंलोकि प्रवेशिंचि ई रोजु नाकु संपूर्णत चेकूर्चारु; एडु रकाल मेघालु, एडु महा समुद्रालु मरियु एडु पर्वतालनु कलिगि उन्न समस्थ  प्रपंचालन्निंटिनी म्रिंगिन पिदप कूडा, आतडि कडुपु निंडलेदु; नालो प्रवेशिंचि अन्नि विधालुगा संपूर्णत चेकूर्चुकुन्न आतडिनि नेनु आस्वादिंचालि, अनुभविंचालि.
+</details>
 </details>
 </details>

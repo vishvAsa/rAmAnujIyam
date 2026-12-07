@@ -1,7 +1,6 @@
 +++
 title = "०४ अणङ्गॆनवाडुमॆनङ्गम्, वणङ्गिवऴिपडुमीशन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४९ - ०४</summary>
 
 अणङ्गॆऩ आडुमॆ ऩङ्गम्  
@@ -33,7 +32,7 @@ extolling his superior nature:
 आवेशवो ऎम्बन्तॆ आडुत्तदॆ नन्न मै, नमस्करिसि पूजिसुवन्थ ईशनु, परस्पर वादविवाद माडुत्ता वटगुट्टुत्तिरुवन्थ कल्याणगुणगळिन्द शोभिसुव सिद्धान्तगळुळ्ळवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नृत्यत्-सुराविष्ट-वद् अस्मद्-[[अङ्कं|अङ्गं]]
 करोति [[कङ्ङ्कर्यम्|कैङ्कर्यम्]] अतीव नम्रम् ।
@@ -43,7 +42,10 @@ extolling his superior nature:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आविष्टबत्किल वर्ममं नृत्यतीदं सम्यक्प्रणम्य मम नाथमयं हि देवैः । स्तव्योऽस्ति सूरितिलकैरपि सम्भ्रमेण श्रीशस्य सद्गुणगणावलिरीदृशी हि ॥
+[[आविष्टवल वपुरम|आविष्ट-वत् किल वपुर् मम]] नृत्यतीदं  
+[[सम्यक्षणम्य|सम्यक् प्रणम्य]] मम नाथम् अयं हि देवैः ।  
+[[सवो७स्ति सरितिलकैरपि सम्म मेण!|स्तव्यो ऽस्ति सूरि-तिलकैर् अपि सम्भ्रमेण]]  
+श्रीशस्य सद्-गुण-गणावळिर् [[०दृशी|ईदृशी]] हि ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -137,7 +139,7 @@ Entranced and engaged in endless debate.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:4. Nammāḻvār’s love towards the Lord Śrīman Nārāyaṇa is the eternal**
 
@@ -207,14 +209,95 @@ To this verse, it shall be commented that, the Āḻvār, by thinking of the Lor
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति अणब्ब ऎन-दैवाविष्टवादन्तॆ, आडुम् - (अत्यन्न प्रीति यिन्द) नर्तन माडुत्तिरुव, ऎ-नन्न, अण्ण -शरीरवु, वण वपडुम्-सेविसि आराधिसुत्तिरुव, ईर्श-सर्वॆश्वरनु, अमरर्- नित्यसूरिगळु, पिण -(ऒब्बरिगॊब्बरु स्पर्धॆयिन्द गुणतारतम्य विषयदल्लि कलहमाडि, पिदम्-वाद कोलाहलगळन्नु माडुत्ति रुवन्तह, कुणम् -गुणगळ साङ्गत्यक्कॆ, कॊळकैयिर्ना-निता श्रयवागिरुवन्नु
+[[प्रति|प्र॥]] अणब्ब ऎन-दैवाविष्टवादन्तॆ, आडुम् - [[(अत्यन्न प्रीति यिन्द|(अत्यन्तप्रीतियिन्द)]] नर्तनमाडुत्तिरुव, ऎ-नन्न, अण्ण -शरीरवु, वण वपडुम्-सेविसि आराधिसुत्तिरुव, ईर्श-सर्वेश्वरनु, अमरर्- नित्यसूरिगळु, पिण -(ऒब्बरिगॊब्बरु स्पर्धॆयिन्द गुणतारतम्य विषयदल्लि कलहमाडि, पिदम्-वादकोलाहलगळन्नु [[माडुत्ति रुवन्तह|माडुत्तिरुवन्तह]], कुणम् -गुणगळ साङ्गत्यक्कॆ, [[कॊळकैयिर्ना-निता श्रयवागिरुवन्नु|कॊळकैयिर्ना-निधानाश्रयवागिरुवनु]].
 
-ता॥ नन्न शरीरवु दैवावेश बन्दन्तॆ श्री भगवन्न नल्लिरुव उत्कट प्रीतियिन्द प्रणामादिगळिन्द नर्तन माडुत्तिरुवुदु, इन्तह सर्वॆ श्वरन कल्याणगुणगळ विषयदल्लि देवतॆगळू नित्यसूरिगळू सह आया गुणगळ तारतम्यवन्नु कुरितु- नानाविधवाद वादकोलाहलगळन्नु अद्यापि माडुत्तिरुवरु. अन्नह अनन्यवाद कल्याणगुणगळिगॆल्ला नम्म स्वामिये निधियागिरुववनु, 
-षष्ठ दशक.
+ता॥ नन्न शरीरवु दैवावेश बन्दन्तॆ श्री [[भगवन्न नल्लिरुव|भगवन्तनल्लिरुव]] उत्कटप्रीतियिन्द प्रणामादिगळिन्द नर्तनमाडुत्तिरुवुदु, इन्तह [[सर्वॆ श्वरन|सर्वेश्वरन]] कल्याणगुणगळ विषयदल्लि देवतॆगळू नित्यसूरिगळू सह आया गुणगळ तारतम्यवन्नु कुरितु- नानाविधवाद वादकोलाहलगळन्नु अद्यापि माडुत्तिरुवरु. [[अन्नह अनन्यवाद|अन्तह अनन्तवाद]] कल्याणगुणगळिगॆल्ला नम्म स्वामिये निधियागिरुववनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As the Lord said in Bhagavad-Gītā, His lover’s thoughts are rivetted to Him, their lives are nestled in Him and their conversation is solely about Him, full of mutual enlightenment and entertainment. The debate, referred to, in this Song, could arise from the adoration of the Lord by the Celestials, from different angles, one group talking about the Lord’s transcendent glory and the other about His easy accessibility and loving condescension. The Āḻvār marvels at that even his faculties vie with the experience of that exalted band in heaven.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अणङ्कॆऩ आटुम् ऎऩङ्कम् वणङ्कि वऴिपटुम् ईचऩ्  
+पिणङ्कि अमरर् पितऱ्ऱुम् कुणङ्कॆऴु कॊळ्कैयिऩाऩे.  
+
+aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan piNa'ngi amarar pidaRRum guNam kezhu koLgaiyinAnE.
+
+aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan, amarar piNa'ngip pidaRRum guNam kezhu koLgaiyinAn – This Supreme Lord who is easily accessible for me to worship with my body as if it is fully intoxicated, is the same enperumAn who is endowed with so many auspicious qualities that the nitya sUri-s vie with each other to describe them. SrI PBA notes that based on PiLLAn's ARAyirappaDi vyAkhyAnam, the pATham could be 'guNam kezhu koL kalanAnE' – the reservoir of all kalyANa guNa-s.
+
+[[P175]] svAmi DeSikan describes the guNam sung in this pASuram through the phrase 'prahva Avarjya ISa bhAvAt', which has been explained as "He who has the divine nature that He becomes subservient to those who prostrate to Him with devotion". (prahva – one who is humble, one who prostrates with folded hands; Avarjya – bending down, subservient) – vaNa'ngi vazhi paDum ISan. SrI Ve'nkaTeSAcArya's explanation is: prahvI bhAvattAlE tAnE Avarjikkap paDubhavan AgaiyAlum; SrImad TirukkuDandai ANDavan explains svAmi DeSikan's guNAnubhavam as "vaNakkattAlE svAdhInap paDak kUDiyavan"; and SrI PBA gives the explanation "prahvargaLAlE AvarjanIyanAna ISvaran". Recall that the central theme for this tiruvAimozhi is the enjoyment of the guNa of sukara bhajanatvam of PerumAL – the ease with which He can be worshiped. There are two ways in which the pASuram can be placed in prose order for ease of understanding – piNa'ngi amarar pidaRRum guNam kezhu koL kalan Ana ISanaik kaNDu aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan, piNa'ngi amarar pidaRRum guNam kezhu koL kalanAn".
+
+The second prose order brings out the emphasis of 'sukara bhajanatvam' of emperumAn more directly. AzhvAr points out that just by thinking of BhagavAn's infinite kalyANa guNa-s in his mind, he derives such extreme joy that his whole body gets immersed in the enjoyment of His infinite kalyANa guNa-s, and starts dancing the 'aNa'ngu ADal' because of the flood of the thought of these kalyANa guNa-s in his mind. Thus, BhagavAn is the ISan that drives one to His worship so easily because He possesses such infinite kalyANa guNa-s – guNam kezhu koL kalanAn - this is the gist of the pASuram. One can think of svAmi DeSikan's words 'prahva Avarjya ISa bhAvAt' as "One who has the supreme attributes - kalyANa guNa-s - that make the devotee prostrate to Him with folded hands and makes them sub-servient (guNam kezhu kol kalanAn vaNa'ngi vazhi paDum ISan). This brings out the 'sukara [[P176]] bhajanatvam' directly. 'praha Avarjaika ISvara bhAvah = One who has the divinity that drives the devotee to prostrate with folded hands and to become subservient. The flood of the thought of His infinite kalyANa guNa-s that drive a devotee to worship Him in ecstasy is the same one that drives the nitya sUri-s to vie with each other in trying to outwit each other in describing and enjoying the flood of His kalyANa guNa-s one ahead of the other. BhagavAn is the Possessor of such infinite kalyANa guNa-s that attract the devotee to Him - the sukara bhajanatvam aspect of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr says he too developed eternal love for bhagavAn like nithyasUris. It is also said as AzhwAr saying that his body will worship and glorify bhagavAn who has many qualities.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says, bhagavAn who acknowledged AzhwAr, has glorious qualities which are eternally enjoyed by nithyasUris.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr says that the love developed in his mind, words and body towards emperumAn is not transient and is eternal like that of nithyasUirs.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aNangu ena – like being divinely possessed  
+Adum – dancing up and down (out of love)  
+en – my  
+angam – body  
+vaNangi vazhipadum – worshiping in the form of offering obeisance, etc  
+Isan – the one who is the master  
+amarar – nithyasUris – residents of parampadham who eternally enjoy bhagavAn  
+piNangi pidhaRRum – (based on the qualities enjoyed by them) happily arguing etc.,  
+guNam kezhu – abundance of qualities  
+koLgaiyinAn – one who has these as a natural phenomenon
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the one who has amazing qualities in abundance, is discussed by nithyasUris (based on his various qualities). Such emperumAn is my master who is worshiped by me by offering obeisance etc., by my body that is dancing up and down like divinely possessed.
+
+The essence is that sarvAdhikan (one who is superior to everyone) due to his eternal relationship accepted me as his servant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- It is explained in two ways:
+  - emperumAn is “*aNangena Adum en angam vaNangi vazhipadum Isan piNangi amarar pidhaRRum guNam kezhu koLgaiynAn*”  (my body dancing like divinely possessed, worships the sarvEsvaran, in the form of obeisance etc, whose qualities are discussed by nithyasUris”.
+  - “*piNangi amarar pidhaRRum guNam kezhu koLgaiyinAnAna Isanai anubaviththu aNangu ena Adum en angam vaNangi vazhipadum*” (On enjoying bhagavAn whose qualities are discussed by nithuasUris, my body like being possessed will dance and will worship him).
+- *aNangu ena Adum en angam* – dancing like being possessed; worshiping emperumAn as if that is the only work.
+- *piNangi amarar pidhaRRum* – While debating the various qualities, one starts with glorifying one’s own favourite quality, but ends up glorifying the quality that is favoured by the others; they become upset with each other desiring to glorify each of their favourite qualities – the one who is the abode of such auspicious qualities;
+- *guNam kezhu koLgaiyinAnE* – Just like an ocean having unlimited precious stones/gems/pearls in it, emperumAn who is having unlimited auspicious qualities. One who has such auspicious qualities naturally in full. AzhwAr says he is going through the same emotions like nithyasUris who are sarvagyas (omniscient).
+</details>
 </details>
 </details>

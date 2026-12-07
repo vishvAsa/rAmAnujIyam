@@ -1,7 +1,6 @@
 +++
 title = "०७ शुडर्वळैयुं कलैयुम्कॊण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४५ - ०७</summary>
 
 शुडर्वळैयुं कलैयुम्कॊण्डु अरुविनैयेन्तोळ्तुरन्द  
@@ -14,7 +13,7 @@ title = "०७ शुडर्वळैयुं कलैयुम्कॊण
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > कान्तिमद्-वलयानि वस्त्रं चादाय दुस्तर-पापाया मम भुजौ त्यक्तवन्तम्,  
 > [[व्याप्तकीर्ति|व्याप्त-कीर्तिं]] तिरु-मूलिक्कले नित्यं वसन्तं पङ्कजाक्षम् ।  
@@ -39,7 +38,7 @@ the faultless answer he gave to you.”
 विस्तारवाद तोटगळल्लिरुव कुरुहुपक्षिगळ गुम्पुगळे\! तिरुमूऴिक्कळन्नल्लिरुव स्वामियु अत्यन्त प्रीतियिन्द नन्नबळिबन्दु नन्नतोळुगळ अन्दक्कॆ मारुहोगि, अमगळल्लि सेरि, (आलङ्गिसि) नन्तर नन्नन्नुबिट्टु होगिबिट्टनु. हागॆहोगुवाग नन्न अन्दवागि हॊळॆयुत्तिद्द बळॆगळन्नू, रेष्मॆवस्त्रगळन्नू, नन्नसौन्दर्यवन्नू अपहरिसिकॊण्डु होगिबिट्टनु. नानु महापापियागिद्द रिन्दले नन्न बळिनिल्लदॆ ओडिबिट्टनु. ईग नीम ननगॆ माडबेकाद उपकार ऒन्दिदॆकेळिरि. तिरु मूऴिक्कळदल्लि नित्यवासमाडुव तावरॆयन्थ कण्णुगळुळ्ळ हागू हवळदन्तॆ बायन्नुळ्ळ नन्न स्वामियन्नु ऒन्दुदिन नोडि, ऒन्दुअपूर्ववाद मातन्नु ननगोस्कर हेळिरि. ननगिन्त मॊदले नीम अवनन्नु नोडुविरल्लवे\! अदे निमगॆ सिगुव बहुमान.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स-ज्योतिर्-वलयानि पट्ट-वसनं हृत्वा ममोग्रांहसो
 [[दोश्शलेषं|दोश्-श्लेषं]] जहतो विसारि-यशसः श्री-मूळि-धामौकसः ।
@@ -88,13 +87,13 @@ Taking away my beaming bangles and saree as well.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 कांश्चित् क्रौंचान् प्रति, काभिश्चित् संश्लेषं कृत्वा तास् त्यक्त्वा [[तदेककी- तिमत्तयाऽवस्थानमनुरूपं किम्|तद्-एक-कीर्तिमत्तयावस्थानम् अनुरूपं]] किम् ? इति तं ज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 [[कान्तिमन्दलयानि|कान्तिमद्-वलयानि]] वस्त्रं चेत्य्-आदि - [[अस्मिशिरसि|अस्मिन् शिरसि]] स्वस्य प्रयोजन-भूतम् अंशम् आदाय मां विसृज्य गतः स्वस्य धारक-भूतम् आदाय अन्यानि विसृज्य गतः कर-मितं चादायाङ्क-वस्तु चादाय गतः । दुस्तर-पापाया मम - आदरेणागत्य संश्लेषं कृतवतः त्यक्त्वा गमनस्य निदानं पापम् अकरवम् । भुजौ त्यक्तवन्तम् — [[तद्रव्यामोहं|तद्-व्यामोहं]] सर्वम् आदाय भुजाभ्यां परतो गन्तुमशक्त इव भोः ! स च । व्याप्तकीर्तिम् – 'स्वं विना ऽनिर्वाह्यानाम् एवम् त्यागे समर्थो नास्ती' तीदम् [[एककीतिः|एक-कीर्तिः]] सन् ध्वजं काहलीं चोद्धृत्य श्लाघां कारयंस् तिष्ठति । तिरु-मूलिक्कले नित्यं वसन्तम् — दूरस्थ इति यथा स्वास्थ्येन स्थातुं न शक्यते तथा तिरु-मूलिक्कले नित्य-वासं कुर्वन्तम् । पंकजाक्षं कान्तिमत्-प्रवालाधरम् - त्यक्त्वा गत इति यथा तथैव स्थातुं न शक्यते तथा-विधावयव-शोभावन्तम्; ममैवं व्याकुलीकरणान् नवीभवद्-अवयव-शोभा-वन्तम् इति वा । दृष्ट्वा तद्-अवलोकनस्य स्मितस्य च दर्शनात् युष्माकं मत्तः प्राग् एव [[फललाभों|फललाभो]] भवेत् किल । एकस्मिन् दिवसे - एकस्मिन् दिने ऽलम्, अन्यस्मिन् दिने न वक्तव्यम् । द्वितीय-दिने ऽभिधानम् अपवाद इति तिष्ठति किल । एकां परिशुद्ध-वार्ताम् - अद्वितीयां समीचीन-वार्ताम् । नश्यन्त्या एकस्था अबलाया उज्जीवनार्थम् उच्यमाना वार्ता किल । विपुलोद्यान-मुख क्रौंच-संघाः - अतिविस्तृत उद्याने वर्तमानाः क्रौंच-संघाः । मय्य् उपवास-कृशायां तिष्ठन्त्यां [[युस्माकं|युष्माकं]] [[जीवनलाभपूर्व कहर्षवत्तोचिता|जीवन-लाभ-पूर्वक-हर्षवत्तोचिता]] किम् ? मयि नष्टायां युष्माकम् एतद्-उद्यान-विस्तारं सर्वं रक्षित्वा दद्यात् को वा ? । मम - मम शरीरावस्थिति-प्रकारम् अपश्यत किल । एकां संवदत - द्वितीयां वार्तां मा वदत । संवदत - स्वयं [[जनककुल|जनककुले]] उत्पन्नापि स्यात्, प्रति-शिरांसि[^7_8_1] तिर्यञ्चो ऽपि भवन्तु, भगवद्-विषये घटका एवम् एव वक्तव्याः किल ॥ ७ ॥
 
@@ -103,7 +102,7 @@ Taking away my beaming bangles and saree as well.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, कतिपय क्रौञ्च पक्षियों से नायिका कह रही है
 किसी नारी के
@@ -166,5 +165,93 @@ Taking away my beaming bangles and saree as well.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī, in her present state of separation after the erstwhile union with her Lord, is literally denuded of her feminity which the bangles and saree denote. She wants these birds to go and tell the enchanting Lord at Tirumūḻikkaḷam that it was next to impossible for her to be apart from Him, of exquisite beauty, having tasted the bliss earlier.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says to some groups of herons “You ask emperumAn ‘is it sufficient to bask in the glory of uniting with some and separating from them?’ ”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+padar – spread out  
+pozhilvAy – residing in the garden  
+kurugu inangAL – Oh groups of herons!  
+sudar – radiant  
+vaLaiyum – bangles  
+kalaiyum – garment  
+koNdu – taking  
+aruvinaiyEn – me who is having sins which are difficult to overcome, my  
+thOL thuRandha – one who very lovingly embraced my shoulders, and abandoned them subsequently
+
+(that itself)  
+padar – spread in the world  
+pugazhAna – as greatness  
+thirumUzhikkaLaththu uRaiyum – eternally residing in thirumUzhikkaLam (to increase my sorrow by remaining in close proximity)  
+pangayak kaN – having lotus like divine eyes (which remain fresh during union and separation)  
+sudar – radiant  
+pavaLam – coral like  
+vAyanai – one who is having divine lips  
+kaNdu – see  
+enakku – for me (who is manifesting my sorrow in my body)  
+oru nAL – one day (unlike nithya agnihOthram which is to be done everyday)  
+Or – distinguished (due to being for protection of suffering ones)  
+thUy mARRam – best words due to the clarity  
+onRu – to remain crisp (without wavering)  
+paNiyIrE – you should tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of herons residing in the spread out garden! emperumAn took the radiant bangles and garments from me who is having sins which are difficult to overcome and very lovingly embraced my shoulders, and abandoned them subsequently. He is eternally residing in thirumUzhikkaLam with such greatness which is spread in the world, having lotus like divine eyes and radiant coral like divine lips. You see him for me one day and tell him in distinguished, best words due to the clarity in them to remain crisp. She is requesting them humbly to highlight her reverence towards them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sudar vaLaiyum kalaiyum …* – He took what is useful for him and abandoned me; he took what sustains him and abandoned the other aspects; he took away what can be held in the hand and my waist garment.
+- *aruvinaiyEn* – I have committed sin to be abandoned by one who showed great love.
+- *thOL thuRandha* – He will show all such love towards my shoulders and will not go beyond them.
+- *padar pugazhAn* – Having this aspect of “there is none who can abandon in this manner those who cannot sustain without him” as his fame, he is remaining glorious with flag and pomp.
+- *thirumUzhikkaLaththu uRaiyum* – One who is remaining in thirumUzhikkaLam which is nearby and hence we cannot be relaxed thinking he is staying too far away.
+- *pangayak kaN sudar pavaLa vAyanai* – One who is having beautiful limbs which do not allow one to leave him alone, after having been abandoned by him; also implies – one whose limbs appear fresh having tormented me in this manner.
+- *kaNdu* – You have attained the result before me, having seen his glance and smile.
+- *oru nAL* – Just \[informing him\] one day is enough and no need for another day. She thinks it is an insult to inform him again \[Surrender should be performed only once\].
+- *Or thUy mARRam* – A distinguished, good word. This is the word to uplift a helpless lady who is perishing.
+- *padar pozhil vAyk kurugu inangAL* – Oh groups of herons who are residing in the vast garden! While I am fasting \[without enjoyment\], is it apt for you to remain alive and enjoy? If I die, who will protect this vast garden for you?
+- *enakku* – You have seen my form.
+- *onRu paNiyIrE* – No need to speak another word.
+- *paNiyIrE* – Even if one is born in janaka’s clan and even if the other entity is an animal, this is how gataka (messenger/AchArya) for bhagavAn should be addressed.
+</details>
 </details>
 </details>

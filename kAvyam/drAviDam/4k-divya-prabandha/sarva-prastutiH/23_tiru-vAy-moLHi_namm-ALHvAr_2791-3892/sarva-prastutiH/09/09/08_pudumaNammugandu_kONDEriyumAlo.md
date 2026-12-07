@@ -1,7 +1,6 @@
 +++
 title = "०८ पुदुमणम्मुगन्दु कॊण्डॆरियुमालो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६८ - ०८</summary>
 
 पुदुमणम्मुगन्दु कॊण्डॆरियुमालो पॊङ्गिळवाडैपुन् शॆक्करालो  
@@ -14,7 +13,7 @@ title = "०८ पुदुमणम्मुगन्दु कॊण्डॆ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नवीनपरिमलं गृहीत्वा वाति हा! अभिवर्धमान-बालोत्तरानिलो हा! अल्पो रक्ताकाशी हा, तथा संश्लिष्य गतस्यास्मद्-कृष्णस्य कपटः कृष्णात् क्रूर इतः परं तदुपरि। मधु-परिमल-मल्लिका-ग्रथित-माला सुन्दरार्द्राङ्गरागस् तदुपरि पञ्चमम् अन्तर्भाव्य, तथा संश्लिष्य मधुर-कृपा-वद्-गोपीनाम् एव वाद्यमान-तन्-मधुर-वेणोर् एव नोज्जीवाम्य् अहम्॥ ८ ॥
 </details>
@@ -39,7 +38,7 @@ I cannot hear it and survive.”
 तम्पाद कुळिर्गाळियु शक्तियन्नु पडॆदुकॊण्डन्तॆ, मेलुमेलक्कॆ बीसि आकाशवन्नॆल्ला व्यापिसुत्तिदॆ. आगताने अरळिद मल्लिगॆ मॊदलाद हूमगळ परिमळवन्नु हॊत्तु बीसि बन्दु नन्न न्नु कष्टपडिसुत्तिदॆ. इदु मात्रवे? आगसदल्लि इन्नू पूर्ति कत्तलागदे अल्लल्लि इरुव कॆम्पु अवन नॆनपन्ने तन्दु नन्नन्नु पीडिसुत्तिदॆ. हीगॆन्दु, इन्थद्दॆन्दु बायिन्द नानु हेळलागदन्था ऎष्टो विषयगळिवॆ. कृष्णनु नन्नॊडनॆ सेरिइद्दाग माडिद शृङ्गार चेष्टॆगळु नॆनपिगॆ बन्दु नन्नन्नु बिट्टु होद अवनिगिन्तलू हॆच्चुक्रूरवागि हिंसुत्तिवॆ. मधुवन्नू सुवासनॆयन्नू उळ्ळ मल्लिगॆ हू गळन्नु ऒत्तागिकट्टिद मालॆयू, मनस्सिगॆ मुद नीडुव आगष्टे अरॆद तम्पु चन्दनवू कॊडुव कष्ट गळन्नादरू ऒन्दुवेळॆ सहिसबहुदु. आदरॆ, गोपिगळॊडनॆ रासक्रीडॆयाडुवाग, अवरिगॆ मात्र वे केळुवन्तॆ पञ्चम स्वरवन्निट्टु ऊदिद मधुरवाद आ वेणुगानम नॆनॆपिगॆ बरुमदन्नु हेगॆ सहिसुवॆनु? हीगॆ इवॆल्ला नन्नन्नु कष्टपडिसुत्तले इरुवाग नानु हेगॆ जीविसुवॆनु?” ऎन्दु दुःखपडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-भीरूणां कृते "तच् चेद् अस्मद्-धृदय-सखं तत् तद्-आयत्तम् आसीत्" इति पाठः ।
 
@@ -99,14 +98,14 @@ Unto the shepherd damsels, all these my life do flay.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 पूर्व प्रत्येकं समुदायाकारेण च बाधकतया स्थिता मिथो ऽग्रे स्थित्वा
 बाधन्त इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 नवीनपरिमलं गृहीत्वा वाति हा! अभिवर्धमान-बालोत्तरानिलः — कान्तिमत्-परिमलम् आदाय वाति, स्त्री-वध-प्रसङ्गे वृद्धिं प्राप्य बाल्येन परिपाकं प्राप्योत्तरानिलः। अल्पो रक्ताकाशी हा रक्तता-विशिष्ट आकाशो ऽपि गत्वा ऽन्तर्हित-प्रायो जातः; उपर्य् आगच्छतः कालस्य नीचत्वे ऽवलोकिते, दिवस-वत् सन्ध्यापि मृग्या [[जातः|जाता]]। तथा संश्लिष्य — वाचाम अगोचरो ऽभवत् संश्लेष-प्रकारः। शोक-विषयत्वेन चतुर्विंशत्-सहस्र-ग्रन्थस्य वक्ता, संश्लेष-विषयतयैकम् अपि नावदत् किल, अविषय-भावो वाचः। “शोकः श्लोकत्वम् आगतः” (रा॰ बा॰ २.४०) इति शोक-विषयत्वेन किलोक्तम्। तथा संश्लेषं कृत्वा विश्लेषं कृतवतो ऽस्माकं भव्यस्य, कपटः — संश्लेष-समये नीचोक्तयो विनियोग-प्रकाराश् च। कृष्णात् क्रूरः — संश्लेष-समये ऽस्माकं स्वम् इति वक्तुं योग्यतया स्थितस्य कृष्णस्य तत्काले विनियोगः, तस्माद् अपि बाधको भवति। एतेभ्यो व्यापारेभ्यः पुनः स एव[^9_8_2_2] समीचीनः। इतः परं तदुपरि — पुनश् च तदुपरि। मधु-परिमल-मल्लिका-ग्रथित-माला — मधुना परिमलेन च युक्ता मल्लिकाभिर् [[मल्लिकाभिर्निबिग्रथिता|निबिड-ग्रथिता]] या माला सा, सुन्दरार्द्राङ्गरागः, एतौ च बाधेते; तदुपरि पञ्चमाभिधं गीति-विशेषञ् च मेलयित्वा कृतो वेणु-नादो बाधको भवतीत्यर्थो वा; एतेषु पञ्चमाभिधं राग-विशेषं च मेलयित्वेति वा। तथा संश्लिष्य — तेनैव प्रकारेण संश्लिष्य विनियोगं कर्तुम् इति वा, तथा संश्लेषं कृत्वा
 
@@ -118,7 +117,7 @@ Unto the shepherd damsels, all these my life do flay.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पहले एक-एक और समूह के रूप में दुःख देने वाले पदार्थ, अब मिलकर के आगे उपस्थित होकर बाधा पहुँचा रहे हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -187,5 +186,101 @@ Unto the shepherd damsels, all these my life do flay.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 A series of things oppress the Nāyakī in her present state of desolation, as stated above. While the memory of her erstwhile union with the Lord haunts her and makes her feel that His deeds are even more cruel than Himself, the enchanting melody of His flute is the last straw to break her back. The last-mentioned alone is enough to take her life out.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki says “Those entities which were harming me individually and together, are now competing with each other to hurt me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pongu – rising up  
+iLa – softened  
+vAdai – northerly breeze  
+pudhu maNmam – fresh fragrance  
+mugandhu koNdu – fetching and carrying  
+eRiyum – blowing at me;
+
+(after evening time)  
+pun – having weakened  
+sekkar – being reddish sky;
+
+(at this time)  
+adhu – having greatness which is beyond words  
+maNandhu – united  
+aganRa – separated  
+nam kaNNan – krishNa who was humble towards us  
+kaLvam – mischievous acts
+
+(while tormenting us by being in our thoughts)  
+kaNNanil – more than he  
+kodidhu – are being cruel;  
+ini – further  
+adhanil umbar – more than that  
+madhu – honey  
+maNam – having fragrance  
+malligai – jasmine’s  
+mandham – without losing freshness  
+kOvai – in garland  
+vaN pasum sAndhinil – more than distinguished cool sandalwood paste  
+panjamam vaiththu – with the tune named panchama  
+adhu maNandhu – engaging in union which is difficult to comprehend  
+in aruL – being the target of his sweet mercy  
+AychchiyarkkE – for the gOpikAs  
+Udhum – playing (to be known on its own)  
+ath thIm kuzhaRkE – for the sweet sound of the flute which reveals the beautiful sight at that time  
+nAn – I  
+uyyEn – will not survive.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The softened northerly breeze is rising up, fetching and carrying fresh fragrance and blowing at me; the reddish sky has weakened; the mischievous acts of union and separation of krishNa who is having greatness which is beyond words, are more cruel than he; further, there is jasmine garland having freshness and flower with honey and fragrance; more than that, there is the distinguished cool sandalwood paste and the tune named panchama; beyond all of these, I will not survive the sweet sound of the flute which reveals the beautiful sight at that time which is being played by krishNa for the gOpikAs who are target of his sweet mercy by engaging in union with them, which is difficult to comprehend.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pudhu maNam mugandhu koNdu eRiyumAlO pongu iLa vAdai* – The northerly breeze which is generally soft, rose up and blew the fresh fragrance as it understood about my having femininity.
+- *pun sekkarAlO* – Even the reddish sky has weakened; looking at the inferior \[cruel\] nature of the subsequent times \[night\], just as day time, evening has also become desirable.
+- *adhu maNandhu …* – He united in a manner which is beyond words. Even vAlmeeki bhagavAn who compiled twenty four thousand SlOkams on the sad aspect \[as SrI rAmAyaNam started with the sad incident of birds getting killed\], did not say anything about the union, since it is beyond words; as said in SrI rAmAyaNam bAla kANdam 2.40 “*SOka: SlOkathvam Agatha:*” (that which started with SOkam (sadness) beautifully fell in place as SlOkams), it is mainly focussed on the SOkam \[Though vAlmeeki bhagavAn has explained some aspects of union between perumAL and pirAtti, since it started with SOkam, there is more importance for that\]. The mischievous acts such as sweet talks and interactions during the union, of such obedient krishNa.
+- *kaNNanil kodidhu* – The interactions of krishNa who remained as our property during union, are more harmful than he is. Looking at those acts, he look nobler than they are.
+- *ini adhanil umbar* – further, more than that.
+- *madhu maNa malligai mandhak kOvai …* – Garland which was densely prepared with jasmine which is having honey and fragrance, beautiful fresh sandalwood paste are also tormenting me; further, the flute sound is coming along with the tune named panchama and tormenting us; alternative explanation – all of these are carrying the tune named panchama and tormenting us.
+- *adhu maNandhu* – To unite with us; alternative explanation –  for the gOpikAs with whom he united in this manner.
+- *in aruL AychchiyarkkE* – The cowherd girls who became target of his mercy.
+  - *AychchiyarkkE Udhum* – That is, this flute sound will put those \[elders\], who are guarding, to sleep and will pull the young girls by their hair. It is like saying “the arrow shot at this person” \[aimed at and hitting the target\]. Even if I survived the other harmful entities, I will not survive this flute sound. If the torments of all of those together are at one level, the torment of the flute sound alone is at a higher level.
+</details>
 </details>
 </details>

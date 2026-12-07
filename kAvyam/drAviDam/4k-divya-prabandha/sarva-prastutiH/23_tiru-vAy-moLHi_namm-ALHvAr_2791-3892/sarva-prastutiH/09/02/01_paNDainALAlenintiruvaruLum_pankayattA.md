@@ -1,7 +1,6 @@
 +++
 title = "०१ पण्डैनाळालेनिन्तिरुवरुळुम् पङ्कयत्ताळ्तिरुवरुळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८४ - ०१</summary>
 
 पण्डैनाळालेनिन्तिरुवरुळुम् पङ्कयत्ताळ्तिरुवरुळुम्  
@@ -14,7 +13,7 @@ title = "०१ पण्डैनाळालेनिन्तिरुवर�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्राक्-कालम् आरभ्य तव श्री-कृपां पंकजाङ्गनायाः श्री-कृपां च, अवलम्ब्य तव मन्दिरं [[सम्माज्यनिककाले|सम्माज्यानेककाले]] कुल-क्रमेण मार्गेणागत्य दास्यं कुर्वताम् । दासानां कृपां कृत्वा ज्योतिर्-आस्यं विवृत्य तव तामरस-नेत्राभ्याम् अवलोकय, स्वच्छ-तरङ्ग-ताम्रपर्णी-शीतल-केदार-परिवृते [[तिरुप्पुलिंङ्गौ i|तिरुप्पुलिगुडौ]] [[शयितवन्|शयितवन् ।]] ॥ १ ॥
 </details>
@@ -36,7 +35,7 @@ looking at your devotees with your lotus eyes.
 म्मन्नु नोडु (कटाक्षिसु). “निन्न दिव्य शरीरक्कॆ ऒप्पुव शुद्धवाद अलॆगळिन्दकूडिद ताम्रपर्णी नदियिन्दलू, समृद्ध वाद सस्य, जलराशिगळिन्दलू सुत्तुवरियल्पट्ट तिरुप्पुळिङ्गुडि दिव्यक्षेत्रदल्लि मलगिकॊण्डु दर्शन नीडुत्तिरुववने\! निन्नकृपॆयन्नू, तावरॆहूविनल्लि नॆलॆसिरुव लक्ष्मीदेवियकृपॆयन्नू बहळ काल दिन्द पडॆदु आनन्ददिन्द अनुभविसिद्देनॆ. निन्न देवालयदल्लि गुडिसि, सारिसि, रङ्गोलियिट्टु अलङ्करिसि, तलॆतलान्तरदिन्द परम्परॆयागि, पत्नीपुत्रर कूड शास्त्रोक्तवागि माडिकॊण्डु दास नागिरुव नम्ममेलॆ दयॆतोरु. तॊण्डॆहण्णिनन्था निन्न कॆम्पुतुटिगळन्नु तॆरॆदु ऒन्देऒन्दु मातन्नादरू आडु. कमलदन्था निन्नकण्णुगळिन्द तम्पाद नोटदिन्द नम्मन्नु नोडि अनुग्रहि सु. नीनुमलगिकॊण्डु तोरिसुत्तिरुव निन्नसौन्दर्यवन्नु नोडि आनन्दपट्टिद्देनॆ. निन्न सुन्दर वदनदिन्द आडुव ऒन्दॆरडु मातुगळिगागि कादिद्देनॆ. नन्न भक्तियु इन्नेनु पक्ववागिदॆ ऎन्नुव समयदल्लि एकॆ ई उपेक्षॆ स्वामी\!” ऎन्दु गोगरॆयुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[स्वच्छोर्यास्|स्वच्छोर्म्यास्]] ताम्रपर्ण्या हिम-तट-वृतिमत्-तिन्त्रिणी-ग्राम-शायिन् !
 प्राक्-काले त्वत्-कृपां श्री-सरसिज-निलया-श्री-कृपां चाभ्युपेत्य ।
@@ -88,13 +87,13 @@ Casting glances sweet from Your lotus eyes.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 अनन्य-गतीन् दासान् अस्मान् प्रति, एकां वार्ताम् उक्त्वा श्रान्ति-निवृत्तिर् यथा स्यात् तथा शीतलम् अवलोकयेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[प्राक्कोलमारभ्य|प्राक्-कालम् आरभ्य]] तव श्री-कृपाम् — दीर्घ-कालेन कृतांस् तव कटाक्षान् । त्वया [[पूर्वे - धुरद्य|पूर्वेद्युर् अद्य]] च कृतायाः कृषेः फलं न भवतीदम्; साम्मुख्येन परितो ऽवरोधं कृत्वा दीर्घ-कालम् आरभ्य कृतस्य क्लेशस्य फलं खल्व् इदम् । (दीर्घ-कालम् आरभ्य कृषिं कृत्वा [[फल्समये|फल-समये]] करं त्यजसि किम् ?) पंकजांगनायाः श्री-कृपाञ्च — तन्-निदानं श्री-महालक्ष्म्याः कटाक्षं च अवलम्ब्य ! तस्य कृपायाः स्वातन्त्र्यस्य[^2_1_1] [[निर्वार्तिका|निवर्तिका]] कृपा । [[प्रणयित्वप्रयुक्त|प्रणयित्व-प्रयुक्तं]] पारतन्त्र्यं किल स्वातन्त्र्यं[^2_1_2] निवर्तयेत् । "मद्-दासास् तन् न कुर्यु" (पेरियति॰ मो॰ ४.६.१) र् इति वदतस् तव कटाक्षम्, "न कश्चिद् नापराध्यती" (रा॰ यु॰ ११६.४४) ति, वदन्त्यास् तस्याः कटाक्षं च लब्ध्वा । "कृपया पर्यपालय" (रा॰ सु॰ ३८.३४) द् इति, कृपा-परतन्त्रस्य तव कटाक्षं, तत्-पारतन्त्र्यस्य निदानं तस्याः कटाक्षञ्च [[लयेति वा|लब्ध्वेति वा]] । पंकजांगनायाः श्री-कृपाम् — त्वत्कृपायाः स्वातन्त्र्यं गन्धस्य [[निर्वात्तिकया|निवर्तिकया]] तस्याः कृपया च निदानेन खल्व् आगतम् । तस्याः कृपा तस्य स्वातन्त्र्यं नानुसरेत् तथा कुर्यात् । "तस्य पारतन्त्र्यं प्रणयित्वं खलु, स्थिरं तिष्ठेत् किम् ? स्वातन्त्र्यमेव किल - प्रकृति" र् इति भीर् मा भूत्, तस्यां समीपे तिष्ठन्त्यां [[स्वात- यं|स्वातन्त्र्यं]] न जीवेत् । अत एव किल, [[पूर्वभागेन|पूर्व-भागे]][^2_1_6] तस्यां पुरुषकार-भूतायाम् आश्रयणं क्रियते । तव मन्दिरं [[समाये|सम्माज्य]] – अभिमत-स्थलेषु, असाधारण-परिचर्यां कृत्वा । स्वस्व-सुकृतेन भगवद्-अनुग्रहं प्राप्ताः, [[स्वस्वगृहाण्याद्वियेरन्ः|स्वस्व-गृहाण्य् आद्रियेरन् ।]] श्री-लक्ष्मी-पुरुषकारेण भगवत्-प्रसादं लब्धवन्तः, [[P376]] अभिमत-स्थलान् आद्रियेरन् । "न किञ्चिद् अपि कुर्वाणो विष्णोर् आयतने वसेत्[^2_1_7]" = एकं तृणम् अपि न छिद्याम् इति तिष्ठतामपि, अभिमत-स्थलम् अवलम्ब्य वर्तनम् आवश्यकम् । शरीर-सम्बन्धे निवृत्ते लभेयम् इत्य् आशा-[[विषयोभूतं|विषयी-भूतं]] दास्यम्, एतच्-छरीरेण लभ्येत चेन् न [[त्यजेरिकल|त्यजेयुः किल ।]] "केदरालङ्कृतानन्तपुरस्य बहिः-प्रदेशे सम्मार्जने लब्धे क्रूर-पापोन्मूलनं [[सम्भवेतु|सम्भवेत् ।]] प्राप्ये लब्धे, प्राप्य-विरोधिनां निवृत्तिः सम्भवेत् । [[तिरुक्करण मंगेयाण्डान्|तिरुक्कुरङ्गै-मङ्गैयाण्डान्]] तत्रैकस्य [[श्रोबकुलस्याध|श्री-बकुलस्याधः]] स्थित्वा, [[श्रीसम्मार्जनीकङ्कर्यः|श्री-सम्मार्जनी-कैङ्कर्यः]] कुर्वन् स्थितः सहैवाधीत्य नास्तिको भूत्वा स्थित [[एक|एकः]] "भगवान् उपायः, वयम् अनन्य-प्रयोजनाः, इदानीम् अस्य [[क्लेशस्यं|क्लेशस्य]] फलं किमु?" इत्य् अपृच्छत् [[सम्मा- जितम्,|सम्मार्जितम्,]] [[असम्माजितं|असम्मार्जितं]] च प्रदर्श्य, "एतत् स्थलम् एतत् स्थलं च दृष्टवतस् तव 'एकं फलं नास्ती'ति भासते किम् ?" इत्य् अवोचत् । अनेक-काले - इदं चेदं दिनम् आरभ्यागतं किम् ? तव [[कटा क्षरणोद्योगदिनमारभ्यागतं|कटाक्षणोद्योग-दिनम् आरभ्यागतं]] [[किले|किल]] । कुल-क्रमेण - सपरिकराणाम् । मार्गेणागत्य शास्त्रोक्त-मर्यादम् अनतिक्रम्यागत्य । "दास्यं कुर्वती' 'दासानां कृपां कृत्वा दास्यं [[कुर्वरस्थ-स्मासु|कुर्वत्स्व् अस्मासु]] दासेषु कृपां कृत्वा ।" "ज्योतिर्-आस्यं विवृत्य" पुष्पे विकासवद् भवति, आस्यं विवृत्य वार्ताया अभिधान-समये श्री-मुखे जायमाना छविः । "[[मामकरेति|मामका इति]] वक्ष्यती" (वि॰ पु॰ ५.१७.१२) ति, [[वार्तामात्र'|वार्ता-मात्रं"]] किल् अक्रूरो ऽन्वभवेत् । तत्काले श्री-मुखे [[छविरप्यस्योंद्देश्यी|छविर् अप्य् अस्योद्देश्या]] जाता । [[तवे तॉम रेस नेत्री ? भ्यामवलोकय|तव तामरस-नेत्राभ्याम् अवलोकय]] — वार्तया ऽनवभासमानो बन्धो [[बन्धोऽध्यवलोकने|ऽप्य् अवलोकने]] यथा ऽनुभूयेत तथा सुशीतलम् [[सुशीतलमी लोकय;|आलोकय;]] "अवलोकन-दानेन भूयो मां पालय अव्यये" (वि॰ पु॰ १.२०.१६) इतिवच् च अत्र [[चात|चात्र]] वक्तुम् आरभ्य सहिक्कं [[विर- मंसि|विरमसि]] चेद् अवशिष्टं नयनाभ्यां समापनीयम् । [[पिल्लं देवप्पेरमालरेयर|पिल्लै-देवप्पेरुमाळ्-अरैयर्]], "तव तामरस-नयनाभ्याम् अवलोकय, अवलोकय" इति बहुवारं वदति, [[आल्वार्|आळ्वार्]] उत्थाय, "[[जीत !|जीयर् !]]" स्वम् एव "श्री-हृदयं" सव्रणं यथा स्यात् तथा ऽनेक-[[किमर्थ|किमर्थं]] [[निर्बंधनासि ?|निर्बध्नासि ?]] "सुन्दर-कण्ठं, [[दतवांश्चेत्|दत्तवांश् चेत्]] समीचीनः; [[गीति|गीतिं]] दत्तवांश् चेत्, पुत्रान् ऐश्वर्यं च दत्तवांश् चेत् किं न कृतवान् इति त्वम् एवं व्याकुलो भवसि किम् इदम्" इत्य् अवोचद् इति श्रुतम् । [[स्वच्छत रंगेत्यादि|स्वच्छ-तरङ्गेत्यादि]] —— श्री-विग्रह-सौकुमार्यानुरूप-जल-समृद्धि-मत्-तिरुप्पुलिगुडी निद्राकरणं लब्धम् । स्वच्छ-तरङ्ग-विशिष्ट-श्री-ताम्रपर्णी-युक्त-सुन्दर-जल-प्रदेश-परिवृते तिरुप्पुलिगुडी निद्रासीत्य् एतद् अस्ति; अयं [[कृतोऽशः|कृतो ऽंशः]], [[तामरसनयानाभ्यामवलो - कय|तव तामरस-नयनाभ्याम् अवलोकय ।]] कृते ऽंशे कृतज्ञ-भावः, कर्त्तव्यांशे प्रार्थना च अपेक्षिता [[खुत्वधिकारिणः|खल्व् अधिकारिणः]] ॥ १ ॥
 
@@ -106,7 +105,7 @@ Casting glances sweet from Your lotus eyes.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपायान्तर शून्य हम दासों के प्रति एक वात बोलकर, श्रम को मिटा देने वाली सुशीतल कृपादृष्टि हमारे ऊपर कीजिये; यह प्रार्थना, इस गाथा से की जा रही है ।(
 वॅम ]
@@ -177,5 +176,100 @@ Casting glances sweet from Your lotus eyes.
 \(i\) The Āḻvār, who seeks refuge in none but the Lord, beseeches Him to quench his God-thirst by addressing nice words unto him and cast His sweet glances on him. While making this prayer, the Saint gratefully acknowledges the influx of the combined grace of the Divine Couple on him, through successive generations, unremittingly engaged in Divine Service. Actually, in strict chronological sequence, it was the benevolent grace of the Divine Mother that was first shed on the Āḻvār, which, in turn, led to the bestowal on him of the Lord’s grace, as well. It is by dint of such grace that the votaries render the appropriate kinds of service in the temples at holy pilgrim centres. Of the various kinds of service one can render, sweeping and cleansing the temple premises, ensuring their tidiness, secure the pride of place. Even Tirukkaṇṇamaṅkai Āṇṭāṉ, about whom there is a striking anecdote, in the esoteric treatise known as ‘Śrīvacana Bhūṣaṇaṃ’, who had given up all bodily activities, persisted in rendering such service. He had, no doubt, entrusted himself to the Lord’s sole keeping and yet, he deemed cleaning the temple premises as an end in itself, for the simple reason that one can easily perceive the difference between an area already cleaned and one yet to be cleaned, purely from an aesthetic point of view.
 
 \(ii\) *Glances from the Lord's lotus eyes*: When Piḷḷai Tevapperumāl Arayar, the temple bard, sang this song in the august assembly in front of Lord Raṅganātha, he went on repeating the phrase, “Turn on me the glances sweet from your lotus eyes”. Pat came the admonition from his father, Āḻvār Tiruvaraṅka Perumāḻ Arayar, as follows: “Why do you, my son, plague the Lord with such plaintive appeals? Has He not blessed you with a sweet voice to chant the sweet canticles of the Āḻvārs? Has He not also bestowed on you enough, by way of riches and children? What more do you want from the Lord so as to pester Him with such meltingly plaintive appeals? Go ahead witty your recital”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr tells emperumAn to mercifully say a few words to people like him who have nowhere else to go and to mercifully look at them with his divine eyes to get rid of their longing.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theN – clear  
+thirai – having tides  
+porunal – having thirupporunal (thAmirabharaNi river)  
+thaN – cool  
+paNai – waterbodies  
+sUzhndha – surrounded  
+thiruppuLingudi – in thiruppuLingudi  
+kidandhAnE – oh one who is mercifully resting!  
+nin – (natural relative) your  
+thiruvaruLum – divine mercy  
+pangayaththAL – SrI mahAlakshmi who is in lotus flower (who makes you shower your mercy)  
+thiruvaruLum – divine mercy
+
+(as said in “*jAyamAnam hi purusham*“)  
+paNdai nALAlE – from the time of creation  
+koNdu – having (as ours)  
+nin – where you are joyfully present  
+kOyil – in dhivyadhESam  
+sIyththu – doing apt services  
+pal padigAl – since long ago  
+kudi kudi vazhi – coming as per family traditions (without deviating from the path of SAsthram forever along with son, grandson et al)  
+vandhu AL seyyum – those who come and serve  
+thoNdarOrkku – for us, servitors  
+aruLi – showing his mercy fully  
+sOdhi – radiant  
+vAy – divine lips  
+thiRandhu – open
+
+(consoling us)  
+un – your distinguished  
+thAmarai – lotus like  
+kaNgaLAl – with divine eyes  
+nOkkAy – should mercifully glance at us fully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is mercifully resting in thiruppuLingudi which is having thirupporunal with clear tides and is surrounded by cool waterbodies! In this dhivyadhESam, where you are joyfully present, we are having the divine mercy of both yours and SrI mahAlakshmi’s, who is in lotus flower, from the time of creation, and are doing apt services since long ago as per family traditions; you should show your mercfy fully to us, open your radiant, divine lips \[to speak a few words\] and should mercifully glance at us fully with your distinguished, lotus like, divine eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNdai nALAlE nin thiruvaruLum* – The merciful glance that you have been showering for a long time. Is this \[our state\] the result of your recent efforts? Is this not the result of your hardwork for many days as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches)? Did you try for so long to give up when it is bearing fruit?
+- *pangayaththAL thiruvaruLum* – With the merciful glance of periya pirAttiyAr which is the cause for your mercy. The mercy which will eliminate the independence in his mercy. It is the pArathanthriyam (dependence) out of love which will eliminate the independence in his mercy. Acquiring your mercy as said in periyAzhwAr thirumozhi 4.9.2 “*ennadiyAr adhu seyyAr*” (My devotees would not do anything wrong) and her mercy as said in SrI rAmAyaNam yudhdha kANdam 116-44 “*na kaSchinnAparAdhyathi*” (There is none who has not committed a sin). Also explained as, the mercy of yours who are subservient to your own mercy as said in SrI rAmAyaNa SlOkam sundhara kANdam 38.34 “*krupayA paryapAlayath*” (protected out of his mercy), and her mercy which is the cause of your dependence.
+- *pangayaththAL thiruvaruLum* – Her mercy is the one which eliminates the binding of your mercy with your independence. Her mercy will ensure that he does not follow his independence. One need not fear thinking “Is his dependence on her not based on his love? Would it remain always? Is he not naturally independent?” When she is present next to him, his independence will not remain. This is why, in the first part \[of dhvaya mahA manthram\] we pursue him with her purushakAram (recommendation/support).
+- *nin kOyil sIyththu* – Doing distinguished services in dhivyadhESams where he mercifully resides with great joy. Those who acquired bhagavAn’s mercy through their own pious deeds will care for their family; those who acquired bhagavAn’s mercy through pirAtti’s purushakAram, will care for dhivyadhESams. SrIvishNu dharmam “*nakinchith api kurvANa: vishNO: AyathanE vasEth*” (One should remain in vishNu’s temples without engaging in any \[other\] activity) – even for those who should not cut a piece of grass, should remain attached to a dhivyadhESam. One who realises that the service which he desires to get after shedding the body can be done with this body itself, will never leave it. thiruvAimozhi 10.2.7 “*vayal aNi ananthapuram kadaiththalai sIykkap peRRAl kadu vinai kaLaiyalAmE*” (when one gets to clean the floors of thiruvananthapuram temple surrounded by fertile fields, one’s hurdles will be removed) – as one attains the goal, the hurdles will naturally be removed. When thirukkaNNamangai ANdAn swept the floor under a thirumagizham tree which had leaves, an atheist who studied with him asked him “\[your view is\] bhagavAn is the means; we have no other expectation; now, what is the benefit of your effort?” ANdAn showed the side of the floor which had leaves and other side which did not have leaves and said “after seeing the two places, do you still think that there is no benefit?” \[Implies that the cleaning of the floor is a service and hence it must be done\].
+- *palpadigAl* – Did it start happening today? Did it not start on the day you started showering your mercy \[long ago\]?
+- *kudi kudi* – with family members.
+- *vazhi vandhu* – As per the ways explained in SAsthram properly.
+- *AL seyyum thoNdarOrkku aruLi* – Showering your mercy upon us who are serving.
+- *sOdhi vAy thiRandhu* – The freshness which appears on your face when your open your mouth and speak, resembles a blossoming flower. akrUra only enjoyed emperumAn‘s speech as said in SrIvishNu purANam 5.17.12 “*mAmakrUrEthi vakshyathi*” (krishNa will call me “*Oh akrUra!*“). The freshness in the divine face at that time is also desirable for AzhwAr.
+- *un thAmaraik kaNgaLAl nOkkAy* – You should shower your cool merciful glance so that I can understand our bondage which was not understood by your words; as said in SrIvishNu purANam 1.20.16 “*avalOkana dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance). If you get hiccups while trying to speak, you should manifest the feelings through your divine eyes. When piLLai dhEvap perumAL araiyar repeated multiple times saying “*un thAmaraik kaNgaLAl nOkkAy*, *nOkkAy*“, AzhwAr thiruvarangap perumAL araiyar stood up and mercifully told him “Son! Why are you forcing emperumAn like this hurting emperumAn’s divine heart? He has given you sweet voice, good pAsurams, children, wealth and so on; why are you feeling sorrowful as if he has not given something to you?”
+- *theN thirai …* – You got to mercifully rest in thiruppuLingudi which has abundance of water, matching the tender nature of your divine form. What you have done – you are mercifully resting in thiruppuLingudi which is close to thirupporunal which has clear tides and is surrounded by waterbodies.
+- *un thAmaraik kaNgaLAl nOkkAy* – It is apt for a qualified devotee to be grateful for what is already done by emperumAn and to pray for what is to be done by emperumAn.
+</details>
 </details>
 </details>

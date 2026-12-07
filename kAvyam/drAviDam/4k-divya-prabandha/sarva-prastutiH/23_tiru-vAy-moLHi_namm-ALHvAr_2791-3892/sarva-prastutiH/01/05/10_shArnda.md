@@ -1,7 +1,6 @@
 +++
 title = "१० शार्न्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४४ - १०</summary>
 
 सार्न्द इरु वल् विऩैगळुम्  
@@ -41,7 +40,7 @@ makes my mind think only of him:
 कूडिकॊण्डु बन्दिरुव ऎरडु बलिष्ठवाद कर्मगळन्नू कडिदुहाकि, अज्ञान सम्बन्धवाद बन्धनवन्नु कत्तरिसि, ऎल्लवन्नू मुगिसि पक्वमाडि, तन्न कडॆगॆ मनस्सन्नु इरिसुवन्तॆ सरिपडिसि \(तिद्दि\), बिडुगडॆय मेल्विचारणॆगागि तुम्बिद \(परिपूर्णवाद\) ज्ञानदीवटिकॆयागि, अगलदल्लि, \(सुत्तुमुत्तलू\), कॆळगॆ, मेलॆ ऎम्ब अळतॆयिल्लदन्तॆ व्यापिसि हॊन्दिकॊण्डिरुव अचेतनवागि \(अचित्तागि\), चेतनवागि \(चित्तागि\) इरुववनू, इवुगळ आत्मनू \(प्राणवू\) सर्वेश्वरने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पूर्ण-ज्ञान-सु-दीधितिर् दश दिशो व्याप्तो ऽति-सूक्ष्मायिता-
 त्मात्मीय-सु-वत्सलस् स्व-विषयं चित्तं परिष्कृत्य मे ।
@@ -51,9 +50,10 @@ makes my mind think only of him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-शा विरुवल्विनैकलुम्  
-सहस्रगाधारत्नावली ।  
-पूर्णज्योतिर्मयोऽसौ हरिरिह परितश्चोपरिष्टादधश्च व्याप्यास्ते चाप्रमेयस्सकलचिंदचितामन्तरात्मा परात्मा । मन्नाथो द्वन्द्वकर्मप्रतिहृतिमुखतो मेऽत्र सगँ प्रहत्य स्वस्मिंश्वित्तं मदीयं भुवि दिवि च सदा स्थापयम्मां वृणोति ॥
+[[पूर्णज्योतियो७स्|पूर्ण-ज्योतिर् मयो ऽसौ]] हरिर् इह परितश् चोपरिष्टाद् अधश् च  
+[[व्याख्या|व्याप्यास्ते]] चाप्रमेयस् सकल-चिद्-अचिताम् अन्तर्-आत्मा परात्मा ।  
+मन्-नाथो [[द्वन्द्वकर प्रतिहतिमुखतो|द्वन्द्व-कर्म-प्रतिहति-मुखतो]] मे ऽत्र [[सण्णं|सङ्गं]] प्रहत्य  
+[[स्वस्मिंश्चिं|स्वस्मिंश् चित्तं]] मदीयं भुवि दिवि च सदा स्थापयन् मां वृणोति ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -167,7 +167,7 @@ And is now intent upon giving heaven a face-lift(to put me in).
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:10. The Lord Śrīman Nārāyaṇa decorates the paramapada**
 
@@ -265,16 +265,114 @@ The Āḻvār, starting from here and up to muṉiyē! nāṉmukaṉē ‘Oh! Ba
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ आर्‌न्न- परिपूर्णवाद, अनच्चु डराकि-स्वयम्प्रकाश ज्ञान प्रभॆयुळ्ळवनागि, आ कलम् सुत्तलू, की-कॆळगू, मेल्- मेलू (हत्तु दिक्कुगळल्लियू), अळवि न्नु- अपरिच्छिन्न स्वरूपनागि, नेर- अतिसूक्ष्मवाद, उरुवायरु वाकुम्-अचि, चिकद, इव क्रिस्-इवुगळिगॆ, उयिराम्-अ०तरात्मनागि नॆडुमाल् नन्न विषय दल्लि अत्यन्तवात्सल्यवुळ्ळवनु (भगवन्तनु, शार' न - नन्नॊ०दिगॆ सेरिरुव, इरु-पुण्यपापवॆम्ब ऎरडुप्रकारवाद, वल् - प्रबलवाद, एनैकळु-कर्मगळन्नू, शरित्तु-निर्मूलमाडि, माम्, अज्ञान कार्यवाद, प्र-विषयसङ्गवन्नु, अत्तु - छेदिसि, तीर् न्नु 
-पञ्चम दशक. 
-61 
-अत्यादरदॊडनॆ, तन् पाल्-तन्न विषयदल्लि, मनम्-मनस्सन्नु, वैक्क- चॆन्नागि इडुवन्तॆ, तिरुत्ति-नन्नन्नु चॆन्नागि परिष्करिसि, नीडु-मोक्ष सानवाद परमपददल्लियू तिरुत्तु नान् - (ननगॆ) विलक्षणवाद भोग्यत्ववन्नुण्टुमाडुवनु
+(१०) शार्‌ विरुवल् विनैकळुं शरित्तु माय र्‌न्नु र्तपाल् मनवरु नीडु तिरुशुर्वा,  
+आर्‌न्न इनचुडराकि यकलमेलळवियन्नु,  
+नेर वुरुवाखरुवाकु मनुयिलाम नॆडुमाले ॥
 
-ता॥ परिपूर्णवाद ज्ञानज्योतिस्सुळ्ळवनागि हत्तु दिक्कुगळल्लियू व्यापिसि अपरिचिन्नस्वरूपनागि सकलचेतनाचेतनारात्मनागि नन्नल्लि आत्यन वात्सल्यवुळ्ळ भगवनु नन्न पुण्य पापरूपवाद द्विविध करगळ न्यू निरूलमाडि अज्ञानमूलकवाद एषयसङ्गवन्नु नाशपडिसि नन्न मनस्सन्नु तन्नल्लिये निल्लुवन्तॆ माडि नन्नन्नु परिष्करिसि परमपद दल्लियू तनगॆ भोग्यवागुवन्तॆ ननगॆ वैलक्षण्यवन्नु ण्टुमाडुवनु.
+**ता॥** परिपूर्णवाद ज्ञान-ज्योतिस्सुळ्ळवनागि हत्तु दिक्कुगळल्लियू व्यापिसि [[अपरिचिन्नस्वरूपनागि|अपरिच्छिन्न-स्वरूपनागि]] [[सकलचेतनाचेतनारात्मनागि|सकल-चेतनाचेतनान्तरात्मनागि]] नन्नल्लि [[आत्यन|अत्यन्त]] वात्सल्यवुळ्ळ भगवनु नन्न पुण्य-पाप-रूपवाद द्विविध-कर्मगळन्न्यू [[निरूलमाडि|निर्मूलमाडि]] अज्ञान-मूलकवाद [[एषयसङ्गवन्नु|विषय-सङ्गवन्नु]] नाशपडिसि नन्न मनस्सन्नु तन्नल्लिये निल्लुवन्तॆ माडि नन्नन्नु परिष्करिसि परम-पददल्लियू तनगॆ भोग्यवागुवन्तॆ ननगॆ वैलक्षण्यवन्नुण्टुमाडुवनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Immensely pleased with the assurance given by the Āḻvār in the previous song not to get parted from Him any more, the Lord now contemplates putting the Āḻvār in Heaven, so as to eliminate the possible risk of further separation from Him. And for this purpose, the Lord, in His unbounded love for the Āḻvār, wants to renovate even that Eternal Land, ever fresh and pure, which hardly needs touching up or a facelift, as such! Indeed, The Āḻvār feels enthralled by the Lord’s extraordinary love for him (as the word ‘Neṭumāl’ in the text connotes).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चार्न्त इरुवल् विऩैकळुम् चरित्तु मायप् पऱ्ऱऱुत्तु  
+तीर्न्तु तऩ्पाल् मऩम्वैक्कत् तिरुत्ति वीटु तिरुत्तुवाऩ्  
+आर्न्त ञाऩच् चुटराकि अकलम् कीऴ्मेल् अळविऱन्तु  
+नेर्न्त उरुवाय् अरुवाकुम् इवऱ्ऱिऩ् उयिराम् नॆटुमाले!  
+
+[[P165]] SArnda iru val vinaigaLum Sarittu mAyap paRRu aRuttu tIrndu tan pAl manam vaikka tirutti vIDu tiruttuvAn Arnda j~nAnac cuDarAgi agalam kIzh mEl aLaviRandu nErnda uruvAi aruvAgum ivaRRin uyirAm neDu mAlE.
+
+neDu mAl SArnda val iru vinaigaLum Sarittu mAyap paRRu aRuttu tIrndu tam pAl manam vaikkat tirutti vIDu tiruttuvAn Arnda j~nAnac cuDarAgi agalam kIzh mEl aLavu iRandu nErnda uruvAi aru Agum ivaRRin uyirAm – BhagavAn who is deeply attached to us removes the effects of our two types of karma-s – the good deeds as well as the prohibited deeds both of which create our bonding to samsAra; He removes our attachment to the objects of material enjoyment, helps us realize that He is both the object of attainment and the means of attainment, and redeems us so that our minds are always directed to Him. In the leelA vibhUti, He permeates everything – both sentient and non-sentient, both inside and outside and is the antaryAmI of everything. He fills the nitya vibhUti also with His absolute Knowledge, Bliss and all other auspicious qualities, as if to keep it ready for us when we ultimately reach parama padam. svAmi DeSikan captures the gist of this pASuram through the words: tad-ahita SamanAt" – 'Because He removes all that is opposed to attainment of Him for His devotees'. Every single thought conveyed in this pASuram is a reflection of this guNam of BhagavAn – He removes the effects of our puNyam and pApam so that we are relieved of the bondage of samsAra; He removes our attachment to materialistic benefits and enjoyment; He gives us the realization that He is the final goal to be attained as well as the means to attain Him; He permeates all the things in the leelA vibhUti without exception inside out so that we don't ever get separated from Him; He is the antaryAmI of all so that He is with us constantly; He is in the nitya vibhUti also with all His kalyANa guNa-s, ever ready to receive us – all these are because of His extreme vyAmoham – affection and attachment to us. Thus, His sauSIlyam is revealed in several dimensions in this pASuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – AzhwAr speaks about emperumAn’s great attachment towards himself (AzhwAr) in triggering the desire to serve him and emperumAn being ready to carry AzhwAr to thirunAdu (paramapadham – spiritual realm).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently – seeing AzhwAr being convinced, emperumAn becomes pleased. Seeing that, AzhwAr shows great gratitude towards emperumAn for his favours and becomes delighted.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Tenth pAsuram – AzhwAr says – When he said “*mAyOm*” (we won’t die) emperumAn becomes pleased and starts decorating paramapadham (where everyone will be interested to do kainkaryam and no one would call himself disqualified to do kainkaryam) to welcome AzhwAr there.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – Having convinced AzhwAr, emperumAn started decorating parampadham which already does not need any more beautification.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Arndha – complete  
+gyAnach chudarAgi – (one who is) having naturally shining knowledge  
+agalam – around  
+kIzh – below  
+mEl – above (all ten directions)  
+aLavu iRandhu – being naturally unlimited  
+nErndha – very subtle  
+uruvAy aruvAgum – chith and achith  
+ivaRRin – for these  
+uyirAm – being the antharAthmA (in-dwelling super soul)  
+nedumAl – one who has boundless vAthsalyam (motherly affection) towards me  
+sArndha – being together (with me)  
+iru – two types (virtues and vices)  
+val – strong – irremovable  
+vinaigaLum – karmas  
+sariththu – pushed over (completely without any remainder)  
+mAyam – done out of ignorance  
+paRRu – attachment with material pleasures  
+aRuththu – cut off  
+thIrndhu – having full faith (existing for his pleasure only)  
+thanpAl – towards him  
+manam – mind/heart  
+vaikka – to be situated  
+thiruththi – reformed (me)  
+vIdu – in the mOkshasthalam (paramapadham – the residence of freed persons)  
+thiruththuvAn – will freshen it up
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is complete with naturally shining knowledge, having permeated in all directions, being the in-dwelling super-soul for all chith and achith which are very subtle and has great attachment towards me. Such emperumAn removes my two types of karma (puNyam and pApam), cuts off the attachment towards worldly pleasures, reforms me to be totally existing for his pleasure and freshens up the parampadham (to welcome me).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sArndha iru valvinaigaLum sariththu* – As explained in srIranga gadhyam “*thilathailavadhdhAruvahnivath…*” (Like oil inside sesame seeds, fire inside wood), karmas are so attached to jIvAthmA – these karmas have grown like dense branches which are most difficult to remove even for emperumAn who is sarvaSakthimayan (omnipotent). emperumAn removes them like a very knowledegable builder who easily pulls down a huge wall – nampiLLai uses a beautiful sentence “*viragar nedunjuvar thaLLumApOlE pOkki*“.
+- *mAyap paRRu aRuththu* – Cutting off mAyam – ruchi (taste) and paRRu – vAsanA (impressions).
+- *thIrnthu* – emperumAn is said to be kruthakruthyan – one who has performed the necessary duties. It is also explained as AzhwAr saying he has become fully available at the disposal of emperumAn from previously saying “I will leave you”.
+- *vIdu thiruththuvAn* – spiritual realm is explained in mUnRAm thiruvandhAdhi 51 as “*kalangAp perunagaram*” (huge town which never gets disturbed for anything) – even that becomes excited to welcome AzhwAr.
+- *Arndha gyAnach chudarAgi* – being complete with shining knowledge
+- *agalam kIzh mEl aLaviRandhu* – spread in all 10 directions.
+- *nErndha uruvAy aruvAgum ivaRRinuyirAm* – nErndhu is explained as “subtle” and “nearby”.
+  - Being the soul of the most subtle chith and achith.
+  - Being the soul of those which can be easily perceived – prakruthi (achith) and chith.
+- *nedumAl* – Such emperumAn (who is nedu \[great\] mAl) engages in decorating the paramapadham. Two explanations for nedumAl – His greatness acquired more beauty after accepting AzhwAr. He became great (and spread everywhere) to acquire AzhwAr like a king who surrounds the town with his army to catch a single thief.
+- *nedumAlE* – Starting from here until “*muniyE nAnmuganE*” (thiruvAimozhi’s last decad), AzhwAr is speaking about the great favours done by emperumAn to him. He is calling out for emperumAn constantly until the last decad when emperumAn finally takes him to paramapadham.
+</details>
 </details>
 </details>

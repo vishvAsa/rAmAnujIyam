@@ -1,7 +1,6 @@
 +++
 title = "११ कट्टॆऴिल् शोलै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०८ - ११</summary>
 
 कट्टॆऴिल् सोलैनल् वेङ्गड वाणऩै,  
@@ -14,7 +13,7 @@ title = "११ कट्टॆऴिल् शोलै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 परिमलोज्ज्वलोद्यान-समीचीन-वेंकट-निर्वाहकम्, [[रक्षोज्ज्व लसुन्दर|रक्षोज्ज्वल-सुन्दर]]-कुरुकापुरी-शठकोपस्योक्तौ । सन्दर्भ-सुन्दर-सहस्र एतद्-दशकम् अभ्यस्यन्तः, [[अधिक्कोज्ज्वलदिविषद्भोगं|अधिकोज्ज्वल-दिविषद्-भोगं]] भुञ्जीरन् ॥ ११ ॥
 </details>
@@ -33,7 +32,7 @@ they will go to heaven and enjoy being with gods:
 उन्नतवागि कङ्गॊळिसुव तोपुगळिन्द कूडिद, श्रेष्ठवाद तिरुवॆङ्कटगिरिय मेलॆ नॆलसिरुव भगवन्तनन्नु कुरितु, सॊबगु सूसुव दक्षिणद तिरुक्कुरुहूरिन शठगोपन \(नम्मळ्वारर\) मातुगळाद गूढार्थवन्नुळ्ळ ऒन्दु साविरदल्लि, ई हत्तन्नु बल्लवरु परमविलक्षणराद मेलणलोकदवर \(नित्यसूरिगळ\) भोगवन्नु अनुभविसुववरागुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पूर्णोज्ज्वलारण्य-सु-वेङ्कटेश
 पूर्णोज्ज्वलत्-श्री-कुरुकेट्-शठारेः ।
@@ -107,19 +106,19 @@ The Lord at Tiruvēṅkaṭam is referred to, but once, in this decad, and that 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तो नित्य-सूरीणां भोगं [[भुंजीरन्नित्याह|भुञ्जीरन्न् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 परिमलोज्ज्वलेत्यादि - परिमल-वद् यत् समीचीनम् उद्यानम् । समीचीन-वेंकट - शेष-शेषिणोर् उभयोर् उद्देश्य-भूतः श्री-पर्वतः । निर्वाहकम् - श्री-वेंकट-स्वामिनं काव्येन गीतवान् । "श्री-वेंकटे मद्-गजे मत्-पितरि मत्-स्वामिनि सति मज्-जिह्वायां भोग्यं [[काव्य महं|काव्यम् अहम्]] [[कस्मा|कस्मै]] अपि न प्रयच्छामि" (रा॰ सुं॰ ३६.३०) इति तिष्ठति किलायम् । रक्षोज्ज्वलेत्यादि - रक्षा-वती प्रकाशमाना श्री-नगरी । सन्दर्भेत्यादि - अति-विलक्षण-सन्दर्भवति । अधिकोज्ज्वल-दिविषदः - महान्तः कार्त्स्न्येन समीचीना नित्य-सूरयः । भोग-विशेषणं वा । संसारे भोगाः कर्म-निबन्धनत्वाद् अल्पाः अस्थिराश् च भवन्ति, स्वरूपानुरूपत्वात् समृद्धा नित्याश् च भवन्ति । सौलभ्य-सीमा श्री-वेंकटाचल आश्रयणीय-स्थलम्, परत्व-सीमा परम-पदम् अनुभव-स्थानम्; "एकतया शरीरे प्रवेशाभावायोज्जीवयिता यत्र तिष्ठति श्री-वेंकटः" (स॰ ६.३८) किल ॥ ११ ॥ (स॰ ३१६१)
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 तस्मान्मुनिः प्रवणताविभवात्परस्मिन् पुंस्येव पुंखितमतिः पुरुषार्थसारे । स्वस्य स्वकीयविषयेष्वखिलेषु षष्ठे स्वीयत्वबुद्धिरवशाद्गलितेत्यवोचत् ॥ ५६ ॥
@@ -133,7 +132,7 @@ The Lord at Tiruvēṅkaṭam is referred to, but once, in this decad, and that 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक को अभ्यास करने वाले सज्जन, नित्यसूरियों के भोग का अनुभव करेंगे; वह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -205,5 +204,82 @@ The Lord at Tiruvēṅkaṭam is referred to, but once, in this decad, and that 
 देवानां स्वामिभावाद तिसुभगतया लतः कुभात् । प्रादुर्भावै सर्वास्वरनिलयत ना७हं मम७ति चातुरादीनि णाम रति हरिश्‌ भाणीच्छरारिः ॥ 
 (ई षष्टदशकद सारांश) 
 ई आरनॆयदशकदल्लि -श्री शठारिमुनिवररु नायिकावस्थॆयं हॊन्दि, ई नायकियु तन्न नायकनिगोस्कर तन्न कै बळॆयन्नू, शरिरकानियन्नू, गौरवातिशयवन, सुशीलवन्नू, बुद्दिकशल वन्नू, शरीरवन्नू, लावण्यवन्न, सारवन्नू, सुरूपवन्नू, मानवन्नू त्यजिसि सोतु, शिथिलॆयागिद्दाळॆन्दु ई नायकिय तायियु हेळुवन्तॆ वर्णिसि इरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are experts of this decad will enjoy the bliss of *ayarvaRum amarargaL* (residents of parampadham)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kattu – of abundance  
+ezhil – having beauty  
+sOlai – having garden  
+nal – having the goodness of revealing bhagavAn’s saulabhyam (simplicity) etc  
+vEngadam – for the thiurvEnkata (thirumalA) hill  
+vANanai – chief  
+kattezhil – having beautiful forts  
+then – attractive  
+kurugUr – chief of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+kattezhil – having beautifully arranged  
+Ayiraththu – thousand pAsurams  
+ippaththum – this decad  
+vallavar – those who can recite well  
+kattezhil – being bound by the divine will of bhagavAn  
+vAnavar – nithyasUris’  
+bOgam – enjoyment  
+uNbAr – will enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the chief of thiurvEnkata hill which is having gardens with abundance of beauty  and having the goodness of revealing bhagavAn’s saulabhyam (simplicity) etc; nammAzhwAr, the chief of the attractive AzhwArthirunagari which is having beautiful forts, mercifully spoke about such emperumAn in this decad among the beautifully arranged thousand pAsurams; those who can recite these well will enjoy the enjoyment of nithyasUris who are bound by the divine will of bhagavAn. kattezhil also implies completely beautiful/orderly in all the four lines.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kattezhil* … – kadi is changed to kattu implying fragrant, beautiful garden.
+- *nal vEngadam* – thirumalA which is apt for both SEsha (servitor) and SEshi (lord).
+- *vANanai* – Chief, controller. AzhwAr praised thiruvEngadamudaiyAn only. He himself said in thiruvAimozhi 3.9.1 “*en nAvil in kavi yAn oruvarkkum kodukkilEn*” (The songs from my tongue will not be submitted to anyone other than SrInivAsa).
+- *kattezhil then kurugUr* – kattu – araN – fort. Fortified AzhwArthirunagari.
+- *kattezhil Ayiram* – kattu – thodai – poetic rule. Having poetic beauty.
+- *kattezhil vAnavar* – (The great) nithyasUris who are fully in the mode of goodness. “kattezhil” can also be an attribute for bhOgam (enjoyment). In the samsAram (material realm), due to being bound by karma, all enjoyment will be both insignificant and temporary.  In paramapadham, since they match the nature of AthmA and bhagavAn, they will be abundant and eternal.
+
+In all the four lines, kattu could mean “completeness”. thirumalA which is the ultimate abode for his simplicity, is the place for surrendering unto him; paramapadham which is the ultimate abode for his supremacy, is the place for enjoyment; thiruvEngadam is said as in thiruvAimozhi 9.3.8 “*onRiyAkkai pugAmai uyyak koLvAn ninRa thiruvEngadam*” (thirumalA is the abode of emperumAn who does not let us get a materialistic birth and will uplift us).
+</details>
 </details>
 </details>

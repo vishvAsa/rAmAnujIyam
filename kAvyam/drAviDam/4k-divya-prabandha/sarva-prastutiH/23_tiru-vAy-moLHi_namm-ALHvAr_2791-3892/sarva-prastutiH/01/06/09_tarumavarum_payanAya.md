@@ -1,7 +1,6 @@
 +++
 title = "०९ तरुमवरुम् पयनाय,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५४ - ०९</summary>
 
 तरुम अरुम्बय ऩाय  
@@ -31,7 +30,7 @@ and he will remove your bad and good karma:
 श्रीदेविय साटियिल्लद पतियु अन्थ अपरूपवाद फलवादद्दन्नु नीडुत्तानॆ. उन्नत कीर्तियुळ्ळ सर्वेश्वरनु ऎरडु रूपगळुळ्ळ कर्मबन्धवन्नु कडिदुहाकुत्तानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दद्यात् पुम्-अर्थान् सु-लभेतरान् [[श्रो|श्री]]-
 प्रियो ऽद्वितीयः पृथु-वैभवाढ्यः ।
@@ -41,7 +40,10 @@ and he will remove your bad and good karma:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-यश्चाद्वितीयविभवः प्रभुरप्रमेयो विष्णुश्श्रियः पतिरुदारफलप्रदोऽस्ति । सत्यं समस्तदुरितानि च युग्मरूपा- प्रयुच्छेदयेत्स्वयमयं प्रतिबन्धकानि ॥
+[[यक्षाद्वितीयविभवः|यश् चाद्वितीय-विभवः]] [[प्रभुरप्रमेयो|प्रभुर् अप्रमेयो]]  
+[[विष्णुशियःपतिरुदारफलप्रदोशस्ति|विष्णुश् श्रियः पतिर् उदार-फल-प्रदो ऽस्ति]] ।  
+सत्यं समस्त-दुरितानि च [[युरूपा-|युग्म-रूपा-]]  
+[[ण्युदयेत्समयं प्रतिबद्ध कानि|ण्युच्छेदयेत् स्वयम् अयं प्रतिबन्धकानि]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -136,7 +138,7 @@ The fruits of actions, good and bad, He severs,
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:9. The Lord Śrīman Nārāyaṇa always associates with Śrī Lakṣmī**
 
@@ -224,10 +226,9 @@ If asked, ‘when the devotee surrenders to the Lord, does He eliminate his obst
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। तरुम-धरगळिगू, अरु-दुर्लभवाद, पयनाय- प्रयोजनवागिरुव, तिरुमकळार्-श्री देविगॆ, तनिर्क्के- अन्यादृश नाद नायकनागिरुव, पॆरुमैयुडैय महामहिमॆयुळ्ळ, पिराना‌- सर्वॆश्वरनु, इरुमै - (पुण्यपापरूपवागि) ऎरडुविधवाद, विन्य- करवन्नु, कडिवारे-नाशपडिसुवनष्टॆ .
+[[प्र।|प्र॥]] तरुम-[[धरगळिगू|धर्मगळिगू]], अरु-दुर्लभवाद, पयनाय- प्रयोजनवागिरुव, तिरुमकळार्-[[श्री देविगॆ|श्रीदेविगॆ]], तनिर्क्के- [[अन्यादृश नाद|अन्यादृशनाद]] नायकनागिरुव, पॆरुमैयुडैय महामहिमॆयुळ्ळ, पिराना‌- [[सर्वॆश्वरनु|सर्वेश्वरनु]], इरुमै - (पुण्यपापरूपवागि) ऎरडुविधवाद, विन्य- [[करवन्नु|कर्मवन्नु]], कडिवारे-नाशपडिसुवनष्टॆ.
 
-ता॥ ( 'देव्या कारुण्यरूपया” – “नन्ना पराध्यति' ऎन्दु प्रमाणसिद्धवाद कारुण्यमूर्तियागियू, सकललोकजननिया गियू इरुव लक्ष्मीदेविय सान्निध्यविरुवुदरिन्द निमगॆ याव भीति यू इल्ल. निमगॆ कध्वंस पूर्वकवाद फलसिद्धियु निश्चितवॆन्दु हेळुत्तारॆ). सकल धरगळ अनुष्ठानदिन्दलू हॊन्दलशक्यवाद श्री देवी सान्निध्यदल्लि आ श्रीदेविय पुरुषकार बलदिन्द निम्म पुण्य पाप रूपकरगळन्नॆल्ला (अवळ मातिनन्तॆ सकल काव्यगळन्नू नडॆसुव) सत्व श्वरनु ताने ध्वंसमाडि फलप्रदनागुवनष्टॆ. (इदरल्लि यावस०दे हवू इल्लवॆम्ब भाववु). 
-षष्ठ दशक.
+ता॥ (“देव्या कारुण्य-रूपया” – “[[नन्ना पराध्यति|??]]” ऎन्दु प्रमाणसिद्धवाद कारुण्यमूर्तियागियू, [[सकललोकजननिया गियू|सकललोकजननियागियू]] इरुव लक्ष्मीदेविय सान्निध्यविरुवुदरिन्द निमगॆ याव [[भीति यू|भीतियू]] इल्ल. निमगॆ [[कध्वंस पूर्वकवाद|कर्मध्वंसपूर्वकवाद]] फलसिद्धियु निश्चितवॆन्दु हेळुत्तारॆ). सकल [[धरगळ|धर्मगळ]] अनुष्ठानदिन्दलू हॊन्दलशक्यवाद श्रीदेवीसान्निध्यदल्लि आ श्रीदेविय पुरुषकारबलदिन्द निम्म [[पुण्य पाप रूपकरगळन्नॆल्ला|पुण्यपापरूपकर्मगळन्नॆल्ला]] (अवळ मातिनन्तॆ सकल [[काव्यगळन्नू|कार्यगळन्नू]] नडॆसुव) [[सत्व श्वरनु|सर्वेश्वरनु]] ताने ध्वंसमाडि फलप्रदनागुवनष्टॆ. (इदरल्लि [[यावस०दे हवू|याव सन्देहवू]] इल्लवॆम्ब भाववु).
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -237,5 +238,98 @@ If asked, ‘when the devotee surrenders to the Lord, does He eliminate his obst
 [^sm_01_06_1]:  ‘lakṣmyā saha hṛśīkeśo devyā kāruṇya rūpayā’ (Śrī Pāñcarātra.)
 
 \(ii\) For the attainment of final bliss, both merit (Puṇya) and demerit (Pāpa or Sins) are impediments. As Śrī Vedānta Deśika has put it, in his ‘Varadarāja pañcāsat’, the former is a golden fetter while the latter is tin iron fetter. A golden fetter is still a fetter and thus both ‘Puṇya’ and ‘Pāpa’ impede one’s advancement to the final goal. Hence the need to cut out both, an act of grace galore, on the part of Lakṣmī-Kānta (the gracious Consort of Goddess Mahālakṣmī).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तरुमवरुम् पयऩाय तिरुमकळार् तऩिक् केळ्वऩ्  
+पॆरुमै उटैय पिराऩार् इरुमै विऩैकटिवारे.  
+
+taruma arum payanAya tiru magaLAr tanik kELvan perumai uDaiya pirAnAr irumai vinai kaDivArE.
+
+"BhagavAn is the Consort of MahA Lakshmi and is the ultimate object attained through all the righteous conduct (dharma arum payan); He is One who is magnanimous enough to remove the effects of both types of our karma (puNya as well as pApa)".
+
+svAmi DeSikan describes the guNam revealed in this pASuram in support of BhagavAn's 'sukara bhajanatvam' or ease of worship, through the phrase "dharma sausthyAt"- dharuma arum payanAya. SrImad TirukkuDandai ANDAvan gives the meaning as "dharma'ngaLuDaiya parama (mElAna) phalanAi iruppavan" - Because He is the ultimate and highest benefit attained through dharma. SrI UV interprets svAmi DeSikan's phrase 'dharma sausthyAt' as meaning "BhagavAn and PirATTi together are well established as the upAyam – dharmam – for moksha". In other words, worshiping PirATTi and BhagavAn (tiru magaLAr tanik kELvan) with single-minded devotion will lead to the ultimate [[P183]] benefit of all (arum payan = moksham) – therein lies the sukara bhajanatvam, because PirATTi and PerumAL together are both the means and the end. One does not need to resort to any other upAyam or means.
+
+Based on a reading of the different interpretations for this pASuram, it is clear that the emphasis in this pASuram is that BhagavAn, because of His association with PirATTi, removes all our blemishes –both puNyam and pApam, and bestows moksham as the ultimate benefit, if we are firmly established in our devotion to Them, and realize that this is the sole upAyam or means to attain Them. Of particular emphasis is that BhagavAn has the magnanimity to forgive the 'irumai vinai' – both the effects of our good deeds as well as bad deeds, because of His being 'tirumAmagal tanik kELvan' – the Consort of the ever-compassionate MahA Lakshmi.
+
+A pramANam quoted in this context is:
+
+लक्ष्म्या सह हृषीकेशो देव्या कारुण्य रूपया।  
+रक्षकस्सर्व सिद्धान्ते वेदान्तेऽपि च गीयते॥  
+lakshmyA saha hRshIkeSo devyA kAruNya rUpayA ।  
+rakshakas sarva siddhAnte vedAnte'pi ca gIyate ॥  
+
+If it is asked how it is possible that BhagavAn will give the greatest of all benefits – moksham, by our just prostrating to this Duality of PirATTi and PerumAL, the answer is that the Personification of Mercy – kAruNya rUpiNI – MahA LakshmI, is inseparably associated with Him. SrI UV indicates that AzhvAr points to the importance of PirATTi in the function of moksha pradatvam – tarum avvarum payanAya, by referring to PirATTi as "tiru magaLAr" in plural, with the added respect, while referring to PerumAL as 'tanik kELvan' – in singular. In other words, PerumAL's mercy in bestowing moksham derives from His eternal association with PirATTi – kAruNya rUpiNI. [[P184]] The greatest among all His greatnesses is Sriyah patitvam. Veda sings the same point – SraddhayA devo devatvam aSnute – The Lord derives His divinity because of SraddhA – SrI or LakshmI.
+
+There is an alternate pATham for this pASuram that starts with "tarum avarum payanAya…': av-arum payanAya tarum; irumai vinai kaDivAr; tiru magaLAr tanik kELvan, perumai uDaiya pirAnAr – emperumAn who is the Consort of MahA Lakshmi, will bestow on us that kind of great benefit (referred to in the previous pASuram – azhivinRi Akkam – moksham), by removing the two kinds of fetters – puNyam and pApam; He is One with such great magnanimity.
+
+However, based on svAmi DeSikan's characterization of the guNa sung in this pASuram as "dharma saushthyAt', it seems that he has preferred the pATham "dharuma arum payanAya….".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr says that while removing the obstacles and bestowing the eternal kainkaryam for those who approach him, emperumAn does that being together with periya pirAttiyAr (srI mahAlakshmi), with fondness.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, bhagavAn who is sriya:pathi (husband of srI mahAlakshmi) removes the obstacles out of his will.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – When asked “Just for surrendering unto him, would he remove the obstacles and bestow the result?” AzhwAr says “Should we just see him? Should we not see who is accompanying him? Isn’t one who said ‘*na kaschinnAparAdhyathi*‘ (there is no one who does not commit mistakes – srI rAmAyaNam yudhdha kANdam 116.45) right next to him?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+tharumam – dharmams (virtuous processes/means)  
+arum – difficult to attain  
+payanAya – the goal that is  
+thirumagaLAr – srI mahAlakshmi who is the best among women  
+thanikkELvan – being the unique beloved/intimate husband  
+perumai udaiya – having the greatness  
+pirAnAr – sarvEsvaran (srIman nArAyaNan who is the supreme lord)  
+irumai – puNya (virtue) and pApa (vice) – two types of  
+vinai – karmas  
+kadivAr – he will destroy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvEsvaran srIman nArAyaNan is the unique beloved/intimate husband of srI mahAlakshmi who is the ultimate manifestation of femininity. emperumAn who has such greatness of lakshmI sambandham will bestow the goal which is difficult to accomplish even by most virtuous means and will destroy the karmas which are in the form of puNyam and pApam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *tharum* – he will give. There is no doubt.
+- *avvarum payanAya* – two explanations:
+  - the goal that is explained in sAsthram as very difficult to accomplish.
+  - srI mahAlakshmi – the embodiment of the ultimate goal attained through virtuous means; since he is the unique/beloved husband of such srI mahAlakshmi – he is the most distinct master. As explained in srI rAmAyaNam AraNya kANdam 37.108 “*apramEyam hi thaththEjO yasya sA janakAthmajA …*” (that srI rAma’s valour that is inconceivable, that srI rAma who is the dear consort of sIthA dhEvi who is the daughter of janaka mahArAja) – only srIman nArAyaNan has the glory of being the husband of srI mahAlakshmi.
+- *perumai udaiya pirAnAr* – pirAn – upakAraka (one who does favours) – one who is the embodiment of blessing his devotees; pirAn who is great due to being lakshmIpathi (husband of srI mahAlakshmi).
+- *irumai vinai kadivArE* – puNyam and pApam are only different in namesake for those who are seeking mOksham (liberation – eternal kainkaryam in paramapadham), since both bind them in this samsAram. So, bhagavAn removes both of them \[arumpadham – In his varadharAja panchAsath slOkam 29 “*sadhyas thyajanthi varadha*“, vEdhAnthAchAryar explains that puNyam and pApam are like gold and iron shackles respectively since puNyam leads one to svargam and pApam leads one to narakam – as both svargam and narakam are bindings within this material realm, they both are to be given up by mumukshus\].
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०९ इवैयु मवैयुमुवैयुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 प्रत्यङ्ग-संश्लेषणम् एत्य तस्य  
 [[सात्ंय-प्रदाऽऽनन्दथुतां|सात्म्य-प्रदाऽऽनन्दथुतां]] क्रमेण ।  
@@ -12,7 +11,7 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 शठारिर् ईशस्य निजेषु हृष्टः ॥ ९
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् – वसन्ततिलका
 </details>
@@ -23,6 +22,51 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 चित्ते कॢप्त-प्रवेशं, भुज-शिखर-गतं, तालु-सिंहासनस्थम् ।  
 चक्षुर्-मध्ये निविष्टं, स्थितम् अलिक+++(=भाल)+++-तटे, मस्तके तस्थिवांसं,  
 प्रत्याहारोक्त-रीत्या विभुम् **अनुबुभुजे** सात्म्य-भोग-प्रदानात् ॥ (1-9) 20 +++(5)+++
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P217]] tiruvAimozhi 1.9 - ivaiyum avaiyum
+
+पर्यन्ते [दृष्टम्] (1.9.1) अत्के च दृष्टं (1.9.2) स्व-विरह-विधुरं (1.9.3)  
+डिम्भवत् पार्श्व लीनं (1.9.4)  
+चित्ते „प्त प्रवेशं (1.9.5) भुज शिखर गतं (1.9.6) तालु सिम्हासनस्थम् (1.9.7)।  
+चक्षुर्मध्ये निविष्टं (1.9.8) स्थितम् अलिकतटे (1.9.9) मस्तके तस्थिवांसं (1.9.10)  
+प्रत्याहारोक्तरीत्या विभुम् अनुबुभुजे सात्म्य भोग प्रदानात् (1.9) ॥  
+
+paryante [dRshTam] (1.9.1) atke ca dRshTam (1.9.2)
+
+sva-viraha-vidhuram (1.9.3) Dimbhavat pArSva lInam (1.9.4) citte klRpta praveSam (1.9.5) bhuja Sikhara gatam (1.9.6)
+
+tALu simhAsanastham (1.9.7) ।  
+
+cakshur-madhye nivishTam (1.9.8) sthitam alikataTe (1.8.9) mastake tasthivAmsam (1.9.10)
+
+pratyAhAroktarItyA vibhum anububhuje sAtmya bhoga pradAnAt (1.9) ॥  
+
+svAmi DeSikan describes the message of this tiruvAimozhi as reflecting BhagavAn's guNam expressed as 'sAtmya bhoga pradAnAt' - 'Because He gives the enjoyment of Himself to His devotee in small doses at a time such that the devotee completely enjoys, digests, and assimilates every instance of His revealing Himself' - in other words, in small steps at a time. In our [[P218]] tradition, it is considered that BhagavAn does not reveal Himself completely to a devotee all at once, because such an experience could be unbearable for the devotee in one dose. This is the explanation given for ANDAL having gone through great agony and suffering of being separated from Him (nAcciyAr tirumozhi); He reveals Himself to her only in gradual steps, before She ultimately unites with Him. We will see the ten pASuram-s of this tiruvAimozhi supporting this aspect of BhagavAn's guNam.
+
+In his introduction to this tiruvAimozhi in his 'bhagavad vishaya sAram', SrImad TirukkuDandai ANDavan notes that BhagavAn interacts with AzhvAr in different roles each time: as He would with PirATTi - His consort, as He would with garuDan - His vehicle, as with AdiSeshan - His bed, and as with YaSodA - His mother. In each case, He lets AzhvAr completely digest that experience and enjoy it, and AzhvAr is describing these different experiences in this tiruvAimozhi. AzhvAr sang in pASuram 1.8.5 - "poi kalavAdu en mei kalandAnE" - 'He mingled with my body in actual fact'. In the current tiruvAimozhi, AzhvAr describes the different ways and the different steps in which BhagavAn mingled with him.
+
+In conclusion of this tiruvAimozhi, it is noted that just as bhakti yogi-s take a stepwise approach in adopting the steps of bhakti yoga, and thus gradually advancing their level of bhakti, so also, BhagavAn has bestowed His union with AzhvAr in gradual steps to AzhvAr, such that each step and its full enjoyment are digested completely by AzhvAr. This is referred to as 'pratyAhAra kramam' - 'withholding, approaching in gradual steps' in bhakti yoga. Thus, AzhvAr has described the steps through which BhagavAn bestowed His samSlesham - mei kalanda vagai - physical union, with AzhvAr in gradual steps. This is supported by the following thoughts in the ten pASuram-s of this tiruvAimozhi: BhagavAn approaches AzhvAr, along with PirATTi, with all His Glory expressly revealed to AzhvAr, by appearing in the region around AzhvAr, as if looking for the best point to approach AzhvAr and present Himself to him (1.9.1)
+
+[[P232]] Having taken many incarnations etc., in which He performs great acts beyond comprehension just to attract AzhvAr to Him, and after attracting AzhvAr to Him through His infinite kalyANa guNa-s, BhagavAn gets even closer to AzhvAr now (1.9.2).
+
+Though He has garuDan and PirATTi close to Him, He prefers to be with AzhvAr rather than mingling with garuDan, PirATTi, the nitya sUri-s, etc., and instead, is looking for the best way to climb on to AzhvAr's waist like Child KRshNa trying to get on to YaSodA's waist (1.9.3).
+
+BhagavAn in the form of KaNNan has now climbed on to AzhvAr's waist, and is giving AzhvAr the experience of Mother YaSodA (1.9.4)
+
+BhagavAn has now moved to AzhvAr's chest, even as PirATTi resides eternally in BhagavAn's vaksha sthalam - agalakillEn iRaiyum enRu alarmEl ma'ngai uRai mArbhA! (1.9.5)
+
+Next, BhagavAn climbs on to AzhvAr's shoulders, just as He is seated on nitya sUri garuDAzhvAr (1.9.6)
+
+Next He takes His seat on AzhvAr's tongue, a place from which no one can take Him away (1.9.7)
+
+BhagavAn next occupies the center of AzhvAr's eyes, with His delicate form (1.9.8)
+
+BhagavAn moves over to AzhvAr's forehead next (1.9.9)
+
+From there, He moves over and takes permanent residence on AzhvAr's head, with His divine feet worshipped by all the deva-s (1.9.10)
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -68,7 +112,7 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 श्रीशठकोप सूरि ने पूर्व दशक में भगवान् के आर्जव गुण का अनुसन्धान किया । इस प्रकार अनुसन्धान करने वाले भक्तों के प्रति भगवान् का भाव, कैसा रहता है; यह इस दशक से वर्णन कर रहे हैं । जिस प्रकार अर्जुन द्वारा, भगवद् विभूति का श्रवण कर 'अब मैं विभूतिमान् आपका दर्शन करना चाहता हूँ' ऐसी प्रार्थना करने पर, भगवान् ने उन्हें दिव्य चक्षु प्रदान कर श्रीविश्वरूप का दर्शन कराया; उसी प्रकार वे श्रीसूरि के लिये भी प्रथम उत्कट अनुराग उत्पन्न कर, पश्चात् अपना अनुभव कराते हैं । शिशु को आहार देने की इच्छा वाली मां, जिस प्रकार आरम्भ में उसे थोड़ा-थोड़ा आहार देकर पाचन शक्ति के अनुसार क्रमशः बढ़ाते हुए अन्त में पूर्ण आहार देती हैं; उसी प्रकार भगवान् भी अनन्त गरुड़ादि नित्यमुक्तों को दिया जाने वाला अनुभव, श्रीसूरि के लिये एक साथ देने की इच्छा रखते हुए भी उनके पचाने की शक्ति को देखते हुए क्रमशः प्रदान करते हैं । श्रीप्रभु, सर्वप्रथम आल्वार के सामने प्रगट हुए, समीप आये, पास बैठ गये, गोद पर चढ़ गये, तथा ऊपर-२ चढ़ते हुए क्रमशः वक्ष, कन्धा, जिह्वा, नेत्र, ललाट को पार करते हुए अन्त में सिर पर विराजमान हो गये । श्रीसूरि भी समस्त इन्द्रिय तथा शरीर के प्रत्येक अवयवों से श्रीप्रभु का परिपूर्ण अनुभव कर, तज्जन्य प्रीति से उसका गान करते हैं ।
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P154]]
 
@@ -116,5 +160,46 @@ In the above said context, the Lord’s treatment with others shall be pointed o
 If the Lord’s flow of grace unto the hitherto starved Soul were to be full and flooding, all of a sudden, the Subject cannot stand it and will just get swept off his feet. It is a matter of common knowledge how babes are fed through a graded course, beginning with breast milk, a little gruel some time later, and then, small bits of rice and so on. If, out of misplaced love, a parent fed the young one straightaway on adult scale-rice, curry and all that—the result would be disastrous. As in the case of food, in the matter of imparting education also, one goes step by step. Little wonder then, the omniscient Lord regulates the influx of His grace in such a manner that the recipient is able to stomach it all right.
 
 As is oft repeated in these pages, the Lord’s grace is the sole means for attaining Him and yet, against the above background, the Āḻvār was not straightaway conferred the final bliss right at the beginning when he prayed to the Lord (opening song of Tiruviruttam) for the termination of existence in his foul body. The Āḻvār had to pass through a course of shock treatment, experiencing alternately the bliss of Divine presence and union and the cruel pangs of separation, whetting his appetite and enriching his Divine love and wisdom all the time. Before wearing a heavy ornament in the ear which is pretty delicate, one has to gradually prepare the ground by enlarging the ear-hole by stages, first inserting a small piece of string, then a thin metallic ring or chip and so on. Again, one who has been on a month’s fast, either due to sickness or as a matter of penance, has to restart taking food only by stages, rice ground into a paste being smeared on the body, oral administration of gruel of low consistency, so on and so forth. The Lord, according to the Āḻvār’s own admission in this decad as well as 1V-5-5, unfolds unto the Āḻvār His glorious traits and deeds by stages, consistent with his capacity for in-take. (See aphorism 115 of Ācārya Hṛdayam). It would indeed be too much for the Āḻvār to bear if he were conferred, all at once, bliss enjoyed by the Eternal Angels in the Lord’s close proximity in Heaven. No doubt, the Lord covets the Āḻvār’s body, being the last of the series of bodies donned by him, in which the Lord has now been able to reclaim him. And yet He would not straightaway jump into the crown of his head, much as He would like to. If He did so, it would doubtless bring about the sudden collapse of the Āḻvār, like unto the pauper from birth, who suddenly comes by a sizable treasure, succumbing to the shock. He would first get near the Āḻvār, stand close to him, get into his hip, thence move upwards, to the region of his heart from there, step on to the shoulder, enter his tongue, peep through his eyes, pause for a while on the forehead and then reach the head, His ultimate destination. It is this trait of a well-regulated flow of the Lord’s grace that the Āḻvār admires and brings out in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+Previous Decad
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+AzhwAr says “emperumAn mercifully bonded with me like this”.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth decad – sarvEsvaran gave divine eyes to arjuna (who wanted to fully visualise and enjoy emperumAn after (directly) hearing from him about his glories), showed arjuna his viswarUpam and mercifully uplifted him. Similarly, bhagavAn being the sarvEsvaran (supreme lord), sriya:pathi (husband of srI mahAlakshmi), parama rasika (very appreciative) and one who has become one with AzhwAr after being overwhelmed by AzhwAr’s devotion, to AzhwAr whose bhakthi is very matured due to meditating upon emperumAn‘s sincerity, \[emperumAn\] manifests his most enjoyable nature, forms etc (which are enjoyable by his divine consorts et al). He also bonds with AzhwAr like he bonds with those dear ones (like his divine consorts et al) to the full satisfaction of AzhwAr through all means/senses as much as he can take and AzhwAr thus becomes greatly pleased.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the ninth decad – sarvEsvaran who is sincere/honest and who is explained by AzhwAr to be “*poy kalavAdhu en mey kalandhAn*” (thiruvAimozhi 1.8.5 – without any deceit he united with me), “*en eN thAn AnAn*” (thiruvAimozhi 1.8.7 – he pursued my desires), wanted to enjoy with AzhwAr along with his auspicious qualities, forms, consorts etc., and thought “what if he becomes overwhelmed with joy and breaks down completely?”, decided to bring him joy step by step. Here, AzhwAr mercifully explains how emperumAn starts approaching him, being in close proximity, standing side-by-side, climbing on him, entering his heart, being on his shoulders, being in his tongue, being in his eyes, being in his forehead, being on top of his head and completely overwhelming him in the end.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr contemplated sarvEsvaran‘s sincerity. In this decad, AzhwAr explains sarvEsvaran’s engagement with such devotees who contemplate upon emperumAn‘s qualities. Being the supreme lord, divine husband of srI mahAlakshmi, being most appreciative, he became overwhelmed by AzhwAr‘s devotion and became inseparable from him. AzhwAr became too attached towards emperumAn on contemplating emperumAn’s Arjavam (sincerity). emperumAn observed that it was a good opportunity for him \[to get closer to AzhwAr\], triggers the taste in AzhwAr towards him and fulfils AzhwAr‘s desire too, just like how he instigated arjuna to ask him to reveal his full glories, blesses him with divine eyes as said in bhagavath gIthA 11.8 “*dhivyam dhdhAmi thE chakshu:*” and revealed his viswarUpam (universal form) for him. He shares with AzhwAr, the experience of many personalities in nithya vibhUthi (paramapadham – spiritual realm) – he treats his consorts as his wives and engages with them as such; he treats thiruvadi (garudAzhwAr) as his vehicle; he treats thiruvananthAzhwAn (Adhi sEshan) as his bed; thus emperumAn engages with AzhwAr himself in many different ways which he deals with many personalities. That too, instead of doing it at once (like an ocean flowing towards a small hole), he does it step-by-step. AzhwAr too enjoys emperumAn through all his senses and all manners to his full satisfaction and subsequently sings out of such great loving experience.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

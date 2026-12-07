@@ -1,7 +1,6 @@
 +++
 title = "०१ वैहुन्दा मणिवण्णने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५६ - ०१</summary>
 
 वैगुन्दामणिवण्णऩे, ऎऩ्पॊल्लात्तिरुक्कुऱळा, ऎऩ्ऩुळ्मऩ्ऩि,  
@@ -35,7 +34,7 @@ and though you stay in Vaikuṇṭam, you are with me:
 वैकुण्ठपतिये, इन्द्रनीलमणियन्तॆ प्रकाशिसुववने, नन्न \(नानुअनुभविसतक्क\) परिशुद्धनाद श्रीवामनने, नन्न अन्तरङ्गदल्लि नॆलसिरुववने. ऎल्ला कालदल्लू अमृतस्वरूपनागिरुववने नित्यसूरिगळ ऒडॆयने, निन्न भ्कतर भरिसलागद महापापगळन्नु तॊलगिसुववने, आसुरी प्रकृतियुळ्ळवरिगॆ कॆडकुगळन्नु माडुववने, पवित्रने, निन्नन्नु नानु दृढवागिये हिडिदिद्देनॆ, स्वीकरिसु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! वैकुण्ठेन्द्र-[[नोलाभिध|नीलाभिध]]-मणि-सम ! मे कृत्रिम-श्रीश-खर्व !
 प्राविश्यान्तर्-मनो मे स्थित ! सुर-वृष ! तत्-तत्-क्षणे चामृतायन् ! ।
@@ -45,8 +44,10 @@ and though you stay in Vaikuṇṭam, you are with me:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-वैकुण्ठयसि मणिप्रभः किल मम श्रीवामन ! त्वं प्रिय- स्संश्लेषं मयि सन्दधासि सततं दिव्यामृतात्मा महान् । सम्पूर्णोऽसि फलप्रदश्च नमतां घोराधहन्ता हरे ! दुष्टानामसि कुन्तवत्प्रमथनस्त्वां सथितोऽस्मि स्थिरम् ॥  
-४१
+[[वैरुण् मणि प्रभः|वैकुण्ठ-मणि-प्रभः]] किल मम [[श्रीरामन !|श्री-वामन!]] त्वं प्रिय-  
+संश्लेषं [[मयि सन्नधासि|मयि सन्दधासि]] सततं दिव्यामृतात्मा [[महा|महान्]] ।  
+[[समर्ग७सि|??]] [[फलप्रद|फल-प्रद]] नमतां [[घोराघ हन्ना|घोराघ-हन्ता]] हरे!  
+[[दुष्टानावसि|दुष्टानाम् अपि]] [[कुव क्रमथना सन्तो७|??]] स्थिरम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -228,8 +229,9 @@ Kuntā (Immaculate Lord)! firm unto You I hold on, please note.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ ऎलै वै कुणनाथने! मणिवर्णनॆ ! दिव्यवामनस्वरूपने ! नन्नल्लि नित्यसंश्लेषनम्माडिरुव अमृतस्वरूपियाद नित्यसूरीश्वरने आश्रितराद भक्तरिगॆ सकल पापध्वंसकनागियू दुष्टराद असुररिगॆ अनर्थ जनकनागियू इरुव निन्नन्नु नानु दृढवागि आश्रयिसिरुत्ते नॆम्बुदन्नु नीनु नम्बु-(ऎन्दु तम्म मनोदार्थ्यवन्नु भगवनिगॆ 
-तिळियपडिसुत्तारॆ.
+[[प्रश्नॆ|प्र॥]] वैकुन्ना-परम-पद-नाधनॆ, मणिवण्णने-नील-रत्नदन्तॆ वर्णवुळ्ळवनॆ, ऎ९-[[पॊल्लारनाद|पॊल्लार् नाद]], तिरुक्कुळ-वामन-रूपवुळ्ळवनॆ, ऎन्नु-नन्न मनस्सिनल्लि, मन्नि-[[सिरसंषवनाडि|स्थिर-संश्लेषवं माडि]], वैकु-इरुव, वैकल् तोग-कालदल्लॆल्ला, आमुदु आय-अमृतवागिरुव (नित्य-भोग्यवागिरुव), वानॆ-[[नित्यसरीश्वरने|नित्य-सूरीश्वरने]], कॆम्-माडल्पट्टु, कुन्हा-कम्मियागदॆ प्रबलवागिरुव, आरु-[[अपरिहारवाद|अपरिहार्यवाद]], तीम्मॆ-दुष्कृत्यगळन्नु, र्उ अडियार्कु-निन्न भक्तरिगॆ, फीर् तु-नाशपडिसि, असुरकु-असुररिगॆ ([[आनाश्रितरिगॆ|अनाश्रितरिगॆ]]), तीमैकळ्-अनर्थगळन्नु, कॆ. उण्टुमाडुव, कुना-कुन्तायुधवुळ्ळवनॆ, उ "(इ०तह) निन्नन्नु, र्ना-नानु, शिक्किन-दृढवागि ([[स्पिरवागि|स्थिरवागि]]), पिडि-[[डिद|हिडिद]] (आश्रयिसि इरुत्तेनॆन्दु तिळि).
+
+ता॥ ऎलै [[वै कुणनाथने!|वैकुण्ठ-नाथने!]] मणि-वर्णनॆ! [[दिव्यवामनस्वरूपने|दिव्य-वामन-स्वरूपने]]! नन्नल्लि [[नित्यसंश्लेषनम्माडिरुव|नित्य-संश्लेषवं माडिरुव]] अमृत-स्वरूपियाद [[नित्यसूरीश्वरने|नित्य-सूरीश्वरने]], आश्रितराद भक्तरिगॆ [[सकल पापध्वंसकनागियू|सकल-पाप-ध्वंसकनागियू]] दुष्टराद असुररिगॆ [[अनर्थ जनकनागियू|अनर्थ-जनकनागियू]] इरुव निन्नन्नु नानु दृढवागि [[आश्रयिसिरुत्ते नॆम्बुदन्नु|आश्रयिसिरुत्तेनॆम्बुदन्नु]] नीनु नम्बु-(ऎन्दु तम्म [[मनोदार्थ्यवन्नु|मनो-दार्ढ्यवन्नु]] [[भगवनिगॆ|भगवन्तनिगॆ]] तिळियपडिसुत्तारॆ.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -239,5 +241,103 @@ Kuntā (Immaculate Lord)! firm unto You I hold on, please note.
 \(ii\) Reference to Vāmana, in the second line of this stanza, is given a beautiful turn by Nampiḷḷai. Vāmana Mūrti’s charming personality and wonderful comportment, baffling description, were lost on all else except the Āḻvār, who was enthralled by these qualities of the Lord and could get Him lodged in his heart. This was indeed a great loss to Indra, who was mindful of his only gain merely, the return of his lost kingdom and to Mahābali, whose only concern was to maintain his reputation as a great donor. There was absolutely no question of the others then on the scene, the ungodly Śukrācārya, who was made to lose his eye, and Namuṣi, who was hurled, high up in the sky, having been attracted by Vāmana’s enthralling charm. The sole beneficiary is, therefore, Nammāḻvār, in whom such a charming Lord now stands enshrined.
 
 \(iii\) The grip of the Āḻvār on the Lord is said to be so tight that even the Lord cannot shake him off, if He wished to do so.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – emperumAn doubts “What if he leaves?” AzhwAr eliminates that doubt.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram – AzhwAr requests emperumAn to keep in his divine heart saying “I am holding on firmly to you who are unsurpassedly sweet and removing the hurdles”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the first pAsuram – emperumAn united with AzhwAr in “*andhAmaththanbu*” and considered himself to have accomplished an improbable task; AzhwAr started considering himself unworthy as previously said in thiruvAimozhi 2.5.5 “*allAvi uL kalandha*” (one who united with this unworthy soul) and thiruvAimozhi 2.5.8 “*en mudivu kANAdhE ennuL kalandhAn*” (He united with me ignoring my fallen nature); seeing this emperumAn started doubting “what if he again starts thinking as in ‘*vaLavEzh ulagu*‘ (where AzhwAr shies away from emperumAn thinking about his own fallen nature) and leaves me?” AzhwAr eliminates emperumAn’s doubt.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaikundhA – being the unmatched leader due to having parampadham as the residence  
+maNivaNNanE – sulabha (easily approachable) due to having blue-emerald like complexion  
+en pollAth thirukkuRaLA – having beautiful vAmana form and thus being most enjoyable
+
+manifesting these 3 different aspects,  
+en uL – in my heart  
+manni – staying there firmly and bonding  
+vaigum vaigal thORum – at all times (forever)  
+amudhAya – as eternal nectar  
+vAnERE – having greatness of giving the experience of nithyasUris \[to me\]  
+sey – being done  
+kundhA – not hesitating while bestowing results  
+arum – difficult to avoid  
+thImai – cruel sins  
+un adiyArkku – for those who are your servitors  
+thIrththu – destroying them
+
+to pass them on to those unfavourable demoniac individuals,  
+asurarkku – for those (demons)  
+thImaigaL – disaster  
+sey – causing  
+kundhA – oh one who has the weapon named kundha!  
+unnai – you (who are enjoyable, removing the hurdles, being favourable towards your devotees)  
+nAn – I (who knows your sweetness and cannot sustain myself without you)  
+sikkena – firmly  
+pidiththEn – holding on  
+koL – you realise that
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn resides in my heart bonding with me eternally as the unmatched leader due to having parampadham as the residence, sulabha (easily approachable) due to having blue-emerald like complexion (when some one is attractive, we will approach them), having beautiful vAmana form and thus being most enjoyable, having greatness of giving the experience of nithyasUris \[to me\]. He destroys the cruel sins (which do not hesitate in giving results and are difficult to destroy) for those who are his servitors, passes them on to those demoniac individuals causing them disaster. Oh one who has the weapon named kundha! Realize that I am firmly holding on to you.
+
+“sey kundhA arum” is also seen as “seygum thAvarum” (those sins which are committed and are difficult to overcome). kundham is also explained as a white tree, where the whiteness is compared to emperumAn‘s purity. pollA (bad) is viparItha lakshaNai (ironical description of an object by mentioning its contrary properties) indicating good \[An example – “nalla pAmbu” (good snake) in thamizh indicates vicious and very poisonous snake\]. “*en pollA*” indicates that emperumAn won over AzhwAr by manifesting such beauty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaikundhA* – It appears that AzhwAr becomes delighted thinking “the lord of nithya vibhUthi (spiritual realm) arrived and bonded with me”. AzhwAr says emperumAn‘s primary name. Like the divine daughter of king janaka, SithA said “*Aryaputhra*“, the cow-herd girls of AyarpAdi (gOkulam) said “*krishNa*“, AzhwAr said “*vaikundhA*“. When joy overflows (between dear ones), they call out each other’s name and pacify themselves.
+- *maNivaNNanE* – Feeling his embrace, AzhwAr blissfully says this name. Oh. one who is having a cool form like a blue emerald!
+- *en pollAth thirukkuRaLA* – Just he stood in front of mahAbali as a mendicant, here emperumAn is standing in front of AzhwAr seeking his service. Here beauty is not just worldly beauty – a beauty which cannot be found in anything else. It can also be explained as – AzhwAr is using “*pollA*” (bad), to shed dhrushti-dhOsham (evil eyes – jinx). *vaikundhA* speaks about supremacy; *maNivaNNanE* explains physical beauty; *en pollAth thirukkuRaLA* explains his simplicity; supreme entity is that which has all the three qualities.
+- *en uL manni* – indhra benefited by getting his kingdom back; mahAbali benefited by being called generous; but AzhwAr‘s heart is most suitable to enjoy emperumAn‘s divine beauty. Entering my heart and staying here eternally.
+- *vaigum vaigal thORum amudhAya* – being eternally enjoyable nectar every moment
+- *vAnERE* – Like being prideful after mingling with nithyasUris and winning over them, he bonded with AzhwAr and won over him. “*ERu*” indicates that his experience/greatness supersedes everything else.
+
+AzhwAr explains how emperumAn removed his hurdles to enjoy him.
+
+- *sey kundhA varum thImai* – those sins which are committed and the results of which have to be personally experienced; alternatively explained as – those sins for which, the results are most difficult to evade.
+- *un adiyAr …* – Oh the pure one who ensures that, those who are surrendered to you do not endure the results of such sins and pass them on to the demoniac ones! Those who committed sins before, when they become favourable towards you and approach you, you take their sins and distribute them to their enemies. This is explained in SAdyAyana SAkA “*dhvishantha: pApa kruthyAm*” (those who are enemies, receive the evil activities); \[before crossing the ocean to lankA\] SrI rAma mounted his arrow on his bow towards samudhrarAjan (king of the ocean); but when samudhrarAjan realised his mistake and surrendered to SrI rAma, he diverted the arrow towards the demoniac individuals in the northern desert. When he sees no such option, as said in mahAbhAratham “… *urasA dhArayAmAsa pArththam sanjAdhya mAdhava:*” (Protecting arjuna, krishNa accepted in his chest the powerful Sakthi asthram which was sent by bhagadhaththa) – he pushed away arjuna and accepted the powerful arrow on his antha:puram (chest which is the private quarters of SrI mahAlakshmi) – thus he himself takes up the suffering of his devotees.  Sins are certain type of acts, which will disappear when the results are experienced; since the jIvAthmA (soul – doer) is ignorant, he may forget; sarvagyan (omniscient bhagavAn) remembers and ensures that the AthmA experiences the fruits of such activities. His accepting them in his heart implies his forgiving them and when he forgives, naturally those results get exhausted (without the jIvAthmA having to experience the results). Some other schools of thought say that “*apUrvam*“, “*Sakthi*” are the principles which make sure that the doer experiences the result of his actions; but AzhwAr clearly establishes that emperumAn is the controller of these actions; this is the true/beautiful philosophy.
+- kundham – kurundhu tree – the flower is white in color; this whiteness indicates purity; another explanation – kundhA is an auspicious name of emperumAn as seen in SrIvishNu sahasranAmam “*kumudha: kundhara: kundha:*” (one who enjoys in earth with his devotees, one who brings joy to earth by eliminating the evils, one who bestows vaikuntam).
+- *unnai* – you who are partial towards your devotees
+- *nAn* – I who suffered in separation in *AdiyAdi*. By your uplifting me, I came to exist \[until then, though I was there, I was not worthy to be called as “existing”\].
+- *pidiththEn koL* – realise that I caught hold of you.
+
+Have these words not been uttered before? Those were not the same.
+
+- *sikkenavE pidiththEn koL* – You have to realise that even if you (who caused me to surrender unto you) leave me, I will not leave you. Here, AzhwAr is saying “*mA sucha:”* (don’t grieve) \[krishNa said “*mA sucha:*” in bhagavath gIthA 18.66 comforting arjuna that once he fully surrenders, he need not grieve about the hurdles; here, AzhwAr is comforting emperumAn that he will not leave him\].
+</details>
 </details>
 </details>

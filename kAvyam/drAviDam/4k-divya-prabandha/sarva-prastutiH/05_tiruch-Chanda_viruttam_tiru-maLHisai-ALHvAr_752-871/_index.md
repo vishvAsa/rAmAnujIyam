@@ -2,7 +2,6 @@
 title = "+०५ तिरुच्चन्द विरुत्तम् तिरुमऴिसै-आऴ्वार् ७५२-८७१"
 
 +++
-
 <details><summary>रङ्गनाथन् (En) - अवतारिका</summary>
 
 *Srl* Thirumazhisai Piran's
@@ -199,6 +198,183 @@ child began to grow. When it became a fully mature infant and opened its eyes, t
 तिरुच्चन्द विरुत्तम्
 
 ### ००१ पूनिलायवैन्दुमाय् प्पुनऱ्
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+muNdaka upanishath 1-1-4 says “*athivAdhI bhava*” (debate that only *paramapurusha* (supreme entity) is the greatest). AzhwArs did in practice, what vEdham (scriptures) had said. Among the AzhwArs, it was thirumazhisai AzhwAr alone, who is referred to as *uRaiyil idAdhavar* (one who does not put his sword in the scabbard) who firmly established this. The divine verses of other AzhwArs could make people, with dull minds, to think that all the deities are equal. Even the people who are well aware of the supremacy of SrIman nArAyaNan would get bewildered at some of these verses. Examples of such verses are: thiruvAimozhi 1-3-7 “*nAraNan nAnmugan aran ennum ivarai onRa num manaththu vaiththu* ” (keeping SrIman nArAyaNan, brahmA and rudhra as equal in your minds); thiruvAimozhi 10-10-1 “*muniyE nANmuganE mukkaNNappA*” (Oh one who is meditating on the process of creation! Oh one who is the inner soul of brahmA! Oh one who is the inner soul of rudhra!); mudhal thiruvandhAdhi 98 “*iruvar angaththAl thirivarElum oruvan oruvan angaththu enRum uLan*” (even if they roam around in two different forms, one (Sivan) is always the body of the other (SrIman nArAyaNan)); mUnRAm thiruvandhAdhi 63 “*thirumalai mEl endhaikku iraNdu uruvum onRAy isaindhu*” (atop thiruvEngadam hills, for my lord SrIman nArAyaNan, the two forms of rudhra and vishNu appeared to complement each other and merge into one). We have seen several wise people too have written compositions saying “nammAzhwAr’s compromise” “AzhwArs’compromise” etc. While in thousands of verses the other AzhwArs have established the supremacy of SrIman nArAyaNan, such as mUnRAm thiruvandhAdhi 97 “*mAmalarAn vArsadaiyAn enRu ivargatku eNNaththAnAmO imai*” (could celestial entities such as brahmA, who was born on a lotus and rudhra, who has matted hair, even think of emperumAn for a moment? (No, emperumAn is much beyond the thoughts of these entities)), thiruvAimozhi 4-10-1 “*onRum dhEvum*” (just after the deluge, while there was no one else existing, the supreme SrIman nArAyaNan created everyone); periya thirumozhi 8-10-3 “*maRRumOr dheyvam uLadhenRu iruppArOdu uRRilEn*” (I will not be with those who think that there is another supreme entity), these wise people are unable to see the firm establishment of SrIman nArAyaNan as the supreme entity. thirumazhisaip pirAn has hoisted the victorious flag of establishing the supremacy of SrIman nArAyaNan such that these people, with prejudice, could not open their mouths. This greatness is exclusive to him. Though periyAzhwAr had established the supremacy of SrIman nArAyaNan in the court of pANdiya king, he had not brought that out in his prabandhams (divine compositions). However, this AzhwAr, who is the amsam (part) of sudharSana AzhwAr (emperumAn’s divine disc), has taken establishment of emperumAn’s supremacy in both his prabandhams (nAnmugan thiruvandhAdhi and thiruchchandha viruththam) as his primary objective. It is for this reason that he is called as *thirumazhisaip pirAn* (pirAn – benefactor).
+
+This prabandham has 120 verses. parumakAruNikar (most merciful) periyavAchchAn piLLai has mercifully written the vyAkyAnam (commentary) for this prabandham. We shall enjoy his vyAkyAnam in the coming days.
+
+- thaniyan 1
+- thaniyan 2
+- avathArikai (Introduction)
+- pAsuram 1 – pUnilAya
+- pAsuram 2 – ARum ARum
+- pAsuram 3 – aindhum aindhum
+- pAsuram 4 – mUnRu muppadhARinOdu
+- pAsuram 5 – ninRu iyangum
+- pAsuram 6 – nAgam Endhu mEru
+- pAsuram 7 – onRiraNdu mUrthiyAy
+- pAsuram 8 – AdhiyAna vAnavarkku
+- pAsuram 9 – thAdhulAvu konRai
+- pAsuram 10 – thannuLE thiraiththu
+- pAsuram 11 – sollinAl thodarchchi nI
+- pAsuram 12 – ulagu thannai
+- pAsuram 13 – innaiyenRu
+- pAsuram 14 – thUymai yOgamAyinAy
+- pAsuram 15 – angam Aru
+- pAsuram 16 – thalaikkaNam thugaL
+- pAsuram 17 – Ega mUrthi
+- pAsuram 18 – vidaththa vAy
+- pAsuram 19 – puLLadhAgi vEdham
+- pAsuram 20 – kUsam onRum inRi
+- pAsuram 21 – aranganE tharanga nIr
+- pAsuram 22 – paNdum inRum
+- pAsuram 23 – vAniRaththor sIyamAy
+- pAsuram 24 – gangai nIr payandha
+- pAsuram 25 – varaththinil siraththai
+- pAsuram 26 – ANinOdu peNNumAgi
+- pAsuram 27 – viN kadandha sOdhiyAy
+- pAsuram 28 – padaiththa pAr
+- pAsuram 29 – paraththilum paraththaiyAdhi
+- pAsuram 30 – vAnagamum maNNagamum
+- pAsuram 31 – kAlanEmi kAlanE
+- pAsuram 32 – kurakkinap padai kodu
+- pAsuram 33 – min niRaththu eyiRRu
+- pAsuram 34 – AdhiyAdhi Adhi nI
+- pAsuram 35 – ambulAvu mInumAgi
+- pAsuram 36 – Adagaththa pUN mulai
+- pAsuram 37 – kAyththa nIL
+- pAsuram 38 – kadam kalandha
+- pAsuram 39 – veRpeduththu vElai nIr
+- pAsuram 40 – Anai kAththu
+- pAsuram 41 – AyanAgi Ayar mangai
+- pAsuram 42 – vERisaindha chekkar mEni
+- pAsuram 43 – venjinaththa vEzham
+- pAsuram 44 – pAlinIrmai
+- pAsuram 45 – maNNuLAy kol
+- pAsuram 46 – thOdu peRRa
+- pAsuram 47 – kArodoththa mEni
+- pAsuram 48 – kunRinirundhu
+- pAsuram 49 – koNdai koNda
+- pAsuram 50 – veN thiraik karum kadal
+- pAsuram 51 – sarangaLaith thurandhu
+- pAsuram 52 – poRRai uRRa
+- pAsuram 53 – mOdiyOdu ilachchaiyAya
+- pAsuram 54 – ilaiththalai
+- pAsuram 55 – mannu mAmalar
+- pAsuram 56 – ilangai mannan
+- pAsuram 57 – sangu thangu
+- pAsuram 58 – maram keda nadandhu
+- pAsuram 59 – SAli vEli
+- pAsuram 60 – sezhum kozhum
+- pAsuram 61 – nadandha kAlgaL
+- pAsuram 62 – karaNdam Adu
+- pAsuram 63 – nanRirundhu
+- pAsuram 64 – ninRadhu endhai
+- pAsuram 65 – niRpadhumor veRpagaththu
+- pAsuram 66 – inRu sAdhal
+- pAsuram 67 – saNda maNdalaththin
+- pAsuram 68 – muththiRaththu
+- pAsuram 69 – kANilum urupppolAr
+- pAsuram 70 – kundhamOdu
+- pAsuram 71 – vaNdulAvu kOdhai
+- pAsuram 72 – pOdhin mangai
+- pAsuram 73 – maram podha
+- pAsuram 74 – aRindhaRIndhu
+- pAsuram 75 – onRi ninRu
+- pAsuram 76 – punpula vazhi
+- pAsuram 77 – ettum ettum ettumAy
+- pAsuram 78 – sOrvilAdha kAdhalAl
+- pAsuram 79 – paththinOdu paththumAy
+- pAsuram 80 – vAsiyAgi nEsaminRi
+- pAsuram 81 – kadaindha pARkadal
+- pAsuram 82 – eththiRaththum
+- pAsuram 83 – mattulAvu thaN thuzhAy
+- pAsuram 84 – pinpiRakka vaiththanan
+- pAsuram 85 – nachcharAvaNaik kidandha
+- pAsuram 86 – sAdu sAdu pAdhanE
+- pAsuram 87 – neRRi peRRa
+- pAsuram 88 – veLLai vElai
+- pAsuram 89 – pAr migundha
+- pAsuram 90 – kulangaLAya Ir iraNdil
+- pAsuram 91 – paNNulAvu menmozhi
+- pAsuram 92 – vidaik kulangaL
+- pAsuram 93 – surumbarangu
+- pAsuram 94 – Unin mEya
+- pAsuram 95 – adakkarum pulangaL
+- pAsuram 96 – varambilAdha mAya
+- pAsuram 97 – veyyavAzhi
+- pAsuram 98 – maRam thuRandhu
+- pAsuram 99 – kAtti nAn sey
+- pAsuram 100 – piRappinOdu pEridar
+- pAsuram 101 – irandhu uraippadhu
+- pAsuram 102 – viLvilAdha kAdhalAl
+- pAsuram 103 – thirukkalandhu sErumArba
+- pAsuram 104 – kadum kavandhan
+- pAsuram 105 – maNNai uNdu
+- pAsuram 106 – kaRuththu edhirndha
+- pAsuram 107 – kAy sinaththa
+- pAsuram 108 – kEdil sIr
+- pAsuram 109 – surukkuvArai inRiyE
+- pAsuram 110 – thUyanAyum anRiyum
+- pAsuram 111 – vaidhu ninnai
+- pAsuram 112 – vAlgaLAgi nALgaL
+- pAsuram 113 – salam kalandha
+- pAsuram 114 – InamAya ettu
+- pAsuram 115 – aththanAgi annaiyAgi
+- pAsuram 116 – mARu seydha
+- pAsuram 117 – achchanOyodu allal
+- pAsuram 118 – sollinum thozhiRkaNum
+- pAsuram 119 – ponni sUzh
+- pAsuram 120 – iyakkaRAdha
+
+---
+
+**avathArikai (Introduction)**
+
+The manner in which thirumazhisai AzhwAr, also known as thirumazhisaip pirAn, was born and grew, is similar to krishNAvathAram. Just as it has been said in thiruppAvai 25 “*oruththi maganAyp piRandhu Oriravil oruththi maganAy oLiththu vaLara*” (being born to one lady \[dhEvakip pirAtti\] as her son and hiding himself, growing as the son of another lady \[yaSOdhAp pirAtti\]), kaNNan \[krishNa\] was born in the clan of yadhu and grew up in the clan of herd-people. AzhwAr too was born in the clan of bhArgava rishi as his son and just as he himself had mercifully stated in the 90^(th) pAsuram of this prabandham “*kulangaLAya IriraNdil onRilum piRandhilEn*” (I was not born in any of the four varNams (brAhmaNa, kshathriya, vaiSya and SUdhra)), he grew up in the lowly clan of those who were engaged in making craft with bamboo sticks. If kaNNan, after being born in the clan of yadhu, had continued to grow there itself, just like in SrI rAmAvathAram, he thought that he would have had to move with only eminent people. Hence, he grew up in the clan of herd-people so that the herd-boys, herd-girls and cows would think that “He is one amongst us”. In the same way, this AzhwAr too, due to the merciful divine mind of emperumAn, grew up in the clan of lowly people so that he would move with them.
+
+emperumAn bestowed on this AzhwAr, without expecting anything in return, knowledge and devotion, after removing ignorance, just as he had mercifully bestowed on nammAzhwAr, as mentioned in thiruvAimozhi 1-1-1 “*mayarvaRa madhinalam aruLinan*” (emperumAn mercifully granted knowledge and devotion, without any trace of ignorance). emperumAn manifested the following directly to AzhwAr \[in this prabandham, unless qualified with a prefix, the term AzhwAr, without exception, would refer to thirumazhisai AzhwAr\]: (a) his *dhivyAthma svarUpam* (the basic nature of his divine soul), (b) the auspicious qualities such as knowledge, power etc which are contained in his *svarUpam*, (c) the divine physical form which manifests these qualities, (d) the divine ornaments starting with crown and ending with the anklets, which decorate that divine form (d) his divine weapons such as Sankham (conch), chakram (disc) etc which also appear like divine ornaments to those who enjoy him, (e) those who enjoy these eminent decorative features, such as SrI, bhUmi and neeLA (his consorts) so that such decorations are not wasted like a full moon in the forest land, (f) nithyasUris such as ananthan (AdhiSEshan), garudan, vishvaksEnar et al, for whom the union of emperumAn and pirAttis is their sustenance, nourishment and enjoyment, (g) the mukthAthmAs (those who were liberated from samsAram (the materialistic realm) and who attained SrI vaikuNtam) and (h) paramapadham (SrI vaikuNtam) which nurtures this experience. emperumAn also manifested to AzhwAr that he created *prakruthi* (the three qualities of *sathva* (noble), *rajas* (passion) and *thamas* (ignorance)) and *purushas* (jIvAthmAs, the souls) together in *leelA vibhUthi* (materialistic realm), protecting them and destroying them at appropriate times, as an outlet for his playful pastime. Since emperumAn showed to AzhwAr that he is the lord of both nithya vibhUthi (spiritual realm) and leelA vibhUthi, manifesting all his greatness, AzhwAr considered experiencing that emperumAn alone, as his enjoyment. Just as it has been said in chAndhOgya upanishath 8-12-3 “*nOpajanam smarannidham SarIram*” (the mukthAthmA \[who has been liberated from samsAram\] does not even think of his \[just left behind\] physical form which is lying near his dear ones), AzhwAr too did not think of the faults in samsAram since emperumAn united with him to enjoy him. He lived for a long time in this world itself, just like mArkaNdEya maharishi et al, meditating on the reason for samsAris (those who live in samsAram) to lose out on enjoying bhagavath vishayam (matters relating to emperumAn) which is appropriate for their svarUpam (basic nature) and which is easy to attain.
+
+While AzhwAr was fully immersed in *sathva guNam* (purely noble qualities), and was engaged with emperumAn all the time, most of the samsAris, on the other hand, were immersed in *rAjasa* (passion, anger etc) and *thAmasa* (ignorance, laziness etc) *guNams*. Hence, they have *anyathA gyAnam* (mistaking the svabhAvam, viz. mistaking the basic characteristics of the AthmA) and *viparItha gyAnam* (mistaking the svarUpam, viz. mistaking the basic nature of the AthmA) \[basic characteristics of the AthmA are that the AthmA is *parathanthran*, viz. fully dependent on emperumAn and *SEshan*, viz. fully serving only emperumAn. It becomes *anyathA gyAnam* when AthmA believes that he is *svathanthran*, viz. totally independent and has to serve himself and not emperumAn. Basic nature of the AthmA is one of having knowledge; this becomes *viparItha gyAnam* when AthmA thinks that body is AthmA and everything should be done to ensure that the body is happy\]. As a result of these two qualities of ignorance (*anyathA gyAnam* and *viparItha gyAnam*), the samsAris suffer since they do not engage with emperumAn but think that other celestial entities, which are praised in vEdhams, are the supreme entity. Examples of vEdha vAkyams (contexts in vEdhams) which make the samsAris to have such *anyathA* and *viparItha gyAnam* are:
+
+- SvEthAsvathara upanishad 6-18
+
+*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l  
+*tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham prapadhyE* ll  
+(I, desiring to attain mOksham (SrI vaikuNtam), surrender to that supreme entity, who initially created brahmA and who instructed him all the vEdhams)
+
+- mahAbhAratham sabhA parvam 14-8
+
+*yugakOti sahasrANi vishNum ArAdhya padhmabhU*: l  
+*punas thrailOkya dhAthruthvam prApthavAnithi SuSruma*: ll  
+(We hear that chathurmukhan \[brahmA\], who was born in a lotus, prayed to vishNu for thousands of crores of yugams (a very long period) and attained the status of being the head of all the three worlds, once again)
+
+- mahAbhAratham SAnthi parvam 357-31
+
+*thathO hrudhEshu vEdhEshu brahmANam kaSmalO’viSath* l  
+*thathO vachanamISAnam prAhavEdhair vinAkrutha*: ll  
+*brahmA*:- *vEdhA mE paramam chakshur vEdhA mE paramam dhanam* ll  
+(Later, the vEdhams were stolen. brahmA was overcome with ignorance. After that, brahmA, looking towards sarvESvaran (lord of all) spoke thus: – only vEdhams are my superior eyes; only vEdhams are my superior wealth)
+
+- mahAbhAratham rAjadharmam  
+    
+  *mahAdhEvas sarvamEdhE mahAthmA hUthvAthmAnam dhEvadhEvO babhUva* l  
+  *sarvAn lOkAn vyApya vishtabhya kIrthyA virAjathE dhyuthimAn kruththivAsA*: ll  
+  (Sivan, the great soul, offered himself in the sarvamEdha yAgam (a type of sacrificial ritual) and became *dhEva dhEva* (head of celestial entities). Shining with the skin of an elephant, he pervaded all the worlds (through his knowledge), being radiant, spreading his fame).
+
+brahmA, Sivan et al, were to be classified as samsAri jIvas (souls who keep taking birth in samsAram) by those who believe in authentic texts, since they were identified in *ithihAsams* (epics) and *purANams* (narratives which are ancient but appear current) as jIva, engaged in the activity of creation, carrying out penance in order to attain a status, losing vEdhams, plucking out the head of father and roaming around with the skull due to the sin committed etc. However, samsAris mistake them to be the supreme entity due to a few vEdha vAkyams which praise them, a few sentences where emperumAn is said to be their indwelling soul and with the help of thAmasa purANams (purANams where lowly celestial entities are praised and where these celestial entities are affirmed to be the cause of the worlds). Examples are:
+
+- *Eka Eva rudhrO na dhvIthiyAya thasthau*  
+  (Only Siva was present; there was no second entity)
+- *hiraNyagarbhas samavarthathAgrE*  
+  (At the beginning, only hiraNya garbha (brahmA) was present)
+
+AzhwAr, unable to tolerate the samsAris’ sorrowful state, took pity on them saying “Alas”. He rejected philosophies which were opposed to vEdhams and philosophies which misinterpreted vEdhams, through faultless contexts from Sruthi (vEdhams), smruthi, ithihAsa and purANa vAkyams (which came to explain the Sruthis), and through proper logic, in his first prabandham of nAnmugan thiruvandhAdhi and his last, this, prabandham, thiruchchandha viruththam. Despite his *upadhESam* (instructions) to samsAris about emperumAn’s supremacy, he found that they were not listening to him. He thought “Unlike them, I have realised through his mercy that it is only SrIman nArAyaNan, who is the causative factor for the entire universe, who is in paramapadham and who is the lord of all, who is fit to be attained. When we take refuge under him, we must realise that his *para* and *vyUha* locations (SrIvaikuNtam and kshIrAbdhi or milky ocean) are too far for us to reach and hence are not attainable for us; his vibhavAvathArams (incarnations such as vAmana, SrI rAma et al) happened too far back in time such as in *krutha, thrEthA, dhvApara* yugams and hence are not attainable for us; thus, even for those who were not fortunate enough to attain him because of distance and time factors, he has come down in archAvathAra (idol) forms where he is under the control of archakars (priests), tolerating all the faults of those who take refuge under him and fulfilling all their desires”. Meditating on emperumAn’s archAvathAra qualities of simplicity etc, not having anything in him as the qualification for attaining emperumAn, looking at surrendering to emperumAn as the distinguishing feature in him to consider emperumAn as the means to attain him, being firm that it is emperumAn’s compassion alone which is the means and which does not expect anything from him, AzhwAr took refuge under emperumAn. emperumAn showered his mercy on AzhwAr and manifested himself to AzhwAr. Thus, AzhwAr attained emperumAn. AzhwAr says this as the benefit which he attained, at the end of the prabandham and brings it to an end.
+
+This brings us to the end of avathArikai. We will take up the first pAsuram of this prabandham next.
+</details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - DP_७५२ - ०१</summary>
 
@@ -580,6 +756,65 @@ Another explanation of the expression is: He is the Self of the mutually distinc
 
 Buddhists accept only qualities such as sound but do not independently accept substances such as earth. Logicians admit sound as belonging only to ether. Many deny a Lord altogether. Some who admit Him make Him devoid of qualities and deny even His cosmic manifestation. Others accept those but do not accept the relation of *apṛthak-siddhi*, inseparable dependence, between Him and them. Even among those who admit that relation, many do not know the supreme secret that words denoting these entities can, through them, also denote Him. The Vedāntic method is able to say "Brahman is all" while clearly maintaining that Brahman does not literally transform into the world: Brahman is one reality; the elements and sentient beings are distinct realities; their material qualities do not directly inhere in Brahman. This ancient Vedāntic procedure becomes especially clear in Sanskrit through the divine works of Bhagavad Rāmānuja, who illuminated the old Vedānta. The Tamil Vedas that underlie those works are pāsurams such as this one.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that just as it has been said in SrI vishNu purANam 1-2-55 “*bhUthEbhyO’Ndam mahAbudhdhE mahath thadhudhakESayam* l *prAkrutham brahmarUpasya vishNO*:*sthAnamanuththamam* ll” (Oh the greatly wise one! This universe, which is huge and which floats in the enveloping water, is made of the *pancha bhUthams* (five elements). For vishNu, who is together with a huge divine, auspicious form, this location is a lowly one, made of *prAkrutham* (primordial matter) (distinct from the paramapadham (SrI vaikuNtam) which is *aprAkrutham* (not made of primordial matter; extraordinary)), you (addressing emperumAn) are the materialistic cause for the five elements such as bhUmi (earth) etc which are composed of the five qualities of *Sabdha* (sound) etc. You remain as the *antharyAmi* (indwelling soul) for these elements. This meaning is beyond the capabilities of *bAhyas*, who do not know the meanings of vEdhams (sacred texts) (and who do not accept vEdhams) and the *kudhrushtis* (who give wrong interpretations to vEdhams)
+
+*pUnilAya aindhumAyp punaRkaN ninRa nAngumAyth*  
+*thInilAya mUnRumAych chiRandha kAl iraNdumAy*  
+*mInilAyadhu onRumAgi vERu vERu thanmaiyAy*  
+*nI nilAya vaNNa(m) ninnai yAr ninaikka vallarE*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pU nilAya aindhumAy* – the five qualities such as *Sabdha* (sound) which are present in earth  
+*punal kaN ninRa nAngumAy* – the four qualities of *Sabdha*, *sparSa* (touch), *rUpa* (form) and *rasa* (taste) which are present in water  
+*thI nilAya mUnRumAy* – the three qualities of *Sabdha*, *sparSa* and *rUpa* which are present in fire  
+*siRandha kAL iraNdumAy* – the two qualities of *Sabdha* and *sparSa* which are present in the mighty wind  
+*mI nilAyadhu onRumAgi* – the single quality of *Sabdha* which is present in ethereal layer (sky)  
+*vERu vERu thanmaiyAy* – being the indwelling soul of dhEva (celestial) etc entities which are distinct from one another  
+*nI nilAya vaNNam* – the manner in which you are present in the causative and effectual entities  
+*ninnai* – you (who are the causative factor for the world)  
+*Ar ninaikka vallarE* – who is capable of thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Addressing emperumAn, AzhwAr says that he is the indwelling soul of the five elements of ethereal layer, wind, fire, water and earth, with their qualities of sound, touch, form, taste and smell respectively. He says that emperumAn is the causative factor for the world and is the indwelling soul for all the entities such as celestial, human etc. He says that this meaning is beyond the comprehension of those who do not understand vEdhams and those who misinterpret vEdhams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pUnilAya aindhumAy** – being the five qualities of sound, touch, form, taste and smell which are present in earth. While earth has only one quality, of smell, as brought out by nyAyamatham which says *gandhavathI pruthvi* (the one which has the quality of smell is earth) and SrI vishNu purANam 1-2-44 which says *sangAthO jAyathE thasmAth thasyA gandhO guNOmatha*: (earth, which is composed of all the qualities, is made from that thanmAthra (subtle element) of smell; for earth, smell is considered to be a unique quality), how is it that AzhwAr says that earth has all the five qualities of sound, touch etc? SrI vishNu purANam 1-2-50 says *AkASa vAyu thEjAmsi salilam pruthvI thathA* l *SabdhAdhibhir guNair brahman samyuthAnyuththarOththarai* ll (Oh brAhmaNa! The five elements of ethereal layer, wind, fire, water and earth have the single quality of sound, the two qualities of sound and touch, the three qualities of sound, touch and form, the four qualities of sound, touch, form and taste and the five qualities of sound, touch, form, taste and smell, respectively), Thus, since earth, which is the end effect of ethereal layer, wind, fire and water, has the qualities of the respective element, it is said that earth has the qualities of all five elements.
+
+**punaRkaN ninRa nAngumAy** – having the four qualities of sound, touch, form and taste which are present in water.  
+SrI vishNu purANam 1-2-42 says *sambhavanthi thathOmbhAmsi rasAdhArANi thAni thu* (water is formed from the *thanmAthrA* (subtle element) of taste; it is the repository for taste). While the quality of water is only taste, just as it has been said in the previous discussion, since it is formed from ethereal layer, wind and fire, water has the qualities of all four elements, viz. sound, touch, form and taste.
+
+**thI nilAya mUnRumAy** – SrI vishNu purANam 1-2-40 says *jyOthir uthpadhyathE vAyOs thadh rUpaguNam uchyathE* ((Being together with rUpa (form) *thanmAthrA)*, fire comes out of wind. It has form as its unique characteristic). Just as it has been mentioned before, along with its characteristic of form, fire, being formed from ethereal layer and wind, has the qualities of sound and touch too and thus has all the three qualities of sound, touch and form.
+
+**siRandha kAL iraNdumAy** – Due to its mobility, wind is the reason for creatures to breathe. Hence it has the might of being the sustaining factor for all. It has two qualities, of sound and touch. SrI vishNu purANam 1-2-39 says *balavAnubhavadh vAyus thasya sparSO guNO matha*: (Mighty wind results from the *thanmAthrA* of touch; its distinguished characteristic is said to be ‘touch’). Along with wind’s characteristic of touch, it also has the characteristic ‘sound’ coming from ethereal layer, from which it is formed. Thus, wind has the two qualities of sound and touch.
+
+**mIdhilAya onRumAgi** – being known as *mIdhu*, ethereal layer (or sky) has the quality of sound. SrI vishNu purANam 1-2-37 says *sasarja Sabdha thanmAthrAdhAkASam Sabdha lakshaNam* (from the thanmAthrA of sound, ethereal layer was created, having the quality of sound as its unique characteristic). Thus, ethereal layer has the single characteristic of sound. *mIdhu* – that which remains. The last letter (*thu*) is hidden and the word becomes *mI*. Ethereal layer has the pride of being the causative factor for the other four elements and it also has the greatness of giving space for all elements, other than itself, to stay. This ethereal layer, thus, is denoted as *mIdhu* – that which remains \[in excess\]. Earth and the other four elements are the reason for the existence of this universe. These elements (ethereal layer, wind fire, water and earth) are under the control of emperumAn. Along with the elements, their characteristics are also under the control of emperumAn (sound, touch etc). nammAzhwAr, in his thiruvAimozhi 6-9-1 has said “*nIrAy nilanAyth thIyAyk kAlAy neduvAnAy…*”(emperumAn manifests himself as water, earth, fire, wind and the expansive ethereal layer), indicating a *SarIra-SarIri* (body and soul) connection, with emperumAn as soul, dwelling inside these elements. Since qualities (Sabdham, rUpam etc) cannot be pervaded, we cannot give this connection between qualities and emperumAn. However, since the qualities’ *saththA sthithi pravruththi* (existence, position and activities) are under the control of emperumAn, they will have a connection with emperumAn through substrate-attribute manner (emperumAn is the substrate and these qualities are his attributes).
+
+While *mahAn* (first effectual entity or derivative from *mUla prakruthi* (primordial matter)) and *ahankAram* (ego, the derivative from *mahAn*) are the causative factors for the five elements, why is it that the five elements alone are connected directly with emperumAn \[and not these two entities\]? thaiththirIya upanishath Anandhavalli 1 says “*thasmAdh vA EthasmAdh Athmana AkASas sambhUtha AkASAdh vAyu*: …….. *adhbhya*:*pruthivI*” (from such a paramAthmA, the five great elements such as ethereal layer etc came about). Just as *vEdham* had set aside *mahAn* and *ahankAram* which cannot be perceived by the senses and projected the five elements as causative factors for the universe, since they can be perceived by the senses, here too, only the five great elements have been identified with emperumAn directly. As mentioned in the first SlOkam (from SrI vishNu purANam) under *avathArikai*, haven’t sages too said that it is only the five elements, which have been mingled together, which are the reason for universe? While *achith thathvams* (entities without the ability to think) \[such as ethereal layer, wind, fire etc\] have been mentioned here, since brahmam (supreme entity, emperumAn) who is together with the subtle forms of chEthana (those with knowledge) and achEthana (those without knowledge) entities, is the causative factor for the universe which is with the gross forms of chEthana and achEthana entities, it can be said that the collection of badhdha jIvAthmAs (chEthana entities who are bound together with samsAram), which is bound with the achith thathvams, is also under the control of emperumAn. Thus, it has been affirmed with these statements that emperumAn is the material causative factor for universe, which is primordial in nature. Further \[in the pAsuram\], it says that he is the causative factor for all the entities within these elements.
+
+**vERu vERu thanmaiyAy** – emperumAn is the indwelling soul for the four different types of living creatures such as *dhEva* (celestial), *manushya* (human), *thiryak* (animal) and *sthAvara* (immovable) entities, which are present inside the universe. While the *svarUpam* (basic nature) of AthmAs is one of *gyAna* (knowledge) and *Anandha* (happiness), the meaning of *vERu vERu thanmai* (different qualities) is that due to the effect of their *karmas* (past deeds), they take different physical forms such as *dhEva, manushya* etc.
+
+**nI nilAya vaNNam** – you (refers to emperumAn) are together with chEthana and achEthana SarIrams (physical forms), in both the causative and effectual \[subtle and gross\] states, as their indwelling soul. In other words, despite pervading them from within and outside, the *svarUpa vikAram* (transformation of basic form) of achEthana entities and the *svabhAva vikAram* (transformation of emotions such as ignorance, sorrow etc) of chEthana entities do not affect you.
+
+**ninnai** – you, who are together with chEthana and achEthana entities, and are the material causative factor for the worlds
+
+**vaNNam ninnai** – the manner in which you are remaining in the world and the way that you are the materialistic causative factor for the world
+
+**Ar ninakka vallarE** – who will know you, truly? Could those who follow the *vaiSEshika* philosophy that the joined atoms are the causative factor for the universe, know you? Could those who follow the *sAnkhya* philosophy that the primordial matter is the materialistic cause of the universe and that the union of chEthana and achEthana entities sustains the worlds, know you? Could the Saivaites who follow the philosophy that Sivan is the efficient cause and nArAyaNan is the materialistic cause, which goes against the grain of vEdhams since efficient cause and materialistic cause cannot be two different entities, know you? Could those who follow the *bhEdhAbhEdha* philosophy which states that chith, achith and ISvaran are transformations of brahmam, know you? Could those who follow *mAyAvAdhi* philosophy which states that everything other than brahmam, which is without any distinguishing feature, is illusion, know you? AzhwAr says that other than those who know the truthful enunciations of vEdhAnthams (upanishaths), no one else, such as those who do not believe vEdhams and those who give wrongful interpretation to vEdhams, is capable of knowing that emperumAn is the causative factor for the world.
+
+We will next take up the 2nd pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ००५ आकाशद ऒन्दु
@@ -940,6 +1175,68 @@ It is true that in this older explanation some item falling under one count appe
 
 If every subject alluded to here were explained in full, the treatment would become as extensive as the Mahābhārata itself; therefore we have stated matters only briefly. Those who desire complete detail should learn these subjects from teachers who have studied the śāstras. Greater elaboration can come elsewhere.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Just as it is mentioned in bhagavath gIthA SlOkam 3-10 “*sahayagyai*: *prajA*: *srushtvA purOvAcha prajApathi*: l *anEna prasavishyadhvamEshavO’sthvishta kAmadhuk* ll” (bhagavAn, the lOkanAtha (lord of the universe), after creating the chEthanas (entities with knowledge), along with yagyams (rituals) in the early times, told them the following: – with this, you expand your clan. This will fulfil all your desires), jIvAthmAs, were created \[given body\] by you \[emperumAn\], the causative factor for the universe. Starting with *karmayOgam* (the path of attaining emperumAn through their deeds) and ending with *paramabhakthi* (the stage where the jIvAthmA cannot sustain self without attaining emperumAn), the jIvAthmA has to attain various stages, pray to emperumAn and meditate on emperumAn’s divine, auspicious form. In order to be the desired entity for such jIvAthmAs, emperumAn incarnated as kaNNan (krishNa). AzhwAr wonders as to who could think of such simplicity on the part of emperumAn (in carrying out all these for the sake of jIvAthmAs),
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ARum* – six activities, starting with learning to recite vEdham  
+*ARum* – six seasons appropriate for observing various karmas (deeds)  
+*ARumAy* – six yAgams (rituals) observed, starting with AgnEyam.  
+*Or aindhum* – five mahA yagyams (offerings) such as dhEva yagyam (offering to celestial entities), pithru yagyam (offering to forefathers), bhUtha yagyam (offering to other creatures), manushya yagyam (offering to guests) and brahma yagyam (offering to emperumAn)  
+*aindhum* – offering to the five vital airs \[before eating\]  
+*aindhumAy* – offering to five fires such as gArhapathya, AhavanIya, dhakshiNAgni, sabhyam and Avasadhyam  
+*ERu* – distinguished  
+*sIr* – having wealth  
+*iraNdum* – gyAnam (knowledge) and vairAgyam (detachment)  
+*mUnRum* – the three ultimate benefits of aiSvaryam (wealth), kaivalyam (AthmA enjoying itself) and bhagavath prApthi (attaining emperumAn) resulting from carrying out upAsanam (devotion to emperumAn) (alternatively, the three stages of parabhakthi, paragyAnam and paramabhakthi, which result from gyAnam and vairAgyam)  
+*Ezhum* – seven traits starting with vivEkam (prudence) which are aids to devotion  
+*ARum* – six qualities of gyAnam (knowledge), Sakthi (strength) etc which nurture devotion  
+*ettumAy* – eight qualities starting with apahathapApmA, seen with mukthAthmAs  
+*vERu vERu gyAnamAgi* – conducting other philosophies such as bAhya (not believing in vEdhams), kudhrushti (misinterpreting vEdhams) etc  
+*meyyinOdu* – being truthful (to those who are desirous of mOksham)  
+*poyyumAy* – (granting lowly benefits to those who seek such benefits, in order to move away from them) being untruthful  
+*URodu OsaiyAya aindhum Aya* – (for those who have paramabhakthi) being the five subtle elements of Sabdham etc  
+*Aya mAyanE* – Oh the amazing entity who incarnated as a cowherd.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn remains as the six activities starting with learning to recite vEdham; he is the six seasons which are appropriate for carrying out deeds; he is the six rituals, starting with AgnEyam, observed by people. He is the five mahAyagyams as well as offerings to the five vital airs and five fires. He is the distinguished and wealthy gyAnam and vairAgyam as well as the three benefits of aiSvaryam, kaivalyam and mOksham (Alternatively, the three stages of parabhakthi, paragyAna and paramabhakthi). He is the seven traits starting with vivEkam, the eight qualities which mukthAthmAs have, starting with apahathapApmA. It is he who conducts all the other philosophies too, such as bAhya, kudhrushti etc. He is truthful to those who desire mOksham and untruthful to those who desire lowly benefits. He is the five subtle elements starting with Sabdham for those who have paramabhakthi. He is the amazing entity who incarnated as a cowherd \[krishNAvathAram\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ARum ARum ARumAy** – the six activities of brAhmaNas are: *adhyayanam* (reciting vEdham), *adhyApanam* (teaching vEhdam), *yajanam* (carrying out yAgams (rituals)), *yAjanam* (doing yAgams for others), *dhAnam* (offering alms to others) and *prathigraham* (accepting alms from others). Knowing the six seasons when the karmas (deeds) arising out of the first mentioned *adhyayanam* \[above\] are to be done, such as *vasantham* (spring)*, grIshmam* (summer)*, varsham* (monsoon)*, Sarath* (autumn)*, hEmantham* (winter) and *SiSiram* (cold)*.* Carrying out the six yAgams of *AgnEyam,* *agnIshOmIyam*, *upAmsuyAjam*, *aindhram dhadhi*, *aindhram paya*: and *aindhrAgnam*. These six yAgams are representative of all the karmas. The reason for mentioning these activities in the same breath as emperumAn \[or equating these six with him\] is due to the fact that he implores his devotees to carry out these deeds, just as he has said in bhagavath gIthA SlOkam 10-10 “*thEshAm sathathayukthAnAm bhajathAm prIthi pUrvakam* l *dhadhAmi budhdhi yOgam tham yEna mAmupayAnthi thE* \|\|” (I affectionately shower intelligence to those who desire to be with me all the time and who worship me such that they can use it as a path to attain me). The reason for mentioning emperumAn in the same breath as the six seasons, for carrying out karmas, is that it is he who conducts them. The reason for mentioning the deeds to be followed by chEthanas, in the same breath as emperumAn is due to the fact that it is only he who is worshipped through these karmas.
+
+**Or aindhum aindhum aindhumAy** – emperumAn is worshipped through the *panchamahAyagyams* (five great rituals), which create the qualification for a person to observe the karmas mentioned earlier, as well as the five offerings made in the rituals. Also, he is the *antharyAmi* (indwelling soul) for the five *agnis* (ritualistic fires). *dhEva yagyam, pithru yagyam, bhUtha yagyam, manushya yagyam* and *brahma yagyam* are the five yagyams (rituals) denoted by the first term *aindhu*. At the time of taking food, *Ahuthis* (offerings) are made to the five vital airs through the chanting *prANAya svAhA, apAnAya svAhA, vyAnAya svAhA, udhAnAya svAhA* and *samAnAya svAhA*. These five Ahuthis (offerings) are denoted by the second term *aindhu*. The five agnis (ritualistic fires) namely *gArhapathyam,* *AhavanIyam*, *dhakshiNAgni*, *sabhyam* and *Avasadhyam* are denoted by the final *aindhu* in the verse. Since he is worshipped through the five mahAyagyams and the five *Ahuthis* and since he is the *antharyAmi* of the five agnis, he is mentioned in the same breath as these.
+
+**ERu sIr iraNdum** – thaiththirIya upanishath nArAyaNavalli says “*dharmENa pApamapanudhathi*” (by observing activities relating to karmas, (the jIvAthmA) gets rid of the sins). In line with this, by carrying out the activities ordained in the SAsthras seen previously, sins, which were a hurdle in attaining mOksham, get removed. Then, knowledge about emperumAn in the form of devotion and detachment towards other matters, happen. These two \[knowledge about emperumAn and detachment towards other matters\] are termed as *ERu sIr iraNdum*. pEyAzhwAr had referred to these two in his mUnRAm thiruvandhaAdhi 14^(th) pAsuram “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (engaging the mind with emperumAn and leaving the desire in worldly pursuits). Since emperumAn creates these two, he is mentioned in the same breath as these two.
+
+**mUnRum** – he is also seen as the benefits derived from devotion mentioned above, namely *aiSvaryam* (wealth), *kaivalyam* (AthmA engaging with itself) and *bhagavadhprApthi* (attaining emperumAn). Alternatively, the three characteristics of *parabhakthi* (seeing emperumAn through the mind)*, paragyAna* (engaging with emperumAn) and *paramabhakthi* (inability to sustain oneself in separation from emperumAn), which are the results of earlier mentioned devotion and detachment, could be considered as having been referred to by the term *mUnRum*.
+
+**Ezhum** – seven instruments (means) starting with *vivEkam,* which are responsible for removing the blemishes in the mind due to which the mental make-up for engaging in *karma yOgam* to *parabhakthi* as stated earlier is created. These seven means are mentioned in the vAkyakAra vAkyam which was written at the beginning of jigyAsa adhikaraNam of SrI bhAshyam (a treatise which explains in detail, vEdhavyAsar’s major work, brahma sUthram) “*thallabdhir vivEka vimOkAbhyAsa kriya kalyANAnavasAdhAnudhdharshEbhya*:” (devotion is taken to its completion through: (1) vivEkam (ability to know the distinction) which comes from purity of body, which in turn results from purity of food taken in, (2) vimOkam (liberation from worldly objects), (3) abhyAsam (practicing meditation), (4) kriya (deeds, which are followed to the extent possible, of *panchamahAyagyam* (as seen under the first *aindhu*, above), (5) kalyANa guNas (auspicious qualities such as truth, compassion, donation, not hurting others etc), (6) being without mental sorrows and (7) being without excessive happiness). Thus, it has been said that devotion results from observing the seven ordained activities of vivEkam etc along with the karmas which are ordained in SAsthras as *kriyA*. Since these are not possible without emperumAn’s mercy, these are mentioned in the same breath as emperumAn.
+
+**ARum** – the six qualities which nurture devotion and which by themselves are apt to be attained, namely *gyAnam* (knowledge), *balam* (strength), *aiSvaryam* (wealth), *vIryam* (valour), *Sakthi* (power) and *thEjas* (splendour).
+
+**ettumAy** – chAndhOgya upanishath 8-7-1 says “*ya AthmA apahathapApmA vijarO vimruthyur viSOkO vijigathsO’pipAsas* *sathyakAmas sathyasankalpas sOnvEshtavya*:” (That AthmA who is without any sins, without old age, without death, without sadness, without hunger, without thirst, without wasted desire and with ability to complete any task taken, is apt to be sought). These are the eight qualities which emperumAn, who showers his mercy on a jIvAthmA who is about to be liberated \[from samsAram and who is about to reach paramapadham\], grants to that jIvAthmA so that he becomes similar to emperumAn in these eight qualities. chAndhOgya upanishath 8-12-2 says “*Esha samprasAdhO’smAchcharIrAth samuththAya param* *jyOthir upasampadhya svEna rUpEnAbhinishpadhyathE*” (this jIvan, leaving from this (physical) form, attains the supremely splendorous SrIman nArAyaNan and attains his basic natural characteristics). Since these qualities are mercifully granted by emperumAn, these are mentioned in the same breath as emperumAn.
+
+**vERu vERu gyAnamAgi** – emperumAn had taken various incarnations such as budhdha et al, in which he had shown, to those who have not had a mind which is free from defects and who have not had the fortune of being blessed by emperumAn even when they were in their mothers’ wombs, *smrithis* (spiritual texts) which were against the vEdhams and which were wrongfully interpreting vEdhams.
+
+**meyyinOdu poyyumAy** – by showing himself to mumukshus (those who are desirous of attaining mOksham (SrI vaikuNtam) who were mentioned in the first part of this pAsuram, emperumAn acts in a truthful manner. At the same time, to those who desire lowly benefits, he grants them those benefits and stands aloof. Thus, he is untruthful to them \[in comparison with the mumukshus\]. The words *mey* (truth) and *poy* (lie) refer to the person who speaks them (emperumAn).
+
+**URodOsaiyAya aindhumAy** – The term *Uru* refers to the sense of touch and the term *Osai* refers to the sense of sound. Mentioning these two words would extend to the other three senses of form, taste and smell too. Thus, emperumAn remains as the five senses for those who have *paramabhakthi*, manifesting in all the sweet materials, for them. For *gyAnis* (wise people) who are *mahAthmAs* (great souls) he is all these materials. Has it not been said in bhagavath gIthA 7-19 “*vAsudhEvas sarvamithi samahAthmA*” (one who says that vAsudhEvan (emperumAn) is the sustaining, nourishing and enjoyable entity is a mahAthmA), in thiruvAimozhi 6-7-1 “*uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNanE*” (It is only krishNa who is the sustaining food, nourishing water and enjoyable betel leaves) and in thiruvAimozhi 5-1-8 “*sElEy kaNNiyarum perum selvamum nanmakkaLum mElAth thAy thandhaiyum iniyAvArE*” (hereafter, only emperumAn is the women with fish-like eyes, great opulence, children with auspicious qualities and eminent parents for me)?
+
+**Aya mAyanE** – one who has the amazing quality of incarnating in the clan of cowherd-people and becoming one amongst them! In other words, emperumAn does not merely confer benefit on his followers, standing in an exalted position, he also incarnates with his most divine, auspicious physical form amidst samsAris so that those who worship him can meditate on his auspicious, attainable form. For those who take refuge under him (looking up to him as the means), he redeems them from worldly pursuits and becomes dear to them. For those who engage with him with parabhakthi, just as it is mentioned in thiruvAimozhi 8-5-2 “*kANa vArAy enRenRu kaNNum vAyum thuvarndhu*” (I have been calling you, to come and manifest your divine form to me, for a very long time, with my eyes and mouth having dried up totally), he remains as the sweet materials which they wish for. Has he not said at the beginning of the fourth chapter of bhagavath gIthA that his incarnations are only for protecting the eminent people, and to establish righteousness? In the vyAkyAnam, periyavAchchAn piLLai has said that we should bring forward the lines *yAr ninaikka vallAr* (who is capable of thinking?) to this pAsuram and get the appropriate meaning (no one can think of his amazing activities).
+
+Next, we will take up the 3rd pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ००३ ऐन्दुम् ऐन्दुम् ऐन्दुम् आगि अल्लवऱ्‌ऱु उळायुमाय्
@@ -1041,6 +1338,74 @@ On *allavaṟṟuḷ āyum āy*: Periyavāccāṉ Piḷḷai divides the phrase 
 The five Upaniṣadic powers are those referred to in the formula beginning *parameṣṭhī pumān viśvo nivṛttiḥ sarva eva hi...* The Lord's divine auspicious body is described as constituted of these five powers.
 
 The elders also give an alternative syntactic arrangement of the verse: "becoming five, five, five; becoming five, five, three, and one; dwelling also in the others..." On their interpretation the first four groups of five are taken as previously indicated; the three are *prakṛti*, *mahān*, and *ahaṅkāra*; the one is mind. "Dwelling in the others" then means that He is also the indwelling controller of sentient beings, who differ from the insentient entities named before and after. The later three groups of five are the five non-material elements, the five powers, the five organs of knowledge, and the five organs of action; another five are the five objects beginning with sound; and the final five are the place of enjoyment, the instruments of enjoyment, the divine attendants in Vaikuṇṭha, the contemplative sages there, and the liberated souls. Among the eternal residents of Paramapada, those especially devoted to service are called *amaras*, while those whose state is characterized chiefly by enjoyment and contemplation are called *munis*. As before, *antaram*, literally the upper or intervening expanse, is understood as Paramapada.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the first pAsuram, AzhwAr said that emperumAn is the causative factor for the worlds. In the second pAsuram, he mentioned the means by which one can attain him. He says, in this pAsuram, that emperumAn manifested to him the way he was together with the leelA vibhUthi (materialistic realm) for which he was the cause, as mentioned in the first pAsuram and the way he was together with nithya vibhUthi (spiritualistic realm) which is the benefit for practicing the means, as mentioned in the second pAsuram. He says that he was able to see these because of the causeless mercy shown by emperumAn towards him and that there is none in the world who could see these on one’s own efforts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*aindhum* – the five elements, starting with ethereal layer (sky)  
+*aindhum* – the five gyAnEndhriyams (senses of knowledge)  
+*aindhumAgi* – becoming the five karmEndhriyams (senses of activity)  
+*aindhum* – the five thanmAthrAs (subtle elements)  
+*mUnRum* – prakruthi (primordial matter), mahath (causative factor, called as great) and ahankAram (causative factor of mahath, called as ego)  
+*onRum Agi* – becoming manas (mind)  
+*allavaRRuL AyumAy* – becoming the antharyAmi (in-dwelling soul) for the chEthanas (entities which are with knowledge), who are different from the earlier mentioned achEthanas (entities which are without knowledge)  
+*ninRa* – one who remained during deluge  
+*Adhi* – being the causative factor  
+*dhEvanE* – Oh one who acts casually!  
+*aindhum* – for the aprAkrutha panchaSakthis (five elements which are seen in nithya vibhUthi)  
+*aindhum* – for the five gyAnEndhriyams  
+*aindhumAgi* – being the controller for the five karmEndhriyams too  
+*andharaththu* – in paramapadham (SrI vaikuNtam)  
+*aNaindhu* – fitting well  
+*ninRu* – remaining  
+*aindhum* – the five enjoyments, starting with Sabdham (sound) etc  
+*aindhum Aya* – the five entities of bhOgasthAnam (place where something is enjoyed), bhOgOpakaraNam (the instrument utilised for enjoyment), those among nithyasUris who engage with emperumAn’s qualities and those who engage in serving him in SrI vaikuNtam, and mukthAthmAs  
+*ninnai* – you  
+*yAvar kANa vallarE* – who is capable enough to see you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the great one who remained during the time of deluge! You are the five great elements, starting with the ethereal layer. You are the five organs of knowledge and the five organs of activities. You are the five subtle elements (starting with sound), the three entities of primordial matter, mahath and ahankAram. You are the mind too \[thus describing the 24 achEthana entities\]. You are the in-dwelling soul of the chEthanas, who were not included in the earlier list of 24 entities. You are the controller of the five aprAkrutha Sakthis in paramapadham, the five organs of knowledge and activities, there. You fit well in paramapadham, remaining as the five enjoyments, starting with sound, the five entities of bhOgasthAnam, bhOgOpakaraNam, the two classifications of nithyasUris and finally, the mukthAthmAs. Who is capable of seeing you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**aindhum aindhum aindhumAgi** – being the five elements of ethereal layer, wind, fire, water and earth; the five gyAnEndhriyams (senses of knowledge) of skin, mouth, eyes, ears and nose; and, the five karmEndhriyams of speech, hands, legs and the two organs of excreta.
+
+**aindhum mUnRum** – the five subtle elements namely sound, touch, form, taste and smell, which are the causes for the five elements, as well as the three entities which are responsible for these five subtle elements, namely ahankAram (ego), mahAn (great) which is the cause for ahankAram and the very fine prakruthi (primordial matter) which is the cause for mahAn.  
+
+**onRumAgi** – Just as it has been said in SrI vishNu purANam SlOkam 6-7-28 “*mana Eva manushyANAm kAraNam bandha mOkshayO*: l *bandhAya vishayA sangi mukthyai nirvishayam mana*: ll” (It is the mind which is the cause for people’s bonding to, as well as liberation from, samsAram; the mind which engages with Sabdham and other worldly matters becomes the reason for bondage with samsAram while the mind which is detached from worldly pursuits is the reason for liberation) mind is the entity which is capable of binding the jIvan (chEthana or one with knowledge) to samsAram or liberating the jIvan from it. This entity of mind, along with the earlier mentioned 23 entities, together form the group of 24 entities which are achEthana, and within which emperumAn remains as the antharyAmi (indwelling soul), controlling them.
+
+**allavaRRuLAyumAy** – he also remains the antharyAmi of samsAri chEthanas, which are distinct from the 24 achEthana entities and which are bound with prakruthi.
+
+**allavaRRuL** – the opinion is that chEthanas are very much distinct from the achEthana entities mentioned earlier.
+
+**ninRa Adhi dhEvanE** – Oh one who is the causative entity of the universe, who remained together with the sthUla chEthanAchEthana entities (the chEthana and achEthana entities which are in gross manifestation, with names and physical forms) just as you had remained together with the sUkshma chEthanAchEthana entities (the chEthana and achEthana entities which are in subtle manifestation, without names and physical forms)!
+
+Thus, until now AzhwAr has described about how emperumAn, remaining as antharyAmi of leelA vibhUthi (materialistic realm, comprising the 24 achEthana entities and one chEthana entity), manifested himself to him. In the next half of the pAsuram, AzhwAr describes how emperumAn manifested himself to him, being together with nithya vibhUthi (spiritual realm), along with divine, auspicious form.
+
+**aindhum aindhum aindhumAgi** –  pAncharAthram SlOkam “*paramEshti pumAn viSvO nivruththis sarva Eva hi*: \| *paramEshti smrutha*:*SabdhE sparSE thu purusha*: *smrutha*: ll *viSvAthmA thEjasi prOkthO nivruththyAthmA rasE smrutha*: \| *sarvAthmA kathithOgandhE vishayE purushs smrutha*: ll” (the five upanishaths are: paramEshti, pumAn, viSvan, nivruththi, sarvan. Of these, paramEshti has the subtle element of sound, pumAn has touch, viSvan has form, nivruththi has taste, sarvan has smell and purushan has matter). Unlike prakruthi (primordial matter) which has a mixture of sathva (purely good or noble qualities), rajas (qualities of passion and anger) and thamas (qualities of ignorance, laziness etc), the aprAkrutha realm of nithyavibhUthi is full of sathva guNa alone. emperumAn has divine, auspicious form which is composed of the five Sakthis \[five upanishaths\], containing five gyAnEndhriyams, five karmEndhriyams, controlling them fully.
+
+Next, the pAsuram says that he has nithya vibhUthi.
+
+**andharaththu aNanindhu ninRu aindhum aindhum** – the five entities which are to be enjoyed, namely Sabdha, sparSa, rUpa, rasa and gandha (sound, touch, form taste and smell), (1) the place for enjoyment where these five entities are enjoyed, (2) the implements with which these are enjoyed, such as umbrella, chowry (fly-flapper), (3 , 4) nithyasUris who are completely engaged in carrying out kainkaryams to emperumAn and who are fully engaged in enjoying his auspicious qualities, just as it has been mentioned by nammAzhwAr in thiruvAimozhi 10-9-9 *vaigundhaththu amararum munivaram* and (5) mukthAthmAs. These five form the next set of five entities
+
+**andaraththu aNanindhu ninRu** – fitting well in paramapadham which is praised as *paramavyOmam* and *paramAkASam* (supreme ethereal layer) in vEdhas. Thus, it has been mentioned that he is together with nithya vibhUthi.
+
+**Aya ninnai** – you, who are together with the two vibhUthis (leelA and nithya vibhUthis)
+
+**yAvar kANa vallarE** – who can see you, with their efforts? Could celestial entities see you just because they have superior knowledge to people on earth? Could entities such as brahmA et al, who have superior knowledge to such celestial entities with both karmabhAvana (engaging with regular tasks) and brahmabhAvana (engaging with emperumAn) see you? Or could sanaka, sanantha, sanAthana and sanathkumAra \[sons of brahmA\] who are totally engaged only with brahma bhAvana, see you?
+
+We will next consider the 4th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 ### ००४ मून्ऱुमुप्पदाऱिनोडु ऒरैन्दुमैन्दु
@@ -1280,6 +1645,66 @@ The five special letters are counted in the traditional grammatical discussions 
 
 If it is asked why the twelve-syllabled mantra is not stated according to its ordinary word divisions but as four groups of three, one may say that the Āḻvār intentionally veils the mantra. All contextually suitable interpretations should be carefully considered.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In line with the etymology “*vEdhayithIthi vEdha*:” vEdhams explain all the meanings which are to be known. emperumAn had manifested both the vEdhams and the manthra rahasyams (esoteric meanings of manthrams or hymns). AzhwAr says in this pAsuram “Instead of allowing me to carry out devotion, by knowing about you in line with those vEdhams and manthra rahasyams, you had come into my mind on your own. What a great quality is this deed!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mUnRu muppadhu* – thirty-three compound letters (vowel consonant)  
+*ARinOdu Or aindhum aindhum* – sixteen vowels  
+*aindhumAy* – five letters starting with the letter La  
+*mUnRu mUrthiyAgi* – being mentioned by the three vEdhams of rig, yajur and sAmam  
+*mUnRu mUnRu mUnRu mUnRumAy* – being the meaning of dhwAdhaSAksharam, which is composed of four times three, viz. twelve letters  
+*mUnRu* – in praNavam which has three letters  
+*thOnRu sOdhiyAy* – shining resplendently  
+(or)  
+*mUnRu* – in the three vEdhams  
+*thOnRu* – shining  
+*sOdhiyAy* – being spoken of by the resplendent letter of praNavam  
+*thuLakkam* – perturbation  
+*il* – without  
+*viLakkamAy* – being the meaning of akAram (the syllable, a) which shines  
+*em* – to us  
+*IsanE* – Oh one who is the absolute controller, my lord!  
+*EnRu* – considering (as your deed)  
+*en AviyuL* – my mind  
+*pugundhadhu* – entering, and manifesting yourself in a radiant manner  
+*en kolO* – What sort of simplicity is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn manifests himself as the fifty-four alphabets \[in the dhEvanAgari script\], composed of thirty-three letters of vowel-consonants, sixteen letters of vowels, and the five special letters starting with *La*. You are mentioned by the three vEdhams of rig, yajur and sAmam, and you are the meaning of dhwAdhaSAksharam, which has twelve letters. You are shining resplendently in praNavam, which has three letters (Alternatively, you are shining resplendently in the letter of praNavam which is spoken of by the three vEdhams). You are the meaning of the syllable ‘*a*’ which shines without any perturbation. Oh my lord, who is the absolute controller to us! You entered my mind, considering it as your deed, and manifested yourself in a radiant manner. What sort of simplicity is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mUnRU muppadhARinOdu Or aindhum aindhum aindhumAy** – being the controller of the fifty four letters which are the starting point for vEdhams. *mUnRu muppadhu* – thirty-three compound vowel-consonant letters of ka, kha, ga, gha, nga, ca, cha, ja, jha, gna, ta1, ta2, da3, da4, na, tha1,tha2, dha3, dha4, Na, pa1, pa2, ba3, bha4, ma, ya, ra, la va, Sa, sha, sa, ha (also called as 33 *hallu* letters in samaskrutham)
+
+**ARinOdu Or aindhum aindhum** – the sixteen vowel letters of a, A, i, I, u, U, ru, rU, lu, lU, E, ai, O, au, am, aha, which are termed in samskrutham as *achchu* letters.
+
+**aindhumAy** – five letters which are not included in the above-mentioned classifications, namely La, ksha, jgna, :ka and :pa. Thus, these three classifications, together, sum up to 54 letters.
+
+**mUnRu mUrthiyAgi** – being manifested in rig vEdham, yajur vEdham and sAma vEdham. Based on their importance, vEdhams are classified as *thrayI* (three), leaving aside atharvaNa vEdham. The fifty-four letters which were mentioned at the beginning, would make sense only if they combine to form building blocks and become vEdham. Hence, AzhwAr is referring to this. Alternatively, we could consider that these refer to the three classifications of the letters as mentioned earlier, as *hallu, achchu* and five letters beginning with *La*. Then, we could construe this to mean the three classifications of letters and the vEdhams.
+
+**mUnRu mUnRu mUnRu mUnRumAy** – being spoken of by *dhwAdhaSa aksharams* (twelve syllables) as seen in *Om namO bhagavathE vAsudhEvAya*, which is the meaning of the vEdhams.
+
+**thOnRu sOdhi mUnRumAy** – the words are to be rearranged as *mUnRu thOnRum sOdhiyAy* – praNavam is a combination of the syllables *a, u* and *m*. Thus, emperumAn is spoken of by the splendorous praNavam (OnkAram). vEdham says *OnkArO bhagavAn vishNu*: (bhagavAn vishNu is revealed by OnkAram).
+
+**thuLakkamil viLakkamAy** – emperumAn is the cause for OmkAram which is the cause for all the vEdhams and he does not have a causative factor for himself. thaiththirIya upanishath nArAyaNavalli 10 says “*yath vEdhAdhau svara*: *prOktha*: *vEdhAnthE cha prathishtitha*: l *thasya prakruthi leenasya ya*: *para*: *sa mahEsvara*: ll” (sarvESvaran (lord of all) is the meaning of akAram (the syllable *‘a’* which is the causative factor for *OnkAram* which is recited at the beginning and end of vEdham). This is the authentic proof for this surmise. thiruvaLLuvar, who composed thirukkRaL, also said *agara mudhala ezhuththellAm Adhibhagavan mudhaRRE ulagu* (the syllable *a* is the causative factor for all the syllables just as bhagavAn is the causative factor for all the worlds). emperumAn himself said in bhagavath gIthA *akshArANAm akArO’smi* (among all the syllables I remain as the syllable ‘*a’*). Since he is the causative factor for all the rest and does not have a causative factor for himself, the syllable ‘*a’* is said to be without any perturbation.
+
+**EnRu ennAviyuL pugundhadhu enkolO** – Though you had created vEdhas, manthra rahasyams etc for me to know about you and to worship you, you entered my mind, taking it as your responsibility, and revealed yourself to me as you are, so that I did not go the way of knowing about you through vEdhams. What a great quality is this!
+
+**em IsanE** – the way which emperumAn revealed to AzhwAr is that emperumAn is the swAmy (one who is the lord or owner) and AzhwAr is the SEshan (servitor or possession). Alternatively, we can construe this to mean that emperumAn considered AzhwAr’s benefits and losses as his own (emperumAn’s) and revealed that relationship to AzhwAr.
+
+We will next take up the 5th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ००५ निन्ऱयङ्गुमॊन्ऱला उरुक्कडोऱमावियाय्
@@ -1507,6 +1932,69 @@ The phrase "standing mingled within" further teaches that the Lord remains besid
 
 On "O incomprehensible Primal One": grammatically this is the vocative of "the primal one." Calling Him the beginning or source establishes that He, not Brahmā, is the principal cause even of differentiated creation. Because the Lord is the Inner Controller everywhere, as another pāsuram says, "all that stands is the Tall Lord." For the wise, therefore, whatever entity is directly apprehended, the Lord stands as the principal reality in that very apprehension. There is also an interpretation that the word "Primal" suggests this semantic primacy: whatever word is spoken, the learned finally take Him to be its highest and principal referent.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the third pAsuram AzhwAr had asked as to who was capable of seeing emperumAn. emperumAn in his divine mind thought “In the previous pAsuram, you had said that vEdhams and manthra rahasyams have said clearly about the nature of emperumAn. When such is the case, how did you raise the doubt in the third pAsuram?” AzhwAr says in this pAsuram, as a response to emperumAn’s query “Since you are the indwelling soul for all and since you are the only causative factor for all the worlds, jIvAthmAs can only know your nature of being the sustaining entity in the gross form; however, since they cannot ascertain that ‘emperumAn is of this nature’ just as you had manifested yourself to me on your own, my query as to who can see you is apt”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ninRu* – being botanical life  
+*iyangum* – being animal life  
+*onRalA* – not of use to anyone or anything  
+Alternatively  
+*onRalA* – not being constant in any way *               *  
+*urukkaL dhORum* – in all the physical forms  
+*AviyAy* – being the AthmA  
+*onRi* – fitting well  
+*uL kalandhu ninRa* – mingling with them in such a way that it would appear that they \[you and the AthmA\] are identical  
+*ninna* – your  
+*thanmai* – basic nature  
+*innadhenRu* – \[it is\] like this  
+*enRum* – in all the three phases of time \[past, present and future\]  
+*yArkkum* – for any *gyAni* (wise person)  
+*eNNiRandha* – beyond one’s ability to think of  
+*AdhiyAy* – one who is prominent in both the seen and heard objects  
+(You)  
+*anRu* – during the time of deluge  
+*nin undhi vAy* – in your divine navel  
+*nAnmugan* – chathurmukhan (brahmA, who has four faces)  
+*payandha* – one who sired  
+*Adhi* – only causative factor for the universe  
+*dhEvan allaiyE* – Are you not the one who acts in a casual manner!
+
+We have to add “Who is capable of seeing you \[on his/her own\]?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You \[refers to emperumAn) are the indwelling soul in all the entities, whether they are stationary \[plant origin\] or moving \[animal origin (here, the term moving includes human entities too)\], even if they are not of any use to anyone (alternatively, even if they keep changing their form).  You fit well with them, mingling with them in such a way that it would appear that they are identical. You are beyond the thinking ability of even the wisest of people, whether they are in the past or present or future, who could say that this is your nature. You remain the prominent entity among both the entities which are seen and the entities which are heard. During the time of deluge, you sired the four-faced brahmA, from your divine navel. Are you not the only causative factor for the universe and aren’t you the one who acts in a casual manner!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ninRu iyangum onRalA urukkaL dhORum** – among all the four types of physical forms \[celestial, human, botanical and animal\], whether they are immobile, like the plant forms or mobile, like the animal forms and which are not of any use for uplifting human entities. The term *onRalA* refers to the inability of the form to be of any use for uplifting human entities. Alternatively, it could also be construed to refer to the changing nature of the physical forms.
+
+**AviyAy onRi uL kalandhu ninRa** – being the indwelling soul, who has pervaded all those physical forms, and fitting well inside them, not looking at the lowliness of such forms. Utilising his *aghatitha ghatanA* *sAmarthyam* (ability to bind together entities which cannot be bound at all), emperumAn enters these forms with his *vibhu* (all-pervading) form \[even if it is a worm, he has the ability to pervade it with his all-pervading form\]. Mingling with them fully, he makes it appear as if there is only one entity and not two.
+
+**ninna thanmai** – your basic nature. In other words, even though he pervades and mingles with them fully, their deficiencies do not affect him in any way. Also, though he is *vibhu* (without any boundary), he enters those forms which are limited, with his full form. In *brahmasUthram* (a treatise compiled by vEdhavyAsar), in the chapter *kruthsna prasakthyadhikaraNam*, did vyAsar not conclude “Though it is beyond our limited knowledge that empeurmAn has pervaded every entity, since *Sruthi* (vEdham) says so, we have to accept that”?
+
+**innadhu enRu** – to say that “emperumAn is like this”. Showing an allegory and saying that emperumAn is like this.
+
+**enRum yArkkum** – in all the three times of past, present and future, even for the most knowledgeable such as brahmA and rudhran.
+
+**eNNiRandha** – being beyond the realm of thoughts too. Did not vEdhams too proclaim loudly as in rig vEdham vishNu sUktham “*na thE vishNO jAyamAnO na jAtha*: *dhEva mahima*: *param anthamApa*” (Oh vishNu, the lord! No one who was born earlier or who is born now {or who will be born in future) will know the upper limit of your greatness) and as in thaiththirIya upanishath Anandhavalli 9-1 “*yathO vAchO nivarththanthE aprApya manasA saha*” (from which brahmam both the mind and the faculty of speech returned without succeeding in estimating (it))!
+
+**AdhiyAy** – Oh one who is the most prominent among all entities, whether seen or heard! You are the object behind any object which is seen and you are the meaning of any word which is uttered. nAnmugan thiruvandhAdhi 54 says “*niRkinRadhellAm nedumAl*” (all the objects which are present are (part of) thirumAl (emperumAn)); emperumAn is the substrate of all chEthanAchEthana entities (entities with and without knowledge) and is the most prominent entity and all chEthanAchEthana entities are his attributes and are the secondary entities. Similarly, when a word is uttered, just as it has been mentioned in jithanthE SlOkam 1-7 “*kAryANAm kAraNam pUrvam vachasAm vAchyamuththamam* l *yOgAnAm paramAm sidhdhim paramam thE param vidhu*: ll” (People know your most desirable and attainable nature as being the causative factor for all the effectual entities; you are the eminent meanings of words; you are the ultimate refuge beyond all (karma, gyAna and bhakthi) yOgams), you are the most prominent by being the meaning of the word uttered, as seen from all the authentic texts.
+
+**nin undhi vAy anRu nAnmugaRpayandha AdhidhEvan allaiyE** – could anyone know that you are the only causative factor for all the worlds? Just as it has been mentioned in thiruvAimozhi 4-10-1 “*onRUm dhEvum ulagum uyirum maRRum yAdhum illA anRu*” (at that time when there was no other world, life, celestial or any other entity) when all the entities starting with dhEva (celestial entity etc) in leelA vibhUthi had perished, did you not create brahmA in your divine navel and become the only causative factor for the universe?  When one recalls that brahmA, unlike the other chEthanas, had not spent time in the womb of a mother, one cannot say that that that divine lotus (emperumAn’s navel) is *prAkrutham* (belonging to samsAram).  When one recalls that emperumAn was the cause for the birth of brahmA who is a *badhdha jIvan* (an entity bound to samsAram), one cannot conclude that that divine lotus is *aprAkrutham* (not belonging to samsAram). Thus, when one recalls the amazing activities of emperumAn such as: despite pervading all the entities, their deficiencies do not affect emperumAn; despite being a *vibhu*, he pervades all the entities with his fulsome (vibhu) form; creating brahmA who is a prAkrutha entity from his divine navel which is part of his aprAkrutha divine form, could those who are under the control of karma, such as brahmA, rudhran et al, and who have limited knowledge, know that ‘emperumAn is of this nature’?
+
+Next, we will take up the 6th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ००६ नाहमेन्दुमेरुवॆऱ् पैनाहमेन्दुमण्णिनै
@@ -1703,6 +2191,80 @@ On *nāgam ēntum māgam*: it can mean "the heaven possessed of the great deligh
 The later *mā-kam* is *mahā-kham*, the great intermediate region, namely the sky. The following occurrences likewise can denote sky, while the final word in the phrase denotes water. Since the verse thus alludes to the five great elements, "five" sums them up; it may also include all physical products composed of the five. Some take "fire" as the Vaiśvānara fire in the stomach and "five winds" as the five vital breaths, though the reading "five winds" is not the one preferred by the commentator.
 
 *Ekam* can mean "the whole" or "alone." Some of the entities just named appear to support others. In reality You alone are the support. By Your power those other things act like auxiliary props supporting a temple tower and therefore receive the conventional designation "supports." "In You alone" excludes Brahmā, Rudra, and the others: they do not possess this independent sustaining power.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, it was mentioned that since emperumAn is the antharyAmi (in-dwelling soul) for all, he is the *AdhAram* (support; prop) for all. emperumAn asks AzhwAr “It is seen in the world that one substance supports another; when such is the case, how do you say that I alone am the prop for everything?” AzhwAr responds in this pAsuram “vEdhAnthams (end portions of vEdhas, also called as upanishaths) eminently say that you are the prop for all the materials and that this is firmly established only in you; none can see that you are supporting everything as the base, on one’s own efforts”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nAgam Endhum Aga* – Oh one who has the divine form which is supported by thiruvananthAzhwAn! (AdhiSEshan)  
+*nAgam* – svargam (heaven)  
+*Endhu* – support  
+*mEru* – known as mEru  
+*veRpai* – the mountain  
+*nAgam* – with the eight elephants in each direction  
+*Endhu*– supported by  
+(Alternatively)  
+*nAgam* – through thiruvananthAzhwAn  
+*Endhu* – supported by  
+*maNNinai* – earth too  
+*mAga* – paramapadham (SrI vaikuNtam)  
+*mAgam* – in the ethereal layer  
+*Endhu*– supported by  
+*vAr* – flowing  
+*punal* – river gangA, all these  
+*mAgam* – by the ethereal layer  
+*Endhu*– supported by  
+*mangul* – cloud too  
+*Or thI* – vaiSvAnarAgni (a type of fire which helps in digesting food)  
+*vAyu aindhum* – the five prANans (vital airs) which help in nourishing  
+*amaindhu* – fitting well in the form of protecting  
+*kAththu* – protecting them  
+*Egam* – only by one entity  
+*Endhi*– supported by  
+*ninRa* – being \[this way\]  
+*nIrmai* – quality  
+*ninkaNE*– only with you  
+*iyanRadhE* – is present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has the divine form lying on thiruvananthAzhwAn! Heaven is supported by the celestial mountain mEru. Earth is supported by eight elephants (Alternatively, earth is supported by thiruvananthAzhwAn in pAthALa lOkam, the nether world). The river gangA which is flowing in the ethereal layer is supported by paramapadham. Cloud is supported by the ethereal layer. All these supporting entities, as well as the vaiSvAnarAgni, along with the five vital airs are protected by only one entity. This quality \[of supporting everything\] is present only with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nAgam Endhu mEru veRpai** – the mountain which is known as mEru, which supports heaven. As seen in the vEdhavAkyam (context in vEdhams), ‘*svargO vai lOkO nAka*:’, the word *nAga* refers to heaven. SAsthras say that mEru mountain, with the help of the beam of rays on its peak, supports heaven.
+
+**nAgam Endhu maNNinai** – The word *nAga*: would refer to the serpent AdhiSEshan as well as to elephant. purANas say that earth is borne by AdhiSEshan, or alternatively, by eight elephants, in each direction. Thus, it could be construed that earth is supported either by the eight elephants or by AdhiSEshan, in pAthALam (nether world).
+
+**nAgam Edhu mAgam** – paramapadham which is also known as paramAkASam, which is full of happiness without any trace of sorrow.
+
+**mAgam** – svargam which could be considered as parmAkASam, since it is full of happiness without the sorrows seen in this world. Alternatively, since it is larger than the other four elements \[of wind, fire, water and earth\], this could be considered as *mahAgam* (large ethereal layer)
+
+**mAgam Endhu vAr punal** – the AkASa gangai (river gangA) which flows in that ethereal layer, supported by it. When *mAgam*, which is the thamizh form of *mahAkam* is occurring thrice here, the first instance refers to paramapadham, the second refers to heaven and the third, to the ethereal layer in earth. Alternatively, the first refers to paramapadham, and the latter two, to ethereal layer. For the first instance of *mAgam*, what is the meaning of *nAgam Endhu* qualifying it? Its meaning is that it refers to total happiness without any trace of sorrow. How is this arrived at? The word *kham* in samaskrutham refers to mirth. *akham* would refer to the opposite of happiness, which is sorrow; when a *na* is added to *akham* (to get *nAkham* in samaskrutham and *nAgam* in thamizh) this refers to happiness without any trace of sorrow. Since the word *Endhu* refers to ‘overflowing’, this phrase *nAgam Endhu mAgam* refers to paramapadham which is referred to in upanishath as *paramavyOman* (thaiththirIyam), full of happiness. Alternatively \[just as we have seen at the beginning of word-by-word meaning\], “*nAgamEndhumAga*” would be an expression to call or address someone, conveying the meaning “Oh one who is borne by thiruvananthAzhwAn!” The earlier *mAgam* refers to paramapadham and the next *mAgam* refers to heaven.
+
+**mAgamAgamEndhu vAr punal** – paramapadham and the flowing river of gangA which is borne by ethereal layer. Just like svargam, earth, ethereal layer etc were mentioned as being borne by one another with the grace of emperumAn, paramapadham is borne by emperumAn himself directly, without any intermediary entity.
+
+**mAgamEndhu mangul** – cloud which is borne by ethereal layer.
+
+**thIyOr vAyuvaindhamaindhu kAththu** – the word *Or* (unique) is to be added to both the earlier and later terms \[*0r thI* and *Or vAyu aindhum aindhum amaindhu kAththu*\]. emperumAn fits well in the pathos of protection and protects the unique vaiSvAnarAgni along with the five vital airs of *prANa, apAna, vyAna, udhAna* and *samAna*. bhagavath gIthA 15-14 says  
+“*aham vaiSvAnarO bhUthvA prANinAm dhEhamASritha*: l *prANApAna samAyuktha*: *pachAmyannam chathurvidham* ll”  
+(I am present inside the physical forms of all jIvAthmAs as vaiSvAnara agni (also called as jAtarAgni, for digesting food), being together with their vital airs such as prANa, apAna etc, and digest the four types of food which they eat). Thus, it is emperumAn himself who protects jAtarAgni and the five vital airs by being their antharyAmi. The text is also written as *Or vAyuvaindhumaindhu kARRu* \[*kARRu* or wind instead of *kAththu* or protection\] in which case the meaning would be – along with the five vital airs \[as seen just now\], there are also five kinds of wind as mentioned in “*nAkaScha kUrma*: *krukara*: *dhEvadhaththa*: *dhananjaya*:” (winds are classified as nAkan, kUrman, krukaran, dhEvadhaththan and dhananjayan), thus making ten different types in all. Just as it is seen in the authentic text “*mEghOdhayas sAgarasannivruththir vidhyuth vibhanga*: *spurithAni vAyO*: l *indhOr vibhAkhO gathamushNaraSamEr vishNOr vichithrA*: *prabhavanthi mAyA* ll” (cloud forms and disappears; wave from the ocean reaches the shore and returns; lightning manifests briefly and disappears; wind breezes through; moon waxes and wanes; sun moves. All these are due to the amazing activities of vishNu), all the entities which move about in the ethereal layer, which is not a prop for anything, do so with the *sankalpam* (thought) of emperumAn. Has it not been mentioned in bhagavath gIthA 9-6 “*yathAkASasthithO nithyam vAyus sarvathragOmahAn* l *thathA sarvANibhUthAni mathsthAnIthayupadhAraya* ll”  
+(Know that just as the expansive wind spreads in the ethereal layer (which is not a prop for anything), in the same way all the entities stand firmly in me)!
+
+**EgamEndhi ninRa nIrmai** – In the following references, vEdham says, with pride, that emperumAn alone supports entire world: (1) subAla upanishath “*dhAthA vidhAthA nArAyaNa*:” (it is only SrIman nArAyaNan who creates and supports every entity); (2) thaththirIya AraNyakam “*sa dhAthAra pruthivIm dhyAm uthEmAm*” (it is only that supreme being who supports all these lower and higher worlds); (3) “*Eka Eva sa idham bibharthi viSvam*” (he alone supports all the world); (4) thaiththirIya upanishath nArAyaNavalli “*viSvam bibharthi bhuvanasya nAbhi*:” (for the world, which is like a wheel, he alone bears (as the pot) through his divine navel)
+
+**nin kaNE iyanRadhE** – it is present only with your highness. The word *iyaRRal* (noun form of the verb *iyanRadhE*) would mean both conducting and nurturing. Here it is considered as conducting. In other words, this action of supporting every entity is firmly fitting with emperumAn. The verse *yAvar kAna vallarE* seen in the 3^(rd) pAsuram is to be brought here to get the meaning that just as I had seen your greatness of supporting all these entities, as revealed by you, could anyone else see these?
+
+We will next take up the 7th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -1945,6 +2507,60 @@ The Viṣṇu form is mentioned separately at the beginning because it is a dire
 
 "O cowherd, O wondrous one!" Let all the cosmic matters stand aside. Rudra is not even capable of adequately praising the single, apparently insignificant marvel of Your having become a cowherd. How then could he finish telling the wonder of Your true majesty? In the Kṛṣṇa incarnation, when You fought Bāṇāsura, what did the three eyes of the three-eyed Rudra and all his other equipment accomplish? It is enough merely to remember that defeat. Such is the intended force.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn tells AzhwAr “Once I have become accessible to people’s power of knowledge, if they are unable to measure my abilities, is it not because of deficiency in their knowledge? When those with full depth in knowledge know well about me, how apt is your statement ‘who can see?’” AzhwAr responds saying “Even rudhra, who is eminent due to his knowledge and power, is not capable of comprehending your highness’ simplicity of being born as one among the cowherd people and protecting them. He is not capable of praising you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*onRu* – being the most important form of vishNu  
+*iraNdu mUrthiyAy* – being the \[indwelling soul for the\] unimportant brahmA and rudhra forms  
+*uRakkamOdu* – being the controller for sleep which is without awareness and  
+*uNarchchiyAy* – for being awake, which is due to having knowledge  
+*onRiraNdu kAlamAgi* – being the controller for the three parts of time \[past, present and future\], which is full of sathva  
+(noble), rajas (passionate) and thamas (ignorant) qualities.  
+*vElai* – surrounded by ocean  
+*gyAlamAyinAy* – being the controller for earth  
+*onRiraNdu thIyumAgi* – being the controller for three types of fires, namely AhavanIya agni, gArhapathya agni and dhakshiNAgni  
+*AyanAya* – one who incarnated in the clan of cowherd people  
+*mAyanE* – Oh one who has amazing activities!  
+*onRiraNdu kaNNinAnum* – even mukkaNNan (one with three eyes, rudhra) who grants gyAnam (knowledge)  
+*unnai* – you  
+*Eththa* – to praise  
+*vallanE* – does he possess the ability?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the most important form of vishNu as well as the unimportant forms of brahmA and rudhra. You are the controller for both being asleep and being awake, which have the qualities of not having and having knowledge, respectively. You are the controller of the three parts of time, which are full of purely noble, passionate and ignorant qualities. You are the controller of earth, which is surrounded by ocean. You are the controller of the three types of fires. Oh one who incarnated in the clan of cattle grazers and who has amazing activities! Even rudhran, who grants knowledge to others, does not possess the ability to praise you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**onRiraNdu mUrthiyAy** – being the important divine form of vishNu and the unimportant forms of brahmA and rudhra. emperumAn entered the physical forms of brahmA and rudhra as the indwelling soul and carried out the functions of creation and destruction respectively as a result of which the forms of brahmA and rudhra are said to be unimportant. Since he took a form similar to the forms of brahmA and rudhra and granted whatever was prayed for by his followers, without making any distinction between lowly benefits and mOksham, the form of vishNu is considered as important.
+
+**uRakkamOdu uNarchchiyAy** – conducting the knowledge about these three forms. Just as it has been mentioned in mANdUkya kArikai “*anAdhi mAyayA supthO yadhA jIva*: *prabudhyathE*” (when jIvAthmA, who is sleeping due to the timeless illusion of samsAram, awakens), since those who do not have knowledge resemble those who sleep, the act of sleeping is considered as being ignorant, in this context. Ignorance is saying that all the three (brahmA, vishNu and rudhra) are controlled by the same paramAthmA, which is called thrimUrthi aikyavAdham (saying that all three merge into one) or that though they are in three different forms, all three are the same, which is called as thrimUrthi sAmyavAdham. Knowledge is knowing that vishNu, who is in the middle, between brahmA and rudhra, is the lord of all, protecting brahmA and rudhra and that the other two are protected by vishNu. It is emperumAn alone who controls both knowledge and ignorance.
+
+**onRiraNdu kAlamAgi** – he is the controller of the time when sathva (noble) quality, which is the reason for knowledge and when rajas (passion) and thamas (ignorance) which are the reasons for ignorance are in the forefront. Just as it has been said in the saying “*thrEthAyAm gyAnam uchyathE*” (it is said that during the time of thrEthA yugam, true knowledge is present), it is emperumAn who creates true knowledge about himself, during thrEthA yugam. Just as it has been said in SrI vishNu purANam 6-1-50 “*kalau jagathpathim vishNum sarvasrashtAramISvaram* l *nArchayishyanthi maithrEya*! *pAshaNdOpahathA janA*: ll” (Oh maithrEya! During the time of kali yugam, people who have been spoiled by disbelievers, will not worship vishNu, who created, controlled and who is the swAmy (lord) of all entities), it is emperumAn who creates ignorance about him during the time of kaliyugam.
+
+**vElai gyAlamAyinAy** – it is emperumAn alone who conducts the earth, which is surrounded by ocean. The opinion here is that emperumAn is the controller of bhAratha varsham (the country of bhAratham), which is also called as karma bhUmi (the place where one carries out all the ordained deeds), where those who have been showered with knowledge, as mentioned earlier, live. SrI vishNu purANam 2-3-7 says *“ayam thu navamas thEshAm dhVipa*: *sAgarasamvrutha*:” (this ninth dhvIpam (surrounded by oceans) of bhAratha varsham is also surrounded by ocean). In jambUdhvIpam which has nine divisions, bharatha varsham which is apt for carrying out one’s ordained deeds, is also surrounded by ocean.
+
+**onRiraNdu thIyumAgi** – emperumAn is the controller of the primary *agni* (ritualistic fire) of AvahanIyam and the secondary fires of gArhapathyam and dhakshiNAgni, which are necessary for carrying out *yagyam* (sacrificial rituals) and other deeds which are ordained to be carried out in the karma bhUmi, as mentioned earlier. SrI vishNu purANam 2-3-25 says “*karmANya sankalpitha thathphalAni sanyasya vishNau paramAthmarUpE* l *avApya thAm karma mahImananthE thasmin layam yE thvamalA*: *prayAnthi* ll” (A few pious souls reach this earth and carry out *yagyam* and other deeds without praying for any benefit. They proffer these to vishNu, who is the paramAthma svarUpi (one who is in the form of the greatest soul) and take refuge under him, who is endless). The opinion here is that it is emperumAn who conducts *yagyam* and other deeds which are to be carried out by those who desire mOksham and is the controller of the three ritualistic fires which are the ancillaries for these *yagyams*.
+
+**AyanAya mAyanE** – Oh kaNNa (krishNa) who incarnated as a cowherd with the divine and auspicious form which is beyond our five senses, and who is the epitome of amazing activities! Through this it is reiterated that it is emperumAn alone who is worshipped through the earlier mentioned *yagyams* and who incarnated as a cowherd. He has affirmed this in bhagavath gIthA 9-24 SlOkam “*aham hi sarvayagyAnAm bhOkthA cha prabhurEvacha* l *na thu mAmabhijAnanthi thaththvE nAthaS chyavanthi thE* ll” (I am the enjoyer of all the yagyams; I shower all the benefits of such yagyams; those who are firmly engaged with other deities, do not know me truly; hence, they slip away from me). Did not authentic texts convey this as in dhAnadharmam – vEdhyudhAharaNam “*sarvE vEdhAs sarva vEdhayA*: *saSAsthrA*: *sarvE yagyAs sarva ijyAScha  krushNa*: l *vidhu*: *krushNam brAhmaNAs thaththvathO yE thEshAm rAjan sarvayagyA*: *samApthA*: ll” (Oh king! It is only krishNa who is all the vEdhas, SAsthras, all the entities (which are known through those SAsthras), all the yagyas, and all the celestial entities who are worshipped through those yagyas For those brAhmaNas who truly know krishNa, all their yagyas come to completion) and in bhagavath gIthA SlOkam 4-8 “*parithrANAya sAdhUnAm vinASAya cha dhushkruthAm* l *dharma samsthApanArthAya sambhavAmi yugE yugE* ll” (I incarnate in every yugam in order to protect the good people, to annihilate the bad ones and to establish righteous path)?
+
+**onRiraNdu kaNNinAnum** – rudhra who has an important eye on his forehead, with which he has the power to burn his enemies, and two normal eyes like everyone else, which are used only for seeing others. mAthsya purANam 67-41 says  
+“*ArOgyam bhAskarAdhichchEth dhanamichchEth huthAsanAth* l *ISvarAth gyAnam anvichchEth mOkshamichchEjjanArdhanAth* ll” (Let him (a chEthana) desire health from sUryan (sun); wealth from agni (deity for fire); knowledge from Sivan; mOksham from Sriman nArAyaNa). Just because he has excessive knowledge and excessive power since he has the third eye on his forehead, is rudhra capable of truly knowing you, who are conducting both the vibhUthis (leelA vibhUthi, or samsAram, and nithya vibhUthi, or SrI vaikuNtam) and worshiping you?
+
+**unnai Eththa vallanE** – through SaivAgamam (rules and regulations mentioned for worshipping rudhran) he is capable of worshipping himself. Is he capable of worshipping you? We could also consider this as saying, just as it has been said in nAnmugan thiruvandhAdhi 7 “*Ala nizhaRkIzh*” (under the shadow of a banyan tree), that he is capable of instructing others that emperumAn alone is the supreme entity, whenever he has excess of *sathva* (noble) qualities in him. But, is he capable of knowing you truly and worshipping you?
+
+We will next take up the 8th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ००८ आदियान वानवर्
@@ -2130,6 +2746,59 @@ Since creation has already been mentioned in the opening, the third line natural
 Even if all the celestial beings are included, no difficulty follows. "You have declared their ending time": You have fixed their lifespans by statements such as "those who know the day of Brahmā understand it as lasting a thousand yugas" and "all worlds up to Brahmā's are subject to return, O Arjuna; but having reached Me, O son of Kuntī, there is no rebirth." Because You have made a common law for all celestial beings rather than letting each act however he pleases, none can escape that limit.
 
 Alternatively, instead of taking "O beginning of time" as a vocative, one may divide it as "the time that has become the beginning" and read the phrase as "You who are primordial Time." Parāśara too declares Bhagavān, the inner ruler of time, to be "beginningless Time."
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that Sivan, who has three eyes, is not capable of knowing you and worshipping you. In this pAsuram he says “Is it only Sivan who is not capable of knowing or worshipping you? All the entities in both leelA vibhUthi (samsAram) and nithya vibhUthi (SrI vaikuNtam) are under your control for their existence, sustenance as well as their activities. Time, which conducts prAkrutha lOkam (world which was created from primordial matter) both during its causal and effectual states \[viz. when the world is fully destroyed by deluge and when the world is fully recreated\] also is under your control. No one, either in samsAram or in paramapadham is capable of knowing about such an entity as you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*AdhiyAna* – those who are involved in creating the world etc  
+*vAnavarkkum* – for deities such as brahmA et al  
+*aNdamAya* – leelA vibhUthi (materialistic realm) which is the meaning for the word *aNdam* (oval shaped universe)  
+*appuRaththu* – those who have mercifully taken residence in paramapadham which is beyond \[leelA vibhUthi\]  
+*AdhiyAna* – those who are responsible for the creation of worlds  
+*vAnavarkkum* – for nithyasUris  
+*AdhiyAna* – one who is the controller  
+*Adhi* – the prime entity  
+*nI* – you \[are the one\]  
+*AdhiyAna* – being the creator of worlds  
+*vAna*– for the upper worlds  
+*vANar* – brahmA et al, who are the head  
+*andha kALam* – \[their\] end time  
+*nI uraiththi* – you mercifully determined  
+*AdhiyAna kAlam* – controller of the period of deluge  
+*ninnai* – you  
+*yAvar kANa vallarE* – who is capable of seeing?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the controller and prime entity for deities such as brahmA et al who are involved in the creation of worlds in leelA vibhUthi as well as for nithyasUris, who are responsible for creation of the worlds and who have mercifully taken residence in paramapadham, which is beyond the leelA vibhUthi. You determine the end time for brahmA et al who are the heads and creators of upper worlds. You are controller of the period of deluge. Who is capable of seeing you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**AdhiyAna vAnavarkkum** – for celestial entities who are involved in creation, protection and destruction of worlds. brahmA, the ten prajApathis (procreators), seven rishis (sages) and the twelve Adhithyas (suns) are engaged in the creation of worlds; indhra (head of celestial entities) and fourteen manus are engaged in the protection of the created worlds; rudhra, agni and yaman are engaged in destruction of the worlds. These have been described well in SrI vishNu purANam 1-22. In order to denote their activities of creation, protection and destruction, these celestial entities are called as *Adhi* (starting with).
+
+**aNdamAna appuRaththu AdhiyAna vAnavarkkum** – for nithyasUris who are residents of paramapadham which is located beyond the prAkrutha lOkam (world created from primordial entity) and who are the causative factor for creation of worlds. It is pertinent to note here that in the SrI vishNu purANam (1-22) cited earlier, in the latter half of asthrabhUshaNAdhyAyam, it has been said that SrI kausthubam \[a pendant worn by emperumAn\] is representative of jIvAthmAs and that SrIvathsam \[a divine mole on the chest of emperumAn\] is representative of prakruthi and starting with these, causative feature was mentioned, in a way, for nithyasUris. Alternatively, just as it has been mentioned in the SlOkam in purusha sUktham “*thEha nAkam mahimAnas sachanthE yathra pUrvE sAdhyAs santhi dhEvA*:” (in which paramapadham the sAdhyAs, who have been present since time immemorial, are residing, they make that paramapadham great) and in yajur-achchidhram “*yathrarshaya*: *prathamajA yE purANA*:” (in which paramapadham nithyasUris, who have been present since time immemorial, who are old and new and who are capable of seeing everything, reside), we can consider that nithyasUris, who have been mentioned as existing since time immemorial, are termed as *AdhiyAna vAnavar*.
+
+**AdhiyAna Adhi nI** – you are the prime and causative entity responsible for the existence etc of entities who are important and who are residing in both the vibhUthis.
+
+The second half of the pAsuram states that the entity of time, which conducts the leelA vibhUthi, is under your control.
+
+**AdhiyAna vAnavANar andha kALam nI uraiththi** – you are the one who determines the end time for the positions of celestial entities such as brahmA et al who are engaged in the activities of creation etc of the worlds and who are the heads of upper worlds such as *sathyalOkam* (brahmA’s world) etc. bhagavath gIthA 8-17 says “*sahasra yuga paryanthamahar yadh brahmaNO vidhu*: *l* *rAthrim yugasahasrAnthAm thE’hOrAthra vidhO janA*: ll” (the wise people, who know about day and night, know that brahmA’s daytime has a spread of 1000 chathur yugams \[one chathur yugam is 4.32 million earth years\] and that brahmA’s night time has a spread of 1000 chathur yugams). Since emperumAn has said this in bhagavath gIthA, AzhwAr says that emperumAn has determined their end-time.
+
+**AdhiyAna kAlam ninnai** – you are like the embers of a charcoal. In other words, when a charcoal is in the effectual state (burning fully), it is like *jwAlAgni* (effulgent fire) and when it is in the causal state (not burning) it is like coal whose fire has been put out. In a similar way, emperumAn has controlled both chEthana and achEthana entities within himself. chAndhOgya upanishath 6-2-1 says “*sadhEva sOmya idhamagra AsIth EkamEva adhvithIyam*” (Oh child! brahmam, which is also called as sath \[that which exists\] (which is now seen with names and forms for all entities) was only one (since it was without names and forms for entities) during the time of deluge (and since it was without an identical entity) it was without a second entity). Just as it has been seen in this, you are the one who conducts the period of deluge which is the starting time of everything.
+
+**yAvar kANa vallar** – who can estimate you and know about you when the existence of every entity in both the vibhUthis is under your control?
+
+Next, we will take up the 9th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -2331,6 +3000,67 @@ In this connection one should contemplate Yamunācārya's teaching to the effect
 The introductory explanation given by earlier teachers may also be accepted: because the Lord is worshiped both by persons such as Rudra who desire other fruits and by *paramaikāntins* who desire the Lord alone, the verse intends to establish Him as the Supreme Deity.
 
 If "established excellence" is taken as qualifying the Veda, the phrase teaches the superiority of the Veda as something stable and permanent, unlike inference or sectarian Āgamas that can vary, and as free from human defects. "Learning" (*kēḷvi*) may mean inquiry (*jijñāsā*), including the Mīmāṃsā beginning with "the desire to know dharma"; more generally it may mean what has been heard and thus the disciplines that must be received through tradition. "Governed by reason": Mīmāṃsā is famously structured by reasoning, and the separate emphasis on *nīti* may also indicate the assistance of a purified Nyāya discipline. It is equally fitting to understand "learning according to rule" as hearing and the other spiritual disciplines performed in the manner taught by the Veda. When the Vedas are properly studied and investigated by the principles taught by Vyāsa and the other sages, it becomes certain beyond doubt that Viṣṇu, the cosmic-form Lord, is the object worshiped in all sacrifices and that He alone is the Supreme Deity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “Sivan, who is the leader of those who desire other benefits \[instead of emperumAn himself\] since he has inestimable greatness as seen in the previous pAsurams, and *sAthvika gyAnis* (wise people who have noble qualities) who desire only you, take refuge only under you. Hence, you are the entity to be attained by everyone”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thAdhu* – stamens (pollens of flowers)  
+*ulAvu* – being in abundance  
+*konRai mAlai* – konRai flower (a kind of Indian laburnum; Indian trumpet flower)  
+*thunnu* – dense  
+*sem* – reddish  
+*sadai* – matted hair (one who has all these)  
+*sivan* – rudhran  
+*nIdhiyAl* – due to having been ordained in vEdhams (sacred texts)  
+*vaNangu* – fit to be worshipped  
+*pAdha* – Oh one who has divine feet!  
+*ninmalA* – Oh one who is without any fault!  
+*nilAya* – well grown  
+*sIr* – auspicious qualities such as humility  
+*vEdhavANar* – those who are best in following vEdhams and who are controllers of vEdhams  
+*gIdha* – having sAmagAnam (sung to a tune)  
+*vELvi* – rituals  
+*nIdhiyAna* – not slipping from the procedure laid out in vEdhams  
+*kELviyAr* – those who hear properly \[from their teachers\]  
+*vaNanguginRa* – worshipping  
+*nIrmai* – quality  
+*ninkaN ninRadhE* – is present only with you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is without any fault! Oh one who has divine feet which are fit to be worshipped! rudhran, who is wearing a garland of *konRai* flowers which have stamens in abundance, and who has dense, reddish matted hair, as well as those who are best in following vEdhams and who are controllers of vEdhams, singing sAmagAnam during rituals without slipping from the procedure laid out in vEdhams, who have heard the vEdhams properly, worship you. The quality of being worshipped like this is present only with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thAdhulAvu konRai mAlai thunnu senjadaich chivan** – rudhran who has konRai garland, the flowers of which are rich in stamens and who has reddish matted hair. Since he is wearing konRai garland, it is clear that Sivan is very much interested in enjoying the pleasures in this world. Since his matted hair is dense, it is clear that he has been carrying out penance for a long time and since it is reddish in colour, it is clear that he has been taking bath frequently. These make it clear that he has been carrying out penance in order to attain the enjoyments which he desired. Thus, to him, enjoying the pleasures of this world is the desired goal and that he had attained that only by carrying out penance towards emperumAn
+
+**nIdhiyAl  vaNangu pAdha** – vEdham says that those who desire wealth as the end benefit \[goal\] should worship your highness \[addressing emperumAn\] as one who is with opulence. Thus, one who has divine feet which are worshipped by that Sivan!
+
+**ninmalA** – Sivan desires other benefits in this world and when thamO guNam (quality of ignorance) stands out in him, he believes that he is ISvaran (one who controls everyone and everything). Due to this ego, he clashes with emperumAn too, on occasions. Without considering these faults in Sivan, looking only at this quality of Sivan that he has approached only him in order to get what he desires, emperumAn grants him that just as he grants the wishes of those who approach him without having desires in worldly pursuits. emperumAn is such a faultless entity. What is the wealth granted by emperumAn to Sivan? mahAbhAratham rAjadharmam “*mahAdhEvas sarvamEdhE mahAthmA hUthvAthmAnam dhEvadhEvO babhUva* l *sarvAn lOkAn vyApya vishtabhya kIrthyA virAjathE dhyuthimAn kruththivAsA*: ll” (Sivan, the great soul, offered himself in the sarvamEdha yAgam (a type of sacrificial ritual) and became *dhEva dhEva* (head of celestial entities). Granting such desires to Sivan who attained him with such wishes is representative of granting such desires to others too such as brahmA et al who approach him, for other benefits. Next, AzhwAr speaks about *sAthvikagyAnis* (wise people who are with noble quality) who take refuge under emperumAn, desiring only him.
+
+**nilAya sIr** – those who have auspicious qualities which keep growing. In other words, those who have Athma guNas (qualities of the AthmA) such as humility, sincerity etc as espoused in the thirteenth chapter of bhagavath gIthA as being important for practicing gyAna yOgam (path of knowledge) and qualities such as Samam (controlling one’s mind) and dhamam (controlling one’s senses) which are required for practicing devotion. When this word is meant as an adjective for *vEdhavANar* (those who are experts in vEdhams), as in *sIr vEdhavANar* this is the meaning to be considered. If, on the other hand, this word is taken as an adjective for vEdham itself as in *nilAya sIr vEdham*, then the meaning to be considered will be – qualities of vEdham such as its being eternal, its *apaurushEyam* (not written by anyone), its being without any deficiency, the greatness of vEdham due to these qualities; as a result of this, it could be said that it will refer to auspicious qualities of vEdham without any shortcoming.
+
+**vEdhavANar** – those who have seen the inner meanings of vEdhams such that one could say that they conduct the vEdhams.
+
+**gIdhavELvi** – those who are involved in yAgams (rituals) which follow the meanings of such vEdhams, and which have sAmagAnam (singing sAma vEhdam) as the predominant feature. In other words, not conducting that yAgam towards any specific benefit, along with the true meaning of AthmA such as ‘the benefit of this yAgam is not for me’, ‘This is not my karma’ and ‘I am not the one who is carrying out this karma’ (the three sacrifices which are to be made while observing a yAgam). It should be done with the knowledge that this is done as a worship of emperumAn. Those who carry out yAgams in this manner.
+
+**nIdhiyAna kELviyAr** – those who have the knowledge through hearing, from their teachers, of the inner meanings of vEdham and through that have the knowledge for carrying out karma yOgam, gyAna yOgam and bhakthi yOgam (the paths of deeds, knowledge and devotion, respectively). Who are such persons? muNdakOpanishadh 1-2-12 says “*parIkshya lOkAn karmachithAn brAhmaNO nirvEdhamAyAth*” (after analysing the benefits attained through karma repeatedly, brAhmaNas will become dejected), Becoming very sorrowful, they will attain an AchArya (teacher) who is a brahmagyAni (one who has knowledge of the supreme being, brahmam), and as said in bruhadhAraNyaka upanishadh 6-5-6 “*AthmA vA arE dhrashtavya*: *SrOthavya: manthavya*: *nidhidhyAsithavya*:” (AthmA (here the word AthmA refers to paramAthmA, the supreme being) is apt to be heard, to be thought of and to be meditated upon; it is apt to be seen), they are those who keep hearing and thinking about emperumAn.
+
+**nIdhiyAl vaNanguginRa nIrmai** – it is the quality of being the target of being meditated upon continuously, as mentioned in the bruhadhAraNyaka upanishadh SlOkam seen above.
+
+**nin kaN ninRadhE** – this is to be rearranged as *nin kaNE ninRadhu* – it is only with you. Through the long syllable used (*kaNE*) it is emphasized that there is none else to be attained by those who desire mOksham \[liberation from samsAram and reaching paramapadham\].
+
+We will take up next, the 10th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -2547,6 +3277,69 @@ In applying the illustration, the Āḻvār does not say "You become those that 
 
 The Upaniṣadic comparison says, "As flowing rivers enter the ocean...." When many rivers fall into the sea, the waters remain in reality distinct in origin yet become undifferentiated in appearance. Likewise the Lord is distinct and the individual souls are distinct. As the lower body of water supports the water above it, the Lord supports the souls. As the upper water, governed by wind, assumes many forms as waves, souls, governed by the Lord's resolve in accordance with their karma, receive many names and forms. Wave after wave rises; when the wind ceases, the sea becomes calm and wave-less. In the same way, when the Lord does not exercise the resolve for creation, the succession of births that had risen again and again ceases and the sentient beings remain withdrawn. Then, as the lower still sea alone visibly remains when the waves subside, at the great dissolution Nārāyaṇa alone remains in the condition in which He can be manifestly spoken of. This is the intended meaning.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that it is emperumAn who is apt to be attained by everyone and as a result of this, it is only he who is to be worshipped in order to reach mOksham (liberation from samsAram). Apart from this, as said in the pramANam (authentic text) atharvasikai “*kAraNanthu dhyEya*:” (only that entity, which is the causal factor, is to be meditated upon), whichever entity is the material causative factor for this world is apt to be attained. To prove that only that entity who is the material causal factor for the world is to be attained, AzhwAr cites an analogy, in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thannuLE*– within itself  
+*thiraiththu*– agitating  
+*ezhum* – rising  
+*tharanga* – having waves  
+*veN* – whitish  
+*thadam* – expansive  
+*kadal*– ocean  
+*thannuLE* – within itself  
+*thiraiththu* – agitating  
+*ezhundhu* – throwing out waves  
+*adanguginRa* – subsiding  
+*thanmai pOl* – like its nature  
+*ninnuLE*– within your basic nature  
+*piRandhu* – being born  
+*iRandhu*– dying  
+*niRpavaum* – stationary entities such as plant life etc  
+*thiribavum* – mobile entities (the worlds which have all these)  
+*ninnuLE* – within you  
+*adanguginRa* – subsiding  
+*nIrmai* – quality  
+*ninkaNE* – only with you  
+*ninRadhu* – is present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Waves which rise up from the expansive, whitish ocean, due to agitation, fall down and subside within that ocean. In the same way, all the immobile and mobile creations which appear and die within you, subside within you. This quality is present only with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thannuLE thiraiththezhum tharanga veN thadam kadal ……..** – In the first part of the pAsuram, AzhwAr cites the analogy of the ocean which has the quality of being the causative factor \[for waves\]. In the second part of the pAsuram, he cites the occurrence of the same quality in emperumAn. He refers to ocean by the term *thannuLE* and refers to emperumAn by the term *ninnuLE*. Just as the activities of the waves rising up in the ocean and subsiding back in the ocean are under the control of the ocean, the activities of all the *chEthanAchEthanas* (entities with knowledge and without knowledge), which are part of emperumAn’s physical form, appearing and disappearing within emperumAn, are under his control.
+
+**thiraiththezhum tharangam** – ocean, which is without waves initially, starts getting agitated once wind starts blowing over it. The waves rise up and spread everywhere. In a similar manner, due to the sankalpam \[vow or thought\] of emperumAn, during the time of creation, there is imbalance among the three qualities of *sathva* (noble), *rajas* (passion) and *thamas* (ignorance) in *prakruthi* (primordial matter) which is a small part of emperumAn’s divine form.
+
+**vEn thadam kadal** – expansive ocean has the waves which are moving and white colour (in the waves) which is stationary. This is an allegory for emperumAn’s physical form where *thiribavum* refers to the mobile creations \[entities such as celestial, human and animals/birds\] while *niRpavum* refers to the stationary creations \[such as plants, trees, mountains etc\].
+
+**thannuLE thiraiththezhundhu adanguginRa thanmai pOl** – similar to the quality of waves, which, being immobile when there is no wind, start agitating with each other and rise up in the ocean when wind passes over the ocean, fall back and subside within the ocean, when wind stops passing over it. Waves agitating with one another and rising in the ocean when wind blows is an example of the phenomenon of creation starting to happen due to the sankalpam of emperumAn. Similarly, the subsiding of waves back in the ocean once wind stops is an example of creation coming to an end once emperumAn’s sankalpam changes and the process of destruction sets in. This does not mean that it is referring to *sAnkya matham* (the philosophy of there being only two entities, *prakruthi*, the primordial matter and *purusha*, the AthmA). According to *sAnkya matham*, prakruthi undergoes changes and these changes get reflected in AthmA. Since changes take place only in the ocean, it could be construed that this is referring to *sAnkya matham*, but this is negated. In the previous pAsuram, it was mentioned that emperumAn is the one to be worshipped. This pAsuram says that since emperumAn is the material causative factor, he is to be worshipped. In other words, brahmam (emperumAn), which is together with chEthanAchEthana entities in their subtle forms (without names and physical forms), is the material causative factor for the worlds. brahmam, which is together with chEthanAchEthana entities in their gross forms (with differences in their names and physical forms) is the effectual form. This has been said in a distinguished manner in vEdhams. brahmasUthrakArar (vEdhavyAsar who wrote a treatise called as brahmasUthram which explains, among other things, that emperumAn is the causal factor for the worlds), explained this in brahma sUthram 2-1-35. “*na karmAvibhAgAdhithi chEdh na, anAdhithvAdh upapadhyathE chApupalabhyathE cha*” (If it is said that since there is nothing other than brahmam, before creation jIvAthmAs and their karmas are non-existent, then it is incorrect. (Since jIvAthmAs and their karmas are) timeless, even if they did not have a beginning, (since they are together with brahmam and cannot be separated from brahmam), the vEdhas’ context of inseparability is applicable. Their being without a beginning is seen in both *Sruthi* (vEdhams) and *smrithis* (texts which came about to explain the vEdhams)). When analysing chAndhOgya upanishadh, “*sadhEva agra AsIth”* (only *sath* (brahmam) was present at the beginning), it will be seen that only brahmam, referred to as *sath* here, was present during the time of deluge. This could be construed to say that jIvAthmAs were not there and hence, karmas were also not there. However, SvEthAsvathara upanishadh 1-9 says “*gyAgyau dhvAvajAvISanISau*” ((paramAthmA and jIvAthmA) were existing as omniscient and without knowledge, respectively. They existed as *ISvaran* (one who controls) and *anISvaran* (one who is without any control)).  Also, SvEthAsvathara upanishadh 6-13 says “*nithyO nithyAnAm chEthanas, EkO bahUnAm yO vidhAdhI kAmAn*” (For countless jIvAthmAs who are eternal, that emperumAn who is eternal and who grants all their wishes). From these pramANams (authentic texts), it is clear that jIvAthmAs and their flow of karmas are eternal and hence the earlier mentioned hypothesis that they were not present during deluge is incorrect.  Thus, the emphasis in *sadhEva* (*only* sath (brahmam or emperumAn) existed earlier) is acceptable since chEthana and achEthana entities existed \[together with brahmam\] without name and form in their subtle form.
+
+It is not AzhwAr alone who had cited a single material (ocean) as an example to prove that brahmam, existing together with chEthana and achEthana entities, is the materialistic causative factor for creation. In chAndhOgya upanishad 6-1-4, it is said *“yathA sOmyaikEna mruthpiNdEna sarvam mruNmayam vigyAtham syAth*” (Oh child! If one knows mud, materials such as pot, lid, plate etc (made from that mud) will all be known. \[In the same way, if brahmam is known, everything (made by and through it) will be known). Thus, upanishath too cited a single material (mud, in this case) as an example to prove this concept. parASara maharishi too, in SrI vishNu purANam 3-7-16 cited gold (as a single material) as an example for the same purpose. “*kataka makuta karNikAdhi bhEdhai*: *kanakam abhEdham apIshyathE yathaikam* l  
+*sura paSu manujAdhi kalpanAbhir harir akhilAbhir udhIryathE thathaika*: ll” ((In the effectual state) just as gold is considered as a single material even though armlet, crown, earrings etc made from it are considered as different materials, in the same way (in the effectual state), though celestial entities, humans, *thiryak* (animals and birds) are different, hari (emperumAn) is considered as one, who has all these entities together with him).
+
+Now, AzhwAr shows the similarities between the object of comparison \[ocean\] and the subject of comparison \[emperumAn\].
+
+**ninnuLE piRandhiRandhu niRpavum thiribavum** – all the stationary and moving entities which are located within your basic form, which are born from a subtle form and which die in the gross form.
+
+**ninnuLE adanguginRa nIrmai** – during the start of deluge, when all the entities which originated from *prakruthi* go back to it. Just as it has been said in subAlOpanishadh 2 “*thama*: *parE dhEva EkIbhavathi*” (primordial matter, called as *thamas*, subsides in paramAthmA), the greatness of subsiding within you, the paramAthmA. Just as waves which originate from ocean subside in the ocean, all the worlds \[the term world refers to all the entities which take birth in the world\] which generate from you during the time of creation, subside within you during the time of deluge.
+
+**ninkaN ninRadhE** – should be rearranged to read as *ninkaNE ninRadhu.* This is present only in you. AzhwAr emphasises through the long syllable (*ninkaNE ninRadhu*) that this feature of materialistic causative factor is not present in anyone else. AzhwAr proves, through an example in the tenth pAsuram, what he had said in the first pAsuram *pUnilAya* that emperumAn has the quality of being the materialistic causative factor for the worlds.
+
+Next, we will take up the 11th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०११ शॊल्लिनाऱ्ऱॊडर् च्चिनी
@@ -2740,6 +3533,64 @@ Again, "not expressed by words" can mean that even if all the Vedas and all livi
 
 "Could they speak?" Even if they formed innumerable sentences from an infinity of words, they could not finish describing all Your auspicious qualities. That is the force of the question.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+A query was raised regarding existence of causative factor for other deities such as rudhra, brahmA et al. SvEthASvathara upanishath 4 says “*yadhA thamas thanna dhivA na rAthrir na sanna chAsachchiva Eva kEvala*” (During that time when sthUla chidhachith which are existing and non-existing were not present, when distinction between day and night was not there and when only primordial matter, called as *thamas* and Sivan were existing) and thaiththirIya samhithai 4-2-8 says “*hiraNya garbhas samavarthathAgrE*” (only brahmA was present at the beginning). These were cited as proof for this query. AzhwAr says in this pAsuram that these deities were created by you; they do not have the capability to praise even a part of your greatness. When such is the case, where is the possibility for these deities to be attained \[by people\] as a refuge since they are the causative factors? The texts taken here as proof, as well as well as other texts where causative factor had been assigned to other deities such as indhra et al, are to be considered as speaking directly about you only or speaking about you as the indwelling soul for them or to praise about those deities. Thus, there is no deficiency to your being the causative factor.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sollinAl* – through vEdham  
+*thodarchchi* – developing an involvement (in the enduring benefit)  
+*nI* – you  
+*solappadum* – being spoken of by *Sruthi* (vEdham) and *smruthi* (texts which came to explain these vEdhams) as being appropriate to be attained  
+*poruLum* – as AthmA (indwelling soul) for celestial deities  
+*nI* – you  
+*sollinAl* – by vEdham  
+*solappadAdhu* – inestimable  
+*thOnRuginRa* – that which appears to be  
+*sOdhi* – supremely effulgent entity  
+*nI* – you  
+*sollinAl* – through the vEdham given by you  
+*padaikka* – in order to create the world  
+*nI* – you  
+*padaikka* – just as you created  
+*vandhu thOnRinAr* – (in your divine navel) brahmA et al who appeared  
+*sollinAl*– by one way or the other  
+*surunga*– even briefly  
+*nin* – your  
+*guNangaL* – auspicious qualities  
+*solla vallarE* – are they capable of speaking about?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Through vEdham, you are the entity in whom an involvement is developed, as the lasting benefit. You are the entity who is spoken of by Sruthis and smrithis as being appropriate to be attained, being the indwelling soul for celestial entities. You are the one who is spoken of by vEdhams as being an inestimable, supremely effulgent entity. Entities such as brahmA et al appeared from your divine navel just as you started creation, as spoken of by vEdhams. These entities are not capable of speaking even a little bit about your auspicious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sollinAl thodarchchi nI** – For those who desire the four ultimate benefits of beneficence, opulence, happiness and liberation, as espoused by vEdhams, you are the one who creates a relationship. The word *thodar* refers to relationship. Apart from samsAris (those who dwell in this materialistic realm) who think that it is only the pleasures enjoyed through the five senses of sound, touch, form, taste and smell which are the desired goal, even for those wise people who seek the causative factor as espoused by vEdhams and who attempt to attain it, you are the one who creates an interest in them. Since brahmA et al are not the natural procreators of jIvAthmAs, they are not capable of developing this interest in them.
+
+**solappadum poruLum nI** – you are the indwelling soul of various deities who are spoken of by Sruthi (vEdhams) and smuruthis, ithihAsams and purANams (which came about to explain the Sruthis) and who are desired to be attained by people for lowly benefits. You grant them their lowly desires through these deities. Examples of such texts are: manu smruthi 12-123 “*EnamEkE vadhanthyagnim manuma(maruthO’)nyE prajApathim* l *indhramEkE parE prANam aparE brahma SASvatham* ll” (Some of the branches in vEdhams say that agni (deity for fire) is this supreme entity; some others say that it is manu (maruththu); some others says that it is prajApathi (procreators); some others say that it is indhra (head of celestial enbtities); some others say that it is prANan (vital air); others say that it is the eternal brahmam). thaiththirIya AraNyakam – 3 “*chathur hOthArO yathra sampadham gachchanthi dhEvai*:” (Those who, through celestial entities, by carrying out yAgams (sacrificial fires), attain the desired benefits from paramAthmA (supreme entity) who is the indwelling soul for such celestial entities). dhaksha smruthi “*yE yajanthi pithrUn dhEvAn brAhmaNAn sahuthASanAn* l *sarvabhUthAntharAthmAnam vishNumEva yajanthi thE* ll” (Those who worship forefathers, celestial entities, brAhmaNas who nurture agni, worship vishNu who is the indwelling soul for all jIvAthmAs)
+
+**sollinAl solappadAdhu thOnRuginRa sOdhi nI** – you are the one who is spoken of by vEdhams as being inestimable splendour. thaiththirIya upanishath Anandhavalli 9-1 says “*yathO vAchO nivarthanthE aprApya manasA saha* l  
+*Anandham brahmaNO vidhwAn* l *na bibhEthi kuthaSchanEthi* l” (Word and mind which set out to estimate brahmam, returned without success. One who knows the extent of happiness of that brahmam, will not have fear towards anyone). kEna upanishath 2-3 “*yasyAmatham thasya matham matham yasya na vEdha sa*: l *avigyAtham vijAnathAm vigyAtham avijAnathAm* ll” (To one for whom brahmam is inestimable, it becomes known. To one for whom it is estimable, he has not known it. brahmam is known to the unknown and unknown to the known). thaiththirIya upanishath nArAyaNavalli 11 “*nArAyaNa param brahmathathvam nArAyaNa*: *para*: l *nArAyana parOjyOthirAthmA nArAyaNa*: *para*: ll” (nArAyaNan alone is the supreme brahmam; nArAyaNan alone is the supreme entity; nArAyaNan alone is the supreme effulgence; nArAyaNan alone is the supreme soul).
+
+From the above-mentioned pramANams (authentic texts) it has been clearly stated that your basic nature, your divine form, your divine auspicious qualities and your divine wealth have been mentioned as inestimable.
+
+**sollinAl padaikka** – Just as seen in SvEthASvathara upanishath 6-18 “*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l *tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham prapadhyE* ll” (I, desiring to attain mOksham (SrI vaikuNtam), surrender to that supreme entity, who initially created brahmA and who instructed him all the vEdhams), in order to create the word through the vEdham instructed by you, and just as it has been said in “*sa bhUrithi vyAharath*” (that brahmA said bhU:), it has been said that brahmA carried out the task of creation by reciting *vEdhaSabdhams* (verses from vEdhams).
+
+**nI padaikka vandhu thOnRinAr** – Just as you created, brahmA and other celestial entities appeared from your divine navel, as we had seen in the SvEthASvathara upanishath SlOkam mentioned above.
+
+**sollinAl surunga nin guNangaL solla vallarE** – It is not only that they cannot speak expansively about your auspicious qualities; they are not capable of even speaking briefly about one of your qualities. They cannot estimate the boundary of even one among your various qualities which show your superior nature, which establish your being the causative factor for the worlds and which shower mercy on your devotees etc.
+
+We will next take up the 11th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०१२ उलहुतन्नै नी
@@ -2908,6 +3759,62 @@ You are the creator of all the beings in the world; yet You Yourself are produce
 For "You are not one place," some give the philosophical interpretation: You cannot simply be called the cause, nor can You simply be called an effect. The first line stated two relations, and the second line gives two striking reversals of them. "You stand separately" is also explained as: You remain distinguished from the world by possessing an extraordinary, non-material divine auspicious form.
 
 In the fourth line the elders read "world" just as in the first three and understand "in the world." The case ending in "You" can be metrically inert, like the ending in the second line; or one may understand "because" in the earlier ending and here read "the wondrous strategy that exists in You." The elders also accept the syntax: "Who can inwardly comprehend You who possess this wondrous strategy?"
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr asks of emperumAn “Being the causative factor for the world, you create, protect and destroy, protecting the world. Apart from this, you incarnate in this world with your divine form and protect this world. Who is capable of thinking about these qualities?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ulagu thannai* – world  
+*nI* – you  
+*padaiththi* – created  
+*uL* – inside the stomach  
+*odukki vaiththi* – you hid it  
+*mINdu* – once again  
+*ulagu thannuLE* – in the world  
+*piRaththi* – you incarnated  
+*Oridaiththai allaiyAl* – you are not having a specific place \[as yours\]  
+*ulagu* – the universe  
+*ninnodu* – with you, the Sariri (indwelling AthmA)  
+*onRi* – hiding  
+*niRka*– as it remains  
+*vERu niRRi* – (with a distinguished divine form) you are remaining as a separate entity  
+*AdhalAl* – thus, since it is impossible to estimate  
+*ulagu*– in the world  
+*sUzhal uLLa* – having amazing qualities  
+*ninnai* – you  
+*yAvar* – who  
+*uLLa vallarE* – is capable of thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You had created the world \[during the time of creation\] and hid it within your form \[at the time of deluge\]. Subsequently \[after creating the world again\], you incarnated in the world. You do not have a specific place as yours. Even as the universe is hiding within you, with you being the indwelling soul, you are remaining as a separate entity. Thus, who in the world is capable of thinking about you, when you have such amazing qualities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ulagu thannai nI padaiththi** – with the primordial matter, which is an achEthana entity (that which does not have knowledge), as the implement, you created the world, initially on your own until the universe is created. Then, through brahmA, who was created by you and in whom you dwell as the soul, you created rest of the celestial deities and others.
+
+**uLLodukki vaiththi** – during the final deluge when all the worlds get destroyed as well as during *prAkrutha* deluge which takes place when brahmA’s day time is over, you keep all the worlds inside your stomach and protect them. Since you create all the chEthanAchEthanas (entities with and without knowledge) during creation and protect them by keeping them within your stomach, during deluge, upanishaths proclaim that you are the materialistic causative factor for the worlds, just as it has been mentioned in chAndhOgya upanishath 6-2-3 “*thadhaikshatha bahusyAm prAjAyEyEthi* l *thaththEjO’srujatha*” (that para brahmam (supreme entity) took a *sankalpam* (vow) – let me become manifold; let me be born; it created effulgence)
+
+**mINdu ulagu thannuL piRaththi** – hiding your eminent quality of being the single causative factor for the world, you incarnate in this world by becoming the son of one of your creations in this samsAram (materialistic realm). *mINdu* – reverting from the quality of eminence. The implied meaning is that emperumAn hides his quality of eminence and takes birth in the world created by him to show his quality of simplicity.  How strange is it that you choose one of the samsAri jIvAthmAs as your father and take a birth here! When you protect all the worlds during the time of deluge by keeping them in your stomach, you choose the stomach of one of the jIvAthmAs protected by you and incarnate as her son; how amazing is this! Has it not been mercifully mentioned in SrI vishNu purANam 5-2-21 “*prasIdha dhEvi sarvasya jagatha*: *Sam SubhE kuru* l *prIthyA thvam dhArayESAnam dhrutham yEnAkhilam jagath* \|\|” (\[celestial entities pray to dhEvaki pirAtti\] Oh the auspicious one! You should show mercy on us. You should shower all auspicious qualities on the world. You should bear with joy that emperumAn, through whom all the worlds are protected, in your stomach)!
+
+**Oridaththai allaiyAl** – Since it is impossible to determine that you are like this, it is not possible to know to which type you belong. In other worlds, since there is no shortcoming in your being the causative factor, you could not be classified as being an effectual entity. When you incarnate, since there is no shortcoming when you are together with celestial, human entities etc, you could not be classified as a causative factor. AzhwAr says that this is amazing indeed \[he is complete in all aspects, whether he creates the worlds or whether he is born in that world\].
+
+**ulagu ninnodu onRi niRka vERu niRRi** – This world is part of your divine, physical form and hence is together with you all the time, without separating from you. Despite that, with an *aprAkrutha* (not composed of primordial matter) divine form, you remain distinctly different from the created world which is together with you. The opinion here is that when the jIvAthmAs, during the time when they do not know you, ignore you, you sustain them through your *svarUpam* (basic nature) by being their indwelling soul, protecting them. When they learn about you and turn towards you favourably, you manifest your divine, auspicious form and protect them such that they could meditate on you. In either way, you are distinctly different from them.
+
+**AdhalAl** – thus, since you are inestimable in any manner
+
+**ulagu ninnai uLLa sUzhal yAvar uLLa vallarE** – the words are to be rearranged as “*sUzhal uLLa ninnai ulagil yAvar uLLa vallarE*” to get the correct meaning. Who in this world is capable of knowing you, when you are having such amazing qualities? *sUzhal* – ingenuity – having amazing qualities which cannot be estimated.
+
+We will next consider the 13th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -3130,6 +4037,59 @@ Once this is understood, one must also recognize that Your divine body, sacred n
 
 Some connect *yātum* with what follows and interpret: "Leaving everything else, they call You the beloved of Piṉṉai with the slender waist, the lover belonging to the cowherd community." The third line is also explained either with reference to all incarnations generally or specifically to the *vyūha* manifestations. The accusative ending in "You" can be merely metrical; it can also be understood as possessive, "Your...." Some supply an understood "unless" with the last line: "Unless one thinks through Your own gracious nature, who could otherwise think of You?"
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that there is none who had known the secrets about emperumAn’s incarnations. emperumAn asked AzhwAr “In that case, is there no one who knows this secret?” AzhwAr responds in this pAsuram saying “After you incarnated in the cowherd clan and manifested yourself, some people have seen your greatness. However, no one has seen this with his / her capability”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*innai enRu* – (you are) like this  
+*sollalAvadhu* – to be spoken of  
+*yAdhum illai* – there is nothing  
+*un piNakku uNarndha peRRiyOr* – the learned people who have known the debate between those who know and who do not know about matters relating to your incarnation, names and activities  
+*ittu* – delicate  
+*idai* – having waist  
+*pinnai* – for nappinnai, who is neeLA dhEvi’s incarnation  
+*kELvan enbar* – will say that you are dear \[to her\]  
+*pinnai* – even as you remain as an equal with others, during your incarnation  
+*Aya* – being distinct from them  
+*kOlamOdu* – with your divine form  
+*pErum* – your divine names  
+*Urum* – the distinct features of the places where you had incarnated  
+*Adhiyum* – the cause for your such divine form  
+(Having all these)  
+*ninnai* – you  
+*nIrmaiyAl* – with your quality of simplicity  
+*ninaikkil (alladhu)* – apart from knowing  
+*yAr* – who  
+*ninaikka vallavar* – is capable of knowing on his/her own?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+No one can say that you are like this. Learned people, who have known the debates between your followers and others who are not, regarding your incarnations, names and activities, will say that you are the consort of nappinnaip pirAtti. Even as you incarnate and appear to be equal to the others, you are distinct from the rest in terms of your divine form, divine names, divine places where you incarnate and the cause for such divine forms. Who is capable of thinking about you, other than when you show yourself out of your quality of simplicity?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**innai enRu sollalAvadhu yAdhum illai** – during the time of your incarnation, considering that your qualities such as knowledge, strength etc which will be always together with you, also considering that qualities which are specific to your incarnation such as *saulabhyam* (easy to approach), *sauSeelyam* (simplicity), *vAthsalyam* (treating shortcomings in others as good, like motherly forbearance) etc, if an attempt were made to estimate you, there is nothing by which can it be said that “You are like this”.
+
+**ittidaip pinnai kELvan enbar** – people will say that you are dear to nappinnaip pirAtti, who is an incarnation of neeLA dhEvi, who has a slender waist. The word *ittu* is a transformation of the word *ittaLam* which means slender. purusha sUktham uththarAnuvAkam says “*ajAyamAnO bahudhA vijAyathE thasya dhIrA*: *parijAnanthi yOnim*” (though (paramapurushan, the supreme entity) is without a birth, he incarnates in many ways. Only the learned people will know his incarnations). Thus, even the learned ones, who know the secrets of your incarnation, will say “You, who are together with nappinnaip pirAtti, are apt to be attained”, making a distinction between you and the rest.  We could also construe the meaning after rearranging the verse as “*yAdhumittu idaippinnai kELvan enbar*” – the learned people will leave aside all the praises which vEdhams say and will say that you, who incarnated as one among the cowherd people and who married nappinnaip pirAtti, are the apt divine form to take refuge under. The praises of vEdham are as in katOpanishath 2-4-12, 13, 17 “*angushta mAthra*: *purusha*:” (emperumAn remains as the indwelling soul with a divine auspicious form which is about the length of one’s thumb); as in muNdaka upanishath 2-1-4 “*agnir mUrthA chakshushi chandhrasUryau dhiSa*: *SrOthrE vAgvivruthAScha vEdhA* l *vAyu*: *prANO hrudhayam viSvamasya padhbhyAm pruthvI hyEsha sarvabhUthAntharAthmA* ll”  
+(for him (brahmam, emperumAn), dhEvalOkam, called as agni, is the head; chandhra (moon) and sUrya (sun) are the eyes; directions are the ears; vEdhas are the words; vAyu is the prANan (vital air); all the worlds are the heart; earth is the feet; he is SrIman nArAyaNan who is the indwelling soul of all). Negating all these which state that he has all the three worlds as his divine form which is fit to be attained, they will only consider the saying of SrI vishNu purANam 1-9-145 “*dhEvathvE dhEvadhEhEyam manushyathvE mAnushI* l *vishNOr dhEhAnurUpAm vai karOthyEshAthmanasthanum* ll” (When (bhagavAn) incarnates as a celestial entity, this pirAtti takes the form of a celestial entity; when he incarnates as a human, she too takes a human form; she takes a form which is apt for the divine form of vishNu). In this meaning, the term *idai* would refer to the clan of herd-people and should be considered as an adjective for either pinnai kELvan (consort of nappinnaip pirAtti) or for pinnai (nappinnaip pirAtti).
+
+**un piNakkuNarndha peRRiyOr** – the learned people who know the constant argument between those who are favourable to you and unfavourable to you. Your devotees would know, just as it has been said in thiruvAimozhi 1-3-4 “*pErum Or Ayiram piRapala udaiya emperumAn*” (emperumAn has many divine forms and thousands of names for those forms) that you have countless divine forms and divine names. Those who are not your devotees would say, just as it has been said in the same thiruvAimozhi pAsuram 1-3-4 “*pErum Or uruvamum uLadhillai*” (for those who are unfavourable to emperumAn, it will be difficult to understand that even at a gross level, that emperumAn has a divine form and a divine name) that he does not have a form or name. The learned people, who analyse this argument, will realise that “Based on the karmas, it is only you who grant knowledge or deny knowledge to people and it is only you who conducts this debate all the time”
+
+**pinnaiyAya kOlamOdu pErum Urum Adhiyum ninnai** – during your incarnations which come after your *para* (your form as *para vAsudhEvan* in SrI vaikuNtam) and *vyUha* (your form as *vibhava vAsudhEvan* in kshIrAbdhi or milky ocean) forms, you come in the form of celestial entity or human or animal or plant entity. In all these, you cohabit with the respective species, as an equal. However, even as you cohabit as an equal with them, you have distinct, divine, auspicious form, divine names which reflect on the divine qualities and activities of those auspicious forms, the divine abodes such as ayOdhdhi, mathurA etc which you choose to incarnate, the vyUha form which is the cause of such an incarnation. Here, the word *pinnai* (after or subsequently) refers to the time when you incarnate in this world. Alternatively, *pinnai* could also refer to the period which comes at the end of such an incarnation. In this case, it would refer to your divine forms such as *anirudhdha, SankarshaNa* et al, who are in milky ocean, the corresponding divine names which refer to the auspicious qualities and activities of those divine forms, the specific abode for those forms such as *AmOdham*, *pramOdham, mOdham* and *sammOdham*, the divine form of *para vAsudhEvan* in paramapadham, who is the cause for these vyUha forms.
+
+**nIrmaiyAl ninaikkil alladhu yAr ninaikka vallarE** – if you choose to reveal through your divine qualities of friendliness, simplicity etc, one may know about you. Who can comprehend you on his / her own effort? The term *alladhu* has to be added to the verse in order to get the appropriate meaning. When did emperumAn reveal about himself? bhagavath gIthA 4-5 says “*bahUnimE vyathIthAni janmAni thava chArjuna*” (Oh arjuna! For both you and me, several *janmas* (births) have taken place). Starting with this SlOkam, and until the 9^(th) SlOkam in the same chapter of bhagavath gIthA (viz. until 4-9) which says “*janma karma cha mE dhivyam Evam yO vEththi thathvatha*: l *thyakthvA dhEham punar janma naithi mAmEthi sO’rjuna* ll” (Oh arjuna! One who truly knows like this, my *aprAkrutha* (not relating to primordial matter) birth and activities, does not have another birth after relinquishing his body in that birth. He attains me), you have revealed the secrets of your incarnation to arjuna. Through that way, a person may know about you but not in any other way.
+
+We will next consider the 14th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०१४ तूय् मैयोहमायिनाय्
@@ -3305,6 +4265,64 @@ On "we cannot say what Your name is": here "name" is explained as including the 
 "Are You not the discus-wielder sung in the Sāmaveda?" Since the Chāndogya Upaniṣad's meditation on the Person within the sun speaks of the lotus-eyed Lord, and that very Lord is the wielder of the discus, the expression can be understood in that way. In addition, the earlier portion of Sāmavedic tradition itself may directly celebrate Him as the discus-bearer. Śrī Deśika, in the *Saccaritra-rakṣā*, cites a Sāmavedic Upaniṣadic passage meaning: "O Lord even of Brahmā and all beings! Your purifying discus is spread everywhere; You, the Lord of the worlds, surround the bodies of all devotees through it." Other passages may likewise be consulted.
 
 The verse may also recall the story that, when the nectar obtained from churning the ocean was being distributed to the gods, the disguised Siṃhikeya entered among them; the Lord severed his head with the discus, producing the being known as Rāhu.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr “How did you know the secrets about my incarnations?” AzhwAr says “While I cannot estimate your qualities of simplicity etc with which you had incarnated as a tortoise in order to help celestial entities who always desire other benefits only, I learnt that the divine beauty of that incarnation can be known only through vEdhas”
+
+*thUymai yOgamAyinAy thuzhAyalangal mAlaiyAy*!  
+*AmaiyAgi Azhkadal thuyinRa Adhi dhEva*! *nin*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thUymai* – purity (of samsAris)  
+*yOgamAyinAy* – Oh one who creates!  
+*thuyAzhalangal* – made with the petals of divine thuLasi  
+*mAlaiyAy* – Oh one who has the garland!  
+*AmaiyAgi* – in the form of tortoise  
+*Azh* – deep  
+*kadal* – in the ocean  
+*thuyinRa* – mercifully resting  
+*Adhi* – being the causative factor  
+*dhEva* – Oh, the lord!  
+*nin* – your highness’  
+*nAmadhEyam* – the auspicious qualities and activities revealed by your divine names  
+*innadhenna* – to say that they are like this  
+*vallam* – we do not have the capability  
+*allavAgilum* – despite that  
+*sAmavEdha* – in chAndhOgya upanishath  
+*gIdhanAya* – mercifully spoken of  
+*chakrapANi allaiyE* – are you not the one who is with the divine disc, residing in the solar galaxy!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who brings about purity in samsAris! Oh one who wears the garland made with petals of divine thuLasi! Oh the lord and the causative factor, who is mercifully resting as a tortoise in the deep ocean! We do not have the capability to say that you are like this, after knowing the auspicious qualities and activities, as revealed by your divine names. However, are you not the one who is mercifully spoken of in chAndhOgya upanishath and residing in the solar galaxy, with the divine disc!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thUymai yOgamAyinAy** – due to connection, since time immemorial, with the physical form which is achith (without knowledge), the samsAri jIvan (AthmA, the soul) has become impure. Oh one who is together with purity, who, through your mercy, removes the physical form and liberates the jIvan to be with nithyasUris and to enjoy you! This implies that emperumAn is the means for the samsAri to cross the ocean of samsAram and attain him. Not only does emperumAn remain pure, but he also brings in purity in others (samsAris) since he is the opposite of everything which is lowly. Next, AzhwAr says that emperumAn remains as the goal to be attained.
+
+**thuzhAy alangal mAlaiyAy** – Oh one who is decorated with the garland of divine thuLasi, as a symbol of supreme being! thuLasi garland has been mentioned as the symbol for the supreme entity in SAsthrams (sacred texts); it also distinguishes him from those who wear bones, ash etc and hence he is the one to be attained.
+
+**AmaiyAgi** – you had taken the form of a tortoise in order to churn the ocean to get nectar, for the sake of celestial entities, who desire only worldly pursuits and not you.
+
+**Azh kadal thuyinRa** – Oh one who mercifully took rest in the ocean such that the manthara mountain would not get immersed in the unfathomable ocean \[during the time of churning of ocean\]! Hasn’t parASara maharishi too mentioned in SrI vishNu purANam 1-9-99 “*kshIrOdhamadhyE bhagavAn kUrmarUpI svayam hari*: l *mantharAdhrEr adhishtAnam bhramathO’bhUn mahAmunE* ll” (bhagavAn hari (SrIman nArAyaNan), in the form of divine tortoise, was the support for manthara mountain which was rotating in the middle of milky ocean)!
+
+**Adhi dhEva** – Oh one who revealed that you alone are the causative factor for the world through this divine activity! The implied meaning is that unless he were the causative factor, emperumAn would not have had to transform himself as a tortoise, disregarding his greatness as well as disregarding the lowliness of the celestial entities who desired only worldly pursuits.
+
+**nin nAmadhEyam innadhenna vallam alla Agilum** – even though I do not have the capability to estimate your highness’ auspicious qualities and activities and say that “They are like this”, after seeing the way that your highness had transformed into a \[lowly\] tortoise. Since it is not apt to say that, for emperumAn, who has thousands of names, it is not possible to say that this is his name, we consider that here, the term *nAmadhEyam* would refer to his auspicious qualities and divine activities.
+
+**sAma vEdha gIdhanAya chakrapANi allaiyE** – I learnt that your divine form of tortoise, which you took on, disregarding your greatness, is the golden hued *aprAkrutha* (not belonging to this materialistic realm) divine form, from chAndhOgya upanishath, which forms part of sAma vEdham. chAndhOgya upanishath 1-6 and 1-7 say “*ya EshO’ntharAdhithyE hiraNmaya*: *purushO dhruSyathE hiraNyaSmaSrur* *hiraNya kESa ApraNakhAth sarva Eva suvarNa*: l *thasya yathA kapyAsam puNdarIkam EvamakshiNI* ll (This supreme entity who is seen amidst sUrya (solar galaxy) with a beautiful, golden hued form, has a beautiful, golden moustache and golden hair; he has two divine eyes which are like lotus, blossomed by sun). nArasimha purANam says “*dhyEyas sadhA savithru maNdala madhyavarththI nArAyaNas sarasijAsana sannivishta*: l *kEyUravAn makara kuNdalavAn kiritI hArI hiraNyamayavapur dhrutha Sankha chakra*: ll  
+(nArAyaNa, who is in the middle of solar galaxy, who is sitting on a lotus flower, who is wearing shoulder amulets, fish-like ear rings, crown and chain, who has a golden divine form, who has divine conch and disc, is apt to be meditated upon always), to bring out this understanding.
+
+We will next take up the 15th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -3539,6 +4557,83 @@ One might ask how the Lord famed for His dark form can be said to have a body re
 
 Some understand "Śārṅgapāṇi" as recalling the Rāma incarnation. It is equally possible to take it as the famous reclining Śārṅgapāṇi of Kuḍantai.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “You are known only through vEdhams. In order to shower your mercy on your followers, you, who are reclining in *kshIrAbdhi* (milky ocean), which is equivalent to your form in paramapadham, come down to this earth with a form desired by your followers. Is it possible for anyone to estimate your simplicity?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*angam ARum* – for the six auxiliaries \[of vEdham\] such as SIkshA etc  
+*vEdham nAngum* – and for the four vEdhams which are the main  
+*Agi ninRu* – being the controller  
+*avaRRuLE* – among the four vEdhams  
+*thanguginRa*– being the meanings  
+*thanmaiyAy* – Oh one who has the qualities  
+*thadam*– expansive  
+*kadal* – in the milky ocean  
+*paNa* – on the hoods  
+*thalai* – on top  
+*sem* – reddish  
+*ka*N – having divine eyes  
+*nAgaNai* – on the mattress of thiruvananthAzhwAn (AdhiSEshan)  
+*kidandha* – as one who is reclining  
+*malgu* – growing abundantly  
+*selvam* – having opulence  
+*sIrinAy* – having divine auspicious qualities  
+(During krutha yugam) \[first among the four epochs\]  
+*Sanga* – sankham (conch)  
+*vaNNam anna* – similar to its colour  
+*mEni* – having a divine form  
+(during thrEthA yugam) \[second among the four epochs\]  
+*sArngapANi* – as SrI rAma, who holds the divine bow, SArngam  
+*allaiyE* – did you not incarnate?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is the controller of the four vEdhams and their six auxiliaries and who remains as the meanings of those vEdhams! Oh one who has abundantly growing opulence and auspicious qualities, and who is reclining in the milky ocean, on the mattress of AdhiSEshan who has reddish, divine eyes on his hoods! You have a complexion like the white coloured divine conch (during krutha yugam). Did you not incarnate as SrI rAma (in thrEthA yugam) holding the divine bow, SrI Sarngam?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**angamARu vEdha nAngum Agi ninRu** – SikshA, vyAkaraNam, chandhas, niruktham, jyOthisham and kalpam are the six auxiliaries for the four vEdhams rig, yajur, sAma and atharvaNa. emperumAn remains as the one who revealed these to the world.
+
+**avaRRuLE thanguginRa thanmaiyAy** – Oh one who fits well with the great meanings of words given in the four vEdhams along with their six auxiliaries, making them to belong only to you! The verse *Agi ninRAvaRRuLE* could be considered as a single word, in which case the meaning would change to – remaining within the vEdhams which are authentic texts which do not have the deficiencies seen in other texts. What are the qualities of greatness enunciated in vEdhams?
+
+- Auspicious qualities enunciated by upanishaths
+
+thaiththirIya upanishath Anandhavalli 1-2 “*sathyam gyANam anantham brahma* l *yO vEdha nihitham guhAyAm* l *sO’SnuthE sarvAn kAmAn saha* l *brahmaNA vipaSchithEthi* ll” (brahmam (supreme entity) (being without transformation) is full of truthfulness and knowledge, and (being unbounded) is without an end. One who knows that such brahmam is inside the cave of one’s heart, enjoys all the auspicious qualities with that omniscient brahmam)
+
+muNdakOpanishath 1-1-10 “*yas sarvagyas sarvavith yasya gyAnamayam thapa*:” (that paramAthmA (supreme entity) who knows the svarUpam (basic nature) and svabhAvam (basic characteristics) of all entities and whose sankalpam (vow; thought) is full of knowledge …..)
+
+- Qualities of being the lord of both leelA vibhUthi (materialistic realm) and nithya vibhUthi (spriritualistic realm)
+
+thaiththirIya upanishath nArAyaNavalli 11 “*yachcha kinchith jagathyasmin dhruSyathE SrUyathEpivA* l *anthar bahiScha thath sarvam vyApya nArAyaNa*: *sthitha*: ll” (nArAyaNan pervades both on the inside and outside all the entities which are seen and heard in this world)
+
+- Qualities of togetherness with the divine form
+
+bruhadhAraNyaka upanishath “*thasya haithasya purushasya rUpam yathA mAhArajanam vAsa*:” (that divine form of supreme entity is like a golden dress)
+
+- Qualities of incarnations
+
+chAndhOgya upanishath 1-6 & 7 “*ya EshO’ntharAdhithyE hiraNmaya*: *purushO dhruSyathE hiraNyaSmaSrur*  
+*hiraNya kESa ApraNakhAth sarva Eva suvarNa*:l *thasya yathA kapyAsam puNdarIkam EvamakshiNI* ll” (This supreme entity who is seen amidst sUrya (solar galaxy) with a beautiful, golden hued form, has a beautiful, golden moustache and golden hair; he has two divine eyes which are like lotus, blossomed by sun)
+
+- Qualities of togetherness with nithya vibhUthi
+
+rig vEdham – vishNu sUktham “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya*: l *dhivIva chakshurAthatham* ll *thadh viprAsO vipanyavO jAgruvAmsas samindhathE vishNOr yath paramam padham* ll” (nithyasUris constantly keep looking at that superior abode of vishNu. That supreme abode is effulgent like sUriyan (sun) who reveals everything, who is in the sky, who is like the eyes of the world. In that paramapadham, greatly wise people, people who keep constantly worshipping, ever alert nithyasUris shine brightly)
+
+**thadam kadal paNaththalaich chengaNAgaNaikkidandha selva malgu sIrinAy** – oh one who revealed these qualities by resting in *thiruppARkadal* (milky ocean) instead of being merely a hearsay by being known through only in the vEdhams! The meaning here is that emperumAn is revealing his unlimited opulence and auspicious qualities by lying on the mattress of AdhiSEshan who has reddish eyes which are on top of his hoods. These hoods have expanded due to the touch of emperumAn and his eyes are reddish due to that intoxication. emperumAn is revealing those unlimited opulence and auspicious qualities to his followers, lying in the milky ocean.
+
+**sangavaNNam anna mEni sArngapANi allaiyE**– reclining in *thiruppARkadal* cannot be enjoyed by ordinary people, since it is almost like his supreme form in paramapadham. To ensure that even those people can enjoy him, emperumAn incarnated during krutha yugam (first among the four epochs of krutha, thrEthA, dhwApara and kali) with whitish complexion, as desired by people in that yugam. Subsequently, during thrEthA yugam, as desired by the people during that time, in order to annihilate cruel people such as rAvaNa et al, did he not incarnate in the kshathriya clan (clan of warriors) as SrI rAma, holding the divine bow, SrI SArngam? He transformed his natural dark, complexion to a whitish complexion during krutha yugam for the sake of his followers. During thrEthA yugam, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 120-11 “*abravIth thridhaSaSrEshtAn rAmO dharmabruthAm vara:* l *AthmAnam mAnusham manyE rAmam dhaSarathAjmajam* ll” (SrI rAma, who is more eminent than *dharmavAn* (those who follow righteous ways) told the great people among celestial entities “I consider myself as a human being and as rAma, the son of dhaSaratha”). Who would be able to estimate this simplicity of yours when you have shed your *parathvam* (being a supreme entity) and taken up the quality of being a human being?
+
+We will next consider the 16th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 ### ०१६ तलैक्कणत्तुकट् कुऴम्बु
 
@@ -3731,6 +4826,65 @@ Some take "appearing as light" to teach that in every incarnation the Lord appea
 On "by the verbal meaning and purport": a word has its directly established meaning, or an extended meaning reached by *lakṣaṇā*; that is its verbal meaning. Beyond this lies the intended import or implication. Even where the stated meaning is one, many consequences can be understood from it. If scripture says that the Lord is the cause of the world, it follows without explicit repetition that He is omniscient and omnipotent. If it says that serving Him is liberation, one understands also the abode in which Lord and servants dwell, their divine bodies, the enjoyable objects and instruments of enjoyment, blissful experience, and other details. The Vedas cannot state everything explicitly and therefore convey many matters by intended purport, just as the sacred Aṣṭākṣara implies service to Bhagavān's devotees, dependence, and forms of *kaiṅkarya*.
 
 "Unable to think" is a phonetic contraction of "unable to conceive." Some construe it adverbially, "because it cannot be conceived" or "without being able to conceive," and end the sentence with "the assemblies of sciences cannot conceive." More naturally it qualifies the mountain ranges: Your greatness is indicated as though by ranges that themselves cannot be mentally encompassed. "Your majesty" is the subject; "a majesty that makes known [only in such fashion]" is the predicate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr mentioned about how emperumAn incarnated as a celestial and human entity and protected the world. In this pAsuram he says that even though emperumAn incarnated in all the four classes of entities (celestial, human, animal and plant), such that everyone could enjoy him, his greatness of incarnation was such that even all the *pramANams* (authentic texts) could not estimate him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thalaikkaNam* – the superior celestial species  
+*thugaL* – the inferior plant species  
+*kuzhambu sAdhi* – the mixed species of humans and animals  
+(Among these)  
+*sOdhi* – with *aprAkrutha* (not made of anything from primordial matter) effulgent, divine form  
+*thORRamAy* – incarnating  
+*nilaikkaNangaL* – even botanical entities  
+*kANa vandhu* – came in order to be enjoyed (by them)  
+*niRRiyElum* – even if you remained  
+*nIdu* – eternal  
+*irum* – being huge  
+*kalai* – belonging to vEdhams and vEdhAnthams  
+*kaNangaL* – collection of  
+*sol poruL* – meanings of words  
+*karuththinAl* – through inner meanings  
+(You)  
+*ninaikkoNA*– will not know  
+(Hence)  
+*malaikkaNangaL pOl* – like a cluster of mountains  
+*uNarththum mAtchi* – (through narratives) greatness which is revealed  
+*ninRan mAtchiyE* – is only your greatness
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You incarnate with your *aprAkrutha*, divine, effulgent form in the superior species of celestials, in inferior species of plants as well as in the mixed species of humans and animals. Even though you came in order to be enjoyed by even plant entities \[which do not have the senses associated with such enjoyment\], the huge collection of vEdhams and vEdhAnthams, through their normal meanings and inner meanings, will not know you.  Through all these, the greatness, which is revealed like a huge cluster of mountains, is your greatness alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thalaikkaNath thugaL kuzhambu sAdhi** – Among the four types of species (forms of existence), celestial species is considered to be superior. The term *thugaL* refers to fault or dust; here, this refers to something inferior. Thus, the lowly plant species is referred to as *thugaL sAdhi*. Human and animal species, which are in between these two extremes, are referred to as *kuzhambu sAdhi*. Thus, there are four types of forms, namely celestial, human, animal and plant.
+
+**kuzhambu sAdhi** – those, who have virtuous karma in them, are born as celestial entities. Hence, this species is classified as superior species. Those with sinful karma in them are born as plant species. Hence, this species is referred to inferior species. Those with both virtuous and sinful karma in them are born as humans and animals \[animal species would include birds too\]. Thus, they are classified as *kuzhambu* sAdhi (mixed species). Animals have similar habits as humans in terms of eating, sleeping etc and are clubbed together with human species.
+
+**sOdhi thORRamAy** – incarnating with a splendorous form. Just as it has been mentioned in chAndhOgya upanishath 8-12-2 “*Esha samprasAdhO’smAchcharIrAth samuththAya param* *jyOthir upasampadhya svEna rUpEnAbhinishpadhyathE*” (the jIvan, leaving from this (physical) form, attains the supremely splendorous SrIman nArAyaNan and attains his basic natural characteristics), emperumAn incarnates in the just mentioned four species with his *aprAkrutha dhivyamangaLa vigraha svarUpam* (divine, auspicious, splendorous form which is not made of primordial matter). In the celestial species, he incarnated as vAmana et al; in the human species, he incarnated as SrI rAma, krishNa et al; in the animal species, he incarnated as mathsya (fish), kUrma (tortoise), varAha (wild boar) et al; among plant species, he incarnated as *kubjAmram* (short mango tree).
+
+**nilaikkaNangaL kANa vandhu niRRiyElum** – Even though you came to be enjoyed by celestial and human entities which have thinking power and hence could enjoy your presence, you were enjoyed by plant species too which do not have thinking power and are stationary. Have plant species enjoyed emperumAn? During his incarnations as SrI rAma and krishNa, it has been said in purANams that the wind which touched them (SrI rAma and krishNa) also touched plants in ayOdhyA and brindhAvan respectively. As soon as that breeze touched plants, they started flowering and bearing fruits, in unseasonal times, as mentioned by great sages such as vAlmIki and parASarar.
+
+In the latter part of the pAsuram, AzhwAr says that “Even though you lowered your greatness and incarnated in various species, *pramANams* such as vEdham and vEdhAntham could not estimate the greatness of your incarnations”.
+
+**nIdirum kalaikkaNangaL** – expansive vEdhams and vEdhAnthams which are eternal. The term *kalai* refers to vEdhams and their auxiliaries. vEdhams are eternal through their svarUpam (basic nature), since they have eternal *AnupUrvi* (sequence of words in their texts). Their auxiliaries are eternal through their *pravAham* (flow of text, as created during each period of brahmA). Thus, these are both eternal and expansive. SrI vishNu purANam 3-6-28 says “*angAni chathurO vEdhA*: *mImAmsA nyAya visthara*: l *purANam dharmaSAsthram cha vidhyA hyEthAs chathurdhaSa*: ll” (the six auxiliaries, four vEdhams, along with those which came to explain these, viz. mImAmsai, tharkka SAsthram, purANam and dharma SAsthram (smruthi) form fourteen vidhyAsthAnams (knowledge bases)). These vidhyAsthAnams are referred to here as *kalaikkaNangaL.*
+
+**soRporuL karuththinAl ninaikkoNA** – neither through *abhidhAnavruththi* (a word referring to its meaning) nor through *thAthparyavruththi* (the underlying opinion of a word or group of words) could the vEdhams and their auxiliaries even think of the greatness of even one of your incarnations.
+
+**malaikkaNangaLpOl uNarththum mAtchi ninRan mAtchiyE** – the activities and narratives of your incarnations are like a group of mountains; they cannot be split or cracked. They cannot be estimated either. The beauty or greatness of your auspicious qualities is yours alone.
+
+We will take up the 17th pAsuram of this prabandham, next.
+</details>
 </details>
 </details>
 
@@ -3948,6 +5102,67 @@ The verse can also be interpreted wholly within arcā practice. In a household o
 
 "Serpent body" specifies the bodily portion of Ādiśeṣa other than the hooded canopy. *Cayanam āy* means "becoming the couch"; *āy* is an absolutive form and may even bear a causative nuance, "making [it] into a couch." "Āga-mūrti" can be read through *yāga*, worship, hence "the form for ritual worship," the arcā-mūrti.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn controls nithya vibhUthi (spiritualistic realm) by remaining in paramapadham (SrI vaikuNtam) as para vAsudhEvan. He also conducts the leelA vibhUthi (samsAram or materialistic realm) by taking incarnations among the four species of celestial, human, animal and plant. SAsthrams are unable to estimate his greatness in these incarnations. On top of this, he also incarnates in archAvathAra form (idol form in various divine abodes) as the boundary of simplicity, and as desired by his followers. AzhwAr is wondering as to how he could speak about this quality, in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Adhi dhEvanE* – Oh the causative factor!  
+*Ega mUrthi* – having the form of para vAsudhEvan  
+*mUnRu mUrthi* – having the three forms of SankarshaNan et al  
+*nAlu mUrthi* – having the four forms of *pradhAnam* (achEthana or primordial entity, without knowledge), *purusha* (chEthana or entities with knowledge), *avyaktha* (derivative of pradhAnam) and *kAlam* (time)  
+*nanmai sEr* – together with the benefit of having abundance of mercy  
+*bOgamUrthi* – as an epitome of enjoyability  
+*puNNiyaththin mUrthi* – as the strength of the virtues of fortunate ones  
+*eNNil* – without a limit  
+*mUrthiyAy* – having forms of vibhavAvathAram (incarnations)  
+*nalam* – having the benefit (of SrIman nArAyaNan having happily taken residence in)  
+*kadal* – in thiruppARkadal (milky ocean)  
+*nAga* – thiruvananthAzhwAn (AdhiSEshan)’s  
+*mUrthi* – divine form  
+*sayanamAy* – having as mattress  
+*kidandhu* – reclining  
+*mEl* – further more  
+*AgamUrthiyAya vaNNam* – the quality of having incarnated as *archAvathAram* (divine forms in various abodes) as desired by followers  
+*enkol* – how amazing is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You have the form of para vAsudhEvan, the supreme entity in paramapadham. You have the three forms of SankarshaNan, pradhyumnan and anirudhdhan, in vyUham (thiruppARkadal, milky ocean). You have the four forms of *pradhAnam, purusham,* avyaktham and *kAlam.* You have countless forms of *vibhavAvathArams* (incarnations as SrI rAma, krishNa et al), together with abundance of mercy, as an epitome of enjoyability, and due to the strength of the virtues of your followers. You recline on the mattress of thiruvananthAzhwAn’s form, in thiruppARkadal, which has the benefit of your having happily taken residence in. On top of all these, you have the quality of having incarnated as *archAvathArams*, as desired by your followers. What an amazing quality is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Ega mUrthi** – Just as it has been said in the phrase *vAsudhEvOsi pUrNa*: (you remain complete with six qualities as para vAsudhEvan), you have the unparalleled form of para vAsudhEvan, complete with the six qualities of *gyAna* (knowledge), *bala* (power), *aiSwarya* (wealth), *vIrya* (valour), *Sakthi* (strength) and *thEjas* (radiance) having mercifully taken residence in paramapadham which is like a calm ocean, without waves, enjoyed by nithyasUris (permanent dwellers of SrI vaikuNtam) and mukthAthmAs (those who have been liberated from samsAram and have attained SrI vaikuNtam).
+
+**mUnRu mUrthi** – having three vyUha forms as SankarshaNan, pradhyumnan and anirudhdhan, taking two qualities each of the above-mentioned six qualities, and looking after the functions of destruction, creation and protection, respectively.
+
+**nAlu mUrthi** – since para vAsudhEvan exists only for others, adding this divine form to the just mentioned three forms, it says that emperumAn exists in four forms. Alternatively, it could be construed as having four forms of *thamas* or *mUlaprakruthi* (primordial matter) which assists during creation etc, *purushas* which indicate the entire gamut of jIvas, *avyaktham* which is created from *thamas* and *kAlam* (time).
+
+**nanmai sEr bOgamUrthi** – vibhavAvathArams (incarnations such as mathsya, kUrma, varAha et al), which have the benefit of abundance of mercy, and being enjoyable for samsAris. Abundance of mercy refers to emperumAn’s quality of being visible to samsAris too, though he takes incarnations with his *aprAkrutha* (not made from *prakruthi*) divine form, even as he comes in the species of celestial, human, animal and plant. Alternatively, this could be construed to mean that emperumAn has a form which is enjoyed by chEthanas after they reach paramapadham, after being liberated from samsAram, as well as one which is enjoyed by chEthanas in samsAram itself, during his time of incarnation.
+
+**puNNiyaththin mUrthi** – even this enjoyability in both samsAram and paramapadham will occur when the virtues of the concerned people get matured. Just as it has been mentioned in the bhagavath gIthA SlOkam 4-8 “*parithrANAya sAdhUnAm*“, his divine form is such that he is the end benefit for those who have paramabhakthi (inability to sustain oneself in separation from emperumAn), he is the refuge for those who surrender to him and he is the auspicious form for those who are devoted to him. Those who do not belong to any of these types of people are without any virtues, losing on the opportunity of his incarnation, just as emperumAn himself had said in bhagavath gIthA 9-11 “*avajAnanthi mAm mUd*A *mAnushIm thanumASritham* l *param bhAvamajAnanthO mama bhUtha mahESvaram* ll” (The foolish people insult me, not realising my greatness of being in human form, though I am supreme and above all the creatures which exist)
+
+**eNNil mUrthiyAy** – having countless divine forms in incarnations. Hasn’t *Sruthi* (vEdham) said that his incarnations are countless, as seen in purusha sUktham uththarAnuvAkam SlOkam “*ajAyamAnO bahudhA vijAyathE thasya dhIrA*: *parijAnanthi yOnim*” (though (paramapurushan, the supreme entity) is without a birth, he incarnates in many ways. Only the learned people will know his incarnations)! Hasn’t emperumAn himself spoken about his many births in bhagavath gIthA 4-5 “*bahUnimE vyathIthAni janmAni thava chArjuna*” (Oh arjuna! For both you and me, several *janmams* (births) have taken place)! Hasn’t nammAzhwAr too mercifully mentioned in thiruvAimozhi 3-10-1 “*sanmam palapala*” (you have had many births)!
+
+Next, the pAsuram speaks about his great quality of returning to thiruppARkadal with the hope that at least in future he should protect them when samsAris attain him, after samsAris did not attain him despite his many incarnations, though he should have actually given up on them and returned to paramapadham.
+
+**nAgamUrthi sayanamAy nalam kadal kidandhu** – the words should be rearranged as *nalam kadalilE nAgamUrthi sayanamAykkidandhu* – reclining on the divine form of thiruvanandhAzhwAn in the beneficial thiruppARkadal. Unlike the divine abodes such as ayOdhdhi, mathurA etc which disappear after existing for a while, since emperumAn joyously reclined on it until the final deluge, thiruppARkadal is termed as beneficial.
+
+**mEl AgamUrthi AyavaNNam enkol** – how to describe the quality of acceding to the request of your followers and pervading the idols of their choice, whether in gold or silver or stone material, with your *aprAkrutha* divine form! Just as akrUra says, as mentioned in SrI vishNu purANam 5-17-4 “*pApam harathi yath pumsAm smrutham sankapanAmayam* l  
+*thath puNadrIka nayanam vishNOr dhrakshyAmyaham mukham* ll” (I am going to see that divine face of emperumAn which has lotus-like eyes, and which removes the sins of people the moment they think of him in the form of their choice) and just as emperumAn himself says in bhagavath gIthA 4-11 “*yE yathA mAm prabadhyanthE thAms thathaiva bhajAmyaham*” (I attain my devotees in whichever form in which they desire to attain me) don’t you consider the *prAkrutha* (made of primordial matter) form of materials in which your followers desire to see you as being appropriate for you to desire to enter with your *aprAkrutha* divine form!
+
+**Adhi dhEvanE** – While you are the causative factor for the entire world, you transform yourself in line with the desires of your followers! It could also be construed that you are transforming yourself since you are the causative factor for your followers and they are your possession.
+
+Next, we will consider the 18th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०१८ विडत्तवायॊरायिरम् इरायिरङ्गण्
@@ -4143,6 +5358,68 @@ What danger could threaten You, the omnipotent giver of fearlessness? Why requir
 Some take "becoming a canopy" with an ellipsis of case relation and construe it as "above the hoods that became the canopy." But because Ādiśeṣa with one portion of his body becomes the couch and with another the canopy, it is quite natural simply to read "the serpent who became the canopy." Similar direct syntactic relations should be preferred where possible.
 
 The verbal participles "releasing" and "arranging" both culminate in the final action of spreading out the couch. "O ocean-colored One" may mean not only "One with the color of the sea" but also "One whose very nature is ocean-like in depth and gravity." In that sense the Āḻvār says: how could someone like me ever understand the intention of One whose nature is as unfathomable as the ocean?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr said *nAgamUrthi sayanam* and earlier, in pAsuram 15, he had said *thadam kadal paNaththalaich chengaNAgaNaikkidandha*, while describing the reclining posture of emperumAn in thiruppARkadal (milky ocean), as a prelude to his incarnations. Immediately, AzhwAr’s mind went towards emperumAn. Just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 1-7 “*sa hi dhEvair udhIrNasya rAvaNasya vadhArththibhi*: l *arthithO mAnushE lOkE jajgnE vishNu*: *sanAthana*: \|\|” (vishNu, who is ancient and who was prayed to by celestial entities who desired annihilation of the demon rAvaNa, was born in the world of humans), even though there is no necessity for celestial entities to pray to you just as they do for you to incarnate and remove their hurdles, who is going to know your greatness of resting in enemy land with your qualities of beauty etc and come to you for getting their deeds to be done?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vElai vaNNanE* – Oh one who has the complexion of blue coloured ocean!  
+*vidaththa* – having poison  
+*vAy orAyiram* – having thousand mouths  
+*irAyiram kaN* – with two thousand eyes  
+*vem* – cruel  
+*thazhal* – poisonous fire  
+*viduththu* – letting out  
+*vIzhvu* – separation from emperumAn  
+*ilAdha*– not having  
+*bOgam* – having enjoyability (having divine form)  
+*mikka­* – in abundance  
+*sOdhi* – being with radiance  
+*mEl vidhAnamAya* – in the hoods which are like a canopy  
+*thokka* – being dense  
+*sIr* – beauty  
+*thoduththu* – fastened well  
+*pauvanIr* – in thiruppARkadal (milky ocean)  
+*paduththa* – spread out  
+*arAvaNai* – thiruvananthAzhwAn  
+*pAyal* – on his mattress  
+*paLLikoLvadhu* – this posture of reclining  
+*enkol* – for what?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having the complexion of blue coloured ocean! You are reclining on the divine form of thiruvananthAzhwAn (AdhiSEshan) who has a thousand heads which emit poison and two thousand eyes which emit poisonous fire. He does not have separation from you and has dense beauty in abundance which is fastened well in his hoods which are like a canopy. For what purpose are you reclining on him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vidaththa vAy orAyiram** – having a thousand mouths which emit poison
+
+**irAyiram kaN vendhazhal viduththu** – emitting cruel fire through two thousand eyes. AdhiSEshan is always enjoying the presence of emperumAn who is reclining on him. Why then did he get this cruelty arising out of anger? This is because of his doubt “emperumAn is reclining in this samsAram which is inhabited by demons and monsters. What difficulties will come his way here?” AdhiSEshan enjoys emperumAn due to his insatiable affection for emperumAn. In the same way, the hatred and anger towards inimical entities came out of this affection for emperumAn. By recalling this, AzhwAr feels satisfied that “emperumAn is resting well on thiruvanandhAzhwAn, well protected by him such that wicked people cannot approach emperumAn”
+
+**vIzhvilAdha bOgam** – having a very sweet divine form which comes about because of emperumAn’s embrace and due to which he cannot separate from emperumAn. ALavandhAr, one of our important preceptors, in his sthOthra rathnam 39 says “*thayA sahAsInam anantha bhOgini*” (one who has mercifully sat along with periya pirAtti on the divine form of thiruvanandhAzhwAn). His divine form is referred to as *bhOgam* in this SlOkam too. Thus, just as he protects emperumAn through his Athma guNas (auspicious qualities of AthmA) of needless doubt and anger arising out of that doubt, ananthAzhwAn is dear to emperumAn through his divine form too.
+
+**mikka sOdhi** – due to carrying out kainkaryam (services) to you and enjoying, he gets an unparalleled radiance.
+
+**thokka sIr thoduththu mEl vidhAnamAya** – the words should be rearranged as *mEl vidhAnamAya thokka sIr thoduththu* to get the meaning of “In the canopy of hoods, gathering the dense beauty”. *thokku* – dense; *sIr* – beauty. In the earlier part, the enjoyability which resulted for emperumAn due to AdhiSEshan’s contact was mentioned. Here, it describes the way emperumAn is reclining on AdhiSEshan, enjoying the beauty of his hoods which are with different complexions, along with the comfortable joy of experiencing his contact as mentioned in the earlier part.
+
+**pauva nIr arAvaNaip paduththa pAyal** – apart from reclining on the ocean appropriate to his soft, divine form, emperumAn is reclining on the mattress of thiruvanandhAzhwAn so that even the irritation arising out of the ocean will not cause him any discomfort.
+
+**paLLi koLvadhu enkol** – for what purpose are you reclining? Did you do this because brahmA et al prayed to you saying “You should recline here so that you could protect us during our times of danger”? The implied meaning here is that emperumAn is reclining here even when none prayed to him to do so, in order to help them when danger encircles them.
+
+**vElai vaNNanE** – did you recline with the complexion of bluish sea, on the white coloured (milky) ocean so that some people will know about it and attain you to enjoy it? The implied meaning is that celestial entities approach him only to beseech him to destroy their enemies and not to enjoy his beauty.
+
+The purpose of mentioning his reclining on thiruvanandhAzhwAn was not to remove the doubt of “Is there no one to carry out service for him?” but to make it appear that he is always alert to hear the voice of samsAris such as brahmA et al who come to him when they are hindered by demons.
+
+We will next take up the 19th pAsuram of this prabandham
+</details>
 </details>
 </details>
 
@@ -4357,6 +5634,62 @@ In the expression *atanriyum*, the conjunctive particle *-um* is to be connected
 
 When did the Haṃsa incarnation occur? Just as the Lord assumed the form of Hayagrīva in order to destroy Madhu and Kaiṭabha and restore the Vedas to Brahmā, so, when an asura named Gomukha had stolen those Vedas from Brahmā, the Lord incarnated as a Fish, recovered them, then appeared as a Swan and, possessing the capacity symbolized by the swan to separate essence from what is non-essential, taught them in a beautiful voice. This account may also be seen in places such as Periyāḻvār Tirumoḻi 1.9.10.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “What simplicity is this when you come and recline in thiruppARkadal even when none has come and prayed to you for help!”. In this pAsuram, after seeing emperumAn carrying out many incarnations in this world and protecting people, and in line with SrI vishNu purANam SlOkam 1-22-21 “*na hi pAlana sAmarthyamruthE sarvESvaram harim* l *sthithau sthitham mahAprAgya bhavathyanyasya kaSyachith* ll” (Oh one with lot of wisdom! Apart from hari (emperumAn), who is firmly rooted in protecting people, is it not a fact that there is none who has the ability to protect?) since there is none who is capable of protecting, since this world is exclusively under your control, there is no need for anyone to beseech you for protection. To bring this out clearly, AzhwAr speaks about various activities of emperumAn in protection and says “What is the surprise in seeing ananthan (AdhiSEshan) and garudan, who are natural enemies when seen from the angle of the common people in the world, serving you together, when you are reclining?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*min koL nEmiyAy* – Oh one who is holding the resplendent divine disc!  
+*puLLin* – bird (bakAsuran)’s  
+*vAy* – mouth  
+*piLandhu* – dissecting it  
+*adhanRiyum* – apart from that  
+*puL* – *periya thiruvadi* (garudan)  
+*kodi* – as flag  
+*pidiththa pin* – apart from keeping it  
+*arum* – distinguished  
+*puLLai* – that periya thiruvadi  
+*Urdhi* – you are conducting as your vehicle  
+*AdhalAl* – being a natural protector, like this  
+*puLLadhAgi* – incarnating as a swan  
+*vEdham nAngum* – the four vEdhas  
+*OdhinAy* – (you had) instructed  
+*kadal adhu* – in thiruppARkadal (milky ocean)  
+*puLLin* – for periya thiruvadi  
+*mey pagai* – on top of thiruvanandhAzhwAn (AdhiSEshan) who is a natural enemy  
+*kadaliththu* – desirously  
+*kidaththal adhu enkol*– for what are you reclining?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is holding the divine, resplendent disc! You had incarnated as a swan and instructed the four vEdhams \[to brahmA\]. Apart from that, you had dissected a demon \[bakAsuran\] who had come in the form of a bird. You have garudan, as your flag; apart from that, you are also conducting that distinguished garudan as your vehicle. Being a natural protector, as shown by all these examples, how is it that you are having garudan and AdhiSEshan, who are seen by the common people of the world as natural enemies, to be your servitors, together, even as you are desirously reclining in thiruppARkadal?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**puLLadhAgi vEdham nAngum OdhinAy** – if you \[emperumAn\] had instructed vEdhams to brahmA with your divine, auspicious form, people would have thought that you only had composed vEdham \[vEdhams’ distinction is that they are *apaurushEyam* (not written by anyone)\]. Hence, you transformed your divine form to that of a swan and mercifully revealed the true meanings of vEdhams and the means to achieve you, so that the darkness of ignorance would disappear from this world. Hasn’t SrI parASara bhattar (the divine son of kUraththAzhwAn, rAmAnujar’s important disciple) mercifully said in SrI rangarAja sthavam uththara Sathakam 2-1 that vEdhams remove the darkness of ignorance? “*harthum thamas sadhasathI cha vivEkthumISO mAnam pradhIpamiva kAruNikO dhadhAthi* l *thEnAvalOkya kruthna*: *paribhunjathE tham thathraiva kE’pi chapalA*: *SalabhIbhavanthi* ll ” (emperumAn, who is an ocean of mercy, gives vEdham which is like a light to remove the darkness (of ignorance) and to analyse the benefits and disadvantages. Those, who are favourable to emperumAn, attain emperumAn with the help of that lamp; those with fickle minds (who desire worldly pursuits) fall into the lamp like moths and perish)
+
+**adhanRiyum** – apart from removing the darkness of ignorance which is like a constant enemy to jIvAthmAs
+
+**puLLin vAy piLandhu** – dissecting the mouth of a demon bakAsuran who came in the form of a crane, after you had incarnated as krishNa. This implies that just as he had instructed vEdhams, the authentic text, and removed the inner enemy of ignorance, emperumAn annihilated bakAsuran and revealed himself, the pramEyam (that which is revealed by the vEdhams as the supreme entity) to sustain his followers.
+
+**putkodip pidiththa pinnarum puLLai uRdhi** – emperumAn held aloft garudan as his flag, to reveal that he is the protector, so that those who are suffering in this world would come to him and get rid of their sorrows. Apart from that, you conduct garudan as your vehicle too in order to reach the place, where your followers are present, to help them.
+
+**min koL nEmiyAy** – Oh one who has the divine disc which is resplendent with a reddish complexion, contrasting with your bluish complexion! This emphasises that protecting others is a distinguishing feature seen with him. This reaffirms nammAzhwAr’s words in periya thiruvandhAdhi 87 *kai kazhalA nEmiyAn* (one from whose hands the divine disc will never separate).
+
+**AdhalAl** – as a result of being a natural protector like this. Here, periya vAchchAn piLLai, the vyAkyAthA (commentator) for this prabandham, says that the verse should realigned as “*min koL nEmiyAy*! *puLLadhAgi vEdham nAngum OdhinAy; adhanRiyum puLLin vAy piLandhu putkodip pidiththa pinnarum puLLai Urdhi; puLLin meyppagaik kadal kidaththal kAdhaliththadhu adhu en kol*” to get the apt meaning.
+
+**puLLin meyppagaik kadal kidaththal kAdhaliththadhu adhu en kol** – when looked from the viewpoint of a worldly person, there is a natural enmity between AdhiSEshan and garudan. However, you are desirously lying atop AdhiSEshan in thiruppARkadal and both AdhiSEshan and garudan are unitedly carrying out servitude to you. For what purpose is this? The implied meaning is: Is it to reveal your ability that you could get served by inimical entities in this samsAram? Isn’t it this capability which makes a samsAri chEthanan (a jIvAthmA in samsAram) for whom ahankAram (body is prominent) and mamakAram (everything is mine) are desirous qualities, to be at the same level with nithyasUris, for whom carrying out kainkaryam to emperumAn is a natural phenomenon!
+
+Next, we will take up the 20th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०२० कूशमॊन्ऱु मिन्ऱि
@@ -4528,6 +5861,67 @@ The conjunctive *-um* in “having lain” normally calls for another correspond
 “O Keśava who became a turtle”: even if that particular turtle-form is no longer before me now, You who once became that turtle are here; therefore tell me what it meant. It is fitting enough that You reclined while Brahmā and the others bowed and praised You, without any diminution of Your transcendence. But a birth as a turtle, a creature unable to remain apart from water and apparently regarding life in water as its highest good, and Your lying in that condition, are outwardly matters that anyone might mock. “What is the meaning of this?” asks the Āḻvār. Compare the reference to the sleeping turtle in pāsuram 14.
 
 Even when You came into the Milk Ocean and became supremely accessible, Your *saulabhya* was manifest but Your *sauśīlya*, Your gracious mingling with the lowly, had not yet appeared in its fullest brilliance. Therefore You were born as a turtle, went underneath wherever the churning mountain Mandara was ordered to move, supported it from below, and even delighted to be commanded and directed in that fashion by gods and asuras alike. The pāsuram is to be savored with this deeper intention.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “The eminence of your lying in thiruppARkadal (milky ocean) such that celestial entities such as brahmA et al, who desire worldly pursuits, praise you, became the upper limit of simplicity. During the time of *amruthamathanam* (churning of ocean for nectar), the simplicity of becoming a tortoise to bear the manthara mountain on your back, became the boundary for eminence. You should mercifully shower your grace on me and explain these qualities of simplicity as well as this eminence, separately”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAsam* – snares  
+*ninRa* – remaining  
+*nIril*– in the ocean  
+*vAzhum* – living happily  
+*AmaiyAna* – one who incarnated in the tortoise species  
+*kEsavA* – Oh one who sired brahmA, rudhra et al  
+*kUsam* – the thought of “What will happen from someone?”  
+*onRuminRi* – without anything  
+*mAsuNam paduththu* – spreading \[the mattress of\] thiruvanandhAzhwAn (AdhiSEshan)  
+*vElai nIr* – in the ocean  
+*pEsa ninRa*– those who stood (opposite to emperumAn) to speak  
+*dhEvar* – celestial entities such as brahmA et al  
+*vandhu* – coming from their respective abode  
+*pAda* – to praise  
+*mun* – from the time of creation  
+*kidandhadhum* – the quality of reclining  
+*Esa* – to be abused by those who do not know your benevolence  
+*anRu* – that time (when the celestial entities were expectantly looking for you)  
+*nI kidandhavARu* – the way you were reclining with the manthara mountain gyrating on your back  
+*thERa* – to make it known  
+*kURu* – you should mercifully speak
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who sired brahmA, rudhra et al and who incarnated in the species of tortoise, living happily in the ocean filled with weapons such as snares etc! You spread out the mattress of AdhiSEshan without any thought of what danger will come from someone, with celestial entities coming from their respective abode, to speak from the opposite side, praising you and to be abused by those who do not know your benevolent qualities. You should mercifully speak about the way in which you were reclining with the manthara mountain gyrating on your back, at that time, so that I will know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kUsam onRUm inRi** – this could be construed in several ways: (1) this place is full of demons and monsters who are experts in warfare, hiding themselves. Without the fear of what sort of trouble will emanate from where or from whom; (2) emperumAn’s divine form is such soft that it cannot bear even the fixed glance of pirAttis (SrI, bhU and neeLA). Without the fear of his divine form being the subject of the looks from the poisonous eyes of evil people; (3) By combining this term with the last part of the verse, viz. *kUsam onRum inRi kURu thERavE*, the meaning will be – \[emperumAn would think that\] there is none appropriate enough to speak about our greatness. Without feeling ashamed of the absence of anyone to speak about our greatness. Aren’t there people who attempt to leave emperumAn saying that he is too eminent an entity for them and people who insult him seeing his simplicity and attempt to leave him?
+
+**mAsuNam paduththu** – spreading out the mattress of thiruvanandhAzhwAn so that the ocean water will not irritate his gentle form.
+
+**vElai nIr pEsa** – Since ocean is the abode where emperumAn comes to recline, it felt very happy and showed by agitating itself resoundingly.
+
+**ninRa dhEvar** – celestial entities such as brahmA et al, who protect the people who are under them. Alternatively, the verse could be rearranged to get *vElai nIr mAsuNam paduththu – pEsa ninRa dhEvar*: the meaning will be – celestial entities such as brahmA, Sivan et al who are spoken of by some people as being supreme entity and who are opposite to emperumAn. nammAzhwAr too, in his thiruvAimozhi 4.10.4 said “*pEsa ninRa sivan*” (Sivan is spoken of by some people as the supreme lord, and is standing by such persons’ words)
+
+**vandhu pAda** – these celestial entities came from their respective abode in the upper worlds to praise emperumAn, in order to get their desires fulfilled.
+
+**mun kidandhadhum** – this activity of reclining since the time of creation. When brahmA et al praise you, your greatness is seen. At the same time, your simplicity is also seen when along with the agitating noise from the ocean and the praise of brahmA et al for getting their desires of worldly benefits granted, the praising of those from SwEthadhvIpam (another habitable land mass within the galaxy) who desire only emperumAn and nothing else.
+
+**pAsa ninRa nIril vAzhum AmaiyAna kEsavA** – Oh kEsavA who considered manthara mountain gyrating on your back as your benefit, when you took the form of tortoise in the ocean where varuNan’s (deity for rain) weapons such as *pAsam* (snares) are present. Alternatively, for the term *pAsam ninRa nIr*, the meaning could be construed as: thiruppARkadal which is dearer to emperumAn than paramapadham. The term *kEsavA* refers to the fact that he is the creator of brahmA, Sivan et al since he protected them when they beseeched him to save them so that manthara mountain will not slip into the ocean at the time of churning.
+
+**anRu nI kidandhavARu** – when the celestial entities looked up to you to protect them, you fulfilled their desire and stood at a greater level than any of them. Such an entity \[as you\] took the form of a tortoise to protect them, disregarding the abuse thrown at your followers by those who do not know your eminence when they said “Your lord became an animal like tortoise”. This quality of simplicity as revealed by you.
+
+**kURu thERavE** – you should mercifully reveal to me, yourself, so that I will know. In your quality of simplicity when you took the form of tortoise, your eminence, far above all the others mentioned earlier, was revealed. At the same time, when you reclined in thiruppARkadal with brahmA et al beseeching you, your quality of simplicity was revealed. Of these two predominant qualities, you should reveal which comes to the fore, where. This should be done only by you so that I will understand, says AzhwAr.
+
+Next, we will take up the 21st pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -4752,6 +6146,79 @@ The Rāma incarnation offers the same example. In Janasthāna You destroyed Khar
 
 Some also construe “tell me—different indeed” as “tell me this in a specially distinct and detailed way.”
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+During the time of *samudhra mathanam* (churning of ocean), you had incarnated as tortoise \[to support the manthara mountain\]. Apart from this quality of simplicity, you had carried out several activities including churning of the ocean from both sides \[of snake vAsuki, used as a churning rope around manthara mountain), and had said that the celestial entities churned the ocean, giving them the credit for this. When looking at this, it appeared to be similar to your activity of annihilation of demon rAvaNa, but crediting the success to the army of monkeys such that everyone celebrated this. AzhwAr tells emperumAn “You must reveal your partiality towards your followers so that I could understand it”. In other words, AzhwAr is amazed that while the entire world is emperumAn’s possession, he is showing partiality towards his followers alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*anRu* – during that time (when the ocean was churned)  
+*tharanga* – having waves  
+*nIr* – ocean  
+*kalanga*– to get agitated  
+*kunRu* – manthara mountain  
+*sUzh* – surrounding  
+*marangaL* – trees  
+*thEya* – to wear out  
+*mA* – huge  
+*nilam* – earth  
+*kulunga* – to move  
+*nerunga* – closely  
+*mAsuNam* – snake vAsuki  
+*sulAy* – circling it  
+*nI kadaindhapOdhu* – when you carried out *amrutha mathanam* (churning for nectar)  
+*ninRa sUrar* – the dhEvas and demons, who stood (helplessly)  
+*en seydhAr* – what activity did they carry out?  
+*kurangai*– monkeys  
+*ALugandha* – one who supported  
+*endhai* – lord  
+*aranganE* – Oh the lord of SrI rangam!  
+*idhu* – this  
+*vERu* – in a distinguished manner  
+*thERa* – \[for me\] to know  
+*kURu*– \[you should\] mercifully reveal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+During the time of *amrutha mathanam*, when the ocean was agitated because of the churning movement of manthara mountain, the trees surrounding the mountain wore out. The huge land mass of earth moved due to this. What activity did the celestial entities and the demonic entities indulge in, when you were churning the ocean? Oh the lord of SrI rangam, who supported the monkeys! You should mercifully reveal this to me, for me to know, in a distinguished manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+The word aranganE has to be added to the word *kURu* in the last line to get the correct meaning since it is an exclamatory word, which combines with the adjectives mentioned in the pAsuram.
+
+**tharanga nIr kalanga** – Just as it has been said in SrI rAmAyaNam yudhdha kANdam 19-31 “*kAnithas sagarENAyam apramEyO mahOdhadhi*: l *karthum arhathi rAmasya gyAthvA kAryam mahAmathi*: ll” (this king of oceans, who is unfathomable, was severed by (SrI rAma’s ancestor) sagaran. This wise person \[referring to the king of oceans\] will know the importance of SrI rAma’s deed and would carry out accordingly), since it is a deep ocean, it is capable of pushing back those who enter it for a bath, through its powerful waves. Even such an ocean was agitated as if it were just the water under the hoof of an animal.
+
+**anRu** – On that day when all the celestial entities lost their wealth due to sage dhurvAsar’s curse and were looking up to you \[referring to emperumAn\] to redeem their wealth.
+
+**kunRu sUzh marangaL thEya** – the trees surrounding the manthara mountain started wearing out after being subjected to churning action by vAsuki (the snake).
+
+**mAnilam kulunga** – due to excessive agitation by the ocean, the land mass, *pushkaraththIvu*, which was close to thiruppARkadal (milky ocean) was shaken up.
+
+**mAsuNam sulAy nerunga** – should be rearranged as *nerunga mAsuNam sulAy* to get the meaning – encircling the mountain closely \[for churning it\], with the snake, vAsuki. The implied meaning is that since emperumAn gave strength to vAsuki through his radiance, he encircled the mountain closely with vAsuki. SrI vishNu purANam SlOkam 1-9-91 also says that emperumAn gave strength to vAsuki as in “*thEjasA nAgarAjAnam thathApyAyithavAn hari*: l *anyEna thEjasA dhEvAn upabrumhithavAn prabhu*: ll” (hari (emperumAn) nurtured the snake vAsuki with a part of his radiance. With another part of his radiance, he gave strength to the celestial entities).
+
+**nI kadaindhapOdhu** – celestial entities started the act of churning, just as it has been said in SrI vishNu purANam 1-9-84  
+“*manthAnam mandharam kruthvA nEthram kruthvA cha vAsukim* l *thathO mathithumArabdhA maithrEya tharasAmrutham* ll” (Oh maithrEya! Subsequently, the manthara mountain was placed as the churning staff, vAsuki was used as the churning rope and celestial entities started churning milky ocean with their strength). However, the one who truly churned that ocean was only your highness, just as it has been mentioned in periya thirumozhi 5-7-4 “*Ayiram thOLAl alai kadal kadaindhAn*” (emperumAn churned the ocean, with agitating waves, with a thousand shoulders). When your highness churned the ocean…
+
+**ninRa sUrar enseydhAr** – the celestial and demonic entities, who had both strength and valour, were looking on helplessly \[when you were churning the ocean\]; what did they do?
+
+**ninRa sUrar** – celestial entities are referred to as *surars*. We can consider that the term *sUrar* as a variation of the term *surar* and say that this term refers to celestial entities. To be celebrated as “celestial entities churned nectar”, what did they do? Did they take the form of a tortoise and support the manthara mountain? SrI vishNu purANam 1-9-90 says “*uparyAkrAnthavAn Sailam bruhathrUpENa kESava*: l *thathAparENa maithrEya yanna dhrushtam surAsurai*: ll”  
+(Oh maithrEya! Unknown to the celestial and demonic entities, emperumAn took a huge form and pressed on the mountain from the top). Did the celestial entities press on the mountain from the top so that it did not move? Did they provide strength to vAsuki through their radiance? Apart from reaping the benefit of churning nectar, is there anything which they did to be termed that they had churned the ocean? SrI vishNu purANam 1-9-141 says “*bhrugO kyAthyAm samuthpannA SrI*: *pUrvamudhadhE puna*: l *dhEvadhAnavayathnEna prasUthA’mruthamanthanE* ll” (SrI dhEvi initially appeared as the daughter of sage bhrugu and his wife, khyAthi. Again, during the time of *amrutha mathanam*, she appeared from the ocean through the efforts of celestial and demonic entities). As mentioned in this, while demonic entities were together with the celestial entities during the churning process, why were they given sorrows and celestial entities were given happiness \[through the distribution of nectar\]? Also, while emperumAn had churned the ocean himself, he gave the credit to celestial entities. Aren’t these acts of partiality!  What is the reason for emperumAn showing partiality towards celestial entities who, instead of desiring him, desired only other benefits? SrI vishNu urANam 1-9-65 says “*praNAma pravaNA nAtha dhaithya sainya parAjithA*: l *SaraNam thvAmanuprApthA*: *samasthA dhEvathEgaNA*: ll” (Oh lord! We, the assembly of all the celestial entities, who were won over by the demonic entities, were engaged only with bowing down to you and have taken refuge under you). As mentioned in this SlOkam, is it not because they had taken refuge under you?
+
+**kurangaiyAL ugandha endhai** – an example is cited for the partiality described thus far. The implied meaning is that while emperumAn had annihilated rAvaNa, he had said that the army of monkeys killed him, crediting them with the victory.
+
+**endhai** – even though emperumAn has the greatness of having nithyasUris (permanent dwellers of SrI vaikuNtam) as his servitors, instead of talking despicably about monkeys as “animals”, he had taken them too as his servitors. AzhwAr is amazed with this quality of simplicity and calls him as his lord.
+
+**aranganE kURu thERa vERidhE** – emperumAn has mercifully taken residence in SrI rangam, in this samsAram, where people do not even know that there is a *sarvESvaran* (lord of all), in order to exhibit his quality of *ASritha pakshapAtham* (partiality towards followers), expecting followers to come to him and to accept him. AzhwAr tells emperumAn, who is reclining like this in SrI rangam, to reveal to him so that AzhwAr would understand this in a distinguished way. The implied meaning is that the quality of partiality seen in this pAsuram and in the previous pAsuram, with the vyUha mUrthi of *kshIrAbhdhinAthan* (lord of milky ocean) as well as the vibhava mUrthi (incarnation) of kUrmam, SrI rAman et al, could be seen directly in periya perumAL who is today in SrI rangam.
+
+Next, we will take up the 22nd pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०२२ पण्डुमिन्ऱुमेलुमायोर् पालनाहि
@@ -4953,6 +6420,74 @@ The word *alaṅgal* can mean either petals/leaves or a garland. In an earlier e
 
 The pāsuram comes to an end simply by addressing the Lord in many ways. The Āḻvār has plunged so deeply into the experience of the Lord’s *vātsalya* that he can no longer articulate what is in his heart. Bhaktisāra merely gives one hint of it in the middle through the word *maṇṭi*, “eagerly, impetuously,” describing the Lord’s swallowing of all the worlds, and then falls silent in immersion.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “Your highness, during the time of deluge when the chEthanas (those with knowledge) were under threat, protected them all in your small stomach manifesting your quality that you are the omniscient. For your highness, is saying ‘You have affection towards your followers’ a matter of eminence?” The implied meaning is that in the previous pAsuram, the quality of *ASritha pakshapAtham* (partiality towards followers) mentioned was a natural one and not something which is to be looked at as being great.
+
+*paNdum inRum mElum Ayor bAlanAgi gyAlamEzh*  
+*uNdumaNdi Alilaith thuyinRa Adhi dhEvanE*  
+*vaNdu kiNdu thaN thuzhAy alangalAy*! *kalandha sIrp*  
+*puNdarIga pAvai sEru mArba*! *bUmi nAdhanE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paNdum* – the time before creation  
+*inRum* – the time of creation  
+*mElum* – time of deluge  
+(For all these times)  
+*Ay* – being the controller  
+*or* – unique  
+*bAlanAgi* – as a child  
+*maNdi* – desirously  
+*uNdu* – ate  
+*Alilai* – tender banyan leaf
+
+*thuyinRa* – one who reclined  
+*Adhi dhEvanE* – Oh one who is the causative factor!  
+*vaNdu* – beetles  
+*kiNdu* – probing  
+*thaN* – invigorating  
+*thuzhAy alangalAy* – Oh one who dons the divine thuLasi garland!  
+*kalandha* – being permanently together  
+*sIr* – having auspicious qualities  
+*puNdarIga*– having lotus flower as the place of birth  
+*pAvai* – pirAtti (SrI mahAlakshmi) who has the quality of natural feminism  
+*sErum* – permanently residing  
+*mArba* – Oh one who has the divine chest!  
+*bUmi nAdhanE* – Oh one who is the consort of SrI bhUmip pirAtti!  
+The implied meaning is that for one who has all these, is the quality of having motherly forbearance towards your followers, a great quality!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is the controller of time, prior to creation, during creation and during deluge! Oh one who desirously ate the worlds during deluge and lay on a tender banyan leaf! Oh one who is the causative factor for the worlds! Oh one who dons the divine, invigorating thuLasi garland in which beetles probe for honey! Oh one who has the divine chest in which pirAtti, who is permanently together with auspicious qualities, who has the quality of natural feminism and who was born on a lotus flower, resides! Oh one who is the consort of SrI bhUmip pirAtti! For such an entity with all these qualities, is the quality of having motherly forbearance towards your followers an eminent one!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**paNdum inRum mElAy** – *paNdu* refers to the time prior to creation; *inRum* refers to the present time of creation; *mEl* refers to the time of deluge, which will follow. chAndhOgya upanishath 6-2-1 says “*sadhEva sOmya idhamagra AsIth EkamEva adhvithIyam*” (Oh child! brahmam, which is also called as sath \[that which exists\] (which is now seen with names and forms for all entities) was only one (since it was without names and forms for entities) during the time of deluge; (and since it was without an identical entity) it was without a second entity). subAlOpanishath 2 says “*thama*: *parE dhEva EkIbhavathi*” (primordial matter, called as *thamas*, subsides in paramAthmA). In line with the above-mentioned authentic texts, during the time prior to creation, when chEthanas were without names and forms, when they were similar to achEthana entities, in a sorrowful state, emperumAn protected them by keeping them within his stomach. During the time of creation, he creates them as per their karmas (deeds in previous births) and protects them in line with that. Thus, at all times, since he controls them fully, the term *Ay* is used to refer to this.
+
+**Or bAlanAgi** – like a new born infant, without any match.
+
+**gyAlam Ezhum uNdu maNdi** – Though he protects them when danger comes in the form of deluge, by keeping them in his stomach, the underlying opinion here is that he does as if to satisfy his hunger. By controlling all the worlds in his small stomach, he carries out impossible-to-carry-out-tasks and reveals that he is the sarvESvaran, through this amazing ability.
+
+**Alilaith thuyinRa Adhi dhEvanE** – Oh one who reclined in a just then sprouted tender banyan leaf, revealing that you are causative factor for the worlds!
+
+**vaNdu kiNdu thaN thuzhAy alangalAy** – the rest of the pAsuram says – Isn’t he, the supreme entity who reclines alone in the deluge, with no one present to show affection for him! Oh one who wears the divine thuLasi garland, which is invigorating and which is always fresh such that beetles will keep splitting the thuLasi for honey, all the time! The word *kiNdal* refers to tearing or splitting. This verse reveals that since he wears thuLasi, he is the sarvESvaran.
+
+**kalandha sIrp puNdarIga pAvai sEru mArba** – since pirAtti is the one who confirms the svarUpam (basic nature) of emperumAn, she is always with him; she has lotus as her place of birth; she has the natural feminism. Oh one who has such pirAtti, who has been praised by nammAzhwAr in thiruvAimozhi 6-10-10 as “*agalagillEn iRaiyum enRu*” (I will not separate from emperumAn even for a moment) on your divine chest!
+
+**bhUmi nAdhanE** – Oh one who is the consort of SrI bhUmip pirAtti (bhU dhEvi)! Through these two qualifications, just as it has been said in purusha sUktham 2-5 “*hrIScha thE lakshmIScha pathnyau*” (Oh supreme entity! SrI dhEvi and bhUmi dhEvi are your consorts), it says that emperumAn has the greatness of having lakshmi, who is the presiding deity for wealth and bhUmi dhEvi, as his wives.
+
+The underlying opinion is that such a supreme entity is reclining in the ocean of deluge, without anyone to shower affection on him, lying all alone by himself.
+
+Next, we will consider the 23rd pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०२३ वानिऱत्तोर् शीयमाय्
@@ -5148,6 +6683,68 @@ In the second line some explain *niṟam* in “ūṉ-niṟattu” as a vital re
 
 “By yoga”: *yōku* is *yoga*, here meaning the means or discipline. “Good yoga” is the true means uncontaminated by connection with other deities: devotion to Bhagavān and surrender (*bhakti* and *prapatti*). The third line indicates that the destruction of Hiraṇyāsura was carried out as a subsidiary act for the protection of the Veda-bearing worshipers. The fourth line simply recalls the same reclining manifestation treated in the preceding pāsurams.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+During the time of deluge, to remove the danger which befell chEthanas, you had swallowed the worlds, keeping them safely in your stomach, and reclined on a tender banyan leaf, manifesting your *aghatithaghatanA sAmarthyam* (ability to bind together entities which cannot be bound at all). Furthermore, just as it has been said in brahmapurANam 103-61 “*narasyArdhathanum kruthvA simhasyArdhathanum thathA*” (narasimha was born, keeping the (lower) portion of his divine form as human and (top) portion of his divine form as lion), you appeared, even no one had prayed for it, with the lower portion of your divine form as human and top portion as lion, thus combining two different species into one, unable to bear the danger posed by hiraNya kashyap on his son prahlAdhan. Recalling this *aghatithaghatanA sAmarthyam*, AzhwAr says “Who can estimate this quality!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAl niRaththu* – having a white complexion  
+*or* – (due to mingling with human) a unique  
+*sIyamAy* – incarnating as a lion  
+*vaLaindha* – curved  
+*vAL* – having radiance  
+*eyiRRavan* – hiraNyan, who had the teeth  
+*UniRaththu* – in the vital spot \[chest\]  
+*ugirththalam* – nails  
+*azhuththinAy* – Oh one who pressed  
+*ulAya* – famous throughout the world  
+*sIr* – having the greatness of being authentic  
+*nAl niRam* – having four types of tunes such as udhAththam etc  
+*vEdham* – vEdham (sacred texts)  
+*nAvar* – great followers of vEdhams, who keep chanting  
+*nalla* – being great  
+*yOginAl* – through the means  
+*vaNangu* – being attained by  
+*pAl* – being white, like milk  
+*niRa* – having complexion  
+*kadal* – in the ocean  
+*kidandha* – one who is reclining  
+*paRpanAban* – padhmanAbhan  
+*allaiyE* – are you not?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who incarnated as a unique lion with a whitish complexion, pressing the demon hiraNyan, who had curved radiant teeth, on his chest, with your nails! You are attained by great followers of vEdham which have four types of tunes such as udhAththam etc and which are famous throughout the world as being authentic. Are you not the one who is reclining on the milky ocean, as padhmanAbhan?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAl niRaththor sIyamAy** – as a unique lion, with a whitish complexion. The word *vAl* refers to white colour. balarAma (elder brother of krishNa), who was white in colour, was referred to as *vAliyOn*. AzhwAr is amazed that purushOththaman (emperumAn, the best among all souls), for the sake of his devotee \[prahlAdha\] not only transformed himself to look like a lion, but changed his complexion too, from his naturally dark hue to white!
+
+**or sIyamAy** – AzhwAr calls this incarnation as *or* – unique, since, among the countless incarnations which emperumAn had taken, just as it has been mentioned in purusha sUktham uththarAnuvAkam “*ajAyamAnO bahudhA vijAyathE thasya dhIrA*: *parijAnanthi yOnim*” (though (paramapurushan, the supreme entity) is without a birth, he incarnates in many ways. Only the learned people will know his incarnations) as well as in bhagavath gIthA 4-5 “*bahUnimE vyathIthAni janmAni thava chArjuna*” (Oh arjuna! For both you and me, several *janmas* (births) have taken place), there has been none which had two different species mingling into one. Alternatively, just as this AzhwAr had said in nAnmugan thiruvandhAdhi pAsuram 22 “*azhagiyAn thanE*” (emperumAn is the boundary for beauty), since he is in the form of human mixed with lion, he is said to be unique in his divine form. *sIyam* – lion.
+
+**vaLaindha vAL eyiRRavan** – hiraNyan who had white, radiant teeth which were curved. *vAL* – radiance. This refers to the strength of his physical form, which is not a part of the strength of the boons which he had obtained.
+
+**Un niRaththu ugirththalam azhuththinAy** – oh one who pressed on the vital part of hiraNyan’s form, the chest, with your nails! The word *niRan* would refer to a vital part, and here, specifically, it refers to the chest. By the usage of the term “*ugirththalam azhuththinAy*“, this narrates how emperumAn effortlessly plucked out the life of hiraNyan with his nails, without harming the boon which hiraNyan had obtained that he cannot be killed with a weapon.
+
+**ulAya sIr nAlniRaththa vEdha nAvar** – those who have vEdham in their mouths, vEdham being praised all over the world as the most authentic text and having four types of tunes such as *udhAththam, anudhAththam, svaritham* and *prachayam*. The word *niRam* refers to form. Here, this word refers to the four tunes which are vEdham’s form. Through this verse, it is said that those who worship emperumAn establish *thathva hitha purushArtham* (truth, means to attain it and the benefit after one attains it) through the pramANam (authentic proof) of *Sabdham*, which is vEdham, instead of through other proofs such as *prathyaksham* (seen through the eyes) and *anumAnam* (based on guess).
+
+**nalla yOginAl vaNangu** – this could be construed as referring to either distinguished devotion through which his followers worship him, since it lays importance on meditation based on affection or distinguished act of surrendering to emperumAn since he is the natural means for attaining him. The word *yOgu* is a shortened form of *yOgam* which refers to means.
+
+**pAl niRak kadal kidandha paRpanAbhan allaiyE** – Aren’t you padhmanAbhan, reclining on thiruppARkadal (milky ocean) whose white colour adds beauty to the bluish divine form of yours, with the divine navel on your form indicating to the world “He is the causative factor for the world”? The vyAkyAthA (commentator) of this prabandham, periya vAchchAn piLLai, now explains the previous term “*nalla yOginAl vaNangu*“.  
+Usage of the term “*nalla yOginAl*” distinguishes those who follow vEdham fully over *mAyAvAdhis* (those who say that everything in the world is an illusion; there is only one entity which is jIvan (sentient soul) whose knowledge is covered by ignorance and when that layer of ignorance is removed, he attains liberation) for whom knowing the meaning of the *mahAvAkyams*  (three most important terms in vEdham) such as “*thathvamasi SvEthakEthO*” is the means leading to liberation, and over *bhEdhAbhEdhavAdhis* (those who see the world as a mixture of oneness and manifold) who say that the union of karma (deeds) and gyAna (knowledge) is the means to liberation. These people, who misinterpret the meanings of vEdhams, are referred to as *kudhrushtis*.
+
+The vyAkyAthA now explains the term “*ulAya sIr*” as seen in the verse “*ulAya sIr nAl niRaththa vEdha nAvar*“. In the explanation above for this verse, the term *ulAya sIr* was considered as an adjective for vEdham. If it is considered as an adjective for *vEdha nAvar* (those who recite vEdhams), the meaning will change to – those who have the greatness of seeing the truth as it exists, in vEdhams, which are the most authentic texts in the world. Alternatively, the phrase *ulAya sIr* could be combined with the last word *paRpanAbhan*. In this case, just as it has been said in SrI rAmAyaNam sundhara kANdam 21-20 when sIthAppirAtti tells rAvaNa “*vidhithas sa hi dharmagyas SaraNAgatha vathsala*: l *thEna maithrI bhavathu thE yadhi jIvithum ichchasi* ll” ((Oh rAvaNa!) SrI rAma is famous for knowing *dharmam* (righteous path) and for having motherly forbearance towards those who take refuge under him. If you have the desire to live, let friendship develop with him), it refers to emperumAn, with his auspicious qualities, being the causative factor for the world.
+
+We will take up the 24th pAsuram of this prabandham, next.
+</details>
+</details>
 </details>
 
 ### ०२४ कङ्गैनीर् पयन्द
@@ -5322,6 +6919,64 @@ This pāsuram may be construed together with the following one. Otherwise, at �
 A question may arise: how could five weapons be borne in four hands? Perhaps to suggest the answer, the coordinating particle *-um* is attached only to “bow” and “sword”: those two may be understood as borne together in one divine hand. This interpretive principle may be retained in some later pāsurams as well.
 
 Because Vāmana appeared as a brahmacārin, one should not imagine that He was thereby separated from Śrī; nor, because Prahlāda approached Narasiṃha before the Goddess did, should one suppose that Śrī was absent from that incarnation. Hence the pāsuram declares through “the Maiden…abiding on the chest” the inseparable union of the Goddess who says, in the celebrated phrase, “I will never leave.” “Ocean-like body” may be common to both manifestations. As noted above, because of the alliteration with *vāḻum-mārba*, one may alternatively divide the next phrase as *vāḻi mēṉi*, “may the divine body flourish.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr once again immerses himself in the greatness of narasimha avathAram. He says to emperumAn “Among the pious entities which purify others, you are the greatest; you are an unparalleled, dear entity; you have the divine weapons which protect your followers, who enjoy you. Such an entity like you transformed yourself in order to protect your devotee, prahlAdhAzhwAn by changing your *aprAkrutha* (not made of primordial matter), divine, auspicious form into one with a mixture of human and lion forms. Could anyone, other than nithyasUris (permanent dwellers of SrI vaikuNtam) and pirAtti know about this?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*gangai nIr* – the waters of river gangai  
+*payandha* – one who created  
+*pAdha pangayaththu* – having enjoyable divine feet which are like lotus  
+*em aNNalE* – Oh our lord!  
+*am* – beautiful  
+*kai* – in the divine hands  
+*Azhi* – divine disc  
+*Sangu* – SrI pAnchajanyam (divine conch)  
+*thaNdu* – kaumOdhaki, the divine mace  
+*villum* – along with SrI Sarngam (divine bow)  
+*vALum* – and nAndhakam (divine sword)  
+(All these divine weapons)  
+*EndhinAy* – Oh one who held!  
+*singamAya* – incarnating in the form of *narasimha* (human and lion)  
+*dhEva dhEva* – Oh the lord of nithyasUris!  
+*thEn* – honey  
+*ulAvu* – dripping from  
+*mel* – being soft  
+*malar*– one who incarnated  
+*mangai* – periya pirAttiyAr (SrI mahAlakshmi)  
+*manni* – without leaving even for a moment  
+*vAzhum* – residing radiantly  
+*mArba* – Oh one who has divine chest!  
+*Azhi* – like the invigorating ocean  
+*mEni* – having divine form  
+*mAyanE* – Oh one with amazing activities!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh our lord who created the waters of river gangai through your enjoyable, divine feet which are like lotus flowers! Oh one who holds the divine weapons of disc, conch, mace, bow and sword in your divine hands! Oh the lord of nithyasUris, and who incarnated as narasimha! Oh one who has a divine chest in which periya pirAttiyAr, who incarnated on a soft lotus flower from which honey is dripping, resides radiantly, without leaving for a moment! Oh one who is having a divine form which is like the invigorating ocean, and who is with amazing activities!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**gangai nIr payandha pAdha pangayaththu em aNNalE** – rudhra plucked the head of his father, brahmA and committed a cruel sin. emperumAn created the river gangai so that its sacred water would cleanse rudhra of his sin and make him Siva \[the word *rudhra* refers to one who cries and the word *Siva* refers to one who is auspicious\]. Oh my swAmy (lord) who is dear to those who are pure! SrI pAncharAthram SlOka says “*ahamasmyaparAdhAnAm Alaya*:” (I am the reservoir for all the offences). The opinion is that emperumAn has divine feet which purify samsAris who are full of deficiencies and he is dear to nithyasUris who do not have any contact with samsAram at all and to mukthAthmAs (who were in samsAram earlier, but who have got liberated and have attained SrI vaikuNtam). Why did AzhwAr call emperumAn as *aNNalE*? This is because emperumAn revealed this truth to AzhwAr on his own, with AzhwAr not having carried out any act on his own, to know it.
+
+**angai Azhi sangu thaNdu villum vALum EndhinAy** – Oh one who holds the divine, beautiful five weapons in order to remove the hurdles for those who attain your such divine feet! *am kai* – beautiful hand. Since the divine hand is, by itself, a decoration for emperumAn, holding the divine weapons in those beautiful hands is dear to AzhwAr, just like emperumAn’s divine feet.
+
+**singamAya dhEva dhEva** – even though emperumAn had those divine weapons, hiraNya had got such boons from brahmA that he would not meet his end through those weapons. Hence, emperumAn took the form of a lion which has nails as weapon and through which he annihilated hiraNyan. Through this act of partiality towards his followers, he enslaved nithyasUris. Only nithyasUris, who know the beauty of emperumAn’s divine, auspicious form, will know the extent of partiality towards his followers when he transforms himself to protect them. Hence, the word *dhEva dhEva* will be applicable only to nithyasUris and not to celestial entities such as indhra et al.
+
+**then ulAvum men malar mangai manni vAzhu mArba** – periya pirAtti incarnated on a lotus which had just blossomed so that it is full of honey. It is also soft. pirAtti, being in the age of mangai \[young girl, around the age of 14\], is dear to emperumAn. Oh one who has the divine chest in which such pirAttiyAr resides permanently! Here, this does not refer to the generally known position of pirAtti not leaving emperumAn even for a moment, just as it has been said by nammAzhwAr in thiruvAimozhi 6-10-10 “*agalagillEN iRaiyumenu*” (I will not leave this divine chest even for a moment). Just as it has been said in SrI rAmAyaNam AraNya kANdam 30-40 “*tham dhrushtvA Sathru hanthAram maharshINAm sukhAvaham* l *babhUva hrushtvA vaidhEhI bharthAram parishasvajE* ll” (Looking at her husband, who had annihilated the enemies and who made the sages joyous, vaidhEhi became happy. She embraced her husband tightly), sIthAp pirAtti lost out to the valour of her husband SrI rAma and embraced him. Similarly, this narrative describes as to how periya pirAttiyAr lost out to the valour of emperumAn. This narration thus says as to how periya pirAttiyAr, who is closer to emperumAn than nithyasUris, became enslaved by emperumAn due to his quality of partiality towards his followers such as prahlAdhan. Isn’t emperumAn ahead of even pirAttiyAr when it comes to partiality towards followers, as brought out by periyAzhwAr in his periyAzhwAr thirumozhi 4-9-2 “*thannadiyAr thiRaththagaththuth thAmariyALAgilum sidhaguraikkumEl, ennadiyAr adhu seyyAr seydhArEl nanRu seydhAr enbar pOlum*” (emperumAn tells pirAttiyAr when she complains to him about the bad deed of vibhIshaNAzhwAn “My follower will not carry out any harmful action towards you; even if he carries out, it will be only for your good”)
+
+**Azhi mEni mAyanE** – Oh one who is with amazing activities and who is like an ocean in removing the ennui of beholders! This implies that the divine form of emperumAn \[as Narasimha\] which appeared highly threatening to hiraNyan such that he could not win over him, appeared like an invigorating form to emperumAn’s followers such as prahlAdhan.
+
+We will take up the 25th pAsuram of this prabandham, next.
+</details>
 </details>
 </details>
 
@@ -5537,6 +7192,74 @@ You pressed Your hand upon the chest of that other one—Hiraṇya, with sword-b
 
 “The earth You begged…” Why did You stand as a dwarf-student, apparently casting aside Your dignity, and beg for the land? If the answer is that You desired to live upon the earth, You later placed that very earth inside Your stomach. Did You beg for earth merely in order to put it into Your mouth? More fundamentally, when You are capable of hiding the whole earth within Your belly, why should You need to beg at all? The One who tore Hiraṇya certainly cannot be unable to conquer Mahābali. Nor did the earth become Mahābali’s property merely because You had previously protected him by keeping him within Your own stomach. Or did You, who make even Yourself subordinate to Your devotees, lovingly regard Your own earth as Mahābali’s property? Your transcendent majesty toward opponents and Your astonishing humility toward those who stand before You in reverence are both beyond description.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+prahlAdhan was a follower of emperumAn, who did not desire anything other than emperumAn himself. AzhwAr once again refers to annihilation of prahlAdhan’s enemy, in this pAsuram. Also, he speaks about how emperumAn made himself as a mendicant, for the sake of indhra, who was inferior to prahlAdhan, since he was desiring other benefits, as well as about how emperumAn protected samsAris, who are inferior to even that indhra, by keeping them in his stomach during the deluge. AzhwAr wonders as to who will know this quality of emperumAn by which he helps everyone in times of danger.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaNNanE* – Oh krishNa!  
+*varaththinil* – in the boons granted by brahmA  
+*siraththai mikka* – having lot of faith  
+*vAL* – like a knife  
+*eyiRRu* – one who has canine teeth  
+*maRRavan* – hiraNyan, the enemy of your follower (prahlAdhan)  
+*uraththinil* – on the chest  
+*karaththai­* – divine hands  
+*vaiththu* – kept  
+*ugir thalaththai* – the region of your nails  
+*UnRinAy* – you firmly anchored and killed  
+*nI* – you, who are omnipotent and without unfulfilled desires  
+*iraththi* – begged mahAbali for earth  
+*idhu* – this act of seeking earth as alms from mahAbali  
+*enna poy* – what an amazing lie!  
+*irandha* – taking as alms from mahAbali  
+*maN* – earth  
+*vayiRRuLE* – in the divine stomach  
+*karaththi* – you hid and protected  
+*un karuththai* – your thoughts  
+*yAvar kANa vallar* – who is capable of seeing?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa! hiraNyan, the enemy of your follower, with his canine teeth like knives, had lot of faith in the boons granted by brahmA. You placed your divine hands on the chest of that hiraNyan, firmly anchored your nails and killed him. You, who are omnipotent and without unfulfilled desires, begged mahAbali for earth. What an amazing lie is this act of yours, seeking alms from mahAbali! You hid the earth, which you took as alms from him, in your stomach, and protected. Who is capable of knowing your thoughts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**varaththinil siraththai mikka** – one who kept lot of faith in the boons granted to him by brahmA. hiraNyan fought with the creator of brahmA, while keeping faith on the boons granted by brahmA. Didn’t hiraNyan ask his son, prahlAdhan, just as it has been mentioned in SrI vishNu purANam 1-17-21 “*kOyam vishNu*: *sudhurbhudhdhE yam pravIshi puna*: *puna*: l  
+*jagathAm ISvarasyEha puratha*: *prasabham mama* ll” (Oh fool! I am ISvaran (one who controls) for all the world. In my presence, you keep talking again and again about vishNu. Who is he?) He firmly believed the boons which he had sought, not realising that you are capable of taking a form negating all the boons that he had obtained.
+
+**vALeyiRRu** – one who had his teeth, like sword. Here, reference to the strength of his teeth is symbolic of the strength of his shoulders, thus referring to his bodily strength. He did not realise that just as emperumAn had taken a form transcending his boons, he, who is omnipotent, was also capable of destroying his bodily strength.
+
+**maRRavan** – one who is the enemy. While both prahlAdhan and hiraNyan had the same relationship with emperumAn, the reason for referring to hiraNyan as the enemy is because he is the enemy of his follower, prahlAdhan.
+
+**uraththinil** – on the chest. Just as those who eat meat would dig out and discard decayed part of meat, emperumAn dug out the chest of hiraNyan who had a terrible ego.
+
+**karaththai vaiththu** – your hands were desired by akrUra, just as it has been mentioned in SrI vishNu purANam 5-17-28 “*apyEsha prushtE mama hastha padhmam karishyathi SrImadh ananthamUrthi*: l *yasyAnguLi sparSa hathAkilAgai*: *avApyathE sidhdhirapAsthathOshA* ll” (All the sins in people are removed through contact with the divine fingers of the divine hands of emperumAn and they attain mOksham (SrI vaikuNtam). Will krishNa, whose form is without an end, keep his divine lotus-like hands on my back and shower his mercy on me?). nammAzhwAr in his thiruvAimozhi 10-3-5 says “*adichchiyOm thalaimisai nI aNiyAy”* (You should keep (your lotus-like divine hand) on our heads, your servitors). Thus, you kept your divine hand, which is the means for uplifting your followers, and which is sweet to them as well, on the firm chest of one who had evil nature.
+
+**ugirththalaththai UnRinAy** – transcending his boon of not being killed by any weapon, you annihilated him effortlessly with the region of your nails, which are the means to kill him. The word *thalam* refers to both region and petal. Here, it means region.
+
+**iraththi nI** – unlike hiraNyan, mahAbali, who came in his clan, had the quality of magnanimity. Hence, instead of destroying him, you made yourself as a mendicant and carried out your work.
+
+**iraththi nI** – being omnipotent and having all your desires fulfilled, you begged with the hand which is used to giving only, as has been praised by thirumangai AzhwAr in his thirunedundhANdakam 6 as *“alamburindha nedum thadakkai*” (long and huge divine hand that keeps giving). For hiraNyan, you changed your divine form. For the sake of indharan, you changed your unique nature of magnanimity.
+
+**idhenna poy** – your seeking alms will be termed as true only if you sought something which did not belong to you. Only if mahAbali gave something which belonged to him as alms, will his magnanimity be termed as true. Since you sought as alms something which belonged to you, your seeking is not true. This is the implied meaning here. Instead of saying *idhu poy* (this is false), saying *idhenna poy* (what a falsity is this) implies that this cannot be termed as true or false. In other words, while narrating the deed of thrivikrama which happened the moment vAmana was granted what he had sought, vEdham says as in yajur – ashta 2-8-16 “*thRiNi padhA vichakramE”* (thrivikrama occupied (the world) with his three steps). SrI vishNu purANam 5-17-30 says “*yathrAmbu vinyasya balir manOjgyAn avApa bhOgAn vasudhAthalastha*: l *thathAmarathvam thridharAdhipathyam manvantharam pUrNamapEthaSathru*: ll” (With which divine hand, mahAbali gave the *dhAna jalam* (water as symbolic of giving alms) and attained all the pleasures in this word itself, and in a similar manner attained the status of being a celestial entity, the status of being dhEvEndhran (lord of celestial entities) and *pUrNamanvanthra kAlam* (long, complete longevity) after getting rid of his enemies …), confirming that mahAbali attained the position of indhra as the benefit for this magnanimity. Thus, looking at pramANams (authentic texts) this cannot be termed as false. Since vAmanan sought his own worlds, treating them as mahAbali’s, and since mahAbali treated emperumAn’s possessions as his own and donated them, this cannot be termed as true too. Hence, AzhwAr says *idhenna poy* – what sort of falsity is this!
+
+**irandha maN vayiRRuLE karaththi** – Since it was your possession which you had painstakingly obtained as alms, when it encountered the danger of deluge, you hid it in your divine stomach and protected it.
+
+**un karuththai yAvar kANa vallar** – who can understand your divine mind? There was a huge difference among prahlAdhan, who considered you alone as the benefit, indhra, who considered other worldly pursuits as the benefit and samsAris who did not even bother about you. However not considering the difference, you had protected them all, since they were all your possessions. Who could know this thought of yours?
+
+**kaNNanE** – you had come down from paramapadham to thirvAyppAdi (SrI gOkulam) as kaNNan, incarnating amidst herd-people who did not know the difference between left hand and right hand. You made them incapable of living without you. You rendered yourself to be tied down and beaten up by them. You have to give the answer to this doubt yourself.
+
+Next, we will take up the 26th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०२६ आणिनोडुपॆण्णुमाहि अल्लवोडुनल्लवाय्
@@ -5728,6 +7451,64 @@ This pāsuram is to be syntactically connected with the preceding one. Pervading
 Alternatively, there is a deliberately Kṛṣṇa-centered reading. You were born as a male child, Kṛṣṇa, and at the same time You were born in Yaśodā’s house as a female child. Everything connected with You became good for some and the opposite for others. Your touch, Your speech, and the nectar-like flavor of Your coral-red lips became objects of supreme enjoyment. You also appeared as an incomprehensible *māyā*, manifesting and disappearing. Though born as a kṣatriya, You became a cowherd. If anyone asked, “Are You not Devakī’s son?” You could reply, “No.” In one sense that would be false; yet when one reflects that in truth no one can literally be the father or mother of the unborn Supreme, it is also true. The pāsuram thus plays on how difficult it is to determine the truth of Your manifestations.
 
 Some explain “what is not [male or female]” as the neuter, thus: male, female, and those who are neither. They also explain “false” and “true” as “false to some, true to others,” recalling that the Lord makes Himself fully real to those who seek Him and seemingly unavailable to others. Another interpretation is ontological: the entities in the first two lines are forms of the *līlā-vibhūti* and, because material transformations contain defects and perish, they may be called “false”; the cowherd-form, being non-material, faultless, and full of auspicious qualities, is “true.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “You control all the entities. With the divine form of yours which is enjoyed by nithyasUris (permanent dwellers of SrI vaikuNtam), for the sake of your followers, you incarnated in this world as vAmana, one among the celestial entities, as well as krishNa, one among the herd-people. Who can comprehend such amazing activities?” Since there is commonality between vAmanAvathAram and krishNAvathAram with regard to beauty and fitting well with everyone, without any difference, AzhwAr speaks about both the incarnations together, in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ANinOdu peNNumAgi* – being the dwelling soul for both men and women, controlling them (in order to increase the populace)  
+*allavOdu* – being the neuter gender too  
+*nallavAy* – being the controller for those who are beneficial, among them  
+*UN* – the sense of taste  
+*Osai* – the sense of sound  
+*URumAgi* – the sense of touch, being the controller of all these  
+*onRalAdha* – evolving, in this manner, in all entities  
+*mAyaiyAy* – being the controller for primordial matter  
+*pUNi* – cows  
+*pENum* – one who supports  
+*AyanAgi* – being the cowherd boy  
+*poyyinOdu* – being unfavourable towards dhuryOdhana et al  
+*meyyumAy* – being favourable towards the pANdavas  
+*kANi* – earth  
+*pENum* – one who supports  
+*mANiyAy*– as *brahmachAri* \[one who is a student-learner\] vAmana  
+*karandhu senRa* – Oh one who hid himself!  
+*kaLvanE* – Oh the deceitful one!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the indwelling soul for men, women as well as neuter genders, controlling them. You are the five senses among all entities, evolving in them all. You are the controller of primordial matter. You protect cows, being born in the clan of cowherd people. You are truthful towards pANdavas and untruthful towards dhuryOdhana et al. You protect the earth, as a learner, vAmana. Oh the deceitful one, who hid himself, in this process.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ANinOdu peNNUmAgi** – you remain as the indwelling soul for men and women, controlling and conducting them towards each other so that the world will increase in its population, through their union.
+
+**allavOdu** – you are the indwelling soul of neuter gender too, who cannot support this increase in population, they being neither men nor women.
+
+**nallavAy** – conducting the distinguished among men, women and neuter. The distinction for these people is to be engaged with one of the four ultimate benefits, namely righteousness, material, worldly pursuits and liberation from samsAram. Conducting them is remaining as the means for their attaining their ultimate goal, just as it has been mentioned in bhagavath gIthA 10-10 “*thEshAm saththayukthAnAm bhajathAm prIthipUrvakam* l *dhadhAmi budhdhi yOgam tham yEna mAm upayAnthi thE* ll” (I affectionately shower intelligence to those who desire to be with me all the time and who worship me such that they can use it as a path to attain me).
+
+**UNodu Osai URumAgi** – for those who are not interested in any of the ultimate benefits, he remains as the controller of the five senses such as taste, sound, touch etc which are enjoyed by them. Reference to only three of the five senses is symbolic for the other two too. This is applicable mostly to animals and those who are similar to animals for whom there is no engagement with the ultimate benefits of righteousness, material etc.
+
+**onRalAdha mAyaiyAy** – among these five sensory perceptions, apart from being the cause for their functioning, emperumAn is also the controller of primordial matter which evolves into various entities in samsAram, without distinction between what has been said and not said in SAsthrams (authentic texts). SvEthAsvathara upanishath 4-10 says “*mAyAnthu prakruthim vidhyAn mAyinanthu mahESvaram*” (Since prakruthi (primordial matter) is the cause for amazing creation, it is called as *mAyai*; one who impels it to act is *mahESvaran*, the supreme entity). Primordial matter is referred to as mAyai in upanishath, since it evolves into countless entities this way. The word *mAyai* also refers to amazement. Thus, instead of controlling only a few entities, as mentioned earlier, emperumAn conducts all entities appropriate to their karma (past deeds). Hence, he is said to have amazing characteristics.
+
+**pUNi pENum AyanAgi** – you conduct everything through your *sankalpam* (thought or vow). In order to protect your followers, in this world, you transform your *aprAkrutha* (not made of primordial matter) divine form into the divine form of a cowherd, just as you did in krishNAvathAram (incarnation as krishNa). Instead of protecting yourself, you were protecting the cows. *pUNi* refers to cows.
+
+**poyyinOdu meyyumAy** – when you incarnated and protected, you were not true to people like dhuryOdhana et al, who did not consider you as their refuge while you were true to people like pANdavas who took refuge under you. Didn’t nammAzhwAr too say in thiruvAimozhi 9-10-7 “*meyyanAgum virumbith thozhuvArkkellAm poyyanAgum puRamE thozhuvArkkellAm*” (he will fulfil the desires of those who take refuge under him, and shine, manifesting his ultimate form of being the goal; he will grant the wishes of those who pray for other benefits from him, without desiring him, and keep himself away from them)!
+
+**kANi pENum mANiyAy** – when the earth was taken possession of by mahAbali, you protected it so that it did not suffer, while you did not bother about your own form.
+
+**karandhu senRa kaLvanE** – oh the deceitful one, who hid yourself! Hiding himself refers to his taking a form by which none would think that he is the *sarvESvaran* (lord of all) and going to mahAbali, accepting that it belonged to mahAbali only and asking for it, as alms. Being deceitful refers to his ensuring that the words of mahAbali’s guru (mentor) did not enter mahAbali, through the beauty of his form and speech, bringing mahAbali under his spell, showing his small foot to mahAbali for taking three steps with that foot, and once mahAbali granted him, growing into a huge form to measure with his large foot. The last line *karandhu senRa kaLvanE* should be added to the last line of the previous pAsuram, *ninnai yAvar kANa vallar*, to get the meaning “who can know you, when you hide yourself, in a deceitful way?”
+
+We will next take up the 27th pAsuram of this prbandham.
+</details>
 </details>
 </details>
 
@@ -5938,6 +7719,86 @@ Even if You became the “thief” who concealed Yourself as a dwarf desiring a 
 “Joined with yoga beyond counting” may simply mean “while possessing this innumerable union of qualities, powers, and vibhūtis.” Or it may mean that, in order to bewilder Mahābali into granting the three paces without refusal despite the many reasons he might have for refusing, the Lord employed countless means and strategies; and that He possessed innumerable devices by which, without killing Mahābali, He could arrange the outcome so as to remain dear to both gods and asuras.
 
 Periyavāccāṉ Piḷḷai, while giving substantially the same overall meaning, assigns different meanings to several individual expressions. He takes “sky” as Paramapada. “Having a form of manifest knowledge” then refers to the six principal divine attributes signaled by “knowledge”: *jñāna, śakti, bala, aiśvarya, vīrya,* and *tejas*. These six belong to the very nature of the Supreme Self. The *mūrti* is the divine auspicious body fashioned so that those qualities become manifest; the phrase thus means “He who possesses that divine auspicious body.” “A realm beyond melody” may then mean a radiance inaccessible even to the Veda.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “Your eminence is far higher than the *chEthanAchEthana* (with and without knowledge) entities. Even if one were to know that, who could know the eminence of your divine form and auspicious qualities with which you measured this earth, impelled by your quality of simplicity?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*viN* – mUlaprakruthi (primordial matter) which is huge  
+*kadandha* – going beyond that  
+*sOdhiyAy* – having a basic nature which is enlightening to itself  
+*viLangu gyAnam* – jIvan (soul) who has knowledge which enlightens itself as the form  
+*mUrthiyAy* – having as form  
+*paN* – vEdham which has tune as its predominant character  
+*kadandha* – going beyond that  
+*thEsa* – with radiance  
+*mEvu* – appearing effulgently  
+*pAva nAsa* – being the opposite of lowliness  
+*nAdhanE* – Oh lord of all!  
+*eN* – count  
+*kadandha*– going beyond  
+*yOginOdu* – along with the mingling of auspicious qualities  
+*irandhu* – taking alms  
+*senRu* – going (to mahAbali)  
+*mANiyAy* – as a brAhamaNa student, vAmana  
+*maN* – earth  
+*kadandha* – measured  
+*vaNNam* – having the quality  
+*ninnai* – you  
+*madhikka vallar Ar* – who is capable of estimating?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You have enlightening yourself as your basic nature, going beyond the huge, primordial matter. You have jIvan, who has self-enlightening knowledge, as your form. Having a radiance which appears effulgent, you are beyond vEdham, which has tune as its predominant character. Oh lord of all! You, having countless, auspicious qualities, went to mahAbali, as a brAhmaNa student, and measured this earth, after taking it as alms. Who is capable of estimating you, having such qualities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**viN kadandha sOdhiyAy** – you have mUlaprakruthi (primordial matter), which has permeated all the places below paramapadham (SrI vaikuNtam), within yourself, as your *svarUpam* (basic nature); \[Despite having this mUlaprukruthi, which is an achEthana entity, lacking in knowledge\] emperumAn is a *svayam prakASa vasthu* (entity which enlightens itself). The term *viN* refers to mUlaprakruthi, just as it has been referred to by nammAzhwAr in his thiruvAimozhi pAsuram 1.1.8 “*surar aRivaru nilai viN*” (celestial entities will not know about prakruthi which is the causative factor for AkASam, ethereal layer). The reason for AzhwAr saying like this is due to the fact that bruhadhAraNyaka upanishath says in 5-8-6 “*AkASa Eva thath Othancha prOthancha*” (in mUlaprakruthi, which is called as AkASam, all the entities are interwoven in both warp (longitudinal) and weft (lateral) directions), in which the word *AkASa* refers to mUlaprakruthi \[AkASa refers to *viN* in thamizh\]. This confirms that emperumAn pervades mUlaprakruthi, which is a huge entity.
+
+**viLangu gyAna mUrthiyAy** – emperumAn has as his *SarIram* (physical form) the jIvAthma thathvam (living entity) which enlightens itself \[just like paramAthmA, the supreme entity\] and which has knowledge as its *svarUpam*. This confirms that he is even more subtle than the jIvAthma entity.
+
+Thus, with these two verses, just as it has been said in thaiththirIya upanishath nArAyaNavalli 9-1 “*aNOraNIyAn mahathO mahIyAn Athma guhAyAm nihithO’sya janthO*: l *thamakrathum paSyathi vIthaSOkO dhAthu*: *prasAdhAn mahimAnamISam* ll” (Smaller than the minutest, larger than the largest, paramAthmA resides in the heart of this jIvan, which is like a cave. paramAthmA is without any bonding with karma and is glory personified. jIvan is able to see that paramAthmA with the mercy of paramAthmA and is rid of his sorrows), emperumAn is shown as being larger than the largest entity and smaller than the smallest.
+
+**paN kadandha thEsa mEvu pAva nAsa nAdhanE** – Oh one who has radiance which cannot be estimated by vEdhams as your *svarUpam*, who is the opposite of all that is lowly and who annihilates the sins of sAmsAri jIvans who attain you! Since vEdham has *svarams* (tunes) such as *udhAththam, anudhAththam* etc, the word *paN* which denotes *svaram*, refers to vEdham in this context. Though emperumAn permeates both the chEthana and achEthana entities, as brought out in the first two verses of the pAsuram, their deficiencies will not touch him in any way. Also, he removes the deficiency in chEthana entity brought about by its constant contact with achEthana entity. Hence, AzhwAr calls him as *pAva nAsa nAdhanE*.
+
+**eN kadandha yOginOdu** – being together with countless auspicious qualities. *yOgu* is yOgam which means being together. Here, it refers to being together with auspicious qualities. bhagavath gIthA 11-8 also calls *yOgam* as auspicious qualities: “*na thu mAm SakshyasE dhrashtum anEnaiva svachakshushA* l *dhivyam dhadhAmi thE chakshu*: *paSya mE yOgaiSvaram* \|\|” (You cannot see my form with your physical eyes; I shall grant you *aprAkrutha* (not made of primordial matter) eye. You could see the cluster of my auspicious qualities which are divine).
+
+**irandhu senRu mANiyAy** – going to mahAbali, in the form of a student of vEdham, vAmana, seeking alms, making it appear as if his body had developed scars seeking alms.
+
+**maN kadandha vaNNam** – the manner in which you measured earth. In other words, using the reason that “I have to get back the three kingdoms lost by indhra to mahAbali” as an excuse, you had kept your divine feet on the heads of people in the fourteen worlds (seven worlds below earth, earth and six worlds above the earth).
+
+**ninnai** – you, who are distinct from the chEthana and achEthana entities, having eminence of your *svarUpam* which cannot be measured even by vEdhams, going to mahAbali after transforming yourself as a dwarf, seeing the quality of magnanimity in mahAbali, impelled by your quality of simplicity.
+
+**Ar madhikka vallarE** – who is capable of measuring your qualities? Could vEdhams estimate you? Could *vaidhikas* (those who follow vEdhams) who are eminent, know you? Could your eminence be known? Could your simplicity be known? Among your qualities of greatness, who can measure, which quality?
+
+There is another way to get the meanings of this pAsuram, as written mercifully by the vyAkyAthA, periya vAchchAn piLLai.
+
+**viN kadandha sOdhiyAy** – superior to paramapadham, having *dhivyAthma svarUpam* (divine, basic nature of the soul) which is self-illuminating. Here, the word *viN* refers to paramapadham. This verse refers to the greatness of emperumAn’s svarUpam which imbibes within it, even paramapadham, which is thrice as large as leelA vibhUthi (materialistic realm).
+
+**viLangu gyAna mUrthiyAy** – having a divine form manifesting knowledge, which is contained in the earlier mentioned *dhivyAthma svarUpam*. The word *gyAnam* mentioned in the verse is representative of the six divine qualities of *gyAna, bala, aiSvarya, vIrya, Sakthi* and *thEjas* (knowledge, strength, opulence, valour, power and effulgence). ahirbudhdhnya samhithai 6-25 says “*sadhA paSyanthi thE dhEvA*: *purusham pushkarEkshaNam* l *shAdguNya vigraham dhEvam thAdhruSyA cha SriyA yutham* ll” (nithyasUris constantly enjoy that paramapurushan (supreme entity) whose divine form manifests the six auspicious qualities of *gyAna, bala, aiSvarya, vIrya, Sakthi* and *thEjas*, who is together with SrIdhEvi and who has lotus-like eyes).
+
+**paN kadandha dhEsa mEvu pAva nAsa nAdhanE** – Oh lord of all, dwelling permanently in paramapadham which cannot be estimated by vEdham which has tune as its predominant feature, and who is the opposite of lowliness, capable of removing the deficiencies in samsAri jIvAthmAs. Here, the word *dhEsam* refers to paramapadham.
+
+**eN kadandha yOginOdu** – just as it has been mentioned in SvEthASvathara upanishath 6 “*parA’Sya Sakthir vividhaiva SrUyathE svAbhAvikI gyAna bala kriya cha*” (it is known that this paramAthmA (supreme entity) has manifold, superior power, natural knowledge, power and deeds (such as creation etc)), you have amazing strengths which are manifold and which cannot be estimated.
+
+**mANiyAy irandhu senRu** – transforming the divine form which is beyond one’s senses and which is inestimable, to the form of a mendicant, which is limited and which is visible to mahAbali’s eyes, and going to mahAbali for getting alms
+
+**maN kadandha vaNNam** – having the quality of (a) asking for three steps of land, measuring all the worlds below and above \[the earth\] through two steps, (b) showing a small foot while asking for alms and an enormous foot while measuring.
+
+**ninnai** – having an immeasurable greatness of *svarUpam,* having a divine form which manifests the auspicious qualities in that *svarUpam*, having paramapadham, which cannot be estimated by vEdham, as the abode and coming down to earth, impelled by your amazing power, such an entity like you.
+
+**Ar madhikka vallarE** – could anyone measure even one among all such greatness?
+
+We will next take up the 28th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -6324,6 +8185,79 @@ Pāsuram 107 explicitly names Sumāli; the interpretive issue there should be co
 
 The interpretation involving Mārīca is nevertheless the most natural. Even there, rather than treating *vilaṅgu* merely as “animal,” one can make it qualify Death/Yama. *Vilaṅgu* can mean obstacle, throwing, or shining. Yama, previously obstructed and made to tremble by figures such as Māli and Mārīca, now shone with delight when, after the Lord destroyed them, they arrived in his city to undergo the paths he administers. “Paṭaikkalam” means an implement of battle, a weapon; “many *paṭai*” likewise means many weapons.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr tells emperumAn “With your casual *sankalpam* (thought; vow), you are capable of carrying out all the actions of creation, including creating ocean which is the basis for creation. In the world thus created, in order to protect your followers, you lower your eminence, undertake many incarnations and eliminate the enemies of your followers through your divine weapons. No one is capable of knowing these wondrous activities”. This pAsuram is to be combined with the verse “*oruththarum ninAdhu thanmai innadhenna vallarE*” which will appear in the next pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pauva nIr* – ocean which is the basis for the universe  
+*padaiththu* – creating it  
+*padaiththa* – thus created  
+*pAr* – earth  
+*idandhu* – piercing and taking it  
+*aLandhu* – measuring it (after taking it as alms from mahAbali)  
+*adhu* – that earth  
+*uNdu* – keeping in your stomach during the dangerous time of deluge  
+*umizhndhu* – (later) spitting it out  
+*pauvanIr* – huge water \[ocean\]  
+*padaiththu*– created  
+*adaiththu* – built a dam on it  
+*mun* – earlier  
+*adhil kidandhu*– reclining on that ocean  
+*kadaindha* – churned  
+*peRRiyOy* – Oh one who has great majesty!  
+*midaiththa* – one who became angry  
+*mAli* – monster known as mAli  
+*mAli mAn vilangu* – sumAli, who had the strength of an animal; these monsters  
+*kAlan* – yaman’s  
+*Ur* – town  
+*puga* – to enter  
+*padaikkalam* – weapons  
+*viduththa*– directed  
+*pal* – many  
+*padai* – having many weapons  
+*thada* – huge  
+*kai* – having divine hands  
+*mAyanE* – Oh one with amazing activities!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is with amazing activities! You created the ocean which is the basis for habitation. Having created the word, you dug it out during creation; you measured it; you kept it in your stomach during deluge and later, spat it out; you built a dam on the ocean created; earlier, you reclined on that ocean; you had also churned it. You made the monsters mAli, who was angry, and sumAli, who had the strength of an animal, to enter the town of yama, by directing your weapons at them, through the many weapons which you have in your huge, divine hands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**padaiththa pAridandhu** – the verse should be rearranged as “*pauva nIr padaiththu pAr idandhu*“. As a prelude to creating the universe, you created the huge ocean, just as it has been mentioned in manu smruthi 1-8 “*sO’bhidhyAya SarIrAth svAth sisrukshur vividhA*: *prajA*: *l* *apa Eva sasarjAdhau thAsu bhIjam (vIryam) avAsrujath* ll” (Desiring to create many species of prajAs (creations) from his divine form, that paramAthmA (supreme entity) through his *sankalpam* (thought), created water first; in that water, he planted the seed (of his power)). From that, you created universe and then brahmA, the head of universe. You dug out earth, which was created by brahmA, which had got immersed in the waters of deluge, by transforming your divine form, which is enjoyed by nithyasUris (permanent dwellers of SrI vaikuNtam) into a wild boar, from the walls of the universe. For one who created the universe through your *sankalpam* itself, it would have been possible to take it out from the deluge through your *sankalpam* itself. However, in order to nurture faith among your followers who would think “It is emperumAn who would remove us from the deluge of samsAram”, you took the form of a boar.
+
+**aLandhu** – further, when mahAbali usurped earth, you incarnated as vAmana (dwarf) and retrieved it, after measuring it fully. This activity was also to nurture faith among your followers “to get back his possession, emperumAn would even come as a mendicant”
+
+**adhuNdumizhndhu** – during deluge, incarnating as *AlilaikkaNNan* (infant on a tender banyan leaf), you kept the three worlds in the small stomach, protecting them, ensuring that the worlds did not suffer while inside, and then spitting them out, at the end of deluge. While this activity too could have been carried out through *sankalpam*, it was done to make followers to have the faith that emperumAn has all the amazing powers, capable of re-creating materials which had been destroyed.
+
+**pauva nIr padaiththu** – verse to be rearranged as “*pauva nIr padaiththu adaiththu*“. This refers to your building a dam along the ocean for the sake of sIthAp pirAtti. While you had created oceans through your *sankalpam*, you chose one ocean to surrender to varuNa (lord of water), raised an army \[of monkeys and bears\] and then closed it \[by breaking the end of the dam\]. All these were carried out due to separation from your beloved \[sIthAp pirAtti\] and as a manifestation of your anguish.
+
+**mun adhil kidandhu** – with the thought “When celestial entities such as brahmA, Sivan et al are troubled by demons such as hiraNyan, rAvaNan et al, we should not be at too far a distance”, as well as to enable devotees to meditate on you, you came down from paramapadham and reclined in thiruppARkadal (milky ocean). SrI vishNu purANam 2-12-38 says “*jyOthImshi vishNur bhuvanAni vishNur vanAni vishNur girayO dhiSaScha* l *nadhyas samudhrAScha sa Eva sarvam yadhasthi yannAsthi cha vipravarya* ll” (Oh the greatest among brAhmaNas! All the radiances are vishNu only; all the worlds are vishNu only; all the forests, mountains and directions are vishNu only. Rivers and oceans are only vishNu. jIvans (souls) which as considered as ‘existing’ (since they are without any change) and achEthana entities (those without knowledge) which are considered as ‘not existing’ (since they keep changing constantly) are also vishNu only). While you have pervaded all the creations, and are close-by, you have incarnated with a divine form only to manifest that you keep striving to protect your followers.
+
+**kadaindha peRRiyOy** – oh one who has the eminence of churning the ocean in order to retrieve all the wealth lost by the celestial entities due to sage dhurvAsar’s curse! The word *peRRi* refers to inherent nature. While there was no compulsion that you had to churn the ocean in order to retrieve the lost wealth, this churning was done only in order to manifest your quality of striving to remove the hurdles faced by your followers.
+
+**midaiththa mAli** – mAli, the monster, who was angry
+
+**mAli mAn vilangu** – sumAli, another monster, who was very strong like an animal, but was insignificant. It could also be considered that since he had the conduct of an animal, he was considered as one.
+
+**mAn mAli** – (due to strength) sumAli was considered as the great mAli. Since the name *mAli* has already been considered and since emperumAn did not kill *mALiyavAn,* here the word *mAn mAli* should be taken as referring to *sumAli*.
+
+**kAlan Ur pugap padaikkalam viduththa** – emperumAn had used his chakrAyudham (divine disc) in order to send mAli and sumAli to yama’s town \[hell\]. Through this, it has been said that when it comes to removing the enemies of his followers, he engages in direct conflict with them, instead of killing them through his *sankalpam* and uses his weapons to annihilate them.
+
+**pal padaith thadakkai mAyanE** – Oh the amazing entity who holds many divine weapons in your well rounded, large, divine hands so that you could destroy the enemies of your followers at later points of time!
+
+We will next consider the 29th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०२९ परत्तिलुम् परत्तैयादि
@@ -6599,6 +8533,72 @@ In accordance with the sentiment, “Wherever I cry out, You are already before 
 
 “Born among men.” Scripture itself speaks of Him as the *nara* joined to the divine. “You became the embodiment of knowledge” may recall the teachings delivered in the Rāma and Kṛṣṇa incarnations. Or it may mean that He took His stand as the locus of devotion-shaped knowledge and protected those who surrendered. Another interpretation is that He incarnates as the many Ācāryas and teaches *tattva*, *hita*, and *puruṣārtha*. “Ninātu” is an extended phonetic form of *ninatu*, “Your.” “Can anyone?” means: no one can; is there even one who is capable?
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, it was said, just as it had been said in SrI vishNu purANam 5-22-15 “*manasaiva jagath srushtim samhArancha karOthi ya*: l *thasyAripakshakshapaNE kiyAnudhyamavisthara*: ll” (For one who is able to create and destroy the world through his mind, what great effort needs to be taken to kill his enemies?) that emperumAn is capable of creating and destroying the world through his *sankalpam* (thought or vow) and that such emperumAn will take many *avathArams* (incarnations) even for easy deeds due to his mercy towards his followers. In this pAsuram, AzhwAr says that the reasons for his doing this are: (a) the completeness brought about by his *parathvam* (supreme eminence), (b) the simplicity brought about by being the consort of *thiru* (SrI mahAlakshmi) and (c) the strong relationship \[with his followers\] which cannot easily be given up. He says that due to emperumAn’s such mercy, he takes many incarnations in *vyUha* (emperumAn’s state in *thiruppARkadal* (milky ocean) and *vibhava* (his state on earth) states and that none can estimate that his mercy is “like this”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paraththilum* – more than the three classes of AthmAs, which are superior to prakruthi  
+*paraththaiyAdhi* – you have distinguished svarUpam (basic nature)  
+*uraththilum* – on your divine chest too  
+*oruththi thannai* – periya pirAttiyAr (SrI mahAlakshmi) who is unique and the main consort  
+*vaiththu* – making her reside permanently  
+*ugandhu* – enjoying the togetherness with her  
+*pauva nIr* – water of the ocean  
+*aNai* – on the mattress  
+*kidandhu* – reclining in the form of anirudhdha  
+*adhanRiyum* – further  
+*naraththilum* – (despicable) human species too  
+*piRaththi* – you incarnated in the forms of Sr rAma, krishNa et al  
+*nAdha* – Oh lord, without any reason!  
+*gyAnamUrthi AyinAy* – Oh one who has knowledge as svarUpam (basic nature)  
+*oruththarum* – none among even vEdhams or those who are with knowledge, and who follow vEdhams  
+*niNadhu thanmai* – your one nature of mercy  
+*innadhenna* – to estimate and say that it is ‘like this’  
+*vallarE* – is capable?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord, \[who is the lord\] without any reason! Oh one who has knowledge as basic nature! You have a distinguished svarUpam which is beyond the three classes of AthmAs (badhdhAthmAs, those who are bound to samsAram, mukthAthmAs, who were earlier in samsAram but have got liberated from it and reached SrI vaikuNtam and nithyAthmAs, the permanent dwellers of SrI vaikuNtam, who have never had any contact with samsAram). You have periya pirAttiyar, who is unique and your main consort, permanently on your divine chest, enjoying her proximity. You recline on the waters of thiruppARkadal, as a mattress, in the form of anirudhdha. You have incarnated as SrI rAma, krishNa et al in the human species, which is despised by celestial entities. No one, among vEdhams and those who follow vEdhams and are knowledgeable, could estimate your quality of mercy and say that ‘You are like this’
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**paraththilum paraththai Adhi** – Just as it has been said in SrI vishNu purANam 1-2-10 “*para*: *parANAm parama*: *paramAthmAthma samsthitha*: l *rUpavarNAdhi nirdhESa viSEshaNa vivarjitha*: ll” (paramAthmA (supreme entity) who is greater than the greatest, who is without anyone superior to him, does not have the distinctions which are common to *prAkrutha* (made from primordial matter) entities such as colour, form etc and name), emperumAn is more eminent than the three types of AthmAs (badhdha, muktha and nithya) which are, in themselves, superior to mUla prakruthi which is an achEthanam (without knowledge). This \[being superior to all\] is emperumAn’s svarUpam.
+
+Next, we should consider the verse *uraththilum oruththi thannai vaiththu ugandhu*. Isn’t being the consort of periya pirAttiyAr, a greater eminence to emperumAn’s svarUpam than the Athma svarUpam mentioned in the first part!
+
+**uraththilum** – through the usage of *um* (also), it is shown that periya pirAttiyAr is together with emperumAn in his svarUpam also. Since she is the *svarUpa nirUpaka bhUthai* (the entity who identifies emperumAn’s basic nature), periya pirAttiyAr’s svarUpam will be together in all the contexts of emperumAn’s svarUpam. Further, for the other consorts of emperumAn, residing permanently in his divine chest is not mentioned and is mentioned only for periya pirAtti. Hence, the term *uraththilum* manifests periya pirAttiyAr’s exclusive distinction, which is not seen with other consorts.
+
+**oruththi** – unparalleled. Just as nammAzhwAr has mentioned in thiruvAimozhi 9-2-10 “*vadiviNai illA malar magaL*” (SrI mahAlakshmi, born on a lotus flower, is without match in her form), among the consorts of emperumAn, she is without match in her divine form and basic nature. Since she is the head of the three classes of AthmAs and is the reigning consort of emperumAn, she is referred to as *oruththi* (unique).
+
+**thannai vaiththu** – She resides permanently in the divine chest of emperumAn without leaving even for a moment due to emperumAn’s sweetness, just as it has been said by nammAzhwAr in thiruvAimozhi 6-10-10 “*agalagillEn iRaiyum enRu*” (I will not leave \[emperumAn\] even for a moment). Since she is so totally engaged with him, he too cannot separate from her even for a moment and hence keeps her in his chest always.
+
+**ugandhu** – just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 16-5 “*thulya SeelA vayOvruththAm thulyAbhijanalakshaNAm* l *rAghavO’rhathi vaidhEhIm tham chEyam asithEkshaNA* ll”  
+(SrI rAma is well suited to sIthAp pirAtti with her well-matched character, age and conduct; with well-matched lineage and characteristics, this black-eyed sIthA is also suited to him), you have enjoyed togetherness with periya pirAtiyAr who has well-matched auspicious qualities, age and conduct.
+
+**pauva nIr aNaik kidandhu** – protecting chEthanas, who are to be protected, happens as an outlet for the happiness which results from affection towards periya pirAttiyAr. Thus, you have incarnated as anirudhdha and reclined on thiruppARkadal, using the water of the ocean as your mattress. Just as vishNu dharmam 41-30 says “*andhakArE’thithIvrE cha narasimham anusmarEth* l *tharathyakhila dhu*:*kkhAni thApArthIO jalaSAyinam* ll” (In pitch darkness, let the chEthana think of narasimha perumAL. When suffering from sorrows, let him think of the supreme entity who is reclining in thiruppARkadal; (by thinking this way), he crosses all hurdles), this talks about the great quality of reclining in thiruppARkadal, even when had desired it, to be the refuge for those who are suffering from sorrows. Reference to anirudhdha here is representative of SankarshaNa and pradhyumna too, who are the other two incarnations in vyUham (thiruppARkadal).
+
+**adhanRiyum** – when chith (with knowledge) entities were lying together with achith (without knowledge) entities during deluge, without any knowledge, you had given them forms and names, when creation started. Through your mercy, you gave them SAsthras (sacred texts which tell them what they should and what they should not do). When brahmA, Siva et al were troubled by monsters and demons, you removed their troubles. Thus, not being satisfied with protecting them through your three vyUha forms, going beyond….
+
+**naRaththilum piRaththi** – chAndhOgya upanishath 3-14-2 says of emperumAn “*sarva gandha*: *sarva rasa*:” (he is the repository of the good fragrances and all the good tastes). You, having such an *aprAkrutha* divine form, incarnated in the form of a human being, a species detested by brahma et al, as one among them, with the divine forms of SrI rAma, krishNa et al. Reference to human species is representative of celestial, animal and plant species too. kUraththAzhwAn \[one of the prominent disciples of SrI rAmAnuja\] mercifully says in his varadharAja sthavam 17 that emperumAn has incarnated in many species: “*iyam vai vaiyUhI sthithratha kilEchchAvihruthayE* *vibhUthInAm  madhyE suranarathiraSchAmavatharan* l *sajAthIyas thEshAmithi thu vibhavAkyAmapi bhajan* *karISa*! *thvam pUrNO varaguNagaNais thAn sthagayasi* ll”  
+(Oh varadharAja! The regulation of your auspicious qualities is apt only for your vyUha state. Beyond that, when you incarnate as celestial, human, animal species, in order to play just as you like, with a name of vibhavAvathAram (incarnating as SrI rAma, krishNa et al), even though you are complete with your auspicious qualities, you hide those qualities since you want to be one among the respective celestial, human or animal species).
+
+**nAdha** – Oh one who has all the entities with you! The implied meaning is that you incarnate in various species since the owner cannot give up on his possessions.
+
+**gyAna mUrthiyAyinAy** – you have gyAnam as your svarUpam. This speaks about the abundance of knowledge in him, in order to know the path for protecting chEthanas, mentioned earlier. Even if one were the owner, if he does not know the way to protect his possessions, could he protect them? Is it so difficult to know the path to protect the chEthanas? Since the tastes of the chEthanas are varied, in order to correct them, emperumAn has to deploy several methods such as giving them SAsthram, instructing them through an AchAryan (guru, preceptor), manifesting his divine beauty, manifesting his auspicious qualities etc. These could be carried out only by emperumAn and by no one else.
+
+**oruththarum ninAdhu thanmai innadhu enna vallarE** – could vEdhams or the knowledgeable ones who follow such vEdhams, measure and say that your mercy is to this extent? The implied meaning is that it is impossible for anyone to know the extent of emperumAn’s mercy when he undertakes lowly incarnations, which are incongruent with his eminence, in order to protect the samsAris, when they destroy their svarUpam of *SEshathvam* (being servile to emperumAn) and sever their relationship with emperumAn.
+
+Next, we will take up the 30th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०३० वॆण्डिरैक्करुङ्गडल् शिवन्दु
@@ -6791,6 +8791,72 @@ Jambūdvīpa itself is divided into seven regions or *varṣas*: Bhārata, Kimpu
 
 There is also a later narrative, not found in the Vālmīki Rāmāyaṇa but said to underlie traditions such as Kampaṉ’s Rāmāyaṇa: while playing with a toy-bow in childhood, Rāma shot an arrow playfully at Mantharā’s hump, and for that reason she later incited Kaikeyī to deprive him of the kingdom. Some take that episode here. Yet the hump did not literally disappear “inside” her body; one could say it was struck inward and later rose again because it still had much work to perform. Another wordplay takes “the hunchback entered the interior” to mean that Mantharā entered Kaikeyī’s palace; because of that, Rāma entered the forest, loosed His bow, won victory, and became renowned as the victorious archer. Or the sense may be that when the hunchback who had intended Rāma’s destruction by sending Him to the forest heard that He had instead conquered Khara, Dūṣaṇa, Rāvaṇa, and the rest and become the triumphant bowman, shame made her very hump seem to sink back into her body.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, the term *naraththilum piRaththi* referred to his incarnations in human species, in general. In the pAsuram prior to that (28^(th) pAsuram), through the verse *adhuNdu umizhndhu* his incarnation as *AlilaikkaNNan* (infant on a tender banyan leaf) was spoken. Combining these two, in this pAsuram, AzhwAr engages with the innocence, beauty and power of *AlilaikkaNNan* and in the playful and valorous deed of SrI rAman, who incarnated as a human.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAnagamum* – svarga lOkam (heaven)  
+*maNNagamum* – bhUmi (earth)  
+*Ezh veRpum* – seven anchoring mountains  
+*Ezh kadalgaLum* – seven oceans  
+*pOnagam seydhu* – swallowing them  
+*Alilai*– on a tender banyan leaf  
+*thuyinRa* – one who reclined  
+*puNdrIganE* – Oh one with lotus-like eyes!  
+*thEn* – honey  
+*sey* – filled with  
+*agam* – having the internal region  
+*thaN* – being cold \[comfortable\]  
+*naRu* – having fragrance  
+*malar thuzhAy* – made of thuLasi flowers  
+*nal* – good \[beautiful\]  
+*mAlaiyAy* – Oh one who has divine garland!  
+*kUn* – hunchback  
+*agam puga* – to disappear inside the body  
+*theRiththa* – drawing the bow with balls made of clay  
+*koRRa* – victorious  
+*villi* – one who has the bow  
+*allaiyE* – aren’t you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has eyes like a lotus flower! You swallowed heaven, earth, the seven anchoring mountains, the seven seas and then reclined on a tender banyan leaf. Oh one who has a cool, fragrant, nice, divine garland filled with honey! Aren’t you the one who drew your victorious bow and shot the clay balls on the hunchback and made it go into the body?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAnagamum maNNagamum** – svargam (heaven) along with the celestial entities such as indhra et al, the materials which they enjoy, the implements (means) to enjoy those materials and the places where they enjoy these materials; similarly, the chEthana and achEthana entities on bhUmi (earth). Here, the words *vAnagam* (heaven) and *maNNagam* (earth) refer to the people who inhabit these places, just as it is mentioned in the saying “*manjA*: *krOSanthi*” which literally means that the bed is crying while figuratively, it refers to the people who are lying on the bed, who are crying. Only those who are in these worlds suffer during the time of deluge. Thus, this verse says that celestial entities such as indhra et al, who are worshipped by those who are on earth and who grant them the benefits desired by the people on earth, and the people on earth who worship the celestial entities, are all uniformly protected by emperumAn, without any difference between them, during the threatening time of deluge.
+
+**veRpum** – the seven anchoring mountains (such as mEru etc) which sustain earth. Here too, this implies that during the time of deluge, without any distinction, earth, which is sustained and the seven anchoring mountains which sustain earth, are together protected by Alilaik kaNNan (emperumAn on tender banyan leaf) alone. The term *veRpu* denotes all the immovable botanical entities.
+
+**Ezh kadalgaLum** – The seven oceans which separate the seven *dhvIpams* (land masses) such as *jambhu dhvIpam, plaksha dhvIpam* etc. The term *kadal* also includes all the creatures which inhabit the oceans. Thus, emperumAn is the protector for entities such as indhra et al who are worshipped, people who worship them, the mountains which sustain earth, earth which is sustained, oceans and the creatures which inhabit the oceans, without any distinction.
+
+**pOnagam seydhu** – swallowing them. For a protector, the act of protection is as desired as food is desired by a person who is hungry. katOpanishath 1-2-25 says “*yasya brahma cha kshathram chObhE bhavatha Odhana*: *mruthyur yasyOpasEchanam*” (for that brahmam for whom brAhmaNa and kshathriya people become food and yaman (lord of righteousness) becomes the pickle); brahma sUthram 1-2-9 says “*aththA charAcharagrahaNAth*” ((in the aphorism *yasya brahma* cha) one who is spoken of as eating, is paramAthmA only; this is because the chEthana and achEthana entities, which are moving and stationary, are considered as food). Thus, these two authentic texts too spoke of these entities as being food for paramAthmA.
+
+**Alilaith thuyinRa** – reclining on a tender banyan leaf, apt for the form of infant.
+
+**puNdarIganE** – Oh one who has limbs which are like lotus flower! Just as thiruvAimozhi 2-5-1 says “*senganivAy sengamalam*” (the divine reddish fruit-like mouth is like a reddish lotus), thiruvAimozhi 2-5-4 says *“kaN pAdham kai kamalam*” (the divine eyes, feet and hands are like lotus flower). Thus, since emperumAn’s divine mouth, divine eyes, divine feet and divine hands are like lotus flower which had just then blossomed, he is apt to be referred to as *puNdarIgan*. Alternatively, this could be considered as emperumAn whose entire divine form is similar to a blossomed lotus flower. The implied meaning is that the happiness felt by him since he is keeping the worlds in his divine stomach and protecting them manifests itself in his divine form, in a radiant manner.
+
+**thEnagam sey** – *thEn* could be considered as referring to beetles, in which case this will refer to beetles which are carving out the inner regions of thuLasi. Alternatively, *thEn* could be considered as referring to honey, in which case this will refer to thuLasi flower which is full of honey.
+
+**thaNNaRu malarth thuzhAy** – just then blossomed thuLasi flower which is invigoratingly cool and is fragrant.
+
+**nan mAlaiyAy** – this could refer to the divine garland which is more beautiful than his divine chest. Or, it could refer to ‘distinguished garland’ which tells all, that he is the one who protects everyone. Thus, until now, we have enjoyed the amazing power which is natural to emperumAn, the beauty of his limbs which are like lotus flower and the beauty brought about by the decoration with thuLasi garland.
+
+**kUn agam pugath theRiththa** – one who shot the balls of hardened clay from his bow in order to push back the hump on the back of the body, into the body. When SrI rAma was a child, he shot the balls of clay, playfully, at the hunched back of kUni \[kaikEyi’s servant\]. This shows that a playful act, indulged in when he was young, became the reason for annihilating rAvaNa et al in later years \[kUni stopped the coronation of SrI rAma because she wanted to take revenge for his shooting clay balls at her\]. When he is the entity to protect everyone, everything with him becomes a protecting device.
+
+**koRRa villi allaiyE** – when SrI rAma held the bow, demons such as rAvAna et al, who saw his bow and his divine hand, had their stomachs churning. Such was his valour! The word *koRRam* refers to victory and strength. While “*vata dhaLa SAyi*” (one who reclined on a tender banyan leaf) who was referred to as puNdarIganE \[in the earlier part of the verse\] and SrI rAma, who was referred to as *koRRa villi* are different incarnations, since they denote the same emperumAn, they appear as one to AzhwAr, with one being in the stage of child and another, in the stage of youth.  Starting from this pAsuram, until the 34^(th) pAsuram, for five pAsurams, the verse *mAyam enna mAyam* which appears at the end of the 34^(th) pAsuram, appears as the one denoting an activity.
+
+Next, we will take up the 31st pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०३१ कालनेमि कालऩे कणक्कु इलाद कीर्त्तियाय्
@@ -6974,6 +9040,61 @@ Thus the pāsuram teaches that even those who have been favorable to the Lord ma
 Because the third line specifically concerns the Ocean-king, the fourth line is generalized while keeping him in mind. Earlier pāsurams showed the bow’s prowess against genuine enemies. Here its very different operation toward one who returns to refuge is made clear.
 
 The elders also interpret the fourth line in a liberation-centered way: “O One who causes the minds of those devotees who seek You alone, with no independent end, to be freed from attachment to anything else.” On that interpretation surrenderers such as Vibhīṣaṇa can also be intended. “Mūrti” may mean Master. If it means the divine auspicious body, the sense is that He incarnated precisely to produce this freedom: on merely seeing that divine form, the mind no longer wanders toward other objects. The word thus praises the unsurpassed attraction of His body.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr enjoyed the protective deeds carried out by emperumAn during his incarnations. In this pAsuram, he enjoys the beneficial deeds carried out by emperumAn for the sake of those who attain him, during those incarnations
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kAlanEmi* – for the monster called as kAlanEmi  
+*kAlanE*– Oh one who became yama (lord of death)!  
+*kaNakku* – a count  
+*ilAdha* – without  
+*kIrthiyAy* – Oh one who has fame!  
+*gyAlam Ezhum* – worlds such as earth  
+*uNdu*– swallowing  
+*paNdu* – at the end of the previous kalpa (day time of brahmA, equal to 1000 chathur yuga, with each chathur yuga being composed of 4.32 million years)  
+*Or bAlanAya* – a unique child  
+*paNbanE* – Oh one who has the nature!  
+*vElai* – ocean waters  
+*vEva* – for it to boil over  
+*vil* – bow  
+*vaLaiththa* – one who drew  
+*vel* – to be victorious  
+*sinaththa* – having anger  
+*vIranE* – oh warrior!  
+*nin pAlarAya* – those who are with you  
+*paththar*– devotees, their  
+*chiththam* – mind  
+*muththi* – without attachment (towards anything else)  
+*seyyum* – one who carries out  
+*mUrthiyE* – Oh one who has the greatness!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who became yama for the monster, kAlanEmi! Oh one who has unlimited fame! Oh one who has the nature of a unique child who swallowed all the worlds, at the end of the previous kalpa! Oh the warrior who victoriously drew the bow, in anger, such that the ocean waters boiled over \[in fear\]! Oh one who has the greatness of removing the attachment towards worldly pursuits in the minds of your devotees!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kalanEmi kAlanE** – Oh one who was the lord of death for the monster kAlanEmi too! Through this it is implied that for those who desire liberation and attain you \[referring to emperumAn\], you remove the sins which are hurdles in attaining you, just like you removed kAlanEmi. Sins are the manifestation of emperumAn’s anger \[when devotees do not obey SAsthras\] and which, emperumAn endures due to pirAtti’s (SrI mahAlakshmi’s) *purushakAram* (recommendatory nature). Since AzhwAr was fearful of those sins, he makes kAlanEmi as a simile for them.
+
+**kaNakkilAdha kIrthiyAy** – Oh one who has the fame of having countless auspicious qualities such as *saulabhyam* (simplicity), *sauSeelyam* (easy approachability) etc which help your devotees to attain you! nammAzhwAr, in his thiruvAimozhi 10-9-7 says “*kudandhai em kOvalan kudiyadiyAr*” (those who have been servitors for generations to my kaNNan who is reclining in thirukkudandhai (present day kumbakONam)), confirming that the qualities such as *saulabhyam* are famous in SrI vaikuNtam too! emperumAnAr (bhagavadh rAmAnujar) too, in his SaraNAgathi gadhyam , soon after mentioning *SrI vakuNtanAtha* (Oh the lord of SrI vaikuNtam), says “*apAra kAruNya sauSeelya vAthsalya audhArya aiSvarya saundharya mahOdhadhE*” (Oh one who is like an ocean of auspicious qualities such as mercy, approachability, forbearance, magnanimity, opulence, beauty etc), implying that these qualities are present in SrI vaikuNtam too.
+
+**gyAlam Ezhum uNdu paNdOr bAlanAya paNbanE** – this mentions the benefits given by emperumAn to chEthanas after they attain him. Oh one who reclined on the tender banyan leaf, after swallowing earth with its seven dhvIpams (Islands) such as jambu, plaksha etc, at the end of the previous kalpam, having an amazing power as your unique nature! *paNbu* – natural quality. By referring to *gyAlam Ezhum*, this includes the three worlds, viz. nether, earth and upper. This implies that emperumAn has the power to make the samsAri (dweller of samsAram, the materialistic realm) who has as his nature, going after worldly pursuits, to become a servitor to emperumAn as his nature. emperumAn has the power to transform a person such as rAvaNa, who had said, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 36-11 “*dhvidhA bhajyEyamapyEvam na namEyam thu kasyachith* l *Esha mE sahajO dhOsha*:*svabhAvO dhurathikrama*: ll” (Even if split into two, I will not bow down to anyone like this. This is my fault, from birth. One’s nature cannot be crossed) to a person who had said, just like lakshmaNa did, as said in SrI rAmAyaNam ayOdhyA kANdam 53-31 “*na cha sIthA thvayA hInA na chAhamapi rAghava* l *muhUrthamapi jIvAvO jalAnmathsya vivOdhruthau* \|\|” (Oh rAghava! Once sIthA separates from you, she will not exist; I too (when separated from you) will not have existence. (even if we exist) just like a fish which has been separated from water, we will be alive for just one muhUrtham (48 minutes))
+
+**vElai vEva vil vaLaiththa vel sinaththa vIranE** – Oh warrior, who has the anger which will win over enemies, who drew the bow in such a way that ocean would burn to ashes just like a stack of hay! This implies that he will casually remove the hurdles of his followers which prevent them from enjoying him.
+
+**nin pAlarAya paththar chiththam muththi seyyum mUrthiyE** – for those devotees who expect no benefit from you, other than you, you have the greatness of removing from their minds thoughts such as following other means or seeking other benefits, just as it has been mentioned in paramasamhithai SlOkam “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi* l *thadhyathA tharuNa vathsA vathsam vathsO vA mAtharam* \| *chAyA vA sathvamanugachchEth thathAprakAram* ll” (Just like a cow which has a tender calf follows the calf, just as the calf follows the cow, just as a shadow follows a person, in the same way, (mukthAthmA) follows parama purushan (supreme entity) wherever he goes). We have to add the sequence “How amazing is this!”. AzhwAr says that emperumAn makes those who think of these rare acts of emperumAn, to think of only emperumAn and nothing else.
+
+Next, we will take up the 32nd pAsuram of this prabandham.
+</details>
 </details>
 </details>
 ### ०३२ कुरक्किनप्पडैकॊडु कुरैकडलिन्
@@ -7169,6 +9290,73 @@ Did You, because You appeared as a little Vāmana brāhmaṇa, fear the heroic m
 “Without even one compassion, spreading…” It is improper, ordinarily, to ruin one who has given to you. Yet You did not think, “Let me leave him at least one pace and take the rest.” Without apparent pity You expanded Your foot and measured everything. A variant reading, “without leaving anything for him to remain in,” is found, but there is not sufficient basis to reject the received reading “without any compassion” in favor of that conjecture.
 
 “Lotus-footed.” The Āḻvār is enraptured that for the sake of favoring the gods You even forgot the tenderness of Your own lotus-feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “When emperumAn defeats enemies of his followers and carries out their act, there are instances when he carries out a righteous war just as he did like *chakravarthith thirumagan* (SrI rAma, the son of emperor dhaSaratha) defeating demons; there are also instances when he went to mahAbali as a mendicant and won in a deceitful manner. There is no compulsion for him to do only in a particular manner in destroying the enemies of followers”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kurakku* – monkeys’  
+*inam* – troop  
+*padai*– army  
+*kodu* – taking it  
+*kurai* – boisterous  
+*kadalin* – ocean’s  
+*mIdhu* – on top  
+*pOy* – going, after building a divine dam  
+*arakkar* – demons such as rAvaNa et al  
+*angu* – there  
+*aranga* – to hide in fear  
+*vem* – fiery  
+*saram* – divine arrows  
+*thurandha* – shot  
+*Adhi*– great warrior  
+*nI* – only you  
+*irakka* – to go for taking alms  
+*maN* – earth  
+*koduththavaRku* – for mahAbali, who gave  
+*irakkam* – a place to reside  
+*onRum inRiyE* – not having even a foot  
+*parakka* – (your divine foot) spread widely  
+*vaiththu*– kept  
+*aLandhu koNda*– one who measured  
+*paRpa* – like a lotus  
+*pAdhan* – one who has divine feet  
+*allaiyE* – aren’t you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the great warrior who took an army of troops of monkey on top of the boisterous ocean, after building a dam on it. You shot divine, fiery arrows on demons there such that they hid themselves in fear. Aren’t you the one with divine feet which are like lotus, with which you measured the land given by mahAbali by keeping them spread out in such a manner that there was no place for mahAbali to reside?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kurakkinap padikodu** – taking monkey troops as the army
+
+**kurai kadalin mIdhu pOy** – the troops of monkey were in fear, wondering “How do we cross this ocean?” since the ocean was boisterous and in a state of agitation. A dam was built on top of the ocean with stones, over which the monkeys walked across. This implies that emperumAn is capable of controlling strong entities such as ocean with weak entities such as monkeys.
+
+**arakkar angu aranga** – demons were confident that “Due to the strength of boons that we have acquired as well as the strength of our shoulders, there is none matching us”. However, after seeing this impossible-to-achieve task \[of crossing the ocean\], they were in a state of fear, not knowing as to what they should do. The word *arakka* refers to hiding; hiding out of fear. The word *arakka* has got modified as *aranga*, with the sound ‘k’ transforming to the sound ‘ng’, thus *arakka* became *aranga*.
+
+**venjaram thurandha** – one who shot arrows which were cruel and fiery, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam SlOkam 46-22 “*dhIptha pAvaka sangkASai*: *Sithai: kAnchanabhUshaNai*: l *na thvAmichchAmyaham dhrashtum rAmENa nihatham Sarai*: ll” (I do not wish to see you killed by SrI rAma whose arrows are like burning fire, sharp and decorated with gold).
+
+**Adhi nI** – you are the leader among warriors. Since SrI rAma, in this avathAram (incarnation) considered himself as a human being, till the end, the term *Adhi* cannot be taken as referring to his being the causative factor. We have to consider the verse to mean “You filled up ocean which was a protective layer for lankA, destroying the protection, made the demons fear in their hearts, destroyed them with your arrows; with all these rare activities, you are the leader of the warriors”. The word *Adhi* refers to leadership, here.
+
+**irakka maN koduththavaRku** – When you went to seek alms, mahAbali did not say “I will not grant”; he did not pay heed to the words of his preceptor Sukran who said “Do not grant”. For mahAbali, who granted you earth
+
+**irakam onRu inRiyE** – without leaving even a small space \[to reside\]
+
+**parakka vaiththu aLandhu koNda** – you showed your small foot, asking for three steps of land with that foot. \[Once he granted that\] you spread the foot wide and measured all the worlds under his control, with two steps.
+
+**paRpapAdhan allaiyE** – you have a divine name in SrI vishNu sahasranAmam ’’*pushpahAsa*’’ referring to a garden of lotus flowers. With such soft feet, aren’t you the one who measured rough forests, streams, hills, valleys etc? You did not look at your soft feet; you did not look at mahAbali’s magnanimity; you did not bother about indhra who was desiring something else and not you; you only considered that “Didn’t this indhra ask *me* for help?” and carried out his task. We have to add the hidden words “How amazing is this!” to get the full meaning.
+
+Next, we will consider the 33rd pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -7419,6 +9607,69 @@ This is especially beautiful when the Āḻvār contemplates the Lord together w
 
 “Puṇḍarīka.” In the same Upaniṣadic passage about the golden Person, His divine eyes are described as lotus-like (*puṇḍarīka*). For the broader senses of the word *puṇḍarīka*, see the discussion under pāsuram 30.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr said that when it comes to protecting followers, emperumAn does not have any compulsion about the path in which he would protect them. In this pAsuram, he says that when it comes to attaining emperumAn, there is no rule that only those who are in a particular class could attain him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*min* – like lightning  
+*niRaththu* – having radiance  
+*eyiRu* – having teeth  
+*arakkan* – rAvaNan  
+*vIzha* – to perish  
+*vem* – cruel  
+*saram* – arrows  
+*thurandhu* – shot  
+*pinnavaRku* – vibhIshaNAzhwAn, brother of that rAvaNan  
+*aruL purindhu* – showering mercy  
+*arasu* – kingdom  
+*aLiththa*– one who gave  
+*peRRiyOy* – one who has the nature!  
+*nal* – appearing nice  
+*niRaththu* – having complexion  
+*or* – being unique  
+*in* – sweet  
+*sol* – having words  
+*Ezhai* – one who is desirous (towards you)  
+*pinnai* – for nappinnaip pirAtti  
+*kELva* – one who is dear!  
+*mannu* – permanent  
+*sIr* – having qualities such as magnanimity  
+*pon* – desirable like gold  
+*niRaththa* – beauty of limbs  
+*vaNNanAya* – beauty of entire form  
+(one who has all these)  
+*puNdarIgan* – one with lotus like eyes  
+*allaiyE* – are you not?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The demon rAvaNan had his teeth with the radiance of lightning. You destroyed such rAvaNan with your cruel arrows and gave the kingdom to his younger brother, vibhIshaNan. Oh one who has such a nature! nappinnaip pirAtti was unique, having a nice complexion, sweet words and was desirous of you. Oh one who was dear to her! Aren’t you the one with permanent qualities such as magnanimity etc, with beauty of limbs which are like gold and with beauty of entire form, having lotus like eyes?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**minniRaththu eyiRRarakkan** – rAvaNan who has teeth which are radiant like lightning. This implies that he has the pride of having power in his shoulders. The term *arakkan* refers to his being born in the clan \[of demons\] who use that power, only to harm others. Only the good people’s shoulder power would be a refuge for those who have noble qualities.
+
+**vIzha venjaram thuRandhu** – shooting cruel arrows which are fiery in order to destroy that rAvaNan.
+
+**pinnavaRkaruL purindhu arasaLiththa peRRiyOy** – Oh one who has the affable quality of showering your mercy on vibhIshaNan, brother of rAvaNan, and gave the kingdom to him! You considered only the surrendering act of vibhIshaNan and not that he was the younger brother of rAvaNan. vibhIshaNan, when he came to surrender to SrI rAma, said, as in SrI rAmAyaNam yudhdha kANdam 17-16 “*sOham parushithasthEna dhAsavachchAvamAnitha*: l *thyakthvA puthrAmScha dhArAmScha rAghavam SaraNam gatha*: ll” (Reviled and humiliated by him (rAvaNa) like a slave, I, leaving my children and wife, have come to surrender to SrI rAma). He did not consider the words of sugrIva et al who said, as in SrI rAmAyaNam yudhdha kANdam “*vadhyathAm badhyathAmapi*” ((let this vibhIshaNan) be beaten up; be tied down), but showered his affection and mercy, just as it has been said in SrI rAmAyaNam yudhdha kANdam 18-3 “*mithrabhAvEna samprAptham na thyajEyam kathanchana* l *dhOshO yadhyapi thasya syAth sathAmEtha dhagarhitham* ll” (By any means, I do not desert anyone who arrives with a friendly appearance, even if he has a defect. His acceptance is irreproachable, in the eyes of good men). Further, SrI rAma says in SrI rAmAyaNam yudhdha kANdam 18-33 “*sakruth Eva prapannAya thavAsmIthi cha yAchathE* l *abhayam sarvabhUthEbhyO dhadhAmyEthath vratham mama* ll” (For one who surrenders to me once, with the pathos of a friend and says ‘I am your servitor’ I give the assurance of protection from all creations. This is my solemn pledge). Though vibhIshaNan was not interested in the kingdom, merely because of the reason for which vibhIshaNan came to him \[just as mentioned in the first SlOkam under this sub-heading\], SrI rAma gave the kingdom to vibhIshaNan. AzhwAr is amazed with this great quality. The word *peRRi* refers to quality.
+
+**nanniRathor insol Ezhai pinnai kELva** – you are dear to nappinnaip pirAtti who has a good complexion and sweet words, and who is much engaged with you. In the first of the pAsuram, emperumAn’s involvement with vibhIshaNan was mentioned. In the third line, emperumAn’s involvement with nappinnaip pirAtti has been mentioned. Since both have been mentioned together, just as nappinnaip pirAtti’s *rUpa guNam* (qualities of her form) and *Athma guNam* (qualities of her AthmA) are dear to emperumAn, SrI vibhIshaNAzhwAn is also dear to emperumAn.
+
+**mannu sIr ponniRaththu vaNNanAya puNdarIgan allaiyE** – aren’t you the one with permanent qualities such as magnanimity, with a beautiful divine form and with lotus-like divine eyes, just as it has been mentioned in chAndhOgya upanishath 1-6 and 1-7 “*ya EshO’ntharAdhithyE hiraNmaya*: *purushO dhruSyathE hiraNyaSmaSrur* *hiraNya kESa ApraNakhAth sarva Eva suvarNa*: l *thasya yathA kapyAsam puNdarIkam EvamakshiNI* ll” (This supreme entity who is seen amidst sUrya (solar galaxy) with a beautiful, golden hued form, has a beautiful, golden moustache and golden hair; he has two divine eyes which are like lotus, blossomed by sun), as well as it has been said in manu smruthi 12-122 “*praSAsithAram sarvEshAmaNIyAmsamaNIyasAm* l *rukmAbham svapnadhIgamyam vidhyAththu purusham param* ll” (It should be known that parama purushan (supreme entity) controls all entities, that he has radiance like melted gold and that he is apt to be known through knowledge similar to the (amazing) intelligence gathered in dreams). We should add the world “How amazing is this!” here. \[Normally, the words *niRam* and *vaNNam* would refer to complexion\]. Here, the word *niRam* would refer to form and the word *vaNNam* to complexion. The implied meaning is that emperumAn is with the complexion of a material in golden form. *puNdarIgan* refers to the beauty of his eyes and *ponniRaththa vaNNan* refers to the beauty of the divine form which is the beauty of his complexion.
+
+Through this pAsuram, it has been mentioned that just as the *rUpa* guNam and *Athma guNam* of emperumAn, in his incarnation as sUryanArAyaNan, residing in the midst of the sUrya (sun) galaxy are enjoyable for his consorts such as nappinnaip pirAtti and others, SrI vibhIshaNAzhwAn was enjoyable for emperumAn.
+
+Next, we will consider the 34th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०३४ आदियादियादिनी ऒरण्डमादियादलाल्
@@ -7644,6 +9895,66 @@ The repeated “ādi ādi ādi nī” can alternatively be parsed: *ādi* = prim
 
 For “You manifested in that reality,” another explanation treats the locative ending with an instrumental force: “because that Light is established by valid revelation, You shine as the utterly distinctive One.”
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr enjoyed SrI rAmapirAn’s great quality of showering his mercy on vibhIshaNan, without looking at his lowliness of having been born as a demon. In this pAsuram, he says “How amazing is it that you, who are controlling the causative and effective entities, the authentic texts which cultivate good knowledge, the supreme entity who is known through those authentic texts, incarnated as a cowherd boy, kaNNan, in order to create interest among cowherd people who do not have interest in any of the four ultimate benefits of righteousness, opulence, worldly pursuits and liberation!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*AdhiyAdhiyAdhi* – the one who is the material, efficient and instrumental causative factor  
+*nI* – you alone, are the one  
+*or* – being uniform  
+*aNdam* – oval shaped universe  
+*Adhi* – you become  
+*nI* – you alone  
+*AdhalAl* – Since you are the causative factor for all  
+*sOdhiyAdha* – without the need to analyse  
+*sOdhi nI* – you are the supreme effulgence  
+*adhu* – like that  
+*uNmaiyil* – in vEdham which is forever  
+*viLanginAy* – Oh one who is splendorous!  
+*vEdhamAgi* – being the controller of vEdham  
+*vELviyAgi* – as one who is worshipped in the rituals which are mentioned in those vEdhams  
+*viNNinOdu* – along with paramapadham  
+*maNNumAy* – being the controller of leelA vibhUthi (materialistic realm) too  
+*AdhiyAgi* – being the controller of the taste which develops in attaining \[you\]  
+*AyanAya* – incarnated as a cowherd boy  
+*mAyam* – this wondrous deed  
+*enna mAyam* – how amazing is it!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You alone are the material, efficient and instrumental causative factors. You alone are the uniform group of universes. Thus, being the causative factor, you are the supreme effulgence, not requiring any analysis. Oh one who is splendorous in the vEdhams which exist forever! How amazing is it that you, who are controller of the vEdhams, who are worshipped in all the rituals mentioned in the vEdhams, who are the controller of both the leelA vibhUthi (materialistic realm) and nithya vibhUthi (spiritualistic realm), who control the development of taste in attaining you, incarnated in the clan of cowherds!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Adhi Adhi Adhi nI** – Just as it has been mentioned in chAndhOgya upanishath 6-2-1 “*sadhEva sOmya idhamagra AsIth EkamEva adhvithIyam*” (Oh child! brahmam, which is also called as sath \[that which exists\] (which is now seen with names and forms for all entities) was only one (since it was without names and forms for entities) during the time of deluge (and since it was without an identical entity) it was without a second entity), you are the causative factor in three ways: similar to a potter (one who determines) making pots with clay (material), using rod and wheel (implements), you are the materialistic cause (similar to clay), efficient cause (similar to the potter) and implement cause (similar to the rod and wheel), for all the *prAkrutha* (primordial) entities. Just as SrI vishNu purANam 1-2-53 says “*mahadhAdhyA viShEshAnthA hi aNdam uthpAdhayanthi thE*” (twenty-three entities starting with mahAn (great), the five senses etc create the universe), for all the entities which are derived from *prakruthi*, you, who are together with *prakruthi*, are the materialistic cause, through your solemn vow, the efficient cause and through your knowledge and power, the implement cause. This has been seen in chAndhOgya upanishath 6-2-3 “*thadhaikshatha bahusyAm prAjAyEyEthi* l *thaththEjO’srujatha*” (that para brahmam (supreme entity) took a *sankalpam* (vow) – let me become manifold; let me be born; it created effulgence).
+
+**or aNdamAdhi** – you, who are together with these entities such as mahAn etc, become the collection of universes. Just as it has been said in SrI vishNu purANam 2-7-27 “*aNdAnAnthu sahasrANAm sahasrANyayuthAni cha* I *IdhruSAnAm thathA thathra kOti kOti SathAni cha* ll” (The essence is “In that prakruthi, there are several hundred crores of universes like this”), aren’t these universes uniform? While *oraNdam* (one universe) refers to the universe in singular, here it means the collection of universes. The implied meaning is that you create, from a brahmA to an ant, in each of these universes, permeate them and control each of them.
+
+**AdhalAl sOdhiyAdha sOdhi nI** – Since you are the causative factor for all the worlds, you are the splendorous entity to be meditated upon, without the need for an analysis. The implied meaning is that unlike brahma sUthram which had to contend with a counter hypothesis that the *thrividha mahAbhUtham* (ethereal layer, fire and wind) of fire or lord of fire or Adhithya (sun) or vaiSvAnarAgni (or the ethereal layer or wind) is the splendorous entity, before confirming that paramAthmA alone, who controls all these, is that splendorous entity, we do not have to determine anything like that. chAndhOgya upanishath 3-13-7 says “*atha yadhatha*: *parOdhivO jyOthir dhIpyathE*” (the splendorous entity who has mercifully taken residence in paramapadham). muNdakOpanishath 2-2-10 says “*hiraNmayE parElOkE virajam brahma nishkaLam* l *thachchubhram jyOthishAm jyOthisthadhyadh AthmavidhO vidhu*: ll” (There is a brahmam (supreme entity) without *rajOguNam* (quality of passion) and without limbs in the golden hued world which is above. It is sacred. *paramAthmagyAnis* (sages who are knowledgeable about the supreme entity) know that most splendorous of all splendorous entities). thaiththirIya upanishath nArAyaNavalli 11 says “*nArAyaNa param brahmathathvam nArAyaNa*: *para*: l *nArAyana parOjyOthirAthmA nArAyaNa*: *para*: ll” (nArAyaNan alone is the supreme brahmam; nArAyaNan alone is the supreme entity; nArAyaNan alone is the supreme effulgence; nArAyaNan alone is the supreme soul). In line with these authentic texts, are you not the most splendorous entity, more than the brightest entity?
+
+**adhuNmaiyil viLanginAy** – Since that splendorous entity is mentioned by vEdhams, which are without any fault, you are more distinguished than all the rest.
+
+**vEdhamAgi** – It was you who took a solemn vow that vEdhams will be forever and will be without any fault. In other words, even when all the rest are destroyed during deluge, the *vEdhAksharams* (words from vEdham) remain in your divine thoughts and are indestructible. Just as it has been said in SvEthAsvathara upanishath 6-18 “*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l *tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham prapadhyE* ll” (I, desiring to attain mOksham (SrI vaikuNtam), surrender to that supreme entity, who initially created brahmA and who instructed him all the vEdhams), you were one who instructed vEdhams at the beginning of creation, to brahmA. Hence, you are the reason for the permanency of vEdhams.
+
+**vELviyAgi** – Oh one who is the controller of the first part of vEdhams too, which deals with conduct of yAgams (rituals)! In other words, you are the one, worshipped through the yAgams and you are the one, giving the benefits too, for those rituals, just as it has been mentioned in bhagavath gIthA 9-24 SlOkam “*aham hi sarvayagyAnAm bhOkthA cha prabhurEvacha* l *na thu mAmabhijAnanthi thathvE nAthaS chyavanthi thE* ll” (I am the enjoyer of all the yagyams; I shower all the benefits of such yagyams; those who are firmly engaged with other deities, do not know me truly; hence, they slip away from me).
+
+**viNNinOdu maNNumAy** – you are the controller for *mOksham* (SrI vaikuNtam) which is the ultimate benefit for those who have detachment towards worldly pursuits and worship you through yAgams; you are also the controller of the *bhOgabhUmi* (earth which is to be enjoyed) which is the ultimate benefit for those who have attachment towards *svargam* (heaven) and other worldly pursuits and who worship you through yAgams. The term *viN* refers to paramapadham while the term *maN* refers to the fourteen worlds enjoyed by the jIvan (soul). Would the same yAgam be the single means for contradicting benefits of *mOksham* and *bhOgabhUmi*? If the yAgam is conducted with the true knowledge about jIvan and paran (soul and supreme entity, respectively), without attachment towards worldly pursuits, it would lead to *mOksham*. If it is conducted without that knowledge and with attachment towards worldly pursuits, it will lead to *bhOgabhUmi*. Hence there is no contradiction here.
+
+**AdhiyAgi** – these two benefits of *mOksham* and *bhOgabhUmi* will accrue to one who has taste in these. Hence, emperumAn acts to create that taste in the jIvan. Since he is the cause for creating the interest, the word *Adhi* refers to taste, here.
+
+**AyanAya mAyam enna mAyamE** – you transformed your *aprAkrutha* (not made of primordial matter), divine, auspicious form into the form of a cowherd, kaNNan. You created interest in those who did not have interest in *mOksham* and *bhOgabhUmi* \[cowhered people\] through instructing bhagavath gIthA etc. How amazing is your incarnation as a cowherd!
+
+Next, we will consider the 35thpAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०३५ अम्बुलावु मीनुमाहि
@@ -7835,6 +10146,66 @@ Some may say there is no need to inquire about His being carried in the womb, be
 
 “Our Benefactor.” Seeing Your accessibility as You grew among cowherd women who scarcely knew left from right, we too have gained the courage to approach You without fear. “Our” includes all who, like the Āḻvār, boldly immerse themselves in You—sages, Āḻvārs, and others. The inner purport is that He took precisely this birth for their sake.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had enjoyed the greatness of emperumAn incarnating as krishNa, transforming his *aprAkrutha* (not made of primordial matter) divine form into the form of a cowherd boy, creating taste in *mOksham* (SrI vaikuNtam) and *bhOgabhUmi* (earth which offers worldly pleasures) among people who did not have any taste in these. In this pAsuram, he engages with the greatness of the quality of krishNAvathAram (incarnation of emperumAn as krishNa) once again, recalling how he brought himself under the control of a cowherd lady, yaSOdhAp pirAtti, such that she could tie him up with a rope or release him at her will, as well as beat him up.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em IsanE* – Oh one who is our natural lord!  
+*AzhiyAr* – (being the indicator of lord of all) divine disc’s  
+*thambirAnumAgi* – being the lord  
+*ambu* – in water  
+*ulAvu* – roaming around  
+*mInum Agi* – incarnating as a fish too  
+*AmaiyAgi* – incarnating as a tortoise too  
+*mikkadhu* – gaining greatness  
+*anbu mikku* – being highly affectionate  
+*adhanRiyum* – beyond that  
+*kombu* – like a stick  
+*arAvu*– like a snake  
+*nuN* – slender  
+*marungul* – one who had waist  
+*Ayar mAdhar* – yaSodhAp pirAtti, the herd-lady’s  
+*piLLaiyAy* – as her son  
+*empirAnum Aya vaNNam* – the quality of being our lord  
+*enkol* – how is it!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is our natural lord! You are the lord of the divine disc. You incarnated as a fish too, roaming in water. You incarnated as a tortoise too, being affectionate and being great. Beyond that, you also became the son of yaSOdhA, the herd-lady, who had a slender waist like a stick or like a snake. How did you do this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+The first two lines of the pAsuram should be rearranged as *AzhiyAr thambirAnumAgi – ambulAvu mInumAgi AmaiyAgi – mikkadhu* to get cogent meanings.
+
+**AzhiyAr thambirAnumAgi** – Just as it has been said in SrI rAmAyaNam yudhdha kANdam 114-15 “*vyakthamEsha mahAyOgI paramAthmA sanAthana*: l *anAdhimadhya nidhanO mahatha*: *paramo mahAn* ll *thamasa*: *paramo dhAthA SankhachakragadhAdhara*: ll” (This SrI rAma is paramAthmA, the ancient and mahAyOgi entity. He is without a beginning and end. This eminent entity is more eminent than thamas and mahAn \[these are entities derived from prakruthi, the primordial matter\]. He dons the divine disc, conch and mace), he is the supreme entity, having the divine disc in his divine hand.
+
+**ambulAvu mInumAgi** – incarnating as a fish which dwells in water. The word *appu* refers to water. a*mbu* is a variation of *appu*. Alternatively, the samskrutham word *ambu* which means water, could be considered here. Just as it has been said in periya thirumozhi 11-4-1 “*mudhugil malaigaLai mIdhu koNdu varum mInai*” (emperumAn, who is in the form of a fish, bringing mountains on his back), emperumAn is moving about as a fish, in his natural habitat of water, in order to remove the danger of celestial entities who were worried since they lost their habitation to the deluge. The *um* (also) in the term *mInum* (also as fish) indicates that apart from incarnating as upEndhran (vAmanan), a celestial entity, and as SrI rAma and krishNa, human entities, emperumAn also incarnated as a fish, an animal, manifesting his greatness.
+
+**AmaiyAgi** – incarnating as a tortoise in order to bear the weight of manthara mountain, during churning of the milky ocean. yajur AraNyakam 1-23 says “*sO’pAm antharatha*: *kUrmam bhUtham* *sarpantham thamabravIth”* (that brahmA told that eminent tortoise which was roaming in the middle of the stream). In line with this, it could be said that emperumAn incarnated in the form of tortoise and told brahmA about the sequence of creation, during the time of deluge.
+
+**mikkadhu** – being great. The implied meaning is that taking incarnation in lowly species, in forms which are normally taken by those who have committed lot of sins, and which are incongruent to his eminence, adds greatness to him.
+
+**anbu mikku** – did he not take incarnations like this only because of his affection for jIvans, who were in dire straits! It was not because of karma (past deeds) or to beget someone, that he incarnated. Did not nammAzhwAr too say that he took several incarnations because of his affection for chEthanas, in his thiruvAimozhi 1-8-8 “*mInOdu Enamum thAnAnAn ennil thAnAya sangE*” (he himself incarnated as fish, boar etc because of his affection for me).
+
+**anRiyum** – more than that. AzhwAr wonders “How is he transforming the divine form which is enjoyed by nithyasUris into a tortoise which dwells in water!” Due to this involvement with such transformation, he said “*AmaiyAgi Azhkadal thuyinRa AdhidhEva”* (in pAsuram 14) and “*pAsam ninRa nIril vAzhum AmaiyAna kEsavA*” (in pAsuram 20). He continues that involvement in this pAsuram too. Further, he states through the second half of the pAsuram as to how the eminence of krishNAvathAram, which is higher than in kUrmAvathAram (incarnation as tortoise), made him engage more with emperumAn.
+
+**kobmarAvu nuN marungul Ayar mAdhar piLLaiyAy** – as the son of yaSodhaip pirAtti who had a slender waist, like a stick or like a snake. When he incarnated as fish or tortoise to protect chEthanas, there was none to control him. Didn’t this incarnation \[as krishNa\] have the eminence of his being under the control of a cowherd lady, who tied him down and beat him up! parASara bhatar (son of kUraththAzhwAn, the eminent disciple of rAmAnujar) says in SrI guNarathna kOsam 28 “*svarUpam svAthanthryam bhagavatha idham chandhravadhanE* *thvadhASlEshOthkarshAth bhavathi kalu nishkarshasamayE* l *thvamAsIr mAtha*: *SrI*: *kamithuridhaminthanthvavibhavas* *thadhantharbhAvAth thvAm na pruthagabhidhaththE Sruthirapi* ll” (Oh mother mahAlakshmi who has a face like the moon! During the time of establishing supremacy of the supreme entity, did not the *svarUpam* (basic nature) of bhagavAn’s independence come about because of your embracing him? You are the distinguished attribute for your consort, emperumAn, explaining his basic nature and basic characteristics. Since you are together with him (identifying his basic nature), vEdham too does not treat you separately). In this incarnation \[as krishNa\], even that independence was destroyed. In other incarnations, you transformed yourself but did not give up your independence!
+
+**empirAnumAya vaNNam enkolO** – how amazing that you manifested your quality of simplicity by which you let them to tie you down and to beat you! By using the plural term in *empirAn* (our benefactor) \[instead of *en pirAn* which will be in singular, referring to my benefactor\], AzhwAr is including the other AzhwArs who also were engaged with this quality of simplicity of emperumAn.
+
+**emmIsanE** – we understood that your transforming your divine form and divine nature is only because you considered our happiness and sorrow as your own.
+
+We will next take up the 36th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०३६ आडहत्तपूण् मुलै
@@ -8016,6 +10387,69 @@ In the preceding pāsuram “cowherd women” was plural because their slender w
 The kicking of the cart is introduced because the child was crying for milk. “Puḷḷatu āvi.” Since everywhere the tradition says that the demoness merely assumed the deceptive appearance of a mother, it is not being claimed that she literally came in bird form. Rather, she came like a predatory bird that descends upon children. Periyavāccāṉ Piḷḷai gives *āvi* the sense “intention, thought.” *Āvi*, self, mind, and intention can overlap semantically.
 
 The phrase “one bird-like [spirit]” may evoke the Vedic example used for the Śyena sacrifice: “just as a hawk swoops down and seizes, so this [rite] swoops upon and seizes the enemy.” Pūtanā arrived with just such unseen suddenness, as a hawk falls upon a fish. *Vīṭa* is an extended form of *viṭa*, “to let go,” here “to cause to die.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had mentioned about emperumAn showing *pArathanthryam* (dependence) towards his followers. He repeats that and engages with the amazing activities of emperumAn during his incarnation as krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Adagaththa* – with lustrous gold  
+*pUN* – having chain  
+*mulai* – having bosom  
+*asOdhai Aychchi piLLaiyAy* – as the son of herd-woman yaSOdhA  
+*sAdu* – the monster SakatAsuran  
+*udhaiththu* – punishing him with his divine foot  
+*Or puLLadhu* – (one which troubles children) a bird’s  
+*Avi* – having the thought  
+*kaLLa thAya* – deceptive mother  
+*pEymagaL* – the demon  
+*vIda* – (for you) to be destroyed  
+*vaiththa*– kept in (your) mouth  
+*veyya* – cruel  
+*kongai* – in the bosom  
+*aiya* – subtle  
+*pAl* – milk  
+*amudhu seydhu* – mercifully drinking  
+*Adaga*– wearing golden bangles  
+*kai* – having hands  
+*mAdhar* – cowherd girls’  
+*vAyamudham* – nectar of their saliva  
+*uNdadhu* – mercifully drank  
+*en kol* – how amazing!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You incarnated as the son of herd-woman yaSOdhA, who had her bosom decorated with lustrous gold chain. You punished the monster Sakatan with your divine foot. You drank milk subtly, from the bosom of the demon \[pUthanA\] who came with cruel thought of killing you, just like birds, in the form of your mother. You mercifully drank the nectar-like-saliva of the cowherd girls, who were wearing golden bangles on their hands. How amazing is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Adagaththa pUN mulai yasOdhai Aychchi piLLaiyAy** – AzhwAr had said in the previous pAsuram “*kombarAvu nuNmarungul Ayar mAdhar piLLaiyAy*“, referring to the slender waist of yaSOdhA. He is stating the same, with different words, here.
+
+**Adagaththa pUN mulai** – one who had her bosom decorated with a chain made of shining gold. Since it was the bosom from which kaNNan drank milk, she has decorated her bosom; AzhwAr is enjoying that affection which she had towards kaNNan. In the previous pAsuram, he had said, in a general way, *Ayar mAdhar piLLaiyAy* (son of the cowherd lady). Here, he is specifically saying that he is the son of the cowherd lady, yaSOdhA*.* Since AzhwAr is engaging with the quality of simplicity manifested by emperumAn, who, being the controller of everyone, let a cowherd lady, who calls him as “My son” to tie him up and to beat him, he is repeating what he had said in the previous pAsuram, enjoying the activity.
+
+**sAdudhaiththu** – an infant would flail its arms and legs, when it needs milk. kaNNan was flailing his legs for a similar reason, the leg touched the cart in which the demon Sakatan had pervaded. He died due to that impact. ALavandhAr, one of our preceptors, has said in his sthOthra rathnam SlOkam 30 about the divine feet of emperumAn: “*vilAsa vikrAntha parAvarAlayam namasyadhArthikshapaNE kruthakshaNam* l *dhanam madhIyam thava pAdha pankajam kadhA nu sAkshAthkaravANi chakshushA* ll” (When will I see with my eyes your divine feet, which casually measured the worlds where the eminent celestial entities and the lowly human entities live, which spend their time in removing the sorrows of those who worship them and which are like wealth for me?) nammAzhwAr in his thiruvAimozhi 4-3-6 says “*kOlamAm en sennikku un kamalamanna kurai kzhalE*” (your lotus-like divine feet, having the valorous anklets, are a decoration for my head). AzhwAr is amazed that emperumAn is using his divine feet, which are the means for those who do not desire anything else from him, for destroying wicked people.
+
+**Or puLLadhAvi kaLLa thAya pEy magaL** – the demon who was having the evil thoughts of a bird which is flying to frighten children, and who came in the guise of a mother with affection such that none would go away from her doubting if she were a ‘stranger’. The word *Or puL* refers to a bird which creates evil deeds; *Avi* refers to thoughts. Just like the bird comes thinking of creating evil deeds for children, the demon came thinking of creating evil deed for kaNNan.
+
+**vIda vaiththa veyya kongai** – you are the one who sustains all the worlds. She came with the thought of harming you, keeping her cruel bosom in your divine mouth.
+
+**aiyapAL amudhu seydhu** – drinking the subtle milk which was capable of pervading and destroying the subtle life of the demon. Due to his fear in thinking about that event, AzhwAr states about the cruelty of the demon through the verse “*puLLadhAvi kaLLa thAya pEymagaL*“; the cruelty of her bosom through the verse *veyya kongai* and the cruelty of the milk that she gave through the verse “*aiya pAl”*. The word *aiya* could also be considered as calling out ‘’my lord!”
+
+**amudhu seydhu** – kaNNan drank the milk given by her, considering her to be his mother, desiring it a lot. Just as darkness gets destroyed in a place where brightness comes in, since kaNNan is of the nature of destroying evil people, she, who wanted to kill kaNNan, perished.
+
+**Adagakkai mAdhar vAy amudhu uNdhadhu enkolO** – when he was like an infant, as described in the above-mentioned incident and just as periyAzhwAr had said in periyAzhwAr thirumozhi 1-5-8 “*unnaiyum okkalaiyil koNdu thamil maruvi*” (the cowherd women would take kaNNan to their homes, keeping him on their waists) and in the same pAsuram “*unnOdu thangaL karuththAyina seydhu varum kanniyarum magizha*” (taking the form of a youth, just as they desired and making them happy by uniting with them), AzhwAr is amazed that emperumAn enjoyed the nectar-like saliva of the cowherd girls.
+
+**Adagakkai mAdhar** – women whose hands were decorated with golden bangles. They decorated their hands, considering them as “These are the hands which he holds and these are the hands which embrace him”. The word “*en kolO*” seems to ask “For the poison given by pUthanA, is the nectar of their saliva, the antidote?” Sustaining everyone and not having anyone to sustain yourself, are the lives of enemies and the affection of dear ones, the sustenance? This could also be construed as: when you were a small child, you transformed yourself as youth for the sake of cowherd girls; when you were a youth, you appeared as a small child for yaSOdhAp pirAtti. How amazing is this!
+
+We will next take up the 37th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -8208,6 +10642,73 @@ Some explain “eating earth” as preserving the worlds in His divine stomach a
 The playful sequence can be savored thus: Yaśodā’s milk was not enough, so You ate earth. Perhaps to digest the earth You ate all the butter. Even that did not suffice, so You drank the milk of the demoness who had entered with apparent affection like a cowherdess. In earlier Varāha and Vāmana incarnations You took possession of the earth; now You actually ate earth and drank milk. And You did not stop there. Demons came in forms that outwardly seemed favorable, like trees offering fruits and flowers, just as Pūtanā came like a tiger in cowhide; You used Your hands to destroy them too. Keśin, who came openly spewing hostility in horse form, You likewise slew with Your hand. Thus You destroyed every wicked one and made the name “Kṛṣṇa” fully meaningful.
 
 The proper reading appears to be “making [the fruits] fall, [the tree] opposing.” A variant reads “making [them] fall by throwing.” On that reading some explain that He finished the wood-apple demon and threw him. There may also be an allusion to the episode of Vatsāsura: Kṛṣṇa seized the calf-demon, whirled him around, and threw him upon the wood-apple tree; all its fruits fell and Vatsāsura died. Tradition sometimes speaks of both the calf and the wood-apple tree as asuric manifestations. One need not object that the text does not elsewhere explicitly say He broke the tree: the demon within the tree could have perished when the calf was thrown into it and the fruits fell. This topic is also discussed in our commentary on Periyāḻvār Tirumoḻi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr once again enjoys the activities of krishNa as a child and as a youth. He also enjoys other incarnations such as *AlilaikkaNNan* (emperumAn lying on a tender banyan leaf), SrI varAhap perumAL (wild boar) and vAmanAvathAram (vAmana, the dwarf) since they are alike krishNAvathAram in terms of playful act, simplicity and connecting with everyone, without looking at the differences amongst them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kAyththa* – having sprouted completely  
+*nIL* – being eminent  
+*viLam* – wood apple’s  
+*kani* – fruits  
+*udhirththu* – making them scatter  
+*edhirndha* – opposing  
+*pUm* – fully blossomed  
+*kurundham* – a type of tree  
+*sAyththu* – uprooted it  
+*mA* – kESi, a monster, who had taken the form of a horse  
+*piLandha* – tore him into two  
+*kaiththalaththa* – having hands  
+*kaNNan enbar* – the wise sages will say that he is krishNa  
+*Aychchi* – herd-woman yaSOdhA, her  
+*pAlai* – milk  
+*uNdu* – drank  
+*veNNey uNdu* – ate butter  
+*pEchchi* – pUthanA’s  
+*pAlai* – milk from her bosom  
+*uNdu* – drank  
+*pin*– at the end of kalpam  
+*maNNai* – earth  
+*uNdu* – kept in the divine stomach  
+*paNdu* – at the beginning of kalpam  
+*Or* – unique  
+*EnamAya* – incarnated as wild boar  
+*vAmanA* – (to retrieve that earth from mahAbali) oh one who incarnated as SrI vAmana!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who incarnated as SrI vAmana! You scattered the fruits of the wood apple tree, which had sprouted throughout the tree. You uprooted the kurundham tree which had fully blossomed flowers. You tore the monster, kESi, who had come in the form of a horse, into two. Wise sages would say that you carried out all these activities with your divine hands. You drank milk from the herd-woman yaSOdhA, you ate butter, you drank milk from pUthanA’s bosom. At the end of kalpam, you kept the earth in your divine stomach and at the beginning of kalpam, you incarnated as a unique, wild boar.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kAyththa nIL vilangani udhirththu** – a demon, kapiththAsuran, had pervaded a wood apple tree which had plenty of wood apple fruits. He was waiting for kaNNan, thinking “kaNNan will come desirously to eat the fruit. I would kill him then”. Another demon, vathsAsuran, pervaded a calf and waited for kaNNan to come near him, to kill him. kaNNan grabbed vathsAsuran and threw him at kapiththAsuran, killing them both.
+
+**edhirndha pUngurundham sAyththu** – even after the demon who pervaded the wood apple tree was killed, another demon pervaded a kurundham tree which had blossomed well, waiting for the time when kaNNan will come near to pluck the flowers. kaNNan uprooted the tree and destroyed the demon. In these two cases, narrative about demons who disguised themselves as friendly entities to kill kaNNan, was mentioned. Next, AzhwAr speaks about the demon who came as an enemy and was killed.
+
+**mA piLandha** – kESi, the demon, came as an enemy, in the form of a horse, opening his mouth wide, threatening to swallow the town. kaNNan, very casually (with his bare hands) tore him up into two pieces, removing the danger to the town.
+
+**kaiththalaththa kaNNan enbarAl** – knowledgeable sages such as vyAsar, parASarar et al will mention in ithihAsams (epics) and purANams (narratives which are old but which appear new, each time it is read) that emperumAn did not use his weapons for these amazing activities, but used his bare hands, casually.
+
+**Aychchi pAlaiyuNdu maNNaiyuNdu veNNeyuNdu pin pEychchi pAlaiyuNdu** – *Aychchi pAlaiyuNdu veNNeyuNdu* – mercifully consuming the milk from yaSOdhaip pirAtti and butter. chAndhOgya upanishath 8-7-1 says *ya “AthmA apahathapApmA vijarO vimruthyur viSOkO vijighathSO‘pipAsas sathyakAmas sathyasankalpas sOnvEshtavya*:” (That AthmA who is without sins, without old age, without death, without sorrow, without hunger, without thirst, without desire unfulfilled and who has solemn vow, is apt to be searched for). Unlike this when emperumAn was without hunger, \[during krishNAvathAram\] it appeared as if he could not sustain himself without eating the food touched by his followers.
+
+**pEychchi pAlaiyuNdu** – consuming the milk from the bosom of pUthanA, who came to kill him after taking the form of his mother, he \[kaNNan\] killed her. Usage of the term *uNdu* (consuming) indicates that just like yaSOdhA’s bosom milk, even pUthanA’s bosom milk along with her life which came with it, sustained him.
+
+**pin maNNaiyuNdu** – as soon as AzhwAr enjoyed the activities of krishNa as a child, he enjoys the activity of Alilaip perumAn (emperumAn on the tender banyan leaf) another child, matching krishNa. Did not the activity of emperumAn convey that it was an innocent act of a child who did not know that if he were to swallow the entire world in his small stomach, it will not hold?
+
+**pAndOr EnamAya vAmanA** – During the starting of AdhivarAha kalpam (the time when you incarnated as a wild boar), even when none had prayed to you, you incarnated as SrI varAhap perumAn, digging out earth and protecting her. Later, when that earth was seized by mahAbali, oh one who incarnated as vAmana, measured the earth and redeemed it!
+
+Since emperumAn took the forms of varAha \[a wild boar\] and vAmana \[a mendicant\], which were totally incongruent with the form of his *parathvam* (the characteristic of being supreme), these two incarnations, for their sheer simplicity, match krishNAvathAram. Without any distinction between the eminent and lowly, since he connected with everyone \[through his divine foot\] when he measured the worlds as thrivikrama, a quality of simplicity manifested by vAmana, this avathAram matches krishNAvathAram. For these reasons, AzhwAr is enjoying these incarnations together.
+
+We will take up the 38th pAsuram of this prabandham, next.
+</details>
 </details>
 </details>
 
@@ -8403,6 +10904,67 @@ The cowherd men and women had crowded on the bank in anguish, thinking, “He ha
 “O Lord.” A proprietor must protect what belongs to him; hence You did this even though no one formally asked You. How is He their Lord? Because He is the Lord of all. The words about the cool tulasī garlands indicate this sovereign status.
 
 “O cloud-colored One.” The pots used in the dance, Kāliya under His feet, and Kṛṣṇa Himself could all be savored as sharing a dark coloration. He resembles the cloud not merely in hue but in raining down delight and aesthetic sweetness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Just as emperumAn had said in bhagavath gIthA SlOkam 4-8 “*parithrANAya sAdhUnAm vinASAya cha dhushkruthAm* l  
+*dharma samsthApanArthAya sambhavAmi yugE yugE* ll” (I incarnate in every yugam (epoch) in order to protect the good people, to annihilate the bad ones and to establish righteous path), AzhwAr enjoys the divine activities of emperumAn which he had carried out during krishNAvathAram (incarnation as krishNa) when he had killed the unfavourable ones and made happy, the favourable ones.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kadam* – with the rutting water  
+*kalandha* – being together with  
+*van* – being strong  
+*kari* – \[kamsan’s\] elephant, kuvalayApeedam, its  
+*maruppu* – tusks  
+*osiththu* – broke it  
+*or* – unique  
+*poygai vAy* – in the middle of the deep point  
+*vidam* – with poison  
+*kalandha* – together with  
+*pAmbin mEl* – atop the hoods  
+*nadam* – dance  
+*payinRa* – one who carried out  
+*nAdhanE* – Oh swAmy (lord)!  
+*kudam kalandha kUththanAya* – one who was dancing, carrying pots (on the head)  
+*koNdal vaNNa* – Oh one who has the complexion of cloud!  
+*thaN* – cool  
+*thuzhAy* – thuLasi’s  
+*vadam* – with garland  
+*kalandha* – together with  
+*mAlai* – having vanamAlai (a divine garland)  
+*mArba* – one who has the divine chest!  
+*kAla nEmi* – for the monster kAlanEmi  
+*kAlanE* – oh one who became the yaman (lord of death)!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the lord who broke the tusks of the elephant, kuvalayApeedam, which was strong and which was rutting, and oh one who danced on the hoods of the poisonous snake kAliyan, in the deep point of river! Oh one who danced with pots on the head and who has the complexion of cloud! Oh one who has a divine chest, together with the cool, thuLasi garland and the divine vanamAlai! Oh one who became the lord of death for the monster, kAlanEmi!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kadam kalandha van kari maruppu osiththu** – kamsan had made his elephant kuvalayApeedam to get into rut such that it had the waters of the rut all over its body. krishNa snapped the tusks of that elephant, which was very strong. Since several adjectives have been used for the elephant (rutting, strong) the meaning implied is that kaNNan casually destroyed that elephant which had strength by its nature complimented further by the strength it acquired since it was in rut. The word *kadam* refers to rutting. *kadam kalandha* refers to the elephant which had the rutting water all over its body.
+
+**Or poygai vAy vidam kalandha pambin mEl nadam payinRa nAdhanE** – *Or poygai vAy* – SrI vishNu purANam describes the effect of the poison emitted by the snake kALiyan, in SlOkam 5-7-4 “*vishAgninA prasarathA dhagdhAthIrmahIruham* l *vAthAhathAmbu vikshEpasparSa dhagdha vihangamam* ll” (The trees on the banks of the river \[inside which the snake kALiyan had taken residence) went up in flame due to the poisonous fire spreading everywhere; birds got burnt due to the moisture from the air around falling on them. (kaNNan saw that deep portion of the river where kALiyan had taken residence)). The deep portion of the river was unique because of the grave danger that it posed. Even the pond in which crocodile caught the leg of elephant gajEndhran was nothing compared to this place.
+
+**vidam kalanda pAmbin mEl nadam payinRa nAdhanE** – kALiyan, the snake, was poisonous to such an extent that it appeared that poison was present all over his body \[instead of only the sac where it is normally present\]. You \[kaNNan\] stood on the hoods of that snake and danced on it like an expert in dancing, changing the positions of your divine feet on its hoods. Through that, you controlled him and drove him away from river yamunA such that everyone could resume using that river once again, without fear. Oh one who manifested your lordship through this act! Was this not mentioned in SrI vishNU purANam 5-7-82 too! “*krishNam aklishta karmANam anyE vismithachEthasa*: l *thushtuvur mudhithA gOpA dhrushtvA SivajalAm nadhIm* ll” (Cowherds became happy on seeing this, and with their hearts in amazement, seeing that river yamunA had become purified, praised kaNNan who casually carried out this act)
+
+Thus, through the first part of the pAsuram, the way emperumAn controlled the cruel people was mentioned. In the latter part, it says about the way that good people were protected.
+
+**kudam kalandha kUththanAya koNdal vaNNa** – Just as the divine disc was fitting well in your divine hand, the pot was also fitting well on your hand. Dancing with the pots, typical of the herd-people, oh one who manifested the beauty of your divine form which is like a bluish cloud! Alternatively, oh one who has the quality of the cloud which showers rain on land and water, without seeing any difference! Or, it could be considered that this is speaking of the bluish complexion of his divine form like a dark cloud, when he was dancing.
+
+**thaN thuzhAy vadam kalandha mAlai mArba** – one who performed the dancing style of lowly cowherd is also the lord of all, who is complete in all aspects, just as it has been said in chAndhOgya upanishath 3-14-2 “*avAkyanAdhara*:” (paramAthmA (supreme entity) is one who does not speak to anyone, due to his majestic nature and who is without any regard (towards any entity)). AzhwAr is exclaiming that he is the lord of all since he is with the garland of thuLasi and the vanamAlai vaijayanthi, on his divine chest. *vadam* – garland which has been strung together. *mAlai* – the vanamAlai \[divine garland\] which is permanently seen on his divine chest.
+
+**kAlanEmi kALanE** – Oh one who became yama (lord of death) by destroying kAlanEmi who troubled celestial entities, who fell at your feet! Through this, it is emphasised that while he is the lord for both celestial and demonic entities, he considers the enemies of those who fall at his feet, as his enemies.
+
+We will take up the 39th pAsuram of this prabandham, next.
+</details>
 </details>
 </details>
 
@@ -8614,6 +11176,67 @@ Entering into the wonder of the lifting of Govardhana, the Āḻvār combines it
 *Iñci* means a fort-wall. Some also use “mountain” itself metaphorically for a wall. In accordance with the word “raised,” the elders explain the phrase as “Laṅkā encircled by the wall built by Viśvakarman upon Mount Trikūṭa.”
 
 “O cloud-colored One.” There is special wonder in the cloud-colored Lord protecting His devotees from the very cloud and its rain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr enjoyed emperumAn protecting the righteous people and punishing the evil ones. In this pAsuram, he speaks about how he annihilated the group of demons who were inimical towards celestial entities such as indhran \[the lord of celestial entities\], who did not have the affection which cowherds, who were mentioned in the previous pAsuram, had towards him and how emperumAn got back their worlds. He also speaks about the affable quality of emperumAn when he spared indhran and protected the cowherd people on the occasion when indhran, who had received so much of help from emperumAn, turned against the cowherds because he was not offered food by them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*veRpu* – manthara mountain  
+*eduththu* – took it  
+*vElai nIr* – water of the ocean  
+*kalakkinAy* – churned it  
+*adhanRiyum* – further  
+*veRpu* – mountains  
+*eduththu* – took them through the troop of monkey*s*  
+*vElai nIr*– in the ocean water  
+*varambu* – divine dam  
+*katti*– built  
+*vElai* – through the moat of ocean  
+*sUzh* – being surrounded  
+*veRpu* – in thrikUta mountains \[a mountain range\]  
+*eduththa* – established (by viSvakarmA)  
+*inji* – through fortified walls  
+*sUzh* – surrounded by  
+*ilangai* – lankA  
+*kattu* – protection  
+*aziththa* – destroyed by  
+*nI* – your highness  
+*veRpu* – the mountain gOvardhanam  
+*eduththu*– held  
+*mAri* – from rains  
+*kAththa* – protected (cows, cowherd boys and cowherd girls)  
+*mEgavaNNan allaiyE* – are you not the one with the divine form of dark clouds?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You took the manthara mountain and churned the ocean water; further, with the help of troop of monkeys, you built a divine dam across the ocean waters. You had destroyed the protection of lankA, established by viSvakarmA on the thrikUta mountain range and which had the ocean as a protective moat and further by fortified wall surrounding the city. Aren’t you the one with the divine form of dark clouds who had held a mountain gOvardhana and protected cows, cowherd boys and cowherd girls!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**veRpeduththu vElai nIr kalakkinAy** – sage dhurvAsar had given indhran a garland gifted to him by SrI mahAlakshmi. However, indhran did not pay due respect to the garland. Sage dhurvAsa cursed indhran in anger saying “Let your wealth, the reason for your arrogance, be destroyed”. indhran et al lost their entire wealth as a result of the curse and took refuge under emperumAn, just as it has been stated in SrI vishNu purANam 1-9-65 “*praNAma pravaNA nAtha dhaithya sainya parAjithA*: l *SaraNam thvAmanuprApthA*: *samasthA dhEvathA gaNA*: ll” (Oh lord! We, the assembly of all the celestial entities, who were won over by the demonic entities, were engaged only with bowing down to you and have taken refuge under you). As a result of their taking refuge under you (emperumAn), you had churned the ocean with manthara mountain in such a way that all their wealth was regenerated in it. Going past the nature of ocean which is famous in the world as *rathnAkaram* (dwelling place for gems), *mathsyAkaram* (dwelling place for fish), you made it as the place of creation of materials which are in svargam (heaven). Didn’t kUraththAzhwAn too mercifully say this in his athimAnushasthavam 26? “*Ethath katham yanmathithas thvayAsau hithvA svabhAvam niyamam prathitham thrilOkyAm* l *aSvApsarO visha sudhA vidhu pArijAtha lakshmyAthmanA pariNathO jaladhir bhabhUva* ll” (This milky ocean, which was churned by you, going beyond its natural custom (of giving materials such as curd, ghee, fish, gems etc), gave horse, *apsaras* (celestial women), poison, nectar, chandhran (moon), pArijAtham (a type of jasmine) tree, lakshmI dhEvi and the like; how did this happen? You only have to mercifully declare this). Not looking at the lowliness of indhran, who desires only other benefits, not looking at your eminence, that you grant only mOksham (liberation), not looking at his old activities when, with the arrogance that “I am the head of celestial entities” indhran had refused to give pArijAtha tree \[to krishNa\] and indulged in opposing you, you saved him merely because he took refuge under you.
+
+**adhanRiyum** – “This activity alone is enough to make your followers to believe in you as the refuge. However, how many more activities did you indulge in, for the sake of your followers!” exclaims the AzhwAr, listing other activities.
+
+**veRpeduththu vElai nIr varambu katti** – you built a dam on the ocean to enable the troops of monkeys to walk on \[in order to reach lankA\], by throwing mountains that they could lay their hands on. Isn’t this an amazing activity, beyond the power of human beings! The mountains did not sink into the unfathomable ocean; the sand from the dam did not get eroded due to the agitating waves.
+
+**vElai sUzh veRpeduththa inji sUzh ilangai kattazhiththa nI** – lankA had the ocean as its protective moat and was established ithe range of thrikUta mountains by viSvakarma. It had the protection of fortified wall surrounding it as another protection. You destroyed this casually, just as it has been said in “*yathA saikathamambhasi”* (just like a house made of sand dissolves in water). The term i*nji* refers to fortified wall. The term *kattu* refers both to protection and natural quality. When it is taken as referring to natural quality, the meaning will transform to “You changed the natural quality of lankA where righteousness is non-existent”. The implied meaning is that emperumAn made vibhIshaNa who has righteousness as his natural quality as the king of lankA and through that made righteousness to return to lankA, just as it has been mentioned in SrI rAmAyaNam AraNya kANdam SlOkam 17-24 *“vibhIshaNasthu dharmAthmA na thu rAkshasachEshtitha*:” (vibhIshaNa is the epitome of righteousness; he is without the activities of demon)
+
+Now, the pAsuram speaks about how emperumAn protected his followers without killing indhran when he, who is a favourable person, created harm to his followers.
+
+**veRpeduththu mArikAththa mEgavaNNan allaiyE** – indhran became angry that “The cowherd people, listening to krishNan, have changed the tradition of offering food to me and have insulted me”. He ordered the clouds which normally pour heavy rain during the time of deluge, to create hailstorm on thiruvAyppAdi (SrI gOkulam). For this heinous act, while it was appropriate to destroy such indhran, thinking mercifully in your divine mind “Due to his anger of having been denied his food, he is angry; fighting with us is not his nature”, did you not lift the gOvardhana mountain and remove the harm caused by indhran, with this act of magnanimity! You did this only because, unlike rAvaNan, who had said, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 36-11 “*dhvidhA bhajyEyamapyEvam na namEyam thu kasyachith* l *Esha mE sahajO dhOsha*:*svabhAvO dhurathikrama*: ll” (Even if split into two, I will not bow down to anyone like this. This is my fault, from birth. One’s nature cannot be crossed), indhran did not have this obstinacy of not bowing to anyone.
+
+**mEgavaNNan** – you have the quality of doing good to the world, just like clouds, without expecting anything in return. Alternatively, it would refer to your divine form which will remove the ennui of beholders, like a dark, monsoon cloud. The implied meaning is that while the cloud of deluge was waiting to harm the cow-herd people, the cloud of krishNa negated that harm.
+
+We will take up the 40th pAsuram of this prabandham, next.
+</details>
 </details>
 </details>
 
@@ -8852,6 +11475,68 @@ In the first line the occurrences of *āṉai* mean elephant. In the later occur
 
 “What a wonder!” Even if the seven bulls stood one behind another in support of each other, or stood arranged side by side, it was an extraordinary feat to subdue all seven in a single effort.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr spoke about how emperumAn protected celestial entities who think of themselves as *ISvaran* (one who controls everyone). In this pAsuram, he enjoys emperumAn’s activities when he protects those who do not expect any benefit from him; emperumAn does not differentiate between his consorts who are above nithyasUris and cows, which are below jIvAns (souls) and protects them only because they cannot sustain themselves without him, removing their enemies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Anai* – SrI gajEndharAzhwAn \[the elephant\]  
+*kAththu* – protected  
+*Ayar piLLaiyAy* – being the son of the entire clan of cowherds  
+*or*– unique  
+*Anai* – kuvalayApeedam \[the elephant\]  
+*konRu* – killed it  
+*Anai –* cows  
+*mEyththi*– you grazed  
+*Aney* – cow’s ghee  
+*uNdi* – you ate  
+*anRu* – when indhran brought in a hailstorm  
+*kunRam onRinAl* – with a mountain (at hand)  
+*Anai kAththu* – protected cows  
+*mai* – decorated with black pigment  
+*ari* – having reddish lines  
+*kaN* – having divine eyes  
+*mAdharAr thiRaththu* – for the sake of nappinnaip pirAtti  
+*anRu* – earlier  
+*mun senRu* – going in front of nappinnaip pirAtti  
+*Anai adarththa*– killed the seven bulls  
+*mAyam*– amazing activity  
+*enna mAyam*– how amazing is it!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You protected the elephant, gajEndhrAzhwAn. Further, as the son of the entire clan of cowherds, you killed the unique elephant, kuvalayApeedam. You grazed cows; you ate cow’s ghee. On that day, when indhran showered a hailstorm, you protected cows by lifting the mountain gOvardhanam. For the sake of nappinnaip pirAtti, who had decorated her eyes, which had reddish lines, with black pigment, you killed seven bulls by walking in front of her. How amazing are these amazing activities!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Anai kAththu** – you protected gajEndhrAzhwAn, despite his being an animal by birth and despite not having good conduct since he was going around with female elephants, just as it has been mentioned by poygai AzhwAr in mudhal thiruvandhAdhi 97 “*pidi sEr kaLiRu*” (male elephant going around, uniting with female elephants), by looking only at his quality of not looking for any benefit other than emperumAn. Instead of describing what sort of elephant gajEndhran was, AzhwAr is merely saying elephant, since the danger which befell the elephant and the way emperumAn came running with disheveled dress and hair, were famous. vishNu dharmam 69-46 says “*gaja AkarshathE dhIrE grAham AkarshathE jalE* l *thayOr dhvandhvasamam yudhdham dhivyam varshasahasrakam* ll” (gajEndhran was pulling the crocodile towards land; crocodile was pulling the elephant towards water. This equal fight between them went on for thousand years by dhEvamAnam (one dhEvamAnam is equivalent to 360 earth years). parASara bhattar (son of kUraththAzhwAn) says in rangarAjasthavam 2-57 “*athanthritha chamUpathi prahithahastham asvIkrutha* *praNItha maNipAdhukam kimithi chAkulAntha:puram* l *avAhana parishkriyam pathgarAjamArOhatha*: *karipravarabrumhithE bhagavathas thvarAyai nama*: ll” (As soon as you heard the outcry of gajEndhrAzhwAn, you did not bother about the hand held out by sEnai mudhaliyAr (vishwaksEnar) and did not accept the ruby studded sandals; your divine consorts were perplexed exclaiming ‘Oh what happened?’; you did not wait for your vehicle \[garuda\] to be decorated; I salute that speed of emperumAn who mounted garuda), bringing out the urgency in emperumAn’s action in order to protect the elephant. The manner in which emperumAn protected gajEndhrAzhwAn is famous, as brought out by thoNdaradippodi AzhwAr in his thirumalai pAsuram 44 “*thavam seydhAr veLgi niRpa viNNuLAr viyappa vandhu Anaikku anRu aruLai Indha*” (you had mercifully come to the bank of the pond in order to protect the elephant \[gajEndhrAzhwAn\] and showered your mercy on him such that those who were engaged in carrying out penance \[in order to reach you\] put their heads down in shame \[despite the penance which they were carrying out for a long time, they could not have your dharSan\] and nithyasUris were surprised \[that emperumAn was going with such a hurry in order to save an animal\])
+
+**adhanRi Ayar piLLaiyAy** – in order to have belief in taking refuge under you, this narrative of your protecting the elephant alone is enough. Going beyond the above-mentioned narrative, emperumAn incarnated as the son of the entire clan of cowherds such that he could be nominated as their representative for everything. In the 36^(th) pAsuram, AzhwAr had spoken of “*aSOdhai Aychchi piLLaiyAy”*. In this pAsuram he changes that line and says “*Ayar kulaththiRkE piLLaiyAyI*” (son of the entire clan of cowherds)
+
+**OrAnai konRu** – Looking at SrI rAma and rAvaNa, many said that this was a battle between unequals, just as it has been said in SrI rAmAyaNam yudhdha kANdam 103-5 “*bhUmau sthithasya rAmasya rathasthasya cha rAkshasa:* l *na samam yudhdhamithyAhur dhEva gandahrva dhAnavA*: ll” (dhEvas, gandharvas and demons said that the battle between SrI rAma, who is on the ground, and rAkshasa, who is on a chariot, is not one among equals). In a similar way, SrI vasudhEvar, dhEvaki pirAtti, the ladies in SrI mathurA et al who were favourable to emperumAn were afraid that the elephant kuvalayApIdam which was incited to be in rut and which was kept to kill kaNNan, was posing grave danger to kaNNan; however, he killed it casually. The term *OrAnai* refers to the elephant which had its natural strength, along with the strength that it acquired due to its rutting. Thus, it was unmatched in its strength. Didn’t this AzhwAr himself say “*kadam kalandha vankari*” in the 38^(th) pAsuram?
+
+**adhanRi Anai mEyththi** – further, in line with your clan of cowherds, you protected the cows during grazing. Just as nammAzhwAr had said in thiruvAimozhi 6-2-4 “*viLaiyAdu sUzhalaich chUzhavE ninRu kAli mEykka vallAy*” (Oh lord who is capable of grazing cows in the broad grounds which are the playing arenas for them), you had protected the cows by manifesting your divine beauty to them such that their stomachs became full.
+
+**Aney uNdi** – you ate the ghee obtained from the cows. Though chAndhOgya upanishath 8-7-1 says of emperumAn *sathyakAma*: … *vijighAthsa*: (he has no unfulfilled desire and that he has no hunger), you desirously ate the materials which were touched by your followers (such as ghee, butter etc) as if you could not sustain yourself without eating them.
+
+**anRu kunRam onRinAl Anai kAththu** – further, when indhran made the cloud bank called as *samvartha gaNam* to destroy AyppAdi (SrI gOkulam) \[on being denied food\], you took hold of a mountain which was lying near your hand and protected the cows. The word *An* appearing at the beginning of the 2^(nd) and 3^(rd) lines refers to cows. In the previous pAsuram too, this narrative was mentioned through the verse “*veRpeduththu mAri kAththa*“. What is the reason for repeating this narrative here? In the previous pAsuram, it was mentioned that indhran was spared from death since opposing emperumAn is not a natural characteristic for him and that kaNNan lifted the mountain gOvardhanam, thus praising emperumAn’s divine quality. Here, this refers to the nature of the cows which cannot sustain themselves in separation from emperumAn. Thus, there is no fault of repeating a narrative.
+
+**maiyarikkaN mAdharAr thiRaththu** – for the sake of nappinnaip pirAtti who had her eyes, which were with reddish lines, decorated with black pigment.
+
+**mun Anai anRu senRadarththa mAyam** – when nappinnaip pirAtti was waiting to embrace kaNNan, after decorating herself, he went in front of her, controlled the seven bulls simultaneously. How amazing is this! Here, the term *An* refers to bull.
+
+**enna mAyamE** – this action is more amazing than the ones mentioned earlier! The term *enna mAyamE* reveals wonder. It could also be considered to express a doubt. In this case, the meaning would be – he had incarnated only to control the seven bulls and to marry nappinnaip pirAtti, according to the preceptor who had given the meanings of difficult terms in the prabandham.
+
+Next, we will consider the 41st pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०४१ आयनाहियायर् मङ्गै
@@ -9050,6 +11735,78 @@ Periyavāccāṉ Piḷḷai’s introductory connection permits substantially th
 
 Because creation and dissolution are thus mentioned, the next pāsuram removes a possible doubt that Rudra, the agent of dissolution, might therefore be the supreme deity. This also explains why the Śiva episode appears in the middle of a sequence otherwise devoted to Kṛṣṇa. In the second line *āy* can also be read as the verbal participle of “to investigate.” *Ambaram* is the sky/upper world; *imbar* is “here,” this world.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that if one were to analyse the methods by which emperumAn incarnates in the clan of those who desire him and protects them in line with their nature of servility and the manner in which he protects through his sankalpam (vow) the samsAris who do not have engagement with emperumAn, in line with their karmas (deeds), these would be beyond anyone’s ability to measure and know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*AyanAgi* – incarnating as a herd-boy  
+*Ayar mangai* – nappinnaip pirAtti’s  
+*vEya* – looking like a bamboo  
+*thOL* – shoulder  
+*virumbinAy*– you supported  
+*ambaraththodu* – being together with celestial entities in the upper worlds, such as brahmA et al  
+*imbarAy* – among the human entities on earth  
+*yAvar* – who  
+*Aya ninnai* – you, who are the omnipotent  
+*Aya vallar* – those who can analyse  
+*mAya* – Oh one who has amazing powers!  
+*mAya* – having been caused through connection with parakruthi (primordial matter)  
+*mAyai kol* – was this done because of ignorance?  
+(No)  
+*adhanRi* – apart from that  
+*nI* – your highness  
+*vaguththalum* – though created classifications (starting from mahath (derivative of prakruthi) and ending with physical forms \[of jIvAthmAs\])  
+*mAya* – to be destroyed (jIvAthmAs, instead of going through the proper way, with the physical form and sensory organs given to them by you, going for other benefits)  
+*mAyamAkkinAy* – you made the jIvas to subside in prakruthi (primordial matter) (thinking that it is better for them to be destroyed)  
+*un* – your highness’  
+*mAyam muRRum* – vows etc  
+*mAyamE* – they are wondrous only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Incarnating as a cowherd, you desired the bamboo-like shoulders of nappinnaip pirAtti. Who, among the entities such as brahmA et al in the upper worlds as well as the people on earth, is capable of analysing you, the omnipotent? Oh one who has amazing powers! Was this done due to ignorance resulting from connection with prakruthi? (No) Apart from this, even though your highness had created various classifications starting with mahath and ending with physical forms of jIvAthmAs, the jIvAthmAs, instead of using the physical forms and sense-organs to go through the correct path (and reaching emperumAn) use these to attain worldly pursuits. You made the jIvAthmAs to subside in prakruthi, deciding that destruction for them is a safe option. The sankalpam (vow) of your highness is indeed amazing!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**AyanAgi Ayar mangai vEya thOL virumbinAy** – incarnating in the clan of cowherds, you embraced the divine shoulders of fresh, youthful nappinnaip pirAtti, which were like fresh, long bamboo.
+
+**AyanAgi …. virumbinAy** – you incarnated, leaving the divine, aprAkrutha \[not composed of primordial matter\] form in paramapadham, to take up a prAkrutha-like form of a cowherd, and showed deep love for nappinnaip pirAtti. In the previous pAsuram, AzhwAr had said “*Anai anRu senRadarththu*” mentioning the narrative of marriage with nappinnaip pirAtti. Will not saying that here too, be a repetitive narration here? The focus in the previous pAsuram was removing hurdles (bulls) in attaining nappinnaip pirAtti. The focus in this song is in transforming his divine form, which is sweet to nithyasUris in paramapadham, to a form similar to those in the clan of cowherds. Protecting nappinnaip pirAtti is symbolic of protecting all his followers who do not consider any benefit other than him. Thus, there is no repetitive narration here.
+
+**Aya ninnai yAvar vallar ambaraththodimbarAy** – Among all the entities in celestial worlds such as brahmA et al as well as among the wise people on earth, who is there to analyse and know about you, the omnipotent entity?
+
+**Aya ninnai** – Who can estimate and know about the feature of making the aprAkrutha divine form to match the prAkrutha form of a cowherd? The underlying opinion is that none is capable.
+
+**mAya** – Oh the amazing entity who has amazing activities! The word *mAya* would refer to amazing materials. The term *mAya* used in several instances in this pAsuram refers to each amazing entity.
+
+**mAya mAyai kol** – just as it has been mentioned in bhagavadh gIthA 7-14 “*dhaivI hyEshA guNamayI mama mAyA dhurathyayA* l *mAmEva yE prapadhyanthyE mAyAm EthAm tharanthi thE* ll” (This mAyai \[prakruthi, the primodial matter\], which has been created by me, the lord and which has three guNas \[of sathva, rajas and thamas, viz. noble, passion and ignorance respectively) is difficult to cross over. Those who surrender to me, will be able to cross over this), is it because of ignorance born out of your connection with this prakruthi, an achEthana entity that you incarnated as kaNNan, and married nappinnaip pirAtti? No! The word of query *kol* here, means ‘no’. The first term *mAya* here refers to prakruthi, which is the cause for the amazing creation. The second term *mAyai* here (as in *mAyai kol*) refers to the ignorance which results in the man due to connection with prakruthi. Is there any proof to confirm that the word *mAyA* refers to ignorance? The lexicon for vEdhas says *mAyA vayUnam gyAnam* (the words mAyA, vayUnam and gyAnam have the same meaning). Thus, the word *mAyA* refers to gyAnam (knowledge) which has amazing characteristics. Since *agyAnam* (ignorance) is wrong knowledge, this word is also taken to be referred to by the word *mAyA* \[There is no separate meaning for the world *abhAvam* (non-existent); similarly, ignorance will also refer to wrong knowledge\].
+
+*ambaraththodu* could also be considered as referring to nithyasUris who are residents of paramapadham, which is above the prAkrutha lOkams (worlds which are under primordial matter). The meaning for the verse would then be – could even nithyasUris, who are without any connection with prakruthi, understand the affable quality of emperumAn who manifests his aprAkrutha, divine auspicious form, which is beyond the senses derived through prAkrutham, to those who are in samsAram?
+
+**ambaraththodu imbarAy yAvar kANa vallar? mAya mAyai kol?** – we could also consider this to mean, just as it has been said in chAndhOgya upanishath 3-14-2 “*avAkyanAdhara*:” (paramAthmA (supreme entity) is one who does not speak to anyone, due to his majestic nature and who is without any regard (towards any entity)), that emperumAn, who does not have any regard towards anyone, and who does not need anything to attain fulfilment, has a desire in the physical form of a herd girl. Who, in the two vibhUthis (nithya vibhUthi and leelA vibhUthi) can estimate and understand this affable quality of emperumAn?
+
+**adhanRi** – apart from the greatness which has been mentioned in the incarnation, thus far. The pAsuram now says that none can estimate the benefits which you (emperumAn) had carried out for the chEthanas, through activities such as creating the worlds, etc.
+
+**nI vaguththalum** – parASara bhattar has said in SrI rangarAja sthavam 2-41 “*achidhaviSEshithAn pralayasImani samsaratha*: *karaNa kaLEbarair ghatayithum dhayamAnamanA*: l *varadha nijEchchayaiva paravAnakarO*: *prakruthim* *mahadhabhimAnabhUtha karaNAvaLi kOrakiNIm* \|\|” (Oh varadha! During the time of pralayam (deluge) the jIvans were like achEthana entities \[without knowledge\]; you decided in your divine mind that they will be together with sensory organs and forms; being led only by your own sankalpam (vow), you transformed mUlaprakruthi (primordial matter) into mahAn (great entity), ahankAram (ego), the five elements, the sensory organs \[both knowledge-led and activities-led\]). Just as it has been said in this SlOkam, you had taken pity on the pitiable condition of samsAra jIvans during the time of deluge, had given them knowledge such that they will conduct their lives in the path of righteousness in order to attain you. Despite this…
+
+**vaguththalum** – the classification starting from mahAn (the great entity, which is the first derivative of mUla prakruthi) and ending with the five elements, the further classification of the universes which formed from this group, the further classification of fourteen worlds in each of these universes, with seven worlds below earth and seven worlds above \[including the earth\], the further classification of four types of entities such as celestial, human, animal and plant, in each of these universes. Despite creating these ….
+
+**mAya** – to get destroyed. The jIvans, who were thus created, instead of utilising their forms and knowledge to seek good things for themselves, engaged with worldly pursuits, starting with *Sabdham* (sound, form, taste etc), thus leading to the destruction of their basic nature. Here, the word *mAya* comes in the meaning of destruction.
+
+**mAyam AkkinAy** – even at this stage, instead of giving up on the jIvans, you considered that destroying their physical forms is in their betterment, thus making them subside in *mAyA* which is mUla prakruthi (primordial matter) which is part of your divine form and which is amazing.
+
+**un mAyam muRRum mAyamE** – knowledge which is a manifestation of your vow is truly amazing! Here, the first word *mAyam* refers to the knowledge which comes from emperumAn’s vow and the second *mAyam* refers to the amazement which results from that knowledge.
+
+We shall take up the 42nd pAsuram of this prabandham, next.
+</details>
+</details>
 </details>
 
 ### ०४२ वेऱिशैन्द शॆक्कर्
@@ -9240,6 +11997,72 @@ A further paradox is that You removed the sin caused by another’s violence thr
 
 “Without embarrassment.” Do not conceal Your supremacy here as You concealed it among the cowherds, fearing that people would not come near if they knew. One should not hide from those who already know. So tell me without hesitation. Nor need You feel, “Would it be improper for Me to praise Myself?” Even if others take it as mere self-praise, I will not. Some connect the phrase differently: “O Lord who, without shrinking, went and subdued the bulls.”
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “*nI vaguththalum mAya mAyamAkkinAy*” (you had created and destroyed the worlds). In line with the saying “*Eka Eva rudhrO na dhvIthiyAya thasthau*” (Only Siva was present; there was no second entity) and in line with the authentic text thaiththirIya upanishath nArAyaNavalli 16 “*sarvO hyEsha rudhra*:” (all these \[entities\] are only rudhra), only rudhra carries out the activity of destruction. Moreover, it has been mentioned in several authentic texts that brahmA carries out the activity of creation. emperumAn reminds AzhwAr that when such authentic texts say that other deities carry out such activities, how is he saying that only emperumAn has the greatness of carrying out the three major tasks \[of creation, protection and destruction\]? AzhwAr responds, saying “In order to remove the danger which occurred to rudhra, you had incarnated in a lower status, amidst them \[rudhra and brahmA\]. Can’t you clarify this doubt yourself?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vEru* – distinguished  
+*isaindha* – appropriate for (the activity of destruction)  
+*chekkar* – reddish (due to anger)  
+*mEni* – having a form  
+*nIRu* – ashes  
+*aNindha* – one who has applied  
+*pun* – entangled and being thin  
+*sadai* – one who has matted hair  
+*kIRu* – having a single streak \[moon on the first day\]  
+*thingaL* – moon  
+*vaiththavan* – rudhra, who has adorned (on that matted hair)  
+*kai* – in the hand  
+*vaiththa* – held  
+*van* – not letting go  
+*kabAl misai* – in the skull  
+*Uru* – secreted (in the divine form)  
+*sem* – reddish  
+*kurudhiyAl* – with blood  
+*niRaiththa* – filled up  
+*kARaNandhanai* – the cause  
+*kUsam inRiyE* – without any shyness  
+*senRu* – falling over  
+*ERu* – bulls  
+*Adarththa* – one who killed  
+*Isa* – Oh lord of all!  
+*pEsu* – (you yourself) should mercifully state
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rudhran has a reddish, distinguished form (due to his anger) which is appropriate for his activity of destruction. He applies ashes on his body and has an entangled, matted hair, along with moon with a single streak (moon as it appears on the first day after new moon day) on that matted hair. Oh, the lord of all! You had filled up the skull which that rudhran held in his hand, and which was inseparable from his hand, with reddish blood. You, who had killed seven bulls falling over them, should mercifully state the reason for this, without feeling shy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vERisaindha chekkar mEni** – having a reddish form which is appropriate for his distinguished activity (of destruction). *chekkar* – red. Red – symbol of anger. The term *vERisaindha*, meaning fitting in a distinguished way, is used as an adjective here. Instead of referring merely to a colour, reddish, it refers to anger, which the colour red symbolises. While emperumAn engages with the activities of creation, protection and destruction, he carries out creation of all entities in the universe, through brahmA. During the time of deluge, he carries out the activity of destruction of the entities in the universe, through rudhran. He also protects all the entities such that they do not get harmed during the time of deluge, by keeping them in his divine stomach. emperumAn carries out the three activities of creation, protection and destruction, because of his mercy. brahmA carries out creation through rajO guNam (quality of passion) and rudhran carries out destruction through thamO guNam (quality of laziness, ignorance).
+
+**nIRaNindha punsadai** – having a physical form smeared with ashes and having matted hair which is entangled. *punmai* – lowliness, viz. having entangled hair. It is clear that he is carrying out atonement for having plucked the head of his father, brahmA, since he has smeared ash all over his physical form. Since he has his hair in an entangled manner, it is clear that he is observing a *sAdhanam* (means) like sages.
+
+**kIRu thingaL vaiththavan** – having moon with a single streak on his entangled hair. Thus, through usage of the term *chekkar mEni* it is clear that he has the activity of destruction which results from anger; through the term *pun sadai*, it is clear that he follows a means as he is under the control of SAsthram (authentic texts) and has lowly matted hair; through the term *kIRu thingaL vaiththavan*, it is clear that he engages with prAkrutha bhOgam (enjoyment with worldly pursuits).
+
+**kai vaiththa van kabAl misai** – in the brahmA’s skull which is inseparable from his hand. The term *kabAl misai* makes it clear that he has incurred a curse since he had plucked brahmA’s head. The term *van* indicates the strength of that curse in the sense that he will not be liberated from the curse until the skull is filled through alms. Since he is called as *kapAli* by his followers, the strength of this curse is emphasised. Being with a sin is applicable to only the jIvans who are bonded to samsAram and who are under the control of SAsthram. From the narrative of liberation from curse of the skull, it is implied that brahmA too is a bonded jIvan.
+
+**URu sengurudhiyAl niRaiththa kAraNandhanai** – the reason for filling (that skull) with blood-like water which secreted from your \[emperumAn’s\] divine form.
+
+**pEsu** – you tell me if the reason for that is different from the fact that your are the *ISvaran* who controls him \[rudhran\] and that he is controlled by you. Is there any reason other than the fact that you are the protector and that he is protected by you? In this pAsuram it has been mentioned through the usage of the term *sengurudhi* that the material which emperumAn offered as alms from his divine chest is blood. In this prabandham, in the 113^(th) pAsuram, AzhwAr would say *alangal mArbil vAsa nIr koduththavan* confirming that the material offered as alms from his divine chest is fragrant water. What is the reason for this difference? In this pAsuram, it is said that emperumAn gave reddish water, which was like blood, from his *aprAkrutha* divine form which he made appear like a *prAkrutha* form. Just as it has been mentioned in chAndhOgya upanishath 3-14-2 which says of emperumAn that he is “*sarva gandha*: *sarva rasa*:” (he is the repository of all the good fragrances and all the good tastes), since he transformed his *aprAkrutha* divine form which is the repository of all good fragrances into a *prAkrutha* form, even blood, which came out of his *aprAkrutha* divine form was fragrant. It is this fragrance which has been cited in pAsuram 113.
+
+**kUsam inRiyE ERu senRadarththa Isa pEsu** – without feeling shy of the cruel nature of the seven bulls and the softness of your divine form, oh emperumAn, you had fallen on the bulls and proved that you are the ISan (one who controls everything) by controlling those bulls! You only have to mercifully tell me about this.
+
+The meaning for this is as follows: Despite incarnating in the clan of cowherds who are under the control of SAsthrams, you had killed seven bulls and were not affected by that sin and remained as the *ISvaran*. rudhra was with the name of *ISvaran* and even when he was still with the divine nature, he attained the stature of a sinner after plucking the head of brahmA. You had incarnated as *vishNu* to be one among brahmA and rudhra and removed the sin of rudhra even when you had lowered yourself to their level. Could this fact of your being the *ISvaran* and rudhra being a jIvan under the control of karma, be destroyed by even celestial entities, should they turn against you as your enemies? We could also unite the terms *kUsaminRiyE* with *pEsu* and get the meaning – mercifully tell me, without any shyness.
+
+Not feeling shy of hiding your eminence, and standing together with lowly people, just as it has been mentioned in SrI vishNu purANam 5-13-12 “*nAham dhEvO na gandharvO na yakshO na cha dhAnava*: l *aham vO bAndhavO jAthO naithachchinthyamithO’nyathA* ll” (I am not a dhEvan; not a gandharvan; not a yakshan; not a demon (these are all different types of celestial entities). I am born as your relative; my birth is not to be considered (by you people) in any other manner), you should mercifully tell me, who knows the aprAkrutha nature of your divine form just as it has been mentioned in bhagavath gIthA 4-9 “*janma karma cha mE dhivyam Evam yO vEththi thathvatha*: l *thyakthvA dhEham punar janma naithi mAmEthi sO’rjuna* ll” (Oh arjuna! One who truly knows like this, my *aprAkrutha* (not relating to primordial matter) birth and activities, does not have another birth after relinquishing his body in that birth. He attains me).
+
+We shall next take up the 43rd pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०४३ वॆञ्जिनत्तवेऴवॆण् मरुप्पॊशित्तुरुत्तमा
@@ -9411,6 +12234,67 @@ If the verb “destroyed” is connected syntactically with “O One who took th
 
 “Are You not the Primal Deity?” His destruction of Pūtanā and similar enemies did not by itself make everyone recognize Him as the Supreme Deity. The killing of Kaṃsa did. Only then did all understand that He was the son of Devakī foretold by the disembodied heavenly voice, and that the prophecy had been fulfilled.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that apart from removing the sin of rudhran, just as it has been mentioned in the previous pAsuram, since you had incarnated as kaNNan (krishNa) and annihilated kamsa as well as his companions such as arishtan, dhEnukan, kESi, pralambhan, narakan, bANan, pUthanA, Sakatan et al, since you proclaimed that you are the lord of all by keeping your divine feet on the heads of celestial entities such as that rudhran et al as well as on worms and insects without any distinction, by incarnating first as vAmana and later on transforming yourself as thrivikrama, you are the causative factor for the worlds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vem* – cruel  
+*sinaththa* – having anger  
+*vEzham* – the elephant kuvalayApeedam’s  
+*veN* – whitish  
+*maruppu* – tusks  
+*osiththu* – broke  
+*uruththa* – one who became angry  
+*mA* – the strong  
+*kanjan* – kamsan  
+*kadindhu* – destroyed  
+*vanjanaththu* – with deceit  
+*vandha pEychchi* – pUthanA, who came  
+*Avi* – vital air  
+*pAluL* – in her milk  
+*vAnginAy* – one who usurped  
+*maN* – earth  
+*aLandhu koNda* – measured (with three steps)  
+*kAlanE* – Oh one who has divine feet!  
+*anjanaththa* – dark  
+*vaNNanAya* – having complexion  
+*Adhi* – being the causative factor  
+*dhEvan* – one who is radiant  
+*allaiyE* – aren’t you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who broke the white tusks of the elephant kuvalayApeedam which had a cruel anger and one who killed the angry, strong kamsan! Oh one who usurped the life of the deceitful puthanA, along with her milk! Oh one who has divine feet with which you measured the world with three steps! Aren’t you the one who is radiant and the causative factor for the worlds?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**venjinaththa vEzha veN maruppu osiththu** – (you) casually broke the white tusks of kuvalayApeedam which had cruel anger. *venjinam* – cruel anger; very angry. While it was sufficient to describe the elephant as having cruel anger, what was the need to describe the colour of its tusks? Just as the anger of the elephant and its tusks which were capable of killing those who opposed the elephant caused fear in AzhwAr \[because of the harm that it could do to kaNNan\], even the white colour of its tusks created fear in him. This implies the overflowing affection which AzhwAr has towards kaNNan.
+
+**uruththa mA kanjanaik kadindhu** – the moment he heard that his elephant kuvalayApeedam had been killed, the naturally strong kamsan, got up in anger, with the thought of killing kaNNan. Killing that anger and killing kamsan, along with that anger. SrI vishNu purANam 5-4-4 says that kamsan was talking to his assistants about kaNNan: “*kimindhrENAlpa vIryENa kim harENaikachAriNA* l *harina vApi kim sAdhyam chidhrEshvasuraghAthinA* ll” (What can indhra, with his limited power, do? What can Siva, who has the strength of his penance, do? Whan can hari, who kills monsters at his appropriate time, do?)
+
+While the pAsuram next describes the activity of thrivikrama, since in the third line the verse talks about another activity of kaNNan, we could rearrange the verse as *vanjanaththu vandha pEychchi Avi pAluL vAnginAy! maNNaLandhu koNda kAlanE* and consider the meaning.
+
+**vanjanaththu …. kAlanE** – emperumAn drank the life along with the poisoned milk of pUthanA, who came disguising herself in the form of a mother, unlike kuvalayApeedam and kamsan, who came as enemies of emperumAn. She came to offer milk to emperumAn, in the form of a mother; he too desirously drank that milk, in the form of a son. kaNNan had the nature of killing wicked people; due to his nature, her thought of killing him resulted in her own thought killing her. AzhwAr says that due to the amazing activity of taking pUthanA’s life through her bosom and killing his enemies as a natural act instead of waiting for the thought of “These wicked people must be killed”, emperumAn is superior to everyone. Has it not been said in harivamSam 53-3? “*thasyA: sthanam papau krishNa*: *prANai*: *saha nanAdha cha* l *sthanyam thadhavisha sammiSram rasyamAsIth jagadhgurO*: ll” (kaNNan killed pUthaNa by drinking her milk from her bosom along with her vital air; he also roared. The milk from her bosom was tasty for him, the lord of the world)
+
+If the text were *uruththu* instead of *uruththa* (*uruththu mA kanjanai …*) considered, it would mean that kaNNan had uncontrolled anger, even after killing kuvalayApeedam.
+
+**maNNaLandhu koNda kAlanE** – apart from killing kamsan, oh one who has the divine feet which you kept on the heads of brahmA et al, as a manifestation of your being the lord of the worlds! The word *kAlanE* could also be taken to mean one who was the yama (lord of death) for inimical persons.
+
+**anjanaththu vaNNanAya Adhi dhEvan allaiyE** – aren’t you the one with the most distinguished *aprAkrutha* divine form, creating the world and being radiant, because of that? thaiththirIya upanishath nArAyaNavalli 11 says “*thasya madhyE vahniSikA aNIyOrdhvA vyavasthitha*: l *neelathOyadha madhyasthA vidhyullEkEva bhAsvarA* ll” ((paramAthmA’s divine auspicious form) agniSikhA is present amidst that lotus-like heart, with a minute form, looking upwards; it shines like lightning which has imbibed bluish cloud)
+
+The opinion is that just as being the causative factor is a symbol for emperumAn for being the lord of universe, having an *aprAkrutha* divine form is also a symbol.
+
+We shall take up the 44th pAsuram of this prabandham, next.
+</details>
+</details>
 </details>
 
 ### ०४४ पालिनीर् मैशॆम्
@@ -9575,6 +12459,65 @@ The choice of the broader word “nature” (*nīrmai*) rather than simply “co
 Some explain “the world concealed Him” as: “By what evil habituation do the people of the world reject Him?” Then the Āḻvār is grieving over the condition of persons such as the asuras. “World” must in that case stand for such persons within it.
 
 A variant reading has “the four are” rather than “becoming the four.” On that reading the syntax is: “the Lord who is the four fully established times,” that is, the regulator of the ages. Since the transmitted reading commonly recited and printed is “becoming the four,” it is preferable to take *āy* as an absolutive, “having become,” in accordance with the gloss above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, the manner in which chEthanas (those with knowledge) announced their servility through the verse “*maNNaLandhu koNda kAlanE*” and the manner in which those who follow this servility knew the way in which they could meditate on the *aprAkrutha* divine form through the verse “*anjanaththa vaNNan*” were mentioned. During the four yugams \[epochs\] of *krutha, thrEtha, dhvApara* and *kali*, due to the excess of noble, passion etc qualities in jIvans, they will desire the colours of white, red, green and black, respectively. Due to this, emperumAn changed his complexion from the black colour which was mentioned in the previous pAsuram and took upon the complexion of white, red etc, and manifested his divine form with the colour desired by them. Despite that, the jIvans were indifferent to emperumAn. Seeing this, AzhwAr detests the samsAris and exclaims ‘’How strong is their impression of previous births!’’
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pALin nIrmai* – the whiteness of milk  
+*sem* – reddish  
+*pon* – gold’s  
+*nIrmai* – the quality of being red  
+*pAsiyin* – moss’  
+*pasumbuRam pOlum nIrmai* – the quality of freshness on the outer layer of greenish complexion  
+*poRpudai* – being beautiful  
+*thadaththu* – in the pond  
+*vaNdu* – beetles  
+*viNdu* – spreading their wings  
+*ulA* – well spread out  
+*neela* – the colour of purple lily  
+*nIrmai* – black complexion  
+*enRivai* – these complexions  
+*niRaindha* – seen (on his divine form) without any shortcoming  
+*kAlam nAngumAy* – the one who is the controller of the four epochs of krutha etc  
+*mAlin nIrmai* – the simplicity of emperumAn  
+*vaiyagam* – those who dwell on earth  
+*maRaiththadhu* – not caring about  
+*enna nIrmaiyE* – how horrible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The whiteness of milk, the redness of gold, the freshness of green complexion seen on the outer side of moss and the dark complexion seen when beetles spread out their wings in the pond are seen in the divine forms of emperumAn who is the controller of the four epochs of krutha, thrEthA, dhvApara and kali, respectively. How horrible is it that those who dwell on this earth have become indifferent to the simplicity of such emperumAn!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pAlin nIrmai** – since those who inhabit the world during krutha yugam have excess of sathva guNam (noble qualities) and desire white colour, emperumAn will make his divine form to appear in white colour. The word *nIrmai* refers to *svabhAvam* – basic characteristic. Here, it refers to the complexion. Both thirumangai mannan in his thirunendundhANdagam – 3 “*kadalamudham koNda kAlam vaLaiyuruvAyth thigazhndhAn*” (in krutha yugam, when he churned the milky ocean to obtain nectar \[for celestial entities\] emperumAn had a white complexion, like a conch) and this AzhwAr in thiruchchandha viruththam 15 “*sangavaNNam anna mEni*” (divine form like a white coloured conch), had mercifully referred to his white complexion during krutha yugam. Here, while mentioning the colour of that yugam, reference to *pAlin nIrmai* is to show that the divine form of emperumAn has all the good tastes, including the taste of white coloured milk, just as it has been said in chAndhOgya upanishath 3-14-2 “*sarvagandha*: *sarvarasa*:” (emperumAn is the repository of all the good fragrances and all the good tastes))
+
+**sembon nIrmai** – in the second yugam of thrEthA yugam, people will have a lower level of sathvaguNam and a higher level of rajO guNam (qualities of passion, anger etc), desiring reddish colour. emperumAn will make his divine form to reflect this reddish colour just as it has been said in manu smruthi 12-122 “*praSAsithAram sarvEshAmaNIyAmsamaNIyasAm* l  
+*rukmAbham svapnadhIgamyam vidhyAththu purusham param* ll” (It should be known that parama purushan (supreme entity) controls all entities, that he has radiance like melted gold and that he is apt to be known through knowledge similar to the (amazing) intelligence gathered in dreams) as well as by nammAzhwAr who had said in thiruvAimozhi 3-1-2 “*sutturaiththa nanpon un thirumEni oLi ovvAdhu*” (even pure gold which has been melted in fire and polished on a grinding stone will not match your divine complexion). While referring to the complexion of emperumAn, thirumangai AzhwAr had said in thirunedundhANdagam 3 “*thirEdhaikkaN sEyan enRum*” (emperumAn has reddish colour in thrEthA yugam). AzhwAr’s reference to gold while explaining his reddish complexion while saying “*sembon nIrmai*” is to emphasise that emperumAn’s divine form with that colour is as invaluable as gold.
+
+**pAsiyin pasumbuRam pOlum nIrmai** – during dhvApara yugam, emperumAn has the divine complexion which is similar to the freshness on the outer surface of moss, which removes the ennui of beholders.
+
+Next, the pAsuram speaks about the complexion in kaliyugam.
+
+**poRpudaith thadaththu vaNdu viNdulA nIrmai** – in a beautiful pond, beetles lie close to each other and drink honey from flowers. Due to the resultant happiness \[of drinking honey\] they flap their wings and roam around, together. emperumAn has the complexion of bluish colour which is seen during that action by beetles. Since adjectives have been provided for the bluish coloured flower, it is implied that he has the complexion of such bluish flower which removes the ennui of those who look at it. The term *poRpu* refers to beauty. *viNdal* refers to blossoming. Here, this would refer to spreading the wings. Unlike other yugams, during kaliyugam, emperumAn does not covet any specific colour. Since, in kaliyugam, there is none who desires him irrespective of the colour which he takes, he remains with his original bluish complexion. Did not thirumangai AzhwAr too say in his periya thirumozhi 4-9-8 “*muzhudhum nilai ninRa pinnai vaNNam koNdal vaNNam*” (during kaliyugam, emperumAn has dark complexion of cloud)? Hasn’t the great sage parASarar too said in SrI vishNu purANam 6-1-50 that during kaliyugam, people will not engage with emperumAn? “*kalau jagadhpathim vishNum sarvasrashtAramISvaram* l *nArchayishyanthi maithrEya pAshaNdOpahathA janA*: ll” (Oh maithrEya! During the time of kaliyugam, people, who have been befuddled by *pAshaNdis* (those who have contrary views to established authentic texts) will not worship vishNu, who is the lord of the worlds, who is the creator and who is the lord of all).
+
+**enRivai niRaindha kAlam nAngumAy** – being the four yugams when emperumAn takes up the complexions which are without any deficiencies, as desired by his followers. In other words, being the controller of the four yugams. He controls the people in those four yugams, taking up the complexions in his divine form.
+
+**mAlin nIrmai** – the simplicity of emperumAn, who is the lord of all, who is like this. *mAl* – an eminent person. Despite being eminent, he has the simplicity to transform his complexion as desired by the yugapurushas (those who live in those yugams).
+
+**vaiyagam maRaiththadhenna nIrmaiyE** – AzhwAr is amazed that people in the world, looking at such simplicity manifested by emperumAn, instead of attaining him, remain indifferent to him because of the same simplicity, due to their karmas which they have been carrying since time immemorial. Just as the term *manjAkrOSanthi* (the bed is crying) refers to the people who are lying on the bed, the term *vaiyagam* (world) refers to the people who are inhabiting the world. The term *maRaiththadhu* refers to the character of people remaining indifferent to him due to their connection with the three guNams (sathva, rajas and thamas), just as it has been said in jithanthE SlOkam 1-3 “*Ekasthavamasi lOkasya srashtA samhArakas thathA* l *adhyakshaSchAnumanthA cha guNamAyA samAvruthA*: ll” (You are the only one who created all the worlds (without expecting any assistance); similarly, for destruction too, you are the only one; you are the one awaiting the time to protect (without stopping those who engage with deeds which lead to bonding further with samsAram), allowing them, being hidden by primordial matter which is composed of the three guNams of sathva, rajas and thamas). The implied meaning is that chEthanas’ deeds which have been gathered over time immemorial are much stronger than the mercy of emperumAn who transforms himself, as per the wishes of his followers.
+
+We shall next take up the 45th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -9794,6 +12737,67 @@ After four mutually contrasting properties have been stated, what new idea is ad
 
 Thus He can bear many forms, exist in many places, and become directly visible to many devotees even within this world. His colors therefore cannot be denied on the ground that a form must be local and inaccessible. The statement that “the world conceals Him” must be understood as applying in the predominant case of worldly people, not absolutely to every person.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had spoken about the loss which samsAris incurred due to impressions of their past deeds which had exceeded emperumAn’s simplicity. In this pAsuram he says “I am the lowest among the samsAris. You are manifesting your eminence as well as simplicity to me; you are also manifesting your simplicity to your followers and the quality of being difficult to attain for others; through all these, you have made me exist for you. How amazing is this!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*maNNuLAy kol* – haven’t you (an *aprAkruthan* (not composed of anything related to primordial matter)) incarnated in leelA vibhUthi, in the same species as those in leelA vibhUthi?  
+*viNNuLAy kol* – (having incarnated like this) aren’t you the controller of nithyasUris who are in paramapadham?  
+*maNNuLE* – on the earth  
+*mayangi ninRu* – remaining in a bewildered state  
+*eNNum* – (samsAris) thinking  
+*eN* – thoughts  
+*agappadAy kol* – aren’t you outside?  
+*nin thamar* – for your followers  
+*kaNNuLAy kol* – aren’t you in their eyes?  
+*sEyai kol* – aren’t you too far away (from the enemies of your followers)?  
+*ananthan mEl kidandha* – reclining on top of thiruvanandhAzhwAn (AdhiSEshan)  
+*em puNNiyA* – oh one who is my means!  
+*punandhuzhAy alangal* – with the garland made of divine thuLasi  
+*am* – being beautiful  
+*punidhanE* – oh one who is sacred!  
+*enna mAyai* – how amazing is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Haven’t you incarnated in the prAkrutha species of those who inhabit leelA vibhUthi, even though you are an aprAkruthan? Are you not the controller of nithyasUris who are in paramapadham (even after incarnating in leelA vibhUthi)? Aren’t you outside the thoughts of those who remain on the earth, who are in a bewildered state? Aren’t you in the eyes of your followers? Aren’t you too far away for those who are inimical to your followers? Oh one who is lying atop thiruvanandhAzhwAn, as my means! Oh one who is beautiful and who is the sacred entity with the garland made of divine thuLasi! How amazing is this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maNNuLAy kol** – being full in all aspects, just as it has been mentioned in chAndhOgya upanishath 3-14-2 “*avAkyanAdhara*:” (paramAthmA (supreme entity) is one who does not speak to anyone, due to his majestic nature and who is without any regard (towards any entity)) you incarnated in order to make samsAris to attain you, after transforming your divine *aprAkrutha* form to a *prAkrutha* form, visible to samsAris. By using the term *‘kol’* AzhwAr asks that while incarnating, since emperumAn manifests his eminence as simplicity, how are these two fitting within you? In other words, while he incarnated as SrI rAma, even as he was in a state of sadness after being separated from sIthAp pirAtti, how did he grant mOksham (paramapadham) to a bird, jatAyu? Hasn’t kUraththAzhwAn too mercifully stated this in athimAnushasthavam 17? “*pruchchAmi kinchana yadhA kila rAghavathvE mAyAmrugasya vaSagOmanujathvamaugdhyAth* l *sIthA viyOgavivaSO na cha thadhgathijgya*: *prAdhAs thadhA paragathim hi katham kagAya* ll ” ((Oh empirAn!) I want to ask you one question: you had incarnated as SrI rAma; with the lower intelligence of humans, you came under the influence of the illusory deer, got separated from sIthAp pirAtti and became unconscious. You did not know as to where she had gone. Even in that state, how did you grant mOksham (SrI vaikuNtam) to a bird?)
+
+**viNNuLAy kol** – you have an eminence which cannot be estimated even by nithyasUris who have no connection with samsAram. Here, the word ‘*kol’* is used with the meaning that while he is the controller of nithyasUris, he is affable with guhan, SabarI, sugrIva et al. How do these two qualities coexist?
+
+**maNNuLE mayangi ninRu eNNum eNNagappadAy kol** – you are beyond the thoughts of samsAris who are unable to see clearly your qualities of eminence as well as simplicity due to their contact with their physical bodies on earth and who seek worldly pursuits.
+
+*enna mAyai* has been explained at the end, as a verb.
+
+**nin thamar kaNNuLAy kol** – for those who take refuge under your divine feet, without considering any other benefit, just as it has been said in bhagavath gIthA SlOkam 4-8 “*parithrANAya sAdhUnAm vinASAya cha dhushkruthAm* l  
+*dharma samsthApanArthAya sambhavAmi yugE yugE* ll” (I incarnate in every yugam \[epoch\] in order to protect the good people, to annihilate the bad ones and to establish righteous path) you make them see you, just as you are.
+
+**sEyai kol** – for those who are inimical to your followers, you are at a very great distance, without knowing anything about you and to get destroyed fighting you. The reference seen in bhagavath gIthA 4-8, seen just now, explains this too. The word ‘*kol*‘ signifies that while emperumAn has a relationship which is the same for both his followers and those who are inimical to his followers, he is benevolent towards his followers while he is beyond the reach of their enemies. How do these coexist?
+
+From the beginning of this pAsuram, the contrasting qualities which emperumAn manifests towards his followers and towards their enemies, along with the authentic texts cited as proof, make it clear that these cannot be brushed aside as false. Since the qualities are in contrast, they cannot be considered as true too. How amazing is this!
+
+**ananthan mEl kidandha em puNNiyA** – let these remain as contradictory. By showing the beauty of your divine form as you reclined on thiruvanandhAzhwAn (AdhiSEshan), you have made it clear to me that you have the nature of mingling with your followers and that I am totally subservient to you!
+
+**puNNiyA** – As per etymology, “*pumsthvam nayathIthi puNya*:” (that which makes the basic nature clear is puNyam). AzhwAr says that emperumAn is the means for clarifying his basic nature and AzhwAr’s basic nature.
+
+**punandhuzhAy alangal punidhanE** – mahAbhAratham uththara parvam 42-35 says “*yO’nyathA santhamAthmAnam anyathA prathipadhyathE* l *kim thEna na krutham pApam chOrENAthmApahAriNA* ll” (What sin has not been committed by a person who considers AthmA, which is emperumAn’s possession, as his own?) Oh the great purifier, who, by manifesting your shoulders and the garland decorating the shoulders, removed my taste from other benefits and removed impurities such as considering AthmA (soul) as one’s own \[while it is owned by emperumAn\]! *punidhan* – one who purifies others.
+
+**enna mAyai** – how amazing is this! The implied meaning is that the great deeds which emperumAn mercifully did for AzhwAr could not be measured.
+
+We shall next take up the 46th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०४६ तोडुपॆऱ्ऱतण्डुऴाय् अलङ्गलाडुशॆन्नियाय्
@@ -9954,6 +12958,72 @@ When You nodded Your crowned head in grace toward those who sought You, they saw
 
 *Naṇṇam* means approaching or attainment. “I, a dog” means “I, one lowly like a dog.” Under pāsuram 110 Periyavāccāṉ Piḷḷai explains the expression vividly: “I whose nature is like one who enters every open doorway, is despised at every doorway entered, and is of such a kind that even if Your Reverence lovingly touches me, disgrace seems to accrue to that very place.”
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had mentioned that emperumAn was the natural means for him by addressing him as “*ananthan mEl kidhandha em puNNiyA*“. He then thought of the incarnations made by emperumAn both in *vyUham* (milky ocean) and in *vibhavam* (leelA vibhUthi) as well as going on his garuda to places where his followers were residing, in order to protect them. He says that he has lost out on all these. He tells emperumAn that he must mercifully show him the way by which AzhwAr could attain him by getting rid of hurdles such as repeated births and deaths.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOdu peRRa* – petals spreading out  
+*thaN* – cool  
+*thuzhAy* – made of thuLasi  
+*alangal* – divine garland  
+*Adu* – tilting (towards his followers)  
+*senniyAy* – Oh one who has divine crown!  
+*kOdu* – SrI pAnchajanyam (divine conch)  
+*paRRi* – holding  
+*Azhi* – divine disc  
+*Endhi* – holding  
+*am* – beautiful  
+*siRai* – having divine wings  
+*puL* – garuda  
+*Urdhi* – you conducted  
+*Al* – alas!  
+*nAdu* – people (who were present in those times)  
+*peRRa* – enjoyed  
+*nanmai* – benefit (of these activities)  
+*naNNam illaiyEnum* – even if I had not got  
+*nAyinEn* – lowly person like a dog  
+*vIdu* – SrI vaikuNtam  
+*peRRu* – attaining  
+*iRappodum* – getting liberated from this physical form  
+*piRappu aRukkum* – not taking another physical form  
+*A* –  means  
+*sol* – you should mercifully tell me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has the garland made of cool thuLasi with spread out petals and a divine crown which tilts towards your followers! Holding the divine conch and the divine disc, you conduct garuda. Alas! I did not enjoy the benefits which people in those times had enjoyed. You should mercifully tell me the means by which I, like a lowly dog, could get rid of this physical form and attain you, without the need of taking birth again.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thOdu peRRa thaNduzhAy alangal Adu senniyAy** – Oh one who has the cool garland made of thuLasi, with its spread-out petals and divine crown which tilts towards your followers! *thOdu* – petals of a flower. The implied meaning is that due to constant contact with emperumAn, thuLasi is cool and blossomed. Since he is welcoming his followers and tilting his crown towards them, they get relieved from their troubles in samsAram. The connection with emperumAn is the cause for chEthanas to blossom and to rid themselves of their troubles. Through these, it is affirmed that emperumAn has the beauty in his form to create an interest in those who come to him and to look at them affably.
+
+**kOdu paRRi AzhiyEndhi** – *kOdu* – divine conch; holding *pAnchajanyAzhwAn* (the divine conch), who removes the sorrows of followers through his roaring. Just as nammAzhwAr had said in thiruvAimozhi 10-6-8 “*karudhumidam porudhu kainninRa chakkaraththan*” (one who holds the divine disc in his hand in order to defeat the enemies of his followers by going to their places and destroying them), emperumAn holds the divine disc too, in his hand. Apart from looking at his followers affably, emperumAn also holds the divine weapons to destroy their enemies.
+
+**anjiRaippuL UrdhiyAl** – you come to the places where your followers reside, through garuda, your vehicle, whose wings get beauty through your contact. The word *am* (beauty) is used here as an adjective for *siRai* (wings). If it is to be used as an adjective for *Urdhi* (vehicle) the meaning would change to – having garuda as the vehicle is a decoration for emperumAn. This shows emperumAn’s simplicity of going to his followers in samsAram on his vehicle to remove their sorrows and protect them during times of danger.
+
+**Al** – this term shows the excess of AzhwAr’s sorrows. He feels sad that he has missed out on the times when emperumAn had shown himself up, to his followers.
+
+**nAdu peRRa nanmai naNNam illaiyEnum** – I did not have the fortune to enjoy the manner in which you had travelled on garuda as your vehicle in such a way that all the people who had been on this earth could see you. The implied meaning is that while he had lost out on times when emperumAn had incarnated on this earth, should he still lose out when emperumAn has incarnated in *archai* (idol) form now?
+
+**nAyinEn vIdu peRRu** – just like a dog would be at the doors of a person who had given it food on one day, I too should attain paramapadham since I do not have any refuge other than you.
+
+**nAyinEn** – there is another explanation for AzhwAr calling himself this way. Just as a dog would enter various places which are open and be driven away, AzhwAr says that he too had gone to various philosophies and been insulted. He opines that just as a dog brings impurity to a person who touches it, he too is lowly.
+
+**vIdu peRRu** – I, who am like this, should get the benefit attained by nithyasUris; I, who am without any goodness in me, should get the benefit which nithyasUris, who are complete in all aspects, get.
+
+**iRappodum piRappu aRukkumA solE** – I should not get another form after this physical form is destroyed; you should mercifully show me the way by which I get fully liberated from this samsAram. While *vIdu peRudhal* (getting liberated) will follow after birth is severed, why is AzhwAr talking of liberation first and then about severing from the cycle of birth and death? If he speaks about severing the cycle of birth, it could lead to *kaivalyam* (AthmA enjoying itself instead of carrying out service to emperumAn and enjoying the happiness that it brings to emperumAn). In order to prevent the occurrence of *kaivalyam*, AzhwAr is first talking of attaining emperumAn and then severance from birth. When a prince is imprisoned by his enemy, those who are favourable to him, after defeating the enemy, will first place the crown on his head while he is still inside the prison and only after that will they bring him out of the prison. In the same way, emperumAn should first take a *sankalpam* (vow) of making them attain him first and after that only, should he sever them from their births.
+
+We will next take up the 47th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०४७ कारॊडॊत्तमेनिनङ्गळ् कण्ण
@@ -10113,6 +13183,72 @@ Among the four colors recalled in pāsuram 44, the phrase “body like the cloud
 Some explain “there is no limit” through contemplative forms such as the Dahara, Śāṇḍilya, and Vaiśvānara *upāsanās*: the scriptural loci in which the Lord may be contemplated are themselves without simple numerical limit.
 
 The emotional implication of this whole stretch of pāsurams is that the Āḻvār has found none of the *para, vyūha, vibhava,* or *hārda* manifestations sufficiently suited to his present need for immediate access. This prepares the turn to *arcā*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “*adiyEn vIdupeRRup piRappaRUkkum vazhiyai aruLich cheyyavENum*” (you should mercifully show me the means to attain paramapadham and to sever connection with my births). emperumAn told him “There are many abodes such as *param* (SrIvaikuNtam), *vyUham* (thiruppARkadal, the milky ocean), *vibhavam* (places of divine incarnations such as SrI rAma, krishNa et al) to attain me. You could reach any of these places and attain me”. AzhwAr responds to emperumAn in this pAsuram “It is not possible for me to attain you in these places. You should now mercifully tell me a place where I can know you and attain you”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*karodu oththa* – matching monsoon clouds  
+*mEni* – having a divine form  
+*nangaL kaNNa* – Oh our krishNa!  
+*viNNin nAdhanE* – Oh the lord of nithyasUris!  
+*nIr idaththu*– in thiruppARkadal  
+*arA aNai*– on the mattress of thiruvanandhAzhwAr (AdhiSEshan)  
+*kidaththi* – you are reclining  
+*enbar* – vEdhams and those who follow vEdhams will say  
+*anRiyum* – apart from that  
+*Oridaththaiallai* – you are not in any one particular place (you are present everywhere)  
+*ellaiyillai enbar* – (for the abodes where you can be attained such as dhahara vidhyai etc) they will also say that there is no count  
+*AdhalAl* – since those places are not approachable  
+*nAyinEn* – I, who am very lowly  
+*sErvidaththai* – the place to attain  
+*therindhu* – to know  
+*iRainjumA* – the way to attain  
+*sol* – you should mercifully tell me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh our krishNa who has a divine form matching dark clouds of monsoon! Oh the lord of nithyasUris! vEdhams and those who follow vEdhams will say that you recline on the mattress of thiruvananthAzhwAn in thiruppARkadal. Apart from that, they will also say that you do not have a specific place and that there is no limit to the places where you could be attained. Since all these places, which have been mentioned so far, are not approachable \[for me\], you should mercifully tell me the place as well the way for a very lowly person like me, to attain you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kArodoththa mEni nangal kaNNa** – Oh krishNa, who has a divine form matching the colour of dark clouds, attracting the minds of those who behold, and who made it as the wealth of your followers! Through this, AzhwAr hints that he does not have the means to uplift himself by attaining kaNNan who had incarnated a long time back and who is not present in his time. emperumAn asks him “But you could attain the divine form which is in paramapadham which does not have such a deficiency, but is available at all times”. AzhwAr responds mercifully to that, saying …
+
+**viNNin nAdhanE** – that divine form is apt to be enjoyed by nithyasUris. It is not possible for me, who is at a far distance, to attain.
+
+When asked “Unlike krishNa who was present at a long time back or paravAsudhEvan (emperumAn at paramapadham) who is at a very long distance, is it not possible to attain the divine form at thiruppARkadal, which is present in leelA vibhUthi and uplift yourself?”  he says ……
+
+**nIridaththu arAvaNaikkidaththi** – even though the deficiency of being at a far away place or at a far away time is not seen in the emperumAn at thiruppARkadal, even that divine form is apt to be seen at some point of time or the other, by people in SvEthadhvIpam (a world similar to our earth). It is not possible for people like us to attain that place or to see that divine form.
+
+**enbar** – we have only heard this from vEdhams and from the people who have the knowledge about vEdhams; we have not seen this ourselves. Just as it has been said in purusha sUktham uththarAnuvAkam ‘’*ajAyamAnO bahudhA vijAyathE*’’ (emperumAn does not have any birth at all; he keeps taking many births \[he does not have birth due to any past deeds; but he takes births as per his vow\]) as well as it has been said in SrI vishNu purANam 4-11-4 “*yadhOr vamSam nara*: *SruthvA sarvapApai*: *pramuchyathE* l *yathrAvathIrNa*: *krishNAkya*: *param brahma narAkruthi* ll” (after hearing from the yadhu kulam in which the supreme entity krishNa incarnated in human form, a person gets liberated from all his sins), we have only heard about these from SrI vishNu purANam and not in any other way. Even in the case of emperumAn in paramapadham, we have only heard through rig vEdham – vishNu sUktham, and have not seen it. “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya*: l *dhivIva chakshurAthatham* ll  
+*thadhviprAsO vipanyavO jAgruvAmsas samindhathE vishNOr yath paramam padham* ll” (nithyasUris constantly keep looking at that superior abode of vishNu. That supreme abode is effulgent like sUriyan (sun) who reveals everything, who is in the sky, who is like the eyes of the world. In that paramapadham, greatly wise people, people who keep constantly worshipping, ever alert nithyasUris shine brightly). harivamSam 113-62 says “*Esha nArAyaNa SrImAn kshIrArNava nikEthana*: l *nAgaparyankam uthsrujya hyAgathO madhurAmpurIm* ll” (this SrIman nArAyaNan himself, who has reclined in thiruppARkadal, has left the mattress of ananthAzhwAn and mercifully reached madhurA). Thus, that emperumAn has mercifully taken residence in the abode of thiruppARkadal is known only to wise sages and not seen by ourselves.
+
+**nIridaththu** – from ocean; from thiruppARkadal.
+
+**arAvaNai** – the mattress of thiruvananthAzhwAn.
+
+**anRiyum** – further
+
+**Oridaththai allai** – you are not in one place. The underlying impression is that (as *antharyAmi*, the indwelling soul, with his divine form) he remains in all the places.
+
+**enbar** – this is also affirmed by vEdhams and those knowledgeable people who follow vEdhams. kaushIdhakI upanishath 2-4 says *“sahOvAcha prANOsmi pragyAthmA tham mAm Ayuramruthamithi upAsva*” (that indhran said – I, who am with the physical form, also exist as the soul form. Worship me as *Ayus* (life) and as *amrutham* (that which is without death)). The same upanishath in 2-8 says *“sa hO vAcha mAmEva vijAnIhi EthadhEvAham manushyAya hithathamam manyE yanmAm vijAnIyAth*” (that indhran said – worship only me (viz. that supreme entity who is my *antharyAmi* – I consider worshipping me alone as the greatest benefit to the jIvan). In such instances, in the three types of *upAsanas* (worship) (worshipping emperumAn as the antharyAmi of achith (physical form, which does not have knowledge), chith (soul form, which has knowledge) and directly worshipping) which have been mentioned in authentic texts, has it not been affirmed that the divine form which is auspicious and apt to be meditated upon, is apt to be worshipped?
+
+**ellaiyillai enbar** – they will also say that there is no limit to the abodes of worship such as dhahara vidhyai, SANdilya vidhyai, vaiSvAnara vidhyai, upakOsala vidhyai etc which have been ordained in the vEdhams for worshipping emperumAn. Just as it has been mentioned in bruhadhAraNyaka upanishath 5-7-22 “*yamAthmA na vEdha* …” (that supreme entity who the jIvAthmA does not know….), since we cannot know the *antharyAmi* (indwelling soul) form of emperumAn and since worshipping emperumAn through upAsanam (worshipping as laid out in vEdhams) is appropriate only for brAhmaNa, kshathriya and vaiSya classes of people, AzhwAr says that he is not qualified to attain emperumAn through these paths.
+
+**AdhalAl** – since parama padham is at too far a distance, since incarnations have been at too far back a time, since thiruppARkadal, though present in samsAram, is accessible only to entities from SvEthadhvIpam, since *antharyAmi* form is not known, and since the abodes of worship such as dhahara vidhyai, SANdilya vidhyai etc are apt only for the first three classes of people (brAhmaNa, kshathriya and vaiSya), AzhwAr says that he cannot attain emperumAn through these means.
+
+**sErvidaththai nAyinEn therindhu iRainjumA solE** – I am lowly like a dog and unqualified. You should mercifully tell me a place to attain you so that I will know “This place is appropriate to be attained”
+
+We will next take up the 48th pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -10315,6 +13451,69 @@ You who manifest in each era also establish the mode by which persons of differe
 
 Alternative explanations are also given. “Going into the earth” may mean measuring the earth in the Trivikrama incarnation. “Among the days that went well” may mean the exalted days of the Varāha-kalpa. And “deity” may, in a secondary reading, denote other deities established for persons pursuing particular desired fruits (*kāmya* ends), within the cosmic order arranged by the Supreme.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn says, subsequent to the previous pAsuram, “We have created many abodes in a general way, for followers to attain. Based on the particular abode and manner in which they have attained me, I can fulfil the desire which they seek. Is it my responsibility to specify the abode by which you could reach me?” AzhwAr responds in this pAsuram saying “While you have the nature of fulfilling the desires of people whether they attain you or do not attain you, is it not your responsibility alone to fulfil my desire too?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kunRil ninRu* – standing atop thirumalai  
+*vAn irundhu* – sitting in paramapadham  
+*nIL* – lengthy  
+*kadal* – in thiruppARkadal  
+*kidandhu* – reclined  
+*maN onRu* – the nonpareil earth  
+*senRu* – measured  
+*adhu onRai* – that unique earth  
+*uNdu* – kept in the stomach  
+*panRiyAy* – as wild boar  
+*adhu onRidandhu* – dug out that unique earth  
+*nanRu senRa nAL avaRRuL* – in the varAha kalpam (a period of time) which went well  
+*nal* – having benefits  
+*uyir* – people  
+*padaiththu* – created  
+*avarkku* – for those people  
+*anRu* – when rajas and thamas (qualities of passion and ignorance, respectively) are dominant  
+*dhEvu* – the class of celestials (appropriate to be attained)  
+*amaiththu* – created  
+*aLiththa* – one who protected  
+*Adhi* – causative factor  
+*dhEvan* – the lord, without any specific reason  
+*allaiyE* – aren’t you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You \[addressing emperumAn\] are standing atop thirumalai hills; you are sitting in paramapadham. You reclined in thiruppARkadal. You measured the earth which is nonpareil. You kept that unique earth in your divine stomach.  You dug out that earth, as a wild boar, during the time of varAha kalpam. You created people with benefits; when the qualities of rajas and thamas became dominant in them, you created celestial entities who would be appropriate for those people to attain, and thus you protected them. Aren’t you that causative factor, who did all the above, without a specific reason?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kunRil ninRu** – in his nANmugan thiruvandhAdhi 47^(th) pAsuram, this AzhwAr had said of thiruvEngadam “*kAnamum vAnaramum vEdum udai vEngadam*” (thiruvEngadam which has forests, monkeys and hunter tribes). You are standing in that thirumalai in order to shower your mercy on lowly people. Did anyone ask you to stand there?
+
+**vAn irundhu** – you have the immeasurable eminence of sitting in paramapadham such that nithyasUris, who do not have any connection with samsAram, could enjoy you all the time. Did you not come to thirumalai and stand there in order to grace lowly people who did not even ask you to come there?
+
+**nIL kadal kidandhu** – unlike monkeys and the people of tribes of hunters, celestial entities such as brahmA, rudhra et al have ego and think “I am ISvaran” (I control everyone). When such celestial entities had not asked you to recline in thiruppARkadal, you had reclined there, just as it has been said by nammAzhwAr in thiruvAimozhi 8-10-8 “*thALum thOLum mudigaLum samanilAdha pala parappi*” (spreading out his matchless divine feet, shoulders and crowns), such that they could come there and beseech you to help them in times of danger, in order to hear their voice, even when they had not asked for it.
+
+**maNNonRu senRu** – indhran had lost three worlds (bhU, bhuva: and suva:, namely earth, intermediate and heaven) to mahAbali. mahAbali too had taken over only these three worlds from indhra. Yet, when none had prayed for it, you went ahead and measured all the worlds up to *brahmalOkam* (the abode of brahmA), keeping your divine feet on the heads of everyone. Even though emperumAn had measured all the worlds, AzhwAr says “*maN onRu*” (unique earth) since the importance here was only for earth. The word *senRu* here refers to measuring the worlds, by keeping his divine feet. Alternatively, we could consider this to refer to each and every incarnation which emperumAn undertook, going to various places on earth for this purpose.
+
+**adhu onRai uNdu** – when the waters of deluge were about to swallow that earth, did you not keep it safely in your divine stomach and protect it, when no one prayed to you for doing it?
+
+**adhu onRu idandhu panRiyAy** – digging out that unique earth which was to be swallowed by deluge, as a great boar.
+
+**nanRu senRa nALavaRRuL nalluyir padaiththu** – created beneficial people during the good times. AzhwAr is celebrating the great time to see varAha thirukkOlam (the auspicious form of wild boar) when he says “*nanRu senRa nAL*“. Since human beings have the worthiness to follow what had been ordained in vEdhams, unlike animals and plants, AzhwAr is referring to them as *nalluyir*. SrI bhAgavatham 11-2-29 says “*dhurlabhO mAnushO dhEhO dhEhinAm kshaNabhangura*: l *thathrApi dhurlabham manyE vaikuNta priyadharSanam* ll” (It is very rare for a person to get the physical form of a human being which gets destroyed in a moment; more than that, I think that it is more difficult to see a person devoted to emperumAn), thus affirming that it is very difficult to get a human birth.
+
+**avarkku anRu dhEvamaiththu** – when people have predominance of rajO and thamO guNam, and they do not engage with emperumAn, creating celestial entities such as brahmA, rudhran et al so that they can attain them.
+
+**aLiththa Adhi dhEvan allaiyE** – even when none desired, according to the status in which they were remaining, are you not the causative factor who grants them benefits? Since you create the people who worship as well as the celestial entities who are worshipped by them, and since you are the natural lord, being the causative factor for all the worlds, are you not appropriate to be worshipped by everyone? Has it not been said in thaiththirIya upanishath nArAyaNavalli 11 *“sahasraSIrsham dhEvam*” (nArAyaNan, who has thousands of heads and who is denoted by the word *dhEvan*) as well as in *“sAkshAth dhEva*: *purANO’sau*” (this supreme entity, who is ancient, is the natural lord)? The implied meaning is that since I am (reference to AzhwAr) totally subservient only to you, it is your (reference to emperumAn) responsibility to tell me the abode which I should attain, as per my desire.
+
+Next, we will take up the 49th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०४९ कॊण्डै कॊण्ड कोदै मीदु तेऩ् उलावु कूऩि कूऩ्
@@ -10453,6 +13652,70 @@ Periyavāccāṉ Piḷḷai also gives an inner meaning for the latter half to a
 
 That inner meaning may stand. There is no inherent impropriety in describing crabs and herons while depicting a holy place: to describe a river naturally includes its living ecology. Some say even the animals in divine places are to be regarded, according to the elders, as Nityasūris who have come from the Nitya-vibhūti. Others reply that if one fully assimilates them to Nityasūris, one would expect only singing, dancing, and delightful divine acts to be mentioned, not herons eating crabs and fish trembling. The simplest answer is that a river-scene is being described as it naturally appears. Still, when one asks why the Āḻvār lovingly selected precisely these details rather than more conventionally exalted ones, a deeper symbolic interpretation is both legitimate and beautiful. We have therefore also offered our own interpretive connection above.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had prayed to emperumAn to tell him the manner in which he could attain emperumAn. emperumAn showed him the greatness of reclining in the big temple in SrI rangam, where he is manifesting his affable qualities of simplicity etc which he exhibits during his incarnations, while at the same time exhibiting the qualities of eminence, on this earth itself. Seeing that, AzhwAr enjoys that in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*koNdai* – on the hair, on head  
+*koNda* – having  
+*kOdhai mIdhu* – on the garland  
+*thEn* – beetles  
+*ulAvu* – roaming  
+*kUni* – mantharA’s (servant of kaikEyi)  
+*kUn* – hump (on her back)  
+*uNdai koNdu*– with balls of clay (on the bow)  
+*aranga* – (to make the hunch) to disappear inside  
+*Otti* – shot  
+*uL magizhndha* – felt happy  
+*nAdhan Ur* – the abode where chakravarthith thirumagan (SrI rAma) is dwelling  
+*naNdai* – crab  
+*uNdu* – ate  
+*nArai* – crane  
+*pEra* – as it walked  
+*vALai* – a scabbard fish  
+*pAya* – as it jumped (after seeing the crane)  
+*neelamE* – purple water lily  
+*aNdai koNdu* – keeping as a protection  
+*keNdai* – fresh water carp fish  
+*mEyum* – (without fear) foraging  
+*am* – beautiful  
+*thaN* – cool  
+*nIr* – having flowing water  
+*arangamE* – it is only SrI rangam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Beetles were roaming on the garland donned on her head by mantharA, who has a hump. (SrI rAma) shot balls of clay at her hump such that it went inside (her back) and felt happy. SrI rangam is the divine abode where chakravarthith thirumagan (SrI rAma) is dwelling. In that abode, crane would eat a crab and walk away. Seeing that, a scabbard fish would jump into the water, while a fresh water carp fish would forage for food in the flowing water, keeping a purple water-lily as a protective layer (to escape from the crane).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**koNdai koNda kOdhai mIdhu thEn ulAvu kUni** – kUni, who was attracting people through the beetles which were roaming around the garland that she had decoratively worn on her head. In the *svApadhESam* (interpretation through inner meaning), kUni represents a bonded jIvan (soul) \[in samsAram\]. Her hump represents the deficiency of the soul thinking that the body is the soul. By saying “*koNdai …. thEn ulAvu*” it signifies that the svabhAvam (natural characteristic) of the jIvan is much desirable for emperumAn, just like the SrI kausthubha gem which he dons on his divine chest.
+
+**kUni kUn** – the term *kUn* (hump back) which is together with her name kUni and which does not gel with the form and decoration mentioned earlier. Through the term *kUn*, AzhwAr is referring to ego (namely dhEham is AthmA), being opposed to one’s svarUpam (basic nature), being together with the name as if identifying with terms such as “I am dhEvan (celestial entity), I am manidhan (human entity)” etc, causing deficiency to one’s svarUpam.
+
+**uNdai koNdu aranga Otti** – when SrI rAma was a child, he kept balls of clay on his bow and shot them playfully on her hump back such that it will go into her body. With respect to the inner meaning, it could be said that AzhwAr is referring to the power of emperumAn who could remove the jIvan’s deficiency of ego in a casual manner.
+
+**uL magizhndha nAdhan Ur** – being happy that he could remove ego, the deficiency in his followers, in a casual manner, and through that act, he won me over as his servitor. The divine abode of such chakravarthith thirumagan (son of emperor dhaSarathan). Through this, it is demonstrated that it is emperumAn who is happy when deficiency in his followers is removed. Thus, through the first part of the pAsuram, AzhwAr says that the *sauSeelya guNam* (a person of high stature moving in an affable manner with one of low stature) of SrI rAma could be seen in namperumAL (the uthsava idol of emperumAn in SrI rangam).
+
+**naNdai uNdu nArai pEra** – crane, which swallowed the crab, due to the weight of the crab, had to move slowly, as if like a mountain, taking short steps; through the term *pEra*, the greatness of crab posing a hurdle to the crane in moving swiftly has been highlighted.
+
+**vALai pAya** – the scabbard fish thought that the crane was coming to grab it and hence jumped in fear.
+
+**neelamE aNdai koNdu keNdai mEyum** – looking at the assembly of cranes and scabbards, the fresh water carp fish, out of fear, hid behind the dark shadow of purple water-lily flowers which had blossomed throughout the surface of the water body. It felt safe under the flowers, just like how people living inside a fort feel, and foraged for food, fearlessly. In the consideration of inner meaning, crab refers to the worldly pursuits such as Sabdham (sound, form) etc. Crane, which eats those crabs, refers to samsAri jIvAthmAs who enjoy such pursuits. The way the cranes move, refers to their ego that identifies body as soul. Scabbard fish, which is scared of this, indicates those who follow other means such as bhakthi yOgam (path of devotion), being fearful of samsAris’ ego and trying on their own efforts to attain mOksham. The act of carp fish, hiding behind purple-coloured flowers and foraging for food, indicates the manner in which prapannas (those who have surrendered to emperumAn), being fearful of how both the ego and self-efforts of samsAris in attaining emperumAn would bring undesired results, take refuge under the bluish complexioned emperumAn and enjoy his auspicious qualities as their pastime, without any fear.
+
+**andhaNIr arangamE** – the huge temple in SrI rangam which is beautiful and which has water bodies which remove the ennui of everyone. jIvAthmAs suffer from *AdhyAthmikam* (suffering brought about by one’s physical form), *Adhidhaivikam* (suffering brought about due to emperumAn’s deeds) and *Adhibhaudhikam* (suffering brought about by other creatures). SrIrangam removes these three sufferings of jIvAthmAs. Through the term *neelamE aNdai koNdu*, since the carp fish takes refuge under the purple-coloured water-lily which is dark and fragrant, it is implied here that for those who engage with the beauty of periya perumAL (emperumAn), he remains as the means for uplifting them and the sweet entity for enjoying him. While outwardly, all the terms in the verse appear to refer to naturally occurring events \[crane eating crab, fish jumping in fear etc), is it acceptable to give inner meanings of each of these events? If AzhwAr’s divine heart had not engaged with these inner meanings of events, there would have been no purpose behind living in SrI rangam, a divine abode mercifully desired by emperumAn to dwell, and describing only the naturally occurring events. Hence, looking at inner meanings of the events and considering them for uplifting ourselves is appropriate.
+
+Next, we will take up the 50th pAsuram of this prabandham.
+</details>
+</details>
 </details>
 ### ०५० वॆण् तिरैक् करुङ् गडल् सिवन्दु वेव मुऩ् ऒर् नाळ्
 
@@ -10523,6 +13786,66 @@ The abode to which that great Hero comes—the One who, on a former day, dischar
 **Word-by-word gloss.** “The dark ocean,” deep and dark in appearance, “with white waves”; “so that it reddened and boiled.” “On one former day,” with “the bow-hand of firm strength,” “releasing an arrow.” “The Hero,” the great warrior Śrī Rāma; “the city He joins,” the place where He now graciously abides. “The groups in all eight directions,” every assembly from the eight quarters, “bowing” and “bathing in the sacred water” — the pure Kāverī. “With grove-walls where bees hum”; “of abiding excellence”; that place is Śrīraṅgam itself.
 
 A very deep sea looks dark. When waves rise upon it, the water appears white both because water is naturally pale and because the rays of the blazing sun strike the crests. When the Ocean refused to yield, the arrow released from the bow in the hand of our Hero made even those two colors disappear and the sea become red. Rāma, intending to dry the ocean, employed the fiery *āgneya-astra*, so that the wave-beaten sea appeared to catch fire and burn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr spoke about the greatness of SrI rAmAvathAram which removes the inner enemy of ego and also about the greatness of the divine abode SrI rangam which is the refuge where one can live without fear even if enemies were in proximity. In this pAsuram, he speaks about the greatness of SrI rAmAvathAram which removes enemy who is outside and about the greatness of SrI rangam which is apt to be attained by all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*veN* – being white  
+*thirai* – having waves  
+*karu* – being dark  
+*kadal* – ocean  
+*sivandhu* – (due to the fire emanating from arrows) becoming red  
+*vEva* – to be burnt  
+*munnornAL* – during the 28^(th) chathur yugam (four yugams, together add up to 43,20,000 years)  
+*thiN thiRal* – being very strong  
+*vALi* – arrows  
+*vitta* – one who shot  
+*vIrar* – chakaravarthith thirumagan, the masculine entity  
+*sErum* – dwelling  
+*Ur* – abode  
+*eN thisai* – in eight directions  
+*kaNangaLum* – assemblies of people  
+*iRainji* – worshipping divine feet  
+*Adum* – taking bath  
+*thIrtha* – having purity  
+*nIr* – having water  
+*vaNdu* – beetles  
+*iraiththa* – humming loudly  
+*sOlai* – gardens  
+*vEli* – having all around  
+*sIr* – (sacred and enjoyable) qualities  
+*mannu* – being seen permanently  
+*arangamE* – it is only SrI rangam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+chakravarthith thirumagan shot very strong arrows during the 28^(th) chathur yugam, the fire emanating from the arrows burning the dark ocean with white waves. Sri rangam is the divine abode where that SrI rAman dwells; it is the abode to which assemblies of people from eight directions come to take a bath in its water which has high purity; it is surrounded by gardens all around, with beetles humming loudly; it is only SrI rangam where \[emperumAn’s\] sacred and enjoyable qualities are seen permanently.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**veNdiraik karungadal** – dark ocean which has whitish waves; this speaks about the abundance of waves since they overshadow the darkness of the ocean with their white complexion.
+
+**sivandhu vEva** – both the dark ocean and the white waves, without distinction, became reddish from the arrows shot by SrI rAma and got burnt. Through this, it affirms that since varuNan (deity of water) was a hurdle for his protecting his followers such as sIthAp pirAtti and celestial women \[who were imprisoned by rAvaNa earlier\], SrI rAma agitated ocean which was the dwelling place for varuNan.
+
+**munnor nAL thiN thiRal silaikkai vALi vitta vIrar sErum Ur** – during the 28^(th) chathur yugam, SrI rAma took his bow, SrI SArngam, and aimed arrows at varuNan, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 21-22 “*chApamAnaya saumithrE SarAmSchASi vishOpamAn* l *sAgaram SOshayishyAmi padhbhyAm yAnthu plavangamA*: ll” (Oh lakshmaNa! Bring the bow and arrows which are like snake’s poison. I will make the ocean to go dry such that monkeys could reach (laknA) on their feet). SrI rangam is the dwelling place of such a great warrior, SrI rAma. In the previous pAsuram, it was mentioned of this abode, “*uL magizhndha nAdhanUr*“, where emperumAn considered protecting his followers as his benefit. In this pAsuram, it mentions about the power of emperumAn which controls the enemies of his followers. Through this, it is implied that emperumAn is residing permanently in SrI rangam only in order to remove the engagement of his followers with worldly pursuits such as *Sabdha, sparSa, rUpa, rasa* and *gandha* (sound, touch, form, taste, smell respectively) which are hurdles for their enjoying him. Usage of the term *thiN thiRal* wherein two words which refer to strength have been used together implies that the bow is a very strong one.
+
+**eNdisaikkaNangaLum iRainjiyAdu thIrththa nIr** – the abode has water body which has the piousness of removing all the sins which are hurdles for realisation of desires for assemblies of people who come from the eight directions, worship the divine feet of emperumAn and take a dip in the waterbody. Isn’t the divine abode described as “*sarva Sakthi mayam dhAma sarvathIrtha mayam sara*: l *sarvapuNyamayO dhESa*: *sarvadhEvamayO hari*: ll” (The divine temple has all the powers; the divine pond has all the piousness; the divine abode has all the virtues; emperumAn is the antharyAmi (indwelling soul) for all the celestial entities)! Since the verse says *thiRththa nIr* in a general way, it refers to divine kAviri, chandra pushkariNi and all the other divine water bodies in the abode. Since the verse says *gaNangaLum*, this refers to people of different classifications such as those who desire opulence, those who desire mOksham, those who are eminent by way of their birth and activities, those who are lowly by the same count, etc.
+
+**vaNidraiththa sOlai vEli** – having gardens all around where beetles, having drunk honey, hum loudly as a result of the happiness that they had attained due to drinking honey.
+
+**mannu sIr arangamE** – the divine, big temple in SrI rangam which has greatness such as this piety, sweetness etc, at all times. Just as the divine abode makes those who do not have good qualities as pious \[due to its piousness\], it is sweet to those who have good qualities.
+
+Next, we will take up the 51^(st) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 ### ०५१ शरङ्गळैइत्तुरन्दु विल्
@@ -10694,6 +14017,65 @@ The word “wealthy” (*celvar*) indicates both the Goddess of victory and Sīt
 
 “The temple worshiped by Brahmā.” The Lord who was worshiped by four-faced Brahmā, together with the divine *vimāna* called Śrīraṅga, later became the object of worship of the Ikṣvāku kings in Ayodhyā. Through Vibhīṣaṇa, Śrī Rāma caused that same Lord to come and abide upon the bank of the Kāverī. Therefore Śrīraṅgam is rightly called the temple worshiped by Brahmā.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, the manner in which ocean was agitated and made to be subservient was mentioned. In this pAsuram, AzhwAr says that it is only in the divine abode of SrI rangam that Sri rAma, who subsequently reached the shore of lankA and destroyed rAvaNa, resides for ever and where brahmA, who created the universe with fourteen worlds, worshipped in order to obtain his position \[as creator\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vil* – SrI SArngam (bow)  
+*vaLaiththu* – drew  
+*sarangaLai* – arrows  
+*thurandhu* – shot  
+*langai* – for lankA  
+*mannavan* – rAvaNa, the king, his  
+*sirangaL paththu* – ten heads  
+*aRuththu* – severed  
+*udhirththa* – felled  
+*selvar* – rAma, who has the wealth of valour  
+*mannu* – dwelling forever  
+*pon* – desirous  
+*idam*– divine abode  
+*pon nirandhu nundhi* – pushing gold, without ever defaulting  
+*parandhu vandhu* – coming, in a widespread manner (in all places)  
+*alaikkum* – with agitating  
+*vAr punal* – having flowing water  
+*nAnmugaththu* – chathur mukhan \[four-faced\]  
+*ayan* – brahmA  
+*paNindha* – worshipping  
+*kOyilE* – only this temple  
+*arangam enbar*– will be called as arangam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI rAma, drew his bow, SrI SArgnam and shot arrows at the ten heads of king of lankA, rAvaNa and made them to fall down. People will say that it is only this temple, called as thiruvarangam, where that SrI rAma desirously dwells for ever. It is the place where water flows copiously, in a widespread manner, pushing gold, without ever defaulting and where brahmA, with four faces, worships.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sarangaLaith thurandhu vil vaLaiththu** – drawing the bow SArngam and shooting arrows. t*huraththal* – shooting \[arrows\]. Being the lord of all, instead of killing rAvaNa through his *sankalpam* (thought or vow), he killed the enemy of his followers with his hands, feeling happy that “I have got a matching enemy”, treating it as his benefit.
+
+**ilangai mannavan** – lankA was such solid that even women, if they had this place, could win over enemies. rAvaNan, the king of that lankA, was capable of winning against his enemies, even outside of lankA. Did not hanuman tell his companions, before flying into lankA, just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 1-39? “*yathA rAghava nirmuktha*: *Sara*: *Svasanavikrama*: l *gachchEth thadhvadh gamishyAmi lankAm rAvaNa pAlithAm* ll” (Just like the arrow, shot by SrI rAma, moves like one’s breath (without anyone being aware of it), I will enter lankA which is protected by rAvaNa)
+
+**sirangaL paththaRuththu udhirththa selvar** – even after severing his ten heads, due to the strength of (rAvaNa’s) boon, they reappeared repeatedly. SrI rAma, who was complete with the wealth of valour, kept severing them repeatedly, scattering them on the ground.
+
+**mannu ponnidam** – the gold-like sweet place, where such great perumAL dwells forever; the place where followers search for the protector and where the protector seeks those to be protected, desirously. The implied meaning is that this is the place where emperumAn dwells in order to destroy the minds along with the sensory organs of followers, who came much after his incarnation as SrI rAma, and who do not desire any benefit other than emperumAn, such that their minds and sensory organs will not dwell on worldly pursuits. Has it not been said in sAthvatha samhithai 12-51 “*dhaSEndhriyAnanam ghOram yO manOrajanIcharam* l  
+*vivEkaSarajAlEna Samam nayathi  yOginAm* ll” (emperumAn destroys the ten heads, which are like ten sensory organs, of the horrible minds of ascetics)? bhagavath gIthA 6-5 too says that the mind which engages with worldly pursuits is inimical to jIvan “*udhdharEdh AthmanAthmAnam nAthmAnam avasAdhayEth* l *Athmaiva hyAthmanO bandhurAthmaiva ripur Athmana*: ll” (with a mind (which does not engage with worldly pursuits) one should elevate the AthmA; with a mind (which engages with worldly pursuits), one should not lower the AthmA. (the earlier mentioned) mind is a close relative for AthmA; (the latter mentioned) mind alone is an enemy for AthmA).
+
+**parandhu pon nirandhu nundhi vandhalaikkum vAr punal** – river kAvEri which, due to its affection for arangan (SrI ranganAthan), spreads out on both sides, pushing gems such as gold, rubies, pearls etc towards SrI rangam and flows with waves.
+
+**vAr punal** – water which floods; here, it refers to kAvEri.
+
+**arangam enbar nAnmugaththayan paNindha kOyilE** – brahmA is firmly engaged with two bhAvanas (pathos) – (1) karma bhAvanai (pathos of deeds) through activities such as creation; (2) brahma bhAvanai (pathos of devotion) through meditating on supreme entity. Such brahmA, in order to remove enemies who come after his position \[of creating the worlds\] and to enable him to attain mOksham as the benefit of meditating on emperumAn, such that he destroys the pride of being greater than anyone else on account of (a) having created the fourteen worlds (seven up to earth and seven above earth) (b) having four faces through which he recites the four vEdhams simultaneously (c) having got the name of *ajan* (1. not being born like the others and 2. Having been born from SrIman nArAyaNan who is referred to as akAravAchyan (one who is denoted by the syllable of akAram)), attains the temple which sages, who have seen purANams, call as SrI rangam. Hasn’t the greatness of SrI rangam been mentioned in purANams too, just as in “*kshIrAbdhEr maNdalAdh bhAnOr yOginAm hrudhayAdhapi* l *rathim gathO harir yathra rangamithyabhidhIyathE* ll” (That place where bhagavAn attains *rathi* (happiness) which is higher than thiruppARkadal, higher than the sUrya galaxy and higher than the hearts of ascetics, is called as rangam)? As per etymology, *rathim gatha*: *ithi rangam* – since this is the place where one feels happy it is called as rangam; thus, the greatness of SrI rangam has been mentioned in purANams too.
+
+Next, we will take up the 52^(nd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०५२ पॊऱ्ऱैयुऱ्ऱमुऱ्ऱल् यानै
@@ -10832,6 +14214,75 @@ The previous verse praised the sacred river in which assemblies from all eight d
 “The detached” explains why they live around the outskirts rather than seeking residence amid the bustle of the central city. In accordance with the discipline “resorting to solitary places,” they abandon crowds so that yoga and contemplation may flourish and live along the banks of Kāverī.
 
 The verb “live” can grammatically be joined not only with those devotees but also with the water: the beautiful cool water “lives” or flourishes through association with them. On that reading, their presence makes the river itself a sacred *tīrtha*, which is why the adjective “beautiful” is especially apt.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the three previous pAsurams, AzhwAr showed as to how emperumAn had helped those who were born after his rAmAvathAram, by mercifully residing in the huge temple at SrI rangam. Now, in this as well as the next pAsuram, he shows as to how he helped those who came after his krishNAvathAram. What is the connection between the earlier pAsuram and this? Unlike the previous pAsuram, wherein emperumAn remained to be attained by brahmA, who is the head of all the prAkrutha worlds (those made with the help of primordial matter) and who is the most knowledgeable, in this pAsuram AzhwAr says that emperumAn remained in SrI rangam temple in order to be enjoyed by those who did not expect any benefit other than himself and who did not consider any means other than himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*poRRai* – atop rock  
+*uRRa* – standing  
+*muRRal* – very strong  
+*yAnai* – kuvalayApeedam  
+*pOredhirndhu* – opposing in battle  
+*vandhadhai* – one which came  
+*uRRu* – going towards it  
+*paRRi* – catching hold of  
+*maRRu* – beyond that  
+*adhan* – that kuvalayApeedam’s  
+*maruppu* – tusk  
+*osiththa* – one who broke  
+*pAgan* – krishNan, who looked like a mahout (elephant-keeper)  
+*Ur* – the divine abode where he resides  
+*siRRu* – small  
+*eyiRRu* – nodes which looked like teeth  
+*muRRal* – being strong  
+*mUngil* – made of bamboo  
+*mUnRu dhaNdar* – holding trident staff  
+*onRinar* – being deeply involved (with matters relating to bhagavAn)  
+*aRRapaRRar* – sanyAsis (ascetics) who have renounced their attachment towards everything  
+*suRRi* – thinking (of living in the temple in all manner as worth living)  
+*vAzhum* – living forever  
+*am* – being beautiful  
+*thaN* – cool  
+*nIr* – having water bodies which are full of water  
+*arangam* – it is only the huge temple
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrIrangam is the divine abode where, krishNa, who looked like a mahout and who caught hold of and broke the tusks of the elephant kuvalayApeedam, which stood atop a rock, and came as if it were in a battlefield, resides. It is also the abode where ascetics, who hold a strong, bamboo trident staff having small nodes which look like teeth, and who are deeply involved with matters relating to bhagavAn, think that living in the temple forever is a life worth living. It also has beautiful, cool, water bodies which are full of water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**poRRai uRRa muRRal yAnai** – since it is standing atop a rock, it is a strong elephant. AzhwAr hints that if it had been made to stand on sand, during battle, it would not have had firm legs; hence kamsan made it to stand atop a rock. The term *poRRai* refers to rock. Alternatively, since *poRRai* could also refer to a place in forest where elephants inhabit, without any contact with humans, this could mean that kamsan brought kuvalayApeedam from the forest, due to which it became bewildered on looking at human beings and became angry enough to harm.
+
+**pOr edhirndhu vandhadhai** – unlike the washerman who came perchance opposite krishNan \[and got killed\], since this elephant was brought only to wage a battle with krishNa, it came running, as if in a battle.
+
+**paRRi uRRu** – without bothering about it, krishNan went towards it on his own. Alternatively, it could mean that he went between its legs, caught hold of its body.
+
+**maRRadhan marupposiththa pAgan Ur** – beyond that, he casually broke its tusks, which were meant for killing its enemies by piercing their bodies with them. The abode SrI rangam is the place where such krishNan, who was like an elephant-keeper, dwells. Since the term *pAgan* has been used, which refers to one who keeps the elephant and looks after it by knowing its left and right sides \[viz. knowing fully about it\] and who controls it by harming it if required, this verse refers to krishNa, who, acting like an elephant-keeper, hurt it in its most critical place and destroyed it.
+
+Through this, it is implied that for those who came after krishNAvathAram, periya perumAL would remove the hurdles which prevent his followers from enjoying him, just as he removed kuvalayApeedam. Didn’t kuvalayApeedam stand as a hurdle for SrI vasudhEvar, dhEvakip pirAtti and the women of mathurA who had assembled near the stage which kamsan had arranged for demonstrating one’s prowess in shooting arrows from bows, in looking at kaNNan? SrI vishNu purANam 5-20-54 says “*sakhya: paSyatha krishNasya mukhamathyaruNEkshaNam* l *vikAsiSAradharambhOjamavaSyAya jalOkshitham* l *paribhUya sthitham janma saphalam kriyathAm dhruSa*: ll” (Oh friends! Look at the eyes of krishNa which have won over \[the beauty of\] lotus of autumn season, which has been sprinkled with dew. Make use of having been provided with eyes). SrI vishNu purANam 5-20-52 says “*mahOthsavamivAsAdhya puthrAnana vilOkanam* l *yuvEva vasudhEvO’bUth vihAbhyAgathAm jarAm* ll” (SrI vasudhAvar, in order to look at the lotus-like face of his son, got rid of his old age and became a youth). Just as it has been mentioned in these SlOkams, didn’t krishNa give himself to them for their enjoyment?
+
+**siRReyiRRu muRRal mUngil mUnRu dhaNdar** – the ascetics, who were holding in their hands, firm bamboo trident staff which had small nodes, looking like teeth. Usage of the term *thridhaNdar* distinguishes the ascetics from *brahmAchAris* (those who are fit to learn vEdhams and who are not yet married) who hold *palASadhaNdam* (a staff made of Indian coral tree) and *gruhasthas* (married people) who hold single *dhaNdam* (staff). The term *eyiRu* refers to teeth; here, it refers to the nodes present in the bamboo staff. *muRRal mUngil* refers to strong bamboo. SrI rAmAyaNam bAlakANdam 56-23 says “*dhigbalam kshathriya balam brahmathEjO balam balam* l *EkEna brahmadhandEna sarvAsthrANi hathAnimE* ll” (Is the strength of being a king, real strength? The strength derived due to *brahmathEjas* (the splendour of worshipping the supreme entity) is the real strength. Due to the *brahmadhaNdam* of vasishtar, all my weapons were destroyed). viSvAmithra says that all his weapons were destroyed by the single staff of sage vasishtar. AzhwAr reminisces the strength of *thridhaNdam* destroying all the weapons of others and not being destroyed by any of the other weapons. He shows that the strength of *thridhaNdam* comes from the ascetics who hold them, through the next two terms.
+
+**onRinar** – we could construe this as those whose hearts were firmly entrenched with emperumAn or as those who came to SrIrangam, considering it to be the ultimate benefit, leaving aside all the other divine abodes of emperumAn.
+
+**aRRa paRRar** – without attachment towards *aiSvaryam* (opulence) and *kaivalyam* (AthmA enjoying itself), without attachment towards other means such as *karma, gyAna* and *bhakthi yOgams* (paths of deeds, knowledge and devotion, respectively), and considering that perumAL (emperumAn) alone is the means and the ultimate benefit. The terms *onRinar* and *aRRapaRRar* could be considered as stating the greatness of ascetics who were referred to by the term *mUnRu dhaNdar* or they could be considered as describing all the *varNASramams* (those in the specific varNam (brAhmaNa, kshathriya etc) and specific ASramam (brahmachAri, gruhastha etc). In the former instance, these terms would convey the meaning “ascetics who hold the trident, who have hearts which are firmly entrenched with emperumAn and who consider matters other than emperumAn as being equivalent to grass”.
+
+**suRRi vAzhum** – in all manner, living in the huge temple alone as life worth living. The term *suRRi* refers to being firm in all manner. Alternatively, *suRRal* could also refer to thinking. Thinking of the distinction of the temple, all the time, considering that alone as the sweetest way to live.
+
+**andhaNIr arangamE** – SrI rangam huge temple alone is beautiful and has water flow which is invigorating.
+
+Next, we will take up the 53^(rd) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -11027,6 +14478,64 @@ When “cursed” is connected specifically with Moḍi, however, the elders’ 
 
 “Primal Māl.” The name *Māl* not only identifies Viṣṇu/Kṛṣṇa but evokes His overflowing affection. After Kṛṣṇa had crushed Rudra’s forces and cut away most of Bāṇa’s arms, the three-eyed god bowed at His feet and begged Him to forgive the offenses and show grace to his devotee. Immediately Kṛṣṇa again displayed the same old affectionate concern toward Rudra and, for Rudra’s sake, toward Bāṇa, allowing Bāṇa to remain alive with four arms. The narrative thereby also suggests that Rudra and his followers afterward conducted themselves devotedly toward Kṛṣṇa and those connected with Him, such as Aniruddha; they honored Kṛṣṇa and His retinue and gave Uṣā in marriage. *Pīḍu* means greatness or dignity.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Just as kaNNan removed bANAsuran and others, who were strong and who were inimical to the desires of his grandson anirudhdhan, today, for removing hurdles for the desires of his followers, the divine abode where that kaNNan resides forever is the huge temple in SrI rangam, says AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ilachchaiyAya* – (those with noble qualities) feel embarrassed to even look at her  
+*sAbam* – curse  
+*eydhi* – attained  
+*mOdiyOdu* – with kALi  
+*makkaLOdu* – with sons  
+*kUdu* – assembly  
+*sEnai* – army  
+*koNdu* – taking them  
+*venjamaththu* – in the battle  
+*maNdi* – very rapidly  
+*mukkaNAn* – Sivan, with three eyes  
+*Oda* – to run away  
+*vANan* – bANAsuran’s  
+*Ayiram karam* – thousand hands  
+*kazhiththa* – one who severed  
+*Adhi* – causative factor  
+*mAl* – krishNa’s  
+*pIdu kOyil* – huge temple  
+*kUdu nIr* – having abundance of water  
+*arangam enRa pEradhu* – has the divine name of SrI rangam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kaNNan made Sivan, who has three eyes, to run away from the battle field along with kALi, who, people with noble qualities feel embarrassed even to look at, as well as with his sons and the assembly of army, rapidly. He also severed the thousand hands of bANAsuran. The huge temple, with abundant water bodies, where that kaNNan, who is he causative factor (for all the worlds), resides, has the divine name of SrI rangam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ilachchaiyAya sAbam eydhi mOdiyOdu** – for those who have *sAthvika* guNam (noble qualities), seeing her or talking about her is a matter of embarrassment. She has incurred the curse of not being cherished by them. *mOdi* is a name for kALi. Since she has thamO guNam (qualities of laziness, ignorance etc) and since she has the bad habit of accepting animal sacrifices such as sheep, roosters etc, she is not favoured by those with noble qualities. Thus, AzhwAr qualifies her by saying *ilachchaiyAya sAbam eydhi*. Alternatively, the verse could be rearranged as *sAbam eydhi ilachchaiyAya mukkaNAn*, in which case, the qualification \[of being with shame\] would shift to Sivan. In that case, just as it has been mentioned in mAthsya purANam -182 “*brahmA: – yasmAdhanaparAdhasya SiraSchinnam thvayA mama* l *thasmAchchApasamAvishta*: *kapAlee thvam bhavishyasi* ll” (brahmA said: since my head, which is without any deficiency, has been plucked by you, you will be seized by my curse and will become a *kapAli* (one who has skull in his hand)), since brahmA cursed him, he is the one with three eyes, who attained shame. Through SaivAgamam (rules and regulations governing establishment of temples for Sivan) Sivan instructed that he is sarvESvaran (lord of all) and donned moon on his head. Through these, he manifested his strength, showered people who think that the body is soul (those with ego), with whatever they had asked for, without looking at whether that would lead to beneficence or munificence and making them to worship him. Due to the curse of brahmA, that he is a jIvan who is governed by the SAsthrams (authentic, traditional texts) became known to everyone. Should one speak about the shame that this had caused him?
+
+**kUdu sEnai makkaLOdu koNdu maNdi venjamaththu Oda** – along with murugan, the son of Sivan, who was spoken of, as in thiruvAimozhi 7-4-8 “*nEr sarindhAn kodikkOzhi koNdAn*” (subramanNyan, who has rooster as his flag, got defeated, being unable to fight), along with several other sons, along with a huge assembly of army, kALi, agni et al, Sivan ran away from the battle, unable to cope with the skills of kaNNan and balarAman.
+
+**vANan Ayiram karam kazhiththa** – one who severed the thousand hands of bANAsuran, through his chakrAydham (divine disc). Didn’t periyAzhwAr too say in his thiruppallANdu 7 “*mAyapporupadai vANanai Ayiram thOLum pozhi kurudhi pAyach chuzhaRRiya AzhivallAn*” (one who severed the thousand shoulders of bANAsuran with his divine disc such that the asuran was bleeding profusely and his army was destroyed)! emperumAn destroyed the pride of rudhran who had vowed that he will protect bANAsuran. He severed the shoulders of bANAsuran who was prideful of the strength of his shoulders.
+
+**AdhimAl** – the lord of all, who is the causative factor for the worlds. Was it not said in mahA bhAratham sabhA parvam 38-23? “*krishNa Evahi lokAnAmuthpaththirapi chApyaya*: l *krishNasya hi kruthE bhUthamidham viSvam charAcharam* ll” (krishNa is the causative factor for the creation, sustenance and destruction of all the worlds. The universe with stationary and mobile entities was created only for krishNa).
+
+**pIdu kOyil** – huge temple. The term *pIdu* refers to greatness.
+
+**kUdu nIr arangam enRa pEr adhE** – having the divine name of thiruvarangam (Sri rangam), surrounded by water gathered from the starting point in sahyAdhri mountain range and from the rains coming from regions to the east of that mountain range.
+
+The verse should be rearranged as *sAbam eydhi ilachchaiyAya mukkaNAn mOdiyOdu makkaLOdu kUdu sEnai koNdu venjamaththu maNdi Oda vANan Ayiram karam kazhiththa AdhimAl kUdunIr arangam enRa pEr adhAna pIdu kOyil*.
+
+The essence of the two pAsurams 52 and 53 is – irrespective of whether it is an animal such as kuvalayApeedam elephant or the lord of celestial entities, rudhran, emperumAn removes them seeing only whether they are inimical to his followers. Since kuvalayApeedam came to kill kaNNan, he mercifully killed that elephant. Since rudhran came with the thought “Let me defeat kaNNan, protect vAnan and make him victorious”, kaNNan made him to run away from the battle field, in fear. He severed the shoulders of vANan who thought, just as in SrI vishNu purANam 5-33-2 “*kachchinmamaishAm bAhUnAm sApalya janakO raNa*: l *bhavishyathi vinA yudhdham bhArAya mama kim bhujai*: ll” (for my multifold pairs of hands, will battle, which gives benefit \[of being victorious\], take place? If there is no battle, what is the purpose of having so many hands which are a burden for my body?) Thus, the thoughts of his enemies would return to haunt them, is the essence of these two pAsurams.
+
+Next, we will take up the 54^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०५४ इलैत्तलैश्शरन्दुरन्दु इलङ्गैकट्टऴिइत्तवन्
@@ -11200,6 +14709,64 @@ The Āḻvār has declared, chiefly through Rāma and Kṛṣṇa, that Śrīra�
 **Word-by-word gloss.** “Leaf-headed arrows” — shafts with broad tips shaped like leaves; “discharging [them].” “Laṅkā,” “its defensive arrangement,” the military fortification; “the One who destroyed it,” Śrī Rāma. “At the head of the mountain,” Sahya; “being born and descending,” the Kāverī arising there and flowing downward; “coming” over a long distance. “Pushing sandalwood”; “battering,” “agitating,” “breaking,” and “casting” into its current both the sandal trees and the saffron growths; “together with the paste of saffron,” and the sandal paste produced by their grinding; “surging and flowing.” O Master who fittingly abides in Śrīraṅgam upon that Kāverī!
 
 The sequence “battering, agitating, breaking, and casting” can be connected with both sandalwood and saffron. The Kāverī thus appears to serve the emperor’s son Rāma with sandal paste, in the manner of the Rāmāyaṇa description of the Lord anointed with the most precious sandal. Having destroyed the king of Laṅkā and thereby gained Sītā, who is an incarnation of the daughter of the Ocean-king, He is ceremonially honored by Kāverī with these fragrant substances. “Mēya” means fitting, appropriate, or graciously dwelling.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+lankA had a fortress which made it very difficult for good people who had *sAthvika guNam* (noble qualities) to go to lankA. chakravarthith thirumagan destroyed that protection through his arrows. In order to destroy the fortress of ego which is the hurdle for his followers to attain him as well as to remove the ennui of tiredness, which resulted from the killing of rAvaNa, by having his divine feet stroked by the divine hands of kAvEri, emperumAn mercifully reclined in SrI rangm, says AzhwAr in this pAsuram. In the previous two pAsurams, the way emperumAn destroyed the outer enemies was mentioned. In this pAsuram, it is mentioned that emperumAn, just as he had destroyed the fortress of lankA, destroys the inner enemy of *svAthanthryam* (being independent of emperumAn\] which makes a follower to think, when he enjoys emperumAn, that the happiness resulting from that enjoyment is his \[the follower’s\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ilai* – like a leaf  
+*nuni* – having edge  
+*saram* – divine arrows  
+*thurandhu* – shot  
+*ilangai* – lankA  
+*kattu* – fortress  
+*azhiththavan* – rAmapirAn who destroyed  
+*malai* – in sahya parvatham (mountain range of sahyAdhri region)  
+*thalai* – on the peak  
+*piRandhu* – having its origin  
+*izhindhu vandhu* – flowing down  
+*nundhu sandhanam* – sandalwood trees which are pushed  
+*kulaiththu* – pushing (creepers of saffron)  
+*alaiththu* – pulling  
+*iRuththu* – snapping  
+*eRIndha* – letting them out  
+*kungumam kuzhambinOdu* – along with the waters of saffron  
+*alaiththozhugu* – pulling these  
+*kAviri* – having divine kAvEri  
+*arangamEya* – one who is permanently residing in the divine temple  
+*aNNalE* – is the lord only
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI rAma shot arrows which had sharp edges, like leaves, to destroy the fortress of lankA. River kAvEri flows down from the peak of sahyAdhri mountain range, pushing sandalwood trees as well as creepers of saffron plants, snapping them as they are pushed and pulled. The divine temple at SrI rangam where such kAvEri flows into, is the place where SrI rAma resides permanently.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ilaiththalaich charam thurandhu ilangai kattazhiththavan** – chakravarthith thirumagan shot divine arrows which had sharp edges like leaf and destroyed the fortress of lankA.
+
+**ilaiththalaichcharam** – arrow which had their edges resembling a leaf.
+
+**kattu** – fortress; the narrative of rAmAvathAram is hinted here. Just as rAmapirAn (SrI rAma) destroyed the ego of sUrppaNakA who wanted to enjoy SrI rAma for her happiness, he mercifully reclines in SrI rangam in order to destroy the *svAthanthryam* (independence) of followers who come there to enjoy emperumAn.
+
+**malaiththalaippiRandhu izhindhu vandhu nundhu sandhanam** – having its origin on the peak of sahyAdhri mountain range, coming down the range with sandalwood trees which are uprooted by the heavy rains
+
+**kulaiththalaiththu iRuththu eRindha kungumak kuzhambinOdu alaiththu ozhugu kAviri** – saffron plant is on the ground with its creepers and flowers. The flowing kAvEri, once it reaches the ground level, pushes and snaps the creepers of saffron plant. Due to this, with the powders of saffron flowers, the entire area becomes muddy. Along with this muddy water, kAvEri pushes the sandalwood trees mentioned earlier. The great materials pushed down by kAvEri as it reaches SrI rangam have been described by parASara bhattar in his SrIrangarAja sthavam pUrva Sathakam 21 “*dhugdhAbdhir janakO jananyahamiha SrIrEva puthrI vara*: \| *SrI rangESvara Ethadharhamiha kim kuryAmithIvAkulA* \|\| *sanjachchAmara chandhra chandhana mahAmANikya mukthOthkarAn* \| *kAvErI laharIkarair vidhadhathI paryEthi sA sEvyathAm* \|\|”  
+(“thiruppARkadal (milky ocean) is the father; I (the wife of that ocean) am the mother; this SrI ranganAyaki is our daughter; azhagiya maNavALan (the uthsavar at SrI rangam temple) is the son-in-law; what gifts can I get which will be appropriate for this daughter and this son-in-law?” kAvEri river, which was bewildered with such thoughts, brought the splendorous chAmaram \[fly flapper used as a fan for emperumAn\], medicated camphor, sandalwood, eminent rubies, pearls etc, holding them with waves which are like her hands. We should get the fortune of having a holy dip in that kAvEri). Through this, it has been mentioned that kAvEri, impelled by her affection towards emperumAn, and in order to remove the tiredness that he has due to destroying lankA, cools him with sandalwood and saffron, and carries out servitude to him.
+
+**arangamEya aNNalE** – the lord who permanently resides in the great temple in SrI rangam. kAvEri comes down from sahyAdhri mountain to SrI rangam in order to serve SrI ranganAthan. emperumAn came down from thiruppARkadal to SrI rangam in order to be served by kAvEri. Even though the distance covered by emperumAn to come to SrI rAngam is much longer than that covered by kAvEri, due to his partiality towards his followers, he treats the distance travelled by kAvEri to carry out servitude to him as the same as the distance travelled by him.
+
+**aNNal** – lord. The opinion is that he is the swAmy (lord) who creates affection in the hearts of those who do not have affection for him, makes those who have affection for him to attain him and removes the ego which those who attain and who enjoy him thinking “I am enjoying emperumAn for my happiness”.
+
+Next, we will take up the 55^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -11400,6 +14967,62 @@ The feminine *kiḻatti* corresponds to masculine *kiḻavaṉ*. The latter can 
 
 Here You are the *maintan*, the ever-young beloved, of the Lady and the Earth-maiden. Yet Your affection seems continually to move toward someone still “younger”: first Nappinnai, and now, the Āḻvār playfully suggests, the maiden that is my own mind. That maiden-mind has become a fully suitable recipient of the love of You, the Puṇḍarīka.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that emperumAn, after reclining in SrI rangam for the sake of his followers, despite being the consort of SrI dhEvi, bhU dhEvi and neeLA dhEvi, accepted him \[AzhwAr\] too, such that he would not forget.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mA* – distinguished  
+*malar* – on a lotus flower  
+*mannu* – one who incarnated  
+*kizhaththi* – periya pirAttiyAr (SrI mahAlakshmi)  
+*vaiyamangai* – SrI bhUmip pirAtti, for these two  
+*maindhanAy* – as consort  
+*pinnum* – more than that  
+*Ayar* – one who incarnated as cow-herd girl  
+*pinnai* – nappinnaip pirAtti, who is neeLA dhEvi, her  
+*thOL* – shoulders  
+*maNam puNarndhu* – embraced  
+*adhanRiyum* – beyond that  
+*unna pAdham* – your divine feet  
+*enna sindhai* – in my heart  
+*manna vaiththu* – kept, without separating ever  
+*nalginAy* – you gave a great benefit  
+*ponni* – by the divine river kAvEri  
+*sUzh* – surrounded  
+*aranga mEya* – one who resides permanently in the huge temple  
+*puNdarIgan allaiyE* – aren’t you the one with divine limbs which are like lotus?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are consort of SrI dhEvi, who incarnated on a distinguished lotus flower, as well as SrI bhUmip pirAtti. More than that, you embraced the shoulders of nappinnaip pirAtti, who is neeLA dhEvi, and who was born as a cow-herd girl. Beyond these, you kept your divine feet in my heart, without ever separating from it, thus providing me with a great benefit. Aren’t you the one with divine limbs which are like lotus, who is permanently residing in the huge temple in SrI rangam, which is surrounded by the divine river kAvEri?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mannu mA malark kizhaththi** – periya pirAtti (SrI mahAlakshmi), who is the queen consort, and who incarnated on a distinguished lotus flower which has softness, coolness and fragrance. amarakOSam 2-6-5 says “*kruthAbhishEkA mahishi bhOginyO’nyA nrupasthriya*:” (one who is crowned along with the king is called as the queen consort; the other wives of the king are pleasure givers). Thus, since she is emperumAn’s queen consort, when he protects the worlds, she is together with him. The term *kizhaththi* refers to one who is fit to be crowned.
+
+**vaiya mangai maindhanAy** – being the dear consort of SrI bhUmip pirAtti (bhU dhEvi). Just as the saying goes “*yuvathiScha kumAriNI*” (being more in the stage of an adolescent, with a little bit of youthfulness), being appropriate for her stage of being a *mangai* (one who is around 12 to 13 years of age), he \[emperumAn\] is in the stage, as said in rig vEdha ashtakam 2-2-25 “*yuvA’kumAra*:” (one who is more in the stage of youth, with a little bit of adolescence), a consort in the stage of a *kALai* (one who is around 16 to 17 years of age).  The term *maindhan* refers to one who is young.
+
+**pinnum** – beyond that. Since SrI mahAlakshmi, who is the presiding deity for wealth, is his queen consort, it is clear that he is the supreme entity, above all the other deities. Since bhUmip pirAtti is the repository for all the enjoyments, it is clear that he has all the enjoyments. Beyond this, he also has neeLA dhEvi as his consort, says the pAsuram. yajur samhithai 4-41-1 says “*asyESAnA jagathO vishNu pathnI*” (one who is the controller of the world and who is the consort of vishNu); purusha sUktham 2-25 says “*hrIScha thE lakshmIScha pathnyau*” (Oh the supreme entity! SrI and bhU dhEvis are your consorts); thiruvAimozhi 8-1-1 says “*dhEvimArAvAr thirumagaL bhUmi*” (SrI dhEvi and bhU dhEvi are your consorts). Thus, haven’t samskrutha and thamizh vEdhams called SrI dhEvi and bhU dhEvi as his consorts? The usage of the syllable *cha* in *lakshmiScha* (as said in the above-mentioned SlOkam *hrIScha thE lakshmIscha)* indicates that neeLA dhEvi has also been included in this.
+
+**Ayar pinnai thOL maNam puNarndhu** – having the enjoyment of embracing the divine shoulder of nappinnaip pirAtti who was born in the eminent clan of herd-people.
+
+**adhanRiyum** – while there has been no deficiency in your enjoyments, further to these
+
+**unna pAdham enna sindhai manna vaiththu nalginAy** – just as it has been said in thirukkuRundhANdagam 7 “*amarar sennippU*” (the divine feet of emperumAn would be like a flower on the neck of nithyasUris), you had kept your divine feet, which are enjoyed by nithyasUris, in my heart, even as I had been toiling in samsAram since time immemorial, not leaving my heart even for a moment, thus showing your partiality towards me. The quality of *vAthsalyam* which emperumAn has, makes him to consider the faults in followers as good qualities, not allowing him to look at his eminence and the lowliness of his followers!
+
+**ponni sUzh arangamEya puNdarIgan allaiyE** – Aren’t you the one, having limbs which are like lotus flower, living in SrI rangam, which is surrounded by river kAvEri? thiruvAimozhi 2-5-1 says “*sendhAmaraith thadam kaN senganivAy sengamalam sendhAmarai adikkaL*” (your divine wide eyes are like reddish lotus, your fruit-like divine mouth is like a red lotus, your divine feet are like lotus); thiruvAimozhi 2-5-3 says “*kaN pAdham kai kamalam*” (your divine eyes, divine feet and divine hands are like lotus); as seen in these pAsurams, since emperumAn’s divine eyes, hands, feet, mouth etc are like lotus, AzhwAr calls emperumAn as *puNdarIgan* (one who is like a lotus). thaiththirIya upanishath bhruguvalli 7 says “*AnandhO brahmEthi vyajAnAth*” (he knew that brahmam (supreme entity) is happiness); thaiththirIyavalli upanishath bhruguvalli 6 says “*vijgyAnam brahmEthi vyajAnAth*” (he knew that brahmam is knowledge). Just as upanishaths have said that the supreme entity is bliss and knowledge (since he has happiness and knowledge in abundance), through the latter part of the pAsuram, AzhwAr says that more than the freshness that emperumAn’s divine limbs attained due to residing in SrI rangam which removes ennui, they attained freshness through contact with him.
+
+Next, we will take up the 56^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०५६ इलङ्गैमन्ननैन्दॊडैन्दु पैन्दलैनिलत्तुह
@@ -11565,6 +15188,70 @@ Why say “five and five” rather than simply “ten”? Periyavāccāṉ Piḷ
 “Obtain *valam*.” Eminent Vedic persons directly experience Ārāvamudan and thereby gain strength and efficacy in their observances; they obtain many favorable results. The usage is comparable to “obtaining a boon.” Another explanation is reflexive from the Lord’s side: He abides there “in order to accept their *valam*,” their favorable conduct and growth in devotion.
 
 The conjunctive particle in “Māl also” includes the arcā at Śrīraṅgam already contemplated: the same affectionate Lord who is Māl at Raṅgam is also the One who lies at Kuḍandai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Starting from this pAsuram, for six pAsurams, AzhwAr is enjoying the manner in which emperumAn is reclining in thirukkudandhai (present day kumbakONam). Through this first pAsuram, he enjoys the manner in which emperumAn is lying down in thirukkudandhai, after destroying rAvaNa, the enemy of his followers, such that he could remove the hurdles for his followers who came in later years in attaining him,and who consider him alone as the benefit and to accept their salutation and circumambulation activities which manifest their love towards him.
+
+*ilangai mannan aindhodaindhu paindhalai nilaththugak*  
+*kalanga anRu senRu konRu venRi koNda vIranE*  
+*vilangu nUlar vEdha nAvar nIdhiyAna kELviyAr*  
+*valam koLak kudandhaiyuL kidandha mAlum allaiyE*
+
+**Word-for-Word Meanings**
+
+*ilangai* – for lankA  
+*mannan* – king rAvaNa’s  
+*aindhodaindhu* – ten  
+*paindhalai* – heads, which are strong  
+*nilaththu* – on earth  
+*uga* – to fall down  
+*kalanga* – (rAvaNa to) get bewildered  
+*anRu* – at an earlier point of time  
+*senRu* – went to his dwelling place  
+*konRu* – destroyed him  
+*venRi koNda* – one who became victorious  
+vIranE- Oh warrior!  
+*vilangu* – on the body  
+*nUlar* – having the *yajgyOpavItham* (sacred thread)  
+*vEdha* – vEdhas (sacred texts)  
+*nAvar* – having on their tongues  
+*nIdhiyAna* – honest  
+*kELviyAr* – brAhmaNas, who give instructions, their  
+*valam* – circumambulations  
+*koLa* – to accept  
+*kudandhaiyuL* – mercifully reclined inside thirukkudandhai  
+*mAlum allaiyE* – aren’t you the lord of all!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh warrior, who became victorious by going to the dwelling place of rAvaNa, the king of lankA, and destroyed the bewildered king by making his ten heads, which are strong, to fall on earth! Aren’t you the lord of all, who mercifully reclined inside thirukkudandhai and accepted the circumambulations of brAhmaNas who have sacred thread on their physical forms, sacred vEdhas on their tongues and who give honest instructions!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ilangai mannan** – just as wasps which have the habit of harming others stay together in an apiary, demons, who have the habit of harming people, lived together in lankA, for which rAvaNa was the king. Just as it has been said in SrI rAmAyaNam yudhdha kANdam 17-12 “*rAvaNO nAma dhurvruththO rAkshasO rAkshasESvara*: l *thasyAhamanujO bhrAthA vibhIshaNa ithi Srutha*: ll” (There is a person, rAvaNa, who is a demon, having bad conduct and who is the leader of demons. I, who am his brother, am known by the name vibhIshaNa), wasn’t rAvaNa the one under whom all the demons stayed?
+
+**aindhodaindhu paindhalai nilaththuga** – the ten heads, which are difficult to be cut off, got severed and fell on the ground.
+
+**paindhalai** – strong heads. Just as it has been said in sAthvatha samhithai 12-51 “*dhaSEndhriyAnanam ghOram yO manOrajanIcharam* l *vivEkaSarajAlEna Samam nayathi yOginAm* ll” (emperumAn destroys the ten heads, which are like ten sensory organs, of the horrible minds of ascetics), in the inner meaning for this verse, AzhwAr hints that emperumAn removes the hurdles of five sensory organs which are for deeds and five sensory organs which are for knowledge, of his followers such that they could attain him.
+
+**kalanga anRu senRu konRu venRI koNda vIranE** – rAvaNa was one who did not know fear. When he was living at a time with the fame that celestial entities had given up their kingdoms to him and he was living fearlessly, SrI rAma made him fearful and bewildered, not knowing what to do. Oh the warrior, who is like a manly tiger, who annihilated his brothers kara and dhUshaNa, in janasthAnam (a place near chithrakUtam, in present day madhya pradhESam) along with their armies, built a dam across the ocean, went to lankA, killed that rAvaNa and remained victorious!
+
+**vilangu nUlar** – those who don the sacred thread on their physical forms as a proof of performing activities all the time, as mentioned in vEdhas. The term *vilangu* refers to physical form.
+
+**vEdha nAvar** – since they recite vEdhams all the time, reciting vEdham becomes a proof for their mouths.
+
+**nIdhiyAna kELviyAr** – brAhmaNas who have received instructions from good preceptors that emperumAn, the lord for all, is apt to be worshipped through all deeds.
+
+**valam koLak kudandhaiyuL kidandha mAlum allaiyE** – aren’t you the head of nithyasUris, mercifully residing in thirukkudandhai such that you could accept the salutations and circumambulations of those brAhmaNas? *mAl* – one who is greater than all. The term *valam* refers to circumambulation and is symbolic of all the favourable activities undertaken by followers of emperumAn. Thus, through this pAsuram, AzhwAr has said that he has enjoyed the masculine character of SrI rAma in SArngapANi \[name of emperumAn lying in thirukkudandhai\], in the divine abode of thirukkudandhai.
+
+Next, we will take up the 57^(th)  pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -11736,6 +15423,75 @@ A more natural alternative is Śiśupāla. Prevented from marrying Rukmiṇī, h
 
 The latter half paints even young women as coming in groups before the service of Śārṅgapāṇi, plunging into the Kāverī without concern that the fragrance of their long hair might be disturbed by the water. Commentators say that *maṭantai*, “young women,” may even signify divine women from Paramapada.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr mentioned that emperumAn removes hurdles for his followers such that they could attain him and that he accepts their servitude. In this pAsuram, AzhwAr enjoys the way emperumAn is reclining in thirukkudandhai in order to remove the hurdles for his followers so that they could attain him, just as he removed the hurdle for pirAtti, who never separates from him, for her *bhagavadhanubhavam* (enjoyment with emperumAn) by destroying rAvaNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sangu* – bangles  
+*thangu* – remaining  
+*mun kai* – having forearm  
+*nangai* – sIthAp pirAtti’s  
+*kongai* – in her divine bosom  
+*thangal* – to remain  
+*uRRavan* – rAvaNa, who thought of  
+*angam* – physical form  
+*manga* – to be destroyed  
+*anRu* – on a day, at that time  
+*senRu* – went (to the place where he resided)  
+*adarththu* – fought with  
+*eRIndha* – severed his heads  
+*AzhiyAn* – one who has a divine form which is invigorating like an ocean  
+*kongu* – fragrance  
+*thangu* – present always  
+*vAr* – being long  
+*kuzhal* – having locks  
+*madandhaimAr* – women  
+*kudaindha* – took a bath by dipping in  
+*nIr* – water  
+*pongu* – since it overflows  
+*thaN* – being cool  
+*kudandhaiyuL* – in divine thirukkudandhai  
+*kidandha* – one who is mercifully reclining  
+*puNdarIganE* – it is only ArAvamudhAzhwAn (emperumAn’s divine name in kudandhai) who has limbs which are like lotus.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rAvaNa wanted to embrace sIthAp pirAtti, who had bangles on her forearm. emperumAn went to that rAvaNa’s place and destroyed him by severing his head. Aren’t you ArAvamudhAzhwAn, with divine limbs like lotus, who has a divine form like the invigorating ocean and who is mercifully reclining in thirukkudandhai, where women, with fragrant hair, take a dip in the water which is cool due to that!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sangu thangu mun kai** – sIthAp pirAtti whose bangles will not come out of her forearm. When emperumAn takes hold of her hand, it is the bangles which he praises. When he separates from her, it is the bangles which will slip out of her hands. Hence, AzhwAr is referring to her bangles. *sangu* – bangles made of conch. Since the term *thangu* refers to the fact that the bangles will always be present on her forearm, it indicates that pirAtti will be always together with emperumAn.
+
+**nangai** – one who is complete with the beauty of her divine form, with the auspicious qualities of her divine form such as softness etc and with the auspicious qualities of her divine soul such as mercy, patience etc. sIthAp pirAtti is one who is just as she has been mentioned in SrI rAmAyaNam sundhara kANdam 16-5 “*thulya SeelavayOvruththAm thulyAbhijanalakshaNAm* l  
+*rAgavO’rhathi vaidhEhim tham chEyamasithEkshaNA* ll” (for vaidhEhi who has (with SrI rAma) matching qualities, age and conduct, SrI rAma is well suited; with her well-matched pedigree and characteristics, this black-eyed sIthA is also well suited to him). In such sIthAp pirAtti’s case …
+
+**kongai thangal uRRavan angam manga** – while it is appropriate to take refuge under the divine feet of mother, without even considering that she is the mother, rAvaNa thought of embracing the bosom of such pirAtti. To destroy the physical form of that rAvaNa who thought of carrying out the most inappropriate act. *thangal* – to embrace. *uRRavan* – one who thought of. The reason for such a wicked thought is that rAvaNa considered his body as soul. Hence, SrI rAma thought of destroying the body \[of rAvaNa\] which was the case for his pride.
+
+**anRu** – this could be considered as – on that day when \[rAvaNa\] separated perumAL and pirAtti on either side of ocean, just like separating body and soul, or as – on that day when pirAtti, reaching the extreme limit of her sorrow, wanted to end her life by hanging herself by knotting her hair around her neck.
+
+**senRu** – just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 1-29 “*abhiyAthA praharthA cha sEnAnayaviSAradha*:: (SrI rAma is one who goes to enemy’s place to wage a war; he is an expert on the rules of war), since he was a great warrior, he went to rAvaNa’s place.
+
+**adarththeRindha AzhiyAn** – laying siege on lankA, SrI rAma severed the head of rAvaNa, and through that bliss, he has a divine form which would remove the ennui of the beholder. *eRidhal* – severing the head.
+
+**kongu thangu vArkuzhal madandhaimAr** – women, with long hair, which had lasting fragrance.
+
+**kudaindha nIr pongu thaN kudandhaiyuL**– the water body in which they had a bath, flowed abundantly due to contact with them. Due to this, thirukkudandhai was able to remove the ennui of everyone. With this verse, it is hinted that the distinguishing adjectives used for thirukkudandhai could be applied to women who welcome followers who reach paramapadham, just as it has been mentioned in kaushIdhakI upanishath 1-34 “*tham panchaSathAnyaprasarasAm prathidhAvanthi Satham mAlA hasthA*: \| *Satham anjana hasthA*: *Satham chUrNa hasthA*: *Satham vAsO hasthA*: \|\| *Satham paNa hasthAs tham brahmAlanArENAlankurvanthi* \|\|” (500 celestial ladies hasten towards that mukthAthmA \[who has just reached parama padham\]; 100 proceed with garlands in their hands; hundred with black pigment in their hands, for the eyes; hundred with fragrant body powder in their hands; hundred with divine dresses in their hands; hundred with ornaments in their hands; they decorate him with the decorations of brahmam \[supreme entity\]). This verse is also applicable to women who carry out servitude to ArAvamudhan here \[in thirukkudandhai\].
+
+**kidandha puNdarIganE** – emperumAn is reclining in thirukkudandhai like a forest of lotus flower having blossomed on the entire surface of a pond, with his divine limbs of eyes, hands, legs etc resembling lotus in such a way that his followers could enjoy him.
+
+Thus, through the 56^(th) and 57^(th) pAsurams, AzhwAr has enjoyed the valour and beauty of chakravarthith thirumagan (SrI rAman, the son of emperor dhaSarathan) in the divine form of ArAvamudhan (the presiding idol in thirukkudandhai). In the next two pAsurams, he enjoys the valour and beauty of kaNNan (krishNa) in the divine form of ArAvamudhan.
+
+Next, we will take up the 58^(th)  pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०५८ मरङ्गिडनडन्दडर् त्तु
@@ -11888,6 +15644,66 @@ The Āḻvār now wishes to experience Śārṅgapāṇi more intensely as Kṛ�
 
 The pāsuram gathers Kṛṣṇa’s childhood feats, His destruction of Keśin, and the ancient Trivikrama stride and sees them all in the same Lord who now lies accessible at Tirukkuḍandai. The title “Uttama” is especially apt: even while acting like a crawling child or a cowherd youth in combat with animals, He remains the Supreme Person. His lying in Kuḍandai is for the benefit of Vedic persons who approach Him and obtain the boons appropriate to them.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “Haven’t you, who destroyed enemies such as yamaLArjunas, for the sake of your followers, in order to help those who came after that time, reclined in thirukkudandhai due to your great affection for your followers!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*maram* – the twin marudha maram (a species of tree called as Indian laurel)  
+*keda* – to be destroyed  
+*nadandhu* – crawled  
+*maththa* – being in rut  
+*yAnai* – the elephant, kuvalayApeedam  
+*adarththu* – controlled  
+*maththagaththu* – (on its) forehead  
+*uram* – strength  
+*keda* – to be crushed  
+*pudaiththu* – hit  
+*or* – unique  
+*kombu* – tusks  
+*osiththu* – broke  
+*ugandha* – felt happy  
+*uththamA* – Oh purushOththama (best among souls)!  
+*thurangam* – \[demon\] kESi’s  
+*vAy* – face  
+*piLandhu* – tore  
+*maNNaLandha pAdha* – (as SrI vAmana, standing with mahAbali) one who has divine feet which measured the earth  
+*vEdhiyar* – experts in vEdham  
+*varam koLa* – to obtain boons (from you)  
+*kudandhaiyuL* – in thirukkudandhai  
+*kidandha* – one who has mercifully reclined  
+*mAlum allaiyE* – aren’t you the dear one!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You crawled between the twin marudha trees such that they were destroyed. Oh the best among all souls! You controlled the elephant kuvalayApeedam, which was in rut, hit it on its forehead such that its strength was destroyed, broke its unique tusks and felt happy. You tore the face of the demon kESi. You have the divine feet with which you measured the earth. Aren’t you the one who is dear towards your followers, reclining in the divine abode of thirukkudandhai such that they could get boons from you!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maram keda nadandhu** – just as it has been said by periyAzhwAr in his periyAzhwAr thirumozhi 3-1-3 “*poymmAya marudhAna asuraraip ponRuviththu*” (you made two marudha trees in which two demons, who were deceitful and treacherous, had pervaded, to fall down by tearing into them), two celestial entities, naLakUbara and maNigrIva, due to a curse, were turned into trees, inside which two demons, ordered by kamsan, had pervaded, waiting to kill kaNNan (krishNa). You crawled between those two trees, releasing the two celestial entities from their curse and killing the two demons, by felling the trees. The word *nadandhu* refers to crawling and taking baby-steps. Didn’t thirumangai AzhwAr too mercifully say in periya thirumozhi 11-4-9 “*iNaimarudhu iRRu vIzha nadai kaRRa theRRal*” (the intelligent child learnt how to walk by making the pair of marudha trees to fall down, after being snapped)!
+
+**adarththu maththayAnai** – kamsan had made his elephant kuvalayApeedam to be in rut; kaNNan controlled that elephant by destroying its pride of being in rut.
+
+**maththagaththuram kedap pudaiththor kombosiththu** – the verse should be rearranged as “*or kombosiththu, uram keda maththagaththup pudaiththu*” to get a cogent meaning – breaking the unique tusks and hitting it on its forehead such that its strength was destroyed; kaNNan went among its four legs such that its pride of being in rut was destroyed. Thus, AzhwAr explains the way it was destroyed.
+
+**ugandha uththamA** – Oh purushOththama, who felt ecstatic that your followers’ enemy was killed! Since for the word *uththamA*, the term *ugandha* has been used as a distinguishing feature, it is implied here that emperumAn, who is superior to everyone else through his nature, is superior to everyone else through his auspicious qualities too by way of being partial towards his followers. Isn’t it through the greatness of one’s qualities that an entity earns its greatness?
+
+**thurangam vAy piLandhu** – tearing the mouth of the monster kESi, who came in the form of a horse, during dusk time, in order to destroy SrI gOkulam.
+
+**maNNaLandha pAdha** – Oh one who has the divine feet which you placed on the heads of everyone, as SrI vAmana! Since krishNAvathAram and vAmanAvathAram resemble each other closely, as soon as AzhwAr mentioned the valorous activity of kaNNan through the destruction of kESi, he mentions the measurement of worlds too as an activity of kaNNan. Through the act of touching everyone, without making any distinction between the eminent and the lowly, as well as melting the hearts of enemies through their divine beauty, both krishNAvathAram and vAmanAvathAram resemble each other.
+
+**vEdhiyar varangoLak kudandhaiyuL kidandha mAlum allaiyE** – Aren’t you the one who has deep affection towards those who know the inner meanings of vEdhams such that they could seek their desires from you and attain them! *mAl* – one who has deep love towards his followers. emperumAn destroyed the deceitful monsters who hid themselves inside the marudha trees through his child-like activity \[of crawling\]. He casually destroyed kuvalayApeedam and kESi who came revealing themselves as his enemies. At a time when mahAbali and the people of the world did not know the proper order \[that he is the lord and they are his possession\], he kept his divine feet on everyone’s head and made them realise that he is the lord, and *purushOththaman* (the best among all souls). AzhwAr says that thirukkudandhai is the divine abode where such emperumAn, in order to help those who came after his divine incarnations, through his love, mercifully reclined.
+
+Next, we will take up the 59^(th)  pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०५९ शालिवेलि तण्
@@ -12020,6 +15836,62 @@ O cowherd Lord who lovingly dwells in cool Tirukkuḍandai, long and beautiful w
 The Āḻvār usually states the Lord’s deeds in the earlier lines and the glory of the divine place in the later ones. Here he reverses the order, perhaps because he wished first to spread out the praise of Kuḍandai as fully as needed and then, with the space remaining, gather as many defeated enemies as possible into the concluding line.
 
 The adjective “long/extended” may grammatically qualify all the features: long rice-fields, extensive cool paddies, broad ponds, lengthy betel gardens, flower-groves, and tall houses. The transcript’s *vakkaran* is understood as a form of *vakran/vaktran* and is traditionally identified here with Dantavakra.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+From the day he incarnated in dhvApara yugam, kaNNan was destroying enemies of his followers with his great strength. He made his followers, through his beauty and auspicious qualities, to carry out servitude towards him. AzhwAr enjoys in this pAsuram saying that such kaNNan mercifully reclined in thirukkudandhai which is complete in all respect, for those born in kali yugam to get rid of their sorrows.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sAli* – crop of reddish paddy  
+*vEli* – having all around  
+*thaN* – cool  
+*vayal* – fields  
+*thadam* – (within it) being expansive  
+*kidangu* – tank  
+*pUm* – (within it) blossoming  
+*pozhil* – orchards, having all these  
+*kOla* – beautiful  
+*nIdu* – eminent  
+*mAdam* – having residences  
+*thaN* – cool  
+*kudandhai mEya* – residing permanently in the divine abode of kudandhai  
+*kOvalA* – Oh krishNa!  
+*kAlanEmi* – demon kAlanEmi  
+*vakkaran* – dhanthavakran (brother of SisupAlan)  
+*karan* – cruel  
+*muran* – demon muran, all these people’s  
+*siramavai* – (severing) heads  
+*kAlanOdu* – with yama (the deity of death)  
+*kUda* – to join  
+*vil* – bow  
+*kuniththa* – one who drew  
+*vil kai vIranE* – oh one who is valorous with bow!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The divine abode of thirukkudandhai is surrounded by fields having crop of reddish paddy, having expansive tanks within them. These moats have blossoming orchards. Cool, beautiful, eminent residences are also present. Oh krishNa, who has taken permanent residence in this divine abode of kudandhai! Oh one who is valorous with the bow! You severed the heads of demons kAlanEmi, dhanthavakkaran and muran so that they could join yama, through your bow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sAli vEli thaN vayal thadam kidangu pUmbozhil** – having fields of reddish paddy, which remove the ennui of beholders, all around, having expansive moats within those fields, and having blossoming orchards within that. Through all these, it is hinted that the divine abode is sweetly appropriate for the tenderness of ArAvamudhan who has mercifully taken residence in the temple inside kudandhai.
+
+**kOlamAda nIdu thaN kudandhai mEya kOvalA** – Oh kaNNa, who lives permanently inside thirukkudandhai which has mansions which are tall and which are great to look at! Through this, it is mentioned that it is an appropriate place of enjoyment for the appreciative character of emperumAn. The reason for identifying ArAvamudhan as kOvalA (one who tends to cows) is because we see the qualities of beauty, simplicity and affability which are associated with kaNNan, in ArAvamudhan. Since he is matching krishNAvathAram in all aspects, instead of calling him after any other incarnation, we have to call him as kaNNan only. Hasn’t nammAzhwAr too, in his thiruvAimozhi 10-9-7 referred to those who welcome mukthAthmAs in SrI vaikuNtam as “*kudandhai em kOvalan kudiyadiyAr*” (servitors, for generations together, of the protector of cows who is mercifully reclining in thirukkudandhai)?
+
+**kAlanEmi vakkaran karan muran siram avai** – severing the heads of kAlanEmi, dhanthavakran and the cruel muran. We have to add the word ‘severing’ to get the cogent meaning.
+
+**kAlanOdu kUda vil kuniththa** – Oh one who killed them with your bow instead of your *sankalpam* (vow)! yama, the deity of righteousness, would be frightened on hearing their names; you made him to hand out punishment to them and for them to run in fear.
+
+**viRkai vIranE** – to destroy the enemies of followers, there was no need even for drawing the bow. Just as it has been said in SrI rAmAyaNam kishkinthA kANdam 3-9 “*simha viprEkshithau vIrau simhAthibalavikramau* l *SakrachApanibhE chApE gruhIthvA SathrunASanE* ll” (those who have vision like a lion’s; warriors; those who have more strength and valour than a lion; those who hold the bow which destroy enemies and which match the bow of indhra’s), once the enemies see emperumAn holding bow in his hands, they will get destroyed – one with such masculinity.
+
+Next, we will take up the 60^(th)  pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -12158,6 +16030,63 @@ Upon that mountain, where bamboos as high as mountains repeatedly fall and stand
 In the latter half, the word “honey” also suggests the Nityasūris who come and sport in the groves. Because the text inserts the description of the mist between “luxuriant/thick” and the tall bamboos, earlier teachers naturally attached those adjectives first to the mist itself: *ceḻumai* indicates its long duration, *koḻumai* its dense, heavy fall. A fog strong enough to bend tall bamboo implicitly establishes the luxuriance and thickness of the bamboo even without separately adjectivizing it.
 
 If “rising and remaining” is connected with “reclining,” the phrase recalls in another way the familiar paradox “rising from the manner in which He lay,” which appears later in the work. *Taḻai* here is a noun, leaf or foliage; if it were a verb meaning “to flourish,” the consonantal form in the compound would differ. *Taṭam* means pond or tank.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn, instead of thinking “The abodes where I reside in *archA* (idol) form are for the followers to attain me and the only place where they can enjoy me is paramapadham”, just as it has been said in periya thirumozhi 6-9-8 “*nilaiyAra ninRAn*” ((emperumAn) stood forever), showed his standing posture in thirumalai for those who are involved with his posture of standing. He showed his reclining posture, just as it has been said in thirumAlai 23 “*kidandhadhOr kidakkai*” (the manner in which emperumAn reclined) in thirukkudandhai for those who are involved with his posture of reclining. AzhwAr says in this pAsuram that emperumAn has made his followers to enjoy his beauty here \[thiruvEngadam\] itself, only because of his great love towards them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sezhum kozhum* – being huge  
+*perum pani* – misty rain  
+*pozhindhida* – to pour copiously  
+*uyarndha vEy* – tall bamboo  
+*vizhundhu* – (due to the weight of that misty rain) leaning towards the ground  
+*ularndhu* – (later, due to the rays of sun) getting dried  
+*ezhundhu* – rising  
+*viN* – sky  
+*pudaikkum* – will hit  
+*vEngadaththuL* – in thiruvEngadam (divine hill of thirumalai)  
+*ninRu* – standing  
+*thEn* – beetles  
+*ezhundhu* – rising far  
+*irundhu* – again coming downwards  
+*porundhu* – living  
+*thazhai* – thriving  
+*kozhu* – being fertile  
+*pUm* – blossoming  
+*pozhil* – having orchards  
+*sezhum thadam* – (within that) having fertile ponds  
+*kudandhaiyuL* – inside thirukkudandhai  
+*kidandha* – one who mercifully reclined  
+*mAl allaiyE* – aren’t you the dear one?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When misty rainfall pours down the hills of thiruvEngadam, the tall bamboo trees will bend down and lean towards the ground. After the rain stops and sun’s rays fall on them, the same bamboo trees will dry up and rise to the sky. In thirukkudandhai, beetles will rise far above and then come down again, in thriving and fertile orchards which are blossoming, which has fertile ponds. Are you not the one who has love towards your followers, reclining mercifully in that thirukkudandhai?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sezhum kozhum perum pani pozhindhida** – thick, misty rain, as it falls down copiously. s*ezhumai* – greatness; *kozhumai* – richness. Thus, through these two words it says that the thick mist is falling down continuously, without any break. *sezhumai* could also be taken as referring to magnanimity. AzhwAr is describing mist in this way since everything related to thirumalai attracts him deeply.
+
+**uyarndha vEy vizhundhu** – this says that the tall bamboo trees slant down due to the dense mist. Instead of taking the words *sezhum* and *kozhum* to refer to mist, as said earlier, if we assume them to refer to *uyarndha vEy* (tall bamboo), then it would mean that the tall bamboo trees which are thick, have been nurtured very carefully. We could consider that the earnestness of thiruvEngadamudaiyAn (emperumAn’s divine name in thirumalai) resulting from his distinguished mercy is functioning as water and manure for bamboo, to make them grow thick.
+
+**ularndhu ezhundhu viN pudaikkum vEngadaththuL ninRu** – since mist is driven away by the rays of sun, the bamboo trees, as mentioned earlier, will rear their heads up once the mist dries out and stand tall on the peaks of thirumalai which rise up to the sky. Here, the result of bamboo trees leaning towards ground and rising up to the sky is symbolic of all entities in thirumalai which will hold their heads high with the distinguished mercy of thiruvEngadamudaiyAn and lower their heads in its absence.
+
+**ezhundhirundhu thEn porundhu pUmbozhil thazhaikkozhum** – beetles will initially rise up flying, spreading themselves and then come down towards the flowers to stay lor long, drinking honey. Since the orchards too have been nurtured through the distinguished mercy of emperumAn, they are also dense and blossom everywhere. The term *thEn* refers to beetles. Since it has been said that they rise up and then come down, this indicates that they are unable to live forever on the flowers due to the excessive secretion of honey in the orchard, while at the same time, they are unable to let go of the flowers forever.
+
+**sezhum thadam kudandhaiyuL** – on the inner side of the orchards, ponds are located, in such thirukkudandhai. Due to the usage of these adjectives, it is indicated that in this divine abode, even entities which do not have distinguished knowledge \[such as bamboo, orchards, ponds and beetles\] attain what they desire and live happily and that the divine abode removes the ennui suffered by people due to the three sufferings of *AdhyAthmikam* (that which results from one’s own actions), *Adhi dhaivikam* (that which results due to  emperumAn) and *Adhi bhaudhikam* (that which results from other entities in the world).
+
+**kidandha mAlum allaiyE** – aren’t you one with great beauty who is reclining with deep affection towards your followers, with the thought “Who is going to involve with the beauty of our reclining posture and is going to enjoy this?”
+
+Next, we will take up the 61^(st) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -12375,6 +16304,61 @@ Elsewhere the Lord commonly breaks the stillness of arcā, speaks with the Āḻ
 
 *Nontha* is a past plural finite form from the verb “to suffer/be sore,” without the usual personal ending. *Kuluṅga* is a verbal participle. *Curam* can mean forest or desert. “Keśa” may be used as a shortened form corresponding to *Keśava*, with a suffix taught in grammar. A theological derivation is also possible: O inner ruler of Rudra, who is himself the inner-ruler-dependent of Brahmā designated by the syllable *ka*.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+As mentioned in the previous pAsuram, AzhwAr had started enjoying at the divine feet of ArAvamudhAzhwAr (emperumAn) in thirukkudandhai, which is the abode for enjoyment. He saw that emperumAn was not speaking to him or embracing him. Due to his deep affection for emperumAn, AzhwAr had a doubt “Perhaps, with his soft divine form, since he had undertaken very difficult to perform deeds such as measuring the worlds etc, he had become tired; he is reclining to get rid of that tiredness”. He says in this pAsuram “You should mercifully state the reason for reclining like this and remove my fear”. In thiruvehkA (a divine abode in kAnchIpuram), emperumAn, in his archAvathAra form, had done what AzhwAr had asked him to do. AzhwAr thinks that this perumAL too, though being in archAvathAra form, should respond to the question raised by him and hence says “*ezhundhirundhu pEsu*” (you should get up and speak).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nadandha* – measured the worlds (alternatively, walked in the forest)  
+*kAlgaL* – divine feet  
+*nondhavO* – did they suffer?  
+*gyAlam nadunga* – when bhUmip pirAtti trembled (not seeing the protector)  
+*EnamAy* – as a great boar  
+*idandha* – dug her out (from the walls of universe)  
+*mey* – divine form  
+*kulungavO* – was it the tiredness due to the jolt?  
+*vilangu* – being a hurdle  
+*mAlvarai* – huge mountains  
+*suram* – forests, all these  
+*kadandha* – crossed  
+*kAl parandha* – having widespread flow  
+*kAviri* – divine kAvEri \[river\]  
+*karai* – on the bank  
+*kudandhaiyuL* – inside thirukkudandhai  
+*kidandhavARu* – the reason for reclining  
+*ezhundhirundhu* – standing up  
+*pEsu* – you should mercifully say  
+*kEsanE* – Oh kEsavanE!  
+*vAzhi* – let auspicious things happen (to you)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Did your divine feet suffer when they measured the worlds (or, when you walked in the forests)? Did your divine form become tired due to the jolt of digging out bhUmip pirAtti (from the walls of the universe), in the form of a great boar, when she trembled in fear (at not seeing you)? Oh kESava! You should stand up and mercifully tell me the reason for your reclining like this in thirukkudandhai which is on the bank of river kAvEri, which is flowing past the hurdles of huge mountains and forests. Let auspicious things happen to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nadandha kAlgaL nondhavO** – Just as it has been said by nammAzhwAr in thiruvAimozhi 9-2-10 “*vadiviNaiyillA malarmagaL maRRai nilamagaL pidikkum melladi*” (the soft divine feet gently massaged by SrI dhEvi and bhU dhEvi, both of whom have unmatched divine forms), your divine feet are such soft that they will become red even if your divine consorts touch them. Are you reclining because you had measured the worlds with such soft feet which suffered due to that activity of measuring? Or, as SrI rAma, you had walked for many years through forests and mountains, with those soft feet. Unable to bear the suffering due to that, have you reclined? emperumAn’s divine feet are such soft that dhaSaratha chakravarthi had to cry out, just as it has been mentioned by kulaSEkharap perumAL in his perumAL thirumozhi 9-2 “*evvARu nadandhanai emmirAmAvO*” (Oh rAma! How did you walk on those rough lands with your soft feet?) AzhwAr is asking emperumAn whether his divine feet suffered during thrivikramAvathAram or rAmAvathAram so that he could massage the divine feet to get rid of their suffering.
+
+**nadunga gyAlam EnamAy idandha mey kulungavO** – Or else, when bhUmip pirAtti, who is the esteemed deity for earth, was hidden by hiraNyAkshan in the nether world, when she was trembling as to how she was going to be lifted up, you had taken an incarnation as the great boar, dug out the fifty-crore mile wide earth from the walls of the universe. Due to the tiredness in your divine form, did you recline here? AzhwAr is asking emperumAn through his divine mind so that he could massage emperumAn’s divine form to rid him of his tiredness.
+
+**vilangumAl varaichchuram kadandha kAl parandha kAvirikkarai** – on the bank of river kAvEri which flows past the hurdles of mountains and forests, branching out severally due to the excessive flow of water. The term *suram* would refer to forest as well as to an insurmountable narrow path. Through this verse, the way by which river kAvEri came, with several tributaries, after crossing several hurdles such as mountains and forest, in order to carry out servitude to ArAvamudhan through cool water and breeze, to manifest her great affection for him, has been mentioned.
+
+**kudandhaiyuL kidandhavARu** – the way by which emperumAn has reclined manifesting his fatigue, so that kAvEri could carry out servitude to him in the above-mentioned way. Since AzhwAr saw river kAvEri carrying out servitude through her cool water and cool breeze, since emperumAn did what AzhwAr had asked him to do in the divine abode of thiruvehkA, just as it has been said in paramasamhithai SlOkam “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi* l *thadhyathA tharuNa vathsA vathsam vathsO vA mAtharam* *chAyA vA sathvamanugachchEth thathAprakAram* ll” (Just like a cow which has a tender calf follows the calf, just as the calf follows the cow, just as a shadow follows a person, in the same way, (mukthAthmA) follows parama purushan (supreme entity) wherever he goes), and since emperumAn showed himself up to AzhwAr just as he had said in the 55^(th) pAsuram of this prabandham “*unna pAdham enna sindhai manna vaithu nalginAy*” (you kept your divine feet in my heart, without separating from it, and benefitted me greatly), AzhwAr thought in his divine mind that the reason as to why emperumAn was not mingling with him in thirukkudandhai and was merely reclining there, must be his fatigue only. ArAvamudhAzhwAr too, in order to enjoy the boundary for affection of this AzhwAr, who is called as *thirumazhisaippirAn* (the wo*rd pirAn* refers to one who carries out a benefit) as well as due to the sweetness of the place, is only reclining there, instead of mingling with AzhwAr.
+
+**ezhundhirundhu pEsu** – if you tell me the reason for lying down like this, in the posture of lying down, it will not remove my fear. In order to remove my fear, you have to stand up and mercifully tell me “I am not fatigued”. My fear should disappear after seeing the beauty of your getting up \[from the reclining posture\] and after hearing your sweet voice when you open your mouth to tell me. Just as jatAyu maharAjar (the bird jatAyu) had praised SrI rAma with long life when he said as in SrI rAmAyaNam AraNya kANdam 67-15 “*yAmOshadhimivAyushman*! *anvEshasi mahAvanE* l *sA dhEvI mama cha prANA rAvaNEnObhayam hrutham* ll (Oh one with long life! That sIthA dhEvi, who you are searching for like a medicine in this forest, as well as my life, have been seized by rAvaNa), AzhwAr too sings in praise of emperumAn such that no shortcoming would come to his beauty.
+
+**kEsanE**– Oh kEsava! The last syllable in *kESava* has got shortened and has become *kEsan*. Or, we can consider this word to refer to one who has beautiful hair (kESam). Through both, it would mean the divine hair which is glossy and dark, and is curled. Just as it has been said in “*narakE pachyamAnasthu yamEna paribhAshitha*: l *kim thvayA nArchithO dhEva*: *kESava*: *klESanASana*: ll” (a jIvAn (soul) who was being tortured in narakam (hell) was asked by yama, the lord of righteousness “Oh! Haven’t you worshipped kESava dhEvan (emperumAn) who has beautiful hair and who removes all the grief?”) AzhwAr is beseeching emperumAn to decorate his divine hair and to remove his grief.
+
+Next, we will take up the 62^(nd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०६२ करण्डमाडुपॊय् हैयुळ्
@@ -12543,6 +16527,53 @@ After enjoying Ārāvamudan, the Āḻvār becomes absorbed in another arcā man
 “Great excellence” (*neḍuntakai*) can indicate greatness, beauty, or graciousness; compare *peruntakāy* in Tiruvāymoḻi 3.8.10. When one sees the way You now stand manifest here, it becomes evident that You Yourself were the One who tore Hiraṇya apart. The marvel is that Hiraṇya, though strong-shouldered, failed to fear even when he actually saw before him the One capable of splitting him into two and was therefore destroyed.
 
 The pond scene follows the proverb “to the frightened man, everything dark is a ghost”: the vāḷai fish, seeing a fallen palmyra fruit roll in the water, mistakes even that for a predatory water-crow and darts away.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*karaNdam* – water-crows  
+*Adu* – walking  
+*poygaiyuL* – in the pond  
+*karum* – being dark  
+*perum panaip pazham*– huge palm fruits  
+*puraNdu vIzha* – to fall down, in the water  
+*vALai* – carp fish   
+*pAy* – (mistaking the palm fruits for crows) jumping in fear  
+*kuRungudi* – mercifully residing in thirukkuRungudi  
+*nedum thagAy* – Oh one with great eminence!  
+*thiraNda* – being thick  
+*thOL* – having shoulders  
+*iraNiyan* – hiraNya kashyap’s  
+*sinam koL Agam onRaiyum* – unmatched physical form which manifests anger  
+*iraNdu* – two  
+*kURu seydhu* – tearing into halves  
+*ugandha* – one who became happy  
+*singam enbadhu* – speaking about as narasimha  
+*unnaiyE* – is that about you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Huge, dark palm fruits fall into water pond, inside thirukkuRungudi, where water-crows walk about. Mistaking the palm fruits for water-crows, the carp fish jump in fear. Oh one who is mercifully residing in thirukkuRungudi with great eminence! People speak about narasimha, who tore the unmatched physical form of demon hiraNya kashyap, which manifested anger, into two halves, and felt happy. Is that you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**karaNdam Adu …. kuRUngudi nedum thagAy** – on the bank of the pond in thirukkuRUngudi, water crows will keep walking about. Huge black palm fruits, from palm trees, will fall into the water in pond. Carp fish in the pond, mistaking the palm fruits for the water-crows, will jump in fear. Oh emperumAn who has the qualities of beauty, tenderness, simplicity and eminence with radiance, in such thirukkuRUngudi! *karaNdam* – water crow (coot); *Adu* – this word could refer to either walking or bathing. *thagai* refers to the natural, auspicious qualities of thirukkuRungudi nambi (emperumAn’s divine name in thirukkuRUngudi). The fear which the carp fish felt looking at the palm fruit is symbolic of the people in that divine abode needlessly fearing about the safety of emperumAn there, wondering “Oh, what will happen to him?”
+
+**thiraNda thOL iraNiyan** – hiraNyan who had thick (well-rounded) shoulders. The shoulders manifest the huge strength which he had. Alternatively, we could consider this to mean the shoulders which were well rounded in order to control celestial entities. SrI vishNu purANam says through 1-17-3 SlOkam, about the way hiraNya kashyap controlled the celestial entities “*indhrathvamakarOth dhaithya*: *sa chAsIth savithA svayam* l *vAyuragnirapAm nAtha*: *sOmaSchAbhUnmahAsura*: ll” (that iraNiyan held the post of indhra (as head of celestial entities); he was himself sUryan; that great demon was vAyu (deity for wind), agni (deity for fire), varuNan (deity for water) and chandhran).
+
+**sinangoL Agam** – physical form which was full of anger; the anger in his heart was visible clearly in his physical form.
+
+**onRaiyum iraNdu kURu seydhu** – with the tender form \[which he was manifesting in thirukkuRungudi\], emperumAn tore the physical form of hiraNyan, who had unmatched strength, into two parts
+
+**ugandha singam enbadhu unnaiyE** – is that you, with this tender form, who, the authentic texts praise as one who felt happy that “The enemy of son prahlAdhan has been destroyed”! nrushimhathApinI – nrusimha manthram says “*ugram vIram mahAvishNum jwalantham sarvathOmukham* l *nrusimham bhIshaNam bhadhram mruthyumruthyum namAmyaham* \|\|” (I worship the one who is full of fury, valour, mahAvishNu, effulgent, who has faces everywhere, \[present in all places\], who is narasimhan (combination of human and lion forms), who is terrifying, who is beautiful and is death for death itself). SrI vishNu purANam 5-20-60 says  
+“*kva yauvanOnmukhIbhUtha sukumAra dhanur hari*: l *kva vajra katinA bhOga SarIrO’yam mahA’sura*: \|\|” (Where is hari who has the divine form of an adolescent, just entering the stage of youth and where is the great demon who has the form which is hardened like diamond and which is broad?) The opinion here is that your \[emperumAn’s\] tenderness was amazing while it was not fitting with the incarnation of narasimha who carried out a harsh task. emperumAn, who is superior to everyone else and who is tender, is manifesting himself to samsAris, who do not desire him, in thirukkuRungudi. This made the people in that divine abode to get bewildered, thinking “What will befall him?” This manifestation \[of emperumAn\] becomes the reason for the fear in the minds of the people of the abode and for AzhwAr to wonder about the tenderness of emperumAn.
+
+Next, we will take up the 63^(rd) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -12737,6 +16768,60 @@ But what can I say of Your further nature? To bless even foolish human beings wh
 “Veḵkā-dam.” This is the Yathoktakārī shrine at Tiruveḵkā. When Sarasvatī came rushing as the river Vegavatī to obstruct Brahmā’s sacrifice, the Lord reclined across her like a dam; hence in Sanskrit He is called Vegā-setu. Śrī Deśika praises Him: “Victorious is the vast Vegā-setu, the unique cause of the protection of the universe.” On this meaning, “lying as the Veḵkā dam” is literal. Others simply take Veḵkā as the name of the place where He reclines.
 
 The sequence in the text says “standing and sitting” for metrical alliteration, but in geographic/shrine order it is to be understood “sitting [at Pāḍagam], standing [at Ūragam].” The next pāsuram makes the order explicit.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr is amazed with emperumAn, with the thought “We can accept to an extent that you had, without considering the tenderness of your divine form, prompted by your affection for SrI prahlAdhan, destroyed hiraNyan; however, for the sake of samsAris who do not desire you, without considering your eminence, you have mercifully taken residence in various temples, manifesting your divine form in standing, sitting and reclining postures; isn’t this simplicity amazing!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nanRu* – being proper  
+*irundhu* – sitting (on a seat appropriate for practising meditation)  
+*yOga* – the path of meditation  
+*nIdhi* – through the means  
+*naNNuvArgaL* – those who are desirous of attaining (you)  
+*sindahiyuL* – in the hearts  
+*senRu* – reaching  
+*irundhu* – mercifully residing (without detesting)  
+*thIvinaigaL thIrththa* – removing cruel sins  
+*dhEva dhEvanE* – Oh the controller of nithyasUris!  
+*kunRu* – like mountains  
+*irundha* – remaining  
+*mAdam* – having houses  
+*nIdu* – being long  
+*pAdagaththum* – in thiruppAdagam \[a divine abode in kAnchIpuram\]  
+*Uragaththum* – in Uragam (which is similar to that) \[another divine abode in kAnchIpuram)  
+*ninRirundhu* – in sitting and standing postures  
+*vehkaNai* – in thiruvehkA \[yet another divine abode in kAnchIpuram\]  
+*kidandhadhu* – mercifully in reclining posture, all these  
+*enna nIrmai* – what a simplicity!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the controller of nithyasUris (permanent dwellers of SrI vaikuNtam)! You are residing in the hearts of those who are desirous of attaining you, through the path of meditation, by sitting on a seat which is appropriate for such meditation. What a simplicity is your dwelling in the posture of sitting and standing in the divine abodes of thiruppAdagam and Uragam, which have houses which are like mountains as well as in the posture of reclining in the divine abode of thiruvehkA!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nanRirundhu** – It has been said in bhagavadh gIthA 6-11 and 6-12 “*Suchau dhESE prathishtApya sthiramAsanamAthmana*: \| *nAthyuchchritham nAthinIcham chElAjinakuSOththaram* ll *thathraikAgram mana*: *kruthvA yadhachidhEndhriyakriya*: \| *upaviSyASanE yugyAdh yOgamAthma viSudhdhayE* ll” (One should observe the activity of meditation in a sacred place, sitting on a seat, which is stable, neither too high nor too low, made of dharbha grass, deer skin and cloth, spread one over the other, controlling the activities of one’s mind and sensory organs and focussed on meditation). Just as it has been described above, one should sit in a sacred place, on a seat which is composed of kuSa grass \[a type of grass which is sacred and appropriate for carrying out activities as mentioned in vEdhams\], skin of a deer and silk cloth, spread one over another, in this sequence. One should carry out meditation with a focussed mind, just as it has been said in brahmA sUthram 4-1-1 “*AsIna*: *sambavAth*” (in sitting posture (one should meditate); (only if one were sitting) mind will be focussed).
+
+**yOganIdhi naNNuvArgaL** – those devotees who intend to attain you through the means of *ashtAnga yOgam* (the path of yOgam or meditation, which is composed of eight parts). The word *nIdhi* here refers to “means (path)”
+
+**sindhaiyuL senRirundhu thIvinaigaL thIrththa dhEva dhEvanE** – Oh one who has the natural characteristic of getting into the hearts of your followers, without looking at your eminence of being as said in thiruvAimozhi 1-1-1 “*ayarvaRUm amarargaL adhipathi*” (lord of nithyasUris who do not have deficiency of forgetting (that you are the lord and they are your servitors)) or their lowliness of thinking of worldly pursuits since time immemorial, with a divine auspicious form which is appropriate for their meditation, removing their inner and outer hurdles which impede their enjoying you, as if you were sitting on a throne which always showers only victory and not leaving their hearts! Even though they are people who hold on to a means (path of meditation) other than you, you go into their hearts considering the fact that they do not consider anything other than you as their benefit. You remain there firmly, without detesting the fact that they had hearts which had been involved with worldly pursuits all along. The implied meaning here is that it is possible only for emperumAn to remove the hurdles of *agyAnam* (ignorance), *karmam* (the two deeds of virtues and sins), *vAsanai* (impression of worldly pursuits) *ruchi* (repeated taste in worldly pursuits) etc. Has it not been mentioned in vishNu sahasranAmam *“yOgO yOga vidhAm nEthA*” (emperumAn is the means for attaining him through the path of devotion and is the guide for those who follow this means)? He does not consider their lowliness of attaining him through other means instead of through himself. He goes to their hearts considering only their distinction that they do not consider anything other than himself as the benefit. AzhwAr says through the latter part of the pAsuram that while it is possible to understand the magnanimity of emperumAn in trying to make them attain him \[even through other means\], he is not able to understand his simplicity of trying to correct samsAris even when they have hatred towards him.
+
+**kunRirundha mAda nIdu pAdagaththum Uragaththum** – in thiruppAdagam where houses are like mountains which are together, as well as in Uragam which is similar to it.
+
+**ninRirundhu** – in the divine abode of thiru Uragam, you were standing, expectantly awaiting a follower who would look at you; even when none came, you went to the divine abode of thiruppAdagam, where you sat mercifully.
+
+**vehkaNaikkidandhadhu enna nirmaiyE** – even when you were sitting mercifully in thiruppAdagam, seeing that none approached you, you went to thiruvehkA and remained in reclining posture, thinking “At some point of time when they develop the taste \[in matters relating to emperumAn\], they will develop an involvement in the beauty of our reclining posture which is better than the standing and sitting postures”. AzhwAr says that this simplicity of emperumAn’s is incomprehensible to our knowledge. We could understand your offering yourself to nithyasUris, who are incapable of separating from you, in order to enjoy you permanently. We could also understand your greatness of falling head over heels on your devotees who understand your distinction, correcting them and enabling them to enjoy you. However, how will we understand your simplicity of remaining in standing, sitting and reclining postures, expecting samsAris who do not have any desire for you, to turn towards you?
+
+Next, we will take up the 64^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -12951,6 +17036,67 @@ Even if I had approached Him merely like some other deity, bowing only when a te
 
 The next pāsuram explicitly says “before I was,” supporting the interpretation “I” here. Because the jīva as a substance is eternal and never literally comes into existence, we preserve the word *en* and supply “my true nature”: what was absent was not the self but the manifested awareness of its essential servitude (*śeṣatva-jñāna*).
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that emperumAn, with his simplicity, whom he had enjoyed in the previous pAsuram, mercifully resided in divine abodes such as thiru Uragam etc in order to create an interest in the heart of AzhwAr. Once AzhwAr developed the interest, due to his great affection for AzhwAr, he shifted to AzhwAr’s heart. AzhwAr says that emperumAn’s simplicity which he had mentioned in the previous pAsuram, fructified in his case.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*endhai* – one who is my swAmy (lord)  
+*Uragaththu* – in thiru Uragam  
+*ninRadhu* – when he mercifully stood  
+*endhai* – one who is my swAmy  
+*pAdagaththu* – in thiruppAdagam  
+*irundhadhu* – when he mercifully sat  
+*anRu* – that time (when I had not developed taste in the two divine abodes mentioned)  
+*vehkaNai* – in thiruvehkA  
+*kidandhadhu* – when he mercifully reclined  
+*ennilAdha* – when I had turned my face away \[from emperumAn\]  
+*munnelAm* – all the time preceding it  
+*anRu* – during that time  
+*nAn* – I  
+*piRandhilEn* – remained as not having been born (since I did not have knowledge about emperumAn)  
+*piRandha pin* – after I gained knowledge (about emperumAn)  
+*maRandhilEn* – I did not forget  
+*endhai* – one who is my lord  
+*ninRadhum irundhadhum kidandhadhum* – all the activities which he did in the three divine abodes mentioned above  
+*en nenjuLE* – he does inside my heart
+
+**Simple Translatioon**
+
+During all the time preceding the time when I had turned my face away from emperumAn, who is my swAmy, and when I had not gained knowledge about him, he had mercifully stood in the divine abode of thiru Uragam, mercifully sat in the divine abode of thiruppAdagam and mercifully reclined in the divine abode of thiruvehkA. After I gained knowledge about emperumAn, I did not forget that. emperumAn, who is my lord, does all the activities which he was doing in those divine abodes, from inside my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ninRadhendhai Uragaththu** – As thrivikraman, emperumAn had measured all the worlds, gently stroking every one such that his magnanimity was manifested. With that divine form, he mercifully stood in the divine abode of thiru Uragam. The implied meaning is that emperumAn, through measuring the world, wanted to indicate the rule that he is the owner and that the entire world is his possession. He manifested his beauty to AzhwAr such that he would accept that emperumAn is his lord and to create a taste in AzhwAr towards him. Alternatively, even during the time that AzhwAr had not agreed to “He is my lord”, the reason for emperumAn coming to thiru Uragam and standing there is to announce that the owner will not let go of his possession.
+
+**irundhadhendhai pAdagaththu** – Since emperumAn found that AzhwAr had not developed an interest in him despite coming to thiru Uragam, he showed his beauty in the divine abode of thiruppAdagam such that AzhwAr would accept the fact that “You are the lord; I am your servitor” and mercifully remained in sitting posture in thiruppAdagam. This is just like the way lakshmaNa told hanuman, when hanuman came to enquire about them, as said in SrI rAmAyaNam kishkindhA kANdam 4-12 *“ahamasyAvarO bhrAthA guNair dhAsyamupAgatha*:” (Through his (SrI rAma’s) thoughts, I am his younger brother; (factually) through (his) auspicious qualities, I am his servitor).
+
+**anRu vehkaNaik kidandhadhu** – Since AzhwAr did not develop an interest towards emperumAn despite standing in thiru Uragam and sitting in thiruppAdagam, displaying his beauty, he reclined in the divine abode of thiruvehkA, manifesting his beauty, such that AzhwAr would develop an interest towards him. AzhwAr explains the boundary before he came to these divine abodes.
+
+**ennilAdha munnelAm** – During the long time when I (referring to AzhwAr) did not exist. The implied meaning is – during the time when I had not developed an interest towards emperumAn. How is *ennilAdha* to be treated as *nAnilAdha* (when I was not)? The vyAkyAthA, periyavAchchAn piLLai, quotes nammAzhwAr’s thiruvAimozhi 7-9-4 “*appanai enRu maRappan? ennAgiya thappudhalinRith thanaik kavi thAn solli*” (Is it possible to forget that emperumAn? He sang hymns on himself through me such that there will be no deficiency), where a similar usage is seen. He, who is the lord of paramapadham, which is nithya vibhUthi (permanent realm) and of leelA vibhUthi (materialistic realm), stood, sat and lay down in order for a samsAri (dweller in leelA vibhUthi) to develop an interest towards him! While even my existence is only through his mercy, is he longing for my glance! When asked as to what he was doing then, AzhwAr says ……
+
+**anRu nAn piRandhilEn** – during the time of creation, even though emperumAn had given a form and name, I (AzhwAr) had not bowed down to his divine feet since I had interest in other matters. Despite having been born, I remained as one who had not been born.
+
+**nAn piRandhilEn** – The opinion here is that since birth for AthmA happens only when it gains knowledge, despite having taken many births, I was without knowledge. Has this not been said in upanaishaths too, just as it has been said in thaiththirIya upanishath Anandhavalli 6?
+
+“*asannEva sa bhavathi* l *asath brahmEthi vEdha chEth* l *asthi brahmEthi chEdh vEdha* l *santhamEnam thathO vidhu*: ll (Since the soul does not have knowledge about brahmam (supreme entity) he is considered as not existing; if it has (such knowledge), for that reason alone, he is considered to be existing). Has it not been said in smruthi too that only he, who had created knowledge about brahmam, is the greatest father? *uthpAdhaga brahmapithrOr garIyAn brahmadha*: *pithA* (Between the biological father and the father who gave instructions about brahmam, it is only he, who gave instructions about brahmam, is considered as eminent)
+
+**piRandhapin maRandhilEn** – due to emperumAn’s efforts since time immemorial, I have not forgotten him after I received knowledge about him. Just as it has been said in bhagavadh gIthA 15-15 “*sarvasya chAham hrudhi sannivishtO maththas smruthir gyAnamapOhanancha* l  
+*vEdhaiScha sarvair ahamEva vEdhyO vEdhAnthakruth vEdhavidhEva chAham* ll” (I am sitting in everyone’s heart; it is only through me that memory, knowledge and forgetfulness emerge; only I am known through all the vEdhas; it is only I who grants the benefits as mentioned in vEdhas and it is only I who knows vEdhas), isn’t it through emperumAn that soul gets knowledge? Since the knowledge obtained through emperumAn’s efforts transforms into *bhakthi* (devotion), just as it has been mentioned in thiruvAimozhi, *madhinalam* (knowledge with devotion), there is no scope for forgetting it. Thus, it is firmly established that one would exist only if one becomes interested about emperumAn and that without that interest, he becomes non-existent.
+
+**ninRadhum irundhadhum kidandhadhum en nenjuLE** – after I developed interest towards emperumAn such that I will not forget, he carried out his activities of standing, sitting and reclining, which he was carrying out in those divine abodes, in my heart, as if he had forgotten about those divine abodes.
+
+It appeared that emperumAn was desirous, since time immemorial, to attain AzhwAr. He made AzhwAr, who was non-existent, to exist, creating devotion in AzhwAr which he will not forget, made himself as the target for that devotion and fulfilled his desire. In the previous pAsuram, AzhwAr had said “*sindhaiyuL senRirundhu thIvinaigaL thIrththa*“, implying that emperumAn had entered the minds of his followers and removed only their sins. In this pAsuram, he says “*ninRadhum irundhadhum kidandhadhum en nenjuLE”* emphasising that emperumAn, staying in his mind, enjoyed him in many ways. Through these two pAsurams, it is made clear that AzhwAr mentions the superiority of attaining emperumAn through himself instead of attaining him through other means (devotion).
+
+Next, we will take up the 65^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०६५ निऱ् पदुमोर्
@@ -13089,6 +17235,56 @@ A reading “the sitting in heaven” is also transmitted, explicitly preserving
 Tradition sees a special greatness in Tirumalai comparable in one respect even with Paramapada and the Milk Ocean. The Upaniṣadic expression “beyond the waters, in the midst of the world, on the back of heaven” is traditionally connected with these three loci. Nammāḻvār too joins them: “the ocean, the mountain, and the sky seek [Him] as we do” (Tiruvāymoḻi 2.3.4).
 
 The three titles in the third line correspond respectively to the three locations: “the wondrous One” to Tirumalai, “Ananta-śayana” to the Milk Ocean, and “Primal Being” to the heavenly Vāsudeva. The word *Ananta* especially conveys the great spread of Ādiśeṣa’s form, with many hoods and coils, on which the Lord reclines at ease. In “Primal Being,” *bhūta* is used in the Upaniṣadic sense seen in “of this great Being,” indicating the Supreme who possesses an extraordinary form. “Mādhava,” Lord of Śrī, is common to all three manifestations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Since AzhwAr had not forgotten the benefits which emperumAn showered on him, he engages with emperumAn further. In this pAsuram he says “emperumAn mercifully stood in thiruvEngadam, sat in paramapadham and lay down in thiruppARkadal only during the time when AzhwAr had not developed affection towards emperumAn’s divine feet. Nowadays, is he not doing all these activities, staying in my heart?“
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*or* – unique  
+*veRpagaththu* – in thirumalai (thiruvEngadam)  
+*niRpadhum* – standing mercifully  
+*viN* – in the sky, which is paramapadham  
+*iruppum* – sitting mercifully  
+*nal* – being good  
+*peru* – being dense  
+*thirai* – having waves  
+*kadaluL* – in thiruppARkadal (milky ocean)  
+*kidappadhum* – reclining mercifully  
+*nAn ilAdha munnelAm* – during earlier times, when I was like asath (that which does not exist). Not knowing the proper way (of worshipping emperumAn)  
+*aRpudhan* – being an amazing entity (due to *gyAna*, *Sakthi* (knowledge, power) etc  
+*anandha sayanan* – lying atop ananthan (AdhiSEshan)  
+*AdhibhUdhan*– being the causative factor for the worlds  
+*mAdhavan* – SrIman nArAyaNan  
+*niRpadhum iruppadhum kidappadhum* – carrying out the activities of standing, sitting and reclining (now)  
+*en nenjuLE* – these are in my heart
+
+**Simple TYranslation**
+
+During earlier times, when I was not existing, when I did not know the proper way of worshipping emperumAn, he stood mercifully on thirumalai, sat mercifully in paramapadham and reclined mercifully in thiruppARkadal which is dense, having waves. SrIman nArAyaNan, who is the causative factor for the worlds, nowadays, carries out those amazing activities of standing, sitting and reclining, in my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**niRpadhum or veRpagaththu** – manifesting his divine posture of standing, atop the unmatched thirumalai. The uniqueness of thirumalai is that just as this AzhwAr himself had said in nAnmugan thiruvandhAdhi 47 “*gAnamum vAnaramum vEdum udai vEngadam*“, thirumalai is the divine abode where emperumAn is manifesting his simplicity to the trees, monkeys and hill-tribe people, who are present in thiruvEngadam, without differentiating among them. Isn’t he standing mercifully in thiruvEngadam in order to create an involvement among the trees, the monkeys and the people of the hill-tribes?
+
+**iruppum viN** – for those who have an involvement with his divine feet, emperumAn manifests the divine posture of sitting which he adopts at paramapadham and which he displays to nithyasUris, who have no connection with samsAram (materialistic realm), such that they could enjoy him.
+
+**kidappadhum naRperum thiraikkadaluL** – thiruppARkadal is clear, cool and has waves which gently stroke emperumAn’s divine feet. Just as nammAzhwAr had said in thiruvAimozhi 8-10-8 “*thALum thOLum mudigaLum samanilAdha pala parappi*” (spreading his unmatched, many divine feet, divine shoulders and divine crowns), emperumAn spreads his expansive divine form in thiruppARkadal, which is expansive appropriately, in order to recline mercifully on it. The word *nal* (good) refers to thiruppARkadal having clear and cool water. This could be taken as an adjective either for the ocean or for its waves.
+
+**nAn ilAdha munnelAm** – during the time when I did not know the relationship with emperumAn and appeared to be non-existent, he was carrying out the activities of standing, sitting and reclining, in those abodes. Through the second half of the pAsuram AzhwAr says “I became favourable towards him, his heart was not in those abodes; he carries out those activities in my heart, now. Isn’t he, who shows his affection for me, the one who is complete in all aspects!”
+
+**aRpudhan anandhasayanan AdhibhUdhan mAdhavan**– emperumAn is complete with auspicious qualities of amazing knowledge, power etc. Since he is reclining atop ananthan (AdhiSEshan), he is spoken of as para brahmam (supreme entity) in sleeping posture, just as it has been said in kaushIdhaki upanishath “*amithaujA*: *paryanka*:”. He is the causative factor for the worlds. Apart from being the lord of the two vibhUthis (materialistic and spiritual), isn’t he having the greatness of being the consort of lakshmi too! We could also consider that emperumAn attained all these greatness after attaining AzhwAr.
+
+**niRpadhum iruppadhum kidappadhum en nenjuLE** – just as nammAzhwAr had said in periya thiruvandhAdhi 68 “*kallum kanaikadalum vaigundha vAnAdum pullenRu ozhindhanakol EpAvam*” (Oh how sad! thirumalai, the roaring thiruppARkadal and paramapadham appear to have grown grass, (after emperumAn left these places to enter my mind)), after attaining my heart, emperumAn did not bother about those divine abodes; all his experience of standing, sitting and reclining in those divine abodes took place in my heart. I am the leader of all the lowly persons; after attaining me, he left thirumalai which is the boundary for simplicity and resided in my heart. After he announced to me about the sweetness of his divine feet, he shifted from paramapadham, the abode where he was mercifully sitting and considered my heart as his *bhOgasthAnam* (the place where he was enjoying all the enjoyments). Just as vishNu dharmam 41-30 says “*andhakArE’thithIvrE cha narasimham anusmarEth* l *tharathyakhila dhu*:*kkhAni thApArthO jalaSAyinam* ll” (In pitch darkness, let the chEthana think of narasimha perumAL. When suffering from sorrows, let him think of the supreme entity who is reclining in thiruppARkadal; (by thinking this way), he crosses all hurdles), by manifesting his reclining posture in thiruppARkadal and removing my sorrows in samsAram, he shifted from his abode of thiruppARkadal and reclined in my heart, getting rid of his longingness. AzhwAr says that he could not forget the immense love which emperumAn showed towards him.
+
+Next, we will take up the 66^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -13330,6 +17526,73 @@ Could people have abandoned the Lord because they suppose He lacks tenderness? T
 
 “Thinking of the foot and going to the heaven above.” Those who meditate on the divine feet should recognize the superiority of that heaven over every other fruit and take it as their sole goal rather than seeking lesser rewards. *Kilāta* is from a verbal form meaning ability or capability.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr is wondering that while attaining emperumAn is this simple, while worldly life, which is samsAram, has many evident defects such as insignificant, unstable etc, and while knowing that by attaining emperumAn one need not return to this world but enjoy the great eminence of being in SrI vaikuNtam, for what reason are samsAris not attaining emperumAn?
+
+*inRu sAdhal ninRu sAdhal anRi yArum vaiyagath*(*thu*)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*inRu sAdhal* – dying the moment one is born  
+*ninRu sAdhal* – dying after completing a hundred years  
+*anRi* – apart from these two  
+*yArum* – however great, such as brahmA et al, one may be  
+*vaiyagaththu* – in this world  
+*onRi ninRu* – staying firmly  
+*vAzhdhal* – living  
+*inmai kaNdum* – even after seeing directly that it does not occur  
+*nIsar* – ignorant people  
+*anRu* – on that day (when mahAbali had usurped the world)  
+*pAr* – all the worlds  
+*aLandha* – measured  
+*pAdha pOdhai* – divine feet which are like lotus flower  
+*unni* – meditating upon  
+*senRu senRu* – reaching paramapadham (SrI vaikuNtam) through the path of archis, i.e. light) etc  
+*vAnin mEl* – in paramapadham  
+*dhEvarAy* – matching nithyasUris  
+*irukkilAdha vaNNam* – reason for not being \[like that\]  
+*en kolO* – for what?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Life in this world is such unstable that one may die on the day one is born or die after living for a hundred years. Even for great persons such as brahmA et al, it does not happen that they live here forever. After seeing all these, why are ignorant people not meditating upon the lotus feet of emperumAn who measured the worlds on that day (when mahAbali usurped the lands) and not reaching paramapadham, through the path of archis etc and match nithyasUris who dwell there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**inRu sAdhal** – dying in the womb immediately after the embryo is formed upon the union of a man and woman; alternatively, dying immediately after being born in the world, after knowing about himself / herself. In the former case, how could it life be counted during the stay in womb? Just as it has been said in Apasthamba dharma sUthram 1-1-1-19 “*garbhAshtamEshu brAhmaNamupanayItha*” (for a brAhamaNa boy, upanayanam (wearing of sacred thread) should be conducted in the eighth year from the time that conception takes place in the womb), since longevity is calculated from the time of conception, the time of stay in the womb is also considered as part of life.
+
+**ninRu sAdhal** – dying after completing the longevity of 100 years which has been considered for human beings. Alternatively, this could be considered as the period beginning with kalpam and ending with kalpam for celestial entities such as brahmA et al (kalpam is 4.32 billion years). Has not emperumAn mercifully brought out separately the features of birth and death among people and celestial entities, as said in bhagavath gIthA 2-20? “*na jAyathE mriyathE vA kadhAchith nAyam bhUthvA bhavithA vA na bhUya*: l *ajO nithya*: *SASvathO’yam purANO na hanyathE hanyamAnE SarIrE*: ll” (This AthmA never takes birth nor does it ever die. This entity of soul (which is inside the physical form of brahmA et al) does not originate (at the beginning of kalpam) and does not disappear (at the end of kalpam). AthmA is without birth; it is present forever; even though it has been around for long, it is enjoyable like a new entity; even when the body \[within which it is present\] is killed, it does not die).
+
+**anRi** – even in this state of impermanence, though there are differences between various classes of people, there is none who has remained forever. nammAzhwAr too had said in thiruvAimozhi 4-1-6 “*anRu mudhal inRaRudhiyA vAzhndhArgaL vAzhndhE niRpar enbadhillai*” (it has not happened that from the time of creation of brahmA, people have lived life in much the same way). Has it not been mentioned in SrI vishNu purANam 6-5-52? “*garbhE vileeyathE bhUyO jAyamAnO’sthamEthicha* l *jAthamAthrE cha mriyathE bAlabhAvE’tha yauvanE* ll *madhyamam vA vaya*: *prApthE vArdhakE vA dhruvA mruthi* ll” ((jIvAthmA) perishes while inside the womb; perishes during the time of birth too; perishes during the time of infancy, during childhood and during youthful states; (even otherwise) during middle age or during old age, death is certain),
+
+**Arum** – even jIvans such as brahmA et al who have eminent knowledge and who rule the fourteen worlds
+
+**vaiyagaththu onRi ninRu vAzhdalinmai kaNdum** – even after knowing that there is none who lives in the fourteen worlds, permanently, in the same manner. The term *vaiyagam*, though refers to world, here it refers to the fourteen worlds, comprising earth and the six upper worlds as well as the seven nether worlds. The term *vAzhdhal* would ironically mean “Is his life anything worth to be spoken of?” Alternatively, it could also mean that samsAris would consider this life as something great and is hence referring to it as something significant.
+
+**nIsar** – those without knowledge. They are the people who look up to others for instructing them to know about the life which they are experiencing. This could also be taken to mean that these people have committed such sins that they are unable to give up the worldly pursuits even after knowing through vEdhams and through the instructions of those who follow vEdhams that entities which are derived from prakruthi (primordial matter) are lowly. The term *nIsar* would refer to those who have attained lowly births due to excessive sins committed by them.
+
+**anRu** – on that day when this world had been seized by mahAbali, as a result of which the quality of being the swAmy (lord) for the souls as well as the quality of servitude had been lost on the jIvAthmA.
+
+**pAraLandha pAdha pOdhai** – divine feet which are like lotus and which emperumAn had kept, without seeing any distinction between the eminent and lowly, on the heads of all the chEthanas (those with knowledge) in all the worlds and manifested that all are his possession. The term *pAr* refers to all fourteen worlds. The term *pOdhu* while referring to flower in general, refers to lotus here since they \[divine feet\] are sweet, even if they are rare to attain.
+
+**unni** – thinking deeply about. It signifies that there is no difficulty in attaining emperumAn; merely meditating on him is sufficient. Isn’t meditating upon, easy for everyone, just as it has been said in thiruvAimozhi 9-1-7 ”*siRRa vENdA sindhippE amaiyum*” (there is no need for engaging with difficult activities; having deep faith alone through the mind is sufficient \[to attain emperumAn\])? The text is also written as *onRi* \[instead of *unni*\] – it would then mean engaging firmly. If attaining emperumAn is easy, wouldn’t the benefit accrued due to that also be that great? AzhwAr says that this is not the case.
+
+**vAnin mEl senRu senRu** – going in the path of archis, reaching the land of paramapadham from where one never returns. Through the two terms *senRu senRu*, the path through which one goes and the final destination of paramapadham are indicated. Alternatively, both terms could be considered to refer to the path itself since going in the path is in itself, very sweet and hence the term is repeated to emphasise this.
+
+**dhEvarAy irukkilAdha vaNNam … enkolO** – what is the reason for not attaining the eminence of being on a par with nithyasUris? The term *dhEvar* refers to nithyasUris who are without any fatigue. Matching nithyasUris would mean that they will be without any shortcoming in their knowledge and would match them through their divine form and enjoying brahmam (supreme entity).
+
+**enkolO** – what is the reason for this? (1) Is it because there is an antidote for the deficiencies seen prominently in samsAram? (2) Is there any shortcoming in the great happiness derived from attaining emperumAn as mentioned in SAsthrams? (3) Is there any deficiency to the simplicity of emperumAn who has been attained? (4) Is there any difficulty in attaining him? (5) Is there any lowliness in the paths for attaining him? Since the pAsuram says *inRu sAdhal…..vAzhdalinmai kaNdum* the first mentioned option is not the reason. Since the pAsuram says *dhEvarAy irukkilAdha* the second option is also ruled out. Since the pAsuram says *anRu pAraLandha pAdha pOdhai* the third reason is also eliminated. The fourth option is also incorrect due to the usage of the term *unni*. Similarly, due to the usage of the term *senRu senRu*, the fifth option is also eliminated. AzhwAr says that he has not seen any reason other than the sin due to which one engages with *mUlaprakruthi* (primordial matter) which is an achEthana entity (without knowledge) and its effect such as *dhEham* (physical form) etc as well as the sin due to which one does not engage with emperumAn, for ending up with this great loss.
+
+Next, we will take up the 67^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०६७ चण्डमण्डलत्तिनूडु शॆन्ऱुवीडु
@@ -13504,6 +17767,67 @@ Some connect “seeing” with the “bliss”: “seeing and experiencing that 
 What must you do for it? Hear the teaching. Hear with devotion about Him, the beauty of His divine body, and the majesty of His deeds. That very hearing and experience is true food; other food is ultimately futile. Without it the karma you have accumulated will not leave you and sorrow will not cease. Therefore listen to the instruction and live.
 
 This is an especially remarkable pāsuram, compressing in a wondrous way the whole range of essential meanings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr felt saddened, looking at the ignorance of samsAris in not realising the benefits that they had. Thinking that “If they get a taste in this (involvement with emperumAn) they should not miss these benefits”, AzhwAr starts instructing the samsAris over seven pAsurams, starting with this. In this pAsuram he says “Oh those who intend to get the indestructible experience of *brahmAnubhavam* (enjoyment with emperumAn) by reaching through the path of archis (light)! Make sure that you attain emperumAn who is both the means for attaining him and the goal for enjoying him, get rid of your hurdles and uplift yourselves”
+
+*saNdamaNadalaththin Udu senRu vIdu peRRu mEl*  
+*kaNdu vIdilAdha kAdhal inbanALum eydhuvIr*  
+*puNdarIga pAdha puNya kIrththi num sevi maduth*(*thu*)  
+*uNdu num uRuvinaith thuyaruL nIngi uymminO*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*saNdamaNdalaththin* – through the solar galaxy which is difficult to attain  
+*Udu senRu* – going amidst it  
+*vIdu peRRu* – attaining paramapadham  
+*mEl* – one which comes after that  
+*vIdilAdha* – being without any break  
+*kAdhal inbam* – the joy of carrying out service through devotion  
+*kaNdu* – seeing that  
+*nALum eydhuvIr* – Oh those who think constantly of attaining (that)  
+*puNdarIga pAdha* – having divine feet which are like lotus flower  
+*puNya kIrththi* – in the fame of means  
+*num* – your  
+*sevi* – ears  
+*maduththu* – engaging them  
+*uNdu* – enjoying (that)  
+*num* – created by you  
+*uRu* – that which remains with you (until you experience it)  
+*vinaiththuyaruL* – from the sorrow, which is the result of sins  
+*nIngi* – getting rid  
+*uymminO* – uplift yourselves
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh those who are constantly meditating upon reaching paramapadham by going through the solar galaxy, which is difficult to attain and who are thinking of carrying out eternal service through devotion, which results from reaching paramapadham! Uplift yourselves by engaging your ears with the fame of means represented by the divine feet \[of emperumAn\], which are like lotus flower, enjoy it and get rid of the sorrow, which is the result of the sins which remain with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**saNdamaNdalaththin Udu senRu** – going through the path of solar galaxy which is difficult to attain. Just as it has been said in periya thirumadal 16 “*mannum kadum kadhirOn maNdalaththin nannaduvuL*” (right at the central region of sun whose rays are permanent and fiery), going through the path of solar galaxy which is difficult to attain for those who do not have desire in mOksham (SrI vaikuNtam). Just as princes of a kingdom have the freedom to roam all over the kingdom without any hurdle merely because they were born in the clan, those who have connection with bhagavAn too would go through the path \[of solar galaxy\] without any hurdle.
+
+**vIdu peRRu** – attaining paramapadham.
+
+**mEl vIdilAdha kAdhal inbam – kaNdu – nALum eydhuvIr** – the result of attaining emperumAn like this is to carry out service to emperumAn, which is indestructible, which is without any break and which is in line with the svarUpam (basic nature) of the AthmA. This service is the result of the desire arising out of enjoying emperumAn. Oh those who have seen all these and who desire to carry out this service to emperumAn until the AthmA exists {in other words permanently, since AthmA is indestructible).
+
+**puNdarIga pAdha puNya kIrththi** – the divine feet of emperumAn are sweet like the fresh lotus flower. These divine feet have the fame of purifying the jIvAthmA and are the means for attaining mOksham. Several examples have been quoted from ithihAsams (epics) to substantiate that this is well known in SAsthrams. SrI rAmAyaNam uththara kANdam 82-9 says “*pAvanas sarvalOkAnAm thvamEva raghunandhana*” (Oh raghunandhana (SrI rAma)! You are the one who purifies all the worlds); mahAbhAratham vanaparvam 88-27 says “*pavithrANAm hi gOvindha*: *pavithram paramuchayathE* l *puNyAnAmapi puNyO’sau mangaLAnAncha mangaLam* ll” (Among all the sacred entities, gOvindhan (emperumAn) is said to be the most sacred entity; among the virtuous entities, he is the most virtuous; among the auspicious entities, he is the most auspicious). SrI rAmAyaNam yudhdha kANdam 120-15 says “*lOkAnAm thvam parO dharmO vishvaksEnaS chathurbhuja*: l *SArngadhanvA hrushIkESa*: *purusha*: *purushOththama*: ll” (You are the most righteous, among all the worlds; you have the army which spreads everywhere; you are together with four shoulders; you are the controller of the bow, SArngam; you are one controlling all the senses; you are praised as purusha and purushOththama). mahAbhAratham vana parvam 71-123 says “*yE cha vEdha vidhO viprA yE chAdhyAthma vidhO janA*: l *thE vidhanthi mahAthmAnam krishNam dharmam sanAthanam*  ll” (brAhmaNas who know vEdhams and the elders who know the nature of AthmA know that krishNa symbolises the ancient righteousness).
+
+**num sevi maduththu** – you have been such that even in your dreams you had not had any connection with bhagavAn; making your ears to listen to the instructions of an AchAryan. In order for emperumAn to take you under his wings, making you to listen to your AchAryan’s instructions is important.
+
+**uNdu** – enjoying the auspicious qualities of emperumAn, which have been sweet from the time that one started to think and which do not expect anything else to be a means to attain him.
+
+**num uRuvinaith thuyaruL nIngi uymminO** – sins are ones which you have created yourselves. Just as it has been said in brahmavaivartham prakruthi 26-90 “*avaSyamanubhOkthavyam krutham karma SubhASubham* l *nAbhuktham kshIyathE karma kalpakOti Sathairapi* ll”  
+(The results of deeds, both virtuous and sinful, which have been carried out by a person, have to be compulsorily experienced; unless experienced, karmas will not get destroyed, even after the lapse of a hundred crore kalpams \[a kalpam is 4.32 billion years\]) sorrows result from the collection of sins which are unavoidable. You, who are carrying out your lives under these sorrows, should get rid of such sorrows and attain the comfort of carrying out service to emperumAn. Just as it has been said in thiruvAimozhi 1-1-1 “*thozhudhezhu*“, you should uplift yourselves by bowing down to that emperumAn, carrying out service to him.
+
+Next, we will take up the 68^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -13698,6 +18022,81 @@ If instead one divides results according to the kind of renunciatory disposition
 “There is no means of true salvation.” Merely attaining one of those fruits must not be mistaken for being saved. When one later falls from it and returns to saṃsāra, it becomes evident that the means previously performed were not means to genuine salvation.
 
 “If you wish to be saved.” The form is contracted from “if you desire to be saved.” “The excellent Māl”: here *Māl* directly denotes the Lord and is the object of the verb “praise.” Some explain “praising” as the means and “living” as the result. More contextually, praising the Lord alone—abandoning other deities—is itself the true life; no lesser fruit deserves to be called life.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+samsAris (dwellers in materialistic realm) have one of the three qualities of sathvam (noble), rajas (passion) and thamas (ignorance) in excess over the other two. Since they \[normally\] have rajas and thamas in excess, they attain the corresponding deities and obtain the benefits given by them. AzhwAr stops them, in this pAsuram, saying “Think of getting liberated from samsAram, attain parama purushan \[emperumAn, the supreme entity\] who is the greatest among all those who have noble qualities and uplift yourselves”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*muththiRaththu* – of three types (distinguished by sathva, rajas and thamas qualities)  
+*vANiyaththu* – among the benefits  
+*iraNdil* – among the two benefits which are appropriate with rajas and thamas qualities  
+*onRum* – you people, who have taste in it  
+*nIsargaL* – those who are lowly  
+*adhil ittu* – giving up that benefit at the end of that karma  
+*iRandhu* – giving up that physical form which was used for enjoying  
+*pOndhu* – taking birth in earth (as mentioned in panchAgni Vidhya, in SAsthram)  
+*maththarAy* – enjoying commodities obtained from primordial matter, thinking that body is AthmA  
+*mayanguginRadhu* – getting bewildered, being ignorant of the nature of Athma and paramAthmA  
+(Hence)  
+*eththiRaththum* – by any means  
+*uyvadhOr upAyamillai* – there is no means for uplifting in any other way  
+*uyguRil* – if you wish to uplift yourselves  
+*thoththiRuththa* – strung densely  
+*thaN* – being cool  
+*thuzhAy* – having divine thuLasi  
+*nal* – having auspicious qualities such as simplicity etc  
+*mAlai* – one who is superior to everyone else  
+*vAzhththi* – praying to him  
+*vAzhminO* – be blissful, free from all burdens
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Lowly people who have an involvement with rajas and thamas qualities among the three qualities of sathva, rajas and thamas, enjoy the benefits derived from these two qualities, and lose themselves in the materials obtained from *prAkrutham* (primordial matter) due to their bewilderment that physical form is AthmA and everything should be done to satisfy the physical form. At the end of their lives, they leave behind the benefits, leave the physical forms and through the path of *panchAgni vidhyA*, re-enter samsAram due to their ignorance. They do not have any means to uplift themselves. If you wish to uplift yourselves, worship emperumAn who is simplicity personified and who wears the densely strung garland of thuLasi and be blissful, leaving aside all your burdens.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**muththiRaththu vANiyaththu** – among the three types of benefits obtained after praying from deities, based on the dominant quality among sAthvika, rAjasa and thAmasa. *thiRam* – classification; *vANiyam* refers to benefit, based on higher benefit obtained with lower efforts as in commercial activities. vEdhas and SAsthras identify the deity which a person has to worship appropriate to his quality, the method in which he has to worship and the benefit that he attains through this worship. Examples of such statements are:
+
+manu smruthi 3-76  
+“*agnau prAsthAhuthi*: *samyagAdhithyam upathishtathE* l  
+*AdhithyAjjAyathE vrushtir vruthtErannam thatha*: *prajA*: ll”  
+(Ahuthi (offering) which has been thrown into fire by one who conducts the ritual, reaches Adhithya (sun); from that sun, rain forms; from that rain food and from that food, progeny are formed).
+
+bhagavath gIthA 9-26  
+“*pathram pushpam palam thOyam yO mE bhakthyA prayachchathi* l  
+*thadhaham bhakthyupahrutham aSnAmi prayathAthmana*: ll”  
+(I partake of a leaf or flower or fruit or water which has been offered with devotion by a devotee (as if it is rare to get one)).
+
+bhagavath gIthA 2-45 says “*thraiguNya vishayA vEdhA nisthraiguNyO bhavArjuna*” (Oh arjuna! vEdhas were created for people who have one of three qualities of sathva, rajas and thamas, in excess; let you be one without sathva guNa which is admixed with rajas and thamas guNas) \[in other words, let you have only sathva guNa, without any trace of rajas and thamas\]
+
+**iraNdil onRum nIsargaL** – lowly entities who, instead of being with sathva guNam and worshipping sarvESvaran (supreme entity) who is worshipped by such people, reaping the benefit of attaining mOksham (SrI vaikuNtam), are with the other two qualities of rajas and thamas, worshipping deities who have such rajas and thamas guNas and reaching lowly benefits such as worlds inhabited by celestial entities such as yakshas and demons or even lower benefits such as worlds inhabited by spoofs, corpses and ghosts. *nIsar* – those who nurture living in samsAram.
+
+**maththarAy mayanguginRadhu ittadhil iRandhu pOndhu** – in order to attain the respective presiding deity et al for rAjasa and thAmasa qualities and coming out of the benefits granted, which their deeds had been giving them. The word *ittadhil* has to be changed as *adhil ittu* to get the meaning – giving up that benefit.
+
+**iRandhu** – at the end of the period for which they had been provided physical forms in order to enjoy the pleasures in the respective deity’s lands.
+
+**pOndhu** – descending at the end of the stipulated periods of enjoyment, from worlds such as svargam etc where they had gone to enjoy pleasures, and reaching ethereal layer, cloud, crops etc through *panchAgni vidhyai*, ultimately reaching a woman’s womb. They take birth again, on earth, just as it has been said in bhagavath gIthA 9-21 “*thE tham bhukthvA svargalOkam viSAlam kshINE puNyE marthyalOkam viSanthi* l *Evam thrayIdharmam anuprapannA*: *gathAgatham kAmakAmA labhanthE* ll” (They (jIvAthmAs) after enjoying in the expansive svarga lOkam (heaven), upon exhausting their reserve of virtues (which had been the reason for their enjoyment), re-enter the land of people \[earth\]. Thus, those who have desire in deeds which grant them their pleasures, follow the first part of vEdhams \[which deals with carrying out deeds, unlike the second part which deals with emperumAn and how to attain him\] and attain benefits which come their way, again and again).
+
+**maththarAy** – since they think that the physical form itself is AthmA, they carry out activities which will nurture the physical form \[and not the AthmA\], attain their pleasures, and feel proud about it.
+
+**mayanguginRadhu** – since they do not understand AthmA and ISvaran (emperumAn), aren’t they always in a state of stupor? The opinion here is that the jIvAthmAs do not realise that their physical forms, when they enter worlds of enjoyment such as svargam etc, have a limited life only and that they have to return to earth, once they exhaust their bank of virtues and enter the womb of a lady once again. It is because they do not think about the hardships which they endure in order to come back here repeatedly that they involve with the worldly pursuits in every life cycle and remain in a state of bewilderment as well as pride.
+
+**eththiRaththum uyvadhOr ubAyamillai** – hence, there is no means to get liberated from samsAram, through one’s own efforts or through attaining other deities or through attaining emperumAn for getting aiSvaryam (wealth).
+
+**uyguRil** – if you wish to get liberated from samsAram and attain mOksham
+
+**thoththiRuththa thaN thuzhAy nanmAlai vAzhththi vAzhminO** – emperumAn is decorated with densely strung, cool thuLasi garland which points out firmly that he is the lord of all. Attain such emperumAn who has the auspicious qualities of *sauSeelyam* (simplicity), *saulabhyam* (easy to approach), *vAthsalyam* (motherly forbearance) etc and uplift yourselves. Just as it has been said in thiruvAimozhi 6-10-10 and other such references “*nigaril pugazhAy ulagam mUnRudaiyAy ennai ALwAnE nigaril amarargaL munikkaNangaL virumbum thiruvEngadaththAnE*” (Oh one who has unparalleled fame! Oh one who is the lord of all chEthana and achEthana entities! Oh one who has made even this lowly person as your servitor! Oh one who is desired by nithyasUris who are engaged with your auspicious qualities or who are involved with carrying out servitude to you! Through these statements, emperumAn’s auspicious qualities of vAthsalyam, swAmithvam, sauseelyam, saulabhyam are described, respectively), praise the divine qualities of emperumAn and until the AthmA exists \[which is forever\], enjoy the eminent bliss of carrying out kainkaryam in paramapadham and uplift yourselves. Isn’t paramAthmA alone the one who is capable of granting bliss to jIvAthmA, just as it has been said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (is it not true that only paramAthmA makes jIvAthmA blissful?)
+
+Next, we will take up the 69^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -13924,6 +18323,36 @@ What is the reason? None of those deities is the primal source. They themselves 
 
 Some explain “our Primal One” as “the One who is the cause of us.” Why speak of the cause of the entire universe as though He were especially our cause? The relish is: “His creating us has borne fruit, for we have become seekers of liberation and turned to Him; the creation of those who do not become *mumukṣus* seems, from this loving perspective, to have gone fruitless.”
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**kANilum uruppolAr** – *kANilum* – since they are deities with excessive thamO guNam, they are not appropriate to be looked at. Hasn’t SAsthra too said that celestial entities such as rudhra et al, who have taken birth due to their karmas, are unfit to be worshipped by sAthvika entities? Two references have been quoted in the vyAkyAnam to buttress this: paushkara samhithai 36-257 “*skandha rudhra mahEndhrAdhyA: prathishidhdhAsthu pUjanE* l  
+*gyAthvaivam bhakthisAngkaryam na kuryAdhEvamEva hi* ll” (deities such as skandhan, rudhran, indhran et al have been proscribed (by wise people) from matters relating to worship; knowing this, let one not carry out devotion in this matter). SrI vishNu purANam 6-7-77 “*anyEthu purushavyAgra chEthasO yE vyapASrayA*: l *aSudhdhAsthE samasthAScha dhEvAdhyA*: *karmayOnaya*: ll” (Oh leader of people! Since celestial entities such as brahmA, rudhra et al, who are fit to be meditated upon through the mind, are born out of their karma (deeds), they are impure only). bruhadhAraNyaka upanishath 6-5-6 says “*AthmA vA arE dhrashtavya*: *SrOththavya: manthavyO*: *nidhidhyAsithavya*:” (AthmA (here the word AthmA refers to paramAthmA, the supreme being) is apt to be heard, to be thought of and to be meditated upon; it is apt to be seen). Unlike paramAthmA, these deities are not appropriate to be seen, as determined by upanishath.
+
+**uruppolAr** – even though they are not apt to be seen, since they have excess of rajas and thamas guNas, even if they are seen, since their physical forms carry garland of skulls and bones, third eye, ash from burning bodies etc, their forms will be grotesque. Unlike the lotus like eyes of emperumAn which reflect the mercy in his divine mind, the physical forms of these entities will not attract beholders. Just as it has been mentioned in yajur vEdham 6-2 “*rudhrO vai krUra*:” (rudhra is cruel), the cruelty in their minds is reflected in their physical forms too.
+
+**sevikkinAdha kIrththiyAr** – apart from being unfit to be seen, they are also without fame which is worth listening to, as brought out by the quote seen earlier from bruhadhAraNyaka upanishath 6-5-6. Even if one desires to listen to them out of affection for them, one would only hear statements which would make the ears to feel ashamed to hear, such as “he severed the head of his father brahmA; as a result of this, he roamed around in the three worlds, begging for alms \[to rid himself of his sin\]; he killed dhakshan, his father-in-law; he caused harm to the wives of sages”. These statements are not sweet such as “He brought back to life the dead son of sage sAndhIpani; he redeemed the sons of a vaidhikan from paramapadham, a place from which no one could come back to earth; he gave eminent benefits and protected those who had surrendered to him irrespective of whether they were monsters, demons, animals such as elephants et al”.
+
+**pENilum** – these deities are not appropriate to be attained; the narrative of siRUththoNdar nAyanAr \[one among 63 nAyanmArs, who are extolled by Saivaites) is evidence for this. Sivan, in the garb of *kApAlikan* (one belonging to a sect of worshippers of Sivan) came to the house of siRuththoNdar and told him and his wife that they should serve him their son, cooked. siRuththoNdar, accepting the order of the kApAlikan, asked his wife to cook their son. His wife wanted to keep the head of her child and hence cooked the remaining parts of the child, leaving aside the head. When the food was served, the kApAlikan said that something was missing and asked that part too to be included. She then cut the head too and cooked it, for him. This narrative has been included by sEkkizhAr in his periya purANam (which includes the narratives of all the sixty-three nAyanmArs). Thus, these deities are not fit enough to be attained. However, due to your affection for them, even if you wish to attain them, tolerating their physical forms which are grotesque and their ill-fame which will be harsh on the ears, it will not be similar to attaining emperumAn who does not expect anything from his devotees just as it has been said in bhagavath gIthA 9-26 which says “*pathram pushpam phalam thOyam yO mE bhakthyA prayachchathi* l *thadhaham bhakthyupahrutham aSnAmi prayathAthmana*: ll” (I partake of a leaf or flower or fruit or water which has been offered with devotion by a devotee (as if it is rare to get one)) and as said in bhagavath gIthA 9-2 “*rAjavidhyA rAjaguhyam pavithram idham uththamam* \| *prathyakshAvagamam dharmyam susukam karthum avyayam* ll” (Among sciences and secrets, this \[knowledge about emperumAn\] is the most eminent; among those which nullify sins, this is the most superior; it manifests me directly; it is the means for attaining me; it is easy to practise; (even after giving the benefit) it does not get destroyed).
+
+**varam thara midukkilAdha dhEvarai** – if they are intent on harming someone, they will have the power to destroy the world itself; they do not have the ability to grant the great benefit of mOksham. emperumAn, on the other hand, grants mOksham (SrI vaikuNtam) even to an apparition such as ghaNtAkarNan or a bird such as jatAyu. He praises those who come to him seeking something from him as magnanimous persons, as said in bhagavath gIthA 7-18 “*udhArA*: *sarva EvaithE gyAnI thvAthmaiva mE matham*” (These people are magnanimous; those who are with knowledge are like my AthmA (they sustain me); this is my opinion). emperumAn is praised as one who gives four *purushArthams* (ultimate benefits) with his four hands, just as it has been said in vishNu dharmam 43-47 “*dhEvEndhras thribhuvanam arthamEka pingas* *sarvarthim thribhuvanakAncha kArthavIrya*: l *vaidhEha*: *paramapadham prasAdhya vishNum* *samprApthas sakalapalapradhO hi vishNu*: ll” (Praying to vishNu, dhEvEndhran obtained the three worlds; kubEran obtained opulence; kArthavIryan obtained fame spanning the three worlds and king janaka attained paramapadham. Isn’t vishNu bhagavAn one who magnanimously gives everything to those who seek from him!). However, these deities do not have such greatness. When sage mArkaNdEya told Sivan “By your granting me the boon that I would remain at the age of sixteen forever, suffering in this samsAram has become a permanent feature for me; you must grant me mOksham such that I could get liberated from this samsAram”, Sivan told him “I do not have the ability to grant you mOksham; however, I will show you the way to attain it” and showed him emperumAn.
+
+**ANam enRu adaindhu** – thus, even though these deities are not fit to be attained, people attain them since they are bewildered. *ANam* refers to protection. They are not like paramAthmA (emperumAn) who had said that he does not give up those who attain him, just as it has been said in SrI rAmAyaNam yudhdha kANdam 18-3 “*mithrabhAvEna samprAptham na thyajEyam kathanchana* l *dhOshO yadhyapi thasya syAth sathAmEthadhagarhitham* ll” (I will not ever abandon this vibhIshaNa who has come to me with the pathos of a friend; even if he has faults, let them be – it is not proper on the part of a good person to abuse if he \[visbhIshaNan\] were accepted). They are not capable of telling a suffering samsAri “Do not grieve” just as emperumAn had said in bhagavath gIthA 18-66 “*sarvadharmAn parithyajya mAmEkam SaraNam vraja* l *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha*: ll” (Giving up all righteous paths (which are considered as means), along with their impressions, attain me alone as the means; I will liberate you from all your sins; do not grieve). This is because deities such as Sivan have excess of thamO guNam (quality of ignorance and laziness) in them.
+
+**vAzhum AdhargAL** – Oh ignorant people who consider attaining such lowly deities as prosperity! The term *Adhar* refers to blind people as well as to ignorant people. They are not the people who have attained emperumAn and got rid of their fear just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 60-20 “*gajam vA vIkshya simham vA vyAgram vApi varAnana* l  
+*nAhArayathi santhrAsam bAhU rAmasya samSrithA* ll (Since sIthAp pirAtti was under the shoulder of SrI rAma, she did not fear elephant or lion or tiger; her face blossomed looking at them), or as in SrI rAmAyaNam sundhara kANdam 34-31 “*bAhuchchAyAm avashtabdhO yasya lOkO mahAthmana*:” (that mahAthmA (great entity) under whose shoulder the entire world takes shelter) or as in thaiththirIya upanishath Anandhavalli 6 “*yadhA hyEvaisha EthasminnadhruSyE’nAthmyE’nirukthE’nilayanE’bhayam prathishtAm vindhathE* l *atha sO’bhayagathO bhavathi* l\|” (That time when one attains, through devotion, this paramAthmA who cannot be seen, who does not have a (primordial) physical form, who cannot be described through words (that he is a celestial or human entity), who does not have a prop for himself, in order to get rid of fear from samsAram, one becomes fearless about samsAram).
+
+**em Adhi pAL pENi** – being affectionate towards one who is the cause for us. What is the reason for calling one who is the causative factor for the whole world as being the cause for us? The reason for sarvESvaran to create the worlds is with a desire to creating *mumukshus* (those who are desirous of being liberated and reaching SrI vaikuNtam). Since it is only through entities such as himself \[reference here is to AzhwAr\] that one could say that emperumAn’s effort in creating the world has fructified, AzhwAr says mercifully that “emperumAn is the cause for us”.
+
+**num piRappu enum piNakku aRukkakiRRirE** – are you capable of severing on your own, this bush called as birth in samsAram, which cannot be severed by anyone?
+
+**piNakku aRukka** – *piNakku* – shrub or bush. The reason for calling birth as bush is due to the fact that for one who has got entangled in it, it is impossible to come out; it is difficult to live inside it; it is difficult to find out the start and end for it.
+
+Next, we will take up the 70^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०७० कुन्दमोडु शूलम्
@@ -14087,6 +18516,59 @@ The full extent of the distress suffered by those gods may not even be completel
 “Equipped/arrayed” can qualify both the gods and Bāṇa’s arms: Bāṇa came against the Lord of the five weapons with a thousand weapon-bearing hands, leaving not one hand idle. “Scattering through the sky and entering home” may be divided as “spreading through the sky, entering the interior,” or taken together as “reaching their heavenly homes.”
 
 If one reads “he came after they had fled and hidden,” that itself shows that even Bāṇa had learned their weakness. In “that turmoil that came,” the second element is the verb “came” and “day” goes with it. If the phrase is divided instead as “that, that turmoil,” one must mentally supply “which occurred on that day.” The turmoil includes all stages: Rudra and the others being humiliated and fleeing, then returning in fear after offending the Lord, taking Kṛṣṇa Himself as refuge, and thereby escaping danger.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+When some people asked “Could we say about those deities as ‘*varam thara midukkilAdha dhEvar*’? Haven’t many people attained deities such as rudhran and been granted their desires?” AzhwAr responds in this pAsuram saying “Those celestial entities who were nearby knew how bANAsuran suffered after going to rudhran for help and how rudhran suffered when he tried to protect him”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kundhamOdu* – along with the weapon called as savaLam \[lance\]  
+*sUlam* – trident  
+*vELgaL* – many types of spears  
+*thOmarangaL* – many types of thOmarams (a type of dart)  
+*thaNdu* – mace  
+*vAL* – sword, all these  
+*bandhamAna dhEvargaL* – celestial entities who had them as protective gears  
+*parandhu* – scattering in the four directions  
+*vAnagam* – their abodes located in the ethereal layer  
+*uRa* – after they attained  
+*vandha* – one who came to wage a battle  
+*vANan* – bANAsuran’s  
+*iRainjgyURu* – thousand  
+*thOLgaLai* – hands  
+\|*thuNiththa nAL* – when destroyed  
+*andhavandha Agulam* – the sorrows (suffered by rudhran)  
+*amararE* – the deities (who ran along)  
+*aRIvar* – would know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Celestial entities, holding lances, spears, tridents, many types of darts, maces, swords as protective weapons, ran in different directions towards their abodes in the ethereal layers. bANAsuran, who came to wage a battle \[with krishNa\], had his thousand hands destroyed. The celestial entities, who ran from the battlefield, knew the sorrows suffered by rudhran \[in the battle\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kundhamOdu sUlam vElgaL thOmarangaL thaNdu vAL bandhamAna dhEvargaL** – celestial entities who came with different weapons such as lance etc, to rudhra to help him, as his friends. *kundham* – a weapon, also known as *savaLam* (lance); *thOmaram* – a type of spear which is thrown (at the enemy); *thaNdu* – mace; *bandham –* friends, relatives. Alternatively, bandham could also be considered as hurdle, since when they were running away from the battlefield in fear, these weapons became hurdles for their running; hence they had to throw them away and run for their lives. Though krishNa had said in bhagavath gIthA 4-8 “*parithrANAya sAdhUnAm vinASAya cha dhushkruthAm* l *dharmasamsthApanArthAya sambhavAmi yugE yugE* ll”  
+(I incarnate myself in every epoch in order to protect good people, to destroy wicked people and to establish righteousness as laid down in vEdhas), instead of looking at krishNa as one who came to destroy monsters and demons who are their enemies and to give them back their prosperity, the celestial entities looked at him as those monsters and demons and took to weapons to oppose him. Thus, these celestial entities are depicted as treacherous entities. Instead of merely saying that celestial entities came with weapons, by describing the different types of weapons that they brought with them, AzhwAr is saying with anger that these entities were trying to harm emperumAn who was trying to help them all along.
+
+**parandhu vAnagamuRa** – unable to stand up to kaNNan in the battlefield, these celestial entities, instead of running in the same direction, ran helter-skelter in various directions towards their abode.
+
+**vandha vANan** – even after seeing that the celestial entities were running, after discarding their weapons, and after seeing that rudhran, who is his lord, was in tears after losing out to kaNNan, bANAsuran came to the battlefield with pride in the strength of his thousand shoulders.
+
+**IrainjgyURu thOLgaLaith thuNiththa nAL** – on that day when emperumAn severed five hundred shoulders on each side, with his divine disc. emperumAn destroyed the power of shoulders which bANAsuran thought that he had; he made the celestial entities, who came with various weapons, to throw their weapons away and run away from the battle field; he made rudhran, who was the leader of all these entities, to become incapacitated.
+
+**andha andha Agulam** – rudhran lost in the battle in such a way that his matted hair got dishevelled, with the flowers decorating his hair, such as *konRai* (Indian laburnum), *thumbai* (white dead nettle, worn by soldiers in battlefield) falling off, and he was in sorrow. After seeing that he was helpless in facing up to emperumAn, rudhran became tearful and prayed to him in order to get his mercy. Has it not been said in harivamsam 125-8? “*pAravaSyam samAyAtha*: *Suli jrumbhitha thEjasA* l *pAnchajanyasya ghOshENa SArngavishpUrjithEna cha* ll” (Sivan, who is wielding a trident, swooned and fell unconscious, after hearing the trumpeting sound of emperumAn’s conch, SrI pAnchajanyam, and the sound of emperumAn’s bow, SrI SArngam) and in SrI vishNu purANam 5-33-41? “*krishNa krishNa mahAbAhO jAnE thvAm purushOththamam* l *parESam paramAthmAnam anAdhinidhanam param* ll” (Oh krishNa, with huge hands! I know that you alone are the best among all souls, the head of celestial entities, you are the supreme being, the one without a beginning and an end and superior to all)
+
+**amararE aRivarE** – celestial entities who ran in fear, for the two types of sorrows are the witness; do I have to state further?
+
+Next, we will take up the 71^(st) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -14258,6 +18740,62 @@ The expressions "the shaven-headed one" and "the ash-smeared one" refer to Śiva
 Some explain "seeing and becoming ashamed" simply as: Kṛṣṇa felt ashamed that He had considered such weak opponents worth fighting. The *Viṣṇu Purāṇa*, however, says in substance: "When Madhudviṣ was about to release His discus for Bāṇa's destruction, the naked Daitya-vidyā Koṭarī appeared before Hari. Seeing her before Him, Hari closed His eyes and released Sudarśana toward Bāṇa in order to cut down the forest of his arms." Because this places Koṭarī's appearance before the cutting of the arms, it may seem difficult to connect "seeing and becoming ashamed" with what happened afterward.
 
 The *Bhāgavata* too narrates that Koṭarī stood without clothing in order to preserve Bāṇāsura's life, that she was Bāṇa's mother, and that when Kṛṣṇa turned His face away upon seeing her, Bāṇa escaped. A tutelary deity can indeed be spoken of as a mother. Elsewhere, in the sixth skandha, Bāṇa's mother is said to bear the name Aśanā; that tradition too can be considered in interpreting "seeing and becoming ashamed." Both Purāṇas further relate that, after the arms had been cut, Maheśvara himself came and pleaded, and because of that Kṛṣṇa showed mercy to Bāṇa. The point is that, however hostile a person may have been, our wondrous Lord's aim is finally to subdue him, remove his hostility, and protect him. *Vekuṇṭu* means "having become angry."
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “rudhran had vowed that he would protect his devotee bANAsuran from kaNNan, and had taken the help of his sons as well as other deities such as kALi, agni et al. However, since he was not able to protect bANAsuran from kaNNan, rudhran left him at the mercy of kaNNan and ran away from the battlefield. kaNNan felt ashamed that rudhran could let go of someone who had taken refuge under him, took pity on bANAsuran and did not kill him. Thus, one could see clearly that kaNNan is merciful and rudhran is not a protector. Does anyone need to explain this?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vaNdu* – beetles  
+*ulAvu* – (continuously) roaming around  
+*kOdhai* – one who has garland  
+*mAdhar kAraNaththinAl* – for the sake of his daughter, ushai  
+*veguNdu* – getting angry  
+*iNda* – one who came close-by  
+*vANan* – bANAsuran’s  
+*IrainjgyURu thOLgaLai* – thousand shoulders  
+*thuNiththa nAL* – the day he severed  
+*muNdan nIRan* – rudhran, who has tonsured head and body smeared with ash  
+*makkaL* – sons such as skandha et al  
+*veppu* – deity for diseases such as fever  
+*mOdi* – kALi  
+*angi* – deity for fire, all these people  
+*Odida* – as they ran away \[from the battlefield\]  
+*kaNdu* – looking at that  
+*nANi* – feeling ashamed  
+*vANanukku* – towards bANAsuran  
+*iranginAn* – one who took pity  
+*em AyanE* – \[he\] is only our krishNan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For the sake of his daughter, ushai, around whose garland, beetles were roaming continuously, bANAsuran, with anger, waged a battle with krishNa. When that bANAsuran neared krishNan in the battlefield, krishNan severed the thousand shoulders of bANAsuran. rudhran \[who had come to help and protect his devotee bANAsuran\], with a tonsured head and ash smeared over his body, along with his sons skandha et al, the deity of diseases such as fever, kALi and agni, the deity of fire, ran away from the battlefield, leaving bANAsuran at the mercy of krishNa. Looking at this, krishNa, taking pity on bANAsuran since he felt ashamed at the action of rudhran, let go of bANAsuran with his life.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vaNdulAvu kOdhai mAdhar kAraNaththinAl** – for the sake of ushai who had decorated herself with a garland around which beetles were roaming continuously. With the usage of the phrase *vaNdulAvu kOdhai mAdhar* (lady around whose garland beetles were roaming), it is implied that ushai was expectantly awaiting the arrival of anirudhdha, who she had seen in her dream and who was identified by her friend chithralEkai and who was going to bring him to her and that with that expectation, ushai was constantly decorating herself with garland made from freshly blossomed flowers.
+
+**veguNdu iNda vANan** – bANAsuran, who, without realising that the one whom he was opposing was the lord of all, went head over heels in engaging in a battle with him.  The term *veguNdu* would refer to anger born out of displeasure. *iNdal* – to go nearby. Just as it has been mentioned in vihagEndhra samhithai 22 as well as in SaraNAgathi gadhyam “*pitharam mAtharam dhArAn puthrAn bandhUn sakIn gurUn* l *rathnAni dhanadhAnyAni kshEthrANi cha gruhANi cha* ll *sarvadharmAmScha santhyajya sarvakAmAmScha sAksharAn* ll *lOkavikrAntha charaNau SaraNam thE’vrajam vibhO* ll” (Oh bhagavAn! Leaving aside father, mother, wife, children, relatives, friends, teachers, gems, wealth and foodgrains, fields, houses, all the means \[to attain you\] and all the benefits including *kaivalyam \[*where the AthmA enjoys itself\], along with any taste in these, I take refuge under your divine feet which had mercifully measured the worlds), bhagavAn, who is the natural relative, is one who has to be attained leaving aside those with whom we have relationship through blood. Did not bANAsuran develop enmity towards that bhagavAn, due to his wickedness? When his daughter, ushai, married anirudhdha through the method of *gAndharva vivAham* (a marriage in which a man and a woman get married without the consent of their parents), instead of feeling happy that he has become related to kaNNan, he became angry due to his pride and ego of having a thousand hands.
+
+**IrainjgyURu thOLgaLaith thuNiththa nAL** – since the reason for his waging the battle was the strength emanating from his thousand shoulders, kaNNan severed his thousand shoulders. On the day when this happened …
+
+**muNdan nIRan makkaL veppu mOdi angi Odidak kaNdu nANi** – rudhran, who had given refuge to bANan and who was bANan’s leader, saying that he will protect him, left him at the mercy of kaNNan and ran away from the battlefield, along with his sons and others.
+
+**muNdan nIRan** – rudhran, who had tonsured his head and who had applied ash all over his body. From this, it is clear that he was practising means in order to attain kaNNan \[emperumAn\]. rudhran, who normally has a matted hair, also has a tonsured head. Both these forms indicate that he practises a means towards attaining emperumAn. The opinion here is that without realising that he is under the control of kaNNan and that the entity with whom he had engaged in battle was his lord, rudhran came with a tonsured head and ash-smeared body.
+
+**makkaL veppu mOdi angi Odidak kaNdu nANi** – rudhran ran away from the battlefield along with his sons such as skandha, who is the head of the army of celestials, the deity for diseases such as fever, kALi and agni who is the leader of forty-nine types of fires. The term mOdi refers to *pidAri* (a village goddess); or it could refer to different forms of kALi. Seeing this, kaNNan felt ashamed. He felt ashamed because he had to fight against people who, instead of protecting one who had taken refuge under them, either by defeating the enemy or getting killed in the battle, ran away from the battle in fear. Alternatively, just as it has been said in the saying “*ArthO vA yadhivA dhruptha*: *parEshAm SaraNAgatha*: l *ari*: *prANAn parithyajya rakshithavya*: *kruthAthmanA* ll” (whether out of fear or without fear, if a person surrenders to an enemy, that person should be protected even if one were to give up his life), instead of protecting the person who had surrendered to one even if one were to give his life, how could he run away from the battlefield, leaving the person who had taken refuge, at the mercy of the enemy? Thus, kaNNan would have felt ashamed due to this reason too.
+
+**vANanukku iranginAn emmAyanE** – thus, bANan should have been protected \[by rudhran\] since he had surrendered to rudhran. \[Since he had been left alone in the battle\] considering his precarious situation, taking mercy on him, our leader, kaNNan, who had been born in the clan of cowherd people, left only two shoulders of bANan and protected him. Thus, it is seen that some deities, even if they come forward to protect someone, will not render help during times of danger while sarvESvaran (emperumAn), even when he is angry, will protect and be a friend at the time of need. Just as it has been said in SrI rAmAyaNam sundhara kANdam 38-35 “*sa tham nipathitham bhUmau SaraNya*: *SaraNAgatham* l *vadhArhamapi kAkuthstha*: *krupayA paryapAlayath* ll” (SrI rAmapirAn, who is apt to be surrendered to, through his mercy, protected him \[kAkAsuran\] who had fallen to the ground, though he was fit to be killed, since he surrendered to SrI rAma), isn’t emperumAn one who protected even the great sinner, kAkAsuran?
+
+Next, we will take up the 72^(nd) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -14446,6 +18984,66 @@ In connection with "the four-faced one who dwells on the lotus," one may remembe
 
 The expression "Vedic scripture" is used in order to exclude Śaiva Āgamas that conflict with the Veda. The final line may also be construed: "What the Veda thus teaches is truth. If *maṟṟu*, something contrary to this, is *uraikkil*, stated as an alternative meaning, it is *illai*, not true."
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Some people asked AzhwAr “We see in this world that some people take refuge under Sivan since he grants mOksham. In SaivAgamam (principles governing temple worship for followers of Siva) and in thAmasa purANams \[treatises which praise thAmasic deities\], he is called as the supreme entity. When such is the case, how is it correct to say in the previous pAsuram that he is incapable of granting mOksham?” AzhwAr responds saying “vEdhas have the greatness of not having been written by any person and of having permanence. It does not have the deficiencies such as ignorance, confusion, bewilderment etc seen in Agamams which have been written by people. Since these vEdhas have classified Sivan as a jIvAthmA, just as people lie about having seen an apparition in banyan tree, this \[saying that Sivan grants mOksham\] is also a lie. Deceitful words as written in saivAgamam are also lies only”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pOdhu* – the flower lotus  
+*il* – having it as the place of birth  
+*mangai* – periya pirAttiyAr, who is youthful forever  
+*bUdhalam kizhaththi* – bhUmip pirAtti who is the representative deity for worlds such as earth  
+*dhEvi* – are consorts (for sarvESvaran, the lord of all)  
+*anRiyum* – further  
+*pOdhu* – in the divine navel, which is like a lotus flower  
+*thangu* – residing permanently  
+*nAnmugan* – brahmA, who has four faces  
+*magan* – (his) son  
+*solil* – if spoken of (based on statements from vEdhas)  
+*mAdhu thangu kURan* – one who has given half of his body to pArvathi  
+*ERadhu Urdhi* – Sivan, who has bull as his vehicle  
+*avan magan* – is the son of that brahmA  
+*enRu* – like this  
+*vEdha nUl* – SAsthram (sacred text) such as vEdham  
+*OdhuginRadhE* – only that meaning which is conveyed  
+*uNmai* – is the truth  
+*maRRu* – contrary to it  
+*uraikkil* – (using Agama rules) if one tries to say  
+*alladhu* – that, which is contrary to vEdham  
+*illai* – is a lie
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI dhEvi, who was born in a lotus flower and who is young always, and bhUmi dhEvi, who is regarded as the deity for all the worlds, are consorts of sarvESvaran. Further, brahmA, who resides in the divine navel which looks like a lotus flower, is sarvESvaran’s son. If one were to speak, based on the meanings conveyed in vEdhas, Sivan, who has bull as his vehicle and who has given half of his body to his consort, pArvathi, is the son of that brahmA. This is the truth, as conveyed by SAsthram such as vEdhas. If one tries to say anything contrary to this, it is a lie.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pOdhil mangai bUdhalak kizhaththi dhEvi** – periya pirAtti (SrI dhEvi) who was born in a lotus flower and SrI bhUmip pirAtti are the consorts of paramAthmA (supreme soul, emperumAn. This is widely known throughout, just as it has been mentioned in SlOkam 2-5 of purusha sUktham which is the essence of all vEdhams “*hrIScha thE lakshmIScha pathnyau*” (Oh supreme entity! SrI dhEvi and bhUmi dhEvi are your consorts). Has it not been mentioned in the 4^(th) SlOkam of SrI sUktham “*padhmE sthithAm padhma varNAm thvAmi iha upahvayE Sriyam*” (I beseech you, SrI dhEvi, residing on a lotus flower and having the complexion of a lotus) that periya pirAttiyAr resides on a lotus flower?
+
+**anRiyum** – that he is the consort of periya pirAtti who has all the opulence, is alone sufficient to state that he is superior to everyone else and that he is apt to be attained by everyone. Is there any greater eminence than this, truly?
+
+**anRiyum** – apart from this, other features of emperumAn’s greatness and lowliness of other celestial entities have been shown in vEdhams.
+
+**pOdhu thangu nAnmugan magan** – brahmA, who is also referred to as *kamalAsanan* (one who has lotus as his seat) since he was born in the lotus-like navel of the supreme entity, is his son. *vEdhavAkyams* (phrases from vEdhams) such as mahAbhAratham Santhi parvam 47-56 “*ajasya nAbhAvadhyEkamarpitham yasminnidham viSvam bhuvanamadhiSritham*” (in the divine navel of parama purushan who is without a birth, a flower blossomed; all these worlds sustain through that flower) and yajur vEdham nrusimhathApinI “*sa prajApathirEka*: *pushkaraparNE samabhavath*” (That brahmA, who is eminent, manifested from the petals of lotus flower) also say this.
+
+**avan magan solil mAdhu thangu kURan ERadhUrdhi** – even though there are *vEdhavAkyams* such as “*Eka Eva rudhrO na dhvIthiyAya thasthau*” (Only Siva was present; there was no second entity) and  thaiththirIya upanishath nArAyaNavalli 16 “*sarvO hyEsha rudhra*:” (all these \[entities\] are only rudhra) and even though he is praised as the supreme entity in SaivAgamam etc, when looking at several *vEdhavAkyams* such as in sAmavEdham “*brahmaNa*: *puthrAya* *jyEshtAya*” (for rudhran who is the eldest son of brahmA), it is clear that he is the son of brahmA. Since he has been mentioned as “*mAdhu thangu kURan*” (ardhanAri or half-man, half-woman), unlike sanaka et al who were created by brahmA through his mind, rudhra was born through the union with a woman and he is together with a woman. Since he is the first to be born through union with a woman, it is clear that he is a jIvan (soul like all the others). SrI vishNu purANam 1-7-12 says “*bhrukutIkutilAthdhasya lalAtAth krOdhadhIpithAth* l *samuthpannas thadhA rudhrO madhyAhnArkasamaprabha*: ll *ardhanArInaravapu*: *prasaNdO’thiSarIravAn* ll” (From the curved forehead of brahmA which was aglow with the fire of anger, rudhra came out with the splendour of sun at noon, having a form composed of half man and half woman, with huge anger and a fat form) while describing the creation of brahmA, confirming that rudhra was created as an *ardhanArI* (half-woman).
+
+The reason for stating *ERadhUrdhi* is to convey rudhran’s pride in having bull as his vehicle as opposed to garuda \[emperumAn’s vehicle} who is described by vEdha as *vEdhamayan* (he is full of vEdha).
+
+**enRu vEdha nUl OdhuginRadhu uNmai** – the sayings of vEdham, which is authentic SAsthram, that SrIdhEvi and bhUdhEvi are emperumAn’s consorts, that brahmA is his son and that rudhran is brahmA’s son are all true.
+
+**alladhu illai maRRu uraikkilE** – if an interpretation is given by Agamams or thAmasa purANams, which is contrary to what has been said in vEdham, it can only be a lie. Hasn’t it been said in mahAbhAratham Anu parvam 43-35? “*yaththathpadhmamabhUth pUrvam thathra brahmA vyajAyatha* l *brAhmaNaSchApi sambhUtha*: *Siva ithyavadhAryathAm* ll *SivAth skandhas sambhabhUva Ethath Srushti chathushtayam* ll” (From the lotus (emanating from the divine navel of bhagavAn) which was formed earlier, brahmA was born; it is to be known that Sivan was born from brahmA; from Sivan, skandhan was born; These are the (initially formed) four creations)
+
+Next, we will take up the 73^(rd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०७३ मरम् पॊदच्चरन्तुरन्दु
@@ -14596,6 +19194,71 @@ Even those who possess immeasurable sovereignty and yogic power cannot obtain th
 "Ruler of the upper world." Even while Rāma's complete human self-conception was outwardly operative, He forgot it, as it were, under the force of limitless affection and said to the bird Jaṭāyu, "With My permission, go to the unsurpassed worlds" (*mayā tvaṃ samanujñāto gaccha lokān anuttamān*), thus granting him the supreme abode. Consider what sovereignty belongs to the One who could do this.
 
 "Even if he rules heaven." Do not look at the greatness of worldly or celestial sovereignty and imagine that the supreme abode too must lie in the hands of those who possess it. "By any means." Nor, seeing someone capable of hearing, reflection, and meditation, should one imagine that mokṣa can be attained independently of Bhagavān's favor. "To anyone." Nor should one adopt the mistaken idea of equality among the Trimūrti and suppose that Brahmā and Rudra do not require Viṣṇu's grace. All these possibilities are excluded.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, it was mentioned that “Only emperumAn is apt to be attained. Since brahmA and Sivan are badhdha jIvas (souls bonded in samsAram) they are not apt to be attained”. In this pAsuram, AzhwAr says that the consort of mahAlakshmi \[emperumAn\], in order to shower his mercy on samsAris, incarnated as a human being and that he is capable of granting mOksham (liberation) to brahmA, Sivan et al. Through this, AzhwAr mercifully brings out the difference between emperumAn, who is the lord of all celestial entities, and the other deities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*munnornAL* – in an earlier thrEthA yugam \[an epoch which follows *krutha* *yugam* (1st epoch, lasting about 1.26 million years\]  
+*maram* – seven ebony trees  
+*podha* – to be pierced  
+*saram* – arrow  
+*thurandhu* – shot  
+*vAli* – vAli \[the monkey king\]  
+*vIzha* – to fall down  
+*uram* – his chest  
+*podha* – to pierce  
+*saram* – arrow  
+*thurandha* – one who shot  
+*umbar Ali* – as the lord of celestial entities  
+*empirAn* – son of emperor dhaSarathan, and our lord, his  
+*varam* – distinguished  
+*kuRippil* – in the divine mind  
+*vaiththavarkkalAdhu* – other than those who have been kept  
+*vAnam ALilum* – even if one were to rule brahma lOkam (world) etc  
+*yArkkum* – for anyone  
+*nirambu* – without any deficiency  
+*nIdu* – permanent  
+*bhOgam* – the comfort of servitude  
+*eththiRaththum* – by any means  
+*illaiyE* – is not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn incarnated as the son of emperor dhaSarathan, during one of the thrEthA yugams. He pierced seven ebony trees with his arrow. He brought down vAli, by piercing his chest, with his arrow. Entities, other than those who he keeps in his distinguished divine mind, do not have any possibility of carrying out servitude, which is without any deficiency and which is permanent, even if they were to rule brahmalOkam etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maram podhach charam thurandhu** – shooting an arrow to pierce seven ebony trees in order to create confidence in sugrIva maharAja. Through this it is ascertained that emperumAn has the quality to remove any lingering doubt that one may have regarding his capability to protect.
+
+**vAli vIzha munnor nAL uram podhach charam thurandha** – vAli had the strength to tie down rAvaNa to his tail and go all over the worlds. In one of the thrEthA yugams which had passed, emperumAn shot an arrow which pierced vALi’s chest and brought him down. There is a *svApadhESam* (inner meaning) given for this action of creating confidence in sugrIva and killing vAli – for those who are favourable towards emperumAn \[they accept that he is the supreme entity and that he is the means for attaining him\] and who do not have any quality which is unfavourable towards him, emperumAn gives them the desire to enjoy him. He removes all the hurdles such as ignorance, karma (effect of past deeds), past impressions, taste, connection with *prakruthi* (primordial matter) etc which come in the way of their enjoying him.
+
+In the previous pAsuram, AzhwAr had said that other deities such as brahmA et al are *varam tharamidukkilAdha dhEvar* (incapable of giving mOksham). In this pAsuram, he shows that emperumAn is the exact opposite of those deities.
+
+**umbarALi** – The term *umbar* would refer to *nithyasUris* who are permanent dwellers in the *nithyavibhUthi* (permanent or spiritual realm). Through this, it is implied that emperumAn, who takes such nithyasUris, who have no ignorance, under his wings as his servitors, also helps such lowly monkeys. Alternatively, it could also be considered that nithyasUris are those who realise the simplicity of emperumAn who removes the doubts in the minds of those regarding his ability to protect, by removing their enemies.
+
+**empirAn** – through this act of protecting sugrIva, he won me \[AzhwAr\] over. Alternatively, the term *umbar* could be taken as referring to celestial entities such as brahmA et al. Then, the meaning for *umbarALi empirAn* could be taken as – through the act of protecting sugrIva, emperumAn is one who has won over both the celestial entities, who desire other benefits, and us \[entities such as AzhwAr\] who do not desire other benefits, without any distinction The verse *uram podhach charam thurandha empirAn* could be taken to imply that the help rendered by emperumAn to sugrIvan is the help rendered by him to AzhwAr.
+
+**varam kuRippil vaiththavarkku alAdhu** – apart from those who have been given a place in the distinguished, divine mind of chakravarthith thirumagan (SrI rAma, emperumAn).
+
+**varam kuRippu** – distinction for the mind is to consider only good biding for others.
+
+**vAnamALilum** – even if they are distinguished with their supreme knowledge and rule over the worlds below and above the earth, such as brahmA et al.
+
+**niramba nIdu bhOgam** – the experience which is without any shortcoming and which is permanent. In other words, the *bhagavadh anubhavam* (experiencing emperumAn) which occurs in mOksham due to *paramabhakthi* (ability to sustain oneself in the presence of emperumAn and giving up life in his absence), which is complete, which is vivid and which is permanent.
+
+**eththiRaththum yArkkum illaiyE** – it is not that it is not present in brahmA et al who desire other benefits. Even for the most eminent entities who do not desire any benefit other than emperumAn, it will not occur without emperumAn’s mercy. It will not occur without his mercy whether one observes other means such as *karma, gyAna, bhakthi yOgams* (paths of deeds, knowledge and devotion, respectively) or one considers emperumAn who is readily available, as the means to attain him. Irrespective of whether one considers him as the benefit despite having supreme knowledge, and consider him as both the means and the ultimate goal or one considers him as the means and benefit since one does not have any knowledge, for everyone, his mercy alone is the means for attaining mOksham. The collective meaning of this pAsuram is that even for brahmA, Sivan et al who are in eminent positions, without the mercy of the son of dhaSarathan, there is no means for attaining the permanent mOksham.
+
+Next, we will take up the 74^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -14783,6 +19446,58 @@ If we pray, He will indeed comply. He will put aside all His majesty, come forth
 "Being uprooted." The root of sin is its residual impression (*vāsanā*). All sins depart together with their vāsanās. Formerly they clung to us as though determined never to let go; now, even if we wanted them to remain, they cannot. See the greatness of service performed without seeking a separate reward. "It is their nature." If acts such as worship of Bhagavān naturally remove our sins even before we ask, then for one who embraces service itself as the goal, without desiring any other result, it is only natural that the service remove the sins obstructing that service. It is likewise natural for the sins themselves to leave. The cessation of the Lord's punitive intention and the arising of His gracious intention are not two independent things; the presence of the latter itself entails the former.
 
 Another explanation takes "knowledge and wealth" here not as worldly goods but as knowledge of Bhagavān and devotion to Bhagavān. For one who has made *bhara-nyāsa* at the Lord's feet, knowledge and devotion arise; and by merely uttering His sacred name, all sins obstructing attainment of Him disappear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+If the mercy of emperumAn, who is apt to be attained, is the means for getting mOksham (SrI vaikuNtam), what should the person, who desires mOksham, do, in order to get emperumAn’s mercy? AzhwAr says that worshipping at the divine feet of SrI vAmanan and reciting the divine names which describe the simplicity of emperumAn will bring the ultimate goal \[SrI vaikuNtam\] to this person.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAmanan* – emperumAn who incarnated as vAmanan, his  
+*adiyiNai* – both the divine feet  
+*aRindhaRindhu* – knowing that they are the means and the ultimate goal  
+*vaNanginAl* – if one worships (them)  
+*seRindhu* – strong  
+*ezhundha* – happened  
+*gyAnamOdu* – with true knowledge (about AthmA, soul)  
+*selvamum* – wealth of devotion  
+*siRandhidum* – will come in abundance  
+*maRindhu* – spread out  
+*ezhiundha* – being with agitation  
+*theL* – being clear  
+*thirai uL* – in kshIrAbdhi (milky ocean) which has waves  
+*mannu* – (residing) permanently  
+*mAlai* – one who is affectionate  
+*vAzhththinAl* – if one were to recite through the mouth  
+*thIvinaiga*L – sins (which are tied to Athma svarUpam)  
+*paRindhu ezhundhu* – getting out (from that)  
+*paRRaRudhal* – and getting destroyed, with their impressions  
+*pAnmaiyE* – is natural only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If one worships the two divine feet of emperumAn who incarnated as vAmanan, knowing that they are the means \[to attain him\] and the ultimate goal \[to enjoy after attaining him\], one would get strong, true knowledge about AthmA as well as the wealth of devotion, in abundance. If one recites the divine names of emperumAn who is permanently residing in the milky ocean, which is clear, spread out and has waves, all the sins which are attached to the Athma svarUpam will get destroyed, naturally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**aRindhaRindhu vAmanan adiyiNai vaNanginAl** – if one were to firmly believe that the divine feet of vAmanan, who came in the form of an alms-seeker in order to get back his possession, are the means and end goal and submit the responsibility accordingly. The reason behind saying *aRindhu* twice is to show that one should fall at the divine feet of emperumAn after knowing that only his divine feet are the means to attain him and that they are also the benefit to be enjoyed after attaining him. Alternatively, it could also be construed as “By hearing through SAsthram (sacred texts) and knowing from AchAryan’s instructions”. Another interpretation is: since the divine feet of vAmanan were kept on the heads of everyone, without seeing the distinction between the eminent and lowly, the divine feet are those of an entity who is simplicity personified. This phrase is an explanation for the term “*anRu pAraLandha pAdha pOdhu*” which we had seen in the 66^(th) pAsuram.
+
+**seRindhezhundha gyAnamOdu selvamum siRandhidum** – the term “*seRindha gyAnam*” refers to the true knowledge about AthmA who is inside the physical form of an entity. The term “*ezhundha gyAnam*” refers to the fact that this knowledge will take the person till the stage where he sees the AthmA directly. True knowledge is knowing that this AthmA is subservient only to emperumAn and to none else. Since knowledge about other entities outside is superficial knowledge, it cannot be considered to be true knowledge. Through the term “*selvam*“, the devotion that one would get through this knowledge is indicated. Did not poygai AzhwAr too mercifully say in his mudhal thiruvandhAdhi 43 “*dhanamAya thanE kaikUdum*” (knowledge and devotion which are the wealth for a SrIvaishNava will come on their own) emphasising that for a SrIvaishNava, devotion is wealth? Since kainkaryam (carrying out servitude to emperumAn) results from this devotion, this will be an auxiliary for bhagavath kainkaryam (service rendered to emperumAn). Since the term “*sIrappu*” refers to abundance, the term *“sIrandhidum*” indicates that the knowledge and devotion will be attained in full. Reference to knowledge and devotion here would also be symbolic of the kainkaryam which results from these two as well as to elimination of hurdles such as sins which is required for the fruition of knowledge and devotion.
+
+**maRindhezhundha theNdiraiyuL mannu mAlai vAzhththinAl** – AzhwAr says that even those, who do not have the maturity to firmly believe that emperumAn alone is the means and the end-benefit, could attain the same benefit by reciting the divine names of emperumAn, without expecting any benefit. By reciting the divine names of the affectionate entity who is permanently residing in the divine milky ocean which has clear waves which rise in all four directions. The term “*maRidhal”* refers to being spread out everywhere. In order to clear the doubt “Would one get the benefit by merely reciting the divine names?” AzhwAr refers to emperumAn as *mAl* – one who is affectionate.
+
+**paRindhu ezhundhu thIvinaigaL paRRu aRudhal** – emperumAn will ensure that pApa and puNya (sinful and virtuous deeds), which are bonded inseparably to AthmA since time immemorial, and which are hurdles in attaining him, will be removed and destroyed without leaving any trace of their impressions on the AthmA,
+
+**pAnmaiyE** – since these deeds are incidental to Athma svarUpam \[basic nature of AthmA\], their leaving the AthmA could only be termed as natural. Just as we had seen earlier in the 18-66^(th) SlOkam from bhagavath gIthA “*sarva pApEbhyO mOkshayishyAmi*” (I will relieve you from all your sins), if all these sins, which are incidental to the Athma, leave the AthmA, due to the natural characteristic of *SEshathvam* (AthmA being totally subservient to emperumAn), *kainkaryam* (service to emperumAn) will occur on its own. Just as in the first half reference to gyAnam and bhakthi (knowledge and devotion) were indicative of elimination of hurdles, in the second half, elimination of hurdles is indicative of that knowledge and devotion and the resultant servitude.
+
+Next, we will take up the 75^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -14989,6 +19704,61 @@ One cannot object, "Then why does He not also bestow full bhakti immediately in 
 
 Some construe the text as "the red-eyed Māl who is the God of gods." Others take "even if they are gods of gods, [they must seek] our red-eyed Māl." *Umpar umpar umpar āy* is also explained as being endowed successively with *parabhakti*, *parajñāna*, and *paramabhakti*. One should consider whether the "seeing" spoken of here is vision in this life or vision in the supreme abode. Vision in the supreme abode belongs to prapannas too; this is clear even in the older commentaries. The remaining details may be examined in the same way.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “Either through surrendering to emperumAn, considering him as the means and end-goal or through reciting his divine names, treating that \[the recitation\] itself as the end benefit, one can get rid of the hurdles which prevent his mercy from reaching him / her and one can easily attain emperumAn”. Starting from this pAsuram, for seven pAsurams, he mercifully says “If one were to attain him through his / her efforts, it will be very difficult”. In this pAsuram, he says that starting with *karma yOgam* (path of deeds) until *parama bhakthi* (ability to sustain oneself only in the presence of emperumAn), it is difficult to attain emperumAn through one’s efforts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*onRi ninRu* – engaging the mind  
+*nal thavam seydhu* – carrying out good penance, without expecting any benefit  
+*Uzhi Uzhi thORellAm* – for many kalpams (a long duration of time)  
+*ninRu ninRu* – gradually  
+*avan guNangaL* – the qualities (of emperumAn who is most pious)  
+*uLLi* – meditating upon  
+*uLLam thUyarAy* – having a pure heart  
+*senRu senRu* – reaching in an orderly way till the status of meditation  
+*umbar umbar umbarAy anRi* – other than reaching the states of *parabhakthi* (knowing about emperumAn), *paragyAnam* (seeing emperumAn) and *paramabhakthi* (living only if together with emperumAn, perishing otherwise)  
+*dhEvadhEvar* – as the controller of nithyasUris (permanent dwellers of SrI vaikuNtam)  
+*engaL* – our (those who have surrendered to emperumAn)  
+*sengaNmAlai* – affectionate one with eyes which are like a reddish lotus  
+*yAvar kANa vallar* – who is capable of seeing
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Other than engaging the mind, meditating for a long time on the auspicious qualities of emperumAn, and carrying out penance without expecting any benefit, with a pure heart, reaching in an orderly way the states of *parabhakthi* (having knowledge about emperumAn), *paragyAnam* (seeing emperumAn) and *parama bhakthi* (living only in the presence of emperumAn or perishing in his absence), it is not possible to attain emperumAn. Who is capable of seeing that emperumAn, who is the controller of nithyasUris, who is affectionate towards his followers, who has eyes which are like reddish lotus and to whom we have surrendered?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**onRi ninRu** – Just as arjuna had said, as in bhagavath gIthA SlOkam 6-34 “*chanchalam hi mana*: *krishNa pramAthi balavadh dhrudam* l *thasyA’ham nigraham manyE vAyOriva sudhushkaram* ll” (Oh krishNa! Mind is unstable, bewildering, strong (towards worldly matters) and wavering. I think that it is difficult to be controlled just as it is difficult to control the flow of wind), since mind is deeply engaged with worldly matters such as *Sabdham* (sound, form etc), it is difficult to retrieve it saying “Only emperumAn is apt to be attained” and engaging with emperumAn with that mind.
+
+**nal thavam seydhu** – the word *thapas* (penance) here is symbolic of deeds such as *yagyam* (rituals), *dhAnam* (bestowing to the needy) etc just as it has been said in bhruhadhAraNyaka upanishath 6-4-22 “*thamEtham vEdhAnuvachanEna brAhmaNA vividhishanthi yagyEna dhAnEna thapasA’nASakEna* l” (wise men who are knowledgeable about emperumAn, desire to know about emperumAn through reciting *vEdhas* (sacred texts), *yagyam* (rituals), *dhAnam* (donating alms), *thapas* (penance (which does not expect any benefit in the result)); bhagavath gIthA SlOkam 18-5 “*yagyO dhAnam thapa*: *karma na thyAjyam kAryamEva thath* l *yagyO dhAnam thapa*: *karma bhAvanAni manIshiNAm* ll” (Deeds such as rituals, donation, penance are not apt to be given up; they are to be necessarily carried out. (This is because such deeds purify a person)). The word *naRRavam* refers to the karmayOgam (path of deed) which is carried out after giving up the thoughts that “This is my deed, the benefit for this deed belongs to me and this deed is carried out by me”, keeping in the forefront true knowledge about jIvAthmA and paramAthmA.
+
+**Uzhi Uzhi thORelAm** – just as it takes a long time for dirt to destroy a new dress, it would take a long time for removing the sins which act as hurdles in practising *bhakthi yOgam* (path of devotion) through karmas (deeds). This is buttressed by lagvathri smruthi SlOkam “*janmAnthara sahasrEshu thapOgyAna samAdhibhi*: l *narANAm kshINa pApAnAm krishNE bhakthi*: *prajAyathE* ll” (After observing karma yOgam and gyAna yOgam during tens of thousands of births, (for those who have overcome hurdles which are inimical to the starting of bhakthi yOgam) devotion towards krishNa will happen)
+
+**ninRu ninRu avan guNangaL uLLi** – meditating on the auspicious qualities of emperumAn who is the most pious and who destroys the sins of those who meditate on him, gradually.
+
+**ninRu ninRu** – while describing the seven means towards engaging with devotion through firm meditation, brahmanandhi vAkyam says “*thallabhdhi*: *vivEka-vimOha-abhyAsa-kriyA-kalyANa-anavasAdha-anudhdharshEbhya*” (devotion through stable meditation occurs through 1) *vivEkam* (cleanliness in body resulting from eating proper food), 2) *vimOham* (detachment), 3) *abhyAsam* (frequent meditation), 4) *kriya*i (carrying out karmas, deeds), 5) *kalyANa* (qualities of AthmA), 6) *anavasAdham* (without mental fatigue) and 7) *anudhdharsham* (without excessive mental happiness)). Through these seven steps and through continuous meditation, one should meditate on the auspicious qualities of AthmA.
+
+**uLLam thUyarAy** – through karma yOgam mentioned earlier and through meditating on the auspicious qualities of emperumAn, getting a purified mind just as it has been said in vyAsa smruthi “*manasAthu viSudhdhEna*” (only through a pure mind could (emperumAn) be known) and as said in SrI bhAshyam “*manasA grAhya*:” (paramAthmA is known through (pure) mind).
+
+**senRu senRu** – gradually reaching till the stage of meditating on emperumAn without any break, just as it has been mentioned in chAndhOgya upanishath 7-26 2 “*AhAra Sudhdhau sathva Sudhdhi*: *sathva Sudhdhau dhruvA smruthi*: l *smruthi lambhE sarvagranthInAm vipramOksha*: ll” (by taking pure \[ordained\] food, mind gets purified; once mind becomes pure, firm thought about *AthmadhyAna* (meditating on emperumAn) stage is reached; once that happens, all the knots such as *avidhya* (ignorance) etc get loosened) and just as it has been said in bruhadhAraNyaka upanishath 6-5-6 “*AthmA vA arE dhrashtavya*: *SrOthavya: manthavyO*: *nidhidhyAsithavya*:” (AthmA (here the word AthmA refers to paramAthmA, the supreme being) is apt to be heard, to be thought of and to be meditated upon; it is apt to be seen).
+
+**dhEvadhEvarumbarumbarumbarAyanRi** – unless one reaches gradually the stages of *parabhakthi* (acquiring knowledge about emperumAn), *paragyAnam* (seeing emperumAn) and *parama bhakthi* (sustaining oneself only in the presence of emperumAn and perishing in his absence), which have been mercifully showered on nithyasUris by their swAmy (emperumAn)
+
+**engaL sengaN mAlai** – one who has reddish lotus eyes, who is affectionate towards us who have surrendered to him, by treating him as our means. The term *engaL* could be considered as referring to the other AzhwArs or it could be considered as referring to people like kaNikaNNan who have taken refuge under him, and who have taken the path of surrendering to emperumAn. Since he has used the term *sengaNmAl*, just as it has been said in jithanthE SlOkam 1-1 “*jithanthE puNdarIkAksha namasthE viSvabhAvana* l *namasthE’sthu hrushIkESa mahApurusha pUrvaja*: ll” (Oh one who has eyes which are like reddish lotus! (This Athma entity) has been won over by you; (this) is not mine; Oh one who created the worlds! Oh one who controls all the sensory perceptions! Oh one who is magnanimous! Let this (Athma entity) remain only for you and not for me), it is indicated here that emperumAn, starting with developing an interest in him and ending with *parama bhakthi*, creates involvement in them \[AzhwAr and others\], through his distinguished mercy.
+
+**yAvar kANa vallarE** – who could see him, just as we, who had nothing with us, had seen him only through his mercy? One should add the previous lines and get the meaning – other than gradually reaching the stage of *parama bhakthi* which is the stage of nithyasUris, a stage which they had been granted by emperumAn, who could see our *sengaNmAl* (affectionate entity with eyes which are like reddish lotus), who is the lord of nithyasUris? Thus, it is indicated here that it is difficult to see emperumAn by observing means such as karma yOgam and that even if one were to attain him through that means, it would not equal the state reached by AzhwAr et al who had seen him through emperumAn’s causeless mercy.
+
+Next, we will take up the 76^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०७६ पुन् पुलवऴियडैत्तु
@@ -15160,6 +19930,64 @@ The compounds containing *pulam* may be divided as *pulam vaḻi*, where *pulam*
 "In the bones." *Eṉpu* means bone. *Il* can mean the place in which it is found, hence the body. Why say "the abode of bones" rather than simply "body"? To imply that the body has become so dried through discipline that almost nothing remains but the bones. *Neñcu* is the heart; *uḷ* is the internal organ, the mind.
 
 "In love." The meditation born from the repeated inward recollection spoken of previously must grow until it takes the form of love. "The Bearer of the discus." Everything may indeed become possible through the grace of the divine discus, the presiding deity of the mind; nevertheless, on the path here under discussion, time and strenuous effort are unavoidable. Thus the pāsuram establishes that direct vision of the Lord in this world is not obtained without great exertion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+If one were to start with karma yOgam (path of deeds) initially, in order to carry out the deeds, lot of materials will have to be earned. During the process of earning as well as during activities such as war, *yAgam* (carrying out rituals) etc, blemish of hurting others will result. Due to this reason, instead of starting with karma yOgam which requires acting through the five senses, some people may decide to start with *gyAna yOgam* (the path of knowledge) which entails controlling the senses from acting on their own. AzhwAr says in this pAsuram that even for those people who start with gyAna yOgam, it is difficult to see emperumAn.
+
+*pun pula vazhi adaiththu arakku ilachch*i*nai seydhu*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pul* – being very lowly  
+*pulan vazhi* – the path for senses to reach worldly pursuits such as Sabdham (sound) etc  
+*adaiththu* – blocking it  
+*arakku ilachchinai seydhu* – sealing it (that path) with shellac such that even their scent cannot follow  
+*nal pula vazhi* – senses in the apt *bhagavath vishayam* (matters related to emperumAn)  
+*thiRandhu* – opening that path  
+*gyAnam* – knowledge  
+*nal sudar* – the good light  
+*koLeei* – lighting it  
+*enbil eLgi* – with the physical form, made of bones, wilting  
+*nenju urugi* – with the heart melting  
+*uL* – inside  
+*kanindhu* – maturing  
+*ezhundhadhu* – rising in the form of *parama bhakthi* (deep devotion)  
+*Or* – unique  
+*anbil anRi* – without that devotion  
+*AzhiyAnai* – one who is standing, holding the disc (for our sake)  
+*yAvar kANa vallar* – who is capable of seeing?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+One should block the lowly path of senses in reaching worldly pursuits such as Sabdham etc and seal it with shellac such that even their scent cannot follow. Then, one should open the path for senses to reach to the apt bhagavath vishayam to light the flame of knowledge. With the body wilting and the heart melting, maturing inside, paramabhakthi will rise. Without that unique devotion, who is capable of seeing emperumAn, who is standing, holding the disc?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**punpula vazhi adaiththu** – blocking the way of senses from engaging with lowly worldly pursuits such as Sabdham (sound) etc. Lowliness of matters such as Sabdham comes from their not having great sweetness; even the sweetness that they have is meagre, not long lasting and creating hatred towards *bhagavath vishayam* (matters relating to emperumAn) which is apt for our basic nature. Blocking their path refers to turning the senses away from them and taking them towards ‘*prathyAhAram*’ \[withdrawal or retreat\] as mentioned in *ashtAnga yOgam* \[a method for practising meditation\].
+
+**arakku ilachchanai seydhu** – repeatedly recalling the lowliness of worldly pursuits such as Sabdham etc and ensuring that even their scent will not follow one. Just as shellac is applied on the lock of a house to ensure that thieves et al do not enter, ensuring that even the scent of worldly pursuits will not enter. Just as manu smruthi 2-215 says “*mAthrA svasrA dhuhithrA vA na vivikthAsanO bhavEth* l *balavAn indhriyagrAmO vidhvAmsamapi karshathi* ll” (A man should not even sit in the same seat with his mother or sister or daughter, while being alone. The group of senses, which are strong, will pull down even a strong-willed person), the scent of worldly pursuits will pull down even knowledgeable persons. Only in order to ensure that even this scent does not enter, that reference to stamping with shellac has been mentioned.
+
+**nan pula vazhi thiRandhu** – opening the path such that senses will go in the path of matters relating to AthmA and paramAthmA (supreme being). Just as it has been said in bhagavath gIthA 9-2 “*rAjavidhyA rAjaguhyam pavithram idham uththamam* \| *prathyakshAvagamam dharmyam susukam karthum avyayam* ll” (Among sciences and secrets, this \[knowledge about emperumAn\] is the most eminent; among those which nullify sins, this is the most superior; it manifests me \[emperumAn\] directly; it is the means for attaining me; it is easy to practise; (even after giving the end benefit) it does not get destroyed), AzhwAr says that showing the matters relating to emperumAn which are sweet for anyone, during the stage of practising means, to the senses, is *nan pula vazhi thiRandhu*.
+
+**gyAna naRchudar koLeei** – creating the beneficial light of knowledge; the opinion here is to make the *svarUpam* (basic nature), *rUpam* (divine form), *vibhUthis* (spiritual and materialistic realms; emperumAn’s wealth) etc belonging to emperumAn to be the target for one’s knowledge.
+
+**enbil eLgi** – making the physical form to wilt by piercing the bones \[matters relating to emperumAn should be imbibed such that they go to the extent of bones, making the body to wither\]. The term *eLgal* refers to the body withering to a wilted stage.
+
+**nenjurugi** – making the heart like a liquid, as if it were melting. The implied meaning is that through constant practise, knowledge is made to reach the stage of *parama bhakthi*.
+
+**uLkanindhu ezhundhadhOr anbil anRi** – there is no other way to see emperumAn than through making that fruit of parama bhakthi to mature well inside and blossom as affection.
+
+**AzhiyAnai yAvar kANa vallarE** – in the previous pAsuram, AzhwAr had referred to emperumAn as “*engaL sengaNmAl”* \[our affectionate entity with eyes which are like reddish lotus\]. Instead of that term, here he uses the term *AzhiyAnai* \[one who holds the divine disc\]. Just as nammAzhwAr said in periya thiruvandnhAdhi 87 “*eppOdhum kai kazhalA nEmiyAn nammEl vinai kadivAn*” (emperumAn, who has the divine disc in his divine hand constantly, will remove our past deeds), emperumAn removes through his divine disc, the sins which were the reason for engaging with worldly pursuits such as Sabdham etc as well as sins which were hurdles in not engaging with emperumAn. By manifesting the beauty of his divine hand and the divine disc which are joined together, emperumAn creates devotion towards him. AzhwAr asks as to who could see such *a chakradhAri* (one who holds the divine disc) the way in which he had seen. Those who desire to see emperumAn through their own efforts will have to first get rid of the engagement which their senses have towards worldly pursuits. Next, they have to keep matters relating to emperumAn as the target for their senses. Then they have to transform the knowledge in matters relating to emperumAn as knowledge which is the form of devotion, just like oil flows without any scattering, when opened from a tap. Then it has to mature as *parabhakthi, paragyAnam* and finally as *parama bhakthi*. The opinion here is that it is indeed very difficult to achieve this stage.
+
+Next, we will take up the 77^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -15371,6 +20199,57 @@ Alongside that inherited explanation, another is possible. The five limbs of sur
 
 Earlier teachers also say that from this pāsuram onward the Āḻvār teaches Bhagavad-worship in the manner of the Itihāsas and Purāṇas, and that the next pāsuram points to the auspicious divine body required as the support of such worship.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous two pAsurams, AzhwAr had mercifully said that through bhakthi yOgam (path of devotion) which is achieved through karma yOgam (path of deeds) and gyAna yOgam (path of knowledge), one could attain emperumAn. This was done through the mode of vEdhAntham (the end portion of vEdhas, also called as upanishath). Starting from this pAsuram, over five pAsurams, AzhwAr mercifully states the difficulty in attaining emperumAn by practising devotion through the mode of ithihAsams (epics) and purANams \[treatises on emperumAn which are old, but which give new meanings each time that they are read\]. Among these five pAsurams, in this pAsuram, he says that those who carry out devotion by performing ashtAnga praNAmam to emperumAn, who is the causative entity for all the worlds, dwelling inside all the AthmAs as antharyAmi, and reciting *thirumanthram* (one of the three esoteric meanings, composed of eight syllables), will have parama padham (SrI vaikuNtam) under their control.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ettum ettum ettumAy* – as three times eight viz. as twenty-four *achEthana* (without knowledge) entities  
+*Or* – important  
+*Ezhum* – as seven land masses  
+*Ezhum* – as seven anchoring mountains  
+*EzhumAy* – as seven oceans  
+*ettu mUnRum onRumAgi* – as twelve Adhithyas (sun)  
+*ninRa* – one who is remaining  
+*Adhi dhEvanai* – sarvESvaran (lord of all) who is the causative entity  
+*ettinAya bEdhamOdu* – with ashtAnga praNAmam (prostrating with eight limbs)  
+*iRainji ninRu* – worshipping him  
+*avan peyar* – among his divine names  
+*ettezhuththum* – *thiruvashtAksharam* (a divine name which has eight syllables)  
+*OdhuvArgaL* – those who recite with their mouths  
+*vAnam* – the sky of parama padham  
+*ALa vallarE* – are capable of ruling over it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran remains as the twenty-four achEthana entities, the seven land masses, the seven anchoring mountains and the seven oceans. He is also the twelve Adhithyas. Those who prostrate before him with their eight limbs, worship him and recite his divine name of thiruvashtAksharam, are capable of ruling over parama padham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ettum ettum ettumAy** – emperumAn remains as the AthmA for twenty-four achEthana entities and gives them existence. These twenty-four entities are: (1) mUlaprakruthi (primordial matter), (2) mahAn (huge mass, a derivative of mUlaprakruthi), (3) ahankAram (ego), (4) mind, (5) to (9) five senses of knowledge, namely body, mouth, eyes, nose and ears, (10) to (14) five senses of deeds, namely speech, hands, legs, two excretory organs, (15) to (19) five thanmAthras (rudimentary or subtle elements) namely Sabdham (sound), sparSam (touch), rUpam (form) rasam (taste) and gandham (smell), and (20) to (24) five elements of AkASam (ethereal layer), vAyu (wind), agni (fire), nIr (water) and nilam (earth). The reason for equating these twenty-four elements with emperumAn by saying *ettum ettum ettumAy* is because they are the physical forms for paramAthmA, who is their AthmA. Through this verse, samashti srushti (aggregate creation) in which mUla prakruthi undergoes transformation, has been described. Further, the pAsuram describes vyashti srushti, in which the creation of individual entities derived from breaking down of aggregates takes place.
+
+**Or Ezhum Ezhum EzhumAy** – the seven land masses, the seven anchoring mountains which hold these land masses and the seven oceans which are the boundaries for the land masses. Mentioning these includes all the other worlds within the universe, as well as all the entities which live in these lands, mountains and oceans.
+
+**ettum mUnRum onRumAgi ninRa** – emperumAn remains as the antharAthmA (in-dwelling soul) for the twelve Adhithyas (suns). Mentioning twelve Adhithyas here is representative of all the celestial entities who have as their heads, eleven rudhras, eight vasus and the two asvinI dhEvas as their heads.  Just as it has been said in manu smruthi SlOkam 3-76 “*agnau prAsthAhuthi*: *samyagAdhithyam upathishtathE* l *AdhithyAjjAyathE vrushtir vruthtErannam thatha*: *prajA*: ll” (Ahuthi (offering) which has been put into fire by one who conducts the ritual, reaches Adhithya (sun); from that sun, rain forms; from that rain food and from that food, progeny are formed), considering the prominence of Adhithya, he has been mentioned explicitly, while including the other celestial entities through him.
+
+**Adhi dhEvanai** – one who is the efficient or instrumental cause, the material cause and the accessory cause \[when a potter makes a pot, the potter becomes the efficient or instrumental cause, clay becomes the material cause and the wheel and stick which are used in the making of pot, are the accessory cause\] and who is attained by all, including celestial entities, human entities et al. During the time of deluge, he \[emperumAn\] remains as the causative entity having the subtle forms of chEthana (those with knowledge) and achEthana (those without knowledge) entities as his physical form; during the time of creation, he is the effective entity, having the gross forms of chEthana and achEthana entities as his physical form. Due to this, it is implied that he becomes the material cause for creation. Just as celestial entities are lord for human entities, emperumAn becomes the lord for celestial entities and is attained by all entities. This is shown through the term *dhEvan*.
+
+**ettinAya bEdhamOdu iRainji ninRu** – attaining emperumAn through prostrating before him with the eight limbs. Prostrating with eight limbs is: (1) falling down in front of him, without ego, (2) and (3) making emperumAn as the focus for mind and intellect, (4) and (5) two legs, (6) and (7) two hands and (8) head, in the form of a tortoise, on earth, and worshipping him. Hasn’t this been brought out in sAthvatha samhithai 6-187 too? “*manO bhudhyabhimAnEna saha nyasya dharAthalE* l *kUrmavachcha thura: pAdhAn Siras thathvai panchamam* ll” (along with mind, intellect, ego, prostrating with hands, legs and head is termed as ashtAnga namaskAram)
+
+**avan peyar ettezhuththum OdhuvArgaL** – those who recite the distinguished thiruvashtAkshara manthram (eight syllabled manthram) which is superior to the shatakshari (six syllabled) manthram of vishNu and the dhvAdhadaSAkshari (twelve syllabled) manthram of vAsudhEva, all of which have been hinted in the first two lines of the pAsuram, while speaking about emperumAn remaining as antharyAmi. Just as it has been mentioned in the first two lines, those who meditate on the meanings of this manthram, recite the manthram through their mouth and prostrate before emperumAn with their eight limbs, thus carrying out worship through all the three faculties of mind, speech and body, will control paramapadham. Just as thirumanthram is taken as referring to his being the causative factor, authentic texts too \[as detailed below\] say that the entity who is the causative factor for the worlds is nArAyaNan:  
+manu smruthi 1-10 “*ApO nArA ithi prOkthA ApO vai narasUnava*: \| *thA yadhasyAyanam pUrvam thEna nArAyaNa*: *smrutha*: ll” (Water is referred to as nAram; did it not come out of bhagavAn who is naran? That water became his dwelling abode. Hence, he is called as nArAyaNan).  
+mahAbhAratham Anu parvam 186-7 “*narAjjAthAni thathvAni nArANIthi thathO vidhu*: l *thAnyEva chAyanam thasya thEna nArAyaNa*: *smrutha*: ll” (All existing entities came from nArAyaNan. Hence, people know them as nArA*:*. They became his dwelling abodes. Hence, he is meditated upon as nArAyaNan).
+
+Next, we will take up the 78^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०७८ शोर् विलाद
@@ -15563,6 +20442,66 @@ The Āḻvār says "with love that does not weaken" to teach the opposite: one s
 
 Some interpret the pāsuram not specifically of prapannas but more generally of those engaged in Bhagavad-worship. In that case, the Aṣṭākṣara is understood as one of the mantras required in the discipline of bhakti.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that those who carry out devotion with thirumanthram will attain parama padham (SrI vaikuNtam). To a question “For meditation which is in the form of devotion, is not a divine form, which is the auspicious refuge, required?” he responds in this pAsuram. emperumAn has come down to recline in thiruppARkadal for the sake of followers in this world (here, the term world refers to entire leelA vibhUthi, the materialistic realm\], created by him. Those who take refuge under the divine form of *thiruppARkadal nAthan* (lord of milky ocean), knowing the relationship between them and emperumAn through thirumanthram, and have constant affection towards emperumAn, will reach parama padham and surely attain the kingdom of servitude, says AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nIr* – in thiruppARkadal  
+*arAvu* – thiruvananthAzhwAn (AdhiSEshan)  
+*aNai* – on the mattress  
+*kidandha* – one who is mercifully reclining  
+*ninmalan* – emperumAn, who is faultless, his  
+*nalangazhal* – divine feet which are beneficial  
+*ArvamOdu* – with devotion  
+*iRainji ninRu* – praying  
+*sOrvu ilAdha* – without any lowliness  
+*kAdhalAl* – with affection  
+*thodakku aRA* – without any disruption in thoughts  
+*manaththarAy* – with mind  
+*avan* – that swAmy’s  
+*peyar* – divine name of  
+*ettezhuththum* – the divine eight syllables  
+*vAramAga* – as refuge  
+*OdhuvArgaL* – those who recite  
+*vAnamALa* – to rule parama padham  
+*vallarE* – are capable of
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is without any fault, is mercifully reclining atop AdhiSEshan in thiruppARkadal. Those who pray to his divine, beneficial feet, with affection which does not have any lowliness and recite the divine eight syllables of that swAmy without any disruption in the thoughts of their mind, are capable of ruling SrI vaikuNtam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sOrvilAdha kAdhalAl** – during all times, having affection which is not diluted with other worldly pursuits such as Sabdham (sound) etc. In other words, due to excessive affection, these people will be ecstatic while being with emperumAn and will be despondent when separated from him.
+
+**thodakkaRA manaththarAy** – having a mind which will continuously follow emperumAn. This refers to a state when stable meditation occurs, just as it has been said in chAndhOgya upanishath 7-26-2 “*AhAra Sudhdhau sathva Sudhdhi*: *sathva Sudhdhau dhruvA smruthi*: l  
+*smruthi lambhE sarvagranthInAm vipramOksha*: ll” (by taking pure \[ordained\] food, mind gets purified; once mind becomes pure, firm thought about *AthmadhyAnam* (meditating on emperumAn) occurs; once that happens, all the knots such as *avidhy*A (ignorance) etc get loosened).
+
+**nIrAravaNaik kidandha ninmalan nalangazhal** – the sweet, divine feet of emperumAn, who is without fault and who is reclining on the mattress of AdhiSEshan in thiruppARkadal. This refers to the auspicious, divine form of emperumAn which is apt to be attained, which creates affection that is in the form of meditation and which is the most distinguished entity for meditation.
+
+**nIrarAvaNaik kidandha** – one who is reclining on AdhiSEshan in thiruppARkadal; through this verse, the tenderness of his form which requires spreading out AdhiSEshan on water so that even water will not be an irritant to his divine form, his quality of being together with his followers who do not know anything other than himself, his divine qualities of saulabhyam (simplicity), sauSeelyam (an eminent person moving with lowly people), vAthsalyam (motherly forbearance) etc with which he has come to thiruppARkadal much before celestial entities, who desire other benefits could come to him, in order to shower his mercy on them, have been mentioned.
+
+**ninmalan nalangazhal** – emperumAn is without any deficiency; the sweet, divine feet of such emperumAn are capable of destroying the sins of his followers. The implied meaning here is that the divine feet of emperumAn, who is capable of removing the sins of his followers which are hurdles in their carrying out devotion towards him and who is the exact opposite of all faulty and lowly qualities, will create a desire in his followers towards emperumAn.
+
+**ArvamOdu iRainji ninRu** – being affectionate towards emperumAn and taking refuge under him. muNdaka upanishath 1-2-12 says “*parIkshya lOkAn karmachithAn brAhmaNO nirvEdhamAyAth nAsthyakrutha*: *kruthEna*” (that brAhmaNa person who is a *brahma gyAn*i (knowledgeable about the supreme entity) and who sees the various worlds which are attained through karmas and who feels sad that paramAthmA, who is ever present, cannot be attained through karmas which are evanescent…). Just as it has been mentioned in this, instead of attaining him like devotees who think “This world is transient; emperumAn alone is permanent”, attaining him through the thought of love thinking “emperumAn is very sweet and dear”.
+
+**avan peyar ettezhuththum** – the divine name of thiruppARkadal nAthan, with eight syllables. Is the divine name of nArAyaNan, which is associated with parama padha nAthan \[emperumAn’s divine name in SrI vaikuNtam\] also applicable to thiruppARkadal nAthan? harivamSam 113-62 says “*Esha nArAyaNa SrImAn kshIrArNava nikEthana*: l *nAgaparyankam uthsrujya hyAgathO madhurAmpurIm* ll” (this SrIman nArAyaNan himself, who has reclined in thiruppARkadal, has left the mattress of ananthAzhwAn and mercifully reached madhurA). Thus, as mentioned in this pramANam (authentic text), as said in thiruppAvai 1 “*nArAyaNanE namakkE paRai tharuvAn”* (nArAyaNan alone will give us servitude to serve him) and as mentioned in SrI rAmAyaNam yudhdha kANdam 120-13 SlOkam “*apravIchchruNu mE rAma Sathyam sathya parAkrama* l  
+*bhavAn nArAyaNO dhEva*:*  SrImAmSchakrAyudhO vibhu*: ll” (Oh rAma, the true warrior! Listen to my words: You are the consort of divine mahAlakshmi, the one who holds divine disc, and the lord nArAyaNa who pervades everything and everywhere) for incarnations of paramapadha nAthan such as thiruppARkadal nAthan, SrI rAma, krishNa et al, the divine name nArAyaNa is applicable. The implied meaning is that his divine and most important name of nArAyaNan will follow in all the abodes where he incarnates.
+
+**vAramAgal OdhuvArgaL vallar vAnamALavE** – just as it has been said in nAradhIyam “*AsInA vA SayAnA vA thishtanthOyathra kuthra vA* l *namO nArAyaNAyEthi manthraika SaraNA vayam* ll”  
+(We are those who hold on to the divine name of nArAyaNa as the means, whether we are sitting or sleeping or standing somewhere), those who have engaged deeply in meditating on thirumanthram, with its meaning, are capable of ruling over parama padham. The opinion here is that emperumAn would have made parama padham to be just like what these people desire it to be. We could also construe the meaning for the term *vAnamALa vallar* as those who attain the empire of servitude in which one wears the crown of the divine feet of emperumAn on one’s head.
+
+Next, we will take up the 79^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०७९ पत्तिनोडुपत्तुमाय् ऒरेऴिनोडॊरॊन्बदाय्
@@ -15742,6 +20681,64 @@ What are the thirty-six incarnations indicated in the first line? They are the s
 
 The verse thus teaches that one may become devoted to the Lord in any of His incarnate forms. The devotion here is the common affection that belongs both to practitioners of bhakti-yoga and to prapannas, as already explained.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+A query was posed to AzhwAr “Meditating on thiruppARkadal nAthan is possible only for those who live in SvEtha dhvIpam which is in proximity to that abode; how is it possible for others?” AzhwAr responds saying “Only those who carry out devotion at the divine feet of one who came, without considering his eminence, from thiruppARkadal, which is the starting point of all incarnations, and carried out ten incarnations in this world, would attain mOksham; it is not possible for the others”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paththinOdu* – along with the ten directions  
+*paththumAy* – as the *dhikpAlas* of (those who guard) these ten directions  
+*orEzhinOdu* – along with the unique *sapthaswaram* (seven notes in music)  
+*oronbadhAy* – along with the nine pathos of dance starting with SringAram (love)  
+*paththinAn dhisaikkaN ninRa* – fourteen types of  
+*nAdu peRRa nanmaiyAy* – for the worldly pursuits enjoyed by the people  
+*paththinAya* – ten types of  
+*thORRamOdu* – coming with incarnations  
+*or* – unique  
+*ARRal* – through the quality of patience  
+*mikka* – having in abundance  
+*Adhi pAl* – to the AdhimUrthi (emperumAn, who has been there since the beginning)  
+*paththarAm avarkkalAdhu* – other than being engaged with him  
+*muththi* – the benefit of mOksham (liberation)  
+*muRRal* – to mature  
+*AgumE* – is it possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the antharyAmi (in-dwelling soul) of ten directions and those who guard these ten directions. He is the controller of the seven notes of music and the nine pathos of dance. He created the worldly pursuits to be enjoyed by the people in the fourteen worlds (seven from earth, above, and seven, below earth). In order to make the people to get engaged with him, he incarnated in ten different incarnations, with abundance of patience. Other than being engaged with such emperumAn who is the AdhimUrthi, is it possible for anyone to attain the benefit of mOksham?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**paththinOdu paththumAy** – as the indwelling soul of the ten directions and the guards for these ten directions. The ten directions are: the four main directions of east, south, west, north, the four sub-directions of south east, south west, north west and north east, the direction on top and the direction at the bottom. In these directions, indhran guards north, agni guards east, yaman guards south, nairruthan guards west, varuNan, vAyu, kubEran and Isan guard south east, south west, north west and north east, respectively. brahmA guards the top direction from sathyalOkam and ananthan (AdhiSEshan) guards the pAthALa lOkam at the bottom.
+
+**orEzhinOdu oronbadhAy** – the seven notes of music and the nine pathos of dance, which are nonpareil. amarakOsam 1-7-1 says “*nishAdharshabha gAndhAra shatjamadhyamadhaivathA*: l  
+*panchamaS chEthyamI saptha thanthrIkaNtOththithA*: *swarA*: ll” (The seven notes of nishAdham, rishabham, gAndhAram, shatjam, madhyamam, dhaivatham and panchamam rise from the strings (of instruments) and the necks (of people)). Just as it has been said in  
+*“SringAra hAsya karuNa vIra raudhra bhayAnakA*: l *bIbhathsAthbhutha SAnthAScha nava nAtyarasA*: *smruthA*: ll” (love, laughter, sadness, valour, anger, fear, hatred, wonder and peace are the nine pathos which exist in dance), there are nine pathos which are mentioned in dance. Mentioning the notes of music and pathos of dance here is symbolic of all the matters such as Sabdham (soul), sparSam (touch), rUpam (form), rasam (taste) and gandham (smell). Thus, in the first line of the pAsuram, it has been mentioned that emperumAn has under his control, the ten directions, the leaders of guards in these ten directions as well as the worldly pursuits such as Sabdham etc enjoyed by these leaders and all the other samsAris, without any distinction.
+
+**paththinAn dhisaikkaN ninRa nAdu peRRa nanmaiyAy** – to become the matters, pursued for their benefit, by people living in seven lOkams (worlds) which are above the earth, such as bhUlOkam, bhuvarlOkam etc and the seven worlds which are under earth such as athalam vithalam etc. Just as it has been said of emperumAn in chAndhOgya upanishath 3-14-2 “*sarva gandha*: *sarva rasa*:” (he is the repository of all the good fragrances and all the good tastes), isn’t he one who has all the aprAkrutha rasam (taste) and gandham (fragrance) on his divine form! The word *dhisai* here refers to type \[and not to direction\]. This is seen in the saying “*EshA dhik*” \[statement from those who write books\]. The meaning for this is – in this way or in this type (one can understand further). Thus, since those who write books use the word *dhik* (dhisai) in the meaning of type, the verse *padhinAn dhisaikkan ninRa nAdu* will refer to the fourteen types of worlds and those who live in these worlds. In the first line, AzhwAr had said *paththinOdu paththumAy* referring to the leaders together with the directions. He refers to the same matter in the second line through the verse *paththinAn dhisaikkaN ninRa nAdu*. The worldly pursuits such as *Sabdham* etc referred to in the first line *EzhinOdoronbadhAy* have been repeated in the second line through the verse *peRRa nanmai*. The term *Ay* (as in *EzhinOdoronbadhAy* as well as in *nAdu peRRa nanmaiyAy*) comes in the meaning of ‘to become’. Is there any authenticity to this? In thiruvAimozhi 1-4-10 “*uyir mudhalA muRRumAy”*, the term *Ay* comes in the meaning of ‘to become’. For the samsAri chEthanas in this world who keep pursuing the worldly materials for their enjoyment, emperumAn, as said earlier in chAndhOgya upanishath 3-14-2 “*sarva gandha*: *sarva rasa*:” in order to make the samsAris to enjoy only him, becomes all the pursuits such as Sabdham etc.
+
+The pAsuram next talks about what emperumAn does in order to make the samsAris, who are enjoying the worldly pursuits, to enjoy him.
+
+**paththinAya thORRamOdorARRal mikka Adhi pAl** – emperumAn, the *pUrvajan* (one who came at the beginning), who takes ten incarnations to appear in this world, tolerating the insults meted out by the samsAris to him and protecting them. The term *thORRam* refers to emperumAn’s incarnations where he, who is invisible to the senses, makes himself visible to their senses such as eyes.
+
+**ARRal** – patience; emperumAn’s putting up with the insults heaped on him by the samsAris, who do not know that he is he supreme entity, is termed as *ARRal* here.
+
+**Adhi pAl** – one who has been existing since the beginning. Just as it has been said in the jithanthE SlOkam *mahA purusha pUrvaja*: (one who is a great soul and has been existing since the beginning) and in purusha sUktham “*pUrvO yO dhEvEbhyO jAtha*:” (one who came for the sake of celestials, even before they could seek from him), since there was no benefit if he remained in paramapadham when samsAri jIvans developed an interest in him, he incarnated before they had a desire and became *pUrvajan*.
+
+**paththarAm avarkkalAdhu** – Just as it has been said in bhagavath gIthA 4-9 “*janma karma cha mE dhivyam Evam yO vEththi thathvatha*: l *thyakthvA dhEham punar janma naithi mAmEthi sO’rjuna* ll” (Oh arjuna! One who truly knows like this, my *aprAkrutha* (not relating to primordial matter) birth and activities, does not have another birth after relinquishing his body in that birth. He attains me), other than his devotees who engage with his incarnations, truly knowing the benefits that he has carried out for them.
+
+**muththi muRRalAgumE** – the *palam* (1. advantage, 2. fruit) of mOksham will not mature. Just as it was mentioned in the last bhagavath gIthA SlOkam above, the opinion here is that there is no possibility for hurdles such as connection with body etc to be removed and the benefit of attaining emperumAn.
+
+Next, we will take up the 80^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०८० वाशियाहि नेशमिन्ऱि
@@ -15901,6 +20898,54 @@ The received text has *vīci mēl*, not *vīca mēl*. Thus *vīci* may be taken 
 "At the feet of You who made him cease to exist." The form *ākkiṉai* can appear as *ākkiṉāy*, second-person singular, so the natural meaning is "at Your feet - You who did this." Yet an important textual question arises. We have already said that from pāsuram 67 through pāsuram 81 the Āḻvār is primarily instructing others. Earlier teachers, though not always making the division with complete explicitness, also recognize a section of public instruction; and at the following pāsuram, seeing the imperative "be saved," they say that the Āḻvār is "bringing the instruction to its conclusion." In the middle of such a sequence, directly turning to the Lord and saying "You made [him perish]" is somewhat awkward. It is therefore possible that the original reading was *ākkiṉāṉ*, "He made," rather than *ākkiṉāy*, "You made."
 
 This resembles the textual question in the next pāsuram over the phrase referring to Vāli's younger brother. If *ākkiṉāy* is retained as the authentic reading, one must seek some other syntactic explanation. One possibility is to divide differently: *ākku in āy* - "the sweet mother who produced [the fruit]" - taking Kṛṣṇa as a mother because He gives the desired fruits; then "to His feet." One should adopt whichever explanation proves most coherent with the established text and context.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that keeping the *avathAra rahasya gyAnam* (knowledge about the secrets of incarnation of emperumAn) to the fore, carrying out devotion to him is a means for mOksham (SrI vaikuNtam). In this pAsuram, he recalls that in one of his incarnations, as kaNNan (krishNa), emperumAn has as his nature, destroying the enemies of his followers. He says that apart from those who proffer love to his divine feet, there is no possibility to enjoy emperumAn by being together with nithyasUris in paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vAsiyAgi* – as a mule  
+*nEsaminRi vandhu* – coming without any affection  
+*edhirndha* – one who opposed  
+*dhEnugan* – the monster, dhEnukan  
+*nAsamAgi* – making him suffer  
+*nAL ulappa* – to put an end to his life  
+*nanmai sEr* – being beautiful  
+*pananganaikku vIsi* – throwing it on top of palm fruit  
+*mEl nimirndha* – going above the capability of enemy  
+*thOLin* – due to the strength of shoulders  
+*illaiyAkkinAy* – made that dhEnukan to be non-existent; for such your  
+*kazhaRku* – to the divine feet  
+*AsaiyAmavarkkallAl* – other than those who have affection  
+*amararAgal AgumE* – is it possible to be on a par with nithyasUris?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The monster, dhEnukAsuran, without any affection, came in the form of a mule and opposed you \[emperumAn\]. You made him suffer and destroyed him by throwing him atop beautiful palm fruits. Due to the strength of your shoulders, you went far above the capability of your enemy. Other than those who have affection towards the divine feet of such an entity like you, is it possible to be on a par with nithyasUris \[and enjoy you in paramapadham\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAsiyAgi nEsaminRi vandhedhirndha dhEnukan** – unlike enemies such as kAlayavanan who came in their original \[physical\] form, the monster dhEnukan came in the form of *vAji*, a mule, in order to pounce on kaNNan when he was not attentive enough.
+
+**nEsaminRi vandhedhirndha dhEnugan** – *nEsaminRi* vandhu (coming without affection) –  periyAzhwAr thirumozhi 3-6-9 says “*maruNdu mAn gaNangaL mEygai maRandhu mEyndha pullum kadaivAy vazhisOra*” (groups of deer, which are always bewildered, forgot grazing \[on hearing the sound of flute played by krishNa\], and even the grass which they were chewing came out of the corners of their mouth). Thus, attracted by the activities of kaNNan, even animals got entranced due to affection and stayed quietly. However, dhEnukan, being a wicked person, was unlike those animals, and came without affection. *edhirndhu vandhu* – even if one were not without affection, one could stay neutral; however, he came only to cause harm.
+
+**nAsamAgi nAL ulappa** – in order to make such dhEnukan to lose his life and become a corpse. Since the term *nAL ulappa* refers to putting an end to his \[dhEnukAn’s\] life, the term *nAsam* here, instead of referring to destruction, refers to suffering.
+
+**nanmai sEr pananganikku vIsi** – throwing him on top of palm trees so that the beautifully matured palm fruits will fall down. Hasn’t SrI vishNu purANam too said this in 5-8-9 and 5-8-10? “*kruhIthvA bhrAmaNE naiva sOmbarEgathajIvitham* l *thasminnEva sa chikshEpa dhEnukam thruNarAjani* ll *thatha*: *palAnyanEkAni thalAgrAn nipathan khara*: l *pruthivyAm pAthayAmAsa mahAvAthO ghanAniva* ll” (That bhagavAn caught hold of dhEnukAsuran who was in the form of a mule, whirled him around and threw him, who had lost his life when he was thrown to the sky, against the palm tree. The wicket demon, once thrown like that, just like a strong wind forces clouds to let go of the water held by them to fall as rain drops, hit against the tree and made many fruits to fall on the ground, from the top of the tree).
+
+**mEl nimirndha thOLin illaiyAkkinAy kazhaRku** – to the divine feet of yours, who had powerful shoulders whose strength was far superior to the enemy’s and with with which you destroyed the enemy. The implied meaning is that instead of killing him with his vow or any weapon, emperumAn had caught hold of his enemy and destroyed him with the power of his shoulder.
+
+**AsaiyAm avarkkallAl amararAgal AgumE** – AzhwAr asks whether it is possible for one other than those who meditate on your nature of destroying the enemies of your followers and are affectionate towards your divine feet, to be on a par with nithyasUris and enjoy you in paramapadham
+
+Next, we will take up the 81^(st) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -16075,6 +21120,83 @@ The phrase "He came to help as Rāma" should not unnaturally be transposed as "H
 
 *Māla* means "of Māl"; the final *-a* functions as a genitive marker. *Aṭaintu nāḷum* may be construed as "reaching Him every day." Since the *arcā* form remains steadily available, it can also carry the compassionate sense: "At least on some day, reach Him!" Thus the instruction begun for the benefit of others is brought to its conclusion: when the historical incarnations are not visible, the stable *arcā* at Tiruvēṅkaṭam is the accessible refuge.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsurams, AzhwAr had mercifully said that we can attain kshIrAbdhinAthan (emperumAn who is the lord of milky ocean), vyUha avathAram, and kaNNan et al, vibhava avathArams, and uplift ourselves. A query arose “thiruppARkadal nAthan is far from us due to distance and vibhava avathAams are far from us due to time; how could we attain them?” In this pAsuram he mercifully says “On this earth, at this time, emperumAn is mercifully standing in thirumalai \[thiruvEngadam\], so that everyone can take refuge under him. Attain his divine feet and uplift yourselves” and brings to an end *parOpadhEsam* (instructing others) which he had started in the 75^(th) pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kadaindha* – (for the same of ambrosia) churned  
+*pARkadal* – in kshIrAbdhi (milky Ocean)  
+*kidandhu* – reclining  
+*kAlanEmiyai* – monster named kAlanEmi  
+*kadandhu* – defeated him  
+*udaindha vAli* – vali, whose basic nature had got destroyed (due to contact with other deities), his  
+*thandhanukku* – for sugrIva, his younger brother  
+*udhava* – to help  
+*irAmanAy vandhu* – incarnated as rAma, son of emperor dhaSarathan  
+*midaindha* – standing close to each other  
+*Ezh marangaLum* – seven ebony trees  
+*adanga* – all these  
+*eydhu* – pierced with arrow  
+*vEngadam* – at thirumalai  
+*adaindha* – one who has mercifully reached  
+*mAla* – affectionate one’s  
+*pAdhamE* – only his divine feet  
+*adaindhu* – taking refuge under  
+*nALum* – permanently  
+*uymminO* – uplift yourselves  
+*pARkadal* – in kshIrAbdhi (milky Ocean)  
+*kidandhu* – reclining  
+*kAlanEmiyai* – monster named kAlanEmi  
+*kadandhu* – defeated him  
+*udaindha vAli* – vali, whose basic nature had got destroyed (due to contact with other deities), his  
+*thandhanukku* – for sugrIva, his younger brother  
+*udhava* – to help  
+*irAmanAy vandhu* – incarnated as rAma, son of emperor dhaSarathan  
+*midaindha* – standing close to each other  
+*Ezh marangaLum* – seven ebony trees  
+*adanga* – all these  
+*eydhu* – pierced with arrow  
+*vEngadam* – at thirumalai  
+*adaindha* – one who has mercifully reached  
+*mAla* – affectionate one’s  
+*pAdhamE* – only his divine feet  
+*adaindhu* – taking refuge under  
+*nALum* – permanently  
+*uymminO* – uplift yourselves
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn reclined in the milky ocean, after churning it. He killed the monster kAlanEmi. He incarnated as SrI rAma, the son of emperor dhaSarathan, in order to help sugrIva, the younger brother of vALi, whose basic nature had got destroyed and he pierced seven ebony trees. He is mercifully standing in thirumalai. Take refuge under the affectionate emperumAn’s divine feet and permanently uplift yourselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kadaindha pARkadal kidandhu** – due to the curse of sage dhurvAsa, the wealth of celestial entities such as indhra disappeared in thiruppARkadal. In order to redeem their wealth, emperumAn churned that ocean and reclined in that ocean so that celestial entities such as brahmA et al could approach him there and seek redressal for any danger that may come their way.
+
+**kAlanEmiyaik kadandhu** – defeating the monster kAlanEmi who was harassing those celestial entities. *kadaththal* – to be victorious
+
+**udaindha vAli thandhanakku udhava vandha irAmanAy** – this mentions the way emperumAn helped the younger brother of vAli, who had a broken heart because of vAli, by incarnating as SrI rAma. Through the first line, the pAsuram mentioned the way emperumAn helped celestial entities such as brahmA et al. Through the second line it mentions the way he helped monkeys such as sugrIva et al by incarnating as SrI rAma. The term *udaindha* could be taken as an adjective for vAli, instead of for sugrIva. vAli had come to earth as indhra’s *amSam* (representative part) in order to help SrI rAma. However, he became a devotee of Siva and befriended rAvaNa. Since his *svarUpam* (basic nature) had changed, AzhwAr calls him as *udaindha vALi*. The term *thandhanakku* could be taken to refer to vAli himself. Just as SrI rAmAyaNam kishkindhA kANdam 17-8 says “*thadhasthram thasya vIrasya svarga mArga prabhAvanam* l *rAmabANA sanakshiptham Avahath paramAm gathim* ll” (That arrow which was shot from SrI rAma’s bow, and which showed the path to parama padham, gave mOksham to the valorous vAli), SrI rAma came to help vAli since those who die at his hands reach mOksham. Alternative explanation – since sugrIva had taken refuge in *rishyasrungamukha parvam*, a mountain where vAli was barred from entering, vAli had a broken heart since he thought “What is the point in my ruling when my enemy is still alive?” To get rid of the danger to sugrIva from that broken-hearted vAli, SrI rAma came.
+
+**udaindha vAli thandhanukku** – periyavAchchAn piLLai, the commentator for this prabandham, has quoted a thamizh grammar expert who was said to have written the explanation for this, in the following way: the term *thambi thanakku* (for younger brother) has got transformed as “*thandanu(na)kku*”, with the syllable ‘m’ in “thambi” replaced by the syllable ‘n’ and the last syllable ‘bi’ in ´thambi´ getting shortened fully; the resulting syllable ‘*than’* refers to *thambi*.
+
+**midaindha Ezh marangaLum adanga eydhu** – Though SrI rAma had given a word to sugrIva that he would protect sugrIva from vAli, sugrIva had a doubt whether SrI rAma would be able to protect him. Hence, he asked SrI rAma, pointing to an ebony tree “In order to test his strength, vAli would shake this tree and check if the leaves are falling; could you pierce this tree with your arrow?” SrI rAma pierced all the seven ebony trees which were close together. Not only that, he also pierced seven mountains and the seven nether worlds, with his single arrow. Thus, to eliminate sugrIvan’s doubt completely, SrI rAma, apart from the seven trees, also targeted seven mountains and seven nether worlds.
+
+**vEngadam adaindha mAla pAdhamE adaindhu nALum uymminO** – the simplicity with which emperumAn had helped celestial entities such as brahmA et al is not accessible to us since we cannot approach thiruppARkadal; in the same way, the simplicity with which he helped monkeys during his incarnation as SrI rAma is not accessible to us since we had come too far behind his time. In order to ensure that even we do not miss out on his simplicity, emperumAn, who shows his simplicity to those who desire benefits other than himself as well as to monkeys and other animals, has mercifully taken residence in thiruvEngadam, manifesting his simplicity, due to his great affection for his followers. AzhwAr tells us to attain the divine feet of thiruvEngadamudaiyAn \[divine name of emperumAn in thiruvEngadam\], without desiring any other benefit, and to uplift ourselves. By stressing with the long syllable E as in *pAdhamE*, AzhwAr hints that “Even though he helps those who desire other benefits too, you take refuge under his divine feet, considering them alone as the benefit. That is the way to uplift yourselves”.  Instead of considering the verse as *nALum uymminO*, we can transpose the term *adaindhu* towards the end of the verse, considering it to be *nALum adaindhu uymminO*. The meaning will then become: attain the divine feet of thiruvEngadamudaiyAn always and uplift yourselves.
+
+**uymmin** – For a *SEsha bhUthan* (servitor), getting uplifted would refer to carrying out *kainkaryam* (service to emperumAn). Hence the meaning for this term is “carry out service”. nammAzhwAr too in thiruvAimozhi 1-1-1 mercifully said “*sudaradi thozhudhezhu*” (worship his resplendent divine feet and rise), confirming that “*sudaradi thozhudhu*” (worshipping his resplendent feet) is *ezhudhal* (kainkaryam).
+
+**vEngadam adaindha mAla pAdhamE adaindhu** – for his followers, thruvEngadamudaiyAn’s divine feet are the abode to be attained. For thiruvEngadamudaiyAn, since thiruvEngadam enables him to get his followers, it is the place to be attained.
+
+Next, we will take up the 82^(nd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०८२ ऎत्तिऱत्तुमॊत्तुनिन्ऱु उयर्न्दुयर्न्द
@@ -16238,6 +21360,56 @@ For such a person, Bhagavad-anubhava is bliss "in every way." It is not restrict
 
 Yet the abandonment of other attachments does not arise independently. The mind stands firmly in Him because He has made Himself accessible in this astonishingly condescending way. Since His own accessibility produces the devotion that displaces worldly bonds, the resulting bliss is secure.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+With the previous pAsuram, AzhwAr completed instructing others about emperumAn. From now onwards, he sings many pAsurams where he engages in conversation with emperumAn, later he engages in conversation with his heart and in the last pAsuram, he gives an indication about the benefit that he received. Through many pAsurams from now onwards, he tells emperumAn “Those who have affection towards your divine feet will equal nithyasUris”. The reason for this is that the devotion which he had instructed to others, from the 75^(th) pAsuram, as *mOksha sAdhanam* (a means to attain mOksham) was not a means to him but was a very enjoyable benefit for him. *parabhakthi* (knowledge about emperumAn) which is mentioned as a means for attaining mOksham, in *SAsthrams* (authentic texts), is the last step for an upAsakan (one who reaches emperumAn through the path of devotion) in that path. For a prapannan (one who reaches emperumAn through the divine feet of emperumAn), who considers emperumAn as the means, this *parabhakthi* is the first of the benefits which he enjoys on reaching mOksham. Among the pAsurams which reflect a conversation between AzhwAr and emperumAn, in this pAsuram, AzhwAr, meditating on the eminence of emperumAn even when he incarnates as human being and the simplicity with which emperumAn is reclining in thiruppARkadal, which is the prime cause for all his incarnations, says “For those who are involved with your divine feet, even when they are in samsAram, they will have the happiness of being in paramapadham”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*eththiRaththum* – in all species  
+*oththu ninRu* – (along with chEthanas who have forms such as celestial, human etc) incarnating in harmony  
+*uyarndhuyarndha* – rising up, to a great extent  
+*peRRiyOy* – Oh one who has qualities!  
+*muththiRaththu mUri nIr* – in the expansive milky ocean which is filled with waters from river, rain and springs  
+*arAvu aNai* – on the mattress of thiruvananthAzhwAn (AdhiSEshan)  
+*thuyinRa* – one who has reclined  
+*nin* – in matters related to you  
+*paththu* – with devotion  
+*uRuththa* – abundantly  
+*sindhaiyOdu*– with heart  
+*ninRu* – remaining  
+*pAsam vittavarkku* – those who have given up attachment in other matters  
+*eththiRaththum* – in all the ways  
+*ingum* – (with physical form) whether they remain here  
+*angum* – whether they are in paramapadham  
+*engum* – (leaving the physical form behind) while ascending the path to paramapadham  
+*inbamE Agum* – only the happiness of bhagavath anubhavam (experiencing emperumAn) will occur.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who has the qualities of incarnating in various species, in harmony with that particular species, and who rises up to a great extent! You are lying in the expansive milky ocean, which has waters coming from river, rains and springs, on the mattress of AdhiSEshan. For those who have abundant devotion towards matters related to you, leaving aside attachment towards other matters, only the happiness of experiencing emperumAn occurs to them, whether they are living in samsAram or they are in parama padham or while ascending the path towards parama padham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**eththiRaththum oththu ninRu uyarndhu uyarndha peRRiyOy** – you incarnate in the different species of *dhEva* (celestial), *manushya* (human), *thiryak* (animals) which roam or *sthAvaram* (plants) which remain stationary, as one among them, harmoniously; you are one who does not give up his eminence, just as it has been said in yajur ashtakam 3-6-3-9 “*sa u SrEyAn bhavathi jAyamAna*:” (that supreme entity attains greatness only after being born); since you have the auspicious quality of an eminent person mingling with lowly people, oh one who has attained greatness as your basic nature, more than the others in all those species!
+
+**peRRi** – natural greatness. The word *thiRam* refers to the society of celestials, humans et al. Whether you incarnated amidst brahmA and Sivan as a celestial entity, vishNu, or as animals such as fish etc, since you were in harmony with the nature of those species, since you carried out activities which were beyond the capabilities of those species, you were splendorous in remaining greater than everyone else in that species. Even though you were that eminent, since you had carried out activities such as going as a messenger, being a charioteer etc, your qualities of simplicity had been revealed. Due to these reasons, AzhwAr addresses him as *uyarndhu uyarndha peRRiyOy*.
+
+**muththiRaththu mUri nIr arAvaNaith thuyinRa** – thiruppARkadal is the originating abode for the eminence and simplicity which had been mentioned in emperumAn’s incarnations. It is expansive, filled with three types of water from rivers, rains and springs. In order to prevent even that water from being an irritant to his tender physical form, emperumAn is reclining on the mattress of AdhiSEshan. The term *muththiRaththu nIr* refers to the three types of water which join the ocean – water from river, water from rain and water which is generated by springs under the ocean bed. The term *mUri* refers to the expansive nature of the ocean.
+
+**nin paththuRuththa sindhaiyOdu ninRu pAsam vittavarkku** – those who are standing with devotion wholeheartedly towards your divine feet and who have left attachment towards worldly pursuits. The term *paththu* refers to *bhakthi*, devotion. The term *paththuRuththa* refers to an abundance of devotion. This refers to constantly meditating on the qualities of eminence and simplicity manifested in various incarnations and the quality of simplicity with which emperumAn is reclining in thiruppARkadal, which is the starting point for all those incarnations. The implied meaning is that such people, who are constantly devoted to you, would also be detached from worldly pursuits.
+
+**eththiRaththum inbam ingum angum engum AgumE** – these people \[who have constant devotion towards emperumAn\] will be always happy, whether they are with their physical forms in this samsAram, or they have attained paramapadham, after leaving their physical form, or when they are going in the path of archis (light), enroute paramapadham. Here, the term *thiRam* refers to a state. Alternatively, *thiRam* could refer to an attribute and through that, it could refer to the physical form. When one is in samsAram as a *mumukshu* (one who has desire for mOksham), his form will be in the gross state. When he is ascending the path towards paramapadham, the form will be in the subtle state. When he is in paramapadham, it will be in *muktha* (liberated) form. The implied meaning is that despite the form that the AthmA has, the AthmA will always be happy. In all the states, the happiness of enjoying emperumAn through his *svarUpam* (basic nature), *rUpam* (form), *guNam* (auspicious qualities), *aiSwaryam* (wealth) will be always present, and there will nothing other than happiness. The considered opinion is that just as while engaging with worldly pursuits, only sadness is felt, while engaging with emperumAn, only happiness will be felt.
+
+Next, we will take up the 83^(rd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०८३ मट्टुलावु तण्डुऴाय्
@@ -16399,6 +21571,60 @@ In Paramapada there is no need for these material organs, nor for the strenuous 
 The earlier teachers offer several further interpretations of the numbers. "Eight" may be the eight syllables of the *Aṣṭākṣara*, and "two" the two members of the *Dvaya*; thus mantra-anusandhāna itself becomes the rope. Or the eight may be eight virtues of the self - compassion toward all beings, forbearance, freedom from envy, purity, freedom from exhausting strain, auspiciousness, freedom from despondency, and detachment. They may instead be the eight excellences of intelligence: apprehension, retention, recollection, exposition, inference, exclusion or discrimination, understanding of meaning, and knowledge of reality. One may also take the eight limbs of yoga. Another traditional enumeration is the eight "flowers" offered in worship: non-injury, control of the senses, compassion, patience, knowledge, austerity, meditation, and truth.
 
 The "two" can likewise be taken in more than one way: *śravaṇa* and *manana*; *pāṇḍitya* and *mauna*; or karma-yoga and jñāna-yoga. The point common to these explanations is the arduous discipline required to form an unbreakable attachment of the mind to the Lord. Thus the verse need not be reduced to only one numerical scheme.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “For those with devotion, happiness will be felt without any distinction between this world and that world \[samsAram and mOksham\]”. A query was raised as to whether one can get happiness in this world too, since jithanthE SlOkam 1-4 says “*samsAram sAgaram ghOram anantha klESa bhAjanam* l *thvAmEva SaraNam prApya nistharanthi manIshishaNa*: ll” (The ocean of samsAram is the repository for innumerable sorrows and is very cruel. Those who have won over their minds will attain you as the means and cross this ocean of samsAram). AzhwAr responds in this pAsuram, saying “The happiness that one feels in parama padham will not match the happiness which one gets here, by carrying out devotion to your divine feet without any break”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mattu ulAvu* – honey being present continuously  
+*thaN* – cool  
+*thuzhAy* – full of thuLasi  
+*alangalAy* – Oh one who has garland!  
+*pulan* – apt to be seen  
+*kazhal* – your divine feet  
+*vittu vILvu ilAdha* – not giving it up and going elsewhere  
+*bOgam* – the comfort of mOksham  
+ *viNNil* – in parama padham  
+*naNNi ERinum* – even if one were to reach it  
+*ettinOdu iraNdenum* – known as devotion  
+*kayiRRinAl* – with a rope  
+*manandhanai* – heart  
+*katti* – tying it (such that it does not engage with other pursuits)  
+*vIdilAdhu* – without any break  
+*vaiththa* – kept at your divine feet  
+*kAdhal inbam* – for the ecstasy of devotion  
+*AgumE* – will it equal?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has a garland of thuLasi from which honey is dripping continuously! Your divine feet are apt to be seen and cannot be given up for anything else. For those who have tied their hearts with the rope of devotion towards those divine feet, without a break, will the comfort of reaching parama padham equal the affection towards your feet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mattulAvu thaN thuzhAy alangalAy** – Oh one who has decorated with fresh thuLasi garland from which honey is continuously dripping! From this it is clear that only that entity who is donning thuLasi garland could be the supreme one and that this thuLasi garland is symbolic of one who rules over both leelA vibhUthi (materialistic realm) and nithya vibhUthi (spiritual realm). Also, the beauty which results from decorating with the garland is also indicated.
+
+**pulan kazhal vittu vIdilAdha bOgam** – the enjoyment in parama padham of your divine feet, which are apt to be seen, which are constantly seen by nithyasUris and from which thoughts would not go to any other matter.
+
+**pulan kazhal** – the divine feet which are seen; the opinion is that they are divine feet which are apt to be seen.
+
+**viNNil naNNi ERinum** – even if one were to reach parama padham.
+
+**ettinOdu iraNdu enum kayiRRinAl** – eight and two together will make ten, which is *paththu* in thamizh. The term *paththu* refers to bhakthi. To highlight his devotion towards emperumAn, AzhwAr is indirectly referring through eight and two. Since devotion binds one’s mind, he symbolises devotion with *kayiRu* (rope).
+
+**manandhanaik katti** – the implied meaning is that mind, which is the head of five gyAnEndhriyams (senses related to knowledge, namely eyes, ears, nose, tongue and skin) and the five karmEndhriyams (senses related to activities such as hands, legs, speech and the two excretory organs), should be tied such that it does not go after other pursuits.
+
+**vIdilAdha vaiththa kAdhal inbamAgumE** – the devotion kept at your divine feet, without any break, will be a source of comfort on its own, instead of being the means to attain mOksham. The opinion here is that the comfort of mOksham will not match the loving devotion carried out here which is the benefit by itself \[instead of bringing in a benefit\].
+
+Next, we will take up the 84^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -16577,6 +21803,62 @@ The Āḻvār therefore says: "I do not know whether He intends to give me furth
 "Has He made me be born afterward?" can also mean: "Has He resolved to grant me a succession of excellent births in which devotion may grow ever more intensely?" Or, from the opposite standpoint: "Does He intend still to give a lowly person like me births in which I must suffer further pains?" If those painful births come without knowledge of Him, they are scarcely worthy of the name birth; as the Āḻvār elsewhere says, "That day I was not born." Since even the small measure of knowledge present now would then disappear, such a birth may be regarded as a kind of death. On that basis some divide the words as *piṉpu iṟakka*, "has He made me perish afterward?"
 
 An objection may be raised: if the Āḻvār has already performed *bhara-nyāsa* seeking mokṣa at the end of this body, how can he seriously wonder whether he will be born again? The answer is that the verse dramatizes the movement of the heart before the decisive adoption of the means: "Will He place me in bhakti-yoga? Will He leave me to the sufferings of saṃsāra without bringing me into either bhakti or prapatti? Or will He graciously establish me in some powerful means that yields mokṣa at the end of this body?" It is this pre-surrender uncertainty that is being exhibited for instruction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr felt that he did not have the devotion which he had spoken about in the previous pAsuram “*vIdilAdha vaiththa kAdhal inbamAgumE”* (uninterrupted devotion at the divine feet of emperumAn will give continuous happiness). He realised that he was still connected to his physical form. Since sarvESvaran (supreme being) is capable of doing whatever he wishes and since the benefit of mOksham is attained through his wish, AzhwAr says in this pAsuram “Has emperumAn decided that I should have parama bhakthi towards his divine feet or has he decided that I should continue to suffer in this samsAram? What has he thought of me, in his divine mind?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*empirAn* – my swAmy (lord)  
+*pin* – even after (this physical form comes to an end)  
+*piRakka* – to be born (further)  
+*kuRippil* – in divine mind  
+*vaiththanan kol* – did he carry out a *sankalpam* (vow)?  
+*anRi* – alternatively  
+*than kazhaRku* – in his divine feet  
+*ninRu* – being firm  
+*anbu uRaikka vaiththa nAL* – the day when abundant devotion was kept  
+*aRindhanan kol* – has he taken a vow?  
+*AzhiyAn* – one who is holding the divine disc  
+*than thiRaththil* – in matters related to him  
+*oranbilA* – without having any affection  
+*aRivilAdha* – being without any knowledge  
+*nAyinEn* – being lowly  
+*en thiRaththu* – towards me  
+*empirAn* – my swAmy  
+*kuRippil vaiththadhu* – having in his divine mind  
+*en kolO* – what is it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Has my lord taken a vow in his divine mind that I should be born repeatedly in this samsAram, after this form comes to an end or has he decided the day when I will have firm, abundant devotion towards his divine feet? I am a lowly person, without any affection or knowledge. What has my swAmy, who is holding the divine disc, thought of in his divine mind, about me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pin piRakka vaiththanan kol** – What has emperumAn thought of in his divine mind as to how many more births should I take after getting rid of this physical form?  Alternatively, the verse could be split as “*pinbu iRakka vaiththana kol*” which will mean “Even after attaining knowledge about him, is he thinking of making me forget him and attain *AthmanASam* (ruining of AthmA)?” Don’t *vEdhavAkyams* (passages from vEdhas) too say that a person is said to exist only if he gets firm knowledge about emperumAn and not to exist, otherwise, as brought out in thaiththirIya upanishath Anandhavalli 6? “*asannEva sa bhavathi* l *asadh brahmEthi vEdha chEth* l *asthi brahmEthi chEdh vEdha* l *santhamEnam thathO vidhu*: ll”  
+(Since the soul does not have knowledge about brahmam (supreme entity) he is considered as not existing; if it has (such knowledge), for that reason alone, he is considered to be existing)
+
+**anRi** – alternatively
+
+**ninRu than kazhaRku anbuRaikka vaiththa nAL aRindhanan kol** – has he taken a vow in his divine mind that he will create a day for me too when I will have firm devotion towards his divine feet and enjoy that experience? *anbu uRaikka vaiththal* refers to being with *parama bhakthi* (a situation where one can sustain only in the presence of emperumAn). *vaiththu anubavikkum nAL* refers to reaching parama padham and enjoying service to emperumAn there. Through these statements of queries, it is indicated that “For this jIvAthmA, birth, forgetting emperumAn and the resultant *AthmanASam* are due to absence of devotion”. Taking birth in this samsAram is the reason for engaging with worldly pursuits. Engaging with worldly pursuits becomes the reason for forgetting emperumAn. Thus, for the AthmA, taking birth is equivalent to forgetting emperumAn.
+
+**AzhiyAn than thiRaththu** – in the matters related to emperumAn, who is superior to everyone else since he is donning the divine disc.
+
+**oranbilA aRivilAdha nAyinEn** – I, who am like a dog, without even the trace of devotion towards his *svarUpam* (basic nature), *rUpam* (divine physical form), *guNam* (auspicious qualities), *vibhUthi* (wealth) and not having the knowledge even a little bit which is the prerequisite for that devotion. The meaning for the term *anbilA aRivilA* is “Not having even an iota of devotion and not having the knowledge to realise that even that is a deficiency”. Usage of the term *nAyinEn* (like a dog) signifies that just like a dog which will enter any place, I have also entered various physical forms through many births, being driven away by others just like that dog and being impure such that even if someone were to touch me, he / she will have to take a bath.
+
+**enthiRaththil** – I am a person who is unlike the samsAris, not to think ever of emperumAn, as well as unlike mukthas (those who have got liberated from samsAram and have attained parama padham) who enjoy him without any interruption.
+
+**empirAn kuRIppil vaiththadhu enkol)** – what is my swAmy thinking about me in his divine mind? Not considering the knowledge which he had referred to in the 64^(th) pAsuram “*piRandhapin maRandhilEn*” or the rising affection which he had towards emperumAn as referred to in the 61^(st) pAsuram “*nadandha kALgaL nondhavO*” as the means \[for attaining emperumAn\], since emperumAn’s thoughts \[what emperumAn thinks\] would be the means, he feels that he is without devotion towards emperumAn and without knowledge to realise that devotion.  He is going to say further in pAsuram 101 “*varam tharum kuRippil vaiththadhAgil*” that emperumAn’s thoughts alone would be the means. Specifically, he says here that the means for him is the thought of emperumAn in his divine mind. The essence of this pAsuram is “Is he going to give me up, looking at my status since time immemorial or is he going to uplift me thinking that the relationship between us is such that my \[AzhwAr’s\] destruction is emperumAn’s loss”
+
+Next, we will take up the 85^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -16788,6 +22070,64 @@ The request is therefore: "Do not place me among worldly objects and use them to
 
 The phrase interpreted above as "because You are capable" follows the earlier teachers, who take *ātalāl* causally. Others treat the final *-āl* as an expletive and construe the words as "I have understood that You are capable." This also gives an elegant sense. *Mayakkal* is a negative imperative: "do not delude."
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr requests emperumAn in this pAsuram “When I look at this physical form made of primordial matter, I do not know whether you wish, in your divine mind, to ruin this or to uplift me. You should ensure that my involvement with other \[worldly\] matters is removed such that my involvement with your divine feet is not changed”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nachchu* – (towards enemies) spitting venom  
+*arAvaNai* – on the mattress known as thiruvananthAzhwAn (AdhiSEshan)  
+*kidandha* – one who is reclining  
+*nAdha* – Oh sarvESvaran (lord of all!)  
+*pAdha* – your divine feet  
+*pOdhinil* – in the lotus flower  
+*vaiththa* – kept  
+*sindhai* – my mind  
+*vAnguviththu* – redeeming it from them \[your divine feet\]  
+*nInguvikka* – to remove  
+*nI* – you, who are totally independent  
+*inam* – even now  
+*meyththan vallai* – truly, capable  
+*AdhalAl* – hence  
+*aRindhanan* – I know that you are totally independent  
+*mAyanE* – Oh, one who has amazing activities!  
+*ennai* – me, who has surrendered to you  
+*nin mAyamE uyththu* – making me to be together with your divine nature  
+*nin mayakkinil* – in the worldly pursuits such as Sabdham (sensory perceptions such as sound) etc, which are yours, and which make one to be bewildered  
+*mayakkal* – do not make be to be bewildered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, sarvESvaran who is reclining on the mattress, also called as AdhiSEshan, who spits fire on enemies! You are capable of removing my mind, even now. which I have kept on your divine feet which are like lotus flowers. Hence, I know that you are totally independent. Oh, one who has amazing activities! Do not make me, who has surrendered to you, to be bewildered by making me, who is together with your divine nature, to be involved with worldly pursuits such as Sabdham etc, which are also yours and which make one to be bewildered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nachcharAvaNaik kidandha nAdha** – Oh the lord of all who has reclined on thiruvananthAzhwAn, who spits poison such that those who are not favourable to emperumAn cannot get near him! AzhwAr implies that emperumAn is such an independent entity that he will get all services from those who are favourable to him, just as poygai AzhwAr had said in mudhal thiruvandhAdhi 53 “*senRAl kudaiyAm* …” (when emperumAn goes by walk, AdhiSEshan will become an umbrella over his head; when emperumAn sits, he will become his throne…).
+
+**pAdha pOdhinil vaiththa sindhai** – \[my\] mind which is firmly attached to your divine feet which are like just-then blossomed flowers. This indicates that emperumAn’s divine feet are ordained to be attained, and are like flower in terms of tenderness, fragrance, sweetness etc. and that AzhwAr’s mind is engaged with those divine feet.
+
+**vAnguviththu** – taking the mind away from such divine feet. Just as it has been said by ALavandhAr in the 27^(th) SlOkam of sthOthra rathnam “*thavAmruthasyandhini pAdha pankajE nivESithAthmA katham anyadhichchthi*? l *sthithE’ravindhE makarandhanirbharE madhuvrathO nEkshurakam hi vIkshathE* ll” (How will the mind, kept on your divine feet (through your mercy) which secrete honey copiously, like anything else? Will a beetle leave aside a reddish lotus flower which secretes honey and go to a wild flower?) removing the mind which has been firmly kept on your divine feet and making it to loathe them.
+
+**nInguvikka nI inam meyththan vallai** – I have been away from you since time immemorial. You are truly capable of making my mind to be away from you further too.
+
+**AdhalAl aRindhanan** – I know that you are completely independent, since you are capable of transforming one entity into another, without the need to take anyone’s permission for doing so. emperumAn asks him “What do you wish to do?” AzhwAr responds saying
+
+**nin mAyamE uyththu nin mayakkinil mayakkal** – just as it has been mentioned in bhagavath gIthA 7-14 “*dhaivI hyEshA guNamayI mama mAyA dhurathyayA* l *mAmEva yE prapadhyanthyE mAyAm EthAm tharanthi thE* ll” (This mAyai \[prakruthi, the primordial matter\], which has been created by me, the lord and which has three guNas \[of sathva, rajas and thamas, viz. noble, passion and ignorance respectively) is difficult to cross over. Those who surrender to me will be able to cross over this), I request you not to let me go away from you by making me to engage constantly with worldly pursuits such as Sabdham (sound) etc, which are part of this prakruthi (primordial matter) and which are under your control. The term *mAyamE* refers to the word *mAyA* which is seen in the above-mentioned bhagavath gIthA SlOkam, which in turn refers to prakruthi (primordial matter) which has amazing power. The term *mayakku* refers to worldly pursuits such as Sabdham (sound), sparSam (touch) etc which are capable of ruining the knowledge of badhdha chEthanas (souls still bonded to samsAram).
+
+**ennai** – me, who has submitted AthmA as well as all the belongings of AthmA, and is looking up to you for being uplifted. emperumAn asks AzhwAr in his divine mind “Will I ruin the knowledge of people like you who cannot sustain themselves without me, by engaging you with worldly pursuits such as Sabdham etc? Don’t I do that only with svathanthras (those samsAris who think that they are totally independent) who live life as they wish?” AzhwAr responds saying
+
+**mAyanE** – Oh one who has amazing activities! Just as SrI vishNu purANam 1-15-157 says “*upamAnam aSEshANAm sAdhUnAm yassadhA’bhavath…*” (that prahlAdhAzhwAn, who was taken as the analogy for all sAdhus (ascetics) all the time …) you are capable of making even prahlAdhAzhwAn who is considered as the analogy for eminent people, to oppose you. In the *arumpadhavurai* (explanation for difficult terms) in this commentary, it is stated that in the commentary for raghuvamSam 7^(th) sargam 35^(th) SlOkam, the brahmANda purANa vachanam quoted by mallinAthan is as follows: “*virOchana virOdhE’pi prahlAdha*: *prAkthanam smaran* l *vishNOsthu kramamANasya pAdhAmbhOjam rurOdha ha* ll” (Though prahlAdhAzhwAn had enmity towards (his son) virOchanan, recalling his old enmity with indhra, when thrivikraman started measuring the worlds (to seize them from mahAbali and hand over to indhra), he stopped the lotus-like divine feet of thrivikraman which measured the worlds). Similarly, you are capable of granting mOksham even to SiSupAlan who was constantly opposing you. Isn’t this your svAthanthryam (being totally independent)!
+
+Next, we will take up the 86^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०८६ शाडुशाडुपादने शलङ्गलन्द
@@ -16957,6 +22297,63 @@ It is the Lord's nature to remove the enemies of those who have sought Him. He k
 
 Parāśara says: *prāyaścittāny aśeṣāṇi tapaḥ-karmātmakāni vai | yāni teṣām aśeṣāṇāṃ kṛṣṇānusmaraṇaṃ param* - "Of all expiations, consisting of austerities and rites without remainder, remembrance of Kṛṣṇa is supreme." The Āḻvār's implication is: "What expiation could exceed remembrance of Your feet? The sin must therefore be removed." Remembering the word *Kṛṣṇa* in that śloka, he fittingly ends this pāsuram by calling, "Kṛṣṇa!" *Anusmaraṇa* is precisely such repeated, daily remembrance.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn thinks in his divine mind “What is the reason for your doubt about me that I will remove you away from me and that I will bring you under the control of worldly pursuits such as Sabdham (sound) etc?” AzhwAr responds in this pAsuram “You are capable of destroying enemies however strong they are; however, when I find that you are not fulfilling my desire that you should sever my connection with this physical form and take me under your feet, how could I not have that doubt?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sAdu* – the monster, Sakata  
+*sAdu* – one who destroyed  
+*pAdhanE* – Oh, one who has the divine feet!  
+*salam kalandha* – to make it appear as if water had been added to poison, it was that poisonous  
+*poygai vAy* – on the mound of river yamunA  
+*AdarAvin* – kALiyan, the snake, who was dancing in anger  
+*van pidar* – on his strong neck  
+*nadam payinRa* – one who danced  
+*nAdhanE* – Oh my swAmy!  
+*kOdu* – with SrI pAnchajanyam, the divine conch  
+*nIdu* – always together  
+*kaiya* – Oh, one who has divine hand!  
+*kaNNanE* – Oh, one who is easily approachable for those who take refuge under you!  
+*seyya pAdham* – your reddish, divine feet  
+*nALum uLLinAl* – if meditated upon every day  
+*vIdanAga* – (making me) to be in parama padham  
+*mey seyAdha vaNNam* – not having done this, truly  
+*enkol* – why?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has divine feet \[with which\] you destroyed the monster, Sakata! Oh, my swAmy, who danced on the strong neck of the snake kALiyan, who was dancing in anger, on the mound of river yamunA, which was full of poison, with water having been added to it! Oh, one who has the divine hand which is always together with the divine conch, SrI pAnchajanyam! Oh, one who is easily approachable to those who take refuge under you! Why have you not taken me truly to paramapadham, even though I am constantly meditating upon your reddish, divine feet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sAdu sAdu pAdhanE**– oh, one who has divine feet with which you kicked the monster, Sakata, even when you were an infant such that he died! The first term *sAdu* refers to *Sakata*, a wheel. The second term *sAdu* refers to the act of kicking. The divine feet, which are apt to be attained by favourable ones, destroyed the enemy. This is the nature of his divine feet. Hasn’t nammAzhwAr to mercifully said this in his thiruvAimozhi 6-3-1 pAsuram “*vidamum amudhamumAy*” (emperumAn is both poison and nectar)? Through this, AzhwAr hints that “I cannot say that I am losing the benefit because you are sad at removing hurdles”.
+
+**salam kalandha poygai vAy** – on the mound of river yamunA, which is full of poison, with a little bit of water mingled with it. Was it not mentioned in SrI vishNu purANam 5-7-3? “*thasyASchAthi mahAbhIma vishAgniSRithavAriNam* l *hratham kALiyanAgasya dhadharSAdhivibhIshaNam* ll”  
+(kaNNan saw a mound of that river yamunA which had water boiling due to the cruellest fire of poison, and which was looking most dangerous)
+
+**AdarAvin van pidar nadam payinRa** – the opinion is that the gait of kaNNan, while walking atop the powerful head of kALiyan who was living in that river, appeared like a dance performed by experts in dance. *arA* – aravu, snake; the term *Adaravu* refers to the snake dancing in that mound. Alternatively, it can also be construed as snake, dancing in anger. The term *Adal* will refer both to gait and dance.
+
+**nAdhanE** – Oh my lord, who is apt for my *svarUpam* (basic nature)! AzhwAr is referring to his relationship with emperumAn \[lord – possession\] in order to highlight that killing enemies is dear to him. Through this second exclamation, AzhwAr hints that “There is no reason to doubt that I have lost out on my benefit because removing my hurdles is not apt for you and also because there is no relationship with you”.  AzhwAr had mercifully mentioned the narrative about destroying SakatAsuran in order to indicate that any ego, which comes in the physical form which had been created for attaining emperumAn and to enjoy him, is apt to be given up. He had mercifully mentioned the narrative about *kALiya nardhanam* (dancing atop kALiyan) to indicate that connection with physical form, which is like mixing with poison for AthmA, an entity very dear to emperumAn, is apt to be removed. The monster pervading in a favourable wheel is similar to ego pervading a favourable physical form \[favourable in order to carry out kainkaryam and to reach emperumAn\]. Poison admixing with the sweet water of river yamunA is similar to the relationship of AthmA, which is dear to emperumAn, with the physical form.
+
+**kOdu nIdu kaiya** – Oh one who holds the divine conch of SrIpAnchajanyam which is inseparable from the divine hand, as if to manifest that you have to prove your hand only through the conch! The opinion here is that AzhwAr is hinting that it cannot be said that he is not attaining removal of hurdles because emperumAn is not having the necessary implement in his hand or that he himself has the power in his hands for its removal.
+
+**seyya pAdham nALum uLLInAl** – if one were to meditate constantly on the divine feet which have a reddish complexion, distinguishing them from his dark divine form and which attract all towards them. It is indicated through this that AzhwAr is not losing out because he is holding on to something, leaving aside emperumAn.
+
+**vIdanAga mey seyAdha vaNNam enkol** – while you (emperumAn) are capable enough to remove my connection with samsAram, why are you not truly making me attain your divine feet? Due to the usage of the term that he has not truly attained emperumAn, it is indicated here that he has attained the benefit to an extent and that he is not satisfied since he has not attained it completely. In other words, he has got benefit to the extent that emperumAn has entered his heart just like nammAzhwAr had said in thiruvAimozhi 2-6-7 “*mudiyAdhadhen enakkElini*” (hereafter, everything is possible for me) and that he has been able to see emperumAn through his mind, just as nammAzhwAr had said in his thiruvAimozhi 4-5-8 “*yAvar nigar agalvAnaththE*” (who, even in nithyavibhUthi, can match me?) It is this which AzhwAr has mercifully said in places such as thiruchchandhaviruththam 64 “*piRandhapin maRandhilEn*” (I have not forgotten emperumAn after getting knowledge about him). Though he could comfort himself, he says that since emperumAn has not severed his connection with his physical form and given the experience similar to nithyasUris, he says that he has not truly got the benefit.
+
+**kaNNanE** – the purpose of your incarnating as kaNNan is only to make the jIvAthmAs to have desire in his matters, to start with, and to finally grant paramabhakthi to them and to make them as mukthAthmAs (liberated souls). You did not incarnate in order to get rid of karma, like us. Thus, when emperumAn asked him the reason for his doubt about his granting AzhwAr the final benefit, AzhwAr says in this pAsuram “When you tell the reason for your not granting me mOksham, the answer to your query will come on its own”
+
+Next, we will take up the 87^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०८७ नॆऱ्ऱिपॆऱ्ऱकण्णन् विण्णिनाद
@@ -17111,6 +22508,57 @@ Beginning with Brahmā, Rudra, and Indra, all the deities worship the Supreme Lo
 "O Veda!" means "O supreme object known and celebrated by all the Vedas." The expression *uraikkilē*, "if one speaks of it," allows another subtle observation. Even if one happened to utter the name of another deity, that name, at its deepest level, can still refer to the Supreme Lord because He is the inner ruler of all deities. Thus even their names ultimately terminate in Him. When the Āḻvār knowingly thinks of Him with words that directly and unambiguously denote Him, how could that possibly count as taking another deity as refuge? To suppose otherwise would be like hearing the name "Kaṇṇan" - Kṛṣṇa - and claiming that it denotes the deity who possesses an eye on his forehead merely because *kaṇ* means eye.
 
 There is also a stricter interpretation of *uraikkil*: the Āḻvār is so exclusively dependent that even verbally formulating, "I do not take those other deities as refuge," is distasteful to him, because directly bringing them into the discourse at all feels contrary to his exclusive orientation. The very act of speaking about such an alternative is unwelcome.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn thinks in his divine mind “You had said in the previous pAsuram *‘seyya pAdham nALum uLLinAl’* conveying the meaning that you have taken refuge under us. Isn’t there any refuge for you other than us?” AzhwAr responds through three pAsurams, starting with this pAsuram, that he does not have any other refuge. brahmA and rudhran, whom the people of the world look up to as their refuge, are themselves looking up to you for their positions. When you are superior to everyone else, who else, other than you, could be a refuge for me, says AzhwAr, expressing his *ananyagadhithvam* (no other place to go to), in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*neRRi* – on his forehead  
+*peRRa* – having  
+*kaNNan* – rudhran, who has an eye  
+*viNNin* – for the world of celestial entities  
+*nAdhanOdu* – along with indhra, who is the lord  
+*podhin mEl* – residing on the lotus flower of divine navel \[of emperumAn\]  
+*nal thavaththa nAdhanOdu* – along with brahmA, who carries out penance  
+*maRRumuLLa* – others who are present  
+*vAnavar* – celestial entities  
+*kaRRa peRRiyAl* – in the ways in which they have learnt  
+*vaNangu* – worshipping  
+*pAdha* – Oh, one who has divine feet!  
+*vEdha nAdha* – Oh one is proclaimed as the lord of all, in vEdhams \[sacred texts\]  
+*uraikkil* – if I were to state  
+*nin paRRalAl* – other than attaining you  
+*maRRor paRRadhu* – any other entity which could be considered as refuge  
+*uRRilEn* – I do not have any connection
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has divine feet which are worshipped, in ways which they have learnt, by rudhra, who has an eye in his forehead, by indhra, who is the lord of celestial entities, brahmA, who resides on the lotus-like flower of your divine navel, and who carries out good penance, and by all the other celestial entities! Oh, one who is proclaimed in the vEdhas as the lord of all! If I were to state something it will be that I do not have any connection with any entity who could be considered as refuge, other than you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**neRRi peRRa kaNNan** – rudhran who has an eye in his forehead. It appears from this verse that rudhran considers the eye on his forehead, which has the power of destruction, as a great benefit for himself.
+
+**viNNin nAdhanOdu pOdhin mEl naRRavaththa nAdhanOdu maRRumuLLa vAnavar** – celestial entities such as varuNan et al who partake of the *havis* (offering in ritual) offered by samsAris, along with indhran, who is the lord of celestials, and along with brahmA, who was born in the lotus-like flower of divine navel of emperumAn and who has taken that itself as his residential abode and who has carried out penance in order to create the fourteen worlds and to be the head of those worlds. By clubbing rudhran and brahmA along with the other celestial entities, it is implied here that they are also *badhdha jIvas* (souls who are bonded to samsAram).
+
+**kaRRa peRRiyAl vaNangu pAdha** – Oh one who has divine feet which are worshipped by these celestial entities in the ways that they have learnt. Through saying that they worship the divine feet of emperumAn and that they do so in different ways, it is implied that they are bound by the commands of vEdhams for both what is to be done and what is to avoided and that there is difference in the levels of knowledge and power, among these celestial entities.
+
+**nAdha vEdha** – this could be taken as two different exclamations, *nadhA*! and *vEdha*! Or as a single term of *vEdhanAdha*! The meaning is that emperumAn is mentioned in vEdhas as the lord of all the worlds. In the previous verse the reason for saying that he is worshipped by celestial entities is because he is the lord for them, as brought out in this verse. Has he not been said as the lord of all in vEdhams such as thaiththirIya upanishath nArAyaNavalli 11? “*pathim viSvasyAthmESvaram SASvatham Sivam achyutham nArAyaNam”* (nArAyaNan alone is the lord of all the worlds, who is the lord for himself \[i.e. he does not have a lord\], who is always auspicious and who does not let go of his followers)
+
+**nin parralARor paRRu maRRadhu uRRilEn** – your divine feet alone will be my refuge in any state; I do not have connection with any other refuge. Since the term *uRudhal* refers to touching, when AzhwAr says *uRRilEn* he confirms that he does not have contact with any other entity.
+
+**uraikkilE** – he hints that even saying “I do not have contact with another deity” would be a blemish for him.
+
+Next, we will take up the 88^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -17284,6 +22732,63 @@ The tradition and śāstra teach that *paramaikāntins* keep apart from those wh
 "White-fanged serpent." The commentator playfully suggests that Vāsuki may have held his poison in, lest it spill into the Milk Ocean, and thus his teeth appeared white. *Aḷḷal* signifies a thick, churned slush or mire; alternatively *aḷḷalā* may describe the waves rising densely under the churning. The ending *-ā* is understood as a contracted form of *āka*, "becoming."
 
 The title *vaḷḷal*, "generous giver," reveals a still subtler generosity. The Lord Himself grants all fruits, yet in the Gītā He calls those who approach Him *udārāḥ sarva evaite* - "all these are generous." In ordinary human life, when we give someone a donation, merit may later return to us many times over; on that ground we might flatter the recipient as our benefactor. But what future profit can the Lord possibly gain from those to whom He gives? None. Even so, He calls the recipients "generous," as though their acceptance had given Him something. He treats the fame, "He is the giver of all fruits," which their receiving makes manifest, as a gift they have bestowed upon Him. Such is the nature of the true *vaḷḷal*. This pāsuram too may be read as a direct address to the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that brahmA, rudhran et al get their positions due to emperumAn. In this pAsuram, he says “When they face a hurdle, they get rid of it with your mercy. When such is the case, will I ever consider anyone other than you as bhagavAn?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*veLLai vElai* – in the milky ocean, which is white in complexion  
+*veRpu* – mandhara, the mountain  
+*nAtti* – keeping it \[as the staff for churning the ocean\]  
+*eyiRRu* – having teeth  
+*arAvu* – vAsuki, the snake  
+*aLAy* – coiling it (around mandhara)  
+*aLLalAy* – such that the waves became dense  
+*kadaindha anRu* – on that day when it was churned  
+*aru varaikku* – to support the mountain which could not be supported \[otherwise\]  
+*orAmaiyAy* – as a unique tortoise  
+*uLLa nOygaL* – when the harm due to sage dhurvAsA’s curse  
+*thIr* – removing them  
+*marundhu* – ambrosia, the medicine for it and the mercy of SrI mahAlakshmi  
+*vAnavarkku* – to the celestial entities  
+*aLiththa*– one who granted  
+*em vaLLalAraiyanRi* – other than emperumAn who is the most magnanimous entity  
+*maRRor dheyvam* – any other deity  
+*nAn* – I (who do not know anyone other than that emperumAn)  
+*madhippanE* – will I respect (as an entity)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When the mountain was used as a staff for churning the milky ocean, with vAsuki who has white teeth being used as the rope around the mountain, emperumAn took the form of a unique tortoise in order the support the mountain which could not be held in place otherwise. Will I respect any deity other that magnanimous emperumAn, who granted ambrosia, and the grace of Sri mahAlakshmi, as the medicine to get rid of the harm which came the way of celestials due to sage dhurvAsA’s curse?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**veLLai vElai veRpu nAtti** – keeping the mountain mandhara as churning staff in the whitish milky ocean. The blackish complexion of emperumAn would contrast with the white coloured milky ocean, making it enjoyable for wise people who do not desire any other benefit from him. However, for the sake of celestial entities who desire other benefits, he had to curtail that experience of those wise people and establish mandhara mountain as the churning staff in the ocean.
+
+**veLLeyiRRarAvaLAy** – coiling the snake, vAsuki, who has white teeth, around that mountain as the rope, for churning. The reason for mentioning the white coloured teeth of vAsuki is: when the churning process started, vAsuki, unable to bear the pain, bared its teeth, manifesting its weakness; emperumAn gave it sufficient strength to continue the churning action. Hasn’t this been mentioned in SrI vishNu purANam SlOkam 1-9-91? “*thEjasA nAgarAjAnam thathApyAyithavAn hari*: l *anyEna thEjasA dhEvAn upabrumhithavAn prabhu*: ll” (hari (emperumAn) nurtured the snake vAsuki with a part of his radiance. With another part of his radiance, he gave strength to the celestial entities).
+
+**aLAy** – around
+
+**aLLalAyk kadaindha anRu** – the depth of that ocean could not be estimated just as it has been said in SrI rAmAyaNam yudhdha kANdam 19-31 “*kAnithas sagarENAyamaramEyO mahOdhadhi*: l *karthum arhathi rAmasya gyAthvA kAryam mahAmathi*: ll” (this king of oceans, who is unfathomable, was severed by (SrI rAma’s ancestor) sagaran. This wise person \[referring to the king of oceans\] will know the importance of SrI rAma’s deed and would carry out his wish accordingly). On that day when the ocean was churned such that the waves were rising and hitting against one another, similar to thiruvAimozhi 7-4-2 pAsuram “*kadal mARu suzhanRu azhaikkinRa oli*” (the sound of the ocean turning towards left and right alternately). *aLLal* – denseness; the waves were close, hitting one another. The term *anRu* refers to that day when the celestial entities, who were proud that they were the lords, came looking up to emperumAn in order to get rid of their danger that they faced about loss of their wealth.
+
+**aruvaraikkor AmaiyAy** – incarnating as a unique tortoise to support that mandhara mountain on his back so that the mountain will not get submerged in the ocean during churning. The term *or* would refer to uniqueness. Alternatively, *or Amai* could also mean that when he incarnated as a tortoise, the other tortoises in the ocean considered him as one among them. It is pertinent to recall parASara maharishi’s SlOkam in SrI vishNu purANam 1-9-99 “*kshIrOdhamadhyE bhagavAn kUrmarUpI svayam hari*: l *mandharAdhrEr adhishtAnam bhramathO’bhUn mahAmunE* ll” (bhagavAN hari (SrIman nArAyaNan), in the form of divine tortoise, was the support for mandhara mountain which was gyrating in the middle of milky ocean).
+
+**uLLa nOygaL** – the problems which came in the way of celestial entities owing to the sage dhurvAsA’s curse. For the celestial entities who considered themselves to be lords of others, due to the curse of sage dhurvAsA, initially all their wealth disappeared. Due to this, they lost their mental strength; that led to loss of their wisdom and physical strength. Owing to loss of their physical strength, they lost to the demons. All these are clubbed under the term *nOygaL* (harm).
+
+**thIrmarundhu vAnavarkkaLiththa** – one who gave them ambrosia as well as the distinguished mercy of SrI mahAlakshmi, so that they could get rid of their harm. Through ambrosia, emperumAn gave them back their physical strength and through pirAtti’s distinguished mercy, he gave them back their wealth. This has been mentioned in SrI vishNu purANam 1-9-106 and 1-9-111 SlOkams “*thathO’valOkithA dhEvA*: *harivaksha*:*sthalasthayA* l *lakshmyA maithrEya shasA parAm nirvruthimAgathA*: ll *pIthE’mruthE cha balibhir dhEvair dhaithyasamUsthadhA* l *vadhyamAnA dhiSO bhEjE pAthALancha vivESa ha* ll” (Oh maithrEya! Subsequently, owing to the grace of mahAlakshmi who is mercifully residing on the divine chest of emperumAn, the celestial entities attained superior comfort; with the ambrosia which the celestial entities took, the assembly of demons scattered in all four directions; they entered *pAthAlam* (nether world) too).
+
+**em vaLLalAraiyanRi maRRor dheyvam nAn madhippanE** – emperumAn is one who showed his magnanimity to me by calling those who seek alms from him as magnanimous people, just as he said in bhagavath gIthA 7-18 “*udhArAs sarva EvaithE gyAnI thvAthmaiva mE matham”* (All these people are magnanimous only; among them, the wise ones are my AthmA (they sustain me); this is my philosophy). Apart from such emperumAn, would I, having no other means \[to attain emperumAn\], consider any other deity as being apt to be worshipped?
+
+Next, we will take up the 89^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -17511,6 +23016,65 @@ The wicked party had declared, in effect, *sūcyagraṃ na pradāsyāmi* - "I sh
 
 The forms meaning "exceeded" in the three lines all indicate surpassing excellence. Earlier interpreters also take some of them in senses such as "caused to proceed" or understand the enemy warriors as those who confidently imagined victory to be theirs. Whatever the grammatical refinement, the doctrinal conclusion of these three pāsurams is one: other deities do not possess independent power to bestow fruits. Even if some limited fruit is received through them, the Āḻvār, established in *ananya-gatitva*, refuses such mediation and takes only the Supreme Lord as refuge.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Apart from protecting brahmA, rudhran et al, who are the heads of celestial entities, you \[emperumAn\] lowered yourself status by being the messenger of pANdavas and their charioteer, just as it has been brought out in mahAbhAratham dhrONa parvam SlOkam 183-24  
+“*krishNASrayA*: *krishNa balA*: *krishNa nAthAScha pANdavA*: l *krishNa*: *parAyaNam chaishAm jyOthishAmiva chandhramA*: ll” (pANdavas have krishNa as their refuge, their strength and their lord; just as moon is to other stars, krishNa is their supreme refuge). Through your unhindered *sankalpam* (vow), you destroyed the army of their enemies and reclaimed their kingdom. AzhwAr says “Will I consider anyone other than such you, as a deity?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAr* – for the earth  
+*miguththu* – causing abundantly  
+*bAram* – burden  
+*mun* – taking to the forefront, on his own  
+*ozhichchuvAn* – in order to destroy  
+*aruchchunan* – arjunan’s  
+*thEr* – chariot  
+*miguththu* – conducting it fully  
+*mAyam Akki* – creating amazing acts (such as transforming day into night etc)  
+*ninRu* – remaining as charioteer  
+*konRu* – killing the enemies  
+*venRi sEr* – those who took pride \[in themselves\] as being victorious  
+*mAradharkku* – great warriors such as dhuryOdhanan et al  
+*vAn koduththu* – granting them heaven (for those who get killed in wars)  
+*vaiyam* – earth  
+*aivar pAladhAm* – making it attain the five pANdavas  
+*sIr* – (their) fame  
+*miguththa* – causing it to be huge  
+*ninnalAl* – other than you  
+*or dheyvam* – a deity  
+*nAn* – I  
+*madhippanE* – will I think as existing?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn made himself to be in the forefront as the charioteer for arjunan in order to destroy the burden caused to the earth. He conducted arjuna’s chariot, carried out amazing acts (such as transforming day into night etc), killed enemies such as dhuryOdhanan et al who considered themselves as great warriors. He gave them the heaven slated for those who get killed in wars and returned the kingdom to the five pANdavas. Will I think as deity anyone other than you, who made the fame of pANdavas to grow abundantly?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pAr miguththa bAram** – the burden which became excessive to earth who normally puts up with the harm created by people to a great extent. SrI bhUmAdhEvi herself appealed to emperumAn, as brought by three SlOkams in SrI vishNu purANam 5-1-23, 24 & 25 “*kAlanEmir hathO yO’sau vishNunA prabhavishNunA* l *ugrasEna sutha*: *kamsa*: *sambhUtha*: *mahAsura*: ll *arishtO dhEnuka*: *kESI pralambO narakas thathA*: l *sundhO’suras thathAthyugrO bANAschApi balE*: *sutha*: ll *thathAnyE cha mahAvIryA nrupANAm bhavanEshu yE* l *samuthpannA dhurAthmAnas thAnna sankyAthumuthsahE* ll” (kAlanEmi, the great monster who was destroyed by vishNu, has been born as kamsan, the son of ugrasEnan. arishtan, dhEnukan, kESi, pralamban, narakan, sundhan, bANan, the cruellest son of mahAbali as well as other monsters who are great warriors but wicked, have been born in many royal families. I (bhUmAdhEvi) am unable to even count them).
+
+**munnozhichchuvAn aruchchunan thEr miguththu** – in order to eliminate this burden, emperumAn took to the forefront and conducted arjunan’s chariot to places where enemies were present. Being in the forefront, ahead of arjunan, relates to making arjunan who was reluctant to engage in war, just as it has been mentioned in bhagavath gIthA 1-47 “*Evam ukthvA’rjunas sankhyE rathOpastha upAviSath* l *visrujya saSaram chApam SOkasamvignamAnasa*: ll” (saying like this, arjunan dropped his bow together with arrows, with a despondent heart, and sat on the chariot) to listen to what bhagavAn said, just as it has been mentioned in bhagavath gIthA 18-73 “*nashtO mOha*: *smruthir labdhA thvathprasAdhAn mayAchyutha* l *sthithO’smi gathasandhEha*: *karishyE vachanam thava* ll” (Oh achyutha \[one who does not let go of his followers\]! My bewilderment (which was contrarian to knowledge) has been destroyed; with your mercy, true knowledge has been attained by me. I have been freed from doubts. I will engage (in war) as per your words). Also, among the four classes of army, namely foot soldiers, warriors on horses, warriors on elephants and warriors on chariots, the last mentioned is the most eminent. Thus, he took chariot to help the pANdavas, as it is most respected by enemies. Since he had promised dhuryOdhanan that he will not wield weapons during the war, he remained as the sArathy (driver) for arjunan and with the help of the chariot, he destroyed a major portion of the enemy’s army. Thus, he stood in the forefront and destroyed the burden of earth.
+
+**mAyamAkki** – carrying out amazing activities – transforming daytime into night; taking to arms despite promising that he would not wield arms; for the sake of pANdavas, his followers, he changed his nature of seeing the boundary between day and night in war; of speaking only the truth etc.
+
+**ninRu konRu** – to make everyone say that “arjunan killed” he remained as a driver of chariot and not as warrior in the war, and destroyed the enemies.
+
+**venRi sEr mAdharkku vAn koduththu** – granting swargam, which is ordained for those who die in the war, to *mahArathars* (great warriors) such as kauravas like dhuryOdhana et al who thought that they were great warriors and hence they will win the war, keeping the kingdom with them, people like dhrONa et al who came to assist the kauravas.
+
+**vaiyamaivar pAladhAm sIr miguththa ninnalAl** – dhuryOdhana et al were forcefully occupying the land of pANdavas saying “We will not yield even one foot of the land”; other than you who had redeemed that land and given it back to the pANdavas, increasing your fame. The word *sIr* refers to fame. It could also be said that he increased the fame of pANdavas by making people say that they won the war and made the land as theirs. Thus, it could be said that he was partial towards his followers and increased their fame.
+
+**or dheyvam nAn madhippanE** – I know that you are partial towards your followers. When such is the case, will I think that any other deity, who does not have this fame, is apt to be worshipped?
+
+Next, we will take up the 90^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९० कुलङ्गळायवीरिरण्डिल् ऒन्ऱिलुम्
@@ -17691,6 +23255,69 @@ The second line can, in one interpretation, refer directly to the four Vedas. A 
 *Poṟi ilēṉ* admits several nuances. A *poṟi* can be a device or hook by which a fish is caught; the Āḻvār may be saying that he is like a fish caught by sense-objects. The word can also mean mark, intelligence, wealth, merit, or distinguishing qualification; thus "I have none of the identifying excellences of a proper servant." Since *veṉṟilēṉ*, "I have not conquered," points to commissions of prohibited conduct, *poṟiyilēṉ* may additionally suggest failure in required duties.
 
 Some take the verse as a statement of incapacity for bhakti-yoga. Others, more immediately in accord with the preceding pāsurams, take it as incapacity to carry out a vast catalogue of separate *prāyaścittas*, making prapatti itself the comprehensive expiation. Scriptural statements such as "by dharma one casts off sin" and the requirement that the contemplative be peaceful, self-controlled, and withdrawn show why sins obstruct the higher disciplines. The Gītā's final teaching, as explained in the tradition, likewise supports surrender as the refuge of one unable to perform all other duties separately. The *arcā*-like radiance of the Lord's feet thus stands in the place of all other means for one who has acknowledged *ākiñcanya* and *ananya-gatitva*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Starting from the 87^(th) pAsuram, AzhwAr had told emperumAn that other than him, there is no other deity apt to be surrendered to, emphasising his *ananyagadhithvam* (having no other refuge). In this pAsuram, he says “Even though you are the one apt to be attained, I do not have any means, with me other than your divine feet” mercifully bringing out the absence of *kaimmudhal* (any means) with him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*poRiyilEn* – getting caught in sensory perceptions such as *Sabdham* (sound) etc  
+*pulangaL aindhum* – the five sensory organs  
+*venRilEn* – I have not won over  
+*nalangaLAya* – conducting in the correct path  
+*nal* – benevolent  
+*kalaigaL* – vEdhams  
+*nAlilum* – among the four  
+*navinRilEn* – I have not learnt  
+*IriraNdAya* – in the four classes  
+*kulangaL* – among the four *varNams* (classes) of *brAhmaNa, kshathriya, vaiSya* and *SUdhra*  
+*onRilum* – even in one *varNam*  
+*piRandhilEn* – I have not been born  
+*punidha* – Oh, one who purifies  
+*em IsanE* – lord for us (who are without any means with us and who do not have any refuge)!  
+*nin* – your  
+*ilangu* – splendorous\|  
+*pAdhamanRi* – other than the divine feet  
+*maRRor paRRu* – another means for being uplifted  
+*ilEn* – I do not have
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have not won over the five sensory perceptions such as Sabdham etc in which I have got caught. I have not learnt any of the four benevolent vEdhams which conduct people in the correct path. I have not been born in any of the four varNas. Oh, one who purifies all! Oh, one who is our swAmy! Other than your splendorous divine feet, I do not have another means to get uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kulangaLAya ….. poRIyilEn** – this pAsuram has been arranged in such a way that one could either start from *poRiyilEn …* downwards and look at the four faults which AzhwAr speaks about that he has, analysing the cause for each as a link to another, or one could start with the words as they lie in the pAsuram and analyse the effect of each as a link to another. \[This pAsuram has been written as a conversation between emperumAn and AzhwAr, by the *vyAkyAthA* (commentator) periyavAchchAn piLLai\]. emperumAn asks AzhwAr in his divine heart “Do you have anything \[any means\] with you in order to attain me?” AzhwAr responds saying
+
+**poRiyilEn** – I have the five senses as my residence. I have got caught in the *prAkrutha vishayam* (matters related to primordial matter, in other words, worldly pursuits) such as *Sabdham, sparSam, rUpam,* rasam and *gandham* which are responsible for samsAram. The implied meaning is “I have only this fault and no benevolent material to attain you”. Just like a trap laid out for rats, AzhwAr calls these worldly pursuits as *poRi* (trap). Similar to the trap for rat, these also will show what appears superficially as something appealing and encircle the person inescapably. emperumAn next asks him “You know that you should not get caught in this trap. Did you not prevent your eyes, ears etc from going towards them?” AzhwAr responds saying …
+
+**pulangaL aindhum venRilEn** – while I was pulled by sensory organs such as eyes, ears etc, I went around, under their control, without winning over them. Hasn’t the power of sensory organs been mentioned in bhagavath gIthA SlOkam 2-60 too? “*yathathO hyapi kaunthEya purushasya vipaSchitha*: l *indhriyANi pramAthIni haranthi prasabham mana*: ll” (Oh, the son of kunthi! The mind of even the wise people, who have engagement (with yOgam) is pulled strongly by the sensory organs). thaiththirIya nArAyaNam says “*dharmENa pApam apanudhathi*” (By engaging in puNya karma, one rids of one’s sins). emperumAn further asks him “bruhadhAraNya upanishath 6-4-23 says ‘*thasmAdh Evamvith SAnthO dhAntha uparathas thithikshus* l *samAhithO bhUthvA AthmanyEvAthmAnam paSyEth* ll’ (Thus, one who knows like this, would be one who has controlled his internal and external sensory perceptions, who does not have desire (in deeds which are carried out with an end benefit in mind), with a patience, with a mind which is not muddled and who sees the supreme being (as indwelling soul) within his AthmA). In such instances, vEdhas teach a person the ways to control sensory organs. Have you not learnt those vEdhams?” AzhwAr replies …
+
+**nalangaLAya naRkalaigaL nAlilum navinRilEn** – *nalangaLAya kalaigaL* are the former parts of vEdhas which show the way to people depending on the predominance quality among *sathva* (noble), *rajas* (passionate) and *thamas* (ignorance) possessed by them, just as it has been said in bhagavath gIthA 2-45 “*thraiguNya vishayA vEdhA*: *nisthraiguNyO bhavArjuna*” (Oh arjuna! vEdhas were created for people who have one of three qualities of sathva, rajas and thamas, in excess; let you be one without sathva guNa which is admixed with rajas and thamas guNas) \[in other words, let you have only sathva guNa, without any trace of rajas and thamas\]. These vEdhas shower affection equivalent to that shown by a thousand parents, ordaining the means to achieve the end-goal. *naRkalaigaL* are the later part of vEdham, relating to vEdhAntham, the end portions of vEdhas, which focus on mOksham and the means for reaching mOksham. AzhwAr says that he has not learnt any of the four vEdhas and their vEdhanthams. *naviludhal* – to learn; *kalai* – vEdham. The implied meaning is that the benefit of carrying out deeds will result only for those who recite vEdhams and that it is only with such deeds that sensory organs could be won over. AzhwAr implies that he is too far from winning over sensory organs.
+
+When emperumAn asks him “Why have you not recited vEdhams which are the first means for winning over sensory organs?” AzhwAr replies …
+
+**kulangaLAya IriraNdil onRilum piRandhilEn** – it is not because of an indifferent mind that I did not engage with vEdhas. Since I was not born in a clan which is qualified to recite vEdhas, I did not engage with them. Only those who are born in brAhmaNa, kshathriya and vaiSya varNams can learn vEdhams. Even for those in the fourth varNam of SUdhras, by assisting the first three varNas, they could get rid of their sins and may get to win over their sensory organs. SUdhras have engagement in cooking activity \[in the past, this was the case\]. But I was not born in any of these four varNas, says AzhwAr. He was born to bhArgava rishi, a highly qualified brAhmaNa rishi. How could he then say that he was not born in any of the four varNas? Just as krishNa, who was born in the kshathriya clan of yadhu, considered the cowherd clan who brought him up, as his clan, since AzhwAr was brought up by a person who was engaged in bamboo craft, he considers himself to be outside the four varNas. Did not parASara maharishi too say in SrI vishNu purANam 5-20-49? “*ayam sa kathyathE prAgyai*: *purANArtha viSAradhai*: l *gOpAlO yAdhavam vamSam magnamabhyudhdharishyathi* ll” (\[krishNa\] is celebrated as gOpAlan (one who tended to cows) by great wise people in the meanings of purANas; he is going to uplift the clan of yadhu which had been languishing for long). pramANams (authentic texts) too say “*sa pithA yasthu pOshaka*:” (only he who nurtures a child well is considered as the father), confirming that more than the one who gave birth, only he who nurtures and brings up the child is considered as the father of the child.
+
+Instead of considering the meaning for the pAsuram starting with *poRiyilEn*, going down from one reason to another just as it had been mentioned at the beginning, we could also derive the meaning in the way that the pAsuram has been composed, starting with *kulangaLAya IriraNdil* …. viz. – Since I was not born in any of the four varNas, I was not qualified to recite vEdham which is only for those born in the first three varNas. Since I did not recite the vEdhams, I did not understand the meanings of vEdhams. Due to that, since I did not carry out activities mentioned in the vEdhAnthams, the second part of vEdhams, I could not win over my sensory organs. Due to that reason, I got caught in worldly pursuits such as Sabdham etc.
+
+emperumAn asks him further “If you do not have the means to prevent engaging with worldly pursuits such as Sabdham etc, what have you thought of, as your means for getting uplifted?” AzhwAr says
+
+**punidha** – Oh, one who is capable of purifying others! Don’t you have the sanctity in you with which you could purify those lowly people who do not have anything in them to purify themselves after engaging with worldly pursuits such as Sabdham etc? The implied meaning is that emperumAn’s grace will stand in the place of birth in a superior clan, the resultant connection with vEdham and the resultant carrying out of deeds in line with the meanings of vEdhams.
+
+**ninnilangu pAdhamanRi maRRor paRRilEn** – your divine feet are such splendorous that they will remove darkness to any extent. Apart from those divine feet, which shine even more because of the mercy which they shower on the deficient people who do not have anything in themselves, I do not have any other means.
+
+**em IsanE** – Oh one who fulfils the tasks through your relationship with people like us who do not have anything in them and who do not have anyone to protect them!
+
+Next, we will take up the 91^(st) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -17929,6 +23556,69 @@ There is another difference. While Sītā was in the Aśoka grove she had at lea
 
 A final distinction sharpens the prayer. Sītā wanted to come and remain where Rāma was. The Āḻvār asks the Lord to come and remain inside him without departure. If Sītā merely had to be brought to Rāma, Rāma could in principle have sent someone to escort her, yet in accordance with her heart He Himself came. But if the Lord must be placed inside the Āḻvār, where can the Āḻvār go to accomplish that? The Lord Himself must come. Hence: "Never remove Yourself from within me."
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr in his divine mind “Just as it has been said in pUrvamImAmsA 3-7-19 ‘*SAsthraphalam prayOkthari*‘ (One who carries out activities will reap the benefits mentioned in SAsthram), when you are the one who is going to benefit, should you not make attempts to clear the hurdles for attaining your benefit? Why do you say that ‘there is no means other than your divine feet’?” AzhwAr responds saying “There is an old narrative for this, viz. when sIthAp pirAtti was in aSOka vanam, she did not kill the demons in order to attain you. Only if she had made any attempt like that on her own should I make an effort. Hence, you should not say ‘You should make efforts to protect yourself’ and discard me, who does not have any other refuge and who does not have anything with me”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paN* – musical tunes such as *kuRinji, gAndhAram, kAmaram* etc  
+*ulAvu* – being in abundance  
+*men* – being soft  
+*mozhiyAL* – one who speaks  
+*padai* – shining like the weapon sword  
+*thadam* – being wide  
+*kaNAL poruttu* – for the sake of SrI janakarAjan’s divine daughter who has eyes \[like the above\]  
+*eNNilA* – countless  
+*arakkarai* – demons  
+*neruppinAl* – with the fire of arrows  
+*nerukkinAy* – one who killed, you  
+*kaN* – my guide  
+*alAl* – other than you  
+*or kaNNilEn* – I do not have any other guide  
+*kalandha* – appropriate for the heart  
+*maRRu suRRamilEn* – I do not have other relative relatives  
+*eNNilAdha* – countless  
+*mAya* – Oh one who has amazing power  
+*ninnai* – you (possessing omnipotence)  
+*ennuL* – from me  
+*enRum* – at any point of time  
+*neekkal* – you should not separate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sIthAp pirAtti, the divine daughter of King janakan, has wide eyes which shine like a sword, speaks softly and has abundant musical tunes. For her sake, you killed countless demons with the fire of arrows. I do not have anyone other than you to guide me. Oh, one who has amazing power! You, who are omnipotent, should not separate yourself, from me, at any point of time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**paNNulAvu menmozhi** – one who has a soft way of speaking, with musical tunes. Does she not have the beauty of speaking, just as mentioned by SrI rAma, during his separation from sIthAp pirAtti, to hanuman, in SrI rAmAyaNam sundhara kANdam 66-15? “*madhurA madhurAlApA kimAha mama bhAmini* l *madhvihInA varArOhA hanuman kathayasva mE* \|\|” (Oh hanuman! What message did sIthai, who is sweet, who has sweet words, who is beautiful, who is distinguished for enjoyment and who is separated from me, convey for me? Please say that). In a further pAsuram of this prabandham (105), he is going to speak about periya pirAttiyAr “*paNNai venRa insol mangai*” (one who speaks words which will win over musical tunes).
+
+**padaith thadangaNAL poruttu** – for the sake of SrI janakarAjan’s divine daughter, who has eyes which are as expansive and are sharp like a sword. Did not SrI rAmapirAn too say that he cannot live even for a moment, separated from the beauty of her eyes, just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 66-10? “*chiram jIvithi vaidhEhi yadhi mAsam dharishyathi* l  
+*na jIvEyam kshaNamapi vinA thAmasithEkshaNAm* ll” (If sIthAp pirAtti can survive for a month \[without me\], she would be considered to be capable of living for a long time. I cannot survive, without her dark eyes, even for a moment). Thus, the opinion is that sIthAp pirAtti has beauty in her speech and her eyes, without which emperumAn cannot sustain himself even for a moment. AzhwAr was going to speak about the absence of any means with him, to uplift himself. But, the purpose of his speaking about the eminence of pirAtti is to emphasise that AthmA, which is without any connection with *achith* (physical form), is as dear to emperumAn as are periya pirAtti and SrI kausthubam \[SrI kausthumam is the divine jewel worn by emperumAn, representing all the AthmAs\]. After gaining knowledge \[about emperumAn\], isn’t AthmA, residing in the body, similar to sIthAp pirAtti staying in aSOka vanam, being unable to tolerate the imprisonment?
+
+**eNNilA arakkarai** – should AthmA be protected \[by emperumAn\] only if it has countless enemies like sIthAp pirAtti? If there are only enemies similar to the five sensory organs which I have, should I not be protected?
+
+**neruppinAl nerukkinAy kaN** – this could be construed as: you, who rained arrows on the demons and destroyed them with that fire of arrows, are my guide. Else, this could be construed as: you, who had sent hanuman as your arrow, just as it had been mentioned in SrI rAmAyaNam sundhara kANdam 1-39 “*yathA rAghava nirmuktha*: *Sara*: *Svasanavikrama*: l *gachchEth thadhvadh gamishyAmi lankAm rAvaNa pAlithAm* ll” (Just like the arrow, shot by SrI rAma, moves like one’s breath (without anyone being aware of it), I will enter lankA which is protected by rAvaNa), burnt lankA and made the demons to shiver in fear, are my guide. Through this, it is hinted that “You should burn down my hurdles and destroy them”.
+
+**alAlor kaNNilEn** – just as it has been said in SrI rAmAyaNam yudhdha kANdam 120-15 “*lOkAnAm thvam parO dharmO vishvaksEnaS chathurbhuja*: l *SArngadhanvA hrushIkESa*: *purusha*: *purushOththama*: ll” (You are the most righteous, among all the worlds; you have the army which spreads everywhere; you are together with four shoulders; you are the controller of the bow, SArngam; you are the one controlling all the senses; you are praised as purusha and purushOththama), there is no one to guide me other than you, who are the most eminent and readily available means. This AzhwAr too mercifully mentions just like nammAzhwAr did in thiruvAimozhi 3-6-8 “*dhayaradhaRku magan thannaiyanRi maRRilEn thanjamAgavE*” (I do not have anyone as refuge other than the son of emperor dhaSarathan). While pirAtti had the power to protect herself, she did not, in line with her nature of being totally dependent on emperumAn, just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 22-20 “*asandhESAththu rAmasya thapasaSchAnubAlanAth* l *na thvA kurmi dhaSagrIva bhasma bhasmArha thEjasA* ll” (Oh, one who is fit to be burnt down to ashes! Since rAmapirAn has not given me an order, since I have to protect my *pAthivrathya dharmam* (that I should look up to my husband to protect me), I have not burnt you down with the power of my *pathivrathAgni* (the fire of my vow of being totally dependent on my husband for my protection)). AzhwAr says that when he does not even have any power, how could he protect himself?
+
+**kalandha suRRam maRRilEn** – he says that he does not have any relative who is appropriate for his heart. My parents, who gave birth to me, left me in the forest saying ‘Let emperumAn protect him’. I had given up my parents who nurtured me \[since then\], just as it has been mentioned in vihagEndhra samhithai 22 as well as in SaraNAgathi gadhyam “*pitharam mAtharam dhArAn puthrAn bandhUn sakIn gurUn* l *rathnAni dhanadhAnyAni kshEthrANi cha gruhANi cha* ll *sarvadharmAmScha santhyajya sarvakAmAmScha sAksharAn* ll *lOkavikrAntha charaNau SaraNam thE’vrajam vibhO* ll” (Oh bhagavAn! Leaving aside father, mother, wife, children, relatives, friends, teachers, gems, wealth and food grains, fields, houses, all the means \[to attain you\] and all the benefits including *kaivalyam* \[where the AthmA enjoys itself\], along with any impression in these, I take refuge under your divine feet which had mercifully measured the worlds). Thus, just as lakshmaNa said in SrI rAmAyaNam ayOdhyA kANdam 58-31 “*aham thAvan mahArAjE pithruthvam nOpalakshayE* l *bhrAthA bharthA cha bandhuScha pithA cha mama rAghava*: ll” (I have not considered dhaSaratha maharAja as my father; for me, rAghava (SrI rAma) himself is my elder brother, nourisher, relative and father), AzhwAr says that emperumAn himself is all relationships to him. When pirAtti was alone in aSOka vanam, hanuman came and registered his presence. AzhwAr says that he has none other than emperumAn to even look at him with affection. emperumAn asks AzhwAr “sIthAp pirAtti had the distinction of having been born in a great clan. You said that you were not born in any of the four varNas. \[How do I help you, then?\]” AzhwAr says
+
+**eNNilAdha mAya** – aren’t you one with inestimable amazing power? The meaning for this is: your power is such that you could grant mOksham to a lowly creature such as jatAyu (a bird) which was not qualified to recite vEdhams. When rAvaNan was ruling lankA on the other side of the ocean, without any trouble, emperumAn coronated his brother vibhIshaNa on this side of the ocean. Did he see the clan of vibhIshaNa’s birth when he did that? When emperumAn persisted, saying “sIthAp pirAtti was very knowledgeable, just as it has been brought out in SrI rAmAyaNa ayOdhyA kANdam 26-4 SlOkam “*dhEvakAryam svayam kruthvA kruthagyA hrushta chEthanA* l *abhigyA rAja dharmANAm rAjaputhram prathIkshathE* ll” (sIthAp pirAtti who knows returning a favour, who was happy in her divine mind and who knows the regal duties, carried out worship of emperumAn and was awaiting the arrival of the son of emperor)” AzhwAr says just as it has been said in perumAL thirumozhi 10-10 “*anRu charAcharangaLai vaigundhaththERRi*” (On that day when SrI rAma ascended to parama padham, he took with him all the chEthana (souls with knowledge) and achEthana entities (souls without knowledge)) “did you examine the levels of knowledge of those in ayOdhyA when you took everyone with you to paramapadham?”
+
+**ninnai ennuL neekkal** – you should not separate yourself, who is capable of everything, from me, who is not capable of anything, by showing the absence of means etc in me.
+
+**enRumE** – the implied meaning is that even when I, out of bewilderment, go after any means to attain you, you should not separate yourself from me.
+
+Next, we will take up the 92^(nd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९२ विडैक्कूलङ्गळेऴडर् त्तु
@@ -18124,6 +23814,75 @@ The accepted reading is *kaṭaintu*, "having churned," which is both widespread
 
 *Añcal* is a negative imperative of the same grammatical type as the earlier *mayakkal*, "do not delude," and *nīkkal*, "do not remove." It means *añcēl*: "Do not fear." The Āḻvār wants not only protection but the audible divine assurance that removes the fear of future abandonment.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr, in his divine mind “You say that I should not separate from you. What have you done in our matter that we should not separate from you? What is it that we should do for you?” AzhwAr replies “I, not having any other refuge, surrendered to your divine feet, which are the natural means \[to attain you\]. Just as you had said in bhagavath gIthA 18-66 “*sarvadharmAn parithyajya mAmEkam SaraNam vraja* l *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha*: ll” (Giving up all righteous paths (which are considered as means), along with their impressions, attain me alone, as the means; I will liberate you from all your sins; do not grieve), you should mercifully say ‘Protecting you is my responsibility. There is no need for you to fear’”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mun* – at the start  
+*vElai* – having waves  
+*nIr* – huge ocean  
+*padaiththu* – created  
+*adhil kidandhu* – reclining on thiruppARkadal (milky ocean) which was a part of that huge ocean  
+*kadaindhu* – (for the sake of celestial entities) churned it  
+*adaiththu* – blocked (salty ocean, another portion of that ocean, during rAmAvathAram)  
+*vidai kulangaL Ezhu adarththu* – being victorious over seven different types of bulls  
+*venRi* – being victorious  
+*vEl* – looking like spear  
+*kaN* – having eyes  
+*mAdharAr* – nappinnaip pirAtti’s  
+*kadi kalandha* – being fresh and fragrant  
+*thOL* – shoulders  
+*puNarndha* – one who embraced  
+*kAli Aya* – Oh cow herd, who tends to cows!  
+*ninRanakku* – to you  
+*adaikkalam pugundha* – one who surrendered  
+*ennai* – (one without any other refuge) me  
+*anjal enna vENdumE* – you should mercifully say a word “Do not fear”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+At the beginning of creation, you created the huge ocean and reclined on the milky ocean and churned it, which forms a part of that huge ocean. During the time of your incarnation as SrI rAma, you blocked a portion of that ocean which was salty. You won over seven bulls of different classes and embraced the fresh and fragrant shoulders of nappinnaip pirAtti who had victorious, spear-like eyes. Oh cowherd, who tends to cows, you should mercifully say a word “Do not fear” to me, who has surrendered to you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vidaikkulangaL Ezhadarththu …..** – the pAsuram has to be transposed as *“mun vElai nIr padaiththu adhil kidandhu kadaindhu adaiththu vidaikkulangaL Ezhadarththu venRi vEl kaN mAdharAr kadikkalandha thOL puNarndha kAliyAya*! *ninRanakku adaikkalam pugundha ennai anjal ennavENdum*” and get the meaning.
+
+**mun vElai nIr padaiththu** – At the beginning of creation, creating the ocean which is full of water and which has spread out everywhere, just as it has been mentioned in manu smruthi 1-8 “*sO’bhidhyAya SarIrAth svAth sisrukshur vividhA*: *prajA*: *l* *apa Eva sasarjAdhau thAsu bhIjam (vIryam) avAsrujath* ll” (Desiring to create many species of prajAs (creations) from his divine form, that paramAthmA (supreme entity) through his *sankalpam* (thought), created water first; in that water, he planted the seed (of his power)). The term *vElai* will refer to boundary as well as waves; *nIr* refers to ocean; the term *vElai nIr* will thus refer either to the boundary of ocean or to ocean with agitating waves.
+
+**adhil kidandhu** – reclining on it. Reclining on the milky ocean with the thought “If these jIvas (various creations) who have been created, wish to attain us, we \[the plural form refers only to emperumAn\], apt to be surrendered to, should not be in parama padham which cannot be approached by them but in a place which they can come to”.
+
+**kadaindhu** – As a result of his reclining in the milky ocean, when the celestial entities lost their wealth which disappeared in the milky ocean, and came to him for help, just as it has been said in SrI vishNu purANam 1-9-65 “*praNAma pravaNA nAtha dhaithya sainya parAjithA*: l *SaraNam thvAmanuprApthA*: *samasthA dhEvathEgaNA*: ll” (Oh lord! We, the assembly of all the celestial entities, who were won over by the demonic entities, were engaged only with bowing down to you and have taken refuge under you), he churned the ocean for their sake and redeemed all their wealth.
+
+**adaiththu** – when the demon rAvaNa et al crossed all the boundaries of acceptance \[of good behaviour\] and seized the worlds of celestial entities, emperumAn incarnated as SrI rAma to destroy those demons. At that time, he \[built a dam across the ocean and\] blocked a part of that ocean.
+
+**vidaikkulangaL …… kAliyAya** – the pAsuram further says that apart from helping celestial entities such as brahmA et al during their times of danger by being apt to be taken refuge under, in order to manifest himself to human beings who are much lower than the celestial entities \[in terms of knowledge and efforts\], he incarnated as kaNNan \[krishNa\] and protected them too.
+
+**vidaikkulangaL Ezhadarththu** – instead of saying *vidaiyEzhadarthtu* (overcoming seven bulls) or *vidaikkulamadarththu* (overcoming the group of bulls), what is the reason for using the term *vidaikkulangaL Ezhadarththu* (controlling seven classes of bulls)? emperumAn had said in bhagavath gIthA 4-13 “*chAthurvarNyam mayA srushtam guNakarma vibhAgaSa*: l *thasya karthAramapi mAm vidhyakarthAramavyayam* ll” (This world, starting with the four *varNams* (classes) had been created by me, with the divisions based on (sathva, rajas, thamas) guNas and deeds (based on Samam and dhamam). Even though I have carried out this creation, know that I, who am without any karma (deeds) am non-doer). Just as there are differences among people, there are differences among animals too. Thus, there are bulls from different types among those seven bulls which emperumAn controlled at the same time, in order to remove the hurdles which were in the way of his marrying nappinnaip pirAtti. The term *kulam* refers to *varNam* (class) or *jAthi* (type). This AzhwAr too had said in the earlier pAsuram “*kulangaLAya IriraNdll onRilum piRandhilEn*“, equating the word *kulam* with varNam.
+
+**venRiveL kaN mAdharar kadikkalandha thOL puNarndha kAliyAya** – your \[emperumAn’s\] eyes are such that they will win over anything or anybody, just as it has been brought out in jithanthE SlOkam 1-1 “*jithanthE puNdarIkAksha namasthE viSvabhAvana* l *namasthE’sthu hrushIkESa mahApurusha pUrvaja*: ll” (Oh, one who has eyes which are like reddish lotus! (This Athma entity) has been won over by you; (this) is not mine; Oh, one who created the worlds! Oh, one who controls all the sensory perceptions! Oh, one who is magnanimous! Let this (Athma entity) remain only for you and not for me). chAndhOgya upanishath 3-14-2 says of emperumAn “*sarva gandha*: *sarva rasa*:” (he is the repository of all the good fragrances and all the good tastes) and in thiruvAimozhi 9-9-9 “*thUdhu sey kangaL*” (with eyes which are like messengers). While your eyes are capable of winning over everyone, nappinnaip pirAtti is capable of winning over you through her eyes. Oh, one who embraced her fragrant shoulders and gave protection to the cows which were looking up to you for their protection, making her happy and considering that act too to be for your benefit!
+
+**kadikkalandha thOL** – emperumAn is considered as the repository of all fragrances as brought out in chAndhOgya upanishath 3-14-2 “*sarva gandha*: *sarva rasa*:” (he is the repository of all the good fragrances and all the good tastes). The implied meaning in this verse “*kadikkalandha thOL”* is that nappinnaip pirAtti’s fragrant shoulders will shower fragrance to emperumAn’s divine form too. The term *kadi* will refer to beauty as well as fragrance. Since pirAtti is at the boundary of adolescence, matching his youthful state, just as it has been mentioned in the saying – “*yuvathiScha kumAriNI*” (being more in the stage of an adolescent, with a little bit of youthfulness), being appropriate for her stage of being a *mangai* (one who is around 12 to 13 years of age), he \[emperumAn\] is in the stage, as said in rig vEdha ashtakam 2-2-25 “*yuvA’kumAra*:” (one who is more in the stage of youth, with a little bit of adolescence), we can consider the meaning for *kadi* here as beautiful too.
+
+**venRivEl kaN** – eyes which are like a spear, causing victory.
+
+**ninRanakku adaikkalam pugundha ennai** – instead of surrendering to para stage (as in SrI vaikuNtam) or vyUha stage (as in thiruppARkadal) or other vibhava (incarnations) stages, I surrendered to you in your incarnation as kaNNan (krishNa).  It has been mentioned in SvEthAsvathara upanishad 6-18 “*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l *tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham prapadhyE* ll” (I, desiring to attain mOksham (SrI vaikuNtam), surrender to that supreme entity, who initially created brahmA and who instructed him all the vEdhams) that parama purushan who is the causative factor for the worlds is apt to be surrendered to. In the pramANam seen under the term *kadaindhu* SrI vishNu purANam SlOkam 1-9-65, it has been mentioned that kshIrAbdhinAthan is apt to be surrendered to. In the SrI rAmAyaNam yudhdha kANdam 120-15 SlOkam “*lOkAnAm thvam parO dharmO vishvaksEnaS chathurbhuja*: l  
+*SArngadhanvA hrushIkESa*: *purusha*: *purushOththama*: ll” (You are the most righteous, among all the worlds; you have the army which spreads everywhere; you are together with four shoulders; you are the controller of the bow, SArngam; you are one controlling all the senses; you are praised as purusha and purushOththama), it has been mentioned by sages that SrI rAma is apt to be surrendered to. Instead of surrendering to these forms, just as you \[emperumAn\] had said in bhagavath gIthA 18-66 “*sarvadharmAn parithyajya mAmEkam SaraNam vraja* l *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha*: ll” (Giving up all righteous paths (which are considered as means), along with their impressions, attain me alone as the means; I will liberate you from all your sins; do not grieve), I have surrendered to your divine feet.
+
+**ennai** – me, who has no other refuge. a*daikkalam pugudhal* refers to attaining emperumAn with the thought that emperumAn is responsible for everything. ALavandhAr too, in his sthOthra rathnam 60^(th) SlOkam, mercifully says “*pithA thvam mAthA thvam dhayitha thanayasthvam priyasuhruth* *thvamEva thvam mithram gururasi gathiSchAsijagathAm* l *thvadhIyas thvadhbhruthyas thavaparijanas thvadhgathiraham* *prapannaSchaivam sathyahamapi thavaivAsmi hi bhara*: ll” (you are the father to all the worlds; you are the mother too; you are the dear son too; you are the good-hearted friend too; you are the equal (to whom secrets too can be told); you are the teacher; you are the means (and the benefit) too. I, on the other hand, am yours; I am your servitor; I am your slave; I have you as my most cherished benefit; I have you as my means; when I am like this, am I not apt to be protected by you?)
+
+**anjalenna vEndumE** – just as you had told arjunan not to grieve, in the charama SlOkam (bhagavath gIthA 18-66), you should tell me too, not to grieve, without looking at your eminence and my lowliness as well as the abundance of hurdles for me, in attaining you, such as ignorance, karma (past deeds) etc. You had mercifully said in that charama SlOkam “Attain me alone as the means” For you who told arjuna “I will liberate from you from all sins, do not fear”, is it difficult to tell me the same?
+
+Next, we will take up the 93^(rd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९३ शुरुम् परङ्गु
@@ -18314,6 +24073,64 @@ _nāga-paryaṅkam utsṛjya hy āgato madhurāṃ purīm ||*
 Because Brahmā could not repeatedly obtain leisure to visit the Milk Ocean for worship, that same Lord was established for him in an *arcā* form in Brahmā's own realm. He then came to Ayodhyā, and ultimately to the midst of the Kāverī, where He is known as Raṅganātha. The forms are not unrelated deities; the same Supreme Lord moves through these modes of accessibility.
 
 "So that iron should be destroyed" may refer to iron forts, armor, weapons, or to the iron-hard bodies of the rākṣasas. His arrows were so fierce that whatever they penetrated became heated and split apart. Thus Rāma's martial power and Raṅganātha's tender accessibility belong to one and the same Lord whom the Āḻvār approaches.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had told emperumAn *‘adaikkalam pugundha ennai anjal enna vENdumE’* in line with the assurance given in bhagavath gIthA 18-66 charama SlOkam “*mA Sucha*:” (do not grieve), granting him refuge. When emperumAn asks him “Is that enough?” AzhwAr says “I sought refuge from you, who are the readily available means, so that you will not separate me from you, asking me to seek other means. That is not enough. You should show mercy on me such that I, desirous of enjoying your distinguished sweetness, give up all the other matters and enjoy only you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*karumbu irundha* – (on all sides) being naturally sweet like sugar cane  
+*kattiyE* – Oh one who is like a block of sugar!  
+*kadal* – in the milky ocean  
+*kidandha* – reclining  
+*kaNNanE* – Oh one who is easily approachable!  
+*irumbu* – on the bodies of enemies which are like firm iron  
+*aranga* – to sink deeply  
+*vem saram* – cruel arrows  
+*thurandha*– shot  
+*vil* – one who has the bow  
+*irAmanE* – Oh the divine son of emperor dhaSarathan!  
+*arangavANanE* – Oh the protector of SrIrangam!  
+*surumbu* – beetles  
+*arangu* – settled  
+*thaN* – being comfortable  
+*thuzhAy* – the divine thuLasi  
+*thudhanidhu alarndha* – blossoming on contacting  
+*pAdhamE* – only your divine feet  
+*virumbi* – being desirous of  
+*ninRu* – always remaining  
+*iRainjuvERku* – to me, who is praying  
+*irangu* – you should mercifully shower your grace
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is like a block of sugar, being naturally sweet on all sides! Oh, one who is easily approachable while reclining on the milky ocean! Oh, one who is the divine son of emperor dhaSarathan, having a bow from which you shot arrows which sank deeply on the firm, iron-like bodies of enemies! Oh, the protector of SrIrangam! The comfortable, divine thuLasi, on which beetles have settled, blossoms on coming into contact with your divine feet. You should mercifully shower your grace on me, who is desirous of always praying to such divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**surumbu arangu thaN thuzhAy thudhaindhu alarndha pAdhamE**– only the divine feet on which divine thuLasi garland, which is invigorating and on which beetles have settled, shines after blossoming. Through this verse, the following three are indicated: (1) only that entity who has divine thuLasi as a garland is the supreme entity. (2) Just as the divine thuLasi becomes fresh and blossoms on being together with emperumAn’s divine feet, even for those attain his divine feet, freshness and effect of blossoming will result. (3) Since they are decorated with the divine thuLasi, emperumAn’s divine feet have unmatched sweetness.
+
+**virumbi ninRu iRainjuvERku irangu** – you should shower your grace on me who has started to enjoy you, after getting the desire to enjoy you. You should show your mercy and shower your grace on me saying“Let him come out of all the worldly pursuits which destroy his basic nature; let him enjoy me”. By doing this alone, my soul will get uplifted; hence, you should certainly do this.
+
+**arangavANanE** – Oh one who is reclining in SrI rangam, being its lord! The purpose of your reclining in the temple is only to remove, through your beauty, the involvement with worldly pursuits and to create an involvement with you, for those who not have the means in them for protecting themselves, and who have started enjoying you. Just as thoNdaradippodi AzhwAr said in his thirumAlai 16^(th) pAsuram “*pOdharE enRu sollip pundhiyil pugundhu thanpAl Adharam perugavaiththa azhagan*” (emperumAn’s beauty is such that it will make one to be amazed and to get involved with matters related to him), this AzhwAr too says that it is emperumAn’s beauty which is our means as well as our end goal.
+
+**karumbirundha kattiyE** – AzhwAr says that the teacher who created this interest in him towards emperumAn was his \[emperumAn’s\] sweetness only. Oh, one who is like a sugarcane, being naturally sweet on all sides! The term *katti* emphasises the fact that like sugarcane, there is no part which has to be discarded or which is unwanted, in emperumAn. The usage of the term *“karubu pOl irundha*” indicates that unlike a block of sugar which needs to be heated in order to get the sweetness all around, emperumAn is sweet by his nature. The meaning here is that he is like the naturally sweet block of sugar.
+
+**kadal kidhandha kaNNanE** – Oh, one who is reclining in the milky ocean! This indicates the root cause for the incarnation of periya perumAL (the presiding deity in SrI rangam). He says “Oh, one who has the simplicity to come down mercifully to recline in the milky ocean for removing the hurdles of your followers, even before they had prayed to you”. Since emperumAn is reclining in the milky ocean in order to remove the hurdles of brahmA often, this indicates that the simplicity and beauty, seen in emperumAn in thiruppARkadal, are seen in periya perumAL too.
+
+**irumbaranga venjaram thurandha vil irAmanE** – oh the divine son of emperor dhaSarathan, who holds the bow, with which you shot the fiery arrows which sank deeply on the bodies of enemies, which were firm, like iron! Through this verse, it is indicated that the valour and beauty of the divine son of emperor dhaSarathan are very much seen in periya perumAL, just as it has been mentioned by thoNdaradippodi AzhwAr in thirumAlai 11 “*nam sEvaganAr maruviya periya kOyil*” (the eminent temple where one, who is our lord and who is a great warrior, came to reside fittingly). Wasn’t the valour and beauty of the divine son of emperor dhaSarathan spoken of in SrI rAmAyaNam ayOdhyA kANdam 83-8 too “*mEghaSyAmam mahAbAhum sthirasathvam dhrudavrutham* l *kadhA dhrakshyAmahE rAmam jagatha*: *SOkanASanam* ll” (When will we see SrI rAma, who is dark like a cloud, who has long hands, who has firm strength, who has firm penance and who removes sorrows of the people?). The implied meaning for this verse is – when you are the ordained lord, you are in proximity, you are with unmatched sweetness and you are with the nature of destroying enemies and when I have the inclination towards you, there is no reason for me to lose out. Hence, you should mercifully shower your grace.
+
+The pAsuram should be rearranged as *kadal kidandha kaNNanE* – *irumbaranga venjaram thurandha vil irAmanE* – *arangavANanE* – *surumbu arangu thaN thuzhAy thudhaindhu alarndha pAdhamE* – *virumbi ninRu iRainjuvERku irangu* to get the correct sequence of meaning.
+
+Next, we will take up the 94^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -18542,6 +24359,74 @@ But if the Lord is firmly established in the mind, every object can be received 
 
 The final words are crucial: "I too am You; and besides that, You are our Lord." They prevent the preceding identifications from being misunderstood as absolute identity in which the world literally becomes the substance of Brahman or Brahman transforms into the world. The unity intended is the Viśiṣṭādvaita relation of body and self, *śarīra-ātma-bhāva*. The world and the individual self are His body: sustained by Him, governed by Him, existing for His purposes. Even their properties are dependent upon Him. Yet He remains their Lord and inner Self, distinct from them as their ruler. Thus the verse simultaneously affirms unity and preserves the real distinction required by lordship.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr in his divine mind “While you should have asked me ‘Please remove all the hurdles which prevent me from enjoying you, grant all which facilitate that enjoyment and conduct it such that there is no break in that enjoyment’, you are merely asking me to have mercy on you. Is that enough?” AzhwAr says “Since there is no entity which is not an attribute to you and since there is no entity which is fully independent of you, once you take mercy on me, whatever you had told me at the beginning will happen to me”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*uRakkamOdu* – along with sleep  
+*uNarchchi* – being awake  
+*nI* – under your control  
+*vaLam* – being beautiful  
+*kadal* – the ocean’s  
+*payanum* – nectar and rubies \[wealth of the ocean\] which are beneficial  
+*nI* – under your control  
+*Anil mEya* – derived from cow  
+*aindhum* – five materials  
+*nI* – under your control  
+*avaRRuL* – among those entities  
+*ninRa* – remaining  
+*thUymai* – the sacredness too  
+*nI* – under your control  
+*Unil mEya* – present inside the body  
+*Avi* – the five types of vital airs  
+*nI* – under your control  
+*vAninOdu* – along with the ethereal layer  
+*maNNum* – earth too  
+*nI* – under your control  
+*yAnum* – I too (bound to this samsAram)  
+*n*I – am your attribute  
+*irAmanE* – Oh, the divine son of emperor \[dhaSarathan\]!  
+*adhanRi* – apart from those  
+*empirAnum nI* – you are the controller for us too, who do not have any means with us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Sleep, along with wakefulness, is under your control. Nectar, rubies etc, which are present in the beautiful ocean, are under your control. The five materials which are derived from the cow are under your control. The sanctity within those five materials is also under your control. The five types of vital airs, present inside the body, are under your control. Ethereal layer, along with earth, is under your control. I too, bound to this samsAram, am your attribute. Oh, the divine son of emperor \[dhaSaratha\], apart from that, you are the controller of us too, who do not have any means with us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+The pAsuram has to be rearranged as *uRakkamOdu uNarchchi nI – vaLangadal payanum nI* – *Anil mEya aindhum nI*, *avaRRuL ninRa thUymai nI* – *Unil mEya Avi nI* – *vAninOdu maNNum nI* – *yAnum nI adhanRi empirAnum nI irAmanE* to get the cogent meaning.
+
+**uRakkamOdu uNarchchi nI** – Due to excessive level of *thamO guNam* (quality of ignorance, laziness, sleep etc) the minds of people, since time immemorial, have been in a state of sleep when the brain becomes blunt. When the *sathva guNam* (noble quality) is in excess, knowledge manifests itself. These two states \[of ignorance and wakefulness\] are under your \[emperumAn’s\] control. Through this, it is implied that since you control ignorance, which is the reason for getting involved with worldly pursuits such as Sabdham (sound) etc and knowledgeable state, which is the reason for engagement with you, your mercy alone is the means \[to attain you\]. This has been mentioned in mANdUkya kArikai too “*anAdhi mAyayA supthO yadhA jIva*: *prabudhyathE*” (when jIvAthmA, who is sleeping due to the timeless illusion of samsAram, awakens); since those who do not have knowledge resemble those who sleep, the act of sleeping is considered as being ignorant, in this context.
+
+**vaLam kadal payanum nI** – ocean, which attracts those who see it, has materials such as ambrosia, rubies etc; these materials were formed due to your *sankalpam* (resolution; oath). Symbolically, this example extends to all benefits. Thus, since it says that materials which are bound to samsAram and which are hurdles in reaching you are under your control, if you show mercy on me, these hurdles will disappear.
+
+**Anil mEya aindhum nI** – SAsthrams (sacred texts\] say that there are five materials which are obtained from the cow, and which purify people: (1) cow’s dung, (2) cow’s urine, (3) cow’s milk, (4) curd from its milk and (5) ghee obtained from that curd \[through churning and clarifying the resultant butter\]. These five materials, called as *pancha gavyam*, are under your control.
+
+**avaRRuL ninRa thUymai nI** – the sanctity, associated with those five materials \[obtained from cow\] resulted due to your *sankalpam*. Sacredness to any entity comes due to its association with you. Since brAhmaNas and cow are instrumental for worshipping emperumAn, they are cited as cause for sanctity. It is pertinent to recall the pramANam (authentic text) here “*brAhmaNAnAm gavAnchaiva kulamEkam dhvidhAkrutham* l *anyathra manthrAs thishtanthi havir anyathra thishtathi* ll” (brAhmaNas and cows are two subdivisions of the same class (of the clan of rituals). In one subdivision, of brAhmaNas, manthrams (which are used in rituals) are present; in the other subdivision, of cows, havis (such as ghee etc which are used in the rituals) are present). Since karmas (rituals) are part of the worship of emperumAn, they are considered to purify jIvAthmAs (souls). Just as it has been said in yAgyavalkya smruthi 3-34 “*kshEthragyasyESvaragyAnAth viSudhdhi*: *paramA mathA*” (It has been thought that distinguished sanctity happens to samsAri chEthana by knowing about emperumAn), knowledge too, due to being associated with emperumAn, purifies jIvas. Haven’t SlOkams in SrI rAmAyaNam uththara kANdam 82-9 “*pAvanas sarvalOkAnAm thvamEva raghunandhana*” (Oh raghunandhana (SrI rAma)! You are the one who purifies all the worlds) and in mahAbhAratham vanaparvam 88-27 “*pavithrANAm hi gOvindha*: *pavithram paramuchayathE* l *puNyAnAmapi puNyO’sau mangaLAnAncha mangaLam* ll” (Among all the sacred entities, gOvindhan (emperumAn) is said to be the most sacred entity; among the virtuous entities, he is the most virtuous; among the auspicious entities, he is the most auspicious) too manifested emperumAn’s quality of sanctity? Thus, it is implied that all the sacred materials, which remove the impurities which result from engagement with worldly pursuits, are under your control.
+
+**Unil mEya Avi nI** – the five types of vital airs, viz. prANa, apAna, vyAna, udhAna and samAna, which sustain the body, are under your control. The implied meaning is that the physical form, sustaining itself or perishing, is under your control.
+
+**vAninOdu maNNum nI** – visible ethereal layer does not hold on to anything for its support; wind etc roam around in that ethereal layer. Earth, which is in water, does not dissolve in it, and is supporting many materials. These two sustain themselves because of you. Here, the term *vAn* refers to ethereal layer and *maN* refers to this *samsAra vibhUthi* (materialistic realm). Alternatively, *vAn* could be taken to mean parama padham which is attained by muktha jIvAthmAs (those who have got liberated and have attained mOksham) and the meaning for this term would be – samsAram, which binds jivAthmAs and nithya vibhUthi, which they attain when they get liberated, are under your control.
+
+**yAnum nI** – I, who am bound to samsAram, am your attribute, never separating from you. Thus, even during the time when I was not involved with you, just as it has been said in bhagavath gIthA SlOkam 10-10 “*thEshAm sathathayukthAnAm bhajathAm prIthi pUrvakam* l  
+*dhadhAmi budhdhi yOgam tham yEna mAmupayAnthi thE* \|\|” (I affectionately shower intelligence to those who desire to be with me all the time and who worship me such that they can use it as a path to attain me) it was only you who created an involvement in me, towards you. Thus, even the involvement which you created in me towards you, is under your control.
+
+**empirAnum ni irAmanE** – the etymology for the word *rAma* is “*ramayathi ithi rAma*:” – you grant the wishes of those who desire them and make them happy. You are the one who is my benefactor by granting my wish, when I have nothing in me as my means. Just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 59-4 “*vishyE thE mahArAja rAmavyasanakarSithA*: l  
+*api vrukshA*: *parimlAnA*: *sapushpAnkurakOrakA*: ll” (Oh mahArAja! In your kingdom, even trees which are with flowers, buds etc, have withered away due to separation from SrI rAma) you are the lord for all the creations, including down to plants, which are stationary, who cannot sustain themselves in separation from you, due to your beauty and qualities. Just as it has been seen in the pramAnAm SrI rAmAyaNam ayOdhyA kANdam 17-11 “*Alamadhya hi bhukthEna paramArthairalam cha na*: l *yathA paSyEma niryAntham rAmam rAjyE prathishtitham* ll  
+*thathO hi na*: *priyatharam nAnyath kinchith bhavishyathi* ll” (Today, we do not need food; we do not need any good material too; there is nothing dearer to us than seeing rAma who mercifully comes after his coronation) weren’t the people in ayodhyA such that they could not sustain themselves in separation from SrI rAma? nammAzhwAr too mercifully expressed this meaning in his thiruvAimozhi 7-5-1 “*puRpAmudhalAp pul eRumbAdhi onRinRiyE naRpAl ayOththiyil vAzhum charAcharam muRRavum naRpAlukku uyththanan nAnmuganAr peRRa nAttuLE*” (He made all the entities starting with grass, ants etc including plant and animal lives, who live in the great kingdom of ayOdhyA (where SrI rAma’s auspicious qualities flourish) to be with eminent nature, in this world created by brahmA).  Just as it has been said in SrI rAmAyaNam AraNya kANdam 68-30 “*yA gathir yagyaSeelAnAm AhidhAgnEScha yA gathi*: l *apArAvarthinAm yA cha yA cha bhUmiprAdhAyinAm* ll *mayA thvam samanugyAthO gachcha lOkAn anuththamAn* ll” ((Oh, the king of vultures!) You are allowed by me to go to those unique places which are the abodes for those who observe rituals, for brAhmaNas who nurture three types of fire rituals and for those who attain mOksham, from which none returns), only he who gave mOksham to a bird, jatAyu, is the one who conducts our deeds too. Just as it has been said in perumAL thirumozhi 10-10 “*anRu charAcharangaLai vaigundhaththERRi*” (On that day, when you made all the mobile and stationary creations to ascend to parama padham), only he who granted parama padham to all the jIvAthmAs in ayOdhyA, is the one who will grant us too, our end goal \[of carrying out kainkaryam to emperumAn and enjoying his resultant happiness\]. The implied meaning is that it is enough if emperumAn showers his mercy on us.
+
+Next, we will take up the 95^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९५ अडक्करुम् पुलन्
@@ -18719,6 +24604,63 @@ The Āḻvār says that even after one has come this far, the Lord may, in accor
 
 "You who recline in the ocean" reminds the Lord of the very purpose of His accessible manifestation: He has taken that position in order to fulfill the needs of those who seek Him. "Our Lord" likewise expresses the natural relation: asking belongs to the dependent self; protecting belongs to the omniscient Master. The individual is *śeṣa*, a dependent servant; He is the *śeṣin*, the one to whom that servant belongs.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, saying “*empirAnum nI irAmanE*” AzhwAr said that SrI rAmapirAn, who is totally independent, and is capable of granting the wishes of those who seek, is the means. In this pAsuram, he mercifully affirms his faith in that means. He says “You have removed my attachments towards worldly pursuits, created desire towards you and brought me to the position where I had sought kainkaryam towards your divine feet. Even if you let go of me such that I could engage with other benefits, I do not have any refuge other than you”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em aNNalE* – Oh one who is my swAmy!  
+*adakkarum* – difficult to control  
+*pulangaL aindhum* – five sensory organs  
+*adakki* – controlling them (such that they do not engage with other matters – worldly pursuits)  
+*AsaiyAm avai* – desire in other matters  
+*thodakku* – connection, with their scent  
+*aRuththu* – removing  
+*vandhu* – subsequently  
+*nin* – your  
+*thozhil kaN* – in the work of service to you  
+*ninRa ennai* – I, who stood firm  
+*nI* – you (who started with making me victorious over my sensory organs, until all these)  
+*vidakkarudhi* – thinking of giving up  
+*mey seyAdhu* – not completing till the end (the effort of uplifting me, which you had started)  
+*mikkorAsai Akkilum* – even if you create an interest in other matters  
+*kadal* – in thiruppARkadal (milky ocean)  
+*kidandha* – reclining (for my sake)  
+*ninnalAl* – other than you  
+*or kaNNilEn* – I do not have another controller
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is my swAmy! You had made me to control my five sensory organs, which are difficult to control, removing any desire in matters other than those related to you, including the scent in that desire. Subsequently, I stood firm in service to you. Even if you think of giving up on me, not completing the task of taking me till the end and you think of creating desire in me towards other matters, I do not have a controller other than you, who are reclining in thiruppARkadal, for my sake.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**adakkarum pulangaL aindhu adakki** – if a chEthanan (one with knowledge) starts to control his five sensory organs, through an AchAryan (teacher)’s instructions and practising with SAsthrams (sacred texts), emperumAn controls his five senses from going towards other matters, manifests his divine form and attracts the sensory organs towards that form. He controls the chEthanan’s sensory organs this way, making the chEthanan to engage with him. If a query were to be asked – while the verse only says about controlling the senses, where is the mention about emperumAn manifesting his divine form and making the chEthanan to engage his senses with him – in the 90^(th) pAsuram “*pulangaL aindhum venRilEn poRiyilEn*” since AzhwAr had expressed his inability to control his senses, it is clear that controlling of sensory organs mentioned here is only because of emperumAn. The difficulty in controlling sensory organs is clear from the fact that even arjuna, who had bowed down to Urvasi, considering her as his mother, mentioned to emperumAn in bhagavath gIthA SlOkam 6-34 “*chanchalam hi mana*: *krishNa pramAthi balavadh dhrudam* l *thasyA’ham nigraham manyE vAyOriva sudhushkaram* ll” (Oh krishNa! Mind is unstable, bewildering, strong (towards worldly matters) and wavering. I think that it is difficult to be controlled just as it is difficult to control the flow of wind).
+
+**AsaiyAmavai thodakkaRuththu** – due to the sacred nature of emperumAn’s divine form, he removed all my desires in worldly pursuits, completely. Since the reason for desire in worldly pursuits is only the previous deeds of a chEthanan (virtues and vices), only emperumAn can sever that connection.
+
+**vandhu nin thozhil kaN ninRa ennai** – me who had reached the outer boundary of the benefit that a chEthanan can attain, praying for kainkaryam (servitude towards your divine feet).
+
+**nI vidak karudhi** – starting with control of sensory organs and reaching to the stage of praying for *kainkaryam* you had made me achieve these. If you think about giving me up ….
+
+**mey seyAdhu** – instead of taking the activity which was started, till the end. *mey seyyAmal iruththal* (not doing the proper task) refers to the poor conduct of starting an AthmA towards being uplifted and making him to engage with the exact opposite pursuit midway. Hasn’t emperumAnAr (bhagavath rAmAnujar) mercifully said in gIthA bhAshyam 3-6? “*anyathA sankalpya anyathAcharathIthi mithyA chAra*: *sa uchyathE*” (after taking a resolve to act in a particular way, if a person acts in the exact opposite way, he is said to be acting with a false conduct)
+
+**mikkor Asai Akkilum** – even if you create a great desire towards other matters; emperumAn, who started to guide the chEthana towards controlling his sensory organs, should not create desire in other worldly pursuits such as Sabdham, sparSam, rUpam, rasam, gandham etc. Even if he creates a desire..
+
+**kadal kidandha ninnalAlor kaN ilEn** – even when I had not prayed for, you had left parama padham where you were ruling with your sceptre and came down to thiruppARkadal, which is in samsAram which is anathematic to you, for my benefit. Apart from such you, I have no else who can guide and conduct me.
+
+**em aNNalE** – AzhwAr says that the reason for emperumAn to carry out benefit for him even when he had not prayed for it is because emperumAn is his swAmy (lord). The implied meaning is that being his natural lord, even if emperumAn were to give up on AzhwAr, AzhwAr will not let go of emperumAn.
+
+Next, we will take up the 94^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९६ वरम्बिलाद मायमाय
@@ -18893,6 +24835,82 @@ His fame is as unbounded as His power. Suppose all seven worlds, through every l
 
 The prayer is thus: "Take this small act of praise as Your pretext; terminate the births that would otherwise be endless; bring me to Paramapada; remove every contrary taste and deficiency; make me fully fit; and establish me at Your feet in service." Having tasted service to the Lord here and discovered its obstacles, the Āḻvār now desires service in the higher world where those obstacles do not arise.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had mercifully confirmed his firmness \[about attaining emperumAn through him as the means\]. emperumAn tells AzhwAr “You had expressed your desire in several ways such as ‘*anjalenna vENdumE*‘ (92^(nd) pAsuram) and ‘*irangu arangavANanE’* (93^(rd) pAsuram). Determine what is it that you desire and tell me”. AzhwAr prays for the ultimate benefit in this pAsuram saying “You should mercifully sever my connection with samsAram and take me under your divine feet”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*varambu ilAdha* – without a boundary  
+*mAya* – Oh one who has mUlaprakruthi (primordial matter) as your possession (under your control)!  
+*mAya* – Oh one who has amazing qualities such as *gyAna, Sakthi* (knowledge, power) etc  
+*puNdarIganE* – Oh one who has lotus-like eyes!  
+*vaiyam Ezhum* – all the people who are in the seven worlds  
+*meymmaiyE* – truly  
+*varambil Uzhi* – countless kalpams (each kalpam is 4.32 million years)  
+*Eththilum* – even if they praise  
+*varambilAdha* – without boundary  
+*kIrththiyAy* – Oh one who has fame  
+*varambilAdha* – each being countless  
+*pal piRappu* – many births distinguished by differences among dhEva etc species  
+*aRuththu* – destroying  
+*vandhu* – coming (to parama padham through the path of archis, light)  
+*nin kazhal* – in your divine feet (which is the most enjoyable for nithyasUris)  
+*porundhumA* – to attain without separating ever  
+*thirundha* – for me to get reformed  
+*nI* – you (who would look for jIvAthmAs to grant refuge)  
+*varam sey* – should shower your mercy  
+*puNdarIganE* – Oh one who has lotus-like eyes!  
+*vaiyam Ezhum* – all the people who are in the seven worlds  
+*meymmaiyE* – truly  
+*varambil Uzhi* – countless kalpams (each kalpam is 4.32 million years)  
+*Eththilum* – even if they praise  
+*varambilAdha* – without boundary  
+*kIrththiyAy* – Oh one who has fame  
+*varambilAdha* – each being countless  
+*pal piRappu* – many births distinguished by differences among dhEva etc species  
+*aRuththu* – destroying  
+*vandhu* – coming (to parama padham through the path of archis, light)  
+*nin kazhal* – in your divine feet (which is the most enjoyable for nithyasUris)  
+*porundhumA* – to attain without separating ever  
+*thirundha* – for me to get reformed  
+*nI* – you (who would look for jIvAthmAs to grant refuge)  
+*varam sey* – should shower your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has mUlaprakruthi, without a boundary, as your possession! Oh, one who has amazing qualities such as *gyAna, Sakthi* etc! Oh, one who has lotus-like eyes! Oh, one who has fame which cannot be exhausted even if all the people in the seven worlds keep praising you for many kalpams! You should shower your mercy on me such that I get reformed and attain your divine feet, without ever separating from them, after severing my connection with many births among various species such as celestial etc, with birth in each species being countless, and reach through the path of archis.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**varambu ilAdha mAya** – Oh one who has under your control, the entity of primordial matter which has basic nature without a boundary and effectual entities such as mahath (great), ahankAram (ego) etc which are countless! The term *mAyai* refers to primordial matter. Just as it has been mentioned in SrI vishNu purANam 2-7-25 “*mahAntham cha samAvruthya pradhAnAm samupasthitham* l *ananthasya na thasyAntha*: *sankhyAnAm vApi vidhyathE* ll”  
+(the entity of primordial matter surrounds the entity of great; there is no destruction or measurement for that, which is without a boundary), since primordial matter is unbounded, AzhwAr distinguishes it by saying “*varambu ilAdha*” (without a boundary). Through this verse, it is implied that mUlaprakruthi (primordial matter) which binds one to samsAram is under your \[emperumAn’s\] control.
+
+**mAya** – Oh one who has amazing auspicious qualities such as *gyAna* (knowledge), *Sakthi* (power) etc. The term *mAyA* would refer to any entity which is amazing. In the first instance, when that word was used, it referred to the amazing primordial matter. Here, this word refers to emperumAn’s amazing auspicious qualities. The reason for combining the two is: for the jIvAthmAs, who are bound to that primordial matter and who surrender to you to get that bondage severed, only you have the auspicious qualities such as knowledge, power etc to sever that connection.
+
+**vaiyam Ezhum meymmaiyE varambil Uzhi Eththilum varambilAdha kIrththiyAy** – Oh one who has the fame of being the protector whose outer limit cannot be estimated even if all the people in the seven worlds become your worshippers, knowing their respective servitude, and praise you, based on their respective nature, without engaging with any other entity, for countless kalpams! Through this, it is implied that it is not possible to estimate that fame of protection of yours, when you sever their connection with primordial matter and take them under your divine feet. Has it not been said in mahAbhAratham karNa parvam 83-65 “*varshAyuthair yasya guNA na SakyA vakthum samEthairapi sarvalOkai*: l *mahAthmana*: *SankhachakrAsipANEr vishNOr jishNOr vasudhEvAthmajasya* ll” (one who is the supreme entity, who holds in his divine hands weapons such as the divine conch, disc, sword, who pervades everywhere, who is victorious and who is the son of vasudhEvar, whose auspicious qualities cannot be spoken of, even if all the people in all the worlds get together for fourteen thousand years…) and in varAha purANam 73-94? “*chathur mukhAyur yadhi kOtivakthrO bhavEnnara*:*kvApi viSudhdha chEthA*: l *sa thE guNAnAmayuthaikadhESam vadhEnna vA dhEvavara prasIdha* ll” (We do not know if a person would exist with the longevity of many brahmAs, has crores of faces, has a very pure heart and whether he would be able to speak one ten-thousandth of your auspicious qualities. Oh, one who is the most distinguished among lords! You should shower your mercy).
+
+emperumAn says in his divine mind “It is alright with praising us. Tell us your desire” AzhwAr says
+
+**varambilAdha palpiRappaRuththu** – getting rid of countless births of many types. *pal piRappu* (Many types of births) refers to births in the species of celestial, animal, human, plant. *varambilAdha* (countless numbers in these births) refers to the countless births in each of these four species. Time is immemorial, without a beginning; AthmA is permanent; since the deeds of the AthmA are without any count, the result of those deeds, which is the number of births, is also without a count. AzhwAr tells emperumAn “Get rid of all those births which are countless”.
+
+**vandhu nin kazhal porundhumA** – reaching paramapadham through the path of archis and uniting with the divine feet of emperumAn, which are enjoyed by nithyasUris (permanent dwellers of parama padham), without having an identity for the mukthAthmA (jIvAthmA who has got liberated from samsAram), just as it has been mentioned in paramasamhithai SlOkam “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi* l *thadhyathA tharuNa vathsA vathsam vathsO vA mAtharam* *chAyA vA sathvamanugachchEth thathAprakAram* ll” (Just like a cow which has a tender calf follows the calf, just as the calf follows the cow, just as a shadow follows a person, in the same way, (mukthAthmA) follows parama purushan (supreme entity) wherever he goes).
+
+**thirundha** – not thinking of anything other than your divine feet and considering only the ecstasy of carrying out service to you, just as it has been mentioned in chAndhOgya upanishath 8-12-3 “*nOpajanam smarannidham SarIram*” (the mukthAthmA \[who has been liberated from samsAram\] does not even think of his \[just left behind\] physical form which is lying near his dear ones).
+
+**nI varam sey** – just as this AzhwAr had said in nANmugan thiruvandhAdi pAsuram 60 “*AL pArththu uzhi tharuvAy*” ((emperumAn is) going out in search of someone who would be willing to be his servitor), you, who had been looking for me since time immemorial, should shower your mercy on me such that I could get uplifted.
+
+**puNdarIganE** – just as nammAzhwAr had mentioned in thiruvAimozhi 2-5-1 “*sendhAmaraith thadam kaN senganivAy sengamalam sendhAmarai adikkaL*” (your wide eyes are like lotus, your reddish fruit-like mouth is lotus and your divine feet are like lotus), this AzhwAr says “Oh one who has several limbs which are like lotus!”. Alternatively, we could consider this as “*puNdarIkAkshanE*” in which case it would refer to emperumAn’s lotus-like eyes since the divine eyes fill out the entire divine form. thaiththirIya upanishath Anandhavalli 5 says “*vigyAnam yagyam thanuthE karmANi thanuthEpi cha*” (jIvan, who is referred to as gyAnam (knowledge) since he is full of gyAnam, carries out yagyams; he also carries out karmas). Since he is filled with gyAnam, jIvan is referred to as gyAnam. Since AzhwAr had said “*varam sey*“, praying for emperumAn’s mercy, and then calls him as *puNdarIganE*, the opinion is that glancing at AzhwAr with his divine eyes is in itself, equivalent to showering his mercy on AzhwAr.
+
+Next, we will take up the 97^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९७ वॆय्यवाऴिशङ्गुतण्डु विल्लुम्
@@ -19040,6 +25058,71 @@ Why has She abandoned the exceedingly delicate red lotus and taken permanent res
 He is also the *nātha*, the responsible Master to whom the work of protection belongs. His willingness to receive prayer despite possessing all power displays His innate *vātsalya*. Everything on His side is therefore ready.
 
 On the Āḻvār's side, the body, subject to vāta, pitta, and śleṣma and their diseases, continually supplies the detachment that makes release desirable. He has also understood that śāstra requires some slight act serving as a *vyāja*, a pretext, on the part of the soul. Scripture teaches two great means, bhakti and prapatti. Which one is proper for him? Since he has confessed, "I was not born in the four qualified kulas," and declared his *ākiñcanya*, is it prapatti? Or, because yogic power inherited from former births is visibly active in him, is it bhakti? "You know my exact condition; therefore You Yourself grant me the one means suitable *for me*." The emphatic "for me" is intentional.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr in his divine mind “You said ‘*varam sey puNdarIganE*’ in the previous pAsuram, asking me to shower mercy on you, without any reason. In order to shower my distinguished mercy on you so that you could get uplifted, should you not have a means with you?” AzhwAr responds in this pAsuram, saying “periya pirAttiyAr (SrI mahAlakshmi) has mercifully taken residence in your divine abode. You are mercifully holding the five divine weapons in your divine hands. Should I have any means within me, in order to get rid of my enemies and to attain you? If you are going to make it compulsory \[that I should have a means within me to attain you\], you should mercifully grant me a means such that I could get rid of my hurdles, attain your divine feet and carry out service to you”. AzhwAr says that when he has nothing in him and is looking up to emperumAn for everything, just as emperumAn grants him the ultimate benefit of carrying out *kainkaryam*, he himself should also grant him the means since AzhwAr has nothing in him.
+
+*veyya vAzhi sangu thaNdu villum vALum Endhu sIrk*  
+*kaiya*! *seyya pOdhil mAdhu sEru mArba*! *nAdhanE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*veyya* – being cruel (towards enemies)  
+*Azi* – the divine disc  
+*Sangu* – SrI pAnchajanyam, the divine conch  
+*thaNdu* – SrI kaumOdhakI, the divine mace  
+*villum* – SrI SArngam, the divine bow  
+*vALum* – SrI nandhakam, the divine sword, all these  
+*Endhu* – holding  
+*sIr kaiya* – oh one who has divine hands!  
+*seyya* – being reddish  
+*pOdhil* – being in the lotus flower  
+*mAdhu* – periya pirAttiyAr  
+*sErum* – residing permanently  
+*mArba* – oh one who has divine chest!  
+*nAdhanE* – oh one who is the lord for all!  
+*aiyil Aya* – having phlegm as its nature  
+*Akkai* – called as the body  
+*nOy* – disease  
+*aRuththu* – destroying it  
+*vandhu* – coming (to parama padham)  
+*nin adaindhu* – reaching you (who are to be attained)  
+*uyvadhOr ubAyam* – a means in order to carry out service and get uplifted  
+*nI* – you (the owner)  
+*enakku*– to me (who is looking up to you)  
+*nalga vENdum* – should grant, mercifully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has the divine hands in which you are holding the divine weapons of disc, conch, bow, mace and sword, which are cruel (towards enemies)! Oh, one who has the divine chest in which periya pirAttiyAr, who lives in a reddish lotus flower, resides permanently! Oh, one who is the lord to everyone! You, my owner, should grant me a means mercifully such that I am able to destroy this body which carries diseases like phlegm as its nature and reach you so that I could carry out service to you and get uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**veyya vAzhi sangu thaNdu villum vALum Endhu sIrk kaiya** – Oh one who permanently holds the divine weapons of disc, conch, bow, mace and sword, which are such cruel that enemies will fall down trembling on looking at them, and which you hold in your divine hands due to your affection towards your followers! The term *sIr* denotes motherly forbearance towards followers. Alternatively, it could be taken as an adjective for the divine hand, conveying the meaning “Even if they are mere hands without holding anything, they are such beautiful that one has to ward off evil spirits; in such hands, you are holding these divine weapons!” Do you have enemies who are to be destroyed, for which you are holding these weapons permanently? AzhwAr says “Aren’t you holding them only in order to destroy my enemies?” It is only to destroy sins which are the enemies of his followers that he is holding the divine weapons always, just as nammAzhwAr too had mentioned in his periya thiruvandhAdhi 87 “*eppOdhum kai kazhalA nEmiyAn nammEl vinai kadivAn*” (emperumAn holds the divine disc permanently in his divine hand in order to destroy our sins).
+
+**seyya pOdhil mAdhu sEru mArba** – since periya pirAttiyAr was born in the reddish lotus, she has a tender nature; since she is reddish and adds beautiful contrast to the dark bluish divine complexion of emperumAn, she is like an ornament to his divine chest. Just as nammAzhwAr has said in thiruvAimozhi 6-10-10 “*agalagillEn iRaiyum enRu*” (Saying “I will not separate from the divine chest even for a moment”), oh one who holds periya pirAttiyAr always on your divine chest! Through this series of verses, it is indicated that when periya pirAttiyAr, who implores you to show patience towards sinners, when the divine weapons which destroy the sins which are hurdles in attaining emperumAn, are present with emperumAn, just like children will not suffer in the presence of their parents, will I (AzhwAr) suffer due to connection with my physical form?
+
+**nAdhanE** – Oh, one who is the swAmy for all! Through this term it is implied that “Even if periya pirAttiyAr does not carry out *purushakAram* (recommendatory role), even if you do not hold these weapons which destroy my enemies, in your hands, you should protect me merely by seeing me as your possession; when the possession is in distress, could the possessor remain quiet?”
+
+AzhwAr says further that beyond these, if you (emperumAn) consider compulsively that I should have a means with me in order to attain you, you should grant me that means, mercifully.
+
+**aiyilAya Akkai nOy aRuththu** – destroying the disease of \[my\] physical form which has phlegm as its nature. Doesn’t the physical form, which those who think that “physical form alone is AthmA \[and that there is no entity which exists, called as AthmA\]”, become a disease for those who attain knowledge \[about emperumAn\]. Hasn’t thirumazhisaippirAn \[this AzhwAr\] mercifully mentioned in nAnmugan thiruvandhAdhi 79 “*Eyndha tham mey kundhamAgavE virumbuvar*” ((those who are desirous of attaining SrI vaikuNtam) will consider their physical forms, which are united with their souls, as diseases only)?
+
+**vandhu ninnadaindhu** – reaching paramapadham and attaining you, who are with unmatched sweetness.
+
+**uyvadhOr ubAyam** – a means for me to carry out service and get uplifted
+
+**nI enakku nalga vENdumE** – you, who are the consort of SrI mahAlakshmi, who are holding the divine weapons, who are having the capability to grant me whatever I do not have, should mercifully grant me who is looking up to you for everything. The term *nalgudhal* refers to granting something without any reason, without expecting anything \[in the hands of the receiver\].
+
+Next, we will take up the 98^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -19225,6 +25308,61 @@ The thought of this pāsuram is strikingly refined and expanded in a verse of Ku
 
 In Kulaśekhara's verse the second segment especially praises distinction in actual observance, while the first describes freedom from fault. This may imply that when Tirumaḻisai Āḻvār says here that he has removed anger and deceit yet calls himself a dog, his grief is that he lacks the kind of birth and circumstance in which exceptional observance can be brought to its fullest visible perfection. The special implications of Kulaśekhara's verse belong to its own commentary, but the verbal and doctrinal connection should not be forgotten.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn tells AzhwAr “For me to shower my distinguished glance at you, you should have something in you. Could you compel me to give it myself?” AzhwAr responds in this pAsuram “If I need to have something in me, you should mercifully ensure that I stay away from evil disposition and worldly pursuits due to desire in the *parama purushArtham* (ultimate benefit) of kainkaryam and using that kainkaryam as the support, you should mercifully remove me from the great sorrow of samsAram”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mAya* – Oh, one who has amazing power!  
+*maRam* – anger  
+*thuRandhu* – getting rid of  
+*vanjam* – deceit  
+*mARRi* – avoiding  
+*aim pulangaL* – five sensory organs’  
+*Asaiyum* – attachment (towards other matters)  
+*thuRandhu* – getting rid of  
+*ninkaN* – in matters related to you  
+*AsaiyE* – only devotion  
+*thodarndhu* – desiring  
+*ninRa nAyinEn* – this servitor, who is remaining  
+*piRandhu iRandhu* – the events of birth and death  
+*pEridarch chuzhikkaNinRum* – from the vicious cycle of  
+*nIngumA* – the way to get out of  
+*maRRu* – and *kainkaryam* (servitude)  
+*maRandhidAdhu* – without forgetting (me)  
+*enakku* – to me (who is incapable)  
+*nalga vENdum* – you should mercifully shower
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has amazing power! You should mercifully grant me, who is your servitor, kainkaryam (servitude) so that I could get rid of anger, avoid deception, get rid of attachments to other matters, have the desire only for devotion in matters related to you and get out of the vicious cycle of births and deaths.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maRam thuRandhu** – *maRam* refers to anger. Its boundary is the inability to tolerate others’ eminence and thinking of harming others; getting rid of this anger.
+
+**vanjam mARRi** – giving up deceit; *vanjam* – falsehood. Putting on a façade of being favourable, while behaving unfavourably (like an enemy)
+
+**aim pulangaL Asaiyum thuRandhu** – getting rid of attachment of the five sensory organs towards worldly matters. AzhwAr had said in the 90^(th) pAsuram “*pulangaLaindhum venRilEn poRiyilEn*“, being caught up with matters such as Sabdham (sound) etc. In this pAsuram, he says that he gave up attachment towards other matters, which is the reason for anger and deceit, with the mercy of emperumAn. For those who have developed a taste towards kainkaryam, which is the ultimate benefit, wouldn’t attachment towards other matters happen on their own?
+
+**ninkaN AsaiyE thodarndhu ninRa** – having desire only in matters related to you. The word *thodarndha* refers to relationship, viz. the desire to have love towards emperumAn always.
+
+**nAyinEn** – apart from getting out of the state of being unfavourable towards emperumAn and having desire in the ultimate benefit \[of servitude\], I have no means within myself and am lowly, like a dog. I am also one who cannot take refuge under anyone else.
+
+**piRandhu iRandhu pEridarch chuzhikkaN nIngumA** – getting out of the vicious cycle of repeated births and deaths. The term *piRandhu* is symbolic of the six different states of life namely (1) being born (2) being destroyed (3) changing (4) growing (5) reducing (6) remaining as it is. The term *iRandhu* is symbolic of going to *narakam* (hell) and other places.
+
+**maRandhidAdhu maRRenakku mAya nalga vENdumE** – thinking of the hardship that I had undergone in this samsAram, my earlier bad conduct and your quality of having total independence, you should not forget me thinking “Let this person of poor conduct, who has been suffering in samsAram since time immemorial, suffer for some more time”. You should mercifully grant me the ultimate benefit of *kainkaryam* looking at my desire for it, looking at the relationship between you and me, removing the sins which are hurdles and which I cannot get rid of on my own. Through the term *maRRu*, AzhwAr refers to the ultimate benefit of kainkaryam, which is attained after the hurdles of sins have been removed. The term *mAyA* refers to emperumAn’s amazing power of severing the vicious cycle of samsAram with alternating births and deaths, just as it has been mentioned in bhagavadh gIthA 7-14 “*dhaivI hyEshA guNamayI mama mAyA dhurathyayA* l *mAmEva yE prapadhyanthE mAyAm EthAm tharanthi thE* ll” (This mAyai \[prakruthi, the primodial matter\], which has been created by me, the lord and which has three guNas \[of sathva, rajas and thamas, viz. noble, passion and ignorance respectively) is difficult to cross over. Those who surrender to me, will be able to cross over this).
+
+Next, we will take up the 99^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ### ०९९ काट्टिनान् शॆय्वल्
@@ -19386,6 +25524,58 @@ Moreover, *valviṉai* need not mean sin alone; it can simply mean powerful karm
 *Kēṭṭataṉṟi* may be divided as *kēṭṭu atu aṉṟi*: "having heard this, and apart from that fruit..." Others explain it as "having abandoned what I had heard." The adopted construction follows the first possibility.
 
 The contrast with pāsuram 91 is deliberate. There the Āḻvār said, "Do not remove *You* from *within me*." Here he says, "Do not remove *me* from *within You*." Mere remembrance of the Lord could theoretically be used to obtain aiśvarya or another subordinate fruit. Now the Āḻvār clarifies his intention: "I have offered this self solely for Your enjoyment. Do not connect it to any other fruit." Periyāḻvār similarly says, "I took You and placed You within me; and I placed myself before You." Thus the focus is exclusively mokṣa as belonging to and enjoying the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn tells AzhwAr “After you developed a taste in *kainkaryam* (servitude) which is the ultimate goal, you had severed your engagement with worldly pursuits. You say that this is the means available with you. Since time immemorial, you have carried out sinful deeds, which would lead to experiencing hardships in *narakam* (hell). What have you thought of as the way for getting rid of those?” AzhwAr says in this pAsuram “’Just as you had said in bhagavath gIthA 18-66 ‘*sarvadharmAn parithyajya mAmEkam SaraNam vraja* l *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha*: ll’ (Giving up all righteous paths (which are considered as means), along with their impressions, attain me alone as the means; I will liberate you from all your sins; do not grieve), I have surrendered to your divine feet, with the *purushakAram* (recommendatory role) of nappinnaip pirAtti. I have submitted my protection to you. Other than this, is there any other means? Hence, you should remove my earlier karmas which are cause for attaining *narakam* and grant me unbroken enjoyment in your divine feet.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pinnai kELva* – Oh kaNNa, who is dear to nappinnaip pirAtti!  
+*pUvai vaNNanE* – Oh one who has the complexion of bilberry flower (purple black)!  
+*ennadhu Avi* – my AthmA  
+*ninnodum* – with you  
+*pUtti vaiththa ennai* – me, who has tied it (such that it cannot be separated)  
+*nAn sey* – carried out by me  
+*valvinai* – strong, sinful deeds  
+*kAtti* – showing (to me)  
+*payanRanAl* – with the result of those sinful deeds  
+*manandhanai* – my heart  
+*nAtti vaiththu* – making me to accept saying “This has to be experienced”  
+*nalla alla* – cruel deeds which are not at all good  
+*seyya eNNinAr* – (the messengers of yama, the lord of righteousness) are desirous of carrying out  
+*enak kEttadhu* – which has been heard of (in SAsthrams, the sacred texts)  
+*anRi* – removing them  
+*ninnuL neekkal* – you should not remove \[me\] from you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is dear to nappinnaip irAtti! Oh, one who has a blacking purple complexion! I have bound my soul to your divine feet such that it cannot be separated. I have heard \[in SAsthrams\] that the messengers of yama, the lord of righteousness, are desirous of showing me the strong, sinful deeds which I had done, and the results of doing those deeds \[punishments to be meted out to me\], making me accept in my heart that these are to be experienced. You should remove these punitive measures and not remove me from you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kAtti nAn sey valvinai** – messengers of yama show my strong, sinful deeds \[to me\]; even if the deeds had been carried out through mind or mouth, they could be forgiven. The implied meaning is that messengers of yama showed me the deeds which I had done with my physical body, which are such strong that their results have to be experienced by going to hell. Before carrying out the punishment, they will ensure that I do not think “Oh, they are punishing me so horribly”
+
+**payanRanAl manandhanai nAtti vaiththu** – making me understand in my mind properly, thinking “For the deeds done by me, experiencing the punishment is appropriate”
+
+**nallavalla seyya eNNinAr** – the messengers of yama would have thought of carrying out cruel punitive measures. They will inform the person who has reached hell, about the deeds carried out by the person, create the fortitude in the mind of the person “It is only correct that I have to experience the punishment for the cruel deeds” and only then will they mete out the punitive measures.
+
+**enak kEttadhanRi** – removing such thoughts, which I have heard of from SAsthram \[sacred texts\]. The implied meaning is – removing such punitive measures.
+
+**ennadhAvi pinnai kELva ninnodum pUtti vaiththa ennai** – Oh kaNNa (krishNa), who has affable qualities such as vAthsalyam (motherly forbearance) since you are the dear consort of nappinnaip pirAtti! I am full of sinful deeds, without any means in me; you made such a person to offer my soul to you. The implied meaning is that his submitting his soul to emperumAn is also because of emperumAn only. AzhwAr recalls his earlier pAsuram (92) “*kAli Aya – nin thanakku adaikkalam pugundha ennai*” (Oh the one who tends to cows, to whom I have submitted myself). *pUtti vaiththal* refers to doing just as per what this AzhwAr himself had said in pAsuram 95 – “*nI vidakkarudhi mey seyAdhu mikkorAsaiyAkkilum – ninnalAlor kaNNilEn*” (even if you let go of me and make me engage with worldly pursuits again, I have none to protect me other than you).
+
+**ninnuL neekkal pUvai vaNNanE** – Oh one who has a divine form which is having the tenderness and complexion of a bilberry flower! You should not remove me from you. You should mercifully allow me to enjoy your divine form which is tender like a blossoming flower.
+
+The pAsuram has to be rearranged as *pinnai kELva – ennadhAvi ninnodum pUtti vaiththa ennai – kAtti – nAn sey valvinaip payanRanAl manandhanai nAttivaiththu nalla valla seyya eNNinAr enak kEttadhanRi – pUvai vaNNanE – ninnuL neekkal* in order to get the cogent meaning.
+
+Next, we will take up the 100^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -19627,6 +25817,60 @@ and
 
 The doctrinal point drawn from such statements is that the "bhakti" which uproots the entire succession of birth, even the already-operative karmic course, is effectively the surrender that entrusts liberation to the Lord. Thus the pāsuram deliberately leaves room for the relation between bhakti, prapatti, and the Lord's own compassion without flattening them into one undifferentiated notion.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr “In order to attain *brahmAnubhavam* (experiencing supreme entity) without any break, should you not have parabhakthi?” AzhwAr tells him “You should mercifully shower that parabhakthi too”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*peRaRkariya mAyanE* – Oh the amazing entity who cannot be attained (other than through your mercy alone)!  
+*piRappinOdu* – along with birth  
+*pEridar* – creating huge sorrow through *thApathrayam* (three types of diseases)  
+*suzhikkaN ninRum* – from the vicious cycle of samsAram  
+*nIngum* – the means for removing it  
+*ahdhu* – (known through vEdhams) *thathvahitham* (real entity, emperumAn and the means to  
+attain him)  
+*iRappa vaiththa* – kept hidden  
+*gyAna nIsarai* – those who follow vEdhams for other benefits, thinking of themselves, with pride, as wise men  
+*karaikkodu* – taking them to the shore  
+*ERRumA* – mentioned as means in vEdhams, to uplift them  
+*peRaRkariya* – difficult to attain  
+*ninna pAdha* – in matters related to your divine feet  
+*paththiyAna* – called as devotion  
+*pAsanam* – huge opulence  
+*enakku* – for me (who doesn’t know anything other than your mercy for everything)  
+*nalga vENdum* – you should mercifully shower
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the amazing entity, who cannot be attained other than through your mercy alone! *thathvam* (emperumAn, the real entity) and *hitham* (means to attain that emperumAn) are mentioned in vEdhams as the means in order to remove the vicious cycle of samsAram through births and the resultant huge sorrow caused by *thApathrayam* (diseases). But this is kept hidden by those who follow vEdhams for other benefits, who think of themselves, with pride, as wise men. Devotion to your divine feet is the means, which is spoken of in vEdham, to uplift the people and take them to the other shore \[of paramapadham\]. You should mercifully shower that devotion to me, who does not know anything other than your mercy for everything.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**piRappinOdu pEridarch chuzhikkaN ninRum nIngum ahdhu iRappa vaiththa** – samsAram, through one’s birth, causes three diseases \[*thApathrayam*\] namely *AdhyAthmikam* (disease caused by self), *Adhidhaivikam* (disease caused by emperumAn) and *Adhibhaudhikam* (disease caused by other creations on earth). It creates huge sorrow, repeatedly. t*hathvam* (true entity, otherwise known as emperumAn) and *hitham* (means to attain that emperumAn) are the means mentioned in vEdhams to sever this vicious cycle of births and *thApathrayam*. But these are kept hidden. The term *ahdhu* denotes *thathva hitham* which are famously known. How is the term *iRappa vaiththa* construed as ‘kept hidden’? The term *iRakkai* refers to naSa (destruction). As per etymology, *naSa* means *adharSanE,* which in turn refers to that which is not shown; in other words, hidden. Thus, *iRappa vaiththa* would mean that which is kept hidden. bhagavath gIthA 2-42 and 2-44 say “*yAmimAm pushpithAm vAcham pravadhanthi avipaSchitha*: l *vEdhavAdharathA*: *pArtha nAnyadhasthIthi vAdhina*: ll *bhOgaiSvarya prasakthAnAm thayA’pahrutha chEthasAm* l *vyavasAyAthmikA bhudhdhi*: *samAdhau na vidhIyathE* ll” (Oh arjuna! There are some people with lowly knowledge who are involved with attaining *svargam* (heaven) etc which are mentioned in vEdhams and who say that there is no benefit other than these which is mentioned in vEdhams; The words of these people will be like flowers (enjoyments and opulence) which will never yield fruit. Those who listen to such lowly people will have their knowledge blunted, they will involve with enjoyments and opulence alone and they will never have firmness in their minds and intelligence). As mentioned in these two SlOkas, there are people who are conversant with vEdhams, who will say that vEdhams speak only about *svargam* etc and the means to attain such benefits. They will hide the entities of *thathvam* and *hitham*.
+
+**gyAna nIsarai**– these are people who are truly in a low state but think, with pride, that they are omniscient. In his 66^(th) pAsuram of this prabandham, AzhwAr had referred to *“yArum vaiyagaththu onRininRu vAzhdhalinmai kaNdum nIsar”* (even after seeing that no one lives forever in this world, these lowly people think that they will live forever), AzhwAr had referred to those who do not know about the nature of this world as *nIsar*. In this pAsuram he says that even after knowing the temporary nature of this world, since they desire *svargam* etc which are lowly and transient benefits, AzhwAr refers to them as *gyAna nIsar*.
+
+**karaikkodERRumA** – as the means to take them to the other shore and uplift them. Just as it has been said in kata upanishath 1-3-9 “*vigyAna sArathir yasthu manApragrahavAn nara*: l  
+*sOdhvana*: *pAramApnOthi thadhvishNO*: *paramam padham* ll” (One who has knowledge as charioteer and mind as the controlling rein, will attain vishNu’s parama padham which is on the other side), the other side of samsAram is only *bhagavath vishayam* (matters related to emperumAn). upanishaths have mentioned this as the means to attain that parama padham.
+
+**peRaRkariya ninna pAdha paththiyAna pAsanam** – parama bhakthi, which is like opulence, which is holding on to your divine feet, and which is very difficult to attain. More than attaining emperumAn, attaining the state of parama bhakthi which is deeply attached to him, is more difficult. Hasn’t the greatness of devotion been mention in SrI vishNu purANam 1-20-19 “*yA prIthir avivEkAnAm vishayEshvanapAyinI* l *thvAmanusmaratha*: *sA mE hrudhayAth mAmasarpathu* ll” (Let that indestructible affection which those, who do not have the knowledge of discrimination \[between the correct and incorrect\] have towards worldly pursuits such as Sabdham (sound) etc, not leave my mind which is always meditating on matters related to you), and in SrI vishNu purANam 1-20-27? “*dharmArthakAmai*: *kim thasya mukthisthasya karE sthithA* l *samastha jagathAm mUlE yasya bhakthi*: *sthirA thvayi* ll” (To one who has unwavering devotion towards you, who are the causative factor for the worlds, what is the purpose of benefits such as *dharmam* (righteousness), *artham* (opulence) and *kAmam* (pleasures)? He has the ultimate benefit of *mOksham* (parama padham) itself with him)
+
+**pAsanam** – ship. Here, symbolically it refers to the opulence present in a ship. Since opulence, as a means, is capable of achieving anything, it comes in the meaning of “means” here. Hasn’t poygai AzhwAr too called devotion as wealth in his mudhal thiruvandhAdhi pAsuram 43 *dhanamAya thanE kaikUdum* (the wealth of kainkaryam to emperumAn will happen on its own)? Did not upanishaths instruct that devotion is the means to attain your divine feet, as in kata upanishath 1-2-23 “*nAyamAthmA pravachanE na labhyO na mEdhayA na bahUnA SruthEna* l *yamEvaisha vruNuthE thEna labhyas thasyaisha AthmA vivruNuthE thanUm svAm* ll” (This supreme entity cannot be attained by hearing, by thinking or by meditation (devoid of devotion). To that person, who the supreme entity draws towards him, he manifests his auspicious divine form) and in thaththirIya upanishath nArAyaNavalli 1-10? “*na sandhruSE thishtathi rUpamasya na chakshushA paSyathi kaSchanainam* l *hrudhA manIshA manasA’bhiklupthO ya Enam vidhuramruthAsthE bhavanthi* ll” (The divine auspicious form of this supreme entity is not manifested for us too. None sees him through his eyes; only through devotion and unwavering mind is he thought of. Only those who know him, become mukthas (get liberated from samsAram)). We have to add the words ‘mercifully grant’ that devotion to this.
+
+**peRaRkariya mAyanE** – Oh the amazing great entity who cannot be attained other than through your causeless mercy!
+
+**enakku nalga vENdumE** – you should grant me that devotion which is difficult to attain, through your causeless mercy. For those *gyAnanIsar* (lowly people who have knowledge) who desire other benefits, you ordain them to carry out rituals such as *SyEna yAgam* (ritual to get rid of enemies), *jyOthistOma yAgam* (ritual to attain heaven) etc, gradually building up taste in them to ultimately desire *mOksham* (parama padham). Even when they attain \[mOksham\], it will be for their enjoyment and happiness. For that *svArtha mOksham* (liberation for one’s happiness \[and not for emperumAn’s happiness\]), you have imposed devotion as the means. For me, who has no means other than you, who desires only your happiness while carrying out *kainkaryam* and not my happiness, you should mercifully grant that devotion which will help in enjoying you, since that will bring happiness to you.
+
+Next, we will take up the 101^(st) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## १०१ इरन्दुरैप्पदुण्डुवाऴि ऎमनीर्
@@ -19808,6 +26052,63 @@ The "enduring excellences" placed in His intention are qualities and blessings t
 
 The essential request is not merely, "I shall remember You continuously." It is: "You must think, 'Let this person remember Me continuously.'" The Āḻvār openly confesses that without the Lord's resolve he possesses no power to establish such meditation by himself. This is why, whether the adopted discipline is bhakti or prapatti, the Lord remains the principal saving means: even the capacity to perform the subordinate means comes from Him.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr “Isn’t the paramabhakthi, which you are requesting us to bestow on you, attained by continuously meditating on us with sensory organs, which have been removed from worldly pursuits?” AzhwAr says “In that case, you have to think in your divine mind that I should overcome my sensory organs and meditate on you without a break”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Ema nIr* – like a huge ocean  
+*niRaththu* – having a complexion  
+*a(m)mA* – oh one who is a relative to me!  
+*irandhu* – praying to you  
+*uraippadhu uNdu* – there is something which (I) have to appeal to you  
+*vAzhi* – may you live long!  
+*varam tharum* – bestowing benefits to this AthmA, as your *svabhAvam* (basic nature)  
+*thirukkuRippil* – in the divine mind  
+*mannu sIr* – firm benefit  
+*vaiththadhAgil* – if you determine (to give me)  
+*parandha* – going after worldly pursuits  
+*sindhai* – in my heart  
+*onRi ninRu* – staying firm (and not going after other pursuits)  
+*ninna pAdha pangayam* – your divine lotus-like feet  
+*nirandharam* – without any separation  
+*ninaippadhAga* – to think  
+*nI ninaikka vENdum* – you should think in your divine mind
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is having the complexion of a huge ocean and who is related to me! There is something which I have to tell you, as my prayer. If you determine in your divine mind to bestow benefits to this AthmA, then you should think in your divine mind that I should stop going after other pursuits and stay firm with your divine feet, without separating from them ever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**irandhu uraipopadhu uNdu** – SrI rAmAyaNam yudhdha kANdam 124-19 says “*tham thu mE pradhAnam dhrashtum bharatham thvarathE mana*: l *mAm nivarthayithum yO’sau chithrakUtamupAgatha*: ll *SirasA yAchathasthasya vachanam na krutham mayA* ll” (My mind desires to look at my brother bharathan who had come to chithrakUtam in order to take me back \[to ayOdhyA\]. I could not carry out what he had prayed to me for, with his head). Just as bharathan had done at chithrakUtam, I wish to get rid of all my pride, fall at your divine feet with my head and pray to you for a matter. emperumAn is the ordained lord; while he is requesting for meditation without any break, on him, which is in line with his basic nature, the reason for AzhwAr to feel shy is this – he is looking at the eminence of emperumAn and his \[AzhwAr’s\] poor conduct since time immemorial. If he thinks of his earlier poor conduct, he should feel shy to approach him. Even if he approaches, looking at the eminence of emperumAn, he should feel shy thinking “Will such an eminent person reject my request?”
+
+**vAzhi** – we could consider this as AzhwAr praising emperumAn in order for emperumAn to glance at him mercifully or looking at the beauty of emperumAn which is what he has to meditate upon, without a break.
+
+**EmanIr niRaththamA** – one who is having the complexion of the huge ocean, just as it had been said in SrI rAmAyaNam yudhdha kANdam 19-31 “*khAnithas sagarENAyam apramEyO mahOdhadhi*: l *karthumarhathi rAmasya gyAthvA kAryam mahAmathi*: ll” (This unfathomable huge ocean was severed by (SrI rAma’s ancestor) king sagara. The king of this ocean, who is a greatly wise person, knowing that this is SrI rAma’s wish, will fulfil it) and who is my natural relative! The term *amA* refers to relative. The word *ammAn* has got shortened as *amA*. Has it not been mentioned that emperumAn is naturally related to chEthanan in thaiththirIya upanishath nArAyaNavalli 1-15 “*sa nO bandhur janithA sa vidhAthA dhAmAni vEdha bhuvanAni viSvA*” (paramAthmA, who is the causative factor for the entire universe, is our relative. He alone bestows benefits; he alone grants us the enjoyments, the implements as well as the abode for enjoying those) and in SrI vishNu purANam 5-13-12 “*nAham dhEvO na gandharvO na yakshO na cha dhAnava*: l *aham vO bAndhavO jAthO naithachchinthyamithO’nyathA* ll” (I am not a dhEvan; not a gandharvan; not a yakshan; not a demon (these are all different types of celestial entities). I am born as your relative; my birth is not to be considered (by you people) in any other manner)?
+
+Thus, until now AzhwAr has said that he could not remain without praying to emperumAn, that he has a divine form for which he could not remain without wishing him well and that he is a natural relative.
+
+**varam tharum kuRippil vaiththadhAgil mannu sIr** – the verse should be rearranged as *mannu sIr varam tharum kuRippil vaiththadhAgil* to get cogent meaning. For those who seek benefits appropriate for the svarUpam (basic nature) of the AthmA, emperumAn will always grant through his divine mind. Until he does this… The implied meaning is – if emperumAn is thinking in his divine mind of granting that which is apt for my svarUpam. The term *sIr* refers to benefit. *mannu sIr* refers to the great kingdom of everlasting kainkaryam*.* Did not kulaSEkhara AzhwAr too say in his perumAL thirumozhi 10-7 “*adi sUdum arasu*” (the kingdom of kainkaryam where I don his divine feet on my head)?
+
+Through the last two lines of the pAsuram, AzhwAr is requesting for uninterrupted meditation, which is the reason for getting this kingdom of kainkaryam.
+
+**parandha sindhai onRi ninRu** – my mind which keeps going towards worldly pursuits such as *Sabdham* (sound), *sparSam* (touch) etc should, instead, stay focussed only on you
+
+**ninna pAdha pangayam** – your divine feet which are attracting the mind since they have unbounded sweetness and since they are yours.
+
+**nirandharam ninaippadhAga nI ninaikka vENdumE** – you should think in your divine mind that my mind should become capable of thinking only of you, without any break. My thoughts and deeds are without any purpose. The implied meaning is that only your thoughts will shower the benefit to me.
+
+Next, we will take up the 102^(nd) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## १०२ विळ् विलाद
@@ -19979,6 +26280,64 @@ It is not natural to interpret the pāsuram as asking the Lord to destroy the bo
 The examples chosen in addressing the Lord prove that no obstacle is too great. He reclines calmly in the roaring ocean. As Varāha He raised the earth and won victory over the crisis that had submerged it. As Rāma He crossed the tossing sea by constructing a boundary of mountains - the bridge to Laṅkā. If He can stabilize oceans, lift the world, and make a road through the sea, He can surely remove the bodily disturbance that prevents His devotee from fixing the mind.
 
 Periyāḻvār's teaching in the decad beginning with the image of the "pot of ghee" is relevant: when the Lord enters and takes up His residence, illnesses flee. That same theological confidence operates here. The Āḻvār therefore does not turn away from the body in disgust; he asks that it be made a serviceable instrument until its appointed end.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr “In order to reach the stage of continuous meditation, without any break, connection with physical body has to be severed” AzhwAr says “I have developed taste in kainkaryam; you are omnipotent; you should tell me a word that you will do this activity at this time in this way so that I could sustain myself until you sever the connection with this body which keeps following”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thezhikku* – being uproarious  
+*nIr* – in the ocean  
+*paLLi* – reclining  
+*mAya* – Oh one who is with amazing qualities such as simplicity etc!  
+*panRiyAya* – incarnated as a wild boar  
+*venRi vIra* – the victorious warrior!  
+*kunRinAl* – with mountains  
+*thuLLu nIr* – in the bouncing ocean  
+*varambu seydha* – one who built a dam  
+*thOnRal* – Oh king!  
+*viLvu* – getting separated  
+*ilAdha* – not present  
+*kAdhalAl* – with affection  
+*viLangu* – shining  
+*pAdha pOdhil* – in the divine feet which are like lotus  
+*vaiththu* – keeping (my heart)  
+*uLLuvEnadhu* – I who am thinking (that those divine feet are the refuge)  
+*Una nOy* – the disease of connection with physical form which creates lowliness  
+*ozhikkumA* – the time when it will be severed  
+*onRu sollidE* – you should mercifully say a word
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is reclining in the uproarious ocean with amazing qualities such as simplicity etc! Oh, the victorious warrior who incarnated as the wild boar! Oh, king who built a dam with mountains in the bouncing ocean! I have kept my heart on your divine feet which are like lotus and which are shining, with an inseparable affection. You should tell me a word about when you will sever my connection with my physical form which is like a disease, causing lowliness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**viLvilAdha kAdhalAl** – carrying out affection to your divine feet, considering you alone as the benefit instead of leaving them and going after other benefits. Didn’t nammAzhwAr too say in thiruvAimozhi 1-6-5 “*viLgai viLLAmai virumbi*” (desiring those who are always with him, considering him as the benefit instead of going after other benefits)?
+
+**viLangu pAdha pOdhil vaiththu** – keeping the heart at the divine, lotus-like feet of emperumAn, which are shining with that affection. emperumAn’s divine feet blossom in the presence of followers who do not desire any other benefit. Through these two verses, AzhwAr is asking “Is the connection with my physical body continuing because I consider other benefits or because you do not have affection towards your followers?”
+
+**uLLuvEnadhu Una nOy ozhikkumA** – if you had thought of removing the disease of my connection with the physical form which is creating lowliness for me, when I think that those two divine feet alone are my refuge. AzhwAr considers ignorance about the basic nature of jIvAthmA (soul) and paramAthmA (emperumAn) and deficiency in enjoying emperumAn as lowliness. These are caused by connection with physical form. In AzhwAr’s thoughts, physical form and disease are synonyms. Through this verse, AzhwAr is asking “Am I losing out because I am considering anything other than you as my refuge or because I have attachment towards my physical form?”
+
+**thezhikku nIrp paLLi mAya** – Oh one who is reclining in the ocean, which is uproarious because of connection with you, with amazing qualities such as simplicity, affableness etc! *thezhiikkai* – roaring.
+
+**panRiyAya venRi vIra** – this abode of samsAram is not appropriate for your eminence. Yet, apart from reclining in the ocean for showering your mercy on your followers, you incarnated as a wild boar which is not shy of water and mud. Oh, the victorious warrior who dug out earth, during your incarnation as boar, defeating the monster hiraNyAkshan!
+
+**kunRinAl thuLLu nIr varambu seydha thOnRal** – ocean throws out things which it has within itself, due to its strong and bouncing waves. Oh, the divine son of emperor dhaSarathan, who built a dam across that ocean with mountains which will immerse in water! *thOnRal* – king. The implied meaning in this is – while you have parama padham as your abode, for the sake of your followers, you recline in thiruppARkadal (milky ocean) manifesting your auspicious qualities of simplicity; you incarnate as a wild boar and lift earth which had been lost, defeating the enemies of your followers; you carry out activities which are beyond the capabilities of human race even when you incarnate as SrI rAma, in the human species; while you have no deficiency in your qualities of simplicity and omnipotence, do I need to have any means within me for you to sever my connection with this physical form?
+
+**onRu sollidE** – you are without any deficiency in your auspicious qualities. I am incapable of carrying out my activities. When this is the case, this continuity of my physical form is only because you have not thought of this in your divine mind. Until you decide in your divine mind about me, you should mercifully tell me a word “We will do this act, in this manner, at this time” so that I could sustain myself. This is the only request that I seek from you.
+
+The pAsuram has to be read as *thezhikku nIrp paLLi mAya, panRiyAya venRi vIra, kunRinAl thuLLu nIr varambu seydha thOnRal, viLvilAdha kAdhalAl viLangu pAdhapOdhil vaiththu, uLLuvEnadhu UnanOy ozhikkumA – onRu sollidE* to get cogent meanings.
+
+Next, we will take up the 103^(rd) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -20173,6 +26532,55 @@ The Tamil *iruk* is a phonetic adaptation of Sanskrit *ṛk*. The Upaniṣads ch
 
 In yogic terminology *uru kalantu* can also indicate *ālambana-saṃśīlana*: repeated familiarization with the supporting object of meditation. Thus nāma-saṅkīrtana, form-contemplation, and yogic recollection are integrated rather than treated as unrelated exercises.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr was anxious in the previous pAsuram, requesting emperumAn to destroy the disease of connection with his physical form. emperumAn says “We will sever the connection at the end of this birth. Why are you anxious?” AzhwAr says in this pAsuram “In that case, you should mercifully show me a way by which I would be able to meditate upon and recite your divine names which speak about your greatness, your simplicity and the beauty of your divine form”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thiru* – periya pirAttiyAr (SrI mahAlakshmi)  
+*kalandhu* – being together  
+*sErum* – residing permanently  
+*mArba* – Oh, one who has the divine chest!  
+*dhEva dhEva dhEvanE* – Oh the lord of nithyasUris, who are apt to be attained by celestial entities such as even brahmA et al!  
+*irukkalandha vEdha nIdhiyAgi ninRa* – having as your nature, whatever has been mentioned in rig vEdham  
+*ninmalA* – Oh one who is without any impurity!  
+*karu* – along with gold  
+kalandha – mixed  
+*kALamEga* – like cloud  
+*mEni* – having divine form  
+*Aya* – Oh kaNNa, the cowherd  
+*nin peyar* – your divine names  
+*urukkalandhu* – along with your divine form  
+*ozhivilAdhu* – without any break  
+*uraikkumARu* – the way to recite  
+*uraisey* – you mercifully say
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has the divine chest where periya pirAttiyAr is residing permanently! Oh, the lord of nithyasUris, who are apt to be attained by celestial entities such as even brahmA et al! Oh, one who has as your nature, whatever has been mentioned in rig vEdham and who is without any impurity! Oh kaNNa, the cowherd, who has a divine form like dark cloud laced with gold! You should mercifully tell me the way by which I could recite, without a break, your divine names, along with your divine form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thirukkalandhu sEru mArba** – oh one who has the divine chest in which periya pirAttiyAr is residing and enjoying, doubting whether there will be any shortcoming in that experience, recalling continuously, just as nammAzhwAr had said in his thiruvAimozhi 6-10-10 “*agalagillEn iRaiyum*” (I will not separate from this divine chest even for a moment)! She is the head for all the people in all the worlds without any distinction among nithyasUris (permanent dwellers of parama padham), mukthAthmAs (those who had got liberated from samsAram and have attained parama padham) and badhdha jIvAthmAs (those who are still bound to samsAram), just as it has been said in SrI sUktham 9 “*ISvarIm sarvabhUthAnAm thvAmihOpahvayE Sriyam*” (Oh SrIdhEvi! I invite you, the controller of all creations). Your \[emperumAn’s\] greatness is such that SrIdhEvi, who is the head for all, desires you constantly.
+
+**dhEva dhEva dhEvanE** – just as it has been mentioned in the SlOkam in purusha sUktham “*thEha nAkam mahimAnas sachanthE yathra pUrvE sAdhyAs santhi dhEvA*:” (in which paramapadham the sAdhyAs, who have been present since time immemorial, are residing, they make that paramapadham great), nithyasUris are such that they are apt to be attained by celestials who desire to attain mOksham. Oh, one who is apt to be enjoyed by such nithyasUris and who controls them! The three syllables \[of *dhEva*\] refer to celestial entities such as brahma et al, nithya sUris and emperumAn, respectively. The implied meaning is that he guides nithyasUris who have as their pastime, carrying out kainkaryam constantly to emperumAn and periya pirAttiyAr.
+
+**irukkalandha vEdhanIdhi Agi ninRa ninmalA** – Oh, one who is mentioned by vEdhams which have riks (hymns) in abundance and who is the exact opposite of all that is lowly! The term *nIdhi* refers to good conduct and to one’s nature. You have the greatness of being the consort of SrI mahAlakshmi just as it has been said in purusha sUktham 2-5 *hrIScha thE lakshmIScha pathnyau* (Oh supreme entity! SrI dhEvi and bhUmi dhEvi are your consorts); you are dear to nithyasUris just as it has been mentioned in rig vEdham – vishNu sUktham “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya*: l *dhivIva chakshurAthatham* ll *thadh viprAsO vipanyavO jAgruvAmsas samindhathE vishNOr yath paramam padham* ll” (nithyasUris constantly keep looking at that superior abode of vishNu. That supreme abode is effulgent like sUriyan (sun) who reveals everything, who is in the sky, who is like the eyes of the world. In that paramapadham, distinguished wise people, people who keep constantly worshipping, ever alert nithyasUris shine brightly) and you are the opposite of lowliness  just as it has been said in chAndhOgya upanishath 8-7-1 “*ya AthmA apahathapApmA vijarO vimruthyur viSOkO vijighathSO‘pipAsas sathyakAmas sathyasankalpas sOnvEshtavya*:” (That AthmA who is without sins, without old age, without death, without sorrow, without hunger, without thirst, without desire unfulfilled and who has solemn vow, is apt to be searched for). vEdhams show all these greatness of yours. That you are mentioned by the vEdhams is clear from the three verses “*thirukkalandhu sEr mArba*”*,* “*dhEvadhEva dhEvanE*” and “*irukkalandha …. ninmalA*”
+
+**karukkalandha kALamEga mEniyAya** – Oh kaNNa, who incarnated in the clan of cowherds, who has a divine form which is like the dark cloud, mixed with gold! The word *karu* refers to gold. Just as it has been said in thaiththirIya upanishath nArAyaNavalli 11 “*thasya madhyE vahniSikA aNIyOrdhvA vyavasthitha*: l *nIlathOyadhamadhyasthA vidhyullEkEva bhAsvarA* ll” ((paramAthmA’s divine auspicious form) agniSikhA is present amidst that lotus-like heart, with a minute form, looking upwards; it shines like lightning which has imbibed bluish cloud), it has been indicated here that his divine form has the splendour of lightning and is like a bluish cloud. The term *Aya* (as in *mEniyAya*) refers to the simplicity of his incarnation, just as it has been said in purusha sUktham uththarAnuvAkam “*ajAyamAno bahudhA vijAyathE thasya dhIrA*: *parijAnanthi yOnim*” (though (paramapurushan, the supreme entity) is without a birth, he incarnates in many ways. Only the learned people will know his incarnations). The word *karu* will also refer to womb. In this case, *karukkalandha kALamEgam* will refer to a dark cloud which has water as its womb. It is pertinent to recall SrI rAmAyaNam kishkinthA kANdam 28-3 SlOkam “*navamAsa dhrutham garbham bhAskarasya gabhasthibhi*: l *pIthvA rasam samudhrANAm dhyau*: *prasUthE rasAyanam* ll” (sky, which is like a woman, drank water from the ocean through the rays of sun, held that water in her womb for nine months and let out that water, giving birth to a child which is the life-giving medicine called as water). Through this verse it is indicated that emperumAn, in order to remove the distress of his followers, incarnated as kaNNan (krishNa) with a divine form, attracting their hearts.
+
+**nin peyar urukkalandhu ozhivilAdhu uraikkumARu uraiseyE** – you should mercifully show me a way such that I could recite, without a break, your divine names which have been mentioned in the faultless authentic text of vEdhams as “the consort of periya pirAttiyAr, as the lord of nithyasUris who are indefatigable, the opposite of all lowliness, one who is with a divine form which is *aprAkrutha* (not made of primordial matter), one who is simple towards his followers etc”
+
+Next, we will take up the 104^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## १०४ कडुङ्गवन्दन् वक्करन्
@@ -20328,6 +26736,70 @@ Kabandha's story requires grammatical care. Cursed by the sage Sthūlaśiras, he
 *Vakkaraṉ* is most naturally a Tamil form of *Vakra*, referring to Dantavaktra/Dantavakra. A reading *vakkiraṉ* is also conceivable.
 
 Some manuscripts or reciters use a form corresponding to *vīḷvu*, but the meaning required is "departure, falling away," equivalent to *vīḻvu* or *viḷvu*. The first *toṭarntu* describes the constant following of the meditative support - *ālambana-saṃśīlana*. The phrase "an unbroken continuity" then specifies the true continuity of *dhyāna* within yoga. The Āḻvār asks the Lord to make the preparatory recollection and the formal meditation flow into one another without rupture.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr requested emperumAn to tell him a way by which he could continuously recite emperumAn’s divine names. emperumAn tells AzhwAr in his divine mind “I have already shown in bhagavath gIthA the way to follow karmas (rituals) with *sAthvika thyAgam* (giving up results etc) just as it has been mentioned in bhagavath gIthA 9-27 “*yath karOshi yadh aSnAsi yajjuhOshi dhadhAsi yath* l *yaththapasyasi kaunthEya thath kurushva madharpaNam* ll” (Oh arjuna! Whichever deed you perform (to live in this world), whichever food you take (to survive), whichever rituals, donations or penance you carry out (which are based on vEdhas), dedicate those to me) and in bhagavath gIthA 4-28 “*dhravya yagyAs thapOyagyA yOgayagyAs thathA’parE* l *svAdhyAya yagyAna yagyAScha yatha*:*samSithavrathA* ll” (There are people who earn money and carry out rituals with materials (such as worshipping celestials, donation, yagyas (a type of ritual), hOmam (another type of ritual); there are people who carry out ritual based on penance (such as kruchra, chAndhrAyaNa etc); there are people who carry out rituals of yOga such as going on pilgrimage, residing in divine abodes; there are people who perform svAdhyAya rituals such as learning vEdhams; there are people who carry out gyAna yagyam such as discussing about vEdhAntham, the end portions of vEdhams which discuss about emperumAn. Thus, those who are firmly engaged with karmayOgam (path of deeds), will keep doing various yagyams (rituals) with firm belief) so that sins, which are hurdles in enjoying me, will disappear. I have also said that after such sins are removed, one could purposefully spend time in reciting my divine names, worshipping me, carrying out *kainkaryam* to me etc, just as in bhagavath gIthA SlOkam 9-14 “*sathatham kIrthayanthO mAm yathanthaScha dhrudavruthA:* l *namasyanthaScha mAm bhakthyA nithya yukthA upAsathE* ll” (Those who constantly recite my divine names, who are firm in carrying out kainkaryam to me and who worship me, desire to be with me always and carry out devotion to me). You could follow those methods“. AzhwAr says in this pAsuram “When you are capable of removing my hurdles, should I carry out karmayOgam and remove the hurdles? You should remove the hurdles and enable me to carry out reciting your divine names without any break and to enjoy you”.
+
+*kadum kavandhan vakkaran karan muran siram avai*  
+*idandhu kURu seydha pal padaith thadakkai mAyanE*  
+*kidandhu irundhu ninRu iyangu pOdhu ninna poRkazhal*  
+*thodarndhu viLvilAdhadhOr thodarchchi nalgavENdumE*
+
+**‘Word-by-Word Meaning**
+
+*kadum kavandhan* – the cruel \[demon\] kabandhan  
+*vakkaran* – dhanthavakran  
+*karan* – karan  
+*muran* – muran, all these demons  
+*siram avai* – their heads  
+*idandhu* – breaking them  
+*kURu seydha* – made \[their bodies\] into pieces  
+*pal* – of many types  
+*padai* – weapons  
+*thadam* – cool, like a pond  
+*kai* – having \[those weapons\] in your divine hands  
+*mAyanE* – Oh one who has amazing powers!  
+*kidandhu* – reclining  
+*irundhu* – sitting  
+*ninRu* – standing  
+*iyangu* – roaming around  
+*pOdhu* – during those times  
+*ninna* – yours  
+*poRkazhal* – divine feet which are desired like gold  
+*thodarndhu* – desiring them  
+*viLvilAdhadhu* – without any interval  
+*Or thodarchchi* – the state of meditation  
+*nalgavENdum* – you should mercifully do (for me)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has amazing powers and hold many types of divine weapons in your hands which are like cool ponds! You severed the heads of demons such as kabandhan, dhanthavakran, karan, muran et al, breaking their bodies into pieces. You should mercifully grant me the benefit of meditating on your divine feet which are desired like gold, during the times whether we are reclining or sitting or standing or roaming around.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kadum kavandhan vakkaran karan muran siram avai** – the heads of demons such as cruel kabandhan, dhanthavakran, karan, muran et al. The reason for qualifying kabandhan alone as cruel is due to the fact that when SrI rAma was searching for sIthAp pirAtti, after being separated from her, in water bodies, forests, sky etc, this demon came to wage a war with perumAL. Feeling disgusted with that action, AzhwAr calls him as cruel.
+
+**idandhu kURu seydha** – split their heads. Just as it has been mentioned in SrI rAmAyaNam yudhdha kANdm 94-22 “*chinnam bhinnam Sarair dhagdham prabhagnam Sasthra pIditham* l  
+*balam rAmENa dhadhruSur na rAmam SIgrakAriNam* ll” (Everyone saw the army of demons being pierced by arrows, split, burnt and tortured. None saw rAma who was carrying out the deed at such a fast pace) one who cut the bodies of enemies into pieces. He indicates that just as emperumAn had destroyed the demons and monsters, he should destroy his hurdles of sins too.
+
+**pal padaith thadakkai mAyanE** – Oh one who has amazing power, holding many types of weapons in your divine hands to destroy the demons, with which \[the divine hands\] you stroke your followers in order to remove their anguish! Isn’t it amazing that the same weapons which destroy the demons, also nourish the followers! The indication is tha t in order to remove my enemies, you do not have to hold weapons. It is enough if you take pity and show your mercy on me. The term *thadakkai* is a combination of *thadam* (cool) and *kai* (hand); *thadam* refers to water body, thus his divine hand is cool, like a water body. just as it has been mentioned in SrI vishNu purANam 5-17-28 “*apyEsha prushtE mama hastha padhmam karishyathi SrImadh ananthamUrthi*: l *yasyAnguLi sparSa hathAkilAgai*: *avApyathE sidhdhirapAsthathOshA* ll” (All the sins in people are removed through contact with the divine fingers of the divine hands of emperumAn and they attain mOksham (SrI vaikuNtam). Will krishNa, whose form is without an end, keep his divine lotus-like hands on my back and shower his mercy on me?) and in line with nammAzhwAr’s thiruvAimozhi pAsuram 10-3-5 “*aNimigu thAmaraik kaiyai andhO adichchiyOm thalaimisai nI aNiyAy*” (you should keep your divine, lotus-like hand on our heads, we are your servitors), isn’t his hand one which makes the followers comfortable by stroking them gently?
+
+emperumAn asks AzhwAr “Yet, what is it that you want us to do?” AzhwAr responds further …
+
+**kidandhu irundhu ninRu iyangu pOdhum** – in whichever state we are in, whether reclining or sitting or standing or roaming, as part of living our lives in samsAram, just as it has been said in nAradhIyam “*AsInA vA SayAnA vA thishtanthOyathra kuthra vA* l *namO nArAyaNAyEthi manthraika SaraNA vayam* ll” (We are those who hold on to the divine name of nArAyaNa as the means, whether we are sitting or sleeping or standing somewhere) …
+
+**ninna poRkazhal** – the desirable divine feet of yours, our lord, appropriate for my nature. The term *poRkazhal* refers to desirable divine feet, since his feet are desirable like gold. The divine feet are such that they cannot be let go of, even while living in samsAram.
+
+**thodarndhu viLvilAdhadhOr thodarchchi nalga vENdumE** – you should mercifully grant me the nature of coming forward on my own and continuously enjoying \[your divine feet\]. *thodarchchi* – the nature of enjoying abundantly. Through this pAsuram, AzhwAr has mercifully said “You should remove my hurdles in enjoying you; you should also make me to continuously enjoy your divine feet, which are apt to be desired at all times, without any break”
+
+Next, we will take up the 105^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -20499,6 +26971,59 @@ Why does He swallow, emit, beg, receive, and measure? To display in each cosmic 
 The second half turns from cosmic action to the paired divine forms. The Goddess possesses speech sweeter than musical modes. The Lord's red lotus eyes rest lovingly upon Her breasts. This is the form the Āḻvār says he contemplates; not an abstract Brahman devoid of form, nor a Lord separated from Śrī, but the beautiful divine Couple.
 
 One may take these pāsurams not merely as descriptions of meditation functioning as an *upāya* but as direct enjoyment that is already a self-sufficient goal. *Vaṇṇam* then signifies the beauty of the divine body whether no enemy is present, whether the Lord remains tranquil even in the presence of an enemy, or whether He enters into active līlā. All such states of His form are objects of loving contemplation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr in his divine mind “What is the reason for not engaging with the means that I had mentioned and, instead of thinking with patience ‘Let emperumAn give the benefit when he deems fit’ why do you urge me to give the complete enjoyment speedily?” AzhwAr says in this pAsuram “Since I wish to take refuge under you, who are having auspicious qualities, with your acceptance and periya pirAttiyAr’s *purushakAram* (recommendation), I do not desire to attempt on my own through any other means. Since the beauty of your divine form is engaging me deeply, I am unable to remain patiently and am showing urge in enjoying your divine form”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*maN kaNNuL alladhu illai enRu* – thinking “This world will not sustain unless it comes under the glance of my eyes”  
+*maNNai* – earth  
+*uNdu* – (during deluge) swallowed  
+*umizhndhu* – (during creation) let it out  
+*pin* – later  
+*irandhu koNdu* – got it back through alms (as vAmana, from mahAbali)  
+*aLandhu* – measured it (as thrivikrama)  
+*venRa* – won over everyone  
+*kAlamAyinAy* – On one who has time as your wealth!  
+*paNNai* – tune  
+*venRa* – winning over  
+*insol* – having sweet speech  
+*mangai* – youthful periya pirAttiyAr’s  
+*kongai* – on the bosom  
+*thangu* – one who resides  
+*pangayak kaNNa* – Oh *puNdarIkAksha* (one with lotus-like eyes)!  
+*eNNum vaNNam* – the reason for my desire to enjoy your divine form  
+*ninna vaNNam alladhillai* – nothing other than the divine beauty of your form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+During the time of deluge, thinking “This world will not sustain itself unless it comes under the glance of my eyes”, you swallowed it; you let it out (during creation); later, you retrieved it (as vAmana, from mahAbali) and measured it (as thrivikrama). Oh, one who won over the entity of time since it is your wealth! Oh, one who is with lotus-like eyes, who resides on the bosom of the youthful periya pirAttiyAr who has sweet speech which is sweeter than tunes! The reason for my desire to enjoy your divine form is none other than the divine beauty of your form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maNNai uNdu umizhndhu** – when the deluge was about to swallow the worlds, without anyone praying to you, taking that danger alone as the reason, without seeing any distinction between the eminent and the lowly, you protected everyone by keeping the worlds \[with the people in them\] in your divine stomach; since they were like achith entities \[those without knowledge\], inside your stomach, you let out the worlds \[with the people\], during creation. The indication here is that you, who protect even those who are not engaged with you, should protect me who is totally engaged with you.
+
+**pin irandhu koNdu aLandhu** – after the world was created, mahAbali thought that the worlds were his and seized them; you went to him, in the most inappropriate manner, as a mendicant, and took the worlds from him in alms, to return them to indhra. Beyond the three worlds which were seized, you measured all the fourteen worlds, by keeping your divine feet on the heads of all he people. It is implied through this verse “You manifest your simplicity by engaging with people who do not show any involvement with you; should you not show those qualities to me, who is much lowlier than those people?” Didn’t emperumAn manifest his qualities of affableness and simplicity in this incarnation, by keeping his divine feet on the heads of all the people!
+
+**maN kaNNuL alladhu illai enRu** – What is the reason for emperumAn’s engagement with these people even when they do not show any involvement with him? You had thought that unless you graced the worlds with your divine eyes, they could not sustain themselves.
+
+**venRa kAlamAyinAy** – you are the causative factor for the entity ‘time’ too, which is the causative factor for all the changes which take place with all the entities in the world. The indication here is that for people who are the target of birth and death, being under the control of time since they are servitors to others, there is no way other than through you to overcome the entity ‘time’. Has it not been said in mahAbhAratham Santhi parvam 196-9? “*kAlam sa pachathE yathra na kAlas thathra vai prabhu*:” (At paramapadham from where emperumAn controls time, it cannot exercise its control). In this verse, the term *venRa* comes as an attribute for time. Alternatively, this word could be added to the sequence *“maN kaNNuL alladhu illai enRu maNNai uNdu umizhndhu pin irandhukoNdu aLandhu venRa*” in which case the meaning will be – you had won the land seized by mahAbali, praLayam etc as your benefit.
+
+**paNNai venRa insol mangai kongai thangu pangayak kaNNa** – periya pirAttiyAr has a sweet speech, as confirmed by SrI rAma, during his separation from sIthAp pirAtti, to hanuman, in SrI rAmAyaNam sundhara kANdam 66-15 “*madhurA madhurAlApA kimAha mama bhAmini* l  
+*madhvihInA varArOhA hanuman kathayasva mE* ll” (Oh hanuman! What message did sIthai, who is sweet, who has sweet words, who is beautiful, who is distinguished for enjoyment and who is separated from me, convey for me? Please say that). Oh, kaNNa with lotus-like eyes, who resides on the bosom of such periya pirAttiyAr who is always youthful! Through this verse, AzhwAr indicates that emperumAn, who is dear to periya pirAttiyAr who is distinguished by her age, sweet speech and beauty, had showered distinguished mercy on him, egged on by his qualities such as helping in times of danger etc, forgetting his \[AzhwAr’s\] bad conduct, which had been with him since time immemorial.
+
+**ninna vaNNam alladhu illai eNNum vaNNamE** – the reason for my urge in enjoying you, without any break, is nothing other than the beauty of your divine form. The implication is that more than your auspicious qualities of motherly forbearance, helping in times of danger, simplicity, affableness etc, it is only the beauty of your divine form which is making me not to remain patient, but to show my anxiety in being hasty.
+
+Next, we will take up the 106^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -20679,6 +27204,64 @@ The first line may allude to the ancient battle associated with Tārakāsura or 
 *Toṟu* means cow or cattle. When Indra became angry because the cowherds did not worship him, perhaps one might understand - though not approve - his wish to punish the cowherds themselves. But why inflict suffering upon the innocent cows? The Āḻvār is moved by the Lord's compassion in standing before them all and holding Govardhana to remove that harm.
 
 The phrase concerning the mind may be taken verbally: "the mind examines no other love," with *ōr* from *ōrtal*, to investigate. If *neñcam* is understood as "for the mind," then *ōr* may simply mean "one" - "for my mind there is not a single attachment apart from Your glory." Either way, the mind's exclusive affection is the point.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr mentioned about his engagement with the beauty of emperumAn’s divine form by saying “*ninna vaNNam alladhu illai*“. In this pAsuram, he says “Even if I engage with other divine qualities of yours, my heart does not engage with any quality other than the quality of your helping in times of danger”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaRuththu* – becoming angry  
+*edhirndha* – opposed  
+*kAlanEmi* – kAlanEmi \[the monster\]  
+*kAlanOdu kUda* – to be together with yama  
+*anRu* – that day (when danger surrounded brahmA et al because of him)  
+*aRuththa Azhi* – divine disc which severed his head  
+*sangu thaNdu villum vALum* – the other divine weapons of *pAnchajanyam* \[conch\],  
+*kaumOdhakI* \[mace\], *SArngam* \[bow) and *nandhagam* \[sword\]  
+*EndhinAy* – oh one who is donning (like donning a flower)!  
+*thoRu* – for the cows  
+*kalandha* – \[incident which\] happened  
+*Unam ahdhu* – that danger  
+*ozhikka* – to remove  
+*anRu* – at an earlier time  
+*kunRam* – the mountain *gOvardhanam*  
+*mun* – before (anyone got hurt)  
+*poRuththa* – tolerated by lifting the mountain  
+*nin pugazhkkalAl* – other than your quality of helping in times of danger  
+*nenjam* – for my heart  
+*or nEsamillai* – there is no affection in any other matter
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is donning the divine weapons of disc, conch, mace, bow and sword, as if they were flowers, with which you severed the head of the monster kAlanEmi so that he could be together with yama! At an earlier point of time, you lifted the mountain gOvardhana, tolerating it, when danger threatened cows, before anyone got hurt. For my heart, there is no affection in any matter other than your quality of helping in times of danger.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kaRuththedhirndha kAlanEmi kAlanOdu kUda** – you made the monster kAlanEmi, who came and opposed you due to his anger, to be together with yama, the lord of righteousness \[and death\]. This refers to the anger which kAlanEmi had because of the wealth which celestial entities such as indhran et al had and the mercy which you showed on them. He became angry with emperumAn, who is friendly towards all, just as it has been said in bhagavath gIthA 5-29 “*bhOkthAram yagya thapasAm sarvalOka mahESvaram* l *suhrudham sarvabhUthAnAm gyAthvA mAm SAnthim ruchchathi* ll” (Knowing me, who eats the \[fruits of\] rituals and penance, who is the lord of all the worlds and who is the friend of all creations, one attains peace). He became angry with emperumAn who is the natural relative of all, just as it has been said in thaiththirIya upanishath nArAyaNavalli 1-15 “*sa nO bandhur janithA sa vidhAthA dhAmAni vEdha bhuvanAni viSvA*” (paramAthmA, who is the causative factor for the entire universe, is our relative. He alone bestows benefits; he alone grants us the enjoyments, the implements as well as the abode for enjoying those) and in SrI vishNu purANam 5-13-12 “*nAham dhEvO na gandharvO na yakshO na cha dhAnava*: l *aham vO bAndhavO jAthO naithachchinthyamithO’nyathA* ll” (I am not a dhEvan; not a gandharvan; not a yakshan; not a demon (these are all different types of celestial entities). I am born as your relative; my birth is not to be considered (by you people) in any other manner). Just as it has been said from etymology of the word anjali (salutations offered to emperumAn with folded hands, cupping the palms together), *“am jalayathi ithi anjali*” (since it makes emperumAn to melt like a liquid, it is called as anjali), didn’t \[kAlanEmi\] get destroyed in a matter in which he could have made emperumAn to be like a liquid and mingle with him? Isn’t it your nature to take under your refuge those who come with affection and destroy those who come opposing!
+
+**anRu** – on that day when danger came the way of indhran and other celestial entities.
+
+**aRuththa Azhi sangu thaNdu villum vALum EndhinAy** – Oh one who donned the five divine weapons of disc, conch, mace, bow and sword, with which you severed the head of kAlanEmi! Even after severing the head of kAlanEmi with the divine disc, thinking “What harm will come to the followers from anyone?” you are holding the divine weapons, just as nammAzhwAr had said in periya thiruvandhAdhi 87 “*eppOdhum kai kazhalA nEmiyAn*” (one who always holds the divine disc in his divine hand).
+
+In the first part of the pAsuram, AzhwAr mentioned about the danger that came the way of indhran and others. In the second part he speaks about the danger which emperumAn removed for the cows and cowherds which came from indhran.
+
+**thoRukkalandha Unamahdhu ozhikka** – in order to remove the danger which came the way of cows. Indhran was protected by emperumAn when danger came his way from the monster kAlanEmi. However, indhran, who was favourable then, became angry when he was denied his food and ordered hailstorm. Unlike the way he protected indhran, before danger came his way, emperumAn protected the cows after they were caught in the hailstorm. The term *thoRu* refers to cows. The term k*alandha* refers to danger coming their way.
+
+**anRu** – during the time when cows, herdsmen and herdswomen suffered due to the hailstorm, just as it has been mentioned in SrI vishNu purANam 5-11-13 “*thathas thadh gOkulam sarvam gOgOpijanasankulam* l *athIvaRtham harir dhrushtvA maithrEyAchinthayath thadhA* ll” (Oh maithrEya! Subsequently, seeing gOkulam with abundance of cows, herdsmen and herdswomen suffering terribly, bhagavAn then started thinking).
+
+**kunRa mun poRuththa nin pugazhkkalAl** – other than your auspicious quality of holding the gOvardhana mountain and protecting. The indication is that since it is not natural for emperumAn to fight with indhran, he did not destroy indhran even though he had the weapons for destroying him; he protected the cows etc which were to be protected, by holding up the mountain. The term *mun* indicates that he protected the cows, herdsmen and herdswomen, before anyone was harmed. thoNdaradippodi AzhwAr, who described the same narrative, said in his thirumalai 36 “*mazhaikku anRu varai mun Endhum maindhanE*” (Oh one who has the strength with which you held the mountain on that day before harm came the way \[of cows and others\]). While thoNdaradippodi AzhwAr had used the term *Endhum* which means that he held the mountain casually, this AzhwAr says *poRuththa* which indicates that he endured it. The reason for this is that while he did hold it casually, considering emperumAn’s tenderness, AzhwAr says that he endured it.
+
+**Or nEsamillai nenjamE** – While I engage with incarnations other than krishNAvathAram and emperumAn’s auspicious qualities other than that of helping in times of danger, my heart does not involve that way. Thus, the implied meaning of this pAsuram is – my heart does not involve with any auspicious quality of emperumAn’s other than his quality of helping in times of danger, whether it was through weapons with which he destroyed the danger which befell indhran et al or through holding up a mountain to protect cows and herds-people whom he considered as his own.
+
+Next, we will take up the 107^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -20960,6 +27543,70 @@ A reading *Mālimān Sumāli* also occurs. If accepted, *Mālimān* might be a t
 
 Whatever the narrative details, the Āḻvār's conclusion is unaffected: the feet that overcame every hostile force have become the only place in which he will fasten the bond of love.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Through the previous two pAsurams, AzhwAr spoke about emperumAn’s divine beauty and the quality of helping in times of danger which were the root cause for the *bhagavath bhakthi* (devotion towards emperumAn) which was created in him and in his heart, respectively. In this pAsuram, he says that he will not keep his affection on anything other than emperumAn’s divine feet which destroyed his strong karmas (past deeds), which were hurdles in attaining that devotion, just like they destroyed monsters.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em IsanE* – Oh one who is my swAmy (lord)!  
+*kAy* – to kill (noble people)  
+*sinaththa* – having anger  
+*kAsi mannan* – the king of kAsi  
+*vakkaran* – dhanthavakran  
+*pavuNdiran* – pauNdrakan  
+*mA sinaththa* – having great anger  
+*mAli* – mAli  
+*mA sumAli* – sumAli, who had a huge form  
+*kEsi* – kEsi  
+*dhEnukan* – dhEnukan  
+(all these monsters)  
+*nAsam* – grief  
+*uRRu* – attained  
+*vIzha* – to fall down, dying  
+*nAL* – their longevity  
+*kavarndha* – one who had taken  
+*nin* – your  
+*kazhaRkalAl* – other than the divine feet  
+*eththiRaththum* – in any matter  
+*pAsam* – rope  
+*vaiththidEn* – I will not keep
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is my swAmy! Your divine feet had destroyed the longevity of monsters such as the king of kAsi, wo had anger to kill noble people, dhanthavakran, pauNdrakan, mAli, who had great anger, sumAli, who had a huge form, kEsi and dhEnukan, such that they fell down dying, in grief. I will not keep my affection on any matter other than your divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kAy sinaththa kAsi mannan** – the king of kAsi who had a destructive anger. The opinion is that since he had an abundance of thamOguNam (ignorance, laziness etc), his anger could not be controlled until he destroyed noble people (people who had an abundance of sAthvika guNam).  *kAydhal* – killing (root word for *kAy*\].
+
+**vakkaran** – dhanthavakran, another monster, who had similar nature. The words *kAy sinaththa* are to be added here too.
+
+**pavuNdiran** – As if to compete with kaNNan (krishNa), pauNdraka vAsudhEvan donned the disc and conch and proclaimed, egoistically, that he is the real vAsudhEvan.
+
+**mA sinaththa mAli** – monster mAli, who had huge anger.
+
+**mA sumAli** – another monster, sumAli, who had a huge physical form. The word *mAsinaththa* could be added here too. The implied meaning is that this sumAli had a huge anger as well as a huge and beautiful form.
+
+**kEsi** – yet another monster, who came in the form of a monstrous horse towards gOkulam (to kill kaNNan) causing fear amongst celestial entities when he came in the sky.
+
+**dhEnukan**– the monster dhEnukan, who created fear among the cowherd people and cows, who were following kaNNan. The reason for AzhwAr to speak about the cruelties of these monsters was to indicate the cruelties caused by his karmas (past deeds) which were hurdles for him \[in attaining emperumAn\].
+
+**nAsamuRRu vIzha nAL kavarndha** – took their lives such that they fell down, dead, experiencing grief. The term *nAsam* here refers to grief. *vIzha* refers to falling down, dead. Alternatively, *vIzhdhal* could be taken to refer to letting go, and the term here would refer to letting go of their lives. Until now, the pAsuram spoke about emperumAn considering the enemies of his followers as his enemies and his destroying them without any mercy.
+
+**nin kazhaRkalAl nEsa pAsam eththiRaththum vaiththidEn** – Apart from your divine feet which have the nature of destroying the enemies, I will not keep the rope of devotion, with any other matter. He calls devotion s rope since devotion binds him with emperumAn. Didn’t this AzhwAr mercifully say in pAsuram 83 *ettinOdu iraNdenum kayiRRAl*, terming devotion as rope!
+
+**em IsanE** – my swAmy! He says that the reason for emperumAn to remove the sins which were responsible for his being involved with other matters \[worldly pursuits\] and to remove his sins which were hurdles in his developing devotion towards emperumAn, correcting him, is because he is AzhwAr’s swAmy only.
+
+Next, we will take up the 108^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## १०८ केडिल् शीर्
@@ -21100,6 +27747,52 @@ The grammatical distribution of "imperishable excellence" and "perishable boon" 
 Some interpreters say the verse teaches that desire for divine experience is itself sweeter than the experienced object. That raises the question: why not cultivate desire alone without ever attaining the object? The better emphasis is that the Āḻvār, who has already rejected aiśvarya and prayed to have boundless births ended, is not now returning to worldly sovereignty or disparaging mokṣa. He uses the greatest conceivable temporal sovereignty as an analogy to show that even in mokṣa the longing inherent in divine experience continues at every moment because its object is inexhaustibly new.
 
 *Nāṭṭam* means eye; "the thousand-eyed one" is Indra. Since both "their worlds" and Indra's "world" are named, the verse can be heard as gathering all three exalted destinations before surpassing them with the desire for the Lord. With this pāsuram the Āḻvār is understood to have asked the Lord for what he required for mokṣa and to have received it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In pAsuram 106, AzhwAr had mercifully said “*nin pugazhkkalAlor nEsamillai nenjamE*” affirming that emperumAn’s quality of helping in times of danger was his refuge and in pAsuram 107, he had mercifully said “*ninkazhaRkalAl nEsa pAsam eththiRaththum vaiththidEn*”, affirming that emperumAn’s divine feet which remove his followers’ enemies are his refuge. Hearing this emperumAn thinks in his divine mind “You could enjoy me in parama padham using these”. AzhwAr responds in this pAsuram “Even if I get to enjoy all the opulence in this world along with the happiness of enjoying mOksham, I will not desire any benefit other than paramabhakthi, which is attaining you”. Just as nammAzhwAr had said in thiruvAsiriyam 2 “*ulagam mUnRinodu nal vIdu peRinum nEriya kAdhal anbil inbin thERal amudhaveLLaththAnAm siRappu vittu – koLvadhu eNNumO theLLiyOr kuRippE*” (Will those with knowledge consider enjoying all the wealth of the worlds along with mOksham, when compared with the act of submerging in the nectar-like ocean of affection for emperumAn and the desire to attain him?) this AzhwAr too says “I do not need mOksham too. It is enough if I have paramabhakthi towards you (sustaining in the presence of emperumAn and perishing otherwise)”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kEdil sIr varaththanAya ayan* – brahmA who had got unlimited wealth through boon, his  
+*kedum varaththu* – getting the act of destruction as boon  
+*aran* – sivan’s too  
+*nAdinOdu* – along with their lands  
+*nAttam Ayiraththan* – indhran, who has a thousand eyes, his  
+*nAdu* – land  
+*naNNinum* – even if I attain  
+*vIdu adhAna* – in the form of such mOksham  
+*bOgam* – enjoyment  
+*eydhi* – attaining  
+*vIRRirundha pOdhilum* – even if it is there without any deficiency  
+*kuRippil* – through the heart  
+*kUdum Asai alladhu* – other than the desire of uniting with you  
+*onRu koLvanO* – will I desire?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I attain the lands of brahmA, who has unlimited wealth through boon, of sivan, who has the act of destruction as boon and of indhran, who has a thousand eyes, along with such mOksham and enjoy without any deficiency, will I desire, through my heart, anything other than the desire of uniting with you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kEdil sIr varaththanAyk kedum varaththu ayan aran** – this should be rearranged as “*kEdil sIr varaththanAya ayan kedum varaththanAya aran*” to get cogent meaning. The term *varaththanAya* has got transformed as *varaththanAy* to fit with the metrics of thamizh poems. The meaning for this verse is – brahmA has obtained emperumAn’s grace to have indestructible wealth till the end of *kalpa kAlam* (the longevity of brahmA) and rudhran, who has obtained emperumAn’s grace to destroy all the entities which had been created by that brahmA. Here, the term *varaththanAya* would refer to one who has obtained boon from emperumAn. Alternatively, the term *varaththan* could be taken to refer to *varadhan*, one who bestows boons. Then the meaning will be: *kEdil sIr* – having indestructible wealth, *varaththanAya ayan* – brahmA, who is capable of bestowing this boon on his followers; *kedum sIr* – one who has obtained destroying everyone, as his wealth, *varaththanAya aran* – rudhran, who is capable of bestowing this as a boon to his followers.
+
+**nAdinOdu nattamAyiraththan nAdu naNNinum** – even if I get the lands of brahmA and rudhran, along with the land of indhran who has thousand eyes. n*attam* – eye; *nattamAyiraththan*– indhran who has thousand eyes. The term *nAdu* refers to the wealth in the land. In other words, if I alone were to get the wealth of the three celestial entities of brahmA, rudhran and indhran; it is not possible for one person to attain all their wealth. The opinion is – even if all the wealth were to come to me.
+
+**vIdadhAna bOgam eydhi** – more than all the wealth mentioned above, attaining the enjoyment of mOksham which is carrying out kainkaryam to emperumAn, which is the ultimate benefit and when compared to which, all the wealth mentioned above will appear like a drop of water \[in an ocean\]. Usage of the term *vIdu adhAna bOgam* indicates that it is the most eminent mOksham of carrying out kainkaryam to emperumAn, which is the ultimate benefit, and not the lowly mOksham such as *kaivalya mOksham* \[where an AthmA enjoys itself instead of carrying out kainkaryam to emperumAn\] or the mOksham attained by *sAdhanabhkthas* \[those who carry out a means on their own to attain emperumAn\] where, even after attaining emperumAn, they focus on enjoying emperumAn and becoming pleased \[instead of making him happy by carrying out kainkaryam to him\]
+
+**vIRRirundha pOdhilum** – *vIRRirukkai* refers to being with splendour. In other words, being without any shortcoming in the aids for carrying out kainkaryam to emperumAn; or, being fulfilled with unmatched *brahmAnandham* (supreme happiness). Wouldn’t aids for kainkaryam for an entity in mOksham come through *sankalpam* (thought) alone? Alternatively, this could be construed as being with a splendour on having attained all the wealth of brahmA, rudhran and indhran, along with mOksham, compared to nithyasUris and mukthAthmAs.
+
+**kUdum Asai alladhu onRu koLvanO kuRippilE** – will I desire through my heart anything other than the stage of paramabhakthi wherein I cannot sustain myself without you and with the thought of being with you all the time? It has been mentioned in SrI vishNu purANam 1-20-27 “*dharmArthakAmai*: *kim thasya mukthisthasya karE sthithA* l *samastha jagathAm mUlE yasya bhakthi*: *sthirA thvayi* ll” (To one who has unwavering devotion towards you, who are the causative factor for the worlds, what is the purpose of benefits such as *dharmam* (righteousness), *artham* (opulence) and *kAmam* (pleasures)? He has the ultimate benefit of *mOksham* (parama padham) itself with him) and in jithanthE SlOkam 1-11 “*vigyAnam yadhidham prAptham yadhidham sthAnam Arjitham* l *janmAntharE’pi mE dhEva mAbhUth thasya parikshaya*: ll” (Oh emperumAn! Let there be no shortcoming in any birth to the knowledge that *adiyEn* (this servitor) has attained (that you are the means and the ultimate benefit) and the state that *adiyEn* has reached (about the firmness of this knowledge)). In line with these pramANams, if there is no slackening of faith in the firmness of means \[that it is only emperumAn\] and that paramabhakthi alone is the ultimate benefit, there is no need to even reach mOksham; even if there is rebirth, it is not a hurdle. This is the belief of those who are deeply involved with emperumAn through their knowledge and devotion.
+
+Next, we will take up the 109^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -21259,6 +27952,62 @@ Groups of sages praise this very event. The Ṛks, which are the revealed uttera
 One might ask: "Where are those great sages, and where am I?" Yet the Lord is equal in His receptivity toward all who love Him, and the Āḻvār's love for Him is not less than theirs - indeed, from the standpoint of exclusive love it may be greater. Another interpretation is that unlike sages who may praise for a desired result, the Āḻvār praises as a self-sufficient act of service without a separate fruit. There is also a deliberate suggestion of the dignity of this Tamil Veda: the same Vedic meaning voiced in the Ṛks has been manifested in Tamil through this prabandha.
 
 *Eytu* means to obtain or attain: He "attained expansion" without an external agent causing it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn tells AzhwAr in his divine mind “In the previous pAsuram, the devotion which you had towards me appeared similar to the devotion exhibited by those who think of me always, through their efforts, who desire to attain me through reciting my names always, just as I had mentioned in bhagavath gIthA SlOkam 9-14 ‘*sathatham kIrthayanthO mAm yathanthaScha dhrudavruthA*: l *namasyanthaScha mAm bhakthyA nithyuykthA upAsathE* ll’ (They constantly worship me, reciting my names constantly with devotion, taking efforts (in activities such as worshipping me etc)! In the 101^(st) pAsuram ‘*nirandharam ninaippadhAga nI ninaikka vENdumE*’ you had desired to think of me constantly! In the 103^(rd) pAsuram ‘*nin peyar urukkalandhu ozhivilAdhu uraikkumARu urai sey*‘, you had desired to recite the divine names continuously. In the previous pAsuram *kUdum Asaiyalladhu onRu koLvanO* you had desired devotion. Do you desire devotion which is the means to attain mOksham?” AzhwAr says in this pAsuram “It is not like that. Your amazing qualities and activities impel me to speak that way, treating that itself as the benefit \[and not expecting any benefit out of speaking like that\]. I spoke that way only after seeing vEdhams and those who follow vEdhams, speak like that. I did not speak like an *upAsakan* \[one who worships emperumAn and is devoted to him in order to attain emperumAn through that means\] using it as a means”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*surukkuvAai inRiyE* – without a reason for shortening \[your divine form\]  
+*surunginAy* – you became a *vAmana* (dwarf)  
+*surungiyum* – even when you had shortened yourself like that  
+*perukkuvArai inRiyE* – without a reason for enlarging  
+*perukkam eydhu* – one who grew huge  
+*peRRiyOy* – Oh one who has the nature!  
+*serukkuvArgaL* – like mahAbali et al, who harass (indhran et al)  
+*thIkkuNangaL* – evil qualities (such as ego etc)  
+*thIrththa* – one who removed  
+*dhEvadhEvan* – Oh sarvESvara!  
+*enRu* – like this  
+*irukkuvAy* – vEdhams  
+*munikkaNangaL* – multitude of sages  
+*Eththa* – as they praised  
+*yAnum* – I too  
+*EththinEn* – praised
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Without any reason, you shortened your physical form and became a vAmana. Without any reason, having shortened yourself earlier, you grew huge. Oh, one who has this as your nature! Oh, sarvESvara who removed evil qualities of entities such as mahAbali et al! Just as multitude of sages praised you like this, I too praised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**surukkuvArai inRiyE surunginAy** – unlike shortening due to karmas (past deeds) or due to time or due to the urging of another entity, you shortened yourself as vAmana impelled by your mercy towards your followers. samsAri jIvas (those who live in samsAram) are born as worms or insects due to their past deeds and due to the jIvas who gave birth to them. purANams say that those who were with huge form in earlier epochs, become shorter in kaliyugam (present epoch) and towards the end of kaliyugam, they will be just the size of a thumb. In order to remain invisible to demons when he entered lankA, hanuman, for carrying out SrI rAma’s work, took a short form, as we have read in SrI rAmAyaNam. The indication is that your dwarfing is unlike these.
+
+**surungiyum** – even as you shortened yourself
+
+**perukkuvArai inRiyE perukkam eydhu peRRiyOy** – Oh one who has the nature of enlarging yourself, merely due to your mercy, unlike samsAri jIvas who enlarge themselves due to their karma or due to time or impelled by another entity! *peRRi* – nature; natural quality. Through these two lines, it is described that it is natural for emperumAn to take an appropriate form for taking alms, to seek alms and, once the water, symbolic of giving alms fell on his palm, due to the ecstasy of achieving what he had desired, he took a huge form, keeping his divine feet on the heads of everyone in the fourteen worlds without looking at differences among them.
+
+Now, through the third line, AzhwAr speaks about emperumAn destroying the ego of entities such as mahAbali, carrying out beneficial act for them too and carrying out the task for indhran.
+
+**serukkuvArgaL** – SrI vishNu purANam 1-13-14 says “*na yashtavyam na dhAthavyam na hOthavyam kathanchana* l *bhOkthA yagyasya kasthvanyO hyaham yagyapathi*: *prabhu*: ll”  
+(*yAgam* (ritual) should never be carried out; charity should never be given; *hOmam* (another type of ritual) should not be done. More than me (vEna maharAja) who can be the enjoyer of *yagyam*? Am I not the lord for *yagyam* and one who gives the benefit for the *yagyam*?) Entities such as mahAbali, like vEna maharAjA seen just now in the above mentioned SlOkam, were living with their ego, transgressing the command of emperumAn and not regretting that they had transgressed.
+
+**thIkkuNangaL thIrththa dhEva dhEvanE** – Oh the lord of all celestial entities who removed the faults such as ego and possessiveness, which remove the basic nature of entities, by transforming yourself as a mendicant and who returned the lands of celestial entities such as indhran et al which they had lost.
+
+**enRu irukkuvAy munikkaNangaL Eththa** – through this pAsuram, vEdhams and, multitude of sages treating vEdhams as pramANams, praised the action of thrivikrama who measured the three worlds, just as it has been mentioned in vishNu sUktham “*vichakramE pruthvImEsha EthAm* – *thrir dhEva: pruthvImEsha EthAm*” (this emperumAn measured the earth – the lord measured the three worlds through three steps \[of his divine foot\]) and in vishNu dharmam 43-33 “*sanghais surANAm dhivi bhUthalasthais thathA manushyair gaganE cha khEsarai*: l  
+*sthutha*: *kramAn ya*:*prachakAra sarvadhA mamAsthu mAngalya vivrudhdhayE hari*: ll” (Through the multitude of celestial entities in the ethereal layer, through human beings likewise from the earth, and through those who roam in the ethereal layer, bhagavAn was worshipped. Let that bhagavAn hari (who incarnated as thrivikraman) remain for me, for bringing auspiciousness, in abundance). In these instances, after seeing sages such as saunaka praising you…
+
+**yAnum EththinEn** – since I cannot sustain myself without speaking about such activities \[of yours\] for passing time purposefully, I too praised your affableness and simplicity of keeping your divine feet on the heads of all the people, without seeing any distinction, and your quality of destroying enemies. The indication is that I did not praise you like an *upAsakan* with the thought of utilising this as a means to attain mOksham.
+
+Next, we will take up the 110^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -21437,6 +28186,70 @@ During the composition and recitation of praise, the many required kinds of puri
 *Pāyalōṭu* can be construed in more than one way. The Lord came to the couch in the Milk Ocean and also came to the devotees' hearts. Or it may poetically suggest that when He came to the devotee He brought with Him the whole environment of His oceanic repose - shore, water, and couch. In either case the point is the startling intimacy of His indwelling presence.
 
 The two verbs in the prayer, "bear with" and "grant," are unpacked separately by the next two pāsurams. Pāsuram 111 explains what it means for Him to "bear with" the fault; pāsuram 112 explains the "granting" that follows.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr is apologising to emperumAn for praising him, since he is not apt for praising the most distinguished entity, emperumAn. Just as it has been mentioned in rig vEdham – vishNu sUktham “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya*: l  
+*dhivIva chakshurAthatham* ll *thadh viprAsO vipanyavO jAgruvAmsas samindhathE vishNOr yath paramam padham* ll” (nithyasUris constantly keep looking at that superior abode of vishNu. That supreme abode is effulgent like sUriyan (sun) who reveals everything, who is in the sky, who is like the eyes of the world. In that paramapadham, greatly wise people, people who keep constantly worshipping, ever alert nithyasUris shine brightly), emperumAn is praised by nithyasUris, who have no connection with samsAram, and by sages and celestial entities, while he\[AzhwAr\] has been in samsAram since time immemorial and is not apt for praising him. However, you should mercifully think in your divine mind “Since he cannot sustain himself without praising me, he has praised me” and bear with me, conveying his apology for saying in the previous pAsuram that he had praised emperumAn (*nAnum EththinEn*)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*surumbu* – beetles  
+*ulAvu* – roaming around  
+*thaN* – cool  
+*thuzhAy* – having divine thuLasi  
+*mAya* – Oh, the amazing entity!  
+*vElai nIr* – water of the oceans  
+*pAyalOdu* – along with the mattress  
+*paththar* – devotees’  
+*siththam mEya* – as one who had entered their hearts  
+*vElai vaNNanE* – Oh one who has the complexion of ocean!  
+*thUyanAyum* – thinking of sacredness (due to the basic nature of knowledge)  
+*anRiyum* – not thinking of impurity (which results from ego and possessiveness which came to that basic nature)  
+*nAyinEn* – I, who am lowly, like a dog  
+*ninnai* – you (who are most sacred and most enjoyable)  
+*vaNangi vAzhththum IdhellAm* – all these by which I salute you and praise you  
+*nIyum* – you too (who are an ocean of patience)  
+*nin kuRippinil* – in your divine mind  
+*poRuththu* – forgiving me  
+*nalgu* – you should shower your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the amazing entity who has thuLasi, around which beetles are roaming! Oh, one who has the complexion of ocean, remaining on the ocean as a mattress, as well in the hearts of your devotees! I, a lowly dog, am thinking of sacredness (arising out of knowledge which is basic nature for me) and am not thinking of impurity which results from ego and possessiveness of that basic nature. You should forgive me in your divine mind and shower your mercy on me who saluted you and praised you, who are like an ocean of patience.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thUyanAyum anRiyum** – Just as it has been said in yAgyavalkya smruthi 3-34 “*kshEthragyasyESvaragyAnAth viSudhdhi*: *paramA mathA*” (It has been thought that distinguished sanctity happens to samsAri chEthana by knowing about emperumAn), when I think of your quality of purifying \[others\], I feel reassured that I am qualified to praise you; when I look at the beauty of your divine form which is attractive, I attain you, not thinking of my being immersed in samsAram since time immemorial. Alternatively, just as it has been mentioned in bhagavath gIthA 4-38 “*na hi gyAnEna sadhruSam pavithram iha vidhyathE* l *thath svayam yOgasamsidhdha*: **kAlEnAthmani* vindhathi* ll” (In this world, there is no entity similar to knowledge for purifying. One who has attained *karmayOgasidhdhi* (the readily available path of deeds), over a period of time, attains that knowledge in his AthmA automatically), thinking of the purity that resulted from *AthmasvarUpa gyAnam* (knowledge which came from basic nature of AthmA), one can be firm that one is apt to praise \[emperumAn\] and one can attain emperumAn by not thinking of the impurity which resulted from ego and possessiveness to that AthmA. This verse could be added to *vaNangi vAzhththum IdhellAm* to get cogent meaning.
+
+**surumbulAvu thaN thuzhAy mAya** – AzhwAr mentions the reason for not thinking of his lowliness and emperumAn’s eminence and being bewildered that he was qualified to praise emperumAn. Oh, one who has amazing activities and auspicious qualities, donning the cool, divine thuLasi garland around which beetles keep roaming to imbibe the honey flowing within that thuLasi! Isn’t your sweetness such that even beetles, which do not have discerning knowledge, come with desire! The indication here is that your beauty of being decorated with thuLasi and your divine and auspicious qualities and activities alone have made me fall head over heels.
+
+**ninnai** – you, who are superior to everyone else, purifying others and apt to be enjoyed by nithyasUris.
+
+**nAyinEn** – I, who am like a dog. The implication is that just as there is no boundary to your eminence, there is no boundary to my lowliness too.
+
+**nAyinEn** – dog is one which will enter any space which is open, which will get hit and driven away from all those spaces and which, if one were to touch it even by mistake, will create impurity which can be removed only after having a bath. There is no limit to the number of physical forms that I have entered. There is no limit to the insults that I have suffered after taking those forms. My basic nature is such that even if you \[addressing emperumAn\] were to touch me after being pleased, it will create an impurity in you.
+
+**vaNangi vAzhththum IdhellAm** – Am I asking for being apologised, after engaging with one fault? Haven’t I committed many faults? All my wrongful activities of bowing down with my head on your divine feet and praising you to my heart’s content.
+
+**nIyum** – I cannot stay without bowing to you and praising you, because of my affection towards you. You, having patience as your basic nature, should tolerate those activities.
+
+**nin kuRippinil poRuththu nalgu** – just as you had tolerated the faults of kAkAsuran and SiSupAlan in your divine mind, you should tolerate my faults too in your divine mind and shower your mercy on me thinking “this person \[referring to AzhwAr\] will not be steadfast in opposing us”.
+
+AzhwAr now gives the reason for emperumAn tolerating him.
+
+**vElai nIrp pAyalOdu paththar siththam mEya vElai vaNNanE** – Oh one who has the nature of removing all the distress from the hearts of your followers by standing tall with the mattress of thiruppARkadal (milky ocean) and having a form similar to that ocean, removing the ennui of those who behold you!
+
+AzhwAr says “Since you remain with the thought of entering the hearts of your followers at an appropriate time, reclining on the milky ocean, and enter the hearts of those who have a little affection for you, removing their ennui, you should tolerate me and shower your mercy on me”.
+
+Next, we will take up the 111^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -21626,6 +28439,65 @@ Periyavāccāṉ Piḷḷai's introduction explains the principle much more narr
 The expression "battle without retreat" also requires care in choosing examples. Jarāsandha and others repeatedly fought but also fled on many occasions; even if they were eventually killed through the Lord's wrath, they do not fit the specific description and did not immediately attain Him. Bāṇāsura fought fiercely but, because Rudra and others interceded, became the object of the Lord's mercy and was not consumed by that wrath. Dantavaktra and similar enemies fit the wording more directly.
 
 Earlier interpretation has also used Vāli as an example. Vāli did not actually fight Rāma and had not developed prior hostility toward Him before Rāma's arrow entered his chest; Rāma punished him for his offense rather than burning him in anger. Nevertheless scripture says, *rāma-bāṇāhataḥ kṣipram āvahat paramāṃ gatim* - "struck by Rāma's arrow, he quickly attained the supreme state." On account of that declared supreme attainment, he too can illustrate the breadth of the Lord's grace, though he is less exact as an example of the phrase "battle without retreat."
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, considering his lowliness, AzhwAr requested emperumAn to bear with him. In this pAsuram, considering emperumAn’s quality of *vAthsalyam* in which emperumAn considers even someone’s fault as a good quality, AzhwAr requests emperumAn to consider the faults, which resulted from his desirable activities such as praising etc which he carried out in order to spend his time purposefully, and the faults which he carried out due to his carelessness, as good qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ninnai* – you, who are apt to be praised  
+*vallavA* – to the extent possible  
+*vaidhu* – abused  
+*pazhiththavarkkum* – even those who insulted you, such as SiSupAlan et al  
+*mARil* – unmatched  
+*pOr* – war  
+*seydhu* – carried out  
+*ninna* – your  
+*seRRam* – called as anger  
+*thIyil* – in the fire  
+*vendhavarkkum* – those who got burnt such as vAli et al  
+*unai* – you (who are the supreme entity)  
+*vandhu eydhalAgum enbar* – sages said that \[you\] could be attained;  
+*AdhalAl* – hence  
+*em mAya* – my lord, who has amazing qualities!  
+*gyAla nAdhanE* – one who is the owner for the entire universe!  
+*nAyinEn* – I, who am very lowly  
+*seydha kuRRam* – the faults I carried out  
+*naRRamAgavE* – as good qualities  
+*koL* – mercifully consider
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You, who are apt to be praised, were abused to the extent possible, by SiSupAlan et al, and they got burnt in the fire of your anger in the unmatched war. Sages have said that even such people could attain you, who are the supreme entity. Oh, my lord, who has amazing qualities! Oh, the owner of the entire universe! You should hence mercifully consider the faults which I, a lowly person, carried out, as good qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vaidhu ninnai** – You are apt to be praised, just as it has been said in sahasranAmam 684 and 685 “*sthavya*: *sthavapriya*:” (one who is appropriate to be praised; one who desires being praised). You were made as the target of abuse by SiSupAlan; in which way did he do it? He reviled you saying that you were born in the clan of *yadhu* who had lost the right to rule; that you had given your women to other *kshathriyas* \[rulers\], and called yourself as a *kshathriya* \[ruler}; you were born in the clan of cowherds who did not know the difference between left hand and right hand.
+
+**vallavA pazhiththavarkkum** – to people such as SiSupAlan et al who ridiculed, not only targeting your clan of birth but also your auspicious qualities as faults and insulted you to the extent that they could. In other words, ridiculing your admirable qualities such as going as a messenger which he considered as being lowly even for the clan of *yadhus*, being a charioteer, stealing butter, taking away girls etc. The term *vallavA* refers to the extent to which such people \[SiSupAlan et al} went in order to insult you through faulty words. It could also be considered that they utilised all the strength that they had in reviling emperumAn.
+
+**mARil pOr seydhu ninna seRRaththIyil vendhavarkkum** – those who were burnt in the unmatched war that they engaged with you and got burnt. AzhwAr terms the battle between sugrIvan and vAli as unmatched. Through these two verses, AzhwAr is referring to SiSupALan, vAli et al.
+
+**vandhunai eydhalAgum enbar** – sages say that by insulting you and engaging in war with you, through these ways, people could attain you. SrI parASara maharishi says in SrI vishNu purANam 4-15-15 that SiSupAlan attained mOksham through this way “*thAvachcha bhagavachchakrENAsu vyApAdhitha*: *thathsmaraNa dhagdhAkilAgasanchaya*: l *bhagavathA anthamupanItha*:*, thasminnEva layamupayayau* ll” (SiSupAlan was immediately killed by the divine disc of emperumAn; since he thought of emperumAn, his bundles of sins got burnt out; having been killed by emperumAn, he attained emperumAn). SrI vAlmIki maharishi too mentioned about the way vAli attained mOksham in SrI rAmAyaNam kishkindhA kANdam 17-8  
+“*thadhasthram thasya vIrasya svarga mArga prabhAvanam* l *rAmabANA sanakshiptham Avahath paramAm gathim* ll” (That arrow which was shot from SrI rAma’s bow, and which showed the path to parama padham, gave mOksham to the valorous vAli).
+
+**AdhalAl** – Since maharishis have said that those who abused you and those who fought with you too could attain you due to the eminence of your \[emperumAn’s\] qualities
+
+**emmAya** – oh, one who manifested to me the amazing qualities such as mercy, patience, vAthsalyam \[motherly forbearance\] etc through which you tolerate the faults of your followers!
+
+**nAyinEn seydha kuRRam naRRamAgavE koL** – you should consider even the faults which I, having no other refuge and looking up only to you for everything, carried out through carelessness, as good qualities.
+
+**gyAla nAdhanE**– oh one who is the unconditional lord of the universe! This term gives the reason for his being the owner of the universe, without any distinction between those who have knowledge and those who do not have.
+
+Next, we will take up the 112^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -21849,6 +28721,66 @@ The emphatic particle in "the feet alone" can therefore be taken not as a mere m
 
 If the Āḻvār is understood to lack eligibility to develop bhakti-yoga further and therefore to adopt prapatti, the praise before surrender may be what brings him to surrender, while praise after surrender can serve as expiation for later consciously committed sins and thereby remove delays to Paramapada. Another explanation is more general: praise possesses two characters - it is intrinsically a goal and service in itself, and for some persons it also functions within the means to mokṣa. The pāsuram need not insist that it is itself the Āḻvār's independent saving cause.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Through the two previous pAsurams, AzhwAr requested emperumAn to tolerate the faults in him and to mercifully consider his faults as good qualities, respectively. In this pAsuram, he tells his divine heart “We do not know as to when our life will end. Until then, spend your time by bowing to his feet and praise them”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*en nenjamE* – Oh my heart, which is under my control!  
+*vALgaLAgi* – like a saw which cuts longevity  
+*nALgaL* – days  
+*sella* – as they pass  
+*nOymai* – due to disease  
+*kunRi* – becoming weak  
+*mUppu* – old age  
+*eydhi* – attaining  
+*mALum nAL adhu* – the time to die has come  
+*AdhalAl* – hence  
+*vaNangi vAzhththu* – bow down to the divine feet of sarvESvaran (lord of all) and praise  
+*adhanRiyum* – not only that  
+*ALadhAgum* – that servitude  
+*nanmai enRu* – that it is *purushArththam*(ultimate benefit)  
+*nangu uNarndhu* – knowing well  
+*vaNangi vAzhththu* – bow down and praise  
+*meeLvilAdha* – not having to return  
+*bOgam* – the enjoyment of *kainkaryam* (carrying out service)  
+*mAlapAdham* – only the divine feet of sarvESvaran who is the supreme entity  
+*nalga vENdum* – should grant us
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my heart which is under my control! Like a saw which cuts our longevity, days keep passing. As one attains old age, becoming weak due to disease, the time to die has come. Hence, bow down to the divine feet of sarvESvaran and praise. Not only that, know well that this servitude is the ultimate benefit. Only the divine feet of sarvESvaran, the supreme entity, should grant us the enjoyment of carrying out service to them, and which is never having to return \[to samsAram\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vALgalAgi nALgaL sella** – just like a sword (like a saw) which cuts the tree of our longevity, as days pass by. The indication is that since longevity is being slowly cut off, it will create fear in everyone. samsAris, who consider their bodies as souls, will be fearful that the body is slowly decaying. Just as it has been said in SrI vishNu thathvam 6 “*vichithrA dhEha sampaththi: ISvarAya nivEdhithum* l *pUrvamEva kruthA brahman hastha pAdhAdhi samyuthA* ll” (Oh brAhmaNa! This strange body, which is together with hands and legs, and which is like a wealth, has been created to be proffered to sarvESvaran, in the earliest time itself), those who are desirous of attaining mOksham will detest the wasting away of time since the time to reach emperumAn is getting wasted. Those who attain him for self-ingratiation will be fearful of the time getting wasted in enjoying emperumAn.
+
+**nOymai kunRi mUppeydhi** – even while being in youthful days, due to strong bodily diseases and mental diseases, people would lose strength and due to that, will attain old age. In adolescent age, knowledge will not blossom. In old age, strength will be less. In youthful stage, which is in between the two, due to reasons of diseases etc, both knowledge and strength will start getting reduced. The hurdles in the person’s life are of this type.
+
+**mALum nALadhu** – following this old age, death will also reach one day. Alternatively, *mALum* – life will end one day. *nALadhu* – that could be considered as the nature of longevity.
+
+**AdhalAl vaNangi vAzhththu** – since longevity is uncertain, since there are many hurdles even to the life remaining, don’t be under the false impression “We will do it tomorrow”. Even when life is still there, bow down at the divine feet of emperumAn, as the advantage of having been provided with a head. Just as vishNu dharmam 1-3 says “*sA jihvA yA harim sthauthi thachchiththam yath thadharpitham* l *thAvEva cha karau SlAgyau yau thath pUjA karau karau* ll” (Only that which praises hari \[emperumAn\] is called as tongue; only that which has been proffered to him is heart; only those which carry out worship to him are the distinguished hands), try to praise him as the purpose of having been provided with a mouth. We could also construe this to mean that since we do not have any way other than to experience emperumAn, try to bow down to him and to praise him.
+
+**en nenjamE** – Oh heart, which is under my control! The indication here is that – it is your duty to think of emperumAn; I do not have to control you for that purpose. Isn’t he thinking in his divine mind too, just as he had said in pAsuram 105 “*nin pugazhkkalAl nEsamillai nenjamE*” indicating that his heart is involved with emperumAn more than he!
+
+**ALadhAgum nanmai enRu nanguNarndhadhu anRiyum** – the verse should be rearranged as “*adhanRiyum ALadhAgum nanmai enRu nanguNarndhu vaNangi vAzhththu*” adding the last two words to get cogent meaning. The indication is that apart from the meaning of passing time purposefully, as mentioned earlier, “Carrying out servitude to him is our superior benefit; understand our basic nature and try to bow down to him and to praise him”. Just as sahasranAmAdhyAyam 5 says “*thamEva chArchayan nithyam bhakthyA purusham avyayam* l  
+*dhyAyan sthuvan namasyamScha yajamAnas thamEva cha* ll” (One who keeps worshipping only that supreme entity who has indestructible qualities, every day, by reciting his divine names with devotion, by meditating on him, by praising him and by bowing down to him (will get relieved from all hurdles)),
+
+SAsthras say that bowing down to emperumAn and praising him are the means to attain him. Are you implying that this should be done as a means to attain emperumAn? AzhwAr responds through the last verse..
+
+**meeLvilAdha bOgam nalga vENdum mAla pAdhamE** – worshipping and praising are carried out not as means to attain emperumAn. Only the divine feet of emperumAn, who is more eminent than all the rest, are the means to grant us the permanent enjoyment of kainkaryam, which will remain until the AthmA remains \[for ever\], just as it has been mentioned in chAndhOgya upanishath 8-15-1 “*sa kalvEvam varthayan yAvadhAyusham brahmalOkamabhi sampathyathE* l *na cha punarAvarthathE* l *na cha punarAvarthathE* ll (that **mumukshu** (one who has desire in attaining mOksham) lives like this until his life ends, and (once the life ends) attains mOksham. He does not return here). Your worshipping and praising are the benefits in themselves. The activities of worshipping and praising are part of the benefits which one gets even after attaining parama padham, just as it has been mentioned in mahAbhAratham Santhi parvam 344-45 “*mukthAnAm lakshaNam hyEthath yachchvEtha dhvIpivAsinAm* l  
+*nithyAnjaliputA hrushtA nama ithyEva vAdhina*: ll” (the symbol of *SvEthadhvIpavAsis* (those who live in SvEthadhvIpam) is also the symbol of mukthas. They will be constantly performing anjali (cupping the palms in salutation); (hence) they will be happy; they will have the characteristic of saying *nama*: (I belong to emperumAn) through their mouths constantly) and as said in bruhadhAraNyaka upanishath 4-3-6 “*thasya haithasya purushasya rUpam yathA mAhArajanam vAsa*:” (that divine form of supreme entity is like a golden dress). The indication is that AzhwAr tells his heart to do that here itself.
+
+Next, we will take up the 113^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## ११३ शलङ्गलन्द शॆञ्जडैक्कऱुत्तकण्डन्
@@ -22029,6 +28961,65 @@ Yet this powerful Rudra became proud, tore off Brahmā's head in fierce anger, a
 Pāsuram 42 spoke of the skull being filled with red blood. The fragrant sacred water mentioned here and that blood can be understood as two descriptions of the same divine effusion. The Harivaṃśa says in substance, *tatas tena svakaṃ pārśvaṃ nakhāgreṇa vidāritam* - "Then He tore open His own side with the tip of His nail." The "side" may well be the side of the chest. Periyāḻvār too appears to remember this tradition when he joins the ideas of filling the skull and the mark upon the Lord's chest: "He filled the skull - ah! ah! - O One with the mark upon Your chest!"
 
 "Think the way of reaching" can mean: "Think of Him continuously in such a manner that the thought itself brings you near." It can also mean: "Investigate and understand the means by which He is to be reached." Both senses suit the context - sustained remembrance and correct knowledge of dependence must come together.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “*meeLvilAdha bOgam nalga vENdum*” asking his heart to bow down to the divine feet of emperumAn and to praise him until attaining *kainkarya bhOgam* (the enjoyment of servitude). Hearing this, his heart told him “This enjoyment is attained only by those who are at the threshold of *pArathanthryam* (total dependence on emperumAn). We were at the exact opposite end, having been spoiled by *ahankAram* and *mamakAram* (ego and possessiveness, respectively). How will we get that benefit?” AzhwAr tells his heart, in this pAsuram, “emperumAn removed *brahmahaththi pApam* (the sin of harming a brAhmaNa) of rudhran who had severed the head of his father, brahmA, because of his ego. The same emperumAn will remove our *ahankAram* and *mamakAram* which are the opposite of *pArathantryam* and grant us this benefit. You be firm that he is the means \[to attain him\]”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nenjamE* – Oh, my mind!  
+*salam* – with waters of \[river\] gangA  
+*kalandha* – being together  
+*senjadai* – having reddish coloured matted hair  
+*kaRuththa kaNdan* – having bluish throat  
+*veN thalai* – in the white coloured skull of brahmA’s head  
+*pulan kalanga* – such that all his sensory organs were bewildered  
+*uNda* – took food  
+*pAdhagaththan* – rudhran, who had the sin of *brahmahathth*i (harming a brAhmaNa), his  
+*van* – severe  
+*thuyar* – grief  
+*keda* – to be annihilated  
+*alangal mArbil* – in the divine chest decorated with divine garland  
+*vAsa nIr* – fragrant water  
+*koduththavan* – one who gave and protected  
+*aduththa sIr* – derived from the auspicious qualities (which are apt for his basic nature)  
+*nalangoL* – having eminence  
+*mAlai* – sarvESvaran (lord of all)  
+*naNNum vaNNam* – his mercy which is the means to attain him  
+*eNNu* – keep thinking of  
+*vAzhi* – may you live long
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my mind! rudhran, who has reddish matted hair along with the waters of gangA as well as a bluish throat, took food from the white coloured skull which had stuck to his hand and which he contracted due to *brahmahaththi pApam* of plucking it from his father, brahmA’s head. His senses got bewildered due to this; to annihilate his severe grief, emperumAn sprinkled fragrant water \[sweat\] from his divine chest, decorated with divine garland. Keep thinking of the mercy of that emperumAn, who has great eminence, derived from his auspicious qualities, which are apt for his basic nature and who is he lord of all. May you live long.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**salam kalandha sem sadaik kaRuththa kaNdan** – rudhran who has reddish matted hair, within which he had contained the entire waters of river gangA, and who has a throat with bluish colour derived from consuming the hAlakAla poison which came out during the churning of *thiruppARkadal* (milky ocean). His holding waters of gangA and having bluish throat indicate his strength. It is also indicated, due to his reddish hair, that he derived the strength by performing penance. The reason for explaining about his strength is due to the fact that it was due to his ego which he had as a result of his strength that he severed his father’s head. Just as the *sathva guNas* (noble qualities) of eminent people would be the refuge for other eminent people, strength derived from ego of those with *thamO guNas* (qualities of ignorance) would be the reason for harming others.
+
+**veN thalai** – just as thirumangai AzhwAr had said in periya thirumozhi 6-9-1 “*mudaiyadarththa siram Endhi*” (holding brahmA’s skull which was having foul smell), since rudhran severed one of the five heads of brahmA, it got stuck to his hand due to the curse. Since he was holding it for a long time, all the blood etc in that skull had got dried off fully, leaving a white coloured skull in rudhran’s hand.
+
+**pulan kalanga uNda** – rudhra recalled the time when he had the strength and wealth due to which many took refuge under him and his present condition of lowliness due to which he had to beg for food which he had to take in that skull due to his act of offence.
+
+**pAdhagaththan van thuyar keda** – to remove the severe grief which came about due to the sin of severing the head of brahmA who was eminent, who had created the worlds and who was also his father. The term *van thuyar* (severe grief) indicates that there was no expiation for this sin and that this could not be got rid of by experiencing it fully too. Only through the supreme entity’s omnipotence could this be removed.
+
+**alangal mArvil vAsa nIr koduththavan** – one who filled up that skull with fragrant water from his divine chest which had the divine garland as the symbol for his supremacy of being the protector of all. The reason for adding the term *alangal mArbu* as an adjective for emperumAn is – he is the protector for all, irrespective of any distinction between those who come to him for other benefits or who come, seeking himself. *vAsa nIr* denotes that the water came from his divine form which has all the fragrances, just as chAndhOgya upanishath 3-14-2 says of emperumAn “*sarva gandha*: *sarva rasa*:” (he is the repository of the good fragrances and all the good tastes). In the 42^(nd) pAsuram this water was shown as blood through the term “*URu sengurudhi*” (secreted with reddish blood) to indicate the trueness of the incarnation, that even when he incarnates with aprAkrutha (divine) form/qualities, he appears to have a prAkrutha (worldly) form.
+
+**aduththa sIr nalangoL mAlai** – sarvESvaran, who has the eminence of having auspicious qualities which are apt for his basic nature.
+
+**naNNum vaNNam eNNu** – keep thinking of his mercy which is the means to attain him. There is no doubt that emperumAn, who had removed the sin of rudhran, who had ego, will remove ego and possessiveness of ours too, we being those who do not consider other benefits. All that you have to do is to keep thinking of his quality of compassion alone which is the means to attain him. In other words, there is no way by which we can attain him through our efforts. We have to remain firm with the thought that he will grant himself through his quality of compassion.
+
+**nenjamE vAzhi** – Oh my heart, let this state of firmness happen to you!
+
+Next, we will take up the 114^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -22232,6 +29223,59 @@ The commentator also notes that the Āḻvār himself soon lists eight troubleso
 The Lord "becomes knowledge" because saving knowledge in the forms of bhakti and prapatti is dependent upon Him and granted by Him. He "becomes the Sun" because the Sun is a principal station of the path of ascent, recalled in the expression *sūryadvāreṇa te virajāḥ prayānti* - "through the gate of the Sun those stainless ones proceed." Knowledge removes inner darkness; the sun removes outer darkness. The primordial Varāha raised the whole earth so that embodied beings might once again acquire knowledge and move upward on the ordained path. Hence this Varāha is celebrated as the Lord of knowledge.
 
 Some interpret *mūrti* here specifically as Para-Vāsudeva, in whom the six divine qualities are fully manifest. In every case, the feet contemplated are those of the Supreme Person who alone makes the entire ascent possible.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*en nenjamE* – Oh, my mind!  
+*InamAya* – causing deficiency (of contraction in knowledge)  
+*ettu* – the five entities of *avidhyA* (ignorance), *karma* (deeds of vice and virtue), *vAsanA* (impression of worldly matters), *ruch*i (repeatedly engaging with worldly pursuits) and *prakruthi sambandham* (connection with primordial matter, our physical forms) and the three thApams (*AdhyAthmikam, Adhi bhaudhikam* and *Adhi dhaivikam*)  
+*nIkki* – removing  
+*EdhaminRi* – being relieved of all the sorrows  
+*mIdhu pOy* – going up (over leelA vibhUthi, through the path of *archis* (light))  
+*vAnam ALa vallaiyEl* – if you desire to enjoy parama padham  
+*gyAnamAgi* – as one who grants *AthmagyAnam* (knowledge about AthmA)  
+*gyAyiRAgi* – being the cause for getting knowledge through senses, like sUriyan (sun)  
+*gyAlam muRRum* – entire world  
+*Or eyiRRu* – through the unique tusks  
+*EnamAy* – as wild boar  
+*Idandha* – one who dug out  
+*mUrthi* – one who has divine auspicious form  
+*endhai* – my swAmy’s (lord’s)  
+*pAdham* – the divine feet  
+*eNNi* – thinking \[of them\] as the means  
+*vaNangi vAzhththu* – try to bow down and praise
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my mind! If you desire to reach parama padham through the path of light, after getting rid of eight entities which are hurdles causing deficiency, try to bow down to the divine feet of my swAmy who incarnated as the wild boar to dig out earth from deluge through his unique tusks, who grants us knowledge about AthmA and who is the cause for getting knowledge through senses, like sun, who has a divine auspicious form; try to praise him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**InamAya ettum nIkki** – removing eight characteristics which cause lowliness in samsAris. These eight are: (1) *avidhyA* (ignorance), (2) *karma* (deeds of virtue and vice), (3) *vAsanA* (impression, in worldly matters, which has been present since time immemorial), (4) *ruchi* (repeated engagement with worldly pursuits), (5) *prakruthi sambandham* (connection with the physical form), and the three diseases of (6) *AdhyAthmikam* (caused by self through physical and mental faculties), (7) *Adhi bhaudhikam* (caused by other creations) and (8) *Adhi dhaivikam* (caused by dhEvathAs).  Since all these eight entities cause contraction in knowledge of the jIvAthmA, they are called as *Inam*. *Inam* refers to anything which causes lowliness.
+
+**EdhaminRi** – getting rid of all the grief in this samsAram; Since the 8 causes \[listed previously\] are removed, all the grief caused by these 8 will also get removed, *Edham* – grief.
+
+**mIdhu pOy vAnam ALa vallaiyEl** – reaching parama padham which is above this leelA vibhUthi through the path of archis (light). Just as chAndhOgya upanishath 7-25-2 says “*sa svarAt bhavathi*” (that mukthAthmA becomes *svathanthran* (independent) not under the control of karma (deeds)), if you had prayed for life without any deficiency.
+
+**vaNangi vAzhththu en nenjamE** – Oh my heart, which has been helpful to me in enjoying emperumAn instead of leading me in your way! For spending time purposefully, try and bow down to his divine feet and to praise him.
+
+If bowing down to the divine feet and praising is the way to spend time purposefully, what is the means to achieve this? AzhwAr says through the last two lines that it is only his divine feet.
+
+**gyAnamAgi nAyiRAgi** – being the knowledge which removes the inner darkness of ignorance, and being sUryan (sun) which removes the outer darkness, manifesting the outer entities. Through this, it has been mentioned that emperumAn alone is the cause for knowledge about internal AthmA, and for knowledge about external objects which are known through sensory organs. Only if external objects are known as they are, would it be possible to let go of them. Only if AthmA is known as it is, would it be possible to have desire in the ultimate benefit, which is appropriate to the *AthmasvarUpam* (basic nature of AthmA). Thus, it is only sarvESvaran who grants all types of knowledge.
+
+**gyAlamuRRum OreyiRRu EnamAy idandha mUrthi** – one who incarnated as the wild boar, dug out earth with his unmatched tusks and who is with a distinguished divine form. Through the term *murthi* it refers to emperumAn who has a divine form which is apt to be enjoyed by nithyasUris \[permanent dwellers of parama padham\], having the six distinguished qualities of *gyAnam* (knowledge), *Sakthi* (strength), *balam* (strength), *aiSvaryam* (wealth), *vIryam* (valour) and *thEjas* (resplendence). The indication here is that emperumAn, with such a divine form, incarnated as boar, which is not apt for his eminence, and lifted up earth which had got immersed in deluge.
+
+**endhai** – this could be construed as either one who manifested that quality of affability and made me as his servitor or that the reason for taking such an inapt form is because he is the lord of earth.
+
+**pAdham eNNiyE** – be firm in considering his divine feet alone as the means. This should be added to *vaNangi vAzhththu* to get cogent meaning. AzhwAr says that just as he lifted earth from deluge as the great boar, he will lift us also, from the ocean of samsAram and that we should have firm faith, worship and praise him. The pAsuram has to be rearranged as “*InamAya ettu nIkki EdhaminRi mIdhu pOy vANmALa vallaiyEl – gyAlamAgi nAyiRAgi, gyAlam muRRum Or EnamAy idandha mUrthi endhai pAdham eNNiyE vaNangi vAzhththu en nenjamE”,* to get cogent meaning.
+
+Next, we will take up the 115^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -22439,6 +29483,74 @@ If He is doing all this, why has the mind remained until now in the ocean of sa�
 The pāsuram can also be read chiefly as consolation: "Since the Lord has entered us under every possible relation and is intent on saving us, do not grieve. He Himself will grant mokṣa." On that reading, "father" may be explained through the maxim that the father who gives Brahman-knowledge is greater than the physical father: He produces the knowledge that becomes the means. As mother, He nourishes and increases that knowledge. As the Master who rules us, He resolves upon the *kainkarya* that is the fruit of knowledge. With such a Lord determined to take possession of us, the mind should remain confident: "Why do you grieve whether we shall obtain mokṣa?" - the spirit of *mā śucaḥ*, "do not sorrow."
 
 A lexical objection is considered. *Muttanār* might appear to mean "one who was bound and later became liberated," which would be inappropriate for the eternally unbound Lord. But *mukta* can mean one from whom sins and defects are completely absent; they never approach Him. The title therefore declares His absolute faultlessness. *Mukunda* then states that He grants liberation to those who depend upon Him. Another interpretation hears *muttanār* as "one superior even to the liberated" and *mukuntanār* as "one superior even to the eternally free." Either way His transcendence and saving power are maintained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had instructed his heart to think that only emperumAn’s divine feet are the means. In response, his heart told him “Just as it has been said in chAndhOgya upanishath 3-14-2 ‘*avAkyanAdhara*:’ (paramAthmA (supreme entity) is one who does not speak to anyone, due to his majestic nature and who is without any regard (towards any entity)), emperumAn does not expect anyone \[to help him\]. We have accumulated many karmas (deeds) which will make us to take many births. Once we think that his divine feet are our means, will he come to protect us?” feeling sad. Addressing that sadness, AzhwAr responds in this pAsuram “emperumAn has all relationships with us; with that as the reason, he will remove all our hurdles; he considers granting himself to us as his benefit”. just as emperumAn had given us refuge, as in bhagavath gIthA 18-66 “*sarvadharmAn parithyajya mAmEkam SaraNam vraja* l *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha*: ll” (Giving up all righteous paths (which are considered as means), along with their impressions, attain me alone as the means; I will liberate you from all your sins; do not grieve), AzhwAr gives refuge to his heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*muththanAr* – as one who is in mOksham  
+*mugundhanAr* – being called as mukundhan, since he grants mOksham  
+*oththu* – appearing to be identical due to knowledge being the basic nature  
+*ovvAdha* – appearing to be different, due to differences in the species of birth such as dhEva etc.  
+*palpiRappu* – various births of ours  
+*ozhiththu* – removing them  
+*nammai AtkoLvAn* – in order to take us as his servitors  
+*aththanAgi* – as father  
+*annaiyAgi* – as mother too  
+*ALum empirAnumAy* – being the lord, having us as servitors  
+*pugundhu* – pervading us  
+*nammuL* – with us  
+*mEvinAr* – mingled  
+*Ezhai nenjamE* – Oh ignorant heart!  
+*eththinAl* – for what reason  
+*idarkkadal* – in the ocean of grief  
+*kidaththi* – are you remaining?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is in mOksham, is called as mukundhan since he grants us mOksham. He removes various births of ours in which we remain as identical because of having knowledge as basic nature, as well as remain different due to the species in which we are born, such as dhEva etc. He is our father, he is our mother too and he is the lord, having us as his servitors. Oh, ignorant heart! For what reason are you remaining in the ocean of grief?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**aththanAgi** – as father, who does only good for his children
+
+**annaiyAgi** – as mother, who does only what they like.  A mother will not do the help which a father does. The father will not do the help which the mother does. The indication is that emperumAn alone does both types of help. Doesn’t mahAbhAratham AraNya parvam 192-56 also say “*sarvEshAmEva lOkAnAm pithA mAthA cha mAdhava*: l *gachchadhvamEnam SaraNam SaraNyam purusharshabhA*: ll” (Oh, the best among men! For all the worlds, it is only *lakshmInAthan* (emperumAn, the divine consort of SrI mahAlakshmi) who is the lord. Take refuge under him who is apt to be taken refuge under)? There is another way to consider the meanings of these two verses:
+
+**aththanAgi annaiyAgi** – the indication is that he creates knowledge and nurtures the created knowledge. Isn’t the AchAryan who creates knowledge considered as father, as mentioned in the verse “*uthpAdhaka brahmapithrOr garIyAn brahmadha*: *pithA*“\\ (Between the biological father and the father who gave instructions about brahmam, it is only he who gave instructions about brahmam, is considered as eminent)? When the meaning is considered to be in this manner, it explains the verse *gyAnamAgi* seen in the previous pAsuram.
+
+**ALum empirAnumAy** – as my lord, who makes me as his servitor. When desire is created from the knowledge referred to earlier, he will be the lord who makes me as his servitor. Through these three relationships, it is indicated that emperumAn remains as our relative in all the ways. Has it not been mentioned in subAlOpanishath 16 “*mAthA pithA bhrAthA nivAsa*: *SaraNam suhruth gathir nArAyaNa*:” (nArAyaNan remains as the mother, father, brother, residence, means to attain mOksham, friend and one who is attained in mOksham) as well as in periya thirumozhi pAsuram 1-1-6 “*empirAn endhai ennudaich chuRRam enakkarasu ennudai vAzhnAL*” (He is my benefactor, my father, relative in all ways, my lord and the sustainer of my life)?
+
+**oththovvAdha palpiRappu ozhiththu nammai AtkOLvAn** –What is the reason for remaining as my relative in all these ways? Through the next two lines, AzhwAr says that it is to remove our hurdles and to accept kainkaryam from us, in line with our basic nature.
+
+**oththovvAdha palpiRappu ozhiththu** – being discernible as celestial, human, animal and plant species, removing countless births in each of these species. The term *oththu ovvAdha* refers to the identical nature of *AthmasvarUpam* (basic nature of AthmA) on the one hand; on the other hand, to a jIvAthmA, the birth of a child etc is desirable while the birth of enemy is undesirable. Alternatively, this could be construed as being identical through one form and being different through another form. The indication is that while all the jIvAthmAs are identical since they have knowledge as their basic nature, when looked at in terms of their forms, they differ as celestial, human, animal and plant species. Has it not been mentioned in mudhal thiruvandhAdhi 49 “*magizhalagonRE pOl mARum pal yAkkai*” (just as the seed of *magizham* tree \[a flower bearing tree, which has a sweet fragrance\] can be kept in a restricted area or an expansive place, the AthmA, based on its karma, could enter either the body of an ant or of a brahmA), taking births repeatedly?
+
+**nammai AtkoLvAn** – in order to accept kainkaryam \[servitude\] from us, who have been samsAris since time immemorial, just as he accepts kainkaryam from nithyasUris; since his \[AzhwAr’s\] divine mind has been with him in all the births, starting with the first birth during creation, he is including his mind too along with him and uses the term *nammai* \[us\].
+
+**muththanAr** – one who does not have even the impression of samsAram in him. When referring to those who had got liberated, the term *mukthar* is used. This will mean that the person had been in samsAram and has got rid of it at one point of time. In emperumAn’s matter, it is not the case of *pradhvamsAbhAvam* (present at one point of time and disappearing at another point of time); instead, it is the case of *prAgabhAvam* (never present at all) when it comes to connection with samsAram. Isn’t emperumAn always the opposite of anything which is lowly? Through this verse, the distinction with mukthas has been mentioned.
+
+**mugundhanAr** – Since the syllable *mu* refers to mukthi (liberation) and the syllable *ku* refers to earth, from etymology, mukum – “*mukthibhUmim dhadhAthi ithi mukundha*:” this term would refer to one who grants the land of liberation. Since nithyasUris, who have had no connection with samsAram since time immemorial, have not been differentiated through the term *muththanAr*, this term \[mugundhanAr\] by bringing in the ability for emperumAn to grant mOksham, which nithyasUris do not have, differentiates nithyasUris from emperumAn. Thus, through the two terms \[muththanAr and mugundhanAr\] emperumAn’s being complete with qualities such as *gyAna, Sakthi* etc which are needed to remove our hurdles and his magnanimity in granting mOksham have been mentioned.
+
+**pugundhu nammuL mEvinAr** – just as bhagavath gIthA SlOkam 16-19 mentions “*thAnaham dhvishatha*:*krUrAn samsArEshu narAdhamAn* l *kshipAmyajas, aSubhAnAsurIshvEva yOnishu* ll”  
+(I push those who hate me, who are cruel, who are the lowliest among humans and who are inauspicious, into samsAram, that too in monstrous clans), in our hearts, where we have been acting in such a way that emperumAn had given up on us for a very long time, emperumAn entered and mingled with us harmoniously. AzhwAr says that without looking at our lowliness and his eminence, affirming that he will take responsibility for all our deeds, emperumAn pervaded his mind.
+
+**eththinAl idarkkadal kidaththi** – why are you immersed in the ocean of sorrow? Is it because we know everything which will be beneficial for us and he does not know? Is it because we have the strength to carry out beneficial acts for us and he does not have? Is it because we have the qualification to carry out our activities ourselves and he does not have that qualification? When we are ignorant, incapable and without any qualification and he is omniscient, omnipotent and fully qualified, and when he is ready to help us without looking at his eminence and comes down to our low levels to help us, why are you languishing in the ocean of sorrow?
+
+**Ezhai nenjamE** – Oh ignorant heart! Before engaging with matters related to emperumAn, you did not feel even sorry that “We are without any connection with him” and were in an ignorant state, thinking as if you were sitting atop an elephant. Now, after engaging with him, after he has taken responsibility for our actions, feeling sorrowful is only an act of ignorance, says the AzhwAr.
+
+*Ezhaiyar* – without knowledge.
+
+The pAsuram has to be rearranged as “*muththanAr mugundhanAr – oththovvAdha palpiRappu ozhiththu nammai AtkoLvAn – aththanAgi annaiyAgi Alum empirAnumAy – pugundhu nammuL mEvinAr; Ezhai nenjamE – eththinAl idarkkadal kidaththi”*.
+
+Next, we will take up the 116^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -22674,6 +29786,71 @@ Will such a universally gracious Rāma abandon the Āḻvār, who seeks to be fa
 
 The final lines also admit another construction. "Because He does not make me different within His own" may mean that He does not separate me from Himself and put me elsewhere. Or *tammuḷ* can mean "within His divine thought": He never thinks, "This one is an outsider unrelated to Me." If the Lord refuses even mentally to classify the devotee as alien, Yama cannot sit in his own realm and think, "This man is a sinner whose unexpiated offense I may judge." The sins are "dead" because remorse, expiation, surrender, and above all the Lord's forgiveness have deprived them of the power to separate the soul from Him.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said “emperumAn had destroyed our karmas which were responsible for our taking countless births and has accepted us as his servitor”. His divine heart told him ”Are we not in the position of being punished by yama, having committed sins which are responsible for taking us to hell?” AzhwAr responds in this pAsuram “After the divine son of emperor dhaSarathan, who is our refuge, has accepted us, could yama analyse our faults?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mARu seydha* – one who came opposing  
+*vAL* – one who had the weapon  
+*arakkan* – rAvaNan’s  
+*nAL* – life  
+*ulappa* – to be decimated  
+*anRu* – on that day (when he separated sIthAp pirAtti)  
+*ilangai*– lankA  
+*nIRu seydhu* – burnt it to ashes  
+*senRu* – went with an army of monkeys  
+*konRu* – killed (rAvaNa, along with his relatives)  
+*venRi koNda* – one who became victorious  
+*vIranAr* – the great warrior, son of emperor dhaSarathan  
+*thammuL* – in his divine mind  
+*ennai vERu seydhu* – making me different  
+*vaiththidAmaiyAl* – since he did not keep  
+*naman* – yaman  
+*kURu seydhu koNdu* – separating me from perumAL  
+*iRandha kuRRam* – past faults  
+*eNNa vallanE* – is he capable of thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The great warrior, SrI rAma, son of emperor dhaSarathan, on that day, went to lankA with an army of monkeys, burning it down to ashes. He killed rAvaNa, along with his relatives, decimating the life of rAvaNa, who came opposing him, with his weapon. When that SrI rAma did not keep me differently in his mind \[accepting me as his servitor\], is yaman \[the lord of righteousness\] capable of thinking of my previous faults and separating me from perumAL?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mARu seydha** – \[rAvaNan\] opposed SrI rAma who was loving towards his enemies too, just as it has been brought out in SrI rAmAyaNam yudhdha kANdam SlOkam 50-56 “*sakhE*! *rAghava*! *dharmagya*! *ripuNAmapi vathsala*! l *abhyanugyAthum ichchAmi gamishyAmi yathAgatham* ll”  
+(\[garuda tells SrI rAma\] Oh friend! Oh, one who appeared in the clan of raghu! Oh, one who knows righteousness! Oh, one who has motherly forbearance even towards enemies! I would like to take leave of you. Let me go back the way I came) and in SrI rAmAyaNam yudhdha kANdam SlOkam 18-34 “*Anayainam hariSrEshta dhaththamasyAbhayam mayA* l *vibhIshaNO vA sugrIva*! *yadhi vA rAvaNa*: *svayam* ll” (Oh, sugrIva, the distinguished among monkeys! Bring him, in here. Whether he is vibhIshaNa or he is rAvaNa himself, he has been granted refuge by me). Unlike his younger brother vibhIshaNa who was favourable towards SrI rAma, instead of escaping from the wrath of emperumAn, since he was wicked, he ended up opposing SrI rAma.
+
+**vAL arakkan nAL ulappa** – to destroy the life of rAvaNa, who was bestowed with a sword by Sankaran. Since he felt that he had the strength with the sword given by Sivan and the boon of long life granted by brahmA, he thought “When I have this sword with me, no one can defeat me; with the life that I have obtained through the boon, no one can kill me”. Despite knowing that SrI rAma had killed vAli who was stronger than himself \[rAvaNa\] and that he had coronated sugrIva, trusting his sword and his longevity, rAvaNa came opposing SrI rAma.
+
+**vAL aRakkan nAL ulappa** – to destroy that sword and that life of rAvaNa. emperumAn destroyed those which rAvaNa had thought were his strengths. u*lappu* – end; In thiruvAimozhi pAsurams 5-8-4 “*ulappilAnE*”and 6-10-1 “*ulappil kIrththiyammAnE*” the world *ulappu* has been used in the same meaning.
+
+**anRu** – on that day when rAvaNa had nurtured enmity with SrI rAmA, just as it has been mentioned in periya thirumozhi 5-7-7 “*suri kuzhaRkanivAyth thiruvinaip piriththa kodumaiyil kaduvisai arakkan*” (rAvaNan who showed cruel haste in separating sIthAp pirAtti, who had distinguished hair and reddish lips). Apart from harassing sages et al, who were noble, apart from destroying the abodes of celestial entities, apart from crossing emperumAn’s order just as it has been mentioned in SrI vishNu purANam 1-13-14 “*na yashtavyam na dhAthavyam na hOthavyam kathanchana* l *bhOkthA yagyasya kasthvanyO hyaham yagyapathi*: *prabhu*: ll”  
+(*yAgam* (ritual) should never be carried out; charity should never be given; *hOmam* (another type of ritual) should not be done. More than me (vEna maharAja) who can be the enjoyer of *yagyam*? Am I not the lord for *yagyam* and the one who gives the benefit for the *yagyam*?) did he not carry out the most intolerable act of separating the divine couple of sIthA and SrI rAma, who were the lifeline of entire world, keeping them on either side of the ocean and nurture enmity?
+
+**ilangai nIRu seydhu** – even though rAvaNa had nurtured enmity like this, emperumAn had thought in his divine mind “Let us attempt to make him as a favourable person and prevent him from getting destroyed”. He sent hanuman as a messenger and made him to burn down lankA.
+
+**senRu** – since rAvaNa did not change into a favourable person, SrI rAma went from rishyamUkha parvam to the shore of ocean, built a dam across the ocean which was like a protective fortress for lankA, reached lankA and lay siege on it.
+
+**konRu** – even after all these happened, just as it has been said in SrI rAmAyaNam yudhdha kANdam 36-11 “*dhvidhA bhajyEyamapyEvam na namEyam thu kasyachith* l *Esha mE sahajO dhOsha*: *svabhAvO dhurathikrama*: ll” (Even if split into two, I will not bow down to anyone like this. This is my fault, from birth. One’s nature cannot be crossed), the intransigent behaviour of rAvaNa did not change. Hence, emperumAn killed rAvaNa along with his relatives.
+
+**venRi koNda vIranAr** – he became victorious over rAvaNa and stood with the wealth of valour.
+
+**vERu seydhu thammuL ennai vaiththidAmaiyAl** – since he did not think \[of me\] in his divine mind “He is different from us”. *thammUL vERu seydhu* refers to emperumAn thinking in his divine mind “We are the *karthA* (doer) for this person’s deeds and we are the enjoyer of the results”. Normally, this is how emperumAn’s thoughts will be towards matters related to samsAris. The term *ennai* refers to me who has surrendered to his divine feet, submitting all my responsibilities \[to sustain myself\]. The implication is that since he has kept me, who has surrendered to him, in his divine mind in such a way that he will consider my enemies as his enemies, he will not make me to experience the results of all the sinful deed which I had carried out since time immemorial.
+
+**naman kURu seydhu koNdu** – yaman, who analyses the faults carried out by everyone and metes out punishment accordingly, could estimate my faults and separate me from emperumAn. *kURu seygai* – separating. The indication is that while the masculine divine son of emperor dhaSarathan has thought of me as belonging to him, could it be possible for yaman to separate me from emperumAn? In the first two lines of this pAsuram, AzhwAr is mercifully speaking about the divine son of emperor dhaSarathan. Just as it has been said in perumAL thirumozhi 10-10 “*anRu charAcharangaLai vaigundhaththERRi*” (On that day, making all the movable and immovable jIvAthmAs to ascend to parama padham), discounting the sinful deeds of animals and plants which would make them to attain yaman, emperumAn showered mercy on them and took them with him to parama padham. AzhwAr is thinking of this distinction and says this way.
+
+**iRandha kuRRam eNNa vallanE** – is he capable of estimating the sinful deeds carried out since time immemorial? Through the term *iRandha kuRRam*, AzhwAr is referring to the *sanchitha karma* which is the collection of all the sinful deeds carried out in previous births and the sinful deeds carried out already in this birth, for which one has not felt remorse and for which one has not carried out any atonement. For jIvAthmAs in samsAram, these faults have to be got rid of only by experiencing the results \[punishments\] for these acts. For those who have surrendered to emperumAn, he removes these by his mercy. The term *eNNa vallanE* refers to yaman not in a position to even think that this jIvAthmA has carried out sinful deed, sitting in his abode.
+
+Next, we will take up the 117^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## ११७ अच्चनोयॊडल्लल् पल्
@@ -22895,6 +30072,74 @@ The body is the locus in which all these conditions have been placed. The Lord w
 
 Thus the pāsuram declares that Śrīman Nārāyaṇa, exactly as proclaimed in the Veda, certainly frees the soul from every misfortune and carries it to the supreme realm. The syntax can also be deliberately read in sequence: "Who is the one who raises me to heaven? Acyuta... the Lord sung by the Veda." This makes explicit that no other deity shares the decisive role. Bhakti and prapatti are ways by which His grace is received, not independent principal causes replacing Him. The verse is especially about the Āḻvār's own assured ascent.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that karmas which beget punishment from yama will not affect emperumAn’s followers. Even if these are removed, *prArabdha karmam* (karmas which have started yielding end results) and which are responsible for begetting many births are still there. Hence, many sorrows will arise due to that. When this query was raised, AzhwAr responds in this pAsuram saying that when emperumAn is there to remove those karmas along with the physical forms which are required to experience the results of those karmas and to take us towards parama padham, there is no deficiency in the benefits which we will attain. Past karmas, called as *pUrvAgham* are composed of three parts: (1) *sanchitha karmas*, which give countless physical forms \[to experience and get rid of those karmas\], (2) *pApa karmas* (sinful deeds) which are responsible for going to *narakam* (hell) and (3) *prArabdha karmas* which have started yielding the results and which could be got rid of, through experiencing the results, in about 8 to 10 births. Among these three, for an *upAsakan*, who attempts to attain mOksham through the means of *bhakthi* (devotion to emperumAn), all the karmas other than *prArabdha* *karmas* will get destroyed \[through emperumAn’s divine mind\]. To get rid of the *prArabdha karmas*, he has to keep taking births and experience the results. For a *prapannan* (one who surrenders to emperumAn), through the mercy of emperumAn, among the *prArabdha karmas*, whatever has to be experienced in this birth alone will remain; all the rest will get destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*achcham* – fear  
+*nOy odu* – disease, along with these  
+*allal* – mental agonies  
+*mUppu* – old age  
+*pal piRappu* – many births  
+*Aya ivai* – all these  
+*vaiththa sindhai* – mind, which experiences these  
+*vaiththa Akkai* – physical form which is the abode for all these  
+*mARRi* – avoiding  
+*vAnil* – to parama padham  
+*ERRuvAn* – one who has the basic nature of making the jIvAthmA to ascend to parama padham  
+*achchudhan* – one who will never let slip his followers from his hands  
+*anandha kIrththi* – (as a result of that) having boundless eminence  
+*Adhi andham illavan* – having no beginning or end (to the activities which he carries out for his  
+followers)  
+*nachchu* – spitting poison towards those who ae unfavourable  
+*nAgaNai* – on the mattress of thiruvananthAzhwAn (AdhiSEshan)  
+*kidandha* – one who is reclining  
+*nAdhan* – one who is the lord of all  
+*vEdha gIdhan* – it is only emperumAn who is praised like this by vEdhams
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Avoiding physical forms and, mind, which resides in these forms and which leads to fear, diseases, mental agonies, old age and countless births, emperumAn has the nature of making a jIvAthmA to ascend to parama padham. He will never let slip his followers from his hands, and has boundless fame as a result of this. There is no beginning or end for the activities which he carries out for the benefit of his followers. He reclines on the mattress of AdhiSEshan, who spits poison towards those who are unfavourable to emperumAn. It is only emperumAn, who is the lord of all, who is praised like this, by vEdhams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**achcham nOyOdu allal pal piRappAya mUppivai** – fear, disease which leads to grief for the physical form; along with these, mental agony, called as *Adhi*, old age, many births, all these. While fear is part of the mental agony which has been termed as *Adhi*, the reason for referring to it at the beginning exclusively is because both *Adhi* and *vyAdhi* (diseases) are common to everything. In other words, looking at the symptoms which are the indications of ensuing disease, the agony which one feels in the mind is fear. It is common to both agonies of *Adhi* and *vyAdhi*. *vyAdhi* is that which creates agonies in the physical form, such as head ache etc; *Adhi* is that which creates mental agonies such as *kAmam* (desire), *kOpam (anger), lObham* (greed), *mOham* (bewilderment), *madham* (pride), *mAthsaryam* (jealousy) etc. Combining the words “*nOyOdallal*” is due to the fact that among the three types of *thApam* (pain), in *AdhyAthmikam* (that which is caused by self) which affects both the body and mind, both are present. This is representative of the other two *thApams* which are caused by *Adhibaudhikam* (pain caused by other creations) and *Adhi dhaivikam* (pain, caused by dhEvathAs, such as thunder, lightning etc). These three constitute *thApathrayam* (three types of pain). Reference to *mUppu* (old age) is again representative of the other two stages of childhood and youth. Since it causes many births, AzhwAr calls *prArabdha karmas* as *pal piRappu*. The term *Aya ivai* refers to all the comforts and the sorrows which we experience with our physical forms.
+
+**vaiththa sindhai** – the mind which thinks of all these
+
+**vaiththa Akkai** – the physical form which is the abode for that mind
+
+**mARRi** – getting rid of the physical and mental pains which we suffer, which are the results of *prArabdha karmas*, the sensory organs which experience these pains, the physical body which is the repository of all these.
+
+**vAnil ERRuvAn** – one who has the nature of lifting us to parama padham, where there is no space even to think of these, just as it has been said in chAndhOgya upanishath 8-12-3 “*nOpajanam smarannidham SarIram*” (the mukthAthmA \[who has been liberated from samsAram\] does not even think of his \[just left behind\] physical form which is lying near his dear ones).
+
+Who is the one having this as his nature?
+
+**achchudhan** – one who does not let slip of those who have attained his divine feet.
+
+**anandhakIrththi** – one who has unbounded fame as a result of protecting his followers like this.
+
+**Adhiyandham illavan** – one who is without any beginning and end. In other words, this speaks about the benefits which emperumAn is intending to carry out for his followers, which are without a beginning and an end.
+
+**nachchu nAgaNaik kidandha nAdhan** – one who manifests his quality of never separating from his followers through his act of reclining on AdhiSEshan. AdhiSEshan spits poison on the enemies of emperumAn and has the qualities of softness, coolness and fragrance, typical of snakes. One who reclines on such AdhiSEshan.
+
+**nAdhan** – the indication is that the reason for his not letting slip his followers and taking incarnations to help his followers, even lowering himself, is because he is the lord of all.
+
+**vEdha gIdhanE** – one who has been praised in nArAyaNa anuvAkam as *achyuthan*, who does not let go of his followers and as the lord of all jIvAthmAs, appropriate for their basic nature. Hasn’t this been mentioned resoundingly in thaiththirIya upanishath nArAyaNavalli 11 “*pathim viSvasyAthmESvaram SASvatham Sivam achyutham nArAyaNam”* (nArAyaNan alone is the lord of all the worlds, who is the lord for himself \[i.e. he does not have a lord\], who is always auspicious and who does not let go of his followers)?
+
+This pAsuram is in the manner of AzhwAr mercifully telling his heart, .
+
+Next, we will take up the 118^(th) pAsuram of this prabandham.
+</details>
+</details>
 </details>
 
 ## ११८ शॊल्लिनुम् तॊऴिऱ्
@@ -23065,6 +30310,57 @@ For yogins, meditation can be easier at night, when external contacts are reduce
 Some people spend night and day in innumerable unrelated activities and remember the Lord only at the two twilight junctions. The Āḻvār says that his condition is different: his mind clings to the feet at all times. Evening and morning are mentioned because śāstra especially designates them for worship, not because remembrance is confined to them. One may also construe "evening joined to night" and "morning joined to day," thereby covering every temporal transition. Another possible grouping says that some worship during daytime, evening, and morning and merely sleep at night, whereas he remains connected through night as well. All readings converge on uninterrupted attachment.
 
 "Having embraced and worn them without departure" presents the feet not only as a means but as the *prāpya*, the attainment itself. A variant form corresponding to *vīḷvu* is also recited, but the required sense remains "without falling away or separating."
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr had, in the previous pAsuram “*vaiththa sindhai vaiththa Akkai mARRi”*, said that emperumAn would remove our hurdles up to the *prArabdha karmas* (deeds which have started yielding results); also, in line with his pAsuram 112 “*meeLvilAdha bOgam nalgavENdum*“, pAsuram 115 “*nammai AtkoLvAn*” and pAsuram 117 *“vAnil ERRuvAn*“, he had told his divine heart that emperumAn has taken as his deed, AzhwAr carrying out *brahmAnubhava kainkaryams* (servitude, with the rich experience of emperumAn). Even though he does not have any means with himself, should he not have the involvement in attaining him, who is the ultimate benefit? In this pAsuram, he makes an appeal to emperumAn regarding the involvement which his divine heart has towards attaining emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*valli nAL malar kizhaththi nAdha* – Oh, the lord of periya pirAttiyAr who is your consort, who has a well spread out, just blossomed lotus as her residence!  
+*sollinum* – in words  
+*thozhil kaNum* – in engagements with physical body  
+*thodakku –* continuity  
+*aRAdha* – without change  
+*anbinum* – in devotion  
+*nal* – being good  
+*allinOdu Ana* – being together with night  
+*mAlai* – at dusk  
+*nal pagalinOdu* (*Ana*) – being together with the pleasant morning  
+*kAlaiyum* – at dawn  
+*pAdha pOdhinai* – your divine feet which are like lotus  
+*uLLam* – mind  
+*pulli* – embracing  
+*viLvilAdhu* – without separating  
+*pUNdu* – engaging very well  
+*mINdadhillaiyE* – has not taken a step back (from that experience of divine feet)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the lord of periya pirAttiyAr who is residing on a well spread-out lotus which has just blossomed, and who is your divine consort! My mind is embracing your divine feet which are like lotus, without separating ever, both during dusk when day is together with the pleasant night and at dawn when night is together with the pleasant morning, through words, physical body and continuous devotion, without any change. It is engaging very well, without taking a step back from the experience of your divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sollinum thozhiRkaNum thodakkaRAdha anbinum** – reciting prayers and the divine names \[of emperumAn\] through the faculty of speech, carrying out activities such as circumambulation, performing *anjali* (in salutation of emperumAn) which are done through the faculty of physical body and having devotion which is filled in the faculty of mind, thus through the three faculties of *manOvAkkAyam* (mind, speech and body) having engagement only with emperumAn. The term *thodakkaRAdha* mentions that this devotion is without any discontinuity. For others, *bhagavath bhakthi* (devotion towards emperumAn) will coexist with engagement with worldly matters. For AzhwAr, *bhagavath anubhavam* (experiencing emperumAn) will be the way of life.
+
+**allum nanpagalinOdu Ana mAlai kAlaiyum** – the verse should be separated as “*allOdu Ana mAlaiyum pagalinOdu Ana kAlaiyum*” to get the correct meaning. The implied meaning is that (1) during night time, when it is pitch dark and one’s desire goes out towards engaging with women, (2) during day time, when one sets out to engage with work for earning livelihood, (3) along with the evening time of dusk when it is together with night and (4) the morning time of dawn when it is together with daytime, during all the time, only emperumAn was engaged with, just as he was engaged with through all the three faculties. The adjective *nan* (as in *nanpagalinOdu*), refers to good \[or pleasant\]; thus, AzhwAr mercifully says good morning and good night as well as to good dawn and good dusk, since all these times are spent only in *bhagavath anubhavam*.
+
+**valli nAL malark kizhaththi** – since she has the well spread out, just then blossomed lotus flower as her residence, she excels that flower in fragrance, tenderness etc. Just as nammAzhwAr had said in thiruvAimozhi 6-10-10 “*agalagillEn iRaiyum*” (I will not separate \[from emperumAn\] even for a moment), since she does not separate from him at any point of time, oh the supreme entity who falls head over heels and enjoys her! The term *valli* (creeper) refers to periya pirAttiyAr who is slender like a creeper, having just blossomed lotus as her dwelling. Through this, it is indicated that it is only the togetherness of emperumAn and periya pirAttiyAr which is apt to be attained for his divine mind.
+
+**pAdhapOdhinaip pulli** – holding on to your divine feet which are like lotus flower. Thus, until now, it has been indicated that AzhwAr was holding on to the divine feet of emperumAn, who is the divine consort of periya pirAttiyAr, through all three faculties, at all the times. *pulgudhal* – embracing.
+
+**uLLam vilvilAdhu pUNdu** – with my mind engaging \[with you\] very much, without any discontinuity.
+
+**mINdadhillaiyE** – starting to enjoy the togetherness of perumAL and pirAtti, and not feeling satiated, not coming out of that even to enjoy their auspicious qualities.
+
+Next, we will take up the 119^(th) pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -23240,6 +30536,63 @@ It does not stop merely by emerging. It receives the fortune of reaching the Lor
 In this primary construction, the *āvi*, the self, is the shoot. Pāsuram 118 described *ananya-bhakti*: the heart embraced the feet and did not depart. Here the very nature of the self is described as joining those feet in inseparable affection.
 
 The earlier commentators preserve another construction. One can take "the self" itself rhetorically as "powerful karma," going even beyond the confessional statement "I am the abode of his offenses" and saying, "I am nothing but a mass of sin." Within that mass a new shoot rises: the attachment that has come to Tirumāl's feet. First it grasps the feet; through them it takes as favorable objects the entire divine body, the Supreme Self who is the support of that body, His qualities everywhere, and the vastness of His two *vibhūtis*. Thus devotion spreads everywhere without withering. The commentator allows this older interpretation while preferring the former in which the self itself is the shoot.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn asks AzhwAr in his divine mind “Your mind, which is an *achEthanam* (without knowledge) and which is an aid for AthmA, has affection for us, just like a karthA (doer). This huge love which you have towards us is something which we have not seen in samsAram. Why did this huge love develop towards us?” AzhwAr says in this pAsuram “Isn’t this the benefit for your attempt to make a substance out of me, showing your divine beauty and quality of simplicity?”
+
+*ponnisUzh arangamEya pUvai vaNNa mAya kEL*  
+*ennadhAvi ennum valvinaiyuL kozhundhu ezhundhu*  
+*unnapAdham enna ninRa oNsudark kozhumalar*  
+*manna vandhu pUNdu vAttam inRi engum ninRadhE*
+
+**Word-0by-Word Meanings**
+
+*ponni* – by the divine river kAviri  
+*sUzh* – being surrounded  
+*arangam mEya* – one who has mercifully come to the temple  
+*pUvai vaNNa* – one who has the complexion of a purple bilberry flower  
+*mAya* – Oh periya perumAL, who is an amazing entity!  
+*kEL* – you should mercifully listen  
+*ennadhu Avi ennum* – known as my AthmA  
+*valvinaiyuL* – inside the heap of strong sins  
+*kozhundhu ezhundhu* – (called as diligence towards you) sprout coming out  
+*unna pAdham enna ninRa* – mentioned in vEdhAnthams (the second part of vEdhams dealing with emperumAn) as your divine auspicious form  
+*oN sudar* – as a unique effulgence  
+*kozhu malar* – in the tender divine form which is like a huge flower  
+*manna vandhu* – coming firmly  
+*pUNdu* – engaging  
+*vAttaminRi* – without deficiency  
+*engum* – in your svarUpam (basic nature), *rUpam* (divine form), *guNam* (auspicious qualities) and *vibhUthi* (wealth), everywhere  
+*ninRadhE* – pervaded
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, periya perumAL, who is an amazing entity, who has the complexion of purple bilberry flower, who has mercifully come to the temple surrounded by the divine river kAviri! Inside my AthmA, which is like a heap of sins, my diligence has sprouted to engage with your divine form which has a unique splendour and is like a huge flower. It is engaging without any deficiency with your *svarUpam, rUpam, guNam* and *vibhUthi*, pervading everywhere.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ponnisUzh arangamEya pUvai vaNNa** – Oh, one with the divine complexion of a purple-coloured bilberry flower, who resides for me constantly in SrI rangam, which is surrounded by the river kAviri. Isn’t the divine river kAviri like a garland on the shoulder, flowing on both sides of the temple, as a decorative ornament! Just as virajA river has surrounded parama padham, kAviri has surrounded SrI rangam. emperumAn resides constantly in parama padham in order to be enjoyed by nithyasUris who do not have any connection with samsAram. He resides in thiruppARkadal in order to make the dwellers of SvEthadhvIpam, which is in its proximity, to enjoy him occasionally. You reside in SrI rangam constantly in order to create an involvement in me, who is a heap of sins, towards you and to make me enjoy you. Through the term *pUvai vaNNa*, it has been shown that he has a divine form which attracts others towards him and which is like a purple-coloured bilberry flower in terms of tenderness and complexion.
+
+**mAya** – Oh, one who is an amazing entity! The implied meaning is that he has an amazing affability and simplicity which cannot be seen in anyone else.
+
+**kEL** – you should mercifully listen to how I had developed an involvement through your divine beauty and simplicity. Even if you, who had helped me in developing this, had forgotten, I, who am thankful towards you, will not forget.
+
+**ennadhAvi ennum valvinaiyuL kozhundhezhundhu** – being called as *AthmA*, which is a heap of sins, an involvement towards you sprouted. Didn’t this involvement, which normally comes after getting rid of sins which are hurdles in carrying out *karmayOgam* (attaining emperumAn through the path of deeds) come in me even when I had a heap of sins, due to the eminence of your divine beauty? AzhwAr is thinking of his previous state of being the repository of sins instead of thinking that his *svarUpam* (basic nature) is one of *gyAnam* and *Anandham* (knowledge and happiness, respectively).
+
+**unna pAdham enna ninRa oNsudark kozhumalar** – Here, the word *pAdham* represents emperumAn’s thirumEni (divine form).  The divine form which has been mentioned in vEdhAnthams as being effulgent and as being soft, like a flower. The implied meaning is that just as it has been said in rig vEdha ashtakam 2-2-25 “*yuvA’kumAra*:” (one who is more in the stage of youth, with a little bit of adolescence), the reason for the appearance of involvement in him is the divine form which is at the start of the youthful state, and which is very tender. Since AzhwAr is a *SEshabhUthar* (servitor), he calls the divine form as *pAdham* (divine feet).
+
+**manna vandhu pUNdu** – engaging \[with emperumAn’s divine feet\], without any separation. *pUNdu* indicates that emperumAn’s divine feet were solely engaged with him, instead of going to anyone else.
+
+**vAttaminRi engum ninRadhE** – without being disturbed by the lowly entities of worldly pursuits such as Sabdham (sound) etc, the involvement stood fixed on your *svarUpam, rUpam, guNam, vibhUthi¸*in all these. This involvement initially held on to his divine form. This divine form, since it manifests the six important qualities of *gyAna, bala, aiSvarya, vIrya, Sakthi* and *thEjas* (knowledge, strength, wealth, valour, power and splendour respectively), impelled that involvement in these six qualities. Those qualities urged that involvement to engage with *dhivyAthma svarUpam* (the divine basic nature of emperumAn’s AthmA) which is their abode. That *dhivyAthma svarUpam* impelled AzhwAr’s involvement in the *ubhayavibhUthi* (the spiritual realm of parama padham and the materialistic realm of samsAram) which are controlled by it. Thus, the indication is that in my (AzhwAr’s) involvement and devotion, your (emperumAn’s) *svarUpam, rUpam, guNam* and *vibhUthi* became immersed.
+
+Next, we will take up the 120^(th) which is the final pAsuram of this prabandham.
+</details>
 </details>
 </details>
 
@@ -23551,5 +30904,66 @@ Thus ends the *Tirucchanda Virutta Prabandha Rakṣā* composed by Uttamūr Vāt
 The sacred feet of Tirumaḻisai Āḻvār alone are refuge.  
 The sacred feet of the Āḻvārs, Emperumānār, and Deśika alone are refuge.  
 May there be auspiciousness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsuram, AzhwAr had said that for the affection which was born out of emperumAn’s divine beauty, that divine beauty itself became the target, through the verse “*unna pAdham enna ninRa oNsudark kozhumalar manna vandhu pUNdu*“. In this pAsuram, he says that just like when an elephant is lying down, someone getting atop it with his efforts, he had not held on to emperumAn’s divine form. Without any reason, since periya perumAL kept his divine form in AzhwAr’s mind, without separating it from him, AzhwAr mercifully says in this pAsuram “I received permanent kainkaryam with unique *brahmAnandham* (happiness of experiencing emperumAn), getting rid of all hurdles”. Just as nammAzhwAr had said in thiruvAimozhi 10-10-10 “*en avAvaRach chUzhndhAyE*” (you united with me such that all my desires got fulfilled), this AzhwAr too expresses his gratitude for the help granted mercifully by emperumAn, and brings the prabandham to its end. It is clear from this that *svagatha svIkAram*, which is holding on to emperumAn through one’s means, and is similar to getting on top of the elephant which is lying down, is full of pitfalls and that AzhwArs, who saw emperumAn when he manifested himself to them, are *paragatha svIkAra nishtars* (those who are firmly rooted in the principle of taking refuge under emperumAn when he decides to take them under his refuge)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*iyakku aRAdha* – without change in continuity  
+*pal piRappil* – from the multitude of births  
+*ennai* – me (who is ignorant)  
+*mARRi* – in order to take  
+*inRu vandhu* – (without any reason) coming (when I do not remember) today  
+*uyakkoL* – one who uplifted me  
+*mEgavaNNan* – one who has his divine form like a cloud  
+*naNNi* – coming near (to the place where I was)  
+*thannil Aya ennuLE* – in my heart which is united with him  
+*than* – his  
+*mannu* – permanent  
+*sOdhi* – splendorous divine auspicious form  
+*mayakkinAn* – mingled (inseparably)  
+*AdhalAl* – hence  
+*en AvidhAn*– my AthmA  
+*iyakku elAm* – avidhyai (ignorance), karmam (past deeds) etc which follow one another  
+*aRuththu* – destroyed  
+*aRAdha inba vIdu –* mOksha vIdu (the abode of parama padham) which is without an end, and which is full of happiness  
+*peRRadhu* – attained
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In order to uplift me, who has been having multitude of births, without any change in that continuity, emperumAn, who has the divine form like a cloud, came to where I was and united his splendorous, auspicious divine form with me. As result, he destroyed my avidhyai, karmas, vAsanA, ruchi, dhEha sambandham etc completely, enabling my AthmA to attain the abode of parama padham, which is without an end and which is full of happiness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**iyakkaRAdha pal piRappil ennai mARRi** – Just as it has been said in thiruvAimozhi 2-6-8 “*mARi mARip pala piRappum piRandhu*” (I have been born in multitude of births, continuously), thinking of changing me who had been without knowledge \[about emperumAn\] since time immemorial, having been born in the four species of celestial, human, animal and plant, continuously in each of these species. Since it has been said that birth has been continuous, when karma is being experienced with one physical form, it leads to engaging in deeds which would lead to more physical forms, thus not leaving any gap between the physical forms. The word *iyangal* refers to abundance. The syllable *ng* has been transformed to *kk* and the word becomes *iyakkal*. Could *mARRi* \[changing\] be construed as *mARRa ninaiththu* \[thinking of changing\]? In thiruvAimozhi 1-4-10 “*uyir mudhalA muRRumAy kadalAzhi nIr thORRi*” (being the controller of all the entities such as AthmA etc, and incarnating in the ocean), the term *Ay* (as in *muRRumAy*) comes in the meaning of *AvadhaRkAga*. In the same manner, here, the term *mARRi* will have the meaning of *mARRugaikkAga* which means to think of changing.
+
+**inRu vandhu uyakkoL mEga vaNNan naNNi** – *kArmEgavaNNan* (one with the complexion of dark coloured louds), who removed my involvement with other pursuits and gave me knowledge \[about him\] which grew into devotion \[towards him\], approached me where I was even when I had not expected it, without any reason. *naNNudhal* – to embrace. Since AzhwAr had spoken about thiruvarangam in his pAsurams 117 “*nachchu nAgaNaikkidandha nAdhan*” and 119 “*ponni sUzh arangamEya pUvai vaNNa*”, even in this pAsuram, we should consider that he is speaking only about the divine form of periya perumAL \[SrI ranganAthan\] when he says *uyakkoL mEgavaNNan*, considering that divine form of emperumAn alone as his means to get uplifted.
+
+**ennilAya thannuLE** – inside him, when he is within me. The word “en (I)” will not stop merely with me, but will extend up to him \[emperumAn\] since he is my a*ntharyAmi* (indwelling soul). Thus, this will refer to “inside my heart”, which is his attribute, never separating from him. Isn’t AzhwAr mercifully saying here, what has been said in *vEdhavAkyams* (sentences in vEdhams) such as chAndhOgya upanishath 6-8-7 “*thath thvamasi*” ((Oh SvEthakEthu!) That brahmam (brahmAthmA \[the AthmA of supreme entity\] resides within you)), instructing through the words of an AchAryan (teacher), and kaushIdhakI upanishath vEdhavAkyam “*aham brahmAsmi*” (I am brahmam (brahmAthmA resides within me)) when the mukthAthmA goes to paramapadham and meditates on the supreme entity! The reason for mentioning the connection here that he is the *SarIram* (physical form) and emperumAn is the AthmA (the soul residing inside his *SarIram*) is to show that emperumAn considered the deed of AzhwAr, who is emperumAn’s *SarIram*, as his \[emperumAn’s\] deed and helped in carrying it out.
+
+**mayakkinAn than mannu sOdhi** – he united his divine form, which is dear to me, which is splendorous and apt for his basic nature, with me, inseparably. The word *mayakkam* will also come in the meaning of uniting. In other words, he did it in such a way that I could never let go of him ever.
+
+**AdhalAl** – since he came on his own and gave me all these benefits
+
+**en AvidhAn** – my soul, which is fully under his control and which is dear to him, similar to his *kausthubam* (a divine chain)
+
+**iyakkelAm aRuththu** – severing everything, which come continuously as cause-effect chain, starting with *avidhyA* (lack of knowledge), *puNya pApa karmas* (deeds which result in virtue or sin), *vishaya vAsanai* (involvement with worldly matters, continuing with past impressions), *vishaya ruchi* (continuous involvement with worldly pursuits) and *dhEha sambandham* (connection with a physical form which is the transformation of primordial matter). In the first line of this pAsuram, AzhwAr had mentioned *iyakkaRAdha pal piRappil*, severing the connection with physical form which is the reason for everything. Here, He adds the ignorant deeds which are effected by that connection with physical form, the impression and repeated involvement which happen as a result of being connected to that physical form, and says that emperumAn severs everything.
+
+**aRAdha inba vIdu peRRadhE** – \[the AthmA\] attained mOksham which is in the form of kainkaryam \[servitude to emperumAn\] which is with unmatched *brahmAnandham*, which is without any break and which lasts until AthmA lasts \[in other words, for ever\].
+
+This brings us to the end of this prabandham.
+
+periya pirAttiyAr samEdha periya perumAL thiruvadigaLE SaraNam  
+thirumazhisaippirAn thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruadigaLE SaraNam
+</details>
 </details>
 </details>

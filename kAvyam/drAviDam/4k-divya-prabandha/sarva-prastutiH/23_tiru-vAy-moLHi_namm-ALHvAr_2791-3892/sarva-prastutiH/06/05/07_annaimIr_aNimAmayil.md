@@ -1,7 +1,6 @@
 +++
 title = "०७ अन्नैमीर्\\! अणिमामयिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९३ - ०७</summary>
 
 अऩ्ऩै मीर्।अणि माम यिल्सिऱु  
@@ -18,7 +17,7 @@ title = "०७ अन्नैमीर्\\! अणिमामयिल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मातरः ! सुन्दर-महामयूरी बालमृगीयम् अस्मत्-परं गता, मम वार्तां शृणोति किम् "तुलैविल्लिमङ्गलम्" इत्य् एतद् विना । प्राग्-अनुष्ठितो विधिर् वा मेघवर्णस्य माया वा तस्य चिह्नं श्रीनाम च अस्या मुखगते सुशिक्षिते । ॥ ७ ॥
 </details>
@@ -42,7 +41,7 @@ Her mouth can say only the god’s names clearly:”
 तायन्दिरे, सुन्दरवाद दॊड्ड नविलिनन्थ, ऎळॆय जिङ्कॆमरियन्थ इवळु नम्मन्नु कैबिट्टु, तॊलैविल्लि मङ्गळम् ऎम्बुदन्नल्लदॆ बेरॆ याव मातन्नू केळलु इच्छिसुवुदिल्ल. हिन्दिन जन्मगळल्लि नडॆसिद व्रतादिगळ सुकृतवो? मुगिलुवण्णन प्रभाववो? अवन चिह्नॆगळु पवित्रनामगळु इवळ बायल्लि तृप्तिकरवागिये बॆळगुत्तिरुवुवु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अम्बाः ! सुन्दर-बर्हिणी शिशु-मृगी ह्य् अस्मान् अतिक्रम्य नो
 शुश्रूषुस् तुलविल्लिमङ्गल-गिरं हित्वाऽन्यद् एषा वचः ।
@@ -118,13 +117,13 @@ How distinct does she spell out His names and attributes!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्य चिह्नं श्रीनाम च अस्यां वक्तुम् उद्युक्तायां द्युतिं प्राप्तेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 मातरः ! — अस्याः परिपाको ऽयम् अस्मत्-परतो गतेत्य् आश्चर्यं पश्यत । "मैत्रेय !" इतिवत् [^5_7_1] । सुन्दर-महामयूरी बालमृगी — सुन्दर-रूपवती स्त्री-प्रजा । सुन्दर्या श्लाघ्यया मयूर्या सदृशी बालेति वा । बालमृगीयम् अस्मत्-परं गता — अस्माभिः शिक्षितानि श्रीनामान्य् अपि सम्यग् वक्तुम् अशक्तेयम् अस्माकम् अलभ्या सती परं गता । मम वार्तां शृणोति किम् — स्वाभिमतम् अहं वदामि चेत्, निवृत्तिम् अभिसन्धाय वदामीति, मम वार्तां न शृणोति; "श्रीतुलैविल्लिमङ्गलम्" इति वदामि चेन् मम वार्तां शृणोति । प्राग्-अनुष्ठितो विधिः — सह एव जनित्वाऽवर्धामहि, पश्चात् एतद्-साधितं नापश्याम । पूर्वम् एव कृतस्य सुकृतस्य फलं किम् इदम् ? । "विधिविधानम्" इत्य् उक्तम् [^5_7_1] । अनयाऽनुष्ठितस्य धर्मस्य एतावद्-गुरु-फलं न सम्भवेत्, इदं सिद्ध-धर्म-फलं भवेत्; तस्मात् । मेघवर्णस्य माया वा — अवगुण्ठन-वस्त्रम् अपनीय विग्रहं प्रादर्शयद् वा । तत्र संशयः — अनेन साधितायाः कस्याश् चिद् अचेतन-क्रियाया एतावद्-गुरु-भूतं फलं न जायेतेति । अत्र संशयः — एवम् एतत् पूर्वं कुत्रचिद् व्यक्ताव् एवम् फलादर्शनात् । तस्य चिह्नम् इत्य् आदि — "धवल-सुन्दर-शङ्खश् चक्र" (तिरुवाय्‌मोळि ६.५.७) इत्य् आदिनोक्तानि चिह्नानि, "अरविन्दलोचनः", "देवनाथः" इत्य् आदि-श्रीनामानि च । अस्या मुखगते सुशिक्षिते — प्राग एव शिक्षितानि अस्यां वक्तुम् उद्युञ्जमानायां प्राणं लब्ध्वा तिष्ठन्ति । श्रीभट्टार्यः "अळगियमणवाळपेरुमाळ्"[^5_7_3] इति वक्ति चेत् श्रीनाम यथा अतिशयं प्राप्नुयात्, सोमाशियाण्डान् "एम्बेरुमानार्"[^5_7_4] इति वदति चेत् श्रीनाम यथा च अतिशयं प्राप्नुयात्, [[अनन्तात्वान्|अनन्ताळ्वान्]] "तिरुवेङ्कटमुडैयान्" इति वदति चेद् यथा श्रीनामातिशयं प्राप्नुयात्, [[अनन्तात्वान्|अनन्ताळ्वान्]] "तिरुवेङ्कटमुडैयान्" इति वदति चेद् यथा श्रीनामातिशयं प्राप्नुयात् । "ये त्वया कीर्तिता गुणाः" (रा॰ सु॰ ३७.२) इतिवत् ॥ ७ ॥
 
@@ -135,7 +134,7 @@ How distinct does she spell out His names and attributes!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यह बाला, भगवान् के [[असाधरण|असाधारण]] चिह्न और शुभ नाम को कहने के लिये तत्पर होने पर ही कान्ति को प्राप्त कर चुकी है; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -195,5 +194,93 @@ How distinct does she spell out His names and attributes!
 धेयगळू, तिरुव-(चॆन्नागि) स्पष्टवागि, इवळ् वायनकळ्- इवळ बायिन्द हॊरडुत्तिवॆ. (इवळु अवुगळन्ने यावागलू हेळुत्तिदा ळॆन्दु भावव.)
 
 ता॥ जननियरे ! सुन्दरवाद नविलिनन्तॆ इरुव ऎळे हुल्ले करुविगॆ समानॆयाद इवळु नम्म कै मारि होगिरुवुदरिन्द वरध मङ्गलपुरद हॆसरन्नु हॊरतु इन्नु याव मातन्नू केळुवुदिल्ल. इदु अवळ पूर्व पुण्यद फलवो ? आ नीलमेघ श्यामन मायॆयो? अवन चिह्नॆगळू नामधेयगळू यावागलू इवळ बायि०द सङ्कीर्तितवागुत्तिवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki‘s friend says “His symbols and divine names became more glorious after having been highlighted by her”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s friend says “sarvESvaran, the great benefactor has acted on her in an amazing way that she is not hearing anything other than his divine symbols and divine names and they become more glorious on being spoken by her”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – Oh mothers who gave birth to her and raised her!  
+aNi – beautiful  
+mA – having dark complexion  
+mayil – very beautiful like peacock  
+siRu – young  
+mAn – like a deer  
+ivaL – your little girl  
+nammai – us  
+kaivalindhu – overruling  
+tholaivillimangalam – thiruththolaivillimangalam  
+enRu – as  
+allAl – other than  
+ena – any  
+vArththaiyum – word  
+kEtka – to hear  
+uRAL – does not;
+
+(this is)  
+munnam – previously  
+nORRa – done  
+vidhikolO – fortune?  
+mugil – like a cloud which is magnanimous  
+vaNNan – done by one who is having the form  
+mAyangolO – amazing act?  
+avan – his  
+chinnamum – symbols (such as his ornaments)  
+thirunAmamum – divine names (which reveal his magnanimity)  
+thirundha – to become more glorious  
+ivaL vAyanagaL – being spoken by her
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers who gave birth to her and raised her! Your little girl who is having a beautiful dark complexion, is very beautiful like peacock and is like a young deer, is overruling us and is not hearing any word other than thiruththolaivillimangalam; is it due to her previous fortune? Or is it due to an amazing act done by one who is having a cloud like magnanimous form? His symbols and divine names are becoming more glorious on being spoken by her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *annaimIr* – This is her age; it’s amazing that she is overruling us. This resembles how parASara rishi lovingly says “*maithrEya*“.
+- *aNi mA mayil siRu mAn* – The girl who is having beautiful complexion. Also explained as the girl who appears to be praiseworthy like a peacock.
+- *siRu mAn ivaL nammaik kaivalindhu* – One who previously felt shy to repeat the divine names clearly we taught her, is now beyond our reach.
+- *kavalindhu* – going beyond our reach.
+- *ena vArththaiyum kEtkuRAL* – Even if I told her what she is already thinking, she is not listening to me thinking that I am trying to pull her back; if I said thiruththolaivillimangalam, she will listen; ena vArththai – my words.
+- *munnam nORRa vidhikolO* – We were born together and raised together and I have not seen her engage in any activities \[to get to this stage\]. This must be a virtue from previous births!  It is said as “*vidhir vidhAnam*” (puNya is synonymous with vidhi:, vidhAnam). For the means she pursued, the result cannot be so great; this must be “*sidhdha dharma palam*” (the result of an established means, i.e., bhagavAn); and thus,
+- *mugil vaNNan mAyangolO* – Did he show his green necklace and divine form? The doubt in the first thought \[munnam nORRa vidhikolO\] is, there is no way such a great result can be attained by pursuing any insentient means \[such as karma yOga, gyAna yOga, bhakthi yOga etc\]. The doubt in the second thought \[mugil vaNNan mAyangolO\] is, we have not seen anyone attaining such result in this manner.
+- *avan chinnam* … – The symbols as said in “*thavaLa oN sangu chakkaram*” and the divine names such as “aravindhalOchanan”, “dhEvapirAn” etc.
+- *ivaL vAyanagaL thirundhavE* – Though they were glorious to start with, by being spoken by her, they became alive \[more glorious\]. Just as the divine names acquire more glory when bhattar \[lovingly\] says “*azhagiya maNavALap perumAL*“, sOmAsiyANdAn \[lovingly\] says “emperumAnAr” and ananthAzhwAn \[lovingly\] says “thiruvEngadamudaiyAn“; as said in samkshEpa rAmAyaNam “*yEthvayA kIrthithA guNA:*” (the qualities explained by you).
+</details>
 </details>
 </details>

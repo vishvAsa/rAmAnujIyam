@@ -1,7 +1,6 @@
 +++
 title = "०६ करियमेमिशै वॆळियनीऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७२ - ०६</summary>
 
 करिय मेऩिमिसै वॆळिय नीऱुसिऱि तेयिडुम्,  
@@ -14,7 +13,7 @@ title = "०६ करियमेमिशै वॆळियनीऱु"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्यामल-विग्रहोपर्य् अञ्जन-चूर्णेनाल्पम् एवानुलिप्तम्, महासुन्दर-विशाल-नयनं दिविषत्-स्वामिनम् । उचित-वाग्भिः स्वर-मालाभिः स्तुत्वानुभवं प्राप्तस्य, दुर्लभम् अस्ति किं ममाद्य-प्रभृतीतः परं सर्वदा ॥ ६ ॥
 </details>
@@ -33,7 +32,7 @@ than receiving him in my heart?
 कप्पनॆय देहद मेलॆ \(नडुवॆ\) बिळिय धूळु \(अवकाश\) स्वल्पवे \(सण्णदागि\) इरुव, सुन्दरवाद दॊड्ड विशालवाद कण्णुगळुळ्ळवनन्नु, नित्यसूरिगळ ऒडॆयनन्नु, तक्क मातुगळिन्द कूडिद हाडिन हारगळिन्द स्तुतिसि, अन्तरङ्गदल्लि पडॆदुकॊण्डवनाद ननगॆ इन्दिनिन्द इन्नु ऎन्दिगादरू असाध्यवादद्दु उण्टे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्वेतं श्यामल-विग्रहोपरि मनाक् कर्पूर-लेपं दधत्
 सौन्दर्याधिक-विस्तृताम्बुज-दृशं नित्यामर-[[स्वाभिनम्|स्वामिनम्]] ।
@@ -119,13 +118,13 @@ Whose large eyes lovely are with collyrium gently smeared?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरस्य चरणयोः कैङ्कर्यं प्राप्तवान् प्रतिबन्धकान्य् अपि निवृत्तानीत्य्-अवोचत् प्राक्; “[[तर्होतः|तर्हीतः]] परं तव किं कर्तव्यम्” इत्य्-अवोचद् ईश्वरः; इतः पूर्वम् अलब्धम् अथ लब्धव्यं किञ्चिद् अस्ति किम् इत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 श्यामल-विग्रहोपरि — विग्रह-शब्देन आकार-वाचकेन[^5_6_1] श्री-नेत्रयोः श्यामलाकारे तारके अभिधीयेते । श्यामल-तारका-प्रयुक्त-सौन्दर्योपरि “नीले पर्यन्ते विशाले” (अमलनादिपिरान् ८) इत्य्ुक्तम् । अञ्जन-चूर्णेन — “सौन्दर्याधिक-तीक्ष्ण-कुन्त-नयने अञ्जन-चूर्णेनालङ्कृत्ये” (शिरियति॰ म॰) इत्य्ुक्तं किल । अल्पम् एवानुलिप्तम् — सौन्दर्यार्थं नार्पणीयम्, किन्तु मङ्गलार्थम्, अतः अल्पम् एव समर्प्यते । महासुन्दर — अलङ्कारानपेक्षं सौन्दर्यम् अपरिच्छिन्नं भवति ।
 विशाल-नयनम् — भोक्तृणाम् अपरिच्छेद्य-भोग्ये भवतः । अथवा, श्यामलेत्य्-आदि — श्याम-वर्ण-युक्त-सौन्दर्योपरि तस्य परभाग-भूतयोः नयनयोः अञ्जन-चूर्णं समर्प्यते । [[दिविषत्स्वामिजम्|दिविषत्-स्वामिनम्]] — एतन्-नेत्र-सौन्दर्यस्य भोक्तारो नित्य-सूरयः । स्वामि-शब्देन — महत्त्वम् उच्यते । तथा च — त्रिपाद्-विभूताव् अनुभव-[[P82]]न्त्याम् अपि,
@@ -137,7 +136,7 @@ Whose large eyes lovely are with collyrium gently smeared?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मैंने, सर्वेश्वर के चरणारविन्दों का कैंकर्य प्राप्तकर लिया, तथा मेरे समस्त प्रति- बन्धक भी निवृत्त हो गये' यह विषय, आल्वार ने पूर्व गाथा में बताया। आगे आप को क्या करना है ? सर्वेश्वर के यह पूछने पर श्रीसूरि कहते हैं कि 'प्रभो ! इस से आगे मुझे कोई अलभ्य लाभ नहीं है' यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -197,5 +196,101 @@ Whose large eyes lovely are with collyrium gently smeared?
 \(i\) To a question put by the Lord to the Āḻvār what he needs, pat goes the reply from him, saturated with divine bliss, that there is scarcely a thing he hasn’t got already and there would be nothing beyond attainment in the days to come. This depicts the mental state of the divine bard, in the realm of ecstasy, born of singing ‘Tiruvāymoḻi’, which stands on a pedestal of its own; It contains nothing but the praise of ‘Tirumāl’ (Lord Viṣṇu), in choice diction, true to the Āḻvār’s resolve in ‘Tiruviruttam’, the first of his four works. Indeed, he who is inspired by God Himself, becomes the most worthy instrument to praise Him; he becomes the Lord’s own poet. In his Rāmāyaṇa, Śri Vālmīki introduced quite a few extraneous anecdotes, such as the genesis of Gaṅga, birth of Kārthikeya and so on. Sage Vyāsa’s Mahābhārata also turned out to be a war-memoir, with a bewildering maze of episodes, instead of telling exclusively, the story of Nārāyaṇa, as the author had intended at the outset. Herein lies the superior merit of Tiruvāymoḻi.
 
 \(ii\) The bewitching eyes of the Lord would certainly need no further beauty-aids and yet, there is the ceremonial application of collyrium.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth pAsuram, emperumAn asks “What do you need?” and AzhwAr says “Is there something to be accomplished which I don’t have?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Is there anything difficult for me to accomplish after having enjoyed emperumAn by praising him who has ultimate beauty to be enjoyed by those who have unfailing knowledge and devotion?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. Previously AzhwAr said “I had the opportunity to serve the divine feet of sarvESvara and was relieved from the hurdles”; when ISvara asked “But, is there anything I can do for you?”; AzhwAr says “Is there anything which I have not got already which needs to be attained now?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kariya – blackish  
+mEni misai – on top of the beautiful form  
+veLiya nIRu – black pigment  
+siRidhE – to the extent required  
+idum – wearing  
+periya kOlam – with unsurpassed beauty  
+thadam – large  
+kaNNan – having beautiful eyes
+
+(in this flood of beauty)  
+viNNOr perumAn thannai – sarvESvara who has the greatness of drowning the nithyasUris  
+uriya – matching (such beauty)  
+sollAl – made with words  
+isai mAlaigaL – with garlands of songs  
+Eththi – praise  
+uLLa – to enjoy  
+peRRERku enakku – for me who got  
+inRu thottum – starting today (when the enjoyment commenced)  
+ini – going forward  
+enRum – forever in the future  
+ariyadhu – difficult to attain  
+uNdO – is there anything?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who has beautiful blackish form and on top of that having beautiful large eyes with unsurpassed beauty which are applied with as much black pigment as required, has the greatness of drowning the nithyasUris \[with such beauty\]; for me who got to enjoy such emperumAn by praising him with matching words of garlands of songs, is there anything difficult to attain starting today and going forward forever in the future?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kariya mEni misai* – *mEni* indicates colour; on top of the black colour in the black pupils of the divine eyes. It is said in amalanAdhipirAn 8 “*kariyavAgip pudai parandhu*” (blackish expansive eyes).
+- *veLiya nIRu* – anjana chUrNam (black pigment). Decorating with pigment as much as required. It is said in siRiya thirumadal “*ArAr ayil vERkaN anjanaththin nIRaNindhu*” (decorating the beautiful spear like eyes with black pigment).
+- *siRidhE idum* – It is not necessary to apply this to add further beauty. But since it is applied for auspiciousness, it is only applied a little bit.
+- *periya kOlam* – There is abundance of natural beauty which doesn’t require any additional decoration.
+- *thadam kaNNan* – The eyes are much larger than the availability of those who enjoy \[those eyes\].
+
+Alternative explanation.
+
+- *kariya* … *thadam kaNNan* – For the divine reddish eyes which are a contrast for the blackish body, on top of the natural beauty, black pigment is applied.
+
+Another explanation
+
+- *kariya* … *thadam kaNNan* – A thamizh scholar explained – kari indicates elephant, that is kuvalyApIdam. kuvalayApIdam angrily targetted (*veLiya – sIRa*) his divine form and in turn emperumAn breaks it into pieces (*nIRu siRidhE idum*).
+
+ 
+
+- *viNNOr perumAn* – nithyasUris are the ones who enjoy the beauty of his divine eyes.
+- *perumAn* – Even if the whole thripAdhvibhUthi (paramapadham, spiritual realm) together sets out to enjoy emperumAn, the aspect to be enjoyed remains greater than the aspect that was enjoyed already.
+- *uriya sollAl* – One will think “The beauty of emperumAn is great; nithyasUris are the ones who enjoy; how can we glorify him with our poems?” and refrain from glorifying; still, \[AzhwAr sings\] using words that match emperumAn.
+- *isai mAlaigaL* – They are pleasing to hear as said in SrI rAmAyaNam sundhara kANdam 31.1 “*samSravE madhuram vAkhyam*” (words that are sweet to hear).
+- *Eththi uLLap peRRERku* – For me who praised and enjoyed him.
+- *ariyadhu uNdO* – As said in SrI bhagavath gIthA 3.22 “*nAnavAptham avApthavyam*” (there is nothing which is not fulfilled or to be attained, presently). Is there anything which is not attained by me already, and is to be attained now?
+- *enakku* – For me who became attracted to SEshathvam (servitude) in this samsAram where everyone thinks “*ISvarO’ham*” (I am the lord), who engaged in vAchika kainkaryam (service through words) which is natural for the self, and who has the hurdles removed as said in the thiruvAimozhi 4.5.5 “*vinai nOygaL kariya*“.
+- *inRu thottum ini enRumE* – Starting today when I commenced my servitude and forever going forward. As said in thaiththirIya upanishath “*athasO’bhayangathO bhavathi*” (Subsequently, he (jIvAthmA) becomes fearless). AzhwAr is saying this without realizing what is coming in the next decad “*thIrppAraiyAmini*” \[In this next decad, AzhwAr again grieves in separation\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ उळ्ळमुरैशॆयल्, उळ्ळविम्मून्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०९ - ०८</summary>
 
 उळ्ळ मुरैसॆयल्--उळ्ळविम् मूऩ्ऱैयुम्  
@@ -30,7 +29,7 @@ Join him and become one with him:
 मनस्सु, मातु, कॆलस – ऎम्ब याव ई मूरन्नू कुरितु चॆन्नागि योचिसि अरितुकॊण्डु, नाशपडिसि, \(परमात्मन\) पूजॆ नमस्कारगळ अन्तरङ्गदल्लि अडगिहोगु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मनो-वाक्-काय-रूपेण
 पुराणोपायन-[[त्त्रयम्|त्रयम्]] ।
@@ -40,7 +39,8 @@ Join him and become one with him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मनोवाक्कायरूपं च सार्थकं करणत्रयम् । मत्वा त्वं भघ निस्सङ्गस्सतस्सर्वेश्वरे भव ||
+मनो-वाक्-काय-[[रूकु|रूपं]] च सार्थकं करण-त्रयम् ।  
+[[मत्सा त्वं भव सिद्धि सर्वॆश्वरे भव|मत्वा त्वं भव निस्सङ्गस् सतस् सर्वेश्वरे भव]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -141,7 +141,7 @@ With true awareness that the triple faculties of mental apprehension, speech and
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:8. The surrender to the Lord Śrīman Nārāyaṇa to get union with Him**
 
@@ -212,9 +212,173 @@ If all are attached with the wealth of the Lord, then, ‘is there ‘differenti
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! उळ्ळम्मन 
-(ज्ञानव), उरै - वाक्कू, रियल् कारवू (कायद कृत्यवू), उळ्ळ, ई मूरन्नू उळ्ळ, इम युम्- ई मूरन्नूईमनॊवाक्कायगळन्नु), उळ्ळि, -इवुगळ उत्पत्ति-प्रयोजनगळन्नु विचारिसि, कॆडकु-इतर विषयगळल्लि प्रवृत्ति यन्नु निवारिसि, इ-उळ्ळिल् सर्वेश्वरन विषयदल्लिये, ऒडु- सक्तनागि इरु.
+[[P22]]
 
-ता॥ मनोवाक्कायगळॆम्ब करणत्रयवु गनुभवक्कोस्करव हुट्टिदुदॆन्दु तिळिदु तम्म 57 विषयगळु प्रवर्तिसदन्तॆ करणत्रय वन्नू भगवन्यनल्लिये समर्पिसि कृतार्थ ागु,
+(८) उळ्ळमुरैशॆयल्-उळ्ळ निमयुम्,  
+उळ्ळिकॊडुत्ति -उळ्ळिकॊडुख् ॥
+
+**ता॥** मनोवाक्कायगळॆम्ब करण-त्रयवु [[गनुभवक्कोस्करव|भगवद्-अनुभवक्कोस्करवे]] हुट्टिदुदॆन्दु तिळिदु [[तम्म 57 विषयगळु|तम्म तम्म विषयगळल्लि]] प्रवर्तिसदन्तॆ करण-त्रयवन्नू [[भगवन्यनल्लिये|भगवन्तन्नल्लिये]] समर्पिसि [[कृतार्थ ागु|कृतार्थनागु]].
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळम् उरै चॆयल् उळ्ळ इम्मुमूऩ्ऱैयुम्  
+उळ्ळिक् कॆटुत्तु इऱै युळ्ळिलॊटुङ्के.  
+
+uLLam urai Seyal uLLa im-mUnRaiyum uLLik keDuttu iRai uLLil oDu’ngE.
+
+"uLLa uLLam, urai, Seyal idu mUnRaiyum uLLi, keDuttu, iRai uLLil oDu’ngu" - Divert your thought, word and deed from involvement in external diversions, realize that that these instruments that we have already been gifted with are purely for service to Him, and devote them totally to Him. Whatever we need for worshipping Him is available to us all, without our having to look for something new - namely, our thoughts, words, and actions. SvAmi DeSikan reflects this through the guNa "mAnasAdi arcya bhAvAt". To meditate on Him, to sing His praise though our words, and to prostrate to Him [[P85]] with our bodies - these are means that are available to everyone equally. One does not have to undertake any effort whatsoever to acquire these three; He has given these to all, and this again illustrates that He is sarva saman, and treats everyone equally. These three instruments - thought, word and deed, are given to us for the sole purpose of devoting them to His kai'nkaryam. AzhvAr's message to us that we should realize this simple truth, turn these three away from the pursuit of worldly interests, and devote them to His worship instead. AzhvAr explicitly tells us to think - uLLi, as to why we have been given the mind, the body and the ability to speak - and realize that these are all given to us for His kai'nkaryam. Once we have realized this, the next step is 'keDuttu' - diverting them from the external materialistic distractions and turning them inwards, and iRai uLLil oDu'ngu - get them immersed in thoughts about Him.
+
+AzhvAr describes the activities of his own "uLLam, urai, Seyal" in pASuram 8.10.4 -
+
+पॊङ्केऴ् पुकऴ्कळ् वायवाय्प् पुलऩ्कॊळ् वटिवु ऎऩ्मऩत्तताय्  
+अङ्केय् मलर्कळ् कैयवाय् वऴिपट्टोट अरुळिले  
+
+po'ngEzh pugazhgaL vAyavAi pulan koL vaDivu en manattAi a'ngEi malargaL kaiyavAi vazhi paTTODa aruLilE --- tiruvAi. 8.10.4 "Being immersed in eternal kai'nkaryam to the Lord, my mouth will utter the infinite kalyANa guNa-s of emperumAn. His captivating tirumEni's beauty that would madden my senses will remain in my mind, and my hands will offer flowers at His Lotus Feet" - note uLLam, urai, Seyal - manasAdi arcya bhAvAt. BhUtattAzhvAr echoes the same thoughts in his 2nd tiruvantAdi pASuram 21.
+
+तामुळरे, तम्मुळ्ळम् उळ्ळुळते तामरैयिऩ्  
+पूवुळते एत्तुम् पॊऴुतुण्टे - वामऩ्  
+[[P86]] तिरुमरुवु ताळ्मरुवु चॆऩ्ऩियरे चॆव्वे  
+अरुनरकम् चेर्वतु अरितु.  
+
+tAm uLarE; tam uLLam uL uLadE; tAmarayin pU uLadE; Ettum pozhudu uNDE - vAman tiru maruvu tAn maruvu SenniyarE SevvE aru narakam SErvadu aridu. (2nd tiruvantAdi - 21).
+
+"We have been given this body and the indriya-s for His worship; We have been given our minds to think of Him; He has created the lotus flowers that we can offer to Him; There is plenty of time to worship Him; We have the head so that we can bow to Him. When we have been given everything needed to worship Him, there is no narakam (hell) for us" (if only we use all these for His worship!).
+
+Poigai AzhvAr conveys the same message in his 1st tiruvantAdi pASuram 95 -
+
+नावायिल् उण्टे नमो नारणा ऎऩ्ऱु  
+ओवातु उरैक्कुम् उरैयुण्टे - मुमूवात  
+माक् कतिक्कण् चॆल्लुम् वकैयुण्टे, ऎऩ्ऩॊरुवर्  
+तीक् कतिक्कण् चॆल्लुम् तिऱम्.  
+
+nA, vAyil uNDE; namo nAraNA enRu OvAdu uraikkum urai uNDE; - mUvAda mAk-kadikkaN Sellum vagai uNDE; en oruvar tIk-kadikkaN Sellum tiRam "We have been given a tongue inside our mouth for praising Him; We have been given the ashTAkshara mantra that we can repeat continuously without [[P87]] interruption; we have been the easy path to SrI vaikuNTham from which we never have to return; When we have all this, why is it that some people insist on following only the path to narakam?"
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+What tools are to be used to perform kainkaryam?
+
+**Highlights from nanjIyar‘s introduction**
+
+In the 8th pAsuram, nammAzhwAr explains the method of worshiping/serving bhagavAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+When asked “when we consider ourselves as part of his wealth, we realise our existence and realise that we have our senses. Would we not need other tools to worship him?” nammAzhwAr explains the method of worshiping/serving bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLLam – mind which is used for meditation, etc.  
+urai – speech which is used for verbal glorification, etc.  
+seyal – body which is used for prostrating, etc.  
+uLLa – which we have from the beginning  
+im mUnRaiyum – these three which are readily available to us  
+uLLi – understanding their purpose  
+keduththu – giving up attachment towards worldly pleasures  
+iRai uLLil – towards the master who is apt for us  
+odungu – become totally subservient
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Understanding the purpose of mind, speech and body which we have from the beginning and which are readily available to us, give up the attachment towards worldly pleasures and become totally subservient towards the master who is apt for us.
+
+Here mind, speech and body are focussed on their respective actions. “*uLLi keduththu*” – this is also explained as “meditate upon the previous actions (of engaging in worldly pleasures) and give up such attachments”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Instead of having to earn the tools, the tools to worship emperumAn (mind, speech and body) are already given to us for engaging them in bhagavath vishayam. Meditating upon this aspect, give up attachments towards other aspects and engage them fully in bhagavath vishayam.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uLLam urai seyal* – When the mind which is attached to external pleasures is turned inwards (towards the true nature of jIvAthmA), it becomes favourable for meditating upon bhagavAn. When such meditation deepens, it overflows through speech as explained in thiruvAimozhi 8.10.4 “*pongEzh pugazhgaL vAyavAy*” (the glorification of his auspicious qualities that was an outcome of the overflowing experience in mind). The body facilitates falling on emperumAn‘s lotus feet and worshipping him as explained in srI rAmAyaNam kishkinthA kANdam 4.12 “*guNair dhAsyamupAgatha:*” (serving srI rAma being overwhelmed by his auspicious qualities).
+- *uLLa immUnRaiyum* – already existing these three faculties. sEshi (master) himself gave this to the jIvAthmAs to serve him; hence the jIvAthmA need not look for external tools. Here, iraNdAm thiruvanthAdhi 21 “*thAmuLarE*” and mudhal thiruvanthAdhi 95 “*nAvAyiluNdE*” pAsurams need to be remembered.
+- *uLLik keduththu* – Analysing the purpose of these senses and body which are engaged in worldly pleasures, one needs to pull them back from external pleasures and engage them in bhagavath vishayam.
+- *iRai uLLil odungE* – Like a farmer who diverts the water from being wasted into dry lands to being used in fertile crops, one should engage these senses and body in bhagavath vishayam which is apt for the true nature of the jIvAthmA instead of letting them go astray. *odukku* (control/engage) has become *odungu*.
+
+nampiLLai beautifully explains iraNdAm thiruvanthAdhi 21 “*thAmuLarE*” pAsuram here.
+
+- *thAmuLarE* – one exists – one need not go and search for oneself anywhere.
+- *thamuLLam uLLulLadhE* – one need not go and acquire mind from elsewhere to meditate upon emperumAn. When one exists, one’s mind exists with oneself too.
+- *thAmaraiyin pU uLathE* – emperumAn also created lotus flowers which can be easily plucked and offered to emperumAn. Considering emperumAn‘s greatness and magnanimous nature, all flowers will be accepted by him as explained in periya thirumozhi 11.7.6 “*kaLLAr thuzhAy*” pAsuram.
+- *Eththum pozhudhuNdE* – emperumAn created time as well. We need not purchase it from anywhere. We have all the time at our disposal.
+- *vAman* – He became vAmana and begged for his own property from mahAbali. So, he is willing to accept our offerings by all means.
+- *thirumaruvu thAL* – His lotus feet which highlight his wealth. This thiruvadi which is so tender as explained thiruvAimozhi 9.2.10 “*vadiviNai illA malarmagaL maRRai nilamagaL pidikkum melladi*” (the most tender feet of emperumAn which are massaged by the most beautiful srI dhEvi and bhUdhEvi).
+- *maruvu senniyarE* – behold it in one’s head fully. This head is given by him to accept his lotus feet on it.
+- *sevvE aru naragam sErvadhu aridhu* – When *vAman* (One who is so compassionate that he kept his lotus feet even on the heads of nithya samsAris who are fully immersed in worldly pleasures) is present, how can one give up this opportunity and seek out worldly pleasures? Here samsAram (this material realm) itself is identified as *aru naragam* (most difficult hell).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. nammAzhwAr explains the method of worshiping/serving bhagavAn.
+
+*uLLam urai seyal uLLa im mUnRaiyum*  
+*uLLik keduththu iRai uLLil odungE*
+
+Understanding the purpose of mind, speech and body which we have from the beginning and which are readily available to us, give up the attachment towards worldly pleasures and become totally subservient towards the master who is apt for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**आठवाँपासुरम**: नम्माळ्वार भगवान की पूजा करने, और सेवा करने की विधी बतला रहे हैं।  
+
+*उळ्ळम् उरै सेयल् उळ्ळ इम् मून्ऱैयुम्  
+उळ्ळिक् केडुत्तु इऱै उळ्ळिल् ओडुन्गे*
+
+जन्म से ही हमें प्राप्त बुुद्धी वाक्और तन के प्रयोजन को समझ कर साँसारिक सुख के मोहबंधनों से विमुक्त होकर, हमारें लिए उचित यही है कि, स्वामि के प्रति सम्पूर्ण तरह से शरणागत बनें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। ऎप्पडि वणङ्गुवदु ऎऩ्बदै अरुळिच्चॆय्गिऱार्।
+
+*उळ्ळम् उरै सॆयल् उळ्ळ इम् मूऩ्ऱैयुम्*  
+*उळ्ळिक् कॆडुत्तु इऱै उळ्ळिल् ऒडुङ्गे*
+
+मऩस्सुम् वाक्कुम् उडम्बुम् नमक्कु मुदलिलेये इरुप्पदाय्, इरुक्कुम् इम्मूऩ्ऱैयुम्, इवऱ्ऱिऩ् प्रयोजऩत्तै आराय्न्दऱिन्दु, मऱ्ऱ विषयत्तिल् इरुन्दु विलक्कि, ऎम्बॆरुमाऩागिय वगुत्त विषयत्तिल् परदन्द्रऩाय् ऒदुङ्गु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 8:**  
+ऎंटनॆय पासुरदल्लि नम्माऴ्वाररु भगवंतनन्नु आराधिसुव , सेवॆ सल्लिसुव विधानवन्नु हेळिकॊडुत्तारॆ.  
+  
+**उळ्ळम् उरैशॆयल् उळ्ळ इम् मून्‍ऱैयुम्  
+उळ्ळिक्कॆडुत्तु इऱै उळ्ळिल् ऒडुङ्गे॥  **
+  
+मॊदलिनिंदले नम्म जॊतॆयल्लिरुव मत्तु नमगॆ तक्षण लभ्यविरुव मनस्सिन् , मातिन मत्तु ई देहद उद्देशवन्नु अरितुकॊंडु , लौकिक आनंदगळ जॊतॆ इरुव संबंधवन्नु बिट्टु, पूर्तियागि भगवंतन सेवॆ सल्लिसुवुदे नमगॆ सूक्तवाद कॆलसवागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** भगवानुडिनि आराधिंचे/सेविचे विधानान्नि नम्माळ्वार् विवरिस्तुन्नारु.
+
+उळ्ळं उरै शॆयल् उळ्ळ इम्मून् ऱैयुं  
+उळ्ळि कॆडुत्तु इऱै उळ्ळिल् ऒडुंगे
+
+मनकि अति सुलुवुगा लभ्यमैन मन मनस्सु, वाक्कु, शरीरं यॊक्क उद्देश्यान्नि अर्थं चेसुकोवडं, प्रापंचिक सुखाल पट्ल आसक्तिनि वदिलि, मनकि तगिनवाडैन भगवान् अधीनुडै उंडालि.
+</details>
 </details>
 </details>

@@ -1,10 +1,9 @@
 +++
 title = "+०४ शार्वे"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 तद्-भक्ति-योग-विभवं परिवक्तु-काम
 आरभ्य मध्य इह तं बहुधानुभूय ।
@@ -12,7 +11,7 @@ title = "+०४ शार्वे"
 सु-प्रापतां वदति तस्य तु भक्ति-भाजाम् ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् — अनुष्टुप्
 </details>
@@ -74,5 +73,66 @@ title = "+०४ शार्वे"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the preceding decad, the Āḻvār suffered the pangs of separation from the Lord, akin to those experienced by the Gopīs, even when the Lord was in their midst. Just as the Gopīs were placated by Lord Kṛṣṇa, the Āḻvār was pacified by the Lord and his fears were quelled when the Lord assured him that He would no longer get parted from him. Rid of the fear of prolongation of his bondage, the Āḻvār is now jubilant over the near prospect of his ascent to the Lord’s feet in Heaven. He, therefore, gets busy in giving the finishing touches, appropriate to this grand hymnal of unparalleled sweetness and grandeur. He has begun to realise the fruits of the devotion (Bhakti), preached by him to others, right from I-2 and onwards. It may be recalled that Rāvaṇa turned a deaf ear to Vibhīṣaṇa’s pious entreaty and advice but it only intensified the latter’s devotion which led him on to Rāma’s camp itself. This decad sets out how God is attainable through love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fourth decad, AzhwAr manifests unnecessary doubt of separation from ISvara even while he was together with him; for such AzhwAr, due to his overwhelming love towards emperumAn, emperumAn gave union which is devoid of any separation and brought clarity in AzhwAr’s mind; becoming satisfied, he determined “he will remain easily approachable for those who are devoted to him” and to express his acquiring such bhakthi, AzhwAr highlights the following aspects about emperumAn:
+
+1.  his obedience along with supremacy and enjoyability 2.  he being the lord of SrI mahAlakshmi, which is the root cause for that 3.  his completeness in being enjoyable 4.  his firmness in protecting his devotees 5.  he being easily approachable for those who have no refuge 6.  his great simplicity 7.  he having enjoyable form 8.  his eternally enjoyable protection 9.  he revealing truth in its real form 10. he being the goal for everyone
+
+Meditating upon these aspects, he becomes pleased thinking about the bhakthi he acquired towards such sarvESvaran which remains as the tool for enjoyment and becomes part of the goal.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+\[First section – this decad is explained in context of (sAdhya) bhakthi yOgam \[bhakthi as devotional service\]\]
+
+Previously – while emperumAn did not have any thought of leaving AzhwAr , AzhwAr became worried due to unnecessary doubt about such separation, and became anguished; emperumAn pacified such AzhwAr saying “I will never separate from you”; AzhwAr sustained himself and became pleased.
+
+In the first decad (thiruvAimozhi 1.1) , AzhwAr fully explained about thathvam (true entities, mainly ISvara thathvam); now, that thathvam will remain the goal as well. The nature of that goal and the result of such attainment of the goal, which is kainkaryam were contemplated by AzhwAr in thiruvAimozhi 10.2.8 “*padam udai aravil paLLi payinRavan*” (one who is reclining on hooded serpent mattress) and in thiruvAimozhi 10.2.9 “*kadaiththalai sIykkap peRRAl*” (If we get to sweep his temple entrance) respectively. As that goal was not attained immediately and due to the memory of previous lengthy separation, AzhwAr became anguished; emperumAn considered that incidental sorrow and pacified AzhwAr and AzhwAr became pacified in thiruvAimozhi 10.3 “*vEymaRu thOLiNai*“.
+
+Thus, in the first decad (thiruvAimozhi 1.1), AzhwAr explained everything that is to be known about thathvam; as that ISvara himself is the goal, he explained the means to attain him, i.e. bhakthi yOgam in thiruvAimozhi 1.2 “*vIdumin muRRavum*“; he further explained emperumAn as being easily approachable for such devoted persons, highlighting his saulabhyam (easy approachability) in thiruvAimozhi 1.3 “*paththudai adiyavar*“. In this manner, explaining the way bhakthi \[yOgam\] which was explained in *vIdumin muRRam* and *paththudai adiyavar*, leading to AzhwAr’s goal (emperumAn), recollecting the qualities \[of emperumAn\] which increased such bhakthi, AzhwAr concludes with prapaththi (surrender) which was explained as the means for his own goal in the first decad \[“*aruLinan*” in first pAsuram, where, by emperumAn’s mercy, AzhwAr surrendered unto him\], here. \[We can recollect emperumAnAr explaining *vIdumin muRRavum* in the context of prapaththi in the earlier times and subsequent to writing SrI bhAshyam, he would explain this decad in the context of bhakthi, to hide the confidential matter from others. So, while the bhakthi explained by AzhwAr in *vIdumin muRRavum* and *paththudai adiyavar* is sAdhya bhakthi (bhakthi as devotional service) and not as sAdhana bhakthi (means), it can be understood here that bhakthi generally leads to prapaththi and after prapaththi, one will continue performing bhakthi as service. This is explained in great detail in thiruvAimozhi 1.2\]
+
+Though AzhwAr has both bhakthi and prapaththi, he considers prapaththi as the only means for the attainment of his goal. Is there any indication of prapaththi in the first decad? He said “*aruLinan*” in first pAsuram. Now, AzhwAr’s bhakthi is not the same as bhakthi yOgam which is ordained in vEdhAntham; if we consider it to be bhakthi yOgam, then that will contradict with *apaSudhrAdhikaraNa* nyAyam \[SUdhras (persons of 4th varNam) cannot engage in sAdhana bhakthi\] \[This principle is explained in detail in thiruvAimozhi 1.2\]; can we not attribute bhakthi yOgam to him based on his greatness \[though he is ineligible for the same\]? If we try to do that, it will contradict his own words. His words are along the lines \[the concept of prapaththi\] as said in “*aruLinan*” \[he granted mercifully\]. As said in ALavandhAr’s Athma sidhdhi “*ubhaya parikarmitha svAnthasya aikAnthikAthyanthika bhakthiyOgaika labhya:*” (bhagavAn is attainable through bhakthi yOgam which is acquired by the heart which was purified by karma and gyAna yOgam), bhakthi is acquired by the one whose heart is purified by karma and gyAna; for AzhwAr, in the place of such gyAna and karma, bhagavAn’s mercy is present and he further acquired parabhakthi \[full knowledge\] etc \[paragyAnam (visualisation) and paramabhakthi (final stage before reaching bhagavAn)\]. Further, bhAshyakArar (emperumAnAr) who followed AzhwAr’s footsteps and aimed for AzhwAr’s goal, performed prapaththi and subsequently prayed for bhakthi etc \[in SaraNAgathi gadhyam\]. Though bhagavAn is the means, if the AthmA has ruchi (taste), that will lead to the attainment of the goal; otherwise, this would not be considered as purushArtham (goal desired by the AthmA); bhagavAn will be the prApaka (means) only for the one who has clearly determined the goal and has unflinching desire for the goal; this is why, AzhwAr’s bhakthi and prapaththi are indeterminable. Thus, AzhwAr explains how the bhakthi which was instructed by him in *vIdumin muRRavum* and *paththudai adiyavar* for others, has become the means for the goal, and concludes here by saying how it led to the attainment of the goal. When asked “Can it not be said to have led to the attainment only after the actual attainment \[that is reaching paramapadham\]?” for now, it is sufficient to be able to visualise that vision; this is similar to how an upAsaka (bhakthi yOga practioner) will enjoy bhagavAn with his qualities here itself as bhagavAn’s qualities are to be enjoyed ultimately. Hence, even during the pursuit stage, there is nothing wrong in meditating upon the enjoyability of the qualities. But “didn’t AzhwAr meditate upon the attainment all along?” Previously, he enjoyed different qualities in different decads; there is a practice of summarising what was highlighted in the beginning; that summarisation is happening here.
+
+\[Based on piLLAn’s explanation\]
+
+Alternatively – piLLAn once explained it as follows. parAnguSa nAyaki said “Don’t go to tend the cows”; he responded “OK; I am not going”; “He is not easy to attain; is it not confirmed that he can only be attained by bhakthi?”
+
+\[Based on ALavandhAr’s explanation – this decad is explained in context of prapaththi\]
+
+Further, in the first decad, he explained the goal; for that goal, in vEdhAntham, two aspects viz bhakthi and prapaththi are ordained as means; among those two, the bhakthi \[yOgam\] explained there can only be pursued by thraivarNika (brAmaNa, kshathriya and vaiSya); prapaththi, is sarvAdhikAram (can be pursued by all). In these, prapaththi, which is sarvAdhikAram and accepted as the means by him was mercifully explained in *vIdumin muRRavum*.  bhakthi which can be pursued by thraivarNikas was mercifully explained in *paththudai adiyavar*. Thus, AzhwAr explains how bhakthi and prapaththi which were explained in the two decads are leading to the goal in this decad *sArvE thavaneRi* and the next decad *kaNNan kazhaliNai* respectively. Among these, in this decad, AzhwAr mercifully explaining how prapaththi leads to the goal is explained. In “*sArvE thavaneRikkuth thAmOdharan thaLgaL*“, the word “thavam” (thapas) indicates prapaththi. prapaththi is explained as the greatest thapas in thaiththirIya upanishath “*thasmAn nyAsam EshAm thapasAm athirikthamAhu:*” (Hence, among the penances, surrender is the greatest). The principle explained in SrI bhagavath gIthA 18.66 “*sarva dharmAn parithyajya mAmEkam SaraNam vraja* I *aham thvA sarva pApebhyO mOkshayishyAmi mA Sucha:* II” (leave aside all the righteous paths (as means of attaining mOksham) with their traces and hold on only to me as the means; I will liberate you from all your sins. Do not grieve) is mercifully explained by AzhwAr in the 9th pAsuram of this decad “*paNdE paraman paNiththa paNi vagaiyE – kaNdEn – kamala malarp pAdham, kANdalumE viNdE ozhindha vinaiyAyina ellAm*” (I have seen bhagavAn’s lotus like divine feet through his confidential instructions given and my puNya and pApa fully went away from me) and 2nd pAsuram “*irumai vinai kadindhu ingu ennai ALginRAn*” (eliminating my puNya and pApa, he accepts my service everyday in this world itself).
+
+thirumAlai ANdAn would explain as heard from ALavandhAr that *vIdumin muRRavum* is explaining prapaththi. udaiyavar too would mercifully explain the same way. But after mercifully composing SrI bhAshyam, he thought “we cannot reveal the confidential means \[prapaththi\]” and mercifully explained *vIdumin muRRavum* in the context of \[sAdhya\] bhakthi \[bhakthi as devotional service\].
+
+Thus, the nature of the goal which is explained in the first decad (thiruvAimozhi 1.1) and the resulting kainkaryam after reaching the goal, was mercifully explained in thiruvAimozhi 10.2.8 “*padam udai aravil paLLi payinRavan*” (one who is reclining on hooded serpent mattress) and in thiruvAimozhi 10.2.9 “*kadaiththalai sIykkap peRRAl*” (If we get to sweep his temple entrance); AzhwAr removed the weeds in such kainkaryam by saying in thiruvAimozhi 10.3.9 “*idar kedundhORum nAngaL* *viyakka inbuRudhum”* (If your sorrows are eliminated, we will be abundantly joyful) indicating the meaning of “*nama:*” in the second part of dhvaya mahA manthram, concluded the meanings of first decad in *kedumidar* and *vEymaRu thOLiNai;* and in *sArvE thava neRi* (this decad) and *kaNNan kazhal iNai* (next decad) AzhwAr is mercifully explaining the principle of bhakthi and prapaththi culminating into the goal, which was explained in *vIdumin muRRavum* and *paththudai adiyavar* – this is explained by thirumAlai ANdAn as mercifully explained by ALavandhAr.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ ऒळिमणिवण्णनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५३ - ०८</summary>
 
 ऒळिमणि वण्णऩ् ऎऩ्को।  
@@ -40,7 +39,7 @@ and the world praises you:
 रक्षणॆयल्लिये आशिसुत्ता ऎल्ला लोकगळन्नू सृष्टिसि, अवुगळु स्तुतिसुवन्तॆ इरुवॆ. मधुवन्नू हूवन्नू उळ्ळ तुलसिय हारवन्नु धरिसिरुववनू नम्म स्वामियू, अत्याकर्षकनू अत्याश्चर्यकारियू आदवनन्ने प्रकाशपूर्णवाद रत्नद बण्णदवनु ऎन्नले, साटियिल्लावनु ऎन्दु स्तुतिसलु निन्तिरुव तम्पाद बालचन्द्रनन्नु जडॆयल्लि धरिसिरुववनु ऎन्नले, नाल्मुखनाद देवरु ऎन्नले? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रक्षा-प्रीति-युतं समस्त-भुवनं सृष्ट्वा स्थितं [[तंस्तुतं|संस्तुतं]]
 कृष्णं स्यन्दि-मधु-प्रफुल्ल-तुलसी-युक्तं पतिं मे ऽद्भुतम् ।
@@ -50,7 +49,10 @@ and the world praises you:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-लोकानामपि रक्षणाच्च मुदितं सृष्टैश्च तैस्संस्तुतं कृष्णं मे प्रभुमेव मायिनमिमं दिव्यं हरिं स्रग्विणम् । किं वाऽहं मणिवर्णमुज्ज्वलमहो वच्मि स्वयं स्तव्यमे- वाहोस्विज्जटिनं हिमांशुशिरसं ! किं वा विरिञ्चं ब्रुवे ||
+लोकानाम् अपि रक्षणाच् च मुदितं [[सृष्टिस्संस्तुतं|सृष्टैश् च तैस् संस्तुतं]]  
+कृष्णं मे प्रभुम् एव मायिनम् इमं दिव्यं हरिं [[प्रणम्|स्रग्विणम्]] ।  
+किं वाऽहं [[मणिवर्णमुलमहो!|मणि-वर्णम् उज्ज्वलम् अहो !]] [[वच्चि|वच्मि]] स्वयं स्तव्यम् ए-  
+[[नाहोस्विज्जनं|वाहोस्वित् जटिनं]] हिमांशु-शिरसं ? किं वा [[विरिञ्चु|विरिञ्चं]] ब्रुवे ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,10 +196,104 @@ The cool crescent Moon on matted locks and stands revered
 </details>
 </details>
 
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+**[[प्रति|प्र॥]]** अळि - रक्षणोपकार-निमित्तवागि, मक्रिन्नु - सन्तुष्टनागि, उलकमॆल्ला - सकल-लोकगळन्नू, पडॆत्तु - सृष्टि माडि, अवै - अवुगळु, एत्त - (तन्नन्नु) स्तोत्र माडुवुदक्कागि, निन्न - निन्तिरुव, कळि मल‌ - [[मधुसन्नियागियू|मधु-स्यन्दियागियू]] [[एकसित|विकसित]]-पुष्प-युक्तवागियू इरुव, तुळर्व - तुळसी-मालॆयन्नु धरिसिरुव, ऎर्मा - नन्न स्वामियाद, माय नै - नवनीत-चौराद्याश्चर्य-चेष्टितवुळ्ळ, कण्णन्य - श्री-कृष्णनन्नु, मणि - माणिक्यदन्तॆ, ऒळि - कान्तियुळ्ळ, वण्णनन्नो – बण्णवुळ्ळवनॆन्दु हेळलो; ऒरुवननु - [[आद्वितीयनॆन्दु|अद्वितीयनॆन्दु]] एनिन - आश्रितर् स्तोत्र माडुवन्तॆ निन्तिरुव, नळिर्‌मदि - शीतळ-[[चन्न|चन्द्र]]-कळा-धारियाद, शडॆयनॆन्नॊ - जटाधारियाद रुद्रनु ऎन्नलो, [[नान्मुकक्कडवुळ्|नान्मुकक्कडवुळ्]] ऎन्नॊ - [[चतुरुखनाद|चतुर्मुखनाद]] ब्रह्म-देवनु ऎन्नलो ? (एनॆन्दु वर्णिसलि ?)
+
+[[P274]]
+
+**ता॥** (लोक-प्रधानराद ब्रह्म-रुद्रादिगळू अवन विभूति-रूपरॆन्दु हेळुत्तारॆ.) सकल-लोकगळ सृष्टियं माडि अवुगळिन्द स्तव्यनागि निन्तिरुव दिव्य-तुळसी-मालाधरनाद नन्न स्वामियाद (माया-मयनाद) श्री-कृष्णनन्नु नानु एनॆन्दु वर्णिसलि ? दिव्य-माणिक्य-वर्णनॆन्नलो, आश्रितरिन्द अद्वितीयनॆन्दु स्तोत्रमाडल्पडुव चन्द्र-कळा-धरनाद जटाधर (रुद्रनॆन्नलो), चतुर्मुखनाद ब्रह्म-देवनॆन्नलो ? (इवरिगू [[आप्तरात्मनु|अन्तरात्मनु]] अवने ऎन्दु भाववु.)
+</details>
+
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 \(i\) The Āḻvār points out here that Śiva, sporting the cool, crescent Moon on his matted locks, mistakenly revered by some as the Supreme and Brahmā, the four-headed Demi-urge, also form part of Lord Viṣṇu’s possessions.
 
 \(ii\) ‘*Liege-Lord*’: Viṣṇu, who put the Āḻvār on the right track and thereby made him solely worship Him, without straying into the domain of worship of the lesser deities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eighth pAsuram – AzhwAr speaks about emperumAn having primary personalities such as brahmA, rudhra etc, as his wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aLi – for the favour of protecting  
+magizhndhu – having joy  
+ulagam ellAm – all the worlds  
+padaiththu – created
+
+(out of gratefulness)  
+avai – those \[worlds\]  
+Eththa – praise  
+ninRa – standing (feeling accomplished)  
+kaLi – with flowing honey  
+malar – blossomed flower  
+thuLavan – due to the beauty of the thuLasi garland  
+emmAn – one who completely won over me  
+mAyanai – one who carried out amazing activities such as stealing butter etc  
+kaNNanai – krishNa
+
+as said in thiruvAimozhi 1.7.1 “*Ayar kozhundhAy avarAl pudaiyuNNum mAyappirAnai en mANikkach chOdhiyai*” (my amazing ruby like radiant lord who was born in the cowherd clan and was beaten by them),  
+maNi – like a ruby (which is polished well)  
+oLi – best due to its radiance  
+vaNNan – having complexion
+
+as said in yajur vEdham “*Eka Eva rudhra:*” (he is the only supreme) by his dependents,  
+oruvan enRu – that he is the one  
+Eththa – being praised  
+ninRa – one who is standing  
+thaLir – cool  
+madhi – due to having crescent moon  
+sadaiyan – due to having matted hair, rudhra who is engaged in enjoyment (having cool crescent moon) as well as penance (having matted hair)  
+nAnmugan – four headed brahmA (who is worshipped by all dhEvathAs)  
+enkO – Should I call him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What should I call krishNa who completely won over me by his beauty of wearing blossomed thuLasi flower garland that has flowing honey, who carried out amazing activities such as stealing butter etc and who is standing (feeling accomplished) being joyfully praised by all worlds which he created to do the favour of protecting them? As said in thiruvAimozhi 1.7.1 “*Ayar kozhundhAy avarAl pudaiyuNNum mAyappirAnai en mANikkach chOdhiyai*” (my amazing ruby like radiant lord who was born in the cowherd clan and was beaten by them), should I call him as the one who is having the complexion like the ruby (which is polished well) which is the best due to its radiance? Should I call him as rudhra who is standing being praised as the one (as said in yajur vEdham “*Eka Eva rudhra:*” (he is the only supreme) by his dependents), who is engaged in in enjoyment due to having cool crescent moon as well as in penance due to having matted hair? Should I call him as four headed brahmA (who is worshipped by all dhEvathAs)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oLi maNi vaNNan enkO* – AzhwAr is recollecting the beauty of emperumAn which he described in previous pAsuram.
+- *oruvan* … – Should I call him as rudhra who is considered as the primordial lord by ignorant people, who is having cool crescent moon \[on his head\] and matted hair?
+- *naLir madhich chadaiyan enkO …* – Should I call him as the one who is having the best knowledge? \[Double meaning – Here, madhi is explained as knowledge (thalaiyAna madhi – best knowledge); thalaiyAna madhi also means crescent moon on his head\]. If ignorance of his followers were removed, he would have nothing great.  Should I call him as brahmA who is the father of such rudhra?
+- *aLi magizhndhu* – He created the worlds only to protect them and in turn they praise him. He stood satisfied after the purpose of his creation got fulfilled.
+- *kaLi malar* … – kaLi – honey; malar – flower. emperumAn who is wearing a thuLasi garland which has both honey and flowers, and capturing me fully by manifesting that beautiful garland, being easily approachable by me and having amazing qualities and activities.
+</details>
 </details>
 </details>

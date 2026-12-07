@@ -1,7 +1,6 @@
 +++
 title = "१० वगैयाल्मनमॊन्रि मादवनैनाळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२५ - १०</summary>
 
 वगैयाल्मनमॊन्रि मादवनैनाळुम्  
@@ -37,7 +36,7 @@ the only thing they can hold on to.
 ब्रह्ममॊदलाद ऎल्लदेवतॆगळू तम्ममनवन्नु स्वामियल्ले नॆलॆगॊळिसि, ऒन्दॊन्दु दिक्कि नल्लू उळ्ळ पुण्यक्षेत्रगळिगू उत्सवक्कॆ होगुवन्तॆ होगि, अल्लि स्वामियन्नु शास्त्रगळल्लि हेळिद प्रकारवागि धूप दीप हॊसपुष्पगळिन्दलू तीर्थगळिन्दलू पूजिसि, तम्म कार्यगळिगागि प्रति दिनवू सेविसुवरु. तन्न सौशील्य सौहार्द औदार्य मुन्ताद कल्याणगुणगळिन्द अवरुगळु हीगॆ माडिदपूजॆयन्नु स्वीकरिसुवनु. आदरॆ बेराव उद्देशदिन्दलू अल्लदॆ अवन सेवॆ ऒन्दन्ने आसॆपट्टु अदक्कागिये अवन पादगळल्लि शरणागति माडिद अवन भक्तरिगू अवनु सुलभने अल्लवे? आद्दरिन्द अवरिगॆ स्वामिय चरणगळे ऒन्दु श्रेष्ठवाद हागू प्रयासविल्लद आश्रयम. इदरल्लि सन्देहवे इल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा तद्-एक-विषयं विधिनात्म-चित्तं
 नित्यं जलैर् नव-सुमैर् अपि धूप-दीपैः ।
@@ -159,5 +158,75 @@ Choice flowers, water, lamp and burn incense fine.
 \(i\) The Āḻvār concludes this decad by empahsising that the Lord is the one and only Giver, the sole Means for all votaries, irrespective of whether they seek Him out for personal ends or employ other means to attain Him or submit themselves to His loving grace.
 
 \(ii\) Mādhava holds on His winsome chest His coveted Bride, the Divine Mother, the great intercessor between Man and God. Although the ‘Carama Śloka’ (Bhagavad Gītā XVIII.66) does not contain any direct reference to the Lord’s conjunction with Mahā Lakṣmī, the Divine Mother, the Āḻvār would appear to have understood the word ‘Ahaṃ’, occurring in the second half of the Śloka, to refer to the Lord, in conjunction with Mahā Lakṣmī. Actually, of the three esoteric texts, ‘Tirumantra ‘Dvaya’ and ‘Carama Śloka’, the middle one alone contains a specific reference to this holy combination of the Lord and Mahālakṣmī. It should, however, be noted that ‘Carama Śloka’ is only an elaboration of ‘Dvaya’, which again elaborates ‘Tirumantra’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr concludes with bhakthi yOgam which is spoken about here, saying “The divine feet of sarvESvaran, who is the refuge for prayOjanAntharaparas (those who see other benefits) also and who fulfills their desires, are the good refuge for bhakthimAns (followers of bhakthi yOgam) and prapannas (those who performed prapaththi) as well”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vagaiyAl – by ways explained in SAsthram  
+manam – heart  
+onRi – being focussed  
+mAdhavanai – emperumAn, who is Sriya:pathi (consort of SrI mahAlakshmi) for the fulfilment of their goal  
+nALum – everyday  
+pudhu – distinguished  
+pugaiyAl viLakkAl malarAl neerAl – smoke (incense), lamp, flower and water  
+dhisaidhORu – in every direction  
+amarargaL – dhEvas starting with brahmA  
+senRu – go  
+iRainja – to pray and surrender  
+ninRa – stood  
+thagaiyAn – one who is having the nature  
+saraNam – divine feet  
+thamargatku – for the distinguished devotees who are ananyaprayOjanas (those who don’t seek any other benefit)  
+Or – being distinguished goal  
+paRRu – will be the good refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvas starting with brahmA, being focussed in their hearts by ways explained in SAsthram on emperumAn, who is Sriya:pathi for the fulfillment of their goal, everyday, go in every direction with distinguished smoke (incense), lamp, flower and water**;** the divine feet of such emperumAn who is standing to be prayed and surrendered by brahmA et al, are the distinguished goal and good refuge for the distinguished devotees who are ananyaprayOjanas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vagaiyAl manam onRi* – Being focussed in the heart by the ways explained in SAsthram.
+- *mAdhavanai* – One need not fear for violating the rules and carelessness; whatever activities one performed to avoid the censure by people, one will not reap the results. The one (SrI mahAlakshmi) who would say “Should you abandon him for not following the rules properly and not being careful?” is with emperumAn. With this, the relationship with lakshmi is explained in that \[gIthA charama\] SlOkam \[This pAsuram is further explaining charama SlOkam\]. The attributes which are part of one’s nature can either be explicitly mentioned or skipped; this is why in dhvayam it is explicitly highlighted and in thirumanthram it is implicitly understood. It is said in dhramida bhAshyam “*anthargatha guNANAm Eva dhEvathAm bhajathE*” (only worshipping the lord who has qualities which are hidden in his svarUpam (true nature)); as it is said that in such svarUpam of bhagavAn itself, his qualities such as apahathapApmathva (being untouched by sins) etc are present.
+- *nALum …* – Without any time restriction. Not having any restriction in the materials used for the worship also, carrying the materials which they have, brahmA et al come and surrender just as devotees will arrive for periya thirunAL (brahmOthsavam, adhyayana uthsavam etc in SrIrangam) from all directions; such emperumAn’s divine feet; for those who surrendered to his divine feet, there is no need for seeking any other refuge. For ananyaprayOjana bhakthi yOga nishtas (who perform bhakthi without any expectation), he will be the grantor of results and means; for prapannas (who surrendered to him only), he will be the direct means.
+</details>
 </details>
 </details>

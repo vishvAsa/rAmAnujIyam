@@ -1,7 +1,6 @@
 +++
 title = "०२ अवने अगल्ञालम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९६ - ०२</summary>
 
 अवने अगल्ञालम् पडैत्तिडन्दान्  
@@ -14,7 +13,7 @@ title = "०२ अवने अगल्ञालम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स एव विपुल-भूमिं सृष्ट्वोद्धृतवान् स एव तां भुक्त्वोद्गीर्णवान् मितवान्। स एव स च स च स च स एवान्यत् सर्वं ज्ञातवन्तो वयम् ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ We know this.
 “नारयणने ई विशालवाद भूमियन्नु सृष्टिसि, अदु प्रळय जलदल्लि मुळुगिरुवाग अदन्नु ताने वराहनागिमेलॆत्ति, हॊरतन्दअवने मत्तॊन्दु प्रळय कालदल्लि तानेसृष्टिसिद लोकगळन्नू तन्न हॊट्टॆयल्लिट्टुकॊण्डु रक्षिसिद मत्तॆ अवने अमगळन्नु हॊरतॆगॆदु सृष्टिसिद ऒन्दुकालदल्लि अवने आ भूमियन्नु अळॆदु महाबलियिन्द अदन्नु पडॆदु इन्द्रनिगॆ मरळिसिद. आद्दरिन्द अवने ऎल्लर अन्तरात्मनादवनु ब्रह्मावू, रुद्रनू, इन्द्रनू. ऎल्ला लोकगळल्लिरुव सकलवस्तुगळूअवने, आद्दरिन्द अवने सर्वेश्वरनु ऎन्दु अरितॆनु” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सृष्ट्वा स एव विततं जगद् उद्दधार
 भुक्त्वा स एव तद् अमात् पुनर् उद्गिरंश् च ।
@@ -87,13 +86,13 @@ And all other things and beings, He is besides;
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 पूर्व-प्रस्तुतस्य नारायण-शब्दस्यार्थम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 स एव विपुल-भूमिं सृष्ट्वोद्धृतवान् — विस्तृतां भूमिम् उत्पाद्य, प्रलयाक्रान्तां भूमिं महा-वराह-रूपी भूत्वोद्धृतवान् स एव। अनेनावधारणेन — सृष्ट्यादिषु सहकारि-नैरपेक्ष्यम् उच्यते। स एवेत्यादि — प्रलयो यथा नाक्रामेत् तथा भूमिम् आदायोदरे निधाय, बहिर्लोक-[[प्रकाश मुद्गीर्य|प्रकाशम् उद्गीर्य]], महाबलिना ऽपहृतायाम्, [[सीमाचंक्रमणं|सीमा-चङ्क्रमणं]] कृत्वा पुनर्निवर्तितवान् स एव। अनेनावधारणेन — आपत्सखत्वादि-रक्षकत्वादिषु च सहकारि-नैरपेक्ष्यम् उच्यते। स एवेत्यादि — ब्रह्म-रुद्रेन्द्रादीनां स्वरूप-स्थिति-प्रवृत्तयश् च तदधीनाः। "स ब्रह्मा स शिवः सेन्द्रः"[^3_2_1] इति प्रसिद्धिम् अभिप्रैत्याह। "स, स स" इत्य् एव वदति। स एवान्यत् सर्वम् — "सो ऽक्षरः परमः स्वराट्"[^3_2_2] इत्य् उक्त-प्रकारेण, प्रधानाः अप्रधानाश् चाविशेषेण, सकल-चेतनाचेतनानि च तदधीनान्येव। ज्ञातवन्तो वयम् — ब्रह्मादयः "ईश्वरो ऽहम्" इति तिष्ठन्ति, तान् आश्रयन्ति केचन, एवं हि लोके स्थितिः। एवं सति त्वं "स एव" इति वदसि किम् अवलम्ब्य? इति चेत्, अज्ञान-निवृत्ति-मत्यानन्दस्य प्राप्तत्वाद् अहं जानामि। ततः, एवं द्वाभ्यां गाथाभ्याम् — श्री-मन्त्रं, तदर्थं चानुसंहितवान्॥ २ ॥
 
@@ -103,7 +102,7 @@ And all other things and beings, He is besides;
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में पूर्व प्रस्तुत नारायण शब्द का अर्थ बता रहे हैं ।
 
@@ -159,5 +158,79 @@ And all other things and beings, He is besides;
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Supreme Lord, as the great Ordainer of the Universe, combines in Himself all the three causes of creation, the material, the operative and the instrumental. He is also ṭhe Universal Saviour Who sustained the Universe inside His stomach, during the deluge, rescued it from the oceanic depths after encountering the formidable Hiraṇyākṣa, the golden-eyed demon and so on. The lands expropriated by the powerful Mahābali were reclaimed by the Lord by spanning all the worlds, in just three strides, and restored to the Devās. The Lord is the Internal Controller of one and all, without distinction of high and low; the original text of the song runs as “He is he, he and he....”, in the Vedic pattern of ‘*Sa* Brahmās *sa* Śivas *sa* Indras sokṣaraḥ Paramaśvarāṭ....” (Puruṣa Sūkta). The pronoun ‘He’, occurring seven times, in the original text of this song, is indicated by ‘Saḥ’ (He) occuring in the above vedic text. The exalted Brahmā, Śiva, Indra and other Celestials as well as the ordinary denizens elsewhere are all dominated by the Lord, as their Internal Controller, a fact revealed to the Āḻvār by the Lord Himself, vide I-1-1.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr mercifully explains the meaning of the word nArAyaNa.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agal – expansive  
+gyAlam – universe  
+padaiththu – one who created  
+idandhAn – entered and rescued it when there was the danger of deluge  
+avanE – he who does not expect any help;  
+avanE ahdhu – he himself, the earth  
+uNdu – protecting by placing in his stomach  
+umizhndhAn – spat out after the deluge  
+aLandhAn – one who measured so that others don’t claim ownership  
+avanum avanum avanum – those who are capable of srushti (creation), samhAra (annihilation) and rakshaNa (protection)
+
+(as popularly said in vEdhAntham \[nArAyaNa sUktham\] “*sa brahmA sa Sivas sEndhra*“, brahmA, rudhra et al as his prakAra (form))  
+avanE – only he  
+maRRu – all other bound entities  
+ellAmum – all chEthanas (sentient beings) and achEthanas (insentient objects)  
+avanE – to be only him  
+aRindhanam – we knew (with the help of the knowledge given by him).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+He is the one who created the expansive universe; he who does not expect any help is the one who entered and rescued it when there was the danger of deluge;  he himself protected the great earth by placing it in his stomach; he spat it out after the deluge; he is the one who measured so that others don’t claim ownership; he is the one who is capable of srushti, samhAra and rakshaNa; he is all other bound entities; we knew him to be all chEthanas and achEthanas;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanE agal gyAlam padaiththu idandhAn* – He is the one who created the expansive earth and as mahAvarAha (the great boar) rescued the earth which was consumed by deluge. By the avadhAraNam (exclusivity in *avan**E***), his sahakAri nairapEkshyam (not seeking any help) in activities such as creation etc, is explained.
+- *avanE …* – Picking up the earth and placing it in his stomach to save it from the deluge, spitting it out to let it see outside, and when it was stolen by mahAbali, walking over the boundary and reclaiming it – all of this done by emperumAn himself. By the avadhAraNam (exclusivity in *avan**E***), his sahakAri nairapEkshyam  in qualities such as Apathsakathvam (helping in dangerous times), rakshakathvam (protection) etc, is explained.
+- *avanE …* – The svarUpa (nature), sthithi (existence) and pravruththi (actions) of brahmA, rudhra, indhra et al are all at his disposal. AzhwAr is saying as per the well known phrase in nArAyaNa sUktham “*sa brahmA sa Sivas sEndhra*” (he is brahmA, he is rudhra, he is indhra). AzhwAr is saying “sa: sa: sa:” \[*avanum avanum avanum*\].
+- *avanE maRRu ellAmum* – As said in nArAyaNa sUktham “*sOkshara: parama svarAt*” (he is the great, immutable liberated soul), irrespective of the predominant ones or the others, all chEthana and achEthana entities are at his disposal.
+- *aRindhanamE* – When asked “While brahmA et al consider themselves as lords as said in SrI bhagavath gIthA 16-14 ‘*ISvarOham’* (I am the controller) and their followers too consider them to be lords, why are you saying ‘*avanE*‘ (bhagavAn only)?” AzhwAr says “Since I was divinely blessed with knowledge and devotion by bhagavAn himself, I am able to say this”.
+
+Thus, with these two pAsurams, AzhwAr considered \[and explained\] the thirumanthram and its meanings.
+</details>
 </details>
 </details>

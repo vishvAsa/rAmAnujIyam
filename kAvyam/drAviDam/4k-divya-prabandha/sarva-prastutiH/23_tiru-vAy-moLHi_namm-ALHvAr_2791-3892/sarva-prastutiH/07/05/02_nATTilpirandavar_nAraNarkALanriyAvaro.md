@@ -1,7 +1,6 @@
 +++
 title = "०२ नाट्टिल्पिरन्दवर् नारणर्काळन्रियावरो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९८ - ०२</summary>
 
 नाट्टिल्पिरन्दवर् नारणर्काळन्रियावरो?  
@@ -14,7 +13,7 @@ title = "०२ नाट्टिल्पिरन्दवर् नारण
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[लोक उत्पन्ना|लोके उत्पन्नाः]] [[नारायणं दासा|नारायण-दासाः]] विना भवेयुः किम्, लोके जनित्वा अननुभाव्यम् अनुभूय मनुष्याणाम् अर्थे । लोकं [[बाधमानाचाक्षसान्|बाधमानान् राक्षसान्]] विचित्य संहृत्य, लोकं रक्षित्वोज्जीव्यागच्छद् इति श्रुत्वापि ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ after hearing of his heroic deeds?
 रिगॆ दासरागुवरो? श्रीमन्नारायणनु रामावतारवन्नॆत्तिद्दे आश्रितरन्नु रक्षिसुमदक्कागि हागू दुष्टरन्नु शिक्षि सुमदक्कागि. हागॆ अवनु अवतरिसिद्दु अयोध्यॆयॆम्ब सुन्दर, सुसज्जितवाद ऒन्दु नगरिय अरमनॆयल्लि. सामान्यरन्तॆ, गर्भवासादि दुःखगळन्नु अनुभविसिये भगवन्त धरॆगॆबन्द. हदि नारनॆय वर्षदल्लिये विश्वामित्ररहिन्दॆ काडिगॆनॆडॆद. मुन्दॆ, कॆलमवर्षगळु मात्र अयोध्यॆय ल्लिद्दु, मत्तॆ काडिगॆ नॆडॆद. अल्लि पट्ट कष्टगळु ऒन्दे, ऎरडे? गॆड्डॆगॆणसुगळन्नु तिन्नुत्ता बरिय नॆलद मेलॆमलगि, वनवासदुद्दक्कू, राक्षसरिन्द पीडिसल्पट्टु अवरॊडनॆकादाडि, वधिसुत्ता, कॊनॆगॆ पत्नि सीतॆयन्नु कळॆदुकॊण्डु दुःखपट्ट. रावणवन्नु हुडुकिकॊण्डु समुद्रतीरदवरॆगू होगि, समु द्रक्कॆ सेतुवॆयन्नुकट्टि लङ्कॆय राजनाद रावणनन्नु अवनअनुचररॊन्दिगॆ वधिसि, सीतॆयन्नु मरळिपडॆद. मुन्दॆ वृथापवादक्कॆ हॆदरि, सीतॆयन्नु मत्तॆ तॊरॆद अवतारदुदक्कू बरी कष्टव न्ने अनुभविसिद रामचन्द्र. कॊनॆगॆ अवतार समाप्ति माडुवकालदल्लि तन्नन्नु अत्यन्त प्रीतिसिद अयोध्यॆय जन रॊन्दिगॆ, हुल्लु मुन्ताद यःश्चित् वस्तुगळन्नु इरुवॆ मुन्ताद सण्ण प्राणिगळन्नू तन्नॊन्दिगे सान्तानिक ऎम्ब लोकक्कॆ करॆदॊय्द. इदल्लवे अवन करुणिगॆ साक्षि? “यारिन्दलादरू एनन्नदरू कलियबेकन्नुववरु श्रीरामन सहनॆयन्नू, सौलभ्य. सौशी ल्यगळु मुन्ताद सद्गुणगळन्नू नोडि तिळिदु कलियबेकल्लदे बेरारिन्द कलियलु साध्य?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लोके किं जनिता भवन्ति परतो नारायणात् किङ्कराः ?
 लोके ऽत्राप्य् अवतीर्य मानुष-कृते [[सोढ्ढा|सोढ्वा]] दशां दुस्सहाम् ।
@@ -86,13 +85,13 @@ Restoring peace and piety in the land and went back to the Celestium?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "उपरि वक्ष्यमाणान् गुणान् प्रकृत्य पूर्वगाथायाम् उक्तो गुणो गुण-हानिर् इति वक्तुं योग्यस् तथाविध-गुणाधिक्यम् उपरितन गाथा वदन्तीत्य् अवदत् ।"
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P66]]
 उदीर्णस्य रावणस्य = भयावहः क्षुद्रः स्वयम् एव वर-बलेन नाशयितव्यो ववृधे । वधार्थिभिः = स्वैर् अनुभूतया बाधया मनसो ऽनभिमतम् अपि (नाच्याति॰ मो॰ ११८६, ४)[^66_1] विज्ञापयितवन्तः । 'एकस्य नाशे आपादिते [[कनेको|अनेको]] लोको जीवेच् चेद् अयुक्तं किम्' इत्य् अनाशयत् । अर्थितः = स्वस्य ज्योतिषो (नाच्या॰ ति॰ मो॰ १.११.५) गमन-पर्यन्तं मनसि स्थितम् इदम् एव । अर्थितः = उपासितारो न भवन्ति । मानुषे लोके = कृतकाः देवाः, यत्र मनुष्यगन्धेन [[छदिं|छर्दिं]] कृत्वा भूमाव् अवतरणे जुगुप्सिताः सन्तः सार्ध-योजनात् परतः स्थित्वा हविर् आदद्युः; ते ऽपि यदपेक्षया मनुष्याणां स्थाने तादृशं तत्त्वं किलात्रागत्य् अजनि । मनुष्याणां देववद् देवानां देवः किल । जज्ञे आविर्भावमात्रं न भवति; लौकिका दशमासान् गर्भवासम् अनुभवेयुश् चेद् अयम् द्वादशमासान् अन्वभवत्; 'ततश् च द्वादशे मासे[^66_3]' इति, 'जातो ऽहं यत् तवोदराद्' (रा॰ अ॰ ४०.५)[^66_4] इति च । 'विष्णुः सनातनः' । लोके जनित्वेत्यादि - - अकर्मवश्यः स्वयं कर्मवश्यैः सजातीयः संल् लोक आगत्य जनित्वा, तैरनुभूयमानाद्दुः खादधिकं, समुद्रस्य दक्षिणतीरे प्राण उत्तरतीरे देह इति वक्तुं योग्यं जनक-राजकुमारी-विश्लेषम्, श्री-जटायु-निधनम्, एवमादीनि दुःखान्य् अनुभूय; तदुपरि कृतं समीचीनम् अजानतां मनुष्याणामर्थे, निरपराधं लोकं बाधमानान् रावणादीन् कण्टकान्, 'शत्रुहस्तकुन्ताग्र-सदृश-शर्करा यथा बाधेरंस् तथा मृदु-चरणाभ्यां रक्तं स्रवति - अनादरणीयं वनम् आहत्य' (रा॰ आ॰ ६८.३०) 'कथं समचरो [[मद्रामाहो|मद्-रामो ऽहो]]', इत्य् उक्त-प्रकारेण तेषाम् आवास-स्थलेष्व् अन्विष्य गत्वा संहृत्य । लङ्का-द्वारे विजय-श्री-परिवृते तिष्ठति, तदानीं ब्रह्मादयो देवताः आगत्य, 'तद् इदं नः कृतं कार्यं - [[दिवमाक्रमे|दिवम् आक्रम]]' (गी॰ १६.१४) इति - अस्माभिः प्रार्थितं कृत्स्नम् अस्माकं स्वभावम् अनवलोक्य भवानकरोत् इतः परं स्वस्य ज्योतिष्य् आरोहणम्[^66_7] उचितम् इत्य् अवदन्; तदानीं रुद्रः, 'देशः सर्वो ऽपि भवतो विश्लेषेण नष्टप्रायस् तिष्ठति, देशं श्री-मातृः श्री-भ्रातृन् श्री-नगर-स्थ-जनान्, निवृत्त्य गत्वा [[कश्चिन कालांस्तत्र|कञ्चित् कालं तत्र]] स्थित्वार्द्र-हस्तेन परामृश्य रक्षित्वा गच्छतु' इत्यवोचत्, 'समुद्रभूमौ कृपया ऽधिक' (स॰ ४.८.५) इत्य् उक्त-प्रकारेण, एकादश-सहस्र-संवत्सर-पर्यन्तं स्थित्वाऽरक्षद् इत्य् एतद् रक्षण-प्रकार उच्यते-लोकं रक्षित्वेत्य् अनेन । एतद् अभिप्रेत्यैव हि त्रिनयनः - 'षडर्ध-नयनः श्रीमान्' इत्युक्तः; अन्यथा, भिक्षुकस्य '[['श्री- मानि' त्यभिधाने|'श्रीमान्' इत्य् अभिधाने]]' कारणं नास्ति किल । उज्जीव्य - दीर्घ-कालं स्थित्वा [[स्वव्यतिरेकेऽनिर्वा ह्यतामापाद्य|स्व-व्यतिरेके ऽनिर्वाह्यताम् आपाद्य]], [[विहायागत्वा|विहाय अगत्वा]] सहैव नीत्वोज्जीवनं कारितवान् इत्य् एतद् उच्यते । अगच्छद् इति
@@ -110,7 +109,7 @@ Restoring peace and piety in the land and went back to the Celestium?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्व गाथा में वर्णित गुण की अपेक्षया उतरोत्तर गाथाओं से गुणों का वैलक्ष्यण्य प्रतिपादित किया जा रहा है ।
 
@@ -181,5 +180,103 @@ Restoring peace and piety in the land and went back to the Celestium?
 \(ii\) In the text of this song, Rāma is referred to as Nārāyaṇa (Nāraṇaṉ) being an incarnation of the latter. After the overthrow of Rāvaṇa, Brahmā, Rudra and other Celestials assembled in outer space and sang Śrī Rāma’s praise in a chorus, when they said ‘Bhavān Nārāyaṇo Devaḥ’ etc. Brahmā requested Rāma to get back to the Celestium just then, but Rudra referred to by Vālmīki, as “Śaḍartha nayana Śrīmān” pleaded that He should deign to get back to Ayodhyā and restore happiness to His mothers, brothers and the subjects pining for Him and nurture them with His loving grace.
 
 \(iii\) Wasn’t it His condescending love and deep concern for the sorrowing mortals, down below, sunk in deep distress, that made Him come down to this hideous land which is abhorred even by us, mortals bound by Karma, and stay in the mother’s womb for full twelve months, a couple of months more than we do? And what more? No human ever suffered like Him, His separation from Sītā, His beloved Consort, like unto the Soul remaining on one side of the ocean and the body, on the other, loss of jaṭāyu, the vulture King, extremely dear unto Him etc., etc., and yet these very men for whom He underwent all the harrowing hardships are so ungrateful as to criticise and find fault with Him at this distance of time. Even the Devas, who would not deign to step on to this loathsmoe [loathsome?] soil and receive the libations offered to them by we men and over here, only from a distance, had no compunction while requesting the Lord to come down to Earth and slay Rāvaṇa, King of Laṅkā and rout the city. So very selfish, these Devas are.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr highlights SrI rAma’s greater quality in comparison with what was explained in the previous pAsuram. While in the previous pAsuram, AzhwAr explained how SrI rAma captivated everyone in ayOdhyA with his qualities, in this pAsuram, AzhwAr explains how SrI rama did not leave anyone behind while ascending to paramapadham and how he took them there along with him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains how emperumAn protected by remaining in ayOdhyA for eleven thousand years instead of ascending to paramapdham immediately after accomplishing the task cut out for the particular avathAram.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. Some explain the greatness of the qualities explained in the subsequent pAsurams as “Desiring to speak about the qualities \[of emperumAn\] which are explained in the subsequent pAsurams, AzhwAr says that the quality explained in the previous pAsuram is not so great”.
+
+In this pAsuram, AzhwAr says “Is it just that he made the residents of SrI ayOdhyA to be fully sustaining themselves by SrI rAma’s qualities? Did he not eliminate the hurdles of the residents of SrI ayOdhyA and protect them?” \[Implying that his subsequent act/quality of uplifting everyone is greater\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAttil – in the place where his greatness is not understood  
+piRandhu – taking birth (based on the request of the followers, just as those who are bound by karma take birth)
+
+(as said in “*rAjyAth bhramSa:*” etc)  
+padAdhana pattu – going through sufferings which even they (the samsAris) do not undergo  
+manisarkkA – for those ungrateful men who blame him subsequently  
+nAttai – the place where they live  
+naliyum – torment  
+arakkarai – rAkshasas  
+nAdi – seeking them in their own places  
+thadindhittu – killing
+
+(subsequently, as said in “*dhaSavarusha sahasrANi dhaSa varusha SathAniva*“, presenting his qualities, form and activities for eleven thousand years)  
+nAttai – the place  
+aLiththu – protecting  
+uyyachcheydhu – uplifting them to spare them from rebirth  
+nadandhamai – (as said in “*saSarIras sahAnuga:*“, with that form and paraphernalia)  the way he presented himself  
+kEttum – after having heard through SrI rAmAyaNam  
+nAttil – in the abode (where his qualities are observed)  
+piRandhavar – those who are born  
+nAraNaRku – (as said in “*bhavAn nArAyaNa dhEva:*“) to chakravarthi thirumagan (SrI rAma, the divine son of emperor dhaSaratha) who has unconditional relationship
+
+(similar to iLaiya perumAL (lakshmaNa) who said “*paravAnasmi kAkuthstha:*“)  
+AL – to become a servitor  
+anRi – other than  
+AvarO – will they become servitor of anyone else?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+After having heard through SrI rAmAyaNam about emperumAn taking birth in the place where his greatness is not understood, going through sufferings which even they do not undergo, for those ungrateful men who blame him subsequently, seeking the rAkshasas who torment them where they live, in their own places and killing them, protecting the place and uplifting them to spare them from rebirth and the way he presented himself, will those who are born, become the servitor of anyone else other than chakravarthi thirumagan, who has unconditional relationship?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAttil piRandhavar* – Everyone takes birth in some place. Here, the emphasis is on having taken birth in the abode where SrI rAma’s qualities are observed. \[Should he say where perumAL’s qualities are observed?\] But there is no place outside the boundary of perumAL’s kingdom. SrI rAmAyaNam kishkindhA kANdam 18.6 “*ikshvAkUNAm iyam bhUmis saSaila vana kAnanA*” (This earth with mountains, forests are under the reign of ikshvAku dynasty). sIthAp pirAtti too said to rAvaNa in SrI rAmAyaNam sundhara kANdam 21.20 “*vidhithassa hi dharmagya:*” (Have you not heard of perumAL’s qualities?) If only there is a place where his qualities are not observed, that place will be outside his reign. Being born in the kingdom means being born within the boundary of his kingdom and taking shelter under his shoulder.
+- *nAraNaRku AL anRi AvarO* – Implies “Would they not become a servitor of perumAL?” Even brahmA et al praised perumAL in SrI rAmAyaNam yudhdha kANdam 120.13 “*bhavAn nArAyaNO dhEva:*” (You are that lord nArAyaNa). As said in “Would those who lived off a person, serve someone else?”
+- *naraNaRku* – The name “nArAyaNa” implies the following qualities in perumAL – mingling with everyone without any restriction, placing himself for the sake of his followers, accepting arrows on his chest for their sake, eliminating their enemies, being like a mother for the followers, not leaving them on seeing their defects. Due to these qualities, it is apt to call perumAL as “nArAyaNa” \[here the term *perumAL* refers to SrI rAma\].
+- *AL anRi AvarO* – In the previous pAsuram, it was said “kaRparO” (will they learn?), and in this pAsuram it is said “*AL anRi AvarO*” (will they not become servitor?) – this implies that the result of learning, is to become a servitor.
+- *piRandhavar – AL anRi AvarO* – as said in SrI rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (the purpose of your birth is to send you to the forest \[along with SrI rAma\]; saying “would those who have taken birth, lose the purpose of that? For AzhwArs who know the greatness of emperumAn, they will consider total dependence on emperumAn, the apt lord, as the goal; \[for us\] due to having engaged in inapt aspects, it \[total dependence\] looks impractical and makes us wonder “is this the goal?”
+- *nAttil piRandhu* – One who is totally untouched by the samsAra \[bondage\], taking birth in the place which is hated by even those who are bound by karma. \[SrI rAmAyaNam ayOdhyA kANdam 1.7 is explained here\] *sa hi dhEvai: …*
+  - *sa: jagyE hi* – One who is well known from the authentic scriptures that he has no birth due to karma, has taken birth which is beyond the imagination of even those bound by karma. What is the reason for his birth?
+  - *arthitha:* – due to the prayer of the dhEvas; their prayers caused his desire since it is said that he took birth out of his own desire in SrIvishNu purANam 6.5.84 “*ichchA gruhItha*” (he incarnated out of his desire).
+  - *dhEvai:* – He took birth for those who begged him for fulfilling their task and one the task was completed, would say “*ISvarOham*” (I am the lord)! They prayed as in thiruviruththam “*nIL nagar nIL eri vaiththaruLAy*” (mercifully burn down this great lankA).
+  - *udhIrNasya rAvaNasya* – The lowly rAvaNa who caused fear in them; emperumAn himself had to descend and kill rAvaNa who became very powerful due to the boons he acquired.
+  - *vadhArthibhi:* – due to the sufferings they went through, they requested him to do what is not acceptable to his divine heart. He only killed him thinking “if we killed this one person, the whole place will survive”.
+  - *arthitha:* – He felt their prayer until he returned to his divine abode of paramapadham.
+  - *arthitha:* – they did not perform any upAsana, but just prayed.
+  - *mAnushE lOkE* – The dhEvas who were created \[by bhagavAn\], would hate the smell of humans, vomit on looking at them and with great dislike to step on earth, remain one and half yOjanA (about 15 miles) from the ground and accept the offerings given to them in yagyas (rituals); emperumAn in front of whom those dhEvas look like manushyas in front of them, himself descended here. It is said in thiruvAimozhi 8.1.5 “*manisarkkuth thEvar pOla dhEvarkkum dhEvAvO*” (just as dhEvas are for manushyas, you are dhEva for the dhEvas).
+  - *jagyE* – It was not mere AvirbhUtham (manifesting directly); if the worldly people go through ten months in the womb, he spent twelve months in the womb; it is said in Sri rAmAyaNam bAla kANdam 18.10 “*thathaScha dhvAdhaSE mAsE*” (subsequently, on the twelfth month of chaithra, SrI rAma took birth) and SrIvishNu purANam 5.3.14 “*jathOham yaththavOdharAth” (*I was born from your womb).
+  - *vishNus sanAthana:* – the eternal lord, vishNu.
+- *nAttai aLiththu – “nAttil piRandhu … manisarkkA”* – \[A summary up to this point\] emperumAn, who is not bound by karma, took birth in this world along with the souls who are bound, went through sufferings which are even beyond their sufferings such as being separated from the daughter of janakarAja, with his soul on the other side of the ocean \[along with sIthA\] and his mere body remained here, lost jatAyu, etc. Further, for the sake of the ungrateful people, going to the places of demoniac enemies such as rAvaNa et al who harm the harmless people, as said in perumAL thirumozhi 9.5 “*porundhAr kai vEl nudhi pOl paraRpAya melladigaL kurudhi sOra – virumbAdha kAn virumbi*” (desiring the undesirable forest where the sharp stones would tear his tender feet to let the blood flow out from there) and perumAL thirumozhi 9.2 “*evvARu nadandhanai em irAmAvO*” (Oh my dear rAma! how did you walk in the forest?). Subsequently, when he mercifully stood victorious at the entrance of lankA, all the dhEvas starting with brahmA arrived there and said as in SrI rAmAyaNam yudhdha kANdam 117.29 “*thadhidham na: krutham kAryam – prahrushtO dhivamAkrama:*” (purpose of your birth is accomplished – return to your divine abode with joy) – indicating “Your highness have fulfilled our prayers without seeing our lowliness; now, you can return to your splendorous abode”; at that time rudhra said “the whole of SrI ayOdhyA is greatly suffering in separation from you; you should return to SrI ayOdhyA and spend some loving time with your divine mothers, divine brothers and the residents of the sacred abode and protect them”; “*nAttai aLiththu*” implies emperumAn‘s loving reign of his kingdom stretching for eleven thousand years as said in thiruvAimozhi 4.8.5 “*kadal gyAlaththu aLi mikkAn*” (with great compassion towards the world surrounded by ocean). Due to this reason,vAlmikI maharishi called the three-eyed rudhra as in SrI rAmAyaNam yudhdha kANdam 117.3 “*shadardha nayanaSrImAn*” (the three-eyed SrImAn (wealthy person)) \[here the wealth in him was to desire for emperumAn’s presence in this world, beyond the selfish interest of dhEvas\]; otherwise, there is no reason to call a *bhikshuka* (mendicant) as SrImAn.
+- *uyyach cheydhu* – this is talking about how emperumAn cared for them \[the residents of SrI ayOdhyA\] for a long time being together to make them unsustainable in his absence and took them along \[to paramapadham\] instead of leaving them behind, and uplifted everyone.
+- *nadandhamai kEttumE* – AzhwAr is talking about perumAL taking everyone along with him as said in SrI rAmAyaNam uththara kANdam 109.22 “*thiryak yOni gathASchApi sarvE rAmamanuvrathA:*” (all the animals followed SrI rAma), “*vivESa vaishNavam thEjas saSarIrassahAnuka:*” (emperumAn ascended to paramapadham with a spiritual form along with the residents of SrI ayOdhyA). kulaSEkarAzhwAr has mercifully eliminated all doubts about the place where they reached; taking them along to paramapadham as said in perumAL thirumozhi 10.10 “*anRu sarAsarangaLai vaigundhaththERRi*” (lifting all the mobile and stationary entities to SrIvaikuNtam on that day \[when he ascended there\]).
+- *nadandhamai kEttumE* – Even after hearing this travelogue. That is taking along those who are hungry \[for bhagavath vishayam\] and helpless \[in attaining him\]. The companion for the pilgrimage is “*puNdarIkAksha nAma sankIrthanAmrutham*” (the nectarean names of lotus eyed lord). Travelling along saying as in jithanthE sthOthram 1″*jithanthE puNdarIkAksha*” (lotus eyed lord has won us over). It is said in SrI rAmAyaNam sundhara kANdam 35.8 “*rAma: kamalapathrAksha:*” (SrI rAma who has eyes like lotus petals). Would one not become the servitor of nArAyaNa even after hearing how he uplifted everyone as SrI rAma? In the previous pAsuram, AzhwAr said that emperumAn descended and captivated the samsAris (materialistic people) who were engaged in worldly pleasures and who would hear about sarvESvara from anyone \[without proper analysis of the principle/source\], with his beauty and qualities and transformed them to be fully dependent on him; in this pAsuram – was that great? After transforming someone to be totally dependent on him and leaving them behind, is as good as being a cruel murderer; instead of doing that, the quality of taking them along with him and protecting them is such a great quality – says AzhwAr.
+</details>
 </details>
 </details>

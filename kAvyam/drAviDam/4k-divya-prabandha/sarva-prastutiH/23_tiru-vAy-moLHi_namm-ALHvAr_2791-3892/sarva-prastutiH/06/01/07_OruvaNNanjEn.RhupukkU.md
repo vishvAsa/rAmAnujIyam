@@ -1,7 +1,6 @@
 +++
 title = "०७ ऒरुवण्णञ्जॆन्ऱुपुक्कू"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४९ - ०७</summary>
 
 ऒरुवण् णंसॆऩ्ऱु पुक्कॆऩक्कु  
@@ -18,7 +17,7 @@ title = "०७ ऒरुवण्णञ्जॆन्ऱुपुक्कू"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 एक-प्रकारेण गत्वा प्रविश्य [[मर्मकं|ममैकं]] ब्रूहि सुन्दर-शुक,  
 युद्ध-मूल-सुन्दर-पुष्पोद्यान-परिवृते रक्त-परिसरे तिरुवण्वण्डूरि ।  
@@ -44,7 +43,7 @@ Tell him that I love him:”
 ऒन्दु रीतियल्लि होगि प्रवेशिसि, सुन्दरवाद गिळिये, सुन्दरवाद हूविन उपवनगळिन्द सुत्तुवरिदिरुव सॊबगिन बण्णद अक्कपक्कगळुळ्ळ, तिरुवण् वण्डूरिनल्लि नॆलसिरुव, करिय बण्णद, चॆन्दुटिगळ, कॆम्पगॆ सुन्दरवाद कण्णुळ्ळ, कोमलवाद \(कॆम्पनॆय\) कालुगळ\(पादगळ\), युद्धक्कॆ सिद्धवागिरुव सुन्दरवाद चक्रायुधवन्नू शङ्खवन्नू मुन्ताद लक्षणगळन्नुळ्ळ स्वामियन्नु \(ऎन्ननल्लनन्नु\) चॆन्नागि कण्डु, प्रणयकलहदल्लि अगलि सङ्कटपडुव ननगॆ ऒन्दु वर्तमानवन्नु तन्दुकॊडुविरा? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 गत्वा ब्रूहि शुभैकम् एत्य शुक ! मे कञ्चित् प्रकारं श्रयन्
 स्पर्धा-वृद्ध-स-पुष्प-निष्कुट-वृते रक्ताब्धि-तीरे श्रितम् ।
@@ -110,13 +109,13 @@ And the conch ins parable, spotting Him well from these clues.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन शुकान् प्रति तस्य कानिचिच् चिह्नानि उक्त्वैतच्-चिह्न-प्रकारेण दृष्ट्वा मदर्थम् एकां वार्ताम् अभिदधतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 एक-प्रकारेण गत्वा प्रविश्य — अस्य (पेरियति॰ मो॰) द्विधा वदेत् । अत्रासहायम् अननुसन्धाय गत्वा स्थितो ऽतः, अतीव प्रधानस् तिष्ठेत्; उपर्युपरि वेत्राणि पतेयुः, तत् सहमाना गत्वा प्रविशत । अथवा, मार्गे चित्तापहारिणी भोग्यता अस्ति; तत्र विलम्बम् अकृत्वा कथञ्चिद् एक-प्रकारेण गत्वा प्रविश्य । "स तदन्तःपुर-द्वारं समतीत्य" (सं॰ रा॰ २८) — "स्वर्ण-रचित-गृह-द्वारक-पाटान् व्यतीत्य प्रविश्य" (पेरियतिरुमडल) इतिवत् । "सरांसि च सुफुल्लानि नदीश् च विमलोदकाः । निरीक्षमाणाः" (पेरियति॰ मो॰ १०.१०.६) इत्यादि = मार्गम् अपश्यन्तो गता इत्य् उक्तम् । कार्य-वशात् — जग्मुः = कार्य-परवशा अगच्छन् । तथैव भोग्यताया अपरिमितायाः सत्त्वात्, तत्र श्लथ-पादैर् गत्वा प्रवेशो ऽतीव यत्न-साध्यः । मम परिभवाद् भवतां च [[भयाह|भयाद् अहम्]] किम् अहम् [[वर्त|वर्ते]]? "एहि पश्य शरीराणि" (रा॰ आ॰ ६.१६) "निवेदयत मां क्षिप्रम्" (रा॰ यु॰ १७.१५) इत्य् उक्त-प्रकारेण देहं दर्शयति । मां पश्यतां युष्माकम्, भोग्यतायां मनसो ऽवगाहनम्, पर-परिभव-दर्शन-जन्यं भयं च उचितं किम्? अन्येषां कार्यं कुर्वतां तद्-अवलोकनम् उचितं किम्? । एकं ब्रूहि — एकां वार्तां वद । यद्वा ममावसादेन वदामि । द्विवारम् अभिधानम् अधिकं यथा स्यात् तथा खलु स तिष्ठतीति वा । भोग्यतया बद्धः पादयोर् अतिष्ठत् । [[आर्तविषय|आर्त-विषये]] उपस्थिते, भोग्यतायां हृदय-प्रवेशस्य, पुनरुक्ति-सहनस्य च क्षम-विषयो न भवति । ममैकं ब्रूहि — [[मढ्यापारमेकं|मद्व्यापारम् एकं]] वदत । सुन्दर-शुक — [[मोग्ध्यं|मौग्ध्यं]] वाणी आस्ये रक्तिमा शरीरे हरितता एताभिस् तत्-सदृशतया स्थितत्वात् तम् अवलोकयन्त्या स्थातव्यम् । अस्यौचित्ये ऽपि कर-गतैर् युष्माभिर् अपि भ्रष्टा भविष्यामि, एतावद् एव किल । युद्ध-मूल-सुन्दर-पुष्पोद्यान-परिवृते — युद्धम् उत्पादयता सुन्दरेण पुष्पोद्यानेन परिवृते । तत्र मिथुनीभूय वर्तमानानां सर्वेषां नित्य-विप्रतिपत्तिर् वर्तते । एतद् उक्तं भवति — "माम् अनवलोक्य पुष्प-सन्निवेशम् अपश्यः, मया ऽपचेतुम् अभिलषितं पुष्पम् अपाचिनोः, परिष्वङ्गात् पूर्वं तव देहः सुगन्धो ऽभवत्" इति मिथः स्पर्धया भूयत इति । "स्पर्धया पुष्पाणि वर्षति"[^1_7_1_2] इत्य् उक्त-प्रकारेण स्पर्धया पुष्पितानि भवन्तीति । [[रक्तर्पारसरे|रक्त-परिसरे]] तिरुवण्वण्डूरि — [[मूक्ष्मसिकता|सूक्ष्म-सिकता]]-पुलिनेषु पतितैः पुष्पाणां किञ्जल्कै-रजोभिश्च रक्ताः पर्यन्त-प्रदेशा यस्य तस्मिन् । समुद्र-तीर-भूमित्वाद् रक्त-सिकता-[[राशिमतीत्यर्थः|राशिम् इति अर्थः]] । एतैः सर्वैर् अपि भोग-योग्यो देश इत्य् उक्तं भवति । श्यामल-वर्णम् — इमाम् [[इमामनन्याह|अनन्यार्हाम्]] [[लेखितवतो|लिखितवतो]] विग्रहस्य प्रकारो ऽยम् । रक्ताधरम् — सो [[सोऽपिर|ऽपि]] यथा अधिकः स्यात् तथा, "अहं तव" इतीव कानिचिद् वक्तुम् उद्युक्त-मध्ये रुद्धं श्रीमद्-अधरम् । रक्त-नयने — "तद्-उक्ति-मात्रं न किन्तु अन्तरप्य् अस्तीति" [[प्रकाशयती|प्रकाशयन्ती]] श्रीनयने । अन्तर्-विद्यमानानाम्[^1_7_3_2] सर्वेषां हस्ति-पदं किल श्रीनयने । तत्-क्रिया-पर्यन्तम् अनुतिष्ठन्तौ करौ । तं सर्वैः पराजितस्य पतन-घट्टः श्रीपादौ । युद्धोन्मुख-कान्तिमच्-चक्र-शङ्खम् — एतद्-विग्रह-सौन्दर्यं सर्वं रक्षित्वाऽनुभावयितुं समर्थम्, अस्थाने भय-शङ्कया युद्धोन्मुखं सत्, करं विहाय गत्वा रक्षत्, करम् अविहायास्यतटे स्थित्वा रक्षद् दिव्यायुधे । समीपे आगतान् "अमुक इति न जानामि" (रा॰ अ॰ ६८.१४) मति-व्यामोह-युक्तान् कुर्वती दिव्यायुधे । चिह्नानि — दिव्यावयववद् दिव्यायुधान्य् अप्य् असाधारण-चिह्नानि । "यानी रामस्य चिह्नानि लक्ष्मणस्य च यानि वै" (रा॰ सुं॰ ३५.७) । दृढम् अवलोक्य — ममेव मानसेन न भवितव्यं व्यक्तम् अवलोक्य । अस्मिन् विषये साक्षात्कारः किल प्रयोजनम्, तद् युष्माभिः पूर्वं लब्धम् । स्वामिन्याः कार्ये कृते, तस्याः पूर्वम् एवास्य फलं पुरो भवति किल । "परिष्वङ्गो हनूमतः" (रा॰ यु॰ १.१३) किल । दृढम् अवलोक्य — अत्र वैवर्ण्यं दृष्टवतो मनो-व्यासङ्गः सर्वो ऽपि यथा [[निवर्तत|निवर्तते]] तथा, संश्लेष-विश्लेषयोर् एक-प्रकारेण वर्तमानं विग्रहं द्रक्ष्यथ किल । "सदैकरूपरूपाय" (वि॰ पु॰ १.२.१) इत्य् उक्ति-मात्रं न भवति, तद्-अनुष्ठान-पर्यन्तं कुर्वन्तं विग्रहं द्रक्ष्यथ ।। ७ ।। (रा॰ अ॰ १६.१)
 
@@ -126,7 +125,7 @@ And the conch ins parable, spotting Him well from these clues.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, प्रभु के कुछ चिह्नों को बताकर, 'इनके सहारे उन्हें पहचान कर मेरे निमित्त एक बात बताना यह विषय, शुकों के प्रति कहा जा रहा है ।
 
@@ -186,5 +185,110 @@ And the conch ins parable, spotting Him well from these clues.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The parrot signifies the Preceptors, true and steadfast, who faithfully pass on the learning gathered by them from their masters, without deviation or distortion. The parrot is known to repeat just what it hears. The parrot in question is advised by the Nāyakī to somehow reach the intended destination turning a blind eye to the enchanting scenery *en route*, lest it should succumb to the way-side attractions. Even at that end, the emissary shall, for her sake, submit to indignity, if any, heaped on it, such as caning etc., by way of denying it access to the Sovereign Lord. By rendering service to the Nāyakī, the emissary will be the first beneficiary the immediate recipient of the Lord’s favours, much ahead of the Nāyakī herself, even as Hanumān, on his return from his pioneering visit to Laṅkā, got himself locked in Lord Rāma’s sweet embrace (paṛṣvaṅgo Hanūmataḥ), a month ahead of Sītā’s reunion with the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, when the parrots asked parAnguSa nAyaki “how can we identify him?”, she explains them his characteristics and tells them “you locate him clearly as per these characteristics and inform him about me on my behalf”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki sends a parrot towards emperumAn who is having exclusively beautiful characteristics.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oN – having physical beauty which makes you comparable to him  
+kiLiyE – Oh parrot!  
+seru – fighting with each other \[healthy competition\]  
+oN – beautiful  
+pU – creating flowers  
+pozhil – garden  
+sUzh – surrounded by
+
+(due to the pollen of such flowers)  
+sekkar – reddish  
+vElai – having periods \[during sun rise and sun set, or having the ocean which appears reddish\]  
+thiruvaNvaNdUr – in thiruvaNvaNdUr
+
+(instead of getting captivated by the beauty of the garden)  
+oru vaNNam – in a straight way  
+senRu – go  
+pukku – enter
+
+(that nithyasUris’ lord’s)  
+karu – blackish  
+vaNNam – form  
+seyya – reddish  
+vAy – mouth  
+seyya – reddish  
+kaN – eyes  
+seyya – reddish  
+kai – hands  
+seyya – reddish  
+kAl – feet  
+seru – having enmity towards the enemies of those who are engaged in enjoying him  
+oN – having enjoyable form  
+chakkaram – divine chakra \[disc\]  
+sangu – SrI pAnchajanya \[conch\]  
+adaiyALam – characteristics  
+thirundha – in front  
+kaNdu – seeing  
+enakku – on behalf of me who am waiting to see that form
+
+(sweetly)  
+onRu – a word  
+urai – please tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh parrot who is having physical beauty which makes you comparable to him! You go in a straight way to thiruvaNvaNdUr which is surrounded by garden which is creating beautiful flowers which compete with each other and enter the town which is having reddish periods \[during sun rise and sun set\]; emperumAn is present with the characteristics such as a blackish form and reddish mouth, eyes, hands and feet; he is having the enjoyable divine chakra which is having enmity towards the enemies of those who are engaged in enjoying him and the SrI pAnchajanya; seeing him in front of you, please tell a word on behalf of me who am waiting to see that form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oru vaNNam senRu pukku* – Two explanations are mercifully given for this. \[bhattar’s view\] If you go there \[just for your enjoyment\] forgetting my separation, great elders will be present; they will beat you with canes; you have to tolerate that and enter in there. Alternative explanation \[previous AchAryas’ view\] – there are many enjoyable aspects enroute; entering in there instead of getting attracted towards those. SrI rAmAyaNam ayOdhyA kANdam 19.1 “*sathadhantha:pura dhvAram samathIthya*” (sumanthra walked through the familiar private quarters which is filled with people). As said in periya thirumadal “*ponniyalumAdak kadandhu pukku*” (passing through the golden mansions). SrI rAmAyaNam ayOdhyA kANdam 68.14 “*sarAmsi cha supullAni nadhIScha vimalOdhakA: \| nirIkshamANA …*” (Focussed on their task they walked through the ponds which have blossomed flowers and the fresh water rivers). *kAryavaSAth jagmu:* – they were walking focussed on their task. Since there is abundance of enjoyment, entering in there without getting attracted in this will be very difficult.
+- *enakku* – Am I in a state that you can worry about getting insulted there? As said in SrI rAmAyaNam AraNya kANdam 6.16 “*Ehi paSya SarIrANi*” (rishis to SrI rAma – See our bodies which are botched by the rAkshasas) and as in SrI rAmAyaNam yudhdha kANdam 17.17 “*nivEdhayatha mAm*” (vibhIshaNAzhwAn telling sugrIva – please inform about me to SrI rAma), parAnguSa nAyaki is showing her \[weakened\] form. After seeing me, are you interested in the enjoyment or are you worrying about getting insulted there? Can those who are engaged in helping others, worry about such aspects?
+- *onRurai* – You tell one word. Alternative explanation – I am telling this due to my anguish; he is of the nature that it is extraneous to inform him more than once. It is just that he is immersed in the enjoyment there. Once he knows that I am (parAnguSa nAyaki) suffering, neither he can enjoy nor he can refuse to come to me.
+- *enakku onRu urai* – You tell one thing about my situation/purpose.
+- *oN kiLiyE* – You are similar to him in his appearance, that is, your childishness, sweet talks, reddish mouth, and greenish form; instead of seeing and enjoying you, I am going to lose you as well \[since you too will remain there seeing the enjoyment there\].
+- *seru oN pUm pozhil sUzh* – Surrounded by flower garden which causes fights. For the couples there, there is constant suspicion. That is – there will be constant fights between the couples saying “instead of seeing me, you are satisfied in seeing the flower; you plucked the flowers which I was planning to pluck; even before I embraced you, nice fragrance is smelt on your body”. Also explained as the plants rubbing with each other and making flowers blossom as said in periya thirumozhi 3.9.1 “*salam koNdu malar soriyum*” (absorbing the water and giving out the flowers).
+- *chekkar vElaith thiruvaNvaNdUr* – Having a reddish shade due to the pollens and colours from the flowers which has fallen on the sand banks. Since it is the seashore, it is explained to be having the sand. All of these imply that the town is having the qualities for enjoyment.
+- *karu vaNNam* – This is the nature of the form which accepted parAnguSa nAyaki exclusively.
+- *seyya vAy* – To make the form look extraneous, the divine lips which are ready to say “I am for you”.
+- *seyya kaN* – The divine eyes which indicates “it is not just said for the sake of it, even internally I feel that way”. The divine eyes are the ones which reveal what is inside. The hands which put such thoughts into action \[by embrace etc\]. The divine feet, where one falls after being captivated with these features.
+- *seru oN chakkaram sangu* – The divine weapons which protect and nurture such beauty, doubting where it is unnecessary and attacking the enemies by leaving his hands \[chakra\], and being close without ever leaving the hands to protect \[Sanka\]. The divine weapons which mesmerises those who see them as said in periya thirumozhi 10.10.9 “*innAr enRaRiyEn*” (I don’t know who he is).
+- *adaiyALam* – Just like the divine limbs, his divine weapons too are exclusive symbols of him. SrI rAmAyaNam sundhara kANdam 34.3 “*yAni rAmasya chihnAni lakshmaNasya cha yAnivai*” (I have seen the features of SrI rAma and lakshmaNa. Listen to me).
+- *thirundhak kaNdE* – Unlike me who is seeing everything through my internal vision, you see them through your external eyes. In bhagavAn, the vision is the result \[vishNu sUktham – “*sadhA paSyanthi sUraya:*” (the nithyasUris are constantly seeing him)\]. You have got it before me. When engaged in serving sIthAp pirAtti \[in being the messenger\], he got the result before her. SrI rAmAyaNam yudhdha kANdam 1.13 “*parishvangO hanumatha:*” (SrI rAma embraced hanuman).
+- *thirundhak kaNdE* – To remove all the anguish in seeing my pale complexion \[due to suffering in separation\], you will see the form which remains unchanged in union and separation. It is not just said in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form) for the sake of saying \[praising\], but you will practically see the form which manifests such quality.
+</details>
 </details>
 </details>

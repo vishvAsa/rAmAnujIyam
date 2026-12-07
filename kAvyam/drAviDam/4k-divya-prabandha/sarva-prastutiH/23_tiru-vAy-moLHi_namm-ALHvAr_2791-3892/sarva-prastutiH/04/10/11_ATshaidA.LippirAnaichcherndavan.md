@@ -1,7 +1,6 @@
 +++
 title = "११ आट्शैदाऴिप्पिरानैच्चेर्न्दवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३२ - ११</summary>
 
 आट्चॆय्द ताऴिप्पि राऩैच्  
@@ -19,7 +18,7 @@ title = "११ आट्शैदाऴिप्पिरानैच्चे�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दास्यं कृत्वा चक्र-स्वामिनं प्राप्तेन तेनोदार-कुरुकापुरी-स्वामिना, कालोन्मीलद्-वकुल-माला-वक्षस्केन मारेण शठकोपेन ।  
 आशयोक्ते [[गीतिसहस्र|गीतिसहस्रे]] एतद्-दशकम् अभ्यसताम्, पुनरावृत्ति-शून्यं वैकुण्ठ-महानगरम् अन्यच् च हस्त-गतम् एव ॥ ११ ॥
@@ -41,7 +40,7 @@ and know them well they will surely reach Vaikuṇṭam:
 दास्यवन्नु नडॆसि \(कैङ्कर्यवन्नु नडॆसि\) चक्रायुधवुळ्ळ स्वामियन्नु सेरिदवनू, सुन्दरवाद तिरुक्कूरुहूर् नगरद निवासियू, आगले बिरियुव पादरि हूविन हारवन्नु ऎदॆयल्लि धरिसिदवनू, मारन् ऎम्ब हॆसरिन शठगोपनु \(नम्माळ्वाररु आशॆ आदरगळिन्द रचिसिद हाडुगळाद ऒन्दु साविरदल्लि ई हत्तन्नु बल्लवरिगॆ हिन्तिरुगुविकॆयिल्लद श्रीवैकुण्ठवॆम्ब महानगरवाद अदु \(अवर\) कैयल्लिये इरुत्तदॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वाक्-कैङ्कर्यम् उदीर्य चक्रिणम् इनं प्राप्तेन वक्षोज्ज्वल-
 नव्यामोद-सु-केसरेण कुरुकाधीट्-सच्-छठारातिना ।
@@ -225,13 +224,13 @@ Are assured of the eternal Kingdom in Heaven.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, [[एतद्देशकाभ्यासवतां|एतद्दशकाभ्यासवतां]] परमपदं सुलभम् इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 दास्यं कृत्वा चक्र-स्वामिनं प्राप्तेन - कैङ्कर्यं कृत्वा सर्वेश्वरं [[प्राहोऽयम्|प्राप्तो ऽयम्]] । क्रमेण सर्वेश्वरं प्राप्तो ऽयम् ।  
 तथा हि - 'विचित्रा [[देहसम्पतिरीश्वराय|देह-सम्पत्तिर् ईश्वराय]]'[^10_11_2] इत्य् उक्त-प्रकारेण, तद्-दत्तान्य् उपकरणान्य् आदायाप्राप्त-विषयेष्व् अनवगाह्य, 'दाता त्वं स्वीकृतवान्' (स॰ २.३१४) इत्य् उक्त-प्रकारेण प्राप्त-विषय-शेषाणि कृत्वा प्राप्तेन । दास्यं स्वीकर्तुम् उपायस् तद्-धस्ते ऽस्तीव । स्वयं वृत्तवान् सन् एतम् वृत्ताव् अन्वितम् अकरोत् । हस्ते श्री-सुदर्शनं यथा प्राप तथा अयम् अपि प्राप । प्राप्तेन -  
@@ -256,7 +255,7 @@ Are assured of the eternal Kingdom in Heaven.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गति:
 बन्धे समेऽपि हरिणा निखिलात्मराशेस्संसारहेतुमितरेषु परत्वबोधम् । बेदेतिहास मुखतः परिहृत्य शौरेरर्चातनोस्स दशमे व्यवृणोत् परत्वम् ॥४७॥
@@ -277,7 +276,7 @@ Are assured of the eternal Kingdom in Heaven.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को, परमपद सुलभ हो जाता है; यह विषय, वर्णन किया जा रहा है ।
 
@@ -401,5 +400,157 @@ Are assured of the eternal Kingdom in Heaven.
 (4-9); *In the ninth decad*, the Āḻvār displays his intolerance of living in the midst of the worldlings, with their stupid pursuits, straying away from Him, with the serious risk of his straying back into the domain of the sensual pleasures, under the cruel impact of the five senses and the domineering senseorgans. As in the case of salvation, the Āḻvār has to depend upon the Lord even for this kind of dissolution and hence his dialogue with the Lord, as in this decad, to get him removed from the wretched surroundings;
 
 (4-10); Having already dwelt on the Supremacy of Lord Viṣṇu, in His ‘Para’ (transcendent) and ‘Vibhava’ (Incarnate) aspects, in I-I and II-2 respectively, the Āḻvār proceeds, *in the concluding decad oj this centum*, to establish His supremacy, in His Area (Iconic) manifestation, as well. For this purpose, the Āḻvār concentrates on Lord Ātinātha, the First Lord or Progenitor, enshrined in Kurukūr, the Āḻvār’s birth-place, whose exquisite Form compels attention and makes one instinctively cognise Him as the Supreme Lord, the causeless Cause, the Primordial One. The Āḻvār calls upon people to worship the Lord in His iconic Form, right here and be redeemed of their age-long sins, instead of going adrift, running after lesser deities. Thus, this decad shakes off the stupor of the votaries of the minor deities and exhorts them to concentrate on the Supreme God, the one and only God.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “paramapadham is easy to attain for those who learn this decad”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AL seydhu – engaging in service through speech (of parOpadhESam (instructing others))  
+Azhip pirAnai – benefactor who has the divine chakra in his hand (which is enjoyed by his devotees)  
+sErndhavan – having attained  
+vaN kurugUr nagarAn – being the leader of the distinguished AzhwArthirunagari  
+nAL kamazh – having very fresh fragrance  
+magizh mAlai – divine magizha garland  
+mArbinan – having on his chest  
+mARan – having the family name “mARan”  
+satakOpan – AzhwAr who is having the divine name “SatakOpa” (due to defeating the bAhyas (those who reject vEdham) and kudhrushtis (those who misinterpret vEdham))  
+vEtkaiyAl – out of great desire (in bhagavath vishayam)  
+sonna – mercifully spoke  
+pAdal – in the form of a song  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – these 10 pAsurams (which are focussed on instructing others)  
+vallAr – those who can recite (along with meditating upon the meanings)  
+kaiyadhu – in their hands’ reach  
+maRRu – on top of the recital itself \[which is a greatly joyful result\]  
+adhu – being present in the other side \[of material realm\]  
+mItchi inRi – with no return  
+vaikundham – SrIvaikuNtam  
+mAnagar – the great abode.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr who is having the divine name “SatakOpa” and the family name “mARan”, who is having attained emperumAn, the benefactor who has the divine chakra in his hand, by  engaging in service through speech,  is the leader of the distinguished AzhwArthirunagari and is having divine and very freshly fragrant magizha garland on his chest, out of great desire, mercifully spoke these 10 pAsurams among the thousand pAsurams in the form of a song. Those who can recite them, will have the great abode SrIvaikuNtam which is present in the other side, from where there is no return, in their hands’ reach, on top of the recital itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Atcheydhu AzhippirAnaich chErndhavan* – AzhwAr who attained emperumAn by serving him. He surrendered to sarvESvaran in the proper manner. That is, as said in SrI vishNu dharmam “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself and other materials, AthmA previously got connected to the amazing body with hands and legs), instead of misusing the faculties bestowed by emperumAn, engaging them in the apt matter as said in thiruvAimozhi 2.3.4 “*thandha nI koNdAkkinai*” (You who created me, accepted me subsequently) and attaining him. The means for accepting the servitude is in emperumAn’s hands \[the divine chakra\]. As he \[sudharSana chakkaraththAzhwAr\] is engaged in servitude, he engaged AzhwAr also in servitude.  As the divine chakra is united with emperumAn’s hands, AzhwAr too united with him.
+- *sErndha* – Like a broken ship reaching the shore. Atcheygai means rendering service. Service can be of 3 types – mAnasa (by mind), vAchika (by speech) and kAyika (by body/actions). Among these, AzhwAr is not the one for mAnasa and kAyika kainkaryams. This is because, his nature is as explained in periya thiruvanthAdhi 34 “*kAlAzhum nenjazhiyum kaNsuzhalum*” (my feet does not remain stable, my heart is melting and my eyes are spinning). So, his service can only be through speech. \[Here is a detailed analysis of the nature of the service done by AzhwAr in this decad/pAsuram\] Does it say that AzhwAr served by singing thiruvAimozhi? No. If that is the case, this pAsuram should be in the last decad, that is in “*muniyE nAnmuganE*“; or it should have been part of the first pAsuram of thiruvAimozhi which is the essence of the whole prabandham; or, it should have been part of “*pugazhu nal oruvan*” decad (thiruvAimozhi 3.4), where AzhwAr performed kainkaryam by speech. Alright, shall we say that AzhwAr served by speech by mercifully explaining bhagavAn‘s supremacy after eliminating any doubts of supremacy for other dhEvathAs? No. That was already done in first pAsuram itself. Shall we say that AzhwAr is determining who is supreme and instructing the same to others? No. That was already done in thiruvAimozhi 2.2 “*thiNNan vIdu*” and thiruvAimozhi 2.8 “*aNaivadhu aravaNai mEl*“. Shall we say that this is explaining emperumAn‘s supremacy in archAvathAram? No. That was already done in thiruvAimozhi 3.6 “*seyya thAmaraik kaNNan*“. Shall we simply say that AzhwAr is instructing others? No. That was also already done in thiruvAimozhi 1.2 “*vIdu min muRRavum*” and many other places. So, what is the scope of this decad “*onRum dhEvum*“? On hearing AzhwAr mercifully saying “*thirukkurugUr adhanuL paran thiRam anRip pallulagIr dheyvam maRRillai pEsuminE*” (thiruvAimozhi 4.10.3), that is “polindhu ninRa pirAn” is the supreme lord, and seeing what is shown in “*kabAla nan mOkkaththuk kaNdu koNmin*” (thiruvAimozhi 4.10.4), everyone in this universe was reformed and became SrIvaishNavas; they became reformed to be performed mangaLASAsanam by AzhwAr. He dedicates a separate decad “poliga poliga” for such mangaLASAsanam. This samsAram which was unable to reform even by sarvESvara through his incarnations, was reformed by AzhwAr’s efforts. So AzhwAr is saying “*Atcheydhu Azhip pirAnai chErndhvan*” (having attained emperumAn through his servitude) since by his instructions he has reformed the entire universe so that he need not try to establish who is the supreme anymore \[since everyone accepted his instructions and became SrIvaishNavas already\] as said in thiruvAimozhi 5.2.4 “*idam koL samayaththai ellAm eduththuk kaLaivana pOlE thadam kadal paLLip perumAn thannudaip pUdhangaLE*” (To eliminate all the wrong philosophies, the devotees of the lord who is reclining in milk ocean, are spread everywhere).
+- *vaN kurugUr nagarAn* – The cause for all these auspiciousness is the birth in this dhivyadhESam.
+- *nAL kamazh magizh mAlai mArbinan* – In “*naNNAdhAr muRuvalippa*” decad, previously AzhwAr’s garland had become dry on seeing the sufferings of the samsAris (worldly people); now – on explaining the supremacy of bhagavAn, and becoming confident that there is no more sufferings for them, the garland became fresh.
+- *mARan satakOpan* – He is the mruthyu (agent of death) for the hurdles in attaining bhagavAn.
+- *vEtkai* … – He is not of the nature, where he is advising those who humbly approached him to learn these; it is out of his desire \[and compassion\], he is mercifully explaining this decad among the thousand pAsurams; for those who are well versed in this decad, the great abode of SrIvaikuNtam is within their hands reach and there is no return from there too.
+- *maRRadhu …* – Both SrIvaikuNtam and leelA vibhUthi are at their disposal. maRRu is just an avyaya (no meaning, a word to just fulfil the poetic meter), the return-less paramapadham is within their hands. paramapadham is in their hands completely. Another explanation – the ultimate goal is knowledge about bhagavAn; the abode which matches such knowledge is also easy to attain for them. Another explanation – The great abode of SrIvaikuNtam is the other world, which is opposite to this samsAram. That is in their hands.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr says “paramapadham is easy to attain for those who learn this decad”.
+
+*Atcheydhu Azhip pirAnaich chErndhavan vaN kurugUr nagarAn*  
+*nAtkamazh magizh mAlai mArbinan mARan satakOpan*  
+*vEtkaiyAl sonna pAdal AyiraththuL ippaththum vallAr*  
+*mItchi inRi vaikundha mAnagar maRRadhu kai adhuvE*
+
+AzhwAr who is having the divine name “SatakOpa” and the family name “mARan”, who is, having attained emperumAn, the benefactor who has the divine chakra in his hand, by  engaging in service through speech, the leader of the distinguished AzhwArthirunagari and is having divine and very freshly fragrant magizha garland on his chest, out of great desire, mercifully spoke these ten pAsurams among the thousand pAsurams in the form of a song. Those who can recite these ten pAsurams, will have the great abode SrIvaikuNtam which is present on the other side, from where there is no return, in their hands’ reach, on top of the recital itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+ग्यारहवें पासुरम में, आऴ्वार इस दशक की महिमा (फल-श्रुति) प्रकट करते हुए कहते हैं कि — “जो भी भाग्यशाली जीव इस दिव्य दशक (दस पासुरमों के समूह) का निष्ठापूर्वक अध्ययन करते हैं और इसे सीखते हैं, उनके लिए भगवान का परम पूज्य और अविनाशी धाम—’परमपदम्’ (मोक्ष) अत्यंत सुलभ व सहजता से प्राप्त हो जाता है।”
+
+**ग्यारहवें पासुरम –**
+
+*आट्चॆय्दु आऴिप् पिरानैच् चेर्न्दवन् वण् कुरुगूर् नगरान्  
+नाट्कमऴ् मगिऴ् मालै मार्बिनन् माऱन् सटकोपन्  
+वेट्कैयाल् सॊन्न पाडल् आयिरत्तुळ् इप्पत्तुम् वल्लार्  
+मीट्चि इन्ऱि वैकुन्द मानगर् मट्रदु कै अदुवे *
+
+​वे आऴ्वार—जिन्हें ‘शठकोप’ (शठकोपन) के दिव्य नाम से और ‘माऱन’ के कुल नाम से जाना जाता है—उन्होंने अपने वचनों और वाणी की अनन्य सेवा द्वारा उस परम उपकारी भगवान को प्राप्त कर लिया है जिनके हाथों में सुदर्शन चक्र सदा सुशोभित रहता है। आऴ्वार् इस वैभवशाली आऴ्वार् तिरुनगरी (वण कुरुगूर) के परम नायक हैं और उनके वक्षस्थल पर अत्यंत स्वच्छ, दिव्य और सुगन्धित ‘मगिऴ्’ (मौलसिरी) के पुष्पों की माला शोभायमान है। उन्होंने भगवान के प्रति अपने अगाध और तीव्र अनुराग (प्रेम) के वशीभूत होकर, अपनी अनुपम सहस्रगीति (हज़ार पासुरमों के महासंग्रह – तिरुवाय्मोऴि) में से इन दस पासुरमों की रचना गाकर की है। जो भी भाग्यशाली वैष्णव इन दस पासुरमों का शुद्ध गान या पाठ, अर्थ के साथ करने में समर्थ हैं, उन्हें इस पाठ के पुण्य-फलस्वरूप वह परम दिव्य और अविनाशी धाम ‘श्रीमन् वैकुंठ’ साक्षात् उनकी मुट्ठी में (हस्तगत) प्राप्त हो जाएगा, जहाँ पहुँचने के बाद इस दुखों से भरे संसार में फिर कभी कोई पुनरावृत्ति (लौटना) नहीं होती।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴियै निऩैत्तुच् चॊऩ्ऩवर्गळुक्कुप् परमबदम् कैयिलेयॆऩ्ऱु पलत्तै अरुळिच्चॆय्गिऱार्।
+
+*आट्चॆय्दु आऴिप् पिराऩैच् चेर्न्दवऩ् वण् कुरुगूर् नगराऩ्*  
+*नाट्कमऴ् मगिऴ् मालै मार्बिऩऩ् माऱऩ् सडगोबऩ्*  
+*वेट्कैयाल् सॊऩ्ऩ पाडल् आयिरत्तुळ् इप्पत्तुम् वल्लार्*  
+*मीट्चि इऩ्ऱि वैगुन्द मानगर् मऱ्ऱदु कै अदुवे*
+
+वासिग कैङ्गर्यत्तैप् पण्णि तिरुवाऴियैत् तिरुक्कैयिलेयेन्दिय उबगारगऩै अडैन्दवराय् उयर्न्ददाऩ तिरुनगरिक्कुत् तलैवराय् पुदिय परिमळत्तैयुडैय तिरुमगिऴमालैयै तिरुमार्बिलेयुडैयवराय् माऱऩ् ऎऩ्गिऱ कुडिप्पॆयरैयुम् सडगोबर् ऎऩ्गिऱ विसेषमाऩ तिरुनामत्तैयुम् उडैय आऴ्वार्, पगवत् विषयत्तिल् कॊण्ड मिगुन्द आसैयाल् अरुळिच्चॆय्द आयिरम् पासुरङ्गळुक्कुळ् इप्पत्तुप् पासुरङ्गळैयुम् अर्त्तत्तुडऩ् अऩुबविक्क वल्लवर्गळ् कैयिले इदै अऩुबविप्पदागिय पलत्तुक्कु मेले, मिगवुम् तूरत्तिल् इरुक्कुम्, मीट्चियिल्लाद श्रीवैगुण्डमागिऱ मानगरम् इरुक्कुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**हन्नॊंदनॆय पासुरम्-**
+
+ई पदिगॆयन्नु कलितरॆ ‘परम पदम्’ (मोक्ष ) नन्नु सुलभवागि पडॆयबहुदु ऎंदु आऴ्वाररु हेळुत्तारॆ.  
+  
+**आट्चॆय्‍दु आऴिप्पिरानै च्चेर्न्दवन् वण् कुरुगूर् नगरान्  
+नाट् कमऴ् मगिऴ्‍मालै मार्बिनन् मारन् शडगोपन्  
+वेट्कैयाल् शॊन्न पाडल् आयिरत्तुळ् इप्पत्तुम् वल्लार्  
+मीट्चियिन्‍ऱि वैगुन्द मानगर् मट्ट्रदु कैयदुवे॥**  
+  
+आऴ्वाररिगॆ ‘शटकोप’ ऎंब दिव्य नामवू, ‘मारन्’ ऎंब कुटुंबद हॆसरू इरुत्तदॆ. अवरु महा पोषकराद ऎंपॆरुमानरन्नु सेरिरुत्तारॆ. अवरु मातिन मूलक (उपदेश) सेवॆयन्नु सल्लिसुत्तारॆ. अवरु आऴ्वार् तिरुनगरिगे नायकरागि इरुत्तारॆ. अवरु सुगंधित रंजल पुष्प मालॆयन्नु तम्म दिव्य ऎदॆय मेलॆ धरिसिरुत्तारॆ. अवरु करुणॆयिंद ई हत्तु पासुरद पदिगॆयन्नु मूलतः साविरदॊळगॆ ई पदिगॆयन्नु रचिसिरुत्तारॆ. ई हत्तु पासुरगळन्नु यारु पठिसुत्तारो अवरु श्री वैकुंठदल्लि उपस्थितरागिरुत्तारॆ. बरी पठणॆयिंदले अल्लिगॆ सेरुव अवकाशवन्नु प्राप्तिसिरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-** “ई पदिगं नेर्चुकुन्न वारिकि परमपदमु पॊंदुट अति सुलभमगुनु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+आट्चॆय्दु आळि प्पिरानै च्चेर्‌ंदवन् वण्‌ कुरुगूर्‌ नगरान्  
+नाट्कमळ्‌ मगिळ्‌ मालै मार्बिनन् माऱन् शडगोपन्  
+वेट्कैयाल्‌ शॊन्न पाडल् आयिरत्तुळ्‌ इप्पत्तुं वल्लार्  
+मीट्चि इन्ऱि वैगुंद मानगर्‌ मऱ्ऱदु कै यदुवे
+
+महा विशिष्टत कलिगिन आळ्वार्तिरुनगरिकि नायकुडैन आळ्वारुकि “शठकोपुडु” अने दिव्य नाममु, “मारान्” अने इंटि पेरुन्न आळ्वारु, चक्रधारि अयिन भगवानुडिकि तन वाक्कु द्वारा सेवलंदिंचारु. वॆय्यि पासुरमुललो ई पदि पासुरमुलनु पाट रूपंलो पाडारु. ई पदि पासुरमुलनु पठिंचगलिगिन वारु, मरळा तिरिगि रालेनि दिव्य श्रीवैकुंठान्नि चेरुकुंटारु.
+</details>
 </details>
 </details>

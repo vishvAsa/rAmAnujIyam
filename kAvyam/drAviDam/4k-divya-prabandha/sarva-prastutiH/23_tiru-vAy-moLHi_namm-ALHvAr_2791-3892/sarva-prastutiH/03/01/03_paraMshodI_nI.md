@@ -1,7 +1,6 @@
 +++
 title = "०३ परंशोदी नी"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१५ - ०३</summary>
 
 परञ्जोदि। नीबरमाय् निऩ्ऩिगऴ्न्दु पिऩ्, मऱ्ऱोर्  
@@ -33,7 +32,7 @@ There is no other brightness that can be compared with you,
 अद्वितीयवाद ज्योतिस्वरूपने. नीनु सर्वश्रेष्ठनॆन्दु निन्नन्नुमरॆत बळिक, बेरॊब्ब सर्वोत्कृष्ठ ज्योतियु इल्लदिरुवुदरिन्द, साटियिल्लद ज्योतियागि, निन्न सङ्कल्पमात्रदिन्दले विस्तारवाद लोकगळन्नु पडॆद नम्म परमज्योतिस्वरूपने, मितियिल्लद सहजस्वभावगळुळ्ळवने, लोकगळन्नु रक्षिसुववने, निन्न स्वरूपस्वभावगळन्नु विवरिसलारॆनल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ज्योतिस् त्वं परमं त्वद् अत्र परमं ज्योतिर् न यद् विद्यते
 ज्योतिर् निस्सम ! तुङ्ग ! हे ऽति-विपुलं लोकं स्व-सङ्कल्पतः ।
@@ -43,7 +42,10 @@ There is no other brightness that can be compared with you,
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वस्मात्परमो भवान् हि भगवान् ! ज्योतिः परं त्वं हरे ! नास्त्येवोज्ज्वलमन्यदुत्तमगुणं ज्योतिर्विना त्वां कचित् । सङ्कल्पात्तव सर्वलोकसरणि सृष्ट्वा स्वयं भ्राजसे ! गोविन्दाद्य परं महस्तव गिरा वक्तुं न शक्तिर्मम M.
+सर्वस्मात् परमो [[भर्वा|भवान्]] हि [[भगर्वा|भगवान्]] ! ज्योतिः परं त्वं हरे !  
+[[नावॊमदुत्तमगुणं|नास्त्य् एवोज्ज्वलम् अन्यद् उत्तम-गुणं]] ज्योतिर् विना त्वां क्वचित् ।  
+[[साव|सङ्कल्पात् तव]] सर्व-लोक-सरणिं [[सृष्टा|सृष्ट्वा]] स्वयं [[भाजसे|भ्राजसे]] !  
+[[गोविन्दाद|गोविन्दाद्य]] परं महस् तव [[गिर|गिरा]] [[वक्कुं|वक्तुं]] न शक्तिर् मम ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -191,9 +193,11 @@ Oh, Kōvintā of rare brilliance, describe I can’t Your attributes.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ परमाय्-सर्वोत्कृष्टनागि, परंशोदि – परञ्ज्योति ऎम्ब, नी नीनु, र्नि इकन्नु निन्नन्नु बिट्टु, र्पि मल ओर्-बेरॆ मत्तॊन्दु, परंशोदि - दिव्यते बोमूर्तियु, इच्छॆर्यि-इल्लदॆ इरुवुदरिन्द, पडि ओवि निककिन उपमानविल्लदॆ इरुव, परंशोदि- परञ्ज्योति' ऎम्ब, निन्नु निन्न सङ्कल्पदॊळगॆ, पड‌- विस्तीर्ण वाद, उलकम्-लोकवन्नु, पडॆत्त-सृष्टिसिद, ऎम् परंशोदि- नम्म परञ्ज्योतिः ऎम्ब, गोविना-पशुपालनादि महागुणसन्न ने, हण्णु निन्न दिव्य विग्रहादि महोलस्वभाववन्नु, उरैक्क मार्टो-(नानु) वर्णिसलारॆनु.
+[[P234]]
 
-ता॥ सर्वोत्कृष्टनागिरुव नीनु “परञ्ज्योति' ऎम्ब नाम धेयदिन्द प्रसिद्धनागिरुत्तीयॆ. निन्नन्नु बिट्टु बेरॆ याव दिव्य तेजोमूर्तिय निनगॆ समानवागिल्लदॆ इरुवुदरिन्द उपमान रहितनागि परञ्ज्योतिः” ऎ०दु सर्तितनागिरुत्तीयॆ. निन्न सङ्कल्पदिन्दले सर्वलोकगळन्नू सृष्टिसिद नीनु निरवधिक तेजो विशिष्टनागिरुत्तीयॆ. निन्न सौशील्यादि गुणगळिन्द पशुपालनादि कृत्यगळन्नु माडिदॆयल्लवे? इन्तह निन्न महोज्जलस्वभाववन्नु नानु (वाचा) वर्णिसलारॆनु.
+**प्र॥** परमाय् - सर्वोत्कृष्टनागि, परंशोदि – परञ्ज्योति ऎम्ब, नी - नीनु, र्नि इकन्नु - निन्नन्नु बिट्टु, र्पि मल ओर् - बेरॆ मत्तॊन्दु, परंशोदि - [[दिव्यते बोमूर्तियु|दिव्य-तेजो-मूर्तियु]], इच्छॆर्यि - इल्लदॆ इरुवुदरिन्द, पडि ओवि निककिन - उपमानविल्लदॆ इरुव, परंशोदि - 'परञ्ज्योति' ऎम्ब, निन्नु - निन्न सङ्कल्पदॊळगॆ, पड‌ - [[विस्तीर्ण वाद|विस्तीर्णवाद]], उलकम् - लोकवन्नु, पडॆत्त - सृष्टिसिद, ऎम् परंशोदि - नम्म परञ्ज्योतिः ऎम्ब, गोविना - [[पशुपालनादि महागुणसन्न ने|पशुपालनादि-महा-गुण-सम्पन्नने]], हण्णु - निन्न दिव्य-विग्रहादि-[[महोलस्वभाववन्नु|महोज्ज्वल-स्वभाववन्नु]], उरैक्क मार्टो - (नानु) वर्णिसलारॆनु.
+
+**ता॥** सर्वोत्कृष्टनागिरुव नीनु “परञ्ज्योति' ऎम्ब [[नाम धेयदिन्द|नामधेयदिन्द]] प्रसिद्धनागिरुत्तीयॆ. निन्नन्नु बिट्टु बेरॆ याव दिव्य-[[तेजोमूर्तिय|तेजो-मूर्तियू]] निनगॆ समानवागिल्लदॆ इरुवुदरिन्द उपमान-रहितनागि “परञ्ज्योतिः” [[ऎ०दु सर्तितनागिरुत्तीयॆ|ऎन्दु कीर्तितनागिरुत्तीयॆ]]. निन्न सङ्कल्पदिन्दले सर्व-लोकगळन्नू सृष्टिसिद नीनु निरवधिक-तेजो-विशिष्टनागिरुत्तीयॆ. निन्न सौशील्यादि-गुणगळिन्द पशुपालनादि-कृत्यगळन्नु माडिदॆयल्लवे? इन्तह निन्न [[महोज्जलस्वभाववन्नु|महोज्ज्वल-स्वभाववन्नु]] नानु (वाचा) वर्णिसलारॆनु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -201,5 +205,83 @@ Oh, Kōvintā of rare brilliance, describe I can’t Your attributes.
 *Lord to the Alvār*: “Āḻvār, I agree that the worldlings cannot praise Me adequately. But you should be able to do full justice, having been endowed by Me with knowledge, full and flooding”.
 
 *Alvār to the Lord*: “My Lord, none in any clime can make pretensions to your unrivalled splendour. Having, by a mere resolve, created the entire Universe, you are beyond the ken of comprehension of any one. At the same time, your *Saulabhya* (easy accessibility) is astounding. Even if one could find the summit of your transcendent glory, it is well nigh impossible to sound the depth of your amazing simplicity as Govinda (Kōvinta, in Tamil) and touch the floor space. The former can be talked about while it is pretty difficult even to ponder in one’s mind about the latter and much less talk about it”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+In the third pAsuram – when emperumAn asked AzhwAr “if you say that my glories cannot be explained by certain others, can you do it?” AzhwAr says “It is not possible for me too”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “your nature which is radiant from all aspects cannot be explained by me too”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. When emperumAn says “Leave those worldly people who have not started approaching me; but can you, who are different from them, speak about my glories?” AzhwAr says “even I cannot speak about your glories”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paramAy – being supreme  
+paranjOdhi – one who is having unlimited radiant form  
+nI – you;  
+nin – you  
+igazhndhu – except  
+pin maRRu – any other  
+Or paranjOdhi – a radiant entity who is supreme  
+inmaiyil – due to non-existence  
+padi Ovi – not having example  
+nigazhginRa – present  
+paranjOdhi – being glorified as “paranjyOthi”  
+nin uLLE – in your will  
+padar – vast  
+ulagam – world  
+padaiththa – created  
+em paranjOdhi – one who manifested to me the unsurpassed radiance of not being touched by the qualities of the created world  
+gOvindhA – Oh one who is having radiance of tending to cows which is even greater than your supremacy!  
+paNbu – your radiant nature that is due to your supreme unique forms, you having no example, your supreme nature of being the cause for this world and your unlimited simplicity  
+uraikka – to sing/glorify  
+mAttEn – I am incapable
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the supreme one who is having unlimited radiant form; you are glorified as “paranjyOthi” due to non-existence of any other supreme radiant entity except you; you created this vast world by your will, still remain untouched by the qualities of the created world and manifested to me this aspect which is of unsurpassed radiance; oh one who is having radiance of tending to cows, which is even greater than your supremacy! I am incapable of singing/ glorifying your radiant nature that is due to your supreme unique forms, you having no example, your supreme nature of being the cause for this world and your unlimited simplicity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paranjOdhi nI paramAy* – Being supreme – you are the supreme light. \[The reason for paramAy – being supreme\] When someone has a little bit of beauty and wealth, others will glorify saying “there is none more beautiful than you; there is none wealthier than you”; but in emperumAn‘s case it is so complete that there is no other entity which has such beauty, wealth etc – thus you are the supreme light in the true sense of supremacy as said in katOpanishath “*thasya bhAsA sarvamidham vibhAthi*” (Due to the radiance of that brahmam, all other radiant objects are shining).
+- *nin …* – In this world, even though one may have beauty and wealth as comparable or greater, still he may be glorified saying “is there any one equal or greater than you?” Unlike that, since there is no supreme radiance like you, you cannot be compared to any one else and none can be cited as example for you. You are such a supremely radiant person \[who cannot be explained by any other example\].
+- *nin uLLE …* – Though one may not even have full control over oneself, he may be glorified saying “you are the controller of all” Unlike that, it is your minute will that resulted in the creation of this vast world – you are my radiant lord. As said in “*puthrasthE jAtha:*” (you have given birth to a son), this radiance is acquired after creating this world \[like the radiance acquired by a woman who gives birth to a child\]. The initial “paranjOdhi” (supreme radiance) is the natural radiance of bhagavAn. Here, it is the radiance acquired due to being the cause.
+
+Even if the radiance of his supremacy can be understood/comprehended,
+
+- *gOvindhA* – the radiance of your simplicity is beyond comprehension.
+- *paNbu* – your attributes. While I can experience it, I cannot explain it.
+- *gOVindhA paNburaikka mAttEnE* – As said in thiruviruththam 98 “*nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (That he was insulted saying that he stole and ate butter, cannot be comprehended in the heart), if it cannot be comprehended in the heart, how can it be explained?
+</details>
 </details>
 </details>

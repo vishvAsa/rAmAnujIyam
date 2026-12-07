@@ -1,10 +1,9 @@
 +++
 title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 अहो परा धार्मिकता - त्व् अनन्य-  
 प्रयोजनैस् **तुल्यम्** इतो ऽन्य-कामैः ।  
@@ -12,7 +11,7 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 स्व्-आराध-तत्-सेवन-सौख्यम् **ऊचे** ॥ ७
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - अनुष्टुप्
 </details>
@@ -23,6 +22,51 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 त्यागे हेतूज्झितस्य, **प्रवहद्**-उपकृतेर् **दुस्त्यज**-स्वानुभूतेः ।  
 त्यागाकाङ्क्षा-**निरोद्धुः** श्रित-हृदय-पृथक्-कार-**नित्याक्षमस्य**  
 स्वात्म-श्लिष्टस्य गायच्-**छ्रम-हर**-यशसः **सेवनं** स्वाद्व् **अवोचत्** ॥ (1-7) 18
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P187]] tiruvAimozhi 1.7 – piRavit tuyar.
+
+सत्-चित्त आकर्ष हेतोः (1.7.1) अघ शमन निधेः (1.7.2) नित्य भोग्य अमृतस्य (1.7.3)  
+त्यागे हेतु उज्झितस्य (1.7.4) प्रवहदुपकृतेः (1.7.5) दुस्त्यजस्व अनुभूतेः (1.7.6),  
+त्याग आकाङ्क्षा निरोद्धुः (1.7.7) श्रित हृदय पृथक्-कार नित्य अक्षमस्य (1.7.8)  
+स्वात्म श्लिष्टस्य (1.7.9) गायच्-Àम हर यशसः (1.7.10) सेवनं स्वादु अवोचत् (1.7).  
+
+sat-citta Akarsha hetoh (1.7.1) agha Samana nidheh (1.7.2) nitya bhogya amRtasya (1.7.3)
+
+tyAge hetu ujjhitasya (1.7.4) pravahad upakRteh (1.7.5)
+
+dus-tyajasva anubhUteh (1.7.6) ।  
+
+tyAga AkAn'gkshA niroddhuh (1.7.7) Srita hRdaya pRthak-kAra nitya akshamasya (1.7.8)
+
+svAtma SlishTasya (1.7.9) gAyac-chrama hara yaSasah (1.7.10)
+
+sevanam svAdu avocat (1.7) ॥  
+
+The theme emphasized by svAmi DeSikan in this tiruvAimozhi is 'sevanam svAdu' – Worship of BhagavAn is sweet, it is supreme delight (bhajanam parama bhogyam), as indicated in the last phrase of the above Slokam. The ten guNa-s selected from the ten pASuram-s of this tiruvAimozhi will all support this point.
+
+[[P188]] Those who perform worship of BhagavAn without any desire except attaining Him will find the worship absolutely delightful. Those who perform the worship for other benefits will not derive that full delight. The idea reflected in this tiruvAimozhi is conveyed in chapter 9 of the gItA in the chapter on 'rAja vidyA'.
+
+राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्।  
+प्रत्यक्षावगमं धर्म्यं सुसुखम् कर्तुमव्ययम्॥  
+rAja vidyA rAja guhyam pavitram idam uttamam ।  
+pratyakshAvagamam dharmyam su-sukham kartum avyayam ॥  
+
+---9.2 "This knowledge about worship is the best among all knowledge. This is greatest of secrets. It will lead to the actual realization of BhagavAn. It is the path of righteous conduct. It leads to the greatest of happiness. It leads to the Eternal Benefit".
+
+Thus, by revealing to us the following ten ratna-s embedded in the ten pASuram-s of this tiruvAimozhi, svAmi DeSikan describes that the message of NammAzhvAr in this tiruvAimozhi is that worship of BhagavAn is very sweet and of immeasurable delight – sevanam svAdu.
+
+He is skilled in attracting the minds of all jIva-s towards Him, no matter what benefit they seek (1.7.1)
+
+He destroys the effects of all karma-s when one worships Him by keeping Him as a treasure in one's mind (1.7.2)
+
+Meditating on Him and His leelA-s will remove the ignorance and the sorrow associated with samsAra, and will yield the ultimate knowledge needed for liberation (1.7.3)
+
+There is only benefit for the jIva in worshiping Him, and there is absolutely no cause or justification that can be found for not worshiping Him (1.7.4) He helps us in an unending stream of ways to attain His Divine Feet (1.7.5) He gives such great experiences of Himself to the devotee that make it impossible for a devotee to even think of moving away from Him (1.7.6) [[P202]] Through His leelA-s and His kalyANa guNa-s, He ensures that the devotee does not have the slightest desire to leave Him (1.7.7)
+
+BhagavAn Himself is powerless to leave the prapanna's mind because the mind has surrendered to Him through the purushakAratvam of Nappinnai, and He doesn't have the power to displease Nappinnai (1.7.8) It is impossible for the prapanna to leave Him also, since the prapanna who has had the realization of the eternal relationship with Him as His servant, cannot live without having the natural joy of kai'nkaryam to Him (1.7.9) He is One with infinite kalyANa guNa-s that drive away all the sufferings of those who sing the praise of His guNa-s (1.7.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -83,7 +127,7 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P93]]
 
@@ -130,5 +174,63 @@ The Āḻvār through this decade disregards the kevalars ‘one who is situated
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 Easy worshippability apart, the Lord should also be adorable.. We see around quite a few persons whom it is easy to please but we don’t like to court as there is nothing attractive or prepossessing in them. This decad shows that the Lord is highly adorable because of His extraordinary sweetness. As Nampiḷḷai would have it, the Lord is adorable to such an extent that He grows envious of His devotees and wants to adore them, in turn, having Himself tasted the sweetness of adoration. In śloka ‘manujatva tiroitena.........’ of Pādukā Sahaśram, Śrī Vedānta Deśika observes that, unlike the previous Avatāras when the Lord came all alone, He assumed four forms when He came down as Śrī Rāma and the three younger brothers. The purpose behind this was to adore His own pair of sandals which have a high reputation of their own. This He did in His other form as Bharata. Had Rāma come alone, He couldn’t have achieved this purpose.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In sixth decad – nammAzhwAr censures those who worship emperumAn but desire ulterior benefits from bhagavAn who is the supreme master, divine consort of srI mahAlakshmi, abode of all auspicious qualities, being complete in infinite bliss, one who is capable of transforming his devotees to have more bliss than he has. AzhwAr becomes ecstatic thinking about emperumAn‘s quality of bestowing their desired results (though they don’t want him) and explains that devotion towards such emperumAn is the most enjoyable aspect.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In sixth decad – AzhwAr explains the following aspects considering that even if emperumAn is easily worshiped, he is also most enjoyable to establish his relishable nature.
+
+- bhagavAn‘s purity
+- His unsurpassed blissful nature
+- His avathArams are more enjoyable than his form in paramapadham
+- that there is no reason to be separated from such enjoyable emperumAn
+- that he will not disassociate himself from emperumAn
+- even if he wants to leave AzhwAr, AzhwAr would not allow that
+- even if AzhwAr wants to leave, emperumAn will not let that happen
+- even if AzhwAr can be separated, AzhwAr’s heart cannot be taken away from emperumAn
+- there is no question of AzhwAr leaving emperumAn
+- even after eternally enjoying emperumAn, there is no satiation (there will be more desire to enjoy him)
+
+Thus, AzhwAr explained the enjoyable aspect of surrendering unto emperumAn.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr said emperumAn is easily worshipped. Here, he explains that such surrendering to emperumAn is also enjoyable. Surrendering unto bhagavAn is so enjoyable that he himself will desire for it even though he is not suited for surrendering to anyone (as he is the sarvEsvaran – supreme lord).
+
+In  bhagavath gIthA 9.3, emperumAn says “*asradhdhadhAnA: purushA: dharmasyAsya paranthapa \| aprApya mAm nivarthanthE mruthyu samsAra varthmani \|\|*”  (Oh arjuna who can destroy the enemies! Those who have no faithful desire in this upAsanA (path of devotion), instead of reaching me, return to this material realm which causes death (again and again)). bhagavAn said “*asya dharmasya*” because it (devotion towards him) is most dear to him as well. “*aprApya mAm nivarthanthE*” – when I am eagerly waiting to remove their hurdles and lead them to the best path, they seek out self-destruction in this material realm.
+
+nampiLLai then quotes bhagavath gIthA 9.2 “*rAja vidhyA rAja guhyam pavithramidham uththamam \| prathyakshAvagamam dharmyam susukam karthumavayayam \|\|*” (This knowledge (about brahmam) is the top most of all knowledge; best; pure; can make me manifest to your external senses; means for liberation; can be practiced joyfully; imperishable).
+
+bhagavAn is sriya:pathi (divine consort of srI mahAlakshmi), being the abode of all auspicious qualities, being the master of all jIvAthmAs, being the one who blesses bliss to those who approached him as explained in thaiththirya upanishath Anandhavalli “*Esha hyEvAnandhayAthi*” (this paramAthmA gives bliss to jIvAthmA). The bliss acquired by jIvAthmA during/after liberation is due to (being permanently connected to) him only. Since our surrender is also towards him, that is also blissful. Though, this is blissful from the time of approaching emperumAn, how can some people pray for ulterior benefits and leave him? This way AzhwAr censures those kEvalars (ones who are situated in kaivalya nishtai \[enjoying oneself after being liberated\] instead of bhagavath nishtai \[serving bhagavAn\]) and since he sustains himself by the sweetness of being surrendered to emperumAn, he completes the decad explaining the enjoyable nature of surrendering to emperumAn.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

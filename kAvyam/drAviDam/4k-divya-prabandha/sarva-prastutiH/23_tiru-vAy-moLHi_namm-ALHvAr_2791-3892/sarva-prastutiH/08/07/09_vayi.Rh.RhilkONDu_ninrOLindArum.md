@@ -1,7 +1,6 @@
 +++
 title = "०९ वयिऱ्ऱिल्कॊण्डु निन्रॊळिन्दारुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३७ - ०९</summary>
 
 वयिऱ्ऱिल्कॊण्डु निन्रॊळिन्दारुं यवरुम्  
@@ -14,7 +13,7 @@ title = "०९ वयिऱ्ऱिल्कॊण्डु निन्रॊ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उदरे निधाय स्थितान् यावतः उदरे निधाय स्थिताम् एकाम् त्रिलोकीं स्वस्य । उदरे निधाय स्थित-प्रकारेण स्थितं स्वामिनम्, उदरे निधाय स्थिरं निवेशितवान् अहम् मत्या । ॥ ६ ॥
 </details>
@@ -32,7 +31,7 @@ With my cleverness, I made him come to me and keep him in my heart.
 नल्लि) इट्टुकॊण्डॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कुक्षौ धृत्वा स्थित-विधि-मुखान् तद्-वद् अस्मांश् च सर्वान्
 कुक्षौ धृत्वा स्थित-दुरवबोध-त्रि-लोकीं स्विकायाम् ।
@@ -85,7 +84,7 @@ I have consented to get firmly inside me.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 एवं विषयीकारस्य त्वं किम् अकरोः ? इति चेत्, अनुमतिमात्रम् अकरवम् एतावद् एवेत्य् आह ।
 
@@ -93,7 +92,7 @@ I have consented to get firmly inside me.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 उदरे निधाय स्थितान् — जननी, प्रजां यथोदरे निधाय रक्षति, तथा जगद्-रक्षतः क्षत्रियादीन् । यावतः — एतान् क्षत्रियादीन् अपि रक्षतो ब्रह्मादीन् । उदर इत्य्-आदि — क्षत्रियादीन् ब्रह्मादींश् च स्वान्त-निदधतीं त्रिलोकीम् । स्वस्योदरे निधाय — स्वस्य [[संकल्प- सहस्रं कदेशे|संकल्प-सहस्रैकदेशे]] निर्वर्तयन्तम् इत्य् अर्थः । यद्वा, उदरे निधाय स्थितान् [[यावत|यावतः]] उदरे निधाय स्थिताम् एकाम् त्रिलोकीं च स्वस्योदरे निधायेति प्रत्येकं वक्तव्यम् । स्थित-प्रकारेण स्थितं स्वामिनम् — एतेषां सर्वेषां स्वोदरे निधाने ऽपि, केनचिद् विकारेण विना स्थितं सर्वेश्वरम् । स-विभूतिकं सर्वेश्वरं मम हृदये ऽविचलं निवेशितवान् अहम् । मत्या — "एतत्-प्रकारं [[ज्ञातवा' - नित्याहेति|ज्ञातवान् इत्य् आहेति]]" — [[अम्मालवदत्|अम्मालवत्]] । मतिः — अनुमतिर् इति विशेष-परं कृत्वा, "ममानुमति-मात्रेण" इति भट्टार्थः । अयमर्थः — तस्य प्रवेश-समये निरोधं न कृतवान् इति ॥ ९ ॥[^28_1] (मु॰ सं॰ ४३)
 
@@ -102,7 +101,7 @@ I have consented to get firmly inside me.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से भगवत्कृपापात्र बनने पर आपने क्या किया? इस प्रश्न पर आल्वार कहते हैं कि मैंने सिर्फ अनुमति प्रदान की है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -159,5 +158,80 @@ I have consented to get firmly inside me.
 \(i\) To a question, doggedly put to him, suggesting that there ought to be some merit in him for the Lord to bestow on him His grace, of such a magnitude, the Alvar says that the only merit in him is his passive quiescence or mere non-resistance to the influx of His grace. To those sticklers, who have a fad for bargaining and would, therefore, insist upon making the influx of the Lord’s grace contingent upon some kind of initiative in us, the Āḻvār’s own utterances should serve as the eye-opener. Even this consent to the Lord’s reclamation is induced by the Lord’s grace. Therefore it is, this hymnal is replete with expressions like: “Oh, Sire, You have lifted me unto Your holy feet, after duy moulding and reconditioning my mind, so as not to stifle your effort to redeem me”. See also the elucidation in aphorism 110 of ‘Ācārya Hṛdayam’.
 
 \(ii\) By the earthly kings holding, in their stomachs, their subjects, is meant the protection extended by the former to the latter like unto the mother feeding the babe inside her womb. The Lord’s retention, in His stomach, of the exalted Celestials and all the worlds with their contents, also denotes His role, as the universal Protector, a function which He discharges through a mere fraction of His resolve.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, when AzhwAr is asked “What did you do to be accepted by emperumAn in this manner?” he says “I allowed him to do so”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I firmly placed his protection in all manner, in my heart”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vayiRRil koNdu – being a protector (just as a mother would protect a foetus in the womb)  
+ninRu ozhindhArum – kshathriyas (kings)  
+yavarum – brahmA et al (who are greater than the kings)  
+vayiRRil – in a fraction of his svarUpa (true nature)  
+koNdu – having  
+ninRu – standing  
+oru – distinguished  
+mU ulagum – three worlds  
+tham – in his  
+vayiRRil – in a fraction of his vow  
+koNdu – holding  
+ninRa vaNNam – with the svarUpam (which was there prior to that state)  
+ninRa – stood  
+mAlai – the supreme lord  
+madhiyAlE – with the permission (which was granted by him first as said in thiruvAimozhi 5.8.9 “*isaiviththu ennai*“)  
+vayiRRil – inside me  
+koNdu – having  
+manna – to not leave  
+vaiththEn – I placed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having the kshathriyas, brahmA et al who were all considered as protectors, in a fraction of his svarUpa, beholding the distinguished three worlds in a fraction of his vow, the supreme lord stood with his svarUpam; by giving my persmission, I placed such emperumAn inside me to not leave from there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vayiRRil koNdu ninRu ozhindhArum* – kshathriyas et al who would care for their citizens just as a mother would have her child (foetus) in her womb and care for it.
+- *yavarum* – brahmA et al who would care for such kshathriyas as well.
+- *vayiRRil …* – brahmA et al, kshathriyas et al and the three worlds which are all inside him.
+- *tham vayiRRil koNdu* – Conducting them in one thousandth fraction of his vow; alternative explanation – having those protectors who care for others, and the three worlds in his stomach, and protecting them.
+- *ninRa vaNNam ninRa mAlai* – sarvESvara who stood there without any impact to his form even after having all of these in him. I placed sarvESvara who is along with his wealth, in my heart, to not let him leave from there.
+- *madhiyAlE* – \[ammangi\] ammAL explains this as AzhwAr saying “I have known about emperumAn’s nature” \[mathi is explained as gyAnam\]. Alternatively, parASara bhattar explains “*mathi:* implies *anumathi:* (permission) – I simply gave him permission”. That is, AzhwAr saying “When he entered, I simply did not stop him” \[When emperumAn tries to help us, if we don’t stop him, that is sufficient for him to shower his grace. This is termed as aprathishEdham, vilakkAmai – non-prohibition\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्णे उन्नैक्काणक्करुदिऎन्नॆञ्जम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०७ - ०२</summary>
 
 कण्णे उन्नैक्काणक्करुदिऎन्नॆञ्जम्  
@@ -14,7 +13,7 @@ title = "०२ कण्णे उन्नैक्काणक्करुद
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नेत्र ! त्वां द्रष्टुम् अभिलषन् मन्-मनः, संख्या-ग्राहि-चिन्तावत् स्थित्वा आक्रोशति । दिविषद्भिर् मुनिभिः सर्वदा द्रष्टुम् अशक्यम्, अनुपगम्य न तिष्ठेयम् इत्य् अहम् आह्वयामि ॥ २ ॥
 </details>
@@ -33,7 +32,7 @@ but I call you and think that I will not go away unless I join you.
 कण्णा\! नन्न कण्णागिरुववने\! ऎन्दु आऴ्वाररु दुःखदिन्द आतुररागि कृष्णनन्नु कूगि करॆयु त्तारॆ. अवनन्नु काणलू अवने दृष्टियन्नु कॊट्टरल्लवे ऎम्बुदे आऴ्वारर भाव, कण्णा\! निन्नन्नु काणलु नन्नमनवू यावागलू तुडियुत्तिदॆ, अष्टेअल्ल\! निन्नविषयदल्लि इन्नू एनेनो ऎणिसला गदष्टु आसॆगळु नन्नमनस्सिनल्लि तुम्बिवॆ. आदरॆ, मेलिन लोकगळल्लिरुव ब्रह्मामॊदलाद देवतॆ गळू निन्नन्नु सदाकाल काणलाररु. सनकादि महर्षिगळू निन्नन्नु सदा काणबयसिदरू अव रिन्द अदुसाध्यविल्ल. हीगिरुवाग, अल्पनादनानु निन्नन्नु काणलु यावयोग्यतॆयू इल्लदवनु आदरू निन्नन्नु ऒन्दल्लऒन्दुदिन काणदॆ इरलारॆ, निन्नन्नु आश्रयिसदॆयू इरलारॆनु. आद्दरिन्दले हीगॆ कूगि करॆयुत्तिद्देनॆ. ऎन्दु दीनरागि मॊरॆयिडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वां नेत्र ! द्रष्टुं हृदयं ममेच्छन्
 निस्सङ्ख्य-चिन्तं लपति स्थिरं सत् ।
@@ -80,13 +79,13 @@ For, to attain You, I am fully deteimined.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 स्वस्य स्व-मनसश् च विद्यमानं चापल्यम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 नेत्र - मम दृष्टि-भूत ! । त्वां द्रष्टुम् अभिलषत् - निरतिशय-भोग्यं त्वां द्रष्टुम् आशां कृत्वा । नेत्रेणैव नेत्रं द्रष्टुं तिष्ठन्त[^4_2_1] इवायं तिष्ठति भोः । अवलोकन-साधनं नेत्रम्, अवलोकन-विषयश् च स एवेत्य् आह । "चक्षुश् च द्रष्टव्यं च नारायणः" (सुबालोपनिषत्) इत्य् उच्यते किल । तेन तं [[प्राप्ता|प्राप्तः]] किल् अयम् । प्राप्ये नियतिर् इव, अस्य प्रापके नियतिश् च । मन्-मनः - बन्ध-हेतुः सद्-विषयेषु "भोग्यं भोग्यम्" इति त्वरया संचरेत् संसारिणां मनः; अज्ञान-निवृत्तिमद् आनन्दं प्राप्तानां मनः किल, "आश्रित्य वर्द्धस्व" इत्य् उच्यते । संख्येत्यादि - संख्या-ग्राहि-मनोरथ-वत् - बहु-मनोरथान् कृत्वा । "पश्येयम्, अदर्शनेनानुभूतं दुःखं दूरीकुर्यां दास्यं कुर्याम्" इति । स्थित्वाऽऽक्रोशति - निरन्तरम् आक्रोशं करोति । पर-वृत्तिमपि स्वयम् एव आरोपयति । "नेत्रे" इत्य् उक्तत्वात् - "प्रापकः स एव" इत्य् उक्तम्, "त्वां द्रष्टुम्" इत्य् उक्तत्वात् - "प्राप्य-वस्त्व् अपि स एव" इत्य् उक्तम्, "संख्याग्राही" इत्य् उक्तत्वात् - "तेन प्रापकेणेमं प्राप्यं लभेमहि" इति तिष्ठताम् अधिकारिणां यात्रायाः प्रकार उक्तः । दिविषद्भिर् इत्यादि - इदं च मम मनस एव भवतीति - अहम् हस्तम् आकृष्य तिष्ठामि[^4_2_3] किम् ? ब्रह्मादिभिः सनकादिभिश्च सर्वदाविशेषेण द्रष्टुम् अशक्यतया स्थितं त्वाम् अहम् अनुपगम्य निवर्तेय किम् ? "लब्ध्वा पारयामि" इत्य् अहम् आक्रोशामि । "लब्ध्वा पारयेयम्" इत्य् अयम् किम् अवलम्ब्य वदति ? इति चेत्, "विलक्षण-देश-वासिनः, स्वेषाम्" इति किञ्चिद् धस्त-मूल्यवन्तश् च, अतो विलम्ब-हेतुर् अस्ति तेषाम्; तथाविध-किञ्चिद्-धस्त-मूल्य-शून्यानां विलम्ब-हेतुर् अस्ति किम् ?" इत्य् आक्रोशामि । अनुपगम्य न तिष्ठेयम् - तस्य प्राप्त्य्-अभावे ऽहं धर्तुं न [[शक्तोमि|शक्नोमि]], अयम् आत्तान्निर्वाहः । "अनुपगम्य न तिष्ठेयम्" इति - महाविश्वास उच्यते । तेषां विलक्षण-देश-स्थत्वात् क्रमेणोद्धारः सम्भवति; तथा विना, संसारे निरोधं प्राप्य स्थितानां किल त्वरयोद्धारः कर्तव्यः । यत उद्धार आवश्यकस् तत्र स्थले स्थितो ऽहम्; उद्धारः कर्तव्य इत्य् अतिष्ठम्; उद्धर्ता स्वयम् एव अतिष्ठत्; उद्धारे कृते प्राप्तिः स्वस्य इति स्थितम्; एवं च सति, मम का वा अन्यथा-सिद्धिर् अस्ति ? ॥ २ ॥
 
@@ -98,7 +97,7 @@ For, to attain You, I am fully deteimined.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीसूरि, अपने मनमें विद्यमान चपलता को इस गाथा से वर्णन कर रहे हैं ।
 हे मेरे नेत्रस्वरूप ! आपके दर्शन का अभिलाषी, असंख्य मनोरथ करने वाला मेरा यह
@@ -164,5 +163,82 @@ For, to attain You, I am fully deteimined.
 \(ii\) The many thoughts pondered over by the Āḻvār’s mind are but the different ways or facets of God-enjoyment, as set out by Saint Rāmānuja in ‘Śrī Vaikuṇṭha Gadya”, in the string of Ślokas from ‘Kadhā ahaṃ’, up to ‘āsām vartayitvā’. The Alvar’s mind cries out and thus discharges the function of the tongue as well.
 
 \(iii\) True it is, that the Lord is not easily attainable even by Brahmā and other Celestials and sages of the eminence of Sanaka, Sanandana etc. And yet, the Āḻvār is intent upon gaining access to the Lord, who could certainly break all precedents and get within the Āḻvār’s reach, even as He had dowered on him, out of His spontaneous grace, perfect knowledge, shorn of doubt, despair, discrepancies and deviations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr mercifully explains his and his heart’s desire.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNE – Oh my vision (being the one who helps me see)!  
+unnai – you (who are the means) only  
+kANa – to constantly see and enjoy  
+karudhi – considered
+
+(being more desirous than I)  
+en nenjam – my heart  
+eNNE koNda – in many ways  
+sindhaiyadhAy – desiring
+
+(due to the eagerness in seeing, eliminating the hurdles and serving)  
+iyambum – will cry out;  
+nAn – I (who am the owner of the senses)  
+viNNOr – for brahmA et al  
+munivarkku – for sanaka et al  
+enRum – always  
+kANbu ariyAyai – you who are difficult to be seen  
+naNNAdhu ozhiyEn – will not give up before attaining  
+enRu – being determined  
+azhaippan – will call out (due to the great eagerness).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my vision! My heart will cry out only considering to see you and enjoy you, desiring in many ways. I will call up being determined and say “I will not give up before attaining you, who are always difficult to be seen by brahmA et al and sanaka et al”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNE* – Oh my vision!
+- *unnaik kANak karudhi* – To see you who are greatly enjoyable.  He is planning to see his eyes \[bhagavAn who is his vision\] with his \[external\] eyes. He says that the means to see emperumAn and the object that is seen are both emperumAn himself; it is said in subhAlOpanisath “*chakshuScha dhrashtavyancha nArAyaNa:*” (both the eyes and the object which is seen are nArAyaNa). AzhwAr is of the nature to attain emperumAn through himself. For AzhwAr, just as there is a norm for the goal which is attained, there is a norm for the means as well.
+- *en nenjam* – The heart of samsAris will be the cause for bondage and will remain too eager in worldly pleasures; the heart of those who were blessed with divine knowledge and devotion by bhagavAn himself as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*“, will say as in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise).
+- *eNNE …* – Having countless desires; having many desires such as “I should see, I should have sorrows of not seeing him, removed and I should serve him”.
+- *ninRu iyambum* – Will constantly call out. It \[mind\] is assuming the actions \[of soul\] upon itself. By “*kaNNE*“, it is established that he is the means; by “*unnaik kANa*“, it is established that he is the goal; by “*eNNE koNda*“, the practice of a qualified person who thinks “I should attain the goal through the means”, is explained.
+- *viNNOr …* – Am I giving up thinking that this is the situation only for my heart? Will I not attain you who are always difficult to be seen for brahmA et al and sanaka et al? I am calling out thinking “I will certainly attain him”. How is he thinking that he will certainly attain him? I am calling out thinking “Since they are living in distinguished abodes and are having their own abilities, there is a possibility for delay in attaining him; but for those who have no abilities, will there be any delay?”
+- *naNNAdhu ozhiyEn* – I cannot sustain myself if I don’t attain him. This is AyththAn’s explanation. AzhwAr is revealing his mahAviSvAsam (unflinching faith) in “*naNNAdhu ozhiyEn*“. Since they \[brahmA et al\] are residing in distinguished abodes, they can be rescued through a proper process \[such as bhakthi yOgam, which will take a long time to fructify\]; unlike them, AzhwAr who is caught in samsAram, should be rescued quickly. I am in the place which is apt for rescue; I also desired to be rescued; he is the saviour; if he protected me, he will be the beneficiary; this being the situation, what is the reason \[for me to suffer here\]?
+</details>
 </details>
 </details>

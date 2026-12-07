@@ -1,7 +1,6 @@
 +++
 title = "१० उण्डुमुमिऴ्न्दुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७६ - १०</summary>
 
 उण्डुम् उमिऴ्न्दुम् कडन्दुम्  
@@ -18,7 +17,7 @@ title = "१० उण्डुमुमिऴ्न्दुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 निगीर्योद्गीर्य क्रान्त्वा चोद्धृत्य शयित्वा स्थित्वा, परिगृहीतालङ्कारेण वैलक्षण्येनोपविश्य संश्लेषं कृत्वा । दृष्ट-प्रकारेण स्वस्यैव लोका इति वक्तुं योग्यतया स्थितम्, उदार-द्राविडं [[कतु|कर्तुं]] कृतवान् दासानाम् आनन्द-मेघम् ॥ १० ॥
 </details>
@@ -39,7 +38,7 @@ that are a flood of pleasure for his devotees:
 कबळिसियू, उगुळियू, नडॆदू, हिडिदॆत्तियू, मलगियू, निन्तू, पडॆदुकॊण्ड सौन्दर्यदिन्द इरुत्ता, घनतॆयिन्द कूडियू, तोरिकॊण्ड सामर्थ्यदिन्द लोकगळॆल्लवू तन्नदे ऎन्नुवन्तॆ, इरुववनन्नु \(निन्तिरुववनन्नु\), सुन्दरवाद तमिळिनल्लि हॆणॆयलु पुण्यमाडिद्देनॆ. पादसेवकरिगॆ आनन्दद मळॆये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[भुक्तवोद्गीर्य|भुक्त्वोद्गीर्य]] च वि-क्रमन्न् अपि कृतोद्धारः शयित्वा स्थितः
 स्वेनाङ्गीकृत-दिव्य-विग्रह-युतः [[प्राप्तेपवेशो|प्राप्तोपवेशो]] भुवः ।
@@ -137,13 +136,13 @@ Acts which, on the fact, proclaim Him as Sovereign Supreme.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 तस्य चेष्टितानि सर्वाणि मद्-वाचि यथा ऽन्तर्भवेयुस् तथा काव्यं गातुं समर्थस् सन्, प्राप्त-विषये वाचिकं दास्यं कर्तुं योग्यो जातः, किञ्च श्रीवैष्णवानाम् आनन्दावहो ऽपि जात इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 निगीर्य - प्रलयापदि श्रीमद्-उदरे निधाय रक्षित्वा । उद्गीर्य - श्रीमद्-उदरे स्थित्वा मिथः [[सम्मर्द|सम्मर्दं]] यथा न प्राप्नुयात् तथा बहिर्-लोक-प्रकाशं निर्गमय्य । क्रान्त्वा च - [[महाबलिसदृशा|महाबलि-सदृशाः]] गृध्र-वद् अपहरन्ति चेत् सीमा-सञ्चारं कृत्वा गृहीत्वा ।
 उद्धृत्य - प्रलयाक्रान्तां भूमिं महावराह-रूपो ऽण्डभित्ति-पर्यन्तं निमज्योद्धरन्न् उत्तीर्य । शयित्वा - 'बाहु भुजगभोगाभम् उपधायारिसूदनः । अञ्जलिं प्राङ्मुखः कृत्वा प्रतिशिश्ये महोदधेः (रा॰ यु॰ २१.९) ॥ ' इति शयन-मात्रेण यथा लङ्का ऽपगच्छेत् तथा, एकः समुद्र एकेन समुद्रेण स्पर्धित्वा शयान इव समुद्र-तीरे ऽशेतेति यत् तद् उच्यते । स्थित्वा - 'अवष्टभ्य च तिष्ठन्तं ददर्श [[धनुरूजितम्|धनुर् ऊर्जितम्]]' (रा॰ कि॰ १८.२५) इत्य् उक्ता ऽवस्थितिः । परिगृहीतालङ्कारेण वैलक्षण्येनोपविश्य 'उटजे रामम् आसीनम्' (रा॰ आ॰ १६.२५) इत्य् उक्त उपवेशो वा [[क्षात्रालङ्ककारेण|क्षात्रालङ्कारेण]] सहैकादश-सहस्र-संवत्सराणि स्थितस्य स्थितिर्वा । संश्लेषं कृत्वा - एकादश-सहस्र-संवत्सर-पर्यन्तम् अन्तःपुर-विभूतेः भूमेः रक्षण-करणात् श्री-भूमि-देवीम् [[मालि गितुम्|आलिङ्गितुम्]], तया सह मिलित्वा । दृष्ट-प्रकारेणेत्य् आदि प्रमाणेन न ज्ञातव्यम्, अनाद्य्-अनुभवेन 'तस्यैव शेषम्' इति शक्यं ज्ञातुम्; कश्चिद् एकं क्षेत्रम्, कृष्ट्वा तत्र क्रमुकम् आरोप्य गोमयादिकं विकीर्य कृषिं करोति चेत् 'इदम् अस्येति' ज्ञायते किल । 'निर्मितम् आरामं पश्यन्तु महद्भिर् देवैर् युक्ता त्रिलोकी' (स॰ ६३.५) इत्य् उच्यते । उदार-द्राविडं कर्तुं कृतवान् -
@@ -155,7 +154,7 @@ Acts which, on the fact, proclaim Him as Sovereign Supreme.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीप्रभु की समस्त चेष्टायें, जिस प्रकार मेरी वाणी के विषय बन जायें, उस प्रकार काव्यगान करने में समर्थ होकर में भगवद्विषय में वाचिक कैंकर्य करने लायक तथा श्रीवैष्णवों का आनन्ददायक ही बन गया हूँ; यह विषय, प्रस्तुत गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -222,5 +221,93 @@ Acts which, on the fact, proclaim Him as Sovereign Supreme.
 \(i\) The Āḻvār feels doubly blessed, in that he not only renders service unto the Lord, by word of mouth, (Vācika Kaiṅkarya) but also regales His devotees, through his hymns. The Lord’s wondrous deeds and marvellous achievements, the Āḻvār recounts rapidly but with great ease. The Lord sustained, in His stomach, all the worlds, for the duration of the deluge and then let them out; He measured the worlds in three strides and on another occasion, retrieved the Earth from the ocean; He prostrated in front of the Indian ocean, invoking the help of the king of the ocean to bund it and cross over to Laṅkā and stood victorious, after Rāvaṇa was slain, granting audience to the Celestials, gathered in the outer space. After His return from exile Śrī Rāma ruled this land for eleven thousand years and thus graced the earth, rather held Mother Earth in His embrace. All these deeds of the Lord clearly establish His Sovereignty over the entire Universe, even as we recognise the earthly owners of lands from their various dealings, connected with the lands.
 
 \(ii\) The Āḻvār is the joyous cloud, unleashing the rain of joy upon the Lord’s devotees through Tiruvāymoḻi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram, AzhwAr enjoys the sweetness of his own pAsurams and says “Those SrIvaishNavas who are dear to emperumAn, How joyful they will be on hearing these pAsurams!”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I am fortunate to sing the praises of emperumAn who has heart-captivating activities for the protection of the entities he is pervading, for the pleasure of his devotees”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “Being capable of singing his praises to have all his activities contained in my words, not only did I serve in the apt matter \[singing emperumAn‘s glories\], I also brought happiness for SrIvaishNavas”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNdum – placed in \[his\] stomach  (during total deluge)  
+umizhndhum – (subsequently) spat out  
+kadandhum – measured and placed under his foot (to remove any thought of any other person being the owner)  
+idandhum – lifted up (during intermediary deluge, in the form of varAha)  
+kidandhum – (as said in “*prathiSiSyE mahOdhadhE:*“, at the seashore) laid down  
+ninRum – stood (giving dharSan to the dhEvathAs after killing rAvaNa as said in “*avashtabhya cha thishtantham*“)  
+koNda – returned \[to ayOdhyA\] and accepted the throne  
+kOlaththodu – with that divine attire  
+vIRRirundhum – sat  
+maNam – daily festivities  
+kUdiyum – being united (with mother earth) and ruled over  
+kaNda – as visibly seen in these cases  
+ARRAl – his activities
+
+(Without even seeking for the pramANam “*pathim viSvasya*“)  
+ulagu – world  
+thanadhE – subservient to him  
+ena – as praised by the whole world  
+ninRAn thannai – on sarvESvara who stood  
+vaN thamizh – the dhrAvida prabandham which is distinguished and practicable by all  
+nURka – to compile  
+nORREn – acquired the puNya (virtue) (of his acknowledgement);  
+adiyArkku – for the \[pleasure of the\] bhAgavathas who are his servitors
+
+(this prabandham)  
+inba mAri – cloud which rains joy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn placed the world in \[his\] stomach, spat it out, measured it and placed it under his foot, lifted it up, laid down \[as SrI rAma\], stood \[victorious against rAvaNa\], returned \[to ayOdhyA\] and accepted the throne, sat with that divine attire, being united (with mother earth) and ruled over the world with daily festivities; as visibly seen in these cases, his activities showcase that the world is fully subservient to him; I acquired the puNya (virtue) (of his acknowledgement) to compile the dhrAvida prabandham which is distinguished and practicable by all, on sarvESvara who stood praised by all the world, for the \[pleasure of the\] bhAgavathas who are his servitors.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNdum* – Protecting the world by placing it in his stomach during total deluge.
+- *umizhndhum* – Releasing them outside so that they don’t get cramped inside his divine stomach forever.
+- *kadandhum* – When persons like mahAbali steal the earth like an eagle catching its prey, he crosses the boundaries and rescues it.
+- *idandhum* – When deluge consumes the earth, emperumAn assumed the form of mahA varAha and lifted up the earth from the walls of the aNdam (oval shaped universe of 14 layers).
+- *kidandhum* – As said in SrI rAmAyaNam yudhdha kANdam 21.6 “*bAhum bhujagabhOgAbhamudhAyArisUdhana: \| anjalim prAngmukha: kruthvA prathiSiSyE mahOdhadhE: \|\|*” (SrI rAma, annihilator of his enemies, saluted the ocean facing east, placed his arm which resembles the body of a snake, as support/pillow for his head, laid down in front of the ocean), laid down in a posture which in itself will destroy lankA, like one ocean is angry with another, stayed in the seashore.
+- *ninRum* – He stood as said in SrI rAmAyaNam kishkinthA kANdam 19.25 “*avashtabhya cha thishtantham dhadharSa dhanurUrjitham*” (thArA saw SrI rAma who stood with the majestic bow).
+- *koNda kOlaththodu vIRRirundhum* – his presence as said in SrI rAmAyaNam ayOdhyA kANdam 99.25 “… *utajE rAmamAsInam …*” (SrI bharathAzhwAn saw SrI rAma wearing clothes of bark of tree, having matted hair etc in the hermitage). Alternatively, it explains – SrI rAma ruling over in the form of an emperor for 11000 years.
+- *maNam kUdiyUm* – As he protected SrI bhUmi dhEvi who is his divine companion, for those 11000 years, being united with her.
+- *kaNda ARRAl* … – We don’t need any pramANams (authentic texts) to establish his supremacy; just his personal command over the world is sufficient to understand that “this world is under his control”; when a person \[farmer\] ploughs the land, sows seeds in it, waters them and takes care of them \[for a period of time\], one can understand that “he is the owner”; AzhwAr himself says in thiruvAimozhi 6.3.5 “*peydha kAvu kaNdIr perundhEvudai mUvulagu*” (the three worlds (upper, middle and lower worlds) which are having great dhEvathAs like brahmA, rudhra et al, is the creation of thiruviNNagar emperumAn).
+- *vaN thamizh nORka nORREn* – I am blessed to sing thiruvAimozhi. vaN thamizh – udhAra (magnanimous); those who recite the pAsurams will be blessed with all benefits. Alternatively – though these pAsurams are ancient, due to being revealed through AzhwAr, they appear fresh and clear. SrI rAmAyaNam bAla kANdam 4.7 “*chiranirvruththamapyEthath prathyakshamiva dharSitham*” (Though this happened long ago, it appears as if it is happening now). kaNda ARRAl implies “This is visible in front of our own eyes”.
+- *adiyArkku inba mAriyE* – Aren’t these pAsurams sung to praise sarvESvara \[yes\]? They are also giving joy to SrIvaishNavas.
+- *inba mAri* – Cloud which showers happiness. Seeing how enjoyable this is for me, how enjoyable will this be for those who are favourable towards emperumAn? He himself said in thiruvAimozhi 9.4.9 “*thoNdarkkamudhuNNAch chol mAlaigaL sonnEn*” (I have sung these garlands of words, to be drunk as nectar for the devotees).
+</details>
 </details>
 </details>

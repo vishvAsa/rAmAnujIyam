@@ -1,7 +1,6 @@
 +++
 title = "०९ कूट्टुदि निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१९ - ०९</summary>
 
 कूट्टुदिनिऩ् कुरैगऴल्गळ् इमैयोरुम्  
@@ -18,7 +17,7 @@ title = "०९ कूट्टुदि निन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 योजयेस् तव शब्दायमान-चरणाव् अनिमिषा नाश्रयेरन् यथा तथा कृत्वा, नर्तयसि त्वं नाग-शयन! दासो ऽपि तज् जानामि । अनुरागं सर्वं हापयित्वा मां त्वच्चरणाव् एव वहन् यथा संचरेयम्, श्रीचरणयोर् [[यजितवानहमपश्यम्|योजितवान् अहम् अपश्यम्]] । ॥ ६ ॥
 </details>
@@ -40,7 +39,7 @@ that others cannot find: I see you now:
 शेषशयनने, निन्न आभरणगळिन्द अलङ्कृतवाद तिरुवडिगळन्नु जोडिसिद्दी. देवतॆगळू पूजिसद हागॆ माडि आडिसुत्ती. दासनाद ननगॆ ईविषय तिळिदिदॆ. नन्न ऎल्ला बगॆय आशॆगळन्नू बिडिसि, नन्नन्नु निन्न तिरुवडिगळन्ने तलॆयमेलॆ हॊत्तु अलॆदाडुवन्तॆ, सेरलु साध्यवल्लद निन्न तिरुवडिगळन्नु नानु कण्डुकॊण्डॆनल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 1. "कृतितया" इति पाठः ।
 2. श्लोकस् समग्रो ऽपि साक्षात्-स्वाम्यादृतार्थ-परश् चेद् एवं भवेत् —
@@ -136,13 +135,13 @@ That I may on my head bear them and roam about.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 अस्य संसारानुसन्धानजन्यानां सर्वेषां व्यसनानां निवृत्तये, श्रीमल्-लोके स्थितिं प्रादर्शयत्, तां दृष्ट्वाऽनुभवं प्राप्त इति तृप्तो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 योजयेस् तव शब्दायमान-चरणौ - लघवो ऽपि भवन्तु, ये तव प्रियास् तांस् त्वच्चरणयोर् योजयेः । शब्दायमानेत्य् आभरण-ध्वनिर् उच्यते । अनिमिषा इत्यादि
 
@@ -151,7 +150,7 @@ That I may on my head bear them and roam about.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आल्वार के, संसार के अनुसन्धान से उत्पन्न सभी दुःखों की निवृत्ति के लिये उन्हें भगवान् ने इसी लोक में श्रीवैकुण्ठ की स्थिति का साक्षात्कार कराया; तब वे तृप्त होते हैं; यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -213,5 +212,97 @@ That I may on my head bear them and roam about.
 \(i\) The Lord having revealed to the Āḻvār the glorious setting in Heaven, he rejoices.
 
 \(ii\) Śrī Rāma gave to Bharata only a pair of wooden sandals. But the Lord has now made it possible for the Āḻvār to bear His very feet on his head, and move about. The Āḻvār’s joy, therefore, knows no bounds. The observations made by the Āḻvār, in this song, about the Lord’s ways are not based on hear-say but on his personal experience.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram, emperumAn mercifully manifests his divine presence in thirunAdu (paramapadham) to AzhwAr to eliminate all of AzhwAr’s grief; AzhwAr, having seen it and having mercifully given up his attachment for all other matters says “you have presented your divine feet which are difficult to attain; I have enjoyed that” and feels satisfied.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nI – you (who is omnipotent)
+
+(those who are desired by you to be at your divine feet, even though they may be unqualified)  
+kurai – perfectly enjoyable  
+nin kazhalgaL – at your divine feet  
+kUttudhi – please accept me
+
+(if one tried to see, by one’s own effort)  
+imaiyOrum – (greatly knowledgeable) dhEvas  
+thozhA vagai – to not see and enjoy you  
+seydhu – doing  
+Attudhi – agitate them;  
+aravu – thiruvananthAzhwAn (the leader among devotees)  
+aNaiyAy – Oh one who is having as bed!  
+adhu – your nature of being easy to be attained and difficult to be attained with respect to devotees and others respectively.  
+adiyEnum – I too who am a servitor  
+aRivan – knows;
+
+(How so?)  
+vEtkai ellAm – affection in worldly matters  
+viduththu – eliminating with the trace  
+ennai – me who have great desire towards you and cannot live without you  
+thiru – perfectly enjoyable  
+un adi – your divine feet  
+sumandhu – holding them on my head  
+uzhala – to follow you as said in “*yEna yEna dhAthA gachchathi*” (wherever the master goes)  
+kUtta – to reach (even for the most knowledgeable)  
+ariya – difficult  
+thiruvadikkaL – at the divine feet  
+kUttinai – you accepted.  
+nAn kaNdEn – I saw (it in front of me) and enjoyed  
+E – certainly
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You please accept me at your perfectly enjoyable divine feet. If one tried to see, by one’s own effort, you make sure that even dhEvas do not see and enjoy you and agitate them; oh one who is having thiruvananthAzhwAn as bed! I too who am a servitor, know your nature of being easy to be attained and difficult to be attained with respect to devotees and others respectively.  Eliminating my affection in worldly matters with all traces, you made me, who have great desire towards you and cannot live without you, hold your perfectly enjoyable divine feet on my head and follow you as said in “*yEna yEna dhAthA gachchathi*” and accepted me at the divine feet which are difficult to reach; I certainly saw (it in front of me) and enjoyed this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUttudhi nin kurai kazhalgaL* – Even if unqualified, you accept those who are dear to you, at your divine feet. kurai – greatness or the sound of the ornament.
+- *imaiyOr* … – Even brahmA et al, if you don’t consider them to be acceptable, you will agitate them so that they don’t reach you.
+- *aravaNaiyAy* – This is an example for “*kUttudhi*” \[those who are with him irrespective of their knowledge – since AdhiSEsha is in a reptile form, he is considered as less intelligent in layman terms\].
+- *adiyEnum adhu aRivan* – I know your nature which is well revealed in scriptures of this world (ithihAsams and purANams).
+
+How did you know \[Did you know through SAsthram\]?
+
+- *vEtkai ellAm viduththu* – Before, whatever that was not related to you, did I not desire for all of them? Is there anything that I have not desired in your \[material\] world? Did you not remove my attachments as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum viradhaththai nalvIdu seydhu*” (my attitude of leaving you citing any reason, was reformed by you)?
+- *un thiruvadiyE sumandhu uzhala* – To have all the attachments I had in worldly matters (before), at you (now), holding on to your divine feet only and having that only as my routine.
+- *kUttariya* … – You accepted me at your divine feet which are difficult to attain by self-effort of even great personalities. I am not saying these based on hearsay, but based on personal experience \[nAn kaNdEn\].
+</details>
 </details>
 </details>

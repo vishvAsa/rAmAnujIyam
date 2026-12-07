@@ -383,7 +383,7 @@ Esto **es** también lo que **prescribe** la tradición religiosa.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 यथाधिकरणं प्रभुर्यजन दान होमार्जना भरन्यसन भावना प्रभृतिभिस्समाराधितः ।
 

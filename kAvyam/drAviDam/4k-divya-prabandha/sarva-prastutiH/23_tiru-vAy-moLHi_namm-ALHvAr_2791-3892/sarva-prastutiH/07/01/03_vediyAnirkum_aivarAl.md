@@ -1,7 +1,6 @@
 +++
 title = "०३ वेदियानिर्कुम् ऐवराल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५५ - ०३</summary>
 
 वेदियानिर्कुम् ऐवराल् विनैयेनै मोदुवित्तु उन्तिरुवडि  
@@ -14,7 +13,7 @@ title = "०३ वेदियानिर्कुम् ऐवराल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 बाधमानः पञ्चभिः पापिष्ठ मां बाधयित्वा त्वच्-चरण, साधनाभाव-प्रकारं त्वं प्रतिरुध्य किं लब्धवान् असि हन्त । आदि-भूत्वा विस्तृत-[[भूमि|भूमिं]] सृष्ट्वा [[भुक्त्वोद्गीर्य|भुक्त्वोद्गीर्य]] क्रान्त्वोद्धृतवन्, ज्योतिर्मय [[दीर्धकिरीटजुष्ट|दीर्घ-किरीट-जुष्ट]] ! दासस्य मम [[मधुसूदन|मधु-सूदन]] ॥ ३ ॥
 </details>
@@ -37,7 +36,7 @@ O Madhusudana, I am your devotee.
 हिन्दिन पद्यगळल्लि आऴ्वाररु “नन्नन्नु इन्नू एकॆ ई प्रकृतिय सम्बन्धदल्ले (ई शरीर दल्ले) इट्टिद्दीयॆ?” ऎन्दु केळिद्दक्कॆ, स्वामियु, “आऴ्वाररे\! निम्मन्नु इन्नू ई भूमियल्ले इट्टि रुमदक्कॆ ऒन्दु मुख्यकारणविदॆ. नीम आरम्भिसिद तिरुवाय्मॊऴियन्नु नीवे पूर्णगॊळिस बेड वे? ऎन्दनष्टे\! (इदु आऴ्वारर कल्पनॆ). ईग आऴ्वाररु मत्तॆ अदे प्रश्नॆयन्नु बेरॆ रीतियल्लि केळुत्तारॆ. “ऒडॆया\! नन्नन्नु हीगॆ इन्द्रियगळ जॊतॆयल्लिट्टु हिंसिसुमदरिन्द निनगॆ ईवरॆगॆ एनु प्रयोजनवायितु? नीनु धरिसि रुव हॊळॆयुव ऎत्तरद किरीटवे नीनु सर्वेश्वरनॆन्दु सारुत्तदॆ. निनगॆ बेकादुदॆल्लवू निन्न बळिये इदॆ. हागिरुवाग नन्नन्नु हिंसिसि निनगागुव प्रयोजनवेनु? हागॊन्दु प्रयोजनम निनगॆ बेकागिद्दरॆ, अदन्नु नीनु बेरॊन्दु रीतियल्लि पडॆयबारदे?” नीनु प्रळयकालदल्लि ई भूमियन्नु इडियागि नुङ्गि, निन्न हॊट्टॆयल्लिट्टुकॊण्डु, मत्तॆ सृष्टिकालदल्लि अदन्नु निन्न हॊट्टॆयिन्दले हॊरतॆगॆदु, मुन्दॆ वामन-त्रिविक्रम अवतारगळल्लि अदन्नु निन्न दिव्यपादगळिन्द अळॆदु, निन्न पराक्रमवन्नु मरॆदवनल्लवे? मत्तॊम्मॆ रक्कसनॊब्ब अदे विशालवाद भूमियन्नु ऒन्दुसण्ण उण्डॆयन्तॆ माडि, समुद्रदडियल्लि बच्चिट्टाग, वराह नागि अवतरिसि, मेलक्कॆत्तिदवनल्लवे? ऒन्दे ऎरडे निन्नलीलॆ? मधु ऎम्ब राक्षसनन्नू कॊन्द निनगॆ, निन्नॊडनॆ बरलु ननगिरुव तडॆगळन्नु नीगुमदु असाध्यवे अय्यो\! नन्नन्नु रक्षिसबेकाद नीने नन्नन्नु हिंसिसि, दुःख पडुवन्तॆ माडुत्तिद्दीयॆ\! नानु अष्टॊन्दु पापगळन्नु माडिद्देन ल्लवे\! अदू सरिये.” ऎन्दु अळुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पञ्चाक्षैर् अति-बाधकैर् अघ-युतं मां पीडयित्वा तव
 श्री-पादाश्रय-सिद्धि-नष्टम् इह मां रुन्धन् बताप्नोषि किम् ? ।
@@ -86,13 +85,13 @@ Alas! this sinner knows not how, by this, You do profit.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 जगतः सर्व-विध-रक्षकः सन् मां त्वच्-चरणौ यथा न प्राप्नुयां तथेन्द्रियैर् बाधयसि चेत् तव किं प्रयोजनं स्यात् ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 बाधमानैः - समीचीनं सर्वास्व् अवस्थासु दास्यं कर्तुम् आशां कृतवान् । 'सहचारी स्थित्वे' (स॰ ३.३.१) ति मनोरथः सर्वो ऽप्य् एतेषां दास्यं कर्तुम् उपयुक्तो जातः । बाधमानैः - वेदनाम् एव कुर्वद्भिः । 'यावज्-जीवम् अग्निहोत्रं जुहुया' (यजुषि २२५६) इत्य् उक्तौ 'सायं प्रातर्' इति कश्चन काल-विशेषो नियमितः किल; प्रकृते न तथा सर्वास्व् अवस्थास्व् अपि दास्यं कर्तुम् उक्तं सर्वम् एतेषां दास्यं कर्तुम् अनुकूलं जातम् । पापिष्ठं [[माम|माम् -]] भोगार्थं कृतो मनोरथः सर्वो ऽपि क्लेशानुभव-निदानं जातः । त्वच्-चरण-साधनाभाव-प्रकारं त्वं प्रतिरुध्य - कीदृशी सम्बन्ध-गाढता । स्वस्य दोषेणापि स उपालभ्यते भोः ! सम्बन्धस् तादृशः । साधनानुष्ठाने कृते फलं [[प्रतिरुन्धानानिव|प्रतिरुन्धानम् इव]] वदति पश्य । त्वच्-चरण-साधनाभाव-प्रकारं त्वं प्रतिरुध्य । किं लब्धवान् असि मम स्वरूपस्य नाश एव अपेक्षितः । मयानुभूयमानेन व्यसनेन तवैकं प्रयोजनं भवति चेन् मम तद् एव अलम् । तुभ्यम् एवावस्थानं [[किंल|किल]] ममापेक्षितम् | जलान् मत्स्याव् इव उद्धृतौ' (रा॰ अ॰ ५३.३१) इत्य् उक्तवान् बाल-स्वामी; दुर्वाससि आगते, '[[स्वामिन|स्वामिनः]] एकम् अवद्यं मा भूत्' इति स्व-दुःखम् अनवलोक्य गतः किल । किं लब्धवान् असि - [[श्रीभरतसूरि|श्री-भरत-सूरिः]] त्वत्-सत्य-प्रतिज्ञत्वाय विश्लिष्य निहितवान् असि ममावस्थितेः तव किं प्रयोजनम् अस्ति । हन्त - स्व-प्रयोजन-शून्य-परानर्थैक-प्रयोजन-बाधापादनाय [[नायाजाये|अजाये]] । रक्षणैक-प्रयोजनक-स्थितिमान् नृशंस-वद् भवति हि । आदिर् इत्य्-आदि - किञ्चित्-प्रयोजनाभावे ऽपि रक्षिता खलु त्वम्, एवं सति तवेदम् उचितं किम् ? श्री-किरीट-प्रभृति-दिव्याभरणानि धृत्वा नित्य-सूरीणां मध्ये स्थातुं योग्यस् त्वं जगद्-कारण-भूतः सन् वैशाल्य-वतीं [[भूमि|भूमिं]] सृष्ट्वा, पश्चात् प्रलयापद्य् आगतायाम् उदरे निधाय, अनन्तरं बहिर्-लोक-प्रकाशं बहिः कृत्वा, पुनश् च महाबल्य्-अपहृतां सीमा-चङ्कमणं कृत्वा गृहीत्वा, पुनर् नैमित्तिक-प्रलये महा-वराहो भूत्वोद्धरन्न् आरुह्य, एवं प्रकारैः सर्व-रक्षण-कृन् न भवसि किम् ? । दासस्य ममेत्य्-आदि - अयं रक्षक इत्य् अत्राग्रे किञ्चिद् अन्विष्य वक्तव्यं किम् ? मधुम् इव ममेन्द्रिय-वश्यताम् अद्य विनाशितवान् किल । स्व-प्रकारान् प्रदर्श्य मम बहिर्-विद्यमाना [[वासना|वासनां]] निवर्त्य, इदानीं हस्तालभ्यतया तिष्ठतीत्य् अयम् एव दोषः ॥ ३ ॥
 
@@ -101,7 +100,7 @@ Alas! this sinner knows not how, by this, You do profit.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! आप इस जगत् के सब प्रकार से रक्षक होते हुए भी मुझे आपके पादारविन्दों से विमुख करने वाली इन इन्द्रियों के द्वारा पीडित कर रहे हैं, इससे आपका कौन-सा प्रयोजन सिद्ध होगा ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -163,5 +162,95 @@ Alas! this sinner knows not how, by this, You do profit.
 \(i\) The Scriptures enjoin that the Brahmins should tend the ritualistic (sacramental) fire throughout life and stipulate the morning and the evening as the periods during which it should be done. The Āḻvār, however, yearned to serve the Lord all his life without any intermission whatever. But what is happening? He is cruelly dominated by the wayward senses without break.
 
 \(ii\) The wondrous deeds of the Lord, mentioned in this song reveal Him as the Benign Sustainer, but the question now is, why He does not play the same beneficent role, in the case of the Āḻvār also, without keeping him under the terrific clutches of the malignant senses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “While you are the protector for the universe in all manner, what benefit is there for you to torment me with the senses and stop me from attaining your divine feet?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Adhi – the root cause  
+Agi – being  
+agal – very expansive  
+idam – universe  
+padaiththu – create  
+uNdu – protect by placing in stomach (during deluge)  
+umizhndhu – spit out (subsequently)  
+kadandhu – measured (to eliminate others’ claim of ownership)  
+idandhu – dig out (as varAha during intermediary deluge)
+
+(due to these)  
+sOdhi – radiance (revealing his supremacy over all)  
+nIL – having tallness  
+mudiyAy – one who is wearing the crown  
+thoNdanEn – to me who is desirous of enjoying you  
+madhusUdhananE – oh one who is capable of eliminating my hurdles like you eliminated \[the demon\] madhu!  
+vEdhiyA niRkum – those who pierce through me to torment me  
+aivarAl – with the five senses  
+vinaiyEnai – me who is sinner (in being unable to be protected by you)  
+mOdhuviththu – to be affected  
+un – you (who is protector of all)  
+thiruvadi – divine foot  
+sAdhiyA vagai – to not attain  
+nI – you  
+thaduththu – stopping  
+en – what benefit  
+peRudhi – you get?  
+andhO – alas! Implying “the saviour has turned to be the tormentor”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being the root cause of the expansive universe, created it, protected by placing in his stomach, spat it out, measured it and dug it out; oh one who is wearing the tall, radiant crown! Oh one who is capable of eliminating my (me who is desirous of enjoying you) hurdles like you eliminated madhu! What benefit do you get by having me, the sinner, affected with the five senses which pierce through me to torment me and stopping me from attaining your divine feet? Alas! Implying “the saviour has turned to be the tormentor”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEdhiyA niRkum* – I happily desired to serve him in all manners. Whatever I prayed for in thiruvAimozhi 3.3.1 “*udanAy manni*” (staying together), is to serve these senses!
+- *vEdhiyA niRkum* – Those which engage in constant torture. While it is said in yajur vEdham “*yAvajjIvam agnihOthram juhuyAth*” (as long as one is alive, one should do agni hOthram (fire ritual)), it also allocates certain times of the day for doing that, as in “*sAyam prAtha:*” (morning and evening); unlike that, whatever I spoke of desiring to serve in all manners to emperumAn, have ended up with these senses.
+- *vinaiyEnai* – Whatever I longed for enjoyment, has become the cause for suffering.
+- *un thiruvadich chAdhiyA vagai nI thaduththu* – What a strong relationship! Their \[AzhwAr – emperumAn\] relationship is such that, AzhwAr can blame emperumAn for his own fault. AzhwAr is speaking as if he performed sAdhanam \[bhakthi yOga etc\] and someone is holding up the results. Stopping me from attaining your divine feet.
+- *en peRudhi* – Do you want to only destroy my nature? If you attain some benefit by my suffering, that is what I need; my aim is to live for you only. iLaiya perumAL (lakshmaNa) who previously said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA vivOthruthau”* (if we separate from you we will die like a fish out of the water), when sage dhurvAsa arrived \[and wanted lakshmaNa to interrupt SrI rAma’s meeting which will finish him\], he bid farewell without seeing self’s suffering, saying “I cannot allow disrepute to perumAL (SrI rAma)”.
+- *en peRudhi* – You separated SrI bharathAzhwAn to prove that you abide by your promises; what is the benefit in my case?
+- *andhO* – I have taken such a birth that I am tormented only for the sake of causing disaster to others instead of being at your service. emperumAn who is having “protection of others” as his sole aim, is now acting like cruel person!
+
+\[Following section is as per piLLai thirunaRaiyUr araiyar’s view which was highlighted in the pravESam\]
+
+- *Adhi* … – Are you not of the nature that you will protect someone even if there is no benefit for you in doing so! This being the case, does your act fit your nature? While you wear divine ornaments such as the divine crown etc which reveal your supremacy and remain amidst the nithyasUris, being the root cause for the universe, you created the expansive earth, you placed it in your stomach and protected it when the danger of deluge loomed, subsequently you spat them out, and then you measured the boundaries and reclaimed it when mahAbali claimed ownership of it, dug it out during intermediary deluge; are you not having the nature to protect everyone in these manners?
+- *thoNdanEn* … – Do we have to seek out for previous incidents to prove that he is the protector?  Is he not the one who eliminated my attachment towards my senses, just as he eliminated madhu, the demon? thoNdan – one who is attached to sensual pleasures. My only complaint is, after manifesting his greatness and eliminating my attachment towards other aspects, now he is still out of my reach.
+</details>
 </details>
 </details>

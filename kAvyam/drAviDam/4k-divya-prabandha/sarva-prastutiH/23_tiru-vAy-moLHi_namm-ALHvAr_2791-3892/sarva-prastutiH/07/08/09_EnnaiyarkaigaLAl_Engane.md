@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्नइयर्कैगळाल् ऎङ्गने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३८ - ०९</summary>
 
 ऎन्नइयर्कैगळाल् ऎङ्गने निन्रिट्टाय्? ऎन्कण्णा\!  
@@ -14,7 +13,7 @@ title = "०९ ऎन्नइयर्कैगळाल् ऎङ्गने
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कैः स्वभावैः केन स्वभावेन स्थितवान् असि [[मत्कृष्ण|मद्-कृष्ण]], निबिड-कर-चरण-प्रभृतीनि सर्वेन्द्रियाणि । स्पृहणीयो रसः कान्तिः स्पर्शः शब्दो गन्धः सर्वे ऽपि त्वमेव, त्वां ज्ञातुम् उद्योगे ऽवधिर् नास्ति सूक्ष्माणाम् ॥ ६ ॥
 </details>
@@ -33,7 +32,7 @@ they are so tiny there is no limit to them.
 “नन्न प्रीतिय कृष्णने\! निन्न स्वभावगळॆल्ल, अन्दरॆ स्वाभाविक ऎनिसुव रूपगळल्लि हेगॆल्ला इरुत्तिद्दीयॆ? नन्न शरीरदल्लिरुव कैकालु मॊदलाद अङ्गगळू, कण्णु, किवि, नालगॆ, त्वचॆ, मूगु मॊदलाद इन्द्रियगळू अमगळु मनस्सिनॊडनॆ सेरि नडॆसुव कार्यगळू, अन्दरॆ, किवियिन्द केळुविकॆ, कण्णिन्द नोडुमदु, चर्मदिन्द स्पर्शिसुमदू, मूगिनिन्द मूसुमदू नालिगॆयिन्द रुचिनोडुमदू मुन्ताद ऎल्लाऎल्ला विषय सुखगळू नीनेआगिरुवाग, अमगळ अन्तरात्मना द निन्नन्नु अरियलु, नानु अपेक्षिसुत्तेनॆ. आदरॆ, निन्न सूक्ष्मरूपगळिगॆ लॆख्कवे इल्ल.” ऎन्नुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! मत्-कृष्ण ! स्थितिम् अयसि भोः ! किं-प्रकारैः स्व-भावैर्
 भूत्वा गात्रे निबिड-कर-पादादि-सर्वेन्द्रियाणि ।
@@ -85,20 +84,20 @@ Touch and smell to enjoying which the various organs contend.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 ज्ञानेन्द्रियाणां कर्मेन्द्रियाणां शब्दादि-विषयाणां च तस्य विभूतित्वेनावस्थानम् अनुसन्दधाति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 कैः स्वभावैः केन स्वभावेन स्थितवान् असि [[मत्कृष्ण|मद्-कृष्ण]] - कैः स्वभावैर् युक्तः सन् केन प्रकारेण तिष्ठसि मम भव्य-कृष्ण ! । निबिडेत्यादि - निबिडतया वर्तमानानां कर-चरण-प्रभृत्य्-अवयवानां सर्वेषाम् अनुसंधीयमानानाम् आशा-विषयाणां शब्दादीनाम् अपि निर्वाहकस् तिष्ठसि । त्वां ज्ञातुम् उद्योगे - तव ज्ञानायोद्योगे कृते । अवधिर् नास्ति सूक्ष्माणाम् - तव वैलक्षण्यानाम् अन्तो नास्ति । [[अणीयांसमणीयसा १ 'मित्युक्तप्रकारेणाचिद्वस्तु|'अणीयांसम् अणीयसाम्' (प्रथमतिरु अं॰ ४) इत्य् उक्त-प्रकारेण अचिद्-वस्तु]] सूक्ष्म-रूपेण सर्वत्र व्याप्य तिष्ठत्य् आत्म-वस्तु, अनयोर् उभयोर् अपि सूक्ष्म-रूपेण व्याप्य तिष्ठसि ॥ ६ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में आल्वार, ज्ञानेन्द्रि-कर्मेन्द्रिय और शब्दादि विषयों को, सर्वेश्वर की विभूति रूप में अनुसन्धान कर रहे हैं ।
 
@@ -163,5 +162,81 @@ Touch and smell to enjoying which the various organs contend.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The intricate glory of the Lord with its innumerable facets defies description and baffles scrutiny. The deeds performed by the vast multitude of His subjects, with the help of the bodies and limbs dowered on them by Lord, the senses five and their subtle bases, the elements from which they emanate, all these are directed and controlled by the Lord, standing within all things and beings; There is no end to such intricacies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr meditates upon emperumAn having gyAnEndhriyams (organs of knowledge), karmEndhriyam (organs of action) and pleasures such as Sabdha etc, as his wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(manifesting your forms)  
+ennai – me  
+ALum – enslaving  
+kaNNA – Oh krishNa!
+
+(not being able to determine)  
+enna iyaRkaigaLAl – In which manner  
+ninRittAy – you mercifully remain?  
+thunnu – well seated (in the body)  
+kara saraNam mudhalAga – karmEndhriya and gyAnEndhria such as hands, feet etc  
+ellA uRuppum – all organs  
+unnu – to have the mind deeply engage with  
+suvai oLi URu oli nARRam – rasa (taste), rUpa (form), sparSa (touch), Sabdha (sound) and gandha (smell)  
+muRRum – all pleasures  
+nIyE – to be you only  
+unnai – you (who are the antharyAmi of them)  
+uNara uRil – if we set out to prove
+
+(as said in “*aNIyasAm aNIyAmsam*“)  
+nuNukkangaL – subtle aspects  
+ulappu – boundary  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who enslaved me! In which manner, you mercifully remain? If we set out to prove that you are the organs such as karmEndhriya and gyAnEndhria such as hands, feet etc which are well seated in the body and all pleasures such as rasa, rUpa, sparSa, Sabdha and gandha which engage the mind deeply, there is no boundary for the subtle aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enna iyaRkaigaLAl enganE ninRittAy en kaNNA* – With what type of nature and in what forms, do you remain? Oh krishNa who is obedient towards me!
+- *thunnu …* – You are the controller for all the organs such as karmEndhriyam and gyAnEndhriyam which are closely located, and for the pleasures such as Sabdha etc which are meditated upon and desired for.
+- *unnai uNara uRil* – If we set out to know you.
+- *ulappu illai nuNukkangaLE* – There is no end for your greatness. As said in “*aNIyAmsam* *aNIyasAm*” (one who is very subtle), AthmAs have pervaded achith (insentient objects) everywhere, and emperumAn is pervading both AthmAs and achith, in a subtle manner.
+</details>
 </details>
 </details>

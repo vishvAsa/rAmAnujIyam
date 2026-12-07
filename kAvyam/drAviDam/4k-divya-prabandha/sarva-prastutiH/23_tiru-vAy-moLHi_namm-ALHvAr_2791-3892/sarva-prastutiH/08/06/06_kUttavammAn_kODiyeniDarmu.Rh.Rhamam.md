@@ -1,7 +1,6 @@
 +++
 title = "०६ कूत्तवम्मान् कॊडियेनिडर्मुऱ्ऱमम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२३ - ०६</summary>
 
 कूत्तवम्मान् कॊडियेनिडर्मुऱ्ऱमम्  
@@ -14,7 +13,7 @@ title = "०६ कूत्तवम्मान् कॊडियेनिड
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नर्तक-स्वामिनः पापिष्ठस्य मम दुःखं सर्वम्, नाशितवतः स्वामिनो मधुसूदनस्य स्वामिनो नित्य-वास-स्थान-भूते । पुष्पितोद्यान-शीतल-तिरुक्कडित्ताने स्तुते न तिष्ठेत् स्वीकुरुत दुःखम् । ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ Keep this in your mind.
 “अद्भुतवाद लीलॆगळन्नु माडुववनू, नन्नमुन्दॆ काणिसिको ऎन्दु अप्पणॆमाडिद क्रूर वाद नन्न ऎल्लादुःख, कष्टगळन्नू नाशमाडिदवनू, तन्न आश्रितर विरोधिगळन्नू (शत्रुगळन्नू) नाशमाडिदन्तॆ, ननगॆ अवन विरहदिन्द उण्टाद दुःखवन्नु तन्न लीलॆ, कल्याणगुणगळन्नू तोरि तॊलगिसिदवनू आद स्वामियु बिजयमाडिसिरुव स्थळवे तिरुक्कडित्तानं ऎम्ब दिव्यदेश. हू गळिन्द भरितवाद तोटगळिन्द सुत्तुवरियल्पट्ट ई ऊरु संसार तापवन्नू होगलाडिसुव स्वभावमळ्ळद्दु. इल्लि बन्दु स्तोत्रमाडि, हीगॆ बन्दुसेवॆ माडिदॊडनॆये, निम्म दुःखवॆल्लवू ओडिबिडुमम. ननगू इवॆल्लवू अन्दरॆ मनःशान्ति, समृद्धि ऎल्लवू दॊरकिरुमदु इदरिन्दले. नानु हेळुमदेनू अतिशयवल्ल. आ परात्पर वस्तुवाद स्वभाववन्ने नानु हेळुत्तिद्देनॆ.” ऎन्नु
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* अत्र यति-भङ्ग-कातरैः “स-सालयामर्त्य-गणेड्य-भूत-वैकुण्ठ-गेहो घट-नर्तकेशः” इति पाठः स्वीकार्यः ।
 
@@ -92,13 +91,13 @@ The moment we adore it, with love supreme.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 स्व-प्रीति-प्रकर्षेण, तिरुक्कडित्तानं सर्व आश्रयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 नर्तक-स्वामिनः - मनोहर-चेष्टितैर् युक्तस्य सर्वेश्वरस्य । पापिष्ठस्य मम - महापापिनो मम । दुःखं सर्वं नाशितवतः स्वामिनः - स्वविश्लेषेण मया ऽनुभूतं क्लेशं सर्वं वासनया सह निवर्तितवतो मत्-स्वामिनः । मधुसूदनस्येत्य्-आदि - प्रतिकूल-निरसनस्वभावस्य सर्वेश्वरस्य नित्य-वास-स्थान-भूतो देशः । पुष्पितोद्यान - तेन नित्य-वास-करणान् नित्य-वसन्तान्य् उद्यानानि । कटाक्ष-वर्ष-निवृत्तौ किल पुष्प-निवृत्तिः स्यात् । श्रमहरे तिरुक्कडित्ताने । स्तुते न तिष्ठेत् - दुःखम् - भोग्ये कृते (पेरिया॰ ति॰ मो॰ ५२.१०) दुःखम् "अस्माकं देशो न भवति" इति तूष्णीं हस्तं त्यक्त्वा धावेत् । स्वीकुरुत - इदम् "समुदाय-वार्ते[^6_19_1]"त्य् अस्वीकृत्य, बुद्धयध्वम् ॥ ६ ॥
 
@@ -107,7 +106,7 @@ The moment we adore it, with love supreme.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने अतिशय प्रेम के साथ तिरुक्कडित्तान क्षेत्र का आप सब लोग सेवन करो; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -162,5 +161,83 @@ The moment we adore it, with love supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Lest the preceding song should give some the impression that the pilgrim centre, known as Tirukkaṭittāṉam, has ceased to exist as such, having entered the Āḻvār’s heart, *en masse* the Āḻvār now calls upon his fellow-beings to worship the holy centre. As already elaborated upon in the notes below the second song of this decad, the pilgrim centres acquire importance, firstly, as places adored by the Lord’s devotees and hence loved by the Lord as well, and secondly, as the centres of attraction helping the Lord to reclaim His subjects, by making them God-bent and hence gratefully loved by the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr joyfully tells others “Praise thirukkadiththAnam which is the eternal abode of sarvESvara who eliminated my suffering of not seeing him, just as he eliminated madhu, kaitaba et al; all your sorrows will be gone; keep this in your mind”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUththa – with heart-captivating activities  
+ammAn – being the lord (of the universe)  
+kodiyEn – me who is having cruelty (of calling him repeatedly saying “*kANa vENum*“)  
+idar – sorrow in heart  
+mAyththa – eliminated  
+ammAn – one who enslaved
+
+(enemies of devotees)  
+madhusUdhan – eliminated just as he eliminated madhu \[demon\]  
+ammAn – lord  
+uRai – abode where he resides  
+pUththa – with abundance of flowers  
+pozhil – having garden  
+thaN – cool  
+thirukkadiththAnaththai – thirukkadiththAnam  
+Eththa – as we praise  
+idar – sorrows  
+muRRavum – fully  
+nillA – destroyed;  
+kuRik koNmin – keep (this) in your mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran, being the lord with heart-captivating activities eliminated the sorrow in my heart and enslaved me who is having cruelty; he is the lord who eliminated the sorrows just as he eliminated madhu and who resides in cool thirukkadiththAnam having garden with abundance of flowers; as we praise that abode, our sorrows will be fully destroyed; keep this in your mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUththa ammAn* – sarvESvaran, who has heart-captivating activities.
+- kodiyEn – my; me who is a great sinner.
+- *idar muRRavum mAyththa ammAn* – my lord who eliminated all the sorrows in separation of him, along with the trace.
+- *madhusUdhan …* – the abode where sarvESvara who has the quality of eliminating enemies, resides.
+- *pUththa pozhil* – Due to his eternal presence, the garden remains with blossomed flowers always. Only if his merciful glance stops, will the flowers stop blossoming.
+- *thaN thirukkadiththAnaththai* – Invigorating thirukkadiththAnam.
+- *Eththa nillA idar* – As one engages in praising emperumAn, the sorrows will think “this is not the place for us” and will flee without making any noise.
+- *kuRik koNmin* – Keep this in your mind, instead of thinking that this is just said for the assembly.
+</details>
 </details>
 </details>

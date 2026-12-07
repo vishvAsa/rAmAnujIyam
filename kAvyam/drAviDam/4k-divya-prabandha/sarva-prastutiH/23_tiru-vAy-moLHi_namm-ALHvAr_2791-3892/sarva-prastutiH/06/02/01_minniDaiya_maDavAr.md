@@ -1,7 +1,6 @@
 +++
 title = "०१ मिन्निडैय मडवार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५४ - ०१</summary>
 
 मिऩ्ऩिडै मडवार्गळ् निऩ्ऩरुळ् सूडुवार मुऩ्पुना ऩतञ्जुवऩ्,  
@@ -14,7 +13,7 @@ title = "०१ मिन्निडैय मडवार्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 विद्युन्-मध्यानां मुग्ध-योषितां[^2_1_m_3] त्वत्-कृपां शिरसा वहन्तीनाम् अग्रे ऽहं ततो बिभेमि, राजवत्या लङ्काया रक्षां दग्धवन् (रा॰ कि॰ ३०.८२) मायिन् । त्वत्-कृत्रिमम् अहम् जाने, इतः परं तेन किं कुर्याः ? मम कन्दुकं [[कुवेराक्षिं|कुबेराक्षिं]] च दत्त्वा गच्छ पूर्ण ! ॥ १ ॥
 
@@ -38,7 +37,7 @@ O Nambi, give me back my ball and dice and then go:”
 मिञ्चिन बळ्ळियन्तॆ बळुकुव नडुवुळ्ळ सुदतियरु, हिन्दॆ ऒन्दु कालदल्लि, पडॆदुकॊण्डरु. अदन्नु नॆनॆदाग ननगॆ अञ्जिकॆयागुत्तदॆ. सुभद्रवाद लङ्कॆय कोटॆयन्नु नुच्चुनुरि माडिद आश्चर्यकारिये, निन्न तुण्टतनवन्नु नानु अरितिरुवॆ. इन्नु अदन्नु स्मरिसिकॊण्डु माडुवुदेनु? पुरुषोत्तमने, नन्न चॆण्डन्नू, काल्गडगवन्नू \(काल्गॆज्जॆयन्नु\) कॊट्टु होगु. \(कॊडलु बारय्य\).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विद्युन्-मध्याङ्गनानां धुरि शिरसि धृत-त्वद्-दयानां बिभेमि
 त्वत्-सल्लापादिके ऽहं शठ-चरित ! दृढारक्ष-लङ्का-प्रतापिन् ! ।
@@ -108,7 +107,7 @@ And go anywhere You like but leave my playthings here, all right.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 एवम् आगमन-विलम्बो ऽपीमां विना वर्तितुं शक्यत इति न जातः । त्वरित आगत्य स्थितः, कन्दुकं कुबेराक्षि च अगृह्णात्, अलभ्य-लाभ इति यथा भासेत तथा ऽतिष्ठत्, अस्यां कर्तव्यं व्यामोहं सर्वं तयोरकरोत् । तेनानुभूयमानं वैयाकुलं सर्वम् अवलोक्य "एतत् सर्वम् अस्मात् प्रति न करोति, स्वेन संयुक्त-वियुक्त-विषयाणाम् उपकरणानीति ज्ञात्वा व्याकुलीभवतीति" - अनेन वार्ताम् अनुक्त्वा किमर्थं स्थेयम् इति, "भोः ! त्वया स्मर्यमाणानां न भवतीदम्, त्वदुपेक्षा-विषयाणाम् अस्माकम् इदम्, एतौ दत्त्वा तासां समीपं गच्छ" इत्यवोचत् । "ओम्, तत् करोमि, (अत्र) मेघं[^2_1_2] [[वहमानेका|वहमानैका]] विद्युत् तिष्ठति" इत्यवोचत्, "विद्युन्-मध्यानां मुग्ध-योषिताम्" [[योषिता' मिट्याहुः|इत्याहुः]][^error_1_1] ।
 
@@ -117,7 +116,7 @@ And go anywhere You like but leave my playthings here, all right.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 विद्युन्-मध्यानाम् मुग्ध-योषिताम् — "तत्-पार्श्वम्" गमिष्यन् मध्ये इदम् एकम् अवदत्[^2_1_1_2], तत् सुस्थिरम् न भवेद् इति विचार्य, अहो ! त्वयोपेक्षितेषु विषयेष्व् एतावद् आसक्तो भवसि चेत्, त्वयि आदरम् कृत्वा वर्तमानानाम् बहुत्वात् अतीव सम्बाध-पीडाम् अनुभविष्यसि । तासाम् प्रकारः कीदृशः[^06_02_1_2] ? अयम् एको देह-गुणो ऽयम् एक आत्म-गुणश् च भवति किल । मुग्धयोषितामिति बहु-वचनेन एकस्याम् आसक्तो न भवति इत्य् उच्यते । त्वाम् अतस्मिन् तद्-बुद्धि-कारिणम् कुर्वन्ति किल ता अपि काश्चित् । अस्या व्याकुलताम् आदायैव तासाम् वैलक्षण्यम् अनुमिनोति किल । पापिन्य् अहम्, त्वाम् अत्र मध्ये उन्मादम् प्रापय्य व्याकुलयन्त्यः का वा ? | विद्युन्-मध्यानाम् मुग्ध-योषिताम् — एतद्-सम्बन्धवताम् देह-गुणा आत्म-गुणाश् च शुभाश्रय इति स्वेन अनुसंहितस्य प्रकाशो यथा स्यात् तथा वार्ताम् वदति किम् इदम् । प्रणय-रोष उपरि आगच्छत्य् एवान्तरनुसन्धानम् इदम् किल । अन्तर्-द्वेषे सत्य् अपि वस्तु यथावस्थितम् वक्तव्यम् एव; द्वेषेण कथन-समये ऽपि "तरुणौ रूप-सम्पन्नौ" (रा॰ आ॰ १६.१४) इति वक्तव्यम् न अन्यथा । विद्युन्-मध्यानाम् मुग्ध-योषिताम् — स्वासाम् समीपम् आगच्छति चेत्, "इदम् एकम् अवलग्नम्, अयम् एको गुणः" इति तस्य मज्जन-घट्टम् जानन्ति किल; तथैव खलु स यत्र गच्छेत् तत्रापीति तिष्ठन्ति । अन्यथा प्रतियोगिनीः अवलोक्य न वदति किल । एवम् भूता अपि सन्ति किम् बहिः ? इति चेत्, त्वत्-कृपाम् शिरसा वहन्तीनाम् — तव प्रसादस्य पात्र-भूताः । इदानीम्[^06_02_1_4] "त्वच्-छिरसि पादम् निदधतीनाम्" इति किल वक्तुम् उचितम्; तथा अभिधाने तस्य अवकाशः स्यात् स च अस्याः पादौ शिरस्यादाय निदध्याद् इत्य् अर्थः । सम्बन्धाप्रकाशम् तिष्ठन्ती तथा न वदेत् किल[^06_02_1_5] । भाव-बन्ध-प्रयुक्त-संश्लेषत्वात्, अनुसन्धानस्य अपि[^06_02_1_6] तेन आगतत्वात्[^06_02_1_7] तस्य वार्ता-मध्ये एका नास्ति, तथापि मध्ये ऽध्याहारः
 
@@ -148,7 +147,7 @@ And go anywhere You like but leave my playthings here, all right.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त प्रकार से श्रीशठकोपनायिका के पास आने में विलम्ब होने पर भी नायक सर्वेश्वर, उनके विना नहीं रह सके, अतएव शीघ्रातिशीघ्र आ पहुँचे। वहाँ पर नायिका के गेंद और गोटी को देखकर झट उठा लिया और अलभ्य लाभ का अनुभव करने लगे । इस प्रकार नायिका के प्रति किये जाने वाले प्रेम को कन्दुकादि के प्रति दिखाने लगे। प्रभु की इस व्याकुलता को देख- कर नायिका ने 'यह सब हमारे लिये नहीं है, किन्तु जिनके संयोग के बाद वियोग हो गया है, उनके उपकरण समझ कर व्याकुल हो रहे हैं - यह निश्चय किया। फिर व्यङ्गपूर्वक नायिका ने कहा- महाराज ! यह गेंद, आप जिनका स्मरण कर रहे हो उनकी नहीं है किन्तु हम लोगों की है, इस- लिये कृपया इसे देकर उन्हीं लोगों के पास चले जाओ। नायक ने कहा- ठीक है जा रहा हूं, किन्तु
 
@@ -222,5 +221,130 @@ And go anywhere You like but leave my playthings here, all right.
 ता॥ मिञ्चिन हागॆ हॊळॆयुव मध्यवुळ्ळ निन्न कृपॆगॆ पात्रराद जनर मुन्दुगडॆ नानु निन्न ई दुश्चरितवन्नु हेळलु भयपडु तेनॆ. लङ्कापुरीनाशकनाद मायाचेष्टितने ! अदॆल्ला (नीनु माडिद कृत्य वॆल्ला) निन्न स्वार्थ परत्ववॆन्दे नानु तिळिदिरुवॆनु, इन्नु मेलॆ अदन्नॆल्ला हेळि एनुफल? नानु एनु माडबल्लॆनु? नन्नन्तह अनेक स्त्री जनरॊडनॆ भोगिसुव भाग्यदिन्द परिपूर्णनादवने ! नीनु नन्न चॆण्डन्नू कूलन्नू तन्दुकॊट्टु निन्न प्रियॆगळ कडॆगॆ होगु ऎन्दु प्रणयरोषदिन्द नायकियु हेळुत्ताळॆ. (मेलिन श्लोकदल्लि अक्षा'-ऎम्ब पदवु, कल् ऎम्बुदक्कॆ प्रतियागि प्रयोगिसल्पट्टिदॆ.) 
 द्वितीय दशक, 
 15
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. emperumAn delayed his arrival not because he can live without parAnguSa nAyaki; he arrived quickly, picked up the ball and anklet, stood there being grateful for finding a rare treasure and manifested all the love he has towards her on them. Seeing his emotions, parAnguSa nAyaki thinks “he is not doing this for us; he is doing all this thinking that these are the possessions of those he united and separated; why should I not talk to him?” and says “Come on!  These are not owned by those who you think about; they belong to us who are discarded by you; you return these to us and go to them”. He says “OK! I shall do it”. He said “it appears that a cloud \[ parAnguSa nAyaki‘s beautiful upper body\] is held by a lightning \[her slim waist\]”, and parAnguSa nAyaki and friends said “*minnidai madavArgaL*” \[reminding emperumAn about the other damsels\]. Considering him to be going towards those damsels and saying these things in between to them which is temporary, they said “If you spent too much time for us who don’t like you, those many damsels who like you will torment you greatly. What is their nature? What amazing qualities they have in their physical body and soul!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(that which attracts you towards them)  
+min – slim like a lightning  
+idai – due to having waist, not having any shortcoming in beautiful form  
+madavArgaL – having humility etc which are qualities of the soul
+
+(while having these, unlike me)  
+nin – your  
+aruL – mercy  
+sUduvAr – having acquired, them  
+munbu – in presence  
+nAn – I who know your actions towards them  
+adhu – about this act of yours which will make them shy away from you to weaken you  
+anjuvan – I fear;  
+man udai ilangai arN kAyndha – For us, is there any one other than you!
+
+emperumAn asks “Haven’t you heard about my previous incarnation where I was an EkadhAra vrathan (married and committed to only one wife) and I had eliminated the hurdles \[of the devotees\].  
+mAyavanE –  Oh such emperumAn who is having the mischievous form to deceive the young girls and captivate them!
+
+(adhu – that)  
+unnudaiya –  your  
+suNdAyam – selfish nature  
+nAn – I who know your thoughts, unlike others  
+aRivan – know;
+
+(like lying to an ignorant girl)  
+ini – now  
+adhu – that  
+koNdu – with  
+seyvadhu – to do  
+en – is there anything?  
+nambI –  Only I am missing \[he is known to have 16100 wives as said in “*padhinArAm Ayiravar dhEvimAr*“, you should go there, so that they don’t hate me)
+
+while going there,  
+ennudaiya – considered to be owned and possessed by me,  
+pandhum – ball  
+kazhalum – anklet  
+thandhu – give  
+pOgu – go.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Damsels have lightning like slim waist and hence do not have any shortcoming in beautiful form, and humility etc which are qualities of the soul, and have acquired your mercy. I who know your actions towards them, in their presence, fear about this act of yours which will make them shy away from you, to weaken you. emperumAn asks “Haven’t you heard about my previous incarnation where I was an EkadhAra vrathan (married and committed to only one wife) and I had eliminated the hurdles \[of the devotees\]?” Oh such emperumAn who is having the mischievous form to deceive the young girls and captivate them! Unlike others, I know your thoughts, know your selfish nature. Is there anything to do now with that? While only I am missing \[in the group of persons protected by you\], return the ball and anklet which are considered to be owned and possessed by me, and go. She thought “he will give up the possessions of those who claim ownership”; but emperumAn thought “her facing off is due to her overwhelming love, so whatever is related to her, is desirable for me”. Ball is made of red, black and white threads \[prakruthi which is made of three qualities – rajO, thamO and sathva guNam\], and anklet has five metal pearls in it \[indicating the five senses\]. He liked them desiring to take ownership of AzhwAr‘s body which is made of the three qualities and the five senses; she asked him to return the same indicating that if she does not attain him, she will remain with the previous body and senses \[in this material realm\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *minnidai* – Sample for all other qualities of their physical form.
+- *madavArgaL* – This is a sample for the virtues of the soul such as nANam (shyness), madam (humility), achcham (fear) and payirppu (modesty). By the plural in madavAr – his non-commitment to a single woman is highlighted. They make you bewildered and confuse us with them. She is assuming their beauty by his anguish. Oh my bad! Who made you torment thinking about their waist?
+- *minnidai madavArgaL* – How amazing that AzhwAr is praising the virtues of the physical form and the soul of those who are related to him as SubhASrayam (auspicious target)! Though she is having romantic anger externally, internally she is happy for him only. Even if one thinks parAnguSa nAyaki is having hatred in her heart, she can only speak the truth \[about those damsels who are dear to emperumAn\]; even while speaking out of hatred, sUrpaNakA could only say as in SrI rAmAyaNam AraNya kANdam 19.14 “*tharuNau rUpa sampannau*” (youthful, well grown).
+- *minnidai madavArgaL* – They (parAnguSa nAyaki and friends) very well know, when emperumAn comes to them, he says “what a beautiful waist! what wonderful qualities you have!” and becomes engrossed in these aspects; so they think “even when he goes to these other damsels, he would tell them the same”. Otherwise, she has not seen the others \[so, she is saying based on assumption\].
+
+When asked “are there those who are like this?”, she says
+
+- *nin aruL sUduvAr* – Those who are target of your mercy. At this stage, it is apt for her to say “those who are qualified \[greatly fortunate\] to place their feet on your head”; but she would not say that; because that will give him further opportunity; that is, he will take her feet and place them on his head. She who is not even manifesting their relationship \[due to anger\], would not say that. Since it is a union out of attachment \[of parAnguSa nAyaki towards emperumAn\], their thoughts too arise out of emperumAn’s desire and since there is no explicit question from emperumAn, we have to assume that emperumAn raised a question.
+
+\[emperumAn asks\] Alright! But they are not here \[why are you speaking about them\]!
+
+- *munbu* – You treat us like them. She is telling “we are not different from them”. While she should have said “Whatever they have, I have them too”, why is she talking about others? emperumAn who is waiting to develop the conversation, will not stop with one statement then; he sustains himself by engaging them in conversation.
+- *munbu* – \[in front of them\] whatever you do cannot be concealed. We know whatever you did there; similarly whatever you do here will also be known to them. See, for them, there is no external seeking out, like you are doing. Don’t think about them like yourself. Those who united with you and separated from you, will constantly have your image in front of them; they remain as said in periya thiruvandhAdhi 50 “*pirindhonRu nOkkAdhu thammudaiya pinnE thirindhuzhalum sindhanaiyAr*” (those who are constantly thinking about you and not looking at anything else after getting separated from you). Since they have nothing else to think about, you are their only focus.
+
+emperumAn said “So what, when you say that you have no relationship with me, how does it bother you?”.
+
+- *nAn adhu anjuvan* – We are not like you. If you spend a little extra time here and get delayed there, and if they face off from you even for a fraction of a moment, you will be anguished and suffer; I cannot bear that; only you can separate after uniting and can see others suffer; we cannot bear the suffering of others \[emperumAn\]. Though we say that we are not related to you, we cannot bear your suffering; when some one falls into a well and cries out for help, should we be related to them to feel sorry for them? She is saying that she cannot tolerate emperumAn’s suffering in facing off with the other damsels.
+
+emperumAn said “I cannot survive without you even for a fraction of a moment; why are you portraying me as a liar and an outsider and speaking like this?”.
+
+- *man udai ilangai araN kAyndha mAyavanE* – She asked “Why! Are you not a liar?”. He asked “With those who engaged with me, whom did I lie to?”; she asked “who did you ever remain truthful to?”; he replied “why are you saying like this? As said in nAchchiyAr thirumozhi 11.7 ‘*uNNAdhu uRangAdhu oru kadalai UdaRuththu’* (Without eating and sleeping, cutting through the sea), I remained an Eka dhAra vratha (committed to one wife) and suffered; were they all false?”. She replied “Did you do it with full-heart? Did you not do it thinking ‘if I don’t even protect my wife, all other women cannot be captured by me as a group’? Was that not a trick to capture the helpless women?”.
+- *man udai ilangai araN kAyndha * – Destroyed the town of the crook, where the town by nature instills valour in the citizens – destroying those who lived there; moreover, it is the town which was protected by rAvaNa like a lion’s den as said in SrI rAmAyaNam sundhara kANdam 1.39 “*lankAm rAvaNa pAlithAm*” (lankA which is protected by rAvaNa) – destroyed such town.
+- *man udai* – having mannan (king).
+- *mAyavan* – One who is having mischievous activities.
+
+emperumAn said “Alright! You have atleast highlighted one of my truthful acts; will I not repeat the same here to have further goals fulfilled?”, she replied
+
+- *unnudaiya suNdAyam nAn aRivan* – You only remain truthful towards those other damsels who are truthful to you; I know all your actions from the beginning; it is sIthAp pirAtti, the divine daughter of king janaka who remains “whatever you do is truthful”; I know your mischievous activities.
+
+emperumAn said “How does it matter whether you know about my mischievous acts or not; my task \[of talking to you\] is accomplished”.
+
+- *ini adhu koNdu seyvadhu en* – He said “My task is accomplished”; she replied “there is no benefit of such accomplishment” \[he says “I have made you talk to me”; she says “there is nothing more happening beyond the talk”\].
+- *ennudaiya pandhum kazhalum* – He greatly cherished the ball and the anklet which were touched by her. She said “My bad! What are you doing to those ball and anklet, which should be done elsewhere?  They do not belong to those who you think; they are mine”. He said “That is true”; that is what he desires too. As said in mahAbhAratham udhyOga parvam “*yasyaithE thasya thadhdhanam*” (to the one who owns a person, his property also belongs to the same owner), everything else will become emperumAn‘s possession subsequently. Now, in the pravESam (introduction of this decad), there was a passage about parAnguSa nAyaki wanting to finish herself; that is seen in this word “*ennudaiya*” (mine). In his presence, there is nothing more devastating than claiming ownership \[of his properties\]; it is said in SrI pAncharAthram “*dhvayaksharasthu bhavEn mruthyu:*” (the two syllable word, mama (mine) leads to death). For SrI bhagavath gIthA 1.1 “*mAmakA pANdavaS chaiva*” (my sons and pANdu’s sons), siRiyAththAn’s explanation – He differentiated between his own sons and pANdu’s sons. That led to total devastation. This principle is not just philosophical, but even applicable between lovers; while in union, one should not say “this is mine, this is yours”, which will lead to break in relationships.
+- *ennudaiya pandhum kazhalum* – As said in “*AthmathyEvathu gruhNIyAth*” (one should meditate on paramAthmA considering him as self), during meditation upon brahmam, there is so much proximity that jIvAthmA and paramAthmA appear to be one. When one’s knowledge expands fully, there is no difference between saying “*nAn*” (I) or “*adiyEn*” (humble I – servitor).
+- *thandhu pOgu nambI* – You are delaying here; they would start disliking you without understanding the reason; you better go before that.
+- *nambI* – You are not familiar to me and you also remain a leader; so you better go there quickly. periya mudhaliyAr (ALavandhAr) explains “It has been so long since they had been together which makes her say like this \[that she does not even remember him\]”. She said “*ennudaiya pandhum kazhalum*” to make him drop them. And she said “*thandhu pOgu*” to indicate that she can survive only with those objects that are liked by him.
+- *nambI* – As said in SrIvishNu purANam 5.31.17 “*shOdaSasthrI sahasrANi*” (krishNa is married to sixteen thousand one hundred women), wherever you go, there is no lack of enjoyment for you, but we won’t have you; now, we have to survive by keeping the objects which were touched by you; hence, you give them to us and leave. Like those who say “preserve my life and go”. Knowing well that he will not leave them and go, she says “give them and go” since she knows the inner heart of emperumAn.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ काट्टिनीकरन्दुमिऴुम् निलनीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१८ - ०८</summary>
 
 काट्टिनी करन्दुमिऴुम् निलनीर्दी विसुम्बुगाल्,  
@@ -14,7 +13,7 @@ title = "०८ काट्टिनीकरन्दुमिऴुम् न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 प्रदर्श्य त्वयाऽन्तर्धायोद्गीर्णान् भूमि-जलाग्न्याकाश-वायून्, संयोज्य त्वया सुस्थिरं स्थापितात् सृष्टाद् अनिमिषाणां भोग-स्थानाद् अद्वितीयाण्डात् । दुर्गान् निष्क्रमय्य मां तवाधिक-ज्योतिष्य् उन्नते, दुर्लभयोः श्रीचरणयोः कदा योजयेः । ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ so I may worship your divine feet:
 बॆळगिसि तोरि, नीनु, करगिसि, हॊरबरिसुव नॆलनीरु बॆङ्कि बानुगाळिगळन्नु ऒन्दुगूडिसि, सेरिसि, क्रमगॊळिसिद \(पूर्णगॊळिसिद\) मेलणलोकदवरु वासिसुव पूर्णवाद ब्रह्माण्डवॆम्ब कोटॆयिन्द तप्पिसि, तुम्बु बॆळकिनदागि उन्नतगॊळिसि \(बॆळॆसि\) सेरलु असाध्यवॆनिसिद तिरुवडिगळन्नु ऎन्दिगॆ सेरिसुवॆयो. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सृष्टवा|सृष्ट्वा]] स्वेन निगीर्ण-वान्त-पृथिवी-तोयाग्न्य्-अनन्तानिलान्
 संयोज्य स्वम् इह प्रतिष्ठित-[[स्रावासैक|सुरावासैक]]-काण्डाभिधम् ।
@@ -129,13 +128,13 @@ Then got inside Your stomach and was then let out?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 वयम् एव कर्तुम् उद्युक्ताः, त्वया "नापेक्षितः" इत्य् उक्तत्वान् निवृत्ताः, एतदर्थं मम पादावरोधः किम् इति कर्तव्यः? कर्तुम् उद्युक्तश् चेत् तत् कदा कुर्याः इत्य् आह । "सुमहा-पद-प्रकारम् अपि न वदामः" (स॰ २६.१) इत्य् अवदत् किल ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 प्रदर्श्य - ऐन्द्रजालिकवत्; पूर्वं स्वयम् एव स्वयं यथा स्यात् [[स्यात्तयेतत्सर्वं|तथैतत् सर्वं]] स्वस्मिन्न् उपसंहृत्य सद्-अवस्थापन्नं जगत्, "धाता यथापूर्वम् अकल्पयत्" (सुबालो॰ ६) इत्य् उक्त-प्रकारेण एतद् उत्पाद्य प्रदर्श्य । [[स्वयाऽन्तधयोद्गीर्णान्|त्वयाऽन्तर्धायोद्गीर्णान्]] स्रष्ट्रा त्वया प्रलये आगते ऽन्तर्निधाय रक्षित्वा, तन्-निवृत्त्य्-अनन्तरं बहिर् उद्गीर्णान् । यद्वा त्वयाऽन्तर्धाय - प्रदर्श्योद्गीर्णान् इति । एवं निगीर्णान् उद्गीर्णान् पृथिव्य्-आदीन्, संयोज्य - त्रिवृत्करणम् उक्तम् । "समेत्य अन्योऽन्य-संयोगं परस्पर-समाश्रयाः" (कठो॰ २.४.११) - एते प्रत्येकं कार्यं नोत्पादयेयुः, संयोगे ऽपि समप्रधानाः सन्तः कार्यं नोत्पादयेयुः परस्परं कारणम् एकरूपं चेत् कार्यम् अप्य् एकरूपं भवेत् किल; देवादि-कार्य-नानाविधत्वार्थं गुणप्रधान-भावेन तिष्ठेत् । तुषान् [[मदितां|मर्दितां]] मृदं जलं च संयोज्य कुलालादिभिर् यथा घटादिर् उत्पाद्यते, तथैव परस्परम् एतान् संयोज्य एतैः । त्वया सुस्थिरं स्थापितात् सृष्टात् - त्वया सृष्टात् सुस्थिरं स्थापितात् । अनिमिषाणामित्यादि यत्र ब्रह्मादयः क्षुद्रं कुर्वन्ति (बृ॰ ६५) तस्माद् अद्वितीयाण्ड-रूपाद् दुर्गान् मां बहिर् निष्क्रमय्य । दुर्गं नाम = बहिः-स्थितानाम् अशक्य-प्रवेशः, अन्तः-स्थितानाम् अशक्य-निर्गमः, अज्ञात-प्रवेश-निर्गम-स्थानः स्थान-विशेषः । "दुरत्यया" (गी॰ ७.१४) इति स्वयम् एवावदत् खलु । माम् - अस्मिन् दुर्गे ऽवरुद्धं निर्गमन-मार्गानभिज्ञं माम् । "माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते" (गी॰ ७.१४) इति [[स्वयोक्तप्रकारेण|त्वयोक्त-प्रकारेण]] त्वाम् एवाश्रितं माम् । त्वाम् एतन्-निवर्त्य क्व प्रापयितुं वदसि? [[तबाधिकज्योतिष्युन्नते|तवाधिक-ज्योतिष्य् उन्नते]] - अस्पृष्ट-संसार-गन्धे शुद्धसत्त्वमये + [[निरवधितेकजोरूपे|निरवधि-तेजोरूपे]] परमपदे । दुर्लभयोः श्रीचरणयोः - स्वयत्नेन दुष्प्रापयोः श्रीचरणयोः ।
 
@@ -148,7 +147,7 @@ Then got inside Your stomach and was then let out?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे सूरे ! मैं पहले से ही आप का कार्य करने के लिये तत्पर था, किन्तु आपने ही 'मुझे अपेक्षा नहीं' यह कह दिया; अब इस प्रकार क्यों मुझ से आग्रह कर रहे हो ? भगवान् के इस अभिप्राय को समझकर आल्वार बोले- प्रभो ! आप मेरे कार्य को करने के लिये तत्पर हैं तो कब करेंगे; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -209,5 +208,91 @@ Then got inside Your stomach and was then let out?
 \(i\) The Lord tells the Āḻvār that He would certainly fulfil the Āḻvār’s desire. The Āḻvār, however, wants to know when exactly He would do it. The Lord has to set a date for the Āḻvār’s entry into heaven, even as Bharata was assured of Śrī Rāma’s return from exile at the end of fourteen years.
 
 \(ii\) Piḻḻai Tirunarayūr Araiyar is said to have observed that the net woven around each individual soul by the Almighty Lord, in the light of past Karma, has to be disentangled by Him alone, seeing that we are much-too-feeble and cannot disentangle even a bird’s nest. It is a matter of common knowledge that the intricately woven bird’s nest is neatly disentangled by the bird itself and man can, at best only destroy it, if ever he attempted to disentangle the nest. And so, He alone can undo this bondage of ours, and that He will do, when we clasp His holy feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In eigth pAsuram, emperumAn says “Alright. I will fulfil your desire” and AzhwAr asks “When?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “When will you, who are the antharyAmi of the entire world, eliminate my presence inside this material world and accept me at your divine feet?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. emperumAn says “I was ready to take you to paramapadham, but as you said ‘no’, I stopped short of doing it; do you have to beg me to get this done?”; AzhwAr asks “if you are ready to do it, when will you do it”. \[Did AzhwAr refuse to go to paramapadham?\] AzhwAr said in thiruvAimozhi 2.9.1 “*emmA vIttuth thiRamum seppam*” (won’t ask the great benefit of paramapadham).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAtti – (in previous creation) revealing  
+nI – you who are unconditional cause  
+karandhu – (during samhAram (deluge), conceal as said in “*thama: EkIbhavathi*” (everything becomes merged into primordial matter))  
+umizhum – (during srushti (creation), create as spitting out what was consumed before, without any change as said in “*yathApUrvamakalpayath*” (everything gets created as before)  
+nilam nIr thI visumbu kAl – the five great elements starting with pruthvi (earth)  
+Itti – collecting them (through the process of panchIkaraNam)  
+vaiththu – placing them (in the outside \[of the oval shaped world\] as layers of protection)
+
+(and in the inside)  
+imaiyOIr – brahmA et al, who don’t blink their eyes  
+vAzh – to be their abodes  
+amaiththa – prepared  
+thani muttai – unparalelled world  
+kOttaiyinai – unbreakable fort  
+kazhiththu – freeing  
+ennai – me who am desirous (to reach you, since the existence in this world is sorrowful for me)  
+un kozhum sOdhi – greatly radiant, which is distinguished/special for you  
+uyaraththu – the most supreme abode, paramapadham, as said in “*viSvatha:prushtEshu sarvatha: prushtEshu*” (higher than the \[material\] world, beyond everything \[material\])
+
+(very far away, even for brahamA, Siva, four kumAras et al)  
+kUdu ariya – difficult to attain  
+thiruvadikkaL – divine feet  
+engyAnRu – when  
+kUttudhi – will you unite me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You who are the unconditional cause, revealed (in previous creation) concealment as said in “*thama: EkIbhavathi*” and creation as spitting out what was consumed before, without any change as said in “*yathApUrvamakalpayath*“, collecting the five great elements starting with pruthvi (earth) and placing them in outside (as layers) and inside as abodes for those who don’t blink their eyes such as brahmA et al – this unparalelled oval-shaped world which is an unbreakable fort is created in this manner; when will you free me from this world and unite me who am desirous to attain your divine feet (which is difficult to attain) in the greatly radiant, most supreme distinguished/special abode, paramapadham, as said in “*viSvatha:prushtEshu sarvatha: prushtEshu*” ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAtti* – Like a magician; emperumAn manifested how he previously consumed everything as part of deluge and made them to be identical with him and made the jagath (material world) exist \[as a lump\] and how he subsequently created them as said in thaiththirIya upanishath nArAyaNavalli “*dhAthA yathApUrvamakalpayath*” (\[bhagavAn through\] brahmA created like it was present in previous times (before praLayam)).
+- *nI karandhu umizhum* – You who are the creator, yourself protected everyone by placing them inside you during deluge, and once the deluge was over, you let them out. Alternative explanation – you will manifest the concealing and you will manifest the spitting out. Through the five great elements which are consumed and spat out.
+- *Itti* – collecting them. Here thrivruth karaNam (process of creating, using the three great elements – earth, water and fire) is explained \[Highlighting thrivruth karaNam is a sample for explaining panchI karaNam (process of creating using the five great elements)\]. As said in SrIvishNu purANam 1.2.54 “*samEdhyAnyOnya samyOgam paraspara samASrayA:*” (the five elements starting with earth are mixed with each other and are present in every object), these five elements cannot create any object on their own; even when together in equal measures, they will not lead to any visible object; like a potter will mix dust, mud and water in different proportion to create pots etc \[emperumAn creates these objects by mixing the elements in different proportions\]; if the mutual causes remain in a singular form, the effect will also remain singular \[indistinguishable from each other\]; these five elements remain the primary raw materials and secondary raw material to create different forms such as dhEva (celestial), manushya (human), sthAvara (plant) and jangama (animals). In this manner, emperumAn collects them and creates, using them.
+- *nI vaiththu amaiththa* – You created and placed.
+- *imaiyOr* … – To let me leave from this fort which is the unparalleled world where brahmA et al engage in mischievous acts. A fort is where one cannot enter from outside (easily) and one cannot exit from inside (easily) – it would be like a maze where the entry and exit points are difficult to ascertain. emperumAn himself said in SrI bhagavath gIthA 7.14 “*dhurathyayA*” (difficult to cross over).
+- *ennai* – Me who am caught in this fort and who do not know the way to escape. Me who am surrendered to you as you instructed in SrI bhagavath gIthA 7.14 “*mAmEvayE prapadhyanthE mAyAm EthAm tharanthi thE*” (Only those who are surrendered to me, can cross over).
+
+emperumAn asks “after freeing you from this, where should I take you?”
+
+- *un kozhum sOdhi uyaraththu* – To the infinitely radiant paramapadham which is untouched by material aspects and which is in the mode of pure tranquility.
+- *kUttariya thiruvadikkaL* – The divine feet which are unreachable based on one’s own self-effort.
+- *engyAnRu* – At least if you said as in SrI bhagavath gIthA 18.66 “*mAsucha:*” (do not worry), I can be content as said in SrI bhagavath gIthA 18.73 “*sthithOsmi*” (I am well situated); so, you should just mercifully say “I will accept you at my divine feet”. You should mercifully say that you will come in 14 years to make bharatha happy as said in SrI rAmAyaNam ayOdhyA kANdam 112.25 “*ArurOha ratham hrushta:*” (bharatha climbed the chariot happily along with Sathrugna). You should place me who want to be freed from here, in the abode where you place those who are dear to you – when will you, who are omnipotent, do it? You who created this fort, yourself should free me from it. One should surrender to emperumAn only to have the hurdles removed and to attain him also, he should be attained through him only; SrI bhagavath gIthA 7.14 “*mAmEvayE prapadhyanthE*” (surrender unto me only) and SrI bhagavath gIthA 18.62 “*thamEva SaraNam gachcha*” (surrender unto him only). piLLai thirunaraiyUr araiyar explains “No one can dismantle a nest created by a sparrow; how can the weakest samsAri break the nest/web created by sarvaSakthi (bhagavAn who is omnipotent) based on the karma of each individual, without surrendering unto him?”.
+</details>
 </details>
 </details>

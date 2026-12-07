@@ -1,7 +1,6 @@
 +++
 title = "०२ इरुन्दान् कण्डुकॊण्डुऎनदेळैनॆञ्जाळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३० - ०२</summary>
 
 इरुन्दान् कण्डुकॊण्डुऎनदेळैनॆञ्जाळुम्  
@@ -14,7 +13,7 @@ title = "०२ इरुन्दान् कण्डुकॊण्डुऎ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अतिष्ठद् वीक्षमाणो मदीय-चपल-मनो-नियन्तॄणाम्, अशिक्षणीयानाम् अद्वितीयानां पञ्चानाम् अपक्षय-नाशाय संश्लिष्य ।  
 महापादे गजे कृपां कृतवता स्वामिना, दातव्यां स्वयं कृपाम् इतः परम् अहम् न जाने ॥ २ ॥
@@ -35,7 +34,7 @@ I do not know how that happened.
 आऴ्वाररु ईग तन्न चञ्चल मनस्सन्नु कुरिते चिन्तिसुत्ता तन्नन्ने निन्दिसिकॊळ्ळुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वा कर्तुं चपल-हृदयाकर्षकान् मे ऽविनेयान्
 पञ्चा ऽतुल्यान् क्षय-युत-हतान् सु-स्थिरं स्वास्थितेन ।
@@ -89,13 +88,13 @@ And He now keeps gazing at me, all the time.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 ममेन्द्रियवश्यतां स्वसौन्दर्येण निवर्त्य, मां विषयीकृतवान् इत्य् अनेनोपकारेण तुल्यं न भवेत् श्रीगजेन्द्रसूरेर् आपन्-निवारणं चेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[अतिष्ठदीक्षमाणः|अतिष्ठद् वीक्षमाणः]] - दरिद्रः, धने लब्धे यथा पश्यंस् तिष्ठेत्, तथा पश्यन्नेवातिष्ठत् ।
 > "अन्यो ऽन्यम् अभिवीक्षन्तौ न तृप्तिम् उपजग्मतुः" (रा॰ कि॰ ५.१६)
@@ -111,7 +110,7 @@ And He now keeps gazing at me, all the time.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — सर्वेश्वर ने मेरी इन्द्रियवश्यता को अपने सौन्दर्य से दूर कर मुझ पर कृपा करके जो उपकार किया, इसके समान तो श्रीगजेन्द्रसूरि की आपत्ति का निवारण भी नहीं है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -172,5 +171,88 @@ And He now keeps gazing at me, all the time.
 What the Lord did unto the Āḻvār was to destroy his formidable opponents, the five senses and wean him away from their mischief by exhibiting His charming beauty.
 
 In the case of Gajendra, the elephant, it was, no doubt, a long and grim struggle but it was just an encounter with a single crocodile, as against the five crocodiles, the five formidable senses, the Āḻvār was pitted against. And then, the venue was a mere pond in the case of Gajendra, whereas it was the vast ocean of Saṃsāra in which the Āḻvār was caught up. Again, Gajendra’s struggle with the crocodile lasted a bare thousand years, while the Āḻvār’s grim battle with life went right through a staggering past. Further, the Lord has got right inside the Āḻvār and keeps on looking at him with the same avidity with which a pauper from generations, keeps gazing at his new-found treasure. It has been said in Rāmāyaṇa that, after Śrī Rāma befriended Sugrīva, the monkey king, the two of them used to sit gazing at each other with insatiable joy, days on end. There at least, it was a sort of mutual pact, what could be termed as complimentary roles. In the case of the Lord’s help to the Āḻvār, however, it was all one-sided with no obligation on the Āḻvār. All these go to enhance the Lord’s grace unto the Āḻvār mani-fold and make the Lord’s succour of Gajendra, the elephant, pale into insignificance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “Even emperumAn’s elimination of the danger of gajEndhrAzhwAn is not a match for his great favour of accepting me by manifesting his beauty and eliminating my attachment towards my senses”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enadhu – my  
+Ezhai – desirous  
+nenju – heart
+
+(to have them under my control)  
+ALum – ruling over  
+thirundhAdha – uncontrollable  
+Or – distinguished  
+aivarai – five senses  
+thEyndhu – wane  
+aRa – to perish  
+manni – entered \[in the heart\] to remain firm  
+kaNdu koNdu – like those who watch carefully (after finding a treasure)  
+irundhAn – emperumAn who remained without leaving  
+peru – huge  
+thAL – having feet  
+kaLiRRukku – for the elephant  
+aruL seydha – showed mercy (by eliminating the sorrow inflicted by a crocodile)  
+perumAn – lord, greater than all  
+thAn – he  
+tharum – granted (that elephant)  
+aruL thAn – favour
+
+(after seeing the mercy he showered upon me)  
+yAn aRiyEn – I don’t know (that as mercy)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While the uncontrollable, distinguished five senses were ruling over my desirous heart, emperumAn entered my heart to make them wane and perish, and remained firm in there, watching me; \[after seeing such favour\] the favour of the lord who is greater than all, who showered his mercy for the elephant with huge feet, does not look like a favour. Implies “the favour you have done to me who was caught by the crocodile of five senses, is far greater”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *irundhAn kaNdu koNdu* – Just as an impoverished person finding treasure would keep watching it, emperumAn keeps watching me. SrI rAmAyaNam kishkindhA kANdam 5.18 “*anyOnyam abhivIkshanthau na thrupthim upajagmathu:*” (SrI rAma and sugrIva were gazing at each other without getting fully satisfied), AzhwAr is not seeing himself \[as he is fully engrossed in emperumAn seeing him\].
+- *enadhu Ezhai nenju ALum* – The senses tormented my heart which runs after everything it sees, due to that same reason. As my heart was not surrendered to a strong person, the senses started dominating it.
+- *thirundhAdha* – They are so cruel that they cannot be reformed even by the omnipotent sarvESvara since time immemorial.
+- *Or aivarai* – You cannot find another set of five entities like these. Due to the suffering inflicted by them, AzhwAr is highlighting his senses with respect.
+- *thEyndhaRa manni irundhAn* – To diminish the attachment towards worldly matters which are visible to the eyes, he stood there presenting his beauty. Everyone becomes attached to worldly matters due to their beautiful forms only. As kings would kill their enemies with the strength of their seat/throne, emperumAn entered my heart thinking “we should win over them with our presence”. He is as said in thirumAlai 16 “*pOdharE enRu sollip pundhiyil pugundhu than pAl Adharam peruga vaiththa azhagan*” (Calling out “come here”, the beautiful emperumAn entered my heart and increased my attachment towards him).
+- *perum thAL …* – sarvESvaran who showered his mercy on the elephant which had huge feet. The huge body indicates the unbearability of the pain.
+- *perumAn – thAn – tharum – aruL thAn* – The mercy he granted. Since the mercy keeps flowing at all times \[past, present and future\], he says “*tharum*” (in present tense). As he thinks that whatever favours done by emperumAn to his devotees are done for himself, he speaks in this way.
+- *ini yAn aRiyEn* – After he helped me, I don’t consider that \[help to gajEndhrAzhwAn\] as help. The elephant suffered for thousand years, the pond is limited in size and there is one crocodile; I have been suffering since time immemorial, caught in the samsArArNava (ocean of nescience) and there are five crocodiles \[five senses\]. Is the great quality of helping me only as good as helping gajEndhrAzhwAn? AzhwAr highlighted emperumAn’s help to SrI gajEndhrAzhwAn and highlighted how that is greater than his help for others; and then, he highlights the help to AzhwAr himself and highlighted how that is greater than his help to gajEndhrAzhwAn.
+</details>
 </details>
 </details>

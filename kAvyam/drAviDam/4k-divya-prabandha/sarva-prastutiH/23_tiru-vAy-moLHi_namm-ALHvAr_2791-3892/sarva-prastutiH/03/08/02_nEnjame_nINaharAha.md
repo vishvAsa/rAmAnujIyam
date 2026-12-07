@@ -1,7 +1,6 @@
 +++
 title = "०२ नॆञ्जमे नीणहराह"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०९१ - ०२</summary>
 
 नॆञ्जमे। नीळ्नग राग इरुन्दवॆऩ्  
@@ -33,7 +32,7 @@ are my refuge and you stay in my heart:”
 मनस्सन्ने विशालवाद नगरवन्नागि माडिकॊण्डिरुव नन्न स्नेहितने, \(जॊतॆगारने\) तम्पाद लङ्कॆय राजनन्नु नाशपडिसिद विषद समानने, नॆलवन्नु पडॆदुकॊळ्ळुवुदक्कागि वामनवटुवाद वञ्चकने, ऎन्नुत्तदॆ यावागलू नन्न बायिन्द हॊरबीळुव मातुगळु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दीर्घ-पुरम् एव मन आस्थित ! कु-लङ्का-
 [[A|??]]
@@ -208,5 +207,81 @@ That destroyed Rāvaṇa, Chief of cool Laṅkā, the midget
 \(ii\) *My sole Refuge*: The Āḻvār’s tongue is well aware of the fact that it is the Āḻvār’s mind that has sought refuge in the Lord who, in turn, has come into it and stays there as if it is a huge citadel. And now, the tongue gives expression to this fact, regretting very much that the Earthlings do not address the Lord likewise. The pangs suffered by the Āḻvār are in respect of his separation from the Lord driving him in frantic search of the Lord, seeking the help of even inanimate things like mountains and oceans in the process. On the other hand, the pangs undergone by even Riṣīs of the eminence of Vaśiṣṭa and Vyāsa were due to their separation from their sons, as brought out vividly by the Purāṇas.
 
 \(iii\) Mahābali was not destroyed like Rāvaṇa and the Supreme Lord even went to the former seeking alms, because he had the merit of being a great donor. The Āḻvār’s tongue which began by describing the Lord’s prowess as Śrī Rāma, is now completely absorbed in the Lord’s diplomacy as Vāmana.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – AzhwAr mercifully explains the desire of his vAk indhriyam (organ for speech) which is subsequent to manas (mind) as said in “*mana: pUrvO vAguththara:*” (thoughts in mind culminate into speech).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “My speech always explains his nature of eliminating the hurdles and making me exist fully for him”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr says “As said in ‘*mana: pUrvO vAguththara:*‘, vAk (speech) which is subsequent to manas \[thoughts in mind\], speech desired for the actions of mind and itself”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en vAsagam – my speech  
+eppOdhum – always  
+nenjamE – heart  
+nIL nagarAga – considering it as a big divine city  
+irundha – (due to his) residing  
+en thanjanE – Oh one who is a good companion!  
+thaN – cool (like a bee-hive which is filled with bees, the place which is filled with rAkshasas)  
+ilangaikku – for lankA  
+iRaiyai – rAvaNa who is the leader  
+cheRRa – finished  
+nanjanE – Oh one who became like a poison!
+
+(Eliminating the pride of mahAbali)  
+gyAlam – earth  
+koLvAn – to make it fully exist for him  
+kuRaL Agiya – one assumed the form of a vAmana  
+vanjanE – Oh mischievous one!  
+ennum – will keep saying
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My speech will always keep saying “Oh one who is a good companion due to his residing in my heart, considering it as a big divine city! Oh one who became like a poison and finished rAvaNa, the leader of cool lankA! Oh mischievous one who assumed the form of a vAmana to make the earth fully exist for him (after eliminating the pride of mahAbali)”.
+
+It is implied that, AzhwAr wants emperumAn to eliminate his hurdles like he destroyed rAvaNa and should make him fully exist for emperumAn like how emperumAn took over the earth from mahAbali.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nenjamE* … – This is the word of speech. Speech said “Would you always stay in the heart? Why don’t you spend some time with me too?”.  By saying nenjamE (exclusively in heart), AzhwAr wonders “How other senses, paramapadham, kshIrAbdhi etc abodes, long for him in his absence?”. As said in periya thiruvanthAdhi 68 “*kallum kanai kadalum vaikiundha vAnAdum pul enRu ozhindhanakol EpAvam*” (Alas! (after entering my heart) looks like he is considering thiruvEnkatam, kshIrAbdhi, the upper world called as paramapadham etc as insignificant), what is happening to paramapadham and his presence there? Whatever attachment he has in “*kalangAp perunagar*” (big city which is never disturbed – mUnRAm thiruvanthAdhi 51), he shows the same in AzhwAr’s heart. His unfulfilled desires in paramapadham are fulfilled here only. He considered AzhwAr’s heart as the deficit-less abode. Only due to that \[residing in the heart with full satisfaction and ignoring other abodes\], his speech calls out for him.
+- *en thanjanE* – AzhwAr shows gratitude to emperumAn for making him call out in this manner. Among samsAris (materialistic people), there is none who calls out for emperumAn like this. Because of this thoughts in his heart, he cries out for emperumAn like this.
+- *thaN ilangai* … – Oh one who became a poison to rAvaNa who is the leader of beautiful lankA, by destroying him! thiruvadi (hanuman), who is never attracted and is totally detached to anything materialistic, himself saw the beauty of lankA and said as in SrI rAmAyaNam sundhara kANdam 49.17 “*ahO vIryam ahO dhairyam ahO sathvam ahO dhyuthi:*” (How valiant! How brave! How strong! How radiant!) \[nampiLLai’s words “thiruvadi madhiththa aiSwaryamiRE” (opulence respected by hanuman himself)\]. thaNmai indicates beauty.
+- *gyAlam* … – Oh one who knows the knack to retrieve the earth which was snatched by mahAbali! emperumAn did not cut off his head like he did to rAvaNa since mahAbali had a little bit of audhAryam (generosity). It is the knack of sarvESvaran (supreme lord) himself assuming the form of a needy person and getting back the kingdom to indhra considering “he (mahAbali) had a pseudo virtue (of generosity)”.
+- *vanjanE* – The mischief of assuming the form of a dwarf and cheating mahAbali, showing his small feet asking as in thiruvAimozhi 3.8.9 “*mUvadi*” (just three steps), measuring with huge feet, covering everything in two steps, imprisoned mahAbali using the third step. Here AzhwAr says “*koLvAn*” (emperumAn will keep it) since emperumAn considers indhra’s gain as his own. My speech is repeatedly speaking about this mischief. After meditating upon this mischief, my heart is not even desiring for SrI rAma’s honesty. In rAmAvathAram, emperumAn ensured that his greatness is not compromised; here (in vAmanAvathAram) he gave up his own greatness \[to help indhra\].
+- *eppOdhum* – Like a hungry person will say “food! food!” \[AzhwAr is saying this always\].
+</details>
 </details>
 </details>

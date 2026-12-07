@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्दाय्\\! तण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६४ - ०९</summary>
 
 ऎन्दाय्दण्दिरुवेङ्गडत्तुळ् निऩ्ऱाय्इलङ्गैसॆऱ्ऱाय्, मरामरम्  
@@ -33,7 +32,7 @@ you have entered my heart—where will I go now?
 नन्न स्वामिये, तम्पाद तिरुवॆङ्कटगिरियल्लि नॆलसिरुववने लङ्कॆयन्नु नाशपडिसिदवने, एळु ताळॆय मरगळ हसितुम्बिद बुडगळन्नु पूर्णवागि ऒन्दे अम्बन्नु पोणिसिद बिल्लुगारने गॊञ्चलुगळु तुम्बिरुव तम्पाद सॊबगिन तुलसिय हारवन्नुळ्ळवने, अमृतसमानने, नन्न अन्तरङ्गदल्लि कलॆतुहोगिरुव नम्मॊडॆयने, इन्नु बेरॆ ऎल्लिगू होगदिरुवुदे \(निन्न कॆलसवल्लवे?\) 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शीत-श्री-वेङ्गटाद्रौ स्थित ! मम सु-विभो ! ध्वंसम् आक्लृप्तवन् ! हे !
 [[लङ्कायार|लङ्कायाः]] सप्त-सालान् अतुल-निज-धनुर्-युक्त-बाण-प्रयोगात् ।
@@ -43,9 +42,10 @@ you have entered my heart—where will I go now?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्थित्वा वेङ्कटभूधरे विजयसे मन्नाथ! लङ्कान्तक 1 त्वं सालानपि सप्त चैकहतितश्छित्वाऽसि धन्वी महान् । भासि त्वं किल दिव्यरम्यतुलसीमालोऽद्य दिव्यामृत ! त्वां सम्मिश्रय मयीह नायक 1 कथं देवेश ! यास्यन्यतः ॥ १०. पोकिकालङ्गल् पोयकालङ्गल -  
-कालेष्वद्यतनेष्वतीतसमयेष्वागामिकालेष्वपि  
-त्वं माता च पिता ममासि हि । ममाप्यात्मा जगन्नायकः । सौशील्याम्बुनिधिं च वेङ्कटपतिं त्वां दिव्यमालोज्ज्वलं संश्रित्याद्य कथं त्यजामि तुलसी सौगन्ध्यसारान्वितम् ! ॥
+स्थित्वा [[वेटभूधरे|वेङ्कट-भू-धरे]] विजयसे मन्नाथ! [[लज्ञानक|लङ्कान्तक]]!  
+त्वं सालान् अपि सप्त चैक-[[हतितत्वा७ ध मर्हा भासि|??]]  
+त्वं किल दिव्य-रम्य-तुलसी-[[वलो७|??]] दिव्यामृतः!  
+त्वां सम्मिश्र्य [[माह|??]] नायक! कथं देवेश! [[यान्यतः|यास्य् अन्यतः]]? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -211,7 +211,9 @@ Is there anywhere You can get away hence?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ श्री वेङ्कटाद्रिनाथनागियू, लङ्काध्वंसकनागियू, सप्त सालभञ्जकनागियू, दिव्यतुळसी मालाधरनागियू, अमृतस्वरूप नागियू इरुव नन्न स्वामिये ! नीनु नित्ययवनशालियागि नन्नॊ डनॆ संश्लेषिसि नित्यसूरीश्वरनागि प्रकातिसुत्तीय. इन्तह नीनु नन्नन्नु बिट्टु इन्नु मेलॆ ऎल्लिगॆ होगुवॆ ? (ऎल्लिगू होगलारॆयॆन्दु भाववु.)
+[[॥|प्र॥]] ऎन्साय्-नन्न स्वामियॆ, तण्-शीतळवाद, तिरुवेक तु-वॆङ्कटाद्रियल्लि (तिरुपति-बॆट्टद मेलॆ), निम्-निन्तिरुववनॆ, [[P180]] इलश हार्द-लङ्का-ध्वंसकनॆ, मरामरवु-साल-वृक्षगळ, वैस्टाल् ए-दॊड्ड बाडगळु एळू, ईरुव-नाशवागुवन्तॆ, ऒरुवा कोत्त-ऒन्दु बाणवन्नु धरिसिरुव, विल्ला-धनुस्सुळ्ळवनॆ, कॊट्टु आर्-गॊञ्चलुगळु तुम्बिरुव, तण्-[[कीतळवाद|शीतळवाद]], अव-रम्यवाद, तुलायि नाम्-तुळसी-मालॆयुळ्ळवनॆ, ऎम् अमुदे-नमगॆ अमृत-स्वरूपनॆ, उन्नै-निन्नन्नु, ऎन्नु-नन्नॊळगॆ, कुन्नत-सेरिसिद, मैना-[[नित्यवनशालिये|नित्य-यौवन-शालियॆ]], र्वा ए-नित्य-सूरिगळिगॆ स्वामियॆ, इसि-इन्नु मेलॆ, ऎष्टु पोदु-(नीनु) ऎल्लिगॆ होगुवॆ?
+
+ता॥ श्री वेङ्कटाद्रि-नाथनागियू, लङ्का-ध्वंसकनागियू, [[सप्त सालभञ्जकनागियू|सप्त-साल-भञ्जकनागियू]], दिव्य-तुळसी-माला-धरनागियू, अमृत-स्वरूपनागियू इरुव नन्न स्वामियॆ! नीनु नित्य-यौवन-शालियागि नन्नॊडनॆ संश्लेषिसि नित्य-सूरीश्वरनागि [[प्रकातिसुत्तीय.|प्रकाशिसुत्तीयॆ.]] इन्तह नीनु नन्नन्नु बिट्टु इन्नु मेलॆ ऎल्लिगॆ होगुवॆ? (ऎल्लिगू होगलारॆयॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -231,5 +233,113 @@ Is there anywhere You can get away hence?
 > you at all get parted from me hereafter and where else will you go?”
 
 The fact of the matter is that the blending of the two is so perfect that they are no longer two separate entities but just a single entity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram – AzhwAr says to emperumAn “After attracting me by showing your qualities and activities, and becoming inseparably together, there is no reason for you to leave me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says to emperumAn “After you yourself put in efforts and united with me, how can you leave me?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the ninth pAsuram – After inseparably uniting with me, why are you wandering in utter perplexity as if you have done nothing \[to uplift me\]? Also explained as – emperumAn trying to leave saying “I would like to know what you think”, AzhwAr says “How can you go now?”
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr says to emperumAn “When initially I was unaware of you, you made me aware about yourself and your qualities, transformed me to a state where I cannot exist without you; \[after doing all of this\] you should not leave me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+endhAy – being my categorical lord  
+thaN – cool – giving relief from fatigue  
+thiruvEngadaththuL – in thirumalA  
+ninRAy – arrived and stayed there, being very simple to approach  
+ilangai – lankA (which is the abode of the enemies of emperumAn‘s devotees)  
+seRRAy – one who destroyed  
+marAmaram – pipal (peepal) trees’  
+paim – well-rounded  
+thAL – bottom portion  
+Ezhu – seven  
+uruva – to pierce  
+oru vALi – an arrow  
+kOththa – (effortlessly) launched  
+villA – one who is having the bow  
+koththu – bunches  
+Ar – abundance  
+thaN – cool  
+am thuzhAyinAy – being decorated with thuLasi garland  
+em amudhE – being eternally sweet (for me)  
+unnai – you with such qualities/aspects  
+en uLLE – inside me  
+kuzhaiththa – completely united (like water mixing in water)  
+maindhA – being eternally youthful
+
+due to this reason,  
+vAn – for the nithyasUris  
+ERE – being their prideful leader
+
+You, who has shown special/distinct relationship (towards me), simplicity, ability to eliminate enemies and instilled faith in me like you did in the case of sugrIva mahArAja, who has shown your divine beauty and united with me being very sweet to me, has been even greater than the nithyasUris who are residents of nithya vibhUthi (paramapadham),
+
+ini – now
+
+giving up this togetherness,
+
+engu – where  
+pOginRadhu – going? This implies that AzhwAr is saying “don’t go anywhere”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is being my categorical lord! Oh one who has arrived and stayed in cool thirumalA being very simple to approach! Oh one who destroyed lankA (which is the abode of the enemies of emperumAn‘s devotees)! Oh one who is having the bow from which you effortlessly launched an arrow to pierce the well-rounded bottom portion of the seven pipal (peepal) trees! One who is being decorated with abundant bunches of cool thuLasi garland! Being eternally sweet for me, being ever youthful with such qualities/aspects completely united with me inside me; due to this reason, being the prideful leader of nithyasUris (You having shown special/distinct relationship (towards me), simplicity, ability to eliminate enemies and instilled faith in me like you did in the case of sugrIva mahArAja, having shown your divine beauty and united with me being very sweet to me, being even greater than the nithyasUris who are residents of nithya vibhUthi (paramapadham)), now, giving up this togetherness, where are you going? This implies that  AzhwAr is saying “don’t go anywhere”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *endhAy* – Oh lord who arrived in the cool thirumalA, manifested your lordship and engaged me in my servitude towards you!
+- *ilangai seRRAy* – Just like you eliminated the hurdle that was stopping sIthA pirAtti from uniting with you, you eliminated those hurdles which were stopping my servitude towards you.
+- *marAmaram* … – Here, emperumAn demonstrated that he would take up weapons to help his devotees. He pierced through the seven peepal trees which have broad base and knocked them down completely – Oh one who has such great archery skills!
+- *kondhAr thaN am thuzhAyinAy* – He destroyed the peepal trees while having the garlands decorating him \[i.e., he destroyed them effortlessly without even having the garlands disturbed\]. Even if emperumAn is wearing any garland matching the particular incarnation \[emperumAn may be wearing different types of flower garlands in different incarnations\], they will appear as thuLasi garland only for AzhwAr. kondhAr – densely spread.
+- *amudhE* – the form of SrI rAma aiming for the peepal trees is most relishable to AzhwAr.
+- *unnai* … – While uniting he mixed seamlessly (like water mixing in water) and now if he says “I am leaving”, can that be allowed? Even if he leaves, he should take me along.
+- *maindhA* – Due to uniting with me, you have acquired this new youthful charm!
+- *vAn ERE* – Like being supreme after having given his experience to nithyasUris, here emperumAn is giving experience to AzhwAr and manifesting his supremacy.
+- *ini engup pOginRadhE* – Are you leaving me who cannot sustain without you and going to those who can sustain without you? If you can leave nithyasUris, you can leave me too. While AzhwAr was removing emperumAn‘s doubt of “what if AzhwAr leaves me?” why is AzhwAr saying “Don’t leave me”? emperumAn being distinct/great, he would doubt and would also make the other person (AzhwAr) doubt about the togetherness \[due to extreme love for each other\].
+
+nampiLLai beautifully explains that emperumAn should not leave AzhwAr by giving context for each word/phrase in the end.
+
+- *endhAy* – Would you leave because you are not my lord? (No, you are my lord and thus cannot leave me – in this same way, each point to be concluded).
+- *thaN thiruvEngadaththuL ninRAy* – Would you leave because you are far away from me?
+- *ilangai seRRAy* – Would you leave because you do not have the ability to destroy the hurdles/enemies?
+- *marAmaram …* – Would you leave because you would not take up weapons to help your devotees?
+- *kondhAr thaN am thuzhAyinAy* – Would you leave because you have not decorated yourself with a garland \[vowing\] to protect your devotee?
+- *amudhE* – Would you leave because you are not sweet by nature?
+- *unnai en uLLE kuzhaiththa* – Would you leave because you have not united with me seamlessly?
+- *en maindhA* – Would you leave because you are not youthful?
+- *vAnERE* – Would you leave because you are lacking supremacy?
+- *ini engup pOginRadhE* – Even if you leave, you have to take me along with you. Would you unite with me seamlessly and still leave alone?
+</details>
 </details>
 </details>

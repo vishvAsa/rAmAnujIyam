@@ -1,7 +1,6 @@
 +++
 title = "११ उयिरिनाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१० - ११</summary>
 
 उयिरिऩाल् कुऱैविल्ला  
@@ -18,7 +17,7 @@ title = "११ उयिरिनाल् कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आत्मनाऽन्यूनांल् लोकान् सप्त च स्वन्तर् अन्तर्भाव्य, दधि-नवनीतं भक्षितवन्तं विशाल-कुरुकापुरी-शठकोपस्य । [[न्यूनताशून्यसूक्ति- स्वरमालासहस्र|न्यूनता-शून्य-सूक्ति-स्वरमाला-सहस्रे]] एतद्-दशकेन, दृढ-सार-युक्त-जन्म [[छित्वा|छित्त्वा]] वैकुण्ठम् उपगच्छेयुः ॥ ११ ॥
 </details>
@@ -39,7 +38,7 @@ and attain Vaikuṇṭam:
 आत्मगळिगॆ कॊरतॆयिल्लद एळुलोकगळन्नू तन्नॊळगॆ अडगिसिकॊण्डु, मॊसरुबॆण्णॆयन्नुण्डवनन्नु कुरितु विस्तारवाद तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) तप्पुगळिल्लद \(परिशुद्धवाद\) मातुगळाद हाडिन मालॆयाद ऒन्दु साविरदल्लि ई हत्तरिन्द कोपद्वेषगळिन्द कूडिद हुट्टुविकॆयन्नु कडिदुहाकि, वैकुण्ठवन्नु सेरुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 1. "छिन्दता" - इति पाठान्तरम् ।
 2. 'देह-संस्थित-[[वर्मणा|वर्ष्मणा]] परिवर्जितेन किम् आत्मना' इति यति-भङ्ग-निवारणाय पाठो भवेत् ।
@@ -197,13 +196,13 @@ And attain Vaikuṇṭam (the high heaven)
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यन्तो दृढ-सार-संसार-दुरित-निवृत्ति-पूर्वकं परमपदे प्रवेशं प्राप्नुयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 [[आत्म नेत्यादि|आत्मनेत्य्-आदि]] - असंख्य्येयैर् आत्मभिः पूर्णान् लोकान् सप्त च । [[स्वान्तरन्त- भव्य|स्वान्तर् अन्तर्भाव्य]] दधि-नवनीतं च भक्षितवन्तम् - दधि-नवनीतयोश् चौर्याय गमन-समये, "उपानहं विहाय चरण-वन्दनार्थं गतानाम् इवान्य-परता माभूद् इति सर्वेषां लोकानाम् अपेक्षितं संविधानं स्व-संकल्पेन कृत्वा, पश्चान् नवनीतं भक्षितवान् । लोकान् सप्त च [[स्वान्तरन्त- भव्य|स्वान्तर् अन्तर्भाव्य]] दधि-नवनीतं भक्षितवन्तम् - गर्भिण्य उदर-स्थ-[[प्रजार्थ|प्रजार्थम्]] यथा भुञ्जते, तथा-[[तथा- न्तनिगीर्णानां|तथान्तर्-निगीर्णानां]] लोकानां [[जीवनार्थ|जीवनार्थं]] दधि-नवनीतं भक्षितवान् । सर्वेश्वरः सन्, आश्रित-स्पर्शवद्-[[P155]]द्रव्यं विना धारणा-शक्तस् तिष्ठति;
 
@@ -219,7 +218,7 @@ And attain Vaikuṇṭam (the high heaven)
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 शठारिरलब्धकामस्स्वोपेक्षणैकपरतामवधार्य शौरेः ।
@@ -234,7 +233,7 @@ And attain Vaikuṇṭam (the high heaven)
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, प्रबल संसार बन्धन से निवृत्ति पूर्वक परमपद को प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -308,5 +307,94 @@ And attain Vaikuṇṭam (the high heaven)
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Unlike the worshipper at the sanctum, remaining worried about the safety of the pair of sandals left by him at the temple gate, the Lord attended to His cosmic duties first, such as the sustenance of the worlds and their contents in His stomach during the deluge, and then addressed Himself to the task of eating up the curds and butter in the pastoral village of Gokula, with no let or hindrance from other quarters. Even as pregnant women get extra-nourishment, the Lord, holding in His stomach all things and beings, had all the nourishment He could have in Gokula.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are well versed in this decad which explains emperumAn, who is sarvESvara yet easily approachable by his devotees, will be freed from this deep rooted material realm and will enter the thirunAdu (paramapadham – spiritual realm)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains paramapadha prApthi (ascending to paramapadham) which is a precursor for eternal service to bhagavAn, as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyirinAl – AthmAs  
+kuRaivillA – without shortage  
+Ezhulagu – all worlds  
+than uL odukki – having the supremacy to protect them to become subdued in his sankalpa (will)
+
+(being born in the world which is protected by him, that which is pleasing for his devotees)  
+thayir – curd  
+veNNey – butter  
+uNdAnai – on emperumAn who is having saulabhyam (simplicity) of consuming  
+thadam kurugUr – the leader of very spacious AzhwArthirunagari  
+satakOpan – nammAzhwAr’s  
+seyir il – flawless (in both poetry and its meaning)  
+sol – words  
+isai – with music  
+mAlai – garland  
+AyiraththuL – among the thousand pAsurams  
+ippaththAl – by this decad  
+vayiram sEr – deep-rooted since time immemorial  
+piRappu – bondage in this material realm  
+aRuththu – severing  
+vaikundham – paramapadham  
+naNNuvar – will attain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having the supremacy to protect innumerable AthmAs of all \[material\] worlds to become subdued in his sankalpa, is having saulabhyam (simplicity) of consuming curd and butter; by this decad which is among the thousand flawless pAsurams which is a garland of words with music, by nammAzhwAr, the leader of very spacious AzhwArthirunagari, on such emperumAn, one will sever the bondage in this material realm which is deep-rooted since time immemorial and will attain paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyririnAl* … – The seven worlds which are complete with countless AthmAs.
+- *than uL odukkith thayir veNNey uNdAnai* – While setting out to steal curd and butter, to avoid other distractions, i.e., as in “leaving the slippers/sandals outside and going into the temple for worship, one may be thinking of the safety of the sandals while worshipping the emperumAn inside \[i.e., not having full focus on emperumAn\]”, he fulfilled the needs of all worlds with his will and then proceeded to steal them.
+- *ulagEzh* *than uL odukkith thayir veNNey uNdAnai* – Like a pregnant woman would consume foods to suit the child in the womb, emperumAn consumed curd and butter to suit the worlds he already consumed. Though he is the sarvESvara, he cannot sustain himself without the items that have connection with his devotee; as explained in SrIvishNu purANam 5.6.34 “*sarvasyajagatha:pAlau vathsapAlau babhUvathu:*” (krishNa and balarAma who protect all worlds, are now protecting the cows).
+- *thadam kurugUrch chatakOpan* – As said in SrI rAmAyaNam ayOdhyA kANdam 5.16 “*brundham brundham ayOdhyAyAm*” (in ayOdhyA, groups and groups of people), as people came and waited to see the divine coronation ceremony of SrI rAma in ayOdhyA, having enough space for SrIvaishNavas from all over the place to come and see nammAzhwAr’s state of giving up AthmA and its belongings – nammAzhwAr who is the leader of such AzhwArthirunagari.
+- *seyir il sol isai mAlai* – seyir is flaw; il is lack of such flaw; i.e., being flawless. That is, there is no falsity in saying “I don’t want my AthmA and its belongings”.
+- *vayiram sEr piRappu aRuththu* – The deep-rooted samsAram which will not leave him, even if AzhwAr declares that he does not belong to it and leaves it.
+- *vaikundham naNNuvarE* – Giving up this body which is to be given up, they \[those who are well versed in this decad\] will enter paramapadham where one can accept many bodies as said in chAndhOgya upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (He assumes one form, three forms and so on), based on bhagavAn‘s desire and his own desire which follows bhagavAn’s desire, and serves with many bodies. Though emperumAn likes AzhwAr‘s body, without realising that, AzhwAr says “I don’t want it”.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

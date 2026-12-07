@@ -1,7 +1,6 @@
 +++
 title = "०४ पावियेन्मनत्तेनिन्रीरुमालो वाडैतण्वाडैवॆव्वाडैयालो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६४ - ०४</summary>
 
 पावियेन्मनत्तेनिन्रीरुमालो वाडैतण्वाडैवॆव्वाडैयालो\!  
@@ -14,7 +13,7 @@ title = "०४ पावियेन्मनत्तेनिन्रीर�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठाया मम मनस्य् एव स्थित्वा बाधन्ते हा ! उत्तरानिलः शीतलोत्तरानिल उष्णानिलो हा, आद्रियमाणश् शीतलो विधुर् उष्ण विधुर् हा ! मृदु-कुसुम-शय्योष्ण-शय्या हा पक्ष-सुन्दर-पक्षी मद्-देव-भृङ्ग-मदित-मत्-स्त्रीत्वं सुन्दर-पुष्पम् इदं हा, प्राणस्य भरो न प्रकारा हा अस्माकं मनो ऽपि सहायो न हा ॥ ४ ॥
 </details>
@@ -37,7 +36,7 @@ and my heart doesn’t help me but makes me suffer.”
 “स्वामियु हीगॆनन्नन्नु भोगिसि बिट्टुहोद मेलू अवनु नन्न मनस्सिनल्ले निन्तुबिट्टि द्दानॆ. अवननॆनपिनल्ले बेयुत्तिरुव ननगॆतम्पाद गाळियूबिसियाद बिरुगाळियन्तॆ भासवागु त्तिदॆ. ऎल्लरिगूतम्पागि तोरुवचन्द्रनु ननगॆ उष्णकिरणगळन्नु बीरुवन्तॆ तोरुत्तिद्दानॆ. मृदु वाद हूमगळिन्द माडिद मॆत्तनॆयहासिगॆयू ननगॆबिसियागिये इद्दु मलगलु साध्यवागुत्तिल्ल. सुन्दरवाद रॆक्कॆगळन्नुळ्ळ गरुडपक्षियन्नु वाहनवागिउळ्ळ, स्वामियु दुम्बियॊन्दु सुन्दर पुष्पवन्नुहीरि हॊसकुवन्तॆ नन्नन्नु नन्नस्त्रीत्ववन्नु पूर्णवागि अनुभविसिबिट्टनु. इन्नु मेलॆ अवन परियहिंसॆयन्नु नन्नचेतनम इन्नु सहिसलारदु. नन्नमनस्सु नन्नजॊतॆयागिल्ल. अवनल्ले सेरि बिट्टिदॆ. अयो\! कष्टवे\!” ऎन्दु विलपिसुत्तारॆ आऴाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठाया मम मनसि हा ! हन्त ! तन्वन्ति बाधां
 शीतोदीच्यो मरुद् अपि बतात्युष्ण-रूपश् च वातः ।
@@ -96,13 +95,13 @@ My mind too, my companion of yore, is now of no avail.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[अन्दर्बाधिकत्वं|अन्तर्-बाधकत्वं]] विना स्वरूपेणागत्य स्पर्शादिभिः स्मारकात् बाध-मानान् पदार्थान् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठाया मम मनस्य् एव स्थित्वा बाधन्ते हा — लौकिकाः, बलाद् इदं सौन्दर्यं मनसि निधाय पापानि निवर्त्तयेरन् भोः !; इदं विग्रहम् एव किल शुभाश्रयं भावित्वा ऽभिमतं प्राप्नुयुः । उत्तरानिल इत्यादि — अन्तर्-द्वेष एव बहिर्-विद्यमाना अनुकूला लब्धाः किम् ? शीतलोत्तरानिल उत्तरानिल उष्णानिलो हा । 'शुकतातम्' इति-वत्, पुत्रं पुरस्कृत्य वक्तुं योग्यत्वेन तिष्ठति । वायु-पुत्रः किलाग्निः । शीतलैक-स्वभाव उत्तरानिलो ऽपि, अग्नि-कल्पो भूत्वा स्थित्वा बाधते । 'शीतलोत्तरानिल' इति, मातृणां वचः श्रुत्वा वदति; 'उष्णानिल' इत्य् अनुभवेन वदति । आद्रियमाण इत्यादि — तद्-हृदयज्ञत्वाद् अयम् अप्य् अन्यथा-भूतो जातः; 'चन्द्रमा मनसो जातः' (ऋ॰ १०.९०.१३) किल; 'गोपस्य स्वीयं मनः पाषाणो हा' इति ज्ञात्वा मति-हीनो जातः । आद्रियमाणः शीतलो विधुर् उष्णो विधुर् हा — लौकिकास् तापाद् भीताश् चन्द्रिकाम् आश्रयन्तीत्य् एतद्-दर्शनात् स्वयम् अपि तत्र स्थातुं विचारितवती, सो ऽग्निमयश् चन्द्रो ऽभूत् । मृदु-कुसुम-शय्या — बहिर्-विद्यमानानां सर्वेषां बाधकत्वात् तेभ्यो भीता शय्यायां गत्वा ऽपतत्; सोभयोः कल्पिता शय्या स्थिता । मृदुभिः कुसुमैर् विरचिता शय्या, ताप-हेतुः सत्य् अबाधत ! प्राचीनोत्तरानिलश् चन्द्रिका च समीचीनेति स्थितम् । उभयोः कल्पिता शय्या, एकस्य बाधिका भवेत् किल । पक्षेत्यादि — गरुत्मद्-विशिष्ट-देवरूप-भ्रमरेणात्त-सारं मदीय-स्त्रीत्व-रूप-कुसुमम्; एवं-विधां बाधाम् अनुभवन्ती स्थिता । शय्यायां बाधकी-भूतायां बहिर् निरगच्छत्, स्वरूपानुरूपं स्त्रीत्वं शिथिलीभवितुं प्रारेभे । सुन्दर-पक्षस्य दर्शनीयस्य गरुत्मतः पृष्ठे स्थित्वा ऽऽगत्य खलु स्त्रीत्वम् अनाशयत् । गरुड-वाहनः किल परदेवता भवति । इदम् इत्य् उच्यते — स्वस्याः स्त्रीत्व-नाशस्य वाचाम् अभूमित्वात् । प्राणस्य भरो न प्रकारा हा (स॰ ६५)[^9_4_2] — संश्लेष-समये तेन [[P465]]कृता विनियोग-प्रकारा आश्रय-परिमाणका न भवन्त्य् इत्य् अर्थः ; बाधक-पदार्थानां विस्तारा आत्म-वस्तु-परिमाणका न भवन्त्य् इति वा । अस्माकं मनो ऽपि सहायो न हा! बहिर् विद्यमाना बाधका भवन्ति चेन् मनसः सत्त्वे संलापं कृत्वा धारणं सम्भवेत् किल; तद् अपि सहायो न भवति ॥ ४ ॥
 
@@ -111,7 +110,7 @@ My mind too, my companion of yore, is now of no avail.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भीतर बाधा पहुंचाने के अतिरिक्त, स्वरूप से भी बाहर आकर स्पर्श आदि द्वारा के स्मारक बनकर दुःखप्रद पदार्थों का, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,91 @@ My mind too, my companion of yore, is now of no avail.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It would be hardly appropriate for an young lady to give vent to expressions of this kind, openly complaining of her amorous lot. But then, the Nāyakī does not mince matters; she makes no secret of the fact that her feminity is no longer *intact*, having been thrown out of gear by her erstwhile union with the Lord. The Divine bee (Lord) has sucked the flower of her feminity and sapped it. Even the other alternative to external perception, namely, mental comprehension and rapport is not possible, the mind having also become defunct.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki says “Instead of tormenting me by reminding him, they are individually tormenting me like fire”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAviyEn manaththE – I am having sin (to have the all-favourable aspects to be unfavourable), in my heart  
+ninRu – staying firmly (instead of being superficial)  
+vAdai – northerly wind  
+eerum – piercing;  
+thaN vAdai – the cool, favourable northerly wind (being cool and favourable for everyone including me, during his union with me)  
+vevvAdai – being hot northerly wind (as said in “*panippiyalvellAm thavirndheri vIsum*“)  
+mEvu – that which is dense to pacify everyone  
+thaN – cool  
+madhiyam – moon  
+vem madhiyam – pouring fire;  
+men malarp paLLi – the mattress which is made of tender flowers  
+vem paLLi – unlike previously, it feels like a mattress made of fire;  
+am – attractive  
+thUvi – having wings  
+puL – periya thiruvadi (garudAzhwAr)  
+udai – having as vehicle  
+dheyvam – supreme lord  
+vaNdu – beetle  
+thudhaindha – having become devoid of essence due to being enjoyed by  
+em peNmai – my femininity  
+idhu – this  
+am pU – remained like a tender flower (which cannot handle any suffering);  
+Aviyin param alla – unable to handle by this AthmA  
+vagaigaL – his acts of union and separation and the different harmful entities
+
+(to remain peaceful)  
+yAmudai – our faculty  
+nenjamum – heart  
+thuNai anRu – not remaining as a companion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Northerly wind is staying firmly and piercing my heart , me who is having sin; the cool, favourable northerly wind is now being hot northerly wind; the cool moon which is dense to pacify everyone, is pouring fire; the mattress which is made of tender flowers, unlike previously, feels like a mattress made of fire; the beetle, that is, the supreme lord who is having periya thiruvadi who is having attractive wings, as vehicle, enjoyed me to be make me devoid of any essence, and my femininity remains like a tender flower; his acts of union and separation and the different harmful entities which are unable to be handled by this AthmA and the heart, our faculty is not remaining as a companion. thudhaigai – stomping.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAviyEn manaththE ninRu eerumAlO* – The townspeople will place this beautiful form of emperumAn in their hearts and eliminate their sins! It is this form which is meditated upon as SubASrayam (auspiscious abode) and whatever has been desired is attained. \[The same form is tormenting me in separation – this is my sin\]
+- *vAdai …* – Did I just have internal enemies and get to enjoy externally? The way the cool northerly breeze feels like hot northerly wind, is similar to be identified by one’s own son as said in “*SukathAtham*” (vyAsa, the father of Suka). (Isn’t agni the son of vAyu?) The northerly breeze which is normally cool, feels like fire and is tormenting. She says “*thaNvAdai*” (cool northerly breeze) based on the words of her mother; she says “*vevvAdai*” (hot northerly wind) based on her own experience.
+- *mEvu thaN madhiyam vem madhiyamAlO* – As the townspeople would seek moon fearing heat, she also tried to do the same; the moon felt like embodiment of fire; since moon knew emperumAn’s heart, he also behaved differently; purusha sUktham “*chandhramA manasO jAtha:*” (moon takes birth from bhagavAn’s mind). As moon knew that krishNa’s heart is hard as a stone, it became hot.
+- *men malarp paLLi* – As everything outside became harmful, she became frightened and went to her mattress; that was a mattress made for a couple. The mattress made of tender flowers is now tormenting her. She thought that the northerly breeze and the moon are better. The mattress which was used by couple, can be hurtful when used by a single person.
+- *thUvi …* – The flower, which is my femininity, which was extracted of all the essence by emperumAn, the beetle, which has periya thiruvadi as vehicle, was tormented in this manner. As the mattress became hurtful, she went outside; her femininity which is natural for her, became broken. He destroyed her femininity by arriving atop the beautiful periya thiruvadi who is having attractive wings. One who rides garuda is the supreme lord. She is saying “idhu” (this) – since the manner in which she lost her femininity is beyond words.
+- *Aviyin param alla vagaigaLAlO* – Saying that when he united, his interactions were beyond her capability to handle; or saying that the eagerness of the harmful entities is beyond the ability of the AthmA to handle.
+- *yAm udai nenjamum thuNai anRAlO* – When the external factors become harmful, one can sustain if the heart is present, by sharing the grief with the heart; even my heart is not being a companion now.
+</details>
 </details>
 </details>

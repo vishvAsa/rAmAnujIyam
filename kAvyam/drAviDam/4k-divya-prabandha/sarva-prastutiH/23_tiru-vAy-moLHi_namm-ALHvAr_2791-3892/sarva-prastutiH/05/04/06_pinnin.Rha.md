@@ -1,7 +1,6 @@
 +++
 title = "०६ पिन्निन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७१ - ०६</summary>
 
 पिऩ्निऩ्ऱ कादल्नोय् नॆञ्जम् पॆरिदडुमाल्,  
@@ -14,7 +13,7 @@ title = "०६ पिन्निन्ऱ"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[अनुदृतवर्तमानः|अनुद्रुत-वर्तमानः]] प्रेम-व्याधिर् मनो ऽतीव बाधते,  
 पुरतः स्थित्वा रात्रि-कल्पश् चक्षुषी [[यथाऽन्तर्मुज्जतस्तथाऽऽवृणोत्|यथा ऽन्तर्मज्जतस् तथा ऽऽवृणोत्]] ।  
@@ -36,7 +35,7 @@ Who can save my life here where the night is so long?”
 बॆन्न हिन्दॆये निन्तिरुव प्रेमव्याधियु मनस्सन्नु बहळवागि सुडुत्तिदॆ, अय्यो मुन्दॆ निन्तिरुव रात्रियॆम्ब कल्पवु कण्णुकाणिसदन्तॆ आवरिसिकॊण्डिदॆ. अय्यो, कैयल्लि दृढवागि हिडिदिरुव चक्रधारियाद नम्म सम्मोहकारियु बारनु, अय्यो, इल्लिरुव ई निडुजीववन्नु ई स्थळदल्लि रक्षिसुववरु यारु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रेम-व्याधिर् अयं स्थितस् त्व् अनुसरन् हृद्य् एधितो बाधते
 रात्रिः कल्प-समा दृशौ [[पिदधतो|पिदधती]] स्थित्वा [[पुरवावृनोत्|पुरो ऽवावृणोत्]] ।
@@ -104,13 +103,13 @@ Comes not; who then can unto my lingering life protection grant?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 विरह-व्यसने वर्तमाने, रात्रौ च सत्यां रक्षको ऽपि नायाति चेद् अलभ्य-नाशं प्राणं रक्षेत् को वेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 [[अनुदृत|अनुद्धृत]]-वर्तमान-प्रेमव्याधिः - यत्र गच्छामि तत्र गत्वा काष्ठेनोत्थाप्य बाधमानः प्रेमव्याधिः । दूरीभूयाश्रयितुं यथैका छाया न स्यात् तथा तिष्ठति । मनो ऽतीव बाधते - [[अग्निहि|अग्निर्]] हि[^4_6_1] प्रथमम् अन्तर्दग्ध्वा पश्चाद् बहिर् दहेत्; तथैव, स्वाश्रय-स्थलम् अतीव बाधते । पुरतः स्थित्वेत्यादि - प्रेमव्याधी रात्रि-रूपः कल्पश् च मिथः [[कृतसंकेतावागताविव|कृत-संकेताव् आगताव् इव]] भवतः । 'अहम् (भागवते १०.३२.२) पश्चाद् आगच्छामि त्वं पुरतः सम्यग् आक्रमे' ति [[कृतसंकेतावागच्छन्ताविवागतौ|कृत-संकेताव् आगच्छन्ताव् इवागतौ]] । प्रतिपक्षेषु दीनेषु सत्सु तेषां हस्ताद् धनुर् आच्छिद्याक्षेप्तुं यथा परिभवन्ति, तथा ऽत्र दैन्यं दृष्ट्वा रात्रि-रूपः कल्पः, पुरतः स्थित्वा नेत्रम् आवृणोति । [[अन्तश्चक्षुः|अन्तश्-चक्षुः]][^4_6_3] प्रेमाच्छादयति, बाह्य-चक्षू रात्रिर् आवृणोत् । चक्षुषी यथान्तर्मज्जतस्तथाऽऽवृणोत् - ग्राहकं प्रकाशकं चक्षुर् इन्द्रियम्, ग्राह्यं तमः आगत्याच्छादयति । यद् वा, तमः-सदृश-रूपवान् आगत्याग्रतः स्थितो ऽपि यथा न दृश्येत तथा, रात्रि-रूपः कल्पश् चक्षुर् आवृणोद् इति । स्थिर [[स्थितेत्यादि|स्थितेत्यादि]] - 'सदा [[हस्तात्यागिने मि|हस्तात्त्यागिने मि]][^4_6_4]' रित्य् उक्त-प्रकारेण, आश्रितानां [[विरोधिघृपस्थितेष्वायुधमुद्धरामोति|विरोधिषूपस्थितेष्व् आयुधम् उद्धरामीति]] (छां॰ ६३, मत्यु) विचारम् अकृत्वा, सर्वदा ऽविशेषेण हस्ते दधानस् तिष्ठति । अस्मन्-मायी च -- प्रकाश-द्रव्यं प्रयुज्य तमसः आह्वाने शक्तः आश्चर्य-भूतः । निवर्तकं प्रयुज्य निवर्त्यम् आह्वयतः, निवर्तकं प्रयुज्य निवर्त्यस्य निवर्तने प्रतिबन्धकम् अस्ति किम् ? | नायाति - अत्र सङ्कल्पो न त्याज्यः आगमनस्येच्छामात्रमलम् । 'सम्भवाम्य् आत्म-मायया' (गी॰ ४.६) । आगमनस्य [[आगमनस्येच्छ्वालम्|आगमनस्येच्छैवालम्]] | 'आयुधं न स्पृशामी'त्य् उक्त्वा ऽऽयुध-ग्रहणम्, प्रकाश-द्रव्येण
 
@@ -131,7 +130,7 @@ Comes not; who then can unto my lingering life protection grant?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विरहदुख और रात्रि इन दोनों के रहते यदि कोई रक्षक नहीं आता है, तब दुर्लभ वाले इस प्राण की कौन रक्षा करेगा ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -189,5 +188,92 @@ Comes not; who then can unto my lingering life protection grant?
 प्र॥ र्पिनिन- हिन्दॆ अनुसरिसि बिडदॆ इरुव, कादल्‌- अभिनिवेशवॆम्ब व्याधियु, नॆवन् - मनस्सन्नु, पॆरिदु अधिकवागि, अडु-केशवडिसुत्तिदॆ मर्ण निनु- मुन्दॆ निन्तु, इरा-रात्रियॆम्ब ऊट-कल्पवु कण्पुदय-कण्णु हूतुहोगुवहागॆ, मडिलल ऎल्लवन्नू मरॆसिबिट्टिदॆ. (हीगॆ हिन्दॆमुन्दॆ सह विरोधिगळिन्द नावु पीडितरागिरुवल्लि मन्निन-नित्य सन्निहितवाद, शक्करम् - चक्रवुळ्ळ ऎम् मायवनुम् - नम्म आश्चरगुणचेष्टितगळुळ्ळ स्वामियु, वार्रा-बरुवुदिल्ल आल्-अय्यो !, निन - अवशिष्टवाद, ऎ-नन्न, नीळ्- नित्यवाद, इ आवि-ई आत्मवस्तुवन्नु' इडत्तु - ई दशॆयल्लि, काप्पार् आर्-रक्षिसुववरु यारु ?
 
 ता॥ नन्न अभिनिवेशवॆम्ब व्याधियु नन्नन्नु हिन्दॆ अनुसरिसि बिडदॆ अधिकवागि केशपडिसुत्तिदॆ. रात्रियो मुन्दॆ निन्तु अति दीर्घवागि ऒन्दु कल्पदन्तॆ बॆळॆदु गाढान्यकारदिन्द कण्णु हॊतु होगुवहागॆ ऎल्लवन्नू मरॆसिबिट्टिदॆ. इन्तह दशॆयल्लि चक्रपाणि याद नम्म मायाचेष्टितनु (श्रीकृष्णनु) बरुवुदिल्ल. अय्यो! हीगॆ उळिदु इरुव नन्न ई आत्मवस्तुवन्नु रक्षिसुववरु यारु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says “While I am suffering in separation and the night is on, who will protect me who is unable to die, if emperumAn who is the protector does not come?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “While my love and the night torture me, emperumAn who has firm tools for protection has not arrived, who will protect my AthmA?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pin – following  
+ninRa – not leaving  
+kAdhal – love  
+nOy – disease  
+nenjam – heart (which is its originating place)  
+perithu – very  
+adum – destroyed;  
+mun – in front  
+ninRu – standing  
+irA – night  
+Uzhi – kalpa (day of brahma, eon)  
+kaN – eye \[vision\]  
+pudhaiya – to cover  
+mUdiRRu – concealed;
+
+(when there are enemies, in front and back)  
+manninRa – present eternally (to eliminate the enemies of devotees)  
+chakkaram – being the one with divine \[sudharSana\] chakra (disc)  
+em mAyavanum – krishNa who made himself as our wealth by manifesting his amazing qualities  
+vArAn – has not come;  
+ninRa – that which is not weakened even after experiencing sorrows eternally  
+en – my  
+nIL – eternal  
+i – this  
+Avi – AthmA (soul)  
+ivvidaththu – in this situation  
+kAppAr – protector  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The love disease is following without leaving me and is destroying the heart; the night which is like a kalpa, is standing in front of me to conceal my vision by covering my eye; krishNa who made himself as our wealth by manifesting his amazing qualities, who is eternally with divine chakra, has not come; in this situation who is the protector for this eternal AthmA which is not weakened even after experiencing sorrows eternally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pin ninRa kAdhal nOy* – The love disease which follows everywhere and tortures. There is no shade where one can take shelter and rest \[it follows everywhere\].
+- *nenjam peridhadumAl* – It is severely tormenting the heart. \[Why is the heart instead of body mentioned to be tormented by the disease first?\] Fire will first burn the internals and then burn the externals \[in same cases\]; similarly, the disease hurts the place where it remains \[love is in the heart\] very much.
+- *mun ninRu* … – It appears that the love disease and the night have discussed with each other and are tormenting me together. They both come like those who say “I will come and attack him from behind and you attack him from the front side”. When the enemy is weak, some will insult them by grabbing their bow etc; similarly, seeing my helpless nature, the night which appears like an eon, conceals the vision, standing in front. Internal vision was covered by the love disease and the external vision was covered by the night.
+- *kaN pudhaiya mUdiRRAl* – The sense of vision which grasps and reveals \[other objects\] is covered by the darkness which is one of the grasped entities. Alternative explanation – the eon of night covers the vision in a manner that even if emperumAn who is having dark complexion appears in front, he cannot be seen.
+- *manninRa* … – As said in periya thiruvanthAdhi 87 “*eppOdhum kai kazhalA nEmiyAn*” (emperumAn whose chakra is never separated from his hand), it is not that emperumAn searches for his weapons when his devotees are faced with enemies, he has the chakra readily available with him.
+- *em mAyavanum* – The amazing emperumAn who can invite darkness using his chakra which is the source of radiance \[krishNa hid the sun using his chakra to bring out jayadhradha to have him killed by arjuna\]. For the one who can bring about the nivarthyam \[that which is to be eliminated – darkness\] using nivarthakam \[that which eliminates – brightness which eliminates darkness\], is it not possible to use nivarthakam \[here, chakra\] to eliminate the nivarthyam \[darkness\]?
+- *vArAnAl* – Here, his vow need not be broken \[like in the case of mahAbhAratha battle, where he took up arms after vowing not to do so\], just he needs to desire to come. As said in SrI bhagavath gIthA 4.6 “*sambhavAmi Athma mAyayA*” (I incarnate out of my own desire), just desiring to come is sufficient. No need to pick up arms after vowing not to do so or no need to break the limit by driving out darkness using brightness, but he just needs to come; by the nature of emperumAn, darkness will automatically disappear.
+- *in ninRa nIL Avi kAppAr Ar* – Who will kill this AthmA and protect it, when it tries to live fully when it is at the state of death? \[Since it is eternal\] AthmA started debating citing SrI bhagavath gIthA 2.24 “*achchEdhyOyamadhAhyOyam*” (AthmA cannot be cut, it cannot be burnt). A thamizh scholar observed these harsh words “Who will kill this AthmA and protect me?” and had written a verse explaining the same meaning in thamizh “*pirivilum mudiyAdha en uyirp pagaiyai nIkki ennai nOkkuvAr Ar?*” (Who will destroy the enemy of my life which stops me from dying in separation and save me?).
+- *ivvidaththE* – In this situation when even emperumAn who is the sarvarakshaka (protector of all) does not help, giving up my life and be protected is the joy.
+</details>
 </details>
 </details>

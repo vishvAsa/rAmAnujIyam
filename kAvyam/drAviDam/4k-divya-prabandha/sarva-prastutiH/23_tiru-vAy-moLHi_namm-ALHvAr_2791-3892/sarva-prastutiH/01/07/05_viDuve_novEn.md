@@ -1,7 +1,6 @@
 +++
 title = "०५ विडुवे नोवॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६१ - ०५</summary>
 
 विडुवेऩोवॆऩ् विळक्कैऎऩ्ऩावियै,  
@@ -34,7 +33,7 @@ and I will not leave him:
 नन्न \(ज्ञान\)दीपवन्नु, नन्न प्राणवन्नु, इद्दक्किद्दन्तॆ बन्दु उज्जीवनगॊळिसुव नाथनन्नु, कपटवन्नु माडि ऎळॆय यौवनद गोपियर ऎदुरल्लि मोहिसुवन्तॆ माडि, हाडि, करॆयुव सर्वेष्वरनन्ने नानु बिट्टिबिडुवॆने? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[त्वक्ष्यामि|त्यक्ष्यामि]] [[कि|किं]] हृदय-जीव-मद्-आत्म-भूतं
 निर्हेतु-कामम् अपरिग्रह-दत्त-जीवम् ।
@@ -44,8 +43,10 @@ and I will not leave him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारत्नावली |  
-ज्ञानप्रदीपमिह मे हृदि सम्प्रविश्य सञ्जीवयन्तमपि मे प्रभुमद्भूतैस्तैः । वृत्चैश्च हन्त ! तरुणीरपि गोपिकास्ताः जित्वा विटायितममुं तु कथं त्यजेयम् ॥
+ज्ञान-प्रदीपम् इह मे हृदि [[समृनिश्य|सम्प्रविश्य]]  
+[[सवय मसि मे प्रभुवु|सञ्जीवयन्तम् अपि मे प्रभुम् अद्भुतैस् तैः]] ।  
+[[वृश्च हन!|वृत्तैश् च हन्त!]] तरुणीर् अपि [[गोपिकास्त्रा|गोपिकास् ताः]]  
+जित्वा [[विटायितननुन्नु|विटायितम् अमुं तु]] कथं त्यजेयम्? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -154,7 +155,7 @@ My Saviour grand who did on me alight, all on a sudden?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.7:5. Nammāḻvār has no possibility to leave the Lord Śrīman Nārāyaṇa**
 
@@ -246,15 +247,109 @@ The Lord Śrīman Nārāyaṇa asks Nammāḻvār as, ‘you claimed yourself as
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र । ऎविळक्कॆ - नन्न ज्ञानप्रकाशकनाद दीपवागियू, ऎ अविद्यॆ-ननगॆ आत्मभूतनागियू (अन्नरात्मनागियू), नडुवेवन्नु- (अवकाशवन्नु नोडि) मध्यॆ ब०दु प्रवेशिसि, उय्य (नानु) उज्जि एसुवन्तॆ, कॊकि (नन्नन्नु) स्वीकरिसुव, नादक्कॆ स्वामियागियू, तॊडुवे-कपटचेष्टितगळन्नॆ, कॆट्टु - माडि, इळआय्‌चियर् - चिक्क वयस्सिन गोपिजनरु, कण्णनु-कण्णुगळिगॆ विडवेकॆयु- विटपुरुषनन्तॆ तोरि धूर्त कृत्यवन्ने माडि, विक्कुम् – अवरन्नु तानू नोडि तन्न कटाक्षदिन्द वशीकरिसुव, पिरान्य उपकारशीलनाद स्वामियन्नु, एडुवेनो (नानु) बिडबल्लॆनो ? 
+[[प्र ।|प्र॥]] ऎविळक्कॆ - नन्न ज्ञानप्रकाशकनाद दीपवागियू, ऎ अविद्यॆ-ननगॆ आत्मभूतनागियू [[(अन्नरात्मनागियू)|(अन्तरात्मनागियू)]], नडुवेवन्नु- (अवकाशवन्नु नोडि) [[मध्यॆ ब०दु|मध्यॆ बन्दु]] प्रवेशिसि, उय्य (नानु) [[उज्जि एसुवन्तॆ|उज्जीविसुवन्तॆ]], [[कॊकि|कॊळ्ळि]] (नन्नन्नु) स्वीकरिसुव, [[नादक्कॆ|नादनै]] स्वामियागियू, तॊडुवे-कपटचेष्टितगळन्नॆ, कॆट्टु - माडि, इळआय्‌चियर् - चिक्क वयस्सिन गोपिजनरु, कण्णनु-कण्णुगळिगॆ विडवेकॆयु- [[एटपुरुषनन्तॆ|विटपुरुषनन्तॆ]] तोरि धूर्त कृत्यवन्ने माडि, विक्कुम् – अवरन्नु तानू नोडि तन्न कटाक्षदिन्द वशीकरिसुव, पिरान्य उपकारशीलनाद स्वामियन्नु, [[एडुवेनो|विडुवेनो]] (नानु) बिडबल्लॆनो?
 
-78
-
-ता॥ (गोकुलदल्लि गोपकनैयरु कृष्णनन्नु हेगॆ बिडलारदॆ इद्दरो हागॆये नानू इवनन्नु बिडलारॆनॆन्दु हेळुत्तारॆ. ननगॆ ज्ञानप्रकाशकवाद जीववागिद्दु, ननगॆ अन्यरात्मनागि नानु उज्जनि सुवन्तॆ स्वीकरिसि, कपटवृत्तिगळिन्द गोप्य कनॆयरन्नु मोहगॊळिसि एटपुरुषनन्तॆ धूर्त कृत्यगळन्नु माडि तन्न कटाक्षदिन्द अवरन्नु वशीकरिसिदन्तॆ नन्नन्नू वशीकरिसि संश्लेषदिन्द धारकनागिरुव ई महोपकारकनाद नन्न स्वामियन्नु नानु हेगॆ बिडबल्लॆनु ?
+ता॥ (गोकुलदल्लि [[गोपकनैयरु|गोपकन्यॆयरु]] कृष्णनन्नु हेगॆ बिडलारदॆ इद्दरो हागॆये नानू इवनन्नु बिडलारॆनॆन्दु हेळुत्तारॆ. ननगॆ ज्ञानप्रकाशकवाद [[जीववागिद्दु|दीपवागिद्दु]], ननगॆ [[अन्यरात्मनागि|अन्तरात्मनागि]] नानु [[उज्जनि सुवन्तॆ|उज्जीविसुवन्तॆ]] स्वीकरिसि, कपटवृत्तिगळिन्द [[गोप्य कनॆयरन्नु|गोपकन्यॆयरन्नु]] मोहगॊळिसि [[एटपुरुषनन्तॆ|विटपुरुषनन्तॆ]] धूर्त कृत्यगळन्नु माडि तन्न कटाक्षदिन्द अवरन्नु वशीकरिसिदन्तॆ नन्नन्नू वशीकरिसि संश्लेषदिन्द धारकनागिरुव ई महोपकारकनाद नन्न स्वामियन्नु नानु हेगॆ बिडबल्लॆनु?
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The damsels of Gokula would even spurn Heaven, but not give up the inseparable company of Śrī Kṛṣṇa. The Lord having enthralled the Āḻvār likewise, there is no question of his giving Him up.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P194]] विटुवेऩो ऎऩ्विळक्कै ऎऩ्ऩावियै  
+नटुवेवन्तु उय्यक्कॊळ्किऩ्ऱ नातऩै  
+तॊटुवेचॆय्तु इळवाय्च्चियर् कण्णिऩुळ्  
+विटवेचॆय्तु विऴिक्कुम्पिराऩैये.  
+
+viDuvEnO en viLakkai en Aviyai naDuvE vandu uyyak koLginRa nAdanai toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnaiyE.
+
+"en viLakkai, en Aviyai, naDuvE vandu uyyak koLginRa nAdanai, toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnai, viDuvEnO? – I will never leave my Lord who is my guiding light, my soul's Soul, One who voluntarily comes and retrieves me from my indulgence in materialistic pleasures, and One who indulges in acts like stealing butter and then attracts the gopi-s by the very beauty of His looks."
+
+svAmi DeSikan conveys the message of this pASuram through the words 'pravahad upakRteh' – 'pirAn' - He whose help to His devotees is an unending and unstoppable stream. SrI PBA explains this as: pravAha rUpeNa SenRu koNDirukkiRa upakAra paramparaikaLaic ceidu koNDiruppavan. The word 'pirAn', which is the key word that svAmi DeSikan seems to have captured as the main thought from this pASuram - 'pravahad upakRteh', is explained in irupattu nAlAyirappaDi vyAkhyAnam as "upakAraka Sabda paryAyam" – means the same as "One who helps". The meaning 'piRarukkAgavE iruppavan pirAn' – He who devotes His existence purely for the sake of others, explains the word very well. SrI UV also gives the meaning "paramopakAran' to the word 'pirAn' – 'One who renders immense and supreme help'. Examples given by AzhvAr in [[P195]] this pASuram for this are: He removes our ignorance – our aj~nAnam (en viLakkai); He is the sole Support for our existence (en Aviyai); He is our Lord and we are His possessions and His eternal servants and He considers it His duty to protect us - kAkkum iyalbinan kaNNa perumAn - 2.2.9 (en nAthanai); He creates every opportunity for Him to interact with us and to be easily accessible to us (toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnai). Thus the help He gives us is like a stream flowing with an unstoppable great force – pravahad upakRteh.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr asks “How can I leave emperumAn who attracted me through his causeless mercy by showing his beautiful divine eyes just like he did with the cow-herd girls even though I was ignorant about him and was attached to matters other than him?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that after knowing about the favours done by emperumAn to him, he cannot leave him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – AzhwAr says that he will leave emperumAn when the gOpis of AyarpAdi (gOkulam) will give up krishNa and desire for paramapadham \[which does not happen – they are so attached to krishNa only\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en viLakkai – One who lights up the lamp of knowledge which makes me understand the nature of my true self  
+en Aviyai – my soul  
+naduvE – in-between  
+vandhu – entered (seeing the right time/opportunity)  
+uyyak koLginRa – uplifting me (so I don’t perish)  
+nAdhanai – being the master  
+thoduvE  – mischievous pastimes  
+seydhu – performed  
+iLam – having youthful state (which is not qualified to be used by anyone)  
+Aychchiyar – cow-herd girls’  
+kaNNinuL – inside \[their\] eyes  
+vidavE seydhu – engaged in cunning/subtle acts (which are known to krishNa and gOpis only)  
+vizhikkum – glancing/meeting of eyes  
+pirAnai – the one who gives favours  
+viduvEnO – can I leave him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+How can I leave emperumAn who is the one who lights my true knowledge, who entered my soul at the opportune time to uplift me, who is the one performing favours such as the mischievous pastimes with the youthful cow-herd girls by exchanging subtle glances, etc, with them \[and there by attracting them to be totally dependent on him\]?
+
+pirAn here indicates the favours done by emperumAn in manifesting these divine activities to AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viduvEnO en viLakkai* – bhagavAn, due to his causeless mercy, who revealed his true nature, forms, qualities and wealth to remove my ignorance about my own self. Why is he saying “*en viLakkai*” (my lamp)? Would he not shine for others and remove their ignorance? No one has attachment towards emperumAn like AzhwAr has. Only when there is attachment, bhagavAn will shine. *viLakku* (lamp) is that which shows itself as well as other things – bhagavAn too showed him para svarUpam (nature of bhagavAn), svasvarUpam (nature of AzhwAr – jIvAthmA who is subservient to bhagavAn) and virOdhi svarUpam (nature of the obstacles) \[In arumpadham, it is explained that this highlights artha panchakam – by explaining para svarUpam – upAya svarUpam (he, being the means) is also explained and by explaining svasvarUpam – kainkaryam (service as the goal) is also explained\].
+- *ennAviyai …* – my soul (me) which neither realised the existence of the self nor has attachment towards bhagavAn.
+- *naduvE vandhu* – arriving without any reason (causeless mercy). Though I was running behind worldly pleasures, he came to my rescue.
+- *uyyakkoLginRa* – he does not give up after accepting me, he nurtures me. As explained in thaiththiriya upanishath, Anandhavalli, previously I was in the state of “*asannEva sa bhavathi*” \[as good as non-existing\] and transformed as in “*santhamEnam thathO vidhu:*” (due to knowing brahmam, others know him to be existing).
+
+emperumAn asks AzhwAr, “You told ‘*en Avi*‘ (my AthmA), why should I uplift your AthmA?”.
+
+- *nAdhanai* – Whose property is being destroyed here? Is there anything like “me”? Because you are the owner, you uplifted me.
+
+When asked “Why should anyone try for the benefit of someone else?”, AzhwAr says “who tried for the uplifting of the cow-herd girls in AyarpAdi?”.
+
+- *thoduvE seydhu* – Steals etc., and gets caught intentionally so that many girls (who got affected by him) will come and see him get caught.
+- *iLa Aychchiyar* – By saying *Aychchiyar* (cow-herd girls), AzhwAr differentiates them from men; By saying *iLavAychchiyar* (young cow-herd girls), AzhwAr differentiates them from older-women. Men can protect themselves and older-women are protected by their children \[young girls are helpless and thus protected by krishNa himself\]. Also men and older-women have less attachment towards krishNa in comparison to the young cow-herd girls of AyarpAdi.
+- *kaNNinuL vidavE seydhu vizhikkum* – glancing at the girls which can only be understood by them. AzhwAr himself says in thiruvAimozhi 9.10.9 “*thUdhu sey kaNgaL*” (eyes which can transmit messages).
+- *pirAnaiyE* – just like he mesmerized those girls and made them to be totally surrendered to him, he did the same to me. How can I leave him?
+</details>
 </details>
 </details>

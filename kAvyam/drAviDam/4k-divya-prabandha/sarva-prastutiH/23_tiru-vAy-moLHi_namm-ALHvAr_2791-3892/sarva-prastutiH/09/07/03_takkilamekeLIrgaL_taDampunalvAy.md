@@ -1,7 +1,6 @@
 +++
 title = "०३ तक्किलमेकेळीर्गळ् तडम्पुनल्वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४१ - ०३</summary>
 
 तक्किलमेकेळीर्गळ् तडम्पुनल्वाय् इरैतेरुम्  
@@ -14,7 +13,7 @@ title = "०३ तक्किलमेकेळीर्गळ् तडम्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > उचिता न भवामः पृच्छत तटाक-जल-मुखे आहारं विचिन्वन्तः,  
 > बक-संघाः सारस-संघाः [[शीतलममूलिक्कले|शीतल-मूलिक्कले]] नित्यं वसतः ।  
@@ -40,7 +39,7 @@ and his handsome body is like the petals of a red lotus.”
 ईग आऴ्वाररु हंसपक्षिगळन्नू, बकपक्षिगळन्नू प्रार्थिसुत्तारॆ. “कॊळद नीरिनल्लि आहार वन्नु हुडुकुव हंसपक्षिगळे\! बकपक्षिगळ समूहगळे नन्न आसॆगॆ तक्कन्तॆ निम्मन्नु गुम्पु गुम्पागि नोडुत्तिद्देनल्ल\! निम्मन्नु हीगॆगुम्पागि नन्नस्वामिय बळि दौत्यक्कॆ कळुहिसलु बहळ सन्तोष वागिदॆ. नानु नन्न स्वामियन्नु अगलि, आहारगळन्नु तॊरॆदु उपवास इद्देनॆ. नीम मात्र निम्म आहारवन्नु हुडुकबहुदो? आद्दरिन्द, अवनु इरुव तम्पाद तिरुमूऴिक्कळङ्गॆ होगि, कॆन्दाव रॆयन्नु होलुव अवन कण्णुगळु, कैगळु, पादगळुळ्ळ, कॆम्पाद तॊण्डॆहण्णिनन्थ तुटिगळुळ्ळ हागू तावरॆ बळ्ळिय ऎलॆय बण्णद दिव्यशरीरवन्नुळ्ळ स्वामियन्नु अवन सौन्दर्यवन्नू काणलु नानु तक्कवळो अल्लवो? अवनन्नु काणदॆये नानु होगिबिडुवॆनेनो?” ऎन्दुकेळिरि. ऎन्दु हेळु त्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 किं योग्या न भवाम ? पृच्छत तटाकाम्भस्सु भक्ष्यान् विचिन्-
 वानास् सारस-जातयो ! बक-गणाः ! शीतालु-मूळ्यौकसः ।
@@ -90,20 +89,20 @@ The lotus leaf, whether unto Him I won’t be a match.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 कांश्चिद् बक-संघान् सारस-संघांश् च प्रति, स्वस्य सौन्दर्यं द्रष्टुं वयं योग्या न भवामः किम् ? इति पृच्छतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 उचिता न भवामः पृच्छत - वयम् एकत्र यथा निश्चयं प्राप्नुमस् तथा निष्कर्षेण पृष्ट्वा ऽऽगच्छत । स इतः परम् अपि "एतदपेक्षितम्" इति तिष्ठति चेत् प्राणान् कथंचिद् रक्षन्त्यस् तिष्ठामः, "नापेक्षितम्" इति तिष्ठति चेद् वयम् एकत्र यथा निश्चयं प्राप्तुमस् तथा निष्कर्षं कृत्वा पृष्ट्वा त्यजत । तटाक-जल-मुखे आहारं विचिन्वन्तः - अधिक-जल-समृद्धिमति तटाके जले आहारान्वेषण-मात्रं वर्तते युष्माकम् । उपवास-कृशाहम् इव न भवत, आहारस्य गलाधः-संयोगस्यानुकूलं किल युष्माकं पौष्कल्यम् । बक-संघाः सारस-संघाः -- "यां कपीनां सहस्राणि" (रा॰ सुं॰ ३०३) इत्य् उक्त-प्रकारेण, नेत्रेण दृष्टान् सर्वान् प्रेरयति । "केचन प्रेषिताः, ते ऽस्मत्-कार्यं पारयेयुः" - इति [[बिलम्बं|विलम्बं]] [[सोढ़वा|सोढ्वा]] स्थातुं योग्यो विषयो न भवति हि । शीतल-मूलिक्कले नित्यं वसतः - विरह-तप्ताया मम, तच्छ्रम-हरे देशे प्राप्ति-दुर्लभा जाता खलु । रक्त-कमलेत्यादि - तच्छीतलतायाः निदानस्यान्तः परिमल-वत्-तटाकस्य प्रकारः; रक्त-विकसित-तामरस-सदृश-नयन-प्रभृति-दिव्यावयव-वतः प्रथम-सम्बन्ध-कृन्-नयने, तद्-अवलोकन-जितान् आलिङ्गन्तौ करौ, स्पर्श-जितानां पतन-स्थानं श्री-चरणौ श्री-चरणयोः पतितानां सांत्वन-पूर्वक-धृति-कृत्-स्मितम् । तत्-कमल-पत्र-सदृश-श्री-विग्रहस्य - तेषां जीवन-भूतो विग्रहः । अवयवानां परभाग-भूतो रक्त-तामरस-च्छद-वत्-स्थितः श्री-विग्रहः । श्वेत-कमलेत्य् उक्तौ विजातीयता स्याद् इति, "तत्-कमले" इत्य् उक्तम् । स्वामिनः - तादृशावयव-शोभां विग्रह-सौन्दर्यं च प्रदर्श्य [[लेखिततवतः|लेखयितवतः]] । एतद्-विग्रह-सौन्दर्य-पराजिता वैवर्ण्यं धृत्वा वर्तमानास् तस्याननुरूपाः किम् ? इति पृष्ट्वा ऽऽगच्छत । स पुरुषोत्तमश् चेत्, इयं नारीणाम् उत्तमा चेद् एवम् एव स्थातव्यं किल ॥ ३ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में कतिपय बक समुदायों और सारस समुदायों के प्रति, नायिका कह रही है - पक्षियो ! तुम लोग जाकर नायक से पूछो कि आपके सौन्दर्य का दर्शन करने के योग्य क्या हम नहीं हैं ?
 रक्त-
@@ -163,5 +162,84 @@ The lotus leaf, whether unto Him I won’t be a match.
 \(ii\) The Nāyakī, according to Nampiḷḷai, wants these birds to ascertain from the Lord whether He has at all any fascination for her. If the reply be in the affirmative, she would try her best to hold on to her life; if otherwise, she would seek some means to put an end to her life, even as Sītā, in captivity, made a desperate bid to strangle herself with her long locks.
 
 \(iii\) The Lord’s complexion is compared to the lotus leaf. See also the Śloka in Rāmāyaṇa which affirms this: ‘tam padmadala patrākṣam’. The word ‘akṣa [akṣam]’. refers both to the eye and the body, the former is comparable to the lotus petals and the latter to the lotus leaf.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki tells some cranes and herons “Ask him if we are not qualified to see his beauty?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thada – vast  
+punalvAy – in the pond  
+iraithErum – seeking your prey
+
+(as per their interest, being in individual groups)  
+kokku inangAL kurugu inangAL – Oh groups of cranes and herons!  
+kuLir – invigorating  
+mUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – eternally residing  
+sem – reddish  
+kamalaththu – lotus’  
+alarpOlum – like a blossomed flower  
+kaN – eyes (which make one say “*jithanthE*“)  
+kai – hands (which embrace as prayed by “*apyEsha prushtE mama hasthapadhmam karishyathi*“)  
+kAl – divine feet (which are surrendered unto as said in “*charaNadhvandhvam vrajAmi*“)  
+sem kani vAy – divine lips (which pacify by saying “*mASucha*:”) which are like reddish fruit  
+akkamalaththu – contrasting \[the complexion of\] such lotus flower  
+ilai pOlum – dark like a dense leaf  
+thirumEni – having divine form  
+adiugaLukku – the one who became my lord by showing such beautiful form  
+thakkilamE – are we not qualified (to enjoy that beauty)  
+kELIrgaL – you ask.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of cranes and herons who are seeking your prey in the vast pond! You ask emperumAn who is eternally residing in the invigorating thirumUzhikkaLam having eyes, hands, divine feet and divine lips which are like reddish blossomed lotus flower, and a contrasting divine dark form like a dense leaf, and who became my lord by showing such beautiful form, if we are not qualified to enjoy that beauty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thakkilamE kELIrgaL* – You ask him so that we can fully make up our mind in our decision. You ask him and find out from him so that if he is inclined to accept us, we will look after ourselves with anguish and if he is inclined to reject us, we will decide to finish ourselves.
+- *thadam punalvAy irai thErum* – Your situation is such that you are searching for prey in the water in the pond which is having abundance of water. Unlike me who is as said in SrI rAmAyaNam sundhara kANdam 15.18 “*thathO manlinasamvIthAm rAkshasIbhis samAvruthAm \| upavAsakruSAm dhInAm ni:SvasanthIm puna: puna: \|\|*” (Thereafter, (hanuman saw) sIthA pirAtti who is wearing ragged clothes, surrounded well by rAkshasis, looking lean due to abstaining from eating, fearful and frequently breathing heavily), you are well-built to push the prey down your throat!
+- *kokku inangAL kurugu inangAL* – kurugu – a type of stork. Just as it is mentioned in SrI rAmAyaNam sundhara kANdam 30.3 “*yAm kapINAm sahasrANi*” (sIthAp pirAtti who is searched by thousands of monkeys), she is sending everything she sees, as messengers. emperumAn is not of the nature that one can remain satisfied after sending some messengers thinking that one’s desire will be fulfilled.
+- *kuLir mUzhikkaLaththuRaiyum* – For me who is suffering in separation, reaching this cool town is difficult!
+- *sekkamalam …* – The fragrant pond inside \[the town\] which is the root cause for the coolness there; emperumAn who is having divine limbs such as eyes which resemble blossomed red lotus; his eyes which establish the first relationship; the eyes which embrace those who are won over by that glance; the divine feet one falls at, after being won over by the embrace; the smile which will pacify those who fall at the divine feet.
+- *akkamalaththu ilaipOlum thirumEni* – the form which uplifts them. The divine form is having a complexion which is contrasting to the complexion of the limbs. Here she is saying “*akkamalam*” (that lotus) to signify that it is a distinguished red lotus and not a regular white lotus.
+- *adigaLukku* – One who enslaved me by showing the beauty of the individual limbs and the wholesome beauty of the divine form. You ask him “Is the one who became pale after being won over by your physical beauty, not qualified to be there \[with you\]?” When he is purushOththama (best among men), she should be *nArINAmuththamA* (best among women).
+</details>
 </details>
 </details>

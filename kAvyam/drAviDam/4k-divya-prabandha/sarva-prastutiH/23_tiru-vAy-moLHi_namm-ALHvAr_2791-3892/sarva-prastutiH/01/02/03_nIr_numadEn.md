@@ -1,7 +1,6 @@
 +++
 title = "०३ नीर् नुमदॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०४ - ०३</summary>
 
 नीर्नुम तॆऩ्ऱिवै--वेर्मुदल् माय्त्तु इऱै  
@@ -30,7 +29,7 @@ There is nothing equal or higher than he in life:
 नीवु, निम्मदु ऎम्ब इवुगळन्नु बेरु सहितवागि नाशपडिसि. इवुगळन्नु आत्मनॊडनॆ जॊतॆमाडि, अदक्कॆ समनाद पूर्णवादद्दु इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वङ्कार-वकाराव् इति
 एताव् आमूलतो रिपू ।
@@ -40,7 +39,8 @@ There is nothing equal or higher than he in life:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-अहं ममेति सर्वं च प्रहृत्यैव समूलकम् । भजध्वं स्वामिनं विष्णुं । नात्मनः पूर्तिरीदृशी ॥
+अहं ममेति सर्वं च [[प्रहव|प्रहृत्यैव]] समूलकम् ।  
+भजध्वं स्वामिनं विष्णुं ! नात्मनः पूर्तिर् [[ईदृती|ईदृशी]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -154,7 +154,7 @@ Cutting out, root and branch, all sense of ‘You’ and ‘Yours’ join the Lo
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:3. The means to eliminate the karmas**
 
@@ -245,13 +245,157 @@ After this explanation, the Commentator criticizes about the elimination of egoi
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति नीर्-नीवु, नुमद-निम्मदु, ऎन्न इवॆ-ऎम्बिवुगळन्नु, नेर मुद- बेरिनॊडनॆ माडु भेदिसि, इं-भगवन्न नन्नॆ, केरि-भणिसिरि; उयिर्कु आत्मनिगॆ, अर्दने अदक्कॆ समानवाद, नि-(इष्टार्थ) पर्तियु, इल्ए- इल्लवॆ इल्ल,
+(३) नीर्‌नुमद मै-ने‌मुदल् मातु, इन्य,  
+सेर्रि, उयिर्क्कद नेर निष्टॆयिल्ले ॥
 
-ता॥ आत्मनाशकरवाद अहङ्कार ममकारगळन्नु समूलवागि बिट्टु भगवस्तनन्ने भजिसिरि, आजीवनक्कॆ इदरन्तॆ पूर्णवाद भाग्यवु यावुदू इल्ल
+[[P20]]
+
+**ता॥** आत्म-नाशकरवाद अहङ्कार-ममकारगळन्नु समूलवागि बिट्टु [[भगवस्तनन्ने|भगवन्तन्नन्ने]] भजिसिरि, [[आजीवनक्कॆ|आत्मनिगॆ]] इदरन्तॆ पूर्णवाद भाग्यवु यावुदू इल्ल.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It would indeed be difficult to enumerate the thousand and odd things to be eschewed and discarded. And so, the poet just tackles the root causes of all the evils, which have to be eradicated *in toto*. Instead of wording as ‘I’ and ‘Mine the Āḻvār has cautiously put it in the second person, as ‘You’ and ‘Yours in this stanza, lest the very things he abhors and advises others to eradicate should corrupt him even at the mere mention thereof, in the first person—the risk of getting his tongue blistered, avoided.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P78]] नीर्नुमतु ऎऩ्ऱिवै वेर्मुतल् माय्त्तु इऱै  
+चेर्मिऩ् उयिर्क्कु अतऩ् नेर्निऱै यिल्ले.  
+
+nIr numadu enRu ivai vEr mudal mAittu iRai SErmin uyikku adan nEr niRai illE.
+
+nIr, numadu enRa ivai vEr mudal mAittu iRai SErmin; uyirkku adan nEr niRai illai. The guNam chosen for this pASuram by svAmi DeSikan is 'nikhila nirupadhi svAtmavid grAhya bhAvAt' - He Who is grasped by those who have overcome the obstacles of the feelings of 'I' and 'nine'. upAdhi means 'limitation'. The upadhi-s are identified by NammAzhvAr in the pASuram - nIr, numadu enRu ivai - the feelings of 'I' and 'nine'. svAtma-vit refers to one who has realized his true nature, as one subservient eternally to SrIman NArAyaNa, and one who has realized that performing eternal kai'nkaryam to Him is the only goal to be attained.
+
+The choice of words by AzhvAr are very significant. nIr numadu enRu ivai vEr mudal mAittu - completely ridding oneself of the feelings of 'I' and 'nine' with all the roots - vEr mudal mAittu. iRai SErmin - surrender to Him; uyirkku adan nEr niRai illE - there is nothing more important or more precious for the AtmA to attain, and this is the atyanta hitam, the ultimate good for our soul. SrImad TirukkuDandai ANDavan refers us to the following: "acyuta! aham tavAsmi iti sa eva samsAra bheshajam" - "acyuta! The only cure for the affliction of samsAra is to surrender to You, with the full faith - mahA viSvAsam, that I belong only to You, and that You will protect me without any doubt whatsoever". SrImad ANDavan also gives another reference from SrI VishNu purANam:
+
+अनात्मन्यात्मबुद्धिर्या चास्वे स्वमिति या मतिः।  
+अविद्या तरु संभूतेः भीजमेतद्विधा स्थितम्॥  
+[[P79]] anAtman-yAtma-buddhir-yA ca asve svamiti yA matih ।  
+avidyA taru sambhUteh bhIjam etat dvidhA sthitam ॥ (V.P. 6.7.11)  
+
+"The feeling that this body which is not the soul is indeed same as the soul, and the feeling that that this soul belongs to us when in fact it belongs to emperumAn, are the twin seeds of the continued growth of the tree of samsAra".
+
+The ultimate limit to which those who have realized Him rid themselves of the aha'nkAram and mamakAram (the feelings of 'I' and 'nine') is signified by AzhvAr through the choice of his words 'nIr' and 'numadu'. He is telling us: "You should get rid of the feeling of 'you' and 'yours"; he carefully avoids using the words 'we should rid of the feeling of 'nAm, namadu', because he has reached the stage where he can't even bear to say words that suggest that he may still have any trace of the feelings of 'I' or 'nine' SrImad TirukkuDandai ANDavan's anubhavam is that NammAzhvAr's tongue will feel scorched if it has to utter the words 'I' and 'nine'. SrImad ANDavan's words are: "ivar 'nAn', 'ennuDaiyadu' enRu, viDuvadAgac connAlum, ivaruDaiya nAkku vendu viDumAm".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In this pAsuram, nammAzhwAr briefly instructs as to what is to be given up.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr mercifully explains the process of renunciation briefly.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+A question is raised to AzhwAr – “you are saying that if we understand the defects, we can give up (attachment to worldly aspects). We have already spent our time in this world since eternity. It looks endless too. Don’t we need a really long time to give up that which was accumulated over very long time?” nammAzhwAr briefly explains that which is to be given up. He explains the cause for being in samsAram with worldly attachments and the remedy for the same.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr numadhu enRu ivai – those which are known as ahankAram and mamakAram  
+vEr mudhal mAyththu – destroying them completely along with the ruchi (taste) and vAsanA (habit/impressions) like pulling out a plant along with its root.  
+iRai – the master  
+sErmin – reach out to him  
+uyirkku – For the AthmA  
+adhan nEr – fitting/suitable  
+niRai illai – no fulfillment
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Give up ahankAram and mamakAram and reach out to the master. For the jIvAthmA, there is nothing more fulfilling and suitable than that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Fully give up ahankAram and mamakAram (along with the ruchi and vAsanA) which will destroy the jIvAthmA and reach out to emperumAn. There is nothing more fulfilling for the nature of jIvAthmA.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+Both periyavAchchAn piLLai and nampiLLai explain ahankAram and mamakAram nicely in their vyAkyAnam using the following pramANa slOkam from srIvishNu purANam.
+
+*anAthmani Athma budhdhiryA asvE svamithi yA mathi: \|*  
+*avidhyAtharusambhUthibIjamEthath dhvividhA sthithtam \|\|*
+
+Considering that which is not AthmA (i.e., body) as AthmA and considering that which is not one’s property (i.e., AthmA and that which is owned by the AthmA which are fully owned by bhagavAn) as one’s own are the two seeds for this tree of samsAram (which is the cycle of birth and death based on ones actions). Here ahankAram is considering the AthmA as body – dhEhAthma abhimAnm. mamakAram is considering oneself as the owner – sva svAthanthriyam. Both need to be eradicated and one should understand that oneself is AthmA (ahankAram eliminated) and oneself is totally owned by bhagavAn (mamakAram eliminated).
+
+- *nIr numadhu enRu* – You and yours. When instructing others, it is common to use “You and yours”. Also, AzhwAr would not say “*nAn ennadhu*” (I and mine) – since even the thought of such ego will singe his tongue as he is fully realised that he belongs to emperumAn only. Also, ahankAram (*nAn*) indicates two aspects  – the egoistic thought of jIvAthmA as an independent entity and confusing it with the body. Once we understand that rAvaNa et al were destroyed due to their egoistic attitude, we can easily give up that ego and independent thought and consider ourselves as subservient to emperumAn. We also need to not confuse ourselves with our body. Both aspects need to be eliminated.
+- *ivai vEr mudhal mAyththu* – Eliminating completely. That means developing strong faith that these (ahankAram and mamakAram) are not real goals. When two trees stand bound together, if one tree is poisoned, that will eventually die out and the other tree will survive and grow. Similarly, if the ahankAram and mamakAram (first tree ) are destroyed, the AthmA (second tree) will nicely blossom. It can also be explained that if the ahankAram and mamakAram (first tree) are destroyed, samsAram (second tree) will be automatically destroyed. We already saw the vishNu purANa slOkam which explains ahankAram and mamakAram as the cause for bondage. The remedy is also given in srIvishNu purANam itself in slOkam 6.7.11 “*achyuthAham thavAsmIthi saiva samsAra bhEshajam*” (Oh achyutha (one who does not let his devotees slip/fall)! I am being your servant. This thought alone is the remedy for the disease of samsAram/bondage). Since emperumAn who is the rakshaka (protector) is always waiting to protect/uplift us, if only jIvAthmA has vilakkAmai (not refusing his help), all hurdles will be removed.
+- *iRai sErmin* – give up unfitting aspects and approach emperumAn who is the true master. jIvAthmA approaching emperumAn is like a ship that lost its way finding the shore.
+- *uyirkku adhan nEr nirai illE* – There is nothing more ideal for the jIvAthmA than taking shelter of emperumAn. Initially, bhagavath sambandham (realising one’s connection with bhagavAn) will be hitham (like medicine, that which is good but may not be likable that much) and subsequently priyam (very likable). This is most fitting for the AthmA which is eternal and known by its gyAnam (knowledge), Anandham (bliss) etc.
+- Finally, nampiLLai summarises – Just as it is explained in vishNu dharmam “*samsArArNava magnAnAm vishayAkrAntha chEthasAm \| vishNupOtham vinA nAnyath kinchidhasthi parAyaNam \|\|*” (For the ones who are having the mind which is attached to worldly pleasures and is immersed in the ocean of samsAram, there is no means (to be uplifted) other than the boat of srIvishNu who is all pervading), the only means for being uplifted is emperumAn who is explained as the boat that connects both the material and spiritual realm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. nammAzhwAr mercifully explains the process of renunciation briefly.
+
+*nIr numadhu enRu ivai vEr mudhal mAyththu* *iRai  
+sErmin uyirkku adhan nEr niRai illE*
+
+Give up ahankAram and mamakAram and reach out to the master. For the jIvAthmA, there is nothing more fulfilling and suitable than that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**तीसरा पासुरम** : नम्माळ्वार अत्यंत कृपा से परित्याग को समझाते हैं।  
+
+*नीर् नुमदु एन्ऱु इवै वेर् मुदल् माय्त्तु इऱै  
+सेर्मिन् उयिर्क्कु अदन् नेर् निऱै इल्ले*
+
+अहंकार ममकार का त्याग कर आचार्य के श्रीचरणकमलों में आश्रय लें। जीवात्मा के लीये इससे ज्यादा उचित और संतोष प्रदायक और कुछ नही हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎप्पडि विडुवदु ऎऩ्बदैच् चुरुक्कमाग विळक्कुगिऱार्।
+
+*नीर् नुमदु ऎऩ्ऱु इवै वेर् मुदल् माय्त्तु* *इऱै  
+सेर्मिऩ् उयिर्क्कु अदऩ् नेर् निऱै इल्ले*
+
+आत्मा मऱ्ऱुम् अदऩ् उडैमैगळिल् इरुक्कुम् अहङ्गारम् मऱ्ऱुम् ममगारम् आगिय इवऱ्ऱै रुसि मऱ्ऱुम् वासऩैगळागिऱ वेरोडे अऱुत्तु ऎम्बॆरुमाऩैच् चेरुङ्गळ्। आत्मावुक्कु इदैयॊत्त निऱैवु वेऱिल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 3:**  
+मूरनॆय पासुरदल्लि नम्माऴ्वाररु करुणॆयिंद परित्यागद क्रियॆयन्नु संक्षिप्तवागि तिळिसिद्दारॆ.  
+  
+**नीर् नुमदु ऎन्‌ऱिवै वेर् मुदल् माय्‌त्तु, इऱै  
+शेर्‌मिन् उयिर्‍‌क्कदन् नेर् निऱैयिल्ले॥**  
+  
+अहंकारवन्नू , ममकारवन्नू त्यजिसि , सर्वाधिकारियाद भगवंतनन्नु सेरलु हंबलिसुवुदु . जीवात्मनिगॆ इदक्किंत परिपूर्णवादुदु मत्तु सूक्तवादुदु बेरॊंदिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** परित्याग क्रमान्नि इक्कड कृपतो नम्माळ्वारुलु संक्षिप्तंगा विवरिस्तुन्नारु.
+
+नीर्‌ नुम दॆन्ऱिवै  वेर्‌ मुदल्‌ माय्‌त्तु इऱै  
+शेर्मिन् उयिर्‌क्कु अदनेर्‌ निऱै इल्ले*  *
+
+अहंकर ममकारालनु वदलि आचर्युलनु आश्रयिंचंडि. जीवात्मकि तगिनदि अंतकन्ना मरॊकटि लेदु.
+</details>
 </details>
 </details>

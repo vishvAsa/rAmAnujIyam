@@ -1,7 +1,6 @@
 +++
 title = "०४ नॆञ्जमे\\! नल्लैनल्लै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९३ - ०४</summary>
 
 नॆञ्जमेनल्लै नल्लै,उऩ्ऩैप्पॆऱ्ऱाल्  
@@ -32,7 +31,7 @@ See, even in sleep you think unceasingly of that young one:
 मनस्से, नीनु ऒळ्ळॆयदु ऒळ्ळॆयदु ऎन्दु निन्नन्नु पडॆदरॆ\! एनु माडोण? नमगॆ इन्नू एनु कॊरतॆयिदॆ? परमसमर्थनन्नु \(नित्ययौवनननन्नु\) हूविनल्लि हुट्टिदवळ गण्डनन्नु, क्षणकालवू बिडदॆ कूडिकॊण्डिरु, कण्डॆया\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे साधु साधु मम चित्त ! लभे यदि त्वां
 केनात्र पूर्ति-रहिताः करवाम नो किम् ।
@@ -42,9 +41,10 @@ See, even in sleep you think unceasingly of that young one:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सन्मानस ! त्वमिह भासि सुसाधु ! साधु !  
-त्वां प्राप्य किं न तु भजाम ? किमस्त्यसाध्यम् ! | लक्ष्मीपतिं सततयौवनशालिनं तं  
-देवं भज त्वमनिशं मम यावदायुः ||
+[[मन्मानस!|सन्-मानस!]] त्वम् इह भासि सु-साधु! साधु!  
+त्वां प्राप्य किं न तु भजाम? [[किम साध्यम? ।|किम् अस्त्य् असाध्यम्!]] ।  
+लक्ष्मी-पतिं सतत-यौवन-[[कालिनं|शालिनं]] तं  
+[[विशेषभाजि च मयाह|विश्लेष-भाजि च मयापि]] सदा भजस्व ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -149,7 +149,7 @@ Leave not, even if you find me straying.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:4. Nammāḻvār instructs his heart to hold on the Lord Śrīman Nārāyaṇa**
 
@@ -241,14 +241,139 @@ The heart again asked the Āḻvār, ‘if it is so, then, what I have to do?’
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! नॆमॆ-मनस्से, न नि-नीनु माडुव (माडिद कारवु ऒळ्ळॆयदु ऒळ्ळॆयदु (नीनु ऒळ्ळॆय गुणशालियु); उ *हाल्-निन्नन्नु सहायवागि हॊन्दिदरॆ, ऎंशॆम्-याव कारवन्नु साधिसलारॆवु ? इनि-इन्नु मेलॆ, ऎन्न कुतृ विनर्म-नावु याव कॊरतॆयुळ्ळवरु ? (नमगॆ यावकॊरतॆ इदॆ ? मैन्नै-नित्य यौवनवुळ्ळ, मलराज् मणवाळ-लक्ष्मि देविय पतियाद भगवन्न नन्नु, तुट्टुम् फोदु नानु विस्कृतियन्नु हॊन्दिदाग्यू (नानु विश्लेषदिन्द मरॆतुबिट्टरू), विडादु - (नीनु) बिडदॆ, तॊडर् काय् निरन्तरवागि अनुवर्तिसु 
-108
+[[प्र!|प्र॥]] नॆमॆ-मनस्से, न नि-नीनु माडुव (माडिद [[कारवु|कार्यवु]] ऒळ्ळॆयदु ऒळ्ळॆयदु (नीनु ऒळ्ळॆय गुणशालियु); [[उ *हाल्|उन्नाल्]]-निन्नन्नु सहायवागि हॊन्दिदरॆ, ऎंशॆम्-याव [[कारवन्नु|कार्यवन्नु]] साधिसलारॆवु? इनि-इन्नु मेलॆ, ऎन्न कुतृ विनर्म-नावु याव कॊरतॆयुळ्ळवरु? (नमगॆ याव [[कॊरतॆ इदॆ ?|कॊरतॆ इदॆ?)]] मैन्नै-नित्य यौवनवुळ्ळ, मलराज् मणवाळ-[[लक्ष्मि देविय|लक्ष्मीदेविय]] पतियाद [[भगवन्न नन्नु|भगवन्तनन्नु]], तुट्टुम् फोदु नानु [[विस्कृतियन्नु|विस्मृतियन्नु]] हॊन्दिदाग्यू (नानु विश्लेषदिन्द मरॆतुबिट्टरू), विडादु - (नीनु) बिडदॆ, तॊडर् काय् निरन्तरवागि अनुवर्तिसु.
 
-ता॥ (तम्म मनस्सु हेळिद हागॆये माडिदुदरिन्द सन्नुष्टरागि अवनन्ने निरन्नरवागि अनुवर्तनमाडॆन्दु बोधिसुत्तारॆ. ऎलै मनस्से ! नीनु महागुणशालियु; निन्न साह्यवं पडॆदरॆ याव कार वन्नु साधिसलारॆवु ? नमगेनु कॊरतॆ इरुवुदु ? नित्ययौवन शालॆ याद आ लक्ष्मीपतियन्नु नानु मरॆतरू नीनु यावागलू बिडदॆ अनुवर्तिसु,
+ता॥ (तम्म मनस्सु हेळिद हागॆये माडिदुदरिन्द सन्तुष्टरागि अवनन्ने निरन्तरवागि अनुवर्तनमाडॆन्दु बोधिसुत्तारॆ.) ऎलै मनस्से! नीनु महागुणशालियु; निन्न साह्यवं पडॆदरॆ याव [[कार वन्नु|कार्यवन्नु]] साधिसलारॆवु? नमगेनु कॊरतॆ इरुवुदु? [[नित्ययौवन शालॆ याद|नित्ययौवनशालियाद]] आ लक्ष्मीपतियन्नु नानु मरॆतरू नीनु यावागलू बिडदॆ अनुवर्तिसु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s mind exhorted by him in the preceding stanza to worship the Lord, responded so well that he now pats it on its back and prays that it shall cling to the Lord under all circumstances. The Āḻvār apprehends the off-chance of his shrinking back from the Lord once again, when his own humility haunts him, in dire contrast to the Lord’s overwhelming superiority. Right now, the Āḻvār counsels his mind, never to get parted from the Lord, whatever might be his own vicissitudes,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नॆञ्चमे नल्लै नल्लै उऩ्ऩैप् पॆऱ्ऱाल्  
+ऎऩ्चॆय्योम्, इऩियॆऩ्ऩकुऱैविऩम्?  
+मैन्तऩै मलराळ् मणवाळऩै,  
+तुञ्चुम्पोतुम् विटातु तॊटर् कण्टाय्.  
+
+ne'njamE nallai nallai unnaip peRRAl en SeyyOm, ini enna kuRaivinam?
+
+maindanai malarAL maNavALanait tu'njum pOdu viDAdu toDar kaNDAi.
+
+"Oh my mind! Since I possess you who were good (by seeking Him alone with full dedication) even before I asked you to be good, and since you continue to be good after I asked you also, there is nothing that is beyond my ability to accomplish. I have no unfulfilled wish whatsoever. Even when I sleep or can't worship Him for any reason, I ask you to be with the ever-youthful Consort of PirATTi."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'svAntasya aikAgrya hetum' (svAnta - mind, heart; aikAgryam - intentness on one object) - BhagavAn who is the cause for our mind to be with Him without interruption (again because MalarAL or PirATTi is with Him) - ne'njamE malarAL maNavALanai tu'njum pOdum viDAdu toDar kaNDAi.
+
+The interpretations given by different AcArya-s for svAmi DeSikan's words to describe the gist of this pASuram are given below: [[P240]] Ve'nkaTeSAcArya - manas tanniDattilE tAnE aikAgRyattai aDaivadaRku hetu bhUtanAi - He who facilitates the mind of the devotee to dwell on Him with full devotion.
+
+SrImad TirukkuDandai ANDavan - manasu avaniDattil aikAgRyattai aDaivadaRkuk kAraNa bhUtan - He who is the Cause that drives our mind to meditate with full dedication on Him.
+
+PBA - manam eppOdum viDAdu toDarum paDi iruppavan - He who has the guNam that ensures that the devotee's mind is fixed on Him without interruption.
+
+tanniDattil ASritaruDaiya manassu vandu vizhum paDi Seigai - He who makes the devotee's mind get drawn to Him and fall at His feet naturally (handwritten manuscript by SrI V. K. Ramanujachariar, kindly provided by SrI SrInivasan of Delhi)
+
+Several examples of His drawing the mind towards Him come to mind. The fact that BhagavAn is a sulabhan who ensures that the mind of the devotee is directed towards Him at the time of the final parting of the soul from the body is conveyed in the VarAha carama Slokam - aham smarAmi mad-bhaktam nayAmi paramAm gatim (VarAha purA. 114.64) - where PerumAL assures BhUmi PirATTi that even if the devotee is unable to have last thoughts on Him while leaving this body, He will enter the devotee's thoughts and ensure that the devotee has the last thoughts about Him and attains His feet.
+
+While BhagavAn will ensure that the devotee attains His feet as assured to BhUmi PirATTi, note that there is a small requirement - 'madbhaktam' - to My devotee. We should be devoted to Him with ananya bhakti, with advesham, with the five a'nga-s of prapatti as instructed by svAmi DeSikan in his nyAsa daSakam etc. While NammAzhvAr's mind was totally subservient to him - as he reveals in this pASuram (ne'njamE nallai nallai), the minds of most of us are 'anything but nallai'. This pASuram should remind us of the importance of training our minds and getting them under control to think of His divine feet [[P241]] constantly.
+
+The importance of training our minds to meditate on Him while we are in good physical and mental condition is emphasized by many AzhvAr-s. PeriyAzhvAr sings "…appOdaikku ippOdE Solli vaittEn ara'ngattu aravaNaip paLLiyAnE! (4.10.1) - Oh Lord! I am seeking Your protection at the time of the final moment right now, since I won't be able to remember you at the final moment". In fact, in all ten pASuram-s of this tirumozhi, PeriyAzhvAr directs his mind to think of Him while it is in a position where it can think of Him, so that BhagavAn will ensure that the mind thinks of Him in the last moment.
+
+Similar feelings are echoed by SrI Kulasekhara AzhvAr in his Mukunda mAlA stotram:
+
+कृष्ण त्वदीय पद पङ्कज पञ्जरान्त-  
+मद्यैव मे विशतु मानस राजहंसः।  
+प्राणप्रयाणसमये कफवातपित्तैः  
+कण्ठावरोधन विधौ स्मरणं कुतस्ते॥  
+
+KRshNa tvadIya pada pa'nkaja pa'njrAntam
+
+adyaiva me viSatu mAnasa rAjahamsaH ।  
+
+prANa prayANa samaye kapha vAta pittaiH
+
+kaNThAvarodhana vidhau smaraNam kutaste ॥  
+
+'When I am in my final moment, I am sure I won't be able to think of You. Therefore, my Lord KRshNa! Let my mind dwell on your lotus feet right now.' In his PerumAL tirumozhi 4.5 - taru tuyaram, Kulaseshara AzhvAr again sings [[P242]] the need for thinking of His divine feet always - 'there is no other choice'. For those who thus make effort to think of Him constantly and who are devoted to Him with simple but unswerving devotion, He displays His 'svavitaraNa mahA audAryam' - He reveals Himself to them because He is a sulabhan when it is a devotee who is seeking Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram – AzhwAr contemplates his own lowly nature and mercifully instructs his heart “Even if you are unable to sustain yourself in separation from emperumAn, you have to hold on to him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr being delighted on seeing that his heart is following his orders, tells it “You try to enjoy him incessantly”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr glorifies his heart on seeing it following his orders and worshipping emperumAn, instructs his heart “Even if I leave him citing my lowly nature, you hold on to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjamE – Oh heart (which is the abode of knowledge)!  
+nallai nallai – (what you have done is) very good.  
+unnaip peRRAl – when I have you  
+en seyyOm – what can I not accomplish?  
+ini – after having acquired your acceptance  
+enna kuRaivinam – is there anything that is impossible for us? What deficiency do we have?  
+maindhanai – (then)  one who is eternally youthful  
+malarAL – to SrI mahAlkshmi who is infinitely enjoyable  
+maNavALanai – one who is the enjoyer  
+thunjum pOdhum – even while we are finished  
+vidAdhu – without leaving  
+thodar kaNdAy – try to engage with him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! What you have done is very good. When I have you, what can I not accomplish? After having your acceptance, is there anything impossible for us? Thus, even if we are being finished (due to separation from emperumAn), you keep engaging with him who is the eternally youthful enjoyer of the infinitely enjoyable SrI mahAlakshmi.
+
+Being finished means AzhwAr suffering in separation due to considering himself lowly and shying away from emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Here two slOkams are quoted – srI rAmAyaNam ayOdhyA kANdam 31.5 “*na cha sIthA thvayA hInA*” (sIthA who is separated from you will not survive) and srI rAmAyaNam ayOdhyA kANdam 27.17 “*yasthvayA saha …*” (When I am with you it is heaven and when I am separated from you it is hell).
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nenjamE nallai nallai* – Just like parents embrace their children who obediently completed a task, AzhwAr embraces his heart and glorifies it.
+- *nenjamE nallai nallai* – Why is the repetition in appreciating his heart? Just like AzhwAr sends a messenger to bhagavAn, it appears to him that he also needs to send a messenger to his own heart which already reached bhagavAn leaving AzhwAr behind as explained in thiruviruththam 30 “*en nenjinAraik kaNdAl ennaich cholli avaridai nIr innam selleerO*” (If you see my respectable heart, you ask on behalf of me why he has not reached bhagavAn with my message yet?). Since it is “*mundhuRRa nenju*” (the heart which headed towards emperumAn even before me), AzhwAr glorifies it repeatedly.
+
+When the heart asks “Why are you praising me like this?”
+
+- *unnaip peRRAl en seyyOm* – When you are in sync with me and speak the same principles, what can I not accomplish? ISwaran is there to bless the result; you are there to not push it aside; thus, is there anything not possible to accomplish?
+- *ini enna kuRaivinam* – In previous phrase, it looked like I mistakenly said that “**I** can accomplish anything” . But when bhagavAn is ready to unconditionally help us, what is it that we can do? When he is the means eternally without any expectation, there is nothing for us to independently pursue.
+
+When asked “But, is there nothing we need to do?” AzhwAr says “Yes, there is something for us to do” \[Further explaining, that when emperumAn pursues us, we have to hold on to him instead of ignoring the great opportunity\].
+
+- *maindhanai* – can any one leave this \[eternally youthful\] emperumAn?. maindhu – sweetness, beauty, strength.
+- *malarAL maNavALanai* – I am telling you to never leave emperumAn who is inseparable from periya pirAttiyAr herself as she said in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will never leave even for a moment).
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Even if I say I am “unqualified” and try to leave, you have to hold on to him. vislEsham (separation) is explained as vinAsam (destruction). For him thunjudhal (getting destroyed) means separation as explained in srI rAmAyaNam ayOdhyA kANdam 31.5 “*muhUrththamapi jIvAva:*” (we will stay alive for only a moment after separating from you – said by srI lakshmaNa to srI rAma). AzhwAr says “even I  tell you leave him, you don’t leave him”.  He further says “You drink bhagavAn just like drinking medicine” and “You enjoy emperumAn from whom pirAtti is saying ‘*agalagillEn iRaiyum*‘”.
+</details>
 </details>
 </details>

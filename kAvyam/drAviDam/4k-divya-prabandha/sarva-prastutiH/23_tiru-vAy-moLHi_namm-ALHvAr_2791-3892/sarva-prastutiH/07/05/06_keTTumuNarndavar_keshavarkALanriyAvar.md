@@ -1,7 +1,6 @@
 +++
 title = "०६ केट्टुमुणर्न्दवर् केशवर्काळन्रियावरो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०२ - ०६</summary>
 
 केट्टुमुणर्न्दवर् केशवर्काळन्रियावरो?  
@@ -14,7 +13,7 @@ title = "०६ केट्टुमुणर्न्दवर् केशव
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 श्रुत्वा विचारितवन्तः केशवं दासा विना भवेयुः किम्, विच्छेदरहितौदार्यशालिहस्ते महाबलौ बाधमाने बाधां प्राप्य । संघीभूतानां देवानाम् आगत्य याचमानानां दुःखं [[निर्वार्तितवता|निवर्तितवता]], [[न श्रीकृत सुन्दरहस्तेन|नम्रीकृतसुन्दरहस्तेन]] वामनरूपेण कृतानि नाटकानि दृष्ट्वापि ॥ ६ ॥
 </details>
@@ -40,7 +39,7 @@ they will not become the devotees of any god but Kesavan.
 रागुवरु? ई पद्यदल्लि आऴ्वाररु वामनावतारवन्नु नॆनॆयुत्तारॆ. “महाबलि बहळ उदारस्वभा वनु. अवनु कॊडुगैदानि. अवन कै ऎन्दूबरिदागदु. इदु अवनस्वभाव आदरॆ अवनिगॆ ईग अहङ्कार. ऎल्ला लोकगळन्नू वशपडिसिकॊण्डवनिगे ताने जगत्तिन ऒडॆय ऎम्बगर्व, देवलोक वू, अवनिगादमेलॆ, देवतॆगळिगॆ बहळदुःख, इरलु नॆलॆये इल्लवल्ल\! सरि. श्रीमहाविष्णुवन्ने शरणु होदरु. स्वामि यावागलू शरणागतवत्सल. ई बारि महाविष्णुम सुन्दरनाद वटुवामननागि अदिति कश्यपरिगॆ मगनागि अवतरिसिद. बलिय अरमनॆगॆ हॊरट. अल्लि तन्न मुद्दाद कैय्यन्नु तीर्थवन्नु स्वीकरिसुवाग बट्टलागिसिकॊण्डु तन्न पुट्टपादगळिन्द मूरुअडि भूमियन्नुबेडि बलियन्नु वञ्चिसिद, तीर्थ कैगॆ बीळुत्तिद्दन्तॆ ये भूमि आकाशगळन्नु व्यापिसुत्ता त्रिविक्रमनागि बॆळॆद. ई आश्चर्यकरवाद वृत्तान्तवन्नु केळि अरितु आनन्दिसिदवरु केशव ऎम्ब श्रीनाममळ्ळ आ स्वामिगल्लदे बेरारिगॆ दासरागुवरु? ऎन्नुत्तारॆ आऴ्वाररु. ई अवतारद विशेषवॆन्दरॆ देवतॆगळिगॆ अवर राज्यवन्नु मरळिसिकॊट्टु अनुग्रह माडि दन्तॆ, बलिचक्रवर्तिगू, अवन गर्वभङ्ग माडिद वामन, आद्दरिन्दले इदु विशेष अवतार.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रुत्वा किन् नु भवन्ति चिन्तन-पराः किं किङ्कराः केशवात् ?
 अन्येषां स्थिर-दातृताञ्चित-करे स्वान् बाधमाने बलौ ।
@@ -94,13 +93,13 @@ And pondered over, how can one submit to any but Kēcavaṉ, my Lord?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 पूर्वोक्ता गुणा एको ऽतिशयः किम्? पूतिं कुर्वता दीर्घविशालकरेण [[नत्रीकृतसुन्दरहस्तो|नम्रीकृतसुन्दरहस्तो]] वामनो भूत्वा याचित्वा भूमि रक्षितवतो महागुणाद् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 श्रुत्वा विचारितवन्तः — एकेनाचार्येणैकस्मिन्न् अर्थे उपदिष्टे तं श्रुत्वा 'एवं ज्ञात्वा भवितुमर्हति' इत्य् उक्तप्रकारेण पुनर् अपि तस्मिन्न् अर्थे वैशद्यं प्राप्य स्थिताः । केशवं दासा विना भवेयुः किम् — बहिराश्रयणीयशून्यं स्वयम् एवाश्रयणीयं तं विना दासा भवेयुः किम्? 'आवां तवांगे सम्भूतौ तस्मात् केशवनामवान्' (हरिवंशे २७६.४७) इत्य् उक्तप्रकारेण वा प्रशस्तकेश इति वा ।
 
@@ -112,7 +111,7 @@ And pondered over, how can one submit to any but Kēcavaṉ, my Lord?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रलयाक्रान्त भूमि को जल से उठाकर रक्षा करने की अपेक्षा, सर्वेश्वर द्वारा वामन बनकर भूमि को मांगकर रक्षा करना महान् गुण है; यह विषय प्रस्तुत गाथा से वर्णन किया जारहा है ।
 
@@ -171,5 +170,93 @@ And pondered over, how can one submit to any but Kēcavaṉ, my Lord?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If Māvali (Mahābali) was a peerless donor, the Lord too went to him as a peerless Seeker of alms! It was Bali’s infliction of unbearable miseries on the Devas, big and small, which made the otherwise discordant team (cutting at each other’s throat, one chopping the head of another, like unto the land-lords envious of the greatness of one another) combine together and appeal at the feet of Lord Mahāviṣṇu.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr is meditating upon the great quality of emperumAn giving up his supremacy and accepting alms, which is greater than previously enjoyed qualities and the act of mercifully digging out the earth with his ability.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully speaks about emperumAn‘s arthithva sAmarthyam (ability to seek alms), where he has lowered his natural quality \[supremacy\] which is beyond just assuming a humble form.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAttam ilA – never diminishing  
+vaN – having magnanimity  
+kai – having hand  
+mAvali – mahAbali  
+vAdhikka – (out of pride) torment  
+vAdhippuNdu – suffered  
+Ittam koL – grouped together, without any enmity between each other  
+dhEvargaL – dhEvas, who are generous  
+senRu – went (where emperumAn was mercifully seated)  
+irandhArkku – those who surrendered through their prayers (as said in “*SaraNam thvAm anuprApthA:*“)  
+idar nIkkiya – eliminating the sorrow in their mind (by vowing to act)
+
+(considering mahAbali’s magnanimity as the only hold, going to him as a seeker, even more than his being the giver of all results)  
+kOdu – due to accepting alms  
+am – acquiring beauty  
+kai – having hand  
+vAmananAy – attracting him with his vAmana (dwarf) form
+
+(bewildering mahAbali’s heart with his words, effortlessly performing while growing and measuring)  
+seydha – performed  
+kUththukkaL – acts  
+kaNdum – meditating as if seeing physically  
+kEttum – hearing (this incident, through purANas etc)  
+uNarndhavar – those who are sentient  
+kEsavaRku – for vAmana who is having beautiful locks of hair which are elegantly swaying  
+anRi – other than
+
+(for anyone else)  
+AL – servitor  
+AvarO – will they become?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The generous dhEvas, having suffered by the torment of mahAbali, who has never diminishing magnanimous hand, grouped together, without any enmity between each other, went to emperumAn and surrendered to him through their prayers; eliminating the sorrow in their mind, emperumAn having a hand which acquired beauty due to accepting alms, attracting mahAbali with his vAmana (dwarf) form, performed acts; will those sentient beings who are meditating as if seeing physically, and hearing these acts, become servitor for anyone other than vAmana who is having beautiful locks of hair which are elegantly swaying? kEsavan (kESava) also means the master of brahmA and rudhra, with one \[brahmA\] washing his divine feet and the other \[rudhra\] accepting that holy water on his head.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kEttum uNarndhavar* – When an AchAryan instructs a meaning, hearing that and remaining with clarity as said in “*Evam gyAthvA bhavithum arhathi*” (after knowing that, acting accordingly).
+- *kEsavaRku AL anRi AvarO* – Would they become servitor of anyone other than the one who became the refuge, without letting anyone else to be the refuge? kESava means as in mahAbhAratham harivamSam “*ka ithi brahmaNO nAma ISOham sarva dhEhinAm \| AvAm thavAngE sambhUthau thasmAth kESava nAmavAn \|\|*” (both of us, brahmA (ka) and rudhra (ISa), originated from the divine body of your highness; thus you are called kESava” and due to having beautiful locks.
+- *vAttam ilA vaN kai* – Instead of giving and withdrawing after sometime, the hand which keeps giving. emperumAn did not severe his \[mahAbali’s\] head like he did to rAvaNa et al since there is a reason \[of mahAbali being magnanimous\].
+- *mAvali vAdhikka vAdhippuNdu* – Having this \[magnanimity\] as the reason, he tormented the dhEvas and they suffered.
+- *Ittam koL dhEvargaL* – Like village-heads, they will not tolerate one another’s greatness, and are of the nature that one person \[rudhra\] severs another person’s head and another person \[brahmA\] has his head severed; as great danger loomed, such envious people gave up their pride, came together and fell at the divine feet of emperumAn.
+- *senRu irandhArkku idar nIkkiya* – \[reason for “senRu” – they went to emperumAn, is explained here\] When maNiyakArar (administrative chief) is in the temple, he would think “what is wrong if the ISvaran (lord) himself has to come to me?”; similarly, these dhEvas think “everyone should come to us”, but the great danger which was looming, made them unite and come here – thinking like this in his divine heart, emperumAn eliminated their sorrow. \[Would the dhEvas think like that?\] When emperumAn broke a weak bow, the dhEvas thought him to be great as said in SrI rAmAyaNam bAla kANdam 75.19 “*adhikam mE nirE vishNum*” (they thought vishNu to be superior to rudhra); at other times they remain as said in SrI bhagavath gIthA 16-14 “*ISvarOham*” (I am the controller of everything). When such dhEvas come begging, emperumAn eliminated their sorrow.
+- *kOttam kai vAmananAy* – Having beautifully cupped hands to accept the water; as said in nAchchiyAr thirumozhi 11.5 “*pollAk kuRaL uruvAy poRkaiyil nIrERRu*” (in the form of a beautiful dwarf, emperumAn accepted water in his golden hands), since mahAbali is troubling the dhEvas, he should be killed; but since he has noble qualities, emperumAn won’t kill him; so, emperumAn, the protector, should find out an apt means to satisfy both situations. poRkai – hand which acquired beauty. Beautiful hand. The hand which grew, by giving; as said in SrI rAmAyaNam yudhdha kANdam 21.7 “*gO sahasra pradhAthAram*” (the hand which grew, by donating thousands of cows) and in SrI rAmAyaNam sundhara kANdam 33.25 “*dhadhyAn na prathigruhNIyAth*” (perumAL (SrI rAma) would give but not accept any charity).
+- *seydha kUththukkaL kaNdumE* – For AzhwAr, his (emperumAn as vAmana) acts of being born on one day, growing up on the same day, setting out to seek alms on the same day, and going all the way to the sacrificial arena of mahAbali, walking in a tense manner to cause disturbance to the earth and entering there, standing there humbly with krishNAjinam (deer skin), yagyOpavIdham (sacred thread) and munji (dharbA grass) and asking childishly “I will accept”, and showing little feet but measuring with huge feet etc appear like dance by expert dancers. In comparison to his simplicity of becoming an alms-seeker while having all the supremacy and being Sriya:pathi (husband of SrI mahAlakshmi), to protect his followers, is protecting the earth from the deluge, a match?
+</details>
 </details>
 </details>

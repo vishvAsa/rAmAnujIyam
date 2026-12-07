@@ -1,7 +1,6 @@
 +++
 title = "१० ऎन् शॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४३ - १०</summary>
 
 ऎऩ्सॆय्गेऩ् ऎऩ्ऩुडैप् पेदैयॆऩ् कोमळम्,  
@@ -14,9 +13,21 @@ title = "१० ऎन् शॆय्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किं कुर्यां मम मुग्ध-कन्या मम मृद्वी, मम वचसि न, मम वशे ऽपि न भवति पूर्णाः । दीप्तिकार्य्-आभरण-वक्षसः कृष्णस्य चरण-तुलसी, स्वर्ण-कृताभरण-मृदु-कुचयोर् इति कृशी-भवति ॥ १० ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
+
+सु-गन्धि-[[मि|हिम]]-चारु-सत्-[[तुल सिका|तुलसिका]]-सुमाय [[हासौ|ह्य् असौ]]  
+किम् अस्य करवे दृढं स्पृहयते गुणाढ्याः स्त्रियः ! ॥  
+इति पाठे "[[करधाणि|करवाणि]] विश्वसिति" इति अत्र यति-भङ्ग-गन्धो ऽपि न स्यात् ॥  
+
+अहं तु करवाणि किं मम हि मौग्ध्य-भाव-कोमला  
+न मे ऽस्ति वचने वशे सु-गुण-पूर्ण-नारी-जनाः ! ।  
+कृशोरसि सदोज्ज्वलाभरण-कृष्ण-[[पचा|??]]-[[तुल-|??]]  
+[[स्वतः|??]] कनक-[[भूषमम्|भूषणं]] मृदु-कुच-[[द्वयात्यसौ|??]] ।
 </details>
 
 <details><summary>Hart - DP_३१४३</summary>
@@ -117,13 +128,13 @@ Broad and bedecked, the jewels gleam bright.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 "तव पुत्री त्वद्-अधीना खलु तस्याः हितम् उक्त्वा ततो निवर्तय तत्र को वा प्रतिबन्धकः ?" इति वदतीः प्रति, "मद्-उक्तं न शृणोति, तम् एवाभिलषमाणा ऽत्यन्तम् अवसीदतीत्य्-आह" ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[P33]]
 
@@ -134,7 +145,7 @@ Broad and bedecked, the jewels gleam bright.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आप की पुत्री, आप के अधीन है, उसे हित वचन बोलकर उस विषय से लौटाती क्यों नहीं ? इस पर नायिका की माँ कहती है-- यह मेरी बात नहीं सुनती, किन्तु - अपने नायक को ही चाहती हुई दुख पा रही है, यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +203,88 @@ Broad and bedecked, the jewels gleam bright.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The ladies, to whom the Mother complains, turn round and ask her whether she could not counsel her daughter suitably and keep her under restraint. The Mother regrets that her daughter has gone out of hand, being enthralled by the charming personality of Śrī Kṛṣṇa, bedecked with lustrous jewels. Unable to secure the tuḷaci, worn on His feet, with which Parāṅkuśa Nāyakī wants to decorate her emaciated but all the more attractive breast, she is thinning down and the Mother just does not know how to deal with a daughter like this, infatuated with God-love, too deep for words. The Mother cannot punish the daughter because she is not merely immature but much-too-tender to stand the punishment. Bringing the God-intoxicated daughter round to the commonplace standards through routine advice, is also out of the question.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth pAsuram – When asked “Isn’t your daughter under your control? Why don’t you give her good advice?”, mother responds to them “She does not listen to me and is very distressed due to desiring for him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, Mother says “Being disobedient towards me and being captivated by the beauty of ornaments worn by krishNa, my daughter has become weak, desiring for the thiruththuzhAy (thuLasi) from the divine feet of krishNa to decorate her breast”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nangaimIr – Oh girls, who are complete in all aspects!  
+ennudai – my  
+pEdhai – being ignorant (having not attained the stage to listen to my advice) \[pEdhai refers to a girl in the age group of 5 to 7\]  
+en kOmaLam – having a tender-heart (which does not allow her to listen to my advice)  
+en sollum – whatever I say  
+en vasamum – whatever I think  
+allaL – she is not obeying  
+en seygEn – what shall I do (for this)?
+
+(her state is explained now)  
+min sey – having radiance  
+pUN – decorated with ornaments such as kausthubha gem etc  
+mArbinan – having chest  
+kaNNan – krishNa  
+kazhal – divine feet  
+thuzhAy – thiruththuzhAy (thuLasi)  
+pon – pale complexion (due to separation)  
+sey – made  
+pUN – decorated with ornaments  
+mel – withered (due to agony in separation)  
+mulaikku – for breast (to be a decoration)  
+enRu – desiring so  
+meliyum – has become weak (since her desire is not fulfilled)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh girls, who are complete in all aspects! my ignorant tender-hearted daughter is not obeying whatever I say and whatever I think. What shall I do for this? She is desiring for the thuLasi from the divine feet of krishNa who is having a chest which is decorated with radiant ornaments such as kausthubha gem etc. She desires such thuLasi to decorate her withered breast (as decoration) which has pale complexion (which occurs due to separation from the beloved one); since her desire is not fulfilled, she has become weak.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+- *pon sey men mulai* – The breast decorated with golden ornaments in anticipation of uniting with emperumAn.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en seygEn* – Looking at her state, it appears that I have lost her; what shall I do?
+- *ennudaip pEdhai* – She is too young to listen to my good advice.
+- *en kOmaLam* – Nor can I give her up saying “she is not listening to my advice”; she is very tender-hearted.
+- *en sollum allaL en vasamum allaL* – Neither she listens to my advice; nor is she prepared to listen to my advice.
+- *nangaimIr* – I don’t need to explain this to you \[you are already completely knowledgeable to know all of these\].
+- *min sey* … – The thuLasi from the divine feet of krishNa who has radiant SrI kausthubha gem in his chest. To be decorated with such thuLasi on her breast which is decorated with golden ornaments and which cannot bear the separation \[from such emperumAn\]; alternatively, it is explained as breast which has pale complexion \[due to separation from emperumAn\]; periya thirumozhi 2.7.6 “*men mulai pon payandhirundha*” (tender breasts acquiring pale complexion due to separation). Another explanation – the breast which has such pale complexion as an ornament as said in SrI rAmAyaNam sundhara kANdam 29.1 “*anindhithAm*” (sIthAp pirAtti withered form in separation from SrI rAma, is explained by SrI vAlmIki bhagavAn as “irreproachable” (faultless)).
+- *min sey pUN mArbinan – pon sey pUN men mulai* – As SrIman nArAyaNan‘s \[supreme\] masculinity is identified by his kausthubha gem, parAnkuSa nAyaki‘s femininity is identified by her pale compelxion \[in separation\]; it is an ideal quality to become pale in separation from her beloved person. No one’s thanam (sthana – breast) \[generally breast indicates bhakthi\] is comparable to parAnkusa nAyaki’s; also explained as no one’s dhanam \[wealth of kainkaryam\] is comparable to parAnkusa nAyaki’s.
+- *men mulai* – Due to the separation from her beloved, she is decorating her breast with golden ornaments \[to be seen by him\].
+</details>
 </details>
 </details>

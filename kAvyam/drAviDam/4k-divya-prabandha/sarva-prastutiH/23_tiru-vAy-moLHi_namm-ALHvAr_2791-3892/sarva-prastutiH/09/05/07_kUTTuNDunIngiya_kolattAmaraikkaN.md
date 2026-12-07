@@ -1,7 +1,6 @@
 +++
 title = "०७ कूट्टुण्डुनीङ्गिय कोलत्तामरैक्कण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२३ - ०७</summary>
 
 कूट्टुण्डुनीङ्गिय कोलत्तामरैक्कण् शॆव्वाय्  
@@ -14,7 +13,7 @@ title = "०७ कूट्टुण्डुनीङ्गिय कोलत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 संश्लेषं प्राप्य विश्लिष्टस्य सुन्दर-तामरस-नयनस्य रक्ताधरस्य, अम्लानि-मदीय-नील-माणिक्यस्य कृष्णस्य मायिनः सदृशम् । [[नत्र - चापेन|नम्र-चापेन]] विद्युता युक्ता मेघ-संघाः, मा प्रदर्शयत [[युष्मद्र पं|युष्मद्-रूपं]] मम प्राणस्य तत् काल एव ॥ ७ ॥
 </details>
@@ -35,7 +34,7 @@ You are like Yama to my life.”
 ईग आऴ्वाररु नायकियागि आकाशदल्लि काणुत्तिरुव मोडगळ गुम्पिनॊडनॆ माताडुत्ति द्दारॆ. स्वामियु तन्नॊडनॆ सेरिद्दु सन्तोषवन्नु अनुभविसि बिट्टु होगिद्दानॆन्दे अवर अळलु. आ विरह तापवॆल्ला अवरिगॆ मात्र. अद्भुतवाद लीलॆगळन्नु माडुव मायावियाद अवनिगॆ आ तापद लवलेशवू इल्लवन्तॆ, नीलमणियन्तॆ बण्णमळ्ळ कृष्णनन्तॆये बण्णमळ्ळ श्रीरामन बागिद बिल्लिनन्तॆयू मिनुगुव मोडगळन्नुनोडि हेळुत्ताळॆ पराङ्कुशनायकि, “हे मोडगळ गुम्पु गळे\! निम्म ई रूपवन्नु ननगॆ तोरिसबेडि. ननगॆ निम्मन्नु नोडिदागलॆल्ल नन्नस्वामिय नॆनपे आगुत्तदॆ. निम्म रूपम नन्नपालिगॆ प्राणवन्नु तॆगॆयुव मृत्युवेआगिदॆ. एकॆन्दरॆ, निम्म रूपम अवन सुन्दरवाद रूपवन्ने होलुत्तदॆयल्लवे\! हॊरटु होगि\!” ऎन्नुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लिष्यन् विश्लिष्य दृश्याम्बुज-नयन-युगो रक्त-बिम्बाधर-श्री-
 रास्माकात्रास-नील-ज्वलित-मणिर् इवालङ्कृताश्चर्य-कृष्णः ।
@@ -85,13 +84,13 @@ Are, however, in my thoughts for ever.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 तस्य विग्रहस्योपमानभूतां मेघमालां दृष्ट्वा, "युष्माकं रूपं प्रदर्श्य मां मा विनाशयते" त्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 संश्लेषं प्राप्येत्य् आदि - "एक-तत्त्वम्" इति वक्तुं योग्यता यथा स्यात् तथा संश्लेषं कृत्वा [[विश्लेषकरणंानन्तरं|विश्लेष-करणानन्तरं]] तस्यावयव-शोभा वा; अनया सह संश्लेषेण संजाता शोभा वा । सुन्दर-तामरस-नयनस्य रक्ताधरस्य - सुन्दर-तामरस-सदृश-श्री-नयनवतः, रक्ताधरवतः । अम्लानीत्य् आदि - [[संश्लेषसमयोयच्छवेः|संश्लेष-समयोत्थ-च्छवेः]], विरह-दशायाम् अप्य् उपरि पत्रशातनं[^5_7_1] दुष्करं भोः । अत्र शिरसि शून्यस्थलत्वापादनानन्तरं द्विगुणं जातम् । मदीय-नील-माणिक्यस्य -  
 [[P434]]  
@@ -103,7 +102,7 @@ Are, however, in my thoughts for ever.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, सर्वेश्वर के विग्रह का उपमान बनने वाली मेघमाला को देखकर 'तुम लोग अपना रूप दिखाकर मुझे मत मारो' यह बात, नायिका मेघों से कह रही है ।
 
@@ -169,5 +168,87 @@ Are, however, in my thoughts for ever.
 \(i\) When the silvery lightning cleaves the bosom of the dark clouds, one cannot but recollect the exquisite form of Lord Kṛṣṇa of Sapphire hue, bedecked with dazzling ornaments. The Nāyakī, therefore, asks the clouds not to present themselves to her, as it would prove fatal to her.
 
 \(ii\) During their erstwhile union, when the Nāyakī and the Lord were locked in tight embrace, it looked as if they would never get parted. But then, the Lord deserted her and, in the process, He stood to gain. Already known for His exquisite charm, each one of His limbs, shone with even greater lustre after His union with the Nāyakī. On the other hand, the Nāyakī fared miserably. The Lord’s desertion has affected her mind and body so much, that the bangles would not rest on her wrists, grown terribly thin, and her natural complexion has faded out alarmingly, decoloration having set in.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki sees the gathering of clouds which have the same complexion as he has and being unable to bear it, says “don’t show your form to me and finish me off”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUttuNdu – united with me to make us look like a single entity  
+nIngiya – in the state of separation  
+kOlam – attractive  
+thAmarai – lotus like  
+kaN – eyes  
+sem – reddish  
+vAy – having lips  
+vAttamil en karu mANikkam – having blue carbuncle like form which is in my memory always
+
+(for me)  
+kaNNan – (obedient) krishNa  
+mAyanpOl – who is like an amazing personality  
+kOttiya – bent  
+villodu – with rainbow/lightning  
+minnum – shining  
+mEgak kuzhAngaLgAL – oh groups of clouds!  
+en – my  
+uyirkku – for prANa  
+adhu kAlan – that is like death;  
+num uru – your form  
+kAttEnmin – don’t show.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh shining groups of clouds which have bent rainbows/lightning which resemble krishNa who is like an amazing personality who is having attractive lotus like eyes, reddish lips and is with a blue carbuncle like form which is in my memory always, who separated from me after uniting with me to make us look like a single entity! Your form looks like death for my prANa; don’t show it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUttuNdu …* – After uniting to be said as a single entity, and separated, this is how his limbs are shining; alternative explanation – this is the shine he acquired after uniting with her.
+- *kOlath thAmaraik kaN sevvAy* – One who has beautiful lotus like divine eyes and reddish lips.
+- *vAttam …* – The freshness \[in him\] which was there during the union, will not disappear even in separation; it only doubled after flattening me.
+- *en karu mANikkam* – Having the complexion of a blue carbuncle which cannot be forgotten even after getting separated from it. While he remains as said in SrI rAmAyaNam sundhara kANdam 36.42 “*naivadhamSAn na maSakAn*” (He will not drive away the flies and mosquitoes), she is saying this word just for his momentary delay!
+- *kaNNan mAyan pOl* – Like the amazing krishNa; while uniting, he was obedient in massaging the hands and feet.
+- *kOttiya vil* – Oh groups of clouds which are shining with rainbow/lightning! Just  as kausthuba jewel adds lustre to his divine form, the rainbow/lightning is adding luster to the groups of clouds.
+- *kAttEnmin num uru* – Don’t show your form which resembles death! There is no difference between emperumAn who tries to abandon me with such form and you!
+
+When asked “How is that?” She says,
+
+- *en uyirkku adhu kAlanE* – It is like death for my prANa which is consumed by separation and has become weak. After saying “*kuzhAngaLgAL kAttEnmin num uru*” (in first person), she is saying “*adhu*” (in third person), since she has turned her face away not desiring to see them.
+</details>
 </details>
 </details>

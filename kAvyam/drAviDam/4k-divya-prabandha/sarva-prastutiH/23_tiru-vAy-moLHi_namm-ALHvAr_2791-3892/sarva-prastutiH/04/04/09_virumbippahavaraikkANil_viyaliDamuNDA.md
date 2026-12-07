@@ -1,7 +1,6 @@
 +++
 title = "०९ विरुम्बिप्पहवरैक्काणिल् वियलिडमुण्डानेयॆन्नुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६४ - ०९</summary>
 
 विरुम्बिप्पहवरैक्काणिल् वियलिडमुण्डानेयॆन्नुम्,  
@@ -14,7 +13,7 @@ title = "०९ विरुम्बिप्पहवरैक्काणि�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आहत्य भगवतः पश्यति चेद् विस्तृत-भूमिं भक्षितवान् एवेति वदति, नीलमहामेघान् पश्यति चेत् कृष्ण एवेत्य् उड्डीयते। महादर्शनीय-गो-समूहं पश्यति चेद् उपकारको ऽस्तीत्य् अनुगच्छति, दुर्लभां [[पुत्रों|पुत्रीं]] मायी जल्पयति व्यामोहयति ॥ ६ ॥
 </details>
@@ -39,7 +38,7 @@ and weary with fascination and love for him.”
 विष्णुभक्तरन्नु कण्डाग, उत्सायदिन्द विस्तारवाद ’लोकगळन्नुण्डवने’ ऎन्नुत्ताळॆ. दॊड्ड कप्पु मोडगळन्नु कण्डाग ’अत्याकर्षकनु \(श्रीकृष्ण ऎन्दु\)’ मेलक्कॆ एरुवुदक्कॆ हारतॊडगुत्ताळॆ. सुन्दरवाद दॊड्ड हसुविन मन्दॆगळन्नु कण्डाग, ’भगवन्तने इद्दानॆ’ ऎन्दु हिन्दक्कॆ सरियुत्ताळॆ. तुम्ब ऎळॆय हरॆयद \(हॆरलु आगद\) ई हॆण्णन्नु मायकारियु अरचिकूगाडुवन्तॆ व्यामोहगॊळिसुत्तानल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सन्यासिध्वी|सन्यासिष्व् ई]]क्षिते[[च्या|ष्व् आ]]दर-युग् [[खिल|अखिल]]-भू-भुक्ति-कर्तेति [[वक्त|वक्ति]]
 श्यामे दृष्टे ऽभ्र-वृन्दे सु-महति गगने कृष्ण इत्य् उत्पतिष्णुः ।
@@ -132,7 +131,7 @@ Run she would, hoping to meet her Lord, the Cow-herd divine.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 लब्धुं दुश्शकेयम्, स्वम् एव[^4_9_6] प्रजल्प्य यथा [[मुह्य ेत्|मुह्येत्]] तथा ऽकरोत् इत्य् आह।
 
@@ -140,7 +139,7 @@ Run she would, hoping to meet her Lord, the Cow-herd divine.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 आहत्य भगवतः पश्यति चेत् — भगवतः पश्यति चेद् आहत्य — ज्ञानादि-गुणैः पूर्णान् इतर-विषयेषु विरक्तान् संन्यासिनः पश्यति चेद् आहत्य; प्रलयापदि जगत्-कृत्स्नम् उदरे निधाय रक्षित्वा, रक्ष्यवर्गस्य रक्षण-करणात् तत्-प्रयुक्त-नैरपेक्ष्यं यथाभासेत तथा स्थितः सर्वेश्वर इति वदति। विस्तृत-भूमिम् — विस्मयनीयां भूमिम्। "स्थितं पर्वतम् अवलोक्य" "दीर्घेश्वरः" इति यथा [[बिस्राम|विभ्रमस्]] तथा किल शेषभूतान् शेषित्वेन भ्रमतीतीदम् अपि। नील-महामेघान् इत्य् आदि — नीलान् महतः [[श्रमहरान|श्रमहरान्]] मेघान् पश्यति चेत्, तादृश-रूपवान् अयम् कृष्ण इति, उड्डीयमाना इव स्थिता संभ्रमते। मेघदर्शने पक्ष उद्भवतीव। मेघदर्शनानन्तरम् एकः पक्षपातो भवेत् खलु। राजेन्द्रचोले तिरुवायकूलताल्वारिर् इति कश्चन् अभूत्, स वर्षायां सस्यम् अवलोकितुं बहिर्निर्गत्य मेघदर्शने मोहित्वा पपात; एनं पतितं दृष्ट्वा तत्र स्थितः शूद्रः प्रधाव्य तम् उत्थाप्यादाय गृहं प्रवेश्य, "अस्य प्रकृतिं जानन्न् अप्य् एतद्-दिनेषु सस्यम् अवलोकितुं बहिर्निर्गच्छन्तम् इमं कश्चिद् अनुमन्यते किम्" इत्य् अवोचत्। महादर्शनीयेत्य्-आदि — परिच्छेदमन्तरा स्थूल-दर्शनीय-गो-समूहान् पश्यति चेत्, [[मेद्दशां|मद्दशां]] ज्ञात्वा ऽागत्योपकर्तुं पश्चात् समूहे आगच्छतीति तेषां पृष्ठतो गच्छति। यद्वा तस्य समूहस्य अन्तः सो ऽपि द्रष्टुं शक्यते इति, तस्य पृष्ठतो गच्छतीत्य् अर्थः। दुर्लभां पुत्रीम् — "महता तपसा रामे" (रा॰ आ॰ ६६.३) इति [[P67]] स्वजननीनां यावान् प्रयासस् तावान् एव न भवति खलु मया ऽस्या जनन्या कृतः। "पादयोर् [[दर्घकालं|दीर्घकालं]] तपः कृत्वा[^4_9_1]" किल इमाम् अजनयद् इयम्। [[माथी|मायी]] — "गुरवः किं [[करष्यन्ती|करिष्यन्ती]]" (रा॰ आ॰ ६६.३) इति यथोत्पादकान् अपि परित्यजेत् तथा कर्तुं शक्तः। जल्पयति व्यामोहयति — सर्वदा स्वम् एव यथा प्रजल्पेत् तथा कृत्वा, तावन्मात्रे ऽत्यजन् मोहं प्रापयति ॥ ६ ॥
 
@@ -151,7 +150,7 @@ Run she would, hoping to meet her Lord, the Cow-herd divine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् ने मेरी दुर्लभ पुत्री को, केवल अपने विषय में प्रलाप कर मोहित होने लायक उन्मत्त बना दिया है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -223,5 +222,90 @@ Run she would, hoping to meet her Lord, the Cow-herd divine.
 \(ii\) Seeing the water-laden cloud, the Nāyakī felt that Lord Kṛṣṇa presented Himself before her and she would want to reach Him, high up there. Here is an anecdote to illustrate how devotees felt entranced by the rain-clouds, seeing their likeness to the Lord’s complexion.
 
 Tiruvāykulattāḻvār, a resident of Rājendra Cōḷaṉ,went to the fields during a rainy season to inspect the crops. As he approached the fields, he saw the clouds above, which instantly put into his mind the cloud-hued Lord Viṣṇu. In a fit of ecstasy, he fell down unconscious. One of the cultivators, standing nearby, gathered him up and escorted him to his house. The escort, however, blamed the inmates of the house for having allowed one of such saintly temperament to go out for fieldinspection during the rainy season.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram – parAnkuSa nAyaki‘s mother says “emperumAn is endlessly torturing my daughter who is a gem of a girl”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, the mother says “emperumAn made her daughter meditate upon the favours done by him to his devotees and as a result made her go bewildered constantly muttering \[about him\] while looking at entities which are similar/related to him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. The mother says “emperumAn made my gem of a daughter, to constantly mutter about him and become bewildered”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pagavarai – mOkshASramis (sanyAsis) who are manifestations of bhagavAn (who are complete with qualities such as knowledge etc and who can attract devotees and protect them)  
+kANil – if she sees  
+virumbi – with great attachment  
+viyal idam – the vast universe  
+uNdAnE – the sarvarakshaka (protector of all), who kept everything in his stomach and protected (this is confirmed)  
+ennum – says;  
+karu – dark  
+peru – huge  
+mEgangaL – clouds  
+kANil – if she sees  
+kaNNan – krishNa (who manifests his beautiful form and captivates everyone without discriminating between the wise and unwise)  
+enRu – thinking so  
+ERa – to go up  
+paRakkum – will try to fly/jump;  
+peru – very abundant  
+pulam – attractive  
+Anirai – herd of cows  
+kANil – if she sees  
+pirAn – great benefactor (who lets them gaze the grass to their fulfillment)  
+uLan – is accompanying  
+enRu – thinking so  
+pin – behind them  
+sellum – will follow;  
+peRal arum – gem of a, very rare to beget  
+peNNinai – this daughter  
+mAyOn – amazing lord (who has such activities manifesting his benevolence)  
+alaRRi – making her muttering  
+ayarppikkinRAn – (further) bewilders her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If my daughter parAnkuSa nAyaki sees mOkshASramis (sanyAsis) who are manifestations of bhagavAn, with great attachment towards them, she says “they are the sarvarakshaka (protector of all), who kept the vast universe in his stomach and protected (this is confirmed)”; if she sees dark clouds thinking that they are krishNa, she tries to go up by jumping; if she sees abundant very attractive herd of cows, she will follow behind them thinking that krishNa, the great benefactor is accompanying them; the amazing lord is making my daughter, who is gem of a person and very rare to beget, mutter and further bewilders her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *virumbip pagavaraik kANil* – If my daughter sees sanyAsis (ascetics) who are complete in gyAnam etc and are detached from worldly matters, she would say that they are sarvESvaran himself who keeps the universe in his stomach during total deluge, protects those who are to be protected and thus manifesting the quality of nairapEkshyam (neutral towards everyone).
+- *viyal idam …* – vast earth. Like she confused ninRa kunRam (standing mountain) to be nedumAl (bhagavAn), here too she confused SEsha bhUtha (servitors) to be SEshi (lord) himself.
+- *karum peru mEgam …* – On seeing dark huge invigorating clouds, she will think them to be krishNa who has a similar form, will jump up/down and dance. On seeing the clouds, naturally the wings will lift up \[and the birds will fly\]. In a village named rAjEndhra chOzha, there was a SrIvaishNava named “thiruvAyk kulaththu AzhwAn”; once on a rainy day, he went to check the crop in the fields and fell unconscious on seeing the clouds; the farmer who was there at that time, brought him home and told those in his home “Would anyone send him out during rainy season, knowing his \[devotional\] nature?”.
+- *perum pulam …* – Seeing the huge attractive herd of cows, she thinks that krishNa will be coming to help me and thus would go to the last batch of the cows and will look for his presence there. Alternative explanation – she would go behind the herd of cows to see if he is amidst the cows.
+- *arum peRal peNNinai* – My penances/sacrifices are greater than those of dhaSaratha chakravarthi acquiring SrI rAma as his son as said in SrI rAmAyaNam AraNya kANdam 66.3 “*mahathA thapasA rAma*” (SrI rAma! you were born to dhaSaratha chakravarthi due to the great penances and sacrifices he performed), From the beginning she had undertaken lot of penances to beget parAnkuSa nAyaki. It is also explained as – she showed great attachment towards the divinity of emperumAn and as a result she got parAnkuSa nAyaki as her daughter.
+- *mAyOn* – He is capable of making one give up one’s parents as said in SrI vishNu purANam 5.6.27 “*kurava: kim karishyathi*” (what will our tribal parents do to us?).
+- *alaRRi ayarppikkinRAn* – He made her constantly mutter about himself. Further, he bewildered her.
+</details>
 </details>
 </details>

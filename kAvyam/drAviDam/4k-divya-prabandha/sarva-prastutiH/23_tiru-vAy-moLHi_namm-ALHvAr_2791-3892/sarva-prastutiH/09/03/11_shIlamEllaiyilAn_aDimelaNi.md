@@ -1,7 +1,6 @@
 +++
 title = "११ शीलमॆल्लैयिलान् अडिमेल्अणि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०५ - ११</summary>
 
 शीलमॆल्लैयिलान् अडिमेल्अणि  
@@ -14,7 +13,7 @@ title = "११ शीलमॆल्लैयिलान् अडिमेल
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शीले ऽनवधिकस्य चरणयोर् उपर्य् अलङ्कार, — सुन्दर-दीर्घ-[[कुरुका- पुरीशठकोपोंक्ति|कुरुका-पुरी-शठकोपोक्ति]] ।  
 [[मालासहस्त्र|माला-सहस्र]] एतद्-दशकस्य, पार्श्वस्थानां वैकुण्ठारोहणं प्राप्तम् एव ॥ ११ ॥
@@ -34,7 +33,7 @@ they will surely reach Vaikuṇṭam.
 सौशील्यऎम्ब कल्याणगुणक्कॆ मितिये इल्लदवनाद स्वामिय पादकमलगळ मेलॆ, विस्तार वागियू, सुन्दरवागियू इद्दु अलङ्कारगॊण्डु नोडुववर कण्णिगॆ हब्बवन्नुण्टु माडुव कुरु हूरिनल्लिरुव शटगोपनु मालॆयन्तॆ हॆणॆदसाविर पद्यगळल्लि ई हत्तु पद्यगळन्नु अभ्यासमाडि मनन माडिदवरु वैकुण्ठवन्नु सेरुमदु निश्चय ऎम्बुदे फलश्रुति. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 नैक-श्री-नाम-वत्वाज् जगद्-उदय-संस्थापनाद्यैर् हरित्वाद्
@@ -99,13 +98,13 @@ And boundless compassion, do ascend the high Heaven.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद् दशकम् अभ्यस्यन्तः परमपदं गच्छेयुर् इतीदम् आश्चर्यं न भवति, प्राप्तम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 शीले ऽनवधिकस्य चरणयोर् उपरि — अमर्याद-शीलस्य श्री-चरणयोः । अस्य दशकस्य प्रतिपाद्यम् — शीलाधिक्यं भवति । तन् निगमयति । अलंकार-सुन्दर-दीर्घ-कुरुका-पुरी-शठकोपोक्ति-माला — अतिसुन्दर तिरुनगर्या निर्वाहकस्य सूरेः । यद्वा, "चरणयोर् उपर्य् अलङ्कार-माला" इति योजना । सहस्र एतद्-दशकस्य पार्श्व-स्थानाम् — अस्य दशकस्य परिसरे विद्यमानानाम् ।
 
@@ -116,7 +115,7 @@ And boundless compassion, do ascend the high Heaven.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 नारायणे मयि सति स्वभरार्थचिन्ता नार्हा तवेति विभुना बहुमानभाजा । आविष्कृतां निरर्वाध निजशीलवत्तामन्यादृशीमनुबभूव मुनिस्तृतीये ॥ ८३ ॥
@@ -130,7 +129,7 @@ And boundless compassion, do ascend the high Heaven.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, 'इस दशक के अभ्यास करने वाले, परमपद जायेंगे' इस विषय पर कोई आश्चर्य नहीं; अपि तु पितृधन के समान वह जन्मसिद्ध है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -198,5 +197,77 @@ And boundless compassion, do ascend the high Heaven.
 \(i\) This decad is in adoration of the Lord’s loving condescension which knows no limits. The Supreme Lord, higher than whom there is none, freely mingles, without any qualms, compunction or mental reservation, with the lowest of the lowly.
 
 \(ii\) Contemplating the Lord’s grace galore, the Āḻvār also goes to the extent of asserting that even those, who are in some way, however remote, associated with these ten songs, will ascend the high Heaven, as a matter of course. It is not necessary that one should get these songs by wrote of heart or delve deep into their meanings for reaping the benefit of natural entry into Heaven, set out in this decad. It will suffice if one manages to remain in the place where these songs are sung, no matter even if one is inclined to doze about and gets actually landed in sleep. Even for such a person, Heaven becomes, as it were, the heir-loom, as Nampiḷḷai puts it, by way of driving home the benefit, spelt out in this end-song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “For those who learnt this decad, it is not surprising to reach paramapadham; it is apt”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seelam ellai ilAn – one who has boundless simplicity/qualities  
+adi mEl – on the divine feet  
+aNi – decorated  
+kOlam – beautiful form  
+nIL – very vast  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – AzhwAr‘s  
+sol – with words  
+mAlai – being garland  
+AyiraththuL – among thousand pAsurams  
+ivai paththinin – this decad’s  
+pAlar – those who have close proximity (either by learning the pAsurams or their meanings)  
+vaigundham – in SrIvaikuNtam  
+ERudhal – ascending  
+pAnmai – this is natural.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr, the leader of very vast AzhwArthirunagari, which has a decorated, beautiful form, spoke this decad which is a garland of words among the thousand pAsurams, on the divine feet of one who has boundless simplicity/qualities; for those who have close proximity to such decad, ascending to SrIvaikuNtam is natural.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+
+- *seelam ellai ilAn* – On the divine feet of emperumAn who has boundless simplicity/qualities. His great simplicity is what is explained in this decad; AzhwAr is summarising it here.
+- *aNi kOla nIL kurugUrch chatakOpan sol mAlai* – AzhwAr who has thirunagari which is abundantly beautiful. Alternatively – as “*kOL nIL*” is present, “*aNi*” can be read along in “*adi mEl aNi – mAlai*” (the garland which decorates the divine feet).
+- *AyiraththuL ivai paththinin pAlar* – Those who are close to this decad. By having some proximiity through plain recital, memorising it or meditating upon the meanings.
+- *vaigundham …* – Ascending to paramapadham is apt \[sure to go\]. AzhwAr greatly desired to go to paramapadham as said in thiruvAimozhi 9.3.7 “*mAga vaigundham kANbadhaRku Egam eNNum*“; for those who are associated with this pAsuram, it need not be prayed for, but it will occur certainly. The wealth of the father will naturally belong to the son, due to the relationship \[we will inherit whatever AzhwAr attained, as his children/descendants\].
+</details>
 </details>
 </details>

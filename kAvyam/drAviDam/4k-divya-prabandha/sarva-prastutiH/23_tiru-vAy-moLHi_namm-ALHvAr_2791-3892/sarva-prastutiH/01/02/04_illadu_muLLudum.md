@@ -1,7 +1,6 @@
 +++
 title = "०४ इल्लदु मुळ्ळुदुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०५ - ०४</summary>
 
 इल्लदु मुळ्ळदुम्--अल्ल तवऩुरु  
@@ -30,7 +29,7 @@ and worship him:
 अवन स्वरूप इल्लद्दू उळ्ळद्दू अल्लद्दु. मितिये इल्लद आ आनन्दस्वरूपवन्नु आश्रयिसु. बन्धविल्लदन्तॆये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सद्-असच्-छब्द-वाच्याभ्यां
 चिद्-अचिद्-[[भयां|भ्यां]] विलक्षणम् ।
@@ -40,8 +39,8 @@ and worship him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारलावली ।  
-तस्य रूपं न सन्नासदप्रमेयसुखात्मकम् । तस्माद्विषयसम्बन्धं परित्यज्य भजाद्य तम् ॥
+तस्य रूपं न सन् नासद् अप्रमेय-[[सखात्मकम्|सुखात्मकम्]] ।  
+तस्माद् विषय-[[सवन्नं|सम्बन्धं]] परित्यज्य [[भजाद्य तम|भजाद्य तम्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -140,7 +139,7 @@ Renouncing all else, seek Him (*īśvara*) of *limitless* bliss, very different 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:4. The Lord Śrīman Nārāyaṇa is the limitless bliss**
 
@@ -233,13 +232,143 @@ Through this verse, Nammāḻvār affirmatively explains about the sweetness of 
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र इल्लदु-असतायवाद जडवस्तुविनन्तॆयू, उळ्ळ दुम् -सत्यस्वरूपवाद आत्मवन्नु विनन्तॆयू, अल्लदु. अल्लदॆ, अर्व उरु- अवनस्वरूपवु, ऎल्लॊ इ-अपरिच्छिन्नवाद, अनलम् - आ आनन्न रूपवागिरुवुदु, (आदुदरिन्द) सु-इतर विषयसम्बनवन्नु, अ -बिट्टु, (अवनन्नॆ ) पुल्कु-भजिसु,
+(४) इल्लदुमुळ्ळ दुम्-अल्लदवनुरु,  
+ऎल्लॆयलन्नलन-पुल्‌कुप ॥
 
-ता अवन (सर्वॆश्वरन स्वरूपवु चिदचिद्विलक्षणवागि निरतिशय नन्नरूपनागिरुवुदरिन्द इतरविषयसङ्गवन्नु बिट्टु अवनन्ने भजिसु,
+**[[ता|ता॥]]** अवन (सर्वेश्वरन) स्वरूपवु चिद्-अचिद्-विलक्षणवागि [[निरतिशय नन्नरूपनागियू|निरतिशयानन्द-रूपवागिरुवुदरिन्द]] इतर-विषय-सङ्गवन्नु बिट्टु अवनन्ने भजिसु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 An inexhaustible fountain of bliss that the Lord is, one has to attach oneself to such a fountain, only through a complete severance of attachment to the ephemeral and illusory worldly pleasures and distractions, with uncompromising rigidity; hence, this advice of the Āḻvār to the fellow-beings.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इल्लतुम् उळ्ळतुम् अल्लतु अवऩुरु  
+ऎल्लैयिल् अन्नलम् पुल्कु पऱ्ऱऱ्ऱे.  
+
+illadum uLLadum alladu avan uru ellai il annalam pulgu paRRaRRE.
+
+"illadum uLLadum alladu avan uru, ellai il an'nalam pulgu paRRaRRE" - He is very different from the acetana-s and cetana-s (the insentient and sentiments); His nature is one of being endowed with infinite auspicious qualities. Remove yourself from all other attachments, and embrace Him tightly. [[P80]] svAmi DeSikan has described the guNam sung in this pASuram as "tAdRk sarvAnukUlyAt". For such people (namely, those who have overcome the sense of 'I' and 'nine'), BhagavAn is favorable to them, kind to them. In other words, He makes Himself easily accessible to them. The key word in the pASuram that relates to this guNa chosen by svAmi DeSikan for this pASuram is 'pulgu' - embrace Him tightly. SrImad TirukkuDandai ANDAvan places special emphasis on this word in the pASuram. There is nothing more enjoyable for our soul than to tightly embrace Him. He is more enjoyable than all things known, in all ways - sarva prakArattAlum sarvattinum anukUlan AgaiyAl. Not only that; He is anukUlan in this manner to everyone without distinction - everyone who has given up attachment to everything else and has surrendered to Him. Note that the guNa at the daSakam level is sarva-yogyan, sarva-saman, sarva-ArAdhyan; the guNa chosen by svAmi DeSikan for the current pASuram nicely supports the guNa at the daSakam level.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+nammAzhwAr explains the glories of emperumAn who is being approached.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, nammAzhwAr explains the distinct nature of emperumAn who is worshipped after giving up worldly attachments.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Same as nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr explains the most enjoyable nature of emperumAn who is approached which is contrary to the not-so enjoyable nature and defective nature of worldly pleasures which are given up.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+illadhum – non-existing, due to constant transformation of the entity itself, achith (matter) is indicated using the word “asath”  
+uLLadhum – existing, due to unchanging nature, chith (soul) is indicated using the word “sath”  
+alladhu – not,  different from  
+avan – his  
+uru – svarUpam (nature)  
+ellaiyil – unlimited  
+annalam – having (the previously explained) quality of bliss  
+paRRu aRRu – giving up attachment towards other worldly pleasures  
+pullu (pulgu) – approach him with devotion
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is distinct from chith (sentients) which are unchanging by nature and achith (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such bhagavAn who is filled with bliss.
+
+As “pullu” indicates abundance of friendliness, it highlights the loving nature of this devotion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+If someone says “We can pursue bhagavAn only if he is distinct from and more glorious than the worldly pleasures which are to be given up”, AzhwAr explains to them that bhagavAn is devoid of any defects, filled with all auspicious qualities, being distinct from chith and achith and because of all of these, he is most enjoyable. Thus, give up attachment to these faulty aspects and approach him.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illadhum* – non-existing – It is not said as non-existing because of lack of pramANam (authentic explanation) of achith or because of achith being an  illusory aspect (as explained by adhvaitha/mAyAvAdha philosophers). It is due to the fact that achith is perishable (has total transformation of itself) that it is said as “*illadhu*“.
+- *uLLadhum* – existing – due to the distinction from “*illadhu*“, i.e., chith does not change itself ever, it is called “*uLLadhu*“.
+- *illadhum uLLadhum* – chith and achith are explained as sath and asath in srIvishNu purANam “*yadhasthi yannAsthi*” (existing and non-existing)  and thaiththirIya upanishadh “*sathyanchcha anruthancha*” (truth and false). It can also be explained as achith which is the abode of AthmA and AthmA which resides in achith – in this context “*il*” in thamizh is explained as house and “*uL*” is explained as “that which is inside”.
+- *alladhu avanuru* – his nature is different from achith which is perishable and AthmA which becomes bound in achith (body) and considers “I am enjoying, I am suffering, etc”.
+- ellaiyil annalam – Many pramANams are highlighted to explain bhagavAn‘s blissful nature. He is explained as such in thaiththirIya upanishath “*Anandhamaya:*” (filled with bliss), thiruvAimozhi 1.1.2 “*uNar muzhu nalam*” (filled with gyAnam and Anandham), srIvishNu purANam 6.5.84 “*samasthakalyANaguNAthmakOsau*” (naturally having all auspicious qualities) etc.
+- pulgu – For one who fully knows the auspicious qualities, bhagavAn who is filled with such auspicious qualities is most enjoyable, similar to embracing a beautiful woman for some one who is desiring worldly pleasure.
+- paRRu aRRE – One should give up other attachments and then pursue emperumAn. One cannot be “*iru karaiyan*” – i.e., one who holds on to both vishayAntharam (worldly pleasures) and bhagavath vishayam (devotion towards bhagavAn). As explained in thiruvAimozhi 7.2.7, “*paRRilAr paRRa ninRAnE*“, bhagavAn is pursued by the ones who have given up all attachments to vishayAntharam (worldly pleasures) and sAdhanAntharam (other means to attain him).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. nammAzhwAr explains the distinct nature of emperumAn who is worshipped after giving up worldly attachments.
+
+*illadhum uLLadhum alladhu avan uru*  
+*ellaiyil annalam pulgu paRRu aRRE*
+
+bhagavAn is distinct from chith (sentients) which are unchanging by nature and achith (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such bhagavAn who is filled with bliss.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**चौथा पासुरम:** इस प्रकार, मोहबंधनों से मुक्त जीवात्मा से पूजीत एम्पेरुमान के गुणों का, आळ्वार वर्णन कर रहे हैं।  
+
+*इल्लदुम् उळ्ळदुम् अल्लदु अवन् उरु  
+एल्लैयिल् अन्नलम् पुल्गु पऱ्ऱु अऱ्ऱे*
+
+भगवान स्थिर चित् व अस्थिर अचित् दोनों से भिन्न हैं. तथा, मोहबंधनों से विमुक्त हो कर, भक्ति भाव के साथ आनंदप्रदायक भगवान का आश्रय लें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। इप्पडि मऱ्ऱ विषयङ्गळै विट्टु पऱ्ऱप्पडुम् ऎम्बॆरुमाऩिऩ् पॆरुमैयै अरुळिच्चॆय्गिऱार्।
+
+*इल्लदुम् उळ्ळदुम् अल्लदु अवऩ् उरु*  
+*ऎल्लैयिल् अन्नलम् पुल्गु  पऱ्ऱु अऱ्ऱे*
+
+असित्तैप्पोलवुम् सित्तैप्पोलवुम् इल्लाद अवऩुडैय स्वरूबमाऩदु ऎल्लैयिल्लाद आऩन्दत्तै वडिवागक् कॊण्डिरुक्कुम्। आगैयाल् मऱ्ऱ विषयङ्गळिल् पऱ्ऱै विट्टु, ऎम्बॆरुमाऩै आसैयुडऩ् पऱ्ऱु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 4:**  
+नाल्कनॆय पासुरदल्लि जीवात्मवु लौकिक विषयगळन्नु त्यजिसि , परमात्मनन्नु हॊंदलु तवकिसिदाग , आ भगवंतन विशिष्टवाद गुणवन्नु नम्माऴ्वाररु विवरिसिद्दारॆ.  
+  
+**इल्लदुम् उळ्ळदुम् अल्लदु अवनुरु  
+ऎल्लॆयिल् अन्नलम् पुल्‌गु पट्ट्रट्ट्रे॥**  
+  
+चित् (बदलागद जीवात्मगळु) मत्तु अचित् (निरंतर बेरॆ रूपगळन्नु हॊंदुव अचेतनगळु) गळिगिंत भगवंतनु बहळ व्यत्यासवुळ्ळवनु. आद्दरिंद नावु नम्म नंटन्नु ई विषयगळिंद बिडिसिकॊंड नंतर , भगवंतनन्नु भक्तियिंद आराधिसिदाग , अवनु परिपूर्णनागि परमानंद भरितनागिरुवुदन्नु नावु काणबहुदागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  भौतिक आसक्तिनि विडिचि पॆट्टिन तरुवात, भगवानिडि विभिन्न विलक्षण स्वरूपाल आराधननु  नम्माळ्वारुलु संक्षिप्तंगा विवरिस्तुन्नारु.
+
+इल्लदुं उळ्ळदुं अल्लदवन् उरु  
+ऎल्लियिल्‌ अन्नलं पुल्गु पऱ्ऱे
+
+नित्यमैन  चित् (चेतनुलु) लकि,  निरंतरं विविध रूपाल्लो मारुतू उन्न अचित् (अचेतनुलु) लकि भिन्नमैनवाडु भगवानुडु. काबट्टि, इतर अल्प भौतिकांशाल पट्ल आसक्तिनि विडिचिपॆट्टिन तरुवात, आनंद स्वरूपुडैन भगवानुडिनि भक्तितो आश्रयिंचंडि.
+</details>
 </details>
 </details>

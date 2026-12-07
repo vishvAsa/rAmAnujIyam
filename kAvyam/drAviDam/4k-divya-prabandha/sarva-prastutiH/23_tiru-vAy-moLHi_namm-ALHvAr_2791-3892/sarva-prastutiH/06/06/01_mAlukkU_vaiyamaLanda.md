@@ -1,7 +1,6 @@
 +++
 title = "०१ मालुक्कू वैयमळन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९८ - ०१</summary>
 
 मालुक्कु वैयम् अळन्द मणाळऱ्कु,  
@@ -14,7 +13,7 @@ title = "०१ मालुक्कू वैयमळन्द"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 व्यामोह-वते भूमिम् मित-वते नायकाय, नील-श्यामल-वर्ण-मेघ-न्यायाय । सुन्दर-रक्त-तामरस-नयनाय मम स-मधु-कुसुम-सुगन्धि-केशा त्यक्तवती शङ्खम् ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ the dark cloud-colored Maal:”
 कैबळॆगळे, जेनुसुरिसुव हूविन परिमळद तलॆगूदलिनवळाद नन्न\(मगळु\)वळु व्यामोहकारियाद प्रभुविगॆ, भूमण्डलवन्नु अळॆदुकॊण्ड चित्ताकर्षकनिगॆ \(मनोहारिगॆ\), नीलि मत्तु कप्पु मिश्रवर्णद मेघवन्नु होलुववनिगॆ, कॆन्दावरॆयन्तॆ कण्णुळ्ळवनिगॆ कृशगॊण्डद्दु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रम्यारुणाम्भोज-दृशे मधु-च्युत्-
 पुष्पालका मे वलयान्य् अहासीत् ॥ १ ॥
@@ -103,13 +102,13 @@ The Nāyakī withers down, as she gets absorbed in the Lord’s features, His at
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 इयम्, श्रीवामन-प्रादुर्भावे गुण-चेष्टितेष्व् अवरुद्धा वलयेन [[होना|हीना]] जातेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 व्यामोहवते - विद्युन्मध्यानां मुग्धयोषिति-त्वं मम नापेक्षित इत्युक्ते त्वं ममा- पेक्षितेति व्याकुलीभवतः स्वस्य स्थिति प्रदर्श्य किलेमामेवं व्याकुलामकरोत् । सर्वेश्वर इत्युत्कर्ष प्रकाशयन् स्थितश्चेदेवं न क्लिश्येद्भोः ! । भूमिं मितवते नायकाय- अस्नेहिनामपि परित्यागाभावप्रयोजको व्यामोहः । 'नाशितवानसि त्वच्चरणेने' (स॰ ६.२२) ति- इमामपि स्वचरणयोरधः कृतवान् किल । तद्वयापारेण लिखितवतीयमेकैव किल; 'त्रिपद भूमिं गृहीत्वा मितवतो राज्ञश्वरित्रस्यैव व्यामुग्धा वैवर्ण्य प्राप्ते 'ति वदति । स याचित्वा भूमि प्राप्तः, इयं प्रीता वैवर्ण्य प्राप्ता । प्रीत्या प्राप्तं सुवर्णं भवेत् । नाय- काय - भोक्त्रे | नीलश्यामल वर्णमेघन्यायाय- स्निग्धश्यामलमेघस्वभावाय । न्यायः- समः । प्रयोजननिरपेक्षप्रदानम्, दानाभावे शरीरे पाण्डुरता च । [[व्यामोहाभा- वेऽपि|व्यामोहाभावे ऽपि]] त्यक्तुमशक्यविग्रहवत्त्वम्, औदार्य च । नीलश्यामल वर्णमेघन्यायाय--महा- बलि यथा विग्रहं प्रदर्थ्यापाहरत् तथेमामपि विग्रहं प्रदर्थ्यापाहरत् । इमामुन्मादं प्राप- यितुं धृतमञ्जनम् । अञ्जनस्वभावविग्रहः किल । सुन्दररक्ततामरसनयनाय- दर्शनीये, वात्सल्येन रक्तं, विकासादिविशिष्टे श्रीनयने यस्य । 'तामरस विशालनयन- वीक्षण विशालवागुरायां पातयिते' (स॰ ६.२.६) ति नेत्रेण हि स्वाधीनं कृतवान् । प्रतिविशेषणम्,
 
@@ -118,7 +117,7 @@ The Nāyakī withers down, as she gets absorbed in the Lord’s features, His at
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रथम गाथा में यह कुमारी, वामन भगवान के अवतार काल में प्रदर्शित उन के दिव्यगुण और चेष्टाओं का ध्यान करती हुई दुर्बलतावश, कंकण से बिहीन हो गई है; यह विषय, मातृवाणी से कहा जा रहा है ।
 
@@ -177,5 +176,89 @@ The Nāyakī withers down, as she gets absorbed in the Lord’s features, His at
 प्र। मालु, अश्रित व्यामोहवुळ्ळ स्वामिगॆ, वैयम् अळन्न- भूमियन्नु आळॆद, मणाळु - (कनैयाद तनगॆ पतियाद) वरनिगॆ, नीलक्करुनि – स्निग्धश्यामवर्णवुळ्ळ, मेक नियाय- मेघक्कॆ समानन्यायवुळ्ळ स्वामिगॆ, कोल – दर्शनीयवाद, शॆन्हा मरै- कॆन्दावरॆयन्तॆ इरुव, कण्णु - कण्णुगळुळ्ळ स्वामिगॆ, ऎण्णॆ-नन्न, कॊब्बु-मधु सृष्टियाद, आलर्-पुष्पगळुळ्ळ एलक्कुलि, एलक्किय०तॆ श्रमहरगन्धवुळ्ळ केशपाशदिन्द कूडिद मगळु, इन्नद अर्पिसिदुदु शब्-कै बळॆयु (तप्पु ऎन्दु कै बळॆगॆ हॆसरु,
 
 ता॥ आश्रितव्यामोहवुळ्ळ त्रिविक्रमावतार मूर्तियागियू, तनगॆ प्रिय तम्मनाद वरनागि, नीलमेघ श्यामनागियू, पुण्डरी काक्षनागियू इरुव स्वामिगॆ सुगःकेशियाद ई नन्न मगळु तन्न कैबळॆयन्नु अर्पिसि इदाळॆ. (अवनिगोस्कर तन्न बळॆयन्नु सोतु बिट्ट दाळॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki‘s mother says “parAnguSa nAyaki lost her bangles being captivated by the qualities of emperumAn who mercifully measured the earth”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram parAnguSa nAyaki‘s mother says “My daughter who is having an unlimitedly enjoyable form for emperumAn who performed actions out of love \[towards his devotees\], has lost her bangles”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAlukku – one who is identified by his love for his devotees
+
+(due to such love)  
+vaiyam – earth  
+aLandha – measured and owned (to avoid anyone claiming ownership)  
+maNALaRku – being her enjoyer due to manifesting such activities
+
+(due to the bliss of such enjoyment)  
+neela – glossy  
+karu – blackish  
+niRam – having complexion  
+mEganiyAyaRku – one who has a form which is similar to cloud
+
+(manifesting such love)  
+kOlam – attractive form  
+sem – reddish  
+thAmarai – lotus like  
+kaNNaRku – one who is having eyes  
+en – my  
+kongu – having honey  
+alar – having flower  
+Elam – refreshingly fragrant like cardamom  
+kuzhali – having lock \[of hair\]  
+izhandhadhu – lost  
+sangu – bangle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who is having lock \[of hair\] with honey laden flower which is refreshingly fragrant like cardamom, lost her bangle for the one who is identified by his love for his devotees, who is her enjoyer due to manifesting activities such as measuring and owning the earth, who has a glossy blackish coloured form which is similar to cloud and who is having attractive, reddish lotus-like eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAlukku* – In thiruvAimozhi 6.2 “*minnidai madavAr*“, AzhwAr said he does not need emperumAn, and emperumAn in turn said he needs him, and AzhwAr remained bewildered and he tormented her further by manifesting this \[beautiful vAmana\] form. If he manifested his supremacy, she would not be so perturbed! (For the one who is having love).
+- *vaiyam aLandha maNALaRku* – His love is such that, he would not even give up on those who are unfavourable towards him. As said in thiruvAimozhi 6.2.9 “*azhiththAy un thiruvadiyAl*“, he placed her beneath his divine feet and accepted her. She is the only one who became fully surrendered for such act; she says as in periya thirumozhi 9.4.2 “*mUvadi maN koNdaLandha mannan saridhaikkE mAlAgip pon payandhEn*” (My complexion changed after becoming attached to the king who accepted three feet of land and measured the earth); he begged for alms and got the earth, and she acquired golden complexion having become pleased with his act. Whatever is the result of joy, will be like gold.
+- *maNALan* – Enjoyer.
+- *neelak karu niRa mEganiyAyaRku* – One who is like cloud which is laden and dark. niyAmam – similarity. Providing without any expectation and when not satisfied with what was given, becoming pale. Even if he has no love, he cannot be given up due to his beautiful form and magnanimity.
+- *neelak karu niRa mEganiyAyaRku* – Just as he manifested his beautiful form and grabbed the earth from mahAbali, he captured her by manifesting his beautiful form. This is black-pigment with which he decorated his body to drive her crazy. It is said in thiruviruththam 94 “*maippadi mEni*” (dark coloured form).
+- *kOlach chem thAmaraik kaNNaRku* – For the who has divine eyes which are attractive, reddish due to motherly forbearance, expansive etc. He captured her by showing his eyes as said in thiruvAimozhi 6.2.9 “*thAmaraith thadangaNgaLin agavalaip paduppAn*” (he caught us in the net of his expansive lotus like eyes). Since “*kku*” (for) is present in every quality, her being captivated in individual aspects is explained.
+- *mAl* … – She is counting the \[love\] arrows which were shot at her daughter. Like “this is punch”, “this is a cut”, “this is an arrow” etc.
+- *en kongu alar Elak kuzhali* – My daughter who is having flower which has flowing honey and beautiful fragrance. kongu – honey. alar – flower. Elam – fragrance. emperumAn who becomes deeply immersed being captivated in her lock is now finishing her! Like many soldiers surrounded the lonely abhimanyu and killed him!
+- *izhandhadhu sangE* – She lost what he would lose on seeing her beautiful lock.
+</details>
 </details>
 </details>

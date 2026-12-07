@@ -1,7 +1,6 @@
 +++
 title = "१० अर्पुदन्नारायणन् अरिवामनन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२७ - १०</summary>
 
 अर्पुदन्नारायणन् अरिवामनन्  
@@ -14,7 +13,7 @@ title = "१० अर्पुदन्नारायणन् अरिवा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अद्भुतो नारायणो [[हरिर्वामिनः|हरिर् वामनः]] तिष्ठत्य् आदृत्यासीदति मन्-मनस्य् एव । समीचीन-कीर्तिवेदिनां चतुर्वेद-स्थिर-घोषवति, कल्पकोद्याने तिरुक्कडित्ताने ॥ १० ॥
 </details>
@@ -32,7 +31,7 @@ where good and renowned Vediyars loudly recite the Vedas.
 “अद्भुतवाद गुणगळन्नु उळ्लवनू, लीलॆगळन्नु माडुववनू, तन्नन्नु आश्रयिसिदवरन्नु कैबिडदे कापाडुव वात्सल्यमॊदलाद गुणगळुळ्ळवनू, अवर अनुभवगळिगॆ व्यतिरिक्तवागि विरोधि गळागिरुववरन्नु नाशमाडुववनू, तन्नस्वभाववन्नु बिट्टादरू आश्रितर कार्यगळन्नु माडुव वनू आद नन्नस्वामियु, अवनन्नुळिदु बेराव उपायवन्नू प्रयोजनवन्नू बयसदवरु ऎम्ब कीर्तियुळ्ळवरू, नाल्कुवेदगळन्नू अरितवरूआद वैदिकर नाल्कुवेदगळू घोषवू यावागलू मॊळगुवस्थळवू कल्पवृक्षगळिरुव तोटगळिन्द सुत्तुवरियल्पट्टद्दु आद तिरुक्कडि त्तानं दिव्यदेशदल्लि नॆलॆसिद्दानॆ. आदरू अदकिन्तहॆच्चिन प्रीतियिन्द नॆलॆसिरुमदु नन्न मनस्सिनल्ले”
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आश्चर्य-नारायण-वामनाख्य-
 हरेस् स्थितिस् सादरम् अस्मद्-अन्तः ।
@@ -85,13 +84,13 @@ Chanting the Vedas four, for ever and aloud.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 मत्-प्राप्ति-पर्यन्तं तिरुक्कडित्ताने ऽतिष्ठत् मम प्राप्तेर् अनन्तरं तिष्ठत्य् आसीदति [[मद्धृदय|मद्धृदये]] इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 दित्याह ।
 
@@ -100,7 +99,7 @@ Chanting the Vedas four, for ever and aloud.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान् मेरी प्राप्ति तक तिरुक्कडित्तान में खड़े रहे, किन्तु मेरी प्राप्ति के बाद वे, मेरे हृदय में विराजमान हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -158,5 +157,78 @@ Chanting the Vedas four, for ever and aloud.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In order to gain access to the Āḻvār, the Lord came down to Tirukkaṭittāṉam and stood there. Once He got on to His destination, the Āḻvār’s heart-centre, He would stay there only all the time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “Until he attained me, he mercifully remained in thirukkadiththAnam; once he united with me, he is standing and sitting in my heart”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRpudhan – being with (enjoyable) amazing activities  
+nArAyaNan – having the relationship (matching that)  
+ari – being the one who eliminates the hurdles to experience him  
+vAmanan – one who comes as a seeker and gives enjoyment  
+mEvi – fitting well  
+iruppadhu – residing  
+en – my  
+nenjagam – in heart;  
+niRpadhu – (coming as a part of that and) standing  
+nal pugazh – having the greatness of being ananya prayOjana (not seeking any other benefits)  
+vEdhiyar – vaidhikas (followers of vEdhas)  
+nAl – four  
+maRai – vEdhams  
+ninRu – stand  
+adhir – chanting loudly  
+kaRpagam – filled with kalpaka (celestial wish fulfilling) trees  
+sOlai – having garden  
+thirukkadiththAnam – thirukkadiththAnam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is with (enjoyable) amazing activities, who is having the apt relationship, who is the one who eliminates the hurdles to experience him, and who is the one who comes as a seeker and gives enjoyment, is residing in my heart, fitting well there; he is standing in thirukkadiththAnam which is having garden filled with kalpaka trees and vaidhikas who are having the greatness of being ananya prayOjana and who stand and chant four vEdhams loudly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nArAyaNan* – vathsala (one with motherly forbearance) who will not give up his belongings \[emperumAn is related to everyone, is the support for everyone and is the antharyAmi of everyone – this is indicated by the name nArAyaNa\].
+- *ari* – one who is capable of eliminating the hurdles.
+- *vAmanan* – one who will minimize himself to fulfil all the desires of his devotees.
+- *aRpudhan* – due to these aspects, he is amazing.
+- *nal pugazh …* – First explanation – AzhwAr is standing in thirukkadiththAnam which is having kalpaka tree forest which resounds with the four vEdhams chanted by vaidhikas who are ananya prayOjanas, and further, he is seated in my heart; alternative explanation – emperumAn who is nArAyaNan, ari, vAmanan and aRpudhan who is from thirukkadiththAnam, is standing and fittingly residing in my heart.
+</details>
 </details>
 </details>

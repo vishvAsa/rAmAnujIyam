@@ -1,7 +1,6 @@
 +++
 title = "०६ कण्डेकळिक्किन्रदु इङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५५ - ०६</summary>
 
 कण्डेकळिक्किन्रदु इङ्गु ऎन्रुगॊल्कण्गळ्  
@@ -14,7 +13,7 @@ title = "०६ कण्डेकळिक्किन्रदु इङ्ग
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वैव हृष्टे भविष्यतो ऽत्र कदा वा नयने,  
 भक्त एव तव भूत्वा निवृत्तो ऽहम् अवद्यं विना ।  
@@ -35,7 +34,7 @@ surrounded with blooming groves where the bees sing.
 तिरुनावाय् ऎम्बपुण्यक्षेत्रदल्लि सुत्तलू तोटगळिवॆयष्टे. ई हूदोटगळु हूमग ळिन्द भरितवागि सुन्दरवागिवॆ. आ हूमगळल्लिरुव मधुविन आसॆगागि दुम्बिगळु अल्लि यावागलू हूगळमेले कुळितिरुत्तवॆ. झेङ्कार माडुत्तिरुत्तवॆ. इन्था तिरुनावाय् नगरवन्नु निन्न वास स्थानवागि माडिकॊण्डवनूआद, गोपालकरिगॆ स्वामियादवने\! वञ्चनॆयिल्लदे निनगॆ नित्य कैङ्कर्यवन्नु माडुव दासनागिबिट्टॆनु. नन्नकण्णुगळु निन्नन्नु निरन्तरवागि नोडि सन्तोषपडु मदु ऎन्दिगो\!.” ऎन्दु आसॆपडुत्तारॆ, आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भृङ्गाढ्य-पुष्पाग-वृतां तु नौकां
 वशे विधाय स्थित ! मद्-व्रजेश ! ।
@@ -83,20 +82,20 @@ On Your Form exquisite, here, in this holy land?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 ग्रामं विना ग्रामे तिष्ठन्तं त्वां दृष्ट्वा हृष्टो भविष्यामि कदा ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वैव हृष्टे भविष्यतो ऽत्र कदा वा नयने - अहं [[यत्किचिद्|यत्किञ्चिद्]] कुर्याम्; नयनयोः क्षुन्-निवृत्तिः कदा ? एकस्मिन् दिवसे दर्शनं निश्चितं चेत्, अस्य निर्बन्धस्य फलं किम् ? इति चेत्, भक्त एवेत्य् आदि - अन्य-परतां विना तव चरणयोर् अतिचपलो ऽभवम् । अर्ध-क्षणम् अलाभासहं किल मम चापल्यम् । अवद्यं नाम - मनसो हेय-विषय-स्पर्शः । भ्रमरैत्य् आदि - परिमल-वद् भ्रमरा अपि लीनास् तत्र तिष्ठन्ति तथा पुष्पितैर् उद्यानैर् युक्तो देशः । "न च पुनरावर्तते" (छां॰ ८.१५.१) इत्य् उक्त-प्रकारेण [[प्रष्टानां|प्रविष्टानां]] निवृत्तिर् यथा [[न स्यातथा|न स्यात् तथा]] निरतिशय-भोग्यो देशः । स्वीकृत्यैव नित्यं वसन् - "अस्माकम् अस्मासु प्रीतिमतां च यथेच्छं विनियोगं कृत्वा [[अनुभावं|अनुभवं]] कर्तुं योग्यो देशः" इति [[श्रीमनस्यादरं|श्री-मनस्य् आदरं]] कृत्वा वर्तते तत्र देशे । अस्मद्-गोप-नायक - कृष्णरूपेणावतीर्य यथा गोपानां सुलभो जातः, तथा तिरुनावाय्य् आगत्य मम सुलभो जातः ॥ ६ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — ग्राम (परमपद) को छोड़कर ग्राम में रहने वाले आपका दर्शन कर कब मैं प्रसन्न हो जाऊँगा ? यह भावना, इस गाथा से व्यक्त की जा रही है ।
 
@@ -155,5 +154,77 @@ On Your Form exquisite, here, in this holy land?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Let the hunger of my eyes be appeased even if mine is not”, says the Āḻvār, who longs for the Lord’s presence, with such great intensity. The Āḻvār is the blemishless vassal of the Lord, catering solely to His delight, without the slightest tinge of selfishness and he is thus a legitimate aspirant, the worthy recipient of the bliss in question.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says to emperumAn in thirunAvAy “When will my eyes see you and become blissful?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu Ar – filled with beetles  
+malarch chOlaigaL – gardens with flowers  
+sUzh – surrounded  
+thirunAvAy – thirunAvAy  
+koNdu – having (in his divine heart, as residence)  
+uRaiginRa – one who is eternally residing  
+em kOvalr kOvE – Oh krishNa who manifested your simplicity to cowherd boys and me, and became our lord!  
+thurisu inRi – without deception  
+unakkE – for you only  
+thoNdE ozhindhEn – became desirous;  
+kaNgaL – my eyes  
+ingu – here  
+kaNdE kazhikkinRadhu – eternally enjoying by seeing  
+enRukol – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who manifested your simplicity to cowherd boys and me, and became our lord, who are having in your divine heart and eternally residing in thirunAvAy which is surrounded with gardens with flowers filled with beetles! I became desirous for you only, without deception; when will my eyes eternally enjoy by seeing you here?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdE kaLikkinRadhu ingu enRukol kaNgaL* – Let me do whatever I can; when will the fatigue of my eyes end?
+
+When asked “Certainly AzhwAr will see him one day; now, what is the reason to force him?” AzhwAr says,
+
+- *thoNdE unakkAy ozhindhEn …* – Without any diversion, I have become fully desirous on your divine feet. My desire is so much that I cannot lose this even for a fraction of a moment. thurisu – contact with undesirable aspects for the mind.
+- *vaNdu …* – Just as the buds/fragrance, even the beetles are present in the flowers. The town which is having such gardens with beetle-filled flowers. Greatly enjoyable town which would not let those who entered it, leave it, as said in chAndhOgya upanishath 8.15 “*na cha punarAvarthathE*” (there is no return).
+- *koNdE uRaiginRa* – The town which is celebrated in his divine heart thinking “This is the apt abode where my devotees and I can interact as desired” and where he is residing.
+- *em kOvalar kOvE* – Just as you incarnated as krishNa and became easily approachable for the cowherd clan, you arrived in thirunAvAy and became easily approachable for me!
+</details>
 </details>
 </details>

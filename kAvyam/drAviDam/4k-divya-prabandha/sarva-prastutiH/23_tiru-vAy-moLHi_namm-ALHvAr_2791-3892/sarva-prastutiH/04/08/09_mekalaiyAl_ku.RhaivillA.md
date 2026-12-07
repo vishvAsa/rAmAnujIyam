@@ -1,7 +1,6 @@
 +++
 title = "०९ मेकलैयाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०८ - ०९</summary>
 
 मेगलैयाल् कुऱैविल्ला  
@@ -18,7 +17,7 @@ title = "०९ मेकलैयाल् कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मेखलयान्यूनायाः सुकुमाराया विशाल-जघनायाः, भोग-स्त्रियः कीर्तिमतः पितुर् वीरस्य बाणस्य भुजांश् छित्त्वा । नागोपरि निद्राणेनेव लोकस्य सर्वस्य क्षेम-स्थित्यर्थम्, योगं प्राप्तेनानादृतेन शरीरेण न्यूना न भवामः । ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ My body is useless if he has no desire to embrace it:”
 प्रेमद विद्यॆयल्लि पूर्णप्रवीणतॆयुळ्ळ अत्यन्त सुकुमारवाद नितम्बप्रदेशवन्नुळ्ळ, भोगक्कॆ योग्यवादवळ कीर्तिवन्तनाद तन्दॆयाद बलिष्ठनाद बाणासुरन भुजगळन्नु तुण्डरिसि, आदिशेषन मेलॆ निद्रिसुववनन्तॆ, ऎल्ला लोकगळू चॆन्नागि क्रमबद्धवागिरलॆन्दु उपायगळन्नु चिन्तिसुववनन्नु आशिसद देहदिन्द कॊरतॆ इल्लदवरागिद्देवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मेखला-च्युति-मुक्त-[[मोर्|??]]-जघनातनोः स्व-तनू-भुवो
 भोग-योषित उद्गुणोल्बण-तात-बाण-भुज-च्छिदः ।
@@ -130,7 +129,7 @@ And ravishing beauty, with plenty of garments nice.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 आश्रित-विरोधिं बाणासुरं विनाश्य, सर्वेषाम् उज्जीवन-मार्गं विचारयता अनाहतेन देहेन [[कि|किं]] कार्यम् इत्य् आह । [^8_9_1_comm][^8_9_7_comm]
 
@@ -139,14 +138,14 @@ And ravishing beauty, with plenty of garments nice.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[मेखलयाऽन्यूनायाः|मेखलयान्यूनायाः]] - "उषाया अम्बर-परिधानम् अति-सुन्दरम् इवेति" वङ्गिष्पुरत्तु-नम्बि । सुकुमारायाः - मृदु-स्वभावायाः । विश्लेषं प्राप्यैकाकिनी न स्थातुं शक्नोति । विशाल-जघनायाः - विशालं जघनं नितम्ब-प्रदेशो यस्याः । भोगस्त्रियः - भोगयोग्यायाः स्त्रियः । कीर्तिमतः पितुः - उषायाः पितेति व्यवहार-प्रयुक्त-कीर्तिमत इत्यर्थः, शौर्य-वीर्यादि-प्रयुक्त-प्रथावत इति वा । वीरस्य बाणस्य - बलवतो बाणासुरस्य । [[कस्या- चिद्देवतायाः|कस्याश्चिद् देवतायाः]] सन्निधौ सत्त्वे सत्त्वम् उद्रिक्तं भवेत्, सर्वेषां तदानीम् अपि [[युद्धकण्डूत्यभिवृद्धया|युद्ध-कण्डूत्य्-अभिवृद्ध्या]] "मम प्रतिपक्षी कश्चन प्रदर्शनीयः" इति प्रार्थनाया निदानं महाबलम् । तस्य भुजांश् छित्त्वा - "अयम् अतीव हस्ताधिकः" इति करं न्यवर्तयत । मस्तक-च्छेदनानुगुणापराध-[[सवेsपि|सत्त्वे ऽपि]], "उषा पितृहीना मा भूत्" इति प्राणं विहाय [[न्यवर्तयता|न्यवर्तयत]] । नागोपरीत्यादि - बाण-भुज-वन-च्छेदनानन्तरं हि भोगे स्थिरता जाता । "निद्राणेनेवेति" किम् उच्यते ? तथा न भवति किम् ? लोकस्य सर्वस्य क्षेम-स्थित्यर्थं योगं प्राप्तेन "पुनरपि बाण-सदृशाः प्रतिपक्षिणो भविष्यन्ति चेत् तेषाम् [[तेषामषि|अपि]] निरासेन, लौकिका अस्मान् एवाश्रित्य यथा तीर-तरुं प्राप्नुयुस् तथा-विध उपायः कः" इतीदम् एव चिन्तयद् योगनिद्रां करोति । अनादृतेन – एवं सर्वेषु क्रियमाणं स्नेहं स मयि न करोति, एवं सति, अहं मद्देहम् आलिङ्ग्य तिष्ठेयं किम् ? तदर्थं स्वीकृतो देहो ऽस्याः । तदर्थम् एव किल अयम् अत्रादरम् अकरोत् । सो ऽपि स्वशरीरम् "भक्तानाम्" इति तिष्ठति, तथैव शेष्य्-अर्थं स्वीकृतम् इदं शरीरम् ॥ ९ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आश्रितों के विरोधी बाणासुर का विनाश करके सबके उद्धार का उपाय सोचने वाले प्रभु के द्वारा उपेक्षित इस शरीर से क्या लाभ है ? यह भाव प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -204,5 +203,89 @@ And ravishing beauty, with plenty of garments nice.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If Bāṇāsura’s life was spared by the Lord, it was only out of consideration for Uṣā, that she shall not be orphaned. The Nāyakī naturally feels that the Lord does not extend a similar care in her case and if her body holds out no charm for Him, it hardly deserves to be relished by her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In ninth pAsuram, parAnkuSa nAyaki says “There is no use of my body which is not liked by emperumAn who is meditating upon the ways to uplift all beings as he eliminated the many shoulders of the enemy of his devotees, bANAsura, and reclined on thiruvananthAzhwAn (AdhiSEshan)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki says “What is the use of my body which is not liked by krishNa who eliminated the hands of bANAsura who is an enemy of his devotees?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnkuSa nAyaki says “What is the use of my body which is not liked by krishNa who eliminated the hands of bANAsura who is an enemy of his devotees, and who contemplates the means to uplift everyone?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEgalaiyAl – her beautiful clothes  
+kuRaivu illA – perfect  
+melivu uRRa – having shrinkages (due to the union with anirudhdha)  
+agal algul – having wide distinguished waist region  
+bOgam magaL – for ushA who is having enjoyable femininity  
+thandhai – father  
+pugazh – having fame  
+viRal – without any shortcoming in valour, bravery etc  
+vANan – bANAsura’s  
+buyam – shoulders (which have the itch to fight)  
+thuNiththu – severed
+
+(after fulfilling the purpose of his avathAram)  
+nAgamisai – reclining on the ancient serpent bed  
+thuyilvAnpOl – pretending to sleep  
+ulagellAm – all worlds  
+nangu odunga – to give shelter in the goodness (of attaining him)  
+yOgu aNivAn – one who contemplates the means  
+kavarAdha – not liked  
+udambinAl – body  
+kuRaivilam – what is the use?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kaNNan emperumAn severed the shoulders of bANAsura who has no shortcoming in his valour, bravery etc and is having the fame of being the father of ushA who is having enjoyable femininity, who is having wide distinguished waist region and is having shrinkages in her perfectly beautiful clothes; \[such emperumAn, after fulfilling the purpose of his avathAram\] reclined on the ancient serpent bed, pretending to sleep and contemplates the means to give shelter in the goodness (of attaining him) for all worlds; what is use of my body which is not liked by such emperumAn? yOgu – upAyam (means).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEgalaiyAl kuRaivillA* – vangip puraththu nambi \[a disciple of bhagavadh rAmAnuja\] said “ushA’s dress makes her look very beautiful”.
+- *melivuRRa* – Having a tender nature. One cannot bear the loneliness during separation \[from perumAL\]”.
+- *agal algul* – having wide waist.
+- *bOga magaL* – Girl who is qualified to be enjoyed.
+- *pugazhth thandhai* – bANAsura, who is famous to be known as the father of ushA. Or he is famous for his valour, bravery etc.
+- *viRal vANan* – majestic/prideful bANAsura. While one should have his sathva guNam (mode of goodness) prominently visible in the presence of a dhEvathA (emperumAn), even that time, itching to fight, bANAsura is quite prideful that he was seeking for a matching enemy for him – he is such a majestic person.
+- *buyam thuNiththu* – emperumAn eliminated his hands thinking that he has crossed all the boundaries. Even though bANAsuram has committed enough mistakes and deserved to have his head cut off, krishNa did not kill him thinking that “ushA cannot become fatherless”.
+- *nAgam* … – Only after eliminating the very many hands of bANAsura, emperumAn reclined or enjoyed.
+
+Why is it said “*thuyilvAnpOl*” (pretending to be sleeping)? Is he not really sleeping?
+
+- *ulagellAm nangodunga yOgaNaivAn* – After intending to eliminate others like bANAsura who could oppose him, emperumAn will remain in yOga nidhrA (meditation) thinking “What is the means for these worldly people to reach me by being surrendered to me?”.
+- *kavarAdha* – While emperumAn cares for everyone else but me, what will I do with my body? Her body is meant for him. She also likes her own body because it belongs to him. Just as emperumAn himself remains as said in jithanthE sthOthram “*bhakthAnAm*” (my forms etc are for the sake of my devotees), her body is meant for the lord.
+</details>
 </details>
 </details>

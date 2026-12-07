@@ -1,7 +1,6 @@
 +++
 title = "०६ अरुळादनीररुळि अवराविदुवरामुन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२९ - ०६</summary>
 
 अरुळाद नीररुळि यवरावि तुवरामुऩ्  
@@ -37,7 +36,7 @@ that he does not want to give me his grace?”
 दुण्डगॆ सुन्दरवागिरुव दुम्बिये, कृपासागरनाद स्वामियन्नु कण्डाग ई मातन्नु हेळि उपकारमाडु- करुणिसद नीवु कृपॆदोरि अवर \(निन्न भक्तळ\) जीववु बहळ सङ्कटक्कॆ ऒळगागुवुदक्कॆ मुञ्चितवागिये, कृपापूर्णनाद पक्षियन्नु ऒन्दु दिन \(सल\) अवर बीदियल्लि नडॆसुविरि. नावू सह ऎन्थ पापमाडिद्देवो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निष्कारुण्यस् त्वम् उदित-दयस् तन्-मृतेः पूर्वम् अस्या
 वीथ्याम् एकं दिनम् अपि दया-[[वाधि|??]]-वाहं नयेथाः ।
@@ -47,9 +46,10 @@ that he does not want to give me his grace?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-रम्यस्वोचितपत्रझंकृतियुतस्त्वं भृङ्ग ! दृष्ट्वा हरि  
-नाभं भक्तकृपालुचक्रधरमेवेदं वचो मे वद ।  
-निष्कारुण्यगुणोऽसि जातु कृपया तस्यास्तु जीवावधौ तद्वीध्यां गरुडं च ते गमय भो! देवेति, किं मेऽस्त्यघम् ॥
+[[रम्यचितपत्रझङ्कृतियुत|रम्य-स्वोचित-पत्र-झङ्कृति-युतस्]] त्वं भृङ्ग ! [[दृष्टा|दृष्ट्वा]] हरिं  
+नाथं भक्त-कृपाळु-चक्र-धरम् एवेदं वचो मे वद ।  
+[[निष्कारुण्यगुणोळिसि|निष्कारुण्य-गुणो ऽसि]] जातु कृपया तस्यास् तु [[जीवावध|जीवावधौ]]  
+तद्-वीध्यां गरुडं च ते गमय भो ! देवेति, किं [[मे७ घम्|मे ऽस्त्य् अघम्]] ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -167,7 +167,7 @@ A glance at Him. Oh! what is my fault
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:6. The Parāṅkuśa Nāyakī takes care of her essence and existence of life**
 
@@ -291,13 +291,114 @@ In the previous verse, the Nāyakī conveyed the message to the herons that, tho
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति आ-वृत्ताकारवाद, वरि - रेखॆगळुळ्ळ, वण्णॆ-भ्रमरवे, (दुम्बिये!), अरुळ्(आश्रितर विषयदल्लि) कृपॆयॊडनॆ कूडिद, आ चक्रवुळ्ळ (चक्रवन्नु धरिसिरुव), अमान्य-स्वामियाद भगवन्ननन्नु, कण्ण काल्-कण्णाग,-अरुळाद नीर्-इदुवरिगू कृपॆमाडदिरुव नीवु अरुळि - ईग कृपॆमाडि, अवर आवि-अवर जीववु, तुवरार्मु-शुष्क वागि नाशहॊन्दुवुदक्कॆ मुञ्चॆ, अरुळ्ळाणि-कृसमुद्रनाद पुळ्-गरुड नन्नु, अवरॆवीदि- अवर बीदियल्लि ऒरुनाळ्' - ऒन्दुदिनवादरू, कडवीर् - नडॆसबेकु' ऎन्नु-ऎन्दु, इदु शॆल्लि ई मातन्नु हेळि अरुळ - कृपॆमाडु. “यामुम्-नावू, र्ऎपित्तॊ-याव तप्पन्नु माडिदॆवु ?''
+**प्रति** आ-वृत्ताकारवाद, वरि-रेखॆगळुळ्ळ, वण्णॆ-भ्रमरवे, (दुम्बिये !), अरुळ्-(आश्रितर विषयदल्लि) कृपॆयॊडनॆ कूडिद, आ-चक्रवुळ्ळ (चक्रवन्नु धरिसिरुव), अमान्य-स्वामियाद [[भगवन्ननन्नु|भगवन्तन्नु]], कण्ण काल्-कण्णाग, अरुळाद नीर्-इदुवरिगू कृपॆमाडदिरुव नीवु, अरुळि-ईग कृपॆमाडि, अवर आवि-अवर जीववु, तुवरार्मु-शुष्कवागि नाशहॊन्दुवुदक्कॆ मुञ्चॆ, अरुळ्ळाणि-[[कृसमुद्रनाद|कृपा-समुद्रनाद]], पुळ्-गरुडनन्नु, अवरॆवीदि-अवर बीदियल्लि, ऒरुनाळ्-ऒन्दु दिनवादरू, कडवीर्-नडॆसबेकु ऎन्नु-ऎन्दु, इदु शॆल्लि-ई मातन्नु हेळि, अरुळ-कृपॆमाडु. "यामुम्-नावू, र्ऎपित्तॊ-याव तप्पन्नु माडिदॆवु ?"
 
-ता॥ ओ! रम्यवाद रेखॆगळुळ्ळ भ्रमरवे ! आश्रितरक्षणक्कागि चक्र धारियागिरुव सर्वेश्वरनन्नु कण्डु ननगोस्कर ई मातन्नु हेळु- “इदुवरिगू अवळ विषयदल्लि कृपॆमाडदॆ इरुव नीवु ईगलादरू कृपॆमाडि, अवळ प्राणवु इरुवागले अवळ बीदियल्लि ऒन्दु दिन गरुडारूढरागि सञ्चरिसि अवळिगॆ दर्शनवन्नादरू कॊडबेकु' इष्टु मट्टिगॆ माडलु आ भगवन्ननिगॆ इष्टविल्लद पक्षदल्लि सर्वरक्षण दीक्षित नाद अवनल्लि नावु मात्र एनु तप्पु माडिदॆवु ? ” ऎन्दु केळु (ऎन्दु तात्पय्य.)
+**ता॥** ओ ! रम्यवाद रेखॆगळुळ्ळ भ्रमरवे ! आश्रित-रक्षणक्कागि चक्र-धारियागिरुव सर्वेश्वरनन्नु कण्डु ननगोस्कर ई मातन्नु हेळु—"इदुवरिगू अवळ विषयदल्लि कृपॆमाडदॆ इरुव नीवु ईगलादरू कृपॆमाडि, अवळ प्राणवु इरुवागले अवळ बीदियल्लि ऒन्दु दिन गरुडारूढरागि सञ्चरिसि अवळिगॆ दर्शनवन्नादरू कॊडबेकु. इष्टु मट्टिगॆ माडलु आ [[भगवन्ननिगॆ|भगवन्तनिगॆ]] इष्टविल्लद पक्षदल्लि सर्व-रक्षण-दीक्षितनाद अवनल्लि नावु मात्र एनु तप्पु माडिदॆवु ?" ऎन्दु केळु (ऎन्दु [[तात्पय्य|तात्पर्य]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding stanza, the Lord was advised against imperilling His position as Nārāyaṇa. On second thoughts, the Āḻvār now apprehends the frightful possibility of the Lord staying away from him, choosing the lesser of the two evils, the greater one being contamination by the Āḻvār. Here then is a compromise formula—the Lord, being an ocean of grace, will certainly shed His grace on the Āḻvār also, the sooner the better, that is, ere his life ebbs out; even the simple gesture of His passing through the street where the Āḻvār lives, not often, but just one day, will do. The gracious Garuḍa could certainly oblige the Āḻvār and bring the Lord over here on his shoulders. This was precisely the message conveyed by Sītā to Śrī Rāma through Hanumān. Here is also a painful contrast, Parāṅkuśa Nāyakī, separated from her beloved Lord, undergoing all the pangs of mental torture experienced by Śrī Rāma after the abduction of Sītā. The Āḻvār now ruminates and keeps guessing whether his languishing like this without enduring his lot patiently, would be adjudged as his fault. But then, he would also recollect that Śrī Rāma fared no better when apart from Sīta.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अरुळात नीररुळि अवरावि तुवरामुऩ्  
+अरुळाऴिप् पुट्कटवीर् अवर्वीति ऒरुनाळ् ऎऩ्ऱु  
+
+[[P117]] AruL Azhi ammAn-kadalmallai vimAna vAsudevan-thanks SrI Senthil
+
+[[P118]] अरुळाऴियम्माऩैक् कण्टक्काल् इतुचॊल्लि  
+अरुळ् आऴि वरिवण्टे! यामुम् ऎऩ् पिऴैत्तोमे.  
+
+aruLAda nIr aruLi avar Avi tuvarA mun aruL Azhip puT-kaDavIr vIdi oru nAL enRu aruL Azhi ammAnaik kaNDakkAl idu Solli aruL Azhi vari vaNDE! yAmum en pizhaittOmE.
+
+Azhi vari vaNDE! AruL Azhi ammAnaik kaNDakkAl aruLAda nIr avar Avi tuvarA mun aruLi, aruL Azhi puL avar vIdi oru nAL kaDavIr enRu idu Solli aruL; yAmum en pizhaittOm? - Oh bee who is merrily circling around! If you happen to see that emperumAn with the divine cakra that is merciful in protecting His devotees, please favor me by informing Him that before the life of His PirATTi whom He has ignored by not blessing her through union with Him leaves her body, He should pass by her street at least once in His vehicle in the form of the merciful garuDan. (If He does not accede to this request even), I wonder what sin I have committed to be treated this way.
+
+svAmi DeSikan summarizes the essence of this pASuram as "kAruNya Aptatva yogAt" - "He who is a relative and a friend to everyone out of His sheer mercy" - aruL Azhi ammAn (kRpA samudra sudarSana dharanAna svAmi - The Supreme Lord who bears the sudarSana cakram who is the Ocean of Mercy). SrI UV explains svAmi DeSikan's words - "kAruNya Aptatva yogAt", as "tattva sAkshAtkAramum, upadeSa sAmarthyamum, prANigaLiDam karuNaiyum uLLavan" - He who possesses the knowledge of the Absolute Truth, who can skillfully impart it to others, and who has the utmost Mercy to do it. Notice AzhvAr using the words "aruL Azhi", "aruL puL", etc. - everything about emperumAn is "aruL" - Mercy.
+
+SrI UV gives an alternate pATham also here - kAruNya abdhitva yogAt, and notes that this will be consistent with AzhvAr's description - aruL Azhi ammAn. [[P119]] No additional explanation is provided, and the other commentators do not make a reference to this pATham. 'abdhi' means ocean, and this is also one meaning for the word 'Azhi'. Thus, this alternate pATham could mean "One who is associated with the quality of being an Ocean of Mercy".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+Though emperumAn is ready to forgive the mistakes of everyone and protect them all, if he is not willing to forgive parAngusa nAyagi (who is special unlike anyone else) and mix with her and thereby not wanting to manifest his kAruNyam (compassion) etc., what can we tell him?
+
+**Highlights from nanjIyar‘s introduction**
+
+If emperumAn feels “If I mix with persons who are with offenses my reputation/greatness will be minimized – even if my nArAyaNathvam (being the protector of every one) becomes questionable, that is fine” – parAngusa nAyagi requests a beetle (bumble bee) to go “I will suggest an idea that will not cause any damage to his reputation – you ask him to do like that” .
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAngusa nAyagi tells a beautiful, radiant beetle (bumble bee) “Give a message to sarvEsvaran who has beautiful chakram in his hand”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously, parAngusa nAyagi said “Even if you don’t want to eliminate our sufferings in separation, at least ensure that your nArAyaNathvam is not challenged”. For that, emperumAn replied “Even if my nArAyaNathvam is challenged, I do not want to be accused of mixing with unqualified persons”. Understanding this, parAngusa nAyagi requests a beetle “There is a way where he does not get accused of mixing with unqualified persons yet ensuring we sustain ourselves; he can take a stroll for a sport or to protect an elephant (gajEndhran) etc; at such times, if he passes through our streets, that will not hurt his reputation. We would also sustain ourselves by seeing him through the window. Since this is possible, ask him to do that”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – circle shaped  
+vari vaNdE – Oh beetle that has stripes in your body!  
+aruL – Having mercy more than emperumAn himself  
+Azhi – having chakkaraththAzhwAr (sudharSana chakram)  
+ammAnai – that master  
+kaNdakkAl – on seeing  
+aruLAdha nIr – You who have vowed not to show your mercy on parAngusa nAyagi since she has committed many sins/mistakes  
+aruLi – breaking such sankalpam and showing compassion once  
+avar – her  
+Avi – AthmA  (soul)  
+thuvarAmun – Before her existence dries up  
+aruLAzhi – ocean of mercy  
+puL – periya thiruvadi (garudAzhwAr)  
+avar vIdhi – In the street where she resides  
+oru nAL – at least one day  
+kadavIr enRu – take a stroll like you did to protect gajEndhrAzhwAn  
+idhu solli aruL – please tell him this  
+yAmum – (If you don’t come) we,  
+en pizhaiththOm – what mistake was committed?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh circle shaped beetle who has stripes on your body! When you go and see the master who has sudharSana chakram (who is even more merciful than emperumAn himself) in his hand, please tell him “Oh you who have vowed not to show your compassion on parAngusa nAyagi since she has committed many sins/mistakes! You break your vow and show your compassion once by taking a stroll on the street where she lives on garudAzhwAr (who is an ocean of mercy) at least one day – before she loses her existence”. If he refuses to do so, she would wonder “What mistake did we commit that he does not even pass by our street?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+-  *aruLAdha nIr* – Just like you once vowed as srI rAma in srI rAmAyaNam sundhara kANdam 29.10 “*…Ethath vratham mama*” (this is my vow to protect those who surrender unto me), now you have vowed to not shower your mercy upon me. We (nampiLLai) cannot understand the current state of AzhwAr, who once said “*mayarvaRa madhinalam aruLinan*” (he blessed me with unblemished knowledge), who is now saying “*aruLAdha nIr*” (you who are not blessing me). Here, parAngusa nAyagi is giving a name/title “*aruLAdha nIr*“.
+- *aruLi* – blessing me – Compassion is your intrinsic nature. parAngusa nAyagi’s state is so pitiable that even the most unkind person would feel compassion for her. So, why are you not blessing her?
+- *avarAvi thuvarAmun* – Bless parAngusa nAyagi before she loses her existence. Just like sIthA pirAtti requested hanumAn to inform srI rAma about her state in srI rAmAyaNam sundhara kANdam 39.10 “*jIvanthIm mAm yathA rAmassambAvayathi kIrthimAn…*” (by conveying the message using the appropriate words to the illustrious srI rAma, so that he can console me while I am surviving, you become virtuous through speech), here parAngusa nAyagi is requesting the beetle and the beetle is informing the message to emperumAn.
+- *aruLAzhip puL* – garudAzhwAr who is an ocean of mercy; earlier, when garuda carried emperumAn away from her, she said “*vem chiRaip puL*” (garuda with cruel wings); now that garuda will bring emperumAn to him, she says “*aruLAzhip puL*“.
+- *kadavIr* – “*kadaththal*” in thamizh is used to indicate driving a vehicle etc (which is achEthanam – without knowledge) with the effort of the driver. But here, though garuda is chEthanam (knowledgable), he may sometimes be a little bit lethargic/slow (desiring to enjoy emperumAn who has a tender body being seated on him) and emperumAn desiring to help his devotees quickly, drives garuda by poking him etc., to increase garuda’s speed.
+- *avar vIdhi* – Where should he take a stroll on garuda? In the street where parAnkusa nAyaki lives. Would it not be suspicious if a person regularly strolls in a street where a girl lives?
+- *orunAL* – To help us sustain ourselves, he Just needs to visit for one day.
+- *aruLAzhi ammAnai* – Multiple explanations given by nampiLLai.
+  - Our master who is ocean of mercy as stated in periyAzhwAr thirumozhi 4.9.2 “*thAmaraiyALAgilum sidhaguraikkumEl ennadiyAr adhu seyyAr*” (Even if srI mahAlakshmi herself finds fault in his devotees, he would say “My devotees would not do anything wrong”). His mercy is even greater than the mercy of periya thiruvadi (garudAzhwAr).
+  - Considering “*aruL*” (compassion) as adjective for “*Azhi*” (sudharSana chakram) – our master who has the most merciful sudharsana chakram in his hands. He is already glorified by nammAzhwAr in thiruviruththam 33 “*aruLAr thiruchchakkaram*” (sudharSana chakram who has abundance of mercy). emperumAn himself borrows his mercy from sudharSana chakram. Even if emperumAn refuses to show mercy, his sudharSana chakram will show mercy towards the devotees.
+- *idhu solli aruL* – you tell him “*aruLAzhip puL kadavIr avar vIdhi orunAL*“
+- *Azhi varivaNdE* – beautiful beetle which eliminates our fatigue on seeing it. It can also be said that though the beetle is small, it is most generous/helpful – willing to fulfil the desire of parAngusa nAyagi. This indicates that both the form and qualities of gataka (AchArya) are to be cherished.
+- *yAmum en pizhaiththOmE* – What mistake did I commit? “*yAmum*” (us also – um in the end indicates “also”) – Just like you let us suffer after separating from us, did we also wait for you to come at your pace? While you are the one who surrendered to an animal (sugrIva) and sent an animal (hanumAn) as messenger – now we have reversed that role (surrendering to crane, beetle etc., and sending them as messengers). Even after this, you not coming here – is it your fault or ours?
+</details>
 </details>
 </details>

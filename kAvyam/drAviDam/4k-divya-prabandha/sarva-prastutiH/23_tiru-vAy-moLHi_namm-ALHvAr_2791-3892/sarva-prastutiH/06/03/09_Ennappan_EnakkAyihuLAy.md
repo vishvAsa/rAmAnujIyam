@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्नप्पन् ऎनक्कायिहुळाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७३ - ०९</summary>
 
 ऎऩ्ऩप्पऩ् ऎऩक्कायिगुळाय्  
@@ -18,7 +17,7 @@ title = "०९ ऎन्नप्पन् ऎनक्कायिहुळा
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मत्-पिताद्-असाधारणो भूत्वा सखी [[भत्वा|भूत्वा]] मां प्रसूता [[भत्वा|भूत्वा]], स्वर्ण-पिता मणि-पिता मुक्ता-पिता मम पिता च भूत्वा । विद्योतमान-स्वर्ण-प्राकार-परिवृतं तिरुविष्णगरम् आश्रितः पिता, स्वसदृश-रहितः पिता दत्तवान् स्व-चरण-च्छायम् ॥ ९ ॥
 </details>
@@ -37,7 +36,7 @@ granted me refuge beneath his feet:
 ननगॆ नन्न तन्दॆयागि, नन्न साकुतायियागि, नन्नन्नु हडॆदवळागि, चिन्नदन्तॆ परिशुद्धनागि, रत्नदन्तॆ हॊळॆयुववनागि, मुत्तिनन्तॆ शोभिसुववनागि, नन्न परमोपकारियू आगि, हॊळॆयुव चिन्नदन्तॆ कोटॆयिन्द सुत्तुवरिदिरुव तिरुविण्णहर क्षेत्रदल्लि नॆलसिरुव स्वामियु, तनगॆ बेरॆ यारू सरिसाटियिल्लद स्वामियागि, तन्न तिरुवडिय रक्षणॆयन्नु ननगॆ दयॆ नीडिद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्-स्वामी मे स भूत्वा मम दयित-सखी मत्-प्रसूश् चोपकर्ता
 मत्-तातः स्वर्ण-तुल्यः सु-मणि-वद् उपकृन् मौक्तिकाभोपकारी ।
@@ -102,13 +101,13 @@ Me, He has under the cool shade of His feet grounded.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 मम शरणम् इत्य् एतावन्-मात्रं न, अन्यत् सर्वं स एवेत्य् आह । मम सर्व-प्रकारेणोपकारको भूत्वा स्वपाद-च्छायं "न भवामि" इति वदति, बलान् मह्यं दत्तवान् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[मस्मिता|मत्-पिता]] मद्-असाधारणः - ममासाधारणः सत्ताहेतुः पिता, क्षामकाले प्रजां विक्रीय भुञ्जानः पितेव न भवति, स्वं विनाश्यापि मां रक्षन् पिता भूत्वा । सखी [[भत्वा|भूत्वा]] - मम वृत्त-कीर्तनार्थं सखी भूत्वा । मां प्रसूता भूत्वा --- वर्धितवती क्रूरा मातेव न भवति, दश-मासान् उदरे निधाय रक्षित्वा उत्पादितवती माता भूत्वा । स्वर्ण-पितेत्य् आदि --- अन्यानि भोग्यानि सन्त्य् उपकारकाणि कानिचिद् वस्तूनि; मम तत्तन्मुखेनापि स्वयं स्थित्वोपकृतवान् । विद्योतमान-स्वर्णेत्य् आदि -- विद्योतमानेन स्वर्ण-प्राकारेण परिवृते तिरुविष्णगरे स्थित उपकारकः । स्वसदृश-रहितः पिता -- केषाञ्चित् कस्यचिद् उपकार-प्रसङ्गे, स्वसदृशा उपकारका यथा न स्युस् तथा महोपकारं कुर्वाणः । अस्य यतिभिर् उक्तः प्रकारः --- "विद्युन्-मध्यानां मुग्ध-योषिति - तस्मिन्न् आगत्यादरं कुर्वाणे, त्वं मम मा भूर् इति मयि पुनः पुनर् बहिष्कुर्वति; त्वं तव हितं जानासि किम्? अहं तवापेक्षितो भोः! इति स्वं मम दत्तवान" इति । दत्तवान् स्व-चरण-च्छायम् --- "त्वद्-व्यतिरिक्त आतप एव ममालम्" इति
 
@@ -117,7 +116,7 @@ Me, He has under the cool shade of His feet grounded.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे लिये उपाय और उपेय सर्वेश्वर ही हैं; यह विषय, इस गाथा से वर्णन किया
 जा रहा है ।
@@ -173,5 +172,90 @@ Me, He has under the cool shade of His feet grounded.
 सप्त शतक.
 
 ता॥ नन्न जनकनागियू, जननियागियू, धात्रियागियू, सुवर्णदन्तॆ रमणीयवागियू, रत्नदन्तॆ तेजोनिधियागियू मुत्तिनन्तॆ शीतळवागियू निर्मलवागियू इरुव मूर्तियुळ्ळ नन्न स्वामियु सुवर्णमय प्राकार परिवृतवाद श्रीदिव्य पुरियल्लि वास माडुत्तिरुव स्वामियु, तनगॆ समानरिल्लद महोपकारकनादॆ स्वामियु, तन्न पादगळ छायॆयन्नु ननगॆ (उजीवनक्कागि) अनुग्रहिसिदनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “While I rejected him, emperumAn forcefully gave the shadow of his divine feet, to remove all my fatigue”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “sarvESvaran who is having contrary entities which are related to him and attractive entities, and who is having no match for his benefactorship, mercifully bestowed the shadow of his divine feet to me”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enakku – being distinguished for me  
+en – the cause for my sustenance  
+appan – father  
+Ay – being  
+iguL – the step mother, who is having the femininity which is opposite to such masculinity  
+Ay – being  
+ennaip peRRavaL Ay – being my distinguished, real mother who is unlike the step mother who just raises the child  
+pon appan – manifesting his attractive nature which resembles gold  
+maNi appan – manifesting his radiant nature resembling a precious gem (which is greater than gold in radiance and great worth)  
+muththu appan – manifesting the coolness resembling a pearl (which is greater than precious gem in the coolness)  
+en appan um – the benefactor for me (in many ways)  
+Ay – being  
+minna – to shine  
+pon – golden  
+madhiL – by fort  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – living  
+appan – being the lord of all
+
+(for such benefactorship towards all)  
+than – for him  
+oppAr il – having no match  
+appan – great benefactor  
+than – his  
+thAL – divine feet’s  
+nizhal – shadow  
+thandhanan – mercifully bestowed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being distinguished for me, being my father who is the cause for my sustenance, being my step mother, who is having the femininity which is opposite to such masculinity, being my distinguished, real mother who is unlike the step mother who just raises the child, manifesting his attractive nature which resembles gold, manifesting his radiant nature resembling a precious gem, manifesting the coolness resembling a pearl, being the benefactor for me, is living in thiruviNNagar which is surrounded by shining golden fort; being the lord of all there, having no match for him, the great benefactor mercifully bestowed me the shadow of his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en appan enakkAy* – Being a distinguished lord for me, and the father who is the cause for my sustenance. That is, unlike a father who would sell his child during famine to survive, emperumAn is a father who would protect me even at the cost of transforming himself and losing his identification.
+- *iguL Ay* – iguLai is a way of addressing a friend. It is indicated as “iguL” here. This implies – being my friend with whom I can have discussions.
+- *ennaip peRRavaL Ay* – Unlike the step mother who will just raise the child, you are being a mother who carries the child for ten months, caring for it and delivering it.
+- *pon appan* … – There are some entities which remain the benefactor, but will lead to other enjoyable aspects \[like gold, gems, pearls\]; emperumAn favoured me so that he himself remains as all such enjoyable aspects.
+- *minnap pon … –* The benefactor who lives in thiruviNNagar which is surrounded by a shining golden fort.
+- *than oppAr il appan* – The great benefactor who has no match when it comes to favouring certain things to others. nanjIyar mercifully gives an explanation to this – when he rigorously pursued me in thiruvAimozhi 6.2 “*minnidai madavAr*“, I pushed him away saying “I don’t want you”; at that time he gave himself saying “Do you know what is good for you? You really need me”.
+- *thandhanan thana thAL nizhalE* – I tried to move away from him saying “I will be alright even with the heat of sunshine, staying away from you”, as said in “*azhiththAy un thiruvadiyAl*” (destroyed with your divine feet), he eliminated my ego with your divine feet, and bestowed the shadow of his divine feet to me. As soon as being touched by the divine feet, one would give up the objects which he considered as his.
+</details>
 </details>
 </details>

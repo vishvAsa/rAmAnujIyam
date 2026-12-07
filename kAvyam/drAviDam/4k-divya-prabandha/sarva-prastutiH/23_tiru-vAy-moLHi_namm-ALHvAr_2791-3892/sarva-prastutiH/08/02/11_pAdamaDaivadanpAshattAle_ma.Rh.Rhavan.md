@@ -1,7 +1,6 @@
 +++
 title = "११ पादमडैवदन्पाशत्ताले मऱ्ऱवन्पाशाङ्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८४ - ११</summary>
 
 पादमडैवदन्पाशत्ताले मऱ्ऱवन्पाशाङ्गळ् मुऱ्ऱविट्टु  
@@ -14,7 +13,7 @@ title = "११ पादमडैवदन्पाशत्ताले मऱ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "पाद-प्राप्तौ" पाशेनानी-प्रबल-पाशान् [[कात्स्न्येन|कार्त्स्न्येन]] त्यक्त्वा, दोष-रहित-गुण-कृष्णस्य चरणयोर् उदार-कुरुकापुरी-शठकोपेन प्रणीते । दोष-रहिते ऽन्तादाव् एकस्मिन् सहस्रे एतद् एकं दशकं स्वरेण सहाभ्यस्तवन्तः, [[यावर्तकेन|व्यावर्तकेन]] दोषेण रहितास् तत्रात्र च सर्वत्र पूर्णा भवेयुः स्वयम् एव ॥ ११ ॥
 </details>
@@ -37,7 +36,7 @@ and reach the highest heaven.
 इदु ई हत्तुपाशुरगळ फलश्रुति. स्वामिय पादगळन्नु सेरुमदॊन्दन्ने आसॆयागिट्टु कॊण्डिरुव, हागू इतरविषयगळल्लि किञ्चित्तू आसॆ इल्लदे ऎल्लवन्नू तॊरॆदु केवल प्रसिद्धवाद, सद्गुणगळुळ्ळ श्रीकृष्णन दिव्यपादगळ मेलॆ उदारनाद कुरुकापुरिय श्रीशठगोप मुनियु रचि सिद साविर पद्यगळल्लि ऎणॆयिल्लद ई हत्तु पद्यगळन्नु गानरूपदल्लियू हाडबल्लवरु, इल्लू, ई संसारदल्लू, परलोकदल्लू ऎल्ल सुख सन्तोषगळन्नू श्रेयस्सन्नू हॊन्दुवरु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पादाप्त्यासक्तितो ऽन्योद्बल-विषय-समासक्तिम् उज्झित्य कृत्स्नां
 कृष्णस्याघादि-हीनोत्क्रम-गुण-जलधेः पादयोर् अत्र चैताः ।
@@ -103,13 +102,13 @@ And enjoy the best of all good things, here and abroad.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तो निवृत्ताविद्यादि-सकल-दोषाः, इहलोक-परलोकयोः स्वयम् एव कृतकृत्या भवेयुर् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 पादेत्य्-आदि — श्री-चरणयोः प्राप्तौ विषये विद्यमानेन [[संगेन|सङ्गेन]] [[बहिविद्यमानान्|बहिर्-विद्यमानान्]] [[प्रबल सङ्गान्|प्रबल-सङ्गान्]] [[निश्शेषमत्यजत्|निःशेषम् अत्यजत् ।]] [[इदमत्र दशक्रेऽभिहितम्|इदम् अत्र दशके ऽभिहितम् ।]] [[बहिविद्यमानानां|बहिर्-विद्यमानानां]] [[सङ्गानां|सङ्गानां]] [[निवृत्तेरनन्तरं|निवृत्तेर् अनन्तरं]] [[श्रीचरणयोराणां|श्री-चरण-स्मरणं]] कृतवान् न भवति; 'स्वामि-विषये मनसि लग्ने स्त्रीषां भुजेषु हस्तं त्यक्त्वा' (रा॰ यु॰ १७.१) इत्य् उक्त-प्रकारेण, चरणयोः [[संगेनोपाधिकबाह्यसङ्गानत्यजत्|सङ्गेनोपाधिक-बाह्य-सङ्गानत्यजत् ।]] दोष-रहित-गुण - चरणयोः सङ्गस्य निदानं तस्य कल्याण-गुणाः । गुणानां दोषो नाम - स्व-व्यतिरिक्तेषु बाह्येषु [[चाशा- करणाविरोधिता|चाशा-करणाविरोधिता ।]] कृष्णस्य चरणयोः - एतत्-कल्याण-गुण-विशिष्टस्य कृष्णस्य चरणयोः-विषये उक्तम् इदम् । [[उदारकुरुका पुरीशठकोपेन|उदार-कुरुकापुरी-शठकोपेन]] प्रणीते - परमोदारेण सूरिणा प्रणीते । दोष-रहिते ऽन्तादौ -- प्रबन्धस्य दोषः - कथान्तर-प्रस्तावः । [[रामवृतान्तकथने|राम-वृत्तान्त-कथने]] प्रवृत्तस्य, [[सुब्रह्म- ण्योत्पत्तिः|सुब्रह्मण्योत्पत्तिः,]] [[पुष्पकवर्णनादाववगाहनन्|पुष्पक-वर्णनादाव् [[अवगाहनन्|अवगाहनं]],]] 'नारायण-कथाम् इमाम्[^2_11_2]' इत्य् आरभ्य [[युद्धप्रकाराद्यभि- धानम्|युद्ध-प्रकाराद्य्-अभिधानम् ।]] एकस्मिन् [[सहस्र|सहस्रे]] एतदेकं दशकं स्वरेण [[सहाभ्यस्तवन्तः|सहाभ्यस्तवन्तः]] -- [[अद्वितीय|अद्वितीये]] एतस्मिन् प्रबन्धे । '[[मक्ताफलमिव[^2_11_3] '|मुक्ता-फलम् इव[^2_11_3] ']] -- अद्वितीयम् एतद्-दशकं [[प्रीतिप्रकर्षेण|प्रीति-प्रकर्षेण]] वदन्तः । यावता एकेन दोषेण रहिताः -- यावत् - [[अविद्यादिदोषा|अविद्यादि-दोषाः]] निवर्तेरन् । एकेन - [[बहिविद्यमानानां|बहिर्-विद्यमानानां]] [[सङ्गानां|सङ्गानां]] [[निवृ- तत्वेsपि|निवृत्तत्वे ऽपि]] प्रबन्ध-समाप्तये स्थितिर् अपि तेषां न स्यात् । अत्र तत्र च सर्वत्र [[पूर्णा|पूर्णाः]] भवेयुः स्वयम् एव -- इह लोके [[परलोके|पर-लोके]] [[चाविशेषेण|चाविशेषेण]] [[न्यूनतारहिता|न्यूनता-रहिताः]] भवेयुः । इह लोके, 'कृत-कृत्याः प्रतीक्षन्ते' (भारते) इत्य् उक्त-प्रकारेण [[परिपक्वास्तिष्ठेयुः|परिपक्वास् तिष्ठेयुः;]] 'पर-लोके, अहम् [[सर्व|सर्वं]] [[करिष्यामी 'ति|करिष्यामी'ति]] (रा॰ अ॰ ३१.२५)[^2_11_5] [[न्यूनता- रहिता|न्यूनता-रहिताः]] भवेयुः । स्वयम् एव -- [ [[ईश्वरहस्तस्रवन्नीरं|ईश्वर-हस्त-स्रवन्-नीरं]] [[नापेक्षितम्[^2_11_6]|नापेक्षितम्[^2_11_6]]] ] उभय-विभूतौ स्वयम् एव [[प्रधाना|प्रधानाः]] भवेयुः ॥ ११ ॥
 
@@ -120,7 +119,7 @@ And enjoy the best of all good things, here and abroad.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 सम्प्रापकेऽपि च विभौ निजवाञ्छितार्थ प्राप्तविघात इतरेषु च पाशलेशः । स्वस्येति शङ्कितमनास्स्वहितेपि वर्गे स्वस्मिन्नपि प्रवणतां मुमुचे द्वितीये ॥ ७२ ॥
@@ -135,7 +134,7 @@ And enjoy the best of all good things, here and abroad.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, अविद्या प्रभृति समस्त दोषों से निवृत्त होकर, इस लोक और परलोक में स्वयं कृतकृत्य रहेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -209,5 +208,100 @@ And enjoy the best of all good things, here and abroad.
 \(i\) The end-stanza gives out the benefit accruing from the tuneful chanting of this decad, namely, God-enjoyment, both here and in the yonder Heaven, *completely purged of all grossness and worldly desires*. The portion underlined is the key-note of this decad. As a matter of fact, these chanters will gain unique prominence, both in this world and the yonder heaven.
 
 \(ii\) By the immaculate glory of the Lord is meant that, by meditating upon which one cannot entertain any other desire. Should the two, however, go hand-in-hand, it shall indeed be a reflection on the self-sufficiency of the Lord’s glory for one’s exclusive enjoyment and will thus constitute a blemish. The flawlessness of this hymnal of Nammāḻvār and its exclusive excellence, rather incomparable excellence, have already been brought out at the appropriate places, and do not, therefore, need repetition.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “those who are experts in this decad will be freed from all defects such as avidhyA, karma etc and be the chief in the material realm and the spiritual realm”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAdham – divine feet  
+adiavadhan – to reach  
+pAsaththAlE – due to the desire  
+maRRa – other matters  
+van – strong  
+pAsangaL – desires  
+muRRa – directly  
+vittu – giving up
+
+(due to becoming detached from other desires)  
+kOdhu – defect  
+il – without  
+pugazh – having glories  
+kaNNan than – krishNa’s  
+adimEl – on divine feet  
+vaN – having great generosity (of documenting his pure actions)  
+kurugUrch chatakOpan – AzhwAr  
+sonna – mercifully spoken by  
+thIdhu – defect (of speaking about other matters)  
+il – without having  
+andhAdhi – in *anthAdhi* type \[where end of one pAsuram relates to the beginning of the next pAsuram\]  
+Or – unique  
+AyiraththuL – among the thousand pAsurams  
+Or – (like finding pearl in the ocean) unique  
+ivai – these  
+paththum – ten pAsurams  
+isaiyodum – with tune  
+vallAr – those who can practice
+
+(in defects in the form of avidhyA (ignorance), karma (deeds), vAsanA (impressions), ruchi (taste), prakruthi sambandham (bodily bondage))  
+Adhum – any  
+Or – one  
+thIdhu – defect  
+ilarAgi – without having  
+ingum – in this material realm (as said in “*thushyanthi cha ramanthi cha*“, being fully engaged in enjoying emperumAn‘s qualities)  
+angum – in the spiritual realm (as said in “*sOSnuthE sarvAn kAmAn*“, being fully satisfied in enjoying all aspects in relation to emperumAn and being present exclusively for him)  
+ellAm amaivArgaL thAmE – will become complete in all aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Due to the desire to reach the divine feet of krishNa, the greatly generous AzhwAr directly gave up the strong desires towards other matters and mercifully spoke this unique decad among the unique, defect free, thousand pAsurams in andhAdhi type, on the divine feet of krishNa which are having defect free glories; those who can practice this decad with tune, will remain without any defect in this material realm and the spiritual realm, and become complete in all aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAdham* … – Due to the attachment towards reaching the divine feet, AzhwAr gave up strong attachments towards other matters completely; this is what is explained in this decad. He is not the one who gave all the attachments first and then desired for the divine feet; as said in mUnRAm thiruvandhAdhi 14 “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one’s mind goes towards SrIman nArAyaNa, one will get rid of the desire to embrace the shoulders of women”, due to attachment towards his divine feet, he eliminated these incidental worldly attachments.
+- *kOdhil pugazh* – The reason for the attachment towards his divine feet is his auspicious qualities. Defect for qualities is to be such that one can like them and other aspects as well \[emperumAn‘s qualities are such that when one likes them, one will not like anything else\].
+- *kaNNan than adi mEl* – The most generous AzhwAr mercifully spoke on krishNa who has such auspicious qualities.
+- *thIdhu il* … – Defect for a prabandham is to speak about matters other than bhagavAn. While SrI rAmAyaNam was meant to speak about SrI rAma’s history, it ended up speaking about the birth of subrahmaNya, narration of pushpaka vimAna etc; after saying mahAbhAratham to be “*nArAyaNa kathAm imAm*” (this is the story of SrIman nArAyaNa), it ended up narrating warfare strategies etc.
+- *Or AyiraththuL ivaiyum Or paththu isaiyodum vallAr* – Those who joyfully recite this decad among the unique thousand pAsurams.
+- *Adhum Or thIdhu ilarAgi* – Defects such as avidhyA etc will be removed. Though AzhwAr did not have any attachment towards worldly pleasures, he remained in this world to complete this prabandham; for those who recite those prabandhams, even such difficulty is not there.
+- *ingum angum ellAm amaivArgaL thAmE* – They will remain without any defects in both this realm and spiritual realm. In this world, they will remain content as said in mahAbhAratham “*krutha kruthyA pradhIkshanthE*” (Having performed everything required of them, they are eagerly awaiting yama, the deity of death); in paramapadham, they will remain without any defect as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (I will serve you both in all ways).
+- *thAmE* – \[They need not depend on ISvara\] They will be the chief for both material and spiritual realms.
+</details>
 </details>
 </details>

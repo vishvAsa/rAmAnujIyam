@@ -1,7 +1,6 @@
 +++
 title = "०८ आर्वनो? आळियङ्गै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४८ - ०८</summary>
 
 आर्वनो? आळियङ्गै ऎम्बिरान्पुगळ्  
@@ -14,7 +13,7 @@ title = "०८ आर्वनो? आळियङ्गै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तमि किं चक्र-सुन्दर-हस्तस्य मद् उपकारकस्य गुणान्, भूमिर् आकाशो जलं सर्वे मिलित्वा पिबामश् चेत् । अप्य् अयोग्यं मां स्वं कृत्वा मया स्वम्, गुण-लाभाय मधुर-काव्यम् उक्तवतः प्रकारस्य | ॥ ८ ॥
 </details>
@@ -33,7 +32,7 @@ and praises the lord, it is not sufficient for the fame of the lord.
 भगवन्त तन्नन्नु कुरितु स्तोत्रमाडलु आऴ्वाररन्ने आरिसिकॊण्ड, तनगो अवनन्नु स्तोत्रमाडलु शक्तियू, ज्ञानवू कविता सामर्थ्यवू इल्लवॆन्नुत्तारॆ आऴ्वाररु. आदरॆ, स्वामियु सुदर्शनचक्रवन्नु हिडिद तन्नकैगळ सौन्दर्यवन्नु तोरिसिये आऴ्वाररन्नु वशमाडिकॊण्डु बिट्टनन्तॆ. हागॆये अवरिन्द तन्नन्नु कुरिताद हाडुगळन्नू हाडिसिद. अदू, “इम्पाद सुन्दर कवितॆगळन्नु ताने नन्नल्लि निन्तु हाडिसिद ऎन्नुत्तारॆ आऴ्वाररु. स्वामी\! नीनु मूरु लोकक्कू ऒडॆय, भूमिय मेलिरुव ऎल्लजीवराशिगळल्लू, क्षीरसमुद्रदल्लिरुव ऎल्ल जलचरगळल्लू, वैकुण्ठ दल्लिरुव नित्यसूरिगळिगू नीने अन्तरात्म – नित्य सूरिगळेनो सदा निन्न सान्न्निध्यदल्ले इरु ववरु. अवरॊडनॆयू, भूमिय मेलिन हागू क्षीरसमुद्रदल्लिरुव चेतनरॊन्दिगू सेरि निन्न कल्याण गुणगळन्नु हाडुत्ता अनुभविसिदरू ननगॆ तृप्तियागुमदे? खण्डिता इल्ल. एकॆन्दरॆ, निन्न गुणगळु अनन्त. नानुहाडलशक्त. यारॊन्दिगिद्दरू निन्नन्नु हाडि तृप्तिहॊन्दुमदु असाध्य” ऎम्बुदे आऴ्वरर भाव.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अयोग्यम् अपि मां सृजन् स्व-सदृशं मया स्वं गुणा-
 प्तये मधुर-काव्य-कृद् गुण-निधे प्रकारं प्रति ।
@@ -83,13 +82,13 @@ Him, in hymns sweet, raising unto His level me, a mere dud?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 ममैकस्य स्थितस्य जीवन-समय उपकारस्मृतेः पर्याप्तः कालो न भवतीत्य् अहं क्लिश्यामि किम् ? मदीयोपकार-स्मृत्यापेक्षया च युक्ताः सन्तो बहिर् एवान्यपरा भगवद्-व्यतिरिक्ताः समस्ताश् चेतना मया सह मिलिताश् चेद् दीर्घ-कालं सर्वम् अहं ते च निलिताः सन्तो ऽनुभवामश् चेत् तृप्तो भविष्यामि किम् ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 तस्यमि किमित्यादि - चक्रसुन्दरहस्तस्य मदुपकारकस्य गुणान् भूमिराकाशो जलं सर्वे मिलित्वाऽनुभवामश्चेदपि-तप्र्ष्यामि किम् ? सुदर्शनहस्तताप्रयुक्तं सौन्दर्य स्वस्य स्वरूपरूपगुणविभूतीश्च मम काव्यस्य विषयं कृतवतो महोपकारकस्य गुणान् । 'वाचा मानुषं गातुमागतः कविनं भवामि शोधनशालिगुणः परमोदारश्चक्रस्वामी ममैव सन्' (स॰ १.१.१) इत्यवोचत्किल । भूमिस्थाः, आकाशस्थाः, जलस्थाश्चैतेषां सर्वेषां वागाद्य, पकरणैर्भोक्तृत्व- शक्तिविशेषैश्च युक्तः सन्नहं सर्वं कालं स्थित्वाऽनुभवामि चेदपि तयामि किम् ? मेलनम्-स्वभाव[^9_8_2]-सम्बन्धः । यद्वा भूमिरित्यादिना - उभयविभूतिस्था उच्यन्ते, उभयविभूति- स्थानां भोक्तृत्वशक्तिस्वभाववान् सन्ननुभवामि चेदपीति वा । त्वमेवं सर्वेषामुपकरणैवि- शिष्टस्सन् सर्वकालमनुभवसि चेदपि न तर्यामीत्यत्र तेन कृत उपकारः को वा ? इति चेत्, अयोग्यमित्यादि - अत्र - सामीचीन्यं नास्तीत्युच्यते । पूर्वम् - काव्यगानानुकूलेच्छापि नास्तीत्यवोचत्; अत्र - तादृशेच्छाहेतुभूता योग्यताऽपि नास्तीत्याह । 'ब्राह्मणा विविदि- षन्ती' (बृ॰ ६.४) त्युक्ति कालेऽपि, 'यज्ञेन दानेन तपसाऽनाशकेने 'ति योग्यता चोक्ता किल; तयापि शून्यं मामित्यर्थः । मया स्वं गुणलाभाय मधुरकाव्यमुक्तवतः - समस्तकल्याणगुणात्म- कस्थानेन काव्येन स्वस्यातिशयो यथा स्यात्तथोक्तवतः । मयि काव्यं वदति तेन सर्वेश्व- रस्य स्वस्यातिशय इत्यनुसन्दधाति । एतद्गुणप्रच्युतावपि हातुं न शक्यते काव्यभोग्यता । मधुरकाव्यमुक्तवतः प्रकारस्य - एवं भोग्यानां काव्यानां कथनप्रकारस्यैकस्य । अन्ये गुणा अन्तर्दह्येरन् ।
 
@@ -100,7 +99,7 @@ Him, in hymns sweet, raising unto His level me, a mere dud?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — महोपकारक सर्वेश्वर के कल्याण गुणों का उभय विभूति में रहने वाले सभी चेतनों के साथ मिलकर सर्वदा अनुभव करने पर भी क्या मैं कभी तृप्त होऊँगा ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -158,5 +157,84 @@ Him, in hymns sweet, raising unto His level me, a mere dud?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Yet another way of interpreting this song could be as follows: Even if the Āḻvār acquired the combined power of speech of the denizens of Earth, Heaven and the Milk-ocean, and expressed his gratitude for the Lord who chose him as His instrument for singing ‘Tiruvāymoḻi’, he can never reach the end of exhaustion. This is so, because the Lord not merely made the Āḻvār sing His glory, despite the absence of either the inclination or the competence therefor and on the top of that, He felt elated that His glory was heightened by the Āḻvār’s laudation. Even otherwise, the songs He made the Āḻvār sing are so very sweet and before this favour of His, all the others heaped on him pale into insignificance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “You got me to sing thiruvAimozhi; even If I acquire the ability of everyone in the spiritual and material realms to enjoy, and even if I acquired matching faculties such as speech etc and enjoy your such great quality, I will not be satisfied”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr say “Am I worried that I cannot feel grateful enough until my existence alone? Will I be satisfied even if I enjoy \[his qualities\] along with all chEthanas who have not interest in bhagavath vishayam, with my gratitude and desire, for a long time?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ervu – gyAnam, Sakthi etc which are required for singing poem  
+ilA – lacking  
+ennai – me  
+thannAkki – granting gyAnam etc in matters related to him  
+ennAl – by me  
+thannai – he who is perfect  
+sIr – qualities such as Seela (simplicity)  
+peRa – to acquire  
+in – sweet  
+kavi – poem  
+sonna – spoke  
+thiRaththukku – manner  
+Azhi am kai – manifesting beautiful combination of hand and divine chakra  
+em pirAn – my lord who bestowed knowledge and made me realise the relationship with him  
+pugazh – abundance of qualities  
+pAr – in his abodes of incarnations which is highlighted by earth  
+viN – the supreme abode which is in the form of spiritual sky  
+nIr – in vyUha state of milk ocean  
+muRRum – all chEthanas (sentient beings)  
+kalandhu – together  
+parugilum – even if enjoyed  
+ArvanO – will I be satisfied?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For the manner in which emperumAn who is perfect and who granted gyAnam etc in matters related to him, to me who is lacking gyAnam, Sakthi etc which are required for singing poem, and who spoke sweet poems to acquire qualities such as Seela etc, even if I enjoyed the abundance of qualities with the ability of all chEthanas who are in his abodes of incarnations which is highlighted by earth, in the supreme abode which is in the form of spiritual sky and in vyUha state of milk ocean, will I be satisfied?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ArvanO* … – Even if I enjoyed the auspicious qualities of emperumAn with divine disc in his hand, along with the chEthanas of the earth and sky \[material and spiritual realm\] – would I be satisfied? The auspicious qualities of emperumAn who made his svarUpa (true nature), rUpa (form), guNa (qualities), vibhUthi (wealth) as the object of my poem. He is saying in thiruvAimozhi 3.9.9 “*vAy koNdu mAnidam pAda vandha kaviyEn allEn* *Ay koNda sIr vaLLal Azhip pirAn enakkE uLan”* (I am not a poet who have come to sing manushya with my mouth which is the sensory organ for speech; the most generous emperumAn whose qualities such as Anandham etc are examined in vEdhAntham, who is a great benefactor having divine chakra, is present for me exclusively as the distinguished one). Will I be satisfied even if I enjoyed forever with the ability of speech etc, ability to enjoy and the strength of those who are on land, in the sky and in the sea? kalakkai – being together with them. Alternatively – pAr and viN could be construed as indicating material realm and spiritual realm, and nIr indicates nIrmai (quality), implying “even I enjoyed with the strength and ability to enjoy, of the residents of both realms”.
+
+When asked “What favour did he do, which makes you remain unsatisfied even after enjoying with the ability of everyone, forever?” AzhwAr says,
+
+- *Ervu …* – Here, it is indicating that he has no goodness in him. Previously (in fifth pAsuram), he indicated that he did not even have the desire to sing him; here, he says that he does not even have the qualification which is the root for that desire. While it is said in bruhadhAraNyaka upanishath 6.4 “*brAhmaNA vividhishanthi*” (brAhmaNas desire to know about brahmam), the qualification is explained subsequently there “*yagyEna dhAnEna thapasAnASakEna*” (by yagya (sacrifice), dhAna (charity), thapas (penance) etc); here, AzhwAr is saying that he even lacks that qualification.
+- *ennAl thannaich chIr peRa in kavi sonna* – The poem which brings about greatness to emperumAn who is perfect in all auspicious qualities. sarvESvaran was thinking that by this song of mine, he will acquire new glories. The sweetness of the poem is such that even if the qualities are not highlighted properly.
+- *in kavi sonna thiRaththukku* – For the manner in which the sweet poems were spoken. Other qualities become useless \[in comparison to this quality of making me sing his glories\].
+</details>
 </details>
 </details>

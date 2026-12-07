@@ -1,7 +1,6 @@
 +++
 title = "०७ अडियेन् शिऱिय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४१ - ०७</summary>
 
 अडियेऩ् सिऱिय ञाऩत्तऩ्,  
@@ -38,7 +37,7 @@ Is there anything I could do more than worshiping him?
 पादसेवकनाद नानु अत्यल्पज्ञानवुळ्ळवनु. ऎन्थ ज्ञानिगादरू तिळियुवुदक्कॆ असाध्यवागिरुववनन्नु, परिमळ तुम्बिद सॊबगिन तम्पाद तुलसिय हारवन्नु धरिसिदवनाद कृष्णनन्नु, पापगळु तुम्बिद देहद भक्तर \(पादसेवकर\), बन्धनवन्नु तीरिसतक्क सर्वेश्वरनन्नु, पादसेवकनाद नानु काणबेकॆन्दु कॊनॆ मॊदलिल्लदन्तॆ ऒन्दे समनागि ऒदरुत्तिद्देनॆ. इदक्किन्तलू हॆच्चिनदाद ऒन्दु अविवेकवुण्टे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अल्प-ज्ञान-युतो ऽहम् उज्ज्वल-धियां ज्ञातुं तथा दुश्-शकं
 कृष्णं दिव्य-सु-गन्धि-शीत-तुलसी-माला-सरालङ्कृतम् ।
@@ -48,10 +47,10 @@ Is there anything I could do more than worshiping him?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-~(112-ev-~)  
-अल्प ज्यो७ हि दास एष महतां तं ज्ञानां दुर्लभं श्रीकृष्णं तुलसीस्रगञ्चितमपि श्रीशं भवार्तिच्छिदम् । द्रष्टुं हा ! बत ! कामये७ मनसा मूढ७  
-पापी स्वयं  
-किं वेतः परम मध्यमधिकं दृष्टं श्रुतं वा क्वचित्?
+[[अल्प ज्यो७ हि|अल्प-ज्ञो ऽस्मि हि]] दास एष महतां तं [[ज्ञानां|ज्ञानिनां]] दुर्लभं  
+श्री-कृष्णं तुलसी-स्रगञ्चितम् अपि श्रीशं भवार्तिच्-छिदम् ।  
+द्रष्टुं हा ! बत ! [[कामये७|कामये ऽद्य]] मनसा [[मूढ७|मूढो ऽस्मि]] पापी स्वयं  
+किं वेतः परम् [[|अस्ति]] मौढ्यम् अधिकं दृष्टं श्रुतं वा क्वचित् ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -169,7 +168,7 @@ Their bondage dense; is there anything more indiscreet?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:7. To add glories to the Lord Śrīman Nārāyaṇa, Nammāḻvār leaves**
 
@@ -274,16 +273,117 @@ Nammāḻvār, in the previous stanza observed, ‘I, the servant, become deplet
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! यनर्त अल्पज्ञनाद, अडिर्ये-नानु, आरु- ऎन्तहज्ञानाधिकरिगू, अदल अरियानै तिळियलशक्यनादवनागियू, कडि-परिमळवु, रेर्-सेरिरुव (व्यापिसिरुव), तण्-शीतलवाद, अम् -रम्यवाद, तुम्‌कण्णि-तुलसीमालॆयन्नु, सुनैर्नात-धरिसि दवनागियू, कण्ण - श्री कृष्णरूपियागियू, शिडि आर्-संसार कान्तरसंसक्तवाद, आ-शरीरद सम्बन्धवन्नु, अडियारॆ शेर् दल् तीरु म्-तन्न आश्रितरु हॊन्ददन्तॆ माडि रक्षिसुववनागियू इरुव, तिरुमालै-श्रीयःपतियाद भगवनन्नु, अडिर्ये (नानु शेषभूतनागिद्दाग्यू, कर्णा काणबेकॆन्दु, अलुर्व आशॆयिन्द मॊरॆयिडुत्तिदेनॆ. इदनिल्-इदक्किन्त मिक्कु-अधिकवाद, ओर् आयरु -ऒन्दु मध्यवु, उण्डे उण्टो ?
+[[P57]]
 
-ता। अल्पज्ञनागियू दासभूतनागियू इरुव नानु, उत्कृष्ट ज्ञानवुळ्ळ महात्मरिगू कूड तिळियलशक्यनागियू, दिव्य तुलसी मालाधरनागियू, श्री कृष्ण स्वरूपियागियू, संसारकान्तारच्छेदि यागियू इरुव श्री पतियाद भगवनन्नु काणबेकॆन्दु अत्यन कुतूहलदिन्द मॊरॆयिडुत्तिदेनॆ. इदक्किन्त अधिकवाद मौड्यवु यावुदादरू उण्टॆ ? (ऎन्दु श्री शठारि मुनिवररु तम्मन्नु गर्हण माडि हिञ्जरियुत्तारॆन्दु भाववु. 
-8 
-58 
-प्रथम शतक.
+**ता॥** अल्पज्ञनागियू दास-भूतनागियू इरुव नानु, उत्कृष्ट-ज्ञानवुळ्ळ महात्मरिगू कूड तिळियलशक्यनागियू, दिव्य-तुलसी-मालाधरनागियू, श्री-कृष्ण-स्वरूपियागियू, संसार-कान्तार-च्छेदियागियू इरुव श्री-पतियाद भगवनन्नु काणबेकॆन्दु [[अत्यन|अत्यन्त]] कुतूहलदिन्द मॊरॆयिडुत्तिदेनॆ. इदक्किन्त अधिकवाद [[मौड्यवु|मौढ्यवु]] यावुदादरू [[उण्टॆ ?|उण्टॆ ?)]] (ऎन्दु श्री-शठारि-मुनिवररु तम्मन्नु गर्हण-माडि हिञ्जरियुत्तारॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding song ended on a despondent note, showing the Āḻvār sinking down, due to the poignance of separation from the Lord. The merciful Lord would not run the risk of testing him anymore, and was about to oblige him with His presence. Sensing this, however, the Āḻvār was once more weighed down by inferiority complex, egging him on to retreat again. The Āḻvār has all along vociferously condemned those who are content with mere self-enjoyment (Kaivalya) after perennial disembodiment, that is, liberation from the cycle of birth and death, which is far inferior to the bliss of constant service unto the Lord in Heaven. In the present context, however, the Āḻvār is inclined to hold that even this would be wholesome, as compared to a state of embodiment such as his, with its potentiality for such blasphemous conduct as pining for the Lord’s presence and mixing with Him, thereby defiling His sacred person. This is indeed the limit for the Āḻvār’s humility (naicya).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अटियेऩ् चिऱिय ञाऩत्तऩ् अऱितलार्क्कुम् अरियाऩै  
+कटिचेर् तण्णन् तुऴाय्क् कण्णि पुऩैन्ताऩ् तऩ्ऩैक् कण्णऩै  
+चॆटियार् आक्कै अटियारैच् चेर्तल् तीर्क्कुम् तिरुमालै  
+अटियेऩ् काण्पाऩ् अलऱ्ऱुवऩ् इतऩिऩ्् मिक्कोर् अयर्वुण्टे?  
+
+aDiyEn SiRiya j~nAnattan aRidalArkkum ariyAnai kaDi SEr taNNam tuzhAik kaNNi punaindAn tannaik kaNNanai SeDiyAr Akkai aDiyArai SErdal tIkkum tirumAlai aDiyEn kANbAn alaRRuvan idanin mikkOr ayarvu uNDE?
+
+Arkkum aRidal ariyAnai, kaDi SEr taNNam tuzhAi kaNNi punaindAn tannai, kaNNanai, SeDiyAr Akkai aDiyAraic SErdal tIrkkum tirumAlai, aDiyEn SiRiya j~nAnattan kANbAn alaRRuvan; idanin mikka ayarvu uNDE? – I, lower than the lowest, am crying to see the Lord who is beyond the reach of even the likes of brahmA, rudra etc., wears the beautiful and fragrant soothing tirut tuzhAi garland, helps remove the association with the sinful bodies for those who have sought the liberation from repeated birth and death, and is always inseparably associated with SrI. Is there anything more ignorant than this desire of mine to attain this Supreme Being (who is unattainable even by the most realized [[P160]] beings)?
+
+svAmi DeSikan captures the aspect of BhagavAn's sauSIlya guNam reflected in this pASuram through the words 'aSesha IkshaNa vishayatayA', which is generally explained as "Because He is the Object to be seen (realized) by all". At the outset, with this meaning, BhagavAn's sauSIlya guNam is not conveyed explicitly. SrI UV notes, and we can infer this from the high-level meaning of this pASuram given in the previous paragraph, that if anything, AzhvAr praises BhagavAn's Supremacy, and feels that he is at too low a level to even think of attaining BhagavAn. So, SrI UV notes that we have to 'infer' the reference to BhagavAn's sauSIlya guNam sung in this pASuram, (since it is not directly evident). He says that the sauSIlya guNam is inferred by the realization that on the one hand, His Supremacy is such that AzhvAr feels that he is at too low a level to even think of attaining Him (aDiyEn kANbAn alaRRuvan idanin mikkOr ayarvu uNDE), but then BhagavAn's sauSIlyam is such that He brings Himself down to the low level so that AzhvAr can still approach Him (Arkkum aRidal ariyAnai aDiyEn kANban alaRRuvan).
+
+SrI Ve'nkaTESAcArya's brief interpretation of svAmi DeSikan's words 'aSesha IkshaNa vishayatayA' – 'ellArkkum kANa vENDum vishayam AgaiyAlum' – Because He is the goal of attainment of everyone - does not provide an easier understanding of the sauSIlya guNam that is to be conveyed. SrI PBA's explanation is – 'aDiyEn kANbAn alaRRuvan' - 'nISanAna nAnum uTpaDa ellArum kANak kUDiyavan – He who can be realized by all, including me who is the lowliest among the lowly beings'. While this will support the sauSIlya guNam, this thought is not directly reflected in the pASuram, as SrI UV points out.
+
+In the pASuram, there is reference to BhagavAn as 'KaNNan'. SrImad TirukkuDandai ANDavan explains 'KaNNan' as 'One who was a sulabhan for the gopa-s and the gopi-s – the cowherds and the cowherdesses". The word 'KaNNan' has the literal meaning "One who has eyes" as given in the dictionary. [[P161]] When applied to BhagavAn, this word should be meditated as "One with eyes that are full of compassion; One who removes the sins of all on whom His eyes fall". The reference to the name of emperumAn as 'KaNNan' by AzhvAr in this pASuram certainly reflects His sauSIlya guNam. If we take the meaning for svAmi DeSikan's phrase 'aSesha IkshaNa vishayatayA' as "One for whom everything without exception is the object of His kaTAksham", then the sausIlya guNam is evident.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr, thus desiring to see emperumAn, when emperumAn showed interest in being together, again thinks about emperumAn’s great stature and his own lowly stature and leaves emperumAn again.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+AzhwAr having reminded about previous consideration of himself being lowly, thinks “I am so ignorant, how can I long to see emperumAn who is so simple, so enjoyable and great? What foolishness on my part?” and again tries to shy away.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr said “*naivan*“; not letting him to suffer, emperumAn appeared to him; seeing him, AzhwAr says “I need not add any more glories to him” and leaves him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+siRiya gyAnaththan – having a little knowledge  
+adiyEn – me  
+Arkkum aRidhal ariyAnai – emperumAn who is difficult to know even for the wisest  
+kadi – fragrance  
+sEr – abundant  
+thaN – cool  
+am thuzhAyk kaNNi punaindhAn thannai – the one who is having the attribute of wearing beautiful thuLasi garland  
+kaNNanai – Being born as krishNa (who is shining with greatness, being most enjoyable)  
+sediyAr – filled with sins (in this samsAram which is like a dense forest)  
+Akkai – relationship with the body  
+adiyArai – for his inseparable devotees  
+sErdhal thIrkkum – stopping them from engulfing and protecting  
+thirumAlai – srIya:pathi (divine consort of SrI mahAlakshmi)  
+adiyEn – being his servitor  
+kANbAn – to see him  
+alaRRuvan – long for it (so it will cause disrepute for him)  
+idhanil – than this  
+mikku – greater  
+Or ayarvu – foolishness  
+uNdE – is it there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the one who appeared as krishNa, who is difficult to know for even the wisest, who is wearing cool/beautiful thuLasi garland which has abundant fragrance, who removes the abundant sins of his devotees and protects them. I, who have very little knowledge, long to see such emperumAn and call out for him – what is greater foolishness than this?
+
+*adiyAr* – indicates great devotees – since in the first line AzhwAr said “*adiyEn*“, this “*adiyAr*” group includes AzhwAr too. *sediyAr Akkai thIrkkum thirumAlai* – this is also explained as emperumAn helping kaivalyArththis (those who are focussed on enjoying one’s own AthmA).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyEn siRiya gyAnaththan* –  Amongst samsAris (materialistic persons), there are some ignorant persons. I am so ignorant that, in comparison with me, they would look like all-knowing.
+- *adiyEn* – Two explanations given*:*
+  - Even while shying away from emperumAn, he calls himself “*adiyEn*” (servitor)
+  - AzhwAr is not saying *adiyEn* desiring to perform service, but based on the realisation that AthmA’s true nature is to be a servant as much as to be knower and enjoyer.
+- *siRiya gyAnaththan* – having very little knowledge.
+- *aRidhalArkkum ariyAnai* – Even for the wisest person, he is difficult to comprehend; even for himself \]emperumAn\] who is “*svathassarvagya”* (naturally fully knowledegable), his glories are not comprehensible as explained in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*” (he himself does not know his full glories \[this is not a limitation since his glories have no upper limit\]). Combination of myself (*adiyEn siRiya gyAnaththan*) and bhagavAn (*aRidhalArkkum ariyAn*) is like thamas (darkness) and prakAsam (brightness) mingling.
+- *kadi sEr thaNNandhuzhAyk kaNNi punaindhAn thannai* – rich in fragrance – this thuLasi garland is a key identity for bhagavAn (who is difficult to be comprehended). “*sEr*” is explained in present tense that “day after day the fragrance increases” and one who wears such garland.
+- *kaNNanai* – though being incomprehensible, he made himself easily approachable by cowherd boys and girls.
+- *sediyAr Akkai adiyArai sErdhal thIrkkum thirumAlai* – Body which is filled with sins. It is explained in periya thirumozhi 9.7.7 “*nOyalAm peydhathOr Akkai*” (body which is affected with all types of diseases). As explained in bhagavath gIthA 7.14 “*jarAmaraNa mOkshAya mAmAsrithya yathanthi yE…*” (Those who surrender unto me and try to be free from birth, death etc., realise everything about the AthmA) – kEvala (one who desire for kaivalya mOksham of enjoying oneself eternally) is also protected/delivered by SrImAn (the divine consort of srI mahAlakhsmi). Are they adiyArs (devotees)? In AzhwAr‘s opinion, they are the true adiyArs. How is that? SEsha bhUtha (servitor) means one who brings glories to SEshi (master). Unlike me who approaches emperumAn and brings disrepute to him, they get relieved from samsAram (by his grace) and stay away from him (without causing disrepute to him) – so they are true adiyArs.
+
+So, what happened to you now?
+
+- *adiyEn kANbAn alaRRuvan* – I am crying out “*adiyEn*” (I am a servitor), “*kANbAn*” (want to see him).
+- *idhanin mikkOr ayarvuNdE* – When I was a samsAri (materialistic – in previous births), being ignorant was blissful. How was that good? At least, back then, I stayed away from bhagavAn without causing disrepute to him. Now, I am trying to approach him and causing disrepute to him. What is more foolish than this?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ आळुमाळार् आळियुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८७ - ०३</summary>
 
 आळुमाळार् आळियुं शङ्गम् शुमप्पार्ताम्  
@@ -14,7 +13,7 @@ title = "०३ आळुमाळार् आळियुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दासान् न नियमयति सुदर्शनं शंखं च वहति स्वयम्, असिं चापं चादायानुगच्छन्तो ऽन्ये न सन्ति । चरणौ भुजौ च हस्ताभ्यां परिपूर्णं प्रणन्तुं न पश्यामि प्रतिदिनम् अन्विष्यामि दासो ऽहं भूम्याम् ॥ ३ ॥
 </details>
@@ -35,7 +34,7 @@ but I have not seen him.
 आऴ्वाररु ईग बेरॊन्दु रितियल्लि दुःखपडुत्तिद्दारॆ. स्वामियु तनगॆदासरागि तानु अप्पणॆमाडिदन्तॆ नडॆदुकॊळ्ळुववरन्नु कूड तन्निष्टदन्तॆ दुडिसिकॊळ्ळनन्तॆ. तन्न आयुधगळन्नु ताने हॊत्तुकॊण्डु तिरुगुवनन्तॆ. तन्न सुदर्शनचक्रवन्नु बलकैयल्लि, पाञ्चजन्य शङ्खवन्नु ऎड गैयल्लि, हागे शार्ङ्गवॆम्ब बिल्लन्नु ऎडहॆगलिनल्लू, नन्दकवॆम्बखड्गवन्नु सॊण्टदल्लू, ताने धरि सिकॊण्डु होगुत्तानॆ. अय्यो\! इदन्नॆल्ला अवनहिन्दॆ हॊत्तुकॊण्डु होगुववरु यारू इल्ल वल्ल\!” ऎन्दु आऴ्वाररु परितपिसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दासान् न शास्ति वहति स्वयम् अब्ज-चक्रे
 खड्गं धनुश् च दधद् एति न पृष्ठतो ऽन्यः ।
@@ -92,13 +91,13 @@ His safety in this wicked world and Him I wish to follow.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 प्रयोजनान्तर-पराणाम् अर्थे स्व-वैलक्षण्यम् अज्ञात्वा परिपन्थीभवति संसारे एकाकी वर्तते, तस्य रक्षायै साहाय्यकम् अहम् नाकरवम् इत्य् अप्रीतो भवति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 दासान् न नियमयति – उभयोर् विभूत्योः स्नेहस्य अधिकारी नास्ति[^3_3_1], प्रत्येकम् [[एकप्रकारै-|एक-प्रकारैः]] भवितव्यम् इति तिष्ठति । नित्यसूरयो भगवद्विषये ऽन्यपराः, संसारिणः शब्दादिष्व् अन्यपराः । सुदर्शनं शंखं च वहति स्वयम् - आभरणभूतानि दिव्यायुधानि तस्य सौकुमार्येण पर्वतोद्धरणवद्-भारतया भासन्ते ऽस्य । [[शत्रूणामस्त्रभूतान्यनुभवतासाभरणत्वेन|शत्रूणाम् अस्त्र-भूतान्य् अनुभवताम् आभरणत्वेन]] वर्तमानान्य् एतानि । सौकुमार्यम् अनुभूतवतो ऽस्य पर्वता भवन्ति । स्वयम् - स्वो नावलोकनीयः किम् ? सर्वदा हस्तात्यागिनेमिवान् किल । तस्य निरूपकाव् एतौ भारो भवेतां किम् ? तत्क्रियतां किम् ? असिं चापं चादाय - बालस्वामीव कश्चित् पश्चाद् आदाय गच्छेच् चेद् अनुचितं किम् ? | "दासान् न नियमयति, वहति स्वयम्, अनुगच्छन्तो ऽन्ये न सन्ती" ति वदति - "स्नेहित्वम् एतदर्थं किले"ति स्वं प्रेरयेद् इति । चरणौ भुजौ च -- गमनसमये गतिचक्रवर्तिविरुदधारणयोग्यौ किल पर्यायेण विन्यस्यमानौ श्रीचरणौ भवतः । "अग्रतः प्रययौ रामः" (रा॰ आ॰ ११.१) इत्युच्यते किल । तौ स्पन्दमानौ भुजौ च । हस्ताभ्यां परिपूर्णम् - "उदरपूर्ति भोक्तुम्" इति वदन्त इव । प्रणन्तुं न पश्यामि - प्रणामः, स्नेहश् च पर्याय इव भोः । प्रणामार्थं दर्शनं न लभे । नमः शब्देन- मम न, तस्येति किलोच्यते । प्रणामः, नम इति च, पर्यायौ किल । प्रतिदिनम् अन्विष्यामि - तस्यासहायताम् अनुसन्धाय, "तस्य किं वा स्याद्" इति दिने दिने परामृशामि । सम्बन्धो नित्यश् चेत् तत्कार्यं स्नेहो ऽपि नित्यो भवेत् किल । दासो ऽहम् - स्वरूपज्ञानवान् अहम् - शेषिणो ऽतिशयवर्धनम् एव शेषवस्तुनः स्वरूपम् इति जानन्न् अहम् । भूम्याम् – परमपदे स्थितो ऽस्थाने भय-शङ्कां करोमि किम् ? ब्रह्मास्त्रेण बध्नन्तः, नागपाशेन बध्नन्तः, आहूय मल्लैर् वञ्चयितुं विचारयन्तः, मिथ्यासनं कल्पयन्तो यत्र तत्र देशे वर्तते चेद् अहम् भयं विना किं कुर्याम् ॥ ३ ॥
 
@@ -108,7 +107,7 @@ His safety in this wicked world and Him I wish to follow.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवान्, प्रयोजनान्तरपरायण स्वार्थी लोगों के निमित्त अपनी विलक्षणता का ख्याल न कर, उनके विरोधी बनकर संसार में अकेले हैं, उनकी रक्षा के लिये मैं भी सहायता नहीं कर पाया, यह विचार कर आल्वार इस गाथा में अपनी अप्रसन्नता को व्यक्त कर रहे हैं ।
 
@@ -178,5 +177,95 @@ His safety in this wicked world and Him I wish to follow.
 \(ii\) The Āḻvār feels agitated, seeing that the Supreme Lord of the entire universe has not employed any one to attend on Him; deeply touched by His tenderness (saukumārya), the Āḻvār feels that the conch and discus might impose a great burden on Him and that He should, therefore, employ some one to carry them. Well, even if, as some would put it, the conch and the discus are the Lord’s insignia and have to be necessarily borne by Him, why should not some one be pressed into service for carrying His sword and bow? As a matter of fact, during His incarnation as Śrī Rāma, there was Lakṣmaṇa to carry the bow and arrows and serve Him in every conceivable manner. But now, in His Iconic Form, there is no such attendant and this depresses the Āḻvār, a great deal.
 
 \(iii\) The Lord’s majestic gait and His imposing shoulders are indeed so charming that one can’t but pray that nothing untoward happened and marred the beauty, *par excellence*. And yet, the Āḻvār finds none in this wicked world, attracted to the Lord in this manner. That is why his fears are aggravated and this is particularly relevant in the context of the Lord’s iconic manifestation in this notorious world of miscreants like Rāvaṇa, Kaṃsa and Duryodhana, each with his own machinations for harming the Lord during His avatāras as Rāma and Kṛṣṇa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “emperumAn would descend in this material realm where people will oppose him without realising his nature and act based on the selfish prayer of some prayOjanAntharaparar (seeker of benefits other than kainkaryam); I am unable to help him during those times”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+gyAlaththu – in this world (where people like rAvaNa, dhuryOdhana et al live)  
+ALum – servitors (who care)  
+ALAr – not recognising (to have);  
+thAm – he (who is so tender to even be stared at)  
+Azhiyum – thiruvAzhi (divine chakra)  
+sangum – thiruchchangu (divine conch)  
+sumappAr – carrying (as if holding a mountain)
+
+(even if there is someone for that)  
+vALum – nandhaka (sword)  
+villum – SrI SArngam (bow)  
+koNdu – carrying
+
+(just as iLaiya perumAL (lakshmaNa) who is said in “*prushta thasthu dhanushpANi:*“)  
+pin selvAr – to follow  
+maRRu – anyone else  
+illai – not there;
+
+(even if I think about following you)  
+thALum – divine feet (walking as said in “*maththa mAthanga gAminam*“)  
+thOLum – divine shoulders (which give shade as said in “*bAhuchchAyAm avashtabdha:*“)  
+kaigaLai – with my hands  
+Ara – fully  
+thozha – to worship and serve  
+kANEn – I am not seeing (with my eyes);  
+adiyEn – I (who have servitude as my nature) am
+
+(as service which brings about glories to the lord is the life, like a hungry person searching for food)  
+nALum nALum – everyday  
+nAduvan – searching
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is not recognising any servitors in this world; there is no one else \[other than lakshmaNa\] to follow him carrying his divine chakra, divine conch, sword and bow; I am not seeing how I can fully worship and serve his divine feet and divine shoulders with my hands; I am searching \[for this opportunity to serve\] everyday.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ALum ALAr* – There is none to care for him in both the realms \[spiritual and material\] as he is focussed on ruling over only one person \[AzhwAr\]. nithyasUris are focussed on enjoying bhagavAn and samsAris are focussed on enjoying worldly pleasures.
+- *Azhiyum sangum sumappAr thAm* – The weapons which are like ornaments for emperumAn, appear to be heavy mountain for AzhwAr. They appear as weapons for enemies and ornaments for devotees.
+- *thAm* – Should he not care for himself? Aren’t these his specific identities as said in periya thiruvandhAdhi 87 “*eppOdhum kai kazhalA nEmiyAn*” (one who has the inseparable chakra in his hand)? Are they heavy for him? They are heavy when he \[who is most tender\] carries them.
+- *vALum villum koNdu* – Would it not be apt if someone like iLaiya perumAL follows him carrying them? AzhwAr is saying “*ALum ALAr, sumappAr thAm, pin selvAr maRRillai*” so that emperumAn says “Should you who cares for me do that?” and engages him in service.
+- *thALum thOLum* – His divine feet which make beautiful steps will make one become very attracted and sing praises hailing his beautiful walk. It is said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha: prayayau rAma:*” (SrI rAma walks first). And the shoulders which are swaying.
+- *kaigaLai Ara* – similar to those who say “*vayir**Ara** uNNa*” (to eat to the full satisfaction of the stomach).
+- *thozhak kANEn* – It appears that worshipping and caring are synonyms \[for AzhwAr\]. I am not getting to worship him. “*nama:*” indicates exclusive existence for emperumAn. Saying “*nama:*” represents worshipping \[Hence worshipping is the same as caring for him exclusively\] .
+- *nALum nALum nAduvan* – Meditating upon his loneliness, I will anaylse “what will happen to him” everyday. As the relationship \[between bhagavAn and AthmA\] is eternal, the resulting care toward bhagavAn is also eternal.
+- *adiyEn* – I who am having knowledge about the true nature of the self. I who understand that it is natural for the servitor to bring about glories to the lord.
+- *gyAlaththE* – Am I unnecessarily fearing for emperumAn, while being in paramapadham? Why wouldn’t I fear when he is present in this world which has those who shoot brahmAsthram at him, who bind him with the nAgapASam (a type of weapon), who deceitfully invite him to make wrestlers attack him and who offer him a false throne \[which leads to a deep pit\].
+</details>
 </details>
 </details>

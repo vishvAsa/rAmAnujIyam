@@ -1,7 +1,6 @@
 +++
 title = "११ कडियनाय् क्कञ्जनैक्कॊन्रपिरान्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३८ - ११</summary>
 
 कडियनाय् क्कञ्जनैक्कॊन्रपिरान्तन्नै  
@@ -14,7 +13,7 @@ title = "११ कडियनाय् क्कञ्जनैक्कॊन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > कठिनो भूत्वा कंसं हतवन्तम् उपकारकम्,  
 > ध्वजवत्-प्राकार-सुन्दर-कुरुकापुरी-शठकोपेनोक्ते ।  
@@ -37,7 +36,7 @@ they will have no future births.
 तन्नन्नु कॊल्ललुबन्द कंसनन्नु अवनिगिन्त मुञ्चॆये कॊन्दस्वामियन्नु, ध्वजपताकॆग ळिन्द सिङ्गारगॊण्ड, तिरुक्कुरुहूर् ऎम्ब नगरियल्लिरुव शटगोपनुहाडिद साविर पद्यगळल्लि ई हत्तु सुन्दर पद्यगळन्नु हाडुववरिगॆ जन्म परम्परैयॆम्ब जनन मरण ऎन्दु मत्तॆ मत्तॆ बरुव दुःखगळु कॊनॆगॊळ्ळुमदु. सुखवागिरुवन्तॆ तोरि, दुःखवन्ने कॊडुव हागू भगवन्तन अनुभ वक्कॆ विरोधियाद संसारवन्नु तॊलगिसुमदु. इदे ई हत्तु पद्यगळ सारम ऎम्बुदे ई पद्य गळ फलश्रुति ऎन्नुत्तारॆ आऴ्वाररु. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 (द्रमिडोपनिषत्-तात्पर्य-रत्नावली-श्लोकः)
 आश्चर्येहान्वितत्वाद् अखिल-पति-तया चान्तरात्मत्व-भूम्ना-
@@ -99,19 +98,19 @@ Of the mirage [of Saṃsāra] and halt the recurrence of birth.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्तवतां, जन्म नश्येत् तन्-निदानं संसारो ऽपि नश्येद् इत्य् आह । [[P454]]
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 कठिनो [[भ ूत्वा|भूत्वा]] कंसं हतवन्तम् उपकारकम् - कंसः स्वयं यद् अभिलषितवांस् तत् तेन सह यथा गच्छेत् तथाऽकरोत् । कठिनो भूत्वा स्वस्मिन् विद्यमानं न भवति, [[कित्वागन्तुकमित्यर्थः|किन्त्व् आगन्तुकम् इत्य् अर्थः]] । ' स्वीकृत-कोपः' (स॰ ३.३.१, २ रा॰ अ॰ ३१.२५) इत्य् उच्यते किल । उपकारकम् - पूर्वम् उपकारकः किलास्मान् अनाशयत् । स्नेहिनां नाशनं किल बाधकत्वं नाम; विरोधिनां नाशनम् उपकारः खलु । ध्वजवत्-प्राकार-सुन्दर-कुरुकापुरी - कंस-विजयस्य ध्वजो बद्धः श्रीनगर्याम्; स्वामि-विजयस्य, अनुकूल-दासानां निवास-स्थाने किल ध्वजो [[निबद्धयते|निबद्ध्यते]] । रूप-पूर्णे सहसे - समुदाय-शोभावत्ता । कार्त्स्न्येन सुन्दर इत्य् अर्थः । विजयोत्पादात् प्रशस्तिमालाऽभिधीयते किल । जन्मान्तं प्राप्नुयात् - जन्म-परंपरावसानं लभेत । नाशं पश्यतास्मन्-मृगतृष्णा - जन्म-निदानं संसारो ऽपि नश्येत्, पुनश् चात्र जन्मने न तिष्ठेत्, यत्र भगवद्-गुणानुसन्धान-सात्म्य-भावः स्यात् तत्र देशे प्रविशेयुः ॥ ११ ॥
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 
@@ -124,7 +123,7 @@ Of the mirage [of Saṃsāra] and halt the recurrence of birth.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — [[उपसहार|उपसंहार]] में, यह बता रहे हैं कि - इस दशक का अभ्यास करने वाले सज्जनों का जन्म और उसका कारणभूत संसार- दोनों छूट जायेंगे ।
 
@@ -194,5 +193,77 @@ Of the mirage [of Saṃsāra] and halt the recurrence of birth.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The chanters of this decad, it is claimed, will get the terrific cycle of birth and rebirth halted, by cutting out the bondage of Saṃsāra, the root-cause of the dreadful succession of lives. The family ties and sensual pleasures breed empty and worthless desires and running after them is just as futile and meaningless as trying to quench one’s thirst, mistaking the mirage for a running brook.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who are well versed in this decad among the thousand pAsurams composed by me, will have their \[worldly\] birth ended and the samsAra (bondage) which is the root-cause of such birth will be destroyed”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadiyanAy – being ahead of kamsa’s thoughts  
+kanjanaik konRa – one who killed kamsa  
+pirAn thannai – krishNa, the great benefactor  
+kodi madhiL – wall around fort, having flag  
+then kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+vadivu amai – rich, due to presenting bhagavAn’s qualities in a nice form  
+Ayiraththu – among the thousand pAsurams  
+ippaththinAl – by this decad  
+em – our  
+sanmam – births  
+mudivu eydhi – reaching the end  
+kAnal – samsAra, the mirage  
+nAsam kaNdIr – will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having wall around its fort, with flag, mercifully spoke this decad among the thousand pAsurams which are rich due to presenting bhagavAn’s qualities in a nice form, about krishNa, the great benefactor who killed kamsa being ahead of kamsa’s thoughts; by this decad, our births will reach the end and samsAra, the mirage will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadiyanAyk kanjanaik konRa pirAn thannai* – emperumAn finished kamsa without anyone else knowing kamsa’s evil thoughts.
+- *kadiyanAy* – Implies, this is not his natural attribute; it is said in periya thirumozhi 5.8.3 “*koNda sIRRam*” (anger which was voluntarily assumed).
+- *pirAn thannai* – One who was the benefactor previously, has now finished me! Finishing the favourable ones is harmful; finishing the enemies is favour.
+- *kodi madhiL thenkurugUr* – It was AzhwArthirunagari which celebrated the victory of krishNa over kamsa, by hoisting the flag; isn’t it natural for the servitors to hoist the flag in their abodes, for the victory of their master?
+- *vadivu amai Ayiram* – Having collective beauty. Being fully beautiful. Since there is victory, there will be praises.
+- *sanmam mudivu eydhi* – Attaining an end for the series of births.
+- *nAsam kaNdIrgaL em kAnalE* – The samsAra which is the root-cause for birth will also be finished. kAnal – mirage. Instead of taking birth here anymore, they will enter where bhagavAn’s qualities can be enjoyed to the full satisfaction.
+</details>
 </details>
 </details>

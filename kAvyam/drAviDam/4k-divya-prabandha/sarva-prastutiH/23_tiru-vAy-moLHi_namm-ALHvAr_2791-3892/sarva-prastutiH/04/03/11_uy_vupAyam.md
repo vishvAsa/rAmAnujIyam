@@ -1,7 +1,6 @@
 +++
 title = "११ उय् वुपायम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५५ - ११</summary>
 
 उय्वु पायम् मऱ्ऱिऩ्मै  
@@ -18,7 +17,7 @@ title = "११ उय् वुपायम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उज्जीवनोपायस्य् अन्यस्याभावम् अध्यवस्य कृष्ण-दीप्त-चरणयोः, रक्त-तामरसवत्-केदारवद्-दक्षिण-सुन्दर-कुरुकापुरी-शठकोपस्य । अनृत-शून्य-गीति-सहस्र एतद्-दशकम् अभ्यस्तवन्तः, भूमौ सुस्थिरं वैलक्षण्येन स्थिता व्योमापि नियमयेयुर् भूम्या ॥ ११ ॥
 </details>
@@ -39,7 +38,7 @@ they will stay in this world happily and rule heaven:
 उज्जीवनगॊळ्ळूव उपायवन्नू मत्तु इल्लदिरुविकॆयन्नू नम्बि, अत्याकर्षकन \(श्रीकृष्णन\) सुन्दरवाद तिरुवडिगळन्नु कुरितु कॆन्दावरॆय तटाकगळ सुन्दरवाद तिरुक्कूरुहूरिन शठगोपन \(नम्माळ्वारर\) सत्यपूर्णवाद ऒन्दुसाविर हाडुगळल्लि ई हत्तन्नु बल्लवरु भूमण्डलदल्लि बहुकाल हितवागि बाळि, इहलोकद जॊतॆगॆ परमपददल्लि गौरविसल्पडुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अन्योज्जीवन-हेत्व्-अभाव-नियतेः कृष्णस्य रम्ये पदे
 रक्ताब्जोज्ज्वल-शालि-भू-सु-कुरुका-[[ने तुश्|नेतुश्]] शठ-द्वेषिणः ।
@@ -194,13 +193,13 @@ And rule as well, right from here, the heavenly abode.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, ईश्वरस्य विभूति-द्वयम् अप्य् एतद्-दशिकाभ्यास-वतां स्वाधीनम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 उज्जीवनोपायस्य् अन्यस्याभावम् अध्यवस्य - तस्य प्रणयित्व-गुणम् उक्त्वा पारयितुं समर्थः सन् नायम् अभिहितवान् [[कित्वेतद्विना|किन्त्व् एतद्-विना]] धारणोपायो नास्तीत्य् अध्यवस्य । कृष्ण-दीप्त-चरणयोः - परम-प्रणयि-भावम् अवतीर्याविष्कृतवतः कृष्णस्य चरणयोः । रक्तेत्यादि - तस्य प्रणयित्व-गुणानुसन्धानेनास्मिन् धृतिं प्राप्तवति ग्रामो ऽपि 'अकाल-फलिनो वृक्षाः' (रा॰ बा॰ २.३५) इत्य् उक्त-प्रकारेण जातः । रक्त-तामरस-युक्त [[के दारयुक्ताया|केदार-युक्तायाः]] दक्षिण-दिशः श्लाध्यायाः श्री-नगर्याः स्वामिनः सूरेर् उक्ति-रूपे । अनृत-शून्येत्यादि - 'न ते वाग् अनृता [[P51]] काव्ये काचिद् अत्र भविष्यति' (रा॰ यु॰ १२७.१६) इत्य् उक्त-प्रकारेण सहस्र-गीतेः सर्वस्य वा प्रबन्धस्य विशेषणम्; अवाप्त-समस्त-कामः सर्वेश्वरः, एकेन नित्य-संसारिणा संश्लिष्य, एवम् आदरेणास्य सत्तादिकान्य् एव स्वस्य भोगोपकरणत्वेन स्वीकृत्य स्थित इत्य् आकारके प्रणयित्वे [[प्रणयित्वe-ऽनृतशून्यमेतद्दकमिति|प्रणयित्वे ऽनृत-शून्यम् एतद्-दशकम् इति]] वा । अनृत-शून्यं सहस्रं चेद् अस्यापि तद् अस्त्य् एव । भूमौ सुस्थिरम् इत्य् आदि - भूमौ रामानुज-वच् छ्री-वैष्णव-श्रिया साकं दीर्घ-कालं स्थित्वा । व्योमापि नियमयेयुर् भूम्या - अत्र स्थिता एव परम-पदं स्व-लघु-पत्र निर्वाह्यं नियमयेयुः तत्र गताश् चेत् 'नियमयत व्योम-स्थलं चक्रिणो दासाः' (स॰ १०.६.६) इति न भवेयुः, अत्र स्थिति-समय एव परम-पदं स्वाधीनं यथा स्यात् तथा भवेयुः । 'भूमौ सुस्थिरं वैलक्षण्येन स्थिताः' इत्य् अत्र - ' वयम् इवापहृत-मुख-ग्रासाः[^3_11_3] न भवेयुः, दीर्घ-कालं भूमौ श्री-वैष्णव-श्रिया सह, 'लौकिकैः सह सह-वासं त्यक्त्वा' (स॰ १०.६.२) इत्य् उक्त-प्रकारेण स्व-व्यावृत्तिर् यथा ज्ञायेत तथा तिष्ठेयुर् इति वेदान्ती [[प्रत्यावृत्ति|प्रत्यावृत्तिं]] वदेत् । बाल्ये ऽपहृतः खलु भट्टार्थस् तस्य ॥ ११ ॥
 
@@ -208,7 +207,7 @@ And rule as well, right from here, the heavenly abode.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 प्रीतः परं हरिरमुष्य तथा स्वभावादेतन्मनोवचनदेहकृत क्रियाभिः । स्त्रक्चन्दन प्रमुख सर्वविधस्वभोग्यस्संश्लिष्टवानिदमुवाच
@@ -224,7 +223,7 @@ And rule as well, right from here, the heavenly abode.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थजनों को, ईश्वरकी उभयविभूति भो अधीन हो जायेगी । यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -304,5 +303,97 @@ The truthfulness, claimed for the Sanskrit Vedas, equally holds good, in respect
 \(iii\) Prior to his being brought into the Śrī Vaiṣṇava fold, the illustrious Preceptor, Nañcīyar (formerly known as Vedānti) was a staunch exponent of Advaita philosophy. Śrī Parāśara Bhaṭṭar conquered Vedānti in a religious disquisition, held at the latter’s home town (Melkōt in Karnataka State) and thereafter, Vedānti, turned into the ascetic Nañcīyar, got himself inducted by Bhaṭṭārya into the rapturous realm of the ‘Divya Prabhandas’. Little wonder, an intellectual giant that Nañcīyar was, he soon mastered the four thousand hymns of the Āḻvārs and imparted special lustre to the commentaries thereon. He longed to Listen to the discourses at the feet of Bhaṭṭārya but the latter passed away at the tender age of 32. Whenever Nañcīyar recited this Song, he suffered the pangs of separation from the Master, all the more.
 
 \(iv\) Verily, the chanters of this decad would be able to grant passport to heaven, to the people of their choice, right from here, betokening their sway over heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr says “Those who recite this decad will have the ubhaya vibhUthi (spiritual realm and material realm) of ISvara, under their disposal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyvu upAyam – means for uplifting  
+maRRu inmai – nothing else existing  
+thERi – established  
+kaNNan – (the one who is so attached towards his devotees,) krishNa’s  
+oL – most enjoyable  
+kazhalgaL mEl – on the divine feet  
+seyya – reddish  
+thAmarai – having lotus flower  
+pazhanam – having water bodies  
+then – in south direction  
+nal – praiseworthy  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr‘s  
+poy il – without any falsehood (in his love towards emperumAn)  
+pAdal – sung  
+AyiraththuL – in the thousand pAsurams  
+ivai paththum – this decad  
+vallArgaL – those who can recite (along with meditating upon their meanings)  
+vaiyam – in this world  
+manni – firmly for a long time  
+vIRRirundhu – remain (in a distinguished manner)  
+maNNOdE – with this world (material realm)  
+viNNum – paramapadham also (spiritual realm)  
+ALvar – will rule over (under their control).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of praiseworthy AzhwArthirunagari which is located in south direction with water bodies having reddish lotus flowers, established that there is no other means for uplifting and among the thousand pAsurams, sang this decad without any falsehood, on the most enjoyable divine feet of krishNa; those who can recite this decad (along with meditating upon its meanings), will firmly remain for a long time in this world in a distinguished manner and will rule over this world and paramapadham too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+*poyyil pAdal* – AzhwAr says “The manner in which emperumAn united with me with unlimited desire and with such pleasant interactions between us, is all true”.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyvu upAyam maRRinmai thERi* – AzhwAr did not speak about emperumAn‘s praNayithvam (love) thinking that he can fully speak about it; he spoke about it knowing that he has no other means than speaking about it to sustain himself.
+- *kaNNan oL kazhalgaL mEl* – At the lotus feet of krishNa who incarnated to manifest such great love.
+- *seyya* … – As AzhwAr sustained himself by meditating upon his praNayithva, the town (AzhwArthirunagari) too flourished as said in SrI rAmAyaNam yudhdha kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even during non-season). Mercifully sung by nammAzhwAr of praiseworthy AzhwArthirunagari of the southern direction, which is having water bodies with reddish lotus flowers.
+- *poyyil pAdal* … – there is no falsehood in the whole thiruvAimozhi as said in SrI rAmAyaNam bAla kANdam 2.37 “*na thE vAk anruthA kAvyE kAchith athra bhavishyathi*” (brahmA tells vAlmIkI – Your words in this epic will never be false); Alternative explanation – the decad highlights that there is no falsehood in the praNayithva (love) of emperumAn, who is avAptha samasthakAma (one without any unfulfilled desires) and sarvESvara (lord of all), as he eagerly descended and united with AzhwAr, who was a nithyasamsAri (bound soul, before), making AzhwAr’s sustenance as a means of his enjoyment. When it is said as “*poyyillAdha Ayiram*” (the thousand pAsurams without falsehood), it includes this decad too.
+- *vaiyam manni* … – In this world, like emperumAnAr who lived a long/complete life with SrIvaishNavaSrI (wealth of kainkaryam, gyAnam, bhakthi, vairAgyam etc).
+- *viNNum ALvar maNNUdE* – While being in this world itself, they will rule over paramapadham; not only when they go to parampadham as said in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam AzhiyAn thamar*” (Oh servants of the one who is holding sudharSana chakra! you rule over the heavenly abodes), but while being right here, they will rule over there.
+
+While explaining “*vaiyam manni vIRRirundhu*” everytime, nanjIyar would say “Unlike us who were like those who lost the food which was so close to their mouth, those who recite this decad will remain in this world with SrIvaishNavaSrI, manifesting their distinction as said in thiruvAimozhi 10.6.2 ‘*nAttArOdiyalvozhinhu*‘ (cutting off ties from worldly people)”. He lost \[his AchArya\] bhattar at a very young age \[which is why he said “Unlike us who were like those who lost the food which was so close to their mouth”\].
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

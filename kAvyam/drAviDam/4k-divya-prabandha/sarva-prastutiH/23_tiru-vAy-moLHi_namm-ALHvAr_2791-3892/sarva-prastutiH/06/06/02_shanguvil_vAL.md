@@ -1,7 +1,6 @@
 +++
 title = "०२ शङ्गुविल् वाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९९ - ०२</summary>
 
 सङ्गुविल् वाळ्दण्डु सक्करक् कैयऱ्कु,  
@@ -14,7 +13,7 @@ title = "०२ शङ्गुविल् वाळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शङ्ख-चापासि-गदा-चक्र-हस्ताय, रक्त-फलाधराय रक्त-तामरस-नयनाय मधु-विकासि-शीतल-सुन्दर-तुलसीक-किरीटाय, मत्-कुमारी त्यक्तवती सुन्दर-रूपम् ॥ २ ॥
 </details>
@@ -36,7 +35,7 @@ because she is in love with him:”
 शङ्ख, बिल्लु, खड्ग, गदॆ, चक्रायुधगळन्नु कैयल्लि हिडिदवनिगॆ, कॆम्पगॆ तॊण्डॆहण्णिनन्तॆ अधरवन्नुळ्ळवनिगॆ, कॆन्दावरॆयन्तॆ विशालवाद कण्णुळ्ळवनिगॆ, परिमळवन्नु हरडुवहूबिरिद तम्पाद सुन्दरवाद तुलसिय दण्डॆयन्नु किरीटदल्लि धरिसिरुववगॆ, नन्न मगळु कळॆदुकॊण्डद्दु सुन्दरवाद मैबण्णवन्ने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्याम-श्रिये विस्तृत-लोक-भुक्ति
 पदाधरायाऽल्पक-वञ्चकाय ।
@@ -98,13 +97,13 @@ Pining for communion with the Lord of such enchanting description, who spanned t
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 श्री-लोक-विक्रमण-समये दिव्यायुधानाम् सौन्दर्ये अवरुद्धा स्वस्था सुन्दरं रूपं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 शङ्खेत्यादि - श्री-पञ्चायुधानां समावेश-सौन्दर्ये हीयम् प्रवणा जाता । अस्याः एकाभरणं[^6_2_1] ग्रहीतुं कत्य् आभरणानि धृत्वा प्रादर्शयत् । हस्तोपरि पञ्चापि प्रदर्श्य किल अस्याः - आभरणम् स्वीकृतवान् । आभरण-कोटौ आयुध-कोटौ चोभय-सेनयोः संख्यानं कारयन्ति किल एतानी । रक्त-फलाधराय रक्त-तामरस-नयनाय - हस्ते एकं धृत्वा प्रदर्श्य आकर्षणं कर्तव्यं किम् ? स्मितं वीक्षणं च न अलम् किम् [[बाधायें|बाधाय]] ? | मधु-विकासीत्यादि - मधु-स्यन्दि-श्री-तुलसी-माला आधिराज्य-सूचके किरीटे यस्य तस्मै । धृतां मालां प्रदर्श्य भोः ! अस्याः रूपम् अपाहरत् । आभरण-शोभा, अवयव-शोभा, अलङ्कार-सौन्दर्यम् इति कति कर्तव्यान्य् अस्याः रूपम् अपहर्तुम् । मत्-कुमारी - स्व-परिपाकेनैतत् सर्वं जेतुं शक्ता किल रूपं त्यक्तवती - सुन्दरं रूपं त्यक्तवती ॥ २ ॥
 
@@ -113,7 +112,7 @@ Pining for communion with the Lord of such enchanting description, who spanned t
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — त्रिलोकी को नापते समय में प्रदर्शित, भगवान् के दिव्य आयुधों के सौन्दर्य में बिद्ध यह पुत्री, अपना सुन्दर रूप खो चुकी है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -175,5 +174,77 @@ Pining for communion with the Lord of such enchanting description, who spanned t
 धरनागियू, बिम्बाधरवुळ्ळव 
 तुलसी मालालङ्कृत किरीट 
 धारियागियू इरुव स्वामिगॆ नन्न ई सुकुमारियाद युवतियु तन्न शरीरकान्तियन्नु अर्पिसि इदाळॆ, (त्यजिसि इदाळॆ).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her beautiful complexion being captivated by the beauty of divine five weapons and ornaments of the emperumAn who mercifully measured the world”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sangu vil vAL thaNdu chakkaram – one who is having the lofty divine five weapons as part of the incarnation to measure the world  
+kaiyaRku – having divine hands
+
+(for the enjoyers who were present then)  
+sem – reddish  
+kani – like a fruit  
+vAy – divine lips  
+seyya – reddish  
+thAmarai – like a lotus  
+kaNNaRku – one who is having eyes  
+kongu alar – having blossomed with fragrance  
+thaN – invigorating  
+am – attractive  
+thuzhAy – decorated with thiruththuzhAy (thuLasi)  
+mudiyAnukku – one who is wearing divine crown  
+en mangai – my daughter who is at the age which attracts him  
+izhandhadhu – lost  
+mAmai niRam – the beautiful complexion which is exclusive for her femininity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn was having the lofty divine five weapons, as part of the incarnation to measure the world, in his divine hands; his divine lips were reddish like a fruit; he was having reddish lotus like eyes; he was wearing a divine crown which is decorated with thiruththuzhAy which is invigorating, attractive and blossomed with fragrance; my daughter who is at the age which attracts him, lost her beautiful complexion which is exclusive for her femininity. kongu means both honey and fragrance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sangu* … – She became immersed in the combined beauty of all his five weapons. How many ornaments \[weapons\] did he wear and show her to get just one of her ornaments \[her beautiful complexion\]? \[That too\] He showed his five ornaments on his hand to get her one ornament. \[Are these weapons or ornaments?\] These weapons behave both like weapons \[for unfavourable ones\] and ornaments \[for favourable ones\]!
+- *sem kani vAych cheyya thAmaraik kaNNaRku* – Did he have to place something on his hand to attract her? Are his smile and glance not sufficient to attract her?
+- *kongu alar …* – One who is having honey flowing thiruththuzhAy on the divine crown which reveals his total supremacy. He captured her beautiful complexion by showing the decorative garland. How much does he have to do to get her complexion – beautiful ornaments, his part-by-part beauty, other decorations etc!
+- *en mangai* – One who can defeat him with her age now lost her complexion! mAmai niRam – beautiful complexion. mAmai – beautiful. She lost her beautiful complexion.
+</details>
 </details>
 </details>

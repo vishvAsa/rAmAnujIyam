@@ -1,7 +1,6 @@
 +++
 title = "१० परन्द तण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०० - १०</summary>
 
 परन्ददण् परवैयुळ्नीर्दॊऱुम् परन्दुळऩ्  
@@ -35,7 +34,7 @@ and he swallowed all of them and spat them out:
 हरडिकॊण्डिरुव तम्पाद कडलिनल्लिरुव नीरिनल्लॆल्ला व्यापिसिकॊण्डु इद्दानॆ. विस्तारवाद ब्रह्माण्डवे इदु ऎम्बन्तॆ भूमियल्लियू आकाशदल्लियू कॊनॆये इल्लदन्तॆ. करगिहोगिरुव \(मरॆयागिरुव\) अत्यल्पवाद स्थळगळल्लॆल्ला, विशालवाद अवकाशदल्लि हॊळॆयुव वस्तुगळॆल्लॆल्ले मरॆयागि \(अडगिकॊण्डु\), ऎल्लॆल्लियू व्यापिसिद्दानॆ. इवुगळन्नॆल्ला नुङ्गि हाकिद तेजस्वरूपने \(स्थिरस्वरूपने\) अवनु\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विस्तीर्णोदधि-शीतलाम्बु-कणिका-खण्डेष्व् अनल्पेष्व् इव
 व्याप्तः पूर्ण-तया सदास्ति भुवि दिव्य् अत्यल्प-देशेषु च ।
@@ -45,9 +44,10 @@ and he swallowed all of them and spat them out:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सर्वत्रायतशीतवारिधिक*ष्टावि चाणुत्वत  
-सर्वं चापि महा मण्णळमयं त्या क्रम भूम्या स्वयम्। एवं भूमितले च भाति नभसि व्याप्य स्थितस्सर्वतो  
-भास्वद सुषु गुप्त एव हि हगि सैंहार कर्ता७% सौ ॥
+सर्वत्रायत-शीत-वारिधि-[[क*ष्टावि|कणेष्व् आविश्य]] चाणुत्वतः  
+सर्वं चापि [[महा मण्णळमयं त्या क्रम भूम्या|महाण्ड-मण्डल-मयं त्वाक्रम्य भूम्ना]] स्वयम् ।  
+एवं भूमि-तले च भाति नभसि व्याप्य स्थितस् सर्वतो  
+[[भास्वद सुषु|भास्वद्-वस्तुषु]] गुप्त एव हि [[हगि|हरिस्]] [[सैंहार कर्ता७% सौ|संहार-कर्ताऽप्य् असौ]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -150,7 +150,7 @@ The Lord pervades every little bit of the oceanic waters, cool and sprawling (an
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:10. The Lord Śrīman Nārāyaṇa exists in every objects of the universe**
 
@@ -237,11 +237,14 @@ Hereafter, the Commentator appropriately points out the presence of the Lord wit
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ परस्प सर्वत्र व्यापिसिद, पक्- शीतलवाद, परवैयु कारण जलरूपवाद एकार्णवदल्लि, नीररुव – सूक्ष्म तमवाद जलपरमाणुगळल्लॆल्ला, सरन्न अण्ण इदॆन-महावकाशवुळ्ळ अण्ण दल्लॆल्ला व्यापिसिरुवन्तॆयॆ, परर्ळ - अ सङ्कुचितवागिरुववनागि, (हीगॆ) निलम्-भूमिय विरुवु. आकाशद (लोक गळल्ल), ऒवु आर ऒन्दन्नू बिळगॆ कप्प - 4 वाद, तिलिद न्यूरम्-अल्पवाद स्थळगळल्लॆल्ला, इदन्नु आया स्थलगळु, विर्क- स्वयम्प्रकाशवागि उज्वलवाद नीरु तॊयन” - आत्मवस्तुगळ लॆल्ला, करन्नु गुप्तनागिद्दुकॊण्डु, ऎष्टु व”-ऎल्लॆल्लिय9, पुळने व्यापिसिरुववनॆ, इन्नॆयुण्णर्क-इवुगळन्नॆल्ला भसि स्थिरवागि निन्ति 
-रुवनन्नु
+[[P16]]
 
-ता!! (श्री भगवनु कारणदरॆयल्लि काव्यदकॆयल्लियू कूड अति सूक्ष्मवाद चेतनाचेतनगळल्लि असङ्कुचितवागि व्यापिसि इरुत्ता नॆन्दु इल्लि हेळल्पडुत्तदॆ.) अति सूक्ष्म वाद समुद्र बलपरमाणु गळल्लियू पृथिव्यरिक्षादि लोकान्नर्वति्रयुद सूक्ष्मवाद अचि द्वस्तुगळल्लियू, अवुगळु प्रकासिसुत्तिरुव बिद्दप्पुगळॆल्लरू महा ण्णदल्लि व्यापिसिरुवन्तॆये आ सं कॆ तागि, अन्वर्यवनागिद्दुकॊण्डु सर्वत्र व्यापिसिरुववने बगय कर्त सुन्नत प्रमाणसिद्ध नागियू इरुत्तानॆ. इन्तद भगवन पादारविन्दवन्ने नडॆसद श्री शठारियु तम्म मनस्सिगॆ उपदेशिसुव भाववु.) 
-प्रथम दशक.
+(१०) परन्न तण परमैयुळ् नीर् तोटं परस्पुळ-  
+परन्दवण्णमिदॆन निलविसुवॆवॆ,  
+करन्न शिलिडनॆ विडळ पॊरुळ तॆरुनु,  
+कन्नॆ हुं परन्नु निन्नॆयु करने ॥
+
+**ता॥** (श्री-भगवनु कारण-दशॆयल्लु [[काव्यदकॆयल्लियू|कार्य-दशॆयल्लियू]] कूड अति-सूक्ष्मवाद चेतनाचेतनगळल्लि असङ्कुचितवागि व्यापिसि इरुत्तानॆन्दु इल्लि हेळल्पडुत्तदॆ.) अति-सूक्ष्मवाद समुद्र-जल-परमाणुगळल्लियू पृथिव्यन्तरिक्षादि-लोकान्तरवर्तिगळाद सूक्ष्मवाद अचिद्-वस्तुगळल्लियू, अवुगळु प्रकाशिसुत्तिरुव [[बिद्दप्पुगळॆल्लरू|विद्वत्सुगळल्लियू]] [[महा ण्णदल्लि|महाण्डदल्लि]] व्यापिसिरुवन्तॆये असङ्कुचितनागि, [[अन्वर्यवनागिद्दुकॊण्डु|अन्तर्यामियागिद्दुकॊण्डु]] सर्वत्र व्यापिसिरुववने [[बगय कर्त|संहार-कर्तृवू]] [[सुन्नत प्रमाणसिद्ध|श्रुति-प्रमाण-सिद्ध]]नागियू इरुत्तानॆ. इन्तह भगवन पादारविन्दवन्ने नडॆसद श्री-शठारियु तम्म मनस्सिगॆ उपदेशिसुव भाववु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -249,5 +252,164 @@ Hereafter, the Commentator appropriately points out the presence of the Lord wit
 \(i\) The Individual Soul, of the size of a minute speck, pervades the body it gets into, only by dint of its attributive consciousness; in the very nature of things, it cannot be co-extensive and co-expansive with the body it occupies, like God, who is omnipresent, not being conditioned by any limiting adjuncts of the other two entities, namely, spirit (Jiva) and matter.
 
 \(ii\) The doubt as to how the Lord can pervade the inside out of the Individual Soul, of the size of a mere speck (subatomic) gets automatically resolved, seeing that the Lord, in but a juvenile form, contains all the worlds during the period of deluge—if the golden stomach, which devoured all the butter stored up by the damsels in the pastoral village of Gokul, could contain within it all the worlds as well, why should one doubt the Lord’s power of pervasion of the minutest of things, both in and out?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+परन्ततण् परवैयुळ् नीर्तॊऱुम् परन्तुळऩ्  
+परन्त अण्टमितॆऩ निलविचुम्पॊऴिवऱ  
+करन्त चिलिटन्तॊऱुम् इटन्तिकऴ् पॊरुळ्तॊऱुम्  
+करन्तॆङ्कुम् परन्तुळऩ् इवैयुण्ट करऩे.  
+
+paranda taN paravaiyuL nIr torum paranduLan paranda aNDan idu ena nila viSumbu ozhivaRak karanda Sil iDam toRum iDam tigazh poruL toRum karandu e'ngum paranduLan ivai uNDa karanE.
+
+ivai uNDa Suran paranda taN paravaiyuL nIr torum paranduLan; idu paranda nilam, viSumbu ozhivaRa, karanda Sil iDam toRum, iDam tigazh poruL toRum, e,ngum karandu paranduLan.
+
+[[P73]] He exists in all cetanAcetana-s-SrI sArngapAni's bimbam seen everywherethanks:SrI Venkat sarva tattveshu pUrteh - He who is present integrally in all the tattva-s without exception, with His full power. He Who is present in everything without exception, including all the cetana-s and acetana-s in all the worlds, at all times, with His full Sakti (Powers). The One who destroyed this world, is in every minute part of the waters after the Great Deluge - pralaya, in the minutest part comprising every drop of the ocean. And He is in them hidden without being recognizable. There is no place where He does not exist, good or bad. There is no body in which He is not present, tiny or huge. In fact, the presence of a body is not a requirement for Him to be present in it ( e.g., the jIva etc.). [[P74]] There is no world in which He is not present in everything, whether it is this world or the upper worlds or the lower worlds. He is present in every cetana and acetana in all of these worlds in the past, present or future, without exception. In fact, existence is defined by His being present in them and giving them the ability to exist. The term pUrNam signifies that He is integrally present in even the minutest thing with all His Sakti, without the minutest diminution of any kind, without the slightest discomfort or inconvenience. There are three tattva-s (Reals) that describe everything that exists in all the worlds, including SrI vaikunTham. These three are ISvara, cetana (sentient, those endowed with the ability to think etc.), and acetana-s (non-sentient or those that do not possess independent thinking capability). The cetana-s are categorized into three - the baddha jIva-s or bound souls (including the deva-s, human beings, the animals, and the trees and plants), the mukta jIva-s or liberated souls, and the nitya jIva-s or the eternally liberated souls. The acetana-s are of three categories: matter or prakRti subject to the three guNa-s of sattva, rajas and tamas, time or kAla, and Suddha sattva which is of pure sattva in nature. BhagavAn is present as their Controller in all these cetana-s and acetana-s in their entirety, without exception. The use of the word pUrNa (filled, complete) is significant. The requirement of a body for the purpose of pervasion, the relative size (for instance, the atomic-sized jIva vs. Brahman - implying 'big') etc., are not concerns in His being present as an integral part of the existence of everything. He exists with His full Sakti in everything - pUrNatvam.
+
+The last line of Slokam 11 of svAmi DeSikan: param paSyan yogI - NammAzhvAr who has thus seen emperumAn as sarvasmAt paran - Supreme above all; tat-pada kamala natau Atma cittau anvaSAt - is ordering his mind to prostrate at emperumAn's feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+bhagavAn pervades in each atom of the drops of water in the ocean, in the subtlest achith (matter) particles which exist from the earth to the sky and in the jIvAthmAs which exist inside each such particle. Even inside those jIvAthmAs, he pervades most casually/conveniently as if he is staying (all by himself) in a huge universe. Yet, he is invisible to others and he is the one who annihilates everything. nammAzhwAr instructs his mind to worship the lotus feet of such emperumAn who is clearly established in vEdham.
+
+**Highlights from nanjIyar‘s introduction**
+
+nammAzhwAr explains the convenience of bhagavAn‘s vyApthi (omni-presence that was explained previously) in this pAsuram.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously nammAzhwAr explained that bhagavAn has the material realm as his subordinate (like body for the soul), the one who is omni-present, the abode of everything, controller and the master. But when jIvAthmA is bound inside a body, he becomes limited within the limitation of that body – would paramAthmA also go through similar difficulties/limitations? No. He pervades without any limitations in the most convenient manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+parandha – spread everywhere  
+thaN – Since its not mixed with other bhUthams, ocean is naturally cool (which is the natural quality of water)  
+paravai uL – inside the EkArNava (singular water mass which is the source of everything)  
+nIr thoRum – in each drop of water  
+parandha aNdam ithu ena – Like being in the huge aNdam (egg shaped universe)  
+parandhu uLan – being present without any limitation  
+nilam – in the earth  
+visumbu – in the higher planets  
+ozhivu aRa – in every particle  
+karandha – in the most subtle manner (invisible)  
+sil idam thoRum – Even in the most minute places  
+idam – in those places  
+thigazh – self-effulgent  
+poruL thoRum – in the jIvAthmAs  
+karandhu – hiding inside in such a way that even those pervaded objects do not know his existence  
+engum – everywhere  
+parandhu uLan – being the omni-present one  
+ivai uNda karan – one who consumed all these during samhAram and stayed firm
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of the water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent jIvAthmAs who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omni-present being, consumed everything during samhAram (annihilation) and remained firm.
+
+With this, it is established that bhagavAn is omni-present in both kAraNa dhasai (causal stage) and kArya dhasai (resulting stage) even in the most subtle chith and achith in the most convenient way without any limitation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Included in the introduction itself.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *parandha thaN paravai uL nIr thoRum parandhu uLan* –  In the cool and large ocean, bhagavAn has pervaded in every drop of water which itself is made of minute atomic particles.
+- *parandha aNdam idhu ena* – One may question “Will the bhagavAn who is explained in chAndhOgya upanishath 3.14 as ‘… *jyAyAn antharikshAth …’* (though this paramAthmA is in my heart, he is greater than the earth etc) be cramped within the minutest atomic particle?” – AzhwAr answers that saying “No, he stays most conveniently in there just as he is staying in a huge universe by himself”.
+- *nila visumbu ozhivaRa* – Is he only pervading the minute particles of water? No, he is pervading earth, sky, this universe, all other universes, etc – everywhere which is explained further.
+- *karandha sil idanthoRum* – everywhere – in the space between eye-lids where minute beings live (and die quickly even by the force of closing the eye-lids) – even in those subtlest beings, he is fully pervaded.
+- *idam thigazh poruL thoRum* – Even inside the jIvAthmAs of those subtlest beings.
+- *karandhu* – hidden so that no one sees him, even those entities which were pervaded by him do not see/know him.
+- *engum parandhuLan* – When a chEthana/jIvAthmA pervades the body in which he lives, he pervades through his knowledge – gyAna vyApthi (i.e., jIvAthmA exists in the heart and through the dharma bhUtha gyAna understands and controls everything related to that body). But bhagavAn‘s vyApthi is not gyAna vyApthi – it is svarUpa vyApthi (pervaded naturally and fully in every place). bhagavAn is vibhu (great) and jIvAthmA is aNu (atomic – minute).
+- *ivai uNda karanE* – if bhagavAn is so huge and these atomic particles are miniscule, how can he stay inside these comfortably without being cramped? He can do it because he is omni-potent (all-capable). As explained by thirumangai AzhwAr in periya thirumozhi 11.5.3 “*thayiruNda pon vayiRu ivvEzhulugumuNdum idamudaiththAl*” (krishNa’s golden (most-likable) stomach which contains the curd/yoghurt eaten by him, has more space even after consuming the 7 layers of planets) – Just like emperumAn as a small child could consume all of the world and still have space left in his stomach, he can be great yet he can stay comfortably in the minutest particle.
+- *karan* – who is firmly known by the most authoritative vEdham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. nammAzhwAr explains the convenience of bhagavAn‘s omni-presence in this pAsuram.
+
+*parandha thaN paravai uL nIr thoRum parandhuLan*  
+*parandha aNdam idhu ena nila visumbu ozhivu aRak*  
+*karandha sil idam thoRum idam thigazh poruL thoRum*  
+*karandhu engum parandhuLan ivai uNda karanE*
+
+Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent jIvAthmAs who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omnipresent being, consumed everything during samhAram (annihilation) and remained firm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दसवाँ पासुरम : इस पासुरम में  नम्माळ्वार भगवान के सर्व-व्यापकता को समझातें हैं।  
+
+*परंद तण परवै उळ नीर तोरुम परंदुळन *
+
+*परंद अंडम इदु एन निल विसुंबु ओळिवु अर*
+
+*करंद सिल इडम तोरुम तिगळ पोरुळ् तोरुं *
+
+*करंदु एंगुम परंदुळन इवै उंड करने *
+
+परमात्मा इस अखंड ब्रह्मांड में जितने सुख से हैं , उसी तरह शीतल सागर के हर बूँद में सूक्ष्म रूप में भी हैं।  हर छोटे से छोटे स्थान में हैं, और इन जगहों में उपस्थित स्व उज्जवल जीवात्माओ (इन जीवात्माओं के ज्ञान के पार )में भी हैं। सर्वव्यापी होने के कारण, सँहार के समय सर्वत्र भोग करके भी स्थिर रहें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मुऩ् पासुरत्तिल् सॊऩ्ऩ ऎम्बॆरुमाऩिऩ् व्याप्तियिऩुडैय सौगर्यत्तै अरुळिच्चॆय्गिऱार्।
+
+*परन्द तण् परवैयुळ् नीर्दॊऱुम् परन्दुळऩ्*  
+*परन्द अण्डम् इदु ऎऩ निल विसुम्बु ऒऴिवु अऱक्*  
+*करन्द सिल् इडम् तॊऱुम् इडम् तिगऴ् पॊरुळ् तॊऱुम्*  
+*करन्दु ऎङ्गुम् परन्दुळऩ् इवै उण्ड करऩे*
+
+ऎम्बॆरुमाऩ् ऎल्लाविडमुम् परन्द कुळिर्न्द कारणजलमाऩ एगार्णवत्तिल् ऒव्वॊरु अणुविलुम् पॆरिय इडमुडैय इन्द अण्डत्तिल् इरुप्पदुबोल सुरुक्कम् इल्लामल् इरुक्किऱाऩ्। पूमियिलुम्, मेलुलगङ्गळिलुम् ऒऩ्ऱुविडामल् मिग नुण्णियदाय् मिगच्चिऱिय इडङ्गळ्दोऱुम् इन्द इडङ्गळिल् ताऩे ऒळिविडक्कूडिय आत्माक्कळ्दोऱुम् मऱैन्दु ऎल्लाविडत्तिलुम् व्याप्तऩायिरुप्पवऩ्, इन्दप् पॊरुळ्गळै सम्हार निलैयिलुम् तऩक्कुळ्ळे अडक्किवैत्तुक् कॊण्डु ताऩ् स्तिरमाय् इरुन्दवऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**१०.पासुरम्- **ई पासुरदल्लि आऴ्वार् भगवानिन सर्व व्यापक गुणद अनुकूलतॆयन्नु विवरिसुत्तारॆ.  
+  
+**परंद तण् परवै उळ् नीर् तॊरुम् परंदुळन्  
+परंद अंडम् इदु ऎन निल विसुंबु ऒऴिवु अरक्  
+करंद सिल् इडम् तॊरुम् इडम् तिगऴ् पॊरुळ् तॊरुम्  
+करंदु ऎंगुम् परंदुळन् इवै उंड करने!**  
+  
+अवनु ई ब्रह्मांडदल्लि हेगॆ अनुकूलवागिरुवनो, हागॆये नैसर्गिक तंपाद समुद्रद ऒंदॊंदु नीरिन हनियल्लि कूड व्यापिसिरुत्तानॆ. बहळ पुट्ट स्थळदल्लि कूड अत्यंत सूक्ष्म रूपदल्लि व्यापिसिरुववनु. स्वयं कांतियुक्तवागिरुव जीवात्मदल्लि ऎष्टु सूक्ष्मवागि नॆलॆसिरुत्तानॆंदरॆ, आ जीवात्मरु अवनु अंतर्यामियागिरुवुदन्नु अरियुवुदिल्ल.  
+सर्व व्यापियाद ऎंपॆरुमान् प्रळयदल्लि सकलवन्नू संहार माडि दृढवागि इरुत्तानॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-**  नम्माळ्वारुलु ई पाशुरमुलो भगवान् यॊक्क सर्वव्यापकत्वान्नि वर्णिंस्तुन्नारु.
+
+परंद तण्‌ परवैयुळ्‌  नीर् तॊऱुं परंदुळन्  
+परंद अंडं इदॆन  निल विशुंबु ऒळिवऱ  
+करंद शिल्‌ इडंदॊऱुं  इडं तिगळ् पॊरुळ् ‌ तॊऱुं  
+करंदॆंगुं परंदुळन्  इवैयुंड करने
+
+ई विशाल विश्वंलो ऎंत सुलभंगा उंटाडो अंते सहजंगा समुद्रंलोनि प्रति नीटि बिंदुवुलोनू अति सूक्ष्मंगा कूडा उंटाडु. अतडु अति सूक्ष्म प्रदेशाललो कूडा व्यापिंचि उंटाडु. तानु व्यापिंचि उन्नट्टु ग्रहिंचलेनि जीवात्मललो कूडा उन्नाडु. अतडु सर्वांतर्यामिगा उंडि प्रळय कालमुलो अन्निंटिनी तनलोकि तीसुकुंटाडु.
+</details>
 </details>
 </details>

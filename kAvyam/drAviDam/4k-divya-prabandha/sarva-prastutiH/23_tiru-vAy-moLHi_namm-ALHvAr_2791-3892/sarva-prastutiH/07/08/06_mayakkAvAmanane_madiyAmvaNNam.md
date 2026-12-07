@@ -1,7 +1,6 @@
 +++
 title = "०६ मयक्का\\!वामनने\\! मदियाम्वण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३५ - ०६</summary>
 
 मयक्का\!वामनने\! मदियाम्वण्णम् ऒन्रु अरुळाय्  
@@ -14,7 +13,7 @@ title = "०६ मयक्का\\!वामनने\\! मदियाम्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मोहक ! वामन ! मत्य्-उद्भव-प्रकारम् एकम् अनुगृहाण, विस्मृति-भूत्वा वैशद्यं भूत्वोष्णं भूत्वा शीतं भूत्वा विस्मयो भूत्वा । विस्मयनीयो भूत्वा विजया भूत्वा कर्म भूत्वा फलं भूत्वा पुनश् च त्वम्, मोहको भूत्वा तव स्थितस्य प्रकारा एते कानि दुःखानि ॥ ६ ॥
 </details>
@@ -37,7 +36,7 @@ You yourself are confusion.
 Why do you cause us to be confused?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[रुपान्मोहप्रद|??]] ! सु-मतये वामनैकं दयेथाः
 शीतोष्णे च स्मृति-तद्-इतरे विस्मयो ऽस्माच् च भिन्नः ।
@@ -100,13 +99,13 @@ Caused unto Your Subjects by such (sporting) activities of Yours.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 विस्मरणादि-विरुद्ध-पदार्थ-विभूतिकस्य प्रकारम् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मोहक - "अमुको ऽयम्" इति विचारम् अन्तरा, यान् कांचनोपागतान् व्यामोहयत् । तत् क्व दृष्टम् ? इति चेत्, वामन - देव-कार्यं कर्तुं गतवांस् त्वं, ता देवताः पीडितवान् महाबलिः स्वयम् एवार्द्रमनस्को भूत्वा तव हस्ते जलधारां दत्त्वा स्वयम् एवानुकूलो यथा दद्यात् तथा [[P154]] तस्य व्यामोहं कृतवन् ! । 
 > "राजानं हृदयङ्गमं [[वश्वित्वा|वञ्चित्वा]] मनो द्रावयित्वे" (पेरियतिरु म॰ १०.६.१)  
@@ -117,7 +116,7 @@ Caused unto Your Subjects by such (sporting) activities of Yours.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विस्मृति और स्मृति इत्यादि विरुद्ध पदार्थ विभूति वाले सर्वेश्वर के स्वभाव का वर्णन, प्रस्तुत गाथा से किया जा रहा है ।
 
@@ -182,5 +181,97 @@ Caused unto Your Subjects by such (sporting) activities of Yours.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Saint enquires of the Lord whether He would keep even His votaries, unto Him solely devoted, bewildered like the demoniac Mahābali. May be, it is all part of His līlā (Sport) but what a lot of distress it brings on His subjects!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr becomes astonished enjoying emperumAn having contrasting aspects starting with forgetfulness, as his wealth.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mayakkA – Oh one who mesmerized mahAbali’s heart by your form, walk and speech                    vAmananE – Oh vAmana!  
+madhiyAm vaNNam – to grant knowledge (after eliminating my confusions)  
+onRu – one thing  
+aruLAy – mercifully explain;  
+ayarppu – forgetfulness  
+thERRamum – clarity  
+Ay – having at your disposal  
+azhal – heat  
+kuLir – coolness  
+Ay – having at your disposal  
+viyavu – amazement  
+viyappu – objects which cause amazement  
+Ay – having at your disposal  
+venRigaL – victorious abilities in this world  
+Ay – having at your disposal  
+vinai – deeds in the form of puNya (virtues) and pApa (vices)  
+payan – their respective results  
+Ay – having at your disposal  
+pinnum – further  
+thuyakku – the bewilderment of chEthanas in these aspects  
+Ay – having at your disposal  
+(nI – you)  
+ninRa – in this manner, being the enjoyer of such aspects  
+ARu – means
+
+(for the universe)  
+enna – what  
+thuyarangaL – kind of sufferings!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh vAmana who mesmerized mahAbali’s heart by your form, walk and speech! Mercifully explain one thing to me to grant me knowledge. You are having at your disposal, forgetfulness and clarity, heat and coolness, amazement and objects which cause amazement, victorious abilities in this world, deeds in the form of puNya and pApa and their respective results, and the bewilderment of chEthanas in these aspects. What kind of sufferings do your means of being the enjoyer of such aspects, cause to this universe!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mayakkA* – Oh one who mesmerizes anyone who approaches you irrespective of who they are!
+
+When asked “Where did we see that?” AzhwAr explains
+
+- *vAmananE* – Oh you who mesmerized mahAbali himself to willingly pour the water and give you the worlds after having his heart melted even though he was torturing the dhEvas (celestial beings) on whose behalf you went to him! As said in periya thirumadal “*mannai manam koLLa vanjiththu nenjurukki*” (emperumAn deceived mahAbali, the emperor to captivate his heart, by melting it).
+- *madhiyAm …* – You should bring clarity in me so that I don’t get confused between favourable and unfavourable aspects.
+- *ayarppAyth thERRamumAy* – He himself said in SrI bhagavath gIthA 15.15 “*maththa: smruthir gyAnam apOhanam cha*” (knowledge to identify any entity and forgetfulness originate from me). Being forgetfulness and clarity. Here, AzhwAr is not focussing contrasting aspects of emperumAn‘s wealth but the variegated nature of the same \[since contrasting aspects are already explained in thiruvAimozhi 6.3 “*nalguravum selvum*“\].
+- *azhalAyk kuLirAy* – coolness and heat.
+- *viyavAy viyappAy* – amazement and objects which cause amazement.
+- *venRigaLAy* – victories.
+- *vinaiyAyp payanAy* – puNya and pApa, and their respective result.
+- *pinnum nI thuyakkA* – Further, to cause bewilderment even in those who taken refuge in you, you give them anyathA gyAnam (understanding an object to be something else) and viparItha gyAnam (understanding the object’s attributes incorrectly).
+- *nI ninRa ARu* – The way you remain.
+- *iuvai enna thuyarangaLE* – You are having these as enjoyable sport; but these are causing us great sorrow.
+</details>
 </details>
 </details>

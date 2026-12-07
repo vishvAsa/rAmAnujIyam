@@ -1,7 +1,6 @@
 +++
 title = "०२ एपावम्\\! परमो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१३ - ०२</summary>
 
 एबावम्,परमे, येऴुलगुम्,  
@@ -33,7 +32,7 @@ to remove the curse that Nānmuhan had put on him:
 ऎन्थ भावनॆ\! ऎष्टु श्रेष्ठ\! ई बगॆय भावनॆगळन्नुण्टुमाडि, कृपॆयिन्द संरक्षिसुववरु यारु? बलुदॊड्ड पापवु तॊलगुवन्तॆ शिवनिगॆ भिक्षॆयन्नित्त गोपालनॆम्ब बलिष्ठगण्डु सिंहवल्लदॆये? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अपापान् विधायैष सप्तापि लोकान्
 अवन् सन् दया-वान् महा-पाप-मुक्त्यै ।
@@ -43,8 +42,10 @@ to remove the curse that Nānmuhan had put on him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-द्वितीयशतकम् ।  
-रुद्रस्य तस्य गुरुपातकमोचकोऽयं भिक्षाप्रदानकर एव च गोपसिंहः । योऽसौ पालुरतनोदपि सप्तलोकीं धन्यां स एव फलदोऽस्ति परः पुमान्नः ॥
+रुद्रस्य तस्य गुरु-पातक-मोचको ऽयं  
+भिक्षा-प्रदान-कर एव च गोप-सिंहः ।  
+[[यो७स् कृपाळुरतनोदपि|यो ऽसौ कृपाळुर् अतनोद् अपि]] सप्त-लोकीं  
+धन्यां स एव फलदो ऽस्ति [[परः पुमान्न- ॥|परः पुमान् नः ॥]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -191,7 +192,11 @@ Describe His glory, well beyond enumeration!
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ रुद्रनिगॆ महापातकवु होगुवन्तॆ भिक्षॆयन्नित्तु रक्षिसिद गोपकुलसिंहनाद श्रीकृष्णनल्लदॆ इन्नु यारु ताने सप्तलोक गळन्नू पापरहितवागुवन्तॆ माडि रक्षिसबल्लरु ? नम्म पापवु ऎन्त हुदु ? अवन आचिवाद माहात्मवन्नु नावु वर्णिसबल्लॆनॆ ? (नम्मन्नू अवने रक्षिसुवनु ऎन्दु भाववु
+[[P130]]
+
+[[वन्तॆ, रुद्रः, क्षय,|प्र॥ ??]] गोपाल-गोपालकनाद कृष्णनॆम्ब, आळ अण्टु - [[लवाद|बलवाद]] पुरुष-सिंह अये - अल्लदॆ, एलकुम् - सप्त-लोकगळन्नू, ई पावम् शॆयु - पाप-रहितवागुवन्तॆ माडि, अरुळाल् - तन्न कृपॆयिन्द, अळिप्पार् - [[रक्षिसु नवरु|रक्षिसुववरु]], आर् - यारु ? एपावम् - [[ऎन्नहपापवो|ऎन्तह पापवो]] (नम्मदु); परमे - इवन [[साति शायि|सातिशय]] [[माहात्मवन्नु|माहात्म्यवन्नु]] [[ऎल्लिसलु|एणिसलु]] नमगॆ साध्यवो? (इवने नम्म पापवन्नू कूड नाशपडिसि रक्षणॆ माडुव परम-पुरुषनु ऎन्दु भाववु.)
+
+ता॥ रुद्रनिगॆ महा-पातकवु होगुवन्तॆ भिक्षॆयन्नित्तु रक्षिसिद गोप-कुल-सिंहनाद श्री-कृष्णनल्लदॆ इन्नु यारु ताने सप्त-लोकगळन्नू पाप-रहितवागुवन्तॆ माडि रक्षिसबल्लरु ? नम्म पापवु [[ऎन्त हुदु|ऎन्तहुदु]] ? अवन [[आचिवाद|अचिन्त्यवाद]] [[माहात्मवन्नु|माहात्म्यवन्नु]] नावु [[वर्णिसबल्लॆनॆ|वर्णिसबल्लॆवॆ]] ? (नम्मन्नू अवने रक्षिसुवनु ऎन्दु भाववु)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -201,5 +206,97 @@ Describe His glory, well beyond enumeration!
 \(ii\) The Āḻvār feels very much vexed that, in the midst of his God-enjoyment, he should have to leave the track and tackle these deluded enquirers, wasting much precious time in explaining the much-too-obvious, the difference between a priceless gem and poor clay.
 
 \(iii\) The ill-effects of the sins committed by us, in a trice, can hardly be liquidated even after the sufferings of ages and yet it is the Lord’s redemptive grace that grinds them to a halt.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ए पावम्! परमे! एऴुलकुम्  
+ई पावञ्चॆय् तरुळाळिप्पारार्  
+[[P24]] मापावम् विट अरऱ्कुप् पिच्चैपॆय्  
+कोपाल् कोळरि एऱऩ्ऱिये.  
+
+E pAvam! paramE! Ezh ulagum I-pAvam seidu aruLAl aLippAr Ar mA pAvam viDa araRkup piccai pei gOpAla kOLari ERu anRiyE.
+
+ararRku mA pAvam viDa piccai pei gOpAlan kOL ari ERu anRi Ezh ulagum aruLAl I-pAvam seidu aLippAr Ar? E pAvam paramE! – Oh Lord! Why am I given the burden to state the obvious - Who else is there that can remove the sins of all the seven worlds and protect them, except the mighty and merciful gopAlan the Lion, Who, out of His great mercy, removed the great sin of rudra by giving His own blood as alms to rudra to fill the skull that was stuck to His hand, when rudra had acquired the sin of brahmahatti doSham for having plucked the head of brahmA! This is one of the pAsuram-s where AzhvAr is openly dismayed at the condition of people who not only do not know that BhagavAn is the One and Only Supreme Deity, but also go around and worship some of the other deities such as rudra as Supreme Deity, with scant respect to all valid pramANa-s. Instead of spending his time purely in Bhagavad anubhavam, AzhvAr feels openly sad that he has to spend time stating the obvious -that gopAlan is the One and Only Supreme Deity. Neither rudra - who had to be relieved of his sin of brahmahatti doSham by BhagavAn, nor the four-faced brahmA who lost one of his heads when it was plucked away by rudra, can even remotely be considered supreme deities.
+
+SvAmi deshikan captures the gist of this pAsuram with the words 'bhava durita haram' - (duritam - sin; bhava - rudra; hara - to take away, remove) - He who removed rudra's great sin of brahmahatti doSham - mA pAvam viDa araRkup piccai pei gOpAla kOLari.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says krishNa is the cause for anishta nivruththi (removal of unwanted aspects) and ishta prApthi (bestowing the desired aspects).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction. periyavAchchAn piLLai nicely coins the question as asked by AzhwAr “Is ‘others being non-controllers (dependents)’ not obvious that it needs to be separately discussed and established?”.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – When asked “Why are you saying ‘alladhu illai’ (there is no other controller)? Aren’t brahmA, rudhra et al also explained as controllers in some scriptures?”, AzhwAr says that when their situations are analysed one person gets his head cut off, and another person cut the head off; emperumAn is the one who removed the defects of both of them and so you tell me if they are controllers or he is the controller?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – very big  
+pAvam – sin (against one’s own preceptor)  
+vida – to be erased  
+araRku – for rudhra  
+pichchai pey – one who offered alms  
+gOpAla kOL ari ERu – the lion amongst those who are born in cowherd clan  
+anRiyE – if not  
+Ezhulagum – all worlds  
+eepAvam seydhu – to be with eradicated (eliminated) sins  
+aruLAl – out of his compassion  
+aLippAr – one who protects (by fulfilling the desires)  
+Ar – who?  
+EpAvam – how sad!  
+paramE – become my responsibility (to establish the supremacy of emperumAn)  
+E – showing dislike
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr asks “Who else can protect all the worlds out of compassion other than krishNa who is the lion amongst those are born in cowherd clan and the one who offered alms to rudhra to erase the effects of a very big sin?”. With dislike he says “How sad! It has become my responsibility (to establish the supremacy of emperumAn) \[which is already well established\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *EpAvam* – “E!” indicates “O!” (alas!) – abundance of distress.
+- *EpAvam* – AzhwAr says “We are forced to explicitly speak about the differences between diamond and dung”. He says “How sad! People have become so foolish that we are forced to try and establish the well-known supremacy of bhagavAn“.
+- *paramE* – bharam – responsibility; Instead of enjoying the divine auspicious qualities of bhagavAn, I am forced to explain his supremacy to others \[By definition, AzhwAr means one who is immersed in bhagavAn‘s qualities etc and has less inclination towards instructing others – It is only out of compassion to uplift others that they engage in instructing others\].
+- *Ezhulagum* – While the residents of the seven worlds engage in accumulating more and more sins,
+- *IpAvam seydhu* – to eradicate their sins
+
+Without the jIvAthmAs requesting emperumAn to help them,
+
+- *aruLAl* – out of his unconditional unsolicited grace
+- *aLippAr Ar* – Who will protect these souls? These sins can be eradicated only by his grace and not by their self-effort or atonement. When they try on their own, they will only end up increasing the sins. Instead of saying “*aLippAn ivan*” (emperumAn is the protector), AzhwAr is saying “Who will protect?” – this is to convince them when they are situated in sathvam (goodness) so that they would accept saying “Only the one about whom you are speaking about” . This is explained in SrI rAmAyaNam uththara kANdam “*pAvanssarvalOkanAm thvamEva*” (SrI rAma! You are the one capable of removing the sins and purifying every one) and SrIvishNu purANam 1.22.19 “*nahi pAlana sAmarthyam ruthE*” (No one has the ability to protect other than vishNu who is the supreme controller of everyone). His helping everyone is well-known.
+- *mA pAvam vida* – to eradicate the great sin. “*Anaikkum thanakkuth thakka vAdhamiRE*” (an elephant would have problem that matches its size – this is to identify the nature of sins committed by great personalities). In comparison with others, rudhra is distinct when it comes to gyAnam (knowledge) and Sakthi (capability); But using such knowledge and ability, he became a sinner by plucking the head of brahmA who is the master of the (material) universe \[the universe which is under his control – there are innumerable universes each one having a brahmA as the leader\]. To be relieved of the great sin that is identified in mathsya purANam “… *vAmAngushtanakAgrENa chinnam thasya SirO mayA*” (Siva says – “the head of brahmA was plucked by me using my left hand thumb finger nail”).
+- *araRkup pichchai pey gOpAla kOLari ERu* – Though rudhra is the annihilator \[appointed by bhagavAn with great authority/responsibility\], he committed a sin and still bhagavAn rescued him from that situation during bhagavAn‘s incarnations in this mortal world.  gOpAla (krishNa as cow-herd boy) term is used here to indicate that irrespective of the greatness of these dhEvathAs and whatever humble form SrIman nArAyaNan assumes, SrIman nArAyaNan is the only protector.
+- *gOpAla kOL ari ERu* – kOL – pride; kOL (extension of koL) – one who overrules the detractors. The pride of being the leader of cow-herds even though he is the leader of nithyasUris (eternally servitors in paramapadham). Should we call those who get trapped in danger as ISwara (controller) or should we call the one who rescues them from such danger as ISwara?
+</details>
 </details>
 </details>

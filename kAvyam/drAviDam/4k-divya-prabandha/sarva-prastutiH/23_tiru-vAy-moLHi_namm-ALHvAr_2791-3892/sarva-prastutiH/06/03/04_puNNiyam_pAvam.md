@@ -1,7 +1,6 @@
 +++
 title = "०४ पुण्णियम् पावम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६८ - ०४</summary>
 
 पुण्णियम् पावम्  
@@ -18,7 +17,7 @@ title = "०४ पुण्णियम् पावम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पुण्यं पापं संश्लेषो [[विश्लेषश्च वं|विश्लेषश् च]] भूत्वा स्मृति-विस्मृती च भूत्वा सद्-असत्-तया ऽसच् च भूत्वा स्थितस्य ।  
 दृढ-गृह-परिवृतं तिरुविष्णगरम् आश्रितस्य उपकारकस्य, कृष्णस्य भोग्य-कृपम् एव पश्यत कैतवम् एव ॥ ४ ॥
@@ -39,7 +38,7 @@ the ruler of all the three worlds surrounded by strong palaces,
 पुण्य-पापगळु, कूडिकॆ, अगलिकॆगळु ऎम्ब इवुगळॆल्लवू आगि, आलोचनॆयागि \(नॆनपागि\) मरॆवागि, ’उण्टु’ ऎन्दागि, ’इल्ल’ ऎन्दागि, अवु यावुदू अल्ल ऎन्दागि, दृढवाद महडि मनॆगळिन्द सुत्तुवरिदिरुव तिरुविण्णहर् अन्नु शेरिरुव स्वामियाद अत्याकर्षकन परमभोग्यवाद कृपॆयन्ने कण्डुकॊळ्ळिरि. \(मिक्क ऎल्लवू\) वञ्चनॆये? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पुण्यं पापं च संश्लेषणम् अभिमत-विश्लेषणं चेह भूत्वा
 स्मृत्य्-आत्मा विस्मृतिश् चाप्य् अखिल-विसदृशो ऽभाव-भावौ च भूत्वा ।
@@ -104,13 +103,13 @@ To all these unattached; should this solid truth are one-question?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 पुण्य-पापादि-तया स्वामिनो विशेषण-त्वेन भासमाना विभूतिः सर्वापि तस्य कृपया बभूवेति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 पुण्यं पापम् - सुख-साधनं पुण्यम्, दुःख-साधनं पापम् । संश्लेषो विश्लेषः - पुण्य-फलं संश्लेषः, पाप-फलं विश्लेषः । स्मृतिर् विस्मृतिः - अभिमत-विषये स्मृतिः, अनभिमत-विषये विस्मृतिः । सद्-असत्-तया -- अस्ति-शब्द-वाच्यतया, नास्ति-शब्द-वाच्यतया । स्थितस्य - सद्भावासद्भाव-रूपतयेति वा । चेतनाचेतन-रूपतयेति वा । असच् च भूत्वा पुण्य-पापादि-नियामकस्य तेषाम् अवश्यस्य । दृढेत्यादि - 'वासुदेव-गृहं त्व् एकं न प्लावयति सागरः'[^44_1] इत्य् उक्त-प्रकारेण, प्रलय-काले ऽप्य् अविनाश-रूप-[[दाढ्यं|दार्ढ्य]]-वद्भिः गृहैः परिवृते तिरुविष्णगरे नित्य-वासं कुर्वत उपकारकस्य कृष्णस्य । भोग्य-कृपम् एव - पुण्य-पापादि-रूपाणि तस्य विभूतित्वेन भासमानानि सर्वाणि तस्य कृपया बभूवुः । पापम् अपि तस्य कृपया किम् ? इति चेत्, तद् अपि तथैव चेतनस्य पूर्व-कर्मानुगुणम् एव प्रवर्तकत्वात् तद् अपि तत्-कृपयैव भवेत् । सर्वम् अपि क्रियताम्, दुष्कृतं तस्य कृपयेत्य् असङ्गतम् ? इति चेत्, दुःखं प्रदर्श्य सन्ताप्य [[P44]] सन्मार्गे प्रवर्तनात् सम्भवेत् । भोग्य-कृपाम् - निर्हेतुक-[[विषयोकारम्|विषयीकारम्]] । कैतवम् एव - मयोक्ते ऽत्रार्थे ऽर्थवादो नास्ति । पश्यत - यूयम् अपि सर्वे पश्यत । यद्वा, कैतवम् एव - कृत-कम् इत्य् अर्थः, क्रियमाणं सर्वं तस्य निर्हेतुक-विषयीकारेण ॥ ४ ॥
 
@@ -119,7 +118,7 @@ To all these unattached; should this solid truth are one-question?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पुण्य और पापइत्यादि रूप होने से, वाली सारी विभूति, उन की कृपा से ही उत्पन्न हुई है; रहा है ।
 सश्वर के विशेषण रूप में भासित होने
@@ -179,5 +178,89 @@ To all these unattached; should this solid truth are one-question?
 श्रीदिव्य पुरियल्लि, शेर् -नित्यवासमाडुव, पिर्रा-सर्वॆश्वरनागिरुव, कर्ण - श्रीकृष्णन, इन्नरुळे - भोग्यतमवाद कृपॆयन्नॆ, कण्णु कॊर्णिकळ् – उत्तारकवॆन्दु ऎणिसिरि. कैतवमे-इदु कपटवो ? (इदे परमार्थवॆन्दु तिळियिरि.)
 
 ता॥ पुण्यपापगळू, संश्लेषविश्लेषगळू, स्मरणविस्मरणगळू, सद्भावासद्भावगळू, ताने आगि अकवश्यनागिरुव श्रीदिव्य पुरीश्वर नाद श्रीकृष्णन कृपातिशयवन्ने उत्तारकवॆन्दु ऎणिसिरि! इदु कपटवे ? (इदे परमार्थवॆन्दु तात्पर)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “All his wealth/forms which appear in the form of puNyam (virtues), pApam (vices) etc, were created due to his mercy; you can analyze and understand that none of those is false “.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “The radiant glories which were explained previously are all krishNa’s nirhEthuka krupai (causeless mercy) who is having all objects which have puNyam and pApam as his wealth”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puNNiyam pAvam – puNyam and pApam which lead to desirable and undesirable results respectively  
+puNarchchi pirivu – the union and separation with such results  
+enRu – that  
+ivai Ay – being these  
+eNNam – thoughts about such union and separation  
+Ay – being  
+maRappAu Ay – being the forgetful state about the same  
+uNmai Ay inmai Ay – being the existence and non-existence of those aspects  
+allan Ay – being free from bondage of such aspects  
+thiNNam – firm  
+mAdangaL – mansions  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – reached \[descended\]  
+pirAn – supreme lord  
+kaNNan – krishNa’s  
+in – greatly enjoyable, without any expectation  
+aruLE – mercy only  
+kaNdu koNmingaL – know that this is the glorious means which was explained previously.  
+kaithavamE – is there any mischief in this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The supreme lord krishNa, who is residing in thiruviNNagar which is surrounded by firm mansions, is puNyam and pApam which lead to desirable and undesirable results respectively, the union and separation with such results, the thoughts about such union and separation, the existence and non-existence of those aspects, and is free from bondage of such aspects; know that, such emperumAn’s greatly enjoyable mercy only which does not expect anything, is the glorious means which was explained previously. Is there any mischief in this? Implied that, this is the highest truth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puNNiyam pAvam* – puNyam which is means to joy and pApam which is means to sorrow,
+- *puNarchchi pirivu* – union which is result of puNyam and separation which is result of pApam.
+- *eNNamAy maRappAy* – Remembrance in desired aspects and forgetfulness in undesired aspects.
+- *uNmaiyAy inmaiyAy* – Being what is explained by the words “asthi” (exists) and “nAsthi” (does not exist). Also explained as existence and non-existence. Also explained as chEthanas (sentient beings) and achEthanas (insentient objects).
+- *allanAy* – Being the controller of puNyam and pApam, and not being bound by them.
+- *thiNNam …* – krishNa, the benefactor who has descended to thiruviNNagar which is surrounded by firm mansions which will not be destroyed even during deluge as said in SrIvishNu purANam 5.38.9 “*vAsudhEva gruham dhvEkam naplAvayathi sAgara:*” (the ocean \[which breached its shores\] did not destroy krishNa’s palace alone).
+- *innaruLE* – Everything which appears as his wealth/forms in the form of puNyam and pApam, occurs due to his mercy. Is pApam too his mercy? Yes – since it occurs based on chEthana’s previous karma, that is also his mercy only. Irrespective of what he does, can bad things happen due to his mercy? As he shows the bad effects to reform the individual and lead him into good path, that can also be considered as part of his mercy.
+- *in aruL* – Causeless pursuit \[merciful act towards the jIvAthmA to accept it\].
+- *kaithavamE* – There is no exaggeration in what I explain here.
+- *kaNdu koNmingaL* – You all can see for yourself.
+
+Alternatively,
+
+- *kaithavamE* – all that are kruthaka (this world which is recreated during partial deluge), are created due to his causeless pursuit.
+</details>
 </details>
 </details>

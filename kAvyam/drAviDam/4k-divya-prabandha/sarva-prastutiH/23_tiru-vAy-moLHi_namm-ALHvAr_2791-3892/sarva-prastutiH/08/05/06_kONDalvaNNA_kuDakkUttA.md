@@ -1,7 +1,6 @@
 +++
 title = "०६ कॊण्डल्वण्णा\\! कुडक्कूत्ता\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१२ - ०६</summary>
 
 कॊण्डल्वण्णा\! कुडक्कूत्ता\! विनैयेन्कण्णा\! कण्णा\! ऎन्  
@@ -14,7 +13,7 @@ title = "०६ कॊण्डल्वण्णा\\! कुडक्कूत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मेघ-वर्ण [[कुम्भनतर्क|कुम्भ-नर्तक]] पापिष्ठस्य मम नेत्र-कृष्ण !, मद्-अण्ड-नायकेति ममेशनायाक्रुश्याह्वयामि चेत् । व्योम-तले वा भूमौ वा विस्तृत-जल-समुद्रे वा ऽन्यत्र वा, दास-भूतस्य मम तव चरण-दर्शनायैकस्मिन् दिने आगत्य प्रादुर्भव ॥ ६ ॥
 </details>
@@ -36,7 +35,7 @@ so that I, your devotee, can see your ankleted feet.
 दिन बन्दु नन्न मुन्दॆ काणिसिकॊळ्ळबारदे?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वार्मुग्-वर्ण ! घटी-नटाघ-जलधेर् मे नेत्र ! कृष्णास्मदी-
 शाण्डानाम् अधिपेति पातुम् इह माम् आक्रुश्य चेद् आह्वये ।
@@ -90,13 +89,13 @@ For me to behold your lovely feet.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 तव सौन्दर्यादीनि स्मृत्वा 'पश्येयम्' इति क्रोशन्न् अहं यथा द्रक्ष्यामि तथा यत्र कुत्रचिद् आगत्याविर्भवेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 मेघ-वर्ण – दर्शन-मात्रेण श्रमं निवर्तयता विग्रहेण युक्त ! | कुम्भनर्तक-मनोहारि-चेष्टितवन् । पापिष्ठस्य मम नेत्र-कृष्ण - मम दृष्टि-भूत हे कृष्ण । पापिष्ठस्य – नेत्रापगम-प्रयोजकं पापम् अकरवम् ।
 मद्-अण्ड-नायकेति - - मम विषयीकारायाण्डाधिपति-भूत । यथा कल्याण-गुण-योग आश्रितार्थो भवति, तथा विभूति-योगश् च स्वार्थ इति तिष्ठति । ममेशनाय - कस्मैचित् प्रयोजनान्तरायाह्वयामि किम् ? मम [[नित्यकैडूर्य|नित्य-कैङ्कर्यं]] स्वी-कर्तुं ।
@@ -108,7 +107,7 @@ For me to behold your lovely feet.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! आपके सौन्दर्य प्रभृति का स्मरण कर 'उनका प्रत्यक्ष दर्शन करू" इस अभि- लाषा से क्रन्दन करने वाला मैं जिस प्रकार दर्शन कर सकूँ उस प्रकार जहाँ पर भी हो प्रगट होने की कृपा करें; यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -169,5 +168,96 @@ For me to behold your lovely feet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Where there is a will, there is a way. The Āḻvār feels poignantly why the Lord, who could, if He so wills, come from anywhere, does not present Himself before him. He could manifest Himself right from the space above, come down from Heaven in all that transcendent splendour, from the Earth where He had already incarnated as Rāma and Kṛṣṇa or from the vast ocean, the Vyūha, the seat of all His creative activities, or from any of the Pilgrim centres, in His Iconic manifestation or from anywhere else, being all-pervasive, in every post and pillar. The Lord’s feet constitute the Āḻvār’s source of subsistence and it is only to behold them and render service at those very feet that the Āḻvār is inviting the Lord to appear before him, at least one day.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “As I think about your beauty etc and call out saying ‘I want to see you’, you should mercifully come and appear somewhere for my upliftment”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNdal – like a cloud (which removes fatigue)  
+vaNNA – oh one who is having form!
+
+(not just the beauty)  
+kudak kUththA – Oh one who dances with pots (which is heart-captivating)!  
+vinaiyEn – for me who is having the sin (to be unable to see and enjoy that)  
+kaNNA – Oh one who is the vision!  
+kaNNA – Oh one who descended as krishNa (to manifest your obedience towards the devotees)!  
+en – to be my attainable goal  
+aNda vANA – Oh one who remains as the controller of paramapadham!  
+enRu – in this manner (mentioning your basic nature, repeatedly)  
+ennai – me  
+ALa – to enslave  
+kUppittu – calling out (due to my great sorrow/urge)  
+azhaiththakkAl – When I call
+
+(like a dark cloud)  
+viN than mEl thAn – being in paramapadham  
+maN mEl thAn – or being in this world (as incarnations and archA vigrahams)  
+viri nIr kadal thAn – or being in kshIrArNavam (as vishNu, who is the source of the incarnations)  
+maRRuth thAn – or being in my heart (as antharyAmi)  
+thoNdanEn – me who is greatly desirous  
+un – your  
+kazhal – divine feet  
+kANa – to see  
+oru nAL – one day  
+vandhu – come  
+thOnRAy – and be present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When I call out for you to enslave me in this manner saying “Oh one who is having cloud like form! Oh one who dances with pots! Oh one who is the vision for me, who is having sin! Oh one who descended as krishNa to be my attainable goal! Oh one who remains as the controller of paramapadham!” one day you come and be present for me who is greatly desirous to see your divine feet,  being in paramapadham or being in this world or being in kshIrArNavam or being in my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdal vaNNA* – Oh one who has a form which will remove the fatigue of those who see you!
+- *kudak kUththA* – Oh one who has heart-captivating activities!
+- *vinaiyEn kaNNA kaNNA* – Oh krishNa who is my vision!
+- *vinaiyEn* – I have committed sin to lose my vision.
+- *en aNda vANA enRu* – Oh one who became the lord of the universe to accept me! AzhwAr says “Just as his being with auspicious qualities is for the sake of his devotees, his having wealth of these spiritual and material realms is for me”.
+- *ennai ALa* –  Am I calling you for any worldly benefits? Am I not calling you for engaging me in eternal service?
+- *kUppittu azhaiththakkAl* – Are you delaying your arrival thinking I can wait to attain you in due course of time? Are you thinking “let me go in due course of time” and remaining there even after hearing my sorrowful cry?
+- *viN than mEl thAn* – You can appear in the sky where the water-filled cloud is moving around.
+- *viN than mEl thAn* – You can appear in front of me manifesting your presence as in paramapadham.
+- *maN mEl thAn* – You can appear by incarnating \[in this world\].
+- *viri nIr kadal thAn* – You can appear in front of me manifesting your merciful reclining posture in kshIrAbdhi. (milky ocean)
+- *maRRuth thAn* – You can appear in front of me as you appeared from within the pillar (as narasimha) or as you appeared for the elephant, gajEndhrAzhwAn.
+- *thoNdanEn* – I who am desirous in serving your divine feet.
+- *un kazhal kANa* – To see your divine feet which sustain me.
+- *oru nAL vandhu thOnRAyE* – Am I insisting that you do this (showing me your divine feet) for many days? To sustain me, you should mercifully appear one day.
+</details>
 </details>
 </details>

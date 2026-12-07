@@ -1,7 +1,6 @@
 +++
 title = "०५ निन्रवॊन्रैयुणर्न्देनुक्कु अदनुळ्नेर्मैयदुविदुवॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४४ - ०५</summary>
 
 निन्रवॊन्रैयुणर्न्देनुक्कु अदनुळ्नेर्मैयदुविदुवॆन्रु  
@@ -14,7 +13,7 @@ title = "०५ निन्रवॊन्रैयुणर्न्देन�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्थितम् एकं ज्ञातवतो मम तत्र वैलक्षण्यं तद् इदम् इति, एकम् अपि केषाम् अपि ज्ञातुम् अशक्यं [[ज्ञान उपरि|ज्ञाने उपरि]] साक्षात्कारो दुर्लभः । गत्वा गत्वा परात् परं केनापि रहितम् अतीव सङ्ग-रहितम्, समीचीनम् असमीचीनम् इति ज्ञातुम् अशक्यं सम्यग्-ज्ञानम् अतिक्रान्तम् ॥ ५ ॥
 </details>
@@ -35,7 +34,7 @@ yet it is a good thing and abides even beyond knowing.
 शरीर, बुद्धि, अहङ्कार मुन्तादुवॆल्ल अळिदरू, तानु अळियद आत्म ऎम्ब स्वरूपवन्नु स्वामिय कृपॆयिन्द नानुअरितॆनु. अदु बहळ सूक्ष्मवागियू, विलक्षणवागियू इरुमदरिन्द, ऎन्थाज्ञानिगळू, मुञ्चॆइद्द वस्तुगळन्तॆ इरुमदॆन्दो, ईग इरुव वस्तुगळन्तिरुमदॆन्दो गुरु गळ बळि व्यासङ्गमाडियो केळियो अथवा तावे अध्ययनमाडियो अरियलागद्दु, ज्ञानि गळिन्द केळि मननमाडियू अरियलु साध्यवागद्दु, अदुहीगिदॆ ऎम्बुदन्नु नानु हेगॆ अरितॆ ऎन्दरॆ, शरीरवन्नु, प्राणवन्नु, मनवन्नु (पञ्चकोशगळन्नू) ऒन्दर हिन्दॊन्दरन्तॆ दाटि, अम गळिगिन्तलू, इदु भिन्नवागिरुमदॆन्दू अल्लि सूक्ष्मवागिरुमदॆन्दू, अमगळ सम्बन्धविल्लदॆयू इदु तन्नकार्यवन्नु माडुमदक्कॆ शक्तवादुदॆन्दू अरितॆ. रूप, रस, गन्ध मुन्ताद इन्द्रियगळ कार्यगळिन्दलू, आत्मस्वरूपवन्नु अरियलागदु ऎन्दू नानु तिळिदुकॊण्डॆ”. ऎन्दु आऴ्वाररु ऒप्पिकॊळ्ळुत्तारॆ. निज आत्मस्वरूपवन्नु अरियलु नम्मन्था सामान्यदिन्द साध्यविल्ल. आदरॆ आऴ्वा ररिगिदु साध्य.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 एकं स्थैर्यात् स्थितं मे तम् अवगतवतां तद्-गतं सूक्ष्मकं वै-
 लक्षण्यं दुर्ज्ञम् एतत् तद् इति किम् अपि \*केषां च विज्ञाय पश्चात् ।
@@ -91,7 +90,7 @@ Unto me, in its true perspective, my soul.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 "पूर्वम् - भगवत्-प्रकारतया ऽऽत्मानुसंहितः; एतद्-उपरि चतसृभिर् गाथाभिः - पट-गतं शौक्ल्यं विभज्य निष्कर्षक-शब्दं प्रयुज्य यथा व्यवह्रियते, तथा 'मत्-स्वामिने' (स॰ ८.८.५) इति गाथा-पर्यन्तं केवलात्म-स्वरूपम् उच्यते" इति गोविन्दाचार्योक्तिः ।  
 आण्डान्[^8_5_5] 'प्रकार-वेशे गच्छति' इत्य् अवदत् । 'स्थितम् एकम्' इत्य् अत्र - भगवत्-प्रसादेन मया ज्ञातम् इदम् आत्म-वस्तु केनापि ज्ञातुं न शक्यते, कथंचिज् ज्ञाने ऽपि साक्षात्-कर्तुं न शक्यत इत्य् आह ।
@@ -100,7 +99,7 @@ Unto me, in its true perspective, my soul.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्थितम् एकम् — [[देहेन्द्रियमनः|देहेन्द्रिय-मनः-]]प्राण-धीभ्यो ऽन्यम्, [[नाशकालेऽविनश्यन्तमेक- रूपम्|नाश-काले ऽविनश्यन्तम् एक-रूपम्]], एतेषां नियन्तारम्, [[विलक्षणमात्मानम्|विलक्षणम् आत्मानम्]] । ज्ञातवतो मम — विचारितवतो मम । "उच्छ्राय-शून्यम् उच्छ्रयद्-आनन्दवान" इति तस्य कल्याण-गुणेषु प्रविष्टः, अत [[एतत्पूर्व|एतत्-पूर्वं]] खद्योत-सदृशे आत्म-वस्तुनि [[चक्षुर्न|चक्षुर् न]] निहितवान् परिकरो ऽपि [[भक्तिरूपज्ञानमत|भक्ति-रूप-ज्ञानम् अतः]] [[एतदनुसंधानस्यावकाशं|एतद्-अनुसन्धानस्यावकाशं]] न लब्धवान् । [[एतद्विचारितवत|एतद्-विचारितवत]] एतस्य प्रकारः कीदृशः ? [[इत्याह-तत्र|इत्य् आह — तत्र]] वैलक्षण्यम् — तत्र विद्यमानं वैलक्षण्यम् । तदिदमिति — अनुभूतानां प्रकार इति वा अनुभूयमानानां प्रकार इति वा न [[शक्यमित्यर्थः :|शक्यम् इत्य् अर्थः ।]] [[केषामप्येकमपि|केषाम् अप्य् एकम् अपि]] ज्ञातुम् अशक्यम् — [[सर्वप्रकारेणातिशयितज्ञानानामप्येकदेशोऽपि|सर्व-प्रकारेण अतिशयित-ज्ञानानाम् अप्य् एक-देशो ऽपि]] न ज्ञातुं शक्यः । [[ज्ञान उपरि|ज्ञाने उपरि]] साक्षात्कारो दुर्लभः — "ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च" (भ॰ गी॰ ११.५४) [[इत्युक्तप्रकारेण|इत्य् उक्त-प्रकारेण]] ज्ञातुं न शक्यते । ज्ञाने जाते ऽपि पश्चात् [[पश्चात्साक्षात्कर्तुं|साक्षात्कर्तुं]] न शक्यते । गत्वा [[गत्वोत्तरोत्तरं|गत्वोत्-तरोत्तरं]] परत्वेन [[स्थितेभ्योऽन्नमयप्राणमयमनोमयेभ्यः|स्थितेभ्यो ऽन्नमय-प्राणमय-मनोमयेभ्यः]] परम् । केन अपि [[रहितमतीव|रहितम् अतीव]] [[सङ्गरहितम्-|सङ्ग-रहितम् —]] तेषां [[स्वभावेष्वेकेनापि|स्वभावेष्व् एकेन अपि]] रहितं तैः सह [[संगेन|सङ्गेन]] [[सम्यग्रहितम्|सम्यग् रहितम्]] । [[समीचीनमसमीचीनमिति|समीचीनम् असमीचीनम् इति]] ज्ञातुम् अशक्यम् — देहः, [[देहादिन्द्रियं|देहाद् इन्द्रियं]] ततो मनः, ततः प्राणः [[इत्येकैकस्माद्ययैकैकं|इत्य् एकैकस्माद् यथा एकैकं]] [[वैलक्षण्यव- द्भवति|वैलक्षण्यवद् भवति]], तथा [[प्राकृतवत्समीचीनमसमीचीनमिति|प्राकृतवद् समीचीनम् असमीचीनम् इति]] ज्ञातुम् अशक्यम् । सम्यक् — [[स्वतोर|स्वत एव]][^8_5_2] [[व्यावृ- त्तम्|व्यावृत्तम्]] । [[ज्ञानमतिक्रान्तम्|ज्ञानम् अतिक्रान्तम्]] — [[ऐन्द्रियकज्ञानस्यागोचरम्|ऐन्द्रियक-ज्ञानस्य अगोचरम्]] । पूर्वेषाम् एतेषां मिथो वैलक्षण्ये ऽप्य् एक-प्रमाण-गम्यत्व-रूपं [[साम्यमस्ति|साम्यम् अस्ति]] तद् अपि [[नास्तीत्युच्यते|नास्तीत्य् उच्यते]] । एवम् अस्यां गाथायाम् — [[सांख्ये|साङ्ख्ये]] [[तत्त्वसंख्यानक्रमेणात्मस्वरूपाभिधानप्रकारः|तत्त्व-सङ्ख्यान-क्रमेणात्म-स्वरूपाभिधान-प्रकारः]], तस्य ज्ञाने [[प्रयासश्वोक्तः|प्रयासश् च उक्तः]] ॥ ५ ॥
 
@@ -110,7 +109,7 @@ Unto me, in its true perspective, my soul.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवत्कृपा से मेरे द्वारा ज्ञात यह आत्मवस्तु, किसी से जाना नहीं जा सकता; कथञ्चित् जान लेने पर भी उसका साक्षात्कार दुर्लभ है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -182,5 +181,98 @@ Neither by speech nor by any process of thought would it be possible to disclose
 The soul is thus, by itself, a unique entity (truth), characterised by its own special attributes of intelligence (jñāna) and bliss (ānanda).
 
 As the illustrious Ācārya Empār would put it, in the preceding songs, the soul was referred to as an appendage to the Lord, His dependent, an attribute (viśeṣaṇa), the Lord being the substance (viśeṣya); in the four songs commencing from this one, the soul is dealt with as a singular entity, characterised by its own attributes of intelligence (jñāna) and bliss (ānanda).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “This AthmA (self) which I realised by bhagavAn‘s prasAdham (mercy) cannot be known by anyone; even if known, it cannot be realised”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. embAr mercifully explains “Previously – AthmA was explained as bhagavAn‘s prakAram (form/attribute); from here onwards, just as the whiteness on a cloth will be explained separately using separate words, up to the pAsuram ‘*em pemmAnOdu*‘, AthmA’s distinctive nature is explained”. mudhaliyANdAn says “AthmA is explained as prakAram of  bhagavAn”. In the AthmA which is explained as “*ninRa onRai*“, it is highlighted by AzhwAr “this AthmA which is seen by bhagavAn’s mercy, cannot be known by anyone and even if one knows about it with great efforts, one cannot see it”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Unlike achith (insentient objects) which are perishable and are in variegated forms)  
+ninRa onRai – AthmA which is eternal (and made of knowledge only)  
+uNarndhEnukku – for me who saw it (as he showed as his prakAra (form))  
+adhanuL – its  
+nErmai – subtle, distinguished nature  
+onRum – any
+
+(in any form)  
+oruvarkku – even for those who are fully knowledgeable  
+adhu idhu enRu – to be in a particular manner
+
+(as realised or experienced as one among the same species)  
+uNaral AgAdhu – cannot be known (through SravaNam (hearing), mananam (meditation) etc);  
+uNarndhum – even if known (with great efforts)  
+mElum – even while gone upto the level of samAdhi (trance)  
+kANbu aridhu – will be difficult to see directly;
+
+(for me who saw him as he showed himself to me) (in body, senses, mind, vital air, knowledge)  
+param paramAy – going further over every entity  
+senRu senRu – passing through  
+yAdhum – with their nature (such as change)  
+inRi – without having  
+thEyndhu – being very subtle  
+aRRu – eliminating (their connection)  
+nanRu thIdhu – having virtues and vices (which occur based on their desires)  
+enRu – as  
+aRivu aridhu Ay – being difficult to know  
+nanRu Ay – having distinguished knowledge and bliss ( which is distinguished in all manners)  
+gyAnam – for the knowledge (which supports them)  
+kadandhadhu – beyond.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The AthmA which is eternal and seen by me – its subtle, distinguished nature cannot be known  to be in a particular manner even for those who are fully knowledgeable; even if known and pursued up to the level of samAdhi, it will be difficult to see it directly; passing through and going further over every entity (namely body, senses, mind, vital air, knowledge), without having any change, being very subtle and eliminating the connection with such entities, being difficult to know as having virtues and vices, having distinguished knowledge and bliss, the AthmA remains beyond the reach of knowledge. In this pAsuram, the distinguished nature of AthmA is explained through the philosophy of sAnkhya.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninRa onRai* – The AthmA which is different from body, senses, mind, vital air and knowledge, the one which remains alive in a singular form even when these perish, being the controller for these, and distinguished.
+- *uNarndhEnukku* – For me who analysed. Since AzhwAr is the one who immersed in emperumAn’s auspicious qualities as said in thiruvAimozhi 1.1.1 “*uyarvaRa uyarnalam*” (most superior, auspicous qualities), he did not focus on the nature of the self which appears like firefly in front of emperumAn, until now; since his tools are gyAna in the form of bhakthi, he did not have time to engage in self.
+
+When asked “How did you feel about it when you analysed it?” AzhwAr says,
+
+- *adhanuL nErmai* – It’s greatness.
+- *adhu idhu enRu* – It cannot be known as what is realised or experienced.
+- *onRum oruvarkku uNaral AgAdhu* – Even for those with great knowledge, the slightest aspect of it cannot be understood.
+- *uNarndhu mElum kANbaridhu* – As said in SrI bhagavath gIthA 11.54 “*…* *gyAthum dhrashtum cha thathvEna …*” (Oh arjuna! One who roasts the enemies! Only with the assistance of bhakthi, I, like this, can be truly known, seen and attained), it cannot be known, and even if known, it cannot be seen.
+- *senRu senRu param paramAy* – Going step by step, being greater than one after the other. Being beyond the different layers such as annamaya (layer of body), prANamaya (layer of vital air) and manOmaya (layer of mind).
+- *yAdhum inRith thEndhaRRu* – Not having any of their qualities \[such as change etc\] and being totally disconnected from them.
+- *nanRu thIdhu enRu aRivaridhAy* – As senses are greater than body, mind is greater than senses, vital air is greater than mind and so on, it will be difficult to be comprehended as good or bad based on material conceptions.
+- *gyAnam kadandhadhE* – Will be beyond the knowledge acquired through senses. In achith (matter), though each entity is distinguished from one another, they have equality in being perceivable by physical senses; even that is not possible for AthmA. Thus, in this pAsuram, the manner in which the AthmA is described in sAnkhya philosophy through entity numbering system, and the difficulty in understanding the same are explained.
+</details>
 </details>
 </details>

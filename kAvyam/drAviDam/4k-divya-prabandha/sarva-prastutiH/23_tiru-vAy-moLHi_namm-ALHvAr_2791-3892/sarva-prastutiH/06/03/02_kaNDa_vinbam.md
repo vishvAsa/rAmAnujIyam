@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्ड विन्बम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६६ - ०२</summary>
 
 कण्डविऩ्पम् तुऩ्पम् कलक्कङ्गळुम् तेऱ्ऱ मुमाय्,  
@@ -14,7 +13,7 @@ title = "०२ कण्ड विन्बम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दृष्ट-सुखं दुःखं क्षोभा वैशद्यं च भूत्वा, कोपः प्रसाद आतपश् छाया च भूत्वा स्थितस्य ।  
 द्रष्टुम् अशक्यस्य स्वामिनो ममेशानस्य ग्रामः, स्वच्छ-तरङ्गवद्-नदी-परिवृतं तिरुविष्णगरं समीचीन-नगरम् ॥ २ ॥
@@ -34,7 +33,7 @@ surrounded by water with clear waves:
 लोकिगरु कण्ड सुखदुःखगळु, भयसङ्कटादिगळु तिळिवळिकॆयू आगि, निग्रहवू अनुग्रहवू, बेगॆयू तम्पू आगि, कण्डुकॊळ्ळुवुदक्कॆ अरिदागिरुव, नन्न ऒडॆयनाद परपुरुषन ऊरु, तिळियाद अलॆगळिन्द तुम्बिद तीर्थगळिन्द सुत्तुवरिदिरुव तिरुविण्णहर् ऎम्बुदु सुन्दरवाद नगरवे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रत्यक्षं लोक-सौख्यं परिमितम् असुखं स्वास्थ्यम् अस्वास्थ्यम् अन्तः
 कोपश् चानुग्रहश् चातप इत-सुख-दानातपश् चापि भूत्वा ।
@@ -93,13 +92,13 @@ This is just a follow-up of the theme mooted in the preceding song, the blending
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 स्व-यत्नेन कस्याप्य् अशक्य-दर्शन-माहात्म्यवतः सतो मम दास्यं स्वीकुर्वतो ग्रामः तिरुविष्णगरं सर्व-विलक्षणम् इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 दृष्ट-सुखम् - '[[पंचभिरिन्द्रियैर्ह ष्टमानन्द|पञ्चभिर् इन्द्रियैर् दृष्टम् आनन्दम्]]' (छां॰ ८.१२) इति-वत् [[परिछिन्नसुखम्|परिच्छिन्न-सुखम्]] । दुःखम् - नाम-भेद-मात्रं तेन तुल्यं दुःखम् । क्षोभा वैशद्यं च - इतर-विषयालाभ-प्रयुक्ताः क्षोभाः, तल्लाभ-प्रयुक्तं वैशद्यं च; कोपः प्रसादश् च । आतपः छाया च - औष्ण्य-हेतुर् अग्निः, शैत्य-हेतुश् छाया च । द्रष्टुम् अशक्यस्य स्वामिनः - एतैः सर्वैः - तस्यापरिच्छेद्यतोक्ता ! अस्य ज्ञान-वैशद्यं कीदृशम् ? अत्र - कानिचिद् विशेषणानि वदति, द्रष्टुम् अशक्यस्य स्वामिन इति वदन् - तं वदति पूर्वम् - कानिचिद् वदन्, 'बहुविधत्वेन व्याप्तं स्वामिनम्' इत्य् अवदत्; अयं कीदृशो ऽनुसन्धान-क्रमः । एतं विना कस्यचिद् वस्तुनः सद्भावो नास्तीति किल स्थितिः । नल्लार् नम्बि-श्रीसेनापतिदासे च श्रीवेङ्कटं सह गच्छतोः, श्रीसेनापतिदासे यष्टया गुल्मं प्रहरति, [[नल्ला|नल्लार्]] 'अर्थ-काम-निमित्तो द्वेषो ऽनेन सह नास्ति, [[निविबन्धनमीश्वर|निर्निबन्धनम् ईश्वर-]]विभूतेर् बाधा किम् इति क्रियते'[^41_2] इत्य् अवदत्, इयं वार्ता स्मर्तव्या । ममेशानस्य ग्रामः - मां त्यक्तुम् अशक्तस्य विद्युन्-मध्यानां मुग्ध-योषिति (स॰ ६.२ दशके निश्चितं सङ्कल्पम्) अभिसन्धिं सर्वां निवर्त्य मम दास्यं स्वीकृतवतो ग्रामः । स्वच्छ-तरङ्गेत्यादि - स्वच्छास् तरङ्गा यत्र तादृशीभिर् नदीभिः परिवृतं तिरुविण्णगर-रूपं समीचीन-नगरम् । स्वच्छ-तरङ्ग-नदी-परिवृतम् - दिव्य-नद्या विरजया तुल्या नद्य् अपि स्थिता । तत्रत्यो ऽत्रागत्य तिष्ठति चेत् तत्र स्थितं सर्वम् अत्र तिष्ठेद् इत्य् अत्र संशयो नास्ति । तिरुविण्णगरं समीचीन-नगरम् - [[इदानों|इदानीं]] मुखम् अप्रदर्शयन् श्रीवैकुण्ठो ऽप्य् एको देशः किम् ? तद्-आहृत-स्थलं प्राप्यं भवेत् ॥ २ ॥ [^41_2_2]
 
@@ -109,7 +108,7 @@ This is just a follow-up of the theme mooted in the preceding song, the blending
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अपने प्रयत्न से किसी के भी दृष्टिगोचर न होने वाले, मेरी सेवा को स्वीकार करने प्रभु का तिरुविष्णगर नामक ग्राम, सब से विलक्षण है; यह विषय, प्रस्तुत गाथा से वर्णव किया जा रहा है ।
 
@@ -169,5 +168,86 @@ This is just a follow-up of the theme mooted in the preceding song, the blending
 29 
 युव'- प्रसन्न त्ववू, तलुम् - (तापवुळ्ळ) अग्नियू, निलुम्- (शैत्यवुळ्ळ) छायॆयू, आय-आगि, कण्णु कॊड -सजातीयवागि काणलु, अरिय अशक्यनाद, पॆरुर्मा-सर्वॆश्वरनाद, ऎर्या- नन्नन्नु आळुव स्वामिय, ऊर्-वासस्थानवु, तण्रै - (तॆ रै)- निर्मलवागियू अलॆगळॊडनॆ कूडिदुदागियू इरुव, पुनल्-तीर्थ गळिन्द, शू-परिवृतवाद, तिरुविण्णकर-श्री दिव्य पुरियॆम्ब, नन क‌ 
 -रमणीयवाद नगरवु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “emperumAn who is having expansive and contrary wealth, and is being very great not to be seen by anyone due to his mighty shoulders, yet accepted my service; such emperumAn’s abode thiruviNNagar is better than all of his other divine abodes”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNda – seen in this world  
+inbam thunbam – joy and sorrow  
+kalakkangaLum – the mental worries which arise from such sorrows  
+thERRamum Ay – being the serenities which arise from joy  
+thaNdamum – the anger (which arises from such worries)  
+thaNmaiyum – clarity (which arises from such serenities)  
+thazhalum – fire (which has anger-like heat)  
+nizhalum – shadow (which has serene coolness)  
+Ay – being  
+kaNdukOdaRku – to be seen similar to other species  
+ariya – one who is difficult  
+perumAn – being sarvESvaran (supreme lord)  
+ennai – me  
+ALvAn – one who accepted as servitor  
+Ur – divine abode  
+theN – pristine  
+thirai – having rising tides  
+punal – water  
+sUzh – surrounded  
+thiruviNNagar – thiruviNNagar  
+nal nagar – beautiful town
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being the joy and sorrow which are seen in this world, the mental worries which arise from such sorrows and the serenities which arise from joy, the anger and clarity, the fire and shadow,  and who is difficult to be seen similar to other species; such sarvESvaran who accepted me as servitor is residing in the divine abode of thiruviNNagar, a beautiful town which is surrounded by pristine water having rising tides.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNda inbam* – Limited joy as said in “*aingaruvi kaNda inbam*” (the joy experienced by the five senses).
+- thunbam – the sorrow which is the same as “joy” \[in this material realm\], but having a different name.
+- *kalakkangaLum thERRamumAy* – The worries which accumulate due to non-achievement of worldly pleasures and the clarities which arise from such achievement.
+- *thaNdamum thaNmaiyum* – anger and serenity.
+- *thazhalum nizhalumAy* – fire which causes heat and shadow which gives coolness.
+- *kaNdukOdaRkariya perumAn* – By all these, his immeasurable nature is explained. \[nampiLLai becomes amazed at AzhwAr’s knowledge and devotion\] What expansive knowledge AzhwAr has \[i.e., he is seeing everything as brahmam\]! While speaking about emperumAn‘s attributes, he is speaking about him saying “emperumAn is inconceivable”; previously, while highlighting some aspects he said in the first pAsuram “*pal vagaiyum parandha perumAn*” (emperumAn who permeated in many ways); what an amazing way of meditating/speaking! Nothing exists without emperumAn. While nallAr and SrI sEnApathi dhAsar were going to thirumalai (thiruvEngadam) \[most likely while walking on the mountain\], SrI sEnApathi dhAsar hit some bushes with a stick \[to clear the path\]. nallAr’s saying of “While you have no enmity towards these bushes due to earning wealth or enjoyment, why are you hurting the belongings of ISvara unnecessarily!” should be remembered.
+- *ennai ALvAnUr* – The abode of emperumAn who suffered in thiruvAimozhi 6.2 “minnidai madavAr”, not willing to lose me.
+- *theN thirai …* – The beautiful town of thiruviNNagar which is surrounded by water having clear tides.
+- *theN thiraip punal sUzh* – The town is having the river which is a replica of the divine river virajA. If emperumAn himself descends from paramapadham to here, nothing stops other things to follow him.
+- *thiruviNNagar nannagarE* – As SrIvaikuNtam is still not seen, should it even be considered as an abode? The abode \[thiruviNNagar\] which is dear to him is our destination.
+</details>
 </details>
 </details>

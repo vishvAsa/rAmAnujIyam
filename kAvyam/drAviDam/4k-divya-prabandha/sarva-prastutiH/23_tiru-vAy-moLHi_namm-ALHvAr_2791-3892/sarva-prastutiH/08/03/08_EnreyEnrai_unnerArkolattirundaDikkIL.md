@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्रेयॆन्रै उन्नेरार्कोलत्तिरुन्दडिक्कीळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९२ - ०८</summary>
 
 ऎन्रेयॆन्रै उन्नेरार्कोलत्तिरुन्दडिक्कीळ्  
@@ -14,7 +13,7 @@ title = "०८ ऎन्रेयॆन्रै उन्नेरार्क
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कदा वा मां त्वत्-सौन्दर्य-पूर्णालङ्कार-शोधित-चरणयोर् अधः, स्थित्वैव दास्य-करणाय त्वं [[स्वीकतु मिच्छसि|स्वीकर्तुम् इच्छसि]] । पर्वतैः सप्तभिर् भूमिभिः सप्तभिः परिवृत-समुद्र-भूमिं कृत्स्नां सप्त, [[स्थित्वंवाक्रान्तवद्|स्थित्वैवाक्रान्तवद्]]-दीर्घ-चरण-सुदर्शन-वल्-लक्ष्मी-व्यामोह-शालिन् । ॥ ८ ॥
 </details>
@@ -33,7 +32,7 @@ give me your grace and make me join your beautiful feet.
 स्वामिये\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वत्-सुन्दराभरणवत्-पदयोर् अधो मां
 स्वेन त्वम् इष्यसि कदा स्थिर-दास्य-कृत्ये ? ।
@@ -89,20 +88,20 @@ The worlds seven, islands seven, mountains seven and the oceans round about.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 अन्यांस् त्यज, तव चरणयोर् अधो मङ्गलाशासनं कर्तुं स्थिरदासतया मां स्वीकुर्याः कदेति तं पृच्छति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 कदा वा — तव कार्यं कुर्याम किलेत्य् उक्तः ; तच् च कदा वेत्य् आह । माम् — त्वयि स्नेहं विनाऽसद्भूतं माम् । त्वद् इत्य् आदि - तव [[सौन्दर्याधिकालङ्करालङ कृत|सौन्दर्याधिकालङ्कारालङ्कृत]]-चरणयोर् अधस्तात् । ययोर् [[ययोमंङ्गलाशासनमकृत्वा|मङ्गलाशासनम् अकृत्वा]] स्थातुं न शक्यते तयोश् चरणयोः । स्थित्वैव दास्य-करणाय -- "देहि मे ददामि ते" (यजुषि १८८) इत्य् उक्त-प्रकारेण प्रयोजनम् आदाय गमनम् अन्तरा, निरन्तर-कैङ्कर्य-करणाय । त्वं स्वीकर्तुम् - मम शयान-गजारोहणं यथा न स्यात् तथा कैङ्कर्यं कुर्याद् इति हृदयेनाङ्गीकर्तुम् । इच्छसि -- स्थित्वैव कैङ्कर्य-करणाय - इच्छसि । तस्येच्छाया एव फल-व्याप्तिर् अस्ति, स्वस्याभिनिवेशो ऽप्रयोजक इति तिष्ठति । पर्वतैः सप्तभिर् इत्य् आदि — "वण परिसारे स्थितस्ये (स॰ ८१३७) ति" तत्र वर्तमानस्य स्थितेर् मङ्गलाशासने कर्तव्ये सति, अतिमानुष-चेष्टितानि कुर्याच् चेन् मङ्गलाशासनं कुर्वतैव स्थातव्यं न किम् ? सप्तकुल-पर्वतान्, सप्तद्वीपान्, [[तनावृण्वत्सप्तसमुद्रम्|तान् आवृण्वत्-सप्त-समुद्रम्]], तेनावृतां सप्तविधां भूमिं सर्वां स्थित-स्थले स्थित्वा मितवन्तौ दीर्घौ यौ चरणौ तद्वन् ! श्रीसुदर्शन-हस्त-श्रियः पते ! । शङ्ख-चक्रादि-दिव्यायुध-विशिष्टः [[सञश्रियः|सञ् श्रियः]] पतिः सन् काननोच्च-स्थान-मय-भूमिं सर्वाम्, तत्रैव स्थित्वा सुकुमाराभ्यां श्री-चरणाभ्यां [[P250]] मितवतः श्रम-निवृत्तये शिशिरोपचार-करण-लाभः कदेति वार्थः । दुष्करं कर्तुं समर्थस् त्वम्, अहं त्वच्-चरणाव् उपगम्य स्थित्वा कैङ्कर्यं कुर्यां यथा तथेच्छां कृत्वाऽनुगृहाणेति वा ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अन्य को छोड़िये; पर मुझे आपकी पादच्छाया में मङ्गलाशासन करने के लिये स्थायी दास रूप में कब स्वीकार करेंगे ? यह प्रश्न, आल्वार प्रस्तुत गाथा में कर रहे हैं ।
 
@@ -163,5 +162,87 @@ The worlds seven, islands seven, mountains seven and the oceans round about.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Seeing that there is none to plead with the Lord on his behalf, the Āḻvār himself now enquires of the Lord what exactly His intentions are in the matter of taking service from him. The Āḻvār sees in front of him the Lord, full of love, ready to concede his wish and yet, the Āḻvār can brook no further delay. He impresses upon the Lord his rapturous love unto His ornamental feet, so very alluring that He cannot bear being apart from Him, any longer. The Āḻvār longs to render selfless service unto the Lord, with single-minded devotion and with no break, remaining by His side always. The Lord, however, keeps silent and this makes the Āḻvār suspect whether the Lord insists on the necessary attainment in him to warrant such an aspiration. Reference to the Lord measuring all the worlds, setting his feet on all and sundries, is, therefore, significant. Did He not set His feet on one and all, high and low, unsolicited, caring least for their attainments? As a matter of fact, the Āḻvār is bound to serve the Lord, out of gratitude for His condescending to come all the way to Tiruvaṇparicāram. It further behoves him to go the whole hog out to serve the Lord and get Him fully relaxed after His arduous spanning of the worlds, setting His tender feet over hill and dale, full of rubbles and brambles. And yet, the initiative for this should come from the Lord and the Āḻvār is eagerly awaiting the day when He would invite him to do His bidding.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr asks emperumAn “When are you going to have me under your divine feet permanently?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezh kunRu – the seven anchoring mountains  
+Ezh pAr – seven islands  
+sUzh – surrounded  
+kadal – the respective ocean  
+Ezh gyAlamum – seven worlds starting from bhUmi \[i.e. bhU:, bhuva:, suva:, maha:, jana, thapa, sathya lOkams\]  
+muzhu – fully  
+ninRE – in his standing posture  
+thAviya – measured  
+nIL – lengthy  
+kazhal – one who is having divine feet  
+Azhi – having thiruvAzhi (divine chakra, which highlights his lordship)  
+thirumAlE – Oh Sriya:pathi (lord of SrI mahAlakshmi)!  
+ennai – me (who is a caring servitor for you)  
+un – your (tender, enjoyable)  
+Er – beautiful  
+Ar – abundant  
+kOlam – having decorated with ornaments  
+thirundhu – naturally beautiful  
+adikkIzh – under the divine feet  
+ninRE – remaining (without ever separating)  
+Atcheyya – to serve (by performing mangaLASAsanam matching your Sriya:pathithva (being the lord of SrI mahAlakshmi), saukumArya (tenderness) etc)  
+nI – you  
+koNdaruLi – acknowledging (in your divine heart)  
+ninaippadhudhAn – mercifully think (to make these occur)  
+enRu – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh Sriya:pathi who remained in standing posture and is having the lengthy divine feet which fully measured the seven anchoring mountains, seven islands, the respective ocean which surrounds those islands and the seven worlds starting from bhUmi and who is having the divine chakra! When are you mercifully thinking to acknowledge me to remain under your divine feet which are naturally beautiful and are decorated with abundantly beautiful ornaments and serve them? koNdaruLi is also recited as koNdaruLa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enRE* – When emperumAn said “we will fulfil your desire” AzhwAr asks “when?”
+- *ennai* – Me who cannot remain without caring for you.
+- *un …* – Under your naturally beautiful divine feet which are decorated with abundantly beautiful ornaments. The divine feet which must be performed mangaLASAsanam.
+- *ninRE Atcheyya* – Instead of accepting favours and leaving as said in yajur vEdham “*dhEhimE dhadhAmi thE*” (I will do something for you and you grant me something), to serve continuously.
+- *nI koNdaruLa* – Unlike my climbing on a resting elephant , you should consider in your divine heart that I should be engaged in some service.
+- *ninaippadhudhAn* – Only emperumAn‘s thought/desire will lead to results. AzhwAr considers that his own desire is useless.
+- *kunREzh …* – When emperumAn’s seated posture in thiruvaNparisAram itself as said in previous pAsuram “*vaN parisAraththirundha*” deserves to be performed mangaLASAsanam, when he performs super-human activities, should he not be performed mangaLASAsanam? Oh Sriya:pathi who is having the lengthy divine feet which measured the seven anchoring mountains, seven islands, the seven oceans which surround them and the seven types of worlds, in standing posture itself and who is having the divine chakra in his hand! When will I pamper and massage your tender divine feet to relax them, which measured the uneven earth though you are the Sriya:pathi who are carrying the divine weapons such as Sanka, chakra etc? Alternatively, AzhwAr is saying “You who can accomplish most difficult tasks, should mercifully think that I should reach your divine feet and serve there”.
+</details>
 </details>
 </details>

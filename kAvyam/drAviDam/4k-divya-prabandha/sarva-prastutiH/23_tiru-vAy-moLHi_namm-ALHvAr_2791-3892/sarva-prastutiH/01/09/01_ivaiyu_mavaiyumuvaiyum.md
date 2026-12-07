@@ -1,7 +1,6 @@
 +++
 title = "०१ इवैयु मवैयुमुवैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७९ - ०१</summary>
 
 इवैयुम् अवैयुम् उवैयम् इवरुम् अवरुम् उवरुम्,  
@@ -40,7 +39,7 @@ is with me wherever I am:
 समीपद अचेतन वस्तुगळन्नू, दूरद अचेतन वस्तुगळन्नू, नडुवण अचेतन वस्तुगळन्नू, यावॆल्ल अचेतनवस्तुगळन्नू हागॆये, हत्तिरद चेतनवस्तुगळन्नू, दूरद चेतनवस्तुगळन्नू, नडुवण चेतनवस्तुगळन्नू, ऎल्ला चेतनवस्तुगळन्नू तन्नॊळगॆ अडगिसि इरिसिकॊण्डवनू, मत्तॆ आ ऎल्लवन्नू उण्टुमाडिदवनू, ऎल्लवन्नू संरक्षिसुववनू, आ चेतनाचेतनगळॆल्लदर अन्तर्यामियागिरुववनू, परिपूर्णनू, आदिकारणनू, नम्म स्वामियु, श्रीकृष्णनागि अवतरिसिदवनू, ननगॆ अमृतदन्थवनू \(अमृतस्वरूपनू\), रुचिकरनू, श्रीदेवियपतियू आदवनु नन्न सुत्तमुत्तलू इरतक्कवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अत्कस्थं|??]] दूर-गं चानुभय-गम् अचितां जातम् आत्म-स्थम् एता-
 दृक्षं जातं चिताम् अप्य् अखिलम् अपि वहन् तच् च सृष्ट्वा च रक्षन् ।
@@ -50,8 +49,10 @@ is with me wherever I am:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-( सार !! -  
-सर्वाचेतनसन्ततिं निकटतो७रे७पि दूरे स्थिता मेवं चेतनसन्ततिं च सकलां र्स्व विधायापि यः । सृष्टाचापि पुनः रक्षणपरसर्वान्त रात्मा स्वयं स्वामि कृष्ण विभुर्ममामृतरस शो७ चाग्रे मम ॥
+सर्वाचेतन-सन्ततिं [[निकटतो७रे७पि|निकटतो ऽदूरे ऽपि]] दूरे स्थिता-  
+मेवं चेतन-सन्ततिं च सकलां [[र्स्व|स्वस्मिन्]] विधायापि यः ।  
+[[सृष्टा चापि|सृष्ट्वा चापि]] [[पुनः रक्षणपरसर्वान्त रात्मा|पुनस् स रक्षण-परस् सर्वान्तरात्मा]] स्वयं  
+[[स्वामि कृष्ण विभुर्ममामृतरस शो७ चाग्रे मम|स्वामी कृष्ण-विभुर् ममामृत-रसश् श्रीशो ऽस्ति चाग्रे मम]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -156,7 +157,7 @@ The sole cause and Internal Controller, pervading all beings all over,
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.9:1. The Lord Śrīman Nārāyaṇa never leaves from Nammāḻvār’s vicinity**
 
@@ -272,9 +273,100 @@ Nammāḻvār through this stanza says that, the Lord Śrīman Nārāyaṇa is m
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ इवैयुम्-सापदल्लिरुव वस्तुगळू, अनैयुव- दूरद इरुव वस्तुगळू, उवैयु-नडुवॆ इरुव वस्तुगळू, इवरु समासदल्लिरुव चेतनरू, अवरु-दूरदल्लिरुव चेतनरू, उव रुम् - नडुवॆ इरुव चेतनरू यवैयुम्-सकल अचॆतनगळू, यवरु-सकल चेतनरू, तन्नुळ्ळ - (प्रळयकालदल्लि तन्नॊळगॆ, आकियु इरुवन्तॆ इट्टु कॊण्डू, आक्कियुम्-(पुनः अवुगळन्नॆल्ला ) सृष्टि माडियू, काक्कु म्-रक्षिसुव, अवैयुक्-अवुगळॆल्ला (अन्न फ्यामियागि निन्तिरुव), तनिमुदल्- असदृशनागि कारणवस्तुवागिरुव, ऎम्मा-नन्न स्वामियु कण्ण पिर्रा-कृष्ण रूपियाद उपकारकनू, ऎं अमुदम्-ननगॆ अमृतस्वरूपियादवनू, तुवैर्य-रसिकाग्रगण्यनू, तिरुर्विमणार्ळ-लक्ष्मीदेविगॆ पतियादवनू, (इन्तह सर्वॆश्वरने), ऎन्नु डैचल्-नन्न समासदल्लि (बन्दु सेरि), उर्ळा इरुत्तानॆ.
+[[P92]] प्र॥ [[इवैयुम्-सापदल्लिरुव|इवैयुम्-समीपदल्लिरुव]] वस्तुगळू, अनैयुव- [[दूरद इरुव|दूरदल्लिरुव]] वस्तुगळू, उवैयु-नडुवॆ इरुव वस्तुगळू, इवरु [[समासदल्लिरुव|समीपदल्लिरुव]] चेतनरू, अवरु-दूरदल्लिरुव चेतनरू, उवरुम् - नडुवॆ इरुव चेतनरू, यवैयुम्-[[सकल अचॆतनगळू|सकल अचेतनगळू]], यवरु-सकल चेतनरू, तन्नुळ्ळ - [[(प्रळयकालदल्लि तन्नॊळगॆ|(प्रळयकालदल्लि तन्नॊळगॆ)]], आकियु इरुवन्तॆ इट्टुकॊण्डू, आक्कियुम्-(पुनः अवुगळन्नॆल्ला) सृष्टि माडियू, काक्कु म्-रक्षिसुव, अवैयुक्-[[अवुगळॆल्ला (अन्न फ्यामियागि|अवुगळॆल्ला (अन्तर्यामियागि]] निन्तिरुव), तनिमुदल्- असदृशनागि कारणवस्तुवागिरुव, ऎम्मा-नन्न स्वामियु, कण्ण पिर्रा-कृष्णरूपियाद उपकारकनू, ऎं अमुदम्-ननगॆ अमृतस्वरूपियादवनू, तुवैर्य-रसिकाग्रगण्यनू, तिरुर्विमणार्ळ-लक्ष्मीदेविगॆ पतियादवनू, (इन्तह सर्वेश्वरने), ऎन्नु डैचल्-[[नन्न समासदल्लि|नन्न समीपदल्लि]] (बन्दु सेरि), उर्ळा इरुत्तानॆ.
 
-ता॥ (सर्वस्मात्परनाद भगवत्तने सर्वसुलभवागि नन्न समप दल्लिद्दु कॊण्डु ननगॆ भोग्यतमनागिद्दानॆन्दु हेळुत्तारॆ). समपदल्ल दूरदल्लू, नडुवॆयू इरुव सकल चिदचिद्वर्गगळू तन्नॊळगे इरु वन्तॆ प्रळयकालदल्लि रक्षिसि, पुनः सृष्टि माडि अवुगळन्नॆल्ला परिपालि सुत्त, अरामियागियूनिन्तु, सर्वकारणभूतनागिरुव परात्परनॆ, नन्न स्वामियागि, श्री कृष्ण रूपियागि, ननगॆ अमृतदन्तॆ भोग्य तमनागियू, रसिकाग्रगण्यनागियू, श्रीयःपतियागियू प्रकाशिसुत्त, नन्न समासदल्लिये इद्दु कॊण्डु नन्नन्नु बिडदॆ इरुत्तानॆ. 
-नवम दशक.
+ता॥ (सर्वस्मात्परनाद [[भगवत्तने|भगवन्तने]] सर्वसुलभवागि नन्न [[समप दल्लिद्दु कॊण्डु|समीपदल्लिद्दुकॊण्डु]] ननगॆ भोग्यतमनागिद्दानॆन्दु हेळुत्तारॆ). [[समपदल्ल|समीपदल्लू]] दूरदल्लू, नडुवॆयू इरुव सकल चिदचिद्वर्गगळू तन्नॊळगॆ इरुवन्तॆ प्रळयकालदल्लि रक्षिसि, पुनः सृष्टिमाडि अवुगळन्नॆल्ला परिपालिसुत्त, [[अरामियागियूनिन्तु|अन्तर्यामियागियू निन्तु]], सर्वकारणभूतनागिरुव [[परात्परनॆ|परात्परने]], नन्न स्वामियागि, श्रीकृष्णरूपियागि, ननगॆ अमृतदन्तॆ भोग्यतमनागियू, रसिकाग्रगण्यनागियू, श्रियःपतियागियू प्रकाशिसुत्त, नन्न [[समासदल्लिये|समीपदल्लिये]] इद्दुकॊण्डु नन्नन्नु बिडदॆ इरुत्तानॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इवैयुम् अवैयुम् उवैयुम् इवरुम् अवरुम् उवरुम्  
+यवैयुम् यवरुम् तऩ्ऩुळ्ळे आकियुम् आक्कियुम् काक्कुम्  
+अवैयुळ् तऩि मुतल् ऎम्माऩ् कण्णपिराऩ् ऎऩ्ऩमुतम्  
+चुवैयऩ् तिरुविऩ् मणाळऩ् ऎऩ्ऩुटैच् चूऴलुळाऩे.  
+
+ivaiyum avaiyum uvaiyum ivarum avarum uvarum yavaiyum yavarum tannuLLE Agiyum Akkiyum kAkkum avaiyuL tani mudal emmAn kaNNa pirAn en amudam Suvaiyan tiruvin maNALan ennuDaic cUzhal uLAnE.
+
+[[P219]] "KaNNa pirAn who is my Lord, who is like nectar to me, and who is the Consort of LakhsmI, is making His appearance all around me, displaying all His wealth and greatness without hiding them from me - He who has swallowed all the sentient and insentient objects of the whole universe without exception at the time of praLaya, and gives them all bodies again in His next cycle of creation and protects them, who is the antaryAmI in everything, and who performs His creation by being the Material Cause in the creation Himself while undergoing no change of any kind and without recourse to any other material cause." AzhvAr's experience is given in graphic detail, step by step, in steps that are fully assimilated and digested. First, BhagavAn just comes in the regions near AzhvAr - not yet too close, but He appears, along with PirATTi, in the regions surrounding AzhvAr, as if trying to decide from which side to approach AzhvAr - ennuDai cUzhalil uLAnE. svAmi DeSikan describes this as 'paryante dRshTam' - He who is making His appearance in the adjoining regions. SrImad TirukkuDandai ANDavan comments that BhagavAn coming around AzhvAr looking for an entry is like His seeking the friendship of sugrIvan - the monkey-king, though He is the loka nAthan Himself: 'loka nAthah purA bhUtvA sugrIvam nAtham icchati', 'yasya prasAde sakalAh prasIdeyuh imAh prajAh sa rAmo vAnarendrasya prasAdam abhikA'nkshate' - RAma whose blessing will make all the citizens rejoice, is seeking the favor of the monkey-king sugrIvan. kaNNa pirAn is my Lord
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – AzhwAr becomes delighted saying that kaNNan emperumAn who is the cause of the creation etc of the universe, being the sustainer of all by being the antharAthmA (in-dwelling super-soul) in everything, being sriya:pathi (spouse of srI mahAlakshmi), being a great enjoyer, being his lord, mercifully arrives in his vicinity to give him the pleasure of being together with emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram – AzhwAr says that srIman nArAyaNan who is the most supreme due to his being the cause of everything and being the in-dwelling soul of everything, who is most easily approachable, arrives in his vicinity.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – AzhwAr says that kaNNan emperumAn who is the cause of creation etc, who is the in-dwelling soul of everything, could not leave his vicinity. For AzhwAr, enjoying bhagavAn‘s qualities and his wealth are not different from each other (Here AzhwAr is enjoying various aspects of bhagavAn‘s creation in this material realm also). AzhwAr is recollecting the aspect he enjoyed in great detail in first decad (in 1.1.4 “*nAm avan*“ pAsuram) and is enjoying the same in brief here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaiyum avaiyum uvaiyum – those achEthana (insentient) entities which are near, far and in-between  
+ivarum avarum uvarum – those chEthana (sentient) entities which are near, far and in-between  
+yavaiyum yAvarum – everything  
+thannuLLE – within himself (during annihilation)  
+Agiyum – being their existence (by sustaining them)  
+Akkiyum – creating them (during creation)  
+kAkkum – protecting (those which/who are created by eliminating the obstacles and fulfilling their desires)  
+avaiyuL – being the in-dwelling soul in them  
+thani mudhal – being the independent cause (without looking for anyone’s assistance)  
+ammAn – being the lord  
+kaNNa pirAn – manifesting easy approachability in krishNAvathAram  
+en amudham – being my enjoyable entity  
+suvaiyan – being a great enjoyer (due to that)  
+thiruvin maNALan – with srI mahAlakshmi  
+ennudai – in my  
+sUzhal uLAn – present in the surroundings
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn who creates, protects and annihilates (consuming) all the achEthanas (insentientn entities) and chEthanas (sentient entities), being the in-dwelling soul of everything, being the supremely independent cause of everything, being the lord, showed his easy approachability in the form of krishNa, being a great enjoyer, having given me great joy, is in my surroundings along with srI mahAlakshmi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ivaiyum avaiyum …* – Collectively identifying achEthana (insentient) and chEthana (sentient) entities which/who are near, far and in-between.
+- *thannuLLE Agiyum* – As explained in chAndhOgya upanishath 6.2.1 “*sadhEva*” (sath/truth alone) – Out of his own will, bhagavAn bearing jIvAthmA to ensure the sustenance of jIvAthmA.
+- *Akkiyum* – As explained in thaiththirIya upanishath “*bahu syAm*” (let me become many), separating the jIvAthmAs from him and make them eligible to be distinguished, by their names and forms.
+- *kAkkum* – Mercifully protecting those entities which are were created \[creation means transformation from subtle form to gross form\].
+- *avaiyuL thanimudhal* – bhagavAn‘s presence as antharAthmA (in-dwelling soul) is that which gives the chEthanas (sentients) eligibility for pravruththi (action) and nivruththi (inaction). Isn’t that already explained as part of “*Akkiyum*” (srushti)? “*Akkiyum*” explains thaiththirIya upanishath “*thadanupravisya*” – bhagavAn‘s entering into them (being present in them) as antharyAmi, to establish their identity and to acquire a name. Here,  the state of bhagavAn being the antharyAmi, which means all words identifying the entity (chEthana/achEthana) will lead up to the antharyAmi (emperumAn), is explained.
+- *emmAn* – He made me fully exist for him by showing his preference towards his own wealth.
+- *kaNNapirAn –* Such bhagavAn is krishNa and he bestows great favours being visible in front of us.
+- *en amudham* – Unlike the amrutham which was retrieved by churning milky ocean (thiruppARkadal) which expects its consumer to have big qualifications (like being a dhEvathA etc), my amrutham (bhagavAn) is easily approachable by all.
+- *suvaiyan* – That amrutham cannot be enjoyer (it can only be enjoyed by others). But bhagavAn is a parama-rasika (great enjoyer).
+
+The reason for his enjoying attitude is highlighted:
+
+- *thiruvin maNALan* – AzhwAr‘s amrutham (nectar) is a (divine) couple \[srI mahAlakshmi and srIman nArAyaNan\].
+- *ennudaich chUzhaluLAnE* – emperumAn who is inseparable from periya pirAttiyAr as explained in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not leave emperumAn even for a moment – thAyAr’s words), approached me as if it is a great benefit for him to be in my vicinity. As explained in srI rAmAyaNam kishkinthA kANdam 4.21 “*yasya prasAdhE sathatham prasIdhEyurimA: prajA: \| sa rAmO vAnarEndhrasya prasAdhamabhikAnkshathE \|\|*” (That srI rAma whose blessings which keep the residents of ayOdhyA with pure-heart, was looking for sugrIva’s blessings out of his pure-heart) and srI rAmAyaNam kishkinthA kANdam 4.18 “… *lOkanAtha: purA bhUthvA sugrIvam nAthamichchthi*” (though he is the ancient master of all of universe, he desires to have sugrIva as his master), such great emperumAn would not want to let go of me and constantly stays in my vicinity.
+</details>
 </details>
 </details>

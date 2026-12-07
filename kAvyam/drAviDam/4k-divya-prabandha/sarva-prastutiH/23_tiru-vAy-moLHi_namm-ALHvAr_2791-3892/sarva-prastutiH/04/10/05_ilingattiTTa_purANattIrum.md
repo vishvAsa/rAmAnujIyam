@@ -1,7 +1,6 @@
 +++
 title = "०५ इलिङ्गत्तिट्ट पुराणत्तीरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२६ - ०५</summary>
 
 इलिङ्गत् तिट्ट पुराणत्  
@@ -18,7 +17,7 @@ title = "०५ इलिङ्गत्तिट्ट पुराणत्त
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 लिङ्ग-प्रवृत्त-पुराणवन्तः श्रमणाः शाक्याः, धृष्टवादकृतश् चान्ये युष्मद्-देवाश् च भूत्वा स्थितः । अभिवृद्ध-[[अभिवृद्धनीवारचामरवज्यमानायां|नीवार-चामर-वीज्यमानायां]] श्री-कुरुकापुर्याम्, परिपूर्णतया स्थित उपकारक एकम् अप्य् असत्यं नास्ति स्तुवन्तु  
 ॥ ५ ॥
@@ -40,7 +39,7 @@ He is the shining god of all religions: This is no lie: Praise him:
 लिङ्गमहात्मॆयन्नु कुरितु रचिसलाद पुराणवन्नु हिडिदवरू, जैनरू, बौद्धरू, बलवागि वादमाडुववरू, बेरॆ निम्म दैववू आगिइरुववनु समृद्धियागि बॆळॆद कॆम्बत्तद चवरियिन्द बीसल्पडुव तिरुक्कूरु हूरिनल्लि हॊळॆहॊळॆयुत्ता नॆलसिरुव स्वामिये कण्डिरा. ऎळ्ळष्टादरू सुळ्ळिल्ल स्तुतिसिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यूयं लिङ्ग-पुराण-वाचन-परा जैनाश् च [[वौद्धा|बौद्धा]] वित-
 [[डायुग्|ण्डा]]-युग्-वाद-कथा-विदश् च बहवो यूयं च देवाः परे ।
@@ -135,14 +134,14 @@ There isn’t any untruth whatever in what I proclaim.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 कृत्यागतान् निषेधति ।  
 [[लगपुराणप्रभृतिकुदृष्टिस्मृतीः|लिङ्ग-पुराण-प्रभृति-कुदृष्टि-स्मृतीः]] , बाह्य-स्मृतीश् च प्रमाणतया स्वी-
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 लिङ्ग-प्रवृत्त-पुराणवन्तः - राजसानां तामसानां च पुराणानां सात्त्विक-पुराणेभ्य इदं वैलक्षण्यम् । तेषां निष्कर्षस् तेषाम् उपक्रमे ज्ञातुं शक्यः, 'यन्मयं च जगत् ब्रह्मन्[^10_5_1]' इति साधारण्येन प्रश्नः कृतः, 'विष्णोः सकाशाद् उद्भूतम्'[^10_5_2] इति दण्डपात-न्यायेन[^10_5_3] परिहारः  
 वि० पु० ११ ॥
@@ -161,7 +160,7 @@ There isn’t any untruth whatever in what I proclaim.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — लिङ्गादि राजस - तामस पुराण और चार्वाक, जैन, बौद्धादि बाह्यस्मृतियों का अव- लम्बन लेकर उपस्थित होने वालों का निरास, इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -227,5 +226,150 @@ There isn’t any untruth whatever in what I proclaim.
 \(i\) Addressing the aliens and heretics, the Āḻvār sums up beautifully the quintessence of the vedic texts and purāṇik teachings, other than those pertaining to the ‘Rājasik’ and ‘tāmasik’ varieties. He affirms that his addressees and the deities they revere (Agni, Śiva, Brahmā etc), are all controlled by Lord Viṣṇu, as the Supreme Controller, seated inside one and all. Unlike ‘Liṅga Purāṇa’ and other Purāṇas, which treat of the origin and prowess of particular deities and are prone, in the particular context, to exaggerate the importance of those demi-gods, Śri Viṣṇu Purāṇa says, in reply to a general question as to who is the Supreme God who brings into being all things and lives and finally dissolves them, that Viṣṇu controls all the three functions of creation, sustentation and dissolution. And this Supreme Lord, the Āḻvār now points out, is right here in Kurukūr, in His Area (iconic) manifestation, wherein all His superlative excellences converge in a perfect measure as His name, ‘Polintu niṉṟa pirāṉ’ connotes. This being the dark land of nescience, His great qualities shine here far better than in Heaven, where it is all day and no night, that is, all light and no darkness.
 
 The Āḻvār avers that what he says is perfectly true, as there is no need for him to import greatness to the Lord Who is greatness itself unlike the demi-gods who need special boosting to prop them up.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram, AzhwAr says “All of you who are faithful to linga purANam, and your dhEvathAs are pervaded by nArAyaNa; this being the case, all of you surrender unto him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, rejecting bAhya (those who reject vEdham) and kudhrushtis (those who misinterpret vEdham0, AzhwAr says “emperumAn who resides in thirunagari is superior to all”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. AzhwAr rejects those who bring kudhrushti smruthis (the texts which misinterpret vEdham) such as linga purANam and bAhya smruthis (the texts which reject vEdham) as authentic texts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ilingaththu itta – that which highlights worship of lingam  
+purANaththIrum – you who are kudhrushtis due to being faithful to thAmasa (mode of ignorance) purANams  
+samaNarum – jainas (who are faithful to texts which are outside vEdham)  
+sAkkiyarum – baudhdhas  
+valindhu – through dry arguments  
+vAdhu seyvIrgaLum – you vaiSEshikas, who are debating  
+maRRum – further  
+num – those you have considered as goal  
+dheyvamum – the different dhEvathAs  
+Agi – promoting them to be at his (emperumAn‘s) disposal  
+ninRAn – stood  
+sen nel – fresh paddy  
+malindhu – abundantly available  
+kavari vIsum – due to the rich crops, swaying like a chAmara (a fan made with fur)  
+thirukkurugUr – in thirunagari  
+polindhu ninRa – standing with completeness (where his qualities of parathvam (supremacy) and Seelam (simplicity), saulabhyam (easy approachability) etc shine well)  
+pirAn kaNdIr – see the sarvESvaran himself;
+
+(do not doubt if the quality of supremacy will shine in archAvathAram, as said in “*thAmarchayEth*” etc, in this principle)  
+onRum – any  
+poy illai – no falsity  
+pORRumin – (thus, giving up your bAhya and kudhrushti aspects) and praise him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you who are kudhrushtis due to being faithful to thAmasa (mode of ignorance) purANams! Oh jainas! Oh baudhdhas! Oh you vaiSEshikas, who are debating through dry arguments! emperumAn is promoting those different dhEvathAs, you have considered as goal, to be at his (emperumAn‘s) disposal and standing in thirunagari where fresh paddy is available abundantly and the crops are appearing to be swaying like a chAmara (a fan made with fur) with completeness, is sarvESvaran himself; there is no falsity in this principle and thus you all praise him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ilingaththitta purANaththIrum* – This is the difference between sAthvika purANam and rAjasa/thAmasa purANam \[that is, sAthvika purANams speaks the truth of vishNu’s supremacy as it is; other purANams exaggerate the greatness of a particular dhEvathA\]. The crux of the purANam can be observed right at the beginning of the purANam; \[in SrIvishNu purANam\] as a general question is posed as in “*yanmayam jagath brahman*” (Oh best among brAhmaNas! who is pervading this universe as antharAthmA? From where did these universe appear? In where did they become subdued during deluge? and so on) and the answer is given specifically and naturally as in “*vishNOs sakASAth udhbhUtham*” (Everything appeared from vishNu, everything goes back to vishNu, that vishNu is the one who bestows birth and death; and he is the antharyAmi of everything); unlike this, in the rAjasa/thAmasa purANams, both the speaker and the listener being filled with thamO guNam, this purANam was written specifically to glorify lingam. This purANam is like the praising of a poet who obliges when requested to praise “a dirty eyed person to be a lotus eyed person” and when requested to sing “an buffalo as an elephant”; they are praised falsely just for the sake of praising without them having any such greatness; these praise would neither bring glory to the entity which lacks glorification nor will it reduce the glory of the truly glorious entity.
+- *samaNarum* – Arhatha (jaina)
+- *sAkkiyarum* – baudhdha
+- *maRRum valindhu vAdhu seyvIrgaLum* – Those remaining bAhyas (those who reject vEdham), who try to establish their principles using dry/vague arguments instead of arguments based on the top most pramANams (authentic texts). As said in manu dharma SAsthram “*yA vEdha bAhyAs smruthaya:*” (Those texts which are outside vEdham and those texts which misinterpret vEdham – they are useless for this life and the after life; they are filled with ignorance); ignorance is part of everything \[outside vEdha SAsthram\]; that is why bAhyas and kudhrushtis are treated at par.
+- *num dheyvamum Agi ninRAn* – He is the AthmA of both you all and the dhEvathAs you worship. When you glorify them, you should do that recognizing bhagavAn’s supremacy. This is because, their nature, existence etc are at his full disposal. Now, in every sect, they will glorify their own leader/prime as “sarvagya” (omniscient), “Isvara” (lord) etc. . When it is said “their nature, existence etc are at his full disposal”, is this based on our own philosophy or their philosophy? it is neither one’s philosophy – but it is said based on pramANam (authentic sacred texts). When some one observed superhuman attributes in a dhEvathA (rudhra destroying the three towns) and was asked “what is the reason for his super human abilities?”, it was said in mahAbhAratham karNa parvam “*vishNurAthmA bhagavathO bhavasya*” (vishNu is the antharyAmi of rudhra who is very radiant and worshippable); In atharva Siras, as rudhra started explaining his own supremacy like sarvESvaran would do, he was asked “how are you saying this?” and he said in atharva SikhA “*sa: antharAthantharamprAviSath*” (I am speaking like this because paramAthmA is inside me); prahlAdhAzhwAn said “*maththassarvam aham sarvam*” (Everything comes from me; everything rests back in me; I am everything); only when prahlAdha has supremacy, these dhEvathAs would also have that \[obviously, prahlAdhAzhwAn is a devoted servitor of SrIman nArAyaNa\].
+- *malindhu …* – Such sarvESvaran who is the antharAthmA of all, arrived and presented himself in AzhwArthirunagari to eliminate the question of “he is not present here”. Only due to his arrival here, without any differentiation between chEthana (sentient) and achEthana (insentient), everyone/everything could serve him as performed by iLaiyaperumAL (lakshmaNa) as sumithra said in SrI rAmAyaNam 40.5 “you were given birth to serve SrI rAma in the forest” \[here both humans as well as the crops are said to be serving emperumAn – that is what is said by chEthana and achEthana\]. When the fresh paddy crops sway, it appears as if they are performing the fanning kainkaryam to emperumAn.
+- *polindhu ninRa pirAn kaNdIr* – When he descends in to samsAram giving up paramapadham, instead of suffering like them, his glories based on his svarUpam (true nature), rUpam (form), guNam (qualities) and vibhavam (activities) shine greatly. Whatever praises done by anyone, his glories are beyond those praises.
+- *onRum poy illai* – As all the praises done for other dhEvathAs will remain false, there is no falsity in the praises done for emperumAn. As the other dhEvathAs don’t have any natural greatness, there is no truth in the praises done towards them; and as there is no limit to the greatness of emperumAn, there is no room for falsity in his case.
+- *pORRuminE* – It is my great mercy towards you which makes me request you to praise him while you don’t desire for this; such mercy should fructify; instead of saying “it will happen over time” just try to surrender unto him immediately.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. Rejecting bAhya (those who reject vEdham) and kudhrushtis (those who misinterpret vEdham0, AzhwAr says “emperumAn who resides in thirunagari is superior to all”.
+
+*ilingaththitta purANaththIrum samaNarum sAkkiyarum*  
+*valindhu vAdhu seyvIrgaLum maRRu num dheyvamum Agi ninRAn*  
+*malindhu sen nel kavari vIsum thirukkurugUr adhanuL*  
+*polindhu ninRa pirAn kaNdIr onRum poy illai pORRuminE*
+
+Oh you who are kudhrushtis due to being faithful to thAmasa (mode of ignorance) purANams! Oh jainas! Oh baudhdhas! Oh you vaiSEshikas, who are debating through dry arguments! emperumAn is promoting those different dhEvathAs, you have considered as goal, to be at his (emperumAn‘s) disposal and standing in thirunagari where fresh paddy is available abundantly and the crops are appearing to be swaying like a chAmara (a fan made with fur) with completeness, as sarvESvaran himself; there is no falsity in this principle and thus you all praise him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पंचम पासुरम में, आऴ्वार् बाह्य (जो वेदों को पूर्णतः अस्वीकार करते हैं) और कुदृष्टियों (जो वेदों की कुव्याख्या या गलत अर्थ निकालते हैं) दोनों का खंडन करते हुए उद्घोष करते हैं— “इस पावन आऴ्वार् तिरुनगरी में विराजमान भगवान ही ब्रह्मांड की प्रत्येक सत्ता से सर्वोपरि और सर्वश्रेष्ठ हैं।”
+
+**पंचम पासुरम –**
+
+*इलिंगत्तिट्ट पुराणत्तीरुम् समणरुम् साक्कियरुम्  
+वलिन्दु वादु सॆय्वीर्गळुम् मट्रु नुम् दॆय्वमुम् आगि निन्ऱान्  
+मलिन्दु सॆन् नॆल् कवरि वीसुम् तिरुक्कुरुगूर् अदनुळ्  
+पॊलिन्दु निन्ऱ पिरान् कण्डीर् ऒन्ऱुम् पॊय् इल्लै पोट्रुमिने ।*
+
+हे तामसिक पुराणों के प्रति निष्ठा रखने वाले कुदृष्टियों! हे जैनियों! हे बौद्धों! और हे कोरे शुष्क तर्कों से व्यर्थ विवाद करने वाले वैशेषिकों! तुम जिन अलग-अलग देवताओं को अपना परम लक्ष्य मान बैठे हो, भगवान ने उन सभी देवों को अपने अधीन (अपने नियंत्रण में) कर रखा है और वे स्वयं सर्वेश्वर के रूप में इस पावन आऴ्वार् तिरुनगरी में साक्षात् विराजमान हैं। यह वह दिव्य धाम है जहाँ धान की लहलहाती फसलें प्रचुर मात्रा में उपलब्ध हैं और वे हवा में इस प्रकार डोल रहे हैं मानो पूर्ण वैभव के साथ चामर (श्वेत पंखा) डुला रही हों। मेरे इस परम सिद्धांत में रत्ती भर भी मिथ्या (असत्य) नहीं है; इसलिए तुम सब अपने हठ को त्यागकर केवल उन्हीं का गुणगान और वंदना करो!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। पाह्य (वेदत्तै ऒत्तुक्कॊळ्ळादवर्गळ्) कुत्रुष्टि (वेदत्तुक्कुत् तवऱाऩ अर्त्तम् सॊल्लुबवर्गळ्) मदत्तवर्गळै जयित्तु, तिरुनगरियिल् निऱ्किऱ सर्वेच्वरऩे ऎल्लारैयुम् विड उयर्न्दवऩ् ऎऩ्गिऱार्।
+
+*इलिङ्गत्तिट्ट पुराणत्तीरुम् समणरुम् साक्कियरुम्*  
+*वलिन्दु वादु सॆय्वीर्गळुम् मऱ्ऱु नुम् तॆय्वमुम् आगि निऩ्ऱाऩ्*  
+*मलिन्दु सॆन्नॆल् कवरि वीसुम् तिरुक्कुरुगूर् अदऩुळ्*  
+*पॊलिन्दु निऩ्ऱ पिराऩ् कण्डीर् ऒऩ्ऱुम् पॊय् इल्लै पोऱ्ऱुमिऩे*
+
+लिङ्गत्तै वणङ्गुवदैक् काट्टुम् तामस पुराणत्तै नम्बुम् कुत्रुष्टिगळाऩ नीङ्गळुम्, वेदत्तै ऒत्तुक्कॊळ्ळाद समणर्गळ् मऱ्ऱुम् पौत्तर्गळुम्, वीणाऩ तर्क्कङ्गळिल् ईडुबट्टु वादम् सॆय्युम् वैसेषिगर्गळ् मुदलियवर्गळुम् मऱ्ऱुम् नीङ्गळ् विरुम्बि वणङ्गुम् तेवदैगळुम् तऩ् अदीऩत्तिले इरुक्कुम्बडि अवऱ्ऱै वळर्त्तुविट्टवऩ्, सॆन्नॆलाऩदु मिगुन्दु कवरिबोले असैगिऱ तिरुनगरियिल् परिबूर्णऩाय् तऩ् मेऩ्मै ऒळिविडुम्बडि निऱ्कुम् सर्वेच्वरऩे! इदै नीङ्गळे काणुङ्गळ्। इदिल् ऒऩ्ऱुम् पॊय् इल्लै। आगैयाले उङ्गळ् कॊळ्गैगळै विट्टु अवऩैये कॊण्डाडुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऐदनॆय पासुरम्-**
+
+वेदवन्नु तप्पागि अर्थैसिकॊंडवर बाह्य मत्तु कुदृष्टियन्नु निवारिसलु आऴ्वाररु तिरुनगरियल्लि वासवागिरुव ऎंपॆरुमानर सर्व श्रेष्ठतॆयन्नु तिळिसिद्दारॆ.  
+  
+**इलिङ्गत्तिट्ट पुराणत्तीरुम् शमणरुम् शाक्कियरुम्  
+वलिन्दु वादुशॆय्‍वीर्गळुम् मट्ट्रुम् नुम् तॆय्‍वमुम् आगि निन्‍ऱान्  
+मलिन्दु शॆन्नॆल् कवरि वीशुम् तिरुक्कुरुगूरदनुळ्  
+पॊलिन्दु निन्‍ऱ पिरान् कण्डीर् ऒन्‍रुम् पॊय्यिल्लै पोट्ट्रुमिने॥**  
+  
+नीवु तामस पुराणक्कॆ(अज्ञानक्कॆ) निष्ठावंतरागिरुवुदरिंद नीवॆल्ल कुदृष्टिगळु. वैषेशिकगळे, जैनरे, बौद्धरे नीवॆल्ला बरी ऒणगिद चर्चॆयल्ले मुळुगिद्दीर. ऎंपॆरुमानरन्ने गुरियागि इट्टुकॊंड देवतॆगळन्नु मेलेरिसलु अवरु तिरुनगरियल्लि निंतिद्दारॆ. अल्लि भत्तद हसि तॆनॆगळु अत्यंत सुलभवागि लभ्यवागुत्तदॆ. अल्लि तॆनॆगळु चामरदंतॆ परिपूर्णवागि तूगुत्तदॆ . सर्वेश्वरन हागॆये, इदरल्लि याव कुंदु कॊरतॆ , सुळ्ळू इल्ल. हागागि नीनू अवरन्नु हाडि हॊगळु ऎंदु आऴ्वाररु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  बाह्या कुदृष्टुलनु तिरस्करिंचिन आळ्वारु, “तिरुनगरिलो कॊलुवै उन्न ऎंबॆरुमान् अंदरि कंटे उन्नतमॆౖनवाडु” अनि चॆबुतुन्नारु.
+
+इलिंगत्तिट्ट पुराणत्तीरुं शमणरुं शाक्कियरुं  
+वलिंदु वादु शॆय्वीर्गळुं मऱ्ऱु नुं दॆय्वमुं आगि निन्ऱान्  
+मलिंदु शॆन्नॆल्‌ कवरि वीशुं तिरुक्कुरुगूर्‌ अदनुळ्‌  
+पालिंदु निन्ऱ पिरान् कंडीर्‌ ऒन्ऱुं‌ पाय्यिल्लै पोऱ्ऱुमिने
+
+ओ तामस पुराणालनु अनुसरिंचि नम्मे कुदृष्ठुलारा ! ओ जैनुलारा! ओ बौद्दुलारा! ओ वैशेषिकुलारा! वितंड वादनलु चेसेवारा! मीरु पॊंदालनु कॊनि लक्ष्यमुगा पॆट्टुकॊन्न आ भिन्न भिन देवतलु ऎंबॆरुमानुडिकि परतंत्रुलु. समृद्धिगा उन्नलेता वरि पंटलु इटु अटु ऊगुलाडुतू विंजामर वीस्तुन्नट्टुन्न आ तिरुनगरिलो कॊलुवै उन्न सर्वेश्वरुडिनि मीरंदरू स्तुतिंचंडि. इला अनुकोवडंलो ऎटुवंटि अबद्धमु लेदु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ मननहमलमऱ मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९२ - ०२</summary>
 
 मनऩ् अग+++(=अन्तः)+++मलम् अऱ+++(=नाशिसुव)+++ मलर्+++(=अरळुव)+++-मिशैय्+++(=ऊर्ध्व)+++ ऎऴु+++(=पूरिसि)+++-तरुम्,  
@@ -45,7 +44,7 @@ He is in my soul and he is ageless:
 अवनिगॆ सरिसमनाद हिरिमॆय् उळ्ळवनु इल्लवे इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यो बाह्येन्द्रिय-जन्य-बुद्धि-विषयाचित्-तत्त्वतो **भिद्यते**
 योगाभ्यास-विशुद्ध-चित्त-विषयाच् छुद्धात्म-तत्त्वाद् अपि ।
@@ -55,23 +54,10 @@ He is in my soul and he is ageless:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मालिन्यं मनसः प्रहत्य सकलं नित्यप्रबुद्धोज्ज्वला- द्योगध्यानबलात् प्रमातुमपि यरशक्यो न चान्येन्द्रियैः । एवं यश्चिदचिद्विलक्षणतया भाति त्रिकालेष्वपि ज्ञानानन्दनिधिस्समाधिकदरिद्रोऽयं किलात्मा मम ॥  
-1. इलनदुवुडयनिदु-  
-भ  
-तस्यायं प्रभुरस्ति नास्य तु किलेत्येवं न वक्तुं स्वयं शक्यो यः पृथिवीतले च गगने यद्रूप्यरूप्यस्ति च । तत्सर्वं च जडाजडं वहति यस्संयुक्त एवाखिलै- स्सत्यं भाति पृथक्च, विष्णुममितानन्दं तमेकं नुमः ॥ नामवनिवनुवन्-  
-सर्व भाति स एव यद्वयमसावेषोऽप्ययं सा स्वयं चैत्रेयं किल काऽपि च स्वयममी तेऽपीति चेने तथा !  
-सहस्रगाथारत्नावली  
-तवेदं यददश्च किञ्च सकलं यन्नश्वराण्यप्यहो ! तानीमानि तथाऽप्यमूनि सदसद्वस्तूनि भान्यागतम् ॥ ५. अवरवर तमतमदु-  
-ते ते स्वस्वमतिस्वभावमनुसृत्यैवेष्टदेवानुगाः  
-नाना साधनसंयुताः किल तथा देवाश्च तेऽपीश्वराः । तेषामीश्वर एव सर्वजगतामन्तर्नियन्ता स्वयं विष्णुर्भाति फलप्रदोऽत्र सततं कर्मानुसारेण च ॥ ६. नित्रनरिरुन्दनर  
-तिष्ठन्तोऽप्युपवेशिनोऽपि शयिताः सञ्चारशीलाश्च ते नोत्तिष्ठन्ति च नोपवेशिन इमे सुप्ता न सञ्चारिणः । एवं नैकविधस्वभावसहितास्सर्वेश्वरो भात्यहो । नित्यं चैकविधस्वभाव इति यत्सत्यं प्रमाणैस्स्थिरैः ॥ ७. तिडविशुम्बेरिवलि-  
-आकाशाग्न्यनिलोदकावनितलेष्वेतेषु विस्तारिणां वस्तूनां च दृढस्वरूपमखिलं प्राप्यापि चान्तस्थितः । आत्मा तेषु च वस्तुषु स्वयमयं गुप्तोऽभितस्सर्वग- सर्वाण्यति च देव एव हि परं ज्योतिश्श्रुतिश्लाघितः ॥ ८. शुरररिवरुनिलै-  
-ब्रह्माद्यैरपि नैव वेद्यमिति यन्मूलं परं सर्वत- श्वाकाशादिपदार्थजातमखिलं चाश्नन् पराणां परः । दग्ध्वा चापि पुरत्रयं सुरगणानुद्बोधयन् यरिशवो ब्रह्मा वेति विभाति विश्वमयमेवाश्नन्निहोत्पादयन् ॥ ९. उलनेनिलुलन्-  
-अस्तीत्येव वदेद्य दे स्वयमयं नास्तीति चेदप्यहो ! भाति श्रीपतिरस्य रूपमखिलं विश्वात्मकं रूपधृत् ।  
-PREAPT  
-प्रथमशतकम् ।  
-यच्चारूपमिदं च तस्य हि हरेश्वारूपमंशात्मक सत्त्वासत्त्वयुतं स्वयं द्विविधमप्याविश्य भात्यव्ययः ॥ १०. परन्द तण परवैयुल्-  
-सर्वत्रायतशीतवारिधिकणेष्वाविश्य चाणुत्वत- सर्व चापि महाण्डमण्डलमयं त्वाक्रम्य भूम्ना स्वयम् । एवं भूमितले च भाति नभसि व्याप्य स्थितस्सर्वतो भास्वद्वस्तुषु गुप्त एव हि हरिस्संहारकर्ताऽप्यसौ ॥
+मालिन्यं मनसः **प्रहत्य** सकलं, नित्यं [[प्रबुद्धोज्वलाद्|प्रबुद्धोज्ज्वलाद्]]  
+योग-ध्यान-बलात् **प्रमातुम्** अपि यश् **शक्यो न** चान्येन्द्रियैः ।  
+एवं यश् [[चिद्-अ-चिद्-विलक्षणतया|चिद्-अचिद्-विलक्षणतया]] **भाति** त्रिकाले ऽपि  
+ज्ञानानन्द-निधिस् समाधिक-दरिद्रो ऽयं किलात्मा मम ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -459,7 +445,7 @@ The Supreme Lord, peerless at all times, past, present and future, the embodimen
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:2. The Lord Śrīman Nārāyaṇa is with the animate and inanimate objects**
 
@@ -609,11 +595,9 @@ So, with the back ground of commentation, by changing words in such a way, the p
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मननकम्-मनस्सिनल्लि, मलम्-मालिन्यवु, आर – नशिसु वन्तॆ, मलर्-विकासवुण्टागि, मिकै-मेलॆ, ऎळुतरु-बॆळॆयुवन्तह, मर्न उणवु-मनस्सिन नप्रकाशरूपवाद योगत्यानदिन्दलू, अळवु इर्ल(जीवात्मनन्तॆ अळॆयुवुदक्कॆ अरनागियू, पॊरिउणवु अवै इर्ल-इन्नियज्ञानक्कॆ वश्यवाद जडवस्तुगळिगिन्त बेरॆयादव नागियू, इर्व (इन्न९) - ईप्रकार चिदचिद्विलक्षणनागियू, मुळु उणर् लम् - पूर्ण ज्ञानाननिधियागियू, ऎदिर्-भविष्यत्काल 
-प्रधनु दशक 
-दल्ल, निक-वर्तमानकालदल्ल, " एनुव-भूतकालदल्लू, इन इर्ल तनगॆ समानरिल्लदवनागियू, एकु नरै इलने तनगॆ मेलादवरि ल्लदवनागियू इरुव भगवने, ऎ र्न उयिर्- नन्न श्लाघनाद धारक (अन्तरात्म ) नागिद्दानॆ.
+**प्र।** मननकम्-मनस्सिनल्लि, मलम्-मालिन्यवु, आर–नशिसुवन्तॆ, मलर्-विकासवुण्टागि, मिकै-मेलॆ, ऎळुतरु-बॆळॆयुवन्तह, मर्न उणवु-मनस्सिन [[नप्रकाशरूपवाद|स्वप्रकाश-रूपवाद]] [[योगत्यानदिन्दलू|योग-ध्यानदिन्दलू]], अळवु इर्ल-(जीवात्मनन्तॆ अळॆयुवुदक्कॆ) [[अरनागियू|अशक्यनागियू]], पॊरिउणवु अवै इर्ल-[[इन्नियज्ञानक्कॆ|इन्द्रिय-ज्ञानक्कॆ]] वश्यवाद जड-वस्तुगळिगिन्त बेरॆयादवनागियू, इर्व (इन्नु) - ई प्रकार चिद्-अचिद्-विलक्षणनागियू, मुळु उणर् नलम् - पूर्ण-[[ज्ञानाननिधियागियू|ज्ञानानन्द-निधियागियू]], ऎदिर्-भविष्यत्-कालदल्लु, निक-वर्तमान-कालदल्लु, कळिविनु-भूत-कालदल्लू, इन इर्ल-तनगॆ समानरिल्लदवनागियू, एकु नरै इलने-तनगॆ मेलादवरिल्लदवनागियू इरुव [[भगवने|भगवन्तने]], ऎर्न उयिर्-नन्न [[श्लाघनाद|श्लाघ्यनाद]] [[धारक|आधारक]] (अन्तरात्म) नागिद्दानॆ.
 
-ता॥ मनस्सिन मालिन्यवन्नॆल्ला नाशपडिसुवन्तह नित्यप्रबुद्धवागि प्रकाशिसुत्तिरुव योगद्यानबलदिन्दलू इतरेयगळिन्दलू कूड ईशनॆन्दु ग्रहिसुवुदक्कॆ अशक्यनागि चिदचिद्विलक्षणनागियू, ज्ञाना नन्ननिधियागियू कालत्रयदल्लियू तनगॆ समानरागली मेल्पट्टिव रागली इल्लदवनागियू इरुव भगवन्नने उत्कृष्टनाद नन्न अप्तरात्मनु,
+**ता॥** मनस्सिन मालिन्यवन्नॆल्ला नाशपडिसुवन्तह नित्य-प्रबुद्धवागि प्रकाशिसुत्तिरुव [[योगद्यानदिन्दलू इतरेयगळिन्दलू|योग-ध्यान-बलदिन्दलू इतरेन्द्रियगळिन्दलू]] कूड ईशनॆन्दु ग्रहिसुवुदक्कॆ अशक्यनागि चिद्-अचिद्-विलक्षणनागियू, [[ज्ञाना नन्ननिधियागियू|ज्ञानानन्द-निधियागियू]] काल-त्रयदल्लियू तनगॆ समानरागली मेल्पट्टवरಾಗली इल्लदवनागियू इरुव [[भगवन्नने|भगवन्तने]] उत्कृष्टनाद नन्न [[अप्तरात्मनु|अन्तरात्मनु]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -621,5 +605,164 @@ So, with the back ground of commentation, by changing words in such a way, the p
 \(i\) In the first stanza, it was said that there was none above the Lord. The doubt might, however, arise whether He has any equal and now it is declared that He has no equal either.
 
 \(ii\) It might sound strange that the Lord is beyond the comprehension of even the ‘Yogi with a thoroughly cleansed mind; the fact is, even he can comprehend Him only as infinite and immeasurable, free from the limiting adjuncts of the other two entities (Tattvas), namely, ‘Jiva’ (individual soul or ‘cit’, that which perceives) and matter (‘acit’, that which does not perceive).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मऩऩ् अकम् मलमऱ मलर् मिचै ऎऴु तरुम्  
+मऩऩुणर्वु अळविलऩ् पॊऱियुणर्वु अवैयिलऩ्  
+इऩऩुणर् मुऴुनलम् ऎतिर्निकऴ् कऴिविऩुम्  
+इऩऩिलऩ् ऎऩऩ् उयिर् मिकुनरै यिलऩे.  
+
+[[P59]] manan agam malam aRa malar misai ezhu tarum manan uNarvu aLavilan poRi uNarvu avai ilan inan uNar muzhunalam edir nigazh kazhivinum inan ilan enan uyir migu narai ilanE.
+
+inan, manan agam malamaRa malar, misai ezhu tarum manan uNarvu aLavu ilan, poRi uNarvu avai ilan, edir nigazh kazhivinum ivan ilan, migunar ilan, enan uyir, muzhu uNar, muzhu nalam.
+
+amita rasatayA - In this pASuram, AzhvAr refers to three of BhagavAn's principal guNa-s: "muzhu uNar" - fully j~nAna svarUpan - personification of absolute flawless knowledge, "muzhu nalam" - totally Ananda svarUpan - total Bliss, and "edir nigazh" - He has none that can equal Him or surpass Him in any aspect in the past, present and future. Of these, the j~nAna and Ananda svarUpatvam are of a different category than the last one; Given His j~nAna and Ananda svarUpatvam, the third guNa - that He has none that is equal to Him, easily follows. Between the j~nAna and Ananda svarUpatvam, Ananda svarUpam already implies j~nAna sva rUpam (note the taittirIya Upanishad - the sequence of anna maya, prANa maya, manomaya, vij~nAna maya, and the final stage of Ananda maya, in increasing order of subtlety). svAmi DeSikan selects the Ananda svarUpatvam as the guNa of import for this pASuram - "muzhu nalam" - amita rasatayA. One could argue that the jIva also in its nature is of Ananda svarUpam. To distinguish BhagavAn's Ananda svarUpam from that of the Ananda svarUpam of the jIva-s (which is not fully manifested because of the effects of karma-s), svAmi DeSikan adds the word amita - unlimited, flawless. niravadhika Ananda svarUpan.
+
+Remember that that these guNa-s at the pASuram level are all guNa-s that support the guNa at the daSakam level - paratvam, and the guNa at the Satakam level - sevyatvam. This concept that is fundamental to tAtparya ratnAvaLi, should be kept in mind when meditating on the guNa for each [[P60]] pASuram as we go along. Also note the extent of thought and analysis that have gone into the choice of the principal guNa for this pASuram. This is an example of the rigorous analytical thought process that has gone into the selection of one principal guNa for each pASuram by svAmi DeSikan, which is the unique contribution of tAtparya ratnAvaLi.
+
+Also recall that this is a ratnAvaLi - a garland that has a thread of sequence embedded in it. There is a connection between the guNa in the previous pAsuram with that in the current pASuram and so on. The first pASuram talked of His infinite kalyANa guNa-s; the current pASuram gives the basis for that - namely, that His divya Atma svarUpam is flawless, and of the nature of Infinite Bliss - there is no room for any negatives.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+The most distinct nature of bhagavAn‘s svarUpam (true nature) which is the abode of the previously mentioned auspicious qualities is explained in this pAsuram. Such bhagavath svarUpam is explained as the opposite of all blemishes and the abode of all auspiciousness.
+
+**Highlights from nanjIyar‘s introduction**
+
+Very similar to piLLAn‘s introduction. Such bhagavAn‘s svarUpam is explained in a step-by-step manner.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Next, nammAzhwAr speaks about bhagavAn (who is explained as “yavan” in previous pAsuram) being distinct from all other entities.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Previously, bhagavAn who is explained as “yavan” is further elaborated as distinct from all other entities and is made of gyAnam (knowledge) and Anandham (bliss). This is explained in a step-by-step manner.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+bhagavAn can be explained by explaining the result (this universe) first and then explaining the cause like it is done in thaiththirIya upanishath “*yathO vA imAni…*“. He can also be explained by explaining his svarUpam first and then his wealth, etc. But AzhwAr chooses to explain the auspicious qualities first and then bhagavAn‘s svarUpam subsequently. This is because bhagavAn attracted AzhwAr by revealing his qualities to him. Thus AzhwAr spoke about his qualities first. He simply stated the glorious nature of bhagavath svarUpam which is the abode of such qualities using the term “avan”. Here, he enjoys that svarUpam being most distinct due to his being distinct from all chEthanam (sentients) and achEthanam (insentients) as he is opposite of all blemishes/defects and the abode of all auspiciousness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mananagam – in the mind  
+malam – blemishes such as kAmam (lust), krOdham (anger) etc  
+aRa – being removed  
+malar – being blossomed  
+misai – up  
+ezhudharum –  rise and grow  
+manan uNarvu –  gyAnam which is felt in the heart/mind through the practice of yOga  
+aLavilan – immeasurable and thus distinct from chith (jIvathmA)  
+poRiyuNarvu avaiyilan – distinct from achith (matter) which is experienced/understood through the external senses  
+inan – thus being different from chith and achith  
+uNar muzhunalam – Identified with being full knowledge and full bliss  
+edhir – in the future  
+nigazh –  in the present  
+kazhivinum –  in the past  
+inanilan migunaraiyilan – having none who is equal to or higher than  
+enanuyir – my sustaining soul
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn is immeasurable by even well-blossomed mind which is free of blemishes such as kAmam, krOdham etc., that can understand the AthmA. He is immeasurable by the external senses which are used to comprehend achith (matter). Thus he is distinct from both chith and achith. He is identified as being full knowledge and full bliss and has none who is equal to or higher than him, in the past, present or future. He is my sustaining soul.
+
+In all the 10 pAsurams, “*avan thuyaraRu sudaradi thozhudhezhu*” (worship such bhagavAnand be uplifted) should be added in the end. This pAsuram explains sOdhaka vAkyam (that statement which analyses bhagavAn‘s true nature) – “*sathyam gyAnam anantham brahma*” i.e., sathyam – most distinct in nature, gyAnam – being full knowledge and bliss, anantham – not having anyone equal/higher in past/present/future. First “*inan*” explains his greatness. Subsequent “*inanilan*” explains that there is none comparable to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Very similar to the simple translation. AzhwAr says to his mind that such bhagavAn should be worshipped (linking this with the last line of the 1st pAsuram).
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+- When it is sufficient to say that bhagavAn is different from all jIvAthmAs, why is it necessary to establish that he is different from achith (matter)? This is to establish that – looking at him, it is irrelevant whether it is chith (sentients) or achith (insentients) – none can match him.
+- It is already explained that bhagavAn is distinct from (greater than) everyone/ everything. What is the need for saying that there is none equal/higher than him in past / present / future? This is to expain that no one is even qualified to be compared with him (let alone be compared).
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+This reflects nampiLLai‘s vyAkyAnam mostly.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mananagam…* – nampiLLai questions the need for explaining about jIvAthmA in detail. This is AzhwAr‘s real experience of his own self/heart being most purified (by bhagavAn‘s mercy).
+- *malamaRa* – blemishes in the heart/mind are avidhyA etc. kAmam (lust), krOdham (anger), lObam (desire for material aspects), harsha (happiness), mAnamathA guNA: (ahankAram, pride and lack of good qualities), vishAdham (sorrow) are the eight defects for the mind. But since AthmA is eternal and is fully knowledgable naturally, these defects are not natural for the mind (since mind also gets subdued during praLaya). Thus by following yOga sAsthram, removing the detachment from external worldly pleasures and turning it inwards towards the AthmA, these defects can be removed.
+- Here the mind is explained as the tool through which AthmA can be understood. But one may question, just like gold and charcoal may be different, they can be perceived by the same senses, why can’t bhagavAn be perceived by mind which perceives AthmA? That cannot be applied here due to the infinite greatness of bhagavAn. But then, why is it said that “…manasA thu visudhdhEna” (such bhagavAn is perceived by the pure mind)? In other words, bhagavAn can be understood that he is supreme/great – but he cannot be fully understood as he is, due to his infinite greatness.
+- *uNarmuzhunalam –* fully made of knowledge and bliss. As explained in bruhadhAraNyaka upanishath “*yathA saindhavagana:*” (like a salt crystal is filled with salt, bhagavAn is filled with knowledge). thaiththirIya upanishath says “*AnandhO brahma*” (brahmam is bliss) and “*Anandha maya:*” (pervaded by Anandham). One can attempt to understand him through examples – even through those examples, he cannot be fully comprehended.
+- *inanilan* – bhattar highlights that “*First AzhwAr says that there is no sAdharmya dhrustAntham, here he says that there is no vaidharmya dhrustAntham*“. That means first it is explained that bhagavAn cannot be compared to chith and achith. Here it is said that there is no one who is even qualified to be compared to bhagavAn. kAnchIpuram PB aNNangarAchAryar swamy gives a nice example for this in his dhivyArtha dhIpikai. He says if some one says “A chaNdALa (dog-eater) cannot be compared to vasishta (famous sage)”, learned persons will say “No! dont say that”. That does not mean that they are comparable. It simply means that chaNdALa is not even qualified to be compared to vasishta.
+- *enanuyir –* Such bhagavAn is my sustenance. Just as it is said in bruhadhAraNyaka upanishath “*yasya AthmA sarIram*” (bhagavAn is antharyAmi for the AthmA and the AthmA is the sarIram – body). bhagavAn is the dhAraka (bearer) and AthmA is the dhArya (held by bhagavAn).
+- *migunaraiyilanE* – Just like his being the antharyAmi and bearing/controlling the jIvAthmAs, there is no one else who is his antharyAmi and greater than him. This is explained in svEthAsvathara upanishath “*na thathsamascha abhyadhikascha dhrusyathE*” (No one equal to or higher than that bhagavAn is seen).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. nammAzhwAr speaks about bhagavAn (who is explained as “yavan”) being distinct from all other entities.
+
+*mananaga malam aRa malar misai ezhudharum*  
+*mananuNarvu aLavilan poRiyuNarvu avaiyilan*  
+*inanuNar muzhunalam edhir nigazh kazhivinum*  
+*inanilan enan uyir migu narai ilanE*
+
+bhagavAn is immeasurable by even well-blossomed mind which is free of blemishes such as kAmam, krOdham etc., that can understand the AthmA. He is immeasurable by the external senses which are used to comprehend achith (matter). Thus he is distinct from both chith and achith. He is identified as being full knowledge and full bliss and has none who is equal to or higher than him, in the past, present or future. He is my sustaining soul. In all the 10 pAsurams, “*avan thuyaraRu sudaradi thozhudhezhu*” should be added in the end.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दूसरा पासुरम: नम्माळ्वार भगवान (जो यहाँ “यवन” शब्द से प्रकटित हैं ) को अन्य सारे तत्वों से विशिष्ट बतातें हैं।
+
+*मननग मलम अर मलर मिसै एळुदरुम *
+
+*मननुणर्वु अळविलन  पोरीयुणर्वू  अवैयिलन *
+
+*इननुणर मुळुनलं एदिर निगळ कळिविनुम *
+
+*इननीलन एनन उयिर मिगु नरै इलने *
+
+काम, क्रोध जैसे दोषों से रहित परिपक्व, आत्मा के स्वरूप को समझने वाले, मन से भी भगवान असीमित हैं।  अचित तत्त्वों को समझने वाले इन्द्रियों से वें असीमित हैं।  अत: वे चित और अचित से अलग हैं।  वें ही सम्पूर्ण ज्ञान तथा सम्पूर्ण आनंद मानें जातें हैं और इन्के समान श्रेष्ट कोई भी भूत , वर्तमान एवं भविष्य काल में नही हैं।  वे ही मेरे आधार हैं। इस दशक में सारें पासुरमो के अंत में “*अवन तुयररु सुडरडि तोळुदेळु” को जोड़नी चाहिए*।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। “यवऩ्” ऎऩ्ऱु सॊऩ्ऩ ऎम्बॆरुमाऩिऩ् स्वरूबत्तिऩुडैय तऩित्तुवम् वाय्न्द पॆरुमैयै अरुळिच्चॆय्गिऱार्।
+
+*मऩऩगमलमऱ मलर्मिसै ऎऴुदरुम्*  
+*मऩऩुणर्वळविलऩ् पॊऱियुणर्ववैयिलऩ्*  
+*इऩऩुणर् मुऴुनलम् ऎदिर्निगऴ् कऴिविऩुम्*  
+*इऩऩिलऩ् ऎऩऩुयिर् मिगु नरैयिलऩे*
+
+मऩस्सिलिरुन्दु मलमाऩ कामम् क्रोदम् मुदलियवै कऴिय, अदऩाल् मलर्न्दु मेले वळरक्कूडियदाऩ ञाऩत्ताले अळविडमुडियाद निलैयिलुम् आत्मावैविड उयर्न्दवऩाग इरुप्पवऩाय्, वॆळिप् पुलऩ्गळुक्कु विषयमाऩ असित्तैविड उयर्न्दवऩाय्, इप्पडि सेदऩासेदऩङ्गळै विड उयर्न्दवऩाय्, ञाऩम् मऱ्ऱुम् आऩन्दत्तै अडैयाळमाग उडैयवऩाय्, ऎदिर्गालम्, निगऴ्गालम् मऱ्ऱुम् इऱन्दगालत्तिलुम् तऩक्कु ऒप्पागवो, तऩ्ऩैविड उयर्न्दो वेऱॊऩ्ऱु इल्लादवऩ् ऎऩक्कु उयिराग इरुक्किऱाऩ्। “अवऩ् तुयरऱु सुडरडि तॊऴुदॆऴु ऎऩ् मऩऩे” ऎऩ्ऱु ऎल्लाप् पासुरङ्गळिलुम् सेर्त्तुक् कॊळ्ळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**२.पासुरम्-** ई पासुरदल्लि आऴ्वार् ‘ऎवन्’ ऎन्नुव पद ‘भगवान्/ भगवंतनन्नु कुरितु, ऎल्ला जीवि गळिंदलू ऎंपॆरुमान् विशिष्टवादवनु ऎंदु विवरिसुत्तारॆ.
+
+  
+**मननग मलम् अर मलर् मिसै ऎऴुदरुम्  
+मननुणर्वु अळविलन् पॊरियुणर्वु अवैयिलन्  
+इननुणर् मुऴुनलम् ऎदिर् निगऴ् कऴिविनुम्  
+इननिलन् ऎनन् उयिर् मिगु नरै इवने!**
+
+  
+निष्कळंकवाद (काम, क्रोध इत्यादि दोषगळिल्लदिरुव) , चॆन्नागि अरळिरुव, आत्मवन्नु तिळिदुकॊळ्ळुव मनस्सिगॆ कूड भगवंतनु अगाधवादवनु. अचित्तन्नु ग्रहिसुवंतह ऐदु इंद्रियगळिगॆ ऎटुकदंतॆ अगाधवागिरुववनु ऎंपॆरुमान्! चित् अचित्तरिंद विशिष्टवादवनु. भूत, वर्तमान मत्तु भविष्य कालगळल्लि ऎंपॆरुमाननिगॆ मेलॆ हागु समवागि यारू इल्ल. संपूर्ण ज्ञानानंदमयनागि गुरुतिसल्पडुत्तदॆ. अवने नन्न आधारवागिरुव निरंतरवाद आत्म! ऎल्ला पासुरगळ अंत्यदल्लि “ तुयररु सुडरडि तॊऴुदॆऴु” ऎंदु सेरिसिकॊळ्ळबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-** भगवान् (“यवन्” अनि विवरिंचबडिंदि) अन्नि इतर तत्वालकु भिन्नमैनवाडनि नम्माळ्वार् विवरिस्तुन्नारु.
+
+मननग मलमऱ मलर्‌ मिशै ऎळ्लुदरुं  
+मननुण र्वळविलन् पॊऱियुणर्ववै इलन्  
+इननुणर्‌ मुळ्लु नलं ऎदिर्निगळ्‌ कळि  विनुं  
+इननिल नॆन नुयिर् मिगुनरै इलने
+
+काम क्रोध मदमुल वंटि ए कल्मषालु लेनि विकसिंचिन मनस्सु कूडा कॊलवलेनि अपरिमितुडैनवाडु भगवानुडु. अचित् तत्व संबंधमुतो उन्न ई बाह्य इंद्रियाल ऊहकंदनंत अपरिमितुडु भगवानुडु. अंदुवलन चित् मरियु अचित्तुलकु भिन्नमैन वाडतडु. भूत, वर्तमान भविष्यत्कालमुललो अतडिकि समानमैन वाडु गानी अतडिकंटे गॊप्पवाडु गानी ऎव्वरू लेनि ज्ञानानंद संपूर्णुडु. अतडे ना स्वामि. मॊत्तं ई पदि पाशुरमुललो, “अवन् तुयरऱु सुडरडि तॊळुदॆळु” चिवर्लो चेर्चालि.
+</details>
 </details>
 </details>

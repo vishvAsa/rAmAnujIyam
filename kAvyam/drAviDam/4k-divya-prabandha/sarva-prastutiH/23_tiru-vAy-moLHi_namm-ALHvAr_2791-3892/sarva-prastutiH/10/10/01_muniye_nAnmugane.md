@@ -1,7 +1,6 @@
 +++
 title = "०१ मुनिये\\! नान्मुगने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८२ - ०१</summary>
 
 मुनिये\! नान्मुगने\! मुक्कण्णप्पा\! ऎन्पॊल्ला  
@@ -38,7 +37,7 @@ Don’t play your tricks on me.
 हिन्दिन हत्तु पद्यगळल्लि आऴ्वाररु ताने वैकुण्ठवन्नु प्रवेशिसुवन्तॆ स्पष्टवागि हेळदिद्द रू भगवन्तनु भक्तराद, भागवतरु वैकुण्ठक्कॆहोगुव दारियल्लि अवरिगॆ नित्यसूरिगळिन्दलू इतरदेवतॆगळिन्दलू श्रीदेवि भूदेवियरिन्दलू दॊरकुव आदरातिथ्यगळन्नु स्वागतिसलु सङ्गी त वाद्यगळु, भेरिमुन्ताद वाद्यगळुघोषगळन्नु, शङ्खनाद, कहळॆय मॊळगुविकॆ, मुन्तादव न्नु केळुत्ता मुन्दॆसागुव भक्तरु, कॊनॆयल्लि भगवन्तने बन्दु वैकुण्ठद्वारदल्लि अवरन्नु ऎदुरु गॊण्डु, स्वागतिसिद्दनु. तम्म ऒळगण्णिनिन्द कण्डुअनुभविसिदरु. ताविन्नू ई संसारदल्ले इरुम दन्नु क्षणकाल मरॆतु, वैकुण्ठदल्लि इरुवन्तॆ अनुभविसुत्तिद्दरु. तानू नित्यसूरिगळन्तॆ स्वामिय सेवॆमाडुत्तिद्देनॆ ऎन्दुभाविसिकॊण्डु, इदुकनसो ननसो ऎन्दु तिळियदष्टर मट्टिगॆ तम्म भावनाप्रपञ्चदल्ले मुळुगिहोदरु. आदरॆ अदु वास्तववादद्दल्ल ऎन्दॊम्मॆ अरिवागि दुःखदिन्द कुसिदुहोदरु. तन्नन्नु आळवाद समुद्रदल्लि तळ्ळिबिट्टन्तॆ अवरिगॆ ईगदुःखवागिदॆ. हिन्दॆल्ला स्वामि यु ननगॆमोक्षवन्नु वैकुण्ठवन्नुकॊडुवॆनॆन्दुहेळि,वञ्चिसिद्दक्किन्तलू, ईबारि हॆच्चिन दुःखवा गिदॆ. ईग अर्चिरागि मार्गवन्नू, तानु अदरल्लि होगुत्तिरुव अनुभवगळन्नू उण्टुमाडिद मेलन्तू अवनु ईग माडिद, अदु बरी अनुभववष्टे वास्तववल्ल ऎम्बसत्यवन्नु मनगाणिसिद्दक्कॆ स्वामिय विषयदल्लि बहळ निरासॆगॊण्डिद्दारॆ. तनगेकॆ वैकुण्ठदल्लिरुमदु साध्यवागुत्तिल्ल ऎन्दु नॊन्दुकॊण्डु, स्वामियन्ने केळुत्तारॆ. मुनिऎन्दरॆ सदाध्यान चिन्तनॆयल्लिरुववरु, भगवन्तनु चिन्तनॆ माडुत्तले इरुत्तानन्तॆ, प्रळयकालदल्लि ई जीवराशिगळन्नु हॊट्टॆयल्लिट्टुकॊण्डिद्दरिन्द अमगळ उद्धारक्कॆ दारिये इल्लदन्तॆ माडिबिट्टॆनॆल्ल ऎन्दु मत्तॆ सृष्टि माडुमदर बग्गॆये सदा चिन्तिसुत्तिरुत्तानन्तॆ. आदरिन्द अवनु मुनि. चतुर्मुखब्रह्मनिगॆ अन्त्यरामियागिद्दु अवन मूल क सृष्टि माडुत्तिरुववनु, मूरु कण्णुगळुळ्ळ रुद्रदेवनिगू अन्तरात्मनागिद्दु प्रतियॊब्ब जीविय मरणकालक्कू कारणनु, साक्षियु आदवनू. अवने ऎन्दु अरित आऴ्वाररु, “स्वामि त्रिमूर्तिग ळू नीने, ब्रह्मनागि सृष्टि माडुववनू नीने, रुद्रनागि अवर शरीरगळन्नु इन्द्रियगळन्नू अळिसुववनू नीने, निन्न तॊण्डॆहण्णिनन्त कॆम्पुहवळद तुटिगळन्नु तावरॆयन्थ कण्णुगळन्नु यारिन्दलू अनुभविसलागद, इन्द्रनीलमणियन्तॆ दिव्यशरीरमळ्ळवनागिद्दु, नन्न आत्मवन्नु मन स्सन्नु अपहरिसि नन्नन्नु निन्न दासनागि माडिकॊण्डॆ. निन्नगुणगळन्नु नॆनॆसिकॊण्डु बेरॆयवरॊडनॆ अवन्नु अनुभविसुत्तिद्देनॆ. जॊतॆइल्लद एकाकियागिद्देनॆ. ननगॆ धारकनु, पोषकनु ऎल्लवू नीने हीगॆ नन्नआत्माविगॆ हलम विधवाद उपकारगळन्नुमाडि ननगॆ अत्यन्त प्रियनूआगि, नन्न मनस्सि न तुम्बा तुम्बिद्दु नन्नन्नु उपेक्षिसबहुदे? ईगष्टे अर्चिरादि मार्गवन्नु ननगॆ तोरिसिद्दी. इन्नुमेलॆ नन्नन्नुबिट्टु होगलु निन्नन्नु नानुबिडलारॆ. हिन्दॆनिन्नन्नु सेरबेकॆन्दु आसॆ पट्टागलॆल्ल एनेनो वञ्चनॆगळन्नुमाडि, लीलॆयिन्द नन्नन्नु मोसगॊळिसिदॆ. इन्नुमेलॆ हागॆ माडदॆ नन्नन्नु नीनिरुव वैकुण्ठक्कॆ करॆदॊय्यबेकु ऎन्दु बेडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सृष्ट्य्-अर्थं मनने स्थितास्थित-चतुर्वक्त्र ! त्रि-नेत्रोपकृत् !
 मद्-बिम्बाधर-नील-नूतन-मणे ! पद्माक्ष ! [[मञ्चक|मद्-वञ्चक]] ! ।
@@ -253,5 +252,154 @@ Play not your wily pranks on me, in love with you, so deep.
 \(ii\) The Lord’s ‘Viśvarūpa’ (Universal Form) apart, the Āḻvār dotes on His unique Form (Divya Maṅgala Vigraha) of exquisite charm. It is by exhibiting this enchanting Form that the Lord enticed the Āḻvār and made him God-bent, a great gesture of spontaneous grace, bestowed on the Āḻvār, unasked and unsolicited, at a time when he was least inclined towards God. And now, the Āḻvār, so transformed, cannot subsist without Him and he will have nothing to do with the worldlings either, in whose wretched company he was wallowing all along. He would, therefore, be neither here nor there, if the Lord too gave him up, after having kindled in him God-love of such astounding proportions that he is seen to possess.
 
 \(iii\) “*I shan't let You go off*”: “Ofcourse, *not at this stage*, when You have weaned me away from my erstwhile plight as a ‘Samsāri’, earth-bound and sense-buried and, on the top of such reclamation, made me partake of the supreme bliss of intimate intercourse with you. Well, you have also been pleased to bring within my comprehension the heavenly bliss and the exhilarating route leading to Heaven. You shall not give me up, any more.” The Āḻvār thus compels and binds the Lord, by reason of his inordinate longing for Him and His inescapable obligation to redeem him. c.f. Bharatā’s behaviour in Citrakūṭ, in an all-out effort to induce Śrī Rāma to curtail his exile and go back to Ayodhyā, to take over the reins of the kingdom.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “As a result of your manifesting your qualities such as saundharyam (beauty) etc without any reason, I am unable to sustain without you; now you cannot remain away from me, keeping me in this samsAra, which is unbearable for me, by only letting me to enjoy your qualities by manifesting them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muniyE – (being unqualified to be distinguished by name and form, being in an annihilated state without any difference between chith (sentient beings) and achith (insentient entities), in that singular state of all entities as said in chAndhOgya upanishath “*sadhEva*” and “*EkamEva*“, as said in vishNu thathvam “*ISvarAya nivEdhithum*“, with merciful heart, set out to bestow body and senses to chEthanas, to make them surrender unto him) one who meditates upon the ways of creation  
+nAnmuganE – (after performing samashti srushti (initial creation up to creating the oval shaped universes) in transforming the primordial matter to mahath etc, to engage in vyashti srushti (variegated creation) inside the universes, as said in “*srushtim thatha: karishyAmi thvAmAviSya prajApathE*“) having four-headed brahmA as your body  
+mukkaN appA – (during annihilation, to assist in annihilation of the created universe, highlighting his power) three-eyed (with the assistance of the one who is having sense which helps in great activities) having rudhra who is a benefactor, as your body
+
+(in between those two, in the state of being a protector)  
+en – for me  
+kani – (to instill taste towards you, in me) enjoyable like a ripened fruit  
+vAy – lip  
+thAmarai – attractive like lotus flower  
+kaN – one who is having eye also  
+pollA – unpierced  
+karu mANikkamE – having form which resembles a black gem  
+en – me (who stole the AthmA and claimed it as mine since time immemorial)  
+kaLvA – (without my knowledge, with that beauty) one who deceived and stole  
+thaniyEn Ar uyirE – (having not attained) for me who am lonely (manifesting his qualities and turned me to a stage where I cannot sustain myself without him), one who became my complete prANa (life)!
+
+(as said in thiruvAimozhi 10.6.5 “*sezhum paRavai thAnERith thirivAna thALiNai en thalai mElE*” (my head is decorated with the enjoyable divine feet of the one who climbs and rides periya thiruvadi who has an attractive form))  
+en thalai – for my head  
+misai Ay – being on  
+vandhitttu – arriving and remaining  
+ini – now, after (manifesting the defects of this samsAra and the goal, and creating the urge and deep interest)  
+nAn – I (who am with the love granted by you, greatly craving and understanding your urge)  
+pOgalottEn – will not permit you to leave me as done previously;  
+ennai – me (who will perish in separation from you)  
+onRum – even a little bit (as you placed me away by showing worldly pleasures when I was in bondage, and as you pacified me by showing me your qualities, after attaining taste for you)  
+mAyam seyyEl – you should not deceive me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who meditates upon the ways of creation! Oh one who is having four-headed brahmA as your body! Oh one who is having three-eyed rudhra who is a benefactor, as your body! Oh one who is having a form which resembles an unpierced black gem, whose lips are enjoyable like a ripened fruit, and eyes are attractive like lotus flower for me! Oh one who deceived and stole me! Oh one who became the complete prANa for me who am lonely! You have arrived and placed your divine feet on my head. Now, after all of these, I will not permit you to leave me as done previously; you should not deceive me even a little bit.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *muniyE* – bhagavAn is the one with chith (sentient beings) and achith (insentient entities) \[as his prakAra (form/attribute)\] as said in chAndhOgya upanishath 3-14-1 “*sarvam kalvidham brahma thajjalAnithi*” (all these are brahmam due to being created, sustained and ended in that brahmam), SrIvishNu purANam 1.2.67 “*srushtau srujathi chAthmAnam vishNu: bAlyancha bAthira: upasamhriyathE chAnthE samharthAcha svayam prabhu:*” (vishNu who is united with subtle chith and achith, transforms himself during creation to be with gross chith and achith; he protects himself; during annihilation he destroys himself being the destroyer \[reverting to subtle chith and achith\]), “*sa Eva srujyasya: sa cha sarga karthA sa Eva bAthyaththicha pAlyath Echa brahmAdhi avasthyAbhi: aSEsha mUrththi: vishNu: varishta: varadha varENya:*” (he is the one who is created; he is the creator; he is the protector; he is the annihilator; he is the one who is protected; it is vishNu who has all forms such as brahmA, Siva et al as his body, he is superior, and is the bestower of the best boons), SrI bhagavath gIthA 15.7 “*mamaivAmSO jIvalOkE*” (having my features. living in this material realm where bound souls live), SArIraka mImAmsA 2.3.42 “*amSO nAnA vyapadhESAth*” (jIvAthmA is known as a feature of paramAthmA); hence srushti (creation), samhAra (annihilation) are at his disposal only; as said in SubAla upanishath “*pruthivyapsu praleeyathE, Apas thEjasileeyanthE, thEjauvAyau leeyathE, vAyurAkASE leeyathE, AkASam indhriyEshu indhriyANi thanmAthrEshu thanmAthrANi bhUthAdhau leeyanthE, bhUthAdhir mahathi leeyathE, mahAn avyakthE leeyathE, avyaktham aksharE leeyathE, aksharam thamasi leeyathE, thama:parEdhEva EkIbhavathi*” (Earth dissolves into water, water dissolves into fire, fire dissolves into air, air dissolves into ether, ether dissolves into senses which in turn dissolve into thanmAthrAs (subtle form of senses) and thanmAthrAs dissolve into bhUthAdhi, bhUthAdhi dissolves into mahath, mahAn dissolves into avyaktham and avyaktham dissolves into aksharam, aksharam dissolves into thamas (mUla prakruthi – primordial matter) and thamas finally becomes one with bhagavAn) – emperumAn has made the divine vow as said in thaiththirIya upanishath “*bahusyAm*” (let me become many) and separated thamas which was attached to him, transformed it to what is known as thamas, transformed that into aksharam, created avyaktham from aksharam, created mahAn from avyaktham, created ahankAram from mahAn, created thanmAthrAs from ahankAram, culminated them into pancha bhUthams (the great elements), engaged in jagath srushti (creation of material realm) up to the creation of aNdam (oval shaped universe); he who is known as bhagavAn, is known as parabrahma, paramAthmA in vEdhAntham, and is directly known as paramapurusha.
+- *muniyE* – As said in “*sa EkAkI na ramEtha*” (that supreme lord was unhappy feeling loneliness) – as all the entities were without their names and forms and as brahmam’s name and form only were present, and everything else remained as achith, sarvESvaran also remained like achith in separation from everything \[i.e. everything in subtle form and hence not being able to relish with them\].
+- *muniyE* – As said in SrI rAmAyaNam sundhara kANdam 1.1 “*thathO rAvaNa nIthAyA: sIthAyA: SathrukarSaNa:\| iyEsha padhamandhEshtum chAraNAcharithE pathi \|\|*” (After that, hanuman, the destroyer of enemies, desired to travel in the sky where celestials like chAraNas tread, to search for sIthA, who was taken away by rAvaNa) – as hanuman desired to search for sIthA who was taken across the ocean, you meditated to create the citizens/children who have lost their forms! Should you who created me unconditionally, when I was non-existing, not help me today when I am present and suffering?
+- *muniyE* – Like those who would call out “*ammE!*” (Oh mother!). That is, you created these entities when they were without body and senses; should you not help me who is desiring now \[for you\]? Will you only help when you desire for it? Should you not help when I desire for it? As said in SrI rAmAyaNam yudhdha kANdam 59.45 “*SAkAmrugA:* *rAvaNa sAya kArthA:* *jagmuS SaraNyam SaraNam smarAmam*” (The monkeys fled the battlefield being tormented by rAvaNa’s arrows and surrendered to SrI rAma who was their refuge) and SrI rAmAyaNam yudhdha kANdam 94.17 “*rAkshasair vadhyamAnAnAm vAnarANAm mahachamU: \| SaraNyam SaraNam yAthA rAmam dhaSarathAthmajam \|\|*” (The great army of monkey warriors who were tormented by the army of demons, surrendered unto SrI rAma, the son of dhaSaratha), AzhwAr is saying “Won’t you help those who have no refuge other than you?”
+- *nAnmuganE* – Creating brahmA as said in SvEthASvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*” (One who created brahmA first), pervading everywhere through jIvAthmAs, just as chEthanas (sentient beings) would act and move around with the help of their respective achEthana (insentient) body, being the antharyAmi for brahmA who is his body, through brahmA and his own sankalpa (vow), emperumAn engaging in variegated creation in the form of dhEva (celestial), thiryak (animals), manushya (humans) and sthAvara (immovable entities such as plants) is explained here. With this – it is explained that when emperumAn desires, he can do anything with the help of any entity. brahmA is like the seat from which emperumAn would engage in creation; for emperumAn there is no difference between engaging in creation using mahath which is achEthana and brahmA who is a chEthana; though chEthana and achEthana are different from each other, both are same with respect to being subservient to bhagavAn. Just as the words which indicate the different types of bodies such as dhEva , thiryak, manushya, sthAvara and brAhmaNa, kshathriya, vaiSya, SUdhra, also indicate the AthmAs inside those bodies, here also, as said in bruhadhAraNyaka upanishath “*yasya AthmA SarIram, yasya pruthivI SarIram*” (for the one who has souls as his body, for the one who has earth etc as his body), SrI rAmAyaNam yudhdha kANdam 117.26 “*jagath sarvam SarIram thE sthairyam thE vasudhAthalam \| agni:kOpa: prasAdhasthE sOmaS SrIvathsa lakshaNa \|*\|” (The entire cosmos is your body. The earth constitutes your firmness. Fire is your anger. The moon constitutes your placidity. You are vishNu who bears the mark Srivathsa – a curl of hair on his chest), SrIvishNu purANam 1.22.86 “*yAni mUrthAnyamUrthAni yAnyathrAnyathra vA kvachith \| santhi vai vasthujAthAni thAni sarvANi thadhvapu: \|\|*” (Whatever is with form or without form, the collection of all entities which are here, there and everywhere at any time, they are all body of that paramAthmA) and SrIvishNu purANam 1.22.38 “… *thath sarvam vai harEsthanu:*” (Whatever is created, they are all body of hari) – as per the rule which says that the word which indicates the body would itself also indicate the soul which controls that body, the word *chathumukha/nAnmugan* which indicates the body of brahmA also indicates emperumAn who is different from such brahmA and is the soul of brahmA; hence “*nAnmuganE*” is also a calling for emperumAn only.
+- *mukkaN appA* – As said in katavalli upanishath “*yasya brahmacha kshathrancha ubhEbhavatha Odhanam, mruthyur yasya upasEchanam*” (For whom, brAhmaNa, kshathriya and all of the creation, become food \[during annihilation\], and for whom, the annihilator is like pickle \[which is used as side dish and finally eaten separately as well\]), for sarvESvaran who annihilates everything along with the annihilator, with the name of the three-eyed \[rudhra\] who is a body of sarvESvara, emperumAn who is different from rudhra and who is the antharAtmA (in-dwelling soul) of rudhra, is invoked.
+- *appA* – Favour; annihilation is a greater favour than creation. Even if creation happens after a little while, the existence of the AthmAs will remain in tact. But due to the evil deeds performed by the AthmAs, if annihilation does not happen immediately, the existence of AthmAs will be lost. How is this so? Just as one will poke one’s own eye and cause harm, when the purpose of creation is forgotten and it becomes a reason for evil deeds, as the parents would put shackles on the hands and feet of their evil children, when the created universe becomes misused for the evil deeds, eliminating the body and senses as part of annihilation is seen as a favour; as said in jithanthE sthOthram “*thadhA – samhAraka:*” (You are creator as well as annihilator of this universe). “*muniyE nAnmuganE mukkaNNappA*” follows the section from mahAnArAyaNa upanishath starting with “*EkO ha vai nArAyaNa AsIth – nabrahmA – nESAna: nEmE dhyAvA pruthivI – nanakshathrANi – nApOnAgnirnasOmOnasUrya: \|\| sa EkAkI naramEtha – thasyadhyAnAnantha saththasyaikA – kanyAdhaSEndhriyANi*” (Only nArAyaNa existed in the beginning; no brahmA; no rudhra; this sky and earth were not there; no stars; no water; no fire; no moon; no sun; he felt anguished due to loneliness; for him, who is in meditation, there was a mind and ten senses) and “*athapunarEva nArAyaNassOnyam kAmam manasAdhyAyItha – thasyadhyAnAn thasthasya lalAdAth svEdhOpathath thA imA Apa: – thadhdhiraNmayam aNdam abhavath – thathra brahmAchathurmukhOjAyatha \|\| atha punarEva nArAyANassOnyam kAmam manasA dhyAyItha thasya dhyAnAnthasthasya* *lalAdAth svEdhOpathath – svEdhOth budhbudhamabhavath – budhbudhAth thryakshaSSSulabhApANi: purushO jAyatha*” (Again that nArAyaNa meditated to vow something else; sweat oozed out of his forehead and fell on the ground; that is the water; that became the golden oval shaped universe; four-headed brahmA came into existence in that universe; again that nArAyaNa meditated to vow something else; sweat oozed out of his forehead and fell on the ground; bubble appeared from that sweat; a three-eyed man appeared from that bubble with the spear in his hand). SrIvishNu purANam 1.2.23 “*srushti sthithi anthakaraNIm …*” (bhagavAn janArdhana assumes the names and forms of brahmA, vishNu and Siva to perform creation, sustenance and annihilation).
+- *en pollAk kanivAyth thAmaraik kaN karumANikkamE* – In between creation and annihilation, if there is no protector, the evil ones will torment the individuals just as an eagle will catch its prey; for that, emperumAn incarnates with his natural form as vishNu in between the primordial deities brahmA and rudhra just as emperumAn incarnated as one \[SrI rAma\] amongst the ikshvAku clan and one \[krishNa\] amongst yadhu clan; AzhwAr is calling out that name vishNu here. Since creation and annihilation need to be done mercilessly, he would appoint agents for those tasks; since protection need to be done by himself, with mercy, he cannot appoint others; even if appointed, others cannot do this task as said in SrIvishNu purANam 1.22.21 “*na hi pAlana sAmarthyamruthE sarvESvaram harim \| …*” (Oh wise person! Except for hari who is well situated in sustaining others, no one has the ability to give protection) and para samhithA “*na sampadhAm samAhArE vipadhAm vinivarthanE \| samarthO dhruSyathE kaSchith tham vinA purushOththamam \|\|*” (I have not seen any one other than purushOththama who is capable of bestowing wealth and removing the dangers without a trace).
+- *en pollA …* – While saying “*nAnmuganE, mukkaNNappA*“, AzhwAr closed his eyes and focussed on bhagavAn who is the viSEshyam (substratum); here \[in the case of vishNu\] viSEshaNam (form) itself is desirable, saying “*en pollAk kanivAyth thAmaraik kaN karumANikkamE*“. AzhwArs cannot move beyond bhagavAn’s divine form; while the divine form is explained as *SubhASrayam* (auspicious abode), vEdhAntham instructs the AthmAs to focus on the dhivyAthma svarUpam (divine internal nature/qualities) of bhagavAn leaving behind the divine form; the intent of vEdhAntham is not to negate the divine form, but to push the AthmAs up to the understanding of the true nature of bhagavAn; *pollA* should be joined with *karumANikkam*. AzhwAr could be warding off the evil eyes by saying “*pollA – karumANikkam*” (evil precious gem); alternatively, he is saying “*pollA*” to highlight the beauty of emperumAn which is unseen in any other entity.
+- *kani vAy* – sarvESvaran who is said in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), is giving up his firmness and smiling on seeing the favourable ones \[devotees\]; as said in SrI paushkaram “*sva karmAnala thapthAnAm dhyAyinAm khEdhaSAnthayE*” (to remove the suffering of those who were experiencing the heat of the results of their karma).
+- *thAmaraik kaN* – AzhwAr is talking about the eyes which will further pacify us, if we start enquiring his smile and stutter with hiccups; as said in SrIvishNu purANam 1.20.16 “*avalOkana dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance).
+- *karu mANikkamE* – His divine body which embraces us to eliminate our fatigue in samsAram; as said in SrI rAmAyaNam yudhdha kANdam 1.13 “*Esha sarvasva bhUthasthu*” (This embrace of mine is equivalent to everything else). His divine form resembles a smiling dark precious gem.
+- *en kaLvA* – Oh one who stole me without my permission! AthmA who steals the self which is ISvara’s property, without knowing about the ownership; emperumAn steals the AthmA, by showing his own beautiful form. AthmA’s mamakAram (claiming bhagavAn’s wealth to be owned by self) is so deep that, sarvESvaran himself needs to steal the AthmA to reclaim the ownership. Just as emperumAn \[as SrI rAma\] made janakarAja to hand over his daughter (sIthAp pirAtti) in marriage, he reclaims AthmA to be his own.
+- *thaniyEn Ar uyirE* – Not only you accepted me without my permission, you also informed your presence to me and manifested your qualities with which I sustain myself being unable to perish in separation from you.
+- *thaniyEn* – AzhwAr’s presence amidst samsAris (worldly people) is similar to sIthAp pirAtti’s presence amidst rAkshasis (demoniac women) in aSOka vanam, highlighting his inability to mix with samsAris and inability to reach paramapadham.
+- *Ar uyirE* – For me who is suffering in this samsAram in separation from you, oh one who is the cause for my existence!
+- *en thalai misaiyAy vandhittu* – Arriving completely as said in thiruvAimozhi 10.6.5 “*sezhum paRavai thAnERith thirivAna thALiNai en thalai mElE*” (one who climbs and rides periya thiruvadi who has an attractive form, and arrives to be on my head) and thiruvAimozhi 10.6.6 “*thalai mEla thALiNaigaL*” (his divine feet on my head). Also implies that he arrived unconditionally, without any reason.
+- *ini* – Not just showing yourself, revealing the nature of paramapadham. After this.
+- *nAn* – I who have come to know the path to paramapadham.
+- *pOgalottEn* – AzhwAr became qualified to stop him and force him, due to his sorrow in separation and his apt relationship with emperumAn; as said in SrI rAmAyaNam ayOdhyA kANdam 111.14 “*SEshyE purasthAth SAlAyA yAvan mEna prasIdhathi*” (I shall remain lying down at the entrance of SrI rAma’s hut until he returns to ayOdhyA).
+- *pOgalottEn* – You can arrive of your own freewill only; but while going, is that under your control? AzhwAr is able to say like this due to a) the urge acquired by him under the supervision of sarvagya (omniscient lord) and b) since bhagavAn will become shy in the delay in fulfilling AzhwAr’s desire immediately as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshAhi mamAthulA*” (I am feeling immensely ashamed).
+- *onRum mAyam seyyEl* – Before I realised you, you showed me the aspects which are to be given up and made me remain satisfied with them; after realising you, you manifested your qualities and made me say in thiruvAimozhi 10.8.7 “*umbar en kuRai*” (What worry is there for me, who enjoyed him eternally, about the enjoyment in going further to a special abode of paramapadham?) and thiruvAimozhi 10.8.8 “*IdhE innam vENdavadhu endhAy*” (Oh one who is naturally related to me! This service \[by speech\] only is desired forever by me!) In this manner, by manifesting your qualities further, don’t make me think that I have attained the goal and deceive me.
+
+When asked “Why are you asking like this?” AzhwAr says,
+
+- *ennaiyE* – As said in SrI rAmAyaNam AraNya kANdam 6.16 “*Ehi paSya SarIrANi*” (Look at our bodies), AzhwAr shows his body which was eaten by viraham (sorrow in separation); there, for the rishis, the rAkshasas ate only their limbs; here AzhwAr is going through destruction of the svarUpam (true nature) itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. AzhwAr says “As a result of your manifesting your qualities such as saundharyam (beauty) etc without any reason, I am unable to sustain without you; now you cannot remain away from me, keeping me in this samsAra, which is unbearable for me, by only letting me to enjoy your qualities by manifesting them”.
+
+*muniyE nAnmuganE! mukkaNNappA! en pollAk*  
+*kanivAyth thAmaraik kaN karu mANikkamE! en kaLvA!  
+thaniyEn AruyirE! en thalai misaiyAy vandhittu  
+ini nAn pOgalottEn onRum mAyam seyyEl ennaiyE*
+
+Oh one who meditates upon the ways of creation! Oh one who is having four-headed brahmA as your body! Oh one who is having three-eyed rudhra who is a benefactor, as your body! Oh one who is having a form which resembles an unpierced black gem, whose lips are enjoyable like a ripened fruit, and eyes are attractive like lotus flower for me! Oh one who deceived and stole me! Oh one who became the complete prANa for me who am lonely! You have arrived and placed your divine feet on my head. Now, after all of these, I will not permit you to leave me as done previously; you should not deceive me even a little bit.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। स्रुष्टि मुदलिय कार्यङ्गळाले मुदलिलिरुन्दु उबगारगऩाय् इरुन्दु, वडिवऴगैक् काट्टि रुसियै उण्डाक्कि, उऩ्ऩै विट्टु वाऴ मुडियादबडि ऎऩक्कु अऩुबवत्तैक् कॊडुप्पदाग आसैयुडऩ् वन्द नी, इऩियुम् कुणङ्गळै मट्टुम् काट्टि वञ्जित्तु अगऩ्ऱु पोग विड माट्टेऩ् ऎऩ्गिऱार्।
+
+*मुऩिये नाऩ्मुगऩे! मुक्कण्णप्पा! ऎऩ् पॊल्लाक्*  
+*कऩिवाय्त् तामरैक् कण् करु माणिक्कमे! ऎऩ् कळ्वा!*  
+*तऩियेऩ् आरुयिरे! ऎऩ् तलै मिसैयाय् वन्दिट्टु*  
+*इऩि नाऩ् पोगलॊट्टेऩ् ऒऩ्ऱुम् मायम् सॆय्येल् ऎऩ्ऩैये*
+
+स्रुष्टि सॆय्युम् विदत्तै निऩैप्पवऩे! स्रुष्टियैच् चॆय्वदऱ्काग प्रह्मावैच् चरीरमाग उडैयवऩे! स्रुष्टित्त उलगत्तै पिऩ्बॊरु नाळ् अऴिप्पदऱ्काग मुक्कण्णऩाय् उबगारगऩाऩ रुत्रऩैच् चरीरमाग उडैयवऩे! ऎऩक्कु पऴुत्त पऴम् पोले मिग इऩिमैयाग इरुक्कुम् तिरुवदरत्तैयुम् तामरैप्पूप्पोले इरुक्कुम् तिरुक्कण्गळैयुम् तुळैक्कप्पडाद, कऱुत्त माणिक्कम् पोऩ्ऱ तिरुमेऩियैयुम् उडैयवऩे! ऎऩ्ऩैयुम् अव्वऴगाले वञ्जित्तुक् कॊण्डवऩे! संसारत्तिल् तऩिमैप्पट्ट ऎऩक्कु उयिराऩवऩे! ऎऩ् तलैक्कु मेले वन्दु इरुन्दु उऩ्ऩिडत्तिल् ऎऩक्कु आर्त्तियैयुम् उण्डाक्किऩ पिऩ्बु नाऩ् उऩ्ऩै मुऩ्बुबोले अगऩ्ऱु पोग अऩुमदिक्कमाट्टेऩ्। ऎऩ्ऩै नी सिऱिदुम् वञ्जिक्कामल् इरुक्कवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नीनु निन्न महत्तर गुणगळाद सौंदर्‍यम् मुंतादुवुगळन्नु नन्न मुंदॆ याव कारणवू इल्लदॆ प्रकटिसिद्दरिंद , नानु निन्न बिट्टु बदुकलारॆनु. ईग नीनु नन्निंद दूर इरलु साध्यवे इल्ल. ननगॆ सहिसलारद ई संसारदल्लि नन्नन्नु बिट्टु, निन्न गुणगळन्नु मात्र आनंदिसलु बिट्टिरुवॆ.”  
+***मुनिये नान्मुगने मुक्कण्णप्पा, ऎन् पॊल्ला  
+क्कनिवाय् त्तामरैक्कण् करुमाणिक्कमे ऎन् कळ्वा,  
+तनियेनारुयिरे ऎन् तलैमिशैयाय् वन्दिट्टु,  
+इनि नान् प्पोगलॊट्टेन् ऒन्‍ऱुम् मायम् शॆय्येल् ऎन्नैये ॥***  
+ओह्! सृष्टिय विधगळन्नु, अवुगळु रूपुगॊंड दारिगळन्नु ध्यानिसुव, नाल्कु तलॆय ब्रह्मनन्नु तन्न देहदल्लि हॊंदिरुववने! मूरु कण्णिरुव, पोषकनाद रुद्ररन्नु तन्न देहदल्लि हॊंदिरुववने! ओह्! कप्पाद दोषविल्लद माणिक्यद रूपवन्नु हॊंदिरुववने! तुटिगळु मागिद फलदंतिरुववने, कण्णुगळु तावरॆयंतॆ नन्नन्नु आकर्षणॆ माडुववने! नन्नन्नु मोसगॊळिसि नन्नन्नु अपहरिसिरुवॆ. ऒब्बंटियागिरुव नन्न पूर्ण प्राणवागिरुववने! नीनु नन्नल्लिगॆ बंदु निन्न दिव्य पादवन्नु नन्न तलॆय मेलिरिसिरुवॆ. इष्टॆल्ला नडॆद मेलॆ, नीनु नन्नन्नु बिट्टु होगलु अनुमतिसुवुदिल्ल. नीनु नन्नन्नु स्वल्पवू यामारिसलु बिडुवुदिल्ल.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- **सौंदर्यमु मॊदलैन नी गुणालनु अनुभविंचिन तरुवात, नीवु लेकुंडा नेनु उंडलेकपोतुन्नानु; नी गुणालनु नाकु अनुभविंपजेस्तू भरिंचलेनि ई संसारमुलो नन्नुंचि, नी नुंडि दूरमुगा इक नन्नु उंचकुमु”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+मुनिये नान्मुगने!  मुक्कण्ञप्पा! ऎन्‌ पॊल्ला  
+क्कनिवाय्‌ तामरै क्कण्‌ करु माणिक्कमे! ऎन्‌ कळ्या!  
+तनियेन्‌ आरुयिरे ! ऎन्‌ तलै मिशैयाय्‌ वंदिट्टु  
+इनि नान्‌ पोगलॊट्टेन्‌ ऒन्ऱुं मायं शॆय्येल्‌ ऎन्नैये
+
+सृष्टिपै ध्यानिंचे ओ भगवानुडा! चतुर्मुख ब्रह्म नी शरीरंगा उन्नवाडा! त्रिनेत्रुडु नी शरीरंगा उन्नवाडा! मच्चलेनि नल्लनि मणिनि पोलि उन्न स्वरूपमु उन्नवाडा! पंडिन पंडु वंटि अदरमुलु, आकर्षणीयमैन तामर पुष्पमुल वंटि नेत्रमुलु उन्नवाडा! मोसं चेसि नन्नु दॊंगिलिंचिनवाडा! ऒंटरिगा उन्न नाकु,  प्राणमुगा उन्नवाडा! नीवु दिगि वच्चि नी दिव्य पादालनु ना शिरस्सुपै मोपावु. इप्पुडु, इंत जरिगिन तरुवात, मुंदुला  नन्नु विडिचिपॆट्टि वॆळ्ळडानिकि नेनु अनुमतिंचनु; इकपै नीवु कॊंचॆं कूडा नन्नु येमार्चलेवु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ शुमन्दु मामलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४१ - ०७</summary>
 
 सुमन्दु मामलर् नीर्सुडर् तीबम्गॊण्डु,  
@@ -33,7 +32,7 @@ If we go there, that majestic hill will give us moksha:
 देवतॆगळू, देवतॆगळ ऒडॆयनू कूडि दिव्यवाद हूगळन्नू तीर्थवन्नू, दीपवन्नू, धूपवन्नू हॊत्तुतन्दु, नमस्करिसि \(पूजिसि\) उज्जीवनगॊळ्ळुव तिरुवॆङ्कटवॆम्बुदु नमगॆ भगवन्तन सामीप्यवन्नु कॊडुव परमपदवन्नु तरुव विशालवाद पर्वतवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 धृत्वा वा सुमं, पयश् च सु-महत्, दीपं च धूपं तथा
 सेनेशेन सहान्य-लाभ-विरताः स्थित्वा हि यं सूरयः ।
@@ -43,9 +42,10 @@ If we go there, that majestic hill will give us moksha:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सन्धार्य दिव्यकुसुमानि जलं च दीपं  
-धूपं च भक्तिभरितास्तु भजन्ति देवाः ! सूरीन्द्रवर्यसहिता इह ! वेङ्कटाद्रि-  
-स्सोऽयं ददाति किल नः परमं च साम्यम् ॥
+[[सना दिव्य कुसुमा जल|सन्धार्य दिव्य-कुसुमानि जलं]] च दीपं  
+धूपं च भक्ति-भरितास् तु [[भज|भजन्ति]] देवाः ।  
+[[सरीन वर सहिता|सूरीन्द्र-वर्य-सहिता]] इह [[वेटाद्रि|वेङ्कटाद्रिस्]]  
+[[सॆ७यं|सो ऽयं]] ददाति किल नः परमं च साम्यम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -191,12 +191,9 @@ Shall unto us grant the blissful emancipation (the etemal service).
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र। मा-श्लान्यवाद, मलर्- पुष्पगळन्नु, मा - शुद्धवाद, नीर् उदकवन्नू, मा- विलक्षणवाद, बडर्- दीपवन्नू, मा दू पम् अगरुध पवन्नू, रुमन्नु कॊट्टु आदरदॊडनॆ वहिसिकॊण्डु, अम‌न्नु-अनन्य प्रयोजनरागि बन्दुसेरि, वानव‌ नित्यसूरिगळु, वानवर् कोनॊडुम्-सेनाधिपतियॊडनॆ, नमन्नु-नमस्कारमाडि, ऎम् .. कृतार्थरागुवन्तॆ, तिरुमेडम्-श्री वेङ्कटाद्रियॊब नामधेयवुळ्ळ, तडम् कस्टम्-विस्तीर्णवादबॆट्टवु. नळ्ळु- 
-तृतीय दशक, 
-261 
-नमगॆ, रमः कॊळ् परमसामापतियन्नुण्टुमाडुव, नीडु-मोक्ष सुखवन्नु, तरुव- तरुवुदु.
+**[[प्र।|प्र॥]]** मा - श्लाघ्यवाद, मलर् - पुष्पगळन्नु, मा - शुद्धवाद, नीर् - उदकवन्नू, मा - विलक्षणवाद, बडर् - दीपवन्नू, मा दू पम् - [[अगरुध पवन्नू|अगरु-धूपवन्नू]], [[रुमन्नु कॊट्टु|??]] - आदरदॊडनॆ वहिसिकॊण्डु, अम‌न्नु - अनन्य-प्रयोजनरागि बन्दुसेरि, वानव‌ - नित्य-सूरिगळु, वानवर् कोनॊडुम् - सेनाधिपतियॊडनॆ, नमन्नु - नमस्कारमाडि, ऎम् - कृतार्थरागुवन्तॆ, तिरुमेडम् - श्री-वेङ्कटाद्रियॆम्ब नामधेयवुळ्ळ, तडम् कस्टम् - विस्तीर्णवाद बॆट्टवु, नळ्ळु - [[P261]] नमगॆ, रमः कॊळ् - [[परमसामापतियन्नुण्टुमाडुव|परम-साम्य-प्राप्तियन्नुण्टुमाडुव]], नीडु - मोक्ष-सुखवन्नु, तरुव - तरुवुदु.
 
-ता॥ श्लाघनाद पुष्पगळन्नू परिशुद्धवाद उदकवन्नू विलक्षण वाद धूप दीपादिगळन्नू तॆगॆदुकॊण्डुबन्नु नित्यसूरिगळू कूड सेनाधिपति समेतरागि अत्यादरदॊडनॆ श्री वेङ्कटाद्रीश्वरनन्नु आराधिसि नमस्करिसि कृतार्थरागुवुदरिन्द, विस्तीर्णवाद ई पर्वतवे नमगॆ परमसाम्यवन्नुण्टुमाडुव मोक्षवन्नु तरुवुदु. (ई पर्व तवे प्राप्ति फलवाद नित्यकैङ्करवन्नुण्टुमाडुवुदु.
+**ता॥** [[श्लाघनाद|श्लाघ्यवाद]] पुष्पगळन्नू परिशुद्धवाद उदकवन्नू विलक्षणवाद धूप-दीपादिगळन्नू तॆगॆदुकॊण्डुबन्दु नित्य-सूरिगळू कूड सेनाधिपति-समेतरागि अत्यादरदॊडनॆ श्री-वेङ्कटाद्रीश्वरनन्नु आराधिसि नमस्करिसि कृतार्थरागुवुदरिन्द, विस्तीर्णवाद ई पर्वतवे नमगॆ परम-साम्यवन्नुण्टुमाडुव मोक्षवन्नु तरुवुदु. (ई पर्वतवे प्राप्ति-फलवाद [[नित्यकैङ्करवन्नुण्टुमाडुवुदु|नित्य-कैङ्कर्यवन्नुण्टुमाडुवुदु]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -212,5 +209,154 @@ The following illustration will drive home this point.
 On one occasion, some princes had a desire to offer Lord Jagannātha at Pūri (in Orissa), Campaka flowers, said to be His favourite. Going to the flower-market, they found that the flowers had been sold out and there was but a solitary flower left. This gave rise to keen competition among the princes and they went on bidding till one of them staked his entire fortune and bought the flower. The flower was offered by the Prince to the Lord who appeared in his dream that night and exclaimed that the debt of his flower was indeed too heavy for Him, thereby signifying His gracious acceptance of the sincerely made offering, which was even beyond His capacity to repay!
 
 \(iii\) The term ‘Celestials’ has been used comprehensively so as to include besides the Nityasūris, (the ever-free angels in heaven), Brahmā and other Devas. Although Brahmā and other Devas do not serve the Lord disinterestedly but always seek favours from Him for their own selfish ends, yet, the Āḻvār is charitable enough and invests them with his own bent of mind, painting them also as selfless, like him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr says “To engage in all services we desire, we need not surrender unto thiruvEnkatamudaiyAn; thirumalai itself will bestow that”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to bhagavAn himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr says “thirumalai itself will bestow the kainkaryam which was prayed for in the first pAsuram”. kainkaryam \[carrying flowers, water, lamp, incense etc\] is the result of prApthi \[reaching parampadham\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – best  
+malar – flowers  
+mA – good  
+nIr – water  
+mA – distinguished  
+sudar – lamp  
+mA dhUpam – incense  
+sumandh koNdu – carrying them with attachment  
+amarndhu – being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours)  
+vAnavar – nithyasUris (eternally free souls of parampadham)  
+vAnavar kOnodum – with sEnai mudhaliyAr (vishwaksEna – who is their leader)  
+namanRu – bowing (which highlights their total dependence)  
+ezhum – feeling accomplished (having realized their true nature)  
+thiruvEnkatam – having the name thiruvEnkatam  
+thadam – very vast (the hill that will cause emotional changes in sarvESvara who is with SrI mahAlakshmi)  
+kunRam – thirumalai – divine hill  
+nangatku – for us (who have taste in attaining the goal)  
+saman – parama sAmyApaththi (equivalence to bhagavAn in eight qualities)  
+koL – having  
+vIdu – bliss of liberation  
+tharum – will bestow
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEnkatam and felt accomplished (having realized their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
+
+“*vAnavar vAnavar kOnodum*” is also explained as dhEvas along with brahmA \[their leader\] et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sumandhu* … – It can be explained as “*mAmalar, nIr, sudar, dhUpam ivaRRaich chumandhu koNdu”* (holding best flower, water, lamp and incense). Alternatively, it is explained as “*mAmalar sumandhu, nIr sudar dhUpam koNdu*” (holding best flower and having water, lamp and incense). Even if it is a karumugai (sampangi) flower \[which is very light weight\], due to desire/attachment of the devotees thinking “Hope he accepts it, hope he wears it, hope he blesses us specially”, it will feel very heavy \[to emperumAn\]. Alternatively, it feels heavy for sarvEsvaran because it was offered by one who is favourable towards him. Remember the incident of a prince offering sheNbaga (champak) flower to SrI purushOththamamudaiyAn (puri jagannAtha). purushOththama usually accepts champak flower with great satisfaction. Once, a few princes visited puri kshEthram. At that time, all the flowers except one were sold out. The princes out of pride, bid against each other and one prince won the flower for great expense \[he traded his own kingdom for the flower with the flower vendor\] and offered that flower to jagannAthan emperumAn. In the night, jagannAthan emperumAn appeared in the dream of that prince and mercifully told him “the flower you offered is very heavy and I cannot carry it”.
+- *amarndhu …* – Explained in context of nithyasUris and sEnai mudhaliyAr. Also explained in context of dhEvas and brahmA.
+- *amarndhu* – well seated. Though brahmA et al (dhEvas) are prayOjanAntharaparars (desirous of worldly pleasures), the nature of this divine hill is such that, it will even transform them to ananyaprayOjanar (those who exclusively desire for kainkaryam). Having such raw materials for their worship, they would bow in front of emperumAn and rise. AzhwAr considers them to have his own attitude which he highlighted in thiruvAimozhi 1.1.1 “*thuyaraRu sudaradi thozhudhu ezhu*” (worship his divine feet that will remove the sorrows and rise).
+- *nangatku* – for us who are interested in kainkarayam.
+- *saman koL vIdu tharum* – Three explanations:
+  - Explained as bestowing mOksham in the form of sAmyApaththi as explained in muNdaka upanishath 3.2 “*brahma vEdha brahmaiva bhavathi*” (one who know brahmam becomes like brahmam), muNdaka upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*” (having all blemishes eliminated through bramha vidhyA becomes fully equivalent (in eight qualities) to brahmam), SrI bhagavath gIthA 14.2 “*mama sAdharmyamAgathA:*” (those who have this knowledge, will acquire form etc that equals mine), periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (emperumAn will bless the devotee to become exactly like himself).
+  - Alternatively explained as bestowing the liberation that matches the true nature of the AthmA as said in chAndhOgya upanishath “*svEnarUpENAbhinishpadhyathE*” (the AthmA acquires a distinguished form matching his true nature and shines).
+  - Another explanation – thirumalai itself will bestow the result matching its own status. thirumalai AzhwAr (this divine hill) is fortunate in having thiruvEnkatamudaiyAn himself on its head. In the same manner, thirumalai AzhwAr himself will bestow such result as prayed by AzhwAr himself in thiruvAimozhi 2.9.1 “*nin semmA pAdha paRputh thalai sErththu*” (you place your fresh divine lotus feet on my head) as said in “*thadam kunRamE tharum*” (the hill itself will bestow).
+- *thadam kunRam* – Having vast space so that thiruvEnkatamudaiyAn can roam around as much as he desires. nampiLLai explains SrI rAmAyaNam ayOdhyA kANdam 98.12 SlOkam to explain the vastness of thiruvEnkatam.
+  - *subhaga: –* gracious
+  - *girirAjOpama:* – comparable to thirumalai (girirAja – king of hills)
+  - *yasmin vasathi* – explaining the reason for the aforementioned aspects
+  - *kAkuthstha:* – the reason is, SrI rAma who was born in the lineage of kakuthstha, the lineage that always seeks out secluded places for enjoyment, resided here happily (so it is gracious and comparable to thirumalai).
+  - *kubEra iva nandhanE* – Like kubEra would leave his palace and wander around pridefully in his gardens in the forests which are inhabited by dangerous beasts, SrI rAma was wandering around in chithrakUta forests leaving his palace in ayOdhyA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. AzhwAr says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to bhagavAn himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
+
+*sumandhu mA malar nIr sudar dhUbam koNdu*  
+*amarndhu vAnavar vAnavar kOnodum*  
+*namanRezhum thiruvEngadam nangatkuch*  
+*chaman koL vIdu tharum thadam kunRamE*
+
+nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEngadam and felt accomplished (having realised their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवाँ पासुरं: आळ्वार कहतें हैं कि, एम्पेरुमान की शरण में आने पर हासिल साम्यापत्ति (सर्वोत्त्म पद/स्तिथि जहाँ आठ प्रकार के गुणों में बिलकुल भगवान के समान हो जाते हैं) तिरुमलै पर्वत (जहाँ एम्पेरुमान निवास करते हों) ही स्वयं शरणागतों को दिलाता है।
+
+*सुमन्दु मा मलर नीर सुडर दूबं कोंडु  
+अमर्न्दु* *वानवर वानवर कोनोडुम  
+नमनरेळुं तिरुवेंगडम* *नंगट्क्कु  
+च्चमन* *कोळ् वीडु तरुम तडम कुंरमे *
+
+अपने सेनापति सेनैमुदलियार के संग, श्रेष्ठ पुष्प, पवित्र जल, मंगल ज्योति, सुगंध धूप इत्यादियों के साथ, अनन्यप्रयोजन गण (जिनकी इच्छा/स्थिति केवल भगवान की सेवा में ही निरंतर हो और जो किसी भी प्रकार के सांसारिक एहसान की आशा न रखने वाले हो) नित्यसूरियाँ, झुककर (पूर्ण रूप से निर्भर होने की स्थिति को दर्शाते हुए) तिरुवेंगडम/ तिरुमलै नामक ऊँचा पर्वत को नमन करते हैं और एकदम आश्वासित ठहरें (अपने सच्चे स्वभाव से परिचित होने के कारण)। हमें ऐसी तिरुमलै अति आनंद दायक मोक्ष लाभ दिलायेगा जिसकी वजह से साम्यापत्ति (सर्वोत्त्म पद/स्तिथि जहाँ आठ प्रकार के गुणों में बिलकुल भगवान के समान हो जाते हैं) भी हासिल होगी।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎम्बॆरुमाऩै अडैवदिऩ् ऎल्लै निलमाग अवऩ् निऩ्ऱरुळिऩ तिरुमलै ताऩे परम साम्याबत्तियैत् तरुम् ऎऩ्ऱु अरुळिच्चॆय्गिऱार्
+
+*सुमन्दु मा मलर् नीर् सुडर् तूबम् कॊण्डु*  
+*अमर्न्दु वाऩवर् वाऩवर् कोऩॊडुम्*  
+*नमऩ्ऱॆऴुम् तिरुवेङ्गडम् नङ्गट्कुच्*  
+*चमऩ् कॊळ् वीडु तरुम् तडम् कुऩ्ऱमे*
+
+उयर्न्ददाऩ पुष्पङ्गळैयुम् नल्ल नीरैयुम् सिऱन्ददाऩ तीबत्तैयुम् नल्ल तूबत्तैयुम् कैयिले आसैयुडऩ् वैत्तुक्कॊण्डु वेऱु प्रयोजऩङ्गळिल् आसै इल्लामल् नऩ्ऱाग अमर्न्दु, नित्यसूरिगळ्, तङ्गळ् तलैवराऩ सेऩैमुदलियारुडऩ् वणङ्गि ऎऴुम्बडि, तिरुवेङ्गडम् ऎऩ्ऱ तिरुनामत्तै उडैय मिगवुम् परन्द तिरुमलै, नमक्कु परम साम्याबत्ति मोक्षत्तैत् ताऩे तरुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ୭:  
+हिंदिन पासुरदल्लिद्दंतॆ शरणागति माडिद मेलॆ स्वामियु वासवागिरुव तिरुमलैयु ताने अवर मेलॆ साम्याप्तिय गुणवन्नु दयपालिसुत्तदॆ. (साम्याप्ति – भगवंतनिगॆ ऎंटु गुणगळल्लि समनागुवुदु).
+
+सुमन्दु मामलर् नीर् सुडर् धूपम् कॊण्डु  
+अमर्न्दु वानवर् वानवर् कोनॊडुम्  
+नमन्रॆऴुम् तिरुवेंगड नङ्गट्कु  
+शमन् कॊळ् वीडु तरुम् तडम् कुन्ड्रमे॥
+
+नित्यसूरिगळु, सेनै मुदलियाररॊंदिगॆ भक्तियिंद , जगत्तिन अत्यंत सुंदर हूगळन्नु, पवित्रवाद नीरन्नु तंदु, विशिष्टवाद दीपगळन्नू, गंधद कड्डिगळन्नू हच्चिसि, अनन्यप्रयोजनक्कागि (भगवंतन सेवॆगागि तम्म ध्यानवन्नु मीसलिट्टु) , बग्गि वंदिसि (अवर भगवंतन मेलिन संपूर्ण अवलंबनॆयन्नु तिळिसुत्तदॆ) बहळ विशालवाद (सर्वेश्वरनु श्री महालक्ष्मियॊंदिगॆ इरुवुदरिंद अवर परिवर्तित भावनॆयॊंदिगॆ ) , तिरुवेंगडम् ऎंदे प्रसिद्धवागिरुव पवित्रवाद तिरुमलै बॆट्टवु अवरिगॆ गुरिमुट्टिद साधिसिद तृप्तियन्नु (अवर निज स्वरूपदंतॆ) तंदु कॊट्टिदॆ.  
+अंतह तिरुमलै बॆट्टवु , नम्म गुरियन्नु मुट्टुव मत्तु स्वतंत्रद (मुक्तिय) आनंदवन्नु हॊंदुव मत्तु अदरिंद परम साम्याप्तियन्नु (भगवंतनिगॆ ऎंटु गुणगळल्लि समनागुवुदु) हॊंदलु नमगॆ आशीर्वदिसलि ऎंदु आऴ्वाररु केळिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** “मन शरणागति फलितमुगा, अतडि निवासमैन तिरुमल मनकि  अत्युन्नत साम्यपत्तिनि \[ऎनिमिदि गुणालतो उन्न भगवानुडिकि समानमैन\] अनुग्रहिस्तुंदि” अनि आळ्वारु विवरिस्तुन्नारु.
+
+शुमंदु मामलर् नीर्‌ शुडर् दूबं कॊण्डु  
+अमर्‌ंदु वानवर्‌ वानवर्‌ कोनॊडुं  
+नमन्ऱॆळुं तिरुवेंगडं नंगट्कु  
+शमन् कॊळ्‌ वीडु तरुं तडंगुन्ऱमे
+
+लौकिक सुखाललो अणुमात्रं आसक्ति लेनि अनन्य प्रयोजनुलुगा कीर्तिंचबडुतुन्न नित्यसूरुलु, वारि नायकुडैन विश्वक्सेनुडु भक्ति , अनुरागमुलतो, उत्तममैन पुष्पालु, शुद्द जलमु, विशिष्ट धूप दीपालु तीसुकॆळ्ळि आ विशाल तिरुमल दिव्य कॊंडकु समर्पिंचि, नमस्करिंचि परिपूर्णुलैनारु. अटुवंटि तिरुमल, मनकु मोक्षान्नि अनुग्रहिंचि परम साम्यपत्तिनि (ऎनिमिदि गुणाललो भगवानुडिकि समानमुगा) पॊंदेला चेस्तुंदि.
+</details>
 </details>
 </details>

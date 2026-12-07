@@ -1,7 +1,6 @@
 +++
 title = "०५ वेण्डित्तेवरिरक्क वन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८० - ०५</summary>
 
 वेण्डि तेव रिरक्क वन्दु  
@@ -18,7 +17,7 @@ title = "०५ वेण्डित्तेवरिरक्क वन्द
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > साभिलाषं देवेषु याचमानेष्व् आगत्य जननं च स्थूलान्धकार-मुखे,  
 > उत्पत्ति-दिने मातरि विलपन्त्यां गत्वा [[तत्त्रकगोपकुले|तत्रैक-गोपकुले]] प्रवेशनम् ।  
@@ -43,7 +42,7 @@ How could there be any enemy for me?
 \(तम्म कष्टक्कॆ\) ऒदगि बरलेबेकॆन्दु, देवतॆगळु प्रार्थिसलु, भूलोकक्कॆ बन्दु अवतरिसिद्दन्नू, प्रबलवाद कत्तलल्लि, अन्दु, तायियु \(यशोदॆयु\) गोळाडलु, होगि अल्लि प्रसिद्धवाद गोवळर कुलवन्नु सेरिद्दन्नू, काणान्तॆबॆळॆदु, कंसनन्नु संहरिसलु कपटवन्नु माडिद्दन्नू, नानु इल्लिये हलुबि, पडॆदुकॊण्डिद्देनॆ. ननगॆ एनु कॊरतॆ इदॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आदृत्यागत्य गाढे जनिम् अमर-गणे याचमाने ऽन्ध-कारे
 मातर्य् आश्लिष्य सद्यः प्रलपन-जुषि तदैत्यैक-गोष्ठ-प्रवेशम् ।
@@ -117,13 +116,13 @@ Is there for me any want that needs to be allayed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[अवत्तीर्य|अवतीर्य]] कंसेनाविदितो वधित्वा कंसम् अहन्न् इति प्रकारस्याद्यानुभवं प्राप्तस्य ममैकं समं नास्तीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 साभिलाषं देवेषु याचमानेष्व् आगत्य जननं च - देवेषु याचमानेषु - साभिलाषम् आगत्य जननं च । "अस्मत्-परिमाणम् अनवलोक्यैकस्य वरं दत्त्वा तं वर्धयितुं [[व्यचा- रयाम|व्यचारयाम]] । अस्माकम् अपि [[गृहस्थितिदुर्लभा|गृह-स्थिति-दुर्लभा]] जाते"ति देव-जातौ कार्पण्य-सूचकं वस्त्रं[^4_5_1] कपालं च [[गृहीत्वाऽऽगच्छन्त्याम्|गृहीत्वा ऽऽगच्छन्त्याम्]], "पितरं रोचयामास" (स॰ ५.१०.३) (रा॰ बा॰ १५.३०) इत्य् उक्त-प्रकारेण स्वयम् अर्थीभूत्वा ऽऽगत्य जननं च । "आत्ममायया ३" इत्य् उक्त-प्रकारं किल । आत्मेच्छ्येत्य् अर्थः । "माया वयुनं ज्ञानम्" याचकानां परिमाणस्य, स्व-परिमाणस्य वा ऽवलोकनम् अन्तरा ऽऽगत्यावातरद् इति यत् तद् भो इमम् आयासयति । स्वयं याचित्वा कार्यं कुर्वाणः, अन्येषां याच्यां न सहेत किल । जननं च स्थूलान्धकार-मुखे - "मध्यरात्रे ऽखिलाधारे जायमाने जनार्दने ४" इति प्रकारं किल । "अयम् अपि पर्यवसानम् अजानन्न् अवरुद्धः स्थितः, कंस-भयम् अपि प्राप्तम्, अन्धकारेण किल वयम् अजीवाम, अथ तस्य अन्धकारस्य शरणागतिः कर्तव्या किले"ति [[पिल्लं|पिल्लम्]] पुरङ्गाविल्लिदासो[^4_5_5] ऽवदद् इति श्रुतम् । ग्रामाः सर्वे सुप्ते ६ - मृत्यु-भूतो ऽन्धकारो ऽस्येदानीं आदरस्य विषयो जातः । स्थूलान्धकार-मुख उत्पत्ति-दिने मातरि विलपन्त्यां गत्वेति वा । "जातेषु षट्सु शिलायां पात्यमानेषु होने" (पेरिय॰ ति॰ मो॰ ५.३.१) [[त्युक्तप्रकारेणोत्पन्नस्योत्पन्नस्य|इत्य् उक्त-प्रकारेणोत्पन्नस्योत्पन्नस्य]] नष्टत्वात्, "अस्यापि नाशो भवेत् किम्" [[मिटि|इति]] विरह-कातरतया [[पाबंद|पादं[^4_5_8]]] धृत्वा शयानायां विलपन्त्यां गत्वा । पुत्रे वात्सल्येनास्याम् आक्रोशन्त्याम्, अयं स्तन्य-रसानभिज्ञत्वाद् गत इति भावः । स्थूलान्धकारः - वर्धमानान्धकारः । तत्रैक-गोपकुले प्रवेशनं च - तस्याम् अवस्थायां मध्ये वृद्धये भय-शून्यवतः प्रवेश-योग्य-स्थानं संजातं किल । गोपकुले - "कंसो बाधकः" इति भयम् अजानतां कुले । "गृह-[[पुरुषैमिलित्वा|पुरुषैर् मिलित्वा]] तिष्ठति चेत् तिष्ठतु, नो चेत् कर्षण-यष्टिना प्रहरामः" इति तिष्ठेयुः ।
 
@@ -136,7 +135,7 @@ Is there for me any want that needs to be allayed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अवतार लेकर गुप्तरूप से बड़े होकर कंस का विनाश करने वाले प्रभु के अनुभव मेरे तुल्य और कोई नहीं है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -194,5 +193,94 @@ Is there for me any want that needs to be allayed?
 
 ता॥ देवतॆगळु प्रार्थिसलु तन्न इच्छॆयिन्द बन्दु अवतरिसि दुदू, आगले देवकियु ऎत्तिकॊण्डु मॊरॆयिडलु आ रात्रियल्ले गोकुलदॊळु प्रवेशिसिदुदू, अल्लि कंसन दृष्टियिल्लदन्तॆ बॆळॆदु, कंसनु नाशहॊन्दुवन्तॆ वञ्चनॆ माडिदुदू इवुगळन्नॆल्ला नानु 
 बायिन्द हेळुवष्टु भाग्यशालियादॆनु. ननगॆ यावुदु विरोधि यागिरुवुदु ? (यावुदू इल्लवष्टॆ !)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “After mercifully incarnating as krishNa, he grew up without the knowledge of kamsa and killed him; for me who got to enjoy this today, is there any poverty? Also explained as “is there any match for me?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhEvar – dhEvas (celestial beings)  
+irakka – prayed  
+vENdi – out of own desire  
+vandhu – descended (from kshIrArNavam (milk ocean))  
+piRandhadhum – the way he incarnated;  
+anRu – on that same day  
+annai – mother dhEvaki who gave birth to him  
+pUNdu – (out of fear towards kamsa) lifted him up and embraced him  
+pulamba – cried out  
+vIngu – abundance  
+iruLvAy – in darkness  
+pOy – went  
+angu – in a place which was under the reign of kamsa  
+Or – distinguished (to hide him and raise him, without fear towards kamsa)  
+Ayk kulam – in cowherd clan  
+pukkadhum – the way he entered;  
+kANdal – the sight of such kamsa  
+inRi – not to have  
+vaLarndhu – grow up  
+kanjan – kamsa  
+thunja – to finish  
+vanjam – mischief  
+seydhadhum – did  
+INdu – from here  
+nAn – I  
+alaRRa – to speak out  
+peRREn – got;  
+enakku – for me  
+enna – what  
+igal – hurdle  
+uLadhu – is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvas prayed and emperumAn descended out of his own desire and incarnated; on that same day, when mother dhEvaki who gave birth to him, cried out, lifted him up and embraced him,  he went into abundant darkness and entered into the distinguished cowherd clan, in a place which was under the reign of kamsa; he grew up hiding from the sight of kamsa to finish him through mischief; I got to speak out about all these from here; what hurdle is there from me? If there is any hurdle, it will meet the same end as that of kamsa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vENdith thEvar irakka vandhu piRandhadhum* – It should be read as “*dhEvar irakka vENdi vandhu piRandhadhum*” (As the dhEvas prayed, he incarnated willingly). dhEvas with great anguish went and prayed to emperumAn “Without understanding our own strengths and weaknesses, we gave boons to a person to uplift him; but now our residences have been attacked”. And he became desirous to be fathered by some one and took birth as said in SrI rAmAyaNam bAla kANdam 15.30.1 and 15.30.2 “*pitharam rOchayAmAsa*” (he desired to have dhaSaratha as his father). It is as said in SrI bhagavath gIthA 4.6 “*Athma mAyayA*” (by my will); this means “*AthmEchchayA*” (by my own desire); nigaNdu (dictionary) “*mAyA vayunam gyAnam*” (mAyA, vayunam, gyAnam are synonyms and they all mean emperumAn’s amazing ability). AzhwAr is anguished by the act of emperumAn taking birth, without considering the \[inferior\] state of those who pray for his incarnation and without considering his own \[superior\] state. He would fulfil the desire of his devotee by assuming the form of a mendicant, would not hesitate to do anything for such devotees when he takes birth.
+- *piRandhum vIngiruLvAy* – As said in SrIvishNu purANam 5.3.7 “*madhya rAthrE akilAdhArE jAyamAnE janArdhanE*” (the supporter of all worlds, appeared at midnight), piLLai uRangA villi dhAsar used to say “krishNa was caught without knowing the dangers, fear for kamsa was well present, and it was due to the darkness, we all survived \[krishNa survived, so, we his dependents also survived\]! So, let us surrender to this darkness”. The same fear which was like death for AzhwAr \[due to separation from emperumAn\], is now relishable \[as it was the darkness which saved krishNa\]. This can also be read as “*vIngiruLvAy pUNdu anRannai pulambap pOy*“; as said in periyAzhwAr thirumozhi 5.3.1 “*makkaL aRuvaraik kallidai mOdha izhandhavaL*” (One who lost her six children by kamsa’s hitting them on rock), she lost her children one after other, as soon as giving birth to them, thinking “I may lose this child as well” and started crying, holding on to his feet. While out of motherly love she cried like that, since he was not nursed by her until then, he left her \[and went to gOkulam\]. *vIngiruL* – growing darkness.
+- *angu Or Aykkulam pukkadhum* – In that situation, there he found a place to grow up, which gives refuge to the fearful!
+- *Aykkulam* – Those who don’t fear thinking “kamsa is harmful”. They will say “if he lives along peacefully with the citizens, we will let him live, otherwise we will kill him with the plough”.
+- *kANdal inRi vaLarndhu* – How amazing that he grew up hiding from kamsa and his harmful associates!
+- *kanjanaith thunja vanjam seydhadhum* – As soon as SrI nAradha bhagavAn informed, krishNa went immediately without any delay and finished kamsa and his mischievous thoughts. Unlike SrI rAmAvathAram where SrI rAma fought righteous war only, krishNa killed kamsa through mischievous ways.
+- *INdu nAn alaRRap peRREn* – Unlike mother dhEvaki who suffered being present at the same time as that of kamsa, now I am able to enjoy without any fear.
+- *enakku enna igal uLadhE* – After kamsa is destroyed, do I have any other enemies? igal – enemy. Also said as AzhwAr saying “for me who enjoyed today how he killed kamsa, there is no grief”.
+</details>
 </details>
 </details>

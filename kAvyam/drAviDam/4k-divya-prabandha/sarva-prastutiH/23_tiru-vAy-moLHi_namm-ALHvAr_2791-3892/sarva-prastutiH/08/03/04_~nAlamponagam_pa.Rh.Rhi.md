@@ -1,7 +1,6 @@
 +++
 title = "०४ ञालम्पोनगम् पऱ्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८८ - ०४</summary>
 
 ञालम्पोनगम् पऱ्ऱि ओर्मुऱ्ऱामरुवागि  
@@ -14,7 +13,7 @@ title = "०४ ञालम्पोनगम् पऱ्ऱि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भूमिम् अन्नं [[भुक्त्वकापक्वरूपस्सन्|भुक्त्वैकापक्वरूपस् सन्]], वटस्य नाम्ना पत्रे ऽन्नं वशं कुर्वन् स्वामिन् । कालो [[गच्छन्नेकनीलान्धकारकल्पसदृशो|गच्छन्न् एक-नीलान्धकार-कल्प-सदृशो]] भवति तव, सुन्दरजलदविग्रह-दर्शनम् आशास्य मज्जतः पापिष्ठस्य मम ॥ ४ ॥
 </details>
@@ -33,7 +32,7 @@ time seems like a darkness that spreads for an eon.
 इरुत्तिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वैक-बाल-वपुर् अन्नम् अदंश् च भूमिं
 स्वल्पे वहन् वट-दले मम नाथ ! निद्राम् ।
@@ -88,13 +87,13 @@ A split-second seems an age like unto the longish night.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 अस्मिन्न् एवम् भीते सति, प्रलयापदो जगद् आदायोदरे निधाय रक्षितवान् खल्व् अहम् त्वम् मदर्थम् भयं मा कुरु भोः ! इति स स्वस्य सर्वरक्षकत्वेन स्थितिम् अदर्शयत्; सर्वरक्षकं वस्तु किल प्रलये ऽवरोधयोग्यं जातम् इति ततो बिभेति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 भूमिम् अन्नं भुक्त्वा - "इदमस्माकं न जीर्येद्" इत्य् अज्ञात्वा भूविस्तारं किलोदरे निहितवान् । "नवनीतम् अपि न जीर्येद्" इति किलायम् तिष्ठति । एकापक्वरूपः सन् — एकस्मिन् कपोले स्पृष्टे, अन्यस्मात् कपोलात् क्षीरं स्रवेद् एतादृशः परिपाकः । यशोदा-स्तनन्धयाद् अप्य् अर्वाचीनम् इदम् मौग्ध्यम् । प्रलयापदि तारतम्यं विना रक्षितवतो रक्षकत्वम्, अघटित-घटना-सामर्थ्यं चास्य मनसि न लगति; सौकुमार्यम् एवास्य भासते । वटस्य नाम्ना पत्रे - तत्रैकस्यां डोलायां स्थितिर् लब्धा, अत्रैकस्मिन् भवति[^3_4_1] वटपत्रे किल निद्राति । नाम्ना पत्रे - [[वृद्धय न्मुखे|वृद्ध्युन्मुखे]] पत्रे | वृन्तान् निस्सरति पत्रे । "कथं स्वयं शिशुः शेते लोके नाशम् उपागते । शाखायां वटवृक्षस्य पल्लवे त्व् इति विस्मितः ॥" "नवीन-किसलये निद्राणः" (पेरियति॰ मो॰ २.१०.१०) इत्युक्तप्रकारेण वटपत्रम् इति - नाममात्रम् । अन्नं वशं कुर्वन् - भुक्तानुगुणं सव्य-दक्षिण-परिवर्तनं कुर्वन् । यशोदादेव्या डोलायां कृतान् व्यापारान् सर्वान् कुर्यात् तस्यान्तः । शेते
 
@@ -106,7 +105,7 @@ A split-second seems an age like unto the longish night.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आल्वार ! मैंने प्रलय काल में इस जगत् को उदर में रखकर रक्षा किया, इस लिये आप मेरे निमित्त मत डरो, यह कहते हुए सर्वेश्वर द्वारा अपने ऐश्वर्य को प्रदर्शित करने पर, प्रलयकालीन असहाय बालरूप का ध्यान कर, आल्वार अनिष्ट की आशङ्का से और भयभीत होते हैं ।
 
@@ -173,5 +172,90 @@ A split-second seems an age like unto the longish night.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord allays the fears of the Āḻvār by pointing out to him, His role as the Protector of the whole Universe and reminding him of how He sustained all the worlds with their numerous contents, right inside His stomach, during the deluge. Instead of allaying the Āḻvār’s fears, this episode only stirred up his thoughts in yet another direction, like unto a doting mother. On a vast expanse of water floats a tender fig-leaf on which reposes a tender babe and this babe holds in its stomach all the seven worlds with their massive contents. How incongruous and hence how frightful, the whole setting is! The Āḻvār can think of this babe only in terms of the turbulent One that slept in Yaśodhā’s cradle, after getting fed by her. Whether it was the result of immaturity, the work of a mere babe, the Āḻvār kept wondering. Could not the Lord have assumed a gigantic Form, sprawling far and wide on an equally spacious platform, so as not to frighten God-lovers of the calibre of the Āḻvār? His boundless love unto the Lord makes him lose all perspective of time-sequence and the Lord’s omnipotence itself, reducing Him to the abject position of a mere ward, under his loving protection. The Āḻvār’s anxiety is whether the Divine Babe lying on a tender leaf, alone and unaided, might slip into the deep waters; at least there was Yaśodhā keeping constant vigil when He slept in the cradle, but now there is none beside the Babe (īṭu).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr meditates about emperumAn‘s dangerous resting on the pipal leaf without anyone protecting him and thinks “what will happen to him?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See **nampiLLai**‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. Seeing AzhwAr‘s fear \[in previous pAsuram\], emperumAn says “Am I not the one who protected the universe by digging it out of the ocean of deluge and placing it in my stomach? Don’t fear for me” and shows his form of being the protector of all; seeing that, AzhwAr fears further thinking “such protector of all, is now caught in the ocean of deluge”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Or – being unparalleled  
+muRRA – very tender  
+uruvAgi – having a form  
+gyAlam – the great universe  
+pOnagam – as food  
+paRRi – consumed  
+Al – pipal  
+pEr – to be said  
+ilai – on a leaf  
+anna vasam seyyum – mercifully resting in sideways  
+ammAnE – Oh lord!
+
+(thinking what danger will befall upon him in that deluge)  
+kAr – dark cloud’s  
+ezhil – having the beauty  
+un – your  
+kOlam – physical beauty  
+kANaluRRu – forcing to see  
+Azhum – becoming immersed (due to fear)  
+kodiyERku – for me who has cruel sin  
+pErvadhu – between one moment and the next  
+kAlam – time duration  
+Or – unparalleled  
+kAr iruL – having deep darkness  
+Uzhi oththu – like a kalpa (a night of brahmA)  
+uLadhu – is.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who is having an unparalleled and a very tender form, who consumed the great universe as food and is mercifully resting in sideways on the pipal leaf! Your form has the beauty resembling the same of a dark cloud; I am having cruel sins to force you to show such form for me to see and be immersed in it; for me, this time duration between one moment and the next, is like a kalpa which is having deep darkness. Implies AzhwAr saying “your prowess of agaditha gatanA samArthyam (ability to unite contradicting aspects, ability to accomplish impossible tasks) and ability to protect everyone ends up causing more fear in me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *gyAlam pOnagam paRRi* – emperumAn consumed the whole of earth without realising “I won’t be able to digest it”. AzhwAr would think that emperumAn can’t even digest butter.
+- *Or muRRA uruvAgi* – He is so young that when milk spills on one cheek it will be visible in the other cheek. He is in a younger stage than the stage of nursing under mother yaSOdhA. AzhwAr’s heart is not focussing on emperumAn protecting everything during the danger of deluge and his amazing ability to rest on the pipal leaf after consuming the universe; AzhwAr is only looking at his tender nature.
+- *Alam pEr ilai* – There \[under yaSOdhA’s care\] he was at least resting on a cradle, but here he is dangerously resting on a tender pipal leaf.
+- *pEr ilai* – \[other meanings for “*pEr*“\] Moving leaf; blossoming leaf; “*kathanvayam SiSuSSEthE lOkE nASam upAgathE \| SAkAyAm vata vrukshasya pallavEthvithi vismitha: \|\|*” (When the worlds were annihilated, this small child is resting on the tender leaf of a pipal tree. How amazing!). As said in periya thirumozhi 2.10.1 “*iLan thaLiril kaN vaLarndha*” (mercifully resting on a tender leaf), “*Al ilai*” is just for namesake. *pEr ilai* (big leaf) is also explained as viparItha lakshaNA (sarcasm), indicating that it is a small leaf.
+- *anna vasam seyyum* – After consuming the worlds, he is uncomfortably moving around on the leaf \[due to indigestion\]. Whatever he did in mother yaSOdhA’s cradle, he is doing the same here \[causing fear in AzhwAr‘s mind that he will fall into the ocean of deluge\]. In the cradle he did as said in periyAzhwAr thirumozhi 1.1.9 “*kidakkil thottil kizhiya udhaiththidum*” (while resting he would kick the cradle to break it). Being very childish to know “this will not digest”, mercifully resting on the small leaf in the ocean of deluge, moving around while being on such small leaf are all causing fear for AzhwAr.
+- *ammAnE* – Oh protector of all! Also, AzhwAr is fearing because this has not occurred to some anonymous person but for the protector of all.
+- *kAlam …* – As I keep thinking about your loneliness, the duration between one moment and the next feels like the unending dark kalpa (night of brahmA).
+- *un kOlam kAr ezhil kANaluRRu* – AzhwAr is saying “your dark, beautiful form”; alternatively AzhwAr is saying “your beauty which resembles that of a cloud”.
+- *kANaluRRu Azhum kodiyERku* – For me, the great sinner who desires to see your beautiful form to perform mangaLASAsanam (wishing for well being), yet not getting to see the same and suffering due to that. The fear in samsAram will be eliminated as one takes refuge of emperumAn; but I have committed such a great sin that I have this fear \[for emperumAn’s well being\] which will go on eternally without an end. There is no end for the fear of thinking “What will happen to the protector of all?”
+</details>
 </details>
 </details>

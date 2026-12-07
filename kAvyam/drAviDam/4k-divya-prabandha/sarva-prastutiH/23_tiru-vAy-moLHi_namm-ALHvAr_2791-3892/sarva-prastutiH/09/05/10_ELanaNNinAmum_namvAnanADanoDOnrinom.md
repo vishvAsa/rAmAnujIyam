@@ -1,7 +1,6 @@
 +++
 title = "१० ऎळनण्णिनामुम् नम्वाननाडनोडॊन्रिनोम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२६ - १०</summary>
 
 ऎळनण्णिनामुम् नम्वाननाडनोडॊन्रिनोम्  
@@ -14,7 +13,7 @@ title = "१० ऎळनण्णिनामुम् नम्वानना
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 गन्तुम् उद्युक्ता केदारे समीचीन-नारद-समूहाः संघीभावेन किम् इतः परम् । आभरण-समीचीन-शरीरं क्रमेण गन्तुम् उद्युक्तम्, समृद्ध-समीचीनानन्दं प्राप्य सर्वत्र समृद्धं भवतु ॥ १० ॥
 </details>
@@ -35,7 +34,7 @@ Let this world flourish and people have their pleasure.”
 गलि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देह-त्यागोत्क-चित्ता वयम् अपि परमाकाश-राजैक-भावाः
 कैदारा ! नारदौघाः ! किम् इह हि भवतां पङ्क्ति-बन्धाद् इतः स्यात् ? ।
@@ -89,13 +88,13 @@ May this land prosper and enjoy lasting happiness, all over!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 संघीभूय तिष्ठतो नारद-पक्षि-समूहान् स्वां नाशयितुं मन्त्रयन्तीति निश्चित्य, अहं नष्टा, अथ युष्माकं संघीभावस्य प्रयोजनं किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 वयम् अप्य् अस्मद्-आकाश-देश-वर्तिकीभूता अभूम,  
 गन्तुम् उद्युक्ताः - गमने कृत-निश्चयाः । [[वयम्-अप्य्-अस्मद्-आकाश-देश-वर्तिकीभूता अभूम|वयम् अप्य् अस्मद्-आकाश-देश-वर्तिकीभूता अभूम]] - वयमपि, विस्मृति-शून्यामराधिपतिना सहैककण्ठा अभूम । नित्यसूरयः स च अस्मान् नाशयितुं विचारितवन्तः, वयमपि तथैवानुमतिम् अकुर्म । तस्मिन् नाशयितुं विचारयति, अस्माभिर् जीवन-विचारे कृते, वामकर-रज्जु-परिवर्तनं[^5_10_1] स्याद् इति तं[^5_10_2] विहाय, वयमपि विनाशे निश्चयम् अकुर्म ।  
@@ -108,7 +107,7 @@ May this land prosper and enjoy lasting happiness, all over!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, इकट्ठे होकर खड़े बगुलों को देखकर 'ये मेरे विनाश के लिए मन्त्रणा कर रहे हैं' ऐसा निश्चय करके नायिका उनसे कह रही है कि मैं तो नष्ट हो चुकी हूँ, फिर तुम्हारे एकत्र होने का क्या प्रयोजन है ? ।
 
@@ -176,5 +175,82 @@ May this land prosper and enjoy lasting happiness, all over!
 (*b*) Saint Rāmānujācārya, however, thought that the Āḻvār only wished that the worldlings should be spared all the miseries and vicissitudes, gone through by him, soaked in God-love. Ironically speaking, the Āḻvār wished the men of this world, all joy, by keeping their hands off God-love.
 
 (*c*) Parāśara Bhaṭṭārya opined that the people around were moved to pity, on seeing the Āḻvār’s sad plight and very much wished that the Lord be pleased to hasten his delivery. But the Āḻvār retorted and told them that they need not commiserate with him any more, as he was at the fag end of his heaven-ward journey, the consummation of his God-love being near at hand and wished them all joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki assuming that the group of cranes is discussing within itself to finish her off, says to the cranes “I am already dead; what is the benefit of your gathering together?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as per his thoughts)  
+nAmum – we are also  
+ezha naNNi – setting out to leave  
+nam vAna nAdanOdu – with emperumAn who is in paramapadham which is the apt destination for us  
+onRinOm – have become like-minded;  
+pazhanam – in water-bodies  
+nal – being attractive  
+nAraik kuzhAngaLgAL – Oh groups of cranes (which have gathered)!  
+ini payinRu en – what is the benefit of analysing me, while gathering together?  
+izhai nalla – attractive like an ornament (for him)  
+Akkaiyum – body  
+paiyavE – in proper sequence  
+puyakkaRRadhu – trying to leave;
+
+(now, being unable to see my sorrow)  
+engum – all places  
+thazhai – vastly  
+nalla inbam – good joy  
+thalaippeydhu – having attained  
+thazhaikka – let them be enriched.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having become like-minded with emperumAn who is in paramapadham which is the apt destination for us, we are also setting out to leave; oh groups of attractive cranes in water-bodies! What is the benefit of analysing me, while gathering together? My body which is attractive like an ornament \[for emperumAn\], is trying to leave in proper sequence. Let all places, attaining vast, good joy, become enriched.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ezha naNNi* – Setting out to leave.
+- *nAmum nam vAna nAdanOdu onRinOm* – Just like containing an ocean in a small space, he presented himself, flattened me and left. We too thought “We have become one in heart with the leader of nithyasUris. As he planned along with nithyasUris to finish us off, we accepted. Instead of his deciding to finish us and we deciding to live, as he tries to twist the arm in clockwise direction and we twist in anti-clockwise, we too decided perish. Since nithyasUris are eternally related to him, they too have the same thoughts as he.
+- *pazhana nal nAraik kuzhAngaLgAL* – Oh groups of cranes who live in water-bodies and have the ability to complete the tasks which you take up!
+- *payinRu en ini* – What is the use of your gathering now? Wouldn’t your manthram be of value only when I differ from his thoughts? She is thinking that just as the mudhaligaL (vAnara elders) gathered together and analysed the means to unite perumAL (Sri rAma) and pirAtti (sIthA), these cranes are gathering together and analysing the means to separate her from emperumAn. Due to her impressions from rAmAvathAram, she is thinking “the task of thiryak (animals/birds) is to unite with him those who are desired by him and to separate from him those who are rejected by him”. Due to mentioning “*vAna nAdan – nAraik kuzhAngaLgAL*” (paramapadhanAthan (spiritual realm) and cranes (material realm), she is wondering “Are both realms required to finish off a helpless girl?”
+- *izhai nalla Akkaiyum* – Implies a) body which looks beautiful due to being decorated with ornaments, or b) distinguished body which appears like a body decorated with ornaments.
+- *paiyavE puyakkaRRadhu* – Saying a) lost its strength progressively or b) started leaving in proper sequence. puyaththal – leaving, puyakka – attractive.
+- *thazhai nalla …* – She says “ISvara’s wealth should become abundant”. ALavandhAr explains this as – She is saying like those who try to kill themselves will say ‘long live this world’. emperumAnAr explains this as – She is saying “The world should not go through my suffering”. bhattar explains this as – She is saying “While I am getting finished, the world will survive without suffering for my sorrow”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ कॊन्ऱुयिरुण्णुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४९ - ०६</summary>
 
 कॊऩ्ऱुयि रुण्णुम् विसादि  
@@ -18,7 +17,7 @@ title = "०६ कॊन्ऱुयिरुण्णुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 हत्वा प्राणं खादन्तं व्याधिं द्वेषं क्षुधामसमीचीनानि सर्वाणि, स्थित्वा ऽस्मिल्-लोके निराचिकर्षवश् चक्रस्वामिदासा आगताः ।  
 सम्यक्-स्वरेण गीत्वोत्प्लुत्य नर्तित्वा भूमौ व्याप्ताः, गत्वा प्रणम्योज्जीवत दासाश् चित्तम् आर्जवे स्थापयित्वा ॥ ६ ॥
@@ -40,7 +39,7 @@ if you go and worship those devotees you will be saved:
 कॊन्दु पीडिसुवन्थ रोग, द्वेष, हसिवु मुन्ताद कॆट्टवॆल्लवन्नू ई लोकदिन्द तॊलगिसुवुदक्कागिये चक्रधारियाद स्वामिय भक्तरु बन्दिद्दारॆ. निन्तु गान माडियू, उत्साहदिन्द कुणिदाडियू भूलोकदल्लॆल्ला हराडिकॊण्डिद्दारॆ. भक्तरे, होगि, ऎरगु \(पूजिसि\), उज्जीवनगॊळ्ळिरि, मनस्सन्नु शुद्धवागि इरिसिये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[हत्वादन्तमसून्|??]] च रोगम् अखिलान् द्वेष-क्षुधादीन् कटून्
 स्थित्वास्यां भुवि यान्ति हन्तु-मनसश् [[चक्रो पकृतिककराः|चक्रोपकृति-कराः]] ।
@@ -110,13 +109,13 @@ The Lord’s devotees are here in this abode to quell all evils, just as His dis
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 सकलदुःखानि निवर्तयितुं श्रीवैष्णवा लोके सर्वत्र व्याप्ताः, तैः सह यूयमपि तम् आश्रित्योज्जीवतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 हस्वेत्यादि — देह-विश्लेषम् उत्पाद्या प्राणान् अपहरन् व्याधिः । यद्वा, प्राणं विश्लेष्य शरीरं नाशयन्न् इति । प्राण-शब्देनेदानीम् — शरीरम् उच्यते, तादृशो द्वेषः तादृशी क्षुधा; एवं विभज्य किम् इति वक्तव्यम् ? निकृष्टानि सर्वाणि तानि । स्थित्वा ऽस्मिल् लोके
 
@@ -127,7 +126,7 @@ The Lord’s devotees are here in this abode to quell all evils, just as His dis
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवैष्णव लोग, समस्त दुखों को दूर करने के लिये सर्वत्र व्याप्त हैं, उन के साथ आप लोग भी श्रीप्रभु का आश्रय लेकर अपना उद्धार करो; यह विषय इस गाथा से प्रतिपादित किया जा रहा है ।
 
@@ -191,5 +190,100 @@ The Lord’s devotees are here in this abode to quell all evils, just as His dis
 कण्णनल्लाल् दॆय मि 
 इप्पदॆल्ला मर्व मूर्त्तियादव‌क्कॆ 
 516
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “SrIvaishNavas spread everywhere singing and dancing to remove the sorrows of everyone, you also give up any doubts regarding supremacy of other dhEvathAs and save yourself by surrendering unto emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully says to those who were highlighted in the previous pAsuram “the devotees of sarvESvaran who has the divine chakra for the protection of his devotees, spread everywhere to remove the worldly sorrows; you surrender unto them to save yourself”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. SrIvaishNavas spread everywhere in this world, to remove all the sorrows; you too surrender unto emperumAn, along with them and be saved.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+konRu – finishing the body  
+uyir – prANa (vital air)  
+uNNum – consume  
+visAdhi – disease  
+pagai – enmity  
+pasi – hunger etc  
+thIyana – cruel nature  
+ellAm – all  
+i – this  
+ulagil – in world  
+ninRu – standing  
+kadivAn – to destroy  
+nEmi – having the weapon, chakra (disc)  
+pirAn – sarvESvaran‘s  
+thamar – servitors  
+pOndhAr – being  
+nanRu – distinguished  
+isai – songs  
+pAdiyum – sing  
+thuLLi – joyfully jump  
+Adiyum – dance  
+gyAlam – all over the world  
+parandhAr – spread out;  
+thoNdIr – Oh fickle minded ones (who consider dhEvathAntharam (other dhEvathAs) and vishayAntharam (worldly matters) as the goal and enjoyable aspect)!  
+sindhaiyai – your heart which is focussed on external matters
+
+(in the matter of bhAgavathas, which is suitable for your true nature)  
+sem – perfectly  
+niRuththi – placing it  
+senRu – approaching (them)  
+thozhudhu – engaging in activities which match the quality of servitude  
+uymmin – see that you are saved.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran is standing in this world, having the weapon, chakra (disc), to destroy all the cruel nature such as the disease which finishes the body and consumes the vital air, enmity, hunger etc; the devotees of such emperumAn are singing distinguished songs, dancing joyfully jumping and spreading out all over the world; Oh fickle minded ones! see that you are saved by perfectly placing your heart which is focussed on external matters, approaching such bhAgavathas and engaging in activities which match the quality of servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *konRuyir …* – Disease which can shed one’s body and snatch the vital airs. Alternative explanation – disease which can separate the vital airs from the body and finish the body. In this second explanation – *uyir* means body. Enmity and hunger which can also do the same.
+
+When asked “Why is each one of them individually highlighted?”, AzhwAr says “to have those lowly aspects”,
+
+- *ninRu ivvulagil kadivAn* – destroyed without leaving behind anything.
+- *nEmip pirAn thamar pOndhAr* – Those who were captivated by the beautiful combination of his hand and the chakra, arrived.
+- *nanRu* … – Singing distinguished songs, dancing by jumping up and down, and spreading out everywhere in this manner.
+- *senRu thozhudhu uymmin* – You go towards them, worship/serve them and be saved; also explained as – you worship/serve sarvESvaran along with them and be saved.
+- *thoNdIr* – You who are serving unsuitable matters. You who are qualified to be reformed.
+
+While doing that,
+
+- *sindhaiyaich chenniRuththiyE* – Worship in such a manner that you don’t say as in “*dhEhi mE dhadhAmi thE*” (I give you something and you give me something back) \[i.e., worship purely, without expecting anything in return\].
+</details>
 </details>
 </details>

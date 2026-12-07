@@ -1,7 +1,6 @@
 +++
 title = "०५ तिगळुन्तन्रिरुवरुळ् शॆय्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३३ - ०५</summary>
 
 तिगळुन्तन्रिरुवरुळ् शॆय्दु उलगत्तार्  
@@ -14,7 +13,7 @@ title = "०५ तिगळुन्तन्रिरुवरुळ् शॆ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 उज्ज्वल-स्वीय-श्रीकृपां कृत्वा लौकिकैः, श्लाघनीयां कीर्तिं स्वयं तां प्रदर्श्य दत्त्वा मन्मनसि ।  
 उज्ज्वलेन [[मणिपर्वतेनकेन|मणिपर्वतेनैकेन]] तुल्यो ऽतिष्ठत्, श्लाघ्यमाना कीर्तिर् अन्या ममैको ऽर्थः किम् ॥ ५ ॥
@@ -33,7 +32,7 @@ yet all the fame I have is not important for me, only his grace.
 बेरामदू गुणवन्नु लोकदल्लिरुववरु स्तोत्र माडुवरो?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा लोके सकल-[[विदितं|विदितां]] श्री-कृपां स्वां जनौघैः
 श्लाघ्यां कीर्तिं भुवि मम निजां दर्शयित्वा स्थिरो ऽभूत् ।
@@ -88,13 +87,13 @@ Of the worlds, heaped on Him, on this account.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 "एकेन लभ्यं फलं कीदृशम् ?" इति लोकाः सर्वे यथा प्रशंसेयुस् तथा मम चित्त आगत्यातिष्ठत्, तत्प्रयुक्तां कीर्तिं विना ऽस्य अन्य-प्रयुक्तां कीर्तिम् एकां न बहुमन्ये इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 उज्ज्वल-स्वीय-श्रीकृपां कृत्वा - अन्येषां परिच्छिन्नायाः कृपाया विलक्षणाम्, शिरोद्वयस्याप्य् अतिशयावहां स्वीय-कृपां मयि कृत्वा । लौकिकैर् इत्य् आदि - मम फलम् उद्दिश्य
 
@@ -105,7 +104,7 @@ Of the worlds, heaped on Him, on this account.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — लौकिक जनों से प्रशंसनीय कीर्ति को प्रदर्शित करते हुए सर्वेश्वर मेरे मन में आकर विराजमान हो गये हैं, इसे छोड़कर अन्य किसी कीर्ति की मैं प्रशंसा नहीं करता; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -162,5 +161,82 @@ Of the worlds, heaped on Him, on this account.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Is there indeed anything more praise-worthy than this superabundant grace of the Lord in standing within me firmly, gleaming like an emerald mount?”, asks the Āḻvār, Again, this grace is twice-blest, in that the Lord feels exultant over the bestowal of His grace on the Āḻvār and the latter is also bubbling with jubilation over his being the object of the Lord’s extra-ordinary love. And yet another phase, the third one is the chorus of praise sung by all the worlds for this act of grace galore on the part of the Lord and what is even more impressive is the revelation of this fact to the Āḻvār by the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “emperumAn mercifully stood inside me to make everyone praise me saying ‘what a benefit he has got’; for such emperumAn, I will not consider any glory other than the glory acquired by this act, as worthy”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thigazhum – radiant (for both emperumAn and AzhwAr, being nirhEthuka (unconditional) and niravadhika (infinite))  
+than – his  
+thiruvaruL – divine mercy  
+seydhu – showering  
+ulagaththAr – people of the world  
+pugazhum – praising (seeing this)  
+adhu – that  
+pugazh – (popular) glory  
+thAn – he  
+kAttith thandhu – revealing to me  
+en uL – inside me  
+thigazhum – shining  
+onRu – a  
+maNik kunRam oththu – like a ruby hill  
+ninRAn – he stood;  
+enakku – for me
+
+(other than this state)  
+maRRu – other  
+pugazhum – praising (him)  
+pugazhum – glory  
+Or – a  
+poruLE – is it worthy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is standing inside me as a shining ruby hill, revealing to me his radiant, divine mercy which is praised by the people of the world; is there any other glory such as praising him, worthy for me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thigazhum than thiruvaruL seydhu* – Unlike limited mercy of others, he showered his \[unlimited\] mercy which brings glory to both him and me.
+- *ulagaththAr …* – emperumAn showed how the people of world are praising the benefit I got. emperumAn is making the whole world to praise as said in thiruvAimozhi 1.5.11 “*pAlEy thamizhar isaikArar paththar paravum Ayiram*” (sweet milk like pAsurams which are celebrated by those who are well-versed in thamizh, those who are well-versed in music and can sing this and those devotees who understand the meaning). As said in SrI rAmAyaNam bAla kANdam 4.32 “*imau munI pArthiva lakshaNAnvithau kuSeelavau chApi mahAthapasvinau …*” (SrI rAma says – the narration by these saintly kuSa and lava, who are having kingly feature and are great hermits, is bringing good fortune to me; listent to this greatly virtuous legend), the whole world is praising.
+- *en uL …* – Entering in me, considering to have attained the impossible benefit, remaining firmly without leaving and with great glow, stood like a shining ruby hill.
+- *pugazhum pugazh* – Other than this great quality of standing in me, I will not consider any other glory as worthy. I will not even consider his elimination of my attachment towards my senses as something worthy \[in comparison to being inside me\].
+</details>
 </details>
 </details>

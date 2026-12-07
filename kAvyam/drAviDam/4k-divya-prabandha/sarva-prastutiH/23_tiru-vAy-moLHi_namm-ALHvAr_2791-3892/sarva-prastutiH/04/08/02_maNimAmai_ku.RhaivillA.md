@@ -1,7 +1,6 @@
 +++
 title = "०२ मणिमामै कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०१ - ०२</summary>
 
 मणिमामै कुऱैविल्ला मलर्मादर् उऱैमार्वऩ्,  
@@ -14,7 +13,7 @@ title = "०२ मणिमामै कुऱैविल्ला"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मणिरूपेण न्यूनता-रहित-पुष्पाङ्गनाधिष्ठित-वक्षस्केन, अलंकार-मान-विशाल-पर्वत-भुज-बलवत्-सुदर्शन-दीर्घ-हस्तेन। कैङ्कर्य-मान-च्युतिम् अन्तरा दासस्य कैङ्कर्यं स्वीकृतवता, मणि-मायिना ऽनादृतेन मुग्ध-मनसा न्यूना न भवामः ॥ २ ॥
 </details>
@@ -35,7 +34,7 @@ The beautiful Māyan has taken my innocent heart and it will be free of trouble:
 हॊळपु सौन्दर्यगळ रूपबण्णगळिगॆ कॊरतॆयिल्लद हूविनल्लि हुट्टिद लक्ष्मीदेवियु नित्यवासमाडुव ऎदॆयुळ्ळवनू, सुन्दरवू घनतॆगॆ तक्कद्दू दीर्घवू बॆट्टद हागॆ बलिष्ठवाद तोळुगळन्नुळ्ळवनू, तीक्ष्णवाद \(समर्थवाद\) चक्रायुधवन्नुळ्ळ दॊड्ड कैयुळ्ळवनू, \(तनगॆ\) कैङ्कर्यकार्यवु तप्पद हागॆ दासनाद नन्नन्नु किङ्करनन्नागि माडिकॊण्डु बॆळगुव आश्चर्यकारियाद सर्वेश्वरनन्नु आशिसद कृत्रिमविल्लद \(शुद्धवाद\) मनस्सिनिन्द कूडि, कॊरतॆयिल्लदवरागिद्देवॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्य-दिव्य-वपुश्-श्रिया कमल-स्थया श्रित-वक्षसा
 भूषणायत-पीन-शैल-महांस-हस्त-महारिणा ।
@@ -127,13 +126,13 @@ Resides the lotus-born (Lakṣmī), of hue exquisite.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 एतच्-छील-गुणस्यापि मूलभूतया श्रिया सह विग्रह-सौन्दर्यं प्रदर्श्य दास्यं स्वीकृतवता ऽनादृतेन भव्येन मनसा किं कार्यम् अस्तीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 मणिरूपेण न्यूनता-रहित — "मणिरूपेण न्यूना न भवामः" इति यया न वक्तव्यम्, तस्या नित्य-सन्निधिना मम दास्यं स्वीकृतवान्। "न कश्चिन् नापराध्यति" (रा॰ यु॰ ११६.४४) इत्य् वदन्त्यां पार्श्वे स्थितायाम् अपि माम् उपेक्षते चेत्, मदीयेन वस्तुना मम किं प्रयोजनम्? पुष्पाङ्गना — रूपवतीत्य्-एव न विश्लेषानर्ह-सौकुमार्यवती। पुष्पे परिमलो मूर्तिमान् इव स्थिता। अधिष्ठित-वक्षस्केन तस्या नित्य-वास-स्थान-भूत-श्रीविग्रह-वता। पुष्पे जन्म-मात्रम्, नित्यं वसति श्रीवक्षसि। स्व-जन्म-स्थान-पुष्पस्य गोक्षुर-वनत्वापादकेन वक्षसा युक्तः। "नागमल्लिसुमं हंसपतत्रं चाङ्गना-चरणस्य गोक्षुरफलम्" इत्य् अवदत्। यथा मुक्तः संसार-यात्रां न स्मरेत् तथा यत्र वसन्ती पुष्पं न स्मरति तादृश-वक्षस्कः। स्वामिनी [[P136]] स्वामि-हस्त-ग्रहणानन्तरं श्रीमिथिलां सस्मार चेद् इयम् अपि पुष्पं स्मरेत्। तया "विश्लेष्टुं न शक्नोमि"[^8_2_1] (स॰ ६.१०.१) इत्य् उक्तं विग्रहम् इदानीं न लभे। अलंकार-मान-विशाल-पर्वत-भुज — अलंकारः — आभरणम्। "माने" इति तदर्हतोच्यते। ( आयताश् च सुवृत्ताश् च बाहवः परिघोपमाः। ) "सर्वभूषणभूषार्हाः" (रा॰ कि॰ ३.१२) इत्य् उक्त-प्रकारेण आभरणस्य-आभरण-भूता भुजा इति वेदान्ती। अलंकार इति सौन्दर्यम्, मान-शब्देन — महत्त्वम् उच्यते; सौन्दर्याधिक-भुजा इत्य् एको द्रविडः। तेनापि "आभरणस्याभरणम्" इत्य् उक्तं भवति। "आयताश् च सुवृत्ताश् च" इत्य् उक्त-प्रकारेण, वैशाल्यवद्भिर् वृत्तैः केनापि चालयितुम् अशक्यैर् भुजैर् युक्तः। बलवत्-सुदर्शन-दीर्घ-हस्तेन — लक्ष्म्याः स्वस्य च सहावस्थानस्यास्थान-भयाशङ्कि सदा युद्धोन्मुखं प्रतिपक्ष-निरसन-शीलं श्रीसुदर्शनं पूर्णे हस्ते यस्य तेन। अस्य वृत्तम्[^8_2_3] हस्तोपरि[^8_2_4] द्रष्टुं योग्यम्। कैङ्कर्य-मान-च्युतिम् अन्तरा — अत्र मान-शब्देन — परिमाणम् उच्यते। तत्र किञ्चित्-परिमाण-न्यूनतां विना। "अहं सर्वं करिष्यामि" इत्य् उक्त-प्रकारेण। दासस्य कैङ्कर्यं स्वीकृतवता — बाल-स्वामिन इव, उभाव् अपि सह स्थित्वा किल् अस्य कैङ्कर्यं स्वीकृतवन्तौ। दासस्य — अन्तर्-भस्मीभावं विना। परतन्त्र-जन्मनो मम प्राप्त-विषयार्थत्व-भावम् अन्तरा। अत्रोच्यमाना वार्ता — श्रीभाष्यकारावास-स्थान-मठे श्रीवैष्णवेषु भुञ्जानेषु, आच्चान् जलं ददत्, एकतो वक्रीभूय[^8_2_5] प्रददौ तद्-भाष्यकारो ऽवलोक्य प्रधाव्यागत्य पृष्ठे प्रहृत्यार्जवेन[^8_2_6] स्थित्वा किल् आधेयम्? इत्य् अवोचत्; आच्चान् "[[कैंकर्यमाच्युतिमन्तरा|कैङ्कर्य-मान-च्युतिम् अन्तरा]] दासस्य कैङ्कर्यं स्वीकृतवते" इत्य् अवोचत्।[^8_2_7] कैङ्कर्यं स्वीकृतवता मणि-मायिना — "दह पच" इत्य् उक्त्वा कैङ्कर्यं न स्वीकृतवान्, [[कित्ववकुण्ठनं|किन्त्व् अवकुण्ठनं]] दूरीकृत्य विग्रहं प्रदर्श्य। नीलरत्न-सदृश-श्यामलरूप-वता मायिना। अनादृतेन — विग्रह-रसं ज्ञापयित्वा मां नानुभावयति चेत्, भव्येन मनसा मम किं कार्यम् अस्ति? [[यति- भि७रत्रोच्यमानैका|यतिभिर् अत्रोच्यमानैका]] वार्ता ऽस्ति — "लेपनार्थं चन्दनं मन्-मन एव" इत्य् उक्त-प्रकारेण तदानीं तथैव तद्-आदृतवान् इदानीम् एवम् एवोपेक्षते इति, नायक-गमनं [[विलम्वितमिति|विलम्बितम् इति]] तस्य पुरतः चन्दनं सकरण्डकं स्फोटयन्त्या इव, मम मनो मम नापेक्षितम् इत्य् आह इति। श्रीः, तेन सह नातिष्ठच् चेद् अहं समाहिता न स्यां किम्? भुज-सौन्दर्यं मम न प्रादर्शयच् चेन् न समाहिता स्यां किम्? सुदर्शन-हस्तता-प्रयुक्त-सौन्दर्यं न प्रादर्शयच् चेद् अहम् "अप्राप्तविषयः" इति समाहिता न स्यां किम्? विग्रह-सौन्दर्येण विना गुणेन मां विषयीकृतवांश् चेत् समाहिता न स्यां किम् इत्य् आह ॥ २ ॥
 
@@ -147,7 +146,7 @@ Resides the lotus-born (Lakṣmī), of hue exquisite.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीजी के सहित अपने विग्रहसौन्दर्य को दिखाकर मेरी सेवा स्वीकार करने वाले श्रीप्रभु के द्वारा तिरस्कृत इस विधेय मन की भी मुझे क्या आवश्यकता है? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + अपरिमित कान्तियुक्त कमलवासिनी महालक्ष्मी से अलंकृत वक्षस्थल वाले, आमरण योग्य सुन्दर विशाल दृढ़ भुजा वाले, विरोधि निरासक श्री सुदर्शन से युक्त दीर्घ बाहु वाले, संकोच के बिना ( परिपूर्ण रूप से) दास के कैंकर्य को स्वीकार करने वाले, नीलमणि सदृश विग्रह वाले भगवान् के द्वारा उपेक्षित मुझे, इस विधेय मन से क्या प्रयोजन है ? ॥ २ ॥
@@ -214,5 +213,89 @@ Resides the lotus-born (Lakṣmī), of hue exquisite.
 \(ii\) Lakṣmī’s complexion is exquisite and of undiminishing charm as she dwells on His winsome chest inseparably, unlike the Āḻvār’s complexion, which suffers for want of such patronage.
 
 \(iii\) The Āḻvār’s service, referred to, in this song, is the ‘*Vācika Kaiṅkarya*’, that is singing the Lord’s glory in these hymns. The Lord is said to have enlisted the Āḻvār, in His service, *in a punctilious manner*. Here is an instructive anecdote. In the holy monastery of Sri Rāmānuja, the Śrī Vaiṣṇavas used to be fed daily and they were served by Kiṭāmpi-Āccāṉ, a disciple of Śrī Rāmānuja. One of those days, Śrī Rāmānuja noticed Āccāṉ serving drinking water to the guests, standing sideways, a sort of indifference or lack of respect for the guests, Śrī Rāmānuja ran up to him and striking him on the back, burst out: “You dud! don’t you know that you have to serve the guests reverently, by standing in front and facing them?” Without feeling hurt, in the least, Āccāṉ gratefully acknowledged the Master’s correction, administered out of his abundant affection for the disciple and bowed unto him, reciting the appropriate line from this song as in the original text.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki says “There is no use of my heart which is not desired by emperumAn, the ultimate goal, who enslaved me by showing his divine form which is united with pirAtti (SrI mahAlakshmi)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. parAnkuSa nAyaki says “What is the use of my obedient heart which is not desired by emperumAn, who enslaved me by showing his divine form which is united with pirAtti (SrI mahAlakshmi), which is the cause for his auspicious qualities”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNi – infinitely radiant (due to eternal union with emperumAn)  
+mAmai – in the complexion  
+kuRaivillA – one who is having no shortcoming
+
+(on top of this matching beauty)  
+malar mAdhar – the best among women, SrI mahAlkshmi, who is having enjoyability due to the tender nature etc as a result of having the high birth of being born in a flower  
+uRai – eternally residing  
+mArban – having the divine chest  
+aNi – decorated by ornaments  
+mAnam – elongated  
+thada – well rounded  
+varai – like perfectly carved out of a mountain  
+thOL – having shoulders  
+adal – capable of destroying the enemies  
+Azhi – having divine chakra  
+thadakkaiyan – having huge hands  
+paNi mAnam – aspects in rendering service  
+pizhaiyAmE – without missing  
+adiyEnai – me who has the nature of a servitor  
+paNi koNda – engaging in matching service  
+maNi mAyan – one who has black complexion like a bluish precious stone  
+kavarAdha – not desiring  
+mada nenjAl – obedient heart  
+kuRaivu ilam – there is no use
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The best among women, SrI mahAlakshmi who is having no shortcoming in her infinitely radiant complexion, who is having enjoyability due to the tender nature etc as a result of having the high birth of being born in a flower; emperumAn who is having such pirAtti eternally residing in his chest, who is having the shoulders which are decorated by ornaments, elongated, well rounded and appear to be perfectly carved out of a mountain, who is having huge hands where he is having the divine chakra which is capable of destroying the enemies,  who engaged me  who has the nature of a servitor, in service that matches my nature without missing any aspect in rendering services to him; if such emperumAn who has black complexion like a bluish precious stone is not desiring for my obedient heart, there is no use of that heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNi mAmai kuRaivillA* – One who need not say “*maNi mAmai kuRaivilamE*” \[as I said in the previous pAsuram\]. emperumAn who enslaved me by her \[SrI mahAlakshmi\] eternal presence with him. Even when SrI mahAlakshmi who said in SrI rAmAyaNam yudhdha kANdam 116.45 “*na kaschinnAparAdhaythi*” (there is no one who does not commit mistakes) was with him, if he disregards me, what is the use of my belongings \[like my heart\]?
+- *malar mAdhar* – Not just the complexion, she is having tenderness which never lets emperumAn separate from her. Being like the embodiment of the buds/fragrance of the flower.
+- *uRai mArban* – One who has the divine chest where she \[pirAtti\] eternally resides. Born in the lotus flower and eternally residing in his divine chest. He who is having the divine chest which makes her think that the flower, in which she took birth, is like a thorny forest. thiruvaLLuvar too said in thirukkuRaL 1120 “*anichchamum annaththin thUviyum mAdhar adikku nerunjip pazham*” (When compared to the tender feet of damsels, the anichcha flowers and the feathers of swan appear like thorns). Like the mukthAthmA who would not think about his lives in samsAra (material realm), SrI mahAlakshmi never thinks about the flower where she was born – emperumAn who is having such divine chest. Only if sIthA pirAtti thought about SrI mithilA after marrying SrI rAma, she will think about the flower. I am missing out on the form which she says in thiruvAimozhi 6.10.10 “*agalagillEn*” (I will never leave).
+- *aNi mAnath thada varaith thOL* – aNi means ornaments. mAnam means length. As said in SrI rAmAyaNam kishkinthA kANdam 3.14 “*sarva bhUsaNa bhUshArhA:*” (the shoulders which deserve to be decorated by all ornaments), nanjIyar mercifully explains this as “the shoulders which are ornaments to ornaments themselves”. A thamizh poet/scholar explained this as “aNi means beauty, mAnam means greatness – thus, shoulders which have great beauty”. By this definition also, it implies that the shoulders themselves are decoration for the ornaments. As said in the same SlOkam, “*AyathAScha suvruthAScha …*“, one who is having the shoulders which are long, well rounded and cannot be overcome by anyone.
+- *adal Azhith thadak kaiyan* – One who is having the divine chakra in his perfect hand; the divine chakra is of the nature that, being unnecessarily fearful about the divine togetherness of pirAtti and emperumAn, he is always alert for battles, and will destroy the enemies. His actions can be seen on top of emperumAn’s hands.
+- *paNi mAnam pizhaiyAmE* – paNi means kainkaryam (service), mAnam means measurement – without missing even the smallest services. As said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (lakshmaNa says – I will carry out all kainkaryams).
+- *adiyEnaip paNi koNda* – Like emperumAn accepted the kainkaryam of iLaiya perumAL (lakshamaNa), he accepted the kainkaryam of AzhwAr too, while being together with pirAtti.
+- *adiyEnai* – As said in “*kumarirundhu pOgamE*” (without getting my SEshathvam wasted, engaging me fully). That is, being an entity which is fully subservient to bhagavAn, not being used in the service of him who is the apt lord. An incident is mercifully explained here – Once during a thadhIyArAdhanam (distribution of prasAdham to SrIvaishNavas) in the mutt where emperumAnAr was residing, kidAmbi AchchAn was serving water to the SrIvaishNavas while they were eating \[In those days, offering water, i.e., pouring water directly into the mouth of those who need water, was a separate service. Since one should not eat/drink anything with the left hand, this practice of some one pouring water directly into the mouth of those who needed it, existed\]. When a SrIvaishNava wanted water, kidAmbi AchchAn goes to him, stands by his side and poured the water. Seeing this from a distance, emperumAnAr rushed to AchchAn and banged on his back and chastised AchchAn saying “Should you not be pouring water standing across the person to ensure regulated flow of water?”. Hearing this, AchchAn said “*paNi mAnam pizhaiyAmE adiyEnaip paNi koNda*” (engaging me in service without seeing my faults, and reforming me as necessary).
+- *paNi koNda maNi mAyan* – He did not engage me in kainkaryam saying “dhaha, pacha” (burn him, eat him); but by relaxing his upper body cloth (shawl) \[manifesting his divine form\]. Having a dark complexion like that of a blue gem.
+- *kavarAdha* – If he does not show his divine form and let me enjoy him, what is the use of my obedient heart? nanjIyar mercifully explains this here – Since emperumAn who desired for my heart then as said in thiruvAimozhi 4.3.2 “*pUsum sAndhu en nenjamE*” (my heart is the sandalwood paste he applies), is disregarding it now – as a beloved consort would break the container with the sandalwood paste inside it, in front of her beloved husband  when he comes late, here AzhwAr also says “I don’t want my heart”. Will I not be patient, had pirAtti not been with him? Will I not be patient, had he not manifested his beautiful shoulders to me? Will I not be patient thinking that he is not the apt goal, had he not manifested the beautiful combination of his divine hand and chakra? Will I not be patient, had he attracted me through his qualities \[so I can think about various aspects of him and engage in them\] instead of his divine beautiful form \[which cannot be forgotten\]?
+</details>
 </details>
 </details>

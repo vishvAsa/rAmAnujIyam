@@ -1,7 +1,6 @@
 +++
 title = "०९ कॊडियविनैयादु मिलनेयॆन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९६ - ०९</summary>
 
 कॊडिय विऩैयादु मिलऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०९ कॊडियविनैयादु मिलनेयॆन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 क्रूर-पापेन केनापि न युक्तो ऽस्मीति वदति, क्रूर-पापं भवाम्य् अप्य् अहम् एवेति वदति, [[कूरपापोत्पादकोऽप्यहमेवेति|क्रूर-पापोत्पादको ऽप्य् अहम् एवेति]] वदति, [[करपापनिवर्त- कोऽप्यहमेवेति|क्रूर-पाप-निवर्तको ऽप्य् अहम् एवेति]] वदति । क्रूरस्य लङ्कां नाशितवान् अहम् इति वदति, [[क्रूरपक्षि- मानाविष्टः|क्रूर-पक्षि-मानाविष्टः]] स्यान् ननु, क्रूर-लोक-स्थानाम् इदं किम् इति वदामि पापिष्ठायाः लतायाः मम सुताया अलङ्कारान् ॥ [[६|९]] ॥
 </details>
@@ -43,7 +42,7 @@ about my beautiful vine-like daughter?
 “याव बगॆय पापवू इल्लदवनु” नानु ऎन्नुत्ताळॆ. “क्रूर कर्मगळन्नु \(घोर पापगळन्नु\) निग्रहिसुववनू नाने” ऎन्नुत्ताळॆ. “क्रूरकर्मगळन्नु माडिसुववनू नाने” ऎन्नुत्ताळॆ. “आ क्रूरकर्मगळन्नु तीरिसुववनू नाने” ऎन्नुत्ताळॆ. कडुदुष्टनादवन लङ्कॆयन्नु नाशपडिसिदवनु नाने” ऎन्नुत्ताळॆ. अति बलिष्ठनाद गरुडनन्नुळ्ळवनु आवाहनॆगॊण्डिद्दानो हेगो? पापकर्मगळु तुम्बिरुव ई लोकिगरिगॆ इवुगळन्नु एनु हेळलि? नानु पापिष्ठळु. बळ्ळियन्तॆ सुन्दरियाद नन्न मगळ अलङ्कार पूर्वकवाद सॊगसाद मातुगळे इवु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ब्रूते न [[समोग्रं|??]] स्वल्पाघम् [[अपोति|अपीति]]
 ब्रूते खलु पापाकारो ऽहम् इतीयम् ।
@@ -112,13 +111,13 @@ The sentient and non-sentient beings are the Lord’s bodies. He is thus the ‘
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 [[अकर्मवश्यत्वप्रभृतिभगवदुक्तीस्स्वकीयत्वेन|अकर्म-वश्यत्व-प्रभृति-भगवद्-उक्तीः स्वकीयत्वेन]] वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 क्रूर-पापेन केनापि न युक्तो ऽस्मीति वदति -- कर्म-वश्यान् निर्दयं बाधमानानि कर्माणि मम किञ्चिद् अपि न सन्तीति वदति । "अनश्नन्न् अन्यो ऽभिचाकशीति" (मु॰ ३१) "न मां कर्माणि लिम्पन्ति" (गी॰ ४.१४, स॰ ७५.२) इति तत्-प्रकारान् स्वयं वदति । "लोके जनित्वा ऽननुभाव्यम् अनुभूय"[^6_9_5] इत्य् एतद् ऐच्छिकं किल । भवाम्य् अप्य् अहम् - अहम् अनेन न [[स्पष्टय|स्पृश्य]] इत्य् एव तच्च मत्तो बहिर् एव तिष्ठतीत्य् एतन् न ; तच्च पापम् - मम निग्रहः खलु इति वदति । उत्पादको ऽपि - आश्रित-विरोधिनां क्रूर-पापस्योत्पादको ऽहम् एवेति वदति, आश्रित-विरोधिनां पापेषु प्रेरणम् उत्पादनम् । "तानहं द्विषतः क्रूरान्"[^6_9_1] । निवर्तको ऽपि - [[मामाश्रितांस्तदागत्य|माम् आश्रितांस् तद् आगत्य]] यथा नोपगच्छेत् तथा, "सर्व-पापेभ्यो मोक्षयिष्यामी"ति वक्ता ऽप्य् अहम् इति वदति । क्रूरस्य [[लङ्क|लङ्कां]] नाशितवान् इति वदति - अत्र, "क्रूरस्य" इति श्री-मातुर् वार्ता इति [[वदेद्यतिः|वदेद् यतिः]] । [[शत्रुमयमयमेक|शत्रु-मयम् अयम् एकः]] इति न गणयेद् इत्य् एतद्-अर्थम् तेनाविष्टा किल इयम् । "वक्र-केश-स्निग्धाधर-श्रियः विश्लेषण-क्रौर्यवान्" (रा॰ अ॰ ११८३३) - इत्य् उक्तं खलु । क्रूर-पक्षि - आश्रित-विरोधि-मृत्यु-सदृश-गरुत्मद्-वाहनः सर्वेश्वर आगत्याविशत् किम् ? । क्रूर-लोक-स्थानाम् - "श्रोतव्यम्" इति सङ्घी-भूय तिष्ठन्तीनां लौकिकीनाम् इत्य् अर्थः ; "शक्यम्, अशक्यम्" इत्य् अनवलोक्य "वद वदेति" निर्बन्धं कुर्वाणानां स्वार्थ-पराणां युष्माकं किं वदामीति वा ऽर्थः । पापिष्ठायाः - अनयानुकृत्योच्यमानानां गाथानां श्रवणावश्यकतायाः निदानं पापं कृतवत्या मम सुतायाः दर्शनीयाः प्रवृत्तीः (मु॰ ३१) उद्योगान् इति वा ॥ ९ ॥
 
@@ -128,7 +127,7 @@ The sentient and non-sentient beings are the Lord’s bodies. He is thus the ‘
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी पुत्री, अकर्मवश्यत्व प्रभृति ईश्वरीय वचनों को अपना वचन बताती है; यह भाव, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -184,5 +183,102 @@ The sentient and non-sentient beings are the Lord’s bodies. He is thus the ‘
 ता॥ नानु करदोष रहितनॆन्दू, नाने सर्वकर स्वरूप नॆन्दू, दुष्करराशियन्नु ण्टुमाडिदवनु नाने ऎन्दू, सर्व कनाश कनू नाने ऎन्दू, क्रूरकृत्यनाद रावणन लङ्कावुरियन्नु नाश पडिसिदवनु नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. गरुडवाहन नाद स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ ! ई लोकवासिगळाद निमगॆ नानु ई लताङ्गिय अद्भुतव्यापारगळन्नु एनॆन्दु वर्णिसलि 
 374 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, parAnguSa nAyaki‘s mother says “My daughter speaks bhagavAn‘s words starting with his not being affected by any karma, as her own words”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s mother says “My daughter said that all cruel karmas are at my disposal”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodiya – having cruelty (to torture the badhdha chEthanas (bound souls) who are bound by their karma)  
+vinai – karma (action – virtue/vice)  
+yAdhum – any  
+ilan – I don’t have  
+ennum – she said;
+
+(since those cruel karmas are nothing but my anger)  
+kodiya vinai – that  
+AvEnum – one who becomes  
+yAnE – I am  
+ennum – she said;
+
+(those unfavourable persons)  
+kodiya vinai – engaging them in those karmas  
+seyvEnum – make them perform  
+yAnE – I am  
+ennum – she said;  
+kodiya vinai – that karma  
+thIrppEnum – one who removes for the devotees  
+yAnE – I am  
+ennum – she said;  
+kodiyAn – the cruel person, rAvaNa – his  
+ilangai – lankA  
+seRREn – I destroyed  
+ennum – she said;  
+kodiya – cruel like death (for the enemies of devotees)  
+puL – periya thiruvadi (garudAzhwAr)  
+udaiyavan – one who has as vehicle  
+ERak kolO – is this how he entered her?  
+kodiya – having cruelty (of very much forcing instead of remaining “this cannot be understood by us”)  
+ulagaththIrkku – people of this world  
+kodiyEn – experiencing cruelty (of the sins which made me witness my disturbed daughter)  
+en – my  
+kodi – creeper like very slim girl  
+magaL – daughter’s  
+kOlangaL – attractive pastimes  
+ivai – these  
+en – what  
+sollugEn – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “I don’t have any cruel karma \[which affects me\]”; she said “I am the one who becomes those cruel karmas”; she said “I engage them in those karmas and make them perform the same”; she said “I am the one who removes that karma from the devotees”; she said “I destroyed lankA of cruel rAvaNa”; is this how emperumAn who has death-like cruel garudAzhwAr as his vehicle, entered her?”; Oh people of this cruel world! What shall I who am experiencing cruelty, say about the attractive pastimes of my creeper-like very slim daughter?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodiya vinai yAdhum ilanE ennum* – My daughter said – I do not have karmas which mercilessly torture bound souls. She is reciting the same which is explained as bhagavAn‘s nature in rig vEdham “*anaSnannanyO abhiSAkaSIthi*” (paramAthmA who is different from jIvAthmA is shining radiantly due to not experiencing the results of actions) and in SrI bhagavath gIthA 4.14 “*na mAm karmANi limpanthi*” (I am neither affected by the results of karma nor I am attached to them). Whatever is explained in thiruvAimozhi 7.5.2 “*nAttil piRandhu padAdhan pattu*” (being born in this material realm and going through sufferings), is based on his voluntary pursuit.
+- *AvEnum …* – She said – Not that I am unaffected by these, am I separate from them \[sinful acts\]? Those sins are nothing but my anger/displeasure.
+- *seyvEnum* … – She said – I am the one who creates these sins in those who are inimical towards devotees. seygai indicates his engaging the enemies of his devotees into sinful acts \[to facilitate their downfall\]. SrI bhagavath gIthA 16.19 “*thAnaham dhvishtha: krUrAn*” (I push those evil persons into demoniac births).
+- *thIrppEnum* – She said – I am the one who declares as in SrI bhagavath gIthA 18.66 “*sarvapApEbhyO mOkshayishyAmi*” (I will relieve you from all sins), to have them not affect those who are surrendered to me.
+- *kodiyAn ilangai seRREnE ennum* – nanjIyar mercifully explained the usage of the word “*kodiyAn*” (the cruel person) as done by the divine mother of parAnguSa nAyaki, since emperumAn himself did not consider him as a worthy enemy \[so he did not describe him as cruel\]; since parAnguSa nAyaki is possessed by him, she too would not say like that. periya thirumozhi 5.7.7 “*surikuzhal kanivAyth thiruvinaip piriththa kodumaiyil kaduvisai arakkan*” (the evil minded demon who separated pirAtti who has beautiful hairs and reddish lips).
+- *kodiya puL* … – Did sarvESvaran who has periya thiruvadi (garudAzhwAr) who is like death personified for the enemies of emperumAn’s devotees, enter her?
+  - *kodiya ulagaththIrkku …* – Two explanations – 1) the people of this world who have gathered around to hear \[about her daughter\]; 2) those who are self-centered in asking her to explain without understanding whether the situation can be explained or not.  What shall I tell you?
+- *kodiyEn …* – I who have committed sins to hear words said by my daughter who is imitating emperumAn. \[kOlangaLE\] the actions of my daughter; the efforts of my daughter.
+</details>
 </details>
 </details>

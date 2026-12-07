@@ -1,7 +1,6 @@
 +++
 title = "०४ नाळेलरियेन् ऎनक्कुळ्ळन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५३ - ०४</summary>
 
 नाळेलरियेन् ऎनक्कुळ्ळन नानुम्  
@@ -14,7 +13,7 @@ title = "०४ नाळेलरियेन् ऎनक्कुळ्ळन
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दिवसान् वा न जानामि मम विद्यमानान्  
 अहमपि विच्छेद-रहित-दास्य-कर्म कर्तुं प्राविशम् ।  
@@ -36,7 +35,7 @@ I don’t know how long my life will last.
 निनगॆ कैङ्कर्यमाडलु उपयोगवागुवन्था हूमगळिरुव विशालवाद तोटगळिन्द सुत्तुवरियल्पट्ट तिरुनावाय् ऊरिनल्लिरुव, कत्तियन्तॆ तीक्ष्णवागियू विशालवागियू इरुव कण्णळुळ्ळ, सुशीलॆयादवळू सुन्दरियू आद नप्पिन्नैगॆ प्रियकरनागि बिजयमाडिसिरुव स्वामि ये\! अनादिकालदिन्द संसारदल्लिरुव नानु नित्यसूरिगळन्तॆ, विघ्नविल्लदे तडॆयिल्लद कैङ्कर्य वन्नु निनगॆमाडलु ईगष्टे आरम्भिसिद्देनॆ अथवा निश्चयिसिद्देनॆ. अदक्कॊन्दु सूक्तवाद दिवसवन्नु नीनुखण्डिता निर्धरिसिरुत्तीयॆ अल्लवे\! अदन्नु नानुअरियॆनु.” ऎन्नुत्तारॆ आऴ्वाररु विनयदिन्द.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दिनं न जाने मम यत् त्व् अहं चा-
 निवृत्त-दास्याचरणे प्रवृत्तः ।
@@ -83,20 +82,20 @@ I know not, however, when you will my desire grant.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 आत्मान्त-दास्यं कर्तुं विषयीकृतस्य मम, नीलादेव्या सह स्थितस्य स्थितौ दास्य-करण-प्राप्तेर् दिवसः को वेति न जानामीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 दिवसान् वा न जानामि मम विद्यमानान् - प्राप्तियोग्यः कालः कदेति न [[जानामोत्यर्थः|जानामीत्य् अर्थः]], मम विश्लेषं प्राप्य स्थितेर् योग्या दिवसाः कति सन्तीति न जानामीति वा । प्राप्तौ सिद्धायां त्वरा किम् इति क्रियते ? इति चेत्, अहम् अपि विच्छेद-रहित-दास्य-कर्म कर्तुं प्राविशम् - नित्यसूरिभिः क्रियमाणे आत्मान्त-दास्ये किलाहम् अप्य् अधिकृतवान् । एकं प्रयोजनं लब्धुम् उपगतः सन् विलम्ब-सहस् तिष्ठेयं किम् ? दास्य-परिमले रसानभिज्ञः सन् विलम्ब-सहस् तिष्ठेयं किम् ? (स॰ २.३.१०) । दैर्घ्य-पूर्ण-कुसुमोद्यान - उन्नतैर् यावद् अवकाशे कुसुमितैर् उद्यानैर् युक्तो देशः । कैङ्कर्यं कर्तुं पुष्पाद्युपकरणन्यूनतारहितो देश इति वा, नीलादेव्या स्वेन च [[पुष्षा|पुष्पा]]- [[P476]] पचयं कर्तुं योग्यो देश इति वा । खड्ग-सदृश-विशाल-नयन - कान्तिमद्-विशाल-नयनेत्य् अर्थो वा, खड्ग-वद् [[दृष्टान्नाशयितुं|दृष्ट्या नाशयितुं]] समर्थ-विशाल-नयनेति वा; तम् अनन्यार्हं कर्तुं समर्थेन नयन-सौन्दर्येण युक्तेति यावत् । मुग्ध-नीला-वल्लभ ! - सौन्दर्येणैव विनात्म-गुणैर् अपि विह्वलं कर्तुं समर्थाया वल्लभ ! । देशान्तर-गता प्रजा ग्रामे सन्निहिते सति [[मातृर्यथा|मातरं यथा]] बहुवारं स्मरेत्, तथा प्राप्य-देशे सन्निहिते समुदिताकारेण प्रत्येकं च स्वामिनीर् अनुसन्दधाति ॥ ४ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नित्य [[कँङ्कर्य|कैङ्कर्य]] करने के लिये संलग्न मेरा, नीलादेवी के साथ विराजमान दिव्य दम्पती की सेवा प्राप्त करने का वह दिन कब होगा ? यह मैं नहीं जानता; ऐसा मनोरथ इस गाथा से किया जा रहा है ।
 
@@ -157,5 +156,84 @@ The Āḻvār longs to render service unto the Lord, all the time, even as the �
 There are frequent references, in this decad. to the Divine Mother. Nampiḻḷai’s admirable elucidation of this position is as follows:
 
 “The sojourner, who is heading towards his home town, after years of wandering, keeps thinking of his mother and kith and kin, quite often. Even so, the Āḻvār, who is nearing the end of his journey to Heaven, the Eternal Land, keeps ruminating over the Divine Mother and the grand assembly of devotees over there.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr is becoming restless saying “For you who are present along with nappinnaip pirAtti in thirunAvAy which has divine gardens which are suitable to accept all service, when will I who am accepted by you to perform true service, engage in service of your divine feet”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIL – tall  
+Ar – full  
+malar – having flower  
+sOlaigaL – gardens  
+sUzh – surrounded  
+thirunAvAy – in thirunAvAy  
+vAL Ey – having huge radiance like sword  
+thadam kaN – having expansive eyes  
+madappinnai – for nappinnaip pirAtti who is complete in all qualities  
+maNALA – Oh perfect enjoyer!
+
+(like nithyasUris)  
+nAnum – I am also  
+mILA adimaip paNi seyya – to perform eternal kainkaryam without any break  
+pugundhEn – engaged;
+
+(for that)  
+enakku – for me  
+uLLana – ordained  
+nAL El – the day  
+aRiyEn – I don’t know (them).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh perfect enjoyer of nappinnaip pirAtti who is complete in all qualities, who is having expansive eyes with huge radiance like sword, residing in thirunAvAy surrounded with gardens having tall and full flowers! I am also engaged to perform eternal kainkaryam without any break; I don’t know the day which is ordained for me to perform such kainkaryam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALEl aRiyEn enakku uLLana* – He is saying “I don’t know the day when I will get this opportunity”; or saying “I don’t know as to how long I need to wait for this”.
+
+When asked “While the result is guaranteed, why the anxiety?” AzhwAr says,
+
+- *nAnum mILA adimaip paNi seyyap pugundhEn* – Did I not engage in the true service which is performed by nithyasUris?  Am I remaining relaxed as a person who would seek any benefit? Or am I remaining relaxed due to not knowing the taste of servitude?
+- *nILAr malarch chOlaigaL* – The abode where the gardens have tall, well blossomed flowers. The abode which has no shortage of flowers etc which are useful in service; alternative meaning – The abode where nappinnaip pirAtti and emperumAn can pluck the flowers and enjoy them fully.
+- *vAL Ey thadam kaN* – Radiant, expansive eyes; expansive eyes which are like sword in destroying others; one who has beautiful eyes which will make him fully exist for her.
+- *madappinnai maNALA* – Oh beloved consort of nappinnaip pirAtti who not only has phyiscal beauty but also internal qualities which will immerse you in her! Just as a son who went to a different town, while returning to the home town, as the home town gets closer, will think about the mother, AzhwAr too thinks about the pirAttis individually and together, as the prApya dhESam (the apt destination) gets closer.
+</details>
 </details>
 </details>

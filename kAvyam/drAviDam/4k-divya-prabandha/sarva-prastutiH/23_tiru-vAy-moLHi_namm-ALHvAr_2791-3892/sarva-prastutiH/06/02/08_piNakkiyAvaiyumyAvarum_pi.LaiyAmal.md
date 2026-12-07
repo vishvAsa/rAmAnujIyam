@@ -1,7 +1,6 @@
 +++
 title = "०८ पिणक्कियावैयुम्यावरुम् पिऴैयामल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६१ - ०८</summary>
 
 पिणक्कि यावैयुम् यावरुम् पिऴैयामल् पेदित्तुम् पेदि याददु,ओर्  
@@ -14,7 +13,7 @@ title = "०८ पिणक्कियावैयुम्यावरुम�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 - मेलयित्वा यावन्ति यावतश् च साङ्कर्यं विना विभज्य चाविभक्ताद्वितीय, संख्या-शून्य कीर्ति-प्रवाह प्रकाश-ज्ञान-मूर्ते! मेलयित्वा ऽस्मान् मत्-सख्यो [[विहतु|विहर्तुं]] गच्छाम इत्य् अवदन्न् आगताः अस्मान् बाधित्वा त्वं रुणत्सि चेत् किं न वदेयुः प्रीति-शून्याः ॥ ८ ॥
 </details>
@@ -35,7 +34,7 @@ If people see me with you, what will they think?”
 ऎल्ला अचेतन वस्तुगळन्नू, ऎल्ला चेतन वस्तुगळन्नू नाशवागदन्तॆ सॆळॆदुकॊण्डु, अवुगळन्नु विभजिसियू, विभजिसद ऒन्दु अपरूपवाद लॆक्कमाडलागद कीर्तिय प्रवाहवू, सङ्कल्पज्ञानवू आद स्वरूपियागि, नम्मन्नु हॊन्दिकॊण्डु, नन्न गॆळतियरु आडलु बन्नि ऎन्दु करॆयलु, नीनु बन्दिरुवुदन्नू नम्मॊडनॆ कूडिकॊण्डु नीनु नम्म सहवासवन्नु बॆळॆसिदरॆ, नमगॆ बेडवादवरु एनॆन्नलाररु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 संयोज्याचेतनैश् चेतन-चयम् अथ तत्-कर्म-साङ्कर्य-हीनं
 भित्वा ऽभिन्नैक-सङ्ख्या-रहित-पृथु-यशः-पूर-भा-ज्ञान-मूर्ते ! ।
@@ -97,7 +96,7 @@ When the Gopīs threatened to get Śrī Kṛṣṇa beaten, He took up the chall
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 समीप-स्थिताभिर् एताभिः [[काश्चन|कांश्चन]] धृष्ट-व्यापारान् कर्तुम् आरभत, "अत्र तिष्ठामश् चेद् एतत् सर्वम् आवश्यकम्" इत्य् अवलोक्य, एकैका निर्गन्तुं प्रारभत; "अयं किम् आलोचित-प्रकारः" इति मार्गम् अवलम्ब्य [[महाशृङ्खलासन्नुपाशयितवान्|महाशृङ्खला-सन्न् उपशयितवान्]][^2_8_1] उद्यान-भूमित्वान् मार्गः एकपद-गम्यो भवेत् । इमां गाथां यतौ वदति आप्पान् तत्र स्थितः "एता इमम् उल्लङ्घ्य [[गच्छेयु- श्चेतिक|गच्छेयुश् चेत् किं]] कुर्याद्" इत्य् अपृच्छत्, "तत् कस्य कार्यम् ? पुनर् उभयोर् एकं सिद्धयेद्" इति हि संशयितवान्" इत्य् अवोचत् । त्वं मार्गम् अवलम्ब्य तिष्ठसि त्वया क्रियमाणं सर्वं सम्बन्धस्य सत्त्वात् करोतीति तिष्ठेयुः त्वया सर्वविषये क्रियमाणाया लीलाया एको ऽवधिर् अस्ति किम् ? त्वद्-व्यतिरिक्तानां वस्तूनां सर्वेषां कोटि-विकारात् कृत्वा स्वयम् अविकारतया वर्तमान एकः किल, तथैवास्मान् विकृताः कृत्वा त्वम् अविकृतस् तिष्ठसि ।
 
@@ -105,7 +104,7 @@ When the Gopīs threatened to get Śrī Kṛṣṇa beaten, He took up the chall
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 यावन्ति यावन्तश् च मेलयित्वा — स्वस्मिन् मेलनम् कर्तुम् इच्छा-शून्यानि[^2_8_1_a], इच्छया मेलनम् अकुर्वतः च[^2_8_2_a] मेलयित्वा "तमः परे देवे एकीभवति" (सुबालो॰ २) इति स्वेन अविभक्तम् यथा स्यात् तथा मेलयित्वा । साङ्कर्यम् विना विभज्य च — स्वभावादि-साङ्कर्यम् विना विभज्य च । उदरे निधाय[^2_8_4] बहिर्-निर्गमन-करणम्, संहृत्य निर्गमन-करणम्, उदरे निधाय यथा निरगमयत् तथा संहृत्य निरगमयत् । एकैकस्मिन् क्षोभ-काले उचित-स्थलेषु सकुटुम्बम् स्थित्वा पश्चात् क्षोभे निवृत्ते स्व-स्थानेषु प्रविश्य त्यक्त-कार्येषु यथा अधिकुर्युस् तथा । एकेन कृतम् कर्म यथा अन्यो न भुञ्जीत तथा स्वस्माद् विभज्य च । [[अविभकाद्वितीय|अविभक्ताद्वितीय]]-सङ्ख्या-शून्य-कीर्ति-प्रवाह-प्रकाश-ज्ञान-मूर्ते — कार्यावस्थस्य एव कारणावस्थत्वे ऽपि, अचिद्-गतः सूक्ष्म-परिणामः चेतन-गतम् अज्ञानम्, सृष्टि-काले अचिद्-गतः स्वरूपान्यथाभावः, चेतन-गतः स्वभावान्यथाभावः । एवम् विभेद-शून्यत्वाद् एक-रूपाद्वितीय-भूतानवधिक-कीर्ति-समुद्रवन् प्रभा-रूप-सङ्कल्प-रूप-ज्ञानस्य आश्रय-भूत ! । सर्वेषाम् वस्तूनाम् बीज-भूतस्य मूल-शैथिल्यम् अन्तरा मानस-ज्ञानम् किल । अनेन — विश्लेष-दशायाम् क्षोभम्, संश्लेष-दशायाम् भोग-रूप-विकृतिम् च [[विनंकरूप|विना एक-रूप]] इत्य् उच्यते । सङ्ख्या-शून्य-कीर्ति-प्रवाह — "एतादृश-गुणान् परिच्छिन्द्याम" इति निरूपयन्तः [[सन्तित्रे|सन्ति चेत् ते]] श्रान्ताः पादम् आकर्षयेयुः यथा तथा तिष्ठेत् । प्रकाश-ज्ञान-मूर्ते — एवम् मेलनम् मेलयित्वा विभजनम् विभागे ऽपि ज्ञानस्य किञ्चिन् न्यूनता-शून्यत्वम् इत्य् एतानि उच्यन्ते । प्रकाश-ज्ञान-मूर्ते — कार्य-करण-प्रयुक्त-कुण्ठनाभावः, कार्ये स्वीकृते स्वीकृते प्रकाशातिशयः । प्रकाश-ज्ञान-मूर्ते — हे ज्ञान-स्वरूप ! । मेलयित्वेत्यादि — त्वया क्रियमाणेन अनेन तदा प्रयोजनम् स्यात् यदि त्वद्-वास-स्थानम् स्मृत्वा अन्विष्यमाण आगच्छेच् चेत् कश्चित् । मेलयित्वा — [[अनुमति|अनुमतिम्]] कारयितुम् वार्ताम् उक्त्वा । "तत् स्थलम् कृष्णस्य अनागमन-स्थलम्" इति किल वदन्त्य आगताः । अस्मान् — "[[वया|त्वया]] सह संश्लेषो ऽपायः" इत्य् अजानतीः अस्मात् । मत्सख्यः — मत्सख्यः — त्वय्य् अप्रीतिः किमर्था ? त्वयि दोषो ऽस्ति किम् ? "घटयद्भिर् आगतम् इदम्"[^06_02_8_5] — भगवद्-विषये वैलक्षण्यम् मनसि लग्नम् चेद् उपकारकाणाम् श्लाघनम् इत्य् अर्थः किल अन्तः तिष्ठेत् । "नित्यं यदीयचरणौ शरणं मदीयम्" (स्तोत्ररत्ने २) इति = अत्र तत्र च अविशेषेण तैर् आगच्छेत् किल । मत्सख्यः — सजातीयाः सन्तः किल
 
@@ -122,7 +121,7 @@ When the Gopīs threatened to get Śrī Kṛṣṇa beaten, He took up the chall
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — अब नायक, समीप में विद्यमान इन युवतियों के प्रति कुछ धृष्ट व्यवहार करना आरम्भ करते हैं । 'यहाँ रहेंगी तो ये सब उपद्रव चलते रहेंगे' ऐसा विचार कर वे सब, एक-एक कर के निकलने लगीं; यह देखकर सर्वेश्वर भी मार्ग को रोकते हुए लेट गये। तब देवियों ने कहा- - हे नायक ! आप की लीला की कोई अवधि नहीं है; आप हम सब को विकारयुक्त कर के स्वयं निर्वि कार रहते हैं; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
@@ -188,5 +187,104 @@ When the Gopīs threatened to get Śrī Kṛṣṇa beaten, He took up the chall
 
 ता॥ प्रळयकालदल्लि सकल चेतनाचेतन पदार्थगळन्नू ऒन्दागि सेरिसि, अनन्यर सृष्टि कालदल्लि अवुगळन्नु (नामरूप विभाग दिन्द करानुगुणवागि बेरॆ बेरॆ माडि नाना जन्मभेदगळन्नू नीनु उण्टुमाडिदाग्यू 
 आत्मस्वरूपदल्लि भेदविल्लदन्तॆ माडिरुव वनल्लवे? अद्वितीय कीर्तिसमुद्रनाद दिव्यतेजोमूर्तिये! नम्म सखियरु नम्मन्नु आटक्कॆ करॆदुदरिन्द बन्दुबिट्टॆवु. (नीनु हीगॆ हठात्तागि बरुत्तीयॆन्दु तिळियलिल्ल. नीनु हीगॆ नम्मन्नॆल्ला वशमाडि कॊण्डु तडॆदरॆ ऊरिनवरु एनु हेळलाररु ? नीने नोडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+No specific introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki and her friends thought “only if we remain in his presence, he will discuss secrets with us” and set out to leave, and he blocked their way; seeing him they said – if you who are sarvagya (omniscient) forcefully stop us as said in “don’t you who know everything, know this?”, what would those who are unfavourable say?.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. He approached them and tried to trouble them; they thought “only if we remain here, we have to go through these”. One by one, they started to leave; he thought “is this what you are planning” and blocked their way. Since it is a garden, there is only a small pathway. When nanjIyar was mercifully explaining this pAsuram, AppAn \[thiruvazhundhUr araiyar\] asked “What will he do if they just cross over him?”, he mercifully said “Who is going to benefit out of it? \[emperumAn only\] He blocked the way thinking either one of two will happen \[i.e., if they remained,  his desire will be fulfilled, and if they crossed, the objective of his efforts to unite will fructify, because they will come in contact with him while crossing\]”.
+
+You are standing in our way; when others see what you do, they will think that you are related to us and doing such things out of such relationship; is there any limit to your playful acts towards everyone? You are such that, you will bring in transformation for everything else other than you and will remain unchanged; similarly you have charged us emotionally and you remain unchanged!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAvarum yAvaiyum – all chEthanas (sentient beings) and achEthanas (insentient entities)  
+piNakki – mixing (at the time of deluge not to have name and form)  
+pizhaiyAmal – without causing (any effect to karmas (deeds) of those chEthanas)  
+bEdhiththum – while causing differences in the form of dhEva (celestials), manushya (humans), thiryak (animals), sthAvara (plants)  
+bhEdhiyAdhadhu – not to have the true nature impacted (due to the defects in those forms)  
+Or – unparallel  
+kaNakku il – unlimited  
+kIrththi veLLam – having ocean of glories  
+kadhir – in the form of rays (radiance)  
+gyAnam – gyAnam (knowledge) in the form of sankalpa (will)  
+mUrththiyinAy – oh you who are having as form!  
+em – belonging to the same category \[as we\] and having equal sorrow \[as we\]  
+thOzhimAr – friends  
+emmai iNakki – convincing us  
+viLaiyAda – “to play  
+pOdhumin – go”  
+enna – as they told us, considering such playing as the reason  
+pOndhOmai – us who came here (without knowing that you are here, just to play)  
+uNakki – make us wither, being unable to even eat  
+nI – you  
+vaLaiththAl – block us
+
+(seeing this)  
+ugavAdhavar – those people who don’t like this  
+en – what  
+sollAr – will they say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You (emperumAn) mixed with all chEthanas and achEthanas causing differences in the form of dhEva (celestials), manushya (humans), thiryak (animals), sthAvara (plants) without causing any effect in their karmas, not to have the true nature impacted; oh you who are having gyAnam (knowledge) in the form of radiant sankalpa (will) as form which is having unlimited ocean of glories! As our friends belonging to the same category \[as we\] and having equal sorrow \[as we\] convinced us saying “go and play”, considering such playing as the reason, we came here; if you make us wither, being unable to even eat, and block us, what will those people who don’t like  this, say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAvaiyum yAvarum piNakki* – Mixing with those \[insentient\] entities which have no consciousness to recognise their togetherness with him and with those \[sentient\] entities which consciously do not recognise their togetherness with him, and remaining indistinguishable from them as said in subhAla upanishath 2 “*thama: parE dhEva EkI bhavathi*” (the primordial matter mixes with paramAthmA).
+- *pizhaiyAmal bEdhiththum* – Separating them without missing anything. Protecting them by keeping them in his stomach \[during intermediary deluge\] and then letting them free, and letting them free after a \[total\] deluge. Just as those who migrated from a place during disturbed times, would return to their original residence once peace returns, and would continue with their routines. Separating the AthmAs and karmas from him, such that one person’s karma does not get consumed by some one else.
+- *bEdhiyAdhadhu Or kaNakkil kIrththi veLLak kadhir gyAna mUrththiyinAy* – Though it is the same brahmam which is the effect and the cause, it remains with EkarUpa (singular form), adhvithIya (without second), unlimited ocean of glories and knowledge in the form of radiance and divine will, without manifesting the differences such as subtle transformation of achith (insentient), ignorance of the chith (sentient), achith’s nature of the object itself transforming into some other form and chith’s nature of having changes in qualities. Oh such empermAn! He is said in thiruvAimozhi 1.5.2 “*ellAp poruLgatkum viththAy mudhalil sidhaiyAmE manam sey gyAnam*” (being the seed for all entities, without losing any of his attributes, in the form of knowledge). With this – it is explained that emperumAn remains EkarUpa – without grief in separation and joy in union.
+- *kaNakkil kIrththi veLLam* – If one sets out to say “he is of such qualities”, he will only become tired in trying to measure it fully.
+- *kadhir gyAna mUrththiyinAy* – Having no shortcoming in knowledge even when entities unite with him or get separated.
+- *kadhir gyAna mUrththiyinAy* – Not losing the shine after completing the task; shine increases as he engages in his tasks.
+- *kadhir gyAna mUrththiyinAy* – Oh one who is an embodiment of knowledge!
+- *iNakki …* – Speaking to convince. They said “that is a place to which krishNa does not come”
+- *emmai* – Us who don’t know that it is dangerous to be united with you.
+- *en thOzhimAr* – What is the point in hating you? Is there any fault in you? All this is due to those who united us with you! It is implied that one will celebrate those who do favours in bhagavath vishayam, when one understands about the distinguished nature of bhagavAn. Both here \[in material realm\] and there \[in spiritual realm\], everything is due to them as said in sthOthra rathnam 2 “… *nithyam yadhIya charaNau SaraNam madhIyam*” (My salutations to SrIman nAthamunigaL whose divine feet are always my refuge in this world and the other world as well).
+- *en thOzhimAr* – Only those belonging to same clan will unite \[us\].
+- *viLaiyAdap pOdhumin ennap pOndhOmai* – We did not know that they are actually helping you. We believed their words and did not look deep into their heart. If we knew that you were here, we would not have thought of coming here; we did not know that you are seeing us through them.
+
+emperumAn asked “Leave that aside; so what? If you had come here on their advice, what have you lost now?”; they said,
+
+- *uNakki nI vaLaiththAl* – uNakkugai means making them wither to be unable to sustain themselves. What else do we need to get now? Neither we are able to leave from here; nor we are able to come close to you and enjoy your face.
+
+They asked – \[Others – people of the town\] What would those who don’t like to see this \[our interaction\] say? emperumAn replied – What shall I say? As I am considered “ISvara” (supreme lord), and you are just “lowly cowherd girls”, what is there to say \[there is no real match for us to be discussed by others\]. They said – You being the sarvESvara and we being cowherd girls is the reason why they will speak about us. \[Another view. Others – those other girls who are attached to emperumAn\] To be spoken at par with ISvara, they are not like nappinnai pirAtti. emperumAn asked “If you consider yourself not having any attachment towards me, what is there to worry about this?”.
+
+- *en sollAr ugavAdhavarE* – Would those who don’t like our interaction know that we do not have attachment towards you? As you delay a little bit here, would they not cite this as the reason saying “they are being together now”? Would they speak knowing about you who are blocking and us who are blocked?
+- *en sollAr ugavAdhavarE* – Your dear girls who have lightning like waist would speak to you harshly. What will those who cannot tolerate your separation say?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ काण्बदॆ ञान"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२६ - ०६</summary>
 
 काण्बदॆञ् ञाऩ्ऱुगॊलॊ विऩैयेऩ्कऩि वाय्मडवीर्,  
@@ -14,7 +13,7 @@ title = "०६ काण्बदॆ ञान"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > द्रक्ष्यामि कदा वा पापिष्ठाहं फलाधरमुग्धाः,  
 > गानध्वनि-[[भ्रमरंबलदक्षिणानिलेन|भ्रमर-बाल-दक्षिणानिलेन]] युक्तानि सर्वत्र ।  
@@ -40,7 +39,7 @@ and cool breezes blow everywhere?”
 तॊण्डॆहण्णिनन्तॆ चॆन्दुटिय गॆळतियरे, हाडिन मधुरकण्ठवुळ्ळ दुम्बिगळॊडनॆ हॊसदागि बीसुव तॆङ्कण गाळियू आगि, ऎल्लॆल्लियू ऎत्तरवाड ताळॆय मरगळु ऎत्तरवागि बॆळॆदु निन्तिरुव सुन्दरवाद कडल्करॆय काडुगळिन्द कूडिद तिरुवल्लवाळ् क्षेत्रदल्लि कुळ्ळब्रह्मचारियाद दिव्यसुन्दरनाद भगवन्तन अरळिरुव तावरॆयन्तिरुव पादगळन्नु पापियाद नानु काणुवुदु अदॆन्दिगो? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मुग्धाः ! द्रक्ष्याम्य् अमित-दुरिता ऽहं तु बिम्बाधरास् सं-
 गीत-ध्वान-[[अमर सहितः|भ्रमर-सहितैः]] सर्वतो मन्द-वातैः ।
@@ -96,20 +95,20 @@ Although the Lord stays in this holy place as Vāmana of bewitching beauty, with
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 तिरुवल्लवालि-तिष्ठतः श्रीमतो वामनस्य भोग्यौ श्रीचरणाव् अहं द्रक्ष्यामि [[कवेत्याह|कदेत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 द्रक्ष्यामि कदा वा पापिष्ठाहम् - प्रजाः किमपि कुर्वन्तु, अहम् प्रथमं [[निवृ- तत्क्षुधा|निवृत्त-क्षुधा]] कदा स्याम् । पापिष्ठाहम् - लोक-विसजातीयम् पापम् अकरवम् । दर्शन-[[दर्शनप्रति- का, बन्धक|प्रतिबन्धकम्]] पापम् कृतवताम् अपि दर्शन-योग्यम् विषयम् द्रष्टुम् योग्यतायां सत्याम् एव दर्शन-विरोधि-पापम् अकरवम् । वर्णि-वामन-सुन्दरोपकारकः खलु । द्रक्ष्यामि कदा वा पापिष्ठाहम् - युष्मासु दर्शयितुम् त्वरयन्तीषु विलम्ब-स्थिति-योग्याहम्, अद्य "द्रक्ष्यामि कदा वे"त्य् येन वदेयम् तादृश-पापम् अकरवम् । फलाधरमुग्धाः - युष्मान् अहम् प्राग् इव कदा वा द्रक्ष्यामि । "प्रियो हि ज्ञानिनो ऽत्यर्थम्" (स॰ ३८ दशके) इति रीत्या किल तास् तिष्ठन्ति । अस्याम् मलिन-देहायाम् विकीर्ण-शिरसि पाण्डुरायाम् अधरोष्ठयोः स्थितायाम्, ताः स्वात्मानम् अलङ्कृत्य न तिष्ठेयुः । तासाम् प्राग्वत्-स्थितानाम् दर्शनम् अप्य् अस्याः प्रार्थनीयम् । गानध्वनि-भ्रमरैः - एतेषाम् ध्वनिष्व् असारांशः सन् त्याज्यो ऽंशो नास्ति, सर्वो विस्तारो गान-रूपो भवति । तथा हि - स्वराभ्यासम् कृत्वा तालेन मेलनम् न कृतम् तेषाम् प्रथम-शब्दम् आरभ्य गानम् एव (रा॰ सुं॰ ४०३) । "मधु-सदृश-भोग्य-गानम्" इति वक्तव्यता गता, स्वरूपतो मधु तद्-उपरि गानम् अपि जातं चेद् अतीव भोग्यम् भवेत् । बाल-दक्षिणानिलेन युक्तानि सर्वत्र - असंकरेण दक्षिणानिलेन । बहुषु स्थलेषु पादम् निधाय नागतः । मातृभूतः ३ प्रथमो ऽनिलः । बाल-दक्षिणानिलेन - मन्द-मारुतेनेत्य् अर्थो वा । उन्नत-शाखेत्य् आदि - शाखाः परितो निबिडास् तिष्ठन्ति स्वयम् अत्य् उन्नत-भूरुहवत्त्वात् दर्शनीयानि वनानि यत्र । सुन्दर-विपिनानि - दर्शनीय-वनानि । अत्र विपिन-शब्देन समुद्र-तीर-वनानि विवक्षितानि । [[वणिवामनसुन्दरोपकारकस्य|वर्णि-वामन-सुन्दरोपकारकस्य]] - स्वस्य स्वम् लब्धुम् स्वयम् अर्थि-भूतस्य, महार्घस्य विग्रहस्य लघुकरणाद् अति-सौन्दर्यवतः, सौलभ्यम् सौन्दर्यम् च तिरुवल्लवालि - आश्रितान् अनुभावयित्वा स्थितस्य निरतिशय-भोग्यौ श्रीचरणौ द्रक्ष्यामि कदा वा । [[विक्सत्तामरस- पादौ|विकसत्-तामरस-पादौ]] - तत्क्षण-विकस्वर-तामरसवन् निरतिशय-भोग्यौ श्रीचरणौ । चरणयोर् अस्य स्वयम् एव किल रुचिम् उत्पादितवान् । "चरणौ चरणाव्" इति प्रलाप-योग्यम् खलु श्रीचरणयोर् भोग्यता भवति ॥ ६ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, श्रीवल्लभ क्षेत्र में विराजमान श्रीपति वामन भगवान् के श्रीचरणों का मैं कब दर्शन करूंगी ? यह अभिलाषा की जा रही है ।
 
@@ -168,5 +167,92 @@ Although the Lord stays in this holy place as Vāmana of bewitching beauty, with
 ता॥ ऎलै सखियरे? गानमाडुव भ्रमरगळिन्दलू, मन मारुत दिन्दलू कूडिद उन्नतवाद वृक्षगळुळ्ळ उद्यानगळिन्द परिवृतवाद श्री संवृद्धिपुरदल्लि वामनब्रह्मचारियाद सुन्दरमूर्तिय पादार विन्दगळन्नु वापिनियाद नानु ऎन्दिगॆ काणुवॆनो ? 
 610 
 पञ्चम शतक
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, parAnguSa nAyaki says “When will I see the very attractive divine feet of SrI vAmana who is mercifully standing in thiruvallavAzh?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAN – in the form of song  
+kural – having rhythmic sound from the throat  
+vaNdinodu – with the beetles  
+pasum thenRalum – fresh southerly breeze  
+Agi – be  
+engum – in all places  
+sEN – tall  
+sinai – having branches  
+Ongu – rising  
+maram – having trees  
+sezhu – attractive  
+kAnal – having seaside gardens  
+thiruvallavAzh – in thiruvallavAzh  
+mAN – celibacy (which highlights his seeking aspect)  
+kuRaL – and having dwarfness  
+kOlam – having attractive form  
+pirAn – great benefactor’s  
+malar – blossomed  
+thAmarai – enjoyable like lotus  
+pAdhangaL – divine feet  
+kani – ripened like a fruit  
+vAy – having bright face with beautiful lips  
+madavIr – Oh friends who are obedient towards me!  
+vinaiyEn – having sin (to not interact with emperumAn as much as I desired)  
+kANbadhu – seeing him  
+engyAnRu kolO – when will the day be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvallavAzh is having attractive seaside gardens which are having rising trees with tall branches and is having the rhythmic sound of beetles in the form of song and fresh southerly breeze filled everywhere. Oh friends who are obedient towards me and are having bright face with beautiful lips which are ripened like a fruit! When will the day, I who am having sin, will see the enjoyable lotus like divine feet of the great benefactor  who is practising celibacy, having dwarflike and attractive form?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANbadhu engyAnRu kolO vinaiyEn* – Let my faculties be, when will my hunger be gone.
+- *vinaiyEn* – I have committed a sin which is distinct from everyone else’s in the world. emperumAn who is seen by even those who have committed the sin for not seeing him, is not seen by me who is having the qualification – I have committed such \[overwhelming\] sin. He is “*mAN kuRaL kOlap pirAn*” (celibate, dwarflike beautiful lord) \[that is, even being an asura, mahAbali saw him and even being a devotee I am not seeing him\].
+- *kANbadhu engyAnRu kolO vinaiyEn* – Previously you were all in a hurry to show him to me, but today I am sinned to say “when will I see him”.
+- *kanivAy madavIr* – When will I see you like before \[that is, with reddish lips\]? Her friends are  as said in SrI bhagavath gIthA 7.17 “*priyOhi gyAninOthyartham*” (gyAni is most dear to me), to her. When she is as described in nAchchiyAr thirumozhi 1.8 “*mAsudai udambodu thalai ulaRi vAyppuRam veLuththu*” (having dust covered body, with dry hair and pale mouth/lips), they would not decorate themselves well. She is praying to have them appear \[hale and healthy\] as previously \[when she was with emperumAn\].
+- *pAN kural vaNdinodu* – Their sound is never discarded due to being out of tune, and everywhere we hear their singing. That is, they are born with this melodious tune instead of learning to speak first and adding music later. Instead of saying “sweet song like honey”, if the song itself is an embodiment of honey, that will be very sweet. pAN kural – the voice is in the form of music.
+- *pasum thenRalum Agi engum* – Unpolluted breeze. Instead of touching many \[unwanted\] regions, arriving directly here.
+- *pasum thenRal* – Also explained as fresh \[young\] breeze.
+- *sEN sinai* … – Having the gardens looking beautiful due to the branches of the trees having grown sideways and trees themselves standing tall.
+- *sezhum kAnal* – Attractive garden. kAnal means seaside garden or seaside land.  sEn –  being tall; sinai – branch. Growth for the branches in sideways and for the tree, upwards.
+- *mAN kuRaL kOlap pirAn* – When will I see the most enjoyable divine feet of the emperumAn who is standing in thiruvallavAzh? He is standing there as vAmana who begged to get his own belongings, making his greatly valuable form appear in a dwarf form, and letting his devotees enjoy his saulabhyam (simplicity) and beauty.
+- *malarth thAmaraip pAdhangaL* – The divine feet which are most enjoyable like freshly blossomed lotus flowers. He himself created the taste for AzhwAr at first, and at his divine feet. The enjoyability of his divine feet is such that it will make one recite “adigaL, adigaL” constantly.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ इरुत्तुं वियन्दॆन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२९ - ०१</summary>
 
 इरुत्तुं वियन्दॆन्नै त्तन्पॊन्नडिक्कीळॆन्रु  
@@ -14,7 +13,7 @@ title = "०१ इरुत्तुं वियन्दॆन्नै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्थापयेद् विस्मितो मां स्वस्वर्णचरणयोर् अध इति, [[अथित्वाऽ- ने कबहुदिवसेष्वाक्रोशतो|अर्थित्वा ऽनेक-बहु-दिवसेष्व् आक्रोशतो]] मम ।  
 स्नेहवान् वामनः स्वयं प्रविश्य मम, मनोरथं लब्धुं वैलक्षण्येनातिष्ठद् वीक्षमाणः ॥ १ ॥
@@ -34,7 +33,7 @@ He is happy to be with me.
 वन्तॆ दर्शन नीडुत्तिद्दानॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आश्चर्यान् मां स्व-शुभ-पदयोर् मूलतः स्थापयेद् इ-
 त्य् अभ्यर्थ्यैकाकृति बहु-दिनान्य् एवम् आक्रन्दतो मे ।
@@ -89,13 +88,13 @@ Right inside me, looking at me, all the time.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 अस्मिन् दशके स्वस्य संजातं लाभं संग्रहेणाह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 मां स्वस्वर्णचरणयोर् अधः - विस्मितः - स्थापयेत् - इति - स्ववैलक्षण्यम् अजानन्तं शब्दादि-विषयेष्व् अन्य-परं माम्, श्लाघ्ययोः स्वचरणयोर् अधः,
 > "स महात्मा सुदुर्लभः" (गी॰ ७.१९)
@@ -108,7 +107,7 @@ Right inside me, looking at me, all the time.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस दशक में आल्वार को जो लाभ मिला उसे वे संक्षेप में प्रथम गाथा से वर्णन कर रहे हैं ।
 
@@ -168,5 +167,93 @@ Right inside me, looking at me, all the time.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār was beseeching the Lord all along, panting and craving for Him, to come and reign in his heart. This was indeed superfluous for the Lord is even more enamoured of the Āḻvār and He has, all the time, been looking forward to getting hold of the Āḻvār and being firmly lodged in his heart. And now, He has got inside the Āḻvār and He keeps looking at him with doting love, like unto a father who keeps looking at his beloved son, just recovered from a dire disease generally known to be fatal. As a matter of fact, the Āḻvār has survived the deep yearning of his, in VIII-5 (Māyakkūttā) to which he could have as well succumbed. Even as the Lord, as Vāmana, sought out Mahābali and snatched away his possessions, the Lord sought the Āḻvār and took over from him, his deep longing, and with a longing of even greater intensity, He took hold of the Āḻvār and got inside him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr mercifully mentions in brief as to how emperumAn came and united with him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “To eliminate all my suffering as I called out as a seeker, he entered my heart as a seeker and resided there as some one who attained a great benefit”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who cannot survive without him)
+
+(seeing my great love)  
+viyandhu – being astonished  
+“than – his  
+pon – perfectly enjoyable  
+adik kIzh – under the divine feet  
+iruththum – will place”  
+enRu – that  
+aruththiththu – seeking  
+enaiththu – for a long time  
+Or pala nAL – everyday  
+azhaiththERku – who called out  
+enakku – for me  
+thAn – he  
+poruththam – love  
+udai – having  
+vAmanan – as vAmana  
+pugundhu – entered (as he voluntarily went to the sacrificial arena of mahAbali)  
+en than – my  
+karuththai – heart (which is seeking)  
+uRa – to remain firmly  
+vIRu – manifesting the distinction (of his love over mine)
+
+(as if attaining an impossible result)  
+kaNdu koNdu – fully seeing me  
+irundhAn – resided
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being astonished at me who was calling out every day for a long time seeking him saying “he will place me at his perfectly enjoyable divine feet”, entered my heart as loving vAmana to remain firmly, manifesting his distinction, and resided there, fully seeing me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennaith than pon adik kIzh – viyandhu – iruththum enRu* – emperumAn would place me who was interested in worldly pleasures without knowing his greatness, at his glorious divine feet, feeling astonished thinking “in this samsAra (material world) which has been given up by me as said in SrI bhagavath gIthA 7.19 ‘*sa mahAthmA sa dhurlabha:’* (Such large-hearted souls are rare to attain), there is someone who is desiring me” and make me inseparable and engage me in service. With this, prApya (goal) and prApaka (means) are explained. The nature of prApyam is explained by “*than pon adik kIzh*” (emperumAn’s enjoyable divine feet); by saying “*iruththum*” (he will place), it is explained that emperumAn himself is the means.
+- *viyandhu iruththum* – Would place me there as a benefit for him.
+- *aruththiththu* – To be a chEthana entity (sentient) one should at least have this \[seeking to reach him\].
+- *enaiththu Or pala nAL* – AzhwAr is stating what he said in thiruvAimozhi 8.5.8 “*nAL nALum*” (everyday).
+- *azhatiththERku* – AzhwAr is stating what he said in thiruvAimozhi 8.5.6 “*ennai ALak kUppittazhaiththakkAl*” (When I call out for you to enslave me). piLLAn explains – AzhwAr is saying “Without knowing his great love, I considered him to be delaying and I am having great desire towards him, and called out for him”. When we think about his love, starting with our seeking, everything seems superfluous; it is said in thiruvAimozhi 9.3.9 “*ezhudhum ennum idhu migai*” (worshipping him and rising are also superfluous).
+- *poruththam udai* – I said in thiruvAimozhi 8.5.8 “*idhuvO poruththam*” (is this matching?) towards the one who has such matching love.
+- *vAmanan* – What have I done seeking from him? He was the one who became a seeker himself to regain his own belonging.
+- *thAn pugundhu* – To get me, he entered my heart as a seeker.
+- *en than karuththai uRa* – He accepted my thoughts as I said in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake).
+- *vIRRirundhAn* – emperumAn manifested the distinction in his physical form after having attained AzhwAr and remained as krutha kruthya (one who completed the task that has to be completed).
+- *kaNdu koNdE* – Just as parents would lovingly keep seeing their child who survived a great disease, emperumAn is seeing AzhwAr as he escaped the suffering he went through in thiruvAimozhi 8.5 “*mAyak kUththA*“.
+</details>
 </details>
 </details>

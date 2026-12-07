@@ -1,10 +1,9 @@
 +++
 title = "+०६ मालुक्कू वैयमळन्द"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (माला-वृत्तम्)
 दुहितुर् अथ निरवधिक-शुचि जननी
@@ -33,7 +32,7 @@ title = "+०६ मालुक्कू वैयमळन्द"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 पूर्वम् अस्या उत्पन्ना दशा परिपक्वा जाता, व्यसनातिशयेन मोहम् अवाप तद्-दृष्ट्वा असहमानायाम् अस्याः सख्याम् अपि मोहं गतायाम्, तस्यां दशायाम् अपीमाम् जीवयितुम् उपायानां मनोरथ-करणाद् धृति प्राप्य स्थिता श्रीमाता अस्या वलयादीनां दर्शन-समकालं शैथिल्यम् अवलोक्य, तत् प्रत्येकम् उक्त्वा आनन्दति । एकैक-नगर-पत्तनादौ दाहोन्मुखे सति, "एकं वेश्म अपतत्, सौधो ऽपतद्" इति वदेयुर् यथा । पूर्व-दशके - अलाभ-दशा जाता, "न लभ्येत" इत्युक्ताव् अपि त्यक्तुम् अशक्ततया स्वस्य मनो-वाक्-कायानां तस्मिन् विषये अतिप्रावण्यम् उक्तम् अत्र - तद्-अलाभ-प्रयुक्त-पारवश्यम् उच्यते । "दीर्घ-व्यामोह-शालिन्नित्य् एवाक्रन्दती" ति स्व-व्यामोहं प्रदर्श्य किल इमाम् एवम् आवृणोत्; महतो [[नेच्येन|नैच्येन]] स्थितिर् न सहनीया । "राघवेण अभये दत्ते सन्नतः" (रा॰ यु॰ १६.१) इति [[अस्या२धस्तलनिपतनस्य|अस्याः अधस्तल-निपतनस्य]] हेतुः किल तस्य व्यामोहः । [^6_0_2]
 
@@ -42,7 +41,7 @@ title = "+०६ मालुक्कू वैयमळन्द"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 विगत पाँचवें दशक में, आल्वार ने तुलैविल्लिमंगल दिव्यदेश के 'अर- विन्दलोचन' एवं 'देवनाथ' भगवान् के प्रति उत्पन्न अनुराग व वियोग दुख को, सखीवाणी से व्यक्त किया, अब इस दशक में उस दशा की चरमसीमा का उल्लेख है । भगद्विरह से उत्पन्न दुख के आधिक्य से शठकोपनायिका को बेहोशी छा गई; यह देख कर, नायिका की सखी भी मूर्च्छित हो गई । इस समय केवल नायिका की माँ, पुत्री को जीवित रखने की अभिलाषा से किसी तरह होश में तथा वह, कुमारी के कंकण, रूप प्रभृति को शिथिल होते देख कर, प्रत्येक का नाम लेकर आक्रोश करने लगती है । जैसे किसी नगर या ग्राम में आग लगते समय दर्शक लोग, 'देखो यह गिरा, वह गिरा' इस प्रकार तत्तद्वस्तु का नाम लेकर आक्रोश करते हैं, वैसी ही स्थिति, यहाँ पर माँ की है । पूर्व दशक में, 'प्रभु नहीं मिलेंगे' यह कहने पर भी, उन के विषय में मन और वचन की आतुरता का वर्णन किया गया; जब कि इस दशक में प्रभु के न मिलने से उत्पत्र पारवश्य का उल्लेख किया जा रहा है । इस प्रकार यह दशक, मातृवाणी से गाया जा रहा है ।
 
@@ -52,5 +51,49 @@ title = "+०६ मालुक्कू वैयमळन्द"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The last decad was put in the mouth of the mates of Parāṅkuśa Nāyakī, while, in the current decad, it is her mother who speaks out the desperate condition of her love-lorn daughter. The manner in which the Nāyakī is dwindling down, losing, one by one, her feminine charms and embellishments, is set out, stanza by stanza. As a matter of fact, in IV-8 ante, these very things which now get dropped off, were despised by the Nāyakī, as not worth possessing, insofar as they had no bearing on Divine Service. As she meditates on the wondrous deeds, performed by the Lord, in each of His various Incarnations and the special traits then exhibited by Him, the Nāyakī goes into raptures and her body thaws down and dwindles.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the sixth decad – AzhwAr having become attached to emperumAn through his three faculties (mind, speech and action), highlights the following aspects of emperumAn who caused such attachment:
+
+1.  His forms in which his attachment towards his devotees are revealed  
+2.  his completeness with the weapons etc which are enjoyed by his devotees 3.  his ways of protection 4.  his great protection in all manners 5.  his protection through revealing of scriptures 6.  his attractive physical beauty 7.  his beautiful ornaments along with his beautiful form 8.  his nature of eliminating the enemies 9.  the great splendour acquired by him after fulfilling his own desire 10. his being the in-dwelling soul of everything, which is with lordship and enjoyability
+
+Meditating upon these aspects, due to the great subservience occurred in him out of great attachment towards such sarvESvaran, AzhwAr considered all his belongings to be totally existing for emperumAn and gave up all attachment towards them. This state of AzhwAr is explained blissfully by those who care for him. This is presented in the following manner – a  foster mother is explaining the state of her daughter who is in deep sorrow due to separation from her lord and who is losing the beauty of her ornaments, \[physical\] beauty and her qualities.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+The state which parAnguSa nAyaki had previously \[in previous decad\] became severe, leading to great distress and she fell unconscious. Her friend looked at her, became distressed and she too fell unconscious. Even at this stage, her mother who is sustaining herself, thinking about the ways to redeem her, sees that her bangles etc breaking and calls them out individually. This is similar to when someone sees a town burning, he would cry “Oh a mansion broke down! Oh a palace broke down!” and so on (Here, she is talking about what her daughter lost by the fire of separation). In the previous decad, how her mind, speech and actions became greatly attached to emperumAn due to not attaining him, was explained; here the total subservience she acquired due to not attaining him, is explained. He captured her in this manner by showing his attachment \[towards her\] as said in “*nedumAl enRE ninRu kUvumAl*” (call out saying “*Oh nedumAl*“, nedumAl – greatly attached, the most supreme); when someone great lowers himself, it cannot be tolerated. As said in SrI rAmAyaNam yudhdha kANdam 19.1 “*rAghavENa abhayE dhaththE sannatha: …*” (When SrI rAma gave refuge, the most intelligent brother of rAvaNa, SrI vibhIshaNa looked at the earth and offered obeisances), his attachment is so great to flatten AzhwAr.
+
+After the distress became too much due to not acquiring the experience which was eagerly awaited, the previous state became severe, the knowledge about relationship with emperumAn became the cause for weakness instead of sustenance, not getting confused in the firm conviction on emperumAn being the means, due to great subservience which is a result of not attaining the goal, AzhwAr is meditating how his self and the belongings which he discarded in thiruvAimozhi 4.8 “*ERALum iRaiyOnum*“, are getting finished naturally.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

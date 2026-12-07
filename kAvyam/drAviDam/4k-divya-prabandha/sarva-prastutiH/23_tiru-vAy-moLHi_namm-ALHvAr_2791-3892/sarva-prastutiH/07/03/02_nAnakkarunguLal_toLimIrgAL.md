@@ -1,7 +1,6 @@
 +++
 title = "०२ नानक्करुङ्गुळल् तोळिमीर्गाळ्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७६ - ०२</summary>
 
 नानक्करुङ्गुळल् तोळिमीर्गाळ्\! अन्नैयर्गाळ्\! अयर्चेरियीर्गाळ्\!  
@@ -14,7 +13,7 @@ title = "०२ नानक्करुङ्गुळल् तोळिमी
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 परिमल-नील-केश-पाशाः सख्यो मातरः पार्श्व-ग्राम-वर्तिन्यः, अहम् इदम् [[एका किमनो|एकाकि मनो]] [[रक्षितु|रक्षितुं]] न शक्नोमि मद्-वशे न इदं नक्तं-दिवं गत्वा । मधु-परिपूर्ण-पुष्पोद्याने शीतल-केदार-परिवृते सुन्दर-तिरुप्पेरं दिव्य-देशे वैलक्षण्येनोपविष्टस्य, व्योमस्वामिनो मणिवर्णस्य कृष्णस्य रक्त-स्निग्धाधरस्य प्रकारस्थम् ॥ २ ॥
 </details>
@@ -39,7 +38,7 @@ of the sapphire-colored lord of the gods in the sky.”
 पराङ्कुशनायकि ताने पतियन्नु तिरुप्पेरैगॆ कळिसिकॊट्टिद्दरू ईग, आ विरहवन्नु ताळ लारदे, तानू अल्लिगॆ होगुवॆनॆन्दु हॊरटिद्दाळॆ. आदरॆ, अवळ सखियरू, मनॆय हिरियरू, अक्कपक्कद ऊरिनवरू अवळन्नु ऒब्बळे होगदन्तॆ तडॆयुत्तिद्दारॆ. अवरिगॆ, ईग तानिरुव परि स्थितियन्नु इवळु विवरिसुत्तिद्दाळॆ. “सुगन्ध परिमळ बीरुव सुन्दर कप्पु कूदलुळ्ळ सखियरे\! तायन्दिरे\! बेरॆ ऊरिनिन्द बन्दिरुववरे\! निम्म मातिनिन्द निन्नन्नु नीम इल्लि कट्टि हाकलारिरि, निम्म कूदल परिमळवू नन्न न्नु तडॆयलारदु”.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! सख्यो ! गन्ध-युक्तासित-कच-निचया [[मातरोन्याश्च|मातरो ऽन्याश् च]] [[पौर्य :|पौर्यः]] !
 नाहं रक्षेयम् एकं मन इदम् अवशं मे ऽद्य नक्तं-दिवञ् च ।
@@ -94,13 +93,13 @@ In Teṉtiruppēreyil with lands fertile and flower gardens full of honey bees.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 मातृणां मुखम् अवलोक्यावदद् इति - पूर्व-गाथायां स्थितम्; 'इयम् एतद्-अवस्थायां निवृत्ति-योग्य-स्वभाव-वती नाभवद्' इति मातरः सख्यः पार्श्व-ग्राम-वर्तिन्यश् चाविशेषेण आगत्य हितम् अभिधातुम् अयुञ्जन्; युष्माकं हित-वचनं यथा न श्रूयेत तथा निरवधिक-परत्व-सौलभ्य-वति सक्ततया गतं मन्-मन उपरोद्धुं न शक्नोमि मम मनः सागर आचक्राम भोः! इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 परिमल-नील-केश-पाशाः सख्यः - अत्र परिमल-शब्देन परिमल-द्रव्य-मृगमदादि-सम्बन्ध-युक्त-[[युक्तांधिक|युक्ताधिक]]-परिमलः उच्यते । तासाम् एकम् अपवादं वदन्तीव वदति, शिरोभूतातिशयित-परिमलेन सह स्थितत्वात् । केशाः स्मारकाः सन्तो बाधका यथा भवेयुस् तथा किलास्याः प्रकारः । युष्माकं सन्निध्यभावे ऽहम् [[अंत्र|अत्र]] न वर्तेय किम् ? । अञ्जन-वर्णस्य सुगन्धस्य पुरुष-केशस्य स्मारको वर्तत एतासां केशः । '[[एक|एकं]] दुःखं सुखं च नौ[^54_1]' इति - अस्याः सुख-दुःखे एव स्वासां यथा सुख-दुःखे भवेतां तथा [[किला|किल]] सखी-जना भवेयुः अस्यां केश-पाशम् अनाहृत्य, परिमल-साक्षात्कार-मात्रेण नाश-योग्यायां स्थितायाम्, आसां केशम् आहत्य परिमल-संस्कारं कृत्वा [[कार्यस्वीकार|कार्य-स्वीकारः]] (रा॰ अ॰ ६.१६) उचितः किम् ? इति चेत्, संश्लेषे ऽनया सह सन्निहिते सन्निहिते तस्मिन् धृत्वापनीतं तथैव (रा॰ उ॰) सर्वस्वं दद्याद् एताभ्य एव तदानीं तेन कृतेन प्रसादातिशयेन तच्-छुष्कम् अप्य् अनन्यथा-भूतं ताः दधानास् तिष्ठेयुः [[किला;|किल;]] तद् अस्याः स्मारकं सद् बाधते । अथवा, एताः परिमल-युक्ताः [[कार्य|कार्यं]] स्वीकर्तुं शक्नुवन्ति । एतद् उक्तं भवति स्वयं स्वासां शैथिल्यं प्रदर्शयामश् चेद् इयम् अतीव शिथिला भवेद् इत्य् अलंकृतास् तिष्ठेयुर् इति । स्वासाम् अक्षमतां च न पश्येयुर् इमाम् उज्जीवयितुम् । अकार-वाच्ये तस्मिञ् जीवति मकार-वाच्ये ऽस्मिंश् च जीवत्य् अनादौ काले व्यतीते ऽप्य् उज्जीवनम् [[अप्राय|अप्राप्य]] मध्ये स्थितम् एव किल, अथ घटक-कृत्यं किलोज्जीवनम्, तथैवेमाम् अनुमान्योज्जीवनं कार्यम् इति । स्वस्व-क्लेशानि न पश्येयुः किल 'शेषिणो ऽतिशय आधेयः' इति
 
@@ -114,7 +113,7 @@ In Teṉtiruppēreyil with lands fertile and flower gardens full of honey bees.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'यह नायिका, इस अवस्था में लौटेगी नहीं' ऐसा विचार कर मातायें, सखियाँ और पास-पड़ोस की स्त्रियाँ मिलकर आयीं और हितोपदेश करने लगीं। इस पर नायिका ने कहा- आप लोगों का हितवचन मैं जिस प्रकार सुन न सकूँ उस प्रकार असीम परत्व और सौलभ्य गुणों के आश्रय सर्वेश्वर में अनुरक्त होकर मेरा मन चला गया है, उसे अब मैं रोक नहीं सकती; मेरे मन को सागर आक्रान्त कर लिया है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -191,5 +190,120 @@ When the Nāyakī was in communion with the Lord, the flowers worn and discarded
 Alternately, it could be that the mates, bent upon rallying the Nāyakī round, should not themselves present a picture of dejection, with dishevelled hair. This is like Lakṣmaṇa having kept himself fit for serving Rāma, although the former’s grief was by-no-means less than that of the latter over the abduction of Sītā.
 
 \(ii\) The worldlings cannot be weaned away from sensual pleasures even as the Nāyakī cannot be weaned away from God-head. The God-bent mind of the Nāyakī has taken a leap ahead of her and got absorbed in Him completely. There is, therefore, no question of her being brought round by any one, not even the concerted action of the mates, mother and neighbours. Instead of the mind being subordinate to her, it is now the other way round. In short, the Nāyakī, enthralled by the Lord at Tiruppēreyil, is beyond recovery, from the point of view of the worldlings to whom she is lost altogether.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki‘s friends et al say “should you be anxious? should you not sustain yourself by holding your heart tight?” and she replies “my heart which became immersed in the divine lips of the emperumAn who is mercifully residing in thenthiruppEreyil, is not under my control”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently,  parAnguSa nAyaki says to her friends, mothers and neighbours “I am unable to control my heart which became attached to emperumAn who has infinite supremacy, simplicity etc”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. In the previous pAsuram, parAnguSa nAyaki spoke to her mother directly; thinking “she cannot be stopped anymore”, the mothers, friends and the neighbours came together and started advicing her. She replies to them “I am unable to hear your advice since my heart is out of my control as it has become attached to emperumAn who has infinite supremacy and simplicity, and hence cannot stop it; you see, my heart is consumed by the ocean \[of love\]”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAnam – fragrant due to application of fragrant materials  
+karu – black  
+kuzhal – hair  
+thOzhimIrgAL – oh friends!  
+annaiyargAL – oh mothers (who control them and me)!  
+ayaR chEriyIrgAL – oh neighbours (who have arrived to enquire about the situation)!  
+nAn – I (who am very attached to emperumAn)  
+thani – independent  (and having more attachment than I)  
+i – this  
+nenjam – heart  
+kAkka mAttEn – unable to stop (from leaving me);  
+en – to me  
+vasam – obedient  
+anRu – not;  
+idhu irAp pagal – night and day  
+pOy – leaving me  
+thEn – beetles  
+moyththa – swarming  
+pUmpozhil – having flower gardens  
+thaN – cool  
+paNai – water bodies  
+sUzh – surrounded  
+then – fortified  
+thiruppEreyil – in thenthiruppEreyil  
+vIRRu – manifesting his greatness  
+irundha – residing  
+vAnam – resident of paramapadham  
+pirAn – supreme  
+maNi – like a radiant gemstone  
+vaNNan – one who is having form  
+kaNNan – krishNa (who is obedient towards his devotees)  
+sem – reddish  
+kani – like a fruit  
+vAyil – beautiful lips  
+thiRaththadhu – became attached
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friends who have black, fragrant hair due to application of fragrant materials! Oh mothers! Oh neighbours! I am unable to stop this independent heart of mine; it is not obedient to me; night and day, it is leaving me and is becoming attached to the reddish fruit like beautiful lips of krishNa who is having a radiant gemstone like form, who is the resident of paramapadham with supremacy, and is now residing, manifesting his greatness, in the fortified thenthiruppEreyil, which is surrounded by cool water bodies and is having flower gardens which are swarmed by beetles.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAnak karum kuzhal thOzhimIrgAL* – nAnam – nice fragrance. She is highlighting it as a blame for them. As they are with the best fragrance, she is unable to bear it like a deer which will die if a hair falls off it \[in separation, she cannot just bear her own decorations, she cannot even bear others’ decorations\]. Would I not stay here itself, if you were not here \[decorating yourself like this\]? Their hair reminds her of emperumAn‘s dark hair. Should the friends not be in the same state like her as said in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy)? While she is not even caring for her hair and will perish if she sees the fragrance, can her friends use fragrances? As he engages with her in union, whatever flowers etc they discard, are given fully by her to her friends only. Since it was his merciful gift, even if those flowers become dry, they will continue to keep them in their hair! That reminds her of him and tortures her. Alternative explanation – they do use fragrances too. That is, they decorate themselves since if they remain morose without decoration, that will cause more anxiety to her. They will work to uplift her mood even at the cost of ignoring their own suffering \[of decorating in such situations\]. While bhagavAn who is indicated by “a” in praNavam and AthmA who is indicated by “ma” in praNavam are both present since time immemorial, the AthmA was not uplifted. Now, the act of uniting them is that which uplifts him; in this manner, they need to convince her to uplift her. They will not bother about their own suffering, they remain “we should bring glory for the lord”; this is similar to iLaiya perumAL (lakshmaNa) who is more anguished than perumAL (SrI rAma) \[during separation from sIthAp pirAtti\], would sustain himself with care for the protection of perumAL. iLaiya perumAL is said to be parama bhOgi \[great enjoyer, great serpent\]. SrI rAmAyaNam kishkindhA kANdam 1.60 “*saumithrE paSya pampAyA:*” (Oh lakshmaNa! See this pampA river banks) – though he could see the enjoyability there, he turned away from the scenery to distract perumAL; \[so perumAL says\] brother! look at this.
+- *nAnak karum kuzhal* – A thamizh scholar said “since nAnam is an adjective for kuzhal, this means hair which appears like nAvi (musk, civet scent)”. This also implies fragrance only.
+- *thOzhimIrgAL* – Those who speak priyam (favourable sweet words) have gone to the group of those \[mothers\] who speak hitham (advice)!
+- *thOzhimIrgAL! annaiyargAL! ayaRchEriyIrgAL! –* The three stages are highlighted here – a) I know some secret and not even share it with the friends b) the friends and I know of it and the mothers don’t know about it and c) friends, mothers and I know but others don’t know; crossing all these stages, things have become so public that, she is calling for everyone. She need not tell anyone; this being the case, she is so anguished that even the enemies will pity her state. SrI rAmAyaNam sundhara kANdam 21.18 “*mAm samAnaya dhu:khithAm*” (unite me who is suffering, with SrI rAma) – sIthAp pirAtti tells rAvaNa to unite her with SrI rAma. As said in SrI rAmAyaNam sundhara kANdam “*thadhAkuru dhayAm mayi*” (show mercy to me), sundhara kANdam 39.10 “*vAchA dharmam avApnuhi*”  (become righteous through your speech), she is speaking the words that should be spoken to thiruvadi (hanuman) et al, to the one who separated her from SrI rAma.
+- *thOzhimIrgAL …* – \[Being my friends\] How you liked what I liked! How you looked out for my priyam and hitham! How you remain indifferent towards me!
+
+The friends ask “What is our fault? As you crossed your limits, we too crossed our limits”, she says
+
+- *nAn iththani nenjam kAkka mAttEn* – Do you have any reason like I do, to cross your limits?
+- *nAn* – Did you lose your heart \[to any one\]? Implies her situation is not the same as theirs.
+- *ith thani nenjam* – Just as I have become distinguished from you, my heart has become distinguished from me.
+- *thani nenjam* – Independent heart which does not obey me. Even the heart of sIthAp pirAtti who is said to be SrI rAmAyaNam sundhara kANdam 39.40 “*thath thasya sadhruSam bhavEth*” (it will be fitting if SrI rAma could come on his own and take me) is not a match for her heart.
+- *kAkka mAttEn* – (I don’t have the ability to protect myself) She can only say as in periya thiruvandhAdhi 1 “*mundhuRRa nenjE iyaRRuvAy emmodu nI kUdi*” (Oh heart which is rushing towards perumAL before me! wait, let us pray together), and cannot stop it. It left me without seeing anyone else as said in SrIvishNu purANam 5.18.22 “*kurava:kim karishyanthi dhagdhAnAm virahAgninA*” (what would the elders do to us. I am burnt by this fire of separation); it is not returning after hearing something from him; from “*mAttEn*“, it appears that she tried to stop the heart, but it went without listening and she gave up. Just as samsAris (materialistic people) won’t withdraw themselves from worldly pleasures derived from Sabdha (sound) etc, AzhwAr will not withdraw himself from bhagavath vishayam.
+
+Can someone say “mAttEn” (I won’t stop)? Should the heart not be submissive to the self in all cases?, she says
+
+- *en vasam anRu idhu* – What shall I do if it ends up separating the child from the mother? Only when SrI bharathAzhwAn listens to kaikEyi’s words and rules the kingdom, she will listen to her mother’s words and withdraw herself. Am I am not your daughter now? My heart too is like me. Instead of being present for my sake, it made me follow it.
+
+When asked “even if the heart is not obedient generally, should you not advice it when it is obedient?” She says
+
+- *irAp pagal pOy* – I am not seeing any moment when I can advice it, in the available time; her attachment is unlike \[that of materialistic people\] where one is sometimes attached to bhagavath vishayam and other times to worldly pursuits. Only if it is here for a moment, we can advice it.
+- *thEn moyththa …* – Did it get captivated in a matter from which it can be withdrawn? Can we withdraw those who are captivated by the enjoyability of the town itself? thEn indicates beetle.
+- *pUm pozhil …* – In thenthiruppEreyil which has blossomed gardens and water bodies.
+- *vIRRirundha* – Manifesting his seated posture of paramapadham, as it is, in here. Is this town like that paramapadham? This place is such that, one person’s clothes will be worn by many \[such inferior abode\]; this abode is the place from where both the paramapadham and samsAram are perfected.
+- *vAnap pirAn* – This implies the faultless supremacy.
+- *thenthiruppEreyil vIRRirundha vAnap pirAn* – The benefactor who manifested the posture of SrIvaikuNtam in this abode.
+- *maNi vaNNan* – The beautiful form which will make us hold him tight, even if he lacks the supremacy.
+- *kaNNan* – One who lets the residents of this samsAram to enjoy the form which is enjoyed by the residents of paramapadham.
+- *vAnap pirAn …* – Is it possible to measure the supremacy, beauty or simplicity?
+- *sem kani vAyin thiRaththaduvE* – Just as one will get caught in the swirl during floods, she got caught in his lips; wouldn’t one return only when the boundary of the desired matter is found? It got captivated in the reddish, fruit like lips; only when it returns to me, can I listen to your advice.
+</details>
 </details>
 </details>

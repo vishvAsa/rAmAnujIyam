@@ -1,7 +1,6 @@
 +++
 title = "०४ पीडुडैनान्मूहनैप्पडैत्तानुक्कू, माडुडैवैयम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०१ - ०४</summary>
 
 पीडुडै नाऩ्मुग ऩैप्पडैत् ताऩुक्कु,  
@@ -14,7 +13,7 @@ title = "०४ पीडुडैनान्मूहनैप्पडैत�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 महत्त्ववच् चतुर्मुखं सृष्टवते, धन-वतीं भूमिम् मित-वते नायकाय । देश-वतां राज्ञां दौत्यं कृतवते पूर्णाय मम, विपुल-जघना त्यक्तवती स्वभावम् ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ to ask for their lands:
 हिरिमॆयुळ्ळ नाल्मुखनन्नु पडॆदवनिगॆ, सम्पत्तन्नुळ्ळ भूमियन्नु अळॆदुकॊण्ड मनमोहकनिगॆ, देशवन्नुळ्ळ राजरिगॆ दौत्यवन्नु नडॆसिद पुरुषोत्तमनिगॆ, नन्न विशालवाद नितम्बगळुळ्ळवळु \(मनसोतद्दु\) बडवादद्दु अवळ सहजगुणवे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 महत्त्व-युक्-पद्मज-सृष्टि-कर्त्रे
 विक्रान्त-लोकाय च नायकाय ।
@@ -99,13 +98,13 @@ And for the landed monarchs ran an errand.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[चतुर्मुखस्रष्ट, त्वप्रयुक्तमहत्वमनवलोकयते|चतुर्मुख-स्रष्टृत्व-प्रयुक्त-महत्त्वम् अनवलोकयते]] [[आश्रितार्थमहागुणवते|आश्रितार्थ-महा-गुण-वते]] इयम् स्वभावं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 महत्त्ववद् इत्यादि -- चतुर्दश-भुवन-सृष्टि-सामर्थ्य-महत्त्ववन्तं चतुर्मुखं सृष्टवते । धनवतीम् इत्यादि - वसुमतीं [[भूमोमित्यर्थः|भूमिम् इत्य् अर्थः]] अथवा, धन-शब्देन धनागमन-प्रयोजकं वैशाल्यम् उच्यते, तथा च -- वैशाल्य-वतीं भूमिम् इत्य् अर्थः । श्री-लोकाक्रमण-रूप-कृत्रिम-चेष्टितेन [[स्वामनन्याह|स्वाम् अनन्यार्हाम्]] कृतवते । देशेत्यादि -- देश-वतां राज्ञां पाण्डवानां दौत्यार्थं गत्वा तेन पूर्णतां प्राप्ताय । भगवद्-अभिप्रायेण तान् -- देश-वतां राज्ञामिति वदति[^54_6_4_2], "निवासाय एकं कुग्रामम् अपि न दास्यामः" इत्य् उक्त्वा राज्यं पालयन्ति दुर्योधनादयः । "अभिषिच्य च लङ्कायाम्" (मूलरा॰ ८५) इत्य् आदिवत् । पूर्णाय -- अमुक-वते इति स्थितस्य तेन व्यापारेण[^54_6_4_4] धृत-कञ्चुको ऽपि विशकली-भवति[^54_6_4_5] तथा स्थितिः । प्रथमं जगद् उत्पाद्य, केचिद् अपहरन्ति चेत् सीमा-[[P55]]सञ्चारं कृत्वा प्रत्यादाय, ताम् आश्रितेभ्यो दातुं नीच-कृत्यं कृत्वैतत्-स्वभावं [[प्रदयस्याः|प्रदर्श्यास्याः]] [[स्वभा- बमपाहरत्|स्वभावम् अपाहरत्]] । मम विपुल-जघना - वैशाल्य-शालि-नितम्ब-प्रदेश-वती । "[[पुभावं|पुंभावं]] मनसा ययुः" (रा॰ आ॰ ३७.१८) सजातीय-बाधकं विग्रह-सौन्दर्यम् । स यथा पुंसां दृष्टि-चित्तापहारी जातः ॥ ४ ॥
 
@@ -116,7 +115,7 @@ And for the landed monarchs ran an errand.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — चतुर्मुख ब्रह्मा को भी उत्पन्न करने की अपनी महिमा का ख्याल न करने वाले, आश्रित संरक्षण रूप महागुणशाली प्रभु से मिलने के लिए यह कुमारी, अपने असाधारण स्वभाव को खो चुकी है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -171,5 +170,77 @@ And for the landed monarchs ran an errand.
 प्रति पीडु उडै-ज्ञानादिगुण वैभववुळ्ळ, नानु कन्य-चतुर्मुख नन्नु, पड्डॆत्तानुक्कु - सृष्टिसिद स्वामिगॆ, माडुव सुमतियाद (समृद्विशिष्टॆयाद धनवतियाद), वैयम्-भूमियन्नु, अळन्न अळॆद, मणात्म - तन्न) पतियाद वरनिगॆ नाड- उतै-राष्ऱ्ऱक्कॆ अधिपतिगळाद, नन्नु राजराद पाण्डवरिगॆ, तूदुशॆ-दूत कृत्य वन्नु माडिद, नुक्कु-(ऐश्वय्यादि) परिपूर्णनाद स्वामिगॆ, ऎ-नन्न, पाडु उडै अल् कुल्-विशालवाद नितम्मवुळ्ळ ई मगळु, इद्ददु सोतु इरुवुदु, प (तन्न) असाधारणस्वभाववे. (तन्न शीलवन्ने अवनिगोस्कर त्यजिसिदाळॆन्दु भाववु .)
 
 ता॥ ज्ञानादि वैभववुळ्ळ चतुर्मुखनन्नु सृष्टि माडिदव नागियू, त्रिविक्रमावतारदल्लि भूमियन्नु अळॆदवनागियू, पाणव दूतनागियू, इरुव स्वामिगॆ नन्न (विशाल नितम्बवुळ्ळ) ईकुमारियु तन्न शीलवन्ने सोतु इदाळॆ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her qualities for the quality of emperumAn who in spite of being the creator of brahmA, fulfilled the desires of his devotees, disregarding his own supremacy”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pIdu – having the greatness with respect to knowledge etc which match his ability to create  
+udai – having  
+nAnmuganai – chathurmuka brahmA  
+padaiththAnukku – being the creator  
+mAdudai – opulent  
+vaiyam – earth  
+aLandha – by the act of measuring  
+maNALaRku – the enjoyer who makes her exist exclusively for him  
+nAdu – for the kingdom  
+udai – leader  
+mannarkku – for pANdavas, the kings  
+thUdhu – being the messenger  
+sey – performed  
+nambikku – for the one who became fully complete  
+en pAdudai algul – my daughter who has an expansive waist  
+izhandhadhu – lost  
+paNbu – her distinguished quality.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the creator of chathurmuka brahmA who is having the greatness with respect to knowledge etc which match his ability to create; he is the enjoyer who makes her \[parAnguSa nAyagi\] exist exclusively for him by his act of measuring the opulent earth; he went as the messenger on behalf of pANdavas, the kings who are the leaders of the kingdom and hence became fully complete. My daughter who has an expansive waist lost her distinguished quality for such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pIdudai* … – The creator of chathurmuka brahmA who has the ability to create the 14 layered universe. pIdu – greatness.
+- *mAdu* … – mAdu – wealth. Opulent earth; mAdu also means spacious implying expansive earth. For the one who captured her through his mischievous act of mercifully measuring the world and made her exist exclusively for himself.
+- *nAdu* … – The one who went as the messenger for pANdavas who owned the kingdom and hence became complete. Here AzhwAr is highlighting pANdavas as “*nAdudai mannarkku*” based on bhagavAn’s opinion, while dhuryOdhana et al were ruling the kingdom saying “we will not even give a small town for pANdavas”. sankshEpa rAmAyaNam 85 “*abhishiSyacha lankAyAm*” (SrI rAma crowned vibhIshaNa as the king of lankA and felt satisfied).
+- *nambikku* – By the act which is highlighted in periya thirumozhi 2.2.3 “*innAr thUdhan ena ninRAn*” (He stood as a certain person’s messenger), he stood with pride. He captured her qualities by manifesting his qualities such as creating the universe to start with, redeeming it by measuring it when some one claims ownership and making it exist for his devotees by performing menial acts.
+- *en pAdudai algul* – One who is having spacious waist/thigh region. pAdu – space. The physical beauty which will even melt women as seen in mahAbhAratham “*pumbhAvam manasA yuyu:*” (The women who saw the waist region of dhraupadhi acquired masculinity). Just as emperumAn being explained as in SrI rAmAyaNam ayOdhyA kANdam 3.29 “*pumsAm dhrushti chiththApahAriNam*” (SrI rAma’s beauty will even attract the eyes and mind of men).
+</details>
 </details>
 </details>

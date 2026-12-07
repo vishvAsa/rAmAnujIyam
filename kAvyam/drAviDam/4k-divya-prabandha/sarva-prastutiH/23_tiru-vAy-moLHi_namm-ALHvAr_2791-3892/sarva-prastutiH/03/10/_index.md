@@ -1,10 +1,9 @@
 +++
 title = "+१० शन्मम् पलपलशॆय्दु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (प्रभद्रकम्) इतर-कवि-?? नर-नुतिर् ममात्मनो
 हतिर् इह नो हि जन्म-सुषमा-रतो हरेः ! ।
@@ -58,5 +57,48 @@ title = "+१० शन्मम् पलपलशॆय्दु"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The Lord is most eminently suited for laudation by virtue of His innumerable auspicious traits, wondrous deeds and vast possessions. And yet, the worldlings would not listen to the Āḻvār’s advice, as in the preceding decad, to praise Him exclusively and desist from praising others. The Āḻvār, however, felt happy that he could at least get back from them unscathed without following in their footsteps. That spirit of complacence tuns through this decad also with an extra gusto. The Āḻvār gives expression to the various benefits accrued to him through his total absorption in the Lord, namely, full and complete freedom from (1) want, (2) obstruction in the enjoyment of the Lord, (3) trouble, (4) sorrow, (5) affliction. (6) hindrance, (7) fatigue etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+sanmam palapala – In previous decad, AzhwAr relished thinking about the result of being not involved in praising anyone other than emperumAn; subsequently AzhwAr relishes thinking about the result of being able to praise emperumAn.
+
+**Highlights from nanjIyar‘s introduction**
+
+In tenth decad, AzhwAr becomes delighted thinking about having the faculty which is fully engaged in bhagavAn and thus being grateful saying “Is there anything else I need other than spending my time meditating upon emperumAn’s divine incarnations, divine qualities and many divine activities for the purpose of protecting the world, unlike the samsAris (mundane people) who are to be rejected?”,
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In tenth decad – AzhwAr previously explaining the defects of praising others and greatness of praising bhagavAn, being greatly delighted thinking “we are fortunate to enjoy such matters about bhagavAn in all manner” and highlights the following aspects:
+
+1.  elimination of enemies which is the result of such enjoyable sarvESvaran‘s incarnations 2.  emperumAn‘s lying in the milk ocean which is the root of such incarnations 3.  his unlimited, amazing all types of enjoyable nature 4.  his elimination of all hurdles for the ones who enjoy him 5.  his fulfilling of desires for those who desire anything 6.  his immortal divine activities even in his incarnations 7.  his togetherness with the leelA vibhUthi (material realm) as part of the accomplishments in his incarnations 8.  his being the divine lord of SrI mahAlakshmi even in such incarnations, which reveals his supremacy 9.  his protection in all manner and 10. his being the antharyAmi (in-dwelling soul) of everyone/everything
+
+Meditating upon these aspects, AzhwAr says “for me who enjoyed such sarvESvaran in all manner, I have no grief whatsoever” and being greatly pleased, concludes by explaining the essence of this decad which is “true nature of AthmA is to have exclusive engagement in bhagavAn”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr tried to rescue those who praise others and engage them in bhagavath vishayam (matters relating to bhagavAn) and as they refused to be rescued, he said “Unlike becoming like them, I first became disqualified to praise others”; in this decad, he says “not only I became disqualified to praise others, I have also become qualified to praise bhagavAn”; in thiruvAimozhi 3.8 “*mudiyAnE*“, AzhwAr prayed to experience bhagavAn and since it did not fructify, he along with his sensory organs cried out with great grief; meditating upon his longing towards bhagavAn which is similar to the pathetic state of samsAris longing towards worldly pleasures, AzhwAr thinks that his loss in “*mudiyAnE*” (of not being able to enjoy emperumAn) is in itself a great gain \[in comparison running behind worldly pleasures\]; further AzhwAr says – I enjoyed a) emperumAn’s incarnations for his devotees, amidst the samsAris with a form similar to theirs, like being bound by karma, b) his divine activities which are part of his incarnations, c) his divine beauty, d) his togetherness with the divine ornaments, e) his togetherness with the divine weapons, f) his agatithagatanA sAmarthyam (ability to accomplish impossible tasks); hence I have no worries.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

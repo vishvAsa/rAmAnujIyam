@@ -1,7 +1,6 @@
 +++
 title = "०७ कोवागिय मावलियै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५६ - ०७</summary>
 
 कोवागिय मावलियै निलङ्कॊण्डाय्  
@@ -14,7 +13,7 @@ title = "०७ कोवागिय मावलियै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नायकी-भूतान् महाबलेर् भूमिं गृहीतवन्,  
 देवासुरं संहृतवल्-लक्ष्मी-वल्लभ |  
@@ -35,7 +34,7 @@ come to me, give me your grace and say, “This is my devotee!”
 नन्नल्लि कृपॆमाडु. इन्द्रनन्नु बदिगॊत्ति ताने मूरु लोकगळिगू ऒडॆयनॆन्दु बीगुत्तिद्द महाबलियिन्द भूमिऎल्लवन्नू वञ्चिसि, (वामननादवनु त्रिविक्रमनागि बॆळॆदु) वशपडिसिकॊण्डने\! देवतॆगळिगू असुररिगू इद्द वैरवन्नु (समुद्रमथन कालदल्लि) परिहरिसिदवने\! लक्ष्मी देवियल्लि विशेषवाद प्रीतिउळ्ळवने\! तिरुनावाय् क्षेत्रदल्लि वास माडुत्तिरुव ऎल्ला कल्याणगुणगळिन्द परिपूर्णनाद नन्ननारायणने\! आहा\! इवनु नन्नदासनु ऎन्दु नन्नन्नु प्रीतियिन्द नोडि, कृपॆमाडु.” आऴ्वाररु त्रिविक्रमावतारवन्नु नॆनॆदु स्वामियन्नु बेडुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 महा-बलेर् ईशत आत्त-भूमे !
 श्री-वल्लभास्तामर-दैत्य-वैर ! ।
@@ -83,20 +82,20 @@ And on me bestow your grace spontaneous.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 आश्रितार्थं तिरुनावाय्य् आगत्य नित्य-वासं कुर्वता भवता, अनन्यगतिर् इति मम विषये कृपा कर्तव्येत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 नायकी-भूतान् महाबलेः भूमिं गृहीतवन् – सर्वेश्वर इन्द्रं त्रैलोक्याधिपतिम् अकरोत्, तं दूरीकृत्य तत्पदं स्वयम् आरोप्य "अहम् एव राजे" ति स्थितः । त्वया दत्तं न स्वीकृतवान्, तस्य सर्वस्य स्वयम् एव नियामक इति अभिमानं कृत्वा स्थितः । "कैवल्ये ऽपि" (छां॰ ८.१५.१) अस्वीये स्वीयत्वम् आरोप्य स्थातुं योग्यस्य तस्य हस्ते ऽयं विषयस् तिष्ठेच् चेल् लोको न स्थिरो भवेद् इति विचार्य, इन्द्रस्य स्वीयां विभूतिं तस्मादाच्छिद्य स्वीकृतवान् । देवासुरं [[संहतवन्|संहृतवन्]] - देवासुर-संग्रामे कदाचित् ते नश्येयुः कदाचिद् एते नश्येयुर् एवं सर्वदा स्थितौ, एकं शिरो विनाश्य देव-जातेर् आवास-स्थलं कृत्वा दत्तवान् । लक्ष्मी-वल्लभ ! - आश्रित-रक्षणस्य तत्-प्रतिकूल-निरसनस्य च निदानं श्रियः पतित्वम् । नावायि नित्यं वसन् — एवं रक्षण-करण-समये ऽतिसन्निहिततया मुख-दर्शनं यथा स्यात् तथा तिरुनावायि नित्य-वासं कुर्वन् । मम नारायण ! पूर्ण ! - आश्रित-वर्गस्य रक्षणे तात्पर्येण सर्वान्तर्यामि-भूत ! । नारायण पूर्ण ! - तन्निदानतया आश्रित-वात्सल्यवान् भूत्वा, [[आश्रितर्द्या|आश्रितार्था]] अभूमेत्य् अनेन परिपूर्णो भूत्वा विद्यमान ! । हा हेत्य् आदि - "कृपा-मात्र-मनोवृत्तिः" (जितन्तेस्तोत्रे १.५) इत्य् उक्त-प्रकारेण हन्तायम् अनन्य-गतिः, अस्यान्यः शरणं नास्तीति, मद्विषये कृपा कर्तव्या । दासो ऽयम् — तेन कृपां कर्तुम् अनेन कृपां स्वीकर्तुं च सम्बन्ध उच्यते इति वा ॥ ७ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आश्रितजनों के निमित्त तिरुनावाय् क्षेत्र में आकर नित्य - निवास करने वाले आप 'यह उपाय शून्य है' ऐसा मानकर मुझ पर कृपा करें, यह प्रार्थना, प्रस्तुत गाथा से की जा रही है ।
 
@@ -161,5 +160,79 @@ And on me bestow your grace spontaneous.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 ‘Tirumāl’ denotes the Lord in conjunction with Śrī Mahā Lakṣmī, highly conducive to the protection of the devout, routing their enemies and other impediments in the way of their attainment of God. It is against this favourable background that the Āḻvār beseeches the Lord’s grace. The Lord had installed Indra, as the Sovereign Lord of all the three worlds but Mahā Bali seized them from Indra by force and proclaimed himself the master. Lord Mahā Viṣṇu set matters right, dexterously, by exploiting Bali’s avowed munificence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, AzhwAr says “Oh nAraNa nambi who is eternally residing in thirunAvAy! You should mercifully shower your mercy upon me considering ‘alas! he has no other refuge’ ”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOvAgiya – one who considered himself as the lord (of three worlds, up to svarga lOka)  
+mAvaliyai – mahAbali  
+nilam koNdAy – became the lord to eliminate any claim of ownership on it by others by requesting and getting the world and making it to exist only for you.
+
+(for the universe which became owned)  
+dhEvAsuram – the enmity caused due to the differentiation of dhEvas (saintly people) and asuras (demoniac people)  
+seRRavanE – one who eliminates and makes everyone be surrendered unto you  
+nAvAy uRaiginRa – one who is eternally residing in thirunAvAy  
+en – my  
+nAraNa nambI – one who is having completeness due to having all qualities and wealth  
+thirumAlE – Oh one who is having the distinguished cause of being Sriya:pathi (lord of SrI mahAlakshmi) which is the reason for your completeness in being the lord, protector and apt goal!
+
+(due to the togetherness with such embodiment of mercy)  
+A A – alas!  
+ivan adiyAn enRu – saying “he is our servitor”  
+aruLAyE – you should shower your mercy seeing the three types of relationship (ananyArha SEshathva, ananya SaraNathva, ananya bhOgyathva) \[with me\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You \[emperumAn\] became the lord \[again\] to eliminate any claim of ownership on it by others by requesting and getting the world from mahAbali who considered himself as the lord. You  eliminated the enmity caused due to the differentiation of dhEvas (saintly people) and asuras (demoniac people) and made everyone be surrendered unto you. You are eternally residing in thirunAvAy. You are having completeness due to having all qualities and wealth. Oh one who is having the distinguished cause of being Sriya:pathi (lord of SrI mahAlakshmi) which is the reason for your completeness in being the lord, protector and apt goal! Alas! You should shower your mercy seeing the three types of relationship saying “he is our servitor”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOvAgiya mAvaliyai nilam koNdAy* – sarvESvaran made indhra the leader of the three worlds (up to svarga lOka); mahAbali pushed indhra away, grabbed the throne and proclaimed himself to be the leader. He was thinking “you \[emperumAn\] need not give me; I am the controller myself” and remained prideful; emperumAn mercifully saw and thought “when he does not have anything on his own, he is claiming ownership like this; if we let him really be the leader, the world will not survive” and redeemed indhra’s belongings from mahAbali.
+- *dhEvAsuram seRRavanE* – When he saw that dhEvas and asuras were harming each other, emperumAn destroyed asuras and provided comfortable living for the dhEvas.
+- *thirumAlE* – His being Sriya:pathi is the reason for giving protection to his devotees and destroying the enemies of such devotees.
+- *nAvAy uRaiginRa* – One who is eternally residing in thirunAvAy which is in close proximity so that he can visibly protect his devotees.
+- *en nAraNa nambI* – One who remains as the antharyAmi of all to protect the devotees.
+- *nAraNa nambI* – Oh one who is ASritha vathsala (one who has motherly love towards devotees) which is the cause for protecting them, and who is complete due to protecting them all!
+- *A A …* – As said in thaiththirIya bhruguvalli 10.5 “*krupAmAthra manOvruththi:*” (with the divine heart filled with grace), you should mercifully shower your mercy upon me thinking “Alas! He has no other refuge; he has no one to surrender unto”.
+- *adiyAn* – AzhwAr is highlighting the relationship \[of self being a servitor of bhagavAn\] which makes him \[bhagavAn\] shower his mercy and makes AzhwAr \[AthmA\] accepting such mercy.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ मुडियाददॆन्नॆनक्केलिनि मुऱुवेमिलहुमुण्डान्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६२ - ०७</summary>
 
 मुडियाददॆऩ्ऩॆऩक्केलिऩि मुऴुवेऴुलगुमुण्डाऩ्,उगन्दुवन्  
@@ -34,7 +33,7 @@ and I will not go to cruel hell in all my seven births:
 ननगॆ साध्यविल्लद्दु एनिदॆ? इन्नु नानु बेडुवुदादरू एनिदॆ? एळु लोकगळन्नू पूर्तियागि उण्डवनु आशॆपट्टु बन्दु दासनाद नन्न \(पादसेवकनाद नन्न\) अन्तरङ्गवन्नु प्रवेशिसिद्दानॆ. \(अल्लिन्द\) इन्नु मेलॆ अगलुववनू अल्ल. तुम्बिरुव पापगळन्नू, दुःखसङ्कटगळन्नू ऎल्लवन्नू नम्मवरु हिन्दिन मत्तु मुन्दिन एळेळु जन्मगळन्नू, कॊनॆगाणदन्थ कडुक्रूरवाद नरकदल्लि सेरुवुदन्नु ऎन्दॆन्दिगू तप्पिसिकॊण्डरल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कि|किं]] वा ऽशक्यं मम स्यात् [[समुइमुपगते|स-मुदम् उपगते]] सप्त-लोकान् प्रपूर्णान्
 भुक्त्वा दासस्य चेदं मम हृदयम् इतो विप्रयोग-प्रभीरौ ।
@@ -44,8 +43,10 @@ and I will not go to cruel hell in all my seven births:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारत्नावली |  
-सर्वेषां जगतां च भक्षणकरस्सम्यक् प्रविष्टो मयि श्रीशो नैव हि मां त्यजे त्पुनरसौ ! महान्धवाश्वाखिलाः । तेऽमी सप्त च पूरुषाः कुलभवाः प्रध्वस्तपापास्स्वयं हत्वा नारकदुर्गतिं प्रमुदिताः ! किंवाऽस्त्यसाध्यं मम ? በ
+सर्वेषां जगतां च भक्षण-करः [[सम्यक् प्रति|सम्यक् प्रविष्टो]] मयि  
+श्रीशो नैव हि मां त्यजेत् [[सुन ! मद्यानवाक्कायिला|??]] ।  
+[[तेजना|ते जनाः]] सप्त च [[पूरुषः|पूरुषाः]] कुल-भवाः [[प्रकृपा पां हा|प्रध्वस्त-पापा ??]]  
+[[नरकदुर्गतिं|?? नरक-दुर्गतिं]] प्रमुदिताः! किं वा ऽसाध्यं मम? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -206,17 +207,9 @@ Be freed, and never again shall they enter the cruel abyss, bottomless.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्रति मुनिलकुम-पूर्णवाद एळुलोकगळन्नू, उण्णा 
-भक्षिसिदवनु, उकन्नु - आरॆपट्टु, 
-अडिर्ये उ-नन्न हृदयदल्लि, 
-मेलॆ-कॆळगू मेलू, ऎपि 
-वन्नु सुकुना-बन्दु प्रवेशिसिदनु. इनि इन्नु मेलॆ, अकल्वानुम् अर्ल्ल-बिट्टु होगुववनू अल्ल; कि 
-178 
-द्वितीय शतक, 
+[[प्रति|प्र॥]] मुनिलकुम-पूर्णवाद एळु-लोकगळन्नू, उण्णा-भक्षिसिदवनु, उकन्नु-[[आरेपट्टु|आशॆपट्टु]], अडिर्ये उ-नन्न हृदयदल्लि, मेलॆ-कॆळगू मेलू, ऎपि वन्नु सुकुना-बन्दु प्रवेशिसिदनु. इनि-इन्नु मेलॆ, अकल्वानुम् अर्ल्ल-बिट्टु होगुववनू अल्ल; [[P178]] अप्पुम्-एळु-जन्मगळल्लियू, ऎमर्-नम्मवरु (नम्म वंशदवरु), शॆडियार्-वृक्षगळन्तॆ बॆळॆद (पाप-भरितवाद), नोय् कळ् ऎल्लाम्-सर्व-व्याधिगळन्नू, तुरन्नु-ओडिसि, ऐडिया-[[अन्यविल्लद|अन्तविल्लद]], वॆम् नर कत्तु-[[अतिसन्नापकरवाद|अति-सन्तापकरवाद]] (संसार) नरकदल्लि, ऎन्नम्-यावागलू, शेर्दल्-सेरोणवन्नु, मातिनर्-निवारण माडिकॊण्डरु (दाटिदरु). इनि-इन्नु मेलॆ, ऎनल्-ननगू, मुडियाददु-साध्यवल्लदॆ [[इरु वुदु|इरुवुदु]], ऎ-यावुदादरू उण्टो?
 
-अप्पुम्-एळुजन्मगळल्लियू, ऎमर् - नम्मवरु (नम्म वंशदवरु), शॆडियार्-वृक्षगळन्तॆ बॆळॆद (पापभरितवाद), नोय् कळ् ऎल्लाम्- सर्वव्याधिगळन्नू, तुरन्नु ओडिसि ऐडिया - अन्यविल्लद वॆम् नर कत्तु अतिसन्नापकरवाद (संसार) नरकदल्लि ऎन्नम् - यावागलू, शेर्दल् सेरोणवन्नु मातिनर् निवारणमाडिकॊण्डरु (दाटिदरु). इनि-इन्नु मेलॆ ऎनल्-ननगू, मुडियाददु साध्यवल्लदॆ इरु वुदु, ऎ-यावुदादरू उण्टो ?
-
-तागि सप्तलोकगळन्नू भक्षिसि नन्न हृदयदल्लि बन्दु प्रवेशिसि दवनु इन्नु मेलॆ बिट्टु होगलारनु. नन्न वंशदवरॆल्ला कॆळगू मेलू एळेळु जन्मगळुळ्ळवरू समस्त दुःखरहितरागि संसारसागर वन्नु दाटिदरु. हीगिरुवल्लि ननगू असाध्यवादुदु यावुदादरू
+[[तागि|ता॥]] सप्त-लोकगळन्नू भक्षिसि नन्न हृदयदल्लि बन्दु प्रवेशिसिदवनु इन्नु मेलॆ बिट्टु होगलारनु. नन्न वंशदवरॆल्ला कॆळगू मेलू एळेळु जन्मगळुळ्ळवरू समस्त-दुःख-रहितरागि संसार-सागरवन्नु दाटिदरु. हीगिरुवल्लि ननगू असाध्यवादुदु यावुदादरू [[|??]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -224,5 +217,109 @@ Be freed, and never again shall they enter the cruel abyss, bottomless.
 \(i\) The bottomless (endless) abyss or eternal hell, referred to here, is the ‘Saṃsāra’, the stye of worldly life, in which the worldlings are wallowing, caught up in its interminable labyrinth.
 
 \(ii\) In the preceding song, the Āḻvār declared that there was nothing he could not attain. When asked by some persons whether he had got everything, the Āḻvār affirmed that the Lord’s benevolent grace did ṇot stop with him alone but extended to all those connected with him, the preceding and succeeding generations alike—that being the case, what mote would he need?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – when asked “Are you satisfied with having acquired everything?”, AzhwAr replies “due to the special attention/mercy given by emperumAn to me, even my relatives and their relatives became uplifted from this samsAram (material realm); after this, is there anything left for me to attain?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn‘s help towards me reached up to all those who are related to my clan and uplifted them all”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “emperumAn‘s favouring towards me reached to my relatives and their relatives too”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muzhu Ezh ulagum – all worlds  
+uNdAn – (since he cannot exist without protecting them) one who consumed them \[during praLayam\]  
+ugandhu – (further, since he has the same attachment towards me) having great affection  
+adiyEn – considering my relationship as a servitor to him as the only reason  
+uL – inside  
+vandhu – arrived  
+pugundhAn – entered  
+ini – further
+
+like those worlds,  
+agalvAnum – one who lets them go \[during srushti\]  
+allan – not
+
+due to this,  
+kIzh – previous (ancestors)  
+mEl – subsequent (descendants)  
+ezhu piRappum – seven generations  
+emar – those who are related to me  
+sedi – like a dense bush  
+Ar – abundant  
+nOygaL ellAm – all diseases (such as avidhyA (ignorance), karma (virtues/vices), vAsanA (impressions) etc)  
+thurandhu – driving them away  
+vidiyA – no relief  
+vem – very hot  
+naragaththu – hell named samsAram (material realm – where we live now)  
+enRum – forever  
+sErdhal – reach, be present  
+mARinar – avoided  
+ini – thus, after emperumAn showing his partiality towards my whole clan and those who are related to that clan  
+enakkEl – for me  
+mudiyAdhadhu – impossible  
+en – is it there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who consumed all worlds \[during praLayam\] (as he cannot exist without protecting them), (further, since he has the same attachment towards me) having great affection, arrived at me and entered into me considering my relationship as a servitor to him as the only reason and did not leave me unlike those worlds are let out by him \[during srushti\]; due to this reason, he would drive away the densely available abundant diseases (such as avidhyA (ignorance), karma (virtues/vices), vAsanA (impressions) etc) for those who are related to me in seven generations before me (ancestors) and after me (descendants); such relatives will ever avoid reaching this hot hell named samsAram (material realm) where there is no relief; thus, after emperumAn showed his partiality towards my whole clan and those who are related to that clan, is there anything impossible for me to do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudiyAdhadhu en enakkEl ini* – is there anything impossible for me?
+
+When asked “How are you saying this?”, AzhwAr says
+
+- *muzhu* … – Whatever turmoil universe goes through when caught in the danger of praLayam (annihilation) until it enters his stomach, emperumAn goes through the same until he enters my heart. Even after this, is there anything impossible for me?
+- *adiyEn uL pugundhAn* – he entered me seeing our relationship \[as emperumAn the master – me the servant\]
+- *uL pugundhAn* – mixed like water mixing with water seamlessly; unlike the universe entering him without any real desire, he entered in me with great desire. In the example of bhagavAn and universe – bhagavAn needs to protect the universe and the universe needs to be protected by bhagavAn – so bhagavAn consumes the universe to protect it; but in the case of AzhwAr, bhagavAn has great desire towards AzhwAr and enters into AzhwAr (without Azhwar having same attachment towards bhagavAn).
+- *agalvAnum allan ini* – For the universe, once the praLayam is over \[and srushti begins\], it will be spat out again; but for emperumAn there is no such restriction \[he would be there in AzhwAr‘s heart permanently\] – He will not even contemplate about separation to start with. He is not bound by karma like chEthanas (jIvAthmAs) who separate due to pApa (sins) and be together due to sukrutham (virtues).
+
+When asked “If emperumAn has so much affection towards you, would he only protect you like a palm tree that gives shade only to itself?” AzhwAr replies,
+
+- *sedi Ar …* – sedi – pApam – sins. Sorrows which are abundantly filled with sins. Eliminating densely abundant sins \[here sedi is explained as dense like a bush\]. Diseases/sufferings which arise from attachment to worldly pleasures, considering oneself as unworthy and separation from experiencing bhagavAn. Driving them away with their traces. Was it not explained already in thiruvAimozhi 2.6.4 “*uLLa nOygaL ellAm thurandhu*” (eliminating all diseases)? There, it was explained in the context of AzhwAr; now its explained in the context of his relatives and their relatives.
+
+How did they drive out these diseases?
+
+- *emar* – nothing else; just by being related to me, their diseases are driven away.
+
+What type of relations?
+
+- *kIzh mEl ezhu piRappum* – 21 generations. 7 generations including him – 3 generations before him, himself and 3 generations after him; 7 generations before that and 7 generations after that.
+- *vidiyA vennaragaththu* – In the naraka lOkam of yama, when the (pApa/sinful) karma is exhausted, there is relief. But there is no relief in this material realm. In narakam (hell), the sufferings are obvious, but here the sufferings are not obvious \[we get deceived to think that these actual sufferings are not so bad\].
+- *enRum sErdhal mARinarE* – forever they avoid reaching this material realm. Neither do I need to pray for that, nor does he need to specifically think about that. It is due to special affection (partiality) shown towards me that all those who are related to me also get benefited. So, nothing is impossible for me.
+</details>
 </details>
 </details>

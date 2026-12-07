@@ -1,7 +1,6 @@
 +++
 title = "०८ अहऱ्ऱनीवैत्त मायवल्लैम्बुलन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०६ - ०८</summary>
 
 अगऱ्ऱ नीवैत्त मायवल् लैम्बुलङ्गळाम्  
@@ -16,7 +15,7 @@ title = "०८ अहऱ्ऱनीवैत्त मायवल्लैम
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[दूरीकतु|दूरीकर्तुं]] त्वया निवेशितानि [[मायिप्रबल पंचेन्द्रियाणि|मायी-प्रबल-पञ्चेन्द्रियाणि]] [[स्यु- स्तत्सम्यग्ज्ञातवान्,|स्युस् तत् सम्यग् ज्ञातवान्,]] दूरीकृत्य मम् अपि त्वं दुस्तर-पङ्के पातयसि खलु । [[उज्ज्वल तेजोमणिगृहदीघं श्रीवरमङ्गलनायक !|उज्ज्वल-तेजो-मणि-गृह-दीर्घ-श्रीवरमङ्गल-नायक !]] सदा, दुष्प्रवेश-मत्-स्वामिन् पक्षि-मुख-भेदिन् ॥ ८ ॥
 </details>
@@ -39,7 +38,7 @@ O father, no one can tell who you are, ever:
 दूरतळ्ळि नन्नन्नू नीनु अरिदाद कॆसरिनल्लि बीळिसिकण्डवने, बॆळगुव बॆळकिन रत्नमयवाद \(सुन्दर\) महडिमनॆगळ, विशालवाद बीदिगळ तिरुशिरीवरमङ्गै नगरदल्लिनॆलसिरुववने, ऎन्दॆन्दिगू वर्णिसि हेळुवुदक्कॆ असाध्यनाद नन्न स्वामिये, पक्षिय बायन्नु सीळिदवने, दूरतळ्ळलु नीनु इट्टिरुव वञ्चकराद, बलवाद, पञ्चेन्द्रियगळागिरुवुवुगळन्नु चॆन्नागि अरितुकॊण्डिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तेजोजाज्वल्यमानोन्नत-मणि-सदने श्री-वरे मङ्गलाख्ये
 स्थाने निर्वाहकान्यैर् बक-वदन-विभेदिन् ! सदा [[वृष्प्रवेश|दुष्प्रवेश]] ! ।
@@ -116,13 +115,13 @@ The Āḻvār pleaded, in the preceding song, that He should not be despised by 
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[तब|तव]] दूरीकरणस्य कः प्रसङ्गः ? अत्रागत्य सन्निहिततया स्थितिश् च त्वदर्थं वेत्य् उक्तः ; दास्य-विरोधि-शब्दादि-प्रचार-स्थले संसारे यदा निहितवांस् तदा मां [[दूरीकृत- वान्न|दूरीकृतवान् न]] [[किमित्याह|किम् इत्य् आह ।]]
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 दूरीकर्तुं त्वया निवेशितानि — सर्वशक्तिना त्वया, त्वयि स्नेह-शून्यान् दूरीकर्तुम्, "मम माया दुरत्यया" (गी॰ ७.१४) इति वदता निवेशितानि । मायि-प्रबल-पञ्चेन्द्रियाणि स्युस् तत्-आश्चर्य-व्यापारात् कर्तुं योग्यानि निनिवृत्त्याशक्यानि पञ्चेन्द्रियाणि । त्वयि स्नेह-शून्यानां दूरीकरण-निदानतया सर्वेश्वरेण त्वया निवेशितानि । कथं त्वं विद्याः? इति चेत्, सम्यग् ज्ञातवान् — अज्ञान-निवृत्त्यानन्दं प्राप्तत्वाद् अहम् समीचीनं ज्ञातवान् । अस्नेहिनां दूरीभवनार्थम् अस्थापयामश् चेत्, तेन तव किं भवेद् इत्य् अवदत् । दूरीकृत्य माम् अपि त्वं [[दुस्तरपं के|दुस्तर-पङ्के]] पातयसि खलु, त्वां विना [[स्थातुमशक्तं|स्थातुम् अशक्तं]] मां च त्वत्-सकाशात् त्वं दूरीकृत्य, अशक्य-पादाकर्षणेषु शब्दादि-विषयेषु पातयिष्यसि । तत्-सकाशे कार्यं [[स्वीकतु|स्वीकर्तुं]] विचारयन्, निर्दयान् इव क्रूरं वदति कुतः? इति चेत्, "अस्माकम् एवापवादे पर्यवस्यति" इति घृणिनः कार्यं कृत्वा समापयेयुर् इत्य् अवलोक्य । अनेन देहेन ममैक-सम्बन्धाभावे ऽपि त्वं साधारणे ऽस्मिन्न् अवस्थापयसि हस्तं त्यक्तुं विचार्य हि ।
 
@@ -131,7 +130,7 @@ The Āḻvār pleaded, in the preceding song, that He should not be despised by 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — दूर करने का प्रसंग ही कहाँ है ? यहाँ आकर मेरा निवास आप के लिये ही तो है - भगवान् के इस कथन पर, श्रीसूरि कहते हैं कि आप की सेवा के विरोधी शब्दादि विषयों के प्रभाव स्थल इस संसार में मुझे रखना, अपने से दूर करना नहीं है क्या ? यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +191,148 @@ The Āḻvār pleaded, in the preceding song, that He should not be despised by 
 
 ता॥ अनाश्रितरन्नु दूरदल्लि त्यजिसुवुदक्कागि नीनु उण्टु माडिरुव मायामयवाद बलिष्ठवाद पञ्चेन्द्रियगळ व्यापार गळन्नु नानु तिळिदु इदेनॆ. हीगॆ तिळिदिरुव नन्नन्नू कूड नीनु दूरदल्लि त्यजिसलु दुस्तरवाद विषयामृुधियल्लि मग्ननागुवन्तॆ माडुत्तीयो ? तेजमयवाद मणिखचित प्रासादगळिन्द कूडिद श्री वरमङ्गलनगरद स्वामिये ! इतररिगॆ आश्रयिसलु अशक्यनाद नन्न तन्दॆये ! बकवक्कदारकने ! (नन्नन्नु नीनु कै बिडबेड ऎन्दु तात्सर). 
 सप्तम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, emperumAn asks “Did I banish you?” and AzhwAr replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agaRRa – to banish (those who are turning away from you)  
+nI vaiththa – those which are created by you  
+mAyam – having amazing nature (of not mixing with each other)  
+val – not defeatable (by anyone)  
+aim pulangaL Am avai – the five senses  
+nangu – (truly) well  
+aRindhanan – understood;  
+ennaiyum – me too (who understand these and am fearful about these)  
+agaRRi – pushing away (from you)  
+nI – you  
+aru – difficult (to recoup and escape)  
+sERRil – mud (of worldly pleasures)  
+vIzhththi kaNdAy – am fearing that you are pushing me into \[that mud\];  
+pagar – shining  
+kadhir – having light  
+maNi – carbuncles  
+mAdam – mansions  
+nIdu – tall  
+sirIvaramangai – for sirIvaramangai dhivyadhESam  
+vANanE – controller
+
+(for those who are not considered by you)  
+enRum – ever  
+pugaRku – to enter  
+ariya – difficult  
+endhAy – being my lord  
+puLLin – bakAsura’s (who was a hurdle for those gOpikAs who are dear to you)  
+vAy – beak  
+piLandhAnE – Oh one who tore!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you;  am fearing that you are pushing me away into the difficult mud; Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light. Oh one who being my lord, tore bakAsura’s beak; and who is difficult to enter. Implies that – AzhwAr is saying “though emperumAn is omnipotent in this manner, he did not help me and is pushing me away”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *agaRRa nI vaiththa* – You who are omnipotent, have placed this as said in SrI bhagavath gIthA 7.14 “*mama mAyA dhurathyayA*” (my creation is difficult to crossover) for those who are not attached to you.
+- *mAya aim pulangaL Am avai* – The five senses which will capture everyone and which will engage all people of the world. You who are the sarvESvara, have placed these to drive away those who are not attached to you.
+
+When asked “How did you know these?”, AzhwAr replies
+
+- *nangu aRindhanan* – Since I received unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“, I have understood this well.
+
+emperumAn asks “If I kept them to banish those who are not devoted me, why does it bother you?”, AzhwAr says,
+
+- *agaRRi ennaiyum nI arum sERRil vIzhththi kaNdAy* – You seem to be intent on separating me from you and pushing me too who cannot sustain myself without you into this worldly pleasure without any option to escape. Why is AzhwAr who is seeking help from emperumAn, blaming emperumAn and highlighting him as a cruel person? AzhwAr thinks – those who are merciful \[i.e., emperumAn\] will help eventually thinking “this is going to cause great harm for my reputation”. While I have no connection \[attachment\] with my body, are you trying to keep me here and pushing me away from you?
+- *pagark kadhir* – pugar and pagar mean radiance/splendour. Oh leader of sirIvaramangai dhivyadhESam which is having tall mansions having great radiance, and precious gems studded in them.
+- *pagaRkadhir* – If said this way, this line will mean – the mansions which rise upto the sun and having radiant gems. pagal – Adhithya – sun.
+- *enRum* … – Oh one who is unreachable for those who are not devoted to you. You banish those who are not devoted to you, and also destroy them!
+- *endhAy* – Do you have to do this to me who am distinguished \[i.e., having distinguished relationship with you\]?
+- *puLLin vAy piLandhAnE* – emperumAn asks “What is stopping you from reaching me?” and AzhwAr says “As you destroyed bakAsuran, you mercifully destroy my connection to this world as well”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. emperumAn asks “Did I banish you?” and AzhwAr replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”
+
+*agaRRa nI vaiththa mAya val aim pulangaL Am avai nangaRindhanan*  
+*agaRRi ennaiyum nI arunjERRil vIzhththi kaNdAy*  
+*pagark kadhir maNi mAda nIdu sirIvaramangai vANanE! enRum*  
+*pugaRkariya endhAy puLLin vAy piLandhAnE!*
+
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you. I am fearing that you are pushing me away into the difficult mud. Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light! Oh one who being my lord, tore bakAsura’s beak and who is difficult to enter! Implies that – AzhwAr is saying “though emperumAn is omnipotent in this manner, he did not help me and is pushing me away”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। उऩ्ऩै विट्टुप् पिरिवदऱ्कुक् कारणमाऩ पुलऩ्गळ् नडैयाडुम् संसारम् उऩक्कुक् कीऴ्प् पडिन्दिरुक्क, अदिले ऎऩ्ऩै वैत्तदु ऎऩ्ऩै अगऱ्ऱुवदऱ्कागवो ऎऩ्गिऱार्।
+
+*अगऱ्ऱ नी वैत्त माय वल् ऐम् पुलऩ्गळ् आम् अवै नऩ्गऱिन्दऩऩ्*  
+*अगऱ्ऱि ऎऩ्ऩैयुम् नी अरुञ्जेऱ्ऱिल् वीऴ्त्ति कण्डाय्*  
+*पगऱ्क्कदिर् मणि माड नीडु सिरीवरमङ्गै वाणऩे! ऎऩ्ऱुम्*  
+*पुगऱ्करिय ऎन्दाय् पुळ्ळिऩ् वाय् पिळन्दाऩे!*
+
+उऩ्ऩिडत्तिल् ईडुबाडु इल्लादवर्गळै अगऱ्ऱुवदऱ्काग नी उण्डाक्कि वैत्तवैयाय्, आच्चर्यत् तऩ्मैयै उडैयदाय्, वॆल्ल अरिदाऩ ऐम्बुलऩ्गळै नऩ्ऱाग अऱिन्देऩ्। नी ऎऩ्ऩैयुम् उऩ्ऩिडत्तिल् इरुन्दु अगऱ्ऱि अरिदाऩ सेऱ्ऱिले तळ्ळिविट्टाय् ऎऩ्ऱु निऩैत्तु अञ्जुगिऩ्ऱेऩ्। विळङ्गुगिऱ ऒळियैयुडैय माणिक्कङ्गळैयुडैय माडङ्गळ् ओङ्गि इरुक्कुम् सिरीवरमङ्गैक्कुत् तलैवऩाय्, ऒरु नाळुम् उळ्ळे पुग मुडियाद ऎऩ् स्वामियाय्, पगासुरऩ् वायैप् पिळन्दवऩे! नी इप्पडि सक्तियुडऩ् इरुन्दुम् ऎऩ् विरोदिगळैप् पोक्कविल्लैये ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 8**  
+आऴ्वाररन्नु ऎंपॆरुमानरु केळुत्तारॆ “नानु निन्नन्नु बहिष्करिसिद्देनॆये?” ऎंदु , अदक्कॆ आऴ्वाररु हेळुत्तारॆ “शब्द मुंताद लौकिक आनंदगळुळ्ळ ई संसारदल्लि नन्नन्नु इट्टिद्दीय. इदु नन्नन्नु बहिष्करिसिदंतल्लवे? “ऎंदु.  
+  
+***अगत्त नी वैत्त माय वल् ऐम्बुलन्‍गळामवै नन्गु अऱिन्दन्दन्  
+अगत्ति ऎन्नैयुम् नी अरुम् शेत्तिल् वीऴ्‍त्तिकण्डाय्,  
+पगल् कदिर् मणिमाड नीडु शिरीवरमङ्गै वाणने , ऎन्‍ऱुम्  
+पुगऱ्कु अरिय ऎन्दाय् पुळ्ळिन् वाय् पिळन्दाने॥***
+
+निन्निंद सृष्टिसल्पट्ट मत्तु आश्चर्‍यकर प्रवृत्तियन्नु हॊंदिरुव सोलिसलु साध्यवागद , ऒंदक्कॊंदु मिलनवागद निन्निंद दूरवागलु प्रयत्निसिदवरन्नु बहिष्करिसुव ई इंद्रियगळन्नु नानु निजवागि बहु चॆन्नागि अर्थैसिकॊंडिद्देनॆ. नन्नन्नु एळलारद कॆसरिनल्लि तळ्ळबेड. ओ! कॆंपुरत्नगळिंद कूडिद मिनुगुव दॊड्ड दॊड्ड बंगलॆगळन्नु हॊंदिरुव श्रीवरमंगल दिव्यदेशदल्लि वासवागिरुव नन्न स्वामिये! बकासुरन कॊक्कन्नु मुरिदु कॊंद प्रवेशिसलु कष्टवागिरुव ऎंपॆरुमानरे! नीवु ऎल्लॆल्लियू इद्दीरि! आदरॆ ननगॆ सहाय माडदे नन्नन्नु दूर तळ्ळुत्तिरुविरि! ऎंदु आऴ्वाररु मॊरॆयिडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “नेनु निन्नु बहिष्करिंचाना?” अनि ऎंबॆरुमान् अडुगुतुन्नारु. दानिकि आळ्वारु “शब्दमु मॊदलैन प्रापंचिक सुखालु अति चुरुकुगा पनिचेसे ई संसारंलो नीवु नन्नु उंचारु; इदि बहिष्करिंचुट कादा?” अनि समाधानमिस्तुन्नारु.
+
+अगऱ्ऱ नी वैत्त माय वल् ऐम्बुलंगळ् आं अवै नन्गऱिंदनन्  
+अगऱ्ऱि ऎन्नैयुं नी अरुंजेऱ्ऱिल्‌ वीळ्ति कंडाय्‌  
+पगर् क्कदिर्‌ मणि माड नीडि शिरीवरमंगै वाणने ऎन्ऱुं  
+पुगऱ्करिय ऎंदाय्‌  पुळ्ळिन् वाय्‌ पिळंदाने ! (8)
+
+नी नुंडि दूरमय्ये वारिनि बहिष्करिंचडानिकि, नीवु सृष्टिंचिन जयिंचलेनि इंद्रियालनु नेनु बागा अर्थं चेसुकुन्नानु. नीवु नन्नु कष्टकरमैन बुरदलोकि नॆट्टिवेस्तुन्नावेमोननि नेनु भयपडुतुन्नानु. ओ! दगदग मॆरिसे माणिक्यमुलतो निर्मिंचबडिन ऎत्तैन भवनमुलुन्न सिरीवरमंगै दिव्य देश नियामकुडा! बकासुरुनि मुक्कुनु चील्चिन ओ ना स्वामी!  “ई विधंगा ऎंबॆरुमान्  सर्वशक्ति संपन्नुडु अयिनप्पटिकी, अतडु नाकु सहाय पडकुंडा नन्नु दूरंगा नॆट्टिवेस्तुन्नाडु” अनि आळ्वारु भाविस्तुन्नारु.
+</details>
 </details>
 </details>

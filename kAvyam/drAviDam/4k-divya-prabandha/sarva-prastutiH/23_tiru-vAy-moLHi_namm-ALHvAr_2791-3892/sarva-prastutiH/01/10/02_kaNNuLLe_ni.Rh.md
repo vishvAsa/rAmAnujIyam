@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्णुळ्ळे निऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९१ - ०२</summary>
 
 कण्णुळ्ळे निऱ्कुम् कादऩ्मैयाल्दॊऴिल्,  
@@ -32,7 +31,7 @@ what do I need more than seeing him?
 नॆलवू, नीरू, बॆङ्कियू, ऒळ्ळॆय गाळियू, आकाशवू, ताने आगि व्यापिसिकॊण्डिरुव सर्वेश्वरनन्ने भक्तियिन्द ऎरगि, पूजिसि, सेवॆमाडिदरॆ, \(अवनु\) कण्णिनल्लिये इरुत्तानॆ. चिन्तनॆयल्लियू बरुत्तानॆ. इन्नु नानु एतक्कागि बेडलि? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पृथ्वी-जलानल-वरानिल-पुष्कराख्य-
 भूताकृतिस् स-विकसन् मम नाथ एषः ।
@@ -42,8 +41,10 @@ what do I need more than seeing him?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्तं प्राप्य भक्तिभरिता यदि सोऽस्ति दृश्यः । सञ्चिन्तयन्ति यदि तं स तदाऽपि वश्य- स्स्याद्भक्तियुक्तमनसां ! किमितोऽस्ति कृत्यम् ?  
-૨૬
+यः पञ्च-भूत-जगद्-आत्मक एव नाथ-  
+[[स्लं|स् तं]] प्राप्य भक्ति-भरिता यदि [[सो७ दृश्य|सो ऽस्ति दृश्यः]] ।  
+[[सम्मनयल्लि|सञ्चिन्तयन्ति]] यदि तं स [[तदा७पि|तदा ऽपि]] वश्य-  
+[[सद्भक्तियुक्तमनसां|स् सद्-भक्ति-युक्त-मनसां]]! [[किमितो७स्ति, कृत्यम् ?|किम् इतो ऽस्ति कृत्यम्?]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -149,7 +150,7 @@ What more does one (for salvation) want?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.10:2. Śrīman Nārāyaṇa is available for the paramabhakti and paragaṇanai**
 
@@ -259,13 +260,9 @@ Once Vēlveṭṭi Nambiyār enquired Nampiḷḷai, ‘when Śrī Rāma surrend
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ मण्णु - भूमियू, नीरु-नीरू, ऎरियु-अग्नि यू, नल्‌नायुवुम् - ऒळ्ळॆ (धारकवाद वायुवू, विण्णु - 
-14 
-106 
-प्रथम शतक, 
-आकाशवू, आय्-आगि, निरियुन - (प्रपञ्चरूपवागि विस्तरिसुव, ऎम् पिरानॆ नम्म स्वामियन्नु, इनि इन्नु मेलॆ, ऎण्णु नम् यावुदन्नु प्रार्थिसोण ? कादयाल्-भक्तियॊडनॆ, तॊटल्- नमस्कारादिगळं माडिदरॆ, (अवनु) कण्णुळ्ळ निम्-कण्णिगॆ गोच रनागिये निल्लुवनु, ऎण्णिलु-ध्यानमाडिदरू, वरुम्-स्वाधि ननागि समीपक्कॆ बरुवनु.
+प्र॥ मण्णु - भूमियू, नीरु-नीरू, ऎरियु-अग्नियू, नल्‌नायुवुम् - ऒळ्ळॆ [[(धारकवाद|(धारकवाद)]] वायुवू, विण्णु - [[P106]] आकाशवू, आय्-आगि, निरियुन - (प्रपञ्चरूपवागि विस्तरिसुव, ऎम् पिरानॆ नम्म स्वामियन्नु, इनि इन्नु मेलॆ, ऎण्णु नम् यावुदन्नु प्रार्थिसोण? कादयाल्-भक्तियॊडनॆ, तॊटल्- नमस्कारादिगळं माडिदरॆ, (अवनु) कण्णुळ्ळ निम्-कण्णिगॆ गोचरनागिये निल्लुवनु, ऎण्णिलु-ध्यानमाडिदरू, वरुम्-[[स्वाधि ननागि|स्वाधीननागि]] समीपक्कॆ बरुवनु.
 
-ता॥ पञ्चभूतात्मकनागियू सकलजगदात्मकनागियू व्यापिसि रुव नम्म स्वामियन्नु नावु प्रार्थिसबेकादुदेनु इदॆ ? भक्तियॊ डनॆ नावु नमस्करिसि सेविसिदरॆ अवनु कण्णिगॆ दृश्यनागुवनु; ध्यान माडिदरू वश्यनागुवनु. (इदक्किन्त नमगॆ इन्नेनु बेकागिदॆ ?)
+ता॥ पञ्चभूतात्मकनागियू सकलजगदात्मकनागियू व्यापिसिरुव नम्म स्वामियन्नु नावु प्रार्थिसबेकादुदेनु इदॆ? भक्तियॊडनॆ नावु नमस्करिसि सेविसिदरॆ अवनु कण्णिगॆ दृश्यनागुवनु; ध्यान माडिदरू वश्यनागुवनु. (इदक्किन्त नमगॆ इन्नेनु बेकागिदॆ?)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -273,5 +270,98 @@ Once Vēlveṭṭi Nambiyār enquired Nampiḷḷai, ‘when Śrī Rāma surrend
 \(i\) It is by no means surprising that the Lord Who is bound by the deep love of the devotees, always keeps Himself in their vicinity. But the Āḻvār now touches upon the Lord’s overwhelming generosity in presenting Himself even to those who utter the number twenty-six, in the course of casual enumeration. The non-sentient body has 24 ingredients, such as Mind, senses, tanmātrās etc; the sentient soul which takes possession of the body and directs it, is the 25th tattva (principle) and the Lord is the 26th tattva, controlling, as He does, both the body and the Soul which constitute, as it were, His bodies. This explains the significance of number 26, denoting the Lord.
 
 \(ii\) The Āḻvār exclaims: “When the Lord can be got at even by casual enumeration, what more do we need for our salvation?” By this, he means that God’s grace is the sole means of salvation and nothing is needed on our part. There are no special conditions supporting His grace which operates unasked and unaided. What is wanted is non-resistance or nonrejection when Grace is offered. When it was pointed out to the great Ācārya, Nampiḷḷai, by one of his disciples, named, Vēlveṭṭippiḷḷai that Śrī Rāma offered Śaraṇāgati to the king of the oceans, facing east and observing other ritualistic formalities, the learned Preceptor elucidated that it was done so by Śrī Rāma as a matter of course, in keeping with his orthodox background and not as something mandatory. As a matter of fact, Śrī Rāma resorted to the said ‘Śaraṇā-gati’ only on the advice of Vibhīṣaṇa who, however, did not have a single dip in the ocean before he sought asylum at the feet of Śrī Rāma. The lesson to be learnt from this contrasting picture is that ‘Śaraṇāgati’ (surrender to the Lord’s loving grace) could be performed iṇ any manner, with or without a bath, the one who hasn’t had his bath already, not being under any compulsion to take a bath and, conversely, the one who has had his bath already, need not defile himself by way of emulating the former.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्णुळ्ळे निऱ्कुम् कातऩ्मैयाल् तॊऴिल्  
+ऎण्णिलुम् वरुम् ऎऩ् इऩिवेण्टुवम्?  
+मण्णुम् नीरुम् ऎरियुम् नल्वायुवुम्  
+विण्णुमाय् विरियुम् ऎम्पिराऩैये.  
+
+kaNNuLLE niRkum kAdanmaiyAl tozhil eNNilum varum en ini vENDuvam?
+
+maNNum nIrum eriyum nal vAyuvum viNNumAi viriyum em pirAnaiyE.
+
+"kAdanmaiyAl tozhil, kaNNuLLE niRkum; kAdanmaiyAl tozhil eNNilum varum; maNNum eriyum nal vAyuvum viNNumAi viriyum em pirAnai ini en vENDuvam? - If we worship Him with devotion, He will present Himself to us in person; if we meditate Him with devotion, then again He will appear to us; For the sake of the jIva-s, He Himself has become the five elements - earth, water, agni, air, [[P237]] and the vast expanse of space; What more do we need to ask of Him?" svAmi DeSikan describes BhagavAn's guNam sung by AzhvAr in this pASuram, and that supports His guNam of 'sva-vitaraNa mahA audAryam' - His magnanimity of giving Himself freely and without restraint to His devotee - through the words 'vigaNana sulabham' - eNNilum varum. 'vigaNana' is given the meaning 'computing, calculation'; or, 'considering, deliberating' in the dictionary. To understand the meaning of 'vigaNana sulabham' in our context, one should look at the multiple interpretations that have been given by AcAryas for AzhvAr's words - 'eNNilum varum'.
+
+He will come as soon as one thinks of Him with pure devotion (One is reminded of gajendra moksham, draupadi vastrApaharaNam, etc.) He will appear when one meditates on Him with devotion e.g., as when doing mantra japa with the counting of beads Even when one is only counting numbers starting with 1 and sequentially counting, when the person reaches the number 26, BhagavAn will be willing to consider that the person really was thinking of Him as the 26th tattva, and will appear to that devotee (this is na'njIyar's interpretation). SrI Ve'nkaTeSAcArya offers this as his interpretation for svAmi DeSikan's description - vigaNana sulabhan.
+
+He who exceeds all expectations of His devotee in conferring bliss. This is given as the main gist of this pASuram in PiLLAn's vyAkhyAnam - sarva jagadISvaranAna emperumAn tannuDaiya abhiniveSattAlE ennuDaiya manorathattai vi'njum paDi ennuDaiya kaNgaL tuDakkamAga uLLa sarva karaNa'ngaLukkum bhogyamAga, ini namakku vENDuvadunDO engiRAr. Of the above interpretations, SrI UV comments that svAmi DeSikan's words 'vigaNana sulabhan' best corresponds to na'njIyar's interpretation - the third in the list above. Alternately, if vi- is taken as negation, and gaNanam is 'cintanam' - thinking, expectation, manoratham, - then 'vigaNana sulabhan' [[P238]] could be taken to mean that He is sulabhan who exceeds all expectations of the devotee (the last interpretation above).
+
+The interpretation that BhagavAn is easily attainable through meditation and repeated chanting of His nAma-s with devotion seems to explain well the words 'eNNilum varum' - vigaNana sulabhan, which is close to the second interpretation above. SrI UV describes this as 'japa kAlattil mantra japa eNNikkaiyilum varuvAn.'
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr becomes absorbed in emperumAn‘s quality of ultimate easy approachability for the most devoted towards him and the ones who just contemplate upon him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that sarvESvaran who is the cause of everything is accessible for those who are completely devoted towards him and those who just accept his existence.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – AzhwAr says emperumAn becomes available equally for both paramabhakthi (ultimate devotion) and parigaNanA (counting).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNum nIrum eriyum nal vAyuvum viNNum Ay – Having the five elements – pruthivi (earth), ap (water), agni (fire), vAyu (air)  and AkASam (ether) as prakAram (forms)  
+viriyum – expand into the form of universe  
+empirAnai – my master  
+kAdhanmaiyAl – attachment out of devotion  
+thozhil – while doing praNAmam (obeisances), archanA (glorification) etc  
+kaN uLLE – not leaving their vision as said in bhagavath gIthA 4.11 “*thAms thathaiva bhajAmi aham*” (I reciprocate appropriately for those devoted persons)  
+niRkum – eternally exist  
+eNNilum – merely by contemplating his existence as said in thaiththiriya upanishath “*asthi brahmEthi chEdhvEdha*” (when he knows that brahmam exists)  
+varum – arrive at him (at his disposal)  
+ini – after emperumAn being easily approachable in both difficult and easy means  
+en vENduvam – (for us who have no other refuge) is there anything to be done?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who worship emperumAn with attachment derived out of bhakthi, emperumAn who has the five elements as his form, who is my master, becomes eternally placed in front of them. For those who accept his existence too, he is at their disposal. After this, is there anything to be done by us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNuLLE niRkum kAdhanmaiyAl thozhil* – When one worships with paramabhakthi (ultimate devotion), emperumAn will eternally stay in their vicinity. When they cannot exist without him, he too will not be able to separate from them and will always stay in front of them.
+- *eNNilum varum* – Few explanations:
+  - Even if one counts emperumAn along with other objects like gatam (pot), patam (cloth), ISwara (bhagavAn), emperumAn will arrive in front of him thinking “at least he did not deny my existence and counted me along with these objects”.
+  - If one says “there are 24 insentient entities, jIvAthmA (sentient) is 25th entity and ISwaran is 26th element”, emperumAn will say “At least he accepted my existence along with these entities” and arrive in front of him.
+  - He would arrive even one is not thinking about him (out of his own will).
+  - When one counts 21, 22, 23, 24, 25, 26, emperumAn will say “I am 26” and come in front of him.
+- *varum* – will come – It does not mean that he will always be there. If someone says “go” on seeing emperumAn, he would be prepared to do that as well.
+- *en ini vENduvam* – When emperumAn arrives equally for ultimate devotion and mere contemplation/counting, is there any worry for me? When emperumAn is simply looking for aprathishEdham (non-prohibition) and arrive at him at an opportune time, what does the jIvAthmA need to do for his own welfare? A prapanna simply means one, who understands this true nature of bhagavAn \[being most compassionate\]. Just like emperumAn explained about his nature and said in bhagavath gIthA 18.66 “*mA sucha:*” (do not worry) to say “you do not have to fear for the losses occurred due to your own defects”, AzhwAr too thinks about emperumAn‘s true nature and says “*en ini vENduvam*“. For the goal to be accomplished, non-prohibition (not stopping emperumAn from bestowing that goal) is only required. Any other qualification or disqualification is insignificant. vEl vetti nambiyAr enquires nampiLLai “When perumAL (srI rAma) surrendered unto the ocean (samudhrarAja), he did that facing east etc. Does saraNAgathi also have certain rules/regulations like other means?” nampiLLai replies “vibhIshaNAzhwAn instructed perumAL to surrender to samudhrarAja. But he himself did not even take a holy-dip in the ocean before surrendering unto perumAL. From this we can understand that since perumAL was born in ikshvAku vamsam and is one who gives great importance to such AchAram (purification etc), he followed such rules. Since vibhIshaNAzhwAn was born in rAkshasa family, he did not follow any rules before surrendering. So, a qualified person need not give up his qualification and unqualified person need not earn qualification. Thus, this upAyam (saraNAgathi) is sarvAdhikAram (can be pursued by all without discrimination)”. Those who understand bhagavAn‘s greatness, will have faith in this.Others who think that the result is given by the rituals themselves, will not have clear understanding of this principle.
+- *maNNum …* – bhagavAn is the most magnanimous person and the antharyAmi (in-dwelling soul) of the five great elements which are the manifested form of his as explained in thaiththiriya upanishat “*bahusyAm*” (let me be many). AzhwAr says “When such sarvESvaran who is the sustaining force for all entities other than himself, thinks that he exists for those who have even a little bit of attachment towards him, what is there to worry for this AthmA?” vAyu is stated as nal vAyu (good air) since it helps sustaining everyone.
+- *viNNumAy* – being the antharyAmi for AkASam (ether) etc.
+- *viriyum* – expands, becomes manifested as stated in “*bahusyAm*“.
+- *empirAn* – one who helps me
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ कलन्दॆन्नावि, नलङ्गॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७३ - ०६</summary>
 
 कलन्दॆऩ्ऩावि, नलङ्गॊळ् नादऩ्,  
@@ -32,7 +31,7 @@ and he entered my heart and saved me.
 आळ्वाररु हेळुत्तारॆ- भगवन्तनु परमसुन्दरनाद वामनवटुवागि अवतरिसि, बलिचक्रवर्तिय याग शालॆयन्नु प्रवेशिसिदाग, अल्लिद्दवरॆल्लर ऎल्ल इन्द्रियगळन्नू सूरॆगॊण्डनु. बळिक, तन्न हॆज्जॆयल्लि मूरु हॆज्जॆगळष्टु नॆलवन्नु तनगॆ दान माडॆन्दु बलिचक्रवर्तियन्नु याचिसि, अदन्नु अवनिन्द पडॆदुकॊण्डु, महादानियाद बलिचक्रवरियन्नु उद्दरिसिदनु. रूपदल्लि चिक्कवनागि बन्दवन कीर्ति ऎष्टु अपारवागि बॆळॆयितु\! आ स्वामिये नन्न नाथनागि बन्दु, नन्नल्लि अभिमानगॊण्डु, नन्न देहवन्नु प्रवेशिसिदनु. मत्तु नन्न आत्मदॊन्दिगॆ बॆरॆतुकॊण्डनु. इदरिन्द नन्न देहात्म भ्रान्तियु नाशवायितु. आत्मोद्धारवायितु. बलिचक्रवर्तियन्तॆ नानु कॊडुगैयवनल्ल. नन्नल्लि कॊडलु एनू इल्ल. अवन कल्याणगुणगळन्नु चिन्तिसुत्तिद्दद्दरिन्दले, नन्नल्लि अवनु अपारवाद कृपॆयन्नु तोरिदनल्ल\!
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 समम् आत्मनि [[सम्बद्धय|सम्बध्य]]
 नाथः प्रीतिं समुद्वहन् ।
@@ -42,8 +41,8 @@ and he entered my heart and saved me.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-संशिष्य मम चात्मानं कृत्वा स्त्रीयं मम प्रभुः ।  
-सर्वे यहरो भाति वामनो धरणीं भर्ज ॥
+[[संशिष्य|संश्लिष्य]] मम चात्मानं कृत्वा [[स्त्रीयं|स्वीयं]] मम प्रभुः ।  
+[[सर्वे यहरो|सर्वेन्द्रिय-हरो]] भाति वामनो धरणीं [[भर्ज|भजन्]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -130,7 +129,7 @@ Land (of three strides) as alms.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:6. The Lord Śrīman Nārāyaṇa blended into Nammāḻvār’s ātma**
 
@@ -200,16 +199,92 @@ When Nammāḻvār was asked, ‘what did the Lord do after mixing with you?’[
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र कलन्नु ऒन्दागिसेरि, ऎ९ आवि-नन्न आत्मस्वरूपद, नलम्- शेषत्ववॆम्ब गुणवन्नु, कॊळ तनगॆ प्रयोजनवागि विनियोगिसि कॊण्ड, नार्द-शेषियाद नन्न स्वामियु, पुर्ल-चक्षुरादि इनिय गळिगॆ, कॊळ्-आकर्षकवाद (रमणियवाद), माण् आय्-वामन ब्रह्मचारिवेषवुळ्ळवनागि, निलम् भूमियन्नु, कॊण्णाने तन्नदागि माडिकॊण्डनष्टॆ,
+[[प्र|प्र॥]] कलन्नु ऒन्दागिसेरि, ऎ९ आवि-नन्न आत्मस्वरूपद, नलम्- शेषत्ववॆम्ब गुणवन्नु, कॊळ तनगॆ प्रयोजनवागि विनियोगिसिकॊण्ड, नार्द-शेषियाद नन्न स्वामियु, पुर्ल-चक्षुरादि [[इनिय गळिगॆ|इन्द्रियगळिगॆ]], कॊळ्-आकर्षकवाद [[(रमणियवाद)|(रमणीयवाद)]], माण् आय्-वामनब्रह्मचारिवेषवुळ्ळवनागि, निलम् भूमियन्नु, कॊण्णाने तन्नदागि माडिकॊण्डनष्टॆ.
 
-ता। (हीगॆ संश्लेषिसि नन्न देहवन्नु मात्र वशीकरिसि तृप्त नागदॆ नन्न आत्मगुणवाद शेषत्ववन्नू कूड तनगॆ अनन्यार्हवाद प्रयोजनवागि माडिकॊण्डनॆन्दु हेळुत्तारॆ. हीगॆ ऒन्दागिसेरि नन्न शेषत्ववॆम्ब आत्मगुणवन्नू तनगे प्रयोजनवागुवन्तॆ 
-88 
-प्रथम शतक. 
-स्वीकरिसिद नन्न स्वामिये रमणीयवाद नामनब्रह्मचारिवेषवन्नु धरिसि (कपटचेष्टॆगळिन्द) भूमियन्नॆल्ला तन्नदागि माडिकॊण्डवनु, (हीगॆये नन्न आत्मवस्तुवन्नू तन्नदागि माडिकॊण्डनॆन्दु भाववु.
+ता। (हीगॆ संश्लेषिसि नन्न देहवन्नु मात्र वशीकरिसि तृप्तनागदॆ नन्न आत्मगुणवाद शेषत्ववन्नू कूड तनगॆ अनन्यार्हवाद प्रयोजनवागि माडिकॊण्डनॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] [[P88]] हीगॆ ऒन्दागिसेरि नन्न शेषत्ववॆम्ब आत्मगुणवन्नू तनगे प्रयोजनवागुवन्तॆ स्वीकरिसिद नन्न स्वामिये रमणीयवाद [[नामनब्रह्मचारिवेषवन्नु|वामनब्रह्मचारिवेषवन्नु]] धरिसि (कपटचेष्टॆगळिन्द) भूमियन्नॆल्ला तन्नदागि माडिकॊण्डवनु, (हीगॆये नन्न आत्मवस्तुवन्नू तन्नदागि माडिकॊण्डनॆन्दु [[भाववु.|भाववु.)]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As dwarfish Vāmaṉa of bewitching personality, He enticed away Emperor Bali and made all his possessions, His own; likewise, mixing now with the Āḻvār, the Lord has taken possession of his soul and made him His sole servitor, in keeping with his essential nature.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कलन्तु ऎऩ्ऩावि नलङ्कॊळ्नातऩ्  
+पुलङ्कॊळ्माणाय् निलम्कॊण्टाऩे.  
+
+kalandu en Avi, nalam koL nAthan pulan koL mANAi, nilam koNDAnE.
+
+"kalandu, en Avi nalam koL nAthan, pulan koL mANAi nilam koNDAnE – Having mingled with my body, He subjugated my soul to Him; just to do this, He took the attractive form of VAmana and captivated my mind with His beauty. Just as He captivated mahAbali's mind, He captivated my mind as well." svAmi DeSikan presents the gist of this pASuram with the words 'vAmaNi bhAva dRSye' – pulan koL mANAi. SrI PBA explains this as "VAmana vaDivu koNDadanAl spRhaNiyanAnavan – He who became extremely desirable by taking His captivating VAmana incarnation - (spRhaNIya – to be desired or longed for, enviable, desirable). SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "pArkkiRa pErgaLuDaiya dRshTi cittApahAriyAna VAmana rUpattai uDaiyavanumAi" – He who has the VAmana rUpam that steals the hearts of all those who look at the beauty of His form. The idea is that He takes such beautiful forms to attract the likes of mahAbali who first thought the land was [[P212]] his, but then gave himself along with his land to the beauty of that VAmana rUpam. So also, BhagavAn first took possession of AzhvAr's body, and then stole His soul. Same is what He did with the gopi-s. He ultimately does what is good for the soul of the devotee, and establishes His Lordship over the soul and engages the soul in His kai'nkaryam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram – AzhwAr vividly explains how emperumAn transformed him to be fully subservient, after bonding with him.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that emperumAn transformed his AthmA (self) to be subservient just like how he brought the whole world to be subservient.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – When asked “what did he do after bonding with you?” AzhwAr replies “He is not stopping with liking my body, he enjoyed my AthmA as well”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kalandhu – mixing (like water)  
+en Avi – my AthmA‘s  
+nalam – wellness (of being distinguished subservient to bhagavAn)  
+koL – had (as his benefit)  
+nAdhan – one who is sEshi (master)  
+pulan – for the senses  
+koL – Akarshaka (enchanting)  
+mANAy – having the form of vAmana – a dwarf, celibate youth  
+nilam – earth  
+koNdAn – accepted it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+vAmana emperumAn, with a youthful celibate dwarf form that is enchanting for the senses (of the on-looker), accepted earth as his. That same master mixed with my AthmA and established my servitude towards him. Here earth is indicated as a sample for other parts of the world which were measured/accepted by vAmana at that time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+AzhwAr says “after winning over me, emperumAn desiring to give more pleasure to me, shows his beautiful form, attracts mahAbali and grabs the world from him”.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kalandhu ennAvi nalam koL* – Bonded with me like water mixing with water (so they cannot be separated) and subsequently established my AthmA‘s eternal servitude towards him.
+
+Did he stop with that?
+
+- *nAdhan* – As explained in thirunedundhANdagam 25 “*ennai ALum koNdu*” (ruling over me), eliminated the thought of my existing for my own pleasures (and made me exist fully for his pleasure).
+
+Are you the only one who was caught by him like that?
+
+- *pulan koL mANAy nilam koNdAnE* – mahAbali too was captured by him; he did not give himself to bhagavAn (like me), but only gave a little bit of land. Assuming a form that will enchant all the senses, emperumAn grabbed the earth which was considered by mahAbali as his own.
+</details>
 </details>
 </details>

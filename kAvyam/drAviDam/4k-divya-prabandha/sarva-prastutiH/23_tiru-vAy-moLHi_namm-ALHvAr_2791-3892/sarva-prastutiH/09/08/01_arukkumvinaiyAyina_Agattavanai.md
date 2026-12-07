@@ -1,7 +1,6 @@
 +++
 title = "०१ अरुक्कुम्विनैयायिन आगत्तवनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५० - ०१</summary>
 
 अरुक्कुम्विनैयायिन आगत्तवनै  
@@ -14,7 +13,7 @@ title = "०१ अरुक्कुम्विनैयायिन आगत
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 निवर्तकस्य पापाभिधानाम् अन्तः-करणे तम्, स्थापयितुं मन-  
 स्य् अध्यवसाय-युक्त-चित्तानाम् ।  
@@ -36,7 +35,7 @@ surrounded by fragrant cool blooming groves.
 दो? ईग आऴ्वाररु तिरुनावाय् ऎम्ब दिव्यक्षेत्रवन्नु कुरितु हाडुत्तारॆ. ई दिव्यक्षेत्रवू, हच्च हसुराद हूदोटगळिन्द सुत्तुवरियल्पट्टिदॆ. आ हूगळ परिमळवे साकु, स्वामियन्नु मन स्सिनल्लि निल्लिसबेकॆम्ब दृढवाद सङ्कल्पमळ्ळवरिगॆ पापकर्मगळन्नॆल्ला नाशपडिसुत्तदॆ. नानो आ ऊरिगॆ होगुव दारियन्नू तिळियदवनु. एकॆन्दरॆ, नानु अष्टॊन्दु पापगळन्नू माडिदवनु. ननगॆ ई ऊरिन दारि ऎन्दु तिळियुमदो? ऎन्दु आऴ्वाररु तपिसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तस्य स्थिर-स्थान-मनोरथानां
 चित्ते ऽखिलाघौघ-निवर्तकायाः ।
@@ -84,13 +83,13 @@ In their minds, with devotion unique?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 मम तिरुनावाय्-उपगमनस्योपायो ऽस्ति किम् ? इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 निवर्तकस्य पापाभिधानाम् - पापम् इति नामवतां सर्वेषां निवर्तकस्य; रुचि-विरोध्य्-उपाय-विरोधि[^8_1_a] प्राप्यस्य प्राप्ति-समये आगच्छन्ति विरोधीनि वर्तमान-देह-पर्यन्तं पर्यवसानं विना प्रारब्ध-शेषतया स्थितम् एतद् अर्वाचीने ऽपि गमन-योग्यं विलम्ब-कारणम् । तत्तद्-अवस्थायां सर्वत्र विद्यन्ते किल [[विरोधोनि|विरोधीनि]] । नूतन-वस्त्र-मालिन्य-निवर्तन-वत् क्रमेण निवर्तनं स्वेन निवर्तन-समये किल; भगवत्-प्रसादेन निवर्तन-समये त्व् एकद् एव गच्छेत् । "मेरुमन्दरमात्रो ऽपि" (वि॰ ध॰ ७८ अध्याये) "सर्वे पाप्मानः प्रदूयन्ते" (छां॰ ५.२४), "सर्वपापेभ्यो मोक्षयिष्यामि" (गी॰ १८.६६) इत्य् उक्त-प्रकारेण भवेत् किल । ब्रह्म-हत्यायाः प्रायश्चित्ते कृते गो-हत्यायाः प्रायश्चित्तं पृथक् कर्तव्यं किल; तथा नापेक्षितं किल भगवद्-अनुग्रहेण कार्य-स्वीकार-समये । केषाम् एवं कुर्यात् ? इति चेत्, अन्तः-करण इत्यादि - हृदये स स्थापनीय इत्य् अध्यवसाये तत्पर-मनोरथ-वताम् । परिमलवद् इत्यादि - पापान्य् अनिवर्त्य वर्धयेद् अपि त्यक्तुं न शक्यते तादृशः खलु देशः । परिमल-युक्तैः श्रमहरैर् नित्य-वसन्तैर् उद्यानैः परिवृतस्य तिरुनावायु-स्थलस्य । उपसर्पणस्योपायो ऽस्ति किम् - समीप-गमन-कार्य्-उपायः को वा ? समीपे भवनस्योपायः को वा ? इति वा; अत्र कुरुक्कुम्[^8_1_b] इति तद्देशीयभाषा ।
 
@@ -102,7 +101,7 @@ In their minds, with devotion unique?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में आल्वार मनोरथ कर रहे हैं कि - मेरा तिरुनावाय् नामक दिव्यक्षेत्र में पहुँचने का क्या कोई उपाय है ?
 
@@ -173,5 +172,78 @@ In their minds, with devotion unique?
 \(i\) The Āḻvār wants to know the means by which he could abridge the distance between him and the pilgrim centre, called Tirunāvāy.
 
 \(ii\) The ills, referred to here, are of three distinct types, namely, (i) those which obstruct the path of knowledge of the essential nature of the individual soul (Svarūpa virodhi); (ii) those, which stand in the way of practising the means for attaining salvation (e.g.) not beseeching His redemptive grace but pinning all faith on one’s own self and resorting to self-protection (Upāya virodhi) and (iii) those, which hinder the final bliss in the yonder state (e.g.) rendering service unto the Lord in the final state in Heaven, with the egoistic tinge of self-enjoyment, without resigning, *in toto*, to His grace and pleasure (Upeya virodhi). Even if this Pilgrim Centre did not cut out all these ills and evils, it was by itself a very attractive place from which one could hardly lift one’s mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “Is there any means for me to reach thirunAvAy?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Agaththu – in (their) heart  
+avanai – sarvESvara (who is the eliminator of all hurdles and who is perfectly enjoyable)  
+niRuththum – to hold  
+manaththu – in heart  
+onRiya – singular  
+sindhaiyinArkku – those who have desire  
+vinaiyAyina – all hurdles for enjoyment such as avidhyA (ignorance), karma (activities), vAsanA (impression), ruchi (taste)  
+aRukkum – to eliminate  
+veRi – abundantly fragrant  
+thaN – invigorating  
+malar – filled with flowers  
+sOlaigaL sUzh – having gardens  
+thirunAvAy – thirunAvAy  
+kodiyERku – me having the cruelty (of not being able to enjoy as per desire)  
+kuRukkum vagai uNdukolO – is there any means to reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is there any means for me, who is having cruelty, to reach thirunAvAy which is having gardens filled with abundantly fragrant, invigorating flowers and where sarvESvara is present to eliminate all hurdles for enjoyment such as avidhyA (ignorance), karma (activities), vAsanA (impression), ruchi (taste) of those who have singular desire to hold him in their hearts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRukkum vinaiyAyina* – everything which falls under the category of vinai (sin) will be eradicated; hurdles in taste, hurdles in means, hurdles in attaining the goal and those hurdles which do not stop at the current body but will delay the attainment of goal due to the presence of remainder of such sins. Hence, hurdles occur in every stage. Just as the dirt in new garment is removed step by step, when one tries to eradicate the hurdles, it will be done step by step; when the sins are removed by bhagavAn’s mercy, they will be eradicated at once; it is as said in vishNu dharmam 78th SlOkam *“mEru mantharamAthrOpi*” (the sins which are as heavy as mEru mountain and manthara mountain placed on top of each other), chAndhOgya upanishath 5.24 “*sarva pApmAna: pradhUyanthE*” (All sins are destroyed) and SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from all sorrows). When one performs atonement for brahma hathyA (killing a brAhmaNa), he also needs to perform atonement  separately for gO hathyA (killing a cow) ; this is not required when getting the sins removed with the help of bhagavAn’s mercy \[they will all go at the same time\].
+
+When asked “To whom, does he show mercy in this manner?” AzhwAr says,
+
+- *Agaththu …* – Those who have the singular desire to place him in their hearts, due to the firm believe in that.
+- *veRi …* – The abode is such that, it cannot be abandoned even if he increased our sins instead of eradicating them. thirunAvAy which is surrounded with fragrant, invigorating gardens which give the feel of eternal spring.
+- *kuRukkum vagai uNdukolO* – \[Three meanings are explained\] a) What is the means which will make me attain it? b) what is the means to reach it? c) kuRukkum – local language (something being in close proximity). \[Third meaning is explained with an example\] emperumAnAr was mercifully going towards thirunAvAy and mercifully asked those who were coming towards him “How far is thirunAvAy?” and they replied “*kuRukkum*” (it is in close proximity); hearing that emperumAnAr became blissful and mercifully said “AzhwAr is mercifully using the local language \[since his mother is from thiruvaNparisAram which is a malayALa dhivyadhESam\]!”
+- *kodiyERku* – For the cruel me. While this town remains reachable even for those who have a little bit of desire, I have committed sin to suffer in not reaching there even after having overwhelming desire.
+</details>
 </details>
 </details>

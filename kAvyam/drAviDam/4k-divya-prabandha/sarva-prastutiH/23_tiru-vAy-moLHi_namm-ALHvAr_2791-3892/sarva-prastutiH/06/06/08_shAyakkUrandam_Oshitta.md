@@ -1,7 +1,6 @@
 +++
 title = "०८ शायक्कूरन्दम् ऒशित्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०५ - ०८</summary>
 
 सायक् गुरुन्दम् ऒचित्त तमियऱ्कु,  
@@ -14,7 +13,7 @@ title = "०८ शायक्कूरन्दम् ऒशित्त"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 पतनाय कुन्दं भग्नवते एकाकिने, माया-शकटं पादेन ताडितवते नायकाय । पिशाची-शव-भावाय दुग्धं पीतवत उपकारकाय मम, सुगन्धि-केश-पाशा त्यक्तवती सौन्दर्यम् ॥ ८ ॥
 </details>
@@ -33,7 +32,7 @@ because she loves him:
 अर्जुन वृक्षगळन्नु बुडमेलागि मुरिदु नाशमाडिदवनिगॆ, वञ्चकनागि बन्द शकटवन्नु ऒदॆद मनोहरनिगॆ, राक्षसियन्नु हॆणवागि बीळुवन्तॆ, \(अवळ\) हालन्नुण्ड सर्वेश्वरनिगॆ, नन्न परिमळ सूसुव तलॆगूदलवळु कृशवादद्दु अवळ ऒळ्ळॆयतनदहिरिमॆये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मत्-सुन्दराङ्गानृजु-वामनाय
 तुङ्गोज्ज्वला[[द्रीडरुणाङ्गभाय|??]] ।
@@ -95,20 +94,20 @@ The mother regretfully watches the present miserable condition of her love-smitt
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 कृष्णस्य [[विरोधिनरसनेन|विरोधि-निरसनेन]] पराजितेयम् स्वस्याः स्त्रीत्वं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 पतनाय कुन्दं भग्नवते एकाकिने - असुरावेशेन [[पत्रपुष्पैतिबिडतया|पत्र-पुष्पैर् निबिडतया]] स्थितं कुन्द-तरु मूलेन सह पातयितुं भग्नवते ऽसहायाय । श्री-बलदेवं विनाप्य् असहाय-वीरत्वं कृतवते । तस्य [[तस्यैका कित्वावस्थायां|तस्यैकाकित्वावस्थायां]] गत्वा साहाय्यकं कर्तुम् अस्याः विचारः । माया-शकटं पादेन ताडितवते नायकाय -- माया-शकटम् - कृत्रिम-शकटम्, "आतं सद्-भग्नं शकटासुर-शरीरं द्विधा-भिन्नं यथा [[नश्येत्तये १'|नश्येत् तथे'ति]]" उक्त-प्रकारेण ताडितवते । नायकाय - श्री-जनक-राज-श्री-कुमार्याः [[धनुर्भगवत्|धनुर्-भङ्ग-वत्]], इदम् अपदानं प्रदर्श्य माम् अनन्यार्हाम् अकरोत् । पिशाचीत्यादि -- शूर्पणखाम् इव अनर्थोत्पादाय प्राणावशिष्टाम् अविहाय, पूतनां शव-भूतां पातयितुं स्तनं पातुं समर्थाय महोपकारकाय । मम सुगन्धि-केश-पाशा -- नैसर्गिक-सुगन्ध-केश-पाश-वती मम सुता । तस्य "सर्व-गन्धः" इति कथनस्य निदानम् इदं शिरः । वासना-कर-सुन्दर-केशा किल । त्यक्तवती सौन्दर्यम् -- स्वस्य पुंस्त्व-प्रयुक्ताति-चेष्टितानि सर्वाणि प्रदर्श्य, अस्याः स्त्रीत्वम् अपाहरत् । अत्र सौन्दर्य-शब्देन स्त्रीत्वम् उच्यते ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीकृष्ण के विरोधि निरासक गुण से पराजित यह कुमारी, अपने स्त्रीत्व को खो चुकी है; यह विषय, प्रस्तुत गाथा से वर्णन किया जा रहा है।
 
@@ -163,5 +162,78 @@ The mother regretfully watches the present miserable condition of her love-smitt
 
 ता॥ कान्नवृक्ष शकटासुर- पूतनादि राक्षस राक्षसीगणगळन्नु ध्वंसमाडि लोकोपकारनं माडिद महास्वामिगॆ वश्चियाद ई नन्न सुगकेशियाद कनैयु तन्न स्त्रीत्वद सौन्दय्यादि वैलक्षण्यवन्ने (अर्पिसि) सोतुबिट्टु इदाळॆ, 
 مدل
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her femininity for krishNa who has the history of destroying enemies”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kurundham – the kurundhu tree which is possessed by a demon  
+sAya – to be uprooted  
+osiththa – broke  
+thamiyaRku – being independently valourous  
+sakadam – wheel  
+mAya – to be finished  
+udhaiththa – kicked  
+maNALaRku – one who made me exist exclusively for him and became my enjoyer by such act  
+pEyai – pUthanA, the demoniac lady  
+piNam – dead body  
+pada – to fall down as  
+pAl – breast milk  
+uN – consumed  
+pirAnukku – for the great benefactor  
+en vAsak kuzhali – my daughter who has ultimate fragrant hair  
+izhandhadhu – lost  
+mANbu – her femininity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who has ultimate fragrant hair lost her femininity to the great benefactor krishNa who independently broke and uprooted the kurundhu tree which was possessed by a demon, who kicked the wheel to finish it and made me exist exclusively for him and became my enjoyer by such act, who consumed the breast milk of pUthanA, the demoniac lady to make her fall down as a dead body. mAyach chakadam also means mischievous wheel.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sAyak kurundham osiththa thamiyaRku* – The one who on his own uprooted and felled the kurundhu tree which had well grown branches due to being possessed by a demon. For the one who demonstrated his valour, in the absence of nambi mUththapirAn (balarAma). parAnguSa nAyaki thinks emperumAn will help her too in her loneliness.
+- *mAyach chakadam udhaiththa maNALaRku* – \[mAya has two meanings – mischievous, to finish\] Implies mischievous wheel; to completely destroy the wheel as said in thiruvAimozhi 6.9.4 “*thaLarndhum muRindhum sagadavasurar udal vERAp piLandhu*” (the body of demon in the wheel, became tired and broke into pieces).
+- *maNALaRku* – Just as SrI rAma broke the bow and captivated the divine daughter of SrI janaka, he manifested this activity to parANguSa nAyaki and made her exist exclusively for himself.
+- *pEyaip piNam pada pAl uN pirAnukku* – The great benefactor krishNa who consumed the milk of pUthanA and killed her, unlike SrI rAma who let sUrpaNakA go free to cause harm in future.
+- *en vAsak kuzhali* – For my daughter who has naturally fragrant hair. This is the cause for calling emperumAn as “*sarvagandha:*” (root of all fragrances). thiruvAimozhi 10.10.2 “*vAsam sey pUnguzhalAL*” (One who has very fragrant hair).
+- *izhandhadhu mANbE* – He manifested his masculine aspects \[valourous acts\] and captured her femininity. mANbu also implies beauty.
+</details>
 </details>
 </details>

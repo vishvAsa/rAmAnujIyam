@@ -1,7 +1,6 @@
 +++
 title = "०१ मायक्कूत्ता\\! वामना\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०७ - ०१</summary>
 
 मायक्कूत्ता\! वामना\! विनैयेन्कण्णा\! कण्कैकाल्  
@@ -14,7 +13,7 @@ title = "०१ मायक्कूत्ता\\! वामना\\!"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 माया-नट वामन ! पापिष्ठस्य मम कृष्ण ! नयन-शय-पादेन, परिशुद्ध-रक्त-कुसुम-भूतेन ज्योती-रक्ताधरेण मुकुलेन । [[छायावच्छ्द्यामल|छायावत्-श्यामल]]-श्री-विग्रहेण शीतल-हरित-पत्रेण तामरस-दीर्घ, परिमलवत्-तटाकवद् आगच्छन्न् एकस्मिन् दिने द्रष्टुम् आगच्छ ॥१॥
 </details>
@@ -35,7 +34,7 @@ Come to me one day—I long to see you.
 हिन्दिन हत्तुपद्यगळल्लि तिरुच्चॆङ्गन्रूरिनल्लिरुव तिरुच्चितारुनदिय तटदल्लिरुव देवस्थान दल्लि नॆलॆसिरुव स्वामियन्नु आश्रयिस बयसि,कॊनॆगू अवनन्नू आश्रयिसिदरु. ईग मत्तॆ स्वामिय वामनावतरवन्नु कृष्णावतारवन्नु आऴ्वाररु नॆनॆयुत्तिद्दारॆ. नीनु वामननागियू कृष्णनागियू अवतरिसुमदु ननगागिये अल्लवे? ऎन्नुत्तारॆ हागॆ अवतरिसिदवनु अद्भुतवाद लीलॆगळन्नु माडिदॆ. नानु बहळ पापवन्नु माडिरुमदरिन्द आ लीलॆ गळन्नु नोडलु साध्यवागदे होयितु. तावरॆ हूगळु तुम्बिद हागू विशालवाद हागू सुवासनॆयन्नु बीरुव तावरॆय कूळवे नडॆदुबरुत्तिरुवन्तॆ इरुव स्वभावमळ्ळवने\! अ ताव रॆ कॊळदल्लिरुव हूगळन्तॆ आश्रितरन्नु निन्न तम्पाद कटाक्षदिन्द अनुग्रहिसुवन्थह निन्न कॆन्दावयन्था कण्णुगळू, आकण्गळ सौन्दर्यदल्लि मारुहोगि तन्ताने अवरु स्पर्शिसुव सुन्दर हस्तगळु, मत्तॆ अवरु कुसिदुबीळुव निन्न सुन्दर पदकमलगळू. आ कॆन्दावरॆय मॊग्गुगळो ऎम्बन्तॆ इरुव कॆम्पु हवळदन्था निन्न सुन्दर दिव्य शरी रवू, अदरसुत्तलू इरुव जलराशियुळ्ळ नाल्कुदिसॆगळल्लि इरुवन्तॆ काणुव निन्नदिव्य सौन्दर्यद खणियाद नीनु ऒन्दु दिनवादरू, नानु काणुवन्तॆ नडॆदु बन्दु नन्नन्नु अनुग्रहिसबेकु वामना,कृष्णा\! “ऎन्नुत्तारॆ आऴ्वाररु. ऎन्था सुन्दर कल्पनॆ ऒन्दु तावरॆय कॊळवे नडॆदु बरुवन्तॆ कष्ण बरबेकन्तॆ. तावरॆय बळ्ळियो अवन दिव्य शरीर , तावरॆ होगळे अवन ,मुख , कण्णु, कै , कालुगळु कूळदनीरे अवन सुत्तलिरुव प्रभॆ, शान्ति. हिगॆ नडॆदु बरबेकॆन्दु आसॆ पडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 माया-नाटक ! वामनात्यघ-निधेर् मे कृष्ण ! दृक्-पाद-पा-
 ण्यच्छारक्त-सुमो महो-मुकुल-भूतारक्त-दिव्याधरः ।
@@ -86,13 +85,13 @@ May it please You to appear before me, for a day at least.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 मम क्षुत्-श्रमः सर्वो ऽपि यथा निवर्तेत, तथैकस् तामरस-तटाक इवागत्यानुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 माया-नट —— आश्चर्य-मनोहारि-चेष्टितवन् । इन्द्रस्य याच्ञां पूरयितुं तदानीम् एव जनित्वा तदानीम् एव वर्द्धित्वा तदानीम् एव याच्ञायाम् अधिकृतिः; महाबलि-यज्ञवाट-पर्यन्तं दर्शनीयं पाद-गत्या गत्वा 'महाबले' (स॰ ३.८.६) इत्य्-आदि-मुग्ध-जल्पित-प्रभृति-मनोहर-चेष्टितानि कुर्वन् । पादेन गतस्य गमनं समर्थानां नृत्यम् इव तिष्ठत्य् अस्य । वामन - याचित्वा ऽपि याचमानेभ्यो दानम् एव प्रयोजनं यस्य स किल भोः !, स्व-दर्शनैक-प्रयोजनं मां याचकं कृत्वा कृपाम् अकृत्वा तिष्ठति । पापिष्ठस्य मम कृष्ण - श्री-वामन-रूपेणावतारो यथेन्द्रार्थः तथा कृष्ण-रूपेणावतारः स्वार्थ इति तिष्ठति, अवतारान्तरेभ्यः कृष्णावतारस्य [[कृष्णावतारस्य स्योत्कर्षं|कृष्णावतारस्योत्कर्षं]] सामीप्याद् वदति । सर्व-साधारणस्यावतारत्वात्, अनुसन्दधतां सर्वेषाम् 'मम, ममेति वक्तुं योग्यो ऽवतारो ऽत आहेति वा । पापिष्ठस्येति - दन्त-स्पर्शेन दूर-पतितस्येव, अवतारस्य पश्चाद्-भावाद् आह । नयन-शय-पादेन परिशुद्ध-रक्त-कुसुम-भूतेन – उपगतैः सह प्रथम-सम्बन्ध-करे नयने, अवलोकन-जितानां लिङ्गन्तौ शयौ, स्पर्श-जितानां पतन-स्थान-भूतौ श्री-पादौ; तत्र स्थितेन मस्तकम् उन्नमय्यानुभवितुं योग्यस्य दर्शन-समय एव श्रम-निवर्तकस्य श्यामलस्य श्री-विग्रहस्य परभाग-भूत-वर्ण-विशिष्टानि कमलानि
 
@@ -102,7 +101,7 @@ May it please You to appear before me, for a day at least.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी क्षुधा और सारा श्रम जिस प्रकार निवृत्त हो उस प्रकार कमल युक्त तालाव के समान आकर कृपा करें, यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -171,5 +170,96 @@ May it please You to appear before me, for a day at least.
 \(i\) The Āḻvār’s request to the Lord is that He should appear before him like a lotus pond, the mere sight of which quenches one’s deep thirst. The Lord’s eyes, hands and feet look like red lotus flowers in bloom. His coral lips with bewitching smiles resemble the lovely lily and His emerald form looks like the green pond with lotus leaves. This completes the picture of the lotus pond, envisaged by the Āḻvār. c.f. ‘Karacaraṇa Saroje......... *Haṛsarasi*’—(Mukunda Mālā)
 
 \(ii\) What precisely egged the Āḻvār on to such a longing has also been indicated in this song. As he was comtemplating the Lord’s incarnation as the bewitching Vāmaṉa, at Indra’s behest, the Āḻvār longed that He should also present such an exquisite Form to him. If the Lord’s incarnation as Vāmaṉa was for the sake of Indra, His incarnation as Kṛṣṇa was only to torment the Āḻvār, by going back to the Celestium, just six weeks before his coming into this abode, like unto a dainty dish hitting against the teeth and falling to the ground without getting inside the mouth to be chewed with great relish. That is why the Āḻvār calls Kṛṣṇa, as the one beyond his (sinner’s) reach.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “You should appear like a lotus flower filled pond, to remove my fatigue”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyam – amazing activities that reveal your simplicity  
+kUththA – having heart-captivating activities  
+vAmanA – having vAmana (dwarf) form (which is enjoyable as if the huge mEru mountain is shrunk into a small seed)  
+vinaiyEn – for me who is having sin (of not being to enjoy you as I desire)  
+kaNNA – being krishNa (who was born in a nearby place, yet remaining far from reach)  
+kaN – divine eyes (which acknowledge those who desire to enjoy him)  
+kai – divine hand (which gives refuge)  
+kAl – divine feet (which are approachable through surrender)  
+thUya – pure  
+seyya – reddish  
+malargaL A – as (blossomed) flowers  
+sOdhi – shining due to gentle smile  
+sem – reddish  
+vAy – divine lips  
+mugizhadhu A – as a bud  
+sAyal – having radiance  
+sAmam – blackish  
+thirumEni – divine form  
+thaN – cool  
+pAsadai A – with dense greenish leaves
+
+(as said in “*uthbulla  pankaja thatAkamiva*“)  
+thAmarai – having (blossomed) lotus flowers  
+nIL – huge  
+vAsam – with abundant fragrance  
+thadam pOl – like a pond (which walks)  
+varuvAnE – oh one who is coming!  
+oru nAL – one day  
+kANa – to be seen  
+vArAy – mercifully come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having amazing activities which reveal his simplicity and is having heart-captivating activities in a vAmana form; for me who is having sin, he is being krishNa, who is having divine eyes, divine hand, divine feet, reddish divine lips which are shining due to his gentle smile, as pure reddish flowers; his blackish, divine form which is radiant as a bud; oh one who is coming like an abundantly fragrant pond with huge lotus flowers and is with dense greenish leaves! Mercifully come to be seen one day \[by me\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyak kUththA* – Oh one who is having amazing aspects and heart-captivating activities! To fulfil indhra’s wish, oh one who is having heart-captivating activities such as taking birth one day, growing up the same day and going to beg for alms on the same day, going to the sacrificial arena of mahAbali and calling him like a child “*mAvali*“! His walk appears to AzhwAr like an expert dancer’s dance.
+- *vAmanA* – One who begged and who grants whatever one asks him is the one who is making me who is having “seeing him” as the goal, to beg for that and still not granting me my wish.
+- *vinaiyEn kaNNA* – AzhwAr thinks that just as emperumAn incarnated as vAmana for indhra, he incarnated as krishNa for AzhwAr. Unlike other incarnations, krishNAvathAram is closer \[to AzhwAr\] in proximity by time; hence he is saying “kaNNA”. Alternatively, it can be said that AzhwAr is saying “kaNNA” since this incarnation is by emperumAn who is common to all, and krishNa allows himself to be claimed as “mine” by those who desire for him. Here AzhwAr is saying “*vinaiyEn*” (sinner), since he appeared just a little after krishNa’s ascending to paramapadham similar to someone trying to put something in his mouth which hits the teeth and falls down.
+- *kaN kai kAl thUya seyya malargaLA* – The eyes which establish first relationship with those who approach him, the hand which embraces those who become defeated by his glance, the divine feet at which one will fall after being won over by the embrace, and while being there enjoying those lotus like divine feet and looking up, the divine form which has a contrasting complexion of dark greenish colour.
+- *sOdhich chevvAy mugizhadhA* – The divine lips which are radiant, which appear like budding. Since bhagavAn is explained in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), due to his unfathomable nature, his smile will expand and he will not show any further signs; that is why it is explained as budding.
+- *sAyal sAmath thirumEn thaN pAsadaiyA* – Being radiant, dark divine form which appears like cool greenish leaves; As said in varAha purANam “*purusha: puNdarIkAksha:*” (the supreme lord is lotus eyed) and in thiruvAimozhi 9.7.3 “*akkamalaththu ilai pOlum*” (like the petals of lotus flower).
+- *thAmarai nIL vAsath thadam pOl varuvAnE* – Like a pond which has blossomed lotus flowers everywhere, being expansive like an ocean filled with a single pond. It appears that such a huge pond filled with fragrance is walking, when he walks as his fragrance comes and hits us. He is said as “*sarvagandha:*” (root of all fragrances).
+- *varuvAnE* – Oh one who has the nature of coming! AzhwAr is highlighting how emperumAn came to him before, with gratitude.
+- *oru nAL* – Like those who say “*oru kAl nAkku nanaikka*” (let me wet my tongue once).
+- *kANa* – When he comes, this is the benefit for AzhwAr – that is to see him. This constant seeing is the activity even in paramapadham. To get that benefit here.
+- *vArAyE* – AzhwAr is of the nature that he will see only when emperumAn voluntarily comes; as said in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*” (bhagavAn shows his true form to those who are dear to him), he considers that approaching bhagavAn and seeing him with his own effort is against the true nature of the self.
+</details>
 </details>
 </details>

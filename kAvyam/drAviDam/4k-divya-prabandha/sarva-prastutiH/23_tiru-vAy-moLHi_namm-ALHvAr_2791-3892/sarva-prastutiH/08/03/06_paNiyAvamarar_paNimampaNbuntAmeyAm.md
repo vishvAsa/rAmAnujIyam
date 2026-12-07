@@ -1,7 +1,6 @@
 +++
 title = "०६ पणियावमरर् पणिमम्पण्बुन्तामेयाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९० - ०६</summary>
 
 पणियावमरर् पणिमम्पण्बुन्तामेयाम्  
@@ -14,7 +13,7 @@ title = "०६ पणियावमरर् पणिमम्पण्बु
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 असेवमानानाम् अमराणां सेवागुणश् च स्वयम् एव सन्, सौन्दर्यपूर्ण-सुदर्शन-शङ्खौ च धरन् स एव किल । [[अशाम्यत्करव्याधींल्लोके|अशाम्यत्-क्रूर-व्याधींल् लोके]] निवर्तयितु-कामः श्रीमता नील-मणि-सदृश-विग्रहेण मन्-मनो भ्रामयितुम् आगतः ॥ ६ ॥
 </details>
@@ -34,7 +33,7 @@ He cures the sicknesses of his devotees that can’t be cured.
 ईग आऴ्वाररु स्वामियु ई क्रूरवाद संसारदल्लि अवतरिसुमदन्नु कण्डु भयपडु त्तारॆ. अवनिगेनु केडागुमदो ऎन्दे ऎणिसुत्तारॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वा स्वयं त्व् अनमनामर-भक्ति-सेवा-
 हेतुस् स साभरण-चक्र-दरे च बिभ्रत् ।
@@ -87,7 +86,7 @@ Bewildered is my mind whether any evil shall on Him befall.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 त्वम् एवम् किमर्थं सूरीणां स्नेहविषयः स संसारे तेन रूपेण कुर्याम् इत्य् आह ।
 
@@ -95,7 +94,7 @@ Bewildered is my mind whether any evil shall on Him befall.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 असेवमानानाम् अमराणाम् - अन्यान् कांश्चन सेवितुं येषां सम्भावना नास्ति तेषां नित्यसूरीणाम् । पूर्वम् असेव्यानां पादयोर् न स्त्रीभूयैकस्मिन् दिने आनुकूल्यं कृत्वा, "मलिनदेह [[उच्छिष्टवागि|उच्छिष्टवाग् इति]]" (तिरुमालै २३. क्लिश्यसि ? सर्वरक्षकः खलु स इत्युक्तः, नित्य-सहागत्य संचरति चेद् अहम् एवम् क्लेशेन विना किं) इत्य् अनुतप्य, पश्चात्-प्राप्तस्य चरणयोर् [[चरणयोर्नश्रीभूता|नम्रीभूताः]] न भवन्ति । स्तोत्र-नमने[^3_6_2] अकुर्वाणानाम् । अनेन - मुक्ता व्यावर्त्यन्ते । सेवागुणश् च स्वयम् एव सन् - तेषां सेवाया ज्ञानादिगुणानां च स्वयम् एव विषयतया वर्तमानः । सौन्दर्य-पूर्ण-सुदर्शन-शङ्खौ च धरन् - स्वयम् एव सर्वाभरणतया पर्याप्तौ दिव्यायुधौ धरन्, नित्यसूरीणां दर्शनं ददाति चेत् तेषाम् [[तेषाम- व्यस्थाने|अस्थाने]] भय-शङ्कया मङ्गलाशासनस्य योग्यस् तिष्ठेत् । तैर् अपि मया ऽनुभूतो ऽनुभाव्यः । स एव किल - स एव खलु भयस्थाने जायते । स्वस्य कस्मैचित् प्रयोजनायागच्छति किम् ? । लोके - [[अशाम्यत्क्रूव्याधीन्निवर्तयितुकामः|अशाम्यत्-क्रूर-व्याधीन् निवर्तयितु-कामः]] - [[अशाम्यात्क्रूर|अशाम्यत्-क्रूर]]-व्याधीन् - कदाप्य् अवधि-शून्यता-पत्रयादीन् । श्रीमता नीलमणिसदृश-विग्रहेण - [[नीलमणिवच्छ्रमहरेण|नीलमणिवच्-छ्रमहरेण]] सुकुमारेण विग्रहेण । अत्रागमनम् आवश्यकं चेत् तेन विग्रहेण सहागमनं कर्तव्यं किम् ? । मन्-मनः - तेन सुकुमारेण विग्रहेण संसारे संचरतीति जानतो मम मनः । भ्रामयितुम् आगतः - [[म्यत्क्रूरव्याधीन्-|अशाम्यत्-क्रूर-व्याधीन्]] निवर्तयितु-कामः - लोके - आगत इति वा ॥ ६ ॥
 
@@ -104,7 +103,7 @@ Bewildered is my mind whether any evil shall on Him befall.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — नित्यसूरियों की प्रीति के विषय वैकुण्ठ नाथ, इस संसार में उस रूप के साथ आकर संचार कर रहे हैं तो मैं दुःखी न होकर और क्या करू ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -168,5 +167,92 @@ Bewildered is my mind whether any evil shall on Him befall.
 \(i\) The Lord’s exquisite charm is such as to excite the fear, (needless, of course, in that holy Land of the Celestials in Heaven) in regard to His safety. As elucidated, time and again, such an attitude stems from the inordinate love borne by them for the Lord whose rare charm and effulgence, just like all good things loved and longed for, excite, rightly or wrongly, fears regarding their durability. Such being the case, it is no wonder, the Āḻvār grew apprehensive of the safety of the Lord, who has come down, in all His splendour, to this dark land of dirt and devilry.
 
 \(ii\) The Celestials, referred to, in the first line of this song, are the ‘Nitya Sūrīs’, the ever-free angles in heaven, as distinguished from the ‘Muktas’, the souls that reached heaven, after emancipation from the bondage of birth and rebirth, that dreadful cyclic operation. Unlike the latter, the former have the unique distinction of never having prostituted and defiled their head and tongue by bowing before the unworthy and singing their praise.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr says “sarvESvaran who is mercifully present in paramapadham to be cared by nithyasUris who have pure knowledge and devotion, has descended in this samsAram to eliminate the disease of bondage for all AthmAs here, causing fear in my heart”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram, when asked “Why are you fearing for emperumAn like this? Isn’t he the protector of all?” AzhwAr says “even when he is in paramapadham, enjoyed by nithyasUris, he is of the nature that one fears for his safety unnecessarily; why would I not fear for him when he appears with such form in this world?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as said in “*nakinkara:*“, in any stage)  
+paNiyA – not to bow to (anyone’s foot for any reason)  
+amarar – nithyasUris’ (who are not ruled by anyone \[other than emperumAn\])  
+paNivum – (natural, fitting their nature) humility  
+paNbum – their qualities (such as gyAna (knowledge), prEma (love) etc)  
+thAmEyAm – being the target himself  
+aNi – in the form of ornaments  
+Ar – having enjoyability  
+Azhiyum – divine chakra  
+sangum – divine conch  
+Endhum – holding (to be enjoyable for such nithyasUris)  
+avar kANmin – see him
+
+(while such caring nithyasUris are present)  
+ulagil – in this world  
+thaNiyA – occurring without reduction  
+vem – causing great heat  
+nOy – diseases (in the form of avidhyA (ignorance), karma (virtues and vices), vAsanA (impressions), ruchi (taste) and prakruthi sambandham (bondage))  
+thavirppAn – to eliminate  
+thiru – opulence (of perfect beauty, tenderness etc to be enjoyed by such nithyasUris)  
+Ar – having  
+neela maNi – like a blue gem  
+mEniyOdu – with divine form
+
+(thinking “what will happen to this beautiful form?”)  
+en – my  
+manam – mind  
+sUzha – to be bewildered  
+varuvAr – descends in this samsAram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran himself remains the target for the humility and qualities of nithyasUris so that they need not bow to (anyone else), is holding the divine chakra and divine conch in the form of ornaments to be enjoyed by them; to bewilder my mind, such emperumAn descends in this samsAram with the opulent, blue gem like divine form to eliminate the never-reducing diseases which cause great heat.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNiyA amarar* – Unlike others, nithyasUris never had any scope to bow to anyone. They are unlike those who previously worshipped inapt persons, atoned for such acts one fine day, atoned thinking as in thirukkurundhANdagam 12 “*azhukkudambu echchilvAy*” (dirty body \[bowing to others\] and contaminated mouth \[praising others\]) and eventually bowed to the apt persons \[emperumAn, pirAttis, AchAryas\]; that is those who did not engage in praising or serving others. With this, nithyasUris are differentiated from mukthAthmAs.
+- *paNivum paNbum thAmEyAm* – For their subservience and qualities such as gyAna (knowledge), emperumAn remains the target.
+- *aNi Ar Azhiyum sangamum Endhum* – While emperumAn holds the divine weapons, these divine weapons appear like all ornaments, and manifest his divine form to the nithyasUris; the nithyasUris would fear unnecessarily and perform mangaLASAsanam (well-wishing prayers) to him. Even they go through the same emotions as I do.
+- *avar kANmin* – It is such emperumAn who descends into this fearful abode. Is he coming here for his own benefit?
+- *ulagil thaNiyA vennOy … thavirppAn* – The never ending thApa thrayam (three types of sufferings viz Adhi baudhika (caused by other creatures), Adhi dhaivika (caused by divine/natural forces), Adhi Athmika (caused by self)).
+- *thiru neela maNi Ar mEniyOdu* – With invigorating, very tender form resembling a blue gem. Even if he decides to descend here, should he descend with such divine form?
+- *en manam* – My mind which has understood that he is roaming around in this samsAra with such tender form.
+- *sUzha varuvArE* – one who descends to make my mind spin in bewilderment.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१३ वण्णमामणिश्शोदियै अमर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७९ - १३</summary>
 
 वण्णमामणिच्चोदियै यमरर्दलैमगऩै,  
@@ -34,7 +33,7 @@ they will reach the feet of the highest one:
 श्रेष्ठवाद दिव्यनीलमणिय प्रकाशवुळ्ळवनन्नु, नित्यसूरिगळ ऒडॆयनन्नु, श्रीकृष्णावतारियन्नु, सर्वेश्वरनन्नु कुरितु सॊबगिन तिरुक्कूरुहूरिन शठगोपनु रचिसिद तमिळिन पाशुर मालॆयाद ऒन्दु साविरदल्लि ई हन्नॆरडु रागदिन्द कूडिद हन्नॆरडु तिरुनामगळ हाडु सर्वेश्वरन तिरुवडिगळन्नु तप्पदॆ सेरिसुवुदु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वर्ण-श्री-मणि-[[मासुरं|भासुरं]] [[सुरपति|सुर-पतिं]] [[दीर्घ|दीर्घं]] विमुक्तं नते
 कृष्णं प्रत्य् उदिते ऽति-रम्य-[[कुरुका राजच्छ ठारातिना|कुरुका-राजच्-छठारातिना]] ।
@@ -44,9 +43,10 @@ they will reach the feet of the highest one:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारत्नावली  
-नीलश्रीमणिवर्णमच्युतमिमं ज्योतिः परं सूरिणां नाथं कृष्णमुदारमेव कुरुकानाथ इशठारि मुनिः । प्राप्तुं चाह सहस्रमुत्तमकृतिं तत्रापि च द्वादश- श्री नामप्रतिपादकन्तु तदिदं पादौ हरेः प्रापयेत् ॥  
-अथ द्वितीयशतके
+नील-श्री-मणि-वर्णम् अच्युतम् इमं ज्योतिः परं सूरिणां  
+नाथं कृष्णम् उदारम् एव [[कुरुकानाथश्यतारिर्मुनिः|कुरुका-नाथः शठारिर् मुनिः]] ।  
+प्रापं चाह सहस्रम् उत्तम-कृतिं तत्रापि च द्वादश  
+श्री-नाम-प्रतिपाद[[कन्नु तदिदं|कं तु तद् इदं]] [[पाद्|पादं]] हरेः प्रापयेत् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -259,24 +259,125 @@ Lustrous like the blue gem grand, Chief of *Amarars* (celestials)
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र!! वण्ण - वर्णकान्तियुळ्ळ, मामणि - श्लाम्यवाद नील रत्नद, शोदि-तेजस्सुळ्ळ ज्योतियनन्नु, अवर‌- नित्यसूरि गळिगॆ, तमकन् - शिखरवादवनन्नु, कण्णनै-श्री कृष्णरूपियादव नन्नु, नॆडुमालै (ई प्रकार) अश्रितरल्लि अत्यन प्रीतियुळ्ळ भगवन्न नन्नु, र्तॆ कुरुकॊर् शडकोर्प-रम्यवाद कुरुकापुरियल्लि अवतरिसिद श्री शठारिमुनियु, पट्टिय माडिद (रचिसिद), तमिमा-द्राविड प्रबन्नरूपवाद मालॆयाद, आयिरत्तु- सहस्रपद्य मालॆयॊळु पल्-गानानुगुणवागि, पत्नि रुनामप्पाट्टु - (केशवादि) द्वादश नाम सङ्कीर्तनरूपवागिरुव, इवॆ पन्निरण्णु म... ई हन्नॆरडु पद्य गळू, अण्णल्-सर्वॆश्वरन, ता- पादगळन्नु, अजैविक्कुम्-सेरु वन्तॆ माडुवुवु.
+[[प्र!!|प्र॥]] वण्ण-वर्ण-कान्तियुळ्ळ, मामणि-[[श्लाम्यवाद|श्लाघ्यवाद]] नील-रत्नद, शोदि-तेजस्सुळ्ळ [[ज्योतियनन्नु|ज्योतियन्नु]], अवर‌-नित्य-सूरिगळिगॆ, तमकन्-शिखरवादवनन्नु, कण्णनै-श्री कृष्ण-रूपियादवनन्नु, नॆडुमालै-(ई प्रकार) [[अश्रितरल्लि|आश्रितरल्लि]] [[अत्यन|अत्यन्त]] प्रीतियुळ्ळ [[भगवन्न नन्नु|भगवन्तनन्नु]], र्तॆ [[कुरुकॊर्|कुरुकूर्]] शडकोर्प-रम्यवाद कुरुकापुरियल्लि अवतरिसिद श्री शठारिमुनियु, पट्टिय-माडिद (रचिसिद), तमिमा-[[द्राविड प्रबन्नरूपवाद|द्राविड-प्रबन्ध-रूपवाद]] मालॆयाद, आयिरत्तु-सहस्र-पद्य-मालॆयॊळु, पल्-गानानुगुणवागि, पत्नि रुनामप्पाट्टु-(केशवादि) द्वादश-नाम-सङ्कीर्तन-रूपवागिरुव, इवॆ पन्निरण्णुम्-ई हन्नॆरडु पद्यगळू, अण्णल्-सर्वॆश्वरन, ता-पादगळन्नु, [[अजैविक्कुम्|अणैविक्कुम्]]-सेरुवन्तॆ माडुवुवु.
 
-ता॥ नीलमणिवर्णनागियू, दिव्यतेजोमयनागियू, नित्य सूरीश्वरनागियू इरुव भक्तवत्सलनाद श्री कृष्णनन्नु स्तोत्र माडलु, श्री कुरुकापुरीवास रसिकराद श्री कठारिमुनिवररु रचिसिद सहस्र द्राविड पद्य मालॆयॊळु ई केशवादि द्वादशनाम सङ्कीर्तन रूपवाद हन्नॆरडु पद्यगळु गानमाडुववरिगॆ आ सर्वॆश्वरन पादार निन्न प्राप्तियन्नुण्टुमाडुवुवु ऎन्दु तात्पय्य. 
-(1-ev-2011)- 
-ते केशवाभिमततामभजन हन्य ! ये मामका इति वदन्नधिसमं सः तस्य स्वरूपगुणचेष्टितवाचिनाम. 
-भूत-द्विष मुखरो मुमुदे मुनीन्न । 
-(-ev-a-811)- 
-सर्वादिस्सर्वनाथ भुवनजननीवल्लभाश्रितार्थि 
-विष्य गा, स्वाति दीपो विमतनिरसनस्साङ्घिसक्तिदायी । विश्वास्त्र, वामनाङ्ग विभवरसदसा 
-निर्वाहयोग्य- 
-स्वार्थ हो बळ्ळमोक्ता स्वजनहिततया द्वादकाख्याभिरचे 
-(ई सप्तमदशकद सारांश. 
-ई दशकदल्लि श्री शठारिमुनिवररु, तम्म कुलदवरॆल्ला श्री भगव श्रीयतमरादरॆन्दु सन्नुष्टरागि, तम्म कृतज्ञतॆयन्नु केशवादि द्वादशनामसङ्कीर्तनरूपदिन्द हन्नॆरडुपद्यगळल्लि वर्णिसि फलश्रुति यन्नू हदिमूरनॆय पद्यदल्लि सूचिसि इरुत्तारॆ. 
-अष्टम दशक.
+[[P196]] ता॥ नील-मणि-वर्णनागियू, दिव्य-तेजोमयनागियू, [[नित्य सूरीश्वरनागियू|नित्य-सूरीश्वरनागियू]] इरुव भक्त-वत्सलनाद श्री-कृष्णनन्नु स्तोत्र माडलु, श्री-कुरुकापुरी-वास-रसिकराद श्री [[कठारिमुनिवररु|शठारिमुनिवररु]] रचिसिद सहस्र-द्राविड-पद्य-मालॆयॊळु ई केशवादि-द्वादश-नाम-सङ्कीर्तन-रूपवाद हन्नॆरडु पद्यगळु गानमाडुववरिगॆ आ सर्वॆश्वरन [[पादार निन्न|पादारविन्द-]]प्राप्तियन्नुण्टुमाडुवुवु ऎन्दु [[तात्पय्य.|तात्पर्य.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In this end-stanza, the Lord’s love, intense and unlimited, for His devotees is emphasised. This provides the impetus for the Lord looking upon His devotees as His sole objects of enjoyment. Contact with this decad (Tiruvāymoḻi) is enough to render one, such a beloved devotee of Lord Kēcavaṉ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end – AzhwAr says “This decad (thiruvAimozhi) itself will facilitate those who learnt it to reach the divine feet of emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains attainment of bhagavAn as the result of this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNNam – having beautiful complexion  
+mA – most expensive  
+maNi – blue gem’s  
+chOdhiyai – having radiance like a bright light
+
+this beauty,  
+amarar – for nithyasUris (eternally free souls who are residents of paramapadham)  
+thalai maganai – being the great leader who is incomprehensible (even for such nithyasUris)  
+kaNNanai – being the one (as krishNa) who enjoys his own devotees  
+nedumAlai – to reach emperumAn who is having great love (which is the cause for enjoying his devotees)  
+then – beautiful  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+paNNiya – sung  by  
+thamizh mAlai – woven together in thamizh (dhrAvida) language which can be pursued by all without any restriction  
+AyiraththuL – in the thousand pAsurams  
+paNNil – fitting in the tune  
+panniru nAmap pAttu – which are focussed on the twelve divine names of emperumAn  
+ivai panniraNdum – these twelve pAsurams  
+aNNal – sarvESvaran (supreme lord)  
+thAL – divine feet  
+aNaivikkum – will facilitate attainment
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, leader of the beautiful AzhwArthirunagari has sung, among the thousand pAsurams which are woven together in thamizh (dhrAvida) language which can be pursued by all without any restriction – these twelve pAsurams which are nicely fitting in tune and are focussed on the twelve divine names of emperumAn who resembles an expensive radiant blue gem that is having beautiful complexion and brightness for the joy of nithyasUris; these pAsurams themselves will facilitate one to attain the divine feet of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaNNam …* – One who is having a form which resembles an expensive precious gem which has beautiful complexion.
+- *vaNNa mA maNich chOdhiyai* – vaNNam – colour; mA – blackish blue; it can also indicate emperumAn having the radiance of a blackish-blue gem.
+
+Further, those who enjoy this beauty is explained.
+
+- *amarar thalaimaganai* – Even if the whole of paramapadham try to enjoy his beauty, his beauty cannot be comprehended – such great bhagavAn.
+- *kaNNanai* – He appeared as krishNa so that the residents of this material realm too can enjoy.
+- *nedumAlai* – He has such great love that when he pursues someone, he does not stop at that individual, but extends his love to all those who are related to that individual.
+- *then kurugUrch chatakOpan paNNiya* – This is unlike *vEdham* which has no creator; this has greater glories even compared to vEdham which is considered as apaurushEyam (not created by an individual) due to the greatness of the author, that is AzhwAr \[In arumpadham, some pramANams are cited which highlight the importance of a literature based on the author. “*brahmavAdhinO vadhanthi*” (spoken by the knowers of brahmam), “*sa hOvAcha vyAsa: pArASarya:*” (thus spoke vyAsa, the famous son of parASara), “*yadhvai kincha manuravadhath thadhbhEshajam*” (whatever spoken by manu is medicine) – if that is the case for rishis et al, what to speak of the words of AzhwAr?\]. These pAsurams thrive in divine music.
+- *panniru nAmap pAttu* – These pAsurams are sung based on the divine names of vishNu which are an important symbol for vaishNavas \[Divine names are recited/remembered while applying the thirumaN/thilak on twelve parts of our body\].
+
+What do these twelve pAsurams lead to?
+
+- *aNNal thAL aNaivikkum* – will help one be united with the divine feet of sarvESvaran; one’s relationship with this decad, will make one “*kESavan thamar*” (devotee of kESava).
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram, AzhwAr explained that all those who are related to him and those who are related to them are pursued by bhagavAn like he himself was pursued by bhagavAn.
+- In the second pAsuram, he mercifully explained that bhagvAn’s action was due to his being nArAyaNa (being connected to everyone as the lord) and explained the meaning of that “*nArAyaNa*” word.
+- In the third pAsuram, he explained the reason for emperumAn pursuing them.
+- In the fourth pAsuram, he explained that emperumAn transformed AzhwAr to constantly enjoy him.
+- In the fifth pAsuram, he explained that because of emperumAn making AzhwAr enjoy him, emperumAn’s splendour grew.
+- In the sixth pAsuram, he explained that emperumAn pursued AzhwAr due to his nirhEthuka krupai (unconditional grace).
+- In the seventh pAsuram, he explained that emperumAn bestowed a mind/heart that will constantly enjoy him.
+- In the eighth pAsuram, he explained that emperumAn bestowed not only a pure mind, he also removed the earlier evil mind/heart.
+- In the ninth pAsuram, he explained that emperumAn entered AzhwAr’s heart so that AzhwAr can enjoy his auspicious qualities always.
+- In the tenth pAsuram, he explained that emperumAn engaged AzhwAr’s senses too which are the hurdles in enjoying emperumAn.
+- In the eleventh pAsuram, he explained that such emperumAn became fully focussed on him.
+- In the twelfth pAsuram, he explained that only those like AzhwAr who saw emperumAn by emperumAn’s grace can see him and those who try with their own efforts cannot see him.
+- In the end, he explained the result for this decad and completes the decad.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

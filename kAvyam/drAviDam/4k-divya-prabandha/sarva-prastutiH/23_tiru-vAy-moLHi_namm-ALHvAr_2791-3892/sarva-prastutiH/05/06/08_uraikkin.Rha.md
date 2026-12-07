@@ -1,7 +1,6 @@
 +++
 title = "०८ उरैक्किन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९५ - ०८</summary>
 
 उरैक्किऩ्ऱ मुक्कट्पिराऩ् याऩे ऎऩ्ऩुम्  
@@ -18,7 +17,7 @@ title = "०८ उरैक्किन्ऱ"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कीर्त्यमान-त्रिनयनः उपकारको ऽहम् एवेति वदति, कीर्त्यमान-दिङ्मुखो [[अहमेति|अहम् इति]] वदति, कीर्त्यमानामराश् च अहम् एवेति वदति, कीर्त्यमानामरेशो ऽहम् एवेति वदति । कीर्तयन्तो मुनयश् च अहम् एवेति वदति, कीर्तनवन्-मेघवर्णः आविष्टः स्यान् ननु, कीर्तयन्तीनां लोक-स्थानां किं वदामि कीर्तयन्त्या मम कोमल-भास्वल्-लतायाः ॥ ८ ॥
 </details>
@@ -41,7 +40,7 @@ gossiping about my beautiful vine-like daughter?
 “हॊगळल्पडुव मुक्कण्णनॆम्ब दैववु नाने” ऎन्नुत्ताळॆ. “स्तुतिसल्पडुव चतुर्मुखनू नाने” ऎन्नुत्ताळॆ. “हेळल्पडुव देवतॆगळु नाने” ऎन्नुत्ताळॆ. “प्रसिद्धनाद अमराधिपतियाद देवेन्द्रनू नाने” ऎन्नुत्ताळॆ. “हॊगळल्पडुव महर्षिगळू नाने” ऎन्नुत्ताळॆ. “लोकप्रसिद्धनाद मुगिलवण्णनु बन्दु आवाहनॆगॊण्डिद्दानो हेगो? हेळुत्तिरुव \(निन्दिसुत्तिरुव\) लोकिगरिगॆ एनु हेळलि? हीगॆल्ला हेळुत्तिरुव सुन्दरियू कोमलळु आद बळ्ळियन्तिरुववळू आद नन्न मगळ विषयदल्लि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ब्रूते [[विदृगीशः|त्रि-दृग्-ईशः]] ख्यातो ऽहम् इतीयं
 ब्रूते चतुरास्यः ख्यातो ऽहम् इतीयम् ।
@@ -114,13 +113,13 @@ What the Nāyakī brings out here is that the Supreme Lord is the Internal Contr
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 [[जत्प्रधाना|जगत्-प्रधानाः]] ब्रह्मादयो मदधीना इति वदतीत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 कीर्त्यमान-वेदे [[भगवद्विभूतेविस्तरतः|भगवद्-विभूतेः विस्तरतः]] प्रतिपादन-स्थलेषु वा अर्थवाद-प्रकरणेषु वा तामस-पुराणेषु वा कीर्त्यमानः स्व-गोष्ठ्या उपकारको रुद्रो मद्-अधीन इति वदति । "रुद्राणां शङ्करश् च अस्मि" (गी॰ १०.२३) इति ईश्वरस्य प्रकारतयोच्यमान इति वा । कीर्त्यमान-दिङ्मुखः - "विरूपाक्षाय ब्रह्मणः पुत्राय ज्येष्ठाय श्रेष्ठाय" (छान्दोग्ये) इत्य् उक्त-प्रकारेण तस्यापि जनकत्वेन प्रमाण-प्रसिद्धश् चतुर्मुखो मद्-अधीन इति वदति । अमराः - ब्रह्मणा सृष्टाः, नित्य-सृष्टे निर्वाहकत्वेन शास्त्रेषु कीर्त्यमाना दश प्रजापतयो ऽपि मद्-अधीना इति वदति । कीर्त्यमानामरा इति - "ब्रह्मा दक्षादयः" (वि॰ पु॰ १.२२.३१) इति भगवत्-प्रकारत्वेनोच्यमाना इति वा । कीर्त्यमानामरेशः - "न किर् इन्द्र ! त्वदुत्तरः"[^6_8_4] इति कीर्त्यमान इत्य् अर्थः । "देवानामस्मि वासवः" (गी॰ १०.२२) इति प्रकारतयोच्यमान इति वा । मुनयश् च - वेदार्थं स्मृत्वा, जगत्-कर्तव्यानि वदन्तो मन्वादयश् च [[मद- धोना|मद्-अधीना]] इति वदति । मेघवर्णः - "नीलतोयदमध्यस्था" (तै॰ ना॰) इति [[वर्ष कबलाहकत्वेनोच्यमान|वर्षक-बलाहकत्वेनोच्यमान]] इति वा । वार्ताभिधान-समर्थः, आकण्ठं जलं पीत्वा, विद्युन्निर्घोष-चाप-सहितः आगच्छन् मेघ इव विग्रह-सौन्दर्यवान् सर्वेश्वर आगत्याविशत् किम् ? न जानामि । कीर्तयन्तीनां लोक-स्थानाम् - कानिचिद् वक्तव्यानीत्य् एव, "वक्तुं योग्यानि, न योग्यानि" इति चानवलोक्य "वद वदेति" व्याकुलयन्तीनां लौकिकीनां युष्माकम् अहं किं वदामि ? कीर्तयन्त्या इत्यादि - तद् अप्य् उक्त्वा पारयेयं किल यदि वार्तां न ब्रूयात् । अति-लौकिक-वार्तायाः [[सुकुमारत्वाददुःखसहायाः,|सुकुमारत्वाद् अदुःख-सहायाः,]] "पति-संयोग-सुलभं वयः" (रा॰ अ॰ ११८.३३) इति - उपघ्न-सम्मेलन-योग्य-परिपाकाया अस्याः वर्तमानां दशाम् । कोमल-भास्वल्-लतायाः - उद्गच्छत्-पल्लव-सौन्दर्यायाः मम सुतायाः । कोमलेत्य् अनेन - सौकुमार्यम् उक्तम् । लतेत्य् अनेन - "पति-संयोग-सुलभं वयः" इत्य् उक्त-प्रकारेणैकेनो[[पनकण्टकेन|पकण्टकेन]] मेलन-करणे ऽधः पतन-योग्य-परिपाकः उक्तः ॥ ८ ॥
 
@@ -129,7 +128,7 @@ What the Nāyakī brings out here is that the Supreme Lord is the Internal Contr
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरी पुत्री, 'जगत में प्रधान ब्रह्मरुद्रादि देव भी मेरे अधीन हैं' ऐसा कहती है; यह
 विषय, इस गाथा से वर्णन किया जा रहा है ।
@@ -188,5 +187,101 @@ What the Nāyakī brings out here is that the Supreme Lord is the Internal Contr
 ता॥ त्रिणेत्रनाद ईश्वरनु नाने ऎन्दू, चतुर्मुखनाद ब्रह्मनु नाने ऎन्दू, देवतॆगळॆल्ला नाने ऎन्दू, देवेन नाने ऎन्दू, ऋषिगळॆल्ला नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. इवळन्नु नीलमेघवर्णनाद स्वामियु आवेशिसि इरबहुदष्टॆ ! ई 
 लताङ्गिय व्यापारगळन्नु एनॆन्दु निमगॆ वर्णिसलि ? 
 याने यॆन्नु,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, parAnguSa nAyaki‘s mother says “My daughter says that brahmA et al who are explained as primary deities of the universe in SAsthram, are at her disposal”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uraikkinRa – explained (as a form of bhagavAn in “*saSiva:*“)  
+mukkaN – three-eyed  
+pirAn – rudhran who is famously known as ISvaran  
+yAnE – is my prakAram (form)  
+ennum – she said;  
+uraikkinRa – explained (as in “*sabrahmA*“)  
+thisai mugan – chathurmukha (four-faced)  
+yAnE – is my form  
+ennum – she said;
+
+(in the same manner)  
+uraikkinRa – explained (as bhagavAn’s wealth, as in “*dhakshAdhaya:*“)  
+amararum – dhEvas who are the ten prajApathis (progenitors)  
+yAnE – are my forms  
+ennum – she said;  
+uraikkinRa – explained (as in “*sEndhra:*“)  
+amarar kOn – indhra (who is the lord of thirty three crore dhEvathAs)  
+yAnE – is my form  
+ennum – she said;  
+uraikkinRa – explained (as in “*dhEvarishINAm cha nAradha:*“)  
+munivarum – rishis (sages)  
+yAnE – are at my disposal  
+ennum – she said;  
+uraikkinRa – explained (in vEdhAnthams as in “*neela thOyatha madhyasthA*“)  
+mugil – dark like a black cloud  
+vaNNan – one who is having a form  
+ERak kolO – is this how he has entered her?  
+uraikkinRa – who are telling (“tell us” repeatedly)  
+ulagaththIrkku – you who are part of this world  
+uraikkinRa – who is not speaking according to the limits of this world  
+en – my  
+kOmaLam – tender  
+oN – attractive  
+kodikku – for my daughter who is like a creeper which falls on the ground, when there is no support  
+ivai – these qualities  
+en – what  
+sollugEn – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “the three-eyed rudhran, who is explained in SAsthram and is famously known as ISvaran, is my prakAram (form)”; she said “chathurmukha who is explained in SAsthram is my form”; she said “the dhEvas who are explained in SAsthram and are the ten progenitors are my forms”; she said “indhra who is explained in SAsthram is my form”; she said “the rishis who are explained in SAsthram are at my disposal”; is this how he, who is explained in SAsthram and is having a black-cloud like dark form entered her? What shall I say about the qualities of my tender attractive daughter who is not speaking according to the limits of this world and is like a creeper which falls on the ground, when there is no support, to you who are all all part of this world?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uraikkinRa mukkatpirAn* … – My daughter is saying – rudhran who is explained in portions of vEdham where bhagavAn‘s wealth is elaborately explained, in portions where simple glorifications are present as well as in thAmasa purANams (the purANams in the mode of ignorance), and who helps his own group, is at my disposal. Alternative explanation – He is explained as a prakAram (form) for ISvara (bhagavAn) as said in SrI bhagavath gIthA 10.23 “*rudhrANAm SankaraSchAsmi*” (I am Sankara among the rudhras).
+- *uraikkinRa thisai mugan …* – She said – as said in sAma vEdham “*virUpAkshAya brahmaNa: puthrAya jyEshtAya SrEshtAya*” (the first and best son of brahmA, with deformed eyes), brahmA who is popularly known through vEdham as the father of such rudhra is also at my disposal.
+- *amarar* – She said – the ten primary progenitors, who were created by brahmA, and are explained in SAsthram as those who are responsible for routine creation related activities are all at my disposal.
+- *uraikkinRa amarar* … – Also means that, as said in “*brahmadhakshAdhaya:*” (brahmA, dhaksha et al), those progenitors who are forms of bhagavAn.
+- *uraikkinRa amarar kOn …* – Saying that she is indhra as said in rig vEdham “*nakirindhravadhuththara:*” (Oh indhra! there is none superior to you). Also said as the one who is explained as a form of bhagavAn as said in SrI bhagavath gIthA 10.22 “*dhEvAnAmasmi vAsava:*” (I am indhra among dhEvas).
+- *munivarum …* – She said – those manu et al who meditate upon the meanings of vEdham and instruct what is to be done by those residents of the universe, are at my disposal.
+- *mugil vaNNan* … – As said in “*neela thOyatha madhyasthA*” (like a lightning amidst a dark cloud). Did sarvESvara who appears like a laden dark cloud which absorbed the water, making huge sound and lights, and who is having a beautiful form, enter her?
+- *uraikkinRa ulagaththIrkku* – What shall I say to you worldly people who do not discriminate between what can be expressed and cannot be, and keep insisting to answer you?
+- *uraikkinRa ulagaththIrkku* – Had she mercifully not spoken I would have explained about her. “*kOmaLam”* indicates her tender nature. “*kodi*” indicates her \[tender\] age where she does not sustain herself without a proper support just as a creeper does not stand on its own as said in SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi samyOga sulabham vaya:*” (Seeing my age which is apt to get married to a man).
+</details>
 </details>
 </details>

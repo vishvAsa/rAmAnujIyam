@@ -1,7 +1,6 @@
 +++
 title = "०२ कुमिऱुमोशैविऴवॊलित्तॊलैविल्लिमङ्गलम् कॊण्डुपुक्कु,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८८ - ०२</summary>
 
 कुमुऱु मोसै विऴवॊ लित्तॊलै  
@@ -18,7 +17,7 @@ title = "०२ कुमिऱुमोशैविऴवॊलित्तॊ�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > संकीर्ण-ध्वन्य्-उत्सव-ध्वनि-युक्तं तुलैविल्लिमङ्गलं नीत्वा प्रवेश्य,  
 > अमृत-मृद्-वालापां यूयं युष्मद्-आशा-नाशं व्यघटयत ।  
@@ -42,7 +41,7 @@ and her eyes are filled with tears and she melts with love for him:”
 आर्भटदन्तिरुव गद्दलदिन्दलू, उत्सवकालद नानाबगॆय कोलाहलदिन्दलू तुम्बिरुव तॊलैविल्लि मङ्गलवॆम्ब दिव्यक्षेत्रक्कॆ अमृतदन्तॆ मृदुमधुरवाद मातिनवळाद इवळन्नु \(तायन्दिरे\) नीवु करॆदुकॊण्डु होगि, प्रवेशिसि, निमगॆ इन्निवळ आशॆयिल्लदन्तॆ इवळन्नु अट्टितॊलगिसिदिरि. इवळु भ्रमॆगॊण्डवळन्तॆ निल्लुत्ताळॆ. मत्तु देवदेव, सर्वेश्वर, ऎन्नुत्ताळॆ. नडुगुव \(अदुरुव\) बायिन्दलू, कण्णुगळल्लि नीरन्नु तुम्बिसि हरिसुत्तलू, स्वाधीनतप्पिदवळागि, कृशगॊण्डु, करगि होगुत्तिद्दाळॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नीत्वैनां तुलविल्लिमङ्गलम् इत-ध्वानं प्रविश्योत्सवोद्-
 घुष्टं स्वादु-सुधा-गिरं व्यघटयन् स्वत्वाद् भवत्यो ऽस्पृहम् ।
@@ -114,13 +113,13 @@ From her eyes and keeps she withering down..
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 तद्-ग्रामे नीत्वा प्रवेशयन्त्यः, उत्सवे प्रवेशयेयुः किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[संकीर्णदृवन्युत्सववनियुक्तम्|संकीर्ण-ध्वन्य्-उत्सव-ध्वनि-युक्तम्]] - "तेषां पुण्याह-घोषो ऽथ गम्भीरो मधुर-स्वनः । अयोध्यां पूरयामास तूर्य-नादानुनादितः[^528_1] ।" इत्य् अध्येतॄणाम्, सङ्कीर्तनं कुर्वतां, गायतां, प्रबन्धं विज्ञापयतां च चाक्षर-शब्दार्थानभिव्यक्तिः मिथो मिश्रीभूय वर्धमानो यो ध्वनिः तद्-विशिष्टो यः उत्सव-कोलाहल-शब्दः तद्-विशिष्टम् । पापिष्ठा अहम्, एष ध्वनिः श्रोत्रं गतश् चेत् नीत्वा निवृत्तिः खलूचिता । इदं स्थलम् "बालायाः बाधकम्" इत्य् आक्रोशतीव भवति ध्वनिः । तं ग्रामम् उत्सवं तत्रत्यानां कोलाहलं च अवलोक्य इमां नीत्वा प्रविशन्त्यो ऽपि सन्ति किम् ?[^528_1] नीत्वा प्रवेश्य - अस्याम् अजानन्त्यां युष्माभिर् एव नीत्वा प्रवेश्य । अमृत-मुद्-आलापाम् - अयम् आलापः शृण्वतां नित्यत्वं देयात् । एतां भोग्यां वाणीं न शृणुथ भाग्यहीना भवथ किल यूयम् । एतद् उक्तं भवति - अस्मिन् ग्रामे प्रवेशानन्तरम् एताभिः सहालापं तत्याज इति । "मधुरा मधुरालापैर्" इति भवति । एतद्-श्रवणे ऽभिलाषवान् लब्धवान् । [[मृद्वा लापाम्|मृद्-आलापाम्]] - अमृतात् व्यावृत्तिः । श्रवणयोग्यं न भवति किलामृतम्; [[रस्यर्तकस्य|रस्येतरस्य]] शब्दस्य समानधर्मः स्यात्, मार्दवम् अस्यैव । यूयं युष्मदाशा-नाशं व्यघटयत - अस्याः आलापं शृण्वन्त्यो यूयम् एव युष्मन्मार्गे यथा इयं नागच्छेत् तथा ऽकुरुत । स्तम्भ-शालि-सदृशा तिष्ठति - "स्तब्धो ऽसि" इतिवत्, अनुभाव्य-विषयम् अनुभवितुम् अशक्ता स्तिमिता तिष्ठति । "स्तब्धो ऽस्य् उत[^528_2]" इत्य् उक्त-प्रकारेण, परिपूर्ण-ज्ञानवत् तिष्ठति इति वा । अन्यत्रेयम् - इयम् एतद्-उपरि वार्तां वदति चेत् । देव-देवोपकारक इत्य् एवम् अत्र पश्यति चेद् अपि विस्मृति-शून्यामराधिपतिर् अत्रागत्य सुलभो जातः इत्य् एव प्रतिपत्तिं करोति । नायकस्य परत्वेन जितां सतीं वार्ताम् अभिदधाना -
 
@@ -136,7 +135,7 @@ From her eyes and keeps she withering down..
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उस दिव्य क्षेत्र में ले जाने वाली माताओं को, क्या उत्सव में प्रवेश कराने ले जाना था ?
 यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
@@ -199,5 +198,100 @@ From her eyes and keeps she withering down..
 मत्तू, नित्यसूरिगळिगॆ अधिपतिगळाद विश्वक्केनादिगळिगू स्वामि यु, ऎने ऎन्दे निमियुम्नायॊडु-मधुर स्वरवुळ्ळ (परिहासवुळ्ळ) बायियुळ्ळव ळागि, कणकळ नी‌ल्‌क- कण्णुगळल्लि नीरु तुम्बिकॊण्डु, नॆक्कु -शिथिलॆ यागि, ऒतिनु-शानॆयागि, करॆयु-द्रवीभूतॆ यागुत्तिद्दाळॆ.
 
 ता॥ उत्सवकोलाहलद घोषवुळ्ळ श्रीवरधमब्बलपुरक्कॆ इवळन्नु करॆदुकॊण्डु होगि बिट्टु अमृतदन्तॆ सरसभाषणवुळ्ळ इवळ मेलॆ निमगॆ आशॆयिल्लदन्तॆ माडिकॊण्डिरि. इवळु हुच्चु हिडिदन्तॆ भान्सॆयागि निन्तिरुवळु मत्तु देवदेवाधीश्वरनॆन्दु तन्न मधुर स्वरदिन्द अवनन्ने कीर्तनमाडुत्त, कण्णु नीरु तुम्बि कॊण्डु शिथिलॆयागि, द्रवीभूतॆयागुत्तिद्दाळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAnguSa nAyaki‘s friend says “Would any one bring her to thiruththolaivillimangalam during festivals?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s friend says “You have brought her to the great festival at thiruththolaivillimangalam where dhEvapirAn who is enjoyed by nithyasUris, is mercifully residing, and let her slip away”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kumiRum – profound  
+Osai – having many different sounds  
+vizhavoli – having grand festivities  
+tholaivillimangalam – in thiruththolaivillimangalam  
+koNdu – brought  
+pukku – entered  
+amudham – nectar-like relishable  
+men – tender  
+mozhiyALai – parANguSa nAyaki who is having \[such tender\] speech  
+nIr – you (who know the sweetness of her speech)  
+umakku – for you  
+Asai – desire (for that sweet speech)  
+inRi – due to not having  
+agaRRinIr – made her lose your relationship;
+
+(How did you come to know about our losing relationship with her?)  
+ivaL – she  
+thimir koNdAl oththu – like being proud  
+niRkum – remained silent;  
+maRRu – (if she speaks) otherwise  
+dhEvar – nithyasUris who are divine beings  
+dhEvar – vishvaksEna et al who are leaders  
+pirAn – the benefactor who lets them enjoy  
+enRE – only utters those words reflecting  
+nimiyum – curved  
+vAyodu – having mouth  
+kaNgaL – eyes  
+nIr – tears  
+malga – to overflow  
+nekku – being broken  
+osindhu – weakened  
+karaiyum – melted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You brought parANguSa nAyaki who is having nectar-like relishable and tender speech and entered thiruththolaivillimangalam which is having grand festivities with many different profound sounds, due to not having desire (for such sweet speech), and made her lose your relationship; she remained silent as if being proud; otherwise she is having a curved mouth which only utters those words reflecting the benefactor who lets vishvaksEna et al who are leaders of nithyasUris who are divine beings, enjoy him. She has overflowing tears in her eyes, being broken, weakened and melted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kumiRum Osai vizhavoli* – The grand festivities have the reverberating sounds of those who recite vEdham, those who sing classical music, those who sing songs, those who recite pAsurams etc which make it impossible for one to distinguish among letters, words and meanings as said in SrI rAmAyaNam ayOdhyA kANdam 6.8 “*thEshAm puNyAhagOshOtha gambhIra madhurasvana: \| ayOdhyAm pUrayAmAsa thUryAnAdhAnunAdhitha: \|\|*” (The sound of vEdha manthram recitations of the vaidhikas along with the sound of the musical instrument thUriya, spread everywhere in ayOdhyA). My goodness! Should one not retain their daughters on hearing this sound! It appears that the sound implies “this place will take away your child”. Seeing the town, the residents of the town and the festivities which are enjoyed there, would any one bring her there?
+- *koNdu pukku* – You knowing well about her and still bringing her there.
+- *amudha men mozhiyALai* – Her speech is such that, it will give immortality to those who listen to that \[implies that those who listen to thiruvAimozhi will reach paramapadham and will not return\]. You have become unfortunate not to hear her speech. That is, after entering thiruththolaivillimangalam, she stopped talking to them. Her speech is as described in SrI rAmAyaNam sundhara kANdam 66.15 “*madhurA madhurAlApA*” (one who is beautiful and speaking sweet words). One who desired to listen to her speech, acquired her.
+- *men mozhi* – Difference from amrutham (nectar). amrutham cannot be heard; it can only be tasted. Tenderness is only present in this \[her speech\].
+- *nIr umakku Asai inRi agaRRinIr* – You who have heard her speak and have let her slip from you.
+- *thimir koNdAl oththu niRkum* – She remained silent being unable to enjoy the enjoyable emperumAn as said in “*sthabdhOsi*” (stunned). Also explained as having become fully enlightened and remained silent as said in “*sthabdhOsyutha*” (stunned).
+- *maRRu ivaL* – If she speaks anything more now …
+- *dhEva dhEva pirAn enRE* – Even while seeing emperumAn here she only thinks “the lord of nithyasUris who doesn’t have any ignorance, appeared here being easily approachable”. Is it possible to redeem her, whose speech matches emperumAn’s supremacy?
+- *enRE nimiyum* – Starting to speak about his simplicity saying “Such great emperumAn is manifesting such simplicity here”, she will be unable to complete the words, and have her lips twirl. With twirling lips and teary eyes.
+- *nekku* – becoming broken
+- *osindhu* – becoming overwhelmed with emotions
+- *karaiyum* – melted to become fluid.
+- *nekku osindhu kariyumE* – As the bank will lose its form during a great flood after loosening and giving up its strength, parAnguSa nAyaki too melted to be not seen in her whole form.
+</details>
 </details>
 </details>

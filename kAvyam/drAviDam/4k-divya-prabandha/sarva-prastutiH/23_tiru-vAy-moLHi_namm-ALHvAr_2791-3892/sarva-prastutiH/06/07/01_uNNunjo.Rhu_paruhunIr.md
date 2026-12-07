@@ -1,7 +1,6 @@
 +++
 title = "०१ उण्णुञ्जोऱु परुहुनीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०९ - ०१</summary>
 
 उण्णुञ् जोऱु परुगुनीर्  
@@ -18,7 +17,7 @@ title = "०१ उण्णुञ्जोऱु परुहुनीर्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भुज्यमानम् अन्नं पीयमानं जलं चर्व्यमाणं ताम्बूलं च सर्वं कृष्णः, स्वाम्य् एवेत्य् एवम् उक्त्वोक्त्वा नेत्रयोर् जलानि प्रवहन्त्या । भूमौ तस्य गुणान् सम्पद्-समृद्धिमद्-ग्रामं पृष्ट्वा निश्चितं मद्-बाल-मृग्या गन्तव्यो ग्रामस् तिरुक्कोलूर् एव ॥ १ ॥
 </details>
@@ -39,7 +38,7 @@ and will surely go to Thirukkoḷur:”
 उण्णुव अन्नवू, कुडियुव नीरू, मॆल्लुव वीळॆयवू, ऎल्लवू अत्याकर्षकनाद भगवन्तने ऎन्नुत्त ऎन्नुत्तले, कण्णुगळल्लि नीरन्नु हरिसुत्ता, भूलोकदल्लि कीर्ति सम्पत्तु सौन्दर्यादिगळु अतिशयवागिरुव अवनिरुव दिव्यदेशवन्नु केळिकॊळ्ळुत्तले, सत्यवागियू, ऎळॆयजिङ्कॆयन्तिरुव नन्न मगळु सेरिद ऊरुतिरुक्कोळूरु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भोज्यान्नं पेय-तोयं निखिलम् [[अपिं|अपि]] तथा चर्व्य-ताम्बूलम् एतत्
 कृष्णो ऽस्मन्-नाथ एवेत्य् अधि-नयन-युगं च्योतद्-अश्रु-प्रवाहम् ।
@@ -121,13 +120,13 @@ Gone to Tirukkōḷūr where resides the Lord, grand and majestic.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 स्वोदर-जननेनास्याः असाधारण-स्वभावेन चेतः निर्गतायाः अस्याः गन्तव्यो ग्रामस् तिरुक्कोलूर् इत्य् अध्यवस्यति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 "भुज्यमानम् अन्नं पीयमानं जलं चर्व्यमाणं ताम्बूलं च सर्वं कृष्णः" — इयं तत्र गत्वैकम् आस्य-दघ्नं[^7_1_1] जलम् अन्वेषमाणा गता किम्? अत्र स्थिति-काले ऽन्नपानादिना धृतिम् आसाद्य तत्र गत्वा तेन [[धतुं|धर्तुम्]] गता किम्? "अहम् अन्नम् अहम् अन्नादः" (तै॰ भृ॰ १०, १ उन्मस्तकम्) इति तिष्ठद्भिर् अपि परं गन्तव्यं किम्? "अन्नं, जलं, ताम्बूलम्" इति नालं किम्? "भुज्यमानम् अन्नम्" इति रीत्या विशेषणानाम् एतेषां तात्पर्यं किम्? इति चेत्, "आशा-समये तत्-तत्-वस्त्व् इव पुष्प-व्याप्तालक-भाराया भुजः" (द्राविडकारिकायाम् । स॰ ४.७.२) इति सो ऽप्य् अवदत् किल; तथैव । एतान्य् अप्य् अनभिमतानि स्युः कुत्रचिद् अवस्थायाम्, अत एतान् अभिमति-समये यथा भवेयुस् तथा सर्वदाऽस्य भगवद्-विषय एवेति वक्तुं विशेषणानि धारक-पोषक-भोग्यानि सर्वाणि । सर्वं कृष्णः — "वासुदेवः सर्वम्" (गी॰ ७.१६) इति वदति सर्वं कृष्ण इति तिष्ठति । भुज्यमानम् इत्य् उक्तत्वात् — अन्नस्य भोजनेन हासो भवेद् इति — अस्याः निरन्तरं भोजन-योग्यत्वं च ज्ञायते । "निरन्तर-व्यापारवच्-छार्ङ्गवतो ऽनादि-गुणात् समीचीन-मनः! निरन्तरं भोजनं भुङ्क्ष्व" (तिरुवि॰ २) इत्य् उक्तम् । निरन्तरं भोक्तव्यम्, ह्रास-शून्यं चेदं किल; "तत्-तत्-कालेषु मम अतृप्तामृतम्" (स॰ २५१४) इति, "गृह्यमाने ऽक्षयम् आनन्द-प्रवाहम्" इति किल तिष्ठति । स्वाम्य् एव — अत्राननुरूपं किमपि नास्ति, एतत् सर्वं प्राप्त एव भवति, एतत् सर्वं प्राप्त एव भवति । अस्याः सन्निधिर् एव अलम् अस्माकम् । इत्य् एवम् उक्त्वोक्त्वा — एतद् विना किञ्चित "धारकम्" इति तिष्ठेच् चेत् किलान्यत् किञ्चिद् वदेत् । एतद् एव निरन्तरम् उक्त्वा । एकदा इदम् उक्त्वा पश्चाद्-भोजन-निद्रादिना काल-क्षेप-करण-योग्यो विषयः न भवति । [[नेत्रयोजनानि|नेत्रजलानि]] प्रवहन्त्या — आसां भुज्यमानम् अन्नं पीयमानं जलं चर्व्यमाणं ताम्बूलं च भवति । अस्या मुखेन किलासाम् जीवनम् । स्वस्या जीवनार्थं गच्छन्त्य् अस्माकं जीवनम् आदाय गच्छेत् किम्? एकस्मिन् भगवद्-गुण-विद्धे नेत्र-जलेन तिष्ठति, तम् अवलोकमानेन स्थातव्यम् इदम् एवोचितम् । "नेत्रे रोदन-जले स्यन्दमाने व्याकुलीभवतो वर्धताम्" इति — चेतनाश् चेन् मङ्गलाशासनं कुर्युः । वेदान्ती, "पिल्लै-तिरु-नरैयूर्-अरैयर्-सकाशे त्रिवारं सहस्रगीतिं श्रुतवान्, तत्र मयैकापि वार्ता न ज्ञाता; एक दशकं प्रस्ताव्य स शिथिलीभूय नेत्रयोर् जल-पूर्णस् तिष्ठेत्, तत्-स्थितिं स्मरंस् तिष्ठेयम्" इति वदेत् । "आह्लाद-शीत-नेत्राम्बुः" — विरहेणोष्णीभूय निस्सरच्-छोकाश्रुमान् न भवति, भगवद्-अनुभव-जनित-हर्ष-प्रकर्षेण [[शीतलनेत्रजल- वात्|शीतल-नेत्र-जलत्वात्]]। पुलकीकृत-गात्रवान् देहे सर्वत्र रोमाश्रितो भवति । पर-गुणाविष्टः = भगवद्-गुणाविष्टः, देवाविष्ट (पेरियति॰ अ॰ ७८, विष्णुतत्त्वे) इव । सः, "सर्व-देहिभिर् द्रष्टव्यः" स देह-परिग्रहं कृतवतां सर्वेषां द्रष्टव्यः । देह-परिग्रहस्य प्रयोजनम् एतद्-अवलोकनम् एव । सदा द्रष्टव्यः सदा दर्शनं कर्तुम् एको देश-विशेषो ऽन्विष्य गन्तव्यः किम्? अनन्ताळ्वान् शोलकुलान्तक-ग्रामे कृषिं कृत्वा तिष्ठन्तम् एकं श्री-वैष्णवम् अवलोक्य, "भवतो ग्रामः कः?" इत्य् अपृच्छत्, "मम ग्रामस् तिरुक्कोलूर्" इत्य् अपृच्छत्, "ततो ऽत्र किमर्थम् आगतः?" इत्य् अपृच्छत्, "देह-यात्रायाः निर्वाहाभावाद् आगतः" इत्य् अवदत्, "तत्र गर्दभं चारयित्वा जीवितुं न शक्नोषि, स्थिरं जीवनं विहायाऽऽगतवान् असि किले"त्य् अवदद् इति श्रुतम् । "कृष्णः स्वाम्य् एव" इत्य् एवम् उक्त्वोक्त्वा नेत्रयोर् जलानि प्रवहन्त्या — अनेन भावना-प्रकर्षेण प्राप्तिवत् स्थितत्वाद् आनन्दाश्रु निस्सरतीति वा; अनेनानुसन्धानेन नेत्र-जलं प्रवहन्त्य् इति वा । [[भूमौत्यादि|भूमाव् इत्यादि]] — भूमौ — गन्तव्यो ग्रामस् तिरुक्कोलूर् एव । आकाशे[^7_1_1] एको ग्रामो विशेषणीयो न भवति किल । तस्य गुणान् सम्पद्-समृद्धिमद्-ग्रामम् — तस्य कल्याण-गुणान् निरवधिक-सम्पद्-समृद्धिमतो ग्रामं च । "सो ऽश्नुते सर्वान् कामान् सह ब्रह्मणा" (तै॰ आ॰ १) इति स तद्-गुणान् च विशेषेण यथा प्राप्या भवन्ति तथा तेनादृतो देशश् च प्राप्यान्तर्गतो भवति । तस्य गुणान् तस्य कल्याण-गुणान् । ते च तस्य स्वविषये नैच्येन याः स्थितयस् ताः । सम्पद्-समृद्धिमद्-ग्रामम् — परमपदं सभा भवति तथाऽभिमत-विषय-लाभ-स्थलं किल ग्रामो भवति । "किं कार्यं सीतया मम" (रा॰ यु॰ ४१.४) किल । परमपदापेक्षयाऽऽश्रित-वास-स्थानं किल ग्रामो भवति, तन्मनसः प्रियश् च । सम्पद्-समृद्धिमत् — प्रणय-धारायां विदग्ध इति वा । इदानीं वैदग्ध्यं नाम — स्वस्य वास-स्थलं यथेयम् आगच्छेत् तथाऽस्याः विनाशनम् । पृष्ट्वा — "तिरुक्कोलूर् कति दूरे तिष्ठति" इति संमुखम् आगतान् पृष्ट्वा, तेषु "एतावद् दूरे तिष्ठति" इति वदत्सु तद् एव मार्गे पाथेयं कृत्वा गच्छति । "पाथेयं पुण्डरीकाक्ष" इत्यादि । पुष्पस्य विकास-समये छविवत् "तिरुक्कोलूर् कति दूरे [[तिहुती 'ति|तिष्ठती'ति]]" प्रश्न-समये श्रीमद्-आस्यस्य छविं न पश्यामीति भोः! श्रीमाताऽवसीदति । मद्-बाल-मृग्या गन्तव्यो ग्रामस् तिरुक्कोलूर् एव — ममोदरे जन्मना, अस्याः प्रकृत्या च तं ग्रामं विना न गच्छेद् इत्य् आह । मातृ-मार्गम् आदायैव स्वभावा निश्चेतव्याः । स्वामिनो दर्शनम् अन्तरा धृतावशक्तः सन्न् आगच्छतीति श्रीभरतसूरिं जानन्न् एव, त्रिकालज्ञ ऋषिरपि, "कच्चिन् न दुष्टो [[व्रजसो|व्रजसि (रा॰ अ॰ ८५.७)]" इति = मातरं पुरस्कृत्य विवादं वादयित्वा तं वनं प्रेषितवांश् चेत्, पुनश् च "उदरे ऽधो व्रणं[^7_1_5_2] भवती" ति तत्र गत्वा बाधितुं न मनोरथयसि? इति पृष्टवान् किल; तस्य प्रकारेषु दृश्यमानेष्व् अपि मातृ-सम्बन्धेन शङ्कितवान् किल । पदार्थ-स्वभावान् आदाय दश-दशैव[^7_1_1] निमित्तानि ज्ञातुं शक्नुवन्ति भिल्लाः; तथापि, स्व-सीमायाम् अयम् आगत इति हृष्टः सन् "दासस्य कुग्रामम् अविशः किल" इत्य् अवदन्[^7_1_2] । तथापि, राजानो वन्यानां सीमायां प्रवेश-वेलायां पृष्ट्वा किल प्रविशेयुर् इती"वासारं सारं च अभिधाय, मातुः पन्थानम् अनुसन्धाय शङ्कितवान् श्रीगुहो ऽपि । तथेयम् अपि स्वोदरोत्पत्ति-प्रयुक्त-शुद्धैव हेतुना "तिरुक्कोलूर् एव गच्छेद्" इति निश्चिनोति, रामास्त्रं लक्ष्यं न त्यजेत् तथा मम सुता प्रविशेत् तम् एव ग्रामम् इत्य् आह । बाल-मृग्या — अस्याम् अवस्थायाम् अस्याः लज्जापनयने तद्-ग्राम-वर्तिनैव भवितव्यम् । मद्-बाल-मृग्या — क्रम-प्राप्त्य्-अक्षमा स्व-मातरम् एवम् अनवलोक्य त्वरिताऽगच्छत् किल । गन्तव्यो ग्रामः — दवावरुद्धस् तटाकम् उद्यानं चान्विष्य यथा गच्छेत्, संसार-रूपे मरु-भूमौ दवाग्नाव् अवरुद्धस्य अभिमत-स्थलानि तटाकवद् उद्यानवच् च । गन्तव्यो ग्राम इत्य् उक्तत्वात् — प्रविष्टां गन्तव्यो ग्राम इत्य् उक्तम् । श्रीभाष्यकारो दक्षिण-देशं गच्छन्, संमुखम् आगच्छन्तीं वनितां काञ्चिद् अवलोक्य "कुतः?" इत्य् अपृच्छत्, "तिरुक्कोलूर्-ग्रामाद्" इत्य् अवदत्, "तं ग्रामं गता वनिता अपि निवर्तेरन् किम्?" इत्य् अवोचत् । मद्-बाल-मृग्या — भूमौ गन्तव्यो ग्रामस् तिरुक्कोलूर् एव — इदं निश्चितम् — अनया गच्छन्त्या प्रवेश्यो ग्रामः तिरुक्कोलूर् एव, इदं निश्चितम् । अत्र ग्रामे बालान् अपश्यन्तः मन्दिरे मृगयेरन् किल ॥ १ ॥
 
@@ -138,7 +137,7 @@ Gone to Tirukkōḷūr where resides the Lord, grand and majestic.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस गाथा में, शठकोपनायिका की मां, अपनी पुत्री होने, एवं इस के विलक्षण स्वभाव के कारण, यह निश्चय करती हैं कि - यह कुमारी, घर से निकल कर तिरुक्कोलूर दिव्य देश को ही गई है; यह विषय, कहा जा रहा है ।
 
@@ -205,5 +204,105 @@ Gone to Tirukkōḷūr where resides the Lord, grand and majestic.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ भोज्यवाद अन्नवू, पेयवाद जलवू, अगियबेकाद ताम्बूलवू-सर्ववू श्रीकृष्णने (नन्न स्वामिये) ऎन्दु अनेका वृत्ति हेळि, कण्णुगळल्लि नीरु तुम्बिकॊण्डु, भूमियल्लि अवतरिसिद अवन कल्याणगुणगळन्नू अवन ऊरन्नू कीर्तनवाडि विचारिसुत्त, ई तरुण हरिणीसदृशॆयाद नन्न कनैयु प्रवेशिसुव ऊरु तिरुक्को रे, (इदु निश्चय.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, as parAnguSa nAyaki‘s mother does not see her daughter in her palace, since she is her own daughter and knowing about her nature, determines that she would have gone to thirukkOLUr only.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki‘s mother firmly says “She would have gone to thirukkOLUr which is the abode of krishNa who is the dhAraka (sustenance), pOshaka (nourishment), bhOgya (enjoyment) etc”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNNum – To be continuously consumed to sustain oneself  
+sORum – rice \[food\]  
+parugum – To be drunk to nourish oneself by quenching the thirst  
+nIr – water  
+thinnum – to be consumed for pleasure  
+veRRilaiyum – betel leaves  
+ellAm – all objects (which give sustenance, nourishment and enjoyment)  
+kaNNan – being krishNa, the son of vasudhEva as said in SrI bhagavath gIthA 7.19 “*vAsudhEva sarvam*” (Everything is krishNa)  
+em – for me  
+perumAn – he who is the lord  
+enRu enRE – repeating many times
+
+(due to his absence)  
+kaNgaL – eyes  
+nIrgaL – tears  
+malgi – overflow  
+maNNin uL – in the earth (where he descended to manifest himself to his devotees)  
+avan – his  
+sIr – qualities such as saulabhya (easy approachability), saundharya (beauty), sauSeelya (simplicity) etc  
+vaLam – due to abundance of consorts  
+mikkavan – one who is complete  
+Ur – town  
+vinavi – \[probing about\] not just thinking about it herself (due to overwhelming love, asking others as if being ignorant, to have good companion during the journey)  
+en – due to being my daughter  
+iLam – young  
+mAn – due to being at the ignorant age, like a deer, she cannot go far;
+
+(she will go and)  
+pugum – enter  
+Ur – town  
+thirukkOLUrE – thirukkOLur only;
+
+(this is)  
+thiNNam – certain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter repeats many times “krishNa, my lord who is the son of vasudhEva as said in SrI bhagavath gIthA 7.19 “*vAsudhEva sarvam*” , is the food which is continuously consumed to sustain myself, water which is drunk to nourish me by quenching the thirst and betel leaves which are consumed for pleasure, and all other objects”.  Saying this with overflowing tears, probing about the qualities such as saulabhya, saundharya, sauSeelya etc and the earthly town of emperumAn who is complete due to having abundance of consorts, due to being my daughter and at the ignorant age, like a young deer, she cannot go far; it is certain that she entered thirukkOLUr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan* – Did she go searching for a greater experience! Did she survive with food and water here and go searching for emperumAn to sustain herself! For those who live as said in thaiththirIya upanishath “*ahamannam … ahamannAdha:*” (I am the food and I am the consumer of food – residents of parampadham are enjoyed by emperumAn and they in turn enjoy emperumAn), is it necessary to go anywhere else? Is it not sufficient to say “*sORu, thaNNIr, veRRilai*“? What is the need for the qualifying words such as “*uNNum, parugum, thinnum*“? thiruvaLLuvar too said in kuRaL 1105 “*vEtta pozhudhil avai avai pOlumE thOttAr kadhuppinAL thOL*” (Her shoulders which are decorated with flowers, give the pleasure I need, then and there) (That is – the food, water, betel leaves when in need, give a lot more pleasure than normally – this is how the dear shoulders of the beloved person will feel). Similarly, these objects will sometimes be undesirable; to AzhwAr, bhagavath vishayam (matters relating to bhagavAn) will always feel like the desirable state of these sustaining, nourishing and pleasure giving objects.
+- *ellAm kaNNan* – She feels everything is krishNa as said in SrI bhagavath gIthA 7.19 “*vAsudhEva sarvam*” (Everything is krishNa). Since it is said “uNNum sORu” (food being consumed, present tense), it appears that other food will reduce in quantity when consumed, and this food (bhagavath vishayam) will never reduce in quantity even if consumed. It is said in periya thiruvandhAdhi 78 “*kaNai nANil OvAth thozhil sArngan thol sIrai nannenjE OvAdha UNAga uN*” (Oh good heart! Enjoy the unending qualities of emperumAn who is valorously engaged with his endless arrows and bow). This (bhagavath vishayam) can be consumed endlessly and will never dry up; this is as said in thiruvAimozhi 2.5.4 “*appozhudhaikkappozhudhu en ArAvamudham*” (my unending nectar for every moment) and in thiruvAimozhi 4.7.2 “*koLLa mALA inba veLLam*” (endless ocean of bliss to consume).
+- *emperumAn* – There is nothing in this list, which he can’t be. He himself, the apt lord, remains these to me. Just her presence is sufficient for us \[mothers\].
+- *enRu enRE* – Only if she considers something else capable of sustaining her, she will talk about something else. Reciting this only. He is not such \[inferior\] matter that she can recite about him once and then engage in eating, sleeping etc.
+- *kaNgaL nIrgaL malgi* – This is their \[mothers’\] “*uNNum sORu, parugu nIr, thinnum veRRilai etllAm*“. They sustain just by seeing her face. Should she who has gone to sustain herself take away our sustenance? When a person is too immersed in bhagavath vishayam with flowing tears, isn’t it apt just to see him? If one is a chEthana (sentient being), one should perform mangaLASAsanam (pray for well-being) to such persons as said in thiruviruththam 2 “*azhunIr thuLumba alamaruginRana vAzhiyarO*” (she is stumbling upon with tears in her eyes due to separation from her lord; long live!). nanjIyar mercifully used to say “I heard thiruvAimozhi from piLLai thirunaRaiyUr araiyar thrice; I don’t remember anything from that; but, when he starts explaining a pAsuram, he would become weak and start crying and I would remember that posture fondly”. SrIvishNu thathvam SlOkam is explained here: *AhlAdha SItha nEthrAmbu –* Unlike the hot tears due to separation, these are cool tears due to enjoying bhagavAn; *pulakI krutha gAthravAn* – having goosebumps all over the body; *paraguNAvishta:* – being immersed in bhagavAn’s qualities as being possessed by good spirits; such person is *sarva dhEhibi: dhrashtavya:* – to be seen by everyone who has a body. The whole purpose of accepting a body is to see such a person; *sadhA dhrashtavya:* –  Should one go to paramapadham to constantly see \[bhagavAn as said in *sadhA paSyanthi*\]? When ananthAzhwAn saw a SrIvaishNava who was working in a farm land in chOzhakulAndhagan (a village), he asked “which is your native place?” and he replied “my native place is thirukkOLUr”. ananthAzhwAn asked “Why did you leave that town and come here?” and he replied “I could not have my livelihood there”. ananthAzhwAn said “Could you not herd some donkeys there and live there? You have lost the eternal livelihood \[emperumAn\]”.
+- *kaNNan emperumAn enRu enRE kaNgaL nIrgaL malgi* – This could be understood as joyful tears due to immense experience; or it could be overflowing tears due to constant meditation.
+- *maNNinuL* … – In this earth, thirukkOLUr is the apt place to reach. In paramapadham, a particular place need not be specifically mentioned \[since everything is enjoyable there\].
+- *avan sIr vaLam mikkavan Ur* – The town which has his auspicious qualities and unlimited wealth. As said in thaiththirya upanishadh Anandhavalli “*sOshnuthE sarvAn kAman saha brahmaNA*” (He experiences all auspicious qualities of bhagavAn who is omniscient) as one has emperumAn and his qualities as goal, the abodes which are dear to him are also part of the goal.
+- *avan sIr* – His auspicious qualities. That is, those qualities which he manifests to attract her.
+- *vaLam mikkavan Ur* – While paramapadham is the grand assembly, the abode where he acquires what he desires is the real abode! It is said in SrI rAmAyaNam yudhdha kANdam 41.4 “*kim kAryam sIthayA mama*” (What is the use of bringing sIthA back \[at the cost of losing of sugrIva\]”. Even more than paramapadham, the abode of his devotees is his real abode and that which is well fitting for his divine heart.
+- *vaLam mikkavan* – Also known as very capable in loving affection. That is, he made her give up her residence and come all the way to his abode.
+- *vinavi* – Asking those who cross her “how far is thirukkOLUr?’, they said “it is just close by” , she uses those \[comforting\] words as pastime during her journey. “*pAdhEyam puNdarikAksha nAma sankIrthanAmrutham*” (Chanting of the divine names of the lotus-eyed lord is the food/pastime during the journey). Her divine mother is grieving because when she asks “How far is thirukkOLUr”, her divine lips are lacking freshness \[due to the grief of separation\].
+- *en iLa mAn pugumUr thirukkOLUrE* – Due to having been born as my daughter and due to her nature, the mother is certain that she would have gone to thirukkOLUr only. One will naturally inherit the qualities of one’s mother. Even the omniscient bharathwAja rushi \[though this is said by SrI guhap perumAL, since bharathwAja rushi too has same thoughts, here it is said to be the rushi’s words\] saw SrI bharathAzhwAn who cannot sustain himself without SrI rAma, and said as in SrI rAmAyaNam ayOdhyA kANdam 85.7 “*kachchin na dhushtO vrajasi*” (Are you coming with any evil intent? I have doubts in your intent seeing your great army), based on the qualities of his mother \[kaikEyi\] and asked him “You have sent him to the forest; are you following him here to trouble him further thinking ‘if perumAL (SrI rAma) survives, it is like a tumour in the lower abdomen'”; though he saw bharathAzhwAn’s mood, he doubted him due to his mother’s nature; hunters perfectly determine the scenario on observing the nature of the objects; so, when SrI bharathAzhwAn entered their region, he felt happy and said “you have come to this abode of the servitors”; still, he thought “when kings enter the region of hunters, they would only do so for enquiry” and spoke to SrI bharathAzhwAn with both humility and authority and doubted him due to his mother’s nature. Similarly, the divine mother too, considering parAnguSa nAyaki being her daughter, is certain that she would have entered thirukkOLUr only. Would SrI rAma’s arrow miss its target \[it would certainly capture her daughter\]! So, she says “my daughter’s destination is thirukkOLUr only”.
+- *iLa mAn* – While eliminating the shyness from her who is very young, it should be emperumAn there!
+- *en iLa mAn* – One who did not follow the rules. \[Also\] She rushed to thirukkOLUr disregarding her own tender nature.
+- *pugum Ur* – Just as a person who got caught in a forest fire, would run towards pond and garden, for the one who is caught in the forest fire in the desert land of samsAram (material realm), the divine abodes which are dear to emperumAn (dhivya dhESams) are the ponds and gardens. Since it is said as “pugum Ur”, it is implied that those who enter this town will never return. When emperumAnAr (bhagavath rAmAnujar) went on a pilgrimage down south \[from SrIrangam\], he saw a girl coming out of thirukkOLUr and asked “Where are you coming from?” and she replied “from thirukkOLUr”. He mercifully said to her “Would any girl who entered this town, leave from there!”. My daughter certainly went to thirukkOLUr – I am sure about it. When children are lost, people will go straight to the temple to find them there \[such a wonderful abode of emperumAn\].
+</details>
 </details>
 </details>

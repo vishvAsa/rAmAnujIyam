@@ -1,7 +1,6 @@
 +++
 title = "०३ मादवनॆन्ऱदेकॊण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६९ - ०३</summary>
 
 मादवऩॆऩ्ऱतेगॊण् डॆऩ्ऩैयिऩियिप्पाल्बट्टदु,  
@@ -38,7 +37,7 @@ and he, Govindan, is my father:
 ’माधव’ ऎन्दद्दन्ने मुख्यवागिट्टुकॊण्डु, नन्नन्नु इन्नुमेलॆ इहजीवनक्कॆ सम्बन्धिसिद यावुदॊन्दु कॆडकू सेरगॊडॆ ऎन्दु, नन्न ऒळहॊक्कुअल्लिये इद्दुकॊण्डु, क्रूरवाद देहक्लेशवन्नु नाशपडिसुव अमृतस्वरूपनागि, कॆन्दावरॆयन्तॆ कण्णुळ्ळवनागि, बॆट्टदन्तॆ दृढवागि, कश्मलवू निरुपयोगवू इल्लद कल्लुसक्करॆयादवनु नन्न स्वामियाद गोविन्दने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 उक्तं माधव ! हेति केवलम् इदं स्वालम्ब्य मे [[ऽन्तस्थितिं|ऽन्तस्-स्थितिं]]
 प्राप्तो ऽवद्य-समागमं पुनर् इतस् संवारयन् सर्वदा ।
@@ -48,10 +47,10 @@ and he, Govindan, is my father:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्वोद्भतिनाभितलपार्श्वनिवासशीलो  
-घाताऽपि सृष्टिकृदसौहि हृरोऽपि हन्ता ।  
-द्वितीयशतकम् ।  
-युक्तश्श्रियोरसि निजाद्भुतशीलवृत्तै - स्सर्वान्तरात्मकतयाऽस्त्यभितः प्रसिद्धः ||
+[[सत्य!|सत्यं!]] माधव-नाम-कीर्तन-बलात् [[ताय मम श्रीध|?? मम श्री-धरः]]  
+[[नानादोष'तिं|नाना-दोष-ततिं]] [[प्रहन्नु मसि मे चित्र प्रविश्|प्रहन्तुम् अपि मे चित्तं प्रविश्य]] स्वयम् ।  
+[[सर्वाप्रशमप्रभुः|सर्वार्थ-प्रशम-प्रभुः]] [[कॆल|किल]] सुधा-पूरो [[७ब्बने नद्रिप्राय|??]]  
+[[इहेकुण्णशरधिर्गोनिन्न वाच्युतः|इहेक्षु-?? गोविन्द एवाच्युतः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -212,20 +211,9 @@ My nectar, Candy flawless, stands like a rock (firm and solid).
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र! ऎ गोविर्न-ननगोस्कर कृष्णनागि अवतरिसिद, ऎर्मा नन्न स्वामियाद, मादर्व-श्रीयःपतियु, ऎन्नदे - ऎन्दु नानु हेळिद उक्ति मात्रवन्ने कॊट्टु-व्याजवागि माडिकॊण्डु, ऎन्नै- नन्नन्नु, इनि-इन्नु मेलॆ, इन्साल् पट्टदु- मेलॆ बरुव कालवॆल्ला, अव‌ळ्‌-अविद्यादि दोषगळु, यादुम्-यावुवू, शे‌कडे सेरुवन्तॆ अवकाश कॊडॆनु ऎन्नु-ऎन्दु सङ्कल्पिसि, ऎण्णॆ उळ् पुकुनु इरुन्नु नन्न मनस्सिनल्लि प्रवेशिसिद्दु, तीदु तिळिदमाडिद दुष्ट कृत्यवन्नू, अवम्-प्रामादिकदोषवन्नू, कॆडुक्कु-नाशपडिसुव, अमुदम् – अमृतदन्तॆ इरुववनु, शिव तामरैक्षण् - कॆन्दावर यन्तॆ इरुव कण्णुगळुळ्ळ, कुम् पर्वतदन्तॆ इरुव उन्नत शरीर 
+[[प्र!|प्र॥]] ऎ गोविर्न-ननगोस्कर कृष्णनागि अवतरिसिद, ऎर्मा-नन्न स्वामियाद, मादर्व-[[श्रीयःपतियु|श्रियःपतियु]], ऎन्नदे-ऎन्दु नानु हेळिद उक्ति-मात्रवन्ने कॊट्टु-व्याजवागि माडिकॊण्डु, ऎन्नै-नन्नन्नु, इनि-इन्नु मेलॆ, इन्साल् पट्टदु-मेलॆ बरुव कालवॆल्ला, अव‌ळ्-अविद्यादि-दोषगळु, यादुम्-यावुवू, शे‌कडे-सेरुवन्तॆ अवकाश कॊडॆनु ऎन्नु-ऎन्दु सङ्कल्पिसि, ऎण्णॆ उळ् पुकुनु इरुन्नु-नन्न मनस्सिनल्लि प्रवेशिसिद्दु, तीदु-तिळिदु माडिद दुष्ट-कृत्यवन्नू, अवम्-प्रामादिक-दोषवन्नू, कॆडुक्कु-नाशपडिसुव, अमुदम्-अमृतदन्तॆ इरुववनु, शिव तामरैक्षण्-कॆन्दावरॆयन्तॆ इरुव कण्णुगळुळ्ळ, कुम्-पर्वतदन्तॆ इरुव उन्नत-शरीरवुळ्ळवनु, कोदु अवम् [[P186]] इल्-न्यूनतॆयू दोषवू इल्लद, ऎ कन्नल् कट्टि-ननगॆ भोग्यवाद सक्करॆय [[गट्टिय|गट्टियन्तॆ.]]
 
-186 
-वुळ्ळवनु, कोदु अवम् 
-द्वितीय शतक. 
-इल् न्यूनतॆयू दोषवू इल्लद, ऎ 
-कन्नल् कट्टि ननगॆ भोग्यवाद सक्करॆय गट्टिय 
-( सगर ॥ 
-सत्य! माधवनामकीर्तनबलाताय मम श्रीध नानादोष'तिं प्रहन्नु मसि मे चित्र प्रविश् स्वयम् । सर्वाप्रशमप्रभुः कॆल सुधापूरो७ब्बने नद्रिप्राय इहेकुण्णशरधिर्गोनिन्न वाच्युतः ॥ 
-महा-
-
-ता॥ ''ननगू स्वर कृष्णरूपियागि आवतरिसिद नन्न माधवनु''- ऎन्दु नानु हेळदमात्रक्कॆ नन्नल्लि याव दोषगळू इन्नु मेलॆ सम्भविसदॆ इरुवन्तॆ अवनु नन्नल्लि प्रवेशिसि ज्ञाताजित सकल दोष नाशकनागि ननगॆ अमृतप्रायनागि, कमलनेत्रनागियू पर्वतसदृश नागियू निन्तु निर्दोषवाद सक्करॆय गट्टियन्त अत्यभोग्यन 
-गिद्दानॆ. 
-مديم
+ता॥ "ननगू स्वर कृष्ण-रूपियागि [[आवतरिसिद|अवतरिसिद]] नन्न माधवनु"-ऎन्दु [[हेळदमात्रक्कॆ|हेळिद मात्रक्कॆ]] नन्नल्लि याव दोषगळू इन्नु मेलॆ सम्भविसदॆ इरुवन्तॆ अवनु नन्नल्लि प्रवेशिसि [[ज्ञाताजित|ज्ञाताज्ञात-]]सकल-दोष-नाशकनागि ननगॆ अमृत-प्रायनागि, कमल-नेत्रनागियू पर्वत-सदृशनागियू निन्तु निर्दोषवाद सक्करॆय [[गट्टियन्त|गट्टियन्तॆ]] [[अत्यभोग्यन गिद्दानॆ.|अति-भोग्यनागिद्दानॆ.]]
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -237,5 +225,113 @@ In aphorism 111 of ‘Ācārya Hṛdayam’, the learned author high-lights the 
 \(ii\) Having eradicated all the sins of the Āḻvār, root and branch, the Lord is jubilant, a fact reflected in His effulgent Person. The Lord is free from the twin flaws of (ḷ) expecting anything in return from His beneficiaries and (2) doing good to the devotees for their sake instead of for His own benefit. The candy which we know of, is exposed to two kinds of flaws, namely, use of faulty ingredients and faulty preparation. But the Lord is a flawless candy, which attracted the Āḻvār and kept him wholly absorbed in it.
 
 \(iii\) ‘*Govinda, my Lord*’—The Āḻvār thinks that the Lord incarnated as Kṛṣṇa, (Govinda), only to enthrall him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+(*mAdhavan*) AzhwAr wonders to himself “What is the aspect in me which caused emperumAn to transform me to become a vaishNava and pursue those who are related with me too?” and explains that in this pAsuram.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram – AzhwAr says “emperumAn eliminated all my defects and accepted me just for saying the name mAdhava”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr mercifully explains the favours done by emperumAn being partial towards him merely for his (AzhwAr’s) word \[of saying mAdhava\].
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. Previously AzhwAr said “*mA sadhir idhu peRRu*” (acquired this great glory); when asked the reason for this, AzhwAr says “unknowingly I had spoken the words the residents of antha:puram (private quarters of the queens)”. bhattar said in SrI guNarathna kOSam 52 “… *jAmAthA dhayithasthavEthi bhavathIsambandhadhrushtyA harim paSyEma …*” (Oh mother lakshmi! Like the residents of mithilA who loved SrI rAma due to your relationship with him, in the same manner, we who are engaged in your beautiful service too, approach sarvESvaran (lord of all) namperumAL who is called as jAmAthA (azhagiya maNavALan) and who is your lord, look at him, serve him etc. On seeing his joy during those times, we too would feel blissful \[This SlOkam is quoted to establish that the residents of antha:puram (those who serve thAyAr) would glorify perumAL\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me  
+gOvindhan – one who appeared as krishNa  
+emmAn – one who is my swAmi (lord)  
+mAdhavan – SrImAn (mAdhava – the lord of lakshmi)  
+enRadhE – considering that word (which was uttered without heart’s intent) alone  
+koNdu – having that as the reason  
+ennai – me (who does not know the difference between different utterings)  
+ini – after uttering  
+ippAl pattadhu – for the subsequent times  
+avangaL – (avam – sin/defect) defects such as avidhyA (ignorance)  
+yAdhum – completely  
+sErkodEn – will not let them approach/affect  
+enRu – vowing that
+
+for that,  
+en uL – in my heart  
+pugundhu – entered  
+irundhu – stayed there without any other thought  
+thIdhu – vices (which were committed knowingly)  
+avam – (incidental) vices  
+kedukkum – destroying  
+amudham – eternally sweet
+
+due to this union,  
+sem – reddish  
+thAmarai – lotus like  
+kaN – divine eyes  
+kunRam – letting me experience his well established divine form  
+kOdhu – the type of defect that arises due to mixing with other objects  
+avam – the type of defect that arises due to being cooked  
+il – not having  
+en kannal katti – sweet like a block of sugar
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who appeared as krishNa for me, who is my lord, considered my uttering (which was uttered without heart’s intent) of “SrImAn” (mAdhava – the lord of SrI mahAlakshmi) alone as the reason and saved me from being approached by defects such as avidhyA (ignorance) after uttering that word; vowing this, he entered into my heart, stayed there without any other thought, being eternally sweet, eliminated all my defects (which were committed knowingly or unknowingly); due to this union, he allowed me to experience his divine reddish lotus-like eyes and well-established divine form like a block of sugar without having any defects (that arise due to mixing with other objects or being cooked).
+
+For bhagavAn, there is no kOdhu (i.e., looking for some effort to do a favour) and avam (doing a favour with selfish motive).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAdhavan enRadhE koNdu* – For me, merely uttering the word “*mAdhava*“; he considered this itself as a great act of commitment. Considering that “AzhwAr knows the difference between the other names and this name” and treats that as a great thing.
+- *ennai* – me who does not know the difference between other names of emperumAn and this name.
+- *ini* – whatever time that is gone cannot be retrieved; the remaining times looked like a short duration for emperumAn. Like a chEthana (jIvAthmA – soul) feels towards bhagavAn after taking refuge of bhagavAn as said in mudhal thiruvandhAdhi 16 “*pazhudhE pala pagalum pOyina*” (I have wasted all these times), bhagavAn is having that same feeling towards me (AzhwAr) now. This is like how SrI rAma felt in SrI rAmAyaNam kishkinthA kANdam 30.3 “… *budhdhvA kAlamathIthancha mumOha …*” (SrI rAma fell unconscious thinking about how sugrIva is attached to his sense of enjoyment and the time lost in rescuing sIthA pirAtti).
+- *ippAl pattadhu* – Lost time is like water that crossed the dam, at least the water that is still there should be preserved.
+- *yAdhu avangaLum sEr kodEn enRu* – emperumAn vowing “I will not let you go through any difficult penance and suffer \[to attain me\]”. Holding on to upAyAntharams (other means such as karma yOga, gyAna yOga, bhakthi yOga etc) instead of emperumAn himself, is like entering into a river with a heavy rock tied on to oneself \[it will only drown the individual\]. avam – avidhyA (ignorance) etc., that lead to narakam (hell). emperumAn is vowing that he will not let AzhwAr leave him by (a) making him pursue other goals, (b) making him shy away considering himself to be unworthy and (c) letting him pursue other means.
+- *enRu* – vowing as done in SrI rAmAyaNam sundhara kANdam 29.10 “…*Ethath vratham mama*” (this is my vow).
+- *pugundhu* – After vowing, instead of staying away from me, he entered into my heart.
+- *irundhu* – After entering too, since there may be option to leave, like “sugrIva mahAraja mischievously closed the entrance of the cave in which vAli entered”, emperumAn stood there firmly closing all options to leave.
+- *pugundhu irundhu* – instead of having AzhwAr try to reach him, emperumAn himself entered AzhwAr’s heart and stayed there firmly.
+
+What did he do after entering?
+
+- *thIdhu avam kedukkum* – two explanations:
+  - thIdhu – all vices which were knowingly committed before thiruviruththam 1 “*poy ninRa gyAnam*“, i.e., all vices which were committed before being blessed by emperumAn with true knowledge. avam – all mistakes which were unknowingly committed after acquiring knowledge.  By these two, the hurdles which stop one from attaining bhagavAn are explained.
+  - As explained in SrI rAmAyaNam kishkinthA kANdam 33.12 “*gOgnE chaiva surApE cha chOrE bhagnavrathE thathA \| nishkruthirvihithA sadhbhi: kruthagnE nAsthi nishkruthi: \|\|*” (Atonement is explained by elders for killing cows, consuming liquor, stealing and those who slip in their vows; but there is no atonement explained for those who are ungrateful), thIdhu and avam could indicate those sins/vices which can be atoned and those which cannot be atoned \[need to be experienced without fail\].
+
+Would he give a bitter medicine to eliminate these?
+
+- *amudham* – he eliminated those vices by making me experience his sweetness.
+- *sem thAmaraik kaN kunRam* – Not sweet just for the tongue, he is sweet/delightful to the eyes as well.
+- *kunRam* – Having tall/radiant form which shines as if he has eliminated his own defects instead of eliminating AzhwAr‘s defects. As said in SrI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu manushyANAm bhruSam bhavathi dhukkitha:*” (He feels the pain of the suffering of lowest of humans) \[similarly, any joy acquired for his devotees, he would consider that joy for himself as well\].
+- *kOdhu avam il en kannal katti* – kOdhu – an object getting spoiled after mixing with another object \[like if sugar is on its own, it will stay fresh, but when it comes in contact with water, it will start deteriorating\]. avam – an object getting spoiled when it is cooked \[sugar, when it gets cooked, will start deteriorating\]. In the case of bhagavAn \[who is explained through this example of sugar\], kOdhu – favouring AzhwAr to manifest (show off) his own mercy \[it should instead be done to fulfil the natural relationship\]; avam – doing it as a help to the jIvAthmA \[it should instead be done purely for emperumAn‘s pleasure\]. He would be so sweet that one cannot imagine any other sweet object.
+- *emmAn* – my lord, who won over me fully and made me think that “there is nothing sweeter than him”.
+- *en gOvindhanE* – AzhwAr thinks that krishNAvathAram was done for AzhwAr only. periyAzhwAr thirumozhi 1.7.11 “*AtkoLLath thOnRiya Ayar tham kO*” (emperumAn who appeared to win over others as the leader of cowherd clan).
+</details>
 </details>
 </details>

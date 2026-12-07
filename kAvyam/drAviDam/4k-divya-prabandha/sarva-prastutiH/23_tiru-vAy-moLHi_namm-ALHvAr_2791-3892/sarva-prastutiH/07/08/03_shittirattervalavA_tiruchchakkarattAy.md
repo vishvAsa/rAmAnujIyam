@@ -1,7 +1,6 @@
 +++
 title = "०३ शित्तिरत्तेर्वलवा\\! तिरुच्चक्करत्ताय्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३२ - ०३</summary>
 
 शित्तिरत्तेर्वलवा\! तिरुच्चक्करत्ताय्\! अरुळाय्  
@@ -14,7 +13,7 @@ title = "०३ शित्तिरत्तेर्वलवा\\! तिर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 चित्र-रथ-संचारण-समर्थ श्रीचक्रवन्न् अनुगृहाण,  
 अनेकाद्वितीय-युगानि तानि भूत्वा तत्र वर्तमानाः । तुल्या [[उज्वला|उज्ज्वला]] बहु-पदार्था अवधि-रहिता भूत्वा विभिन्ना भूत्वा, विस्मयनीयेन तिष्ठसि त्वम् एतानि कीदृशानि विषमाणि ॥ ३ ॥
@@ -37,7 +36,7 @@ Give us your grace.
 ऎन्था विषम कृत्यगळो\! महाभारत युद्धदल्लि पाण्डवरिगॆ जयदॊरकलु मुख्यकारणवे श्रीकृष्ण. अर्जुननिगॆ सारथियागिद्दु भीष्म, द्रोण, कर्ण, मुन्ताद शक्तिशालि अस्त्रगळिन्द, बाणगळिन्द अर्जुननन्नु कापाडिद्दु कृष्णने. हागॆ अवनु कापाडिद्दू चित्र विचित्रवागि रथवन्नु नडॆसुमदरिन्दले कर्णन शक्त्यायुधदिन्द अर्जुनन्नु कापाडलु, रथवन्नु ऒन्दडियष्टु भूमियल्लि हूळिद्दु ऒन्दे साकु. अदु अर्जुनन किरीटवन्नुमात्र हारिसिकॊण्डु होयितु. पार्थसारथि ऎम्ब श्रीनाम ऎष्टु चन्द\! अदु अवनिगू प्रियवे. “सुदर्शन ऎम्ब चक्रायुधवन्नु धरिसिदवने\!” ऎन्नुत्तारॆ आऴ्वाररु. अदॆष्टु दुष्टर तलॆग ळन्नु आचक्र ऒन्दे एटिगॆ कत्तरिसित्तो\! नन्नमेलॆ कृपॆमाडो पार्थसारथी\! ऎन्नुत्तारॆ आऴ्वाररु. “चक्रधरने\! कापाडु.”ऎन्नुत्तारॆ. नाल्कु युगगळाद कृत, त्रेता, द्वापर, कलि ऎम्ब नाल्कु युगगळन्नु सृष्टिसि, अमगळन्नु ऒन्दरन्तॆ ऒन्दिल्लदन्तॆ, माडिदवनू, ऒन्दॊन्दुयुगदल्लू हलवारुबारि अवतारवन्नॆत्ति भूमि यल्लिरुव दुष्टरन्नु शिक्षिसि, भक्तरन्नु कापाडिदुदू ओ\! ऎन्था अद्भुत व्यापार? ऎन्दु आश्चर्य पडु त्तारॆ. हागे ऒन्दॊन्दु युगदल्लू असङ्ख्यात जीविगळन्नुसृष्टिसि, अमगळल्लि अन्तर्यामियागि द्दानॆ. “आदरॆ अमगळ गुणदोषगळिन्द दूरनागि नी निन्तिद्दीयॆ, इवॆल्ला ऎन्थ विषम कृत्यगळु स्वामी\!” ऎन्दु आश्चर्यपडुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 वैचित्र्य-श्री-रथ-नय-पटो ! [[श्रीत|??]]-चक्रिन् ! दयेथा
 भूत्वाऽसङ्ख्यं युग-कुलम् अथैतेषु सर्वेष्व् [[अपीहा|अपीह]] ।
@@ -90,20 +89,20 @@ The lovely things, vast and varied, all under Your control.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 कृत-त्रेतादि-युगानि तत्तत्-काले विद्यमाना देव-मनुष्यादयो ऽपि विभूतिर् यस्य तादृश इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 चित्र-रथ-संचारण-समर्थः - चित्रं यद् रथ-संचारणं तत्र समर्थः । किं तद् वैचित्र्यम् - द्रोणे व्यूह-विभागं कृत्वा द्वारम् आश्रित्य तिष्ठति, तं परिक्रम्य तस्मात् परतो रथं नीत्वा गत्वा स्थापयित्वा [[तद्वयापारस्यावकाशं|तद्-व्यापारस्यावकाशं]] चिच्छेद । भीष्मस्य कराद् बाणो दूरं गत्वा पतेत्, अर्जुनस्य हस्ताद् बाण इतः पतेत्; तस्मात्, तस्मिन् बाणं मोचयति रथं पश्चाद् दूरं नयेत्, अस्मिन् बाणं मोचयति रथं समीपे स्थापयेत् । एवं रथस्य संचारम् अभिसन्धाय - चित्र-रथ-संचारण-समर्थेत्य् उच्यते । श्रीचक्रवन् - दिवसं रात्रिं कर्तुं समर्थेन परिकरेण युक्त ! (स॰ ७७६) । [[अनेकादितीयगुणानि|अनेकाद्वितीय-युगानि]] तानि भूत्वा - कृतादीनां युगानां निर्वाहको भूत्वा । तत्र वर्तमानाः - तेषु युगेषु वर्तमानाः । तुल्या इत्यादि - तुल्यतया वर्तमानाः - विभिन्नतया वर्तमानाश् चोज्ज्वला बहु-पदार्था अवधि-रहिता भूत्वा । एकेनाकारेण समानाः, आकारान्तरेण विभिन्नाः, विलक्षणतः पदार्था अनेके ये तद्वद् इत्य् अर्थः (वि॰ पु॰ ५.१०.१३) । देव-मनुष्यादि-जात्या समानाः, व्यक्ति-भेदेन विभिन्नाः । सर्वेषाम् आत्मनां च ज्ञानैकाकारतया साम्ये ऽपि, अहं-त्वमादि-बुद्धि-भेदेन विभिन्नाः किल ते । विस्मयनीयेन तिष्ठसि त्वम् - एवं विस्मयनीयः संस् तिष्ठसि त्वम् । एतानि कीदृशानि विषमाणि - एते कीदृशा अघटनीय-घटना-व्यापाराः ॥ ३ ॥ (रा॰ आ॰ ६५.४)
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे सर्वेश्वर ! सत्य, त्रेता, द्वापर और कलियुग तथा इन युगों में विद्यमान देव-मनुष्यादि रूप विभूतिमान् होकर रहने वाले विलक्षण पुरुष आप हैं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -167,5 +166,87 @@ The lovely things, vast and varied, all under Your control.
 The thing mentioned last in the preceding song was ‘dissolution’. Speaking about dissolution, the Āḻvār would seem to have been reminded about the riddance by Lord Kṛṣṇa, of the entire mass of unwholesome burden on Mother Earth, through the annihilation of the armies in the great battle at Kurukṣetra. It is well known to every Student of Mahā-Bhārata that Lord Kṛṣṇā was the pivotal Figure around whom the whole thing revolved. The great Bhīṣma was heard to say that he would have routed the Pāṇḍavas and their soldiers, with just one arrow, but for Lord Kṛṣṇa functioning as Arjuna’s Charioteer, plying it in an amazing manner. When Arjuna’s horses were paralysed with thirst, the divine Charioteer could perform the miracle of getting water from the depth of the barren soil, by sending a shaft deep inside. Seeing this miracle, the monarchs, ranged opposite, sank down to the bottom-most depth of despair. And then, the Lord’s discus could shut out the evening Sun and induct artificial sun-set, which lulled Jayadratha, the brother-in-law of Duryodhana into a sense of false security and made him fall an easy prey to Arjuna’s revengeful arrow. Arjuna had sworn that he would avenge the death of his son, Abhimanyu, by killing his slayer, Jayadratha before sun-set that day. Mistaking the artificial sun-set induced by Kṛṣṇa by holding His discus aloft and shutting the Sun out for the real one, Jayadratha came out of his hiding place, feeling quite safe, when the Lord suddenly withdrew the discus and the sun shone again, making it easy for Arjuna to kill the enemy instantly. As regards this episode, there could arise a legitimate doubt, how the discus which is itself million times more radiant than the Sun. could, by merely shutting out the Sun, introduce darkness—‘Śudharśanaṃ Bhāskara Koṭi tulyaṃ’. Well, this is yet another miracle of Lord Kṛṣṇa.
 
 The cycle of Yugas has been going on and each yuga is characterised by a special feature, which is its key or dominant note. And then, the created world of staggering diversity and strange incompatibility is held together by the wondrous Lord betokening His Omnipotence. The Āḻvār cannot but marvel at this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “emperumAn is the one who is having the many yugas starting with kruth yuga, and all the dhEvas (celestial beings), manushyas (human beings) et al who exist in those times, as his wealth”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Being great and yet being subservient towards your followers, and while remaining as all entities starting with time, you should mercifully explain your uniqueness of being unconnected with them”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as per the situation)  
+chiththiram – in many ways  
+thEr – chariot  
+valavA – one who can conduct  
+thiruchchakkaraththAy – similarly, oh one who is having the weapon, divine chakra, which can transform day into night!  
+aruLAy – you should mercifully explain;  
+eththanai – having variations \[in yugas\] such as krutha, thrEthA, dhvApara and kali  
+Or – distinguished to be incomparable with one another  
+ugamum – being the controller of yugas  
+avaiyAy – being the time  
+avaRRuL – in it  
+iyalum – occurring  
+oththa – being the same in being the embodiment of knowledge  
+oN – having distinguished aspects such as being self-illuminating, being knowledgeable etc  
+pal – having distinguished natures as said in “*EkO bahUnAm*”  
+ulappillana – innumerable  
+poruLgaL – chith (sentient) and achith (insentient) entities  
+Ay – having them as your form  
+viyavu – for the differences (in them such as dhEva, manushya forms which conceal the equality of the souls)  
+Ay – being the controller
+
+(while being like this)  
+viththagaththAl – being amazing due to being unaffected by their defects as said in “*namaksnigdhAni bhUthAni*”  
+nI niRRi – you remain;  
+ivai enna vidamangaL – what kind of uniqueness is this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who can conduct your chariot in many ways and who is having the weapon, divine chakra, which can transform day into night! You should mercifully explain; your are being the controller of yugas which are having variations such as krutha, thrEthA, dhvApara and kali, and are distinguished to be incomparable with one another; you are being the time and having as your form, the innumerable chith (sentient) and achith (insentient) objects which are existing within the scope of such time, being the same in being the embodiment of knowledge, having distinguished aspects such as being self-illuminating, being knowledgeable etc and having distinguished natures as said in “*EkO bahUnAm*“; you are being the controller for their differences; yet, you remain amazing due to being unaffected by their defects as said in “*namaksnigdhAni bhUthAni*“; what kind of uniqueness is this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *chiththirath thEr valavA* – Oh one who can conduct the chariot in amazing ways! His amazing acts include – when dhrONa arranged the armies and waited at the entrance, emperumAn went around him and placed the chariot beyond his reach, stopping him from being able to fight; bhIshma can aim for distant target, and arjuna’s arrow will fall short; hence when bhIshma takes aim, emperumAn will drive the chariot too far away from his sight and when arjuna takes him, he will drive the chariot to be too close to bhIshma; this ability of driving the chariot makes AzhwAr praise emperumAn as “*chiththirath thEr valavA*“.
+- *thiruchchakkaraththAy* – Oh one who is having the weapon which can transform day into night \[as done while killing jayadhradha\]!
+- *eththanai Or ugamum avaiyAy* – being the controller of yugas such as krutha etc.
+- *avaRRuL iyalum* – residing within the time frame of the yugas.
+- *oththa …* – Being equal in one aspect, and at the same time being different in another aspect, having distinguished, many types of objects – having many such objects as your prakAra (form). Being equal by the species such as dhEva, manushya et al, but being different due to being individual entities. While all AthmAs will be equal due to being embodiment of knowledge, due to the individual identity, they will all be separate/different from one another.
+- *viththagaththAy niRRi nI* – You remain causing amazement for everyone.
+- *ivai enna vidamangaLE* – What kind of togetherness of unrelated objects is this!
+</details>
 </details>
 </details>

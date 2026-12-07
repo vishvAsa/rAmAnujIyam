@@ -1,7 +1,6 @@
 +++
 title = "०२ मण्णुम् विण्णुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३२ - ०२</summary>
 
 मण्णुम् विण्णुम् मगिऴक् कुऱळाय् वलङ्गाट्टि,  
@@ -14,7 +13,7 @@ title = "०२ मण्णुम् विण्णुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भूमिर् आकाशश् च यथा वर्धेतां वामनो भूत्वा बलं प्रदर्श्य, भूमिम् आकाशं च गृहीतवन् मायिन् स्वामिन् । अभिगम्य त्वाम् अहं दृष्ट्वा प्रीतो यथा नृत्यामि तथा, उपगम्यैकस्मिन् दिने पृथिव्यां सञ्चर ॥ २ ॥
 </details>
@@ -33,7 +32,7 @@ and I will approach you, see you and dance happily:
 भूलोकवू मेलण लोकगळू आनन्दिसुवन्तॆ, वामनब्रह्मचारियागि, सामर्थ्यवन्नु तोरिसि, भूलोकवन्नू मेलणलोकगळन्नू स्वाधीनपडिसिकॊण्ड अद्भुतकारियाद स्वामिये, निन्नन्नु नानु आश्रयिसि, कण्णुतुम्ब नोडि, हर्षोत्साहगळन्नु तुम्बिकॊण्डु कुणिदाडुवन्तॆ, नीनु ऒन्दु दिन नन्न समीपक्कॆ बन्दु, ई भूमिय मेलॆये नडॆदाडबारदे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आत्ताश्चर्य ! मुदो द्वयोर् अपि विभूत्योर् वामनी-भूय सं-
 [[दर्यात्मीय|दर्श्यात्मीय]]-बलं वशी-कृत-धरित्र्य्-आकाश ! नाथाद्भुत ! ।
@@ -44,9 +43,7 @@ and I will approach you, see you and dance happily:
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 दावापृथिव्यभिसुतो७सि च वामन  
-भमा७वसीं दिवन.पि स्वयमेव कृर्च्छ । मायि९ ! प्रभो ! भुवि तु सर जातु विष्य ! दृष्टा यदा तु मुदितोषिकमिका नृर्त्य ।  
-नवम दशक.  
-.. ता॥ भूलोकवू ऊर्ध्वलोकवू सषिसुवन्तॆ नामन वेषवन्नु धरिसि क्रमेण त्रिविक्रमनागि बॆळॆदु सकललोकगळन्नू अळॆदुकॊण्ड मायामूर्तियाद स्वामिये! निन्नन्नु (आ दिव्य सौन्दय्य दॊडनॆ) नोडबेकॆम्ब आशॆयुळ्ळ नानु निन्न दर्शनवं पडॆदु अत्यन सन्तुष्टनागि नर्तन माडुवन्तॆ, नीनु नन्न सविापक्कॆ ऒन्दु दिन ई भूमियल्लि नडॆदु बरबेकु.
+भमा७वसीं दिवन.पि स्वयमेव कृर्च्छ । मायि९ ! प्रभो ! भुवि तु सर जातु विष्य ! दृष्टा यदा तु मुदितोषिकमिका नृर्त्य ।
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -90,13 +87,13 @@ So that I dance around, under the magic spell of your walk.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 "आयाहि" इति निर्बन्धेन न खलु दर्शनं मम भवेत्, त्वाम् एकस्मिन् देश-विशेष आहूय खलु दर्शयिष्यामीत्य् उक्तः, तद्-रूपम् एवात्रानीयेत रस-जातीयं कृत्वा न प्रदर्शितवान् किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 "भूमिर् आकाशश् च यथा [[वताम्|वर्धेताम्]] वामनो भूत्वा" - एतावद्-अवस्थायां श्री-वामनो भूत्वा ऽआगत्य नाविर्भूतश् चेत्, उभय-विभूतिर् अपि नश्येत् किल । एकदा [[वर्षपातेनं|वर्ष-पातेन]] [[पदार्थोंः|पदार्थाः]] सर्वे ऽपि यथा [[छवि|छविं]] प्राप्नुयुस् तथा । स्नेह-शून्या अपि यथा वर्धेरंस् तथा किलागत्याविर्भूतो ऽसि । "बलं प्रदर्श्य" - औदार्य-सञ्ज्ञकस्य कस्यचिद् गुण-लेशस्य सत्त्वाद् रावणादिवद् बाणेन नाशनासम्भवेन सौन्दर्य-रूपं बलं प्रदर्श्य निरुत्तरम् अकरोत् । शुक्रादीनां निरोधे सत्य् एव किल सौन्दर्येण जितो दत्तवान् । "वामनो भूत्वा" - कोटिः काकणिका-कृतेव परिच्छेद्यानुभव-योग्यो भवति ।
 
@@ -113,7 +110,7 @@ So that I dance around, under the magic spell of your walk.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे आल्वार ! आपके 'आइये' यह हठ करने से मेरा दर्शन नहीं होगा, आप को एक विशेष धाम में
 बुलाकर दर्शन दूँगा; प्रभु
@@ -171,10 +168,98 @@ So that I dance around, under the magic spell of your walk.
 
 प्र॥ मण्णु म्-भूलोकवू, विष्णु -ऊर्ध्वलोकवू, मकि -सनोषिसुवन्तॆ कुळाय -वामननागि, वलम्-(त्रिविक्रमनागि बॆळॆयुवन्तॆ) अद्भुतवाद पराक्रमवन्नु, काट्टि- प्रकाशपडिसि, मण्णु विण्णुम्-भूलोकवन्नू ऊर्ध्वलोकवन्नू, कॊण्ण-अळॆदुकॊण्ड, माय अवने-आश्चर चेष्टितवुळ्ळ स्वामिये । उनै - (अन्वह दिव्यसौन रवुळ्ळ) निन्नन्नु, र्ना-(चलनाद) नानु नण्णि-सविापिसि, कण्णु-दर्शनमाडि, उ कन्सु अत्यन्त सन्नुष्टनागि, कत्ताड-नर्तन माडुवन्तॆ, नल्लि - ( नीन- नन्न) सविसक्कॆ ऒरुनाळ्-ऒन्दुदिन 
 लडे-भूमियल्लि, नडवार्य-नडॆदु बरबेकु.
+
+ता॥ भूलोकवू ऊर्ध्वलोकवू सषिसुवन्तॆ नामन वेषवन्नु धरिसि क्रमेण त्रिविक्रमनागि बॆळॆदु सकललोकगळन्नू अळॆदुकॊण्ड मायामूर्तियाद स्वामिये! निन्नन्नु (आ दिव्य सौन्दय्य दॊडनॆ) नोडबेकॆम्ब आशॆयुळ्ळ नानु निन्न दर्शनवं पडॆदु अत्यन सन्तुष्टनागि नर्तन माडुवन्तॆ, नीनु नन्न सविापक्कॆ ऒन्दु दिन ई भूमियल्लि नडॆदु बरबेकु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Unto the Āḻvār who invited the Lord to come down here and exhibit His superb Form, the Lord would appear to have told that He would rather comply with the Āḻvār’s request after lifting him up to Heaven, in due course. But the Āḻvār insists that He. who displayed His exquisite Form to Asuras like Mahā Bali, shouldn’t hesitate to respond to his (Āḻvār’s) devout call and regale him, right here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram, emperumAn says “I will do as you say in paramapadham (spiritual realm) only” and AzhwAr replies “Aren’t you the one who manifested your beauty to be enjoyed by everyone, by mercifully taking birth in this samsAram (material realm) as SrI vAmana? So, you should mercifully fulfil my desire right here”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who are having amazing power of reinstating undisputed ownership of the entire universe by manifesting your beauty to mahAbali, should arrive here to my delight”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNum – earth  
+viNNum – the higher worlds  
+magizha – to the delight  
+kuRaLAy – as vAmana (who shrunk his huge form)
+
+(who grew as soon as he prayed and the water fell on his hands)  
+valam – the omnipotency  
+kAtti – manifesting  
+maNNum – earth  
+viNNum – the higher worlds  
+koNda – measured  
+mAyam – having amazing activity  
+ammAnE – Oh lord!  
+unai – you (who are having beauty which was manifested to those with ulterior motives)  
+nAn – I (who am having the extreme desire )  
+naNNi – reaching (with that beauty)  
+kaNdu – (not just through internal vision but ) physically seeing  
+ugandhu – being pleased  
+kUththAda – to dance  
+naNNi – arrive here (just as you arrived at the sacrificial arena
+
+(for me too)  
+oru nAL – one day  
+gyAlaththUdE – in the earth  
+nadavAy – should walk
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who manifested as vAmana to the delight of earth and the higher worlds and who manifested amazing omnipotency by measuring the earth and higher planets! You should arrive one day on the earth and walk here, so that I can reach you and physically see you to my delight and to make me dance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNNum viNNum magizhak kuRaLAy* – To the extent that both the realms would have been finished had you not appeared as SrI vAmana, you appeared to the delight of even the unfavourable ones just as all the entities will freshen up with a heavy rainfall.
+- *valam kAtti* – Since mahAbali had a little bit of audhArya (magnanimity), he could not be killed by arrows like emperumAn did to rAvaNa et al; so emperumAn stunned him with the strength of his beauty. Even while SukrAchArya et al were trying to stop, mahAbali was won over by the beauty and was offering \[what vAmana asked\].
+- *kuRaLAy* – He had become very small to be easily enjoyed, just like huge measurement was shrunk into a small measurement \[without losing the essence\].
+- *maNNum viNNum koNda* – One who placed earth and the sky under his feet. Instead of saying it was given to indhra, here it is said that he took it because – since mahAbali is demoniac in nature, emperumAn took it himself (instead of accepting from mahAbali) and since his devotee indhra and emperumAn are inseparable.
+- *mAya ammAnE* – Here, the following amazing aspects are implied – emperumAn being the divine consort of SrI mahAlakshmi \[wealth personified\] and still prayed to mahAbali; stunning mahAbali with his beauty, speaking incoherently like a child as said in “*koLvan nAn mAvali*” (mahAbali! I will accept), showing little feet first and while accepting the offering enlarging the feet etc.
+- *ammAnE* – Wasn’t it his normal lordship as explained in jithanthE sthOthram 2 “*dhEvAnAm dhAnavAm cha sAmAnyamadhidhaivatham*” (emperumAn is equal toward dhEvas \[celestial persons\] and demons) that made him do that?
+- *naNNi unai nAn kaNdu ugandhu kUththAda* – Unlike indhra et al, I have no desire for kingdom! I won’t become satisfied with the worldly favours you have done. You have to arrive to make me dance on seeing you. It is his responsibility to come here; AzhwAr‘s only responsibility is to become joyful on his arrival.
+- *nAn kaNu ugandhu kUththAda* – I am unlike mahAbali who had something to give; and I am unlike indhra who was waiting to accept something from you; would you only interact and give/accept things with those who claim “mine” and “for me”? Could you not manifest yourself to those who become joyful only on seeing you? AzhwAr is only interested in what is explained in mahAbhAratham udhyOga parvam “*sambramais thushya gOvindha Ethanna: paramam dhanam*” (vidhura says – Oh krishNa! You become joyful seeing our nervousness \[on seeing you\]; this is our biggest wealth).
+- *naNNi* – You must arrive where I am located.
+- *oru nAL* – Should you not do this again once more? Would you only walk to the delight of earth and sky, in front of an asura (demon)? Could you not do that in front of an ananya:prayOjana (one who has no desire other than seeing you)?
+- *gyAlaththUdE nadavAyE* – Should you walk in front of mahAbali who manifested his magnanimity instead of enjoying your beautiful walk? Could you not walk in front of me who sustains only by your internal and external beauty of your walk?
+</details>
 </details>
 </details>

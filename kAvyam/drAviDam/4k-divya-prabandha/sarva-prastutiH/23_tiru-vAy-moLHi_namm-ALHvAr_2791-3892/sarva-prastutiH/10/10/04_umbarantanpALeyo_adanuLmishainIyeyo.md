@@ -1,7 +1,6 @@
 +++
 title = "०४ उम्बरन्तन्पाळेयो\\! अदनुळ्मिशैनीयेयो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८५ - ०४</summary>
 
 उम्बरन्तन्पाळेयो\! अदनुळ्मिशैनीयेयो\!  
@@ -35,7 +34,7 @@ but you left me alone and went away.
 मूलप्रकृति, अदरल्लि सेरिरुवजीवगळु आकाशम मॊदलादम भूमियॊन्दिगॆ मुगियुव तत्वगळु, अमगळिन्द उण्टाद ब्रह्माण्डक्कू अधिपतियाद ब्रह्म रुद्र देवतॆगळु मनुष्यरु मॊदलाद स्थावरगळुळ्ळवरॆगू इरुव चेतनरु, हीगॆ चेतनरागियू अचेतनरू आगिरुव स्वरू पवू स्थितियू जननवू निनगॆ अधीनम. अवरिगॆ माडबेकादुद्दॆल्लवन्नू नीने माडिद्दीया. आदरॆ नानुमात्र नन्नन्नु रक्षिसिकॊळ्ळुव भारवन्नु हॊरबेको? हीगॆ नीनु ऎणिसिद्देआदरॆ, नानु संसारदल्लि बिद्दिरुवन्तॆ नीनु नन्नन्नु कै बिट्टन्तॆ आगुमदु. इदे निन्न उद्देशवो?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ऊर्ध्व-स्थोज्ज्वल-शीतल-प्रकृति-तन्-मध्य-स्थ-वर्यस् त्वम् ए-
 वाहो ! [[खोज्वल|खोज्ज्वल]]-तेजसि त्वम् इह सन् ब्रह्मा हरस् त्वं सह ।
@@ -182,5 +181,140 @@ But still you do keep me here, lingering on.
 \(ii\) Unto the Lord, the Universal Controller, the Matter, the elements emanating therefrom, the different species of beings inhabiting the created worlds with their colourful varieties, all these constitute, as it were, His bodies, and He is the Super-Soul, pervading them all.
 
 \(iii\) So far as the Āḻvār is concerned, he is fully aware, against the background, set forth above, that the Lord is very keen to salve him and yet, he is indeed puzzled why he is still kept on, in this abode. “Does it not smack of indifference on Your part?” the Āḻvār is now asking the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “If you, who are the controller of all, mercifully saw that I control my own situation, would it not mean that you have abandoned me?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+umbar – being greater (than elements such as mahath etc , due to being the origin)  
+am – distinguished, due to existing for your sport  
+thaN – cool (due to the state where the three qualities sathvam, rajas and thamas are in equal proposition)  
+pAzhEyO – \[primordial matter, which is suitable\] to cause bhOgam (worldly enjoyment) and mOksham (liberation)  
+adhanuL misai nIyEyO – (in this manner, being with chith and achith in subtle forms)  
+ambaram – AkASam (ether, which is the cause for oval shaped universe)  
+nal – distinguished  
+sOdhi – creating elements such as fire and having them as your forms  
+adhan uL – in the oval shaped universe which originated from the elements  
+piraman aran – created brahmA, rudhra et al and having them as forms  
+nI – you;  
+umbarum – dhEvas (celestial beings, who are greater than the creatures on earth)  
+yAdhavarum – all types of sentient beings such as humans etc  
+padaiththa munivanavan – the one who meditated upon such acts of creation and created  
+nI – you;
+
+(as this is the case)  
+em param – my body (I who am your form)  
+sAdhikkal uRRu – after accepting the responsibility to control
+
+(visually showing up to the attainment)  
+ennai – me (who cannot live without you)
+
+(further)  
+pOra vittittAy – made me remain here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are great and distinguished since you control primordial matter, which is existing for your sport and which is cool. The primordial matter is suitable to cause bhOgam and mOksham \[for chEthanas for whom it is the abode\]. You subsequently create elements such as ether, distinguished fire etc and have them as your forms; you created the oval shaped universe which originated from the elements, and brahmA, rudhra et al inside the universe and are having them as your forms; you meditated upon the creation of all types of sentient beings such as celestial beings, humans etc, and created them; after accepting the responsibility to control my body, you made me remain here. The sound “*O*” should be added to all places where “*nI*” is present, indicating the sorrow of AzhwAr where AzhwAr is feeling “there is every reason for you to protect me yet you abandoned me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+This pAsuram is explained in sAmAnAdhikaraNam – bhagavAn being one common AthmA, SarIri, prakAri (substratum) for having everything else (mUIa prakruthi, AthmAs, pancha bhUthams etc) as his SarIra/prakAra (form), and bhagavAn being the singular creator of everything else.
+
+- *umbar am thaN pAzhEyO* – Oh one who is the controller of mUla prakruthi (primordial matter) which is superior due to being the cause for effects such as mahath, having the ability to create all the effectual elements from a fraction of itself, one which transforms in to variegated elements, one which is the abode for chEthanas to engage in bhOgam and mOksham!
+- *am thaN* – Being beautiful and cool.
+- *pAzh* – Being ready for cultivation/activity. Explaining that the primordial matter is in causal state which will facilitate bhOgam and mOksham for chEthanas, in its effectual state.
+- *umbar am thaN pAzhEyO* – It is said as “*pAzhEyO*” (primordial matter alone) \[in sAmAnAdhikaraNam\] instead of saying separately as in “whiteness of a cloth” \[cloth and whiteness are explicitly spoken\], since it cannot be separated from bhagavAn who is having it as his prakAram. By saying “*umbar andhaN pAzhEyO*“, it is said that there is no other controller than bhagavAn even for achith which is devoid of chEthana as said in Sruthi “*yasyAthmA SarIram – yasya pruthivI SarIram*” (for whom, the AthmAs are bodies, for whom, the earth is a body), instead of primordial matter being the body of AthmAs and AthmAs being bodies of bhagavAn. This word “*pAzhEyO*” decimates mImAsakas who acknowledge Sudhdha bhEdham (clear distinction between ISvara/brahmam, chith and achith \[without accepting SarIra-SarIri bhAvam\]) and mAyAvAdhis who acknowledge brahmam to be the same as matter \[mAyAvAdhi would generally consider brahmam to be the same AthmA, but not matter. Here, we have to see that even if someone tries to equate brahmam to be same as matter, that is also decimated\].
+- *adhanuL misai nIyEyO* – Oh one who is the controller of the distinguished AthmAs which are bound in that matter! bhagavAn’s causal state is explained since SarIrI (bhagavAn, the substratum) with sUkshma chidhachith (subtle sentient beings and insentient entities) is the cause. With this, it is explained that the opinion of nyAya \[naiyAyika\] and vaiSEshika who speak about the viSEshaNa prAdhAnyam (AthmA, which is an attribute, having independence) and apAramArthyam for viSEshaNam (chith and achith are not real – there is only one brahmam), are not the opinions of AzhwAr. By saying “*nIyEyO*” (only you), it is explained that AthmA does not exist without ISvara, just as achith does not exist without chith.
+- *ambara nal sOdhi* – ambaram – AkASam (Ether). nal sOdhi – distinguished fire. These are samples for the other elements; just as mentioning water in SrIvishNu purANam 2.12 “*yath ambu vaishNava: kAya:*” (the reason why vishNu’s body became water), implied other elements.
+- *ahdanuL piraman aran nI* – AzhwAr is saying – even brahmA, rudhra et al who reside in the universe which is created as a result of panchIkaraNam of bhUthams (the process of mixing the five elements to create the universe), are under your control.
+- *umbarum yAdhavanum padaiththa munivan avan nI* – You are the well-known muni (meditator) who created dhEvas and all others. The sAmAnAdhikaraNyam explained in “*piraman aran nI*” is based on kArya kAraNa bhAvam (relationship of cause – effect); as said in chAndhOgya upanishath 3-14-1 “*sarvam kalvidham brahma thajjalAnithi*” (all these are brahmam due to being created, sustained and annihilated in that brahmam). One who meditates upon the previous karmas of all entities to create them as per their karma is the one who is muni; yajur vEdham “*thadhasadhEva sanmanO kuruthasyAmithi*” (Only that brahma with subtle chith and achith which have no name and form, vowed “let me be with gross chith and achith which have names and forms). With this, bhagavAn being the effect, due to being with gross chith and achith, is explained.
+- *em param sAdhikkaluRRu ennaii pOra vittittAyE* – After assuming my burdens, neglecting that, leaving me like discarding insentient objects; you, who are controlling everything, considered that I can control my own destiny, neglected me by keeping me away from you.
+- *ennai* – I who cannot survive without you.
+- *pOra vittittAyE* – AzhwAr is considering that he has separated from emperumAn. AzhwAr is saying “You pushed me into the place where your qualities cannot be observed”. Your act of granting me full knowledge but not leading me up to the destination resembles naLa’s act of showing the path for dhamayanthi and leaving her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr says “If you, who are the controller of all, mercifully saw that I control my own situation, would it not mean that you have abandoned me?”
+
+*umbar andhaN pAzhEyO! adhanuL misai nIyEyO!*  
+*ambara naRchOdhi! adhanuL piraman aran nI  
+umbarum yAdhavarum padaiththa munivan avan nI  
+embaranjAdhikkaluRRu ennaip pOravittittAyE*
+
+You are great and distinguished since you control primordial matter, which is existing for your sport and which is cool. The primordial matter is suitable to cause bhOgam and mOksham \[for chEthanas for whom it is the abode\]. You subsequently create elements such as ether, distinguished fire etc and have them as your forms; you created the oval shaped universe which originated from the elements, and brahmA, rudhra et al inside the universe and are having them as your forms; you meditated upon the creation of all types of sentient beings such as celestial beings, humans etc, and created them; after accepting the responsibility to control my body, you made me remain here. The sound “*O*” should be added to all places where “*nI*” is present, indicating the sorrow of AzhwAr where AzhwAr is feeling “there is every reason for you to protect me yet you abandoned me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎल्लावऱ्ऱैयुम् सरीरमागक् कॊण्ड नी, उऩ् सरीरमाऩ ऎऩ्ऩै आळ्वदाग एऱिट्टुक्कॊण्डु वैत्तु, ऎऩ्ऩै इन्द संसारत्तिल् तविक्क विट्टाये ऎऩ्ऱु वरुत्तत्तुडऩ् कूप्पिडुगिऱार्।
+
+*उम्बर् अन्दण् पाऴेयो! अदऩुळ् मिसै नीयेयो!*  
+*अम्बर नऱ्सोदि! अदऩुळ् पिरमऩ् अरऩ् नी*  
+*उम्बरुम् यादवरुम् पडैत्त मुऩिवऩ् अवऩ् नी*  
+*ऎम्बरञ्जादिक्कलुऱ्ऱु ऎऩ्ऩैप् पोरविट्टिट्टाये*
+
+मेलाऩदाय्, उऩक्कु विळैयाट्टुप्पॊरुळाग इरुप्पदाले सिऱन्ददाय्, कुळिर्न्दिरुप्पदाय्, इव्वुलग इऩ्बम् मऱ्ऱुम् मोक्षत्तै विळैत्तुक्कॊळ्ळुम् इडमाय् इरुक्कुम् मूलप्रक्रुदिक्कुळ् इरुप्पवऩे! आगासम्, सिऱन्ददाऩ तेजस्सु मुदलिय पॊरुळ्गळैप् पडैत्तु अदऱ्कुळ्ळुम् अन्दर्यामियाय् इरुन्दु, अण्डत्तुक्कुळ्ळे प्रह्मा रुत्रऩ् आगियोरैप् पडैत्तु अवर्गळुक्कुम् अन्दर्यामियाय् इरुप्पवऩ् नी। तेवर्गळैयुम्, मऩुष्यर् मुदलिय अऱिवुडैयवर्गळैयुम्, सिन्दित्तुप् पडैत्तवऩ् नी। ऎऩ्ऩुडैय सरीरत्तै आळ्वदाग एऱिट्टुक्कॊण्डु ऎऩ्ऩै इङ्गेये विट्टु वैत्ताये।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नीनु ऎल्लदर नियंत्रकनागिद्दरॆ, करुणॆयिंद नन्न परिस्थितियन्नु नियंत्रिसु. नीनु नन्नन्नु बहिष्कार हाकिल्ल अल्लवे?”  
+***उम्बरन्दण् पाऴेयो अदनुळ् मिशै नीयेयो,  
+अम्बरनल् शोदि अदनुळ् पिरमन् अरन् नी,  
+उम्बरुम् यादवरुम् पडैत्त मुनिवनवन् नी,  
+ऎम्बरुम् शादिक्कलुऱ्ऱु ऎन्नै प्पोरविट्टिट्टाये ॥***  
+नीनु निन्न आटद सामानागिरुव प्रकृतिय मूल वस्तुगळन्नु नियंत्रिसुव सर्व श्रेष्ठ मत्तु विशिष्टनादवनु. ई मूलभूत वस्तुगळु अवन्नु आश्रयिसिरुव चेतनगळिगॆ भोग मत्तु मोक्षवन्नु कॊडलु कारणवागुत्तवॆ. नीनु निर्मलवाद आकाश मत्तु बॆंकि मुंताद मूलांशगळन्नु सृष्टिसिरुवॆ मत्तु अवुगळन्नु निन्न रूपवागिसिकॊंडिरुवॆ. नीनु अंडाकारद ब्रह्मांडवन्नु ई मूलांशदिंद सृष्टिसिरुवॆ . ब्रह्म ,रुद्र मुंतादवरु ई ब्रह्मांडदल्लिरुवरु मत्तु अवरु निन्न रूपदल्लिरुवरु. नीनु ऎल्ला रीतिय जीविगळाद (चेतनगळन्नु) स्वर्गीय जनरन्नु, मानवरन्नु मुंतादवरन्नु सृष्टि माडिरुवॆ. नन्न देहवन्नु नियंत्रिसलु ऒप्पिकॊंडाद मेलॆ नन्नन्नु इल्लिये बिट्टिरुवॆ. ‘ओ’ कारवन्नु ‘नी’ कारविरुव ऎल्ला कडॆयल्लू बदलायिसबेकु. इदु आळ्वारर दुःखवन्नू हताशॆयन्नू प्रतिपादिसुत्तदॆ. आळ्वाररु “इल्लि ऎल्ला कारणगळिगागियू नीनु नन्नन्नु रक्षिसबेकु आदरॆ नीनु नन्नन्नु बहिष्करिसिरुवॆ.” ऎंदु नॊंदुकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- **अंदरिनी नियंत्रिंचे नीवु, ना स्थितिनि नेनु नियंत्रिंचडं चूचिनट्लैते नन्नु नीवु विडिचि पॆट्टिनट्लु अवुतुंदा?”, अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+उंबरंदण्‌ पाळेयो! अदनुळ्‌ मिशैै नीयेयो!  
+अंबर नऱ्चोदि!  अदनुळ्‌ पिरमन् अरन्‌ नी  
+उंबरुं यादवरुं पडैत्त मुनिवन्‌ अवन्‌ नी  
+ऎंबरंजादिक्कलुऱ्ऱु ऎन्नै प्पोर विट्टिट्टाये
+
+नीवु आदि मूल तत्वान्नि नियंत्रिंचि, ई सृष्थि क्रीडनु रचिंचु गॊप्पतनमु मरियु विशिष्टत उन्नवाडवु. चेतनुलकु निवासमैन आ मूल तत्वमु वारिकि भोगमु मरियु मोक्षान्नि कलुगजेस्तुंदि. आ तरुवात क्रमेणा आकाशमु, अग्नि मॊदलैनवि सृष्टिंचि वाटिनि नी स्वरूपालुगा उंचुकुन्नावु; वाटिनुंडि अंडाकारपु विश्वान्नि उत्पत्तिचेसि, आ विश्वमुलो ब्रह्म, रुद्र मॊदलैन वारिनि सृष्थिंचि नी स्वरूपालुगा उंचुकुन्नावु; देवलोक वासुलु, मानवुलु मॊदलैन अन्नि रकाल जीवुल गुरिंचि ध्यानमु चेसि वारिनि सृष्टिंचावु; तरुवात ना देह नियंत्रण बाध्यतनु स्वीकरिंचि नीवु नन्नु इक्कड उंचावु. आळ्वारु यॊक्क बाधनु सूचिस्तू “नी” उन्न अन्नि चोट्ला “ओ” नि जोडिंचालि.  “ना रक्षण भारमु नीपै उन्नप्पटिकी नन्नु नीवु विडिचिपॆट्टावु” अनि आळ्वारु दुःखिस्तुन्नारु.
+</details>
 </details>
 </details>

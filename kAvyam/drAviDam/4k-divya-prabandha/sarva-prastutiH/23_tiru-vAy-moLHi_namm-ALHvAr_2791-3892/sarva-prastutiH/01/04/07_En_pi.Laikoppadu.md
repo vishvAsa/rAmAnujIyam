@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎन् पिऴैकोप्पदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३० - ०७</summary>
 
 ऎऩ्पिऴैगोप् पदुबोलप् पऩिवाडै यीर्गिऩ्ऱतु  
@@ -39,7 +38,7 @@ You are young and you should help me:”
 शीतमारुतवु ऎलुबिनल्लि ऎळॆयन्नु पोणिसुव हागॆ बाधिसुत्तिरुव नन्न पापगळन्ने चिन्तिसुत्ता कनिकरिसि, कृपॆतोरद सर्वेश्वरनिगॆ “स्वामियाद तम्म कृपाश्रयक्कॆ नन्नन्नु कापाडिदवळु” ऎन्दु ऒन्दु मातन्नु हेळु, नन्नन्नु बदुकिसुव ऎळॆय गिळिये. निन्नन्नु बॆळॆसिदवळल्लवे नानु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अस्थ्ययुद्वेधोपम|अस्थ्य्-उद्वेधोपम]]-हिम-मरु[[द्वाधते|द् बाधते]] [[ऽधं|ऽघं]] ममैवा-
 लोच्या [[कर्तर्मयि|कर्तुं मयि]] निज-कृपां श्री-पतेः श्री-कृपायाः ।
@@ -49,11 +48,10 @@ You are young and you should help me:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मत्संवर्धित! हे शुक ! त्वमधुना श्रीकान्तमेवं वद  
-शो मेऽस्ति हि दुस्सहोऽयमधुना ! बाप्पार्द्रवस्त्राऽस्म्यहम् |  
-(१) केचन पक्षिणः -- मकत्रिल्कल् ।  
-प्रथमशतकम् ।  
-भागांस्येव मम स्मरेत्किमु हरिः कारुण्यसिन्धुर्न किं किं तादृङ्मम वर्धतेऽद्य दुरितं पात्रं दयाया न किम्! ॥
+मत्-संवर्धित ! हे शुक ! त्वम् अधुना [[श्रीकान्य|श्री-कान्तम्]] एवं वद,  
+[[केशो|क्लेशो]] मे ऽस्ति हि दुस्सहो ऽयम् अधुना ! शीतानिलाघाततः ।  
+[[आगांव मम स्मरेतियु|आगांस्य् एव मम स्मरेत् किमु]] हरिः ? कारुण्य-[[सिन्मुर्न|सिन्धुर् न]] किं ?  
+किं [[तादृह्मम|तादृङ् मम]] वर्धते [[७ दुरितं|ऽद्य दुरितं]] ? पात्रं दयाया न किम् ? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -182,7 +180,7 @@ My fault that admits not His clemency?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:7. The Lord Śrīman Nārāyaṇa has to think of His aparādhasahatvam**
 
@@ -299,11 +297,106 @@ Apart from these, there is another mode of commentation to the above asserted th
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ नानु बॆळॆसिद ऎळॆगणिये ! अतिशीतलवाद गाळियु विरह सन्यष्ठॆयाद नन्नन्नु हीगॆ पीडिसुत्तिद्दाग्यू नन्न अपराधवन्ने नॆनॆसि नन्नल्लि कृपॆमाडदॆ इरुव श्रियःपतियाद भगवन्ननन्नु नोडि--“निम्म कृपागुणवु इवळ विषयदल्लि मात्र अङ्कुरिसदॆ इरुवन्तॆ, इवळु एनु अपराधवं माडिदळु ? ” ऎम्ब ऒन्दु मातन्नु हेळु.
+(७) ऎ९पिकोप्पदु पोल प्रनिवाड याकि,  
+र्ऎपिये निनैस्थरुळि उरुळाद तिरुमालारु,  
+र्ऎपिनाळ तिरुवडिर्यि तकविनुक्कॆ नूरुवाय्‌ कटि शूल्,  
+र्ऎपिच्छिक्कुमिळळिये र्यावळ नीयिये ॥
+
+**ता॥** नानु बॆळॆसिद [[ऎळॆगणिये|ऎळॆय गिणिये]] ! अति-शीतलवाद गाळियु विरह-[[सन्यष्ठॆयाद|सन्तप्तॆयाद]] नन्नन्नु हीगॆ पीडिसुत्तिद्दाग्यू नन्न अपराधवन्ने नॆनॆसि नन्नल्लि कृपॆमाडदॆ इरुव श्रियःपतियाद [[भगवन्ननन्नु|भगवन्तन्नु]] नोडि—"निम्म कृपा-गुणवु इवळ विषयदल्लि मात्र अङ्कुरिसदॆ इरुवन्तॆ, इवळु एनु [[अपराधवं|अपराधवन्नु]] माडिदळु ?" ऎम्ब ऒन्दु मातन्नु हेळु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the key stanza of this decad. The messages sent in this decad, keep in the forefront the Lord’s noble trait of forgiveness (aparādha sahatvaṃ). If the Lord is not prepared to concede even the simple request (as in the preceding stanza) of some day passing through the street where the Āḻvār lives, alienated by his shortcomings, the question is now asked, what has happened to His accredited trait of forgiveness, His boundless grace, avidly gorging all our sins. In the inimitable language of ‘Iṭu’ the Āḻvār queries, “My Lord, have I obstructed the influx of your sweet grace, through over-indulgence in genuflections and circumambu-lations?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्पिऴैक् कोप्पतुपोलप् पऩिवाटै ईर्किऩ्ऱ  
+ऎऩ्पिऴैये निऩैन्तरुळि अरुळात तिरुमालार्क्कु  
+ऎऩ्पिऴैत्ताळ् तिरुवटियिऩ् तकविऩुक्कु ऎऩ्ऱु ऒरुवाय्च्चॊल्  
+ऎऩ्पिऴैक्कुम् इळङ्किळिये! याऩ्वळर्त्त नीयलैये?  
+
+enbu izhai kOppadu pOla pani vADai IrginRa en pizhaiyE ninaindu aruLi aruLAda tirumAlArkku en pizhaittAL tiruvaDiyin tagavinukku enRu oru vAi Sol enbu izhaikkum iLam kiLiyE! yAn vaLartta nI alaiyE.
+
+enbu pani vADai izhai kOppadu pOl IrginRadu; en pizhaiyE ninaindu aruLi aruLAda tiru mAlArkku tiruvaDiyin tagavinukku en pizhaittAL enRu oru vAi Sol; enbu izhaikkum en kiLiyE! yAn vaLartta nI alaiyE - The cold breeze is piercing the fleshless bones of my body like a thread that is stringing the bones together. Please bring word from my Lord as to why, in spite of blessing me with flawless and complete knowledge of Him, He is still keeping in His mind all my previous sins, and refusing to bless me with union with Him. Ask Him what sin I have committed that overrides even His unbounded mercy. You are grinding the fleshless bones of my body further by not helping me. Aren't you one who has been brought up by me?
+
+svAmi DeSikan captures the key guNam of BhagavAn sung in this pASuram as "anugata mahishI sannidheh" - He who is endowed with an ever-forgiving nature because of His inseparable association with PirATTi - tirumAlArkku. The [[P120]] bhAvam here is that the parrot (read AcAryan) will present the jIva's case for surrender in front of Periya PirATTi (tiru), who functions in the role of purushakAratvam (recommending to emperumAn to forgive all the sins of the jIva and accept the surrender). Our AcArya-s remind us of PirATTi's words - na kaScin nAparAdhyati (yuddha kANDam 116-49). Recall also the similarity here between RAman suffering from the cool breeze from the pampA river while separated from PirATTi, and AzhvAr expressing his suffering from the cool breeze and feeling the pain in the bones of the body as if they are being pierced and a thread inserted through them (enbu izhai kOppadu pOla pani vADai IrginRa). BhagavAn's guNam of kshamA - aparAdha sahastvam when one surrenders to Him unconditionally, is being emphasized by recalling the integral role of purushakAratvam of PirATTi. In other words, His kshamA or aparAdha sahatvam is because of the inseparable Duality that is BhagavAn with PirATTi, and it is this inseparable Duality that we should worship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introductionpar**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In this seventh pAsuram – parAngusa nAyagi meditates on emperumAn‘s characteristic of “*aparAdha sahathvam*” (tolerating mistakes) which is the highlight of this padhigam (decad) and speaks to her parrot “Tell him ‘Am I falling outside the limits of your aparAdha sahathvam?'”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAngusa nAyagi speaks to the parrot which she raised “you go and ask him ‘has she done any mistake that cannot be pardoned by your unlimited compassion?'”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nanjIyar‘s introduction. This pAsuram is the highlight of this padhigam (decad).
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Considering “Instead of seeing one’s own mistakes, why is she asking me to take a stroll in her street” is emperumAn‘s view, parAngusa nAyagi requests her parrot “you tell him ‘should you be seeing our mistakes only? Should you instead not be seeing your aparAdha sahathvam?'”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enbu izhaikkum iLam kiLiyE – Oh parrot who is piercing my bones with your brimming youth and beauty! enbu = elumbu – bone.  
+yAn vaLarththa nIyalaiyE – Were you not raised by me (as appropriate)?  
+enbu – in the bone  
+izhai – string  
+kOppathu pOla – like piercing it through  
+pani vAdai – freezing wind  
+IrginRa – torturing  
+en pizhaiyE ninaindhu aruLi – mercifully thinking about my mistakes only instead of thinking of his own  
+aruLAdha – not blessing me  
+thirumAlArkku – to the emperumAn who is good towards pirAtti who triggers his compassion  
+thiruvadiyin – for you who are the master  
+thagavinukku – for the compassion that is your intrinsic nature  
+en – what  
+pizhaiththAL enRu – mistake that was committed  
+oru vAy – one word  
+sol – have to tell
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh parrot who is piercing my bones with your brimming youth and beauty! The freezing wind is piercing my bones like a string (in separation). To the emperumAn who is seeing my mistakes instead of seeing his own mistakes and mercifully not blessing me, you go and tell him “what mistake did parAngusa nAyagi do that cannot be forgiven by you who are the master of pirAtti (srI mahAlakshmi who triggers his compassion) and who has compassion as your intrinsic nature”.
+
+Here vAy (mouth) refers to vArththai (word). “*en pizhaiththAL*” (what mistake did she do?) indicates “did she try on her own to achieve you?” In this, the beautiful form and humility arising out of mutual/friendly exchanges with gataka (AchArya) are highlighted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+parAngusa nAyagi requests her parrot – You go and tell him “On top of my sufferings in separation, I am also tortured by the freezing wind. Instead of thinking of his compassion, he is thinking about my mistakes and not blessing me . Even if I committed mistakes, can they not be dispelled by his compassion?” Oh young parrot! You are piercing my bones by showing your beauty and by reciting his names. When you tell him this message, you tell this in front of srI mahAlakshmi – is her relationship not sufficient (to convince him to accept me)?
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam. “*yAn vaLarththa nIyalaiyE*” (were you not raised by me?) – would the children torture their mother (who raised them)?
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enbu izhai kOppadhu pOl* – The body has become so thin that bones and nerves are visible. Also, cool wind piercing the bone and sending a string through it – here parAngusa nAyagi‘s body can be considered as bone and cool wind as a string. nampiLLai explains this using srI rAmAyaNam kishkinthA kANdam 1.105 where srI rAma says to lakshmaNa “*padmasaugandhikavaham sivam sOkavinAsanam \| dhanyA lakshmaNa sEvanthE pampOpavanamArutham \|\|*” (Oh lakshmaNa! Those (couples) who receive the soft breeze which is bringing beautiful fragrance from various flowers in ponds etc from the woods near pampA river are fortunate  (i.e., the separated ones are unfortunate and they can’t stand the soft breeze). nampiLLai says, for the separated ones, such mild breeze is like form of fire. Seeing the wife suffering in separation, is he gathering the (monkey) armies? Building the bridge? etc.
+- *en pizhaiyE ninaindhu aruLi* – thinking about my mistakes. Considering that my sufferings in separation are not enough, he is checking old balances (of my sins etc). Instead of being *avigyAthA* (sahasranAmam – one who does not know any mistakes in his devotees), he is being *sahasrAmsu:* (sahasranAmam – having unbounded knowledge (in my mistakes)).
+- *aruLAdha thirumAlArkku* – emperumAn (husband of srI mahAlakshmi) who is not blessing me. One can be upset where there is privileged relationship. nanjIyar explains this as – even when pirAtti (the one who said in srI rAmAyaNam 116.45 “*na kaschinnAparAdhyathi*” (there is no one who does not commit mistakes)) is nearby, he is not blessing me. Does he think that pirAtti will speak to him after that? piLLAn explains this as – emperumAn is enjoying with pirAtti and ignoring me.
+- *en pizhaiththAL thiruvadiyin thagavinukku* – When you (parrot) ask him “Why are you not blessing parAngusa nAyagi?” and he thinks to say “instead of looking at her mistakes, should she be asking me to show compassion?” you reply to him “What mistake did she do that cannot be forgiven by your supremacy?” If he thinks about punishing me for my mistakes, you remind him about his compassion. Can we ever commit mistakes that will overtake the compassion of our master? We commit mistakes within our capability and you forgive within your capability.
+- *thiruvadiyin thagavukku en pizhaiththAL* – nampiLai explains this as “*dhEvarIr krupaikku thaNNIrth thurumbAga EdhEnum pradhakshiNa namaskArAdhigaL paNNiRRuNdO?*” (Did I engage in upAyAntharams which emphasise on self-effort such as doing pradhakshiNam (circumambulation), namaskAram (obeisances) etc., that will be an insult to your krupai (mercy) which is the only protection for us?)
+- *thagavinukku* – emperumAn is always benevolent towards others as explained in srI rAmAyaNam sundhara kANdam 40.41 “*Anrusamsyam parOdharma:*” – what mistake did she commit that will affect such nature of emperumAn? nampiLLai quotes srI rAmAyaNam kishkinthA kANdam 33.40 “*kim kOpamUlam manujEndhraputhra kasthE na santhishtathi vAngnidhEsE…*” (Oh son of chakravarthy! What is the reason for your anger? Who is not following the orders here?…) – thArA enquired lakshmaNa about the reason for his anger ignoring the fact that they let srI rAma and lakshmaNa suffer through the rainy season in the caves of the mountain – the reason she dared to ask such questions was due to having faith in their benevolence (that they will forgive her). She calls him *manujEndhraputhra* (son of chakravarthy) to indicate that dhasaratha chakravarthy ruled 60000 years without punishing anyone for his/her mistakes – being his son, she expects them to be merciful as well. She also indicates to him that it was they who killed vAli and asked them to enjoy freely after suffering for a long period – now they themselves cannot feel angry at the action of monkeys who do not understand SAsthram etc.
+- *enbu izhaikkum iLam kiLiyE* – the parrot that is youthful, humble, fresh, having red mouth and attracting the nAyaka (master) through these – such parrot is melting my bones (by such attraction). It can also be said as “*en pizhaikkum*” – what is wrong in informing my state to emperumAn?
+- *yAn vaLarththa nIyalaiyE* – You are raised/nurtured by me (like my child) – would you also do the same that is done by [sriya:pathi](%20 (husband of srI mahAlakhsmi) who was not-born to any one? Would my own offspring do the same thing that is done by those who mixed with me and left me in separation? Since I have raised you, you also would behave like me only – is there any fault in you?
+</details>
 </details>
 </details>

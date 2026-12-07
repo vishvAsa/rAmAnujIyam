@@ -1,7 +1,6 @@
 +++
 title = "०३ मुडिशेर्शॆन्नियम्मा\\! निन्मॊय्पून्दामत्तण्डुळाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०९ - ०३</summary>
 
 मुडिशेर्शॆन्नियम्मा\! निन्मॊय्पून्दामत्तण्डुळाय्  
@@ -14,7 +13,7 @@ title = "०३ मुडिशेर्शॆन्नियम्मा\\! न
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 किरीट-जुष्टोत्तमाङ्ग-स्वामिन् त्वन्-निबिड-स्पृहणीय-धाम-शीतल-तुलसी, परिमलवन्-माल-स्वामिन्न् इत्य् एवम् रुद्ध-कण्ठो रोदिमि चेत् । प्रकार-लग्न-मकर-कुण्डलाभ्यां प्रवालाधरेण चतुर्भुजैः, डमरु-सदृश-मध्येन च युक्त एकः स्वच्छ-जल-मेघ इव प्रादुर्भव ॥ ३ ॥
 </details>
@@ -33,7 +32,7 @@ with four arms, a coral mouth, emerald earrings and a waist thin as a tuḍi dru
 “ऒत्ताद तुळसियिन्दकट्टिद तुळसि मालॆयन्नु धरिसिरुमदरिन्द इन्नू सुन्दरवागि काणुव तलॆमुडियुळ्ळ महामहिमने\! नन्नस्वामिये\! ऎन्दु आगाग हेळिकॊण्डे इद्देनॆ” इदेनु?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* यति-भङ्ग-भीरवो ऽत्र — “दयां कृत्वा दिने त्वं क्वचित्” इति पठन्तु ।
 
@@ -90,13 +89,13 @@ Thin waist and Your complexion like rain-cloud bearing water clear.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 स्वच्छ-नीर-पः काल-मेघ इव श्रम-हरो यो विग्रहस् तेन सह [[ममार्तेनि-वृत्तिर्|ममार्तेर् निवृत्तिर्]] यथा स्यात् तथा ऽऽगत्याविर्भवेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 किरीट-जुष्टोत्तमाङ्ग-स्वामिन् — आधिराज्य-सूचकेन श्री-किरीटेन युक्तेन शीर्षेण युक्त सर्वेश्वर ! | त्वन्-निबिड-स्पृहणीय-धाम-शीतल-तुलसी — अनुरूप-निबिड-ग्रथित-मनोहर-कान्तिमती श्रम-हरा, प्रतिदिनम् अधिक-परिमलवच्-छ्री-तुलसी-माला तद्वन् सर्वेश्वर ! । इत्य् एवम् - एकदा उक्त्वा स्वस्थस् तिष्ठामीति किं त्वं स्वस्थस् तिष्ठसि ? । [[रुदकण्ठो|रुद्ध-कण्ठो]] रोदिमि चेत् - स-हिक्कं रोदिमि चेत् । मद्-रोदन-ध्वनि-शैथिल्य-श्रवणे झटित्य् आगत्य न स्थातव्यं किम् ? । प्रकार-लग्न-मकर-कुण्डलाभ्याम् — प्रकार-रूपेण लग्ने इत्य् अर्थः, प्रकारे लग्ने इति वा । [^5_3_1] स्वभाव-रूपेण लग्ने इति वा, श्री-विग्रहे लग्ने इति वा । ' प्रकारं दृष्ट्वा निश्चिनोषि' (प्रथमति॰ अ॰ ८५) इत्य् उच्यते किल । प्रवालाधरेण — सकल-सम्बन्ध-भासकेन श्रीमद्-अधरेण । चतुर्भुजैः - आलिङ्गनाय कल्पक-तरु-शाखा-वत् स्थितैश् चतुर्भिर् भुजैः । डमर्व् इत्य् आदि - डमरु-सदृशतया स्थितेन मध्ये तैर् युक्त को मेघ इव विग्रहो भवति । एतेषां विशेषणानां केवलस्य मेघस्य अभावाद् - स्वच्छ-नीर-प-मेघः - अन्तः-कारुण्यं सर्वं यथा विग्रहे भासेत तथा ऽऽगत्या[[दभूतोपमा|द्भुतोपमा]] । प्रादुर्भव ॥ ३ ॥
 
@@ -107,7 +106,7 @@ Thin waist and Your complexion like rain-cloud bearing water clear.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रभो ! स्वच्छ जलयुक्त नीलमेघ सदृश, क्लेश मिटाने वाले श्रीविग्रह के सहित, मेरी आति को मिटाने के लिये आकर प्रगट होइये; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,95 @@ Thin waist and Your complexion like rain-cloud bearing water clear.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār has been crying himself hoarse, pining for the external perception of the Lord’s enchanting Form and enjoying it in all it details. When, due to constant clamouring, his voice gets choked, it should indeed compel the Lord to come down at once and see what has gone wrong with the yearning devotee. And yet, He has not turned up, making the Āḻvār suspect whether He is beyond his ear-shot.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “You should come and appear in front of me like an invigorating, distinguished, pure rain cloud, to eliminate my sorrow”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mudi – with the divine crown (which reveals his supremacy due to his being the lord of paramapadham (spiritual realm) and samsAram (material realm))  
+sEr – well fitting  
+senni – having divine head  
+ammA – being the lord  
+nin – your distinguished  
+moy – dense  
+pU – attractive  
+dhAmam – radiant  
+thaN – cool  
+thuzhAy – thiruththuzhAy (thuLasi)  
+kadi sEr – very fragrant  
+kaNNi – wearing garland  
+perumAnE – Oh greatest of all!  
+enRenRu – saying so  
+Engi – sob  
+azhudhakkAl – while crying  
+padi – for the form  
+sEr – matching  
+magarak kuzhaigaLum – divine ear rings  
+pavaLam – coral like  
+vAyum – divine lips  
+nAl – four  
+thOLum – divine shoulders  
+thudi sEr – like a damaru/udukkai (hour-glass shaped drum, where the middle portion is thin)  
+idaiyum – having waist  
+amaindhadhu – present  
+thU – pure  
+nIr – being complete in simplicity  
+Or – being an unseen  
+mugil pOl – like a cloud (to manifest your benefactorship)  
+thOnRAy – you should appear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As I am sobbing and crying, saying “Oh emperumAn who is greatest of all, being the lord with the divine crown which is well fitting your divine head, who is wearing distinguished, dense, attractive, radiant, cool, very fragrant thiruththuzhAy garland!” you should appear like a pure, unseen cloud with the form that has matching divine ear rings, coral like divine lips, four divine shoulders, waist which resembles a damaru/udukkai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudi sEr senni ammA* – Oh sarvESvara who is having divine head which is with a divine crown which reveals your supremacy over everyone else!
+- *nin moy pUm dhAmath thaN thuzhAy* – Oh sarvESvara who is wearing an invigorating thuLasi garland, which is densely strung together, which is heart-captivating, radiant, and having its fragrance increasing, as days pass!
+- *enRu enRu* – Are you remaining inactive thinking that I will recite this once and leave it?
+- *Engi azhudhakkAl* – As I sob and cry. As you hear my helplessness in my cry, should you not come and immediately present yourself?
+- *padi sEr magarak kuzhaigaLum* – Fitting as part of the divine form, or fitting well on the divine form; also explained as naturally fitting, and fitting on the divine form. It is said in mudhal thiruvandhAdhi 85 “*padi kaNdaRidhiyE*” (Have you not seen and enjoyed his divine form?) \[this explains that padi refers to form\].
+- *pavaLa vAyum* – The divine lips which manifest the relationship/attachment.
+- *nAl thOLum* – The four shoulders which resemble well-branched kalpa tharu (celestial wish-fulfilling tree), which are available to embrace us.
+- *thudi …* – His form appears like a cloud which is having damaru like waist. Since these attributes are not present in a cloud, this is called abhUthOpamA (a non-existing simile).
+- *thU nIr mugil* – Cloud which has absorbed pure water. You should present yourself so that all your internal coolness and compassion are visible in your form itself.
+</details>
 </details>
 </details>

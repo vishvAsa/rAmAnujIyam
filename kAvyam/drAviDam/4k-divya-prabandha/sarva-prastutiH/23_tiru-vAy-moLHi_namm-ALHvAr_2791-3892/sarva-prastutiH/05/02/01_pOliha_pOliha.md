@@ -1,7 +1,6 @@
 +++
 title = "०१ पॊलिह पॊलिह"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४४ - ०१</summary>
 
 पॊलिग पॊलिग पॊलिग।  
@@ -18,7 +17,7 @@ title = "०१ पॊलिह पॊलिह"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 वर्धतां वर्धतां वर्धतां निवृत्तः प्रबल-चेतन-शापः, बाधको नरकश् च शिथिलीभूतो यमस्यात्र यत्किञ्चिद् अपि नास्ति ।  
 कलिरपि नश्येत् पश्यत समुद्रवर्णभूतानि पृथिव्याम्, परिपूर्णानि प्रविश्य रागान् गीत्वा [[नतित्वा|नर्तित्वा]] सञ्चरन्त्य् अपश्याम ॥ १ ॥
@@ -40,7 +39,7 @@ gather together, sing and dance:
 बाळिरि, शान्तिपडॆयिरि, अभिवृद्धिगॊळ्ळि. जीवन मेलण बलवाद शापहोयितु. हिंसिसुव नरकवु नाशगॊण्डितु. यमनिगॆ इल्लि याव कॆलसवू इल्लदायितु. कलिपुरुषनू तॊलगुवनु. कण्डुकॊळ्ळि कडलवण्णन भक्तरु भूमियमेलॆ तुम्बिकॊण्डिरुवन्तॆ प्रवेशिसि, \(हाडुगळन्नु\) हाडुत्ता, कुणिदाडुत्ता \(ऎल्लॆल्लू\) सञ्चरिसुवुदन्नु कण्डॆवु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भक्त-श्रीर् अभिवर्धताम् अनु-दिनं [[संवर्धता|संवर्धतां]] वर्धतां;
 नष्टं चेतन-घोर-पापम् अवसन्नो नारको बाधकः ।
@@ -120,13 +119,13 @@ Singing sweet songs in His praise, all over the land.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 [[श्रीवैष्णवसमृद्धि|श्रीवैष्णव-समृद्धिं]] दृष्ट्वा मंगलाशासनं करोति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 वर्धतां वर्धतां वर्धताम् - समृद्धिर् भवतु, समृद्धिर् भवतु, समृद्धिर् भवतु । "शांतिः शांतिः शांतिः" इत्य् (तै॰ शि॰ १) आदरार्थं त्रिवारमुच्यते किल । प्रथमं भगवत्-समृद्धेर् मङ्गलाशासनं कृत्वा, अनन्तरं भागवत-[[भागवतसमृद्धेमंङ्गलाशासनं|समृद्धेर् मङ्गलाशासनं]] कर्तव्यं किं विष्णुचित्तैर् इव ? इति चेत् तथैव कृतम्, "वैलक्षण्येन स्थित्वा सप्तलोकेषु" (स॰ ४.५) भगवत्-समृद्धेर् मङ्गलाशासनम् अकरोद् इत्य् अपश्यत किल; अत्र पुनर् भागवत-समृद्धेर् मङ्गलाशासनं करोतीति यतिर् अवोचत् । [[परमाचार्य३म- मुमन्वगच्छत्|परमाचार्यम् अमुम् अन्वगच्छत्]] भट्टनाथो ऽपि । निवृत्तः प्रबल-चेतन-शापः - आत्मनः प्रबलः शापो निवृत्तः । शापोपहतानाम् इवानुभवम् अन्तरा निवृत्त्यसंभवात् पापस्य पापं शाप इत्य् उच्यते । आत्मानम् आश्रित्य स्थितान्य्-अविद्यादीनि नष्टानि । बाधको नरकश् च शिथिलीभूतः - कर्मामुगुणं[^2_1_4] चेतनानां बाधका नरकाश् च शैथिल्यं प्राप्ताः । नरकानुभवस्य अधिकार्यभावात्, [[नरकाचारक्षिता|नरक-रक्षिताः]] भग्ना जाताः । तत्राधिकृताः किमकुर्वन् ? इति चेत्, यमस्यात्र  
 [[P226]] यत्किञ्चिद् अपि नास्ति - यमेनापीतः परं परमपदं गत्वा ऽन्वेषणं कर्तव्यम्, [[अवि- ष्यते|अन्वेषिष्यते]] चेद् इत्य् एतावद् एव । स्वाधिकृते ऽस्मिन् देशे अन्वेषणस्य विषयः को ऽपि नास्ति । यत्किञ्चिद् अपि नास्ति - धर्मपुत्रस्याप्य् एकदा[^2_2_2_dharmaputra] नरकदर्शनं कर्तव्यम् आसीत्, तस्याप्य् अधिकारी नास्ति । एतत्सर्वं कृतयुगे खलु भवेत्, कलियुगे कथं स्यात् ? इति चेत्, कलिरपि नश्येत् - स कलिकालो ऽपि नश्येत् । पूर्वोक्तं भूतकालपरं कृत्वा, कलिरपि नश्येद् इत्य् एतद् भविष्यत्कालपरतया[^2_2_1] निर्वाह्यम्; यद्वा एतत्सर्वं निवृत्तम्, सो ऽपि[^2_2_2] नष्ट एव इति निश्चेतव्य इति, एकरीत्यैव वक्तव्यम् । कलेः प्राप्तस्यापि[^2_2_3_surim] कालस्य नाशः कथम् ? पश्यत - अनुभवेन ज्ञातव्यस्य [[उपदेशोपेऽक्षितः|उपदेशो ऽपेक्षितः]] किम् ? भवान् "अयं नश्येद्" इति वदति केन हेतुना ? इति चेत्, समुद्रवर्णेत्यादि - भागवत-संचाराभावः खल्व् एतद्-दुर्दशा-प्रादुर्भाव-निदानम्, तस्मिन् जाते कथम् इदं तिष्ठेत् । "न तत्र संचरिष्यन्ति"[^2_2_4_vyadhi] । समुद्रवर्णभूतानि - भूतानीति (भूसत्तायाम् इति धातोर्निष्पन्नम्) [[तत्सत्तकसत्ताकान्|तत्सत्ता-सत्ताकान्]] । तच्-छ्रम-हर-विग्रह-सौन्दर्यानुसन्धान-प्रयुक्त-स्वसत्ताकान् वदति । तत्सौन्दर्य-जितास् तिष्ठन्ति नित्यविभूतौ किल ? इति चेत् पृथिव्याम् - अत्रेति निष्कृष्य प्रदर्शयति । भगवदनुभवस्योच्चक्षेत्रे संसारे, मरुभूम्यां शीतलजलवद् यत्र कुत्र वैको द्वौ वा स्याताम् ? इति चेत्, परिपूर्णानि प्रविश्य - "दासानां संघैः" इत्य् उक्तप्रकारेण अतिनिबिडानि प्रविश्य । रागान् गीत्वेत्यादि - हर्षप्रकर्षेण भगवद्गुणान् स्वरगीतौ प्रस्तीर्य गायन्ति, शरीरस्यैकत्र स्थित्यसंभवान् नृत्यन्ति सन्ति, यमादीनां मस्तके पदं कृत्वा संचरन्त्य् अपश्याम । अत्र संचरन्तीत्य् अनेन - निर्भयानां सर्वत्र सञ्चारो विवक्षितः । समुद्रवर्णेत्यारभ्य संचरन्त्य् अपश्याम - निवृत्तः प्रबल-चेतन-शापः - बाधको नरकश् च शिथिलीभूतः - यमस्यात्र यत्किञ्चिद् अपि नास्ति - कलिरपि नश्येत् पश्यत - वर्धतां वर्धतां वर्धताम् ॥ १ ॥ [^2_2_2_a]
@@ -142,7 +141,7 @@ Singing sweet songs in His praise, all over the land.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस प्रथम गाथा में श्रीसूरि, श्रीवैष्णवों की समृद्धि को देखकर उसका मंगलाशासन कर रहे हैं ।
 + समुद्र के समान नीलवर्ण वाले श्रीमन्नारायण के भक्त जन, भूमण्डल पर व्याप्त होकर, भगवद्गुणों का गान और नृत्य कर के यथेष्ट संचार कर रहे हैं । हमने देखा कि - चेतनों का प्रबल पाप निवृत्त हो गया है, तथा दुखमय नरक भी खाली पड़ गये हैं । यमराज के लिये अब यहाँ पर दण्डनीय कोई भी नहीं है, कलियुग भी नष्ट हो जायेगा; यह प्रत्यक्ष देख लो। इस श्रीवैष्णव समृद्धि का मंगल हो, मंगल हो, मंगल हो ॥ १ ॥
@@ -213,5 +212,118 @@ Singing sweet songs in His praise, all over the land.
 \(ii\) All sins, however, deadly, having been destroyed, there is no question of the Subjects going to hell and hence, there is no work for Yama, so far as the denizens of this abode are concerned.
 
 \(iii\) Even Kali Puruṣa will soon become defunct-this was the prophesy of no less than Saint Nammāḻvār, blessed by the Supreme Lord with far-sighted knowledge, envisioning the future advent of Tirumaṅkai Āḻvār and Śrī Rāmānuja. The expression, “Please note”, carries with it an aura of certainty, the sure fulfilment of this prophesy. This is further reinforced by saying that the entire land is filled with devotees, singing the Lord’s praise, leaving no room whatsoever for Yama and his hordes or Kali and his agents to step in and play their pranks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr seeing the abundance of SrIvaishNavas, performs mangaLASAsanam (well wishes) to them.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr seeing the abundance of bhAgavathas who are sustained by sarvESvaran, performs mangaLASAsanam to them.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadal – like an attractive ocean, which is containing precious gems inside it  
+vaNNan – by sarvESvaran who has greatness due to having distinguished qualities and form  
+bUdhangaL – those who were reformed to become bhAgavathas (who are sustained by bhagavAn)  
+maN mEl – in this earth (which is contrary to enjoying bhagavAn’s qualities)  
+maliya – to be present in abundance  
+pugundhu – entered
+
+(bhagavAn’s qualities)  
+isai – with music  
+pAdi – sing  
+Adi – (out of great joy) dance, with their heads heading the ground  
+uzhi thara – to engage everywhere  
+kaNdOm – we have seen;
+
+(thus)  
+val uyirch chAbam – very strong curses in the form of ignorance etc, which are unnatural for the AthmA, and which can be exhausted by experiencing the results  
+pOyiRRu – have been destroyed;
+
+(as the avidhyA (ignorance), karma (puNya/pApa) get destroyed)  
+naliyum – that which tortures due to such avidhyA, karma etc  
+naragamum – narakams (hellish regions)  
+naindha – are broken;
+
+(thus)  
+namanukku – for yama, who controls such hellish regions  
+ingu – in this material realm  
+yAdhu – to be controlled  
+onRum – anything  
+illai – not present;  
+kaliyum – the defect of the times \[kaliyuga\], which is the cause for all these aforementioned  
+kedum – will be destroyed;  
+kaNdu koNmin – as said in “*kalau krutha yuganthasya*“, see for yourself that this occurred by the presence of bhAgavathas who engage in virtuous activities from the times of krutha yuga;  
+poliga poliga poliga – let this become more abundant!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+We have seen those who were reformed to become bhAgavathas by sarvESvaran who has greatness due to having distinguished qualities and form like an attractive ocean, which is containing precious gems inside it, entered this earth to be present in abundance, sing with music, dance and engage everywhere; thus, very strong curses in the form of ignorance etc, which are unnatural for the AthmA, and which can be exhausted by experiencing the results have been destroyed; narakams which torture due to such avidhyA, karma etc, are broken; and thus, there was nothing present to be controlled by yama who controls such hellish regions; the defect of the times \[kaliyuga\], which is the cause for all the aforementioned aspects, will also be destroyed. As said in “*kalau krutha yuganthasya*“, see for yourself that this occurred by the presence of bhAgavathas who engage in virtuous activities from the times of krutha yuga; let this become more abundant! Following Sruthi (vEdham) which says “*SAnthiS SAnthiS SAnthi:*“, here too, “poliga” is repeated thrice. Since bhUtha is a gender neutral word, it indicates “ahRiNai” (in thamizh, animals, plants and non-living things are considered as ahRiNai, and celestial beings and humans are considered as uyarthiNai).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poliga poliga poliga* – Let this become abundant! Let this become abundant! Let this become abundant! As in “*SAnthiS SAnthiS SAnthi:*” (Peace! Peace! Peace!), mangaLASAsanams (well wishes) done according to vaidhika method, will be done in repetition of thrice. When asked “Should nammAzhwAr also not perform mangaLASAsanam first to bhagavAn and then to bhAgavathas, as done by periyAzhwAr \[in thiruppallANdu\]?”, nanjIyar mercifully explained “Yes – In ‘*vIRRirundhu Ezhulagu*‘, AzhwAr performed mangaLASAsanam to bhagavAn and now he is performing mangaLASAsanam to bhAgavathas”. periyAzhwAr is following the footsteps of nammAzhwAr who is paramAchArya (the supreme AchArya).
+- *pOyiRRu val uyirch chAbam* – The hard SApa (curse) for the AthmA, left. pApa (sin) is called SApa (curse) since as one who is cursed will have to go through the effects, here too, those who have sins, need to exhaust them by experiencing the results of them. The avidhyA (ignorance) etc which have affected the AthmA have gone now.
+- *naliyum naragamum naindha* – Even the naraka (hellish regions) where the chEthanas, based on their karma, are brought and tortured, have been broken. Since there is no one to be handled in naraka, it fell into ruins.
+
+When asked “What did the controllers of those places do?”, AzhwAr says,
+
+- *namanukku ingu yAdhu onRum illai* – yama too can go and search in paramapadham \[for his own upliftment\], since he has nothing to do in the places where he was in charge.
+- *yAdhu onRum illai* – Even dharmaputhra (yudhishtra) had to visit hell once \[not to suffer for punishment, but just as a visit\], there is none present even for such visits.
+
+When asked “But this is the situation in krutha yugam \[the first of the four yugams, when everyone is very pious\]; would this happen in kali yugam \[the last yugam, when impious nature is rampant?”, AzhwAr says,
+
+- *kaliyum kedum* – Even that kali will be destroyed. First explanation – Whatever explained previously may be explained in the context of past, and this highlighting of AzhwAr, i.e., “*kedum*“,  may be explained in the context of future. Another explanation – “*kedum*” is explained as present, highlighting that the bad times are already over and we are seeing the good times already.
+
+When asked “How can you say this while kali yugam is happening?”, AzhwAr says,
+
+- *kaNdu koNmin* – Do I need to instruct explicitly for what can be personally experienced by you?
+
+When asked “How are you saying that, this \[sufferings\] will end?”, AzhwAr says,
+
+- *kadal vaNNan bUdhangaL* – All these sufferings occur due to absence of bhAgavathas, and once they exist and start moving around, will these sufferings remain? “*yathra ashtAkshara samsidhdha*: … *na thathra sancharishyanthi …*”  (In those places where those bhAgavathas who are faithful towards thirumanthram reside, there will be no disease, famine and robbery).
+- *kadal vaNNan bUdhangaL* – Since the root for the word “*bhU*” indicates “that which exists \[based on bhagavAn‘s existence'”, here bhAgavathas are indicated by the word “*bUthangaL*” (bhUthams). bhAgavathas constantly remember bhagavAn’s invigorating form and sustain themselves.
+
+When asked “Isn’t it in paramapadham, where we find those who are captivated by his beauty?”, AzhwAr says,
+
+- *maN mEl* – AzhwAr specifically highlights saying “right here”.
+
+When asked “Is it like finding an oasis (water body) in a desert, we are finding one or two bhAgavathas in this samsAram (where devotion to bhagavAn is difficult to acquire)?”, AzhwAr says,
+
+- *maliyap pugundhu* – As said in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaL*” (Groups of devotees), arriving in crowds.
+- *isai pAdi* … – We have seen them out of great joy singing, dancing wildly and walking over the head of yama et al. *uzhitharugai* – roaming around freely without any fear.
+</details>
 </details>
 </details>

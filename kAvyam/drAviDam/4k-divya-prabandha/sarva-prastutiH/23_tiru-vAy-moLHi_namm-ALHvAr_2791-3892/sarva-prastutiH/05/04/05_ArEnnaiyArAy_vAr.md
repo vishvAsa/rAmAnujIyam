@@ -1,7 +1,6 @@
 +++
 title = "०५ आरॆन्नैयाराय् वार्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७० - ०५</summary>
 
 आरॆऩ्ऩै याराय्वार्? अऩ्ऩैयरुम् तोऴियरुम्,  
@@ -14,7 +13,7 @@ title = "०५ आरॆन्नैयाराय् वार्?"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 को वा मां परामृशेन् मातरश् च सख्यश् च यूयं कीदृशीयम् इत्य् अनुक्त्वा दीर्घा रात्रिं [[निद्राय|निद्राथ]] ।  
 मेघ-सदृश-विग्रहो ऽस्मत्-कृष्णो ऽपि नायाति, नाम मां न नश्यति प्रबल-पापाया मम पश्चाद्-वर्तमानम् ॥ ५ ॥
@@ -35,7 +34,7 @@ People may remember my name to gossip about me:”
 नन्नन्नु कुरितु यारु चिन्तिसुववरु? तायन्दिरू गॆळतियरू नन्न स्थिति एनॆन्नदॆ निडिदाद रात्रियॆल्ला निद्रिसुत्तिद्दारॆ. अय्यो, कार्मुगिलन्तॆ रूपसौन्दर्यवुळ्ळ नम्म अत्याकर्षनू \(श्रीकृष्णावतारियू\) बारनल्ल. नन्न हॆसरु नन्नन्नु बिट्टु तॊलगदल्ल. नन्न हॆसरु नन्नन्नु बिट्टु तॊलगदल्ल. बलु हिन्दिनिन्दलू नानु कडुपापिये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 को [[बा|वा]] मां नु परामृशेत् स्व-जननी यूयं च सख्यो [[दशा|दशां]]
 [[ते को दृक्तिवति|??]] [[नानुपृच्छ्घ|नानुपृच्छ्य]] रजनीं [[निद्रास्थ|निद्राथ]] [[दीर्घा|दीर्घां]] सुखम् ।
@@ -104,7 +103,7 @@ Oh, how enchanting is this God-sickness! The Āḻvār who keeps scanning the wh
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 आपद्युपकुर्वन्त्यो मातरः, सख्यश् च न परामृशन्ति, ताभिर् उपकाराकरण-दशायाम् उपकुर्वन् कृष्णो ऽपि नायाति, अहम् शब्दावशेषा[^282_1] जातेत्य् आह ।
 
@@ -112,7 +111,7 @@ Oh, how enchanting is this God-sickness! The Āḻvār who keeps scanning the wh
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 को वा मां परामृशेत् — "दासीनां रावणस्याहं मर्षयामीह दुर्बला" (रा॰ यु॰ ११६.४०) — मारुतौ गत्वा राक्षसीर् बाधितुम् उद्युक्ते, एताः रावणस्यान्नं [[भुंजानास्तस्य|भुञ्जानास् तस्य]] परतन्त्रास् तस्मान् माम् अबाधन्त स्व-बुद्ध्या न कृतं चेद् इदं वयम् "क्षमामहे" इत्य् अबाधिताज्ञा-पत्र-प्रदानानन्तरम्[^282_3], एताः किम् इति बाध्यन्ते ; रावणो म्रियते चेद् अस्मान् दीर्घ-कालं बाधितवतीषु क्षुद्र-स्त्रीषु क्षमेदानीं किम् इति कर्तव्या ? । दुर्बला — "[[काश्र्वनास्मानबाधन्ते 'ति|काश्चन अस्मान् अबाधन्ते" इति]] वयं ताः बाधितुं यतमानाः, [[तदानों|तदानीं]] तासां दैन्यं द्रष्टुम् अशक्ताः पश्चात् किं कुर्मः क्षमाम् अकृत्वा । रावणे च मृते, स्वामिनि विजयं प्राप्ते सति, एतद्-व्यतिरिक्तं दौर्बल्यं[^282_4] नास्ति किल । स्वस्मिन् बाधां कृतवतीनां राक्षसीनाम्, "यूयं भयं मा कुरुत" इति — "भवेयं शरणं हि वः" (रा॰ सु॰ ५८.६०) इति वक्तुं शक्तायाः, [[इदानों|इदानीं]] परामर्शका मृग्या जाताः, अतः — को वा मां परामृशेद् इत्य् आह किल । मातरश् च सख्यश् च — मद्-दशां दृष्ट्वा मया सह निद्राम् अविशेषेण त्यक्तवत्यः[^282_6], "निद्रा न त्याज्या" इति निषेधन्त्यः, [[निषेधत्यश्रा-|श्वश्रू-]]विशेषेण उपालभ्याः जाताः[^282_7], हन्त ! । मद्-अभिप्रायैकाभिप्रायाणाम्[^282_8], पृथक्-स्वाभिप्रायवतीनां
 
@@ -130,7 +129,7 @@ Oh, how enchanting is this God-sickness! The Āḻvār who keeps scanning the wh
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आपत्ति काल में उपकार करने वाली माता और सखियाँ भी इस समय परामर्श नहीं कर रही हैं, तथा उन सब के उदासीन रहते समय, उपकार करने वाले मेरे कृष्ण भी नहीं आ रहे हैं; अब मैं मृतप्राया बन गई; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +191,91 @@ Oh, how enchanting is this God-sickness! The Āḻvār who keeps scanning the wh
 
 ता॥ जननियरू सखियरू नन्न शीलवु ऎन्तहुदु नन्न गति एनागुवुदु ऎन्दु आलोचिसदॆ रात्रियॆल्ला तम्म पाडिगॆ निद्रॆ माडुत्तारॆ. अय्यो ! काळमेघदन्तॆ शरीरकान्तियुळ्ळ नम्म कृष्णनू बरुवुदिल्ल. महापापव माडिद ननगॆ हिन्दॆ निन्तिरुव हॆसरू 
 कूड नन्नन्नु मुगियुवन्तॆ माडुवुदिल्ल हीगिरुवल्लि नन्नन्नु विचारिसि रक्षिसुववरु यारु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, parAnguSa nAyaki says “The friends and mothers who help in difficult times, are not concerned about me and krishNa who helps even when they give up, has not come. Now, I exist only for name sake”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “krishNa who has a form which manifests his helping tendency has not come; I exist only for name sake, who will protect me?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaiyarum – mothers (who protect with affection)  
+thOzhiyarum – friends (who protect due to well-wishing heart)  
+nIr – her condition  
+ennE – how is it  
+ennAdhE – instead of determining  
+nIL – lengthy  
+iravum – the whole night  
+thunjuvar – are sleeping;
+
+(one who protects even when those mothers and friends don’t protect)  
+kAr anna – like a dark cloud (which is having the quality to greatly help others)  
+mEni – having a divine form  
+nam – one who is obedient towards us  
+kaNNanum – krishNa too  
+vArAn – has not come to protect;  
+val vinaiyEn – for me who is having very strong sins (which stops even those who protect, not to protect)  
+pin – behind  
+ninRu – standing  
+pEr – for name sake  
+ennai – me  
+mAyAdhu – not allowing to die;
+
+(this being the case)  
+ennai – me  
+ArAyvAr – one who protects  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+the mothers and friends are sleeping through the whole lengthy night instead of determining her (my) condition; krishNa too, who is having a dark cloud like divine form and who is obedient towards us, has not come to protect; standing behind me, the very strong sins are not allowing me to die and making me exist only for name sake; this being the case, who will protect me? Implies – no one. Implies that – her state of just being present for name sake even in dire situations reveals just her eternal nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ar ennai ArAyvAr* – SrI rAmAyaNam yudhdha kANdam 116.40 “*dhAsInAm rAvaNasyAham marshayAmIhadhurbalA*” (I, the fearless, forgive the mistakes of rAvaNa’s servants) – when thiruvadi (hanuman) set out to harm the rAkshasis (demoniac maid-servants of rAvaNa), sIthAp pirAtti asked him “1) since these rAkshasis were fully dependent on rAvaNa and harmed me based on his orders, or 2) even if they harmed me out of their own will, but since I have said ‘I have forgiven you all’ and given them refuge, how can you harm them?”; hanuman asked “as rAvaNa is killed now \[we need not fear anymore\], why should these evil women who harmed you for so long, be forgiven now?”; \[and sIthA said\] *dhurbalA* – just because some one harmed us before, if we harm them back, what will those who see their pathetic state do? After rAvaNa’s death and perumAL (SrI rAma) becoming victorious , they have already become weakened (both physically and mentally). sIthAp pirAtti who gave refuge to even those who harmed her, as stated in SrI rAmAyaNam sundhara kANdam 58.90 “*bavEyam SaraNam hiva:*” (I will protect you all), is looking for a saviour and saying “who will protect me?” \[Here, parAnguSa nAyaki is compared to sIthAp pirAtti – there pirAtti gave protection to others, here pirAtti is seeking protection from others\].
+- *annaiyarum thOzhiyarum* – Both those who lost their sleep on seeing my state (friends) and those who condemn me saying “you cannot lose sleep over this” (mothers). Both of those who follow my thoughts (friends) and those who have their own ideas and hence ordering me (mothers) are not helping me.
+- *annaiyarum thOzhiyarum nIr ennai ennAdhE nIL iravum thunjuvarAl* -There are some who say that “*thunjuvarAl*” (sleeping) implies “*thunjudhirAl*” (sleeping, in a slightly different tone). \[nIr is explained as “you”\] They are not asking \[with care\] “*ennE*” (how is this?) or “*en pattAy*” (what happened to you?). Alternative explanation – \[nIr is explained as nIrmai – svabhAvam – nature\] Mothers and friends are not asking me “why are you like this?” \[They should have asked\]. Even after his leaving her and engaging in other activities and forgetting her, you are not engaging in anything other than him! How amazing! \[When asked “Does nIr imply nIrmai?”, nampiLLai quotes kuRaL 782\] “*niRai nIra nIravar kENmai piRaimadhip pinnIra pEdhaiyAr natpu*” (The friendship of the wise waxes like the full moon; (but) that of fools wanes like the new moon).
+- *nIL iravum thunjuvarAl* – Just as sleeplessness is my nature, sleeping the whole lengthy night is their nature.
+- *kAr anna mEni* – One who is having a cool form like a heavy rainfall on a drought-hit land, and one who has helped previously as said in SrI bhAgavatham “*thAsAmAvirabhUth* …” (he appeared amidst the gOpikAs), has not come. *thAsAm* (for those girls) is said based on their previous state \[of longing for him\].
+- *nam kaNNanum vArAnAl* – Even the one who always helped girls, has not come.
+- *pEr ennai mAyAdhAl* – My name does not match bhagavAn’s. He is not coming and my name is not going. Though I am finished, my name is making me still exist. Just as AzhwAr‘s divine name is that which sustains the SrIvaishNavas, he too is sustained by his name. Since the name has “*adi*” (bhagavAn’s divine feet, bhagavAn’s blessing), it will sustain everyone. Everyone accepts this \[SatAri\] on his head due to this reason.
+- *pEr ennai mAyAdhAl* – just living for name sake.
+- *val vinaiyEn* – I have committed great sins to have a name which does not let me die even after physically having died.
+- *pin ninRu* – Even while I die, this name remains after me and does not let me die fully. As they (name and form) come along during birth, should they not be finished at the time of death? They are recited together as in chAndhOgya upanishath 6.3 “*nAma rUpE vyAkaravANi*” (Let me create names and forms), SrIvishNu purANam 1.5.63 “*nAma rUpam cha bhUthAnAm*” (paramAthmA gave names and forms to the many creatures). Those who came first, should go first too, but why are they not going even later?
+</details>
 </details>
 </details>

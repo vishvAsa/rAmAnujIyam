@@ -1,7 +1,6 @@
 +++
 title = "०१ ऊरॆल्लाम् तुञ्जि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६६ - ०१</summary>
 
 ऊरॆल्लाम् तुञ्जि युलगॆल्लाम् नळ्ळिरुळाय्,  
@@ -14,7 +13,7 @@ title = "०१ ऊरॆल्लाम् तुञ्जि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 ग्रामाः सर्वे सुप्ता लोकाः सर्वे निबिडान्‍धकारा जाताः, जलानि सर्वाणि प्रसन्नान्य् एका दीर्घ-रात्रिर् अभिवृद्धाभूत् ।  
 भूमिं सर्वां भक्षितवान् अस्मन्-नाग-शयनो नागच्छति, को वा सखि ! प्रबल-पापायाः प्राणं रक्षेद् इतः परम् ॥ १ ॥
@@ -35,7 +34,7 @@ Who will come and save me from the sorrow of love?”
 ऊरॆल्लवू निद्रिसि, लोकवॆल्लवू कग्गत्तलॆयागि, नीरिन प्रदेशवॆल्लवू तिळियागि, अपरूपवाद ऒन्दु दीर्घरात्रियागि, अदू दीर्घवागुत्तिदॆ \(बॆळॆदुहोगुत्तिदॆ\). भूमियन्नॆल्ला उण्डवनाद नम्म हाविन हासुगॆयवनु बारनल्ल, अय्यो\! कडुपापियाद नन्न आत्मवन्नु रक्षिसुववरु इन्नु यारिद्दारॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सुप्ते पौर-जने ऽखिले च भुवने गाढान्धकारावृते
 विष्टब्धेष्व् अखिलोदकेषु रजनी त्व् अत्यन्त-दीर्घा ह्य् अभूत् ।
@@ -98,13 +97,13 @@ Who will save the life of this terrible sinner indeed?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 प्रलयापद्य् आगत्योपकृतवान् मम विरह-प्रलयाक्रान्ताया आगत्य नोपकरोति, इतः परं वयं जीवाम इत्य् अस्ति किम् इति स्वस्य [[जीवन आशां|जीवने आशां]] छिनत्ति ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 ग्रामाः सर्वे सुप्ताः - ग्राम्याणाम् अपवादं धारकम् आसाद्य मण्डल-सञ्चारं कर्तुं व्यचारयाम, इतः परं केषाम् अपवादं [[धारक|धारकं]] कृत्वा स[^275_1_1_1] कर्तव्यः । केचित् स्वपन्ति केचिज् जागृतीति नास्ति, सर्वे ऽप्य् अविशेषेण स्वपन्ति । मारुति-गमन-क्षणे राक्षस्यः सर्वा इव, अपवदन्तः सर्वे स्वपन्ति । यद्वा, अस्या उत्पत्ति-स्थानत्वाद् ग्रामस्य, एतस्याः दशाया अवलोकनेन सञ्जात-शोकाः, सर्वे एरकाणीव पतिताः स्वपन्तीत्य् उच्यते । नाग-पाश-दिने ऽपि[^275_1_2_1] श्री-जाम्बवन्-महाराज-मारुति-प्रभृतयो जागरूकक अतिष्ठन् किल; अत्र तादृशः कश्चिन् नास्ति । एवम् अपवदमाना हितं वदन्त्यः संलाप-सहायाश् चाविशेषेण, सर्वे सुप्ता इत्य् अर्थः । अनेनोक्तं भवति - अपवादम् उक्त्वोपालभमाना अपि न सन्ति सर्वेषां सुप्तत्वात् तादृशी दशा जाता यत्र कैश्चित् संलापं कृत्वा काल-क्षेपः कर्तुं न शक्यत इति । ग्राम्याणां सर्वेषां सुप्तत्वे, बहिर् निर्गत्य लोके गत्वा वा संलाप-सहायः सन्ति चेद् अवलोकनीया इति चेद् आह - लोकाः - सर्वे निबिडान्‍धकारा जाताः - प्रलयेनेव सर्वे लोकास् तमसाक्रान्ताः । निबिड-शब्देन - [[P275]] तमसो [[नैबिडयमुच्यते|नैबिड्यम् उच्यते]] । मध्यं वा - सर्व-पदार्थानां शब्दोपरमे रात्राव् एको ध्वनिः स्यात् स वोच्यते । तथा च चक्षुर्-विषयः को ऽपि नास्तीति भावः । जलानि सर्वाणि प्रसन्नानि - जलचराणि सत्त्वानि सर्वाण्य् अन्तः प्रविष्टानि, ततस् तत्रत्य-ध्वनिर् अपि विरराम । ग्रामाः सर्वे सुप्ता इत्य् अनेन - केषाञ्चिद् वार्ता-श्रवणेन काल-क्षेपो न घटत इत्य् उक्तम् । लोकाः सर्वे इत्य् अनेन - नेत्र-विषयाभावात् कस्यचिद् दर्शनेन काल-क्षेपो न घटत इत्य् उक्तम् । जलानि सर्वाणि प्रसन्नानीत्य् अनेन - प्रथमं [[श्रवणेन्द्रियस्यस्य|श्रवणेन्द्रियस्य]] विषयो [[विषयो नास्तीत्युक्त|नास्तीत्य् उक्तम्]] । इदं च सर्वेन्द्रिय-विषयाणाम् उपलक्षणम् । दिवसे ह्य् इन्द्रियाणां स्व-स्व-विषयेषु दृढ-लग्नत्वादवसादो ऽर्ध-परिवाहो भवेत्, रात्रौ सर्वेन्द्रियाणाम् एकस्य विश्लिष्टस्यैव विषयत्वादवसाद उत्कूलो भवेत् । एका दीर्घ-रात्रिर् अभिवृद्धाभूत् - प्राग् अपि रात्रेर् दीर्घत्वे ऽपि दिवसो रात्रिश् च पर्यायेणागच्छेताम्, दिवसा-सङ्कीर्णतया रात्रिर् दीर्घा वर्धते । अभिवृद्धाभूत् - मनुष्य-रात्रेर् देवानां रात्रिर् दीर्घा, तथापि तस्या अप्य् अवधिर् अस्ति, तद्वद् अप्य् एको ऽवधिर् नास्ति । भूमिं सर्वां भक्षितवान् - प्रलयापदि तारतम्यम् अकृत्वा सर्वान् अपि युगपद् रक्षितवान् । प्रलयाक्रान्तानां सर्वेषां यावत्य् आपत् तावत्य् अस्या एकस्या अस्तीव ज्ञायते । प्रलयापदि केषाञ्चिन् मण्डल-ग्रहणोद्युक्तानां तत्रापि शक्त्य्-अभाव-दशायां जातायां न खल्व् उपाकरोत् । स्वेन स्वेन परिहर्तुम् [[मशक्यायामापद्युपस्थितायामुपकार-|अशक्यायाम् आपद्य् उपस्थितायाम् उपकार-]]कृत् । अस्मन्-नाग-शयनः -- स्नेहिनां शरीर-प्रदः । श्रीमद्-अनन्त-सूरिः शयनं यस्य तथोक्तः । एवं च अस्पृष्ट-संसार-गन्धानां स्वभावो नास्ति, संसारिणां स्वभावो ऽपि नास्त्य् अस्माकम् इत्य् आह । नित्य-सूरीन् नित्यानुभवं कारयेत्; संसारिणाम् अपेक्षा-विरहे ऽपि स्व-विदितयाऽऽपदा तेष्व् आपन्नेषु स्वयम् आगत्यापदं निवारयेत्, स्वेन सह सम्बन्धेन । अस्मत्-संश्लिष्य, आक्रोशस्य अपेक्षितस्य[^275_1_1_2] प्रदानात् - अस्मद् इत्य् आह । नागच्छति - उदरे निधाय रक्षणं न कर्तव्यम्, शरीरेण परिष्वङ्गो नापेक्षितः आगत्य मुखस्य प्रदर्शनम् एवालम् । 'दृष्ट एव[^275_1_2_2] हि नः शोकम् अपनेष्यति राघवः । तमः सर्वस्य लोकस्य समुद्यन्न् इव भास्करः (रा॰ अ॰ ८३.६०)[^275_1_3] ।  
 [[P276]] ग्राम्या रक्षेयुः किम् ? सखि ! - आश्चर्य-युक्ता वा, सखीं सम्बोधयति वा । उपरि 'मातरश् च सख्यश् चेति ता अपि स्वपन्तीति वक्ष्यते यद्यपि, तथापि स्वापदं ताम्र-पत्रम् अवलम्ब्य 'एतदवस्थायां तस्या जागरणं सम्भवतीति विचार्य - सखीत्य् आह । प्रबल-पापायाः – सर्व-रक्षकः, शरीर-परिष्वङ्गं प्राप्तवद्-विश्लेषाकरण-शीलश् च स आगत्य मुखं न प्रदर्शयतीत्य् एतन्-निदानं महा-पापम् अकरवम् । प्रबल-पापायाः प्राणम् - 'विश्लेषेणैव हेतुना शतं वयांसि (स॰ ६.६.५) प्राप्ताया मम प्राणम् । विश्लेषाद् अभिद्यद् इदम् इतः परं नश्येत् किम् इति जानाति । रक्षको नागतः, सखी मत्तः पूर्वम् अवसन्ना शेते, इतः परं बाधका रक्षका भवेयुः किम् ? ॥ १ ॥
@@ -118,7 +117,7 @@ Who will save the life of this terrible sinner indeed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — प्रलयकालीन आपत्ति से बचाने वाले प्रभु, विरहरूपी प्रलय से आक्रान्त मेरी आकर रक्षा नहीं कर रहे हैं, तो फिर मेरे जीने का क्या उपाय है ? यह विचार कर, नायिका अपने जीवन की आशा तोड़ रही है; यह विषय, प्रथम गाथा से वर्णन किया जा रहा है ।
 
@@ -185,5 +184,106 @@ Who will save the life of this terrible sinner indeed?
 The Nāyakī laments that the benevolent Lord, who sustained all the worlds with their contents, in His stomach and protected them during the deluge, does not come to her aid in her present state of distress. The slanderous folks whose gossips actually fostered her God-love are fast asleep and so is the rest of the world. The Nāyakī cannot move about either because it is one long night, even longer than the longish[^sm_05_04_1] nights of the Devas and visibility is next to nil. Further, there is none awake except her lone self.
 
 [^sm_05_04_1]:  Whereas ‘Time’ stands still in the self-luminous region, known as the ‘High Heaven ', and it is all day and no night (darkness-tamas), the day of the ‘Devas’ in the lower reaches of the upper worlds is as long as one year of ours, six months (mid-January to mid-July-Uttarāyana) constituting a day for them and the remaining six months (mid-July to mid-January—Dakṣiṇāyana) their night.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram – parAnguSa nAyaki says “while this dangerous night is going on, emperumAn who is the protector when one is in danger, has not arrived. Now, who will be my protector?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki says “This night is stretching to have the whole universe to be dark, sarvESvaran who is the protector of all, now who will protect this AthmA?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. parAnguSa nAyaki says “emperumAn who helped during the danger of total deluge, has not helped me during the deluge of separation; now, can I survive?” and gives up attachment in her living.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(not having to see any one irrespective of those neighbours et al who hurl accusations, mothers who give good advice, friends who share the grief and are good companions)  
+Ur – the whole town  
+ellAm – everyone  
+thunji – is sleep
+
+(to not have them sustain by any other external thing)  
+ulagellAm – the whole world  
+naL – abundant  
+iruLAy – being dark  
+nIr – water  
+ellAm – all  
+thERi – quiet, without any tides (as the living beings that live in water have slept)
+
+(being very quiet)  
+Or – just being night, without any difference between day and night  
+nIL – extended  
+iravAy – night  
+nINdadhu – stretched so that there appears no end to it;
+
+(at that time)  
+pAr – earth which was in danger due to praLaya (total deluge)  
+ellAm – the whole  
+uNda – one who kept it in his stomach and protected it  
+pAmbu – thiruvanthAzhwAn (Adhi SEsha), the servitor  
+aNaiyAn – having as bed and protecting him  
+nam – one who is the refuge for us  
+vArAn – have not arrived and protected us  
+ellE – alas!  
+ini – now, when the protector has not helped  
+val – very strong (that which cannot be exhausted by experiencing the fruits of)  
+vinaiyEn – I, who am a sinner, my  
+Avi – AthmA (self)  
+kAppAr – protector/saviour  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The whole town is asleep; the whole world is filled with abundant darkness; the water bodies are all quiet, without any tides; there is just night with no difference between day and night, where the night is extended and stretched so that there appears no end to it; emperumAn who kept the whole earth which was in danger due to praLaya, in his stomach and protected it, who is having thiruvanthAzhwAn, his servitor as his bed and protecting him, who is the refuge for us have not arrived and protected us; alas! now, when the protector has not helped, who is the protector for this AthmA, that is, I who am a sinner who have very strong sins? Will the people of the town who are sleeping help me? Will the world which is consumed by the darkness help me? Will the insentient water help me? Or will the tormenting and never-ending night help me? ellE implies “ennE”, crying out in suffering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ur ellAm thunji* – We were hoping to engage in madal having the accusations of the people of the town as the support; now whose accusations will we have as support to engage in madal? It is not just some people are sleeping and others are awake – everyone is fast asleep. When thiruvadi (hanuman) visited lankA, all the rAkshasis (demoniac women) were all sleeping there, similarly, all those who hurl accusations were sleeping. Alternative explanation – since it is her birth place, seeing her plight, everyone became sad and were all sleeping in sadness like wild grass had fallen down. When brahmAsthram attacked and made everyone lose consciousness in SrI rAma’s army, at least there were SrI jAmbavAn, sugrIva mahArAja, thiruvadi (hanuman) who were unharmed and awake; here, even such few people are not awake. Thus, those who hurl accusations (people of the town), those who give advice (mothers) and those good companions (friends) were all sleeping. By this, it is explained that – since everyone is sleeping including those who torment by hurling accusations, parAnguSa nAyaki‘s state of not being able to share her thoughts with anyone and spend her time.
+
+Even if the whole town is asleep, when looked around for good companions in the world,
+
+- *ulagellAm naLLiruLAy* – As during praLayam (total deluge), the whole world was just dark. naL – middle, abundance. That is midnight darkness, and abundant darkness. Alternative explanation – when everything becomes quiet, the night has an unique sound, “*naL iruL*” may indicate such state of the night too. Thus, it is explained that there is nothing which is visible to the eyes.
+- *nIr ellAm thERi* – As all the living beings in the water stay deep in sleeping state, the noise became subdued there too. By saying “UrellAm thunji” – it is explained that she does not engage in conversation with some people \[no use of vAk (sensory organ of speech)). By saying “*ulagellAm*” – it is explained that she does not have anything \[worthy\] for her vision and does not spend her time seeing anything \[worldly\].  *nIrellAm thERi* implies that there is nothing worthy available for her hearing to start with. This is a sample for all her senses – that there is nothing worthy in this world for the consumption of her senses. Since the senses would be active in the morning in their own activities, the anguish is less; but in the night, as they are fully focussed on emperumAn who is separated from her, the anguish is unbearable.
+- *Or nILiravAy nINdadhAl* – Even previously, there were times when the night was felt very long, yet day and night will occur in a cycle; now it feels like unending night.
+- *nINdadhAl* – The nights of dhEvas (celestial beings) are longer than the nights of manushyas (humans) – yet, even those dhEvas’ nights have an end; here it is endless.
+- *pAr ellAm uNda* – During the great danger of total deluge, he protected everyone without any discrimination. It appears the collective danger faced by everyone during total deluge, is singularly faced by parAnguSa nAyaki. During deluge too, During deluge, does emperumAn only help those who set out to engage in madal and give up being unable to do so? No, he helps anyone who cannot protect themselves.
+- *nam pAmbaNaiyAn* – One who gives his body to those who consider him very dear. One who is having thiruvananthAzhwAn (Adhi SEshan) as his bed. parAnguSa nAyaki says we are neither like asprushta samsAragandhar (one who is not touched by samsAram – the nithyasUris) nor like samsAris (worldly people). He lets the nithyasUris enjoy him eternally; he protects the samsAris when they are in danger though they don’t request for help, due to his \[natural\] relationship with everyone.
+- *nam* – She is saying “*nam*” (Our – with proximity), since he first united, and gave her what was required to call him.
+- *vArAnAl* – You need not protect me by keeping me in your stomach, you need not embrace me, just come and show your face to me. SrI rAmAyaNam ayOdhyA kANdam 83.9 “*dhrushta Evahi naSSOkamapanEshyathirAghava: – thamassarvasyalOkasya samudhyannivabhAskara:*” (Just like the rising sun will dispel the darkness of the world, SrI rAma will dispel our sorrows as soon as we see him).
+- *ini* – now
+- *Avi kAppAr Ar* – Shall I who is in danger like being caught in deluge, rescue myself? Should my friend who suffer for my result even before me, as said in thiruvAimozhi 9.9.5 “*emmin mun avanukku mAyvarAlO*“, rescue me? Should the mother who give good advice protect me? Or should the people of the town who hurl accusations protect me?
+- *ellE* – Saying “alas!” out of amazement, or it can be said as parAnguSa nAyaki calling out her friend. Though parAnguSa nAyaki says subsequently “*annaiyarum thOzhiyarum*” (mothers and friends) highlighting that the friends too will be sleeping, considering the dangerous situation she is in, she thinks that her friend will be awake and hence calling her out.
+- *val vinaiyEn* – I have committed great sin that even emperumAn who is sarvarakshaka (protector of all) and who does not separate from those who embrace him, is not coming and helping me.
+- *val vianaiyEn Avi* – My self which is destined to live for 100 years even while being separated; she is thinking “is this AthmA which is not becoming weakened even after being separated, going to finish?”. The protector has not arrived, my friend is more anguished than me, now, are those harmful ones (the ones who hurl accusations), the protectors?
+</details>
 </details>
 </details>

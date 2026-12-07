@@ -1,7 +1,6 @@
 +++
 title = "०८ इन्नमुदॆनत्तोन्रि ओरैवर्यावरैयुम्मयक्क"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६० - ०८</summary>
 
 इन्नमुदॆनत्तोन्रि ओरैवर्यावरैयुम्मयक्क नीवैत्त  
@@ -14,7 +13,7 @@ title = "०८ इन्नमुदॆनत्तोन्रि ओरैव
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भोग्यामृततया भासमानान् अद्वितीयान् पञ्च यावतो ऽपि मोहयितुं त्वया निहिताः, प्राचीन-मायाः सर्वास् सकल-मूलैस् सह छित्त्वा मां तव । चिह्नं च श्रीमूर्तिं च विचित्य स्तुत्वा हस्ताभ्यां प्रणामं [[कुर्वाणणं|कुर्वाणं]] कर्तुं कृपां कुरु मयि, मन्-मातर् मत्-कृष्णानिमिषाणां कुल-मूल ॥ ८ ॥
 </details>
@@ -37,7 +36,7 @@ all the joy of my senses.
 “हे स्वामी\! ननगिरुव ई संसारद बन्धवन्नु बेरु समेतकित्तु नाशपडिसि, नानु मन दल्ले निन्नदिव्यरूपवन्नु अनुभविसुवन्तॆ, अनुग्रहिसु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वा भोग्य-सुधा-समानम् असमान् पञ्चाखिलोन्मोहने
 त्वत्-क्लृप्ताम् अखिलां पुरा-भव-महा-मायां स-मूलं हरन् ।
@@ -92,13 +91,13 @@ Your Form exquisite, sing your glory and worship you, all the time.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 मम प्रकृति-सम्बन्धं [[छिवा|छित्त्वा]], अहं मनो-वाक्-कायैस् त्वां यथा निरन्तरम् अनुभवेयं तथा कृत्वा ऽनुगृहाणेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 भोग्यामृततया भासमानान् — विपाके जनिष्यमाणं फलं यदि मुखे एव स्यात् तदा त्यागः सम्भवति भोः ! । अग्रे ऽमृतम् इव परिणामे विषं किल । परिणामे विषोपमं विपाके यत् कलिष्यति तद्-उपक्रमे भासेत यदि तदा ऽभिनिवेशो न क्रियेत । अपवाद-धर्म-हान्योर् उपरि नरकस्य च सम्भवे ऽपि त्यागो न शक्यते कर्तुम् । प्रकृति-प्राकृतानाम् एवम् एको ऽपकर्षो ऽस्ति - धृतराष्ट्रस्येव स भवति । अन्तर्-धर्म-रुचेर् अप्य् अभावे ऽपि वाचा ऽनुकूलम् इव वदेत् सः । [[अदि- तीयान्|अद्वितीयान्]] [[पंच|पञ्च]] --- प्रत्येकं प्रबलान् [[प्रबलान द्वितीयाञ्|अद्वितीयान्]] [[शब्दादिविषयान्|शब्दादि-विषयान्]] [[पंच|पञ्च]] । यावतो ऽपि मोहयितुम् -- क्षुद्रान् मनुष्यान्, महतो ब्रह्मादींश् चाविशेषेण नष्ट-ज्ञानान् कर्तुं निदानतया । त्वया निहिताः - सर्व-शक्तिना त्वया निहिताः । स्वेन सृष्ट इत्य् अज्ञात्वा, 'तत्रैका भोग्यता ऽस्ती'ति स्पृहां करोति किल ब्रह्मापि ।
 सकल-मूलैस् सह छित्त्वा - स-वासनं दूरी-कृत्य । माम् – संसार-भय-भीतं माम् । कृतेनांशेन [[तृप्तस्संस्तिष्ठेत्|तृप्तस् संस्तिष्ठेत्]] सः । ज्ञान-लाभ-कारित इति किल स तिष्ठति । स नालं किल, संसारः स-वासनं निवर्तनीयो ऽस्य । तव [[चिह्न|चिह्नं]] च [[श्रीमूर्ति|श्री-मूर्तिं]] च - 'धवल-सुन्दर-शङ्ख-चक्रम्' (स॰ ६.५.१) इति, 'दक्षिण-करे चक्रवन्तं वाम-करे [[शंखवन्त|शङ्खवन्तम्]]' (स॰ ६.४.६) इति, '[[अरविन्दलोचन|अरविन्द-लोचनम्]]' (स॰ ६.७.१०) इति चोक्त-प्रकारेण दिव्यायुधानि तेषां सदृशं श्री-विग्रहं च । विचिन्त्येत्य्-आदि - एतान् मनसा ऽनुसन्धाय, अन्तरवकाशाभावेन वाचा स्तोत्रं कृत्वा, अनन्तरं चरणयोः पतनाय मयि कृपा कर्तव्या । वाचैकस्याभिधान-समये, मनसैकस्य अनुसन्धानम्, 'तव शेषः' इति स्थिति-समये ऽन्यत्र कुत्र-चिद् दास्य-करणम् इत्य्-आदिकं विना, मनो-वाक्-कायास् त्रयो ऽपि त्वयि यथा प्रवणाः स्युस् तथा कृत्वा ऽनुगृहाण । मन्-मातः - मयि [[मातृवत्नेहवन्|मातृ-वत् स्नेहवन्]] । मत्-कृष्ण – तं स्नेहम् अर्थ-क्रिया-कारिणं [[कृतवन्|कृतवान्]] । अनिमिषाणां कुल-मूल - एकस्मै देशाय स्वं ददत् स्थाता न [[किम्|किम् ?]] । अनेकेषाम् आशैकस्यास्ति चेन् न दातव्यः [[किम्|किम् ?]] । मन्-मातर् इत्य्-आदेः - मम स्वामी सन् 'स्वं न विनाश्यम्' इति कृष्ण-रूपेणागत्यावतीर्य मां [[रक्षितवन्|रक्षितवान्]] । अवतारस्य सर्व-साधारणत्वे ऽपि, अयं स्वार्थम् एव कृत इति तिष्ठेत् । मनो-वाक्-कायास् त्रयो ऽप्य् एकतां प्राप्य त्वयि यथा प्रवणा भवेयुस् तथैकस्य देशस्य कृतवता त्वया, तस्य ममैकस्य करणे कः प्रतिरोधः ? ॥ ८ ॥
@@ -108,7 +107,7 @@ Your Form exquisite, sing your glory and worship you, all the time.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — हे नाथ ! मेरे प्रकृतिसम्बन्ध को छुड़ाकर मैं मन, बचन, काय, से आपका निरन्तर अनुभव जिस प्रकार कर सकूँ उस प्रकार कृपा करें; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -183,5 +182,102 @@ Your Form exquisite, sing your glory and worship you, all the time.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The sensual pleasures of sound, sight, smell, touch and taste, assume the garb of happiness, to begin with and eventually throw the participants into the abyss of endless miseries. Hence, the request of the Āḻvār that he be studiously kept beyond their mischief so that he may constantly meditate on the Lord’s exquisite Form, wondrous weapons etc, sing His glory and worship Him, thus involving himself in such exclusive participation, by word, deed and thought.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr says “You should bestow your mercy to sever my relationship with this material realm and ensure that I enjoy you eternally through my mind, speech and body”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me  
+ammA – being the natural lord
+
+(due to that relationship)  
+en kaNNA – manifesting your simplicity to me  
+imaiyOr tham kulam – for the group of nithyasUris  
+mudhalE – Oh one who is the cause for the sustenance etc!  
+Or – distinguished  
+aivar – by the five senses  
+in – sweet  
+amudhu – nectar  
+ena – appear to be enjoyable like  
+thOnRi – manifesting  
+yAvaraiyuum – even brahmA et al who are very knowledgeable  
+mayakka – to cause bewilderment  
+nI – you (who are omnipotent)  
+vaiththa – (created and) placed  
+munnam – since time immemorial  
+mAyam – matters known by the term mAyA, since they cause ignorance  
+ellAm – all  
+muzhu – fully  
+vEr – root  
+arindhu – sever  
+ennai – me who is fearful of samsAram  
+un – your  
+chinnamum – distinguished symbols such as Sanka, chakra etc  
+thiru – decorated by them  
+mUrththiyum – the divine form  
+sindhiththu – think with my mind  
+Eththi – praise with my speech  
+kai – with the hand  
+thozha – to worship  
+enakkE – specially for me  
+aruL – bestow your mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is my natural lord. who is manifesting your simplicity to me and who is the cause for the sustenance for the group of nithyasUris! Since time immemorial you have placed matters known by the term mAyA, since they cause ignorance, and are manifesting the five distinguished senses which appear to be enjoyable like sweet nectar to cause bewilderment even in brahmA et al who are very knowledgeable; you bestow your mercy specially for me who is fearful of samsAram, to fully sever all those matters along with their root, and let me think with my mind, praise with my speech and worship with my hand(s) your distinguished, divine form which is decorated with symbols such as Sanka, chakra etc
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in amudhu enath thOnRi* – If the end result matches the initial appearance, I could give it up. It is said in SrI bhagavath gIthA 18.38 “*agrE’mruthOpamam*” (in the beginning stages (of enjoyment), it feels like nectar); at the end, it turns out to be poison. If the true nature is visible in the beginning, one can at least avoid indulging in it. Even if one is to acquire blame, neglect of duty and subsequent attainment of hell, it is difficult to avoid indulging in them. All the worldly matters have this nature; similar to dhrudharAshtra. While he lacked virtuous inclination in his heart, he too spoke favourable words.
+- Or aivar – The five worldly pleasures acquired through Sabdha etc \[Sabdha, sparSa, rUpa, rasa, gandha\] which are very strong individually.
+- *yAvaraiyum mayakka* – To bewilder everyone from the lowly human beings to the wisest brahmA et al.
+- *nI vaiththa* – Placed by you who are omnipotent. brahmA himself becomes attracted to these worldly pleasures thinking “there is something enjoyable in them” without realising that they were created by him in first place.
+- *munna mAyam ellAm* – all of samsAram which are anAdhi (beginning-less)
+- *muzhu vEr arindhu* – eliminating with the vAsanA (inclination)
+- *ennai* – I who am fearful of samsAram. emperumAn is satisfied with whatever he has already done. He remains thinking “we have bestowed knowledge”; but that is not sufficient; AzhwAr desires to be fully freed from samsAram.
+- *un chinnamum thirumUrththiyum* – The divine weapons and the matching divine form as said in thiruvAimozhi 6.5.1 “*thavaLa oN sangu chakkaram*” (white coloured radiant conch and chakra), thiruvAimozhi 6.4.9 “*valakkai Azhi idak kaich changam*” (chakra in right hand and conch in the left hand) and thiruvAimozhi 6-5-10 “*aravindha lOchanan*” (lotus eyed lord).
+- *sindhiththu …* –  You should mercifully enable me to meditate upon these in my heart, praise you with my speech as a result of the overwhelming experience and to fall at your divine feet. You should mercifully ensure that my mind, speech and body are engaged in you instead of the mouth saying something and the heart thinking something else, or the mouth saying “I am your servitor” but the body serving someone else.
+- *en ammA* – Oh one who is caring towards me like a mother! “*ammE*” is generally used to call out (sambhOdhana (samskrutham), viLi (thamizh)) and also to refer to sentient entity; here ammA is used in place of ammE.
+- *en kaNNA* – Oh one who gave meaning to that word (ammA) by practically manifesting it \[as krishNa\]!
+- *imaiyOr tham kula mudhalE* – Are you not presenting yourself to the \[spiritual\] world? Can you not present yourself to me who has the desire of everyone put together?
+- *en ammA …* – Being my lord, who appeared as krishNa thinking “I cannot let others harm my belongings” and protected me! While emperumAn’s incarnation is common for all, AzhwAr thinks it was done specifically for him. While you have engaged the mind, speech and body of the entire \[spiritual\] world in you, what stops you from engaging me in the same manner?
+</details>
 </details>
 </details>

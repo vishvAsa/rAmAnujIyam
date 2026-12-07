@@ -1,7 +1,6 @@
 +++
 title = "०७ मॆय्यवर् पल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०४ - ०७</summary>
 
 मॆय्यमर् पल्गलऩ् नऩ्कणिन् दाऩुक्कु,  
@@ -14,9 +13,17 @@ title = "०७ मॆय्यवर् पल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 शरीर-सुघटित-नानाभरण-सम्यग्-अलङ्कृताय, [[फणवदुरगणयने|फणवद्-उरग-शयने]] निद्राणाय । हस्त-पादे रक्ताय कृष्णायोपकारकाय मम सुता त्यक्तवती स्वस्याः छायाम् ॥ ७ ॥
+</details>
+
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
+
+निजार्ह-नानाऽऽभरणान्विताय  
+फणीश-शय्या-शयिताय पाणौ ।  
+पादे च रक्ताय ममोपकर्त्रे  
+कृष्णाय पुत्री विजहौ स्व-शोभाम् ॥ ७ ॥
 </details>
 
 <details><summary>Hart - DP_३४०४</summary>
@@ -84,13 +91,13 @@ The Nāyakī’s mother says that her daughter sincerely believed that all these
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 क्षीरार्णव-शायिनः आभरण-शोभादाव् अवरुद्धेयम् लावण्यं त्यक्तवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 शरीर-सुघटित-नानाभरण - श्री-विग्रहे विकसन्तीव सुघटिततया स्थितानि किरीटादीनि नूपुरान्तानि यान््य् आभरणानि तैः । सम्यग्-अलङ्कृताय - अलङ्करण-सामर्थ्य-प्रयुक्तं सौन्दर्यम् । फणवद्-उरगेत्यादि -- स्व-स्पर्शेन विकसितो यः फणस् तद्वति; सौगन्ध्य-मार्दव-शैत्य-प्रकृतिके श्रीमद्-अनन्त-सूरौ शयनीये निद्राणाय । अयम् अप्य् एकः आभरण-विशेष इव किल । अनन्त-मुखम् आभरणं किल । पूर्वोक्ताभरणानाम् अतिशयावहं खलु शयनम् | हस्तेत्यादि -- श्री-विग्रह-पर-भाग-भूतं [[रक्तर्हस्तैः|रक्तैर् हस्तैः]] रक्त-पादाभ्यां च युक्तायोपकार-शीलाय कृष्णाय । श्रीमद्-अनन्त-सूरिणा सह सम्बन्धेनावयवप्रभृतीनि पूर्णानि जातानि । मम सुतेत्यादि -- मम सुता त्यक्तवती, माणिक्य-कान्ति-वत् स्वस्था कान्ति-प्रदं लावण्यम् । अवतार्य धारण-योग्यम् आभरणं[^46_6_7_3] प्रदर्श्य, अवतारणायोग्यम् आभरणं स्वीकृतवान् । छाया - लावण्यम् ॥ ७ ॥
 
@@ -102,7 +109,7 @@ The Nāyakī’s mother says that her daughter sincerely believed that all these
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — क्षीरसागर में शयन करने वाले सर्वेश्वर के आभरण प्रभृति की शोभा में विद्ध यह कुमारी, अपना लावण्य खो चुकी है; यह विषय इस गाथा से बताया जा रहा है ।
 
@@ -152,5 +159,79 @@ The Nāyakī’s mother says that her daughter sincerely believed that all these
 प्र। मॆयर्-शरीर दॊडनॆ, अमर्- सेरिकॊण्डिरुव, पल् कल अनेक आ भरणगळन्नु, नन्नु आस्थान कु चॆन्नागि (रमणीयवागि) धरिसिरुव स्वामिगॆ, पै अरर्वि अ-विस्त्रत मणॆगळुळ्ळ शेषशयनद मेलॆ, पळ्ळियिनानुक्कु - मलगिरुव स्वामिगॆ, कैयॊडु काल् शॆय्य- कैगळॊडनॆ कालुगळू कॆन्दावरॆयन्तॆ इरुव, कण्णपिरानुक्कु - श्री कृष्ण स्वामिगॆ (म होपकारकनाद स्वामिगॆ), ऎण्णॆ-नन्न, तैयल्- विलक्षणस्वरूपवुळ्ळ ई कनैयु, इ न्यूदु- अर्पिसिदुदु, तन्नुडै तन्न, शाये - कानिये बिट्टळॆन्दु भाववु.)
 
 ता॥ अनेक दिव्याभरण भूषितनागियू, शेषशायियागियू, पद्मसदृश हस्तपादनागियू इरुव श्री कृष्णस्वामिगॆ नन्न ई विलक्षण रूपवुळ्ळ कनैयु तन्न कास्तियन्नु अर्पिसि इदाळॆ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki‘s mother says “My daughter being captivated by the ornaments of emperumAn, who is resting in the milky ocean, lost her beauty”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mey – with the divine form  
+amar – fitting well  
+pal – countless  
+kalan – ornaments  
+nangu – to be beautiful  
+aNindhAnukku – having worn  
+pai – having expanded hoods  
+aravin aNai – on the serpent bed  
+paLLiyinAnukku – mercifully resting  
+kaiyodu – with divine hands  
+kAl – divine feet also  
+seyya – being reddish  
+kaNNan – obedient towards his devotees  
+pirAnukk – for the benefactor  
+en – my  
+thaiyal – very beautiful daughter  
+izhandhadhu – lost  
+thannudai – her distinguished  
+chAy – collective beauty
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My very beautiful daughter lost her distinguished collective beauty for emperumAn who is wearing countless beautiful ornaments which are fitting well with his divine form, who is mercifully resting on the serpent bed which is having expanded hoods, who is having reddish divine hands and divine feet and who is obedient towards his devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mey amar pal kalan* – The ornaments starting with crown and ending with anklets which appear to have naturally grown out of his divine body \[such perfectly fitting ornaments\].
+- *nangaNindhAnukku* – The apt beauty due to the ornaments being worn by the one who qualifies to wear them.
+- *pai aravu* … – AdhiSEsha (serpent) who is having his hoods expanded due to coming in contact with emperumAn and who is having fragrance, softness, coolness etc as his nature. emperumAn who is having such AdhiSEsha as his mattress and who is mercifully resting on it. Even AdhiSEsha appears to be an ornament for him; an ornament with endless faces. The mattress which highlights the decorations which were explained previously.
+- *kaiyodu kAl* … – krishNa who is having the reddish divine hands and feet which have contrasting complexion to his blackish divine body, and who is the benefactor. Due to his togetherness with thiruvananthAzhwAn (AdhiSEshan), his limbs become complete.
+- *en thaiyal* … – My daughter lost her collective beauty which improves her look, just as a gem appears attractive due to its radiance. He manifested his removable ornaments and took away her irremovable ornament \[her collective beauty\]. thaiyal – girl; chAy – lAvaNyam (collective beauty).
+</details>
 </details>
 </details>

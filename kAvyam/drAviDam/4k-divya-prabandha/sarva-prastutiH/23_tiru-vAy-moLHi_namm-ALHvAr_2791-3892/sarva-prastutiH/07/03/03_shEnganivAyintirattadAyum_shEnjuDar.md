@@ -1,7 +1,6 @@
 +++
 title = "०३ शॆङ्गनिवायिन्तिरत्तदायुम् शॆञ्जुडर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७७ - ०३</summary>
 
 शॆङ्गनिवायिन्तिरत्तदायुम् शॆञ्जुडर् नीळ्मुडित्ताळ्न्ददायुम्  
@@ -14,7 +13,7 @@ title = "०३ शॆङ्गनिवायिन्तिरत्तदा�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 रक्त-फलाधर-प्रकाराधीनं रक्त-प्रभ-दीर्घ-[[कीरोटस्याधः|किरीटस्याधः]] स्थितं सत्, शंखेन सह चक्रं दृष्ट्वा प्रीतं तामरस-नयनयोर् अधीनं निर्वृत्तम् । प्रति-मासं प्रतिदिनम् उत्सवाविनाभूते सुन्दर-तिरुप्पेरै-स्थले वैलक्षण्येनोपविष्टस्य, अस्मद्-उपकारकस्य मन्-मनः सखि ! लज्जां पूतिं चात्यजत् ।। ३॥
 </details>
@@ -35,7 +34,7 @@ My heart has lost its modesty and chastity for our lord.”
 ईग मत्तॆ पराङ्कुशनायकि हेळुत्तिद्दाळॆ”. हे सखी\! नीनॊब्बळे तिरुप्पेरै नगरक्कॆ होगुमदु निन्नलज्जास्वभावक्कु सन्न्नडतॆगू शीलक्कू ऒप्पुमदिल्ल.” ऎन्दु हेळि तडॆदिरल्ल\! अम गळन्नु अन्दरॆ, नाचिकॆयन्नू सन्नडतॆयन्नु नानु तॊरॆदु, ऎष्टो समयवायितु, ऒन्दॊन्दु तिङ्गळल्लू प्रतिदिवसवू सदाउत्सवम नडॆयुत्तिरुव, दक्षिणदतिरुप्पेरै नगरदल्लि अर्चामूर्ति यागि विराजिसि, नमगॆल्ला सुलभवागि दर्शननीडुत्तिरुवनल्ला\! नन्नमनस्सु तॊण्डॆहण्णिनन्था अवन तुटिगळल्लू हवळदकान्तियुळ्ळ अवन बायल्लू नॆट्टिदॆयल्ला\! एनु माडलि? आ हवळद तुटिग ळिन्द कण्णन्नु कित्तु मेलॆ नोडुत्तिद्दरॆ, अवनु धरिसिरुव ऎत्तरद किरीटवन्नु नोडुत्तिद्दरॆ, कण्णु अल्ले नॆडुत्तदॆ. अवनु धरिसिरुव चक्रवो, शङ्खवो ऎल्लवू सुन्दर मनस्सु अल्लियू निल्लदॆ अवन मखदत्त चलिसिदॆ. अल्लि अवन सुन्दर तावरॆकण्गळ सौन्दर्यवन्नु नोडि नन्न कङ्गळू अल्ले निन्तु बिट्टिवॆ. ईग अवन बेरॆअवयवगळत्त नन्न मनस्सु होगुत्तलेइल्ल. हीगिरुवाग, नन्नन्नु अवनॆडॆगॆ होगदन्तॆ तडॆदरॆ, निमगेनु प्रयोजन? नन्न लज्जॆयू, शीलवू अवनन्नु कण्डॊडनॆ ऎन्दो होगिबिट्टवॆ. अथवा नाने अवन्नु तॊरॆदुबिट्टॆ.” ऎन्नुत्तारॆ प्रेयसी भावदल्लि आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 चेतः श्री-रक्त-बिम्बाधर-वशम् अरुण-श्री-महा-मौल्य्-अधीनं
 चक्रं शङ्खेन दृष्ट्वा सखि ! समुदय-दृक्-पद्मयोर् एव शेषम् ।
@@ -86,13 +85,13 @@ With its fanfare of festivals unbroken, lost its reserve and refinement.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 घटयन्ती सैकैव, अन्ये तुषाः सर्वे 'अस्माकम् इदम् अनुचितं ननु, मनो दृढं गृहीत्वा धृति प्राप्य न स्थातव्यं [[कि.मि.|किम्]] [[P57]] [[त्यवोचत्;|इत्य् अवोचत्;]] तन्-मनश्-चेतः परं किं कुर्यात् ? अवयवादि-शोभासु मिलित्वा तस्यापि विद्यमानं सर्वम् अपहृतं भोः ! इत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 रक्त-फलाधर-प्रकाराधीनं, रक्त-प्रभ-दीर्घ-किरीटस्याधः स्थितं सत्, शंखेन सह चक्रं [[दृष्ट्ा|दृष्ट्वा]] प्रीतं, तामरस-नयनयोर् अधीनं निर्वृत्तम्- मनः - लज्जां पूर्ति चात्यजदित्याह । सौभरि-नामैकः एकेन सुकृत-मूलेन [[पंचाशद्रयाणि|पञ्चाशद्-रूपाणि]] स्वीचकार किल, तावद् एव न भवत्य् अनया सह संश्लेषं कृतवता विषयेण कर्तुं शक्यम् । स यथा प्रति-व्यक्ति परिसमाप्य वर्तते, तथेदमपि प्रत्य्-अवयवं प्रत्येकम् अवरुद्धं भवति । 'स एकधा भवति त्रिधा भवती' (छ॰ ७.२६) त्य् उक्त-प्रकारेणानुभव-काले जायमानो नानाभावः, विश्लेष-समये मनसो भवति । रक्त-फलाधर-प्रकाराधीनम्-- 'विश्लिष्य दूरे स्थितौ किम् ? तब नेत्र-गोचरे स्थितौ वा किम् ? इदं त्वदीयं वस्तु किले'ति वक्तुम् उपक्रम्य, अव्यक्त-भाषण-समये श्रीमद्-अधरे ऽवरुद्धं जातम् । तत्राप्य् अधरस्य [[रक्ति- मनोऽन्तः|रक्तिम्नो ऽन्तः]] प्रवेशे शक्तं न भवति । अधर-प्रकाराधीनम् - तच्च - एकस्य महाभारतस्य [[P58]] पर्याप्तम्[^58_1] | रक्त-प्रभेत्यादि - - विश्लेषं प्रसज्य व्यवधानेन स्थिति-समये, आधिराज्य-सूचकम् उभय-विभूति-नाथत्व-ज्ञापकं श्रीमत्-किरीटम् अवलोक्य धरणीं गतं पादं संवहति । शङ्खेनेत्यादि- विश्लेषे विरोधि-निवृत्तेः परिकर-भूतौ निवेशितस्य नयनस्य पुनर् आकर्षणस्य विरोधिना विग्रह-सौन्दर्येण युक्तौ सूरी अवलोक्य प्रीतं सत् । तामरसेत्यादि - 'तवास्मीति वक्तुम् उद्यम्य तत्र न शक्नोति चेत्, शेषं समापितवतोर् नयनयोर् अनन्यार्हं लिखित्वादात् । विश्लेष-समये कृतेनावलोकनेन, अन्येषाम् अनर्हम् उज्जीवनम् अकरोत् । अमृत-मथने यथा स्वयमष्टौ[^58_2] रूपाणि धृतवान्, तथा भोः ! इदमपि विषयाधीनं नाना-रूपाणि स्वीकरोति । तस्यैश्वर्यं कृत्स्नम् अप्य् अस्य भवेत्किल । प्रतिमासमित्यादि - उद्देश्य-भूमौ नित्योत्सवो वर्तते चेत्, तद् अत्रास्मन्-नेत्र-विषयः सन् दुःखस्य विषयो भवेत्किम् ? मासोत्सवेन नित्योत्सवेन चाविनाभूते । वैलक्षण्येनोपविष्टस्यास्मद्-उपकारकस्य – एतां स्थितिम् अस्मद्-अर्थं कुर्वतः सतः उपकारकस्य । परत्वं नित्य-मुक्तानां व्यूहो मुक्त-प्रायाणां विभवः पुण्य-कृताम्, इयं स्थितिः पाप-कृतां संसारिणां किल । मन्-मनः -- तस्योपकारः सौन्दर्यादीनि च वज्र-द्रावकाणि भवन्ति । मनसः काठिन्यं जानासि किल । मनः स चैकस्यां पंक्ताव् अन्तर्बभूवतुः । अस्मद्-उपकारकस्य मन्-मनः -- [['राघवोऽहं- ति|'राघवो ऽहम्' इति]] [[वैदेही ३' मितिवत्|वैदेहीतिवत्]] । सखि - मनसो विशोध्य मेलने प्रयासं जानासि किल । इदानीं त्वम् अपि प्रति-कोटौ यथा स्यात् तथा [[किलाऽभवत्|किलाभवत्]] । लज्जां पूर्ति चात्यजत् — अस्मद्-अच्युतं किम् अप्य् अस्ति किम् ? अर्द्ध-क्षणं दूरे स्थितेन तेनापादिता अनर्थाः कीदृशाः ? अहं स्वस्मात् प्रच्युता, मातरः सख्यश् च मत्-प्रच्युताः । मनो लज्जां पूतिं चात्यजत् ॥ ३ ॥
 
@@ -102,7 +101,7 @@ With its fanfare of festivals unbroken, lost its reserve and refinement.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पुरुषकार करने वाली एक सखी रह गई, अन्य सब 'यह हमारा विषय नहीं है' यह कहकर अपने हाथ खींच लिये, तब सखी, नायिका को समझाती है कि- 'देखो यह हमारे लिये निश्चय ही अनुचित है क्या तुम मन को मजबूती से अपने वश करके रह नहीं सकतीं ?' इस पर नायिका बोली- यह मन भी क्या करे ? प्रभु के अवयव आदि की शोभा के वशीभूत होकर अपना सब कुछ खो चुका है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -169,5 +168,100 @@ With its fanfare of festivals unbroken, lost its reserve and refinement.
 \(i\) The elders and neighbours having retreated from the scene, giving up the task of reclaiming the Nāyakī as hopeless, only the mate stays on, for further counselling. When she points out how unbecoming of the feminine rank and position the conduct of the Nāyakī is, the latter indicates in this song what indeed brought her to this pass. Actually, the Nāyakī’s mind is getting exclusively absorbed in each one of these features of the Lord, even as He pervades all things, *in toto*, inside out. It is worth recalling, in this context the anecdote of Śaubhari. Great indeed was the spiritual prowess of sage Śoubhari. One day he went to a pond and noticed the fish playing about, huddled together. This fascinated the mind of the sage, steeped in renunciation till then, to lead a married life and rear up a large family, as in the fish pond. Learning that king Māndhāthā had fifty charming princesses, all unmarried, the sage asked the king to give him one of his daughters in marriage. The King evaded the issue by asking the sage to propose to the Princesses directly so that whosoever liked him could be taken as his bride. The sage knew the trick of the King quite well and, therefore, transformed himself into a charming young man whom the Princesses vied with one another to marry. The powerful sage took on fifty forms, on account of his great tapasya, and married all of them. Similar is the intensity of the Āḻvār’s longing to enjoy the Lord, in minute details, assuming different forms.
 
 \(ii\) The Lord is enshrined in His Iconic (Worshippable) Form for the sake of us, the bound souls lingering in this world, even as His transcendent Form in Heaven is for the enjoyment of the ‘Nityas’ (Eternal heroes) and ‘Muktas’ (Released Souls) there, the ‘Vyūha’ (Operative Form) in the Milky ocean is for those akin to ‘Muktas’ and the Incarnate Forms are for the fortunate ones, who existed in those good olden times. This being the case, how could the Nāyakī keep away from the Lord in His ‘Arca’ (iconic) form at Tiruppēreyil?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki‘s friends ask “Is your act in line with our shyness and honour?” and she replies “after being captivated by his beauty, my heart lost all of those”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. Everyone except one of her friends withdraw themselves saying “this is not possible for us”; that one friend said “this is not good for us; should you not control your heart and sustain yourself?”, parAnguSa nAyaki replies “What can that heart do now? It has lost everything it had by being captivated by his beautiful limbs etc”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sem – reddish  
+kani – enjoyable like a fruit  
+in – attractive due to the sweetness etc  
+vAy – divine lips  
+thiRaththadhAyum – plunged into
+
+(revealing his supremacy)  
+sem – reddish  
+sudar – radiant  
+nIL – tall  
+mudi – in the divine crown  
+thAzhndhadhAyum – residing humbly matching the supremacy  
+sangodu chakkaram – the divine ornaments which confirm such supremacy  
+kaNdu ugandhum – becoming joyful  
+thAmarai – like a greatly enjoyable lotus  
+kaNgaLukku – for the divine eyes  
+aRRu – without attachment to anything else  
+thIrndhum – existing exclusively  
+en nenjam – my heart  
+thOzhI – Oh friend who helped our union previously!  
+thingaLum – every month  
+nALum – every day  
+vizhA – festivals  
+aRAdha – happening continuously without a break  
+thenthiruppEreyil – in thenthiruppEreyil  
+vIRRu – highlighting his distinguished nature  
+irundha – one who is mercifully residing  
+nangaL – manifesting himself to people like us  
+pirAnukku – benefactor who is easily approachable in this archAvathAram (deity form)  
+nANum – natural shyness  
+niRaiyum – obedience  
+izhandhadhu – lost
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friend who helped our union previously! My heart is plunged into emperumAn’s enjoyable, reddish fruit like lips; it is residing humbly under the reddish, radiant, tall, divine crown, matching its \[crown’s\] supremacy; it is becoming joyful seeing the divine ornaments which confirm such supremacy; it is existing exclusively for the greatly enjoyable lotus like divine eyes; it has lost its natural shyness and obedience to the benefactor who is easily approachable in this archAvathAram, highlighting his distinguished nature, mercifully residing in thenthiruppEreyil where festivals are happening continuously without a break, every day and month, manifesting himself to people like us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+parAnguSa nAyaki is saying “*sengani vAyin thiRaththadhAyum, senjudar nIL mudith thAzhndhadhAyum, sangodu chakkaram kaNdugandhum, thAmaraik kaNgaLukku aRRuth thIrndhum – nenju nANum niRaiyum izhandhadhu kAN!*“. A muni (sage) named Saubhari, with his special power, assumed fifty forms. The one with whom she united, could do a lot more than that. Just as emperumAn could fully pervade every entity, her heart too could be captivated individually in his every limb. \[Alternative explanation\] The multifarious forms acquired during experience with bhagavAn as said in chAndhOgya upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (he assumes one form, three forms and so on), is happening to the heart in separation.
+
+- *sem kani vAyin thiRaththadhAyum* –  Being captivated in the divine lips which are trying to say “Whether I am away from you in separation or present in your vicinity, am I not your belonging?” That too she is not even going into in-depth experience of the divine lips \[just seeing the lips from outside is captivating her\].
+- *vAyin thiRaththadhAyum* – Is this experience not as big as mahAbhAratham?
+- *sem sudar …* – When emperumAn spoke about the separation and stood a few steps away from her, she saw the divine crown which is highlighting his supremacy, revealing that he is the lord of both nithya vibhUthi and leelA vibhUthi (spiritual and material realms), and fell flat on the ground and held his divine feet.
+- *sangodu …* – She then saw the AzhwArs (Sanka and chakra) which are the tools for him to eliminate the enemies when in separation, and which are so beautiful not to take our eyes off them, and became joyful.
+- *thAmaraik kaNgaLukkaRRuth thIrndhum* – If one escapes for his words “*thavAsmi*” (I am yours), he/she will be captivated by his eyes; she became totally existing for him for those eyes. While separating from her, he glanced at her in such a manner that she was uplifted, to not exist for anyone else. Just as emperumAn assumed eight forms \[being the antharyAmi for dhEvas, asuras, vAsuki (the serpent) and manthara (the mountain); kUrmam (tortoise), antharikshAvathAram (the form which appeared on top), upEndhram and the form which held the mountain from falling off), \] while churning the ocean, her heart took several forms to experience emperumAn’s different features. All his abilities can occur for her heart too.
+- *thingaLum nALum …* – While festivals are celebrated on a daily basis in the desirable abode, would the heart remain with us in suffering! \[the abode\] where monthly festivals and daily festivals never stop.
+- *vIRRirundha nangaL pirAnukku* – The benefactor who is manifesting such benevolent presence to us. parathvam (his presence in paramapadham) is for nithyasUris and mukthAthmAs; vyUham (his presence in kshIrAbdhi) is for for those who are comparable to mukthAthmAs; vibhavam (his incarnations such as SrI rAma, krishNa et al) is for the virtuous ones; but this archAvathAram is for the samsAris who have committed sins.
+- *en nenjam* – His favours, beauty etc are like diamond-melters \[which can melt my heart which is hard like diamond\]. \[Oh friend!\] You know the hard nature of my heart. Both the heart and he are perfectly aligned \[he is attached to the devotees, it is attached to him\].
+- *nangaL pirAnukku en nenjam* – as said in SrI rAmAyaNam sundhara kANdam 16.15 “*rAghavOrhathivaidhEhIm*” (SrI rAma who matches sIthA).
+- *thOzhI* – You can understand the hardness of my heart, and now you too are siding with him.
+- *nANum niRaiyum izhandhadhuvE* – Is there anything which it has not lost? See what happened by his separation for a fraction of a moment! I lost myself; mothers and friends lost me; my heart lost its shyness and obedience.
+</details>
 </details>
 </details>

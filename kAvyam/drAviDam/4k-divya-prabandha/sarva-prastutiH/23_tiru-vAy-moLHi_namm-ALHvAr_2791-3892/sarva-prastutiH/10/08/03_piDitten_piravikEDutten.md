@@ -1,7 +1,6 @@
 +++
 title = "०३ पिडित्तेन् पिरविकॆडुत्तेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६२ - ०३</summary>
 
 पिडित्तेन् पिरविकॆडुत्तेन् पिणिशारेन्  
@@ -33,7 +32,7 @@ filled with palaces that have towers where flags fly.
 स्वामियन्नुबिट्टु इन्नॆन्दू अगलदन्तॆ नानुगट्टियागि हिडिदुकॊण्डॆनु. विधविधवाद शरी रगळल्लि मत्तॆ होगुमदु ऎम्ब पदेपदे जन्मवॆत्तुमदन्नु इन्नुमेलॆ हॊन्ददन्तॆ शाश्वतवागि होगलाडिसिदॆनु.शरीरदल्लि इरुमदरिन्द उण्टागुव व्यादिगळु इन्नु नन्नन्नु बाधिसम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 प्रापं [[भवास्तिम्|भवार्तिम्]] अजहां च रुजं च मागां
 मायां न्यवर्तयम् अगार-सुखे स्थिरां ताम् ।
@@ -168,5 +167,128 @@ My cycle of births and that elusive trap, the dark nescience.
 \(ii\) An anecdote cited, in this contest, in Īṭu Commentary, is reproduced below:
 
 Saint Rāmānuja was having a stroll in the verandah of the mutt, just after a meal, as a constitutional exercise, but abruptly recanted without proceeding further on, as usual. This was because he was reciting this particular decad and as he dwelt on the line of this song, referring to the Āḻvār’s severance of his age-long association with ‘Māyā’ which had kept him in bondage from time immemorial, the Saint also abruptly stopped strolling on and entered the hall. Empār, the enlightened disciple, who was watching this through the small opening in the door of the hall, kept ajar, instantly sized up the situation and enquired whether the Saint was reciting, just then, this particular line and the latter affirmed it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodi – having flags  
+gOpuram – on towers  
+mAdangaL – on mansions  
+sUzh – surrounded by  
+thiruppErAn – one who is easily approachable and is having thiruppEr as his residence  
+adi – divine feet  
+sErvadhu – reaching  
+enakku eLidhAyina ARu – easily approachable way for me  
+pidiththEn – got to reach (his divine feet without any reason at first);
+
+(due to that)  
+piRavi – connection to birth  
+keduththEn – eliminated;  
+piNi – (caused by such birth) sorrows,  
+sAREn – won’t have;  
+manai vAzhakkai uL – in samsAram (bondage)  
+niRpadhu – remaining  
+Or mAyaiayai – ignorance  
+madiththEn – avoided.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Seeing the easily approachable way for me for reaching the divine feet of the one who is easily approachable and is having thiruppEr which is surrounded by mansions and towers having flags, as his residence, I got to reach the same; I eliminated my connection to birth; I won’t have any sorrows; I have avoided the ignorance of remaining in samsAram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pidiththEn* – As he placed his divine feet on my head as said in thiruvAimozhi 10.6.6 “*thalai mEla thALiNaigaL*” (his divine feet on my head), I caught them firmly.
+- *piRavi keduththEn* – I eliminated the birth completely.
+- *keduththEn* – I have not seen where it \[birth\] has gone.
+- *piNi sArEn* – I won’t acquire disease which will follow birth wherever it goes.
+- *madiththEn …* – mUIa prakruthi is the mAyA (ignorance) which makes one remain in samsAram (material realm) – I made it retract. Just as krishNa made the nAgAsthram (snake based weapon) to retract after knocking down arjuna’s crown. Once, emperumAnAr was walking and he mercifully turned around before reaching the end of the place; embAr who was watching this from behind the doors, sneaked his head in and asked “are you meditating upon thirumAlirunjOlai \[decad\] in your divine heart?” emperumAnAr mercifully said “yes, that is it”.
+- *kodi …* – It has become easy for me to attain the divine feet of the one who is standing in thiruppEr which is having towers and mansions having flags! While SAsthram instructs us to follow strenuous process saying “Close the eyes, placing bermuda grass on them, drink panchagavyam (five products given by cow), stay upside down, lift your leg up”, I have got this secret route!
+- *enakku …* – One who was fully immersed in the worldly pleasures, is now seeing himself at emperumAn’s divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. AzhwAr meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
+
+*pidiththEn piRavi keduththEn piNi sArEn*  
+*madiththEn manai vAzhkkaiyuL niRpadhOr mAyaiyai  
+kodik gObura mAdangaL sUzh thiruppErAn  
+adichchErvadhu enakku eLidhAyinavARE*
+
+Seeing the easily approachable way for me for reaching the divine feet of the one who is easily approachable and is having thiruppEr which is surrounded by mansions and towers having flags, as his residence, I got to reach the same; I eliminated my connection to birth; I won’t have any sorrows; I have avoided the ignorance of remaining in samsAram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। अडियार्गळुक्कु ऎळियवऩाऩ सर्वेच्वरऩुडैय तिरुवडिगळै अडैवदु ऎळिदागि, अदऩ् कारणमाग ऎल्ला तुक्कङ्गळुम् विलगप् पॆऱ्ऱेऩ् ऎऩ्गिऱार्।
+
+*पिडित्तेऩ् पिऱवि कॆडुत्तेऩ् पिणि सारेऩ्*  
+*मडित्तेऩ् मऩै वाऴ्क्कैयुळ् निऱ्पदोर् मायैयै*  
+*कॊडिक् कोबुर माडङ्गळ् सूऴ् तिरुप्पेराऩ्*  
+*अडिच्चेर्वदु ऎऩक्कु ऎळिदायिऩवाऱे*
+
+कॊडिगळैयुडैय कोबुरङ्गळालुम् माडङ्गळालुम् सूऴप्पट्ट तिरुप्पेरै इरुप्पिडमाग उडैय सुलबऩाऩ ऎम्बॆरुमाऩिऩ् तिरुवडिगळै अडैवदु ऎऩक्कु ऎळिदाऩ पिऩ्बु अवऱ्ऱैप् पॆऱ्ऱेऩ्। अदऩ् कारणमाग पिऱवित् तॊडर्बै अऱुत्तेऩ्। अदऩाल् वरुम् तुक्कङ्गळैच् चेरेऩ्। संसारत्तिल् निऱ्कैयागिऱ अज्ञाऩत्तैप् पोक्किऩेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+आळ्वाररु ऎंपॆरुमानर ‘निर्हेतुक संश्लेषम्’ (कारणविल्लदे ऒंदागुविकॆ) यन्नु ध्यानिसुत्तारॆ मत्तु हेळुत्तारॆ ,” अंतह ऎंपॆरुमानर दिव्य पादगळु ननगॆ सुलभवागि सिक्कितु”  
+***पिडित्तेन् पिऱवि कॆडुत्तेन् पिणि शारेन्,  
+मडित्तेन् मनै वाऴ्‍क्कैयुळ् निऱ्पदोर् मायैयै,  
+कॊडि क्कोपुर माडङ्गळ् शूऴ् तिरुप्पेरान्,  
+अडि च्चेर्वदु ऎनक्कॆळिदायिनवाऱे ॥***  
+नानु सुलभवागि दॊरकुव ऎंपॆरुमानर दिव्य पादगळन्नु सुलभवागि दॊरकुवंतॆ माडिद ऎंपॆरुमानरु तम्म वासस्थानवन्नागि माडिकॊंड , ऎत्तरवाद बंगलॆगळन्नु मत्तु ध्वजवन्नु हॊत्तिरुव कंभगळन्नु हॊंदिरुव तिरुप्पेर् नगरवन्नु नानु समीपिसिदॆ. नन्न हुट्टिन जॊतॆ ननगिरुव संबंधवन्नु तॊरॆदु हाकलायितु. ननगॆ इन्नु याव रीतिय दुःखगळू इरुवुदिल्ल. संसारदल्लिन जॊतॆ ननगिरुव अज्ञानवन्नू नानु बिट्टायितु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** भगवानुडि निर्हेतुक संश्लेषान्नि (कारणं लेकुंडा संबंधमु) ध्यानिस्तू आळ्वारु, “इटुवंटि भगवानुडि दिव्य पादालु नाकु ऎंत सुलभंगा प्राप्तिंचायि!” अनि आळ्वारु मननमु चेसुकुंटुन्नारु.
+
+पीडित्तेन्‌ पिऱवि कॆडुत्तेन्‌ पिणि शारेन्‌  
+मडित्तेन् मनै वाळ्कैयुळ् निऱ्पदोर् मायैयै  
+कॊडि क्कोबुर माडंगलळ्‌ शूळ् तिरुप्पेरान्‌  
+अडिच्चेर्वदु ऎनक्कु ऎळिदायिनवाऱे*  *
+
+सौलभ्य गुणमु उन्न भगावानुडि दिव्य पादालनु नेनु अति सुलभमुगा चेरुकोगल मार्गान्नि चूसिन तरुवात, ऎत्तैन भवनालु, ऎत्तैन ध्वजमुलु उन्न तिरुप्पेर् नि अतडि निवासंगा चेसुकुन्न भगवानुडिनि नेनु चेरुकोवालि; पुट्टुकतो; ना जन्मतो संबंधान्नि नेनु तॊलगिंचुकुन्नानु; इक ऎलांटि बाधलु नाकु उंडवु; ई संसारंलो उंडालन्न अज्ञानान्नि, आसक्तिनि नेनु मानुकुन्नानु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ वलञ्जॆय्दु वैहल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००९ - ०८</summary>
 
 वलंसॆय्दुवैगल् वलङ्गऴियादे,  
@@ -33,7 +32,7 @@ and it will bring you good fortune:
 बलवन्नुण्टुमाडि, यावागलू, आ बलवन्नु कळॆदुकॊळ्ळदन्तॆ, गॆलुवन्नुण्टुमाडुव गोपालनाद आश्चर्यकारिय देवालयवागि, देवतॆगळु \(नित्यसूरिगळू\) प्रदक्षिणॆ माडुवन्थ तिरुमालिरुञ्जोलैयन्नु दिनदिनवू प्रदक्षिणॆमाडि \(भगवन्तनॊडनॆ\) कूडिकॊळ्ळुवुदु युक्तवादद्दॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सम्प्राप्यातितरां तरः प्रति-दिनं हित्वा वृथा [[तद्वचयं|तद्-व्ययं]]
 सन्-दातुस् तरसां [[निवासधरणि|निवास-धरणिं]] गोपस्य मायाविनः ।
@@ -191,5 +190,145 @@ And the Celestials come down and move around.
 Even as the citizens of Ayodhyā followed Śrī Rāma when he went into exile, the Celestials do come to this pilgrim centre and circumambulate the temple of Aḻakar. It would indeed be a grievous misuse of the specially endowed human body, highly conducive to holding communion with the Lord and serving Him in a number of ways, if it strayed into the domain of sensual pleasures, thus moving in the opposite direction.
 
 \(ii\) Nañcīyar is said to have related from personal experience how he observed Śrī Parāśara Bhaṭṭar and Piḷḷai Tirunarayūr Arayar, leisurely pacing about the premises of the temples, gazing at the tall turrets and the lovely mansions around, in short, imbibing every small detail, literally drinking them in, with their eyes. This was in dire contrast to the men of the world to whom visiting temples is a mere formality, moving about like racehorses, as if it is a place more to hurry from. For the great Savants to whom the Lord is at once the Means and the End, temples are places to stay and serve. No doubt, genuflections and circumambulations do not serve as the ‘Means’ for them and yet, they get absorbed in the sanctity of the temples and their surroundings, as an end in itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “It is proper to go to thirumalai and circumambulate the divine hill forever”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+valam – strength (for the senses)  
+seydhu – create  
+vaigal – forever  
+valam – that strength  
+kazhiyAdhE – instead of wasting it by spending in worldly matters  
+valam – favourable aspect of being dependent on the devotees  
+seyyum – one who does  
+Ayan – krishNa  
+mAyavan – amazing lord  
+kOyil – temple  
+vAnOr – nithyasUris, the residents of paramapadham  
+valam – favourable acts  
+seyyum – do  
+mAlirunjOlai – towards thirumalai  
+valam – favourable acts such as circumambulation  
+seydhu – do  
+nALum – forever  
+maruvudhal – to be together  
+vazhakku – proper
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with emperumAn\] instead of wasting such strength on worldly matters.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valam seydhu …* – Instead of going astray by engaging in worldly matters, one should acquire strength and approach sarvESvaran using the humanly body that was bestowed by him.
+- *valam seyyum* … – Just as in chithrakUtam,  where SrI rAma walked around holding sIthA pirAtti’s hands, this is the abode, where azhagar emperumAn walks around with pirAtti holding her hands affectionately \[mA + yavan – mA means SrI mahAlakshmi\]. Second explanation – as said in yajur vEdham kAtakam 7.5.36 “*ya AthmadhA baladhA:*” (sarvESvara who gives himself to them to enjoy and who removes the hurdles to enjoy him as well), the abode of amazing kaNNan emperumAn who gives himself to their (his devotees) joy and also gives the ability for them to enjoy him.
+- *valam seyyum vAnOr mAlirunjOlai* – Earlier, AzhwAr said in thiruvAimozhi 1.8.3 “*viNNOr veRpan*” (one who has the thirumalai (thiruvEnkatam) which is worshippable by nithyasUris); here he says “*vAnOr mAlirunjOlai*” which has similar meaning. Why are the nithyasUris attached to these two dhivya dhESams specifically, while there are so many? Just like a suckling toddler will focus only on the mother’s bosom while there are so many organs in her body,  nithyasUris (who are children of bhagavAn) are focussed on these two dhivya dhESams which are explained as bosoms in periya thirumadal “*thennan uyar poruppum dheyva vada malaiyum*” (the two divine hills – thirumAlirunjOlai in the south and thirumalai in the north of thamizhnAdu); so, these two hills exist for the nithyasUris exclusively.
+- *vAnOr mAlirunjOlai* – Just like lakhmaNa, bharatha et al followed SrI rAma when he went to the forest, when sarvESvaran goes to reside in thirumAlirunjOlai, the nithyasUris too followed him.
+- *valam seydhu* – We too engage in favourable acts along with them (nithyasUris). nanjIyar mercifully explained “piLLai thirunaRaiyUr araiyar and bhattar were circumambulating periya kOyil (SrIrangam temple); I was following them; when others were circumambulating at the speed of a wild horse, these two were fully enjoying the divine gOpurams, divine buildings etc and were slowly moving” \[It is highlighted that one should go around the temple meditating upon emperumAn, AzhwArs and AchAryas while seeing the wonderful sannidhis, sculptures etc. instead of just running/walking around quickly/mechanically\].
+- *nALum maruvudhal vazhakkE* – if we too follow the acts of nithyasUris, there is no deviation for us. This is the proper method.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. AzhwAr say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
+
+*valam seydhu vaigal valam kazhiyAdhE*  
+*valam seyyum Aya mAyavan kOyil*  
+*valam seyyum vAnOr mAlirunjOlai*  
+*valam seydhu nALum maruvudhal vazhakkE*
+
+thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with emperumAn\] instead of wasting such strength on worldly matters.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आठवा पासुरम : इसमें आळ्वार कहतें हैं कि भक्तवत्सल श्री कृष्ण रहने वाले इस दिव्यगिरि के प्रति निरंतर अनुकूल कैंकर्य करना ही हमारी स्वरूप है।  
+
+*वलम सैदु वैगल वलम कळियादे *
+
+*वलम सैय्युम आय मायवन कोयिल *
+
+*वलम सैय्युम वानोर मालिरुन्चोलै *
+
+*वलम सैदु नाळुम मरुवुदल वळक्के *
+
+यह दिव्यगिरि भक्तों से बंधे, उन्हें अनुकूल करने वाले आश्चर्यभूत श्री कृष्ण के मंदिर है। परमपदवासी भी जिस दिव्यगिरि के प्रति अनुकूल कार्य करतें हैं, अन्य कार्यों में ध्यान व्यर्थ न कर, उसी दिव्यगिरि के प्रति दृढ़ निश्च्यता बढ़ाके प्रतिक्षण आनुकूल्य कार्य/कैंकर्य कर निरंतर झुड़े रहना ही न्याय है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। अडियार्गळ् विषयत्तिल् नऩ्मैगळैच् चॆय्युम् क्रुष्णऩ् वाऴ्गिऱ तिरुमलैयिले निरन्दरमाग अऩुगूलमाऩ सॆयल्गळैच् चॆय्वदे नम् स्वरूबत्तुक्कुच् चेर्न्ददु ऎऩ्गिऱार्।
+
+*वलम् सॆय्दु वैगल् वलम् कऴियादे*  
+*वलम् सॆय्युम् आय मायवऩ् कोयिल्*  
+*वलम् सॆय्युम् वाऩोर् मालिरुञ्जोलै*  
+*वलम् सॆय्दु नाळुम् मरुवुदल् वऴक्के*
+
+अडियार्गळुक्कु अडङ्गि इरुक्कुम् अऩुगूलमाऩ सॆयलै पण्णुम् क्रुष्णऩाऩ आच्चर्यबूदऩुडैय कोयिलाऩ, परमबदत्तैच् चेर्न्दवर्गळुम् अऩुगूलमाऩ सॆयल्गळैच् चॆय्युम् तिरुमलैयैक् कुऱित्तु, वलिमैयै उण्डाक्कि निरन्दरमाग अन्द वलिमैयै वेऱु विषयङ्गळिल् सॆलविट्टु वीणाक्कामल्, प्रदक्षिणम् मुदलिय अऩुगूलमाऩ सॆयल्गळैच् चॆय्दु, निरन्दरमागक् कूडि इरुत्तले न्यायम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+८.पासुरम्- ई पासुरदल्लि आऴ्वार् तन्न भक्तरिगॆ अनुकूलवागिरुव कृष्णन वासस्थळवाद तिरुमलैगॆ निरंतरवागि, अनुकूलवागि नडॆदुकॊळ्ळुवुदे आत्मक्कॆ नैसर्गिकवागि तक्कद्दु ऎंदु हेळुत्तारॆ.  
+  
+**वलम् सैदु वैगल् वलम् कऴियादे  
+वलम् सॆय्युम् आय मायवन् कोयिल्  
+वलम् सॆय्युम् वानोर् मालिरुन्जोलै  
+वलम् सैदु नाळुम् मरुवुदल् वऴक्के  **
+  
+भक्तर मेलॆ अवलंबितनागिद्दुकॊंडु अवरिगॆ अनुकूलवागिरुव श्री कृष्णन देवस्थानद क्षेत्रवागिदॆ तिरुमलै.  
+परमपददल्लि वासिसुव नित्यसूरियरु अंतह तिरुमलैनल्लि कैंकर्यवन्नु माडुत्तारॆ.  
+जीवात्मरु शक्तियन्नु पडॆदु,( इंद्रियगळिगागि) ऒळ्ळॆय, अनुकूलवाद कार्यगळन्नु (तिरुमलैनल्लि प्रदक्षिणॆ इत्यादि) माडिकॊंडु, बेरॆ लौकिक विषयगळल्लि ऒळगॊळ्ळदॆ सदा ऎंदॆंदिगू ऎंपॆरुमानॊंदिगॆ इरबेकु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “भक्त प्रियुडैन कृष्णुडि निवासमैन ई तिरुमल पट्ल निरंतर प्रीति उंडटमे ई आत्मकु सहजंगा सरिपोतुंदि, अनुकूलमैनदि कूडा.” अनि आळ्वार् तॆलुपुतुन्नारु.
+
+वलं शॆय् दु वैगल् वलंगळियादे  
+वलं शॆय्युं आय मायवन् कोयिल्  
+वलं शॆय्युं वानोर् मालिरुंजोलै  
+वलं शॆय् दु नाळुं मरुवुदल्‌ वळक्के
+
+भक्त प्रियुडु, अद्भुतमैन आकर्षण उन्न कृष्णुडि आलयमु ई तिरुमललो उंदि; अटुवंटि ई तिरुमल परमपद निवासुलैन नित्यसूरुलचे प्रियाति प्रियंगा सेविंचबडुतुंदि. आत्म तन शक्तिनंता ई तिरुमल चुट्टू प्रदक्षिणलु चेसि ई भगवानुडिकि दग्गर कावडंलो उपयोगिंचालि कानी लौकिक व्यवहाराललो आ शक्तिनि व्यर्धं कानीयकूडदु.
+</details>
 </details>
 </details>

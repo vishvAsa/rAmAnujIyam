@@ -1,7 +1,6 @@
 +++
 title = "०२ तिरुक्कडित्तानमुम् ऎन्नुडैच्चिन्दैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१९ - ०२</summary>
 
 तिरुक्कडित्तानमुम् ऎन्नुडैच्चिन्दैयुम्  
@@ -14,7 +13,7 @@ title = "०२ तिरुक्कडित्तानमुम् ऎन्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तिरुक्कडित्ताने च मम चित्ते च, सहैव व्यापृत्यान्तः-प्रतिष्ठित उपकारकः पश्यत । गर्वं प्राप्य तदा भ्रान्तानां राक्षसानाम्, शरीर-नाशाय शरवर्ष-कृद् एक एव ।। २ ।।
 </details>
@@ -33,7 +32,7 @@ so that even his shape could no longer be seen.
 वने नन्न स्वामियु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमत्-कटि-स्थानम् इदं मनो मे
 मत्वैकम् अन्त-स्थ इहोपकारी ।
@@ -85,13 +84,13 @@ Violent and war-mad, and destroyed them, in bulk.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 मत्-पार्श्व-गमन-प्रतिबन्धकानि स्वयम् एव निवर्त्य, तिरुक्कडित्ताने [[मद्- धूदये|मद्धृदये]] च समानतया चाभिनिविश्य मद्-अन्तर् वर्तत इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - २ (यान्त्रिक-पाठः)</summary>
 
 [[P286]]
 तिरुक्कडित्ताने मम चित्ते च सहैव व्यापृत्य -- अविशेषेणोपगम्य । तुल्यतय मत्वेति यावत् । तिरुक्कडित्ताने मम हृदये च तुल्यम् आदरं कृत्वा । अन्तः-प्रतिष्ठितः - मनसि नित्यवासं करोति । विरोधीनि किमकुर्वन् ? तानि राक्षसैर् अनुभूतम् अन्वभवन् । [[गवं|गर्वं]] प्राप्य - संजात-युद्ध-कण्डूति-मताम् । तदा - "न नमेयम्" (रा॰ यु॰ ३६.११) इत्य् अभिधान-समये । भ्रान्तानां राक्षसानाम् — चक्रवर्ति-श्रीकुमारो जेतुं शक्य इत्य् अनुसन्दधतां मति-भ्रष्टानां राक्षसानाम् । शरीर-नाशाय – "छिन्न-भिन्न-शरैर् दग्धम्" (रा॰ यु॰ ६४.२२) । शरवर्ष-कृत् - "शरवर्षं ववर्ष हे" (रा॰ यु॰ ६४.१८) इत्य् उक्त-प्रकारेण । एकः - एकवीरः ॥ २॥
@@ -99,7 +98,7 @@ Violent and war-mad, and destroyed them, in bulk.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे समीप आने में बाधक पापों को स्वयं दूर भगाकर तिरुक्कडित्तान दिव्यदेश और मेरे हृदय में समान रूप से प्रवेश करके प्रभु मेरे भीतर विराजमान हैं; यह विषय. इस गाथा से वर्णन किया जा रहा है ।
 
@@ -158,5 +157,85 @@ Violent and war-mad, and destroyed them, in bulk.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār acknowledges the Lord’s great gesture in quelling the Asuras, symbolic of the clearing up of all the evil forces in him, the impediments that stood in the way of the Lord reclaiming him and thereafter, stepping on to Tirukkaṭittāṉam, the spring-board, whence He was to land right in the Āḻvār’s heart, His ultimate destination. The Lord’s attachment to the Jñāni’s physical form even surpasses His love for the pilgrim centres, where He has condescended to shed His grace on the votaries in His ‘Arca’ Form. This is quite understandable, seeing that the very purpose of His manifestation in ‘Arca’ Form, is only to get hold of His subjects, by some means or the other. And when He gets His catch all right, and a big haul at that, His gratification knows no bounds. The Lord’s stay in the pilgrim centres is thus not an end in itself but only a means for the reclamation of His subjects, His ultimate destination being the heart-centre of the subjects, spiritually regenerated through His redemptive grace. Once the destination is reached, the means employed for reaching it get relegated to a place of secondary importance. It is then the turn of a devotee like Pēy Āḻvār to request the Lord not to relax His interest in the pilgrim centres which operate as the springboard whence the Lord could reach His devotees. It is now a case of the Lord loving the pilgrim centres, firstly, as places adored by His devotees, and secondly, out of gratitude to those centres for helping Him to reclaim the subjects, by making them God-bent (See aphorisms 169-174 of Śrī Vacana Bhūṣaṇam).;
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr says “emperumAn himself eliminated the hurdles which were stopping his arrival towards me and showed same love towards thirukkadiththAnam and my heart, and resided in me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(with the strength of the boons and his shoulders)  
+seru – in war  
+kaduththu – with great pride  
+anRu – that day (when they committed offense to cause anger in SrI rAma like fire rising out of ash)  
+thigaiththa – bewildered (thinking who will win)  
+arakkar – rAkshasas (demons)  
+uru – bodies  
+keda – to become broken and destroyed  
+vALi – rain of arrows  
+pozhindha – poured  
+oruvan kaNdIr – he is the lone warrior  
+thirukkadiththAnamum – in thiurukkadiththAnam thiruppathi (dhivyadhESam (divine abode))
+
+(similarly dear)  
+ennudai sindhaiyum – my heart  
+orukkaduththu – holding together  
+uLLE – in both of them  
+uRaiyum – living  
+pirAn – great benefactor
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The lone warrior who poured a rain of arrows to break the bodies and destroy the bewildered rAkshasas who were in the war with great pride on that day, is holding thirukkadiththAnam thiruppathi and my heart together and is the great benefactor who is living in both of them. Alternative explanation – he is holding on to both thirukkadiththAnam and my heart but living in me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *orukkaduththu* – To treat equally. Desiring for thirukkadiththAnam and my heart equally.
+- *uLLE uRaiyum* – He is eternally residing in my heart.
+
+When asked “What happened to the hurdles?” AzhwAr says “they met with the same fate of the rAkshasas”.
+
+- *serukkaduththu* – Having the urge for the war.
+- *anRu* – The day when rAvaNa said in SrI rAmAyaNam yudhdha kANdam 36-11 “*na namEyam*” (I will not worship him).
+- *thigaiththa arakkarai* – The foolish rAkshasas who thought they could win against chakravarthith thirumagan (SrI rAma, the son of emperor dhaSaratha).
+- *uruk keda* – as said in in SrI rAmAyaNam yudhdha kANdam 94.22 ‘*chinnam binnam Sarair dhagdham’* (cut, blown away, burnt and destroyed by the arrows of SrI rAma).
+- *vALi pozhindha* – as said in SrI rAmAyaNam yudhdha kANdam 94.18 “*Saravarsham vavarshaha*” (did he not pour down a rain of arrows?)
+- *oruvan* – emperumAn who remained as the lone warrior.
+</details>
 </details>
 </details>

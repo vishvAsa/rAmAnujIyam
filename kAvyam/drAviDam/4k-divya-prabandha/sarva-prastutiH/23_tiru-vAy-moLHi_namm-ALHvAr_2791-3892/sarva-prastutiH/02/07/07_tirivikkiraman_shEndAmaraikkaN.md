@@ -1,7 +1,6 @@
 +++
 title = "०७ तिरिविक्किरमन् शॆन्दामरैक्कण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७३ - ०७</summary>
 
 तिरिविक्किरमऩ्सॆन्दामरैक्कणॆम्माऩेऩ्सॆङ्गऩिवाय्  
@@ -32,7 +31,7 @@ and teeth white as marble are Thirivikraman, my father:”
 त्रिविक्रमा, कॆन्दावरॆयन्तॆ कण्णुळ्ळ नन्न स्वामी, कॆम्पुहण्णिनन्तॆ \(आकर्षकवाद\) बायुळ्ळवने, रूपदल्लि सॊबगिनिन्द शोभिसुव बिळिय स्फटिकद बण्णदवने, ऎन्दु बगॆबगॆयागि चिन्तिसि, स्तुतिसि, नमस्करिसि, अनेक युगगळु निन्न पादपङ्कजवन्ने आश्रयिसि सेवॆमाडुव मनस्सन्नुण्टुमाडिदवने, नन्न वामनने नीनु समर्थनु कण्डॆया\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 रक्ताम्भोज-विलोचनं [[ममः मम|??]] श्री-रक्त-बिम्बाधरो-
 [[दश्वत्|दञ्चत्]]-[[पाण्डर|पाण्डुर]]-दर्पणाभ-रदनं मे [[ऽन्तस्थितं|ऽन्तस्-स्थितं]] विक्रमम् ।
@@ -42,11 +41,10 @@ and teeth white as marble are Thirivikraman, my father:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-शय्यां गतोऽप्युपविशन्नपि चात्र तिष्ठन् पादेन चाक्रमणतोऽपि वराहवेषात् ।  
-उद्धृत्य चापि जठरे पृथिवीं दधानो  
-ऽप्याश्लिष्य बाहुभिरसौ बहुधाऽस्ति मुग्धः ॥  
-१७  
-9 ટ
+श्रीश! [[श्रीक्रम|त्रि-क्रम]]! [[पुण्ण रीकनयन|पुण्डरीक-नयन]]! [[स्वार्मि|स्वामिन्]]! [[सुबिक्षाधर|सु-बिम्बाधर]]!  
+त्वं [[भाव|??]] [[शुचिस्मितति|शुचि-स्मितेति]] पृथक् [[त्वत्वद्दुणांश्चर्य|त्वत्-सद्-गुणान् उच्चरन्]] ।  
+[[शंसं प्रणर्म पदायुगळं कष्टने केसु ने|शंसन् प्रणमन् पदायुगळं ??]]  
+[[समाव्या|??]] हि दास्य-सक्त-हृदयस् [[स्तं|त्वं]] वामनो मे प्रभुः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -192,11 +190,9 @@ My red lotus-eyed Master with sparkling teeth, how capable of you!
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र तिरिविरर्म-त्रिविक्रमनु, शिन्हा मरैक्कण्-कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळ, ऎर्मा-नन्न स्वामियु, ऎण्णॆ- नन्न, शॆवकनिवाय् कॆम्पाद बिम्बफलदन्तिरुव वक्रवुळ्ळ, उरुविल्‌लिन रूपदल्लि (शरीर दल्लि) प्रकाशिसुव, वॆपळु-बिळिकन्नडियन्तॆ इरुव, नित्तन दन कायुळ्ळवनु, ऎन्नु-ऎन्दु अनेकावृत्ति हेळि, उळ्ळि-ध्यान माडि, परवि-स्तोत्रमाडि, पणनु नमस्करिसि, पल्ऊ ऊरि- अनेक कल्पगळपर, र्नि-निन्न, पादपयमे-चरणकमलगळल्ले, मरुवि तॊम्-विश्वासदिन्द कैङ्कर माडुव, मनम्-मनस्स तन्साय्-(ननगॆ) अनुग्रहिसिरुत्तीयॆ; ऎं वामनने-नन्न वामन मूर्तिये, वकाण्. (नीनु) समर्थनेसरि, 
-10 
-190
+[[प्र|प्र॥]] तिरिविरर्म-त्रिविक्रमनु, शिन्हा मरैक्कण्-कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळ, ऎर्मा-नन्न स्वामियु, ऎण्णॆ-नन्न, शॆवकनिवाय्-कॆम्पाद बिम्ब-फलदन्तिरुव [[वक्रवुळ्ळ|वक्त्रवुळ्ळ]], उरुविल्‌लिन-रूपदल्लि (शरीरदल्लि) प्रकाशिसुव, वॆपळु-बिळि-कन्नडियन्तॆ इरुव, नित्तन दन कायुळ्ळवनु, ऎन्नु-ऎन्दु अनेकावृत्ति हेळि, उळ्ळि-ध्यानमाडि, परवि-स्तोत्रमाडि, पणनु-नमस्करिसि, पल्ऊ ऊरि-अनेक कल्पगळपर, र्नि-निन्न, पादपयमे-चरण-कमलगळल्ले, मरुवि तॊम्-विश्वासदिन्द [[कैङ्कर|कैङ्कर्य]] माडुव, [[मनम्-मनस्स|मनम्-मनस्सन्नु]], तन्साय्-(ननगॆ) अनुग्रहिसिरुत्तीयॆ; ऎं वामनने-नन्न वामन-मूर्तियॆ, वकाण्-(नीनु) समर्थने सरि.
 
-ता॥ 'त्रिविक्रमनागियू, कमलनयननागियू, बिम्बाधर शोधितनागियू, शुभदनागियू, शुचिस्मितनागियू इरुव नन्न स्वामिये!'' ऎन्दु निन्न गुणगळन्नु अनेकावृत्ति हेळि, ध्यान गान नमस्कारादिगळिन्द अनेक कल्पगळल्लि निन्न चरणारविन्न कैङ्करवं माडुव मनस्सन्नॆ ननगॆ अनुग्रहिसिरुत्तिदॆ. आदुदरिन्द, ऎलै नन्न वामनमूर्तिये ! नीनु समर्थनेसरि (नीने सर्वशक्तनाद नन्न स्वामियु ऎन्दु भाववु.)
+ता॥ “त्रिविक्रमनागियू, कमल-नयननागियू, [[बिम्बाधर शोधितनागियू|बिम्बाधर-शोभितनागियू]], [[शुभदनागियू|शुभ-वदनागियू]], शुचि-स्मितनागियू इरुव नन्न स्वामियॆ!” ऎन्दु निन्न गुणगळन्नु अनेकावृत्ति हेळि, ध्यान-गान-नमस्कारादिगळिन्द अनेक कल्पगळल्लि निन्न [[चरणारविन्न कैङ्करवं|चरणारविन्द-कैङ्कर्यवं]] माडुव मनस्सन्ने ननगॆ अनुग्रहिसिरुत्तिदॆ. आदुदरिन्द, ऎलै नन्न वामन-मूर्तियॆ! नीनु समर्थने सरि (नीने सर्व-शक्तनाद नन्न स्वामियु ऎन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -204,5 +200,89 @@ My red lotus-eyed Master with sparkling teeth, how capable of you!
 \(1\) *Āḻvār to the Lord*: How capable of you, how gracious! you have endowed me with a mind which adores You and sings your glory all the time as an end in itself.
 
 \(2\) Śrī Nampiḻḻai has it that it was not a case of reconditioning the Āḻvār’s mind so as to make it God-bent but one of fitting him with a new mind altogehter, one picked out from the Lord’s strong room where valuables are stored up.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram – AzhwAr says “You have bestowed me a mind which aims only to experience you by glorifying and worshiping you. Is anything difficult for you, who are SrI vAmana?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that emperumAn bestowed a pure mind which is suitable to worship him.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thirivikkiraman – one who measured the worlds and won over them
+
+Like that,  
+sem – reddish  
+thAmarai – lotus flower like  
+kaN – with the eyes  
+emmAn – my lord who accepted my service to say “*jitham*” (victory to him)  
+en sem kani vAy uruvil polindha veLLaip paLingu niRaththan – one who let me experience the beautiful row of white pearl like teeth inside the reddish mouth (lips) and made me exist for him exclusively  
+enRu enRu – thus saying each aspect individually  
+uLLi – contemplating in the heart  
+paravi – (as the experience is not subdued in the heart, it is expressed by) speaking in a disorderly manner  
+paNindhu – (due to that overwhelming love) bowing (at the lotus feet)  
+pal – many  
+Uzhi Uzhi – until time exists in different types of kalpa (i.e., forever)  
+nin – your  
+pAdha pangayamE – enjoyable lotus feet  
+maruvi – fitting well (without any other expectation)  
+thozhum – serving  
+manamE – mind  
+thandhAy – you bestowed  
+en vAmananE – Oh my vAmana!  
+vallai kAN – you are very capable
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Like he measured the worlds and won over them, he, my lord showed his reddish lotus flower like eyes, won over me and accepted my service; he let me experience the beautiful row of white pearl like teeth inside the reddish mouth (lips) and made me exist for him exclusively. “You thus made me contemplate these aspects individually in the heart and speak about them in a disorderly manner, made me bow at your lotus feet (due to that great love) and bestowed me the mind that made me fit well (without any other expectation) at your enjoyable lotus feet until time exists in different types of kalpa (i.e., forever). Oh vAmana! You are very capable!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+- *vallai kAN en vAmananE* – Like you tricked mahAbali by your beauty so that he did not heed to the advice of SukrAchArya et al, you have tricked me to fully exist for you.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirivikkiraman* – With three steps, he brought all the worlds under his lotus feet.
+- *sem thAmaraik kaN emmAn* – through his glance, he brought me under his lotus feet.
+- *en sem kanivAy* … – After AzhwAr said as in jithanthE sthOthram 1 “*jitham …*” (victory), emperumAn smiled \[revealing his row of pearl like teeth\]. His lips became red after transforming Azhwar to be fully existing for him – in such lips. Due to the visible contrast (red lips – white teeth), one who is having the row of pure white teeth.
+- *enRu enRu uLLi* – In the worldly pleasures (bodily beauty of opposite sex), one can contemplate upon that only when the inside is not seen (i.e., thought externally someone may look beautiful, the inside of the body is still made of flesh, blood etc., which look disgusting only\]; but bhagavath vishayam can be continuously meditated upon \[since bhagavAn’s body is pure and divine\].
+- *paravip paNindhu* – calling him out without any order, falling at his lotus feet without any self-esteem.
+
+This joy is not limited for one day and gone the next day –
+
+- *pal Uzhi Uzhi* – kalpa (day of brahmA which is several million years) after kalpa; you bestowed me a mind to worship your most enjoyable lotus feet forever without any expectation. Also explained as – since worldly pleasures are temporary and not enjoyable, the mind will not be fixated on any single thing for a longer duration as mentioned by arjuna in bhagavadh gIthA 6.34 “*chanchalam hi mana:*” (the wavering mind); but since you are permanent and most enjoyable, you bestowed me a mind that will fit well in your lotus feet. You did not just reform my old mind – you have given me a new mind from the store room as said by krishNa in bhagavadh gIthA 11.8 “… *dhivyam dhadhAmi …*” (I am giving you a divine set of eyes to behold my universal form which cannot be seen by your material eyes). On seeing the mind, one cannot say that it was the same old mind which got transformed – it looked like a brand new mind.
+- *en vAmananE vallai kAN* – Is this vAmana form the tool for you to give and take? By showing this vAmana form you have reformed my mind and given a new look to it; it is this same beauty through which you took away the worlds which mahAbali considered as his own; AzhwAr becomes delighted saying “*vallai kAN*” (you are very capable).
+</details>
 </details>
 </details>

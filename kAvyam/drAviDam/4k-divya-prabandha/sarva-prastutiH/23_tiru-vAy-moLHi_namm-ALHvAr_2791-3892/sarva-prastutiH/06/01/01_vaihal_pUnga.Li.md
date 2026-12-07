@@ -1,7 +1,6 @@
 +++
 title = "०१ वैहल् पूङ्गऴि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४३ - ०१</summary>
 
 वैकल्पूङ् गऴिवाय् वन्दु मेयुम् गुरुगिऩङ्गाळ्,  
@@ -14,7 +13,7 @@ title = "०१ वैहल् पूङ्गऴि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 सर्वदा स्पृहणीय-समुद्र-परीवाह-मुखे आगत्य सञ्चरन्तस् सारस-सङ्घाः, केदार-व्याप्त-नीवारोत्तुङ्ग-तिरुवण्वण्डूरि नित्यं वसन्तम् । कर-व्याप्त-चक्रं मत्-फलाधरं स्वामिनं दृष्ट्वा, अञ्जलिं बद्ध्वा वदथ पापिष्ठाया मम प्रेम ॥ १ ॥
 </details>
@@ -37,7 +36,7 @@ and I suffer from love for him:”
 यावागलू नीर्नॆलॆगळिगॆ बन्दु अल्लि आहारवन्नुण्णूव कॊक्करॆय हिण्डुगळे, मन्दरवागि तुम्बि कॆम्बत्तवु ऎत्तरवागि बॆळॆदु निन्तिरुव, तिरुवण् वण्डूरल्लि नॆलसिरुव, कैयल्लि चक्रायुधवन्नु धरिसिरुव नन्न तॊण्डेहण्णिन तुटिगळ परमपुरुषनन्नु कण्डु, कैमुगिदु, पापिष्ठळाद नन्न व्यामोहवन्नु कुरितु हेळिरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नित्यं पुष्प-मनोहरोदधि-परीवाहाम्बु-तीरागताः !
 पापायाश् चरकाः ! सु-सारस-गणाः ! तुङ्गे स्व-भू-व्यापकैः ।
@@ -106,13 +105,13 @@ An Ācārya (Preceptor) of spotless purity in and out, who revels in God-enjoyme
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 कांश्चन सारस-पक्षिणो ऽवलोक्य, तिरुवण्वण्डूरि गत्वा ऽस्मत्-स्वामिनं मद्दशां ज्ञापयतेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 सर्वदा - युष्माकं यावान् गुणस् तावद्-गुणवता केनापि संश्लेषालाभान्ममायं विश्लेषो ऽजनि; स क्लेशः सर्वो ऽपि युष्माभिर् [[युष्माभिनिवृत्तियोग्यो|निवृत्ति-योग्यो]] यथा स्यात् तथा किल मम दशा वर्तते । एकवारं संश्लिष्य विहाय गतवान् इव न भवथ किल यूयं सर्वदा युष्माकमत्र वर्तनं लब्धवत्य् अस्मि युष्माकं गुणे कीदृशम् आधिक्यम् । सर्वदा - प्रतिदिनम् । स्पृहणीय-[[समुदपरीवाहमुखे|समुद्र-परीवाह-मुखे]] - सुन्दरे समुद्र-परीवाहे । पुष्पिते वा । यदा च रक्षको हस्तम् अत्यजत्, बाधक-वर्गाश् च यदा ऽधिका भवन्ति तस्याम् अवस्थायां यूयं मुखम् अदर्शयत किल । सुन्दरम् उद्यानं, शीतो दक्षिणानिलः, भोग्यः परिमल एतत्-प्रभृतयो ऽपि सन्ति किल । विश्लिष्टे बाधके सत्यपि ततो ऽधिकतया वा संस्थान-भूतो देशो ऽपि बाधको भवति । आगत्य - 'पंपातीरे हनुमता सङ्गतः' (मू॰ रा॰ ५८) इतिवत्, दूतेन ज्ञापनस्य कर्तव्यता-दशायां यूयम् एवागत्य । मार्गे लुण्ठन-स्थले माता मुखं दर्शयति चेद् यथा स्यात् तथा भवति, स्वामिनी-वियोगेन [[दुःखअनुभवदशायां|दुःखानुभव-दशायां]] मारुतिर् आगत्य मुखं प्रादर्शयद् इति यत् । हनुमता = शिथिलस्य 'भवेयुः के सहायाः' (स॰ ५.६) इति व्याकुलत्वावस्थायाम्, [[जयकिणं|जय-किणं]] बिभ्रता पुरुषेण सह सङ्गतिः प्राप्ता किलेत्य् उच्यते । वानरेण = संन्यासि-वेषं गृहीत्वा ऽऽगत्य विश्लेषम् उत्पाद्य बाधितवतो विलक्षणेन, ऋजुनैकेन मेलनं जातं हि । ह = इति ऋषिः श्लाघते । भोगार्थं विचारयामः, सत्ता-रक्षकम् अलभामहीति हृष्टो भवति । आगत्य - [[तद्द्वतानामपि|तद्-दूतानाम् अपि[^1_1_3]]] नरं प्रेष्या-नयनम् आवश्यकं न जातं किल तस्य । एकस्यां स्थाल्यां सह [[भुक्त्वं|भुक्त्वा]] कस्मिञ् शयने शयित्वा दौत्यं कर्तुं गच्छताम् इवैतेषां स्वभावः । संचरन्तः - 'गृहे भुक्तम् [[भुक्तमशंकित|अशङ्कितम्[^1_1_4]]]' इत्य् उक्त-प्रकारेण स्थितिः । सारस-सङ्घाः - ' दर्शितानि कलत्राणि' इत्य् उक्त-प्रकारेणेयम् अप्य् एका सहावस्थितिः कीदृशी । आगत्य संचरन्त इत्यादि-निरुपाधिक-बान्धवानां पार्श्वे भार्या-पुत्रैः सह गत्वा 'ओदनं देही' ति भुञ्जानानाम् इवैतेषां प्रकारः । सारस-सङ्घाः - अञ्जलिं बद्ध्वा वदथेति क्रिया । प्राचीन-प्रधानाः[^1_1_1_3], 'दशम्यां गाथायाम् - प्रणय-रोषं प्रकाशं वदती' ति [[निर्व हेयुः|निर्वहेयुः]] । 'प्रतिगाथम् - प्रणय-रोष-भानं वदती' ति भट्टार्यः । आगत्य संचरन्तः सारस-सङ्घाः - अञ्जलिं बद्ध्वा वदथ - सदा ऽन्येषाम् उपकारार्थम् एवान्विष्य सञ्चरथेत्य् एतावद् एवालं किम् ? युष्मत्-कार्यं न कर्तव्यं किम् ? उपवास-कृशाया मम पुष्कलैर् युष्माभिः कार्यं न कर्तव्यं किम् ? । केदार-व्याप्त-नीवार - एतत्-कोटि-स्मरणानुकूला किं तत्र[^1_1_2_3] भोग्यता । ' मन्दुरां प्राप्य गोविन्दः कथं [[गोकुल मेष्यति|गोकुलम् एष्यति]] । नगर-स्त्री-कलालाप-मधु श्रोत्रेण पास्यति (स॰ ५.३.७) ||' खलु तस्य स्वभावः । तद्देशे भोग्यतायाम् अवरुद्धो ऽस्मात् स्मरिष्यति किम् ? केदार-व्याप्त-नीवार - एक-सस्य-संस्थानम् एव केदार-कवलीकरणार्हं भवति । उत्तुङ्गे - तत्रावध्यभावात् सर्वत्रोच्छ्रिता एव भवन्ति । 'अहमन्न' मिति वदतां स्थान-पर्यन्तं गन्तुं स्वयम् अप्य् उच्छ्रिता भवन्ति । [[तिरुत्रण्वण्डूरि|तिरुवण्वण्डूरि]] नित्यं वसन्तम् - ' कृत्वा गतस्य मायाः' (स॰ ५.३०.१) इत्य् आक्रोशानपेक्षस् तिष्ठति । अवतार-व्यावृत्तिः[^1_1_6_2] । कर-व्याप्त-चक्रम्[^1_1_5] - नीवार-स्वभावं भवति । करस्य सर्वस्य स्वयम् एवाभरणं भवति । मत्-फलाधरम् - स्मितं मम पूर्ण-ग्रासं कृतवन्तम् । स्वामिनम् - आस्य-तटे मम जीवनं दत्त्वा मां लेखितवन्तम् । कर-व्याप्त-चक्रं मत्-फलाधरं स्वामिनम् - राज-पुत्राणां हस्ते [[मध्यापरां- गुलीयकपराजिता|मध्यापराङ्गुलीयक-पराजिता]] इव[^1_1_6] । दृष्ट्वा - मया ऽनुभवितुं मनोरथ-विषयं सर्वं यूयम् अनुभविष्यथ किल । एतद्-आश्रितानाम् अस्याः पूर्व-भावी किल लाभः । श्रीविभीषणादिषु[^1_1_7] द्रष्टव्यः । अञ्जलिं बद्ध्वा - एतद्-राज-कुलम् अवलम्ब्य परत्व-प्रकाशं न तिष्ठथ, स पूर्वतनो न भवति, महाभिमानी भोः, प्रणमन्तस् तिष्ठथ । 'शिरसा प्रणामो ऽपि भविता किम्' इति तिष्ठति किलेयम्, अस्याः परिकरो ऽपि तथाविधः किल । वदथ - प्रणामानन्तरं मुखम् अवलोकयंस् तिष्ठेत् पश्चात् युष्मद्-इष्टं सर्वं वदथ । प्रणयित्वे किञ्चिन् न्यूनतायाम् अपि स्वीयः स्वभावो नापगच्छेत् किल । वदथ - अत्र वैवर्ण्यम् आरभ्यावसादं सर्वं युष्माकं वाक्येन स यथा विद्यात् तथा वदथ । एकं वाक्यं[^1_1_1_2] प्रयुज्य न वक्तव्यं किम् ? इति चेत्, प्रेम-वदथ - [[प्रेमेत्युक्तन- नन्तरम्|प्रेमेत्युक्त्यनन्तरम्]] - स्व-सदृशतया ऽस्यापि विद्यमानम् इति तिष्ठेत्; 'सदृश-विषयत्वे, उत्पद्यमानो ऽपि सदृशो भवेदिति खलु स तिष्ठति । अन्यान्याधिक्यानीव किलावसाद-विषये ऽपि भवत्य् अस्याः । पापिष्ठाया मम प्रेम-वदथ - सः 'तस्माद् ग्रामाद् अयम् ग्राम एक-योजन' इति तिष्ठति चेत्, तथा 'अस्माद् ग्रामात् स ग्राम एक-योजनः' इति स्थितेर् अशक्त्यापादकम् पापं कृतवत्या मम प्रेम । स्वस्यैतद्-विषयं विना काल-यापन-सम्भवे ऽपि मम तद्-विषयं विना काल-यापनाभाव-प्रयोजकं पापम् अकरवम् । तत आगतानां वार्ताम् उक्त्वा प्रेषणम् अपि न कर्तुं शक्ता ऽस्मि । पापिष्ठाया मम प्रेम वदथ - कठिन-हृदयानां[^1_1_2_2] प्रेमेव न भवति किल मृदु-हृदयानां[^1_1_3_3] प्रेम; मृदु-स्वभावायाः प्रेम-परिमाणकम् [[परिमाणकान्यन्मत्प्रेम|अन्यन् मत्-प्रेम]] वदथ । वक्तृणां विलम्ब एव; आगमनम् अवश्यम्भावीति तिष्ठति ॥ १ ॥ (वि॰ पु॰ ५.१८.१४)
 
@@ -131,7 +130,7 @@ An Ācārya (Preceptor) of spotless purity in and out, who revels in God-enjoyme
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कुछ सारस पक्षियों को देखकर 'तुम लोग, तिरुवण्वण्डूर दिव्यदेश जाकर मेरे स्वामी को मेरी दशा सुना दो' यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -183,6 +182,110 @@ An Ācārya (Preceptor) of spotless purity in and out, who revels in God-enjoyme
 कादऩ्मै सॊल्लीर् - अऩुरागत्तैत् तॆरिवियुङ्गोळ्।  
   
 तिरळ् तिरळागच् चेर्न्दु कळित्तिरुक्कुम् कुरुगुगळे! पूत्त पॊऴिल्गळुम् कुविन्द तॆऩ्ऱलुमाय् कादलऩोडु कूडिक् कळिप्पुऱप् पाङ्गाऩ कडलोरत्तिले नाऩ् पिरिवाऱ्ऱामैयाले विनोदमागक् कालम् कऴिक्क वरुवदै नीङ्गळुम् निच्चलुम् कण्डु वरुगिऱीर्गळ् - इङ्गे वन्दु मेयुम् उङ्गळै याऩ् तिरुवण्वण्डूरिलिरुन्दु वन्दीर्गळॆऩ्ऱे निऩैक्किऱेऩ्। तूदु सॆऩ्ऱु उदवुवारैत् तेडुमॆऩक्कु नीङ्गळे वन्दु पॆऱवाऩदु पॆरुम् पाक्कियमागुम्। इऩमागच् चेर्न्दु उण्डु नीङ्गळ् कळिक्किऩ्ऱ वण्णम्, उण्णामल् उऱङ्गामल् पट्टु वरुम् नाऩुम् कळिक्कुम् पडियरुळवेणुम्। तिरुक्कैयिल् तिरुवाऴियेन्दि आच्रयित्तारिऩ् आबत्तै ऎप्पोदुम् पोक्कुगिऩ्ऱवऩुम्, एऱ्कऩवे कऩिवायिऩ् सुवैयै ऎऩक्कु अरुळि अदिलीडुबट्टिरुक्कच् चॆय्दवऩुमाऩ पिराऩ् इप्पोदु पेरैच्वर्यम् पॆऱ्ऱिरुक्किऱाऩ्। ऒव्वॊरु वयलिलुम् सॆन्नॆऱ्पयिर् ऒव्वॊऩ्ऱुम् वयलॆल्लाम् परवुमाऱु परुत्तु आगायत्तिल् तडैयॊऩ्ऱुमिल्लै आगैयाले ओङ्गि वळर्न्दु विळङ्गुम् ऊराऩ तिरुवण्वण्डूरिलऩ्ऱो अवऩ् ऎऴुन्दरुळियिरुप्पदु। मेऩ्मै पॊरुन्दिय विलक्षणमाऩ वण्डुगळ् सूऴ्न्दु अवऩैक् कॊण्डाडुम् इडत्तिले अव्वैच्वर्यत्तिल् - ऎऩ्ऩै मऱन्दाऩ् पोलुम्। अवऩैक् काण उङ्गळुक्कुम् अवगासम् किडैक्कादो ऎऩ्ऱञ्जुगिऱेऩ्। आगिलुम् नीङ्गळ् ऎऩक्कागक् कात्तिरुन्दु अवऩैक् कण्डबोदे अञ्जलि सॆय्युङ्गोळ्। मऱुक्कवॊण्णाद तॊऩ्ऱैच् चॆय्दालल्लदु अवऩै निऱुत्तिप् पेसवागादु। पेरैच्वर्यम् पॆऱ्ऱवरैप् पदमाक्कुवदऱ्कु अञ्जलियऩ्ऱि वेऱु वऴियिल्लै। नीङ्गळ् उङ्गळ् सिऱगुगळै विरित्तुक् कुवित्ताल् अदे अञ्जलि सॆय्ददाम्। इव्वळवु सॆय्यत् तिऱमैयुळ्ळ उङ्गळैयऩ्ऱि ऎऩक्कु वेऱु कदियिल्लै। अवऩोडु सेर्न्दु कळित्तिरुक्कवागाद कॊडिय पाबम् सॆय्दुळ्ळ ऎऩक्कु उङ्गळैप् पॆऱवाऩदु पाक्कियत्तिऩालॆऩ्ऩ वेण्डुम्। वैगल् नाऩ् पडुम् कष्टत्तै नीङ्गळ् नऩ्गु उणर्न्दिरुप्पदाले नीङ्गळ् अवऩिडम् ऎऩ् कादलुक्कुम् अवऩ् कादलुक्कु मुळ्ळ वासियै अवऩ् अऱियुम्बडि सॊल्लवेण्डुम्। अवऩ् कादलुळ्ळवऩ्; नाऩ् कादऩ्मैयुळ्ळवळ्। कादलॆऩ्ऱ अन्दगारत्तिलगप्पट्टु ऒऩ्ऱैयुम् अऱियामलिरुक्किऱेऩ्। “मधुरां प्राप्य गोविन्दः कथं गोकुलमेष्यति । नगरस्त्रीकलालापमधु श्रोत्रेण पास्यति ।“। तिरुमदुरैयिऱ् पुगुन्द कण्णऩ् तिरुम्बत् तिरुवाय्प्पाडिक्कु वाराऩॆऩ्ऱु आय्च्चिगळ् निऩैत्त वण्णम् नाऩ् निऩैक्कवायिऱ्ऱे ऎऩ्ऱबडि सॊल्लीर्। तूदु सॆल्बवरिऩ् तिऱत्तै निऩैत्तु मदित्तु उयर्दिणैयागच् चॊऩ्ऩदाम्। (१)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki looks at some storks and requests them to go to thiruvaNvaNdUr and inform her state to the emperumAn there.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, parAnguSa nAyaki thinks “emperumAn, the lord, who showed his beauty and made me exist exclusively for him, may be focussed on something else due to the richness in thiruvaNvaNdUr”, and sends the storks which were nearby as her messengers.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaigal – always  
+pU – beautiful  
+kazhivAy – in canal close to the ocean  
+vandhu – appearing in front of me  
+mEyum – grazing  
+kuruginangAL – oh group of storks!  
+sey – fertile land  
+koL – covering  
+sen nel – fresh paddy  
+uyar – growing tall  
+thiruvaNvaNdUr – in thiruvaNvaNdUr  
+uRaiyum – one who is eternally residing
+
+(to be enjoyed by his devotees)  
+kai – in the hand  
+koL – seated  
+chakkaram – having the divine chakra  
+en – attracted me through such beauty and let me enjoy that  
+kani – \[reddish\] fruit like  
+vAy – having beautiful lips  
+perumAnai – the paramaSEshi (great lord, who accepted me as his exclusive servitor)  
+kaNdu – see  
+kaigaL kUppi – performing the action of a servitor matching his lordship  
+vinaiyAttiyEn – I who am having the sin which has caused this separation from him, my  
+kAdhanmai – great love  
+solleer – inform.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh group of storks who are appearing in front of me in the beautiful canal close to the ocean and grazing there! You go and see the paramaSEshi who is eternally residing in thiruvaNvaNdUr, where the fresh paddy grows tall and covers the fertile land, who is having fruit like beautiful lips, who is having the divine chakra seated in his hand and who attracted me through such beauty and let me enjoy that; you perform the action of a servitor matching his lordship; and you inform him about my love, I who am having the sin which has caused this separation from him. For the birds, kaigaL kUppudhal (joining the palm) means waving their wings. With this, the proximity of gatakas (AchAryas) due to being present in the same place \[as we\] and the activity towards the apt lord are implied.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigal* – I am separated \[from emperumAn\] due to not having you all reaching the compassionate one \[emperumAn\]; I am feeling that I can remedy all my loss through you. Unlike emperumAn who united once and then separated from me, I am fortunate to be with you always here! How great is your compassion!
+- *vaigal* – everyday.
+- *pUm kazhivAy* – In beautiful canal. Also explained as canal with blossomed flowers. You \[storks\] are appearing when the rakshaka (protectors) have discarded me and there is abundance of those entities which harm us \[even enjoyable aspects feel to be harming when in separation\]. Beautiful garden, cool southerly breeze, nice fragrance are all present. Not only emperumAn who is separated, is harming, even the place where we are present is harming.
+- *vandhu* – As said in SrI rAmAyaNam bAla kANdam 1.58 “*pampA thIrE hanumathA sangatha:*” (SrI rAma united with hanumAn on the banks of pampA river). Just as you have arrived here when I am at the stage of sending messenger, and just as mother’s appearance will be soothing for a child who lost everything, thiruvadi (hanuman) appeared when SrI rAma was anguishing in separation of sIthA. *hanumathA* – It is implying that when SrI rAma was weakened in separation, thinking “who will help us”, he united with the valourous hanuman. *vAnarENa* – Unlike rAvaNa who assumed the form of an ascetic to take away sIthA and caused the separation, SrI rAma united with hanumAn who is honest \[and willing to help, even though he himself had assumed an ascetic form\]. *ha* – rishi (sage vAlmeeki) is celebrating the union. He is feeling blissful that they united to enjoy and feeling happy that they found some one who would care for their survival.
+- *vandhu* – Unlike him to whom I have to send messengers, you have arrived without my invitation. He needs to be awakened for her cause by sending messengers. These storks are similar to those who share the food and bed \[very close friends\] and go as messengers.
+- *mEyum* – As said in mahAbhAratham udhyOga parvam “*gruhE bhuktham aSangitham*” (karNa tells krishNa – at home, everyone ate without any shyness).
+- *kuruginangAL* – What a union as said in \[the same SlOkam quoted previously from\] mahAbhAratham udhyOga parvam “*dharSithAni kaLathrANi*” (the wives were shown).
+- *vandhu mEyum* … – Their nature is similar to those who along with their wives and children visit their natural \[unconditional/close\] relatives and joyfully eat at their place. The task is indicated by “*kuruginangAL – kaikUppich cholleer*” (Oh storks! Join your palms and inform him). Previous AchArayas \[before bhattar\] explained this decad saying that in the tenth pAsuram parAnguSa nAyaki is speaking with praNaya rOsham (romantic quarrel). bhattar mercifully explained that all pAsurams are explained with praNaya rOsham.
+- *vandhu mEyum kuruginangAL – kaigaL kUppich cholleer* – Also, should you keep working to help others \[being in AzhwAr’s association\]? Should you not perform your own activities \[like going to emperumAn and speaking to him on AzhwAr’s behalf\]? Should you, who are healthy, not help me, who am weakened due to fasting \[in separation\]?
+- *sey koL sem nel* – His nature is as said in SrIvishNu purANam 5.18.15 “*mathurAm prApya gOvindha: katham gOkulam Eshyathi\| nagarasthrI kalAlAbamathu SrOthrENa pAsyathi \|\|*” (How will krishNa return to gOkulam after reaching mathurA? He will be listening to honey like sweet songs of the city dwelling damsels”. Will he, who is captivated by the enjoyability of thiruvaNvaNdur, think about us?
+- *sey koL sem nel* – Just one paddy itself appears to cover the whole field.
+- *uyar* – Since there is no limit, the paddy crop grows very tall. It is growing tall to reach the abode \[paramapadham (spiritual realm)\] of those who say as in thaiththirIya upanishath “*aham annam*” (I am enjoyed by bhagavAn as food).
+- *thiruvaNvaNdUr uRaiyum* – The abode which need not be called out as said in thiruvAimozhi 5.10.1 “*seydhu pOna mAyangaLum*” (his amazing ways of completing the purpose of his incarnation and returning to his divine radiant abode) \[he is permanently residing in thiruvaNvaNdUr\]. That is – the difference between archA forms and incarnations.
+- *kai koL chakkraththu* – Similar to the fresh paddy \[which is a decoration for the field\]. The chakra being the ornament for the hand.
+- *en kani vAy* – One who gave his smile as the complete food for me.
+- *perumAn* – One who sustained my life by showing his lips and accepted me as his servant.
+- *kai koL chakkaraththu en kani vAyp perumAn* – Similar to being won over by the multiple rings in the same finger of princes.
+- *perumAn* – She became fully captivated by his reddish lips and the combination of his hand and chakra, and offered her fully to him.
+- *kaNdu* – You are going to enjoy the aspects which I desired to enjoy in him. For those who are associated with parAnguSa nAyaki, their result is attained even before she attains it. This can be observed in the life of SrI vibhIshaNa et al \[for example, hanuman who was sent by sugrIva to investigate SrI rAma and lakshmaNa, got to see them first even before sugrIva could see\].
+- *kaigaL kUppi* – Don’t consider yourself to be superior thinking about your royal heritage \[of being part of the prapanna kulam (the group of great devotees)\]. He is not the same old person we knew, but he is to be greatly respected. Offer your worships to him. She is of the nature as said in thiruvAimozhi 5.3.7 “*thalaiyil vaNangavum Am kolO*” (can we bow with our head?) and her entourage too is similar to her.
+- *solleer* – On seeing you bow in front of him, he will look at your face. At that time you can tell him whatever is needed for you. Though he may have something lacking in his romantic aspects, he will still have his true nature \[of honouring those who worship him\].
+- *solleer* – You please tell him everything starting with my bodily paleness \[due to separation\], my anguish etc to make him aware.
+
+When asked “Should I not inform him these in a poem?”,
+
+- *kAdhanmai solleer* – \[Just inform him my great love\] If you speak about my great love, he will consider that he too has such great love towards me; he remains “if there are two matching entities, the effect of such entities should also be matching \[both emperumAn and parAnguSa nAyaki have equal love towards each other\]”. Like other greatness, the anguish in separation of parAnguSa nAyaki is greater.
+- *vinaiyAttiyEn kAdhanmai solleer* – If he thinks “this is the distance between my abode and her abode”, I have so much sin that I cannot think the same way “this is the distance between my abode and his abode”. Though emperumAn is able to sustain himself in her absence, I have committed sin that makes me unable to sustain in his absence. Also, I did not get the opportunity \[like sIthAp pirAtti\] to explain my plight to him through a messenger who came from him.
+- *vinaiyAttiyEn kAdhal solleer* – The love of tender-hearted is not the same as that of the hard-hearted; inform him my love which is even greater than that of the tender-hearted. parAnguSa nAyaki tells the storks – only due to lack of a messenger he has not arrived yet, if you go and inform him, he will certainly come.
 </details>
 </details>
 </details>

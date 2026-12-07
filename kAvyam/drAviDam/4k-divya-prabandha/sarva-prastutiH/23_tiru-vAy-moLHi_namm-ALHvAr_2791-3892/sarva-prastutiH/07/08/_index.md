@@ -1,10 +1,9 @@
 +++
 title = "+०८ माया\\! वामनने\\!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 (मालिनी)
 भगवत इति [[बाह्या श्लेषम्|बाह्याश्लेषम्]] अप्राप्य खिन्नः
@@ -14,7 +13,7 @@ title = "+०८ माया\\! वामनने\\!"
 1. [[★ LDIT WIT! 62UIT LD60Tor ! ! fww★|??]]
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - पृथ्वी
 </details>
@@ -39,7 +38,7 @@ title = "+०८ माया\\! वामनने\\!"
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 पूर्व-दशकम् - प्रत्यक्ष-समानाकार-मानस-रूपं गतम् ।  
 हस्तलभ्यत्वाभावात् प्रत्यक्ष-समानाकारो मानस इति जानाति किल । अथ, सर्वेश्वरः स्वाभिमत-कार्य-समाप्ति-पर्यन्तम् अस्मान् अत्र [[स्थायपेदित्यपि|स्थापयेद् इत्य् अपि]] जानाति किल; तथापि तं विना धर्तुम् अशक्तत्वाद् [[एतदनुसंन्धाय|एतद् अनुसन्धाय]] स्वस्थो न स्थातुं शक्नोति किल । "विरोधि-निवर्तनीयम्" इत्यस्मिन् प्रार्थयमाने ऽपि स एतेन स्वाभिमत-प्रबन्ध-समाप्ति-पर्यन्तम् अस्यापेक्षितं न कुर्यात् किल । एतद्-अपेक्षिताकरणे ऽपि, अत्र संस्थाप्येमं जीवयितुम् अनुकूलान् उपायांश् च जानाति हि । तस्मात् कांश्चन पदार्थान् प्राणा यथा न निर्गच्छेयुस् तथा केनचिद् ग्रथित्वा स्थापयन्त इव नाशं जीवनं चालंभयित्वा मध्ये स्थापितवान्, एवं मध्ये स्थित्वा बाधन-प्रकारम् अनुसन्धाय, "ममात्रासहिष्णुतायां सत्यां पुनश् चास्मिन् संसारे मां निधाय प्रवर्तयतस् तवेदम् आश्चर्यं वक्तव्यम्" इत्य् अवदत् । एकं पृच्छते ऽन्यद् वदन्त इव, "इदम् एकं दृष्ट्वा किं त्वम् आश्चर्यं जानासि एतस्माद् अधिकाम् अस्माकं विचित्र-जगदाकारतां पश्य" इति स्वस्याश्चर्य-जगदाकारतां प्रादर्शयत्, तस्य स्वानभिप्रेतत्वे ऽपि तेन प्रदर्शितत्वात् तद् अप्य् अस्य प्रीति-हेतुर् भवति किल । एवम् अस्मिन् एकं पृच्छति सो ऽनेकान्य् आश्चर्याणि प्रदर्श्य पर्यहरत् ।
@@ -52,7 +51,7 @@ title = "+०८ माया\\! वामनने\\!"
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 श्रीशठकोप सूरि को पूर्व दशक में भगवान् के रूप का प्रत्यक्ष तुल्य मानस साक्षात्कार हो रहा था, वह हाथ से ग्राह्य न होने से 'यह मानस साक्षात्कार है' इस बात को भी सूरि जान रहे थे; साथ ही 'सर्वेश्वर अपने लिये अभिमत सहस्रगीति के पूर्ण होने तक मुझे इस संसार में ही रखेंगे' यह भी वे जान रहे थे । यह सब होते हुए भी प्रभु के बिना आल्वार रह नहीं सकते
 । तथा उनके अनुभव से स्वस्थ या शान्त भी नहीं रह सकते । इधर परम चतुर भगवान्, सूरि को संसार में रखते हुए भी उन्हें जीवित रखने का उपाय जानते हैं; इसलिये उन्हें कुछ वस्तु देकर जिलाये रखा । यद्यपि आल्वार को भगवान् के सिवाय अन्य कुछ भी अभिमत नही हैं, फिर भी प्रभु के द्वारा प्रदत्त होने से प्रीति का कारण बना। आल्वार ने भगवान् से
@@ -64,5 +63,46 @@ title = "+०८ माया\\! वामनने\\!"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Alvar felt tormented by the mental vision of the Lord’s limbs, one after the other, rousing his appetite for God-enjoyment all the more. The Lord would not, however, fulfil the Āḻvār’s aspiration even now and is obviously waiting for the appropriate moment of consummation. The Āḻvār knows the Lord’s mind all right but still he is egged on by the exuberance of his God-love to crave for immediate union. So great was his ardour that non-fulfilment thereof should have normally resulted in his immediate extinction. He was, however, still kept alive, much to his surprise and he enquired of the Lord how exactly He enacted this wonder. “Well,” said the Lord “this is not the only wonder wrought by Me, better behold My kaleidoscopic cosmic wealth”. The Lord thus exhibited unto the Āḻvār many wonders, as against just one on which he sought elucidation. Overawed by the amazing magnitude of the Lord’s wealth and wonders, even as sage Akrūra beheld with dismay the Divine Brothers (Balarāma and Kṛṣṇa) inside the running water of river Yamunā, as well as on the river bank, the Āḻvār voices forth in this decad, his mental reactions to the wonderful phenomena in front of him. It might be recalled that the Lord had displayed unto the Āḻvār His cosmic wealth and splendour earlier also in III-4 and VI-3. In III-4, however, the Āḻvār just didn’t know where to begin and what to say, unable to express himself with any degree of precision; in VI-3, the Lord revealed His extra-ordinary capacity to/achieve the impossible and compose, with perfect ease, the incompatibles, the opposites, within His fold. And now, we see an over-awed Āḻvār attempting to describe the wonderful phenomena before him and seeking clarification from the Lord in respect of the bewildering complexities, baffling intellectual comprehension.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the eighth decad – AzhwAr observed emperumAn‘s vaichithriyam (diversity) of stopping the physical experience while he was having uruveLippAdu (visualisation) and causing him great anguish, AzhwAr thinks about emperumAn having such diversified ability, highlights the following aspects of emperumAn:
+
+1.  his amazing form of being a mendicant/seeker 2.  his supremacy which was acquired due to attaining the desired aspect 3.  his obedience towards his devotees, while having such supremacy 4.  his puNdarIkAkshathvam (being lotus-eyed) which reveals his supremacy and simplicity 5.  his being infinitely enjoyable for ananyaprayOjanars (those who are exclusively devoted to him) 6.  his activities which cause bewilderment 7.  his causing sorrow etc based on one’s karma 8.  his being unintelligible even for greatly knowledgeable persons 9.  his ultimate subtleness which is the cause for not being able to understand him 10. his having chith and achith as prakAram (form) as highlighted by well established scriptures
+
+AzhwAr meditated upon these aspects and questioned emperumAn who is seen by his intelligence “How are you, with such aspects, having amazing ability to have the universe which is having such contradictory aspects, as your wealth?” and becomes satisfied thinking that he has nothing to do in eliminating his own hurdles.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad – AzhwAr experienced uruvuveLippAdu (visualisation) in previous decad; as he could not reach out to emperumAn, he understood it to be mere visualisation. Now, he also understands that sarvESvaran will keep him in this material realm until emperumAn accomplishes the desire task; yet, as he cannot sustain himself without emperumAn, he will not remain patient thinking about this aspect. Even if AzhwAr prays to emperumAn saying “please eliminate my hurdles”, he will not fulfil that until AzhwAr completes his prabandham. Though he does not fulfil AzhwAr’s desire, emperumAn knows how to sustain him in this material realm. Hence, as some entities \[fish etc\] are sustained by keeping them together with water, AzhwAr too is sustained so that he never perishes nor lives happily and is tormented; meditating upon this, he says to emperumAn “though I don’t fit in this material realm, you are keeping me here and making me live; kindly explain to me this amazing act of yours”; as those who would divert others when a particular question is asked by answering in an unrelated manner, emperumAn said “Are you amazed by this one aspect? You now behold my variegated universal form!” and manifested his amazing universal form – though AzhwAr did not expect to see that, since it was shown by emperumAn himself, it will be pleasing for AzhwAr. Hence, as AzhwAr asked one question, emperumAn manifested many amazing aspects and satisfied him. akrUra, on the banks of yamunA, stepped in to the river and saw the children (krishNa and balarAma) inside the river as well and being fearful looked out; he saw them there as well; seeing them there, he said as in SrIvishNu purANam 5.19.7 “*jagath Ethath mahAScharyam  rUpam yasya mahAthmana: \| thEnAScharya varENAham bhavathA krishNa sangatha: \|\|*” (Oh krishNa! I united with you who are having amazing activities and with you, the mahAthmA (great soul) who are having this amazing universe as your form) and became amazed; AzhwAr too becomes amazed seeing his variegated universal form.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

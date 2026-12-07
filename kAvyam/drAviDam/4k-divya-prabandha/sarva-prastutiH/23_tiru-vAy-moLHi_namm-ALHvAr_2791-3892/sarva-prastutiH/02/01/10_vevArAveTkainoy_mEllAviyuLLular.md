@@ -1,7 +1,6 @@
 +++
 title = "१० वेवारावेट्कैनोय् मॆल्लावियुळ्ळुलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१० - १०</summary>
 
 वेवारावेट्कैनोय् मॆल्लावियुळ्ळुलर्त्त,  
@@ -36,7 +35,7 @@ Do not make me suffer any more from my love:”
 बेगॆयु पूर्णगॊळ्ळदन्थ आशॆय सङ्कटवु सूक्ष्मवाद आत्मवन्नु ऒळगडॆये ऒणगिसिबिट्टु, ऎडॆबिडदॆ रात्रि हगलू निन्नल्लिये ईडुपडिसि अलक्षिसिदॆ, कुदुरॆय बायन्नु सीळिदवने, मत्तीमरगळ नडुवॆ होदवने, नॆलवन्नु अळॆदुकॊण्डवने, मुप्पे इल्लदवने, आदिकारणने, इन्नु नम्मन्नु सॊरगिसबेड \(कैबिडबेड\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अन्तश्-शोषं नयति मृदुलं स्वं प्रदग्ध्वाप्य् अनाश्ये
 रागे रोगे सततम् अनिशं पातयित्वा त्वयीमाम् ।
@@ -46,7 +45,10 @@ Do not make me suffer any more from my love:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आशा हि तापजननी नितरां कृशां मां नक्तन्दिवं च तुदति त्वमहो हयं तम् । हत्वा च केशिनमतीव हठात्प्रविश्य द्वन्द्वासुरन ! पृथिवीहर! मां न मुचेः ॥
+[[आका|आशा]] हि ताप-जननी नितरां [[कृतां|कृशां]] मां  
+[[नक्तवं|नक्तन्दिवं]] च तुदति ! त्वम् अहो ! हयं तम् ।  
+[[हत्ता|हत्वा]] च केशिनम् अतीव [[हठात्मविश्य|हठात् प्रविश्य]]  
+[[द्वा सुरत्न !|??]] पृथिवी-हर ! मां न [[मुः|मुञ्चेः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -225,16 +227,116 @@ Have badly dried up, pray, henceforth leave us not.
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र वेवारा - शापपडिसि तृप्ति हॊन्दद, वेळॆ - आशॆयॆम्ब नोम्-नोवु, मॆल्-विरहदिन्द दुर्बलवाद, आवि-आत्मनन्नु, उळ उलर्-ऒळगॆल्ला दग्ध (शुष्क वागुवन्तॆ माडि, इराष्ऱ्ऱकल्-रात्रि यू हगलू, ओवादु-ऎडॆबिडदॆ, र्उपाले-निन्नल्लिये (निन्न गुणगळ आयॆ), वित्तु ऒन्साट्-मग्नवागुवन्तॆ माडिदॆ. मा - (केति 
-- यॆम्ब असुररूपियाद कुदुरॆयन्नु, वाय्पिळन्नु - बायि सीळॆ मरुदु-यमळार्जुन वृक्षगळ, इत्यॆ-मध्यदल्लि पोन् - प्रवेशिसि, मण्-भूमियन्नु, आळन्न अळॆदुकॊण्ड, मूवा - नित्ययौवनशालि याद, मुदल्वा-जगत्कारणभूतने !, इनि-इन्नु मेलॆ, ऎम्मॆ -नम्म न्नु, शोरॆल्- ऎन्दिगू कैबिडबेड,
+[[प्र|प्र॥]] वेवारा - तापपडिसि तृप्ति हॊन्दद, वेळॆ - आशॆयॆम्ब, नोम् - नोवु, मॆल् - विरहदिन्द दुर्बलवाद, आवि - आत्मनन्नु, उळ उलर् - ऒळगॆल्ला दग्ध (शुष्क) वागुवन्तॆ माडि, इराष्ऱ्ऱकल् - रात्रियू हगलू, ओवादु - ऎडॆबिडदॆ, र्उपाले - निन्नल्लिये (निन्न गुणगळ [[आयॆ|??]]), वित्तु ऒन्साट् - मग्नवागुवन्तॆ माडिदॆ. मा - (केशि-[[यॆम्ब|यॆम्ब]] असुर-रूपियाद कुदुरॆयन्नु), वाय्पिळन्नु - बायि [[सीळॆ|सीळि]], मरुदु - यमळार्जुन वृक्षगळ, इत्यॆ - मध्यदल्लि, पोन् - प्रवेशिसि, मण् - भूमियन्नु, आळन्न - अळॆदुकॊण्ड, मूवा - नित्य-यौवन-शालियाद, मुदल्वा - जगत्-कारण-भूतने !, इनि - इन्नु मेलॆ, ऎम्मॆ - नम्मन्नु, शोरॆल् - ऎन्दिगू कैबिडबेड,
 
-ता॥ अपारवाद आशॆयॆम्ब नोविनिन्द नन्न आत्मनन्नु दग्धवागु वन्तॆ माडि, अनवरत (हगलू रात्रियू) निन्नल्लिये मग्नवागिरुवन्तॆ माडिदॆ. केशियन्नु ध्वंसमाडि, यमळार्जुनभङ्गमाडि, भूमि यन्नॆल्ला पाददिन्द अळॆदुकॊण्ड जगत्कारणभूतने ! नम्मन्नु इन्नु मेलॆ ऎन्दिगू कैबिडदॆ रक्षिसु ऎन्दु भाववु, 
-द्वितीय शतक, 
-127
+ता॥ अपारवाद आशॆयॆम्ब नोविनिन्द नन्न आत्मनन्नु दग्धवागुवन्तॆ माडि, अनवरत (हगलू रात्रियू) निन्नल्लिये मग्नवागिरुवन्तॆ माडिदॆ. केशियन्नु ध्वंसमाडि, यमळार्जुन-भङ्गमाडि, भूमियन्नॆल्ला पाददिन्द अळॆदुकॊण्ड जगत्-कारण-भूतने ! नम्मन्नु इन्नु मेलॆ ऎन्दिगू कैबिडदॆ रक्षिसु ऎन्दु भाववु,
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Seeing the Āḻvār’s pangs of separation from Him, the Lord approaches the Āḻvār, shedding His cool grace. Thereupon, the Lord is told by the Āḻvār that his tender soul, already worn out and emaciated due to its separation from the Lord, thaws down still further in contemplation of His wondrous deeds anti glorious traits. The Āḻvār also fervently prays to the Lord, not to forsake him any more.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वेवारावेट्कै नोय् मॆल्लावियुळ्ळुलर्त्त  
+ऒवातिराप्पकल् उऩ्पाले वीऴ्त्तॊऴिन्ताय्  
+[[P19]] मावाय्पिळन्तु मरुतिटैपोय् मण्णळन्त  
+मूवामुतल्वा इऩियॆम्मैच् चोरेले.  
+
+vEvArA vETkai nOi mel Avi uL ulartta OvAdu irAp pagal unpAlE vIzhttu ozhindAi mA vAi piLandu marudiDai pOi maN aLanda mUvA mudalvA! ini emmaic cOrElE.
+
+mA vAi piLandu marudi iDai pOi maN aLanda mUvA mudalvA! vEvu ArA vETkai nOi mel Avi uL ulartta OvAdu irAp pagal unpAlE vIzhttu ozhindAi; ini emmaic cOrEl – Oh Lord, Who is Creator of all and for whom there is no end! You are One who destroyed the asuran by name keshi who came in the form of the horse by splitting open his mouth, pulled down the two maruda trees by going between them as a child, and measured all the three worlds with your steps in Your trivikrama incarnation. You have let the inside of my delicate soul also be scorched by the disease of love to You, and You are now resting after having pushed me day and night to Your feet even after that. At least now, pray don't give up on me.
+
+This pAsuram is interpreted as one in which BhagavAn, unable to bear the suffering that AzhvAr is going through, has appeared in person to AzhvAr, and is being directly address by him - 'mUvA mudalvA!', and 'ini emmaic cOrElE!'. Thus, unlike in previous pAsuram-s of this tiruvAimozhi where AzhvAr was addressing external objects that he felt were suffering exactly like him, now he is addressing BhagavAn, and pleading with Him never to go away from him ever again. The guNam of BhagavAn that he is singing about in this pAsuram is His retaining the devotee under His feet without interruption through His countless acts that endear Him to His devotee - acts such as His destroying the asura by name keshi, His childhood act of pulling down the two maruda trees that stood side by side, His incarnations such as the trivikrama incarnation, etc. By all these acts of His, He endears His devotee to Himself such that the devotee cannot bear to live without Him even for a moment.
+
+svAmi deshikan has captures the guNa sung in this pAsuram as 'Avarjanam' (AvarjanAbhyAm), which means 'attracting, overcoming, victory; to bring down'. The words in the pAsuram that reflect this guNam are 'mA vAi piLandu marudiDai pOi maN aLanda mUvA! mudalvA'. shrI Ve'nkaTeshAcArya explains svAmi deshikan's words as 'maRandu pizhaikka oNNAda padi virodhi nirasanAdi vashIkaraNa ceShTita'ngaLai uDaiyavan AgaiyAlum' - He who performs wondrous acts such as the slaying of the asura by name keshi, the felling down of the two huge maruda trees even when He was a child 'crawling on all fours', His trivikrama incarnation, etc. - acts that are of a nature that the devotees will not be able to forget them and still continue to carry on with their lives even for a moment. He subjugates His devotees to His great kalyANa guNa-s and His wonderful acts, and thus conquers them over as His eternal devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram – On seeing emperumAn who united with her to remove her fatigue, parAnkusa nAyaki prays to him “You should never leave me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, emperumAn who is sarvakAraNabhUthan (the cause of all) arrives there on seeing parAnkusa nAyaki‘s suffering and parAnkusa nAyaki prays to him “you should never leave me”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEvArA – not satisfied with torturing  
+nOy – disease (love-sickness)  
+mel – weak (due to separation)  
+Avi – AthmA  
+uL – like dried leaf  
+ularththa – to dry it completely  
+irAp pagal – night and day  
+OvAdhu – incessantly  
+un pAlE – in your qualities  
+vIzhthu ozhindhAy – one who captivated me  
+mA – the horse’s (that was the enemy of those who approach you)  
+vAy – mouth  
+piLandhu – tore  
+marudhu – (twin) arjuna tree  
+idai – in between  
+pOy – entered  
+maN – the earth (to make it fully subservient)  
+aLandhu – measured  
+mUvA – being every youthful  
+mudhalvA – Oh the cause of all!  
+ini – going forward  
+emmai – us  
+chOrEl – never leave us
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh emperumAn who tore the mouth of kEsi (horse), who crawled in between the twin trees and measured the earth, who is the cause of all! My already tender/meek AthmA has further fully dried up by being tortured by love-sickness and you made me fully subservient to you by showing your qualities! Now onwards, please don’t fail \[leave\] me ever. In this, AzhwAr contemplates how emperumAn eliminated the obstacles and sustained him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEvArA vEtkai nOy* – If it started torturing, it will not stop with just torturing once. Unlike other diseases (of the body), this love-disease (of love-sickness of separation from bhagavAn) is never ending \[since this affects the AthmA which is eternal\].
+- *mellAvi* – Like her tender body, AzhwAr‘s self too is very tender in nature.
+- *uL ularththa* – As said in srI rAmAyaNam ayOdhyA kANdam 85.17 “… *gUdOgniriva pAdhapam*” (like drying of the leaves in a tree by the fire inside the tree-hole), it tortures from inside (AthmA) to outside (body). AthmA is said to be adhAhyam (incombustible – unable to be burnt – srI bhagavath gIthA 2.24), yet it cannot be burnt only by material fire \[the anguish of separation from emperumAn will hurt the AthmA\]. As said in srI rAmAyaNam sundhara kANdam 35.44 “… *mahathA jvalathA nithyamagninEvAgni parvatha:*” \[Oh revered sIthA! Having not seen you, srI rAma is in anguish like a huge/burning mountain of fire\].
+- *OvAdhu irAp pagal* – Just like the eternal disease, the night and day also seem to be so long.
+- *un pAlE vIzhthu ozhindhAy* – two explanations:
+  - You captivated me towards you from whom no one can return.
+  - You captivated me towards you and yet you are staying far away without being friendly.
+- *mAvAy …* – two explanations:
+  - \[Focus on mUvA – being still energetic, looking to help\] Having casually torn kEsi’s mouth, having entered in between the twin-trees, having recovered the land by conquering \[measuring\] over that land that was grabbed by mahAbali – after having done so much favours, feeling that you have not done enough, you are looking forward to help everyone.
+  - \[Focus on mudhalvA – cause\] Having done all of these, as if you have not done anything, you performed creation etc., of the universe etc.
+- *ini emmai chOrElE* – two explanations:
+  - AzhwAr requesting emperumAn to arrive at him just by eliminating the obstacles like he eliminated kEsi et al.
+  - parAnkusa nAyaki faithfully requesting emperumAn, seeing the great dangers she is facing in not uniting with him.
+- *ini* – Even if the past is gone, at least in future she wants to be united with emperumAn. It is also explained that – AzhwAr is feeling for the time lost with emperumAn until now. srI rAmAyaNam yudhdha kANdam 5.5 is quoted here: “*na mE dhukkam priyA dhUrE*” – I am not grieving for my dear (sIthA) being far away; if I took up a journey, I can easily reach her; “*na mE dhukkam hruthEthi vA*” – I am not grieving that this separation was caused by a rAkshasa, by cutting off his head, that grief will be eliminated; “*EthadhEvAnusOchAmi*”  – this is my only grief; “*vayOsyA hyathivarththathE*” – \[that is,\] I can never bring back the lost time. So, AzhwAr‘s state of separation from emperumAn is like srI rAma‘s separation from sIthA pirAtti.
+</details>
 </details>
 </details>

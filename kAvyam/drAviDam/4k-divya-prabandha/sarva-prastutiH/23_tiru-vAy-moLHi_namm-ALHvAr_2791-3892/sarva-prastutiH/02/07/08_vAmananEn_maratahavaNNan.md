@@ -1,7 +1,6 @@
 +++
 title = "०८ वामननॆन् मरतहवण्णन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७४ - ०८</summary>
 
 वामननॆन् मरतहवण्णन् तामरैक्कण्णिनन्  
@@ -33,7 +32,7 @@ O Sridhara, what can I give you in return?
 वामनने, नन्न मरकत रत्नद बण्णदवने, पुण्डरीकाक्षने, कामनन्नु पडॆदवने, ऎन्दु, नन्न श्रीधरने, बगॆबगॆयागि निन्न तिरुवडिगळन्नु हाडुत्तले \(हाडिये\) नमस्करिसि, परिशुद्धवाद मनस्सुळ्ळवनागि, हुट्टिन सङ्कटवन्नु नीगिसुवन्तॆ नन्नकॆट्ट योचनॆगळन्नु नाशपडिसिदवने, निनगॆ नानेनु प्रति माडबल्लॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे ! मे वामन ! तेजसा मरतक ! प्रद्युम्नम् उत्पादयन् !
 आलापन्न् अरविन्द-चक्षुर् इति ते पादौ प्रगायन् नमन्
@@ -43,10 +42,10 @@ O Sridhara, what can I give you in return?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहनगाथारत्नावली ।  
-को वेत्ति मे प्रभुमिमन्तु कथन्नु वेत्ति  
-श्रीकृष्णमस्य सकलं कबलं जगत्स्यात् । स्थानं परं पदमसौ सकलान्तरात्मा  
-व्याप्नोति सर्वमपि लेशमपि त्वमुञ्चन् ॥
+हे! श्री-वामन! नील-रत्न-निभ! मे पद्माक्ष! [[कामोद्यवे|कामोद्भव!]]  
+[[शैवं|एवं]] त्वत्-पद-पद्म-कीर्तन-परो [[ना७ शुद्धाशयः|?? शुद्धाशयः]] ।  
+जाड्यं जन्म-भवं प्रणाश्य मनसो [[दोर्षा|दोषान्]] प्रहत्यापि [[म|मे]]  
+[[स्वार्मि|स्वामिन्]]! पूर्ण-महा-प्रियः! किम् उ हरे! [[कुरां|कुर्यां]] तव श्री-धर? ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -192,9 +191,9 @@ And so on; (this great good of Yours) how can I recompense?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ वामर्न-वामनने, ऎण्णॆ मरतकवर्ण्ण-नन्न मरतकवर्णने, तामरैक्कण्णिर्न- तावरॆयन्तॆ कण्णुगळुळ्ळवने, कामनै-मन्मथनन्नु, पदनाय्-हॆत्तवने, ऎन्नु ऎनु-ऎन्दु अने कावृत्ति हेळि, उक्रल् - निन्न पादगळल्लि, पाडिपणिन्नु हाडि नमस्करिसि, तूमनननाय् परिशुद्धवाद मनस्सुळ्ळवनागि, वि-जन्मगळल्लुण्टाद, तुन्दिसुत्ति सुत्ति बरोणवु (चक्रभ्रमणवु), नी तीरुवन्तॆ, ऎन्नै- नन्नन्नु, तीमनम् कॆडुत्ता-कॆट्ट मनस्सन्नु नाशपडिसि परिष्करिसि इरुत्तीय, र्ऎ तिरिदरने-नन्न श्रीधरने, उनक्कु-निनगॆ, ऎण्णॆकॆट् र्के-याव प्रत्युपकारव माडबल्लॆनु ?
+प्र॥ वामर्न-वामनने, ऎण्णॆ [[मरतकवर्ण्ण-नन्न मरतकवर्णने|मरतकवर्ण्ण-नन्न मरतक-वर्णने]], तामरैक्कण्णिर्न-तावरॆयन्तॆ कण्णुगळुळ्ळवनॆ, कामनै-मन्मथनन्नु, पदनाय्-हॆत्तवनॆ, ऎन्नु ऎनु-ऎन्दु अनेकावृत्ति हेळि, उक्रल्-निन्न पादगळल्लि, पाडिपणिन्नु-हाडि नमस्करिसि, तूमनननाय्-परिशुद्धवाद मनस्सुळ्ळवनागि, वि-जन्मगळल्लुण्टाद, तुन्दिसुत्ति सुत्ति बरोणवु (चक्र-भ्रमणवु), नी-तीरुवन्तॆ, ऎन्नै-नन्नन्नु, तीमनम् कॆडुत्ता-कॆट्ट मनस्सन्नु नाशपडिसि परिष्करिसि इरुत्तीय, र्ऎ तिरिदरने-नन्न श्रीधरने, उनक्कु-निनगॆ, ऎण्णॆकॆट् र्के-याव प्रत्युपकारव माडबल्लॆनु?
 
-ता॥ ऎलै वामनने ! मरतकवर्णने ! पद्मपत्राक्षने! मन्मथ जनकने ! ऎन्दु अनेकवृत्ति सङ्कीर्तनमाडि, गानदॊडनॆ निन्न पादगळल्लि नमस्करिसि, परिशुद्ध चित्तनागि, नानु नन्न संसारचक्रमण वन्नु निवारणमाडुवन्तॆ दुष्ट भावनाशवं माडि, नन्न मनस्सन्नु नीनु परिष्करिसिरुत्तीयॆ. ऎलै श्रीधरने! निनगॆ नानु याव प्रत्युप कारनं माडबल्लॆनु - (सल्वॆश्वर परिपूर्णनाद निनगॆ नानु एनू उपकार माडलारॆनॆन्दु भाववु.
+ता॥ ऎलै वामनने! मरतक-वर्णने! पद्म-पत्राक्षने! मन्मथ-जनकने! ऎन्दु अनेकावृत्ति सङ्कीर्तन-माडि, गानदॊडनॆ निन्न पादगळल्लि नमस्करिसि, परिशुद्ध-चित्तनागि, नानु नन्न संसार-चक्रमणवन्नु निवारण-माडुवन्तॆ दुष्ट-भाव-नाशवं माडि, नन्न मनस्सन्नु नीनु परिष्करिसिरुत्तीयॆ. ऎलै श्रीधरने! निनगॆ नानु याव [[प्रत्युप कारनं|प्रत्युपकारवं]] माडबल्लॆनु-([[सल्वॆश्वर|सर्वेश्वर]] परिपूर्णनाद निनगॆ नानु एनू उपकार माडलारॆनॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -202,5 +201,88 @@ And so on; (this great good of Yours) how can I recompense?
 \(i\) The Lord is referred to as the Father of Kāmaṉ (Manmatha), because He begot through Rukmiṇī Devī, a Son by name Pradhyumna of exquisite beauty, said to be an ‘Aṃśa’ or incarnation of Manmatha, the minor-deity inducing amorous love.
 
 \(ii\) What was the Āḻvār’s mind like before it was redeemed? Śrī Nampiḷḷai says that it was hardly fit for reconditioning, as such, erratic like the one going in for ambrosia as well as poison, feeling attracted towards God as well as the petty pleasures of the sensual world. The Lord’s grace has now operated in two ways, namely, bestowal of a mind solely rivetted to the Lord’s lotus feet after throwing away the *erstwhile mind*, damned beyond redemption.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “There can be no reciprocation for the favours done by emperumAn“.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr asks “is there a reciprocation for emperumAn‘s favour of eliminating the mind which is not useful to enjoy him?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr struggles due to not finding a way to reciprocate the favour done by emperumAn to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAmanan – Oh (most easily approachable) vAmana!  
+en – for me to experience  
+maradhaga vaNNan – Oh one who is having a beautiful form resembling emerald!
+
+\[those eyes\] which would happily and completely bless those who enjoy them,  
+thAmarai – like lotus flower  
+kaNNinan – Oh one who is having such eyes!  
+kAmanai – for cupid (who is loved by all)  
+payandhAy – Oh one who is the creator!  
+enRu enRu – saying so  
+un kazhal – your divine feet  
+pAdiyE – sing  
+paNindhu – bow to them  
+thU manaththananAy – having pure mind (which does not hanker for ulterior goals)  
+piRavi – caused by birth  
+thuzhadhi – sufferings  
+nInga – to eradicate  
+ennaith thImanam keduththAy – reformed my evil mind (which was focussed on worldly pleasures)  
+en – being the helper for such me  
+sirIdharanE – Oh SrImAn (lord of SrI mahAlakshmi)!  
+unakku – for you (who are complete)  
+en – what  
+seygEn – can I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh (most easily approachable) vAmana! Oh one who is having a beautiful form resembling emerald, for me to experience! Oh one who is having lotus flower like eyes which would happily and completely bless those who enjoy them! Oh one who is the creator of cupid (who is loved by all)! You reformed my evil mind to say these, sing your divine feet, bow to them, to have a pure mind and to eliminate the sufferings caused by birth \[in material realm\]; Oh you who are SrImAn (husband of SrI mahAlakshmi) who is complete in all manners and who has done such favours to me! What can I do in return?
+
+It is implied that since bhagavAn is Sriya:pathi (husband of SrI mahAlakshmi) who is complete in all aspects, there is nothing that can be done in reciprocation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAmanan* – this explains his divine bodily beauty; also explains him as the well-wisher who does good to others.
+- *en maradhaga vaNNan* – one who let me enjoy his divine form which removes all fatigue.
+- *thAmaraik kaNNinan* – Not just external beauty, his mercy dripping heart is exposed through his divine eyes.
+- *kAmanaip payandhAy* – oh the creator of manmatha (cupid) who threatens/bewilders everyone with his extreme beauty! On meditating upon emperumAn, sometimes AzhwAr speaks in first person with emperumAn (you, here etc – as if he is in front of him); but when he further desires for affectionate exchanges which would not happen, he will speak in third person \[he, there etc\] to him; his great attachment to emperumAn is the reason for both types of dealings.
+- *enRu enRu  …* – reciting these divine names and falling at his lotus feet
+- *thU manaththananAy* – mind is generally explained as the cause for both bondage and liberation; leaving that aside, having a heart which is fully focussed on liberation; that is, having pure internal sense (mind). As a result, one need not take birth again \[in this material realm\]; piRavith thuzhadhi – sufferings in birth, eliminating that.
+- *ennaith thImanam keduththAy* – You reformed the mind which would desire for both you and worldly pleasures like a person who would desire for both nectar (which would give immortality) and poison (which would kill). Not only you bestowed me a good mind, you also eliminated my evil mind (explained in previous pAsuram).
+- *unakku* … – Seeing the favours done by you, I cannot bear myself not reciprocating the same; but I am not finding ways to reciprocate; Neither am I able to reject your favour nor are you in need of something. What can I do to you who is already complete in all aspects?
+</details>
 </details>
 </details>

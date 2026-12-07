@@ -1,7 +1,6 @@
 +++
 title = "०८ नाळु निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२० - ०८</summary>
 
 नाळु निऩ् ऱटु नमबऴ मैयङ् गॊडुविऩैयुडऩे  
@@ -37,7 +36,7 @@ Even when you die, it is best to die worshiping him:
 यावागलू नम्मॊडनॆ इद्दुकॊण्डु नम्मल्लि पळगि बन्दिरुव अति क्रूरवाद पापगळू कूडले नाशहॊन्दुवुवु. यावॊन्दु कॊरतॆयू इल्ल. मनस्सिनल्लि अडागिरुव कश्मलवन्नु नीगिसुवुदक्कागि तॊळॆदु परिशुद्धगॊळिसि, यावागलू पूज्यळाद श्रीदेवियॊडनॆ स्वामिय सुन्दरवाद तिरुवडिगळिगॆ ऎरगि, देहवन्नु नीगुव अपरूपवाद कालदल्लियू \(अन्त्यकालदल्लियू\) नम्रवाद नमस्कारदॊन्दिगॆ मरणिसुवुदु श्रेयस्करवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा[[जत्रं|जस्रं]] महोग्राप्य् अघ-ततिर् अखिला बाधमाना पुराणी
 सद्यो नश्येन् न हानिः क्वचिद् अपि मनसो द्वेष-रागादि-दोषम् ।
@@ -47,8 +46,10 @@ Even when you die, it is best to die worshiping him:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-मालु निवडु नमपलमै  
-चेतोदोषहरा वयं यदि हरेश्श्रीशस्य पादद्वयं प्राप्तास्सन्तततापकारिदुरितावल्यास्तु नाशो भवेत् । इष्टार्थेषु न रिक्तता किल भवेत् 1 कायस्य विश्लेषतो निर्याणेऽन्तिमकालतोऽपि भजनं विष्णोर्भवेत्सार्थकम् ॥
+चेतो-दोष-हरा वयं यदि [[हरेशस्य|हरेश् श्रीशस्य]] पाद-द्वयं  
+[[प्रास्तास्सन्नततापकारिदुरितावासु|प्राप्तास् सन्तत-ताप-कारि-दुरितावल्यास् तु]] नाशो भवेत् ।  
+[[इष्टार्थषु|इष्टार्थेषु]] न रिक्तता किल भवेत् ! कायस्य [[विश्लेष निरामकालतो७पि|विश्लेषतो निर्याणे ऽन्तिम-कालतो ऽपि]]  
+भजनं [[विस्कोर्वरु|विष्णोर् भवेत्]] सार्थकम् ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -171,7 +172,7 @@ If we cleanse our minds of the dirt (of misconceived notion of parity among the 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:8. ‘The act of surrender to the Lord’ eliminates the demerits**
 
@@ -292,9 +293,14 @@ After discussing the above facts, by following the gracious feet of Nammāḻvā
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र मर्न कम्-मनस्सॆम्ब स्थानवन्नु, मल-त्रिमूर्ति साम्याशङ्कॆयिन्द उण्टाद संशयवॆम्ब मलिनदोषवु, अ-नाश हॊन्दुवन्तॆ, कवि-(विवेकदिन्द) तॊळॆदु, नाळु - प्रति दिनवू नव-नम्म भागक्केसेरिद, तिरुवु-श्रीमस्तनाद, अडिक तम् स्वामिय, नलम्- भोग्यवाद, कल्-पादगळन्नु, वर्ण-आश्रयिसि दल्लि, नाळुव-प्रतिदिनवू, निन्नु (बिडदॆ) निन्तु, अडु सन्यापकर वाद, नम्म-नम्म, प्रत्य-अनादिसिद्धवाद, अम् कॊडुविनै अति क्रूरवाद पापगळु, उडने आश्रयिसुव समयदल्लिये, माळु- नाशहॊन्दुवुवु. ओ‌ कुन्यवु इल्लॆ - ऒन्दु कॊरतॆयू इल्ल. माळु ओ०डलु-शरीरवन्नु बिडुव समयदल्लि, वणक्कॊडु (प्रसरूपवाद) आश्रयणदॊडनॆ, माळ्वदु-मुगियोणवु, वलम - प्रबलवु (छक्तियोगक्किन्तलू श्रेष्टवादुदु).
+(८) नाळु निडु नम म मै यडुविनै युडने,  
+माळुम्, ओर् कुष्कविल्लॆ मननक मलमुट  
+कवि, नाळु नम् तिरुवुडैयडिक तन्नलं कल्  
+माळुवॆरिडलु वणक्कॊडु माळोदु वलमे ॥
 
-ता॥ हीगॆ त्रिमूर्तिसाम्याशङ्कॆयिन्द उण्टाद मनस्सिन मालिन्य वन्नु नाशपडिसि नावु नमगॆ असाधारणनागि सेव्यनागिरुव श्रीम नारायणन चरणयुगळवन्ने सर्वकालदल्लू आश्रयिसिदरॆ, नमगॆ अनवरत सन्तापजनकवागिरुव अनादिसिद्धवाद नम्म महापापगळॆल्लवू समाश्रयण कालदल्लिये साशहॊन्दुवुवु. ननगॆ ऒन्दु कॊरतॆयू इरुवुदिल्ल. हीगॆ आश्रयिसुव विषयदल्लि कालविल०बवायितॆम्ब कॊरतॆ यन्नु बिट्टु शरीर विश्लेषकालदल्लादरू समाश्रयिसोणवे (प्रपत्ति माडोणवॆ) --भक्तिमार्गक्किन्त श्रेष्ठवादुदु,
+[[P33]]
+
+**ता॥** हीगॆ त्रिमूर्ति-साम्याशङ्कॆयिन्द उण्टाद मनस्सिन मालिन्यवन्नु नाशपडिसि नावु नमगॆ असाधारणनागि सेव्यनागिरुव [[श्रीम नारायणन|श्रीमन्-नारायणन]] चरण-युगळवन्ने सर्व-कालदल्लू आश्रयिसिदरॆ, नमगॆ अनवरत-सन्ताप-जनकवागिरुव अनादि-सिद्धवाद नम्म महा-पापगळॆल्लवू समाश्रयण-कालदल्लिये [[साशहॊन्दुवुवु|नाश हॊन्दुवुवु]]. [[ननगॆ|नमगॆ]] ऒन्दु कॊरतॆयू इरुवुदिल्ल. हीगॆ आश्रयिसुव विषयदल्लि काल-विलम्बवायितॆम्ब कॊरतॆयन्नु बिट्टु शरीर-विश्लेष-कालदल्लादरू समाश्रयिसोणवे (प्रपत्ति माडोणवॆ)—भक्ति-मार्गक्किन्त श्रेष्ठवादुदु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -306,5 +312,112 @@ After discussing the above facts, by following the gracious feet of Nammāḻvā
 \(ii\) Again, assuming that the worldlings further pleaded that time has run out already, and they have very little time left in the present span, the Aḷvār says that it is never too late; even if a decrepit old man dies, leaning forward on bis stick, the Lord will be gracious enough to take it as an act of obeisance to Him. The Aḷvār stresses that it is better to bow unto Him, at least during the last moments of one’s life, unlike Rāvaṇa whose creed was[^sm_01_03_2] not to bow unto any one till his death, and even while dying.
 
 [^sm_01_03_2]:  ‘na nameyam tu kasyacit’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाळुम् निऩ्ऱटुनमपऴमै अङ्कॊटु विऩैयुटऩे  
+माळुम्, ओर् कुऱैविल्लै; मऩऩक मलमऱक् कऴुवि  
+नाðम् नम् तिरुवुटै अटिकळ्तम् नलङ्कऴल् वणङ्कि  
+[[P104]] माळुम् ओरिटत्तिलुम् वणक्कॊटु माळ्वतु वलमे.  
+
+nALum ninRu aDu nama pazhamai am koDu vinai uDanE mALum; Or kuRaiu illai; mananagam malamaRak kazhuvi nALum nam tiruvuDai aDigaL tam nalam kazhal vaNa'ngi mALum Or iDattilum vaNakkoDu mALvadu valamE.
+
+mananagam malam aRak kazhuvi, nam tiruvuDai nam aDigaL tam nalam kazhal vaNa'ngi, nALum ninRu, nama pazhamai am koDu vinai uDanE mALum; nALum Or kuRaivu illai; mALum Or iDattilum vaNakkoDu mALvadu valamE. - By removing all other desires from our mind completely, and meditating on the Lotus feet of our Lord who is ever associated with our Divine Mother MahA LakshmI, all our eternal and huge sins will be immediately destroyed, and all our desires will be fulfilled; even when our soul leaves the body, it is best to die having surrendered thus to Him, over the path of bhakti yoga.
+
+svAmi DeSikan captures the essence of the pASuram as 'sarva kAla ASrayatvAt' - mALum Or iDattilum vaNakkoDu mALvadu valamE - BhagavAn is One to whom we can surrender at any time in this birth, even including at the time of death, with complete redemption from all the sins accumulated over uncountable prior births. AzhvAr points out that BhagavAn is such a sulabhan that He will accept our surrender at any time, and redeem us from all our accumulated sins over countless births - uDanE mALum, tIyinil tUSAgum, and we need not be worried that we have such huge sins accumulated to our account. SrImad TirukkuDandai ANDavan refers us to the following: "meru madara mAtro'pi rASih pApasya karmaNah keSavam vaidyam AsAdya durvyAdhiriva naSyati" (VishNu dharmam 69.110) - One might have accumulated sins the size the Meru mountain; however if this person worships keSava, the sins disappear just as the worst diseases disappear when treated by a good vaidya or doctor.
+
+[[P105]] na vAsudeva bhaktAnAm aSubham vidyate kvacit (VishNu sahasra nAmam - phala Sruti) - Nothing inauspicious ever occurs to the devotees of vAsudeva. SrI UV quotes the upanishad text: "iha ced avedIt atha satyamasti na cedihAvedIt mahatI vinashTih:" (keno. 2.5) - If one has realized (Brahman) in this birth itself, then he becomes worthy of having existed. If one has not realized, then it is a great loss.
+
+Every single word that AzhvAr has chosen is full of significance: mananam malamaRak kazhuvi - leaving behind all attachments to anya devatA-s completely; Or kuRaivu illai - There is nothing that is left to be desired or accomplished; mALum Or iDattilum - SaraNAgati at His Lotus feet can be performed even at the time of death, and He will offer His protection; tiruvuDai nam aDigaL - BhagavAn is to be worshipped together with SrI or MahA Lakshmi; uDanE mALum - You don't have to wait for another birth after surrendering to Him; nalam kazhal - His Lotus feet will never fail anyone who has surrendered to Him once. These are the guNa-s of emperumAn that make Him a sulabhan (recall the guNa identified by svAmi DeSikan at the daSakam level).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+Eighth pAsuram. nammAzhwAr explaining sriya:pathithvam (being the husband of srI mahAlakshmi) that is the basis for emperumAn being worshippable, says that in the beginning of such worship, all obstacles for such worship will be eliminated.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says that on approaching the lotus feet of sarvEsvaran who is srIya:pathi, the obstacles for such surrender and the ultimate materialising of the result will be destroyed.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Some people ask “You are saying at least surrender to emperumAn now. But we have accumulated sins since time immemorial. How do we eliminate that? Do we have time to surrender unto him?” AzhwAr replies “When you get ready to surrender, your obstacles will be destroyed. Since you are surrendering to sriya:pathi (husband of srI mahAlakshmi), don’t think that you have lost your opportunity. Even if you are too old and walking with a stick, you can fall at his lotus feet with the stick and will still be protected”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mananagam – in  the heart  
+malam – dirt which is created due to confusion on thrimUrthi sAmyam (brahmA vishNu rudhra being considered equal)  
+aRa – to remove  
+kazhuvi – purified through knowledge  
+nALum – everyday which is dear to us  
+nam – for us  
+thiruvudai – srImAn (one who has srI mahAlakshmi)  
+adigaL tham – unto the swAmi (master)  
+nalam – approachable by all, most enjoyable  
+kazhal – lotus feet  
+vaNangi – surrendering  
+nALum – everyday  
+ninRu – always being with us  
+adum – torturing  
+nama – accumulated by us knowingly  
+pazhamai – eternal, always existing since time immemorial  
+am kodu – most cruel  
+vinai – pApams (sins) such as akruthya karaNa (indulging in the prohibited acts) etc  
+udanE – at the time of surrender  
+mALum – will be destroyed  
+Or kuRaivillai – nothing to worry  
+mALumOr idaththilum – even while leaving the body  
+vaNakkodu – with surrender  
+mALvadhu – dies  
+valam – strong
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+By purifying one’s heart through knowledge eliminating the dirt of considering the three dhEvathAs (brahmA, vishNu, rudhra) to be equal and surrendering unto the most enjoyable and easily approachable lotus feet of our swAmy (master) srIman nArAyaNan who is the husband of srImahAlakshmi, we can eliminate the most cruel sins which were accumulated by us knowingly and which have tortured us every day, during such time of surrender. Even if we are able to surrender at the last moments of our life, it will be strong enough.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation. In addition, piLLAn says “Even if those who realise this at the last moments of their life are unable to engage in bhakthi yOgam for even a small period of time, just an anjali (namaskAram with folded hands) or even a word or even a thought towards emperumAn is better than such bhakthi yOgam”.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALum ninRadum* – continuously torturing. Though emperumAn‘s svarUpam (true nature) and guNams (auspicious qualities) are existing eternally, his qualities are subservient to him. Similarly, though jIvAthmA is eternal and eternally subservient to emperumAn, jIvAthmA‘s connection with achith (matter) in samsAram is also going on since time immemorial.
+- *nama* – our own. It is said in sAtyAyana sAkhA “*suhrudhassAdhukruthyAm dhvishantha: pApakruthyAm*” (Friends receive the result of pious deeds and enemies receive the result of sinful deeds) – unlike that these were caused by our own deeds which were done knowingly. nampiLLai explains here ALavandhAr‘s sthOthra rathnam 25th pAsuram “*abhUthapUrvam…*” where ALavandhAr says that he suffers the results of many sinful deeds from past and present and it is only inappropriate for emperumAn to allow such sufferings to happen to the ones who are surrendered unto him.
+- *pazhamai* – this is not something from recent past, but ancient.
+- *am* – krauryam – cruel nature. Explanation in arumpadham – “*am*” generally means beautiful. But this is called viparItha lakshaNai – for example, in thamizh “*nalla pAmbu*” refers to cobra, a very poisonous snake, though “nalla” means good.
+- *kodu vinai* – those which are only exhausted by experiencing the fruits of the actions.
+- *udanE mALum* – will be immediately eliminated while approaching emperumAn. chAndhOgya upanishath 5.25 explains this principle “*yathEshIkathUlamagnau prOtham pradhUyEtha Evam hAsya sarvE pApmAna: pradhUyanthE*” (Just like cotton gets burnt fully in fire, all his sins are destroyed). Similar principle is explained in vishNu dharmam 78th chapter SlOkam as well “*mErumantharamAthrOpi…*” which explains that one who approaches krishNa, even if his sins amount to the size of mEru mountain, they will be removed just like a disease is removed by the doctor. These 2 statements explain the removal of previously committed sins.
+- *Or kuRaivillai* – \[anishta nivruththi (removal of unfavourable aspects)\] There won’t be any further obstacles \[In the arumpadham, to establish that the future sins will be eliminated, the author quotes chAndhOgya upanishath 4.14.3 “*yathA pushkarapalAsa ApO na slishyanthE Evam Evamvidhi pApam karma na slishyathE*” (Just like water does not stay on a lotus leaf and just slides down, for the one who has this brahma vidhyA, the sins will not stay and he will be unaffected by them)\]. Subsequently it can also be said as all the favourable aspects will be attained. In gIthA 9.31, bhagavAn says “*kaunthEya prathigyAnIhi na mE bhaktha: praNasyathi*” (arjuna! you declare that my devotee never perishes). Devotees and sins are like fire and soaking – unrelated. nampiLLai then explains mahAbhAratha sAnthi parva slOkam “*dhurAchOpi sarvAsI kruthagna: nAsthika: purA samAsrayEdh…prabhAvAth paramAthmana:*” – Even when a person was previously having bad manners/discipline, eating that which is not to be eaten , ungrateful to those who helped him, disrespecting vaidhika principles, etc., if he is surrendered to srIman nArAyaNan, he is explained to be pure. Considering him to be lowly is to disrespect bhagavAn‘s glories. This is also explained in mahAbhAratham (sahasranAma adhyAyam – pala sruthi) “*na vAsudhEva bhakthAnAm asubham vidhyathE kvachith*” (For the one who has devotion towards vAsudhEva, there will be no inauspiciousness).
+- *mananaga malamaRak kazhuvi* – should not be bewildered seeing vishNu in between brahmA and rudhran and always having pure faith that sarvEsvaran is our protector. One should have the faith as in nAnmugan thiruvandhAdhi 68 “*thiruvadi than nAmam maRandehum puRam thozhA mAndhar*” (Even if forgetting srIman nArAyaNan, one should not worship others).
+- *nALum* – every day, any day. One cannot touch ocean/sea on aparva kAlam (parva kAlam – EkAdhasi, paurNami, amAvAsyai, mAsa pravEsam) \[Explanation in arumpadham – It is forbidden to see and touch peepal tree and ocean/sea everyday – peepal tree can only be seen on Tuesdays and ocean/sea can only be touched on parva kAlam\] – this is in connection with next phrase, which says that emperumAn’s relationship with thAyAr is eternal/always.
+- *nam thiruvadai adigaL tham* – unto our master who is always having srI mahAlakshmi (on his chest) – this explains nithyayOgam – eternal togetherness of perumAL and thAyAr. nanjIyar asks bhattar “When one surrenders to sarvEsvaran, he is going to be delivered by bhagavAn. What is the need for the purushakAram (recommendation) of thAyAr?” bhattar replies “It is explained in this pAsuram by AzhwAr that one should approach perumAL with the purushakAram of thAyAr”. He continues “This is because, when a jIvAthmA surrenders to emperumAn, thAyAr will keep him under her protection and when bhagavAn turns towards her, she will make him ignore the faults of the jIvAthmA and accept him. Thus one should approach emperumAn through thAyAr”.
+- *nalam kazhal* – good feet – those lotus feet which will accept those who surrender with the purushakAram of thAyAr without seeing their defects.
+- *mALumOr idaththilum* – Even at the last moment of one’s life.
+- *vaNakkodu mALvathu valam* – Instead of being as rAvaNa said in srI rAmAyaNam yuddha kANdam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam…*” (Even if I am cut into two, I will not worship any one), even at the last moment if one dies with a bowed head, that will be better.
+- *valamE* – strong/best. Instead of approaching him and others, even if he is approached at the end of one’s life, it will lead to fruitful result. From this we can understand that, even if one is surrendered to someone other than bhagavAn throughout one’s life, there is no benefit; but if one surrenders even at the last moment to bhagavAn, (best) result is certain to be accomplished.
+</details>
 </details>
 </details>

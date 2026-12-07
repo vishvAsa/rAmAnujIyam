@@ -1,7 +1,6 @@
 +++
 title = "०१ ओडुम् पुळ्ळेऱि,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६८ - ०१</summary>
 
 ओडुम्बुळ्ळेरि, सूडुम तण्डुऴाय्, 
@@ -32,7 +31,7 @@ and dances on the heads of Kālingan:
 गरुड पक्षियन्नेरि धाविसुववनू, तम्पाद तुलसिय हारवन्नु मुडियुववनू, शाश्वतवागिरुव अवरॊडनॆ सन्तोषदिन्द विहरिसुववनू, सर्वेश्वरने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यात्य् आरुह्य खगं शीत-
 तुलसीं शिरसा [[ऽश्वति|ऽञ्चति]] ।
@@ -42,7 +41,8 @@ and dances on the heads of Kālingan:
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-आरु गरुडं भाति दिव्यां च तुलसीं वहन् । नित्यसूरिवरैर्नित्यं सेव्योऽस्ति दिवि माधवः ॥
+आरुह्य गरुडं भाति दिव्यां च तुलसीं [[वर्ह|वहन्]] ।  
+[[नित्यसूरिवर्निं सेवो७|नित्य-सूरि-वरैर् नित्यं सेव्यो ऽस्ति]] दिवि माधवः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -149,7 +149,7 @@ And sports the cool tulacī garland delectable.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:1. Sincere engagement of the Lord Śrīman Nārāyaṇa with the nityasūris**
 
@@ -263,14 +263,91 @@ Apart from the above stated factor, since at the paramapada, there are the Garu�
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र॥ अम्मा (निरुपाधिक) स्वामियादवनु, पुल् ए-गरुडा रूढनागि, ओडुम्-सञ्चरिसुवनु. तण्-तळवाद (श्रमहरवाद), तुराय् - तुळसीमालॆयन्नु, कूडुम्-धरिसुवनु. नीडुनि वै - नित्यवागिरुव आत्मवस्तुगळॊडनॆ, आडुम्-कूडि संश्लेषिसुवनु,
+प्र॥ अम्मा (निरुपाधिक) स्वामियादवनु, पुल् ए-[[गरुडा रूढनागि|गरुडारूढनागि]], ओडुम्-सञ्चरिसुवनु. तण्-[[तळवाद|तम्पवाद]] (श्रमहरवाद), तुराय् - तुळसीमालॆयन्नु, कूडुम्-धरिसुवनु. नीडुनि वै - नित्यवागिरुव आत्मवस्तुगळॊडनॆ, आडुम्-कूडि संश्लेषिसुवनु.
 
-ता॥ (भगवनु 
-नित्य सिरिगळॊडनॆ संश्लेषिसुव प्रकारवन्नु हेळुत्तारॆ. निराय स्वामियाद भगवनु गरुवारूढनागि सञ्चरिसुत्त, दिव्यतुलसीमालॆयं धरिसिकॊण्डु, मैसूरिगळॊडनॆ संश्लेषिसि आनन्दपडुत्तानॆ.
+[[P85]] ता॥ (भगवनु [[नित्य सिरिगळॊडनॆ|नित्यसूरिगळॊडनॆ]] संश्लेषिसुव प्रकारवन्नु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] [[निराय|निरुपाधिक]] स्वामियाद [[भगवनु|भगवन्तनु]] [[गरुवारूढनागि|गरुडारूढनागि]] सञ्चरिसुत्त, दिव्यतुलसीमालॆयं धरिसिकॊण्डु, [[मैसूरिगळॊडनॆ|नित्यसूरिगळॊडनॆ]] संश्लेषिसि आनन्दपडुत्तानॆ.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This refers to the state of affairs in the yonder heaven. The Lord is said to regale one and all over there, by granting them suitable opportunities for rendering Him the appropriate service.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ओटुम्पुळ्ळेऱि चूटुम् तण् तुऴाय्,  
+नीटुनिऩ्ऱवै आटुम् अम्माऩे.  
+
+ODum puL ERic cUDum taN tuzhAi, nIDu ninRavai, ADum ammAnE.
+
+"ammAn puL ERi ODum; taN tuzhAi SUDum; nIDu ninRa avai ADum - My Lord will climb on His GaruDan and hurry to different places; He will decorate Himself with the tender and fragrant tuLasI garlands; He will move intimately with the nitya sUri-s as they wish."
+
+garuDan and tuLasI are referred to in this pASuram as examples of nitya sUris with whom BhagavAn moves freely as they wish. If garuDan wants to perform kai'nkaryam by carrying BhagavAn on his shoulders, He immediately gets on garuDan and goes somewhere or the other. He creates some excuse to ride garuDan, and fulfils his wish to perform kai'nkaryam as he wishes. Similarly, [[P208]] when tuLasI wishes to decorate BhagavAn's tirumEni, He immediately wears the tuLasI garlands on Himself. 'nIDu ninRa avai' refers to the nitya sUri-s. BhagavAn 'dances to the tunes' of the nitya sUri-s, to make each one of them happy as they wish (ADum ammAn).
+
+svAmi DeSikan conveys the gist of this pASuram through the words 'sUrINAm svaira sevye' – He who makes Himself available for worship as desired by each nitya sUri (svaira – following one's own wish or fancy; unrestrained). SrI Ve'nkaTeSAcArya explains this as 'vainateyar mudalAna nitya sUrikaLAlE yatheshTa sevyanumAi' – He makes Himself available for kai'nkaryam by nitya sUri-s such as garuDan as they wish.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In first pAsuram – AzhwAr talks about emperumAn bonding with nithyasidhdhas (nithyasUris – eternally free souls in paramapadham).
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – this pAsuram explains emperumAn‘s sincere engagement with the residents of paramapadham. There is no lack of sincerity in nithyasUris \[so, where is the question of emperumAn having to deal with them sincerely?\] – but still, since they are many with each one having different desires/tastes, emperumAn understands their desire and engages with them per that desire – this is where his Arjavam (sincerity/honesty) is manifested.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ammAn – nirupAdhika swAmy (unconditional master)  
+puL ERi – climbing on periya thiruvadi (garudAzhwAr) fulfilling his desire (to carry emperumAn)  
+Odum – wander around  
+thaN – cool (stress-busting)  
+thuzhAy – thiruththuzhAy (thuLasi)  
+sUdum – wearing (on his divine limbs maintaining the freshness of thuLasi)  
+nIdu ninRu avai – with those entities which will live eternally  
+Adum – be joyfully engaged
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhagavAn, the unconditional master (of all), climbing on garudAzhwAr wandesr around (fulfilling garuda’s desire to serve him), wearing cool thuLasi garland and joyfully engaging with those entities who are eternal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Odum puLLERi* – “*puLLERi Odum” –* climb the bird (garudAzhwAr) and wander around; \[arumpadham – would it not be a pain to carry some one?\] Just like the queen would enjoy the touch of the king on her bosom, garudAzhwAr desires bhagavAn climbing and riding on him. Him climbing garudAzhwAr solves two purposes – to bless the residents of paramapadham with that divine dharSan and to fulfil the nature (servitude) of garudAzhwAr. ALavandhAr highlights in sthOthra rathnam 41 “*thvadhangri sammarthdhakiNAngasObhinA*” \[shining radiantly due to the scars which were received by the pressing of bhagavAn‘s divine feet\] – just like a kAmini (beloved) sustains herself by seeing the love-marks on her body, garudAzhwAr sustains himself by the scars from the divine feet of bhagavAn.
+- *sUdum thaN thuLAy* – Wearing fresh thuLasi where the freshness will be lost even if there is a slight delay by bhagavAn (out of thuLasi’s anxiety on not being able to serve bhagavAn) . Do they (garudAzhwAr (bird), thuLasi (leaves) etc) have consciousness? Yes – as explained in paushkara samhithA “…*chinmayais svaprakAsaischa…*” (bhagavAn is with flower garlands, pearl necklaces, clothes etc which have knowledge/consciousness, which are self-luminous etc and are increasing the radiance to each other) – some chEthanas assume the form of garudAzhwAr, thuLasi etc., as required for bhagavAn‘s sport/pleasure. But then, should these not have the quality of ignorance (not-so-developed intelligence, ) etc which are seen in these species? No, these are like the hunch-backs, dwarfs etc who are seen in a king’s court (for his joy). In the spiritual realm, all forms are assumed by jIvAthmAs based on desire and not based on karma as in material realm. In samsAram (this material realm), plant/animal forms are due to one’s karma \[In arumpadham, famous verse “*vAchikai: pakshimrugathAm mAnasairanthyajAthithAm \| sarIrajai: karmadhOshair yAthi sthAvarathAm nara:*” is quoted – A human being  who commits offence/sins through words will be born as birds/animals (their speech will be curtailed); those who commit sins through mind will be born as lowly beings (their purity in mind will be curtailed); those who commit offence/sins through body will be born as plants (their physical movement will be curtailed)\] but in paramapadham (the spiritual realm), all forms are based on the desire (of the jIvAthmAs who are there). Only samsAris (bound souls in this material realm) have differences in desires and dishonesty. For nithyasUris, since the goal is only to serve emperumAn, there is no difference in desires and no dishonesty. Why then is there a need to specifically say that bhagavAn deals with them honestly/sincerely? Though everyone’s goal is to serve bhagavAn, since bhagavAn has different activities/manifestations, the tastes will be different for different individuals in spiritual realm.
+- *nIdu ninRu* – Only when something happens due to karma, its temporary. Since these engagements (in paramapadham etc) are befitting the nature of bhagavAn and jIvAthmAs, they will be permanent – eternal. bhagavAn cannot sustain himself without them and they cannot sustain themselves without him.
+- *avai* – Since, AzhwAr said “*puL*” and “*thuzhAy*” before, he is now saying “*avai*” (indicating insentients – plural).
+- *Adum* – Instead of saying bhagavAn will engage with them, AzhwAr is saying they will enjoy him sportingly – just like a very tired/thirsty person jumps into a cool pond and enjoys it, all of them will be immersed in enjoying bhagavAn.
+- *ammAnE* – Though, he is the master for all irrespective of one being nithyasUri (eternally free soul) or nithyasamsAri (bound soul), he still engages with them like this.
+</details>
 </details>
 </details>

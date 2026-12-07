@@ -1,7 +1,6 @@
 +++
 title = "०३ करैकॊळ् पैम्बॊऴिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८९ - ०३</summary>
 
 करैगॊळ् पैम्बॊऴिल् तण्ब णैत्तॊलै  
@@ -18,7 +17,7 @@ title = "०३ करैकॊळ् पैम्बॊऴिल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तीर-व्याप्त-विशालोद्यान-शीतल-जल-स्थल-युक्त [[तुर्लविल्लि मङ्गले|तुलैविल्लिमङ्गले]] नीत्वा प्रवेश्य  
 वार्ता-ग्राहि-मधुरालापां [[ययं|यूयं]] युष्मदाशा-नाशं व्यघटयत ।  
@@ -44,7 +43,7 @@ She prattles on and her long eyes are filled with tears:”
 तायन्दिरे, \(ताम्रपर्णि\) नदिय दडगळन्नु आवरिसिकॊण्डिरुव सुन्दरवाद, हसुराद उपवनगळिन्दलू, तम्पाद नीर्नॆलॆगळिन्दलू सुत्तुवरिदिरुव तॊलैविल्लि मङ्गलम् क्षेत्रक्कॆ नीवु ई भगवत्कीर्तियन्नु हॊगळुव इनिदाद मातिनवळन्नु करॆदुकॊण्डु होगि अदन्नु प्रवेशिसिदिरि. नीवु निमगॆ अवळ आशॆयन्नु तॊरॆदु अट्टिदिरि. अलॆगळु तुम्बिद कडलिनिन्द ई दिव्यक्षेत्रवन्नु सेरिदवनु ऎन्दू, दिक्कुगळिन्द सीमितवाद भूमियन्नु आवरिसि अळॆदुकॊण्डद्दन्नू, दनकरुगळ मन्दॆयन्नु तुम्ब मेयिसिद्दन्नू \(इवळु\) ऒदरिकॊळ्ळुत्ता, धारॆधारॆयागि कण्णुगळिन्द नीरन्नु सुरिसुत्ता इरुत्ताळल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 नीत्वैनां तुलविल्लिमङ्गलम् उपानीलाग-शीताप्-स्थलं
 श्राव्य-स्वादु-गिरं प्रवेश्य विजहुः स्वत्वाद् भवत्यः ! स्पृहाम् ।
@@ -116,13 +115,13 @@ The cattle herds and as tears well up her longish eyes, she stands dazed.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 उत्सवदिने नीत्वा प्रवेशनम् आवश्यकं चेत्, उद्यानानाम् अन्तर्-मार्गेण नयेयुः किम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 तीर-व्याप्त-विशालोद्यान-श्रीताम्रपर्णी-[[तटसुद्यानं|तटमुद्यानं]] निगीर्य तिष्ठति । तटम् आरामो यथा ऽग्रस्त, तथेमां गुणो ऽग्रसत । तच्-छ्रीमद्-उद्यानं युष्माकं हितवचनेनोन्मूलयितुं शक्येत यदि तदाऽस्याः स्थितिर् युष्माभिर् अन्यथा कर्तुं शक्यते । विशालोद्यानेन शीतलजल-[[प्र देशैश्व|प्रदेशैश् च]] युक्ते श्री-तुलै-बिल्लिमङ्गले नीत्वा प्रवेश्य । वार्ता-ग्राहि-मधुरालापाम् — "[[पाठ्य|पाठ्ये]] गेये च मधुर" (रा॰ बा॰ ४.८) इति श्रीरामायणं मुष्टि-ताडनार्हं[^5_3_2] यस्य तादृशं वचनम् इत्य् अर्थः ; अर्थे ऽवगाहनम् अपि नापेक्षितं, शब्द एव अलम्, एतादृशं वचनम् इत्य् अर्थः । इयम् [[अप्ये कोक्तिः|अप्य् एकोक्तिः]] — इयम् [[अप्येका|अप्य् एका]] वार्तेति ।
 
@@ -133,7 +132,7 @@ The cattle herds and as tears well up her longish eyes, she stands dazed.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उत्सव के दिन उस क्षेत्र में पहुंचाना आवश्यक था तो भी क्या इसे, उद्यान के बीच से ले जाना चाहिए ?; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -196,5 +195,107 @@ The cattle herds and as tears well up her longish eyes, she stands dazed.
 दाळॆ. 
 56 
 ३ शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, parAnguSa nAyaki‘s friend says “While you bring her to thiruththolaivillimangalam, you brought her through the divine garden and spoiled her further \[in her engagement with the dhivya dhESam\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki‘s friend says “You have shown her the dhivya dhESam which is having garden and fertile field which is inhabited by sarvESvaran who is having activities for the protection \[of his devotees\]”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karai – the divine porunal \[another name of thAmirabharaNi river\] bank  
+koL – to consume \[overshadow\]  
+pai – expansive  
+pozhil – garden  
+thaN – cool  
+paNai – fertile field, water body  
+tholaivillimangalam – in thiruththolaivillimangalam  
+koNdu – bringing  
+pukku – entering  
+urai koL – praised by the world  
+in – sweet  
+mozhiyALai – one who is having speech  
+nIr – you (who know the greatness of her speech)  
+umakku – for you  
+Asai – desire in that  
+inRi – without  
+agaRRinIr – you made her go far away;
+
+(to hear the cries of the needy)  
+thirai – the waves which kept rising due to coming in contact with him  
+koL – having  
+pauvaththu – in the ocean  
+sErndhadhum – how he rested there (for the protection of his devotees)  
+thisai – having directions  
+gyAlam – earth
+
+(effortlessly)  
+thAvi – extending his leg  
+aLandhadhum – how he measured and made it exist for himself  
+niraigaL – herds of cow  
+mEyththadhumE – the simplicity of tending them  
+pidhaRRi – blabbering it (being emotionally overwhelmed)
+
+(her)  
+nedu – expansive  
+kaN – eyes  
+nIr – tears  
+malga – to overflow  
+niRkum – remained stunned.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruththolaivillimangalam is having cool fertile field, water body and expansive garden which consumes the divine porunal \[another name of thAmirabharaNi river\] bank; you entered there bringing her who is having sweet speech which is praised by the world, and you made her go afar, without any desire in such speech; and she remained stunned with tears overflowing in her expansive eyes, blabbering about how he rested in the ocean which is having the waves which kept rising due to coming in contact with him, how he measured the earth having different directions by extending his legs and made it exist for himself, and his simplicity of tending the herds of cows.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karai koL paim pozhil* – The garden has consumed the divine banks of thAmirabharaNi river. Just as the garden has consumed the river bank, she is consumed by emperumAn‘s qualities. Only when you can shake that divine garden with your advice, you can shake her state of mind! Entering into thiruththolaivillimangalam  which has vast garden and cool water bodies, bringing her along.
+- *urai koL in mozhiyALai* – Instead of enjoying her sweet speech, you yourself pushed her away. Five meanings explained for this.
+  - Sweetness of the speech which will overshadow SrI rAmAyaNam which is glorified as in bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (sweet for reading and singing with tune).
+  - Instead of having to understand the meanings, just the speech itself is sufficient \[to enjoy\].
+  - The speech which is praised by the world as “amazing words! amazing speech!”.
+  - The speech which has no alternative to win over it.
+  - The speech which fits the poetry rules quite well.
+- *umakku Asai inRi agaRRinIr* – Bringing her to thiruththolaivillimangalam is the same as giving up attachment towards her \[since she will not come back from there\]. So, you brought her there with the intent of not having her anymore.
+- *thirai koL …* – The manner in which he mercifully rested in thiruppARkadal (milk ocean) which has rising waves due to coming in contact with him, to hear the cries of brahmA et al; and the manner in which he measured the world to redeem the property of indhra after hearing their cries.
+- *thisai gyAlam thAvi aLandhadhuvum* – How he accepted alms and measured the earth with different directions,
+- *thisai gyAlam thAvi aLandhadhuvum* – He measured the earth with the desire to protect indhar et al. thisai – dhik – desire. The earth is desiring “let me be touched with his divine feet”. The desire of earth stretches up to its directions. Not just that, in addition to other incidents, parAnguSa nAyaki called him out by highlighting in an disorderly manner his tending of cows which are prime example for ignorance \[We can recollect “*gyAnEna hIna: paSubhis samAna:*” (an ignorant human is as good as an animal), here paSu means animal, yet bodes well with the explanation\].
+- *nedum kaN nIr malga* – The expansive eyes became filled with tears everywhere.
+- *niRkumE* – Being unable to even utter anything, she remained stunned as if this teary eyed form is her natural form.
+</details>
 </details>
 </details>

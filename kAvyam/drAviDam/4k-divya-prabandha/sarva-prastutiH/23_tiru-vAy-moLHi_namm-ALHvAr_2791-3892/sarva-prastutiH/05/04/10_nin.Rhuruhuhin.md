@@ -1,7 +1,6 @@
 +++
 title = "१० निन्ऱुरुहुहिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७५ - १०</summary>
 
 निऩ्ऱुरुगु किऩ्ऱेऩे पोल नॆडुवाऩम्,  
@@ -14,7 +13,7 @@ title = "१० निन्ऱुरुहुहिन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा द्रवन्त्य् अहम् इव महाकाशः, लयं प्राप्य द्रवीभूय सूक्ष्म-बिन्दु-रूपो वर्तते निशा-मुखे । तद् एकदा भूमिं मितवान् उपकारको ना-गच्छेत्, इत्य् एकम् एकदा न वदेल् लोको हा! निद्राति । ॥ १० ॥
 </details>
@@ -32,7 +31,7 @@ yet the world rests, saying nothing at all about him:”
 नानु निरन्तरवागि करगि होगुत्तिरुव हागॆ विशालवाद गगनवे होगि सूक्ष्मकणगळागि तुम्बिरुव कग्गत्तलॆयल्लि, अन्दु ऒन्दु कालदल्लि लोकवन्नु अळॆदुकॊण्ड स्वामियु बारनल्ल ऎन्दु ऒन्दु मातन्नु ऒन्दु सलवादरू हेळदन्तॆ लोकवो निद्रिसुत्तिदॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा रात्रि-मुखे द्रवन्त्य् अहम् इव क्षीणे महा-खे व्रते
 सूक्ष्माकार-तुषारताम् उपगते पूर्वं कदाचित् क्षितिम् ।
@@ -98,13 +97,13 @@ Would not unto me care to come.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 अस्यां रात्रौ मम व्यसनम् अवलोक्यापि [[तद्विषय|तद्-विषये]] एकाम् वार्ताम् अनुक्त्वा लोकः सर्वो निद्राति किलेत्य्-आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[P282]]
 
@@ -113,7 +112,7 @@ Would not unto me care to come.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस अँधेरी रात में मेरे दुख को देखकर भी, प्रभु के विषय में एक बात भी कहे विना, यह सारा संसार सो रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -170,5 +169,91 @@ Would not unto me care to come.
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता । नानु करगिहोगुवन्तॆये ई रात्रियल्लि विशालवाद आकाशवॆल्ला क्षयिसि, सूक्ष्मवाद हनिय बिन्दुगळू करगिहोगुत्तिवॆ. इन्नह रात्रियल्लू त्रिविक्रमावतारवु माडिद नम्म स्वामियु बरुत्तानो बरुवुदिल्लवो ? ऎन्दु ऒन्दु मातन्नादरू हेळदॆ ई लोकवॆल्ला निद्रॆ माडुत्तिदॆ. इदेनु मौड्यवो !~ ऎन्दु तात्सर,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki says “Even after seeing my suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about emperumAn!”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnguSa nAyaki says “While I am suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about emperumAn, the great benefactor, who accepted the earth fully for him!”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninRu – staying (instead of leaving)  
+uruguginREnE pOla – like me who is melting  
+nedu – the vastly spacious  
+vAnam – sky  
+senRu – waning  
+urugum – melting  
+nuN – tiny  
+thuLi – droplets  
+Ay – having  
+selginRa – (continuously) going on  
+kangul vAy – in the night  
+anRu – that day (when mahAbali encroached upon)  
+orukAl – back then  
+vaiyam – earth  
+aLandha – measured  
+pirAn – the one who benefits the whole world  
+vArAn – is he coming today  
+enRu – at least saying so  
+onRu – a word  
+orukAl – once  
+sollAdhu – without saying so  
+ulagu – world  
+uRangum – sleeping  
+O! – parAnguSa nAyaki saying with disgust “what kind of attitude is this?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In the night which is continuing where the vastly spacious sky is waning with tiny droplets melting, as I am staying here melting, the whole world is sleeping without even saying “is emperumAn, the great benefactor of the whole world who measured the earth back then, coming?”. parAnguSa nAyaki saying this with disgust “what kind of attitude is this?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninRu* … – The sky which is vast and provides space for all the entities to stay, became tiny droplets and started falling down.
+
+When asked “like whom?”, parAnguSa nAyaki says,
+
+- *ninRu uruguginREnE pOla* – An example must be perceivable/visible – so, she is highlighting herself as the example. As said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasya sA janakAthmajA … apramEyam hi thath thEja:*” (The greatness of the one (SrI rAma) who is married to the daughter of janaka, is beyond comprehension), parAnguSa nAyaki, brings about greatness for even those who are already great. It is said that “due to being Sriya:pathi (lord of SrI mahAlakshmi), he is greater than all”. In such a \[lengthy, tormenting\] night.
+- *anRu orukAl* … – The reason for my survival even in his separation is his nature – that is, will he who protected everyone \[as vAmana/thrivikrama\], not protect me, that too, from the suffering caused by himself? No one says “it is not natural for him to protect others, but it happens rarely, as the path laid out by a moving worm sometimes ends up as an art”.
+- *anRu orukAl* – No one is there \[even\] to say “He did it once long ago, it is not a natural quality of him” \[everyone is sleeping\].
+- *pirAn* – while saying *pirAn* \[benefactor\],
+- *vArAn* – she is also saying “he is not coming”. \[Isn’t this contradictory?\] No one is there \[even\] to say “If you are thinking that he is the benefactor who measured the whole world \[so he will help you also who is part of this world\], that happened once like a flood, his nature is to not come \[and give protection\]”.
+- *onRu* – Should we say “*vArAn*” (not coming), or should we say “*varum*” (will come)? Only for those who have the desire to see him and survive, it will be possible to say “*varum*“. \[I am more focussed on you all saying something, instead of sleeping\] you can say either “*vArAn*” or “*varum*“.
+- *orukAl –* \[Just saying once is enough\] Only for those who can survive after hearing once that he will not come, it is required to say twice or more times. She will die as soon as she hears that he will not come.
+- *ulagu O! uRangumE* – Initially she was anguished that the mothers and friends were sleeping; subsequently she became so anguished that the whole world is sleeping. The world became similar to the emperumAn who separated from me \[both are not speaking at all\].
+</details>
 </details>
 </details>

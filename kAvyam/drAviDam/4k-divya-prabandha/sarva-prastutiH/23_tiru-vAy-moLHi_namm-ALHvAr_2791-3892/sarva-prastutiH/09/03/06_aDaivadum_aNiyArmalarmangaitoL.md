@@ -1,7 +1,6 @@
 +++
 title = "०६ अडैवदुम् अणियार्मलर्मङ्गैतोळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०० - ०६</summary>
 
 अडैवदुम् अणियार्मलर्मङ्गैतोळ्  
@@ -14,7 +13,7 @@ title = "०६ अडैवदुम् अणियार्मलर्मङ
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 आश्लेषणं सौन्दर्य-पूर्णं पुष्प-वधू-भुजयोः, [[नैबिडय ेन|नैबिड्येन]] करणम् असुराणां क्रूर-युद्धानाम्। मथनं च [[समुद्र ऽन्तरमृतस्य|समुद्रे ऽन्तरमृतस्य]] मन्मनसः, शिथिली-भावश् च तस्यैवैकप्रकारेण ॥ ६ ॥
 </details>
@@ -32,7 +31,7 @@ who churned the milky ocean and took its nectar.
 तावरॆय हूविनल्लि यावागलू वासिसुव चिरयौव्वनॆयाद लक्ष्मीदेविय आभरणगळिन्द अलङ्कृतवाद तोळुगळन्ने नम्मस्वामियु आश्रयिसिरुमदु. अमगळन्नु तन्न तलॆदिम्बागि माडि कॊण्डु मलगिरुमदु. अवनिगॆ विरोधिगळागिरुव राक्षसरॊडनॆ घोरवाद युद्धगळन्नु अवनु यावागलू माडुत्तले इरुत्तानॆ. इदन्नुबिट्टरॆ, अवनुमाडिद इन्नॊन्दु अद्भुतवाद कृत्यवॆन्द रॆ, क्षीरसमुद्रवन्नु कडॆदुदु. हीगॆ लक्ष्मीदेविय विषयदल्लि स्वामियु प्रीतियुळ्ळवनागिरुवं तॆये नन्न मनवू अवनन्नु अनुभविसुमदरिन्दले शान्तियन्नु हॊन्दिरुमदु. ऎलै मनवे\! नीनु अवनन्नु बिडदे धानिसुत्तिरु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[श्लिष्या|श्लिष्टा]] सु-भूष-कमला-सु-भुजा-लतैव
 यस्यासुरोग्र-समरं क्रियमाणम् एव ।
@@ -79,13 +78,13 @@ To grant unto Devas, ambrosia, out of deep compassion.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६ (यान्त्रिक-पाठः)</summary>
 
 स्वस्योपदेशः फलितो ऽत्र विषये श्री-हृदयं शिथिलं भवतीति प्रीतो भवति।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ६ (यान्त्रिक-पाठः)</summary>
 
 आश्लेषण-सौन्दर्य-पूर्ण-पुष्पवधू-भुजयोः — अतीव सुन्दरयोः श्रीमहा-लक्ष्म्याः श्री-भुजयोः संश्लेषणं च। स च वैश्वरूप्यं स्वीकृत्यावगाहमानो ऽपि भुजाभ्यां परतो गन्तुं न शक्नुयात्। सौन्दर्य-पूर्ण-पुष्प-वधू-"वक्षोमालया"[^3_6_1] इत्य् उक्त-प्रकारेण श्री-वक्षसः सर्वस्य स्वयम् एवाभरणत्वेन पर्याप्तायाः, अन्यून-भोग्यतायास् तस्याः भुजयोर् आलिङ्गनं च। [[नैबिडयेन|नैबिड्येन]] [[करण- मसुराणां|करणम् असुराणां]] क्रूर-युद्धानाम् — तस्याः भुजयोर् आलिङ्गनाय दीयमान उपहारः। "भर्तारं परिषस्वजे" (पेरियति॰ अं॰ १४)[^3_6_2] इति किल सा ऽऽलिङ्गति। आश्रित-विरोधिनां क्रूराणां युद्धानाम् एव निबिडतयाानुष्ठानं वा, तेषां नाशस्योपायस्य चिन्तनम् एव क्रियत इत्य् अर्थो वा। मथनं च समुद्रे ऽन्तर्-अमृतस्य — प्रयोजनान्तर-पराणां प्रयोजनार्थं मथनं चेत्य् अर्थो वा, श्री-लक्ष्म्या लाभाय व्यापार उच्यत इति वा। तस्याः संश्लेष-प्रकार उक्तः, तदर्थं दातव्य उपहार उक्तः, तस्या लाभाय यत्न-करण-प्रकार उक्तः। अस्य हृदयस्य शैथिल्यस्य हेतुरेतानि। मन्मनस इत्यादि — मन्मनस एक-विषयतया शैथिल्यं प्राप्य स्थितिश् चैवम्भूत-चेष्टितवत एव। स शीतल-समुद्रं मथितवान् अस्य मनः-समुद्र-शैथिल्यायोद्युक्तः। उपायज्ञाः, दुर्बल-सकाशाद् द्रव्यम् आदातुं विचारयेयुश् चेत्, प्रथमं बलवतो बाधित्वा द्रव्यम् आददीरन् पश्चाद् एते स्वयम् एवादाय गत्वा दद्युः किल; स च महत्-तत्त्वं समुद्रं मुसल-सन्दंश-काष्ठं[^3_6_3] [[बध्वा|बद्ध्वा]] बाधित्वा तस्य समीचीन-प्राणम्[^3_6_4] अगृह्णात्, अस्य हृदयं शैथिल्यं प्राप्तुं प्रारभत॥ ६ ॥
 
@@ -97,7 +96,7 @@ To grant unto Devas, ambrosia, out of deep compassion.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरा उपदेश मन के विषय में सफल हुआ, क्योंकि यह विह्वल हो रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -153,5 +152,81 @@ To grant unto Devas, ambrosia, out of deep compassion.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s mind having responded to his appeal exceedingly well, he now describes its ecstatic reactions, in the course of its contemplation of the Lord’s glorious deeds and auspicious traits. The Āḻvār’s mind thaws down, as it dwells on the Lord’s tender solicitude even for the selfish and self-centred Devas and the enormous pains He had taken to churn the ocean and secure for them the ambrosia, longed for by them. According to Nampiḷḷai, it looks as if the Lord churned the Milk-ocean, just to churn the minds of devotees of the Āḻvār’s calibre and intensify their God-love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram, AzhwAr becomes pleased thinking about how his mind meditates upon emperumAn‘s activities and becomes weak, as he prayed.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malar – high family heritage of residing in lotus  
+mangai – lakshmi who is youthful, her  
+aNi – by the ornaments  
+Ar – decorated  
+thOL – divine shoulder  
+adaivadhum – to embrace
+
+(to attain the embrace of that shoulder)  
+asurarkku – for asuras (who are unfavourable), difficult  
+vem – cruel  
+pOrgaLE – battles  
+midaivadhum – to engage in
+
+(for the sake of the devotees)  
+kadaluL – in the ocean  
+amudham – amrutham (nectar)  
+kadaivadhum – churn  
+avaRkE – for him only (who is with lakshmi, who is the remover of hurdles and bestower of desirable aspects)  
+en manam – my heart  
+orungAgavE – in a singular manner  
+udaivadhum – is breaking
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn embraces the shoulders of lakshmi who has high family heritage of residing in lotus, who is youthful and whose shoulders are decorated with ornaments;  he engages in cruel battles which are difficult to face by asuras; he churned the ocean in the ocean; my heart is breaking in a singular manner for such emperumAn only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adaivadhum aNiyAr malar mangai thOL* – To embrace the beautiful divine shoulder of periya pirAttiyAr. Even if assumes viSvarUpam (universal form), he cannot move beyond her shoulder \[in other words, he is not superior to the beauty of pirAtti’s shoulders\].
+- *aNiyAr malar mangai* –  He would embrace the shoulder of periya pirAttiyAr as said in thiruvAimozhi 10.10.2 “*mArvaththu mAlai*” (garland on his chest); she will remain the ornament for his divine chest, without any shortcoming in enjoyability.
+- *midaivadhum asurarkku vem pOrgaL* – This is the offering he gives to make her embrace him. She embraces as said in SrI rAmAyaNam AraNya kANdam 30.40 “*bharthAram parishasvajE”* (tightly embraced her husband) \[after killing the rAkshasas\]. Also said as – he engages in cruel battles with the enemies of his devotees; also said as – he is constantly thinking about the ways to annihilate them.
+- *kadaivadhum kadaluL amudham* – AzhwAr is saying “emperumAn is churning the ocean for the benefit of those who see worldly benefits” or “he churned the ocean to get periya pirAttiyAr for himself”. AzhwAr explained how emperumAn embraces pirAtti, the offering given for that and the efforts he takes up to attain her. These are the reasons for AzhwAr’s heart-break.
+- *en manam …* – My heart becomes broken in a singular manner for emperumAn who has such activities. As he churned the snow \[milk\] ocean, his heart started breaking apart. A very skillful person, while trying to grab the wealth of a cowardly person, would first grab the wealth of a brave person by force, which will make the cowardly person  hand over his wealth voluntarily; similarly, as emperumAn placed a pestle in the middle of the ocean, which is a huge entity and grabbed its life \[nectar\], AzhwAr‘s divine heart started breaking.
+</details>
 </details>
 </details>

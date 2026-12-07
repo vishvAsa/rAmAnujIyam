@@ -1,7 +1,6 @@
 +++
 title = "०५ शॆय् हिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४८ - ०५</summary>
 
 सॆय्गिऩ्ऱ तॆऩ्कण्णुक् कॊऩ्ऱे  
@@ -18,7 +17,7 @@ title = "०५ शॆय् हिन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 क्रियमाणो मम चक्षुषोर् एक एव वर्तत एतस्मिँल् लोके, वैकुण्ठस्य भूतान्य् एव भूत्वा मायया सर्वत्र स्थित्वा ।  
 संशयः को ऽपि नास्ति राक्षसा असुरा उत्पन्नास् तिष्ठन्ति चेत्, उज्जीवनोपायो नास्ति भक्ताः कालम् उद्धरेयुर् [[हत्वं|हत्वा]] ॥ ५ ॥
@@ -39,7 +38,7 @@ of the lord Vaikundan and remain in his māya:
 \(अवरु\) माडुत्तिरुवुदु नन्न कण्णिगॆ ऒन्दे आगि तोरिबरुत्तदॆ. ई लोकदल्लि वैकुण्ठपतियु भक्तरे आगि अवतरिसि, तन्न मायॆयिन्द ऎल्लॆल्लू तुम्बिरुत्तानॆ. संशय स्वल्पवू इल्ल. राक्षसरु असुररु \(इवरिगॆ\) हुट्टिदवरु उळ्ळवरागिद्दरॆ, उज्जीवनक्कॆ बेरॆ रीतिये इल्ल. भक्तरे, युगवु वृद्धिगॊण्डु निम्मन्नु कॊन्देबिडुवुदु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 व्यापारो मम नेत्रयोर् अतिशयं धत्ते ऽयम् एकस् त्व् इह
 श्री-वैकुण्ठ-रतास् त एव भवनं [[व्याप्यादभूतैः|व्याप्याद्भुतैः]] कर्मभिः ।
@@ -113,13 +112,13 @@ The Lord’s devotees will not merely vanquish these quislings but also redeem t
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 श्रीवैष्णवाः, असुरराक्षसान् युष्मान् विनाश्य युगमपि [[निव- र्तयेरित्याह|निवर्तयेयुर् इत्य् आह]] ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 क्रियमाण इत्यादि - क्रियमाणप्रकारं[^2_5_2] दृष्टवतः मम चक्षुषोर् एकम् इव वर्तते । किमिव वर्तते ? इति चेत्, भगवद्गुणानाम् उच्चस्थानभूते संसारे, नित्य-विभूति-स्थिति-जिताः[^2_5_3] श्रीवैष्णवा एव भूत्वा । मायया सर्वत्र स्थित्वा - "माया वयुनं ज्ञानम्" (वेदनि॰ धर्मवर्गे १२) इत्य् उक्त-प्रकारेण इच्छापर्यायज्ञानेन इच्छया सर्वत्र प्रविश्य स्थित्वा । संशयः को ऽपि नास्ति - अत्र स्थिता एव तत्र स्थितिजिता भवन्तीत्य् अत्र को ऽपि संशयो नास्ति । "उद्धरेयु" रित्य् अत्र को ऽपि संशयो नास्तीति वा । राक्षसा इत्यादि - राक्षसप्रकृतिका आसुरप्रकृतिकाश् च स्थिता मनुष्यशरीरम् आरोपयन्तः, श्री-वानर-सेना-मध्ये शुकसारणादिवत् प्रवेष्टुं विचारयथ चेद् युष्माकम् उज्जीवनोपायो नास्ति । "वृद्धये दास्यं लब्ध्वा तिष्ठथ चेद्" (तिरुप॰ ३) [[चेपू' दित्यन्वेषणं|इत्य् अन्वेषणं]] न कर्तव्यम्,  
 [[P231]] सर्वेषां वृद्धये ऽधिकारी भूतत्वात्, राक्षसा असुरा उत्पन्नाः तिष्ठन्ति चेद् इत्य् अन्वेषणं कर्तव्यम् आसीत्, एवं "एकस्य देवस्य"[^2_5_1] श्रुत्वा संसारः शुद्धो जातः । भक्ताः - "सेवा श्ववृत्ति"रिति- इतर-विषये दास्यं प्राप्ताः । कालम् इति द्वितीयां प्रथमाविभक्त्या विपरिणमय्य "उद्धरेयु"र् इत्यस्य विपरिणामेनैकवचनान्तत्वम् आश्रित्य काल एव युष्मान् हिंसित्वा स्वयमेव निवर्तेतेत्य् अर्थः । वैकुण्ठभूतानि युष्मान् अपि हिंसित्वा कालम् अप्य् उद्धरेयुर् इति वा । राक्षसा असुरा भक्ताः - उत्पन्नास् तिष्ठन्ति चेद् उज्जीवनोपायो नास्ति, वैकुण्ठभूतानि हत्वैव - कालम् उद्धरेयुः, संशयः को ऽपि नास्ति । इदं वाक्यार्थस्यानुरूपम् ॥ ५ ॥
@@ -131,7 +130,7 @@ The Lord’s devotees will not merely vanquish these quislings but also redeem t
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीवैष्णव जन, असुर राक्षस तुल्य आप लोगों का निरास कर के युग भी बदल देगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -192,5 +191,90 @@ a
 514
 
 ता॥ ईग नानु सर्वत्र परिशीलिसिनोडिदरॆ ऒन्दे तत्त्ववु ननगॆ काणुत्तिदॆ. अदेनॆन्दरॆ- ई लोकदल्लॆल्ला ईग सर्वत्र श्री वैकुण्डनाधन भक्तरे व्यापिसि इरुवुदरिन्द इवरु तम्म आश्चर कर वाद व्यापारगळिन्द सर्व दिक्कुगळल्लि राक्षसरन्नू असुररन्नू ध्वंस माडुत्तिदारॆ, ऎलै विषयलम्पटराद नास्तिकरे ! निम्मन्नॆल्ला इवरु कॊन्दुबिट्टु कलियुगवन्नु कृतयुगवागुवन्तॆ माडुवरु, निमगॆ बदुकुव दारिये तोरुवुदिल्ल. इदु निस्संशयवाद मातु. (आदुदरिन्द नीवुगळॆल्लरू निम्म नास्तिक्यवन्नु बिट्टु आस्तिकरागि उद्बविसिरि-ऎन्दुभाववु
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “Oh asuras (evil) and rAkshasas (demons)! SrIvaishNavas will finish you all and change the yugam too”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says to asuras and rAkshasas “bhAgavathas who are immersed in the qualities of SrIvaikuNtanAthan, will destroy you and you can no longer be redeemed”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seyginRadhu – their activities  
+en kaNNukku – for my eyes  
+onRE okkinRadhu – it appears to be an astonishing one
+
+(what is that?)  
+ivvulagaththu – in this world (where there are lots of unfavourable aspects)  
+vaikundhan – paramapadhanAthan’s  
+bUdhangaLE – devotees who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves  
+Ay – became  
+mAyaththinAl – by their amazing activities  
+engum – everywhere  
+manni – residing permanently  
+arakkar asurar – with demoniac and evil qualities  
+piRandhIr – those who are born  
+uLLIrEl – if present  
+thoNdIr – Oh those who are interested in worldly pleasures!  
+konRu – killing you
+
+(to change kali yugam to be krutha yugam)  
+Uzhi – time period  
+peyarththidum – was changed;
+
+(thus, for you)  
+uyyum – redemption  
+vagai – way  
+illai – not there;
+
+(in this)  
+aiyam – doubt  
+onRum – any  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In this world, those who became paramapadhanAthan‘s devotees, who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves, by their amazing activities, are residing permanently everywhere; oh those who are interested in worldly pleasures! oh those who are born with demoniac and evil qualities! if you are present, you will be killed and the \[bad\] times will change \[into good times\]; there is no way for your redemption; there is no doubt about this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *seyginRadhu* … – When I saw whatever is happening, it appears to be something \[unique\] to my eyes. What is that? In this samsAram (material realm) which is inimical towards enjoying bhagavAn’s qualities, there are SrIvaishNavas who make us feel that we are in nithya vibhUthi (paramapadham – spiritual realm).
+- *mAyaththinAl engum manni* – As said in nigaNdu (dictionary) “*mAyA vayunam gyAnam*” (mAyA (amazing), vayunam (desire), gyAnam (knowledge) are synonyms), with gyAnam in the form of desire, they entered everywhere out of desire.
+- *aiyam onRu illai* – There is no doubt that “the SrIvaishNavas live the vaikuNta life right here”. Also explained as, there is no doubt that “the bad times will change into good times”.
+- *arakkar* … – If those rAkshasas and asuras assume human forms and try to enter like Suka and sAraNa \[the servants of rAvaNa\] entered SrI vAnara sEnA (the divine monkey army),  there is no way for your redemption. Instead of having to search for perfect SrIvaishNavas as in thiruppallANdu 3 “*vAzhAtpattu ninRIr uLLIrEl*” (if you are engrossed in bhagavath kainkaryam and and stand firm in that *nishtai*), everyone became engrossed in kainkaryam, and thus ended up having to search if there are any rAkshasas or asuras. This is how the whole samsAram became reformed after hearing thiruvAimozhi 4.10 “onRum dhEvum” decad.
+- *thoNdIr* – As said in manu smruthi “*sEvASvavruththi:*” (serving others, is dog’s job), you who all are serving worldly aspects, will be tortured \[and consumed\] by the time \[deluge\] and time will itself also change; alternative explanation – the devotees of vaikuNtanAthan will destroy you all and also change the bad times into good times.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ काणवन्दॆन् कण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९२ - ०४</summary>
 
 काण वन्दॆऩ कण्मुगप्पे तामरैक् कण्बिऱऴ,  
@@ -14,7 +13,7 @@ title = "०४ काणवन्दॆन् कण्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 दर्शन-योग्य आगत्य मन्-नेत्रयोर् अग्रतस् तामरस-नयन-विकासम्, स्वच्छ-रक्त-स्वर्ण-विग्रह-मत्-स्वामिन् स्थित्वा अनुगृहाणेत्य् एवम् । लज्जा-शून्य-क्षुद्र-स्वभावो ऽहम् अत्राक्रन्दामि किम् आहत्य दिविषद्भिर् ज्ञातुम् अशक्य-प्रभावं स्वामिनम् ॥ ४ ॥
 </details>
@@ -35,7 +34,7 @@ Even the god of gods in the sky cannot see you:
 अप्पटवाद कॆम्पुचिन्नद स्वरूपवुळ्ळ नन्न स्वामिये, ब्रह्मादि देवतॆगळु आशॆयिन्द \(प्रार्थिसिदरू\) काणलारद हिरिमॆयुळ्ळ स्वामियन्ने \(निन्नन्नु\) काणलारद हिरिमॆयुळ्ळ स्वामियन्ने \(निन्नन्नु\) नानु काणुवन्तॆ बन्दु नन्न कण्ण मुन्दॆये \(निन्न\) तावरॆ कण्णुगळु हॊळॆयुत्तिरुवन्तॆ निन्तु कृपॆमाडॆन्दु लज्जॆयिल्लद अल्पतनदवनाद नानु इल्लि ऒदरुत्तिरुवुदरिन्द एनु प्रयोजन? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स-भक्ति-सुर-दुःशकेक्षण-[[महत्ववत्|महत्त्ववत्]]-स्वामिनं
 [[मदक्षिण|मद्-अक्षि]]-धुरि वीक्षितः कमल-लोचने जाग्रति ।
@@ -121,13 +120,13 @@ That this mean fellow may on His lotus eyes feast, how futile!
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 अहं यथा पश्येयं तथा ऽऽगच्छेत्य् अवदम् अस्पृष्ट-संसार-गन्धानां नित्य-सूरीणाम् अनुभाव्यं विग्रहं [[ब्रह्म ेन्द्रा दीनां|ब्रह्मेन्द्रादीनां]] द्रष्टुम् अशक्यम् अहं पश्येयम् इत्य् आशा-करणेन किं प्रयोजनम् अस्ति ? अत्र हेतुः मम लज्जा-शून्यता ज्ञानाभावश् च किलेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 दर्शन-योग्य आगत्य - मानसानुभव एव न स्यात्, चक्षुषा द्रष्टुं योग्य आगत्येत्य् अर्थः यद्वा, प्रथम-परिस्पन्दम् आरभ्याहं यथा दृष्ट्वा ऽनुभवेयं तथा ऽऽगत्येत्य् अर्थः । "स्वर्ण-रक्त-स्वर्ण-विग्रह-मत्-स्वामिन् ! - मन्-नेत्रयोर् अग्रतः स्थित्वा ऽनुगृहाणे" इति वदति । "अन्य-सदृश-रहित-स्वच्छ-स्वर्ण" [^7_4_1] इत्य् उक्तम् एतत् स्वच्छ-स्वर्णं [[घषित्व|घर्षित्वा]] दृष्टे, "प्रतप्त-घृष्ट-समीचीन-स्वर्णं [[त्वच्छ्रीं-|त्वच्छ्री-]]विग्रह-कान्तेः समं [[ने|न]]" (ब्रह्मवै॰ प्रकृतिखं॰ २६.७०) इतीदम् अपि मलिंन दृष्टम् । "जिह्वा-रूप-घर्षणोपले [[घषित्वा|घर्षित्वा]] मनो-रूप-मधूच्छिष्टेन संगृह्य दृष्टं" तत् त्याज्यं भवेत् । रक्त-स्वर्ण-विग्रह-मत्-स्वामिन् - "स्वर्णम् अभवः" (तिरुने॰ १०) इत्य् उक्तं स्वं प्रदर्श्य किलासु लेखितवान् । सर्वदैकरूपेण वर्तमाने तस्य विग्रहे सूरि-दर्शन-जो विकार उच्यते, अयं चानिष्पन्देन खलु पश्यति । तामरस-नयन-विकासम् - समुद्रे क्षोभवत्, अस्यावलोकने नेत्रयोर् विकासो यथा स्यात् तथा; औज्ज्वल्यं यथा स्यात् तथेति वा । अनुपम-स्वर्ण-सदृश-विग्रह-सौन्दर्यं प्रदर्श्य माम् [[मामनन्याहं|अनन्यार्हं]] [[कृतवन्|कृतवान्]] ! स्थित्वा ऽनुगृहाण - मम [[नेत्रगोचर|नेत्र-गोचरे]] स्थातव्यम् । इत्य् एवम् - तस्मिन् नेत्र-गोचरे आगच्छति, अस्य गमनात् पूर्वम् एव प्रयोजनाय वस्त्रं न प्रसारयाम इति । "देहि मे ददामि ते" इति वदन्त एवैकदा वदेयुः । लज्जा-शून्यः - केन वक्तव्यां वाचं को वा वदति ? मदीय-पूर्व-वृत्तं स्मर्तुम् अशक्तो लज्जा-शून्यो ऽहम् । क्षुद्र-स्वभावः - अल्पज्ञः । अहम् अत्राक्रन्दामि किम् - तत्-पाद-निक्षेपस्याप्य् अयोग्ये स्थले स्थित्वा क्रियमाणस्याक्रोशस्य किं प्रयोजनम् ? । आहत्येत्यादि - ये भूमिं पदा न स्पृशन्ति तैर् वा द्रष्टुं शक्यते किम् ? "तद्-उपर्य् अपि बादरायणः संभवात्" (स॰ ३.१.२) इति ब्रह्मादयो ऽप्य् उपासत इत्य् उक्तं किल । आदरः - अभिलाषा, तेनोपासनोच्यते । आहत्य दिविषद्भिर् ज्ञातुम् अशक्य-प्रभावः - माहात्म्यम्, तद्वन्तं सर्वेश्वरम् - लज्जा-शून्य-क्षुद्र-स्वभावो ऽहम् [[अत्रानन्दामि|अत्राक्रन्दामि]] किम् ? ब्रह्मादयो ऽपि नित्य-सूरीणां स्थाने यथा स्युस् तथा ऽयम् आत्मानं क्षुद्रम् अनुसन्दधाति ॥ ४ ॥
 
@@ -138,7 +137,7 @@ That this mean fellow may on His lotus eyes feast, how futile!
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — संसार सम्बन्ध से रहित नित्यसूरियों के अनुभवयोग्य तथा ब्रह्मादि देवों के लिये भी दुर्लभ श्रीविग्रह को 'मैं दर्शन करू' इस प्रकार आशा करने से क्या लाभ? फिर भी निर्लज्ज और ज्ञानशून्य होने के कारण आशा कर रहा हूं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -200,5 +199,88 @@ That this mean fellow may on His lotus eyes feast, how futile!
 \(i\) In aspiring to behold the Supreme Lord, beyond the reach of even Brahmā and other Devas seeking Him ardently, the Āḻvār feels that he is attempting the impossible. And yet, he calls Him out all the time, because of his deep yearning.
 
 \(ii\) The cloud-hued Lord is referred to here, as of the complexion of red gold. The comparison is not on all fours and what is intended to convey is that the Lord’s complexion is just as attractive as red gold of the highest refinement. It could also be that the gold complexion of the Divine Mother is reflected on His person, turning it also into gold colour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fourth pAsuram, AzhwAr says “I, who is very lowly, am calling out to see sarvESvara who is desired to be seen by brahmA et al and cannot be seen by even them; How shameless of me!”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “What is the use of me shamelessly calling out for emperumAn who cannot be seen by dhEvathAs such as brahmA et al, to appear in front of me with his attractive, beautiful form?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr calls out for emperumAn to be seen by him; he says – What is the use of desiring “I want to see the divine form which is enjoyed by nithyasUris (eternally free souls of paramapadham) who are never touched by samsAram, and which cannot be seen by brahmA, indhra et al”? The reason for this  \[desire\] is – my shamelessness and lack of knowledge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnOr – dhEvas such as brahmA et al  
+pENi – with desire as per their knowledge and love  
+kANamAttA – not having the ability to see him  
+pIdu udai – having greatness  
+appanai – lord  
+ANi sem pon – attractive like pure, best gold \[ANip pon means the best gold, which is used as benchmark to compare other gold and determine the other gold’s quality\]  
+mEni – having form  
+endhAy – my father/lord!  
+thAmarai – like a lotus (which is infinitely enjoyable)  
+kaN – eye  
+piRazha – lighting up
+
+(seeing me)  
+kANa – to be seen (by me, from the beginning)  
+vandhu – come  
+en kaN mugappE – in front of me  
+ninRaruLAy – kindly stand  
+enRu enRu – saying repeatedly  
+nANam illA – shamelessly  
+siRu thagaiyEn – having lowly nature  
+nAn – I  
+ingu – in this world which takes me away from bhagavath vishayam (bhagavAn related matters)  
+alaRRuvadhu – to lament  
+en – what is the use?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my father/lord who is having such greatness that even dhEvas such as brahmA et al with desire as per their knowledge and love, are not having the ability to see him and having a form which is attractive like pure, best gold! What is the use of me who is having lowly nature, shamelessly saying “You kindly come and stand in front of me with your lotus like eyes lighting up, to be seen by me” repeatedly and lamenting in this world which takes me away from bhagavath vishayam?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANa vandhu* – Not merely experiencing your form in the mind, but you should appear physically to be seen by my eyes – says AzhwAr; another explanation – I should see and enjoy your arrival right from when your commence your journey towards me.  AzhwAr says “*ANich chem pon mEni endhAy – en kaN mugappE – ninRaruLAy*” (my lord who has pure, best gold like form, kindly stand in front of me). As said in thiruviruththam 85 “*maRROppArai illA ANip ponnE*” (the best gold like lord, who has no one comparable to him), even the best gold of this world which is said in thiruvAimozhi 3.1.2 “*sutturaiththa nan pon un thirumEni oLi ovvAdhu*”  (Even the shine of the best molten gold is not comparable to your divine form’s shine) appears without shine when compared to him. If the best gold is rubbed on the rubbing stone of the tongue (of AzhwAr) and placed in the wax of the heart (of AzhwAr), it will fail the test.
+- *sem pon mEni endhAy* – emperumAn enslaved AzhwAr by showing his form which is said as in thirunedunthANdagam 10 “*ponnAnAy*” (You are gold). This is explaining the changes which happen in emperumAn’s form which remains EkarUpa (changeless), when he sees AzhwAr.
+- *thAmaraik kaN piRazha* – His divine eyes light up \[with loving agitation\] on seeing him, like an agitated ocean rising with topsy-turvy waves; another explanation – shining brightly. Oh emperumAn who made me exist exclusively for you by manifesting your divine form which resembles the best gold!
+- *ninRu aruLAy* – You have to stand in the vicinity of my eyes.
+- *enRu enRu* – When he arrives in front, those who are with ulterior motives as explained in “*dhEhi mE dhadhami thE*” (*quid pro quo* – you give me something and I will give you this) will say \[whatever is to be said\] once \[But AzhwAr will keep praising emperumAn, since he is not seeking for any ulterior benefits\].
+- *nANam illA* – Who is saying the words that are to be said by whom \[AzhwAr is saying the words of nithyasUris here which he feels as inapt\]? I who is not contemplating my own previous state and thus being shameless.
+- *siRu thagaiyEn* – Me who is very lowly. thagai – aLavu – knowledge/greatness. siRu thagai – means lack of knowledge/greatness.
+- *nAn ingu alaRRuvadhen* – What is the use of calling out to him from a place where he cannot place his divine feet? \[Or, What is use of calling out to him from a place where he cannot be served properly?\].
+- *pENi* … – Can he be seen by those (dhEvathAs) who do not place their feet on the earth? As said in uththara mImAmsA 1.3.25 “*thadhuparyapibAdharAyaNassambhavAth*“, even brahmA et al engage in upAsanam (worship) of lord. pENugai – desiring, which indicates upAsanam. There is greatness of not being seen by even those celestial beings who worship him; How can I, such shameless, ignorant person, lament to see him? AzhwAr considers himself very inferior that when compared to him even brahmA et al (dhEvathAs) appear to be like nithyasUris.
+</details>
 </details>
 </details>

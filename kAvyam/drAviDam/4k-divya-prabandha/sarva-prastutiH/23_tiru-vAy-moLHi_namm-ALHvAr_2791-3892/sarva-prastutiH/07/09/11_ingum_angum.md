@@ -1,7 +1,6 @@
 +++
 title = "११ इङ्गुम् अङ्गुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५१ - ११</summary>
 
 इङ्गुम् अङ्गुम् तिरुमालन्रियिन्मैकण्डु  
@@ -14,7 +13,7 @@ title = "११ इङ्गुम् अङ्गुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अत्र तत्र च लक्ष्मी-वल्लभं विना ऽसद्भावं दृष्ट्वा, तादृश-स्वभावेनोदार-कुरुकापुरी-शठकोपेन । एवम् उक्तः एकस्मिन् सहस्र एतद्-दशकम्, यथा-कथंचिद् उक्तम् अप्य् आनन्दम् उत्पादयेत् ॥ ११ ॥
 </details>
@@ -35,7 +34,7 @@ they will obtain the joy of reaching the god.
 ई हिन्दिन हत्तुपद्यगळ फलश्रुति ईपद्य. लक्ष्मीपतियाद श्रीमन्नारायणनु मात्रवे इल्लू, ई संसारदल्लू, आ वैकुण्ठदल्लू रक्षकनु, अवनहॊरतु बेरारू नम्मन्नु रक्षिसलाररु ऎन्दु आऴ्वाररु नमगॆ उपदेशिसुत्तारॆ मत्तॆहेळुत्तारॆ. “उदारनाद कुरुकापुरिय शटगोप नु ई प्रकारवागि रचिसिद अथवा भगवन्तने तन्निन्द रचिसिद माडिसिद साविर पद्यगळल्लि ई हत्तु पद्यगळन्नु याव रीतियल्लि हाडिदरू, अम अत्यन्त सन्तोषवन्नुण्टु माडुत्तवॆ. “नीवू अद न्नु हाडि आनन्दवन्नु पडॆयिरि.” ऎन्दु आऴ्वाररु फलश्रुतियन्नु अन्दरॆ ई कवितॆगळन्नु हाडिद मेलॆ सिगुव फलवेनॆन्दु हेळुत्तारॆ. यामदरल्लू नमगॆ किञ्चित्तू अहङ्कार सल्ल. ऎल्लवन्नू माडिसुववनु अवने, नावू अवनवरे ऎम्ब शरणागतिय तत्ववन्नु सारुमदे ई हत्तु पद्यगळ सार. \-०००-
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[विनऽत्र|विनात्र]] च परत्र चाप्य् अशरणास्तितां श्री-पतिं
 विलोक्य शठ-वैरिणा सु-कुरुकासता तादृशम् ।
@@ -93,13 +92,13 @@ Other than ‘Tirumāl’, will breed joy, in whatever manner sung.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकं येन केनापि प्रकारेणोच्यमानम् आनन्दम् उत्पादयेत् -
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 अत्र तत्र च लक्ष्मीवल्लभं विनाऽसद्भावं दृष्ट्वा - साधनानुष्ठान-समये प्राप्य - वस्तुनः प्राप्ति-समये चाविशेषेण, इह लोक-परलोकयोर् उभयत्र श्रियः पत्युर् व्यतिरिक्तो ऽस्यात्म-वस्तुनः शरणं को ऽपि नास्तीत्य् अर्थम् अनुसन्धाय । 'प्राक्-कालम् आरभ्य तव श्री-कृपां पंक-जांगनायाः श्री-कृपां चावलम्ब्य तव मन्दिरं सम्मार्ज्य' (स॰ ६.२.१) इत्य् उक्त-प्रकारेण, कैङ्कर्य-करण-समये ऽप्य् एतत्-पुरस्कारेण कर्तव्यं किल । आश्रयण-वेलायाम् अप्य् एतत्-पुरस्कारेण कर्तव्यं किल । 'हते तस्मिन् न कुर्युर् इति' (रा॰ यु॰ ११६.४१) = [[रावणेोक्तत्वात्तदा|रावणोक्तत्वात् तदा]] स्थित्वाऽबाधन्त चेत्, इदानीम् अस्मान् बाधेरन् किम् ? इति तास्व् अपि गुणम् आरोप्याभिधातुम् उपयुक्तेन स्वभावेन युक्ता सा । तादृशेत्य् आदि - अस्माकम् अपि, [[सदाचार्यः|सद्-आचार्यः]] समीप [[उपविश्यं|उपविश्य]], 'श्रियः पतिं विनाऽस्यात्म-वस्तुनः शरणं को ऽपि नास्तीत्य् उपदिशति चेत्, तत्-काले 'तथैवेति' स्थितिर् अस्ति किल; अस्यैवं न भवति, तद्-अनुसन्धानानुरूप-परिपाकवान् भवति । तर्हि, मनो-वाक्-कायास् त्रयो ऽप्य् एक-प्रकाराः किम् ? इति चेत्, एवम् इत्य् आदि - एतद्-भाव-वृत्त्योक्तास् सहस्रं गाथाश् च । त्वया मनो-वाक्-कायैस् त्रिभिर् अपि 'श्रियः पतिर् एवास्यात्म-वस्तुनः शरणम्' इत्य् अध्यवस्योक्ता एता गाथा अभ्यस्यताम् अपि मनो-वाक्-कायानां त्रयाणाम् अपि बाह्यादि-विषयान् निवृत्तिर् आवश्यकी किम् - त्वं चित्तेन वाचा कर्मणा च देवनायकम् एव माता पितेत्य् आश्रितवान् असि एतेषां पुनर् एतत्-सर्वम् अपेक्षितं किम् ? इति चेत्, तादृशापेक्षितानि सर्वाण्य् अस्माकम् एव, एतद् अभ्यस्यतां तानि नापेक्षितानीत्य् आह । यथाकथंचिद् उक्तम् अप्य् आनन्दम् उत्पादयेत् — येन केन प्रकारेणोक्ताव् अप्य् आनन्द उत्पद्येत । मदीयं प्रबन्धम् अभ्यस्यन् इति किलेश्वर एतान् कटाक्षयति; नो चेद् एते स्व इव मनो-वाक्-काय-नियति-विशिष्टा अनुभवम् प्राप्नुयुश् चेत्
 
@@ -107,7 +106,7 @@ Other than ‘Tirumāl’, will breed joy, in whatever manner sung.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गतिः
 पृष्टः फलं स्ववसतेरिह दुश्शकायास्स्वेन प्रबन्धरचनां फलमाह शौरिः । अन्येषु सत्स्वपि तथा स्वमपेक्षमाणमप्रत्युपक्रियममुं नवमे जगौ सः ॥ ६६ ॥
@@ -120,7 +119,7 @@ Other than ‘Tirumāl’, will breed joy, in whatever manner sung.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, यह दशक किसी प्रकार से भी पाठ करने पर आनन्द को उत्पन्न करता है; यह विषय, प्रतिपादित किया जा रहा है ।
 
@@ -187,5 +186,86 @@ Other than ‘Tirumāl’, will breed joy, in whatever manner sung.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This decad, whether sung with devotion or otherwise, will breed joy. The Āḻvār, who heads the clan of ‘Prapannas’ looks upon the Supreme Lord, the Spouse of Mahālakṣmī, as the Sole Refuge, both here, in the state of supplication and in Heaven, after attaining the final state of bissful union with the Lord. These songs, whether sung mechanically or with the ardour of the triple faculties of thought, words and deed, will generate joy on a par with the perrenial bliss of communion with the Lord. Certainly it goes without saying that it will be ideal if one sang these songs with due fervour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Whichever way this decad is recited, it will bring about pleasure”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ingum – during the time of surrender, while in this leelA vibhUthi (material realm)  
+angum – during the time of kainkaryam (service), while in the nithya vibhUthi (spiritual realm)  
+thirumAl – one who has Sriya:pathithva (being the lord of SrI mahAlakshmi) which is part of both pUrva vAkya (first sentence) and uththara vAkya (second sentence) \[of dhvaya mahA manthram\]  
+anRi – other than  
+inmai – not present  
+kaNdu – thinking about  
+anganE – having such state  
+vaN – magnanimous  
+kurugUrch chatakOpan – AzhwAr  
+sol – accepting service by speech  
+inganE – in this manner  
+sonna – mercifully spoke  
+Or Ayiraththu – among the thousand pAsurams  
+ippaththum – this decad  
+enganE – leaving out the meaning in the form of his gratitude  
+sollilum – even if \[one\] just recited the words
+
+(by the glories of AzhwAr and the greatness of this decad)  
+inbam – endless bliss caused by experiencing bhagavAn  
+payakkum – will grant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The magnanimous AzhwAr thinks about none other than the one who has Sriya:pathithva (being the lord of SrI mahAlakshmi) which is part of both pUrva vAkya (first sentence) and uththara vAkya (second sentence) \[of dhvaya mahA manthram\] being present during the time of surrender, while in this leelA vibhUthi and during the time of kainkaryam (service), while in the nithya vibhUthi; and in that state, he mercifully spoke about emperumAn accepting his service by speech, in this decad among the thousand pAsurams; even if one recites the mere words of such decad, leaving out the meaning in the form of his gratitude, the decad will grant endless bliss caused by experiencing bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ingum angum thirumAl inRi inmai kaNdu* – Meditating upon the principle that for the AthmA, both while pursuing the means and attaining the apt goal, in this realm and the other realm, there is no refuge other than Sriya:pathi; while engaging in service, one should approach bhagavAn through pirAtti as said in thiruvAimozhi 9.2.1 “*paNdai nALAlE pangayaththAL thiruvaruLum nin thiruvaruLum koNdu nin kOyil sIyththu*” (with the ancient, divine mercy of SrI mahAlakshmi who is seated on a lotus flower and your divine mercy, cleaning your temple); even while surrendering to emperumAn, one should approach him through her. She is the one with great compassion to place some goodness even on the rAkshasis (demoniac maids of rAvaNa) saying “Just because they troubled me as per rAvaNa’s orders, would they do it now?” as seen in SrI rAmAyaNam yudhdha kANdam 116.41 “*hathE thasmin na kuryu:*“.
+- *anganE …* – We too, when we are with a sadhAchAryan (true AchArya) who instructs that there is no refuge for us other than Sriya:pathi, will hear and agree at that time \[other times, we may deviate\]; unlike that, AzhwAr has apt actions always matching that thought.
+
+When asked “But, are the mind, speech and body in harmony?” AzhwAr says,
+
+- *inganE …* – All the thousand pAsurams were spoken with the same mood.
+
+When asked “These pAsurams were mercifully spoken by you with mind, speech and body in harmony; for those who recite these pAsurams, is it necessary that their mind, speech and body be withdrawn from worldly pleasures? You were in the state of being fully focussed as said in thiruvAimozhi 6.5.11 ‘*sindhaiyAlum sollAlum seygaiyinAlum dhEvapirAnaiyE* *thandhai thAy enRadaindha’* (Determining dhEvapirAn only as father and mother, and having attained him with the three faculties); is the same expected from others who recite these pAsurams?” AzhwAr says “that restriction is only for me; those who learn this are not required to be so”.
+
+- *enganE sollilum inbam payakkumE* – It will cause bliss whichever way it is recited. Isvaran mercifully glances at those who learned my pAsurams just because they learned them; otherwise, if one can engage with his mind, speech and body, that is ideal; this is explained to emphasise that even when recited without such attitude, there is no difference in the result.
+- *inbam payakkumE* – As said in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic), the bliss acquired by eternal bhagavath anubhavam will be granted.
+</details>
 </details>
 </details>

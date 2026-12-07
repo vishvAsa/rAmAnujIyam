@@ -1,7 +1,6 @@
 +++
 title = "०७ मॆल्लिलैच्चॆल्ववण्कॊडिप्पुल्ग वीङ्गिळन्ताळ्कमुगिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५७ - ०७</summary>
 
 मॆल्लिलैच्चॆल्ववण्कॊडिप्पुल्ग वीङ्गिळन्ताळ्कमुगिन्  
@@ -14,7 +13,7 @@ title = "०७ मॆल्लिलैच्चॆल्ववण्कॊड�
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 मृदु-पत्र-श्रीमद्-उदार-लतालिङ्गितेन स्थूल-कोमल-मूल-क्रमुकेण, विपुल-दल-काण्ड-कदली-प्रसूत-फल-व्यापक-परिमल-सुरभितः । संसृष्ट-दल-नारिकेलानां मध्ये वायुर् वाति यत्र शीतल-तिरुप्पुलियूरि, निबिड-सुन्दर-सम्पत्-कृष्णस्य चरणाव् आश्रितेयं मुग्धनायकी ॥ ७ ॥
 </details>
@@ -34,7 +33,7 @@ as it blows through the banana and coconut trees.”
 ई पद्यदल्लि तिरुप्पुलियूरिन सौन्दर्यवन्नु आऴ्वाररु वर्णिसुत्तारॆ. मृदुवाद चिगुरु गळिन्द कूडि, हुलुसागि बॆळॆदिरुव वीळ्यदॆलॆय बळ्ळिगळिन्द बळसल्पट्ट अडिकॆमरगळ पक्कदल्लि ऎलॆ गळिन्दलू हूविन मोतॆगळिन्दलू कूडि- अनेक हण्णुगळिन्द कूडिद दॊड्डगॊनॆगळुळ्ळ हण्णुगळ बाळॆगिडगळ सुवासनॆयिन्द कूडिद तॆङ्गिनमरगळ मध्यदल्लि बीसुवगाळियु सञ्चरिसुत्तिरुव तिरु प्पुलियूरिनल्लि नॆलॆसिरुव सुन्दरनू, उदारवू आद श्रीकृष्णन दिव्यपादगळन्नु नन्नमगळु ई कन्यॆयु हॊन्दि अवनॊडनिरुव आनन्दवन्नु अनुभविसिद्दाळॆ. ऎन्नुत्तारॆ आऴ्वाररु. अडिकॆमरक्कॆ सुत्तिकॊण्ड वीळ्यदॆलॆ बळ्ळियू अवरिगॆ स्वामियन्नु बळसिद पराङ्कुशनायकियन्तॆ कण्डिदॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्लिष्टोदार-सु-वर्ण-दिव्य-फणि-वल्ल्य्-आपीन-सु-स्कन्धवत्-
 पूगानल्प-दल-प्रसून-फलवद्-रम्भाश्रयामोदितैः ।
@@ -85,13 +84,13 @@ And lovely betel creepers nestle the mature, sturdy arecanut trees.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 केवलोदार इति नालम्, प्रणयित्व-गुणेनापि भवितव्यम्, तत्र ग्रामे स्थावराण्यप्य् परस्परम् आश्रया यथा भवेयुस् तथा किल तस्य प्रणयित्वगुणो भवतीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 मृदुपत्रेत्यादि — मृदु-स्वभाव-दलवती, [[श्रद्धावती १ च योदारलता|श्रद्धावती[^9_7_1] च योदारलता]] स्व-भर्तुः क्रमुकस्य स्व-शरीरं पूर्ण-ग्रासं ददानेव । [[स्थूलकोमलममूलक्रमुकेण|स्थूल-कोमल-मूल-क्रमुकेण]] — लतया [[पुतः पुनरालिंगने|पुनः पुनर् आलिङ्गने]] क्रियमाणे वर्धमानानि, प्रतिकालं मृदु-भूतानि मूलानि यस्य तथाविधेन क्रमुकेण । "यस्य सा जनकात्मजा — अप्रमेयं हि तत्तेजः" (रा॰ आ॰ ३७.१८) इति न्यायेन । "ददौ बाहु-लतां स्कन्धे गोपी मधु-निघातिनः" (वि॰ पु॰ ५.१३.५४) । क्रमुकेण [[विपुलदलकाण्डकदली|विपुल-दल-काण्ड-कदली]] — ताम्बूल-लतां क्रमुकं [[चातपो|चातपो]] यथा [[स्पृशेत्तथा|न स्पृशेत् तथा]] छायां कुर्वाणा तिष्ठेत् कदली । [[प्रसूतफलव्यापक|प्रसूत-फल-व्यापक]] — फल-गुच्छानि निबिडानि स्युः । परिमल-सुरभित-वातः [[पर्यवसानमजानन्|पर्यवसानम् अजानन्]] प्रविश्य, परिमल-लोभेन तत इतः [[भ्रभित्वा|भ्रमित्वा]], परिमलम् आरोप्य [[कदलीनै बिडयेन|कदली-नैबिड्येन]] सम्बाधां प्राप्य, [[अल्पावकाशवति|अल्पावकाशवति]] नारिकेल-वने निर्गत्य सञ्चरेत् । संसृष्ट-दल — मिथः संसृष्ट-दलवतां [[नारिकेलानामित्यर्थः;|नारिकेलानाम इत्य् अर्थः;]] अथवा, [[कदली- दलालिंगितदलानां|कदली-दलालिङ्गित-दलानां]] [[नारिकेलानामित्यर्थः;|नारिकेलानाम इत्य् अर्थः;]] [[उद्याननैबिडयेन|उद्यान-नैबिड्येन]] [[सूक्ष्मीभूतपत्राणामिति|सूक्ष्मीभूत-पत्राणाम् इति]] वा । [[निबिड सुन्दरसम्पत्कृष्णस्य|निबिड-सुन्दर-सम्पत्-कृष्णस्य]] — [[निरवधिक सुन्दर सम्पद्वतः|निरवधिक-सुन्दर-सम्पद्वतः]] कृष्णस्य । [[चरणावाश्रिता|चरणाव् आश्रिता]] — [[प्रणयि- त्वगुणपराजिता|प्रणयित्व-गुण-पराजिता]] [[श्रीचरणावाश्रितवती|श्री-चरणाव् आश्रितवती]] । इयं [[मुग्धनायकी|मुग्ध-नायकी]] — पूर्वं मम भव्यतया [[स्थितेयं|स्थितेयम्]] भो ! [[निवर्तयितुमशक्या|निवर्तयितुम् अशक्या]] जाता ॥ ७ ॥
 
@@ -100,7 +99,7 @@ And lovely betel creepers nestle the mature, sturdy arecanut trees.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — केवल उदार हैं - इतने से पर्याप्य नहीं है, उनमें प्रणयित्व गुण भी होना चाहिए; इस पर सखी कहती है- उस ग्राम में वृक्ष और लता भी परस्पर में एक दूसरे के आश्रय बन जायें- प्रेम करने लगें, ऐसा उस नायक का प्रणयित्वगुण है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -167,5 +166,99 @@ And lovely betel creepers nestle the mature, sturdy arecanut trees.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Even the inanimate things of Tiruppuliyūr live in close amity, moving hand in gloves; in such a glorious setting, the Nāyakī would appear to have mingled with the presiding Deity of the place and got on very well with Him,” says the mate unto the elders.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki‘s friend says “Even the plants of thiruppuliyUr are affectionate towards each other and sustain themselves by union, due to his love and she became drowned in it”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mel – tender  
+ilai – rich leaves  
+selvam – having wealth of beauty  
+vaN – having generosity (by supporting those which needs support)  
+kodi – betel creeper  
+pulga – as it embraces  
+vIngu – being well-grown (due to the union)  
+iLam – very soft  
+thAL – having the bottom portion  
+kamugin – being close to the areca tree
+
+(like those who serve this couple of betel creeper and areca tree)  
+mal – dense  
+ilai – leaf  
+madal – having flower petal (which appears to be a tool for service)  
+vAzhai – plantain trees  
+In – charming, infinitely enjoyable  
+kani – ripened fruits  
+sUzhndhu – due to being in contact with  
+maNam kamazhndhu – greatly fragrant
+
+(being closely located in this manner)  
+pul – dense  
+ilai – having leaf  
+thengin – (tall) coconut trees  
+Udu – in between  
+kAl – southerly wind (which travels as per its desire)  
+ulavum – to roam around  
+thaN – invigorating  
+thiruppuliyUr – in thiruppuliyUr  
+mallalam selvam – having great wealth of love  
+kaNNan – krishNa  
+thAL – divine feet  
+im madavaral – this young-hearted parAnguSa nAyaki  
+adaindhAL – reached and enjoyed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In invigorating thiruppuliyUr, as the betel creeper which has rich, tender leaves and wealth of beauty and generosity, embraces the well-grown areca tree which has very soft bottom portion, \[which appears to be served by\] the plantain tree which is having dense leaves and flower petal, with charming, infinitely enjoyable, ripened fruits, being in contact with the greatly fragrant coconut trees with dense leaves, and southerly wind roams around between these trees; this young-hearted parAnguSa nAyaki reached and enjoyed the divine feet of krishNa who is having great wealth of love, in such thiruppuliyUr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mellilai …* – There is generous creeper which is having tender leaves; it appears that this creeper will fully present itself to its bharthA (husband), the areca tree.
+- *vIngu iLam thAL kamugin* – As the creeper embraces the tree, it keeps growing and having its bottom portion loosening. As said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka). As said in SrIvishNu purANam 5.13.54 “*dhadhau bAhulathAm skandhE gOpI madhu nighAthina:*” (A cowherd girl placed her creeper like hand on the shoulders of krishNa who is the killer of madhu, the demon).
+- *kamugin mallilai madal vAzhai* – Adjacent to the areca tree, there exists a plantain tree which has huge leaves and flower petals. The plantain tree will provide shade for the betel creeper and areca tree, protecting them from sun.
+- *In kani sUzhndhu* –  Many bunches of banana fruit will be present around the tree.
+- *maNam kamazhndhu* – The wind, without realising the result, with the desire to grasp the fragrance, entered inside, picked up the fragrance, got stuck in the dense presence of plantain trees, subsequently entered in the garden of coconut trees where there is some gap between trees, and roamed around.
+- *pul ilai* – \[three explanations\] 1) leaves which are close to each other; coconut trees which have leaves which are embraced by one another; 2) the coconut trees which have their leaves touching the plantain trees; 3) the leaves which became straightened out due to the dense nature of the garden.
+- *mallalam selvak kaNNan* – krishNa who has wealth of infinite beauty.
+- *thAL adaindhAL* – She reached his divine feet being captivated by his loving quality.
+- *im madavaral* – She who was obedient towards me previously, is now saying she cannot be rescued by anyone.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ नोववाय् च्चि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७९ - ०४</summary>
 
 नोव आय्च्चि युरलो टार्क्क  
@@ -18,7 +17,7 @@ title = "०४ नोववाय् च्चि"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[पीडायं|पीडायां]] गोप्याम् उलूखलेन सह बध्नन्त्यां भीतत्वं च वञ्चक-स्त्रियम्, नाशयितुं दुग्ध-पानं च आगच्छच् छकट-भङ्गाय ताडनं च। [[देवा- लङ्कारस्योपकारकस्य|देवालङ्कारस्योपकारकस्य]] तस्य कर्म स्मृत्वा मनसि द्रुतः, अनुभवितुं काल-[[कालयु - तोऽस्मि|युतो ऽस्मि]] मम किम् इतः परम् अपेक्षितम् ॥ ४ ॥
 </details>
@@ -38,7 +37,7 @@ What more could I want?
 तायियशोदॆयु सङ्कटदिन्द ऒरळिगॆ कट्टिहाकि बळिक करुणॆ तोरिद्दन्नू, वञ्चकळाद हॆण्णुसायुवन्तॆ अवळ ऎदॆ हालन्नु कुडिदद्दन्नू, मुन्नुग्गि बन्द शकटनन्नु सायुवन्तॆ कालु झाडिसि ऒदॆदद्दन्नू, दिव्यसुन्दरनाद प्रभुविनलीलाचेष्टितगळन्नु नॆनॆयुत्तलू, मनस्सु करगि, शाश्वतवागि हॊन्दिकॊण्डिरुवन्तॆ, कालगळन्नु ऒट्टुगूडिसिकॊण्डिद्देनॆ. ननगॆ इन्नेनु बेडतक्कद्दु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भीतिं चोलूखलेन व्यथयितृ-जननी-बन्धने वञ्चक-स्त्री-
 हत्यै स्तन्यस्य पानं चल-शकट-हतौ पादयोस् ताडनं च ।
@@ -115,13 +114,13 @@ Nañcīyar used to observe, with great feeling, while chanting this song: “Loo
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४ (यान्त्रिक-पाठः)</summary>
 
 आश्रितानां भव्य-तया स्थितौ प्रतिकूलान् नाशितवतः कृष्णस्यानुभवं प्राप्तस्य ममावाप्तव्यम् अस्ति किम् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 पीडायै [[गोप्यामुलखलेन|गोप्याम् उलूखलेन]] सह बध्नन्त्यां भीतत्वं च - यतिर् इमां गाथां शब्दतो वक्तुम् उद्युङ्क्ते चेत् "[[पीडायें|पीडायै]]" इति वचन-सौन्दर्यं भोः ! । पीडाया इति वदति भोः ! सूरिः - स्व-विग्रहे रज्जु-स्पर्शेन पीडा जातेव । [[गोप्यामुलूखलेन|गोप्याम् उलूखलेन]] सह [[बधनन्त्यां|बध्नन्त्यां]] भीतत्वं च - कस्मिश्चिद् द्वेषे वर्तमाने न बध्नाति किल, स्नेह-कार्येण कोपेन स्नेहावस्थिति-पर्यन्तं तिष्ठेत् किल कोपो ऽपि । मात्रा गृहीताया अल्प-यष्टेर् भयेन धावति किल, "आहूय बध्नन्त्यां बद्धो रुद्ध-कण्ठो ऽरोदीत्" (पेरियति॰ मो॰ ६७४) स्पष्टं रोदितुम् अशक्तिः किलेमं प्रयासयति । [[गोप्यामु- लूखलेन|गोप्याम् उलूखलेन]] सह [[बर जन्त्याम्|बध्नन्त्याम्]] - "आलान-बद्ध-नील-गजवत् स्थित्वा विशाल-नयनयोर् जल-स्रावि-स्वभावम्" (पेरिय॰ ति॰ मो॰ २.१०.६) = एके मत्त-गज आलाने बद्ध इव भवत्य् अयम् बन्धनं प्राप्य स्थितः । एकया ऽबलया बद्धं बन्धनं श्लथयित्वा गन्तुम् अशक्तः, रोदन-स्वभावस् तिष्ठति । "यदि शक्नोषी ३" [[त्यवदत्किल|इत्य् अवदत् किल]] । 
 
@@ -131,7 +130,7 @@ Nañcīyar used to observe, with great feeling, while chanting this song: “Loo
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — आश्रित जनों के आज्ञाकारी बनकर रहते समय, विरोधियों का विनाश करने वाले श्रीकृष्ण प्रभु का अनुभव प्राप्त मुझे, कोई दुर्लभ वस्तु बाकी है क्या ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -193,5 +192,96 @@ Nañcīyar used to observe, with great feeling, while chanting this song: “Loo
 पूर्णतन्न पलम्म प्रोयल्स्राय् क्युलम् 
 पुक्कदु, कान्सि वळर'न्नु कनैत्तुवम्शॆय्द 
 दुम्, ईण्णु नानलगॆ हिप्पॆगॆ ननक्कॆन इकलुळदे
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “For me who got to enjoy krishNa who is obedient to mother yaSOdhA and who killed the enemies during such time, there remains nothing to be attained”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I got to enjoy the childhood activities of krishNa who has a divine form; is there anything more for me to desire for?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nOva – to hurt  
+Aychchi – the cowherd woman \[mother yaSOdhA\]  
+uralOdu – with the mortar  
+Arkka – binding him tightly  
+irangiRRum – being immersed in that experience  
+vanjam – came with mischief (assuming the motherly form)  
+peNNai – pUthanA, the demoniac woman  
+sAva – to kill  
+pAl – breast milk  
+uNdadhum – consumed  
+Ur – moving towards him, being possessed by a demon  
+sagadam – wheel  
+iRa – to break  
+SAdiyadhum – kicked with his divine feet  
+dhEvak kOlam – with divine form  
+pirAn than – krishNa‘s  
+seygai – activities  
+ninaindhu – thinking about  
+manam – heart  
+kuzhaindhu – melted  
+mEva – to fit well  
+kAlangaL – times  
+kUdinEn – attained;  
+enakku – for me  
+en – what else is  
+ini – now  
+vENduvadhu – needed?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa was bound tightly to the mortar by mother yaSOdhA, the cowherd woman, with the intent to hurt him, and he immersed himself in that experience; he killed pUthanA, the demoniac woman who came with mischief, by consuming her breast milk;  he broke the wheel which moved towards him, being possessed by a demon, by kicking it with his divine feet; thinking about the divine activities of krishNa, my heart melted and had the time to fit well in them; now, what else is needed for me? Implied that the eternal enjoyment itself is the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nOva Aychchi uralOdu Arkka irangiRRu* – When nanjIyar explains this pAsuram, the way he says “*nOva*” is very beautiful. AzhwAr is saying “*nOva*” as if he the rope was tied to his own divine form and bothered him.
+- *Aychchi uralOdu Arkka irangiRRum* – She is not binding him with hatred, but is angry on him out of love; so, as long as there is love, anger would also remain. As said in periya thirumozhi 8.3.5 “*thAyeduththa siRu kOlukku uLaindhOdi*” (running out of fear for the small stick held by his mother) and in periya thirumozhi 6.7.4 “*viLiyAvArkka vimmiyazhudhAn*” (due to being angrily bound by his mother, he sobbed) – AzhwAr is grieving since krishNa could not even cry out loud \[out of fear\].
+- *Aychchi uralOdu Arkka* – periya thirumozhi 2.10.6 “*thaRiyArndha karungaLiRE pOla ninRu thadangaNgaL pani malgum thanmaiyAnai*” (emperumAn who appears like a black elephant and having expansive, teary eyes) – it appears as if an elephant is tied to the mortar! He is of the nature where he stood crying there even when bound by a helpless woman, instead of freeing himself. She said as in SrIvishNu purANam 5.6.15 “*yadhiSaknOshi*” (free yourself up, if you can).
+- *uralOdu Arkka irangiRRum* – He became immersed on seeing her binding him to the mortar; if dhuryOdhana \[or some unfavourable person\] binds him, he will think about freeing himself up.
+- *irangiRRum* – AzhwAr thinks about emperumAn‘s grief. irakkam – his attachment \[towards his mother\].
+- *vanjap peNNaich chAvap pAl uNdadhum* – Oh my god! what will I \[AzhwAr\] do, if he remains like that towards the fake mother too?
+- *sAvap pAl uNdadhum* – Unlike rAmAvathAram, where he just caused disability to sUrpaNAkA which caused further harm, here krishNa killed her completely.
+- *pAl uNdadhum* – Just as he would consume mother yaSOdhA’s milk to sustain himself, here too, he consumed pUthanA’s milk to sustain himself \[by killing her\]. He is said in periya thirumozhi 1.3.1 “*peru mulaiyUdu uyirai vaRRa vAngi uNda vAyan*” (emperumAn who has the mouth which sucked her life through her huge bosom). He consumed her milk as a child would do; but due to his nature, she, who was unfavourable towards him, died.
+- *Ur sagadam iRach chAdiyadhum* – Instead of being triggered by someone else, \[the demon in the form of\] the wheel, came itself towards him and tried to kill him. If he \[the demon\] is coming in a human form, he may be stopped. From this \[Ur – moving on its own\] we can understand that the demon is trying to fiercely attack krishNa on his own without the help of anyone else.
+- *iRach chAdiyadhum* – It is said in thiruvAimozhi 6.9.4 “*thaLarndhum muRindhum sagadavasurar udal vERAp piLandhu*” (the body of demon in the wheel, became tired and broke into pieces).
+- *chAdiyadhum* – Though krishNa effortlessly lifted his divine feet, since its a child’s act, AzhwAr is praising it greatly. It is said in thiruvAimozhi 5.10.3 “*pErndhOr sAdiRach cheyya pAdham onRAl seydha nin siRuch chEvagamum*” ( your childish valorous act of mercifully kicking the wheel possessed by the demon, by your reddish divine foot, to be thrown up and be finished).
+- *dhEvak kOlap pirAn than* – He did not do all of these as a worldly person. Since he performed these acts during infant stage, his form appears to be divine for him.
+- *than seygai ninaindhu manam kuzhaindhu mEvak kAlangaL kUdinEn* – Enjoying his activities, having a melted heart, I got to spend my time without any other expectation. Having melted heart, with the heart focussing well on his activities, I got to spend my times.
+- *enakku en ini vENduvadhE* – Now, there is nothing to be attained for me.
+</details>
 </details>
 </details>

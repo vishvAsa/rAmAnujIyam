@@ -1,7 +1,6 @@
 +++
 title = "०४ यानुन्तानायॊळिन्दानै यादुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४३ - ०४</summary>
 
 यानुन्तानायॊळिन्दानै यादुं यवर्क्कुम्मुन्नोनै  
@@ -14,7 +13,7 @@ title = "०४ यानुन्तानायॊळिन्दानै य
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अहम् अपि स्वयम् एव भूत्वा निर्वृत यावद् यावतां चादिं स्वयं शिवो ब्रह्मा च भूत्वा विस्तृतमद्वितीय-कारणं ।  
 मधु-क्षीरेक्ष्व्-अमृतानि भूत्वा मधुरीभूतो मम शरीरे प्राणे ज्ञाने च स्थितम् एकं ज्ञातवान् ॥ ४ ॥
@@ -35,7 +34,7 @@ I know him who is in my body, my life and my awareness.
 “नानु” ऎम्ब विशेषणदिन्द कॊण्डाडल्पडुववनू ताने ऎन्दू ननगॆ तोरिसिकॊण्डद्दु मात्रवल्ल. समस्त जिवात्मरिगू कारणनादवनु आ स्वामिये ऎन्दु अरितॆनु ऎन्दु आऴ्वाररु हेळुत्तारॆ. चिगुरेइल्लद ऒन्दु मरम ऎलॆगळन्नु तुम्बिकॊण्डद्दु आगुवन्तॆ, प्रळयकालदल्लि यारू इल्लदे ऒब्बने इद्दवनु ताने ब्रह्मनू, शिवनू आगि, हलम चेतनरू, हलम वस्तुगळू आगि, हीगॆ जगत्तिगॆ अद्वितीयनाद कारणीभूतनागिरुव स्वामियु मधुवू, हालू, कल्लुसक्करॆ, अ मृतवू सेरिदन्तॆ भोग्यवागि, नन्न शरीरदल्लू, नन्न प्राणदल्लू, नन्नज्ञान ऎम्ब गुणदल्लू इरुव आत्मस्वरूपम तनगॆ हितवागिरुमदॆन्दु ननगॆतोरिसिद. हीगॆ, अवनन्नु नानु अरितु कॊण्डॆ” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भूत्वाहं-शब्द-वाच्यः स्थितम् अपि करणं चेतनाचेतनानां
 विष्ण्व्-आख्यो ब्रह्म-रुद्राकृतिर् अपि वितती-भूतम् एकं च हेतुम् ।
@@ -89,7 +88,7 @@ Alongside Civaṉ and Piramaṉ, whose functions He ordained.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४ (यान्त्रिक-पाठः)</summary>
 
 [[भूतप्रकारिपर्यन्तमभिदधातीति|भूत-प्रकारि-पर्यन्तम् अभिदधातीति]] । स्वनिष्ठं न [[भवत्यतो|भवत्य् अतः]] [[भगवत्पर्यन्तं|भगवत्-पर्यन्तं]] किल तिष्ठति । आत्मनो भोग्यता ऽभिधीयते चेत्, कारणत्वं किमर्थम् अभिधीयते ? [[विमुखांश्चेतनान|विमुखांश् चेतनान्]] [[कर्मा- नुगुणं|कर्मानुगुणं]] सृष्ट्वा जहौ; ऐश्वर्य-कामानाम ब्रह्मादीनां तद्-अभिमतम् [[तदभिमतमैश्वर्य|ऐश्वर्यं]] दत्त्वा जहौ; मम, [[अचिदंश- स्त्याज्य|अचिदंशस् त्याज्य]] इत्य् अर्थम्, [[ऐश्वर्यमपुरुषार्थ|ऐश्वर्यम् अपुरुषार्थ]] इत्य् अर्थम्, आत्म-वस्तु [[स्वस्थानन्यार्हशेषं|स्वस्यान्यार्ह-शेषं]] [[सन्निरतिशय- भोग्यमित्यर्थं|सन्न् निरतिशय-भोग्यम् इत्य् अर्थं]] च [[प्रादर्शयदिति|प्रादर्शयद् इति]] वक्तुम् आह । "तिष्ठन्त आसीनाः" (स॰ १.१.६) इत्य् अत्रेव अस्य सामानाधिकरण्यस्य विशेषणांश-भोग्यतायां तात्पर्यम् । वैयधिकरण्यस्य अपि[^8_4_2], लौकिकैर् उच्यमानः शुद्ध-भेदो नार्थः; सामानाधिकरण्यस्यापि[^8_4_3] स्वरूपैक्यं नार्थः । यावद्-यावताम् आदिम् इत्यारभ्य, मम शरीरे प्राणे ज्ञाने च स्थितम् एकम् — अहम् अपि स्वयम् एव भूत्वा निर्वृत्तम् — ज्ञातवान् इत्य् अन्वयः ॥ ४ ॥
 
@@ -153,5 +152,83 @@ Alongside Civaṉ and Piramaṉ, whose functions He ordained.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord has now made the Āḻvār aware of the fact that his soul is indeed extremely delectable to Him. No doubt, all things and beings, with different forms and names, were ushered in by Him alone, and yet, in the process, He pursued different modes of operation. The ungodly and those not bent towards Him were created solely in the light of their past actions; Brahmā, Rudra and other Devas, hankering after wealth and power, were assigned positions where they could wield such power and command wealth; in the case of the Āḻvār, however, He demonstrated unto him the fact of his soul being exclusively His, highly enjoyed by Him, thereby making him realise that he is not apart from Him, being but His body, an attribute to Him, as whiteness is to a white wall or white cloth. Prior to the dawn of this knowledge, the individual relished the soul as his own and now he relishes the soul as the Lord’s, even as the Lord lavishes his affections on it as His attribute.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “emperumAn mercifully showed that this AthmA is very enjoyable for him”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I have understood the inseparable relationship of emperumAn with AthmA which is enjoyable in all manners to emperumAn who is the cause of all, as said in ‘*aham annam*‘ (I am the food)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAdhum yavarkkum – for all chEthanas (sentient beings) and achEthanas (insentient objects) in the samashti (collective) form  
+munnOnai – being the cause (who exists in the previous moment \[before the manifestation\])  
+thAnum – himself (who is in charge for rakshaNam (protection) as part of the vyashti (variegated) srushti (creation) etc)  
+sivanum – rudhra (who is in charge for samhAram (annihilation))  
+piramanum Agi – being brahmA (who is in charge for srushti (creation))  
+paNaiththa – who expanded  
+thani mudhalai – primordial causal entity
+
+(as he is greatly enjoyable in all manners for the chEthana (soul))  
+thEnum pAlum kannalum amudhum Agi – being enjoyable as per his desire  
+thiththiththu – relish  
+en – my  
+Unil – in the body  
+uyiril – in my prANa (vital air)  
+uNarvinil – in my gyAna (knowledge)  
+ninRa – remaining exclusively in an inseparable manner  
+onRai – Athma svarUpa (true nature of the self)
+
+(as he has it as his body)  
+yAnum – the meaning of the word “*aham*” (I)  
+thAn Ay ozhindhAnai – one who is  
+uNarndhEn – I understood
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the primordial causal entity, being the cause for all chEthanas and achEthanas , expanded as himself, rudhra and brahmA; being enjoyable as per his desire to relish, he remains exclusively in an inseparable manner in my body, prANa, gyAna with my AthmA; I understood him who is the meaning of the word “*aham*” (I).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAnum thAnAy ozhindhAnai* – Due to his liking in the previously explained *ananyArha SEshathvam* (exclusive servitude), AzhwAr is repeating the same.
+- *yAdhum …* – By “*yAdhum yavarkkum*“, AzhwAr explains the chEthanas and achEthanas in causal state.
+- *munnOnai* – Cause is that which explains in the previous moment of the effect. \[Hence emperumAn is rightly said as munnOn – one who is there first\]
+- *thAnum …* – He who incarnated amidst brahmA and rudhra. One who is the distinguished cause who expanded as the effectual entities such as brahmA, rudhra et al; when all the chEthanas and achEthanas were in the annihilated state \[during deluge\] he protected them by keeping them attached to his body in a subtle form like subdued rays in their energy form. At the time of creation, he separated them from his body. He performs up to the creation of universes himself \[directly\]. He creates brahmA et al \[prajApathis (progenitors)\] who are primary beings among the residents of the universes. He remains with his own divine form \[vishNu\] and engages in protection, while performing creation and annihilation by being the controller of the bodies and souls of brahmA and rudhra. In this manner, he is the one who conducts his own activities and the activities of brahmA, rudhra et al without any distinction.
+- *thEnum* – For whom is this \[AthmA/chEthana\] enjoyable? Just as emperumAn is enjoyable for the chEthana as said in “*sarvarasa:*” (the source of all tastes), for ISvara, this \[AthmA\] is enjoyable. For ISvara, it will be relishable since he considers it to be his belonging. For chEthana, it will be relishable since he considers it to be ISvara’s belonging. Even prior to understanding that the self is “*ISvara parathanthran*” (one who is totally subservient to ISvara), it is relishable to make one think “let me enjoy myself”.
+- *en Unil …* – I came to know about emperumAn who has the distinguished AthmA which is pervading in my body, vital air and knowledge, as his body. “*ninRa onRu*” indicates the jIvAthmA; here AzhwAr is stretching it up to ISvara who is the substratum \[prakAri, for that AthmA\]. Since AzhwAr is not focussed on self, he will always point up to the indwelling bhagavAn. Here, AthmA’s enjoyability is explained; but how is his kAraNathvam (being the cause) explained? \[AzhwAr says to reveal that\] He created the chEthanas \[gave appropriate bodies to them\] according to their karma; he bestowed wealth for brahmA et al who are seekers of wealth; for me, he revealed that achith aspects (body etc) are to be given up, wealth is not an apt benefit and AthmA is exclusively subservient to him and greatly enjoyable by him. Similar to thiruvAimozhi 1.1.6 “*ninRanar irundhanar*” pAsuram, here too, the focus is on sAmAnAdhikaraNyam (sAmAnAdhikaraNyam means more than one aspect/attribute having one common substratum. It also means two or more words focussed on explaining a single entity. A simple example is mrudh gatam (clay pot). This talks about gatam (pot) being the substratum and having two attributes – being made of mrudh (soil/clay) and gatathvam (being a pot). Another example is “Sukla: pata:” (white cloth). This talks about patam (cloth) being the substratum and having two attributes – Sukla (white color) and patathvam (being a cloth). Similarly, brahmam/bhagavAn being the substratum of all entities is explained through this principle of sAmAnAdhikaraNyam. This is a separate and detailed subject which can be learned from scholars who are well versed in samskrutha vyAkaraNam and vEdhAntham) based on the enjoyability which is an attribute. Even for the vaiyadhikaraNyam (vaiyadhikaraNyam means two or more aspects having different substratum. For example, a chair may be held by the earth and a flower pot may be held by a table. It also means two or more words that are focussed on explaining different entities), the pure difference \[among chith, achith and ISvara\] which is explained generally by people is not the meaning; for the sAmAnAdhikaraNyam too, svarUpa aikyam (jIvAthmA and paramAthmA literally being the same) is not the meaning. pAsuram should be recited as “*yAdhum yavarkkum munnOnai … en Unil uyiril uNarvinil ninRa onRana … yAnum thAnAy ozhindhAnai … uNarndhE*“
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎप्पॊरुळुम् तानाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४८ - ०४</summary>
 
 ऎप्पॊरुळुम्दाऩाय् मरगदक्कुऩ्ऱमॊक्कुम्,  
@@ -33,7 +32,7 @@ or any time until the end of the world:
 ऎल्ला वस्तुगळु ताने आगिद्दानॆ. मरकतरत्नद बॆट्टवन्नु होलुत्तानॆ. आगले अरळिरुव तावरॆय हूविनन्तॆ अवन कण्णुगळिवॆ. पादगळु कमलदन्तॆ कोमलवागिवॆ. ऎल्ला हॊत्तुगळल्लियू, दिनगळल्लियू, तिङ्गळुगळल्लियू, वर्षगळल्लियू, युगयुगगळल्लियू \(युग कल्पगळल्लियू\) आ ऎल्ल कालक्कू ननगॆ तृप्तितारद अमृतवे आगिद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वो ऽयं हरि-रत्न-शैल-सदृशः पाण्य्-अक्षि-नाम्ना दधत्
 सद्यः प्राप्त-विकास-पङ्कज-सुमं [[सर्वेः|सर्वैः]] क्षणानां गणैः ।
@@ -190,5 +189,97 @@ Thro’ days, months, years and aeons.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In his preamble to this song, the illustrious Nampiḷḷai says: Seeing the Āḻvār comparing repeatedly the Lord’s eyes, lips, hands and feet to red lotus, some persons asked him why he went on repeating the same thing. The Āḻvār rejoined, “Well, I cannot help saying so, for every moment, down the days, months, years and a whole epoch, there is a freshness about Him, like the lotus in fresh bloom and hence there is no room for satiety nor is there any question of an insipid repetition of something, stale and static.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎप्पॊरुळुम् ताऩाय् मरकतकुऩ्ऱमॊक्कुम्  
+अप्पॊऴुतैत् तामरैप्पूक् कण् पातङ्कै कमलम्  
+ऎप्पॊऴुतुम् नाळ् तिङ्कळाण्टूऴि यूऴितॊऱुम्  
+अप्पॊऴुतैत् कप्पॊऴुतॆऩ् आरा अमुतमे.  
+
+[[P69]] epporuLum tAnAi maragadak kunRam okkum appozhudait tAmaraippUk kaN pAdam kai kamalam eppozhudum nAL tin’gaL ANDu UzhiyUzhi toRum appozhudaikkappozhudu en ArAvamudE.
+
+tAn epporuLumAi maragatak kunRam okkum tAn; nAL toRum, tin’gaL toRum, ANDu toRum Uzhi toRum Uzhi toRum appozhudukku appozhudu en ArA amudam kaN pAdam appozhudait tAmaraipU, kai appozhudaik kamalam – He is the antaryAmi in all things; He is like the beautiful green emerald mountain; He is the insatiable nectar to me every second of my life, every day, month, year, every yuga, and always. His whole divine form – His eyes, His hands, His feet, all look beautiful like the freshly blossomed lotus flower.
+
+SvAmi deshikan describes the primary attribute sung in this pAsuram as ‘prItyunmeSha atibhogyam’ (unmeSha – ever increasing, bhogyam – delight to experience and enjoy) – He who becomes even more delectable when He unites with His devotee - eppozhudum nAL tin’gaL ANDu Uzhi Uzhi toRum appozhudaikkappozhudu en ArAvamudE. He is the Insatiable Nectar every instant no matter how many eons have passed.
+
+shrI UV gives an alternate pATham, describing the guNam as ‘pratyunmeShAtibhogyam’, where unmeSham means ‘a small amount of time’, and pratyunmeSham refers to His being enjoyable every instant of time – pratikShaNam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fourth pAsuram, AzhwAr says “emperumAn who united with me has unlimited sweetness which can be enjoyed every moment forever” and becomes delighted.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “such unlimited sweet emperumAn became steady after entering my heart”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – When asked “Why are you repeating the same thing (beauty of emperumAn) several times?” AzhwAr says “I will stop. But could you make emperumAn remain the same way always?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+eppozhudhum – all moments  
+ennAL – all days  
+eththingaL – all months  
+evvANdu – all years  
+evvUzhi Uzhi thoRum – all yuga cycles  
+appozhudhaikku appozhudhu – every such moment  
+en – being united with me  
+ArA – unquenchable  
+amudham – nectar
+
+Due to the pleasure acquired by that,  
+epporuLum – all objects  
+thAnAy – feeling satisfied for being the AthmA of everything  
+maradhagak kunRam okkum – having greatness (in height), complexion and strength like an emerald mountain  
+appozhudhai – freshly blossomed  
+thAmaraip pU – like a lotus flower  
+kaN – eyes  
+appozhudhaik kamala – freshly blossomed lotus flower like  
+pAdham – divine feet  
+kai – divine hands acquired freshness
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is like nectar which will tempt to be consumed again and again, united with me every moment, day, month, year and yuga cycle; due to the pleasure acquired by that, he was satisfied by being the in-dwelling soul of every entity and became like an emerald mountain having greatness, complexion and strength; his freshly blossomed lotus like eyes, freshly blossomed lotus like feet and hands acquired freshness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *epporuLum thAnAy* – bhagavAn is the prakAri (Entity) and all other entities are prakAra (form/attribute) to him and thus all entities are contained in bhagavAn. Is he getting affected by an entity which he has no control over? \[No, he is getting affected by AzhwAr who is well within his control, as are all other entities\]
+- *maradhagak kunRam okkum* – Previous term (*epporuLum thAnAy*) explains generally that everything is sustained by bhagavAn and everything is his body; here – his specific divine form is explained. In previous pAsuram “*minnum sudar*“, AzhwAr explained the radiance acquired by bhagavAn after uniting with him; here, AzhwAr explains the divine/distinct form/body which is the abode for that radiance.
+- *appozhudhai* – Here AzhwAr is repenting for showing lotus flower asan  example previously. If we just compare with lotus flower, even dry flower may be thought about. Here he is emphasising that it is freshly blossomed lotus flower.
+- *kaN pAdham* – *kAN* – eyes which induce the relationship with him; *pAdham* – divine feet – when the relationship is realised, this is where the focus would be.
+- *kai kamalam* – (hands) became fresh when they came in contact with AzhwAr. All of these will resemble freshly blossomed lotus flower.
+- *eppozhudum* – momentary joyful experience, joyful experience for a day, joyful experience for a month, joyful experience for a year, joyful experience kalpa (day of brahmA) after kalpa. Even if one enjoys emperumAn forever, as said previously, emperumAn is like nectar which cannot be consumed just once; we would want to consume him again and again. The experience of one moment is unlike the experience next moment. It is not just the experience of oneself which is acquired based on the change in time, place etc., based on the knowledge of the one who is experiencing; here, emperumAn himself looks new/fresh every moment.
+</details>
 </details>
 </details>

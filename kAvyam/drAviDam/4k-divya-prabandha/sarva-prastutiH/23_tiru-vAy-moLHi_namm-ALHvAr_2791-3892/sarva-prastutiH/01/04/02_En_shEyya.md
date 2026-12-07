@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन् शॆय्य"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२५ - ०२</summary>
 
 ऎऩ्सॆय्य तामरैक्कण् पॆरुमाऩार्क् कॆऩ्तूदाय्  
@@ -39,7 +38,7 @@ Is that my fate?”
 गुम्पाद कोगिलॆगळे, कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळ नन्न परमपुरुषनिगॆ नन्न दूतरागि नन्न प्रयत्नवन्नु अरिकॆ माडिदिरादरॆ, निम्मदु तप्पल्ल. नानु हिन्दॆ माडिद घोरपापगळिन्द भगवन्तन तिरुवडितलदल्लि \(नन्न\) दास्यवन्नु \(कैङ्कर्यवन्नु\) हिन्दॆये माडुवुदक्कॆ यत्निसदॆ होदॆ. अगलिरुवुदेयो नियम \(विधि\) इन्नु मेलॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वेशाय [[स्वरुण|??]]-जलजाक्षाय मे मद्-विसृष्टाः
 किं स्याद् उक्तौ पर-भृत-गणाः ! कोकिलाः ! किं न यूयम् ? ।
@@ -49,7 +48,10 @@ Is that my fate?”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-यूयं वात्मन एव कोकिलगणा दूता भवन्नू मम श्रीकान्तं प्रभुमम्बुजाक्षमुचितामुक्तिं वदेव चेत् । हानि का? मवु पापतो यदि पुरा तत्पादसेवामहं न प्रापं किमिहाधना-सि च तथा विश्लेषवा दुर्विधेः ॥
+यूयं [[वात्मन एव|वाग्मिन एव]] कोकिल-गणा दूता [[भवन्नू|भवन्तो]] मम  
+श्री-कान्तं प्रभुम् अम्बुजाक्षम् उचिताम् उक्तिं [[वदेव|वदेतैव]] चेत् ।  
+हानिः का ? [[मवु|मम]] पापतो यदि पुरा तत्-पाद-सेवाम् अहं  
+न प्रापं किम् [[इहाधना-सि|इहाधुनाऽपि]] च तथा विश्लेषवान् दुर्विधेः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -164,7 +166,7 @@ Oh, ye happy band of Kōels, what will unto ye happen If you conveyed my message
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:2. The Parāṅkuśa Nāyakī sends koels to the Lord Śrīman Nārāyaṇa**
 
@@ -304,7 +306,12 @@ The Above said message of this verse is analyzed over here. The Nāyakī of Namm
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ ऎलै कोकिलपक्षिगळे ! नीवु श्राव्यवाद वचनगळुळ्ळव रल्लवे ! अम्बुजाक्षनाद नन्न स्वामियन्नु कुरितु नीवु दौत्यवन्नु वहिसि नन्न पक्षवागि ऒन्दु उचितवाद मातन्नु आडिदरॆ, अदरिन्द निम गेनु केडुण्टागुवुदु ? नन्न पुराकृतवाद महापापदिन्द अवन चरणसन्निधियल्लि पूर्वदल्लियॆ अन्तरङ्गकैङ्करवन्नु माडुवुदक्कॆ नानु प्रयत्न माडदॆहोदुदरिन्द, इन्नू (ईगलू) हीगॆ दूरदल्लिये इद्दु एरहसन्तापवन्नु अनुभविसबेकादुदे नन्न हणॆयबरहवो (विधियो?-(ऎम्बि मातन्नु हेळिरॆन्दु तात्पर )
+(२) ऎ९शॆय्य तामक्कण् पॆरुमानार्र तूदाय,  
+र्ऎशॆयुमुरैक्कालिनक्कुयिल्‌कळ नीरलिरे,  
+र्मुतॆय मुनैयाल्, तिरुवडिक्कि  
+र्मुशॆय मुयलादेनकल्पदुवो विदियिनमे ॥
+
+**ता॥** ऎलै कोकिल-पक्षिगळे ! नीवु श्लाघ्यवाद वचनगळुळ्ळवरल्लवे ! अम्बुजाक्षनाद नन्न स्वामियन्नु कुरितु नीवु दौत्यवन्नु वहिसि नन्न पक्षवागि ऒन्दु उचितवाद मातन्नु आडिदरॆ, अदरिन्द निमगॆ एनु केडुण्टागुवुदु ? नन्न पुराकृतवाद महा-पापदिन्द अवन चरण-सन्निधियल्लि पूर्वदल्लियॆ [[अन्तरङ्गकैङ्करवन्नु|अन्तरङ्ग-कैङ्कर्यवन्नु]] माडुवुदक्कॆ नानु प्रयत्न माडदॆ होदुदरिन्द, इन्नू (ईगलू) हीगॆ दूरदल्लिये इद्दु [[एरहसन्तापवन्नु|विरह-सन्तापवन्नु]] अनुभविसबेकादुदे नन्न हणॆय बरहवो (विधियो ?)—ऎम्बी मातन्नु हेळिरॆन्दु [[तात्पर|तात्पर्य]].
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -314,5 +321,108 @@ The Above said message of this verse is analyzed over here. The Nāyakī of Namm
 [^sm_01_04_1]:  See aphorism 153 of Ācārya Hṛdayam, wherein other birds such as parrots, peacocks have also been brought in.
 
 \(ii\) Here is an interesting anecdote to drive home the point that our accumulated sins cannot be washed off by our own efforts and that it is only the Lord’s spontaneous grace that can cut the gordian knot and absolve us. Kōḷari Āḻvān and Teṟkāḷvāṉ, two residents of the famous pilgrim centre, Tirukkōṭṭiyūr, in the South, met on an auspicious day, at a bathing ghat. The former demanded of the latter to wash off his sins by taking a dip in the sacred tank. Sharp came the rejoinder from the latter: “Think not, friend, that mv sins will be washed merely by dipping in these waters once or twice. Unless the grace of Lord Saumya Nārāyaṇa (the presiding Deity of the place) descends on me and the discus in His hand destroys all my sins, all my personal exertions will be of no avail.” Śrī Parāśara Bhaṭṭar, who happened to overhear the conversation was thence forward well impressed with Teṟkāḻvāṉ about whom he had no high opinion before, on a mere superficial estimate.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्चॆय्य तामरैक्कण् पॆरुमाऩार्क्कु ऎऩ्तूताय्  
+ऎऩ्चॆय्युम् उरैत्तक्काल्? इऩक्कुयिल्काळ्! नीरलिरे?  
+[[P112]] मुऩ्चॆय्त मुऴुविऩैयाल् तिरुवटिक्कीऴ्क् कुऱ्ऱेवल्  
+मुऩ्चॆय्य मुयलातेऩ् अकल्वतुवो वितियिऩमे.  
+
+en Seyya tAmaraik kaN perumAnArkku en tUdAi en Seyyum uraittakkAl inak kuyilgAL nIr alirEmun Seyda muzhu vinaiyAl tiruvaDik-kIzh kuRREval mun Seyya muyalAdEn agalvaduvO vidiyinamE.
+
+inam kuyilgAL! en Seyaa tAmarai perumAnArkku en tUdAi uraittakkAl, en Seyyum nIr alirE- mun Seyda muzhu vinaiyAl tiruvaDik-kIzh kuRREval mun Seyya muyalAdEn inam agalvaduvO vidi- "O gathering of cuckoos! What can ever go wrong if you go as my messenger to my dear Lord and convey my message to Him - Aren't you capable of doing this? The message you should convey is that even though as a result of my accumulated unadulterated sins in my previous births, I have failed to even make an effort to perform kai'nkaryam to Him when I had ample opportunity, is it my misfortune that even after I have realized my mistake, He keeps me aloof and separated from Him?" svAmi DeSikan captures the key message from this pASuram as "Subha nayanatayA" - He who is endowed with auspicious sight that bestows His blessings on us - Seyya tAmaraik kaN perumAnAr. He is puNDarIka daLa amalAyata IkshaNan - He has eyes that resemble the freshly blossomed lotus, and His sight on us will remove all our blemishes without trace. SrI UV comments that the reddish eyes are not a result of His anger at the devotee, but a result of His constant concern for the devotee. The meaning is that these eyes of His can remove all undesirable elements from us, and bring us all desirable benefits - anishTa nivRtti and ishTa prApti.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, parAngusa nAyaki speaks about what some cuckoos would tell on her behalf to emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, since there are lot more cuckoos (a group of them) which can accomplish her objective, she requests some of those to go to her puNdarikAkshan (lotus eyed lord) on her behalf as a messenger.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+Similar to nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously, parAngusa nAyaki requested some cranes to go as her messenger. Now, she explains to cuckoos what to convey when they go there. She started with cranes but ended with cuckoos. This is how much bewildered she is. That is the greatness of bhagavAn from whom she is separated now. When someone who is separated from worldly matters/experience, they get quite upset and bewildered – if that is the case for normal matters, how much bewilderment one should have when separated from the most distinguished bhagavAn. If bhagavAn does not bewilder her like this, that would be an insult to his most auspicious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inakkuyilgAL – Oh group of cuckoos!  
+nIr alirE – don’t you who have beautiful voice?  
+en – for me whom he became bound to  
+seyya – reddish  
+thAmarai – like a lotus  
+kaN – having eyes  
+perumAnArkku – one who is greater than every one else (unreachable for me)  
+en thUdhAy – being my messenger  
+uraiththakkAl – if you speak  
+en seyyum – what is wrong?  
+mun seydha – previously committed  
+muzhu vinaiyAl – complete sins  
+thiruvadik kIzh – at your divine feet  
+kuRREval – confidential service  
+seyya – to perform  
+mun – previous  
+muyalAdhEn – me who did not engage in any means  
+inam – still  
+agalvadhuvO vidhi – Is staying away the right thing to do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh group of cuckoos! Isn’t it true that you who have beautiful voice!?When you speak on behalf of me (whom he is bound to) to the greatest lord who has beautiful reddish eyes, what is wrong with that? Due to my previously committed sins, I did not try to perform confidential service at the lotus feet through any means, but still should I stay away? Is that the right thing to do? Here the sweet speaking ability of the AchAryas and their presence in groups is indicated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+bhattar was staying in thirukkOshtiyUr and there were two sishyas of his who were also present there at that time. They were named theRkAzhwAn and kOLariyAzhwAn. kOLariyAzhwAn is very focused on AchAram (following disciplined lifestyle according to vaidhika dharmam).  theRkAzhwAn is more lenient on the AchAram. Once on a festive day, when they both met, kOLariyAzhwAn asks theRkAzhwAn “Won’t you take a holy dip at least today?” theRkAzhwAn replies “my sins are so huge that such holy dips are not helpful. Only emperumAn‘s sudharsana chakra has the ability to destroy my sins. So, what is the use of such holy dip then?”. bhattar overheard this and thought “I underestimated theRkAzhwAn based on his AchAram, but he is really knowledgeable” and felt blissful.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en* – mine. emperumAn was very subservient to parAngusa nAyaki that he makes her think that he belongs to her even in separation. Alternatively, to help her sustain herself during separation, while leaving her, he said “wherever I am, wherever I go, I am yours”; because of that, she considers “he is mine”.
+- *en seyya thAmaraik kaN perumAnArkku* – my lotus eyed lord. She has enjoyed his reddish eyes before. His eyes are red due to:
+  - His svAbAvika aiswaryam (natural control over everything else)
+  - His vAthsalyam (motherly forbearance) towards his subjects
+  - Just like a drunken person’s eyes, after having enjoyed in union with parAngusa nAyaki
+  - Due to suffering in separation from her
+- Where did she enjoy these aspects? In the first thiruvAimozhi, she experienced/explained emperumAn‘s aiswaryam. In the third thiruvAimozhi, she experienced/explained his vAthsalyam. Here, union and separation are explained.
+- *perumAnArkku* – While leaving, he gave her a blissful glance and got her to become fully surrendered to him (in connection with the lotus eyes).
+- *en thUdhAy* – Like the rising and receding of a sea – it feels so empty. Going as a messenger for me who is so lonely/helpless.
+- *en seyyum uraiththakkAl* – when you speak on behalf of me, he may even gift you ubhaya vibhUthi (both spiritual and material realms).
+- *inakkyuilgAL* – you are in a group unlike me who is alone.
+- *nIralirE* – you are the embodiment of simplicity. Why are you not helping me now? You responded nicely when we were enjoying together.
+- *mun* – Is there a beginning for the time when I started committing sins? Its anAdhi (without a beginning).
+- *seydha* – Were those sins just planned but not committed? They were committed.
+- *muzhu vinai* – Were they incomplete in any manner? Can I eliminate? An incident from the life of bhattar is cited by nampiLLai and is explained in detail by periyavAchchAn piLLai in his vyAkyAnam.
+- *thiruvadikkIzh* – Just like a brAhmaNa, even if he becomes retarded, will recite vEdham only, nammAzhwAr, even in the state of parAngusa nAyaki will only want to embrace emperumAn‘s lotus feet instead of his chest – serving the lotus feet is natural for nammAzhwAr.
+- *kuRREval* – desiring to perform confidential services to the lotus feet.
+- *thiruvadikkIzh kuRREval mun seyya muyalAdhEn* – I who did not try serving your lotus feet previously; It is also explained as said by lakshmaNa in srI rAmAyaNam “*kriyathAm ithi mAm vadha*” (do as I say), not serving even after hearing the orders.
+- *agalvadhuvO vidhi* – Even after not engaging in self-efforts, would I miss out on the goal? For AzhwArs, emperumAn is the only means. nammAzhwAr says in thiruvAimozhi 5.8.8 “*kaLaigaN maRRilEn*” (I have no other means”); kulasEkarAzhwAr says in perumAL thirumozhi 5.1 “*un charaNallAl charaNillai*” (there is no other means than your lotus feet) and in perumAL thirumozhi 5.7 “*maiththezhundha mAmugilE pArththirukkum maRRavai*” (Like the crops which only look up to the blackish-huge clouds), poigai AzhwAr says in mudhal thiruvanthAdhi 4 “*neRivAsal thAnEyAy ninRAnai*” (emperumAn who is the means and goal), periyAzhwAr says in periyAzhwAr thirumozhi 5.1.2 “*vizhikkum kaNNilEn nin kaN maRRallAl*” (I will not take any other refuge than your blessing vision) and thoNdaradippodi AzhwAr says in thirumAlai 38 “*vAzhum sOmbar*” (living lazy person – one who only depends on emperumAn for one’s protection and will not engage in self-efforts).
+- *vidhiyinamE* – there is no other way (from our side). piLLai thirunaRaiyUr araiyar says “parAngusa nAyaki says ‘even though we have nothing in our side to achieve our desires (service to you), why are you hesitating?'”
+</details>
 </details>
 </details>

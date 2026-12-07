@@ -1,7 +1,6 @@
 +++
 title = "१० ऎन्नुडैनन्नुदल् नङ्गैमीर्गाळ्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८३ - १०</summary>
 
 ऎन्नुडैनन्नुदल् नङ्गैमीर्गाळ्\! यानिनिच्चॆय्वदॆन्? ऎन्नॆञ्जॆन्नै  
@@ -14,7 +13,7 @@ title = "१० ऎन्नुडैनन्नुदल् नङ्गैम
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "मदीयाः समीचीन-ललाटाः पूर्णाः अहम् इतः कुर्यां किं मन्-मनो माम् 'त्वदीयं न भवामि' इति विसृज्य नेमि-शङ्खौ द्वाभ्यां कराभ्यां दधतः । बहु-दीर्घ-व्याप्त-कान्ति-सूर्येण सह क्षीरेन्दुं धृत्वैक-सुन्दर-नील, समीचीन-दीर्घ-पर्वतेनागच्छता सदृशस्य काल-विकसत्-कुसुम-पादं प्राप्नोत्" ॥ १० ॥
 </details>
@@ -35,7 +34,7 @@ left me and went to the lotus feet of the god.”
 “सुन्दरवाद हणॆयन्नुळ्ळ नन्न गॆळतियरे\! नानु नन्नदॆल्लवन्नू ऒन्दॊन्दागि तॊरॆयुत्ति द्दन्तॆ, नन्न मनस्सू “इन्नु नानु निन्नॊडनॆ इरलारॆ” ऎम्बन्तॆ नन्नन्नु बिट्टु होगिबिट्टितु. ऎल्लिगॆ?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \*\* अयं पादः यति-भङ्ग-कातरैः “साश्चर्यं खर्व-रूपं शुभ-द-वटु-दशं सम्प्रदर्श्य प्रपूर्य ।” इति वा पठ्यः ।
 
@@ -93,13 +92,13 @@ What then can I do, thus dispossessed of my mind?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 "सर्वम् अपि क्रियतां तथाप्य् अस्माभिर् हितैषिभिर् उच्यमानं हितं श्रोतव्यं भोः !" इत्य् उक्ता; "युष्माभिर् उच्यमानाया वार्तायाः श्रवणाय मनो ऽपेक्षितं हि, तत् तत्-समीपं गतम" इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 [[P236]]
 "मदीयाः" इत्यादि - मत्-सम्बन्धिन्यो यूयम्, देह-सौन्दर्ये स्त्रीत्वे च न्यूनता-राहित्यान् निर्दुःखास् तिष्ठथ । अहम् - अहं सर्वैर् विरहिताऽवसन्ना जाता । "इतः कुर्यां किम्" - एवं भवनानन्तरं किं वा कुर्याम् ? एतानि प्रत्यावर्तयामि वा ? तं नियमयामि वा ? सर्वावस्थास्व् अपि धृतिं कृत्वा न स्थातव्यं किम् ? तत्र मनो न अपेक्षितं किम् इत्य् आह । "मन्मनः" - इतः पूर्वं सर्वावस्थास्व् अपि मम भव्यं मनः । "माम्" – स्वम् अवलम्ब्य जीवितुं स्थितां माम् । "त्वदीयं न भवामीति विसृज्य" - त्वया सह मम सम्बन्धो नास्तीति विहाय दूरे भूत्वा । 'इत्युक्त्वा पुरुषं कृत्वाऽगच्छत्' (तृतीयतिरु अं॰ १४) प्राप्ति-कथनेन निवर्तना-योग्यम् 'सन्यस्तं मया' इत्य् उक्त्वा गतम् । युष्माकम् अहं प्राक्-स्थितिः किल, मन्-मनो मत्तः परतो गतम् । "नेमी" इत्यादि - अनुसरणं यथा न स्यात् तथा सागरे किल प्रविष्टम् । कैवल्येऽपि नीराजन-योग्याभ्याम् उभाभ्यां हस्ताभ्यां सूरी (भारते) धृत्वा, बहवो दूरं गत्वा सर्वत्र अविशेषेण व्याप्ताः कान्तयो यस्य तेनादित्येन सह दुग्ध-सदृश-तेजस्वन्तं चन्द्रं धृत्वा तस्य तेजसः परभाग-भूतः, इतर-विसजातीयः, पश्यतां नेत्राणि शीतलानि यथा [[त्युस्तथा|स्युस् तथा]] नीलः, अन्यैश् चानुक्त-गैरिकादि-धातु-सौन्दर्यैर् युक्तः, [[अपरिछेद्य|अपरिच्छेद्य]] एकः पर्वतः पादेनागच्छन्न् इव भवति, सूरी धृत्वा संचरति चेत् । "कालविकसत्कुसुमपादं प्राप्नोत्" — पर्वतेनागच्छता सदृशस्याभिनव-तामरस-वद् स्थितयोः श्रीचरणयोः - छविमत्-कुसुमे प्रविशन् भ्रमर इव प्रविवेश - अहम् इतः परं किं कुर्याम् ? ॥ १० ॥
@@ -107,7 +106,7 @@ What then can I do, thus dispossessed of my mind?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'तुम जो कुछ भी करो, फिर भी हमारे हित वचन को तुम्हें अवश्य सुनना चाहिये'
 इस प्रकार माता प्रभृतियों के कहने पर इस गाथा में नायिका कहती है कि- आप लोगों की बात सुनने का साधन भूत जो मन था वह, नायक के पास चला गया है । फिर मैं कैसे सुन ? |
@@ -175,5 +174,110 @@ What then can I do, thus dispossessed of my mind?
 \(i\) The elders coaxed the Nāyakī, saying that they are the persons really interested in her well-being and she was, therefore, bound to listen to their advice. But the Nāyakī felt helpless, having become totally unreceptive and impervious to advice of any kind, in the absence of her mind, which has already crossed over to the Lord and taken shelter at His lovely feet, much beyond her reach, at the moment.
 
 \(ii\) The hefty Lord of bluish tint is like unto a gigantic blue emerald mountain, tall and lovely; His holding the radiant discus and the white conch looks like the Sun and the Moon rising on the crest of a blue mountain simultaneously, a phenomenon which can hardly be noticed, except in the person of the Lord and is thus as unique as the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, parAnguSa nAyaki‘s friends say “Can you behave like this? Why don’t you sustain yourself?” and she says “My heart left me and became captivated by emperumAn‘s beauty. Now, I can’t do anything”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – obedient towards me  
+nenju – heart  
+nin – for you (who separated from emperumAn)  
+idaiyEn allEn – will not be your limb  
+enRu – saying  
+ennai – me (who is the abode of such limbs)  
+nIngi – leaving  
+nEmiyum – divine chakra  
+sangum – SrI pAnchajanya, conch  
+irukai – in two divine hands  
+koNdu – holding  
+pal – manifold  
+nedum – expansive  
+sUzh – surrounded  
+sudar – having radiance  
+gyAyiRROdu – with the sun  
+pAl – having milky white colour  
+madhi – moon  
+Endhi – holding on the peaks  
+Or – unique  
+kOlam – with attractive form  
+neelam – having blue colour  
+nal – being distinguished due to having minerals etc  
+nedu – tall  
+kunRam – mountain  
+varuvadhu – walking  
+oppAna – like
+
+(one who appears in front of his devotees)  
+nAL – fresh  
+malar – lotus like  
+pAdham – divine feet  
+adaindhadhu – reached;  
+ennudai – being related to me
+
+(still, not knowing my interest)  
+nal nudhal – by physical beauty and noble qualities  
+nangaimIrgAL – oh those who are complete!  
+yAn – I (interested in emperumAn, unlike all of you)  
+ini – after losing my heart and having become helpless
+
+(for your orders)  
+en – what  
+seyvadhu – shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My heart which was obedient to me indicated that it will no longer be my limb and left me and reached the fresh lotus like divine feet of emperumAn who is holding divine chakra and conch in his two hands, and walking towards me like a unique, attractive, tall, bluish, distinguished mountain with special minerals, herbs etc, having expansive sun surrounded with manifold radiance and moon having milky white colour, on its peaks. Oh those who are related to me, who are complete in having physical beauty and noble qualities! What shall I do after losing my heart and having become helpless? Implies, only those who have heart can sustain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennudai nannudhal nangaimIrgAL* – You are free from sorrows since you are complete in physical beauty and femininity, though you are related to me.
+- *yAn* – I am suffering, having lost everything.
+- *inich cheyvadhen* – This being the case, what can I do! Can I redeem my belongings or control him?
+
+When asked “Don’t you at least need to sustain yourself in all manner?” she says “Do I not need my heart for that?”
+
+- *en nenju* – My heart which is obedient in all situations.
+- *ennai* – me who sustains with its help.
+- *nin idaiyEn allEn enRu nIngi* – Leaving me saying that it is not fitting with me. As said in SrI rAmAyaNam yudhdha kANdam 17.1 “*ithyukthvA parusham*” (saying harsh words in this manner), it left. It left me saying “*sanyastham mayA*” (I have given you up completely) so that I cannot redeem it highlighting our apt relationship. Just as I am treating you now, my heart treated me in the same manner and left far away from me.
+- *nEmiyum …* – It reached the ocean \[of bhagavAn’s divine feet\] so that I cannot follow it. emperumAn is holding the AzhwArs (Sanka and chakra) in his hands which are on their own so attractive that one would ward off evil eyes from them. He is walking around with those Sanka and chakra AzhwArs, like a boundless mountain with sun which is having manifold radiance which permeates everywhere and moon which has milk like radiance, having cool physical form in blue colour which contrasts such bright radiance and having many untold beauty.
+- *nAL malarp pAdham adaindhadhuvE* – It reached like a beetle reaching a fresh flower – what can I do now?
+</details>
 </details>
 </details>

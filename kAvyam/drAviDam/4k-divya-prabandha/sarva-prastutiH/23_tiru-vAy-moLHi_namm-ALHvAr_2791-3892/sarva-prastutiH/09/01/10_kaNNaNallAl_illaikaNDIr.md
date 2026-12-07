@@ -1,7 +1,6 @@
 +++
 title = "१० कण्णणल्लाल् इल्लैकण्डीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८२ - १०</summary>
 
 कण्णणल्लाल् इल्लैकण्डीर् शरणदुनिर्कवन्दु  
@@ -14,7 +13,7 @@ title = "१० कण्णणल्लाल् इल्लैकण्डी
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 "कृष्णं विना नास्ति पश्यत शरणम्" तस्य स्थैर्यार्थम् आगत्य, भूमि-भार-निराकरणार्थम् एवोत्तर-मथुरायां जातः। दृढं युष्मद्-वस्त्व् अस्ति चेत् तच्-चरणयोः [[समयज्जीवत|समस्य जीवत]], मा विचारयत युष्माकं सकलम् अपि तं विनाऽन्यन् नास्ति ॥ १० ॥
 </details>
@@ -37,7 +36,7 @@ and there is nothing that does not belong to him.
 यवे बेड.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्री-कृष्णं हि विनैव नास्ति शरणं तत्-सिद्धये चिन्तयन्
 भू-भारोद्धृतिम् औत्तराश-मधुराम् एत्यावतीर्णो ऽभवत् ।
@@ -97,13 +96,13 @@ For there’s hardly a thing that unto Him doesn’t belong.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 स्वयं शरणम् इत्य् उक्तस्यार्थस्य प्रतिष्ठार्थम् अवतीर्णस्य कृष्णस्य चरणाव् आश्रयतेत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 कृष्णं विनेत्यादि — कृष्णं विनाऽन्ये शरणीभवन्तो न सन्तीत्य् अस्यार्थस्य प्रतिष्ठार्थम्, अस्यार्थस्य स्थापनार्थं च तद्-उपपादकतया भू-भारं निवर्तयितुं श्रीमद्-अवतारम् अकरोत्; तस्मात्, यूयम् अपि, युष्मदीयं वस्त्व् अस्तीति स्मरथ चेत् झटिति तस्य चरणयोः शेषत्वेन दृढं समर्पयत[^1_10_2]। अस्ति चेद् इति — स्वपक्षेण नास्ति। तेषामन्यथा-ज्ञान-ज-प्रतिपत्त्याऽऽगतम् अस्ति चेद् इत्य् अर्थः। मा विचार — "इदं च तस्य वाऽस्माकं वेति विचारं [[माकुरुत|मा कुरुत]]", यूयं युष्माकं स्वं च अविशेषेण तस्यैव शेषम्। अन्यन् नास्ति — अन्य-विधं नास्ति। यद्वा, [[युस्माकं|युष्माकं]] भरे कर्तव्यांशः सर्वोऽपि युष्माकं शिरसि न तिष्ठति, सर्वोऽपि तस्य निकटे तिष्ठतीत्य् अर्थः। अन्यन् नास्ति — फल-सिद्धेर् अनुरूपं साधनं तं विना नास्ति। समिद्-अर्ध (परम सं॰ ३.३४)[^1_10_1], सावित्र्यर्द्धम् इति-वद् युष्माकम् अप्य् एकत्र शिरसि सहाय-भूतैर् न भवितव्यम् ॥ १० ॥
 
@@ -113,7 +112,7 @@ For there’s hardly a thing that unto Him doesn’t belong.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — 'मैं ही शरण हूँ' यह अपने बताये हुए अर्थ को स्थायित्व प्रदान करने के लिए [[अवत्तीर्ण|अवतीर्ण]] श्रीकृष्ण के पादारविन्द का आश्रय लीजिये, यह विषय प्रस्तुत गाथा से वर्णन कर रहे हैं ।
 
@@ -178,5 +177,86 @@ For there’s hardly a thing that unto Him doesn’t belong.
 \(i\) The Gītā Śloka, “Paritrāṇāya Sādhūnām......” has been interpreted by our Ācāryas differently, at different places, but it should not be misconstrued that they are at variance with one another. Actually, these are the different facets of the central theme, namely, the Lord is the ‘Ready Means’ (Siddhopāya) around whom revolves the triple functions of His Avatāras, namely, *Sustenance of the Righteous, suppression of the unrighteous* and *stabilisation of the moral order of things*. Saint Rāmānuja has held that the sole purpose of the Lord’s advent on Earth is to succour the ‘Sādhus’ (Godly men), relegating the other two components to a secondary place, as they could as well be achieved by the Lord’s mere resolve, thus dispensing with the need for His incarnation. But then, there is an aphorism in ‘Śrīvacana Bhūṣaṇam’ which quotes Nañcīyar, as attributing the herculean tasks performed by the Lord during His Avatāras to His intolerance of the insults by the wicked ones on His devotees. In the eighth song of this very decad, ‘Sādhu paritrāṇam’ was emphasised as the main purpose of the Lord’s Avatāras. In this song, however, ridding the Earth of its unwholesome burden (destroying the wicked) has been adduced as the purpose of the Lord’s advent as Śrī Kṛṣṇa. This brings into focus the aspect of extinction of the wicked ones. Actually, this aspect is but a natural corollary to ‘Sādhu paritrāṇam which comprises both the fulfilment of the thing, wished for. and elimination of the obnoxious. Further, the third aspect of the Avatāra is re-establishment of the moral order of things, which had declined alarmingly, prior to the Lord’s advent. But the Lord, Whose purpose it was to resuscitate ‘Dharma’ and put it back on stable footing, did call upon Arjuna to give up altogether the pursuit of Dharma (Gita XVIII.66). This adds a new dimension to the Lord’s purpose of setting up ‘Dharma’. What He is after is to make us pin all our faith in Him, the ‘Siddha Dharma’, ‘Kṛṣṇam dharmaṃ sanātanam’, ‘Rāmo Vigrahavān dharmaḥ’.
 
 \(ii\) There’s no need to waver, in regard to the submission unto the Lord of yourself and your so-called possessions, whether a particular thing belongs to you or to Him. There is hardly a thing which does not vest in Him, which you can call your own.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “Surrender unto the divine feet of krishNa who mercifully incarnated to establish the principle of his being the refuge for all”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – krishNa  
+allAl – other than  
+saraN – other prApya (goal) and prApaka (means)  
+illai kaNdIr – not there;  
+adhu – that nature of his being prApya and prApaka  
+niRka – to be established in the world  
+maNNin bAram – the burden of demoniac people who are the enemies  
+nIkkudhaRku – to eliminate  
+vandhu – leaving the nAga paryanka (AdhiSEsha mattress)  
+vadamadhurai – in northern mathurA  
+piRandhAn – incarnated
+
+(now)  
+num – whatever you are claiming as yours  
+udaimai – object  
+uNdEl – if it is there  
+avan adi – at his divine feet  
+thiNNamA – firmly  
+sErththu uymminO – offer them;
+
+(this)  
+eNNa vENdA – need not analyse;  
+nummadhu – your  
+Adhum – all aspects in the form of prApya and prApaka  
+avan anRi – other than bhagavAn who is all kinds of relative as said in “*mAthA pithA bhrAthA nivAsaS SaraNam suhrudh gathir nArAyaNa:*”  
+maRRu – any thing which is owned by self  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+There is no prApya and prApaka other than krishNa; leaving the nAga paryanka, he incarnated in northern mathurA to have that nature of his being prApya and prApaka established and to eliminate the burden of demoniac people who are the enemies; offer whatever object you are claiming as yours, if present, firmly at his divine feet; you need not analyse this; there is nothing which is owned by self in all aspects in the form of prApya and prApaka, other than bhagavAn who is all kinds of relative as said in “*mAthA pithA bhrAthA nivAsaS SaraNam suhrudh gathir nArAyaNa:*”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNan …* – To establish the principle that there is none other krishNa who is refuge, emperumAn divinely incarnated to eliminate the burden of the earth; hence, you too, offer whatever you consider as yours, quickly at his divine feet as his property! AzhwAr is not saying “*undEl*” (if present) based on his own opinion, but based on the misplaced knowledge of the individuals who consider themselves to be the owner.
+- *eNNa vENdA* – No need to analyse “if this is his or ours”; you and your belongings are all owned by him only.
+- *maRRu illaiyE* – There is nothing else. Alternatively – whatever efforts you put in for which you are responsible, are not at your disposal; everything is at his disposal.
+- *maRRu illai* – The means for the goal cannot be without him. You need not put your share in the effort as said in “*samithai pAdhi sAvithri pAdhi*” \[While doing gAyathri japam during AvaNi avittam (yajur upAkarmA) for certain count like 1008, some brahmachAris would recite the manthra 500 times and count 500 offerings of samith (wooden stick offered in fire sacrifice)\]
+</details>
 </details>
 </details>

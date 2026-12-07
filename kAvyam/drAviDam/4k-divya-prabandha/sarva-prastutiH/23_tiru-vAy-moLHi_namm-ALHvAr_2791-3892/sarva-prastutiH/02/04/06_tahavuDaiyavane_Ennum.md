@@ -1,7 +1,6 @@
 +++
 title = "०६ तहवुडैयवने\\! ऎन्नुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३९ - ०६</summary>
 
 तगवुडैयवऩे यॆऩ्ऩुम्, पिऩ्ऩुम्  
@@ -34,7 +33,7 @@ and she melts and melts for you:”
 ’साटियिल्लद सद्गुणगळ हिरिमॆयुळ्ळवने’ ऎन्नुत्ताळॆ. बळिक बहळ आशॆपडुत्ताळॆ.’ऒडॆयने’ ऎन्नुत्ताळॆ. ’नन्न मनस्सिन मत्तु आत्मद अमृतवे’ ऎन्नुत्ताळॆ. इवळ अन्तरङ्गवु बहळवागि करगि होगुवुदरिन्द तन्नल्लि ताने मग्नवागिरुत्ताळॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कारुण्यान्वित ! हेति वक्ति नितरां धत्ते स्पृहां तादृशीं
 ब्रूते हे परमोपकारक ! तथा श्री-दिव्य-पीयूष ! मे ।
@@ -193,5 +192,90 @@ And to my inner soul, the nectar”.
 \(i\) In the preceding stanza the mother complained about a heartless Lord, who had put her daughter in such a parlous predicament. But no sooner had the mother opened her mouth, with such a reproach on her tongue than the daughter (Parāṅkuśa Nāyakī) gagged it effectively, despite her pangs of separation from the Lord, by proclaiming that the Lord is an inexhaustible fountain of grace and a highly coveted Benefactor. To dub Him as devoid of mercy would be just as inconceivable as the ocean getting emptied of all its water.
 
 \(ii\) A close parallel to this can be found in Rāmāyaṇa, Sundara Kārḍa, 26-13 where, even while bemoaning her captivity in Laṅkā, Sītā extolled the great qualities of Śrī Rāma and lamented that one of such excellence had not so far come to her rescue merely because she lacked the requisite felicity, being totally devoid of grace because of the offence thrown by her, once at Rāma and a much greater offence at Lakṣmaṇa later on. This clearly shows that there can be absolutely on flaw or drawback in the Lord warranting His being given up on any account, even in trying moments of separation from Him. As a matter of fact, what is sought to be classified as a drawback in the Lord, if at all, is just the mental agony inflicted by Him on the devotees when He doesn’t favour them with His nectarcan presence. But even this has a purpose behind, forming, as it does, part of the Lord’s technique of shock-treatment whereby the devotee’s appetite for God is whetted.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तकवुटैयऩे ऎऩ्ऩुम्, पिऩ्ऩुम्  
+मिक विरुम्पुम् पिराऩॆऩ्ऩुम्, ऎऩतु  
+अकवुयिर्क्कमुते यॆऩ्ऩुम्, उळ्ळम्  
+उक उरुकि निऩ्ऱुळ्ळुळे.  
+
+[[P57]] tagavu uDaiyavanE ennum, pinnum miga virumbum pirAn ennum, enadu aga uyirkku amudE ennum, uLLam uga urugi ninRu uLLuLE.
+
+tagavu uDaiyavanE ennum; pinnum miga virumbum; uLLam uga urugi ninRu uLLuLE pirAn ennum; enadu agam uyirkku amudE ennum – This daughter of mine keeps singing of You as The Most Merciful, and keeps showering her love on You; (Because she is not able to unite with You) she is suffering deeply in her mind, and is appealing to You in her mind as 'pirAn' – One who is ever helpful to others; she is saying that You are the most enjoyable to her inner soul. SvAmi deshikan gives the gist of the guNam to be enjoyed from this pAsuram as 'dhairya hetum' – He who supports the devotee by giving the devotee the courage to continue to seek the union with Him until it finally materializes – enadu aga uyirkku amudE. He gives the sustenance in the form of courage to the inner soul – aga uyir – of the devotee, and sustains it. In his ARAyirappaDi vyAkhyAnam, PiLLAn nicely describes this guNam: The devotee first recalls His infinite Mercy; this automatically leads to the confidence that such a Merciful One will never forsake the devotee, and this results in even more desire to attain Him. But since He is not realized right away, the devotee’s inner self is filled with the feeling that He is the most enjoyable there is.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the sixth pAsuram – parAnkuSa nAyaki‘s mother says “I started finding faults in emperumAn‘s qualities and unable to bear it she started speaking about his qualities and became immersed in them”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAnkuSa nAyaki‘s mother says “my daughter being very weak, starts speaking about your most enjoyable nature and keeps repeating about that”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – Seeing her daughter’s exhaustion, parAnkuSa nAyaki‘s mother said “emperumAn is merciless”; unable to bear that, parAnkuSa nAyaki said “*thagavudaiyavanE*” (merciful) – mercy is his intrinsic quality.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLLam – heart  
+uga – to be broken  
+urugi – (her true nature becoming) melted like water  
+uL uLE – in her  
+ninRu – being such  
+thagavu – qualities such as krupA etc (to give me joy)  
+udaiyavanE – one who has  
+ennum – says  
+pinnum – not stopping with that  
+miga – more and more  
+virumbum – liked by  
+pirAn – one who bestows favours  
+ennum – says  
+enadhu – my  
+aga uyirkku – for antharAthmA (soul)  
+amudhE – eternal unsurpassed sweet (nectar)  
+ennum – says
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being herself who is melted like water to have a broken heart, parAnkusa nAyaki says “Oh one who has qualities like krupA (mercy) etc to be enjoyed by me!” Not stopping with that, she says “Oh one who is very likable and who bestows favours (to all)!”and “Oh one who is eternal unsurpassed sweet nectar for me! (soul)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thagavu udaiyavanE ennum* – Alas! How can we say that there is no mercy deep in his heart? It is only our fault (that he is not coming). parAnkuSa nAyaki is so attached to emperumAn that she shows her love for him as if he comes at once in front of her to shut the mouth of the mother who was saying “*thagavillai*” (he has no mercy).
+- *pinnum miga virumbum* – she is saying as if emperumAn is in front of her (uru veLippAdu – visualizing the form of emperumAn being in front of AzhwAr even in his absence).
+- *pirAn ennum* – What is the favour done by him in separation? He did not give an opportunity for the mother to further worry about her separation and appeared in front of her. parAnkuSa nAyaki wonders “What a great favour is this!”
+- *enadhu aga uyirkku amudhE ennum* – uyir is explained as AthmA here. She says “One who is enjoyable for my AthmA”. amudhu – amrutha – nectar which gives immortality. Here emperumAn is explained as the nectar which saves the eternal jIvAthmA from being destroyed. She is speaking the words which are generally spoken while being together enjoying each other.
+- *uLLam uga urugi ninRu* – Mind which does not have a form, assumed a form and melted and became lost fully. This is understood from the expressions.
+- *uL uLE* – vAchA magOcharam (beyond the capacity of words). It can also be explained as “melting more and more”.
+</details>
 </details>
 </details>

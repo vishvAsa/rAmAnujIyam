@@ -1,7 +1,6 @@
 +++
 title = "११ पुलम्बुशीर् प्पूमियळन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१०० - ११</summary>
 
 पुलम्बुसीर्प् पूमि अळन्द पॆरुमाऩै,  
@@ -34,7 +33,7 @@ they will reach the highest heaven:
 कॊण्डाडुवन्थ कल्याणगुणगळुळ्ळ, भूमियन्नु अळॆदुकॊण्ड भगवन्तनन्नु कुरितु, ज्ञान, भक्ति, वैराग्यादि गुणस्वभावगळिन्द कूडिद ऒळ्ळॆय कुरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हेळिद मातुगळाद जयगळिसबल्ल ऒन्दु साविरदल्लि ई हत्तन्नु हेळिदरू, यारादरू बॆळगुत्तिरुव परमपदवन्नु एरुत्तारॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[* ! ! எரி|??]]
 
@@ -291,5 +290,87 @@ Will, one and all, ascend the resplendent heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As the Āḻvār aspired for heavenly bliss in this decad those that recite these ten stanzas are also assured of their ascent to heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In  the end – AzhwAr says “Any one who learned and memorized just the pAsurams in this decad, as desired in this decad, will reach the divine abode of parampadham where there is no hurdle in the endlessly joyful experience”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains attaining of paramapadham as the result for this decad.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pulambu sIr – having qualities that are praised (by everyone)  
+bUmi – world  
+aLandha – measured  
+perumAnai – sarvaESvara  
+nalam koL – having auspiciousness (of attachment towards experiencing bhagavAn)  
+sIr – having qualities such as gyAna (knowledge) etc  
+nal – wonderful  
+kurugUr – leader of AzhwArthirungari  
+SatakOpan – nammAzhwAr  
+sol – mercifully spoken by  
+valam koNda AyiraththuL – among the thousand pAsurams which have the strength of conveying the meanings  
+Or – unparalleled  
+ivai paththum – this decad  
+sonnAl – if recited  
+yAvarum – everyone  
+ilangu vAn – in radiant paramapadham  
+ERuvar – will ascend
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvara (supreme lord) who is having qualities that are praised (by everyone) measured the world; nammAzhwAr who is having auspicious qualities such as gyAna etc and is the leader of the wonderful AzhwArthirungari, mercifully spoke the thousand pAsurams which have the strength of conveying the meanings on such emperumAn; if this unparalleled decad among those thousand pAsurams is recited, everyone (who recites them) will ascend to the radiant paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pulambu sIr* – His qualities are such that they are glorified by everyone like done by AzhwAr.
+- *bUmi aLandha perumAn* – AzhwAr praised the sarvaswAmy (supreme lord of all) \[not some ordinary person\] who measured the world \[by stretching his foot\] and eliminated its anya SEshathvam (being ruled by some one other than bhagavAn) and svasvAthanthryam (independence) through his pAsurams.
+- *nalam koL sIr* – AzhwAr who has the SrIvaishNavaSrI (wealth of being a SrIvaishNava) due to craving greatly for bhagavAn. That is, his sensory organs craving like chEthana (sentient), that too each sense craving for the activity of all other senses, himself craving for all of those activities. The words of nammAzhwAr who is the leader of the wonderful AzhwArthirunagari, who is having the goodness of desiring for experience of bhagavAn and who is with qualities such as gyAna etc.
+- *valam koNda* … – \[valam is explained as surrounding/circumambulating and balam (strength)\] Circumambulating and consuming bhagavAn who is revealed in these pAsurams \[i.e., clearly explaining about bhagavAn\]. Also explained as having the ability (strength) to explain the meanings clearly.
+- *ilangu vAn …* – When this unparalleled decad is recited, irrespective of the nature and qualities of the individual, one will attain paramapadham which has the distinguishing aspect of experience of bhagavAn without any break. As said in chAndhOgya upanishath “*sa EkadhA bhavathi* …” (that liberated person will assume one form, three forms, many forms and serve emperumAn), they will enter paramapadham where they will assume many forms and the sensory organs in each of those \[divine\] forms can enjoy emperumAn fully.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

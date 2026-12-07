@@ -1,7 +1,6 @@
 +++
 title = "०३ ई विलादतीविनैहळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९१ - ०३</summary>
 
 ईवि लाद तीविऩैगळ् ऎत्तऩै सॆय्द ऩऩ्कॊल्?  
@@ -14,7 +13,7 @@ title = "०३ ई विलादतीविनैहळ्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अविनाश्य-क्रूर-कर्माणि कियन्त्य् अकरवम्, क्रान्त्वा भूमिं स्वीकृतवन् मत्-स्वामिन् दामोदर इत्य् एवम् उक्त्वा । [[आक्रुश्याक्रश्य|आक्रुश्याक्रुश्या]] [[द्रुतमना|द्रुत-मनाः]] नेत्र-जलं प्रवहन् तिष्ठामि चेत्, पापिष्ठस् त्वम् इत्य् एकं वद पापिष्ठस्य दृष्टि-गोचरे आगत्य ॥ ३ ॥
 </details>
@@ -37,7 +36,7 @@ even, “You are a sinner!”
 कॊनॆयिल्लदन्तॆ पापकार्यगळन्नु ऎष्टॆष्टु माडिद्देनो काणॆ. बॆळॆदु\(विस्तरिसि\) लोकगळन्नु अळॆदुकॊण्ड नन्न स्वामिये, दामोदरा ऎन्नुत्ता ऎन्नुत्ता कूगि कूगि, मनस्सु करगि, कण्णुगळल्लि नीरु सुरिसुत्तिरलागि, नीनु पापि ऎन्दु बगॆदु एनॊन्दन्नू हेळलारॆयल्ल, पापियाद नानु काणुवन्तॆ बन्दु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अनाश्यम् अघ-सञ्चयं मुहुर् अहं कियन्तं व्यधां
 पद-त्रय-वशीकृत-विविध-लोक ! दामोदर ! ।
@@ -125,13 +124,13 @@ Who measured the worlds and Tāmōtarā, (got bound by a cord).
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 मम त्वां न प्रदर्शयसि चेत्, "त्वं मां [[द्रष्टु|द्रष्टुं]]" भाग्यं नाकरोर् इति वा नेत्राग्रे आगत्यैकं न वदसीत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 इस प्रकार एक [[P123]]
 
@@ -142,7 +141,7 @@ Who measured the worlds and Tāmōtarā, (got bound by a cord).
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — यदि आप मुझे दर्शन नहीं दे सकते हैं तो 'हे सूरे ! तुम दर्शन के योग्य पुण्य नहीं किये हो' इस प्रकार सम्मुख आकर कहने की कृपा क्यों नहीं करते; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -204,5 +203,94 @@ Who measured the worlds and Tāmōtarā, (got bound by a cord).
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār lustily calls out the Lord, stressing alternately His transcendent glory when He measured all the regions, high and low, in just three strides, and His amazing simplicity as the naughty child (Tāmōtarā), whose tummy was bound by a rope, as a punishment for stealing butter. It matters not to him whether the Lord calls Him a Saint or a Sinner and even if the Lord wants to despise him as a sinner, the Āḻvār would want Him to come, face to face, and say so, as he will then have the pleasure of seeing Him. Even if the Lord would not appear before the Āḻvār, the latter will be pleased if the Lord could tell, within his hearing, that he is a despicable sinner. The Āḻvār will then have the satisfaction of hearing the Lord’s voice.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In third pAsuram, AzhwAr becomes displeased saying “You are not presenting yourself in front of me, at least you can come in front of me and say ‘You are not virtuous enough to see me’ to make me become devoid of such desire to see you; you are not even doing that”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “If I call out for you who is very humble/obedient towards those who exclusively exist for you, you are not even coming in front of me and telling ‘Why are you, who has committed sins, calling out to me?'”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as said in SrIvaikuNta sthavam 60 “*yadhbrahmakalpaniyuthAnubhavE’pyanASyam*” (sins committed by this jIvAthmA in half a moment cannot be atoned even over a period of 1000s of days of brahmA), even if experienced for many kalpas (kalpa – a day of brahmA))  
+Ivu ilAdha – indestructible  
+thIvinaigaL – cruel sins (which lead to agony)  
+eththanai – countless  
+seydhanan kol – have I committed?
+
+(When asked “what is that?”)  
+thAvi – measured (with his divine feet)  
+vaiyam koNda – captured the universe to fully exist for you  
+endhAy – oh my lord!  
+dhAmOdharA – Oh one who is having the scar of the rope on your waist (which was tied by yaSOshA to show that you are obedient towards those who are fully existing for you)  
+enRu enRu – saying so  
+kUvik kUvi – calling out many times without break  
+nenju urugi – heart melting as water  
+kaN pani sOra – that water flowing out as tears  
+ninRAl – if I stood (with agony)  
+pAviyEn – me, who is having sins (which stop me from seeing you)  
+kANa – to see  
+vandhu – appear in front of me  
+nI – you  
+pAvi – are a sinner  
+enRu – that  
+onRu sollAy – you are not telling.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Have I committed indestructible countless cruel sins? Oh my lord who measured and captured the universe to fully exist for you! Oh one who is having the scar of the rope on your waist! If I who is having sins that are stopping me to see you, stood and called out to you saying these, with my heart melting as water and that water flowing out as tears, you are not appearing in front of me and telling “You are a sinner”. AzhwAr implies that emperumAn appearing to say that AzhwAr is a sinner is also sufficient. Ivu – destruction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *IvilAdha thIviinaigaL* – I am committing big sin; should I commit sins which cannot be exhausted even by experiencing the effects of it? Would “*nAbhuktham kshIyathEkarma*” (if the effects of the actions are not experienced, they don’t get exhausted) be false in my case \[i.e., some effects are already experienced, at least those karma should be exhausted by now; but it appears that I have so much karma left\]; even after experiencing the effects, should \[a large portion of\] it remain? \[But\] Did AzhwAr experience the effect of his sins? Yes – he experienced the effect of all his sins \[the great agony\], when emperumAn turned away from AzhwAr for half a moment.
+- *thIvinaigaL eththanai seydhanan kol* – Does “*seyvinai*” just indicate one sin? How many crores of sins have I done?
+- *thAvi* … – Are you not capable of doing difficult tasks effortlessly? Don’t you protect everyone at that time without limiting yourself? He set out his divine feet to protect them and AzhwAr too being fully captivated by that act, said “*endhAy*“.
+- *dhAmOdharA* – When some persons \[dhEvaki and nandhagOpa in previous births\] prayed to have you as their child, did you not appear as their child and become submissive to them to be disciplined by them? She \[yaSOdhA\] saw your act of stealing the butter, tied you to the mortar and beat you up, to starve you also.
+- *enRu enRu* – He is not of the nature of saying this \[incident\] once and speaking about something else subsequently.
+- *kUvik kUvi* – Repeatedly calling out speaking about these incidents.
+- *nenju urugi* – The first calling out leads to subsequent calling out, the sound from his throat entering his ear and causing the heart to melt like fluid matter.
+- *kaN pani sOra ninRAl* – As the eyes will act on behalf of the heart, they shed overflowing tears. When that happens,
+- *pAvi* … – To sustain myself by becoming free from desire \[to see you\]; Can emperumAn not come in front of me and say “Why are you desiring to be helped by me like I helped indhra, yaSOdhA et al? indhra was sathva nishta \[situated in sathva guNam (goodness)\], yaSOdhA was my mother, \[but\] you are a sinner”? \[Is indhra a sathva nishta?\] Since emperumAn divided dhEvas (celestial deities) and asuras (demons) based on their qualities, indhra can be said to have sathva guNam since he is counted along in dhEvas.
+- *onRu sollAy* – You can tell me “You are fortunate \[or you are a sinner\]”. I don’t care about the meaning of your words, I just want to hear you speak.
+
+But there is restriction while you say that.
+
+- *pAviyEn kANa vandhu* – You have to appear in front of me and say that. You are capable of being present in my heart and speaking to me – but I will not be satisfied with that.
+- *pAviyEn* – While the whole world is happily living its life, I am so sinful that I cannot sustain myself without hearing you speak in this manner.
+- *kANa vandhu* – This is SabdhAdhi vishaya prAvaNyam \[attachment towards sense enjoyment\] of AzhwAr \[i.e., his senses too are attached to bhagavAn only\]; sollAy is explained in two ways – “come and tell me” as well as “you are not even coming and telling me this”.
+</details>
 </details>
 </details>

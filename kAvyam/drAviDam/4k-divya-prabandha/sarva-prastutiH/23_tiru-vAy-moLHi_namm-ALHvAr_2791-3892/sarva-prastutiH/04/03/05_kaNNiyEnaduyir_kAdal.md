@@ -1,7 +1,6 @@
 +++
 title = "०५ कण्णियॆनदुयिर् कादल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४९ - ०५</summary>
 
 कण्णि यॆऩतुयिर् कादल् कऩकच् चोदि मुडिमुदला,  
@@ -14,7 +13,7 @@ title = "०५ कण्णियॆनदुयिर् कादल्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 माला मम प्राणः स्नेहः कनक-ज्योतिः-किरीटादि, असंख्य-बहुविधाभरणान्य् अनुरूप-वस्त्रम् अपि स एव । उपसर्प्य [[त्रिलोक्येडयमाना|त्रिलोक्येड्यमाना]], कीर्तिश् च स एव, कृष्णस्य मद्-उपकारकस्य मत्-स्वामिनः काल-चक्रवतः ॥ ५ ॥
 </details>
@@ -36,7 +35,7 @@ Give your grace to the world:
 अत्याकर्षकनू \(श्रीकृष्णावतारियू\), नम्म स्वामियू, नम्म तन्दॆये आद कालवन्ने चक्रायुधवन्नागि उळ्ळवनिगॆ हूविन हारवागिरुवुदु नन्न आत्म. चिन्नद हॊळॆयुव किरीट मुन्ताद लॆक्कविल्लद \(साटियिल्लद\) अनेक दिव्याभरणगळू ऒप्पुवन्थ पीताम्बरवू, मूरुलोकगळु समीपिसि स्तुतिसुव कीर्तियू नन्न आशॆये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* "ह्य् अपि भवत्-सेवाम् अकृत्वा स्थिते ऽ-" इति पाठान्तरम् ।
 
@@ -128,13 +127,13 @@ And the praises the three worlds heap on Him, their aggregate.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 स्वस्य स्नेहादिष्व् एकैकम् एवाभरणादि-सर्वं परिच्छदास् तस्य जाता इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 [[P43]] "माला मम प्राणः" - "मदीयम्" इति ममाभिमतं किल् अयम् स्वस्य मालात्वेन स्वीचकार । "वक्षो माले" (स॰ १०.५.०२)[^3_5_1] इत्य् उक्तायाः स्वस्य मालात्वेन स्वीकारः प्राप्तः, तथा विना मम सत्तां किल स्वस्य मालात्वेन स्वीकरोति । "स्नेह" इत्य् आदि - स्पृहणीयम् आधिराज्य-सूचकं श्री-किरीटम् आदिर् येषां तान्य् असंख्यानि संख्या-शून्यानि बहु-विधान्य् आभरणान्य् अपि मम स्नेहः । अस्य स्नेहस्याभरणत्वं कथम् ? इति चेत्, अस्य स्नेहस्य स्वयं विषयो ऽभवद् इत्य् अनेनास्यानेका-भरण-धारण-जन्य-कान्तिर् मम जातेत्य् अभिप्रायात्, तथा ऽभिधीयते । "अनुरूप-वस्त्रम् अपि स एव" - श्री-कटि-प्रदेशानुरूपं श्री-पीताम्बरम् अपि स स्नेह एव । एकस्मिन् दिवसे श्री-वैष्णव-रजकः, श्री-वस्त्राणि सम्यग् विशोध्यादायागत्य श्री-भाष्यकारं प्रादर्शयत् । सो ऽतीव [[तृप्तोऽमु|तृप्तो ऽमुं]] हस्ते गृहीत्वा स्वामि-चरण-सन्निधानं नीत्वा "स्वामिन्न् अयम् श्री-कट्य्-अनुरूपम् अशोधयत् तन् [[ने त्राभ्याम्|नेत्राभ्याम्]] अवलोकय" इति तानि प्रादर्शयत्, दृष्ट्वा प्रीतो भाष्यकारं शब्दाप्य, "[[एतदर्थ|एतद्-अर्थं]] रजकेनास्मद्-विषये[^3_5_2] कृता अपराधाः क्षान्ताः" इत्य् अवदत् । "अनुरूप-वस्त्रम् अपि स एव" - एक-जातीय-नाना-भवनं विहाय, विजातीय-नाना-भवनम् आरभते । पुरुषोत्तम-लक्षणं श्री-पीताम्बरम् अपि स स्नेह एव । अनेन बहु-कालेन क्रियमाणं दिव्याभरणं दिव्य-पीताम्बरं खलु ; "अज्ञान-काले दास्ये प्रीतिम् [[उत्पाद्ये|उत्पाद्य]]" (स॰ २.३.१३) इत्यस्य स्नेहः सत्ता-प्रयुक्तः खलु । "महारजतं वासः" (बृ॰ ४.३.६) "अनृत-शून्य-गीति" (स॰ ४.३.११) त्वात् "इदं सम्भवति न वा" इति न शङ्कनीयम् । "[[उपसयेत्यादि|उपसृप्येत्यादि]]" - विशेषज्ञाविशेषज्ञ-साधारण्येन त्रिलोक्यां स्थितः सर्वैर् उपसर्प्य वर्धमानः समुद्रैर् इव क्रियमाणायाः स्तुतेर् विषयी-भूता कीर्तिर् अपि स स्नेह एव । "अस्य स्नेहानन्तरम् अन्य-पराश् च अनन्य-पराः सन्तः स्तुवन्ति" इत्य् अयं जानाति । एतत्-स्नेहार्थं हस्तौ व्यापार्य कृषि-करण-प्रकारम् आह इतः परम् ; वृत्तवतः प्रदर्श्य किल् इमं वृत्ति (स॰ १०.६.१)[^3_5_6]-परम् अकरोत् । "काल-चक्रवतो मद्-उपकारकस्य मत्-स्वामिनः कृष्णस्य" - सुदर्शन-हस्त-सौन्दर्यं प्रदर्श्य मम अनन्य-परत्व-महोपकारं कृत्वा, "अतीते काले आशां प्राप्तवताम् अस्ति किं [[नेत्रयोनिद्रे|नेत्रयोर् निद्रे]]" (तिरु॰ वि॰ ६७) इत्य् आकारवन्तं मां कृतवतः मत्-स्वामिनः कृष्णस्य । काल-चक्रम् - दिनं रात्रिं कर्तुं समर्थः खलु । कालं प्रवर्तयच् छ्री-सुदर्शनम् । काल-वश्यतां निवर्तयद् इति वा । "नार्चयिष्यन्ति" (वि॰ पु॰ ६.१.१४६) इत्य् उक्त-काले ऽपि "तमः-प्रद-महा-भूम्याम्" अहम् अपि तमो दूरीकृत्य "कृपा-पूर्ण-श्री-चक्रम्" (तिरु॰ वि॰ ३३) स्वयं हस्तं यथा न त्यजति तथा चरणाव् अहं न त्यजेयम् इत्य् एतन्-निदान-रुचि-जनकं सुदर्शनम् । तस्य हस्ते स्थित्वैवायं यथा चरणयोर् निपतेत् तथा ऽकरोत् स किल ॥ ५ ॥
 
@@ -145,7 +144,7 @@ And the praises the three worlds heap on Him, their aggregate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — मेरे स्नेह, प्राण और वस्त्रादियों में एक-एक ही श्रीप्रभु के आभरण वस्त्रादि हो. गये; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -216,5 +215,89 @@ And the praises the three worlds heap on Him, their aggregate.
 \(iii\) Speaking about the Lord’s acceptance of the Āḻvār’s devotion as equivalent to the silken robes of His choice, here is an interesting anecdote:
 
 One day, a Dhobi of the holy men of Śriraṅgam brought the clothes, *laundered by him with loving care*, to be worn by the Idol of Lord Raṅganātha, to the great Ācārya, Rāmānuja first, for his approbation. Very pleased with the extra-fine work of the washerman, Śrī Rāmānuja led him straight to the Shrine and requested Lord Raṅganātha to have a look at the clothes, laundered so well, befitting His august Self. The Lord not only condescended to signify His loving approval but also declared, “For the loving service of this washerman, we now grant reprieve to that other washerman, who offended us during our Avatāra as Kṛṣṇa”. It may be recalled that, when Kṛṣṇa and Balarāma went to Mathurā, escorted by Akrūra, the dhobi, who washed the clothes of King Kaṃsa, was passing along with a donkey-load of laundered clothes of the royalty. He, however, declined to supply the clothes demanded of him by the Divine Brothers. For that offence, committed nearly four thousand years earlier, the Lord, in His Iconic Form as Raṅganātha, now granted him pardon because of the devotion of the washerman ushered into His presence by Śrī Rāmānuja. This is a case of vicarious reward, rather, expiation, betokening the Lord’s adoration of the true devotion of His Subjects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In fifth pAsuram – AzhwAr says that each one of his qualities such as snEham (friendship) etc towards emperumAn is an ornament and other appendage for emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For krishNa who is enjoyable, the lord, the benefactor and is easily approachable, my prEma (love) etc are the ornaments etc”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAlam – to control the time  
+chakkaraththAn – having the thiruvAzhi (divine chakra \[disc\])  
+emmAn – (by showing such beauty) being the lord who enslaved me  
+empirAn – my great benefactor (one who lets me enjoy such beauty eternally)  
+kaNNanukku – krishNa (who incarnated with simplicity synchronous with the time)  
+enadhu – my dear  
+uyir – AthmA  
+kaNNi – became the garland (which is placed on his head);  
+kAdhal – prEma \[love\] (which is the natural expression of this AthmA)  
+kanagam – golden  
+sOdhi – radiance (which reveals his supremacy over all)  
+mudi mudhalA – crown etc  
+eN il pal – innumerable  
+kalangaLum – became ornaments;  
+Elum – matching (revealing his supremacy over all)  
+Adaiyum – his divine pIthAmbaram (garment)  
+ahdhE – the same;  
+mU ulagum – three types of AthmAs \[nithya (eternally free), muktha (liberated), badhdha (bound) souls\]  
+naNNi – approach  
+naviRRum – continuously recite  
+kIrththiyum – eulogies  
+ahdhE – the same
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For krishNa who is having the divine chakra to control the time, who is the lord who enslaved me and who is my my great benefactor, my dear AthmA became the garland; my prEma (love) became his innumerable ornaments such as the golden radiant crown etc; the same \[prEma\] became his divine pIthAmbaram (garment); the eulogies which were continuously recited by the three types of AthmAs who approach him, also are the same \[his ornaments\].
+
+AzhwAr considers emperumAn‘s acceptance of his love as wonderful decorations and greatness for emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNi enadhuyir* – Whatever I considered as mine, he accepted that as his garland \[what a great quality\]! It is apt for him to have SrI mahAlakshmi who is said as in thiruvAimozhi 10.10.2 “*mArvaththu mAlai*” (the garland of his chest); instead he is having my existence as his garland.
+- *kAdhal* … – My love is his attractive, supremacy revealing divine crown and many other divine ornaments. How can AzhwAr‘s friendship become emperumAn‘s ornaments? emperumAn after becoming the target of AzhwAr’s love, considers that he acquired all the radiance that would be acquired by wearing many divine ornaments – thus based on emperumAn’s opinion, AzhwAr’s love is considered as the many ornaments for emperumAn.
+- *Elum Adaiyum ahdhE* – The same love is the matching divine garment for his waist. Once when a SrIvaishNava vaNNaththAn (washerman), washed \[periya perumAL’s\] clothes perfectly and presented to emperumAnAr, being very pleased, he held washerman’s hands and took him in front of periya perrumAL and said “nAyanthE! please bestow your divine glance for the clothes he washed to match your divine waist” and mercifully showed the clothes to periya perumAL. periya perumAL became very pleased and mercifully spoke to udaiyavar “For the sake of this washerman, I have forgiven the washerman who committed offense towards me in krishNAvathAram \[When krishNa and balarAma entered mathurA, they first met a washerman who refused to give freshly washed clothes to them and insulted them, to be killed by krishNa\]”.
+- *Elum Adaiyum ahdhE* – Not just one type of object, but all types of objects for him. AzhwAr‘s love is the divine pIthAmbaram (yellow garment) which highlights his supremacy also. This \[love\] is the long time effort which becomes emperumAn‘s divine ornaments and garments. His love is what sustains him as said in thiruvAimozhi 2.3.3 “*aRiyAk kAlaththuLLE adimaikkaN anbu seyviththu*” (when there was no scope to know about such relationship, you engaged me in servitude towards you). bruhadhAraNyaka upanishath 4.3 “*mahArajathamvAsa:*” (the best golden garment). Since AzhwAr’s pAsurams are as said in thiruvAimozhi 4.3.11 “*poyyil pAdal*” (songs which have no lies), no need to doubt his words.
+- *naNNi mU ulagum* … – Not just greatly knowledgeable devotees, but all come and approach him and glorify him like waves rising from ocean – AzhwAr‘s love is such glorification. After accepting AzhwAr’s love, emperumAn started thinking “even those anyaparar (devotees with ulterior expectations) became ananyaparar (exclusive devotees)”.
+
+Subsequently, emperumAn’s efforts to kindle such love in AzhwAr, is explained; he showed already serving devotees and converted AzhwAr to be like them.
+
+- *kAla chakkaraththAn em pirAn emmAn kaNNanukku* – For my lord, krishNa, who manifested his divine combination of beautiful hand and divine chakra and bestowed me ananyaparathvam (exclusive existence for emperumAn) and made me to be as said in thiruviruththam 97 “*kazhivadhOr kAdhal uRRArkkum uNdO kaNgaL thunjudhal*” (can those who have great love towards emperumAn, close their eyes and ever sleep?).
+- *kAla chakkaram* – He \[sudharSana chakkaraththAzhwAr\] can turn day into night. thiruvAzhi (divine chakram) which controls time. Also explained as the divine chakram that can eliminate our binding to time. In the dark times as said in SrIvishNu purANam 6.1.41 “… *nArchayishyanthi*” (In the kaliyuga, by the influence of crooked persons, people will stop worshipping vishNu, the sarvESvara) and in the samsAram \[material realm\] which is said as in thiruvAimozhi 10.6.1 “*iruL tharu mA gyAlam*” (this world which gives us ignorance), the divine chakra which drives out the darkness as said in thiruviruththam 33 “*aruLAr thiruchchakkaram*” (the divine chakra which is filled with mercy), which kindles my taste \[towards him\] and keeps me inseparable at his divine feet as he resides inseparable in his hand. chakkaraththAzhwAr will stay in his hand and make everyone fall at emperumAn‘s divine feet.
+</details>
 </details>
 </details>

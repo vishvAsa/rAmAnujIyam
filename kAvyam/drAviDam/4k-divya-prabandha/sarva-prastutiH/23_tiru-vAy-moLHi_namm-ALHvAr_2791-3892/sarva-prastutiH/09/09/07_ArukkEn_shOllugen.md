@@ -1,7 +1,6 @@
 +++
 title = "०७ आरुक्कॆन् शॊल्लुगेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६७ - ०७</summary>
 
 आरुक्कॆन् शॊल्लुगेन् अन्नैमीर्गाळ्\! आरुयिरळवन्रु इक्कूर्तण्वाडै  
@@ -14,7 +13,7 @@ title = "०७ आरुक्कॆन् शॊल्लुगेन्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कस्य किं वदामि मातरः! पूर्णप्राणस्य परिमाणवान् न भवत्य् अयम् तीक्ष्ण-शीतलोत्तरानिलः, मेघ-समान-विग्रहेणास्मद्-कृष्णेन कपटेनापहृतं तद् असहायं मनस् तत्-स्थले तथैव। श्रीमद्-अगुरु-धूमो वीणा-तन्त्री-पञ्चमः शीतलार्द्र-चन्दनम् आलोड, युद्धोन्मुखोत्तरानिलः शीतल-मल्लिका-कुसुम-नवीन-परिमलं गृहीत्वा वाति हा॥ ७ ॥
 </details>
@@ -39,7 +38,7 @@ all come and seem to fight me.”
 हेळुवॆ? कृष्णनु नन्नॊडनॆ सेरिद समयदल्लि तन्न कप्पुमोडदन्था बण्णद सौन्दर्यदिन्दलू, अवनुनन्नॊडनॆ आडिद क्रीडॆगळिन्दलू, शृङ्गार चेष्टॆगळिन्दलू ननगॆ जॊतॆयागिरबेकाद नन्न मनस्सु अवनॆडॆगे होगि अल्लेनिन्तुबिट्टितु. ऎल्लरिगू तम्पु ऎनिसुवन्तॆ बीसुव तङ्गाळियू अधिकवागि नन्न आत्मावन्नु कॊल्लुमदक्कॆ बेकाद्दक्किन्तलू हॆच्चु तॊन्दरॆयन्नुण्टु माडुत्तिदॆ. ई तम्पुगाळियू नन्नमेलॆ युद्धक्कॆ बरुवन्तॆ, अगिल् ऎम्ब साम्ब्राणिय परिमळदिन्द कूडिद हॊगॆ यन्नु हॊत्तुतरुत्तिदॆ. रॊंय् ऎन्दु बीसुत्ता वीणॆय तन्तिय पञ्चम ऎम्ब स्वरवन्नू होलु त्तिदॆ. आगष्टेअरॆदु तयारिसिद चन्दनवन्नु वैयल्लॆल्ला पूसिकॊण्डन्तॆ गाळियू तम्पागि बीसु त्तिदॆ. जॊतॆगॆ, ऎल्लरिगू इष्टवागुव अरळिद मल्लिगॆ हूविन परिमळवन्नु मूसुवन्तॆ बीसुत्तिदॆ ई गाळि, अय्यो\! नन्नन्नु ईगाळि कॊल्लुत्तिदॆयल्ला\! एनु कष्टवॆन्दु हेळलि तायन्दिरे\! हेगॆ हेळलि\!” ऎन्दु अळुत्ताळॆ विरह तापदिन्द बळलुत्तिरुव पराङ्कुशनायकि. तम्पाद गाळियू आ विरह ताप वन्नु शमनगॊळिसुत्तिल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कन कரி :|??]]
 व्याप्तात्मार्हो ह्य् अयम् अति-पृथुः शीतलोदीच्य-वायुः ।
@@ -95,13 +94,13 @@ The biting blast does my soul torment.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७ (यान्त्रिक-पाठः)</summary>
 
 पूर्वोक्ता बाधक-वर्गाः सर्वे सम्भूयागत्य चक्षुषा ऽनवलोक्य बाधन्ते
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ७ (यान्त्रिक-पाठः)</summary>
 
 १ — परस्परोक्त-वार्तानभिज्ञत्वाद् आन्ध्र-देशीयो ऽन्यथार्थं कल्पयति, तद्वद् इत्य् अर्थः। * स्वरूप-ज्ञानवतां स्व-प्रवृत्ति-रहितानां विषय-प्रावण्य-रहितानाम्।
 
@@ -117,7 +116,7 @@ The biting blast does my soul torment.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — पूर्वोक्त सभी बाधक वर्ग, सामूहिक रूप से आकर आँख मूंदकर दुःख दे रहे हैं; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 
@@ -183,5 +182,99 @@ The biting blast does my soul torment.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The elderly ladies around derive comfort from the very things which oppress the Nāyakī, as if they have all conspired together to torment her. How then can they feel her pulse and sympathise with her? Verily, they just cannot follow the language of the Saint, soaked in God-love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the seventh pAsuram, parAnguSa nAyaki says “All the previously explained entities are coming together and tormenting me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAr okkum mEni – having complexion like dark cloud (which rains without any restriction)  
+nam kaNNan kaLvam – krishNa, who gave himself to make us have everything, by his mischievous acts  
+kavarndha – taken away  
+aththani nenjam – that lonely heart which moved away from us  
+avan kaN ahdhu – reached him;
+
+(thinking to torment her in such lonely state)  
+sIr – wealth of fragrance  
+uRRa – having  
+agil pugai – eagle-wood smoke  
+yAzh narambu – the sound of the string of yAzh (string instrument)  
+panjamam – the tune named panchamam  
+thaN pasum sAmaththu – cool sandalwood paste  
+aLaindhu – entering and touching them
+
+(to torment, even without the help of these tools, having self-ability)  
+pOr uRRa – ready to battle  
+vAdai – northerly breeze  
+thaN – cool  
+malligaip pU – jasmine flower’s  
+pudhu maNam – fresh fragrance  
+mugandhu koNdu – fetching and carrying  
+eRiyum – blowing;  
+ikkUr – being dense with such tools  
+thaN – cool  
+vAdai – northerly breeze  
+Ar uyir aLavu anRu – is beyond the ability of my AthmA;  
+annaimIrgAL – Oh mothers (who are still caring towards me)!
+
+(this state which is only known well to me)  
+Arukku en sollugEn – how can I tell anyone?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa, who gave himself to make us have everything, through his mischievous acts, who has dark cloud like complexion, has taken away that lonely heart which moved away from us and it reached him; the battle-ready northerly breeze entering and making contact with eagle-wood smoke which is having wealth of fragrance, the sound of the string of yAzh, the tune named panchamam and cool sandalwood paste, fetches and carries the fragrance of cool jasmine flower and is blowing them on us;  the cool northerly breeze  which is dense with such tools, is beyond the ability of my AthmA; Oh mothers! How can I tell this to anyone?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Arukku en sollugEn …* – Shall I tell this to you who have my heart and who consider the harmful entities as enjoyable and are seeking them?
+
+As the mothers hear this, they will naturally say “What! As the heart belongs to the individual, should one not search for favourable entities for the self?” For such mothers “I am telling now”
+
+- *Ar uyir aLavanRik kUr thaN vAdai* – The cool northerly breeze which is coming in abundance, is beyond the capacity of our AthmA. If the heart is with us, even if the harmful entities hurt us, we can tolerate that and survive; but the heart has left for a place of no return as said in thiruvAimozhi 7.3.4 “*en nenjinArum angE ozhindhAr*” (my heart reached him).
+- *kAr …* – krishNa who has an invigorating form like a cloud; he is obedient towards us and he made us exist exclusively for him by manifesting his such form; his kaLvam (mischief) is his humble sweet talks and acts during the union; nAchchiyAr thirumozhi 2.4 “*pEchchum seygaiyum*” (his talks and acts); my distinguished heart which was stolen by such talks and acts, has become his now.
+- *sIr …* – They don’t know that only the body is remaining here. The northerly breeze, on top of coming as the chief tormentor, is also bring along the other entities and all of them are falling atop me competing with each other as said in SrI rAmAyaNam yudhdha kANdam 30.30 “*EshaivASam sathE lankAm*” (this neela \[a vAnara chieftain\] alone is capable of destroying lankA).
+- *sIr uRRa …* – Having *sIr* means being abundantly beautiful. That is – while the fragrant smoke is tormenting, the smoke is not blocking the vision. Well made yAzh. Tune named panchamam.
+- *thaN pasum sAndhu* – Cool sandalwood paste which remains fresh on the objects applied.
+- *aNaindhu* – Carrying them along.
+- *pOr uRRa vAdai* – The northerly breeze is so valorous that it makes other entities look like \[useless\] chaff. The northerly breeze which is set to fight the battle.
+- *thaN malligaip pU* – Fetching the fresh fragrance of invigorating jasmine flower. The limitation is only in those who can smell it; there is no shortage in fragrance.
+- *eRiyumAlO* – it \[the northerly breeze\] blew on her staying far away from her, so that it is not affected by her virahAgni (fire of separation); just as those who would heat the arrow and shoot from a distance.
+</details>
 </details>
 </details>

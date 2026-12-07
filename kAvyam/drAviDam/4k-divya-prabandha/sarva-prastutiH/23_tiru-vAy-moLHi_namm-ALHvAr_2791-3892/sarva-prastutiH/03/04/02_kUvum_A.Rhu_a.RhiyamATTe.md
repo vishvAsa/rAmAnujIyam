@@ -1,7 +1,6 @@
 +++
 title = "०२ कूवुम् आऱु अऱियमाट्टेऩ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४७ - ०२</summary>
 
 कूवुम् आऱु अऱियमाट्टेऩ्  
@@ -33,7 +32,7 @@ Should I say you are wisdom?
 You are the lotus-eyed Kaṇṇan praised by the whole world.  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वे क्ष्मा-भृत इत्य् अथादृत-गुणा वृष्टिर् वरेत्य् [[उज्वलत्-|उज्ज्वलत्-]]
 तारा इत्य् अथवा वदानि रसना-सम्भूत-विद्या इति ।
@@ -43,9 +42,10 @@ You are the lotus-eyed Kaṇṇan praised by the whole world.
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-स्तोतुं नैव हि शक्नुयां मम विभुं कृष्णं सरोजाम्बकं ! किं बाऽमी गिरयः ? किमेतदखिलं वर्षं च सञ्जीवनम् । भास्वतारकमालिका किंमथवा वेद्याः कलाश्चाखिलाः ; किं ज्ञानाश्रयवाच्यराशिस्थवा नैवास्मि वक्तुं प्रभुः ॥  
-६.१  
-३२
+स्तोतुं नैव हि [[शक्कु यां|शक्नुयां]] मम विभुं कृष्णं सरोजाम्बकं !  
+किं [[वामा|वाऽमी]] गिरयः ? किम् एतद् अखिलं [[वर्ष० च सवन ?|वर्षं च सञ्जीवनम्]] ? ।  
+भास्वत्-तारक-मालिका किम् अथवा वेद्याः कलाश् चाखिलाः  
+किं ज्ञानाश्रय-[[शब्दराशिस्थवा|शब्द-राशिर् अथवा]] [[नैवा|नैवास्मि]] वक्तुं प्रभुः ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -183,10 +183,11 @@ Or sweet sounds pregnant with meanings lofty?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र कुन ळ् अनैत्तु म् ऎन्नॊ-(भूविकारवाद) पर्वत गळॆल्ला ऎन्दु हेळुवॆनो? मेवु शीर्-सकलजीवनगुणोत्कर्षवुळ्ळ मारियॆनॆ (जलकारवाद) मळॆयॆन्दु हेळुवनो ? विळु प्रकाशिसुव, तारक्कॆ कळॆनॆ-(तेजःकारवाद) नक्षत्रादिगळॆन्दु हेळु वॆनो ? नावियल्-नालिगॆयल्लि सेरुव, क कळॆ-(वायुकार वाद) विद्यास्थानगळॆन्दु हेळुवॆनो ? आ नम् - अर्थज्ञानक्कॆ, नल्ला वियॆनॆ-शरीरवाद (आकाशकारवाद) शब्द विशेषगळॆन्दु हेळु वॆनो ? पावु-विस्त्रतवाद, शीर्-गुणविभूतिगळुळ्ळ, कर्ण्ण (ननगॆ सुलभनाद) कृष्ण रूपियाद, पज्जियक्कण्ण, तावरॆ हूविनन्तॆ कण्णु गळुळ्ळ, ऎर्मा-नन्न स्वामियन्नु, कूवुमालु-वर्णिसुव प्रकार वन्नु, अतियमार्टो-तिळियलारॆनु. 
-268
+**प्र॥** कुन ळ् अनैत्तु म् ऎन्नॊ - ([[भूविकारवाद|भू-विकारवाद]]) पर्वतगळॆल्ला ऎन्दु हेळुवॆनो? मेवु शीर् - सकल-जीवन-गुणोत्कर्षवुळ्ळ, मारियॆनॆ - ([[जलकारवाद|जल-कार्यवाद]]) मळॆयॆन्दु हेळुवनो ? विळु - प्रकाशिसुव, तारक्कॆ कळॆनॆ - ([[तेजःकारवाद|तेजः-कार्यवाद]]) नक्षत्रादिगळॆन्दु हेळुवॆनो ? नावियल् - नालिगॆयल्लि सेरुव, क कळॆ - ([[वायुकारवाद|वायु-कार्यवाद]]) विद्या-स्थानगळॆन्दु हेळुवॆनो ? आ नम् - अर्थ-ज्ञानक्कॆ, नल्ला वियॆनॆ - शरीरवाद ([[आकाशकारवाद|आकाश-कार्यवाद]]) शब्द-विशेषगळॆन्दु हेळुवॆनो ? पावु - [[विस्त्रतवाद|विस्तृतवाद]], शीर् - गुण-विभूतिगळुळ्ळ, कर्ण्ण - (ननगॆ सुलभनाद) कृष्ण-रूपियाद, पज्जियक्कण्ण - तावरॆ-हूविनन्तॆ कण्णुगळुळ्ळ, ऎर्मा - नन्न स्वामियन्नु, कूवुमालु - वर्णिसुव प्रकारवन्नु, अतियमार्टो - तिळियलारॆनु.
 
-ता॥ (महाभूतगळ कार विशेषवन्नु हेळुत्तारॆ. काठिन्यदिन्द भूमिकारवाद पर्वतगळु ऎन्दु हेळले, सकलात्मजीवन गुणो त्कर्षवुळ्ळ जलकारवाद मळॆयॆन्नले, तेजःकारवाद नक्षत्रगळु- ऎन्नले, जिह्वास्थानवर्तियागि वायुकारवाद विद्याविभागगळॆन्नले, अर्थज्ञानोपकारकवाद आकाशकारवाद शब्द विशेषगळु-ऎन्नलॆ, अपार गुणविभूति विशिष्टनागि पद्माक्षनागिरुव नन्न श्री कृष्णनन्नु नानु एनॆन्दु वर्णिसबेको तिळियलारॆनु. (पर्वत-वर्ष-नक्षत्र- विद्यास्थान-शब्द तदर्थादि सकलपदार्थगळिगू इवने आत्मभूतनॆन्दु भाववु.)
+[[P268]]
+
+**ता॥** (महा-भूतगळ [[कार विशेषवन्नु|कार्य-विशेषवन्नु]] हेळुत्तारॆ.) काठिन्यदिन्द [[भूमिकारवाद|भूमि-कार्यवाद]] पर्वतगळु ऎन्दु हेळले, [[सकलात्मजीवन गुणोत्कर्षवुळ्ळ|सकलात्म-जीवन-गुणोत्कर्षवुळ्ळ]] [[जलकारवाद|जल-कार्यवाद]] मळॆयॆन्नले, [[तेजःकारवाद|तेजः-कार्यवाद]] नक्षत्रगळु ऎन्नले, जिह्वा-स्थान-वर्तियागि [[वायुकारवाद|वायु-कार्यवाद]] विद्या-विभागगळॆन्नले, अर्थ-ज्ञानोपकारकवाद [[आकाशकारवाद|आकाश-कार्यवाद]] शब्द-विशेषगळु ऎन्नले, अपार-गुण-विभूति-विशिष्टनागि पद्माक्षनागिरुव नन्न श्री-कृष्णनन्नु नानु एनॆन्दु वर्णिसबेको तिळियलारॆनु. (पर्वत-वर्ष-नक्षत्र-विद्या-स्थान-शब्द-तद्-अर्थादि-सकल-पदार्थगळिगू इवने आत्म-भूतनॆन्दु भाववु.)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -196,5 +197,80 @@ Or sweet sounds pregnant with meanings lofty?
 The bright stars owe their structure, composition and luminosity to the element of fire, while all that knowledge imparted by word of mouth is rendered possible by the element called air. Transmission of sound is effected through the medium of space (ākāśa). If sound is looked upon as the body, knowledge is its soul. Sound becomes worth its while only when it conveys the right meanings and nourishes the soul with the right type of knowledge.
 
 \(ii\) It only bespeaks the unlimited glory of the Lord and the immeasurable extent of His possessions, if even Saint Nammāḻvār, endowed with full and complete knowledge by the Supreme Lord Himself, should fumble and falter, unable to give adequate expression to the Lord’s attributes and acquisitions, His flooding fame etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In second pAsuram – AzhwAr explains the (transformed) effects of five great elements in proper order and explains bhagavAn being owner of those.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr explains the effects of the five great elements which were discussed in previous pAsuram.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kunRangaL anaiththum – all mountains (that are effects of earth due to their hard nature)  
+mEvu sIr – having glorifiable qualities (due to helping all living beings) and an effect of water  
+mAri – rain  
+viLangu – effect of fire (due to its radiance)  
+thAragaigaL – stars etc  
+(effect of air) nA – in the tongue  
+iyal – being created  
+kalaigaL – vidhyAsthAnams (fields of knowledge)  
+gyAnam – for in-depth knowledge  
+nallAvi – being the SarIra (body/tool), the sounds which are effects of AkASa (ether)  
+enkO – Should I say or call him?  
+pAvu – vast  
+sIr – having qualities and wealth  
+kaNNan – one who is easily accessible for me  
+pangayak kaNNan emmAnai – my lord who won over me by the beauty of his lotus eyes  
+kUvumARu – method of speaking about him  
+aRiya mAttEn – I am not knowing
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not knowing the method of speaking about my lord who won over me by the beauty of his lotus eyes, who is easily accessible for me, who is having vast (number of) qualities and wealth. Should I call him as all mountains (that are effects of earth due to their hard nature)? Should I call him as rain that is having glorifiable qualities (due to helping all living beings) and an effect of water? Should I call him as stars etc that are effect of fire (due to its radiance)? Should I call him vidhyAsthAnams (fields of knowledge) that are created in the tongue? Should I call him the sounds which are the SarIra (body/tool) for in-depth knowledge and effects of AkASa (ether)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvarmARu* – I don’t know how to compile a song on him to call him. kUvudhal – calling. It is said in periyAzhwAr thiruvAimozhi 1.4.5 “*kUvak kUva nI pOdhiyEl*” (even as I am calling, you keep going). Since AzhwAr acquired his fully expanded knowledge by the causeless grace of bhagvAn \[instead of self-effort\] all aspects are known to him. It is due to overwhelming devotion he is unable to speak; Or, he is unable to speak since bhagavAn‘s wealth is boundless and cannot be easily spoken.
+- *kunRangaL* – Mountains are the effect of Earth (cause) that was mentioned as “*poruvil sIr bhUmi*” \[in previous pAsuram\]. It looks like all the hardness of earth came together to be as the mountain. Should I call him as the mountains that support the earth?
+- *mEvu sIr mAri enkO* – This is the effect of water that was identified in previous pAsuram as “*thaN paravai*“. Should I call him as the cloud which has beauty and coolness that attract those who see it. Clouds are desirable for AzhwAr in two ways – first, they are wealth of bhagavAn and second, they are also comparable \[in some sense\] to physical form and compassion.
+- *viLangu thAragaigaL enkO* – Should I call him as the shining stars etc which are effect of fire that was explained in previous pAsuram as “*thI enkO*“? Stars are a sample for all illuminous objects.
+- *nAviyal kalaigaL enkO* – This the effect of vAyu (air) as highlighted in previous pAsuram as “*vAyu enkO*“. The 64 branches of knowledge which were derived (spoken/taught) using the tongue. \[Isn’t sound an effect of ether? Yes. But \] Manifestation of sound happens as an effect of air \[different frequency of air manifests different sounds\]. All efforts depend on air to succeed.
+- *gyAna nal Avi enkO* – Sabdham (SAsthram) is the quality of ether which is said in previous pAsuram as “*AkAsam enkO*“. The quality in the cause is the cause for the quality in the effect. Isn’t the whiteness in the thread the cause for the whiteness in the cloth \[produced from that thread\]? Also, since AkASam (ether) is the only element remaining \[among the five great elements\], this should point to ether only. When it says Avi (AthmA), it indicates body (sounds, the effect) through lakshaNA (indication). Sabdham (word, SAsthram) is laden with artham (meanings). AzhwAr says “*nallAvi*” (good sound), since there is no defect in Sabdham unlike our senses.
+- *pAvu sIrk kaNNan* – krishNa who is filled with auspicious qualities that are spread everywhere as said in rI rAmAyaNam sundhara kANdam 21.20 “*vidhitha:*” (SrI rAma is well known as one who is well anchored in dharma).
+- *emmAn* … – emperumAn keeps AzhwAr attracted towards him by showing his beautiful eyes. For AzhwAr, there is no distinction between “*pangayak kaNNan*” (*lotus eyed lord*) and “*kunRangaL anaiththum*” (all mountains) \[he sees everything as belonging to bhagavAn\]. Here “*kunRangaL anaiththum*” is explained as a comparison of bhagavAn’s form to the the form of mountains and “*mEvu sIr mAri*” is explained as a comparison of bhagavAn’s complexion to the color of clouds – this is similar to how it is explained in periya thirumozhi 7.10.1 “*perumpuRakkadal*” (bhaktha vathsalan emperumAn in thirukkaNNamangai dhivya dhESam is explained in one point of view to be looking similar to a great ocean instead of explaining him as the ocean itself by sAmAnAdhikaraNa nyAyam\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ पॆरुमैयने वानत्तिमैयोर्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१७ - ०२</summary>
 
 पॆरुमैयने वानत्तिमैयोर्कुं काण्डर्  
@@ -35,7 +34,7 @@ He destroyed my good and bad karma and rules me here.
 मनुष्यनिगिन्तलू श्रेष्ठरु ऎन्दु तोरुवन्तॆ मेलिन स्वर्गलोक सत्य लोक मुन्ताद स्थळगळल्लि वासमाडुव ब्रह्ममॊदलाद देवतॆगळन्नु आळि, नियन्त्रिसि अवरिगिन्तलू दॊड्डवनु आद वनू, तन्नन्नु नम्बदे प्रीतियिन्द नॆनॆसद नास्तिकरु कण्णिन्दकाणलु असाध्यनादवनू लक्ष्मीदेवि यु सदा वासमाडुवन्थ वक्षस्थळ उळ्ळवनू अवळु अल्लि नॆलॆसिरुव सन्तोषदिन्द मधुपान माडिद दुम्बियन्तॆ नसुकॆम्पाद कण्णुळ्ळवनू ऎल्ला लोकगळल्लिरुव ऎल्ला वस्तुगळिगू प्राणिगळिगू ऒडॆयनादवनू पुण्यपाप ऎम्ब ऎरडुविधवाद कर्मगळन्नु नाशमाडि इदे संसारदल्लिये नन्निन्द सेवॆगॊळ्ळुत्तिद्दानॆ. भक्तियोगदिन्द मात्र पडॆयबहुदादवनादरू स्वल्पवू कष्टविल्लदॆ अवनन्नु हॊन्दबहुदु ऎन्नुमदरल्लि सन्देहविल्ल.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अप्य् ऊर्ध्व-भाग्-दिविषदाम् अधिको ऽत्र [[दृष्टुं|द्रष्टुं]]
 तद्-ध्यान-शून्य-मनसां सु-शको न नित्यम् ।
@@ -171,5 +170,58 @@ Enlisted me in His service, day in and day out.
 \(ii\) “*Inaccessible to those who do not inhere in His heart*”
 
 The Lord is inaccessible to those who do not bear any love for Him and are, therefore, not eager to envision Him and commune with Him. As a matter of fact, it is only to those on whom His spontaneous grace alights (Paragata svīkāra), that He becomes accessible.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram, AzhwAr speaks about his own benefit saying “sarvESvaran who is the lord of SrI mahAlakshmi eliminated my hurdles and is accepting my service in this world, everyday”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having greatness beyond brahmA et al who are the residents of higher worlds; he is difficult to be seen by those who don’t think about him in their heart; since lakshmi is eternally residing in his divine form, he is the great lord who is always having reddish divine eyes which highlight ultimate wealth; every day, such emperumAn is accepting my service in this material realm, after eliminating my karma in the form of puNya and pApa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *perumaiyanE vAnaththu imaiyOrkkum* – AzhwAr is reiterating what was explained in thiruvAimozhi 1.3.3 “*amaivudai mudhalkedal odividai aRanilam adhuvAm* *amaivudai amarar*” (dhEvas such as brahmA et al have dharmam (virtuous path) that leads to proper result, have attained high position to be engaged in creation, annihilation etc and are very capable/intelligent). While others are present in lower worlds, they are residing in distinguished worlds; they think highly of themselves as being responsible for creation etc; emperumAn is so great that even such brahmA et al need to surrender unto him and retain their true nature.
+- *vAnaththu* – This \[being in higher world\] is the only distinction they have; when compared with him, there is no difference between us and them. They are more heavily immersed in samsAram than we are. For us, we need to give up only what we hold on to, but for them, they need to give up the whole worlds which are under their control.
+- *kANdaRku …* – When he himself pursues us, for those who reject him, it will not be possible to see him. No need to search for the sambandham (relationship \[between us and him\]) today; the difference lies in whether one desires to attain him or not. AzhwAr is reiterating what is said in thiruvAimozhi 1.3.1 “*piRargaLukku ariya viththagan*” (difficult to attain for those others who are not interested in him).
+- *enRum thirumey uRaiginRa* – AzhwAr is explaining the nithya yOgam (eternal togetherness indicated in “*math*“) in rahasyam (dhvaya mahA manthram). thiruvAimozhi 6.10.10 “*agalagillEn*” (I will not leave his chest even for a moment). AzhwAr is reiterating what is said in thiruvAimozhi 1.3.1 “*malar magaL virumbum*” (one who is dear to SrI mahAlakshmi). One who is always having periya pirAttiyAr residing in his divine form.
+- *sem kaN* – Due to eternal togetherness with her, his divine eyes are always fresh like watered green field.
+- *mAl* – The greatness acquired by having her as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka); AzhwAr is reiterating what is said in thiruvAimozhi 1.3.1 “*arum peRal adigaL*” (our great lord, who is difficult to attain).
+- *nALum …* – Eliminating my karmas which are in the form of puNya and pApa, he accepted the kainkaryam which will be done after leaving this samsAra and reaching paramapadham, in this samsAra, everyday. There he will conduct the sustenance of the AthmAs by letting them experience his qualities; here we will sustain with the knowledge about his qualities.
+</details>
 </details>
 </details>

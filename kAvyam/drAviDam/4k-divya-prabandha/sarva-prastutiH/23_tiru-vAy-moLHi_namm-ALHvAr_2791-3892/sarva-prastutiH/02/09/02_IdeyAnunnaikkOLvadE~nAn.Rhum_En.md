@@ -1,7 +1,6 @@
 +++
 title = "०२ ईदेयानुन्नैक्कॊळ्वदॆञान्ऱुम्, ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९२ - ०२</summary>
 
 इदेयाऩुऩ्ऩैक् कॊळ्वदॆञ्ञाऩ्ऱुम्, ऎऩ्  
@@ -36,7 +35,7 @@ This is the only thing I always want from you:
 नन्न काडिगॆयन्नु सुरिसुवन्थ ज्योतिये. इन्द्रनीलमणिय बण्णदवनाद नन्न स्वामिये, इदन्ने नानु निन्नन्नु ऎन्दॆन्दिगू बेडुवुदु. समीपिसलागदन्थ निन्न तिरुवडिगळन्नु नानु सेरुवन्तॆ \(पडॆदुकॊळ्ळुवन्तॆ\) ज्ञानवॆम्ब साधनवन्नु\(रॆक्कॆयन्नु\) करुणिसु. कालवन्नु कळॆयुवन्तॆ माडबेड. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हे [[मस्काञ्जन|मत्काञ्जन]]-सान्द्र-धाम-मणि-भ ! स्वामिन्न् इदं केवलं
 यावत्-कालम् इहार्थये तव पदं भक्तिं विना दुर्लभम् ।
@@ -225,5 +224,107 @@ To reach your feet, difficult to attain, with no loss of time.
 \(ii\) About the lending of the hand of wisdom, here is an anecdote, very instructive.
 
 Mutaliyāṇṭāṉ and Empār were colleagues and co-disciples of Śrī Rāmānuja. During a fairly long spell of absence of the former from Śrīraṅgam, a disciple of his stayed with Empār. One of those days, quite a few disciples of Empār were administered by him the five-fold sacraments enjoined for Śrī Vaiṣṇavas. The aforesaid disciple of Mutaliyāṇṭāṉ also got the sacraments from Empār along with the others. To an enquiry by Empār, whether the disciple in question had spiritual relationship with any other Preceptor, the answer was assuring enough and indicated that there was no other spiritual mentor. But then, when Mutaliyāṇṭāṉ returned to Śrīraṅgam, this particular disciple went back to him, and served him as before. When Empār got to know of this, he hurried to Mutaliyāṇṭāṉ and expressed regret for the administration of the Sacraments to the disciple in question during Āṇṭāṉ’s absence from the station. But Āṇṭāṉ’s magnanimity put Empār at ease, in no time. The former observed: “If two persons stretch out their hands to one fallen into a well, it is so much the easier both for the riser and the raisers”. The helping hand, in this case, refers to the spiritual knowledge imparted by both the preceptors.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the second pAsuram – AzhwAr requests emperumAn to mercifully bless him quickly to be fulfilled to say “I have attained the goal \[that was explained in previous pAsuram\]”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr requests emperumAn to bless him with the knowledge that matches this relationship (between himself and emperumAn).
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. In the first pAsuram, he desired for the goal for his body; here, he desires for the goal for the mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me, this taste-inducing  
+mai – black/dark  
+thOy – abundant  
+sOdhi – having radiance  
+maNi – like a precious gem  
+vaNNam – having beautiful form  
+endhAy – Oh my lord!  
+unnai – you  
+yAn – I  
+engyAnRum – at all times  
+koLvadhu – the result of having  
+IdhE – this only;
+
+What is that?  
+eydhA – difficult to achieve  
+nin – your  
+kazhal – divine feet  
+yAn – I  
+eydha – to attain  
+gyAnak kai – the helping-hand of knowledge that gives clarity  
+thA – you give  
+kAlak kazhivu – delay  
+seyyEl – don’t do
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is having abundantly blackish form resembling a radiant beautiful precious gem which induces my attachment towards you! This is the result of having you all the times. What is ***this***? It is your divine feet which are difficult to achieve for me. You give the helping hand of knowledge that gives clarity to attain them without making any delay. gyAnam (knowledge) is explained as kai (helping hand), since that is his hold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+Though in the previous pAsuram AzhwAr said “*IdhE*” (only this – being connected to your lotus feet), emperumAn thought “Sometimes if we hear the same matter repeatedly, mind may desire for something else; so, I should confirm if AzhwAr is well engaged in this goal” and asked “What do you need in addition to this?”
+
+- *IdhE* – AzhwAr says “this only”.
+
+How will I know that you are engaged in this goal only?
+
+- *yAn unnaik koLvadhu* – Our nature is the proof. I, the servitor, will have only this from you, the master.
+
+emperumAn says “Though my swAmithvam (lordship) and your SEshathvam (servitude) existed forever, you had missed out on the opportunity to serve; that is why I have this doubt; how many days will this firmness last?”
+
+- *engyAnRum* – As long as the AthmA exists (that is, forever), this will be my request.
+
+ISwaran asks “Who trained/educated you to be firm in this goal?” AzhwAr asks “Is there anything else? Your physical beauty only”…
+
+- *en mai thOy …* – Oh my lord who revealed your lordship by showing the complexion which resembles a precious gem which has radiant black hue.
+
+emperumAn says “Good. What shall I do for you?”
+
+- *eydhA nin kazhal yAn eydha* – You make me attain your divine feet which are difficult to attain by anyone’s self effort. I should attain it with the thought that “You blessed me that favour”.
+
+emperumAn asks “Did you not get that when you were blessed “*mayarvaRa madhinalam*” (pure knowledge/devotion without any fault)”?
+
+- *gyAnak kai thA* – It is not as sufficient as you think; you have to make me realize that “I have attained it”. The favour of knowledge is like giving a helping hand to a drowning person. AzhwAr says “*gyAnamAna kaiyaith thA*” (give me knowledge that is the helping hand). Here, we should recollect the words of mudhaliyANdAn to embAr which is “when someone falls in a well, if two persons give their hand, it will be easy on both those who are helping and the one being helped; so be it” \[A Sishya of mudhaliyANdAn goes to embAr and serves him when mudhaliyANdAn was away. embAr thinks he has not had pancha samskAram (initiation) and performs the same to him without realizing ANdAn is already his AchArya, but later comes to know about it. When ANdAn returns, the Sishya returns to ANdAn and informs about the incident. At that time ANdAn tells embAr not to worry saying the aforementioned words – such was his magnanimity\].
+- *gyAnak kai thA* – Alternatively, when emperumAn asks “Is that goal not achieved only by those who have para bhakthi, para gyAnam and parama bhakthi?”,
+- *gyAnak kai thA* – AzhwAr says “even those, you need to bestow them to me and accept me at your lotus feet”.
+
+When emperumAn said “I will do so”,
+
+- *kAlak kazhivu seyyEl* – Azhwr says “Don’t delay. My word/request has always been ‘immediately’ “.
+</details>
 </details>
 </details>

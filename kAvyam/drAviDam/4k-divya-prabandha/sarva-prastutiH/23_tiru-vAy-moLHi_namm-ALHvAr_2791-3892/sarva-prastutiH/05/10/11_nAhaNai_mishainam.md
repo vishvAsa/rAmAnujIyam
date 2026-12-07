@@ -1,7 +1,6 @@
 +++
 title = "११ नाहणै मिशैनम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४२ - ११</summary>
 
 नाग्-अणैमिसै+++(=शय्यायां)+++ नम्बिराऩ् चरणे  
@@ -16,7 +15,7 @@ title = "११ नाहणै मिशैनम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 नाग-शयनोपर्य् अस्मद्-उपकारस्य चरणाव एव शरणम् अस्माकम् इति प्रतिदिनम्, [[एकचितनेन|एक-चिन्तनेन]] कुरुकापुरी-शठकोपेन मारेण। भवितुं प्रणीते ऽन्तादौ [[सहस्र|सहस्रे]] इदम् एकं दशकम् अध्येतुं समर्थाः [[महाखवैकुण्ठ|महार-ख-वैकुण्ठे]] आनन्दं प्राप्नुयुः सर्वदा ॥ ११ ॥
 </details>
@@ -36,7 +35,7 @@ they will reach Vaikuṇṭam and be happy always:
 सर्पद हासुगॆयल्लिरुव नम्म सर्वेश्वरन तिरुवडिगळे नमगॆ शरणु ऎन्दु ऎडॆबिडदन्तॆ ऒन्दे चिन्तनॆयागि तिरुक्कूरुहूरिन ’मारन्’ ऎम्ब शठगोपनु ई रीतियल्लि नूत \(रचिसिद\) अन्तादिय ऒन्दु साविरदल्लि ई हत्तन्नु बल्लवरु परमाकाशद वैकुण्ठदल्लि निरन्तरवागि आनन्दवन्नु पडॆयुवरु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[नागेशय्यास्थ|नाग-शय्या-स्थ]]-मत्-स्वाम्य्-अनुपम-चरणाव् एव नो रक्षकाव् इ-
 त्य् एकां चिन्तां सदा यच् छठ-रिपु-कुरुका-मार-नाम्ना स्व-लब्ध्यै ।
@@ -160,13 +159,13 @@ As his sole refuge, will enjoy bliss eternal in high heaven.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११ (यान्त्रिक-पाठः)</summary>
 
 निगमे, एतद्-दशकम् अभ्यस्यन्तः परमपदे गत्वा नित्यानुभवं प्राप्नुयुर् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११ (यान्त्रिक-पाठः)</summary>
 
 नागशयनेत्यादि — श्रीमद्-अनन्तसूरिः शयनं यस्य तस्य सर्वेश्वरस्य चरणाव एव अस्माकम् उपाय इति। अनन्त-शायित्वस्य सर्वाधिक-वस्तु-लक्षणत्वात् सर्वाधिक एव शरण्य इत्य् उच्यते। "चरणाव एव शरणम्" इत्य् अवधारणेनोपाय-नैरपेक्ष्यम् उच्यते। सांसारिक-स्वभावोद्रेकेण विपरीतस्य एव फलस्योत्पत्ताव् अपि तथा मूल-हानि-करेष्व् एको[^10_11_1] न [[न भवत्यम्|भवत्य् अयम्]]। अमुं विना कुत्रापि पादावक्षेपाभावः — महा-विश्वासः। अनेन — एक-पदार्थो ऽभिहितः। अस्योपायभावे पुरुषकार-भवन-समर्थास् तस्याः[^10_11_2] परिकरेष्व् अन्तर्भूता एव। शयनस्यान्तर्भावो ऽन्तःपुरे किल। अस्मद्-उपकारकस्य — [[आश्रितविषय|आश्रित-विषये]] उपकार-शीलस्य। प्रतिदिनम् एक-चिन्तनेन — निवृत्त-बाह्य-चिन्तनः अस्मिन् विषये एकाकार-मनोरथवान् यस् तेन। अर्थार्जनं कर्तुम् उद्युक्ताः, एकस्मिन् [[काखण्डे|काल-खण्डे]] विश्वासं कृत्वा चतुष्-षट्-दश-संवत्सरान् अवतरन्ति किल, फल-गौरवे ऽवलोक्यमान एतावद् अपि नापेक्षितं किम् अस्मिन् विषये? संसार-स्वभावेन व्यसन-परम्परासूपगतास्व् अप्य् अध्यवसाय-भङ्गं विना वर्तनं किल स्वरूपम्। [[कुरूणापुरी|कुरुकापुरी]]-शठकोपेन मारेण तस्य सर्वस्य निदानं [[जन्मेतादृशम्|जन्म एतादृशम्]]। भवितुं प्रणीते ऽन्तादौ —
 
@@ -180,7 +179,7 @@ As his sole refuge, will enjoy bliss eternal in high heaven.
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
 
 द्रविडोपनिषत्सङ्गति:
 अर्चा च मौननियतामपहाय शौरेरालापयोग्यविभवे पुनरागतोऽसौ चित्तस्य तद्गुणगणस्मरणे निजस्य शैथिल्यविघ्नशमनं तमयाचताऽन्त्ये ॥ ५.०॥
@@ -199,7 +198,7 @@ As his sole refuge, will enjoy bliss eternal in high heaven.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, परम पद में जाकर नित्य अनुभव को प्राप्त करेंगे; यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
@@ -302,5 +301,95 @@ As his sole refuge, will enjoy bliss eternal in high heaven.
 मक्कळं कलिसिंहाय श्रीमते परमात्मने । श्री शरारिमुनीनाय ! सर्वॆषामस्तु मळम् ॥ 
 वॆ, बि. सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि, 
 629
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the end, AzhwAr says “Those who learn this decad will reach SrIvaikuNtam and will eternally enjoy emperumAn there”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAgaNai misai – resting on \[the lap of\] thiruvananthAzhwAn (AdhiSEshan)  
+nam – our  
+pirAn – lord  
+saraNE – charaN (divine feet) only  
+saraN – SaraNam, upAyam (means)  
+namakku – for us  
+enRu – that  
+nAL thoRum – always  
+Eka sindhaiyanAy – having the desire in his mind  
+kurugUrch chatakOpan mARan – nammAzhwAr \[the leader of AzhwArthirunagari\]  
+Aga – to survive  
+nURRa – mercifully spoke  
+andhAdhi – in the \[poetic\] form of anthAdhi \[ending of one pAsuram connecting with the beginning of the next pAsuram\]  
+AyiraththuL – among the thousand pAsurams  
+Or – distinguished  
+ivai – these  
+paththum – ten pAsurams  
+vallAr – those who can practice  
+mAgam – the great spiritual sky  
+vaigundhaththu – in SrIvaikuNtam  
+vaigalum – forever  
+magizhvu eydhuvar – will remain blissfully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr always having the desire in his mind that only the divine feet of our lord who is resting on thiruvananthAzhwAn are our upAyam and mercifully spoke these distinguished ten pAsurams among the thousand pAsurams in the form of anthAdhi. Those who can practice this decad will forever remain blissfully in the great spiritual sky, SrIvaikuNtam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAgaNai …* – That, the divine feet of sarvESvaran who is having thiruvananthAzhwAn as his bed, are the means for us. Since ananthaSAyithvam (resting on AdhiSEshan) is a characteristic of the supreme lord, here AzhwAr indicates that the supreme lord is the refuge (Here, it can be said that AdhiSEshan’s purushakArathvam (being the recommending authority) is highlighted \[highlighted explicitly in 24000 padi\]). Only those who are part of her (SrI mahAlakshmi‘s) entourage, can do purushakAram when emperumAn remains the upAyam. The bed (AdhiSEshan) is available in the antha:puram (private quarters) \[where SrI mahAlakshmi resides\].
+- *nam pirAn* – One who is the benefactor for his devotees.
+- *saraNE saraN enRu* – \[charaNE SaraN\] By the avathAraNam (exclusivity – “*E*” in saraNE), upAya nairapEkshyam (bhagavAn not accepting any one/thing else as means) is explained. AzhwAr‘s nature is such that even when tormented by materialistic sufferings, he will never give up the core principle. Not engaging in any other means is explained as mahAviSvAsam (unflinching faith). With this, “*Eka*” word \[of SrI gIthA charamaSlOkam\] is explained.
+- *nAL thoRum Eka sindhaiyAnAy* – Eliminating other thoughts, having a singularly focussed mind. Those who go in search of wealth, remain faithful on a ship for four years, ten years etc \[in those days, merchants travelled in ships for long duration\], and if we look at the benefit that is received \[that is, kainkaryam to bhagavAn\], should we not have as much faith \[in bhagavAn\]? The true nature \[of a jIvAthmA\] is to remain faithful even when tormented by worldly pains which is natural for this material world.
+- *kurugUrch chatakOpan mARan* – His \[AzhwAr‘s\] birth \[in AzhwArthirunagari\] is the root cause for all his firm faith.
+- *Aga nURRu andhAdhi* – Those who can recite and practice this decad which was recited by AzhwAr to sustain himself.
+- *mAga …* – in SrIvaikuNtam which is known as paramAkASam.
+- *vaigalum – magizhvu eydhuvar* – Will eternally enjoy forever. Leaving behind the samsAram (material realm) where one needs to pray to have continuous experience, will reach paramapadham where there is no break for enjoying bhagavAn.
+
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

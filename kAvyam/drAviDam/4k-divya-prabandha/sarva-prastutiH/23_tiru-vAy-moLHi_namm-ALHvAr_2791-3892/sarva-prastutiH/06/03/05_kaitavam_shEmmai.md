@@ -1,7 +1,6 @@
 +++
 title = "०५ कैतवम् शॆम्मै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६९ - ०५</summary>
 
 कैदवम् सॆम्मै  
@@ -18,7 +17,7 @@ title = "०५ कैतवम् शॆम्मै"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 कैतवार्जवे नील-श्वेतौ भूत्वा, सत्यानृते बाल-वार्धक्ये नूतन-पुरातने च भूत्वा ।  
 निर्मित-दृढ-प्राकार-परिवृतं तिरुविष्णगरम् आश्रितेन उपकारकेण, निर्मितम् आरामं पश्यन्तु महद्भिर् देवैर् युक्ता त्रिलोकी ॥ ५ ॥
@@ -41,7 +40,7 @@ He is the great god of the three worlds,
 and see, he will protect all the worlds.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कापट्यं चार्ज़वं चासितम् अपि च सितं श्लाघ्य-सत्यं त्व् असत्यं
 बाल्यं वार्धक्यम् इत्थं नवम् अपि च \* पुराणं च भूत्वा [[प्रकृतैः|प्रक्लृप्तैः]] ।
@@ -102,20 +101,20 @@ The young and the old, old and new, black and white.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५ (यान्त्रिक-पाठः)</summary>
 
 अल्पो महान् इति विभागम् अन्तरा सर्वेषां रक्षकः तिरुविष्णगरम् आश्रित उपकारक इति आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ५ (यान्त्रिक-पाठः)</summary>
 
 कैतवार्जवे - अनार्जवार्जवे । नील-श्वेतौ - नील-श्वेत-रूपे । सत्यानृते - सत्यासत्ये । बाल्य-वार्धक्ये । नूतन-पुरातने - अद्यतन-पुरातने । निर्मितेत्यादि - काले व्यतीते ऽप्य् इदानीं निर्मितवन्-निर्माण-नव्यतोच्यते । निर्मितम् आरामं पश्यन्तु - आरोप्य वर्धितम् उद्यानं जानन्तु । [[महद्भिर्देवैयु का|महद्भिर् देवैर् युक्ता]] त्रिलोकी - [[ईश्वराभिमानिभिर्देव- र्युक्ता|ईश्वराभिमानिभिर् देवैर् युक्ता]] त्रिलोकी । अनेन किम् उक्तमिति चेत् - तद्-उद्यानं स्वस्यापेक्षितां रक्षां न ज्ञापयितुम् अलम्, स्व-स्थाने स्थित्वा म्लानेन प्रदर्शनं कुर्यात्, अनन्तरम् आरोप्य [[वर्धितवर्तवापेक्षिता|वर्धितवतो ऽपेक्षिता]] रक्षाः क्रियन्ते -- इत्य् एवम्-आदयः; [[तथेशेशितव्य|तथेशेशितव्य]]-विभागम् अन्तरा सर्वं तद्-बुद्ध्य्-अधीनम् इत्य् उच्यते ॥ ५ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — छोटे बड़े का भेद किये विना सब के रक्षक महोपकारक प्रभु, तिरुविष्णगर में विराजमान हैं; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -182,5 +181,83 @@ The young and the old, old and new, black and white.
 \(iv\) *The young and the old*: The ageless Lord incarnated as a Babe, still retaining His stature as the Primate, the oldest of all (Purāṇa Puruṣa).
 
 \(v\) *Old and New*: Ageless and hence old He, no doubt, is but, all the same, He retains the youthful freshness, exhilarating beyond measure.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth pAsuram, AzhwAr says “The benefactor of thiruviNNagar is the protector for all irrespective of whether they are great or small”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “For sarvESvaran who is having superior and inferior entities as his forms, the whole world is a garden for his sport”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaithavam – (inferior) dishonesty  
+semmai – (superior) honesty
+
+(matching those)  
+karumai veLumaiyum Ay – being \[having as his forms\] black and white colours  
+mey poy – the truth which is form for superior and lie which is form for inferior  
+iLamai mudhumai – youth and old-age  
+pudhumai pazhamai Ay – being modern and ancient  
+seydha – well crafted  
+thiN – firm  
+madhiL – fort  
+sUzh – surrounded by  
+thiruviNNagar – in thiruviNNagar  
+sErndha – descended  
+pirAn – sarvESvaran  
+peydha – placed  
+kAvu kaNdIr – this is the garden where he enjoys his sport  
+perum dhEvu – dhEvathAs starting with the great brahmA  
+udai – inhabited by  
+mUvalugu – the three layered world
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran being dishonesty and honesty, black and white colours, the truth which is superior and lie which is inferior, youth and old-age, new and old, descended in thiruviNNagar which is surrounded by well crafted, firm fort; such emperumAn placed this three layered world which is inhabited by dhEvathAs starting with the great brahmA as the garden where he enjoys his sport – see it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyA35kyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaithavam semmai* – dishonesty and honesty.
+- *karumai veLumai* – black and white.
+- *mey poy* – truth and lie.
+- *iLamai mudhumai* – youth and old-age.
+- pudhmai pazhamai – modern and ancient.
+- *seydha …* –  highlights the craftsmanship in facilitating a fresh look in it \[fort\], even after passing ages.
+- *peydha kAvu kaNdIr* – Look! This is the garden placed by emperumAn.
+- *perum dhEvudai mU ulagE* – The three layered world which has dhEvathAs who considered themselves to be lords. mU ulagu – the world which has higher, middle and lower layers. The principle explained by this – the garden will not know to ask for protection; having the nature of withering after a while, and the one who created it himself taking care of it subsequently; similarly irrespective of one being a lord \[dhEvathA\] or controlled \[humans etc\], everything is working per his directive. (AzhwAr is implying that even his romantic fight with emperumAn was not done by AzhwAr’s sanction \[but occurred per the will of emperumAn\].)
+</details>
 </details>
 </details>

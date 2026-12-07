@@ -1,10 +1,9 @@
 +++
 title = "+०२ पण्डैनाळालेनिन्तिरुवरुळुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 यदि निरुपधिको ऽयं बन्धुर् अस्यैव सर्वा
 उचितम् इति तु कर्तुं तास् सपर्यास् स पश्यन् ।
@@ -12,7 +11,7 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 भवति किम् इति चार्तस् त्व् एक-रूपं शयालोः ॥
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबिम्ब-लहरी-वृत्तम् - वसन्ततिलका
 </details>
@@ -37,7 +36,7 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २ (यान्त्रिक-पाठः)</summary>
 
 पूर्वस्मिन् दशके - "तद्वयतिरिक्ताः सर्वे सोपाधिक-बान्धवाः, स एक एव निरुपाधिक-बन्धुर्" इत्य् अवोचत्; निरुपाधिक-बन्धुश् चेत् पश्चाद् बन्धु-कृत्यम् अकृत्वा स्थातुं न शक्यते हि । एवं परम-बन्धुर् यत्र निद्राति तिरुप्पुलिगुडि-दिव्यदेशे तत्र सर्वविध-विनियोगम् अभिलष्यास्मिन् गत्वोपगते सतीमं प्रति किम् ? इति प्रश्नं, श्री-चक्षुषा सुशीतलम् अवलोकनं, वार्ताम् एकां क्रियमाणानि नापश्यत्; अदर्शनाद् अतीवावसन्नो जातः; तत्[^2_0_1] तस्मिन् सत्तावति निवर्तेत किल । तद् उपर्य् अप्य् एकं जातम् - "श्री-विग्रहो यथा ऽलसः स्यात् तथैकरूपेण निद्राणो ऽभवत्, किंवा स्याद्" इत्य् एकं भयम् उत्पन्नम् । पूर्वम्, अतृप्तामृते (स॰ ५८ दशके) - "मदीयाम् आतिं न निवर्तयती"त्य् अप्रीतो जातः; अत्र "मदीयाम् आतिं स्वीयाम् आतिं च न निवर्तयति" इत्य् अप्रीतो भवति । एवम्, "ध्वज-पूर्ण हर्म्य-कोलूर-स्थले पुलिंगुडि-स्थले च परिवर्तनं विना" (स॰ ८.१०.५) एवम् इत्य् उक्तम् एवोद्रिक्तं जातं, महत्यार्त्या सह, ममातिर् यथा सर्वापि निवर्तेत तथा श्री-नयनाभ्यां शीतलम् अवलोक्यानुगृहाण, मम शिरसि श्री-चरणौ निधेहि, भवतः श्री-देवीनां च सह-स्थितानां स्थितिं मम प्रदर्श्यानुगृहाण ।
 
@@ -49,7 +48,7 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
+<details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २ (यान्त्रिक-पाठः)</summary>
 
 पूर्व दशक में श्रीशठकोप सूरि ने 'सर्वेश्वर को ही निरुपाधिक बन्धु, तथा उनके अतिरिक्त सभी को सोपाधिक बन्धु हैं' यह बताया । फिर उन्होंने सोचा कि जब वे हमारे निरुपाधिक बन्धु हैं तब उसके अनुरूप कर्म भी तो होना चाहिये । इस बीच उन्हें अकस्मात् आल्वार तिरुनगरी के समीपवर्ती 'तिरुप्पुलिगुडि' दिव्यदेश के भगवान् का दर्शन हुआ । तब इन्होंने, प्रभु से प्रश्न, सुशीतल कृपादृष्टि तथा वार्तालाप की अभिलाषा की; परन्तु भगवान् के अर्चाविग्रह रूप में विराजमान होने के कारण आल्वार का मनोरथ पूर्ण न हुआ, जिससे वे अत्यन्त खिन्न हुए; फिर भी सर्वथा निराशा नहीं हुई । इसके बाद आल्वार का ध्यान, एकाएक भगवान् की शयनावस्था की ओर चला गया; तब वे विचार करने लगे कि — प्रभु का श्रीविग्रह थका हुआ सा लग रहा है, वे निश्चल भाव से सो रहे हैं, इन्हें क्या हो गया ? इस प्रकार किसी अनिष्ट की आशङ्का से सूरि को भय उत्पन्न हुआ । ऐसी ही स्थिति पहले ५८ में भी रही; तथापि दोनों में कुछ अन्तर है । वहाँ पर 'आप मेरी व्यथा को दूर नहीं कर रहे हैं' यह कहते हुए दुःखी थे; जबकि यहाँ पर 'आप मेरी और अपनी व्यथा को नहीं मिटा रहे हैं' यह कहते हुए दुःख पा रहे हैं । अब आल्वार भगवान् से प्रार्थना करते हुए निवेदन करते हैं कि 'हे नाथ ! आप अपनी पट्टमहिषियों के साथ विराजमान होने की स्थिति का मुझे दर्शन कराइये, मेरे दर्शन मात्र से आनन्दित होकर मेरे सामने २, ४ कदम चलने की कृपा कीजिये, अनुकूल व्यक्ति के दर्शन से उत्पन्न आपकी मन्द-मुस्कान का मैं अवलोकन करूँ, एक बार तो बोलने की कृपा कीजिये' इस प्रकार निवेदन करने के साथ शीघ्रता की प्रार्थना करते हैं । पूर्व दशक में भगवत्प्राप्ति का वर्णन किया गया, जबकि इस दशक में उस प्राप्ति के फल की आशा करते हैं । जिस प्रकार भगवान् कृष्ण व अर्जुन तथा द्रौपदी और सत्यभामा मात्र चार मूर्ति जहाँ विराजमान थे वहाँ सञ्जय को बुलाकर उन्हें दर्शन देकर वार्तालाप करके प्रभु ने उनका बहुमान बढ़ाया, वैसा ही मान यहाँ पर आल्वार चाह रहे हैं ।
 
@@ -63,5 +62,48 @@ The inviolable and eternal bond between us and the Supreme Lord, Who combines in
 Therefore it is, the Āḻvār now proceeds (mentally of course) to that holy centre, eager to become the recipient of the Lord’s love and attention, the aggregate of all that the numerous relations could bestow. But then, the Lord remained unresponsive, without so much as casting on the Āḻvār His sweet glances, uttering kind words of enquiry and so on. This did not, however, detract front the Āḻvār’s immense faith in Him, as his all. He could certainly await, with all that robust confidence, the descent of the Lord’s grace, the bestowal on him of the Lord's caressing love and attention, if not the same day, the next day or the day after. But what agitated the Āḻvār’s mind, meanwhile, was the manner in which the Lord was reclining in the holy centre, without changing even once, by way of readjustment, the posture assumed by Him right at the start, a very difficult thing indeed! As a matter of fact, the Āḻvār had already echoed his anxiety, rather uneasiness, in this regard, in VIĪI-3-5 and this is but a follow-up. The Āḻvār, closetted with the Lord in the shrine, would now plead with the Lord privately that He should deign to move about, come forward.a few paces in the company of His Divine consorts, greet him with His bewitching smiles and so on. The Āḻvār is thus seeking, in this decad, the benefits accruing from the attainment of the Lord, the final goal, lauded by him, in the preceding decad.
 
 Meaning apart, the diction of this decad is such as to melt even stony hearts. Those of us, who get caught up in the bewildering complexities of family life, will do well to chant this decad and feel relieved and refreshed. How soothing are these verses indeed!
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous decad
+
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the second decad, previously, AzhwAr mercifully explained the aptness of the natural relative sarvESvaran being the goal and highlighted the following aspects with the desire to serve him while he is mercifully resting:
+
+1.  the lotus-eyed nature of emperumAn who is the recipient of such service 2.  his matching relationship 3.  being favoured by SrI mahAlakshmi 4.  his beautiful form 5.  his beautiful and gentle smile 6.  his vehicle and weapons which are there for the sake of his devotees 7.  his distinguished paraphernalia 8.  his being the creator of all universes 9.  his great tenderness 10. his being served by SrI mahAlakshmi and bhUmip pirAtti
+
+Meditating upon these, AzhwAr mercifully prays at the divine feet of sarvESvara who is mercifully reclining in thiruppuLingudi saying “you who have such greatness, should mercifully shower your glance at us who are exclusive servitors for you; while you lift your divine feet and place them on my head and acknowledge me, you should do that by mercifully arriving along with SrI mahAlakshmi; you should mercifully walk towards me matching the desire to do so; you should appear with a smiling face in front of me; with your divine weapons, you should be on periya thiruvadi (garudAzhwAr) while standing in front of me; you should mercifully be in front of me with your distinguished paraphernalia; you should mercifully be here for the well being of all universes; you should make me enjoy such tender form of yours; you should engage me at your divine feet just as you engage your divine consorts”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, AzhwAr said “All entities other than emperumAn are incidental relatives; he is the only natural relative”; if he is the natural relative, engagement with such relative cannot be avoided. While AzhwAr went to thiruppuLingudi where such natural relative is mercifully reclining to engage in all manners with him, he did not enquire about AzhwAr’s well-being; he did not mercifully shower his cool glance and he did not speak a few consoling words; due to not seeing any of these, AzhwAr became distressed; even that distress will be eliminated  if he presents himself. Something bigger than that occurred too – AzhwAr started fearing “emperumAn is reclining in the same posture to strain his own divine form; what will happen to him?” Previously in thiruvAimozhi 5.8 “*ArAvamudhE*“, AzhwAr became upset thinking “he is not eliminating my sorrow”; here AzhwAr is becoming upset thinking “he is neither eliminating my sorrow nor his sorrow”. Hence with such sorrow as said in thiruvAimozhi 8.3.5 “*kodiyAr mAdak kOLUr agaththum puLingudiyum, madiyAdhinnE*” (thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi), AzhwAr says with great sorrow “You should mercifully shower your cool glance to eliminate my sorrow; you should mercifully place your divine feet on my head; you should mercifully show the divine presence of your highness and divine consorts; there cannot be anything less than the benefit that was received by sanjaya”. mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupadhi and the beautiful sathyabhAmA are (intimately) present, even abhimanyu or nakula/sahadhEva have not even gone – sanjaya (after seeing it) says to dhrudhrAshtra), kaNNan emperumAn showed that divine vision to him which cannot be seen by one’s own sons) – generally when mother and father are present together, it is not that the children cannot be there; but they \[krishNa, sathyabAmA, arjuna, dhraupadhi\] were present in such a manner that even the children cannot enter; in such state, emperumAn invited me inside and showed that divine sight. \[AzhwAr says\] In this manner you should show me the divine sight of your highness and your divine consorts being together; being joyful in granting my such divine sight, you should mercifully walk around a few steps; I wish to see your gentle smile which occurred due to seeing favourable person \[me\]; you should mercifully speak to me”; in this manner AzhwAr speaks to emperumAn in privacy after closing the doors, revealing his heart and urging “I should get these immediately”. In the previous decad, AzhwAr enjoyed prApthi (goal – bhagavAn); in this decad, AzhwAr is desiring the prApthi palam (subsequent activity after attaining the goal).
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

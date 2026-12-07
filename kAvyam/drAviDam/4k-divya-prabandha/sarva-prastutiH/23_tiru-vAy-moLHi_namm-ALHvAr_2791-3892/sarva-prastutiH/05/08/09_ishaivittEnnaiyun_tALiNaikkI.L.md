@@ -1,7 +1,6 @@
 +++
 title = "०९ इशैवित्तॆन्नैयुन् ताळिणैक्कीऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१८ - ०९</summary>
 
 इसैवित् तॆऩ्ऩै युऩ्ताळ् इणैगीऴ्  
@@ -18,7 +17,7 @@ title = "०९ इशैवित्तॆन्नैयुन् ताळि
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 > अनुमान्य मां त्वच्-चरण-युगलस्याधः स्थापयन् स्वामिन्, [[चांचल्य|चाञ्चल्य]]-रहितामर-प्रधान-प्रधानादि-महा-मूर्ते ।  
 > दिग्-विसृमर-कान्ति-सुन्दर-महा-मण्याश्रये श्री-कुम्भकोणे, अचञ्चलं लोकैर् आश्रयणार्थं शयितवान् असि द्रष्टुम् आगच्छ ॥ ९ ॥
@@ -40,7 +39,7 @@ Come to me, I yearn to see you:
 ऒप्पिकॊण्डु नन्नन्नु निन्न पादगळ बळियल्लि इरिसिकॊण्डिरुव स्वामिये, अगलिकॆयिल्लद अमरर ऒडॆयन ओदॆयने, सुन्दरवाद श्रेष्ठरत्नगळु कूडिरुव कुम्भकोणदल्लि बिडुविल्लदन्तॆ लोकगळॆल्ला स्तुतिसुवन्तॆ पवडिसिरुववने, नीनु काणलारॆयल्ल\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वा सम्मत-दास्यम् अङ्घ्रि-युगले ते स्थापयन् मां विभो !
 स्थानाचञ्चल-नित्य-नेत्र्-अधिपते ! सर्वादि-मूर्त्या महन् ।
@@ -111,13 +110,13 @@ Pray come down, my Lord, for me to behold.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९ (यान्त्रिक-पाठः)</summary>
 
 सर्वेश्वरः सन् सर्व-समाश्रयणीयत्वायात्र सन्निहितो माम् दास्यम् विना वर्तितुम् अशक्तम् कृत्वा स्थितस् त्वम्, नेत्राभ्याम् द्रष्टुम् योग्य आगच्छेत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ९ (यान्त्रिक-पाठः)</summary>
 
 अनुमान्य माम् - माम् अनुमतिमन्तं कृत्वा । बहुकालं विमुखं मां दास्ये ऽनुमान्य । अनुमतिमकुर्वाणस्य ममानुमत्य्-उत्पादने यावान् आयासस् तावान् कर्तव्यः किम् अनुमन्यमानेन त्वया कार्यकरणे ? । माम् - नित्यसंसारिभ्यो ऽप्य् अधः स्थितं माम् । त्वच्चरण-युगलस्याधः स्थापयन् - नित्यसूरिभिः परिचर्यमाणयोस् त्वच्चरणयोः [[स्थापितवन|स्थापितवान्]] । "छायापादुकां चाभूम" (पेरियति॰ अ॰ ३१) इत्य् उक्त-प्रकारेण पादुकाख्यतया श्रीशठकोपं कृत्वा । "महावाते तूलवत्" यत्किंचित् प्राप्य "निवृत्तिव्रतवत्त्वेन" (तिरुवि॰ ६५) हि पूर्वं स्थितम् ।
 
@@ -128,7 +127,7 @@ Pray come down, my Lord, for me to behold.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवन्
 + आप सर्वेश्वर होते हुए भी सब के समाश्रयण के लिये यहाँ आकर विराजमान हुए हैं, एवं मुझे कैंकर्य किये विना रहने में असमर्थ बना दिया; अब नेत्रों से दर्शन करने योग्य बनकर सामने आइये; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
@@ -194,5 +193,152 @@ Pray come down, my Lord, for me to behold.
 अष्टम दशक 
 601 
 महामूर्तिये । दिव्यतम रत्नगळिगॆ आश्रयभूतवाद श्री कुम्भ पुरियल्लि सर्वस्तुत्यनागि लोकजीवनक्कागि शयनमाडिरुववने ! निन्न गमन वरवन्नु नानु कण्णिनिन्द नोडि कृतार्धनागुवन्तॆ नीनु नडॆदु बा
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the ninth pAsuram, AzhwAr says “You being the sarvESvaran, who descended to and mercifully rested in thirukkudandhai to be surrendered to by everyone and made me accept your lordship and made me not to survive without servitude towards you, should also appear in front of me to be seen by me”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who have turned away from you since time immemorial)  
+isaiviththu – to accept (my true nature of being your servitor)
+
+(for that)  
+un – your  
+thAL iNaik kIzh – at divine feet, with the knowledge of them being both the means and the goal  
+iruththum – placing (me to exist exclusively for you)  
+ammAnE – being the lord
+
+(to be the goal for those who acquired true knowledge, in experience of bhagavAn, without any)  
+asaivu – disturbance  
+il – not having  
+amarar – nithyasUris \[eternal residents of paramapadham\]  
+thalaivar – leaders such as anantha \[AdhiSEshan\] , garuda, vishvaksEna et al  
+thalaivA – being the leader  
+Adhi – being the cause for everything  
+peru – greater than all  
+mUrththi – having a form
+
+(for the enjoyment of his devotees)  
+thisai – in all directions  
+vil – radiance  
+vIsum – spreading  
+sezhu – attractive  
+mA – most expensive  
+maNigaL – precious gems  
+sErum – reaching  
+thirukkudandhai – in thirukkudandhai  
+asaivu – shakiness due to doubt of difficulty \[in attaining him\]  
+il – being removed  
+ulagam – world  
+parava – to praise  
+kidandhAy – oh one who is mercifully resting
+
+(just as you showed your beauty in reclining posture to the world)  
+kANa – to see (your beauty in walking posture)  
+vArAy – should come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You being the lord, made me to accept by placing me at your divine feet with the knowledge of them being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakeable. Or the world can said to be praising emperumAn who is moving his divine body from left to right, while reclining.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *isaiviththu ennai* – Making me accept. Making me who was turning away from you since long, accept in your service. While you can convince me, who was unconvinced, why is it difficult for you who are already favourable towards me, to help me \[now\]?
+- *ennai* – I who am lower than nithya samsAri (eternally bound soul).
+- *un thAzhiNaik kIzh iruththum* – Oh one who placed me at the divine feet which are served by nithyasUris. emperumAn who can place me at his divine feet to remain peaceful instead of craving for them \[due to not being there\]. Making AzhwAr as his pAdhukA (sandals), that is, SrI SatakOpam (SrI SatAri) as said in periya thiruvandhAdhi 31 “*nizhalum adithARum AnOm*” (we became your shadow and footprints). Like a small particle in a storm, AzhwAr was previously as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum viradham*” (leaving emperumAn by holding on to anything else).
+- *ammAnE* – While the benefit is for AzhwAr, emperumAn is making him accept, due to his eternal relationship with AzhwAr.
+- *asaivil amarar thalaivar thalaivA* – There are amaras (immortal persons) who have no disturbances. They are the nithyasUris. The activities of SrI sEnApathi AzhwAn (vishvaksEnar) who is the leader of nithyasUris, are also at emperumAn’s full disposal. Not having asaivu means – the immortality of nithyasUris is unlike that of brahmA et al which are dependent on others. That is, they are only immortal until the mahA praLayam \[total deluge\]. Not having asaivu also means – their knowledge being always expanded unlike that of dhEvathAs whose knowledge expands/contracts.
+- *Adhip peru mUrththi* – One who is the cause for sustenance of everyone. The supreme lord who is the cause of the universe. mUrththi – svAmi (lord).
+- *thisai vil* … – He protected everyone; and instead of leaving it for them to take care of the subsequent aspects, he himself descended to take care of the subsequent aspects too. In thirukkudandhai, which is reached by most expensive attractive  precious gems, the radiance of those, spreading in all directions. vil – thEjas (radiance).
+- *asaivil ulagam paravak kidandhAy* – You mercifully rested to let the world surrender unto you without any difficulty. To stop the shakiness of the world which was due to the doubt of the difficulty in attaining emperumAn. Alternative explanation – there is an unshakeable world, i.e., paramapadham. emperumAn rested here to facilitate the residents of paramapadham too to approach him. Another explanation – asaivu – changing posture from left side to right side. Seeing that, the world praised you and you remained accepting such praises.
+- *kidandhAy kANa vArAyE* – I enjoyed your beautiful reclining posture, and now please walk towards me to let me see your beautiful walking posture.
+- *sezhu mA maNigaL sErum thirukkudandhai* – This is also explained as “thirukkudandhai which is approached by purusharathnams (gem among men) such as ArAvamudhAzhwAr (emperumAn himself), thirumazhsaip pirAn et al”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
+
+*isaiviththennai un thALiNaik kIzh iruththum ammAnE*  
+*asaivil amarar thalaivar thalaivA Adhip perumUrththi!*  
+*thisai vil vIsum sezhu mA maNigaL sErum thirukkudandhai*  
+*asaivil ulagam paravak kidandhAy kANa vArAyE*
+
+You being the lord, made me to accept by placing me at your divine feet with the knowledge of their being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakable. Or the world can said to be praising emperumAn who is moving his divine body from left to right, while reclining.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। ऎऩक्कु अऩुमदि तन्दु उऩ् तिरुवडिगळै काट्टिय नी, ऎप्पडि उऩ् सयऩत् तिरुक्कोलत्तिऩ् अऴगैक् काण्बित्तायो अदैप्पोल् नडैयऴगैयुम् काट्टवेण्डुम् ऎऩ्गिऱार्।
+
+*इसैवित्तॆऩ्ऩै उऩ् ताळिणैक् कीऴ् इरुत्तुम् अम्माऩे*  
+*असैविल् अमरर् तलैवर् तलैवा आदिप् पॆरुमूर्त्ति!*  
+*तिसै विल् वीसुम् सॆऴु मा मणिगळ् सेरुम् तिरुक्कुडन्दै*  
+*असैविल् उलगम् परवक् किडन्दाय् काण वाराये*
+
+ऎऩ्ऩै अडिमैत्तऩत्तिल् इसैयुम्बडिप् पण्णि, उऩ् तिरुवडिगळ् विषयमाऩ वऴि मऱ्ऱुम् पलऩागिय ऎण्णत्तुडऩ् इरुत्तिय स्वामिये! पगवदऩुबवत्तुक्कु ऒरु असैवुम् इल्लाद सूरिगळुक्कुत् तलैवर्गळाऩ अनन्द करुड विष्वक्सेऩर् आगियोरुक्कुम् तलैवऩाय्, ऎल्लावऱ्ऱुक्कुम् कारणऩाय् मिगवुम् मेऩ्मै पॊरुन्दिय तिरुमेऩियै उडैयवऩे! तिक्कुक्कळ् तोऱुम् ऒळियै वीसुम् अऴगिय विलैयुयर्न्द रत्ऩङ्गळ् सेरुगिऱ तिरुक्कुडन्दैयिल् अलैच्चल् तीर्न्दु उलगम् कॊण्डाडुम्बडि सयऩित्तिरुप्पवऩे! नाऩ् काणुम्बडि वरवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 9:**  
+“नीने ननगॆ ऒप्पिगॆयन्नु कॊट्टु, नानु निन्न पादकमलगळन्ने गुरियागिसिकॊंडिरुवुदन्नु नीनु आनंदिसिरुवॆ. हेगॆ नीनु मलगिरुवुदन्नु तोरिसुत्तिरुवॆयो हागॆ, नीने निन्न सुंदरवाद नडिगॆयन्नू तोरिसु.” ऎंदु आळ्वाररु बेडिकॊळ्ळुत्तारॆ.  
+**इशैवित्तॆन्नै उन् ताऴिणैक्कीऴ् इरुत्तुम् अम्माने,  
+अशैविल् अमरर् तलैवर् तलैवा आदि प्पॆरुमूर्त्ति,  
+तिशैविल् वीशुम् शॆऴु मामणिगळ् शेरुम् तिरुक्कुडन्दै,  
+अशैविल् उलगम् परव क्किडन्दाय् काण वाराये॥**  
+  
+नीनु ननगॆ स्वामियागिरुवॆ. नन्नन्नु नीनु ऒप्पिकॊंडु निन्न दिव्य पादगळल्लि इरिसिकॊंडिरुवॆ. ननगॆ निन्न पादवे माध्यम मत्तु अदे गुरियागि नीनु अर्थ माडिसिरुवॆ. नीने ऎल्लरिगू ऒडॆयनागिरुवॆ. नित्यसूरिगळिगॆल्लरिगू, अनंत, गरुड, विश्वक्सेन मुंतादवरिगॆल्ल अवर तॊंदरॆगळन्नु निवारिसिरुवॆ. नीने ऎल्लरिगू, ऎल्लदक्कू कारणवागिरुवॆ. नीनु ऎल्लरिगिंता श्रेष्ठवागिरुव स्वरूपदल्लिरुवॆ. तिरुक्कुडंधैयल्लि विरामिसुत्तिरुव नन्न स्वामिये! अदु अनेक अमूल्यवाद, आकर्षक हरळुगळिंद तुंबिदॆ. अवु तम्म प्रकाशवन्नु ऎल्ला दिक्किनल्लू हरडि, निन्नन्नु पडॆयलु इरुव कष्टगळन्नु, संदेहगळन्नू दूरमाडुत्तिवॆ. नीनु बंदु ननगागि इदन्नु नोडु. ‘असैवु इल् उलगम्’ कष्टगळिंद, दुःख सागरदिंद तुंबि तूगुत्तिरुव, इडी भूमियु, ई तिरुक्कुडंधैय नीनु इरुव प्रदेशवन्नु नोडि, आश्चर्‍यक्कॆ ऒळगागि , निन्नन्नु हॊगळुत्तिदॆ.  
+इल्लि, इदन्नु भयक्कॆ ऒळगागद परमपदक्कू होलिसिरबहुदु.  
+अथवा, ई लोकवु ऎडक्कू बलक्कू जीकुत्तिरुव ऎंपॆरुमानर विश्रमिसुत्तिरुव दिव्य शरीरवन्नू कूडा हॊगळुत्तिरबहुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** “निन्नु नेनु स्वीकरिंचेला कल्पिंचि, नी दिव्य चरणमुले ना लक्ष्यंगा नेनु भाविंचेला नीवु चेसि चूसि अनंदिंचिन नीवु, नी अंदमैन शयनावस्थनु नाकु चूपिंचिनट्ले नी अंदमैन नडकनु कूडा चूपिंचालि”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+इशैचित्तॆन्नै उन्‌ ताळ्‌ इणैक्कीळ् इरुत्तुं अम्माने  
+अशैविल्‌ अमरर्‌ तलैवर्‌ तलैवा आदि प्पॆरुमूर्ति  
+तिशै विल्‌ वीशुं शॆळु मा मणिगळ्‌ शेरुं तिरुक्कुडंदै  
+अशैविल्‌ उलगं परव क्किडंदाय्‌ काण वाराये
+
+नीवु ना भगवानुडिगा, नी दिव्य पादाल यंदु नन्नु उंचि आ दिव्य पाद युगळिये ना लक्ष्यमु मरियु साधनमनि अंगीकरिंचेला चेशावु. नित्य मुक्तुलैन अनंत, गरुड, विश्वक्सेनुलु, मरियु इतर नित्यसूरुल नायकुलकु नायकुडिवि नीवु. नीवु सर्वकारकुडवु; नीवु अन्निंटि कन्ना गॊप्प रूपान्नि कलिगि उन्नावाडवु;  अति खरीदैन, अरुदैन, आकर्षणीयमैन रत्नालु चेरि उंडि, अन्नि दिशललो तम प्रकाशान्नि व्याप्ति चेस्तू, निन्नु साधिंचुट कष्टकरमन्न संदेहान्नि तॊलगिंचि, ई प्रपंचमु मॊत्तमु प्रशंसिंचेला चेस्तुन्न तिरुक्कुडंदैलो विश्रमिस्तुन्न ओ भगवानुडा! निन्नु नेनु दर्शिंचडानिकि नीवु रावालि. ‘असैवु इल् उलगं’ – असैवु – दुःख सागरमुलो कॊट्टुमिट्टाडुतुन्न ई प्रपंचमु अतडि सौंदर्यानिकि आकर्षितमै अतडिनि प्रशंसिस्तुंदि. इदि परमपदमुनि कूडा सूचिस्तुंदि. लेदा तानु शयनिंचि उंडगा तन दिव्य तिरुमेनिनि (शरीरान्नि) ऎडम नुंडि कुडिकि पक्ककि मर्चुतुंडगा आ भगवानुडिनि प्रशंसिस्तुन्नट्लु चॆप्पवच्चु.
+</details>
 </details>
 </details>

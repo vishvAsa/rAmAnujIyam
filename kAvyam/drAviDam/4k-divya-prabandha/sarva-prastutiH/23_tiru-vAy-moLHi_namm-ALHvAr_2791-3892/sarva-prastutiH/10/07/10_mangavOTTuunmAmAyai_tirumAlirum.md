@@ -1,7 +1,6 @@
 +++
 title = "१० मङ्गवॊट्टुउन्मामायै तिरुमालिरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५८ - १०</summary>
 
 मङ्गवॊट्टुउन्मामायै तिरुमालिरुं शोलैमेय  
@@ -39,7 +38,7 @@ are all only you.
 अनुग्रहिसु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मायायास् ते महत्या हृदि कलय हतिं श्री-[[वनाद्याश्रितास्मत्-|वनाद्र्याश्रितास्मत्-]]
 स्वामिन् ! भूत्वाहम एव त्वम् इमम् अवितवन् ! पञ्च-वृद्धेन्द्रियार्थाः ।
@@ -174,5 +173,129 @@ physical body and argue his case for the discarding of this body. The Lord would
 “My Lord, have You not Yourself stated, in Your Song Celestial, that it is impossible for anyone to cross beyond ‘Māyā’, the ‘Prakṛti’ set up by You, which usually hinders liberation by concealing Your real nature and helps only those who have taken refuge in You? May it, therefore, please you to desist from lavishing Your affections on this prākṛtik nest, You have woven around me. I need hardly remind You that the very purpose of Your coming down here, from the high Heavens, is to bring to the fore Your special trait of subservience to Your devotees and get it stabilised. You could as well have stayed on in the yonder land, if you mean to assert Your independence even at this end, without listening to my oft-repeated request not to cling to my foul body anymore; You need not have taken the trouble to secure a foot-hold on Mount Tirumāliruñcōlai. If ‘You’ have become ‘I’ and thus established perfect identity between us, what is not palatable to me should be equally so to You. But then, You seem to be in no mood to give up Your morbid fascination for my material body. Let me now restate my case, in greater detail, so as to impress upon you the despicability of this material body, You are doting on.”
 
 \(ii\) So saying, the Āḻvār enumerates the twenty-four principles, comprised in this material body of ours, with all its dirt and stench, but nevertheless inducing the illusory attachment to it, with its meretricious charms. In VIII-8, the Lord had impressed upon the Āḻvār, rather imparted to him the experience or realisation of the true nature of the ‘Jīva the individual soul, too subtle to be comprehended even by the enlightened yogis through strenuous mental effort. Now, it is the turn of the Āḻvār to draw the attention of the Lord to the characteristics of ‘Acit’, the inert matter, a reversal indeed of the master-disciple relationship!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, even after AzhwAr praying to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. Even after AzhwAr’s insistence, emperumAn was not listening to him as if he is playing chess; emperumAn asks “What are you talking about! While applying sandalwood paste, would one break the container?” \[Hence\] AzhwAr again says “let it be destroyed”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thirumAlirunjOlai – in thirumAlirunjOlai hill  
+mEya – eternally residing  
+nangaL kOnE – being the one who is the lord for those who are like me  
+yAnE nI Agi – you being me without any difference between us, as if I am giving the remedy myself  
+ennai – me  
+aLiththAy – oh one who protected!  
+pongu – rising (due to the enjoyment)  
+aim pulanum – five types of enjoyable aspects such as sound, touch, form, taste and smell  
+poRi aindhum – five traps – (the senses which trap in such aspects) eye, ear, nose, tongue and skin which are gyAnEndhriyams (senses of knowledge)  
+karumEndhiriyam – five karmEndhriyams (senses of action) which help in engaging in such aspects  
+aim bUdham – pancha bUthams (five great elements) such as earth, water, air, fire and ether which are the abodes for Sabdha etc and which are the cause for the body which holds the senses  
+ingu – in this samsAram  
+i uyir Ey – being closely bound with the AthmA  
+pirakiruthi – mUla prakruthi (primordial matter)  
+mAn – mahAn which facilitates creation  
+AngAram – ahankAra which facilitates ego/intellect  
+manangaL – mind which is the cause for sankalpa (will)
+
+(all of these)  
+un mA mAyai – your very amazing prakruthi and effects of prakruthi  
+mangavottu – mercifully agree to destroy them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is eternally residing in thirumAlirunjOlai hill, being the one who is the lord for those who are like me, being me without any difference between us, as if I am giving the remedy myself, and who protected me! Mercifully agree to destroy your very amazing prakruthi and effects of prakruthi which constitute five types of rising, enjoyable aspects such as sound, touch, form, taste and smell, five traps such as eye, ear, nose, tongue and skin which are gyAnEndhriyams, five karmEndhriyams (senses of action) which help in engaging in such aspects, pancha bUthams such as earth, water, air, fire and ether which are the abodes for Sabdha etc and which are the cause for the body which holds the senses, primordial matter which is closely bound with AthmA in this samsAram, mahAn which facilitates creation, ahankAra which facilitates ego/intellect and mind which is the cause for sankalpa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *un mA mAyai mangavottu* – Agree to let this body which was bound by you so tightly, which cannot be removed by anyone, to be destroyed. emperumAn says “If you understand that it has to be given up, why don’t you just leave it? Why should I agree for that?” \[AzhwAr says\] “How can I, who am incapable, leave the bondage which was caused by sarvaSakthi (omnipotent lord)? Did you not say in SrI bhagavath gIthA 7-14 ‘*mama mAyA dhurathyayA’* (it is difficult to crossover my primordial matter)”?
+- *thirumAlirunjOlai mEya nangaL kOnE* – Though having paramapadham as your divine assembly, did you not give it up and arrive in thirumAlirunjOlai hill ahead of me, to follow my orders? If you were to do it as per your will, would you have not taken me from there itself? Oh one who arrived and stood in thirumAlirunjOlai to announce to me your lordship and my servitude!
+- *yAnE Agi ennai aLiththAnE* – Why are you, who carry my thoughts and act to fulfil them, remaining like this even after my prayers? All along, you have been protecting me even without my prayers. Even after AzhwAr said in this manner, emperumAn remained quiet, not willing to eliminate the body. AzhwAr asked “Why are you remaining quiet as if you have not heard me even after my insistence?” emperumAn says “I am not remaining quiet; what you identify as that which is to be given up, is desirable for me; hence we are unable to distinguish between what is to be given up and what is to be accepted; you who understand the truth should explain that to me so that I can eliminate the same”; AzhwAr says “Alright! Why don’t you listen to me now?” and starts explaining.
+- *poingaimpulan …* – What was carried out by emperumAn towards AzhwAr previously in thiruvAimozhi 8.8.3 “*uNarvum uyirum udambum maRRulappilanavum pazhudhEyAm* *uNarvaip peRa Urndhu*” (he conducted himself to make me realise “The knowledge in the form of actions, five types of prANa , different types of body, mahath, ahankAra and indhriya are all to be given up”), is now informed by AzhwAr to emperumAn. The result of vyAmOham (bhagavAn’s love on retaining AzhwAr’s body) can very will match the result of karma (one’s past virtues/vices); unlike the result of karma, the result of love is eternal. \[Hence AzhwAr is forcefully praying emperumAn to give up such love for AzhwAr’s body\] Let all of these pleasures such as (a) Sabdha etc which can transform the chEthanas to take them \[chEthanas\] away from themselves, (b) the gyAnEndhriyams which can deeply engage and destroy the chEthana in such pleasures just as rat-traps, which will certainly capture the rats etc by showing some food items, (c) karmEndhriyams, (d) pancha bUthams starting with pruthivi (earth). (e) mUla prakruthi which holds on the effectual chith and achith entities, (f) mahAn, (g) ahankAram and (h) manas, be destroyed. \[Would mAmAyai, the primordial matter, point to body?\] The same prakruthi which is causal state has become body in effectual state.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. even after AzhwAr prayed to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
+
+*mangavottu un mA mAyai thirumAlirunjOlai mEya*  
+*nangaL kOnE! yAnE nIyAgi ennai aLiththAnE!  
+pongaimpulanum poRiyaindhum karumEndhiriyam aimbUdham  
+ingu ivvuyirEy pirakirudhi mAnAngAra manangaLE*
+
+Oh one who is eternally residing in thirumAlirunjOlai hill, being the one who is the lord for those who are like me, being me without any difference between us, as if I am giving the remedy myself, and who protected me! Mercifully agree to destroy your very amazing prakruthi and effects of prakruthi which constitute five types of rising, enjoyable aspects such as sound, touch, form, taste and smell, five traps such as eye, ear, nose, tongue and skin which are gyAnEndhriyams, five karmEndhriyams (senses of action) which help in engaging in such aspects, pancha bUthams such as earth, water, air, fire and ether which are the abodes for Sabdha etc and which are the cause for the body which holds the senses, primordial matter which is closely bound with AthmA in this samsAram, mahAn which facilitates creation, ahankAra which facilitates ego/intellect and mind which is the cause for sankalpa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। इप्पडित् ताऩ् तिरुमलैयै अडैन्दिरुन्दुम् अवऩुडैय आसैयै निवर्त्ति सॆय्वदऱ्काग प्रक्रुदि मऱ्ऱुम् प्राक्रुदमाऩ पॊरुळ्गळिऩ् ताऴ्च्चियैक् काट्टि, इप्पडिप्पट्ट मायै नसिक्कुम्बडि अरुळवेण्डुम् ऎऩ्ऱु प्रार्त्तिक्किऱार्।
+
+*मङ्गवॊट्टु उऩ् मा मायै तिरुमालिरुञ्जोलै मेय*  
+*नङ्गळ् कोऩे! याऩे नीयागि ऎऩ्ऩै अळित्ताऩे!*  
+*पॊङ्गैम्बुलऩुम् पॊऱियैन्दुम् करुमेन्दिरियम् ऐम्बूदम्*  
+*इङ्गु इव्वुयिरेय् पिरगिरुदि माऩाङ्गार मऩङ्गळे*
+
+तिरुमालिरुञ्जोलै मलैयिले नित्यवासम् पण्णि ऎऩ्बोल्वार्क्कु स्वामियाऩवऩाय् नाऩे ऎऩ् कुऱैगळैप् पोक्किक्कॊळ्ळुमाबोले वेऱुबाडऱ नीदाऩेयागि ऎऩ्ऩै रक्षित्तवऩे! किळर्न्दु पुलप्पडुम् सप्तम् मुदलिय ऐन्दु विषयङ्गळुम्, अदिले ईडुबडुम् कण् मुदलिय ऐन्दु इन्द्रियङ्गळुम्, अवऱ्ऱिल् ईडुबडुवदऱ्कु उदवुम् ऐन्दु कर्मेन्द्रियङ्गळुम्, पञ्ज पूदङ्गळुम्, संसारत्तिल् जीवऩोडु सेर्न्दु पडैक्कप्पडुम् मूलप्रक्रुदियुम्, महाऩ् ऎऩ्गिऱ तत्वमुम्, अहङ्गारम् ऎऩ्गिऱ तत्वमुम्, मऩस्सुम् आगिऱ उऩ्ऩुडैय मिगवुम् आच्चर्यमाऩ प्रक्रुदि मऱ्ऱुम् प्राक्रुदङ्गळाऩ इवै ऎल्लाम् मङ्गुम्बडि इसैन्दु अरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम्-  
+आळ्वाररु ऎंपॆरुमानरिगॆ प्रार्थिसिदरू, ऎंपॆरुमानरु आळ्वारर देहद मेलिन आसॆयिंद अवर कोरिकॆयन्नु ऒप्पलिल्ल. आद्दरिंद आळ्वाररु ऎंपॆरुमानरिगॆ इप्पत्नाल्कु मूलवस्तुगळिंद माडिद प्रकृतियन्नु तिळिसि, अदु त्यजिसल्पडुवुदु ऎंदु अदन्नु दयविट्टु निर्मूलनॆ माडुवंतॆ एकॆंदरॆ अदर मेलॆ तनगॆ स्वल्पवू आसॆयिल्लदॆ इरुवुदरिंद.  
+  
+**मङ्गवॊट्टुन् मामायै तिरुमालिरुञ्जोलै मेय,  
+नङ्गळ्‍कोने याने नीयागि ऎन्नै अळित्ताने,  
+पॊङ्गॆम् पुलनुम् पॊऱियैन्दुम् करुमेन्दिरियम् ऐम्बूदम्,  
+इङ्गु इव्वुयिरेय् पिर किरुति मानाङ्गार मनङ्गळे ॥**  
+  
+ओह्! शाश्वतवागि तिरुमालिरुंचोलै बॆट्टदल्लि नॆलॆसिरुववने! नन्नंतहवरिगॆ स्वामियागिरुववने! निनगू ननगू व्यत्यासविल्लदे, नानु नन्न रक्षकनिगे सलहॆ कॊडुवंतॆ, दयविट्टु ई अद्भुतवाद प्रकृतियन्नु मत्तु ई प्रकृतिय मायॆयन्नु नन्निंद दूरगॊळिसु. अदु ऐदु रीतिय हॆच्चुवरियागुव आनंदवन्नु कॊडुव अंशगळन्नु ऒळगॊंडिदॆ. अवुगळु ,शब्द, स्पर्श, रूप, रुचि मत्तु वासनॆ. ऐदु रीतिय पाशगळाद , ज्ञानेंद्रियगळु अवु कण्णुगळु, किविगळु, मूगु, नालिगॆ मत्तु चर्म, ऐदु कर्मेंद्रियगळु अंतह कॆलसक्कॆ सहाय माडुवुदु. पंचभूतगळु अवु भूमि, नीरु, अग्नि, वायु मत्तु आकाश अवुगळु नम्म देहद सृष्टिगॆ कारणवादुवुगळु , अवुगळु नम्म इंद्रियगळन्नु हिडिदुकॊंडिवॆ. मूलभूत अंशगळु नम्म आत्मवन्नु ई संसारदल्लि बिगियागि बंधिसिवॆ. ‘महान्’ ऎंबुदु सृष्टिगॆ पूरकवागिदॆ, ‘अहंकार’ ऎंबुदु तर्कबुद्धि मत्तु नानु ऎंबुदर पूरकवागि संकल्पद कारणवागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** भगवानुडिनि आळ्वारु प्रार्थिंचिन तरुवात कूडा, आळ्वारु यॊक्क शरीरंपै उन्न प्रीति कारणंगा भगवानुडु आळ्वारु प्रार्थनलनु स्वीकरिंचलेदु; अंदुवल्ल इरवै नालुगु तत्वालतो तयारैन प्रकृति गुरिंचि आळ्वारु भगवानुडिकि तॆलियजेसि, वाटि पट्ल ऎटुवंटि कोरिक लेकुंडा वाटिनि वदुलुकोवालि, दयतो वाटिनि तॊलगिंचमनि भगवानुडिनि अभ्यर्थिस्तुन्नारु.
+
+मंगवॊट्टु उन् मामायै तिरुमालिरुंजोलै मेय  
+नंगळ्‌ कोने! याने नी आगि ऎन्नै अळित्ताने!  
+पॊंगैं पुलनुं पॊऱियैंदुं  करुमेंदिरियं ऐंबूदं  
+इंगु इव्वुयिरेय् पिरकिरुदि मानांगार मनंगळे
+
+ना लांटि वारिकि स्वामिगा उंडटं, मन मध्य ऎटुवंटि भेदमु चूपकुंड उंडि नन्नु रक्षिस्तू तिरुमालिरुंजोलैलो नित्य निवासमै उंटुन्न ओ भगवानुडा!  स्पर्श ध्वनुलु, रूप  गंधमुलु, रुचुलनु वशमु चेसुकुने कन्नु, चॆवि, मुक्कु, नालुक मरियु चर्मं वंटि  ऐदु कर्मेंद्रियालु, ऐदु ज्ञानेंद्रियमुलु, भूमि, नीरु, आकाशमु,  वायुवु, अग्नि वंटि शब्दानिकि निलयमैन पंच भूतमुलु, इंद्रियालतो कूडि उन्न मन शरीरानिकि कारणमुलु मरियु मन आत्मनि ई संसारंलो बंधिंपजेयडनिकि मूल कारणमुलु, सृष्टिनि प्रोत्सहिंचे ‘महान्’, ‘अहंकारमु’नि प्रोत्सहिंचे अहं / बुद्धि मरियु मनस्सुनि प्रोत्सहिंचे मन संकल्प कारणमुलु वंटि नी प्रकृतिनि मरियु वाटि प्रभावालनु नश्वरं चेयडानिकि नन्नु दयतो अनुमतिंपुमु.
+</details>
 </details>
 </details>

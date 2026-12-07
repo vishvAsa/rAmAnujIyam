@@ -1,7 +1,6 @@
 +++
 title = "०३ निहरिल् मल्लरैच्चॆऱ्ऱदुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७८ - ०३</summary>
 
 निगरिल् मल्लरैच् चॆऱ्ऱ तुम्निरै  
@@ -18,7 +17,7 @@ title = "०३ निहरिल् मल्लरैच्चॆऱ्ऱद
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अनुपम-मल्ल-संहरणं गो-गण-चारणं च दीर्घ-दीर्घ-हस्त, शिखर-महाकुञ्जर-हिंसनम् एतादृशान्य् अन्यानि च। दीप्तिशालि-ज्योतिष उपकारकस्य तस्य चेष्टितानि स्मृत्वा प्रलप्य सर्वदा, अनुभवेन सर्वस्य कालस्य क्षेपम् अलभे मम का वेतः परं पीडा ॥ ३ ॥
 </details>
@@ -40,7 +39,7 @@ what suffering can there be for me now?
 साटियिल्लद मल्लरन्नु सदॆबडिदद्दन्नू, दनकरुगळन्नु मेयिसिद्दन्नू, उद्दनाद सॊण्डिलुळ्ळ ऎत्तरवू बलिष्ठवू आद सलगवन्नु अडगिसिद्दन्नू, इन्थवुगळे आद हुट्टिकॊण्डवन्नू, हॊळॆहॊळॆयुव ज्योतिस्वरूपियाद प्रभुविन कार्यगळन्नु नॆनॆयुत्तलू हलुबुत्तलू यावागलू अनुभविसुत्तलू कालवन्नु वृद्धिगॊळिसुत्तिद्देनॆ. ननगिन्नु बेडिकॊळ्ळुवुदेनिदॆ?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मल्लानां निस्समानां मथनम् अपि गवां चारणं दीर्घ-हस्त-
 क्ष्माध्राकारो[[च|च्च]]-हस्ति-क्षपणम् अपि तथाऽन्यानि चैवं-विधानि ।
@@ -112,13 +111,13 @@ The next occasion, when Śrī Kṛṣṇa had to face wrestlers, was in Duryodha
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 कृष्ण-चेष्टितानाम् एव अनुभवेन काल-क्षेपं लब्धवतो मम, "अमुकं नालभे" इति क्लेशेन न भवितव्यम् इत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 अनुपम-मल्ल-संहरणम् - बलेनानुपमानां मल्लानां विनाशनम्। गव्य-सेवया मृदु-स्वभावौ द्वौ बालौ खलु - अभक्ष्य-भक्षणैः शस्त्रास्त्र-[[शस्त्रास्त्र शिक्षाभिश्च|शिक्षाभिश् च]] पर्वत-सदृश-दृढ-भुजान् मल्लांश् चूर्णीकृतवन्तौ; घुणोल्लेखनं यथा ऽक्षरं भवति तथैवं परिनिष्पन्नं स्थितं दृष्टम्, नोचेत् केषांचिन् मुग्धानां व्यापारो न [[भबेद्धि|भवेद् हि]]। "न समं युद्धम्" इत्य् आहुः (रा॰ यु॰) इति वदन्तः सर्वे यथा बिभियुस् तथाविधः किल व्यापारः। "आज्ञप्तं कर्तुम् उद्युज्य सम्मुखम् आगतान् मल्लान्" (पेरिया॰ ति॰ मो॰ ४.२.२.६) = स्वतन्त्रः सन्न् आगत्योपरि पतेच् चेद् हि "इदं न पर्यवस्येद्" इति विरमेत्[^4_3_4], कंसस्य पर-तन्त्राः सन्त आगता अत्र पराजिताश् चेत् स तत्र [[कराञ्छ्द्यिात्|कराञ् छिन्द्यात्]]; तस्मात् "दैन्यं प्राप्य मरणाद् यशसा मरणं श्रेयः" इत्य् आक्रमन्। नाशयितुं निपतितवच् चन्दनालङ्कृत-भुज-चतुरस्य = कुब्जार्पित-चन्दन-चिह्न-व्यत्यासो यथा न स्यात् तथा किल तैस् सह व्यापारम् अकरोत्। मल्लैः सह सर्वावयव-संयोगं प्राप्य व्यापारं कुर्वति, लिप्तस्य चन्दनस्य चिह्न-व्यत्यासो न जातः। कुब्जया चन्दन-लेपनानन्तरं वनिताभिर् नयनेन चिह्नं कृत्वा विसृष्टः, अतो ऽनेन दूरीकर्तुं न शक्यते किल। आभिर् नयनेन [[चिह्नकरणन्नाम|चिह्न-करणं नाम]] - तस्य भुजे[^4_3_1_2] मत्स्य-चिह्न-करणम्। अयं मल्लैः सह युद्धे नाशयेच् चेत्, "अन्यत्र कुत्राप्य् अनाशयद्" इति किल ता जानीयुः। इदं च्युतं चेत्, वनिता-गोष्ठ्या अनर्हो भवेत्। [[उद्यञ्ज्य|उद्युज्य]] सम्मुखम् आगमनं नाम - युद्धं कुर्म इति मनसि धैर्येणागमनम्। [[गोगगचारणं|गो-गण-चारणं]] च - प्रथम-[[प्रथम जन्मोचिततया|जन्मोचिततया]] कृतो व्यापारः, द्वितीय-जन्मोचिततया कृतो व्यापारश् च। क्षत्रिय-जन्मनो ऽनुरूपं मल्लैर् युद्धम् अकरोत्, गोप-जन्मनः सदृशं गा अचारयत्। गो-चारण-समयायासो मल्ल-युद्ध-काले ऽपि। दीर्घ-दीर्घं हस्त-शिखर-महा-कुञ्जर-हिंसनम् - मल्लेभ्यो जीवन्न् अप्य् अस्मान् न जीवेत्। दीर्घ-दीर्घ-हस्त - दूरे गत्वापि जीवितुं न शक्यते यथा तथा दीर्घेण करेणाक्रमितुं शक्नोति। "दीर्घ-हस्त" इति वदन्न् अपि "दीर्घ-दीर्घ-हस्ते" इति वदति किल - अस्य दैर्घ्यम् आलोच्य। [[शिखरमहाकुज्जर हिंस- नम्|शिखर-महा-कुञ्जर-हिंसनम्]] - एको हस्तो ऽप्य् अपेक्षितः किम्? दर्शनम् एवास्य नालं किम्? "गज-महा-पर्वतः" (स॰ ८.४.१) इत्य् उच्यते किल। पर्वत-शिखर-वत् स्थूलस् तिष्ठति। हिंसनम् - नाशनम्। [[एतादृशान्य- व्यानि|एतादृशान्य् अन्यानि]] - एतत्-प्रभृतीनि केशि-निरसनादीनि च। दीप्तिशालि-ज्योतिषः - कुवलयापीड-निरसनानन्तरं विग्रहे संजातं [[दीप्तिमतेजः|दीप्तिमत् तेजः]]। उपकारकस्य - उपकार-शीलस्य। "सख्यः! पश्यत" (वि॰ पु॰ ५.२०.५४) इति वक्तव्यं किल। स्वेदाम्बु-कणिकाचितम् = गजेन सह युद्ध-करणे ऽप्य् एवम् स्विद्येत किम्? स्तन-रूप-पर्वतेन सह युद्ध-करणे गज-रूप-पर्वतेन सह युद्ध-करणे चास्य विशेषो नास्ति। तस्य चेष्टितानि स्मृत्वा [[प्रलाय|प्रलप्य]] - उपकार-शीलस्य चेष्टितान्य् अनुसन्धाय, तस्य अन्तरावकाशाभावेन प्रलप्य। सर्वदानुभवेन सर्वस्य कालस्य क्षेपम् अलभे - प्रतिदिनं [[भुंजानः|भुञ्जानः]] सन् कालस्य सर्वस्य क्षेपं प्राप्तवान् अहम् - तथा कालो व्यतीतः। यद्वा, अनुभवस्य यावान् कालो ऽपेक्षितः, तावान् सन् दीर्घो जातः। मम का नेतः परं पीडा - "काल-दैर्ध्य-ह्रस्वत्व-शून्य-देशम् अन्विष्यानुभवं नालभे" इत्य् अतृप्तिर् अस्ति किं ममेत्य् आह। का वेतः परं पीडा - तस्यागच्छन्ती पीडा ह्य् अस्य पीडा, सा निवृत्ता। अस्य पीडां निवर्तयतस् तस्यागच्छन्ती पीडा किल अस्य पीडा, सा निवृत्ता चेद् अस्यापि पीडा निवृत्ता किल। देहिनो भवन्ती पीडा देहस्य भवति पीडा ॥ ३ ॥
 
@@ -128,7 +127,7 @@ The next occasion, when Śrī Kṛṣṇa had to face wrestlers, was in Duryodha
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — श्रीकृष्ण प्रभु की दिव्य चेष्टाओं के अनुभव से कालक्षेप करने वाले मुझे 'अमुक वस्तु नहीं मिली' इस प्रकार का दुख नहीं है; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
@@ -193,5 +192,102 @@ The next occasion, when Śrī Kṛṣṇa had to face wrestlers, was in Duryodha
 पुक‌ कॊळशोदि अत्युज्जलतेजो रूपनाद, पिरार्त-स्वामियाद कृष्णन, शॆट् कै-कृत्यगळन्नु, निनैन्नु स्मरिसि, पुल- स्तोत्रमाडि, ऎनुम्- प्रतिदिनवू, नुकर-भुचिसुवन्तॆ (अनुभविसुवन्तॆ), वैकल् वैक-दीर्घ कालदल्लॆल्ला, पॆंर्जि - (भाग्यवन्नु) हॊन्दिदॆनु, इनि- इन्नु मेलॆ, ऎनक्कु ननगॆ, ऎ-एतक्कॆ, नोवदु-नोयुवुदु (व्यथॆ युण्टागुवुदु ?) (याव व्यथॆयू इल्लवॆन्दु भाववु.)
 
 ता॥ असदृशराद मल्लरन्नु कॊन्दुदू, पशुगळन्नु मेयिसि दुदू, (कुवलयापीडनॆम्ब) महागजवन्नु नाशपडिसिदुदू, इवे मॊदलाद अनेक विधवाद (दिव्यतेजोनिधियाद) श्रीकृष्णन कृत्य गळन्नु स्मरिसि स्तुतिसि प्रतिदिनवू अनुभविसुवन्तॆ दीर्घवाद काल दल्लॆल्ला भाग्यवन्नु पडॆदॆनु. हीगिरुवल्लि ननगॆ याव व्यथॆयुण्टु ? (याव मनोव्यथॆयू इल्लवॆन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the third pAsuram, AzhwAr says “I got to spend all my time enjoying krishNa’s activities; I need not worry thinking that there is something which I have not acquired”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(For their strength)  
+nigar – match  
+il – not having  
+mallarai – wrestlers  
+seRRadhum – killed
+
+(to make his enemies think about him as a simpleton)  
+nirai – behind the cows  
+mEyththadhum – herding them with a stick
+
+(as a cowherd boy)  
+nIL – tall  
+nedu – long  
+kai – having trunk  
+sigaram – strong like a mountain peak  
+mA – great  
+kaLiRu – elephant  
+attadhum – killed  
+ivai pOlvanavum – enjoyable acts like these  
+piRavum – many other acts  
+pugar koL sOdhi – very radiantly glowing  
+pirAn than – krishNa’s  
+seygai – activities  
+ninaindhu – meditating upon  
+pulambi – reciting in a disorderly manner  
+enRum –  everyday  
+nugara – to consume  
+vaigal – time  
+vaiga – very long  
+peRREn – got;  
+ini – now  
+enakku – for me  
+en – why  
+nOvadhu – would there be any suffering?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa killed the matchless wrestlers; he herded the cows going behind them with a stick; he killed the great elephant which was tall, strong like a mountain peak and having long trunk; I got to consume enjoyable acts like these and many other acts of very radiantly glowing krishNa, meditating upon them and reciting them in a disorderly manner everyday for a very long time; now, for me \[who has such enjoyment\], why would there be any suffering? Am I going to suffer due to lack of time for such experience? Or am I going to suffer due to the experience lacking enjoyment?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nigrail mallaraich cheRRadhum* – The way he killed the wrestlers who had no match for their strength. There were two boys who are tender-natured due to their herding the cows; they destroyed the wrestlers who were strong like a mountain due to their consuming forbidden foods and their knowledge in warfare/weaponry; just as the movement of worms may lead to art/letters on the sand, this happened naturally \[by divine will\]; otherwise, it is not possible for these two children to overcome the great wrestlers. On that day, everyone feared for krishNa‘s safety as said in SrI rAmAyaNam yudhdha kANdam 103.6 “*na samam yudhdham ithyAhu*” (they said that it was a battle between unequal persons). periyAzhwAr thirumozhi 4.2.6 is quoted here. *EviRRuch cheyvAn EnRedhirndhu vandha mallarai* – Only if they were independently coming at krishNa, they could step back and withdraw. Since they were subordinate to kamsa and were coming on his orders, if they lost the battle here with krishNa, they would be killed by kamsa; hence, they thought “instead of dying like a coward, we could have a valiant death fighting krishNa” and came at him; *sAvath thagarththa sAndhaNi thOL chathuran* – He fought with them without disturbing the sandalwood paste on his body that was anointed by kUni (the hunchback woman) . Even while wrestling them with his whole body, he ensured that the marks of sandalwood paste did not get disturbed. On top of the anointed sandalwood paste, many girls placed their glance and those cannot be wiped off even by him. Marking their glance on his sandalwood paste anointed body means – applying the marks of their fish, spear etc like eyes on his shoulders. Even if they got disturbed while fighting the wrestlers, they would think that he lost them elsewhere (while enjoying with other girls). If he lost those marks, he would then not be included in the assembly of those girls. EnRu edhirdhu – coming at him with the angry intent to kill him.
+- *nirai mEyththadhum* – His activities matching his first birth \[as kshathriya, the son of vasudhEva\] and the second birth \[as vaiSya, the son of nandhagOpa\]; matching his kingly birth, he fought the wrestlers; and matching his cowherd birth, he tended the cows. His effort to tend the cows was greater than defeating the wrestlers.
+- *nIL nedum kai sigaramA kaLiRu attadhum* – Even if he could escape the wrestlers, he could not  have escaped this huge elephant.
+- *nIL nedum kai* – Having a lengthy trunk to pull from distance, the individual who tries to escape. While “nedum kai” itself is sufficient to say the lengthy nature of the trunk, “nIL” is added to emphasise the great length of the trunk.
+- *sigara mA kALiRu attadhu* – Does it even need the trunk \[to capture and trash the individual\]? Is it not sufficient to just see the elephant \[and die out of fear\]? It is said in thiruvAimozhi 8.4.1 “*Anai mA malai*” (the great mountain like elephant) – it is as huge as a mountain peak.
+- *attadhum* – the manner in which he killed it.
+- *ivai pOlvanavum piRavum* – His acts such as this, killing kESi (the demoniac horse) etc.
+- *pugar koL sOdhi* – The radiance he acquired after killing kuvalayApIdam, the mad elephant.
+- *pirAn* – Benefactor. This is as said in SrIvishNu purANam 5.20.54 “*sakya: paSyatha*” (The girls who were seeing krishNa kill the elephant said – Friends! See!). \[As said in the same SlOkam\] “… *svEthAmbu kaNikAchitham*” (Friends! See krishNa’s divine face which is covered with sweat) – should he sweat like this while fighting with the elephant? \[The girls were relating to how emperumAn would sweat when he embraced them and thinking\] Both embracing our bosoms and angrily taking on the elephant appear to be the same for him.
+- *than seygai ninaindhu pulambi* – Thinking about the benefactor’s activities and blabbering it due to overwhelming emotions.
+- *enRum nugara vaigal vaigap peRREn* – Enjoying his activities everyday, I got to spent my time. vaigal – time; vaiga – spending. Alternative explanation – To experience this, the time extended. In this explanation, vaigal means time and vaiga means extending.
+- *enakku en ini nOvadhuvE* – Do I have the dissatisfaction of not finding a place where the time for enjoyment is contracting or expanding?
+- *enakku en ini nOvadhuvE* – Whatever suffering emperumAn undergoes, AzhwAr considers that to be his own; that got eliminated. emperumAn’s suffering is the suffering for AzhwAr whose suffering is eliminated by emperumAn himself. When emperumAn’s suffering is eliminated, AzhwAr’s suffering is eliminated too. Alternative explanation – the suffering which is for the soul \[emperumAn\] will also affect the body \[AzhwAr\].
+</details>
 </details>
 </details>

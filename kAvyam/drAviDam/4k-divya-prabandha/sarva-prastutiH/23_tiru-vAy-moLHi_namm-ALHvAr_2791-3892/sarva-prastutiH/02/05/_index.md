@@ -1,10 +1,9 @@
 +++
 title = "+०५ अन्दामत्तन्बु शॆय्दु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 इति विलपनम् **अस्याकर्ण्य** तूर्णं स नाथः  
 करि-वर-परिरक्षा-कान्दिशीकः पुरस्तात् ।  
@@ -12,7 +11,7 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 सह परिजन-बृन्दैस् तत्र **तुष्टः प्रवक्ति** ॥ ५
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रवेशः) (यान्त्रिक-पाठः)</summary>
 
 திருவாய்மொழிப் பாவகை-ஆசிரியத்துறை. प्रतिबिम्ब-लहरी-वृत्तं - स्रग्धरा
 </details>
@@ -23,6 +22,53 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 प्रीत्य्-उन्मेषातिभोग्यं नव-घन-सु-रसं नैक-भूषादि-दृश्यम् ।  
 प्रख्यात-प्रीति-लीलं दुर्-अभिलप-रसं सद्-गुणामोद-हृद्यं  
 विश्व-व्यावृत्ति-चित्रं व्रज-युवति-गण-ख्यात-नीत्या **ऽन्वभुङ्क्त** ॥ (2-5) 27
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 27 tiruvAimozhi 2.5 - andAmattanbu
+
+स्वप्राÞया सिद्धकान्तिं सुघटितदयितं विस्फुरत्तुङ्गमूर्तिं  
+प्रीत्युन्मेषातिभोग्यं नवघनसुरसं नैकभूषादिदृश्यम्।  
+प्रख्यातप्रितिलीलं दुरभिलपरसं सद्गुणामोदहृद्यं  
+विश्वव्यावृत्तिचित्रं व्रजयुवतिगणख्यातनीत्याऽन्वभुङ्क्त॥  
+
+sva-prAptyA siddha kAntiM (2.5.1) sughaTita dayitaM (2.5.2) visphurat-tun’gamUrtiM (2.5.3)
+
+prItyunmeShAtibhogyaM (2.5.4) navaghana surasaM (2.5.5)
+
+naikabhUShAdidR^ishyam (2.5.6) ।  
+
+prakhyAta prIti lIlaM (2.5.7) durabhilaparasaM (2.5.8)
+
+sadguNAmoda hR^idyaM (2.5.9)
+
+vishva vyAvR^itti citraM (2.5.10) vraja yuvati gaNakhyAta
+
+nItyA anvabhu~Nkta (2.5) ॥  
+
+tirukkurugaip pirAn PiLLAn gives the gist of ths tiruvAimozhi in the following words: nitya nirdoSha niratishaya kalyANa divya dhAmattil paNNum prEmattai en pakkalilE paNNik koNDu sarva divya bhUShaNAyudha bhUShitamAi niratishaya saundaryAdi kalyANa guNa vishiShTamAi shuddha jAmbUnada prabhamAna divya rUpattODE vandu ennODu kalandaruLinAn - enkiRAr.
+
+The essence of the above words is that BhagavAn has the guNam of presenting Himself to His devotee in this world in the same form in which He presents Himself to the nitya sUri-s in shrI vaikuNTham, and derives even more pleasure when He is associated with His devotee than the pleasure that the devotee gets by association with Him. This guNam is the subject of this tiruvAimozhi. sAkShAt svAmi calls this guNam ‘svApti-muditatvam’ – (tAn AshritarODu samshleShikkap peRRAl niratishayamAga Anandikkum svabhAvam) - His becoming happy beyond measure when He is in union with His devotees.
+
+SvAmi deshikan presents this guNam with the words - ‘vraja yuvati gaNakhyAta nItyA anvabhu~Nkta’ - (vraja yuvati gaNAH – the gathering of cowherd girls; khyAta nItyA – by the same rule, in the same way; anvabhu~Nkta – rejoiced, felt immense pleasure) – AzhvAr felt happy the same way the cowherd girls felt happy because kR^iShNa was happy by associating with them. [[P66]] Note that they were not happy because they got to associate with Him; but they were happy because His mingling with them made kR^iShNa happy, and it was kR^iShNa’s happiness that made them happy. It was His pleasure that was important to them. AzhvAr’s happiness, conveyed in this tiruvAimozhi, follows the same logic – (vraja yuvati gaNAkhyAta nItyA), as we will see in the different pAsuram-s of this tiruvAimozhi. AzhvAr rejoices the union with Him because it makes Him happy to mingle with AzhvAr.
+
+Summary of tiruvAimozhi 2.5: In the ten pAsuram-s of this tiruvAimozhi, AzhvAr enjoys and describes the Supreme Bliss of PerumAl. This Supreme Bliss is attributed to His having mingled with His devotee - AzhvAr. sAkShAt svAmi describes this guNam of BhagavAn as ‘svApti muditatvam’. AzhvAr in turn rejoices because PerumAL is happy. SvAmi deshikan compares AzhvAr’s joy with that of the gopis – whose whole joy in mixing with BhagavAn is purely based on the fact that BhagavAn’s happiness is because He is mingling with His devotees – vraja yuvati gaNakhyAta nItyA anvabhu~Nkta. In the ten pAsuram-s, we will be seeing AzhvAr describing BhagavAn’s Supreme Bliss from different [[P77]] aspects: His whole divine tirumEni and His divine weapons etc., get a new effulgence when BhagavAn gets to unite with His devotee (2.5.1)
+
+He intermingles with His dear devotee with all the intense affection towards a beloved (2.5.2) He acquires a whole new level of effulgence and grows like a glittering mountain when He mingles with His devotee intimately, and this unique effulgence is seen in His beautiful eyes, His reddish hands that look soft like the fresh lotus petals, etc. (2.5.3) He continues to be the Insatiable Nectar and a delight to the devotee irrespective of how many yuga-s have passed (2.5.4)
+
+He showers His mercy on His devotees like a fresh water-laden cloud during the rainy season (2.5.5)
+
+He presents Himself with a variety of beautiful ornaments, in innumerable forms, etc., to the devotee because of His joy in mingling with the devotee (2.5.6) He is full of many famous sports (leelA-s) that are motivated by His desire to please His devotee (prakhyAta – famous; prIti lIlam – His famous sports that are meant to please His devotee). (2.5.7)
+
+He is attached to His devotees beyond description through words (2.5.8) He presents Himself as extremely likable to the devotee through His infinite kalyANa guNa-s and His delightful appearance. (2.5.9)
+
+He possesses guNa-s that are beyond description, as well as a form that is beyond description. (2.5.10)
+
+॥ श्रीमते श्रीरङ्गरामानुज महादेशिकाय नमः॥  
+॥ shrImate shrI ran’ga rAmAnuja mahA deshikAya namaH ॥  
+
+dAsan kR^iShNamAcAryan From tiruvAimozhi 2.6 - To be Continued in Part 2, Vol.2
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -80,5 +126,55 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The sufferings undergone by the Āḻvār, as set out in the last decad, are comparable to the titanic struggle of Gajendra, the elephant, with the crocodile. Even as the Lord rushed, with an aching heart, to the pond post-haste on hearing the alarum raised by the elephant the Lord felt exceedingly remorseful that He did not rush to meet the Āḻvār as soon as the latter became critical of His nonchalance, that is, His not rushing to his aid despite His having the mighty Garuḍa to carry Him anywhere at supersonic speed. See II-4-4. By way of making amends for this remissness, the Lord has now come to the Āḻvār, in all His splendour and paraphernalia and is at the height of His joy in the blessed company of the Saint. Beholding the joyous Lord, the Saint feels immensely delighted and relates, in this decad, his ecstatic experience.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Previous Decad
+
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
+
+andhAmaththanbu – AzhwAr explains the divine union of emperumAn who appeared (at the end of previous decad) and the great prosperity acquired by him through such union.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the fifth decad – On hearing the cry of SrI gajEndhrAzhwAn (elephant), bhagavAn became very sad and arrived at the pond, eliminated his pain and gave him great joy; similarly, emperumAn who is krupA samudhram (ocean of mercy), heard the cry of AzhwAr, became very sad and thought about himself “this is not how I should run the universe”, condemned himself for not helping AzhwAr and arrived at AzhwAr’s place at once; he then eliminated AzhwAr’s pain in suffering and consoled AzhwAr to become peaceful, made AzhwAr to become greatly radiant due to the joy of uniting with him, showed his favourable intent towards AzhwAr, showed his true nature, forms, qualities, wealth, divine ornaments, divine activities and his great joys. Thinking about emperumAn’s contented state after doing all of this to him and becoming delighted, amazed and feeling emancipated, AzhwAr joyfully speaks about the great prosperity he acquired.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fifth decad – AzhwAr desiring to mercifully speak about emperumAn‘s beauty etc., which showed in emperumAn after he quickly arrived and united with AzhwAr who was in pain of separation, mercifully highlights the following aspects:
+
+- first he briefly speaks about the divine physical beauty of emperumAn with his divine ornaments and weapons
+- the presence of his control/wealth along with that
+- the presence of emperumAn‘s protectorship which brings about the union
+- his eternal radiance
+- having no example (for his physical beauty) – not explainable through example
+- having unlimited ornaments etc.
+- his activities which are treat to eyes
+- that there is no one qualified to explain the glorious union with him which is beyond words
+- that speaking about his glories is rare
+- the supreme beauty of his which was brought about as a result of uniting with AzhwAr
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction**
+
+In the previous decad, the agony AzhwAr went through was similar to gajEndhrAzhwAn’s agony as explained in SrI vishNu dharmam 68th chapter “*gaja AkarshathE thIrE grAha AkarshathE jalE*” (gajEndhrAzhwAn the elephant, pulls towards the banks of the pond and the crocodile pulls towards the water). emperumAn with great anxiety, wearing his weapons and ornaments in a disorderly manner, arrived at the banks of the pond with his clothes/hair disheveled. He entered the pond, brought both the elephant and crocodile out with his two hands (one in each hand), and as said in “… *grAham chakrENa mAdhava:*” (The husband of SrI mahAlakshmi cut the crocodile into two using his chakra) – like a mother who would nurse the toddler while treating her wounds (so the focus of the child is diverted), by having SrI mahAlakshmi and himself there and diverting the focus of both (elephant and crocodile). He severed the head of crocodile without hurting gajEndhra; he then made a small bundle of his own cloth, blew hot air into that and gave fomentation (oththadam) to ease the pain of gajEndhrAzhwAn and touched him with his cool hands. In a similar manner, emperumAn heard AzhwAr crying out for him saying “*valam koL puL uyarththAy*” (Oh one who rides the garuda!) and thought “this is how I am managing the universe! Who have I become (from being protector of all to not helping AzhwAr)?” and became perturbed out of embarrassment and fear, appeared in front of AzhwAr with his true nature, forms, qualities, decorations, divine weapons etc and united with AzhwAr. Out of that union, emperumAn became delighted and content a (feeling of accomplishing the task). Seeing that AzhwAr becomes joyful and starts speaking about the great experience he had.
+
+Each pAsuram is discussed subsequently.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

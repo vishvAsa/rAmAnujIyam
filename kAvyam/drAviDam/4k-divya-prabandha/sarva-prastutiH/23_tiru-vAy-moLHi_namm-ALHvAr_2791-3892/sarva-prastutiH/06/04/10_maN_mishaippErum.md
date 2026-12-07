@@ -1,7 +1,6 @@
 +++
 title = "१० मण् मिशैप्पॆरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८५ - १०</summary>
 
 मण्मिसैप् पॆरुम्बारम् नीङ्गवोर्बारद  
@@ -18,7 +17,7 @@ title = "१० मण् मिशैप्पॆरुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 भूमेरुपरि महा-भारस्य निवृत्तय एकं भारत-महा-युद्धं कृत्वा मायाः कृत्वा सेनां केवल-स्थलां कर्तुं मन्त्रयित्वा गत्वा । व्योमोपरि स्वधामैव प्रवेष्टुम् आदरणवतो ज्योतिषस् तस्य चरणौ, उपगम्याहं सेवितुं प्राप्तो मम को वा ऽपरो नायकः ॥ १० ॥
 </details>
@@ -38,7 +37,7 @@ who could be my lord in this world but he?
 भूमिय मेलण अतिशयवाद भारवन्नु नीगिसलु, साटियिल्लद भारत महायुद्धवन्नु नडॆसि, आश्चर्यलीलॆगळन्नु माडि, सेनॆगळॆल्लवू नाशवागुवन्तॆ फणतॊट्टु, होगि, परमपददल्लि तन्न स्थानवन्नु सेरि तङ्गिरुव परञ्ज्योतिय तिरुवडिगळन्नु आश्रयिसि नानु नमस्करिसुत्तेनॆ. ननगॆ बेरॆ यारु ऒडॆयरु \(नियामकरु\) इद्दारॆ? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 हर्तुं भारं महान्तं भुवि कम् अपि महा-भारताजिं विधाया-
 श्चर्याणि प्रदर्श्याप्य् अखिल-नृप-चमू-सङ्क्षयं चानुचिन्त्य ।
@@ -105,20 +104,20 @@ The inhabitants of the Earth having turned out to be unholy and selfish pleasure
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १० (यान्त्रिक-पाठः)</summary>
 
 अपाय-बहुले संसारे आगत्यावतीर्य निरपायं परम-पदं गत्वा प्रविष्टस्य प्रकारस्यानुभवं लब्धवतो ममान्येषां केषाञ्चिन् निर्वाहकाणाम् अपेक्षायाः प्रयोजिकया न्यूनतया विशिष्टः किम् अहम् इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १० (यान्त्रिक-पाठः)</summary>
 
 भूमेर् उपरि महा-भारतस्य निवृत्तये - 'विश्वम्भरे'ति' '[[क्षमा संहा|क्षमा सहा]]' इति नामवत्या भरण-क्षमया च भूम्या दुर्भरः खलु दुर्वर्गः संघी-बभूव । त्रिपाद्-विभूतौ 'यत्र पूर्वे साध्याः सन्ति देवाः' (पुरुषसूक्ते) इत्य् उक्त-प्रकारेण - गौरववतां सत्त्वे ऽपि भारो नास्ति किल, अङ्कका स्पर्शवताम् असत्त्वात् । स्वभरं तस्य शिरस्य् आरोप्य तिष्ठन्ति किल ते । एकं भारत-महा-युद्धं कृत्वा -- अद्वितीयं महाभारत-नामकं महा-युद्धं कृत्वा । मायाः कृत्वा - दिवसस्य रात्रि-करणम्, 'आयुधं न गृह्णामीत्य् उक्त्वाऽऽयुध-ग्रहणम्, शत्रु-मर्म-प्रदर्शनम् एतत्-प्रभृतीनि कृत्वा । सेनां केवल-स्थलां कर्तुं मन्त्रयित्वा - सेना-स्थल-मात्रावशिष्टा यथा स्यात् तथा मन्त्रयित्वा । 'यस्य मन्त्री च गोप्ता चे' (भार॰ वन॰ ४६.२०) त्य् उच्यते हि । 'आयुध-ग्रहणणं न संमन्यामहे' इत्य् उक्तत्वात्, उपायेनानाशयत् । गत्वा व्योमोपरि स्वधामैव प्रवेष्टुम् [[आदरणवतो|आदरवतो]] ज्योतिषस् तस्य चरणौ - प्रतिकूलानां निरसनानन्तरं हि तद्-आवास-स्थाने भूमौ [[स्थिति|स्थितिं]] विहाय परम-पदे गत्वा प्राविशद् इति किलेति प्रीणीते । मिथ्यासन-कल्पकैः परिभवद्भिर् व्याप्ताम् इमाम् [[भूमि|भूमिं]] विहाय, [[स्नेह्य कनिलये|स्नेहैक-निलये]] परम-पदे प्रवेशो लब्धः किल । 'कृत्वा भारावतरणम्' इत्य् आदि (भारते मोक्ष॰) = पृथिव्याः - भारावतरणं कृत्वा पृथु-लोचनो मोहयित्वा जगत्-सर्वम् । प्रतिकूलान् सर्वान् कण्टक-यष्टिना निपात्य, अनुकूलान् सर्वान् नेत्रेण निपात्य गतः । गतः स्वं - स्थानम् उत्तमम् ३ = व्योमोपरि स्वधामैव प्रवेष्टुम् । उत्तमम् = कंसादि-दुर्योधनादि-प्रयुक्त-भय-शून्ये, स्वस्मिन् स्नेहिनां वास-स्थाने प्रदेशे गत्वा प्रवेशम् अलभत । एकस्मिन् तीर्थ-दिवसे ऽस्तमन-समये दाशरथिर् गोविन्दाचार्यश् च मिथः संगम्य, "अहङ्कार-ममकार-दूषितानां दशानां कोटीनां मध्ये, अति-सुकुमारेण विग्रहेण सह दश दिनानि सञ्चर्य, निरपायं प्राविशद् इत्य् [[प्राविशदित्युतदवलोकयाम|एतद् अवलोकयाम]] किले'ति मिथः प्रणम्यालिङ्गनं कुर्वाणाव् अहम् अपश्यम्" इति यतिर् अवदत् । उपगम्याहं सेवितुं प्राप्तः - कालयवन-जरासन्धादि-वद् विपक्षी-भूय नोपगतः, किंतु [[चितप्रकारेणोपगतः|उचित-प्रकारेणोपगतः]] । मम को [[वाइपरो|वाऽपरो]] नायकः - तस्यावतारम् आरभ्य मध्ये विद्यमानान् अपायान् अतीत्याश्रितान् उज्जीव्य, स्वस्यानुरूपे स्थले प्रवेश-पर्यन्तम् अनुभवं प्राप्तस्य मम को वा नियामकः ? इत्य् आह । 'अभ्यसितुं भाग्यवन्तो ये केचने'ति विस्मृतवान् इव भवति । तान् अपरान् न जानाति किल ॥ १० ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — विघ्नबहुल इस संसार में अवतार लेकर, विघ्न-बाधा रहित परमपद में पुनः वापस पधारने वाले सर्वेश्वर के स्वभाव का अनुसन्धान करने वाले मुझे, अन्य नायक का आश्रय लेने की क्या आवश्यकता है ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -179,5 +178,93 @@ The inhabitants of the Earth having turned out to be unholy and selfish pleasure
 प्र मणि - भूमिय मेलॆ, पॆरुम् पारम्-महाभारवु, नी-नष्टवागुवन्तॆ, ओ‌-अद्वितीयवाद, पारदमा-भारतवाद, पॆरुम् पोर्-महायुद्धवन्नु, पण्णि-माडि, मायळ् आश्चय्य चेष्टितगळन्नु, कॆय्दु-माडि, शेय्य -सेनॆयन्नॆल्ला, पापड- नाशहॊन्दुवन्तॆ, नट्टु एर्पडिसि ध्वंसमाडि, पोय्-तन्न कारवादमेलॆ (ई लोकदिन्द) होगि, विश्व-परमपददल्लि, तन तानमे - तन्न वासस्थानदल्लि पुकमेविय - होगि प्रवेशिसिद, शोदिर्त - ज्योतिरूपनाद कृष्णन, ताळ्- पादगळन्नु, नण्णि - आश्रयिसि, ना-नानु, वर्ण पै र्हॆ-नमस्करिसि सेविसलु भाग्यवुळ्ळव नागिद्देनॆ. ऎनक्कु ननगॆ, पिर् – बेरॆ, नायकर्-नियामकरु, आर्-यारु ? (ननगॆ मेल्पट्टवरु यारु इदारॆ ?)
 
 ता॥ भूमिय भार वॆल्ला होगुवन्तॆ महाभारत युद्धवन्नु माडि, मायाचेष्टितगळन्नॆल्ला नडॆसि, सकलसैन्यवू नष्टवागुवन्तॆ माडि, तन्न कार् पूर्ति यादमेलॆ परमपदक्कॆ होगि, तन्न वासस्थानदल्लि प्रवेशिसिद ज्योतिरूपनाद श्रीकृष्णन पादगळन्नु आश्रयिसिरुव भाग्यवुळ्ळ ननगॆ नियामकरु यारादरू उण्टॆ ? (ननगॆ मेल्पट्टवरु इल्लवॆन्दु भाववु)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the tenth pAsuram, AzhwAr says “I do not have the defect of needing another controller as I got to enjoy emperumAn‘s merciful descending  into this material realm and returning to the danger-free thirunAdu (paramapadham)”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “I got to enjoy krishNa who is of param jyOthi (supremely radiant) nature, and who arranged the mahAbhAratha war to eliminate the burden on earth, and then ascended to his distinguished abode \[of paramapadham\]; is there any other controller for me?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maN – earth’s  
+misai – on top  
+peru – great (unbearable even for the all-bearing mother earth)  
+bAram – burden  
+nInga – to eliminate  
+Or – unique  
+bhAradham – bhAratha  
+A – that  
+peru – great  
+pOr – battle  
+paNNi – causing  
+mAyangaL – amazing activities (such as taking up arms giving up his own vow, transforming day into night etc)  
+seydhu – performing  
+sEnaiyai – all the armies  
+pAzh pada – to destroy  
+nURRittu – finishing by surrounding  
+pOy – ascending on completion of his task  
+viN misai – on the paramAkASam (supreme sky)  
+thana – his distinguished  
+dhAmamE – in the abode  
+puga mEviya – entered  
+sOdhi than – krishNa who is in a radiant form  
+thAL – divine feet  
+naNNi – approach  
+nAn – I  
+vaNanga – serve  
+peRREn – got to;  
+enakku – for me (who got this throne of servitude and became an emperor of servitude)  
+piRar – any other  
+nAyagar – controller  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who is in a radiant form, caused the great bhAratham battle in order to eliminate the great burden on earth; he performed amazing activities to destroy all the armies by surrounding them; and on completion of his task, he ascended to his distinguished abode on the paramAkASam; I got to approach and serve the divine feet of such emperumAn; is there any other controller for me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maN misaip perum bAram nInga* – The evil persons increased so much that even mother earth who is known as viSvambarA (all-bearing), kshamA (forbearance), poRai (mercy) and who can tolerate everything could not tolerate them. In thripAdh vibhUthi (paramapadham, which is 3 times bigger than material realm), though there are heavy persons as said in purusha sUktham 1.18 “… *yathra pUrvE sAdhyAs santhi dhEvA:*” (Those dhEvas in parama padham know that abode as a great one), there is no burden, since they do not have any ahankAram (ego, pride). They have already placed all their burdens on emperumAn.
+- *Or bhAradhamA perum pOr paNNi* – Performing the unique, great battle of mahAbhAratham.
+- *mAyangaL seydhu* – Performing acts such as transforming day into night, taking up arms after vowing not to do so, revealing the secrets of the enemies etc.
+- *sEnaiyaip pAzh pada nURRittup pOy* – Vowed to turn the armies into dust. It is said in mahAbhAratham rAjasUya parvam “*yasya manthrI cha gOpthA cha suhruthchaiva janArdhana:*” (janArdhana who is the lord of all the worlds and is the minister, protector and friend of arjuna). Since they said “we will not let krishNa take up arms”, he defeated them through cunning ways.
+- *pOy viN misaith thana dhAmamE puga mEviya sOdhi than thAL* – AzhwAr is rejoicing thinking “He ascended to paramapadham leaving their \[devotees\] abode \[samsAram\] only after eliminating their enemies!”. Leaving this abode where they place a fake throne \[to kill him\], they hurl insults on him etc and ascending to the abode where everyone cares for him only! mahAbhAratham mauSala parvam “*kruthvA pArAvatharaNam …*” \[The wide eyed krishNa eliminated the burden of the earth\]. *pruthivyA: pArAvatharaNam – kruthvA – pruthu lOchana: – mOhayithvA jagath sarvam –* He flattened the unfavourable ones with his stick and the favourable ones with his divine eyes. *gathas svam sthAnam uththamam* – \[ascended to his supreme abode\] *viN misaith thana dhAmamE puga*. *uththamam* – Instead of having to fear for the dangers caused by kamsa, dhuryOdhana et al, entered the abode where everyone cares for him. On a thIrtham day \[thIrthavAri – the last day of uthsavam\], mudhaliyANdAn and embAr met, said “emperumAn came with his most tender divine \[archA (deity)\] form, went around for 10 days amidst many crores of people who are filled with ahankAram (ego) and mamakAram (possessiveness)”, offered obeisances to each other and embraced each other – nanjIyar mercifully used to say that he personally witnessed it.
+- *naNNi nAn vaNangap peRREn* – Unlike kAlayavana and jarAsandha who approached emperumAn to fight with him, I approached him properly \[with humble attitude\].
+- *enakkAr piRar nAyagarE* – Who \[else other than emperumAn\] is the controller for me who could enjoy starting with his birth, his favours to his devotees by escaping the dangers which were aimed at him, and finally entered his own divine abode? It appears that AzhwAr has forgotten what he said in thiruvAimozhi 3.7.1 “*payilum thiruvudaiyAr yavarElum*” (anyone who has the wealth of worshipping emperumAn); but then, AzhwAr does not treat them as others \[i.e., different from himself\].
+</details>
 </details>
 </details>

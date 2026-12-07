@@ -1,7 +1,6 @@
 +++
 title = "०८ नीयलैये शिऱुपूवाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३१ - ०८</summary>
 
 नीयलैये सिऱुबूवाय्। नॆडुमालार्क् कॆऩ्तूदाय्  
@@ -35,7 +34,7 @@ putting sweet food in your mouth as I used to do:”
 पुट्टहक्किये, नीने अल्लवे सर्वेश्वरन बळिगॆ नन्न दूतनागि, नन्न सङ्कटवन्नु प्रकटपडिसु ऎन्दरॆ, हेळदन्त्लॆये इद्दुबिट्टॆयल्ल\! सॊबगिनिन्द कूडिद रत्नदन्थ रूपवन्नु नानु कळॆदुकॊण्डॆ. इन्नु मेलॆ निन्न कॊक्किनॊळक्कॆ इनिदाद \(सिहियाद\) अन्नवन्नु इरिसुववरन्नु हुडुकिको. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[कि|किं]] त्वं [[सदस्ययि|??]] वद शिशो ! शारिके ! दूर-गाय
 श्रीशे दूती मम [[हजम्|रुजम्]] इति प्रेरिता जोषम् आसीः ।
@@ -45,7 +44,10 @@ putting sweet food in your mouth as I used to do:”
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-दूतीभूय मम त्वमद्य पतंग ! प्राप्तो न तं मूढधी- र्विष्णुं मे प्रभुमिन्दिरेशमनघं नावेदयो मे दशाम् । अत्यन्तार्तिकरीमिमां किल! ततो वर्णोऽद्य देहे मम क्षीणोऽस्त्यन्तिमकाल एवमितरांस्त्वं पोषकान्मार्गय ||
+दूती-भूय मम [[मद्य|त्वम् अद्य]] पतग ! [[प्रा न तं|प्राप्तो न तं]] मूढ-धी-  
+[[0|र्विष्णुं]] मे प्रभुम् इन्दिरेशम् अनघं नावेदयो मे दशाम् ।  
+अत्यन्तार्ति-करीम् इमां किल ! ततो वर्णो ऽद्य देहे मम  
+[[७ विमकाल|क्षीणो ऽस्त्य् अन्तिम-काल]] एवम् [[इतरांस्कृं पोषर्का|इतरांस् त्वं पोषकान्]] मार्गय ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -163,7 +165,7 @@ With tiny bits of delicious food can fill.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.4:8. The Parāṅkuśa Nāyakī shared her emotion with a bush mynah**
 
@@ -263,7 +265,9 @@ By hearing the complaint of the Nāyakī, mynah responds, ‘I accepted that, bu
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-ता॥ ऎलै चिक्क पूवै पक्षिये ! आश्रित विषयदल्लि अत्यन वात्सल्य वुळ्ळ भगवन्ननिगॆ नन्न दूतियागि होगि नन्न ई विरहसापवन्नु तिळियपडिसॆन्दु नानु हेळिदाग्यू नीनु होगदॆ गर्वदिन्द सुम्मनॆ इद्दु बिट्टॆयल्लवे! ईग ननगॆ शरीरदल्लि कृतत्ववुण्टागि वर्ण कान्ति यॆल्लवू होगि इरुवुदरिन्द ननगॆ चरमदरॆयु सविापिसिदॆ ; इन्नु मेलॆ निन्न कॊक्किनॊळगॆ मधुरवाद अन्नवन्नु इडुववरु यारन्नादरू नीने हुडुकिकॊळ्ळबेकु,
+**[[॥|प्र॥]]** श्री पूवाय्-चिक्क पूवै पक्षिये, नॆडुमालार्कु-(आश्रित-विषयदल्लि) अत्यन्त-वात्सल्यवुळ्ळ स्वामिगॆ, ऎन्दाय्-नन्न दूतियागि होगि, ऎनदु-नन्न, नोम्-[[एरहव्याधियन्नु|विरह-व्याधियन्नु]], नुवलॆन्न-हेळॆन्दरॆ, नुवलादे-हेळदे, इरुनु ऒस्टायि' नीनिलैये-(गर्वदिन्द) नीनु इद्दु बिट्टॆयल्लवे; र्ना-नानु, शायलॊडु-कान्तियॊडनॆ कूडिद, मणि-सुन्दरवाद, मामै-(शरीरद) वर्णवन्नु, तळ‌र्न्ने-कळॆदुकॊण्डॆनु; इनि-हीगादमेलॆ, उनदु-निन्न, [[वायलकिल्-कॊक्कि नॊळगॆ|वायलकिल् - कॊक्किनॊळगॆ]] (होगुवन्तॆ), र्इ-मधुरवाद, अडिशिल्-अन्नवन्नु, वैप्पा-इडुववरन्नु, नाडाय-हुडुकिकॊ.
+
+**ता॥** ऎलै चिक्क पूवै पक्षिये ! आश्रित-विषयदल्लि अत्यन्त-वात्सल्यवुळ्ळ [[भगवन्ननिगॆ|भगवन्तनिगॆ]] नन्न दूतियागि होगि नन्न ई [[विरहसापवन्नु|विरह-सन्तापवन्नु]] तिळियपडिसॆन्दु नानु हेळिदाग्यू नीनु होगदॆ गर्वदिन्द सुम्मनॆ इद्दु बिट्टॆयल्लवे ! ईग ननगॆ शरीरदल्लि [[कृतत्ववुण्टागि|कृशत्ववुण्टागि]] वर्ण-कान्तियॆल्लवू होगि इरुवुदरिन्द ननगॆ [[चरमदरॆयु सविापिसिदॆ|चरम-दशॆयु समीपिसिदॆ]]; इन्नु मेलॆ निन्न कॊक्किनॊळगॆ मधुरवाद अन्नवन्नु इडुववरु यारन्नादरू नीने हुडुकिकॊळ्ळबेकु.
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
@@ -271,5 +275,105 @@ By hearing the complaint of the Nāyakī, mynah responds, ‘I accepted that, bu
 \(i\) ‘Pūvai’ is a nice-looking, tiny bird.
 
 \(ii\) Here is a thrilling anecdote. With declining health, Peria Tirumalai Nampi, one of the five Preceptors of Śrī Rāmānuja, became too feeble to offer the diurnal worship to the household Deity-Lord Kṛṣṇa, given the pet name of ‘*The little one dancing for butter*’. And so, one day, drawing aside the drapery that hung before the Deity, he prostrated and recited the last two lines of this particular song (as in the original text), the gist of which has been given above, in the last three lines.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नीयलैये चिऱुपूवाय्! नॆटुमालार्क्कु ऎऩ्तूताय्  
+नोयॆऩतु नुवलॆऩ्ऩ, नुवलाते इरुन्तॊऴिन्ताय्  
+चायलॊटु मणिमामै तळर्न्तेऩ् नाऩ् इऩि उऩतु  
+वायलकिल् इऩ्ऩटिचिल् वैप्पारै नाटाये.  
+
+nI alaiyE SiRu pUvAi! neDu mAlArkku en tUdAi nOi enadu nuval enna nuvalAdE irundu ozhindAi SAyaloDu maNi mAmai taLarndEn nAn ini unadu vAi alagil in aDiSil vaippArai nADAyE.
+
+SiRu pUvAi! nI alaiyE neDu mAlArkku en tUdAi enadu nOi nuval enna, nuvalAdE irundu ozhindAi. nAn maNi mAmai SayaloDu taLarndEn. ini unadu vAi alagil in adiSil vaippArai nADAyE - Oh little SarikA bird! Even after I asked you to go to [[P121]] my Supreme Lord who is endowed with extreme attachment to His devotees and convey to Him my disease of extreme love to Him, you have not gone and communicated my message, but have just stayed behind. As a result, I who fed you and brought you up continue to lose all my feminine beauty. Now it is time for you to look for someone other than me who will open your mouth and feed you the sweet rice inside your mouth with fondness.
+
+svAmi DeSikan describes the key guNa of BhagavAn sung in this pASuram as "sa'nga dairghyAt" - He who has extreme attachment to all the beings. (The word 'dairghyam' can be understood based on the word dIrgham - long, extended; 'sa'ngam' means attachment, love, affection). NammAzhvAr refers to BhagavAn as 'neDu mAlAr' in this pASuram - "neDumAlArkku en tUdAi-", and these words literally map to svAmi DeSikan's words - sa'nga dairghyam (neDu - long, extended, and mAl - love, affection, attachment). SrI Ve'nkaTeSAcArya gives the meaning 'ASritar iDattil migavum vyAmohattai uDaittAgaiyAlum' - He who has extreme attachment and love towards those who have surrendered to Him. SrI PBA gives the meaning - bhaktargaL pakkalil paittiyam piDittavar - When it comes to His devotees, BhagavAn is madly in love with them beyond all reason. It is this extreme attachment to His devotees that leads Him to forgive their sins - aparAdha sahatvam or kshamA. It may be noted that the word 'neDu mAlAr' has other interpretations as well; for instance, mAl also means the Supreme Being - mAl = perumai uDaiyavan, mEnmai uDaiyavan; neDu = vegu dUrattil irukkum - One who is far away; and neDu mAl could mean 'The Supreme Being who is far away from reach (for the nondevotee - yArum Or nilaimaiyanan ena aRivariya emperumAn - 1.3.4); one meaning given for the word 'neDu mAlArkku' is 'dur-labhatayA dUrabhUtanAna sarveSvaranukku - kiDaikka ariyavanAi irukkiRa emperumAnArkku - The Supreme Lord who is beyond easy access; or neDu - nINDa aiSvaryam uDaiyavanum, mAl = vyAmohattaiyum uDaiyavan - One [[P122]] who has supreme wealth and who has extreme attachment to the devotees. However, svAmi DeSikan has chosen the meaning 'sa'nga dairghyAt' - One who is extremely attached to His devotees, to capture the guNam of kshamA that is the most desirable guNam from the perspective of the devotee who has committed enormous sins, and who surrenders to Him and seeks His protection. Note that the guNam brought out in the previous pASuram was 'tiru mAlAr', and the guNam brought out in the current pASuram is 'neDu mAlAr'.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram – looking at a pUvai (myna) bird, parAngusa nAyagi tells about her great fatigue (exhaustion) that was caused due to separation from emperumAn.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, parAngusa nAyagi tells her young pet myna which was raised by her, “Go and tell the one who has endless vAthsalyam (motherly forbearance) about my disease (in separation)”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+In the Eighth pAsuram, parAngusa nAyagi tells about her disease to her pet myna which is exhausted seeing her state of fatigue.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – Previously when parAngusa nAyagi was discussing and sharing her emotion, the pUvai (myna) also sustained itself – but when she was exhausted, it also became exhausted. Looking at that myna, parAngusa nAyagi says “‘Previously I told you to inform my state to him’ – you ignored my requests out of pride, now I am going to die soon. So, you find some one who can take care of you”. pUvai – nAgaNavAippuL – a type of bird \[resembling our myna\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+siRu pUvAy – Oh bird that is small due to your tender age!  
+nedumAlArkku – One who is greatly mad (Out of unbounded vAthsalyam towards his devotees)  
+en thUdhAy – going as my messenger  
+enadhu – my  
+nOy –  disease of separation  
+nuval enna – having requested you to tell  
+nuvalAdhE – not telling him  
+irundhu ozhindhAy – ignored me out out of pride (of not desiring to go on my behalf)  
+nIyalaiyE – isn’t that you?  
+nAn – I  
+sAyalodu – radiance  
+maNi – worthy of praise  
+mAmai – color  
+thaLarndhEn – lost  
+ini – after being engrossed in him like this  
+unathu – your  
+vAy alagil – inside your beak  
+in – sweet  
+adisil – rice/food  
+vaippArai – one who would feed  
+nAdAy – search for them outside
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh myna that is small due to your tender age! Having requested you to go as my messenger and tell emperumAn who is greatly mad (Out of unbounded vAthsalyam towards his devotees) about my disease in separation, you ignored my request out of pride despite your being raised by me. I have lost my radiant lustre and colour from my body. After this, you have to search for someone who can comfortably feed you sweet food that fits your beak/mouth.
+
+From this, it can be understood that not performing small kainkaryams to gataka (AchArya) is a loss to oneself (sishya). Also, “*siRu pUvAy*” (small myna) – gatakas (AchAryas) even while young, are to be respected/cherished, is understood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+Similar to nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIyalaiyE* – Isn’t this you? I requested you to inform my state to him – but you have ignored my request. So, we have come to this situation because of your inaction. If you informed him and he did not turn up, it is his fault – but now we cannot say that it is his fault since you have not gone and informed him. parAngusa nAyagi establishes that bhagavallAbam (achieving emperumAn) is by the efforts of gataka (AchArya). Even though one has eternal relationship with bhagavAn, AchArya is cherished due to the favour (of reminding about that eternal relationship) done by him. As explained in “*AdhadhItha yathO gyAnam tham pUrvam abivAdhayEth*” – one shall first offer obeisances to AchArya from whom one grasps different types of knowledge.
+- *sIRu pUvAy* – youthful myna – your immaturity caused this difficulty for us.
+- *nedumAlArkku* – you don’t need to create vyAmOha (bewilderment) in him (he is already greatly mad about his devotees). In thamizh, *mAl* means mad.
+- *en thUdhAy* – if both were equally longing for each other, there is no need for the messenger.
+- *nOy enadhu –* my disease. It is like the disease of bharathAzhwAn – this is explained as something which lasts for long time unlike chAthurthikam (a type of fever which is considered fatal) – this is not a real disease but it is the disease of separation. nampiLLai beautifully quotes srI rAmAyaNam ayOdhyA kANdam 100.1 “*jatilam chiravasanam prAnjalim pathitham bhuvi\| dhadharSa rAmO dhurdharSam yugAnthE bhAskaram yathA \|\|*” (Having matted hair, wearing tree-bark-robes, having joined palms, lying flat on the earth. srI rAma  is unable to bear that vision that is like the radiant sun during dissolution). This slOkam explains the state of parAngusa nAyagi and nampiLLai explains the slOkam word-by-word:
+  - *jatilam* – When dhaSaratha sees beautiful garlands, he immediately says “this will be nice for bharatha’s hair” – such hair is matted now
+  - *chiravasanam* – When dhaSaratha sees beautiful clothes, he says “this is for our son” – such bharatha is wearing tree-bark-robes.
+  - *prAnjalim* – one who always performs charity to those who join their palms towards him – he now has joined palms.
+  - *pathitham bhuvi* – the bharatha who is said as “*ankE bharatham Aropya*” (srI rAma placing bharatha on his lap), one who sleeps on lap since he is so tender that even sleeping on bed could be irritating – he is now lying on the ground.
+  - *dhadharSa rAmO dhurdharSam* – srI rAma never takes his eyes off his younger brother bharatha – now srI rAma is incapable of seeing him due to his state
+  - *yugAnthE bhAskaram yathA* – Not only that, it seemed like ultimate dissolution was dawning on him.
+- *sAyalodu maNimAmai thaLarndhEn nAn* – What is the result of your not informing my state to him? I lost both my lustre and colour. The myna said “I will inform him at once”; but what is the use of building a dam after the floods had drained? Similarly, what is the use of informing now after my losing everything?
+- *ini unadhu vAyalagil innadisil vaippArai nAdAyE* – Even if he comes now, the lost lustre and colour will not be back. You go and seek out your caretaker now. periya thirumalai nambi had a small archchA vigraham (idol) of krishNa named “veNNeykkAdum piLLai” (one who dances for butter) in his thiruvArAdhanam. In his last moments, he asked to remove the screen in front of the thiruvArAdhana perumAL and said to the emperumAn “*sAyalodu maNimAmai thaLarndhEn nAn, ini unadhu vAyalagil innadisil vaippArai nAdAyE”* (My time is up here, you have to find someone who will worship you in this world).
+</details>
 </details>
 </details>

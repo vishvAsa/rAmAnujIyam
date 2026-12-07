@@ -1,7 +1,6 @@
 +++
 title = "०८ इन्रिप्पोग इरुविनैयुम्कॆडुत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०२ - ०८</summary>
 
 इन्रिप्पोग इरुविनैयुम्कॆडुत्तु  
@@ -14,7 +13,7 @@ title = "०८ इन्रिप्पोग इरुविनैयुम्
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 अत्यन्ताभावायोभे कर्मणी विनाश्य, एकतया शरीरे प्रवेशाभावायोज्जीवयिता। यत्र तिष्ठति वेङ्कटो महापृथिव्याम् अस्ति, गत्वा देवाः हस्ताभ्यां प्रणमन्ति ॥ ८ ॥
 </details>
@@ -34,7 +33,7 @@ where the gods of the sky come to worship the lord.
 “तन्नन्नु आश्रयिसिदवर पुण्य, पाप ऎम्ब ऎरडू विधवाद कर्मगळू शेषविल्लदन्तॆ मत्तॆ जन्मवॆत्तदन्तॆ, बेकाद शरीरदल्लियू सेरदन्तॆ, शरीरबेरॆ, आत्मबेरॆऎन्दु भेदमाडि तोरिस लागदन्तॆ, ऎळ्ळिनल्लिऎण्णॆयू इरुवन्तॆ, अवनॊडनॆ ऒन्दागिद्दु उज्जीविसबेकॆन्दु स्वामियु आसॆ पडुत्तानॆ. आ स्वामियु नॆलॆयागिनिन्तु ऎल्लरन्नू रक्षिसुत्तिरुव स्थलवे वेङ्कटाद्रि, तिरुवेङ्गडं ऎन्दु करॆयल्पडुव तिरुमलॆयु, अदु ई भूमियल्लिरुव अत्यन्त महिमॆयुळ्ळ दिव्यक्षेत्रम अल्लि होगि स्वामियन्नु आश्रयिसि, कैङ्कर्यवन्नु माडुववरे नित्यसूरिगळु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कर्तुं विना द्वि-विध-कर्म विनाश्य सत्ताम्
 उज्जीवनं प्रददतस् त्व् अपुनर्भवाय ।
@@ -81,20 +80,20 @@ That unto the holy Mount repair and worship the Lord Supreme
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८ (यान्त्रिक-पाठः)</summary>
 
 एतच्छरीर-सम्बन्धे निवृत्ते गत्वा यत्रानुभवः क्रियते तत् परमपदम् अपेक्षितं किम्? अनेन शरीरेणानुभवो यत्र स्यात् स श्री-पर्वतो भूमौ किल, तथाप्य् अस्माकं श्री-पर्वतस्य परम-पदस्य च तारतम्यं नास्तीत्य् आह।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ८ (यान्त्रिक-पाठः)</summary>
 
 अत्यन्ताभावायोभे कर्मणी विनाश्य — पुण्य-पाप-रूपे उभे कर्मणी, सवासनं यथा निवर्तेतां तथा कृत्वा। स्वयम् एव निवर्तयितुं विचारयेच् चेत् तदा किल केषुचित् सत्सु कानि — चिन् निवर्तेरन्। एकतया शरीरे प्रवेशाभावाय — पुनश् च रुचि-वासनयोः सत्त्वे, अचित्-तत्त्वेन सह मिलित्वा, शरीरे प्रवेशं कृत्वा, तत्-प्रयुक्त-क्लेशम् अवश्यम् अनुभवेत् किल; तदभावाय। उज्जीवयितेत्यादि — "आत्मनो रक्षिष्यन्" (रा॰ यु॰ ६०.३) इत्य् उक्त-प्रकारेण, सर्व-रक्षणार्थम् अवसर-प्रतीक्षः सन् यत्र तिष्ठति स श्री-पर्वतः। महापृथिव्याम् अस्ति — श्री-पर्वतवत्त्वाच् छ्लाघ्या या भूमिस् तत्रास्ति श्री-पर्वतः। तेन किं लब्धम्? गत्वेत्यादि — तावत्-पर्यन्तं [[पादर्गांत|पादगतिं]] लब्ध्वा गन्तुं समर्थाः भाग्याधिकाः किल; "न ते मनुष्या देवास् ते" (रा॰ सु॰ ३३.१७) इतिवत्, तस्य शीलादि-गुणम् अनुसन्धाय वदति। प्रेमान्धानां तत्-स्थलस्यैतत्-स्थलस्य च तारतम्यं नास्ति किलालभ्यतायाम् ॥ ८ ॥
 
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — इस शरीर सम्बन्ध के छूटने पर जाकर अनुभव करने योग्य परमपद की क्यों अपेक्षा की जाय ? इसी शरीर से अनुभव योग्य श्रीवेङ्कटाचल इस भूतल पर ही विराजमान है; फिर भी हमारी दृष्टि में, दोनों में कोई न्यूनाधिक्य भाव नहीं है; यह भाव, इस गाथा से व्यक्त किया [[जा रहा हैं|जा रहा है]] ।
 
@@ -159,5 +158,77 @@ That unto the holy Mount repair and worship the Lord Supreme
 \(i\) In the preceding song, the Āḻvār longed for the vision of the Lord in Heaven but that would not be possible in this material body. The Lord, however, pointed out to the Āḻvār the possibility of his enjoying, right in this body, the Lord at Tiruvēṅkaṭam, in this very land. But the Āḻvār avers that it is only the stout-hearted Devas, who can remain stable and enjoy the Lord at Tiruvēṅkaṭam and that it would be next to impossible for men of his melting tenderness of heart, breaking down in ecstasy, eyes swimming with tears of delight and faltering legs, to steady themselves and worship Lord Veṅkaṭēśa. And so, according to the Āḻvār, Tiruvēṅkaṭam, though situated on Earth, affords little scope for worship, by one of his stance.
 
 \(ii\) It is the Lord’s spontaneous grace that extricates the subjects from the clutches of the fruits of their good and bad actions which consign them to Svarga and hell, respectively. The one is as much an impediment as the other, to the final emancipation of the individual. The upaniṣads declare that the fruits, either way, have to be enjoyed by the individual soul, unless the Lord, in His redemptive grace, cuts them out and puts the subject in Heaven, with a clean slate, unencumbered in any way, by one thing or the other, ‘merit’ as well as ‘demerit’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the eighth pAsuram, AzhwAr meditates upon emperumAn‘s act of presenting himself in thirumalA which is at close proximity, so that one who desires to see him need not go all the way up to thirunAdu (paramapadham), praises those who have the ability to walk up to thirumalA and reveals his lack of ability to do so.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iru vinaiyum – karma in the form puNya (virtues) and pApa (vices)  
+inRi – losing its existence  
+pOga – to eliminate  
+keduththu – destroy  
+onRi – attached with achith, to be not seen separately  
+Akkai pugAmai – to not enter bodies of dhEva (celestial) etc \[manushya (human), thiryak (animal), sthAvara (plant)\]  
+uyyak koLvAn – one who enslaves and uplifts  
+ninRa – standing to act  
+vEngadam – thirumalA  
+nIL nilaththu – in this praiseworthy earth  
+uLLadhu – is present  
+senRu – reaching  
+kai thozhuvArgaL – those who worship  
+dhEvargaL – (they are not humans;) aren’t they dhEvas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn will destroy and eliminate karma in the form of puNya (virtues) and pApa (vices) to lose its existence, and will make the AthmAs not enter bodies of dhEva (celestial) etc which are attached with achith, to be not seen separately; such emperumAn who enslaves and uplifts everyone, is standing to act \[as necessary\] in thirumalA, in this praiseworthy earth; aren’t those who reach and worship him there, dhEvas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inRip pOga iru vinaiyum keduththu* – To fully destroy and eliminate karma which is in the form of puNya and pApa, along with the trace. Only when one tries with his own efforts to eliminate karma will there be residue.
+- *onRi …* – Even after that, if the ruchi (taste) and vAsanA (impressions) remain, AthmA will go and mix with achith (matter), enter a body and will have to undergo the troubles which arise from that; not having to go through that.
+- *uyyak koLvAn* … – As said in thiruviruththam 1 “*uyir aLippAn*” (give life), thirumalA where he is standing with the vow to protect everyone.
+- *nIL nilaththuLLadhu* – Since the earth has thirumalA on it, it is praiseworthy; being on such earth.
+
+When asked “what is the benefit?” AzhwAr says,
+
+- *senRu …* – Those who can walk up to thirumalA are greatly fortunate; as said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathE manushyA dhEvAsthE …*” (Those who will see SrI rAma’s beautiful form after fifteen years, are not manushyas, but dhEvas), AzhwAr is meditating upon emperumAn‘s Seela guNam (quality of simplicity) and saying. For those who are blinded by love, being unable to reach is the same irrespective of the destination being paramapadham or thirumalA.
+</details>
 </details>
 </details>

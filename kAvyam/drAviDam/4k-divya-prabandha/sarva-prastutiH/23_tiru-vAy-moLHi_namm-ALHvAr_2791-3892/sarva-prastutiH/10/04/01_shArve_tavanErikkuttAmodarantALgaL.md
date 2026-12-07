@@ -1,7 +1,6 @@
 +++
 title = "०१ शार्वे तवनॆरिक्कुत्तामोदरन्ताळ्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१६ - ०१</summary>
 
 शार्वे तवनॆरिक्कुत्तामोदरन्ताळ्गळ्  
@@ -36,7 +35,7 @@ repeat his names and praise him.
 हॊन्दबेकादम).
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कालाम्बुदोपम-तनोः कमलाभ-दृष्टेस्
 तोयाभ्र-वाय्व्-अनल-भू-तनु-चक्र-पाणेः ।
@@ -179,5 +178,67 @@ The pre-eminent ones in Heaven for ever chant.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār affirms that the lovely feet of Tāmōtaraṉ (Dāmodara, that is, Lord Kṛṣṇa, Who displays His simplicity galore, exhibiting, on His tummy, the scar caused by the rope tied round it by Mother Yaśodhā) render the pursuit of the path of loving surrender, quite facile—see also I-3-5, where the Āḻvār exhorted the worldlings to stick to the path of loving surrender, imbibing the quintessence of the Lord’s own teachings, in His “Song Celestial”, When we talk of the Lord having been tied by a rope round the tummy, during His Avatāra as Kṛṣṇa, the cow-herd boy, our bondage of Saṃsāra goes off. There is a happy blending of supremacy and simplicity in the Lord and He is, therefore, easily worshippable. The Āḻvār sets out, in this song, the Lord’s great qualities of head and heart as well as His exquisite charm. The Lord pervades all things and beings and not merely the five elements of fire, air, water, space and earth, as such.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “The divine feet of emperumAn who owns ubhaya vibhUthi (spiritual and material realm), who is easily approachable for his devotees,  can be attained through bhakthi yOgam”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having a dark form like a black cloud, who is having lotus like divine eyes, is the antharAthmA of the whole universe which is highlighted by the five elements, having the whole universe as attribute; he is having divine chakra which is the tool for protection; he has greatness to be praised by the residents of paramapadham who recite his divine names in no particular order, due to overwhelming joy, which highlight such beauty, aptness and protection; the attainable goal for bhakthi mArgam which is popularly highlighted in thiruvAimozhi 1.3.5 as “*vaNakkudaith thavaneRi”*, is reaching the divine feet of the one who is known as dhAmodharan for being obedient towards the devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+\[This is based on the first explanation highlighted in the pravESam of this decad, where this decad is seen in the context of (sAdhya) bhakthi yOgam\]
+
+- *sArvE thava neRikkuth thAmOdharan thALgaL* – “*thavaneRikku – sArvE*” – AzhwAr is saying that the divine feet of emperumAn, who is hailed in thiruvAimozhi 1.3.1 as “*paththudai adiyavarkku eLiyavan*” (he is easily approachable for devotees who have bhakthi) and in thiruvAimozhi 1.3.2 as “*eLivarum iyalvinan*” (having natural simplicity), are the goal. sArvu – prApyam (goal).
+- *thava neRikku* – There, AzhwAr said in thiruvAimozhi 1.3.5 “*vaNakkudaith thavaneRi”* (bhakthi mArgam which includes worshipping etc) for bhakthi mArgam; he is reiterating it; would “*thavaneRi*” indicate bhakthi? bhakthi would have “*nama:*” (worshipping) as a limb as said in SrI bhagavath gIthA 9.14 “*namasyanthaScha mAm*” (bowing down to me); when the devotee performs obeisances to emperumAn, emperumAn would think “he has put in great efforts” and would consider it as physical hardship – it is based on emperumAn’s opinion that bhakthi is explained as *thava neRi*. Alternatively – as said in muNdaka upanishath “*yasya gyAnamayam thapa:*” (this thapas which is in the form of abundant knowledge), since bhakthi is explained as the matured form of gyAna, bhakthi can be said as thapas.
+- *dhAmOdharan thALgaL* – AzhwAr is reiterating what was said in thiruvAimozhi 1.3.1 “*uralinOdu iNaindhirundhu Engiya eLivu*” (the simplicity of staying together with the mortar tirelessly and crying out in fear). Having the divine name which reflects his being bound by mother yaSOdhA et al and acquiring the scar; only those who hold on to his divine feet will like him, after he was being bound by mother yaSOdhA et al.
+
+When asked “Who is being very easily approachable?” AzhwAr says “The one who is having distinguished form and who is the owner of ubhaya vibhUthi!”
+
+- *kAr mEga vaNNan* – One who has a rejuvenating form which resembles a black cloud which is filled with water. The devotee need not put in any effort for bhakthi. emperumAn is having such an apt form, where he causes the ruchi (taste) in the devotee and subsequently when the bhakthi matures, he remains the goal. His form is said as in thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya viLaiviththa kAr amar mEni*” (Our obedient krishNa, who is having cloud like divine form, caused ocean like devotion). Like a rainy season cloud, or a black cloud. AzhwAr is reiterating what is said in thiruvAimozhi 1.3.10 “*puyaRkaru niRaththanan*” (having blackish hue like that of a black cloud).
+- *kamala nayanaththan* – His divine eyes will reveal his internal qualities. All his mercy is seen through his eyes. One who has divine eyes which highlight his vAthsalyam (motherly love).
+
+Not only is his beauty attractive, even his supremacy makes one desire for him.
+
+- *nIr vAnam …* – AzhwAr is speaking about emperumAn’s svarUpa vailakshaNyam (distinguished nature) on top of his vigraha vailakshaNyam (distinguished physical beauty). AzhwAr is concluding what is said in thiruvAimozhi 1.3.3 “*yAvaiyum yAvarum thAnAm amaivudai nAraNan*” (SrIman nArAyaNan who sustains all chEthanas (sentient beings) and achEthanas (insentient objects)). By explaining the five great elements starting with earth, AzhwAr is also considering the effects of such elements such as dhEva (celestials) et al; with this, AzhwAr is speaking about leelA vibhUthi (material realm).
+- *nEmiyAn* – AzhwAr is speaking about emperumAn’s presence in nithya vibhUthi (spiritual realm) where he remains with divine chakra in his hand.
+- *pEr vAnavargaL* – \[*pEr vAnavargaL* – great residents of paramapadham\] AzhwAr is speaking about the great personalities in paramapadham instead of those dhEvas who are created here in samsAra; one who has the greatness of being praised by such nithyasUris. Alternatively, it can also be read as “*vAnavargaL – pEr – pidhaRRum perumaiyan*” (one whose name is praised by the residents of paramapadham). Those who have taste here, will also praise him; those who are already present in paramapadham, enjoying him fully, will also praise him. One who is having black cloud like form, who has lotus eyes, who is the one with chakra and is having water, ether, earth, fire and air as his prakAra, who is praised by the great residents of paramapadham; the divine feet of such dhAmOdhara are the goal of bhakthi mArgam; this is certain.
+</details>
 </details>
 </details>

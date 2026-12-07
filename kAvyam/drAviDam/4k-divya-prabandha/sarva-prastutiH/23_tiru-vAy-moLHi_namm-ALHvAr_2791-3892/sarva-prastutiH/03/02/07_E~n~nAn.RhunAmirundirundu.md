@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎञ्ञान्ऱुनामिरुन्दिरुन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३० - ०७</summary>
 
 ऎञ्ञाऩ्ऱु नामिरुन् दिरुन्दिरङ्गि नॆञ्जे।  
@@ -33,7 +32,7 @@ the bright light that spreads everywhere and always?
 मनस्से, ऎष्टु काल नावु हीगॆये इद्दुकॊण्डु व्यथॆपडुत्त, निजवाद ज्ञानविल्लद, पापस्वभावद जन्मगळल्लि मुळुगि, ऎल्ल कालदल्लू ऎल्लॆडॆयल्लू परिपूर्णवागि तुम्बिकॊण्डु इरुव सत्यज्ञानज्योतियाद आकर्षकनाद भगवन्तनन्नु सेरुवुदु? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भो ! भो ! मानस ! मे यथार्थ-धिषणा-हीनस्य कर्मोदिते
 [[जन्मन्यव|जन्मन्य् एव]] निरन्तरं च सततं मग्नस्य संसीदतः ।
@@ -43,9 +42,10 @@ the bright light that spreads everywhere and always?
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
-सहस्रगाथारलावली 1  
-मे |  
-हे ! चित्त ! त्वदधीन एव सततं मोहाब्धिमग्नोऽस्म्यहं दुःखी पापरतो भवाम्बुधिगतः किं मन्दभाग्यस्य किंञ्चित्साधनमस्ति तस्य परमज्योतिर्मयस्याश्रये श्रीकृष्णस्य समस्तवस्तुनिवहव्याप्तिप्रतिष्ठाभृतः ॥
+हे [[चित्र|चित्त]] ! त्वद्-अधीन एव सततं [[मोहाग्निमगॆ ७हं|मोहाब्धि-मग्नो ऽस्म्य् अहं]]  
+दुःखी पाप-रतो [[भवामृाधिगतः|भवाम्बुधि-गतः]] ! किं मन्द-भाग्यस्य मे ।  
+किञ्चित् साधनम् अस्ति तस्य परम-ज्योतिर्-मयस्याश्रये  
+श्री-कृष्णस्य समस्तवस्तु-[[निवकव्याप्ति प्रतिष्ठानृतः!|निवह-व्याप्ति-प्रतिष्ठाभृतः]] ॥
 </details>
 
 <details><summary>Satyamurthi Ayyangar (en)</summary>
@@ -194,13 +194,91 @@ The lustrous Lord omniscient, who for ever pervades all over?
 
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
-प्र नॆ-मनस्से !, ऎनु-यावागलू, इर स्थिरुन्नु- (ई संसारबन्धदल्लि) इद्दु इद्दु, इर-दुःखपट्टु, मॆनम्- तत्त्वज्ञानवु, इनि- इल्लदॆ, निनै इयल् - पापदिन्द प्रवृत्तवाद, पिऒप्पु- जन्मगळल्लि, अन्सि - मुळुगि, नाम् - (इदे यात्रॆयागि युळ्ळ) नावु, ऎनुम्-सर्वकालदल्लि, ऎष्टु म्-ऎल्ला वस्तु गळल्ल, ऒटवु अ-विच्छेदविल्लदन्तॆ, निम्मन्नु परिपूर्णवागि व्यापिसि निन-निन्तिरुव, मॆट् नम् सत्यज्ञानस्वरूपियाद, शोदि ज्योतिर्मयनाद, कण्ण-श्रीकृष्णनन्नु, मेवुदु - यावाग सेरुवॆवु ?250
+**[[प्र|प्र॥]]** नॆ - मनस्से!, ऎनु - यावागलू, इर स्थिरुन्नु - (ई संसार-बन्धदल्लि) इद्दु इद्दु, इर - दुःखपट्टु, मॆनम् - तत्त्व-ज्ञानवु, इनि - इल्लदॆ, निनै इयल् - पापदिन्द प्रवृत्तवाद, पिऒप्पु - जन्मगळल्लि, अन्सि - मुळुगि, नाम् - (इदे [[यात्रॆयागि युळ्ळ|यात्रॆयागियुळ्ळ]]) नावु, ऎनुम् - सर्व-कालदल्लि, ऎष्टु म् - ऎल्ला वस्तुगळल्ल, ऒटवु अ - विच्छेदविल्लदन्तॆ, निम्मन्नु - परिपूर्णवागि व्यापिसि, निन - निन्तिरुव, मॆट् नम् - सत्य-ज्ञान-स्वरूपियाद, शोदि - ज्योतिर्मयनाद, कण्ण - श्री-कृष्णनन्नु, मेवुदु - यावाग सेरुवॆवु ?
 
-ता॥ (मन्नभाग्यनाद ननगॆ प्राप्तिसाधनवु इल्लवॆन्दु कॊरतॆ पडुत्तारॆ. ऎलै मनस्सॆ !! यावागलू नानु संसारपाठदल्लिये सिक्कि तत्त्वज्ञानविल्लदॆ पापप्रवृत्तवाद अनेक जन्मगळल्लि मग्ननागिरु वुदरिन्द सर्वव्यापियागि सत्यज्ञानस्वरूपियाद दिव्यतेजोमय नाद श्रीकृष्णनन्नु यावाग सेरुवॆनु ? (अवनन्नु हॊन्दलु ननगॆ साधनवे इल्लवॆन्दु विषण्णरागिद्दारॆ )
+[[P250]]
+
+**ता॥** ([[मन्नभाग्यनाद|मन्द-भाग्यनाद]] ननगॆ प्राप्ति-साधनवु इल्लवॆन्दु कॊरतॆ पडुत्तारॆ.) ऎलै मनस्सॆ!! यावागलू नानु [[संसारपाठदल्लिये|संसार-पाशदल्लिये]] सिक्कि तत्त्व-ज्ञानविल्लदॆ पाप-प्रवृत्तवाद अनेक जन्मगळल्लि मग्ननागिरुवुदरिन्द सर्व-व्यापियागि सत्य-ज्ञान-स्वरूपियाद दिव्य-तेजोमयनाद श्री-कृष्णनन्नु यावाग सेरुवॆनु ? (अवनन्नु हॊन्दलु ननगॆ साधनवे इल्लवॆन्दु [[विषण्णरागिद्दारॆ|विषण्णरागिद्दारॆ]].)
 </details>
 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Mention of the Lord’s resplendent feet, in the preceding song, set the Āḻvār’s mind throbbing for them and now the Āḻvār hastens to disabuse his mind, sunk deep in age-long ignorance and accumulated sins, of its ill-conceived ambition.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In seventh pAsuram – AzhwAr pacifies his heart which is longing, with grief, thinking about the enjoyable nature of emperumAn‘s divine feet saying “if we, who are unqualified, desire for him, is there any benefit in that?”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+Subsequently, AzhwAr says “Though the all pervading emperumAn is easily approachable, if we have no means to attain the goal, can we attain him?”.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nampiLLai‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. On thinking about the enjoyable nature of the divine feet on reciting “*nin naRpoRchOdhiththAL*” (your beautiful enjoyable radiant divine feet), AzhwAr‘s divine heart starts longing for it with great grief; seeing that, AzhwAr says “Without knowing your nature, if you desire for something good, would you achieve it?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjE! – Oh heart!  
+engyAnRum – always  
+irundhu irundhu – being  
+irangi – grieving (due to desire for the goal)  
+mey gyAnam – true knowledge (which is the tool for attaining such goal)  
+inRi – not having  
+vinai – due to the sins (that are the hurdles for attaining such goal)  
+iyal – leading to  
+piRappu – births  
+azhundhi – trapped  
+nAm – we (who have this as the routine)  
+engyAnRum – all times  
+engum – in all entities  
+ozhivaRa – without leaving anything  
+niRaindhu – fully pervading  
+ninRa – stayed  
+mey gyAnam – eternal knowledge  
+sOdhi – having radiance of  
+kaNNanai – krishNa (who appeared to be easily approachable by his devotees)  
+mEvudhumE – when will we reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! We are having the routine of always grieving (due to desire for the goal), without having the true knowledge (which is the tool for attaining such goal) and due to the sins (that are the hurdles for attaining such goal) that lead to births; when will (such) we  reach krishNa (who appeared to be easily approachable by his devotees) who is fully pervading at all times in all entities without leaving anything and is having the radiance of eternal knowledge?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engyAnRum …* – What is the use even if cry greatly life after life?
+- *nenjE!* – AzhwAr says to his heart “Don’t you know you? Previously, were you not always the cause for bondage?” and the heart replies “But, why should we not attain the goal? Is a slightly favourable attitude \[towards emperumAn\] sufficient to attain the goal?”.
+- *mey gyAnam inRi vinaiy iyal piRappu azhundhi* – Isn’t this our previous state? We don’t have true knowledge. As said in SrIvishNu purANam 6.5.87 “*thadhgyAnam agyAnamathO ‘nyadhuktham*” (that knowledge which leads to brahmam is true knowledge, all other knowledge are as good as ignorance), “*vidhyAnyA SilpanaipuNam*” (Other knowledge are like mundane skills which are useless for self/god realization) – we had some knowledge but we do not have true knowledge. Did we just lack true knowledge? Our state is such that we are assuming births that will lead to sins and again be trapped in bondage.
+- *engyAnRum engum ozhivaRa niRaindhu ninRa* – pervading at all times in all entities without missing even a single entity.
+- *mey gyAnach chOdhik kaNNanai* – Are we trying to reach some one who does not know our situation? Though AthmA is eternal, its knowledge is subject to expansion and contraction. Unlike that, krishNa is the one who has radiant true knowledge \[at all times\]; as said by SakunthalA towards dhushyantha in mahAbhAratham sambhava parvam 38.29 “*EkO’hamasmIthi cha manyasE thvam…* ” (You think I am alone here, forgetting that bhagavAn is present everywhere and you are committing sins in his presence).
+- *nenjE! mey gyAnach chOdhik kaNNanai mEvudhumE –* Two explanations for kaNNan (sulabhan (easily approachable), nirvAhakan (controller)) Should we try to reach him thinking that he is easily approachable? Can we reach krishNa who is the controller?
+</details>
 </details>
 </details>

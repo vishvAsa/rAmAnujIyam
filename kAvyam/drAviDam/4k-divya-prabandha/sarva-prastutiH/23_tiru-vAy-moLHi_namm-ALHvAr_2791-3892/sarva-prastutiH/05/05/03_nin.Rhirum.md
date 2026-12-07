@@ -1,7 +1,6 @@
 +++
 title = "०३ निन्ऱिरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७९ - ०३</summary>
 
 निऩ्ऱिडुम् तिसैक्कुम् नैयुमॆऩ्ऱु  
@@ -18,7 +17,7 @@ title = "०३ निन्ऱिरुम्"
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 तिष्ठति मुह्यति शिथिलीभवतीति मातरश् च कुप्यथ, गोत्र-गृह-श्रीकुरङ्ग-नगरपूर्णस्य मया दर्शनानन्तरम् । विजयि-धनुर्-गदासिश् चक्रं शंखश् च स्थिरा भासमाना नेत्राभ्यां न निवर्तन्ते मनसश् च न निवर्तन्ते । ॥ ३ ॥
 </details>
@@ -40,7 +39,7 @@ and they stay in my heart and don’t go away:”
 तायन्दिराद नीवु नन्नन्नु कुरितु ’इवळु स्तब्धळागि निल्लुत्ताळॆ, बुद्धिकॆट्टवळागि वर्तिसुत्ताळॆ, कॊरगि कृशगॊळ्ळुत्ताळॆ’ ऎन्दु कोपगॊण्डिरि. बॆट्टद हागॆ ऎत्तरवाद महडि मनॆगळ तिरुक्कुरुङ्गुडि क्षेत्रद \(स्वामियन्नु\) नम्बियन्नु \(परमपुरुषनन्नु\) नानु कण्ड बळिक, जयतरुव बिल्लन्नू, गदॆयन्नू, खड्गवन्नू, चक्रायुधवन्नू शङ्खवन्नू निन्तु नोडिद कण्णुगळल्लि नीगदिरुव अवु, मनस्सिनल्लियू नीगदॆ इरुत्तवॆयल्ल \(नॆलॆ निन्तिरुत्तवॆयल्ल\!\)
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्तब्धा तिष्ठति [[मुहयतोति|मुह्यतीति]] शिथिलेत्य् अम्बाश् च कुप्यन्ति मां
 भू-भृत्-सौध-कुरङ्ग-पुर्य्-अधिपतौ पूर्णे मया ऽऽलोकिते ।
@@ -101,13 +100,13 @@ Sword, conch and discus cannot from my mind be effaced.
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३ (यान्त्रिक-पाठः)</summary>
 
 पूर्णस्य दिव्यायुध-वर्गो ऽन्तर्-बहिश् च अविशेषेण निरन्तरं भासत इत्य् आह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ३ (यान्त्रिक-पाठः)</summary>
 
 तिष्ठति - 'छिन्नं भिन्नं शरैर् दग्धम्' (रा॰ यु॰ ६४.२२) इति यथा रामशरेष्व् एकेन कृतम् अन्यो न कुर्यात्, तथा पूर्णस्य सौन्दर्येषु । एकं स्तब्धतां कुर्यात् एकं ज्ञानं निष्कासयेत्, एकं ज्ञानं दत्त्वा व्याकुलयेत् । स्तब्धा भवति, ज्ञानभ्रष्टा भवति, शैथिल्यं प्राप्नोति, इदं मद्-अपराधं ज्ञात्वा कुप्यथ । मातरश् च कुप्यथ - वैशद्यं प्राप्य स्थिता वा क्रुध्यन्ति किम् ? एतेषां सर्वेषां मातृभूताभिर्युष्माभिरेवं कर्तव्यं किम् ? वैशद्यं क्षोभ इत्येतदेकयात्रा[^5_3_2] यूयमपि कुप्यथ । 'चक्रेण सह स्पृहणीय[[शाङ्ग|शार्ङ्गं]] दधतः स्वामिनो ऽमुक इति न जानामी'ति वदन्त्यः खलु यौवने यूयं यद् अकुर्वन् तस्याम् अवस्थायाम् अहम् तद् अकरवं चेद् अपराधो जातः ? अस्य कुलस्य भगवत्-प्रावण्यं यात्रेव । गोत्रेत्यादि - निबिडम् अवस्थापित-पर्वत-सदृश-गृह-विशिष्टः । मया दर्शनानन्तरम् - आयुध-ग्रहण-वैलक्षण्यज्ञया मया दर्शनानन्तरम् । वीरपत्नीत्वाद् वैलक्षण्यं जानाति हि । स्वामिनो धनुर् आदाय दद्यात् स्वामिनी किल । स्वामिना 'धनुर् आदाय देही'त्य् उक्ता दत्त्वा तस्य चाप-हस्तस्य स्थितस्य स्थितिम् अवलोक्य, 'भवान् एवम् सायुधः [[P302]] सञ्चरति चेत् त्वाम् ऋषयः शरणं गच्छेयुः तेषां विरोधिभी राक्षसैः शात्रवं स्यात्, तच् च जाति-[[द्वषे|द्वेषे]] पर्यवस्येत् पश्चात् तव मम च पृथक् स्थलयोः स्थितिः स्यात्, तस्मात्, चापं विहाय तापस-वेषेण सञ्चार उचितः' इत्य् अवोचत् किल । स्वामिसमीपे [[शाङ्ग|शार्ङ्गं]] खल्व् एवम् अवादयत् । विजयि-धनुर् इत्य् आदि- दिव्यायुधानाम् उभयत्र गणना ऽस्ति, आयुधेष्व् आभरणेषु च । युद्धशिरसि ज्ञायन्ते 'आयुधानी'ति । विजयि-धनुः - स्नेहि-विषये ऽस्नेहि-विषये चाविशेषेण विजय एव स्वभावो यस्य तादृशं श्री-धनुः । 'शक्र-चाप-निभे चापे गृहीत्वा शत्रु-नाशने' (रा॰ यु॰ ६४.२२) = अनुकूलानां दर्शनेन जीवनस्य, शत्रूणां धृत-मात्रेण नाशनस्य निदानं भवति किल । गदेत्यादि - तत्-स्वभावकान्य् अन्यानि दिव्यायुधानि । स्थिरा भासमाना नेत्राभ्यां निवर्तन्ते - नेत्र-मण्डलम् अनपहाय स्थिरं भासते । एतेषु नेत्रयोर् अग्रतः स्थित्वा बाधितुम् उद्युक्तेषु, भयेन नेत्रयोर् निमीलितयोर् मनस्य् अन्तः स्थित्वा प्रकाशितुम् उपाक्रमन्त । मनसश् च न निवर्तन्ते - पूर्वम् 'आगत्य सर्वतस् तिष्ठन्ती'त्य् उक्तम्, अत्रान्तर् बहिश् चाविशेषेण बाधन्ते । पूर्णस्य सौन्दर्यस्य विद्यमानं सर्वं सञ्जातम् अस्याः, तत्-सौन्दर्यं सर्वत्राविशेषेण यथा बाधते तथा भवतीयम् अपि [[वाह्य|बाह्य]]-चक्षुषा ऽन्तः-चक्षुषा चानुभवतीति ॥ ३ ॥ (पेरियति॰ मो॰ १०.१०.६)
 
@@ -116,7 +115,7 @@ Sword, conch and discus cannot from my mind be effaced.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — कल्याणगुणपूर्ण नम्बिरायण के दिव्य आयुध समूह, मेरे भीतर और बाहर समान रूप से निरन्तर प्रकाशित हो रहा है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -181,5 +180,151 @@ L
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s lovely weapons also decorate the Lord’s person just like His numerous jewels. This twin aspect is extended to the Nāyakī’s own experience, the Lord’s weapons feasting her eyes as well as her mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In  pAsuram, parAnguSa nAyaki says “nambi’s divine weapons starting with SrI SArngam (bow) appear eternally inside and outside me everywhere”.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninRidum – standing dumbfounded (being unable to do anything else)  
+thisaikkum – remain bewildered (not to understand what is said to her)  
+naiyum – becomes weakened (due to internal thinking)  
+enRu – saying that  
+annaiyarum – the mothers who first instigated me into this love  
+munidhir – you are talking unsavoury words;  
+kunRam – like a hill  
+mAdam – having mansions  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
+nAn – I (who enjoy seeing his brave form as said in SrI rAmAyaNam AraNya kANdam “*tham dhrushtvA*“)  
+kaNda pin – after enjoying  
+venRi – victorious  
+villum – bow  
+thaNdum – mace  
+vALum – sword  
+chakkaramum – disc  
+sangamum – conch  
+ninRu – standing together  
+kaNNuL – inside my eyes  
+thOnRi – appear  
+nIngA – do not leave;
+
+(not just that)  
+nenjuLLum – from inside my heart too  
+nIngA – do not leave
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You, the mothers who first instigated me into this love, are talking unsavoury words saying that I am standing dumbfounded, I remain bewildered and have become weakened; after enjoying thirukkuRungudi nambi who is having hill-like mansions \[in the holy-abode\], his victorious bow, mace, sword, disc and conch are standing together inside my eyes and do not leave; similarly, they do not leave from inside my heart too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninRidum* – The different beautiful aspects of nambi are also like SrI rAma’s arrows where each arrow will attack differently as said in SrI rAmAyaNam yudhdha kANdam 94.22 “*chinnam binnam Sarair dhagdham*” (The rAkshasas were cut, blown away, burnt and destroyed by the arrows of SrI rAma); one will make her dumbfounded; another will take away her intelligence and another will bestow intelligence and make her suffer. You are scolding me when I am dumbfounded, bewildered or weakened, considering them to be my mistake.
+- *annaiyarum munidhir* – Is it apt for you who have clarity in these matters, to scold me! How can you who are the mothers, be angry on me for showing such affection towards nambi! You who were previously having clarity and bewilderment \[during your youth\], are angry on me. \[Do they have bewilderment?\] You are the ones who say as in periya thirumozhi 10.10.9 “*Azhiyodum ponnAr sArngam udaiya adigaLai innAr enRaRiyEn*” (I am unable to identify this revered lord who is having disc, golden bow). Whatever you have done in your youth, if I did the same in my youth, is that wrong? The whole clan is engaged in attachment/affection towards bhagavAn.
+- *kunRam* … – Having tall mansions which appear like hills placed next to each other.
+- *nAn kaNda pin* – After I, who knows the nature of a person based on how they hold the weapon, have seen him. Since parAnguSa nAyaki is vIrapathni (the consort of a brave man, i.e., supreme lord), she knows the difference \[Equating parAnguSa nAyaki to sIthAp pirAtti\]. Since (sIthAp) pirAtti is the one who brings the bow to perumAL (SrI rAma). \[Narrates the incident which happened in dhaNdakAraNyam, where pirAtti instigated SrI rAma to fight for the rishis\] When perumAL asked “bring me the bow”, she brought it and gave it to him and observing his stature with the bow, she said “If you roam around with the weapon in this manner, the rishis will come and surrender unto you \[asking for help\]; you will have to fight the rAkshasas, who are their enemies, which will lead to long lasting rivalry, and will eventually lead to us living in separation; hence you can drop the bow here and we can move around with the guise of those who are engaged in penance”. It is the SAngam (two meanings – her partiality and the bow) which made her say this.
+- *venRi vil* … – The divine weapons, are identified as both weapons and ornaments. Only when they are used in battle, they are considered as weapons \[otherwise, they are considered as ornaments only\].
+- *venRi villum –* The divine bow which is victorious over those who are favourable and others who are unfavourable. As said in SrI rAmAyaNam kishkinthA kANdam 3.9 “*SakrachApa nibhE chApE gruhIthvA Sathru nASanE*” (hanuman to SrI rAma and lakshmaNa – you who are holding the bows which will destroy the enemies and resemble indhra’s bow) – the favourable ones will sustain on seeing the bow and the enemies will die on seeing the way you hold the bow.
+- *thaNdum* … – The other weapons which are of the same nature.
+- *ninRu thOnRik kaNNuL nIngA* – Staying in front of my eyes and not moving aside. Since they tormented me by staying in front of my eyes, I closed my eyes and they appeared in my heart shining brightly.
+- *nenjuLLum nIngAvE* – Previously, they were “*vandhengum ninRidumE*” (following me everywhere and present before me), here they are tormenting me both inside and outside. \[What is the difference between these two?\] She too became similar to nambi‘s beauty. Just as nambi’s beauty torments her everywhere, she too is enjoying him both through internal and external eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. parAnguSa nAyaki says “nambi’s divine weapons starting with SrI SArngam (bow) appear eternally inside and outside me everywhere”.
+
+*ninRidum thisaikkum naiyumenRu annaiyarum munidhir*  
+*kunRa mAdath thirukkuRungudi nambiyai nAn kaNda pin*  
+*venRi villum thaNdum vALum chakkaramum sangamum*  
+*ninRu thOnRik kaNNuL nIngA nenjuLLum nIngAvE*
+
+You, the mothers who first instigated me into this love, are speaking unsavoury words saying that I am standing dumbfounded, I remain bewildered and have become weakened; after enjoying thirukkuRungudi nambi who is having hill-like mansions \[in the holy-abode\], his victorious bow, mace, sword, disc and conch are standing together inside my eyes and do not leave; similarly, they do not leave from inside my heart too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तृतीय पासुरम में, पराङ्कुश नायिका कहती हैं—’हमारे परम कृपालु प्रभु ‘नम्बि’ के दिव्य आयुध (अस्त्र-शस्त्र), जिनकी शुरुआत उनके परम प्रतापी धनुष ‘श्री सारंग’ से होती है, अब शाश्वत रूप से मेरे भीतर और मेरे बाहर, सर्वत्र हर ओर साक्षात प्रकट होकर मुझे अपनी दिव्य उपस्थिति का आभास करा रहे हैं।’
+
+**तृतीय पासुरम –**
+*निन्ऱिडुम् तिसैक्कुम् नैयुमॆन्ऱु अन्नैयरुम् मुनिदिर्  
+कुन्ऱ माडत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+वॆन्ऱि विल्लुम् तण्डुम् वाळुम् चक्करमुम् सङ्गमुम्  
+निन्ऱु तोन्ऱिक् कण्णुळ् नीङ्गा नॆन्जुळ्ळुम् नीङ्गावे*
+
+हे मेरी माताओं! आप ही वे प्रथम मार्गदर्शिका थीं जिन्होंने मेरे भीतर प्रभु के प्रति इस अनन्य प्रेम का बीजारोपण किया था। किंतु आज, आप ही मुझे यह कहकर कटु वचन सुना रही हैं कि मैं सुध-बुध खोकर जड़वत खड़ी हूँ, मैं किकर्तव्यविमूढ़ (व्याकुल) हो चुकी हूँ और मेरा शरीर अत्यंत क्षीण और दुर्बल हो गया है। किंतु जब से मैंने पर्वतों के समान उत्तुंग एवं भव्य प्रासादों (महलों) से सुशोभित उस पावन धाम ‘तिरुक्कुऱुङ्गुडि’ के परम सुंदर प्रभु ‘नम्बि’ के आलौकिक सौंदर्य का रसपान् किया है, तब से एक चमत्कार घटित हो गया है। उनकी विजय के प्रतीक — उनका विजयी धनुष (सारंग), गदा (कौमोदकी), नंदकं (तलवार), सुदर्शन चक्र और पाञ्चजन्य शंख — ये पाँचों दिव्य आयुध अब सामूहिक रूप से मेरी आँखों के सम्मुख साक्षात आकर स्थित हो गए हैं और मेरी दृष्टि से पल भर के लिए भी ओझल नहीं होते। ठीक इसी प्रकार, वे मेरे हृदय के अंतस्थल से भी कभी दूर नहीं जाते; वे मेरे भीतर और बाहर, हर ओर रच-बस गए हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। नम्बियिऩ् अऴगै काप्पाऱ्ऱि वळर्क्कुम् आयुदङ्गळ् ऎल्लाविडत्तिलुम् ऒळिविडुगिऩ्ऱऩ ऎऩ्गिऱाळ्।
+
+*निऩ्ऱिडुम् तिसैक्कुम् नैयुमॆऩ्ऱु अऩ्ऩैयरुम् मुऩिदिर्*  
+*कुऩ्ऱ माडत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*वॆऩ्ऱि विल्लुम् तण्डुम् वाळुम् सक्करमुम् सङ्गमुम्*  
+*निऩ्ऱु तोऩ्ऱिक् कण्णुळ् नीङ्गा नॆञ्जुळ्ळुम् नीङ्गावे*
+
+वायडैत्तु निऱ्कुम्, अऱिवै इऴक्कुम्, सिदिलैयागुम् ऎऩ्ऱुगॊण्डु पॆऱ्ऱ ताय्मार्गळाऩ नीङ्गळ् मुऩ्बु नम्बि विषयत्तिल् ईडुबडुत्ति इप्पॊऴुदु कोबप्पडादीर्गळ्। मलैबोले इरुक्किऱ माडङ्गळैयुडैय तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् अऩुबवित्तबिऩ् वॆऱ्ऱियैयुडैय विल्लुम्, कदैयुम्, वाळुम्, सक्करमुम् सङ्गमुम् ऒऩ्ऱाग निऩ्ऱु ऎऩ् कण्णुक्कुळ् तोऩ्ऱि विलगिप्पोगामल् इरुक्किऩ्ऱऩ। नॆञ्जुक्कुळ्ळुम् इरुन्दु विलगिप्पोगामल् इरुक्किऩ्ऱऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 3:**  
+परांकुश नायकियु हेळुत्ताळॆ, ”नंबिय दिव्य आयुधगळाद श्री शार्न्ग बिल्लन्नु मॊदलुगॊंडु ऎल्लवू ऎल्ला कडॆयू निरंतरवागि नन्न ऒळगॆ मत्तु हॊरगॆ काणिसुत्तिवॆ”.  
+  
+***निन्‍ऱिडुम् तिशैक्कुम् नैयुम् ऎन्‍ऱु अन्नैयरुम् मुनिदिर्  
+कुन्‍ऱमाड त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+वॆन्‍ऱि विल्लुम् तण्डुम् वाळुम् शक्करमुम् शङ्गमुम्  
+निन्‍ऱुतोन्‍ऱि क्कण्णुळ् नीङ्गा नॆञ्जुळ्ळुम् नीङ्गावे॥***  
+  
+नन्न तायंदिराद नीवु नन्नन्नु ई प्रीतिगॊळगागुवंतॆ प्रचोदिसि , नंतर ननगॆ विरुद्धवाद शब्दगळन्नु हेळुत्तिद्दीरि. नानु मूकविस्मितळादॆ, नानु अति आश्चर्‍यगॊंडॆ, अशक्तळादॆ, ऎंदु. तिरुक्कुरुंगुडि नंबियन्नु पूर्तियागि आनंदिसिद मेलॆ , यारिगॆ पर्वतदंतह गृहगळन्नु श्रीवैकुंठदल्लि हॊंदिद्दारो, अवर अपराजितवाद बिल्लु, गदॆ, खड्ग, श्रीचक्र मत्तु शंखगळु ऎल्लवू नन्न कण्णिन ऒळगॆ सेरिकॊंडु नन्निंद दूरवागदिदॆ. हागॆये नन्न हृदयदॊळगॆ सेरिकॊंडिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**  “श्री शार्ंगमुतो (विल्लु) मॊदलु पॆट्टि आ नंबि यॊक्क दिव्यायुधालु नालोपल बयट  अन्नि चोट्ला नित्यमु नाकु गोचरिस्तुन्नायि”  अनि परांगुश नायकि विवरिस्तुंदि.
+
+निन्ऱिडुं तिशैक्कुं नैयुं ऎन्ऱु अन्नैयरुं मुनिदिर्‌  
+कुन्ऱ माड त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+वॆन्ऱि विल्लुं तंडुं वाळुं शक्करमुं शंगमुं  
+निन्ऱु तोन्ऱि क्कण्णुळ्‌ नींगा नॆंजुळ्ळुं नींगावे (3)
+
+ओ तल्लुलारा! मीरु मॊदट नन्नु पुरिगॊलिपि, प्रेरेपिंचि ई प्रेमलोकि नॆट्टि, नेनु निश्चेष्टुनैनाननि, बलहीनमैननानि इप्पुडु लांछनालु वेस्तुन्नारु; विशाल भवनालतो सुसंपन्नमैन तिरुक्कुरुंगुडिलो निवासुडै उन्न नंबिनि, अतडि गधा, विल्लु, खड्गमु, शंखचक्रमुलनु आस्वादिंचिन तरुवात, अवन्नी ना कळ्ळल्लो निलिचिपॊयायि. अदेविधंगा, अवि ना मनस्सुलो नुंडि वॆळ्ळट्लेदु कूडा.
+</details>
 </details>
 </details>

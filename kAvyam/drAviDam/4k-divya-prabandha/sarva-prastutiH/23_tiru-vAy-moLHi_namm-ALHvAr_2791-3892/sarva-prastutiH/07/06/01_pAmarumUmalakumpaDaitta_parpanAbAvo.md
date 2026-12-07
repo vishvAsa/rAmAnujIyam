@@ -1,7 +1,6 @@
 +++
 title = "०१ पामरुमूमलकुम्पडैत्त पर्पनाबावो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०८ - ०१</summary>
 
 पामरुमूमलकुम्पडैत्त पर्पनाबावो\!  
@@ -14,7 +13,7 @@ title = "०१ पामरुमूमलकुम्पडैत्त पर
 
 <details><summary>अनुवादाः</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं) (यान्त्रिक-पाठः)</summary>
 
 [[पदार्थ पूर्णांस्त्रींल्लोकान्|पदार्थ-पूर्णान् त्रींल् लोकान्]] सृष्टवन् पद्मनाभाहो, [[पदार्थपूर्णां- स्त्रींल्लोकान्|पदार्थ-पूर्णान् त्रींल् लोकान्]] मितवन् पद्मपादाहो । तामरस-नयनाहो [[एकाकिनो मर्मका- किनियामकाहो|एकाकिनो ममैकाकि-नियामकाहो]], तामरस-हस्ताहो त्वां कदा वा सङ्गमिष्यामि ॥ १ ॥
 </details>
@@ -35,7 +34,7 @@ I am alone. When will I come and join you?
 “देवतॆगळू इतर ऎल्ल जीवराशिगळू तुम्बिरुव मूरु लोकगळन्नू सृष्टिसि, ऎल्लरिगू शरीरवन्नू, इन्द्रियगळन्नू इत्तु उपकारवन्नु माडिदवने\! हॆत्त तायियन्तिरुव नीनु नन्नन्नु गमनिसदे इरबहुदे? उदासीन माडबहुदे?” ऎन्दु गोगरॆयुत्तारॆ आऴ्वाररु मुन्दुवरि
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[अर्थेः|अर्थैः]] पूर्णं त्रि-जगद् अखिलं सृष्टवत्-पद्म-नाभ !
 पूर्णार्थं हा ! त्रि-जगद् अखिलं क्रान्तवत्-पाद-पद्म ! ।
@@ -91,13 +90,13 @@ Oh, Lord, with lotus hands, when do I attain Your feet comely?
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १ (यान्त्रिक-पाठः)</summary>
 
 जगत्-सृष्ट्यादीनि कृत्वोपकृतवन्तं निरतिशय-भोग्यं त्वां त्वयोपकारं स्वीकृत्य तव रसं जानन्न् अहं त्वाम् उपगमिष्यामि कदेत्याह ।
 
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १ (यान्त्रिक-पाठः)</summary>
 
 [[पदार्थ पूर्णांस्त्रींल्लोकान् सृष्टवन्पद्मनाभाहो|पदार्थ-पूर्णान् त्रींल् लोकान् सृष्टवन् पद्मनाभाहो]] – सर्वत्र पदार्थैर् [[व्याप्तांस्त्रील्लोका- नित्यर्थः|व्याप्तांस् त्रींल् लोकान् इत्यर्थः]] । यद्वा पदार्थ-पूर्णान् इत्यत्र - पदार्थ-शब्देन पाप-रूप-पदार्थ उच्यते, तथा च - [[पापप्रचुरां स्त्रींल्लोकानित्यर्थः|पाप-प्रचुरांस् त्रींल् लोकान् इत्यर्थः]] । [[त्रींल्लोका नित्यनेन|त्रींल् लोकान् इत्यनेन]] - ऊर्ध्वम् अधो मध्ये च विद्यमाना लोका [[उच्यते|उच्यन्ते]] । यद्वा कृतकाकृतक-कृतकाकृतकाः इति त्रैविध्यम् उच्यते । सृष्टवन् पद्मनाभाहो -- 'मन्मातर्' इति वदन्त इव वदति । एतद्-उत्पादन-निदानं प्राप्तिर् एव, यदि भोग्यता न स्याच् चेत् समाहितो न तिष्ठेयं किम् ? त्वम् एतत्-प्रयासेनोदपादयो नाशयितुं किम् ? अविद्यमानानां पदार्थानाम् उत्पादकत्वं विद्यमानं वस्तु किम्-अर्थं नाशयसि । [[पदार्थपूर्णांस्त्रींल्लोकान्मितवन्|पदार्थ-पूर्णान् त्रींल् लोकान् मितवन्]] - एतद्-उत्पाद्य, इतः परं कथमपि तिष्ठतु, इति स्थितश् चेत् त्वम् अहं स्वस्थो न तिष्ठेयं किम् ? इदं नेत्रं [[नवनीतेनांक्त्वा|नवनीतेनाङ्क्त्वा]] रक्षिता खलु त्वम्; जननी वर्धयन्तीव । 'भूमेः प्रमाणानुगुणं विततं त्वत्-पाद-पङ्कजम् एव शिरोभूषणं कुरु' (वि॰ पु॰ ५.१८.२) इति - मय्य् आशावति तिष्ठति, इच्छा-शून्यानां शिरसि श्री-चरणौ निहितवान् किल । महाबलि-सदृशेषु, गृध्र इवेदम् अपहरत्सु, [[सीमाचंक्रमं|सीमा-चङ्क्रमं]] कृत्वा पुनराददीत किल त्वम् । तत्-कृतं मया [[तवेदानों|तवेदानीं]] किम् अपेक्षितम् ? । तामरस-नयनाहो उत्पत्तिः, वर्धनं, [[सर्व|सर्वं]] तव पार्श्वे वर्तते । 'अवलोकन-दानेन भूयो मां पालय' इति-वत्, श्री-नेत्राभ्याम् अवलोकयेत्याह । एवं [[श्रीनयन सौन्दर्यमन्वभवत्;|श्री-नयन-सौन्दर्यम् अन्वभवत्;]] [[तन्नेत्रसौन्दर्येकजीवनानां|तन्-नेत्र-सौन्दर्यैक-जीवनानां]] नित्य-सूरीणां गोष्ठ्यां स्थितम् आत्मानं नापश्यत्, ततः 'एकाकिनो ममे'ति वदति । एकाकिनो ममैकाकि-नियामकाहो – वामावलोकन-धारकाणां समूहेऽप्यन्तर्भावो नास्ति, [[त्वदव-  लोकनैकधारकाणां|त्वदवलोकनैक-धारकाणां]] [[तट्टिभूतिस्थानां|तद्-विभूति-स्थानां]] समूहेऽन्तर्भावो नास्ति, मां तृतीयां विभूतिं कृत्वा
 
@@ -108,7 +107,7 @@ Oh, Lord, with lotus hands, when do I attain Your feet comely?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
 
 भावार्थ — भगवन् ! जगत् की सृष्टि प्रभृति कार्य द्वारा चेतनों का उपकार करने वाले परम- भोग्य आपके उस उपकार को स्वीकार कर, उस भोग्यता को जानने वाला मैं आपको कब प्राप्त करूँगा ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 
@@ -174,5 +173,92 @@ Oh, Lord, with lotus hands, when do I attain Your feet comely?
 \(iii\) The Āḻvār was enthralled by the Lord’s lotus eyes and thenceforward he has been subsisting on them alone. How then can the Lord withdraw from the Āḻvār his very sustenance?
 
 \(iv\) It was with His lotus hands that Śrī Kṛṣṇa embraced Akrūra and the same hands dealt a mortal blow to Kaṇṭākarṇa. And now, the Āḻvār is not asking the Lord to embrace him as He embraced Akrūra but only wants Him to say when exactly He would lift him unto His lotus feet, even as He, as Lord Rāma, assured Bharata about His return to Ayodhyā from exile at the end of fourteen years.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
+
+No specific introduction.
+
+**Highlights from nanjIyar‘s introduction**
+
+In the first pAsuram, AzhwAr is calling out for emperumAn saying “When will I reach you who are infinitely enjoyable due to your favours such as creation etc?”
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the first pAsuram, AzhwAr says “When will I reach you who have distinguished relationship with me due to being the cause etc?”
+
+**Highlights from periyavAchchAn piLLai‘s introduction**
+
+See nanjIyar‘s introduction.
+
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pA – vastness  
+maru – having  
+mUvulagam – the universe which has three types of worlds such as kruthaka, akruthaka, kruthAkruthaka  
+padaiththa – created  
+paRpam – having lotus flower  
+nAbA – oh one who has divine navel!  
+pA maru mUvulagam – such universe  
+aLandha – measured to claim exclusive ownership  
+paRpam – infinitely enjoyable like lotus flower  
+pAdhA – oh one who has divine feet!
+
+(to acknowledge and protect those who are totally existing for him)  
+thAmarai – attractive like lotus  
+kaNNA – oh one who has divine eyes!
+
+(to give bliss by his touch)  
+thAmarai – distinguished like a lotus  
+kaiyA – oh one who has hands!  
+thaniyEn – due to abundance of hurdles I am helpless, my  
+thani – being unique in eliminating hurdles  
+ALA – oh master who can rule me!  
+unnai – you who are apt, enjoyable and protector, in this manner  
+enRu kol – when  
+sErvadhu – reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has divine navel which is having lotus flower, and who created the vast universe which has three types of worlds such as kruthaka, akruthaka, kruthAkruthaka! Oh one who has the infinitely enjoyable lotus flower like divine feet which measured such universe to claim exclusive ownership! Oh one who has attractive lotus like divine eyes! Oh one who has distinguished lotus like hands! Oh master who is unique in eliminating hurdles and can rule me, who is helpless due to abundance of hurdles! When will I reach you who are apt, enjoyable and protector, in this manner? The presence of “O!” at the end of each line indicates the great sorrow.
+
+Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla and the three middle layers – bhU lOka, bhuvar lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers of the universe – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift to higher layers at that time\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
+
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
+
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
+
+See nampiLLai‘s vyAkyAnam.
+
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAmaru mUvulagum padaiththa paRpanAbAvO* – pA indicates an entity, implying abundance of entities; that is – the three worlds which have abundance of entities. pAmaru can be seen as a single word, and in that case, it would mean the three worlds which are filled with pApa (sins). (another explanation – pA indicates vast, indicating worlds which have vastness). mUvulagam indicates the worlds which are in the top, middle and bottom layers; alternatively, it could mean kruthaka, akruthaka and kruthAkruthaka.
+- *padaiththa paRpanAbAvO* – Like calling out “oh my mother!” Does he only have the aptness \[natural relationship\]? Would I not be relaxed if he did not have the enjoyability? \[i.e. he has an enjoyable form with beautiful lotus flower in his divine navel\] Did you create these only to destroy them? Why are you destroying the existing entity \[me\], while you are creating new entities \[during creation\]?
+- *pAmaru mUvulagaLandha* – Would I not be relaxed if you created them and let them fend for themselves? You are carefully protecting them, like a mother. While I who have great desire as said in thiruvAimozhi 9.2.2 “*padikkaLavAga nimirndha nin pAdha pangayamE thalaikkaNiyAy*” (Your divine, lotus feet which rose matching your form are the decoration on my head), you are placing your divine feet on those who have no desire! Are you not the one who would redeem this earth by crossing the boundary, when those persons such as  mahAbali et al capture the worlds like an eagle catching its prey?
+
+emperumAn asks “Yes, I have done that. What do you need now?” AzhwAr says,
+
+- *thAmaraik kaNNAvO* – We depend on you for our creation, nurturing and life on you only; AzhwAr is saying to emperumAn that he should glance with his divine eyes as said in SrIvishNu purANam 1.20.16 “*avalOkana dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance). So, he meditated upon the beauty of the divine eyes; but he did not see his presence amidst the nithyasUris who consider the beauty of those divine eyes as their life; so, he identifies himself to be *thaniyEn* (lonely one).
+- *thaniyEn thani ALAvO* – Oh one who rules me by placing in a third position beyond the material realm where everyone sustains himself by the glance of women and the spiritual realm where everyone sustains himself by your divine glance! Alternative explanation – as I am fully dependent on your mercy, you made me the full (lone) target of your eyes and are ruling me!
+- *thAmaraik kaiyAvO* – Would I get like akrUra? SrIvishNu purANam “*sOpyEnam …*” (akrUra kept thinking about krishNa’s features throughout his travel and was embraced by krishNa when they met) – krishNa touched him such that all the features of his divine hands were imprinted on akrUra’s body and as akrUra stood dumbfounded by that touch, he himself picked up akrUra’s hand, and embraced him so tightly that two persons were not seen there. As said in hari vamSam 275.15 “*karENa mrudhunA dhEva: pApAnni: mOchayan hari:*” (With his tender hand, krishNa touched the body of gaNtAkarNan).
+- *unnai enRukol sErvadhuvE* – Would you only fix a date for your younger brothers as in SrI rAmAyaNam yudhdha kANdam 127.1 “*pUrNE chathurdhaSE varshE panchamyAm*” (on the panchami (fifth day) after fourteen years)? Should you not specify a date for your distinguished servitors saying “you will get it on this particular day”? A servitor should wait for the master to grant it on the day he (master) wishes. But I am unable to be patient in that manner.
+- *thaniyEn – unnai enRukol sErvadhuvE* – A nAra (sentient) cannot live being separated from nArAyaNa (the lord); now, reaching/uniting means – uniting with the assembly of nithyasUris as said in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai udan kUduvadhu*“. How will we derive this meaning when AzhwAr says “*unnai enRukol sErvadhu*” (when will I reach you)? Since it is said in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilA niRpa*” (While SrImahAlakshmi, the one who is having distinguished forearms with ornaments like bangles, and you stand alone), this meaning will be naturally derived \[i.e. in paramapadham, while innumerable nithyasUris (eternal associates) including other consorts of emperumAn and mukthAthmAs (liberated souls) are present, in this pAsuram only emperumAn and pirAtti are said to be present – this implies that everyone is subservient to them. Similarly, when emperumAn is mentioned, it implies the assembly of his devotees\].
+</details>
 </details>
 </details>
